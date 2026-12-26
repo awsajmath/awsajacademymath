@@ -22,5 +22,5 @@
   {"n": 20, "say": "In this problem we find the hottest time.", "ask": "When was it hottest?", "look_for": {"right": "c) 12 o'clock (35 °C)", "mistake": "Picks 1 o'clock (last)."}},
   {"n": 21, "say": "Read each sentence, then check it on the tree graph.", "ask": "Does the tree get taller every year?", "look_for": {"right": "True, False, True", "mistake": "Circles True for line 2: misses the drop from year 3 to year 4."}},
   {"n": 22, "say": "Go across from 25 °C and find every time it touches the line.", "ask": "When was it 25 °C?", "look_for": {"right": "9 o'clock and 10 o'clock", "mistake": "Circles only 1 time: stops at the first point."}},
-  {"n": 23, "say": "Find how much warmer, then take away 5 °C.", "ask": "What is the temperature now?", "look_for": {"right": "15 °C warmer; now it is 35 − 5 = 30 °C.", "mistake": "Writes 10 °C: takes 5 from 15, not from 35."}}
+  {"n": 23, "say": "Read each temperature first. Then subtract.", "ask": "What is the temperature at 8 o'clock?", "look_for": {"right": "8 o'clock and 10 o'clock · 8 o'clock and 11 o'clock · 9 o'clock and 12 o'clock. Also 12 o'clock and 1 o'clock. The order can change.", "mistake": "Finds times with a difference of 1 line, which is 5 °C."}}
  ]}

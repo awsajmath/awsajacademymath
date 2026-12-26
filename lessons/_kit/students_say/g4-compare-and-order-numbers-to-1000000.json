@@ -26,6 +26,8 @@
   "113368cc85": "Count the *digits*, / then compare from the left. | [True], [false], [true].",
   "8c7c4bf89f": "I find the column / that *decides*. | The digit is [9]: / 43[9],500 > 438,500. / The digit is [0]: 9[0]5,000 < 915,000.",
   "e46384c0d2": "Line up the columns. / The *first different* column decides. | The [hundreds]: 2 [<] 4. / 318,240 is [less] than 318,420. / Mariam is [right].",
-  "4c3b42838c": "The first 2 columns / are the *same*. / The thousands decide. | 2 thousands is less than 6. / 382,145 is [less than] 386,145."
+  "4c3b42838c": "The first 2 columns / are the *same*. / The thousands decide. | 2 thousands is less than 6. / 382,145 is [less than] 386,145.",
+  "68b6302fc7": "*Compare* from the left, / one place at a time. | 36[0],400 < 3[6]5,900 < 370,000",
+  "39d7bcb53e": "A 6-digit number is greater / than a 5-digit number. | 99,000 < [99,500] < [100,200] < 101,000"
  }
 }

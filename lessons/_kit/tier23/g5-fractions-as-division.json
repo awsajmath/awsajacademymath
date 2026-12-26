@@ -27,6 +27,8 @@
   "b73a58aae5": "Choice of 2: show only a) 8 sevenths and b) 7 eighths. Ask, which number is shared?",
   "574168c5c8": "Fewer: do 1 half = 0.5 only. Then ask, is 5 eighths less than 1?",
   "8c35b08e33": "Give the fact: 3 fourths = 0.75 and 4 fifths = 0.8 are written. Student compares.",
-  "82bc995078": "Fewer: do 2 thirds only. Point: top number, then ÷, then bottom number."
+  "82bc995078": "Fewer: do 2 thirds only. Point: top number, then ÷, then bottom number.",
+  "f0ba4ddd72": "Give the first number. The student finds the rest, then tries a different first number.",
+  "40bc55a0b2": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

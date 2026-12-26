@@ -284,21 +284,22 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the buildings in order, tallest first.",
+  "goal": "We find: one that works.",
   "steps": [
-   "A is 22 m. C is 14 m.",
-   "B is half as tall as A.",
-   "Half of 22 is 11, so B is 11 m.",
-   "Compare: 22, 14 and 11.",
-   "So the order is A, C, B."
+   "A is the shortest: 3 squares.",
+   "C is the longest: 10 squares.",
+   "B is between them: 6 squares.",
+   "So from shortest to longest: A, B, C."
   ],
-  "why": "Half of 22 is 11. Then order 22, 14 and 11 from greatest.",
+  "why": "When lines start at the same place, we can see which is longest.",
   "say": [
-   "B is half of A.",
-   "Half of 22 is 11."
+   "Start the 3 lines",
+   "at the same place.",
+   "A 3 squares · B",
+   "6 squares · C 10 squares"
   ],
-  "answer": "B is 11 m. The order is A (22 m), C (14 m), B (11 m).",
-  "keep": [1, 2, {"k": "bar", "rows": [{"lab": "A", "parts": [[11, "11 m", "r"], [11, "11 m", "r"]], "top": "22 m"}, {"lab": "B", "parts": [[11, "11 m", "b"]]}]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[22, "22 m", "r"]]}, {"lab": "B", "parts": [[11, "11 m", "b"]]}, {"lab": "C", "parts": [[14, "14 m", "g"]]}]}, [{"k": "bar", "rows": [{"lab": "A", "parts": [[22, "22 m", "r"]]}, {"lab": "C", "parts": [[14, "14 m", "g"]]}, {"lab": "B", "parts": [[11, "11 m", "b"]]}]}, {"k": "gk", "p": [["eq", "A, C, B", 40]]}]]
+  "answer": "A 3 squares · B 6 squares · C 10 squares. Check: B is longer than A and shorter than C.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A 3 squares · B ? squares · C ? squares"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A 3 squares · B ? squares · C ? squares"]}], [{"k": "own"}, {"k": "eq", "rows": ["A 3 squares · B ? squares · C 10 squares"]}], {"k": "own"}, [{"k": "own", "marks": [["line", 131.6, 44.86666666666667, 257.2, 44.86666666666667, "r"], ["t", 106.48, 44.86666666666667, "A", "r", 32], ["line", 131.6, 128.6, 382.8, 128.6, "b"], ["t", 106.48, 128.6, "B", "b", 32], ["line", 131.6, 212.33333333333334, 550.2666666666667, 212.33333333333334, "g"], ["t", 106.48, 212.33333333333334, "C", "g", 32]]}, {"k": "eq", "rows": ["A 3 squares · B 6 squares · C 10 squares"]}]]}
  },
  "youdo-4": {
   "goal": "We decide: is 15 cm longer than 1 m?",
@@ -406,5 +407,22 @@
     ["So circle yes or no.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["yes", "no"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "A is 16 m. C is taller, so start at 17.",
+   "B is 20 m. C is shorter, so stop at 19.",
+   "Count: 17, 18, 19.",
+   "So C is 17 m, 18 m or 19 m tall."
+  ],
+  "why": "In order, C is after A and before B.",
+  "say": [
+   "C is between A and B.",
+   "A = 16 m · B",
+   "= 20 m"
+  ],
+  "answer": "A = 16 m · B = 20 m · C = 17, 18 or 19 m. There are 3 answers. 16 and 20 do not work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["t", 520, 46, "17, 18 or 19 m", "r", 28]]}, {"k": "eq", "rows": ["A = 16 m · B = 20 m", "C = 17, 18 or 19 m"]}]]}
  }
 }

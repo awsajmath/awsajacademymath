@@ -411,37 +411,22 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: one translation that does the same as the 2 moves.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Right and left: 4 right, then 2 left.",
-   "4 − 2 = 2. That is 2 right.",
-   "Up and down: 1 up, then 3 down.",
-   "So 3 − 1 = 2. A moves 2 squares right and 2 squares down."
+   "Pick move 1: 5 right and 3 down.",
+   "That is 2 too many right. Go 2 left.",
+   "That is 1 too many down. Go 1 up.",
+   "So 5 right, 3 down, then 2 left, 1 up works."
   ],
-  "why": "Right and left undo each other. Up and down undo each other.",
+  "why": "2 moves can make 1 translation.",
   "say": [
-   "4 right and 2 left.",
-   "1 up and 3 down.",
-   "It is 2 right and 2 down."
+   "Left takes away from right.",
+   "Up takes away from down.",
+   "1 right, 1 down.",
+   "Then 2 right, 1 down."
   ],
-  "answer": "A moves 2 squares right and 2 squares down.",
-  "pic": {
-   "fp": "19gsbwp",
-   "make": [
-    ["Put a counter on the top left vertex of A.", {"k": "own", "marks": [["dot", 94, 94, "r"]]}],
-    ["Move it 4 squares right and 1 square up.", {"k": "own", "marks": [["dot", 94, 94, "r"], ["arrow", 94, 94, 250, 94, "r"], ["arrow", 254, 94, 254, 58, "r"], ["dot", 254, 54, "r"]]}],
-    ["Now move it 2 squares left and 3 squares down.", {"k": "own", "marks": [["dot", 94, 94, "r"], ["dot", 254, 54, "r"], ["arrow", 254, 54, 178, 54, "r"], ["arrow", 174, 54, 174, 170, "r"], ["dot", 174, 174, "r"]]}],
-    ["Compare the start and the end. Is the end right or left of the start? Up or down?", {"k": "own", "marks": [["dot", 94, 94, "r"], ["dot", 174, 174, "r"], ["t", 74, 78, "start", "r", 22], ["t", 200, 194, "end", "r", 22]]}]
-   ],
-   "see": [
-    ["Look at A. We follow one vertex, the red dot.", {"k": "own", "marks": [["dot", 94, 94, "r"]]}],
-    ["First move: 4 squares right and 1 square up. Draw it.", {"k": "own", "marks": [["path", "M254,54 h80 v80 h-80 Z", "p"], ["dot", 94, 94, "r"], ["arrow", 94, 94, 250, 94, "r"], ["arrow", 254, 94, 254, 62, "r"], ["dot", 254, 54, "r"]]}],
-    ["Second move: 2 squares left and 3 squares down. Draw it.", {"k": "own", "marks": [["dot", 94, 94, "r"], ["path", "M254,54 h80 v80 h-80 Z", "p"], ["arrow", 254, 54, 178, 54, "r"], ["arrow", 174, 54, 174, 170, "r"], ["path", "M174,174 h80 v80 h-80 Z", "g"]]}],
-    ["Look at the first shape and the last shape only. Find the same vertex on both.", {"k": "own", "marks": [["dot", 94, 94, "r"], ["path", "M174,174 h80 v80 h-80 Z", "g"], ["dot", 174, 174, "r"]]}],
-    ["So count from A to the end shape: how many squares right or left, and how many up or down?", [{"k": "own", "marks": [["dot", 94, 94, "r"], ["path", "M174,174 h80 v80 h-80 Z", "g"], ["dot", 174, 174, "r"], ["line", 94, 94, 174, 94, "r"], ["line", 174, 94, 174, 174, "r"], ["t", 134, 78, "?", "r", 26], ["t", 196, 134, "?", "r", 26]], "h": 290}, {"k": "cards", "items": ["left or right?", "up or down?"]}]]
-   ]
-  },
-  "fill": ["2", "2", "=right", "=down"]
+  "answer": "1 right, 1 down. Then 2 right, 1 down · 5 right, 3 down. Then 2 left, 1 up. Many ways. Check: the moves end 3 right and 2 down.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?. Then ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?. Then ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["?. Then ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["?. Then ?."]}], [{"k": "own", "marks": [["line", 113.75, 44.25, 155.0, 44.25, "r"], ["arrow", 155.0, 44.25, 155.0, 74.5, "r"], ["line", 155.0, 85.5, 237.5, 85.5, "b"], ["arrow", 237.5, 85.5, 237.5, 115.75, "b"], ["dot", 113.75, 44.25, "k"], ["t", 91.75, 28.25, "A", "k", 28], ["dot", 155.0, 85.5, "k"], ["dot", 237.5, 126.75, "k"], ["line", 320.0, 126.75, 526.25, 126.75, "r"], ["arrow", 526.25, 126.75, 526.25, 239.5, "r"], ["line", 526.25, 250.5, 443.75, 250.5, "b"], ["arrow", 443.75, 250.5, 443.75, 220.25, "b"], ["dot", 320.0, 126.75, "k"], ["t", 298.0, 110.75, "A", "k", 28], ["dot", 526.25, 250.5, "k"], ["dot", 443.75, 209.25, "k"]]}, {"k": "eq", "rows": ["1 right, 1 down. Then 2 right, 1 down.", "5 right, 3 down. Then 2 left, 1 up."]}]]}
  },
  "youdo-7": {
   "goal": "We find: the translation from B back to A.",
@@ -508,5 +493,21 @@
   ],
   "answer": "No. B is bigger than A: the vertices moved different amounts. Every vertex must move 5 squares.",
   "pic": {"fp": "oweymt", "make": [["Trace shape A on paper. Cut it out.", {"k": "own", "marks": [["path", "M54,54 h80 v120 h-80 Z", "r"]]}], ["Slide the paper 5 squares right. Do not turn it.", {"k": "own", "marks": [["path", "M254,54 h80 v120 h-80 Z", "r"], ["arrow", 54, 34, 252, 34, "r"], ["t", 154, 14, "5 squares", "r", 22]], "crop": [0, -12, 468, 320]}], ["Does your paper cover all of B? Look at the right side.", {"k": "own", "marks": [["path", "M254,54 h80 v120 h-80 Z", "r"], ["t", 354, 114, "?", "r", 30]]}]], "see": [["Look at A and B. Noor says A moved 5 squares right.", {"k": "own", "marks": []}], ["Start at the top left vertex of A. Count the squares to the same vertex of B.", {"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 254, 54, "r"], ["arrow", 54, 34, 252, 34, "r"], ["t", 154, 18, "?", "r", 26]], "crop": [0, -12, 468, 320]}], ["It moved 5 squares. Now count for the top right vertex.", {"k": "own", "marks": [["dot", 134, 54, "r"], ["dot", 374, 54, "r"], ["arrow", 134, 34, 372, 34, "r"], ["t", 254, 18, "?", "r", 26], ["dot", 54, 54, "r"], ["dot", 254, 54, "r"], ["arrow", 54, 194, 252, 194, "r"], ["t", 154, 220, "5", "r", 26]], "crop": [0, -12, 468, 320]}], ["It moved 6 squares. Did the 2 vertices move the same number of squares?", {"k": "own", "marks": [["dot", 134, 54, "r"], ["dot", 374, 54, "r"], ["arrow", 134, 34, 372, 34, "r"], ["t", 254, 14, "6", "r", 26], ["dot", 54, 54, "r"], ["dot", 254, 54, "r"], ["arrow", 54, 194, 252, 194, "r"], ["t", 154, 220, "5", "r", 26]], "crop": [0, -12, 468, 320]}], ["So circle Yes or No. Write how many squares every vertex must move for Noor to be right.", [{"k": "own", "marks": [["dot", 134, 54, "r"], ["dot", 374, 54, "r"], ["arrow", 134, 34, 372, 34, "r"], ["t", 254, 14, "6", "r", 26], ["dot", 54, 54, "r"], ["dot", 254, 54, "r"], ["arrow", 54, 194, 252, 194, "r"], ["t", 154, 220, "5", "r", 26]], "crop": [0, -12, 468, 320], "h": 280}, {"k": "cards", "items": ["Yes", "No"]}]]]}
+ },
+ "youdo-10": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw a triangle near the top left.",
+   "Pick a translation: 6 right and 2 down.",
+   "Move each vertex 6 right and 2 down. Join them.",
+   "So every vertex moves the same way."
+  ],
+  "why": "A translation does not turn or change the shape.",
+  "say": [
+   "Move 1 vertex at a time.",
+   "6 squares right and 2 squares down"
+  ],
+  "answer": "6 squares right and 2 squares down. Check every vertex. Each one moves the same squares.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? squares right and ? squares down"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? squares right and ? squares down"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M84.5 42.25L241.5 160L84.5 160z", "b"], ["path", "M320 120.75L477 238.5L320 238.5z", "r"], ["arrow", 90.19209978830308, 44.14736659610103, 314.3079002116969, 118.85263340389898, "k"], ["t", 131.60000000000002, 128.60000000000002, 1, "b", 30], ["t", 367.09999999999997, 207.1, 2, "r", 30]]}, {"k": "eq", "rows": ["6 squares right and 2 squares down"]}]]}
  }
 }

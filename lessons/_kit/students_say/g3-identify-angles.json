@@ -26,6 +26,8 @@
   "44b613d0e4": "*Obtuse* is greater / than a right angle. | [A] and [C] are obtuse.",
   "d6a60d08b7": "The size of an angle / is the *turn*, / not the line length. | It is [false]. / B is [acute].",
   "f1fd770691": "*Acute* is less / than a right angle. | It is [false]. / Acute is [less] than a quarter turn.",
-  "995ca3add5": "*Acute* is less / than a right angle. | [A] and [C] are acute."
+  "995ca3add5": "*Acute* is less / than a right angle. | [A] and [C] are acute.",
+  "96153f8488": "Start with the 2 *right angles*. | The shape has 2 right angles, / 1 acute and [1] obtuse angle.",
+  "44a4d56eff": "Look for a square corner / in the letter. | [L]"
  }
 }

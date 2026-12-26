@@ -114,21 +114,21 @@
   "answer": "4/5"
  },
  "youdo-7": {
-  "goal": "We find: the groups of 3, then the blue pens.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Ratio table: 3 red pens, 5 blue pens.",
-   "15 red pens: how many groups of 3? Find 15 ÷ 3.",
-   "Do the same to the blue pens: 5 × the number of groups.",
-   "So there are 15 ÷ 3 = 5 groups and 5 × 5 = 25 blue pens."
+   "1 group: 3 red + 5 blue = 8 pens.",
+   "2 groups: 6 red + 10 blue = 16 pens.",
+   "3 groups: 9 red + 15 blue = 24 pens. 4 groups are 32 pens.",
+   "So there are 3 ways."
   ],
-  "why": "Each group keeps the same ratio. Both rows change in the same way.",
+  "why": "Every group has the same ratio.",
   "say": [
-   "For every 3 red, 5 blue.",
-   "Find the groups of 3.",
-   "Do the same to the blue.",
-   "5 groups, 25 blue pens."
+   "1 group is 3 red",
+   "and 5 blue.",
+   "3 red and 5 blue"
   ],
-  "answer": "5 groups; 25 blue pens"
+  "answer": "3 red and 5 blue · 6 red and 10 blue · 9 red and 15 blue. 12 red and 20 blue make 32. That is too many.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 red and 5 blue"]}]], "write": [{"k": "eq", "rows": ["3 red and 5 blue"]}, {"k": "eq", "rows": ["3 red and 5 blue"]}, {"k": "eq", "rows": ["3 red and 5 blue"]}, {"k": "eq", "rows": ["3 red and 5 blue", "6 red and 10 blue", "9 red and 15 blue"]}]}
  },
  "wedo-2": {
   "goal": "We decide: is 2 : 3 the same as 3 : 2?",
@@ -578,5 +578,23 @@
   ],
   "answer": "False. 4 : 1 is not the same as 1 : 4; the order matters.",
   "keep": [-1, {"k": "gk", "p": [["cu", [[4, "r"], [1, "b"]], {"per": 11}], ["t", "4 : 1 → 4 red for every 1 blue", "k", 26]]}, {"k": "gk", "p": [["cu", [[4, "r"], [1, "b"]], {"per": 11}], ["cu", [[1, "r"], [4, "b"]], {"per": 11}], ["t", "1 : 4 → 1 red for every 4 blue", "k", 26]]}, [{"k": "gk", "p": [["cu", [[4, "r"], [1, "b"]], {"per": 11}], ["cu", [[1, "r"], [4, "b"]], {"per": 11}]]}, {"k": "eq", "rows": ["4 : 1 ≠ 1 : 4"]}, {"k": "cards", "items": ["True", "False"]}], [{"k": "gk", "p": [["cu", [[4, "r"], [1, "b"]], {"per": 11}], ["cu", [[1, "r"], [4, "b"]], {"per": 11}]]}, {"k": "cards", "items": ["True", "False"], "now": [1]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Color 5 red.",
+   "9 − 5 = 4 blue. 5 is more than 4.",
+   "red : blue is 5 : 4.",
+   "So blue : red is 4 : 5."
+  ],
+  "why": "The order of the words is the order of the numbers.",
+  "say": [
+   "The first word goes",
+   "with the first number.",
+   "red : blue = 5 :",
+   "4 blue : red = 4 : 5"
+  ],
+  "answer": "Red : blue = 5 : 4 blue : red = 4 : 5 · red : blue = 7 : 2 blue : red = 2 : 7. Also 6 : 3 and 8 : 1.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["red : blue = 5 : ? blue : red = ? : 5"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["red : blue = 5 : ? blue : red = ? : 5"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M28 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M82 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M136 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M190 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M244 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M28 147a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M82 147a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M136 147a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M190 147a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M354 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M408 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M462 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M516 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M570 83a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M354 147a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M408 147a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M462 147a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M516 147a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"]]}, {"k": "eq", "rows": ["red : blue = 5 : 4 blue : red = 4 : 5", "red : blue = 7 : 2 blue : red = 2 : 7"]}]]}
  }
 }

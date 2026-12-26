@@ -25,6 +25,8 @@
   "bd16601692": "Prerequisite first: point to the ones digit, 1. Ask, can I take 3 ones from 1?",
   "754ed69499": "Fewer: check 238 − 7 only. Give the fact: 8 − 7 = 1.",
   "3d179daeed": "Give the split: 5 is 1 and 4 is written. Student does 341 − 1 first.",
-  "4f4468fb4f": "Give the split: 7 is 3 and 4 is written. Student does 43 − 3 first."
+  "4f4468fb4f": "Give the split: 7 is 3 and 4 is written. Student does 43 − 3 first.",
+  "2dc19c33ab": "Give the first number. The student finds the rest, then tries a different first number.",
+  "daa0a60269": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

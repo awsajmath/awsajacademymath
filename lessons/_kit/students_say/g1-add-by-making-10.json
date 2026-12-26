@@ -27,6 +27,8 @@
   "560e4c8161": "7 needs 3 / to *make 10*. / 8 is 3 and 5. | 7 + 8 = 10 + [5]. / I circle [False], / then [True].",
   "1de7e6c35b": "*Make 10* first. / Then add the rest. | 8 + [2] = 10. / 10 + [5] = [15].",
   "de81e4378b": "9 needs 1 to *make 10*. | 9 + 6 is the same as / 10 + [5].",
-  "7ac74d0d35": "*Fill the frame* first. / Then add the rest. | 7 + [3] = 10. / 10 + [3] = [13]."
+  "7ac74d0d35": "*Fill the frame* first. / Then add the rest. | 7 + [3] = 10. / 10 + [3] = [13].",
+  "8a720502ad": "Pick 9. / How many more do you need? | [9] + [5] / is the same as 10 + 4",
+  "7a822682cb": "*Make 10* first. / Then add some more. | 8 + [4] = [12]"
  }
 }

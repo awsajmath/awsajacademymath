@@ -48,6 +48,8 @@
   "6f3cc91db4": "I *count on* / from 65 to 100. | 65 to 70 is [5]. / 70 to 100 is [30]. / The change is [35] dh.",
   "a8d607e637": "15 and [85] / *make 100*. | The change is [85] dh. / It is [false].",
   "8d67ce15ed": "QR 1 is 100 dh. / 80 and [20] *make 100*. | 100 − 80 = [20] / The change is [20] dh.",
-  "4bb35bdb01": "30 and [70] / *make 100*. | 100 − 30 = [70]. / The change is [70] dh."
+  "4bb35bdb01": "30 and [70] / *make 100*. | 100 − 30 = [70]. / The change is [70] dh.",
+  "5481de3320": "Pick a price. / Count on to 100. | 100 dh − [30] dh / = [70] dh",
+  "6ec7ee9f1c": "First find how much you spend. | Prices: [35] dh and [25] dh"
  }
 }

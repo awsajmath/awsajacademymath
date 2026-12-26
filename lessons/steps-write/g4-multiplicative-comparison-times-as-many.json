@@ -263,20 +263,22 @@
   "seePics": [-1, -1, [{"k": "bar", "rows": [{"parts": [[4, "4", "r"]]}, {"n": [6, 4, "4", "b"], "under": [[0, 5, "24"]]}]}, {"k": "eq", "rows": [["big = times × small"], "24 = ? × ?"], "size": 32}], [{"k": "bar", "rows": [{"parts": [[4, "4", "r"]]}, {"n": [6, 4, "4", "b"], "under": [[0, 5, "24"]]}]}, {"k": "eq", "rows": ["24 = ? × 4"]}]]
  },
  "youdo-7": {
-  "goal": "We find: both missing numbers for 56.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Draw a long bar for 56.",
-   "How many bars of 8 fit in 56? 56 = ? × 8.",
-   "How many bars of 7 fit in 56? 56 = ? × 7.",
-   "So 56 is 7 times as many as 8, and 56 is 8 times as many as 7."
+   "I need 2 numbers that multiply to make 36.",
+   "4 × 9 = 36.",
+   "That is 4 groups of 9.",
+   "So 36 is 4 times as many as 9."
   ],
-  "why": "One fact gives both answers: 56 = 7 × 8.",
+  "why": "Times as many means multiply.",
   "say": [
-   "56 is 7 bars of 8.",
-   "56 is 8 bars of 7.",
-   "56 = 7 × 8."
+   "Find 2 numbers",
+   "that multiply to make 36.",
+   "36 is 4 times",
+   "as many as 9."
   ],
-  "answer": "56 is 7 times as many as 8. 56 is 8 times as many as 7, because 56 = 7 × 8."
+  "answer": "36 is 4 times as many as 9 · 36 is 9 times as many as 4 · 36 is 6 times as many as 6. Also 2 and 18, or 3 and 12, in any order.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["36 is ? times as many as ?."]}]], "write": [{"k": "eq", "rows": ["36 is ? times as many as ?."]}, {"k": "eq", "rows": ["36 is 4 times as many as 9."]}, {"k": "eq", "rows": ["36 is 4 times as many as 9."]}, {"k": "eq", "rows": ["36 is 4 times as many as 9.", "36 is 9 times as many as 4.", "36 is 6 times as many as 6."]}]}
  },
  "ido-0": {
   "goal": "We find: the equation and the sentence for 12 and 3.",
@@ -490,5 +492,23 @@
   "answer": "B. 24 = 3 × 8. A shows 3 more, not 3 times as many.",
   "pic": {"fp": "1habvxb", "make": [["Make A. Put down 1 row of 8 counters. Then put down 8 counters and 3 more.", {"k": "gk", "p": [["col", ["cu", [[8, "o"]], {"per": 11}], ["cu", [[8, "b"], [3, "g"]], {"per": 11}]]]}], ["Now make B. Put down 1 row of 8. Then put down 3 rows of 8.", {"k": "gk", "p": [["col", ["cu", [[8, "o"]], {"per": 11}], ["cu", [[24, "b"]], {"per": 8}]]]}], ["Look at A and B. Which one has only rows of 8? Point to it.", {"k": "gk", "p": [["row", ["col", ["t", "A", "b"], ["cu", [[8, "o"]], {"per": 11}], ["cu", [[8, "b"], [3, "g"]], {"per": 11}]], ["col", ["t", "B", "b"], ["cu", [[8, "o"]], {"per": 8}], ["cu", [[24, "b"]], {"per": 8}]]]]}]], "see": [["Look at the bars. The top bar is 8 in A and in B.", {"k": "own", "marks": [["ring", 16, 44, 58, 60], ["ring", 237, 44, 58, 60]]}], ["3 times as many as 8 means 3 copies of 8. Look at the long bar in B. How many 8s?", {"k": "own", "marks": [["ring", 237, 114, 158, 60]]}], ["There are 3 copies of 8 in B. Now look at the long bar in A. How many 8s?", {"k": "own", "marks": [["path", "M241,118 H391 V170 H241 Z M291,118 V170 M341,118 V170", "r"], ["ring", 16, 114, 108, 60]]}], ["A has 1 copy of 8 and 3 more. 3 more is not a copy of 8.", {"k": "own", "marks": [["path", "M20,118 H70 V170 H20 Z", "r"], ["path", "M73,118 H120 V170 H73 Z", "o"]]}], ["So circle A or B: which one has 3 copies of 8? Then write the equation for 24.", [{"k": "own", "marks": [], "h": 170}, {"k": "cards", "items": ["A", "B"]}]]]},
   "ask": "Which bars show “24 is 3 times as many as 8”? {A|*B} // [24] = [3] × [8]"
+ },
+ "youdo-9": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Color 4 squares in Row A.",
+   "Row B needs 3 groups of 4.",
+   "3 × 4 = 12. Color 12 squares.",
+   "So 12 = 3 × 4."
+  ],
+  "why": "3 times as many means 3 equal groups.",
+  "say": [
+   "Color Row A.",
+   "Then color it 3 times",
+   "Row B 12",
+   "= 3 × Row A 4"
+  ],
+  "answer": "Row B 12 = 3 × Row A 4. Row A can have 1, 2, 3, 4 or 5 squares.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Row B ? = 3 × Row A 4"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Row B ? = 3 × Row A 4"]}], [{"k": "own"}, {"k": "eq", "rows": ["Row B ? = 3 × Row A 4"]}], {"k": "own"}, [{"k": "own", "marks": [["fill", 106, 3, 35, 35, "r"], ["fill", 141, 3, 35, 35, "r"], ["fill", 176, 3, 35, 35, "r"], ["fill", 211, 3, 35, 35, "r"], ["fill", 106, 73, 35, 35, "b"], ["fill", 141, 73, 35, 35, "b"], ["fill", 176, 73, 35, 35, "b"], ["fill", 211, 73, 35, 35, "b"], ["fill", 246, 73, 35, 35, "b"], ["fill", 281, 73, 35, 35, "b"], ["fill", 316, 73, 35, 35, "b"], ["fill", 351, 73, 35, 35, "b"], ["fill", 386, 73, 35, 35, "b"], ["fill", 421, 73, 35, 35, "b"], ["fill", 456, 73, 35, 35, "b"], ["fill", 491, 73, 35, 35, "b"], ["line", 246, 73, 246, 108, "k"], ["line", 386, 73, 386, 108, "k"]]}, {"k": "eq", "rows": ["Row B 12 = 3 × Row A 4"]}]]}
  }
 }

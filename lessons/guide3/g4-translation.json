@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "Where is the new point in problem 1?",
+   "say": "Left takes away from right. Up takes away from down.",
+   "ask": "How much more must A move after move 1?",
    "look_for": {
-    "right": "2 right; 2 down",
-    "mistake": "1: marks the point 1 square up, not 1 square down."
+    "right": "1 right, 1 down. Then 2 right, 1 down · 5 right, 3 down. Then 2 left, 1 up. Many ways. Check: the moves end 3 right and 2 down.",
+    "mistake": "Adds the left move and does not take it away."
    }
   },
   {
@@ -204,7 +204,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "Where is the new point in problem 1?",
    "look_for": {
-    "right": "1: the point 3 right and 1 down from A · 2: each vertex 4 squares left · 3: 5 · 4: each vertex 3 right and 2 up · 5: 2 left; 3 down · 6: B and D (C is flipped) · 7: 2 right; 2 down · 8: 3 left; 2 up. Same squares, opposite way.",
+    "right": "1: the point 3 right and 1 down from A · 2: each vertex 4 squares left · 3: 5 · 4: each vertex 3 right and 2 up · 5: 2 left; 3 down · 6: B and D (C is flipped) · 7: 1 right, 1 down. Then 2 right, 1 down · 5 right, 3 down. Then 2 left, 1 up. Many ways. Check: the moves end 3 right and 2 down. · 8: 3 left; 2 up. Same squares, opposite way.",
     "mistake": "1: marks the point 1 square up, not 1 square down."
    }
   },
@@ -237,6 +237,15 @@
   },
   {
    "n": 27,
+   "say": "Move 1 vertex at a time.",
+   "ask": "Where does your first vertex go?",
+   "look_for": {
+    "right": "6 squares right and 2 squares down. Check every vertex. Each one moves the same squares.",
+    "mistake": "Counts the space between the shapes, not vertex to vertex."
+   }
+  },
+  {
+   "n": 28,
    "say": "Count from the same vertex on A and B.",
    "ask": "How far, and which way?",
    "look_for": {

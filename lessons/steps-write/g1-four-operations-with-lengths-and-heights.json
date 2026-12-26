@@ -274,24 +274,22 @@
   "makePics": [{"k": "shape", "shapes": [{"p": [[0, 0], [15, 0], [15, 2.142857142857143], [0, 2.142857142857143]], "t": "15 cm", "c": "r"}, {"p": [[0, 0], [9, 0], [9, 2.142857142857143], [0, 2.142857142857143]], "t": "9 cm", "c": "b"}]}, {"k": "bar", "rows": [{"parts": [[15, "15 cm", "r"]]}, {"parts": [[9, "9 cm", "b"]]}]}, {"k": "bar", "rows": [{"parts": [[15, "15 cm", "r"]]}, {"parts": [[9, "9 cm", "b"], [6, "?", "y", "d"]]}]}]
  },
  "youdo-7": {
-  "goal": "We find: how long the other ribbon is.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Change 1 m to cm: 1 m = 100 cm.",
-   "Draw a bar. The whole is 100 cm. One part is 38 cm.",
-   "Find the other part: 100 − 38.",
-   "100 is 9 tens and 10 ones.",
-   "Ones: 10 − 8 = 2. Tens: 9 − 3 = 6.",
-   "So the other ribbon is 62 cm."
+   "Pick a cube of 5 cm.",
+   "Count: 5, 10, 15, 20.",
+   "That is 4 cubes.",
+   "So 4 cubes of 5 cm make 20 cm."
   ],
-  "why": "The whole take away one part gives the other part. Check: 38 + 62 = 100.",
+  "why": "Equal cubes make equal jumps.",
   "say": [
-   "1 m is 100 cm.",
-   "100 − 38 = 62.",
-   "It is 62 cm."
+   "Pick a cube.",
+   "Count on to 20.",
+   "4 cubes of 5 cm",
+   "= 20 cm"
   ],
-  "answer": "1 m = 100 cm. 100 − 38 = 62 cm.",
-  "keep": [0, {"k": "bar", "rows": [{"parts": [[38, "38 cm", "b"], [62, "", "y", "d"]], "top": "100 cm"}]}, 1, {"k": "col", "op": "−", "rows": ["100", "38"], "ans": "_??", "heads": true, "ex": {"0": "10", "1": "9", "2": "0"}}, {"k": "col", "op": "−", "rows": ["100", "38"], "ans": "_??", "heads": true, "hi": [0, 1], "ex": {"0": "10", "1": "9", "2": "0"}}, {"k": "bar", "rows": [{"parts": [[38, "38 cm", "b"], [62, "62 cm", "y"]], "top": "100 cm"}]}],
-  "seePics": [{"k": "bar", "rows": [{"parts": [[1, "1 m", "b"]], "lab": "m"}, {"parts": [[1, "100 cm", "g"]], "lab": "cm"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[38, "38 cm", "b"], [62, "?", "y", "d"]], "top": "100 cm"}]}, {"k": "col", "op": "−", "rows": ["100", "38"], "ans": "_??", "heads": true, "ex": {"0": "10", "1": "9", "2": "0"}}, {"k": "eq", "rows": ["100 cm − 38 cm = ? cm"]}]
+  "answer": "4 cubes of 5 cm = 20 cm · 10 cubes of 2 cm = 20 cm. 2 cubes of 10 cm also works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? cubes of 5 cm = 20 cm"]}]], "write": [{"k": "eq", "rows": ["? cubes of 5 cm = 20 cm"]}, {"k": "eq", "rows": ["? cubes of 5 cm = 20 cm"]}, {"k": "eq", "rows": ["4 cubes of 5 cm = 20 cm"]}, {"k": "eq", "rows": ["4 cubes of 5 cm = 20 cm", "10 cubes of 2 cm = 20 cm"]}]}
  },
  "warm-0": {
   "goal": "We find: double 6.",
@@ -389,21 +387,22 @@
   "answer": "True. 5 + 5 + 5 + 5 = 20."
  },
  "youdo-6": {
-  "goal": "We find: the difference between Majid's card and Amal's card.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Majid: half of 12 is 6 cm.",
-   "Amal: 12 + 3 = 15 cm.",
-   "Find the gap: 15 − 6 = 9.",
-   "So the difference is 9 cm."
+   "Pick rope B: 5 cm.",
+   "Double 5 cm = 10 cm. That is rope A.",
+   "10 + 5 = 15.",
+   "So the total length is 15 cm."
   ],
-  "why": "Majid's card is 6 cm and Amal's is 15 cm. 15 − 6 = 9.",
+  "why": "Double means 2 times the same length.",
   "say": [
-   "Majid is 6 cm.",
-   "Amal is 15 cm.",
-   "15 − 6 is 9."
+   "Pick rope B first.",
+   "Then double it.",
+   "A 10 cm + B 5 cm",
+   "= 15 cm"
   ],
-  "answer": "The difference is 9 cm.",
-  "keep": [{"k": "gk", "p": [["bar", [["Dawood", [[6, "6", "k"], [6, "6", "k"]]], ["Majid", [[6, "6 cm", "r"]]]], {}]]}, {"k": "gk", "p": [["bar", [["Dawood", [[12, "12 cm", "k"]]], ["Majid", [[6, "6 cm", "r"]]], ["Amal", [[12, "12", "b"], [3, "3", "b"]]]], {}], ["eq", "12 + 3 = {b:15} cm", 32]]}, {"k": "gk", "p": [["bar", [["Dawood", [[12, "12 cm", "k"]]], ["Majid", [[6, "6 cm", "r"], [9, "?", "e"]]], ["Amal", [[15, "15 cm", "b"]]]], {}], ["eq", "15 − 6 = [?]", 32]]}, {"k": "gk", "p": [["bar", [["Dawood", [[12, "12 cm", "k"]]], ["Majid", [[6, "6 cm", "r"], [9, "9 cm", "g"]]], ["Amal", [[15, "15 cm", "b"]]]], {}], ["eq", "15 − 6 = {b:9} cm", 32]]}]
+  "answer": "A 10 cm + B 5 cm = 15 cm · A 40 cm + B 20 cm = 60 cm. Check: A is 2 times as long as B.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["A ? cm + B 5 cm = ? cm"]}]], "write": [{"k": "eq", "rows": ["A ? cm + B 5 cm = ? cm"]}, {"k": "eq", "rows": ["A 10 cm + B 5 cm = ? cm"]}, {"k": "eq", "rows": ["A 10 cm + B 5 cm = 15 cm"]}, {"k": "eq", "rows": ["A 10 cm + B 5 cm = 15 cm", "A 40 cm + B 20 cm = 60 cm"]}]}
  },
  "youdo-8": {
   "goal": "We find: how tall each block is.",

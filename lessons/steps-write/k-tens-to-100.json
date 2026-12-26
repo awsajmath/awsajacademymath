@@ -469,39 +469,22 @@
   "fill": ["40", "50", "60", "70", "80"]
  },
  "youdo-7": {
-  "goal": "We decide: are there 9 straws?",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Each bundle is 10 straws. Count the bundles in 10s to 80.",
-   "8 bundles is 8 tens.",
-   "Count on the 1 loose straw from 80.",
-   "So circle No. 8 tens and 1 one: 81 straws."
+   "6 darts score 60.",
+   "We need more than 60. Try 7 darts.",
+   "Count in tens: 10, 20, 30, 40, 50, 60, 70.",
+   "So 7 darts score 70."
   ],
-  "why": "Faisal counted each bundle as 1. Each bundle is 10.",
+  "why": "Each dart adds 1 more ten.",
   "say": [
-   "Each bundle is 10.",
-   "Count on the loose straw.",
-   "81 straws. Circle No."
+   "Count in tens.",
+   "Go past 60.",
+   "7 darts.",
+   "Omar scores 70."
   ],
-  "answer": "No. 8 tens and 1 one: 81 straws.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
-  "pic": {
-   "fp": "1yf4edz",
-   "make": [
-    ["Take 1 bundle. How many straws are in it?", {"k": "own", "crop": [-4, -2, 462, 122], "marks": [["fill", 56, 0, 410, 95, "w"], ["t", 24.7, 107, "?", "r", 20]]}],
-    ["There are 10 straws, not 1.", {"k": "own", "crop": [-4, -2, 462, 122], "marks": [["fill", 56, 0, 410, 95, "w"], ["t", 24.7, 107, "10", "b", 20]]}],
-    ["Put down all the bundles. Count in tens.", {"k": "own", "crop": [-4, -2, 462, 122], "marks": [["fill", 436, 0, 24, 95, "w"], ["t", 24.7, 107, "10", "b", 20], ["t", 78.7, 107, "20", "b", 20], ["t", 132.7, 107, "30", "b", 20], ["t", 186.7, 107, "?", "r", 20], ["t", 240.7, 107, "?", "r", 20], ["t", 294.7, 107, "?", "r", 20], ["t", 348.7, 107, "?", "r", 20], ["t", 402.7, 107, "?", "r", 20]]}],
-    ["Put down the loose straw. Count on 1 more.", {"k": "own", "crop": [-4, -2, 462, 122], "marks": [["path", "M436,1 h16 v92 h-16 Z", "b"], ["t", 24.7, 107, "10", "b", 20], ["t", 78.7, 107, "20", "b", 20], ["t", 132.7, 107, "30", "b", 20], ["t", 186.7, 107, "?", "r", 20], ["t", 240.7, 107, "?", "r", 20], ["t", 294.7, 107, "?", "r", 20], ["t", 348.7, 107, "?", "r", 20], ["t", 402.7, 107, "?", "r", 20], ["t", 440, 107, "+ 1", "b", 18]]}]
-   ],
-   "see": [
-    ["Look at the straws. Faisal says there are 9.", {"k": "own"}],
-    ["Faisal counts each thing as 1. Look at 1 bundle. Is it 1 straw?", {"k": "own", "crop": [-4, -2, 462, 122], "marks": [["path", "M1,1 h48 v92 h-48 Z", "b"], ["t", 24.7, 107, "?", "r", 20]]}],
-    ["No. 1 bundle is 10 straws.", {"k": "own", "crop": [-4, -2, 462, 122], "marks": [["path", "M1,1 h48 v92 h-48 Z", "b"], ["t", 24.7, 107, "10", "b", 20]]}],
-    ["Count the bundles in tens.", [{"k": "own", "h": 150, "crop": [-4, -2, 462, 122], "marks": [["t", 24.7, 107, "10", "b", 20], ["t", 78.7, 107, "20", "b", 20], ["t", 132.7, 107, "30", "b", 20], ["t", 186.7, 107, "?", "r", 20], ["t", 240.7, 107, "?", "r", 20], ["t", 294.7, 107, "?", "r", 20], ["t", 348.7, 107, "?", "r", 20], ["t", 402.7, 107, "?", "r", 20]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"]]}]],
-    ["Then count on the loose straw. It is 1 more.", {"k": "own", "crop": [-4, -2, 462, 122], "marks": [["path", "M436,1 h16 v92 h-16 Z", "b"], ["t", 24.7, 107, "10", "b", 20], ["t", 78.7, 107, "20", "b", 20], ["t", 132.7, 107, "30", "b", 20], ["t", 186.7, 107, "?", "r", 20], ["t", 240.7, 107, "?", "r", 20], ["t", 294.7, 107, "?", "r", 20], ["t", 348.7, 107, "?", "r", 20], ["t", 402.7, 107, "?", "r", 20], ["t", 440, 107, "+ 1", "b", 18]]}],
-    ["So write how many straws. Circle Yes or No.", [{"k": "own", "h": 140}, {"k": "gk", "p": [["eq", "[?] straws", 36], ["opt", ["Yes", "No"]]]}]]
-   ]
-  },
-  "fill": ["81"]
+  "answer": "7 darts. Omar scores 70 · 9 darts. Omar scores 90. 8 darts score 80. 10 darts score 100.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? darts. Omar scores ?."]}]], "write": [{"k": "eq", "rows": ["? darts. Omar scores ?."]}, {"k": "eq", "rows": ["7 darts. Omar scores ?."]}, {"k": "eq", "rows": ["7 darts. Omar scores 70."]}, {"k": "eq", "rows": ["7 darts. Omar scores 70.", "9 darts. Omar scores 90."]}]}
  },
  "youdo-8": {
   "goal": "We find: Rami's score.",
@@ -635,5 +618,22 @@
   ],
   "answer": "9 tens = 90.",
   "pic": {"fp": "1h0o5t0", "make": [["Take 1 ten rod. How many cubes long is it?", {"k": "own", "crop": [-4, -2, 220, 196], "marks": [["fill", 0, 24, 168, 171, "w"], ["t", 184, 12, "?", "r", 17]]}], ["It is 10 cubes long. It is 1 ten.", {"k": "own", "crop": [-4, -2, 220, 196], "marks": [["fill", 0, 24, 168, 171, "w"], ["t", 184, 12, "10", "b", 17]]}], ["Put 1 more rod. Count in tens. How many now?", {"k": "own", "crop": [-4, -2, 220, 196], "marks": [["fill", 0, 45, 168, 150, "w"], ["t", 184, 12, "10", "b", 17], ["t", 184, 33, "?", "r", 17]]}], ["There are 20. Put down all 9 rods. Count in tens.", {"k": "own", "crop": [-4, -2, 220, 196], "marks": [["t", 184, 12, "10", "b", 17], ["t", 184, 33, "20", "b", 17], ["t", 184, 180, "?", "r", 17]]}]], "see": [["Look at the rods.", {"k": "own", "crop": [-4, -2, 220, 196]}], ["Look at 1 rod. How many in it?", {"k": "own", "crop": [-4, -2, 220, 196], "marks": [["path", "M1,1.5 h166 v21 h-166 Z", "b"], ["t", 184, 12, "?", "r", 17]]}], ["There are 10. 1 rod is 1 ten.", {"k": "own", "crop": [-4, -2, 220, 196], "marks": [["path", "M1,1.5 h166 v21 h-166 Z", "b"], ["t", 184, 12, "10", "b", 17]]}], ["2 rods: 10 and 10 more. How many?", [{"k": "own", "h": 250, "crop": [-4, -2, 220, 196], "marks": [["path", "M1,1.5 h166 v21 h-166 Z", "b"], ["path", "M1,22.5 h166 v21 h-166 Z", "b"], ["t", 184, 12, "10", "b", 17]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"]], "ask": [20]}]], ["10 and 10 more is 20.", [{"k": "own", "h": 250, "crop": [-4, -2, 220, 196], "marks": [["path", "M1,1.5 h166 v21 h-166 Z", "b"], ["path", "M1,22.5 h166 v21 h-166 Z", "b"], ["t", 184, 12, "10", "b", 17], ["t", 184, 33, "20", "b", 17]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"]]}]], ["Keep counting in tens. Touch each one.", [{"k": "own", "h": 250, "crop": [-4, -2, 220, 196], "marks": [["t", 184, 12, "10", "b", 17], ["t", 184, 33, "20", "b", 17], ["t", 184, 54, "30", "b", 17], ["t", 184, 180, "?", "r", 17]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"]]}]], ["So count all 9 tens. Write the number.", {"k": "own", "crop": [-4, -2, 220, 196], "marks": [["t", 184, 12, "10", "b", 17], ["t", 184, 33, "20", "b", 17], ["t", 184, 54, "30", "b", 17], ["t", 184, 180, "?", "r", 17]]}]], "write": [{"k": "own", "crop": [-4, -2, 220, 196], "marks": [["path", "M1,1.5 h166 v21 h-166 Z", "b"], ["t", 184, 12, "10", "b", 17]]}, [{"k": "own", "marks": [["t", 188, 12, "10", "b", 18], ["t", 188, 33, "20", "b", 18], ["t", 188, 54, "30", "b", 18], ["t", 188, 75, "40", "b", 18], ["t", 188, 96, "50", "b", 18]], "crop": [-4, -2, 220, 196], "h": 250}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"]], "ask": [90]}], [{"k": "own", "marks": [["t", 188, 12, "10", "b", 18], ["t", 188, 33, "20", "b", 18], ["t", 188, 54, "30", "b", 18], ["t", 188, 75, "40", "b", 18], ["t", 188, 96, "50", "b", 18], ["t", 188, 117, "60", "b", 18], ["t", 188, 138, "70", "b", 18], ["t", 188, 159, "80", "b", 18], ["t", 188, 180, "?", "r", 18]], "crop": [-4, -2, 220, 196], "h": 250}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"], [50, 60, "10"], [60, 70, "10"], [70, 80, "10"]], "ask": [90]}], [{"k": "own", "marks": [["t", 188, 12, "10", "b", 18], ["t", 188, 33, "20", "b", 18], ["t", 188, 54, "30", "b", 18], ["t", 188, 75, "40", "b", 18], ["t", 188, 96, "50", "b", 18], ["t", 188, 117, "60", "b", 18], ["t", 188, 138, "70", "b", 18], ["t", 188, 159, "80", "b", 18], ["t", 188, 180, "90", "b", 18]], "crop": [-4, -2, 220, 196], "h": 250}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"], [50, 60, "10"], [60, 70, "10"], [70, 80, "10"], [80, 90, "10"]]}]]}
+ },
+ "youdo-11": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Count in tens: 10, 20, 30, 40.",
+   "40 is the first one after 35.",
+   "Keep going: 50, 60, 70. 80 is more than 75.",
+   "So the numbers are 40, 50, 60 and 70."
+  ],
+  "why": "Multiples of 10 are full tens with 0 ones.",
+  "say": [
+   "Count in tens.",
+   "Start after 35.",
+   "40, 50, 60, 70"
+  ],
+  "answer": "40, 50, 60, 70. 40, 50, 60 and 70. Any order is right.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["40, ?, ?, ?"]}]], "write": [{"k": "eq", "rows": ["40, ?, ?, ?"]}, {"k": "eq", "rows": ["40, ?, ?, ?"]}, {"k": "eq", "rows": ["40, 50, 60, 70"]}, {"k": "eq", "rows": ["40, 50, 60, 70"]}]}
  }
 }

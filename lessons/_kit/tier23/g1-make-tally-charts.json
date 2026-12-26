@@ -28,6 +28,8 @@
   "771c94874e": "Give the first step: the 2 gates are 5, 10 is written. Student counts on 1.",
   "49453b48f9": "Give the first step: the gate is 5 is written. Student counts on the 4 marks.",
   "e51dfbeda0": "Give the first step: the 2 gates are 5, 10 is written. Student counts on 1.",
-  "debcc4bd16": "Smaller: 1 gate and 2 marks first (7). Then 3 gates and 2 marks."
+  "debcc4bd16": "Smaller: 1 gate and 2 marks first (7). Then 3 gates and 2 marks.",
+  "07b1040b12": "Give the first number. The student finds the rest, then tries a different first number.",
+  "76b8bb51ed": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

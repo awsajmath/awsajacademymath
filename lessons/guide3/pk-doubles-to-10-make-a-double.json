@@ -16,10 +16,11 @@
   {"n": 14, "say": "Split 8 into 2 equal parts.", "ask": "What are the 2 parts?", "look_for": {"right": "4 and 4. Double 4 is 8.", "mistake": "Splits 8 into 5 and 3."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "How many are in the top row?", "look_for": {"right": "2 dots drawn in the bottom row: double 2 is 4", "mistake": "Draws a different number in the bottom row."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "How many are in the top row?", "look_for": {"right": "3 dots drawn in the bottom row: double 3 is 6", "mistake": "Draws a different number in the bottom row."}},
-  {"n": 17, "say": "Let's check our answers.", "ask": "What is double 3?", "look_for": {"right": "1: 2 dots drawn: double 2 is 4 · 2: 3 dots drawn: double 3 is 6", "mistake": "Fills the whole bottom row."}},
-  {"n": 18, "say": "Show double 3 on the ten frame.", "ask": "What is double 3?", "look_for": {"right": "3 and 3: double 3 is 6.", "mistake": "Puts 3 and 2: stops before the rows match."}},
-  {"n": 19, "say": "Draw the same in the bottom row.", "ask": "What is double 4?", "look_for": {"right": "4 dots drawn in the bottom row: double 4 is 8.", "mistake": "Fills the whole bottom row."}},
-  {"n": 20, "say": "Draw the same spots on the other wing.", "ask": "What is double 3?", "look_for": {"right": "3 spots drawn: double 3 is 6.", "mistake": "Draws spots on the same wing."}},
-  {"n": 21, "say": "Draw the same dots on the other side.", "ask": "What is double 4?", "look_for": {"right": "4 dots on the empty side: double 4 is 8.", "mistake": "Draws 5 dots: counts one dot twice."}},
-  {"n": 22, "say": "Draw 2 equal groups that make 6.", "ask": "How many in each group?", "look_for": {"right": "3 and 3: double 3 is 6.", "mistake": "Draws 4 and 2: not equal."}}
+  {"n": 17, "say": "Draw 1, 2, 3, 4 or 5 on each wing.", "ask": "Do both wings have the same number?", "look_for": {"right": "Double 2 is 4 and double 5 is 10. Double 1 is 2. Double 3 is 6. Double 4 is 8.", "mistake": "Makes the 2 wings different, not the 2 ladybugs."}},
+  {"n": 18, "say": "Let's check our answers.", "ask": "What is double 3?", "look_for": {"right": "1: 2 dots drawn: double 2 is 4 · 2: 3 dots drawn: double 3 is 6 · 3: Double 2 is 4 and double 5 is 10. Double 1 is 2. Double 3 is 6. Double 4 is 8.", "mistake": "Fills the whole bottom row."}},
+  {"n": 19, "say": "Show double 3 on the ten frame.", "ask": "What is double 3?", "look_for": {"right": "3 and 3: double 3 is 6.", "mistake": "Puts 3 and 2: stops before the rows match."}},
+  {"n": 20, "say": "Draw the same in the bottom row.", "ask": "What is double 4?", "look_for": {"right": "4 dots drawn in the bottom row: double 4 is 8.", "mistake": "Fills the whole bottom row."}},
+  {"n": 21, "say": "Draw the same spots on the other wing.", "ask": "What is double 3?", "look_for": {"right": "3 spots drawn: double 3 is 6.", "mistake": "Draws spots on the same wing."}},
+  {"n": 22, "say": "Draw the same dots on the other side.", "ask": "What is double 4?", "look_for": {"right": "4 dots on the empty side: double 4 is 8.", "mistake": "Draws 5 dots: counts one dot twice."}},
+  {"n": 23, "say": "Draw the dates. You can use up to 10.", "ask": "How many dates do they have in all?", "look_for": {"right": "Double 4 is 8. It is more than 6. 5 and 5 also works. Double 5 is 10.", "mistake": "Draws 3 each. That is just 6."}}
  ]}

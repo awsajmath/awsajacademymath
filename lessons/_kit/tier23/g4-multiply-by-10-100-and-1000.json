@@ -28,6 +28,8 @@
   "ec14ab26fa": "Give the first step: the 8 is written in the hundreds. Student moves the 3 and writes the 0.",
   "9b95e6cc68": "Give the first step: the 2 is written in the ten thousands. Student moves the 0 and the 4.",
   "2bb2149c1d": "Smaller: 45 × 10 = 450 first. Then 145 × 10.",
-  "4d2f45bf7e": "Fewer: do 9 × 10 and 9 × 100 first. Then 9 × 1,000."
+  "4d2f45bf7e": "Fewer: do 9 × 10 and 9 × 100 first. Then 9 × 1,000.",
+  "01aabaf7d9": "Give the first number. The student finds the rest, then tries a different first number.",
+  "64ec34612f": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

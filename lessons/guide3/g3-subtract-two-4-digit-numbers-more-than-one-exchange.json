@@ -18,10 +18,11 @@
   {"n": 16, "say": "In this problem we subtract 712 − 398.", "ask": "What is 712 − 398?", "look_for": {"right": "314", "mistake": "Lining up 398 on the left."}},
   {"n": 17, "say": "In this problem we subtract 654 − 178 with counters.", "ask": "What is 654 − 178?", "look_for": {"right": "476", "mistake": "Writes 486 (forgets the tens is 4)."}},
   {"n": 18, "say": "In this problem we subtract 502 − 263 on the grid.", "ask": "What is 502 − 263?", "look_for": {"right": "239", "mistake": "Writes 361 (smaller from bigger)."}},
-  {"n": 19, "say": "In this problem we find the juice left in the pitcher.", "ask": "How much juice is left in the pitcher?", "look_for": {"right": "384 ml (258 + 258 = 516; 900 − 516 = 384)", "mistake": "Doing only 900 − 258."}},
-  {"n": 20, "say": "Let's check your answers.", "ask": "How did you find the juice left?", "look_for": {"right": "1: 289 · 2: 314 · 3: 476 · 4: 239 · 5: 384 ml", "mistake": "Writes 642 ml for 5: takes away only 1 glass."}},
+  {"n": 19, "say": "We exchange 1 ten. Then we exchange 1 hundred.", "ask": "Can you take 8 ones from 3 ones?", "look_for": {"right": "523 − 268 = 255. Check with adding: 255 + 268 = 523.", "mistake": "Exchanges only 1 time."}},
+  {"n": 20, "say": "Let's check your answers.", "ask": "How did you find the juice left?", "look_for": {"right": "1: 289 · 2: 314 · 3: 476 · 4: 239 · 5: 523 − 268 = 255. Check with adding: 255 + 268 = 523.", "mistake": "Writes 642 ml for 5: takes away only 1 glass."}},
   {"n": 21, "say": "Do the exit ticket on your own.", "ask": "What is 634 − 275?", "look_for": {"right": "1: 359 · 2: 574", "mistake": "Writes 626 for 702 − 128: takes 2 from 8."}},
   {"n": 22, "say": "Start with the ones: 0 is not enough to take 6.", "ask": "What is 910 − 456?", "look_for": {"right": "454", "mistake": "Writes 546: takes the smaller digit from the bigger."}},
   {"n": 23, "say": "Work out 803 − 447, then circle it.", "ask": "Which answer is right?", "look_for": {"right": "b) 356", "mistake": "Picks a) 444: takes the smaller digit from the bigger."}},
-  {"n": 24, "say": "Check each subtraction with addition.", "ask": "What is 401 − 276?", "look_for": {"right": "True, False (125), True", "mistake": "Circles True for 401 − 276 = 135: forgets the 10 tens became 9."}}
+  {"n": 24, "say": "Check each subtraction with addition.", "ask": "What is 401 − 276?", "look_for": {"right": "True, False (125), True", "mistake": "Circles True for 401 − 276 = 135: forgets the 10 tens became 9."}},
+  {"n": 25, "say": "600 has no tens and no ones. Exchange a hundred first.", "ask": "What is 600 − 400?", "look_for": {"right": "600 − 365 = 235 · 600 − 381 = 219. Any number from 351 to 399, but not 360, 370...", "mistake": "Takes 0 from 6 and 0 from 5, with no exchange."}}
  ]}

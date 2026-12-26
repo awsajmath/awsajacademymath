@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Use the fact 16,853 + 23,671 = 40,524.",
-   "ask": "What is 16,953 + 23,671?",
+   "say": "520 is 10 less, so the other part is 10 more.",
+   "ask": "How much less is 520 than 530?",
    "look_for": {
-    "right": "40,624 (16,953 is 100 more, so the total is 100 more)",
-    "mistake": "Writes 40,534: adds 10 more, not 100 more."
+    "right": "520 + 251 > 530 + 240 · 520 + 300 > 530 + 240 · 520 + 275 > 530 + 240. Any number greater than 250 works.",
+    "mistake": "Writes 241, but 520 is also smaller."
    }
   },
   {
@@ -195,7 +195,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: < · 2: = · 3: > · 4: b) 563 + 127 · 5: < · 6: 5,618 − 1,257, 5,619 − 3,257 and 6,618 − 3,257 · 7: 40,624 (16,953 is 100 more, so the total is 100 more)",
+    "right": "1: < · 2: = · 3: > · 4: b) 563 + 127 · 5: < · 6: 5,618 − 1,257, 5,619 − 3,257 and 6,618 − 3,257 · 7: 520 + 251 > 530 + 240 · 520 + 300 > 530 + 240 · 520 + 275 > 530 + 240. Any number greater than 250 works.",
     "mistake": "Thinks taking away more leaves more."
    }
   },
@@ -233,6 +233,15 @@
    "look_for": {
     "right": "False. 437 is more taken away, so less is left: 2,168 − 437 is less.",
     "mistake": "Agrees with Amna: thinks taking away more leaves more."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Take away more, and less is left.",
+   "ask": "Which card leaves the most?",
+   "look_for": {
+    "right": "900 − 350 < 900 − 250 · 900 − 450 < 900 − 250 · 900 − 450 < 900 − 350. These are the only 3 ways. The first card is greater.",
+    "mistake": "Thinks taking away more gives a greater answer."
    }
   }
  ]

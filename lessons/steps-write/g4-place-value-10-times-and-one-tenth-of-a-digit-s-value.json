@@ -420,36 +420,21 @@
   }
  },
  "youdo-11": {
-  "goal": "We find: how many times 700 is 7,000.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "The 7 in 700 is 7 hundreds.",
-   "The 7 in 7,000 is 7 thousands.",
-   "The 7 is 1 place to the left.",
-   "So 7,000 = 10 × 700. 7,000 is 10 times 700."
+   "10 times 500 is 5,000.",
+   "So 5,000 ÷ 500 = 10.",
+   "10 times 50 is 500. 10 times 5 is 50.",
+   "So there are 3 ways."
   ],
-  "why": "10 hundreds make 1 thousand. One place to the left is 10 times as much.",
+  "why": "Each place is worth 10 times the place on its right.",
   "say": [
-   "Same digit, different place.",
-   "1 place to the left.",
-   "It is 10 times as much."
+   "Look for a number",
+   "that is 10 times another.",
+   "5,000 ÷ 500 = 10"
   ],
-  "answer": "7,000 is 10 times 700.",
-  "pic": {
-   "fp": "19ecbws",
-   "make": [
-    ["Put 7 counters in the hundreds. This is 700.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 7}]}],
-    ["Put 7 counters in the thousands under them. This is 7,000.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 7}, {"Th": 7}]}],
-    ["Look at 1 thousand. Make it from hundreds. How many hundreds do you need?", {"k": "bar", "rows": [{"top": "1,000", "parts": [[1, "100", "b"], [1, "100", "b"], [8, "?", "w", "d"]]}]}],
-    ["Do this with all 7 thousands. How many times 700 is 7,000?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 7}, {"Th": 7}]}, {"k": "eq", "rows": ["7,000 = ? × 700"]}]]
-   ],
-   "see": [
-    ["Look at the 7 in the thousands place. Look at the 7 in the hundreds place.", {"k": "own", "marks": [["ring", 90, 54, 74, 66], ["ring", 172, 54, 74, 66]]}],
-    ["The 7 in the hundreds is 700. How many places left is the 7 in 7,000?", {"k": "own", "marks": [["ring", 90, 54, 74, 66], ["ring", 172, 54, 74, 66], ["arrow", 205, 134, 131, 134, "r"], ["t", 168, 158, "?", "r", 20]], "crop": [0, 0, 420, 176]}],
-    ["It is 1 place to the left, in the thousands.", {"k": "own", "marks": [["ring", 90, 54, 74, 66], ["ring", 172, 54, 74, 66], ["arrow", 205, 134, 131, 134, "r"], ["t", 168, 158, "1 place", "r", 22]], "crop": [0, 0, 420, 176]}],
-    ["Now put 700 under 7,000. We drew 2. How many fit?", [{"k": "own", "marks": [["ring", 90, 54, 74, 66], ["ring", 172, 54, 74, 66]], "h": 130}, {"k": "bar", "rows": [{"parts": [[10, "7,000", "o"]]}, {"parts": [[1, "700", "g"], [1, "700", "g"], [8, "?", "w", "d"]]}]}]],
-    ["So write how many times 700 fits into 7,000.", [{"k": "own", "marks": [["ring", 90, 54, 74, 66], ["ring", 172, 54, 74, 66]], "h": 130}, {"k": "eq", "rows": ["7,000 = ? × 700"]}]]
-   ]
-  }
+  "answer": "5,000 ÷ 500 = 10 · 500 ÷ 50 = 10 · 50 ÷ 5 = 10. These are the only 3 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["5,000 ÷ 500 = 10", "500 ÷ 50 = 10", "50 ÷ 5 = 10"]}]]}
  },
  "ido-2": {
   "goal": "We find: 700 ÷ 70.",
@@ -789,5 +774,23 @@
   ],
   "answer": "900 is 10 times 90. 500 ÷ 10 = 50.",
   "keep": [{"k": "pv", "cols": "H T O", "rows": ["900", "90"], "ring": [[0, "H"], [1, "T"]]}, [{"k": "pv", "cols": "H T O", "rows": ["900", "90"], "ring": [[0, "H"], [1, "T"]], "hl": ["H", "T"]}, {"k": "eq", "rows": ["90 × 10 = 900"]}], [{"k": "pv", "cols": "H T O", "rows": ["500", "?0"], "hl": ["T"]}, {"k": "eq", "rows": ["500 ÷ 10 = ?"]}], [{"k": "pv", "cols": "H T O", "rows": ["500", "50"], "move": [0, 1]}, {"k": "eq", "rows": ["900 = 10 × 90", "500 ÷ 10 = 50"]}]]
+ },
+ "youdo-13": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Put a 4 in the hundreds: 2,418. It is worth 400.",
+   "400 ÷ 10 = 40.",
+   "Put a 4 in the tens: 3,142. It is worth 40.",
+   "So 400 is 10 times 40."
+  ],
+  "why": "Each place is worth 10 times the place on its right.",
+  "say": [
+   "1 place to the left",
+   "is worth 10 times as much.",
+   "The 4 in 2,418",
+   "is worth 10 times the 4"
+  ],
+  "answer": "The 4 in 2,418 is worth 10 times the 4 in 3,142 · The 4 in 4,175 is worth 10 times the 4 in 1,436. Check: the first 4 is 1 place to the left.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["The 4 in 2,418 is worth 10 times the 4 in ?."]}]], "write": [{"k": "eq", "rows": ["The 4 in 2,418 is worth 10 times the 4 in ?."]}, {"k": "eq", "rows": ["The 4 in 2,418 is worth 10 times the 4 in ?."]}, {"k": "eq", "rows": ["The 4 in 2,418 is worth 10 times the 4 in 3,142."]}, {"k": "eq", "rows": ["The 4 in 2,418 is worth 10 times the 4 in 3,142.", "The 4 in 4,175 is worth 10 times the 4 in 1,436."]}]}
  }
 }

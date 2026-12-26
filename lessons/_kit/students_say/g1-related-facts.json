@@ -28,6 +28,8 @@
   "6e922dfb07": "*Subtract undoes add*. / Same 3 numbers: / 13, 7 and 6. | [6] + 7 = 13. / 13 − 7 = [6].",
   "e72d41bfa4": "I count *tens*, / not zeros. | 50 + 20 = [70], / not 700. / Dana is [not right].",
   "8826ba7650": "*Subtract undoes add*. / Same 3 numbers: / 14, 5 and 9. | [9] + 5 = 14. / 14 − 5 = [9].",
-  "53a736a065": "The ones fact / gives the *tens fact*. | 1 + 7 = [8], / so 10 + 70 = [80]."
+  "53a736a065": "The ones fact / gives the *tens fact*. | 1 + 7 = [8], / so 10 + 70 = [80].",
+  "369408f131": "2 ones and 5 ones. / Then 2 *tens* and 5 tens. | [2] + [5] / = [7] → [20] + [50] = [70]",
+  "f7b1fd94cb": "The biggest number is the whole. | [5] + [6] / = [11] · [11] − [6] = [5]"
  }
 }

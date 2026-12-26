@@ -30,6 +30,8 @@
   "45b67e0b30": "*The rest* / is the missing part, / so I [subtract]. | 34 [−] 17 = [17]. / [17] are green.",
   "936117b84b": "I count on / *1 more* each time. | 97, 98, / [99], [100].",
   "fc685837cb": "+ means *jump on*. / − means *jump back*. | 37 + 2 = [39]. / 44 − 3 = [41].",
-  "1baf70670d": "I read / the *symbol*, / then I jump. | 37 + 6 = [43]. / 44 − 7 = [37]."
+  "1baf70670d": "I read / the *symbol*, / then I jump. | 37 + 6 = [43]. / 44 − 7 = [37].",
+  "b0dca56e6b": "Start below 50 to add. / Start above 50 to subtract. | [38] + [12] = 50",
+  "aee142eb44": "More: add. / Fewer: subtract. | more: 42 [+] 15 = [57] pens"
  }
 }

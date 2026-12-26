@@ -537,5 +537,38 @@
   ],
   "answer": "No. Fourths are bigger than sixths, so 11/4 > 11/6.",
   "pic": {"fp": "hxfa0q", "make": [["Take one 1/6 piece and one 1/4 piece. Line up the left ends. Which is longer?", {"k": "bar", "rows": [{"lab": "1/6", "parts": [[10, "1/6", "o"]]}, {"lab": "1/4", "parts": [[15, "1/4", "g"]]}, {"lab": "1", "parts": [[60, "1 whole", "y"]]}]}], ["Put down 11 sixths in a row. 6 sixths make 1 whole.", {"k": "bar", "rows": [{"parts": [[10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"]], "lab": "11/6", "under": [[0, 5, "1 whole"], [6, 11, "1 whole"], [12, 17, "1 whole"]]}]}], ["Put down 11 fourths under it. Start at the same edge. Do the rows end together?", {"k": "bar", "rows": [{"parts": [[10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"]], "lab": "11/6", "under": []}, {"parts": [[15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "w"]], "lab": "11/4", "under": [[0, 3, "1 whole"], [4, 7, "1 whole"], [8, 11, "1 whole"]]}]}]], "see": [["Dana says 11/6 = 11/4. Both fractions have 11 parts.", {"k": "own", "marks": [["path", "M160,38 H352 V134 H160 Z", "g"]]}], ["Look at 1 part in each row. Are the parts the same size?", {"k": "own", "marks": [["ring", 68, 216, 29, 42], ["ring", 68, 296, 41, 42]]}], ["Put a finger at the end of the colored parts in each row.", {"k": "own", "marks": [["line", 336.7, 208, 336.7, 268, "r"], ["line", 477.0, 288, 477.0, 348, "r"]]}], ["So do 11/6 and 11/4 end at the same place? Circle Yes or No for Dana.", [{"k": "own", "marks": [["line", 336.7, 208, 336.7, 268, "r"], ["line", 477.0, 288, 477.0, 348, "r"]]}, {"k": "cards", "items": ["Yes", "No"]}]]]}
+ },
+ "youdo-9": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "7 fourths is 14 eighths.",
+   "5 halves is 20 eighths.",
+   "The numerator is more than 14 and less than 20.",
+   "So it can be 15, 16, 17, 18 or 19."
+  ],
+  "why": "We can compare when the denominators are the same.",
+  "say": [
+   "Change all the fractions to eighths.",
+   "It can be 15,",
+   "16, 17, 18 or 19."
+  ],
+  "answer": "15, 16, 17, 18 and 19.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["7/4 < ?/8 < 5/2"]}]], "write": [{"k": "eq", "rows": ["7/4 < ?/8 < 5/2"]}, {"k": "eq", "rows": ["7/4 < ?/8 < 5/2"]}, {"k": "eq", "rows": ["7/4 < ?/8 < 5/2"]}, {"k": "eq", "rows": ["7/4 < ?/8 < 5/2"]}]}
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "5 halves is 2 and 1 half.",
+   "So the whole is 2, and the fraction is more than 1 half.",
+   "1 half is 2 fourths, and 3 fourths is more.",
+   "So 2 and 3 fourths works."
+  ],
+  "why": "With the same whole, we compare the fractions.",
+  "say": [
+   "5 halves is 2 and 1 half.",
+   "5/2 < 2 3/4 < 3"
+  ],
+  "answer": "5/2 < 2 3/4 < 3 · 5/2 < 2 5/8 < 3 · 5/2 < 2 4/6 < 3. The whole is 2. The fraction is more than 1 half.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["5/2 < 2 ?/? < 3"]}]], "write": [{"k": "eq", "rows": ["5/2 < 2 ?/? < 3"]}, {"k": "eq", "rows": ["5/2 < 2 ?/? < 3"]}, {"k": "eq", "rows": ["5/2 < 2 3/? < 3"]}, {"k": "eq", "rows": ["5/2 < 2 3/4 < 3", "5/2 < 2 5/8 < 3", "5/2 < 2 4/6 < 3"]}]}
  }
 }

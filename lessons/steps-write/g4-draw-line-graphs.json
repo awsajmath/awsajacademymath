@@ -330,38 +330,20 @@
   "fill": ["30", "30"]
  },
  "youdo-7": {
-  "goal": "We find: the water at hours 1, 2 and 3, and when the tank is empty.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Hour 1: 50 − 10 = 40 liters.",
-   "Hour 2: 40 − 10 = 30 liters.",
-   "Hour 3: 30 − 10 = 20 liters.",
-   "Empty: how many 10s are in 50? Divide.",
-   "So 50 ÷ 10 = 5. The water is 40, 30, 20 liters. The tank is empty at hour 5."
+   "The scale goes 0, 10, 20, 30 and more.",
+   "Pick numbers less than 100: 15, 40, 55, 80.",
+   "80 is only 8 jumps of 10.",
+   "So counting in 10s fits 15, 40, 55 and 80."
   ],
-  "why": "The same amount leaks out each hour. We take 10 away again and again.",
+  "why": "A good scale has about 5 to 10 jumps.",
   "say": [
-   "Take away 10 each hour.",
-   "Stop at 0.",
-   "Count the hours."
+   "The scale must fit all the numbers.",
+   "15, 40, 55, 80"
   ],
-  "answer": "The water is 40, 30 and 20 liters. The tank is empty at hour 5.",
-  "pic": {
-   "fp": "1d4mexz",
-   "make": [
-    ["Fill a tank with 50 liters. Each mark is 10 liters.", {"k": "jug", "jugs": [{"max": 50, "step": 10, "lab": 50, "lev": 50, "t": "start"}]}],
-    ["Hour 1: let 10 liters out. The water goes down 1 mark.", {"k": "jug", "jugs": [{"max": 50, "step": 10, "lab": 50, "lev": 50, "t": "start"}, {"max": 50, "step": 10, "lab": 50, "lev": 40, "t": "hour 1"}]}],
-    ["Hours 2 and 3: let 10 out each time. Read the marks.", {"k": "jug", "jugs": [{"max": 50, "step": 10, "lab": 50, "lev": 50, "t": "start"}, {"max": 50, "step": 10, "lab": 50, "lev": 40, "t": "hour 1"}, {"max": 50, "step": 10, "lab": 50, "lev": 30, "t": "hour 2"}, {"max": 50, "step": 10, "lab": 50, "lev": 20, "t": "hour 3"}]}],
-    ["Keep going until the tank is empty. Count the hours.", {"k": "jug", "jugs": [{"max": 50, "step": 10, "lab": 50, "lev": 20, "t": "hour 3"}, {"max": 50, "step": 10, "lab": 50, "lev": 0, "t": "empty"}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 50 liters and 10 liters each hour.", {"k": "story", "nums": ["50 liters", "10 liters each hour"], "q": "How much water at hours 1, 2 and 3? When is it empty?"}],
-    ["Start at 50. Hour 1: jump back 10.", {"k": "line", "lo": 0, "hi": 50, "step": 10, "ask": [40], "jumps": [[50, 40, "hour 1"]], "lab": [0, 50]}],
-    ["Hour 2: jump back 10 more. Hour 3: jump back 10 more.", {"k": "line", "lo": 0, "hi": 50, "step": 10, "ask": [40, 30, 20], "jumps": [[50, 40, "hour 1"], [40, 30, "hour 2"], [30, 20, "hour 3"]], "lab": [0, 50]}],
-    ["Keep jumping back 10 until 0. The tank is empty at 0. Count all the jumps.", {"k": "line", "lo": 0, "hi": 50, "step": 10, "ask": [40, 30, 20], "jumps": [[50, 40, "hour 1"], [40, 30, "hour 2"], [30, 20, "hour 3"], [20, 10, "?"], [10, 0, "?"]], "lab": [0, 50]}],
-    ["So write the water at each hour. Then write the hour when it is empty.", [{"k": "line", "lo": 0, "hi": 50, "step": 10, "ask": [40, 30, 20], "jumps": [[50, 40, "hour 1"], [40, 30, "hour 2"], [30, 20, "hour 3"], [20, 10, "?"], [10, 0, "?"]], "lab": [0, 50]}, {"k": "tab", "head": ["Hour", "0", "1", "2", "3", "?"], "rows": [["Liters", "50", "?", "?", "?", "0"]], "first": true}]]
-   ]
-  },
-  "fill": ["20", "30", "40", "hour 4", "hour 5", "5", "40", "30", "20"]
+  "answer": "15, 40, 55, 80. The greatest number is about 30 to 100.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, ?, ?, ?"]}]], "write": [{"k": "eq", "rows": ["?, ?, ?, ?"]}, {"k": "eq", "rows": ["15, 40, 55, 80"]}, {"k": "eq", "rows": ["15, 40, 55, 80"]}, {"k": "eq", "rows": ["15, 40, 55, 80"]}]}
  },
  "pre-2": {
   "goal": "We find: the number of cookies at 10 am.",
@@ -590,44 +572,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the numbers, the titles and the dots for the graph.",
+  "goal": "We find: our own problem that works.",
   "steps": [
-   "Number the side in 5s, from 0 to 50.",
-   "Write the titles: hour (across) and water in liters (up).",
-   "Hour 0 is 50. Hour 1 is 45. Hour 2 is 35.",
-   "Hour 3 is 30. Hour 4 is 20. Hour 5 is 10.",
-   "So draw the 6 dots and join them with a ruler. The line goes down."
+   "Plot hour 0 at 2 and hour 1 at 6. The line goes up.",
+   "Plot hour 2 at 6. The line is flat.",
+   "Plot hour 3 at 3. The line goes down.",
+   "So the points are 2, 6, 6 and 3."
   ],
-  "why": "First the scale and the titles, then the points. The tank has less water every hour.",
+  "why": "The line shows how the number changes over time.",
   "say": [
-   "Number the side in 5s.",
-   "Write the titles.",
-   "Draw the dots and join them."
+   "Flat means the number does not change.",
+   "The points are 2,",
+   "6, 6 and 3."
   ],
-  "answer": "The side is 0, 5, 10 ... 50. The titles are hour and water (liters). The points 50, 45, 35, 30, 20, 10 are joined, and the line goes down.",
-  "pic": {
-   "fp": "1b3pyvm",
-   "make": [
-    ["Take grid paper. The hours go across. Number the side in 5s: 0, 5, 10, and so on.", {"k": "chart", "as": "line", "vals": [null, null, null, null, null, null], "cats": ["0", "1", "2", "3", "4", "5"], "max": 50, "step": 5}],
-    ["Hour 0 is 50 liters. Go up to 50. Put a counter there.", {"k": "chart", "as": "line", "vals": [50, null, null, null, null, null], "cats": ["0", "1", "2", "3", "4", "5"], "max": 50, "step": 5, "read": [0]}],
-    ["Hour 1 is 45 liters. Go across to 1. Go up to 45. Put a counter there. Join them.", {"k": "chart", "as": "line", "vals": [50, 45, null, null, null, null], "cats": ["0", "1", "2", "3", "4", "5"], "max": 50, "step": 5, "read": [1]}],
-    ["Now do the same for hours 2, 3, 4 and 5.", {"k": "chart", "as": "line", "vals": [50, 45, null, null, null, null], "cats": ["0", "1", "2", "3", "4", "5"], "max": 50, "step": 5}]
-   ],
-   "see": [
-    ["Look at the table and the graph. The side of the graph has no numbers. The most water is 50 liters.", {"k": "own", "marks": [["path", "M4,55 L310,55 L310,105 L4,105 Z", "y"]]}],
-    ["Number the side in 5s. Start at 0 at the bottom. Go up: 0, 5, 10. What comes next?", {"k": "own", "marks": [["t", 404, 285.2, "0", "n", 13], ["t", 404, 259.32, "5", "n", 13], ["t", 404, 233.44, "10", "n", 13], ["t", 392, 190.9968, "?", "n", 13]]}],
-    ["The table titles are Hour and Water (liters). Which one goes across? Which one goes up?", {"k": "own", "marks": [["path", "M4,5 L90,5 L90,55 L4,55 Z", "y"], ["path", "M90,5 L310,5 L310,55 L90,55 Z", "y"], ["t", 404, 285.2, "0", "n", 13], ["t", 404, 259.32, "5", "n", 13], ["t", 404, 233.44, "10", "n", 13], ["t", 670.85, 350, "?", "n", 18], ["t", 352, 155, "?", "n", 18]], "crop": [-53, 0, 1052, 378]}],
-    ["Hour 0 is 50 liters. The top line is 50. Draw a dot. Then find hour 1: 45 liters.", {"k": "own", "marks": [["path", "M4,55 L310,55 L310,155 L4,155 Z", "y"], ["t", 404, 285.2, "0", "n", 13], ["t", 404, 259.32, "5", "n", 13], ["t", 404, 233.44, "10", "n", 13], ["t", 404, 52.27999999999997, "45", "n", 13], ["t", 404, 26.399999999999977, "50", "n", 13], ["dot", 428.5, 26.399999999999977, "r"], ["line", 525.44, 285.2, 525.44, 52.27999999999997, "r"]]}],
-    ["So finish the numbers and the titles. Draw a dot for every hour. Join the dots.", {"k": "own", "marks": [["t", 404, 285.2, "0", "n", 13], ["t", 404, 259.32, "5", "n", 13], ["t", 404, 233.44, "10", "n", 13], ["t", 404, 26.399999999999977, "50", "n", 13], ["t", 670.85, 350, "?", "n", 18], ["t", 352, 155, "?", "n", 18], ["dot", 428.5, 26.399999999999977, "r"]], "crop": [-53, 0, 1052, 378]}]
-   ],
-   "write": [
-    {"k": "own", "marks": [["t", 404, 285.2, "0", "n", 13], ["t", 404, 259.32, "5", "n", 13], ["t", 404, 233.44, "10", "n", 13], ["t", 392, 190.9968, "?", "n", 13]]},
-    {"k": "own", "marks": [["path", "M4,5 L90,5 L90,55 L4,55 Z", "y"], ["path", "M90,5 L310,5 L310,55 L90,55 Z", "y"], ["t", 404, 285.2, "0", "n", 13], ["t", 404, 259.32, "5", "n", 13], ["t", 404, 233.44, "10", "n", 13], ["t", 670.85, 350, "?", "n", 18], ["t", 352, 155, "?", "n", 18]], "crop": [-53, 0, 1052, 378]},
-    {"k": "own", "marks": [["path", "M4,55 L310,55 L310,205 L4,205 Z", "y"], ["t", 404, 285.2, "0", "n", 13], ["t", 404, 259.3, "5", "n", 13], ["t", 404, 233.4, "10", "n", 13], ["t", 404, 207.6, "15", "n", 13], ["t", 404, 181.7, "20", "n", 13], ["t", 404, 155.8, "25", "n", 13], ["t", 404, 129.9, "30", "n", 13], ["t", 404, 104.0, "35", "n", 13], ["t", 404, 78.2, "40", "n", 13], ["t", 404, 52.3, "45", "n", 13], ["t", 404, 26.4, "50", "n", 13], ["dot", 428.5, 26.4, "r"], ["dot", 525.4, 52.3, "r"], ["dot", 622.4, 104.0, "r"]]},
-    {"k": "own", "marks": [["path", "M4,205 L310,205 L310,355 L4,355 Z", "y"], ["t", 404, 285.2, "0", "n", 13], ["t", 404, 259.3, "5", "n", 13], ["t", 404, 233.4, "10", "n", 13], ["t", 404, 207.6, "15", "n", 13], ["t", 404, 181.7, "20", "n", 13], ["t", 404, 155.8, "25", "n", 13], ["t", 404, 129.9, "30", "n", 13], ["t", 404, 104.0, "35", "n", 13], ["t", 404, 78.2, "40", "n", 13], ["t", 404, 52.3, "45", "n", 13], ["t", 404, 26.4, "50", "n", 13], ["dot", 428.5, 26.4, "r"], ["dot", 525.4, 52.3, "r"], ["dot", 622.4, 104.0, "r"], ["dot", 719.3, 129.9, "r"], ["dot", 816.3, 181.7, "r"], ["dot", 913.2, 233.4, "r"]]},
-    {"k": "own", "marks": [["t", 404, 285.2, "0", "b", 18], ["t", 404, 259.3, "5", "b", 18], ["t", 404, 233.4, "10", "b", 18], ["t", 404, 207.6, "15", "b", 18], ["t", 404, 181.7, "20", "b", 18], ["t", 404, 155.8, "25", "b", 18], ["t", 404, 129.9, "30", "b", 18], ["t", 404, 104.0, "35", "b", 18], ["t", 404, 78.2, "40", "b", 18], ["t", 404, 52.3, "45", "b", 18], ["t", 404, 26.4, "50", "b", 18], ["line", 428.5, 26.4, 525.4, 52.3, "b"], ["line", 525.4, 52.3, 622.4, 104.0, "b"], ["line", 622.4, 104.0, 719.3, 129.9, "b"], ["line", 719.3, 129.9, 816.3, 181.7, "b"], ["line", 816.3, 181.7, 913.2, 233.4, "b"], ["dot", 428.5, 26.4, "r"], ["dot", 525.4, 52.3, "r"], ["dot", 622.4, 104.0, "r"], ["dot", 719.3, 129.9, "r"], ["dot", 816.3, 181.7, "r"], ["dot", 913.2, 233.4, "r"], ["t", 671, 350, "hour", "b", 24], ["t", 350, 140, "water", "b", 22], ["t", 350, 170, "(liters)", "b", 22]], "crop": [312, 0, 630, 378]}
-   ]
-  }
+  "answer": "The points are 2, 6, 6 and 3. Example: 2, 6, 6, 3. Joined points, titles on both axes.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M237 288L299 164L361 164L423 257", "r"], ["dot", 237.0, 288.0, "r"], ["dot", 299.0, 164.0, "r"], ["dot", 361.0, 164.0, "r"], ["dot", 423.0, 257.0, "r"], ["t", 575.0, 351.0, "Time (h)", "b", 24], ["t", 78, 179.5, "Distance", "b", 24], ["t", 78, 209.5, "(km)", "b", 24]]}]}
  },
  "exit-0": {
   "goal": "We decide: the best scale for 4, 7, 9 and 12.",

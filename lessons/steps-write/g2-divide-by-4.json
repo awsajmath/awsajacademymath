@@ -356,23 +356,20 @@
   "answer": "24 ÷ 4 = 6 is true, 18 ÷ 4 = 4 is false, and 48 ÷ 4 = 12 is true."
  },
  "youdo-7": {
-  "goal": "We find: how many stickers are in each row?",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Sara has 20 stickers and buys 12 more. There are 4 equal rows.",
-   "First find all the stickers: 20 + 12 = 32.",
-   "4 equal rows: share 32 into 4.",
-   "Put 1 sticker in each row, around and around. Stop at 32.",
-   "So 32 ÷ 4 = 8. There are 8 stickers in each row."
+   "20 stickers make 4 rows of 5.",
+   "Put 1 more in each row. That is 4 more.",
+   "20 + 4 = 24. 24 ÷ 4 = 6.",
+   "So Sara could buy 4 stickers."
   ],
-  "why": "4 rows of 8 make 32. 8 × 4 = 32.",
+  "why": "4 equal rows need a total in the 4s count.",
   "say": [
-   "First find all the stickers.",
-   "20 + 12 = 32.",
-   "32 ÷ 4 = 8.",
-   "8 stickers in each row."
+   "24 makes 4 equal rows of 6.",
+   "20 + 4 = 24"
   ],
-  "answer": "There are 8 stickers in each row.",
-  "keep": [1, {"k": "gk", "p": [["bar", [["", [[20, "20", "r"], [12, "12", "b"]]]], {"top": "32"}]]}, {"k": "gk", "p": [["bar", [["", [[8, "?", "e"], [8, "?", "e"], [8, "?", "e"], [8, "?", "e"]]]], {"top": "32"}]]}, {"k": "gk", "p": [["arr", 4, 3], ["t", "12 so far. Go on to 32."]]}, {"k": "gk", "p": [["arr", 4, 8], ["eq", "32 ÷ 4 = [8]", 34]]}]
+  "answer": "20 + 4 = 24 · 20 + 8 = 28 · 20 + 12 = 32. The rows have 6, 7 or 8 stickers.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["20 + 4 = ?"]}]], "write": [{"k": "eq", "rows": ["20 + 4 = ?"]}, {"k": "eq", "rows": ["20 + 4 = ?"]}, {"k": "eq", "rows": ["20 + 4 = 24"]}, {"k": "eq", "rows": ["20 + 4 = 24", "20 + 8 = 28", "20 + 12 = 32"]}]}
  },
  "exit-0": {
   "goal": "We find: 44 shared into 4 equal groups is ?, and how many groups of 4 are in 44.",
@@ -426,5 +423,21 @@
   "answer": "No. 14 makes 3 groups of 4 and 2 left over.",
   "ask": "Mo says: “I can put any even number of counters in equal groups of 4.” // Is Mo right? {Yes|*No}   Explain with 14 counters.",
   "pic": {"fp": "1h6xvx4", "first": true, "make": [["Count out 14 counters.", {"k": "gk", "p": [["cu", [[14, "r"]], {}]]}], ["Put 4 counters in a group. Then make another group of 4.", {"k": "gk", "p": [["row", ["grp", 2, 4, {"k": "ring"}], ["cu", [[6, "b"]], {"per": 5}], {"gap": 30}]]}], ["Can you make 1 more group of 4? How many are left over?", {"k": "gk", "p": [["row", ["grp", 3, 4, {"k": "ring"}], ["cu", [[2, "b"]], {"per": 5}], {"gap": 30}]]}]], "see": [["14 is an even number: it makes pairs.", {"k": "gk", "p": [["cu", [[14, "r"]], {"per": 7}]]}], ["Circle a group of 4. Look at the ones left.", {"k": "gk", "p": [["row", ["grp", 1, 4, {"k": "ring"}], ["cu", [[10, "b"]], {"per": 5}], {"gap": 30}]]}], ["Circle 2 more groups of 4.", {"k": "gk", "p": [["row", ["grp", 3, 4, {"k": "ring"}], ["cu", [[2, "b"]], {"per": 5}], {"gap": 30}]]}], ["So look at the counters left over. Is Mo right? Circle Yes or No.", {"k": "gk", "p": [["row", ["grp", 3, 4, {"k": "ring"}], ["cu", [[2, "b"]], {}], {"gap": 30}], ["eq", "[?] left over", 36]]}]], "write": [{"k": "gk", "p": [["cu", [[14, "r"]], {"per": 7}]]}, {"k": "gk", "p": [["row", ["grp", 3, 4, {"k": "ring", "lab": ["4", "8", "12"]}], ["cu", [[2, "b"]], {"per": 5}], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["grp", 3, 4, {"k": "ring"}], ["cu", [[2, "b"]], {}], {"gap": 30}], ["eq", "3 groups, 2 left over", 32]]}, {"k": "gk", "p": [["row", ["grp", 3, 4, {"k": "ring"}], ["cu", [[2, "b"]], {}], {"gap": 30}], ["eq", "14 = 3 groups of 4 and 2 left over", 28]]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Color 5 squares in 1 row.",
+   "Color 3 more rows of 5.",
+   "4 rows of 5 are 20 squares.",
+   "So 20 ÷ 4 = 5."
+  ],
+  "why": "4 equal rows share the squares equally.",
+  "say": [
+   "4 rows of 5 make 20.",
+   "20 ÷ 4 = 5"
+  ],
+  "answer": "20 ÷ 4 = 5 · 28 ÷ 4 = 7. Check: 4 rows, with the same number in each row.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? ÷ 4 = 5"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? ÷ 4 = 5"]}], [{"k": "own"}, {"k": "eq", "rows": ["? ÷ 4 = 5"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M89 3h33v33h-33z", "r"], ["paint", "M122 3h33v33h-33z", "r"], ["paint", "M155 3h33v33h-33z", "r"], ["paint", "M188 3h33v33h-33z", "r"], ["paint", "M221 3h33v33h-33z", "r"], ["paint", "M89 36h33v33h-33z", "r"], ["paint", "M122 36h33v33h-33z", "r"], ["paint", "M155 36h33v33h-33z", "r"], ["paint", "M188 36h33v33h-33z", "r"], ["paint", "M221 36h33v33h-33z", "r"], ["paint", "M89 69h33v33h-33z", "r"], ["paint", "M122 69h33v33h-33z", "r"], ["paint", "M155 69h33v33h-33z", "r"], ["paint", "M188 69h33v33h-33z", "r"], ["paint", "M221 69h33v33h-33z", "r"], ["paint", "M89 102h33v33h-33z", "r"], ["paint", "M122 102h33v33h-33z", "r"], ["paint", "M155 102h33v33h-33z", "r"], ["paint", "M188 102h33v33h-33z", "r"], ["paint", "M221 102h33v33h-33z", "r"], ["paint", "M89 168h33v33h-33z", "b"], ["paint", "M122 168h33v33h-33z", "b"], ["paint", "M155 168h33v33h-33z", "b"], ["paint", "M188 168h33v33h-33z", "b"], ["paint", "M221 168h33v33h-33z", "b"], ["paint", "M254 168h33v33h-33z", "b"], ["paint", "M287 168h33v33h-33z", "b"], ["paint", "M89 201h33v33h-33z", "b"], ["paint", "M122 201h33v33h-33z", "b"], ["paint", "M155 201h33v33h-33z", "b"], ["paint", "M188 201h33v33h-33z", "b"], ["paint", "M221 201h33v33h-33z", "b"], ["paint", "M254 201h33v33h-33z", "b"], ["paint", "M287 201h33v33h-33z", "b"], ["paint", "M89 234h33v33h-33z", "b"], ["paint", "M122 234h33v33h-33z", "b"], ["paint", "M155 234h33v33h-33z", "b"], ["paint", "M188 234h33v33h-33z", "b"], ["paint", "M221 234h33v33h-33z", "b"], ["paint", "M254 234h33v33h-33z", "b"], ["paint", "M287 234h33v33h-33z", "b"], ["paint", "M89 267h33v33h-33z", "b"], ["paint", "M122 267h33v33h-33z", "b"], ["paint", "M155 267h33v33h-33z", "b"], ["paint", "M188 267h33v33h-33z", "b"], ["paint", "M221 267h33v33h-33z", "b"], ["paint", "M254 267h33v33h-33z", "b"], ["paint", "M287 267h33v33h-33z", "b"], ["t", 435.5, 69.0, "20 ÷ 4 = 5", "r", 32], ["t", 435.5, 234.0, "28 ÷ 4 = 7", "b", 32]]}, {"k": "eq", "rows": ["20 ÷ 4 = 5", "28 ÷ 4 = 7"]}]]}
  }
 }

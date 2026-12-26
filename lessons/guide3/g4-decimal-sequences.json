@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Two jumps make 0.6.",
-   "ask": "What is your answer?",
+   "say": "Every jump is the same.",
+   "ask": "If the rule is add 0.3, what comes before 2.5?",
    "look_for": {
-    "right": "add 0.3; 1.7, 2.3",
-    "mistake": "Finding the rule from one gap only."
+    "right": "1.9, 2.2, 2.5, 2.8 · 2.3, 2.4, 2.5, 2.6. Check: every jump is the same size.",
+    "mistake": "Changes the jump in the middle of the pattern."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 0.9, 1.1 · 2: 5.2 · 3: 5.1 · 4: add 0.05 · 5: add 0.3; 1.7, 2.3",
+    "right": "1: 0.9, 1.1 · 2: 5.2 · 3: 5.1 · 4: add 0.05 · 5: 1.9, 2.2, 2.5, 2.8 · 2.3, 2.4, 2.5, 2.6. Check: every jump is the same size.",
     "mistake": "1: Writes 0.11, not 1.1: does not exchange 10 tenths for 1 one."
    }
   },
@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "Count the terms: the 5th box is the answer.",
-   "ask": "What is the 5th term?",
+   "say": "We take away 3 times.",
+   "ask": "What is 5 − 0.4 − 0.4 − 0.4?",
    "look_for": {
-    "right": "3.6, then 4.5 (the 5th term)",
-    "mistake": "Writes 3.6: that is the 4th term."
+    "right": "Subtract 0.1: 5, 4.9, 4.8, 4.7 · Subtract 0.2: 5, 4.8, 4.6, 4.4 · Subtract 0.3: 5, 4.7, 4.4, 4.1. These are the only 3 ways. 0.4 goes to 3.8.",
+    "mistake": "Checks only the first number, not the last."
    }
   }
  ]

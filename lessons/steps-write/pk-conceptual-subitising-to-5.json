@@ -443,30 +443,38 @@
   "note": "The student may color any 1 circle red and the other 3 blue."
  },
  "youdo-4": {
-  "goal": "We find: how to draw 2 red dots and 2 blue dots.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Here is an empty plate.",
-   "Draw 2 red dots.",
-   "Now draw 2 blue dots.",
-   "So 2 red and 2 blue make 4."
+   "Draw a group of 3 dots.",
+   "Draw a group of 1 dot.",
+   "I see 3 and 1.",
+   "So there are 4 in all. Circle 4."
   ],
-  "why": "Each color is 1 part. 2 and 2 is a double.",
+  "why": "Small groups are fast to see.",
   "say": [
-   "2 red and 2 blue.",
-   "There are 4 in all."
+   "Draw 2 small groups.",
+   "Then say how many.",
+   "There are 4 in all.",
+   "Circle 4."
   ],
-  "answer": "The plate has 2 red dots and 2 blue dots. There are 4 in all.",
-  "pic": {
-   "fp": "1kwn7jp",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-96, -2, 396, 240]},
-    {"k": "own", "crop": [-96, -2, 396, 240], "marks": [["paint", "M72 86a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M132 86a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["t", -48, 86, "2 red", "k", 44.1]]},
-    {"k": "own", "crop": [-96, -2, 396, 240], "marks": [["paint", "M72 86a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M132 86a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M72 150a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "b", 1], ["paint", "M132 150a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "b", 1], ["t", -48, 86, "2 red", "k", 44.1], ["t", -48, 150, "2 blue", "k", 44.1]]},
-    {"k": "own", "crop": [-96, -2, 396, 240], "marks": [["paint", "M72 86a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M132 86a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M72 150a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "b", 1], ["paint", "M132 150a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "b", 1], ["t", -48, 86, "2 red", "k", 44.1], ["t", -48, 150, "2 blue", "k", 44.1], ["path", "M242 56h10v124h-10", "b"], ["t", 276, 118, "4", "b", 69.3]]}
-   ]
-  },
-  "note": "The dots can be in other places on the plate."
+  "answer": "There are 4 in all. Circle 4. The dots match the circled number.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M186 135a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M221 80a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M256 135a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M401 110a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["ring", 289.0, 225, 62, 62, "r"]]}]}
+ },
+ "youdo-5": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 1 red dot.",
+   "Count on to 5: 2, 3, 4, 5.",
+   "Draw 4 yellow dots.",
+   "So 1 red and 4 yellow make 5."
+  ],
+  "why": "2 small groups make 5 in all.",
+  "say": [
+   "Draw some red. Draw some yellow.",
+   "Say what you see.",
+   "1 red and 4 yellow make 5."
+  ],
+  "answer": "1 red and 4 yellow make 5. 2 and 3, 3 and 2, 4 and 1 also work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M138.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M412.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}]}
  }
 }

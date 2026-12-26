@@ -14,11 +14,12 @@
   {"n": 12, "say": "Ali says 39 crayons are left.", "ask": "How many crayons are there in all?", "look_for": {"right": "Does not make sense: 4 × 8 = 32, so fewer than 32 are left (25).", "mistake": "Says it makes sense: adds 32 + 7."}},
   {"n": 13, "say": "5 bags of 4 oranges.", "ask": "What is 5 × 4?", "look_for": {"right": "5 × 4 = 20. 20 − 6 = 14 oranges.", "mistake": "Writes 3 (5 + 4 − 6)."}},
   {"n": 14, "say": "Noor has QR 40.", "ask": "What is 3 × 8?", "look_for": {"right": "3 × 8 = 24. 40 − 24 = 16. n = QR 16.", "mistake": "Writes 40 − 8 = 32 (one toy)."}},
-  {"n": 15, "say": "Work on your own, then check with a partner.", "ask": "What do you do first?", "look_for": {"right": "A. 3 × 6 = 18. 18 + 5 = 23 stickers.", "mistake": "Chooses B (one 6)."}},
-  {"n": 16, "say": "Let's check your answers.", "ask": "Why does bar model A match?", "look_for": {"right": "1: 14 oranges · 2: QR 16 · 3: A, 23 stickers", "mistake": "Writes 20 for 1: stops after step 1."}},
+  {"n": 15, "say": "She can spend less than QR 30.", "ask": "How much are 4 toys?", "look_for": {"right": "1, 2, 3 or 4 toys.", "mistake": "Writes 5, but then exactly QR 10 is left."}},
+  {"n": 16, "say": "Let's check your answers.", "ask": "Why does bar model A match?", "look_for": {"right": "1: 14 oranges · 2: QR 16 · 3: 1, 2, 3 or 4 toys.", "mistake": "Writes 20 for 1: stops after step 1."}},
   {"n": 17, "say": "Do the exit ticket on your own.", "ask": "How many dates are there in all?", "look_for": {"right": "1: 17 dates · 2: QR 16", "mistake": "Writes QR 23 for 2: takes away only 1 pen."}},
   {"n": 18, "say": "First let's find the cost of 2 caps.", "ask": "What is 80 − 50?", "look_for": {"right": "n = 80 − 50 = QR 30", "mistake": "Writes QR 55: takes away only 1 cap."}},
   {"n": 19, "say": "Huda says 38 eggs are left.", "ask": "How many eggs are there in all?", "look_for": {"right": "Does not make sense: 6 × 5 = 30, so fewer than 30 are left (22).", "mistake": "Says it makes sense: adds 30 + 8."}},
   {"n": 20, "say": "First find all the children.", "ask": "What is 28 ÷ 4?", "look_for": {"right": "28 ÷ 4 = 7 teams", "mistake": "Writes 4 teams: uses only the boys."}},
-  {"n": 21, "say": "First find the books on each shelf.", "ask": "What is 27 ÷ 3?", "look_for": {"right": "9 + 2 = 11 books", "mistake": "Writes 9: stops after step 1."}}
+  {"n": 21, "say": "First find the books on each shelf.", "ask": "What is 27 ÷ 3?", "look_for": {"right": "9 + 2 = 11 books", "mistake": "Writes 9: stops after step 1."}},
+  {"n": 22, "say": "4 × 5 = 20. 20 − 3 = 17.", "ask": "How many dates are there before Ali eats?", "look_for": {"right": "4 bags of 5 dates. Ali eats 3 dates · 3 bags of 7 dates. Ali eats 4 dates. Check: multiply, then subtract. The answer is 17.", "mistake": "Makes the bags hold 17 dates and forgets the dates Ali eats."}}
  ]}

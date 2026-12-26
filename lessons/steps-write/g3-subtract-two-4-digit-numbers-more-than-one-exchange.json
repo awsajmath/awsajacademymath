@@ -64,24 +64,21 @@
   "answer": "72 − 28 = 44."
  },
  "youdo-6": {
-  "goal": "We find: how much juice is left in the pitcher.",
+  "goal": "We find: our own problem that works.",
   "steps": [
-   "Draw a bar model. The whole is 900 ml.",
-   "Put 2 equal parts of 258 ml in it.",
-   "2 × 258 = 516 ml. That is 258 + 258.",
-   "Take that away: 900 − 516.",
-   "So 384 ml is left in the pitcher."
+   "The ones: 3 is less than 8. Exchange 1 ten. 13 − 8 = 5.",
+   "The tens: 1 is less than 6. Exchange 1 hundred. 11 − 6 = 5.",
+   "The hundreds: 4 − 2 = 2.",
+   "So 523 − 268 = 255."
   ],
-  "why": "First we find the juice Mo pours, then we take it away from the whole.",
+  "why": "We exchange when the top digit is too small.",
   "say": [
-   "Two steps.",
-   "258 + 258 = 516.",
-   "900 − 516 = 384.",
-   "384 ml is left."
+   "We exchange 1 ten.",
+   "Then we exchange 1 hundred.",
+   "523 − 268 = 255"
   ],
-  "answer": "384 ml (258 + 258 = 516; 900 − 516 = 384).",
-  "keep": [{"k": "bar", "rows": [{"parts": [[900, "", "y", "d"]], "top": "900 ml"}]}, 0, {"k": "bar", "rows": [{"parts": [[258, "258 ml", "b"], [258, "258 ml", "b"]], "top": "516 ml"}]}, {"k": "bar", "rows": [{"parts": [[516, "516 ml", "b", "x"], [384, "?", "y", "d"]], "top": "900 ml"}]}, {"k": "bar", "rows": [{"parts": [[516, "516 ml", "b", "x"], [384, "384 ml", "y"]], "top": "900 ml"}]}],
-  "seePics": [-1, {"k": "eq", "rows": ["2 × 258 ml = ? ml", "900 ml − ? ml = ? ml"]}, {"k": "eq", "rows": ["900 ml − 516 ml = ? ml"]}]
+  "answer": "523 − 268 = 255. Check with adding: 255 + 268 = 523.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? − ? = ?"]}]], "write": [{"k": "eq", "rows": ["? − ? = ?"]}, {"k": "eq", "rows": ["? − ? = ?"]}, {"k": "eq", "rows": ["? − ? = ?"]}, {"k": "eq", "rows": ["523 − 268 = 255"]}]}
  },
  "exit-0": {
   "goal": "We find: 634 − 275 = .",
@@ -455,5 +452,22 @@
     [{"k": "own", "marks": [["path", "M42 3 h54 v200 h-54 Z", "r"], ["line", 112, 86, 132, 60, "r"], ["t", 137, 47, "2", "r", 26], ["line", 166, 86, 188, 54, "r"], ["t", 192, 46, "12", "r", 26], ["t", 69, 63, "8", "b", 36]], "h": 230}, {"k": "bar", "rows": [{"top": "8 hundreds", "parts": [[4, "4", "b"], [4, "4", "o"]]}]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "600 − 400 = 200 and 600 − 350 = 250.",
+   "So pick a number between 350 and 400: 365.",
+   "600 is 5 hundreds, 9 tens and 10 ones.",
+   "So 600 − 365 = 235."
+  ],
+  "why": "Taking away more gives a smaller answer.",
+  "say": [
+   "600 has no tens and no ones.",
+   "Exchange a hundred first.",
+   "600 − 365 = 235"
+  ],
+  "answer": "600 − 365 = 235 · 600 − 381 = 219. Any number from 351 to 399, but not 360, 370...",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["600 − ? = ?"]}]], "write": [{"k": "eq", "rows": ["600 − ? = ?"]}, {"k": "eq", "rows": ["600 − 365 = ?"]}, {"k": "eq", "rows": ["600 − 365 = ?"]}, {"k": "eq", "rows": ["600 − 365 = 235", "600 − 381 = 219"]}]}
  }
 }

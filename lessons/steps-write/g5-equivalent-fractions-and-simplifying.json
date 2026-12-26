@@ -481,5 +481,23 @@
     [{"k": "own", "marks": [["arrow", 68, 14, 130, 14, "g"], ["t", 98, -6, "÷ 5", "g", 32], ["arrow", 70, 112, 122, 112, "g"], ["t", 98, 132, "÷ 5", "g", 32], ["t", 156.4, 33, "7", "b", 44], ["t", 156.4, 89, "8", "b", 44]], "crop": [-20, -24, 236, 176], "h": 250}, {"k": "cards", "items": ["Yes", "No"]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Factors of 12: 1, 2, 3, 4, 6, 12.",
+   "Take out the multiples of 2: 2, 4, 6, 8, 10.",
+   "Take out the multiples of 3: 3 and 9.",
+   "So the numerators are 1, 5, 7 and 11."
+  ],
+  "why": "A common factor lets us simplify.",
+  "say": [
+   "The top",
+   "and 12 have no common factor",
+   "The numerators are 1,",
+   "5, 7 and 11."
+  ],
+  "answer": "1, 5, 7 and 11. You can simplify all the others.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/12"]}]], "write": [{"k": "eq", "rows": ["?/12"]}, {"k": "eq", "rows": ["?/12"]}, {"k": "eq", "rows": ["?/12"]}, {"k": "eq", "rows": ["?/12"]}]}
  }
 }

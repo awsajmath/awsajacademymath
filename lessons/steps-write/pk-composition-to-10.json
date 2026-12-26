@@ -519,5 +519,22 @@
    ]
   },
   "note": "Other answers are right too: any 2 parts that make 8, such as 5 and 3 or 6 and 2."
+ },
+ "youdo-6": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "2 and 3 make 5. Circle 5.",
+   "2 and 5 make 7. Circle 7.",
+   "3 and 5 make 8. Circle 8.",
+   "So the wholes are 5, 7 and 8."
+  ],
+  "why": "New parts make a new whole.",
+  "say": [
+   "Pick 2 plates. Count the whole.",
+   "Then change a plate.",
+   "The wholes are 5, 7 and 8."
+  ],
+  "answer": "The wholes are 5, 7 and 8. There are 3 wholes. Use just 2 plates each time.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 106.14285714285714, 177, 62, 62, "r"], ["ring", 289.0, 177, 62, 62, "r"], ["ring", 380.42857142857144, 177, 62, 62, "r"]]}]}
  }
 }

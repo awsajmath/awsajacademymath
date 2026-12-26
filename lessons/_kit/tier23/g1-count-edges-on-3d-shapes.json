@@ -26,6 +26,8 @@
   "b3749fe6ed": "Fewer: order 2 shapes only: the sphere (0) and the cube (12).",
   "fd3998769d": "Prerequisite first: say odd and even to 10. Then ask, is 9 even?",
   "b180eae7e3": "Fewer: count the 6 top edges only. Then the 6 on the bottom, then the 6 sides.",
-  "30ecd7a235": "Point: point to the bottom edge. Then touch the top point. Ask, which one is an edge?"
+  "30ecd7a235": "Point: point to the bottom edge. Then touch the top point. Ask, which one is an edge?",
+  "f3c166a476": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "255f76fba5": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

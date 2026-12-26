@@ -441,37 +441,22 @@
   }
  },
  "youdo-6": {
-  "boxes": ["120", "120", "600"],
-  "goal": "We find: the cost of 5 footballs.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "8 footballs cost QR 960.",
-   "1 football: 960 ÷ 8 = 120. It costs QR 120.",
-   "5 footballs cost 5 times as much as 1 football.",
-   "So QR 120 × 5 = QR 600. The 5 footballs cost QR 600."
+   "7 × 100 = 700, so 700 is 1 part.",
+   "756 − 700 = 56.",
+   "700 ÷ 7 = 100 and 56 ÷ 7 = 8.",
+   "So 756 ÷ 7 = 100 + 8 = 108."
   ],
-  "why": "When we know the price of 1, we can find the price of any number.",
+  "why": "We can divide each part and then add.",
   "say": [
-   "First find the price of 1.",
-   "1 football costs QR 120.",
-   "Then multiply by 5."
+   "Use facts for 7,",
+   "like 7 × 100",
+   "756 = 700 + 56,",
+   "756 ÷ 7 = 108"
   ],
-  "answer": "1 football costs QR 120. The 5 footballs cost QR 600.",
-  "pic": {
-   "fp": "6kzvv5",
-   "make": [
-    ["Take QR 960: 9 notes of 100, 1 note of 50 and 1 note of 10.", {"k": "money", "items": ["QR 100", "QR 100", "QR 100", "QR 100", "QR 100", "QR 100", "QR 100", "QR 100", "QR 100", "QR 50", "QR 10"]}],
-    ["Exchange notes to share the money into 8 equal piles. 1 pile pays for 1 football.", {"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "100 + 20", "names": "1 football"}],
-    ["Take 5 of the piles. Count the money in the 5 piles.", {"+": 1, "ring": [0, 1, 2, 3, 4]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle QR 960, 8 footballs and 5 more.", {"k": "story", "nums": ["QR 960", "8 footballs", "5 more"], "q": "How much do the 5 footballs cost?"}],
-    ["Draw a bar for QR 960. Cut it into 8 equal parts, 1 for each football.", {"k": "bar", "rows": [{"lab": "8 footballs", "top": "QR 960", "n": [8, 120, "", "o"]}]}],
-    ["Find 1 part: 960 ÷ 8 = 120. 1 football costs QR 120.", {"k": "bar", "rows": [{"lab": "8 footballs", "top": "QR 960", "n": [8, 120, "120", "o"]}]}],
-    ["Draw 5 more footballs. Each part is QR 120 again.", {"k": "bar", "rows": [{"lab": "8 footballs", "top": "QR 960", "n": [8, 120, "120", "o"]}, {"lab": "5 footballs", "n": [5, 120, "120", "g"]}]}],
-    ["So write the cost of the 5 parts: QR 120 × 5.", {"k": "bar", "rows": [{"lab": "8 footballs", "top": "QR 960", "n": [8, 120, "120", "o"]}, {"lab": "5 footballs", "n": [5, 120, "120", "g"], "under": [[0, 4, "?"]]}]}]
-   ]
-  },
-  "fill": ["600"]
+  "answer": "756 = 700 + 56, 756 ÷ 7 = 108 · 756 = 630 + 126, 756 ÷ 7 = 108. Many ways work. The answer is always 108.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["756 = 700 + ?, 756 ÷ 7 = ?"]}]], "write": [{"k": "eq", "rows": ["756 = 700 + ?, 756 ÷ 7 = ?"]}, {"k": "eq", "rows": ["756 = 700 + 56, 756 ÷ 7 = ?"]}, {"k": "eq", "rows": ["756 = 700 + 56, 756 ÷ 7 = ?"]}, {"k": "eq", "rows": ["756 = 700 + 56, 756 ÷ 7 = 108", "756 = 630 + 126, 756 ÷ 7 = 108"]}]}
  },
  "youdo-7": {
   "boxes": ["528", "528", "4", "23"],
@@ -505,5 +490,23 @@
     ["So write how many buses are needed for everyone.", {"k": "grp", "n": 22, "each": 1, "as": "txt", "t": "24", "left": 4}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "3 full buses hold 3 × 30 = 90 people.",
+   "Put 5 people on the last bus.",
+   "90 + 5 = 95.",
+   "So 95 people need 4 buses."
+  ],
+  "why": "The remainder needs 1 more bus.",
+  "say": [
+   "3 buses are full.",
+   "The remainder goes on the last bus.",
+   "95 people:",
+   "95 ÷ 30 = 3 r 5"
+  ],
+  "answer": "95 people: 95 ÷ 30 = 3 r 5 · 91 people: 91 ÷ 30 = 3 r 1 · 98 people: 98 ÷ 30 = 3 r 8. All the numbers from 91 to 99 work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? people: ? ÷ 30 = 3 r ?"]}]], "write": [{"k": "eq", "rows": ["? people: ? ÷ 30 = 3 r ?"]}, {"k": "eq", "rows": ["? people: ? ÷ 30 = 3 r 5"]}, {"k": "eq", "rows": ["95 people: 95 ÷ 30 = 3 r 5"]}, {"k": "eq", "rows": ["95 people: 95 ÷ 30 = 3 r 5", "91 people: 91 ÷ 30 = 3 r 1", "98 people: 98 ÷ 30 = 3 r 8"]}]}
  }
 }

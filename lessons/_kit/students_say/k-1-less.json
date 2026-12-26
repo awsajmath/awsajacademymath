@@ -32,6 +32,8 @@
   "10b0b792a2": "*1 less* is / 1 step back. | 1 less than 3 / is [2].",
   "2b4fefca3f": "*1 less* is / 1 step back. | 1 less than 8 / is [7].",
   "b41ee6f720": "*1 less* is / the number before. | 1 less than 7 / is [6], not 8. / It is [false].",
-  "a2317e0086": "1 cube off / is *1 less*. | 1 less than 8 / is [7]."
+  "a2317e0086": "1 cube off / is *1 less*. | 1 less than 8 / is [7].",
+  "ee594555dc": "Pick a number. / Go back 1 on the track. | 1 less than [8] is [7].",
+  "ae0b8cc796": "Find 2 cards that / are next to each other. | 1 less than [4] is [3]."
  }
 }

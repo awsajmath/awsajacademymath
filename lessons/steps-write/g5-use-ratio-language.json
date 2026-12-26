@@ -219,35 +219,22 @@
   "fill": [null, "True"]
  },
  "youdo-7": {
-  "goal": "We find: the simplest “for every” sentence.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Factors in both 18 and 12: 1, 2, 3, 6.",
-   "The greatest common factor is 6. Divide both numbers by 6.",
-   "So 18 ÷ 6 = 3 and 12 ÷ 6 = 2. For every 3 boys, there are 2 girls."
+   "24 ÷ 4 = 6, so there are 6 groups.",
+   "Choose 1 blue in each group.",
+   "6 × 1 = 6.",
+   "So there are 6 blue beads."
   ],
-  "why": "Dividing by the greatest common factor gives the smallest whole numbers.",
+  "why": "Every group has the same number of blue beads.",
   "say": [
-   "6 divides 18 and 12.",
-   "For every 3 boys,",
-   "there are 2 girls."
+   "Find how many groups",
+   "of 4 red there are.",
+   "For every 4 red,",
+   "there is 1 blue: 6 blue"
   ],
-  "answer": "For every 3 boys, there are 2 girls.",
-  "pic": {
-   "fp": "w0wkk7",
-   "make": [
-    ["Take 18 blue counters for the boys and 12 red counters for the girls.", [{"k": "arr", "r": 1, "c": 18, "c1": "b"}, {"k": "arr", "r": 1, "c": 12, "c1": "r"}]],
-    ["Make 2 equal groups. Each group has 9 boys and 6 girls. Can we make smaller groups?", [{"k": "arr", "r": 2, "c": 9, "c1": "b", "hr": [0]}, {"k": "arr", "r": 2, "c": 6, "c1": "r", "hr": [0]}]],
-    ["Make 6 equal groups, one in each column. Look at one group. Count its boys and girls.", [{"k": "arr", "r": 3, "c": 6, "c1": "b", "hc": [0]}, {"k": "arr", "r": 2, "c": 6, "c1": "r", "hc": [0]}]]
-   ],
-   "see": [
-    ["Read the story two times. Circle 18 boys and 12 girls.", {"k": "story", "nums": ["18 boys", "12 girls"], "q": "What is the simplest “for every” sentence?"}],
-    ["Write all the factors of 18 and of 12.", {"k": "tab", "rows": [["18", "1", "2", "3", "6", "9", "18"], ["12", "1", "2", "3", "4", "6", "12"]], "first": true}],
-    ["Find the numbers in both rows: 1, 2, 3 and 6. The greatest is 6.", {"+": 1, "ring": [[0, 1], [0, 2], [0, 3], [0, 4], [1, 1], [1, 2], [1, 3], [1, 5]]}],
-    ["Cut each bar into 6 equal parts: 18 ÷ 6 and 12 ÷ 6.", {"k": "bar", "rows": [{"lab": "boys", "parts": [[3, "?", "b"], [3, "", "b"], [3, "", "b"], [3, "", "b"], [3, "", "b"], [3, "", "b"]], "top": "18"}, {"lab": "girls", "parts": [[2, "?", "r"], [2, "", "r"], [2, "", "r"], [2, "", "r"], [2, "", "r"], [2, "", "r"]], "top": "12"}]}],
-    ["So write how many boys and girls are in 1 part.", {"k": "eq", "rows": ["For every ? boys, there are ? girls."]}]
-   ]
-  },
-  "fill": ["3", "2"]
+  "answer": "For every 4 red, there is 1 blue: 6 blue · For every 4 red, there are 3 blue: 18 blue · For every 4 red, there are 5 blue: 30 blue. The second number is 6 times the first number.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["For every 4 red, there is ? blue: 6 blue"]}]], "write": [{"k": "eq", "rows": ["For every 4 red, there is ? blue: 6 blue"]}, {"k": "eq", "rows": ["For every 4 red, there is 1 blue: 6 blue"]}, {"k": "eq", "rows": ["For every 4 red, there is 1 blue: 6 blue"]}, {"k": "eq", "rows": ["For every 4 red, there is 1 blue: 6 blue", "For every 4 red, there are 3 blue: 18 blue", "For every 4 red, there are 5 blue: 30 blue"]}]}
  },
  "pre-1": {
   "goal": "We find: how many groups of 3.",
@@ -595,5 +582,22 @@
    ]
   },
   "fill": ["1", "2"]
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Draw 1 group: 2 red and 3 yellow.",
+   "Draw 1 more group: 2 red and 3 yellow.",
+   "Count the red: 4. Count the yellow: 6.",
+   "So there are 4 red and 6 yellow."
+  ],
+  "why": "Each group has 2 red and 3 yellow.",
+  "say": [
+   "Draw 1 full group.",
+   "Then draw the same group again.",
+   "There are 4 red and 6 yellow."
+  ],
+  "answer": "There are 4 red and 6 yellow. Also 6 and 9, 8 and 12, 10 and 15.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["There are ? red and ? yellow."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["There are ? red and ? yellow."]}], [{"k": "own"}, {"k": "eq", "rows": ["There are ? red and ? yellow."]}], {"k": "own"}, [{"k": "own", "marks": [["ring", 150.0, 24.88000000000001, 340, 88, "b"], ["paint", "M172 68.88a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "r"], ["paint", "M234 68.88a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "r"], ["paint", "M296 68.88a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M358 68.88a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M420 68.88a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["ring", 150.0, 137.12, 340, 88, "b"], ["paint", "M172 181.12a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "r"], ["paint", "M234 181.12a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "r"], ["paint", "M296 181.12a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M358 181.12a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["paint", "M420 181.12a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"]]}, {"k": "eq", "rows": ["There are 4 red and 6 yellow."]}]]}
  }
 }

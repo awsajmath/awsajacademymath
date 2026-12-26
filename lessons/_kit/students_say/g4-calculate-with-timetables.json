@@ -30,6 +30,8 @@
   "2c9c05dba5": "1 hour is / *60 minutes*. / 54 to 60. | From 09:54 to 10:00 / is [6] minutes.",
   "81a5f865b8": "I find the *first bus* / after 08:20. | The next bus is [Bus C]. / It gets to the Library / at [09:20].",
   "0e65aa94bb": "1 hour is *60 minutes*, / not 100. | 15 + 20 = [35] minutes. / It is [false].",
-  "0d876b22f8": "I count on / to the *o'clock* first. / Then I add the minutes. | 4 + 25 = [29]. / It is [29] minutes."
+  "0d876b22f8": "I count on / to the *o'clock* first. / Then I add the minutes. | 4 + 25 = [29]. / It is [29] minutes.",
+  "7bf51ebd11": "Go to 10:00 first. / Then add the rest. | [09:45] to [10:20]",
+  "e9b2eaccd2": "The Park time / is between the other 2 times. | School [08:10] Park / [08:40] Library [09:25]"
  }
 }

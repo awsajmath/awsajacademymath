@@ -32,6 +32,8 @@
   "af1accecb9": "A *rule* must work / for every pair. / 4 + 3 is 7, not 8. | 4 [× 2] = 8. / The rule is [multiply by 2]. / 7 [× 2] = [14].",
   "2fb0c96cfe": "The *rule* is add 8. / To go back, / I *take away* 8. | 12 − 8 = [4]. / 19 − 8 = [11].",
   "bbf1804116": "Each box / adds *6* more eggs. | The rule is [multiply by 6]. / 4 [× 6] = [24] eggs. / 5 [× 6] = [30] eggs.",
-  "5495832c7f": "Each output is more / than its *input*, / by the same amount. | 3 [+ 10] = 13. / The rule is [add 10]. / 9 [+ 10] = [19]."
+  "5495832c7f": "Each output is more / than its *input*, / by the same amount. | 3 [+ 10] = 13. / The rule is [add 10]. / 9 [+ 10] = [19].",
+  "7371d52e4d": "1 pair / can fit more than 1 *rule*. | Rule: [multiply / by 4] In 3 → Out / 12 In 5 → Out [20]",
+  "6d21a7600a": "A *rule* can add, / subtract, multiply or divide. | In [4] → Rule: / [multiply by 6] → Out 24"
  }
 }

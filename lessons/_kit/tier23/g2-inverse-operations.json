@@ -21,6 +21,8 @@
   "96f54ec02e": "Give the first step: 74 − 46 = 28 is written. Ask, is it 38? Then 46 + 38.",
   "b0b44c9bfd": "Choice of 2: show 22 + 28 and 50 − 28 again. Ask, which checks it? Then add.",
   "89cae3d538": "Smaller: 9 pages, read 3, then 2. How many are left? Then 90, 35 and 25.",
-  "4fb1a3ddcb": "Smaller: 3 numbers 2, 5, 7 first. Circle the whole, then write 4 facts."
+  "4fb1a3ddcb": "Smaller: 3 numbers 2, 5, 7 first. Circle the whole, then write 4 facts.",
+  "41a6c66c82": "Give the first number. The student finds the rest, then tries a different first number.",
+  "7015cf6e0f": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

@@ -403,5 +403,40 @@
   ],
   "answer": "1 foot is the same as 12 inches.",
   "keep": [{"k": "gk", "p": [["ruler", 12, {"u": "in", "o": [0, 12, "1 foot"]}]]}, 0, {"k": "gk", "p": [["ruler", 12, {"u": "in", "o": [0, 12, "1 foot"]}], ["eq", "1 foot = {b:12} inches", 32], ["opt", ["10 inches", "12 inches"], {}]]}]
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Half a liter = 500 mL.",
+   "1 L = 1,000 mL.",
+   "Find the hundreds between 500 and 1,000.",
+   "So the answers are 600, 700, 800 and 900."
+  ],
+  "why": "We can compare when the units are the same.",
+  "say": [
+   "Half a liter is 500 mL.",
+   "1 L is 1,000 mL.",
+   "The answers are 600,",
+   "700, 800 and 900."
+  ],
+  "answer": "600, 700, 800 and 900.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["half a liter < ? mL < 1 L"]}]], "write": [{"k": "eq", "rows": ["half a liter < ? mL < 1 L"]}, {"k": "eq", "rows": ["half a liter < ? mL < 1 L"]}, {"k": "eq", "rows": ["half a liter < ? mL < 1 L"]}, {"k": "eq", "rows": ["half a liter < ? mL < 1 L"]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Half a liter is 500 mL.",
+   "Color B to 600 mL.",
+   "A has more. Color A to 800 mL.",
+   "So 800 mL > 600 mL."
+  ],
+  "why": "On the same pitcher, higher water means more water.",
+  "say": [
+   "Half a liter",
+   "is at the 500 mL mark.",
+   "A: 800 mL > B: 600 mL"
+  ],
+  "answer": "A: 800 mL > B: 600 mL. Check: both are above 500 mL. A is higher.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A: ? mL > B: ? mL"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A: ? mL > B: ? mL"]}], [{"k": "own"}, {"k": "eq", "rows": ["A: ? mL > B: 600 mL"]}], {"k": "own"}, [{"k": "own", "marks": [["fill", 92, 88.80000000000001, 146, 209.2, "b"], ["line", 93, 88.80000000000001, 237, 88.80000000000001, "b"], ["fill", 412, 141.6, 146, 156.4, "b"], ["line", 413, 141.6, 557, 141.6, "b"]]}, {"k": "eq", "rows": ["A: 800 mL > B: 600 mL"]}]]}
  }
 }

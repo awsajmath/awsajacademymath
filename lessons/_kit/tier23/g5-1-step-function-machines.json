@@ -25,6 +25,8 @@
   "29ce3fb950": "Smaller: rule × 10, output 30 first (input 3). Then 350.",
   "77544f508e": "Fewer: do the 2 rows with an input first (8 and 25). Then the 2 rows with an output.",
   "6a2b5b48f4": "Fewer: test Dana's rule only, 6 + 9. Then give 6 × 2 = 12 and half of 6 = 3.",
-  "a5173640e9": "Choice of 2: + 9 or − 9 to undo + 9? Then 45 − 9."
+  "a5173640e9": "Choice of 2: + 9 or − 9 to undo + 9? Then 45 − 9.",
+  "92e491d2cc": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "609a4d8b4f": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

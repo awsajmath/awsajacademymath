@@ -26,6 +26,7 @@
   "a3cc95da31": "Same thousands and hundreds, / so the *tens* decide. | 1 ten [<] 2 tens. / 4,512 [<] 4,521. / It is [False].",
   "dc9b5eb222": "Same units: m. / Same thousands, / so the *hundreds* decide. | 5 hundreds [>] 0 hundreds. / 2,500 m [>] 2,060 m.",
   "dc658f52d3": "The *greatest digit* goes / in the greatest place. | [7], then [5], then [4], then [1]. / The greatest number is [7,541].",
-  "629baea72e": "Same thousands, / so the *hundreds* decide. | 7 hundreds > 5 hundreds. / 5,718 [>] 5,518."
+  "629baea72e": "Same thousands, / so the *hundreds* decide. | 7 hundreds > 5 hundreds. / 5,718 [>] 5,518.",
+  "bbb6317ddc": "Look at the thousands first, / then the hundreds. | 4,500 < [5,147] < 7,200"
  }
 }

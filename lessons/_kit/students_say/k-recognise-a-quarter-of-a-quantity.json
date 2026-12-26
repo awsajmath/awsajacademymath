@@ -26,6 +26,8 @@
   "26ed65a38c": "Fourths need / *equal groups*. | 2, 2, 3, 1 / are [not equal]. / I circle [No].",
   "9d43301f48": "[14] comes *before* 19, / so [14] is *less*. | [14] is less / than 19.",
   "1323c843e8": "A fourth is / *1 equal part*. | A fourth of 12 / is [3], not 4. / I circle [False].",
-  "15bc633d1f": "4 *equal groups* / are fourths. | 4 groups of 2. / I circle [Yes]."
+  "15bc633d1f": "4 *equal groups* / are fourths. | 4 groups of 2. / I circle [Yes].",
+  "4d68ee6067": "Make 4 *equal groups*. / Look at 1 group. | A fourth of [8] is [2].",
+  "6b0b5309a2": "Make all 4 plates equal. / Count all the counters. | A fourth of [12] is [3]."
  }
 }

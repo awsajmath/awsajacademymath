@@ -27,6 +27,8 @@
   "73b9b67b12": "Smaller: compare 400 g and 900 g first. Then add 2 kg to both.",
   "f1057fbaa9": "Say it first: kilograms are heavier than grams. Then fill both blanks.",
   "2c9879c8f8": "Give the fact: 1 kg = 1,000 g is written. Ask, which is more, 800 or 1,000?",
-  "830933bb2f": "Point: student points to each long mark from 0 as the class counts in 100s."
+  "830933bb2f": "Point: student points to each long mark from 0 as the class counts in 100s.",
+  "6e593995e7": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "3aa3c60e80": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Add all 4 sides.",
-   "ask": "What is your answer?",
+   "say": "The hundredths make 13, so 1 tenth is exchanged.",
+   "ask": "What do 7 and 6 hundredths make?",
    "look_for": {
-    "right": "27.6 cm (4.5 + 9.3 + 4.5 + 9.3)",
-    "mistake": "Writing 13.8 (2 sides only)."
+    "right": "5.27 + 2.96 = 8.23 · 5.37 + 2.86 = 8.23 · 5.47 + 2.76 = 8.23. The 2 tenths digits add to 11. There are 8 ways.",
+    "mistake": "Uses 2 digits that add to 12."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 7.8 · 2: 9.94 · 3: 12.63 · 4: 27.6 cm (4.5 + 9.3 + 4.5 + 9.3)",
+    "right": "1: 7.8 · 2: 9.94 · 3: 12.63 · 4: 5.27 + 2.96 = 8.23 · 5.37 + 2.86 = 8.23 · 5.47 + 2.76 = 8.23. The 2 tenths digits add to 11. There are 8 ways.",
     "mistake": "3: writes 12.513: does not exchange 13 hundredths for 1 tenth and 3 hundredths."
    }
   },
@@ -219,6 +219,15 @@
   },
   {
    "n": 25,
+   "say": "The hundredths make 10. We exchange, and exchange again.",
+   "ask": "What goes with 0.36 to make 1?",
+   "look_for": {
+    "right": "2.36 + 1.64 = 4 · 5.25 + 3.75 = 9. Check: the parts after the points make 1.",
+    "mistake": "Forgets to exchange, so tenths are left."
+   }
+  },
+  {
+   "n": 26,
    "say": "Add each place and check the answer.",
    "ask": "Is 2.43 + 1.42 = 3.85 true?",
    "look_for": {

@@ -592,5 +592,38 @@
    "60",
    "6"
   ]
+ },
+ "youdo-12": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick 83.",
+   "It has 8 tens and 3 ones.",
+   "8 tens is 80.",
+   "So 83 = 80 + 3."
+  ],
+  "why": "All the numbers from 81 to 89 have 8 tens.",
+  "say": [
+   "Every number has 8 tens.",
+   "83 = 80 + 3"
+  ],
+  "answer": "83 = 80 + 3 · 87 = 80 + 7 · 81 = 80 + 1. Only the ones part changes.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["83 = ? + ?"]}]], "write": [{"k": "eq", "rows": ["83 = ? + ?"]}, {"k": "eq", "rows": ["83 = ? + 3"]}, {"k": "eq", "rows": ["83 = 80 + 3"]}, {"k": "eq", "rows": ["83 = 80 + 3", "87 = 80 + 7", "81 = 80 + 1"]}]}
+ },
+ "youdo-13": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick 30. It is 3 tens.",
+   "Pick 4. It is 4 ones.",
+   "3 tens and 4 ones is 34.",
+   "So 30 + 4 = 34."
+  ],
+  "why": "The tens part and the ones part make the number.",
+  "say": [
+   "Blue is the tens part.",
+   "Red is the ones part.",
+   "30 + 4 = 34"
+  ],
+  "answer": "30 + 4 = 34 · 50 + 8 = 58 · 30 + 8 = 38. 50 + 4 = 54 also works. There are 4 numbers.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["30 + ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["30 + ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["30 + 4 = ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["30 + 4 = 34", "50 + 8 = 58", "30 + 8 = 38"]}]]}
  }
 }

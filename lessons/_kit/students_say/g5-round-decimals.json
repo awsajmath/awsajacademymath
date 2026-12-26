@@ -27,6 +27,8 @@
   "bbdeea1c9e": "The ends are 2.09 and 2.10. / *Halfway* is 2.095. / 2.094 is [before] it. | 2.094 rounds / to [2.09].",
   "a8b566e7ae": "I look at / the *next digit* / after the place. | Whole: [12]. / Tenth: [12.2]. / Hundredth: [12.21].",
   "1ead0889ee": "The next tenth / after 4.9 / is [5.0]. | 4.96 is [past] 4.95. / It rounds to [5.0]. / It is [false].",
-  "e232ad4ad6": "*Halfway* is 2.5. / 2.8 is past it. | 2.8 is closer to 3 / than 2. / It rounds to [3]."
+  "e232ad4ad6": "*Halfway* is 2.5. / 2.8 is past it. | 2.8 is closer to 3 / than 2. / It rounds to [3].",
+  "51a0313a13": "Find a total / that *rounds* to 5 first. | [2.3] kg + [2.9] kg / = [5.2] kg",
+  "e8a067241b": "Look at the tenths digit. / Is it 5 or more? | The numbers are 4.56, 4.65 and [5.46]."
  }
 }

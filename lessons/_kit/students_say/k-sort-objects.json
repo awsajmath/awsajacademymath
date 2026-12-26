@@ -28,6 +28,8 @@
   "dba1d32157": "After we sort, / we *count* each group. | Green [4], orange [3].",
   "0cd7205e2e": "The same things sort / *more than 1 way*. | Big and small. / The rule is [size].",
   "4e96f3745e": "I check *one rule* / at a time. | Not color, not holes. / Hearts and squares. / The rule is [shape].",
-  "b862e8dd52": "Each hoop has *1 shape*. / The colors are mixed. | Circles and triangles. / The rule is [shape]."
+  "b862e8dd52": "Each hoop has *1 shape*. / The colors are mixed. | Circles and triangles. / The rule is [shape].",
+  "b7783f3e0c": "Find 3 that / are the same in one way. | The rule is [kind].",
+  "8e006c9046": "Pick a *rule*. / Draw 3 things that match. | The groups are sorted by [color]."
  }
 }

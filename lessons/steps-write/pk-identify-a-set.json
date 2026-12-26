@@ -474,28 +474,37 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the set that matches mine.",
+  "goal": "We find: one that works.",
   "steps": [
-   "My set has red, blue and yellow.",
-   "Look below. Which set has all 3 colors?",
-   "So this set matches. Circle it."
+   "Color the first set red, blue and yellow.",
+   "Look at the first set.",
+   "Color the second set red, blue and yellow.",
+   "So the 2 sets match."
   ],
-  "why": "The same set has the same colors.",
+  "why": "Matching sets have the same things.",
   "say": [
-   "Red, blue, yellow.",
-   "This set has all 3.",
-   "They match."
+   "Use the same 3 colors",
+   "in both boxes.",
+   "The 2 sets match."
   ],
-  "answer": "The set on the right matches. It has red, blue and yellow.",
-  "pic": {
-   "fp": "lzw63c",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -6, 500, 220], "marks": [["path", "M130 -3h224a12 12 0 0 1 12 12v76a12 12 0 0 1 -12 12h-224a12 12 0 0 1 -12 -12v-76a12 12 0 0 1 12 -12Z", "y"]]},
-    {"k": "own", "crop": [-8, -6, 500, 220], "marks": [["path", "M10 118h202a12 12 0 0 1 12 12v66a12 12 0 0 1 -12 12h-202a12 12 0 0 1 -12 -12v-66a12 12 0 0 1 12 -12Z", "y"], ["path", "M272 118h202a12 12 0 0 1 12 12v66a12 12 0 0 1 -12 12h-202a12 12 0 0 1 -12 -12v-66a12 12 0 0 1 12 -12Z", "y"]]},
-    {"k": "own", "crop": [-8, -6, 500, 220], "marks": [["path", "M274 118h198a14 14 0 0 1 14 14v62a14 14 0 0 1 -14 14h-198a14 14 0 0 1 -14 -14v-62a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The 2 sets match. Any 3 colors work. Both boxes must match.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M20 65a40 40 0 1 0 80 0a40 40 0 1 0 -80 0z", "r"], ["paint", "M116 65a40 40 0 1 0 80 0a40 40 0 1 0 -80 0z", "b"], ["paint", "M212 65a40 40 0 1 0 80 0a40 40 0 1 0 -80 0z", "y"], ["paint", "M346 65a40 40 0 1 0 80 0a40 40 0 1 0 -80 0z", "r"], ["paint", "M442 65a40 40 0 1 0 80 0a40 40 0 1 0 -80 0z", "b"], ["paint", "M538 65a40 40 0 1 0 80 0a40 40 0 1 0 -80 0z", "y"]]}]}
+ },
+ "youdo-7": {
+  "goal": "We find: our own problem that works.",
+  "steps": [
+   "Draw a sandwich. We eat it at lunch.",
+   "Draw a banana. We eat it at lunch.",
+   "Draw juice. We drink it at lunch.",
+   "So all 3 things belong. It is a lunch set."
+  ],
+  "why": "The things in a set belong together.",
+  "say": [
+   "Everything in the set goes with lunch.",
+   "All 3 things belong.",
+   "It is a lunch set."
+  ],
+  "answer": "Any 3 things to eat or drink work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M74 142.9C82.1 202.3 133.4 226.6 190.1 196.9C187.4 186.1 182 180.7 182 180.7C141.5 194.2 106.4 180.7 92.9 134.8z", "y"], ["paint", "M262.4 216L377.6 216L377.6 230.4L262.4 230.4z", "o"], ["paint", "M257.6 204L382.4 204L382.4 216L257.6 216z", "g"], ["paint", "M262.4 190.8L377.6 190.8L377.6 204L262.4 204z", "y"], ["paint", "M262.4 190.8L320 124.8L377.6 190.8z", "o"], ["path", "M519.84 152.68L529.64 131.12L541.4 131.12", "k"], ["paint", "M486.52 152.68L537.48 152.68L537.48 229.12L486.52 229.12z", "r"], ["paint", "M498.28 191.88C498.28 184.3 504.42 178.16 512 178.16C519.58 178.16 525.72 184.3 525.72 191.88C525.72 199.46 519.58 205.6 512 205.6C504.42 205.6 498.28 199.46 498.28 191.88z", "o"]]}]}
  }
 }

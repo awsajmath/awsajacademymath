@@ -27,6 +27,8 @@
   "e5efdaba2e": "Fewer: find A and B only and say which is greater. Then add C.",
   "96b1e5b35c": "Smaller: 640 ÷ 10 = 64 first. Then ÷ 100, then ÷ 1,000.",
   "ab6daf3d6e": "Smaller: 920 ÷ 10 = 92 first. Then ÷ 10 again.",
-  "660fdf4675": "Fewer: do 620 ÷ 10¹ and 620 ÷ 10² only. Ask, which way did the digits move?"
+  "660fdf4675": "Fewer: do 620 ÷ 10¹ and 620 ÷ 10² only. Ask, which way did the digits move?",
+  "2d679d6ae7": "Give the first number. The student finds the rest, then tries a different first number.",
+  "97b2390433": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

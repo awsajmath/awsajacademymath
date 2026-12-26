@@ -30,6 +30,8 @@
   "03be5310ec": "Smaller: 1 or 3 first, which comes before? Then 4 or 7.",
   "74ca6d9f62": "Fewer: show 2 cards only, 2 < 7 and 3 > 6. Ask, which is true?",
   "5b1be2b873": "Partly done: the 5 cubes are drawn. Student draws 4, then writes the sign.",
-  "d878eef1bf": "Choice of 2: greater than or less than? Point to the taller tower first."
+  "d878eef1bf": "Choice of 2: greater than or less than? Point to the taller tower first.",
+  "508f198b63": "Do 1 way together. Then the student makes a different one.",
+  "8e0f47eb33": "Do 1 way together. Then the student makes a different one."
  }
 }

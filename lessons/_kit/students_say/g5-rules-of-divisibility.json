@@ -29,6 +29,8 @@
   "80a438bbb3": "*1 example* breaks it. | 15 ends in 5. / 15 is [not] divisible by 10. / Dana is [not right].",
   "d91e9deb96": "*1 example* that breaks it / shows not always. | 9 is divisible by 3. / 9 ÷ 6 = 1 r 3. / It is [false].",
   "3e6206a3c8": "For 9, / I use the *digit sum*. | 6 + 3 = 9: [yes]. / 5 + 7 = 12: / 57 is [not] divisible by 9.",
-  "5420079870": "For 3 and 9, / I use the *digit sum*. | 5 + 2 + 2 = [9]. / 22 ÷ 4 = [5] r [2]. / 1 number does not work. / The rule is [false]."
+  "5420079870": "For 3 and 9, / I use the *digit sum*. | 5 + 2 + 2 = [9]. / 22 ÷ 4 = [5] r [2]. / 1 number does not work. / The rule is [false].",
+  "398d55d7f7": "First find 3 cards / that add to 9. | [4][5][0]",
+  "15b7366ae0": "Use the rule for 5. / Then use the rule for 3. | There could be 60, / 75 or [90] books."
  }
 }

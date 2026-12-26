@@ -27,6 +27,8 @@
   "1fd6bf0f98": "The *greater number* / is longer. | A is 5 cm. / B is 8 cm. / [B] is longer.",
   "3228116aba": "The *greater number* / is longer. | A is [5] cm. / B is [8] cm. / [B] is longer.",
   "9d30478f31": "*Longer* than 8, / *shorter* than 11. | It could be [9] cm.",
-  "b0d1f937ea": "Start on *0*. / Read the end number. | Start on 0. / End on 6. / It is [6] cm long."
+  "b0d1f937ea": "Start on *0*. / Read the end number. | Start on 0. / End on 6. / It is [6] cm long.",
+  "df7dfccc2c": "Start each line at 0. / Stop on a number. | A is [7] cm. / B is [4] cm.",
+  "97d1b2ded6": "Put one end at 0. / Read the other end. | It is about [4] cm long."
  }
 }

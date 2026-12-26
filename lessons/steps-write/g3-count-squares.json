@@ -434,5 +434,21 @@
    ]
   },
   "note": "Many answers are possible. Check that each shape has 6 squares joined along full sides."
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "2 half squares make 1 square.",
+   "I need 4 more squares to make 5.",
+   "Draw 4 whole squares. Join 2 half squares to them.",
+   "So the area is 5 squares."
+  ],
+  "why": "2 halves make 1 whole.",
+  "say": [
+   "2 half squares make 1 square.",
+   "4 squares and 2 half squares"
+  ],
+  "answer": "4 squares and 2 half squares. Also 3 and 4, 2 and 6, or 1 and 8.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? squares and 2 half squares"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? squares and 2 half squares"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M267.67 107.67L320 107.67L320 160L267.67 160z", "y"], ["paint", "M320 107.67L372.33 107.67L372.33 160L320 160z", "y"], ["paint", "M267.67 160L320 160L320 212.33L267.67 212.33z", "y"], ["paint", "M320 160L372.33 160L372.33 212.33L320 212.33z", "y"], ["paint", "M267.67 107.67L320 55.33L320 107.67z", "y"], ["paint", "M320 55.33L372.33 107.67L320 107.67z", "y"], ["path", "M267.67 107.67L320 55.33L372.33 107.67L372.33 212.33L267.67 212.33z", "r"], ["t", 293.83333333333337, 133.83333333333334, 1, "k", 26], ["t", 346.1666666666667, 133.83333333333334, 2, "k", 26], ["t", 293.83333333333337, 186.16666666666669, 3, "k", 26], ["t", 346.1666666666667, 186.16666666666669, 4, "k", 26]]}, {"k": "eq", "rows": ["4 squares and 2 half squares"]}]]}
  }
 }

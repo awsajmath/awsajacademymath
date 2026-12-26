@@ -413,44 +413,21 @@
   "note": "Answer key text is garbled ('It has 5 vertices. It could be a 4 or 5.'); entry follows the guide: 4 or 5 vertices, e.g. a square (4) or a pentagon (5)."
  },
  "youdo-7": {
-  "goal": "We find: how many vertices term 4 will have.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Term 1 has 4 vertices.",
-   "Term 2: 4 + 3 = 7.",
-   "Term 3: 7 + 4 = 11.",
-   "The next shape is a triangle. It has 3 vertices.",
-   "So 11 + 3 = 14. Term 4 will have 14 vertices."
+   "Draw a square: 4 vertices.",
+   "4 + 6 = 10. I need 6 more.",
+   "Draw a hexagon: 6 vertices.",
+   "So the shapes have 10 vertices in all."
   ],
-  "why": "Each term has 1 more shape. We add the vertices of the new shape.",
+  "why": "Count the vertices on both shapes.",
   "say": [
-   "A square adds 4.",
-   "A triangle adds 3.",
-   "11 and 3 make 14."
+   "Draw 1 shape. Count its vertices.",
+   "How many more?",
+   "4 + 6 = 10 vertices"
   ],
-  "answer": "The terms have 4, 7 and 11 vertices. Term 4 will have 14 vertices.",
-  "pic": {
-   "fp": "98c5bv",
-   "make": [
-    ["Make term 1: 1 paper square. Put a counter on each vertex.", {"k": "gk", "p": [["row", ["sh", "square", {"z": 92, "c": "g", "v": 1}]]]}],
-    ["This is term 2. Add a paper triangle. Put counters on it.", {"k": "gk", "p": [["row", ["sh", "square", {"z": 92, "c": "g", "v": 1}], ["sh", "triangle", {"z": 92, "c": "p", "v": 1}]]]}],
-    ["This is term 3. Add a paper square. Put counters on it.", {"k": "gk", "p": [["row", ["sh", "square", {"z": 92, "c": "g", "v": 1}], ["sh", "triangle", {"z": 92, "c": "p", "v": 1}], ["sh", "square", {"z": 92, "c": "g", "v": 1}]]]}],
-    ["Which shape comes next? Add it. Count all the counters.", {"k": "gk", "p": [["row", ["sh", "square", {"z": 92, "c": "g", "v": 1}], ["sh", "triangle", {"z": 92, "c": "p", "v": 1}], ["sh", "square", {"z": 92, "c": "g", "v": 1}], ["eq", "[?]", 56]]]}]
-   ],
-   "see": [
-    ["Look at the pattern. Name the shapes in each term.", {"k": "own", "crop": [-8, -4, 424, 174]}],
-    ["Term 1 is a square. Count its vertices: 4.", {"k": "own", "marks": [["dot", 14, 44, "r"], ["dot", 60, 44, "r"], ["dot", 60, 90, "r"], ["dot", 14, 90, "r"], ["t", 37, 132, "4", "b", 24]], "crop": [-8, -4, 424, 174]}],
-    ["Term 2 has a triangle too. It has 3 more vertices.", {"k": "own", "marks": [["dot", 154, 90, "r"], ["dot", 200, 90, "r"], ["dot", 177, 44, "r"], ["t", 37, 132, "4", "b", 24], ["t", 150, 132, "4 + 3", "b", 24]], "crop": [-8, -4, 424, 174]}],
-    ["Term 3 has a square too. It has 4 more vertices.", {"k": "own", "marks": [["dot", 348, 44, "r"], ["dot", 394, 44, "r"], ["dot", 394, 90, "r"], ["dot", 348, 90, "r"], ["t", 37, 132, "4", "b", 24], ["t", 150, 132, "7", "b", 24], ["t", 317, 132, "7 + 4", "b", 24]], "crop": [-8, -4, 424, 174]}],
-    ["So find the next shape. Add its vertices to the number for term 3.", [{"k": "own", "marks": [["t", 37, 132, "4", "b", 24], ["t", 150, 132, "7", "b", 24], ["t", 317, 132, "7 + 4", "b", 24]], "crop": [-8, -4, 424, 174]}, {"k": "gk", "p": [["row", ["sh", "square", {"z": 80, "c": "g"}], ["sh", "triangle", {"z": 80, "c": "p"}], ["sh", "square", {"z": 80, "c": "g"}], ["eq", "[?]", 52]]]}]]
-   ],
-   "write": [
-    {"k": "own", "marks": [["dot", 14, 44, "r"], ["dot", 60, 44, "r"], ["dot", 60, 90, "r"], ["dot", 14, 90, "r"], ["t", 37, 132, "4", "b", 24]], "crop": [-8, -4, 424, 174]},
-    {"k": "own", "marks": [["dot", 154, 90, "r"], ["dot", 200, 90, "r"], ["dot", 177, 44, "r"], ["t", 37, 132, "4", "b", 24], ["t", 150, 132, "4 + 3", "b", 24]], "crop": [-8, -4, 424, 174]},
-    {"k": "own", "marks": [["dot", 348, 44, "r"], ["dot", 394, 44, "r"], ["dot", 394, 90, "r"], ["dot", 348, 90, "r"], ["t", 37, 132, "4", "b", 24], ["t", 150, 132, "7", "b", 24], ["t", 317, 132, "7 + 4", "b", 24]], "crop": [-8, -4, 424, 174]},
-    [{"k": "own", "marks": [["t", 37, 132, "4", "b", 24], ["t", 150, 132, "7", "b", 24], ["t", 317, 132, "11", "b", 24]], "crop": [-8, -4, 424, 174]}, {"k": "gk", "p": [["row", ["t", "term 4", "k", 24], ["sh", "square", {"z": 80, "c": "g"}], ["sh", "triangle", {"z": 80, "c": "p"}], ["sh", "square", {"z": 80, "c": "g"}], ["sh", "triangle", {"z": 80, "c": "p", "v": 1}]], ["eq", "11 + 3 = [?]", 36]]}],
-    [{"k": "own", "marks": [["t", 37, 132, "4", "b", 24], ["t", 150, 132, "7", "b", 24], ["t", 317, 132, "11", "b", 24]], "crop": [-8, -4, 424, 174]}, {"k": "gk", "p": [["row", ["t", "term 4", "k", 24], ["sh", "square", {"z": 80, "c": "g"}], ["sh", "triangle", {"z": 80, "c": "p"}], ["sh", "square", {"z": 80, "c": "g"}], ["sh", "triangle", {"z": 80, "c": "p", "v": 1}]], ["eq", "11 + 3 = {b:14}", 36]]}]
-   ]
-  }
+  "answer": "4 + 6 = 10 vertices. 5 and 5, or 3 and 7, also work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4 + ? = 10 vertices"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["4 + ? = 10 vertices"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M209.33 42.67L209.33 147.33L104.67 147.33L104.67 42.67z", "y"], ["dot", 209.3259018078045, 42.67409819219548, "r"], ["dot", 209.3259018078045, 147.3259018078045, "r"], ["dot", 104.67409819219549, 147.32590180780454, "r"], ["dot", 104.67409819219547, 42.674098192195494, "r"], ["t", 157.0, 203, "4 vertices", "k", 28], ["paint", "M520 30.91L557 95L520 159.09L446 159.09L409 95L446 30.91z", "b"], ["dot", 520.0, 30.914120119951534, "r"], ["dot", 557.0, 95.0, "r"], ["dot", 520.0, 159.08587988004845, "r"], ["dot", 446.0, 159.08587988004848, "r"], ["dot", 409.0, 95.00000000000001, "r"], ["dot", 446.0, 30.914120119951534, "r"], ["t", 483.0, 203, "6 vertices", "k", 28]]}, {"k": "eq", "rows": ["4 + 6 = 10 vertices"]}]]}
  },
  "warm-0": {
   "goal": "We find: 1 more than 45.",

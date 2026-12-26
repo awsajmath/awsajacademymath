@@ -484,42 +484,37 @@
   "answer": "The missing value is 18."
  },
  "youdo-6": {
-  "goal": "We decide: who has more, Mo or Eman? We circle it.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Mo has 7 packets of 3. Multiply: 7 × 3.",
-   "Count in 3s, 7 times: 3, 6, 9, 12, 15, 18, 21.",
-   "Eman has 3 packets of 9: 9 + 9 + 9 = 27.",
-   "Compare: 27 is more than 21.",
-   "So Mo has 21 and Eman has 27. Eman has more. Circle Eman."
+   "I know 6 × 3 = 18.",
+   "Use the cards 6, 3 and 18.",
+   "18 shared into 3 equal groups is 6.",
+   "So 18 ÷ 3 = 6."
   ],
-  "why": "3 × 9 = 27 is more than 7 × 3 = 21.",
+  "why": "Each × fact gives division facts.",
   "say": [
-   "7 × 3 = 21.",
-   "9 + 9 + 9 = 27.",
-   "27 is more than 21.",
-   "Eman has more."
+   "Think of a × fact first.",
+   "18 ÷ 3 = 6"
   ],
-  "answer": "Mo has 21 and Eman has 27, so Eman has more."
+  "answer": "18 ÷ 3 = 6 · 24 ÷ 3 = 8 · 24 ÷ 8 = 3. 18 ÷ 6 = 3 works too.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["18 ÷ 3 = 6", "24 ÷ 3 = 8", "24 ÷ 8 = 3"]}]]}
  },
  "youdo-7": {
-  "goal": "We find: 13 × 3, 11 × 3 and 3 × 15, using 12 × 3 = 36.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Start at 12 × 3 = 36.",
-   "13 × 3 is 1 more group of 3: 36 + 3 = 39.",
-   "11 × 3 is 1 fewer group of 3: 36 − 3 = 33.",
-   "3 × 15 is the same as 15 × 3: 3 more groups of 3.",
-   "3 more 3s is 9. 36 + 9 = 45.",
-   "So 13 × 3 = 39, 11 × 3 = 33, 3 × 15 = 45."
+   "Pick 15 groups of 3.",
+   "15 is 3 more groups than 12.",
+   "3 more groups of 3 is 9.",
+   "So 15 × 3 = 36 + 9 = 45."
   ],
-  "why": "One more 3 is 39, one fewer 3 is 33, and 3 more 3s is 45.",
+  "why": "Each new group of 3 adds 3.",
   "say": [
-   "12 × 3 = 36.",
-   "13 × 3 = 39.",
-   "11 × 3 = 33.",
-   "3 × 15 = 45."
+   "1 more group is 3 more.",
+   "13 × 3",
+   "= 36 + 3 = 39"
   ],
-  "answer": "13 × 3 = 39, 11 × 3 = 33, and 3 × 15 = 45.",
-  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["arr", 3, 15, {"v": 12}], ["eq", "36 + 9 = 45", 38]]}, {"k": "gk", "p": [["eq", "13 × 3 = 36 + 3 = {b:39}", 38], ["eq", "11 × 3 = 36 − 3 = {b:33}", 38], ["eq", "3 × 15 = 36 + 9 = {b:45}", 38]]}]
+  "answer": "13 × 3 = 36 + 3 = 39 · 15 × 3 = 36 + 9 = 45 · 20 × 3 = 36 + 24 = 60. Check: add 3 for each new group.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 3 = 36 + 3 = ?"]}]], "write": [{"k": "eq", "rows": ["? × 3 = 36 + 3 = ?"]}, {"k": "eq", "rows": ["? × 3 = 36 + 3 = ?"]}, {"k": "eq", "rows": ["? × 3 = 36 + 3 = ?"]}, {"k": "eq", "rows": ["13 × 3 = 36 + 3 = 39", "15 × 3 = 36 + 9 = 45", "20 × 3 = 36 + 24 = 60"]}]}
  },
  "exit-0": {
   "goal": "We find: one × fact and one ÷ fact for 6 groups of 3.",

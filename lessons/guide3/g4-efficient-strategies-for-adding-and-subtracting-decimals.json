@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "QR 9.99 is QR 0.01 less than QR 10, so add QR 10 first.",
-   "ask": "What is the total cost?",
+   "say": "Subtract the ones, then the tenths.",
+   "ask": "What goes with 0.4 to make 1?",
    "look_for": {
-    "right": "QR 12.49 total; change QR 7.51",
-    "mistake": "Writes QR 12.50: adds QR 10 + QR 2.50 and forgets to take off QR 0.01."
+    "right": "8 − 2.6 = 5.4 · 10 − 4.6 = 5.4 · 7 − 1.6 = 5.4. The decimal must end in 6 tenths.",
+    "mistake": "Uses 8 − 3.4, which is 4.6."
    }
   },
   {
@@ -150,7 +150,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 9, then 9.5 · 2: 9, then 8.4 · 3: QR 10 + QR 2.50 − QR 0.01 = QR 12.49. QR 20 − QR 12.49 = QR 7.51.",
+    "right": "1: 9, then 9.5 · 2: 9, then 8.4 · 3: 8 − 2.6 = 5.4 · 10 − 4.6 = 5.4 · 7 − 1.6 = 5.4. The decimal must end in 6 tenths.",
     "mistake": "2: Writes 9.6: takes 3 from 12 and keeps the 0.6."
    }
   },
@@ -210,6 +210,15 @@
   },
   {
    "n": 24,
+   "say": "4.99 is close to 5.",
+   "ask": "Which whole number is close to 4.99?",
+   "look_for": {
+    "right": "4.99 + 3.2 = 8.19 · 1.99 + 6.5 = 8.49. Check: add the next whole number, then take away 0.01.",
+    "mistake": "Forgets to take away 0.01."
+   }
+  },
+  {
+   "n": 25,
    "say": "2.99 is close to 3, so take off the extra 0.01.",
    "ask": "What is 2.99 + 1.4?",
    "look_for": {

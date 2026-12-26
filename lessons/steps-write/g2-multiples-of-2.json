@@ -574,5 +574,38 @@
   ],
   "answer": "Even: 518, 34, 400. Odd: 63, 7, 285.",
   "pic": {"fp": "1lf6n4j", "make": [["Write each number on a card. Point to the ones digit of each card.", {"k": "cards", "items": ["63", "518", "34", "7", "400", "285"], "w": 6}], ["Take 34. The ones digit is 4. Take 4 counters. Then take 7 counters for 7.", {"k": "gk", "p": [["col", ["row", ["t", "34:", "n", 28], ["cu", [[4, "r"]], {"per": 11}]], ["row", ["t", "  7:", "n", 28], ["cu", [[7, "r"]], {"per": 11}]]]]}], ["Put the counters in pairs. Which number has 1 left over?", {"k": "gk", "p": [["col", ["row", ["t", "34:", "n", 28], ["cu", [[4, "r"]], {"per": 11}]], ["row", ["t", "  7:", "n", 28], ["cu", [[7, "r"]], {"per": 11}]]], ["t", "1 left over: ?", "n", 24]]}], ["7 has 1 left over. It is odd. 34 has 0 left over. It is even.", {"k": "gk", "p": [["col", ["row", ["t", "34:", "n", 28], ["grp", 2, 2, {"k": "ring"}]], ["row", ["t", "  7:", "n", 28], ["grp", 3, 2, {"k": "ring"}], ["cu", [[1, "r"]], {}]]]]}], ["Do the same for the ones digits of 63, 518, 400 and 285.", {"k": "cards", "items": ["63", "518", "34", "7", "400", "285"], "w": 6, "dim": [2, 3]}]], "see": [["Look at the table. It has a row for even and a row for odd.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["63", "518", "34", "7", "400", "285"], "w": 6}]], ["Learn the ones digits. Even numbers make pairs. Odd numbers have 1 left over.", {"k": "tab", "first": true, "head": ["", "ones digit"], "rows": [["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]]}], ["Write the numbers in a chart. Look at the ones column.", {"k": "pv", "cols": "H T O", "rows": ["63", "518", "34", "7", "400", "285"], "hl": ["O"]}], ["Look at 63. The 6 is in the tens. Which digit do we check?", [{"k": "pv", "cols": "H T O", "rows": ["63"], "hl": ["O"]}, {"k": "tab", "first": true, "head": ["", "ones digit"], "rows": [["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]]}]], ["We check the ones digit, 3. Find 3 in the list.", [{"k": "pv", "cols": "H T O", "rows": ["63"], "hl": ["O"], "ring": [[0, "O"]]}, {"k": "tab", "first": true, "head": ["", "ones digit"], "rows": [["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]]}]], ["So check each number. Write it in the even row or the odd row.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["63", "518", "34", "7", "400", "285"], "w": 6}]]], "write": [{"k": "tab", "first": true, "head": ["", "ones digit"], "rows": [["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]]}, [{"k": "cards", "items": ["63", "518", "34", "7", "400", "285"], "w": 6, "now": [1, 2, 4]}, {"k": "tab", "first": true, "head": ["", "ones digit"], "rows": [["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]], "hr": [0]}], [{"k": "cards", "items": ["63", "518", "34", "7", "400", "285"], "w": 6, "now": []}, {"k": "tab", "first": true, "head": ["", "ones digit"], "rows": [["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]], "hr": [1]}], [{"k": "cards", "items": ["63", "518", "34", "7", "400", "285"], "w": 6, "now": [0, 3, 5]}, {"k": "tab", "first": true, "head": ["", "ones digit"], "rows": [["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]], "hr": [1]}], [{"k": "own", "marks": [["t", 213, 34, "518, 34, 400", "b", 30], ["t", 213, 96, "63, 7, 285", "b", 30]], "h": 190}, {"k": "cards", "items": ["63", "518", "34", "7", "400", "285"], "w": 6, "now": []}]]}
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick an odd number: 3.",
+   "Count on from 3 to 20. That is 17.",
+   "17 is odd too.",
+   "So 3 + 17 = 20."
+  ],
+  "why": "2 odd numbers always make a multiple of 2.",
+  "say": [
+   "Check that both numbers are odd.",
+   "3 + 17 = 20"
+  ],
+  "answer": "3 + 17 = 20 · 9 + 11 = 20 · 5 + 15 = 20. 1 + 19 and 7 + 13 also work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 + ? = 20"]}]], "write": [{"k": "eq", "rows": ["3 + ? = 20"]}, {"k": "eq", "rows": ["3 + 17 = 20"]}, {"k": "eq", "rows": ["3 + 17 = 20"]}, {"k": "eq", "rows": ["3 + 17 = 20", "9 + 11 = 20", "5 + 15 = 20"]}]}
+ },
+ "youdo-11": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Look at the ones digit.",
+   "A multiple of 2 has an even ones digit.",
+   "The even digits are 0, 2, 4, 6 and 8.",
+   "So the missing digit can be 0, 2, 4, 6 or 8."
+  ],
+  "why": "Even numbers are multiples of 2.",
+  "say": [
+   "Only the ones digit matters.",
+   "The missing digit can be 0,",
+   "2, 4, 6 or 8."
+  ],
+  "answer": "0, 2, 4, 6 and 8.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["35?"]}]], "write": [{"k": "eq", "rows": ["35?"]}, {"k": "eq", "rows": ["35?"]}, {"k": "eq", "rows": ["35?"]}, {"k": "eq", "rows": ["35?"]}]}
  }
 }

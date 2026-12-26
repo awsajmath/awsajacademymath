@@ -1,221 +1,29 @@
 {
  "slug": "g5-miles-and-kilometres",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we convert between miles and kilometers.",
-   "ask": "Which is longer, 1 mile or 1 km?",
-   "look_for": {
-    "right": "1 mile; 5 miles is about 8 km.",
-    "mistake": "Thinking 1 km is longer."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes on your own.",
-   "ask": "How many meters are in 2 km?",
-   "look_for": {
-    "right": "1: 56 · 2: 2,000 · 3: < · 4: 36",
-    "mistake": "Writes 200 for 2: uses 100 m in a km, not 1,000."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Check each box and fix any mistake.",
-   "ask": "Which is greater, 0.46 or 0.6?",
-   "look_for": {
-    "right": "1: 56 · 2: 2,000 · 3: < · 4: 36",
-    "mistake": "Choosing 0.46 because 46 > 6."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Look at our path: today we use 5 miles ≈ 8 km to convert between miles and kilometers.",
-   "ask": "What did we learn last lesson?",
-   "look_for": {
-    "right": "We learned to solve word problems with metric measures in the same unit.",
-    "mistake": "Names today’s lesson, not last lesson."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 8 × 4?",
-   "look_for": {
-    "right": "5: 20 · 6: 32 · 7: approximately equal to",
-    "mistake": "Writes 12: adds 8 + 4 instead of multiplying."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Check your answers and check the ones you got right.",
-   "ask": "What does ≈ mean?",
-   "look_for": {
-    "right": "5: 20 · 6: 32 · 7: approximately equal to",
-    "mistake": "Says exactly equal to for 7: mixes up ≈ with =."
-   }
-  },
-  {
-   "n": 7,
-   "say": "5 miles is about 8 km, so multiply or divide both numbers.",
-   "ask": "What is 10 miles in km?",
-   "look_for": {
-    "right": "About 16 km.",
-    "mistake": "Adding 5 to both: 13 km."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Compare the bars.",
-   "ask": "Is 1 mile longer than 1 km?",
-   "look_for": {
-    "right": "True",
-    "mistake": "Saying false because 8 is more than 5."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Each step adds 5 miles and 8 km.",
-   "ask": "What is 15 miles in km?",
-   "look_for": {
-    "right": "24",
-    "mistake": "Writing 18 by adding 3."
-   }
-  },
-  {
-   "n": 10,
-   "say": "40 km is 5 groups of 8 km.",
-   "ask": "What is 40 km in miles?",
-   "look_for": {
-    "right": "25",
-    "mistake": "Writing 64 by multiplying."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Talk to your partner about who is right and why.",
-   "ask": "What is 10 miles in km?",
-   "look_for": {
-    "right": "Fatima: 16",
-    "mistake": "Ali: adds 5, not doubles."
-   }
-  },
-  {
-   "n": 12,
-   "say": "160 is 20 groups of 8.",
-   "ask": "What is 160 km in miles?",
-   "look_for": {
-    "right": "100 (8 × 20 = 160, 5 × 20 = 100)",
-    "mistake": "Writing 256 by going the wrong way."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Look at what Huda did to both numbers.",
-   "ask": "Is Huda right?",
-   "look_for": {
-    "right": "False: she added 5; double both: 16 km",
-    "mistake": "Agrees with 13 km: thinks adding 5 to both numbers keeps them equal."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Change 30 miles to km first.",
-   "ask": "Which road has the higher speed?",
-   "look_for": {
-    "right": "48; Road B (50 km per hour is more than about 48 km per hour)",
-    "mistake": "Choosing Road A because 30 mph sounds faster."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "5 miles is how many kilometers?",
-   "look_for": {
-    "right": "8",
-    "mistake": "Mixes up miles and kilometers."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "Is the number of miles more or less?",
-   "look_for": {
-    "right": "400",
-    "mistake": "Multiplies by 8, not divides."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "How many km is 15 miles?",
-   "look_for": {
-    "right": "56 km",
-    "mistake": "Adds 15 and 32 before converting."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "How far does Ali cycle in all?",
-   "look_for": {
-    "right": "1: 8 · 2: 400 · 3: 56 km (15 miles ≈ 24 km; 24 + 32 = 56)",
-    "mistake": "Adding 15 + 32 = 47."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is 20 miles in km?",
-   "look_for": {
-    "right": "1: 32 · 2: 45",
-    "mistake": "Writing 23 by adding 3."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Each step adds 5 miles and 8 km.",
-   "ask": "What is 20 miles in km?",
-   "look_for": {
-    "right": "32",
-    "mistake": "Writes 28: adds 4 to 24 instead of 8 for the next 5 miles."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Think about the bars: 5 miles is about 8 km.",
-   "ask": "Which sentence is true?",
-   "look_for": {
-    "right": "b) 1 mile is longer than 1 km.",
-    "mistake": "Chooses a): sees 8 km for 5 miles and thinks the bigger number means longer."
-   }
-  },
-  {
-   "n": 22,
-   "say": "45 is 9 groups of 5.",
-   "ask": "What is 45 miles in km?",
-   "look_for": {
-    "right": "72 (× 9)",
-    "mistake": "Writing 48 by adding 3."
-   }
-  },
-  {
-   "n": 23,
-   "say": "2.5 is half of 5.",
-   "ask": "What is 2.5 miles in km?",
-   "look_for": {
-    "right": "4 (half of each)",
-    "mistake": "Writing 5.5 by adding 3."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Change 50 miles to km first.",
-   "ask": "Which is farther?",
-   "look_for": {
-    "right": "50 miles (≈ 80 km, more than 75 km)",
-    "mistake": "Choosing 75 km because 75 > 50."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we convert between miles and kilometers.", "ask": "Which is longer, 1 mile or 1 km?", "look_for": {"right": "1 mile; 5 miles is about 8 km.", "mistake": "Thinking 1 km is longer."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "How many meters are in 2 km?", "look_for": {"right": "1: 56 · 2: 2,000 · 3: < · 4: 36", "mistake": "Writes 200 for 2: uses 100 m in a km, not 1,000."}},
+  {"n": 3, "say": "Check each box and fix any mistake.", "ask": "Which is greater, 0.46 or 0.6?", "look_for": {"right": "1: 56 · 2: 2,000 · 3: < · 4: 36", "mistake": "Choosing 0.46 because 46 > 6."}},
+  {"n": 4, "say": "Look at our path: today we use 5 miles ≈ 8 km to convert between miles and kilometers.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to solve word problems with metric measures in the same unit.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 5, "say": "Answer the 3 checks on your own.", "ask": "What is 8 × 4?", "look_for": {"right": "5: 20 · 6: 32 · 7: approximately equal to", "mistake": "Writes 12: adds 8 + 4 instead of multiplying."}},
+  {"n": 6, "say": "Check your answers and check the ones you got right.", "ask": "What does ≈ mean?", "look_for": {"right": "5: 20 · 6: 32 · 7: approximately equal to", "mistake": "Says exactly equal to for 7: mixes up ≈ with =."}},
+  {"n": 7, "say": "5 miles is about 8 km, so multiply or divide both numbers.", "ask": "What is 10 miles in km?", "look_for": {"right": "About 16 km.", "mistake": "Adding 5 to both: 13 km."}},
+  {"n": 8, "say": "Compare the bars.", "ask": "Is 1 mile longer than 1 km?", "look_for": {"right": "True", "mistake": "Saying false because 8 is more than 5."}},
+  {"n": 9, "say": "Each step adds 5 miles and 8 km.", "ask": "What is 15 miles in km?", "look_for": {"right": "24", "mistake": "Writing 18 by adding 3."}},
+  {"n": 10, "say": "40 km is 5 groups of 8 km.", "ask": "What is 40 km in miles?", "look_for": {"right": "25", "mistake": "Writing 64 by multiplying."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 10 miles in km?", "look_for": {"right": "Fatima: 16", "mistake": "Ali: adds 5, not doubles."}},
+  {"n": 12, "say": "160 is 20 groups of 8.", "ask": "What is 160 km in miles?", "look_for": {"right": "100 (8 × 20 = 160, 5 × 20 = 100)", "mistake": "Writing 256 by going the wrong way."}},
+  {"n": 13, "say": "Look at what Huda did to both numbers.", "ask": "Is Huda right?", "look_for": {"right": "False: she added 5; double both: 16 km", "mistake": "Agrees with 13 km: thinks adding 5 to both numbers keeps them equal."}},
+  {"n": 14, "say": "Change 30 miles to km first.", "ask": "Which road has the higher speed?", "look_for": {"right": "48; Road B (50 km per hour is more than about 48 km per hour)", "mistake": "Choosing Road A because 30 mph sounds faster."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "5 miles is how many kilometers?", "look_for": {"right": "8", "mistake": "Mixes up miles and kilometers."}},
+  {"n": 16, "say": "Now try this one on your own.", "ask": "Is the number of miles more or less?", "look_for": {"right": "400", "mistake": "Multiplies by 8, not divides."}},
+  {"n": 17, "say": "First change 40 km to miles: about 25 miles.", "ask": "How many miles are about 40 km?", "look_for": {"right": "10 miles + 15 miles ≈ 40 km · 5 miles + 20 miles ≈ 40 km. The 2 numbers add to 25 miles.", "mistake": "Makes the miles add to 40."}},
+  {"n": 18, "say": "Check your answers and fix any mistakes.", "ask": "How far does Ali cycle in all?", "look_for": {"right": "1: 8 · 2: 400 · 3: 10 miles + 15 miles ≈ 40 km · 5 miles + 20 miles ≈ 40 km. The 2 numbers add to 25 miles.", "mistake": "Adding 15 + 32 = 47."}},
+  {"n": 19, "say": "Do the exit ticket on your own, then check how you feel.", "ask": "What is 20 miles in km?", "look_for": {"right": "1: 32 · 2: 45", "mistake": "Writing 23 by adding 3."}},
+  {"n": 20, "say": "Each step adds 5 miles and 8 km.", "ask": "What is 20 miles in km?", "look_for": {"right": "32", "mistake": "Writes 28: adds 4 to 24 instead of 8 for the next 5 miles."}},
+  {"n": 21, "say": "Think about the bars: 5 miles is about 8 km.", "ask": "Which sentence is true?", "look_for": {"right": "b) 1 mile is longer than 1 km.", "mistake": "Chooses a): sees 8 km for 5 miles and thinks the bigger number means longer."}},
+  {"n": 22, "say": "45 is 9 groups of 5.", "ask": "What is 45 miles in km?", "look_for": {"right": "72 (× 9)", "mistake": "Writing 48 by adding 3."}},
+  {"n": 23, "say": "2.5 is half of 5.", "ask": "What is 2.5 miles in km?", "look_for": {"right": "4 (half of each)", "mistake": "Writing 5.5 by adding 3."}},
+  {"n": 24, "say": "Change 50 miles to km first.", "ask": "Which is farther?", "look_for": {"right": "50 miles (≈ 80 km, more than 75 km)", "mistake": "Choosing 75 km because 75 > 50."}},
+  {"n": 25, "say": "Multiply 5 miles and 8 km by the same number.", "ask": "What is 8 × 7?", "look_for": {"right": "35 miles ≈ 56 km · 50 miles ≈ 80 km. The km can be 56, 64, 72, 80, 88 or 96.", "mistake": "Adds the same number to 5 and 8."}}
+ ]}

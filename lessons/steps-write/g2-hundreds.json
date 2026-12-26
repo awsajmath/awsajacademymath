@@ -470,34 +470,21 @@
   "fill": ["700"]
  },
  "youdo-8": {
-  "goal": "We find: how many more bags Amir needs.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Amir needs 700. Amir has 400.",
-   "Count on in 100s: 500, 600, 700.",
-   "Each 100 is 1 more bag. Count the hundreds.",
-   "So 400 + 300 = 700. Amir needs 3 more bags."
+   "1 group of 100 is 10 tens.",
+   "2 groups of 100 are 20 tens.",
+   "Pick 3 tens left: 20 + 3 = 23.",
+   "So Amir could have 23 tens."
   ],
-  "why": "The missing part is 3 hundreds. Each bag is 1 hundred.",
+  "why": "10 tens make 1 hundred.",
   "say": [
-   "Amir has 4 hundreds.",
-   "Amir needs 7 hundreds.",
-   "3 more bags."
+   "10 tens make 1 group of 100.",
+   "23 tens = 2 groups",
+   "of 100 and 3 tens left"
   ],
-  "answer": "Amir needs 3 more bags.",
-  "pic": {
-   "fp": "s9p6d6",
-   "make": [
-    ["Take 1 hundred flat for each 100 counters. Amir has 400. Put out 4 flats.", {"k": "gk", "p": [["b10", 4, 0, 0]]}],
-    ["Amir needs 700. That is 7 hundreds. Make 7 places and fill 4.", {"k": "grp", "n": 7, "each": 1, "as": "txt", "t": "100", "done": 4}],
-    ["Point to each empty place. Each one needs 1 bag of 100.", {"k": "grp", "n": 7, "each": 1, "as": "txt", "t": "100", "done": 4, "ring": [4, 5, 6]}]
-   ],
-   "see": [
-    ["Read the story two times. Amir has 400 counters: 4 bags of 100. Amir needs 700.", {"k": "own"}],
-    ["Draw a bar for 700. Amir has 400. Find the missing part.", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"parts": [[400, "400", "b"], [300, "?", "w"]], "top": "700"}]}]],
-    ["Start at 400. Jump in 100s until you land on 700. Each jump is 1 bag.", [{"k": "own", "h": 120}, {"k": "line", "lo": 0, "hi": 800, "step": 100, "jumps": [[400, 500, "100"], [500, 600, "100"], [600, 700, "100"]], "ring": [400, 700]}]],
-    ["So count the jumps. Write how many more bags Amir needs.", "="]
-   ]
-  }
+  "answer": "23 tens = 2 groups of 100 and 3 tens left · 25 tens = 2 groups of 100 and 5 tens left · 28 tens = 2 groups of 100 and 8 tens left. Any number from 21 to 29 tens.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? tens = 2 groups of 100 and ? tens left"]}]], "write": [{"k": "eq", "rows": ["? tens = 2 groups of 100 and ? tens left"]}, {"k": "eq", "rows": ["? tens = 2 groups of 100 and ? tens left"]}, {"k": "eq", "rows": ["23 tens = 2 groups of 100 and 3 tens left"]}, {"k": "eq", "rows": ["23 tens = 2 groups of 100 and 3 tens left", "25 tens = 2 groups of 100 and 5 tens left", "28 tens = 2 groups of 100 and 8 tens left"]}]}
  },
  "youdo-10": {
   "goal": "We find: how many counters Noor has now.",
@@ -535,5 +522,21 @@
   ],
   "answer": "There are 900 crayons.",
   "pic": {"fp": "ptb0el", "make": [["Take 1 hundred flat for 1 box. It is 100 crayons.", {"k": "gk", "p": [["b10", 1, 0, 0]]}], ["Take 1 flat for each box. Put out 9 flats.", {"k": "gk", "p": [["b10", 9, 0, 0]]}], ["Touch each flat. Count in 100s: 100, 200, and go on to the last flat.", {"k": "gk", "p": [["b10", 9, 0, 0]]}]], "see": [["Read the story two times. Look at the boxes. Each box has 100 crayons.", {"k": "own"}], ["Look at the picture. Touch each box. Count the boxes.", {"k": "own", "marks": [["t", 15, 16, "1", "r", 20], ["t", 105, 16, "2", "r", 20], ["t", 195, 16, "3", "r", 20], ["t", 285, 16, "4", "r", 20], ["t", 375, 16, "5", "r", 20], ["t", 15, 88, "6", "r", 20], ["t", 105, 88, "7", "r", 20], ["t", 195, 88, "8", "r", 20], ["t", 285, 88, "9", "r", 20]], "crop": [-4, -2, 454, 146]}], ["Make 1 jump of 100 for each box: 9 jumps.", [{"k": "own", "h": 120}, {"k": "line", "lo": 0, "hi": 1000, "step": 100, "jumps": [[0, 100, "100"], [100, 200, "100"], [200, 300, "100"], [300, 400, "100"], [400, 500, "100"], [500, 600, "100"], [600, 700, "100"], [700, 800, "100"], [800, 900, "100"]], "ask": [900]}]], ["So write the number where the last jump lands.", [{"k": "own", "h": 120}, {"k": "line", "lo": 0, "hi": 1000, "step": 100, "jumps": [[0, 100, "100"], [100, 200, "100"], [200, 300, "100"], [300, 400, "100"], [400, 500, "100"], [500, 600, "100"], [600, 700, "100"], [700, 800, "100"], [800, 900, "100"]], "ask": [900]}]]]}
+ },
+ "youdo-12": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "500 is 5 hundreds.",
+   "Exchange 1 hundred for 10 tens.",
+   "Now there are 4 hundreds and 10 tens.",
+   "So 4 hundreds and 10 tens = 500."
+  ],
+  "why": "10 tens make 1 hundred.",
+  "say": [
+   "1 hundred is 10 tens.",
+   "4 hundreds and 10 tens = 500"
+  ],
+  "answer": "4 hundreds and 10 tens = 500 · 3 hundreds and 20 tens = 500 · 2 hundreds and 30 tens = 500. Also 1 hundred and 40 tens.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? hundreds and ? tens = 500"]}]], "write": [{"k": "eq", "rows": ["? hundreds and ? tens = 500"]}, {"k": "eq", "rows": ["? hundreds and 10 tens = 500"]}, {"k": "eq", "rows": ["4 hundreds and 10 tens = 500"]}, {"k": "eq", "rows": ["4 hundreds and 10 tens = 500", "3 hundreds and 20 tens = 500", "2 hundreds and 30 tens = 500"]}]}
  }
 }

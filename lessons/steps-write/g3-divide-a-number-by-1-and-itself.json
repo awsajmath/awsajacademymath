@@ -356,20 +356,21 @@
   "answer": "16 children get a card."
  },
  "youdo-6": {
-  "goal": "We find: 30 ÷ 1 ÷ 6.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "30 ÷ 1 = 30. The number stays the same.",
-   "30 ÷ 6: count in 6s: 6, 12, 18, 24, 30.",
-   "That is 5 counts: 30 ÷ 6 = 5.",
-   "So 30 ÷ 1 ÷ 6 = 5."
+   "Divide 1 step at a time.",
+   "20 ÷ 1 = 20.",
+   "20 ÷ 4 = 5.",
+   "So 20 ÷ 1 ÷ 4 = 5."
   ],
-  "why": "Check: 6 × 5 = 30.",
+  "why": "A number divided by 1 stays the same.",
   "say": [
-   "30 ÷ 1 = 30.",
-   "30 ÷ 6 = 5."
+   "Dividing by 1 does",
+   "not change the number.",
+   "20 ÷ 1 ÷ 4 = 5"
   ],
-  "answer": "30 ÷ 1 ÷ 6 = 5.",
-  "keep": [1, {"k": "gk", "p": [["nl", 0, 30, 1, {"l": [0, 6, 12, 18, 24, 30], "j": [[0, 6, "+6", 1], [6, 12, "+6", 1], [12, 18, "+6", 1], [18, 24, "+6", 1], [24, 30, "+6", 1]]}], ["eq", "30 ÷ 6 = [?]", 38]]}, 2, [{"k": "bar", "rows": [{"lab": "", "parts": [[5, "5", "b"], [5, "5", "b"], [5, "5", "b"], [5, "5", "b"], [5, "5", "b"], [5, "5", "b"]], "top": "30"}]}, {"k": "gk", "p": [["eq", "30 ÷ 1 = 30", 32], ["eq", "30 ÷ 6 = 5", 32], ["eq", "30 ÷ 1 ÷ 6 = {b:5}", 38]]}]]
+  "answer": "20 ÷ 1 ÷ 4 = 5 · 40 ÷ 1 ÷ 8 = 5 · 5 ÷ 1 ÷ 1 = 5. The first number is 5 times the last number.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 1 ÷ ? = 5"]}]], "write": [{"k": "eq", "rows": ["? ÷ 1 ÷ ? = 5"]}, {"k": "eq", "rows": ["20 ÷ 1 ÷ ? = 5"]}, {"k": "eq", "rows": ["20 ÷ 1 ÷ 4 = 5"]}, {"k": "eq", "rows": ["20 ÷ 1 ÷ 4 = 5", "40 ÷ 1 ÷ 8 = 5", "5 ÷ 1 ÷ 1 = 5"]}]}
  },
  "youdo-7": {
   "goal": "We find: 13 ÷ 1 = ?",
@@ -384,5 +385,21 @@
    "13 ÷ 1 = 13."
   ],
   "answer": "13 ÷ 1 = 13."
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Divide by 1: 8 ÷ 1 = 8.",
+   "Divide by itself: 8 ÷ 8 = 1.",
+   "1 can be divided by itself too: 1 ÷ 1 = 1.",
+   "So there are 3 ways."
+  ],
+  "why": "A number divided by itself is 1.",
+  "say": [
+   "Try 1 and 8 in each place.",
+   "8 ÷ 1 = 8"
+  ],
+  "answer": "8 ÷ 1 = 8 · 8 ÷ 8 = 1 · 1 ÷ 1 = 1. 1 ÷ 8 is not a whole number.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["8 ÷ 1 = 8"]}]], "write": [{"k": "eq", "rows": ["8 ÷ 1 = 8"]}, {"k": "eq", "rows": ["8 ÷ 1 = 8"]}, {"k": "eq", "rows": ["8 ÷ 1 = 8"]}, {"k": "eq", "rows": ["8 ÷ 1 = 8", "8 ÷ 8 = 1", "1 ÷ 1 = 1"]}]}
  }
 }

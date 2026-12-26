@@ -324,24 +324,21 @@
   "answer": "The common factors of 20 and 50 are 1, 2, 5 and 10."
  },
  "youdo-6": {
-  "goal": "We find: the greatest common factor of 24 and 36.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The factors of 24 are 1, 2, 3, 4, 6, 8, 12, 24.",
-   "The factors of 36 are 1, 2, 3, 4, 6, 9, 12, 18, 36.",
-   "Ring each number in both lists: 1, 2, 3, 4, 6, 12.",
-   "Find the greatest ringed number.",
-   "So the greatest common factor of 24 and 36 is 12."
+   "6 is a factor of a number if 6 divides it.",
+   "6 × 2 = 12 and 6 × 3 = 18.",
+   "12 and 18 are between 10 and 40.",
+   "So 6 is a common factor of 12 and 18."
   ],
-  "why": "12 divides 24 and 36 with no remainder. No greater number does.",
+  "why": "A common factor divides both numbers.",
   "say": [
-   "List both sets of factors.",
-   "Ring the ones in both.",
-   "The greatest is 12."
+   "6 must divide both numbers",
+   "with none left.",
+   "12 and 18"
   ],
-  "answer": "The common factors of 24 and 36 are 1, 2, 3, 4, 6 and 12, and the greatest is 12.",
-  "keep": [{"k": "tab", "rows": [["24:", "1", "2", "3", "4", "6", "8", "12", "24", ""], ["36:", "?", "?", "?", "?", "?", "?", "?", "?", "?"]], "first": true}, {"k": "tab", "rows": [["24:", "1", "2", "3", "4", "6", "8", "12", "24", ""], ["36:", "1", "2", "3", "4", "6", "9", "12", "18", "36"]], "first": true}, 2, 3, [{"k": "tab", "rows": [["24:", "1", "2", "3", "4", "6", "8", "12", "24", ""], ["36:", "1", "2", "3", "4", "6", "9", "12", "18", "36"]], "first": true, "ring": [[0, 1], [1, 1], [0, 2], [1, 2], [0, 3], [1, 3], [0, 4], [1, 4], [0, 5], [1, 5], [0, 7], [1, 7]]}, {"k": "eq", "rows": ["greatest: 12"]}]],
-  "seePics": [-1, -1, {"k": "tab", "rows": [["24:", "1", "2", "3", "4", "6", "8", "12", "24", ""], ["36:", "1", "2", "3", "4", "6", "9", "12", "18", "36"]], "first": true, "ring": [[0, 1], [1, 1], [0, 2], [1, 2], [0, 3], [1, 3], [0, 4], [1, 4], [0, 5], [1, 5], [0, 7], [1, 7]]}, [{"k": "tab", "rows": [["24:", "1", "2", "3", "4", "6", "8", "12", "24", ""], ["36:", "1", "2", "3", "4", "6", "9", "12", "18", "36"]], "first": true, "ring": [[0, 1], [1, 1], [0, 2], [1, 2], [0, 3], [1, 3], [0, 4], [1, 4], [0, 5], [1, 5], [0, 7], [1, 7]]}, {"k": "eq", "rows": ["greatest: ?"]}]],
-  "makePics": [[{"k": "arr", "r": 1, "c": 24}, {"k": "arr", "r": 2, "c": 12}, {"k": "arr", "r": 3, "c": 8}], [{"k": "arr", "r": 2, "c": 12}, {"k": "tab", "rows": [["24:", "?", "?", "?", "?", "?", "?", "?", "?"]], "first": true}], [{"k": "arr", "r": 1, "c": 36}, {"k": "arr", "r": 2, "c": 18}, {"k": "arr", "r": 3, "c": 12}], [{"k": "tab", "rows": [["24:", "1", "2", "3", "4", "6", "8", "12", "24", ""], ["36:", "1", "2", "3", "4", "6", "9", "12", "18", "36"]], "first": true}, {"k": "eq", "rows": ["in both: ?"]}]]
+  "answer": "12 and 18 · 24 and 30 · 12 and 36. Use any 2 of 12, 18, 24, 30 and 36.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? and ?"]}]], "write": [{"k": "eq", "rows": ["? and ?"]}, {"k": "eq", "rows": ["12 and 18"]}, {"k": "eq", "rows": ["12 and 18"]}, {"k": "eq", "rows": ["12 and 18", "24 and 30", "12 and 36"]}]}
  },
  "exit-0": {
   "goal": "We find: all the factors of 24.",
@@ -467,44 +464,21 @@
   "fill": [null, "✓", "✗", "✓"]
  },
  "youdo-7": {
-  "goal": "We find: the greatest number of bags for 24 pencils and 18 erasers.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "The number of bags must divide 24 and 18.",
-   "Factors of 24: 1, 2, 3, 4, 6, 8, 12, 24.",
-   "Factors of 18: 1, 2, 3, 6, 9, 18.",
-   "Find the greatest number in both lists. Divide 24 and 18 by it.",
-   "So there are 6 bags. 24 ÷ 6 = 4 pencils and 18 ÷ 6 = 3 erasers in each bag."
+   "My number has the factor 4: 4, 8, 12, 16, 20, 24, 28.",
+   "Factors of 12: 1, 2, 3, 4, 6, 12.",
+   "3 must not be a factor, so take out 12 and 24.",
+   "So 8, 16 and 20 work."
   ],
-  "why": "6 is the greatest common factor of 24 and 18. No pencils or erasers are left over.",
+  "why": "A common factor is in both lists.",
   "say": [
-   "Find the greatest common factor.",
-   "It is 6: make 6 bags.",
-   "4 pencils and 3 erasers each."
+   "My number has the factor 4,",
+   "but not 3.",
+   "8, 16 and 20"
   ],
-  "answer": "There are 6 bags, each with 4 pencils and 3 erasers.",
-  "pic": {
-   "fp": "eyew2s",
-   "make": [
-    ["Take 24 red counters for pencils. Take 18 orange counters for erasers.", [{"k": "arr", "r": 1, "c": 24}, {"k": "arr", "r": 1, "c": 18, "c1": "o"}]],
-    ["Make 3 bags. Each row is 1 bag: 8 pencils and 6 erasers. None are left over.", [{"k": "arr", "r": 3, "c": 8, "hr": [0, 1, 2]}, {"k": "arr", "r": 3, "c": 6, "c1": "o", "hr": [0, 1, 2]}]],
-    ["Try 4 bags. The pencils fit, but 2 erasers are left over.", [{"k": "grp", "n": 4, "each": 6}, {"k": "grp", "n": 4, "each": 4, "left": 2, "c": "o"}]],
-    ["Try more bags. What is the greatest number with no pencils and no erasers left over?", {"k": "cards", "items": ["5 bags", "6 bags", "8 bags", "9 bags", "12 bags", "18 bags"], "w": 3}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 24 pencils and 18 erasers.", {"k": "story", "nums": ["24 pencils", "18 erasers"], "q": "What is the greatest number of bags?"}],
-    ["The number of bags must divide 24. Write the factors of 24.", {"k": "tab", "first": true, "rows": [["24", 1, 2, 3, 4, 6, 8, 12, 24]]}],
-    ["It must divide 18 too. Write the factors of 18.", {"k": "tab", "first": true, "rows": [["24", 1, 2, 3, 4, 6, 8, 12, 24], ["18", 1, 2, 3, 6, 9, 18]]}],
-    ["Ring the numbers in both rows. We want the greatest number of bags.", {"k": "tab", "first": true, "rows": [["24", 1, 2, 3, 4, 6, 8, 12, 24], ["18", 1, 2, 3, 6, 9, 18]], "ring": [[0, 1], [0, 2], [0, 3], [0, 5], [1, 1], [1, 2], [1, 3], [1, 4]]}],
-    ["So write the number of bags. Share both bars. Write what is in 1 bag.", {"k": "bar", "rows": [{"parts": [[4, "?"], [20, "", "w"]], "lab": "pencils", "top": "24", "under": [[0, 0, "1 bag"]]}, {"parts": [[3, "?", "g"], [15, "", "w"]], "lab": "erasers", "top": "18", "under": [[0, 0, "1 bag"]]}]}]
-   ],
-   "write": [
-    {"k": "story", "nums": ["24 pencils", "18 erasers"], "q": "What is the greatest number of bags?"},
-    {"k": "tab", "first": true, "rows": [["24", 1, 2, 3, 4, 6, 8, 12, 24]]},
-    {"k": "tab", "first": true, "rows": [["24", 1, 2, 3, 4, 6, 8, 12, 24], ["18", 1, 2, 3, 6, 9, 18]]},
-    {"k": "tab", "first": true, "rows": [["24", 1, 2, 3, 4, 6, 8, 12, 24], ["18", 1, 2, 3, 6, 9, 18]], "ring": [[0, 1], [0, 2], [0, 3], [0, 5], [1, 1], [1, 2], [1, 3], [1, 4]]},
-    {"k": "bar", "rows": [{"n": [6, 4, "4", "o"], "lab": "pencils", "top": "24", "under": [[0, 0, "1 bag"]]}, {"n": [6, 3, "3", "g"], "lab": "erasers", "top": "18", "under": [[0, 0, "1 bag"]]}]}
-   ]
-  }
+  "answer": "8, 16 and 20. 4 and 28 also work. 12 and 24 do not.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["8, 16 and 20"]}]], "write": [{"k": "eq", "rows": ["8, 16 and 20"]}, {"k": "eq", "rows": ["8, 16 and 20"]}, {"k": "eq", "rows": ["8, 16 and 20"]}, {"k": "eq", "rows": ["8, 16 and 20"]}]}
  },
  "warm-0": {
   "goal": "We find: 8 × 6 = ?",

@@ -1210,6 +1210,12 @@ import extra_new as _XN; _XN.add_items(LESSONS, globals())
 import exit_match as _EM; _EM.change(LESSONS, globals())
 # the I Do shows what the Exit ticket asks (ido_exit.py), then We Do 1 is a Talk first question (talk_first.py) (Tim, 25 Dec)
 import ido_exit as _IE, talk_first as _TF; _IE.change(LESSONS, globals()); _TF.change(LESSONS)
+# a challenge problem in every lesson, one in You Do and one in Extra Practice (lesson_challenge/build.py, Tim, 25 Dec)
+def _lesson_challenge():
+    import importlib.util, os
+    f = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lesson_challenge', 'build.py')
+    m = importlib.util.spec_from_file_location('lesson_challenge_build', f); mod = importlib.util.module_from_spec(m); m.loader.exec_module(mod); mod.change(LESSONS)
+_lesson_challenge()
 
 
 # ---------- arrowheads (check_arrows.py): every head drawn as a small triangle sits with its tip on the end of its line

@@ -412,29 +412,22 @@
   }
  },
  "youdo-4": {
-  "goal": "We find: 1 more button for each hoop.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Look in each hoop. What color?",
-   "These are red. Draw 1 more red.",
-   "So these are blue. Draw 1 more blue."
+   "Pick blue.",
+   "Draw a big blue button.",
+   "Draw a small blue button.",
+   "So the color is the same and the sizes are different."
   ],
-  "why": "All the buttons in a hoop are the same color.",
+  "why": "Buttons can be the same in one way and different in another.",
   "say": [
-   "Red goes with red.",
-   "Blue goes with blue."
+   "Pick 1 color.",
+   "Draw big, then small.",
+   "The color",
+   "is the same and the sizes"
   ],
-  "answer": "There is 1 more red button and 1 more blue button.",
-  "pic": {
-   "fp": "15wtl0k",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-2, -2, 332, 344]},
-    {"k": "own", "crop": [-2, -2, 332, 344], "marks": [["paint", "M250 79a29 29 0 1 0 58 0a29 29 0 1 0 -58 0Z", "r", 1], ["paint", "M267.3292682926829 79.0a4.597560975609756 4.597560975609756 0 1 0 9.195121951219512 0a4.597560975609756 4.597560975609756 0 1 0 -9.195121951219512 0Z", "w", 1], ["paint", "M281.4756097560975 79.0a4.597560975609756 4.597560975609756 0 1 0 9.195121951219512 0a4.597560975609756 4.597560975609756 0 1 0 -9.195121951219512 0Z", "w", 1]]},
-    {"k": "own", "crop": [-2, -2, 332, 344], "marks": [["paint", "M250 79a29 29 0 1 0 58 0a29 29 0 1 0 -58 0Z", "r", 1], ["paint", "M267.3292682926829 79.0a4.597560975609756 4.597560975609756 0 1 0 9.195121951219512 0a4.597560975609756 4.597560975609756 0 1 0 -9.195121951219512 0Z", "w", 1], ["paint", "M281.4756097560975 79.0a4.597560975609756 4.597560975609756 0 1 0 9.195121951219512 0a4.597560975609756 4.597560975609756 0 1 0 -9.195121951219512 0Z", "w", 1], ["paint", "M250 261a29 29 0 1 0 58 0a29 29 0 1 0 -58 0Z", "b", 1], ["paint", "M267.3292682926829 261.0a4.597560975609756 4.597560975609756 0 1 0 9.195121951219512 0a4.597560975609756 4.597560975609756 0 1 0 -9.195121951219512 0Z", "w", 1], ["paint", "M281.4756097560975 261.0a4.597560975609756 4.597560975609756 0 1 0 9.195121951219512 0a4.597560975609756 4.597560975609756 0 1 0 -9.195121951219512 0Z", "w", 1]]}
-   ]
-  },
-  "note": "The new button can be any shape. Only the color must be right."
+  "answer": "The color is the same and the sizes are different. Any color and any shape works.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M75 115a82 82 0 1 0 164 0a82 82 0 1 0 -164 0z", "b"], ["paint", "M118.46 115a12.3 12.3 0 1 0 24.6 0a12.3 12.3 0 1 0 -24.6 0z", "y"], ["paint", "M170.94 115a12.3 12.3 0 1 0 24.6 0a12.3 12.3 0 1 0 -24.6 0z", "y"], ["paint", "M449 115a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "b"], ["paint", "M467.02 115a5.1 5.1 0 1 0 10.2 0a5.1 5.1 0 1 0 -10.2 0z", "y"], ["paint", "M488.78 115a5.1 5.1 0 1 0 10.2 0a5.1 5.1 0 1 0 -10.2 0z", "y"]]}]}
  },
  "exit-0": {
   "boxes": ["size"],
@@ -462,5 +455,21 @@
    ]
   },
   "note": "This is 1 way. Sorting by color, by shape or by holes is right too. Then the students sort in another way."
+ },
+ "youdo-5": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Look at the color.",
+   "Circle the red buttons. There are 3.",
+   "The other buttons are not red.",
+   "So I sorted by color."
+  ],
+  "why": "We can sort the same buttons in many ways.",
+  "say": [
+   "Look at color, size or shape.",
+   "I sorted by color."
+  ],
+  "answer": "I sorted by color. Big, small, round, square or blue also work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 43, 5, 134, 134, "g"], ["ring", 279, 31, 82, 82, "g"], ["ring", 489, 31, 82, 82, "g"]]}]}
  }
 }

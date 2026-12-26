@@ -25,6 +25,7 @@
   "4a2af05e4a": "I check the *whole*. | 5 + 1 = [6], [not] 5. / I circle [No].",
   "98adf7e83a": "Is the *whole* 7? / I check each one. | [2 + 5] makes 7. / [5 + 2] makes 7.",
   "3ac0e663f4": "I see *2 parts*: / 4 and 5. | 4 + 5 = [9].",
-  "3c46284648": "The *whole* is 7. / One part is 2. | 2 + [5] = 7. | The other part is [5]."
+  "3c46284648": "The *whole* is 7. / One part is 2. | 2 + [5] = 7. | The other part is [5].",
+  "a6e870365e": "Pick the other part. / Then find the *whole*. | 4 + [2] = [6]"
  }
 }

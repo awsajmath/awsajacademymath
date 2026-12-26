@@ -27,6 +27,8 @@
   "c1179ca5f3": "I compare / the *same unit*. | 3 pints = [6] cups. / [6 > 5], so [>].",
   "1ca7a5533a": "*Two steps*: / gallons to quarts, / quarts to pints. | 2 × 4 = [8] quarts. / [8] × 2 = [16] pints.",
   "5f9634ba37": "Change the pounds. / Then *add* the ounces. | 2 × 16 = [32]. / [32] + 4 = [36] ounces.",
-  "2902796c36": "Pounds are bigger. / I *multiply* by 16. | 3 × 16 = [48]. / 3 pounds = [48] ounces."
+  "2902796c36": "Pounds are bigger. / I *multiply* by 16. | 3 × 16 = [48]. / 3 pounds = [48] ounces.",
+  "c4088df260": "1 quart is 2 pints. | [1] quart + [6] pints / = 1 gallon",
+  "bdace79c78": "Change both cards to the same unit. | [4 pints] = [8 cups] [2 quarts] / = [4 pints]"
  }
 }

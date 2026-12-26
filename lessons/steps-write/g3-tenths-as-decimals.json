@@ -263,19 +263,21 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "youdo-6": {
-  "goal": "We find: the missing numbers on the line.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "0 to 1 has 10 equal intervals. Each interval is 0.1 (1 tenth).",
-   "Start at 0. Count on 0.1 for each jump to each box. Say each number.",
-   "So 0.1, 0.2, 0.3, 0.4, and on to 0.9. The missing numbers are 0.4 and 0.9."
+   "Each bar has 10 equal parts.",
+   "Shade 7 parts. That is more than 5.",
+   "7 out of 10 is 7 tenths.",
+   "So the decimal is 0.7."
   ],
-  "why": "Each mark is 1 tenth more than the one before.",
+  "why": "Each part is 1 tenth, or 0.1.",
   "say": [
-   "Count in tenths from 0.",
-   "Each jump is 0.1."
+   "7 parts out",
+   "of 10 is 7 tenths.",
+   "7/10 = 0.7"
   ],
-  "answer": "The missing numbers are 0.4 and 0.9.",
-  "note": "The number line is only in the picture; the boxes are taken from the guide and key."
+  "answer": "7/10 = 0.7 · 8/10 = 0.8. Use 6, 7, 8 or 9 parts.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/10 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?/10 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["7/10 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["7/10 = ?"]}], [{"k": "own", "marks": [["fill", 8.0, 4, 62.4, 74, "b"], ["fill", 70.4, 4, 62.4, 74, "b"], ["fill", 132.8, 4, 62.4, 74, "b"], ["fill", 195.2, 4, 62.4, 74, "b"], ["fill", 257.6, 4, 62.4, 74, "b"], ["fill", 320.0, 4, 62.4, 74, "b"], ["fill", 382.4, 4, 62.4, 74, "b"], ["fill", 8.0, 104, 62.4, 74, "b"], ["fill", 70.4, 104, 62.4, 74, "b"], ["fill", 132.8, 104, 62.4, 74, "b"], ["fill", 195.2, 104, 62.4, 74, "b"], ["fill", 257.6, 104, 62.4, 74, "b"], ["fill", 320.0, 104, 62.4, 74, "b"], ["fill", 382.4, 104, 62.4, 74, "b"], ["fill", 444.8, 104, 62.4, 74, "b"]]}, {"k": "eq", "rows": ["7/10 = 0.7", "8/10 = 0.8"]}]]}
  },
  "exit-0": {
   "goal": "We find: 7 tenths as a fraction and as a decimal.",
@@ -369,20 +371,21 @@
   "keep": [1, 2, 3, {"k": "gk", "p": [["fr", [[5, 10, "5/10"]]], ["pv", ["Tens", "Ones", "Tenths"], [["", "0", "5"], ["", "5", ""], ["5", "0", ""]], {"names": ["0.5", "5", "50"], "pt": 1, "hl": 2}], ["opt", [["5/10", "now"], ["0.5", "now"], "5", "50"], {}]]}]
  },
  "youdo-7": {
-  "goal": "We find: 0.7, 0.2, 0.9 and 0.4 in order, smallest first.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "All 4 numbers are tenths.",
-   "Compare the tenths digits: 7, 2, 9, 4.",
-   "Order the digits: smallest first.",
-   "So the order is 0.2, 0.4, 0.7, 0.9."
+   "0.3 is 3 tenths. 0.8 is 8 tenths.",
+   "4, 5, 6 and 7 tenths are between them.",
+   "Pick 5 tenths and 6 tenths. 5 is less than 6.",
+   "So 0.3 < 0.5 < 0.6 < 0.8."
   ],
-  "why": "All are tenths, so order the tenths digits.",
+  "why": "More tenths make a greater number.",
   "say": [
-   "All tenths.",
-   "Order the digits.",
-   "Smallest first."
+   "5 tenths and 6 tenths",
+   "are between 3 tenths and 8 tenths.",
+   "0.3 < 0.5 < 0.6 < 0.8"
   ],
-  "answer": "The order is 0.2, 0.4, 0.7, 0.9."
+  "answer": "0.3 < 0.5 < 0.6 < 0.8 · 0.3 < 0.4 < 0.7 < 0.8. Use 0.4, 0.5, 0.6 and 0.7. There are 6 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["0.3 < ? < ? < 0.8"]}]], "write": [{"k": "eq", "rows": ["0.3 < ? < ? < 0.8"]}, {"k": "eq", "rows": ["0.3 < ? < ? < 0.8"]}, {"k": "eq", "rows": ["0.3 < ? < ? < 0.8"]}, {"k": "eq", "rows": ["0.3 < 0.5 < 0.6 < 0.8", "0.3 < 0.4 < 0.7 < 0.8"]}]}
  },
  "exit-1": {
   "goal": "We decide: is 10 tenths 0.10 or 1?",

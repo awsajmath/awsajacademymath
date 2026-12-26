@@ -178,22 +178,21 @@
   "seePics": [-1, -1, -1, -1, -1, -1, -1, -1, {"k": "angle", "angles": [{"parts": [[70, "70°"]], "t": "smaller"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, -1]
  },
  "youdo-6": {
-  "goal": "We find: the top angle of the isosceles triangle.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Draw the base with a ruler, from 0 to 6 cm.",
-   "At the left end, mark 65° with the protractor. Draw a long line through the mark.",
-   "At the right end, mark 65° the same way. Draw a long line through the mark.",
-   "The 2 long lines cross at the top corner. Measure the angle there with the protractor.",
-   "Check: the 3 angles of a triangle add to 180°. Work out 180 − 65 − 65.",
-   "So 180 − 65 − 65 = 50. The top angle is 50°."
+   "180 − 80 = 100° for the base angles.",
+   "Pick 40° and 60°.",
+   "Draw a 6 cm base. Draw 40° at one end and 60° at the other.",
+   "So the top angle is 80°. Measure to check."
   ],
-  "why": "The 3 angles of a triangle add to 180°, so the measured angle must fit 180 − 65 − 65.",
+  "why": "The 3 angles of a triangle add to 180°.",
   "say": [
-   "Both base angles are 65°.",
-   "The 3 angles add to 180°.",
-   "The top angle is 50°."
+   "Choose the base angles first.",
+   "Then draw.",
+   "40° + 60° + 80° = 180°"
   ],
-  "answer": "The top angle is 50° (180 − 65 − 65 = 50)."
+  "answer": "40° + 60° + 80° = 180° · 50° + 50° + 80° = 180°. The 2 base angles add to 100°.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?° + ?° + 80° = 180°"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?° + ?° + 80° = 180°"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M32 185L282 185L200.41 43.69z", "k"], ["t", 157.0, 207, "6 cm", "b", 24], ["t", 95.89909821344177, 161.74263025385454, "40°", "r", 24], ["t", 236.96667900320918, 159.0, "60°", "r", 24], ["t", 191.3823391780522, 94.89551880074282, "80°", "r", 24], ["path", "M358 185L608 185L483 36.03z", "k"], ["t", 483.0, 207, "6 cm", "b", 24], ["t", 419.6289295184922, 156.26195820163244, "50°", "r", 24], ["t", 560.8719950740942, 163.02385038948364, "50°", "r", 24], ["t", 483.0, 88.03080092572375, "80°", "r", 24]]}, {"k": "eq", "rows": ["40° + 60° + 80° = 180°", "50° + 50° + 80° = 180°"]}]]}
  },
  "ido-2": {
   "goal": "We find: the 3rd angle of the triangle. Then we check the drawing.",
@@ -618,5 +617,22 @@
   "answer": "False: 110 + 85 = 195, and the angles in a triangle add to 180°.",
   "pic": {"fp": "aykun7", "make": [["Put a straw on the table for the base. Open the angle tool to 110° at the left end.", {"k": "grid", "noax": true, "x": [0, 14], "y": [0, 6], "polys": [{"p": [[4, 0], [10, 0]], "c": "b"}, {"p": [[4, 0], [2.29, 4.698]], "c": "o"}, {"p": [[4.95, 0.55], [4.95, 0.55]], "c": "o", "t": "110°"}], "pts": [[4, 0, "", "o"]]}], ["Put a second straw along that side. Now make 85° at the right end.", {"k": "grid", "noax": true, "x": [0, 14], "y": [0, 6], "polys": [{"p": [[4, 0], [10, 0]], "c": "b"}, {"p": [[4, 0], [2.29, 4.698]], "c": "o"}, {"p": [[4.95, 0.55], [4.95, 0.55]], "c": "o", "t": "110°"}, {"p": [[10, 0], [9.564, 4.981]], "c": "g"}, {"p": [[8.95, 0.55], [8.95, 0.55]], "c": "g", "t": "85°"}], "pts": [[4, 0, "", "o"], [10, 0, "", "g"]]}], ["Make both sides longer. Do they get closer or farther apart?", {"k": "grid", "noax": true, "x": [0, 14], "y": [0, 9], "polys": [{"p": [[4, 0], [10, 0]], "c": "b"}, {"p": [[4, 0], [1.264, 7.518]], "c": "o"}, {"p": [[4.95, 0.55], [4.95, 0.55]], "c": "o", "t": "110°"}, {"p": [[10, 0], [9.303, 7.97]], "c": "g"}, {"p": [[8.95, 0.55], [8.95, 0.55]], "c": "g", "t": "85°"}], "pts": [[4, 0, "", "o"], [10, 0, "", "g"]]}]], "see": [["The 3 angles of a triangle make 180°. Draw a bar for 180°.", {"k": "bar", "rows": [{"lab": "180°", "parts": [[180, "3 angles", "n"]]}]}], ["Draw 110° under it. There is space for 70° more.", {"k": "bar", "rows": [{"lab": "180°", "parts": [[180, "3 angles", "n"]]}, {"lab": "Hamad", "parts": [[110, "110°", "o"], [70, "70° left", "w", "d"]]}]}], ["Now draw 85° next to 110°. 110 + 85 = 195. Look at the end of the bar.", {"k": "bar", "rows": [{"lab": "180°", "parts": [[180, "3 angles", "n"]]}, {"lab": "Hamad", "parts": [[110, "110°", "o"], [85, "85°", "g"]]}]}], ["So decide: is there space for a 3rd angle? Circle True or False.", "="]], "write": [{"k": "bar", "rows": [{"lab": "180°", "parts": [[180, "3 angles", "n"]]}]}, {"k": "bar", "rows": [{"lab": "180°", "parts": [[180, "3 angles", "n"]]}, {"lab": "Hamad", "parts": [[110, "110°", "o"], [85, "85°", "g"]]}]}, {"k": "bar", "rows": [{"lab": "180°", "parts": [[180, "3 angles", "n"]]}, {"lab": "Hamad", "parts": [[110, "110°", "o"], [85, "85°", "g"]]}]}, [{"k": "bar", "rows": [{"lab": "180°", "parts": [[180, "3 angles", "n"]]}, {"lab": "Hamad", "parts": [[110, "110°", "o"], [85, "85°", "g"]]}]}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]]]]}]]},
   "ask": "Hamad says: “I can draw a triangle with angles of 110° and 85°.” Circle True or False. {True|*False}"
+ },
+ "youdo-9": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Half of 16 is 8, so length + width = 8.",
+   "Pick 6 and 2.",
+   "Draw 6 squares long and 2 squares wide.",
+   "So 6 + 2 + 6 + 2 = 16."
+  ],
+  "why": "A rectangle has 2 pairs of equal sides.",
+  "say": [
+   "The 4 sides add to 16.",
+   "6 + 2 + 6 + 2",
+   "= 16"
+  ],
+  "answer": "6 + 2 + 6 + 2 = 16 · 5 + 3 + 5 + 3 = 16. Also 7 by 1 and 4 by 4. A square works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? + ? + ? + ? = 16"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? + ? + ? + ? = 16"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["fill", 45.25, 120.75, 235.5, 78.5, "y"], ["path", "M45.25 120.75h235.5v78.5h-235.5z", "r"], ["t", 163.0, 101.125, 6, "k", 24], ["t", 300.375, 160.0, 2, "k", 24], ["fill", 359.25, 81.5, 196.25, 117.75, "y"], ["path", "M359.25 81.5h196.25v117.75h-196.25z", "b"], ["t", 457.375, 61.875, 5, "k", 24], ["t", 575.125, 140.375, 3, "k", 24]]}, {"k": "eq", "rows": ["6 + 2 + 6 + 2 = 16", "5 + 3 + 5 + 3 = 16"]}]]}
  }
 }

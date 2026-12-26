@@ -323,113 +323,21 @@
   "answer": "September comes before October."
  },
  "youdo-6": {
-  "goal": "We find: all the months between April and August.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Say: April, May, June, July, August.",
-   "May, June and July are in the middle.",
-   "September comes after August. No.",
-   "So circle May, June and July."
+   "Find Fri at the top.",
+   "Go down. The first Friday is April 3.",
+   "Keep going down: 10, 17, 24.",
+   "So circle 3, 10, 17 and 24."
   ],
-  "why": "Between means after April and before August.",
+  "why": "Each column shows the same day.",
   "say": [
-   "April, May, June, July, August.",
-   "May, June, July are between."
+   "Find Fri at the top.",
+   "Go down.",
+   "Circle 3, 10, 17 and 24."
   ],
-  "answer": "May, June and July are between April and August.",
-  "keep": [
-   {
-    "k": "gk",
-    "p": [
-     [
-      "trk",
-      [
-       "April",
-       "May",
-       "June",
-       "July",
-       "August"
-      ],
-      {
-       "now": [
-        0,
-        4
-       ]
-      }
-     ]
-    ]
-   },
-   {
-    "k": "gk",
-    "p": [
-     [
-      "trk",
-      [
-       "April",
-       "May",
-       "June",
-       "July",
-       "August"
-      ],
-      {
-       "now": [
-        1,
-        2,
-        3
-       ]
-      }
-     ]
-    ]
-   },
-   {
-    "k": "gk",
-    "p": [
-     [
-      "trk",
-      [
-       "April",
-       "May",
-       "June",
-       "July",
-       "August",
-       "September"
-      ],
-      {
-       "now": 5,
-       "per": 3
-      }
-     ]
-    ]
-   },
-   {
-    "k": "gk",
-    "p": [
-     [
-      "t",
-      "April, May, June, July, August",
-      "n",
-      28
-     ],
-     [
-      "t",
-      "May, June and July are in the middle.",
-      "b",
-      26
-     ],
-     [
-      "opt",
-      [
-       "May",
-       "June",
-       "July",
-       "September"
-      ],
-      {
-       "per": 4
-      }
-     ]
-    ]
-   }
-  ]
+  "answer": "April 3, 10, 17 and 24.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 471, 82, 58, 38, "r"], ["ring", 471, 128, 58, 38, "r"], ["ring", 471, 174, 58, 38, "r"], ["ring", 471, 220, 58, 38, "r"]]}]}
  },
  "warm-1": {
   "goal": "We find: the number after 11.",
@@ -4953,5 +4861,22 @@
     ]
    ]
   }
+ },
+ "youdo-10": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "My birthday is in April. Color April.",
+   "Say the months: March, April, May.",
+   "May comes after April.",
+   "So circle May."
+  ],
+  "why": "The months always come in the same order.",
+  "say": [
+   "Find your month.",
+   "Go to the next one.",
+   "Circle May."
+  ],
+  "answer": "Circle May. Colored April, circled May. After December comes January.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M320 8h106v72h-106z", "y"], ["t", 373, 44, "April", "k", 21], ["ring", 432, 14, 94, 60, "r"]]}]}
  }
 }

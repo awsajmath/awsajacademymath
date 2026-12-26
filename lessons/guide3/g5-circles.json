@@ -156,15 +156,24 @@
   },
   {
    "n": 18,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "Is the diameter always longer than the radius?",
+   "say": "The diameter is 2 times the radius.",
+   "ask": "If the radius is 7 cm, what is the diameter?",
    "look_for": {
-    "right": "1: 8 · 2: 6 · 3: 7 km; 4.5 mm; 6.3 cm; 8 cm · 4: Yes. The diameter is 2 radii, so it is 2 times as long as the radius.",
-    "mistake": "Saying no, they can be the same."
+    "right": "Radius 7 cm, diameter 14 cm · radius 8 cm, diameter 16 cm · radius 9 cm, diameter 18 cm. Radius 10 cm is too big: the diameter is 20 cm.",
+    "mistake": "Writes radius 12 cm, but then the diameter is 24 cm."
    }
   },
   {
    "n": 19,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Is the diameter always longer than the radius?",
+   "look_for": {
+    "right": "1: 8 · 2: 6 · 3: 7 km; 4.5 mm; 6.3 cm; 8 cm · 4: Yes. The diameter is 2 radii, so it is 2 times as long as the radius. · 5: Radius 7 cm, diameter 14 cm · radius 8 cm, diameter 16 cm · radius 9 cm, diameter 18 cm. Radius 10 cm is too big: the diameter is 20 cm.",
+    "mistake": "Saying no, they can be the same."
+   }
+  },
+  {
+   "n": 20,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is half of 7?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "A diameter goes through the center.",
    "ask": "Which circle shows a diameter?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "The diameter is 2 times the radius.",
    "ask": "What is 2 × 15?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Check each sentence.",
    "ask": "Is every line across a circle a diameter?",
    "look_for": {
@@ -200,12 +209,12 @@
    }
   },
   {
-   "n": 23,
-   "say": "Look at both parts of the big radius.",
-   "ask": "What is the big radius?",
+   "n": 24,
+   "say": "The line is 1 diameter and then 1 more diameter.",
+   "ask": "If one diameter is 8 cm, how long is the other?",
    "look_for": {
-    "right": "7 cm; 14 cm",
-    "mistake": "Writes 5 cm and 10 cm: uses only the small circle's radius."
+    "right": "Diameters: 8 cm and 12 cm radii: 4 cm and 6 cm · diameters: 14 cm and 6 cm radii: 7 cm and 3 cm. The 2 diameters add to 20. The 2 radii add to 10.",
+    "mistake": "Makes the 2 radii add to 20 cm."
    }
   }
  ]

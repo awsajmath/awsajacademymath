@@ -540,5 +540,40 @@
   ],
   "answer": "a) − 200,000, then + 1. The answer is 425,301.",
   "keep": [{"k": "eq", "rows": ["199,999 + 1 = 200,000", "199,999 = 200,000 − 1"], "size": 34}, {"k": "open", "stops": ["425,300", "", "625,300"], "jumps": [[2, 0, "− 200,000"]], "at": [0, 22, 100]}, {"k": "open", "stops": ["425,300", "?", "625,300"], "jumps": [[2, 0, "− 200,000"], [0, 1, "+ 1", "b"]], "at": [0, 22, 100]}, [{"k": "open", "stops": ["425,300", "425,301", "625,300"], "jumps": [[2, 0, "− 200,000"], [0, 1, "+ 1", "b"]], "at": [0, 25, 100], "h": 210}, {"k": "cards", "items": ["a) − 200,000, then + 1", "b) − 200,000, then − 1", "c) − 100,000, then + 1"], "w": 1, "now": [0]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick one number: 41,382.",
+   "Subtract: 75,000 − 41,382 = 33,618.",
+   "Check: 41,382 + 33,618 = 75,000.",
+   "So 41,382 and 33,618 work."
+  ],
+  "why": "The total minus one part is the other part.",
+  "say": [
+   "Pick 1 number.",
+   "Subtract it from 75,000.",
+   "41,382 + 33,618 = 75,000"
+  ],
+  "answer": "41,382 + 33,618 = 75,000 · 50,999 + 24,001 = 75,000. Check: add the 2 numbers. The total is 75,000.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["41,382 + ? = 75,000"]}]], "write": [{"k": "eq", "rows": ["41,382 + ? = 75,000"]}, {"k": "eq", "rows": ["41,382 + 33,618 = 75,000"]}, {"k": "eq", "rows": ["41,382 + 33,618 = 75,000"]}, {"k": "eq", "rows": ["41,382 + 33,618 = 75,000", "50,999 + 24,001 = 75,000"]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Pick the boat and the motorbike.",
+   "23,900 + 17,680 = 41,580.",
+   "41,580 is less than 45,500.",
+   "So Hamad can buy the boat and the motorbike."
+  ],
+  "why": "The total must not be more than his money.",
+  "say": [
+   "Add 2 prices.",
+   "Is the total QR 45,500 or less?",
+   "QR 23,900 + QR 17,680",
+   "= QR 41,580"
+  ],
+  "answer": "QR 23,900 + QR 17,680 = QR 41,580 · QR 23,900 + QR 21,300 = QR 45,200 · QR 17,680 + QR 21,300 = QR 38,980. Every pair with the car costs too much.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["QR ? + QR ? = QR ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["QR ? + QR ? = QR ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["QR 23,900 + QR 17,680 = QR 41,580", "QR 23,900 + QR 21,300 = QR 45,200", "QR 17,680 + QR 21,300 = QR 38,980"]}]]}
  }
 }

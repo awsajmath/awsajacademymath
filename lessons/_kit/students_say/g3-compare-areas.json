@@ -29,6 +29,7 @@
   "0040b4e088": "More squares means / a *greater area*. | 3 rows of 3 = [9]. / 2 rows of 4 = [8]. / [9] > 8, so A [>] B.",
   "2b984276bd": "I count *row by row*, / then add the rows. | 3 + 5 + 8 = [16]. / 7 + 5 + 2 = [14]. / [16] + [14] = [30] square units.",
   "d9838f6f76": "More squares means / a *greater area*. | A is [9]. B is [7]. / [9 > 7], so A [>] B.",
-  "c57bbc95e3": "More squares means / a *greater area*. | 3 rows of 3 = [9]. / 2 rows of 4 = [8]. / [9] > 8, so A [>] B."
+  "c57bbc95e3": "More squares means / a *greater area*. | 3 rows of 3 = [9]. / 2 rows of 4 = [8]. / [9] > 8, so A [>] B.",
+  "101b3c5bca": "Fewer rows can still cover more squares. | A = [12] squares B / = [9] squares"
  }
 }

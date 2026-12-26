@@ -216,36 +216,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: A + B + C, and the length of piece D.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Add A, B and C: 0.4 + 0.04 + 0.004.",
-   "That is 4 tenths, 4 hundredths and 4 thousandths: 0.444 m.",
-   "1 m is 1,000 thousandths. Count on from 444 to 1,000.",
-   "So A + B + C = 0.444 m and D = 0.556 m."
+   "The hundredths must make 10: 2 and 8.",
+   "That is 1 more tenth.",
+   "The tenths must make 9: 3 and 6.",
+   "So 0.32 + 0.68 = 1."
   ],
-  "why": "0.444 + 0.556 = 1, so D is the rest of the 1 m ribbon.",
+  "why": "100 hundredths make 1.",
   "say": [
-   "Add the 3 pieces.",
-   "D makes 1 m."
+   "The hundredths make 10.",
+   "The tenths make 9.",
+   "0.32 + 0.68 = 1"
   ],
-  "answer": "A + B + C = 0.444 m, and D = 0.556 m.",
-  "pic": {
-   "fp": "6ysv8l",
-   "make": [
-    ["Build the 3 pieces: 0.4, 0.04 and 0.004.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 4}, {"h": 4}, {"th": 4}]}],
-    ["Put them together. Add thousandths until there are 10. Exchange them for 1 hundredth.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 4, "h": 4, "th": 10}], "add": {"th": 6}}],
-    ["Now there are 5 hundredths. Add more until there are 10. Exchange them for 1 tenth.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 4, "h": 10}], "add": {"h": 5}}],
-    ["Now there are 5 tenths. Add more until you have 1 whole. The counters you added are piece D.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 10}], "add": {"t": 5}}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 1 m, 0.4 m, 0.04 m and 0.004 m.", {"k": "story", "nums": ["1 m", "A 0.4 m", "B 0.04 m", "C 0.004 m"], "q": "Find the length of piece D."}],
-    ["Draw the ribbon. A is orange, B is green, C is very small. The rest is D.", {"k": "bar", "rows": [{"top": "1 m", "parts": [[0.4, "A 0.4", "o"], [0.04, "", "g"], [0.004, "", "p"], [0.556, "D", "w"]], "under": []}]}],
-    ["Write A, B and C in the chart. Each digit is in its own place. Put them together.", {"k": "pv", "cols": "O . t h th", "rows": [["A", "0.4"], ["B", "0.04"], ["C", "0.004"]]}],
-    ["Count on from A + B + C to 1,000 thousandths. Jump to 450, 500, then 1,000.", {"k": "open", "stops": ["A + B + C", "450", "500", "1,000"], "jumps": [[0, 1, "6"], [1, 2, "50"], [2, 3, "500"]]}],
-    ["So write A + B + C. Then add the jumps to find D.", [{"k": "bar", "rows": [{"top": "1 m", "parts": [[0.4, "A 0.4", "o"], [0.04, "", "g"], [0.004, "", "p"], [0.556, "D", "w"]], "under": [[0, 2, "?"], [3, 3, "?"]]}]}, {"k": "eq", "rows": ["A + B + C = ?", "D = ?"]}]]
-   ]
-  },
-  "fill": ["0.444", "0.556", "0.444", "0.556"]
+  "answer": "0.32 + 0.68 = 1 · 0.38 + 0.62 = 1. You can also turn the 2 decimals around.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["0.?2 + 0.?8 = 1"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["0.?2 + 0.?8 = 1"]}], [{"k": "own"}, {"k": "eq", "rows": ["0.?2 + 0.?8 = 1"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["0.32 + 0.68 = 1", "0.38 + 0.62 = 1"]}]]}
  },
  "exit-0": {
   "goal": "We find: 0.58 + ? = 1 and 58 + ? = 100.",
@@ -392,23 +377,20 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: QR 1 − QR 0.65 = ?",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "QR 0.65 is 65 dh. QR 1 is 100 dh.",
-   "Draw a number line from QR 0.65 to QR 1.",
-   "Jump from QR 0.65 to QR 0.70: 5 dh.",
-   "Jump from QR 0.70 to QR 1: 30 dh.",
-   "So 5 dh + 30 dh = 35 dh. Sara has QR 0.35 left."
+   "Pick a decimal: 0.5.",
+   "0.5 more makes 1.",
+   "Break 0.5 into 0.25 and 0.25.",
+   "So 0.5 + 0.25 + 0.25 = 1."
   ],
-  "why": "QR 1 is the whole: 100 dh. We count up from the price.",
+  "why": "The 3 parts make 1 whole.",
   "say": [
-   "QR 1 is 100 dh.",
-   "65 and 35 make 100.",
-   "QR 0.35 is left."
+   "1 is 100 hundredths.",
+   "0.5 + 0.25 + 0.25 = 1"
   ],
-  "answer": "QR 0.35",
-  "keep": [{"k": "gk", "p": [["row", ["mon", ["c50", "c10", "c5"], {}], ["t", "QR 0.65 = 65 dh", "k", 26]], ["row", ["mon", ["n1"], {}], ["t", "QR 1 = 100 dh", "k", 26]]]}, {"k": "open", "stops": ["QR 0.65", "QR 1"], "jumps": []}, {"k": "open", "stops": ["QR 0.65", "QR 0.70", "QR 1"], "jumps": [[0, 1, "5 dh"]]}, {"k": "open", "stops": ["QR 0.65", "QR 0.70", "QR 1"], "jumps": [[0, 1, "5 dh"], [1, 2, "30 dh"]]}, {"k": "open", "stops": ["QR 0.65", "QR 0.70", "QR 1"], "jumps": [[0, 1, "5 dh"], [1, 2, "30 dh"], [0, 2, "35 dh", "b"]]}],
-  "makePics": [-1, {"k": "open", "stops": ["QR 0.65", "QR 1"], "jumps": []}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1"], {}], ["t", "QR 0.65 → QR 0.70", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c10", "c10", "c10"], {}], ["t", "QR 0.65 → QR 1", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c10", "c10", "c10"], {}], ["t", "?", "r", 40]]}]
+  "answer": "0.5 + 0.25 + 0.25 = 1 · 0.4 + 0.35 + 0.25 = 1. Check: the 3 decimals add to 1.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["0.5 + ? + ? = 1"]}]], "write": [{"k": "eq", "rows": ["0.5 + ? + ? = 1"]}, {"k": "eq", "rows": ["0.5 + ? + ? = 1"]}, {"k": "eq", "rows": ["0.5 + 0.25 + 0.25 = 1"]}, {"k": "eq", "rows": ["0.5 + 0.25 + 0.25 = 1", "0.4 + 0.35 + 0.25 = 1"]}]}
  },
  "warm-0": {
   "goal": "We find: 8 × 7 = ?",

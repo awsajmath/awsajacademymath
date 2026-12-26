@@ -322,22 +322,21 @@
   "keep": [0, 1, 2, 3]
  },
  "youdo-6": {
-  "boxes": ["B", "C", "A"],
-  "goal": "We find: the containers in order by capacity, smallest first.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Capacity is the most it can hold.",
-   "B is a spoon. C is a cup. A is a bucket.",
-   "A spoon holds least. A bucket holds most.",
-   "So the order is B, C, A."
+   "A is half full.",
+   "B needs more: draw water above the half.",
+   "C needs less: draw water below the half.",
+   "So B > A and C < A."
   ],
-  "why": "A spoon holds less than a cup. A cup holds less than a bucket.",
+  "why": "The glasses are the same size, so higher water is more.",
   "say": [
-   "Capacity is the most it can hold.",
-   "I start with the smallest."
+   "A is half full.",
+   "Look at the line.",
+   "B > A and C < A."
   ],
-  "answer": "The order is B (spoon), C (cup), A (bucket).",
-  "keep": [0, 0, 3, 3],
-  "box": ["B", "C", "A"]
+  "answer": "B > A and C < A. B is more than half full. C is less than half full.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["fill", 260, 38.5, 120, 161.5, "b"], ["line", 262, 38.5, 378, 38.5, "b"], ["fill", 450, 162.0, 120, 38.0, "b"], ["line", 452, 162.0, 568, 162.0, "b"]]}]}
  },
  "youdo-7": {
   "goal": "We decide: is each sentence true or false?",
@@ -485,5 +484,21 @@
   ],
   "answer": "The order is C, A, B.",
   "ask": "Order the glasses. Start with the least water. [C] [A] [B]"
+ },
+ "youdo-9": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "A bottle can fill the cup. It holds more.",
+   "A bucket can fill the bottle. It holds more.",
+   "So the bottle is between the cup and the bucket."
+  ],
+  "why": "Capacity is how much something holds.",
+  "say": [
+   "Think of things that hold water.",
+   "The bottle holds more than the cup",
+   "and less than the bucket."
+  ],
+  "answer": "The bottle holds more than the cup and less than the bucket. A jug, a bowl or a pot also works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M230 236V144Q230 120 249 114V96h26V114Q294 120 294 144V236z", "b"], ["paint", "M245 82h34v14h-34z", "r"], ["t", 262, 258, "bottle", "k", 26]]}, {"k": "eq", "rows": ["The bottle holds more than the cup and less than the bucket."]}]]}
  }
 }

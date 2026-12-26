@@ -30,6 +30,8 @@
   "086be46c52": "0 to 1 has / 4 *equal jumps*. / Each jump is 1 fourth. | 1 fourth, [2 fourths], / [3 fourths], 1.",
   "a28d159387": "All 5 parts shaded / is *1 whole*. | 5 fifths make 1 whole. / It is [true].",
   "00db2265dc": "The bottom *stays 5*. / The top counts up. | [1 fifth], [2 fifths], / [3 fifths], / [4 fifths], [5 fifths]. / 5 fifths make [1 whole].",
-  "ba334744f3": "3 *equal parts*. / I color 2 parts. | [2 thirds] are colored."
+  "ba334744f3": "3 *equal parts*. / I color 2 parts. | [2 thirds] are colored.",
+  "9c3e3335c9": "Color some parts. / Leave 1 or more white. | [2/5], then [3/5]",
+  "6a716ddd62": "Pick how many equal parts. / Color them all. | [3/3] = 1 whole"
  }
 }

@@ -25,5 +25,5 @@
   {"n": 23, "say": "The thousands and hundreds are the same, so compare the tens.", "ask": "Which has the fewest tens?", "look_for": {"right": "6,175", "mistake": "Circles 6,180: looks at the 0 ones before the tens."}},
   {"n": 24, "say": "Compare each pair of numbers.", "ask": "Is 3,190 less than 3,109?", "look_for": {"right": "False: 3,190 is greater than 3,109.", "mistake": "Circles True: does not compare the tens."}},
   {"n": 25, "say": "Lightest means smallest first.", "ask": "Which mass is the lightest?", "look_for": {"right": "1,025 g < 1,250 g < 1,520 g", "mistake": "Puts the heaviest first."}},
-  {"n": 26, "say": "0 cannot go in the thousands place.", "ask": "What is the smallest 4-digit number?", "look_for": {"right": "2,069", "mistake": "Writes 0,269: that is not a 4-digit number."}}
+  {"n": 26, "say": "All the numbers have 4 thousands. Look at the hundreds.", "ask": "Is your number greater than 4,085?", "look_for": {"right": "4,085 < 4,090 < 4,100 < 4,120 · 4,085 < 4,086 < 4,119 < 4,120. Any numbers from 4,086 to 4,119, in order.", "mistake": "Writes 4,800, which is greater than 4,120."}}
  ]}

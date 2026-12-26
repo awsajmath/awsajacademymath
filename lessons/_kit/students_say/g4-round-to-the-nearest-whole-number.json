@@ -31,6 +31,8 @@
   "f6601b45f6": "*Halfway* is 4.5 and 5.5. / Halfway rounds up. | I circle [4.5], / [4.9] and [5.09]. / 5.5 rounds to [6].",
   "198ee5ea9b": "24.50 is *halfway* / between 24 and 25. / Halfway rounds up. | QR 24.50 rounds to QR [25].",
   "54e07e4c60": "7.48 is between / 7 and 8. / *Halfway* is 7.5. | 7.48 is [before] halfway. / 7.48 rounds to [7]. / I circle [False].",
-  "ef91bfd18a": "4.6 is between / 4 and 5. / *Halfway* is 4.5. | 4.6 is [after] halfway. / 4.6 rounds to [5]."
+  "ef91bfd18a": "4.6 is between / 4 and 5. / *Halfway* is 4.5. | 4.6 is [after] halfway. / 4.6 rounds to [5].",
+  "0ca000119d": "Look at the tenths digit. | [13.6] and [14.25]",
+  "6938aedbd5": "It can *round* up / from 3 or down from 4. | [3].[5]"
  }
 }

@@ -452,5 +452,22 @@
   ],
   "answer": "Color B (the square) and C (the tall rectangle).",
   "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-8, -8, 546, 184]}, {"k": "own", "crop": [-8, -8, 546, 184], "marks": [["t", 118, 148, "3", "k", 30], ["t", 313, 148, "4", "k", 30], ["t", 488, 148, "?", "k", 30]]}, {"k": "own", "crop": [-8, -8, 546, 184], "marks": [["t", 118, 148, "3", "k", 30], ["t", 313, 148, "4", "k", 30], ["t", 488, 148, "4", "b", 36], ["paint", "M274.5 23h77v77h-77Z", "g", 1], ["paint", "M464 17h48v88h-48Z", "b", 1]]}]}
+ },
+ "youdo-6": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Draw a square. All 4 sides are the same length.",
+   "Draw a long rectangle.",
+   "Draw a tall rectangle.",
+   "So I have 3 shapes. Each one has 4 sides."
+  ],
+  "why": "Squares and rectangles all have 4 straight sides.",
+  "say": [
+   "All of these shapes have 4 sides.",
+   "I have 3 shapes.",
+   "Each one has 4 sides."
+  ],
+  "answer": "I have 3 shapes. Each one has 4 sides. Any size works. Count 4 sides on each shape.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M66.15 106.31L204.62 106.31L204.62 244.77L66.15 244.77z", "r"], ["path", "M250.77 106.31L435.38 106.31L435.38 198.62L250.77 198.62z", "b"], ["path", "M527.69 60.15L573.85 60.15L573.85 290.92L527.69 290.92z", "g"]]}]}
  }
 }

@@ -27,6 +27,8 @@
   "cde693c29c": "Fewer: match the sphere only (no faces). Then the cone and the cylinder.",
   "ca7d73f817": "Choice of 2: show only the cube and the pyramid. Ask, which has 6 square faces?",
   "c5ebe1495c": "Choice of 2: point to the flat bottom and the curved side. Ask, which is a face?",
-  "b3d8edd2a4": "Do the pyramid only: the square on the bottom is 1. Count on the 4 triangles."
+  "b3d8edd2a4": "Do the pyramid only: the square on the bottom is 1. Count on the 4 triangles.",
+  "af2cb18847": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "2e5a9d4197": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

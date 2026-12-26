@@ -445,31 +445,21 @@
   "note": "Other answers are right too: any red part and blue part that make 7, such as 5 red and 2 blue."
  },
  "youdo-5": {
-  "goal": "We find: the card that shows 8.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Look at the top card. How many?",
-   "4 and 3 make 7. Not 8.",
-   "Look at the bottom card. How many?",
-   "So 4 and 4 make 8. Circle it."
+   "5 and 2 make 7. Color it.",
+   "4 and 3 make 7. Color it.",
+   "6 and 1 make 7. Color it.",
+   "So 3 cards show 7."
   ],
-  "why": "4 and 4 make 8. 4 and 3 make only 7.",
+  "why": "Different parts can make 7.",
   "say": [
-   "4 is a part.",
-   "4 is a part.",
-   "The whole is 8."
+   "Find the 2 parts.",
+   "Then say the whole.",
+   "3 cards show 7."
   ],
-  "answer": "The bottom card shows 8.",
-  "pic": {
-   "fp": "1aktfhe",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "marks": [["ring", -12, -12, 260, 160], ["t", 330, 68, "?", "b", 46]], "crop": [-15, -15, 431, 284.5]},
-    {"k": "own", "marks": [["t", 330, 68, "7", "k", 46]], "crop": [-15, -15, 431, 284.5]},
-    {"k": "own", "marks": [["ring", 6.4, 143.4, 223.1, 123.1], ["t", 330, 68, "7", "k", 46], ["t", 330, 205, "?", "b", 46]], "crop": [-15, -15, 431, 284.5]},
-    {"k": "own", "marks": [["ring", 6.4, 143.4, 223.1, 123.1, "b"], ["t", 330, 68, "7", "k", 46], ["t", 330, 205, "8", "b", 46]], "crop": [-15, -15, 431, 284.5]}
-   ]
-  }
+  "answer": "3 cards show 7. Find all 3. The other cards show 6 and 8.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M16 5h96a12 12 0 0 1 12 12v198a12 12 0 0 1 -12 12h-96a12 12 0 0 1 -12 -12v-198a12 12 0 0 1 12 -12zM24.5 39a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0 -25 0zM78.5 39a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0 -25 0zM51.5 66a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0 -25 0zM24.5 93a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0 -25 0zM78.5 93a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0 -25 0zM24.5 149a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0 -25 0zM78.5 203a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0 -25 0z", "y"], ["paint", "M272 5h96a12 12 0 0 1 12 12v198a12 12 0 0 1 -12 12h-96a12 12 0 0 1 -12 -12v-198a12 12 0 0 1 12 -12zM280.5 39a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0 -25 0zM334.5 39a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0 -25 0zM280.5 93a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0 -25 0zM334.5 93a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0 -25 0zM280.5 149a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0 -25 0zM307.5 176a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0 -25 0zM334.5 203a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0 -25 0z", "y"], ["paint", "M528 5h96a12 12 0 0 1 12 12v198a12 12 0 0 1 -12 12h-96a12 12 0 0 1 -12 -12v-198a12 12 0 0 1 12 -12zM536.5 39a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0 -25 0zM590.5 39a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0 -25 0zM536.5 66a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0 -25 0zM590.5 66a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0 -25 0zM536.5 93a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0 -25 0zM590.5 93a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0 -25 0zM563.5 176a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0 -25 0z", "y"]]}]}
  },
  "warm-0": {
   "goal": "We find: how many bees.",
@@ -523,5 +513,23 @@
    ]
   },
   "note": "Other 2 parts of 7 are right too, for example 4 and 3."
+ },
+ "youdo-6": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Loop the top row: 4. Loop the bottom row: 3.",
+   "Look at the next box.",
+   "Loop 2 dots. Loop the other 5.",
+   "So 4 and 3 make 7, and 2 and 5 make 7."
+  ],
+  "why": "We can see the same whole in different parts.",
+  "say": [
+   "Draw 2 loops in each box.",
+   "Use all the dots.",
+   "4 and 3 make 7,",
+   "and 2 and 5 make 7."
+  ],
+  "answer": "4 and 3 make 7, and 2 and 5 make 7. 6 and 1 also works.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 23, 30, 268, 64, "r"], ["ring", 23, 110, 200, 64, "b"], ["ring", 349, 28, 59, 148, "r"], ["ring", 420, 28, 197, 148, "b"]]}]}
  }
 }

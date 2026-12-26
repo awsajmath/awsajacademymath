@@ -519,5 +519,22 @@
   "answer": "Row 1 is false. Row 2 is true.",
   "ask": "Circle True or False for each one. // 7 cm − 40 mm = 3 mm {True|*False} // 1 m − 60 cm = 40 cm {*True|False}",
   "pic": {"fp": "612yuj", "first": true, "make": [["Put a 7 cm strip on a ruler.", {"k": "gk", "p": [["ruler", 10, {"o": [0, 7, "7 cm"], "mm": 1}]]}], ["Cut off 40 mm. That is 4 long parts of the ruler. How much is left?", {"k": "gk", "p": [["ruler", 10, {"o": [[0, 3, "?"], [3, 7, "40 mm"]], "mm": 1}]]}], ["Take a string of 1 m. It is 100 cm long. Cut off 60 cm. How much is left?", {"k": "bar", "rows": [{"parts": [[40, "?", "y"], [60, "60 cm", "b", "x"]], "top": "1 m = 100 cm"}]}]], "see": [["Row 1: draw a 7 cm bar. We take away 40 mm. How many cm is that?", [{"k": "bar", "rows": [{"parts": [[3, "", "y"], [4, "40 mm", "o", "x"]], "top": "7 cm"}]}, {"k": "eq", "rows": ["40 mm = ? cm"]}]], ["40 mm is 4 cm. Look at what is left. Is it 3 mm or 3 cm?", [{"k": "bar", "rows": [{"parts": [[3, "?", "y"], [4, "40 mm = 4 cm", "o", "x"]], "top": "7 cm"}]}, {"k": "eq", "rows": ["7 cm − 40 mm = 3 mm"]}]], ["Row 2: draw a 1 m bar. It is 100 cm. Take away 60 cm. Is 40 cm left?", [{"k": "bar", "rows": [{"parts": [[40, "?", "y"], [60, "60 cm", "b", "x"]], "top": "1 m = 100 cm"}]}, {"k": "eq", "rows": ["1 m − 60 cm = 40 cm"]}]], ["So circle True or False for each row. Check the units.", {"k": "gk", "p": [["tbl", [["7 cm − 40 mm = 3 mm", "?"], ["1 m − 60 cm = 40 cm", "?"]]]]}]], "write": [[{"k": "bar", "rows": [{"parts": [[3, "", "y"], [4, "40 mm", "o", "x"]], "top": "7 cm"}]}, {"k": "eq", "rows": ["40 mm = 4 cm"]}], [{"k": "bar", "rows": [{"parts": [[3, "3 cm", "y"], [4, "4 cm", "o", "x"]], "top": "7 cm"}]}, {"k": "eq", "rows": ["7 cm − 4 cm = 3 cm"]}], [{"k": "bar", "rows": [{"parts": [[40, "?", "y"], [60, "60 cm", "b", "x"]], "top": "1 m = 100 cm"}]}, {"k": "eq", "rows": ["100 cm − 60 cm = ?"]}], [{"k": "bar", "rows": [{"parts": [[40, "40 cm", "y"], [60, "60 cm", "b", "x"]], "top": "1 m = 100 cm"}]}, {"k": "eq", "rows": ["100 cm − 60 cm = 40 cm"]}], {"k": "gk", "p": [["tbl", [["7 cm − 40 mm = 3 cm", "not 3 mm"], ["1 m − 60 cm = 40 cm", "yes"]]]]}]}
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "10 mm = 1 cm.",
+   "Pick 20 mm. That is 2 cm.",
+   "9 − 2 = 7.",
+   "So 9 cm − 20 mm = 7 cm."
+  ],
+  "why": "We change to the same unit before we subtract.",
+  "say": [
+   "10 mm = 1 cm.",
+   "9 cm − 20 mm",
+   "= 7 cm"
+  ],
+  "answer": "9 cm − 20 mm = 7 cm · 9 cm − 40 mm = 5 cm · 9 cm − 80 mm = 1 cm. 10, 20, 30 and more tens, up to 80 mm.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["9 cm − ? mm = ? cm"]}]], "write": [{"k": "eq", "rows": ["9 cm − ? mm = ? cm"]}, {"k": "eq", "rows": ["9 cm − 20 mm = ? cm"]}, {"k": "eq", "rows": ["9 cm − 20 mm = 7 cm"]}, {"k": "eq", "rows": ["9 cm − 20 mm = 7 cm", "9 cm − 40 mm = 5 cm", "9 cm − 80 mm = 1 cm"]}]}
  }
 }

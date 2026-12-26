@@ -98,20 +98,20 @@
   "keep": [{"k": "gk", "p": [["em", "✋", "the whole: a hand", 110]]}, {"k": "gk", "p": [["row", ["em", "✋", "the whole", 84], ["em", "☝️", "finger", 72], ["em", "👍", "thumb", 72], ["em", "💅", "nail", 72], {"gap": 24}]]}, {"k": "gk", "p": [["row", ["em", "✋", "the whole", 100], ["em", "👟", "shoe: not on the hand", 100], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["em", "☝️", "finger", 72], ["em", "👍", "thumb", 72], ["em", "💅", "nail", 72], ["em", "👟", "shoe", 72], {"gap": 30}], ["opt", ["finger", "thumb", "nail", "shoe"], {}]]}]
  },
  "youdo-7": {
-  "goal": "We find: 4 + 3 + 2 = ?",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Red and blue: 4 + 3 = 7.",
-   "Now the green: 7 + 2.",
-   "Count on from 7: 8, 9.",
-   "So the whole tower has 9 cubes."
+   "Pick a whole thing: a tree.",
+   "Draw the tree.",
+   "A leaf and a branch belong to the tree.",
+   "So leaf and branch are 2 parts."
   ],
-  "why": "The parts 4, 3 and 2 make the whole.",
+  "why": "Parts belong to the whole.",
   "say": [
-   "4 + 3 = 7.",
-   "7 + 2 = 9.",
-   "The whole is 9."
+   "A part belongs to the whole thing.",
+   "The whole is a tree."
   ],
-  "answer": "There are 9 cubes in the whole tower."
+  "answer": "The whole is a tree · The parts are leaf and branch. A bird works too: wing and leg are parts.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M302 235V160h36v75z", "o"], ["paint", "M320 170C230 185 215 105 270 95C265 30 375 30 370 95C425 105 410 185 320 170z", "g"], ["line", 320, 170, 288, 128, "k"], ["line", 320, 160, 352, 122, "k"]]}, {"k": "eq", "rows": ["The whole is a tree.", "The parts are leaf and branch."]}]]}
  },
  "warm-2": {
   "goal": "We find: the next number after 40, 50, 60.",
@@ -574,5 +574,22 @@
     ["Look at the 2 bottom circles. 4 and 3 are the parts.", {"k": "own", "marks": [["ring", 1, 69, 58, 58, "r"], ["ring", 71, 69, 58, 58, "r"], ["t", -16, 97, "part", "r", 32], ["t", 146, 97, "part", "r", 32]], "crop": [-34, -4, 198, 136], "h": 300}],
     ["The parts come together. Follow the arrows to the whole.", {"k": "own", "marks": [["t", -16, 97, "part", "r", 32], ["t", 146, 97, "part", "r", 32], ["arrow", 22, 62, 38, 32], ["arrow", 108, 62, 92, 32], ["t", 122, 16, "whole", "b", 32]], "crop": [-34, -4, 198, 136], "h": 300}],
     ["So write the number in the whole circle.", [{"k": "own", "marks": [["ring", 36, 1, 58, 58], ["t", -16, 97, "part", "r", 32], ["t", 146, 97, "part", "r", 32], ["t", 122, 16, "whole", "b", 32]], "crop": [-34, -4, 198, 136], "h": 300}, {"k": "eq", "rows": ["4 + 3 = ?"]}]]]}
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "The whole tower is 8 cubes.",
+   "Color 5 cubes red.",
+   "Color the other 3 cubes blue.",
+   "So the parts are 5 and 3."
+  ],
+  "why": "The parts together make the whole.",
+  "say": [
+   "The 2 colors are the 2 parts.",
+   "The whole is 8.",
+   "The parts are 5 and 3."
+  ],
+  "answer": "The whole is 8. The parts are 5 and 3 · The whole is 8. The parts are 6 and 2. Check: the 2 parts make 8.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The whole is 8. The parts are ? and ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The whole is 8. The parts are ? and ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The whole is 8. The parts are 5 and ?."]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M200 4h34v34h-34z", "r"], ["paint", "M200 38h34v34h-34z", "r"], ["paint", "M200 72h34v34h-34z", "r"], ["paint", "M200 106h34v34h-34z", "r"], ["paint", "M200 140h34v34h-34z", "r"], ["paint", "M200 174h34v34h-34z", "b"], ["paint", "M200 208h34v34h-34z", "b"], ["paint", "M200 242h34v34h-34z", "b"], ["paint", "M406 4h34v34h-34z", "r"], ["paint", "M406 38h34v34h-34z", "r"], ["paint", "M406 72h34v34h-34z", "r"], ["paint", "M406 106h34v34h-34z", "r"], ["paint", "M406 140h34v34h-34z", "r"], ["paint", "M406 174h34v34h-34z", "r"], ["paint", "M406 208h34v34h-34z", "b"], ["paint", "M406 242h34v34h-34z", "b"]]}, {"k": "eq", "rows": ["The whole is 8. The parts are 5 and 3.", "The whole is 8. The parts are 6 and 2."]}]]}
  }
 }

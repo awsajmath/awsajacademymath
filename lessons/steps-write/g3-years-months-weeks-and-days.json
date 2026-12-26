@@ -458,5 +458,39 @@
    "March, April."
   ],
   "answer": "The missing month is March."
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "1 week is 7 days.",
+   "3 weeks is 3 × 7 = 21 days.",
+   "24 − 21 = 3 more days.",
+   "So 24 days = 3 weeks and 3 days."
+  ],
+  "why": "Each week is 7 days.",
+  "say": [
+   "3 weeks is 21 days.",
+   "21 + 3 = 24.",
+   "3 weeks and 3 days"
+  ],
+  "answer": "3 weeks and 3 days · 2 weeks and 10 days · 1 weeks and 17 days. Also 0 weeks and 24 days.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? weeks and ? days"]}]], "write": [{"k": "eq", "rows": ["? weeks and ? days"]}, {"k": "eq", "rows": ["3 weeks and 3 days"]}, {"k": "eq", "rows": ["3 weeks and 3 days"]}, {"k": "eq", "rows": ["3 weeks and 3 days", "2 weeks and 10 days", "1 weeks and 17 days"]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "A leap year comes every 4 years here.",
+   "2020 + 4 = 2024.",
+   "Count on in 4s: 2028, 2032, 2036. 2040 is too late.",
+   "So the leap years are 2024, 2028, 2032 and 2036."
+  ],
+  "why": "Leap years are 4 years apart.",
+  "say": [
+   "Count on in 4s from 2020.",
+   "The leap years are 2024,",
+   "2028, 2032 and 2036."
+  ],
+  "answer": "2024, 2028, 2032 and 2036.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}]}
  }
 }

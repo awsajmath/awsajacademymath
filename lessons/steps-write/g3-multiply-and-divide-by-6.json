@@ -306,21 +306,22 @@
   "answer": "There are 11 rows."
  },
  "youdo-6": {
-  "goal": "We find: how long are the 2 ribbons together?",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Red is 6 cm. Blue is 7 times as long.",
-   "Blue: 7 × 6. Count in 6s, 7 times.",
-   "6, 12, 18, 24, 30, 36, 42. Blue is 42 cm.",
-   "Together: 42 + 6 = 48.",
-   "So blue is 42 cm. The 2 ribbons are 48 cm together."
+   "Count in 6s: 6, 12, 18, 24.",
+   "24 is the first number after 20.",
+   "Keep going: 30, 36, 42, 48.",
+   "So Sara has 24, 30, 36, 42 or 48 eggs."
   ],
-  "why": "Blue is 7 × 6 = 42 cm, and 42 + 6 = 48 cm.",
+  "why": "Full boxes make multiples of 6.",
   "say": [
-   "Blue is 7 times 6 cm.",
-   "7 × 6 = 42.",
-   "42 + 6 = 48."
+   "Count in 6s.",
+   "Stop before 50.",
+   "Sara has 24, 30,",
+   "36, 42 or 48 eggs."
   ],
-  "answer": "Blue is 42 cm, and the 2 ribbons are 48 cm together."
+  "answer": "24, 30, 36, 42 and 48.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? eggs"]}]], "write": [{"k": "eq", "rows": ["? eggs"]}, {"k": "eq", "rows": ["? eggs"]}, {"k": "eq", "rows": ["? eggs"]}, {"k": "eq", "rows": ["? eggs"]}]}
  },
  "youdo-7": {
   "goal": "We decide: why is Jaber wrong?",
@@ -374,5 +375,23 @@
    "60 ÷ 6 = 10."
   ],
   "answer": "60 ÷ 6 = 10."
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick a 3s fact: 7 × 3 = 21.",
+   "6 is double 3.",
+   "Double 21 is 42.",
+   "So 7 × 6 = 42."
+  ],
+  "why": "6 is 2 groups of 3.",
+  "say": [
+   "6 is double 3,",
+   "so the answer doubles.",
+   "7 × 3 = 21,",
+   "so 7 × 6 = 42"
+  ],
+  "answer": "7 × 3 = 21, so 7 × 6 = 42 · 4 × 3 = 12, so 4 × 6 = 24. Check: the second answer is double the first.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["7 × 3 = 21, so 7 × 6 = ?"]}]], "write": [{"k": "eq", "rows": ["7 × 3 = 21, so 7 × 6 = ?"]}, {"k": "eq", "rows": ["7 × 3 = 21, so 7 × 6 = ?"]}, {"k": "eq", "rows": ["7 × 3 = 21, so 7 × 6 = 42"]}, {"k": "eq", "rows": ["7 × 3 = 21, so 7 × 6 = 42", "4 × 3 = 12, so 4 × 6 = 24"]}]}
  }
 }

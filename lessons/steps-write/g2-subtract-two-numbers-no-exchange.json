@@ -63,24 +63,21 @@
   "answer": "The number is 306."
  },
  "youdo-7": {
-  "goal": "We find: how many books are left.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Read the story two times.",
-   "Circle 486, 125 and 140.",
-   "Draw a Take away bar. The whole is 486. 125 and 140 go away. The part that is left is the ? box.",
-   "Step 1: take away 125: 486 − 125 = 361.",
-   "Step 2: take away 140 from 361.",
-   "So 361 − 140 = 221. 221 books are left."
+   "Try 685 − 432.",
+   "Ones: 5 − 2 = 3. Tens: 8 − 3 = 5.",
+   "Hundreds: 6 − 4 = 2.",
+   "So 685 − 432 = 253."
   ],
-  "why": "Each part that goes away comes off the whole, one at a time.",
+  "why": "No exchange is needed when every top digit is big enough.",
   "say": [
-   "Step 1: 486 − 125 = 361.",
-   "Step 2: 361 − 140 = 221.",
-   "221 books are left."
+   "Put the greater number first.",
+   "Check each column.",
+   "685 − 432 = 253"
   ],
-  "answer": "486 − 125 = 361, 361 − 140 = 221. 221 books are left.",
-  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"parts": [[125, "125", "r", "x"], [140, "140", "b"], [221, "?", "o", "d"]], "top": "486", "under": [[1, 2, "361"]]}]}, {"k": "eq", "rows": ["486 − 125 = 361"]}], [{"k": "bar", "rows": [{"parts": [[125, "125", "r", "x"], [140, "140", "b"], [221, "?", "o", "d"]], "top": "486", "under": [[1, 2, "361"]]}]}, {"k": "eq", "rows": ["361 − 140 = ?"]}], [{"k": "bar", "rows": [{"parts": [[125, "125", "r", "x"], [140, "140", "b"], [221, "221", "g"]], "top": "486", "under": [[1, 2, "361"]]}]}, {"k": "eq", "rows": ["361 − 140 = 221"]}]],
-  "seePics": [{"k": "gk", "p": ["t", "Find how many books are left.", "k", 26]}, {"k": "story", "nums": ["486", "125", "140"], "q": "Find how many books are left."}, {"k": "bar", "rows": [{"parts": [[125, "125", "r"], [140, "140", "b"], [221, "?", "o", "d"]], "top": "486"}]}, {"k": "col", "op": "−", "rows": ["486", "125"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[125, "125", "r"], [140, "140", "b"], [221, "?", "o", "d"]], "top": "486"}]}, {"k": "eq", "rows": ["486 − 125 = ?"]}], [{"k": "bar", "rows": [{"parts": [[125, "125", "r", "x"], [140, "140", "b"], [221, "?", "o", "d"]], "top": "486", "under": [[1, 2, "Step 1"]]}]}, {"k": "eq", "rows": ["_ − 140 = ?"]}], [{"k": "bar", "rows": [{"parts": [[125, "125", "r"], [140, "140", "b"], [221, "?", "o", "d"]], "top": "486"}]}, {"k": "eq", "rows": ["486 − 125 = ?", "_ − 140 = ?"]}]]
+  "answer": "685 − 432 = 253 · 571 − 211 = 360 · 432 − 211 = 221. 685 − 571 and 685 − 211 work too.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["685 − 432 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["685 − 432 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["685 − 432 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["685 − 432 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["685 − 432 = 253", "571 − 211 = 360", "432 − 211 = 221"]}]]}
  },
  "exit-0": {
   "goal": "We find: 678 − 345 = .",
@@ -443,37 +440,19 @@
   "mid": {"3": ["3", null]}
  },
  "youdo-6": {
-  "boxes": ["324", "6"],
-  "goal": "We find: the 2 missing digits, and check with addition.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Hundreds: 8 − 3 = 5. This is right.",
-   "Ones: 7 − 4 = 3. The bottom ones digit is 4.",
-   "Tens: 6 − 2 = 4. The top tens digit is 6.",
-   "So the digits are 6 and 4: 867 − 324 = 543. Check: 543 + 324 = 867."
+   "Pick the second number: 222.",
+   "Ones: 2 + 1 = 3. Tens: 2 + 2 = 4.",
+   "Hundreds: 2 + 3 = 5.",
+   "So 543 − 222 = 321."
   ],
-  "why": "Adding undoes taking away, and we get the top number again.",
+  "why": "With no exchange, we subtract each column by itself.",
   "say": [
-   "7 − 4 = 3.",
-   "6 − 2 = 4.",
-   "543 + 324 = 867."
+   "Pick the second number first.",
+   "543 − 222 = 321"
   ],
-  "answer": "The missing digits are 6 and 4. 867 − 324 = 543 and 543 + 324 = 867.",
-  "pic": {
-   "fp": "axk8at",
-   "make": [
-    ["Look at the ones. Put down 7 counters. 3 must be left.", [{"k": "own", "marks": [["ring", 155, 40, 40, 40], ["ring", 155, 148, 40, 40]], "h": 170}, {"k": "gk", "p": [["cu", [[7, "r"]], {"per": 11}]]}]],
-    ["Take counters until 3 are left. How many did you take?", [{"k": "own", "marks": [["ring", 155, 94, 40, 40]], "h": 170}, {"k": "gk", "p": [["cu", [[7, "r"]], {"per": 11, "lab": "7 − ? = 3"}]]}]],
-    ["Now the tens. 4 rods are left. Put back the 2 that were taken. How many tens?", [{"k": "own", "marks": [["ring", 101, 94, 40, 40], ["ring", 101, 148, 40, 40]], "h": 170}, {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "left"}], ["b10", 0, 2, 0, {"lab": "put back"}]]]}]]
-   ],
-   "see": [
-    ["Look at the chart. 2 digits are missing.", {"k": "own", "marks": [["ring", 101, 40, 40, 40], ["ring", 155, 94, 40, 40]], "crop": [0, -4, 380, 207]}],
-    ["Hundreds: 8 take away 3. Is the 5 in the answer right?", {"k": "own", "marks": [["path", "M42,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "8 − 3 = ?", "n", 34]], "crop": [0, -4, 380, 207]}],
-    ["8 − 3 = 5. Yes. Now the ones: 7 take away something leaves 3.", {"k": "own", "marks": [["path", "M150,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "8 − 3 = 5", "n", 34], ["t", 292, 114, "7 − ? = 3", "n", 34]], "crop": [0, -4, 380, 207]}],
-    ["Tens: something take away 2 leaves 4. Think: 4 and 2 more.", {"k": "own", "marks": [["path", "M96,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "? − 2 = 4", "n", 34], ["t", 292, 114, "4 + 2 = ?", "n", 34]], "crop": [0, -4, 380, 207]}],
-    ["Write the 2 missing digits. Now check: add the answer and the bottom number.", {"k": "own", "marks": [["t", 121, 60, "?", "r", 26], ["t", 175, 114, "?", "r", 26], ["path", "M42,142 h158 v52 h-158 Z", "o"], ["path", "M42,88 h158 v52 h-158 Z", "r"]], "crop": [0, -4, 380, 207]}],
-    ["So fill in the addition. It must give the top number.", [{"k": "own", "marks": [["t", 121, 60, "?", "r", 26], ["t", 175, 114, "?", "r", 26]], "h": 180}, {"k": "eq", "rows": ["543 + 32? = 8?7"]}]]
-   ]
-  },
-  "fill": ["6", "4", "4", "6"]
+  "answer": "543 − 222 = 321 · 986 − 665 = 321 · 421 − 100 = 321. Check: every top digit is the same or greater.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? − 222 = 321"]}]], "write": [{"k": "eq", "rows": ["? − 222 = 321"]}, {"k": "eq", "rows": ["? − 222 = 321"]}, {"k": "eq", "rows": ["? − 222 = 321"]}, {"k": "eq", "rows": ["543 − 222 = 321", "986 − 665 = 321", "421 − 100 = 321"]}]}
  }
 }

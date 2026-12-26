@@ -398,22 +398,21 @@
   "answer": "The arrows point to 700 and 850."
  },
  "youdo-8": {
-  "goal": "We find: how much money?",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Each coin is 50 dh. There are 11 coins.",
-   "2 coins make 100 dh.",
-   "Count 2 coins at a time: 100, 200, 300, 400, 500.",
-   "That is 10 coins. 1 coin is left.",
-   "Jump +50 from 500: 550.",
-   "So there are 550 dirhams."
+   "Count: 50, 100, 150, 200, 250.",
+   "Go on: 300, 350, 400, 450, 500.",
+   "Look for a 5 in the tens place.",
+   "So the numbers are 50, 150, 250, 350 and 450."
   ],
-  "why": "10 coins make 500. 1 more coin of 50 makes 550.",
+  "why": "Every second number ends in 50.",
   "say": [
-   "2 coins make 100.",
-   "10 coins make 500.",
-   "1 more coin makes 550."
+   "We say 0, 50, 100, 150, 200.",
+   "The numbers are 50,",
+   "150, 250, 350 and 450."
   ],
-  "answer": "There are 550 dirhams."
+  "answer": "50, 150, 250, 350 and 450.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}]}
  },
  "youdo-9": {
   "goal": "We decide: is Nasser right? What comes after 950?",
@@ -605,5 +604,21 @@
   "answer": "There are 400 dirhams.",
   "ask": "How much money? [400] dirhams",
   "pic": {"fp": "1lbjgas", "first": true, "make": [["Put down 8 coins of 50 dh. Make 2 rows of 4.", {"k": "own", "h": 290}], ["Touch the coins in the first row. Count in 50s.", {"k": "own", "h": 290, "marks": [["ring", 1, 1, 336, 79]]}], ["Touch the coins in the second row. Keep counting in 50s.", {"k": "own", "h": 290, "marks": [["ring", 1, 87, 336, 79]]}]], "see": [["Look at the coins. Each coin is 50 dh.", {"k": "own", "h": 290}], ["2 coins make 100 dh.", [{"k": "own", "h": 230, "marks": [["ring", 1, 1, 165, 79]]}, {"k": "gk", "p": [["trk", ["50", "100", "", "", "", "", "", ""], {"per": 8}]]}]], ["Count the first row: 50, 100, 150, 200.", [{"k": "own", "h": 230, "marks": [["ring", 1, 1, 336, 79]]}, {"k": "gk", "p": [["trk", ["50", "100", "150", "200", "", "", "", ""], {"per": 8}]]}]], ["So count the second row too. Write the last number.", [{"k": "own", "h": 230, "marks": [["ring", 1, 87, 336, 79]]}, {"k": "gk", "p": [["trk", ["50", "100", "150", "200", "?", "?", "?", "?"], {"per": 8}]]}]]], "write": [{"k": "own", "h": 290, "marks": [["t", 40, 62, "1", "b", 24], ["t", 126, 62, "2", "b", 24], ["t", 212, 62, "3", "b", 24], ["t", 298, 62, "4", "b", 24], ["t", 40, 148, "5", "b", 24], ["t", 126, 148, "6", "b", 24], ["t", 212, 148, "7", "b", 24], ["t", 298, 148, "8", "b", 24]]}, [{"k": "own", "h": 230, "marks": [["ring", 1, 1, 78, 79]]}, {"k": "gk", "p": [["trk", ["50", "", "", "", "", "", "", ""], {"per": 8}]]}], [{"k": "own", "h": 230, "marks": [["ring", 1, 1, 336, 79]]}, {"k": "gk", "p": [["trk", ["50", "100", "150", "200", "", "", "", ""], {"per": 8}]]}], [{"k": "own", "h": 230, "marks": [["ring", 1, 87, 336, 79]]}, {"k": "gk", "p": [["trk", ["50", "100", "150", "200", "250", "300", "350", "?"], {"per": 8}]]}], [{"k": "own", "h": 230}, {"k": "gk", "p": [["trk", ["50", "100", "150", "200", "250", "300", "350", "400"], {"per": 8}]]}]]}
+ },
+ "youdo-13": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Start at 400.",
+   "Jump on 50: 450.",
+   "Jump on 50 again: 500.",
+   "So the last jump lands on 550."
+  ],
+  "why": "Two 50s make 100.",
+  "say": [
+   "50 more than 400 is 450.",
+   "400 → 450 → 500 → 550"
+  ],
+  "answer": "400 → 450 → 500 → 550 · 400 → 350 → 300 → 350. You can land on 250, 350, 450 or 550.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["400 → ? → ? → ?"]}]], "write": [{"k": "eq", "rows": ["400 → ? → ? → ?"]}, {"k": "eq", "rows": ["400 → 450 → ? → ?"]}, {"k": "eq", "rows": ["400 → 450 → 500 → ?"]}, {"k": "eq", "rows": ["400 → 450 → 500 → 550", "400 → 350 → 300 → 350"]}]}
  }
 }

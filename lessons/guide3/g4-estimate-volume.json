@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Find 1 pitcher first, 250 × 4, then multiply by 3 pitchers.",
-   "ask": "About how much does the bucket hold?",
+   "say": "Each cube is 1 cm³.",
+   "ask": "If 1 layer has 12 cubes, how many layers?",
    "look_for": {
-    "right": "about 3,000 cm³ (250 × 4 = 1,000; 1,000 × 3 = 3,000)",
-    "mistake": "Writes 1,000 cm³: stops after 1 pitcher and forgets the 3 pitchers."
+    "right": "About 6 cubes in 1 layer, 8 layers · about 12 cubes in 1 layer, 4 layers · about 16 cubes in 1 layer, 3 layers. Check: cubes in 1 layer × layers = 48.",
+    "mistake": "Makes the 2 numbers add to 48."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 30 · 2: about 30 · 3: C (the can has curved sides) · 4: about 108 · 5: 250 × 4 = 1,000 cm³ (1 pitcher). 1,000 × 3 = about 3,000 cm³.",
+    "right": "1: 30 · 2: about 30 · 3: C (the can has curved sides) · 4: about 108 · 5: About 6 cubes in 1 layer, 8 layers · about 12 cubes in 1 layer, 4 layers · about 16 cubes in 1 layer, 3 layers. Check: cubes in 1 layer × layers = 48.",
     "mistake": "Counts only the cubes it can see, not the hidden layers."
    }
   },
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "gaps; about (a little more than)",
     "mistake": "Says the volume is exactly 40 cm³."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Count in 8s, 1 layer at a time.",
+   "ask": "How many cubes are in 5 layers?",
+   "look_for": {
+    "right": "6 layers: about 48 cm³ · 7 layers: about 56 cm³ · 8 layers: about 64 cm³. 5 layers is exactly 40. 9 layers is 72.",
+    "mistake": "Adds 8 and the layers, and does not multiply."
    }
   }
  ]

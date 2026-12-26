@@ -371,29 +371,38 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: the place for the sun: above the bus.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Look at the bus.",
-   "Point to the bus. Now look up.",
-   "So draw the sun above the bus."
+   "Draw bananas on the top shelf.",
+   "Look at the shelves below it.",
+   "Draw apples on the bottom shelf.",
+   "So the bananas are above the apples."
   ],
-  "why": "Above means higher up, over the bus.",
+  "why": "Above means higher up.",
   "say": [
-   "Point to the bus.",
-   "Go up to the sky.",
-   "The sun is above the bus."
+   "Use a shelf for the bananas",
+   "and a shelf for the apples.",
+   "The bananas are above the apples."
   ],
-  "answer": "The sun is above the bus, up in the sky.",
-  "pic": {
-   "fp": "1bdubjn",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [0, 0, 340, 270]},
-    {"k": "own", "crop": [0, 0, 340, 270], "marks": [["path", "M66 140h208a10 10 0 0 1 10 10v97a10 10 0 0 1 -10 10h-208a10 10 0 0 1 -10 -10v-97a10 10 0 0 1 10 -10Z", "y"], ["arrow", 170, 134, 170, 60]]},
-    {"k": "own", "crop": [0, 0, 340, 270], "marks": [["line", 206.0, 62.0, 222.0, 62.0, "o"], ["line", 195.45584412271572, 87.45584412271572, 206.76955262170048, 98.76955262170047, "o"], ["line", 170.0, 98.0, 170.0, 114.0, "o"], ["line", 144.54415587728428, 87.45584412271572, 133.23044737829952, 98.76955262170048, "o"], ["line", 134.0, 62.00000000000001, 118.0, 62.00000000000001, "o"], ["line", 144.54415587728428, 36.54415587728429, 133.23044737829952, 25.23044737829953, "o"], ["line", 170.0, 26.0, 170.0, 10.0, "o"], ["line", 195.4558441227157, 36.54415587728428, 206.76955262170046, 25.230447378299523, "o"], ["paint", "M142 62a28 28 0 1 0 56 0a28 28 0 1 0 -56 0Z", "y", 1]]}
-   ]
-  },
-  "note": "The sun can be at any place over the bus. It does not touch the bus."
+  "answer": "The bananas are above the apples. The middle shelf can have one of the fruits.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M155.96 78.72Q182.6 103.88 219.6 80.2L225.52 86.12Q190 137.92 153 86.12z", "y"], ["paint", "M242.96 78.72Q269.6 103.88 306.6 80.2L312.52 86.12Q277 137.92 240 86.12z", "y"], ["paint", "M329.96 78.72Q356.6 103.88 393.6 80.2L399.52 86.12Q364 137.92 327 86.12z", "y"], ["paint", "M416.96 78.72Q443.6 103.88 480.6 80.2L486.52 86.12Q451 137.92 414 86.12z", "y"], ["paint", "M164.8 283.6a25.2 24 0 1 1 50.4 0a25.2 24 0 1 1 -50.4 0z", "r"], ["paint", "M190 262L193 250", "r"], ["paint", "M251.8 283.6a25.2 24 0 1 1 50.4 0a25.2 24 0 1 1 -50.4 0z", "r"], ["paint", "M277 262L280 250", "r"], ["paint", "M338.8 283.6a25.2 24 0 1 1 50.4 0a25.2 24 0 1 1 -50.4 0z", "r"], ["paint", "M364 262L367 250", "r"], ["paint", "M425.8 283.6a25.2 24 0 1 1 50.4 0a25.2 24 0 1 1 -50.4 0z", "r"], ["paint", "M451 262L454 250", "r"]]}]}
+ },
+ "youdo-4": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw a tree on one side.",
+   "Draw a school on the other side.",
+   "Draw a car in the space.",
+   "So the car is between the tree and the school."
+  ],
+  "why": "Between means one thing on each side.",
+  "say": [
+   "Pick any 2 things.",
+   "Leave a space for the car.",
+   "The car is between the tree",
+   "and the school."
+  ],
+  "answer": "The car is between the tree and the school. Any 2 things work. The car is in between.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M153 120h24v75h-24z", "o"], ["paint", "M111 99a54 54 0 1 1 108 0a54 54 0 1 1 -108 0z", "g"], ["paint", "M274.9 160l13 -26h39l15.6 26z", "y"], ["paint", "M254.1 157.4h111.8a9.1 9.1 0 0 1 9.1 9.1v13a9.1 9.1 0 0 1 -9.1 9.1h-111.8a9.1 9.1 0 0 1 -9.1 -9.1v-13a9.1 9.1 0 0 1 9.1 -9.1z", "r"], ["paint", "M263.2 188.6a13 13 0 1 1 26 0a13 13 0 1 1 -26 0z", "p"], ["paint", "M330.8 188.6a13 13 0 1 1 26 0a13 13 0 1 1 -26 0z", "p"], ["paint", "M465 74L465 14", "r"], ["paint", "M465 14L497 25L465 36z", "p"], ["paint", "M395 116L465 66L535 116z", "r"], ["paint", "M398 116h134v79h-134z", "y"], ["paint", "M451 152h28v43h-28z", "b"], ["paint", "M414 134h22v22h-22z", "b"], ["paint", "M494 134h22v22h-22z", "b"]]}]}
  }
 }

@@ -373,33 +373,22 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: 15 × 9 with Jassim's way.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "15 × 10 = 150.",
-   "15 × 9 is 1 group of 15 less. Take away 15.",
-   "So 150 − 15 = 135. 15 × 9 = 135."
+   "Halve 6 to get 3.",
+   "Double 12 to get 24.",
+   "24 × 3 = 60 + 12 = 72.",
+   "So 12 × 6 = 24 × 3 = 72."
   ],
-  "why": "9 groups is 10 groups take away 1 group.",
+  "why": "Half as many groups, but each group is 2 times as big.",
   "say": [
-   "First do × 10.",
-   "Take away 1 group of 15.",
-   "15 × 9 = 135."
+   "Halve one and double the other.",
+   "The answer stays the same.",
+   "12 × 6",
+   "= 6 × 12 = 72"
   ],
-  "answer": "15 × 10 = 150. 150 − 15 = 135.",
-  "pic": {
-   "fp": "3nid3c",
-   "make": [
-    ["Make 10 rows of 15 counters. This is 15 × 10.", {"k": "arr", "r": 10, "c": 15, "side": "10", "top": "15"}],
-    ["15 × 9 is only 9 rows. Take away 1 row of 15.", {"k": "arr", "r": 10, "c": 15, "xo": 15, "side": "10", "top": "15"}]
-   ],
-   "see": [
-    ["Look at Jassim's way. 12 × 9 is 12 × 10 take away one 12.", {"k": "own"}],
-    ["Do the same for 15 × 9. Draw 10 groups of 15. 15 × 10 = ?", {"k": "bar", "rows": [{"top": "15 × 10 = ?", "n": [10, 15, "15"]}]}],
-    ["15 × 10 = 150. Write 150 on top.", {"k": "bar", "rows": [{"top": "15 × 10 = 150", "n": [10, 15, "15"]}]}],
-    ["We need only 9 groups. Take away 1 group of 15.", {"k": "bar", "rows": [{"top": "15 × 10 = 150", "parts": [[15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15", "o", "x"]]}]}],
-    ["So find 150 take away 15. Write 15 × 9.", {"k": "bar", "rows": [{"top": "15 × 10 = 150", "parts": [[15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15"], [15, "15", "o", "x"]], "under": [[0, 8, "15 × 9 = ?"]]}]}]
-   ]
-  }
+  "answer": "12 × 6 = 6 × 12 = 72 · 12 × 6 = 24 × 3 = 72. The answer is 72 both ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["12 × 6 = 6 × ? = ?"]}]], "write": [{"k": "eq", "rows": ["12 × 6 = 6 × ? = ?"]}, {"k": "eq", "rows": ["12 × 6 = 6 × 12 = ?"]}, {"k": "eq", "rows": ["12 × 6 = 6 × 12 = 72"]}, {"k": "eq", "rows": ["12 × 6 = 6 × 12 = 72", "12 × 6 = 24 × 3 = 72"]}]}
  },
  "youdo-4": {
   "goal": "We find: Talal's mistake in 21 × 3.",

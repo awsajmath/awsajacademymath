@@ -29,6 +29,8 @@
   "87d585ba70": "Prerequisite first: build 2 : 3 and 4 : 6 (× 2). Then compare with 5 : 6.",
   "e78b2e9657": "Give the first step: 1 part is 6 is written. Student finds 4 parts.",
   "d2e32d2792": "Choice of 2: show only b) 5 : 6 and d) 6 : 8. Ask, which is 3 : 4 × 2?",
-  "aa75957b53": "Smaller: 2 apples first (6 oranges). Then 6 apples."
+  "aa75957b53": "Smaller: 2 apples first (6 oranges). Then 6 apples.",
+  "e8b00593fd": "Give the first number. The student finds the rest, then tries a different first number.",
+  "94eef81f36": "Do 1 way together. Then the student makes a different one."
  }
 }

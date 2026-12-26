@@ -234,6 +234,15 @@
     "right": "6 has 2 factor pairs, 7 has 1: 7 is greater but has fewer.",
     "mistake": "Agrees with Ali: thinks a bigger number always has more factors."
    }
+  },
+  {
+   "n": 27,
+   "say": "Every number has the pair 1 × itself. Find 1 more pair.",
+   "ask": "Does 3 go into your number?",
+   "look_for": {
+    "right": "10: 1 × 10 and 2 × 5 · 15: 1 × 15 and 3 × 5. Also 4, 6, 8, 9, 14, 21 and more.",
+    "mistake": "Uses 12. It has 3 pairs: 1 × 12, 2 × 6 and 3 × 4."
+   }
   }
  ]
 }

@@ -193,37 +193,21 @@
   "answer": "5/8 of 96 = 60."
  },
  "youdo-6": {
-  "goal": "We find: how many boys play football.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Girls: 540 ÷ 9 = 60, and 4 × 60 = 240.",
-   "Boys: 540 − 240 = 300.",
-   "Half of the boys play football.",
-   "So 300 ÷ 2 = 150. 150 boys play football."
+   "Pick 8. 8 ÷ 4 = 2 and 2 × 3 = 6.",
+   "So 3 fourths of 8 is 6.",
+   "6 is half of 12.",
+   "So 3 fourths of 8 = 1 half of 12."
   ],
-  "why": "The half is half of the boys, not half of the school.",
+  "why": "A smaller fraction needs a bigger whole.",
   "say": [
-   "240 girls.",
-   "300 boys.",
-   "Half of 300 is 150."
+   "Pick the first number.",
+   "Find 3 fourths of it.",
+   "3/4 of 8 = 1/2 of 12"
   ],
-  "answer": "150 boys play football.",
-  "pic": {
-   "fp": "1dzcntd",
-   "make": [
-    ["Put out 9 plates for 540 students. Share: 540 ÷ 9 = 60 on each plate.", {"k": "grp", "n": 9, "each": 0, "as": "txt", "t": "60"}],
-    ["4/9 are girls. Mark 4 plates for girls. The other 5 plates are boys.", {"+": 1, "names": ["boys", "boys", "boys", "boys", "boys", "girls", "girls", "girls", "girls"], "ring": [0, 1, 2, 3, 4]}],
-    ["Take a paper strip for the boys: 5 × 60 = 300.", {"k": "bar", "rows": [{"top": "300 boys", "parts": [[300, "", "g"]]}]}],
-    ["Fold the strip in half. 1 half is the boys who play football.", {"k": "bar", "rows": [{"top": "300 boys", "n": [2, 150, ["?", ""], "g"], "shade": 1, "under": [[0, 0, "football"]]}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 540, 4/9 and 1/2 of the boys.", {"k": "story", "nums": ["540", "4/9", "1/2"], "q": "How many boys play football?"}],
-    ["Draw a bar for 540 in 9 equal parts. Find 1 part: 540 ÷ 9 = 60.", {"k": "bar", "rows": [{"top": "540 students", "parts": [[60, "60", "w"], [60, "60", "w"], [60, "60", "w"], [60, "60", "w"], [60, "60", "w"], [60, "60", "w"], [60, "60", "w"], [60, "60", "w"], [60, "60", "w"]]}]}],
-    ["4 parts are girls. The other 5 parts are boys: 5 × 60 = 300.", {"k": "bar", "rows": [{"top": "540 students", "parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "o"], [60, "60", "o"], [60, "60", "o"], [60, "60", "o"]], "under": [[0, 4, "boys"], [5, 8, "girls"]]}]}],
-    ["Draw a new bar for the 300 boys. Cut it in half.", {"k": "bar", "rows": [{"top": "540 students", "parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "o"], [60, "60", "o"], [60, "60", "o"], [60, "60", "o"]]}, {"n": [2, 150, "", "g"], "shade": 1, "under": [[0, 1, "300 boys"]]}]}],
-    ["So find half of 300. Write how many boys play football.", {"k": "bar", "rows": [{"top": "540 students", "parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "o"], [60, "60", "o"], [60, "60", "o"], [60, "60", "o"]]}, {"n": [2, 150, "", "g"], "shade": 1, "under": [[0, 0, "?"]]}]}]
-   ]
-  },
-  "fill": ["150"]
+  "answer": "3/4 of 8 = 1/2 of 12 · 3/4 of 16 = 1/2 of 24 · 3/4 of 40 = 1/2 of 60. Check: find both answers. They must be the same.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3/4 of 8 = 1/2 of ?"]}]], "write": [{"k": "eq", "rows": ["3/4 of 8 = 1/2 of ?"]}, {"k": "eq", "rows": ["3/4 of 8 = 1/2 of ?"]}, {"k": "eq", "rows": ["3/4 of 8 = 1/2 of 12"]}, {"k": "eq", "rows": ["3/4 of 8 = 1/2 of 12", "3/4 of 16 = 1/2 of 24", "3/4 of 40 = 1/2 of 60"]}]}
  },
  "exit-0": {
   "goal": "We find: 3/5 of 200.",
@@ -500,5 +484,22 @@
    ]
   },
   "fill": ["6"]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Try 2 thirds.",
+   "60 ÷ 3 = 20.",
+   "20 × 2 = 40.",
+   "So 40 is between 35 and 50. 2 thirds works."
+  ],
+  "why": "The denominator tells how many equal parts.",
+  "say": [
+   "Divide 60 by the bottom.",
+   "Multiply by the top.",
+   "2/3 of 60 = 40"
+  ],
+  "answer": "2/3 of 60 = 40 · 3/4 of 60 = 45 · 3/5 of 60 = 36. Also 4 fifths of 60 = 48. There are 4 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2/? of 60 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2/? of 60 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["2/3 of 60 = ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["2/3 of 60 = 40", "3/4 of 60 = 45", "3/5 of 60 = 36"]}]]}
  }
 }

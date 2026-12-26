@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "In this problem we solve a 2-step problem.",
-   "ask": "How many are left?",
+   "say": "8 groups of 3 is 24. 4 groups of 6 is 24.",
+   "ask": "How many 3s are in 1 group of 6?",
    "look_for": {
-    "right": "42; 42 − 12 = 30 muffins",
-    "mistake": "Stops at 42."
+    "right": "8 × 3 = 4 × 6 · 10 × 3 = 5 × 6 · 6 × 3 = 3 × 6. The first number is double the second number.",
+    "mistake": "Writes the same number on both sides."
    }
   },
   {
@@ -186,7 +186,7 @@
    "say": "Let's check your answers.",
    "ask": "How many muffins are in 7 boxes?",
    "look_for": {
-    "right": "1: 12; 18 · 2: 42; 27 · 3: 60; 90 · 4: 6; 7 · 5: b) 6 × 6 · 6: True; False (36); True · 7: 30 muffins",
+    "right": "1: 12; 18 · 2: 42; 27 · 3: 60; 90 · 4: 6; 7 · 5: b) 6 × 6 · 6: True; False (36); True · 7: 8 × 3 = 4 × 6 · 10 × 3 = 5 × 6 · 6 × 3 = 3 × 6. The first number is double the second number.",
     "mistake": "Writes 42 for 7: forgets to take away 12."
    }
   },
@@ -224,6 +224,15 @@
    "look_for": {
     "right": "48: the 6s are double the 3s, so double 24.",
     "mistake": "Agrees with Esraa: halves instead of doubles."
+   }
+  },
+  {
+   "n": 26,
+   "say": "5 groups of 3 is 15, so 15 ÷ 3 = 5.",
+   "ask": "What is 5 × 3?",
+   "look_for": {
+    "right": "15 ÷ 3 = 5 · 30 ÷ 6 = 5 · 45 ÷ 9 = 5. 30 is double 15. 45 is 15 + 30.",
+    "mistake": "Uses the same first number 3 times."
    }
   }
  ]

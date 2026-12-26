@@ -442,5 +442,40 @@
    ]
   },
   "fill": ["8"]
+ },
+ "youdo-5": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "The whole is 8.",
+   "Draw 5 counters in one part.",
+   "Count on to 8: 6, 7, 8. That is 3 more.",
+   "So the parts are 5 and 3."
+  ],
+  "why": "The 2 parts make the whole.",
+  "say": [
+   "Use 8 counters.",
+   "Put some in each part.",
+   "5 is a part.",
+   "3 is a part."
+  ],
+  "answer": "5 is a part. 3 is a part. 8 is the whole. Check: the 2 parts make 8. 0 and 8 also works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? is a part. ? is a part. 8 is the whole."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? is a part. ? is a part. 8 is the whole."]}], [{"k": "own"}, {"k": "eq", "rows": ["5 is a part. ? is a part. 8 is the whole."]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M138 172a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M194 172a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M166 200a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M138 228a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M194 228a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M418 220a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "b"], ["paint", "M474 220a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "b"], ["paint", "M446 174a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "b"]]}, {"k": "eq", "rows": ["5 is a part. 3 is a part. 8 is the whole."]}]]}
+ },
+ "youdo-6": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Try 3 and 4 for the parts.",
+   "Count on 4 from 3: 4, 5, 6, 7.",
+   "There is a card 7.",
+   "So 3 and 4 are the parts. 7 is the whole."
+  ],
+  "why": "The whole is greater than each part here.",
+  "say": [
+   "Find 2 cards that make another card.",
+   "3 is a part.",
+   "4 is a part."
+  ],
+  "answer": "3 is a part. 4 is a part. The whole is 7 · 3 is a part. 5 is a part. The whole is 8. You can turn the 2 parts around.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 is a part. 4 is a part. The whole is ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 is a part. 4 is a part. The whole is ?."]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["3 is a part. 4 is a part. The whole is 7.", "3 is a part. 5 is a part. The whole is 8."]}]]}
  }
 }

@@ -1,239 +1,31 @@
 {
  "slug": "g5-primes-to-100",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we find prime numbers up to 100.",
-   "ask": "What is a prime number?",
-   "look_for": {
-    "right": "A number with exactly 2 factors: 1 and itself.",
-    "mistake": "Thinking all odd numbers are prime."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes on your own.",
-   "ask": "What time does break end?",
-   "look_for": {
-    "right": "1: 48 · 2: 10:15 · 3: b) 0.45 · 4: 7,511",
-    "mistake": "Writes 9:75: adds 25 to 50 as if an hour had 100 minutes."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Check each box and fix any mistake.",
-   "ask": "What is 2,675 + 4,836?",
-   "look_for": {
-    "right": "1: 48 · 2: 10:15 · 3: b) 0.45 · 4: 7,511",
-    "mistake": "Writing 6,401 by forgetting to exchange."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Look at our path: today we tell if a number is prime.",
-   "ask": "What did we learn last lesson?",
-   "look_for": {
-    "right": "Use rules to tell if a number is divisible by 2, 3, 4, 5, 6, 9 or 10 without dividing.",
-    "mistake": "Names today’s lesson, not last lesson."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What are the factors of 8?",
-   "look_for": {
-    "right": "5: 1, 2, 4, 8 · 6: Yes: 12 ÷ 3 = 4 · 7: Yes: 5 + 1 = 6",
-    "mistake": "Leaving out 1 or 8."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Check your answers and check the ones you got right.",
-   "ask": "Is 51 divisible by 3?",
-   "look_for": {
-    "right": "5: 1, 2, 4, 8 · 6: Yes: 12 ÷ 3 = 4 · 7: Yes: 5 + 1 = 6",
-    "mistake": "Saying no because 51 looks prime."
-   }
-  },
-  {
-   "n": 7,
-   "say": "A prime has exactly 2 factors.",
-   "ask": "Is 8 prime?",
-   "look_for": {
-    "right": "No: 1, 2, 4, 8.",
-    "mistake": "Saying yes and listing only 1 and 8."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Make all the rectangles.",
-   "ask": "Is 7 prime or composite?",
-   "look_for": {
-    "right": "7: 1, 7 (prime). 8: 1, 2, 4, 8 (composite).",
-    "mistake": "Says composite: thinks 7 has more factors, but only 1 × 7 makes a rectangle."
-   }
-  },
-  {
-   "n": 9,
-   "say": "1 has only 1 factor.",
-   "ask": "Is 1 prime?",
-   "look_for": {
-    "right": "1 has 1 factor: not prime. 2 has 2 factors: prime (the only even prime).",
-    "mistake": "Saying 1 is prime."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Cross out the multiples of 2, 3 and 5.",
-   "ask": "What are the primes to 30?",
-   "look_for": {
-    "right": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29",
-    "mistake": "Leaves 9, 15, 21 or 27: forgets to cross out the multiples of 3."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Talk to your partner about who is right and why.",
-   "ask": "Is 9 prime?",
-   "look_for": {
-    "right": "Hessa: No. 9 = 3 × 3: factors 1, 3, 9. Composite.",
-    "mistake": "Majid: thinks every odd number is prime."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Check the even numbers on the sieve too.",
-   "ask": "Are all prime numbers odd?",
-   "look_for": {
-    "right": "False. 2 is prime and even: its factors are 1 and 2.",
-    "mistake": "Says true: forgets 2 is even and has only the factors 1 and 2."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Keep splitting until every number is prime.",
-   "ask": "What is 24 as a product of primes?",
-   "look_for": {
-    "right": "24 → 4 × 6 → 2 × 2 × 2 × 3. 24 = 2 × 2 × 2 × 3.",
-    "mistake": "Writes 4 × 6: stops before every number is prime."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Use the divisibility rule for 3.",
-   "ask": "Is 57 prime?",
-   "look_for": {
-    "right": "5 + 7 = 12, so 57 ÷ 3. 57 = 3 × 19. Not prime.",
-    "mistake": "Saying yes because 57 is odd."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "Does it have exactly 2 factors?",
-   "look_for": {
-    "right": "2, 3, 5, 7",
-    "mistake": "Circles 1: it has only 1 factor."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "Does it have exactly 2 factors?",
-   "look_for": {
-    "right": "17, 23",
-    "mistake": "Circles 9, 21 or 35: odd, but not prime."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "How many factors does it have?",
-   "look_for": {
-    "right": "Prime: any 5 of 2, 3, 5, 7, 11, 13 ..",
-    "mistake": "Writes 1 or 9 as a prime number."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Now try this one on your own.",
-   "ask": "Can you divide 87 by 3?",
-   "look_for": {
-    "right": "No. 8 + 7 = 15, so 87 ÷ 3. 87 = 3 × 29.",
-    "mistake": "Says Yes: thinks every odd number is prime."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "Is 87 prime?",
-   "look_for": {
-    "right": "1: 2, 3, 5, 7 · 2: 17, 23 · 3: Prime: any 5 of 2, 3, 5, 7, 11, 13 ... Composite: any 5 of 4, 6, 8, 9, 10, 12 ... · 4: No. 8 + 7 = 15, so 87 ÷ 3. 87 = 3 × 29.",
-    "mistake": "Item 4: circles Yes: thinks every odd number is prime."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "Is 31 prime?",
-   "look_for": {
-    "right": "Yes. Its only factors are 1 and 31.",
-    "mistake": "Saying no without checking ÷ 2, ÷ 3 and ÷ 5."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Use the divisibility rule for 3.",
-   "ask": "Is 69 prime?",
-   "look_for": {
-    "right": "6 + 9 = 15, so 3 is a factor of 69. 69 = 3 × 23. Not prime.",
-    "mistake": "Saying yes because 69 is odd."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Now try this one on your own.",
-   "ask": "Is 13 prime?",
-   "look_for": {
-    "right": "1, 13",
-    "mistake": "Circles No: thinks 1 and 13 are too few."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Cross out the multiples of 2, 3, 5 and 7.",
-   "ask": "What are the primes from 31 to 50?",
-   "look_for": {
-    "right": "31, 37, 41, 43, 47",
-    "mistake": "Leaves 39 or 49: misses 3 × 13 and 7 × 7."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Keep splitting until every number is prime.",
-   "ask": "What is 45 as a product of primes?",
-   "look_for": {
-    "right": "45 → 9 × 5 → 3 × 3 × 5.",
-    "mistake": "Writes 9 × 5: does not split 9 into 3 × 3."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Try pairs of primes.",
-   "ask": "Which pairs of primes add to 30?",
-   "look_for": {
-    "right": "7 + 23, 11 + 19, 13 + 17 (any two).",
-    "mistake": "Using 15 + 15 or 1 + 29."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Split 30, then keep splitting.",
-   "ask": "What are the prime factors of 30?",
-   "look_for": {
-    "right": "30 = 2 × 3 × 5",
-    "mistake": "Writes 6 × 5: does not split 6 into 2 × 3."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we find prime numbers up to 100.", "ask": "What is a prime number?", "look_for": {"right": "A number with exactly 2 factors: 1 and itself.", "mistake": "Thinking all odd numbers are prime."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What time does break end?", "look_for": {"right": "1: 48 · 2: 10:15 · 3: b) 0.45 · 4: 7,511", "mistake": "Writes 9:75: adds 25 to 50 as if an hour had 100 minutes."}},
+  {"n": 3, "say": "Check each box and fix any mistake.", "ask": "What is 2,675 + 4,836?", "look_for": {"right": "1: 48 · 2: 10:15 · 3: b) 0.45 · 4: 7,511", "mistake": "Writing 6,401 by forgetting to exchange."}},
+  {"n": 4, "say": "Look at our path: today we tell if a number is prime.", "ask": "What did we learn last lesson?", "look_for": {"right": "Use rules to tell if a number is divisible by 2, 3, 4, 5, 6, 9 or 10 without dividing.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 5, "say": "Answer the 3 checks on your own.", "ask": "What are the factors of 8?", "look_for": {"right": "5: 1, 2, 4, 8 · 6: Yes: 12 ÷ 3 = 4 · 7: Yes: 5 + 1 = 6", "mistake": "Leaving out 1 or 8."}},
+  {"n": 6, "say": "Check your answers and check the ones you got right.", "ask": "Is 51 divisible by 3?", "look_for": {"right": "5: 1, 2, 4, 8 · 6: Yes: 12 ÷ 3 = 4 · 7: Yes: 5 + 1 = 6", "mistake": "Saying no because 51 looks prime."}},
+  {"n": 7, "say": "A prime has exactly 2 factors.", "ask": "Is 8 prime?", "look_for": {"right": "No: 1, 2, 4, 8.", "mistake": "Saying yes and listing only 1 and 8."}},
+  {"n": 8, "say": "Make all the rectangles.", "ask": "Is 7 prime or composite?", "look_for": {"right": "7: 1, 7 (prime). 8: 1, 2, 4, 8 (composite).", "mistake": "Says composite: thinks 7 has more factors, but only 1 × 7 makes a rectangle."}},
+  {"n": 9, "say": "1 has only 1 factor.", "ask": "Is 1 prime?", "look_for": {"right": "1 has 1 factor: not prime. 2 has 2 factors: prime (the only even prime).", "mistake": "Saying 1 is prime."}},
+  {"n": 10, "say": "Cross out the multiples of 2, 3 and 5.", "ask": "What are the primes to 30?", "look_for": {"right": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29", "mistake": "Leaves 9, 15, 21 or 27: forgets to cross out the multiples of 3."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Is 9 prime?", "look_for": {"right": "Hessa: No. 9 = 3 × 3: factors 1, 3, 9. Composite.", "mistake": "Majid: thinks every odd number is prime."}},
+  {"n": 12, "say": "Check the even numbers on the sieve too.", "ask": "Are all prime numbers odd?", "look_for": {"right": "False. 2 is prime and even: its factors are 1 and 2.", "mistake": "Says true: forgets 2 is even and has only the factors 1 and 2."}},
+  {"n": 13, "say": "Keep splitting until every number is prime.", "ask": "What is 24 as a product of primes?", "look_for": {"right": "24 → 4 × 6 → 2 × 2 × 2 × 3. 24 = 2 × 2 × 2 × 3.", "mistake": "Writes 4 × 6: stops before every number is prime."}},
+  {"n": 14, "say": "Use the divisibility rule for 3.", "ask": "Is 57 prime?", "look_for": {"right": "5 + 7 = 12, so 57 ÷ 3. 57 = 3 × 19. Not prime.", "mistake": "Saying yes because 57 is odd."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "Does it have exactly 2 factors?", "look_for": {"right": "2, 3, 5, 7", "mistake": "Circles 1: it has only 1 factor."}},
+  {"n": 16, "say": "Now try this one on your own.", "ask": "Does it have exactly 2 factors?", "look_for": {"right": "17, 23", "mistake": "Circles 9, 21 or 35: odd, but not prime."}},
+  {"n": 17, "say": "Now try this one on your own.", "ask": "How many factors does it have?", "look_for": {"right": "Prime: any 5 of 2, 3, 5, 7, 11, 13 ..", "mistake": "Writes 1 or 9 as a prime number."}},
+  {"n": 18, "say": "Now try this one on your own.", "ask": "Can you divide 87 by 3?", "look_for": {"right": "No. 8 + 7 = 15, so 87 ÷ 3. 87 = 3 × 29.", "mistake": "Says Yes: thinks every odd number is prime."}},
+  {"n": 19, "say": "Check both numbers. Can you divide by 2, 3, 5 or 7?", "ask": "Which ones digits are never in a big prime?", "look_for": {"right": "13 and 31 · 17 and 71. Also 37 and 73, and 79 and 97.", "mistake": "Uses 23, but 32 is even."}},
+  {"n": 20, "say": "Check your answers and fix any mistakes.", "ask": "Is 87 prime?", "look_for": {"right": "1: 2, 3, 5, 7 · 2: 17, 23 · 3: Prime: any 5 of 2, 3, 5, 7, 11, 13 ... Composite: any 5 of 4, 6, 8, 9, 10, 12 ... · 4: No. 8 + 7 = 15, so 87 ÷ 3. 87 = 3 × 29. · 5: 13 and 31 · 17 and 71. Also 37 and 73, and 79 and 97.", "mistake": "Item 4: circles Yes: thinks every odd number is prime."}},
+  {"n": 21, "say": "Do the exit ticket on your own, then check how you feel.", "ask": "Is 31 prime?", "look_for": {"right": "Yes. Its only factors are 1 and 31.", "mistake": "Saying no without checking ÷ 2, ÷ 3 and ÷ 5."}},
+  {"n": 22, "say": "Use the divisibility rule for 3.", "ask": "Is 69 prime?", "look_for": {"right": "6 + 9 = 15, so 3 is a factor of 69. 69 = 3 × 23. Not prime.", "mistake": "Saying yes because 69 is odd."}},
+  {"n": 23, "say": "Now try this one on your own.", "ask": "Is 13 prime?", "look_for": {"right": "1, 13", "mistake": "Circles No: thinks 1 and 13 are too few."}},
+  {"n": 24, "say": "Cross out the multiples of 2, 3, 5 and 7.", "ask": "What are the primes from 31 to 50?", "look_for": {"right": "31, 37, 41, 43, 47", "mistake": "Leaves 39 or 49: misses 3 × 13 and 7 × 7."}},
+  {"n": 25, "say": "Keep splitting until every number is prime.", "ask": "What is 45 as a product of primes?", "look_for": {"right": "45 → 9 × 5 → 3 × 3 × 5.", "mistake": "Writes 9 × 5: does not split 9 into 3 × 3."}},
+  {"n": 26, "say": "Try pairs of primes.", "ask": "Which pairs of primes add to 30?", "look_for": {"right": "7 + 23, 11 + 19, 13 + 17 (any two).", "mistake": "Using 15 + 15 or 1 + 29."}},
+  {"n": 27, "say": "Split 30, then keep splitting.", "ask": "What are the prime factors of 30?", "look_for": {"right": "30 = 2 × 3 × 5", "mistake": "Writes 6 × 5: does not split 6 into 2 × 3."}}
+ ]}

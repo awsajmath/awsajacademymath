@@ -267,32 +267,22 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: how to make 4 small squares.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Here is 1 big square.",
-   "Draw 1 line down the middle.",
-   "Draw 1 line across. How many squares?",
-   "So there are 4 small squares."
+   "Fold a paper square side to side. Draw the line down.",
+   "Open it. Fold it top to bottom. Draw the line across.",
+   "Look at the shapes: they are rectangles.",
+   "So a line down and a line across both work."
   ],
-  "why": "1 line down and 1 line across make 4 same parts.",
+  "why": "A straight line down or across makes 2 rectangles.",
   "say": [
-   "1 line down.",
-   "1 line across.",
-   "4 small squares."
+   "Fold a paper square first.",
+   "Then draw the fold.",
+   "A line down",
+   "and a line across both work."
   ],
-  "answer": "2 lines, 1 down and 1 across, make 4 small squares.",
-  "keep": [{"k": "own", "marks": [["line", 94, 4, 94, 184, "r"]]}, {"k": "own", "marks": [["line", 94, 4, 94, 184, "r"], ["line", 4, 94, 184, 94, "b"]]}, {"k": "own", "marks": [["line", 94, 4, 94, 184, "r"], ["line", 4, 94, 184, 94, "b"], ["t", 49, 49, "1", "k", 30], ["t", 139, 49, "2", "k", 30], ["t", 49, 139, "3", "k", 30], ["t", 139, 139, "4", "k", 30]]}, {"k": "own", "marks": [["line", 94, 4, 94, 184, "r"], ["line", 4, 94, 184, 94, "b"], ["t", 49, 49, "1", "k", 30], ["t", 139, 49, "2", "k", 30], ["t", 49, 139, "3", "k", 30], ["t", 139, 139, "4", "k", 30]]}],
-  "pic": {
-   "fp": "10rw3lz",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -6, 200, 200]},
-    {"k": "own", "crop": [-6, -6, 200, 200], "marks": [["line", 94, 4, 94, 184, "b"]]},
-    {"k": "own", "crop": [-6, -6, 200, 200], "marks": [["line", 94, 4, 94, 184, "b"], ["line", 4, 94, 184, 94, "b"], ["t", 49, 49, "1", "k", 34], ["t", 139, 49, "2", "k", 34], ["t", 49, 139, "3", "k", 34], ["t", 139, 139, "?", "k", 24]]},
-    {"k": "own", "crop": [-6, -6, 200, 200], "marks": [["line", 94, 4, 94, 184, "b"], ["line", 4, 94, 184, 94, "b"], ["t", 49, 49, "1", "k", 34], ["t", 139, 49, "2", "k", 34], ["t", 49, 139, "3", "k", 34], ["t", 139, 139, "4", "b", 42]]}
-   ]
-  }
+  "answer": "A line down and a line across both work. A line not in the middle works too.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["line", 160, 8, 160, 248, "r"], ["line", 360, 128, 600, 128, "r"]]}]}
  },
  "warm-0": {
   "goal": "We find: how many dots.",
@@ -441,5 +431,22 @@
     {"k": "own", "crop": [-4, -6, 588, 126], "marks": [["path", "M112.2 17L67 96L157.4 96Z", "r"], ["t", 75.6, 48.5, "3", "k", 18], ["t", 148.8, 48.5, "1", "k", 18], ["t", 112.2, 85, "2", "k", 18], ["path", "M443.1 24.2h115.2v64.8h-115.2Z", "r"], ["t", 500.70000000000005, 39.2, "1", "k", 20], ["t", 543.3000000000001, 56.599999999999994, "2", "k", 20], ["t", 500.70000000000005, 74.0, "3", "k", 20], ["t", 458.1, 56.599999999999994, "4", "k", 20], ["path", "M436 3h129a14 14 0 0 1 14 14v79a14 14 0 0 1 -14 14h-129a14 14 0 0 1 -14 -14v-79a14 14 0 0 1 14 -14Z", "b"]]}
    ]
   }
+ },
+ "youdo-4": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Color 2 squares side by side.",
+   "That makes a small rectangle.",
+   "Color 2 rows of 3 squares.",
+   "So I made 2 different rectangles."
+  ],
+  "why": "Squares fit together to make rectangles.",
+  "say": [
+   "Join small squares,",
+   "side by side, with no gaps.",
+   "I made 2 different rectangles."
+  ],
+  "answer": "I made 2 different rectangles. A big square is right too.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M68.8 65.8h62.8v62.8h-62.8z", "r"], ["paint", "M131.6 65.8h62.8v62.8h-62.8z", "r"], ["paint", "M320 65.8h62.8v62.8h-62.8z", "b"], ["paint", "M320 128.6h62.8v62.8h-62.8z", "b"], ["paint", "M382.8 65.8h62.8v62.8h-62.8z", "b"], ["paint", "M382.8 128.6h62.8v62.8h-62.8z", "b"], ["paint", "M445.6 65.8h62.8v62.8h-62.8z", "b"], ["paint", "M445.6 128.6h62.8v62.8h-62.8z", "b"]]}]}
  }
 }

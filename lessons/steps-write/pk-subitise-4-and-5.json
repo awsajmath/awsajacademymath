@@ -505,5 +505,22 @@
    ]
   },
   "note": "Any 5 dots are right. Dots in small groups (2 and 3) are easiest to see at once."
+ },
+ "youdo-6": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 4 dots in a square, like a dice.",
+   "On the next plate, draw 4 dots in a line.",
+   "Look: 4 and 4.",
+   "So both plates show 4."
+  ],
+  "why": "4 dots are 4 in any place.",
+  "say": [
+   "4 dots each time.",
+   "Move them.",
+   "Both plates show 4."
+  ],
+  "answer": "Both plates show 4. 3 dots and 1 more dot also works.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M99 92a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M183 92a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M99 176a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M183 176a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M386 134a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M436 134a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M486 134a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M536 134a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"]]}]}
  }
 }

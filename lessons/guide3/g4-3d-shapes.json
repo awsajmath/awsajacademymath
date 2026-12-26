@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Picture a shape with 2 triangle ends and 3 rectangle sides.",
-   "ask": "Which shape has 2 triangles and 3 rectangles?",
+   "say": "Count the vertices of each shape.",
+   "ask": "How many vertices does a cube have?",
    "look_for": {
-    "right": "triangular prism",
-    "mistake": "Writes square-based pyramid: it has 5 faces too, but 4 are triangles."
+    "right": "I could be a triangular prism · I could be a square-based pyramid · I could be a triangular pyramid. Also a sphere, a cylinder or a cone.",
+    "mistake": "Counts the faces, not the vertices."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: rectangular prism · 2: 4, 6, 4 · 3: b) 6 · 4: 12; 6 · 5: triangular prism",
+    "right": "1: rectangular prism · 2: 4, 6, 4 · 3: b) 6 · 4: 12; 6 · 5: I could be a triangular prism · I could be a square-based pyramid · I could be a triangular pyramid. Also a sphere, a cylinder or a cone.",
     "mistake": "Calls the rectangular prism a cube: does not check if all the faces are squares."
    }
   },
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "Mo missed the 3 edges joining the triangles: it has 9 edges.",
     "mistake": "Agrees with Mo: forgets the 3 long edges."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Count the vertices. Then add.",
+   "ask": "Which shape has 8 vertices?",
+   "look_for": {
+    "right": "Cube + triangular pyramid = 12 vertices · triangular prism + triangular prism = 12 vertices. Also a rectangular prism and a triangular pyramid.",
+    "mistake": "Uses 12 edges, not 12 vertices."
    }
   }
  ]

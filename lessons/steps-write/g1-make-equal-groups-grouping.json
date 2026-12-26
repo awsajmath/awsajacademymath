@@ -297,20 +297,21 @@
   "answer": "No. 40 also makes groups of 2, 5, 8 and 20."
  },
  "youdo-7": {
-  "goal": "We find: how many towers of 5.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Step 1: 10 + 10 = 20 cubes.",
-   "Step 2: Count in 5s to 20: 5, 10, 15, 20.",
-   "That is 4 groups of 5.",
-   "So Ali makes 4 towers."
+   "Each tower has 5 cubes.",
+   "Think of 3 towers. Count in 5s: 5, 10, 15.",
+   "That is 15 cubes and none are left.",
+   "So 15 ÷ 5 = 3 towers."
   ],
-  "why": "20 cubes make 4 equal groups of 5.",
+  "why": "The cubes are made of equal groups of 5.",
   "say": [
-   "10 + 10 = 20.",
-   "5, 10, 15, 20.",
-   "4 towers of 5."
+   "Count in 5s:",
+   "5 cubes for each tower.",
+   "15 ÷ 5 = 3 towers"
   ],
-  "answer": "Ali makes 4 towers."
+  "answer": "15 ÷ 5 = 3 towers · 25 ÷ 5 = 5 towers · 10 ÷ 5 = 2 towers. Any number we say when we count in 5s works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 5 = ? towers"]}]], "write": [{"k": "eq", "rows": ["? ÷ 5 = ? towers"]}, {"k": "eq", "rows": ["15 ÷ 5 = 3 towers"]}, {"k": "eq", "rows": ["15 ÷ 5 = 3 towers"]}, {"k": "eq", "rows": ["15 ÷ 5 = 3 towers", "25 ÷ 5 = 5 towers", "10 ÷ 5 = 2 towers"]}]}
  },
  "warm-1": {
   "goal": "We find: the next 2 numbers.",
@@ -429,5 +430,22 @@
   "answer": "No. 30 also makes groups of 2, 3, 6 and 15.",
   "ask": "Dana has 30 counters. Dana says: “I can only make equal groups of 5 or equal groups of 10.” Is Dana right? Circle Yes or No. Explain why. {Yes|*No}",
   "pic": {"fp": "15ahvxd", "first": true, "make": [["Put out 30 counters.", {"k": "gk", "p": [["cu", [[30, "r"]]]]}], ["Make a group of 3. Make 1 more group of 3.", {"k": "gk", "p": [["grp", 2, 3]]}], ["Keep making groups of 3. Are any counters left?", {"k": "gk", "p": [["grp", 10, 3]]}]], "see": [["Draw a number line from 0 to 30.", {"k": "gk", "p": [["nl", 0, 30, 1, {"j": [], "l": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30]}]]}], ["Jump in 3s from 0.", {"k": "gk", "p": [["nl", 0, 30, 1, {"j": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"]], "l": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30]}]]}], ["Keep jumping. Do you land on 30?", {"k": "gk", "p": [["nl", 0, 30, 1, {"j": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"], [15, 18, "+3"], [18, 21, "+3"], [21, 24, "+3"], [24, 27, "+3"], [27, 30, "+3"]], "l": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30]}]]}], ["Now try jumps of 2. Do you land on 30?", {"k": "gk", "p": [["nl", 0, 30, 1, {"j": [[0, 2, ""], [2, 4, ""], [4, 6, ""], [6, 8, ""], [8, 10, ""], [10, 12, ""], [12, 14, ""], [14, 16, ""], [16, 18, ""], [18, 20, ""], [20, 22, ""], [22, 24, ""], [24, 26, ""], [26, 28, ""], [28, 30, ""]], "l": [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30]}]]}], ["So are 5 and 10 the only groups? Circle Yes or No.", {"k": "gk", "p": [["nl", 0, 30, 1, {"j": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"], [15, 18, "+3"], [18, 21, "+3"], [21, 24, "+3"], [24, 27, "+3"], [27, 30, "+3"]], "l": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30]}], ["opt", ["Yes", "No"]]]}]], "write": [{"k": "gk", "p": [["nl", 0, 30, 1, {"j": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"], [15, 18, "+3"], [18, 21, "+3"], [21, 24, "+3"], [24, 27, "+3"], [27, 30, "+3"]], "l": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30]}]]}, {"k": "gk", "p": [["grp", 10, 3]]}, {"k": "gk", "p": [["nl", 0, 30, 1, {"j": [[0, 2, ""], [2, 4, ""], [4, 6, ""], [6, 8, ""], [8, 10, ""], [10, 12, ""], [12, 14, ""], [14, 16, ""], [16, 18, ""], [18, 20, ""], [20, 22, ""], [22, 24, ""], [24, 26, ""], [26, 28, ""], [28, 30, ""]], "l": [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30]}]]}, {"k": "gk", "p": [["t", "10 groups of 3"], ["nl", 0, 30, 1, {"j": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"], [15, 18, "+3"], [18, 21, "+3"], [21, 24, "+3"], [24, 27, "+3"], [27, 30, "+3"]], "l": [0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30]}], ["opt", ["Yes", "No"]]]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "The card tells how many in each group.",
+   "Try 2: there are 10 groups and none left.",
+   "Try 3: 2 counters are left. It does not work.",
+   "So use 2, 5 or 10. 20 ÷ 5 = 4 and 20 ÷ 10 = 2."
+  ],
+  "why": "Division tells how many equal groups we can make.",
+  "say": [
+   "The card is the number",
+   "in each group.",
+   "20 ÷ 2 = 10"
+  ],
+  "answer": "20 ÷ 2 = 10 · 20 ÷ 5 = 4 · 20 ÷ 10 = 2. Card 3 does not work. 2 counters are left.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["20 ÷ ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["20 ÷ ? = ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["20 ÷ 2 = 10", "20 ÷ 5 = 4", "20 ÷ 10 = 2"]}]]}
  }
 }

@@ -413,5 +413,22 @@
    ]
   },
   "note": "Any thing that is smaller than the box is right."
+ },
+ "youdo-4": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Look at the cup in the middle.",
+   "Draw a smaller cup. It holds less.",
+   "Draw a cup that is taller and wider.",
+   "So the bigger cup holds more."
+  ],
+  "why": "A bigger cup has more space inside.",
+  "say": [
+   "The bigger cup holds",
+   "more than this cup.",
+   "The bigger cup holds more."
+  ],
+  "answer": "The bigger cup holds more. Bigger means taller and wider than the middle cup.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M77.28 176L132.72 176L123.85 242L86.15 242z", "r"], ["path", "M131.06 186.56q19.8 -1.32 16.5 17.82q-2.64 13.2 -19.14 13.86", "r"], ["path", "M411.48 36L584.52 36L556.83 242L439.17 242z", "b"], ["path", "M579.33 68.96q61.8 -4.12 51.5 55.62q-8.24 41.2 -59.74 43.26", "b"]]}]}
  }
 }

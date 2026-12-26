@@ -478,5 +478,38 @@
     {"k": "own", "marks": [["dot", 160, 60, "b"], ["t", 160, 26, "A", "b", 30], ["t", 160, 130, "0.532", "b", 26], ["dot", 340, 60, "b"], ["t", 340, 26, "B", "b", 30], ["t", 340, 130, "0.535", "b", 26], ["dot", 520, 60, "b"], ["t", 520, 26, "C", "b", 30], ["t", 520, 130, "0.538", "b", 26]], "crop": [-14, -8, 708, 166]}
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Write 4 in the hundredths place.",
+   "Pick a tenths digit: 1.",
+   "The thousandths digit is 2 more: 3.",
+   "So the decimal is 0.143."
+  ],
+  "why": "The places after the point are tenths, hundredths and thousandths.",
+  "say": [
+   "Put the 4",
+   "in the hundredths place first.",
+   "0.143"
+  ],
+  "answer": "0.143 · 0.345 · 0.547. The tenths digit can be 0 to 7. There are 8 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["0.143", "0.345", "0.547"]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "5 tenths or 7 tenths is too much.",
+   "Use 2 for the tenths.",
+   "Use 5 for the hundredths and 7 for the thousandths.",
+   "So the sum is 0.257."
+  ],
+  "why": "Tenths, hundredths and thousandths each have their own place.",
+  "say": [
+   "Choose the tenths first.",
+   "2/10 + 5/100 + 7/1000 = 0.257"
+  ],
+  "answer": "2/10 + 5/100 + 7/1000 = 0.257 · 2/10 + 7/100 + 5/1000 = 0.275. These are the only 2 ways. The 2 must be the tenths.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/10 + 5/100 + 7/1000 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?/10 + 5/100 + 7/1000 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["2/10 + 5/100 + 7/1000 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["2/10 + 5/100 + 7/1000 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["2/10 + 5/100 + 7/1000 = 0.257", "2/10 + 7/100 + 5/1000 = 0.275"]}]]}
  }
 }

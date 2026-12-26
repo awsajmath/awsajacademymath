@@ -30,6 +30,7 @@
   "668292356f": "The arrow is *just after* 10. | It is about [11].",
   "91447549cb": "The arrow is *near 15*. / A little less than 15. | It is about [14].",
   "7f5ee7ddea": "15 is *halfway*. / The arrow is after halfway. | It is [false]. / It is about [17].",
-  "996a99d7d8": "15 is *halfway*. / 13 is less than 15. | 13 goes / [between 10 and 15]."
+  "996a99d7d8": "15 is *halfway*. / 13 is less than 15. | 13 goes / [between 10 and 15].",
+  "6e72809739": "15 is *halfway*. / Look after 15. | [16], [17], [19]"
  }
 }

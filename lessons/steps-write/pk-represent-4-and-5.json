@@ -504,5 +504,21 @@
    ]
   },
   "note": "Any new way with 4 dots is right, for example 3 and 1."
+ },
+ "youdo-6": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 2 shells in one group.",
+   "Count on: 3, 4, 5. Draw 3 in the other group.",
+   "Count them all: 5.",
+   "So 5 is 2 and 3."
+  ],
+  "why": "5 is still 5 when we move the shells.",
+  "say": [
+   "Use 5 shells in all.",
+   "5 is 2 and 3."
+  ],
+  "answer": "5 is 2 and 3. 4 and 1 also works.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M112.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M164.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}]}
  }
 }

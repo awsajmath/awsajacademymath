@@ -30,6 +30,8 @@
   "c844907b0e": "8 boxes is [not enough]. / I *round up* / to the next box. | 8 × 12 = [96]. / [9] × 12 = [108]. / The cafe needs [9] boxes.",
   "243e304132": "6 boxes is only 60 markers. / 60 is *not enough*. | Dana needs [7] boxes. / Yousef is [not right].",
   "5a3acc2024": "Nearest 1,000: / I check the *hundreds*. / 5 is 5 or more. | 46,538 rounds to [47,000]. / I circle [c].",
-  "73242c9eeb": "620,000 is between / 600,000 and 700,000. / *Halfway* is 650,000. | 620,000 is before halfway. / It rounds to [600,000]."
+  "73242c9eeb": "620,000 is between / 600,000 and 700,000. / *Halfway* is 650,000. | 620,000 is before halfway. / It rounds to [600,000].",
+  "061686d8de": "The ten thousands digit / must be 5 or more. | [360,000]",
+  "0917ba1307": "Look at the ten thousands digit. | The digits are 0, / 1, 2, 3 and [4]."
  }
 }

@@ -370,22 +370,21 @@
   "answer": "4/9 (4 ninths) is shaded."
  },
  "youdo-6": {
-  "goal": "We find: the fraction that is shaded.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Count all the equal parts: 8. Count the shaded parts: 3.",
-   "3/5: the bottom number 5 is not all the parts. No.",
-   "3/8: 3 shaded out of 8 parts. Yes.",
-   "5/8: the top number 5 counts the white parts. No.",
-   "So 3/5: no. 3/8: circle. 5/8: no."
+   "Each bar has 6 equal parts. The denominator is 6.",
+   "Shade 2 parts: 2 sixths.",
+   "Shade 4 parts: 4 sixths. Shade 5 parts: 5 sixths.",
+   "So the numerators are 2, 4 and 5."
   ],
-  "why": "The bar has 8 equal parts and 3 are shaded, so it is 3/8.",
+  "why": "The numerator counts the shaded parts.",
   "say": [
-   "The denominator counts all the parts.",
-   "8 equal parts.",
-   "3 are shaded.",
-   "It is 3/8."
+   "A non-unit fraction has",
+   "more than 1 part shaded.",
+   "2/6 4/6 5/6"
   ],
-  "answer": "3/8 is shaded."
+  "answer": "2/6 4/6 5/6. The numerators can be 2, 3, 4, 5 or 6. Not 1.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/6 ?/6 ?/6"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?/6 ?/6 ?/6"]}], [{"k": "own"}, {"k": "eq", "rows": ["2/6 ?/6 ?/6"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M20 4h100v70h-100z", "r"], ["paint", "M120 4h100v70h-100z", "r"], ["paint", "M20 96h100v70h-100z", "b"], ["paint", "M120 96h100v70h-100z", "b"], ["paint", "M220 96h100v70h-100z", "b"], ["paint", "M320 96h100v70h-100z", "b"], ["paint", "M20 188h100v70h-100z", "g"], ["paint", "M120 188h100v70h-100z", "g"], ["paint", "M220 188h100v70h-100z", "g"], ["paint", "M320 188h100v70h-100z", "g"], ["paint", "M420 188h100v70h-100z", "g"]]}, {"k": "eq", "rows": ["2/6 4/6 5/6"]}]]}
  },
  "youdo-7": {
   "goal": "We find: Reem's mistake when Reem says 3/5 is shaded.",
@@ -483,5 +482,22 @@
   ],
   "answer": "46 + 27 = 73.",
   "keep": [-1, -1, -1, -1, -1]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Draw 3 parts that are not shaded.",
+   "Draw 2 more equal parts. Shade them.",
+   "There are 5 equal parts and 2 are shaded.",
+   "So 2 fifths is shaded."
+  ],
+  "why": "The denominator counts all the parts, shaded and not shaded.",
+  "say": [
+   "Draw 3 parts.",
+   "Then draw some shaded parts.",
+   "2/5"
+  ],
+  "answer": "2/5 · 4/7 · 5/8. Check: the denominator is 3 more than the numerator.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/?"]}]], "write": [{"k": "eq", "rows": ["?/?"]}, {"k": "eq", "rows": ["2/?"]}, {"k": "eq", "rows": ["2/5"]}, {"k": "eq", "rows": ["2/5", "4/7", "5/8"]}]}
  }
 }

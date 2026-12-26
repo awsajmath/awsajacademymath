@@ -173,36 +173,21 @@
   "answer": "c) 0.8 is equal to 4/5."
  },
  "youdo-6": {
-  "goal": "We find: the percentage of the class that come by car.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "2/5 walk. 2/5 = 40/100 = 40%.",
-   "Walk and bus: 40% + 50% = 90%.",
-   "The whole class is 100%.",
-   "So 100% − 90% = 10% come by car."
+   "3 tenths = 30%.",
+   "0.5 = 50%.",
+   "30% + 50% = 80%, so 20% is left.",
+   "So 3 tenths + 0.5 + 20% = 100%."
   ],
-  "why": "Walk and bus are 90%, and the rest of 100% is 10%. The 30 students are not needed.",
+  "why": "A fraction, a decimal and a percentage can show the same amount.",
   "say": [
-   "2/5 is 40%.",
-   "40% and 50% is 90%.",
-   "The rest is 10%."
+   "1 tenth is 0.1,",
+   "and that is 10%.",
+   "3/10 + 0.5 + 20% = 100%"
   ],
-  "answer": "10% come by car.",
-  "pic": {
-   "fp": "1t402f",
-   "make": [
-    ["Take a strip for the whole class. Fold it into 10 equal parts. Each part is 10%.", {"k": "bar", "rows": [{"top": "100%", "n": [10, 10, "10%", "w"]}]}],
-    ["2/5 is the same as 4 tenths. Color 4 parts for the students who walk.", {"k": "bar", "rows": [{"top": "100%", "n": [10, 10, "10%", "o"], "shade": 4, "under": [[0, 3, "walk: 2/5"]]}]}],
-    ["Color 5 parts, 50%, for the bus. Look at what is not colored.", {"k": "bar", "rows": [{"top": "100%", "parts": [[10, "10%", "o"], [10, "10%", "o"], [10, "10%", "o"], [10, "10%", "o"], [10, "10%", "g"], [10, "10%", "g"], [10, "10%", "g"], [10, "10%", "g"], [10, "10%", "g"], [10, "", "w"]], "under": [[0, 3, "walk: 2/5"], [4, 8, "bus: 50%"]]}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 2/5 and 50%. The 30 is not needed here.", {"k": "story", "nums": ["2/5", "50%"], "q": "What percentage come by car?"}],
-    ["Draw a bar for the whole class: 100%. In 5 equal parts, each part is 20%.", {"k": "bar", "rows": [{"top": "100%", "n": [5, 20, "20%", "w"]}]}],
-    ["2 parts walk: 20% + 20% = 40%.", {"k": "bar", "rows": [{"top": "100%", "n": [5, 20, "20%", "o"], "shade": 2, "under": [[0, 1, "walk"]]}]}],
-    ["Bus is 50%. Put it next to walk: 40% + 50% = 90%.", {"k": "bar", "rows": [{"top": "100%", "parts": [[40, "40%", "o"], [50, "50%", "g"], [10, "", "w"]], "under": [[0, 0, "walk"], [1, 1, "bus"]]}]}],
-    ["So take 90% away from 100%. Write the percentage that comes by car.", {"k": "bar", "rows": [{"top": "100%", "parts": [[40, "40%", "o"], [50, "50%", "g"], [10, "", "w"]], "under": [[0, 0, "walk"], [1, 1, "bus"], [2, 2, "?"]]}]}]
-   ]
-  },
-  "fill": ["10%"]
+  "answer": "3/10 + 0.5 + 20% = 100% · 1/10 + 0.4 + 50% = 100%. Check: change all 3 to percentages, then add.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3/10 + 0.? + ?% = 100%"]}]], "write": [{"k": "eq", "rows": ["3/10 + 0.? + ?% = 100%"]}, {"k": "eq", "rows": ["3/10 + 0.? + ?% = 100%"]}, {"k": "eq", "rows": ["3/10 + 0.? + 20% = 100%"]}, {"k": "eq", "rows": ["3/10 + 0.5 + 20% = 100%", "1/10 + 0.4 + 50% = 100%"]}]}
  },
  "exit-0": {
   "goal": "We find: 1/4 and 9/10 as decimals and percents.",
@@ -419,5 +404,23 @@
    "452 − 178 = 274."
   ],
   "answer": "452 − 178 = 274."
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "1 fourth = 25%.",
+   "1 half = 50%.",
+   "30% is between 25% and 50%.",
+   "So 30% works, and 30% = 0.3."
+  ],
+  "why": "Percent means out of 100.",
+  "say": [
+   "1 fourth is 25%.",
+   "1 half is 50%.",
+   "1/4 < 30% < 1/2 30%",
+   "= 0.3"
+  ],
+  "answer": "1/4 < 30% < 1/2 30% = 0.3 · 1/4 < 45% < 1/2 45% = 0.45 · 1/4 < 26% < 1/2 26% = 0.26. Any percentage between 25% and 50%.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/4 < ?% < 1/2 ?% = ?"]}]], "write": [{"k": "eq", "rows": ["1/4 < ?% < 1/2 ?% = ?"]}, {"k": "eq", "rows": ["1/4 < ?% < 1/2 ?% = ?"]}, {"k": "eq", "rows": ["1/4 < 30% < 1/2 30% = ?"]}, {"k": "eq", "rows": ["1/4 < 30% < 1/2 30% = 0.3", "1/4 < 45% < 1/2 45% = 0.45", "1/4 < 26% < 1/2 26% = 0.26"]}]}
  }
 }

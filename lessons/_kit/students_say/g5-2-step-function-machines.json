@@ -35,6 +35,8 @@
   "50e82a8bbb": "The *same machine* / works on every row. / The last row goes backward. | The outputs are [9], [29] and [44]. / 39 − 4 = [35]. / [35] ÷ 5 = [7].",
   "4b42988e03": "To find the *input*, / I *undo the last box* first. | 40 ÷ 4 = [10]. / [10] + 3 = [13]. / The input is [13].",
   "4f3e0c0cfe": "Each ticket is QR 3. / I *multiply*, then add / the QR 2 delivery. | 4 × 3 = [12]. / [12] + 2 = [14]. / Ali pays QR [14].",
-  "7493a647e8": "To find the *input*, / I *undo the last box* first. | 51 + 4 = [55]. / [55] ÷ 5 = [11]. / The input is [11]."
+  "7493a647e8": "To find the *input*, / I *undo the last box* first. | 51 + 4 = [55]. / [55] ÷ 5 = [11]. / The input is [11].",
+  "647b656f78": "Do one times, then the other. / Together it is × 12. | × [2] then × [6]",
+  "de4f0188bd": "Multiply first. / Then add what is missing. | 4 → × [5] → + [2] → 22"
  }
 }

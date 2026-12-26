@@ -25,6 +25,8 @@
   "e1fb7fed61": "I double or halve / the *tens*. | Double 20 = [40]. / Half of 60 = [30]. / Double 50 = [100].",
   "b21611ce4b": "Halving *undoes* doubling. / Doubling undoes halving. | Double [5] = 10. / Half of [20] = 10. / Double [10] = 20.",
   "15ca30d083": "*Half* is 2 equal parts. | 10 ÷ 2 = [5]. / Half of 10 = [5].",
-  "56d3443126": "*Double* is the same again. / 6 and 6 more. | 6 + 6 = [12]. / 6 × 2 = [12]. / Double 6 is [12]."
+  "56d3443126": "*Double* is the same again. / 6 and 6 more. | 6 + 6 = [12]. / 6 × 2 = [12]. / Double 6 is [12].",
+  "6f14ae0935": "*Double* 6 is 12. | The numbers are 6, / 7, 8 and [9].",
+  "82c6e479cf": "*Half* of 12 is 6. / Half of 6 is 3. | [12] → [6] → [3]"
  }
 }

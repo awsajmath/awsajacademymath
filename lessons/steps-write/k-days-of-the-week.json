@@ -482,34 +482,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the day today.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Find tomorrow: Monday.",
-   "Today comes before tomorrow.",
-   "Move back 1 day.",
-   "So today is Sunday. Circle Sunday."
+   "Pick a blue day: Monday.",
+   "The day after Monday is Tuesday.",
+   "Tuesday is blue too.",
+   "So Monday and Tuesday are right."
   ],
-  "why": "Today is 1 day before tomorrow.",
+  "why": "The next day in the week is the day after.",
   "say": [
-   "Tomorrow is Monday.",
-   "Today is 1 day back.",
-   "Today is Sunday."
+   "The blue days are school days.",
+   "Circle 2 together.",
+   "Monday and Tuesday are right."
   ],
-  "answer": "Today is Sunday.",
-  "pic": {
-   "fp": "e5em1q",
-   "make": [
-    ["Lay the 7 day cards in order. Say the days.", {"k": "own"}],
-    ["Put a counter on Monday. This is tomorrow.", {"k": "own", "crop": [0, -46, 596, 152], "marks": [["dot", 130, 60, "r"], ["t", 130, 88, "tomorrow", "r", 17]]}],
-    ["Today is 1 day before tomorrow. Move the counter back 1 card.", {"k": "own", "crop": [0, -46, 596, 152], "marks": [["dot", 130, 60, "r"], ["t", 130, 88, "tomorrow", "r", 17], ["path", "M130,0 Q88.0,-30 49,-3 M59,-6 L49,-3 L49,-14", "g"], ["t", 88.0, -30, "back 1", "g", 22], ["fill", 12.0, 14, 68, 46, "w"], ["t", 46, 37, "?", "b", 30]]}]
-   ],
-   "see": [
-    ["Point to each day. Say the days in order.", {"k": "own"}],
-    ["Find Monday. Write \"tomorrow\" under it.", {"k": "own", "crop": [0, -46, 596, 152], "marks": [["path", "M88,4 h84 v66 h-84 Z", "r"], ["t", 130, 88, "tomorrow", "r", 17]]}],
-    ["Today is 1 day back. Which day is under the \"?\" box?", {"k": "own", "crop": [0, -46, 596, 152], "marks": [["path", "M88,4 h84 v66 h-84 Z", "r"], ["t", 130, 88, "tomorrow", "r", 17], ["t", 46, 88, "today", "b", 17], ["path", "M130,0 Q88.0,-30 49,-3 M59,-6 L49,-3 L49,-14", "g"], ["t", 88.0, -30, "back 1", "g", 22], ["fill", 12.0, 14, 68, 46, "w"], ["t", 46, 37, "?", "b", 30]]}],
-    ["So read that day. Circle it.", [{"k": "own", "h": 140, "crop": [0, 0, 596, 106], "marks": [["t", 130, 88, "tomorrow", "r", 17]]}, {"k": "gk", "p": [["opt", ["Sunday", "Tuesday"]]]}]]
-   ]
-  }
+  "answer": "Monday and Tuesday are right. Sun and Mon, Tue and Wed, Wed and Thu also work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 90, 4, 185, 92, "r"]]}]}
  },
  "youdo-7": {
   "goal": "We find: the day tomorrow.",
@@ -590,5 +577,22 @@
   ],
   "answer": "False. Saturday comes before Sunday.",
   "pic": {"fp": "iy4elc", "make": [["Lay the 7 day cards in a line. Say the days.", {"k": "gk", "p": [["trk", ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], {"per": 7}]]}], ["Now lay the cards in a circle. Start at Sunday.", {"k": "own", "crop": [0, 0, 488, 300], "marks": [["fill", -2, -2, 492, 80, "w"], ["path", "M206,18 h76 v40 h-76 Z", "r"], ["t", 244, 38, "Sun", "k", 26], ["path", "M333,60 h76 v40 h-76 Z", "k"], ["t", 371, 80, "Mon", "k", 26], ["path", "M364,155 h76 v40 h-76 Z", "k"], ["t", 402, 175, "Tue", "k", 26], ["path", "M276,231 h76 v40 h-76 Z", "k"], ["t", 314, 251, "Wed", "k", 26], ["path", "M136,231 h76 v40 h-76 Z", "k"], ["t", 174, 251, "Thu", "k", 26], ["path", "M48,155 h76 v40 h-76 Z", "k"], ["t", 86, 175, "Fri", "k", 26], ["path", "M79,60 h76 v40 h-76 Z", "k"], ["t", 117, 80, "Sat", "k", 26], ["arrow", 291, 43, 330, 55, "g"], ["arrow", 397, 112, 406, 141, "g"], ["arrow", 383, 208, 355, 232, "g"], ["arrow", 264, 261, 221, 261, "g"], ["arrow", 131, 230, 104, 207, "g"], ["arrow", 82, 139, 92, 110, "g"]]}], ["Move a counter back from Sunday. Is there a day?", {"k": "own", "crop": [0, 0, 488, 300], "marks": [["fill", -2, -2, 492, 80, "w"], ["path", "M206,18 h76 v40 h-76 Z", "r"], ["t", 244, 38, "Sun", "k", 26], ["path", "M333,60 h76 v40 h-76 Z", "k"], ["t", 371, 80, "Mon", "k", 26], ["path", "M364,155 h76 v40 h-76 Z", "k"], ["t", 402, 175, "Tue", "k", 26], ["path", "M276,231 h76 v40 h-76 Z", "k"], ["t", 314, 251, "Wed", "k", 26], ["path", "M136,231 h76 v40 h-76 Z", "k"], ["t", 174, 251, "Thu", "k", 26], ["path", "M48,155 h76 v40 h-76 Z", "k"], ["t", 86, 175, "Fri", "k", 26], ["path", "M79,60 h76 v40 h-76 Z", "k"], ["t", 117, 80, "Sat", "k", 26], ["arrow", 291, 43, 330, 55, "g"], ["arrow", 397, 112, 406, 141, "g"], ["arrow", 383, 208, 355, 232, "g"], ["arrow", 264, 261, 221, 261, "g"], ["arrow", 131, 230, 104, 207, "g"], ["arrow", 82, 139, 92, 110, "g"], ["arrow", 197, 43, 161, 54, "b"], ["t", 244, 150, "Before Sun?", "b", 28]]}]], "see": [["Read it two times. Teacher reads, class says it back. Point to each day.", {"k": "own"}], ["Find Sunday.", {"k": "own", "marks": [["path", "M196,4 h96 v66 h-96 Z", "r"]]}], ["Move back 1 day. Is there a day before Sunday?", {"k": "own", "crop": [0, -46, 488, 124], "marks": [["path", "M196,4 h96 v66 h-96 Z", "r"], ["path", "M244,0 Q196.0,-30 151,-3 M161,-6 L151,-3 L151,-14", "g"], ["t", 196.0, -30, "1 day back", "g", 22]]}], ["So is Badr right? Circle True or False.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]]}
+ },
+ "youdo-10": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick Tuesday.",
+   "The day before is Monday.",
+   "The day after is Wednesday.",
+   "So I write Monday, Tuesday, Wednesday."
+  ],
+  "why": "The days always come in the same order.",
+  "say": [
+   "Pick 1 day.",
+   "Say the days in order.",
+   "Before: Monday · My day: Tuesday · After: Wednesday"
+  ],
+  "answer": "Before: Monday · My day: Tuesday · After: Wednesday. There are 7 right answers. Check the week.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Before: ? · My day: Tuesday · After: ?"]}]], "write": [{"k": "eq", "rows": ["Before: ? · My day: Tuesday · After: ?"]}, {"k": "eq", "rows": ["Before: Monday · My day: Tuesday · After: ?"]}, {"k": "eq", "rows": ["Before: Monday · My day: Tuesday · After: Wednesday"]}, {"k": "eq", "rows": ["Before: Monday · My day: Tuesday · After: Wednesday"]}]}
  }
 }

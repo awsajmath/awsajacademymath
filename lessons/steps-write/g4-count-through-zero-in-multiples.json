@@ -547,5 +547,38 @@
     {"k": "own", "marks": [["path", "M41.0,92 Q68.6,64 96.2,92", "r"], ["t", 71.6, 62, "1", "b", 22], ["path", "M102.2,92 Q129.8,64 157.4,92", "r"], ["t", 132.8, 62, "2", "b", 22], ["path", "M163.4,92 Q191.0,64 218.60000000000002,92", "r"], ["t", 194.0, 62, "3", "b", 22], ["path", "M224.60000000000002,92 Q252.20000000000002,64 279.8,92", "r"], ["t", 255.20000000000002, 62, "4", "b", 22], ["path", "M285.8,92 Q313.4,64 341.0,92", "r"], ["t", 316.4, 62, "5", "b", 22]]}
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Try steps of 4.",
+   "12 − 4 = 8, 8 − 4 = 4, 4 − 4 = 0.",
+   "One more step: −4.",
+   "So steps of 4 give 8, 4, 0, −4."
+  ],
+  "why": "12 is a multiple of 4, so the count lands on 0.",
+  "say": [
+   "Every step is the same size.",
+   "Steps of 4: 12,",
+   "8, 4, 0, −4"
+  ],
+  "answer": "Steps of 4: 12, 8, 4, 0, −4 · Steps of 6: 12, 6, 0, −6, −12. You can use steps of 3, 4, 6 or 12.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Steps of 4: 12, ?, 4, ?, ?"]}]], "write": [{"k": "eq", "rows": ["Steps of 4: 12, ?, 4, ?, ?"]}, {"k": "eq", "rows": ["Steps of 4: 12, 8, 4, 0, ?"]}, {"k": "eq", "rows": ["Steps of 4: 12, 8, 4, 0, −4"]}, {"k": "eq", "rows": ["Steps of 4: 12, 8, 4, 0, −4", "Steps of 6: 12, 6, 0, −6, −12"]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Start at 8. 8 − 5 = 3.",
+   "3 − 3 = 0. Take away 2 more: −2.",
+   "−2 − 5 = −7.",
+   "So the count is 8, 3, −2, −7."
+  ],
+  "why": "8 is not a multiple of 5, so we do not land on 0.",
+  "say": [
+   "Split 5 to go past 0.",
+   "8, 3, −2, −7"
+  ],
+  "answer": "8, 3, −2, −7 · 6, 1, −4, −9. Do not start at a multiple of 5.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["8, 3, ?, ?"]}]], "write": [{"k": "eq", "rows": ["8, 3, ?, ?"]}, {"k": "eq", "rows": ["8, 3, −2, ?"]}, {"k": "eq", "rows": ["8, 3, −2, −7"]}, {"k": "eq", "rows": ["8, 3, −2, −7", "6, 1, −4, −9"]}]}
  }
 }

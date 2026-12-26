@@ -580,5 +580,39 @@
   ],
   "answer": "1/4 (5/20 = 1/4)",
   "keep": [[{"k": "gk", "p": [["cu", [[5, "r"], [15, "b"]], {"per": 10}]]}, {"k": "gk", "p": [["t", "5 red out of 20 students", "k", 28]]}], [{"k": "gk", "p": [["grp", 4, 5, {"c": ["r", "b", "b", "b"], "k": "ring"}]]}, {"k": "gk", "p": [["eq", "20 ÷ 5 = 4 groups", 32]]}], [{"k": "gk", "p": [["grp", 4, 5, {"c": ["r", "b", "b", "b"], "k": "ring"}]]}, {"k": "gk", "p": [["eq", "5/20 = 1/?", 38]]}], [{"k": "gk", "p": [["grp", 4, 5, {"c": ["r", "b", "b", "b"], "k": "ring"}]]}, {"k": "gk", "p": [["eq", "5/20 = {b:1/4}", 38]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Try 2 pizzas: 2 × 30 = 60.",
+   "200 − 60 = 140.",
+   "140 ÷ 20 = 7 cakes.",
+   "So 2 pizzas and 7 cakes cost QR 200."
+  ],
+  "why": "The cost of the parts makes the total cost.",
+  "say": [
+   "Pick the pizzas.",
+   "Then see what is left for cakes.",
+   "2 pizzas + 7 cakes",
+   "= QR 200"
+  ],
+  "answer": "2 pizzas + 7 cakes = QR 200 · 4 pizzas + 4 cakes = QR 200 · 6 pizzas + 1 cake = QR 200. 3 pizzas do not work: QR 110 is left.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 pizzas + ? cakes = QR 200"]}]], "write": [{"k": "eq", "rows": ["2 pizzas + ? cakes = QR 200"]}, {"k": "eq", "rows": ["2 pizzas + ? cakes = QR 200"]}, {"k": "eq", "rows": ["2 pizzas + 7 cakes = QR 200"]}, {"k": "eq", "rows": ["2 pizzas + 7 cakes = QR 200", "4 pizzas + 4 cakes = QR 200", "6 pizzas + 1 cake = QR 200"]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "36 ÷ 3 = 12, so length × width = 12.",
+   "4 × 3 = 12.",
+   "3 × 4 × 3 = 36.",
+   "So the box can be 4 cm long and 3 cm wide."
+  ],
+  "why": "Each layer has the same number of cubes.",
+  "say": [
+   "Volume is height × length × width.",
+   "3 × 4 × 3 = 36"
+  ],
+  "answer": "3 × 4 × 3 = 36 · 3 × 6 × 2 = 36 · 3 × 12 × 1 = 36. Turned-around pairs, like 3 and 4, are the same box.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 × ? × 3 = 36"]}]], "write": [{"k": "eq", "rows": ["3 × ? × 3 = 36"]}, {"k": "eq", "rows": ["3 × 4 × 3 = 36"]}, {"k": "eq", "rows": ["3 × 4 × 3 = 36"]}, {"k": "eq", "rows": ["3 × 4 × 3 = 36", "3 × 6 × 2 = 36", "3 × 12 × 1 = 36"]}]}
  }
 }

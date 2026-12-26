@@ -388,43 +388,22 @@
   "box": ["3", "3", "7", "4", "4", "9"]
  },
  "youdo-6": {
-  "goal": "We find: 2 2/9 − 7/9.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Break apart 7/9. 7/9 = 2/9 + 5/9.",
-   "Take away the first part. 2 2/9 − 2/9 = 2.",
-   "Take away the other part from 2.",
-   "So 2 − 5/9 = 1 4/9. 2 2/9 − 7/9 = 1 4/9."
+   "3 and 2 sevenths − 2 sevenths = 3.",
+   "The answer must be less than 3.",
+   "Take away more than 2 sevenths.",
+   "So the numerators are 3, 4, 5 and 6."
   ],
-  "why": "Go back to the whole number first. Then take the rest.",
+  "why": "First we reach the whole. Then we go past it.",
   "say": [
-   "7 ninths is 2 and 5.",
-   "Back 2 ninths to 2.",
-   "Back 5 ninths more."
+   "Take away 2 sevenths",
+   "to get to 3.",
+   "The numerators are 3,",
+   "4, 5 and 6."
   ],
-  "answer": "7/9 = 2/9 + 5/9. 2 2/9 − 2/9 = 2. 2 − 5/9 = 1 4/9.",
-  "pic": {
-   "fp": "88yxe6",
-   "make": [
-    ["Make 2 2/9 with strips: 2 whole strips and 2 of the 9 equal parts. We need to take 7/9 away.", {"k": "frac", "items": [[2, 1, "2"], [2, 9, "2/9", "g"]]}],
-    ["There are only 2 loose parts. Take them first. How many more parts must you take?", {"k": "bar", "rows": [{"top": "7/9", "parts": [[2, "2/9", "g"], [5, "?", "w"]]}]}],
-    ["You must take 5 more. 2 whole strips are left. Cut one strip into 9 equal parts.", {"k": "frac", "items": [[1, 1, "1"], [9, 9, "9/9", "g"]]}],
-    ["Take 5 of these parts away. What is left: how many whole strips and how many parts?", {"k": "frac", "items": [[1, 1, "1"], [9, 9, "9/9", "g"], [5, 9, "take", "y"]]}]
-   ],
-   "see": [
-    ["Look at the picture. Nouf breaks apart 7/9 into 2 parts.", {"k": "own"}],
-    ["7/9 is too much to take from 2/9. Take 2/9 first. 7/9 = 2/9 + ?", [{"k": "own", "h": 170, "crop": [55, -3, 212, 202], "marks": [["t", 214.5, 152, "?", "r", 26]]}, {"k": "bar", "rows": [{"top": "7/9", "parts": [[2, "2/9", "g"], [5, "?", "w"]]}]}]],
-    ["2/9 + 5/9 = 7/9. Now we have 2 parts to take away.", [{"k": "own", "h": 170, "crop": [55, -3, 212, 202], "marks": [["t", 214.5, 152, "5/9", "r", 22]]}, {"k": "bar", "rows": [{"top": "7/9", "parts": [[2, "2/9", "g"], [5, "5/9", "y"]]}]}]],
-    ["Start at 2 2/9. Jump back 2/9. Where do you land?", {"k": "line", "lo": 1, "hi": 3, "step": 0.1111111111111111, "lab": [1, 3], "pts": [[2.2222222222222223, "2 2/9", "r"]], "jumps": [[2.2222222222222223, 2, "2/9"]], "ask": [2]}],
-    ["You land on 2. Now jump back 5/9 more. 2 − 5/9 = ?", {"k": "line", "lo": 1, "hi": 3, "step": 0.1111111111111111, "lab": [1, 2, 3], "pts": [[2.2222222222222223, "2 2/9", "r"]], "jumps": [[2.2222222222222223, 2, "2/9"]], "ring": [2]}],
-    ["So draw the next jump from 2. Count back 5 small spaces. Write where you land.", {"k": "line", "lo": 1, "hi": 3, "step": 0.1111111111111111, "lab": [1, 2, 3], "pts": [[2.2222222222222223, "2 2/9", "r"]], "jumps": [[2.2222222222222223, 2, "2/9"]], "ring": [2]}]
-   ],
-   "write": [
-    [{"k": "own", "h": 170, "crop": [55, -3, 212, 202], "marks": [["t", 214.5, 152, "5/9", "r", 22]]}, {"k": "bar", "rows": [{"top": "7/9", "parts": [[2, "2/9", "g"], [5, "5/9", "y"]]}]}],
-    {"k": "line", "lo": 1, "hi": 3, "step": 0.1111111111111111, "lab": [1, 2, 3], "pts": [[2.2222222222222223, "2 2/9", "r"]], "jumps": [[2.2222222222222223, 2, "2/9"]], "ring": [2]},
-    {"k": "line", "lo": 1, "hi": 3, "step": 0.1111111111111111, "lab": [1, 2, 3], "pts": [[2.2222222222222223, "2 2/9", "r"]], "jumps": [[2.2222222222222223, 2, "2/9"]], "ring": [2]},
-    {"k": "line", "lo": 1, "hi": 3, "step": 0.1111111111111111, "lab": [1, 2, 3], "pts": [[2.2222222222222223, "2 2/9", "r"], [1.4444444444444444, "1 4/9", "b"]], "jumps": [[2.2222222222222223, 2, "2/9"], [2, 1.4444444444444444, "5/9"]], "ring": [2]}
-   ]
-  }
+  "answer": "3, 4, 5 and 6. With 2, the answer is 3.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 2/7 − ?/7 < 3"]}]], "write": [{"k": "eq", "rows": ["3 2/7 − ?/7 < 3"]}, {"k": "eq", "rows": ["3 2/7 − ?/7 < 3"]}, {"k": "eq", "rows": ["3 2/7 − ?/7 < 3"]}, {"k": "eq", "rows": ["3 2/7 − ?/7 < 3"]}]}
  },
  "exit-1": {
   "goal": "We find: 2 3/5 − 4/5.",
@@ -466,38 +445,21 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the missing fraction in 3 8/16 − ? = 2 15/16.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "From 3 8/16 back to 3 is 8/16.",
-   "From 3 back to 2 15/16 is 1/16.",
-   "Add the 2 jumps.",
-   "So 8/16 + 1/16 = 9/16. The missing fraction is 9/16."
+   "Start at 2 and 1 ninth. Take away 1 ninth to get to 2.",
+   "From 2 to 1 and 4 ninths is 5 ninths more.",
+   "1 + 5 = 6 ninths in all.",
+   "So 2 and 1 ninth − 6 ninths = 1 and 4 ninths."
   ],
-  "why": "The missing fraction is how far it is from the start to the end.",
+  "why": "9 ninths make 1 whole.",
   "say": [
-   "Back 8 sixteenths to 3.",
-   "Back 1 sixteenth more.",
-   "That is 9 sixteenths."
+   "Break apart 6 ninths into 1 ninth",
+   "and 5 ninths.",
+   "2 1/9 − 6/9 = 1 4/9"
   ],
-  "answer": "The missing fraction is 9/16.",
-  "pic": {
-   "fp": "1ej07zk",
-   "make": [
-    ["Make 3 8/16: 3 whole strips and 8 sixteenths. You want to have 2 15/16 left.", {"k": "frac", "items": [[3, 1, "3"], [8, 16, "8/16", "g"]]}],
-    ["Take the 8 sixteenths away. 3 whole strips are left. Is this more than 2 15/16?", {"k": "frac", "items": [[3, 1, "3"]]}],
-    ["Yes, a little more. Cut one strip into 16 equal parts.", {"k": "frac", "items": [[2, 1, "2"], [16, 16, "16/16", "g"]]}],
-    ["Keep only 15 of these parts. You took 8 parts before. How many parts do you take in all?", {"k": "frac", "items": [[2, 1, "2"], [16, 16, "16/16", "g"], [8, 16, "took", "y"]]}]
-   ],
-   "see": [
-    ["Look at the subtraction. We start at 3 8/16 and end at 2 15/16.", {"k": "own"}],
-    ["Mark the start and the end on a number line. Each small space is 1/16.", [{"k": "own", "h": 120}, {"k": "line", "lo": 2.75, "hi": 3.5625, "step": 0.0625, "lab": [3], "pts": [[3.5, "3 8/16", "r"], [2.9375, "2 15/16", "b"]]}]],
-    ["Go back to 3 first. How far is it from 3 8/16 to 3?", [{"k": "own", "h": 120}, {"k": "line", "lo": 2.75, "hi": 3.5625, "step": 0.0625, "lab": [3], "pts": [[3.5, "3 8/16", "r"], [2.9375, "2 15/16", "b"]], "jumps": [[3.5, 3, "?"]]}]],
-    ["It is 8/16. Now go from 3 to 2 15/16. How far is it?", [{"k": "own", "h": 120}, {"k": "line", "lo": 2.75, "hi": 3.5625, "step": 0.0625, "lab": [3], "pts": [[3.5, "3 8/16", "r"], [2.9375, "2 15/16", "b"]], "jumps": [[3.5, 3, "8/16"], [3, 2.9375, "?"]]}]],
-    ["The last jump is 1/16.", [{"k": "own", "h": 120}, {"k": "line", "lo": 2.75, "hi": 3.5625, "step": 0.0625, "lab": [3], "pts": [[3.5, "3 8/16", "r"], [2.9375, "2 15/16", "b"]], "jumps": [[3.5, 3, "8/16"], [3, 2.9375, "1/16"]]}]],
-    ["So add the 2 jumps. Write the missing fraction.", [{"k": "own", "marks": [["path", "M140 1 h55 v93 h-55 Z", "r"]], "h": 120}, {"k": "line", "lo": 2.75, "hi": 3.5625, "step": 0.0625, "lab": [3], "pts": [[3.5, "3 8/16", "r"], [2.9375, "2 15/16", "b"]], "jumps": [[3.5, 3, "8/16"], [3, 2.9375, "1/16"]]}]]
-   ]
-  },
-  "box": ["9", "16"]
+  "answer": "2 1/9 − 6/9 = 1 4/9 · 2 2/9 − 7/9 = 1 4/9 · 2 3/9 − 8/9 = 1 4/9. These are the only 3 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 1/9 − ?/9 = 1 4/9"]}]], "write": [{"k": "eq", "rows": ["2 1/9 − ?/9 = 1 4/9"]}, {"k": "eq", "rows": ["2 1/9 − ?/9 = 1 4/9"]}, {"k": "eq", "rows": ["2 1/9 − 6/9 = 1 4/9"]}, {"k": "eq", "rows": ["2 1/9 − 6/9 = 1 4/9", "2 2/9 − 7/9 = 1 4/9", "2 3/9 − 8/9 = 1 4/9"]}]}
  },
  "exit-0": {
   "goal": "We find: 4 5/6 − 3 and 4 5/6 − 3/6.",

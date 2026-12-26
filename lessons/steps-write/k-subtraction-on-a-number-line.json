@@ -422,36 +422,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We decide: Dana says 6 − 2 = 5. True or False?",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "The start is 6. Do not count it.",
-   "Dana counted 6 as jump 1.",
-   "Jump back 2 from 6. The first jump lands on 5.",
-   "So Dana is wrong. Circle False. 6 − 2 = 4."
+   "Pick 3. It is less than 4.",
+   "Jump back from 8: 7, 6, 5, 4, 3.",
+   "That is 5 jumps.",
+   "So 8 − 5 = 3."
   ],
-  "why": "The start is not a jump.",
+  "why": "More jumps back land on a smaller number.",
   "say": [
-   "Start at 6.",
-   "Jump back 2: 5, 4.",
-   "6 − 2 = 4."
+   "Pick a number less than 4.",
+   "Jump back to it.",
+   "8 − 5 = 3"
   ],
-  "answer": "It is False. Dana counted the start. 6 − 2 = 4.",
-  "pic": {
-   "fp": "civbkd",
-   "make": [
-    ["Stand on 6. This is the start.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[6, "start"]]}],
-    ["Step back 1. You are on 5.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[6]], "jumps": [[6, 5, "1"]]}],
-    ["Step back until you have 2 steps. Where do you land?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[6]], "ask": [4], "jumps": [[6, 5, "1"], [5, 4, "2"]]}]
-   ],
-   "see": [
-    ["Look at the line. The start is 6.", {"k": "own"}],
-    ["Dana counted the 6 as jump 1. That is how Dana got 5.", {"k": "own", "marks": [["t", 362, 50, "1", "r", 30], ["t", 306, 50, "2", "r", 30]]}],
-    ["6 is the start, not a jump. Jump 1 lands on 5.", {"k": "own", "marks": [["path", "M359,71 Q334.0,20 309,70 M309,70 l11,-4 M309,70 l0,-13", "g"], ["t", 334.0, 30, "1", "g", 22]]}],
-    ["Jump back 1 more. Where do you land?", {"k": "own", "marks": [["path", "M359,71 Q334.0,20 309,70 M309,70 l11,-4 M309,70 l0,-13", "g"], ["t", 334.0, 30, "1", "g", 22], ["path", "M303,71 Q278.0,20 253,70 M253,70 l11,-4 M253,70 l0,-13", "g"], ["t", 278.0, 30, "2", "g", 22], ["fill", 228.0, 103, 44, 34, "w"], ["t", 250, 121, "?", "b", 34]]}],
-    ["So circle True or False. Write where you land.", [{"k": "own", "h": 150, "marks": [["path", "M359,71 Q334.0,20 309,70 M309,70 l11,-4 M309,70 l0,-13", "g"], ["t", 334.0, 30, "1", "g", 22], ["path", "M303,71 Q278.0,20 253,70 M253,70 l11,-4 M253,70 l0,-13", "g"], ["t", 278.0, 30, "2", "g", 22], ["fill", 228.0, 103, 44, 34, "w"], ["t", 250, 121, "?", "b", 34]]}, {"k": "gk", "p": [["eq", "6 − 2 = 5", 38], ["eq", "6 − 2 = [?]", 38], ["opt", ["True", "False"]]]}]]
-   ]
-  },
-  "fill": ["4", "4"]
+  "answer": "8 − 5 = 3 · 8 − 7 = 1. 8 − 6 = 2 and 8 − 8 = 0 also work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["8 − ? = 3"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["8 − ? = 3"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M491.6 165Q348.6 37 205.6 165M205.6 165L211.28 148.98M205.6 165L222.15 161.12", "r"], ["t", 348.6, 81, "−5", "r", 26], ["path", "M491.6 165Q291.4 -87 91.2 165M91.2 165L94.1 148.25M91.2 165L106.86 158.39", "b"], ["t", 291.40000000000003, 19, "−7", "b", 26]]}, {"k": "eq", "rows": ["8 − 5 = 3", "8 − 7 = 1"]}]]}
  },
  "youdo-7": {
   "goal": "We find: the start number in ? − 5 = 4.",
@@ -534,5 +519,22 @@
   "answer": "10 − 7 = 3. Noor has 3 shells left.",
   "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[7, "7", "r"], [3, "3", "g"]], "top": "10"}]}, {"k": "eq", "rows": ["10 − 7 = 3"]}]],
   "seePics": [{"k": "gk", "p": ["t", "Find how many shells Noor has left.", "k", 26]}, {"k": "story", "nums": ["10", "7"], "q": "Find how many shells Noor has left."}, {"k": "bar", "rows": [{"parts": [[7, "7", "r"], [3, "?", "o", "d"]], "top": "10"}]}, [{"k": "bar", "rows": [{"parts": [[7, "7", "r"], [3, "?", "o", "d"]], "top": "10"}]}, {"k": "eq", "rows": ["10 − 7 = ?"]}], [{"k": "bar", "rows": [{"parts": [[7, "7", "r"], [3, "?", "o", "d"]], "top": "10"}]}, {"k": "eq", "rows": ["10 − 7 = ?"]}]]
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Circle 8.",
+   "Jump back 3: 7, 6, 5.",
+   "I land on 5.",
+   "So 8 − 3 = 5."
+  ],
+  "why": "Each jump back takes away 1.",
+  "say": [
+   "Circle your start.",
+   "Draw 3 jumps back.",
+   "8 − 3 = 5"
+  ],
+  "answer": "8 − 3 = 5 · 5 − 3 = 2. Any start from 3 to 10 works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["8 − 3 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["8 − 3 = ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M491.6 99Q405.8 -9 320 99M320 99L322.9 82.25M320 99L335.66 92.39", "r"], ["t", 405.8, 25, "−3", "r", 26], ["path", "M320 99Q234.2 -9 148.4 99M148.4 99L151.3 82.25M148.4 99L164.06 92.39", "b"], ["t", 234.2, 25, "−3", "b", 26]]}, {"k": "eq", "rows": ["8 − 3 = 5", "5 − 3 = 2"]}]]}
  }
 }

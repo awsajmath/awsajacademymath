@@ -373,29 +373,36 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: the number we double to make 10.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Look at the card. It says 10.",
-   "Put 10 cubes in 2 equal rows.",
-   "Count 1 row. How many?",
-   "So double 5 is 10. Circle 5."
+   "Try 2. 2 and 2 make 4. Card 4 is here.",
+   "Try 3. 3 and 3 make 6. Card 6 is here.",
+   "So double 2 is 4 and double 3 is 6."
   ],
-  "why": "Each row has 5. 5 and 5 is 10.",
+  "why": "A double is the same number 2 times.",
   "say": [
-   "5 and 5 is 10.",
-   "Double 5 is 10."
+   "Pick a card.",
+   "Is its double here too?",
+   "Double 2 is 4."
   ],
-  "answer": "The number is 5. Double 5 is 10.",
-  "pic": {
-   "fp": "1rr0k3v",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -8, 392, 520], "marks": [["ring", -3, 160, 184, 184]]},
-    [{"k": "own", "crop": [-8, -8, 392, 520], "h": 236}, {"k": "own", "crop": [0, 3000, 624, 146], "marks": [["paint", "M172 3006h56v56h-56Z", "r", 1], ["paint", "M228 3006h56v56h-56Z", "r", 1], ["paint", "M284 3006h56v56h-56Z", "r", 1], ["paint", "M340 3006h56v56h-56Z", "r", 1], ["paint", "M396 3006h56v56h-56Z", "r", 1], ["paint", "M172 3080h56v56h-56Z", "b", 1], ["paint", "M228 3080h56v56h-56Z", "b", 1], ["paint", "M284 3080h56v56h-56Z", "b", 1], ["paint", "M340 3080h56v56h-56Z", "b", 1], ["paint", "M396 3080h56v56h-56Z", "b", 1]]}],
-    [{"k": "own", "crop": [-8, -8, 392, 520], "h": 236}, {"k": "own", "crop": [0, 3000, 624, 146], "marks": [["paint", "M172 3006h56v56h-56Z", "r", 1], ["paint", "M228 3006h56v56h-56Z", "r", 1], ["paint", "M284 3006h56v56h-56Z", "r", 1], ["paint", "M340 3006h56v56h-56Z", "r", 1], ["paint", "M396 3006h56v56h-56Z", "r", 1], ["paint", "M172 3080h56v56h-56Z", "b", 1], ["paint", "M228 3080h56v56h-56Z", "b", 1], ["paint", "M284 3080h56v56h-56Z", "b", 1], ["paint", "M340 3080h56v56h-56Z", "b", 1], ["paint", "M396 3080h56v56h-56Z", "b", 1], ["t", 200.0, 3034.0, "1", "k", 30], ["t", 256.0, 3034.0, "2", "k", 30], ["t", 312.0, 3034.0, "3", "k", 30], ["t", 368.0, 3034.0, "4", "k", 30], ["t", 424.0, 3034.0, "?", "k", 30]]}],
-    [{"k": "own", "crop": [-8, -8, 392, 520], "marks": [["path", "M258 174h108a14 14 0 0 1 14 14v128a14 14 0 0 1 -14 14h-108a14 14 0 0 1 -14 -14v-128a14 14 0 0 1 14 -14Z", "b"]], "h": 236}, {"k": "own", "crop": [0, 3000, 624, 146], "marks": [["paint", "M172 3006h56v56h-56Z", "r", 1], ["paint", "M228 3006h56v56h-56Z", "r", 1], ["paint", "M284 3006h56v56h-56Z", "r", 1], ["paint", "M340 3006h56v56h-56Z", "r", 1], ["paint", "M396 3006h56v56h-56Z", "r", 1], ["paint", "M172 3080h56v56h-56Z", "b", 1], ["paint", "M228 3080h56v56h-56Z", "b", 1], ["paint", "M284 3080h56v56h-56Z", "b", 1], ["paint", "M340 3080h56v56h-56Z", "b", 1], ["paint", "M396 3080h56v56h-56Z", "b", 1], ["t", 200.0, 3034.0, "1", "k", 30], ["t", 256.0, 3034.0, "2", "k", 30], ["t", 312.0, 3034.0, "3", "k", 30], ["t", 368.0, 3034.0, "4", "k", 30], ["t", 424.0, 3034.0, "5", "b", 36]]}]
-   ]
-  }
+  "answer": "Double 2 is 4 · Double 3 is 6. There are only 2 ways with these cards.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["Double 2 is 4.", "Double 3 is 6."]}]]}
+ },
+ "youdo-4": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 4 spots on one wing.",
+   "Draw 4 spots on the other wing.",
+   "Count them all: 8.",
+   "So double 4 is 8."
+  ],
+  "why": "A double is the same number 2 times.",
+  "say": [
+   "Pick 1 to 5 spots.",
+   "Copy them.",
+   "Double 4 is 8."
+  ],
+  "answer": "Double 4 is 8. Double 3 is 6. Double 5 is 10.",
+  "pic": {"first": true, "see": [], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Double 4 is ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["Double 4 is ?."]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M180 82a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "r"], ["paint", "M94 74a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "r"], ["paint", "M188 210a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "r"], ["paint", "M122 226a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "r"], ["paint", "M420 82a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "r"], ["paint", "M506 74a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "r"], ["paint", "M412 210a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "r"], ["paint", "M478 226a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "r"]]}, {"k": "eq", "rows": ["Double 4 is 8."]}]]}
  }
 }

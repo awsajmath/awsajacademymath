@@ -387,40 +387,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: where to draw the water to make the glass nearly empty.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Find the bottom of the glass.",
-   "Draw a low line, just above the bottom.",
-   "Color under it.",
-   "So the glass is nearly empty: a little water at the bottom."
+   "Draw a cup.",
+   "Draw a bucket.",
+   "The bucket needs more water to be full.",
+   "So circle the bucket."
   ],
-  "why": "Nearly empty is a little water at the bottom.",
+  "why": "A bigger container can hold more water.",
   "say": [
-   "Nearly empty is a little water",
-   "at the bottom."
+   "Think of a small thing",
+   "and a big thing.",
+   "Circle the bucket."
   ],
-  "answer": "Draw a little water at the bottom of the glass.",
-  "note": "Any low water line is right. There must be some water.",
-  "pic": {
-   "fp": "ndwuug",
-   "make": [
-    ["Take a clear cup and a pitcher of water.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"]]}],
-    ["Touch the bottom of the cup. The water goes here.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"], ["arrow", 73, 60, 73, 196, "r"]]}],
-    ["Pour very slowly. Stop when you have a little.", {"k": "own", "crop": [-240, -8, 396, 226], "marks": [["path", "M-14,18 Q14,-4 44,12", "b"], ["fill", -192, 50, 160, 152, "b"], ["path", "M-194,24 V204 H-30 V40 L-16,24", "n"], ["path", "M-194,64 q-36,0 -36,36 t36,36", "n"], ["arrow", 44, 12, 62, 60, "b"], ["t", 73, 180, "?", "r", 34]]}]
-   ],
-   "see": [
-    ["Look at the glass. It has no water.", {"k": "own"}],
-    ["Point to the bottom of the glass.", {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 10, 206, 136, 206, "r"]]}],
-    ["Go up a little from the bottom.", {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 10, 206, 136, 206, "r"], ["arrow", 73, 204, 73, 174, "b"]]}],
-    ["So draw a low line there. Color the water under it.", {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 10, 206, 136, 206, "r"], ["arrow", 73, 204, 73, 174, "b"], ["t", 73, 120, "?", "b", 50]]}]
-   ],
-   "write": [
-    {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 10, 206, 136, 206, "r"]]},
-    {"k": "own", "marks": [["line", 12, 174, 134, 174, "b"]], "crop": [-4, -6, 158, 222]},
-    {"k": "own", "marks": [["line", 12, 174, 134, 174, "b"], ["t", 73, 190, "?", "b", 30]], "crop": [-4, -6, 158, 222]},
-    {"k": "own", "marks": [["fill", 12, 174, 122, 30, "b"], ["line", 12, 174, 134, 174, "b"]], "crop": [-4, -6, 158, 222]}
-   ]
-  }
+  "answer": "Circle the bucket. Cup and bucket, spoon and bath are good answers.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M116.8 80.4h79.2l-7.7 79.2h-63.8zM194.9 100.2c26.4 -4.4 24.2 35.2 -4.4 35.2", "k"], ["paint", "M116.8 80.4h79.2l-7.7 79.2h-63.8z", "y"], ["path", "M407 60Q483 -30 559 60", "k"], ["paint", "M403 60H563L541 176H425z", "b"], ["t", 157.0, 200, "cup", "k", 26], ["t", 483.0, 200, "bucket", "k", 26], ["ring", 337.0, 10, 292.0, 210, "r"]]}]}
  },
  "youdo-7": {
   "goal": "We decide: which glasses are full?",
@@ -600,5 +581,21 @@
   "answer": "Draw water close to the top, but not to the top.",
   "note": "Any water line close to the top, but not at the top, is right.",
   "pic": {"fp": "3dhqux", "make": [["Take a clear cup and a pitcher of water.", {"k": "own", "marks": [["fill", -192, 8, 160, 152, "b"], ["path", "M-194,-18 V162 H-30 V-2 L-16,-18", "n"], ["path", "M-194,22 q-36,0 -36,36 t36,36", "n"]], "crop": [-240, -30, 476, 206]}], ["Pour some water. Is it close to the top yet?", {"k": "own", "marks": [["fill", -192, 64.4, 160, 95.6, "b"], ["path", "M-194,-18 V162 H-30 V-2 L-16,-18", "n"], ["path", "M-194,22 q-36,0 -36,36 t36,36", "n"], ["fill", 12, 97, 148, 63, "b"]], "crop": [-240, -30, 476, 206]}], ["Pour more, slowly. Leave a small gap at the top.", {"k": "own", "marks": [["fill", -192, 64.4, 160, 95.6, "b"], ["path", "M-194,-18 V162 H-30 V-2 L-16,-18", "n"], ["path", "M-194,22 q-36,0 -36,36 t36,36", "n"], ["fill", 12, 97, 148, 63, "b"], ["line", 4, 12, 168, 12, "r"], ["arrow", 86, 90, 86, 56, "b"], ["t", 86, 34, "?", "r", 34]], "crop": [-240, -30, 476, 206]}]], "see": [["Look at the cup. It has no water.", {"k": "own"}], ["Point to the top of the cup.", {"k": "own", "marks": [["line", 4, 12, 168, 12, "r"]], "crop": [-4, -8, 240, 184]}], ["Go down a little. Leave a small gap.", {"k": "own", "marks": [["line", 4, 12, 168, 12, "r"], ["arrow", 86, 12, 86, 40, "b"]], "crop": [-4, -8, 240, 184]}], ["So draw a line there. Color the water under it.", {"k": "own", "marks": [["line", 4, 12, 168, 12, "r"], ["arrow", 86, 12, 86, 40, "b"], ["t", 86, 104, "?", "b", 50]], "crop": [-4, -8, 240, 184]}]], "write": [{"k": "own", "marks": [["line", 4, 12, 168, 12, "r"]], "crop": [-4, -8, 240, 184]}, {"k": "own", "marks": [["line", 4, 12, 168, 12, "r"], ["arrow", 86, 12, 86, 40, "b"]], "crop": [-4, -8, 240, 184]}, {"k": "own", "marks": [["line", 12, 40, 160, 40, "b"], ["t", 86, 104, "?", "b", 50]], "crop": [-4, -8, 240, 184]}, {"k": "own", "marks": [["fill", 12, 40, 148, 120, "b"], ["line", 12, 40, 160, 40, "b"]], "crop": [-4, -8, 240, 184]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick nearly empty. Draw a little water.",
+   "Pick nearly full. Draw water close to the top.",
+   "So each glass matches its word."
+  ],
+  "why": "The words tell how much water is in the glass.",
+  "say": [
+   "Circle 1 word for each glass.",
+   "Draw the water.",
+   "Each glass matches its word."
+  ],
+  "answer": "Each glass matches its word. The water in each glass must match its circled word.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M119.62 145.04L121.2 161H198.8L200.38 145.04z", "b"], ["ring", 132, 174, 180, 42, "r"], ["paint", "M429.85 28.12L441.2 161H518.8L530.15 28.12z", "b"], ["ring", 468, 220, 148, 42, "r"]]}]}
  }
 }

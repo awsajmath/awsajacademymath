@@ -27,6 +27,8 @@
   "524ea91a06": "Fewer: do 9 × 100 only. Say 9 hundreds.",
   "721bf4cae2": "Fewer: write both numbers only (1,700 and 1,580). Ask, who has more?",
   "dcf1c7e2e8": "Smaller: 3 boxes first (100, 200, 300). Then 8 boxes.",
-  "87065728fc": "Fewer: do 5 × 1 and 5 × 10 only. Ask, where did the 5 move?"
+  "87065728fc": "Fewer: do 5 × 1 and 5 × 10 only. Ask, where did the 5 move?",
+  "763567b3e2": "Give the first number. The student finds the rest, then tries a different first number.",
+  "89b12a1b8b": "Do 1 way together. Then the student makes a different one."
  }
 }

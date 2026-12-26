@@ -372,27 +372,39 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: the shape the box prints.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Look at the box.",
-   "Touch 1 flat face. What shape is it?",
-   "So it is a rectangle. Draw a rectangle."
+   "The can has circle faces.",
+   "The cone has 1 circle face.",
+   "The other shapes have no circle face.",
+   "So it could be the can or the cone."
   ],
-  "why": "The box has rectangle faces, so it prints a rectangle.",
+  "why": "Different 3-D shapes can have the same face.",
   "say": [
-   "2 long sides, 2 short sides.",
-   "It prints a rectangle."
+   "Look at every shape.",
+   "Find circle faces.",
+   "It could be the can",
+   "or the cone."
   ],
-  "answer": "The box prints a rectangle.",
-  "pic": {
-   "fp": "1wi0mxj",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own"},
-    {"k": "own", "marks": [["path", "M49 95.4L164.6 118.4L164.6 61.2L49 38.2Z", "y"], ["t", 124, 231, "?", "k", 44]]},
-    {"k": "own", "marks": [["path", "M49 95.4L164.6 118.4L164.6 61.2L49 38.2Z", "y"], ["path", "M54 191L194 191L194 271L54 271Z", "b"]]}
-   ]
-  }
+  "answer": "It could be the can or the cone. There are 2: the can and the cone.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 385.9156626506024, 13.0, 88.16867469879517, 122.0, "r"], ["ring", 296.7142857142857, 161.0, 106.57142857142857, 122.0, "r"]]}]}
+ },
+ "youdo-4": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw a triangle.",
+   "Look for a shape with triangle faces.",
+   "The pyramid has triangle faces. Circle it.",
+   "So the triangle is a face of the pyramid."
+  ],
+  "why": "The flat faces of 3-D shapes are 2-D shapes.",
+  "say": [
+   "Pick a flat face.",
+   "Which shape has it?",
+   "The triangle is a face",
+   "of the pyramid."
+  ],
+  "answer": "The triangle is a face of the pyramid. Square: cube. Circle: can or cone.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M86 50.41L148 157.8L24 157.8z", "b"], ["ring", 398.0, 61.46153846153847, 116.0, 105.53846153846153, "r"]]}]}
  }
 }

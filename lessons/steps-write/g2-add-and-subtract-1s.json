@@ -242,20 +242,22 @@
   "answer": "276 + 3 = 279, 311 − 1 = 310, and 625 + 3 = 628."
  },
  "youdo-6": {
-  "goal": "We find: how many books the school has now.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "The school has 526 books.",
-   "It gets 3 more: 526 + 3 = 529.",
-   "Then 2 are lost: 529 − 2 = 527.",
-   "So the school has 527 books now."
+   "643 has 3 ones.",
+   "The biggest ones digit is 9.",
+   "3 + 6 = 9, so add 6 or less.",
+   "So the numbers are 1, 2, 3, 4, 5 and 6."
   ],
-  "why": "Add 3 ones, then take 2 ones: only the ones digit changes.",
+  "why": "The tens stay the same when the ones are 9 or less.",
   "say": [
-   "Gets more: I add.",
-   "Lost: I subtract.",
-   "There are 527 books."
+   "3 ones",
+   "and 6 ones make 9 ones.",
+   "The numbers are 1, 2,",
+   "3, 4, 5 and 6."
   ],
-  "answer": "The school has 527 books now."
+  "answer": "1, 2, 3, 4, 5 and 6.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["643 + ?"]}]], "write": [{"k": "eq", "rows": ["643 + ?"]}, {"k": "eq", "rows": ["643 + ?"]}, {"k": "eq", "rows": ["643 + ?"]}, {"k": "eq", "rows": ["643 + ?"]}]}
  },
  "exit-0": {
   "goal": "We find: 632 + 4 and 857 − 5.",
@@ -437,5 +439,22 @@
   "answer": "The missing numbers are 6 and 7.",
   "ask": "Find the missing numbers. // 759 − [6] = 753     231 + [7] = 238",
   "pic": {"fp": "1ii8ju0", "first": true, "make": [["Put down 9 counters. These are the ones in 759.", {"k": "gk", "p": [["cu", [[9, "r"]], {}]]}], ["Take away ones until 3 are left. How many did you take away?", {"k": "gk", "p": [["cu", [[9, "r"]], {"x": 6}]]}], ["Now put down 1 counter. Add more until you have 8. How many did you add?", {"k": "gk", "p": [["cu", [[1, "r"], [7, "b"]], {}]]}]], "see": [["Start at 759. We want to land on 753.", {"k": "gk", "p": [["nl", 750, 760, 1, {"l": 1, "j": [], "m": {"759": "r", "753": "b"}}]]}], ["Jump back in 1s. Count the jumps.", {"k": "gk", "p": [["nl", 750, 760, 1, {"l": 1, "j": [[759, 758, "1", 1], [758, 757, "2", 1], [757, 756, "?", 1], [756, 755, "?", 1], [755, 754, "?", 1], [754, 753, "?", 1]], "m": {"759": "r", "753": "b"}}], ["eq", "759 − [?] = 753", 36]]}], ["Start at 231. We want to land on 238.", {"k": "gk", "p": [["nl", 230, 240, 1, {"l": 1, "j": [], "m": {"231": "r", "238": "b"}}]]}], ["So jump on in 1s. Count the jumps. Write both numbers.", {"k": "gk", "p": [["nl", 230, 240, 1, {"l": 1, "j": [[231, 232, "1", 1], [232, 233, "2", 1], [233, 234, "?", 1], [234, 235, "?", 1], [235, 236, "?", 1], [236, 237, "?", 1], [237, 238, "?", 1]], "m": {"231": "r", "238": "b"}}], ["eq", "231 + [?] = 238", 36]]}]], "write": [{"k": "gk", "p": [["row", ["pv", ["H", "T", "O"], [["7", "5", "9"], ["7", "5", "3"]], {"hl": 2}], ["pv", ["H", "T", "O"], [["2", "3", "1"], ["2", "3", "8"]], {"hl": 2}], {"gap": 40}]]}, {"k": "gk", "p": [["nl", 750, 760, 1, {"l": 1, "j": [[759, 758, "1", 1], [758, 757, "2", 1], [757, 756, "3", 1], [756, 755, "4", 1], [755, 754, "5", 1], [754, 753, "6", 1]], "m": {"759": "r", "753": "b"}}], ["eq", "759 − [6] = 753", 36]]}, {"k": "gk", "p": [["nl", 230, 240, 1, {"l": 1, "j": [[231, 232, "1", 1], [232, 233, "2", 1], [233, 234, "3", 1], [234, 235, "4", 1], [235, 236, "5", 1], [236, 237, "6", 1], [237, 238, "7", 1]], "m": {"231": "r", "238": "b"}}], ["eq", "231 + [7] = 238", 36]]}, {"k": "gk", "p": [["nl", 750, 760, 1, {"l": 1, "j": [[759, 753, "−6", 0]], "m": {"759": "r", "753": "b"}}], ["nl", 230, 240, 1, {"l": 1, "j": [[231, 238, "+7", 0]], "m": {"231": "r", "238": "b"}}]]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Look for a fact with the cards.",
+   "2 + 3 = 5.",
+   "The 4 hundreds and 5 tens stay the same.",
+   "So 452 + 3 = 455."
+  ],
+  "why": "If 2 + 3 = 5, then 452 + 3 = 455.",
+  "say": [
+   "The 2 small digits add",
+   "to the last digit.",
+   "452 + 3 = 455"
+  ],
+  "answer": "452 + 3 = 455 · 452 + 6 = 458 · 455 + 3 = 458. You can turn around the first 2 cards: 453 + 2.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["45? + ? = 45?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["45? + ? = 45?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["452 + 3 = 455", "452 + 6 = 458", "455 + 3 = 458"]}]]}
  }
 }

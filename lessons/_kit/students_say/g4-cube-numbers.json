@@ -27,6 +27,8 @@
   "e150f86247": "The small 3 / never means *× 3*. | 4 × 4 × 4 = [64]. / So it is [false].",
   "9919495442": "1 layer is 5 × 5. / There are *5 layers*. | 5 × 5 = [25]. / [25] × 5 = [125]. / [125] small cubes.",
   "4bad8755e3": "I *guess* a number, / then check it. | [10] × [10] = [100]. / [100] × [10] = 1,000. / [10] cubed = 1,000.",
-  "cb31117dad": "1 layer is 3 × 3. / There are *3 layers*. | 3 × 3 = [9]. / [9] × 3 = [27]. / 3 cubed = [27]."
+  "cb31117dad": "1 layer is 3 × 3. / There are *3 layers*. | 3 × 3 = [9]. / [9] × 3 = [27]. / 3 cubed = [27].",
+  "4fbc5ebc4c": "Multiply the number by itself, then again. | [3]³ = [27]",
+  "3c5c5391e7": "Find each *cube number*. / Then add. | [2]³ + [3]³ = [35]"
  }
 }

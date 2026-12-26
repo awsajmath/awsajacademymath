@@ -31,6 +31,8 @@
   "122dbb77af": "3 places left, / then 2 places right, / is *1 place left*. | 43 × 1,000 = [43,000]. / [43,000] ÷ 100 = [430]. / Overall it is × [10].",
   "5cc0da220f": "× 10, then × 10 / is *× 100*. | 26 × 10 × 10 = [2,600]. / It is [false].",
   "14d6a2af93": "× 1,000: every digit / moves *3 places left*. / 0s hold the empty places. | 314 × 1,000 = [314,000].",
-  "c9dd498971": "One-tenth: 1 place right. / One-tenth of 37,480 / is [3,748]. | × 10, then × 10 / is × *100*. / 52 × 10 × 10 = [5,200]."
+  "c9dd498971": "One-tenth: 1 place right. / One-tenth of 37,480 / is [3,748]. | × 10, then × 10 / is × *100*. / 52 × 10 × 10 = [5,200].",
+  "8f08fe8038": "Pick the small number first. / Then multiply by 10. | [3,600] is one-tenth the size / of [36,000].",
+  "0d3737a366": "1 week is one-hundredth / of 100 weeks. | It could be 41, / 42, 43 or [44] km."
  }
 }

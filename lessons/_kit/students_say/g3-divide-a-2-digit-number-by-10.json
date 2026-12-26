@@ -29,6 +29,8 @@
   "9b9a36c6f1": "I count the *greatest* coins first, / then count on. | 10, 20, 30, [35]. / The total is [35] dh.",
   "3b920700ff": "I split into / tens and ones. / I *divide each part* by 10. | 80 ÷ 10 = [8]. / 3 ÷ 10 = [0.3]. / [8] + [0.3] = [8.3].",
   "34f0ade1e7": "Divide makes it *less*. / The digits move right, / not left. | 62 ÷ 10 = [6.2], / not 620. / I circle [No].",
-  "6b1813d0fd": "Divide by 10: / *every digit* moves / 1 place right. | 3 tens become [3 ones]. / 5 ones become [5 tenths]. / 35 ÷ 10 = [3.5]."
+  "6b1813d0fd": "Divide by 10: / *every digit* moves / 1 place right. | 3 tens become [3 ones]. / 5 ones become [5 tenths]. / 35 ÷ 10 = [3.5].",
+  "48a94287c4": "The ones digit becomes the *tenths* digit. | [43] ÷ 10 = [4.3]",
+  "6920c5dbba": "The ribbon is 10 times / as long as 1 piece. | The ribbon can be 61, / 62, 63 or [64] cm."
  }
 }

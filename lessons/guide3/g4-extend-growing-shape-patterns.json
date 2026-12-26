@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Fill the table step by step.",
-   "ask": "How many squares are in step 5?",
+   "say": "Every step adds the same number.",
+   "ask": "If each step adds 3, how many in step 3?",
    "look_for": {
-    "right": "11 (3, 5, 7, 9, 11)",
-    "mistake": "Writes 13: adds 2 five times to 3."
+    "right": "Steps 1 to 4: 2, 6, 10, 14 · Steps 1 to 4: 5, 8, 11, 14 · Steps 1 to 4: 8, 10, 12, 14. Also 11, 12, 13. There are 4 ways.",
+    "mistake": "Adds different numbers in the steps."
    }
   },
   {
@@ -186,7 +186,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 7 (adds 2) · 2: True. False (step 5 has 10). True. · 3: Step 4: 16 · 4: 9, 12, 15 (adds 3) · 5: b) 13 (4, 7, 10, 13) · 6: Step 7 (3, 5, 7, 9, 11, 13, 15)",
+    "right": "1: 7 (adds 2) · 2: True. False (step 5 has 10). True. · 3: Step 4: 16 · 4: 9, 12, 15 (adds 3) · 5: b) 13 (4, 7, 10, 13) · 6: Steps 1 to 4: 2, 6, 10, 14 · Steps 1 to 4: 5, 8, 11, 14 · Steps 1 to 4: 8, 10, 12, 14. Also 11, 12, 13. There are 4 ways.",
     "mistake": "5: Picks c) 16: adds 3 four times to 4, not three times."
    }
   },
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "Draw the old shape. Then add 3 squares.",
+   "ask": "Where will your 3 new squares go?",
    "look_for": {
-    "right": "15",
-    "mistake": "5: Picks c) 16: adds 3 four times to 4, not three times."
+    "right": "Step 1: 4 Step 2: 7 Step 3: 10. Check: the new squares go in the same places each time.",
+    "mistake": "Adds 3, then 4, then 5."
    }
   },
   {

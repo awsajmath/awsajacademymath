@@ -477,77 +477,38 @@
   "fill": ["6"]
  },
  "youdo-7": {
-  "goal": "We find: how old Ahmed and Badr are.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Ahmed is y. Badr is y + 3. Together: y + y + 3 = 25.",
-   "Take away 3: 25 − 3 = 22. This means 2y = 22.",
-   "Share 22 into 2 equal parts for Ahmed. Add 3 for Badr.",
-   "So Ahmed is 22 ÷ 2 = 11 and Badr is 11 + 3 = 14."
+   "Choose 3n. 3 × 5 = 15.",
+   "How far is it from 15 to 17? 2.",
+   "15 + 2 = 17.",
+   "So 3n + 2 = 17 works."
   ],
-  "why": "When the extra 3 is gone, the 2 parts are equal.",
+  "why": "n = 5 must make both sides equal.",
   "say": [
-   "Take away the extra 3.",
-   "Share 22 into 2 equal parts.",
-   "Add 3 for Badr."
+   "Do the × first.",
+   "Then add or subtract to get 17.",
+   "3n + 2 = 17"
   ],
-  "answer": "Ahmed is 11 and Badr is 14.",
-  "pic": {
-   "fp": "ao2831",
-   "make": [
-    ["Take 25 cubes. They are the 2 ages together.", {"k": "arr", "r": 5, "c": 5, "as": "cube", "top": "25"}],
-    ["Badr is 3 years older. Put 3 cubes to one side. 22 cubes are left.", {"k": "arr", "r": 5, "c": 5, "as": "cube", "top": "25 − 3", "xo": 3}],
-    ["Share the 22 cubes into 2 equal towers. How many cubes are in each tower?", {"k": "grp", "n": 2, "as": "txt", "t": "?", "names": ["Ahmed", "Badr"], "each": 1}],
-    ["Put the 3 cubes back on Badr's tower. Count the cubes in each tower.", {"k": "grp", "n": 2, "as": "txt", "t": ["?", "? + 3"], "names": ["Ahmed", "Badr"], "ring": [1], "each": 1}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 3 years older and 25.", {"k": "story", "nums": ["3 years older", "25"], "q": "How old is each?"}],
-    ["Draw y for Ahmed. Draw Badr's bar 3 longer.", {"k": "bar", "rows": [{"parts": [[11, "y"]], "lab": "Ahmed"}, {"parts": [[11, "y"], [3, "3", "g"]], "lab": "Badr"}]}],
-    ["Put the 2 bars end to end. Together they make 25.", {"k": "bar", "rows": [{"parts": [[11, "y"], [11, "y"], [3, "3", "g"]], "top": "25"}]}],
-    ["Take away the extra 3: 25 − 3 = 22. The 2 equal parts make 22.", {"k": "bar", "rows": [{"parts": [[11, "y"], [11, "y"], [3, "3", "g"]], "top": "25", "under": [[0, 1, "22"]]}]}],
-    ["So share 22 into 2 equal parts for Ahmed. Then add 3 for Badr.", {"k": "bar", "rows": [{"parts": [[11, "?"]], "lab": "Ahmed"}, {"parts": [[11, "?"], [3, "3", "g"]], "lab": "Badr"}]}]
-   ]
-  },
-  "fill": ["11", "11"]
+  "answer": "3n + 2 = 17 · 2n + 7 = 17 · 4n − 3 = 17. Check: put 5 in place of n. You must get 17.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3n + ? = 17"]}]], "write": [{"k": "eq", "rows": ["3n + ? = 17"]}, {"k": "eq", "rows": ["3n + 2 = 17"]}, {"k": "eq", "rows": ["3n + 2 = 17"]}, {"k": "eq", "rows": ["3n + 2 = 17", "2n + 7 = 17", "4n − 3 = 17"]}]}
  },
  "youdo-6": {
-  "goal": "We find: x, and the area of the rectangle.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The 2 short sides: 5 + 5 = 10.",
-   "The 2 long sides: 40 − 10 = 30.",
-   "1 long side: 30 ÷ 2 = 15, and 2x + 1 = 15.",
-   "15 − 1 = 14. This is 2x. x is half of it.",
-   "So 14 ÷ 2 = 7 and 15 × 5 = 75. x = 7 and the area is 75 cm²."
+   "Choose x = 6.",
+   "3 × 6 = 18.",
+   "18 + 2 = 20.",
+   "So 3x + 2 = 20 has the answer x = 6."
   ],
-  "why": "The perimeter is all 4 sides. Take away the sides we know to find the long sides.",
+  "why": "Working backward makes the equation true.",
   "say": [
-   "Take away the short sides.",
-   "Half of 30 is 15.",
-   "Find x, then the area."
+   "Choose x first.",
+   "Then find the missing number.",
+   "3x + 2 = 20,",
+   "so x = 6"
   ],
-  "answer": "x = 7. The area is 75 cm².",
-  "pic": {
-   "fp": "4wapff",
-   "make": [
-    ["Put a string around the rectangle. The string is 40 cm long. Each short side is 5 cm.", {"k": "own", "marks": [["path", "M96.8,50 H476.8 V200 H96.8 Z", "r"], ["t", 286, 125, "string: 40 cm", "r", 28]]}],
-    ["Open the string. Cross out the 2 short sides. 40 − 5 − 5 = ?", {"k": "bar", "rows": [{"parts": [[15, "2x + 1", "o"], [5, "5", "g", "x"], [15, "2x + 1", "o"], [5, "5", "g", "x"]], "top": "40 cm"}]}],
-    ["40 − 5 − 5 = 30. Fold the 30 cm string in half. How long is 1 half?", {"k": "bar", "rows": [{"parts": [[15, "?", "o"], [15, "?", "o"]], "top": "30 cm"}]}],
-    ["1 half is 15 cm. It is 1 long side: x, x and 1 more. What is x?", {"k": "bar", "rows": [{"parts": [[7, "x", "o"], [7, "x", "o"], [1, "1", "g"]], "top": "15 cm"}]}]
-   ],
-   "see": [
-    ["Look at the rectangle. The red line all around it is 40 cm. The long side is 2x + 1.", {"k": "own", "marks": [["path", "M96.8,50 H476.8 V200 H96.8 Z", "r"]]}],
-    ["Put the 4 sides in 1 bar. First the 2 short sides: 5 + 5 = ?", [{"k": "own", "marks": [["path", "M96.8,50 H476.8 V200 H96.8 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[15, "2x + 1", "o"], [15, "2x + 1", "o"], [5, "5", "g"], [5, "5", "g"]], "top": "40 cm", "under": [[2, 3, "?"]]}]}]],
-    ["5 + 5 = 10. The other part is the 2 long sides. 40 − 10 = ?", [{"k": "own", "marks": [["path", "M96.8,50 H476.8 V200 H96.8 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[15, "2x + 1", "o"], [15, "2x + 1", "o"], [5, "5", "g"], [5, "5", "g"]], "top": "40 cm", "under": [[0, 1, "?"], [2, 3, "10"]]}]}]],
-    ["40 − 10 = 30. 1 long side is half of 30. 30 ÷ 2 = ?", [{"k": "own", "marks": [["line", 96.8, 50, 476.8, 50, "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[15, "?", "o"], [15, "?", "o"], [5, "5", "g"], [5, "5", "g"]], "top": "40 cm", "under": [[0, 1, "30"], [2, 3, "10"]]}]}]],
-    ["30 ÷ 2 = 15. The long side is x, x and 1. Take the 1 away. 15 − 1 = ?", [{"k": "own", "marks": [["line", 96.8, 50, 476.8, 50, "r"], ["t", 286, 86, "15 cm", "b", 30]], "h": 150}, {"k": "bar", "rows": [{"parts": [[7, "x", "o"], [7, "x", "o"], [1, "1", "g"]], "top": "15 cm", "under": [[0, 1, "?"]]}]}]],
-    ["So 2x is 14. Find x. Then multiply 15 by 5 to find the area.", [{"k": "own", "marks": [["t", 286, 125, "area = ?", "r", 34]], "h": 150}, {"k": "bar", "rows": [{"parts": [[7, "x", "o"], [7, "x", "o"], [1, "1", "g"]], "top": "15 cm", "under": [[0, 1, "14"]]}]}]]
-   ],
-   "write": [
-    [{"k": "own", "marks": [["path", "M96.8,50 H476.8 V200 H96.8 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[15, "2x + 1", "o"], [15, "2x + 1", "o"], [5, "5", "g"], [5, "5", "g"]], "top": "40 cm", "under": [[2, 3, "?"]]}]}],
-    [{"k": "own", "marks": [["line", 96.8, 50, 476.8, 50, "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[15, "?", "o"], [15, "?", "o"], [5, "5", "g"], [5, "5", "g"]], "top": "40 cm", "under": [[0, 1, "30"], [2, 3, "10"]]}]}],
-    [{"k": "own", "marks": [["line", 96.8, 50, 476.8, 50, "r"], ["t", 286, 86, "15 cm", "b", 30]], "h": 150}, {"k": "bar", "rows": [{"parts": [[7, "x", "o"], [7, "x", "o"], [1, "1", "g"]], "top": "15 cm", "under": [[0, 1, "?"]]}]}],
-    [{"k": "own", "marks": [["line", 96.8, 50, 476.8, 50, "r"], ["t", 286, 86, "15 cm", "b", 30]], "h": 150}, {"k": "bar", "rows": [{"parts": [[7, "x", "o"], [7, "x", "o"], [1, "1", "g"]], "top": "15 cm", "under": [[0, 1, "?"]]}]}],
-    [{"k": "own", "marks": [["t", 286, 125, "area = 75 cm²", "b", 34]], "h": 170}, {"k": "bar", "rows": [{"parts": [[7, "x = 7", "o"], [7, "x = 7", "o"], [1, "1", "g"]], "top": "15 cm", "under": [[0, 1, "14"]]}]}, {"k": "gk", "p": [["eq", "14 ÷ 2 = {b:7}    15 × 5 = {b:75}", 30]]}]
-   ]
-  }
+  "answer": "3x + 2 = 20, so x = 6 · 3x + 5 = 20, so x = 5 · 3x + 8 = 20, so x = 4. Also 11 and x = 3, 14 and 2, 17 and 1.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3x + ? = 20, so x = 6"]}]], "write": [{"k": "eq", "rows": ["3x + ? = 20, so x = 6"]}, {"k": "eq", "rows": ["3x + ? = 20, so x = 6"]}, {"k": "eq", "rows": ["3x + 2 = 20, so x = 6"]}, {"k": "eq", "rows": ["3x + 2 = 20, so x = 6", "3x + 5 = 20, so x = 5", "3x + 8 = 20, so x = 4"]}]}
  }
 }

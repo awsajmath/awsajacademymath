@@ -311,20 +311,22 @@
   "keep": [{"k": "gk", "p": [["bar", [["", [[15, "15", "r"], [15, "15", "r"], [15, "15", "r"], [15, "15", "r"], [15, "15", "r"], [15, "15", "r"], [15, "15", "r"], [15, "15", "r"]]]], {"top": "?"}], ["eq", "15 × 8 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["", [[15, "15", "r"], [15, "15", "r"], [15, "15", "b"], [15, "15", "b"], [15, "15", "r"], [15, "15", "r"], [15, "15", "b"], [15, "15", "b"]]]], {"top": "?"}], ["eq", "8 = 2 × 4", 38]]}, {"k": "gk", "p": [["bar", [["", [[15, "15", "r"], [15, "15", "r"], [15, "15", "b"], [15, "15", "b"], [15, "15", "r"], [15, "15", "r"], [15, "15", "b"], [15, "15", "b"]]]], {"top": "?"}], ["eq", "15 × 8 = 15 × 2 × 4", 38]]}, {"k": "gk", "p": [["bar", [["", [[30, "30", "r"], [30, "30", "b"], [30, "30", "r"], [30, "30", "b"]]]], {"top": "?"}], ["eq", "15 × 2 = 30", 38], ["eq", "30 × 4 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["", [[30, "30", "r"], [30, "30", "b"], [30, "30", "r"], [30, "30", "b"]]]], {"top": "120 crayons"}], ["eq", "30 × 4 = {b:120}", 38]]}]
  },
  "youdo-7": {
-  "goal": "We find: b in (3 × 6) × 8 = b × (6 × 8), without working it out.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "The left side has the factors 3, 6 and 8.",
-   "The right side has b, 6 and 8.",
-   "Both sides need the same factors.",
-   "So b = 3."
+   "Find a factor pair of 12: 6 and 2.",
+   "12 × 5 = 6 × 2 × 5.",
+   "2 × 5 = 10, and 6 × 10 = 60.",
+   "So 12 × 5 = 60."
   ],
-  "why": "We can multiply in any order, so both sides are 3 × 6 × 8.",
+  "why": "A factor pair has the same product as the number.",
   "say": [
-   "Same factors on both sides.",
-   "3, 6 and 8.",
-   "b is 3."
+   "2 × 5 = 10,",
+   "so 6 × 10 = 60.",
+   "12 × 5",
+   "= 6 × 2 × 5"
   ],
-  "answer": "b = 3."
+  "answer": "12 × 5 = 6 × 2 × 5 = 60 · 12 × 5 = 3 × 4 × 5 = 60. Only 6 and 2, or 3 and 4. The order can change.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["12 × 5 = 6 × 2 × 5 = ?"]}]], "write": [{"k": "eq", "rows": ["12 × 5 = 6 × 2 × 5 = ?"]}, {"k": "eq", "rows": ["12 × 5 = 6 × 2 × 5 = ?"]}, {"k": "eq", "rows": ["12 × 5 = 6 × 2 × 5 = 60"]}, {"k": "eq", "rows": ["12 × 5 = 6 × 2 × 5 = 60", "12 × 5 = 3 × 4 × 5 = 60"]}]}
  },
  "warm-0": {
   "goal": "We find: 4 × 9 = ?",

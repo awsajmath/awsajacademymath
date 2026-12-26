@@ -471,48 +471,20 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the number that goes in every box.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "27 ÷ the number = the same number, remainder 2.",
-   "Try 3: 27 ÷ 3 = 9 r 0. No.",
-   "Try 4: 27 ÷ 4 = 6 r 3. No.",
-   "Try the next number.",
-   "So 27 ÷ 5 = 5 r 2. The number is 5: 27/5 = 5 2/5."
+   "Put the greater number on top: 9 halves.",
+   "9 ÷ 2 = 4 r 1.",
+   "4 is the whole. 1 half is left.",
+   "So 9 halves = 4 and 1 half."
   ],
-  "why": "The box is the number of wholes and also the denominator. The remainder goes on top.",
+  "why": "Dividing tells how many wholes we can make.",
   "say": [
-   "Divide 27 by the number.",
-   "The remainder must be 2.",
-   "27 fifths is 5 and 2 fifths."
+   "Divide the numerator by the denominator.",
+   "9/2 = 4 1/2"
   ],
-  "answer": "The number is 5. 27/5 = 5 2/5.",
-  "pic": {
-   "fp": "kmeybb",
-   "make": [
-    ["Put 27 cubes in a row. We look for the size of the groups.", {"k": "bar", "rows": [{"top": "27 cubes", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}]}],
-    ["Try groups of 3. How many groups? How many are left?", {"k": "bar", "rows": [{"top": "27 cubes: how many groups?", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "under": [[0, 2, "3"], [3, 5, "3"], [6, 8, "3"], [9, 11, "3"], [12, 14, "3"], [15, 17, "3"], [18, 20, "3"], [21, 23, "3"], [24, 26, "3"]]}]}],
-    ["There are 9 groups and 0 left. 9 is not 3. It does not work.", {"k": "bar", "rows": [{"top": "27 cubes: 9 groups", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "y"], [1, "", "y"], [1, "", "y"]], "under": [[0, 2, "3"], [3, 5, "3"], [6, 8, "3"], [9, 11, "3"], [12, 14, "3"], [15, 17, "3"], [18, 20, "3"], [21, 23, "3"], [24, 26, "3"]]}]}],
-    ["Try groups of 4. How many groups? How many are left?", {"k": "bar", "rows": [{"top": "27 cubes: how many groups?", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "r"], [1, "", "r"], [1, "", "r"]], "under": [[0, 3, "4"], [4, 7, "4"], [8, 11, "4"], [12, 15, "4"], [16, 19, "4"], [20, 23, "4"], [24, 26, "?"]]}]}],
-    ["There are 6 groups and 3 left. 6 is not 4. It does not work.", {"k": "bar", "rows": [{"top": "27 cubes: 6 groups", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "r"], [1, "", "r"], [1, "", "r"]], "under": [[0, 3, "4"], [4, 7, "4"], [8, 11, "4"], [12, 15, "4"], [16, 19, "4"], [20, 23, "4"], [24, 26, "3 left"]]}]}],
-    ["Try other sizes. Stop when the size and the number of groups are the same.", {"k": "bar", "rows": [{"top": "27 cubes", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}]}]
-   ],
-   "see": [
-    ["Look at the 3 empty boxes. The same number goes in every box.", {"k": "own", "marks": [["ring", 8, 57, 58, 50], ["ring", 120, 18, 60, 76], ["ring", 184, 57, 58, 50]]}],
-    ["Look at the 2. When we divide 27 by the number, the remainder is 2.", {"k": "own", "marks": [["ring", 196, 14, 34, 38]]}],
-    ["Try 3. 27 ÷ 3 = ?", {"k": "tab", "head": ["try", "27 ÷ the number", "same number?", "remainder 2?"], "rows": [["3", "?", "", ""], ["", "", "", ""]], "first": true}],
-    ["27 ÷ 3 = 9 r 0. The number is not the same. The remainder is not 2.", {"k": "tab", "head": ["try", "27 ÷ the number", "same number?", "remainder 2?"], "rows": [["3", "9 r 0", "no", "no"], ["", "", "", ""]], "first": true}],
-    ["Try 4. 27 ÷ 4 = ?", {"k": "tab", "head": ["try", "27 ÷ the number", "same number?", "remainder 2?"], "rows": [["3", "9 r 0", "no", "no"], ["4", "?", "", ""], ["", "", "", ""]], "first": true}],
-    ["27 ÷ 4 = 6 r 3. This does not work.", {"k": "tab", "head": ["try", "27 ÷ the number", "same number?", "remainder 2?"], "rows": [["3", "9 r 0", "no", "no"], ["4", "6 r 3", "no", "no"], ["", "", "", ""]], "first": true}],
-    ["So try other numbers. Look for yes and yes. Write it in every box.", [{"k": "tab", "head": ["try", "27 ÷ the number", "same number?", "remainder 2?"], "rows": [["3", "9 r 0", "no", "no"], ["4", "6 r 3", "no", "no"], ["?", "", "", ""]], "first": true}, {"k": "own", "marks": []}]]
-   ],
-   "write": [
-    {"k": "own", "marks": [["ring", 196, 14, 34, 38]]},
-    {"k": "tab", "head": ["try", "27 ÷ the number", "same number?", "remainder 2?"], "rows": [["3", "9 r 0", "no", "no"], ["", "", "", ""]], "first": true},
-    {"k": "tab", "head": ["try", "27 ÷ the number", "same number?", "remainder 2?"], "rows": [["3", "9 r 0", "no", "no"], ["4", "6 r 3", "no", "no"], ["", "", "", ""]], "first": true},
-    {"k": "tab", "head": ["try", "27 ÷ the number", "same number?", "remainder 2?"], "rows": [["3", "9 r 0", "no", "no"], ["4", "6 r 3", "no", "no"], ["5", "?", "", ""]], "first": true},
-    [{"k": "tab", "head": ["try", "27 ÷ the number", "same number?", "remainder 2?"], "rows": [["3", "9 r 0", "no", "no"], ["4", "6 r 3", "no", "no"], ["5", "5 r 2", "yes", "yes"]], "first": true, "hr": [2]}, {"k": "own", "marks": [["t", 37, 82, "5", "b", 46], ["t", 150, 56, "5", "b", 52], ["t", 213, 82, "5", "b", 46]]}]
-   ]
-  }
+  "answer": "9/2 = 4 1/2 · 7/5 = 1 2/5. Also 5 halves, 7 halves, 9 fifths and 9 sevenths.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["9/? = ? ?/?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["9/? = ? ?/?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["9/2 = 4 1/2", "7/5 = 1 2/5"]}]]}
  },
  "exit-1": {
   "goal": "We find: 31/8 as a mixed number. Does the denominator change?",
@@ -550,5 +522,22 @@
     [{"k": "own", "marks": [["t", 194.4, 46, "3", "b", 46], ["t", 297.2, 46, "7", "b", 46], ["t", 140.2, 152, "3", "b", 50], ["t", 198, 127.5, "7", "b", 42]], "h": 250}, {"k": "cards", "items": ["Yes", "No"], "now": [1]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "1 whole is 4 fourths.",
+   "2 wholes are 8 fourths.",
+   "Add 1 more fourth: 9 fourths.",
+   "So 9 fourths = 2 and 1 fourth."
+  ],
+  "why": "Every 4 fourths make 1 whole.",
+  "say": [
+   "2 wholes is 8 fourths.",
+   "Then there are some more.",
+   "9/4 = 2 1/4"
+  ],
+  "answer": "9/4 = 2 1/4 · 10/4 = 2 2/4 · 11/4 = 2 3/4. 8 fourths is exactly 2. 12 fourths is exactly 3.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/4 = 2 1/4"]}]], "write": [{"k": "eq", "rows": ["?/4 = 2 1/4"]}, {"k": "eq", "rows": ["?/4 = 2 1/4"]}, {"k": "eq", "rows": ["9/4 = 2 1/4"]}, {"k": "eq", "rows": ["9/4 = 2 1/4", "10/4 = 2 2/4", "11/4 = 2 3/4"]}]}
  }
 }

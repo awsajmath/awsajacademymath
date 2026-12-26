@@ -311,37 +311,21 @@
   }
  },
  "youdo-7": {
-  "goal": "We decide: which goes farther, the truck or the train?",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Truck: 123 × 43 = 5,289 km.",
-   "Train: 132 × 34 = 4,488 km.",
-   "Compare: 5,289 > 4,488. Take away to find the gap.",
-   "So 5,289 − 4,488 = 801. The truck goes 801 km further."
+   "Start with 20 groups: 700.",
+   "Add 1 more group of 35.",
+   "700 + 35 = 735.",
+   "So 35 × 21 = 735."
   ],
-  "why": "Find each distance first. Then compare and take away.",
+  "why": "1 more group adds 35.",
   "say": [
-   "Truck: 43 groups of 123.",
-   "Train: 34 groups of 132.",
-   "Then compare and take away."
+   "21 groups",
+   "is 1 group more than 20.",
+   "35 × 21 = 735"
   ],
-  "answer": "The truck goes 801 km further than the train.",
-  "pic": {
-   "fp": "s58lgz",
-   "make": [
-    ["Truck cards: 40 days and 3 days. 40 × 123 = 4,920 and 3 × 123 = 369. Together 5,289.", {"k": "tab", "rows": [["40 days", "4,920"], ["3 days", "369"], ["43 days", "5,289"]], "head": ["Truck", "km"], "hr": [2]}],
-    ["Train cards: 30 days and 4 days. 30 × 132 = 3,960 and 4 × 132 = 528. Together 4,488.", {"k": "tab", "rows": [["30 days", "3,960"], ["4 days", "528"], ["34 days", "4,488"]], "head": ["Train", "km"], "hr": [2]}],
-    ["Cut 2 paper strips. 1 cm is 100 km. Truck: about 53 cm. Train: about 45 cm.", {"k": "bar", "rows": [{"lab": "truck", "parts": [[52.89, "5,289 km", "o"]]}, {"lab": "train", "parts": [[44.88, "4,488 km", "g"]]}]}],
-    ["Put the strips together at the left. Find the longer strip. Look at the gap.", {"k": "bar", "rows": [{"lab": "truck", "parts": [[52.89, "5,289 km", "o"]]}, {"lab": "train", "parts": [[44.88, "4,488 km", "g"], [8.01, "?", "y", "d"]]}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle all 4 numbers.", {"k": "story", "nums": ["123 km", "43 days", "132 km", "34 days"], "q": "Which goes further? How much further?"}],
-    ["Truck: find 123 × 43. Add the 6 parts: 5,289 km.", {"k": "area", "w": [100, 20, 3], "h": [40, 3], "cells": [["4,000", "800", "120"], ["300", "60", "9"]]}],
-    ["Train: find 132 × 34. Add the 6 parts: 4,488 km.", {"k": "area", "w": [100, 30, 2], "h": [30, 4], "cells": [["3,000", "900", "60"], ["400", "120", "8"]]}],
-    ["Draw 2 bars to compare. The gap is how much further.", {"k": "bar", "rows": [{"lab": "truck", "parts": [[5289, "5,289", "o"]]}, {"lab": "train", "parts": [[4488, "4,488", "g"], [801, "?", "y", "d"]]}]}],
-    ["So write the name of the longer bar. Take away to find the gap.", [{"k": "bar", "rows": [{"lab": "truck", "parts": [[5289, "5,289", "o"]]}, {"lab": "train", "parts": [[4488, "4,488", "g"], [801, "?", "y", "d"]]}]}, {"k": "eq", "rows": ["5,289 − 4,488 = ?"]}]]
-   ]
-  },
-  "fill": ["801", "801"]
+  "answer": "35 × 21 = 735 · 35 × 19 = 665 · 35 × 22 = 770. Check: 1 group more is 35 more.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["35 × ? = ?"]}]], "write": [{"k": "eq", "rows": ["35 × ? = ?"]}, {"k": "eq", "rows": ["35 × ? = ?"]}, {"k": "eq", "rows": ["35 × ? = 735"]}, {"k": "eq", "rows": ["35 × 21 = 735", "35 × 19 = 665", "35 × 22 = 770"]}]}
  },
  "ido-1": {
   "goal": "We find: 34 × 99, then 1,254 × 17.",
@@ -714,5 +698,21 @@
   "fill": [
    "1,330"
   ]
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick a factor pair: 24 = 4 × 6.",
+   "125 × 4 = 500.",
+   "500 × 6 = 3,000.",
+   "So 125 × 24 = 3,000."
+  ],
+  "why": "× 4 and then × 6 is the same as × 24.",
+  "say": [
+   "Break 24 into 2 factors.",
+   "125 × 4 × 6 = 3,000"
+  ],
+  "answer": "125 × 4 × 6 = 3,000 · 125 × 8 × 3 = 3,000. Also 2 × 12. Both ways must give the same answer.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["125 × 4 × 6 = ?"]}]], "write": [{"k": "eq", "rows": ["125 × 4 × 6 = ?"]}, {"k": "eq", "rows": ["125 × 4 × 6 = ?"]}, {"k": "eq", "rows": ["125 × 4 × 6 = 3,000"]}, {"k": "eq", "rows": ["125 × 4 × 6 = 3,000", "125 × 8 × 3 = 3,000"]}]}
  }
 }

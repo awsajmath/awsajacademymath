@@ -17,44 +17,22 @@
   "answer": "The round shape with no corners is the circle."
  },
  "youdo-6": {
-  "goal": "We decide: which shape to draw 1st, 2nd and 3rd.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Find the 1st box. It is next to the flag.",
-   "Draw a circle in the 1st box.",
-   "Draw a square in the 2nd box. Use a ruler.",
-   "Draw a triangle in the 3rd box. Use a ruler.",
-   "So the circle is 1st, the square 2nd, the triangle 3rd."
+   "Draw 5 dots. Mark the front.",
+   "Put Ali at the 1st dot.",
+   "Sara is behind. Put Sara at the 3rd dot.",
+   "So Ali is 1st and Sara is 3rd."
   ],
-  "why": "The 1st box is next to the flag, so the circle goes there, then the square, then the triangle.",
+  "why": "In front means nearer to the front of the line.",
   "say": [
-   "1st is next to the flag.",
-   "Circle 1st, square 2nd,",
-   "triangle 3rd."
+   "Draw 5 dots in a line.",
+   "Mark the front.",
+   "Ali is 1st.",
+   "Sara is 3rd."
   ],
-  "answer": "I draw a circle 1st, a square 2nd and a triangle 3rd.",
-  "pic": {
-   "fp": "1yve5fl",
-   "make": [
-    ["Draw 3 boxes on paper. Put a flag at the front.", {"k": "own", "crop": [-4, -6, 430, 150]}],
-    ["Take a triangle, a circle and a square tile.", [{"k": "own", "crop": [-4, -6, 430, 150], "h": 170}, {"k": "gk", "p": [["row", ["sh", "triangle", {"c": "g", "z": 90}], ["sh", "circle", {"c": "y", "z": 90}], ["sh", "square", {"c": "b", "z": 90}], {"gap": 50}]]}]],
-    ["Read: 1st, a circle. Put it next to the flag.", {"k": "own", "crop": [-4, -6, 430, 150], "marks": [["path", "M92,54 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0 Z", "k"]]}],
-    ["Read: 2nd, a square. 3rd, a triangle. Put them in.", [{"k": "own", "crop": [-4, -6, 430, 150], "h": 170, "marks": [["path", "M92,54 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0 Z", "k"], ["t", 236, 54, "?", "r", 36], ["t", 350, 54, "?", "r", 36]]}, {"k": "gk", "p": [["row", ["sh", "triangle", {"c": "g", "z": 90}], ["sh", "square", {"c": "b", "z": 90}], {"gap": 50}]]}]]
-   ],
-   "see": [
-    ["Find the flag. It shows the front. Read 1st, 2nd, 3rd.", {"k": "own", "crop": [-4, -6, 430, 150]}],
-    ["1st is a circle. Point to the 1st box. Point to the circle.", [{"k": "own", "crop": [-4, -6, 430, 150], "h": 170, "marks": [["ring", 70, 2, 104, 104]]}, {"k": "gk", "p": [["row", ["sh", "triangle", {"c": "g", "z": 90}], ["sh", "circle", {"c": "y", "z": 90}], ["sh", "square", {"c": "b", "z": 90}], {"gap": 50}]]}]],
-    ["2nd is a square. Point to the 2nd box. Point to the square.", [{"k": "own", "crop": [-4, -6, 430, 150], "h": 170, "marks": [["ring", 184, 2, 104, 104]]}, {"k": "gk", "p": [["row", ["sh", "triangle", {"c": "g", "z": 90}], ["sh", "circle", {"c": "y", "z": 90}], ["sh", "square", {"c": "b", "z": 90}], {"gap": 50}]]}]],
-    ["3rd is a triangle. Point to the 3rd box. Point to the triangle.", [{"k": "own", "crop": [-4, -6, 430, 150], "h": 170, "marks": [["ring", 298, 2, 104, 104]]}, {"k": "gk", "p": [["row", ["sh", "triangle", {"c": "g", "z": 90}], ["sh", "circle", {"c": "y", "z": 90}], ["sh", "square", {"c": "b", "z": 90}], {"gap": 50}]]}]],
-    ["So draw each shape in its box. Start at the flag.", {"k": "own", "crop": [-4, -6, 430, 150]}]
-   ],
-   "write": [
-    [{"k": "own", "crop": [-4, -6, 430, 150], "h": 170, "marks": [["ring", 70, 2, 104, 104]]}, {"k": "gk", "p": [["row", ["sh", "triangle", {"c": "g", "z": 90}], ["sh", "circle", {"c": "y", "z": 90}], ["sh", "square", {"c": "b", "z": 90}], {"gap": 50}]]}],
-    [{"k": "own", "crop": [-4, -6, 430, 150], "h": 170, "marks": [["ring", 70, 2, 104, 104], ["path", "M92,54 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0 Z", "b"]]}, {"k": "gk", "p": [["row", ["sh", "triangle", {"c": "g", "z": 90}], ["sh", "circle", {"c": "y", "z": 90}], ["sh", "square", {"c": "b", "z": 90}], {"gap": 50}]]}],
-    [{"k": "own", "crop": [-4, -6, 430, 150], "h": 170, "marks": [["ring", 184, 2, 104, 104], ["path", "M92,54 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0 Z", "b"], ["path", "M206,24 h60 v60 h-60 Z", "b"]]}, {"k": "gk", "p": [["row", ["sh", "triangle", {"c": "g", "z": 90}], ["sh", "circle", {"c": "y", "z": 90}], ["sh", "square", {"c": "b", "z": 90}], {"gap": 50}]]}],
-    [{"k": "own", "crop": [-4, -6, 430, 150], "h": 170, "marks": [["ring", 298, 2, 104, 104], ["path", "M92,54 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0 Z", "b"], ["path", "M206,24 h60 v60 h-60 Z", "b"], ["path", "M350,22 L384,84 L316,84 Z", "b"]]}, {"k": "gk", "p": [["row", ["sh", "triangle", {"c": "g", "z": 90}], ["sh", "circle", {"c": "y", "z": 90}], ["sh", "square", {"c": "b", "z": 90}], {"gap": 50}]]}],
-    {"k": "own", "crop": [-4, -6, 430, 150], "marks": [["path", "M92,54 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0 Z", "b"], ["path", "M206,24 h60 v60 h-60 Z", "b"], ["path", "M350,22 L384,84 L316,84 Z", "b"]]}
-   ]
-  }
+  "answer": "Ali is 1st. Sara is 3rd · Ali is 2nd. Sara is 5th. Ali's position comes first. There are 10 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Ali is ?. Sara is ?."]}]], "write": [{"k": "eq", "rows": ["Ali is ?. Sara is ?."]}, {"k": "eq", "rows": ["Ali is 1st. Sara is ?."]}, {"k": "eq", "rows": ["Ali is 1st. Sara is 3rd."]}, {"k": "eq", "rows": ["Ali is 1st. Sara is 3rd.", "Ali is 2nd. Sara is 5th."]}]}
  },
  "warm-0": {
   "goal": "We find: 3 + 3 = ?",
@@ -724,5 +702,23 @@
   ],
   "answer": "The blue cube is 3rd now.",
   "pic": {"fp": "1e2jnq9", "make": [["Line up a yellow, a red, a green and a blue cube.", {"k": "own", "crop": [-4, -34, 450, 162]}], ["Take the yellow cube away.", {"k": "own", "marks": [["fill", 70, 6, 78, 78, "w"]], "crop": [-4, -34, 450, 162]}], ["Which cube is next to the flag now?", {"k": "own", "marks": [["fill", 70, 6, 78, 78, "w"], ["t", 205, 100, "?", "r", 34], ["arrow", 205, -30, 205, -2, "r"]], "crop": [-4, -34, 450, 162]}], ["The red cube. Now it is 1st. Keep counting to blue.", {"k": "own", "marks": [["fill", 70, 6, 78, 78, "w"], ["t", 205, 100, "1st", "b", 26]], "crop": [-4, -34, 450, 162]}]], "see": [["Look at the line. Find the blue cube.", {"k": "own", "marks": [["ring", 358, 6, 78, 78]], "crop": [-4, -34, 450, 162]}], ["The yellow cube is taken away. Cross it out.", {"k": "own", "marks": [["x", 76, 12, 66, 66]], "crop": [-4, -34, 450, 162]}], ["Count again from the flag. Which cube is 1st now?", {"k": "own", "marks": [["x", 76, 12, 66, 66]], "crop": [-4, -34, 450, 162]}], ["The red cube is 1st now. The green cube is 2nd. What position comes next?", {"k": "own", "marks": [["x", 76, 12, 66, 66], ["t", 205, 100, "1st", "b", 26], ["t", 301, 100, "2nd", "b", 26], ["t", 397, 100, "?", "r", 34], ["arrow", 397, -30, 397, -2, "r"]], "crop": [-4, -34, 450, 162]}], ["So circle the position of the blue cube.", [{"k": "own", "marks": [["x", 76, 12, 66, 66], ["t", 205, 100, "1st", "b", 26], ["t", 301, 100, "2nd", "b", 26]], "crop": [-4, -34, 450, 162]}, {"k": "gk", "p": [["opt", ["a) 2nd", "b) 3rd", "c) 4th"]]]}]]], "write": [{"k": "own", "marks": [["x", 76, 12, 66, 66]], "crop": [-4, -34, 450, 162]}, {"k": "own", "marks": [["x", 76, 12, 66, 66], ["t", 205, 100, "1st", "b", 26]], "crop": [-4, -34, 450, 162]}, [{"k": "own", "marks": [["x", 76, 12, 66, 66], ["t", 205, 100, "1st", "b", 26], ["t", 301, 100, "2nd", "b", 26]], "crop": [-4, -34, 450, 162]}, {"k": "gk", "p": [["opt", ["a) 2nd", "b) 3rd", "c) 4th"]]]}], [{"k": "own", "marks": [["x", 76, 12, 66, 66], ["t", 205, 100, "1st", "b", 26], ["t", 301, 100, "2nd", "b", 26], ["t", 397, 100, "3rd", "b", 26]], "crop": [-4, -34, 450, 162]}, {"k": "gk", "p": [["opt", ["a) 2nd", ["b) 3rd", "now"], "c) 4th"]]]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Start at the front. Count 1st, 2nd.",
+   "Draw a circle in the 2nd box.",
+   "The last box is the 5th. Draw a circle.",
+   "So box 2 and box 5 are circles. Draw any other shapes."
+  ],
+  "why": "Ordinal numbers tell the position.",
+  "say": [
+   "Start at the front.",
+   "Count to find the 2nd.",
+   "Box 2 and box 5 are circles.",
+   "Draw any other shapes."
+  ],
+  "answer": "Boxes 2 and 5 are circles. The others can be any shape.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M120.56 26.56h58.88v58.88h-58.88z", "b"], ["paint", "M226 56a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"], ["paint", "M366 27L401.2 86.2H330.8z", "y"], ["paint", "M444.56 26.56h58.88v58.88h-58.88z", "b"], ["paint", "M550 56a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"]]}]}
  }
 }

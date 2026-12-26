@@ -131,18 +131,20 @@
   "answer": "1 quart = 4 cups."
  },
  "youdo-6": {
-  "goal": "We find: 1 gallon = ? pints.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "1 gallon is 4 quarts.",
-   "Each quart is 2 pints.",
-   "So 1 gallon = 8 pints."
+   "1 gallon is a big unit.",
+   "1 gallon has 4 quarts.",
+   "The smaller unit goes with 4.",
+   "So 4 quarts = 1 gallon."
   ],
-  "why": "4 groups of 2 make 8.",
+  "why": "It takes more small units to make the same amount.",
   "say": [
-   "How many pints in 1 gallon?",
-   "1 gallon = 8 pints."
+   "4 small units make 1 bigger unit.",
+   "4 quarts = 1 gallon"
   ],
-  "answer": "1 gallon = 8 pints."
+  "answer": "4 quarts = 1 gallon · 4 cups = 1 quart. These are the only 2 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4 ? = 1 gallon"]}]], "write": [{"k": "eq", "rows": ["4 ? = 1 gallon"]}, {"k": "eq", "rows": ["4 quarts = 1 gallon"]}, {"k": "eq", "rows": ["4 quarts = 1 gallon"]}, {"k": "eq", "rows": ["4 quarts = 1 gallon", "4 cups = 1 quart"]}]}
  },
  "exit-0": {
   "goal": "We find: 6 quarts = ? pints.",
@@ -345,36 +347,22 @@
   "fill": ["6"]
  },
  "youdo-7": {
-  "goal": "We find: how many pints of milk are left.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Use the fact: 1 quart = 2 pints.",
-   "3 quarts = 3 × 2 = 6 pints.",
-   "Mr. Ali uses 2 pints: 6 − 2.",
-   "So 3 quarts = 6 pints, and 6 − 2 = 4 pints are left."
+   "1 gallon is 4 quarts.",
+   "Use 3 quarts. 1 quart is left.",
+   "1 quart is 2 pints.",
+   "So 3 quarts + 2 pints = 1 gallon."
   ],
-  "why": "6 − 2 = 4. Check: 4 + 2 = 6.",
+  "why": "We can exchange 1 quart for 2 pints.",
   "say": [
-   "3 quarts = 6 pints.",
-   "Take away 2 pints.",
-   "4 pints are left."
+   "1 gallon is 4 quarts.",
+   "1 quart is 2 pints.",
+   "3 quarts + 2 pints",
+   "= 1 gallon"
   ],
-  "answer": "3 quarts = 6 pints. 6 − 2 = 4 pints are left.",
-  "pic": {
-   "fp": "17zlz17",
-   "make": [
-    ["Take 3 cartons of milk. Each carton is 1 quart.", {"k": "grp", "n": 3, "as": "txt", "t": "1 quart"}],
-    ["Each quart fills 2 pint cartons. Put 2 cubes in each quart: 1 cube is 1 pint.", {"k": "grp", "n": 3, "as": "cube", "names": "1 quart", "each": 2}],
-    ["Put the pints in one row. Mr. Ali uses 2. Take 2 away. Count what is left.", {"k": "arr", "r": 1, "c": 6, "as": "cube", "xo": 2}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 3 quarts and 2 pints.", {"k": "story", "nums": ["3 quarts", "2 pints"], "q": "How many pints are left?"}],
-    ["The units are different. Draw 3 quarts first.", {"k": "bar", "rows": [{"lab": "quarts", "n": [3, 2, "1 quart", "g"]}]}],
-    ["1 quart = 2 pints. Draw 2 pints under each quart. Count the pints.", {"k": "bar", "rows": [{"lab": "quarts", "n": [3, 2, "1 quart", "g"]}, {"lab": "pints", "n": [6, 1, "1 pint", "o"]}]}],
-    ["Mr. Ali uses 2 pints. Cross out 2 pints.", {"k": "bar", "rows": [{"lab": "quarts", "n": [3, 2, "1 quart", "g"]}, {"lab": "pints", "n": [6, 1, ["1 pint", "1 pint", "1 pint", "1 pint", "", ""], "o"], "gone": 2, "under": [[4, 5, "used"]]}]}],
-    ["So write how many pints 3 quarts are, then how many are left.", {"k": "bar", "rows": [{"lab": "quarts", "n": [3, 2, "1 quart", "g"]}, {"lab": "pints", "n": [6, 1, ["1 pint", "1 pint", "1 pint", "1 pint", "", ""], "o"], "gone": 2, "under": [[0, 3, "?"], [4, 5, "used"]]}]}]
-   ]
-  },
-  "fill": ["4"]
+  "answer": "3 quarts + 2 pints = 1 gallon · 2 quarts + 4 pints = 1 gallon. Also 1 quart and 6 pints.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? quarts + ? pints = 1 gallon"]}]], "write": [{"k": "eq", "rows": ["? quarts + ? pints = 1 gallon"]}, {"k": "eq", "rows": ["3 quarts + ? pints = 1 gallon"]}, {"k": "eq", "rows": ["3 quarts + 2 pints = 1 gallon"]}, {"k": "eq", "rows": ["3 quarts + 2 pints = 1 gallon", "2 quarts + 4 pints = 1 gallon"]}]}
  },
  "pre-2": {
   "goal": "We decide: which holds more?",

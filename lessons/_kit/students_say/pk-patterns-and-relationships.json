@@ -21,6 +21,8 @@
   "273231e391": "End to end / until the ends *match*. | I draw [2] more. / [3] red rods / match the long rod.",
   "b9c243f14e": "I count / only the *small* rods. | 1, [2]. / [2] small rods.",
   "0481fe33b3": "Start and stop / where the long rod does. / The ends *match*. | I circle / the [middle] row.",
-  "fdc605c26b": "No gaps. / The ends *match*. | 1, 2, 3, 4, 5, [6]. / [6] small rods / match 1 green rod."
+  "fdc605c26b": "No gaps. / The ends *match*. | 1, 2, 3, 4, 5, [6]. / [6] small rods / match 1 green rod.",
+  "bbbfe9d465": "Use small rods or red rods. | 4 small rods / or [2] red rods match.",
+  "80f4f89c14": "*Double* means 2 of the first rod. | The long rod / is double the first [rod]."
  }
 }

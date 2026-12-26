@@ -27,6 +27,8 @@
   "7bc2937eb7": "Turns the *other way* / can end the same. | A quarter clockwise / ends like a [three-quarter] turn / [counterclockwise].",
   "96d05c42d5": "A *quarter turn* clockwise / faces right. | A quarter turn counterclockwise / faces left. / It is [False].",
   "21f9803df8": "A *half turn* / faces the opposite way. | Up turns to [down].",
-  "e9cd822349": "A quarter turn clockwise: / left turns to [up]. | A *half turn* / faces the *opposite* way. / Left turns to [right]."
+  "e9cd822349": "A quarter turn clockwise: / left turns to [up]. | A *half turn* / faces the *opposite* way. / Left turns to [right].",
+  "1523bfd971": "Use a pencil. / *Turn* it 2 times. | [half turn], then [half turn]",
+  "136fab8279": "A quarter *turn* can go 2 ways. | The arrow can end right or [left]."
  }
 }

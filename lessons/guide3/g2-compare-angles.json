@@ -23,6 +23,6 @@
   {"n": 21, "say": "Hold the checker on each angle.", "ask": "Which angles are obtuse?", "look_for": {"right": "A and C", "mistake": "Circles only C: A is close to a right angle, so misses that it opens wider."}},
   {"n": 22, "say": "The angle opens wider than the checker.", "ask": "Is the angle acute or obtuse?", "look_for": {"right": "obtuse", "mistake": "Circles acute: looks at the short arms, not the size of the turn."}},
   {"n": 23, "say": "Read each sentence and think about the turn.", "ask": "Do longer lines make a greater angle?", "look_for": {"right": "True. False (the turn is the same). True.", "mistake": "Circles True for sentence 2: thinks longer lines make a greater angle."}},
-  {"n": 24, "say": "Compare each angle with a right angle.", "ask": "What is the order from smallest to greatest?", "look_for": {"right": "B, D, A, C", "mistake": "Puts D before B: both are acute, so does not check which opens wider."}},
+  {"n": 24, "say": "An acute angle is smaller than a right angle.", "ask": "Where does the short hand point for a right angle?", "look_for": {"right": "1 and 2 both make acute angles. The short hand can point to 1, 2, 10 or 11.", "mistake": "Draws the short hand to 3. That is a right angle."}},
   {"n": 25, "say": "Acute is less than obtuse.", "ask": "Is angle A greater or less than angle B?", "look_for": {"right": "A < B", "mistake": "Writing >: thinking acute is bigger."}}
  ]}

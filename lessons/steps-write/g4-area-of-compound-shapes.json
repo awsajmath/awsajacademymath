@@ -146,20 +146,21 @@
   "answer": "The area is 36 cm²."
  },
  "youdo-6": {
-  "goal": "We find: the area of the grass.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "The garden is 12 m by 8 m. The pond is inside it.",
-   "The whole rectangle: 8 rows of 12: 12 × 8 = 96 m².",
-   "Pond: 3 rows of 4: 4 × 3 = 12 m².",
-   "So 96 − 12 = 84. The area of the grass is 84 m²."
+   "The whole is 10 × 6 = 60 m².",
+   "60 − 48 = 12, so the cut-out is 12 m².",
+   "3 × 4 = 12.",
+   "So the cut-out can be 3 m by 4 m."
   ],
-  "why": "Find the whole area. Take away the part that is cut out.",
+  "why": "Whole minus cut-out is the area left.",
   "say": [
-   "Find the whole area.",
-   "Take away the pond.",
-   "The grass is 84 m²."
+   "The part cut out is 12 m².",
+   "10 × 6 − 3 × 4",
+   "= 48"
   ],
-  "answer": "The area of the grass is 84 m²."
+  "answer": "10 × 6 − 3 × 4 = 48 · 10 × 6 − 2 × 6 = 48. Order does not matter. 1 × 12 is too long.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["10 × 6 − ? × ? = 48"]}]], "write": [{"k": "eq", "rows": ["10 × 6 − ? × ? = 48"]}, {"k": "eq", "rows": ["10 × 6 − ? × ? = 48"]}, {"k": "eq", "rows": ["10 × 6 − 3 × 4 = 48"]}, {"k": "eq", "rows": ["10 × 6 − 3 × 4 = 48", "10 × 6 − 2 × 6 = 48"]}]}
  },
  "exit-0": {
   "goal": "We find: the area of the shape.",

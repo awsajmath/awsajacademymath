@@ -27,6 +27,8 @@
   "c45473e137": "*Take away* makes it less. | 4 take away 1 / is [3], [not] 5. / Dalal is [not right].",
   "e7dbb0999a": "*Take away* makes it less. | 5 take away 3 / is [2].",
   "b7339c7fdd": "*Add* makes it more. | 4 add 1 / is [5].",
-  "7668293b73": "*Add* makes it more. / 3 and 2 are the parts. | 3 add 2 / is [5]."
+  "7668293b73": "*Add* makes it more. / 3 and 2 are the parts. | 3 add 2 / is [5].",
+  "0d3c1ca3d7": "The 2 numbers / in the *column* must make 5. | 2 + 3 = [5].",
+  "ef76761aad": "Start with 5 or less. / Take some away. / Leave 2. | 5 − 3 = [2]."
  }
 }

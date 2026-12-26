@@ -21,6 +21,8 @@
   "4e0a204bcd": "5 is the *whole*. / 2 is a part. | 2 and [3] make 5. / 2 + [3] = 5.",
   "8f7a473ccb": "9 is the *whole*. / 3 is a part. / I check 3 + 5. | 3 + 5 = [8], [not] 9. / It is [false]. / The other part is [6].",
   "584b988454": "7 is the *whole*. / 3 is a part. | 3 and [4] make 7. / 3 + [4] = 7.",
-  "f425727ebe": "The whole is 10. / 3 are out. | 3 and [7] make 10. / 3 + [7] = 10."
+  "f425727ebe": "The whole is 10. / 3 are out. | 3 and [7] make 10. / 3 + [7] = 10.",
+  "4e3708fdbc": "Pick how many are out. / Find *the other part*. | [6] out + [3] under = 9",
+  "65d50159bb": "The *whole* is more than 4. / Pick one. | [9] = 4 + [5]"
  }
 }

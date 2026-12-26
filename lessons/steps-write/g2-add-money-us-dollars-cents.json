@@ -477,5 +477,23 @@
     ["So write the total cost. Compare it with QR 10. Circle Yes or No.", [{"k": "own", "h": 130, "marks": [["path", "M10,52 H398 V130 H10 Z", "r"], ["path", "M425,20 H515 V64 H425 Z", "n"], ["t", 470.0, 42.0, "Yes", "n", 24], ["path", "M425,78 H515 V122 H425 Z", "n"], ["t", 470.0, 100.0, "No", "n", 24]], "crop": [0, 0, 522, 142]}, {"k": "bar", "rows": [{"lab": "Mariam has", "parts": [[1000, "QR 10", "y"]]}, {"lab": "cost", "parts": [[775, "QR 7 and 75 dh", "o"], [175, "", "g"]], "under": [[1, 1, "QR 1 and 75 dh"]]}]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick riyals that make 5: 3 and 2.",
+   "Pick dirhams that make 80: 50 and 30.",
+   "Add to check: QR 5 and 80 dh.",
+   "So the prices are QR 3 and 50 dh, QR 2 and 30 dh."
+  ],
+  "why": "We add the riyals and the dirhams separately.",
+  "say": [
+   "Add riyals to riyals",
+   "and dirhams to dirhams.",
+   "QR 3",
+   "and 50 dh + QR 2"
+  ],
+  "answer": "QR 3 and 50 dh + QR 2 and 30 dh = QR 5 and 80 dh · QR 4 and 20 dh + QR 1 and 60 dh = QR 5 and 80 dh. Check: add the riyals. Then add the dirhams.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["QR 3 and ? dh + QR 2 and ? dh = QR 5 and 80 dh"]}]], "write": [{"k": "eq", "rows": ["QR 3 and ? dh + QR 2 and ? dh = QR 5 and 80 dh"]}, {"k": "eq", "rows": ["QR 3 and 50 dh + QR 2 and 30 dh = QR 5 and 80 dh"]}, {"k": "eq", "rows": ["QR 3 and 50 dh + QR 2 and 30 dh = QR 5 and 80 dh"]}, {"k": "eq", "rows": ["QR 3 and 50 dh + QR 2 and 30 dh = QR 5 and 80 dh", "QR 4 and 20 dh + QR 1 and 60 dh = QR 5 and 80 dh"]}]}
  }
 }

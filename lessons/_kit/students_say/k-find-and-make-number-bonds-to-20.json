@@ -30,6 +30,8 @@
   "4feb640605": "Only *1 part* / gets the ten. | 13 + [7] = 20. / 13 + 17 is 30. / It is [false].",
   "ea9b73a86e": "*1 less* red, / 1 more yellow. | 12 + 8 = 20. / 11 + [9] = 20.",
   "689d2db0c4": "I count the *empty* boxes. | 11 + [9] = 20.",
-  "65f8f0838e": "I count the *empty* boxes. | 15 and [5] / make 20."
+  "65f8f0838e": "I count the *empty* boxes. | 15 and [5] / make 20.",
+  "3035b07fc3": "Use a bond to 10. | 1[4] + [6] = 20",
+  "486fc62f80": "Pick a big number. / Find the card that makes 20. | [16] + [4] = 20"
  }
 }

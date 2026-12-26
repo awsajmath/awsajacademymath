@@ -105,35 +105,20 @@
   "fill": ["4"]
  },
  "youdo-7": {
-  "goal": "We find: about how big the park is.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The park covers about 14 squares.",
-   "1 square is 100 m².",
-   "We need 14 groups of 100 m².",
-   "So 14 × 100 = 1,400. The park is about 1,400 m²."
+   "Pick 8 whole squares. That is 8 cm².",
+   "10 − 8 = 2, so 2 more whole squares are needed.",
+   "2 whole squares are 4 half squares.",
+   "So 8 whole and 4 half squares make 10 cm²."
   ],
-  "why": "Every square on the map is 100 m² of the park. 14 squares are 14 groups of 100.",
+  "why": "2 halves make 1 whole.",
   "say": [
-   "1 square is 100 m².",
-   "14 squares: 14 × 100.",
-   "The park is about 1,400 m²."
+   "2 half squares make 1 whole square.",
+   "9 whole squares and 2 half squares"
   ],
-  "answer": "The park is about 1,400 m².",
-  "pic": {
-   "fp": "weqad5",
-   "make": [
-    ["Take 14 paper squares. Write 100 m² on each one. This is the park.", {"k": "cards", "items": ["100 m²", "100 m²", "100 m²", "100 m²", "100 m²", "100 m²", "100 m²", "100 m²", "100 m²", "100 m²", "100 m²", "100 m²", "100 m²", "100 m²"], "w": 5}],
-    ["Count 10 squares in 100s. 10 hundreds are 1,000.", {"+": 1, "now": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}],
-    ["Count the last 4 squares: 4 hundreds are 400. Put 1,000 and 400 together.", {"+": 1, "now": [10, 11, 12, 13]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 14 squares and 100 m².", {"k": "story", "nums": ["14 squares", "100 m²"], "q": "Estimate the area of the park."}],
-    ["Draw 2 lines: squares on top, m² below. 1 square is 100 m².", {"k": "dline", "top": ["squares", 0, 1, 10, 14], "bot": ["m²", 0, "100", "", ""], "at": [0, 1.6, 10, 14]}],
-    ["10 squares are 10 × 100 = 1,000 m².", {"+": 1, "bot": ["m²", 0, "100", "1,000", ""]}],
-    ["So find 14 × 100. Write the area of the park with m².", {"+": 1, "bot": ["m²", 0, "100", "1,000", "?"]}]
-   ]
-  },
-  "fill": ["1,400"]
+  "answer": "9 whole squares and 2 half squares · 8 whole squares and 4 half squares · 6 whole squares and 8 half squares. Check: 2 half squares make 1 whole square.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? whole squares and ? half squares"]}]], "write": [{"k": "eq", "rows": ["? whole squares and ? half squares"]}, {"k": "eq", "rows": ["? whole squares and 2 half squares"]}, {"k": "eq", "rows": ["? whole squares and 2 half squares"]}, {"k": "eq", "rows": ["9 whole squares and 2 half squares", "8 whole squares and 4 half squares", "6 whole squares and 8 half squares"]}]}
  },
  "pre-0": {
   "goal": "We find: the area of the blue rectangle.",

@@ -28,6 +28,8 @@
   "0a5660921e": "The grand total / counts each child *once*. | The grand total is [36]. / Mo added the totals [2] times.",
   "f6fbe5002b": "I find the *row* / and the *column*. | Where they meet, / it shows [21].",
   "56a1c6e597": "a is a *part*. b is a *total*. | 23 − 15 = [8]. / 19 + 9 = [28].",
-  "ce37484f13": "The Girls *row* / meets the Car *column*. | It shows [12]. / [12] girls."
+  "ce37484f13": "The Girls *row* / meets the Car *column*. | It shows [12]. / [12] girls.",
+  "b9cdbc53c1": "Check across and down. | Boys: [8] cat, [10] dog Girls: / [6] cat, [6] dog",
+  "c6cb0615fb": "Choose the totals first. / Then fill in the table. | Boys: [18] walk + [10] car / = [28]"
  }
 }

@@ -156,15 +156,24 @@
   },
   {
    "n": 18,
-   "say": "Mark your work with a colored pen.",
-   "ask": "Which problems did you get right?",
+   "say": "Put the same number of dots in each box.",
+   "ask": "Does each group have the same number?",
    "look_for": {
-    "right": "1: 8 · 2: 10 · 3: 3 groups of 3 · 4: 40",
-    "mistake": "Writes 4 for 1: counts the plates, not the candies."
+    "right": "2 + 2 + 2 = 6. 5 + 5 + 5 = 15 also works.",
+    "mistake": "Draws groups that are not equal."
    }
   },
   {
    "n": 19,
+   "say": "Mark your work with a colored pen.",
+   "ask": "Which problems did you get right?",
+   "look_for": {
+    "right": "1: 8 · 2: 10 · 3: 3 groups of 3 · 4: 40 · 5: 2 + 2 + 2 = 6. 5 + 5 + 5 = 15 also works.",
+    "mistake": "Writes 4 for 1: counts the plates, not the candies."
+   }
+  },
+  {
+   "n": 20,
    "say": "Show me what you learned today.",
    "ask": "What is the number sentence?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Now try this one on your own.",
    "ask": "How many are on each plate?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Let's add 4 groups of 5.",
    "ask": "What is 5 + 5 + 5 + 5?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Let's find all the equal groups.",
    "ask": "Which pictures have equal groups?",
    "look_for": {
@@ -200,16 +209,16 @@
    }
   },
   {
-   "n": 23,
-   "say": "Let's compare 2 number sentences.",
-   "ask": "Is Laith right?",
+   "n": 24,
+   "say": "Use 10 dots each time. Make the groups equal.",
+   "ask": "Can you make groups of 5? Groups of 2?",
    "look_for": {
-    "right": "True. Both make 20.",
-    "mistake": "Circles False: thinks more groups make more."
+    "right": "2 groups of 5 · 5 groups of 2. 10 groups of 1 and 1 group of 10 also work.",
+    "mistake": "Makes 10, but the groups are not equal."
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Let's count 7 groups of 5 in 5s.",
    "ask": "How many in all?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Let's count the fingers in 5s.",
    "ask": "How many fingers in all?",
    "look_for": {

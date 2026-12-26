@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Add each side once and check the unit.",
-   "ask": "What is the perimeter?",
+   "say": "Go around the shape. Count every side.",
+   "ask": "How long are the 2 longest sides together?",
    "look_for": {
-    "right": "24 m",
-    "mistake": "Writes 24 cm: uses the wrong unit."
+    "right": "Check: count 20 square sides around each shape.",
+    "mistake": "Counts the squares inside, not the sides around."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is the perimeter in problem 1?",
    "look_for": {
-    "right": "1: 18 cm · 2: a = 3 cm, b = 4 cm; 34 cm · 3: Area 27 square cm; perimeter 24 cm",
+    "right": "1: 18 cm · 2: a = 3 cm, b = 4 cm; 34 cm · 3: Check: count 20 square sides around each shape.",
     "mistake": "Misses a 1 cm side."
    }
   },
@@ -219,6 +219,15 @@
   },
   {
    "n": 25,
+   "say": "The 2 short sides on the right match the left side.",
+   "ask": "How long is the left side?",
+   "look_for": {
+    "right": "A = 3 cm b = 5 cm Perimeter = 28 cm · a = 2 cm b = 6 cm Perimeter = 28 cm · a = 4 cm b = 4 cm Perimeter = 28 cm. a and b add to 8. The perimeter is always 28 cm.",
+    "mistake": "Forgets the 2 sides with no number."
+   }
+  },
+  {
+   "n": 26,
    "say": "The 2 short sides together make 10 cm.",
    "ask": "What is a?",
    "look_for": {

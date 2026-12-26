@@ -35,6 +35,8 @@
   "2ba2171394": "1 more is the *next* number. / 1 less is the number before. | 71 + 1 = [72]. / 86 − 1 = [85].",
   "a5b1355c3c": "I *count on* / 1 for each jump. | Start at 5, / count on 7. / I end at [12].",
   "6b3583339c": "I *count back* / 1 for each jump. | Start at 18, / count back 5. / I end at [13].",
-  "18da3b20d6": "3 + 5 = 8. / The *tens stay*. | 83 + 5 = [88]. / 53 + 5 = [58]."
+  "18da3b20d6": "3 + 5 = 8. / The *tens stay*. | 83 + 5 = [88]. / 53 + 5 = [58].",
+  "840ab91adc": "Keep 3 tens. / Make 8 *ones*. | [34] + [4] = 38",
+  "219d1ec74e": "67 has 7 *ones*. / Take some away. | 67 − [3] = [64]"
  }
 }

@@ -22,6 +22,8 @@
   "34751b7cf9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "83278123de": "Choice of 2: ÷ 10 or ÷ 100? Try each on 72.",
   "bccf92e666": "Fewer: do only the first line. Give the fact: ÷ 10 undoes × 10.",
-  "2a5be93810": "Give the first step: 37.2 × 100 = 3,720 is written. Student undoes × 1,000."
+  "2a5be93810": "Give the first step: 37.2 × 100 = 3,720 is written. Student undoes × 1,000.",
+  "a5322fa848": "Give the first number. The student finds the rest, then tries a different first number.",
+  "6427c7786d": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

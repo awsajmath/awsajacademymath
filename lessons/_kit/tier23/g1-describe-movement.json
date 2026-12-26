@@ -28,6 +28,8 @@
   "adc33ec9a9": "Choice of 2: up or down only. Point to the tip of the arrow.",
   "11ad871033": "Fewer: do the left move only (4 squares). Then the down move.",
   "1d31688a6d": "Smaller: 1 square up first. Then 3 squares up.",
-  "5548ab2e49": "Fewer: do the 3 squares forward only and mark the square. Then do the 2 squares right."
+  "5548ab2e49": "Fewer: do the 3 squares forward only and mark the square. Then do the 2 squares right.",
+  "82d9ba69d3": "Give the first number. The student finds the rest, then tries a different first number.",
+  "06de662a90": "Do 1 way together. Then the student makes a different one."
  }
 }

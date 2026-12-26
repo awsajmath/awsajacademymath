@@ -15,13 +15,13 @@
   {"n": 13, "say": "The difference is the gap, so we subtract.", "ask": "What is the difference between 365 and 142?", "look_for": {"right": "223", "mistake": "Adds: writes 507."}},
   {"n": 14, "say": "Take away the ones, then the tens, then the hundreds.", "ask": "What is 764 − 231?", "look_for": {"right": "533", "mistake": "Writes 995: adds in every column."}},
   {"n": 15, "say": "Line up the ones under the ones.", "ask": "Is 849 − 36 = 813 true?", "look_for": {"right": "True: 9 − 6 = 3, 4 − 3 = 1, 8 hundreds stay", "mistake": "Circles False: lines up 36 under 84."}},
-  {"n": 16, "say": "Find each missing digit, then add to check.", "ask": "What are the missing digits?", "look_for": {"right": "4 and 6 · 867 − 324 = 543 · 543 + 324 = 867", "mistake": "Writes 10 for a digit: adds 7 + 3, not subtracts."}},
-  {"n": 17, "say": "Let's check your You Do answers.", "ask": "What are the missing digits in problem 3?", "look_for": {"right": "1: 533 · 2: True · 3: 867 − 324 = 543", "mistake": "Writes 10 for a digit: adds 7 + 3."}},
+  {"n": 16, "say": "Pick the second number first.", "ask": "What is 1 more than your ones digit?", "look_for": {"right": "543 − 222 = 321 · 986 − 665 = 321 · 421 − 100 = 321. Check: every top digit is the same or greater.", "mistake": "Picks a top digit that is smaller than the digit under it."}},
+  {"n": 17, "say": "Let's check your You Do answers.", "ask": "What are the missing digits in problem 3?", "look_for": {"right": "1: 533 · 2: True · 3: 543 − 222 = 321 · 986 − 665 = 321 · 421 − 100 = 321. Check: every top digit is the same or greater.", "mistake": "Writes 10 for a digit: adds 7 + 3."}},
   {"n": 18, "say": "Work alone, then check how you feel.", "ask": "What is 678 − 345?", "look_for": {"right": "333", "mistake": "Writes 1,023: adds 678 and 345 instead of taking away."}},
   {"n": 19, "say": "Do the ones first in each one.", "ask": "What is 697 − 254?", "look_for": {"right": "35 · 443", "mistake": "Writes 951 for 697 − 254: adds in every column."}},
   {"n": 20, "say": "Take away the ones first, then the tens, then the hundreds.", "ask": "What goes in the ones place when nothing is left?", "look_for": {"right": "370", "mistake": "Leaves the ones place blank: writes 37."}},
   {"n": 21, "say": "Check if each top digit is big enough.", "ask": "Which calculations need no exchange?", "look_for": {"right": "685 − 432 and 394 − 160", "mistake": "Circles 571 − 238: misses 1 − 8."}},
   {"n": 22, "say": "The rope gets shorter, so subtract.", "ask": "How long is the rope now?", "look_for": {"right": "232 cm", "mistake": "Adds: writes 540 cm."}},
-  {"n": 23, "say": "Take away Sunday's books, then Monday's books.", "ask": "How many books are left?", "look_for": {"right": "486 − 125 = 361 · 361 − 140 = 221 books", "mistake": "Stops at 361 and forgets Monday."}},
+  {"n": 23, "say": "Put the greater number first. Check each column.", "ask": "Is every top digit big enough?", "look_for": {"right": "685 − 432 = 253 · 571 − 211 = 360 · 432 − 211 = 221. 685 − 571 and 685 − 211 work too.", "mistake": "Uses 571 − 432. 1 − 2 needs an exchange."}},
   {"n": 24, "say": "Look at each top digit and the digit under it.", "ask": "Why does 579 − 236 need no exchange?", "look_for": {"right": "343. Each top digit is bigger: 9 > 6, 7 > 3, 5 > 2.", "mistake": "Writes only 343 with no reason."}}
  ]}

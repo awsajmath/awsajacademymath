@@ -2032,215 +2032,20 @@
   ]
  },
  "youdo-7": {
-  "goal": "We find: 4,800 ÷ 80.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Basic fact: 48 ÷ 8 = 6.",
-   "4,800 is 480 tens. 80 is 8 tens.",
-   "480 is 10 times as big as 48. The answer is 10 times as big too.",
-   "So 480 tens ÷ 8 tens = 60 and 4,800 ÷ 80 = 60. The 3 answers are 6, 60 and 60."
+   "240 is 24 tens.",
+   "Pick 3 tens in each box.",
+   "24 tens ÷ 3 tens = 8.",
+   "So 240 ÷ 30 = 8 boxes."
   ],
-  "why": "Tens ÷ tens tells how many groups. Check: 60 × 80 = 4,800.",
+  "why": "Tens ÷ tens gives a number of groups.",
   "say": [
-   "48 divided by 8 is 6.",
-   "480 tens divided by 8 tens.",
-   "60 groups of 80."
+   "240 is 24 tens.",
+   "240 ÷ 30 = 8 boxes"
   ],
-  "answer": "4,800 ÷ 80 = 60. (48 ÷ 8 = 6 and 480 tens ÷ 8 tens = 60.)",
-  "pic": {
-   "fp": "1idjgyg",
-   "make": [
-    [
-     "Take 48 hundred counters. That is 4,800. Make 6 rows of 8.",
-     {
-      "k": "arr",
-      "r": 6,
-      "c": 8,
-      "c1": "b"
-     }
-    ],
-    [
-     "Look at one row: 8 hundreds, 800. Exchange it for 80 tens. That makes 10 groups of 80.",
-     {
-      "+": 1,
-      "hr": [
-       0
-      ]
-     }
-    ],
-    [
-     "Every row makes 10 groups of 80. Count the groups in all 6 rows.",
-     {
-      "k": "grp",
-      "n": 6,
-      "as": "txt",
-      "t": "10 groups",
-      "names": "800"
-     }
-    ]
-   ],
-   "see": [
-    [
-     "Start with the basic fact 48 ÷ 8. Cut 48 into parts of 8. Count the parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "48",
-        "n": [
-         6,
-         8,
-         "8",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Write both numbers in tens. 4,800 is 480 tens. 80 is 8 tens.",
-     {
-      "k": "tab",
-      "head": [
-       "Number",
-       "In tens"
-      ],
-      "rows": [
-       [
-        "4,800",
-        "480 tens"
-       ],
-       [
-        "80",
-        "8 tens"
-       ]
-      ]
-     }
-    ],
-    [
-     "Cut 4,800 into parts of 800.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "4,800",
-        "n": [
-         6,
-         800,
-         "800",
-         "w"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Each 800 is 10 groups of 80. Write 10 groups under each part.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "4,800",
-        "n": [
-         6,
-         800,
-         "800",
-         "g"
-        ],
-        "under": [
-         [
-          0,
-          0,
-          "10"
-         ],
-         [
-          1,
-          1,
-          "10"
-         ],
-         [
-          2,
-          2,
-          "10"
-         ],
-         [
-          3,
-          3,
-          "10"
-         ],
-         [
-          4,
-          4,
-          "10"
-         ],
-         [
-          5,
-          5,
-          "10"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So count all the groups of 80. Write 4,800 ÷ 80.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "top": "4,800",
-         "n": [
-          6,
-          800,
-          "800",
-          "g"
-         ],
-         "under": [
-          [
-           0,
-           0,
-           "10"
-          ],
-          [
-           1,
-           1,
-           "10"
-          ],
-          [
-           2,
-           2,
-           "10"
-          ],
-          [
-           3,
-           3,
-           "10"
-          ],
-          [
-           4,
-           4,
-           "10"
-          ],
-          [
-           5,
-           5,
-           "10"
-          ]
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "480 tens ÷ 8 tens = ?"
-       ]
-      }
-     ]
-    ]
-   ]
-  }
+  "answer": "240 ÷ 30 = 8 boxes · 240 ÷ 40 = 6 boxes · 240 ÷ 60 = 4 boxes. Also 80 pens in 3 boxes, or 20 pens in 12.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["240 ÷ ? = ? boxes"]}]], "write": [{"k": "eq", "rows": ["240 ÷ ? = ? boxes"]}, {"k": "eq", "rows": ["240 ÷ ? = ? boxes"]}, {"k": "eq", "rows": ["240 ÷ ? = 8 boxes"]}, {"k": "eq", "rows": ["240 ÷ 30 = 8 boxes", "240 ÷ 40 = 6 boxes", "240 ÷ 60 = 4 boxes"]}]}
  },
  "youdo-8": {
   "goal": "We find: how many pens there are in all.",
@@ -3974,5 +3779,21 @@
    "4",
    "4,000"
   ]
+ },
+ "youdo-11": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "1,800 is 18 hundreds.",
+   "3 × 6 = 18.",
+   "3 tens × 6 tens = 18 hundreds.",
+   "So 30 × 60 = 1,800."
+  ],
+  "why": "Tens × tens makes hundreds.",
+  "say": [
+   "1,800 is 18 hundreds.",
+   "30 × 60 = 1,800"
+  ],
+  "answer": "30 × 60 = 1,800 · 20 × 90 = 1,800. Also 10 × 180.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × ? = 1,800"]}]], "write": [{"k": "eq", "rows": ["? × ? = 1,800"]}, {"k": "eq", "rows": ["? × ? = 1,800"]}, {"k": "eq", "rows": ["? × ? = 1,800"]}, {"k": "eq", "rows": ["30 × 60 = 1,800", "20 × 90 = 1,800"]}]}
  }
 }

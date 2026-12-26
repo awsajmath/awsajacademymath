@@ -1,0 +1,2947 @@
+{
+ "g1-interpret-pictograms-1-1": {
+  "y": {
+   "mode": "swap",
+   "slide": 16,
+   "p": "Pick 2 colors. The total is 7 children. Find 2 ways.",
+   "lines": [
+    "{yellow} and {green} = 7 children",
+    "{purple} and {blue} = 7 children"
+   ],
+   "draw": {
+    "pic": "Pictogram. Key: 1 smiley face = 1 child. 4 rows: yellow 6 faces, green 1 face, blue 2 faces, purple 5 faces."
+   },
+   "words": true,
+   "test": "{'yellow':6,'green':1,'blue':2,'purple':5}[v[0]]+{'yellow':6,'green':1,'blue':2,'purple':5}[v[1]]==7 and v[0]!=v[1]",
+   "find": "[(a,b) for a,b in it.combinations(['yellow','green','blue','purple'],2) if {'yellow':6,'green':1,'blue':2,'purple':5}[a]+{'yellow':6,'green':1,'blue':2,'purple':5}[b]==7]",
+   "count": 2,
+   "also": "These are the only 2 ways. The order can change.",
+   "say": "Count both rows. Look for 7.",
+   "ask": "How many children chose each color?",
+   "mistake": "Picks yellow and purple, the 2 longest rows. That is 11.",
+   "steps": [
+    "Count each row: yellow 6, green 1, blue 2, purple 5.",
+    "Look for 2 numbers that make 7.",
+    "6 + 1 = 7 and 5 + 2 = 7.",
+    "So yellow and green, or purple and blue."
+   ],
+   "why": "Each picture is 1 child, so we add the 2 rows."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 21,
+   "p": "Draw the pictogram. Red has 2 more children than blue.",
+   "lines": [
+    "red {5} children · blue {3} children"
+   ],
+   "draw": {
+    "pic": "Empty pictogram with 2 rows, red and blue. Key: 1 smiley face = 1 child. Finished: 5 faces in the red row and 3 faces in the blue row."
+   },
+   "test": "v[0]-v[1]==2 and v[1]>=0",
+   "find": "[(b+2,b) for b in range(0,9)]",
+   "also": "Check: 2 red faces have no blue partner.",
+   "say": "Draw blue first. Then red is 2 more.",
+   "ask": "How many do you want in the blue row?",
+   "mistake": "Draws 2 red faces, not 2 more than blue.",
+   "steps": [
+    "Draw 3 faces for blue.",
+    "Red is 2 more: 3 + 2 = 5.",
+    "Draw 5 faces for red.",
+    "So red has 5 children and blue has 3."
+   ],
+   "why": "Each picture is 1 child, so 2 more children is 2 more pictures."
+  }
+ },
+ "g1-interpret-pictograms-2-5-and-10": {
+  "y": {
+   "mode": "swap",
+   "slide": 16,
+   "p": "One sport has 10 more children than the other. Find 2 ways.",
+   "lines": [
+    "{football} has 10 more than {tennis}.",
+    "{rugby} has 10 more than {golf}."
+   ],
+   "draw": {
+    "pic": "Pictogram. Key: 1 big smiley face = 10 children, half a face = 5 children. 4 rows: football 3 faces, tennis 2 faces, golf 1 and a half faces, rugby 2 and a half faces."
+   },
+   "words": true,
+   "test": "{'football':30,'tennis':20,'golf':15,'rugby':25}[v[0]]-{'football':30,'tennis':20,'golf':15,'rugby':25}[v[1]]==10",
+   "find": "[(a,b) for a,b in it.permutations(['football','tennis','golf','rugby'],2) if {'football':30,'tennis':20,'golf':15,'rugby':25}[a]-{'football':30,'tennis':20,'golf':15,'rugby':25}[b]==10]",
+   "count": 2,
+   "also": "These are the only 2 ways.",
+   "say": "10 more children is 1 more whole face.",
+   "ask": "How many children is 1 whole face?",
+   "mistake": "Picks football and rugby. Football has half a face more, so 5 more.",
+   "steps": [
+    "1 face is 10 children. Half a face is 5.",
+    "Football 30, tennis 20, golf 15, rugby 25.",
+    "Look for 2 numbers that are 10 apart.",
+    "So football and tennis, or rugby and golf."
+   ],
+   "why": "1 face is 10 children, so 1 more face is 10 more children."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Draw whole balls. Ali and Sara score 12 goals in all.",
+   "lines": [
+    "Ali {8} goals + Sara {4} goals = 12 goals"
+   ],
+   "draw": {
+    "pic": "Empty pictogram with 2 rows, Ali and Sara. Key: 1 ball = 2 goals. Finished: 4 balls in the Ali row and 2 balls in the Sara row."
+   },
+   "test": "v[0]+v[1]==12 and v[0]%2==0 and min(v)>=0",
+   "find": "[(a,12-a) for a in range(0,13,2)]",
+   "also": "Any 6 balls in all is right.",
+   "say": "Each ball is 2 goals. Count in 2s.",
+   "ask": "How many balls make 12 goals?",
+   "mistake": "Draws 12 balls. That is 24 goals.",
+   "steps": [
+    "1 ball is 2 goals.",
+    "Count in 2s to 12: 2, 4, 6, 8, 10, 12. That is 6 balls.",
+    "Give 4 balls to Ali and 2 balls to Sara.",
+    "So Ali has 8 goals and Sara has 4 goals."
+   ],
+   "why": "6 balls of 2 goals make 12 goals."
+  }
+ },
+ "g1-introduce-the-multiplication-symbol": {
+  "y": {
+   "mode": "swap",
+   "slide": 16,
+   "p": "Make 3 equal groups. Write the addition and the multiplication. Find 2 ways.",
+   "lines": [
+    "{5} + {5} + {5} = {15} → 3 × {5} = {15}",
+    "{2} + {2} + {2} = {6} → 3 × {2} = {6}"
+   ],
+   "test": "v[0]==v[1]==v[2]==v[4] and v[3]==v[5]==3*v[0] and v[0]>0",
+   "find": "[(n,3*n) for n in range(1,11)]",
+   "also": "3 groups of 10 make 30. That also works.",
+   "say": "3 equal groups means the same number 3 times.",
+   "ask": "How many will you put in each group?",
+   "mistake": "Writes 3 different numbers in the addition.",
+   "steps": [
+    "Pick how many are in each group: 5.",
+    "Write 5 three times: 5 + 5 + 5 = 15.",
+    "There are 3 groups of 5: 3 × 5.",
+    "So 3 × 5 = 15."
+   ],
+   "why": "The first number counts the groups. The second counts how many in each group."
+  }
+ },
+ "g1-introduction-to-parts-and-whole": {
+  "y": {
+   "mode": "add",
+   "p": "The whole tower has 8 cubes. Color it with 2 colors. Find 2 ways.",
+   "lines": [
+    "The whole is 8. The parts are {5} and {3}.",
+    "The whole is 8. The parts are {6} and {2}."
+   ],
+   "draw": {
+    "pic": "2 towers, side by side, each with 8 white cubes. Finished: the first tower has 5 red cubes and 3 blue cubes. The second tower has 6 red cubes and 2 blue cubes."
+   },
+   "test": "v[0]+v[1]==8 and min(v)>0",
+   "find": "[(a,8-a) for a in range(1,8)]",
+   "also": "Check: the 2 parts make 8.",
+   "say": "The 2 colors are the 2 parts.",
+   "ask": "How many cubes of each color?",
+   "mistake": "Writes 8 as a part. 8 is the whole.",
+   "steps": [
+    "The whole tower is 8 cubes.",
+    "Color 5 cubes red.",
+    "Color the other 3 cubes blue.",
+    "So the parts are 5 and 3."
+   ],
+   "why": "The parts together make the whole."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 22,
+   "p": "Pick a whole thing. Draw it. Write 2 of its parts.",
+   "lines": [
+    "The whole is a {tree}.",
+    "The parts are {leaf} and {branch}."
+   ],
+   "draw": {
+    "blank": 1
+   },
+   "words": true,
+   "open": "The drawing is 1 whole thing. Both words name something that belongs to it.",
+   "also": "A bird works too: wing and leg are parts.",
+   "say": "A part belongs to the whole thing.",
+   "ask": "What can you see on it?",
+   "mistake": "Writes a thing next to it, like the sun, not a part.",
+   "steps": [
+    "Pick a whole thing: a tree.",
+    "Draw the tree.",
+    "A leaf and a branch belong to the tree.",
+    "So leaf and branch are 2 parts."
+   ],
+   "why": "Parts belong to the whole."
+  }
+ },
+ "g1-language-of-position": {
+  "y": {
+   "mode": "swap",
+   "slide": 18,
+   "p": "Color the cubes red, blue and green. Red is below blue. Find 3 ways.",
+   "draw": {
+    "pic": "3 towers, side by side, each with 3 white cubes. Finished, from top to bottom: first tower blue, red, green. Second tower blue, green, red. Third tower green, blue, red."
+   },
+   "find": "[t for t in it.permutations(['red','blue','green']) if t.index('red')>t.index('blue')]",
+   "count": 3,
+   "also": "Red can be just below blue, or lower down.",
+   "say": "Put blue above red. Then find a place for green.",
+   "ask": "Which color must be higher, red or blue?",
+   "mistake": "Colors red above blue.",
+   "steps": [
+    "Red is below blue, so blue is higher.",
+    "Green can go at the bottom: blue, red, green.",
+    "Green can go in the middle: blue, green, red.",
+    "So the last way is green on top: green, blue, red."
+   ],
+   "why": "Green can go in 3 places, and red is still below blue."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "Look at the row. Make the sentence true. Find 3 ways.",
+   "lines": [
+    "The {ball} is between the {cat} and the {car}.",
+    "The {car} is between the {ball} and the {apple}.",
+    "The {ball} is between the {cat} and the {apple}."
+   ],
+   "draw": {
+    "pic": "4 things in a row, from left to right: cat, ball, car, apple. Each has its name under it."
+   },
+   "words": true,
+   "test": "min({'cat':1,'ball':2,'car':3,'apple':4}[v[1]],{'cat':1,'ball':2,'car':3,'apple':4}[v[2]])<{'cat':1,'ball':2,'car':3,'apple':4}[v[0]]<max({'cat':1,'ball':2,'car':3,'apple':4}[v[1]],{'cat':1,'ball':2,'car':3,'apple':4}[v[2]])",
+   "find": "[(b,a,c) for a,b,c in it.combinations(['cat','ball','car','apple'],3)]",
+   "count": 4,
+   "also": "The car is between the cat and the apple too.",
+   "say": "Between means one thing on each side.",
+   "ask": "What is on the left? What is on the right?",
+   "mistake": "Picks the cat or the apple for the middle. They are at the ends.",
+   "steps": [
+    "Pick a thing that is not at the end: the ball.",
+    "Look left of the ball: the cat.",
+    "Look right of the ball: the car.",
+    "So the ball is between the cat and the car."
+   ],
+   "why": "A thing is between when there is one on its left and one on its right."
+  }
+ },
+ "g1-lines-of-symmetry-on-shapes": {
+  "y": {
+   "mode": "swap",
+   "slide": 18,
+   "p": "Color 4 squares. Both sides must match when you fold. Find 2 ways.",
+   "draw": {
+    "pic": "2 grids, side by side. Each grid is 4 squares wide and 3 squares tall, with a red dashed vertical line down the middle. Finished: in the first grid the 4 squares in the top row are colored. In the second grid the 2 squares next to the line on each side are colored in the top 2 rows, so they make a 2 by 2 square."
+   },
+   "open": "4 squares are colored. Each colored square has a match the same distance from the line, in the same row. The 2 ways are different.",
+   "also": "Check: 2 squares on each side, in matching places.",
+   "say": "Color 1 on the left. Color its match on the right.",
+   "ask": "Where will this square land when you fold?",
+   "mistake": "Colors 2 on each side, but not in matching places.",
+   "steps": [
+    "Color 2 squares left of the line.",
+    "Think: where do they land when I fold?",
+    "Color those 2 squares on the right.",
+    "So there are 4 squares and both sides match."
+   ],
+   "why": "On a line of symmetry, the 2 sides match when you fold."
+  }
+ },
+ "g1-make-a-pound": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "Make QR 1. Write how many of each coin. Find 3 ways.",
+   "lines": [
+    "{2} of 50 dh · {0} of 25 dh · {0} of 10 dh",
+    "{1} of 50 dh · {2} of 25 dh · {0} of 10 dh",
+    "{1} of 50 dh · {0} of 25 dh · {5} of 10 dh"
+   ],
+   "test": "50*v[0]+25*v[1]+10*v[2]==100 and min(v)>=0",
+   "find": "[(a,b,c) for a in range(3) for b in range(5) for c in range(11) if 50*a+25*b+10*c==100]",
+   "count": 6,
+   "also": "4 of 25 dh works. 0 means none of that coin.",
+   "say": "QR 1 is 100 dh. Count up to 100.",
+   "ask": "What is left to make 100 dh?",
+   "mistake": "Makes 1 dh or 10 dh, not 100 dh.",
+   "steps": [
+    "QR 1 is 100 dh.",
+    "Start with one 50 dh coin. 50 dh more is needed.",
+    "Two 25 dh coins make 50 dh.",
+    "So 50 dh, 25 dh and 25 dh make QR 1."
+   ],
+   "why": "Different coins can make the same 100 dh."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 25,
+   "p": "Ali needs less than 10 dh more to make QR 1. Find 3 ways.",
+   "lines": [
+    "{95} dh + {5} dh = 100 dh",
+    "{92} dh + {8} dh = 100 dh",
+    "{99} dh + {1} dh = 100 dh"
+   ],
+   "test": "v[0]+v[1]==100 and 0<v[1]<10",
+   "find": "[(100-a,a) for a in range(1,10)]",
+   "count": 9,
+   "also": "Check: the first number is from 91 to 99.",
+   "say": "Less than 10 more, so start close to 100.",
+   "ask": "How far is it from your number to 100?",
+   "mistake": "Starts at 60 dh. Then Ali needs 40 dh more.",
+   "steps": [
+    "QR 1 is 100 dh.",
+    "Ali needs less than 10 dh more. Pick 5 dh.",
+    "5 less than 100 is 95.",
+    "So 95 dh + 5 dh = 100 dh."
+   ],
+   "why": "QR 1 is the same as 100 dh."
+  }
+ },
+ "g1-make-equal-groups": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "Ring the counters in equal groups. Find 2 ways.",
+   "lines": [
+    "There are {4} equal groups of {3}.",
+    "There are {2} equal groups of {6}."
+   ],
+   "draw": {
+    "pic": "2 boxes, side by side, each with the same 12 counters in 3 rows of 4. Finished: in the first box there are 4 rings, one around each column of 3. In the second box there are 2 rings with 6 counters in each."
+   },
+   "test": "v[0]*v[1]==12 and v[0]>1",
+   "find": "[(a,12//a) for a in range(2,13) if 12%a==0]",
+   "also": "3 groups of 4 and 6 groups of 2 also work.",
+   "say": "Equal groups have the same number. Use all 12.",
+   "ask": "Does every ring have the same number?",
+   "mistake": "Leaves some counters with no ring.",
+   "steps": [
+    "Count the counters: 12.",
+    "Ring 3 counters. Ring 3 more each time.",
+    "There are 4 rings and none are left.",
+    "So there are 4 equal groups of 3."
+   ],
+   "why": "Every group has the same number, and no counters are left."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Use 2 cards. Draw the equal groups.",
+   "lines": [
+    "There are {3} equal groups of {5}."
+   ],
+   "draw": {
+    "cards": [
+     "2",
+     "3",
+     "5"
+    ]
+   },
+   "test": "v[0]!=v[1] and set(v)<=set([2,3,5])",
+   "find": "list(it.permutations([2,3,5],2))",
+   "count": 6,
+   "also": "There are 6 answers. 5 groups of 3 also works.",
+   "say": "First card: groups. Second card: how many in each.",
+   "ask": "Which card tells how many groups?",
+   "mistake": "Draws 5 groups of 3 for 3 groups of 5.",
+   "steps": [
+    "Pick 3 for the groups. Draw 3 circles.",
+    "Pick 5 for each group.",
+    "Draw 5 dots in every circle.",
+    "So there are 3 equal groups of 5."
+   ],
+   "why": "Equal groups all have the same number in them."
+  }
+ },
+ "g1-make-equal-groups-grouping": {
+  "y": {
+   "mode": "add",
+   "p": "Make equal groups from 20 counters. No counters are left. Find all the ways.",
+   "lines": [
+    "20 ÷ {2} = {10}",
+    "20 ÷ {5} = {4}",
+    "20 ÷ {10} = {2}"
+   ],
+   "draw": {
+    "cards": [
+     "2",
+     "3",
+     "5",
+     "10"
+    ]
+   },
+   "test": "v[0]*v[1]==20 and v[0] in [2,3,5,10]",
+   "find": "[(a,20//a) for a in [2,3,5,10] if 20%a==0]",
+   "count": 3,
+   "also": "Card 3 does not work. 2 counters are left.",
+   "say": "The card is the number in each group.",
+   "ask": "Are any counters left?",
+   "mistake": "Uses 3, but 2 counters are left.",
+   "steps": [
+    "The card tells how many in each group.",
+    "Try 2: there are 10 groups and none left.",
+    "Try 3: 2 counters are left. It does not work.",
+    "So use 2, 5 or 10. 20 ÷ 5 = 4 and 20 ÷ 10 = 2."
+   ],
+   "why": "Division tells how many equal groups we can make."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "Noor makes towers of 5. No cubes are left. How many cubes? Find 3 ways.",
+   "lines": [
+    "{15} ÷ 5 = {3} towers",
+    "{25} ÷ 5 = {5} towers",
+    "{10} ÷ 5 = {2} towers"
+   ],
+   "test": "v[0]==5*v[1] and v[1]>0",
+   "find": "[(5*n,n) for n in range(1,11)]",
+   "also": "Any number we say when we count in 5s works.",
+   "say": "Count in 5s: 5 cubes for each tower.",
+   "ask": "How many cubes are in 2 towers?",
+   "mistake": "Picks 12 cubes. Then 2 cubes are left.",
+   "steps": [
+    "Each tower has 5 cubes.",
+    "Think of 3 towers. Count in 5s: 5, 10, 15.",
+    "That is 15 cubes and none are left.",
+    "So 15 ÷ 5 = 3 towers."
+   ],
+   "why": "The cubes are made of equal groups of 5."
+  }
+ },
+ "g1-make-equal-groups-sharing": {
+  "y": {
+   "mode": "swap",
+   "slide": 18,
+   "p": "Share 12 dates equally. Pick how many plates. Find 3 ways.",
+   "lines": [
+    "12 ÷ {3} = {4} on each plate",
+    "12 ÷ {2} = {6} on each plate",
+    "12 ÷ {6} = {2} on each plate"
+   ],
+   "test": "v[0]*v[1]==12 and v[0]>1",
+   "find": "[(a,12//a) for a in range(2,13) if 12%a==0]",
+   "also": "4 plates of 3 and 12 plates of 1 also work.",
+   "say": "Put 1 date on each plate. Go around again.",
+   "ask": "Does every plate have the same number?",
+   "mistake": "Picks 5 plates. Then 2 dates are left.",
+   "steps": [
+    "Pick 3 plates.",
+    "Put 1 date on each plate. Go around until none are left.",
+    "There are 4 dates on each plate.",
+    "So 12 ÷ 3 = 4."
+   ],
+   "why": "Sharing equally puts the same number on every plate."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 23,
+   "p": "Which cards can you share into 3 equal groups? Find all.",
+   "lines": [
+    "{9} ÷ 3 = {3}",
+    "{12} ÷ 3 = {4}",
+    "{15} ÷ 3 = {5}"
+   ],
+   "draw": {
+    "cards": [
+     "9",
+     "10",
+     "12",
+     "14",
+     "15"
+    ]
+   },
+   "test": "v[0]==3*v[1] and v[0] in [9,10,12,14,15]",
+   "find": "[n for n in [9,10,12,14,15] if n%3==0]",
+   "count": 3,
+   "also": "10 and 14 do not work. Some are left.",
+   "say": "Share 1 to each group. Are any left?",
+   "ask": "Is each group the same?",
+   "mistake": "Uses 10. The groups have 3, 3 and 4.",
+   "steps": [
+    "Use counters. Share 9 into 3 groups: 3 in each.",
+    "Share 10: 1 is left. It does not work.",
+    "Share 12: 4 in each. Share 15: 5 in each.",
+    "So 9, 12 and 15 work."
+   ],
+   "why": "Equal groups have the same number, with none left."
+  }
+ },
+ "g1-make-patterns-with-2d-and-3d-shapes": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 6 shapes. Use circles and squares. Make a pattern. The 5th shape is a square.",
+   "draw": {
+    "pic": "A row of 6 empty boxes, numbered 1 to 6. Finished: square, circle, square, circle, square, circle."
+   },
+   "open": "There is a repeating part of 2 or 3 shapes, it uses both shapes, and box 5 has a square.",
+   "note": "Slide 16 is the only problem that finds the 10th shape, like Exit question 2.",
+   "also": "Circle, square, circle, square does not work. The 5th is a circle.",
+   "say": "Plan the repeating part first. Check box 5.",
+   "ask": "What is in box 5?",
+   "mistake": "Starts with a circle, so the 5th shape is a circle.",
+   "steps": [
+    "Pick a repeating part: square, circle.",
+    "Draw it again and again: 6 shapes.",
+    "Look at box 5. It is a square.",
+    "So the pattern works."
+   ],
+   "why": "The repeating part tells us every shape in the pattern."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 23,
+   "p": "The repeating part has 2 cubes and 1 cone. Find 3 different repeating parts.",
+   "lines": [
+    "{cube}, {cube}, {cone}",
+    "{cube}, {cone}, {cube}",
+    "{cone}, {cube}, {cube}"
+   ],
+   "words": true,
+   "test": "sorted(v)==['cone','cube','cube']",
+   "find": "set(it.permutations(['cube','cube','cone']))",
+   "count": 3,
+   "also": "There are only 3 ways. The cone moves.",
+   "say": "Move the cone to a new place each time.",
+   "ask": "Where can the cone go?",
+   "mistake": "Uses 2 cones and 1 cube.",
+   "steps": [
+    "There are 3 places in the repeating part.",
+    "Put the cone last: cube, cube, cone.",
+    "Put the cone in the middle: cube, cone, cube.",
+    "So the last way has the cone first: cone, cube, cube."
+   ],
+   "why": "The order of the shapes makes a new repeating part."
+  }
+ },
+ "g1-make-tally-charts": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "A tally has 2 gates and some more marks. Find all the numbers.",
+   "lines": [
+    "{11}, {12}, {13}, {14}"
+   ],
+   "test": "sorted(v)==[11,12,13,14]",
+   "find": "[n for n in range(1,31) if n//5==2 and n%5>0]",
+   "count": 4,
+   "also": "4 numbers. 5 more marks make a new gate: 15.",
+   "say": "Each gate is 5. Then count the extra marks.",
+   "ask": "How many are in 2 gates?",
+   "mistake": "Writes 15. That is 3 gates.",
+   "steps": [
+    "1 gate is 5, so 2 gates are 10.",
+    "Add 1, 2, 3 or 4 more marks.",
+    "5 more marks make another gate, so stop at 4.",
+    "So the numbers are 11, 12, 13 and 14."
+   ],
+   "why": "Every 5 marks make a gate, so 1 to 4 marks can be left."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Make the tally chart. The total is 12. Red has more than blue.",
+   "lines": [
+    "red {7} + blue {5} = 12"
+   ],
+   "draw": {
+    "pic": "Empty tally chart. Heads: Color, Tally, Total. 2 rows: red and blue. Finished: red has 1 gate and 2 marks, total 7. Blue has 1 gate, total 5."
+   },
+   "test": "v[0]+v[1]==12 and v[0]>v[1]>=0",
+   "find": "[(a,12-a) for a in range(7,13)]",
+   "also": "Red can be any number from 7 to 12.",
+   "say": "Draw a gate for every 5.",
+   "ask": "Which color needs more marks?",
+   "mistake": "Draws 6 and 6. Then red does not have more.",
+   "steps": [
+    "Pick 2 numbers that make 12: 7 and 5.",
+    "Red has more, so red is 7.",
+    "Draw 1 gate and 2 marks for red. Draw 1 gate for blue.",
+    "So red is 7 and blue is 5."
+   ],
+   "why": "The marks for red and blue together make the total."
+  }
+ },
+ "g1-make-the-same-amount-us-dollars-cents": {
+  "y": {
+   "mode": "swap",
+   "slide": 16,
+   "p": "Make 35 dh in 3 ways. Use 25 dh, 10 dh and 5 dh coins.",
+   "lines": [
+    "{25 + 10} = 35 dh",
+    "{25 + 5 + 5} = 35 dh",
+    "{10 + 10 + 10 + 5} = 35 dh"
+   ],
+   "words": true,
+   "test": "sum([int(x) for x in v[0].split(' + ')])==35 and set([int(x) for x in v[0].split(' + ')])<=set([25,10,5])",
+   "find": "[(a,b,c) for a in range(2) for b in range(4) for c in range(8) if 25*a+10*b+5*c==35]",
+   "count": 6,
+   "also": "You do not have to use every kind of coin.",
+   "say": "Different coins can make the same amount.",
+   "ask": "Which coins make the same as 10 dh?",
+   "mistake": "Writes the same coins in a new order.",
+   "steps": [
+    "Start with 25 dh. 10 more is needed.",
+    "One 10 dh coin makes 35 dh: 25 + 10.",
+    "Two 5 dh coins are the same as 10 dh.",
+    "So 25 + 5 + 5 also makes 35 dh."
+   ],
+   "why": "2 coins of 5 dh are worth the same as 1 coin of 10 dh."
+  }
+ },
+ "g1-measure-in-centimetres": {
+  "y": {
+   "mode": "swap",
+   "slide": 21,
+   "p": "Draw a line 5 cubes long. Do not start at cube 1. Find 2 ways.",
+   "lines": [
+    "My line starts at cube {2} and ends at cube {6}.",
+    "My line starts at cube {4} and ends at cube {8}."
+   ],
+   "draw": {
+    "pic": "2 rows of 10 cubes, one above the other, the cubes numbered 1 to 10. There is space to draw over each row. Finished: a line over cubes 2 to 6 in the first row, and a line over cubes 4 to 8 in the second row."
+   },
+   "test": "v[1]-v[0]==4 and v[0]>=2 and v[1]<=10",
+   "find": "[(a,a+4) for a in range(2,7)]",
+   "count": 5,
+   "also": "Count the cubes under the line: 5.",
+   "say": "The length is how many cubes are under the line.",
+   "ask": "How many cubes are under your line?",
+   "mistake": "Ends the line at cube 5, but it did not start at cube 1.",
+   "steps": [
+    "Start at cube 2.",
+    "Count 5 cubes: 2, 3, 4, 5, 6.",
+    "Draw the line over these 5 cubes.",
+    "So it starts at cube 2 and ends at cube 6."
+   ],
+   "why": "We count only the cubes under the line."
+  }
+ },
+ "g1-measure-in-grams": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "Put 2 weights on the scale. Find all the masses.",
+   "lines": [
+    "{10} g + {20} g = {30} g",
+    "{10} g + {50} g = {60} g",
+    "{20} g + {50} g = {70} g"
+   ],
+   "draw": {
+    "cards": [
+     "10 g",
+     "20 g",
+     "50 g"
+    ]
+   },
+   "test": "v[0]+v[1]==v[2] and v[0]!=v[1] and set(v[:2])<=set([10,20,50])",
+   "find": "[a+b for a,b in it.combinations([10,20,50],2)]",
+   "count": 3,
+   "also": "There are 3 masses: 30 g, 60 g and 70 g.",
+   "say": "Use 10 with 20, then 10 with 50.",
+   "ask": "Which 2 weights did you not try yet?",
+   "mistake": "Uses all 3 weights together.",
+   "steps": [
+    "Pick 10 g and 20 g: 30 g.",
+    "Pick 10 g and 50 g: 60 g.",
+    "Pick 20 g and 50 g: 70 g.",
+    "So the masses are 30 g, 60 g and 70 g."
+   ],
+   "why": "The mass is the 2 weights added together."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Draw the 2 arrows. A is lighter than B. Both are more than 50 g.",
+   "lines": [
+    "A is {60} g. B is {80} g."
+   ],
+   "draw": {
+    "pic": "2 round scales, A and B. Each goes from 0 to 90 g with a number at every 10, and has no arrow. Finished: the arrow on A points to 60 and the arrow on B points to 80."
+   },
+   "test": "50<v[0]<v[1]<=90",
+   "find": "[(a,b) for a in range(55,91,5) for b in range(55,91,5) if a<b]",
+   "also": "Check: B is the greater number. Both are past 50.",
+   "say": "Lighter means fewer grams.",
+   "ask": "Which one has fewer grams, A or B?",
+   "mistake": "Makes A more than B.",
+   "steps": [
+    "Both are more than 50 g.",
+    "Pick 60 g for A.",
+    "A is lighter, so B is more. Pick 80 g.",
+    "So A is 60 g and B is 80 g."
+   ],
+   "why": "The lighter thing has the smaller number of grams."
+  }
+ },
+ "g1-measure-in-kilograms": {
+  "e": {
+   "mode": "add",
+   "p": "A dog and a cat are 12 kg in all. The dog is heavier. Find 2 ways.",
+   "lines": [
+    "dog {8} kg + cat {4} kg = 12 kg",
+    "dog {9} kg + cat {3} kg = 12 kg"
+   ],
+   "test": "v[0]+v[1]==12 and v[0]>v[1]>0",
+   "find": "[(a,12-a) for a in range(7,12)]",
+   "also": "The dog can be 7, 8, 9, 10 or 11 kg.",
+   "say": "Heavier means more kilograms.",
+   "ask": "Which animal has more kilograms?",
+   "mistake": "Writes 6 kg and 6 kg. Then the dog is not heavier.",
+   "steps": [
+    "The 2 masses make 12 kg.",
+    "Pick 4 kg for the cat.",
+    "12 is 4 and 8, so the dog is 8 kg.",
+    "So the dog is 8 kg and the cat is 4 kg."
+   ],
+   "why": "We add the 2 masses to find the mass in all."
+  }
+ },
+ "g1-measure-in-litres": {
+  "y": {
+   "mode": "swap",
+   "slide": 18,
+   "p": "Shade some water in both buckets. The total is 10 L.",
+   "lines": [
+    "A {6} L + B {4} L = 10 L"
+   ],
+   "draw": {
+    "pic": "2 empty buckets, A and B, the same size. Each has lines for 2 L, 4 L, 6 L, 8 L and 10 L. Finished: A is shaded up to the 6 L line and B is shaded up to the 4 L line."
+   },
+   "test": "v[0]+v[1]==10 and min(v)>0",
+   "find": "[(a,10-a) for a in range(1,10)]",
+   "also": "Any 2 amounts that make 10 L are right.",
+   "say": "Each line is 2 L. Read both buckets.",
+   "ask": "How much more do you need to make 10 L?",
+   "mistake": "Counts each line as 1 L.",
+   "steps": [
+    "Each line is 2 L.",
+    "Shade A up to 6 L.",
+    "6 and 4 make 10, so B needs 4 L.",
+    "So A is 6 L and B is 4 L."
+   ],
+   "why": "The 2 volumes together make the total."
+  },
+  "e": {
+   "mode": "add",
+   "p": "The water is halfway between 2 lines. How much could it be? Find 3 answers.",
+   "lines": [
+    "{3} L",
+    "{5} L",
+    "{9} L"
+   ],
+   "draw": {
+    "pic": "1 empty bucket with lines for 2 L, 4 L, 6 L, 8 L and 10 L. The answers are written next to it."
+   },
+   "test": "v[0] in [1,3,5,7,9]",
+   "find": "[1,3,5,7,9]",
+   "count": 5,
+   "also": "7 L also works. 1 L works too.",
+   "say": "Halfway is the number in the middle.",
+   "ask": "Which number is between 2 and 4?",
+   "mistake": "Writes 4 L. That is on a line.",
+   "steps": [
+    "The lines are 2, 4, 6, 8 and 10.",
+    "Halfway between 2 and 4 is 3.",
+    "Halfway between 4 and 6 is 5.",
+    "So the water could be 3 L or 5 L. 9 L also works."
+   ],
+   "why": "Each line is 2 L, so halfway is 1 L more than a line."
+  }
+ },
+ "g1-measure-in-metres": {
+  "y": {
+   "mode": "swap",
+   "slide": 19,
+   "p": "Cut the 6 m rope on a mark. How long are the 2 parts? Find 3 ways.",
+   "lines": [
+    "{4} m and {2} m",
+    "{1} m and {5} m",
+    "{3} m and {3} m"
+   ],
+   "draw": {
+    "pic": "A straight rope above a line with marks from 0 m to 6 m, 1 m apart. The rope starts at 0 m and ends at 6 m."
+   },
+   "test": "v[0]+v[1]==6 and min(v)>0",
+   "find": "[(a,6-a) for a in range(1,6)]",
+   "also": "Check: the 2 parts make 6 m.",
+   "say": "Count the meters on each side of the cut.",
+   "ask": "How many meters are left after the cut?",
+   "mistake": "Writes 4 m and 6 m. 6 m is the whole rope.",
+   "steps": [
+    "The rope is 6 m long.",
+    "Cut it on the 4 m mark. The first part is 4 m.",
+    "Count the meters from 4 to 6: 2 m.",
+    "So the parts are 4 m and 2 m."
+   ],
+   "why": "The 2 parts together are as long as the whole rope."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Find 2 things taller than 1 m and 2 things shorter than 1 m.",
+   "lines": [
+    "taller than 1 m: {door} and {date palm}",
+    "shorter than 1 m: {chair} and {school bag}"
+   ],
+   "words": true,
+   "open": "Hold a meter stick next to each thing. The first 2 are taller than 1 m. The last 2 are shorter.",
+   "also": "Check each thing next to a meter stick.",
+   "say": "Put the meter stick next to the thing.",
+   "ask": "Is it above the top of the meter stick?",
+   "mistake": "Looks from far away and does not use the meter stick.",
+   "steps": [
+    "Stand the meter stick on the floor.",
+    "A door is above the top, so it is taller.",
+    "A chair is below the top, so it is shorter.",
+    "So find 1 more thing for each line."
+   ],
+   "why": "A meter stick is 1 m, so we can compare things with it."
+  }
+ },
+ "g1-measure-in-millilitres": {
+  "y": {
+   "mode": "swap",
+   "slide": 19,
+   "p": "The water is more than 40 mL and less than 60 mL. Draw 2 different amounts.",
+   "lines": [
+    "A {45} mL · B {50} mL"
+   ],
+   "draw": {
+    "pic": "2 empty beakers, A and B, the same size. Each has a mark at every 10 mL from 0 to 100 mL, with the numbers 20, 40, 60, 80 and 100. Finished: water up to 45 mL in A and up to 50 mL in B."
+   },
+   "test": "40<v[0]<60 and 40<v[1]<60 and v[0]!=v[1]",
+   "find": "[45,50,55]",
+   "also": "55 mL also works. The water is between 40 and 60.",
+   "say": "Find 40 and 60 first. Stay between them.",
+   "ask": "Where is 50 mL?",
+   "mistake": "Draws the water on 40 or on 60.",
+   "steps": [
+    "Find 40 and 60 on the beaker.",
+    "The mark in the middle is 50.",
+    "Halfway between 40 and 50 is 45.",
+    "So 45 mL and 50 mL are both right."
+   ],
+   "why": "There are many amounts between 2 marks."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Draw water in A, B and C. A has the least. C has the most.",
+   "lines": [
+    "A {20} mL · B {45} mL · C {80} mL"
+   ],
+   "draw": {
+    "pic": "3 empty beakers, A, B and C, the same size. Each has a mark at every 10 mL from 0 to 100 mL, with the numbers 20, 40, 60, 80 and 100. Finished: water up to 20 mL in A, up to 45 mL in B and up to 80 mL in C."
+   },
+   "test": "0<v[0]<v[1]<v[2]<=100",
+   "find": "[(a,b,c) for a,b,c in it.combinations(range(10,101,10),3)]",
+   "also": "Check: the numbers get bigger from A to C.",
+   "say": "Least is the lowest water. Most is the highest.",
+   "ask": "Which beaker has the lowest water?",
+   "mistake": "Gives A the most water.",
+   "steps": [
+    "A has the least. Pick 20 mL.",
+    "C has the most. Pick 80 mL.",
+    "B is between them. Pick 45 mL.",
+    "So A is 20 mL, B is 45 mL and C is 80 mL."
+   ],
+   "why": "Higher water in the same beaker is more mL."
+  }
+ },
+ "g1-minutes-in-an-hour": {
+  "y": {
+   "mode": "swap",
+   "slide": 21,
+   "p": "Omar reads and draws for 1 hour in all. How many minutes for each?",
+   "lines": [
+    "read {40} minutes + draw {20} minutes = 1 hour"
+   ],
+   "test": "v[0]+v[1]==60 and min(v)>0",
+   "find": "[(a,60-a) for a in range(5,60,5)]",
+   "also": "Check: the 2 numbers make 60 minutes.",
+   "say": "1 hour is 60 minutes.",
+   "ask": "How many minutes are in 1 hour?",
+   "mistake": "Makes 100 minutes, not 60 minutes.",
+   "steps": [
+    "1 hour is 60 minutes.",
+    "Pick 40 minutes to read.",
+    "60 − 40 = 20 minutes are left to draw.",
+    "So Omar reads for 40 minutes and draws for 20 minutes."
+   ],
+   "why": "60 minutes is the same as 1 hour.",
+   "one_line": true
+  },
+  "e": {
+   "mode": "add",
+   "p": "Sara plays for more than 1 hour and less than 90 minutes. Find 3 times.",
+   "lines": [
+    "1 hour and {10} minutes = {70} minutes",
+    "1 hour and {15} minutes = {75} minutes",
+    "1 hour and {25} minutes = {85} minutes"
+   ],
+   "test": "v[1]==60+v[0] and 60<v[1]<90",
+   "find": "[(m,60+m) for m in range(1,30)]",
+   "also": "The first number can be any number from 1 to 29.",
+   "say": "Start at 60. Add the extra minutes.",
+   "ask": "How many minutes is 1 hour?",
+   "mistake": "Writes 1 hour and 40 minutes. That is 100 minutes.",
+   "steps": [
+    "1 hour is 60 minutes.",
+    "Add some minutes: 60 + 10 = 70.",
+    "70 is more than 60 and less than 90.",
+    "So 1 hour and 10 minutes works."
+   ],
+   "why": "1 hour is 60 minutes, so we add the extra minutes to 60."
+  }
+ },
+ "g1-missing-number-problems": {
+  "y": {
+   "mode": "add",
+   "p": "Make both sides the same. Find 3 ways.",
+   "lines": [
+    "20 + 8 = {25} + {3}",
+    "20 + 8 = {22} + {6}",
+    "20 + 8 = {21} + {7}"
+   ],
+   "test": "v[0]+v[1]==28 and min(v)>=0",
+   "find": "[(a,28-a) for a in range(0,29)]",
+   "also": "Check: the 2 numbers make 28.",
+   "say": "Find 20 + 8 first. The other side is the same.",
+   "ask": "What is 20 + 8?",
+   "mistake": "Writes 28 in the first box and then adds more.",
+   "steps": [
+    "20 + 8 = 28.",
+    "Start with 25. It is 5 more than 20.",
+    "The other number must be 5 less than 8: 3.",
+    "So 20 + 8 = 25 + 3."
+   ],
+   "why": "The equal sign means both sides have the same total."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 22,
+   "p": "Use 2 cards each time. Make both sides the same. Find 2 ways.",
+   "lines": [
+    "45 − {8} = 40 − {3}",
+    "45 − {9} = 40 − {4}"
+   ],
+   "draw": {
+    "cards": [
+     "3",
+     "4",
+     "6",
+     "8",
+     "9"
+    ]
+   },
+   "test": "45-v[0]==40-v[1] and v[0]!=v[1] and set(v)<=set([3,4,6,8,9])",
+   "find": "[(a,b) for a,b in it.permutations([3,4,6,8,9],2) if 45-a==40-b]",
+   "count": 2,
+   "also": "Card 6 does not fit. There are only 2 ways.",
+   "say": "45 is 5 more than 40. Take away 5 more.",
+   "ask": "How much more is 45 than 40?",
+   "mistake": "Uses 3 on both sides. 42 and 37 are not the same.",
+   "steps": [
+    "45 is 5 more than 40.",
+    "So take away 5 more from 45.",
+    "8 is 5 more than 3. 9 is 5 more than 4.",
+    "So 45 − 8 = 40 − 3 and 45 − 9 = 40 − 4."
+   ],
+   "why": "When we start with 5 more and take away 5 more, the answer is the same."
+  }
+ },
+ "g1-mixed-addition-and-subtraction": {
+  "y": {
+   "mode": "swap",
+   "slide": 16,
+   "p": "Make 50. Add one time. Subtract one time.",
+   "lines": [
+    "{38} + {12} = 50",
+    "{64} − {14} = 50"
+   ],
+   "test": "(v[0]+v[1]==50 or v[0]-v[1]==50) and v[1]>0",
+   "find": "[(a,\"+\",50-a) for a in range(1,50)]+[(a,\"-\",a-50) for a in range(51,100)]",
+   "also": "Check with base 10. Both answers are 50.",
+   "say": "Start below 50 to add. Start above 50 to subtract.",
+   "ask": "Will you start above or below 50?",
+   "mistake": "Starts above 50 and adds.",
+   "steps": [
+    "To add, start below 50: 38.",
+    "38 + 2 = 40, and 40 + 10 = 50. That is 12 more.",
+    "To subtract, start above 50: 64 − 14 = 50.",
+    "So 38 + 12 = 50 and 64 − 14 = 50."
+   ],
+   "why": "Adding goes up to 50. Subtracting goes down to 50."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 22,
+   "p": "Ali has 42 pens. Mona has 15 more or 15 fewer. Find both answers.",
+   "lines": [
+    "more: 42 {+} 15 = {57} pens",
+    "fewer: 42 {−} 15 = {27} pens"
+   ],
+   "test": "(v[0]=='+' and v[1]==57) or (v[0]=='-' and v[1]==27)",
+   "find": "[42+15,42-15]",
+   "count": 2,
+   "also": "There are only 2 answers: 57 and 27.",
+   "say": "More: add. Fewer: subtract.",
+   "ask": "Will the number go up or down?",
+   "mistake": "Adds both times.",
+   "steps": [
+    "15 more: add. 42 + 15 = 57.",
+    "15 fewer: subtract. 42 − 15.",
+    "Exchange 1 ten: 12 − 5 = 7 and 30 − 10 = 20.",
+    "So Mona has 57 pens or 27 pens."
+   ],
+   "why": "More means add and fewer means subtract."
+  }
+ },
+ "g1-non-unit-fractions": {
+  "y": {
+   "mode": "add",
+   "p": "Use 2 cards. Make a non-unit fraction less than 1 whole. Find 3 ways.",
+   "lines": [
+    "[{2}/{3}]",
+    "[{3}/{4}]",
+    "[{2}/{4}]"
+   ],
+   "draw": {
+    "cards": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "test": "1<v[0]<v[1]<=4",
+   "find": "[(a,b) for a,b in it.permutations([1,2,3,4],2) if 1<a<b]",
+   "count": 3,
+   "also": "There are 3 ways. Card 1 does not fit on top.",
+   "say": "The top number is more than 1.",
+   "ask": "Which number tells the equal parts?",
+   "mistake": "Puts 1 on top. That is a unit fraction.",
+   "steps": [
+    "A non-unit fraction has more than 1 on top.",
+    "Try 2 on top. The bottom is bigger: 3 or 4.",
+    "Try 3 on top. The bottom is 4.",
+    "So the fractions are 2 thirds, 2 fourths and 3 fourths."
+   ],
+   "why": "The top number counts the shaded parts. In a non-unit fraction it is more than 1."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 26,
+   "p": "Draw a shape with equal parts. Shade more than 1 part. Write the fraction.",
+   "lines": [
+    "[{3}/{5}]"
+   ],
+   "draw": {
+    "pic": "An empty space to draw in. Finished: a bar with 5 equal parts. 3 of the parts are shaded."
+   },
+   "test": "1<v[0]<=v[1]",
+   "find": "[(a,b) for b in range(2,9) for a in range(2,b+1)]",
+   "also": "Check: equal parts, and the top number is more than 1.",
+   "say": "Count the shaded parts. Then count all the parts.",
+   "ask": "How many equal parts are there?",
+   "mistake": "Writes the parts not shaded on the bottom.",
+   "steps": [
+    "Draw a bar with 5 equal parts.",
+    "Shade 3 parts.",
+    "3 is the top number. 5 is the bottom number.",
+    "So 3 fifths is shaded."
+   ],
+   "why": "The bottom number is all the equal parts. The top number is the shaded parts."
+  }
+ },
+ "g1-numbers-to-20": {
+  "y": {
+   "mode": "add",
+   "p": "Draw some more counters in the second ten frame. Write the number.",
+   "lines": [
+    "10 + {4} = {14}"
+   ],
+   "draw": {
+    "tenframe": 2,
+    "fill": [
+     10,
+     4
+    ]
+   },
+   "test": "v[1]==10+v[0] and 1<=v[0]<=10",
+   "find": "[10+n for n in range(1,11)]",
+   "also": "You can draw 1 to 10 counters.",
+   "say": "The first frame is full. That is 10.",
+   "ask": "How many are in the second frame?",
+   "mistake": "Counts only the second frame.",
+   "steps": [
+    "The first ten frame is full: 10.",
+    "Draw 4 counters in the second ten frame.",
+    "10 and 4 more is 14.",
+    "So the number is 14."
+   ],
+   "why": "The full ten frame is 1 ten. The other counters are ones."
+  },
+  "e": {
+   "mode": "add",
+   "p": "My number has 1 ten and more than 6 ones. Find all the numbers.",
+   "lines": [
+    "{17}, {18}, {19}"
+   ],
+   "test": "sorted(v)==[17,18,19]",
+   "find": "[n for n in range(0,21) if n//10==1 and n%10>6]",
+   "count": 3,
+   "also": "3 numbers. 16 has only 6 ones.",
+   "say": "More than 6 ones: start with 7 ones.",
+   "ask": "Which ones digits are more than 6?",
+   "mistake": "Writes 16. 6 is not more than 6.",
+   "steps": [
+    "1 ten is 10.",
+    "More than 6 ones is 7, 8 or 9 ones.",
+    "10 + 7 = 17, 10 + 8 = 18, 10 + 9 = 19.",
+    "So the numbers are 17, 18 and 19."
+   ],
+   "why": "The numbers from 11 to 19 are 1 ten and some ones."
+  }
+ },
+ "g1-o-clock-and-half-past": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "Pick your lunch time and your bedtime. Use o'clock or half past. Draw the hands.",
+   "lines": [
+    "lunch {12}:{30} · bed {8}:{00}"
+   ],
+   "draw": {
+    "clock": 2
+   },
+   "test": "1<=v[0]<=12 and 1<=v[2]<=12 and v[1] in [0,30] and v[3] in [0,30]",
+   "find": "[(h,m) for h in range(1,13) for m in (0,30)]",
+   "also": "The minute hand must be on 12 or 6.",
+   "say": "O'clock: minute hand on 12. Half past: on 6.",
+   "ask": "Where is the minute hand for half past?",
+   "mistake": "Half past: puts the hour hand right on the number.",
+   "steps": [
+    "Pick 12:30 for lunch.",
+    "Minute hand on 6. Hour hand halfway between 12 and 1.",
+    "Pick 8:00 for bed.",
+    "So the minute hand is on 12 and the hour hand is on 8."
+   ],
+   "why": "At o'clock the minute hand is on 12. At half past it is on 6."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Find all the o'clock and half past times after 7:00 and before 9:00.",
+   "lines": [
+    "{7}:{30}, {8}:{00}, {8}:{30}"
+   ],
+   "test": "[60*v[0]+v[1],60*v[2]+v[3],60*v[4]+v[5]]==[450,480,510]",
+   "find": "[t for t in range(0,720,30) if 420<t<540]",
+   "count": 3,
+   "also": "There are 3 times.",
+   "say": "Say them in order: half past, o'clock, half past.",
+   "ask": "What comes after 7:00?",
+   "mistake": "Writes 9:30. That is after 9:00.",
+   "steps": [
+    "Start at 7:00. The next half past is 7:30.",
+    "The next o'clock is 8:00.",
+    "The next half past is 8:30.",
+    "So the times are 7:30, 8:00 and 8:30."
+   ],
+   "why": "Half past comes between one o'clock and the next."
+  }
+ },
+ "g1-odd-and-even-numbers": {
+  "y": {
+   "mode": "swap",
+   "slide": 18,
+   "p": "Use 2 cards. Make even numbers. Find all the numbers.",
+   "lines": [
+    "{12}, {14}, {24}, {42}"
+   ],
+   "draw": {
+    "cards": [
+     "1",
+     "2",
+     "4"
+    ]
+   },
+   "test": "sorted(v)==[12,14,24,42]",
+   "find": "[10*a+b for a,b in it.permutations([1,2,4],2) if b%2==0]",
+   "count": 4,
+   "also": "4 numbers. 21 and 41 are odd.",
+   "say": "Look at the ones digit.",
+   "ask": "Which cards can be the ones digit?",
+   "mistake": "Writes 21, because it has a 2.",
+   "steps": [
+    "The ones digit must be even: 2 or 4.",
+    "2 in the ones: 12 and 42.",
+    "4 in the ones: 14 and 24.",
+    "So the even numbers are 12, 14, 24 and 42."
+   ],
+   "why": "The ones digit tells if a number is even."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "The shoes are all in pairs. There are 11 to 19 shoes. Find 3 ways.",
+   "lines": [
+    "{12} shoes = {6} pairs",
+    "{14} shoes = {7} pairs",
+    "{18} shoes = {9} pairs"
+   ],
+   "test": "10<v[0]<20 and v[0]==2*v[1]",
+   "find": "[n for n in range(11,20) if n%2==0]",
+   "count": 4,
+   "also": "16 shoes also works. It is 8 pairs.",
+   "say": "A pair is 2 shoes. No shoe is left.",
+   "ask": "Can you make groups of 2 with none left?",
+   "mistake": "Writes 13. Then 1 shoe is left.",
+   "steps": [
+    "A pair is 2 shoes, so the number is even.",
+    "Draw 6 pairs. Count in 2s: 12.",
+    "12 is in the numbers from 11 to 19.",
+    "So there could be 12 shoes."
+   ],
+   "why": "An even number makes groups of 2 with none left."
+  }
+ },
+ "g1-order-lengths-and-heights": {
+  "y": {
+   "mode": "swap",
+   "slide": 18,
+   "p": "Draw lines A, B and C. C is the longest. A is the shortest.",
+   "lines": [
+    "A {3} squares · B {6} squares · C {10} squares"
+   ],
+   "draw": {
+    "grid": [
+     15,
+     6
+    ]
+   },
+   "test": "0<v[0]<v[1]<v[2]<=15",
+   "find": "[(a,b,c) for a,b,c in it.combinations(range(1,16),3)]",
+   "also": "Check: B is longer than A and shorter than C.",
+   "say": "Start the 3 lines at the same place.",
+   "ask": "Which line will you draw first?",
+   "mistake": "Draws B longer than C.",
+   "steps": [
+    "A is the shortest: 3 squares.",
+    "C is the longest: 10 squares.",
+    "B is between them: 6 squares.",
+    "So from shortest to longest: A, B, C."
+   ],
+   "why": "When lines start at the same place, we can see which is longest."
+  },
+  "e": {
+   "mode": "add",
+   "p": "C is taller than A, shorter than B. Find all the whole meters for C.",
+   "lines": [
+    "A = 16 m · B = 20 m",
+    "C = {17}, {18} or {19} m"
+   ],
+   "draw": {
+    "pic": "3 towers on the same ground line. A is 16 m, B is 20 m. C has a ? on it and its top is between the top of A and the top of B."
+   },
+   "test": "sorted(v)==[17,18,19]",
+   "find": "[n for n in range(1,40) if 16<n<20]",
+   "count": 3,
+   "also": "There are 3 answers. 16 and 20 do not work.",
+   "say": "C is between A and B.",
+   "ask": "Which numbers are between 16 and 20?",
+   "mistake": "Writes 16 or 20. Then C is the same as A or B.",
+   "steps": [
+    "A is 16 m. C is taller, so start at 17.",
+    "B is 20 m. C is shorter, so stop at 19.",
+    "Count: 17, 18, 19.",
+    "So C is 17 m, 18 m or 19 m tall."
+   ],
+   "why": "In order, C is after A and before B."
+  }
+ },
+ "g1-order-objects-and-numbers": {
+  "y": {
+   "mode": "add",
+   "p": "Write 3 different numbers between 60 and 70. Order them from smallest to greatest.",
+   "lines": [
+    "{61} < {64} < {68}"
+   ],
+   "draw": {
+    "line": [
+     60,
+     70,
+     1
+    ]
+   },
+   "test": "60<v[0]<v[1]<v[2]<70",
+   "find": "[(a,b,c) for a,b,c in it.combinations(range(61,70),3)]",
+   "also": "Any 3 numbers from 61 to 69 in order.",
+   "say": "The tens are the same, so look at the ones.",
+   "ask": "Which number has the fewest ones?",
+   "mistake": "Puts the greatest number first.",
+   "steps": [
+    "Pick 3 numbers: 64, 61, 68.",
+    "They all have 6 tens. Look at the ones: 4, 1, 8.",
+    "1 is the smallest and 8 is the greatest.",
+    "So 61 < 64 < 68."
+   ],
+   "why": "When the tens are the same, the ones tell the order."
+  }
+ },
+ "g1-partition-numbers-to-100": {
+  "y": {
+   "mode": "add",
+   "p": "Make a number with 2 digits the same. Break it apart. Find 3 ways.",
+   "lines": [
+    "{44} = {40} + {4}",
+    "{77} = {70} + {7}",
+    "{33} = {30} + {3}"
+   ],
+   "test": "v[0]==v[1]+v[2] and v[0]%11==0 and v[2]==v[0]%10 and 11<=v[0]<=99",
+   "find": "[(11*d,10*d,d) for d in range(1,10)]",
+   "count": 9,
+   "also": "There are 9 ways, from 11 to 99.",
+   "say": "The same digit is not the same amount.",
+   "ask": "What is the first 4 worth in 44?",
+   "mistake": "Writes 44 = 4 + 4.",
+   "steps": [
+    "Pick a number: 44.",
+    "It has 4 tens and 4 ones.",
+    "4 tens is 40. 4 ones is 4.",
+    "So 44 = 40 + 4."
+   ],
+   "why": "The tens digit tells how many tens. The ones digit tells how many ones."
+  }
+ },
+ "g1-quarter-past-and-quarter-to": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "Find all the quarter past and quarter to times between 3 o'clock and 5 o'clock.",
+   "lines": [
+    "quarter past {3}, quarter past {4}",
+    "quarter to {4}, quarter to {5}"
+   ],
+   "test": "sorted(v) in [[3,4],[4,5]]",
+   "find": "[t for t in range(180,301,15) if t%60 in (15,45)]",
+   "count": 4,
+   "also": "There are 4 times. Quarter to 5 is before 5.",
+   "say": "Start at 3 o'clock. Move the minute hand to 3.",
+   "ask": "Where does the minute hand go next?",
+   "mistake": "Writes quarter to 3. That is before 3 o'clock.",
+   "steps": [
+    "After 3 o'clock comes quarter past 3.",
+    "Before 4 o'clock comes quarter to 4.",
+    "Then quarter past 4 and quarter to 5.",
+    "So there are 2 quarter past times and 2 quarter to times."
+   ],
+   "why": "Quarter past is after the hour. Quarter to is before the next hour."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Use 1 word card and 1 number card each time. Make 3 times.",
+   "lines": [
+    "quarter {past} {2}",
+    "quarter {to} {2}",
+    "quarter {to} {7}"
+   ],
+   "draw": {
+    "cards": [
+     "past",
+     "to",
+     "2",
+     "7"
+    ]
+   },
+   "words": true,
+   "test": "v[0] in ['past','to'] and v[1] in [2,7]",
+   "find": "[(w,n) for w in ['past','to'] for n in [2,7]]",
+   "count": 4,
+   "also": "Quarter past 7 also works. There are 4 times.",
+   "say": "Use each word with each number.",
+   "ask": "Which time did you not make yet?",
+   "mistake": "Says quarter past 2 and quarter to 2 are the same time.",
+   "steps": [
+    "Pick past. Use 2: quarter past 2.",
+    "Pick to. Use 2: quarter to 2.",
+    "Now use 7: quarter to 7.",
+    "So we have 3 times. Show them on a clock to check."
+   ],
+   "why": "Past is after the hour and to is before the hour."
+  }
+ },
+ "g1-recognise-2d-and-3d-shapes": {
+  "y": {
+   "mode": "swap",
+   "slide": 16,
+   "p": "Draw 2 different 2D shapes. Each shape has more than 4 straight sides.",
+   "draw": {
+    "blank": 2
+   },
+   "open": "Both shapes are closed, with 5 or more straight sides. The 2 shapes have different numbers of sides or look different.",
+   "also": "A pentagon (5 sides) and a hexagon (6 sides) work.",
+   "say": "Count the sides as you draw.",
+   "ask": "How many sides will your shape have?",
+   "mistake": "Draws a square. It has only 4 sides.",
+   "steps": [
+    "More than 4 sides is 5, 6 or more.",
+    "Draw 5 straight sides that join: a pentagon.",
+    "Draw 6 straight sides that join: a hexagon.",
+    "So a pentagon and a hexagon both work."
+   ],
+   "why": "We name 2D shapes by counting their sides."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 23,
+   "p": "Find 3 things in the room. Write the name of each 3D shape.",
+   "lines": [
+    "The {ball} is a {sphere}.",
+    "The {book} is a {rectangular prism}.",
+    "The {can} is a {cylinder}."
+   ],
+   "words": true,
+   "open": "Each thing is real, and the 3D name fits its shape.",
+   "also": "Names: cube, rectangular prism, cylinder, sphere, pyramid, cone.",
+   "say": "3D shapes are solid. We can pick them up.",
+   "ask": "Is it round or does it have flat faces?",
+   "mistake": "Writes circle for a ball. A circle is 2D.",
+   "steps": [
+    "Pick up a ball. It is round all over: a sphere.",
+    "Pick up a book. It has 6 flat faces: a rectangular prism.",
+    "Pick up a can. It has 2 circle faces: a cylinder.",
+    "So we have 3 things and 3 names."
+   ],
+   "why": "Real things we can hold are 3D."
+  }
+ },
+ "g1-recognise-a-half": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "Draw 1 line in each square. Split it in half. Find 3 ways.",
+   "draw": {
+    "pic": "3 empty squares, the same size, side by side. Finished: the first square has a line down the middle. The second has a line across the middle. The third has a line from corner to corner."
+   },
+   "open": "Each square has 1 line that makes 2 equal parts. The 3 lines go in different directions.",
+   "also": "The other corner-to-corner line works too.",
+   "say": "The 2 parts must be equal.",
+   "ask": "If you fold on the line, do the parts match?",
+   "mistake": "Draws a line that is not in the middle.",
+   "steps": [
+    "Draw a line down the middle.",
+    "Draw a line across the middle.",
+    "Draw a line from corner to corner.",
+    "So each square has 2 equal parts."
+   ],
+   "why": "A half is 1 of 2 equal parts."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "Pick some cubes. Share them onto 2 plates. Find 3 ways.",
+   "lines": [
+    "One half of {6} is {3}.",
+    "One half of {10} is {5}.",
+    "One half of {12} is {6}."
+   ],
+   "draw": {
+    "pic": "2 empty plates, side by side. Finished: 3 cubes on each plate."
+   },
+   "test": "v[0]==2*v[1] and v[1]>0",
+   "find": "[(2*n,n) for n in range(1,11)]",
+   "also": "Check: the 2 plates have the same number.",
+   "say": "One half is the cubes on 1 plate.",
+   "ask": "Do both plates have the same number?",
+   "mistake": "Picks 7 cubes. Then 1 cube is left.",
+   "steps": [
+    "Pick 6 cubes.",
+    "Put 1 on each plate until none are left.",
+    "Each plate has 3 cubes.",
+    "So one half of 6 is 3."
+   ],
+   "why": "Two equal shares make two halves."
+  }
+ },
+ "g1-recognise-a-quarter": {
+  "e": {
+   "mode": "add",
+   "p": "Draw 2 different flags. Each has 4 equal parts. 1 fourth is red.",
+   "draw": {
+    "pic": "2 empty rectangles, the same size, side by side. Finished: the first flag has 3 lines down that make 4 equal strips, and 1 strip is red. The second flag has 1 line down the middle and 1 line across the middle, and 1 of the 4 parts is red."
+   },
+   "open": "Each flag has 4 equal parts and just 1 red part. The 2 flags look different.",
+   "also": "Check: 4 equal parts and only 1 red part.",
+   "say": "Make 4 equal parts first. Then color 1 red.",
+   "ask": "Are all 4 parts the same size?",
+   "mistake": "Makes 4 parts, but they are not equal.",
+   "steps": [
+    "Flag 1: draw 3 lines down. Make 4 equal strips.",
+    "Color 1 strip red.",
+    "Flag 2: draw 1 line down and 1 line across the middle.",
+    "So color 1 part red. 1 fourth of each flag is red."
+   ],
+   "why": "1 fourth is 1 of 4 equal parts."
+  }
+ },
+ "g1-recognise-a-third": {
+  "e": {
+   "mode": "add",
+   "p": "Color 1 third red. Color 1 third blue. Find 3 different ways.",
+   "draw": {
+    "pic": "3 bars, one above the other. Each bar is split into 3 equal parts, all white. Finished: first bar red, blue, white. Second bar red, white, blue. Third bar blue, white, red."
+   },
+   "find": "list(it.permutations(['red','blue','white']))",
+   "count": 6,
+   "also": "There are 6 ways. Each bar has 1 white part.",
+   "say": "Each part is 1 third.",
+   "ask": "Which part will stay white?",
+   "mistake": "Colors 2 parts red. That is 2 thirds.",
+   "steps": [
+    "The bar has 3 equal parts. Each part is 1 third.",
+    "Color 1 part red.",
+    "Color 1 other part blue. 1 part is white.",
+    "So move the colors to find new ways."
+   ],
+   "why": "Any 1 of the 3 equal parts is 1 third."
+  }
+ },
+ "g1-recognise-equal-groups": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 3 equal groups. There are fewer than 16 altogether.",
+   "lines": [
+    "3 equal groups of {4} · {12} altogether"
+   ],
+   "draw": {
+    "boxes": [
+     "Group 1",
+     "Group 2",
+     "Group 3"
+    ],
+    "fill": [
+     4,
+     4,
+     4
+    ]
+   },
+   "test": "v[1]==3*v[0] and 0<v[1]<16",
+   "find": "[(n,3*n) for n in range(1,6)]",
+   "count": 5,
+   "also": "Groups of 1, 2, 3, 4 or 5 all work.",
+   "say": "Put the same number in each group.",
+   "ask": "How many are there altogether?",
+   "mistake": "Draws 6 in each group. That is 18 altogether.",
+   "steps": [
+    "Pick 4 for each group.",
+    "Draw 4 dots in each box.",
+    "Count in 4s: 4, 8, 12.",
+    "So there are 3 equal groups of 4 and 12 altogether."
+   ],
+   "why": "Equal groups have the same number in each group."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Use 9 dots. Draw 3 equal groups. Then draw 3 groups that are unequal.",
+   "lines": [
+    "Equal: {3}, {3}, {3}",
+    "Unequal: {2}, {3}, {4}"
+   ],
+   "draw": {
+    "blank": 2
+   },
+   "test": "sum(v)==9 and len(v)==3 and min(v)>0",
+   "find": "[(a,b,9-a-b) for a in range(1,8) for b in range(a,8) if 9-a-b>=b and not a==b==9-a-b]",
+   "also": "1, 4 and 4 is unequal too. Use all 9 dots.",
+   "say": "Equal: all the same. Unequal: not all the same.",
+   "ask": "How many are in each group?",
+   "mistake": "Uses more than 9 dots for the unequal groups.",
+   "steps": [
+    "Share 9 dots into 3 groups: 3, 3, 3.",
+    "They are all the same: equal.",
+    "Now move 1 dot to another group: 2, 3, 4.",
+    "So these 3 groups are unequal."
+   ],
+   "why": "When 1 group is different, the groups are not equal."
+  }
+ },
+ "g1-recognise-tens-and-ones": {
+  "y": {
+   "mode": "add",
+   "p": "Use 5 pieces: tens rods and ones cubes. Make 3 numbers.",
+   "lines": [
+    "{3} tens {2} ones = {32}",
+    "{1} tens {4} ones = {14}",
+    "{4} tens {1} ones = {41}"
+   ],
+   "test": "v[0]+v[1]==5 and v[2]==10*v[0]+v[1]",
+   "find": "[10*t+5-t for t in range(0,6)]",
+   "count": 6,
+   "also": "23, 50 and 5 also work. Check: 5 pieces.",
+   "say": "A rod is 1 ten. A cube is 1 one.",
+   "ask": "How many rods? How many cubes?",
+   "mistake": "Counts each rod as 1 and writes 5.",
+   "steps": [
+    "Take 3 rods. That is 3 tens.",
+    "Take 2 cubes. That is 2 ones.",
+    "3 and 2 is 5 pieces.",
+    "So the number is 32."
+   ],
+   "why": "A rod is worth 10 and a cube is worth 1."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 25,
+   "p": "A number has 4 ones. It is between 10 and 50. Find all the numbers.",
+   "lines": [
+    "{14}, {24}, {34}, {44}"
+   ],
+   "test": "sorted(v)==[14,24,34,44]",
+   "find": "[n for n in range(11,50) if n%10==4]",
+   "count": 4,
+   "also": "There are 4 numbers. 54 is too big.",
+   "say": "The ones stay the same. The tens change.",
+   "ask": "How many tens can it have?",
+   "mistake": "Writes 41, 42 and 43. They have 4 tens.",
+   "steps": [
+    "The ones digit is 4.",
+    "Try 1 ten: 14. Try 2 tens: 24.",
+    "Try 3 tens: 34. Try 4 tens: 44.",
+    "So the numbers are 14, 24, 34 and 44."
+   ],
+   "why": "The first digit tells the tens. The second digit tells the ones."
+  }
+ },
+ "g1-recognise-the-equivalence-of-a-half-and-two-quarters": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "Color 2 fourths of each square. Find 3 different ways.",
+   "draw": {
+    "pic": "3 squares, the same size, side by side. Each is split into 4 equal small squares, all white. Finished: in the first square the 2 top parts are colored. In the second the 2 left parts are colored. In the third the top left part and the bottom right part are colored."
+   },
+   "find": "list(it.combinations([1,2,3,4],2))",
+   "count": 6,
+   "also": "There are 6 ways. Each way is 1 half too.",
+   "say": "Color any 2 of the 4 equal parts.",
+   "ask": "How many of the 4 parts did you color?",
+   "mistake": "Colors 1 part. That is 1 fourth.",
+   "steps": [
+    "Each square has 4 equal parts.",
+    "2 fourths is 2 of the parts.",
+    "Color the 2 top parts.",
+    "So color 2 other parts in the next squares."
+   ],
+   "why": "Any 2 of the 4 equal parts make 2 fourths, the same amount as 1 half."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 23,
+   "p": "Pick a number card. Find both answers. Do it again with another card.",
+   "lines": [
+    "[1/2] of {4} = {2} · [2/4] of {4} = {2}",
+    "[1/2] of {16} = {8} · [2/4] of {16} = {8}"
+   ],
+   "draw": {
+    "cards": [
+     "4",
+     "12",
+     "16",
+     "20"
+    ]
+   },
+   "test": "v[0]==v[2] and v[1]==v[3] and v[0]==2*v[1] and v[0] in [4,12,16,20]",
+   "find": "[(n,n//2) for n in [4,12,16,20]]",
+   "count": 4,
+   "also": "Check: both answers are the same.",
+   "say": "Make 2 equal groups. Then make 4 equal groups.",
+   "ask": "How many are in 2 of the 4 groups?",
+   "mistake": "Finds 1 fourth, not 2 fourths.",
+   "steps": [
+    "Pick 16. Make 2 equal groups: 8 in each. 1 half is 8.",
+    "Make 4 equal groups: 4 in each.",
+    "2 fourths is 2 groups: 4 + 4 = 8.",
+    "So 1 half of 16 and 2 fourths of 16 are both 8."
+   ],
+   "why": "2 fourths is the same amount as 1 half."
+  }
+ },
+ "g1-recognise-three-quarters": {
+  "y": {
+   "mode": "swap",
+   "slide": 18,
+   "p": "Color the towers green and yellow. Three fourths of each is green. Find 4 ways.",
+   "draw": {
+    "pic": "4 towers, side by side, each with 4 white cubes. Finished: every tower has 3 green cubes and 1 yellow cube. The yellow cube is at the top of the first tower, 2nd from the top in the second, 3rd from the top in the third, and at the bottom of the fourth."
+   },
+   "find": "list(it.combinations([1,2,3,4],3))",
+   "count": 4,
+   "also": "There are only 4 ways. The yellow cube moves.",
+   "say": "Three fourths is 3 of the 4 cubes.",
+   "ask": "How many cubes are yellow?",
+   "mistake": "Colors 3 cubes yellow and 1 cube green.",
+   "steps": [
+    "The tower has 4 equal cubes.",
+    "Three fourths is 3 cubes. Color 3 green.",
+    "1 cube is left. Color it yellow.",
+    "So move the yellow cube to a new place each time."
+   ],
+   "why": "Three fourths is 3 of 4 equal parts, in any place."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Draw 2 different shapes. Make 4 equal parts. Color three fourths of each shape.",
+   "draw": {
+    "pic": "2 empty spaces to draw in, side by side. Finished: a circle split into 4 equal parts with 3 parts colored, and a bar split into 4 equal parts with 3 parts colored."
+   },
+   "open": "The 2 shapes are different. Each has 4 equal parts and 3 parts are colored.",
+   "also": "Check: 4 equal parts, 3 colored, 1 not colored.",
+   "say": "Make the parts equal first. Then color 3.",
+   "ask": "Are your 4 parts equal?",
+   "mistake": "Makes 3 parts and colors them all.",
+   "steps": [
+    "Draw a circle. Draw 1 line down and 1 line across the middle.",
+    "Color 3 of the 4 parts.",
+    "Draw a bar. Make 4 equal parts. Color 3 parts.",
+    "So both shapes show three fourths."
+   ],
+   "why": "Three fourths means 3 of 4 equal parts are colored."
+  }
+ },
+ "g1-related-facts": {
+  "y": {
+   "mode": "swap",
+   "slide": 16,
+   "p": "Write a fact with a total less than 10. Then write the tens fact.",
+   "lines": [
+    "{2} + {5} = {7} → {20} + {50} = {70}"
+   ],
+   "test": "v[0]+v[1]==v[2]<10 and v[3:]==[10*x for x in v[:3]]",
+   "find": "[(a,b) for a in range(1,9) for b in range(1,9) if a+b<10]",
+   "also": "Check: each number in the tens fact is 10 times bigger.",
+   "say": "2 ones and 5 ones. Then 2 tens and 5 tens.",
+   "ask": "What is 7 tens?",
+   "mistake": "Writes 20 + 50 = 7 or 700.",
+   "steps": [
+    "Pick 2 numbers with a total less than 10: 2 and 5.",
+    "2 + 5 = 7.",
+    "Change ones to tens: 20 and 50.",
+    "So 20 + 50 = 70."
+   ],
+   "why": "2 tens and 5 tens make 7 tens."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Pick 3 cards. Write 2 related facts. Do it again with other cards.",
+   "lines": [
+    "{5} + {6} = {11} · {11} − {6} = {5}",
+    "{8} + {9} = {17} · {17} − {9} = {8}"
+   ],
+   "draw": {
+    "cards": [
+     "5",
+     "6",
+     "8",
+     "9",
+     "11",
+     "17"
+    ]
+   },
+   "test": "v[0]+v[1]==v[2]==v[3] and v[4]+v[5]==v[3] and sorted(v[4:])==sorted(v[:2]) and v[0]!=v[1] and set(v)<=set([5,6,8,9,11,17])",
+   "find": "[(a,b,a+b) for a,b in it.combinations([5,6,8,9,11,17],2) if a+b in [5,6,8,9,11,17]]",
+   "also": "Check: both facts use the same 3 cards.",
+   "say": "The biggest number is the whole.",
+   "ask": "Which 2 cards make 11?",
+   "mistake": "Starts the subtraction with a part, not the whole.",
+   "steps": [
+    "Look for 2 cards that make another card.",
+    "5 + 6 = 11.",
+    "Start with the whole. Take away 1 part: 11 − 6 = 5.",
+    "So the 2 facts use 5, 6 and 11."
+   ],
+   "why": "Adding puts the 2 parts together. Subtracting takes 1 part away."
+  }
+ },
+ "g1-shape-patterns-with-turns": {
+  "y": {
+   "mode": "add",
+   "p": "Each turn is the same. Draw the missing arrow. Find 2 ways.",
+   "draw": {
+    "pic": "2 rows, one above the other. Each row has 3 boxes. The first box has an arrow pointing up, the second box is empty with a ?, and the third box has an arrow pointing down. Finished: an arrow pointing right in the first row and an arrow pointing left in the second row."
+   },
+   "find": "[d for d in [90,180,270] if 2*d%360==180]",
+   "count": 2,
+   "also": "Right: quarter turns clockwise. Left: quarter turns counterclockwise.",
+   "say": "Try a quarter turn clockwise. Then try counterclockwise.",
+   "ask": "Where does the arrow point after a quarter turn?",
+   "mistake": "Draws a half turn. Then the 3rd arrow points up.",
+   "steps": [
+    "Start with the arrow up.",
+    "A quarter turn clockwise points right. One more points down.",
+    "A quarter turn counterclockwise points left. One more points down.",
+    "So the missing arrow points right or left."
+   ],
+   "why": "2 quarter turns make a half turn, both ways."
+  }
+ },
+ "g1-solve-one-step-word-problems-within-20-using-bar-models": {
+  "y": {
+   "mode": "swap",
+   "slide": 18,
+   "p": "Some birds are here. Some fly away. 8 birds are left. Find 2 ways.",
+   "lines": [
+    "{15} − {7} = 8 birds",
+    "{12} − {4} = 8 birds"
+   ],
+   "draw": {
+    "pic": "2 bar models, side by side. Each has an empty box for the whole on top. Under it are 2 parts: an empty part and a part with 8. Finished: whole 15, parts 7 and 8. Whole 12, parts 4 and 8."
+   },
+   "test": "v[0]-v[1]==8 and 0<v[1] and v[0]<=20",
+   "find": "[(8+n,n) for n in range(1,13)]",
+   "also": "Check: 8 and the birds that fly away make the whole.",
+   "say": "8 is a part. The first number is the whole.",
+   "ask": "How many fly away?",
+   "mistake": "Writes 8 as the whole.",
+   "steps": [
+    "8 birds are left. 8 is one part.",
+    "Pick how many fly away: 7.",
+    "Add the parts: 7 + 8 = 15.",
+    "So there were 15 birds: 15 − 7 = 8."
+   ],
+   "why": "The birds that fly away and the birds that are left make the whole."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Omar has 6 more stickers than Mona. Find 3 ways.",
+   "lines": [
+    "Mona {4} · Omar {10}",
+    "Mona {7} · Omar {13}",
+    "Mona {9} · Omar {15}"
+   ],
+   "draw": {
+    "pic": "A comparison bar model. A short bar for Mona. Under it a longer bar for Omar. The extra part of the bar for Omar is labeled 6. Finished: 7 in the bar for Mona and 13 for the whole bar for Omar."
+   },
+   "test": "v[1]-v[0]==6 and v[0]>=0",
+   "find": "[(m,m+6) for m in range(0,15)]",
+   "also": "Check: Omar minus Mona is 6.",
+   "say": "Pick a number for Mona. Omar has 6 more.",
+   "ask": "Who has more stickers?",
+   "mistake": "Gives Mona 6 more than Omar.",
+   "steps": [
+    "Pick a number for Mona: 7.",
+    "Omar has 6 more: 7 + 6 = 13.",
+    "Check: 13 − 7 = 6.",
+    "So Mona has 7 and Omar has 13."
+   ],
+   "why": "The difference stays 6 when both numbers go up by the same amount."
+  }
+ },
+ "g1-sort-2d-shapes": {
+  "y": {
+   "mode": "swap",
+   "slide": 16,
+   "p": "Draw 2 different shapes in each group.",
+   "draw": {
+    "pic": "2 big empty circles, side by side, labeled 4 sides and not 4 sides. Finished: a square and a rectangle in the 4 sides circle, and a triangle and a pentagon in the not 4 sides circle."
+   },
+   "open": "The 2 shapes in the first group have 4 straight sides. The 2 shapes in the other group do not have 4 sides.",
+   "also": "Check: count the sides of all 4 shapes.",
+   "say": "Count the sides before you draw.",
+   "ask": "How many sides does your shape have?",
+   "mistake": "Draws a triangle in the 4 sides group.",
+   "steps": [
+    "4 sides: draw a square.",
+    "Draw a rectangle too. It has 4 sides.",
+    "Not 4 sides: draw a triangle with 3 sides.",
+    "So draw a pentagon too. It has 5 sides."
+   ],
+   "why": "The rule tells which group a shape goes in."
+  }
+ },
+ "g1-sort-3d-shapes": {
+  "e": {
+   "mode": "add",
+   "p": "Pick 2 shapes that go together. Write what is the same. Find 2 ways.",
+   "lines": [
+    "{cube} and {rectangular prism}: {6 faces}",
+    "{cone} and {sphere}: {curved surface}"
+   ],
+   "draw": {
+    "pic": "5 solid shapes in a row, each with its name: cube, cylinder, cone, rectangular prism, sphere."
+   },
+   "words": true,
+   "open": "The rule is true for both shapes in the pair. The 2 pairs are different.",
+   "also": "Cube and rectangular prism both have 8 vertices too.",
+   "say": "Look at the faces, vertices and curved surfaces.",
+   "ask": "What can you see on both shapes?",
+   "mistake": "Writes a rule that is true for only 1 shape.",
+   "steps": [
+    "Look at the cube. It has 6 faces.",
+    "The rectangular prism has 6 faces too.",
+    "Look at the cone. It has a curved surface.",
+    "So the sphere goes with it. It has a curved surface too."
+   ],
+   "why": "Shapes go in the same group when the rule is true for both."
+  }
+ },
+ "g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10": {
+  "y": {
+   "mode": "add",
+   "p": "Take away a 1-digit number. Land below 40. Find 3 ways.",
+   "lines": [
+    "43 − {6} = {37}",
+    "43 − {4} = {39}",
+    "43 − {9} = {34}"
+   ],
+   "draw": {
+    "line": [
+     33,
+     43,
+     1
+    ]
+   },
+   "test": "43-v[0]==v[1]<40 and 0<v[0]<10",
+   "find": "[(n,43-n) for n in range(4,10)]",
+   "count": 6,
+   "also": "You can take away 4, 5, 6, 7, 8 or 9.",
+   "say": "First jump to 40. Then jump more.",
+   "ask": "How many jumps from 43 to 40?",
+   "mistake": "Takes away 3. That lands on 40, not below 40.",
+   "steps": [
+    "Take away 3 to land on 40.",
+    "You must take away more than 3. Pick 6.",
+    "6 is 3 and 3: 43 − 3 = 40, 40 − 3 = 37.",
+    "So 43 − 6 = 37."
+   ],
+   "why": "43 has 3 ones, so taking away more than 3 goes below 40."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Use 3 cards each time. You must exchange 1 ten. Find 2 ways.",
+   "lines": [
+    "{42} − {7} = {35}",
+    "{74} − {8} = {66}"
+   ],
+   "draw": {
+    "cards": [
+     "2",
+     "4",
+     "7",
+     "8"
+    ]
+   },
+   "test": "v[0]-v[1]==v[2] and v[0]%10<v[1] and len(set([v[0]//10,v[0]%10,v[1]]))==3 and set([v[0]//10,v[0]%10,v[1]])<=set([2,4,7,8])",
+   "find": "[(10*t+o,s) for t,o,s in it.permutations([2,4,7,8],3) if o<s]",
+   "also": "Check: you do not have enough ones to take away.",
+   "say": "Pick a small ones digit. Take away a bigger number.",
+   "ask": "Do you have enough ones?",
+   "mistake": "Uses 48 − 2. There are enough ones, so no exchange.",
+   "steps": [
+    "Make a number with few ones: 42.",
+    "Take away a card bigger than 2 ones: 7.",
+    "Exchange 1 ten: 3 tens and 12 ones. 12 − 7 = 5.",
+    "So 42 − 7 = 35."
+   ],
+   "why": "When the ones are not enough, we exchange 1 ten for 10 ones."
+  }
+ },
+ "g1-subtract-across-10": {
+  "y": {
+   "mode": "add",
+   "p": "Pick a number from 11 to 17. Take away 8. Find 2 ways.",
+   "lines": [
+    "{15} − {5} = 10 · 10 − {3} = {7}",
+    "{13} − {3} = 10 · 10 − {5} = {5}"
+   ],
+   "test": "v[0]-v[1]==10 and v[1]+v[2]==8 and v[3]==10-v[2] and 11<=v[0]<=17",
+   "find": "[(n,n-8) for n in range(11,18)]",
+   "count": 7,
+   "also": "Check: the 2 numbers you take away make 8.",
+   "say": "Break apart 8. Get to 10 first.",
+   "ask": "How many do you take away to get to 10?",
+   "mistake": "Takes away 5, then takes away 8 more.",
+   "steps": [
+    "Pick 15. Take away 5 to get to 10.",
+    "Break apart 8 into 5 and 3.",
+    "Take away 3 more: 10 − 3 = 7.",
+    "So 15 − 8 = 7."
+   ],
+   "why": "We break apart 8 to get to 10 first."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 25,
+   "p": "Noor has 13 stickers. Ali gets some. Mona gets some. 6 are left.",
+   "lines": [
+    "13 − {3} − {4} = 6",
+    "13 − {5} − {2} = 6"
+   ],
+   "test": "v[0]+v[1]==7 and min(v)>0",
+   "find": "[(a,7-a) for a in range(1,7)]",
+   "count": 6,
+   "also": "Check: Ali and Mona get 7 stickers in all.",
+   "say": "Find how many stickers Noor gives away.",
+   "ask": "How many stickers are gone?",
+   "mistake": "Gives 6 stickers away. 6 are left, not gone.",
+   "steps": [
+    "13 stickers. 6 are left, so 7 are gone.",
+    "Break apart 7: 3 and 4.",
+    "13 − 3 = 10. 10 − 4 = 6.",
+    "So Ali gets 3 and Mona gets 4."
+   ],
+   "why": "Taking away 3 and then 4 is the same as taking away 7."
+  }
+ },
+ "g1-subtract-from-a-10": {
+  "y": {
+   "mode": "add",
+   "p": "Start with a tens number. The answer has 7 ones. Find 3 ways.",
+   "lines": [
+    "{20} − {3} = {17}",
+    "{50} − {3} = {47}",
+    "{80} − {3} = {77}"
+   ],
+   "test": "v[0]-v[1]==v[2] and v[0]%10==0 and v[2]%10==7 and v[1]>0",
+   "find": "[(t,3,t-3) for t in range(10,101,10)]",
+   "also": "60 − 3 = 57 also works.",
+   "say": "Use a bond to 10: 10 − 3 = 7.",
+   "ask": "What do you take from 10 to get 7?",
+   "mistake": "Writes 50 − 3 = 57. The answer must be smaller than 50.",
+   "steps": [
+    "10 − 3 = 7, so take away 3.",
+    "Pick a tens number: 50.",
+    "Go down to 4 tens and 7 ones.",
+    "So 50 − 3 = 47."
+   ],
+   "why": "The bond to 10 is the same for every tens number."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 19,
+   "p": "Omar has 5 boxes of 10 pens. Omar gives some away. More than 45 are left.",
+   "lines": [
+    "50 − {3} = {47} pens",
+    "50 − {1} = {49} pens"
+   ],
+   "test": "50-v[0]==v[1]>45 and v[0]>0",
+   "find": "[(n,50-n) for n in range(1,5)]",
+   "count": 4,
+   "also": "Omar can give away 1, 2, 3 or 4 pens.",
+   "say": "5 boxes of 10 is 50 pens.",
+   "ask": "How many pens does Omar have at first?",
+   "mistake": "Gives away 5. Then 45 are left, not more than 45.",
+   "steps": [
+    "5 boxes of 10 is 50 pens.",
+    "Pick 3 pens to give away.",
+    "10 − 3 = 7, so 50 − 3 = 47.",
+    "So 47 pens are left. 47 is more than 45."
+   ],
+   "why": "When we take away less than 5, more than 45 are left."
+  }
+ },
+ "g1-subtract-two-2-digit-numbers-across-a-10": {
+  "y": {
+   "mode": "swap",
+   "slide": 16,
+   "p": "What could the missing digits be? Find 3 ways.",
+   "lines": [
+    "6{1} − 2{3} = 38",
+    "6{4} − 2{6} = 38",
+    "6{0} − 2{2} = 38"
+   ],
+   "test": "60+v[0]-20-v[1]==38",
+   "find": "[(a,b) for a in range(10) for b in range(10) if 60+a-20-b==38]",
+   "count": 8,
+   "also": "The second digit is 2 more than the first. 8 ways.",
+   "say": "We exchange 1 ten, so the first ones digit is smaller.",
+   "ask": "Which 2 ones digits give 8 after an exchange?",
+   "mistake": "Uses 9 and 1. Then 69 − 21 = 48.",
+   "steps": [
+    "6 tens take away 2 tens is 4 tens. The answer has 3 tens, so we exchange 1 ten.",
+    "Pick 1 for the first digit. After the exchange there are 11 ones.",
+    "11 − 3 = 8, so the other digit is 3.",
+    "So 61 − 23 = 38."
+   ],
+   "why": "When we exchange 1 ten, we have 10 more ones and 1 ten less."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 22,
+   "p": "Make your own. You must exchange 1 ten. The answer is 27. Find 2 ways.",
+   "lines": [
+    "{45} − {18} = 27",
+    "{52} − {25} = 27"
+   ],
+   "test": "v[0]-v[1]==27 and v[0]%10<v[1]%10 and v[1]>=10",
+   "find": "[(27+b,b) for b in range(10,73) if (27+b)%10<b%10]",
+   "also": "Check: the second number has more ones than the first.",
+   "say": "Pick a number to take away. Then add 27.",
+   "ask": "Do you have enough ones, or must you exchange?",
+   "mistake": "Writes 49 − 22 = 27. It needs no exchange.",
+   "steps": [
+    "Pick a number to take away: 18.",
+    "Add it to 27: 27 + 18 = 45.",
+    "5 ones is less than 8 ones, so we exchange 1 ten.",
+    "So 45 − 18 = 27."
+   ],
+   "why": "Adding the part and the answer gives the whole."
+  }
+ },
+ "g1-subtract-two-2-digit-numbers-not-across-a-10": {
+  "e": {
+   "mode": "swap",
+   "slide": 22,
+   "p": "Use all 4 cards. Make a subtraction with no exchange. Find 2 ways.",
+   "lines": [
+    "{85} − {32} = {53}",
+    "{58} − {23} = {35}"
+   ],
+   "draw": {
+    "cards": [
+     "2",
+     "3",
+     "5",
+     "8"
+    ]
+   },
+   "test": "sorted([v[0]//10,v[0]%10,v[1]//10,v[1]%10])==[2,3,5,8] and v[0]%10>=v[1]%10 and v[0]>v[1] and v[0]-v[1]==v[2]",
+   "find": "[(10*a+b,10*c+d) for a,b,c,d in it.permutations([2,3,5,8]) if a>c and b>=d]",
+   "also": "83 − 52 = 31 also works.",
+   "say": "The first number needs enough tens and enough ones.",
+   "ask": "Do you have enough ones to take away?",
+   "mistake": "Makes 82 − 35. There are not enough ones.",
+   "steps": [
+    "Put big digits in the first number: 85.",
+    "Use 3 and 2 for the second number: 32.",
+    "5 ones − 2 ones = 3. 8 tens − 3 tens = 5 tens.",
+    "So 85 − 32 = 53."
+   ],
+   "why": "There are enough ones, so we do not exchange."
+  }
+ },
+ "g1-tables": {
+  "y": {
+   "mode": "swap",
+   "slide": 16,
+   "p": "Complete the table. There are 20 children in all. Apple is the most popular.",
+   "lines": [
+    "apple {9} · banana {6} · orange {5}"
+   ],
+   "draw": {
+    "pic": "A table with the heads Fruit and Children. 3 rows: apple, banana, orange. The Children boxes are empty. Finished: apple 9, banana 6, orange 5."
+   },
+   "test": "sum(v)==20 and v[0]>v[1] and v[0]>v[2] and min(v)>=0",
+   "find": "[(a,b,20-a-b) for a in range(7,20) for b in range(1,20-a) if a>b and a>20-a-b]",
+   "also": "Check: the total is 20 and apple is the biggest.",
+   "say": "Pick a big number for apple first.",
+   "ask": "How many children are left for the other fruits?",
+   "mistake": "The numbers make 20, but apple is not the biggest.",
+   "steps": [
+    "Apple is the biggest. Pick 9.",
+    "20 − 9 = 11 children are left.",
+    "Break apart 11: 6 and 5.",
+    "So apple 9, banana 6 and orange 5 make 20."
+   ],
+   "why": "The most popular fruit has the biggest number."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Use the table. Write 2 true sentences.",
+   "lines": [
+    "{5} more children chose {orange} than {banana}.",
+    "{2} more children chose {apple} than {grapes}."
+   ],
+   "draw": {
+    "pic": "A table with the heads Fruit and Children: apple 7, banana 4, orange 9, grapes 5."
+   },
+   "words": true,
+   "test": "{'apple':7,'banana':4,'orange':9,'grapes':5}[v[1]]-{'apple':7,'banana':4,'orange':9,'grapes':5}[v[2]]==v[0]>0",
+   "find": "[(a,b) for a,b in it.permutations(['apple','banana','orange','grapes'],2) if {'apple':7,'banana':4,'orange':9,'grapes':5}[a]>{'apple':7,'banana':4,'orange':9,'grapes':5}[b]]",
+   "count": 6,
+   "also": "Check: subtract the 2 numbers.",
+   "say": "Pick 2 fruits. Find the difference.",
+   "ask": "Which fruit has the bigger number?",
+   "mistake": "Adds the 2 numbers, or puts the smaller fruit first.",
+   "steps": [
+    "Pick orange and banana.",
+    "Orange is 9. Banana is 4.",
+    "9 − 4 = 5.",
+    "So 5 more children chose orange than banana."
+   ],
+   "why": "We subtract to find how many more."
+  }
+ },
+ "g1-tell-the-time-to-5-minutes": {
+  "y": {
+   "mode": "add",
+   "p": "It is 10 minutes away from 3 o'clock. Find both times. Draw the hands.",
+   "lines": [
+    "10 minutes {past} 3",
+    "10 minutes {to} 3"
+   ],
+   "draw": {
+    "clock": 2
+   },
+   "words": true,
+   "test": "v[0] in ['past','to']",
+   "find": "['past','to']",
+   "count": 2,
+   "also": "The minute hand is on 2, then on 10.",
+   "say": "Go 10 minutes after 3 o'clock. Then go 10 minutes before.",
+   "ask": "Is it before or after 3 o'clock?",
+   "mistake": "Puts the minute hand on 10 for 10 minutes past.",
+   "steps": [
+    "10 minutes after 3 o'clock is 10 minutes past 3.",
+    "The minute hand is on 2.",
+    "10 minutes before 3 o'clock is 10 minutes to 3.",
+    "So the minute hand is on 10 and the hour hand is just before 3."
+   ],
+   "why": "Each number on the clock is 5 minutes, before or after 12."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 23,
+   "p": "Use 2 cards each time. Find 3 times.",
+   "lines": [
+    "{5} minutes past {10}",
+    "{10} minutes past {5}",
+    "{20} minutes past {10}"
+   ],
+   "draw": {
+    "cards": [
+     "5",
+     "10",
+     "20"
+    ]
+   },
+   "test": "v[0]!=v[1] and v[1]<=12 and set(v)<=set([5,10,20])",
+   "find": "[(m,h) for m,h in it.permutations([5,10,20],2) if h<=12]",
+   "count": 4,
+   "also": "20 minutes past 5 also works. There are 4 times.",
+   "say": "A clock has hours from 1 to 12.",
+   "ask": "Can 20 be the hour?",
+   "mistake": "Writes 5 minutes past 20. There is no 20 on the clock.",
+   "steps": [
+    "Pick 5 for the minutes and 10 for the hour.",
+    "Turn it around: 10 minutes past 5.",
+    "20 can only be minutes: 20 minutes past 10.",
+    "So we have 3 different times."
+   ],
+   "why": "The first number is the minutes. The second number is the hour."
+  }
+ },
+ "g1-tell-time-past-the-hour": {
+  "y": {
+   "mode": "add",
+   "p": "The bus comes after 8 o'clock and before 20 minutes past 8. Count in 5s.",
+   "lines": [
+    "{5}, {10} or {15} minutes past 8"
+   ],
+   "draw": {
+    "clock": 1
+   },
+   "test": "sorted(v)==[5,10,15]",
+   "find": "[m for m in range(5,60,5) if m<20]",
+   "count": 3,
+   "also": "3 times. The minute hand is on 1, 2 or 3.",
+   "say": "Start on 12. Count in 5s around the clock.",
+   "ask": "What time is it when the minute hand is on 1?",
+   "mistake": "Writes 1, 2 and 3 minutes past 8.",
+   "steps": [
+    "Minute hand on 1: 5 minutes past 8.",
+    "On 2: 10 minutes past 8.",
+    "On 3: 15 minutes past 8. On 4 it is 20 minutes past.",
+    "So the bus can come at 5, 10 or 15 minutes past 8."
+   ],
+   "why": "Each number on the clock is 5 more minutes."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 23,
+   "p": "Draw a quarter past time and a half past time. Write the minutes.",
+   "lines": [
+    "quarter past {4} = {15} minutes past {4}",
+    "half past {8} = {30} minutes past {8}"
+   ],
+   "draw": {
+    "clock": 2
+   },
+   "test": "v[0]==v[2] and 1<=v[0]<=12 and v[1] in [15,30]",
+   "find": "[(h,m) for h in range(1,13) for m in (15,30)]",
+   "also": "Any hours from 1 to 12 are right.",
+   "say": "Quarter past: minute hand on 3. Half past: on 6.",
+   "ask": "Where does the minute hand point?",
+   "mistake": "Writes 3 minutes for quarter past and 6 for half past.",
+   "steps": [
+    "Quarter past 4: the minute hand is on 3.",
+    "Count in 5s: 5, 10, 15 minutes past 4.",
+    "Half past 8: the minute hand is on 6.",
+    "So count in 5s to 30: 30 minutes past 8."
+   ],
+   "why": "A quarter of an hour is 15 minutes. Half an hour is 30 minutes."
+  }
+ },
+ "g1-tell-time-to-the-hour": {
+  "y": {
+   "mode": "swap",
+   "slide": 19,
+   "p": "It is after half past 4 and before 5 o'clock. Draw 2 different times.",
+   "lines": [
+    "{20} minutes to 5",
+    "{5} minutes to 5"
+   ],
+   "draw": {
+    "clock": 2
+   },
+   "test": "0<v[0]<30",
+   "find": "[5,10,15,20,25]",
+   "also": "25, 15 and 10 minutes to 5 also work.",
+   "say": "The minute hand is between 6 and 12.",
+   "ask": "How many minutes until 5 o'clock?",
+   "mistake": "Writes minutes to 4. The next hour is 5.",
+   "steps": [
+    "After half past, we say minutes to the next hour.",
+    "The next hour is 5 o'clock.",
+    "Put the minute hand on 8. Count in 5s to 12: 20.",
+    "So it is 20 minutes to 5."
+   ],
+   "why": "After half past, we count the minutes to the next hour."
+  },
+  "e": {
+   "mode": "add",
+   "p": "The hour hand is gone! What time could it be? Find 3 ways.",
+   "lines": [
+    "{10} minutes to {4}",
+    "{10} minutes to {9}",
+    "{10} minutes to {12}"
+   ],
+   "draw": {
+    "pic": "A clock with numbers 1 to 12 and only 1 hand: a long minute hand on 10."
+   },
+   "test": "v[0]==10 and 1<=v[1]<=12",
+   "find": "[(10,h) for h in range(1,13)]",
+   "count": 12,
+   "also": "Any hour from 1 to 12 works.",
+   "say": "The minute hand tells the minutes. Pick any hour.",
+   "ask": "How many minutes from 10 to 12 on the clock?",
+   "mistake": "Writes 50 minutes to 4. The hand is 10 minutes from 12.",
+   "steps": [
+    "The minute hand is on 10.",
+    "Count in 5s to 12: 5, 10. That is 10 minutes to.",
+    "We do not know the hour, so pick one: 4.",
+    "So it could be 10 minutes to 4."
+   ],
+   "why": "The minute hand tells the minutes and the hour hand tells the hour."
+  }
+ },
+ "g1-temperature": {
+  "y": {
+   "mode": "swap",
+   "slide": 18,
+   "p": "Color both thermometers. B is 10 °C warmer than A.",
+   "lines": [
+    "A {20} °C · B {30} °C"
+   ],
+   "draw": {
+    "pic": "2 empty thermometers, A and B, side by side. Each goes from 0 to 50 °C with a number at every 10. Finished: the red line is up to 20 in A and up to 30 in B."
+   },
+   "test": "v[1]-v[0]==10 and 0<=v[0] and v[1]<=50",
+   "find": "[(a,a+10) for a in range(0,41,5)]",
+   "also": "Check: B is 10 more than A.",
+   "say": "Warmer means a bigger number.",
+   "ask": "Which one has the higher red line?",
+   "mistake": "Makes A warmer than B.",
+   "steps": [
+    "Pick 20 °C for A.",
+    "B is 10 °C warmer: 20 + 10 = 30.",
+    "Color A up to 20 and B up to 30.",
+    "So A is 20 °C and B is 30 °C."
+   ],
+   "why": "When it gets warmer, the red line goes up."
+  },
+  "e": {
+   "mode": "add",
+   "p": "The red line is on a mark between 10 and 20. Find all the temperatures.",
+   "lines": [
+    "{12}, {14}, {16}, {18} °C"
+   ],
+   "draw": {
+    "pic": "A thermometer from 0 to 20 °C, with the numbers 0, 10 and 20. There are 5 equal spaces from 0 to 10 and 5 equal spaces from 10 to 20, so 1 mark = 2 °C. There is no red line. Next to it: 1 mark = 2."
+   },
+   "test": "sorted(v)==[12,14,16,18]",
+   "find": "[t for t in range(0,21,2) if 10<t<20]",
+   "count": 4,
+   "also": "There are 4 temperatures. 11 °C is not on a mark.",
+   "say": "Each mark is 2. Start at 10.",
+   "ask": "What is the first mark after 10?",
+   "mistake": "Counts in 1s: 11, 12, 13, 14.",
+   "steps": [
+    "1 mark is 2 °C.",
+    "Start at 10. The next mark is 12.",
+    "Count in 2s: 14, 16, 18.",
+    "So stop there. The next mark is 20."
+   ],
+   "why": "Every mark is worth the same, so we count in 2s."
+  }
+ },
+ "g1-the-10-times-table": {
+  "y": {
+   "mode": "swap",
+   "slide": 18,
+   "p": "The answer is more than 40 and less than 80. Find 3 facts.",
+   "lines": [
+    "{5} × 10 = {50}",
+    "{6} × 10 = {60}",
+    "{7} × 10 = {70}"
+   ],
+   "test": "10*v[0]==v[1] and 40<v[1]<80",
+   "find": "[n for n in range(0,13) if 40<10*n<80]",
+   "count": 3,
+   "also": "There are only 3 facts.",
+   "say": "Count in 10s. Start after 40.",
+   "ask": "What is 4 × 10?",
+   "mistake": "Uses 4 × 10. The answer is 40, not more than 40.",
+   "steps": [
+    "4 × 10 = 40. That is too small.",
+    "5 × 10 = 50, 6 × 10 = 60 and 7 × 10 = 70.",
+    "8 × 10 = 80. That is too big.",
+    "So the facts are 5 × 10, 6 × 10 and 7 × 10."
+   ],
+   "why": "Each new group of 10 makes the answer 10 more."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "Ali and Sara have 60 pens. The pens are in bags of 10. How many bags each? Find 2 ways.",
+   "lines": [
+    "Ali {4} bags · Sara {2} bags",
+    "Ali {3} bags · Sara {3} bags"
+   ],
+   "test": "10*v[0]+10*v[1]==60 and min(v)>0",
+   "find": "[(a,6-a) for a in range(1,6)]",
+   "count": 5,
+   "also": "Any 2 numbers that make 6 bags are right.",
+   "say": "Count in 10s to 60. That is all the bags.",
+   "ask": "How many bags of 10 make 60?",
+   "mistake": "Writes 40 bags and 20 bags. Those are pens.",
+   "steps": [
+    "Count in 10s to 60: 6 bags.",
+    "Break apart 6: 4 and 2.",
+    "4 × 10 = 40 and 2 × 10 = 20. 40 + 20 = 60.",
+    "So Ali has 4 bags and Sara has 2 bags."
+   ],
+   "why": "6 groups of 10 make 60."
+  }
+ },
+ "g1-the-2-times-table": {
+  "y": {
+   "mode": "swap",
+   "slide": 16,
+   "p": "Use 2 cards each time. Make 3 facts.",
+   "lines": [
+    "{3} × 2 = {6}",
+    "{4} × 2 = {8}",
+    "{6} × 2 = {12}"
+   ],
+   "draw": {
+    "cards": [
+     "3",
+     "4",
+     "6",
+     "8",
+     "12"
+    ]
+   },
+   "test": "v[1]==2*v[0] and set(v)<=set([3,4,6,8,12])",
+   "find": "[(a,2*a) for a in [3,4,6,8,12] if 2*a in [3,4,6,8,12]]",
+   "count": 3,
+   "also": "Card 6 is used 2 times. There are only 3 facts.",
+   "say": "Pick a card. Make that many groups of 2.",
+   "ask": "What is this number times 2?",
+   "mistake": "Writes 4 × 2 = 6. That is 4 + 2.",
+   "steps": [
+    "Pick 3. 3 groups of 2 is 6.",
+    "Pick 4. 4 groups of 2 is 8.",
+    "Pick 6. 6 groups of 2 is 12.",
+    "So the facts are 3 × 2 = 6, 4 × 2 = 8 and 6 × 2 = 12."
+   ],
+   "why": "The first number tells how many groups of 2."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 25,
+   "p": "Ali has 2 times as many dates as Mona. Find 3 ways.",
+   "lines": [
+    "Mona {5} · Ali {10}",
+    "Mona {7} · Ali {14}",
+    "Mona {10} · Ali {20}"
+   ],
+   "test": "v[1]==2*v[0] and v[0]>0",
+   "find": "[(n,2*n) for n in range(1,13)]",
+   "also": "The number for Ali is always even.",
+   "say": "Pick a number for Mona. Times it by 2.",
+   "ask": "Who has more dates?",
+   "mistake": "Gives Ali only 2 more dates.",
+   "steps": [
+    "Pick 5 dates for Mona.",
+    "2 times as many is 5 × 2.",
+    "5 × 2 = 10.",
+    "So Mona has 5 and Ali has 10."
+   ],
+   "why": "2 times as many means 2 equal groups."
+  }
+ },
+ "g1-the-5-and-10-times-tables": {
+  "y": {
+   "mode": "swap",
+   "slide": 16,
+   "p": "Pens cost 5 dh. Books cost 10 dh. Ali spends 40 dh. Find 2 ways.",
+   "lines": [
+    "{4} pens and {2} books = 40 dh",
+    "{2} pens and {3} books = 40 dh"
+   ],
+   "test": "5*v[0]+10*v[1]==40 and min(v)>=0",
+   "find": "[(p,b) for p in range(9) for b in range(5) if 5*p+10*b==40]",
+   "count": 5,
+   "also": "6 pens and 1 book also works.",
+   "say": "2 pens cost the same as 1 book.",
+   "ask": "How much do your books cost?",
+   "mistake": "Buys 4 pens and 4 books. That is 60 dh.",
+   "steps": [
+    "Pick 2 books: 2 × 10 = 20 dh.",
+    "40 − 20 = 20 dh is left for pens.",
+    "4 × 5 = 20, so buy 4 pens.",
+    "So 4 pens and 2 books cost 40 dh."
+   ],
+   "why": "2 fives make 1 ten."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Make both sides the same. Find 3 ways.",
+   "lines": [
+    "{2} × 10 = {4} × 5",
+    "{3} × 10 = {6} × 5",
+    "{6} × 10 = {12} × 5"
+   ],
+   "test": "10*v[0]==5*v[1] and v[0]>0",
+   "find": "[(n,2*n) for n in range(1,11)]",
+   "also": "You need 2 times as many fives as tens.",
+   "say": "1 ten is the same as 2 fives.",
+   "ask": "How many fives make 2 tens?",
+   "mistake": "Writes the same number in both boxes.",
+   "steps": [
+    "Pick 2 tens: 2 × 10 = 20.",
+    "Count in 5s to 20: 5, 10, 15, 20.",
+    "That is 4 fives.",
+    "So 2 × 10 = 4 × 5."
+   ],
+   "why": "1 ten is 2 fives, so we need 2 times as many fives."
+  }
+ },
+ "g1-the-5-times-table": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "Sandwiches cost 5 dh each. Ali pays with 50 dh and gets change. Find 2 ways.",
+   "lines": [
+    "{6} sandwiches cost {30} dh. Change: {20} dh",
+    "{9} sandwiches cost {45} dh. Change: {5} dh"
+   ],
+   "test": "v[1]==5*v[0] and v[2]==50-v[1]>0 and v[0]>0",
+   "find": "[(n,5*n,50-5*n) for n in range(1,10)]",
+   "count": 9,
+   "also": "Ali can buy 1 to 9 sandwiches.",
+   "say": "Count in 5s. Then take away from 50.",
+   "ask": "How much do the sandwiches cost?",
+   "mistake": "Buys 10 sandwiches. Then there is no change.",
+   "steps": [
+    "Pick 6 sandwiches.",
+    "6 × 5 = 30 dh.",
+    "50 − 30 = 20 dh.",
+    "So Ali buys 6 sandwiches and gets 20 dh change."
+   ],
+   "why": "Each sandwich is 5 dh more, so we count in 5s."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Find all the missing numbers from 1 to 12.",
+   "lines": [
+    "{ } × 5 < 25"
+   ],
+   "test": "v[0]=='' or v[0] in [1,2,3,4]",
+   "find": "[n for n in range(1,13) if 5*n<25]",
+   "count": 4,
+   "also": "1, 2, 3 and 4. 5 × 5 is 25.",
+   "say": "Count in 5s. Stop before 25.",
+   "ask": "What is 4 × 5?",
+   "mistake": "Writes 5. 5 × 5 = 25 is not less than 25.",
+   "steps": [
+    "1 × 5 = 5 and 2 × 5 = 10.",
+    "3 × 5 = 15 and 4 × 5 = 20.",
+    "5 × 5 = 25. That is the same, not less.",
+    "So the numbers are 1, 2, 3 and 4."
+   ],
+   "why": "Fewer fives make a smaller answer."
+  }
+ },
+ "g1-two-step-problems-us-dollars-cents": {
+  "y": {
+   "mode": "add",
+   "p": "Omar has QR 20. Omar buys 2 toys. QR 5 is left. Find 2 ways.",
+   "lines": [
+    "20 − {8} − {7} = 5",
+    "20 − {12} − {3} = 5"
+   ],
+   "test": "20-v[0]-v[1]==5 and min(v)>0",
+   "find": "[(a,15-a) for a in range(1,15)]",
+   "also": "Check: the 2 toys cost QR 15 in all.",
+   "say": "First find how much money Omar spends.",
+   "ask": "How much do the 2 toys cost in all?",
+   "mistake": "Makes the 2 toys cost QR 5 in all.",
+   "steps": [
+    "20 − 5 = 15. Omar spends QR 15.",
+    "Break apart 15: 8 and 7.",
+    "20 − 8 = 12 and 12 − 7 = 5.",
+    "So the toys can cost QR 8 and QR 7."
+   ],
+   "why": "The money spent and the money left make QR 20."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 22,
+   "p": "You have QR 30. Buy 2 different things. How much is left? Find 2 ways.",
+   "lines": [
+    "{6} + {12} = {18} · 30 − {18} = {12}",
+    "{6} + {9} = {15} · 30 − {15} = {15}"
+   ],
+   "draw": {
+    "pic": "4 things in a row with price tags: book QR 6, cap QR 9, game QR 12, bag QR 20."
+   },
+   "test": "v[0]!=v[1] and set(v[:2])<=set([6,9,12,20]) and v[0]+v[1]==v[2]==v[3]<=30 and v[4]==30-v[2]",
+   "find": "[(a,b,30-a-b) for a,b in it.combinations([6,9,12,20],2) if a+b<=30]",
+   "count": 5,
+   "also": "You cannot buy the game and the bag. That is QR 32.",
+   "say": "Add first. Then take away from 30.",
+   "ask": "How much do the 2 things cost in all?",
+   "mistake": "Takes away only 1 price.",
+   "steps": [
+    "Pick the book and the game.",
+    "Add: 6 + 12 = 18.",
+    "Subtract: 30 − 18 = 12.",
+    "So QR 12 is left."
+   ],
+   "why": "First find the total cost. Then take it away from the money."
+  }
+ },
+ "g1-unit-fractions": {
+  "y": {
+   "mode": "swap",
+   "slide": 18,
+   "p": "Draw 2 shapes with equal parts. Shade 1 part. Write 2 different unit fractions.",
+   "lines": [
+    "[1/{3}]",
+    "[1/{6}]"
+   ],
+   "draw": {
+    "pic": "2 empty spaces to draw in, side by side. Finished: a bar with 3 equal parts and 1 part shaded, and a bar with 6 equal parts and 1 part shaded."
+   },
+   "test": "v[0]>=2",
+   "find": "[(1,n) for n in range(2,11)]",
+   "also": "Check: equal parts, 1 shaded, and different bottom numbers.",
+   "say": "The bottom number is how many equal parts.",
+   "ask": "How many equal parts did you make?",
+   "mistake": "Makes parts that are not equal.",
+   "steps": [
+    "Draw a bar. Make 3 equal parts. Shade 1.",
+    "That is 1 third.",
+    "Draw a bar. Make 6 equal parts. Shade 1.",
+    "So the fractions are 1 third and 1 sixth."
+   ],
+   "why": "A unit fraction is 1 equal part of the whole."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Make equal groups. Circle 1 group. Write the fraction.",
+   "lines": [
+    "{3} equal groups · [1/{3}] is circled"
+   ],
+   "draw": {
+    "pic": "12 counters in 3 rows of 4, with no circles. Finished: 1 row of 4 counters is circled."
+   },
+   "test": "v[0]==v[1] and 12%v[0]==0 and v[0]>1",
+   "find": "[n for n in range(2,13) if 12%n==0]",
+   "count": 5,
+   "also": "2, 4, 6 or 12 equal groups also work.",
+   "say": "The bottom number is how many equal groups.",
+   "ask": "Do all your groups have the same number?",
+   "mistake": "Writes how many counters are in the group on the bottom.",
+   "steps": [
+    "There are 12 counters in 3 rows.",
+    "Each row has 4. That is 3 equal groups.",
+    "Circle 1 row.",
+    "So 1 third of the counters is circled."
+   ],
+   "why": "A unit fraction can be 1 of the equal groups."
+  }
+ },
+ "g1-use-a-place-value-chart": {
+  "y": {
+   "mode": "add",
+   "p": "Draw base 10 in the chart. Use more ones than tens. Write the number.",
+   "lines": [
+    "{2} tens and {5} ones. The number is {25}."
+   ],
+   "draw": {
+    "pic": "An empty place value chart with 2 columns, Tens and Ones. Finished: 2 tens rods in the Tens column and 5 small cubes in the Ones column."
+   },
+   "test": "v[2]==10*v[0]+v[1] and 0<=v[0]<v[1]<=9",
+   "find": "[10*t+o for t in range(1,10) for o in range(10) if o>t]",
+   "also": "Check: more cubes than rods, and 9 cubes or fewer.",
+   "say": "Rods go in Tens. Cubes go in Ones.",
+   "ask": "Do you have more cubes than rods?",
+   "mistake": "Looks at the 2 rods and says 20 is more than 5.",
+   "steps": [
+    "Draw 2 rods in Tens.",
+    "Draw more than 2 cubes in Ones: 5.",
+    "2 tens and 5 ones.",
+    "So the number is 25."
+   ],
+   "why": "The chart shows how many tens and how many ones."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Use 2 cards. Make a number more than 50. Find 3 numbers.",
+   "lines": [
+    "{8} tens and {3} ones = {83}",
+    "{5} tens and {8} ones = {58}",
+    "{5} tens and {3} ones = {53}"
+   ],
+   "draw": {
+    "cards": [
+     "3",
+     "5",
+     "8"
+    ]
+   },
+   "test": "v[2]==10*v[0]+v[1]>50 and v[0]!=v[1] and set(v[:2])<=set([3,5,8])",
+   "find": "[10*a+b for a,b in it.permutations([3,5,8],2) if 10*a+b>50]",
+   "count": 4,
+   "also": "85 also works. There are 4 numbers.",
+   "say": "The tens digit must be 5 or 8.",
+   "ask": "Which card goes in Tens?",
+   "mistake": "Puts 3 in Tens. 38 is less than 50.",
+   "steps": [
+    "More than 50 needs 5 or more tens.",
+    "Put 8 in Tens and 3 in Ones: 83.",
+    "Put 5 in Tens and 8 in Ones: 58.",
+    "So 53 works too: 5 tens and 3 ones."
+   ],
+   "why": "The Tens digit tells how many tens, so it matters most."
+  }
+ },
+ "g1-use-arrays": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "Draw 2 different arrays. Each array has 12 counters.",
+   "lines": [
+    "{3} rows of {4} = 12",
+    "{2} rows of {6} = 12"
+   ],
+   "draw": {
+    "dots": [
+     12,
+     6
+    ]
+   },
+   "test": "v[0]*v[1]==12",
+   "find": "[(a,12//a) for a in range(1,13) if 12%a==0]",
+   "also": "4 rows of 3 and 6 rows of 2 work.",
+   "say": "Every row has the same number.",
+   "ask": "How many counters are in each row?",
+   "mistake": "Draws rows that are not the same.",
+   "steps": [
+    "Draw 4 counters in a row.",
+    "Count in 4s to 12: 4, 8, 12. That is 3 rows.",
+    "For the next array, draw 6 in a row: 6, 12.",
+    "So 3 rows of 4 and 2 rows of 6 both make 12."
+   ],
+   "why": "The same total can make different arrays."
+  },
+  "e": {
+   "mode": "add",
+   "p": "An array has 4 rows. It has fewer than 20 counters. Find 3 ways.",
+   "lines": [
+    "4 × {2} = {8}",
+    "4 × {3} = {12}",
+    "4 × {4} = {16}"
+   ],
+   "test": "4*v[0]==v[1]<20 and v[0]>0",
+   "find": "[(n,4*n) for n in range(1,6) if 4*n<20]",
+   "count": 4,
+   "also": "4 × 1 = 4 also works.",
+   "say": "Each row has the same number. There are 4 rows.",
+   "ask": "How many counters are in each row?",
+   "mistake": "Uses 5 in each row. 20 is not fewer than 20.",
+   "steps": [
+    "Put 3 counters in each row.",
+    "There are 4 rows: 3 + 3 + 3 + 3 = 12.",
+    "12 is fewer than 20.",
+    "So 4 × 3 = 12 works."
+   ],
+   "why": "4 rows of a number is 4 equal groups."
+  }
+ },
+ "g1-use-lines-of-symmetry-to-complete-shapes": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "Draw half of a shape. Complete it. Both sides must match.",
+   "draw": {
+    "pic": "A square grid, 8 squares wide and 6 squares tall, with a red dashed vertical line of symmetry down the middle. Finished: a house shape on the grid. It is 4 squares wide, 2 squares on each side of the line, and its top vertex is on the line."
+   },
+   "open": "The shape is closed. Each vertex on the left has a match on the right, in the same row and the same number of squares from the line.",
+   "also": "Count from the line to each vertex on both sides.",
+   "say": "Start on the line and end on the line.",
+   "ask": "How many squares is this vertex from the line?",
+   "mistake": "Copies the half. It does not match when folded.",
+   "steps": [
+    "Draw half a house left of the line.",
+    "Mark a vertex 2 squares left of the line.",
+    "Mark its match 2 squares right of the line.",
+    "So join the vertices and both sides match."
+   ],
+   "why": "Matching vertices are the same distance from the line."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Draw 2 different shapes. Each has 4 sides. Draw a line of symmetry on each.",
+   "draw": {
+    "pic": "2 empty square grids, side by side, each 6 squares wide and 5 squares tall. Finished: a rectangle with a vertical line down the middle, and a trapezoid with a vertical line down the middle."
+   },
+   "open": "Both shapes have 4 straight sides, and the 2 sides match when you fold on the line. The shapes are different.",
+   "also": "Check: fold on the line. Both sides match.",
+   "say": "Draw the line first. Then draw 2 matching sides.",
+   "ask": "Do both sides match when you fold?",
+   "mistake": "Draws a line that is not in the middle.",
+   "steps": [
+    "Draw a rectangle that is 4 squares wide.",
+    "Draw a line down the middle: 2 squares on each side.",
+    "Draw a trapezoid with 2 matching sides.",
+    "So draw its line down the middle too."
+   ],
+   "why": "A line of symmetry makes 2 sides that match."
+  }
+ },
+ "g1-write-numbers-to-100-in-expanded-form": {
+  "y": {
+   "mode": "add",
+   "p": "Pick numbers between 80 and 90. Write 3 in expanded form.",
+   "lines": [
+    "{83} = {80} + {3}",
+    "{87} = {80} + {7}",
+    "{81} = {80} + {1}"
+   ],
+   "test": "80<v[0]<90 and v[1]==80 and v[1]+v[2]==v[0]",
+   "find": "[(80+n,80,n) for n in range(1,10)]",
+   "count": 9,
+   "also": "Only the ones part changes.",
+   "say": "Every number has 8 tens.",
+   "ask": "How many ones are in your number?",
+   "mistake": "Writes 83 = 8 + 3.",
+   "steps": [
+    "Pick 83.",
+    "It has 8 tens and 3 ones.",
+    "8 tens is 80.",
+    "So 83 = 80 + 3."
+   ],
+   "why": "All the numbers from 81 to 89 have 8 tens."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Use 1 blue card and 1 red card. Make 3 numbers.",
+   "lines": [
+    "{30} + {4} = {34}",
+    "{50} + {8} = {58}",
+    "{30} + {8} = {38}"
+   ],
+   "draw": {
+    "pic": "4 number cards in a row: 30 and 50 are blue, 4 and 8 are red."
+   },
+   "test": "v[0] in [30,50] and v[1] in [4,8] and v[0]+v[1]==v[2]",
+   "find": "[a+b for a in [30,50] for b in [4,8]]",
+   "count": 4,
+   "also": "50 + 4 = 54 also works. There are 4 numbers.",
+   "say": "Blue is the tens part. Red is the ones part.",
+   "ask": "Which number has 3 tens and 4 ones?",
+   "mistake": "Writes 30 + 4 = 304.",
+   "steps": [
+    "Pick 30. It is 3 tens.",
+    "Pick 4. It is 4 ones.",
+    "3 tens and 4 ones is 34.",
+    "So 30 + 4 = 34."
+   ],
+   "why": "The tens part and the ones part make the number."
+  }
+ },
+ "g1-write-numbers-to-100-in-words": {
+  "y": {
+   "mode": "add",
+   "p": "Use 2 word cards each time. Make a number. Find 3 ways.",
+   "lines": [
+    "{twenty-three} = {23}",
+    "{sixty-eight} = {68}",
+    "{twenty-eight} = {28}"
+   ],
+   "draw": {
+    "cards": [
+     "twenty",
+     "sixty",
+     "three",
+     "eight"
+    ]
+   },
+   "words": true,
+   "test": "{'twenty-three':23,'twenty-eight':28,'sixty-three':63,'sixty-eight':68}[v[0]]==v[1]",
+   "find": "[23,28,63,68]",
+   "count": 4,
+   "also": "sixty-three = 63 also works. There are 4 ways.",
+   "say": "Say the tens word first. Then say the ones word.",
+   "ask": "Which cards are tens words?",
+   "mistake": "Writes three-twenty, with the ones word first.",
+   "steps": [
+    "Pick a tens word: twenty.",
+    "Pick a ones word: three.",
+    "Put a small line between them: twenty-three.",
+    "So twenty-three is 23."
+   ],
+   "why": "We say and write the tens first, then the ones."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 27,
+   "p": "Pick 2 numbers between 40 and 50. Write them in words.",
+   "lines": [
+    "{43} = {forty-three}",
+    "{46} = {forty-six}"
+   ],
+   "words": true,
+   "test": "40<v[0]<50 and v[1]=='forty-'+['one','two','three','four','five','six','seven','eight','nine'][v[0]-41]",
+   "find": "list(range(41,50))",
+   "count": 9,
+   "also": "Check: forty has no u.",
+   "say": "Write forty. Then write the ones word.",
+   "ask": "How do we spell the tens word?",
+   "mistake": "Writes fourty with a u.",
+   "steps": [
+    "Pick 43. It has 4 tens and 3 ones.",
+    "4 tens is forty.",
+    "3 ones is three.",
+    "So 43 is forty-three."
+   ],
+   "why": "We write the tens word, a small line, then the ones word."
+  }
+ }
+}

@@ -107,19 +107,20 @@
   "answer": "The perimeter is 12 cm."
  },
  "youdo-6": {
-  "goal": "We find: how far Sara walks.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "The 2 long sides are 6 m. The 2 short sides are 4 m.",
-   "All the way around is the perimeter. Add each side once: 6 + 4 = 10. 10 + 6 = 16.",
-   "So 16 + 4 = 20. Sara walks 20 m."
+   "Draw 2 rows of 2 squares.",
+   "Count the sides on the edge: 8 cm.",
+   "Draw 4 squares in a line. Count the edge: 10 cm.",
+   "So the perimeters are 8 cm and 10 cm."
   ],
-  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "why": "Shapes with the same squares can have different edges.",
   "say": [
-   "All the way around is the perimeter.",
-   "Add each side once.",
-   "Sara walks 20 m."
+   "Count the sides on the edge only.",
+   "perimeter 8 cm and perimeter 10 cm"
   ],
-  "answer": "Sara walks 20 m."
+  "answer": "Perimeter 8 cm and perimeter 10 cm. 2 rows of 2 is 8 cm. All other shapes are 10 cm.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["perimeter ? cm and perimeter ? cm"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["perimeter ? cm and perimeter ? cm"]}], [{"k": "own"}, {"k": "eq", "rows": ["perimeter 8 cm and perimeter ? cm"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M95.71 47.86h44.86v44.86h-44.86z", "y"], ["paint", "M140.57 47.86h44.86v44.86h-44.86z", "y"], ["paint", "M95.71 92.71h44.86v44.86h-44.86z", "y"], ["paint", "M140.57 92.71h44.86v44.86h-44.86z", "y"], ["fill", 95.71428571428571, 47.857142857142854, 89.71428571428571, 89.71428571428571, "y"], ["path", "M95.71 47.86h89.71v89.71h-89.71z", "r"], ["t", 140.57142857142856, 162.24285714285713, "8 cm", "k", 26], ["paint", "M320 47.86h44.86v44.86h-44.86z", "y"], ["paint", "M364.86 47.86h44.86v44.86h-44.86z", "y"], ["paint", "M409.71 47.86h44.86v44.86h-44.86z", "y"], ["paint", "M454.57 47.86h44.86v44.86h-44.86z", "y"], ["fill", 320.0, 47.857142857142854, 179.42857142857142, 44.857142857142854, "y"], ["path", "M320 47.86h179.43v44.86h-179.43z", "b"], ["t", 409.71428571428567, 117.38571428571427, "10 cm", "k", 26]]}, {"k": "eq", "rows": ["perimeter 8 cm and perimeter 10 cm"]}]]}
  },
  "exit-0": {
   "goal": "We find: the perimeter of the square.",

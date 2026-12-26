@@ -280,38 +280,41 @@
   "answer": "There are 7 leaves."
  },
  "youdo-6": {
-  "goal": "We find: how many more pencils are 7 inches than 5 inches.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Each X is 1 pencil.",
-   "Find 7 and 5 on the number line.",
-   "Count the Xs above 7 and above 5.",
-   "Subtract to find how many more.",
-   "So 3 − 1 = 2. 2 more pencils are 7 inches than 5 inches."
+   "Put 1 X at 5.",
+   "1 + 2 = 3, so put 3 X at 7.",
+   "That is 4 X. 8 − 4 = 4 more.",
+   "Put 2 X at 6 and 2 X at 8.",
+   "So there are 8 X, with 2 more at 7 than at 5."
   ],
-  "why": "The difference between the two stacks tells how many more.",
+  "why": "Each X is 1 object.",
   "say": [
-   "Count the Xs above 7.",
-   "Count the Xs above 5.",
-   "3 − 1 = 2.",
-   "2 more pencils."
+   "Start with 5 inches.",
+   "Then do 7 inches.",
+   "There are 8 X,",
+   "with 2 more at 7"
   ],
-  "answer": "2 more pencils are 7 inches than 5 inches."
+  "answer": "There are 8 X, with 2 more at 7 than at 5. Count: 8 X in all. The other X can go anywhere.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M197 146l26 26m0 -26l-26 26", "r"], ["path", "M307 146l26 26m0 -26l-26 26", "r"], ["path", "M307 104l26 26m0 -26l-26 26", "r"], ["path", "M417 146l26 26m0 -26l-26 26", "r"], ["path", "M417 104l26 26m0 -26l-26 26", "r"], ["path", "M417 62l26 26m0 -26l-26 26", "r"], ["path", "M527 146l26 26m0 -26l-26 26", "r"], ["path", "M527 104l26 26m0 -26l-26 26", "r"]]}]}
  },
  "youdo-7": {
-  "goal": "We find: how many objects are longer than 5 inches.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Each X is 1 object.",
-   "Longer than 5 inches means the numbers to the right of 5: 6, 7 and 8.",
-   "Count the Xs above each one.",
-   "So 1 + 2 + 1 = 4. 4 objects are longer than 5 inches."
+   "Longer than 5 is 6, 7 or 8.",
+   "Put 4 X there: 2 at 6, 1 at 7 and 1 at 8.",
+   "7 − 4 = 3 X are left.",
+   "So put 3 X at 3, 4 or 5."
   ],
-  "why": "Longer than 5 means every number to the right of 5, so we add those stacks.",
+  "why": "Every X is above the length of 1 object.",
   "say": [
-   "Longer than 5 is right of 5.",
-   "1 + 2 + 1 = 4.",
-   "4 objects are longer."
+   "5 inches is not longer",
+   "than 5 inches.",
+   "Put 3 X at 3,",
+   "4 or 5."
   ],
-  "answer": "4 objects are longer than 5 inches."
+  "answer": "Put 3 X at 3, 4 or 5. 4 X are above 6, 7 or 8. The others are not.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M145 146l26 26m0 -26l-26 26", "r"], ["path", "M253 146l26 26m0 -26l-26 26", "r"], ["path", "M253 104l26 26m0 -26l-26 26", "r"], ["path", "M361 146l26 26m0 -26l-26 26", "r"], ["path", "M361 104l26 26m0 -26l-26 26", "r"], ["path", "M469 146l26 26m0 -26l-26 26", "r"], ["path", "M577 146l26 26m0 -26l-26 26", "r"]]}]}
  },
  "pre-0": {
   "goal": "We find: how long the pencil is.",

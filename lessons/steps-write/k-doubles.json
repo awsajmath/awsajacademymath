@@ -116,20 +116,21 @@
   "answer": "2. Double 2 is 4."
  },
  "youdo-4": {
-  "goal": "We find: the number that doubles to make 10.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Draw a box with 2 equal parts.",
-   "Draw the 10 dots, 1 in each part in turn.",
-   "Count the dots in 1 part.",
-   "So double 5 is 10. The number is 5."
+   "Pick card 5.",
+   "5 + 5 = 10.",
+   "Find card 10.",
+   "So double 5 is 10."
   ],
-  "why": "Double means 2 equal parts, and 1 part of 10 is the number. Check: double 5 is 5 + 5 = 10.",
+  "why": "Double means add the same number again.",
   "say": [
-   "Share 10 into 2 parts.",
-   "5 in each part.",
-   "Double 5 is 10."
+   "Pick a card. Add the same number.",
+   "Find that card.",
+   "Double 1 is 2."
   ],
-  "answer": "5. Double 5 is 10."
+  "answer": "Double 1 is 2 · Double 2 is 4 · Double 5 is 10. These are all the ways. Use card 2 again.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Double ? is ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Double ? is ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["Double ? is ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["Double ? is ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["Double 1 is 2.", "Double 2 is 4.", "Double 5 is 10."]}]]}
  },
  "ido-0": {
   "goal": "We find: double 5, and 5 + 5.",
@@ -447,5 +448,22 @@
   ],
   "answer": "Double 4 is 8.",
   "keep": [{"k": "gk", "p": [["cu", [[4, "r"], [4, "b"]], {"per": 4}], ["eq", "{r:4} + {b:4}", 44]]}, 1, 2, {"k": "gk", "p": [["cu", [[4, "r"], [4, "b"]], {"per": 4}], ["eq", "{r:4} + {b:4} = [8]", 44]]}]
+ },
+ "youdo-7": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 3 dots.",
+   "Draw 3 more dots.",
+   "Count all: 6.",
+   "So double 3 is 6."
+  ],
+  "why": "Double means the same number 2 times.",
+  "say": [
+   "Draw your dots.",
+   "Draw the same number again.",
+   "Double 3 is 6."
+  ],
+  "answer": "Double 3 is 6. Pick from 0 to 5. Both boxes must match.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Double 3 is ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Double 3 is ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["Double 3 is ?."]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M86.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}, {"k": "eq", "rows": ["Double 3 is 6."]}]]}
  }
 }

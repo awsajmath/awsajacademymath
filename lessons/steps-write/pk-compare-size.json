@@ -400,28 +400,21 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: the tallest tower.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Look at the 3 towers.",
-   "Look at the tops. Which is highest?",
-   "So the yellow tower is tallest. Circle it."
+   "Look at the red star.",
+   "Find a smaller star. Color it.",
+   "Look at every star. Color all the smaller ones.",
+   "So 3 stars are smaller than the red star."
   ],
-  "why": "The tallest tower has the highest top.",
+  "why": "Smaller means it takes less space.",
   "say": [
-   "Look at the tops.",
-   "The yellow tower is tallest."
+   "Look at the red star each time.",
+   "3 stars are smaller",
+   "than the red star."
   ],
-  "answer": "The yellow tower in the middle is the tallest.",
-  "pic": {
-   "fp": "1uk2ut3",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-10, -46, 296, 326]},
-    {"k": "own", "crop": [-10, -46, 296, 326], "marks": [["arrow", 26, 136, 26, 176], ["arrow", 138, -40, 138, 0], ["arrow", 250, 92, 250, 132]]},
-    {"k": "own", "crop": [-10, -46, 296, 326], "marks": [["path", "M122 -4h32a14 14 0 0 1 14 14v252a14 14 0 0 1 -14 14h-32a14 14 0 0 1 -14 -14v-252a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "Find all 3. One star is the same size.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M26.82 178L32.75 193.85L49.65 194.58L36.41 205.11L40.93 221.42L26.82 212.08L12.72 221.42L17.24 205.11L4 194.58L20.9 193.85z", "y"], ["paint", "M267.45 174L274.36 192.49L294.08 193.35L278.64 205.63L283.91 224.65L267.45 213.76L250.99 224.65L256.27 205.63L240.82 193.35L260.54 192.49z", "y"], ["paint", "M615.08 180L620.51 194.52L636 195.2L623.87 204.86L628.01 219.8L615.08 211.24L602.15 219.8L606.29 204.86L594.15 195.2L609.65 194.52z", "y"]]}]}
  },
  "youdo-4": {
   "goal": "We find: the small star.",
@@ -452,5 +445,22 @@
   ],
   "answer": "The big fish is on the left.",
   "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-6, -2, 328, 172]}, {"k": "own", "crop": [-6, -2, 328, 172], "marks": [["path", "M14 38h130a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-130a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "y"], ["path", "M242 97h56a14 14 0 0 1 14 14v26a14 14 0 0 1 -14 14h-56a14 14 0 0 1 -14 -14v-26a14 14 0 0 1 14 -14Z", "y"]]}, {"k": "own", "crop": [-6, -2, 328, 172], "marks": [["path", "M14 38h130a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-130a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "b"]]}]}
+ },
+ "youdo-6": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw a small ball.",
+   "Draw a bigger ball next to it.",
+   "Draw a ball that is bigger again.",
+   "So the last ball is the biggest."
+  ],
+  "why": "We look at 2 things to see which is bigger.",
+  "say": [
+   "Start with a small ball.",
+   "Then go bigger.",
+   "The last ball is the biggest."
+  ],
+  "answer": "The last ball is the biggest. Check: small, bigger, biggest.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M117 125a28 28 0 1 1 56 0a28 28 0 1 1 -56 0z", "r"], ["paint", "M117 125Q145 105.4 173 125", "r"], ["paint", "M117 125Q145 144.6 173 125", "r"], ["paint", "M191 125a54 54 0 1 1 108 0a54 54 0 1 1 -108 0z", "r"], ["paint", "M191 125Q245 87.2 299 125", "r"], ["paint", "M191 125Q245 162.8 299 125", "r"], ["paint", "M326 125a94 94 0 1 1 188 0a94 94 0 1 1 -188 0z", "r"], ["paint", "M326 125Q420 59.2 514 125", "r"], ["paint", "M326 125Q420 190.8 514 125", "r"]]}]}
  }
 }

@@ -542,20 +542,21 @@
   "pic": {"first": true, "make": [["Build the bottom layer: 2 rows of 3 cubes.", {"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true}], ["Put 3 cubes on top, in the back row. It looks like the picture.", {"k": "own", "marks": []}], ["Lift the top layer. Look under it. The hidden cubes are in the back row. Count all the cubes.", [{"k": "box", "l": 3, "w": 1, "h": 1, "cubes": true, "t": "top layer"}, {"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true, "t": "bottom layer"}]]], "see": [["Look at the bottom layer. Draw it from above: 2 rows of 3 squares. The 2 orange cubes are hidden.", [{"k": "own", "marks": []}, {"k": "gk", "p": [["t", "back", "n", 20], ["grid", 3, 2, {"f": [[0, 0, "o"], [0, 1, "y"], [1, 0, "o"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"]]}], ["t", "front", "n", 20]]}]], ["Draw the top layer: 1 row of 3 squares.", [{"k": "own", "marks": []}, {"k": "gk", "p": [["row", ["col", ["t", "bottom layer", "n", 22], ["grid", 3, 2, {"f": [[0, 0, "o"], [0, 1, "y"], [1, 0, "o"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"]]}]], ["col", ["t", "top layer", "n", 22], ["grid", 3, 1, {"f": [[0, 0, "y"], [1, 0, "y"], [2, 0, "y"]]}]]]]}]], ["So count the squares in both layers. Write the volume.", [{"k": "gk", "p": [["row", ["col", ["t", "bottom layer", "n", 22], ["grid", 3, 2, {"f": [[0, 0, "o"], [0, 1, "y"], [1, 0, "o"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"]]}]], ["col", ["t", "top layer", "n", 22], ["grid", 3, 1, {"f": [[0, 0, "y"], [1, 0, "y"], [2, 0, "y"]]}]]]]}, {"k": "eq", "rows": ["6 + 3 = ?"]}]]], "write": [[{"k": "own", "marks": []}, {"k": "gk", "p": [["col", ["t", "bottom layer", "n", 22], ["grid", 3, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"]]}]]]}], [{"k": "own", "marks": []}, {"k": "gk", "p": [["t", "back", "n", 20], ["grid", 3, 2, {"f": [[0, 0, "o"], [0, 1, "y"], [1, 0, "o"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"]]}], ["t", "front", "n", 20]]}], [{"k": "own", "marks": []}, {"k": "gk", "p": [["row", ["col", ["t", "bottom layer", "n", 22], ["grid", 3, 2, {"f": [[0, 0, "o"], [0, 1, "y"], [1, 0, "o"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"]]}]], ["col", ["t", "top layer", "n", 22], ["grid", 3, 1, {"f": [[0, 0, "y"], [1, 0, "y"], [2, 0, "y"]]}]]]]}], [{"k": "gk", "p": [["row", ["col", ["t", "bottom layer", "n", 22], ["grid", 3, 2, {"f": [[0, 0, "o"], [0, 1, "y"], [1, 0, "o"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"]]}]], ["col", ["t", "top layer", "n", 22], ["grid", 3, 1, {"f": [[0, 0, "y"], [1, 0, "y"], [2, 0, "y"]]}]]]]}, {"k": "eq", "rows": ["6 + 3 = ?"]}]]}
  },
  "youdo-10": {
-  "goal": "We find: how many more cubes B needs.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "A has 2 rows of 5 cubes: 10 cm³.",
-   "B has 2 layers of 3 cubes: 6 cm³.",
-   "Find how many more: 10 − 6.",
-   "So 10 − 6 = 4. B needs 4 more cubes."
+   "The volume is 18 cubes.",
+   "Try 2 equal layers.",
+   "9 + 9 = 18, so each layer has 9 cubes.",
+   "So 2 layers of 9 cubes = 18 cm³."
   ],
-  "why": "Shapes made of the same number of cubes have the same volume.",
+  "why": "Different solids can have the same volume.",
   "say": [
-   "A is 10 cubic centimeters.",
-   "B is 6 cubic centimeters.",
-   "B needs 4 more cubes."
+   "Each cube is 1 cm³.",
+   "We need 18 cubes.",
+   "2 layers of 9 cubes",
+   "= 18 cm³"
   ],
-  "answer": "A is 10 cm³ and B is 6 cm³. B needs 4 more cubes.",
-  "pic": {"first": true, "make": [["Build A: 2 rows of 5 cubes.", {"k": "box", "l": 5, "w": 2, "h": 1, "cubes": true, "t": "A"}], ["Build B: 2 layers of 3 cubes.", {"k": "box", "l": 3, "w": 1, "h": 2, "cubes": true, "t": "B"}], ["Put more cubes with B until it has the same number as A. Count the cubes you put.", [{"k": "box", "l": 5, "w": 2, "h": 1, "cubes": true, "t": "A"}, {"k": "box", "l": 3, "w": 1, "h": 2, "cubes": true, "t": "B"}]]], "see": [["Count the cubes in A: 2 rows of 5. Count the cubes in B: 2 layers of 3.", {"k": "own", "marks": []}], ["Draw a bar for A: 10. Draw a bar for B under it: 6.", {"k": "bar", "rows": [{"lab": "A", "parts": [[10, "10", "o"]]}, {"lab": "B", "parts": [[6, "6", "g"]]}]}], ["So look at the part that is missing. Write how many more cubes B needs.", [{"k": "bar", "rows": [{"lab": "A", "parts": [[10, "10", "o"]]}, {"lab": "B", "parts": [[6, "6", "g"], [4, "?", "w"]]}]}, {"k": "eq", "rows": ["10 − 6 = ?"]}]]], "write": [{"k": "own", "marks": []}, {"k": "own", "marks": []}, [{"k": "bar", "rows": [{"lab": "A", "parts": [[10, "10", "o"]]}, {"lab": "B", "parts": [[6, "6", "g"], [4, "?", "w"]]}]}, {"k": "eq", "rows": ["10 − 6 = ?"]}], [{"k": "bar", "rows": [{"lab": "A", "parts": [[10, "10", "o"]]}, {"lab": "B", "parts": [[6, "6", "g"], [4, "?", "w"]]}]}, {"k": "eq", "rows": ["10 − 6 = ?"]}]]}
+  "answer": "2 layers of 9 cubes = 18 cm³ · 3 layers of 6 cubes = 18 cm³ · 6 layers of 3 cubes = 18 cm³. Also 1 layer of 18, 9 of 2 or 18 of 1.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? layers of ? cubes = 18 cm³"]}]], "write": [{"k": "eq", "rows": ["? layers of ? cubes = 18 cm³"]}, {"k": "eq", "rows": ["2 layers of ? cubes = 18 cm³"]}, {"k": "eq", "rows": ["2 layers of 9 cubes = 18 cm³"]}, {"k": "eq", "rows": ["2 layers of 9 cubes = 18 cm³", "3 layers of 6 cubes = 18 cm³", "6 layers of 3 cubes = 18 cm³"]}]}
  }
 }

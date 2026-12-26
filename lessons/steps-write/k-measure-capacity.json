@@ -517,41 +517,22 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: all the rows of full cups.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Row A: the water is at the top. Full.",
-   "Row B: the water is not at the top. Not full.",
-   "Row C: the water is at the top. Full.",
-   "So circle rows A and C."
+   "Draw 3 glasses.",
+   "Each glass needs 2 cups.",
+   "Count in 2s: 2, 4, 6.",
+   "So 6 cups fill 3 glasses."
   ],
-  "why": "A full cup has water up to the top.",
+  "why": "Each glass needs the same number of cups.",
   "say": [
-   "Look at the top.",
-   "A and C are full.",
-   "B is not full."
+   "Draw the glasses.",
+   "Count 2 cups for each glass.",
+   "3 glasses.",
+   "6 cups."
   ],
-  "answer": "Rows A and C are full.",
-  "pic": {
-   "fp": "1k5oejo",
-   "make": [
-    ["Fill 3 cups to the top.", {"k": "own", "crop": [0, -6, 340, 84], "marks": [["fill", 140, 72, 60, 50, "w"], ["line", 5, 16, 81, 16, "r"], ["line", 115, 16, 191, 16, "r"], ["line", 225, 16, 301, 16, "r"]]}],
-    ["Fill 3 cups only half way.", {"k": "own", "crop": [372, -6, 340, 84], "marks": [["fill", 512, 72, 60, 50, "w"], ["line", 377, 16, 453, 16, "r"], ["line", 487, 16, 563, 16, "r"], ["line", 597, 16, 673, 16, "r"]]}],
-    ["Put a finger at the top. Which group is full?", [{"k": "own", "crop": [0, -6, 340, 84], "h": 150, "marks": [["line", 5, 16, 81, 16, "r"], ["line", 115, 16, 191, 16, "r"], ["line", 225, 16, 301, 16, "r"], ["fill", 140, 72, 60, 50, "w"]]}, {"k": "own", "crop": [372, -6, 340, 84], "h": 150, "marks": [["line", 377, 16, 453, 16, "r"], ["line", 487, 16, 563, 16, "r"], ["line", 597, 16, 673, 16, "r"], ["fill", 512, 72, 60, 50, "w"]]}]]
-   ],
-   "see": [
-    ["Point to row A. Point to row B. Point to row C.", {"k": "own", "crop": [0, -4, 1074, 122]}],
-    ["Look at row A. Does the water touch the red lines?", {"k": "own", "crop": [0, -6, 340, 128], "marks": [["line", 5, 16, 81, 16, "r"], ["line", 115, 16, 191, 16, "r"], ["line", 225, 16, 301, 16, "r"]]}],
-    ["Look at row B. Does the water touch the red lines?", {"k": "own", "crop": [372, -6, 340, 128], "marks": [["line", 377, 16, 453, 16, "r"], ["line", 487, 16, 563, 16, "r"], ["line", 597, 16, 673, 16, "r"]]}],
-    ["Look at row C. Does the water touch the red lines?", {"k": "own", "crop": [744, -6, 340, 128], "marks": [["line", 749, 16, 825, 16, "r"], ["line", 859, 16, 935, 16, "r"], ["line", 969, 16, 1045, 16, "r"]]}],
-    ["So circle all the rows with full cups.", {"k": "own", "crop": [0, -4, 1074, 122], "marks": [["line", 5, 16, 81, 16, "r"], ["line", 115, 16, 191, 16, "r"], ["line", 225, 16, 301, 16, "r"], ["line", 377, 16, 453, 16, "r"], ["line", 487, 16, 563, 16, "r"], ["line", 597, 16, 673, 16, "r"], ["line", 749, 16, 825, 16, "r"], ["line", 859, 16, 935, 16, "r"], ["line", 969, 16, 1045, 16, "r"]]}]
-   ],
-   "write": [
-    {"k": "own", "crop": [0, -6, 340, 128], "marks": [["line", 5, 16, 81, 16, "r"], ["line", 115, 16, 191, 16, "r"], ["line", 225, 16, 301, 16, "r"]]},
-    {"k": "own", "crop": [372, -6, 340, 128], "marks": [["line", 377, 16, 453, 16, "r"], ["line", 487, 16, 563, 16, "r"], ["line", 597, 16, 673, 16, "r"]]},
-    {"k": "own", "crop": [744, -6, 340, 128], "marks": [["line", 749, 16, 825, 16, "r"], ["line", 859, 16, 935, 16, "r"], ["line", 969, 16, 1045, 16, "r"]]},
-    [{"k": "own", "crop": [-4, -6, 384, 82], "marks": [["line", 5, 16, 81, 16, "r"], ["line", 115, 16, 191, 16, "r"], ["line", 225, 16, 301, 16, "r"], ["t", 346, 38, "A", "k", 46], ["path", "M-1,-3 h378 v76 h-378 Z", "b"]], "h": 122}, {"k": "own", "crop": [368, -6, 384, 82], "marks": [["line", 377, 16, 453, 16, "r"], ["line", 487, 16, 563, 16, "r"], ["line", 597, 16, 673, 16, "r"], ["t", 718, 38, "B", "k", 46]], "h": 122}, {"k": "own", "crop": [740, -6, 384, 82], "marks": [["line", 749, 16, 825, 16, "r"], ["line", 859, 16, 935, 16, "r"], ["line", 969, 16, 1045, 16, "r"], ["t", 1090, 38, "C", "k", 46], ["path", "M743,-3 h378 v76 h-378 Z", "b"]], "h": 122}]
-   ]
-  }
+  "answer": "3 glasses. 6 cups. 4 glasses are 8 cups. 5 glasses are 10 cups.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 glasses. ? cups."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 glasses. ? cups."]}], [{"k": "own"}, {"k": "eq", "rows": ["3 glasses. ? cups."]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M136 22H220L210 138H146z", "b"], ["path", "M122.64 177.12h41.76l-4.06 41.76h-33.64zM163.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"], ["path", "M184.64 177.12h41.76l-4.06 41.76h-33.64zM225.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"], ["paint", "M278 22H362L352 138H288z", "b"], ["path", "M264.64 177.12h41.76l-4.06 41.76h-33.64zM305.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"], ["path", "M326.64 177.12h41.76l-4.06 41.76h-33.64zM367.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"], ["paint", "M420 22H504L494 138H430z", "b"], ["path", "M406.64 177.12h41.76l-4.06 41.76h-33.64zM447.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"], ["path", "M468.64 177.12h41.76l-4.06 41.76h-33.64zM509.82 187.56c13.92 -2.32 12.76 18.56 -2.32 18.56", "r"]]}, {"k": "eq", "rows": ["3 glasses. 6 cups."]}]]}
  },
  "exit-0": {
   "goal": "We find: how many cups fill 2 glasses.",
@@ -601,5 +582,22 @@
   ],
   "answer": "10 cups fill 2 buckets.",
   "pic": {"fp": "nldrzl", "make": [["Put 5 full cups by 1 bucket.", {"k": "own", "marks": [["t", 67, 74, "1", "k", 26]], "h": 170}], ["Get bucket 2. Put 5 more cups by it.", [{"k": "own", "marks": [["t", 67, 74, "1", "k", 26]], "h": 170}, {"k": "own", "marks": [["t", 67, 74, "2", "k", 26]], "h": 170}]], ["Put 1 cube in each cup. Then count the cubes.", [{"k": "own", "marks": [["t", 67, 74, "1", "k", 26], ["fill", 227, 84, 22, 22, "y"], ["fill", 227, 84, 22, 22, "y"], ["path", "M227,84 h22 v22 h-22 Z", "k"], ["fill", 333, 84, 22, 22, "y"], ["fill", 333, 84, 22, 22, "y"], ["path", "M333,84 h22 v22 h-22 Z", "k"], ["fill", 439, 84, 22, 22, "y"], ["fill", 439, 84, 22, 22, "y"], ["path", "M439,84 h22 v22 h-22 Z", "k"], ["fill", 545, 84, 22, 22, "y"], ["fill", 545, 84, 22, 22, "y"], ["path", "M545,84 h22 v22 h-22 Z", "k"], ["fill", 651, 84, 22, 22, "y"], ["fill", 651, 84, 22, 22, "y"], ["path", "M651,84 h22 v22 h-22 Z", "k"]], "h": 170}, {"k": "own", "marks": [["t", 67, 74, "2", "k", 26], ["fill", 227, 84, 22, 22, "y"], ["fill", 227, 84, 22, 22, "y"], ["path", "M227,84 h22 v22 h-22 Z", "k"], ["fill", 333, 84, 22, 22, "y"], ["fill", 333, 84, 22, 22, "y"], ["path", "M333,84 h22 v22 h-22 Z", "k"], ["fill", 439, 84, 22, 22, "y"], ["fill", 439, 84, 22, 22, "y"], ["path", "M439,84 h22 v22 h-22 Z", "k"], ["fill", 545, 84, 22, 22, "y"], ["fill", 545, 84, 22, 22, "y"], ["path", "M545,84 h22 v22 h-22 Z", "k"], ["fill", 651, 84, 22, 22, "y"], ["fill", 651, 84, 22, 22, "y"], ["path", "M651,84 h22 v22 h-22 Z", "k"]], "h": 170}]]], "see": [["Point to the bucket. Point to the cups that fill it.", {"k": "own"}], ["5 cups fill bucket 1.", {"k": "own", "marks": [["t", 67, 74, "1", "k", 26], ["path", "M202,56 h518 v66 h-518 Z", "b"]]}], ["Now fill bucket 2. It needs 5 more cups.", [{"k": "own", "marks": [["t", 67, 74, "1", "k", 26], ["path", "M202,56 h518 v66 h-518 Z", "b"]], "h": 170}, {"k": "own", "marks": [["t", 67, 74, "2", "k", 26], ["path", "M202,56 h518 v66 h-518 Z", "b"]], "h": 170}]], ["Start at 5. Count on the cups for bucket 2.", [{"k": "own", "marks": [["t", 67, 74, "1", "k", 26], ["t", 662, 94, "5", "k", 28]], "h": 170}, {"k": "own", "marks": [["t", 67, 74, "2", "k", 26], ["t", 238, 94, "6", "k", 28], ["t", 344, 94, "7", "k", 28], ["t", 450, 94, "8", "k", 28], ["t", 556, 94, "9", "k", 28], ["t", 662, 94, "?", "k", 28]], "h": 170}]], ["So write how many cups fill 2 buckets.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "{b:5} + {b:5} = [?]", 44]]}]]], "write": [{"k": "own", "marks": [["t", 67, 74, "1", "k", 26], ["path", "M202,56 h518 v66 h-518 Z", "b"]]}, [{"k": "own", "marks": [["t", 67, 74, "1", "k", 26], ["path", "M202,56 h518 v66 h-518 Z", "b"]], "h": 170}, {"k": "own", "marks": [["t", 67, 74, "2", "k", 26], ["path", "M202,56 h518 v66 h-518 Z", "b"]], "h": 170}], [{"k": "own", "marks": [["t", 67, 74, "1", "k", 26], ["t", 662, 94, "5", "k", 28]], "h": 170}, {"k": "own", "marks": [["t", 67, 74, "2", "k", 26], ["t", 238, 94, "6", "k", 28], ["t", 344, 94, "7", "k", 28], ["t", 450, 94, "8", "k", 28], ["t", 556, 94, "9", "k", 28], ["t", 662, 94, "?", "k", 28]], "h": 170}], [{"k": "own", "marks": [["t", 67, 74, "1", "k", 26], ["t", 662, 94, "5", "k", 28]], "h": 150}, {"k": "own", "marks": [["t", 67, 74, "2", "k", 26], ["t", 238, 94, "6", "k", 28], ["t", 344, 94, "7", "k", 28], ["t", 450, 94, "8", "k", 28], ["t", 556, 94, "9", "k", 28], ["t", 662, 94, "10", "b", 28]], "h": 150}, {"k": "gk", "p": [["eq", "5 + 5 = {b:10}", 44]]}]]}
+ },
+ "youdo-10": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Color 5 cups.",
+   "We need more than 5. Color 2 more.",
+   "Count the full cups: 7.",
+   "So the capacity is 7 cups."
+  ],
+  "why": "We count full cups to find the capacity.",
+  "say": [
+   "Color each cup to the top.",
+   "Then count.",
+   "The capacity is 7 cups."
+  ],
+  "answer": "The capacity is 7 cups. 6, 7, 8 or 9 cups are right.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The capacity is ? cups."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The capacity is ? cups."]}], [{"k": "own"}, {"k": "eq", "rows": ["The capacity is ? cups."]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M221 72H259L254 122H226z", "b"], ["paint", "M266 72H304L299 122H271z", "b"], ["paint", "M311 72H349L344 122H316z", "b"], ["paint", "M356 72H394L389 122H361z", "b"], ["paint", "M401 72H439L434 122H406z", "b"], ["paint", "M446 72H484L479 122H451z", "b"], ["paint", "M491 72H529L524 122H496z", "b"]]}, {"k": "eq", "rows": ["The capacity is 7 cups."]}]]}
  }
 }

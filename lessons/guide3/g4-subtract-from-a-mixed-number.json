@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is 3 2/5 − 1?",
+   "say": "Take the whole first. The fraction stays the same.",
+   "ask": "What is left after you take away 3?",
    "look_for": {
-    "right": "3 2/8 m",
-    "mistake": "Writes 3 1/5: takes 1 from the numerator."
+    "right": "4 5/8 − 3 − 2/8 = 1 3/8 · 4 5/8 − 3 − 1/8 = 1 4/8 · 4 5/8 − 3 − 4/8 = 1 1/8. With 3, take away 1, 2, 3 or 4 eighths.",
+    "mistake": "Takes the whole number from the numerator."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 3 2/5 − 1?",
    "look_for": {
-    "right": "1: 3 − 1 = 2; 2 2/5 · 2: 2/5 = 4/10 ; 7/10 − 4/10 = 3/10 ; 3 3/10 · 3: 4 5/8 − 1 = 3 5/8 ; 3 5/8 − 3/8 = 3 2/8 m",
+    "right": "1: 3 − 1 = 2; 2 2/5 · 2: 2/5 = 4/10 ; 7/10 − 4/10 = 3/10 ; 3 3/10 · 3: 4 5/8 − 3 − 2/8 = 1 3/8 · 4 5/8 − 3 − 1/8 = 1 4/8 · 4 5/8 − 3 − 4/8 = 1 1/8. With 3, take away 1, 2, 3 or 4 eighths.",
     "mistake": "Writes 3 1/5: takes 1 from the numerator."
    }
   },
@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "Count on from 7 5/8 to 8.",
-   "ask": "What is the difference between 7 5/8 and 8?",
+   "say": "Change the halves or thirds to sixths.",
+   "ask": "How many sixths are in 1 half?",
    "look_for": {
-    "right": "3/8",
-    "mistake": "Writes 5/8: names the part, not the jump."
+    "right": "3 5/6 − 1/2 = 3 2/6 · 3 5/6 − 1/3 = 3 3/6 · 3 5/6 − 2/3 = 3 1/6. These are the only 3 ways.",
+    "mistake": "Takes 1 from 5 without changing to sixths."
    }
   }
  ]

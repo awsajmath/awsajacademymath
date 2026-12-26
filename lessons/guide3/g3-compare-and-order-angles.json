@@ -24,5 +24,6 @@
   {"n": 22, "say": "One angle is a right angle that is turned.", "ask": "Does turning an angle change its size?", "look_for": {"right": "B", "mistake": "Circles A: thinks a turned right angle is smaller."}},
   {"n": 23, "say": "Check each angle with the right angle checker.", "ask": "Which angles open wider than the checker?", "look_for": {"right": "A and C", "mistake": "Circles B: it is close to a right angle but less."}},
   {"n": 24, "say": "Both angles are acute, so I lay one on the other.", "ask": "Which angle opens less?", "look_for": {"right": "B", "mistake": "Says they are the same because both are acute."}},
-  {"n": 25, "say": "Think about where the right angle is.", "ask": "Is obtuse greater or less than a right angle?", "look_for": {"right": "Yes. Obtuse is greater; acute is less.", "mistake": "Circles No: thinks a big acute angle can beat an obtuse one."}}
+  {"n": 25, "say": "Think about where the right angle is.", "ask": "Is obtuse greater or less than a right angle?", "look_for": {"right": "Yes. Obtuse is greater; acute is less.", "mistake": "Circles No: thinks a big acute angle can beat an obtuse one."}},
+  {"n": 26, "say": "A bigger turn makes a greater angle.", "ask": "Which angles turn less than a right angle?", "look_for": {"right": "The order is acute, right, obtuse. Example: an acute, a right and an obtuse angle.", "mistake": "Draws longer lines to make a greater angle."}}
  ]}

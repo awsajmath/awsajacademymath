@@ -484,30 +484,37 @@
   }
  },
  "youdo-5": {
-  "goal": "We find: how to show 18 with counters.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Look at the number. It is 18.",
-   "Fill the first frame. That is 10.",
-   "Count on to 18. How many more?",
-   "So draw 8 more. 10 and 8 make 18."
+   "17 has 10 and 7. 7 is more than 5.",
+   "18 has 10 and 8. 8 is more than 5.",
+   "14 has 10 and 4. 4 is not more than 5.",
+   "So 17 and 18 work."
   ],
-  "why": "10 fill the first frame, and 8 more make 18.",
+  "why": "The second digit tells how many more than 10.",
   "say": [
-   "Fill the frame: 10.",
-   "18 has 10 and 8."
+   "Build the number.",
+   "Look at the cubes after 10.",
+   "17 and 18 work."
   ],
-  "answer": "10 counters and 8 more show 18.",
-  "pic": {
-   "fp": "1nd1y4s",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-70, -8, 428, 412], "marks": [["path", "M105 -4h78a14 14 0 0 1 14 14v92a14 14 0 0 1 -14 14h-78a14 14 0 0 1 -14 -14v-92a14 14 0 0 1 14 -14Z", "y"]], "h": 500},
-    {"k": "own", "crop": [-70, -8, 428, 412], "marks": [["paint", "M12 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M68 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M124 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M180 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M236 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M12 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M68 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M124 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M180 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M236 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["t", 318, 196, "10", "k", 38]], "h": 500},
-    {"k": "own", "crop": [-70, -8, 428, 412], "marks": [["paint", "M12 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M68 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M124 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M180 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M236 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M12 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M68 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M124 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M180 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M236 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["t", 318, 196, "10", "k", 38], ["t", 32, 312, "11", "k", 28], ["t", 88, 312, "12", "k", 28], ["t", 144, 312, "13", "k", 28], ["t", 200, 312, "14", "k", 28], ["t", 256, 312, "15", "k", 28], ["t", 32, 368, "16", "k", 28], ["t", 88, 368, "17", "k", 28], ["t", 144, 368, "18", "k", 28], ["t", 318, 340, "?", "k", 30]], "h": 500},
-    {"k": "own", "crop": [-70, -8, 428, 412], "marks": [["paint", "M12 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M68 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M124 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M180 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M236 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M12 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M68 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M124 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M180 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M236 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["t", 318, 196, "10", "k", 38], ["paint", "M12 312a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "b", 1], ["paint", "M68 312a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "b", 1], ["paint", "M124 312a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "b", 1], ["paint", "M180 312a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "b", 1], ["paint", "M236 312a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "b", 1], ["paint", "M12 368a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "b", 1], ["paint", "M68 368a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "b", 1], ["paint", "M124 368a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "b", 1], ["t", 32, 312, "11", "k", 22], ["t", 88, 312, "12", "k", 22], ["t", 144, 312, "13", "k", 22], ["t", 200, 312, "14", "k", 22], ["t", 256, 312, "15", "k", 22], ["t", 32, 368, "16", "k", 22], ["t", 88, 368, "17", "k", 22], ["t", 144, 368, "18", "k", 22], ["t", 318, 340, "8", "b", 46]], "h": 500}
-   ]
-  },
-  "note": "The student may use any color."
+  "answer": "17 and 18 work. 16 and 19 also work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M87 3h66v82h-66z", "y"], ["t", 120.0, 44, "17", "k", 36], ["paint", "M247 3h66v82h-66z", "y"], ["t", 280.0, 44, "18", "k", 36]]}]}
+ },
+ "youdo-6": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick card 6.",
+   "Color 10 cubes yellow.",
+   "Color 6 more cubes blue.",
+   "So 10 and 6 is 16."
+  ],
+  "why": "Each number from 14 to 19 has 10 and more.",
+  "say": [
+   "Color the top row first.",
+   "That is 10.",
+   "10 and 6 is 16."
+  ],
+  "answer": "10 and 6 is 16. Card 4 makes 14, 7 makes 17, 9 makes 19.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 213, 2, 94, 94, "r"], ["paint", "M20 108h60v60h-60z", "y"], ["paint", "M80 108h60v60h-60z", "y"], ["paint", "M140 108h60v60h-60z", "y"], ["paint", "M200 108h60v60h-60z", "y"], ["paint", "M260 108h60v60h-60z", "y"], ["paint", "M320 108h60v60h-60z", "y"], ["paint", "M380 108h60v60h-60z", "y"], ["paint", "M440 108h60v60h-60z", "y"], ["paint", "M500 108h60v60h-60z", "y"], ["paint", "M560 108h60v60h-60z", "y"], ["paint", "M20 180h60v60h-60z", "b"], ["paint", "M80 180h60v60h-60z", "b"], ["paint", "M140 180h60v60h-60z", "b"], ["paint", "M200 180h60v60h-60z", "b"], ["paint", "M260 180h60v60h-60z", "b"], ["paint", "M320 180h60v60h-60z", "b"]]}]}
  }
 }

@@ -156,15 +156,24 @@
   },
   {
    "n": 18,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is the order from smallest?",
+   "say": "Change each amount to hundredths.",
+   "ask": "How many hundredths are in 1 half?",
    "look_for": {
-    "right": "1: > (0.7 = 70%) · 2: = · 3: 18%, 3/5 , 0.7 · 4: No. 40 fiftieths = 80 hundredths = 80%, and 80% is more than 78%.",
-    "mistake": "Ordering by the digits only."
+    "right": "3/5 < 0.7 < 85%. Change all 3 to percents to check the order.",
+    "mistake": "Compares 3, 7 and 85, not hundredths."
    }
   },
   {
    "n": 19,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is the order from smallest?",
+   "look_for": {
+    "right": "1: > (0.7 = 70%) · 2: = · 3: 18%, 3/5 , 0.7 · 4: No. 40 fiftieths = 80 hundredths = 80%, and 80% is more than 78%. · 5: 3/5 < 0.7 < 85%. Change all 3 to percents to check the order.",
+    "mistake": "Ordering by the digits only."
+   }
+  },
+  {
+   "n": 20,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "Which is greater, 4/5 or 85%?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Now try this one on your own.",
    "ask": "What is 1 half as a percent?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Now try this one on your own.",
    "ask": "What is each one as a percent?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Change each one to a percent.",
    "ask": "Is 0.09 greater than 10%?",
    "look_for": {
@@ -200,12 +209,12 @@
    }
   },
   {
-   "n": 23,
-   "say": "Change each one to a percent, then add.",
-   "ask": "Who eats the most?",
+   "n": 24,
+   "say": "Change 0.7 and 3 fourths to percents.",
+   "ask": "What percent is 0.7?",
    "look_for": {
-    "right": "25%, 30%, 20%: Bea eats the most. 25 + 30 + 20 = 75, so 25% is left.",
-    "mistake": "Choosing Ali because 4 is a big number."
+    "right": "71, 72, 73 and 74. There are 4 numbers.",
+    "mistake": "Thinks 0.7 is 7%."
    }
   }
  ]

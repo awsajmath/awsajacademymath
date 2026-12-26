@@ -524,38 +524,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: all the scales that show a mass of 4 cubes.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Each scale has 4 cubes.",
-   "The mass is 4 cubes when the scale is level.",
-   "Look at each scale. Is one side lower?",
-   "B has one side lower. A and C are level.",
-   "So circle A and C."
+   "Pick cards 3 and 5.",
+   "5 is more than 3.",
+   "The can is heavier, so it gets 5.",
+   "So the apple is 3 cubes and the can is 5 cubes."
   ],
-  "why": "Level means both sides have the same mass.",
+  "why": "More cubes means heavier.",
   "say": [
-   "Look at each scale.",
-   "B is not level.",
-   "A and C are level."
+   "Use 2 cards.",
+   "The can needs the greater number.",
+   "apple 3 cubes · can 5 cubes"
   ],
-  "answer": "A and C show a mass of 4 cubes.",
-  "pic": {
-   "fp": "1ukubup",
-   "make": [
-    ["Put a real cup in one pan. That side goes down.", {"k": "own", "crop": [-8, 20, 284, 200], "marks": [["fill", 81, -60, 275, 192.6, "w"], ["fill", 105.6, 129.1, 356, 140, "w"], ["fill", 77.1, 147.1, 356, 140, "w"], ["fill", 124.0, 103.1, 20.1, 7.7, "n"], ["fill", 121.9, 110.8, 24.2, 7.7, "n"], ["fill", 119.8, 118.4, 28.4, 7.7, "n"], ["fill", 117.7, 126.1, 32.6, 7.7, "n"], ["fill", 115.6, 133.8, 36.8, 7.7, "n"], ["fill", 113.5, 141.4, 40.9, 7.7, "n"], ["fill", 111.5, 149.1, 45.1, 7.7, "n"], ["fill", 109.4, 156.8, 49.2, 7.7, "n"], ["fill", 107.3, 164.4, 53.4, 7.7, "n"], ["fill", 105.2, 172.1, 57.6, 7.7, "n"], ["fill", 103.1, 179.8, 61.8, 7.7, "n"], ["fill", 101.0, 187.4, 65.9, 7.7, "n"], ["path", "M100,195.1 H168 L143,103.1 H125 Z", "k"], ["line", 79.5, 115.5, 213.2, 85.1, "k"], ["line", 79.5, 114.0, 213.2, 83.6, "k"], ["dot", 134, 103.1, "k"], ["line", 213.2, 85.1, 213.2, 97.1, "k"], ["fill", 165.7, 97.1, 95.0, 2, "n"], ["fill", 170.2, 99.1, 85.9, 2, "n"], ["fill", 175.3, 101.1, 75.8, 2, "n"], ["fill", 181.2, 103.1, 64.0, 2, "n"], ["fill", 188.4, 105.1, 49.6, 2, "n"], ["line", 163.6, 97.1, 262.8, 97.1, "k"], ["path", "M163.6,97.1 Q213.2,121.1 262.8,97.1", "k"]]}],
-    ["Put 4 cubes in the other pan. Count them. Is it level?", {"k": "own", "crop": [-10, 50, 284, 170], "marks": [["t", 192.1, 132.5, "1", "w", 26], ["t", 213.2, 132.5, "2", "w", 26], ["t", 234.2, 132.5, "3", "w", 26], ["t", 192.1, 111.5, "4", "w", 26]]}],
-    ["Now try a heavier cup with 4 cubes. Is it level?", {"k": "own", "crop": [274, 50, 284, 170], "marks": [["t", 476.1, 110.5, "1", "w", 26], ["t", 497.2, 110.5, "2", "w", 26], ["t", 518.2, 110.5, "3", "w", 26], ["t", 476.1, 89.5, "4", "w", 26]]}],
-    ["Look at your 2 scales. Which one tells the mass of the cup?", {"k": "own", "crop": [-10, 50, 560, 218]}]
-   ],
-   "see": [
-    ["Point to scale A, scale B and scale C.", {"k": "own", "crop": [-4, 40, 842, 232]}],
-    ["Count the cubes on each scale.", {"k": "own", "marks": [["t", 213, 200, "?", "b", 30], ["t", 497, 178, "?", "b", 30], ["t", 781, 200, "?", "b", 30]], "crop": [-4, 40, 842, 232]}],
-    ["Each scale has 4 cubes. Now look at A. Is one side lower?", [{"k": "own", "h": 190, "marks": [["t", 213, 200, "4", "b", 30], ["t", 497, 178, "4", "b", 30], ["t", 781, 200, "4", "b", 30], ["path", "M1.0,60.0 h264.0 v158.0 h-264.0 Z", "b"]], "crop": [-4, 40, 842, 232]}, {"k": "own", "crop": [-10, 50, 284, 170], "h": 190, "marks": [["path", "M0,133.1 h8 M16,133.1 h8 M32,133.1 h8 M48,133.1 h8 M64,133.1 h8 M80,133.1 h8 M96,133.1 h8 M112,133.1 h8 M128,133.1 h8 M144,133.1 h8 M160,133.1 h8 M176,133.1 h8 M192,133.1 h8 M208,133.1 h8 M224,133.1 h8 M240,133.1 h8 M256,133.1 h8", "b"]]}]],
-    ["Look at B. Is one side lower?", [{"k": "own", "h": 190, "marks": [["path", "M285.0,60.0 h264.0 v158.0 h-264.0 Z", "b"]], "crop": [-4, 40, 842, 232]}, {"k": "own", "crop": [274, 50, 284, 170], "h": 190, "marks": [["path", "M284,133.1 h8 M300,133.1 h8 M316,133.1 h8 M332,133.1 h8 M348,133.1 h8 M364,133.1 h8 M380,133.1 h8 M396,133.1 h8 M412,133.1 h8 M428,133.1 h8 M444,133.1 h8 M460,133.1 h8 M476,133.1 h8 M492,133.1 h8 M508,133.1 h8 M524,133.1 h8 M540,133.1 h8", "b"]]}]],
-    ["Look at C. Is one side lower?", [{"k": "own", "h": 190, "marks": [["path", "M569.0,60.0 h264.0 v158.0 h-264.0 Z", "b"]], "crop": [-4, 40, 842, 232]}, {"k": "own", "crop": [558, 50, 284, 170], "h": 190, "marks": [["path", "M568,133.1 h8 M584,133.1 h8 M600,133.1 h8 M616,133.1 h8 M632,133.1 h8 M648,133.1 h8 M664,133.1 h8 M680,133.1 h8 M696,133.1 h8 M712,133.1 h8 M728,133.1 h8 M744,133.1 h8 M760,133.1 h8 M776,133.1 h8 M792,133.1 h8 M808,133.1 h8 M824,133.1 h8", "b"]]}]],
-    ["So circle all the scales that show a mass of 4 cubes.", {"k": "own", "crop": [-4, 40, 842, 232]}]
-   ]
-  }
+  "answer": "Apple 3 cubes · can 5 cubes · apple 5 cubes · can 8 cubes. Use 2 cards each time. 3 and 8 also works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["apple 3 cubes · can 5 cubes", "apple 5 cubes · can 8 cubes"]}]]}
  },
  "youdo-7": {
   "goal": "We find: which side goes down.",
@@ -657,5 +640,22 @@
   "answer": "The car is heavier.",
   "note": "The numbers are only in the picture; they are taken from the guide and key.",
   "pic": {"fp": "iwduyr", "first": true, "make": [["Put the car on a balance. Add cubes until it is level.", {"k": "own", "crop": [0, 66, 316, 200], "h": 300}], ["Do the same with the apple.", {"k": "own", "crop": [326, 66, 312, 200], "h": 300}], ["Look at the 2 sets of cubes. Which has more?", {"k": "own", "crop": [0, 66, 638, 200]}]], "see": [["Look at the 2 balances. Each one is level.", {"k": "own", "crop": [0, 66, 638, 200]}], ["Count the cubes that balance the car.", {"k": "own", "crop": [0, 66, 638, 200], "marks": [["t", 222.8, 139.6, "1", "k", 17], ["t", 246.6, 139.6, "2", "k", 17], ["t", 270.4, 139.6, "3", "k", 17], ["t", 222.8, 115.8, "4", "k", 17], ["t", 246.6, 88, "? cubes", "b", 26]]}], ["Count the cubes that balance the apple.", {"k": "own", "crop": [0, 66, 638, 200], "marks": [["t", 222.8, 139.6, "1", "k", 17], ["t", 246.6, 139.6, "2", "k", 17], ["t", 270.4, 139.6, "3", "k", 17], ["t", 222.8, 115.8, "4", "k", 17], ["t", 246.6, 88, "? cubes", "b", 26], ["t", 552.8, 139.6, "1", "k", 17], ["t", 576.6, 139.6, "2", "k", 17], ["t", 576.6, 88, "? cubes", "b", 26]]}], ["So circle the heavier one. More cubes means heavier.", [{"k": "own", "crop": [0, 66, 638, 200], "marks": [["t", 246.6, 88, "? cubes", "b", 26], ["t", 576.6, 88, "? cubes", "b", 26]]}, {"k": "gk", "p": [["opt", ["car", "apple"]]]}]]], "write": [{"k": "own", "crop": [0, 66, 638, 200], "marks": [["t", 222.8, 139.6, "1", "k", 17], ["t", 246.6, 139.6, "2", "k", 17], ["t", 270.4, 139.6, "3", "k", 17], ["t", 222.8, 115.8, "4", "k", 17], ["t", 246.6, 115.8, "5", "k", 17], ["t", 246.6, 88, "5 cubes", "b", 26]]}, {"k": "own", "crop": [0, 66, 638, 200], "marks": [["t", 222.8, 139.6, "1", "k", 17], ["t", 246.6, 139.6, "2", "k", 17], ["t", 270.4, 139.6, "3", "k", 17], ["t", 222.8, 115.8, "4", "k", 17], ["t", 246.6, 115.8, "5", "k", 17], ["t", 246.6, 88, "5 cubes", "b", 26], ["t", 552.8, 139.6, "1", "k", 17], ["t", 576.6, 139.6, "2", "k", 17], ["t", 600.4, 139.6, "3", "k", 17], ["t", 576.6, 88, "3 cubes", "b", 26]]}, {"k": "own", "crop": [0, 66, 638, 200], "marks": [["t", 246.6, 88, "5 cubes", "b", 26], ["t", 576.6, 88, "3 cubes", "b", 26], ["ring", 206, 100, 81, 56]]}, [{"k": "own", "crop": [0, 66, 638, 200], "marks": [["t", 246.6, 88, "5 cubes", "b", 26], ["t", 576.6, 88, "3 cubes", "b", 26]]}, {"k": "gk", "p": [["opt", [["car", "now"], "apple"]]]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "The mass of the ball is 6 cubes.",
+   "6 cubes make the scale level.",
+   "The ball stays down with fewer than 6.",
+   "So 4 cubes is a right answer."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The ball is 6 cubes.",
+   "Draw fewer than 6.",
+   "I drew 4 cubes."
+  ],
+  "answer": "I drew 4 cubes. 1, 2, 3, 4 or 5 cubes are right.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["I drew ? cubes."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["I drew ? cubes."]}], [{"k": "own"}, {"k": "eq", "rows": ["I drew ? cubes."]}], [{"k": "own"}, {"k": "eq", "rows": ["I drew ? cubes."]}], [{"k": "own", "marks": [["paint", "M442 33h34v34h-34z", "r"], ["paint", "M476 33h34v34h-34z", "r"], ["paint", "M510 33h34v34h-34z", "r"], ["paint", "M544 33h34v34h-34z", "r"]]}, {"k": "eq", "rows": ["I drew 4 cubes."]}]]}
  }
 }

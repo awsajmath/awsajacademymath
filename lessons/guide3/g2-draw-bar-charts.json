@@ -17,12 +17,12 @@
   {"n": 15, "say": "Start at the first star and go as far as you can.", "ask": "How tall is the bar for Fish?", "look_for": {"right": "a bar up to 4", "mistake": "Drawing the Fish bar to 5."}},
   {"n": 16, "say": "Find 2 on the scale, then draw the bar up to it.", "ask": "How tall is the bar for Blue?", "look_for": {"right": "a bar up to 2", "mistake": "Draws the Blue bar to 3: counts the lines from 1, not 0."}},
   {"n": 17, "say": "Read each number in the table, then draw its bar.", "ask": "How tall is the bar for Blue?", "look_for": {"right": "bars to 3, 6, 4 and 1", "mistake": "Draws the bars in the wrong order: Blue gets Red's 3."}},
-  {"n": 18, "say": "Match each color in the table to its bar.", "ask": "How tall is the bar for Yellow?", "look_for": {"right": "bars to 6, 7, 5 and 2", "mistake": "Draws Yellow to 6: copies the Blue number."}},
-  {"n": 19, "say": "Let's check your You Do answers.", "ask": "How tall are the bars in problem 3?", "look_for": {"right": "1: a bar up to 4 · 2: a bar up to 2 · 3: bars to 3, 6, 4 and 1 · 4: bars to 6, 7, 5 and 2", "mistake": "Skipping a row of the table."}},
+  {"n": 18, "say": "Each line up is 1 vote.", "ask": "How many votes will you give Cat?", "look_for": {"right": "Draw Cat 4, Dog 6 and Fish 1. Dog is 2 more than Cat. Fish is the shortest.", "mistake": "Draws Dog up to 2."}},
+  {"n": 19, "say": "Let's check your You Do answers.", "ask": "How tall are the bars in problem 3?", "look_for": {"right": "1: a bar up to 4 · 2: a bar up to 2 · 3: bars to 3, 6, 4 and 1 · 4: Draw Cat 4, Dog 6 and Fish 1. Dog is 2 more than Cat. Fish is the shortest.", "mistake": "Skipping a row of the table."}},
   {"n": 20, "say": "Work alone, then check how you feel.", "ask": "How tall is the bar for Pear?", "look_for": {"right": "a bar up to 5", "mistake": "Draws the bar to 4: counts the 0 line as 1."}},
   {"n": 21, "say": "Read across from the top of the bar to the scale.", "ask": "How many chose Dog?", "look_for": {"right": "7", "mistake": "Says 6: reads the line below the top of the bar."}},
   {"n": 22, "say": "The scale goes up in 2s, so find where 5 goes.", "ask": "Where does the Run bar stop?", "look_for": {"right": "a bar halfway between 4 and 6", "mistake": "Draws to 10: counts 5 lines, not 5 on the scale."}},
   {"n": 23, "say": "Check each bar against the table.", "ask": "Which bar is wrong?", "look_for": {"right": "Walk (it shows 5, the table says 3)", "mistake": "Circles Car: picks the tallest bar, not the one that does not match."}},
-  {"n": 24, "say": "Put together to find all; compare to find how many more.", "ask": "How many votes are there in all?", "look_for": {"right": "20; 5", "mistake": "Adding 7 + 2 for how many more."}},
+  {"n": 24, "say": "An odd number ends halfway between 2 lines.", "ask": "Where does a bar for 5 end?", "look_for": {"right": "Run 4, Swim 6 and Bike 5 make 15 votes. Check: the 3 bars add to 15.", "mistake": "Counts each line as 1 vote."}},
   {"n": 25, "say": "How many more means find the difference.", "ask": "How many more chose Red than Blue?", "look_for": {"right": "3", "mistake": "Writing 11: adding."}}
  ]}

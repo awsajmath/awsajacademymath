@@ -30,6 +30,8 @@
   "26e60a3ecc": "I *substitute* 7 for c. / I multiply first. | 5 × 7 = [35]. / [35] − 8 = [27].",
   "c99014497c": "I *substitute* both letters. / I multiply first, / then add. | 4 × 3 = [12]. / 2 × 9 = [18]. / [12] + [18] = [30].",
   "fddd0245bf": "k is the *number of km*. / I put in 12 for k. | 3 × 12 = [36]. / [36] + 5 = [41]. / The ride costs QR [41].",
-  "feaec93119": "I *substitute* 4 for a. / I multiply first, / then add. | 3 × 4 = [12]. / [12] + 1 = [13]."
+  "feaec93119": "I *substitute* 4 for a. / I multiply first, / then add. | 3 × 4 = [12]. / [12] + 1 = [13].",
+  "c5b328278f": "2p means 2 × p. / Choose p first. | p = [7], q = [6]",
+  "64b9b55379": "Put a number in place of k. / Find the cost. | K can be 6, / 7, 8 or [9]."
  }
 }

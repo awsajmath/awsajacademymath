@@ -327,21 +327,20 @@
   "answer": "The time is half past 3. Circle half past 3."
  },
  "youdo-6": {
-  "goal": "We decide: is 538 = 500 + 3 + 8 true or false?",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "538 is 5 hundreds, 3 tens and 8 ones.",
-   "The 3 is in the tens column. How much is 3 tens worth?",
-   "The card says 500 + 3 + 8. That has 3 ones, not 3 tens.",
-   "So circle False. 538 = 500 + 30 + 8."
+   "60 is 6 tens.",
+   "Put 6 in the tens place.",
+   "Put any digits in the hundreds and the ones: 3 and 2.",
+   "So in 362, the 6 is worth 60."
   ],
-  "why": "Each digit is worth its place.",
+  "why": "The place of a digit tells its value.",
   "say": [
-   "The 3 is 3 tens.",
-   "It is worth 30.",
-   "Circle False."
+   "60 is 6 tens.",
+   "362 , 861 , 465"
   ],
-  "answer": "False · 538 = 500 + 30 + 8",
-  "keep": [0, 1, 2, {"k": "gk", "p": [["b10", 5, 3, 8], ["eq", "538 = [500] + [30] + [8]", 34], ["opt", ["True", ["False", "now"]]]]}]
+  "answer": "362 , 861 , 465. The 6 must be the middle digit.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? , ? , ?"]}]], "write": [{"k": "eq", "rows": ["? , ? , ?"]}, {"k": "eq", "rows": ["? , ? , ?"]}, {"k": "eq", "rows": ["? , ? , ?"]}, {"k": "eq", "rows": ["362 , 861 , 465"]}]}
  },
  "warm-3": {
   "goal": "We find: 46 − 20 = ?",
@@ -398,5 +397,21 @@
    ]
   },
   "fill": ["40"]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Use the card 500.",
+   "Use a tens card: 30.",
+   "Use a ones card: 4.",
+   "So 500 + 30 + 4 = 534."
+  ],
+  "why": "Hundreds, tens and ones make the whole.",
+  "say": [
+   "Start with 5 hundreds.",
+   "500 + 30 + 4 = 534"
+  ],
+  "answer": "500 + 30 + 4 = 534 · 500 + 80 + 6 = 586 · 500 + 30 + 6 = 536. 584 works too. So does 500 + 4 + 6 = 510.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["500 + ? + ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["500 + ? + ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["500 + 30 + ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["500 + 30 + 4 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["500 + 30 + 4 = 534", "500 + 80 + 6 = 586", "500 + 30 + 6 = 536"]}]]}
  }
 }

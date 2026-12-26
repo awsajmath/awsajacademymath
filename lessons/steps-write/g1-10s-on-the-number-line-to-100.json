@@ -560,5 +560,40 @@
    "30, 40, 50, 70, 80 and 90."
   ],
   "answer": "The missing numbers are 30, 40, 50, 70, 80 and 90."
+ },
+ "youdo-14": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Put an arrow on 20.",
+   "Count 3 intervals: 30, 40, 50.",
+   "Put an arrow on 50.",
+   "So the arrows show 20 and 50."
+  ],
+  "why": "Each interval is 10, so 3 intervals are 30.",
+  "say": [
+   "Pick a mark.",
+   "Count 3 intervals.",
+   "The arrows show 20 and 50."
+  ],
+  "answer": "The arrows show 20 and 50 · The arrows show 60 and 90. There are 8 ways, from 0 and 30 to 70 and 100.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The arrows show 20 and ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The arrows show 20 and ?."]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["arrow", 148.4, 12, 148.4, 58, "r"], ["arrow", 320.0, 12, 320.0, 58, "r"], ["arrow", 377.2, 12, 377.2, 58, "b"], ["arrow", 548.8, 12, 548.8, 58, "b"]]}, {"k": "eq", "rows": ["The arrows show 20 and 50.", "The arrows show 60 and 90."]}]]}
+ },
+ "youdo-15": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Point to 40 and to 90.",
+   "Count in 10s after 40: 50, 60, 70, 80.",
+   "Stop before 90.",
+   "So the arrow could be on 50, 60, 70 or 80."
+  ],
+  "why": "The line counts in 10s.",
+  "say": [
+   "Point to 40. Point to 90.",
+   "Look between them.",
+   "The arrow could be on 50,",
+   "60, 70 or 80."
+  ],
+  "answer": "The arrow could be on 50, 60, 70 or 80. 50, 60, 70, 80. Do not count 40 and 90.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The arrow could be on ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The arrow could be on ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The arrow could be on ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The arrow could be on ?."]}], [{"k": "own", "marks": [["arrow", 320.0, 12, 320.0, 58, "r"], ["arrow", 377.2, 12, 377.2, 58, "r"], ["arrow", 434.4, 12, 434.4, 58, "r"], ["arrow", 491.6, 12, 491.6, 58, "r"]]}, {"k": "eq", "rows": ["The arrow could be on ?."]}]]}
  }
 }

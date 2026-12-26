@@ -24,6 +24,8 @@
   "ac023d57e3": "Fewer: do 1 + 7 only. Then ask, what is the last bond, all yellow?",
   "fbf99339b9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "fe6bd04c95": "Prerequisite first: say all red (5 + 0) and all yellow (0 + 5). Then check Ali's list.",
-  "5c1ace1a2c": "Fewer: do 1 + 7 only. Then ask, what is the last bond, all yellow?"
+  "5c1ace1a2c": "Fewer: do 1 + 7 only. Then ask, what is the last bond, all yellow?",
+  "73b5055caf": "Do 1 way together. Then the student makes a different one.",
+  "79536c4591": "Do 1 way together. Then the student makes a different one."
  }
 }

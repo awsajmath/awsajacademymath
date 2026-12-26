@@ -30,6 +30,8 @@
   "2845d9a1a2": "*Altogether* means add. / *How many more* / means subtract. | 33 + 19 = [52]. / 33 − 19 = [14]. / Mo has [14] more.",
   "eafc95d20f": "*Difference* means subtract. / 4 − 7: I exchange. | 14 − 7 = [7]. / 8 − 3 = [5]. / 94 − 37 = [57].",
   "271fda989c": "71 is the *whole*. / 34 is a part. / I subtract to find the rest. | 71 − 34 = [37]. / [37] are yellow.",
-  "f08c468754": "Only the *ones* decide. / Not enough ones? / I exchange. | 6 − 2: enough, [no]. / 6 − 8: not enough, [yes]."
+  "f08c468754": "Only the *ones* decide. / Not enough ones? / I exchange. | 6 − 2: enough, [no]. / 6 − 8: not enough, [yes].",
+  "c01e0ca4b7": "We *exchange* 1 ten, / so the first ones digit is smaller. | 6[1] − 2[3] = 38",
+  "ce9371c9ea": "Pick a number to take away. / Then add 27. | [45] − [18] = 27"
  }
 }

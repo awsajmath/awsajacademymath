@@ -26,6 +26,8 @@
   "276b5acfa2": "A *diameter* is 2 radii. / Diameter = 2 × radius. | 2 × 15 = [30]. / I circle [c], [30 cm].",
   "6bf7d5f2e9": "A *diameter* must go / through the center. | Diameter is 2 × radius: [true]. / Every line across: [false]. / Radius starts at center: [true].",
   "8d4bc042f7": "The big radius / is the small radius / *plus* the gap. | 5 + 2 = [7] cm. / 2 × [7] = [14] cm.",
-  "feb01efef8": "A *radius* starts at the center / and ends at the edge. | B does not. / I circle [A] and [C]."
+  "feb01efef8": "A *radius* starts at the center / and ends at the edge. | B does not. / I circle [A] and [C].",
+  "d762488711": "The *diameter* is 2 times the radius. | radius [7] cm, diameter [14] cm",
+  "53244134bf": "The line is 1 *diameter* / and then 1 more diameter. | diameters: [8] cm and [12] cm radii: / [4] cm and [6] cm"
  }
 }

@@ -254,32 +254,20 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: a triangle we can draw.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Draw 1 straight side.",
-   "Draw 1 more side up.",
-   "Join the ends. Count the corners.",
-   "So here is 1 way."
+   "Pick 3 dots that are not in a line.",
+   "Join them with 3 straight lines.",
+   "Pick 3 new dots for a bigger triangle.",
+   "So I have 2 different triangles."
   ],
-  "why": "A triangle has 3 straight sides and 3 corners.",
+  "why": "Every shape with 3 straight sides is a triangle.",
   "say": [
-   "3 straight sides.",
-   "3 corners.",
-   "A triangle."
+   "3 straight sides and 3 corners.",
+   "I have 2 different triangles."
   ],
-  "answer": "Here is a triangle with 3 straight sides and 3 corners.",
-  "pic": {
-   "fp": "11diqj7",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -8, 344, 244], "marks": [["line", 74, 190, 254, 190, "b"]]},
-    {"k": "own", "crop": [-8, -8, 344, 244], "marks": [["line", 74, 190, 254, 190, "b"], ["line", 254, 190, 164, 40, "b"]]},
-    {"k": "own", "crop": [-8, -8, 344, 244], "marks": [["line", 74, 190, 254, 190, "b"], ["line", 254, 190, 164, 40, "b"], ["line", 164, 40, 74, 190, "b"], ["dot", 74, 190, "r"], ["dot", 254, 190, "r"], ["dot", 164, 40, "r"], ["t", 60, 214, "1", "k", 30], ["t", 268, 214, "2", "k", 30], ["t", 190, 40, "?", "k", 30]]},
-    {"k": "own", "crop": [-8, -8, 344, 244], "marks": [["paint", "M74 190L254 190L164 40Z", "p", 1], ["dot", 74, 190, "r"], ["dot", 254, 190, "r"], ["dot", 164, 40, "r"], ["t", 60, 214, "1", "k", 30], ["t", 268, 214, "2", "k", 30], ["t", 190, 40, "3", "b", 38]]}
-   ]
-  },
-  "note": "Any triangle with 3 straight sides that meet at 3 corners is right."
+  "answer": "I have 2 different triangles. Any size works. Count 3 sides and 3 corners.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M74.55 68.55L74.55 232.18L238.18 232.18z", "r"], ["path", "M456.36 14L347.27 286.73L565.45 286.73z", "b"]]}]}
  },
  "warm-0": {
   "goal": "We find: the next number.",
@@ -426,5 +414,22 @@
     {"k": "own", "crop": [-6, -6, 284, 84], "marks": [["paint", "M18 36a18 18 0 1 0 36 0a18 18 0 1 0 -36 0Z", "y", 1], ["paint", "M118 36a18 18 0 1 0 36 0a18 18 0 1 0 -36 0Z", "y", 1], ["paint", "M218 36a18 18 0 1 0 36 0a18 18 0 1 0 -36 0Z", "y", 1], ["t", 36, 36, "1", "k", 30], ["t", 136, 36, "2", "k", 30], ["t", 236, 36, "3", "b", 38]]}
    ]
   }
+ },
+ "youdo-4": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw a circle for the head.",
+   "Draw a triangle for the hat.",
+   "Draw 2 small circles for the eyes.",
+   "So my picture has circles and a triangle."
+  ],
+  "why": "Circles are round. Triangles have 3 straight sides.",
+  "say": [
+   "Round is a circle.",
+   "3 corners is a triangle.",
+   "My picture has circles and a triangle."
+  ],
+  "answer": "My picture has circles and a triangle. Look for at least 1 circle and 1 triangle.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M248 160a72 72 0 1 0 144 0a72 72 0 1 0 -144 0z", "y"], ["paint", "M256 96L320 14L384 96z", "r"], ["paint", "M284 146a10 10 0 1 0 20 0a10 10 0 1 0 -20 0z", "b"], ["paint", "M336 146a10 10 0 1 0 20 0a10 10 0 1 0 -20 0z", "b"], ["path", "M288 184Q320 212 352 184", "k"]]}]}
  }
 }

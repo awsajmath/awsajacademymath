@@ -3388,7 +3388,7 @@
     [/^Steps\b/, ['Picture is missing', 'Picture is wrong', 'A step is wrong', 'Words are confusing', 'Too many steps', 'Class echo is wrong or stuck', 'Answer is wrong']],
     [/^End of lesson/, ['Exit ticket is wrong', 'Homework link is wrong', 'Next lesson is wrong', 'Missing a step']],
     [/^Guide/, ['Say / Ask line is wrong', 'Wrong best tool', 'Materials are wrong', 'Too long to read']],
-    [/^Support/, ['Support does not fit', 'A support is missing', 'Words too hard for ELL', 'Too long']],
+    [/^Support/, ['Arabic is wrong', 'Support does not fit', 'A support is missing', 'Words too hard for ELL', 'Too long']],
     [/^Resources/, ['Link is broken', 'Wrong file for this lesson', 'A resource is missing', 'Hard to find what I need']],
     [/^(Print|Contents)/, ['Wrong size', 'Pages cut off', 'Wrong pages', 'Missing a print option', 'Slow']],
     [/^Board/, ['Pen lags', "Can't rub out", 'Pages lost', 'Too small or too big']],
@@ -3398,6 +3398,8 @@
     [/^No writing/, ["Doesn't help my students", 'Hard to use', 'Buttons too small', 'Missing an option']],
     [/^Number Fluency/, ['Facts too hard or too easy', 'Timer problem', 'Wrong answer', 'Print problem', 'Screen too busy']]];
   function fbBad(s) {
+    // a slide with Arabic on it: no Arabic reader checks it first, corrections come through this box (Tim, 26 Dec)
+    if (s === 'slide' && fb && fb.where.view !== 'sheet' && document.querySelector('#stage section.on [lang="ar"]')) return ['Arabic is wrong'].concat(FB_TAGS.slide);
     if (s === 'general' && fb && fb.part) { const m = FB_PART_TAGS.find(x => x[0].test(fb.part)); if (m) return m[1].concat(['Other']); }
     return FB_TAGS[s] || FB_TAGS.general;
   }

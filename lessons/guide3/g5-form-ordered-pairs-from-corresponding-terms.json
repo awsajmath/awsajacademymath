@@ -156,15 +156,24 @@
   },
   {
    "n": 18,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "Is (7, 21) on the graph?",
+   "say": "Write both patterns. 6 and 12 must be in one column.",
+   "ask": "If x is Add 2, which term is 6?",
    "look_for": {
-    "right": "1: (0, 0), (1, 3), (2, 6), (3, 9) · 2: (0, 0), (3, 2), (6, 4), (9, 6) make a straight line. · 3: x: 0, 1, 2 · y: 0, 4, 8 · (0, 0), (1, 4), (2, 8) · 4: No. The 3rd column is x = 6, y = 12: (6, 12). Nouf used 2 numbers from the Add 3 row. · 5: Yes. Each y is 3 times x, and 3 × 7 = 21.",
-    "mistake": "Saying no because the table stops before 7."
+    "right": "X: Add 2 y: Add 4 · x: Add 1 y: Add 2 · x: Add 3 y: Add 6. Also Add 6 and Add 12. y is 2 times x.",
+    "mistake": "Puts 6 and 12 in different columns."
    }
   },
   {
    "n": 19,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Is (7, 21) on the graph?",
+   "look_for": {
+    "right": "1: (0, 0), (1, 3), (2, 6), (3, 9) · 2: (0, 0), (3, 2), (6, 4), (9, 6) make a straight line. · 3: x: 0, 1, 2 · y: 0, 4, 8 · (0, 0), (1, 4), (2, 8) · 4: No. The 3rd column is x = 6, y = 12: (6, 12). Nouf used 2 numbers from the Add 3 row. · 5: Yes. Each y is 3 times x, and 3 × 7 = 21. · 6: X: Add 2 y: Add 4 · x: Add 1 y: Add 2 · x: Add 3 y: Add 6. Also Add 6 and Add 12. y is 2 times x.",
+    "mistake": "Saying no because the table stops before 7."
+   }
+  },
+  {
+   "n": 20,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "How many times x is each y?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Read across, then up.",
    "ask": "What are the two rules?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Each week adds QR 5.",
    "ask": "What pair is week 3?",
    "look_for": {
@@ -191,12 +200,12 @@
    }
   },
   {
-   "n": 22,
-   "say": "Keep adding 2 and 4.",
-   "ask": "What is the next pair?",
+   "n": 23,
+   "say": "Your points must fit on the graph.",
+   "ask": "If y is Add 3, what are its first 4 terms?",
    "look_for": {
-    "right": "A straight line. Next pair: (10, 20).",
-    "mistake": "Writes (10, 18): adds 2 to y instead of 4."
+    "right": "(0, 0) (1, 3) (2, 6) (3, 9). Check: the 4 points make a straight line.",
+    "mistake": "Plots (3, 1), with x and y the wrong way around."
    }
   }
  ]

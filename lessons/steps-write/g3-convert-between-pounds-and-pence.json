@@ -161,21 +161,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: how much money Ali has in riyals and dirhams.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "3 notes of QR 1: QR 3.",
-   "250 dh in coins is QR 2 and 50 dh.",
-   "QR 3 + QR 2 = QR 5. Keep the 50 dh.",
-   "So Ali has QR 5 and 50 dh."
+   "QR 5 and 50 dh is 550 dh.",
+   "3 notes are 300 dh.",
+   "550 − 300 = 250.",
+   "So 3 notes and 250 dh make QR 5 and 50 dh."
   ],
-  "why": "300 dh + 250 dh = 550 dh, which is QR 5 and 50 dh.",
+  "why": "100 dh = QR 1.",
   "say": [
-   "Notes: QR 3.",
-   "250 dh: QR 2 and 50 dh.",
-   "QR 5 and 50 dh."
+   "1 note of QR 1",
+   "is the same as 100 dh.",
+   "3 notes and 250 dh"
   ],
-  "answer": "Ali has QR 5 and 50 dh.",
-  "keep": [{"k": "gk", "p": [["mon", ["n1", "n1", "n1"], {}], ["eq", "QR 3", 36]]}, {"k": "gk", "p": [["mon", ["c50", "c50", "c50", "c50", "c50"], {}], ["eq", "250 dh = QR 2 and 50 dh", 32]]}, 3, {"k": "gk", "p": [["bar", [["", [[300, "QR 3", "r"], [100, "QR 1", "b"], [100, "QR 1", "b"], [50, "50 dh", "b"]]]], {"top": "QR 5 and 50 dh"}], ["eq", "QR 3 + QR 2 and 50 dh = {b:QR 5 and 50 dh}", 26]]}]
+  "answer": "3 notes and 250 dh · 5 notes and 50 dh · 1 notes and 450 dh. Also 4 and 150 dh, or 2 and 350 dh.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? notes and ? dh"]}]], "write": [{"k": "eq", "rows": ["? notes and ? dh"]}, {"k": "eq", "rows": ["3 notes and ? dh"]}, {"k": "eq", "rows": ["3 notes and 250 dh"]}, {"k": "eq", "rows": ["3 notes and 250 dh", "5 notes and 50 dh", "1 notes and 450 dh"]}]}
  },
  "exit-0": {
   "goal": "We find: QR 7 and 45 dh in dirhams.",
@@ -277,21 +277,21 @@
   "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", ["QR 12", ["100 dh + 20 dh", "now"], ["QR 1 and 20 dh", "now"], "QR 1 and 2 dh"], {"per": 2}], ["eq", "100 dh + 20 dh = {b:120 dh}", 28], ["eq", "QR 1 and 20 dh = {b:120 dh}", 28]]}]
  },
  "youdo-7": {
-  "goal": "We find: the amounts in order, smallest first.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Change all to dirhams.",
-   "QR 3 and 50 dh = 350 dh. QR 3 and 5 dh = 305 dh.",
-   "305, 315, 350.",
-   "So QR 3 and 5 dh, 315 dh, QR 3 and 50 dh."
+   "Make a number: 308.",
+   "308 dh is 300 dh and 8 dh.",
+   "300 dh = QR 3.",
+   "So 308 dh = QR 3 and 8 dh."
   ],
-  "why": "In dirhams they are 305, 315 and 350.",
+  "why": "Every 100 dh is 1 riyal.",
   "say": [
-   "Change to dirhams.",
-   "305, 315, 350.",
-   "Smallest is QR 3 and 5 dh."
+   "The hundreds digit tells the riyals.",
+   "308 dh = QR 3",
+   "and 8 dh"
   ],
-  "answer": "QR 3 and 5 dh (305 dh), 315 dh, QR 3 and 50 dh (350 dh).",
-  "keep": [2, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["3", "1", "5"], ["3", "5", "0"], ["3", "0", "5"]], {"names": ["315 dh", "QR 3 and 50 dh", "QR 3 and 5 dh"]}]]}, {"k": "gk", "p": [["nl", 290, 360, 5, {"j": [], "m": {"305": "b", "315": "b", "350": "b"}, "l": [290, 360]}]]}, {"k": "gk", "p": [["tbl", [["smallest", "next", "greatest"], ["QR 3 and 5 dh", "315 dh", "QR 3 and 50 dh"], ["305 dh", "315 dh", "350 dh"]], {}], ["eq", "{b:305} < {b:315} < {b:350}", 32]]}]
+  "answer": "308 dh = QR 3 and 8 dh · 380 dh = QR 3 and 80 dh · 830 dh = QR 8 and 30 dh. Also 803 dh = QR 8 and 3 dh. 0 cannot go first.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["308 dh = QR ? and ? dh"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["308 dh = QR ? and ? dh"]}], [{"k": "own"}, {"k": "eq", "rows": ["308 dh = QR ? and 8 dh"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["308 dh = QR 3 and 8 dh", "380 dh = QR 3 and 80 dh", "830 dh = QR 8 and 30 dh"]}]]}
  },
  "pre-2": {
   "goal": "We find: how many dirhams make QR 1.",

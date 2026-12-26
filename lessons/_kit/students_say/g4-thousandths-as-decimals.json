@@ -26,6 +26,8 @@
   "bc8aaca69b": "Each part goes / in its column. / A *0* holds an empty place. | 2 + 7 hundredths + 1 thousandth / = [2.071]. / The other is [0.207].",
   "64f2b7489f": "Each digit times / its *place value*. | 6 × 1 hundredth. / 2 × 1 thousandth. / [Seven and 462 thousandths].",
   "dcb2be15dc": "1 tenth = *100 thousandths*. | 0.5 + 0.004 = [0.504]. / 0.4 + 0.104 = [0.504]. / [Both] are right.",
-  "1e742d5352": "There are no hundredths. / I write *0* / to hold the place. | 3 ones, 2 tenths, / 8 thousandths / is [3.208]."
+  "1e742d5352": "There are no hundredths. / I write *0* / to hold the place. | 3 ones, 2 tenths, / 8 thousandths / is [3.208].",
+  "aef57c4d67": "Put the 4 / in the hundredths place first. | [0.143]",
+  "8c95c94005": "Choose the tenths first. | [2/10] + [5/100] + [7/1000] = [0.257]"
  }
 }

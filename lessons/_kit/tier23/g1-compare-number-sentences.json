@@ -28,6 +28,8 @@
   "394e8bf168": "Give the first step: 20 − 7 = 13 is written. Student finds 8 + 5, then says true or false.",
   "695ecee12f": "Smaller: 5 + 7 and 5 + 6 first. Ask, what is the same? Then 65 + 17 and 65 + 16.",
   "73aaf80c5e": "Give the first step: 5 + 4 = 9 is written. Student finds 6 + 3, then compares.",
-  "2d9e8f2949": "Smaller: 6 − 1 = 3 + 2 first. Make 2 towers of 5. Then 18 − 6 = 7 + 5."
+  "2d9e8f2949": "Smaller: 6 − 1 = 3 + 2 first. Make 2 towers of 5. Then 18 − 6 = 7 + 5.",
+  "b773041db4": "Give the first number. The student finds the rest, then tries a different first number.",
+  "0e9744fc6e": "Do 1 way together. Then the student makes a different one."
  }
 }

@@ -412,43 +412,21 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the other 2 corners of the square.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Find how long the side is: 6 − 2 = 4.",
-   "All 4 sides of a square are 4 squares long.",
-   "Go 4 across from each corner. The second number stays the same.",
-   "So 5 + 4 = 9. The other corners are (9, 2) and (9, 6)."
+   "Start at (4, 4). Choose sides of 3.",
+   "Go across 3: (7, 4).",
+   "Go up 3: (7, 7).",
+   "So the last corner is (4, 7)."
   ],
-  "why": "A square has 4 equal sides. The side across is as long as the side up.",
+  "why": "A square has 4 equal sides.",
   "say": [
-   "The side is 4 long.",
-   "Go 4 across from each corner.",
-   "Corners: (9, 2) and (9, 6)."
+   "Choose a side length.",
+   "Count across, then up or down.",
+   "(7, 4), (7, 7), (4, 7)"
   ],
-  "answer": "The other 2 corners are (9, 2) and (9, 6).",
-  "note": "You can also go 4 to the left: (1, 2) and (1, 6) is correct too.",
-  "pic": {
-   "fp": "i1ccad",
-   "make": [
-    ["Put counters on (5, 2) and (5, 6) on a floor grid. Count the squares from one to the other.", {"k": "grid", "x": [0, 10], "y": [0, 10], "pts": [[5, 2, "(5, 2)", "b"], [5, 6, "(5, 6)", "b"]], "arrows": [[5, 2, 5, 6]]}],
-    ["It is 4 squares. Cut a paper strip 4 squares long.", {"k": "grid", "x": [0, 10], "y": [0, 10], "pts": [[5, 2, "(5, 2)", "b"], [5, 6, "(5, 6)", "b"]], "arrows": [[5, 2, 5, 6]], "polys": [{"p": [[2, 2], [3, 2], [3, 6], [2, 6]], "c": "o", "t": "4"}]}],
-    ["Turn the strip. Lay it across from (5, 2). Put a counter at its end. Do the same from (5, 6).", {"k": "grid", "x": [0, 10], "y": [0, 10], "pts": [[5, 2, "(5, 2)", "b"], [5, 6, "(5, 6)", "b"]], "polys": [{"p": [[5, 2], [5, 6]], "c": "b"}], "arrows": [[5, 2, 6.7, 2], [5, 6, 6.7, 6]]}]
-   ],
-   "see": [
-    ["Look at the 2 corners. They make 1 side of a square.", {"k": "own", "marks": [["t", 139.2, 267.6, "(5, 2)", "b", 22], ["t", 139.2, 145.6, "(5, 6)", "b", 22]], "crop": [-6, -36, 392, 400]}],
-    ["This side goes from 2 up to 6. How many squares long is it?", {"k": "own", "marks": [["t", 139.2, 267.6, "(5, 2)", "b", 22], ["t", 139.2, 145.6, "(5, 6)", "b", 22], ["ring", 6.200000000000003, 250.60000000000002, 29, 30], ["ring", 6.200000000000003, 130.6, 29, 30], ["path", "M203.2,145.6 h9 V265.6 h-9", "o"], ["t", 233.2, 205.6, "?", "r", 26]], "crop": [-6, -36, 392, 400]}],
-    ["6 − 2 = 4. The side is 4 squares long.", {"k": "own", "marks": [["t", 139.2, 267.6, "(5, 2)", "b", 22], ["t", 139.2, 145.6, "(5, 6)", "b", 22], ["ring", 6.200000000000003, 250.60000000000002, 29, 30], ["ring", 6.200000000000003, 130.6, 29, 30], ["path", "M203.2,145.6 h9 V265.6 h-9", "o"], ["t", 233.2, 205.6, "4", "r", 26]], "crop": [-6, -36, 392, 400]}],
-    ["A square has 4 equal sides. How far across must you go from each corner?", {"k": "own", "marks": [["t", 139.2, 267.6, "(5, 2)", "b", 22], ["t", 139.2, 145.6, "(5, 6)", "b", 22], ["arrow", 197.2, 265.6, 245.2, 265.6], ["arrow", 197.2, 145.6, 245.2, 145.6], ["t", 269.2, 265.6, "?", "r", 26], ["t", 269.2, 145.6, "?", "r", 26]], "crop": [-6, -36, 392, 400]}],
-    ["Go 4 across, the same as the side. Count from each corner: 1, 2 ...", {"k": "own", "marks": [["t", 139.2, 267.6, "(5, 2)", "b", 22], ["t", 139.2, 145.6, "(5, 6)", "b", 22], ["arrow", 185.2, 265.6, 215.2, 265.6], ["arrow", 215.2, 265.6, 245.2, 265.6], ["arrow", 185.2, 145.6, 215.2, 145.6], ["arrow", 215.2, 145.6, 245.2, 145.6], ["t", 200.2, 248.60000000000002, "1", "k", 20], ["t", 230.2, 248.60000000000002, "2", "k", 20], ["t", 200.2, 128.6, "1", "k", 20], ["t", 230.2, 128.6, "2", "k", 20]], "crop": [-6, -36, 392, 400]}],
-    ["So mark the 2 new corners. Write each pair: across first, then up.", [{"k": "own", "marks": [["t", 139.2, 267.6, "(5, 2)", "b", 22], ["t", 139.2, 145.6, "(5, 6)", "b", 22], ["arrow", 197.2, 265.6, 245.2, 265.6], ["arrow", 197.2, 145.6, 245.2, 145.6]], "crop": [-6, -36, 392, 400], "h": 280}, {"k": "eq", "rows": ["( ? , ? )", "( ? , ? )"]}]]
-   ],
-   "write": [
-    {"k": "own", "marks": [["t", 139.2, 267.6, "(5, 2)", "b", 22], ["t", 139.2, 145.6, "(5, 6)", "b", 22], ["ring", 6.200000000000003, 250.60000000000002, 29, 30], ["ring", 6.200000000000003, 130.6, 29, 30], ["path", "M203.2,145.6 h9 V265.6 h-9", "o"], ["t", 233.2, 205.6, "4", "r", 26]], "crop": [-6, -36, 392, 400]},
-    {"k": "own", "marks": [["t", 139.2, 267.6, "(5, 2)", "b", 22], ["t", 139.2, 145.6, "(5, 6)", "b", 22], ["arrow", 197.2, 265.6, 245.2, 265.6], ["arrow", 197.2, 145.6, 245.2, 145.6], ["t", 269.2, 265.6, "?", "r", 26], ["t", 269.2, 145.6, "?", "r", 26]], "crop": [-6, -36, 392, 400]},
-    {"k": "own", "marks": [["t", 139.2, 267.6, "(5, 2)", "b", 22], ["t", 139.2, 145.6, "(5, 6)", "b", 22], ["arrow", 185.2, 265.6, 215.2, 265.6], ["arrow", 215.2, 265.6, 245.2, 265.6], ["arrow", 185.2, 145.6, 215.2, 145.6], ["arrow", 215.2, 145.6, 245.2, 145.6], ["t", 200.2, 248.60000000000002, "1", "k", 20], ["t", 230.2, 248.60000000000002, "2", "k", 20], ["t", 200.2, 128.6, "1", "k", 20], ["t", 230.2, 128.6, "2", "k", 20]], "crop": [-6, -36, 392, 400]},
-    [{"k": "own", "marks": [["line", 185.2, 265.6, 305.2, 265.6, "b"], ["line", 185.2, 145.6, 305.2, 145.6, "b"], ["line", 305.2, 265.6, 305.2, 145.6, "b"], ["t", 245.2, 243.60000000000002, "4", "r", 24], ["t", 245.2, 123.6, "4", "r", 24], ["t", 129.2, 267.6, "(5, 2)", "b", 22], ["t", 129.2, 145.6, "(5, 6)", "b", 22], ["dot", 305.2, 265.6, "b"], ["t", 305.2, 299.6, "(9, 2)", "b", 24], ["dot", 305.2, 145.6, "b"], ["t", 305.2, 113.6, "(9, 6)", "b", 24]], "crop": [-6, -36, 392, 400], "h": 290}, {"k": "gk", "p": [["eq", "( {b:9} , {b:2} )   ( {b:9} , {b:6} )", 34]]}]
-   ]
-  }
+  "answer": "(7, 4), (7, 7), (4, 7) · (2, 4), (2, 2), (4, 2). Check: all 4 sides are the same length.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["(?, 4), (?, ?), (4, ?)"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["(?, 4), (?, ?), (4, ?)"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M297 230L396 230L396 131L297 131z", "r"], ["dot", 396.0, 230, "r"], ["dot", 396.0, 131, "r"], ["dot", 297.0, 131, "r"], ["path", "M297 230L231 230L231 296L297 296z", "b"], ["dot", 231.0, 230, "b"], ["dot", 231.0, 296, "b"], ["dot", 297.0, 296, "b"], ["dot", 297.0, 230, "k"]]}, {"k": "eq", "rows": ["(7, 4), (7, 7), (4, 7)", "(2, 4), (2, 2), (4, 2)"]}]]}
  },
  "youdo-4": {
   "goal": "We decide: is point T at (5, 2)?",
@@ -564,36 +542,22 @@
   }
  },
  "youdo-8": {
-  "boxes": ["12", "6"],
-  "goal": "We find: the pair for the red corner.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "The red corner is straight below (12, 10). The first number stays the same: x is 12.",
-   "The red corner is straight across from (4, 6). The second number stays the same.",
-   "So y is 6. The red corner is (12, 6)."
+   "Start with 0 across: 5 up. This is (0, 5).",
+   "1 across: 4 up. 2 across: 3 up.",
+   "3 across: 2 up. 4 across: 1 up. 5 across: 0 up.",
+   "So there are 6 points: (0, 5), (1, 4), (2, 3), (3, 2), (4, 1), (5, 0)."
   ],
-  "why": "Corners on one side of this rectangle share a number. We do not need the grid lines.",
+  "why": "The points make a straight line from axis to axis.",
   "say": [
-   "Below: x stays the same.",
-   "Across: y stays the same.",
-   "The red corner is (12, 6)."
+   "Start with 0 across.",
+   "Then try 1 across.",
+   "There are 6 points: (0, 5), (1,",
+   "4), (2, 3), (3,"
   ],
-  "answer": "The red corner is (12, 6).",
-  "pic": {
-   "fp": "14r5jye",
-   "make": [
-    ["Make your own floor grid. Put counters on (4, 6) and (12, 10).", {"k": "grid", "x": [0, 14], "y": [0, 11], "pts": [[4, 6, "(4, 6)", "b"], [12, 10, "(12, 10)", "g"]]}],
-    ["Lay a ruler straight down from (12, 10).", {"k": "grid", "x": [0, 14], "y": [0, 11], "pts": [[4, 6, "(4, 6)", "b"], [12, 10, "(12, 10)", "g"]], "arrows": [[12, 10, 12, 7.6]]}],
-    ["Lay a ruler straight across from (4, 6). Put a red counter where the 2 rulers meet.", {"k": "grid", "x": [0, 14], "y": [0, 11], "pts": [[4, 6, "(4, 6)", "b"], [12, 10, "(12, 10)", "g"]], "arrows": [[12, 10, 12, 7.6], [4, 6, 9, 6]]}]
-   ],
-   "see": [
-    ["Look at the 3 corners. There are no grid lines. Find the red corner.", {"k": "own", "marks": [["ring", 264, 143, 28, 28]]}],
-    ["Look straight up from red: (12, 10). Which number is the same for both corners?", {"k": "own", "marks": [["ring", 264, 143, 28, 28], ["arrow", 278, 146, 278, 96]]}],
-    ["They are the same distance across. The red x is 12.", {"k": "own", "marks": [["ring", 264, 143, 28, 28], ["arrow", 278, 146, 278, 96], ["line", 278, 160, 278, 268, "g"], ["t", 278, 284, "12", "g", 26]]}],
-    ["Look straight across from red: (4, 6). Which number is the same for both corners?", {"k": "own", "marks": [["ring", 264, 143, 28, 28], ["t", 278, 284, "12", "g", 26], ["line", 278, 160, 278, 268, "g"], ["arrow", 266, 157.4, 126, 157.4]]}],
-    ["So write the pair for the red corner: across first, then up.", [{"k": "own", "marks": [["ring", 264, 143, 28, 28], ["t", 278, 284, "12", "g", 26]], "h": 260}, {"k": "eq", "rows": ["red ( ? , ? )"]}]]
-   ]
-  },
-  "fill": ["12", "6"]
+  "answer": "There are 6 points: (0, 5), (1, 4), (2, 3), (3, 2), (4, 1), (5, 0). (0, 5), (1, 4), (2, 3), (3, 2), (4, 1), (5, 0).",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}], [{"k": "own", "marks": [["dot", 165.0, 197, "r"], ["t", 205.0, 179, "(0, 5)", "r", 22], ["dot", 198.0, 230, "r"], ["t", 238.0, 212, "(1, 4)", "r", 22], ["dot", 231.0, 263, "r"], ["t", 271.0, 245, "(2, 3)", "r", 22], ["dot", 264.0, 296, "r"], ["t", 304.0, 278, "(3, 2)", "r", 22], ["dot", 297.0, 329, "r"], ["t", 337.0, 311, "(4, 1)", "r", 22], ["dot", 330.0, 362, "r"], ["t", 370.0, 344, "(5, 0)", "r", 22]]}, {"k": "eq", "rows": ["The points are ?."]}]]}
  },
  "exit-0": {"goal": "We find: the coordinates of a point 3 across and 5 up.", "steps": ["Start at 0. Go 3 across. The first number is 3.", "Then go 5 up. The second number is 5.", "So the coordinates are (3, 5)."], "why": "The first number tells across. The second number tells up.", "say": ["Go across first: 3.", "Then go up: 5.", "The point is (3, 5)."], "answer": "(3, 5)", "pic": {"fp": "pq2hz0", "first": true, "see": [["Start at 0. Go 3 across.", {"k": "grid", "x": [0, 8], "y": [0, 8], "arrows": [[0, 0, 3, 0]]}], ["Now go 5 up. Mark the point.", {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[3, 5, "?", "b"]], "arrows": [[0, 0, 3, 0], [3, 0, 3, 5]]}]], "write": [{"k": "grid", "x": [0, 8], "y": [0, 8], "arrows": [[0, 0, 3, 0]]}, {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[3, 5, "?", "b"]], "arrows": [[0, 0, 3, 0], [3, 0, 3, 5]]}, {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[3, 5, "(3, 5)", "b"]], "arrows": [[0, 0, 3, 0], [3, 0, 3, 5]]}]}},
  "exit-1": {"goal": "We find: the coordinates of a point on the y-axis, 6 up.", "steps": ["The point is on the y-axis. Do not go across: 0 across.", "Go 6 up. The second number is 6.", "So the coordinates are (0, 6)."], "why": "A point on the y-axis is 0 across.", "say": ["On the y-axis: 0 across.", "Go up: 6.", "The point is (0, 6)."], "answer": "(0, 6)", "pic": {"fp": "3cx7qu", "first": true, "see": [["Start at 0. The y-axis goes up from 0.", {"k": "grid", "x": [0, 8], "y": [0, 8]}], ["Go 6 up on the y-axis. Mark the point. How far across is it?", {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[0, 6, "?", "b"]], "arrows": [[0, 0, 0, 6]]}]], "write": [{"k": "grid", "x": [0, 8], "y": [0, 8]}, {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[0, 6, "?", "b"]], "arrows": [[0, 0, 0, 6]]}, {"k": "grid", "x": [0, 8], "y": [0, 8], "pts": [[0, 6, "(0, 6)", "b"]], "arrows": [[0, 0, 0, 6]]}]}}

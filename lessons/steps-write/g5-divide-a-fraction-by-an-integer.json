@@ -276,23 +276,21 @@
   "answer": "1 fifth ÷ 2 = 1/10. 1 ninth ÷ 3 = 1/27."
  },
  "youdo-7": {
-  "goal": "We find: what fraction of the whole pizza is each piece.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Read the story two times. Circle 5/9 and 3.",
-   "Draw a bar of 9 equal parts. Shade 5 parts. Share it into 3 equal pieces: 5/9 ÷ 3.",
-   "5 parts will not share into 3 equal groups. Split every part into 3.",
-   "1 piece is 1 small part of each shaded part. Count them.",
-   "Count all the small parts in the whole pizza: 9 × 3.",
-   "So 9 × 3 = 27 small parts. Each piece is 5/27 of the pizza."
+   "Start with 1 third.",
+   "Split every third into 4 parts.",
+   "3 × 4 = 12 parts in the whole.",
+   "So 1 third ÷ 4 = 1 twelfth."
   ],
-  "why": "Splitting every ninth into 3 makes 27 equal parts in the whole pizza. Each piece takes 1 small part of each shaded ninth.",
+  "why": "Splitting every part makes more, smaller parts.",
   "say": [
-   "5 ninths will not share into 3.",
-   "I split every ninth into 3.",
-   "Each piece is 5/27."
+   "Split every part.",
+   "Then there are 12 parts.",
+   "1/3 ÷ 4 = 1/12"
   ],
-  "answer": "Each piece is 5/27 of the pizza.",
-  "keep": [1, 3, 4, 5, 6, [{"k": "bar", "rows": [{"parts": [[1, null, "g"], [1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "o"], [1, null, "o"], [1, null, "g"], [1, null, "o"], [1, null, "o"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"], [1, null, "w"]]}]}, {"k": "eq", "rows": ["5/9 ÷ 3 = 5/27"]}]]
+  "answer": "1/3 ÷ 4 = 1/12 · 1/2 ÷ 6 = 1/12 · 1/4 ÷ 3 = 1/12. Also 1 sixth ÷ 2. The 2 numbers multiply to 12.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/? ÷ ? = 1/12"]}]], "write": [{"k": "eq", "rows": ["1/? ÷ ? = 1/12"]}, {"k": "eq", "rows": ["1/? ÷ 4 = 1/12"]}, {"k": "eq", "rows": ["1/3 ÷ 4 = 1/12"]}, {"k": "eq", "rows": ["1/3 ÷ 4 = 1/12", "1/2 ÷ 6 = 1/12", "1/4 ÷ 3 = 1/12"]}]}
  },
  "wedo-1": {
   "goal": "We decide: is Asma right that 8/16 ÷ 4 = 2/4?",
@@ -387,36 +385,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: how much juice is in each cup.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Omar drinks some: 8/10 − 2/10 = 6/10 of a liter is left.",
-   "Share 6 tenths into 3 cups: 6 ÷ 3 = 2.",
-   "The parts are still tenths.",
-   "So there is 2/10 of a liter in each cup."
+   "Each group gets 2 elevenths.",
+   "For 2 groups we need 2 × 2 = 4 elevenths.",
+   "4 elevenths ÷ 2 = 2 elevenths.",
+   "So 4 and 2 work."
   ],
-  "why": "First find what is left. Then share it equally.",
+  "why": "We share the parts. The size of a part stays the same.",
   "say": [
-   "6/10 is left.",
-   "Share it into 3 cups.",
-   "2/10 of a liter in each."
+   "The parts are elevenths.",
+   "Share the number of parts.",
+   "4/11 ÷ 2 = 2/11"
   ],
-  "answer": "There is 2/10 of a liter of juice in each cup.",
-  "pic": {
-   "fp": "mabk99",
-   "make": [
-    ["Pour 8/10 of a liter of water into a pitcher. Each mark is 1/10 of a liter.", {"k": "jug", "jugs": [{"max": 1, "step": 0.1, "lev": 0.8, "unit": "L", "lab": 0.5}]}],
-    ["Omar drinks 2/10. Pour 2/10 out. How much is left?", {"k": "jug", "jugs": [{"max": 1, "step": 0.1, "lev": 0.6, "unit": "L", "lab": 0.5}]}],
-    ["6 tenths are left. Share them into 3 equal cups.", {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "1/10 + 1/10", "names": "cup"}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 8/10, 2/10 and 3 cups.", {"k": "story", "nums": ["8/10 liter", "2/10 liter", "3 cups"], "q": "How much juice is in each cup?"}],
-    ["Draw a bar for 1 liter in 10 equal parts. Shade 8 parts for the juice.", {"k": "bar", "rows": [{"n": [10, 1, "", "o"], "top": "1 liter", "shade": 8}]}],
-    ["Omar drinks 2 parts. Cross them out. 6 parts are left.", {"k": "bar", "rows": [{"top": "1 liter", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"], [1, "", "w"]], "under": [[0, 5, "left"], [6, 7, "drinks"]]}]}],
-    ["Share the 6 parts that are left into 3 equal cups.", {"k": "bar", "rows": [{"top": "1 liter", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"], [1, "", "w"]], "under": [[0, 1, "cup 1"], [2, 3, "cup 2"], [4, 5, "cup 3"]]}]}],
-    ["So write how many tenths of a liter are in 1 cup.", {"k": "bar", "rows": [{"top": "1 liter", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"], [1, "", "w"]], "under": [[0, 1, "?"]]}]}]
-   ]
-  },
-  "fill": ["2/10"]
+  "answer": "4/11 ÷ 2 = 2/11 · 6/11 ÷ 3 = 2/11 · 10/11 ÷ 5 = 2/11. Also 8 elevenths ÷ 4. Dividing by 1 works too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/11 ÷ 2 = 2/11"]}]], "write": [{"k": "eq", "rows": ["?/11 ÷ 2 = 2/11"]}, {"k": "eq", "rows": ["4/11 ÷ 2 = 2/11"]}, {"k": "eq", "rows": ["4/11 ÷ 2 = 2/11"]}, {"k": "eq", "rows": ["4/11 ÷ 2 = 2/11", "6/11 ÷ 3 = 2/11", "10/11 ÷ 5 = 2/11"]}]}
  },
  "pre-2": {
   "goal": "We find: what fraction of the bar is shaded.",

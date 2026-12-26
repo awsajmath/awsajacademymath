@@ -291,21 +291,22 @@
   "answer": "1/2 of 60 = 30."
  },
  "youdo-7": {
-  "goal": "We find: how many counters Reem and Amir have in total.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Reem has 1 third of 24. 24 ÷ 3 = 8.",
-   "Amir has 1 fourth of 24. 24 ÷ 4 = 6.",
-   "Put the 2 parts together: 8 + 6.",
-   "So they have 14 counters in total."
+   "Try 12.",
+   "12 ÷ 3 = 4, so 1 third is 4.",
+   "12 ÷ 4 = 3, so 1 fourth is 3.",
+   "So 12 works for both."
   ],
-  "why": "Reem has 8 and Amir has 6, and 8 + 6 = 14.",
+  "why": "The same set can be shared in different ways.",
   "say": [
-   "Reem has 8.",
-   "Amir has 6.",
-   "14 counters in total."
+   "Share the number into 3 parts,",
+   "then into 4 parts.",
+   "1/3 of 12 = 4 1/4",
+   "of 12 = 3"
   ],
-  "answer": "They have 14 counters in total.",
-  "keep": [{"k": "gk", "p": [["bar", [["Reem", [[8, "8", "r"], [8, "8", "e"], [8, "8", "e"]]]], {"top": "24"}], ["eq", "24 ÷ 3 = [8]", 34]]}, {"k": "gk", "p": [["bar", [["Amir", [[6, "6", "b"], [6, "6", "e"], [6, "6", "e"], [6, "6", "e"]]]], {"top": "24"}], ["eq", "24 ÷ 4 = [6]", 34]]}, {"k": "gk", "p": [["bar", [["", [[8, "Reem 8", "r"], [6, "Amir 6", "b"]]]], {"top": "?"}], ["eq", "8 + 6 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[8, "Reem 8", "r"], [6, "Amir 6", "b"]]]], {"top": "14"}], ["eq", "8 + 6 = [14]", 34]]}]
+  "answer": "1/3 of 12 = 4 1/4 of 12 = 3 · 1/3 of 36 = 12 1/4 of 36 = 9. 24 works too. The number must be in the 3s and 4s.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/3 of 12 = ? 1/4 of 12 = ?"]}]], "write": [{"k": "eq", "rows": ["1/3 of 12 = ? 1/4 of 12 = ?"]}, {"k": "eq", "rows": ["1/3 of 12 = 4 1/4 of 12 = 3"]}, {"k": "eq", "rows": ["1/3 of 12 = 4 1/4 of 12 = 3"]}, {"k": "eq", "rows": ["1/3 of 12 = 4 1/4 of 12 = 3", "1/3 of 36 = 12 1/4 of 36 = 9"]}]}
  },
  "exit-1": {
   "goal": "We find: the whole when 1/3 is 6.",
@@ -437,5 +438,21 @@
    ]
   },
   "fill": ["3"]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "1 part is 10.",
+   "Pick 3 equal parts.",
+   "3 × 10 = 30, so the set has 30.",
+   "So 1 third of 30 is 10."
+  ],
+  "why": "All the equal parts together make the set.",
+  "say": [
+   "Each equal part has 10.",
+   "1/2 of 20 = 10"
+  ],
+  "answer": "1/2 of 20 = 10 · 1/3 of 30 = 10 · 1/5 of 50 = 10. 1 fourth of 40 works too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/? of ? = 10"]}]], "write": [{"k": "eq", "rows": ["1/? of ? = 10"]}, {"k": "eq", "rows": ["1/? of ? = 10"]}, {"k": "eq", "rows": ["1/? of ? = 10"]}, {"k": "eq", "rows": ["1/2 of 20 = 10", "1/3 of 30 = 10", "1/5 of 50 = 10"]}]}
  }
 }

@@ -448,30 +448,36 @@
   }
  },
  "youdo-5": {
-  "goal": "We find: how to show 11 with counters.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Look at the number. It is 11.",
-   "Fill the first frame. That is 10.",
-   "Count on to 11. How many more?",
-   "So draw 1 more. 10 and 1 make 11."
+   "The first frame has 10.",
+   "Draw 3 more counters.",
+   "Count on: 11, 12, 13.",
+   "So 10 and 3 is 13."
   ],
-  "why": "10 fill the first frame, and 1 more make 11.",
+  "why": "A full ten and some more make the number.",
   "say": [
-   "Fill the frame: 10.",
-   "11 has 10 and 1."
+   "10 are here. Draw some more.",
+   "Say your number.",
+   "10 and 3 is 13."
   ],
-  "answer": "10 counters and 1 more show 11.",
-  "pic": {
-   "fp": "1nd1y4l",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-70, -8, 428, 412], "marks": [["path", "M105 -4h78a14 14 0 0 1 14 14v92a14 14 0 0 1 -14 14h-78a14 14 0 0 1 -14 -14v-92a14 14 0 0 1 14 -14Z", "y"]], "h": 500},
-    {"k": "own", "crop": [-70, -8, 428, 412], "marks": [["paint", "M12 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M68 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M124 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M180 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M236 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M12 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M68 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M124 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M180 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M236 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["t", 318, 196, "10", "k", 38]], "h": 500},
-    {"k": "own", "crop": [-70, -8, 428, 412], "marks": [["paint", "M12 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M68 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M124 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M180 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M236 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M12 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M68 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M124 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M180 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M236 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["t", 318, 196, "10", "k", 38], ["t", 32, 312, "11", "k", 28], ["t", 318, 340, "?", "k", 30]], "h": 500},
-    {"k": "own", "crop": [-70, -8, 428, 412], "marks": [["paint", "M12 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M68 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M124 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M180 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M236 168a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M12 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M68 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M124 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M180 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["paint", "M236 224a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "r", 1], ["t", 318, 196, "10", "k", 38], ["paint", "M12 312a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "b", 1], ["t", 32, 312, "11", "k", 22], ["t", 318, 340, "1", "b", 46]], "h": 500}
-   ]
-  },
-  "note": "The student may use any color."
+  "answer": "10 and 3 is 13. 10 and 1 is 11. 10 and 2 is 12.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M343.4 36a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M403.4 36a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M463.4 36a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["ring", 425.14666666666665, 139, 83.03999999999999, 62, "r"]]}]}
+ },
+ "youdo-6": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Look at 12. It has 10 and 2 more.",
+   "Look at 13. It has 10 and 3 more.",
+   "8 and 3 do not fill a ten frame.",
+   "So 12 and 13 work."
+  ],
+  "why": "Numbers after 10 have a full ten and some more.",
+  "say": [
+   "Some more means 1 or more.",
+   "12 and 13 work."
+  ],
+  "answer": "12 and 13 work. 11 also works. It has 10 and 1.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M87 3h66v82h-66z", "y"], ["t", 120.0, 44, "12", "k", 36], ["paint", "M327 3h66v82h-66z", "y"], ["t", 360.0, 44, "13", "k", 36]]}]}
  }
 }

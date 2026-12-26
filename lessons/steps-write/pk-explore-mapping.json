@@ -378,31 +378,22 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: a line from the school to the soccer field.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Look at the map.",
-   "Find the school door.",
-   "Go along the path. Then go down.",
-   "So draw the line to the field."
+   "Put your finger on the school.",
+   "Draw a line to the playground.",
+   "Go on to the soccer field.",
+   "So I go to the playground, then the soccer field."
   ],
-  "why": "A map shows the way from place to place.",
+  "why": "A map shows how to go from place to place.",
   "say": [
-   "Start at the school door.",
-   "Go along the path.",
-   "Go down to the field."
+   "Pick 2 places.",
+   "Show the way with your line.",
+   "I go to the playground,",
+   "then the soccer field."
   ],
-  "answer": "The line goes out of the school door, along the path, and down to the soccer field.",
-  "pic": {
-   "fp": "sv2f5s",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-14, -6, 428, 532], "h": 560},
-    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["oval", 86, 200, 36, 36]], "h": 560},
-    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["oval", 86, 200, 36, 36], ["path", "M122 206L362 206M348.0 198.3L362 206L348.0 213.7", "o"], ["path", "M375 214L375 390M382.7 376.0L375 390L367.3 376.0", "o"]], "h": 560},
-    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["path", "M104 218L104 206L375 206L375 440", "b"], ["path", "M375 420L375 452M382.7 438.0L375 452L367.3 438.0", "b"]], "h": 560}
-   ]
-  }
+  "answer": "I go to the playground, then the soccer field. The garden and the parking lot also work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["dot", 246.0, 253.84615384615387, "r"], ["line", 246.0, 253.84615384615387, 396.7692307692308, 253.84615384615387, "r"], ["arrow", 396.7692307692308, 253.84615384615387, 396.7692307692308, 361.53846153846155, "r"]]}]}
  },
  "exit-0": {
   "goal": "We find: 1 thing on the map and where the road is.",
@@ -534,31 +525,20 @@
   }
  },
  "youdo-8": {
-  "goal": "We find: a line from the soccer field to the garden.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Look at the map.",
-   "Find the soccer field.",
-   "Go up the side path. Go over the road.",
-   "So draw the line to the garden."
+   "Find an empty place on the map.",
+   "Draw a small shop there.",
+   "Look at its side. I see the garden.",
+   "So the shop is next to the garden."
   ],
-  "why": "A map shows the way from place to place.",
+  "why": "Next to means at the side.",
   "say": [
-   "Start at the soccer field.",
-   "Go up the side path.",
-   "Go over the road.",
-   "Stop at the garden."
+   "Find an empty place.",
+   "Draw your shop.",
+   "The shop is next to the garden."
   ],
-  "answer": "The line goes from the soccer field, up the side path, along the path, over the crossing, to the garden.",
-  "pic": {
-   "fp": "1qgsplu",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-14, -6, 428, 532], "h": 560},
-    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["ring", 8, 376, 384, 136]], "h": 560},
-    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["ring", 8, 376, 384, 136], ["path", "M348 370L348 224M340.3 238.0L348 224L355.7 238.0", "o"], ["path", "M340 190L340 120M332.3 134.0L340 120L347.7 134.0", "o"]], "h": 560},
-    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["path", "M375 420L375 206L328 206L328 112", "b"], ["path", "M328 130L328 96M320.3 110.0L328 96L335.7 110.0", "b"]], "h": 560}
-   ]
-  }
+  "answer": "The shop is next to the garden. Any empty place works. The words must match.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M516.36 33.6h77.28v57.04h-77.28z", "y"], ["paint", "M510.84 17.04h14.72v18.4h-14.72z", "r"], ["paint", "M525.56 17.04h14.72v18.4h-14.72z", "o"], ["paint", "M540.28 17.04h14.72v18.4h-14.72z", "r"], ["paint", "M555 17.04h14.72v18.4h-14.72z", "o"], ["paint", "M569.72 17.04h14.72v18.4h-14.72z", "r"], ["paint", "M584.44 17.04h14.72v18.4h-14.72z", "o"], ["paint", "M525.56 48.32h25.76v22.08h-25.76z", "b"], ["paint", "M562.36 48.32h20.24v42.32h-20.24z", "o"]]}]}
  }
 }

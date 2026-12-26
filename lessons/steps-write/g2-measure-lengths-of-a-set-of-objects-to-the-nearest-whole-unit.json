@@ -246,26 +246,22 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-6": {
-  "goal": "We find: the length of the pencil to the nearest inch.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The pencil does not start at 0. It starts at 2.",
-   "The other end is between 6 and 7.",
-   "Find the halfway mark: 6 and a half.",
-   "Is the end before the halfway mark, or past it?",
-   "Take the start, 2, away from the nearer number.",
-   "So the end is before halfway. It is nearer to 6. 6 − 2 = 4. The pencil is about 4 inches long."
+   "Pick a start: 2.",
+   "Count 4 inches: 3, 4, 5, 6.",
+   "The stick ends at 6.",
+   "So it starts at 2 and ends at 6."
   ],
-  "why": "We pick the whole number that the end is nearer to.",
+  "why": "The length is the number of inches from start to end.",
   "say": [
-   "Start at 2, not 0.",
-   "The end is nearer to 6.",
-   "Take 2 away.",
-   "It is about 4 inches."
+   "The stick does not have",
+   "to start at 0.",
+   "Start at 0.",
+   "End at 4."
   ],
-  "answer": "The pencil is about 4 inches long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
-  "keep": [[{"k": "rule", "hi": 7, "unit": "in", "obj": [2, 6.1, "pencil"]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "lab": 1, "ring": [2]}], [{"k": "rule", "hi": 7, "unit": "in", "obj": [2, 6.1, "pencil"]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "lab": 1, "ring": [6, 7]}], [{"k": "rule", "hi": 7, "unit": "in", "obj": [2, 6.1, "pencil"]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "lab": 1, "ring": [6, 7], "half": 6.5}], [{"k": "rule", "hi": 7, "unit": "in", "obj": [2, 6.1, "pencil"]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "lab": 1, "ring": [6, 7], "half": 6.5}, {"k": "eq", "rows": ["before or past?"]}], [{"k": "rule", "hi": 7, "unit": "in", "obj": [2, 6.1, "pencil"]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "lab": 1, "ring": [2, 6]}, {"k": "eq", "rows": ["6 − 2 = ?"]}], [{"k": "rule", "hi": 7, "unit": "in", "obj": [2, 6.1, "pencil"]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "lab": 1, "jumps": [[2, 3, "1"], [3, 4, "2"], [4, 5, "3"], [5, 6, "4"]]}, {"k": "eq", "rows": ["6 − 2 = 4"]}]],
-  "seePics": [-1, -1, -1, [{"k": "rule", "hi": 7, "unit": "in", "obj": [2, 6.1, "pencil"]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "lab": 1, "ring": [6, 7], "half": 6.5}, {"k": "eq", "rows": ["before or past?"]}], [{"k": "rule", "hi": 7, "unit": "in", "obj": [2, 6.1, "pencil"]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "lab": 1, "ring": [2, 6]}, {"k": "eq", "rows": ["6 − 2 = ?"]}], [{"k": "rule", "hi": 7, "unit": "in", "obj": [2, 6.1, "pencil"]}, {"k": "line", "lo": 0, "hi": 7, "step": 1, "lab": 1, "jumps": [[2, 3, "1"], [3, 4, "2"], [4, 5, "3"], [5, 6, "?"]]}, {"k": "eq", "rows": ["about ? inches"]}]]
+  "answer": "Start at 0. End at 4 · Start at 2. End at 6 · Start at 3. End at 7. Start at 1 and end at 5 is right too.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Start at ?. End at ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Start at ?. End at ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["Start at ?. End at 4."]}], [{"k": "own"}, {"k": "eq", "rows": ["Start at ?. End at 4."]}], [{"k": "own", "marks": [["paint", "M34 118h326.86v28h-326.86z", "r"], ["t", 197.42857142857142, 132, "0 to 4", "k", 24], ["paint", "M197.43 66h326.86v28h-326.86z", "b"], ["t", 360.85714285714283, 80, "2 to 6", "k", 24], ["paint", "M279.14 14h326.86v28h-326.86z", "g"], ["t", 442.57142857142856, 28, "3 to 7", "k", 24]]}, {"k": "eq", "rows": ["Start at 0. End at 4.", "Start at 2. End at 6.", "Start at 3. End at 7."]}]]}
  },
  "warm-3": {
   "goal": "We find: 52 − 28.",
@@ -461,37 +457,21 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the length of each object to the nearest inch. Then we find the longest.",
+  "goal": "We find: one that works.",
   "steps": [
-   "A is between 4 and 5, before halfway. It is closer to 4.",
-   "B is between 3 and 4, after halfway. It is closer to 4.",
-   "C is between 4 and 5, after halfway. It is closer to 5.",
-   "So A is 4 in, B is 4 in and C is 5 in. C is the longest."
+   "Start line 1 at 0. Stop a little before 5.",
+   "Start line 2 at 0. Stop a little after 5.",
+   "Both ends are nearest to 5.",
+   "So both lines are about 5 cm long."
   ],
-  "why": "The end is not on a mark, so we use the closer whole number. The biggest number is the longest object.",
+  "why": "We use the nearest whole number for the length.",
   "say": [
-   "Look at each end.",
-   "Write the closer number.",
-   "C is the longest."
+   "The end does not have",
+   "to be exactly on 5.",
+   "Both lines are about 5 cm long."
   ],
-  "answer": "A is 4 in, B is 4 in and C is 5 in. C is the longest.",
-  "pic": {
-   "fp": "1mwsul0",
-   "make": [
-    ["Take a string and an inch ruler. This is A. Put one end at 0.", {"k": "own", "marks": [["fill", 0, 38, 420, 87, "w"], ["line", 44, 38, 44, 126, "r"], ["line", 237.2, 38, 237.2, 126, "r"]]}],
-    ["Look at the other end of A. Which 2 marks is it between?", {"k": "own", "marks": [["fill", 0, 38, 420, 87, "w"], ["line", 44, 38, 44, 126, "r"], ["line", 237.2, 38, 237.2, 126, "r"], ["t", 261.2, 100, "?", "r", 22]]}],
-    ["It is between 4 and 5. Put a finger on each mark. Which finger is closer to the end?", {"k": "own", "marks": [["fill", 0, 38, 420, 87, "w"], ["line", 44, 38, 44, 126, "r"], ["line", 237.2, 38, 237.2, 126, "r"], ["arrow", 228, 84, 228, 122, "b"], ["arrow", 274, 84, 274, 122, "b"]]}],
-    ["Now do the same with B and C. Start at 0. Find the closer mark for each end.", {"k": "own", "marks": [["ring", 0, 45, 26, 28], ["ring", 0, 85, 26, 28]], "crop": [-8, 0, 428, 178]}]
-   ],
-   "see": [
-    ["Look at the 3 objects. All start at 0. A red line goes down from each end.", {"k": "own", "marks": [["dot", 44, 136, "g"]]}],
-    ["Follow the red line of A down. Which 2 numbers is it between?", {"k": "own", "marks": [["path", "M237.2,19 V126", "r"], ["dot", 237.2, 136, "r"]]}],
-    ["A is between 4 and 5. The purple line is halfway. Is A before or after it?", {"k": "own", "marks": [["ring", 216, 150, 24, 26], ["ring", 262, 150, 24, 26], ["line", 251.0, 122, 251.0, 150, "p"], ["dot", 237.2, 136, "r"]]}],
-    ["B is between 3 and 4. Is its end before or after halfway?", {"k": "own", "marks": [["ring", 170, 150, 24, 26], ["ring", 216, 150, 24, 26], ["line", 205.0, 122, 205.0, 150, "p"], ["dot", 223.4, 136, "r"]]}],
-    ["C is between 4 and 5. Is its end before or after halfway?", {"k": "own", "marks": [["ring", 216, 150, 24, 26], ["ring", 262, 150, 24, 26], ["line", 251.0, 122, 251.0, 150, "p"], ["dot", 264.8, 136, "r"]]}],
-    ["So write the closer number for A, B and C. Circle the longest.", {"k": "own", "marks": [["line", 251.0, 122, 251.0, 150, "p"], ["dot", 237.2, 136, "r"], ["line", 205.0, 122, 205.0, 150, "p"], ["dot", 223.4, 136, "r"], ["dot", 264.8, 136, "r"]]}]
-   ]
-  }
+  "answer": "Each end is nearer to 5 than to 4 or 6.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["line", 50, 36, 303.8, 36, "r"], ["line", 50, 92, 336.2, 92, "b"]]}]}
  },
  "wedo-3": {
   "goal": "We decide: is the pencil about 6 inches long?",

@@ -26,6 +26,8 @@
   "c3b80e863d": "I count / by each *value*. | A is 5, [10]. / B is 2, 4, [6]. / [A] makes 10.",
   "f82defadff": "The counter / is worth [1]. | It is the same / as the [1 dh] coin.",
   "11039063d2": "Each counter / is *worth 2*. / I count in 2s. | 2, 4, 6, 8, 10, [12]. / Dana is [not right]. / The total is [12].",
-  "28e0cffd8c": "The counter / is *worth 10*. | It is the same / as the [10 dh] coin."
+  "28e0cffd8c": "The counter / is *worth 10*. | It is the same / as the [10 dh] coin.",
+  "1dc0306691": "Write 1, 2, / 5 or 10 on all 3 *counters*. | Each value is [5]. / The total is [15].",
+  "5027c4cab3": "Pick a *value*. / Count in it until 20. | [4] counters. / Each value is [5]."
  }
 }

@@ -215,21 +215,22 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-7": {
-  "goal": "We find: how many lines of symmetry a regular octagon has.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Find the center. Every line of symmetry goes through it.",
-   "Try each line from a corner to the opposite corner. Do the halves fit?",
-   "Try each line from the middle of a side to the middle of the opposite side.",
-   "Draw each line that fits. Count the lines.",
-   "So 4 + 4 = 8. The regular octagon has 8 lines of symmetry."
+   "Draw a line on the grid.",
+   "Shade 2 squares on one side of the line.",
+   "Shade the 2 partner squares on the other side.",
+   "So the 4 squares have a line of symmetry."
   ],
-  "why": "A regular shape has as many lines of symmetry as sides.",
+  "why": "Partner squares are the same distance from the line.",
   "say": [
-   "I try corner to corner.",
-   "I try side to side.",
-   "It has 8 lines of symmetry."
+   "Each square has a partner",
+   "on the other side.",
+   "The 4 squares have a line",
+   "of symmetry."
   ],
-  "answer": "8 lines of symmetry."
+  "answer": "The 4 squares have a line of symmetry. Check: fold on the line. The shaded squares match.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["fill", 89.73333333333333, 86.73333333333333, 41.86666666666667, 41.86666666666667, "b"], ["fill", 131.6, 128.6, 41.86666666666667, 41.86666666666667, "b"], ["fill", 173.46666666666667, 128.6, 41.86666666666667, 41.86666666666667, "b"], ["fill", 215.33333333333334, 86.73333333333333, 41.86666666666667, 41.86666666666667, "b"], ["line", 173.46666666666667, 44.86666666666667, 173.46666666666667, 212.33333333333334, "r"], ["fill", 424.6666666666667, 44.86666666666667, 41.86666666666667, 41.86666666666667, "b"], ["fill", 424.6666666666667, 86.73333333333333, 41.86666666666667, 41.86666666666667, "b"], ["fill", 424.6666666666667, 128.6, 41.86666666666667, 41.86666666666667, "b"], ["fill", 466.53333333333336, 86.73333333333333, 41.86666666666667, 41.86666666666667, "b"], ["line", 382.8, 107.66666666666667, 550.2666666666667, 107.66666666666667, "r"]]}]}
  },
  "warm-1": {
   "goal": "We find: the new point when (2, 3) moves 3 right.",
@@ -533,5 +534,24 @@
     ["Look at B. Fold the left part over the line. Does it fit?", [{"k": "own", "marks": [["path", "M224 2 h196 v266 h-196 Z", "o"]], "h": 110}, {"k": "own", "marks": [["line", 301, 20, 301, 176, "n"], ["path", "M301 39 L343 158 L301 158 Z", "r"]], "crop": [216, 0, 212, 212], "h": 240}]],
     ["Look at D. Fold the left part over the line. Does it fit?", [{"k": "own", "marks": [["path", "M664 2 h196 v266 h-196 Z", "o"]], "h": 110}, {"k": "own", "marks": [["line", 762, 40, 762, 166, "n"], ["path", "M762 60 L800.5 60 L832 144 L762 144 Z", "r"]], "crop": [656, 0, 212, 212], "h": 240}]],
     ["So circle each shape with 2 halves that match.", {"k": "own"}]]}
+ },
+ "youdo-8": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw a shape with 2 matching halves: a heart.",
+   "Draw the line down the middle.",
+   "Think of a fold. The 2 halves match.",
+   "No other fold works.",
+   "So the heart has exactly 1 line of symmetry."
+  ],
+  "why": "A line of symmetry makes 2 matching halves.",
+  "say": [
+   "The 2 halves match",
+   "when we fold on the line.",
+   "The heart has exactly 1 line",
+   "of symmetry."
+  ],
+  "answer": "The heart has exactly 1 line of symmetry. Examples: a heart, or a triangle with only 2 equal sides.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M157 78C143 34 65 30 65 92C65 138 123 164 157 196C191 164 249 138 249 92C249 30 171 34 157 78z", "r"], ["line", 157.0, 18, 157.0, 212, "b"], ["path", "M483 38L541 194L425 194z", "r"], ["line", 483.0, 18, 483.0, 212, "b"]]}]}
  }
 }

@@ -19,10 +19,12 @@
   {"n": 17, "say": "Now try this one on your own.", "ask": "Which shapes have 2 equal parts?", "look_for": {"right": "B and C", "mistake": "Circles any shape with 2 parts."}},
   {"n": 18, "say": "Let's find the squares that show a half.", "ask": "Which shapes show a half?", "look_for": {"right": "A and C", "mistake": "Circles B: does not check the parts are equal."}},
   {"n": 19, "say": "Let's find the triangle that shows a half.", "ask": "Which triangle shows a half?", "look_for": {"right": "B", "mistake": "Circles A: does not check the parts are equal."}},
-  {"n": 20, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: A · 2: B · 3: Yes · 4: B and C · 5: A and C · 6: B", "mistake": "Circles B for 1: does not check the parts are equal."}},
-  {"n": 21, "say": "Show me what you learned today.", "ask": "Which circle shows a half?", "look_for": {"right": "B", "mistake": "Circles A: does not check the parts are equal."}},
-  {"n": 22, "say": "Let's check if half of the rectangle is shaded.", "ask": "Is half of the rectangle shaded?", "look_for": {"right": "No", "mistake": "Circles Yes because a part is shaded."}},
-  {"n": 23, "say": "Let's check if half of the shape is shaded.", "ask": "Is half of the shape shaded?", "look_for": {"right": "Yes.", "mistake": "Says No because the shaded parts are apart."}},
-  {"n": 24, "say": "Ahmed says 2 parts is always a half.", "ask": "Is Ahmed right?", "look_for": {"right": "False. The 2 parts must be equal.", "mistake": "Circles True: forgets the parts must be equal."}},
-  {"n": 25, "say": "Let's check if half of the square is shaded.", "ask": "Is half of the square shaded?", "look_for": {"right": "Yes. The 2 parts are equal.", "mistake": "Circles No because of the slant line."}}
+  {"n": 20, "say": "Draw 1 line. The 2 parts must be equal.", "ask": "Are the 2 parts the same size?", "look_for": {"right": "Both squares are cut in half. Up and down, across, or corner to corner.", "mistake": "Draws a line that is not in the middle."}},
+  {"n": 21, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: A · 2: B · 3: Yes · 4: B and C · 5: A and C · 6: B · 7: Both squares are cut in half. Up and down, across, or corner to corner.", "mistake": "Circles B for 1: does not check the parts are equal."}},
+  {"n": 22, "say": "Show me what you learned today.", "ask": "Which circle shows a half?", "look_for": {"right": "B", "mistake": "Circles A: does not check the parts are equal."}},
+  {"n": 23, "say": "Let's check if half of the rectangle is shaded.", "ask": "Is half of the rectangle shaded?", "look_for": {"right": "No", "mistake": "Circles Yes because a part is shaded."}},
+  {"n": 24, "say": "Let's check if half of the shape is shaded.", "ask": "Is half of the shape shaded?", "look_for": {"right": "Yes.", "mistake": "Says No because the shaded parts are apart."}},
+  {"n": 25, "say": "Ahmed says 2 parts is always a half.", "ask": "Is Ahmed right?", "look_for": {"right": "False. The 2 parts must be equal.", "mistake": "Circles True: forgets the parts must be equal."}},
+  {"n": 26, "say": "Color 2 of the 4 parts. Leave 2 white.", "ask": "Is the colored part the same size as the white part?", "look_for": {"right": "Half of each big square is colored. Any 2 of the 4 small squares are right.", "mistake": "Colors only 1 small square."}},
+  {"n": 27, "say": "Let's check if half of the square is shaded.", "ask": "Is half of the square shaded?", "look_for": {"right": "Yes. The 2 parts are equal.", "mistake": "Circles No because of the slant line."}}
  ]}

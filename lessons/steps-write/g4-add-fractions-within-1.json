@@ -393,35 +393,20 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the missing numerator.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Change 1/3 to twelfths: 1/3 = 4/12.",
-   "The total is 11/12. Now 4 + ? = 11.",
-   "So 11 − 4 = 7. The missing numerator is 7."
+   "1 third is 3 ninths.",
+   "The total is 8 ninths.",
+   "8 − 3 = 5, so I need 5 ninths.",
+   "So 1 third + 5 ninths = 8 ninths."
   ],
-  "why": "When all the parts are twelfths, we can find the missing number of parts.",
+  "why": "Each third is 3 ninths.",
   "say": [
-   "1/3 is 4 twelfths.",
-   "4 and 7 make 11.",
-   "7 twelfths are missing."
+   "1 third is 3 ninths.",
+   "1/3 + 5/9 = 8/9"
   ],
-  "answer": "The missing numerator is 7: 1/3 + 7/12 = 11/12.",
-  "pic": {
-   "fp": "106hqwr",
-   "make": [
-    ["Use a box with 12 places in 3 equal rows. 1 place is 1/12.", {"k": "arr", "r": 3, "c": 4, "as": "sq", "on": 0}],
-    ["Fill 1/3 of the box: 1 row. That is 4 places, or 4/12.", {"k": "arr", "r": 3, "c": 4, "as": "sq", "on": 4, "rcuts": [1]}],
-    ["Fill row 2: 4 new ones. Keep going until 11 places are full. How many new ones?", {"k": "arr", "r": 3, "c": 4, "as": "sq", "on": 8, "rcuts": [1]}]
-   ],
-   "see": [
-    ["Read it. A numerator is missing. The total is 11/12.", {"k": "own", "marks": [["ring", 126, 5, 72, 62]]}],
-    ["Draw a bar with 3 equal parts. Color 1/3.", {"k": "bar", "rows": [{"parts": [[4, "1/3", "o"], [4, "", "w"], [4, "", "w"]], "under": [[0, 2, "1 whole"]]}]}],
-    ["Cut each third into 4 parts. Now they are twelfths. 1/3 is 4/12.", {"k": "bar", "rows": [{"parts": [[1, "1/12", "o"], [1, "1/12", "o"], [1, "1/12", "o"], [1, "1/12", "o"], [1, "1/12", "w"], [1, "1/12", "w"], [1, "1/12", "w"], [1, "1/12", "w"], [1, "1/12", "w"], [1, "1/12", "w"], [1, "1/12", "w"], [1, "1/12", "w"]], "under": [[0, 3, "4/12"]]}]}],
-    ["Draw the total, 11/12. Put 4/12 under it. The ? part is missing.", {"k": "bar", "rows": [{"parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "w"]], "under": [[0, 10, "11/12"]]}, {"parts": [[1, "1/12", "o"], [1, "1/12", "o"], [1, "1/12", "o"], [1, "1/12", "o"], [7, "", "w"]], "under": [[0, 3, "4/12"], [4, 4, "?"]]}]}],
-    ["So find how many twelfths fill the ? part. Write the missing numerator.", [{"k": "bar", "rows": [{"parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "w"]], "under": [[0, 10, "11/12"]]}, {"parts": [[1, "1/12", "o"], [1, "1/12", "o"], [1, "1/12", "o"], [1, "1/12", "o"], [7, "", "w"]], "under": [[0, 3, "4/12"], [4, 4, "?"]]}]}, {"k": "eq", "rows": ["1/3 + ?/12 = 11/12"]}]]
-   ]
-  },
-  "fill": ["7/12", "7"]
+  "answer": "1/3 + 5/9 = 8/9 · 2/3 + 2/9 = 8/9. These are the only 2 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/3 + ?/9 = 8/9"]}]], "write": [{"k": "eq", "rows": ["1/3 + ?/9 = 8/9"]}, {"k": "eq", "rows": ["1/3 + ?/9 = 8/9"]}, {"k": "eq", "rows": ["1/3 + 5/9 = 8/9"]}, {"k": "eq", "rows": ["1/3 + 5/9 = 8/9", "2/3 + 2/9 = 8/9"]}]}
  },
  "youdo-7": {
   "goal": "We decide: is Mo right?",
@@ -453,5 +438,22 @@
     ["So compare the colored parts. Circle Yes or No. Say how you know.", [{"k": "bar", "rows": [{"parts": [[1, "1/10", "b"], [1, "1/10", "b"], [1, "1/10", "b"], [1, "1/10", "b"], [1, "1/10", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 9, "1 whole"]]}, {"parts": [[5, "1/2", "p"], [5, "", "w"]], "under": [[0, 1, "1 whole"]]}]}, {"k": "cards", "items": ["Yes", "No"], "w": 2}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick 1 fourth and 3 eighths.",
+   "1 fourth is 2 eighths.",
+   "2 eighths + 3 eighths = 5 eighths. That is less than 1.",
+   "So the total is 5 eighths."
+  ],
+  "why": "We can add when the denominators are the same.",
+  "say": [
+   "1 fourth is 2 eighths.",
+   "Then we add 3 eighths.",
+   "1/4 + 3/8 = 5/8"
+  ],
+  "answer": "1/4 + 3/8 = 5/8 · 1/2 + 1/4 = 3/4. Check: make the denominators the same, then add.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/? + 3/? = ?/?"]}]], "write": [{"k": "eq", "rows": ["1/? + 3/? = ?/?"]}, {"k": "eq", "rows": ["1/? + 3/? = ?/?"]}, {"k": "eq", "rows": ["1/? + 3/? = 5/?"]}, {"k": "eq", "rows": ["1/4 + 3/8 = 5/8", "1/2 + 1/4 = 3/4"]}]}
  }
 }

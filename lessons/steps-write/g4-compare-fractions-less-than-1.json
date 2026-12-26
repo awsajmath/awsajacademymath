@@ -346,76 +346,38 @@
   "fill": ["420"]
  },
  "youdo-6": {
-  "goal": "We decide: who has more marbles, Ebtisam or Scott?",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Ebtisam has 3/8 and Scott has 3/11 of the same marbles.",
-   "Both have 3 parts. Compare the size of the parts.",
-   "A whole in 8 parts has bigger parts than a whole in 11 parts.",
-   "So 3/8 > 3/11. Ebtisam has more marbles."
+   "The numerators are the same: 3.",
+   "Bigger parts have a smaller denominator, so it is less than 8.",
+   "3 thirds is 1, so it is more than 3.",
+   "So it can be 4, 5, 6 or 7."
   ],
-  "why": "The numerators are the same. The fraction with the bigger parts is greater.",
+  "why": "Fewer equal parts means bigger parts.",
   "say": [
-   "Both take 3 parts.",
-   "Eighths are bigger than elevenths.",
-   "3 eighths is more."
+   "Same numerator:",
+   "a smaller denominator is a bigger fraction.",
+   "It can be 4,",
+   "5, 6 or 7."
   ],
-  "answer": "Ebtisam has more marbles. Eighths are bigger than elevenths, so 3/8 > 3/11.",
-  "pic": {
-   "fp": "1c6muf",
-   "make": [
-    ["Take 2 paper strips of the same length. Each strip is all the marbles.", {"k": "bar", "rows": [{"lab": "Ebtisam", "parts": [[88, "all the marbles", "y"]]}, {"lab": "Scott", "parts": [[88, "all the marbles", "y"]]}]}],
-    ["Cut Ebtisam's strip into 8 equal parts. Color 3 parts.", {"k": "bar", "rows": [{"parts": [[11, "", "o"], [11, "", "o"], [11, "", "o"], [11, "", "w"], [11, "", "w"], [11, "", "w"], [11, "", "w"], [11, "", "w"]], "lab": "Ebtisam", "under": []}, {"lab": "Scott", "parts": [[88, "all the marbles", "y"]]}]}],
-    ["Cut Scott's strip into 11 equal parts. Color 3 parts. Look at the 2 ends.", {"k": "bar", "rows": [{"parts": [[11, "", "o"], [11, "", "o"], [11, "", "o"], [11, "", "w"], [11, "", "w"], [11, "", "w"], [11, "", "w"], [11, "", "w"]], "lab": "Ebtisam", "under": []}, {"parts": [[8, "", "g"], [8, "", "g"], [8, "", "g"], [8, "", "w"], [8, "", "w"], [8, "", "w"], [8, "", "w"], [8, "", "w"], [8, "", "w"], [8, "", "w"], [8, "", "w"]], "lab": "Scott", "under": []}]}]
-   ],
-   "see": [
-    ["Read it two times. Teacher reads, class says it back. Ebtisam takes 3/8. Scott takes 3/11.", {"k": "own"}],
-    ["Look at the numerators: 3 and 3. Each person takes 3 parts.", {"k": "own", "marks": [["ring", 12, 6, 48, 45], ["ring", 151, 6, 48, 45]]}],
-    ["Draw 1 part of each bar. Is 1 eighth or 1 eleventh bigger?", {"k": "bar", "rows": [{"lab": "Ebtisam", "parts": [[11, "1/8", "o"], [77, "", "w"]]}, {"lab": "Scott", "parts": [[8, "1/11", "g"], [80, "", "w"]]}]}],
-    ["So 3 parts of which size make more marbles? Circle the name.", [{"k": "bar", "rows": [{"lab": "Ebtisam", "parts": [[11, "1/8", "o"], [77, "", "w"]]}, {"lab": "Scott", "parts": [[8, "1/11", "g"], [80, "", "w"]]}]}, {"k": "cards", "items": ["Ebtisam", "Scott"]}]]
-   ],
-   "write": [
-    {"k": "own"},
-    {"k": "own", "marks": [["ring", 12, 6, 48, 45], ["ring", 151, 6, 48, 45]]},
-    {"k": "bar", "rows": [{"lab": "Ebtisam", "parts": [[11, "1/8", "o"], [11, "", "w"], [11, "", "w"], [11, "", "w"], [11, "", "w"], [11, "", "w"], [11, "", "w"], [11, "", "w"]]}, {"lab": "Scott", "parts": [[8, "1/11", "g"], [8, "", "w"], [8, "", "w"], [8, "", "w"], [8, "", "w"], [8, "", "w"], [8, "", "w"], [8, "", "w"], [8, "", "w"], [8, "", "w"], [8, "", "w"]]}]},
-    [{"k": "bar", "rows": [{"lab": "Ebtisam", "parts": [[11, "1/8", "o"], [11, "1/8", "o"], [11, "1/8", "o"], [11, "", "w"], [11, "", "w"], [11, "", "w"], [11, "", "w"], [11, "", "w"]]}, {"lab": "Scott", "parts": [[8, "1/11", "g"], [8, "1/11", "g"], [8, "1/11", "g"], [8, "", "w"], [8, "", "w"], [8, "", "w"], [8, "", "w"], [8, "", "w"], [8, "", "w"], [8, "", "w"], [8, "", "w"]]}]}, {"k": "gk", "p": [["eq", "{b:3/8 > 3/11}", 40]]}, {"k": "cards", "items": ["Ebtisam", "Scott"], "now": [0]}]
-   ]
-  }
+  "answer": "4, 5, 6 and 7. With 3, the fraction equals 1.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3/8 < 3/? < 1"]}]], "write": [{"k": "eq", "rows": ["3/8 < 3/? < 1"]}, {"k": "eq", "rows": ["3/8 < 3/? < 1"]}, {"k": "eq", "rows": ["3/8 < 3/? < 1"]}, {"k": "eq", "rows": ["3/8 < 3/? < 1"]}]}
  },
  "youdo-7": {
-  "goal": "We decide: which is greater, 3/18 or 7/10? Use 1/2.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Half of 18 is 9. 3 is less than 9: 3/18 < 1/2.",
-   "Half of 10 is 5. 7 is more than 5: 7/10 > 1/2.",
-   "One fraction is below 1/2. One fraction is above 1/2.",
-   "So 3/18 < 7/10."
+   "1 half is 6 twelfths.",
+   "5 sixths is 10 twelfths.",
+   "The numerator is more than 6 and less than 10.",
+   "So it can be 7, 8 or 9."
   ],
-  "why": "The fraction above one half is greater than the fraction below one half.",
+  "why": "We can compare when the denominators are the same.",
   "say": [
-   "3 eighteenths is less than half.",
-   "7 tenths is more than half."
+   "Change all the fractions to twelfths.",
+   "It can be 7, 8 or 9."
   ],
-  "answer": "3/18 < 1/2 and 7/10 > 1/2, so 3/18 < 7/10.",
-  "pic": {
-   "fp": "uofmyh",
-   "make": [
-    ["Take a paper strip with 18 equal parts. Fold it in half. Each half has 9 parts.", {"k": "bar", "rows": [{"parts": [[5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"]], "lab": "18 parts", "under": [[0, 8, "half: 9 parts"], [9, 17, "half: 9 parts"]]}]}],
-    ["Color 3 parts. Do the colored parts reach the fold?", {"k": "bar", "rows": [{"parts": [[5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"]], "lab": "3/18", "under": [[0, 8, "half: 9 parts"], [9, 17, "half: 9 parts"]]}]}],
-    ["Take a strip with 10 equal parts. Fold it in half. Each half has 5 parts.", {"k": "bar", "rows": [{"parts": [[5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"]], "lab": "3/18", "under": [[0, 8, "half: 9 parts"], [9, 17, "half: 9 parts"]]}, {"parts": [[9, "", "w"], [9, "", "w"], [9, "", "w"], [9, "", "w"], [9, "", "w"], [9, "", "w"], [9, "", "w"], [9, "", "w"], [9, "", "w"], [9, "", "w"]], "lab": "10 parts", "under": [[0, 4, "half: 5 parts"], [5, 9, "half: 5 parts"]]}]}],
-    ["Color 7 parts. Do the colored parts go past the fold?", {"k": "bar", "rows": [{"parts": [[5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"]], "lab": "3/18", "under": [[0, 8, "half: 9 parts"], [9, 17, "half: 9 parts"]]}, {"parts": [[9, "", "g"], [9, "", "g"], [9, "", "g"], [9, "", "g"], [9, "", "g"], [9, "", "g"], [9, "", "g"], [9, "", "w"], [9, "", "w"], [9, "", "w"]], "lab": "7/10", "under": [[0, 4, "half: 5 parts"], [5, 9, "half: 5 parts"]]}]}]
-   ],
-   "see": [
-    ["Look at the number line. Find 1/2. It is halfway from 0 to 1.", {"k": "own", "marks": [["ring", 203, 56, 42, 66]], "crop": [0, -26, 452, 393]}],
-    ["Half of 18 is 9. 3/18 has only 3 parts. Mark 3/18 on the line.", {"k": "own", "marks": [["dot", 106.7, 32, "o"], ["t", 106.7, 2, "3/18", "o", 22]], "crop": [0, -26, 452, 393]}],
-    ["Half of 10 is 5. 7/10 has 7 parts. Is it less or more than 1/2?", [{"k": "own", "marks": [["dot", 106.7, 32, "o"], ["t", 106.7, 2, "3/18", "o", 22]], "crop": [0, -26, 452, 393]}, {"k": "bar", "rows": [{"parts": [[9, "", "g"], [9, "", "g"], [9, "", "g"], [9, "", "g"], [9, "", "g"], [9, "", "g"], [9, "", "g"], [9, "", "w"], [9, "", "w"], [9, "", "w"]], "lab": "7/10", "under": [[0, 4, "half: 5 parts"], [5, 9, "half: 5 parts"]]}]}]],
-    ["So mark 7/10 on the correct side of 1/2. Then write the 3 signs.", [{"k": "own", "marks": [["dot", 106.7, 32, "o"], ["t", 106.7, 2, "3/18", "o", 22]], "crop": [0, -26, 452, 393]}, {"k": "cards", "items": ["<", ">", "="]}]]
-   ],
-   "write": [
-    {"k": "own", "marks": [["dot", 105, 30, "o"], ["t", 105, 2, "3/18", "o", 22], ["t", 105, 191.4, "<", "b", 42]], "crop": [0, -26, 452, 393]},
-    [{"k": "own", "marks": [["dot", 105, 30, "o"], ["t", 105, 2, "3/18", "o", 22], ["t", 105, 191.4, "<", "b", 42], ["t", 351, 191.4, ">", "b", 42]], "crop": [0, -26, 452, 393]}, {"k": "bar", "rows": [{"parts": [[9, "", "g"], [9, "", "g"], [9, "", "g"], [9, "", "g"], [9, "", "g"], [9, "", "g"], [9, "", "g"], [9, "", "w"], [9, "", "w"], [9, "", "w"]], "lab": "7/10", "under": [[0, 4, "half: 5 parts"], [5, 9, "half: 5 parts"]]}]}],
-    {"k": "own", "marks": [["dot", 105, 30, "o"], ["t", 105, 2, "3/18", "o", 22], ["dot", 297, 30, "g"], ["t", 297, 2, "7/10", "g", 22], ["t", 105, 191.4, "<", "b", 42], ["t", 351, 191.4, ">", "b", 42]], "crop": [0, -26, 452, 393]},
-    {"k": "own", "marks": [["dot", 105, 30, "o"], ["t", 105, 2, "3/18", "o", 22], ["dot", 297, 30, "g"], ["t", 297, 2, "7/10", "g", 22], ["t", 105, 191.4, "<", "b", 42], ["t", 351, 191.4, ">", "b", 42], ["t", 226, 309, "<", "b", 42]], "crop": [0, -26, 452, 393]}
-   ]
-  }
+  "answer": "7, 8 and 9.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/2 < ?/12 < 5/6"]}]], "write": [{"k": "eq", "rows": ["1/2 < ?/12 < 5/6"]}, {"k": "eq", "rows": ["1/2 < ?/12 < 5/6"]}, {"k": "eq", "rows": ["1/2 < ?/12 < 5/6"]}, {"k": "eq", "rows": ["1/2 < ?/12 < 5/6"]}]}
  },
  "wedo-3": {
   "goal": "We decide: is Badr right that 4/5 < 4/9?",

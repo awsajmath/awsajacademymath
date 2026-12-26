@@ -381,29 +381,36 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: what Sara sees from the other side.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Look at Ali's picture.",
-   "Ali sees the duck in front of the log.",
-   "From Sara's side, where is the duck?",
-   "So Sara sees the duck behind the log. Circle it."
+   "Draw a box from the front.",
+   "Now look down from the top.",
+   "The top is a square. Draw a square.",
+   "So the top view of my box is a square."
   ],
-  "why": "From the other side, in front and behind change places.",
+  "why": "Things can look different from the top.",
   "say": [
-   "Ali: the duck is in front.",
-   "Sara: the duck is behind."
+   "Think: you are a bird looking down.",
+   "The top view",
+   "of my box is a square."
   ],
-  "answer": "Sara sees the picture on the right. The duck is behind the log.",
-  "pic": {
-   "fp": "q83hyk",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-10, -10, 524, 422]},
-    {"k": "own", "crop": [-10, -10, 524, 422], "marks": [["ring", 116, -5, 272, 202]]},
-    {"k": "own", "crop": [-10, -10, 524, 422], "marks": [["oval", 98, 312, 102, 80], ["oval", 336, 284, 114, 74]]},
-    {"k": "own", "crop": [-10, -10, 524, 422], "marks": [["path", "M271 205h224a14 14 0 0 1 14 14v174a14 14 0 0 1 -14 14h-224a14 14 0 0 1 -14 -14v-174a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The top view of my box is a square. A cup or a ball looks like a circle.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M92 50h130v130h-130z", "y"], ["line", 92.0, 84, 222.0, 84, "k"], ["path", "M418 50h130v130h-130z", "k"]]}]}
+ },
+ "youdo-4": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Ali is on this side of the box.",
+   "The box is in front of Sara.",
+   "Draw the ball between Ali and the box.",
+   "So Ali sees the ball and Sara cannot."
+  ],
+  "why": "A big thing can hide what is behind it.",
+  "say": [
+   "The box hides things from Sara.",
+   "Ali sees the ball and Sara cannot."
+  ],
+  "answer": "Ali sees the ball and Sara cannot. Any place on Ali's side, near the box, works.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M167 226a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "r"], ["path", "M168.15 219.1Q190 207.6 211.85 219.1", "k"]]}]}
  }
 }

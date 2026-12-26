@@ -261,41 +261,38 @@
   "answer": "140 mL"
  },
  "youdo-6": {
-  "goal": "We find: the volume of water.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Find 0 at the bottom of the pitcher and the first labeled mark, 1,000 mL. There are 5 small steps between them.",
-   "5 steps make 1,000 mL. Count in 200s: 200, 400, 600, 800, 1,000. Each step is 200 mL.",
-   "Start at 0. Count on 2 steps of 200 mL to the last mark.",
-   "The top of the water is halfway to the next mark. Add half of 200 mL.",
-   "So 200, 400. Half of 200 is 100. 400 + 100 = 500. The volume is 500 mL."
+   "Pick 5 equal intervals.",
+   "1,000 ÷ 5 = 200.",
+   "Check: 200, 400, 600, 800, 1,000.",
+   "So 5 intervals of 200 mL make 1,000 mL."
   ],
-  "why": "Halfway to the next mark is half of one step.",
+  "why": "The intervals share 1,000 mL equally.",
   "say": [
-   "Each step is 200 mL.",
-   "Then add half a step.",
-   "The volume is 500 mL."
+   "1,000 ÷ 5 = 200.",
+   "5 intervals of 200 mL"
   ],
-  "answer": "500 mL"
+  "answer": "5 intervals of 200 mL · 4 intervals of 250 mL · 10 intervals of 100 mL. Also 2 intervals of 500 mL.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["5 intervals of ? mL"]}]], "write": [{"k": "eq", "rows": ["5 intervals of ? mL"]}, {"k": "eq", "rows": ["5 intervals of 200 mL"]}, {"k": "eq", "rows": ["5 intervals of 200 mL"]}, {"k": "eq", "rows": ["5 intervals of 200 mL", "4 intervals of 250 mL", "10 intervals of 100 mL"]}]}
  },
  "youdo-7": {
-  "goal": "We find: how much water is left in the pitcher.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Draw a bar model. The whole is 1,000 mL.",
-   "The parts are 300 mL, 200 mL and what is left.",
-   "Take away 300 mL first: 1,000 − 300 = 700 mL.",
-   "Then take away 200 mL: 700 − 200.",
-   "So 500 mL is left."
+   "Start at 100 mL.",
+   "Count on in 20s: 120, 140, 160, 180.",
+   "The next mark is 200. Stop.",
+   "So it is 120, 140, 160 or 180 mL."
   ],
-  "why": "He pours water out 2 times, so we take away 2 times.",
+  "why": "Each mark is 20 mL more than the last.",
   "say": [
-   "Two steps.",
-   "1,000 − 300 = 700.",
-   "700 − 200 = 500.",
-   "500 mL is left."
+   "The first mark after 100",
+   "is 120 mL.",
+   "It is 120, 140,",
+   "160 or 180 mL."
   ],
-  "answer": "1,000 − 300 = 700; 700 − 200 = 500. 500 mL is left.",
-  "keep": [{"k": "bar", "rows": [{"parts": [[1000, "", "y", "d"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[300, "300 mL", "b"], [200, "200 mL", "g"], [500, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[300, "300 mL", "b", "x"], [700, "700 mL", "y"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[300, "300 mL", "b", "x"], [200, "200 mL", "g", "x"], [500, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[300, "300 mL", "b", "x"], [200, "200 mL", "g", "x"], [500, "500 mL", "y"]], "top": "1,000 mL"}]}],
-  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[300, "300 mL", "b", "x"], [200, "200 mL", "g", "x"], [500, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "eq", "rows": ["1,000 mL − 300 mL − 200 mL = ? mL"]}]
+  "answer": "120, 140, 160 and 180 mL.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? mL"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? mL"]}], [{"k": "own"}, {"k": "eq", "rows": ["? mL"]}], [{"k": "own"}, {"k": "eq", "rows": ["? mL"]}], [{"k": "own", "marks": [["oval", 230, 223.0, 62, 34, "r"], ["t", 332, 240.0, 120, "r", 28], ["oval", 230, 173.0, 62, 34, "r"], ["t", 332, 190.0, 140, "r", 28], ["oval", 230, 123.0, 62, 34, "r"], ["t", 332, 140.0, 160, "r", 28], ["oval", 230, 73.0, 62, 34, "r"], ["t", 332, 90.0, 180, "r", 28]]}, {"k": "eq", "rows": ["? mL"]}]]}
  },
  "warm-3": {
   "goal": "We find: 45 + 26 = .",

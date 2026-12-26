@@ -15,9 +15,10 @@
   {"n": 13, "say": "Now try this one on your own.", "ask": "How many more make 8?", "look_for": {"right": "3 marbles", "mistake": "Counts all 8, not the ones left."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "How many more make 8?", "look_for": {"right": "2 blue crayons", "mistake": "Says 8: finds the whole again."}},
   {"n": 15, "say": "This time the whole comes first.", "ask": "What is the missing part?", "look_for": {"right": "4. 5 = 4 + 1", "mistake": "Writes 6 (adding 5 and 1)."}},
-  {"n": 16, "say": "Let's find Khadija's number.", "ask": "What is the number?", "look_for": {"right": "7. 7 + 2 = 9", "mistake": "Says 11 (adding 2 and 9)."}},
-  {"n": 17, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 3 marbles · 2: 2 blue crayons · 3: 4 · 4: 7", "mistake": "Writes 13 (adding 5 and 8)."}},
+  {"n": 16, "say": "Pick how many are out. Find the other part.", "ask": "6 are out. How many more make 9?", "look_for": {"right": "6 out + 3 under = 9 · 4 out + 5 under = 9. The 2 parts must make 9. 1 or more are under.", "mistake": "Writes 9 for the coins under the cup."}},
+  {"n": 17, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 3 marbles · 2: 2 blue crayons · 3: 4 · 4: 6 out + 3 under = 9 · 4 out + 5 under = 9. The 2 parts must make 9. 1 or more are under.", "mistake": "Writes 13 (adding 5 and 8)."}},
   {"n": 18, "say": "Show me what you learned today.", "ask": "What number is missing?", "look_for": {"right": "3. 2 + 3 = 5", "mistake": "Writes 7 (adding 5 and 2)."}},
   {"n": 19, "say": "Let's check this sentence.", "ask": "Is it true or false?", "look_for": {"right": "False. 3 + 6 = 9, so the other part is 6", "mistake": "Says true: does not check that 3 + 5 = 8."}},
-  {"n": 20, "say": "Let's complete 3 + ___ = 7.", "ask": "What goes in the box?", "look_for": {"right": "4. 3 + 4 = 7, the bond to 7 for 3 is 4", "mistake": "Writes 10 (adding 3 and 7)."}}
+  {"n": 20, "say": "The whole is more than 4. Pick one.", "ask": "4 and how many more make your whole?", "look_for": {"right": "9 = 4 + 5. Any whole from 4 to 10. Check: 4 and the part.", "mistake": "Adds 4 to the whole: 9 = 4 + 13."}},
+  {"n": 21, "say": "Let's complete 3 + ___ = 7.", "ask": "What goes in the box?", "look_for": {"right": "4. 3 + 4 = 7, the bond to 7 for 3 is 4", "mistake": "Writes 10 (adding 3 and 7)."}}
  ]}

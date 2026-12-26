@@ -27,6 +27,8 @@
   "72af6bead7": "Each jump adds *2 thirds*. / 3 thirds make 1 whole. | [2 thirds], / [4 thirds] = [1 and 1 third], / [6 thirds] = [2].",
   "eb9d5a61b0": "Each eighth is / *2 sixteenths*. | 1 eighth = [2] sixteenths. / 2 eighths = [4] sixteenths. / 3 sixteenths is [halfway between].",
   "90a22e4c9e": "Same point, / same length from 0. / *Equivalent* fractions. | [6 ninths] = [2 thirds].",
-  "9474474971": "Same point, / same length from 0. / *Equivalent* fractions. | [3 fourths] = [6 eighths]."
+  "9474474971": "Same point, / same length from 0. / *Equivalent* fractions. | [3 fourths] = [6 eighths].",
+  "33c4e748e8": "The line is in sixths. / Count the sixths after 1. | 1 [4/6] = 1 [2/3]",
+  "0b29629f3c": "Jump by thirds. / Then jump by fourths. | [4/12] = [1/3] [8/12] = [2/3]"
  }
 }

@@ -26,6 +26,8 @@
   "2527bd8efb": "Fewer: do 10 more and 100 less only. Then the rest.",
   "9a71bd634a": "Fewer: add a 1,000 counter only and say 2,314. Then a 10 counter.",
   "1386c19248": "Prerequisite first: 1 more than 39 is 40. Then 1,239.",
-  "5fb70a20ab": "Smaller: 7 is 1 more than ___. 30 is 10 more than ___. Then 4,907."
+  "5fb70a20ab": "Smaller: 7 is 1 more than ___. 30 is 10 more than ___. Then 4,907.",
+  "18b3f47b6a": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "5b6eaf8ed4": "Do 1 way together. Then the student makes a different one."
  }
 }

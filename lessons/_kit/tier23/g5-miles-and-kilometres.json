@@ -27,6 +27,8 @@
   "0b907c4d6f": "Prerequisite first: half of 10 is 5 and half of 8 is 4. Then half of 5 and half of 8.",
   "d314b5c56d": "Give the first step: 50 miles ≈ 80 km is written. Student compares 80 and 75.",
   "b49782caeb": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "f712361cb8": "Prerequisite first: double 5 is 10. Then double 8."
+  "f712361cb8": "Prerequisite first: double 5 is 10. Then double 8.",
+  "d9a27dbc3f": "Give the first number. The student finds the rest, then tries a different first number.",
+  "2ed7a7e11e": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

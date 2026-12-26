@@ -232,42 +232,22 @@
   "answer": "5 is half of 10."
  },
  "youdo-6": {
-  "goal": "We decide: is half of 8 equal to 2?",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "There are 8 dots in 2 equal rows.",
-   "Half is 1 of the 2 equal rows.",
-   "Tariq says 2. But 2 dots do not make a full row.",
-   "So count 1 row: 4. Circle False. Half of 8 is 4."
+   "Count the counters: 8.",
+   "Half of 8 is 4.",
+   "Color the 4 counters in the top row.",
+   "So 4 on the left side is a new way."
   ],
-  "why": "Half is 1 of 2 equal parts. 2 and 2 make 4, not 8.",
+  "why": "Half is always 4, but it can be any 4 counters.",
   "say": [
-   "2 equal rows.",
-   "1 row is half.",
-   "Half of 8 is 4."
+   "Half of 8",
+   "is the same number each time.",
+   "4 on the left side",
+   "is a new way."
   ],
-  "answer": "False. Half of 8 is 4.",
-  "pic": {
-   "fp": "184s8gn",
-   "make": [
-    ["Take 8 counters and 2 plates.", {"k": "gk", "p": [["cu", [[8, "r"]], {"per": 11}], ["grp", 2, 0, {"k": "ring"}]]}],
-    ["Put 1 on each plate. Do it again and again.", {"k": "gk", "p": [["cu", [[4, "r"]], {"per": 11}], ["grp", 2, 2, {"k": "ring"}]]}],
-    ["Put the last 2 on the plates. Count 1 plate. Is it 2?", {"k": "gk", "p": [["cu", [[2, "r"]], {"per": 11}], ["grp", 2, 3, {"k": "ring"}]]}]
-   ],
-   "see": [
-    ["Count all the dots.", {"k": "own", "marks": [["t", 26, 26, "1", "w", 28], ["t", 74, 26, "2", "w", 28], ["t", 122, 26, "3", "w", 28], ["t", 170, 26, "4", "w", 28], ["t", 26, 74, "5", "w", 28], ["t", 74, 74, "6", "w", 28], ["t", 122, 74, "7", "w", 28], ["t", 170, 74, "?", "w", 28]]}],
-    ["There are 8 dots.", {"k": "own", "marks": [["t", 26, 26, "1", "w", 28], ["t", 74, 26, "2", "w", 28], ["t", 122, 26, "3", "w", 28], ["t", 170, 26, "4", "w", 28], ["t", 26, 74, "5", "w", 28], ["t", 74, 74, "6", "w", 28], ["t", 122, 74, "7", "w", 28], ["t", 170, 74, "8", "w", 28]]}],
-    ["Look at the 2 rows. Are they equal?", {"k": "own", "marks": [["path", "M6,6 h184 v40 h-184 Z", "b"], ["path", "M6,54 h184 v40 h-184 Z", "g"]]}],
-    ["Half is 1 of the 2 equal rows. Count 1 row.", {"k": "own", "marks": [["path", "M6,6 h184 v40 h-184 Z", "b"], ["t", 26, 26, "1", "w", 28], ["t", 74, 26, "2", "w", 28], ["t", 122, 26, "3", "w", 28], ["t", 170, 26, "?", "w", 28]]}],
-    ["Tariq says 2. Put a ring on 2 dots. Is it a full row?", {"k": "own", "marks": [["path", "M6,6 h184 v40 h-184 Z", "b"], ["ring", 8, 8, 86, 36]]}],
-    ["So circle True or False. Then write half of 8.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["t", "Half of 8 is 2.", "k", 30], ["opt", ["True", "False"]], ["eq", "Half of 8 is [].", 34]]}]]
-   ],
-   "write": [
-    {"k": "own", "marks": [["t", 26, 26, "1", "w", 28], ["t", 74, 26, "2", "w", 28], ["t", 122, 26, "3", "w", 28], ["t", 170, 26, "4", "w", 28], ["t", 26, 74, "5", "w", 28], ["t", 74, 74, "6", "w", 28], ["t", 122, 74, "7", "w", 28], ["t", 170, 74, "8", "w", 28]]},
-    {"k": "own", "marks": [["path", "M6,6 h184 v40 h-184 Z", "b"], ["t", 26, 26, "1", "w", 28], ["t", 74, 26, "2", "w", 28], ["t", 122, 26, "3", "w", 28], ["t", 170, 26, "?", "w", 28]]},
-    {"k": "own", "marks": [["path", "M6,6 h184 v40 h-184 Z", "b"], ["ring", 8, 8, 86, 36]]},
-    [{"k": "own", "marks": [["path", "M6,6 h184 v40 h-184 Z", "b"], ["t", 26, 26, "1", "w", 28], ["t", 74, 26, "2", "w", 28], ["t", 122, 26, "3", "w", 28], ["t", 170, 26, "4", "w", 28]], "h": 190}, {"k": "gk", "p": [["t", "Half of 8 is 2.", "k", 30], ["opt", ["True", ["False", "now"]]], ["eq", "Half of 8 is {b:4}.", 36]]}]
-   ]
-  }
+  "answer": "Any 4 counters in each box are right.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M27 48a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M95 48a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M163 48a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M231 48a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M353 48a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M421 48a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M353 122a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M421 122a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"]]}]}
  },
  "youdo-7": {
   "goal": "We find: the whole that 6 is half of.",
@@ -451,5 +431,22 @@
   "answer": "9 is half of 18.",
   "pic": {"fp": "1ki1l1g", "first": true, "make": [["Put 9 counters on a ten frame. That is 1 half.", {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}]]}], ["The other half is the same. Put 9 on another ten frame.", {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}]]}]], "see": [["Look at the 2 rows. Each row is 1 half. Each half is 9.", {"k": "own"}], ["Draw 9 dots in 2 ten frames.", {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}]]}], ["Start at 9. Count on the 9 blue dots.", {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}], ["t", "9, 10, 11, ...", "k", 28]]}], ["So write the whole.", {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}], ["eq", "9 is half of [?]", 36]]}]], "write": [{"k": "own"}, {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}]]}, {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}], ["trk", ["10", "11", "12", "13", "14", "15", "16", "17", "18"], {"per": 9}]]}, {"k": "gk", "p": [["row", ["t", "9", "r", 30], ["tf", 9], {"gap": 24}], ["row", ["t", "9", "b", 30], ["tf", 0, 9, {"f": 1}], {"gap": 24}], ["eq", "9 is half of {b:18}", 36]]}]},
   "ask": "Find the missing number. // 9 is half of [18]."
+ },
+ "youdo-10": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 4 dots in each box.",
+   "Count all the dots: 8.",
+   "1 group has 4.",
+   "So half of 8 is 4."
+  ],
+  "why": "Half is 1 of 2 equal groups.",
+  "say": [
+   "Put the same number",
+   "of dots in each box.",
+   "Half of 8 is 4."
+  ],
+  "answer": "Half of 8 is 4. Check: 2 groups the same. Write all, then 1 group.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Half of ? is 4."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Half of ? is 4."]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M412.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}, {"k": "eq", "rows": ["Half of 8 is 4."]}]]}
  }
 }

@@ -555,5 +555,22 @@
     ["So are the parts equal? Circle Yes or No.", [{"k": "own", "marks": [["path", "M54 54 L99.7 68.8 A48 48 0 0 1 39.2 99.7 Z", "g"], ["path", "M54 54 L39.2 99.7 A48 48 0 0 1 8.3 39.2 Z", "r"]], "crop": [-20, -4, 148, 116], "h": 170}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick a denominator: 5.",
+   "1 whole is 5 fifths.",
+   "2 + 3 = 5.",
+   "So 2 fifths + 3 fifths = 1."
+  ],
+  "why": "All the parts together make 1 whole.",
+  "say": [
+   "2 fifths",
+   "and 3 fifths make 5 fifths.",
+   "2/5 + 3/5 = 1"
+  ],
+  "answer": "2/5 + 3/5 = 1 · 1/4 + 3/4 = 1 · 5/9 + 4/9 = 1. The 2 numerators add to the denominator.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/5 + ?/5 = 1"]}]], "write": [{"k": "eq", "rows": ["?/5 + ?/5 = 1"]}, {"k": "eq", "rows": ["?/5 + ?/5 = 1"]}, {"k": "eq", "rows": ["2/5 + 3/5 = 1"]}, {"k": "eq", "rows": ["2/5 + 3/5 = 1", "1/4 + 3/4 = 1", "5/9 + 4/9 = 1"]}]}
  }
 }

@@ -16,8 +16,9 @@
   {"n": 14, "say": "Now try this one on your own.", "ask": "How many do you see without counting?", "look_for": {"right": "2", "mistake": "Says a number without looking at all of them."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "How many do you see without counting?", "look_for": {"right": "3", "mistake": "Says a number without looking at all of them."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "Do you see any dots?", "look_for": {"right": "0", "mistake": "Says 1: does not know zero."}},
-  {"n": 17, "say": "Let's check our answers.", "ask": "How many dots on the empty plate?", "look_for": {"right": "1: 2 · 2: 3 · 3: 0", "mistake": "Circles 1 for the empty plate, not 0."}},
-  {"n": 18, "say": "Look at each plate, then show me.", "ask": "How many dots can you see?", "look_for": {"right": "5, then 0 (a closed hand).", "mistake": "Shows 1 finger for the empty plate."}},
-  {"n": 19, "say": "Look at each plate, then draw a line.", "ask": "Which number goes with 4 dots?", "look_for": {"right": "4 dots to 4; 1 dot to 1.", "mistake": "Joins straight across: matches 4 dots to 1."}},
-  {"n": 20, "say": "Make a pattern you can see.", "ask": "Can you see 4?", "look_for": {"right": "4 dots (any pattern).", "mistake": "Draws 5 dots or keeps adding dots."}}
+  {"n": 17, "say": "Show it fast. Your friend says how many.", "ask": "Is it easy to see fast?", "look_for": {"right": "My friend sees 4 without counting. For zero dots, show the empty box.", "mistake": "Draws more than 5 dots."}},
+  {"n": 18, "say": "Let's check our answers.", "ask": "How many dots on the empty plate?", "look_for": {"right": "1: 2 · 2: 3 · 3: 0 · 4: My friend sees 4 without counting. For zero dots, show the empty box.", "mistake": "Circles 1 for the empty plate, not 0."}},
+  {"n": 19, "say": "Look at each plate, then show me.", "ask": "How many dots can you see?", "look_for": {"right": "5, then 0 (a closed hand).", "mistake": "Shows 1 finger for the empty plate."}},
+  {"n": 20, "say": "Look at each plate, then draw a line.", "ask": "Which number goes with 4 dots?", "look_for": {"right": "4 dots to 4; 1 dot to 1.", "mistake": "Joins straight across: matches 4 dots to 1."}},
+  {"n": 21, "say": "Make a pattern you can see.", "ask": "Can you see 4?", "look_for": {"right": "4 dots (any pattern).", "mistake": "Draws 5 dots or keeps adding dots."}}
  ]}

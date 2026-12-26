@@ -29,6 +29,8 @@
   "66ab11294a": "Smaller: midpoint 35, so the end is 70. Then midpoint 3,500.",
   "f424d7c7cb": "Fewer: match C only: which number is nearly 10,000? Then A.",
   "5176ff056b": "Choice of 2: point to 2,500 and 5,000. Ask, which is 4,500 closer to?",
-  "cf874f8d4d": "Midpoint only: fold a strip from 0 to 2,000 in half. Then do the arrow."
+  "cf874f8d4d": "Midpoint only: fold a strip from 0 to 2,000 in half. Then do the arrow.",
+  "4196523f21": "Give the first number. The student finds the rest, then tries a different first number.",
+  "3aedc7c849": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

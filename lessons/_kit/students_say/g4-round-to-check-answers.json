@@ -29,6 +29,8 @@
   "14a18a49e6": "An *estimate* / catches a big mistake. | 31,000 + 7,000 = [38,000]. / 96,497 is far too big. / I circle [No].",
   "d2dd986f20": "About 30 could be / up to [34]. / About 40 could be up to [44]. | [34] + [44] = [78]. / [78] is [more] than 75. / I circle [No].",
   "a5d39f92ba": "I *round* each number, / then add. / That is the estimate. | A: [16,000]. B: [18,000]. / C: [17,000]. / Shop [B] made the most.",
-  "b7f61bbdfa": "I *round* each number, / then add. / That is the estimate. | 3,000 + 2,000 = [5,000]. / 2,937 + 1,870 = [4,807]. / It is close: [reasonable]."
+  "b7f61bbdfa": "I *round* each number, / then add. / That is the estimate. | 3,000 + 2,000 = [5,000]. / 2,937 + 1,870 = [4,807]. / It is close: [reasonable].",
+  "493c025c5d": "Choose the 2 rounded numbers first. | [3,912] + [5,104] → [4,000] + [5,000] / = 9,000",
+  "32ed08719b": "2,100 *rounds* to 2,000. | The digits are 5, / 6, 7, 8 and [9]."
  }
 }

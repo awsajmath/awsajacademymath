@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "How many more means subtract.",
-   "ask": "How many more Grade 4 children like bananas than apples?",
+   "say": "Check across and down.",
+   "ask": "How many dogs if 8 boys choose cat?",
    "look_for": {
-    "right": "Girls total 20; girls chess 12; boys chess 7; boys puzzles 13; puzzles total 21",
-    "mistake": "Circles c) 29: does not subtract."
+    "right": "Boys: 8 cat, 10 dog Girls: 6 cat, 6 dog · Boys: 5 cat, 13 dog Girls: 9 cat, 3 dog. Pick 1 number. The totals give the other 3.",
+    "mistake": "Checks the rows, but not the columns."
    }
   },
   {
@@ -195,7 +195,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "How many Grade 4 children like bananas?",
    "look_for": {
-    "right": "1: 29 · 2: 38 · 3: 9 · 4: 24 · 5: 16; 27 · 6: b) 13 · 7: Girls total 20; girls chess 12; boys chess 7; boys puzzles 13; puzzles total 21",
+    "right": "1: 29 · 2: 38 · 3: 9 · 4: 24 · 5: 16; 27 · 6: b) 13 · 7: Boys: 8 cat, 10 dog Girls: 6 cat, 6 dog · Boys: 5 cat, 13 dog Girls: 9 cat, 3 dog. Pick 1 number. The totals give the other 3.",
     "mistake": "Reads 18: uses the Grade 3 row."
    }
   },
@@ -233,6 +233,15 @@
    "look_for": {
     "right": "36; 2",
     "mistake": "Writes 72: adds the totals twice."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Choose the totals first. Then fill in the table.",
+   "ask": "How can you break 50 into boys and girls?",
+   "look_for": {
+    "right": "Boys: 18 walk + 10 car = 28 · Girls: 14 walk + 8 car = 22 · Total: 32 walk + 18 car = 50. Check: all rows and columns add up. The last total is 50.",
+    "mistake": "The boys and girls totals do not make 50."
    }
   }
  ]

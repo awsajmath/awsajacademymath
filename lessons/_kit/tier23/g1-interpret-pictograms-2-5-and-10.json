@@ -26,6 +26,8 @@
   "4b8a864e29": "Give the first step: the key 1 symbol = 2 is said and pointed to. Student counts the tigers in 2s.",
   "6e769f542e": "Give the first step: tuna 25 and cheese 20 are written. Student does 25 − 20.",
   "a4ca46aa74": "Smaller: 5 − 4 first (1 jump). Then 7 − 4: 3 jumps.",
-  "fa4b13ba8b": "Smaller: cover all but 2 triangles (5, 10). Then uncover and count on in 5s."
+  "fa4b13ba8b": "Smaller: cover all but 2 triangles (5, 10). Then uncover and count on in 5s.",
+  "aaf738debc": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "bba56d78b3": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

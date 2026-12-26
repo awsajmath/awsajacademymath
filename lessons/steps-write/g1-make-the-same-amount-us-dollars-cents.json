@@ -271,21 +271,20 @@
   "keep": [1, 2, {"k": "gk", "p": [["bar", [["", [[50, "50 dh", "r"], [10, "10", "b"]]]], {"top": "60 dh"}], ["mon", ["c50", "c10"], {}], ["eq", "50 + {b:10} = 60 dh", 32]]}]
  },
  "youdo-6": {
-  "goal": "We find: how much money Mo has, then 3 coins for it.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Count the 25s: 25, 50. Count on the 10s: 60, 70, 80.",
-   "Mo has 80 dh.",
-   "3 coins: start with 50 dh. 30 dh more: 25 dh and 5 dh.",
-   "Check: 50, 75, 80.",
-   "So Mo has 80 dh. 50, 25 and 5 dh make 80 dh too."
+   "Start with 25 dh. 10 more is needed.",
+   "One 10 dh coin makes 35 dh: 25 + 10.",
+   "Two 5 dh coins are the same as 10 dh.",
+   "So 25 + 5 + 5 also makes 35 dh."
   ],
-  "why": "50 + 25 + 5 = 80, the same as 25 + 25 + 10 + 10 + 10.",
+  "why": "2 coins of 5 dh are worth the same as 1 coin of 10 dh.",
   "say": [
-   "Mo has 80 dh.",
-   "50, 75, 80.",
-   "Three coins make 80."
+   "Different coins can make the same amount.",
+   "25 + 10 = 35 dh"
   ],
-  "answer": "Mo has 80 dh. 50 dh, 25 dh and 5 dh make the same amount."
+  "answer": "25 + 10 = 35 dh · 25 + 5 + 5 = 35 dh · 10 + 10 + 10 + 5 = 35 dh. You do not have to use every kind of coin.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = 35 dh"]}]], "write": [{"k": "eq", "rows": ["? = 35 dh"]}, {"k": "eq", "rows": ["25 + 10 = 35 dh"]}, {"k": "eq", "rows": ["25 + 10 = 35 dh"]}, {"k": "eq", "rows": ["25 + 10 = 35 dh", "25 + 5 + 5 = 35 dh", "10 + 10 + 10 + 5 = 35 dh"]}]}
  },
  "exit-0": {
   "boxes": ["25, 25, 10, 10"],

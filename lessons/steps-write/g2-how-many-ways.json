@@ -349,19 +349,22 @@
   "answer": "No. 4 × 5 = 20 outfits."
  },
  "youdo-7": {
-  "goal": "We find: 2 × 3 × 2 = ?",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Drinks and fruits: 2 × 3 = 6 pairs.",
-   "Each pair goes with 2 snacks.",
-   "6 × 2 = 12.",
-   "So 2 × 3 × 2 = 12 ways."
+   "There are 2 drinks for each fruit.",
+   "5 × 2 = 10. 6 × 2 = 12.",
+   "7 × 2 = 14. 8 × 2 = 16 is too many.",
+   "So there could be 5, 6 or 7 fruits."
   ],
-  "why": "Each pair makes 2 ways, one with each snack.",
+  "why": "Each fruit goes with 2 drinks.",
   "say": [
-   "2 × 3 = 6 pairs.",
-   "6 × 2 = 12 ways."
+   "5 fruits",
+   "and 2 drinks make 10 ways.",
+   "There could be 5,",
+   "6 or 7 fruits."
   ],
-  "answer": "There are 12 ways."
+  "answer": "5, 6 and 7 fruits.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? fruits"]}]], "write": [{"k": "eq", "rows": ["? fruits"]}, {"k": "eq", "rows": ["? fruits"]}, {"k": "eq", "rows": ["? fruits"]}, {"k": "eq", "rows": ["? fruits"]}]}
  },
  "youdo-2": {
   "goal": "We find: all the ways to wear 1 hat and 1 scarf.",
@@ -410,5 +413,23 @@
   ],
   "answer": "No. 5 × 3 = 15.",
   "keep": [{"k": "tab", "head": ["", "drink 1", "drink 2", "drink 3"], "rows": [["fruit 1", "", "", ""], ["fruit 2", "", "", ""], ["fruit 3", "", "", ""], ["fruit 4", "", "", ""], ["fruit 5", "", "", ""]], "first": true}, {"k": "tab", "head": ["", "drink 1", "drink 2", "drink 3"], "rows": [["fruit 1", "✓", "✓", "✓"], ["fruit 2", "", "", ""], ["fruit 3", "", "", ""], ["fruit 4", "", "", ""], ["fruit 5", "", "", ""]], "first": true}, {"k": "tab", "head": ["", "drink 1", "drink 2", "drink 3", "Count"], "rows": [["fruit 1", "✓", "✓", "✓", "3"], ["fruit 2", "✓", "✓", "✓", "6"], ["fruit 3", "✓", "✓", "✓", "9"], ["fruit 4", "✓", "✓", "✓", "12"], ["fruit 5", "✓", "✓", "✓", "15"]], "first": true}, [{"k": "tab", "head": ["", "drink 1", "drink 2", "drink 3", "Count"], "rows": [["fruit 1", "✓", "✓", "✓", "3"], ["fruit 2", "✓", "✓", "✓", "6"], ["fruit 3", "✓", "✓", "✓", "9"], ["fruit 4", "✓", "✓", "✓", "12"], ["fruit 5", "✓", "✓", "✓", "15"]], "first": true}, {"k": "eq", "rows": ["5 × 3 = 15"]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4}]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "We multiply to find the ways.",
+   "I need 2 numbers that multiply to 12.",
+   "3 × 4 = 12.",
+   "So 3 shirts and 4 shorts make 12 outfits."
+  ],
+  "why": "Each shirt goes with every pair of shorts.",
+  "say": [
+   "3 shirts",
+   "with 4 shorts each make 12 outfits.",
+   "3 shirts × 4 shorts",
+   "= 12 outfits"
+  ],
+  "answer": "3 shirts × 4 shorts = 12 outfits · 2 shirts × 6 shorts = 12 outfits · 4 shirts × 3 shorts = 12 outfits. Also 6 × 2, 1 × 12 and 12 × 1.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? shirts × ? shorts = 12 outfits"]}]], "write": [{"k": "eq", "rows": ["? shirts × ? shorts = 12 outfits"]}, {"k": "eq", "rows": ["? shirts × ? shorts = 12 outfits"]}, {"k": "eq", "rows": ["3 shirts × 4 shorts = 12 outfits"]}, {"k": "eq", "rows": ["3 shirts × 4 shorts = 12 outfits", "2 shirts × 6 shorts = 12 outfits", "4 shirts × 3 shorts = 12 outfits"]}]}
  }
 }

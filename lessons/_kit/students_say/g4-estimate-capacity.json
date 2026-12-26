@@ -24,6 +24,8 @@
   "0f42d32e59": "*Capacity* is / how much it holds / when it is full. | Sentence 1 is [false]. / Sentence 2 is [true]. / Sentence 3 is [true].",
   "2039f8dd54": "I picture each one / *full* of water. | From least to greatest: / [spoon], [cup], [bucket].",
   "9fe1312067": "200 mL is / the *volume* now. / The pitcher is half full. | 2 × 200 = [400]. / The capacity is about [400] mL.",
-  "ce0f3568a6": "It is a *quarter* full. / 4 quarters make it full. | 4 × 2,000 = [8,000] mL. / That is [8] L."
+  "ce0f3568a6": "It is a *quarter* full. / 4 quarters make it full. | 4 × 2,000 = [8,000] mL. / That is [8] L.",
+  "18bd01a2ae": "1 L is 1,000 mL. | [4] cups of [250] mL / = 1 L",
+  "3a441fe58e": "The *capacity* / is 2 times the volume inside. | inside: [300] mL capacity: [600] mL"
  }
 }

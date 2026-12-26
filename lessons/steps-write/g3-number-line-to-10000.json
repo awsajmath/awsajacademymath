@@ -472,5 +472,21 @@
    "1,500 and 3,500."
   ],
   "answer": "Each interval is 500. The arrows point to 1,500 and 3,500."
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Each interval is 1,000.",
+   "Draw an arrow to 2,000.",
+   "Count 3 intervals: 3,000, 4,000, 5,000.",
+   "So the arrows point to 2,000 and 5,000."
+  ],
+  "why": "3 intervals of 1,000 are 3,000.",
+  "say": [
+   "3 intervals of 1,000 make 3,000.",
+   "2,000 and 5,000"
+  ],
+  "answer": "2,000 and 5,000 · 6,500 and 9,500. Check: the greater number is 3,000 more.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? and ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? and ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["2,000 and ?"]}], {"k": "own"}, [{"k": "own", "marks": [["arrow", 154.4, 50, 154.4, 90, "r"], ["t", 154.4, 34, "2,000", "r", 24], ["arrow", 320.0, 50, 320.0, 90, "r"], ["t", 320.0, 34, "5,000", "r", 24], ["arrow", 402.8, 50, 402.8, 90, "b"], ["t", 402.8, 34, "6,500", "b", 24], ["arrow", 568.4, 50, 568.4, 90, "b"], ["t", 568.4, 34, "9,500", "b", 24]]}, {"k": "eq", "rows": ["2,000 and 5,000", "6,500 and 9,500"]}]]}
  }
 }

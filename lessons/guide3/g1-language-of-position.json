@@ -1,28 +1,230 @@
-{"slug": "g1-language-of-position",
+{
+ "slug": "g1-language-of-position",
  "slides": [
-  {"n": 1, "say": "Today we say where things are with position words.", "ask": "What is in the middle of 2 things?", "look_for": {"right": "It is between them.", "mistake": "Says next to for between."}},
-  {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "How many sides does a hexagon have?", "look_for": {"right": "1: 15 · 2: 20 · 3: 6 sides · 4: A", "mistake": "Box 4: picks the shape with 3 quarters shaded."}},
-  {"n": 3, "say": "Let's check each box together.", "ask": "What comes after 15 in 5s?", "look_for": {"right": "1: 15 · 2: 20 · 3: 6 sides · 4: A", "mistake": "Box 1: writes 14, counting 8 again."}},
-  {"n": 4, "say": "Look at our path: today we say where something is.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to join shapes to make a new shape.", "mistake": "Names today’s lesson, not last lesson."}},
-  {"n": 5, "say": "Show me what you already know about position.", "ask": "Is the cat on or under the table?", "look_for": {"right": "5: B · 6: under · 7: B (the car)", "mistake": "C: picks the thing at the end, not the middle."}},
-  {"n": 6, "say": "Check off each answer that matches.", "ask": "Which one is in the middle?", "look_for": {"right": "5: B · 6: under · 7: B (the car)", "mistake": "A: picks the square for the triangle."}},
-  {"n": 7, "say": "Say where it is and what it is next to.", "ask": "Which hand makes an L?", "look_for": {"right": "The left hand makes an L.", "mistake": "Mixes up left and right."}},
-  {"n": 8, "say": "Your left hand makes an L.", "ask": "Which shape is just to the left of the square?", "look_for": {"right": "B (the triangle)", "mistake": "Circles the shape on the right."}},
-  {"n": 9, "say": "Look at where the triangle is and where the square is.", "ask": "Is the triangle higher or lower than the square?", "look_for": {"right": "above", "mistake": "Circles below, mixing up above and below."}},
-  {"n": 10, "say": "Between means in the middle of 2 things.", "ask": "What is on each side of the car?", "look_for": {"right": "cup and bucket", "mistake": "Circles the car as one of the 2 words."}},
-  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "Which animal is to the right of the frog?", "look_for": {"right": "Omar: the cat", "mistake": "Dana: mixes up left and right."}},
-  {"n": 12, "say": "Look at where the book is and where the ball is.", "ask": "Is the book higher or lower than the ball?", "look_for": {"right": "above", "mistake": "Circles below: tells where the ball is, not the book."}},
-  {"n": 13, "say": "Check left and right with your hands.", "ask": "Is the pear on the left or right of the ball?", "look_for": {"right": "False. The pear is to the left of the ball.", "mistake": "Agrees with Reem, mixing up left and right."}},
-  {"n": 14, "say": "Above means higher up.", "ask": "Which box is above the ball?", "look_for": {"right": "a star in the box above the ball (top middle)", "mistake": "Draws the star below the ball."}},
-  {"n": 15, "say": "Use your L-hand.", "ask": "Which thing is on the left of the ball?", "look_for": {"right": "the apple", "mistake": "Circles car."}},
-  {"n": 16, "say": "Above is higher.", "ask": "Which one is higher, the cat or the dog?", "look_for": {"right": "above", "mistake": "Circles below."}},
-  {"n": 17, "say": "Check with your L-hand.", "ask": "Which side of the square is the circle?", "look_for": {"right": "False. The circle is to the right of the square.", "mistake": "Circles True."}},
-  {"n": 18, "say": "Do 1 clue at a time.", "ask": "What color goes at the bottom?", "look_for": {"right": "top to bottom: yellow, red, blue, green", "mistake": "Colors red at the bottom."}},
-  {"n": 19, "say": "Mark your own work with a colored pen.", "ask": "Which color is on top?", "look_for": {"right": "1: the apple · 2: above · 3: False. The circle is to the right of the square. · 4: top to bottom: yellow, red, blue, green", "mistake": "Colors the tower from the bottom with yellow."}},
-  {"n": 20, "say": "Show me what you learned today on your own.", "ask": "Is the apple on the left or right?", "look_for": {"right": "False. The apple is to the left of the banana.", "mistake": "Says True, mixing up left and right."}},
-  {"n": 21, "say": "Between is in the middle.", "ask": "Which animal is in the middle?", "look_for": {"right": "the bird", "mistake": "Circles the cat or the frog."}},
-  {"n": 22, "say": "Look at where the cat is and where the table is.", "ask": "Is the cat lower than the table?", "look_for": {"right": "below", "mistake": "Circles behind: mixes up under the table with at the back of it."}},
-  {"n": 23, "say": "Your right hand is the hand that does not make an L.", "ask": "Which box is to the right of the car?", "look_for": {"right": "a circle in the box to the right of the car (middle row, right)", "mistake": "Draws the circle on the left."}},
-  {"n": 24, "say": "The shape must fit both clues.", "ask": "What is to the right of the circle?", "look_for": {"right": "C (the square)", "mistake": "Picks A: it is left of the star, but not right of the circle."}},
-  {"n": 25, "say": "Between means in the middle of 2 things.", "ask": "What is on each side of the ball?", "look_for": {"right": "book and can", "mistake": "Circles the ball as one of the 2 words."}}
- ]}
+  {
+   "n": 1,
+   "say": "Today we say where things are with position words.",
+   "ask": "What is in the middle of 2 things?",
+   "look_for": {
+    "right": "It is between them.",
+    "mistake": "Says next to for between."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own, then we check.",
+   "ask": "How many sides does a hexagon have?",
+   "look_for": {
+    "right": "1: 15 · 2: 20 · 3: 6 sides · 4: A",
+    "mistake": "Box 4: picks the shape with 3 quarters shaded."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each box together.",
+   "ask": "What comes after 15 in 5s?",
+   "look_for": {
+    "right": "1: 15 · 2: 20 · 3: 6 sides · 4: A",
+    "mistake": "Box 1: writes 14, counting 8 again."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Look at our path: today we say where something is.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to join shapes to make a new shape.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Show me what you already know about position.",
+   "ask": "Is the cat on or under the table?",
+   "look_for": {
+    "right": "5: B · 6: under · 7: B (the car)",
+    "mistake": "C: picks the thing at the end, not the middle."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Check off each answer that matches.",
+   "ask": "Which one is in the middle?",
+   "look_for": {
+    "right": "5: B · 6: under · 7: B (the car)",
+    "mistake": "A: picks the square for the triangle."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Say where it is and what it is next to.",
+   "ask": "Which hand makes an L?",
+   "look_for": {
+    "right": "The left hand makes an L.",
+    "mistake": "Mixes up left and right."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Your left hand makes an L.",
+   "ask": "Which shape is just to the left of the square?",
+   "look_for": {
+    "right": "B (the triangle)",
+    "mistake": "Circles the shape on the right."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Look at where the triangle is and where the square is.",
+   "ask": "Is the triangle higher or lower than the square?",
+   "look_for": {
+    "right": "above",
+    "mistake": "Circles below, mixing up above and below."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Between means in the middle of 2 things.",
+   "ask": "What is on each side of the car?",
+   "look_for": {
+    "right": "cup and bucket",
+    "mistake": "Circles the car as one of the 2 words."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Talk to your partner about who is right and why.",
+   "ask": "Which animal is to the right of the frog?",
+   "look_for": {
+    "right": "Omar: the cat",
+    "mistake": "Dana: mixes up left and right."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Look at where the book is and where the ball is.",
+   "ask": "Is the book higher or lower than the ball?",
+   "look_for": {
+    "right": "above",
+    "mistake": "Circles below: tells where the ball is, not the book."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Check left and right with your hands.",
+   "ask": "Is the pear on the left or right of the ball?",
+   "look_for": {
+    "right": "False. The pear is to the left of the ball.",
+    "mistake": "Agrees with Reem, mixing up left and right."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Above means higher up.",
+   "ask": "Which box is above the ball?",
+   "look_for": {
+    "right": "a star in the box above the ball (top middle)",
+    "mistake": "Draws the star below the ball."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Use your L-hand.",
+   "ask": "Which thing is on the left of the ball?",
+   "look_for": {
+    "right": "the apple",
+    "mistake": "Circles car."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Above is higher.",
+   "ask": "Which one is higher, the cat or the dog?",
+   "look_for": {
+    "right": "above",
+    "mistake": "Circles below."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Check with your L-hand.",
+   "ask": "Which side of the square is the circle?",
+   "look_for": {
+    "right": "False. The circle is to the right of the square.",
+    "mistake": "Circles True."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Put blue above red. Then find a place for green.",
+   "ask": "Which color must be higher, red or blue?",
+   "look_for": {
+    "right": "The last way is green on top: green, blue, red. Red can be just below blue, or lower down.",
+    "mistake": "Colors red above blue."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "Which color is on top?",
+   "look_for": {
+    "right": "1: the apple · 2: above · 3: False. The circle is to the right of the square. · 4: The last way is green on top: green, blue, red. Red can be just below blue, or lower down.",
+    "mistake": "Colors the tower from the bottom with yellow."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Show me what you learned today on your own.",
+   "ask": "Is the apple on the left or right?",
+   "look_for": {
+    "right": "False. The apple is to the left of the banana.",
+    "mistake": "Says True, mixing up left and right."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Between is in the middle.",
+   "ask": "Which animal is in the middle?",
+   "look_for": {
+    "right": "the bird",
+    "mistake": "Circles the cat or the frog."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Look at where the cat is and where the table is.",
+   "ask": "Is the cat lower than the table?",
+   "look_for": {
+    "right": "below",
+    "mistake": "Circles behind: mixes up under the table with at the back of it."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Your right hand is the hand that does not make an L.",
+   "ask": "Which box is to the right of the car?",
+   "look_for": {
+    "right": "a circle in the box to the right of the car (middle row, right)",
+    "mistake": "Draws the circle on the left."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Between means one thing on each side.",
+   "ask": "What is on the left? What is on the right?",
+   "look_for": {
+    "right": "The ball is between the cat and the car · The car is between the ball and the apple · The ball is between the cat and the apple. The car is between the cat and the apple too.",
+    "mistake": "Picks the cat or the apple for the middle. They are at the ends."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Between means in the middle of 2 things.",
+   "ask": "What is on each side of the ball?",
+   "look_for": {
+    "right": "book and can",
+    "mistake": "Circles the ball as one of the 2 words."
+   }
+  }
+ ]
+}

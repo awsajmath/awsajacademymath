@@ -436,37 +436,21 @@
   }
  },
  "youdo-6": {
-  "boxes": ["3,000", "3,000", "2,000"],
-  "goal": "We find: how much the parents pay.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "The whole trip: 125 × 24 = 3,000.",
-   "The school pays QR 1,000. Take that part away.",
-   "So 3,000 − 1,000 = 2,000. The trip costs QR 3,000, and the parents pay QR 2,000."
+   "Estimate: 300 × 12 = 3,600. Try 310.",
+   "310 × 2 = 620.",
+   "310 × 10 = 3,100.",
+   "620 + 3,100 = 3,720.",
+   "So 1 desk could cost QR 310."
   ],
-  "why": "The whole cost has 2 parts: the school part and the parents part.",
+  "why": "We multiply by the ones and the tens, then add.",
   "say": [
-   "First find the whole cost.",
-   "The school pays 1,000.",
-   "The parents pay the rest."
+   "Estimate: 300 × 12 = 3,600.",
+   "310 × 12 = QR 3,720"
   ],
-  "answer": "The trip costs QR 3,000. The parents pay QR 2,000.",
-  "pic": {
-   "fp": "1973nqn",
-   "make": [
-    ["Take QR 125 in notes. This is for 1 student.", {"k": "money", "items": ["QR 100", "QR 10", "QR 10", "QR 5"]}],
-    ["4 students pay 4 × 125 = 500. Take one QR 500 note for 4 students.", {"k": "money", "items": ["QR 500"]}],
-    ["24 students is 6 groups of 4. Take 6 notes of QR 500.", {"k": "money", "items": ["QR 500", "QR 500", "QR 500", "QR 500", "QR 500", "QR 500"]}],
-    ["The school pays QR 1,000. Move 2 notes away. The parents pay the rest.", {"+": 1, "x": 2}]
-   ],
-   "see": [
-    ["Read the story two times. Circle QR 125, 24 and QR 1,000.", {"k": "story", "nums": ["QR 125", "24 students", "QR 1,000"], "q": "How much do the parents pay?"}],
-    ["Find the cost for 24 students. Cut 24 into 20 and 4.", {"k": "area", "w": [125], "h": [20, 4], "cells": [["2,500"], ["500"]]}],
-    ["Add the parts: 2,500 + 500 = 3,000. Draw one bar for the whole cost.", {"k": "bar", "rows": [{"top": "QR 3,000", "parts": [[3000, "", "w"]]}]}],
-    ["The school pays QR 1,000. Mark that part. The rest is for the parents.", {"k": "bar", "rows": [{"top": "QR 3,000", "parts": [[1000, "1,000", "o"], [2000, "", "w"]], "under": [[0, 0, "school"], [1, 1, "parents"]]}]}],
-    ["So write how much the parents pay.", {"k": "bar", "rows": [{"top": "QR 3,000", "parts": [[1000, "1,000", "o"], [2000, "?", "w"]], "under": [[0, 0, "school"], [1, 1, "parents"]]}]}]
-   ]
-  },
-  "fill": ["2,000"]
+  "answer": "310 × 12 = QR 3,720 · 275 × 12 = QR 3,300. Any price from QR 251 to QR 333.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["310 × 12 = QR ?"]}]], "write": [{"k": "eq", "rows": ["310 × 12 = QR ?"]}, {"k": "eq", "rows": ["310 × 12 = QR ?"]}, {"k": "eq", "rows": ["310 × 12 = QR ?"]}, {"k": "eq", "rows": ["310 × 12 = QR 3,720"]}, {"k": "eq", "rows": ["310 × 12 = QR 3,720", "275 × 12 = QR 3,300"]}]}
  },
  "youdo-7": {
   "goal": "We find: why we write a 0 in the tens row of 345 × 23.",
@@ -501,5 +485,23 @@
    ]
   },
   "fill": ["0"]
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Try 3: 332 × 12 = 664 + 3,320 = 3,984.",
+   "3,984 is less than 4,000.",
+   "Try 4: 342 × 12 = 684 + 3,420 = 4,104. Too big.",
+   "So the digits are 0, 1, 2 and 3."
+  ],
+  "why": "A smaller digit makes a smaller product.",
+  "say": [
+   "Try a digit. Multiply.",
+   "Then compare.",
+   "The digits are 0,",
+   "1, 2 and 3."
+  ],
+  "answer": "0, 1, 2 and 3. With 4, the product is 4,104.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3?2 × 12 < 4,000"]}]], "write": [{"k": "eq", "rows": ["3?2 × 12 < 4,000"]}, {"k": "eq", "rows": ["3?2 × 12 < 4,000"]}, {"k": "eq", "rows": ["3?2 × 12 < 4,000"]}, {"k": "eq", "rows": ["3?2 × 12 < 4,000"]}]}
  }
 }

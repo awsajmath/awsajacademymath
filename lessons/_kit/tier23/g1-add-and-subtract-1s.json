@@ -35,6 +35,8 @@
   "2ba2171394": "Smaller: 1 more than 1 and 1 less than 6 first. Then 71 + 1 and 86 − 1.",
   "a5b1355c3c": "Smaller: start at 5, count on 2 first. Then count on 7.",
   "6b3583339c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "18da3b20d6": "Fewer: do 83 + 5 only. Point to the fact 3 + 5 = 8 first."
+  "18da3b20d6": "Fewer: do 83 + 5 only. Point to the fact 3 + 5 = 8 first.",
+  "840ab91adc": "Give the first number. The student finds the rest, then tries a different first number.",
+  "219d1ec74e": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

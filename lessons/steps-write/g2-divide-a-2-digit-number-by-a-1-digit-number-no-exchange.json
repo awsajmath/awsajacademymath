@@ -155,20 +155,21 @@
   "answer": "96 ÷ 3 = 32."
  },
  "youdo-6": {
-  "goal": "We find: how many stickers each child gets.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Omar and 2 friends is 3 people.",
-   "Share the 6 tens into 3 rows: 2 tens in each row.",
-   "Share the 3 ones into 3 rows: 1 one in each row.",
-   "So 63 ÷ 3 = 21. Each child gets 21 stickers."
+   "60 ÷ 2 = 30, so use 6 or 8 for the tens.",
+   "Make 68.",
+   "60 ÷ 2 = 30 and 8 ÷ 2 = 4.",
+   "So 68 ÷ 2 = 34."
   ],
-  "why": "We share the tens first, then the ones. Every row gets the same.",
+  "why": "We can divide the tens, then the ones.",
   "say": [
-   "Share the tens first.",
-   "Read one row.",
-   "Each child gets 21 stickers."
+   "60 ÷ 2 is 30,",
+   "so 62 works.",
+   "62 ÷ 2 = 31"
   ],
-  "answer": "63 ÷ 3 = 21. Each child gets 21 stickers."
+  "answer": "62 ÷ 2 = 31 · 68 ÷ 2 = 34 · 84 ÷ 2 = 42. Also 64 ÷ 2, 82 ÷ 2 and 86 ÷ 2.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? ÷ 2 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? ÷ 2 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? ÷ 2 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? ÷ 2 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["62 ÷ 2 = 31", "68 ÷ 2 = 34", "84 ÷ 2 = 42"]}]]}
  },
  "exit-0": {
   "goal": "We find: 64 ÷ 2 = ?",
@@ -364,20 +365,19 @@
   "keep": [0, 1, {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "group 1"}], ["b10", 0, 2, 0, {"lab": "group 2"}], ["b10", 0, 2, 0, {"lab": "group 3"}], {"gap": 40}], ["eq", "6 tens ÷ 3 = 2 tens", 30]]}, {"k": "gk", "p": [["opt", ["a) 6 + 3 = 9", "b) 6 ÷ 3 = 2", "c) 60 − 3 = 57"], {"z": 24, "w": 640}], ["row", ["b10", 0, 2, 0, {"lab": "group 1"}], ["b10", 0, 2, 0, {"lab": "group 2"}], ["b10", 0, 2, 0, {"lab": "group 3"}], {"gap": 40}], ["eq", "60 ÷ 3 = {b:20}", 34]]}]
  },
  "youdo-7": {
-  "goal": "We find: <, > or = for 88 ÷ 4 and 66 ÷ 3.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "8 tens ÷ 4 = 2 tens. 8 ones ÷ 4 = 2 ones. 88 ÷ 4 = 22.",
-   "6 tens ÷ 3 = 2 tens. 6 ones ÷ 3 = 2 ones. 66 ÷ 3 = 22.",
-   "Compare 22 and 22: the same.",
-   "So 88 ÷ 4 = 66 ÷ 3."
+   "Make 2 equal groups of 21.",
+   "2 groups of 20 are 40. 2 groups of 1 are 2.",
+   "40 + 2 = 42.",
+   "So 42 ÷ 2 = 21."
   ],
-  "why": "Both answers are 22.",
+  "why": "Equal groups of 21 make the first number.",
   "say": [
-   "88 ÷ 4 is 22.",
-   "66 ÷ 3 is 22.",
-   "They are equal."
+   "42 has 4 tens and 2 ones.",
+   "42 ÷ 2 = 21"
   ],
-  "answer": "88 ÷ 4 = 66 ÷ 3. Both are 22.",
-  "keep": [0, 1, 2, {"k": "gk", "p": [["bar", [["88 ÷ 4", [[22, "22", "r"], [22, "22", "r"], [22, "22", "r"], [22, "22", "r"]]], ["66 ÷ 3", [[22, "22", "b"], [22, "22", "b"], [22, "22", "b"]]]]], ["eq", "{r:88 ÷ 4} = {b:66 ÷ 3}", 40]]}]
+  "answer": "42 ÷ 2 = 21 · 63 ÷ 3 = 21 · 84 ÷ 4 = 21. 21 ÷ 1 = 21 works too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 2 = 21"]}]], "write": [{"k": "eq", "rows": ["? ÷ 2 = 21"]}, {"k": "eq", "rows": ["? ÷ 2 = 21"]}, {"k": "eq", "rows": ["42 ÷ 2 = 21"]}, {"k": "eq", "rows": ["42 ÷ 2 = 21", "63 ÷ 3 = 21", "84 ÷ 4 = 21"]}]}
  }
 }

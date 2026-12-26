@@ -378,37 +378,21 @@
   "keep": [0, 3, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["4", "6", "3", "2"], ["4", "6", "3", "8"]], {"names": ["", ""], "hl": 3}], ["eq", "4,638 > 4,632  Yes", 30]]}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["4", "6", "3", "2"], ["4", "5", "3", "8"]], {"names": ["", ""], "hl": 1}], ["eq", "4,538 < 4,632  No", 30]]}, {"k": "gk", "p": [["row", ["col", ["eq", "4,632 < {b:4,638}", 36], ["eq", "4,632 < {b:4,838}", 36]], ["col", ["eq", "4,632 < {b:4,738}", 36], ["eq", "4,632 < {b:4,938}", 36]], {"gap": 50}]]}]
  },
  "youdo-7": {
-  "goal": "We find: the greatest number with the cards 1, 4, 5 and 7.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Put the greatest digit, 7, in the thousands.",
-   "Put the next greatest, 5, in the hundreds.",
-   "Then 4 in the tens and 1 in the ones.",
-   "So the greatest number is 7,541."
+   "The thousands digit can be 4, 5 or 7.",
+   "5 thousands is between 4,500 and 7,200.",
+   "Use 1, 4 and 7 after the 5.",
+   "So 5,147 works."
   ],
-  "why": "The greatest digit goes in the greatest place.",
+  "why": "The thousands digit is worth the most.",
   "say": [
-   "Greatest digit first.",
-   "Then the next greatest.",
-   "The number is 7,541."
+   "Look at the thousands first,",
+   "then the hundreds.",
+   "4,500 < 5,147 < 7,200"
   ],
-  "answer": "The greatest number is 7,541.",
-  "note": "The cards are only in the card's picture; taken from the guide.",
-  "pic": {
-   "fp": "1hhb47x",
-   "make": [
-    ["Put the 4 cards next to a place value chart. The chart is empty.", [{"k": "own", "h": 120}, {"k": "pv", "cols": "Th H T O", "rows": [""]}]],
-    ["Try the 1 in the thousands. The number starts with 1 thousand.", [{"k": "own", "marks": [["x", 3, 3, 46, 60]], "h": 120}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["1", "", "", ""]]]]}]],
-    ["Try the 4 in the thousands. Is the number greater now? Try the other cards too.", [{"k": "own", "marks": [["x", 61, 3, 46, 60]], "h": 120}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["1", "", "", ""], ["4", "", "", ""]]]]}]]
-   ],
-   "see": [
-    ["Look at the 4 cards. We use each card once.", {"k": "own"}],
-    ["See what each card is worth in each place. The thousands place is worth the most.", [{"k": "own", "h": 120}, {"k": "tab", "head": ["Card", "1", "4", "5", "7"], "rows": [["in the ones", "1", "4", "5", "7"], ["in the thousands", "1,000", "4,000", "5,000", "7,000"]], "first": true, "hr": [1]}]],
-    ["Put the greatest card in the greatest place. Which card is it?", [{"k": "own", "h": 120}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["?", "", "", ""]], {"hl": 0}]]}]],
-    ["Look at the cards that are left. Put the next greatest card in the hundreds.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["?", "?", "", ""]], {"hl": 1}]]}]],
-    ["So go on with the last 2 cards. Write your number.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["?", "?", "?", "?"]]]]}]]
-   ]
-  },
-  "fill": ["7", "5", "4", "1"]
+  "answer": "4,500 < 5,147 < 7,200 · 4,500 < 4,751 < 7,200 · 4,500 < 7,154 < 7,200. There are 12. Any number that starts with 5 works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4,500 < ? < 7,200"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["4,500 < ? < 7,200"]}], [{"k": "own"}, {"k": "eq", "rows": ["4,500 < ? < 7,200"]}], [{"k": "own"}, {"k": "eq", "rows": ["4,500 < ? < 7,200"]}], [{"k": "own"}, {"k": "eq", "rows": ["4,500 < 5,147 < 7,200", "4,500 < 4,751 < 7,200", "4,500 < 7,154 < 7,200"]}]]}
  },
  "pre-2": {
   "goal": "We find: the sign for 145 and 129.",

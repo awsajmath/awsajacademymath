@@ -511,5 +511,22 @@
     [{"k": "own", "crop": [-56, -6, 512, 402], "marks": [["t", -28, 90.8, "7", "k", 38], ["t", -28, 298.5, "4", "k", 38], ["line", 201.7, 90.8, 341.7, 298.5, "b"], ["line", 201.7, 298.5, 341.7, 90.8, "b"]], "h": 300}, {"k": "own", "crop": [0, 3000, 624, 156], "marks": [["paint", "M137 3008h70v70h-70Z", "w", 1], ["paint", "M207 3008h70v70h-70Z", "w", 1], ["paint", "M277 3008h70v70h-70Z", "w", 1], ["paint", "M347 3008h70v70h-70Z", "w", 1], ["paint", "M417 3008h70v70h-70Z", "w", 1], ["paint", "M137 3078h70v70h-70Z", "w", 1], ["paint", "M207 3078h70v70h-70Z", "w", 1], ["paint", "M277 3078h70v70h-70Z", "w", 1], ["paint", "M347 3078h70v70h-70Z", "w", 1], ["paint", "M417 3078h70v70h-70Z", "w", 1], ["paint", "M147 3043a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "r", 1], ["paint", "M217 3043a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "r", 1], ["paint", "M287 3043a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "r", 1], ["paint", "M357 3043a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "r", 1], ["t", 452, 3043, "1", "k", 28], ["t", 172, 3113, "2", "k", 28], ["t", 242, 3113, "3", "k", 28], ["t", 312, 3113, "4", "k", 28], ["t", 382, 3113, "5", "k", 28], ["t", 452, 3113, "6", "b", 28]]}]
    ]
   }
+ },
+ "youdo-6": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Pick 7. Put 7 counters on a ten frame.",
+   "Count the gaps: 3. Color 7 and 3 red.",
+   "Pick 4. There are 6 gaps. Color 4 and 6 blue.",
+   "So 7 and 3 make 10, and 4 and 6 make 10."
+  ],
+  "why": "The gaps in the ten frame show the other part.",
+  "say": [
+   "Use one color for each pair.",
+   "7 and 3 make 10,",
+   "and 4 and 6 make 10."
+  ],
+  "answer": "7 and 3 make 10, and 4 and 6 make 10. 9 and 1 also make 10.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M93 3h64v82h-64z", "y"], ["t", 125.0, 44, "3", "k", 36], ["paint", "M327 3h64v82h-64z", "y"], ["t", 359.0, 44, "7", "k", 36]]}]}
  }
 }

@@ -339,39 +339,40 @@
   "answer": "46 + 38 = 84."
  },
  "youdo-6": {
-  "goal": "We decide: which is more, 90 ÷ 6 or 64 ÷ 4?",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "90 is 60 and 30. 60 ÷ 6 = 10. 30 ÷ 6 = 5. 10 + 5 = 15.",
-   "64 is 40 and 24. 40 ÷ 4 = 10. 24 ÷ 4 = 6. 10 + 6 = 16.",
-   "15 is less than 16.",
-   "So 90 ÷ 6 < 64 ÷ 4."
+   "The answers can be 16, 17, 18 and 19.",
+   "16 × 4 = 64, so 64 ÷ 4 = 16.",
+   "Count on in 4s: 68, 72, 76.",
+   "So the numbers are 64, 68, 72 and 76."
   ],
-  "why": "Work out both sides, then compare 15 and 16.",
+  "why": "Multiplication undoes division.",
   "say": [
-   "90 ÷ 6 = 15.",
-   "64 ÷ 4 = 16.",
-   "15 is less than 16."
+   "The answer can be 16,",
+   "17, 18 or 19.",
+   "The numbers are 64,",
+   "68, 72 and 76."
   ],
-  "answer": "90 ÷ 6 = 15 and 64 ÷ 4 = 16. 90 ÷ 6 < 64 ÷ 4.",
-  "keep": [{"k": "gk", "p": [["pw", "90", ["60", "30"]], ["row", ["eq", "60 ÷ 6 = {b:10}", 28], ["eq", "30 ÷ 6 = {b:5}", 28], {"gap": 40}], ["eq", "10 + 5 = {b:15}", 32]]}, {"k": "gk", "p": [["pw", "64", ["40", "24"]], ["row", ["eq", "40 ÷ 4 = {b:10}", 28], ["eq", "24 ÷ 4 = {b:6}", 28], {"gap": 40}], ["eq", "10 + 6 = {b:16}", 32]]}, {"k": "gk", "p": [["bar", [["90 ÷ 6", [[15, "15", "r"]]], ["64 ÷ 4", [[16, "16", "b"]]]]]]}, {"k": "gk", "p": [["bar", [["90 ÷ 6", [[15, "15", "r"]]], ["64 ÷ 4", [[16, "16", "b"]]]]], ["row", ["eq", "90 ÷ 6 = 15", 30], ["eq", "64 ÷ 4 = 16", 30], {"gap": 40}], ["eq", "90 ÷ 6 {b:<} 64 ÷ 4", 42]]}]
+  "answer": "64, 68, 72 and 76. The answers are 16, 17, 18, 19.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["15 < ? ÷ 4 < 20"]}]], "write": [{"k": "eq", "rows": ["15 < ? ÷ 4 < 20"]}, {"k": "eq", "rows": ["15 < ? ÷ 4 < 20"]}, {"k": "eq", "rows": ["15 < ? ÷ 4 < 20"]}, {"k": "eq", "rows": ["15 < ? ÷ 4 < 20"]}]}
  },
  "youdo-7": {
-  "goal": "We find: the easier break apart, and 78 ÷ 6.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Check 70 and 8. Count in 6s. You do not land on 70.",
-   "Check 60 and 18. Count in 6s. You land on 18 and on 60.",
-   "Divide each part by 6: 60 ÷ 6 = 10 and 18 ÷ 6 = 3.",
-   "Add the 2 answers: 10 + 3.",
-   "So circle 60 and 18. 78 ÷ 6 = 13."
+   "Break apart 72 into 40 and 32.",
+   "40 ÷ 4 = 10.",
+   "32 ÷ 4 = 8.",
+   "So 72 ÷ 4 = 10 + 8 = 18."
   ],
-  "why": "Both parts share into 6 with nothing left. Check: 13 × 6 = 78.",
+  "why": "The parts can change, but the total answer stays the same.",
   "say": [
-   "60 and 18 are easier.",
-   "10 + 3 = 13.",
-   "78 ÷ 6 = 13."
+   "4 must divide each part",
+   "with nothing left over.",
+   "40 ÷ 4 + 32 ÷ 4",
+   "= 18"
   ],
-  "answer": "60 and 18 is easier. 78 ÷ 6 = 13.",
-  "keep": [0, 1, {"k": "gk", "p": [["pw", "78", ["60", "18"]], ["eq", "60 ÷ 6 = [10]", 34], ["eq", "18 ÷ 6 = [3]", 34]]}, {"k": "gk", "p": [["eq", "{r:10} + {b:3} = [?]", 44]]}, {"k": "gk", "p": [["opt", ["70 and 8", ["60 and 18", "now"]]], ["eq", "78 ÷ 6 = [13]", 40]]}]
+  "answer": "40 ÷ 4 + 32 ÷ 4 = 18 · 60 ÷ 4 + 12 ÷ 4 = 18. Check: both parts are in the 4s count.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["40 ÷ 4 + 32 ÷ 4 = ?"]}]], "write": [{"k": "eq", "rows": ["40 ÷ 4 + 32 ÷ 4 = ?"]}, {"k": "eq", "rows": ["40 ÷ 4 + 32 ÷ 4 = ?"]}, {"k": "eq", "rows": ["40 ÷ 4 + 32 ÷ 4 = ?"]}, {"k": "eq", "rows": ["40 ÷ 4 + 32 ÷ 4 = 18", "60 ÷ 4 + 12 ÷ 4 = 18"]}]}
  },
  "wedo-1": {
   "goal": "We decide: can we do 52 ÷ 4?",

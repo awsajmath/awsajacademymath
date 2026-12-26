@@ -317,21 +317,20 @@
   "answer": "Choice b) 5 × 9 + 2 × 9 is the same as 7 × 9."
  },
  "youdo-6": {
-  "goal": "We find: how many players are left?",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "6 teams. 7 players in each team.",
-   "Multiply: 6 × 7. Count in 7s, 6 times.",
-   "7, 14, 21, 28, 35, 42. There are 42 players.",
-   "10 players go home. Subtract: 42 − 10 = 32.",
-   "So 32 players are left."
+   "Look for 7s facts. 3 × 7 = 21.",
+   "8 × 7 = 56.",
+   "Turn a multiplication into a division: 56 ÷ 7 = 8.",
+   "So the 3 facts are true."
   ],
-  "why": "6 teams of 7 is 42 players, and 42 − 10 = 32.",
+  "why": "Division undoes multiplication.",
   "say": [
-   "6 teams of 7.",
-   "6 × 7 = 42.",
-   "42 − 10 = 32."
+   "3 groups of 7 is 21.",
+   "3 × 7 = 21"
   ],
-  "answer": "32 players are left."
+  "answer": "3 × 7 = 21 · 7 × 8 = 56 · 56 ÷ 7 = 8. Also 21 ÷ 3 = 7. Turned-around facts count.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["3 × 7 = 21", "7 × 8 = 56", "56 ÷ 7 = 8"]}]]}
  },
  "youdo-7": {
   "goal": "We decide: who is older, Sara or Ali?",
@@ -407,5 +406,23 @@
   "answer": "False. 7 × 8 = 40 + 16 = 56, not 42.",
   "ask": "Yousef says: “7 × 8 = 5 × 8 + 2 = 42.” Circle True or False. {True|*False}",
   "pic": {"fp": "1d0g8h4", "first": true, "make": [["Make 7 rows of 8 counters.", {"k": "arr", "r": 7, "c": 8, "as": "dot"}], ["Move 2 rows down. Now there are 5 rows of 8 and 2 rows of 8.", {"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5]}], ["Look at the 2 rows. How many counters are in them? Is it 2?", {"k": "arr", "r": 2, "c": 8, "as": "dot"}]], "see": [["Draw 7 rows of 8. This is 7 × 8.", {"k": "arr", "r": 7, "c": 8, "as": "dot", "side": "7"}], ["Split it: 5 rows and 2 rows. First find 5 × 8.", [{"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5]}, {"k": "eq", "rows": ["5 × 8 = ?"]}]], ["Now find the 2 rows. Yousef wrote + 2. Is that right?", [{"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5]}, {"k": "eq", "rows": ["2 × 8 = ?"]}]], ["So add the 2 parts. Is the total 42? Circle True or False.", [{"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5]}, {"k": "eq", "rows": ["5 × 8 + 2 × 8 = ?"]}]]], "write": [[{"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5]}, {"k": "eq", "rows": ["7 × 8 = 5 × 8 + 2 × 8"]}], [{"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5]}, {"k": "eq", "rows": ["5 × 8 = ?"]}], [{"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5]}, {"k": "eq", "rows": ["2 × 8 = ?"]}], [{"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5]}, {"k": "eq", "rows": ["40 + 16 = ?"]}], [{"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5]}, {"k": "eq", "rows": ["7 × 8 = 56"]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Split 7 into 4 and 3.",
+   "4 × 6 = 24. 3 × 6 = 18.",
+   "24 + 18 = 42.",
+   "So 7 × 6 = 42."
+  ],
+  "why": "7 groups can be split in many ways.",
+  "say": [
+   "4 groups",
+   "and 3 groups make 7 groups.",
+   "4 × 6 + 3 × 6",
+   "= 42"
+  ],
+  "answer": "4 × 6 + 3 × 6 = 42 · 6 × 6 + 1 × 6 = 42. Only 4 and 3, or 6 and 1. The order can change.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4 × 6 + 3 × 6 = ?"]}]], "write": [{"k": "eq", "rows": ["4 × 6 + 3 × 6 = ?"]}, {"k": "eq", "rows": ["4 × 6 + 3 × 6 = ?"]}, {"k": "eq", "rows": ["4 × 6 + 3 × 6 = 42"]}, {"k": "eq", "rows": ["4 × 6 + 3 × 6 = 42", "6 × 6 + 1 × 6 = 42"]}]}
  }
 }

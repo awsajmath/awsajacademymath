@@ -16,9 +16,10 @@
   {"n": 14, "say": "Make your own rule for pens and pencils.", "ask": "What is your rule?", "look_for": {"right": "Like all pencils, or all blue.", "mistake": "Makes a rule that some do not fit."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What is the same about the others?", "look_for": {"right": "the ball", "mistake": "Picks the one they like."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "What is the same about the others?", "look_for": {"right": "the apple (bottom left)", "mistake": "Picks the one they like."}},
-  {"n": 17, "say": "Let's check our answers.", "ask": "Why does the apple not belong?", "look_for": {"right": "1: the ball · 2: the apple (bottom left)", "mistake": "Circles a car: thinks one car looks different."}},
-  {"n": 18, "say": "Find the odd one out and say your rule.", "ask": "What is your rule?", "look_for": {"right": "The round button. All the buttons are stars.", "mistake": "Picks by color, not shape."}},
-  {"n": 19, "say": "My rule is: all red.", "ask": "Which one does not belong?", "look_for": {"right": "The blue button.", "mistake": "Circles the heart: a different shape."}},
-  {"n": 20, "say": "My rule is: all are round.", "ask": "Which one belongs?", "look_for": {"right": "The round button (right).", "mistake": "Circles the green square: it has 4 holes like the yellow one."}},
-  {"n": 21, "say": "My rule is: all have 4 holes.", "ask": "How many holes will you draw?", "look_for": {"right": "A button with 4 holes in the hoop.", "mistake": "Draws 2 holes."}}
+  {"n": 17, "say": "Think of color, shape or holes.", "ask": "What is the same about these buttons?", "look_for": {"right": "My rule finds 3 buttons. All round, or all have 2 holes, also work.", "mistake": "Leaves out a button that fits the rule."}},
+  {"n": 18, "say": "Let's check our answers.", "ask": "Why does the apple not belong?", "look_for": {"right": "1: the ball · 2: the apple (bottom left) · 3: My rule finds 3 buttons. All round, or all have 2 holes, also work.", "mistake": "Circles a car: thinks one car looks different."}},
+  {"n": 19, "say": "Find the odd one out and say your rule.", "ask": "What is your rule?", "look_for": {"right": "The round button. All the buttons are stars.", "mistake": "Picks by color, not shape."}},
+  {"n": 20, "say": "My rule is: all red.", "ask": "Which one does not belong?", "look_for": {"right": "The blue button.", "mistake": "Circles the heart: a different shape."}},
+  {"n": 21, "say": "My rule is: all are round.", "ask": "Which one belongs?", "look_for": {"right": "The round button (right).", "mistake": "Circles the green square: it has 4 holes like the yellow one."}},
+  {"n": 22, "say": "Pick a rule. 3 buttons fit. 1 does not.", "ask": "What is the same about the 3 buttons?", "look_for": {"right": "The square button is the odd one out. You can change the color, shape or holes.", "mistake": "Makes all 4 buttons different."}}
  ]}

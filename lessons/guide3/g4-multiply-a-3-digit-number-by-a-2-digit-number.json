@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "2 steps: multiply, then subtract.",
-   "ask": "What is your answer?",
+   "say": "Estimate: 300 × 12 = 3,600.",
+   "ask": "Is 200 × 12 more than 3,000?",
    "look_for": {
-    "right": "QR 3,000; QR 2,000",
-    "mistake": "Stopping at 3,000."
+    "right": "310 × 12 = QR 3,720 · 275 × 12 = QR 3,300. Any price from QR 251 to QR 333.",
+    "mistake": "Writes the total as the price of 1 desk."
    }
   },
   {
@@ -141,7 +141,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 336; 2,240; 2,576 · 2: b) 4,000 (200 × 20) · 3: QR 3,000; QR 2,000",
+    "right": "1: 336; 2,240; 2,576 · 2: b) 4,000 (200 × 20) · 3: 310 × 12 = QR 3,720 · 275 × 12 = QR 3,300. Any price from QR 251 to QR 333.",
     "mistake": "Writes 560 for problem 1: forgets the 0, so adds 336 + 224."
    }
   },
@@ -201,6 +201,15 @@
   },
   {
    "n": 23,
+   "say": "Try a digit. Multiply. Then compare.",
+   "ask": "What is 332 × 12?",
+   "look_for": {
+    "right": "0, 1, 2 and 3. With 4, the product is 4,104.",
+    "mistake": "Finds 1 digit and stops."
+   }
+  },
+  {
+   "n": 24,
    "say": "Write the 0 before the tens row.",
    "ask": "What is 214 × 21?",
    "look_for": {

@@ -30,6 +30,8 @@
   "ce9ad0844e": "4 × 1 = [4]. / 4 × 2 thirds = [8] thirds. / *3 thirds* make 1 whole. | [8] thirds = [2 and 2 thirds]. / [4] + [2 and 2 thirds] / = [6 and 2 thirds]: [c].",
   "8b3eb2de2b": "3 × 2 = [6]. / 3 × 2 fifths = [6] fifths. / *5 fifths* make 1 whole. | [6] fifths = [1 and 1 fifth]. / [6] + [1 and 1 fifth] / = [7 and 1 fifth].",
   "42d5d47bcd": "I multiply *both parts*, / the whole and the fraction. | Row 1 is [False]: / it is [6 and 2 thirds]. / Row 2 is [True].",
-  "34a68bebcc": "4 × 1 = [4]. / 4 × 2 sevenths = [8] sevenths. / *7 sevenths* make 1 whole. | 8 sevenths = [1 and 1 seventh]. / 4 + 1 and 1 seventh / = [5 and 1 seventh]: [d]."
+  "34a68bebcc": "4 × 1 = [4]. / 4 × 2 sevenths = [8] sevenths. / *7 sevenths* make 1 whole. | 8 sevenths = [1 and 1 seventh]. / 4 + 1 and 1 seventh / = [5 and 1 seventh]: [d].",
+  "fe7230e02a": "Multiply the whole. / Multiply the fraction. / Then add. | [4] [2/5] × [3] = [13] [1/5]",
+  "6d69b8410a": "The thirds must make whole numbers. | 1 2/3 × [3] = [5]"
  }
 }

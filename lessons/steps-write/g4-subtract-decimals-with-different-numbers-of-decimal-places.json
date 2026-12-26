@@ -264,22 +264,20 @@
   "answer": "b) 4.35"
  },
  "youdo-6": {
-  "goal": "We find: the mass of the bag now.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Read the story two times.",
-   "Circle 54.3, 7.2 and 14.54.",
-   "Draw a bar model. The whole is 54.3 g. Mark 7.2 g on it.",
-   "First work out 54.3 − 7.2. That is what is left.",
-   "Then take away 14.54 from what is left.",
-   "So 54.3 − 7.2 = 47.1, and 47.1 − 14.54 = 32.56. The mass of the bag is 32.56 g now."
+   "Pick a number with 1 decimal place: 5.4.",
+   "Write a placeholder 0: 5.40.",
+   "5.40 − 3.25 = 2.15.",
+   "So 5.4 − 2.15 = 3.25."
   ],
-  "why": "The bar shows each part taken away. Work out what is left, one part at a time.",
+  "why": "5.4 is the same as 5.40.",
   "say": [
-   "The bag gets lighter.",
-   "First work out what is left.",
-   "The mass is 32.56 g."
+   "Write a placeholder 0 first: 5.40.",
+   "5.4 − 2.15 = 3.25"
   ],
-  "answer": "54.3 − 7.2 = 47.1, then 47.1 − 14.54 = 32.56. The mass of the bag is 32.56 g now."
+  "answer": "5.4 − 2.15 = 3.25 · 7.8 − 4.55 = 3.25. The number we take away must have 5 hundredths.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["5.4 − ? = 3.25"]}]], "write": [{"k": "eq", "rows": ["5.4 − ? = 3.25"]}, {"k": "eq", "rows": ["5.4 − ? = 3.25"]}, {"k": "eq", "rows": ["5.4 − 2.15 = 3.25"]}, {"k": "eq", "rows": ["5.4 − 2.15 = 3.25", "7.8 − 4.55 = 3.25"]}]}
  },
  "pre-1": {
   "goal": "We find: the number equal to 4.7.",
@@ -538,5 +536,23 @@
     [{"k": "line", "lo": 5, "hi": 10, "step": 1, "lab": [6, 7, 8, 9, 10], "pts": [[5.55, "5.55", "r"]], "jumps": [[5.55, 6, "0.45"], [6, 10, "4"]]}, {"k": "own", "marks": [["t", 149, 199, "4", "b", 40], ["t", 211, 199, "4", "b", 40], ["t", 273, 199, "5", "b", 40]], "h": 190}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick a piece: 1.85 m.",
+   "Write a placeholder 0: 4.50.",
+   "4.50 − 1.85 = 2.65.",
+   "2.65 is between 2 and 3.",
+   "So the piece can be 1.85 m."
+  ],
+  "why": "The piece and what is left make 4.5 m.",
+  "say": [
+   "Write 4.5 as 4.50.",
+   "Then subtract.",
+   "4.5 − 1.85 = 2.65"
+  ],
+  "answer": "4.5 − 1.85 = 2.65 · 4.5 − 2.32 = 2.18. The piece is between 1.5 m and 2.5 m.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4.5 − 1.85 = ?"]}]], "write": [{"k": "eq", "rows": ["4.5 − 1.85 = ?"]}, {"k": "eq", "rows": ["4.5 − 1.85 = ?"]}, {"k": "eq", "rows": ["4.5 − 1.85 = 2.65"]}, {"k": "eq", "rows": ["4.5 − 1.85 = 2.65"]}, {"k": "eq", "rows": ["4.5 − 1.85 = 2.65", "4.5 − 2.32 = 2.18"]}]}
  }
 }
