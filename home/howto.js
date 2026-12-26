@@ -133,6 +133,9 @@
     ['.ma-crumbs [data-crumb]', e => 'Go back: ' + lab(e) + '.'],
     // grade page
     ['[data-grade-tab=teach]', () => 'Teach: this domain, week by week.'], ['[data-grade-tab=quarters]', () => 'Quarters: the whole year in four quarters.'], ['[data-grade-tab=units]', () => 'Units: every unit with its dates. Press one to open its lessons.'], ['[data-grade-tab=std]', () => 'Standards: press a standard to see every lesson for it.'], ['[data-grade-tab=assess]', () => 'Assessments: every assessment, unit by unit.'],
+    ['a[data-gp-dl]', e => e.dataset.gpDl + ': open this PDF to read or print it.'],
+    ['[data-plan-unit]', e => { const d = lab(e.querySelector('span') || e); return lab(e).replace(d, '').trim() + ': open its lessons. The first lesson is on ' + d + '.'; }],
+    ['.pc-cd[data-std]', e => lab(e) + ': see every lesson for this standard.'],
     ['.gp-dl > summary', () => 'Downloads: this grade\u2019s plans and lists as PDF.'],
     ['.pc-cell[data-unit]', e => lab(e.querySelector('b') || e) + ': show this domain\u2019s units.'],
     ['.pc-cell[data-gp-exam]', () => 'Domain assessment: go to it, after the last unit.'],
