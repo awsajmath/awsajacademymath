@@ -3,6 +3,7 @@
   'use strict';
   const { sum, left, read, slide, pair, round, bars, circles } = window.AwsajOwnParts.make;
   const on = (o, ...set) => Object.assign(o, { set });      // the slide's own steps with another set-up
+  const both = (a, b, L) => ({ [a]: L, [b]: L });      // the tool goes by its first name, the check by its second
   const MISS = 'Fill in the missing numbers.', gaps = (from, to, L, labels) => ({ from, to, step: 1, labels, marks: L.map(v => ({ at: v, show: '?', answer: v })) });
   window.AwsajOwnParts.add({
     'k-1-more-1-less|wedo-0': { key: '1 more than 26', tools: { bundles: [sum('26 + 1', '1 more than 26 is *27*.')], cube: [read('What is 1 more than 26?', '27', [26, 27], '')] } },
@@ -64,7 +65,7 @@
     'k-recognise-numbers-as-words|youdo-2': { key: '2 · 9', tools: { numeralwrite: [read('Write the numeral: two.', '2', [2], '', { n: 2, show_amount: true }), read('Write the numeral: nine.', '9', [9], 'Two is *2*. Nine is *9*.', { n: 9, show_amount: true })] } },
     'k-sort-2d-shapes|mastery-8': { key: 'D. It has 3 sides', tools: { sorter: [slide('Which shape is in the wrong group?', 'D has *3* sides, so *D* is in the wrong group.')] } },
     'k-sort-2d-shapes|mastery-9': { key: 'C. It has 3 sides', tools: { sorter: [slide('Which shape is in the wrong group?', 'C has *3* sides, so *C* is in the wrong group.')] } },
-    'k-tell-the-time-to-the-half-hour|wedo-2': { key: 'minute hand to 6', tools: { fractioncircles: [read('Draw the hands. Show half past 2.', 'half past 2', [2, 6], 'The minute hand points to *6*. The hour hand is halfway between *2* and *3*.', { den: 2, shaded: 1 })] } },
+    'k-tell-the-time-to-the-half-hour|wedo-2': { key: 'minute hand to 6', tools: { ...both('mixedfrac', 'fractioncircles', [read('Draw the hands. Show half past 2.', 'minute hand to 6; hour hand halfway between 2 and 3', [2, 6], 'The minute hand points to *6*. The hour hand is halfway between *2* and *3*.', { den: 2, shaded: 1 })]) } },
     'k-tens-to-100|wedo-3': { key: '60 · 80 · 9 tens', tools: { bundles: [read('What number is shown?', '60', [60, 6], '', { tens: 6, ones: 0 }), read('What number is shown?', '80', [80, 8], '', { tens: 8, ones: 0 }), read('How many tens are in 90?', '9', [90, 9], 'The missing parts are *60*, *80* and *9* tens.', { tens: 9, ones: 0 })] } },
     'k-tens-to-100|youdo-5': { key: '60 · 8', tools: { bundles: [read('What number is shown?', '60', [60, 6], '', { tens: 6, ones: 0 }), read('How many tens are in 80?', '8', [80, 8], 'The missing numbers are *60* and *8*.', { tens: 8, ones: 0 })], hundred: [read('6 tens = □', '60', [6, 60], '', { end: 100, multiples: 10, shade: [60] }), read('8 tens = □', '80', [8, 80], 'The missing numbers are *60* and *8*.', { end: 100, multiples: 10, shade: [80] })] } },
     'k-tens-to-100|youdo-9': { key: '50 · 70 · 8 tens', tools: { bundles: [read('What number is shown?', '50', [50, 5], '', { tens: 5, ones: 0 }), read('What number is shown?', '70', [70, 7], '', { tens: 7, ones: 0 }), read('How many tens are in 80?', '8', [80, 8], 'The missing parts are *50*, *70* and *8* tens.', { tens: 8, ones: 0 })] } },
