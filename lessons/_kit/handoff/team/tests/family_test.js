@@ -23,7 +23,7 @@ let bad = 0; const ok = (c, m) => { if (!c) bad++; console.log((c ? 'ok   ' : 'F
           if (d.length > 1) out.push(id + ': ' + d);
           F.forEach(e => { if (!/^Family page: /.test(e.title) || e.target !== '_blank') out.push(e.dataset.family + ': no words'); ids.push([e.dataset.family, e.getAttribute('href')]); }); } }
       return { out, ids }; });
-    r.ids.forEach(([i, h]) => { if (!idx[i] || h !== 'lessons/family/' + idx[i][0]) r.out.push(i + ' ' + h); seen.add(i); });
+    r.ids.forEach(([i, h]) => { if (!idx[i] || h !== 'lessons/tests/view.html?paper=lessons/family/' + idx[i][0]) r.out.push(i + ' ' + h); seen.add(i); });
     ok(!r.out.length && r.ids.length > 5, `${g}: ${new Set(r.ids.map(x => x[0])).size} family pages ${r.out.slice(0, 5)}`);
     if (g === 'G3') { await p.locator('.do .pc-cell').nth(1).click(); await p.locator('.un [data-gp-unit]:not([data-gp-unit=other])').last().click(); await p.waitForTimeout(500); await tips(p, '.pc-uh a, .pc-uh button', 'G3 unit heading'); }
     await p.close(); };
@@ -32,7 +32,7 @@ let bad = 0; const ok = (c, m) => { if (!c) bad++; console.log((c ? 'ok   ' : 'F
       await p.getByText('Intervention', { exact: true }).first().click(); await p.waitForTimeout(600); await p.getByText('Shapes', { exact: true }).first().click(); await p.waitForTimeout(1500); }
     else await p.goto(U + `lessons/intervention/${s}/`); await p.waitForSelector('.pc-uh .pc-fam', { state: 'attached', timeout: 30000 }); await p.waitForTimeout(500);
     const L = await p.evaluate(() => { const H = [...document.querySelectorAll('.pc-uh[data-u]')]; return { none: H.filter(h => h.querySelectorAll('.pc-fam').length !== 1).length, a: [...document.querySelectorAll('.pc-fam')].map(e => [e.dataset.family, e.href, e.title]) }; });
-    const wrong = L.a.filter(([i, h, t]) => !idx[i] || h !== U + 'lessons/family/' + idx[i][0] || !/^Family page: /.test(t)); L.a.forEach(x => seen.add(x[0]));
+    const wrong = L.a.filter(([i, h, t]) => !idx[i] || h !== U + 'lessons/tests/view.html?paper=lessons/family/' + idx[i][0] || !/^Family page: /.test(t)); L.a.forEach(x => seen.add(x[0]));
     ok(!L.none && !wrong.length, `${s}${home ? ' in the home app' : ''}: ${new Set(L.a.map(x => x[0])).size} steps ${wrong.slice(0, 2)}`);
     if (s === 'geometry') { await p.waitForFunction(() => window.AwsajTips && window.AwsajHowto); await p.waitForTimeout(400); await tips(p, '.pc-uh a, .pc-uh button', 'strand page heading'); } await p.close(); };
   const phone = async () => { const p = await page('G4', 390); await p.locator('.un [data-gp-unit]:not([data-gp-unit=other])').last().click(); await p.waitForTimeout(400);

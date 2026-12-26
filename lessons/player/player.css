@@ -156,7 +156,7 @@ body.sheetmode #sheet{display:block}body.sheetmode #wrap{display:none}
 #fbm h3{margin:0 0 4px;font:700 20px Lexend,sans-serif}#fbm .where{color:#555;font-size:15px;margin-bottom:10px}
 #fbm select,#fbm input,#fbm textarea{width:100%;font:16px Andika,sans-serif;padding:8px 10px;border:1.5px solid #bbb;border-radius:8px;margin:4px 0 10px;box-sizing:border-box}
 #fbm textarea{height:clamp(60px,10vh,120px);resize:vertical}
-#fbm .row{display:flex;gap:8px;justify-content:flex-end}
+#fbm .row{display:flex;gap:8px;justify-content:flex-end;position:sticky;bottom:-18px;background:inherit;padding:8px 0;margin-bottom:-8px}   /* Send stays in sight on a low screen */
 #fbm button{font:15px Lexend,sans-serif;padding:8px 16px;border-radius:8px;border:1px solid #888;background:#f3f3f3;cursor:pointer}
 #fbm button.go{background:#1F5FA8;color:#fff;border-color:#1F5FA8}
 #fbm .msg{font-size:14px;color:#2E7D32;min-height:18px;margin-top:6px}#fbm .msg.err{color:#B3261E}

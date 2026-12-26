@@ -90,7 +90,7 @@
     function bigClose() { if (big) big.hidden = true; }
     // the keys go to the big view while it is open (not to the player's own keys behind it)
     addEventListener('keydown', e => {
-      if (!big || big.hidden) return;
+      if (!big || big.hidden || document.querySelector('#fbm.open')) return;   // the Feedback form is over it
       const k = e.key;
       if (k === 'Escape') bigClose(); else if (k === 'ArrowRight' || k === 'ArrowDown' || k === 'PageDown' || k === ' ') bigShow(at + 1);
       else if (k === 'ArrowLeft' || k === 'ArrowUp' || k === 'PageUp') bigShow(at - 1); else if (k !== 'Tab') return;
