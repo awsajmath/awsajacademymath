@@ -3623,7 +3623,8 @@
   // L5 (13 Dec): the rewritten Write it steps, goal and Why for a problem, from lessons/steps-write/<slug>.json
   // ({"<q>": {goal, steps[], why}}); a problem listed there uses them first, as its own source
   const WRITE = {};
-  function writeOf(q) { if (L.paper && L.paper.write && L.paper.write[q]) return Promise.resolve(L.paper.write[q]); const slug = (location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1]; if (!slug) return Promise.resolve(null);
+  function writeOf(q) { const nn = window.AwsajNewNums && window.AwsajNewNums.write && window.AwsajNewNums.write(q); if (nn) return Promise.resolve(nn);   // new numbers in the slide
+    if (L.paper && L.paper.write && L.paper.write[q]) return Promise.resolve(L.paper.write[q]); const slug = (location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1]; if (!slug) return Promise.resolve(null);
     if (!WRITE[slug]) WRITE[slug] = fetch(DIR + '../steps-write/' + slug + '.json').then(r => r.ok ? r.json() : {}).catch(() => ({}));
     return WRITE[slug].then(m => (m && m[q]) || null); }
   async function resolve(it) {
@@ -5667,6 +5668,7 @@
   function go(k) { if (S.open) { S.open.pi = -1; S.open.kn = false; if (S.open.short) shGroup(S.open, shOf(S.open, (+k || 1) - 1), false); else show(S.open, (+k || 1) - 1); } return state(); }
 
   window.AwsajSteps = {
+    forget: q => { ['words', 'inv', 'skipped', 'rebuilt', 'picBad', 'bars', 'facts', 'unfitWhy'].forEach(k => { if (S[k] && typeof S[k] === 'object') delete S[k][q]; }); },   // the problem has new numbers (newnums.js)
     open: (q, o) => open(q, o), next, back, startOver, close: () => close(), state, go, goAt,
     _ask: askOf, _askMask: askMask, _col: colPic, _picTexts: picTexts, _fitQ: fitQ, _showPre: () => { if (S.open && S.open.pi >= 0) showPre(S.open); },
     _know: () => { const st = S.open; if (st && st.pre && window.AwsajCPA) showKnow(st); },   // cpa.js: the Know it chip   // cpa.js: a stage chip inside the Steps
