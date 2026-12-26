@@ -35,9 +35,11 @@
   const slides = [...document.querySelectorAll('#stage section')];
 
   /* ---------- marks (the same CSS on the page and inside each sheet page's frame) ---------- */
+  // the answer is showing here: the digits show in their boxes, and a decimal box fills in its one point and puts the spare rings away (0.009 never reads 0 0 0 9)
+  const DOTS = ':is(.wcell.wshow,:is(section,.wcell,.acell,.ccell,.ecell,li,.ypi)[data-mg-rev="1"],.ylist.ans li:not(:has(.stephide)),.acell:not(:has(.stephide)),.ccell:has(.aval):not(:has(.stephide)),section:has(>.answer:not([hidden])))';
   const MARK_CSS = `.mg-host{position:relative!important}
 .mg-a{position:absolute;left:0;top:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;font-family:Andika,'Comic Sans MS',sans-serif;font-weight:700;color:${ANS};white-space:nowrap;pointer-events:none;line-height:1;z-index:3;overflow:visible}
-[data-mg-red] .mg-a{color:#c62828}:is(section,.wcell,.acell,.ccell,.ecell,li)[data-mg-rev="1"] .jbox .kd.ans{visibility:visible}#stage .ansoff .jbox .kd.ans{visibility:hidden}#stage .ansoff .jbox>.jp.ans::after{background:#fff;border-color:#333}#stage .ansoff aw-why{--why:hidden}.answer .lpoff{display:none}[data-mg-red] svg [data-mg="txt"]{fill:#c62828}
+[data-mg-red] .mg-a{color:#c62828}:is(section,.wcell,.acell,.ccell,.ecell,li)[data-mg-rev="1"] .jbox .kd.ans{visibility:visible}#stage .ansoff .jbox .kd.ans{visibility:hidden}${DOTS} .jbox .kd.ans{visibility:visible}${DOTS} .jbox>.jp.ans::after{background:#c62828;border-color:#c62828}${DOTS} .jbox>.jp:not(.ans)::after{visibility:hidden}#stage .ansoff .jbox>.jp.ans::after{background:#fff;border-color:#333}#stage .ansoff .jbox>.jp::after{visibility:visible}#stage .ansoff aw-why{--why:hidden}.answer .lpoff{display:none}[data-mg-red] svg [data-mg="txt"]{fill:#c62828}
 .mg-a.inl{position:static;display:inline-block;margin-left:.25em;font-size:1em}
 .mg-a.blank{background:rgba(255,255,255,.85);border-radius:4px}
 .mg-circ{position:relative!important}

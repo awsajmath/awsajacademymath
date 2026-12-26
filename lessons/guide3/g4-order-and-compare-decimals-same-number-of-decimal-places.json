@@ -178,7 +178,7 @@
    "ask": "What is your answer?",
    "look_for": {
     "right": "<. =. >.",
-    "mistake": "0.63 &gt; 0.7 because 63 &gt; 7."
+    "mistake": "0.63 > 0.7 because 63 > 7."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "What is your answer?",
    "look_for": {
     "right": "<. >. <.",
-    "mistake": "208 &lt; 1.198 because 9 &gt; 0."
+    "mistake": "208 < 1.198 because 9 > 0."
    }
   },
   {

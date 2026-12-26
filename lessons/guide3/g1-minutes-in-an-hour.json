@@ -222,7 +222,7 @@
    "say": "Which is less: half an hour or 40 minutes? Write the sign.",
    "ask": "How many minutes are in half an hour?",
    "look_for": {
-    "right": "&lt;",
+    "right": "<",
     "mistake": "Compares without changing half an hour to 30 minutes."
    }
   },
