@@ -69,6 +69,7 @@ function look() {   // runs in the page
   const b = await chromium.launch(), bad = [], small = []; let i = 0, qs = 0;
   await Promise.all([0, 1].map(async () => {
     const c = await b.newContext({ viewport: { width: 1366, height: 768 }, reducedMotion: 'reduce', serviceWorkers: 'block' });
+    await c.addInitScript(() => Object.defineProperty(navigator, 'webdriver', { get: () => false }));   // the player as teachers see it: in a test browser it opens its old look
     while (i < L.length) {
       const f = L[i++], p = await c.newPage(), errs = []; p.on('pageerror', e => errs.push(e.message));
       try {
