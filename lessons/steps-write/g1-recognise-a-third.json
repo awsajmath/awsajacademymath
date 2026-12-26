@@ -493,6 +493,6 @@
    "Move the colors to find new ways."
   ],
   "answer": "Move the colors to find new ways. There are 6 ways. Each bar has 1 white part.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M65 4h170v70h-170z", "r"], ["paint", "M235 4h170v70h-170z", "b"], ["paint", "M65 90h170v70h-170z", "r"], ["paint", "M405 90h170v70h-170z", "b"], ["paint", "M65 176h170v70h-170z", "b"], ["paint", "M405 176h170v70h-170z", "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["t", 151.8, 39.1, "1", "k", 30], ["t", 322.2, 39.1, "2", "k", 30], ["t", 490.9, 39.1, "3", "k", 30]]}, {"k": "own", "marks": [["paint", "M65 4h170v70h-170z", "r"]]}, {"k": "own", "marks": [["paint", "M65 4h170v70h-170z", "r"], ["paint", "M235 4h170v70h-170z", "b"]]}, {"k": "own", "marks": [["paint", "M65 4h170v70h-170z", "r"], ["paint", "M235 4h170v70h-170z", "b"], ["paint", "M65 90h170v70h-170z", "r"], ["paint", "M405 90h170v70h-170z", "b"], ["paint", "M65 176h170v70h-170z", "b"], ["paint", "M405 176h170v70h-170z", "r"]]}]}
  }
 }
