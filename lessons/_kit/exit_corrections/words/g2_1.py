@@ -510,9 +510,9 @@ D['g2-years-months-and-days'] = [Q('A year has 365 days, a leap year has 366', '
     W('<', 'Thinks a month is always more', 'Saw “month”, the bigger unit, and did not count the days. There are 5 weeks.', 'Change both to days: 35 and 31.', [
         S('Count the days in 5 weeks', TB(['weeks', 1, 2, 3, 4, 5], ['days', 7, 14, 21, 28, 35], hi=[(1, 5)]), '“7, 14, 21, 28, **35** days.”'), S('Compare with a month', LB(('5 weeks', 35, 'b', '35 days'), ('1 month', 31, 'y', '31 days')), '“The longest month has 31 days.”'),
         S('Write the sign', E('35 ((>)) 31'), '“35 is more than 31. 5 weeks is **more**.”')], ('Write <, > or =.  13 months ? 1 year', '>', '<'), use='a calendar'),
-    W('=', 'Thinks 5 weeks is 1 month', 'Thinks a month is 5 weeks. A calendar page can have 5 rows, but not every row is a full week.', 'A month is 4 weeks and a few days.', [
+    W('=', 'Thinks 5 weeks is 1 month', 'Thinks a month is 5 weeks. A calendar page can have 5 rows, but not every row is a full week.', 'Most months are 4 weeks and a few days.', [
         S('Show 4 weeks', BM([(7, '7'), (7, '7'), (7, '7'), (7, '7')], top='4 weeks = 28 days'), '“7, 14, 21, 28. A month is 28 to 31 days.”'), S('Compare with 5 weeks', LB(('5 weeks', 35, 'b', '35 days'), ('1 month', 31, 'y', '31 days')), '“5 full weeks is **35 days**. No month is so long.”'),
-        S('Write the sign', E('35 ((>)) 31'), '“35 is more than 31. 5 weeks is **more** than 1 month.”')], ('Write <, > or =.  6 weeks ? 1 month', '>', '='), use='a calendar')], short='5 weeks ? 1 month')]
+        S('Write the sign', E('35 ((>)) 31'), '“35 is more than 31. 5 weeks is **more** than 1 month.”')], ('Write <, > or =.  10 weeks ? 2 months', '>', '='), use='a calendar')], short='5 weeks ? 1 month')]
 
 _c40 = '3 days = ? hours'
 _t40 = TB(['1 day', '2 days', '3 days', '4 days'], [24, 48, 72, 96], h=1, hi=[(1, 3)])

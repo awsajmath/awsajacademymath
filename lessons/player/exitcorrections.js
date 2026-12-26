@@ -58,11 +58,11 @@
   function line(p) {
     // to scale, but a short jump gets at least a quarter of the line, so its numbers do not touch
     const all = p.j.flatMap(a => [a[0], a[1]]), pts = [...new Set(all)].sort((a, b) => a - b), len = pts.at(-1) - pts[0], w = pts.slice(1).map((v, i) => Math.max(.26, (v - pts[i]) / len)), sum = w.reduce((a, b) => a + b, 0);
-    const at = v => 34 + w.slice(0, pts.indexOf(v)).reduce((a, b) => a + b, 0) / sum * 232; let s = `<path d="M6 92H294" stroke="${INK}" stroke-width="3"/>`;
+    const pad = Math.max(0, Math.max(...[pts[0], pts.at(-1)].map(v => v.toLocaleString('en-US').length)) * 6.6 - 30), at = v => 34 + pad + w.slice(0, pts.indexOf(v)).reduce((a, b) => a + b, 0) / sum * 232; let s = `<path d="M${6 + pad} 92H${294 + pad}" stroke="${INK}" stroke-width="3"/>`;
     p.j.forEach(([a, b, w]) => { const x = at(a), y = at(b), m = (x + y) / 2, h = 46, d = Math.sign(y - x);
       s += `<path d="M${x} 88Q${m} ${88 - h * 1.5} ${y - d * 5} 78" fill="none" stroke="${BD}" stroke-width="3.5"/><path d="M${y} 90L${y - d * 13} 80L${y - d * 1} 73Z" fill="${BD}"/>` + T(m, 36, w, 23, ANS); });
     pts.forEach(v => { s += `<path d="M${at(v)} 85V99" stroke="${INK}" stroke-width="3"/>` + T(at(v), 122, v.toLocaleString('en-US'), 22, v === p.end ? ANS : INK); });
-    return svg(300, 128, s);
+    return svg(300 + 2 * pad, 128, s);
   }
   // ten frames: a blue counters, b yellow ones, num = count the empty boxes
   function frames(p) {
@@ -94,7 +94,7 @@
     return ({ b2: two, c: column, l: line, f: frames, r: bar, v: chart, e: words })[p.k](p); };
 
   /* ---------------------------------------------------------------- the styles (screen and printed page) */
-  const E = `.tm-w{color:${ANS};font-weight:800}.tm-e{font:700 34px/1.5 Andika,Lexend,sans-serif;text-align:center;white-space:nowrap}.tm-e i{font-style:normal;display:inline-block;min-width:1.35em;border:4px solid ${RED};border-radius:1em;padding:0 .18em;line-height:1.25;background:#FFF1C9;text-align:center}.tm-f{display:inline-flex;flex-direction:column;vertical-align:middle;font-size:.84em;line-height:1.08;text-align:center;margin:0 .08em}.tm-f>span+span{border-top:.09em solid currentColor}`;
+  const E = `.tm-w{color:${ANS};font-weight:800}.tm-e{font:700 34px/1.5 Andika,Lexend,sans-serif;text-align:center;white-space:nowrap}.tm-e i{font-style:normal;display:inline-block;min-width:1.35em;border:4px solid ${RED};border-radius:1em;padding:0 .18em;line-height:1.25;background:#FFF1C9;text-align:center}.tm-fw{white-space:nowrap}.tm-f{display:inline-flex;flex-direction:column;vertical-align:middle;font-size:.84em;line-height:1.08;text-align:center;margin:0 .08em}.tm-f>span+span{border-top:.09em solid currentColor}`;
   const CSS = E + `
 #tmPage{position:fixed;inset:0;z-index:100000;display:grid;place-items:center;background:rgba(20,16,12,.5);padding:14px 20px 20px 14px;box-sizing:border-box;font:500 18px/1.35 Lexend,sans-serif;color:${INK}}
 #tmPage[hidden]{display:none}#tmPage *{box-sizing:border-box}
@@ -107,7 +107,7 @@
 #tmPage .tm-l{padding:12px 14px;border-right:2px solid ${INK};display:flex;flex-direction:column;gap:9px;overflow:auto}
 #tmPage .tm-k{font:700 13px/1.2 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:#3B322A}
 #tmPage .tm-t{display:flex;align-items:center;gap:12px;width:100%;min-height:62px;padding:7px 13px;background:#fff;border:2px solid ${INK};border-radius:13px;font:600 16px/1.25 Lexend,sans-serif;color:${INK};text-align:left;cursor:pointer}
-#tmPage .tm-t b{flex:none;min-width:58px;font:700 36px/1 Andika,sans-serif;color:${RED}}#tmPage .tm-t b.m{font-size:27px}#tmPage .tm-t b.s{font-size:21px}#tmPage .tm-t b.xs{flex:0 1 auto;font-size:17px;line-height:1.15}
+#tmPage .tm-t b{flex:none;min-width:58px;font:700 36px/1 Andika,sans-serif;color:${RED}}#tmPage .tm-t b.m{font-size:27px}#tmPage .tm-t b.s{font-size:21px}#tmPage .tm-t b.xs{flex:0 0 auto;max-width:52%;overflow-wrap:break-word;font-size:16px;line-height:1.15}#tmPage .tm-t span{min-width:0}
 #tmPage .tm-t.g b{color:#2E7D32}#tmPage .tm-t.o b{color:${INK}}#tmPage .tm-t[aria-pressed=true]{background:${YE};box-shadow:4px 4px 0 ${INK}}
 #tmPage button:focus-visible{outline:4px solid #1565C0;outline-offset:2px}
 #tmPage .tm-n{margin-top:auto;padding-top:6px;font-size:16px}
@@ -143,7 +143,7 @@ h1{margin:0;font:800 19pt Archivo,Lexend,sans-serif}.sub{margin:1mm 0 3mm;font-s
     return asked || (asked = fetch(SITE + 'exit-corrections/' + g + '.json').then(r => (r.ok ? r.json() : {})).then(j => (D = j[slug] || null)).then(d => d && !window.AwsajExitPics ? new Promise(ok => { const c = document.createElement('script'); c.src = SITE + 'player/exitpics.js'; c.onload = c.onerror = () => ok(d); document.head.appendChild(c); }) : d).catch(() => { asked = null; return null; }));
   }
   const list = () => D.flatMap((q, qi) => q.wrong.map(w => ({ ...w, q, qi })));
-  const size = w => (w.length > 12 ? 's xs' : w.length > 7 ? 's' : w.length > 3 ? 'm' : '');
+  const size = w => (/^\d+\/\d+$/.test(w) ? 'm' : w.length > 12 ? 's xs' : w.length > 7 ? 's' : w.length > 3 ? 'm' : '');
   const said = q => `<b>${et(q.q)}</b>`;
   const right = () => D.map(q => q.a).join(' and ');
   const FEW = '<b>Many students?</b> Whole class first.<br><b>A few?</b> Small group in You Do.';
@@ -154,7 +154,7 @@ h1{margin:0;font:800 19pt Archivo,Lexend,sans-serif}.sub{margin:1mm 0 3mm;font-s
   }
   // Tim, 26 Dec: good error analysis even when no student wrote it
   const DID = /^([A-Z][a-z]+ed|Drew|Put|Took|Said|Gave|Went|Made|Left|Wrote|Chose|Cut|Kept|Built|Got|Held|Hid|Did|Swam|Stood|Split|Used) /;   // 'Picked the ball': someone picked the ball
-  const ask = w => `<div class="tm-ask"><b>Ask the class:</b> “Someone ${DID.test(w.w) ? `<b class="tm-r">${et(w.w[0].toLowerCase() + w.w.slice(1))}</b>` : `wrote <b class="tm-r">${et(w.w)}</b>`}. Why is it wrong?” <small>Good to do even if no student did.</small></div>`;
+  const ask = w => `<div class="tm-ask"><b>Ask the class:</b> “Someone ${DID.test(w.w) ? `<b class="tm-r">${et(w.w[0].toLowerCase() + w.w.slice(1))}</b>` : `wrote <b class="tm-r">${et(w.w)}</b>`}. ${/^Right, not/.test(w.name) ? 'Is it finished?' : /wrong reason/.test(w.name) ? 'What is wrong with the reason?' : 'Why is it wrong?'}” <small>Good to do even if no student did.</small></div>`;
   const check = w => `<div class="tm-ck"><span class="tm-k">Then check</span><b class="${w.check.q.length > 16 ? 's' : ''}">${md(w.check.q)} <span class="tm-w">${md(w.check.a)}</span></b><span><b>${md(w.check.a)}:</b> ready for the next lesson.<br><b>${et(w.check.same)}:</b> same mistake. Do the 3 steps again.</span></div>`;
   function main(all) {
     const w = all[pick];
@@ -175,8 +175,8 @@ h1{margin:0;font:800 19pt Archivo,Lexend,sans-serif}.sub{margin:1mm 0 3mm;font-s
   function paper() {
     const all = list(), many = D.length > 1, h = document.querySelector('#aphdr .ttl b'), t = (h && h.textContent.trim()) || document.title;
     return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Exit ticket corrections ${esc(t)}</title><link rel="stylesheet" href="${esc(SITE)}../home/fonts.css"><style>${['lexend', 'andika'].flatMap(n => [400, 700].map(w => `@font-face{font-family:${n[0].toUpperCase() + n.slice(1)};src:url('${SITE}player/fonts/${n}-${w}.woff') format('woff');font-weight:${w}}`)).join('')}${PRINT}</style></head><body style="--ph:${all.length > 3 ? 20 : 28}mm"><h1>Exit ticket corrections</h1><p class="sub">${esc(t)} · ${D.map(said).join(' · ')}</p>
-      <div class="r k"><span>They wrote</span><span>What it means</span><span>5-minute reteach</span><span>Then check</span></div>${all.map((w, i) => `<div class="r"><div class="w ${size(w.w)}"><span class="c">${i + 1}</span>${et(w.w)}</div><div>${many ? `<b>${et(w.q.short || w.q.q)}</b><br>` : ''}${md(w.means)}</div><div><b>${et(w.short)}</b><div class="p">${pic(w.steps[w.show == null ? 1 : w.show].p)}</div></div><div class="t ${w.check.q.length > 16 ? 's' : ''}">${md(w.check.q)} <span class="tm-w">${md(w.check.a)}</span><small>Same mistake: ${et(w.check.same)}</small></div></div>`).join('')}
-      <div class="r g"><div class="w ${size(right())}"><span class="c">✓</span>${et(right())}</div><div><b>Ready.</b> Go on to the next lesson${next ? ': ' + esc(next) : ''}.</div></div><p class="ft"><b>Many students?</b> Reteach the whole class first. &nbsp; <b>A few?</b> Teach them in a small group during You Do.<br><b>No one wrote it?</b> Still ask: “Someone wrote this answer. Why is it wrong?” Finding the mistake is good practice for everyone.</p><script>(document.fonts ? document.fonts.ready : Promise.resolve()).then(function () { var b = document.body, h = parseFloat(b.style.getPropertyValue('--ph')); while (b.offsetHeight > 188 * 96 / 25.4 && h > 10) b.style.setProperty('--ph', (h -= 1) + 'mm'); document.documentElement.dataset.fit = h; });<\/script></body></html>`;
+      <div class="r k"><span>They wrote</span><span>What it means</span><span>5-minute reteach</span><span>Then check</span></div>${all.map((w, i) => `<div class="r"><div class="w ${size(w.w)}"><span class="c">${i + 1}</span><span>${et(w.w)}</span></div><div>${many ? `<b>${et(w.q.short || w.q.q)}</b><br>` : ''}${md(w.means)}</div><div><b>${et(w.short)}</b><div class="p">${pic(w.steps[w.show == null ? 1 : w.show].p)}</div></div><div class="t ${w.check.q.length > 16 ? 's' : ''}">${md(w.check.q)} <span class="tm-w">${md(w.check.a)}</span><small>Same mistake: ${et(w.check.same)}</small></div></div>`).join('')}
+      <div class="r g"><div class="w ${size(right())}"><span class="c">✓</span><span>${et(right())}</span></div><div><b>Ready.</b> Go on to the next lesson${next ? ': ' + esc(next) : ''}.</div></div><p class="ft"><b>Many students?</b> Reteach the whole class first. &nbsp; <b>A few?</b> Teach them in a small group during You Do.<br><b>No one wrote it?</b> Still ask: “Someone wrote this answer. Why is it wrong?” Finding the mistake is good practice for everyone.</p><script>(document.fonts ? document.fonts.ready : Promise.resolve()).then(function () { var b = document.body, h = parseFloat(b.style.getPropertyValue('--ph')); while (b.offsetHeight > 188 * 96 / 25.4 && h > 10) b.style.setProperty('--ph', (h -= 1) + 'mm'); document.documentElement.dataset.fit = h; });<\/script></body></html>`;
   }
   function print() {
     let f = document.getElementById('tmPrint'); if (f) f.remove();
