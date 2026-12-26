@@ -56,6 +56,10 @@ function judge(p, tool) {
   // riyals and dirhams: QR 4 and 35 dh may be said as 435 dh, and hours and minutes as minutes
   const pair = (x, y) => has(N, x * 100 + y) || has(N, x + y / 100) || has(N, x * 60 + y) || has(N, x * 12 + y) || has(N, x * 1000 + y);
   let core = key0.replace(/\([^()]*\)/g, ' ').replace(/^\s*[a-e]\)\s*/i, '').replace(/\b(?:e\.g\.|for example,?|any|such as)\b.*$/i, ' ').replace(/\s+/g, ' ').trim();
+  // where a mark stands ("40: the 4th mark after 0", "61: 1 mark after 60") is a tip for the teacher, and "The next 2 numbers are" counts them
+  core = core.replace(/(?:the )?\d+(?:st|nd|rd|th) mark(?: (?:after|before) \d+)?|\b\d+ marks? (?:after|before) \d+/gi, ' ').replace(/\b(next|last|first|missing) \d (numbers|times|terms)\b/gi, '$1 $2').replace(/(\d tens?(?: and)?) 0 ones/g, '$1').replace(/\s+/g, ' ').trim();
+  // half past 10 is 10:30
+  { const h = core.match(/^half past (\d+); \1:30\.?$/i); if (h) core = 'half past ' + h[1]; }
   // the jumps on the way ("−20 to 508 · −40 to 468 · 468"): the answer is the last number
   if (/^(?:[+−]\d[\d,]* to \d[\d,]* · )+\d[\d,]*$/.test(core)) core = core.split(' · ').pop();
   // "33. 7 + 6 = 13: write 3 ones ...": the answer is said first, the rest explains it
@@ -93,10 +97,13 @@ function judge(p, tool) {
   const range = key0.match(/accept(?:s|ed)?[^\d]*([\d,.]*\d) ?(?:to|−|-) ?([\d,.]*\d)/i);
   if (range && E.some(x => x >= asked(range[1])[0] && x <= asked(range[2])[0])) return { is: 'fits', why: '' };
   const units = /\b(?:kg|g|km|m|cm|mm|L|mL)\b/.test(core), hasU = x => has(N, x) || (units && [10, 100, 1000].some(u => has(N, x * u) || has(N, x / u)));
-  const sign = [...core.matchAll(/((?:\d+ )?\d+\/\d+|\d[\d,]*(?:\.\d+)?)\s*(?:kg|g|km|m|cm|mm|L|mL|dh)?\s*([<>])\s*((?:\d+ )?\d+\/\d+|\d[\d,]*(?:\.\d+)?)/g)];
+  const EX = '((?:\\d+ )?\\d+/\\d+|\\d[\\d,]*(?:\\.\\d+)?(?: [+−×÷] \\d[\\d,]*(?:\\.\\d+)?)*)', sign = [...core.matchAll(new RegExp(EX + '\\s*(?:kg|g|km|m|cm|mm|L|mL|dh)?\\s*([<>])\\s*' + EX, 'g'))];
+  // "3 + 6 > 7 + 1" may be compared as 9 > 8
+  const worth = t => { const q = t.replace(/,/g, '').split(/ ([+−×÷]) /), o = [+q[0]]; for (let i = 1; i < q.length; i += 2) { const n = +q[i + 1]; if (q[i] === '×') o[o.length - 1] *= n; else if (q[i] === '÷') o[o.length - 1] /= n; else o.push(q[i] === '+' ? n : -n); } return o.reduce((x, y) => x + y, 0); };
+  const hasX = t => (/ [+−×÷] /.test(t) ? has(N, worth(t)) || asked(t).every(x => has(N, x)) : hasU(asked(t)[0]));
   let need = sums.length ? sums : asked(core), fresh = need.filter(x => !has(given, x)); if (fresh.length) need = fresh;
   if (sign.length && !sums.length) {
-    const w = sign.filter(m => !(hasU(asked(m[1])[0]) && hasU(asked(m[3])[0])));
+    const w = sign.filter(m => !(hasX(m[1]) && hasX(m[3])));
     if (w.length) return { is: 'off', why: 'never compares ' + w.map(m => m[1] + ' and ' + m[3]).join(' · ') };
     return /[<>]|greater|less|more|fewer|smaller|bigger|longer|shorter|heavier|lighter|least|most/i.test(ends) ? { is: 'fits', why: '' } : { is: 'read', why: 'does not compare at the end' };
   }

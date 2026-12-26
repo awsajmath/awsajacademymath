@@ -965,6 +965,8 @@
     const t = planText(p).replace(/ (?:shared by|shared between) /g, ' ÷ ').replace(/ groups? of /g, ' × '), key = x => (x.match(/[+−×÷]/g) || []).sort().join('') + numsIn(x).sort((a, b) => a - b).join('|'), tight = x => x.replace(/[\s,]/g, '');
     return tight(t).includes(tight(o.x)) || (t.match(new RegExp(PX, 'g')) || []).some(m => key(m) === key(o.x));
   };
+  // the tool's own plan already ends on the last sum of the parts: they are only steps on its way
+  const planEnds = (p, o) => { const t = planText({ steps: p.steps.slice(-1) }).replace(/[\s,]/g, ''); return o.v.length === 1 && t.includes('=' + String(o.v[0])) && !t.includes(o.x.replace(/[\s,]/g, '')); };
   // a part in fractions ends in a fraction (or a whole number), not in "2.916667"
   const planForm = (p, o) => { if (/Then ÷ 1:|\b1 tens in\b/.test(planText(p))) return false; if (!/\//.test(o.x + o.a) || /\.\d/.test(o.x + o.a) || /÷/.test(o.x)) return true; let e = ''; try { e = p.eq ? p.eq(true) || '' : ''; } catch (x) { return true; } return !/\d\.\d/.test(planText({ steps: [], eq: () => e })); };
   // is the answer the tool's own plan ends with ("13 − 9 = 4": the 4) in one of the parts?
@@ -1039,7 +1041,8 @@
     const words = textOf(el, false, true), work = probWork(el), L = partList(words, work);
     // the parts written by hand for this problem (ownparts.js)
     const mine = window.AwsajOwnParts && window.AwsajOwnParts.of(probKey(), ctx.def.key, work, words); if (mine) { const r = fitParts(ctx, null, mine); if (r) return r; }
-    if (L) { const r = fitParts(ctx, own, L); if (r) return r; }
+    // (the counting tools read the whole slide, so they are asked once more with each part's own words only)
+    if (L) { const r = fitParts(ctx, own, L) || fitParts(ctx, own, L.map(o => Object.assign({}, o, { pw: 1 }))); if (r) return r; }
     // a Mastery Practice story this tool cannot read ("Hamad walks 2/5 km each day for 3 days"): it works through the problem's
     // own sum (2/5 × 3 =) and ends with the story's answer and unit (mastery.js sum)
     // (also when its own plan never says the answer: "39/10 = 9 3/10 is false", but not what 39/10 is)
@@ -1051,6 +1054,8 @@
     const Q = { g: String(grade() || '').toLowerCase(), k: ctx.def.key, c: ctx.loaded, W: tidy(words), X: tidy(picWords(el)), K: tidy(work) };
     // first the words; then the words with the picture's own writing, when that has a fraction or a decimal
     for (const q of [Q].concat(Q.X !== Q.W && /\d\/|\/\d|\d\.\d/.test(Q.X) ? [Object.assign({}, Q, { W: Q.X })] : [])) for (const R of window.AwsajProbParts.rules(q)) { if (own && R.length < 2 && !(R[0].claim && (q.W.match(/\b(?:True|Yes)\b/g) || []).length === 1 && !planHas(own, R[0]))) continue; const r = fitParts(ctx, own, R, q.W); if (r) return r; }
+    // the parts read from the answer key too (keyparts.js), when the tool's own plan leaves out a number of the answer
+    if (window.AwsajKeyParts && !(own && Q.K && planHas(own, { n: numsIn(Q.K.replace(/\([^()]*\)/g, ' ')), v: [] }))) for (const R of window.AwsajKeyParts(Q)) { if (own && (R[0].one ? planHas(own, { n: [], v: R[0].v }) : !R[0].line && !R[0].must && planEnds(own, R[R.length - 1]))) continue; const r = fitParts(ctx, R[0].line || R[0].one || R[0].must ? null : own, R, Q.W); if (r) return r; }
     return null;
   }
   // the words with each piece of a picture's writing apart; a fraction drawn in the picture (a line with a number over and under it) is
@@ -1087,7 +1092,9 @@
       const e = document.createElement('div'); e.innerHTML = `<div class="prompt">${esc(o.lead)}</div><div class="frame">${markFr(o.t)}</div><div class="answer">Answer: ${markFr(o.a)}</div>`; if (o.pw) e.dataset.pw = '1'; o.el = o.slide ? probEl() : e;
       const B = o.n.concat(o.v), swap = v => { const i = A.findIndex(a => near(a, v)); return i >= 0 && B[i] != null ? B[i] : v; };
       const as = o.n.length === L[j].n.length ? JSON.parse(JSON.stringify(raw, (k, v) => typeof v === 'number' ? swap(v) : v)) : raw;
-      const r = [...(o.set || []).map(c => Object.assign({ k: ctx.key }, c))].concat(o.only ? [] : ctx.def.key === 'numberline' && o !== L[j] ? [{ k: ctx.key }, as, raw] : [as, raw, { k: ctx.key }]).map(c => () => planIn(ctx, o, c)).reduce((a, g) => { if (a) return a; const x = g(); return x && planHas(x.p, o) && (o.own || planTrue(x.p)) && planForm(x.p, o) && planShows(x.p, o) ? x : null; }, null);
+      let r = [...(o.set || []).map(c => Object.assign({ k: ctx.key }, c))].concat(o.only ? [] : ctx.def.key === 'numberline' && o !== L[j] ? [{ k: ctx.key }, as, raw] : [as, raw, { k: ctx.key }]).map(c => () => planIn(ctx, o, c)).reduce((a, g) => { if (a) return a; const x = g(); return x && planHas(x.p, o) && (o.own || planTrue(x.p)) && planForm(x.p, o) && planShows(x.p, o) ? x : null; }, null);
+      // no set-up of the slide fits this part: one made from its own sum (keyparts.js)
+      if (!r && !o.slide && window.AwsajPartSets) for (const c of window.AwsajPartSets(ctx.def.key, o)) { const x = planIn(ctx, o, Object.assign({ k: ctx.key }, c)); if (x && planHas(x.p, o) && planTrue(x.p) && planForm(x.p, o)) { r = x; break; } }
       if (!r) return null;
       o.c = r.c;
     }

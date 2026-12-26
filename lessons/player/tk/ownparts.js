@@ -3,6 +3,7 @@
    and its own last line. As with probparts.js, a part shows only when the tool's words have every number of it.
    'lesson|problem': { key: the start of the answer key (a changed problem no longer uses its parts), tools: { tool or '*': [part] } }
    A part: sum('27 − 21', closing line, set-ups to try first)  or  read(what it asks, its answer, numbers it says, closing line, set-ups)
+   One file for each grade holds the older tools: tk/own/pk.js, k.js, g1.js to g5.js (tools.js loads only the lesson's grade).
    The tool check (lessons/_kit/tool_check.js) plays them all. Test: tests/ownparts_test.js */
 (function () {
   'use strict';
@@ -90,5 +91,5 @@
     'k-understand-20|ido-1': { key: '10 is 1 ten and 0 ones', tools: { '*': [read('How many?', '10', [10], '10 is *1* ten and *0* ones.', [{ count: 10, frames: 1 }, { tens: 1, ones: 0 }]), read('How many?', '20', [20], '20 is *2* tens. 20 is *20* ones in all.', [{ count: 20, frames: 2 }, { count: 10, count2: 10, frames: 2 }, { tens: 2, ones: 0 }])] } },
   };
   const SLUG = (location.pathname.match(/\/lessons\/([^/]+)\/(?:index\.html)?$/) || [])[1] || '', flat = t => String(t || '').replace(/−|–/g, '-').replace(/\s+/g, '');
-  window.AwsajOwnParts = { all: P, of: (q, tool, key, words) => { const e = P[SLUG + '|' + q], L = e && (e.key ? flat(key).includes(flat(e.key)) : flat(words).includes(flat(e.ask))) ? e.tools[tool] || e.tools['*'] : null; return L ? L.map(o => Object.assign({}, o)) : null; } };
+  window.AwsajOwnParts = { all: P, make: { sum, left, read, slide, pair, round, bars, circles }, add: T => Object.assign(P, T), of: (q, tool, key, words) => { const e = P[SLUG + '|' + q], L = e && (e.key ? flat(key).includes(flat(e.key)) : flat(words).includes(flat(e.ask))) ? e.tools[tool] || e.tools['*'] : null; return L ? L.map(o => Object.assign({}, o)) : null; } };
 }());
