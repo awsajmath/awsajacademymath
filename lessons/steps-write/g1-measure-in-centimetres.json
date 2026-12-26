@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 8, "6": "We counted 5 sides. What number comes next?"},
   "goal": "We find: how many sides the hexagon has.",
   "steps": [
    "Put a finger on one side. Mark the start.",
@@ -48,6 +49,7 @@
   "answer": "15 − 7 = 8."
  },
  "warm-2": {
+  "asks": {"n": 9, "5": "5 tens is 50. What is one more?"},
   "goal": "We find: 5 tens and 7 ones = ?",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40, 50.",
@@ -63,6 +65,7 @@
   "answer": "5 tens and 7 ones is 57."
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "How many cubes are under the marker?"},
   "goal": "We find: how many cubes long the marker is.",
   "steps": [
    "The cubes start at one end of the marker. There are no gaps.",
@@ -159,6 +162,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Start at cube 2. Which 5 cubes do we count?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Start at cube 2.",
@@ -177,6 +181,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["My line starts at cube 2 and ends at cube ?."]}]]], "write": [[{"k": "own", "marks": [["ring", 72.8, 65.8, 62.1, 60.4]]}, {"k": "eq", "rows": ["My line starts at cube 2 and ends at cube ?."]}], [{"k": "own", "marks": [["t", 103, 37.4, "1", "k", 30], ["t", 165.1, 37.4, "2", "k", 30], ["t", 227.2, 37.4, "3", "k", 30], ["t", 289.4, 37.4, "4", "k", 30], ["t", 351.5, 37.4, "5", "k", 30]]}, {"k": "eq", "rows": ["My line starts at cube 2 and ends at cube ?."]}], [{"k": "own", "marks": [["line", 72, 36, 382, 36, "r"], ["line", 72, 23, 72, 49, "r"], ["line", 382, 23, 382, 49, "r"]]}, {"k": "eq", "rows": ["My line starts at cube 2 and ends at cube ?."]}], [{"k": "own", "marks": [["line", 72, 36, 382, 36, "r"], ["line", 72, 23, 72, 49, "r"], ["line", 382, 23, 382, 49, "r"], ["line", 196, 178, 506, 178, "b"], ["line", 196, 165, 196, 191, "b"], ["line", 506, 165, 506, 191, "b"]]}, {"k": "eq", "rows": ["My line starts at cube 2 and ends at cube 6.", "My line starts at cube 4 and ends at cube 8."]}]]}
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which cubes do we count?"},
   "goal": "We find: how many cubes long the line is.",
   "steps": [
    "The line does not start at the first cube.",
@@ -210,6 +215,7 @@
   "answer": "The missing number is 5."
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Does the arrow show how tall or how long?"},
   "goal": "We decide: is it the length or the height?",
   "steps": [
    "The arrow starts at the bottom.",
@@ -267,6 +273,7 @@
   }
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "Where do we stop counting?"},
   "goal": "We find: how tall the tower is.",
   "steps": [
    "Start at the bottom, on the table.",
@@ -332,6 +339,7 @@
   "box": ["7"]
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Where does the line stop?"},
   "goal": "We find: where to stop for a line 5 cubes long.",
   "steps": [
    "Start at the dot.",
@@ -435,6 +443,7 @@
   "box": ["6"]
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "The line is 7 cubes long. Where does it stop?"},
   "goal": "We find: where to stop for a line 7 cubes long.",
   "steps": [
    "Start at the dot.",
@@ -536,6 +545,7 @@
   "box": ["5"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "Which lengths are between 5 and 9 cubes?"},
   "goal": "We find: a line longer than 5 cubes and shorter than 9 cubes.",
   "steps": [
    "Longer than 5 cubes: go past the end of cube 5.",
@@ -590,6 +600,7 @@
   "answer": "The glue stick is 9 cubes long."
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Where will the line stop?"},
   "goal": "We find: where to stop for a line 3 cubes long.",
   "steps": [
    "Start at the dot.",

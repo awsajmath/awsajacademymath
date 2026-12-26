@@ -14,6 +14,7 @@
   "answer": "0.7 = 7 tenths."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which is greater: 6 ones or 4 ones?"},
   "goal": "We find: < or > for 6.19 and 4.76.",
   "steps": [
    "Compare the ones: 6 and 4.",
@@ -29,6 +30,7 @@
   "answer": "6.19 > 4.76."
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Which number has more hundredths?"},
   "goal": "We find: the greater number, 2.31 or 2.38.",
   "steps": [
    "The ones and tenths are the same. Compare the hundredths: 1 and 8.",
@@ -44,6 +46,7 @@
   "answer": "2.38 is the greater number."
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Which number has the fewest tens?"},
   "goal": "We find: the smallest number, 257, 252, 207 or 527.",
   "steps": [
    "Compare the hundreds: 2, 2, 2 and 5.",
@@ -76,6 +79,7 @@
   "note": "Some numbers are only in the card picture or choice chips."
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "Look at the tenths: 6, 4 and 6. Which number is smallest?"},
   "goal": "We find: 4.6, 4.46, 6.4 and 4.64 in order, smallest first.",
   "steps": [
    "Line up the digits. Write 0 in each empty hundredths place.",
@@ -145,6 +149,7 @@
   "note": "Some numbers are only in the card picture or choice chips."
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "3.65 and 3.56 have the same ones. What do we compare next?"},
   "goal": "We find: 3.65, 6.53, 3.56 and 5.63 in order, smallest first.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -163,6 +168,7 @@
   "keep": [-1, -1, -1, -1]
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "0.82 and 0.80 have the same tenths. What do we compare next?"},
   "goal": "We find: 0.82, 0.28 and 0.8 in order, greatest first.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -211,6 +217,7 @@
   "answer": "54 ÷ 6 = 9."
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "Where are the smaller numbers on a number line?"},
   "goal": "We find: the numbers A, B, C and D in ascending order.",
   "steps": [
    "Read each letter: A 0.3, B 1.4, C 0.8, D 1.1.",
@@ -287,6 +294,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 5, "3": "What happens to the numbers from left to right?"},
   "goal": "We find: < or > between 3.2, 3.8 and 3.9, and the order.",
   "steps": [
    "3.2 and 3.8: 2 tenths is less than 8 tenths.",
@@ -303,6 +311,7 @@
   "answer": "3.2 < 3.8 < 3.9. The order is ascending."
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "The ones are the same. How many tenths has each number?"},
   "goal": "We find: the list in ascending order.",
   "steps": [
    "Ascending means smallest first.",
@@ -320,6 +329,7 @@
   "note": "The card's number list runs together in the lesson text; read with the key and guide."
  },
  "youdo-4": {
+  "asks": {"n": 5, "3": "Which numbers have 1 one and more than 5 tenths?"},
   "goal": "We find: all the numbers between 1.5 and 2.",
   "steps": [
    "Between 1.5 and 2: 1 one and more than 5 tenths.",
@@ -339,6 +349,7 @@
   "keep": [{"k": "gk", "p": [["nl", 1, 2.2, 0.1, {"j": [], "m": {"1.5": "r", "2": "r"}, "l": [1]}], ["t", "between 1.5 and 2", "k", 24]]}, {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["1", "5", " "], ["1", "0", "5"], ["1", "4", "8"]], {"names": ["1.5", "1.05", "1.48"], "pt": 0, "hl": 1}]]}, {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["2", " ", " "], ["2", "1", " "]], {"names": ["2", "2.1"], "pt": 0, "hl": 0}]]}, {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["1", "5", " "], ["1", "6", "2"], ["1", "9", " "]], {"names": ["1.5", "1.62", "1.9"], "pt": 0, "hl": 1}]]}, {"k": "gk", "p": [["nl", 1.4, 2.1, 0.1, {"j": [], "m": {"1.5": "r", "2": "r", "1.62": "b", "1.9": "b"}, "l": []}], ["opt", [["1.05", "dim"], ["1.62", "now"], ["2.1", "dim"], ["1.9", "now"], ["1.48", "dim"]], {}]]}]
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Which decimal is smallest? Which is greatest?"},
   "goal": "We find: one that works.",
   "steps": [
    "Make 3 decimals: 5.82, 2.58 and 8.25.",
@@ -356,6 +367,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?.?? < ?.?? < ?.??"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?.?? < ?.?? < ?.??"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["2.58 < 5.82 < 8.25"]}]]}
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "The tenths are 9, 4, 3. Do the numbers get greater or smaller?"},
   "goal": "We decide: is 0.9, 0.45, 0.3 in descending order?",
   "steps": [
    "0.9 has 9 tenths. 0.45 has 4 tenths. 0.3 has 3 tenths.",
@@ -371,6 +383,7 @@
   "answer": "True. 9 tenths, then 4 tenths, then 3 tenths: greatest first."
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "Which number fits between 1.25 and 1.4?"},
   "goal": "We find: a number for 1.25, ?, 1.4, 1.62 in ascending order.",
   "steps": [
    "The number must be greater than 1.25.",

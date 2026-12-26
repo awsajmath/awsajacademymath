@@ -18,6 +18,7 @@
   "keep": [{"k": "pv", "cols": "Th H T O", "rows": [["", "34"], ["× 100", ""]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "34"], ["× 100", "??__"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "34"], ["× 100", "34__"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "34"], ["× 100", "34??"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "34"], ["× 100", "3,400"]], "ring": [[1, "Th"], [1, "H"], [1, "T"], [1, "O"]]}]
  },
  "ido-0": {
+  "asks": {"n": 3, "1": "How many places do the digits move for ÷ 100?"},
   "goal": "We find: 3 ÷ 10 and 80 ÷ 100.",
   "steps": [
    "3 ÷ 10: digits move 1 place right. 3 ÷ 10 = 0.3.",
@@ -98,6 +99,7 @@
   "answer": "43.4 ÷ 100 = 0.434."
  },
  "wedo-1": {
+  "asks": {"n": 5, "3": "How many places do the digits move for ÷ 1,000?"},
   "goal": "We find: 123 ÷ 10, 123 ÷ 100 and 123 ÷ 1,000.",
   "steps": [
    "Write 123 in a place value chart.",
@@ -135,6 +137,7 @@
   "answer": "64 ÷ 10 = 6.4."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Where do the digits of 7.5 move for ÷ 100?"},
   "goal": "We find: 29 ÷ 10, 614 ÷ 1,000 and 7.5 ÷ 100.",
   "steps": [
    "29 ÷ 10: digits move 1 place right. 29 ÷ 10 = 2.9.",
@@ -236,6 +239,7 @@
   "answer": "586 ÷ 1,000 = 0.586."
  },
  "youdo-7": {
+  "asks": {"n": 5, "2": "What do 6 ones become after 2 places right?"},
   "goal": "We decide: is Dhiyab's answer correct?",
   "steps": [
    "÷ 100: every digit moves 2 places right, the 0s too.",
@@ -303,6 +307,7 @@
   "fill": ["2.04"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "What is 57 ÷ 100?"},
   "goal": "We decide: <, > or = for 5.7 ÷ 10 and 57 ÷ 100.",
   "steps": [
    "5.7 ÷ 10: digits move 1 place right. 0.57.",
@@ -334,6 +339,7 @@
   "fill": ["="]
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "What is 5,400 ÷ 100?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "64 ÷ 10: 1 place right. 6.4. True.",
@@ -427,6 +433,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 5, "2": "Is 0.6 worth 6 tenths or 6 hundredths?"},
   "goal": "We decide: what is the 6 in 5.06 worth?",
   "steps": [
    "Find the 6 in 5.06. It is in the hundredths column.",
@@ -502,6 +509,7 @@
   "fill": ["0"]
  },
  "pre-2": {
+  "asks": {"n": 4, "1": "What do 4 thousands become after 2 places right?"},
   "goal": "We find: 4,200 ÷ 100.",
   "steps": [
    "÷ 100: every digit moves 2 places to the right.",
@@ -526,6 +534,7 @@
   "fill": ["2"]
  },
  "warm-3": {
+  "asks": {"n": 4, "2": "Are the other 2 angles bigger or smaller than the right angle?"},
   "goal": "We decide: is the triangle right, acute or obtuse?",
   "steps": [
    "A triangle takes the name of its biggest angle.",

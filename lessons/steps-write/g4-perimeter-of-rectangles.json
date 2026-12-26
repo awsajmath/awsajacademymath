@@ -289,6 +289,7 @@
   "answer": "The perimeter is 20 cm."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "How many right angles make a full turn?"},
   "goal": "We find: how many degrees in a right angle.",
   "steps": [
    "A full turn is 360°.",
@@ -371,6 +372,7 @@
   "fill": ["750"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "4 cm by 2 cm: what do all 4 sides add to?"},
   "goal": "We decide: is each perimeter right?",
   "steps": [
    "5 + 3 + 5 + 3 = 16. The perimeter is 16 cm. True.",

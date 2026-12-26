@@ -15,6 +15,7 @@
   "answer": "Half of 18 = 9."
  },
  "pre-0": {
+  "asks": {"n": 5, "3": "Do we say 20 when we count in 3s?"},
   "goal": "We decide: which of 12, 18, 20, 30 are multiples of 3?",
   "steps": [
    "Count in 3s: 3, 6, 9, 12, 15, 18.",

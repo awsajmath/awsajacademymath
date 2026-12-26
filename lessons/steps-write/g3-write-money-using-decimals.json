@@ -52,6 +52,7 @@
   "note": "The coins are only in the picture; the key gives QR 6.62."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Which coins can make 46 dh?"},
   "goal": "We find: notes and coins that show QR 6.46.",
   "steps": [
    "QR 6.46 is QR 6 and 46 dh.",
@@ -68,6 +69,7 @@
   "answer": "Draw QR 5, QR 1, 25 dh, 10 dh, 10 dh and 1 dh."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "How many dirhams are 2 coins of 50 dh?"},
   "goal": "We find: how many dirhams make QR 1.",
   "steps": [
    "QR 1 is worth the same as 2 coins of 50 dh.",
@@ -144,6 +146,7 @@
   "answer": "6 × 9 = 54."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 5. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 345 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 4.",
@@ -162,6 +165,7 @@
   "answer": "345 rounds to 350."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Count in 5s for the 12 numbers. Where do we stop?"},
   "goal": "We find: the minutes in 1 hour.",
   "steps": [
    "The minute hand goes all the way around the clock.",
@@ -195,6 +199,7 @@
   "keep": [{"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["8", "?", "?"], ["8", "?", "?"]], {"names": ["QR 8 and 60 dh", "QR 8 and 6 dh"], "pt": 0, "hl": 0}]]}, {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["8", "6", "0"], ["8", "?", "?"]], {"names": ["QR 8 and 60 dh", "QR 8 and 6 dh"], "pt": 0, "hl": [1, 2]}]]}, {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["8", "6", "0"], ["8", "0", "6"]], {"names": ["QR 8 and 60 dh", "QR 8 and 6 dh"], "pt": 0, "hl": [1, 2]}]]}, {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["8", "6", "0"], ["8", "0", "6"]], {"names": ["QR 8 and 60 dh", "QR 8 and 6 dh"], "pt": 0, "hl": []}], ["eq", "QR 8 and 60 dh = QR {b:8.60}", 32], ["eq", "QR 8 and 6 dh = QR {b:8.06}", 32]]}]
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "How many dirhams does the 1 tenth in QR 1.1 show?"},
   "goal": "We decide: is QR 1 and 1 dh = QR 1.1?",
   "steps": [
    "100 dh make QR 1. 1 dh is 1 hundredth.",
@@ -212,6 +217,7 @@
   "keep": [-1, [{"k": "money", "items": ["QR 1", "1 dh"]}, {"k": "eq", "rows": ["QR 1 = 100 dh"]}], 2, 0, [{"k": "tab", "rows": [["QR 1 and 1 dh", "1.01"], ["QR 1 and 10 dh", "1.10"]]}, {"k": "cards", "items": ["True", "False"], "now": [1]}]]
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "How many tenths and hundredths are in 9 dh?"},
   "goal": "We find: QR 4 and 38 dh, and QR 12 and 9 dh, as decimals.",
   "steps": [
    "Riyals go before the point. Dirhams take 2 places after it.",
@@ -228,6 +234,7 @@
   "answer": "QR 4 and 38 dh = QR 4.38. QR 12 and 9 dh = QR 12.09."
  },
  "youdo-3": {
+  "asks": {"n": 5, "1": "How many tenths and hundredths are in 40 dh?"},
   "goal": "We find: which one shows QR 7 and 40 dh?",
   "steps": [
    "QR 7 goes before the point.",
@@ -246,6 +253,7 @@
   "keep": [{"k": "pv", "cols": "O . t h", "rows": ["7.??"], "hl": ["O"]}, {"k": "pv", "cols": "O . t h", "rows": ["7.40"], "hl": ["t", "h"]}, 1, 2, {"k": "cards", "items": ["a) QR 7.04", "b) QR 7.40", "c) QR 74", "d) QR 0.74"], "now": [1], "dim": [0, 2, 3], "w": 2}]
  },
  "youdo-4": {
+  "asks": {"n": 6, "4": "How many dirhams is QR 0.52?"},
   "goal": "We find: all the ways that show 25 dirhams.",
   "steps": [
    "a) QR 0.25 is 25 hundredths: 25 dh. Yes.",
@@ -452,6 +460,7 @@
   "keep": [[{"k": "money", "items": ["QR 5", "QR 1", "25 dh", "5 dh"]}, {"k": "eq", "rows": ["QR 6 and 30 dh"]}], [{"k": "money", "items": ["QR 5", "QR 1", "25 dh", "5 dh"]}, {"k": "eq", "rows": ["QR 1 = 100 dh", "30 dh = 30/100 of QR 1"], "size": 30}], {"k": "pv", "cols": "O . t h", "rows": ["6.??"]}, [{"k": "pv", "cols": "O . t h", "rows": ["6.30"]}, {"k": "gk", "p": [["eq", "QR 6 and 30 dh = {b:QR 6.30}", 38]]}]]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "4 dh is less than 10 dh. What goes in the tenths place?"},
   "goal": "We find: QR 9 and 4 dh as a decimal.",
   "steps": [
    "Show QR 9 and 4 dh.",

@@ -96,6 +96,7 @@
   "answer": "8 × 7 = 56."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "How much is it from QR 5 to QR 20?"},
   "goal": "We find: QR 20 − QR 4.75 = ?",
   "steps": [
    "Draw a number line from QR 4.75 to QR 20.",

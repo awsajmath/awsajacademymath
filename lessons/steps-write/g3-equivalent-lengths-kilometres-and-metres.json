@@ -32,6 +32,7 @@
   "answer": "2 km = 2,000 m and 3 km = 3,000 m."
  },
  "ido-1": {
+  "asks": {"n": 3, "1": "How many km is 3,000 m? How many m are left?"},
   "goal": "We find: 3,500 m = ? km ? m.",
   "steps": [
    "Split 3,500: 3,000 and 500.",
@@ -154,6 +155,7 @@
   "keep": [{"k": "cards", "items": [["km to m", "× 1,000"], ["m to km", "÷ 1,000"]]}, [{"k": "dline", "top": ["km", 0, 1, 7], "bot": ["m", 0, "1,000", "?"], "at": [0, 1, 7], "jumps": []}, {"k": "gk", "p": [["eq", "7 × 1,000 = [?]", 36]]}], [{"k": "dline", "top": ["km", 0, 1, "?"], "bot": ["m", 0, "1,000", "9,000"], "at": [0, 1, 9], "jumps": []}, {"k": "gk", "p": [["eq", "9,000 ÷ 1,000 = [?]", 36]]}], {"k": "gk", "p": [["eq", "7 km = {b:7,000} m", 46], ["eq", "9,000 m = {b:9} km", 46]]}]
  },
  "exit-1": {
+  "asks": {"n": 3, "2": "How many 1,000s are in 6,000? How many m are left?"},
   "goal": "We find: 6,450 m = ? km ? m.",
   "steps": [
    "Split 6,450 m: 6,000 m and 450 m.",
@@ -220,6 +222,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "How many m is 2 km and 50 m together?"},
   "goal": "We decide: True or False for each.",
   "steps": [
    "6 km = 6,000 m, not 600 m. False.",
@@ -254,6 +257,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Noor: 1 km 100 m Hamad: ? m"]}]], "write": [{"k": "eq", "rows": ["Noor: 1 km 100 m Hamad: ? m"]}, {"k": "eq", "rows": ["Noor: 1 km 100 m Hamad: ? m"]}, {"k": "eq", "rows": ["Noor: 1 km 100 m Hamad: 700 m"]}, {"k": "eq", "rows": ["Noor: 1 km 100 m Hamad: 700 m", "Noor: 1 km 200 m Hamad: 800 m", "Noor: 1 km 350 m Hamad: 950 m"]}]}
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How many km is 5,000 m? How many m are left?"},
   "goal": "We find: the length equal to 5,300 m.",
   "steps": [
    "Split 5,300: 5,000 and 300.",
@@ -359,6 +363,7 @@
   "answer": "36 ÷ 4 = 9."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "How many rows are there? How many squares are in each row?"},
   "goal": "We find: the area of the rectangle. Area = 8 × 3.",
   "steps": [
    "The rectangle is 8 cm by 3 cm.",
@@ -423,6 +428,7 @@
   "pic": {"fp": "6js5f4", "make": [["2 km is 2,000 m. Make 2,000 with twenty 100 counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 20}]}], ["Share the twenty 100 counters into 5 cups. Put 1 in each cup. Go around again.", [{"k": "grp", "n": 5, "each": 2, "as": "txt", "t": "100 100"}]], ["Go on until all twenty are shared. Count the hundreds in 1 cup.", [{"k": "grp", "n": 5, "each": 4, "as": "txt", "t": "100 100"}]]], "see": [["Look at the bar. The whole bar is 2 km, or 2,000 m. It has 5 equal parts.", {"k": "own", "marks": [["fill", 13, 48, 98, 58, "w"], ["fill", 117, 48, 98, 58, "w"], ["fill", 221, 48, 98, 58, "w"], ["fill", 325, 48, 98, 58, "w"], ["fill", 429, 48, 98, 58, "w"], ["t", 62, 77, "?", "r", 26], ["t", 166, 77, "?", "r", 26], ["t", 270, 77, "?", "r", 26], ["t", 374, 77, "?", "r", 26], ["t", 478, 77, "?", "r", 26]]}], ["2,000 m is 20 hundreds. Each small part is 100 m.", [{"k": "own", "marks": [["fill", 13, 48, 98, 58, "w"], ["fill", 117, 48, 98, 58, "w"], ["fill", 221, 48, 98, 58, "w"], ["fill", 325, 48, 98, 58, "w"], ["fill", 429, 48, 98, 58, "w"], ["t", 62, 77, "?", "r", 26], ["t", 166, 77, "?", "r", 26], ["t", 270, 77, "?", "r", 26], ["t", 374, 77, "?", "r", 26], ["t", 478, 77, "?", "r", 26]], "h": 130}, {"k": "bar", "rows": [{"top": "2,000 m", "n": [20, 100, "", "o"]}]}]], ["Put 5 equal parts under the 20 hundreds. How many hundreds are in 1 part?", [{"k": "own", "marks": [["fill", 13, 48, 98, 58, "w"], ["fill", 117, 48, 98, 58, "w"], ["fill", 221, 48, 98, 58, "w"], ["fill", 325, 48, 98, 58, "w"], ["fill", 429, 48, 98, 58, "w"], ["t", 62, 77, "?", "r", 26], ["t", 166, 77, "?", "r", 26], ["t", 270, 77, "?", "r", 26], ["t", 374, 77, "?", "r", 26], ["t", 478, 77, "?", "r", 26]], "h": 130}, {"k": "bar", "rows": [{"top": "2,000 m", "n": [20, 100, "", "o"]}, {"n": [5, 400, "?", "g"]}]}]], ["So find 2,000 ÷ 5. Write the length of 1 part.", [{"k": "own", "marks": [["fill", 13, 48, 98, 58, "w"], ["fill", 117, 48, 98, 58, "w"], ["fill", 221, 48, 98, 58, "w"], ["fill", 325, 48, 98, 58, "w"], ["fill", 429, 48, 98, 58, "w"], ["t", 62, 77, "?", "r", 26], ["t", 166, 77, "?", "r", 26], ["t", 270, 77, "?", "r", 26], ["t", 374, 77, "?", "r", 26], ["t", 478, 77, "?", "r", 26]], "h": 150}, {"k": "eq", "rows": ["2,000 ÷ 5 = ?"]}]]], "write": [{"k": "own", "marks": [["fill", 13, 48, 98, 58, "w"], ["fill", 117, 48, 98, 58, "w"], ["fill", 221, 48, 98, 58, "w"], ["fill", 325, 48, 98, 58, "w"], ["fill", 429, 48, 98, 58, "w"], ["t", 62, 77, "?", "r", 26], ["t", 166, 77, "?", "r", 26], ["t", 270, 77, "?", "r", 26], ["t", 374, 77, "?", "r", 26], ["t", 478, 77, "?", "r", 26]]}, [{"k": "own", "marks": [["fill", 13, 48, 98, 58, "w"], ["fill", 117, 48, 98, 58, "w"], ["fill", 221, 48, 98, 58, "w"], ["fill", 325, 48, 98, 58, "w"], ["fill", 429, 48, 98, 58, "w"], ["t", 62, 77, "?", "r", 26], ["t", 166, 77, "?", "r", 26], ["t", 270, 77, "?", "r", 26], ["t", 374, 77, "?", "r", 26], ["t", 478, 77, "?", "r", 26]], "h": 150}, {"k": "eq", "rows": ["2,000 ÷ 5 = ?"]}], [{"k": "own", "marks": [["fill", 13, 48, 98, 58, "w"], ["fill", 117, 48, 98, 58, "w"], ["fill", 221, 48, 98, 58, "w"], ["fill", 325, 48, 98, 58, "w"], ["fill", 429, 48, 98, 58, "w"], ["t", 62, 77, "400 m", "b", 26], ["t", 166, 77, "400 m", "b", 26], ["t", 270, 77, "400 m", "b", 26], ["t", 374, 77, "400 m", "b", 26], ["t", 478, 77, "400 m", "b", 26]], "h": 150}, {"k": "gk", "p": [["eq", "2,000 ÷ 5 = {b:400} m", 36]]}]]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "How many m are in 3 km?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick more than 50 m and less than 500 m: 200 m.",

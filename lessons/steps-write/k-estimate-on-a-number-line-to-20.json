@@ -1,5 +1,6 @@
 {
  "warm-0": {
+  "asks": {"n": 4, "2": "Which shape has 3 straight sides?"},
   "goal": "We find: which shape is the triangle.",
   "steps": [
    "Look at each shape.",
@@ -77,6 +78,7 @@
   "answer": "Halfway is 15."
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "Which is closer to 20: 13 or 19?"},
   "goal": "We decide: where 13 and 19 go.",
   "steps": [
    "The 2 lines are the same length.",
@@ -113,6 +115,7 @@
   }
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "Is 17 before or after halfway?"},
   "goal": "We decide: where 17 goes on the number line.",
   "steps": [
    "The line goes from 10 to 20. Halfway is 15.",
@@ -129,6 +132,7 @@
   "answer": "Draw the arrow between 15 and 20, close to 15."
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "Is 13 closer to 10 or 15?"},
   "goal": "We decide: where 13 goes on the number line.",
   "steps": [
    "The line goes from 10 to 20. Halfway is 15.",
@@ -145,6 +149,7 @@
   "answer": "Draw the arrow between 10 and 15, close to 15."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Is 12 before or after halfway?"},
   "goal": "We decide: which arrow shows 12.",
   "steps": [
    "Halfway is 15.",
@@ -175,6 +180,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "Which numbers are between 10 and 15?"},
   "boxes": ["12", "13"],
   "goal": "We find: 2 numbers between 10 and 15.",
   "steps": [
@@ -205,6 +211,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "Is the arrow before or after halfway?"},
   "goal": "We decide: does the arrow show 15?",
   "steps": [
    "Halfway is 15.",
@@ -234,6 +241,7 @@
   }
  },
  "wedo-4": {
+  "asks": {"n": 3, "1": "Is the arrow before or after 20?"},
   "goal": "We find: a number the arrow could show.",
   "steps": [
    "The arrow is near 20.",
@@ -262,6 +270,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "How many steps from 19 to 20?"},
   "goal": "We decide: is 19 closer to 10 or 20?",
   "steps": [
    "Halfway is 15.",
@@ -297,6 +306,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "Is 14 before or after halfway?"},
   "goal": "We decide: which arrow shows 14.",
   "steps": [
    "Halfway is 15.",
@@ -323,6 +333,7 @@
     ["So circle the arrow for 14.", [{"k": "own", "marks": [["t", 340, 150, "15", "b", 34]], "crop": [0, 0, 680, 176]}, {"k": "gk", "p": [["opt", ["A", "B"]]]}]]]}
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "Is 12 before or after 15?"},
   "goal": "We decide: is 12 closer to 10 or 20?",
   "steps": [
    "Halfway is 15.",
@@ -356,6 +367,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "Is 17 before or after 15?"},
   "goal": "We decide: is 17 closer to 10 or 20?",
   "steps": [
    "Halfway is 15.",
@@ -389,6 +401,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "Which numbers are between 15 and 20?"},
   "boxes": ["17", "18"],
   "goal": "We find: 2 numbers between 15 and 20.",
   "steps": [
@@ -419,6 +432,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "Is 16 closer to 15 or 20?"},
   "goal": "We decide: where 16 goes on the number line.",
   "steps": [
    "The line goes from 10 to 20. Halfway is 15.",
@@ -435,6 +449,7 @@
   "answer": "Draw the arrow between 15 and 20, close to 15."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Is 18 closer to 15 or 20?"},
   "goal": "We decide: which arrow shows 18.",
   "steps": [
    "Halfway is 15.",
@@ -465,6 +480,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Is the arrow closer to 10 or 15?"},
   "goal": "We find: about what number the arrow points to.",
   "steps": [
    "The line goes from 10 to 20. Halfway is 15.",
@@ -481,6 +497,7 @@
   "answer": "It is about 11."
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Is the paint before or after halfway?"},
   "goal": "We find: a number the paint could cover.",
   "steps": [
    "Halfway is 15.",
@@ -526,6 +543,7 @@
   "answer": "Halfway is 10."
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "Is 18 closer to 15 or 20?"},
   "goal": "We decide: where 18 goes on the number line.",
   "steps": [
    "The line goes from 10 to 20. Halfway is 15.",
@@ -542,6 +560,7 @@
   "answer": "Draw the arrow between 15 and 20, close to 20."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Count on from 5. Where do we stop?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -582,6 +601,7 @@
   "fill": ["7"]
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "Which is less: 2 jumps or 8 jumps?"},
   "goal": "We decide: is 2 closer to 0 or to 10?",
   "steps": [
    "From 2 to 0 is 2 jumps.",
@@ -606,6 +626,7 @@
   }
  },
  "youdo-9": {
+  "asks": {"n": 3, "1": "Is the arrow before or after 15?"},
   "goal": "We find: a number the arrow could show.",
   "steps": [
    "The arrow is near 15.",
@@ -621,6 +642,7 @@
   "pic": {"fp": "k0ogpt", "make": [["Lay a 10 to 20 strip on the table.", {"k": "line", "lo": 10, "hi": 20, "step": 5, "lab": [10, 15, 20]}], ["Put a counter where the arrow is.", {"k": "line", "lo": 10, "hi": 20, "step": 5, "lab": [10, 15, 20], "pts": [[14, "?"]]}], ["Jump from the counter to 15. Is it near?", {"k": "line", "lo": 10, "hi": 20, "step": 5, "lab": [10, 15, 20], "pts": [[14]], "jumps": [[14, 15, ""]]}]], "see": [["Point to the arrow.", {"k": "own", "marks": [["ring", 255.3, 8, 47, 56]]}], ["Is it near 10, near 15 or near 20?", {"k": "own", "marks": [["ring", 4.0, 84, 60, 48], ["ring", 310, 84, 60, 48], ["ring", 616.0, 84, 60, 48]]}], ["It is near 15. Is it before or after 15?", {"k": "own", "marks": [["ring", 255.3, 8, 47, 56], ["ring", 310, 84, 60, 48]]}], ["So write a number the arrow could show.", {"k": "own"}]]}
  },
  "youdo-10": {
+  "asks": {"n": 3, "1": "Is the arrow before or after halfway?"},
   "goal": "We decide: does the arrow show 15?",
   "steps": [
    "Halfway is 15.",
@@ -637,6 +659,7 @@
   "pic": {"fp": "1p0f0tz", "make": [["Take a paper strip from 10 to 20.", {"k": "line", "lo": 10, "hi": 20, "step": 10, "lab": "ends"}], ["Fold it in half. The fold is 15.", {"k": "line", "lo": 10, "hi": 20, "step": 5, "lab": [10, 15, 20], "half": 15}], ["Put a counter where the arrow is.", {"k": "line", "lo": 10, "hi": 20, "step": 5, "lab": [10, 15, 20], "half": 15, "pts": [[17]]}]], "see": [["Look at the arrow. Amna says it shows 15.", {"k": "own", "marks": [["ring", 438.9, 8, 47, 56]]}], ["Halfway is 15. Mark it on the line.", {"k": "own", "marks": [["line", 340, 40, 340, 88, "b"], ["t", 340, 109.8, "15", "b", 34]]}], ["Look at 15. Look at the arrow. Same place?", {"k": "own", "marks": [["line", 340, 40, 340, 88, "b"], ["t", 340, 109.8, "15", "b", 34], ["ring", 438.9, 8, 47, 56], ["ring", 314, 36, 52, 92]]}], ["So circle True or False.", [{"k": "own", "marks": [["line", 340, 40, 340, 88, "b"], ["t", 340, 109.8, "15", "b", 34]]}, {"k": "cards", "items": ["True", "False"]}]]]}
  },
  "youdo-11": {
+  "asks": {"n": 4, "1": "Which side of 15 is closer to 20?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "15 is halfway.",

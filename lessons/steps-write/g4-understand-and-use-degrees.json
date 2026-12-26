@@ -113,6 +113,7 @@
   "answer": "90 + 90 + 90 = 270. A three-quarter turn is 270°."
  },
  "pre-0": {
+  "asks": {"n": 4, "1": "How many quarters does the arrow turn?"},
   "goal": "We find: the size and the direction of the turn.",
   "steps": [
    "Start at the gray arrow. Follow the blue arrow to the red arrow.",
@@ -145,6 +146,7 @@
   "answer": "A half turn = 180°."
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "What kind of turn is 90°?"},
   "goal": "We find: which way Talal faces after turning 90° clockwise.",
   "steps": [
    "Talal starts facing north. Each quarter turn moves 1 letter around the circle.",
@@ -212,6 +214,7 @@
   "answer": "It turns 270°."
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "How many quarter turns make 180°?"},
   "goal": "We find: which way Ali faces after turning 180°.",
   "steps": [
    "Ali starts facing east. Each quarter turn moves 1 letter around the circle.",
@@ -281,6 +284,7 @@
   "answer": "456 + 375 = 831."
  },
  "youdo-3": {
+  "asks": {"n": 6, "4": "Is 179° more or less than 180°?"},
   "goal": "We decide: the name of each angle.",
   "steps": [
    "Acute is less than 90°. Right is 90°. Obtuse is between 90° and 180°.",
@@ -339,6 +343,7 @@
   }
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "How many hundredths is 0.7?"},
   "goal": "We find: which is greater, 0.63 or 0.7.",
   "steps": [
    "0.63 has 6 tenths. It is 63 hundredths.",
@@ -361,6 +366,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "Is 200° less than 180°?"},
   "goal": "We find: the angle greater than 90° and less than 180°.",
   "steps": [
    "45° is less than 90°. No.",
@@ -392,6 +398,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "How many degrees are in 4 right angles?"},
   "goal": "We decide: is each statement True or False?",
   "steps": [
    "2 right angles: 2 × 90 = 180. True.",
@@ -451,6 +458,7 @@
   "fill": ["360°"]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Does A open more or less than a right angle?"},
   "goal": "We find: the angle that is greater than a right angle.",
   "steps": [
    "B is a right angle, 90°.",
@@ -475,6 +483,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "We turned 90°. How many degrees are left?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "A full turn is 360°.",

@@ -67,6 +67,7 @@
   "keep": [-1, -1, -1, -1, {"k": "gk", "p": [["nl", 60, 100, 5, {"j": [[64, 70, "+6", 1], [70, 100, "+30", 1]], "m": {"64": "r", "70": "k", "100": "b"}, "w": 600}], ["eq", "100 − {b:36} = 64", 36]]}]
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Which hundred has the shorter jump from 599?"},
   "goal": "We decide: is 599 closer to 500 or 600?",
   "steps": [
    "From 599 to 600 is 1.",
@@ -175,6 +176,7 @@
   "keep": [1, {"k": "gk", "p": [["eq", "30 + 30 = 60", 40], ["t", "60 seats", "g"]]}, 3, {"k": "gk", "p": [["bar", [["children", [[32, "32", "r"], [31, "31", "b"]]], ["seats", [[60, "60", "g"]]]]], ["eq", "63 > 60", 38]]}, {"k": "gk", "p": [["bar", [["children", [[32, "32", "r"], [31, "31", "b"]]], ["seats", [[60, "60", "g"]]]], {"top": "63"}], ["eq", "32 + 31 = {b:63}", 34], ["opt", [["Yes", "dim"], ["No", "now"]]]]}]
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Is 651 before or past halfway?"},
   "goal": "We find: the closer hundred for 486, 219 and 651.",
   "steps": [
    "Halfway from 400 to 500 is 450. 486 is past it: 500.",
@@ -250,6 +252,7 @@
   "keep": [{"k": "gk", "p": [["nl", 130, 140, 1, {"j": [], "m": {"135": "r"}, "l": [130, 135, 140]}], ["nl", 70, 80, 1, {"j": [], "m": {"78": "r"}, "l": [70, 75, 80]}]]}, {"k": "gk", "p": [["nl", 130, 140, 1, {"j": [], "m": {"135": "r"}, "l": [130, 135, 140]}], ["nl", 70, 80, 1, {"j": [], "m": {"78": "r"}, "l": [70, 75, 80]}], ["eq", "140 + 80 = 220", 38]]}, {"k": "gk", "p": [["bar", [["prices", [[140, "140", "r"], [80, "80", "b"]]], ["Sara", [[200, "200", "g"]]]], {}], ["eq", "220 > 200", 38]]}, {"k": "gk", "p": [["bar", [["prices", [[135, "135", "r"], [78, "78", "b"]]], ["Sara", [[200, "200", "g"]]]], {}], ["eq", "135 + 78 = 213", 38]]}, {"k": "gk", "p": [["bar", [["prices", [[135, "135", "r"], [78, "78", "b"]]], ["Sara", [[200, "200", "g"]]]], {}], ["eq", "213 > 200", 38], ["opt", ["Yes", "No"], {}]]}]
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "Which is less: 325 or 352?"},
   "goal": "We find: the order of 325, 352 and 235, smallest first.",
   "steps": [
    "Hundreds: 235 has 2 hundreds. It is the smallest.",
@@ -393,6 +396,7 @@
   "pic": {"fp": "pj3s06", "first": true, "make": [["Build 22 and 21 with rods and cubes.", {"k": "gk", "p": [["row", ["b10", 0, 2, 2, {"lab": "3A: 22"}], ["b10", 0, 2, 1, {"lab": "3B: 21"}], {"gap": 60}]]}], ["Put 4 rods below them for the 40 seats.", {"k": "gk", "p": [["row", ["b10", 0, 2, 2, {"lab": "3A: 22"}], ["b10", 0, 2, 1, {"lab": "3B: 21"}], {"gap": 60}], ["b10", 0, 4, 0, {"lab": "40 seats"}]]}], ["Put the children together. Match them with the seats. Does each child have a seat?", {"k": "gk", "p": [["b10", 0, 4, 3, {"lab": "? children"}], ["b10", 0, 4, 0, {"lab": "40 seats"}]]}]], "see": [["22 is close to 20. 21 is close to 20. 20 + 20 = ?", [{"k": "line", "lo": 10, "hi": 30, "step": 1, "lab": 10, "pts": [[22, "22"], [21, "21"]]}, {"k": "eq", "rows": ["20 + 20 = ?"]}]], ["20 + 20 = 40. The bus has 40 seats. That is too close to tell.", [{"k": "line", "lo": 10, "hi": 30, "step": 1, "lab": 10, "pts": [[22, "22"], [21, "21"]]}, {"k": "eq", "rows": ["20 + 20 = 40"]}]], ["Draw a bar for the children and a bar for the seats. 22 + 21 = ?", {"k": "bar", "rows": [{"lab": "children", "parts": [[22, "22", "r"], [21, "21", "b"]], "top": "?"}, {"lab": "seats", "parts": [[40, "40", "g"]]}]}], ["So find the exact total. Compare it with 40. Circle Yes or No.", [{"k": "bar", "rows": [{"lab": "children", "parts": [[22, "22", "r"], [21, "21", "b"]], "top": "?"}, {"lab": "seats", "parts": [[40, "40", "g"]]}]}, {"k": "gk", "p": [["opt", ["Yes", "No"], {"per": 2}]]}]]], "write": [[{"k": "line", "lo": 10, "hi": 30, "step": 1, "lab": 10, "pts": [[22, "22"], [21, "21"]]}, {"k": "eq", "rows": ["20 + 20 = ?"]}], [{"k": "line", "lo": 10, "hi": 30, "step": 1, "lab": 10, "pts": [[22, "22"], [21, "21"]]}, {"k": "eq", "rows": ["20 + 20 = 40", "40 seats"]}], {"k": "bar", "rows": [{"lab": "children", "parts": [[22, "22", "r"], [21, "21", "b"]], "top": "?"}, {"lab": "seats", "parts": [[40, "40", "g"]]}]}, {"k": "bar", "rows": [{"lab": "children", "parts": [[22, "22", "r"], [21, "21", "b"]], "top": "43"}, {"lab": "seats", "parts": [[40, "40", "g"]]}]}, [{"k": "bar", "rows": [{"lab": "children", "parts": [[22, "22", "r"], [21, "21", "b"]], "top": "43"}, {"lab": "seats", "parts": [[40, "40", "g"]]}]}, {"k": "gk", "p": [["opt", ["Yes", "No"], {"per": 2}]]}]]}
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Which number could you pick that is closest to 200?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Pick a number closest to 300: 312.",

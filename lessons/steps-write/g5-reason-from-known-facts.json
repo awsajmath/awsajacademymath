@@ -224,6 +224,7 @@
   "fill": ["60", "80", "480"]
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Both numbers are 1 less. Does the difference change?"},
   "goal": "We decide: is each number sentence True or False?",
   "steps": [
    "6,000 − 2,000 = 4,000.",
@@ -344,6 +345,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "In d), did both numbers change, or only 1?"},
   "goal": "We find: all the subtractions equal to 4,000.",
   "steps": [
    "a) 6,000 − 2,000 = 4,000. Yes.",
@@ -392,6 +394,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × ? = 4,800"]}]], "write": [{"k": "eq", "rows": ["? × ? = 4,800"]}, {"k": "eq", "rows": ["? × ? = 4,800"]}, {"k": "eq", "rows": ["? × ? = 4,800"]}, {"k": "eq", "rows": ["60 × 80 = 4,800", "6 × 800 = 4,800", "600 × 8 = 4,800"]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "How can we change both numbers to keep the difference the same?"},
   "goal": "We find: why Esraa is wrong.",
   "steps": [
    "Esraa takes 9 from 309 but adds 9 to 834. The difference changes.",

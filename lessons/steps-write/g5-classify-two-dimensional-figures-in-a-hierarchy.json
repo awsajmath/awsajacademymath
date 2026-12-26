@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 5, "0": "What makes a rhombus?"},
   "goal": "We decide: are all rhombuses squares? True or False.",
   "steps": [
    "What makes a rhombus? 4 equal sides.",
@@ -38,6 +39,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 3, "0": "What makes a rhombus?"},
   "goal": "We decide: are all squares rhombuses? True or False.",
   "steps": [
    "What makes a rhombus? 4 equal sides.",
@@ -53,6 +55,7 @@
   "answer": "True: a square has 4 equal sides, so it is a rhombus."
  },
  "ido-0": {
+  "asks": {"n": 6, "4": "Which name needs 4 right angles and 4 equal sides?"},
   "goal": "We find: every name for this square.",
   "steps": [
    "4 sides: quadrilateral. Yes.",
@@ -71,6 +74,7 @@
   "answer": "The square is a quadrilateral, a parallelogram, a rectangle, a rhombus and a square."
  },
  "ido-1": {
+  "asks": {"n": 4, "0": "What makes a square?"},
   "goal": "We decide: are all rectangles squares? True or False.",
   "steps": [
    "What makes a square? 4 right angles and 4 equal sides.",
@@ -87,6 +91,7 @@
   "answer": "False: a rectangle does not always have 4 equal sides."
  },
  "pre-1": {
+  "asks": {"n": 4, "1": "How many pairs of parallel sides does A have?"},
   "goal": "We find: the shape with 2 pairs of parallel sides, A or B.",
   "steps": [
    "Arrows show parallel sides.",
@@ -103,6 +108,7 @@
   "answer": "B has 2 pairs of parallel sides."
  },
  "pre-2": {
+  "asks": {"n": 6, "4": "We counted 3 sides. How many with the last side?"},
   "goal": "We find: how many equal sides the rhombus has.",
   "steps": [
    "Tick marks show equal sides.",
@@ -118,6 +124,7 @@
   "answer": "The rhombus has 4 equal sides."
  },
  "wedo-0": {
+  "asks": {"n": 6, "3": "Are all 4 sides equal?"},
   "goal": "We find: every name for this rectangle.",
   "steps": [
    "4 sides: quadrilateral. Yes.",
@@ -137,6 +144,7 @@
   "answer": "The rectangle is a quadrilateral, a parallelogram and a rectangle."
  },
  "wedo-1": {
+  "asks": {"n": 3, "0": "What makes a rectangle?"},
   "goal": "We decide: are all squares rectangles? True or False.",
   "steps": [
    "What makes a rectangle? 4 right angles.",
@@ -152,6 +160,7 @@
   "answer": "True: a square has 4 right angles, so it is a rectangle."
  },
  "wedo-2": {
+  "asks": {"n": 5, "1": "Which shape always has 4 right angles: rectangle or rhombus?"},
   "goal": "We find: where rectangle and rhombus go in the family tree.",
   "steps": [
    "The top boxes are quadrilateral, then parallelogram.",
@@ -169,6 +178,7 @@
   "answer": "Rectangle and rhombus go in the 2 middle boxes, under parallelogram and above square."
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Do all parallelograms have 4 equal sides?"},
   "goal": "We find: the property that all parallelograms have.",
   "steps": [
    "4 right angles: a slanted parallelogram has none. No.",
@@ -185,6 +195,7 @@
   "answer": "All parallelograms have 2 pairs of parallel sides."
  },
  "youdo-0": {
+  "asks": {"n": 6, "2": "Does this rhombus have 4 right angles?"},
   "goal": "We find: every name for this rhombus.",
   "steps": [
    "4 sides: quadrilateral. Yes.",
@@ -204,6 +215,7 @@
   "answer": "The rhombus is a quadrilateral, a parallelogram and a rhombus."
  },
  "youdo-1": {
+  "asks": {"n": 3, "0": "What makes a parallelogram?"},
   "goal": "We decide: are all rhombuses parallelograms? True or False.",
   "steps": [
    "What makes a parallelogram? 2 pairs of parallel sides.",
@@ -220,6 +232,7 @@
   "answer": "True: a rhombus has 2 pairs of parallel sides, so it is a parallelogram."
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "At how many corners does the paper corner fit?"},
   "goal": "We find: how many right angles are in the rectangle.",
   "steps": [
    "Put the paper corner in one corner of the rectangle. It fits: a right angle.",
@@ -236,6 +249,7 @@
   "answer": "The rectangle has 4 right angles."
  },
  "youdo-3": {
+  "asks": {"n": 4, "0": "What makes a rectangle?"},
   "goal": "We decide: are all parallelograms rectangles? True or False.",
   "steps": [
    "What makes a rectangle? 4 right angles.",
@@ -252,6 +266,7 @@
   "answer": "False: a parallelogram does not always have right angles."
  },
  "youdo-4": {
+  "asks": {"n": 6, "2": "How many pairs of parallel sides does the rhombus have?"},
   "goal": "We find: the shapes that are parallelograms.",
   "steps": [
    "A parallelogram has 2 pairs of parallel sides.",
@@ -272,6 +287,7 @@
   "note": "Card and guide do not name shapes B and D; steps give them one shared verdict from the key."
  },
  "youdo-5": {
+  "asks": {"n": 4, "0": "What makes a rhombus?"},
   "goal": "We decide: a square is a rhombus because it has which property?",
   "steps": [
    "What makes a rhombus? 4 equal sides.",
@@ -287,6 +303,7 @@
   "answer": "A square is a rhombus because it has 4 equal sides."
  },
  "youdo-6": {
+  "asks": {"n": 6, "2": "Does this parallelogram have 4 right angles?"},
   "goal": "We find: every name for this parallelogram.",
   "steps": [
    "4 sides: quadrilateral. Yes.",
@@ -306,6 +323,7 @@
   "answer": "The parallelogram is a quadrilateral and a parallelogram."
  },
  "youdo-7": {
+  "asks": {"n": 3, "0": "What makes a rectangle?"},
   "goal": "We decide: why is Sara wrong that a square is not a rectangle?",
   "steps": [
    "What makes a rectangle? 4 right angles.",
@@ -321,6 +339,7 @@
   "answer": "A square is a rectangle because it has 4 right angles, so Sara is not right."
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Which other shape always has 4 right angles?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Pick a shape: square.",
@@ -369,6 +388,7 @@
   "answer": "6 × 9 = 54."
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "How many times does the paper corner fit?"},
   "goal": "We find: how many right angles the rectangle has.",
   "steps": [
    "Put a paper corner in each corner of the rectangle.",
@@ -433,6 +453,7 @@
   "fill": ["50°", "50"]
  },
  "youdo-9": {
+  "asks": {"n": 4, "0": "What makes a rhombus?"},
   "goal": "We decide: are all parallelograms rhombuses? True or False.",
   "steps": [
    "What makes a rhombus? 2 pairs of parallel sides and 4 equal sides.",
@@ -450,6 +471,7 @@
   "pic": {"fp": "vd20hn", "first": true, "make": [["Take 2 long strips and 2 short strips. Make a parallelogram.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [5.2, 2.2], [1.2, 2.2]], "c": "b", "sides": ["long", "short", "long", "short"]}]}], ["Take 4 strips of the same length. Make a rhombus.", {"k": "shape", "shapes": [{"p": [[1.8, 0], [3.6, 1.5], [1.8, 3], [0, 1.5]], "c": "g", "ticks": [1, 1, 1, 1]}]}], ["Put them side by side. Look at the first shape. Are all 4 strips the same length?", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [5.2, 2.2], [1.2, 2.2]], "c": "b", "t": "parallelogram"}, {"p": [[1.8, 0], [3.6, 1.5], [1.8, 3], [0, 1.5]], "c": "g", "t": "rhombus"}]}]], "see": [["Look at the 2 shapes. The arrows show parallel sides. The red marks show equal sides.", {"k": "own", "marks": [], "crop": [-20, -12, 520, 204]}], ["Look at the rhombus. All 4 sides have the same red mark. What does this tell you?", {"k": "own", "marks": [["ring", 300, 10, 160, 136]], "crop": [-20, -12, 520, 204]}], ["Look at the parallelogram. Do all 4 sides have the same red mark?", {"k": "own", "marks": [["ring", 8, 8, 218, 120]], "crop": [-20, -12, 520, 204]}], ["So decide: is every parallelogram a rhombus? Circle True or False.", [{"k": "own", "marks": [], "crop": [-20, -12, 520, 204], "h": 200}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]], "write": [{"k": "own", "marks": [["ring", 300, 10, 160, 136]], "crop": [-20, -12, 520, 204]}, {"k": "own", "marks": [["ring", 8, 8, 218, 120]], "crop": [-20, -12, 520, 204]}, {"k": "own", "marks": [["t", 117, 8, "long", "r", 22], ["t", 117, 124, "long", "r", 22], ["t", 12, 62, "short", "r", 22], ["t", 226, 62, "short", "r", 22]], "crop": [-20, -12, 520, 204]}, [{"k": "own", "marks": [["t", 117, 8, "long", "r", 22], ["t", 117, 124, "long", "r", 22], ["t", 12, 62, "short", "r", 22], ["t", 226, 62, "short", "r", 22]], "crop": [-20, -12, 520, 204], "h": 200}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]]]]}]]}
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "Do all rhombuses have 4 right angles?"},
   "goal": "We find: the property that all rhombuses have.",
   "steps": [
    "4 equal sides: every rhombus has them. Yes.",
@@ -467,6 +489,7 @@
   "pic": {"fp": "1x70cn3", "first": true, "make": [["Take 4 strips of the same length. Join the ends to make a rhombus.", {"k": "shape", "shapes": [{"p": [[2.2, 0], [4.4, 1.2], [2.2, 2.4], [0, 1.2]], "c": "b", "ticks": [1, 1, 1, 1]}]}], ["Push the corners. You can make other rhombuses. Do the strips change length?", {"k": "shape", "shapes": [{"p": [[2.2, 0], [4.4, 1.2], [2.2, 2.4], [0, 1.2]], "c": "b", "ticks": [1, 1, 1, 1]}, {"p": [[1.77, 0], [3.54, 1.77], [1.77, 3.54], [0, 1.77]], "c": "g", "ticks": [1, 1, 1, 1], "right": [0, 1, 2, 3]}]}], ["Fold a paper corner. This is a right angle. Try it in the corners of the slanted rhombus. Does it fit?", {"k": "shape", "shapes": [{"p": [[2.2, 0], [4.4, 1.2], [2.2, 2.4], [0, 1.2]], "c": "b", "ticks": [1, 1, 1, 1]}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "y", "right": [0], "t": "paper corner"}]}]], "see": [["Look at the rhombus. The red marks show equal sides. How many sides have the mark?", {"k": "own", "marks": [], "crop": [-10, -2, 200, 160]}], ["Trace the 4 sides. Can you find long sides and short sides?", {"k": "own", "marks": [["path", "M90 20 L160 78 L90 136 L20 78 Z", "b"]], "crop": [-10, -2, 200, 160]}], ["Look at the 4 corners. Is each corner a right angle?", {"k": "own", "marks": [["ring", 74, 8, 32, 30], ["ring", 74, 118, 32, 30], ["ring", 8, 63, 32, 30], ["ring", 140, 63, 32, 30]], "crop": [-10, -2, 200, 160]}], ["So circle the property that every rhombus has.", {"k": "own", "marks": [], "crop": [-10, -2, 200, 160]}]], "write": [{"k": "own", "marks": [], "crop": [-10, -2, 200, 160]}, {"k": "own", "marks": [["path", "M90 20 L160 78 L90 136 L20 78 Z", "b"]], "crop": [-10, -2, 200, 160]}, {"k": "own", "marks": [["ring", 74, 8, 32, 30], ["ring", 74, 118, 32, 30], ["ring", 8, 63, 32, 30], ["ring", 140, 63, 32, 30]], "crop": [-10, -2, 200, 160]}, {"k": "own", "marks": [["path", "M90 20 L160 78 L90 136 L20 78 Z", "b"]], "crop": [-10, -2, 200, 160]}]}
  },
  "youdo-11": {
+  "asks": {"n": 4, "2": "Which shape has 4 right angles and 4 equal sides?"},
   "goal": "We find: one that works.",
   "steps": [
    "A rectangle has 4 right angles.",

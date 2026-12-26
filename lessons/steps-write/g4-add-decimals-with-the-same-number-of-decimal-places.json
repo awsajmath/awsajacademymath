@@ -34,6 +34,7 @@
   "keep": [{"k": "arr", "r": 6, "c": 8, "as": "sq", "top": "8 cm", "side": "6 cm"}, [{"k": "arr", "r": 6, "c": 8, "as": "sq", "top": "8 cm", "side": "6 cm"}, {"k": "eq", "rows": ["8 × 6 = ?"], "size": 36}], 0, [{"k": "arr", "r": 6, "c": 8, "as": "sq", "top": "8 cm", "side": "6 cm"}, {"k": "eq", "rows": ["8 × 6 = 48", "Area = 48 cm²"], "size": 32}]]
  },
  "pre-1": {
+  "asks": {"n": 5, "2": "The 4 is in the tenths column. What is it worth?"},
   "goal": "We decide: what is the 4 in 1.45 worth?",
   "steps": [
    "Find the 4 in 1.45. It is in the tenths column.",
@@ -81,6 +82,7 @@
   "answer": "9 × 6 = 54."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 367 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 6.",

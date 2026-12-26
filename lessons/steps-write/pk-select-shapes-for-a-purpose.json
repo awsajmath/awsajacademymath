@@ -393,6 +393,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "What shape can the door be?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a big square for the house.",
@@ -410,6 +411,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M390 90L390 230L250 230L250 90z", "y"], ["paint", "M232 90L320 14L408 90z", "r"]]}, {"k": "own", "marks": [["paint", "M390 90L390 230L250 230L250 90z", "y"], ["paint", "M232 90L320 14L408 90z", "r"], ["paint", "M268 144h44v86h-44z", "o"]]}, {"k": "own", "marks": [["paint", "M390 90L390 230L250 230L250 90z", "y"], ["paint", "M232 90L320 14L408 90z", "r"], ["paint", "M268 144h44v86h-44z", "o"], ["paint", "M331 146a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "b"]]}, {"k": "own", "marks": [["paint", "M390 90L390 230L250 230L250 90z", "y"], ["paint", "M232 90L320 14L408 90z", "r"], ["paint", "M268 144h44v86h-44z", "o"], ["paint", "M331 146a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "b"]]}]}
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How is the triangle different?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 2 blue circles.",

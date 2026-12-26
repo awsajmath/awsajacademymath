@@ -381,6 +381,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "How many hundredths is 94⁄200?"},
   "goal": "We decide: is each one true or false?",
   "steps": [
    "1/4 = 25/100 = 0.25. True.",
@@ -457,6 +458,7 @@
   "answer": "72 ÷ 8 = 9."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 3. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 47,362 rounded to the nearest thousand.",
   "steps": [
    "Circle the thousands digit: 7.",
@@ -511,6 +513,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["11/? = ?"]}]], "write": [{"k": "eq", "rows": ["11/? = ?"]}, {"k": "eq", "rows": ["11/20 = ?"]}, {"k": "eq", "rows": ["11/20 = 0.55"]}, {"k": "eq", "rows": ["11/20 = 0.55", "13/20 = 0.65", "16/25 = 0.64"]}]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "1": "What is 6 tenths in simplest form?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "0.6 is 6 tenths.",

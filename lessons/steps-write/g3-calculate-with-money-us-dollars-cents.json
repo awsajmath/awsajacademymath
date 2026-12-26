@@ -30,6 +30,7 @@
   "answer": "20 ÷ 4 = 5."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 347 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 4.",
@@ -67,6 +68,7 @@
   "keep": [{"k": "bar", "rows": [{"parts": [[236, "QR 2 and 36 dh", "b"], [142, "?", "w"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[236, "QR 2 and 36 dh", "b"], [142, "QR 1 and 42 dh", "g"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[236, "QR 2 and 36 dh", "b"], [142, "QR 1 and 42 dh", "g"]], "top": "?"}], "h": 210}, {"k": "eq", "rows": ["QR 2 + QR 1 = QR 3"]}], [{"k": "bar", "rows": [{"parts": [[236, "QR 2 and 36 dh", "b"], [142, "QR 1 and 42 dh", "g"]], "top": "?"}], "h": 210}, {"k": "eq", "rows": ["QR 2 + QR 1 = QR 3", "36 dh + 42 dh = 78 dh"], "size": 30}], {"k": "bar", "rows": [{"parts": [[236, "QR 2 and 36 dh", "b"], [142, "QR 1 and 42 dh", "g"]], "top": "QR 3 and 78 dh"}]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "How many riyals from QR 4 to QR 6?"},
   "goal": "We find: QR 6 − QR 3 and 45 dh = ?",
   "steps": [
    "Draw a number line from QR 3 and 45 dh to QR 6.",
@@ -127,6 +129,7 @@
   "seePics": [-1, {"k": "bar", "rows": [{"parts": [[2, "QR 2", "r"], [1, "QR 1", "b"]], "lab": "riyals", "top": "?"}, {"parts": [[65, "65 dh", "r"], [50, "50 dh", "b"]], "lab": "dirhams"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[2, "QR 2", "r"], [1, "QR 1", "b"]], "lab": "riyals", "top": "QR 3"}, {"parts": [[65, "65 dh", "r"], [50, "50 dh", "b"]], "lab": "dirhams", "top": "?"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[2, "QR 2", "r"], [1, "QR 1", "b"], [1, "QR 1", "g"]], "lab": "riyals", "top": "?"}, {"parts": [[100, "100 dh", "g"], [15, "15 dh", "b"]], "lab": "dirhams", "under": [[0, 0, "= QR 1"]]}], "fit": true}]
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "How many dirhams take us to QR 3?"},
   "goal": "We find: QR 7 − QR 2 and 40 dh.",
   "steps": [
    "Draw a number line from QR 2 and 40 dh to QR 7.",
@@ -316,6 +319,7 @@
   "answer": "82 − 55 = 27."
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "How far is it from QR 6 and 75 dh to QR 7?"},
   "goal": "We find: the change from QR 10 for QR 6 and 75 dh.",
   "steps": [
    "Draw a number line from QR 6 and 75 dh to QR 10.",
@@ -336,6 +340,7 @@
   "makePics": [-1, {"k": "open", "stops": ["QR 6 and 75 dh", "QR 10"], "jumps": []}, {"k": "gk", "p": [["mon", ["c25"], {}], ["t", "QR 6 and 75 dh → QR 7", "b", 30]]}, {"k": "gk", "p": [["mon", ["c25", "n1", "n1", "n1"], {}], ["t", "QR 6 and 75 dh → QR 10", "b", 30]]}, {"k": "gk", "p": [["mon", ["c25", "n1", "n1", "n1"], {}], ["t", "?", "r", 40]]}]
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "How many dirhams from QR 4 and 35 dh to QR 5?"},
   "goal": "We find: QR 10 − QR 4 and 35 dh = ?",
   "steps": [
    "Draw a number line from QR 4 and 35 dh to QR 10.",
@@ -355,6 +360,7 @@
   "makePics": [-1, {"k": "open", "stops": ["QR 4 and 35 dh", "QR 10"], "jumps": []}, {"k": "gk", "p": [["mon", ["c50", "c10", "c5"], {}], ["t", "QR 4 and 35 dh → QR 5", "b", 30]]}, {"k": "gk", "p": [["mon", ["c50", "c10", "c5", "n5"], {}], ["t", "QR 4 and 35 dh → QR 10", "b", 30]]}, {"k": "gk", "p": [["mon", ["c50", "c10", "c5", "n5"], {}], ["t", "?", "r", 40]]}]
  },
  "pre-0": {
+  "asks": {"n": 4, "1": "How can we split 135 dh to make QR 1?"},
   "goal": "We find: 135 dh = QR ? and ? dh",
   "steps": [
    "100 dh = QR 1.",
@@ -406,6 +412,7 @@
   "keep": [0, {"k": "gk", "p": [["bar", [["", [[60, "60 dh", "r"], [50, "50 dh", "b"]]]], {"top": "110 dh"}], ["eq", "60 + 50 = [110]", 34]]}, {"k": "gk", "p": [["bar", [["", [[100, "100 dh = QR 1", "g"], [22, "10 dh", "y"]]]], {"top": "110 dh"}]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1", "n1", "c10"]], ["eq", "QR 5 + QR 1 = QR [6]", 34], ["t", "The card says QR 5 and 10 dh.", "k", 24]]}, {"k": "gk", "p": [["eq", "QR 6 and 10 dh", 40], ["opt", ["True", ["False", "now"]]]]}]
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Which 2 amounts under 100 dh make 120 dh?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "QR 6 and 20 dh is QR 5 and 120 dh.",

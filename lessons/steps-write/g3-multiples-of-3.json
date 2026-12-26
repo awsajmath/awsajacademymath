@@ -18,6 +18,7 @@
   "answer": "The missing numbers are 15, 21 and 24."
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "How many jumps of 3 land on 27?"},
   "goal": "We decide: is 27 a multiple of 3?",
   "steps": [
    "Count in 3s: 3, 6, 9, 12, 15, 18, 21, 24, 27.",
@@ -36,6 +37,7 @@
   "keep": [{"k": "line", "lo": 0, "hi": 27, "step": 3, "jumps": [[0, 3, ""], [3, 6, ""], [6, 9, ""], [9, 12, ""], [12, 15, ""], [15, 18, ""], [18, 21, ""], [21, 24, ""], [24, 27, ""]]}, {"k": "line", "lo": 0, "hi": 27, "step": 3, "jumps": [[0, 3, ""], [3, 6, ""], [6, 9, ""], [9, 12, ""], [12, 15, ""], [15, 18, ""], [18, 21, ""], [21, 24, ""], [24, 27, ""]], "ring": [27]}, [{"k": "line", "lo": 0, "hi": 27, "step": 3, "jumps": [[0, 3, "1"], [3, 6, "2"], [6, 9, "3"], [9, 12, "4"], [12, 15, "5"], [15, 18, "6"], [18, 21, "7"], [21, 24, "8"], [24, 27, "9"]], "ring": [27]}, {"k": "gk", "p": [["eq", "? × 3 = 27", 36]]}], [{"k": "line", "lo": 0, "hi": 27, "step": 3, "jumps": [[0, 3, "1"], [3, 6, "2"], [6, 9, "3"], [9, 12, "4"], [12, 15, "5"], [15, 18, "6"], [18, 21, "7"], [21, 24, "8"], [24, 27, "9"]], "ring": [27]}, {"k": "gk", "p": [["eq", "27 = {b:9} × 3", 36]]}, {"k": "gk", "p": [["opt", [["Yes", "now"], "No"], {"per": 4}]]}]]
  },
  "warm-2": {
+  "asks": {"n": 3, "2": "Which number has more tens: 468 or 486?"},
   "goal": "We find: the greater number, 468 or 486.",
   "steps": [
    "The hundreds are the same. Compare the tens: 6 and 8.",
@@ -143,6 +145,7 @@
   "answer": "7 × 3 = 21."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "What is 15 + 3?"},
   "goal": "We find: 5 × 3 + 1 × 3. We circle the answer.",
   "steps": [
    "5 × 3 = 15.",
@@ -158,6 +161,7 @@
   "answer": "c) 18."
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "10 groups of 3 and 2 groups of 3: how many groups?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "8 × 3: count in 3s, 8 times to 24. True.",
@@ -173,6 +177,7 @@
   "answer": "True. True. False (21 × 3 = 63)."
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "Where is the short hand? What is the hour?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
@@ -253,6 +258,7 @@
   "answer": "The missing number is 12."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Which numbers are not in the count of 3s?"},
   "goal": "We decide: which numbers are multiples of 3?",
   "steps": [
    "Count in 3s: 3, 6, 9, 12, 15, 18, 21.",
@@ -270,6 +276,7 @@
   "keep": [{"k": "gk", "p": [["nl", 0, 21, 3, {"j": [[0, 3, "+3", 1], [3, 6, "+3", 1], [6, 9, "+3", 1], [9, 12, "+3", 1], [12, 15, "+3", 1], [15, 18, "+3", 1], [18, 21, "+3", 1]], "m": {}, "l": 3}]]}, {"k": "gk", "p": [["nl", 0, 21, 3, {"j": [[0, 3, "+3", 0], [3, 6, "+3", 0], [6, 9, "+3", 0], [9, 12, "+3", 0], [12, 15, "+3", 0], [15, 18, "+3", 0], [18, 21, "+3", 0]], "m": {}, "l": 3}], ["opt", [["9", "now"], ["14", "now"], ["15", "now"], ["20", "now"], ["18", "now"]], {}]]}, {"k": "gk", "p": [["nl", 0, 21, 3, {"j": [[0, 3, "+3", 0], [3, 6, "+3", 0], [6, 9, "+3", 0], [9, 12, "+3", 0], [12, 15, "+3", 0], [15, 18, "+3", 0], [18, 21, "+3", 0]], "m": {"14": "r", "20": "r"}, "l": [0, 3, 6, 9, 12, 18]}], ["opt", ["9", ["14", "now"], "15", ["20", "now"], "18"], {}]]}, {"k": "gk", "p": [["nl", 0, 21, 3, {"j": [[0, 3, "+3", 0], [3, 6, "+3", 0], [6, 9, "+3", 0], [9, 12, "+3", 0], [12, 15, "+3", 0], [15, 18, "+3", 0], [18, 21, "+3", 0]], "m": {"9": "b", "15": "b", "18": "b"}, "l": 3}], ["opt", [["9", "now"], ["14", "dim"], ["15", "now"], ["20", "dim"], ["18", "now"]], {}]]}]
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "How many groups of 3 are in 16? What is left?"},
   "goal": "We decide: is 16 a multiple of 3?",
   "steps": [
    "Count in 3s: 12, 15, 18. 16 is not there.",
@@ -306,6 +313,7 @@
   "pic": {"first": true, "make": [["Make 10 towers of 3 cubes. How many cubes is that?", {"k": "arr", "r": 3, "c": 10, "as": "cube", "top": "10 towers", "side": "3"}], ["That is 30 cubes. Now make 3 more towers of 3. How many cubes is that?", [{"k": "arr", "r": 3, "c": 10, "as": "cube", "top": "30"}, {"k": "arr", "r": 3, "c": 3, "as": "cube", "top": "3 towers", "side": "3"}]], ["That is 9 cubes. Put all the towers together. How many cubes in all? Is any cube left over?", {"k": "arr", "r": 3, "c": 13, "as": "cube", "cuts": [10], "top": "?"}]], "see": [["Look at 13 groups of 3. The cut is after 10 groups.", {"k": "arr", "r": 3, "c": 13, "as": "dot", "cuts": [10], "side": "3"}], ["10 groups of 3 is 30. 3 groups of 3 is 9. Add them.", [{"k": "arr", "r": 3, "c": 13, "as": "dot", "cuts": [10], "side": "3"}, {"k": "gk", "p": [["eq", "30 + 9 = [?]", 36]]}]], ["Look for dots left over. Every dot is in a group of 3. How many groups?", [{"k": "arr", "r": 3, "c": 13, "as": "dot", "cuts": [10], "side": "3"}, {"k": "gk", "p": [["eq", "39 = [?] × 3", 36]]}]], ["So decide: is 39 a multiple of 3? Circle Yes or No.", [{"k": "arr", "r": 3, "c": 13, "as": "dot", "cuts": [10], "side": "3"}, {"k": "gk", "p": [["opt", ["Yes", "No"], {"per": 4}]]}]]]}
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Which numbers in the first row do we color?"},
   "goal": "We find: the multiples of 3 up to 30.",
   "steps": [
    "Start at 3.",
@@ -434,6 +442,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 3 + 3 × 3 = 8 × 3"]}]], "write": [{"k": "eq", "rows": ["? × 3 + 3 × 3 = 8 × 3"]}, {"k": "eq", "rows": ["5 × 3 + 3 × 3 = 8 × 3"]}, {"k": "eq", "rows": ["5 × 3 + 3 × 3 = 8 × 3"]}, {"k": "eq", "rows": ["5 × 3 + 3 × 3 = 8 × 3", "6 × 3 + 2 × 3 = 8 × 3", "4 × 3 + 4 × 3 = 8 × 3"]}]}
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "How many groups of 3 make 12?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Make a number with 2 cards: 12.",

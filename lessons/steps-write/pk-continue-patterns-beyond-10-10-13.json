@@ -265,6 +265,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 3, "2": "How many more blue each time?"},
   "goal": "We find: what is the same and what changes.",
   "steps": [
    "Point to the red frames. Each is 10.",
@@ -438,6 +439,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "What comes just after 11?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 1 more counter in the first box: 11.",
@@ -455,6 +457,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M28.6 199a19.4 19.4 0 1 0 38.8 0a19.4 19.4 0 1 0 -38.8 0z", "y"]]}, {"k": "own", "marks": [["paint", "M28.6 199a19.4 19.4 0 1 0 38.8 0a19.4 19.4 0 1 0 -38.8 0z", "y"], ["ring", 332.9, 43.3, 305.4, 241.5]]}, {"k": "own", "marks": [["paint", "M28.6 199a19.4 19.4 0 1 0 38.8 0a19.4 19.4 0 1 0 -38.8 0z", "y"], ["paint", "M356.6 199a19.4 19.4 0 1 0 38.8 0a19.4 19.4 0 1 0 -38.8 0z", "y"], ["paint", "M410.6 199a19.4 19.4 0 1 0 38.8 0a19.4 19.4 0 1 0 -38.8 0z", "y"]]}, {"k": "own", "marks": [["paint", "M28.6 199a19.4 19.4 0 1 0 38.8 0a19.4 19.4 0 1 0 -38.8 0z", "y"], ["paint", "M356.6 199a19.4 19.4 0 1 0 38.8 0a19.4 19.4 0 1 0 -38.8 0z", "y"], ["paint", "M410.6 199a19.4 19.4 0 1 0 38.8 0a19.4 19.4 0 1 0 -38.8 0z", "y"]]}]}
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Which number comes after 11?"},
   "goal": "We find: one that works.",
   "steps": [
    "Start with 10.",

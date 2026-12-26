@@ -1,5 +1,6 @@
 {
  "pre-2": {
+  "asks": {"n": 3, "1": "How much do 2 coins of 50 dh make?"},
   "goal": "We find: how many dirhams make QR 1.",
   "steps": [
    "QR 1 is worth the same as 2 coins of 50 dh.",
@@ -31,6 +32,7 @@
   "answer": "QR 5 and 8 dh = 508 dh."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which is greater: 6 hundreds or 3 hundreds?"},
   "goal": "We find: <, > or = for 651 and 372.",
   "steps": [
    "Compare the hundreds: 6 and 3.",
@@ -75,6 +77,7 @@
   "answer": "9 × 6 = 54."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 2,748 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 4.",
@@ -93,6 +96,7 @@
   "answer": "2,748 rounds to 2,750."
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "In QR 5 and 35 dh, is the 3 riyals or dirhams?"},
   "goal": "We find: what is the 3 worth in each amount?",
   "steps": [
    "QR 3 and 24 dh: the 3 is in the ones of riyals.",
@@ -109,6 +113,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["tbl", [["amount", "the 3 is worth"], ["QR 3 and 24 dh", "QR 3"], ["QR 13 and 52 dh", "QR 3"], ["QR 5 and 35 dh", "30 dh"]]]]}]
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "What are 2 tens worth?"},
   "goal": "We find: what is the 2 worth in QR 3 and 24 dh?",
   "steps": [
    "24 dh is 2 tens and 4 ones.",
@@ -125,6 +130,7 @@
   "answer": "The 2 is worth 20 dh."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Which is more: 40 dh or 4 dh?"},
   "goal": "We find: QR 37 and 40 dh ? QR 37 and 4 dh",
   "steps": [
    "Riyals: QR 37 and QR 37. The same.",
@@ -142,6 +148,7 @@
   "keep": [1, 2, 2, {"k": "gk", "p": [["row", ["opt", ["QR 37 and 40 dh"], {"z": 26}], ["eq", "{b:>}", 50], ["opt", ["QR 37 and 4 dh"], {"z": 26}], {"gap": 16}]]}]
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "The riyals are the same. What do we compare next?"},
   "goal": "We find: QR 7 and 43 dh ? QR 7 and 34 dh",
   "steps": [
    "Riyals: QR 7 and QR 7. The same.",
@@ -159,6 +166,7 @@
   "keep": [1, 2, 2, {"k": "gk", "p": [["pv", ["QR tens", "QR ones", "dh tens", "dh ones"], [["", "7", "4", "3"], ["", "7", "3", "4"]], {"hl": [2, 3]}], ["eq", "{r:QR 7 and 43 dh} > {b:QR 7 and 34 dh}", 30]]}]
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Which is less: 7 dh or 70 dh?"},
   "goal": "We find: QR 4 and 7 dh ? QR 4 and 70 dh",
   "steps": [
    "Riyals: QR 4 and QR 4. The same.",
@@ -176,6 +184,7 @@
   "keep": [1, 2, {"k": "gk", "p": [["bar", [["7 dh", [[7, "", "r"]]], ["70 dh", [[70, "70 dh", "b"]]]], {}], ["eq", "7 < 70", 36]]}, {"k": "gk", "p": [["bar", [["7 dh", [[7, "", "r"]]], ["70 dh", [[70, "70 dh", "b"]]]], {}], ["eq", "QR 4 and 7 dh  {b:<}  QR 4 and 70 dh", 30]]}]
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "Which is less: 8 dh or 80 dh?"},
   "goal": "We find: is QR 3 and 8 dh > QR 3 and 80 dh true?",
   "steps": [
    "Riyals: QR 3 and QR 3. The same.",
@@ -192,6 +201,7 @@
   "answer": "False, because the riyals are the same and 8 dh is less than 80 dh."
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "Do we need to compare the dirhams? Why?"},
   "goal": "We find: which class saves more?",
   "steps": [
    "3A saves QR 24 and 17 dh. 3B saves QR 27 and 41 dh.",
@@ -210,6 +220,7 @@
   "keep": [0, 1, 2, 3, {"k": "gk", "p": [["eq", "{b:27} > {r:24}", 44], ["opt", ["3A", ["3B", "now"]]]]}]
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Which is more: QR 46 or QR 45?"},
   "goal": "We find: the greatest amount.",
   "steps": [
    "Look at the riyals: 4, 46, 6 and 45.",
@@ -244,6 +255,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["QR 6 and ? dh"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["QR 6 and ? dh"]}], [{"k": "own"}, {"k": "eq", "rows": ["QR 6 and ? dh"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["QR 6 and 50 dh", "QR 6 and 25 dh", "QR 6 and 10 dh"]}]]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Is QR 4 and 50 dh too big?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Count in 50 dh: QR 2 and 50 dh is too small.",
@@ -262,6 +274,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["QR 2 and 70 dh < QR ? and ? dh < QR 4 and 40 dh"]}]], "write": [{"k": "eq", "rows": ["QR 2 and 70 dh < QR ? and ? dh < QR 4 and 40 dh"]}, {"k": "eq", "rows": ["QR 2 and 70 dh < QR ? and ? dh < QR 4 and 40 dh"]}, {"k": "eq", "rows": ["QR 2 and 70 dh < QR ? and ? dh < QR 4 and 40 dh"]}, {"k": "eq", "rows": ["QR 2 and 70 dh < QR ? and ? dh < QR 4 and 40 dh"]}]}
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "B and D both have QR 3. Which is less?"},
   "goal": "We find: the order from smallest to greatest.",
   "steps": [
    "Compare the riyals first. B and D have QR 3. A and C have QR 13.",
@@ -285,6 +298,7 @@
   ]
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "How many coins of 25 dh make QR 1?"},
   "goal": "We decide: which is more money, 4 notes of QR 1 or 10 coins of 25 dh?",
   "steps": [
    "A: 4 × 1 = 4. A is QR 4.",
@@ -317,6 +331,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Is QR 1 and 99 dh nearer to 1 or 2?"},
   "goal": "We find: the letter for each amount.",
   "steps": [
    "QR 4 and 50 dh is halfway from 4 to 5. This is arrow B.",
@@ -410,6 +425,7 @@
   "mid": {"1": ["10"], "3": ["55"]}
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "A and C both have QR 5. Which is more?"},
   "goal": "We find: the order from greatest to smallest.",
   "steps": [
    "Compare the riyals first. 55 > 50, and 50 > 5. D is first, then B.",
@@ -442,6 +458,7 @@
   "box": ["D", "B", "C", "A"]
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "The riyals are the same. Which has more dirhams?"},
   "boxes": [">"],
   "goal": "We decide: <, > or = for the 2 amounts.",
   "steps": [
@@ -460,6 +477,7 @@
   "keep": [{"k": "eq", "rows": ["QR 40 and 7 dh _ QR 40 and 3 dh"], "size": 30}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["left", "40", "7"], ["right", "40", "3"]], "first": true, "hc": [1]}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["left", "40", "7"], ["right", "40", "3"]], "first": true, "hc": [2]}, [{"k": "tab", "head": ["", "QR", "dh"], "rows": [["left", "40", "7"], ["right", "40", "3"]], "first": true, "hc": [2], "h": 210}, {"k": "eq", "rows": ["QR 40 and 7 dh [>] QR 40 and 3 dh"], "size": 30}]]
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "What do we compare first: riyals or dirhams?"},
   "boxes": ["B", "A", "D", "C"],
   "goal": "We find: the order from smallest to greatest.",
   "steps": [

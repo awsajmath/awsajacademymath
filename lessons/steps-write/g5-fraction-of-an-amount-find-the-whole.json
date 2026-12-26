@@ -349,6 +349,7 @@
   "fill": ["60"]
  },
  "youdo-7": {
+  "asks": {"n": 3, "1": "What is 2⁄5 of 40?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "1/3 of 60: 60 ÷ 3 = 20. Same: true.",
@@ -442,6 +443,7 @@
   "answer": "9 × 8 = 72."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 9. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 6,749 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 4.",
@@ -524,6 +526,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "How many parts of the bar does 30 fill?"},
   "goal": "We decide: is 30 the whole?",
   "steps": [
    "The bar has 6 equal parts.",

@@ -1,5 +1,6 @@
 {
  "pre-1": {
+  "asks": {"n": 6, "2": "Look at 0. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 3,404 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 4.",
@@ -18,6 +19,7 @@
   "answer": "3,404 rounds to 3,400."
  },
  "ido-0": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 427,241 rounded to the nearest 10,000.",
   "steps": [
    "Circle the ten thousands digit: 2.",
@@ -36,6 +38,7 @@
   "answer": "427,241 rounds to 430,000."
  },
  "ido-1": {
+  "asks": {"n": 6, "2": "Look at 2. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 427,241 rounded to the nearest 100,000.",
   "steps": [
    "Circle the hundred thousands digit: 4.",
@@ -54,6 +57,7 @@
   "answer": "427,241 rounds to 400,000."
  },
  "ido-2": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 32,847 rounded to the nearest 1,000.",
   "steps": [
    "Circle the thousands digit: 2.",
@@ -73,6 +77,7 @@
   "pic": {"fp": "4shvh6", "make": [["Make a floor number line. Put a card at each end: 32,000 and 33,000.", {"k": "line", "lo": 32000, "hi": 33000, "step": 100, "lab": [32000, 33000]}], ["Which number is halfway? Put an empty card there.", {"k": "line", "lo": 32000, "hi": 33000, "step": 100, "lab": [32000, 33000], "ask": [32500]}], ["Halfway is 32,500. Write it on the card.", {"k": "line", "lo": 32000, "hi": 33000, "step": 100, "lab": [32000, 32500, 33000]}], ["Stand on 32,847. Which end is closer to you?", {"k": "line", "lo": 32000, "hi": 33000, "step": 100, "lab": [32000, 32500, 33000], "pts": [[32847, "32,847", "r"]]}]], "see": [["Look at the line. The red arrow is at 32,847.", {"k": "own", "marks": [["t", 550, 14, "32,847", "r", 26]]}], ["Ahmed looks at the 2. What place is the 2 in?", [{"k": "own", "marks": [["t", 550, 14, "32,847", "r", 26]], "h": 130}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["32,847"], "ring": [[0, "Th"]]}]], ["The 2 is thousands. We look one place to the right: the hundreds.", [{"k": "own", "marks": [["t", 550, 14, "32,847", "r", 26]], "h": 130}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["32,847"], "hl": ["H"]}]], ["8 hundreds. Halfway is 5 hundreds. Is the red arrow before or after halfway?", {"k": "own", "marks": [["ring", 292, 110, 116, 44], ["t", 550, 14, "32,847", "r", 26]]}], ["So circle the end that is closer. Write the number.", {"k": "own", "marks": [["t", 550, 14, "32,847", "r", 26], ["t", 350, 30, "rounds to ?", "b", 28]]}]], "write": [{"k": "rnd", "rd": {"kind": "one", "it": [["32,847", 3]]}, "at": 0}, {"k": "rnd", "rd": {"kind": "one", "it": [["32,847", 3]]}, "at": 1}, {"k": "rnd", "rd": {"kind": "one", "it": [["32,847", 3]]}, "at": 2}, {"k": "rnd", "rd": {"kind": "one", "it": [["32,847", 3]]}, "at": 3}, {"k": "rnd", "rd": {"kind": "one", "it": [["32,847", 3]]}, "at": 4}, {"k": "rnd", "rd": {"kind": "one", "it": [["32,847", 3]]}, "at": "end"}]}
  },
  "wedo-0": {
+  "asks": {"n": 6, "2": "Look at 3. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 563,180 rounded to the nearest 10,000.",
   "steps": [
    "Circle the ten thousands digit: 6.",
@@ -91,6 +96,7 @@
   "answer": "563,180 rounds to 560,000."
  },
  "wedo-1": {
+  "asks": {"n": 6, "2": "Look at 9. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 8,982,604 rounded to the nearest 1,000,000.",
   "steps": [
    "Circle the millions digit: 8.",
@@ -109,6 +115,7 @@
   "answer": "8,982,604 rounds to 9,000,000."
  },
  "wedo-2": {
+  "asks": {"n": 10, "7": "The neighbor is 4. Does the 5 go up or rest?"},
   "goal": "We find: 547,639 rounded to the nearest 100, 1,000, 10,000 and 100,000.",
   "steps": [
    "Nearest 100: circle the hundreds digit, 6. Its neighbor is 3.",
@@ -131,6 +138,7 @@
   "pic": {"fp": "17jr22g", "make": [["Put 547,639 on a place value chart with counters.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 5, "TTh": 4, "Th": 7, "H": 6, "T": 3, "O": 9}]}], ["Nearest 100: look at the tens. The digit is 3. Is it 5 or more, or 4 or less?", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 5, "TTh": 4, "Th": 7, "H": 6, "T": 3, "O": 9}], "hl": ["T"]}], ["Nearest 1,000: look at the hundreds. The digit is 6. Is it 5 or more, or 4 or less?", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 5, "TTh": 4, "Th": 7, "H": 6, "T": 3, "O": 9}], "hl": ["H"]}], ["Nearest 10,000: look at the thousands. The digit is 7. Is it 5 or more, or 4 or less?", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 5, "TTh": 4, "Th": 7, "H": 6, "T": 3, "O": 9}], "hl": ["Th"]}], ["Nearest 100,000: look at the ten thousands. The digit is 4. Is it 5 or more, or 4 or less?", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 5, "TTh": 4, "Th": 7, "H": 6, "T": 3, "O": 9}], "hl": ["TTh"]}]], "see": [["Look at the 4 rows. We round 547,639 four times.", {"k": "own", "crop": [0, -52, 588, 348], "marks": [["t", 294, -24, "547,639", "r", 38]]}], ["Nearest 100: find 547,639 between 547,600 and 547,700. Halfway is 547,650. Which end is closer?", [{"k": "own", "marks": [["ring", 6, 6, 576, 68]], "h": 150}, {"k": "line", "lo": 547600, "hi": 547700, "step": 10, "lab": [547600, 547650, 547700], "pts": [[547639, "547,639", "r"]], "ring": [547650]}]], ["Nearest 1,000: find 547,639 between 547,000 and 548,000. Halfway is 547,500. Which end is closer?", [{"k": "own", "marks": [["ring", 6, 78, 576, 68]], "h": 150}, {"k": "line", "lo": 547000, "hi": 548000, "step": 100, "lab": [547000, 547500, 548000], "pts": [[547639, "547,639", "r"]], "ring": [547500]}]], ["Nearest 10,000: find 547,639 between 540,000 and 550,000. Halfway is 545,000. Which end is closer?", [{"k": "own", "marks": [["ring", 6, 150, 576, 68]], "h": 150}, {"k": "line", "lo": 540000, "hi": 550000, "step": 1000, "lab": [540000, 545000, 550000], "pts": [[547639, "547,639", "r"]], "ring": [545000]}]], ["Nearest 100,000: find 547,639 between 500,000 and 600,000. Halfway is 550,000. Which end is closer?", [{"k": "own", "marks": [["ring", 6, 222, 576, 68]], "h": 150}, {"k": "line", "lo": 500000, "hi": 600000, "step": 10000, "lab": [500000, 550000, 600000], "pts": [[547639, "547,639", "r"]], "ring": [550000]}]], ["So write the closer number in each box.", {"k": "own", "marks": [["t", 434, 40, "?", "r", 34], ["t", 434, 112, "?", "r", 34], ["t", 434, 184, "?", "r", 34], ["t", 434, 256, "?", "r", 34]]}]], "write": [{"k": "rnd", "rd": {"kind": "table", "it": [["547,639", 2], ["547,639", 3], ["547,639", 4], ["547,639", 5]]}, "at": 0}, {"k": "rnd", "rd": {"kind": "table", "it": [["547,639", 2], ["547,639", 3], ["547,639", 4], ["547,639", 5]]}, "at": 1}, {"k": "rnd", "rd": {"kind": "table", "it": [["547,639", 2], ["547,639", 3], ["547,639", 4], ["547,639", 5]]}, "at": 2}, {"k": "rnd", "rd": {"kind": "table", "it": [["547,639", 2], ["547,639", 3], ["547,639", 4], ["547,639", 5]]}, "at": 3}, {"k": "rnd", "rd": {"kind": "table", "it": [["547,639", 2], ["547,639", 3], ["547,639", 4], ["547,639", 5]]}, "at": 4}, {"k": "rnd", "rd": {"kind": "table", "it": [["547,639", 2], ["547,639", 3], ["547,639", 4], ["547,639", 5]]}, "at": 5}, {"k": "rnd", "rd": {"kind": "table", "it": [["547,639", 2], ["547,639", 3], ["547,639", 4], ["547,639", 5]]}, "at": 6}, {"k": "rnd", "rd": {"kind": "table", "it": [["547,639", 2], ["547,639", 3], ["547,639", 4], ["547,639", 5]]}, "at": 7}, {"k": "rnd", "rd": {"kind": "table", "it": [["547,639", 2], ["547,639", 3], ["547,639", 4], ["547,639", 5]]}, "at": 8}, {"k": "rnd", "rd": {"kind": "table", "it": [["547,639", 2], ["547,639", 3], ["547,639", 4], ["547,639", 5]]}, "at": "end"}]}
  },
  "wedo-3": {
+  "asks": {"n": 8, "1": "37,500: look at the digit next to the thousands. Up the score, or let it rest?"},
   "goal": "We find: the numbers that round to 38,000.",
   "steps": [
    "Round each number to the nearest 1,000.",
@@ -152,6 +160,7 @@
   "pic": {"fp": "1hyocbi", "make": [["Lay tape on the floor from 37,000 to 39,000. Put a card on 38,000.", {"k": "line", "lo": 37000, "hi": 39000, "step": 100, "lab": [37000, 38000, 39000], "ring": [38000]}], ["Fold each side in half to find the 2 halfway points. Put a counter on each fold.", {"+": 1, "pts": [[37500, "fold"], [38500, "fold"]]}], ["Halfway rounds up. Color from 37,500 to just before 38,500. Everything here rounds to 38,000.", {"+": 1, "shade": [[37500, 38490]]}], ["Place each number card. Is it in the colored part?", [{"k": "cards", "items": ["37,500", "38,499", "38,500", "37,499", "38,050"]}, {"k": "line", "lo": 37000, "hi": 39000, "step": 100, "lab": [37000, 38000, 39000], "shade": [[37500, 38490]]}]]], "see": [["38,000 is between 37,000 and 39,000. Mark halfway on each side.", {"k": "line", "lo": 37000, "hi": 39000, "step": 100, "lab": [37000, 38000, 39000], "ring": [38000], "pts": [[37500, "37,500"], [38500, "38,500"]]}], ["37,500 is halfway and rounds up. Shade from there to just before 38,500.", {"+": 1, "shade": [[37500, 38490]]}], ["Look closely at the start of the shading. Then look at the end. Which numbers are inside?", [{"k": "line", "lo": 37495, "hi": 37505, "step": 1, "lab": [37495, 37500, 37505], "shade": [[37500, 37505]], "pts": [[37499, "37,499"], [37500, "37,500"]]}, {"k": "line", "lo": 38495, "hi": 38505, "step": 1, "lab": [38495, 38500, 38505], "shade": [[38495, 38499.5]], "pts": [[38499, "38,499"], [38500, "38,500"]]}]], ["Now find 38,050 on the line. Is it inside the shaded part?", {"k": "line", "lo": 37000, "hi": 39000, "step": 100, "lab": [37000, 38000, 39000], "ring": [38000], "shade": [[37500, 38490]], "pts": [[38050, "38,050"]]}], ["So circle every number that is in the shaded part.", [{"k": "cards", "items": ["37,500", "38,499", "38,500", "37,499", "38,050"]}, {"k": "line", "lo": 37000, "hi": 39000, "step": 100, "lab": [37000, 38000, 39000], "shade": [[37500, 38490]]}]]], "write": [{"k": "rnd", "rd": {"kind": "list", "it": [["37,500", 3], ["38,499", 3], ["38,500", 3], ["37,499", 3], ["38,050", 3]], "target": "38,000"}, "at": "start"}, {"k": "rnd", "rd": {"kind": "list", "it": [["37,500", 3], ["38,499", 3], ["38,500", 3], ["37,499", 3], ["38,050", 3]], "target": "38,000"}, "at": 0}, {"k": "rnd", "rd": {"kind": "list", "it": [["37,500", 3], ["38,499", 3], ["38,500", 3], ["37,499", 3], ["38,050", 3]], "target": "38,000"}, "at": 1}, {"k": "rnd", "rd": {"kind": "list", "it": [["37,500", 3], ["38,499", 3], ["38,500", 3], ["37,499", 3], ["38,050", 3]], "target": "38,000"}, "at": 2}, {"k": "rnd", "rd": {"kind": "list", "it": [["37,500", 3], ["38,499", 3], ["38,500", 3], ["37,499", 3], ["38,050", 3]], "target": "38,000"}, "at": 3}, {"k": "rnd", "rd": {"kind": "list", "it": [["37,500", 3], ["38,499", 3], ["38,500", 3], ["37,499", 3], ["38,050", 3]], "target": "38,000"}, "at": 4}, {"k": "rnd", "rd": {"kind": "list", "it": [["37,500", 3], ["38,499", 3], ["38,500", 3], ["37,499", 3], ["38,050", 3]], "target": "38,000"}, "at": 5}, {"k": "rnd", "rd": {"kind": "list", "it": [["37,500", 3], ["38,499", 3], ["38,500", 3], ["37,499", 3], ["38,050", 3]], "target": "38,000"}, "at": "end"}]}
  },
  "wedo-4": {
+  "asks": {"n": 6, "2": "Look at 5. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 65,000 rounded to the nearest 10,000.",
   "steps": [
    "Circle the ten thousands digit: 6.",
@@ -170,6 +179,7 @@
   "answer": "65,000 rounds to 70,000. Circle b) 70,000."
  },
  "youdo-0": {
+  "asks": {"n": 6, "2": "Look at 3. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 46,372 rounded to the nearest 1,000.",
   "steps": [
    "Circle the thousands digit: 6.",
@@ -188,6 +198,7 @@
   "answer": "46,372 rounds to 46,000."
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "Is 34,682 before or after halfway from 30,000 to 40,000?"},
   "goal": "We find: 34,682 rounded to the nearest 1,000 and 10,000.",
   "steps": [
    "Nearest 1,000: 34,682 is between 34,000 and 35,000. It is after halfway (34,500).",
@@ -205,6 +216,7 @@
   "keep": [{"k": "line", "lo": 34000, "hi": 35000, "step": 100, "lab": "ends", "pts": [[34682, "34,682", "o"]], "half": 34500}, {"k": "line", "lo": 30000, "hi": 40000, "step": 1000, "lab": "ends", "pts": [[34682, "34,682", "o"]], "half": 35000}, [{"k": "gk", "p": [["t", "nearest 1,000: 35,000", "k", 26]]}, {"k": "line", "lo": 34000, "hi": 35000, "step": 100, "lab": "ends", "pts": [[34682, "34,682", "o"]], "half": 34500, "ring": [35000]}, {"k": "gk", "p": [["t", "nearest 10,000: 30,000", "k", 26]]}, {"k": "line", "lo": 30000, "hi": 40000, "step": 1000, "lab": "ends", "pts": [[34682, "34,682", "o"]], "half": 35000, "ring": [30000]}]]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Is 4,712,300 before or after halfway?"},
   "goal": "We find: 4,712,300 rounded to the nearest 1,000,000.",
   "steps": [
    "4,712,300 is between 4,000,000 and 5,000,000.",
@@ -223,6 +235,7 @@
   "keep": [{"k": "line", "lo": 4000000, "hi": 5000000, "step": 100000, "lab": "ends"}, {"k": "line", "lo": 4000000, "hi": 5000000, "step": 100000, "lab": [4000000, 4500000, 5000000], "half": 4500000}, {"k": "line", "lo": 4000000, "hi": 5000000, "step": 100000, "lab": [4000000, 4500000, 5000000], "half": 4500000, "pts": [[4712300, "4,712,300", "r"]]}, {"k": "line", "lo": 4000000, "hi": 5000000, "step": 100000, "lab": [4000000, 4500000, 5000000], "half": 4500000, "pts": [[4712300, "4,712,300", "r"]], "ring": [5000000]}]
  },
  "youdo-1": {
+  "asks": {"n": 6, "2": "Look at 3. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 273,815 rounded to the nearest 10,000.",
   "steps": [
    "Circle the ten thousands digit: 7.",
@@ -241,6 +254,7 @@
   "answer": "273,815 rounds to 270,000."
  },
  "youdo-2": {
+  "asks": {"n": 6, "2": "Look at 2. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 3,250,000 rounded to the nearest 1,000,000.",
   "steps": [
    "Circle the millions digit: 3.",
@@ -259,6 +273,7 @@
   "answer": "3,250,000 rounds to 3,000,000."
  },
  "youdo-3": {
+  "asks": {"n": 10, "5": "The neighbor is 5. Does the 8 go up or rest?"},
   "goal": "We find: 68,547 rounded to the nearest 10, 100, 1,000 and 10,000.",
   "steps": [
    "Nearest 10: circle the tens digit, 4. Its neighbor is 7.",
@@ -281,6 +296,7 @@
   "pic": {"fp": "122cs2l", "make": [["Put 68,547 on a place value chart with counters.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 6, "Th": 8, "H": 5, "T": 4, "O": 7}]}], ["Nearest 10: look at the ones. The digit is 7. Is it 5 or more, or 4 or less?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 6, "Th": 8, "H": 5, "T": 4, "O": 7}], "hl": ["O"]}], ["Nearest 100: look at the tens. The digit is 4. Is it 5 or more, or 4 or less?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 6, "Th": 8, "H": 5, "T": 4, "O": 7}], "hl": ["T"]}], ["Nearest 1,000: look at the hundreds. The digit is 5. Is it 5 or more, or 4 or less?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 6, "Th": 8, "H": 5, "T": 4, "O": 7}], "hl": ["H"]}], ["Nearest 10,000: look at the thousands. The digit is 8. Is it 5 or more, or 4 or less?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 6, "Th": 8, "H": 5, "T": 4, "O": 7}], "hl": ["Th"]}]], "see": [["Look at the 4 rows. We round 68,547 four times.", {"k": "own", "crop": [0, -52, 588, 348], "marks": [["t", 294, -24, "68,547", "r", 38]]}], ["Nearest 10: find 68,547 between 68,540 and 68,550. Halfway is 68,545. Which end is closer?", [{"k": "own", "marks": [["ring", 6, 6, 576, 68]], "h": 150}, {"k": "line", "lo": 68540, "hi": 68550, "step": 1, "lab": [68540, 68545, 68550], "pts": [[68547, "68,547", "r"]], "ring": [68545]}]], ["Nearest 100: find 68,547 between 68,500 and 68,600. Halfway is 68,550. Which end is closer?", [{"k": "own", "marks": [["ring", 6, 78, 576, 68]], "h": 150}, {"k": "line", "lo": 68500, "hi": 68600, "step": 10, "lab": [68500, 68550, 68600], "pts": [[68547, "68,547", "r"]], "ring": [68550]}]], ["Nearest 1,000: find 68,547 between 68,000 and 69,000. Halfway is 68,500. Which end is closer?", [{"k": "own", "marks": [["ring", 6, 150, 576, 68]], "h": 150}, {"k": "line", "lo": 68000, "hi": 69000, "step": 100, "lab": [68000, 68500, 69000], "pts": [[68547, "68,547", "r"]], "ring": [68500]}]], ["Nearest 10,000: find 68,547 between 60,000 and 70,000. Halfway is 65,000. Which end is closer?", [{"k": "own", "marks": [["ring", 6, 222, 576, 68]], "h": 150}, {"k": "line", "lo": 60000, "hi": 70000, "step": 1000, "lab": [60000, 65000, 70000], "pts": [[68547, "68,547", "r"]], "ring": [65000]}]], ["So write the closer number in each box.", {"k": "own", "marks": [["t", 434, 40, "?", "r", 34], ["t", 434, 112, "?", "r", 34], ["t", 434, 184, "?", "r", 34], ["t", 434, 256, "?", "r", 34]]}]], "write": [{"k": "rnd", "rd": {"kind": "table", "it": [["68,547", 1], ["68,547", 2], ["68,547", 3], ["68,547", 4]]}, "at": 0}, {"k": "rnd", "rd": {"kind": "table", "it": [["68,547", 1], ["68,547", 2], ["68,547", 3], ["68,547", 4]]}, "at": 1}, {"k": "rnd", "rd": {"kind": "table", "it": [["68,547", 1], ["68,547", 2], ["68,547", 3], ["68,547", 4]]}, "at": 2}, {"k": "rnd", "rd": {"kind": "table", "it": [["68,547", 1], ["68,547", 2], ["68,547", 3], ["68,547", 4]]}, "at": 3}, {"k": "rnd", "rd": {"kind": "table", "it": [["68,547", 1], ["68,547", 2], ["68,547", 3], ["68,547", 4]]}, "at": 4}, {"k": "rnd", "rd": {"kind": "table", "it": [["68,547", 1], ["68,547", 2], ["68,547", 3], ["68,547", 4]]}, "at": 5}, {"k": "rnd", "rd": {"kind": "table", "it": [["68,547", 1], ["68,547", 2], ["68,547", 3], ["68,547", 4]]}, "at": 6}, {"k": "rnd", "rd": {"kind": "table", "it": [["68,547", 1], ["68,547", 2], ["68,547", 3], ["68,547", 4]]}, "at": 7}, {"k": "rnd", "rd": {"kind": "table", "it": [["68,547", 1], ["68,547", 2], ["68,547", 3], ["68,547", 4]]}, "at": 8}, {"k": "rnd", "rd": {"kind": "table", "it": [["68,547", 1], ["68,547", 2], ["68,547", 3], ["68,547", 4]]}, "at": "end"}]}
  },
  "youdo-4": {
+  "asks": {"n": 7, "2": "Look at 2. Is it 4 or less, or 5 or more?"},
   "goal": "We decide: is Ali right that 428,513 rounds to 328,513?",
   "steps": [
    "Circle the hundred thousands digit: 4.",
@@ -301,6 +317,7 @@
   "pic": {"fp": "1qml6tk", "make": [["Make a floor number line. Put a card at each end: 400,000 and 500,000.", {"k": "line", "lo": 400000, "hi": 500000, "step": 10000, "lab": "ends"}], ["Fold the line in half. Put the card 450,000 on the fold.", {"+": 1, "half": 450000, "lab": [400000, 450000, 500000]}], ["Stand on 428,513. Which end is closer to you?", {"+": 1, "pts": [[428513, "428,513"]]}]], "see": [["Mark 428,513. Which 2 hundred thousands is it between?", {"k": "line", "lo": 300000, "hi": 500000, "step": 10000, "lab": 100000, "pts": [[428513, "428,513"]]}], ["Mark halfway between them: 450,000. Is 428,513 before or after halfway?", {"+": 1, "half": 450000}], ["Look at Ali's number. Ali took away 100,000. Is 328,513 a multiple of 100,000?", {"k": "line", "lo": 300000, "hi": 500000, "step": 10000, "lab": 100000, "pts": [[428513, "428,513"], [328513, "328,513", "p"]], "jumps": [[428513, 328513, "− 100,000"]]}], ["So circle True or False. Write the closer hundred thousand.", {"k": "line", "lo": 300000, "hi": 500000, "step": 10000, "lab": 100000, "half": 450000, "pts": [[428513, "428,513"]]}]], "write": [{"k": "rnd", "rd": {"kind": "one", "it": [["428,513", 5]]}, "at": 0}, {"k": "rnd", "rd": {"kind": "one", "it": [["428,513", 5]]}, "at": 1}, {"k": "rnd", "rd": {"kind": "one", "it": [["428,513", 5]]}, "at": 2}, {"k": "rnd", "rd": {"kind": "one", "it": [["428,513", 5]]}, "at": 3}, {"k": "rnd", "rd": {"kind": "one", "it": [["428,513", 5]]}, "at": 4}, {"k": "rnd", "rd": {"kind": "one", "it": [["428,513", 5]]}, "at": 4}, {"k": "rnd", "rd": {"kind": "one", "it": [["428,513", 5]]}, "at": "end"}]}
  },
  "youdo-5": {
+  "asks": {"n": 6, "4": "How can we check on the number line?"},
   "goal": "We find: the number that rounds to 500,000.",
   "steps": [
    "Round each number to the nearest 100,000.",
@@ -409,6 +426,7 @@
   "answer": "10,000 ÷ 2 = 5,000."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 46 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 4.",
@@ -468,6 +486,7 @@
   }
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "The hundreds are the same. Which has fewer tens?"},
   "goal": "We decide: how 543 and 554 compare.",
   "steps": [
    "Hundreds: 5 and 5. They are the same.",
@@ -498,6 +517,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 6, "2": "Is 362,874 before or after halfway, 365,000?"},
   "goal": "We find: 362,874 rounded to the nearest 100, 1,000, 10,000 and 100,000.",
   "steps": [
    "Nearest 100: 362,874 is between 362,800 and 362,900, after 362,850. It is nearer 362,900.",
@@ -517,6 +537,7 @@
   "pic": {"fp": "iosb3g", "make": [["Put 362,874 on a place value chart with counters.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 3, "TTh": 6, "Th": 2, "H": 8, "T": 7, "O": 4}]}], ["Nearest 100: look at the tens. The digit is 7. Is it 5 or more, or 4 or less?", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 3, "TTh": 6, "Th": 2, "H": 8, "T": 7, "O": 4}], "hl": ["T"]}], ["Nearest 1,000: look at the hundreds. The digit is 8. Is it 5 or more, or 4 or less?", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 3, "TTh": 6, "Th": 2, "H": 8, "T": 7, "O": 4}], "hl": ["H"]}], ["Nearest 10,000: look at the thousands. The digit is 2. Is it 5 or more, or 4 or less?", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 3, "TTh": 6, "Th": 2, "H": 8, "T": 7, "O": 4}], "hl": ["Th"]}], ["Nearest 100,000: look at the ten thousands. The digit is 6. Is it 5 or more, or 4 or less?", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 3, "TTh": 6, "Th": 2, "H": 8, "T": 7, "O": 4}], "hl": ["TTh"]}]], "see": [["Look at the 4 rows. We round 362,874 four times.", {"k": "own", "crop": [0, -52, 588, 348], "marks": [["t", 294, -24, "362,874", "r", 38]]}], ["Nearest 100: find 362,874 between 362,800 and 362,900. Halfway is 362,850. Which end is closer?", [{"k": "own", "marks": [["ring", 6, 6, 576, 68]], "h": 150}, {"k": "line", "lo": 362800, "hi": 362900, "step": 10, "lab": [362800, 362850, 362900], "pts": [[362874, "362,874", "r"]], "ring": [362850]}]], ["Nearest 1,000: find 362,874 between 362,000 and 363,000. Halfway is 362,500. Which end is closer?", [{"k": "own", "marks": [["ring", 6, 78, 576, 68]], "h": 150}, {"k": "line", "lo": 362000, "hi": 363000, "step": 100, "lab": [362000, 362500, 363000], "pts": [[362874, "362,874", "r"]], "ring": [362500]}]], ["Nearest 10,000: find 362,874 between 360,000 and 370,000. Halfway is 365,000. Which end is closer?", [{"k": "own", "marks": [["ring", 6, 150, 576, 68]], "h": 150}, {"k": "line", "lo": 360000, "hi": 370000, "step": 1000, "lab": [360000, 365000, 370000], "pts": [[362874, "362,874", "r"]], "ring": [365000]}]], ["Nearest 100,000: find 362,874 between 300,000 and 400,000. Halfway is 350,000. Which end is closer?", [{"k": "own", "marks": [["ring", 6, 222, 576, 68]], "h": 150}, {"k": "line", "lo": 300000, "hi": 400000, "step": 10000, "lab": [300000, 350000, 400000], "pts": [[362874, "362,874", "r"]], "ring": [350000]}]], ["So write the closer number in each box.", {"k": "own", "marks": [["t", 434, 40, "?", "r", 34], ["t", 434, 112, "?", "r", 34], ["t", 434, 184, "?", "r", 34], ["t", 434, 256, "?", "r", 34]]}]], "write": [[{"k": "own", "marks": [["ring", 6, 6, 576, 68]], "h": 150}, {"k": "line", "lo": 362800, "hi": 362900, "step": 10, "lab": [362800, 362850, 362900], "pts": [[362874, "362,874", "r"]], "ring": [362850]}], [{"k": "own", "marks": [["ring", 6, 78, 576, 68]], "h": 150}, {"k": "line", "lo": 362000, "hi": 363000, "step": 100, "lab": [362000, 362500, 363000], "pts": [[362874, "362,874", "r"]], "ring": [362500]}], [{"k": "own", "marks": [["ring", 6, 150, 576, 68]], "h": 150}, {"k": "line", "lo": 360000, "hi": 370000, "step": 1000, "lab": [360000, 365000, 370000], "pts": [[362874, "362,874", "r"]], "ring": [365000]}], [{"k": "own", "marks": [["ring", 6, 222, 576, 68]], "h": 150}, {"k": "line", "lo": 300000, "hi": 400000, "step": 10000, "lab": [300000, 350000, 400000], "pts": [[362874, "362,874", "r"]], "ring": [350000]}], {"k": "own", "marks": [["t", 434, 40, "362,900", "b", 34], ["t", 434, 112, "363,000", "b", 34], ["t", 434, 184, "?", "r", 34], ["t", 434, 256, "?", "r", 34]]}, {"k": "own", "marks": [["t", 434, 40, "362,900", "b", 34], ["t", 434, 112, "363,000", "b", 34], ["t", 434, 184, "360,000", "b", 34], ["t", 434, 256, "400,000", "b", 34]]}]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Which rounds to 64,000: 63,499 or 63,780?"},
   "goal": "We find: the numbers that round to 64,000.",
   "steps": [
    "Round each number to the nearest 1,000.",
@@ -534,6 +555,7 @@
   "pic": {"fp": "1tf1x9o", "make": [["Lay tape on the floor from 63,000 to 65,000. Put a card on 64,000.", {"k": "line", "lo": 63000, "hi": 65000, "step": 100, "lab": [63000, 64000, 65000], "ring": [64000]}], ["Fold each side in half to find the 2 halfway points. Put a counter on each fold.", {"+": 1, "pts": [[63500, "fold"], [64500, "fold"]]}], ["Halfway rounds up. Color from 63,500 to just before 64,500. Everything here rounds to 64,000.", {"+": 1, "shade": [[63500, 64490]]}], ["Place each number card. Is it in the colored part?", [{"k": "cards", "items": ["64,500", "63,500", "63,780", "63,499", "64,499"]}, {"k": "line", "lo": 63000, "hi": 65000, "step": 100, "lab": [63000, 64000, 65000], "shade": [[63500, 64490]]}]]], "see": [["64,000 is between 63,000 and 65,000. Mark halfway on each side.", {"k": "line", "lo": 63000, "hi": 65000, "step": 100, "lab": [63000, 64000, 65000], "ring": [64000], "pts": [[63500, "63,500"], [64500, "64,500"]]}], ["63,500 is halfway and rounds up. Shade from there to just before 64,500.", {"+": 1, "shade": [[63500, 64490]]}], ["Look closely at the start of the shading. Then look at the end. Which numbers are inside?", [{"k": "line", "lo": 63495, "hi": 63505, "step": 1, "lab": [63495, 63500, 63505], "shade": [[63500, 63505]], "pts": [[63499, "63,499"], [63500, "63,500"]]}, {"k": "line", "lo": 64495, "hi": 64505, "step": 1, "lab": [64495, 64500, 64505], "shade": [[64495, 64499.5]], "pts": [[64499, "64,499"], [64500, "64,500"]]}]], ["Now find 63,780 on the line. Is it inside the shaded part?", {"k": "line", "lo": 63000, "hi": 65000, "step": 100, "lab": [63000, 64000, 65000], "ring": [64000], "shade": [[63500, 64490]], "pts": [[63780, "63,780"]]}], ["So circle every number that is in the shaded part.", [{"k": "cards", "items": ["64,500", "63,500", "63,780", "63,499", "64,499"]}, {"k": "line", "lo": 63000, "hi": 65000, "step": 100, "lab": [63000, 64000, 65000], "shade": [[63500, 64490]]}]]], "write": [{"k": "line", "lo": 63000, "hi": 65000, "step": 100, "lab": [63000, 64000, 65000], "ring": [64000], "pts": [[63500, "63,500"], [64500, "64,500"]]}, {"k": "line", "lo": 63000, "hi": 65000, "step": 100, "lab": [63000, 64000, 65000], "ring": [64000], "pts": [[63500, "63,500"], [64500, "64,500"]], "shade": [[63500, 64490]]}, {"k": "line", "lo": 63000, "hi": 65000, "step": 100, "lab": [63000, 64000, 65000], "ring": [64000], "shade": [[63500, 64490]], "pts": [[63780, "63,780"]]}, [{"k": "cards", "items": ["64,500", "63,500", "63,780", "63,499", "64,499"], "now": [1, 2, 4]}, {"k": "line", "lo": 63000, "hi": 65000, "step": 100, "lab": [63000, 64000, 65000], "shade": [[63500, 64490]]}]]}
  },
  "youdo-10": {
+  "asks": {"n": 5, "3": "45,000 is exactly halfway. Do we round up or down?"},
   "goal": "We find: 45,000 rounded to the nearest 10,000.",
   "steps": [
    "45,000 is between 40,000 and 50,000.",
@@ -552,6 +574,7 @@
   "answer": "45,000 rounds to 50,000. Circle c) 50,000."
  },
  "youdo-11": {
+  "asks": {"n": 4, "1": "Must the number be less than or more than 65,000?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Nearest 1,000 is 65,000: from 64,500 to 65,499.",

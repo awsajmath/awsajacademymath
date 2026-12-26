@@ -16,6 +16,7 @@
   "answer": "12 − 3 = 9, then 9 − 0.6 = 8.4. 12 − 3.6 = 8.4."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "What is the 3 in 2.3 worth?"},
   "goal": "We find: the missing part in 2.3 = 2 + ?.",
   "steps": [
    "Write 2.3 in a place value chart.",
@@ -47,6 +48,7 @@
   "answer": "6 × 8 = 48."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 2. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 682 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 8.",

@@ -290,6 +290,7 @@
   "answer": "7 × 3 = 21."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "Is the hour 10 or 11? How do you know?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12: 5, 10, 15, 20. Then count on the small marks in 1s: 21, 22.",
@@ -339,6 +340,7 @@
   "answer": "100 more than 562 is 662."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "What do we call the length of this path?"},
   "goal": "We find: what is perimeter?",
   "steps": [
    "Start at one corner of a shape.",
@@ -355,6 +357,7 @@
   "answer": "Perimeter is the distance around a shape."
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "Do the squares inside tell the perimeter or the area?"},
   "goal": "We find: is perimeter the number of squares inside a shape?",
   "steps": [
    "Perimeter is the distance around a shape.",

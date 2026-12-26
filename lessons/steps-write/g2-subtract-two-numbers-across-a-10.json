@@ -16,6 +16,7 @@
   "answer": "13 − 6 = 7."
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "How many equal parts does one half need? And one quarter?"},
   "goal": "We decide: is the shaded part one half or one quarter?",
   "steps": [
    "Count the equal parts: 2.",
@@ -32,6 +33,7 @@
   "answer": "One half (1/2) is shaded."
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "What is 10 ones and 2 ones?"},
   "goal": "We find: the missing part in 562 = 500 + 50 + ?.",
   "steps": [
    "50 uses 5 of the 6 tens. Exchange the last ten for 10 ones.",
@@ -394,6 +396,7 @@
   "fill": ["2", "2", "2", "2"]
  },
  "youdo-3": {
+  "asks": {"n": 5, "1": "Look at 323 − 117. Is 3 enough to take 7?"},
   "goal": "We decide: which subtractions need an exchange?",
   "steps": [
    "658 − 144: 8 is enough to take 4. No exchange.",
@@ -428,6 +431,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "452 has 2 ones. When do we need to exchange?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "452 has 2 ones.",

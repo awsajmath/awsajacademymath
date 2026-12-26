@@ -32,6 +32,7 @@
   "answer": "Half of 18 = 9."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which column is the 5 in?"},
   "goal": "We find: the value of the 5 in 252.",
   "steps": [
    "Find the 5 in 252.",
@@ -220,6 +221,7 @@
   "answer": "845 + 72 = 917."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "The hundreds are the same. Which digits do we compare next?"},
   "goal": "We decide: which is more, 476 or 467?",
   "steps": [
    "The hundreds are the same: 4.",
