@@ -266,7 +266,7 @@ function fitAll(){var W=document.documentElement.clientWidth,H=innerHeight-110,s
 [].forEach.call(document.querySelectorAll('.rgpp-ch'),function(b){b.onclick=function(){[].forEach.call(document.querySelectorAll('.rgpp-ch'),function(x){x.setAttribute('aria-pressed',String(x===b));document.getElementById(x.dataset.ch).hidden=x!==b;});fitAll();};});
 fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.ready.then(fitAll);setTimeout(fitAll,300);setTimeout(fitAll,1200);
 <\/script></body></html>`;
-    if (w) { w.document.open(); w.document.write(html); w.document.close(); return; }
+    if (w) { w.document.open(); w.document.write(html); w.document.close(); window.AwsajDocFb && window.AwsajDocFb(w); return; }
     toast('Allow pop-ups for this site to open the practice page.');
   }
 
@@ -520,7 +520,7 @@ function fitAll(){var W=document.documentElement.clientWidth,H=innerHeight-110,s
 fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.ready.then(fitAll);setTimeout(fitAll,300);setTimeout(fitAll,1200);
 <\/script></body></html>`;
     void Rg;
-    if (w) { w.document.open(); w.document.write(html); w.document.close(); return; }
+    if (w) { w.document.open(); w.document.write(html); w.document.close(); window.AwsajDocFb && window.AwsajDocFb(w); return; }
     toast('Allow pop-ups for this site to open the warm-up page.');
   }
   // the sheet view loads after the set was made (or again): each made box gets its place on the sheet
@@ -613,7 +613,7 @@ html,body{margin:0;background:#eef1f5;font-family:Andika,sans-serif}
 function fitAll(){var W=document.documentElement.clientWidth,H=innerHeight-110,s=Math.min(0.9,(W-60)/794,H/1123);if(W<900)s=Math.min(1,(W-40)/794);['pages','keys'].forEach(function(id){var e=document.getElementById(id);if(e)e.style.setProperty('--s',s.toFixed(3));});if(window.AwsajRegenView)AwsajRegenView.fit(document);}
 fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.ready.then(fitAll);setTimeout(fitAll,300);setTimeout(fitAll,1200);
 <\/script></body></html>`;
-    w.document.open(); w.document.write(html); w.document.close();
+    w.document.open(); w.document.write(html); w.document.close(); window.AwsajDocFb && window.AwsajDocFb(w);
   }
   R.xpBuilder = () => { if (!R.list.length) { toast('This lesson has no problem types the problem maker can make yet.'); return false; } xbOpen(); return true; };
   R.xpTypes = () => xbTypes().length;

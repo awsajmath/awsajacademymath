@@ -353,7 +353,7 @@ ${main}
 <script>${FOLD_JS}</script>
 <script>Promise.race([document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve(),new Promise(function(r){setTimeout(r,6000);})]).then(function(){setTimeout(function(){try{__fitFolds();}catch(e){console.error(e);}try{__stampAll();}catch(e){console.error(e);}window.__shortReady=true;},60);});</script>
 </body></html>`;
-    try { w.document.open(); w.document.write(html); w.document.close(); } catch (e) { X.toast('The print document could not open: ' + e.message); }
+    try { w.document.open(); w.document.write(html); w.document.close(); window.AwsajDocFb && window.AwsajDocFb(w); } catch (e) { X.toast('The print document could not open: ' + e.message); }
   }
   const stampHtml = (part, cls) => `<span class="stp ${part}${cls ? ' ' + cls : ''}" data-part="${part}">${part === 'skip' ? '' : ICON[part]}<b>${WORD[part]}</b></span>`;
   async function fluency(pl, X) {

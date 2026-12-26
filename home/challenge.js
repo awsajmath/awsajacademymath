@@ -51,8 +51,8 @@
     if (/^explain:/.test(b.dataset.challenge)) return say(exp);
     load().then(L => {
       const t = L[b.dataset.challenge]; if (!t) return say(exp || '<p>This unit has no challenge task yet.</p>');
-      const u = DIR + t[0];
-      say(`${E ? '<h4>Challenge task: this unit</h4>' : ''}<p>${esc(t[1])}</p><div class="ch-r">${a(u + '.pdf', '#2E7D32', 'Paper', 'The student page to print')}${a('lessons/paper/?src=' + u + '.json', '#1A1614', 'On the board', 'The task on the board, with pens and tools')}${a(u + '-key.pdf', '#5B3AA8', 'Key', 'The answer guide for the teacher')}</div><small>More than 1 right answer. Early finishers can come back to it for several days.</small>${exp}`);
+      const u = DIR + t[0], view = m => 'lessons/tests/view.html?paper=' + u + '.pdf&mode=' + m + '&name=' + encodeURIComponent(name);   // our PDF page: Print and Feedback
+      say(`${E ? '<h4>Challenge task: this unit</h4>' : ''}<p>${esc(t[1])}</p><div class="ch-r">${a(view('paper'), '#2E7D32', 'Paper', 'The student page to print')}${a('lessons/paper/?src=' + u + '.json', '#1A1614', 'On the board', 'The task on the board, with pens and tools')}${a(view('key'), '#5B3AA8', 'Key', 'The answer guide for the teacher')}</div><small>More than 1 right answer. Early finishers can come back to it for several days.</small>${exp}`);
       const f = me.querySelector('.ch-r a'); if (pop === me && f) f.focus({ preventScroll: true });
     }).catch(() => say('<p>The task did not load. Check the internet, then press Challenge again.</p>'));
   }
