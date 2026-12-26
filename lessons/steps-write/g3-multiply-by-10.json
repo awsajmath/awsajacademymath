@@ -90,7 +90,7 @@
    "× 10: every digit moves 1 place to the left.",
    "4 tens become 4 hundreds. 5 ones become 5 tens.",
    "Write 0 in the empty ones place.",
-   "So 45 × 10 = 450."
+   "So 45 × 10 = 450. Dalal is not right. Circle No."
   ],
   "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 450 ÷ 10 = 45.",
   "say": [
@@ -98,7 +98,7 @@
    "Write 0 in the ones.",
    "45 × 10 = 450."
   ],
-  "answer": "45 × 10 = 450."
+  "answer": "No. 45 × 10 = 450."
  },
  "youdo-0": {
   "goal": "We find: 4 × 10, 10 × 6 and 9 × 10.",

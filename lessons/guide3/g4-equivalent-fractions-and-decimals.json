@@ -237,20 +237,20 @@
   },
   {
    "n": 27,
-   "say": "Change the fraction to hundredths first.",
-   "ask": "1 fourth is how many hundredths?",
-   "look_for": {
-    "right": "1/4 = 0.25 · 3/4 = 0.75 · 7/20 = 0.35. Fifths do not work. They make tenths.",
-    "mistake": "Writes 1 fourth = 0.14."
-   }
-  },
-  {
-   "n": 28,
    "say": "Count the equal intervals from 0 to 1.",
    "ask": "What are the fraction and decimal for the first mark?",
    "look_for": {
     "right": "1/5 = 0.2",
     "mistake": "Writes 1/6 or 0.5: counts the marks, not the intervals."
+   }
+  },
+  {
+   "n": 28,
+   "say": "Change the fraction to hundredths first.",
+   "ask": "1 fourth is how many hundredths?",
+   "look_for": {
+    "right": "1/4 = 0.25 · 3/4 = 0.75 · 7/20 = 0.35. Fifths do not work. They make tenths.",
+    "mistake": "Writes 1 fourth = 0.14."
    }
   }
  ]

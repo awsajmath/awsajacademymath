@@ -237,20 +237,20 @@
   },
   {
    "n": 27,
-   "say": "Each mark is 2. Start at 10.",
-   "ask": "What is the first mark after 10?",
-   "look_for": {
-    "right": "12, 14, 16, 18 °C. There are 4 temperatures. 11 °C is not on a mark.",
-    "mistake": "Counts in 1s: 11, 12, 13, 14."
-   }
-  },
-  {
-   "n": 28,
    "say": "Colder means take away.",
    "ask": "What is 17 − 3?",
    "look_for": {
     "right": "14 °C",
     "mistake": "Writes 20 °C, adding."
+   }
+  },
+  {
+   "n": 28,
+   "say": "Each mark is 2. Start at 10.",
+   "ask": "What is the first mark after 10?",
+   "look_for": {
+    "right": "12, 14, 16, 18 °C. There are 4 temperatures. 11 °C is not on a mark.",
+    "mistake": "Counts in 1s: 11, 12, 13, 14."
    }
   }
  ]
