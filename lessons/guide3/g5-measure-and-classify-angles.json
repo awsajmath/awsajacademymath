@@ -25,6 +25,6 @@
   {"n": 22, "say": "Acute is less than 90°.", "ask": "Which angles are acute?", "look_for": {"right": "A and C", "mistake": "Circles B: does not compare each angle with a right angle first."}},
   {"n": 23, "say": "Line up 0 on one arm.", "ask": "Where do you mark 65°?", "look_for": {"right": "A 65° angle: an acute angle, a little more than 60°.", "mistake": "Drawing 115° from the wrong scale."}},
   {"n": 24, "say": "Let's remember how big an acute angle can be.", "ask": "Why is Mo wrong?", "look_for": {"right": "90; scale (the angle is 40°)", "mistake": "Writes 180 in the first box: mixes up an acute angle with a straight line."}},
-  {"n": 25, "say": "Pick the acute angle. Then add 50°.", "ask": "Is your second angle more than 90°?", "look_for": {"right": "Acute 60° obtuse 110°. The acute angle is between 40° and 90°.", "mistake": "Picks 30°. Then 80° is acute, not obtuse."}},
-  {"n": 26, "say": "Now try this one on your own.", "ask": "What is the angle?", "look_for": {"right": "40", "mistake": "Reads the wrong scale: writes 140."}}
+  {"n": 25, "say": "Now try this one on your own.", "ask": "What is the angle?", "look_for": {"right": "40", "mistake": "Reads the wrong scale: writes 140."}},
+  {"n": 26, "say": "Pick the acute angle. Then add 50°.", "ask": "Is your second angle more than 90°?", "look_for": {"right": "Acute 60° obtuse 110°. The acute angle is between 40° and 90°.", "mistake": "Picks 30°. Then 80° is acute, not obtuse."}}
  ]}

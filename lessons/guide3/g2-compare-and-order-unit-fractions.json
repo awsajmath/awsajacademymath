@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "Ninths are smaller parts than fifths.",
-   "ask": "Which are smaller parts: ninths or fifths?",
-   "look_for": {
-    "right": "1/9 < 1/5 < 1/2 · 1/6 < 1/5 < 1/4 · 1/10 < 1/5 < 1/3. First use 6 to 10. Then use 2, 3 or 4.",
-    "mistake": "Thinks 1 ninth is greater because 9 is greater."
-   }
-  },
-  {
-   "n": 25,
    "say": "The biggest denominator is the smallest fraction.",
    "ask": "Which fraction is the smallest?",
    "look_for": {
     "right": "1/9 , 1/7 , 1/3 , 1/2",
     "mistake": "Ordering by the denominators: 1 half first."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Ninths are smaller parts than fifths.",
+   "ask": "Which are smaller parts: ninths or fifths?",
+   "look_for": {
+    "right": "1/9 < 1/5 < 1/2 · 1/6 < 1/5 < 1/4 · 1/10 < 1/5 < 1/3. First use 6 to 10. Then use 2, 3 or 4.",
+    "mistake": "Thinks 1 ninth is greater because 9 is greater."
    }
   }
  ]

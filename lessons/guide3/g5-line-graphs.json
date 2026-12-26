@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "Read 2 heights. Subtract.",
-   "ask": "How tall was the plant at week 0?",
-   "look_for": {
-    "right": "Week 0 to week 2: 8 − 2 = 6 cm · week 1 to week 3: 10 − 4 = 6 cm · week 2 to week 5: 14 − 8 = 6 cm. The weeks do not need to be next to each other.",
-    "mistake": "Looks for the height 6 cm."
-   }
-  },
-  {
-   "n": 25,
    "say": "Read both lines for March and subtract.",
    "ask": "How much colder is London?",
    "look_for": {
     "right": "25 − 10 = 15",
     "mistake": "Adding: 30."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Read 2 heights. Subtract.",
+   "ask": "How tall was the plant at week 0?",
+   "look_for": {
+    "right": "Week 0 to week 2: 8 − 2 = 6 cm · week 1 to week 3: 10 − 4 = 6 cm · week 2 to week 5: 14 − 8 = 6 cm. The weeks do not need to be next to each other.",
+    "mistake": "Looks for the height 6 cm."
    }
   }
  ]

@@ -25,6 +25,6 @@
   {"n": 23, "say": "Let's make equal groups.", "ask": "Can you draw 2 dots on each plate?", "look_for": {"right": "2 dots on each plate", "mistake": "Draws 3 on one plate."}},
   {"n": 24, "say": "The groups look different.", "ask": "Are they equal?", "look_for": {"right": "Yes. Each has 5.", "mistake": "Circles No: looks at the shape, not the number."}},
   {"n": 25, "say": "Let's check what Dhiyab says.", "ask": "Is it true or false?", "look_for": {"right": "True. Each hand has 5 fingers.", "mistake": "Circles False: does not count the fingers on each hand."}},
-  {"n": 26, "say": "Pick a number. Make every plate match it.", "ask": "Which plate needs more? Which plate needs fewer?", "look_for": {"right": "3 equal groups of 4. Any number is right when all 3 plates match.", "mistake": "Changes only 1 plate. The groups are not equal."}},
-  {"n": 27, "say": "Let's describe the groups.", "ask": "What goes in the boxes?", "look_for": {"right": "2 equal groups of 4", "mistake": "Writes 8: counts all the counters."}}
+  {"n": 26, "say": "Let's describe the groups.", "ask": "What goes in the boxes?", "look_for": {"right": "2 equal groups of 4", "mistake": "Writes 8: counts all the counters."}},
+  {"n": 27, "say": "Pick a number. Make every plate match it.", "ask": "Which plate needs more? Which plate needs fewer?", "look_for": {"right": "3 equal groups of 4. Any number is right when all 3 plates match.", "mistake": "Changes only 1 plate. The groups are not equal."}}
  ]}
