@@ -59,7 +59,7 @@
   function pic(kind, x, y, s) {
     const k0 = lc(kind), k = ALIAS[k0] || k0, T2 = (window.AwsajTools2 || {}).ICON || {};
     const c = COL[k] || (P1 ? P1.kindCol(k) : '#e53935');
-    let body = OWN[k] ? OWN[k](c) : T2[k] ? T2[k](c) : null;
+    let body = (window.AwsajSlide && window.AwsajSlide.art(k, c)) || (OWN[k] ? OWN[k](c) : T2[k] ? T2[k](c) : null);
     if (body) return `<svg x="${x}" y="${y}" width="${s}" height="${s}" viewBox="0 0 100 100" overflow="visible">${body}</svg>`;
     if (P1 && P1.hasKind(k)) return P1.pic(k, c, x, y, s);
     const mp = window.AwsajMapPics && window.AwsajMapPics(k); if (mp) return `<svg x="${x}" y="${y}" width="${s}" height="${s}" viewBox="0 0 100 100" overflow="visible">${mp()}</svg>`;
