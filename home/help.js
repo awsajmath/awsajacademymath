@@ -180,11 +180,14 @@
       box.querySelector('.ah-f .k').focus({ preventScroll: true });
     });
   }
+  const dark = c => c === '#2E7D32' || c === '#6A4C93';   // the lesson parts: white words
   function map(id) {
-    const C = W.CURR, cells = C.map.flatMap(r => r[1]), on = cells.find(c => c.id === id) || null;
-    put('ah-page', `<div class="ah-pg"><div class="ah-ph"><h1>How the curriculum works</h1><span>Tap any box to learn about it.</span><button type="button" class="ah-w" data-ah="story" data-n="0">Step by step</button><button type="button" class="ah-x" data-ah="close" aria-label="Close Help">×</button></div>` +
-      `<div class="ah-map">${C.map.map((r, i) => `<div class="ah-mr"><div class="ah-ml"><i>${i + 1}</i>${esc(r[0])}</div>${r[1].map(c => `<button type="button" data-ah="cell" data-id="${c.id}" aria-pressed="${c === on}" class="${c === on ? 'on' : ''}${c.req ? ' req' : ''}" style="background:${c.c}"><b>${esc(c.t)}</b>${c.s ? `<small>${esc(c.s)}</small>` : ''}</button>`).join('')}</div>`).join('')}</div>` +
-      `<div class="ah-say" aria-live="polite">${on ? `<b style="background:${on.c}">${esc(on.t)}</b><p>${say(on.d)}</p>${on.go ? `<button type="button" class="k" data-ah="cellgo" data-id="${on.id}">${esc(on.go[0])}</button>` : ''}` : '<p>Start at the top. Each row goes inside the row above it.</p>'}</div></div>`, 'Map of the curriculum');
+    const C = W.CURR, cells = C.map.flatMap(r => r[2]), on = cells.find(c => c.id === id) || null;
+    const pg = box && box.querySelector('.ah-pgm'), y = pg ? pg.closest('.ah-page').scrollTop : 0;   // a tap keeps its place on a small screen
+    put('ah-page', `<div class="ah-pg ah-pgm"><div class="ah-ph"><h1>How the curriculum works</h1><span>Tap any box to learn about it.</span><button type="button" class="ah-w" data-ah="story" data-n="0">Step by step</button><button type="button" class="ah-x" data-ah="close" aria-label="Close Help">×</button></div>` +
+      `<div class="ah-map">${C.map.map((r, i) => `<div class="ah-mr ${r[1]}"><div class="ah-ml"><i>${i + 1}</i>${esc(r[0])}</div>${r[2].map(c => `<button type="button" data-ah="cell" data-id="${c.id}" aria-pressed="${c === on}" class="${(c === on ? 'on ' : '') + (c.req ? 'req ' : '') + (dark(c.c) ? 'dk' : '')}" style="--c:${c.c}">${c.n ? `<i>${c.n}</i>` : ''}<span>${c.req != null ? `<em>${c.req ? 'Required' : 'Suggested'}</em>` : ''}<b>${esc(c.t)}</b>${c.s ? `<small>${esc(c.s)}</small>` : ''}</span></button>`).join('')}</div>`).join('')}</div>` +
+      `<div class="ah-say" aria-live="polite">${on ? `<b class="${on.req || dark(on.c) ? 'dk' : ''}" style="background:${on.req ? '#B3261E' : on.c}">${esc(on.t)}</b><p>${say(on.d)}</p>${on.go ? `<button type="button" class="k" data-ah="cellgo" data-id="${on.id}">${esc(on.go[0])}</button>` : ''}` : '<p>Start at the top. Each row goes inside the row above it.</p>'}</div></div>`, 'Map of the curriculum');
+    if (y) box.querySelector('.ah-pgm').closest('.ah-page').scrollTop = y;
     const f = box.querySelector(on ? '.ah-map .on' : '.ah-map button'); if (f) f.focus({ preventScroll: true });
   }
   // open a page: 'home', { route } of the home app, or an address from the site's root
@@ -204,7 +207,7 @@
     else if (k === 'next') step(1); else if (k === 'back') step(-1); else if (k === 'menu') open(run.a.id, back);
     else if (k === 'curr') curriculum(0); else if (k === 'story') curriculum(+b.dataset.n); else if (k === 'map') curriculum('map');
     else if (k === 'cell') map(b.dataset.id); else if (k === 'go') go(W.CURR.story[+b.dataset.n].go[1]);
-    else if (k === 'cellgo') go(W.CURR.map.flatMap(r => r[1]).find(c => c.id === b.dataset.id).go[1]);
+    else if (k === 'cellgo') go(W.CURR.map.flatMap(r => r[2]).find(c => c.id === b.dataset.id).go[1]);
   }
   window.addEventListener('keydown', e => {
     if (!box) return;

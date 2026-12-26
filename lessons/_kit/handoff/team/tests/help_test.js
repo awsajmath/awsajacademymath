@@ -102,6 +102,11 @@ async function flows(b) {
     ok(new Set(T).size === 6, 'the story has six steps'); const cells = await p.$$eval('.ah-map button', e => e.map(x => x.dataset.id)); ok(cells.length >= 20 && new Set(cells).size === cells.length, 'the map has its boxes (' + cells.length + ')');
     let said = 0; for (const c of cells) { await p.click(`.ah-map [data-id="${c}"]`); if ((await p.textContent('.ah-say p')).length > 20) said++; } ok(said === cells.length, 'every box says what it is'); if (SHOTS) await p.screenshot({ path: `${SHOTS}/curr-map.jpg`, type: 'jpeg' });
     ok(await p.evaluate(() => { const e = document.querySelector('.ah-page'); return e.scrollHeight <= e.clientHeight + 2; }), 'the map fits with no scrolling');
+    // the poster (Tim, 26 Dec): every box on every size, no words cut, its words in view, the chart gets smaller going down
+    const vp = p.viewportSize(); for (const [w, h] of [[1920, 1080], [1280, 650], [1024, 768], [600, 900]]) { await p.setViewportSize({ width: w, height: h }); let bad = [];
+      for (const c of cells) { await p.click(`.ah-map [data-id="${c}"]`); bad = bad.concat(await p.evaluate(([c, w]) => { const e = document.querySelector('.ah-page'), s = document.querySelector('.ah-say').getBoundingClientRect(), cut = [...document.querySelectorAll('.ah-map button,.ah-map b,.ah-map small,.ah-say *')].some(x => x.scrollWidth > x.clientWidth + 1 && x.clientWidth || x.scrollHeight > x.clientHeight + 3 && x.clientHeight); return cut || s.bottom > innerHeight + 1 || s.top < 0 || e.scrollWidth > e.clientWidth || (w > 900 && e.scrollHeight > e.clientHeight + 2) ? [c] : []; }, [c, w])); }
+      ok(!bad.length, `the map at ${w} x ${h}: words cut, out of view or scrolling at ${bad.slice(0, 5)}`); }
+    await p.setViewportSize(vp); const big = await p.evaluate(() => ['pw', 'do', 'le'].map(k => parseFloat(getComputedStyle(document.querySelector(`.ah-mr.${k} b`)).fontSize))); ok(big[0] > 1.8 * big[1] && big[1] >= big[2], 'Pathway is the biggest row (' + big + ')');
     await p.click('.ah-map [data-id=ido]'); await p.click('[data-ah=cellgo]'); await p.waitForSelector('.ah-run', { timeout: 20000 }); ok(/fractions-on-a-number-line/.test(p.url()), 'Show me in a lesson opens a lesson and lights it up');
   } catch (e) { ok(false, 'flows: ' + String(e.message).split('\n')[0]); }
   await ctx.close();
