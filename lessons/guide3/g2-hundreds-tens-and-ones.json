@@ -156,15 +156,24 @@
   },
   {
    "n": 18,
-   "say": "Let's check your You Do answers.",
-   "ask": "What number is shown in problem 3?",
+   "say": "442 has 4 hundreds, 4 tens and 2 ones.",
+   "ask": "Which 2 digits add to 6?",
    "look_for": {
-    "right": "1: 268 · 2: 374 · 3: 135",
-    "mistake": "Writing 9: counting the counters."
+    "right": "442 · 415 · 460. Also 406, 424, 433 and 451.",
+    "mistake": "Makes all 3 digits add to 6."
    }
   },
   {
    "n": 19,
+   "say": "Let's check your You Do answers.",
+   "ask": "What number is shown in problem 3?",
+   "look_for": {
+    "right": "1: 268 · 2: 374 · 3: 135 · 4: 442 · 415 · 460. Also 406, 424, 433 and 451.",
+    "mistake": "Writing 9: counting the counters."
+   }
+  },
+  {
+   "n": 20,
    "say": "Work alone, then check how you feel.",
    "ask": "What number is shown?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Read each digit of 476 and draw it in its column.",
    "ask": "How many tens do you draw?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Look at the tens digit, then the hundreds digit.",
    "ask": "How many tens does 832 have?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Look at each number in a place value chart.",
    "ask": "How many hundreds does 73 have?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Look at the value on each counter, not just the column.",
    "ask": "Is Hamad right?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "21 tens is 210, and 14 ones is 14.",
    "ask": "What is Omar's number?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "3 counters are hundreds, so 3 more are tens or ones.",
    "ask": "What numbers can Mo make?",
    "look_for": {
@@ -227,7 +236,7 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "Put the hundreds first, then the tens, then the ones.",
    "ask": "Is Nouf right?",
    "look_for": {
@@ -236,7 +245,7 @@
    }
   },
   {
-   "n": 27,
+   "n": 28,
    "say": "Put the hundreds first, then the tens, then the ones.",
    "ask": "What is Dana's number?",
    "look_for": {
@@ -245,7 +254,7 @@
    }
   },
   {
-   "n": 28,
+   "n": 29,
    "say": "5 counters are hundreds, so 3 counters are tens or ones.",
    "ask": "What number can Ali make?",
    "look_for": {

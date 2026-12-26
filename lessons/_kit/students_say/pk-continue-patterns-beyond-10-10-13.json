@@ -23,6 +23,8 @@
   "d94a2f68e6": "Each frame / has *1 more*. | 10 and [3] / is 13. / I draw [3].",
   "01713aeb8c": "I *count on* / 1 for each dot. | From 10, roll 3. / 11, 12, 13. / I land on [13].",
   "cd0dedd156": "I *cannot skip* / a number. | 10, 11, [12], 13. / [12] is missing.",
-  "00d6dcbeb4": "Counting keeps going / in the *same order*. | 9, 10, 11. / [12] comes / after 11."
+  "00d6dcbeb4": "Counting keeps going / in the *same order*. | 9, 10, 11. / [12] comes / after 11.",
+  "a82ad72239": "Find a number. / Then find what comes *next*. | 10, 11, [12] are in order.",
+  "64efebb2c9": "10 are here. / Draw 1 or 2 more first. | 12 comes after [11]."
  }
 }

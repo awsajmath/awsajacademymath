@@ -400,27 +400,38 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: the next 2 things.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Point and say: red, white.",
-   "Red, white goes again. What is next?",
-   "So draw red, then white."
+   "Pick green and yellow.",
+   "Color the first car green, the next yellow.",
+   "Do it again and again.",
+   "So my pattern is green, yellow, green, yellow."
   ],
-  "why": "The part that goes again is: red, white.",
+  "why": "2 colors come again and again.",
   "say": [
-   "Red, white.",
-   "Red, white."
+   "Color one, then the other.",
+   "Keep going.",
+   "My pattern is green, yellow, green, yellow."
   ],
-  "answer": "The next 2 are a red circle, then a white circle.",
-  "pic": {
-   "fp": "1qxctmk",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, -6, 736, 94]},
-    {"k": "own", "crop": [-4, -6, 736, 94], "marks": [["ring", 4, 1, 168, 80], ["ring", 188, 1, 168, 80], ["ring", 372, 1, 168, 80], ["t", 593, 41, "?", "k", 30], ["t", 685, 41, "?", "k", 30]]},
-    {"k": "own", "crop": [-4, -6, 736, 94], "marks": [["paint", "M564.1 41a28.9 28.9 0 1 0 57.8 0a28.9 28.9 0 1 0 -57.8 0Z", "r", 1], ["paint", "M656.1 41a28.9 28.9 0 1 0 57.8 0a28.9 28.9 0 1 0 -57.8 0Z", "w"]]}
-   ]
-  }
+  "answer": "My pattern is green, yellow, green, yellow. Any 2 colors work. They take turns.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M98 38h60v60h-60z", "g"], ["paint", "M166 38h60v60h-60z", "y"], ["paint", "M234 38h60v60h-60z", "g"], ["paint", "M302 38h60v60h-60z", "y"], ["paint", "M370 38h60v60h-60z", "g"], ["paint", "M438 38h60v60h-60z", "y"], ["paint", "M506 38h60v60h-60z", "g"], ["paint", "M574 38h60v60h-60z", "y"]]}]}
+ },
+ "youdo-4": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Color clap and stomp.",
+   "Do clap, then stomp.",
+   "Do it 2 more times.",
+   "So my pattern is clap, stomp, clap, stomp, clap, stomp."
+  ],
+  "why": "The same 2 actions come again and again.",
+  "say": [
+   "Make a pattern with your body.",
+   "Do it 3 times.",
+   "My pattern is clap,",
+   "stomp, clap, stomp, clap, stomp."
+  ],
+  "answer": "My pattern is clap, stomp, clap, stomp, clap, stomp. Any 2 cards work. Keep the same order.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["fill", 7, 7, 146, 172, "y"], ["fill", 327, 7, 146, 172, "y"]]}]}
  }
 }

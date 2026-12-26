@@ -27,6 +27,8 @@
   "28c599c44d": "24 is [3 times] 8, / so the flour is [3 times]. | [3] × 120 = [360] g. / 360 g = [0.36] kg.",
   "11901500ac": "4 times as long / is *4 equal parts* of 58 cm. | 4 × 58 = [232] cm. / 232 cm = [2.32] m.",
   "dcfeeaacd5": "*Same unit* first. / 2 L + 600 mL / is 2,600 mL, not 602. | 1st is [true]. / 2nd is [false]. / 3rd is [true].",
-  "933e22bfe8": "I use the *same unit* / before I add or subtract. | 2,000 − 200 = [1,800] mL. / [1,800] ÷ 6 = [300] mL."
+  "933e22bfe8": "I use the *same unit* / before I add or subtract. | 2,000 − 200 = [1,800] mL. / [1,800] ÷ 6 = [300] mL.",
+  "bbf4b3379a": "Multiply by 3. / Then change g to kg. | 3 × [400] g / = [1,200] g = [1.2] kg",
+  "b5dd5ea2c0": "Change 2.5 m to cm first. | [1.2] m + [130] cm / = 2.5 m"
  }
 }

@@ -491,46 +491,21 @@
   "note": "A is at 6 2/4 and C is at 7 3/4."
  },
  "youdo-7": {
-  "goal": "We find: about where 4 7/8 is on each line.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "4 7/8 is between 4 and 5.",
-   "From 4 to 5 is 8 eighths. 8 − 7 = 1.",
-   "4 7/8 is only 1/8 before 5.",
-   "On the second line, 4 to 5 is shorter. 1/8 is shorter too.",
-   "So draw the arrow just before 5 on both lines."
+   "Draw 4 marks. They make 5 equal intervals.",
+   "Each interval is 1 fifth.",
+   "Draw the arrow on the 3rd mark after 2.",
+   "So the number is 2 and 3 fifths."
   ],
-  "why": "7/8 is almost 1 whole, so 4 7/8 is almost 5.",
+  "why": "The denominator is the number of equal intervals.",
   "say": [
-   "Find 5 on each line.",
-   "1 eighth is left before 5.",
-   "The arrow goes just before 5."
+   "5 equal intervals,",
+   "so each interval is 1 fifth.",
+   "2 3/5"
   ],
-  "answer": "The arrow is just before 5 on both lines. 4 7/8 is 1/8 before 5.",
-  "pic": {
-   "fp": "1ephl1t",
-   "make": [
-    ["Cut a paper strip as long as the top line from 4 to 5. Fold it into 8 equal parts.", {"k": "own", "marks": [["fill", 34, 112, 480, 28, "w"], ["path", "M34 112H514V140H34ZM94.0 112v28M154.0 112v28M214.0 112v28M274.0 112v28M334.0 112v28M394.0 112v28M454.0 112v28", "n"]], "crop": [0, 0, 548, 290]}],
-    ["Each part is 1/8. Count 7 parts from 4. How many parts are left before 5?", {"k": "own", "marks": [["fill", 34, 112, 480, 28, "w"], ["path", "M34 112H514V140H34ZM94.0 112v28M154.0 112v28M214.0 112v28M274.0 112v28M334.0 112v28M394.0 112v28M454.0 112v28", "n"], ["t", 64.0, 126, "1", "n", 20], ["t", 124.0, 126, "2", "n", 20], ["t", 184.0, 126, "3", "n", 20], ["t", 244.0, 126, "4", "n", 20], ["t", 304.0, 126, "5", "n", 20], ["t", 364.0, 126, "6", "n", 20], ["t", 424.0, 126, "7", "n", 20]], "crop": [0, 0, 548, 290]}],
-    ["Only 1 part is left. Now cut a strip for the other line, from 4 to 5.", {"k": "own", "marks": [["fill", 34, 112, 480, 28, "w"], ["path", "M34 112H514V140H34ZM94.0 112v28M154.0 112v28M214.0 112v28M274.0 112v28M334.0 112v28M394.0 112v28M454.0 112v28", "n"], ["t", 64.0, 126, "1", "n", 20], ["t", 124.0, 126, "2", "n", 20], ["t", 184.0, 126, "3", "n", 20], ["t", 244.0, 126, "4", "n", 20], ["t", 304.0, 126, "5", "n", 20], ["t", 364.0, 126, "6", "n", 20], ["t", 424.0, 126, "7", "n", 20], ["fill", 274, 256, 240, 28, "w"], ["path", "M274 256H514V284H274ZM304.0 256v28M334.0 256v28M364.0 256v28M394.0 256v28M424.0 256v28M454.0 256v28M484.0 256v28", "n"]], "crop": [0, 0, 548, 290]}],
-    ["Count 7 parts on this strip too. Is the last part long or short?", {"k": "own", "marks": [["fill", 274, 256, 240, 28, "w"], ["path", "M274 256H514V284H274ZM304.0 256v28M334.0 256v28M364.0 256v28M394.0 256v28M424.0 256v28M454.0 256v28M484.0 256v28", "n"], ["t", 289.0, 270, "1", "n", 20], ["t", 319.0, 270, "2", "n", 20]], "crop": [0, 0, 548, 290]}]
-   ],
-   "see": [
-    ["Look at the 2 lines. One goes from 4 to 5. One goes from 3 to 5.", {"k": "own"}],
-    ["4 7/8 is between 4 and 5. Find 4 and 5 on each line.", {"k": "own", "marks": [["ring", 14, 60, 40, 42], ["ring", 494, 60, 40, 42], ["ring", 254, 206, 40, 42], ["ring", 494, 206, 40, 42]], "crop": [-10, 0, 568, 282]}],
-    ["4 to 5 is 8 eighths. 4 7/8 is 7 eighths after 4. 8 − 7 = ?", [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "?", "w"]], "top": "from 4 to 5"}]}]],
-    ["8 − 7 = 1. It is only 1/8 before 5. Is that near 4 or near 5?", [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "w"]], "top": "from 4 to 5"}]}]],
-    ["Look at the second line. 4 to 5 is shorter here. 1/8 is shorter too.", {"k": "own", "marks": [["path", "M34 34H514", "o"], ["path", "M274 180H514", "o"]]}],
-    ["So draw one arrow on each line to show about where 4 7/8 is.", {"k": "own"}]
-   ],
-   "write": [
-    {"k": "own", "marks": [["ring", 14, 60, 40, 42], ["ring", 494, 60, 40, 42], ["ring", 254, 206, 40, 42], ["ring", 494, 206, 40, 42]], "crop": [-10, 0, 568, 282]},
-    [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "?", "w"]], "top": "from 4 to 5"}]}],
-    [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "w"]], "top": "from 4 to 5"}]}],
-    {"k": "own", "marks": [["path", "M34 34H514", "o"], ["path", "M274 180H514", "o"]]},
-    {"k": "own", "crop": [-10, -60, 568, 342], "marks": [["arrow", 454, -14, 454, 28, "b"], ["t", 454, -34, "4 7/8", "b", 28], ["arrow", 484, 134, 484, 174, "b"], ["t", 434, 146, "4 7/8", "b", 28]]}
-   ]
-  },
-  "note": "An arrow close to the true place is right: this is an estimate."
+  "answer": "2 3/5. Check: bottom number = intervals. Top number = jumps after 2.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 ?/5"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2 ?/5"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 ?/5"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 ?/5"]}], [{"k": "own", "marks": [["line", 148.4000000000001, 87, 148.4000000000001, 113, "b"], ["line", 262.79999999999995, 87, 262.79999999999995, 113, "b"], ["line", 377.20000000000005, 87, 377.20000000000005, 113, "b"], ["line", 491.5999999999999, 87, 491.5999999999999, 113, "b"], ["arrow", 377.20000000000005, 40, 377.20000000000005, 86, "r"], ["t", 377.20000000000005, 24, "2 3/5", "r", 24]]}, {"k": "eq", "rows": ["2 3/5"]}]]}
  },
  "exit-1": {
   "goal": "We decide: is 3 1/3 to the left or right of the midpoint?",
@@ -566,5 +541,21 @@
   "answer": "No. There are 8 intervals, so the line shows eighths.",
   "pic": {"fp": "6rqf19", "first": true, "make": [["Cut a paper strip as long as the line from 6 to 7.", {"k": "own", "marks": [["fill", 34, -42, 480, 28, "w"], ["path", "M34 -42H514V-14H34Z", "n"]], "crop": [0, -50, 548, 186]}], ["Fold the strip at each mark on the line. Open it. There are 7 folds.", {"k": "own", "marks": [["fill", 34, -42, 480, 28, "w"], ["path", "M34 -42H514V-14H34ZM94 -42v28M154 -42v28M214 -42v28M274 -42v28M334 -42v28M394 -42v28M454 -42v28", "n"]], "crop": [0, -50, 548, 186]}], ["Point to each part of the strip. Count the parts, not the folds.", {"k": "own", "marks": [["fill", 34, -42, 480, 28, "w"], ["path", "M34 -42H514V-14H34ZM94 -42v28M154 -42v28M214 -42v28M274 -42v28M334 -42v28M394 -42v28M454 -42v28", "n"], ["ring", 30, -46, 68, 36]], "crop": [0, -50, 548, 186]}]], "see": [["Look at the line. It goes from 6 to 7.", {"k": "own"}], ["There are 7 marks. Hamad counted these marks.", {"k": "own", "marks": [["t", 94, 64, "1", "g", 26], ["t", 154, 64, "2", "g", 26], ["t", 214, 64, "3", "g", 26], ["t", 274, 64, "4", "g", 26], ["t", 334, 64, "5", "g", 26], ["t", 394, 64, "6", "g", 26], ["t", 454, 64, "7", "g", 26]]}], ["Look at real sevenths. Sevenths are 7 equal parts. They have only 6 marks inside.", {"k": "own", "marks": [["fill", 34, -42, 480, 28, "w"], ["path", "M34 -42H514V-14H34ZM102.6 -42v28M171.1 -42v28M239.7 -42v28M308.3 -42v28M376.9 -42v28M445.4 -42v28", "n"]], "crop": [0, -50, 548, 186]}], ["We count intervals, the spaces between marks. Here is the first interval. Count them all.", {"k": "own", "marks": [["path", "M34 26Q64 -10 94 26", "r"], ["t", 64, -12, "1", "r", 26]], "crop": [0, -50, 548, 186]}], ["So write how many intervals and what they show. Then circle Yes or No.", {"k": "own"}]], "write": [{"k": "own", "marks": [["t", 94, 64, "1", "g", 26], ["t", 154, 64, "2", "g", 26], ["t", 214, 64, "3", "g", 26], ["t", 274, 64, "4", "g", 26], ["t", 334, 64, "5", "g", 26], ["t", 394, 64, "6", "g", 26], ["t", 454, 64, "7", "g", 26]]}, {"k": "own", "marks": [["path", "M34 26Q64 -10 94 26", "r"], ["t", 64, -12, "1", "r", 26]], "crop": [0, -50, 548, 186]}, {"k": "own", "marks": [["path", "M34 26Q64 -10 94 26", "r"], ["t", 64, -12, "1", "r", 26], ["path", "M94 26Q124 -10 154 26", "r"], ["t", 124, -12, "2", "r", 26], ["path", "M154 26Q184 -10 214 26", "r"], ["t", 184, -12, "3", "r", 26], ["path", "M214 26Q244 -10 274 26", "r"], ["t", 244, -12, "4", "r", 26], ["path", "M274 26Q304 -10 334 26", "r"], ["t", 304, -12, "5", "r", 26], ["path", "M334 26Q364 -10 394 26", "r"], ["t", 364, -12, "6", "r", 26], ["path", "M394 26Q424 -10 454 26", "r"], ["t", 424, -12, "7", "r", 26], ["path", "M454 26Q484 -10 514 26", "r"], ["t", 484, -12, "8", "r", 26]], "crop": [0, -50, 548, 186]}, {"k": "own", "marks": [["path", "M34 26Q64 -10 94 26", "r"], ["t", 64, -12, "1", "r", 26], ["path", "M94 26Q124 -10 154 26", "r"], ["t", 124, -12, "2", "r", 26], ["path", "M154 26Q184 -10 214 26", "r"], ["t", 184, -12, "3", "r", 26], ["path", "M214 26Q244 -10 274 26", "r"], ["t", 244, -12, "4", "r", 26], ["path", "M274 26Q304 -10 334 26", "r"], ["t", 304, -12, "5", "r", 26], ["path", "M334 26Q364 -10 394 26", "r"], ["t", 364, -12, "6", "r", 26], ["path", "M394 26Q424 -10 454 26", "r"], ["t", 424, -12, "7", "r", 26], ["path", "M454 26Q484 -10 514 26", "r"], ["t", 484, -12, "8", "r", 26]], "crop": [0, -50, 548, 186]}]},
   "ask": "Hamad says the line is split into sevenths because there are 7 marks between 6 and 7. Is Hamad right? {Yes|*No} // There are [8] intervals, so it shows [eighths]."
+ },
+ "youdo-9": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "8 eighths make 1 whole.",
+   "The midpoint is 4 and 4 eighths.",
+   "To the right, there are more than 4 eighths.",
+   "So the numerators are 5, 6 and 7."
+  ],
+  "why": "Numbers get greater to the right.",
+  "say": [
+   "The midpoint is 4 and 4 eighths.",
+   "The numerators are 5, 6 and 7."
+  ],
+  "answer": "5, 6 and 7. With 8, the number is 5.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}], [{"k": "own", "marks": [["dot", 390.0, 80, "b"], ["t", 390.0, 118, "5/8", "b", 24], ["dot", 460.0, 80, "b"], ["t", 460.0, 118, "6/8", "b", 24], ["dot", 530.0, 80, "b"], ["t", 530.0, 118, "7/8", "b", 24]]}, {"k": "eq", "rows": ["4 ?/8"]}]]}
  }
 }

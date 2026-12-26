@@ -16,13 +16,14 @@
   {"n": 14, "say": "Now try this one on your own.", "ask": "What number comes just before the gap?", "look_for": {"right": "21, 24, 28", "mistake": "Skips a number."}},
   {"n": 15, "say": "Let's fill a number line from 40 to 50.", "ask": "What numbers are missing?", "look_for": {"right": "41, 44, 48", "mistake": "Writes 14 for 41."}},
   {"n": 16, "say": "Let's fill a number line from 10 to 20.", "ask": "What numbers are missing?", "look_for": {"right": "11, 14, 18", "mistake": "Writes 41 for 14."}},
-  {"n": 17, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 21, 24, 28 · 2: 41, 44, 48 · 3: 11, 14, 18", "mistake": "Writes 25 at 24: copies the next number."}},
-  {"n": 18, "say": "Show me what you learned today.", "ask": "What numbers are missing?", "look_for": {"right": "32, 33, 34", "mistake": "Writes 33, 34, 35: skips 32."}},
-  {"n": 19, "say": "Let's find Khalid's number.", "ask": "What is Khalid's number?", "look_for": {"right": "48", "mistake": "Writes 47 or 49: miscounts the marks from 40."}},
-  {"n": 20, "say": "Let's fill the empty boxes on the number line.", "ask": "What numbers are missing?", "look_for": {"right": "25, 26, 27 · 31, 32", "mistake": "Writes 24 in the first box: counts too far back."}},
-  {"n": 21, "say": "Let's find the number at the arrow.", "ask": "What number is at the arrow?", "look_for": {"right": "26", "mistake": "Writes 25 or 27: miscounts the marks from 20."}},
-  {"n": 22, "say": "Let's write the numbers at the arrows.", "ask": "What are the numbers at the arrows?", "look_for": {"right": "10, 40", "mistake": "Writes 1 and 4: counts in 1s, not 10s."}},
-  {"n": 23, "say": "Let's find Salma's number.", "ask": "What can Salma's number be?", "look_for": {"right": "44 or 45", "mistake": "Writes 43 or 46: forgets it must be between them."}},
-  {"n": 24, "say": "Let's check Lulwa's idea.", "ask": "Is Lulwa right?", "look_for": {"right": "No.", "mistake": "Says yes: does not see that 10 is on the next mark."}},
-  {"n": 25, "say": "Let's fill a number line in 10s.", "ask": "What does it go up in?", "look_for": {"right": "20, 30. It goes up in 10s.", "mistake": "Writes 1s: does not look at the numbers on the line."}}
+  {"n": 17, "say": "Put 30 in a box. Then count on and back.", "ask": "Does your line go up in 1s or in 10s?", "look_for": {"right": "28, 29, 30, 31 · 10, 20, 30, 40. 20, 30, 40, 50 and 30, 31, 32, 33 also work.", "mistake": "Mixes 1s and 10s in one line."}},
+  {"n": 18, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 21, 24, 28 · 2: 41, 44, 48 · 3: 11, 14, 18 · 4: 28, 29, 30, 31 · 10, 20, 30, 40. 20, 30, 40, 50 and 30, 31, 32, 33 also work.", "mistake": "Writes 25 at 24: copies the next number."}},
+  {"n": 19, "say": "Show me what you learned today.", "ask": "What numbers are missing?", "look_for": {"right": "32, 33, 34", "mistake": "Writes 33, 34, 35: skips 32."}},
+  {"n": 20, "say": "Let's find Khalid's number.", "ask": "What is Khalid's number?", "look_for": {"right": "48", "mistake": "Writes 47 or 49: miscounts the marks from 40."}},
+  {"n": 21, "say": "Let's fill the empty boxes on the number line.", "ask": "What numbers are missing?", "look_for": {"right": "25, 26, 27 · 31, 32", "mistake": "Writes 24 in the first box: counts too far back."}},
+  {"n": 22, "say": "Let's find the number at the arrow.", "ask": "What number is at the arrow?", "look_for": {"right": "26", "mistake": "Writes 25 or 27: miscounts the marks from 20."}},
+  {"n": 23, "say": "Let's write the numbers at the arrows.", "ask": "What are the numbers at the arrows?", "look_for": {"right": "10, 40", "mistake": "Writes 1 and 4: counts in 1s, not 10s."}},
+  {"n": 24, "say": "Let's find Salma's number.", "ask": "What can Salma's number be?", "look_for": {"right": "44 or 45", "mistake": "Writes 43 or 46: forgets it must be between them."}},
+  {"n": 25, "say": "Let's check Lulwa's idea.", "ask": "Is Lulwa right?", "look_for": {"right": "No.", "mistake": "Says yes: does not see that 10 is on the next mark."}},
+  {"n": 26, "say": "Let's fill a number line in 10s.", "ask": "What does it go up in?", "look_for": {"right": "20, 30. It goes up in 10s.", "mistake": "Writes 1s: does not look at the numbers on the line."}}
  ]}

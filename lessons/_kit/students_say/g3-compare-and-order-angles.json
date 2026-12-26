@@ -27,6 +27,7 @@
   "3d0dfaed3d": "An angle is a *turn*, / not a long line. | B turns [more], / so B is [greater]. / It is [False].",
   "0db7b54d6c": "The *right angle* / is in the middle. | Obtuse is [greater], / acute is [less]. / I circle [Yes].",
   "f83f7db15b": "Obtuse angles can be / *different sizes*. | A and B are obtuse. / B turns [more]. / It is [False].",
-  "43ddcea8dd": "An angle is a *turn*, / not a long line. | A and B turn [the same]. / It is [False]."
+  "43ddcea8dd": "An angle is a *turn*, / not a long line. | A and B turn [the same]. / It is [False].",
+  "28b76627c1": "A bigger turn makes a *greater angle*. | The order is acute, right, [obtuse]."
  }
 }

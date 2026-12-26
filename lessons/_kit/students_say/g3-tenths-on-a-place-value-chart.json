@@ -28,6 +28,8 @@
   "2b8ff2be5d": "The digit's *place* / gives its value. | The 4 is in the [tens]. / It is worth [40].",
   "4415c9aac2": "The *column* gives the value. / Same counters, different places. | 4 ones and 1 tenth. / I circle [B].",
   "0a43e7e006": "The *digit* takes the place / of the counters. | [5] ones and [8] tenths. / The number is [5.8].",
-  "77e5b988f1": "Ones *before* the point, / tenths *after*. | [3] ones and [7] tenths. / The number is [3.7]."
+  "77e5b988f1": "Ones *before* the point, / tenths *after*. | [3] ones and [7] tenths. / The number is [3.7].",
+  "44739f30a6": "5 *tenths* / is 3 more than 2 ones. | [2].[5] = [2] ones and [5] tenths",
+  "7060940a45": "*Exchange* 1 one for 10 tenths. | 3.2 = [3] ones and [2] tenths"
  }
 }

@@ -16,9 +16,10 @@
   {"n": 14, "say": "Line up if you are wearing a hat.", "ask": "Which group are you in?", "look_for": {"right": "Children sort themselves into 2 groups: hat and no hat.", "mistake": "Stands in both groups."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "Which buttons are big?", "look_for": {"right": "the 3 big buttons", "mistake": "Looks at the color, not the size."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "Which buttons have no corners?", "look_for": {"right": "the 3 round buttons", "mistake": "Looks at the color, not the shape."}},
-  {"n": 17, "say": "Let's check our answers.", "ask": "Which buttons are round?", "look_for": {"right": "1: the 3 big buttons · 2: the 3 round buttons", "mistake": "Circles the star: misses its points."}},
-  {"n": 18, "say": "Sort the buttons and say your rule.", "ask": "How did you sort?", "look_for": {"right": "Any one way: color, size, shape or holes; then another way.", "mistake": "Cannot find a second way."}},
-  {"n": 19, "say": "Find all the red buttons.", "ask": "Which buttons are red?", "look_for": {"right": "The 3 red buttons.", "mistake": "Circles the red circle only: misses the heart and star."}},
-  {"n": 20, "say": "Look at the holes in each button.", "ask": "Which buttons have 2 holes?", "look_for": {"right": "The 3 buttons with 2 holes.", "mistake": "Circles all the round ones: forgets the rule is holes."}},
-  {"n": 21, "say": "Draw 1 more button in each hoop.", "ask": "What color goes in the bottom hoop?", "look_for": {"right": "A red button with the reds; a blue button with the blues.", "mistake": "Draws a red button with the blue buttons."}}
+  {"n": 17, "say": "Look at color, size or shape.", "ask": "What is the same about your buttons?", "look_for": {"right": "I sorted by color. Big, small, round, square or blue also work.", "mistake": "Mixes 2 rules, like red and big."}},
+  {"n": 18, "say": "Let's check our answers.", "ask": "Which buttons are round?", "look_for": {"right": "1: the 3 big buttons · 2: the 3 round buttons · 3: I sorted by color. Big, small, round, square or blue also work.", "mistake": "Circles the star: misses its points."}},
+  {"n": 19, "say": "Sort the buttons and say your rule.", "ask": "How did you sort?", "look_for": {"right": "Any one way: color, size, shape or holes; then another way.", "mistake": "Cannot find a second way."}},
+  {"n": 20, "say": "Find all the red buttons.", "ask": "Which buttons are red?", "look_for": {"right": "The 3 red buttons.", "mistake": "Circles the red circle only: misses the heart and star."}},
+  {"n": 21, "say": "Look at the holes in each button.", "ask": "Which buttons have 2 holes?", "look_for": {"right": "The 3 buttons with 2 holes.", "mistake": "Circles all the round ones: forgets the rule is holes."}},
+  {"n": 22, "say": "Pick 1 color. Draw big, then small.", "ask": "Which button is big?", "look_for": {"right": "The color is the same and the sizes are different. Any color and any shape works.", "mistake": "Draws 2 buttons of the same size."}}
  ]}

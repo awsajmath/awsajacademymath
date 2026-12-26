@@ -27,6 +27,8 @@
   "ff7b511723": "Dalal used sides × 180. / Triangles = *sides − 2*. | 10 − 2 = [8] triangles. / [8] × 180° = [1,440°], / not 1,800°.",
   "1ac9acf681": "Ones under ones. / 6 + 9 = [15]. / I *exchange* 10 ones for 1 ten. | 1,456 + 2,789 = [4,245].",
   "ecb8081814": "Triangles = *sides − 2*. / 9 − 2 = 7. | 7 × 180° = [1,260°]. / I circle [d].",
-  "2e71144219": "Triangles = *sides − 2*. / Each triangle is 180°. | Heptagon: [5], 5 × 180° = [900°]. / Octagon: [6], 6 × 180° = [1,080°]."
+  "2e71144219": "Triangles = *sides − 2*. / Each triangle is 180°. | Heptagon: [5], 5 × 180° = [900°]. / Octagon: [6], 6 × 180° = [1,080°].",
+  "00c9f68ba8": "Triangles = sides − 2. / Then multiply by 180°. | [5] sides: [540]°",
+  "ec03401f7b": "The 5 angles sum to 540°. | 90° + 90° + [120]° / + [110]° + [130]° = 540°"
  }
 }

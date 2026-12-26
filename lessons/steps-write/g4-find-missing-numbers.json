@@ -191,21 +191,20 @@
   "makePics": [[{"k": "gk", "p": [["row", ["pvc", [100, 10, 1], [1, 0, 5]], ["pvc", [100, 10, 1], [7, 8, 3]]]]}, {"k": "bal", "l": ["105", "783"], "r": [], "tilt": "l"}], [{"k": "gk", "p": [["pvc", [100, 10, 1], [1, 0, 0]]]}, {"k": "bal", "l": ["105", "783"], "r": ["100"], "tilt": "l"}], {"k": "bal", "l": ["105", "783"], "r": ["100", "?"]}]
  },
  "youdo-7": {
-  "goal": "We find: the number △ stands for in 23 + 48 = 25 + △.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Both sides must be the same. The scale is level.",
-   "25 is 2 more than 23.",
-   "To keep the total the same, the missing number must be 2 less than 48.",
-   "So △ = 46. Check: both sides make 71."
+   "38 + 2 = 40. That is easy to subtract.",
+   "Do the same to 72: 72 + 2 = 74.",
+   "The difference stays the same.",
+   "So 72 − 38 = 74 − 40."
   ],
-  "why": "One number goes up and the other goes down by the same. The total stays the same.",
+  "why": "Moving both numbers the same amount keeps the difference.",
   "say": [
-   "25 is 2 more than 23.",
-   "The other number changes the same.",
-   "The missing number is 46."
+   "Change both numbers by the same amount.",
+   "72 − 38 = 74 − 40"
   ],
-  "answer": "△ = 46. 23 goes up 2 and 48 goes down 2.",
-  "keep": [0, 2, 3, {"k": "gk", "p": [["bar", [["", [[23, "23", "r"], [48, "48", "b"]]], ["", [[25, "25", "r"], [46, "46", "g"]]]], {"top": "71"}], ["eq", "23 + 48 = 25 + {b:46}", 38]]}]
+  "answer": "72 − 38 = 74 − 40 · 72 − 38 = 70 − 36 · 72 − 38 = 75 − 41. Check: both numbers go up or down the same amount.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["72 − 38 = ? − 40"]}]], "write": [{"k": "eq", "rows": ["72 − 38 = ? − 40"]}, {"k": "eq", "rows": ["72 − 38 = 74 − 40"]}, {"k": "eq", "rows": ["72 − 38 = 74 − 40"]}, {"k": "eq", "rows": ["72 − 38 = 74 − 40", "72 − 38 = 70 − 36", "72 − 38 = 75 − 41"]}]}
  },
  "exit-1": {
   "boxes": ["512", "512"],
@@ -495,5 +494,22 @@
   "fill": [
    "51"
   ]
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "45 to 40 is 5 less.",
+   "The other number must go up 5.",
+   "Pick 10. 10 + 5 = 15.",
+   "So 45 + 10 = 40 + 15."
+  ],
+  "why": "If one part goes down 5 and the other goes up 5, the total is the same.",
+  "say": [
+   "45 goes down 5,",
+   "so the other number goes up 5.",
+   "45 + 10 = 40 + 15"
+  ],
+  "answer": "45 + 10 = 40 + 15 · 45 + 20 = 40 + 25 · 45 + 38 = 40 + 43. The second number is always 5 more.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["45 + ? = 40 + ?"]}]], "write": [{"k": "eq", "rows": ["45 + ? = 40 + ?"]}, {"k": "eq", "rows": ["45 + ? = 40 + ?"]}, {"k": "eq", "rows": ["45 + 10 = 40 + 15"]}, {"k": "eq", "rows": ["45 + 10 = 40 + 15", "45 + 20 = 40 + 25", "45 + 38 = 40 + 43"]}]}
  }
 }

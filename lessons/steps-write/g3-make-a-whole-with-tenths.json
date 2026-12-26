@@ -202,19 +202,21 @@
   "answer": "0.6 + 0.4 = 1 and 0.9 + 0.1 = 1."
  },
  "youdo-6": {
-  "goal": "We find: Mo's number.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Mo's number + 0.3 = 1.",
-   "0.3 is 3 tenths. 1 whole is 10 tenths.",
-   "Count on from 3 tenths to 10 tenths.",
-   "So Mo's number is 0.7: 0.7 + 0.3 = 1."
+   "Draw 6 red counters. That is 0.6.",
+   "4 spaces are empty. Draw 4 blue counters.",
+   "4 counters are 0.4.",
+   "So 0.6 + 0.4 = 1."
   ],
-  "why": "7 tenths and 3 tenths make 1 whole.",
+  "why": "10 tenths make 1 whole.",
   "say": [
-   "Use the bond to 1.",
-   "0.7 and 0.3 make 1."
+   "10 tenths fill the frame.",
+   "That is 1 whole.",
+   "red 0.6 + blue 0.4 = 1"
   ],
-  "answer": "Mo's number is 0.7."
+  "answer": "Red 0.6 + blue 0.4 = 1 · red 0.2 + blue 0.8 = 1. There are 9 ways. The tenths always make 10.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["red 0.6 + blue ? = 1"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["red 0.6 + blue ? = 1"]}], [{"k": "own"}, {"k": "eq", "rows": ["red 0.6 + blue ? = 1"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M121.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M373.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M457.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M121.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "b"], ["paint", "M289.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "b"], ["paint", "M373.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "b"], ["paint", "M457.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "b"]]}, {"k": "eq", "rows": ["red 0.6 + blue 0.4 = 1", "red 0.2 + blue 0.8 = 1"]}]]}
  },
  "exit-0": {
   "goal": "We find: 0.1 + ? = 1, as a decimal and as fractions.",
@@ -300,19 +302,21 @@
   "keep": [0, 1, 2, 3, {"k": "cards", "items": ["0.3 + 0.7", "0.4 + 0.5", "0.8 + 0.2", "0.6 + 0.6"], "now": [0, 2], "dim": [1, 3], "w": 2}]
  },
  "youdo-7": {
-  "goal": "We find: 0.2 + 0.2 + ? = 1.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Add the parts we know: 0.2 + 0.2 = 0.4.",
-   "0.4 is 4 tenths. 1 whole is 10 tenths.",
-   "Count on from 4 tenths to 10 tenths.",
-   "So 0.2 + 0.2 + 0.6 = 1."
+   "1 whole is 10 tenths.",
+   "Pick 1 tenth and 3 tenths. That is 4 tenths.",
+   "10 − 4 = 6 tenths.",
+   "So 0.1 + 0.3 + 0.6 = 1."
   ],
-  "why": "0.2 + 0.2 = 0.4, and 0.4 + 0.6 = 1.",
+  "why": "10 tenths make 1 whole.",
   "say": [
-   "Add the known parts.",
-   "Then count on to 1."
+   "1 tenth, 3 tenths",
+   "and 6 tenths make 10 tenths.",
+   "0.1 + 0.3 + 0.6 = 1"
   ],
-  "answer": "0.2 + 0.2 + 0.6 = 1."
+  "answer": "0.1 + 0.3 + 0.6 = 1 · 0.2 + 0.3 + 0.5 = 1. Also 0.1, 0.2, 0.7 and 0.1, 0.4, 0.5.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? + ? + ? = 1"]}]], "write": [{"k": "eq", "rows": ["? + ? + ? = 1"]}, {"k": "eq", "rows": ["? + ? + ? = 1"]}, {"k": "eq", "rows": ["? + ? + ? = 1"]}, {"k": "eq", "rows": ["0.1 + 0.3 + 0.6 = 1", "0.2 + 0.3 + 0.5 = 1"]}]}
  },
  "exit-1": {
   "goal": "We decide: is Tamim right that 0.9 + 0.1 = 0.10?",

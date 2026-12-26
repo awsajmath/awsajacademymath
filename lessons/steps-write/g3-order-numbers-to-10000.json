@@ -429,37 +429,21 @@
   "fill": ["1,025", "1,250", "1,520"]
  },
  "youdo-7": {
-  "goal": "We find: the smallest 4-digit number with the cards 2, 0, 6 and 9.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "0 cannot go in the thousands. Then the number has only 3 digits.",
-   "2 is the smallest digit that can go first. Put 2 in the thousands.",
-   "The cards 0, 6 and 9 are left. Put the smallest first.",
-   "So the smallest number is 2,069."
+   "The first number is a little more than 4,085: 4,090.",
+   "The next number is more than 4,090: 4,100.",
+   "4,100 is less than 4,120.",
+   "So 4,085 < 4,090 < 4,100 < 4,120."
   ],
-  "why": "2 is the smallest digit that can go first. Then the other digits go smallest first.",
+  "why": "Compare the thousands, then the hundreds, then the tens.",
   "say": [
-   "0 cannot go first.",
-   "2 goes in the thousands.",
-   "The number is 2,069."
+   "All the numbers have 4 thousands.",
+   "Look at the hundreds.",
+   "4,085 < 4,090 < 4,100 < 4,120"
   ],
-  "answer": "The smallest 4-digit number is 2,069.",
-  "pic": {
-   "fp": "7rkcpr",
-   "make": [
-    ["Make 4 digit cards: 2, 0, 6 and 9. Make a chart with 4 places.", [{"k": "own", "h": 120, "crop": [-3, -3, 232, 72]}, {"k": "pv", "cols": "Th H T O", "rows": ["????"]}]],
-    ["Try the 0 card first. Is this a 4-digit number?", [{"k": "own", "marks": [["ring", 59, 1, 50, 64]], "h": 120, "crop": [-3, -3, 232, 72]}, {"k": "pv", "cols": "Th H T O", "rows": ["0269"], "hl": ["Th"]}]],
-    ["No. There are 0 thousands. It is only 269, a 3-digit number.", [{"k": "own", "marks": [["ring", 59, 1, 50, 64]], "h": 120, "crop": [-3, -3, 232, 72]}, {"k": "pv", "cols": "Th H T O", "rows": ["0269", "269"], "hl": ["Th"]}]],
-    ["Take the 0 card back. Which card can go first to make a small number? Try your cards.", [{"k": "own", "h": 120, "crop": [-3, -3, 232, 72]}, {"k": "pv", "cols": "Th H T O", "rows": ["????"], "hl": ["Th"]}]]
-   ],
-   "see": [
-    ["Look at the 4 digit cards. We use each card once.", {"k": "own"}],
-    ["Start with the thousands. 0 cannot go first. Which other digit is the smallest?", [{"k": "own", "marks": [["x", 66, 8, 36, 50]], "h": 120, "crop": [-3, -3, 232, 72]}, {"k": "pv", "cols": "Th H T O", "rows": ["????"], "hl": ["Th"]}]],
-    ["2 is less than 6 and 9. Write 2 in the thousands.", [{"k": "own", "marks": [["ring", 1, 1, 50, 64]], "h": 120, "crop": [-3, -3, 232, 72]}, {"k": "pv", "cols": "Th H T O", "rows": ["2???"], "hl": ["Th"]}]],
-    ["Now the hundreds. The cards 0, 6 and 9 are left. Which digit is the smallest?", [{"k": "own", "marks": [["x", 8, 8, 36, 50]], "h": 120, "crop": [-3, -3, 232, 72]}, {"k": "pv", "cols": "Th H T O", "rows": ["2???"], "hl": ["H"]}]],
-    ["So put the smallest card that is left in each place. Write the number.", [{"k": "own", "marks": [["x", 8, 8, 36, 50]], "h": 120, "crop": [-3, -3, 232, 72]}, {"k": "pv", "cols": "Th H T O", "rows": ["2???"], "hl": ["H", "T", "O"]}]]
-   ]
-  },
-  "fill": ["9", "6", "0"]
+  "answer": "4,085 < 4,090 < 4,100 < 4,120 · 4,085 < 4,086 < 4,119 < 4,120. Any numbers from 4,086 to 4,119, in order.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4,085 < 4,090 < ? < 4,120"]}]], "write": [{"k": "eq", "rows": ["4,085 < 4,090 < ? < 4,120"]}, {"k": "eq", "rows": ["4,085 < 4,090 < 4,100 < 4,120"]}, {"k": "eq", "rows": ["4,085 < 4,090 < 4,100 < 4,120"]}, {"k": "eq", "rows": ["4,085 < 4,090 < 4,100 < 4,120", "4,085 < 4,086 < 4,119 < 4,120"]}]}
  },
  "pre-0": {
   "goal": "We find: the greater number, 2,540 or 2,600.",

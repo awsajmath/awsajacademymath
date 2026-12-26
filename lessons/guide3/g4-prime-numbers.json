@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "Is 7 a prime number?",
+   "say": "A prime number has exactly 2 factors.",
+   "ask": "What are the factors of your 2 numbers?",
    "look_for": {
-    "right": "37 (36 + 1, 40 − 3)",
-    "mistake": "Writes 7 factors: counts the dots."
+    "right": "7 + 23 = 30 · 11 + 19 = 30 · 13 + 17 = 30. These are the only 3 ways. 1 and 29 does not work.",
+    "mistake": "Uses 1 + 29, but 1 is not prime."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "Is 7 a prime number?",
    "look_for": {
-    "right": "1: 1 and 7. Yes, 7 is prime. · 2: No. 1, 5, 25: three factors. · 3: 37 (36 + 1, 40 − 3)",
+    "right": "1: 1 and 7. Yes, 7 is prime. · 2: No. 1, 5, 25: three factors. · 3: 7 + 23 = 30 · 11 + 19 = 30 · 13 + 17 = 30. These are the only 3 ways. 1 and 29 does not work.",
     "mistake": "Writes 7 factors: counts the dots."
    }
   },
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "List numbers 1 more than 11, 22, 33, then check.",
-   "ask": "What is Khadija's number?",
+   "say": "Check if 3 or 5 is a factor.",
+   "ask": "Which other numbers divide your number?",
    "look_for": {
-    "right": "23",
-    "mistake": "Picks 12: it is 1 more than 11, but 12 is not prime."
+    "right": "13 · 37 · 53. Also 17, 31, 71 and 73.",
+    "mistake": "Makes 57, but 3 × 19 = 57."
    }
   },
   {

@@ -25,6 +25,8 @@
   "01ad7ddbdc": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "836ef5067e": "Pattern first: say 0, 10, 20, 30, 40, 50. Ask, which one did Ali miss?",
   "21d1ac5fe3": "Fewer: do hour 1 only, 50 − 10 = 40. Then count back in 10s.",
-  "abc1df06ed": "Fewer: plot days 1 and 2 only. Then write the 2 titles."
+  "abc1df06ed": "Fewer: plot days 1 and 2 only. Then write the 2 titles.",
+  "2927b431e0": "Do 1 way together. Then the student makes a different one.",
+  "e7ca254844": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

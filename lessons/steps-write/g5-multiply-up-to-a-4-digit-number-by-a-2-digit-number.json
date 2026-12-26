@@ -384,34 +384,21 @@
   "fill": ["2,660", "2,660"]
  },
  "youdo-6": {
-  "boxes": ["625", "625", "11,250"],
-  "goal": "We find: the cost of all the tiles.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Tiles: 25 × 25 = 625.",
-   "625 × 10 = 6,250 and 625 × 8 = 5,000.",
-   "Add the 2 parts to find 625 × 18.",
-   "So 6,250 + 5,000 = 11,250. The tiles cost QR 11,250."
+   "Choose an estimate: 2,000 × 30 = 60,000.",
+   "Pick numbers near these: 2,104 and 29.",
+   "2,104 × 9 = 18,936. 2,104 × 20 = 42,080.",
+   "So 2,104 × 29 = 61,016."
   ],
-  "why": "Every one of the 625 tiles costs QR 18.",
+  "why": "Numbers near 2,000 and 30 give a product near 60,000.",
   "say": [
-   "First count the tiles.",
-   "Then multiply by the price."
+   "Round to the nearest 1,000",
+   "and the nearest 10.",
+   "2,104 × 29 = 61,016"
   ],
-  "answer": "There are 625 tiles. They cost QR 11,250.",
-  "pic": {
-   "fp": "16g2mhb",
-   "make": [
-    ["Draw the floor on squared paper: 25 rows of 25 squares. 1 square is 1 tile.", {"k": "arr", "r": 25, "c": 25, "as": "sq", "top": "25", "side": "25"}],
-    ["Cut it into 20 and 5 each way. Count the parts: 400 + 100 + 100 + 25.", {"k": "arr", "r": 25, "c": 25, "as": "sq", "top": "20 and 5", "side": "25", "cuts": [20], "rcuts": [20]}],
-    ["Put QR 18 in notes on 1 tile. Every tile needs this much.", {"k": "money", "items": ["QR 10", "QR 5", "QR 1", "QR 1", "QR 1"]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 25, 25 and QR 18.", {"k": "story", "nums": ["25 rows", "25 tiles", "QR 18 each"], "q": "Find the cost of all the tiles."}],
-    ["Find how many tiles. 400 + 100 + 100 + 25 = 625.", {"k": "area", "w": [20, 5], "h": [20, 5], "cells": [["400", "100"], ["100", "25"]]}],
-    ["625 tiles cost QR 18 each. Cut 18 into 10 and 8. Find each part.", {"k": "area", "w": [625], "h": [10, 8], "cells": [["6,250"], ["5,000"]]}],
-    ["So add the 2 parts. Write the cost in riyals.", [{"k": "area", "w": [625], "h": [10, 8], "cells": [["6,250"], ["5,000"]]}, {"k": "eq", "rows": ["6,250 + 5,000 = ?"]}]]
-   ]
-  }
+  "answer": "2,104 × 29 = 61,016. The estimate can be 2,000 × 30, 3,000 × 20 or 1,000 × 60.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × ? = ?"]}]], "write": [{"k": "eq", "rows": ["? × ? = ?"]}, {"k": "eq", "rows": ["2,104 × 29 = ?"]}, {"k": "eq", "rows": ["2,104 × 29 = ?"]}, {"k": "eq", "rows": ["2,104 × 29 = 61,016"]}]}
  },
  "youdo-7": {
   "goal": "We decide: does 4-digit × 2-digit always make 6 digits?",
@@ -468,5 +455,22 @@
   ],
   "answer": "43 × 60 = 2,580",
   "keep": [[{"k": "col", "op": "×", "rows": ["43", "6"], "ans": "258"}, {"k": "eq", "rows": ["43 × 6 = 258"]}], [{"k": "pv", "cols": "Th H T O", "rows": [["43 × 6", "258"], ["× 10", "2,580"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "43 × 60 = {b:2,580}", 36]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Try 345 and 21. The estimate is 300 × 20 = 6,000.",
+   "345 × 1 = 345. 345 × 20 = 6,900.",
+   "345 + 6,900 = 7,245.",
+   "So 345 × 21 = 7,245 works."
+  ],
+  "why": "An estimate shows if the product is the right size.",
+  "say": [
+   "Estimate first.",
+   "Round both numbers.",
+   "345 × 21 = 7,245"
+  ],
+  "answer": "345 × 21 = 7,245 · 125 × 43 = 5,375. Many ways work. Check the product with the column method.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["??? × ?? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["??? × ?? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["??? × ?1 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["??? × ?1 = 7,245"]}], [{"k": "own"}, {"k": "eq", "rows": ["345 × 21 = 7,245", "125 × 43 = 5,375"]}]]}
  }
 }

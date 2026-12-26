@@ -250,54 +250,39 @@
   "makePics": [{"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 7}, {}]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 7}, {"T": 1, "O": 1}], "gone": {"H": 1, "T": 1}}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 7}, {"T": 2, "O": 7}], "gone": {"H": 2, "T": 7}, "hl": ["T", "O"]}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 2, "O": 7}], "rows": ["??"]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 2}, {"T": 7, "O": 2}], "gone": {"H": 7, "T": 2}}]
  },
  "youdo-7": {
-  "goal": "We find: 360 ÷ 10, then ÷ 3.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "÷ 10: every digit moves 1 place right.",
-   "3 hundreds become 3 tens. 6 tens become 6 ones. 360 ÷ 10 = 36.",
-   "36 is 30 and 6. 30 ÷ 3 = 10. 6 ÷ 3 = 2.",
-   "10 + 2 = 12.",
-   "So 360 ÷ 10 = 36, and 36 ÷ 3 = 12."
+   "Put 0 in the ones: 690.",
+   "690 is 69 tens. 690 ÷ 10 = 69.",
+   "69 ÷ 3 = 23.",
+   "So 690 ÷ 10 = 69 and 69 ÷ 3 = 23."
   ],
-  "why": "Check: 12 × 3 = 36, and 36 × 10 = 360.",
+  "why": "A number with 0 ones is a number of tens.",
   "say": [
-   "360 ÷ 10 = 36.",
-   "36 ÷ 3 = 12."
+   "To divide by 10,",
+   "put 0 in the ones.",
+   "690 ÷ 10",
+   "= 69 69 ÷ 3 = 23"
   ],
-  "answer": "360 ÷ 10 = 36. 36 ÷ 3 = 12."
+  "answer": "690 ÷ 10 = 69 69 ÷ 3 = 23 · 930 ÷ 10 = 93 93 ÷ 3 = 31. Also 360, 390, 630 and 960. The ones digit is 0.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["690 ÷ 10 = ? ? ÷ 3 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["690 ÷ 10 = ? ? ÷ 3 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["690 ÷ 10 = 69 69 ÷ 3 = ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["690 ÷ 10 = 69 69 ÷ 3 = 23", "930 ÷ 10 = 93 93 ÷ 3 = 31"]}]]}
  },
  "youdo-6": {
-  "goal": "We find: how many 10 dh coins Aisha has.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "QR 3 is 300 dh. 300 + 40 = 340 dh.",
-   "Each coin is 10 dh. Divide 340 by 10.",
-   "÷ 10: every digit moves 1 place to the right.",
-   "So 340 ÷ 10 = 34. Aisha has 34 coins."
+   "3 notes make 300 dh. 40 dh is 4 coins.",
+   "Exchange 1 note for 10 coins.",
+   "Now there are 2 notes and 14 coins.",
+   "So 2 notes and 14 coins make QR 3 and 40 dh."
   ],
-  "why": "We count the tens in 340. Check: 34 × 10 = 340.",
+  "why": "100 ÷ 10 = 10, so QR 1 is 10 coins.",
   "say": [
-   "I have 340 dh.",
-   "Each coin is 10 dh.",
-   "340 ÷ 10 = 34."
+   "QR 1",
+   "is the same as 10 coins",
+   "3 notes and 4 coins"
   ],
-  "answer": "QR 3 and 40 dh = 340 dh. 340 ÷ 10 = 34 coins.",
-  "pic": {
-   "fp": "1jq9vm7",
-   "make": [
-    ["Take play money: QR 3 and 4 coins of 10 dh.", {"k": "gk", "p": [["mon", ["n1", "n1", "n1"]], ["mon", ["c10", "c10", "c10", "c10"]]]}],
-    ["Exchange QR 1 for 10 coins of 10 dh. 10 coins of 10 dh make 100 dh.", {"k": "gk", "p": [["mon", ["n1", "n1"]], ["row", ["mon", ["c10", "c10", "c10", "c10", "c10"]], ["mon", ["c10", "c10", "c10", "c10", "c10"]]], ["mon", ["c10", "c10", "c10", "c10"]]]}],
-    ["Exchange the other 2 riyals too. Now count all the 10 dh coins.", {"k": "gk", "p": [["row", ["mon", ["c10", "c10", "c10", "c10", "c10"]], ["mon", ["c10", "c10", "c10", "c10", "c10"]]], ["row", ["mon", ["c10", "c10", "c10", "c10", "c10"]], ["mon", ["c10", "c10", "c10", "c10", "c10"]]], ["row", ["mon", ["c10", "c10", "c10", "c10", "c10"]], ["mon", ["c10", "c10", "c10", "c10", "c10"]]], ["mon", ["c10", "c10", "c10", "c10"]]]}]
-   ],
-   "see": [
-    ["Read the story two times. Look at the coin. It is 10 dh. All the coins are the same.", {"k": "own"}],
-    ["The coins make QR 3 and 40 dh. QR 1 is 100 dh. Draw 3 bars of 100 dh and 1 bar of 40 dh.", [{"k": "money", "items": ["QR 1", "QR 1", "QR 1", "10 dh", "10 dh", "10 dh", "10 dh"]}, {"k": "bar", "rows": [{"lab": "dh", "parts": [[100, "100"], [100, "100"], [100, "100"], [40, "40", "g"]], "top": "QR 3 and 40 dh"}]}]],
-    ["Add the dirhams: 300 + 40 = ? dh", {"k": "bar", "rows": [{"lab": "dh", "parts": [[100, "100"], [100, "100"], [100, "100"], [40, "40", "g"]], "top": "? dh"}]}],
-    ["300 + 40 = 340. The coins make 340 dh.", {"k": "bar", "rows": [{"lab": "dh", "parts": [[100, "100"], [100, "100"], [100, "100"], [40, "40", "g"]], "top": "340 dh"}]}],
-    ["Each coin is 10 dh. How many coins make 100 dh? How many make 40 dh?", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"lab": "dh", "parts": [[100, "100"], [100, "100"], [100, "100"], [40, "40", "g"]], "top": "340 dh"}, {"lab": "coins", "parts": [[100, "?"], [100, "?"], [100, "?"], [40, "?", "g"]]}]}]],
-    ["100 dh is 10 coins. 40 dh is 4 coins.", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"lab": "dh", "parts": [[100, "100"], [100, "100"], [100, "100"], [40, "40", "g"]], "top": "340 dh"}, {"lab": "coins", "parts": [[100, "10"], [100, "10"], [100, "10"], [40, "4", "g"]]}]}]],
-    ["So add all the coins. Write how many coins Aisha has.", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"lab": "dh", "parts": [[100, "100"], [100, "100"], [100, "100"], [40, "40", "g"]], "top": "340 dh"}, {"lab": "coins", "parts": [[100, "10"], [100, "10"], [100, "10"], [40, "4", "g"]], "under": [[0, 3, "? coins"]]}]}]]
-   ]
-  },
-  "fill": ["34"]
+  "answer": "3 notes and 4 coins · 2 notes and 14 coins · 1 note and 24 coins. Also 0 notes and 34 coins. There are 4 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 notes and 4 coins"]}]], "write": [{"k": "eq", "rows": ["3 notes and 4 coins"]}, {"k": "eq", "rows": ["3 notes and 4 coins"]}, {"k": "eq", "rows": ["3 notes and 4 coins"]}, {"k": "eq", "rows": ["3 notes and 4 coins", "2 notes and 14 coins", "1 note and 24 coins"]}]}
  },
  "exit-1": {
   "goal": "We find: the missing number.",

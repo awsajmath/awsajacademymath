@@ -165,15 +165,24 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What decimal is on the chart in problem 1?",
+   "say": "Put the 4 in the hundredths place first.",
+   "ask": "What place comes after the hundredths?",
    "look_for": {
-    "right": "1: 0.216 · 2: c) 0.001 · 3: 0.568. 0.304. · 4: A on the 2nd mark after 0.53. B on the middle mark. C on the 8th mark. · 5: True. False (0.05 = 5 hundredths). True.",
-    "mistake": "Writes 216: leaves out the 0 ones and the point."
+    "right": "0.143 · 0.345 · 0.547. The tenths digit can be 0 to 7. There are 8 ways.",
+    "mistake": "Puts the 4 in the tenths place."
    }
   },
   {
    "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What decimal is on the chart in problem 1?",
+   "look_for": {
+    "right": "1: 0.216 · 2: c) 0.001 · 3: 0.568. 0.304. · 4: A on the 2nd mark after 0.53. B on the middle mark. C on the 8th mark. · 5: True. False (0.05 = 5 hundredths). True. · 6: 0.143 · 0.345 · 0.547. The tenths digit can be 0 to 7. There are 8 ways.",
+    "mistake": "Writes 216: leaves out the 0 ones and the point."
+   }
+  },
+  {
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is the sum as a decimal?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Write 0 in any empty column.",
    "ask": "What is each sum as a decimal?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Write one digit for each place.",
    "ask": "What goes in the boxes?",
    "look_for": {
@@ -200,12 +209,21 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Add each pair to check.",
    "ask": "Who is right?",
    "look_for": {
     "right": "Both: each pair makes 0.504.",
     "mistake": "Says only Amir: does not add 0.4 + 0.104."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Choose the tenths first.",
+   "ask": "Which card can be the tenths?",
+   "look_for": {
+    "right": "2/10 + 5/100 + 7/1000 = 0.257 · 2/10 + 7/100 + 5/1000 = 0.275. These are the only 2 ways. The 2 must be the tenths.",
+    "mistake": "Uses 5 tenths, but that is already 0.5."
    }
   }
  ]

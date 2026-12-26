@@ -296,22 +296,22 @@
   "answer": "3 × 8 = 24 is true, 7 × 4 = 24 is false, and 10 × 8 = 80 is true."
  },
  "youdo-6": {
-  "goal": "We find: how many stickers are left?",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Each pack has 8. Sara buys 6 packs.",
-   "6 packs of 8 means multiply: 6 × 8.",
-   "6 × 4 = 24. Double 24: 6 × 8 = 48.",
-   "She uses 20. Take away: 48 − 20 = 28.",
-   "So 28 stickers are left."
+   "Start with the 8s: 3 × 8 = 24.",
+   "Double the 3 for the 4s: 6 × 4 = 24.",
+   "Double the 6 for the 2s: 12 × 2 = 24.",
+   "So 24 is in the 2s, the 4s and the 8s."
   ],
-  "why": "6 × 8 = 48 stickers, and 48 − 20 = 28.",
+  "why": "8 is double 4, and 4 is double 2.",
   "say": [
-   "6 packs of 8.",
-   "6 × 8 = 48.",
-   "48 − 20 = 28.",
-   "28 stickers are left."
+   "Start with a number",
+   "in the 8s.",
+   "16 = 8 × 2",
+   "= 4 × 4"
   ],
-  "answer": "28 stickers are left."
+  "answer": "16 = 8 × 2 = 4 × 4 = 2 × 8 · 24 = 12 × 2 = 6 × 4 = 3 × 8 · 40 = 20 × 2 = 10 × 4 = 5 × 8. Every number in the 8s works: 8, 16, 24, 32.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = 8 × 2 = ? × 4 = ? × 8"]}]], "write": [{"k": "eq", "rows": ["? = 8 × 2 = ? × 4 = ? × 8"]}, {"k": "eq", "rows": ["? = 8 × 2 = 4 × 4 = ? × 8"]}, {"k": "eq", "rows": ["? = 8 × 2 = 4 × 4 = 2 × 8"]}, {"k": "eq", "rows": ["16 = 8 × 2 = 4 × 4 = 2 × 8", "24 = 12 × 2 = 6 × 4 = 3 × 8", "40 = 20 × 2 = 10 × 4 = 5 × 8"]}]}
  },
  "youdo-7": {
   "goal": "We decide: why is Nasser wrong that 8 × 6 = 46? We use 4 × 6.",
@@ -365,5 +365,21 @@
   ],
   "answer": "5 × 2 = 10, 5 × 4 = 20, and 5 × 8 = 40.",
   "keep": [[{"k": "arr", "r": 5, "c": 2, "h": 210}, {"k": "eq", "rows": ["5 × 2 = 10"]}], [{"k": "arr", "r": 5, "c": 4, "cuts": [2], "h": 210}, {"k": "eq", "rows": ["10 + 10 = 20", "5 × 4 = 20"], "size": 30}], [{"k": "arr", "r": 5, "c": 8, "cuts": [4], "h": 210}, {"k": "eq", "rows": ["20 + 20 = 40", "5 × 8 = 40"], "size": 30}], [{"k": "arr", "r": 5, "c": 8, "cuts": [4], "h": 210}, {"k": "eq", "rows": ["5 × 2 = 10", "5 × 4 = 20", "5 × 8 = 40"], "size": 30}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick 3 × 8 = 24.",
+   "Now make 24 with 4s.",
+   "6 × 4 = 24.",
+   "So 6 × 4 = 3 × 8."
+  ],
+  "why": "We need double the groups when each group is half as big.",
+  "say": [
+   "8 is double 4.",
+   "6 × 4 = 3 × 8"
+  ],
+  "answer": "6 × 4 = 3 × 8 · 10 × 4 = 5 × 8 · 8 × 4 = 4 × 8. The first number is double the second number.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 4 = 3 × 8"]}]], "write": [{"k": "eq", "rows": ["? × 4 = 3 × 8"]}, {"k": "eq", "rows": ["? × 4 = 3 × 8"]}, {"k": "eq", "rows": ["6 × 4 = 3 × 8"]}, {"k": "eq", "rows": ["6 × 4 = 3 × 8", "10 × 4 = 5 × 8", "8 × 4 = 4 × 8"]}]}
  }
 }

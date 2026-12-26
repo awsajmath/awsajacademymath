@@ -1,39 +1,20 @@
 {
  "youdo-6": {
-  "goal": "We find: x, the 2 equal angles of the kite.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "The 4 angles of a quadrilateral make 360°.",
-   "Add the 2 known angles: 104 + 68 = 172.",
-   "Find what is left: 360 − 172 = 188.",
-   "The 2 angles x are equal. They share 188.",
-   "So x = 188 ÷ 2 = 94°."
+   "Pick the equal angles: 80°, 80°, 80°.",
+   "3 × 80 = 240.",
+   "360 − 240 = 120.",
+   "So the angles are 80°, 80°, 80° and 120°."
   ],
-  "why": "Check: 104 + 68 + 94 + 94 = 360.",
+  "why": "The angles in a quadrilateral add to 360°.",
   "say": [
-   "The 2 angles x are equal.",
-   "360 minus 172 is 188.",
-   "188 shared by 2 is 94."
+   "Pick 1 angle.",
+   "Use it 3 times.",
+   "80°, 80°, 80°, 120°"
   ],
-  "answer": "x = 94°.",
-  "pic": {
-   "fp": "pxydkm",
-   "make": [
-    ["Cut out the paper kite. Fold it from the top corner to the bottom corner.", {"k": "own", "marks": [["line", 144.1, 22, 149.1, 70, "r"], ["line", 154.3, 120, 167.8, 250, "r"], ["line", 172.9, 300, 178.0, 348.7, "r"]]}],
-    ["The 2 corners marked x land on each other. They match.", {"k": "own", "marks": [["line", 144.1, 22, 149.1, 70, "r"], ["line", 154.3, 120, 167.8, 250, "r"], ["line", 172.9, 300, 178.0, 348.7, "r"], ["path", "M22,117.4 L37.7,140.6 A28,28 0 0 0 44.1,100.2 Z", "g"], ["path", "M310.6,152.1 L288.5,134.9 A28,28 0 0 0 294.9,175.3 Z", "g"]]}],
-    ["Tear off the corners. Put 104° and 68° round a dot. The rest of the turn is left.", {"k": "angle", "parts": [[104, "104°", "o"], [68, "68°", "p"], [188, "?", "w"]], "turn": 360}],
-    ["Put the 2 equal corners x in the gap. They share it.", {"k": "angle", "parts": [[104, "104°", "o"], [68, "68°", "p"], [94, "x", "g"], [94, "x", "g"]], "turn": 360}]
-   ],
-   "see": [
-    ["Look at the kite. We know 104° and 68°. The 2 angles x are equal.", {"k": "own", "marks": [["path", "M144.1,22 L122.0,39.2 A28,28 0 0 0 166.2,39.2 Z", "o"], ["path", "M22,117.4 L37.7,140.6 A28,28 0 0 0 44.1,100.2 Z", "g"], ["path", "M178,348.7 L193.7,325.5 A28,28 0 0 0 162.3,325.5 Z", "p"], ["path", "M310.6,152.1 L288.5,134.9 A28,28 0 0 0 294.9,175.3 Z", "g"]]}],
-    ["Draw a bar for the 4 angles: 360°. The parts are 104°, 68°, x and x.", [{"k": "own", "marks": [["path", "M144.1,22 L122.0,39.2 A28,28 0 0 0 166.2,39.2 Z", "o"], ["path", "M22,117.4 L37.7,140.6 A28,28 0 0 0 44.1,100.2 Z", "g"], ["path", "M178,348.7 L193.7,325.5 A28,28 0 0 0 162.3,325.5 Z", "p"], ["path", "M310.6,152.1 L288.5,134.9 A28,28 0 0 0 294.9,175.3 Z", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[104, "104°", "o"], [68, "68°", "p"], [94, "x", "g"], [94, "x", "g"]], "top": "360° (quadrilateral)"}]}]],
-    ["Put the 2 known angles together: 104 + 68 = ?", [{"k": "own", "marks": [["path", "M144.1,22 L122.0,39.2 A28,28 0 0 0 166.2,39.2 Z", "o"], ["path", "M22,117.4 L37.7,140.6 A28,28 0 0 0 44.1,100.2 Z", "g"], ["path", "M178,348.7 L193.7,325.5 A28,28 0 0 0 162.3,325.5 Z", "p"], ["path", "M310.6,152.1 L288.5,134.9 A28,28 0 0 0 294.9,175.3 Z", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[104, "104°", "o"], [68, "68°", "p"], [94, "x", "g"], [94, "x", "g"]], "top": "360° (quadrilateral)", "under": [[0, 1, "?°"]]}]}]],
-    ["Put the 2 known angles together: 104 + 68 = 172.", [{"k": "own", "marks": [["path", "M144.1,22 L122.0,39.2 A28,28 0 0 0 166.2,39.2 Z", "o"], ["path", "M22,117.4 L37.7,140.6 A28,28 0 0 0 44.1,100.2 Z", "g"], ["path", "M178,348.7 L193.7,325.5 A28,28 0 0 0 162.3,325.5 Z", "p"], ["path", "M310.6,152.1 L288.5,134.9 A28,28 0 0 0 294.9,175.3 Z", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[104, "104°", "o"], [68, "68°", "p"], [94, "x", "g"], [94, "x", "g"]], "top": "360° (quadrilateral)", "under": [[0, 1, "172°"]]}]}]],
-    ["Take 172 away: 360 − 172 = ?", [{"k": "own", "marks": [["path", "M144.1,22 L122.0,39.2 A28,28 0 0 0 166.2,39.2 Z", "o"], ["path", "M22,117.4 L37.7,140.6 A28,28 0 0 0 44.1,100.2 Z", "g"], ["path", "M178,348.7 L193.7,325.5 A28,28 0 0 0 162.3,325.5 Z", "p"], ["path", "M310.6,152.1 L288.5,134.9 A28,28 0 0 0 294.9,175.3 Z", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[104, "104°", "o"], [68, "68°", "p"], [94, "x", "g"], [94, "x", "g"]], "top": "360° (quadrilateral)", "under": [[0, 1, "172°"], [2, 3, "?°"]]}]}]],
-    ["Take 172 away: 360 − 172 = 188. This is left for the 2 angles x.", [{"k": "own", "marks": [["path", "M144.1,22 L122.0,39.2 A28,28 0 0 0 166.2,39.2 Z", "o"], ["path", "M22,117.4 L37.7,140.6 A28,28 0 0 0 44.1,100.2 Z", "g"], ["path", "M178,348.7 L193.7,325.5 A28,28 0 0 0 162.3,325.5 Z", "p"], ["path", "M310.6,152.1 L288.5,134.9 A28,28 0 0 0 294.9,175.3 Z", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[104, "104°", "o"], [68, "68°", "p"], [94, "x", "g"], [94, "x", "g"]], "top": "360° (quadrilateral)", "under": [[0, 1, "172°"], [2, 3, "188°"]]}]}]],
-    ["So share 188 into 2 equal parts. Write x.", [{"k": "own", "marks": [["path", "M144.1,22 L122.0,39.2 A28,28 0 0 0 166.2,39.2 Z", "o"], ["path", "M22,117.4 L37.7,140.6 A28,28 0 0 0 44.1,100.2 Z", "g"], ["path", "M178,348.7 L193.7,325.5 A28,28 0 0 0 162.3,325.5 Z", "p"], ["path", "M310.6,152.1 L288.5,134.9 A28,28 0 0 0 294.9,175.3 Z", "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[104, "104°", "o"], [68, "68°", "p"], [94, "x = ?", "g"], [94, "x = ?", "g"]], "top": "360° (quadrilateral)", "under": [[0, 1, "172°"], [2, 3, "188 ÷ 2"]]}]}]]
-   ]
-  },
-  "fill": ["94°", "94°"]
+  "answer": "80°, 80°, 80°, 120° · 100°, 100°, 100°, 60°. Check: 3 are equal, and all 4 add to 360°.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["80°, 80°, 80°, ?°"]}]], "write": [{"k": "eq", "rows": ["80°, 80°, 80°, ?°"]}, {"k": "eq", "rows": ["80°, 80°, 80°, ?°"]}, {"k": "eq", "rows": ["80°, 80°, 80°, 120°"]}, {"k": "eq", "rows": ["80°, 80°, 80°, 120°", "100°, 100°, 100°, 60°"]}]}
  },
  "warm-0": {
   "goal": "We find: 12 × 8 = ?",
@@ -560,5 +541,23 @@
     ["So is every angle 90°? Circle True or False. Write the name of the shape.", [{"k": "own", "marks": [["path", "M22,238.9 L58.0,238.9 A36,36 0 0 0 39.4,207.4 Z", "o"], ["path", "M270,238.9 L287.4,207.4 A36,36 0 0 0 234.0,238.9 Z", "g"], ["path", "M390.2,22 L354.2,22.0 A36,36 0 0 0 372.8,53.5 Z", "o"], ["path", "M142.2,22 L124.8,53.5 A36,36 0 0 0 178.2,22.0 Z", "g"]]}, {"k": "cards", "items": ["True", "False"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "a + b + a + b = 360, so a + b = 180.",
+   "Pick a multiple of 20: a = 60°.",
+   "180 − 60 = 120, so b = 120°.",
+   "So a = 60° and b = 120° works."
+  ],
+  "why": "Half of 360° is 180°.",
+  "say": [
+   "The 4 angles are a,",
+   "b, a and b.",
+   "a = 20°,",
+   "b = 160° a = 40°,"
+  ],
+  "answer": "A = 20°, b = 160° a = 40°, b = 140° · a = 60°, b = 120° a = 80°, b = 100°. Check: a + a + b + b = 360°.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["a = ?°, b = ?° a = ?°, b = ?°"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["a = ?°, b = ?° a = ?°, b = ?°"]}], [{"k": "own"}, {"k": "eq", "rows": ["a = 20°, b = ?° a = ?°, b = ?°"]}], [{"k": "own"}, {"k": "eq", "rows": ["a = 20°, b = ?° a = ?°, b = ?°"]}], [{"k": "own", "marks": [["t", 77, 214, "60°", "r", 28], ["t", 172.69655114602892, 19, "120°", "r", 28], ["t", 562.6965511460289, 24, "60°", "r", 28], ["t", 467, 219, "120°", "r", 28]]}, {"k": "eq", "rows": ["a = 20°, b = 160° a = 40°, b = 140°", "a = 60°, b = 120° a = 80°, b = 100°"]}]]}
  }
 }

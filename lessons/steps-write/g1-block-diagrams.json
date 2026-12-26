@@ -202,21 +202,19 @@
   "answer": "2 more chose a dog than a cat."
  },
  "youdo-6": {
-  "goal": "We find: how many children chose a cat, a dog or a bird.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Find the cat, dog and bird columns. Each shaded block is 1.",
-   "Count the shaded blocks in each column.",
-   "Cat is 6, dog is 8 and bird is 5.",
-   "Add 2 numbers first. Then add the next one.",
-   "So 6 + 8 = 14 and 14 + 5 = 19. 6 + 8 + 5 = 19 children."
+   "Shade 3 blocks for cat.",
+   "Dog has 2 more: 3 + 2 = 5.",
+   "So shade 5 blocks for dog."
   ],
-  "why": "All the columns added together give the total.",
+  "why": "2 more means the same number and 2 extra.",
   "say": [
-   "Count each column.",
-   "Add 2 numbers at a time.",
-   "There are 19 children."
+   "Shade the cat blocks first.",
+   "cat 3 · dog 5"
   ],
-  "answer": "6 + 8 + 5 = 19 children."
+  "answer": "Cat 3 · dog 5. Check: dog has 2 blocks more than cat.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["cat 3 · dog ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["cat 3 · dog ?"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M210 286h130v30h-130z", "o"], ["paint", "M210 256h130v30h-130z", "o"], ["paint", "M210 226h130v30h-130z", "o"], ["paint", "M340 286h130v30h-130z", "b"], ["paint", "M340 256h130v30h-130z", "b"], ["paint", "M340 226h130v30h-130z", "b"], ["paint", "M340 196h130v30h-130z", "b"], ["paint", "M340 166h130v30h-130z", "b"]]}, {"k": "eq", "rows": ["cat 3 · dog 5"]}]]}
  },
  "warm-3": {
   "goal": "We find: double 4.",
@@ -512,5 +510,22 @@
     ["So circle Yes or No. Then finish 9 − 5.", [{"k": "own", "marks": [["line", 46, 179, 316, 179, "r"], ["path", "M136 91H226V179H136Z", "b"]], "h": 210}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "9 − 5 = [?]", 32]]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Red has the most: 5 blocks.",
+   "10 − 5 = 5 blocks for blue and green.",
+   "3 blocks and 2 blocks make 5.",
+   "So red is 5, blue is 3, green is 2."
+  ],
+  "why": "1 block is 1 child.",
+  "say": [
+   "Shade 10 blocks in all.",
+   "Give red the most.",
+   "red 5 · blue 3 · green 2"
+  ],
+  "answer": "Red 5 · blue 3 · green 2. Check: 10 blocks in all. Red has the most.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["red 5 · blue ? · green ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["red 5 · blue ? · green ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["red 5 · blue ? · green ?"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M145 286h130v30h-130z", "r"], ["paint", "M145 256h130v30h-130z", "r"], ["paint", "M145 226h130v30h-130z", "r"], ["paint", "M145 196h130v30h-130z", "r"], ["paint", "M145 166h130v30h-130z", "r"], ["paint", "M275 286h130v30h-130z", "b"], ["paint", "M275 256h130v30h-130z", "b"], ["paint", "M275 226h130v30h-130z", "b"], ["paint", "M405 286h130v30h-130z", "g"], ["paint", "M405 256h130v30h-130z", "g"]]}, {"k": "eq", "rows": ["red 5 · blue 3 · green 2"]}]]}
  }
 }

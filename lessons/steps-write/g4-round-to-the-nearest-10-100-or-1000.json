@@ -549,5 +549,37 @@
    "Go to the nearer one."
   ],
   "answer": "326,482 rounds to 326,480 (nearest 10), 326,500 (nearest 100) and 326,000 (nearest 1,000)."
+ },
+ "youdo-12": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Numbers from 645 to 654 round to 650.",
+   "To round to 700, the number must be 650 or more.",
+   "Pick 652.",
+   "So 652 works."
+  ],
+  "why": "650 is halfway between 600 and 700.",
+  "say": [
+   "Halfway or more rounds up.",
+   "652"
+  ],
+  "answer": "652 · 650 · 654. Also 651 and 653. 649 rounds to 600 (nearest 100).",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["652"]}, {"k": "eq", "rows": ["652", "650", "654"]}]}
+ },
+ "youdo-13": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick a number close to 300: 298.",
+   "Nearest 10: 298 is closer to 300 than to 290.",
+   "Nearest 100: 298 is closer to 300 than to 200.",
+   "So both answers are 300."
+  ],
+  "why": "Every hundred is also a ten.",
+  "say": [
+   "Look near the hundreds numbers.",
+   "298 → 300 and 300"
+  ],
+  "answer": "298 → 300 and 300 · 603 → 600 and 600 · 1,199 → 1,200 and 1,200. Pick a number less than 5 away from a hundred.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["298 → 300 and 300"]}]], "write": [{"k": "eq", "rows": ["298 → 300 and 300"]}, {"k": "eq", "rows": ["298 → 300 and 300"]}, {"k": "eq", "rows": ["298 → 300 and 300"]}, {"k": "eq", "rows": ["298 → 300 and 300", "603 → 600 and 600", "1,199 → 1,200 and 1,200"]}]}
  }
 }

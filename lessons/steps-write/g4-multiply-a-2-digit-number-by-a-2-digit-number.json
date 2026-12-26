@@ -213,24 +213,22 @@
   ]
  },
  "youdo-6": {
-  "goal": "We find: how many students can go.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Read the story two times.",
-   "Circle 28 and 52. Draw the bar: 28 equal parts of 52.",
-   "Write 52 with 28 under it. Ones row: 52 × 8 = 416. Exchange when you get 10 or more.",
-   "Tens row: write 0 first. 52 × 20 = 1,040.",
-   "Add the 2 rows: 416 + 1,040.",
-   "So 416 + 1,040 = 1,456. 1,456 students can go."
+   "24 × 25 = 600. I need more rows. Try 26.",
+   "24 × 6 = 144.",
+   "24 × 20 = 480.",
+   "144 + 480 = 624.",
+   "So 26 rows have 624 chairs."
   ],
-  "why": "28 is 20 and 8. 52 × 28 is 52 × 8 plus 52 × 20.",
+  "why": "We add the ones part and the tens part.",
   "say": [
-   "Ones row first.",
-   "Then a 0 and the tens.",
-   "Add the 2 rows."
+   "Estimate first.",
+   "Then multiply.",
+   "24 × 26 = 624"
   ],
-  "answer": "52 × 28 = 1,456. 1,456 students can go.",
-  "keep": [{"k": "story", "nums": ["28 buses", "52 students"], "q": "How many students can go?"}, 2, {"k": "col", "op": "×", "rows": ["52", "28"], "heads": true, "more": ["416"]}, {"k": "col", "op": "×", "rows": ["52", "28"], "heads": true, "more": ["416", "1,040"]}, {"k": "col", "op": "×", "rows": ["52", "28"], "heads": true, "more": ["416", "1,040"], "ans": "?"}, {"k": "col", "op": "×", "rows": ["52", "28"], "heads": true, "more": ["416", "1,040"], "ans": "1,456"}],
-  "makePics": [-1, -1, {"k": "area", "w": [50, 2], "h": [20, 8], "cells": [["10 flats", "4 rods"], ["40 rods", "16 cubes"]]}, {"k": "tab", "head": ["", "flats", "rods", "cubes"], "rows": [["count", "10", "44", "16"], ["exchange cubes", "10", "45", "6"], ["exchange rods", "14", "?", "6"]], "first": true}]
+  "answer": "24 × 26 = 624 · 24 × 28 = 672. Also 27 rows (648) or 29 rows (696).",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["24 × 26 = ?"]}]], "write": [{"k": "eq", "rows": ["24 × 26 = ?"]}, {"k": "eq", "rows": ["24 × 26 = ?"]}, {"k": "eq", "rows": ["24 × 26 = ?"]}, {"k": "eq", "rows": ["24 × 26 = 624"]}, {"k": "eq", "rows": ["24 × 26 = 624", "24 × 28 = 672"]}]}
  },
  "exit-1": {
   "goal": "We find: why is 47 × 63 = 423 wrong?",
@@ -322,21 +320,22 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: 56 × 47.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Write 56 with 47 under it. Line up the ones.",
-   "Ones row: 56 × 7 = 392. Exchange when you get 10 or more.",
-   "Tens row: write 0 first. 56 × 40 = 2,240. Exchange when you get 10 or more.",
-   "Add the 2 rows: 392 + 2,240.",
-   "So 392 + 2,240 = 2,632. 56 × 47 = 2,632."
+   "Pick ones digits: 5 × 6 = 30 ends in 0.",
+   "Make 2 numbers: 35 and 16.",
+   "35 × 6 = 210. 35 × 10 = 350.",
+   "210 + 350 = 560.",
+   "So 35 × 16 = 560."
   ],
-  "why": "47 is 40 and 7. 56 × 47 is 56 × 7 plus 56 × 40.",
+  "why": "The ones digits decide the last digit of the product.",
   "say": [
-   "Ones row first.",
-   "Then a 0 and the tens.",
-   "Add the 2 rows."
+   "Look at the ones digits:",
+   "5 × 6 = 30.",
+   "35 × 16 = 560"
   ],
-  "answer": "56 × 47 = 2,632."
+  "answer": "35 × 16 = 560 · 25 × 14 = 350. One number ends in 5. The other number is even.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × ? = ?"]}]], "write": [{"k": "eq", "rows": ["? × ? = ?"]}, {"k": "eq", "rows": ["35 × 16 = ?"]}, {"k": "eq", "rows": ["35 × 16 = ?"]}, {"k": "eq", "rows": ["35 × 16 = 560"]}, {"k": "eq", "rows": ["35 × 16 = 560", "25 × 14 = 350"]}]}
  },
  "warm-3": {
   "goal": "We find: the total of the 4 coins.",

@@ -15,8 +15,9 @@
   {"n": 13, "say": "Listen and move teddy.", "ask": "Where is teddy now?", "look_for": {"right": "In the box, behind the box, then on the box.", "mistake": "Puts teddy in front of the box, not behind."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "Where is the cat in each picture?", "look_for": {"right": "the bottom picture (the cat on the table)", "mistake": "Picks the cat under the table."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "Where is on the table?", "look_for": {"right": "a ball drawn on top of the table", "mistake": "Draws the ball under the table."}},
-  {"n": 16, "say": "Let's check our answers.", "ask": "Where did you draw the ball?", "look_for": {"right": "1: the bottom picture (the cat on the table) · 2: a ball on top of the table", "mistake": "Draws the ball under the table."}},
-  {"n": 17, "say": "Look at teddy and the chair.", "ask": "Where is teddy?", "look_for": {"right": "Teddy is under the chair.", "mistake": "Says on the chair."}},
-  {"n": 18, "say": "Find the duck under the chair.", "ask": "Which duck is under the chair?", "look_for": {"right": "The duck under the chair (bottom picture).", "mistake": "Colors the duck on the chair."}},
-  {"n": 19, "say": "Find the teddy behind the box.", "ask": "Which teddy is behind the box?", "look_for": {"right": "The top right picture (the teddy behind the box).", "mistake": "Circles the teddy on the box."}}
+  {"n": 16, "say": "Use words like on, under, behind and between.", "ask": "Where is this ball?", "look_for": {"right": "One is on the table and one is under it. Between the table and the box also works.", "mistake": "Points and says there, with no place word."}},
+  {"n": 17, "say": "Let's check our answers.", "ask": "Where did you draw the ball?", "look_for": {"right": "1: the bottom picture (the cat on the table) · 2: a ball on top of the table · 3: One is on the table and one is under it. Between the table and the box also works.", "mistake": "Draws the ball under the table."}},
+  {"n": 18, "say": "Look at teddy and the chair.", "ask": "Where is teddy?", "look_for": {"right": "Teddy is under the chair.", "mistake": "Says on the chair."}},
+  {"n": 19, "say": "Find the duck under the chair.", "ask": "Which duck is under the chair?", "look_for": {"right": "The duck under the chair (bottom picture).", "mistake": "Colors the duck on the chair."}},
+  {"n": 20, "say": "Look at each duck. What is above it?", "ask": "Is this duck on it or under it?", "look_for": {"right": "Find all 3. The other 2 are on something.", "mistake": "Colors the duck on the table."}}
  ]}

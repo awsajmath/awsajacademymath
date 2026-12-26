@@ -25,6 +25,8 @@
   "7275be89e0": "135 is *close to* 140. / 78 is close to 80. | 140 + 80 = [220]. / Exact: [213] riyals. / 213 is more than 200: [No].",
   "0ec0f146ef": "135 is *close to* [140]. / 78 is close to [80]. | [140] + [80] = [220]. / Exact: [213] riyals. / [213] is [more] than 200: [No].",
   "91ddf57696": "40 is *too close* to tell. / I work it out exactly. | 20 + 20 = [40]. / 22 + 21 = [43]. / 43 is more than 40: [No].",
-  "e61be5b90b": "604 is *close to* 600. / 38 is close to 40. | 600 + 40 = [640]. / The answer is about [640]."
+  "e61be5b90b": "604 is *close to* 600. / 38 is close to 40. | 600 + 40 = [640]. / The answer is about [640].",
+  "10064cd67a": "312 is closer / to 300 than to 400. | [312] + [195] Estimate: / 300 + 200 = 500",
+  "57657a1724": "96 is close to 100. / 198 is close to 200. | [96] + [198] Estimate: / [100] + [200] = [300]"
  }
 }

@@ -3174,228 +3174,22 @@
   }
  },
  "youdo-6": {
-  "goal": "We decide: which is longer, the door or the rug?",
+  "goal": "We find: one that works.",
   "steps": [
-   "The door is as long as the string.",
-   "The rug is longer than the string.",
-   "So circle rug. The rug is longer than the door."
+   "Start the belt at the left line.",
+   "Go past the end of the book.",
+   "Stop before the end of the string.",
+   "So the belt is between the book and the string."
   ],
-  "why": "The string is as long as the door, so longer than the string means longer than the door.",
+  "why": "The end of the belt is between the 2 ends.",
   "say": [
-   "Door and string: the same.",
-   "The rug is longer.",
-   "The rug is longer than the door."
+   "Start at the left line.",
+   "Look at both ends.",
+   "The belt is between the book",
+   "and the string."
   ],
-  "answer": "The rug is longer than the door.",
-  "pic": {
-   "fp": "b6thkm",
-   "first": true,
-   "make": [
-    [
-     "Take 2 paper strips of the same length. 1 is the door and 1 is the string.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "door",
-        "parts": [
-         [
-          5,
-          "",
-          "n"
-         ]
-        ]
-       },
-       {
-        "lab": "string",
-        "parts": [
-         [
-          5,
-          "",
-          "o"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Take a strip that is longer than the string. This is the rug.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "string",
-        "parts": [
-         [
-          5,
-          "",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "rug",
-        "parts": [
-         [
-          7,
-          "",
-          "b"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Put the door and the rug side by side. Start at the same place. Which one goes farther?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "door",
-        "parts": [
-         [
-          5,
-          "",
-          "n"
-         ]
-        ]
-       },
-       {
-        "lab": "rug",
-        "parts": [
-         [
-          7,
-          "",
-          "b"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
-   ],
-   "see": [
-    [
-     "Read it 2 times. We draw a line for each thing. First draw the string.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "string",
-        "parts": [
-         [
-          5,
-          "",
-          "o"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "The string is as long as the door. Draw the door. Start at the same place and stop at the same place.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "door",
-        "parts": [
-         [
-          5,
-          "",
-          "n"
-         ]
-        ]
-       },
-       {
-        "lab": "string",
-        "parts": [
-         [
-          5,
-          "",
-          "o"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "The rug is longer than the string. Draw the rug. Go farther than the string.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "door",
-        "parts": [
-         [
-          5,
-          "",
-          "n"
-         ]
-        ]
-       },
-       {
-        "lab": "string",
-        "parts": [
-         [
-          5,
-          "",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "rug",
-        "parts": [
-         [
-          7,
-          "",
-          "b"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So look at the door and the rug. Which one goes farther? Circle it.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "door",
-        "parts": [
-         [
-          5,
-          "",
-          "n"
-         ]
-        ]
-       },
-       {
-        "lab": "rug",
-        "parts": [
-         [
-          7,
-          "",
-          "b"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
-   ],
-   "w": [
-    1,
-    2,
-    3
-   ]
-  }
+  "answer": "The belt is between the book and the string. Check: longer than the book, shorter than the string.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M40 200h373v40h-373z", "o"], ["path", "M66 193h32v54h-32z", "k"], ["path", "M379 220h.1", "k"], ["path", "M345 220h.1", "k"], ["path", "M311 220h.1", "k"], ["path", "M277 220h.1", "k"]]}]}
  },
  "youdo-2": {
   "goal": "We decide: are the 2 ribbons the same length?",
@@ -3979,5 +3773,21 @@
     }
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Go from start to end.",
+   "Make a big bend up. That is path 1.",
+   "Make 2 bends down. That is path 2.",
+   "So both paths are longer than the string."
+  ],
+  "why": "A straight path is the shortest path.",
+  "say": [
+   "Make your path turn or bend.",
+   "Both paths are longer than the string."
+  ],
+  "answer": "Both paths are longer than the string. Any path that is not straight is longer. Check with string.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M70 138C110 -8 530 -8 570 138", "r"], ["path", "M82 160L230 264L410 264L558 160", "b"]]}]}
  }
 }

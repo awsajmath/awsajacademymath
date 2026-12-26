@@ -31,6 +31,8 @@
   "29b4a5cc73": "I read millions, / then the *thousands group*, / then the ones group. | [3] millions, [020] thousands, / [503] ones. / The number is [3,020,503].",
   "8e75148cc4": "An empty place / still needs a *0*. | The 0s hold the [hundred thousands] / and [ten thousands].",
   "1eea3cddfd": "I read millions, / then the *thousands group*, / then the ones group. | 4 millions, 317 thousands, / 052 ones. / The number is [4,317,052].",
-  "2b53807c6b": "I read millions, / then the *thousands group*, / then the ones group. | The number is [6,305,072]. / The 3 is worth [300,000]."
+  "2b53807c6b": "I read millions, / then the *thousands group*, / then the ones group. | The number is [6,305,072]. / The 3 is worth [300,000].",
+  "dead3881ab": "The number has 7 digits. / Many can be 0. | [3,000,002]",
+  "01e22502b4": "Each card goes in its own column. / Empty columns get 0. | [5,000,000] + [70,000] + [400] + [6] / = [5,070,406]"
  }
 }

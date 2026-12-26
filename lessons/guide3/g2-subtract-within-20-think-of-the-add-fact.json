@@ -228,6 +228,15 @@
   },
   {
    "n": 26,
+   "say": "The 2 parts make 14.",
+   "ask": "If one part is 9, what is the other part?",
+   "look_for": {
+    "right": "9 + 5 = 14, so 14 − 9 = 5 · 8 + 6 = 14, so 14 − 8 = 6. Check: the 2 parts add to 14.",
+    "mistake": "Writes 2 parts that do not add to 14."
+   }
+  },
+  {
+   "n": 27,
    "say": "Think of the add fact with 8.",
    "ask": "What goes with 8 to make 16?",
    "look_for": {

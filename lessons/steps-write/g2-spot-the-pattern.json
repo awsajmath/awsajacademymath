@@ -166,23 +166,22 @@
   "pic": {"fp": "z652uf", "make": [["Build 666 with counters.", {"k": "own"}], ["For − 2, point to 2 ones counters. Which column are they in?", [{"k": "own", "h": 200}, {"k": "cards", "items": ["− 2", "− 20", "− 200"], "now": [0]}]], ["Go back to 666. For − 20, point to 2 tens counters. Which column are they in?", [{"k": "own", "h": 200}, {"k": "cards", "items": ["− 2", "− 20", "− 200"], "now": [1]}]], ["Go back to 666. For − 200, point to 2 hundreds counters. Which column are they in?", [{"k": "own", "h": 200}, {"k": "cards", "items": ["− 2", "− 20", "− 200"], "now": [2]}]], ["Take them away, one group at a time. Read each number. Which digit changes?", [{"k": "own", "h": 200}, {"k": "cards", "items": ["− 2", "− 20", "− 200"]}]]], "see": [["Look at the counters. 666 has 6 hundreds, 6 tens and 6 ones.", {"k": "own"}], ["Look at − 2. It is 2 ones. 6 ones − 2 ones = ?", [{"k": "own", "marks": [["path", "M213,39 H313 V173 H213 Z", "p"]], "h": 200}, {"k": "eq", "rows": ["6 ones − 2 ones = ? ones"]}]], ["6 ones − 2 ones = 4 ones. The tens and hundreds stay the same.", [{"k": "own", "marks": [["path", "M213,39 H313 V173 H213 Z", "p"]], "h": 200}, {"k": "eq", "rows": ["6 ones − 2 ones = 4 ones"]}]], ["Look at − 20. It is 2 tens. Which column changes?", [{"k": "own", "marks": [["path", "M109,39 H209 V173 H109 Z", "p"]], "h": 200}, {"k": "eq", "rows": ["6 tens − 2 tens = ? tens"]}]], ["Look at − 200. It is 2 hundreds. Which column changes?", [{"k": "own", "marks": [["path", "M5,39 H105 V173 H5 Z", "p"]], "h": 200}, {"k": "eq", "rows": ["6 hundreds − 2 hundreds = ? hundreds"]}]], ["So write the 3 answers. Say which digit changes each time.", [{"k": "own", "h": 200}, {"k": "eq", "rows": ["666 − 2 = ?", "666 − 20 = ?", "666 − 200 = ?"]}]]]}
  },
  "youdo-7": {
-  "goal": "We find: the number after each step and the output.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The input is 476. It goes into the machine.",
-   "First box: + 200. Work out 476 + 200. Only the hundreds change.",
-   "Next box: + 20. Do + 20 to the answer from the first box.",
-   "Last box: + 2. Do + 2 to the answer from the box before.",
-   "So 476 + 200 = 676. 676 + 20 = 696. 696 + 2 = 698. 698 comes out."
+   "Pick 444.",
+   "Hundreds: 3 to 4 is 100 more.",
+   "Tens: 2 to 4 is 20 more. Ones: 1 to 4 is 3 more.",
+   "So 321 + 100 + 20 + 3 = 444."
   ],
-  "why": "Each box uses the number from the box before, in order.",
+  "why": "Hundreds, tens and ones each change 1 digit.",
   "say": [
-   "Each box changes one digit.",
-   "Use the answer from the box before.",
-   "698 comes out."
+   "First pick the digit",
+   "you want 3 times.",
+   "321 + 100 + 20 + 3",
+   "= 444"
   ],
-  "answer": "676, then 696, then 698. 698 comes out.",
-  "keep": [0, 1, {"k": "mach", "in": "476", "ops": ["+ 200", "+ 20", "+ 2"], "out": "?", "mid": ["676", "?"]}, {"k": "mach", "in": "476", "ops": ["+ 200", "+ 20", "+ 2"], "out": "?", "mid": ["676", "696"]}, {"k": "mach", "in": "476", "ops": ["+ 200", "+ 20", "+ 2"], "out": "698", "mid": ["676", "696"]}],
-  "makePics": [-1, {"k": "gk", "p": [["pvc", [100, 10, 1], [4, 7, 6], {"a": [2, 0, 0]}]]}, {"k": "gk", "p": [["pvc", [100, 10, 1], [6, 7, 6], {"a": [0, 2, 0]}]]}, {"k": "gk", "p": [["pvc", [100, 10, 1], [6, 9, 6], {"a": [0, 0, 2]}]]}, [{"k": "gk", "p": [["pvc", [100, 10, 1], [6, 9, 8], {}]]}, {"k": "eq", "rows": ["?"]}]]
+  "answer": "321 + 100 + 20 + 3 = 444 · 321 + 200 + 30 + 4 = 555 · 321 + 400 + 50 + 6 = 777. 666, 888 and 999 work too. Check each digit.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["321 + ? + ? + ? = 444"]}]], "write": [{"k": "eq", "rows": ["321 + ? + ? + ? = 444"]}, {"k": "eq", "rows": ["321 + 100 + ? + 3 = 444"]}, {"k": "eq", "rows": ["321 + 100 + 20 + 3 = 444"]}, {"k": "eq", "rows": ["321 + 100 + 20 + 3 = 444", "321 + 200 + 30 + 4 = 555", "321 + 400 + 50 + 6 = 777"]}]}
  },
  "warm-1": {
   "goal": "We find: 52 + 4 = ?",
@@ -270,23 +269,20 @@
   "answer": "False. 548 + 30 = 578."
  },
  "youdo-6": {
-  "boxes": ["782", "782", "762", "762", "769"],
-  "goal": "We find: where we end.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Start at 482. 4 hundreds + 3 hundreds = 7 hundreds: 782.",
-   "8 tens − 2 tens = 6 tens: 762.",
-   "Add the ones: 2 ones + 7 ones.",
-   "So we end at 769."
+   "The tens digit is 5.",
+   "Add 3 tens: 5 + 3 = 8 tens.",
+   "The hundreds and the ones stay the same.",
+   "So 352 + 30 = 382."
   ],
-  "why": "Each step changes only 1 digit.",
+  "why": "Adding tens changes the tens digit.",
   "say": [
-   "482 + 300 = 782.",
-   "782 − 20 = 762.",
-   "762 + 7 = 769."
+   "Add tens only.",
+   "352 + 10 = 362"
   ],
-  "answer": "The numbers are 782, 762 and 769. We end at 769.",
-  "keep": [{"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["4", "8", "2"], ["7", "8", "2"], ["", "", ""], ["", "", ""]], {"hl": 0, "names": ["start", "+ 300", "− 20", "+ 7"]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["4", "8", "2"], ["7", "8", "2"], ["7", "6", "2"], ["", "", ""]], {"hl": 1, "names": ["start", "+ 300", "− 20", "+ 7"]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["4", "8", "2"], ["7", "8", "2"], ["7", "6", "2"], ["7", "6", "?"]], {"hl": 2, "names": ["start", "+ 300", "− 20", "+ 7"]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["4", "8", "2"], ["7", "8", "2"], ["7", "6", "2"], ["?", "?", "?"]], {"names": ["start", "+ 300", "− 20", "+ 7"]}]]}],
-  "fill": ["7", "6", "9"]
+  "answer": "352 + 10 = 362 · 352 + 30 = 382 · 352 + 40 = 392. 352 + 20 = 372 works too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["352 + ? = ?"]}]], "write": [{"k": "eq", "rows": ["352 + ? = ?"]}, {"k": "eq", "rows": ["352 + ? = ?"]}, {"k": "eq", "rows": ["352 + ? = ?"]}, {"k": "eq", "rows": ["352 + 10 = 362", "352 + 30 = 382", "352 + 40 = 392"]}]}
  },
  "warm-2": {
   "goal": "We find: the other part of 90.",

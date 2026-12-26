@@ -26,6 +26,8 @@
   "89ce79dc98": "Fewer: do the first 2 sentences only. Divide each number.",
   "361b67ed74": "Partly done: common factors 1, 2, 3, 6 are written. Student picks the greatest, then divides.",
   "1f99651974": "Choice of 2: test only b) 5 and c) 6 with 20. Ask, no remainder?",
-  "0c5a5de1f6": "Pattern first: 2 × 4 = 8, 2 × 5 = 10, 2 × 6 = 12. Ask, is 2 always a factor of an even number?"
+  "0c5a5de1f6": "Pattern first: 2 × 4 = 8, 2 × 5 = 10, 2 × 6 = 12. Ask, is 2 always a factor of an even number?",
+  "6fc945da2a": "Give the first number. The student finds the rest, then tries a different first number.",
+  "836c086ffc": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

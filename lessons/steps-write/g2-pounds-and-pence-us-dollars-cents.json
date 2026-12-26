@@ -142,20 +142,20 @@
   "answer": "The total is 15 riyals and 36 dirhams."
  },
  "youdo-6": {
-  "goal": "We find: how much money in all.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Start with the biggest coin: 50 dh.",
-   "Count on: 75, 100, 110 dh.",
-   "Write it 2 ways: 100 dh is QR 1.",
-   "So the total is 110 dirhams, or 1 riyal and 10 dirhams."
+   "Start with 50 dh.",
+   "75 − 50 = 25, so I need 25 dh more.",
+   "Use one 25 dh coin.",
+   "So 50 dh and 25 dh make 75 dh."
   ],
-  "why": "50 + 25 + 25 + 10 = 110 dirhams.",
+  "why": "Different coins can make the same money.",
   "say": [
-   "Biggest first.",
-   "Count on: 50, 75, 100, 110.",
-   "It is 110 dirhams."
+   "Start with the greatest coin.",
+   "50 dh, 25 dh"
   ],
-  "answer": "The total is 110 dirhams, or 1 riyal and 10 dirhams."
+  "answer": "50 dh, 25 dh · 25 dh, 25 dh, 10 dh, 10 dh, 5 dh. 25 dh + 25 dh + 25 dh works too.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["50 dh, 25 dh", "25 dh, 25 dh, 10 dh, 10 dh, 5 dh"]}]]}
  },
  "youdo-2": {
   "goal": "We find: how much money in all.",
@@ -520,5 +520,22 @@
     2
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick 50 dh, 10 dh and 5 dh.",
+   "50 + 10 = 60.",
+   "60 + 5 = 65.",
+   "So the total is 65 dh. That is more than 50 dh."
+  ],
+  "why": "Every coin has its own value.",
+  "say": [
+   "Start with the greatest coin.",
+   "50 dh + 25",
+   "dh + 10 dh = 85 dh"
+  ],
+  "answer": "50 dh + 25 dh + 10 dh = 85 dh · 50 dh + 25 dh + 5 dh = 80 dh · 50 dh + 10 dh + 5 dh = 65 dh. These are the only 3 ways. Order does not matter.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["50 dh + ? dh + 10 dh = ? dh"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["50 dh + ? dh + 10 dh = ? dh"]}], [{"k": "own"}, {"k": "eq", "rows": ["50 dh + ? dh + 10 dh = ? dh"]}], [{"k": "own"}, {"k": "eq", "rows": ["50 dh + ? dh + 10 dh = ? dh"]}], [{"k": "own"}, {"k": "eq", "rows": ["50 dh + 25 dh + 10 dh = 85 dh", "50 dh + 25 dh + 5 dh = 80 dh", "50 dh + 10 dh + 5 dh = 65 dh"]}]]}
  }
 }

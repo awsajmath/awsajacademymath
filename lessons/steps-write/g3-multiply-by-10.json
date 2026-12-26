@@ -220,21 +220,21 @@
   "fill": ["3", "0", "3"]
  },
  "youdo-6": {
-  "goal": "We find: how many meters Sara runs.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Sara runs 30 m, 6 times: 6 × 30.",
-   "30 is 3 tens. 6 × 3 tens = 18 tens.",
-   "10 tens is 100. 8 tens is 80. Put them together.",
-   "So Sara runs 180 m."
+   "240 is 24 tens.",
+   "3 × 8 = 24.",
+   "3 tens × 8 = 24 tens.",
+   "So 30 × 8 = 240."
   ],
-  "why": "Check: 180 ÷ 6 = 30.",
+  "why": "3 tens × 8 is 24 tens.",
   "say": [
-   "6 × 30.",
-   "6 × 3 tens = 18 tens.",
-   "Sara runs 180 m."
+   "240 is 24 tens.",
+   "3 × 8 = 24.",
+   "30 × 8 = 240"
   ],
-  "answer": "Sara runs 180 m.",
-  "keep": [2, {"k": "gk", "p": [["grp", 6, 3, {"k": "ring"}], ["t", "1 dot is 1 ten"], ["eq", "6 × 3 tens = {r:18} tens"]]}, {"k": "gk", "p": [["pw", "18 tens", ["10 tens", "8 tens"]], ["eq", "100 + 80 = [?]"]]}, {"k": "bar", "rows": [{"n": [6, 30, "30", "r"], "top": "180 m"}]}]
+  "answer": "30 × 8 = 240 · 40 × 6 = 240 · 80 × 3 = 240. Also 60 × 4, 120 × 2 and 240 × 1.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × ? = 240"]}]], "write": [{"k": "eq", "rows": ["? × ? = 240"]}, {"k": "eq", "rows": ["? × 8 = 240"]}, {"k": "eq", "rows": ["? × 8 = 240"]}, {"k": "eq", "rows": ["30 × 8 = 240", "40 × 6 = 240", "80 × 3 = 240"]}]}
  },
  "exit-1": {
   "goal": "We find: 50 × 4.",
@@ -307,21 +307,20 @@
   "makePics": [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 4}, {}]}, {"k": "eq", "rows": ["? × 10 = 140", "140 ÷ 10 = ?"]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 4}, {"T": 1, "O": 1}], "gone": {"H": 1, "T": 1}}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 4}, {"T": 1, "O": 4}], "gone": {"H": 1, "T": 4}, "hl": ["T", "O"]}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 1, "O": 4}], "rows": ["??"]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 6, "T": 7}, {"T": 6, "O": 7}], "gone": {"H": 6, "T": 7}}]
  },
  "youdo-7": {
-  "goal": "We find: how much farther Bilal walks than Eman.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Bilal walks 10 times as far: 60 × 10.",
-   "× 10: digits move 1 place left. 600 m.",
-   "Compare: 600 − 60.",
-   "So Bilal walks 540 m farther."
+   "400 is 40 tens, so I need a number greater than 40.",
+   "Pick 4 and 7: 47.",
+   "47 × 10 = 470.",
+   "So 47 × 10 is greater than 400."
   ],
-  "why": "Bilal walks 600 m and Eman 60 m: 600 − 60 = 540.",
+  "why": "Times 10 moves each digit 1 place to the left.",
   "say": [
-   "60 × 10 = 600.",
-   "600 − 60 = 540.",
-   "540 m farther."
+   "47 tens is 470.",
+   "47 × 10 = 470"
   ],
-  "answer": "Bilal walks 540 m farther (600 − 60 = 540).",
-  "keep": [{"k": "gk", "p": [["bar", [["Eman", [[60, "60", "r"]]], ["Bilal", [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"]]]], {}], ["eq", "60 × 10 = [?]", 36]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["", "6", "0"], ["6", "0", "0"]], {"names": ["60", "× 10"]}], ["eq", "60 × 10 = {b:600} m", 36]]}, {"k": "gk", "p": [["bar", [["Eman", [[60, "60", "r"], [540, "?", "e"]]], ["Bilal", [[600, "600 m", "b"]]]], {}], ["eq", "600 − 60 = [?]", 36]]}, {"k": "gk", "p": [["bar", [["Eman", [[60, "60", "r"], [540, "540 m", "g"]]], ["Bilal", [[600, "600 m", "b"]]]], {}], ["eq", "600 − 60 = {b:540} m", 36]]}]
+  "answer": "47 × 10 = 470 · 42 × 10 = 420 · 72 × 10 = 720. Also 74 × 10 = 740. There are 4 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?? × 10 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?? × 10 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["47 × 10 = ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["47 × 10 = 470", "42 × 10 = 420", "72 × 10 = 720"]}]]}
  },
  "pre-0": {
   "goal": "We find: 5 tens = ?",

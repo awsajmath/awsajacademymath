@@ -27,6 +27,7 @@
   "8fa794f804": "Start with 1 side. / Draw 2 *right angles*. / Then join the ends. | 1 pair of [parallel] sides. / 2 [right] angles.",
   "bc2d033449": "A *right triangle* / has 1 right angle. | [C] is a right triangle.",
   "aba95e927d": "Lines that *meet* / are not parallel. / All 3 sides meet. | [False]. A right triangle has / no parallel sides.",
-  "e7e50f048d": "Corners choose the *row*. / Sides choose the *column*. | A: both. C: right angle only. / B and E: parallel only. / D: [none]."
+  "e7e50f048d": "Corners choose the *row*. / Sides choose the *column*. | A: both. C: right angle only. / B and E: parallel only. / D: [none].",
+  "2538fcb06a": "Look at the sides that / are across from each other. | The shapes have 2 pairs, / 1 pair and [0] pairs."
  }
 }

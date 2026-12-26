@@ -436,35 +436,21 @@
   "fill": ["10", "15"]
  },
  "youdo-6": {
-  "goal": "We find: 4 4/8 and 5 5/8 as eighths.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "We know 4 5/8 = 37/8.",
-   "4 4/8 is 1 eighth less. Take away 1.",
-   "5 5/8 is 1 whole more. Add 8 eighths.",
-   "So 37 − 1 = 36 and 37 + 8 = 45. 4 4/8 = 36/8 and 5 5/8 = 45/8."
+   "Put 2 for the whole. 3 fifths is less than 1.",
+   "2 wholes = 10 fifths.",
+   "10 + 3 = 13.",
+   "So 2 and 3 fifths = 13 fifths."
   ],
-  "why": "Use a fact you know. 1 part less is 1 less. 1 whole more is 8 more.",
+  "why": "1 whole is 5 fifths, so 2 wholes are 10 fifths.",
   "say": [
-   "1 eighth less is 36 eighths.",
-   "1 whole is 8 eighths.",
-   "8 eighths more is 45 eighths."
+   "The numerator must be less",
+   "than the denominator.",
+   "2 3/5 = 13/5"
   ],
-  "answer": "4 4/8 = 36/8 and 5 5/8 = 45/8.",
-  "pic": {
-   "fp": "1ou7j81",
-   "make": [
-    ["Make 4 5/8 with strips. This is Dhiyab's fact: 37 eighths.", {"k": "frac", "items": [[37, 8, "4 5/8"]]}],
-    ["Take away 1 eighth. How many now?", {"k": "frac", "items": [[37, 8, "?"]], "x": [0, 1]}],
-    ["Now you have 4 4/8. How many eighths are left?", {"k": "frac", "items": [[37, 8, "4 4/8"]], "x": [0, 1]}],
-    ["Put the eighth back. Add 1 whole strip to make 5 5/8. How many eighths did you add?", {"k": "frac", "items": [[37, 8, "4 5/8", "o"], [8, 8, "1 more", "g"]]}]
-   ],
-   "see": [
-    ["Read Dhiyab's fact. 4 5/8 is the same as 37 eighths.", {"k": "own"}],
-    ["Look at 4 4/8. It is 1 eighth less than 4 5/8.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"parts": [[8, "8/8", "o"], [8, "8/8", "o"], [8, "8/8", "o"], [8, "8/8", "o"], [4, "4/8", "g"], [1, "", "r", "x"]], "under": [[0, 4, "4 4/8"]]}]}]],
-    ["Look at 5 5/8. It is 1 whole more than 4 5/8. 1 whole is 8 eighths.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"parts": [[8, "8/8", "o"], [8, "8/8", "o"], [8, "8/8", "o"], [8, "8/8", "o"], [5, "5/8", "g"], [8, "+ 8/8", "p"]], "under": [[0, 4, "37/8"]]}]}]],
-    ["So use 37 two times. Take away 1. Then start at 37 again and add 8.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["37 − 1 = ?", "37 + 8 = ?"]}]]
-   ]
-  }
+  "answer": "2 3/5 = 13/5 · 3 2/5 = 17/5 · 5 2/3 = 17/3. These are the only 3 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 3/? = ?/?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2 3/? = ?/?"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 3/? = ?/?"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 3/? = 13/?"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 3/5 = 13/5", "3 2/5 = 17/5", "5 2/3 = 17/3"]}]]}
  },
  "youdo-1": {
   "goal": "We find: 4, 8, 3 and 5 as improper fractions.",

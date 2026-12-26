@@ -375,36 +375,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the smallest number less than 1.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Less than 1: put 0 in the ones.",
-   "The tenths are worth the most. Put the smallest digit left, 3, there.",
-   "5 is smaller than 8. Put 5 in the hundredths.",
-   "So 8 goes in the thousandths. The number is 0.358."
+   "Put 0 in the ones place.",
+   "The tenths can be 5 or 8. 3 tenths is too small.",
+   "With 5 tenths: 0.538 and 0.583. With 8 tenths: 0.835 and 0.853.",
+   "So there are 4 numbers."
   ],
-  "why": "Tenths are the biggest decimal place, and the smallest digit goes there.",
+  "why": "The tenths digit shows how big the number is.",
   "say": [
-   "0 ones: less than 1.",
-   "Smallest digit in the tenths.",
-   "Then the next smallest."
+   "0 goes in the ones.",
+   "Then choose the tenths.",
+   "There are 4 numbers."
   ],
-  "answer": "The number is 0.358.",
-  "pic": {
-   "fp": "ckmyh6",
-   "make": [
-    ["Take the digit cards 0, 3, 5 and 8. Use each card once.", {"k": "cards", "items": ["0", "3", "5", "8"]}],
-    ["The number is less than 1. Put the 0 card in the ones.", {"k": "pv", "cols": "O . t h th", "rows": ["0.???"]}],
-    ["Try 3, 5 and 8 in the tenths. Which one makes the smallest number?", {"k": "pv", "cols": "O . t h th", "rows": ["0.3__", "0.5__", "0.8__"], "hl": ["t"]}],
-    ["Put that card in the tenths. Then place the other 2 cards, the smaller one first.", {"k": "pv", "cols": "O . t h th", "rows": ["0.???"]}]
-   ],
-   "see": [
-    ["The number is less than 1. It has 0 ones, and it sits between 0 and 1.", {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "shade": [[0, 1, "y"]]}],
-    ["The tenths can be 3, 5 or 8. Which start is closest to 0?", {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "pts": [[0.3, "3 tenths"], [0.5, "5 tenths"], [0.8, "8 tenths"]]}],
-    ["Start with 3 tenths. The hundredths can be 5 or 8. Which is smaller?", {"k": "line", "lo": 0.3, "hi": 0.4, "step": 0.01, "pts": [[0.35, "0.35"], [0.38, "0.38"]], "fmt": "d2"}],
-    ["So put the last card in the thousandths. Write the smallest number.", {"k": "pv", "cols": "O . t h th", "rows": ["0.???"]}]
-   ]
-  },
-  "fill": ["3", "5", "8"]
+  "answer": "0.538, 0.583, 0.835 and 0.853. There are 4.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The numbers are ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The numbers are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The numbers are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The numbers are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The numbers are ?."]}]]}
  },
  "youdo-7": {
   "goal": "We find: why Jassim is wrong.",
@@ -435,5 +420,22 @@
     ["So count the hundredths in each number. Use them to explain Jassim's mistake.", {"k": "eq", "rows": ["0.1 = ? hundredths", "0.07 = ? hundredths"]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Between 0.2 and 0.3, there are 2 tenths.",
+   "Pick 1 thousandth.",
+   "Double 1 is 2, so there are 2 hundredths.",
+   "So the number could be 0.221."
+  ],
+  "why": "Each digit is in a different place.",
+  "say": [
+   "The tenths digit is 2.",
+   "Then find a double.",
+   "0.221"
+  ],
+  "answer": "0.221 · 0.242 · 0.263. 0.284 works too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["0.221", "0.242", "0.263"]}]}
  }
 }

@@ -262,35 +262,22 @@
   "keep": [{"k": "bar", "rows": [{"lab": "", "n": [3, 1, "1 foot", "b"], "top": "1 yard"}]}, {"k": "bar", "rows": [{"lab": "", "n": [24, 1, "", "b"], "top": "24 feet"}]}, [{"k": "line", "lo": 0, "hi": 24, "step": 3, "jumps": [[0, 3, ""], [3, 6, ""], [6, 9, ""], [9, 12, ""], [12, 15, ""], [15, 18, ""], [18, 21, ""], [21, 24, ""]]}, {"k": "gk", "p": [["eq", "24 ÷ 3 = [?]", 38]]}], [{"k": "line", "lo": 0, "hi": 24, "step": 3, "jumps": [[0, 3, "1"], [3, 6, "2"], [6, 9, "3"], [9, 12, "4"], [12, 15, "5"], [15, 18, "6"], [18, 21, "7"], [21, 24, "8"]]}, {"k": "gk", "p": [["eq", "24 ÷ 3 = {b:8} yards", 38]]}]]
  },
  "youdo-6": {
-  "goal": "We find: how many inches they jump in all.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Add in the same unit: 6 feet + 5 feet = 11 feet.",
-   "1 foot = 12 inches. Big to small: multiply.",
-   "10 × 12 = 120. 1 × 12 = 12.",
-   "So 11 feet = 120 + 12 = 132 inches."
+   "Pick 2 yards.",
+   "2 × 3 = 6 feet.",
+   "6 × 12 = 72 inches.",
+   "So 2 yards = 6 feet = 72 inches."
   ],
-  "why": "11 groups of 12 inches make 132 inches. Check: 72 + 60 = 132.",
+  "why": "A smaller unit needs a greater number.",
   "say": [
-   "Add the feet: 11.",
-   "Multiply by 12.",
-   "They jump 132 inches."
+   "1 yard is 3 feet.",
+   "1 foot is 12 inches.",
+   "2 yards = 6 feet",
+   "= 72 inches"
   ],
-  "answer": "6 feet + 5 feet = 11 feet, and 11 feet = 132 inches.",
-  "pic": {
-   "fp": "yuugu",
-   "make": [
-    ["Lay 6 one-foot rulers for Ali. Lay 5 more for Omar.", {"k": "bar", "rows": [{"parts": [[1, "1 ft", "o"], [1, "1 ft", "o"], [1, "1 ft", "o"], [1, "1 ft", "o"], [1, "1 ft", "o"], [1, "1 ft", "o"], [1, "1 ft", "g"], [1, "1 ft", "g"], [1, "1 ft", "g"], [1, "1 ft", "g"], [1, "1 ft", "g"]], "under": [[0, 5, "Ali"], [6, 10, "Omar"]]}]}],
-    ["Each ruler is 12 inches. Write 12 on each one.", {"k": "bar", "rows": [{"parts": [[1, "12", "o"], [1, "12", "o"], [1, "12", "o"], [1, "12", "o"], [1, "12", "o"], [1, "12", "o"], [1, "12", "g"], [1, "12", "g"], [1, "12", "g"], [1, "12", "g"], [1, "12", "g"]], "under": [[0, 5, "Ali"], [6, 10, "Omar"]]}]}],
-    ["Put 10 rulers together: 10 × 12 = 120 inches. 1 ruler more is 12 inches.", {"k": "bar", "rows": [{"parts": [[1, "12", "o"], [1, "12", "o"], [1, "12", "o"], [1, "12", "o"], [1, "12", "o"], [1, "12", "o"], [1, "12", "g"], [1, "12", "g"], [1, "12", "g"], [1, "12", "g"], [1, "12", "g"]], "under": [[0, 9, "120"], [10, 10, "12"]]}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 6 feet and 5 feet.", {"k": "story", "nums": ["6 feet", "5 feet"], "q": "How many inches do they jump in all?"}],
-    ["Draw the 2 jumps in feet. Put them together: 6 + 5 = 11 feet.", {"k": "bar", "rows": [{"top": "11 feet", "parts": [[6, "Ali 6 feet", "o"], [5, "Omar 5 feet", "g"]]}]}],
-    ["1 foot is 12 inches. Draw 11 groups of 12 inches.", {"k": "bar", "rows": [{"top": "11 feet", "n": [11, 12, "12", "o"]}]}],
-    ["Split 11 into 10 and 1. 10 × 12 = 120 and 1 × 12 = 12.", {"+": 1, "rows": [{"top": "11 feet", "parts": [[12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "g"]], "under": [[0, 9, "120"], [10, 10, "12"]]}]}],
-    ["So add the 2 parts. Write the feet, then the inches.", [{"k": "bar", "rows": [{"top": "11 feet", "parts": [[12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "g"]], "under": [[0, 9, "120"], [10, 10, "12"]]}]}, {"k": "eq", "rows": ["120 + 12 = ? inches"]}]]
-   ]
-  }
+  "answer": "2 yards = 6 feet = 72 inches · 5 yards = 15 feet = 180 inches · 10 yards = 30 feet = 360 inches. Check: yards × 3 = feet. Feet × 12 = inches.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 yards = ? feet = ? inches"]}]], "write": [{"k": "eq", "rows": ["2 yards = ? feet = ? inches"]}, {"k": "eq", "rows": ["2 yards = 6 feet = ? inches"]}, {"k": "eq", "rows": ["2 yards = 6 feet = 72 inches"]}, {"k": "eq", "rows": ["2 yards = 6 feet = 72 inches", "5 yards = 15 feet = 180 inches", "10 yards = 30 feet = 360 inches"]}]}
  },
  "youdo-5": {
   "goal": "We decide: >, < or = for 4 feet and 50 inches.",
@@ -323,36 +310,22 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: how many feet of rope are left.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "The cut is in feet, so use feet. 1 yard = 3 feet.",
-   "7 yards = 7 × 3 = 21 feet.",
-   "Ali cuts off 5 feet: 21 − 5.",
-   "So 16 feet of rope are left."
+   "2 yards = 6 feet. 6 × 12 = 72 inches.",
+   "7 × 12 = 84 inches.",
+   "The rope is between 72 and 84 inches.",
+   "So 74 inches works."
   ],
-  "why": "21 − 5 = 16. Check: 16 + 5 = 21.",
+  "why": "In the same unit, we can compare the numbers.",
   "say": [
-   "Change yards to feet.",
-   "21 − 5.",
-   "16 feet are left."
+   "Change 2 yards",
+   "and 7 feet to inches.",
+   "2 yards < 74",
+   "inches < 7 feet"
   ],
-  "answer": "16 feet of rope are left.",
-  "pic": {
-   "fp": "1l3xjpm",
-   "make": [
-    ["Lay 7 strips of 1 yard end to end. This is the rope.", {"k": "bar", "rows": [{"n": [7, 3, "1 yard", "o"]}]}],
-    ["1 yard is 3 feet. Cut each strip into 3 equal parts.", {"k": "bar", "rows": [{"n": [21, 1, "", "o"], "under": [[0, 2, "1 yard"], [3, 5, "1 yard"], [6, 8, "1 yard"], [9, 11, "1 yard"], [12, 14, "1 yard"], [15, 17, "1 yard"], [18, 20, "1 yard"]]}]}],
-    ["Take away 5 feet. Count the feet that are left.", {"k": "bar", "rows": [{"n": [21, 1, "", "o"], "gone": 5, "under": [[0, 15, "?"], [16, 20, "5 feet"]]}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 7 yards and 5 feet.", {"k": "story", "nums": ["7 yards", "5 feet"], "q": "How many feet of rope are left?"}],
-    ["Draw 7 yards. Each yard is 3 feet.", {"k": "bar", "rows": [{"top": "7 yards", "n": [7, 3, "3 feet", "o"]}]}],
-    ["Jump 3 feet for each yard: 7 × 3 = 21 feet.", {"k": "line", "lo": 0, "hi": 21, "step": 1, "lab": 3, "jumps": [[0, 3, "+ 3"], [3, 6, "+ 3"], [6, 9, "+ 3"], [9, 12, "+ 3"], [12, 15, "+ 3"], [15, 18, "+ 3"], [18, 21, "+ 3"]]}],
-    ["Ali cuts off 5 feet. Jump back 5 from 21.", {"k": "line", "lo": 0, "hi": 21, "step": 1, "lab": 3, "jumps": [[21, 16, "− 5"]], "pts": [[16, "?", "g"]]}],
-    ["So write how many feet are left.", {"k": "bar", "rows": [{"top": "21 feet", "parts": [[16, "?", "w"], [5, "", "o", "x"]], "under": [[1, 1, "5 feet"]]}]}]
-   ]
-  },
-  "fill": ["16"]
+  "answer": "2 yards < 74 inches < 7 feet · 2 yards < 80 inches < 7 feet · 2 yards < 83 inches < 7 feet. Any number between 72 and 84 works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 yards < ? inches < 7 feet"]}]], "write": [{"k": "eq", "rows": ["2 yards < ? inches < 7 feet"]}, {"k": "eq", "rows": ["2 yards < ? inches < 7 feet"]}, {"k": "eq", "rows": ["2 yards < ? inches < 7 feet"]}, {"k": "eq", "rows": ["2 yards < 74 inches < 7 feet", "2 yards < 80 inches < 7 feet", "2 yards < 83 inches < 7 feet"]}]}
  },
  "youdo-8": {
   "goal": "We find: how many laps make 1 mile.",

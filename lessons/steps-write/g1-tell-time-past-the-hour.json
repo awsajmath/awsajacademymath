@@ -441,35 +441,38 @@
   }
  },
  "youdo-7": {
-  "goal": "We decide: is 30 minutes past 5 the same as half past 5?",
+  "goal": "We find: one that works.",
   "steps": [
-   "30 minutes past: the long hand is on 6.",
-   "Half past: the long hand goes half way around, to 6.",
-   "The hands are in the same place.",
-   "So circle “the same”."
+   "Quarter past 4: the minute hand is on 3.",
+   "Count in 5s: 5, 10, 15 minutes past 4.",
+   "Half past 8: the minute hand is on 6.",
+   "So count in 5s to 30: 30 minutes past 8."
   ],
-  "why": "30 minutes is half of the clock.",
+  "why": "A quarter of an hour is 15 minutes. Half an hour is 30 minutes.",
   "say": [
-   "30 minutes is half way around.",
-   "The long hand is on 6.",
-   "It is the same time."
+   "Quarter past: minute hand on 3.",
+   "Half past: on 6.",
+   "quarter past 4",
+   "= 15 minutes past 4"
   ],
-  "answer": "They are the same time.",
-  "pic": {
-   "fp": "su54x1",
-   "make": [
-    ["Set a toy clock to 5 o’clock.", {"k": "gk", "p": [["clk", 5, 0, {}]]}],
-    ["Count in 5s to 30. Move the long hand as you count.", {"k": "gk", "p": [["clk", 5, 30, {"a": [0, 30], "lab": "30 minutes past 5"}]]}],
-    ["Fold a paper clock in half. Open it. Find half way around.", {"k": "gk", "p": [["pie", [[1, 2, "1 half"]]]]}],
-    ["Now set half past 5 on your clock. Did the long hand move?", {"k": "gk", "p": [["clk", 5, 30, {"lab": "half past 5"}]]}]
-   ],
-   "see": [
-    ["Look at the clock. The long hand points to 6.", {"k": "own", "marks": [["path", "M133.0 114.0L133.0 179.0L119.0 179.0L119.0 114.0Z", "o"]], "crop": [-14, -8, 280, 272]}],
-    ["Count in 5s from 12 to the long hand. How many minutes?", {"k": "own", "marks": [["path", "M126.0 34.0A92 92 0 0 1 126.0 218.0", "g"], ["dot", 126.0, 34.0, "g"], ["dot", 172.0, 46.3, "g"], ["dot", 205.7, 80.0, "g"], ["dot", 218.0, 126.0, "g"], ["dot", 205.7, 172.0, "g"], ["dot", 172.0, 205.7, "g"], ["dot", 126.0, 218.0, "g"]], "crop": [-14, -8, 280, 272]}],
-    ["30 minutes. This clock shows 30 minutes past 5.", {"k": "own", "marks": [["path", "M126.0 34.0A92 92 0 0 1 126.0 218.0", "g"], ["dot", 126.0, 34.0, "g"], ["dot", 172.0, 46.3, "g"], ["dot", 205.7, 80.0, "g"], ["dot", 218.0, 126.0, "g"], ["dot", 205.7, 172.0, "g"], ["dot", 172.0, 205.7, "g"], ["dot", 126.0, 218.0, "g"], ["ring", 109.0, 224.0, 34, 28]], "crop": [-14, -8, 280, 272]}],
-    ["Now think of half past 5. The long hand goes half way around.", {"k": "own", "marks": [["path", "M126 126L126.0 36.0A90 90 0 0 1 126.0 216.0Z", "g"]], "crop": [-14, -8, 280, 272]}],
-    ["So look at where the long hand stops each time. Circle the answer.", [{"k": "own", "marks": [["path", "M133.0 114.0L133.0 179.0L119.0 179.0L119.0 114.0Z", "o"]], "crop": [-14, -8, 280, 272], "h": 230}, {"k": "cards", "items": ["the same", "different"]}]]
-   ]
-  }
+  "answer": "Quarter past 4 = 15 minutes past 4 · half past 8 = 30 minutes past 8. Any hours from 1 to 12 are right.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["quarter past 4 = ? minutes past 4"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["quarter past 4 = ? minutes past 4"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["line", 172.0, 134, 223.56796711893028, 173.56949288556683, "b"], ["line", 172.0, 134, 273.4, 133.99999999999997, "r"], ["line", 468.0, 134, 405.21482129121057, 150.82323793166384, "b"], ["line", 468.0, 134, 468.00000000000006, 235.4, "r"]]}, {"k": "eq", "rows": ["quarter past 4 = 15 minutes past 4", "half past 8 = 30 minutes past 8"]}]]}
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Minute hand on 1: 5 minutes past 8.",
+   "On 2: 10 minutes past 8.",
+   "On 3: 15 minutes past 8. On 4 it is 20 minutes past.",
+   "So the bus can come at 5, 10 or 15 minutes past 8."
+  ],
+  "why": "Each number on the clock is 5 more minutes.",
+  "say": [
+   "Start on 12.",
+   "Count in 5s around the clock.",
+   "5, 10 or 15 minutes past 8"
+  ],
+  "answer": "5, 10 or 15 minutes past 8. 3 times. The minute hand is on 1, 2 or 3.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["5, ? or ? minutes past 8"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["5, ? or ? minutes past 8"]}], [{"k": "own"}, {"k": "eq", "rows": ["5, 10 or ? minutes past 8"]}], {"k": "own"}, [{"k": "own", "marks": [["line", 112.0, 104, 67.64945834108892, 127.08743066175168, "b"], ["line", 112.0, 104, 151.0, 36.450018504813784, "r"], ["line", 320.0, 104, 274.6846106481675, 125.130913087035, "b"], ["line", 320.0, 104, 387.5499814951862, 65.0, "r"], ["line", 528.0, 104, 481.80602337443565, 123.13417161825447, "b"], ["line", 528.0, 104, 606.0, 103.99999999999997, "r"]]}, {"k": "eq", "rows": ["5, 10 or 15 minutes past 8"]}]]}
  }
 }

@@ -35,6 +35,8 @@
   "602377e82c": "Each number is *5 minutes*. / Left side: *to*. / I count back from 12. | 5, 10, 15, [20]. / It is [20] minutes / to [10].",
   "09ad7b9346": "Each number is *5 minutes*. / Left side: *to*. / I count back from 12. | 5, 10, 15, 20, [25]. / It is [25] minutes / to [3].",
   "a29e36d0cd": "Each number is *5 minutes*. / Left side: *to*. / I count back from 12. | 5, [10]. / It is [10] minutes / to [8].",
-  "37d12998ca": "Each number is *5 minutes*. / Left side: *to*. / I count back from 12. | 5, 10, 15, 20, [25]. / It is [25] minutes / to [9]."
+  "37d12998ca": "Each number is *5 minutes*. / Left side: *to*. / I count back from 12. | 5, 10, 15, 20, [25]. / It is [25] minutes / to [9].",
+  "2401cad4a0": "The *minute hand* / is between 6 and 12. | [20] minutes to 5",
+  "97003cd005": "The *minute hand* tells the minutes. / Pick any hour. | [10] minutes to [4]"
  }
 }

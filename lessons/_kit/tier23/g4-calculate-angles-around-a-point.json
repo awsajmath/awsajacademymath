@@ -28,6 +28,8 @@
   "cae3df48e1": "Give the first step: 360 − 220 = 140 is written. Student halves 140.",
   "8e1ab9017c": "Give the first step: 360 − 125 is written. Student takes away.",
   "3b1a98ce6e": "Give the first step: 85 + 110 = 195 is written. Student takes it away from 360.",
-  "3c2ad7d34e": "Give the first step: 75 + 25 = 100 is written. Student counts on from 100 to 360."
+  "3c2ad7d34e": "Give the first step: 75 + 25 = 100 is written. Student counts on from 100 to 360.",
+  "369cf500eb": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "20a2b1cf8b": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

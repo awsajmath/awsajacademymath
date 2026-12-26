@@ -142,19 +142,21 @@
   "answer": "The time is half past 11. Circle half past 11."
  },
  "youdo-7": {
-  "goal": "We find: where the hands go for half past 4.",
+  "goal": "We find: 4 ways that work.",
   "steps": [
-   "Half past: the long hand goes half way around from 12.",
-   "The short hand moves half way to the next number.",
-   "So draw both hands: the long hand points to VI (6), and the short hand is halfway between IV (4) and V (5)."
+   "The hours between 4 and 9 are 5, 6, 7 and 8.",
+   "5 is V.",
+   "Add I after V for 1 more: VI, VII, VIII.",
+   "So the hours are V, VI, VII and VIII."
   ],
-  "why": "Half past is 30 minutes. The short hand is half way from 4 to 5.",
+  "why": "I after V means 1 more.",
   "say": [
-   "The long hand shows the minutes.",
-   "The short hand shows the hour.",
-   "Draw half past 4."
+   "V is 5.",
+   "Add I for each 1 more.",
+   "V, VI, VII, VIII"
   ],
-  "answer": "The long hand points to VI (6). The short hand is halfway between IV (4) and V (5)."
+  "answer": "V, VI, VII, VIII. V = 5, VI = 6, VII = 7, VIII = 8.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, ?, ?, ?"]}]], "write": [{"k": "eq", "rows": ["?, ?, ?, ?"]}, {"k": "eq", "rows": ["V, ?, ?, ?"]}, {"k": "eq", "rows": ["V, VI, VII, VIII"]}, {"k": "eq", "rows": ["V, VI, VII, VIII"]}]}
  },
  "warm-3": {
   "goal": "We find: 56 + 37 = .",
@@ -448,5 +450,23 @@
    "It is half past 10."
   ],
   "answer": "The time is half past 10. Circle half past 10."
+ },
+ "youdo-9": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Use I and I: II is 2.",
+   "Put I before X: IX is 9.",
+   "Put I after X: XI is 11.",
+   "Use all 3 cards: XII is 12.",
+   "So the numbers are 2, 9, 11 and 12."
+  ],
+  "why": "The place of I tells us to add 1 or take away 1.",
+  "say": [
+   "I before X is 1 less.",
+   "I after X is 1 more.",
+   "II = 2 IX = 9"
+  ],
+  "answer": "II = 2 IX = 9 · XI = 11 XII = 12. II = 2, IX = 9, XI = 11 and XII = 12.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["II = 2 ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["II = 2 ? = ?"]}], {"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["II = 2 IX = 9", "XI = 11 XII = 12"]}]]}
  }
 }

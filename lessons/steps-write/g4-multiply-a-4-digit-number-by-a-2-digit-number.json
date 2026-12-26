@@ -479,37 +479,22 @@
   }
  },
  "youdo-6": {
-  "boxes": ["A", "3,070"],
-  "goal": "We find: which plane flies farther, and how much farther.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Plane A: 2,345 × 14 = 32,830.",
-   "Plane B: 1,860 × 16 = 29,760.",
-   "32,830 is greater than 29,760. Subtract to find the gap.",
-   "So 32,830 − 29,760 = 3,070. Plane A flies 3,070 km farther."
+   "Pick 12 days for Plane B.",
+   "2,500 × 12 = 5,000 + 25,000 = 30,000 km.",
+   "Plane A: 1,250 × 24 = 5,000 + 25,000 = 30,000 km.",
+   "So 24 days and 12 days work."
   ],
-  "why": "Find the whole distance for each plane first. Then subtract to find the gap.",
+  "why": "2,500 is 2 times 1,250.",
   "say": [
-   "Multiply for each plane.",
-   "Compare the 2 distances.",
-   "Subtract to find the gap."
+   "Find the distance for one plane.",
+   "Then match it.",
+   "1,250 × 24 days",
+   "= 2,500 × 12 days"
   ],
-  "answer": "Plane A flies 3,070 km farther: 32,830 km and 29,760 km.",
-  "pic": {
-   "fp": "1y7v644",
-   "make": [
-    ["Take 14 cards. Write 2,345 on each. Each card is 1 day for Plane A.", {"k": "grp", "n": 14, "as": "txt", "t": "2,345"}],
-    ["Take 16 cards. Write 1,860 on each. Each card is 1 day for Plane B.", {"k": "grp", "n": 16, "as": "txt", "t": "1,860"}],
-    ["Put 10 days of each plane in a pile. Compare the piles. Count the days left over.", {"k": "tab", "head": ["Plane", "10 days", "more days"], "rows": [["A", "23,450 km", "4 × 2,345"], ["B", "18,600 km", "6 × 1,860"]]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 2,345 km, 14 days, 1,860 km and 16 days.", {"k": "story", "nums": ["2,345 km", "14 days", "1,860 km", "16 days"], "q": "Which plane flies farther, and how much farther?"}],
-    ["Plane A: cut 14 into 10 and 4. Add the parts: 23,450 + 9,380 = 32,830.", {"k": "area", "w": [2345], "h": [10, 4], "cells": [["23,450"], ["9,380"]]}],
-    ["Plane B: cut 16 into 10 and 6. Add the parts: 18,600 + 11,160 = 29,760.", {"k": "area", "w": [1860], "h": [10, 6], "cells": [["18,600"], ["11,160"]]}],
-    ["Draw a bar for each plane. Look at the gap at the end.", {"k": "bar", "rows": [{"lab": "Plane A", "parts": [[32830, "32,830", "o"]]}, {"lab": "Plane B", "parts": [[29760, "29,760", "g"], [3070, "", "w", "d"]]}]}],
-    ["So write which plane flies farther. Subtract to find the gap.", [{"k": "bar", "rows": [{"lab": "Plane A", "parts": [[32830, "32,830", "o"]]}, {"lab": "Plane B", "parts": [[29760, "29,760", "g"], [3070, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["32,830 − 29,760 = ?"]}]]
-   ]
-  },
-  "fill": ["3,070", "3,070"]
+  "answer": "1,250 × 24 days = 2,500 × 12 days = 30,000 km · 1,250 × 30 days = 2,500 × 15 days = 37,500 km. Plane A flies 2 times as many days as Plane B.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1,250 × ? days = 2,500 × 12 days = ? km"]}]], "write": [{"k": "eq", "rows": ["1,250 × ? days = 2,500 × 12 days = ? km"]}, {"k": "eq", "rows": ["1,250 × ? days = 2,500 × 12 days = 30,000 km"]}, {"k": "eq", "rows": ["1,250 × 24 days = 2,500 × 12 days = 30,000 km"]}, {"k": "eq", "rows": ["1,250 × 24 days = 2,500 × 12 days = 30,000 km", "1,250 × 30 days = 2,500 × 15 days = 37,500 km"]}]}
  },
  "youdo-7": {
   "goal": "We decide: is Khadija's tens line right?",
@@ -541,5 +526,22 @@
    ]
   },
   "fill": ["0", "4", "0", "8", "0", "1"]
+ },
+ "youdo-8": {
+  "goal": "We find: our own problem that works.",
+  "steps": [
+   "Estimate: 2,500 × 20 = 50,000. Try 21.",
+   "2,500 × 1 = 2,500.",
+   "2,500 × 20 = 50,000.",
+   "2,500 + 50,000 = 52,500.",
+   "So 2,500 × 21 = 52,500."
+  ],
+  "why": "We add the ones line and the tens line.",
+  "say": [
+   "Estimate first: 2,500 × 20 = 50,000.",
+   "2,500 × 21 = 52,500"
+  ],
+  "answer": "2,500 × 21 = 52,500. Another way: 1,830 × 30 = 54,900.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2,500 × 21 = ?"]}]], "write": [{"k": "eq", "rows": ["2,500 × 21 = ?"]}, {"k": "eq", "rows": ["2,500 × 21 = ?"]}, {"k": "eq", "rows": ["2,500 × 21 = ?"]}, {"k": "eq", "rows": ["2,500 × 21 = 52,500"]}, {"k": "eq", "rows": ["2,500 × 21 = 52,500"]}]}
  }
 }

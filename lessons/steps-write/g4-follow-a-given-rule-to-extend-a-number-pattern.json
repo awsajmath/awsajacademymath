@@ -16,23 +16,22 @@
   "answer": "The next 2 numbers are 25 and 30."
  },
  "youdo-6": {
-  "goal": "We find: the rule and the missing numbers.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "48 − 3 = 45. The rule is subtract 3.",
-   "45 − 3 = 42.",
-   "Check: 42 − 3 = 39. 39 is in the pattern.",
-   "39 − 3 = 36.",
-   "Check: 36 − 3 = 33.",
-   "So the rule is subtract 3. The missing numbers are 42 and 36."
+   "Try add 5.",
+   "4, 9, 14, 19, 24.",
+   "24 is in the pattern.",
+   "So add 5 works."
   ],
-  "why": "39 to 33 is 2 jumps of 3, so the rule is subtract 3.",
+  "why": "From 4 to 24 is 20, and jumps of 5 fit in 20.",
   "say": [
-   "48 to 45 is subtract 3.",
-   "39 to 33 is 2 jumps.",
-   "The rule is subtract 3.",
-   "The missing numbers are 42 and 36."
+   "Count on from 4.",
+   "Stop when you reach 24.",
+   "Start at 4.",
+   "Add 5."
   ],
-  "answer": "The rule is subtract 3. The missing numbers are 42 and 36."
+  "answer": "Start at 4. Add 5 · Start at 4. Add 4 · Start at 4. Add 10. Also add 1, add 2 or add 20.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Start at 4. Add 5."]}]], "write": [{"k": "eq", "rows": ["Start at 4. Add 5."]}, {"k": "eq", "rows": ["Start at 4. Add 5."]}, {"k": "eq", "rows": ["Start at 4. Add 5."]}, {"k": "eq", "rows": ["Start at 4. Add 5.", "Start at 4. Add 4.", "Start at 4. Add 10."]}]}
  },
  "exit-1": {
   "goal": "We find: the rule and the next number.",
@@ -572,5 +571,22 @@
     [{"k": "own", "marks": [["t", 187, 84, "18", "b", 34], ["t", 263, 84, "24", "b", 34], ["t", 339, 84, "30", "b", 34], ["t", 415, 84, "36", "b", 34]], "crop": [-4, 0, 458, 124], "h": 130}, {"k": "line", "lo": 30, "hi": 44, "step": 1, "jumps": [[30, 36, "QR 6"], [36, 42, "QR 6"]], "lab": [30, 36, 40, 42], "ring": [40], "pts": [[36, "36", "b"], [42, "42", "b"]]}, {"k": "cards", "items": ["Yes", "No"], "now": [1]}]
    ]
   }
+ },
+ "youdo-13": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "From 3 to 6, I can add 3.",
+   "6 + 3 = 9, and 9 + 3 = 12.",
+   "I can also multiply: 3 × 2 = 6.",
+   "So the other pattern is 3, 6, 12, 24."
+  ],
+  "why": "2 numbers can fit more than 1 rule.",
+  "say": [
+   "The rule can add,",
+   "or it can multiply.",
+   "3, 6, 9, 12"
+  ],
+  "answer": "3, 6, 9, 12 · 3, 6, 12, 24. The rules are add 3 and multiply by 2.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3, 6, ?, ?"]}]], "write": [{"k": "eq", "rows": ["3, 6, ?, ?"]}, {"k": "eq", "rows": ["3, 6, 9, 12"]}, {"k": "eq", "rows": ["3, 6, 9, 12"]}, {"k": "eq", "rows": ["3, 6, 9, 12", "3, 6, 12, 24"]}]}
  }
 }

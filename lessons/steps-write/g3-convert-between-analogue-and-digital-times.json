@@ -35,21 +35,22 @@
   "keep": [{"k": "gk", "p": [["pw", "70", ["20", "50"]]]}, {"k": "open", "stops": ["9:40", "", "?"], "at": [0.0, 28.6, 100.0]}, {"k": "open", "stops": ["9:40", "10:00", "?"], "at": [0.0, 28.6, 100.0], "jumps": [[0, 1, "+20 min"]]}, {"k": "open", "stops": ["9:40", "10:00", "?"], "at": [0.0, 28.6, 100.0], "jumps": [[0, 1, "+20 min"], [1, 2, "+50 min"]]}, {"k": "open", "stops": ["9:40", "10:00", "10:50"], "at": [0.0, 28.6, 100.0], "jumps": [[0, 1, "+20 min"], [1, 2, "+50 min"]]}]
  },
  "youdo-6": {
-  "goal": "We find: the time the bus arrives.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Start at 2:50 p.m.",
-   "Jump on 10 minutes to 3:00 p.m.",
-   "Jump on 15 more minutes. Where do you land?",
-   "So the bus arrives at 3:15 p.m."
+   "Pick a start time: 2:50.",
+   "10 minutes later it is 3:00.",
+   "15 more minutes make 25 minutes.",
+   "So the trip is 2:50 p.m. to 3:15 p.m."
   ],
-  "why": "From 2:50 p.m. to 3:15 p.m. is 25 minutes.",
+  "why": "There are 60 minutes in 1 hour.",
   "say": [
-   "Start at 2:50 p.m.",
-   "Jump to the o’clock first.",
-   "It ends at 3:15 p.m."
+   "Jump to 3:00 first.",
+   "Then jump the rest.",
+   "2:50 p.m.",
+   "to 3:15 p.m."
   ],
-  "answer": "The bus arrives at 3:15 p.m.",
-  "keep": [{"k": "open", "stops": ["2:50", "", "?"], "at": [0.0, 40.0, 100.0]}, {"k": "open", "stops": ["2:50", "3:00", "?"], "at": [0.0, 40.0, 100.0], "jumps": [[0, 1, "+10 min"]]}, {"k": "open", "stops": ["2:50", "3:00", "?"], "at": [0.0, 40.0, 100.0], "jumps": [[0, 1, "+10 min"], [1, 2, "+15 min"]]}, {"k": "open", "stops": ["2:50", "3:00", "3:15"], "at": [0.0, 40.0, 100.0], "jumps": [[0, 1, "+10 min"], [1, 2, "+15 min"]]}]
+  "answer": "2:50 p.m. to 3:15 p.m · 2:40 p.m. to 3:05 p.m · 2:45 p.m. to 3:10 p.m. Any start from 2:36 to 2:59 works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2:50 p.m. to ? p.m."]}]], "write": [{"k": "eq", "rows": ["2:50 p.m. to ? p.m."]}, {"k": "eq", "rows": ["2:50 p.m. to ? p.m."]}, {"k": "eq", "rows": ["2:50 p.m. to ? p.m."]}, {"k": "eq", "rows": ["2:50 p.m. to 3:15 p.m.", "2:40 p.m. to 3:05 p.m.", "2:45 p.m. to 3:10 p.m."]}]}
  },
  "warm-0": {
   "goal": "We find: 8 × 6 = ?",
@@ -412,5 +413,22 @@
     ["So does Amal's clock show 5:03? Circle True or False.", [{"k": "own"}, {"k": "cards", "items": ["True", "False"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "The minute hand is on 10.",
+   "10 × 5 = 50 minutes.",
+   "Pick an hour: 6. The hour hand is nearly on 7.",
+   "So the time is 6:50."
+  ],
+  "why": "Each number on the clock is 5 minutes.",
+  "say": [
+   "Count in 5s to the 10.",
+   "That is 50 minutes.",
+   "6:50"
+  ],
+  "answer": "6:50 · 8:50. The hour can be 1 to 12. The minutes are always 50.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["line", 172.0, 134, 144.52981298685455, 192.91000615738227, "b"], ["line", 172.0, 134, 84.18502405625792, 83.29999999999998, "r"], ["line", 468.0, 134, 403.24734462403654, 139.66512327859778, "b"], ["line", 468.0, 134, 380.18502405625793, 83.29999999999998, "r"]]}, {"k": "eq", "rows": ["6:50", "8:50"]}]]}
  }
 }

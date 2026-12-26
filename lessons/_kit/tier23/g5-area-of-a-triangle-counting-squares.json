@@ -28,6 +28,7 @@
   "e963054b70": "Give the first step: the 6 halves are paired and written as 3 full. Student adds the 6 full squares.",
   "4be27f6fd6": "Give the first step: the 7 by 4 rectangle (28) is drawn. Student halves it.",
   "8bb39ecb56": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "b4b60d20dc": "Fewer: count the full squares row by row first: 0, 1, 2, 3, 4, 5 = 15. Then pair the 6 halves."
+  "b4b60d20dc": "Fewer: count the full squares row by row first: 0, 1, 2, 3, 4, 5 = 15. Then pair the 6 halves.",
+  "11e3bb010f": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

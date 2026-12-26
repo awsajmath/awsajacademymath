@@ -35,6 +35,8 @@
   "e6ba06e2e6": "Fewer: check only 37 and 40, then 40 and 42. Ask, is it 3 more?",
   "45645dfd32": "Smaller: count in 3s to 12 first, a finger on each. Then go on to 24, 27.",
   "fc57b4f7a4": "Smaller: count back in 3s from 12 first: 12, 9, 6, 3. Then from 51.",
-  "210a35db28": "Give the first step: 3, 6, 9, 12, 15 is said together. Student says only 3 more: 18."
+  "210a35db28": "Give the first step: 3, 6, 9, 12, 15 is said together. Student says only 3 more: 18.",
+  "bd23666a75": "Give the first number. The student finds the rest, then tries a different first number.",
+  "0e126914e3": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

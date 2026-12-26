@@ -125,22 +125,21 @@
   "answer": "length = 12 cm; width = 6 cm"
  },
  "youdo-6": {
-  "goal": "We find: the perimeter of B.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "A is 3 cm by 2 cm. Scale factor 4.",
-   "Multiply each side by 4: 3 × 4 = 12 cm, 2 × 4 = 8 cm.",
-   "Add the 4 sides of B: length + width + length + width.",
-   "So the perimeter of B is 12 + 8 + 12 + 8 = 40 cm."
+   "Choose scale factor 2.",
+   "3 × 2 = 6 and 2 × 2 = 4.",
+   "The perimeter is 6 + 4 + 6 + 4 = 20 cm. This is less than 50.",
+   "So B could be 6 cm by 4 cm."
   ],
-  "why": "Scale factor 4: every side is 4 times as long.",
+  "why": "In similar shapes, every side has the same scale factor.",
   "say": [
-   "Every side × 4.",
-   "12 cm and 8 cm.",
-   "Perimeter: 40 cm."
+   "Multiply both sides",
+   "by the same scale factor.",
+   "B is 6 cm by 4 cm."
   ],
-  "answer": "40 cm",
-  "keep": [0, [{"k": "tab", "head": ["", "length", "width"], "rows": [["A", "3 cm", "2 cm"], ["B", "12 cm", "8 cm"]], "side": [[0, 1, "× 4"]]}, {"k": "eq", "rows": ["3 × 4 = 12", "2 × 4 = 8"], "size": 32}], [{"k": "shape", "shapes": [{"p": [[0, 0], [12, 0], [12, 8], [0, 8]], "sides": ["12 cm", "8 cm", "12 cm", "8 cm"], "trace": [0, 1, 2, 3], "in": "B"}]}, {"k": "eq", "rows": ["12 + 8 + 12 + 8 = ?"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [12, 0], [12, 8], [0, 8]], "sides": ["12 cm", "8 cm", "12 cm", "8 cm"], "trace": [0, 1, 2, 3], "in": "B"}]}, {"k": "eq", "rows": ["12 + 8 + 12 + 8 = 40", "40 cm"], "size": 34}]],
-  "seePics": [-1, -1, [{"k": "tab", "head": ["", "length", "width"], "rows": [["A", "3 cm", "2 cm"], ["B", "?", "?"]], "side": [[0, 1, "× 4"]]}, {"k": "eq", "rows": ["3 × 4 = ?", "2 × 4 = ?"], "size": 32}], [{"k": "shape", "shapes": [{"p": [[0, 0], [12, 0], [12, 8], [0, 8]], "sides": ["?", "?", "?", "?"], "trace": [0, 1, 2, 3], "in": "B"}]}, {"k": "eq", "rows": ["? + ? + ? + ?"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [12, 0], [12, 8], [0, 8]], "sides": ["?", "?", "?", "?"], "trace": [0, 1, 2, 3], "in": "B"}]}, {"k": "eq", "rows": ["perimeter = ? cm"]}]]
+  "answer": "B is 6 cm by 4 cm · B is 9 cm by 6 cm · B is 12 cm by 8 cm. Scale factors 2, 3 and 4 work. 5 gives exactly 50 cm.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["B is ? cm by ? cm."]}]], "write": [{"k": "eq", "rows": ["B is ? cm by ? cm."]}, {"k": "eq", "rows": ["B is 6 cm by 4 cm."]}, {"k": "eq", "rows": ["B is 6 cm by 4 cm."]}, {"k": "eq", "rows": ["B is 6 cm by 4 cm.", "B is 9 cm by 6 cm.", "B is 12 cm by 8 cm."]}]}
  },
  "warm-3": {
   "goal": "We find: 1 fourth + 2 fourths.",
@@ -587,5 +586,21 @@
   ],
   "answer": "Yes. Every side is × 2.",
   "keep": [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [0, 6]], "sides": ["8 cm", "10 cm", "6 cm"], "right": [0], "t": "A", "c": "b"}, {"p": [[0, 0], [16, 0], [0, 12]], "sides": ["16 cm", "20 cm", "12 cm"], "right": [0], "t": "B", "c": "g"}]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [0, 6]], "sides": ["8 cm", "10 cm", "6 cm"], "right": [0], "t": "A", "c": "b"}, {"p": [[0, 0], [16, 0], [0, 12]], "sides": ["16 cm", "20 cm", "12 cm"], "right": [0], "t": "B", "c": "g"}], "h": 200}, {"k": "tab", "head": ["A", "B", "B is"], "rows": [["6", "12", "?"], ["8", "16", "?"], ["10", "20", "?"]]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [0, 6]], "sides": ["8 cm", "10 cm", "6 cm"], "right": [0], "t": "A", "c": "b"}, {"p": [[0, 0], [16, 0], [0, 12]], "sides": ["16 cm", "20 cm", "12 cm"], "right": [0], "t": "B", "c": "g"}], "h": 200}, {"k": "tab", "head": ["A", "B", "B is"], "rows": [["6", "12", "× 2"], ["8", "16", "× 2"], ["10", "20", "?"]]}], [{"k": "tab", "head": ["A", "B", "B is"], "rows": [["6", "12", "× 2"], ["8", "16", "× 2"], ["10", "20", "× 2"]]}, {"k": "gk", "p": [["opt", [["Yes", "now"], "No"], {"per": 4}]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw a small rectangle: 3 squares by 2 squares.",
+   "Multiply both sides by 2.",
+   "3 × 2 = 6 and 2 × 2 = 4.",
+   "So draw 6 squares by 4 squares."
+  ],
+  "why": "Every side must be multiplied by the same number.",
+  "say": [
+   "Start small, so the second one fits.",
+   "Draw 6 squares by 4 squares."
+  ],
+  "answer": "Draw 6 squares by 4 squares. Check: both sides of the second rectangle are 2 times as long.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["fill", 47.86666666666667, 128.6, 125.6, 83.73333333333333, "y"], ["path", "M47.87 128.6h125.6v83.73h-125.6z", "r"], ["t", 110.66666666666667, 107.66666666666667, 3, "k", 24], ["t", 194.4, 170.46666666666667, 2, "k", 24], ["fill", 299.06666666666666, 44.86666666666667, 251.2, 167.46666666666667, "y"], ["path", "M299.07 44.87h251.2v167.47h-251.2z", "b"], ["t", 424.6666666666667, 23.933333333333334, 6, "k", 24], ["t", 571.2, 128.6, 4, "k", 24]]}]}
  }
 }

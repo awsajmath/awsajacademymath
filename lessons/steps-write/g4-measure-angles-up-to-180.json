@@ -203,25 +203,21 @@
   "seePics": [-1, -1, -1, -1, -1, {"k": "angle", "angles": [{"parts": [[135, "?"]], "t": "bigger"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "parts": [[135, "?"]], "from": 45, "prot": "l"}]
  },
  "youdo-6": {
-  "goal": "We find: an estimate of the angle, then its measure.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Hold a square corner (90°) next to the angle. Is the angle smaller or bigger?",
-   "About how much? Write your estimate.",
-   "Put the middle of the protractor on the vertex. Lay its 0 line along one arm.",
-   "Use the scale that starts at the 0 on that arm. Count up in 10s to the other arm.",
-   "The arm is halfway between 2 tens. Count 5 more from the last ten.",
-   "So a good estimate is about 70° to 80°. The measure is 75°."
+   "Draw an angle smaller than a right angle.",
+   "Put one arm on 0. Read that scale: 50°.",
+   "Draw an angle bigger than a right angle. It measures 125°.",
+   "So one angle is 50° and one is 125°."
   ],
-  "why": "A square corner is 90°. The estimate tells us which scale is right.",
+  "why": "An acute angle is less than 90°. An obtuse angle is more.",
   "say": [
-   "I estimate first.",
-   "It is less than 90°.",
-   "Then I measure from 0.",
-   "The angle is 75°."
+   "Put the center",
+   "of the protractor on the vertex.",
+   "acute 50° obtuse 125°"
   ],
-  "answer": "Estimate: about 70° to 80°. Measure: 75°.",
-  "keep": [0, {"k": "angle", "angles": [{"parts": [[75, "?"]], "t": "about ?"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, 3, 5, 6, {"k": "angle", "parts": [[75, "75°"]], "from": 15}],
-  "seePics": [-1, {"k": "angle", "angles": [{"parts": [[75, "?"]], "t": "about how much?"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, -1, -1, -1, -1, -1, {"k": "angle", "angles": [{"parts": [[75, "?"]], "t": "smaller"}, {"parts": [[90, "90°"]], "t": "square corner"}]}, {"k": "angle", "parts": [[75, "?"]], "from": 15}]
+  "answer": "Acute 50° obtuse 125°. Acute: less than 90°. Obtuse: between 90° and 180°.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["acute ?° obtuse ?°"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["acute ?° obtuse ?°"]}], [{"k": "own"}, {"k": "eq", "rows": ["acute 50° obtuse ?°"]}], {"k": "own"}, [{"k": "own", "marks": [["line", 79.0, 173, 229.0, 173.0, "b"], ["line", 79.0, 173, 175.4181414529809, 58.093333532153295, "b"], ["path", "M117 173A38 38 0 0 0 103.43 143.89", "r"], ["t", 149.6920073888587, 140.03577558422543, "50°", "r", 24], ["t", 157.0, 203, "acute", "k", 25], ["line", 469.0, 173, 614.0, 173.0, "b"], ["line", 469.0, 173, 385.8314167290983, 54.22295357809621, "b"], ["path", "M507 173A38 38 0 0 0 447.2 141.87", "r"], ["t", 505.01639183233266, 103.8131550120987, "125°", "r", 24], ["t", 483.0, 203, "obtuse", "k", 25]]}, {"k": "eq", "rows": ["acute 50° obtuse 125°"]}]]}
  },
  "exit-0": {
   "goal": "We find: the size of the angle in degrees.",
@@ -484,36 +480,21 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: all the angles bigger than 90°.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "A is wider than a right angle. Yes.",
-   "B is smaller than a right angle. No.",
-   "C is wider than a right angle. Yes.",
-   "D is a right angle. It is 90°, not bigger. No.",
-   "So circle A and C."
+   "Start with arm A. It is on 0.",
+   "Arm B is at 40°. That is acute. Arm C is at 110°. That is obtuse.",
+   "Start with arm D. Arm C is at 70°. Arm B is at 140°.",
+   "So A and C is 110°, and B and D is 140°."
   ],
-  "why": "A right angle is 90°. Wider than a right angle means bigger than 90°.",
+  "why": "We count from the 0 that is on the arm.",
   "say": [
-   "I use a paper corner.",
-   "Wider means more than 90 degrees.",
-   "A and C are wider."
+   "Start at the 0 on the arm.",
+   "Read that scale.",
+   "A and C: 110°"
   ],
-  "answer": "Angles A and C are bigger than 90°.",
-  "pic": {
-   "fp": "m8jr37",
-   "make": [
-    ["Make a paper corner. Fold a piece of paper 2 times. This corner is 90°.", {"k": "shape", "shapes": [{"p": [[0, 0], [9, 0], [9, 3], [0, 3]], "right": [0], "t": "paper corner = right angle", "c": "g"}]}],
-    ["Put the paper corner on angles A and B. Is a slanted arm outside the paper?", {"k": "own", "marks": [["path", "M57.6,126 L57.6,62 L121.6,62 L121.6,126 Z", "g"], ["path", "M235.6,126 L235.6,62 L299.6,62 L299.6,126 Z", "g"]], "crop": [0, 0, 410, 182]}],
-    ["Put it on angles C and D. Is an arm outside the paper?", {"k": "own", "marks": [["path", "M517,126 L517,62 L581,62 L581,126 Z", "g"], ["path", "M695,126 L695,62 L759,62 L759,126 Z", "g"]], "crop": [395, 0, 430, 182]}]
-   ],
-   "see": [
-    ["Look at the 4 angles. Trace each angle with your finger.", {"k": "own", "marks": []}],
-    ["A right angle is 90°. Draw a right angle on each one in green.", {"k": "own", "marks": [["path", "M57.6,126 L57.6,62 L121.6,62 L121.6,126 Z", "g"], ["path", "M235.6,126 L235.6,62 L299.6,62 L299.6,126 Z", "g"], ["path", "M517,126 L517,62 L581,62 L581,126 Z", "g"], ["path", "M695,126 L695,62 L759,62 L759,126 Z", "g"]]}],
-    ["Look at A and B. Is the angle wider than the green corner?", {"k": "own", "marks": [["path", "M57.6,126 L57.6,62 L121.6,62 L121.6,126 Z", "g"], ["path", "M235.6,126 L235.6,62 L299.6,62 L299.6,126 Z", "g"]], "crop": [0, 0, 410, 182]}],
-    ["Look at C and D. Is the angle wider than the green corner, or the same?", {"k": "own", "marks": [["path", "M517,126 L517,62 L581,62 L581,126 Z", "g"], ["path", "M695,126 L695,62 L759,62 L759,126 Z", "g"]], "crop": [395, 0, 430, 182]}],
-    ["So circle each angle that is wider than the green corner.", [{"k": "own", "marks": [["path", "M57.6,126 L57.6,62 L121.6,62 L121.6,126 Z", "g"], ["path", "M235.6,126 L235.6,62 L299.6,62 L299.6,126 Z", "g"], ["path", "M517,126 L517,62 L581,62 L581,126 Z", "g"], ["path", "M695,126 L695,62 L759,62 L759,126 Z", "g"]], "h": 190}, {"k": "cards", "items": ["A", "B", "C", "D"]}]]
-   ]
-  }
+  "answer": "A and C: 110° · B and D: 140°. Only 2 ways. The other angles are 40° and 70°.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A and ?: ?°"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A and ?: ?°"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M382 318A62 62 0 0 0 298.79 259.74", "r"], ["path", "M405.8 246.01A112 112 0 0 0 208 318", "r"], ["t", 422.7141037598766, 284.6261646075057, "110°", "r", 27], ["t", 263.62544506625716, 279.97488256398924, "140°", "r", 27]]}, {"k": "eq", "rows": ["A and C: 110°", "B and D: 140°"]}]]}
  },
  "youdo-8": {
   "goal": "We find: the size of the angle in degrees.",

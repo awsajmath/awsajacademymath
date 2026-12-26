@@ -147,15 +147,24 @@
   },
   {
    "n": 17,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is 4.2 kg in g?",
+   "say": "The first unit is 1,000 times bigger.",
+   "ask": "Which unit is 1,000 meters?",
    "look_for": {
-    "right": "1: 2,000 m. 6 m. · 2: 2,500 g. 500 mL. 125 cm. · 3: 300 m < 1,000 m. 4,200 g = 4,200 g. 60 mm > 50 mm.",
-    "mistake": "Compares 300 and 1 and forgets the units."
+    "right": "3 km = 3,000 m · 3 kg = 3,000 g · 3 L = 3,000 mL. Also 3 m = 3,000 mm and 3 t = 3,000 kg.",
+    "mistake": "Writes 3 m = 3,000 cm. 3 m is 300 cm."
    }
   },
   {
    "n": 18,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 4.2 kg in g?",
+   "look_for": {
+    "right": "1: 2,000 m. 6 m. · 2: 2,500 g. 500 mL. 125 cm. · 3: 300 m < 1,000 m. 4,200 g = 4,200 g. 60 mm > 50 mm. · 4: 3 km = 3,000 m · 3 kg = 3,000 g · 3 L = 3,000 mL. Also 3 m = 3,000 mm and 3 t = 3,000 kg.",
+    "mistake": "Compares 300 and 1 and forgets the units."
+   }
+  },
+  {
+   "n": 19,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 1.5 m in cm?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Think about which unit is bigger, L or mL.",
    "ask": "Is Yousef right?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Big unit to small unit: multiply by 1,000.",
    "ask": "How many grams is 5 kg?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Small unit to big unit: divide.",
    "ask": "How many kilograms is 6,000 g?",
    "look_for": {
@@ -191,16 +200,16 @@
    }
   },
   {
-   "n": 22,
-   "say": "Two steps: t to kg, then kg to g.",
-   "ask": "What is your answer?",
+   "n": 23,
+   "say": "1 m is 100 cm. Multiply by 100.",
+   "ask": "How many cm are in 1 m?",
    "look_for": {
-    "right": "1,300 kg. 1,300,000 g.",
-    "mistake": "Writes 130 kg: multiplies 1.3 by 100, not 1,000."
+    "right": "1.46 m = 146 cm · 4.16 m = 416 cm · 6.41 m = 641 cm. Also 1.64, 4.61 and 6.14. There are 6 ways.",
+    "mistake": "Multiplies by 10 and writes 14.6 cm."
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Change each to cm or mm.",
    "ask": "Which are equal to 1.5 m?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Let's check both ways to change 1.05 m to mm.",
    "ask": "Who is right?",
    "look_for": {

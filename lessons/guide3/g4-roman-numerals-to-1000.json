@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "2 steps: read, then subtract.",
-   "ask": "What is your answer?",
+   "say": "D is 500. A smaller symbol after D adds.",
+   "ask": "What must come first to make more than 500?",
    "look_for": {
-    "right": "465; 150; 465 − 150 = 315 pages",
-    "mistake": "Subtracting the letters."
+    "right": "DCL = 650 · DXC = 590 · DLX = 560. Also DCX = 610 and DXL = 540.",
+    "mistake": "Puts C before D. CD is only 400."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is XL?",
    "look_for": {
-    "right": "1: 40; 60 · 2: CCC; D · 3: 700; 900 · 4: b) CDXLIV · 5: True, True, False (MC = 1,100) · 6: 465; 150; 465 − 150 = 315 pages",
+    "right": "1: 40; 60 · 2: CCC; D · 3: 700; 900 · 4: b) CDXLIV · 5: True, True, False (MC = 1,100) · 6: DCL = 650 · DXC = 590 · DLX = 560. Also DCX = 610 and DXL = 540.",
     "mistake": "Writes 60 for XL: adds instead of subtracting."
    }
   },
@@ -206,6 +206,15 @@
    "look_for": {
     "right": "10; 40: we never write the same symbol 4 times.",
     "mistake": "Says XXXX is also right: does not know we never write a symbol 4 times."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Find both numbers first.",
+   "ask": "What number is XC?",
+   "look_for": {
+    "right": "XC < C < CX · XC < XCV < CX · XC < CIV < CX. Any number from 91 to 109.",
+    "mistake": "Reads XC as 110, not 90."
    }
   }
  ]

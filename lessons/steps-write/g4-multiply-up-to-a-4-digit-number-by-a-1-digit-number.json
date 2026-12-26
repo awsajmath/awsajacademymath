@@ -378,34 +378,23 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the change from QR 5,000.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Find the cost: 1,265 × 3 = 3,795.",
-   "Take the cost away from the money paid.",
-   "So 5,000 − 3,795 = 1,205. The change is QR 1,205."
+   "The total must be more than 4,500. Try 1,550.",
+   "1,550 × 3 = 4,650.",
+   "5,000 − 4,650 = 350.",
+   "350 is less than 500.",
+   "So 1 laptop can cost QR 1,550."
   ],
-  "why": "The cost and the change together make QR 5,000.",
+  "why": "The total and the change make QR 5,000.",
   "say": [
-   "First find the cost.",
-   "Then take it from 5,000."
+   "The 3 laptops cost",
+   "more than QR 4,500.",
+   "QR 1,550 × 3",
+   "= QR 4,650 change QR 350"
   ],
-  "answer": "The change is QR 1,205.",
-  "pic": {
-   "fp": "fmdf0c",
-   "make": [
-    ["Take QR 1,265 in notes. This is 1 printer.", {"k": "money", "items": ["QR 500", "QR 500", "QR 200", "QR 50", "QR 10", "QR 5"]}],
-    ["Make 3 groups like this, one for each printer. Together they are QR 3,795.", {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "QR 1,265", "names": ["printer 1", "printer 2", "printer 3"]}],
-    ["The school pays QR 5,000. Count up from 3,795. Take notes for each jump.", {"k": "open", "stops": ["3,795", "3,800", "4,000", "5,000"], "jumps": [[0, 1, "+ 5"], [1, 2, "+ 200"], [2, 3, "+ 1,000"]]}],
-    ["Put these notes together. This is the change. How much is it?", {"k": "money", "items": ["QR 5", "QR 200", "QR 500", "QR 500"]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 3, QR 1,265 and QR 5,000.", {"k": "story", "nums": ["3 printers", "QR 1,265 each", "QR 5,000"], "q": "Find the change."}],
-    ["Draw one bar for QR 5,000. Mark 3 printers. The rest is the change.", {"k": "bar", "rows": [{"top": "QR 5,000", "parts": [[1265, "1,265", "o"], [1265, "1,265", "o"], [1265, "1,265", "o"], [1205, "?", "w", "d"]]}]}],
-    ["Find the cost of the 3 printers: 1,265 × 3 = 3,795.", {"k": "bar", "rows": [{"top": "QR 5,000", "parts": [[3795, "3,795", "o"], [1205, "?", "w", "d"]]}]}],
-    ["So take 3,795 away from 5,000. Write the change.", [{"k": "bar", "rows": [{"top": "QR 5,000", "parts": [[3795, "3,795", "o"], [1205, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["5,000 − 3,795 = ?"]}]]
-   ]
-  },
-  "fill": ["1,205", "1,205"]
+  "answer": "QR 1,550 × 3 = QR 4,650 change QR 350 · QR 1,620 × 3 = QR 4,860 change QR 140. 1 laptop costs from QR 1,501 to QR 1,666.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["QR 1,550 × 3 = QR ? change QR ?"]}]], "write": [{"k": "eq", "rows": ["QR 1,550 × 3 = QR ? change QR ?"]}, {"k": "eq", "rows": ["QR 1,550 × 3 = QR 4,650 change QR ?"]}, {"k": "eq", "rows": ["QR 1,550 × 3 = QR 4,650 change QR 350"]}, {"k": "eq", "rows": ["QR 1,550 × 3 = QR 4,650 change QR 350"]}, {"k": "eq", "rows": ["QR 1,550 × 3 = QR 4,650 change QR 350", "QR 1,620 × 3 = QR 4,860 change QR 140"]}]}
  },
  "youdo-7": {
   "goal": "We decide: is 7,423 × 0 = 7,423 true?",
@@ -539,5 +528,22 @@
     ["7 × 4 = 28. Write 8, exchange 20 for 2 tens. 600 × 4 = ?", [{"k": "area", "w": [2000, 600, 150], "h": [600], "wl": ["2,000", "600", "7"], "hl": ["4"], "cells": [["", "?", "28"]], "hi": [[0, 1]]}, {"k": "col", "op": "×", "rows": ["2,607", "4"], "heads": true, "ans": "???28", "carry": {"1": "2"}, "hi": [2]}]],
     ["24 hundreds: write 4, exchange 20 for 2 thousands. 2,000 × 4 = ?", [{"k": "area", "w": [2000, 600, 150], "h": [600], "wl": ["2,000", "600", "7"], "hl": ["4"], "cells": [["?", "2,400", "28"]], "hi": [[0, 0]]}, {"k": "col", "op": "×", "rows": ["2,607", "4"], "heads": true, "ans": "??428", "carry": {"1": "2", "3": "2"}, "hi": [3]}]],
     ["So add 2 to the 8 thousands. Write the answer. Is it near your estimate?", [{"k": "area", "w": [2000, 600, 150], "h": [600], "wl": ["2,000", "600", "7"], "hl": ["4"], "cells": [["8,000", "2,400", "28"]]}, {"k": "col", "op": "×", "rows": ["2,607", "4"], "heads": true, "ans": "??428", "carry": {"1": "2", "3": "2"}, "hi": [3]}]]]}
+ },
+ "youdo-8": {
+  "goal": "We find: our own problem that works.",
+  "steps": [
+   "Pick 1 digit greater than 3: 5 ones.",
+   "Use small digits in the other places: 2,315.",
+   "5 × 3 = 15. Exchange 10 ones for 1 ten.",
+   "1 × 3 + 1 = 4. 3 × 3 = 9. 2 × 3 = 6.",
+   "So 2,315 × 3 = 6,945."
+  ],
+  "why": "10 or more in 1 column makes an exchange.",
+  "say": [
+   "Only 1 digit makes 10 or more.",
+   "2,315 × 3 = 6,945"
+  ],
+  "answer": "2,315 × 3 = 6,945. Another way: 1,162 × 3 = 3,486.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 3 = ?"]}]], "write": [{"k": "eq", "rows": ["? × 3 = ?"]}, {"k": "eq", "rows": ["2,315 × 3 = ?"]}, {"k": "eq", "rows": ["2,315 × 3 = ?"]}, {"k": "eq", "rows": ["2,315 × 3 = ?"]}, {"k": "eq", "rows": ["2,315 × 3 = 6,945"]}]}
  }
 }

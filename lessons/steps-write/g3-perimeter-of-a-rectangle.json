@@ -234,20 +234,21 @@
   "answer": "The perimeter is 26 cm."
  },
  "youdo-6": {
-  "goal": "We find: the width. The perimeter is 26 cm. The length is 9 cm.",
+  "goal": "We find: one that works.",
   "steps": [
-   "2 lengths: 2 × 9 = 18 cm.",
-   "Take the 2 lengths away: 26 − 18 = 8 cm.",
-   "8 cm is 2 widths. 1 width: 8 ÷ 2 = 4.",
-   "So the width is 4 cm."
+   "The perimeter is 16 cm. Half of 16 is 8.",
+   "The length and the width add to 8: 6 and 2.",
+   "6 + 2 + 6 + 2 = 16.",
+   "So a 6 cm by 2 cm rectangle works."
   ],
-  "why": "2 × 9 + 2 × 4 = 18 + 8 = 26 cm.",
+  "why": "1 length and 1 width make half of the perimeter.",
   "say": [
-   "2 × 9 = 18.",
-   "26 − 18 = 8.",
-   "8 ÷ 2 = 4 cm."
+   "6 + 2 = 8.",
+   "Double 8 is 16.",
+   "6 cm by 2 cm"
   ],
-  "answer": "18 cm, 8 cm, width = 4 cm."
+  "answer": "6 cm by 2 cm · 5 cm by 3 cm. Also 7 by 1 and 4 by 4.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? cm by ? cm"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? cm by ? cm"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["fill", 45.25, 81.5, 39.25, 39.25, "y"], ["fill", 45.25, 120.75, 39.25, 39.25, "y"], ["fill", 84.5, 81.5, 39.25, 39.25, "y"], ["fill", 84.5, 120.75, 39.25, 39.25, "y"], ["fill", 123.75, 81.5, 39.25, 39.25, "y"], ["fill", 123.75, 120.75, 39.25, 39.25, "y"], ["fill", 163.0, 81.5, 39.25, 39.25, "y"], ["fill", 163.0, 120.75, 39.25, 39.25, "y"], ["fill", 202.25, 81.5, 39.25, 39.25, "y"], ["fill", 202.25, 120.75, 39.25, 39.25, "y"], ["fill", 241.5, 81.5, 39.25, 39.25, "y"], ["fill", 241.5, 120.75, 39.25, 39.25, "y"], ["path", "M45.25 81.5L280.75 81.5L280.75 160L45.25 160z", "r"], ["t", 163.0, 61.5, "6", "k", 22], ["t", 302.03, 120.75, "2", "k", 22], ["t", 163.0, 180.0, "6", "k", 22], ["t", 23.97, 120.75, "2", "k", 22], ["fill", 398.5, 81.5, 39.25, 39.25, "y"], ["fill", 398.5, 120.75, 39.25, 39.25, "y"], ["fill", 398.5, 160.0, 39.25, 39.25, "y"], ["fill", 437.75, 81.5, 39.25, 39.25, "y"], ["fill", 437.75, 120.75, 39.25, 39.25, "y"], ["fill", 437.75, 160.0, 39.25, 39.25, "y"], ["fill", 477.0, 81.5, 39.25, 39.25, "y"], ["fill", 477.0, 120.75, 39.25, 39.25, "y"], ["fill", 477.0, 160.0, 39.25, 39.25, "y"], ["fill", 516.25, 81.5, 39.25, 39.25, "y"], ["fill", 516.25, 120.75, 39.25, 39.25, "y"], ["fill", 516.25, 160.0, 39.25, 39.25, "y"], ["fill", 555.5, 81.5, 39.25, 39.25, "y"], ["fill", 555.5, 120.75, 39.25, 39.25, "y"], ["fill", 555.5, 160.0, 39.25, 39.25, "y"], ["path", "M398.5 81.5L594.75 81.5L594.75 199.25L398.5 199.25z", "r"], ["t", 496.625, 61.5, "5", "k", 22], ["t", 616.03, 140.375, "3", "k", 22], ["t", 496.625, 219.25, "5", "k", 22], ["t", 377.22, 140.375, "3", "k", 22]]}, {"k": "eq", "rows": ["6 cm by 2 cm", "5 cm by 3 cm"]}]]}
  },
  "warm-3": {
   "goal": "We find: 4,362 rounded to the nearest 100.",
@@ -453,5 +454,23 @@
   "fill": [
    "28"
   ]
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Choose the width: 3 cm.",
+   "The length is 2 × 3 = 6 cm.",
+   "3 + 6 = 9. Double 9 is 18.",
+   "So the perimeter is 18 cm."
+  ],
+  "why": "A rectangle has 2 lengths and 2 widths.",
+  "say": [
+   "The width is 3 cm,",
+   "so the length is 6 cm.",
+   "3 cm wide, 6 cm long.",
+   "Perimeter = 18 cm"
+  ],
+  "answer": "3 cm wide, 6 cm long. Perimeter = 18 cm · 5 cm wide, 10 cm long. Perimeter = 30 cm. Check: the perimeter is 6 times the width.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 cm wide, ? cm long. Perimeter = ? cm"]}]], "write": [{"k": "eq", "rows": ["3 cm wide, ? cm long. Perimeter = ? cm"]}, {"k": "eq", "rows": ["3 cm wide, 6 cm long. Perimeter = ? cm"]}, {"k": "eq", "rows": ["3 cm wide, 6 cm long. Perimeter = 18 cm"]}, {"k": "eq", "rows": ["3 cm wide, 6 cm long. Perimeter = 18 cm", "5 cm wide, 10 cm long. Perimeter = 30 cm"]}]}
  }
 }

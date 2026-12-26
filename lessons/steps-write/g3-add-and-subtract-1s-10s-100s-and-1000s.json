@@ -178,42 +178,21 @@
   "answer": "5,378 + 20 = 5,398, 5,378 + 2,000 = 7,378, 5,378 − 60 = 5,318, 5,378 − 300 = 5,078."
  },
  "youdo-5": {
-  "goal": "We find: 3,812 + 1,400. Add 1,000, then 400.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "1,400 is 1,000 and 400.",
-   "3,812 + 1,000 = 4,812.",
-   "Now add 400: 8 hundreds + 4 hundreds = 12 hundreds.",
-   "12 hundreds is 1 thousand and 2 hundreds.",
-   "So 4,812 + 400 = 5,212. 3,812 + 1,400 = 5,212."
+   "3,625 has 6 hundreds.",
+   "6 hundreds + 4 hundreds = 10 hundreds.",
+   "10 hundreds are 1 thousand.",
+   "So 3,625 + 400 = 4,025."
   ],
-  "why": "We can add 1,400 in 2 parts. 10 hundreds make 1 thousand.",
+  "why": "10 hundreds make a new thousand.",
   "say": [
-   "1,400 is 1,000 and 400.",
-   "3,812 + 1,000 = 4,812.",
-   "4,812 + 400 = 5,212."
+   "6 hundreds",
+   "and 4 hundreds make 1 thousand.",
+   "3,625 + 400 = 4,025"
   ],
-  "answer": "3,812 + 1,400 = 5,212.",
-  "pic": {
-   "fp": "r672ui",
-   "make": [
-    ["Make 3,812 with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 8, "T": 1, "O": 2}]}],
-    ["Add 1,000: put 1 more thousand. What number is it now?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 8, "T": 1, "O": 2}], "add": {"Th": 1}}, {"k": "eq", "rows": ["3,812 + 1,000 = ?"]}]],
-    ["Now we have 4,812.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 8, "T": 1, "O": 2}], "add": {"Th": 1}}, {"k": "eq", "rows": ["3,812 + 1,000 = 4,812"]}]],
-    ["Add 400: put 4 more hundreds. How many hundreds now?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 12, "T": 1, "O": 2}], "add": {"H": 4}}, {"k": "eq", "rows": ["8 hundreds + 4 hundreds = ? hundreds"]}]],
-    ["Now there are 12 hundreds.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 12, "T": 1, "O": 2}], "add": {"H": 4}}, {"k": "eq", "rows": ["8 hundreds + 4 hundreds = 12 hundreds"]}]],
-    ["Exchange 10 hundreds for 1 new thousand. What number will you have?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 12, "T": 1, "O": 2}], "gone": {"H": 10}}, {"k": "gk", "p": [["row", ["t", "new:"], ["pvc", [1000], [1]]]]}]]
-   ],
-   "see": [
-    ["Look at the 2 jumps on the line: 1,000 and 400. Together they make 1,400.", {"k": "own", "marks": [["ring", 196, 6, 106, 36], ["ring", 455, 6, 84, 36]]}],
-    ["Jump 1,000. Only the thousands digit changes. 3,812 + 1,000 = ?", {"k": "own", "marks": [["t", 426, 112, "?", "g", 28]]}],
-    ["3,812 + 1,000 = 4,812. Write 4,812 on the line.", {"k": "own", "marks": [["t", 426, 112, "4,812", "g", 28]]}],
-    ["Now add 400 to 4,812. First jump 200. 4,812 + 200 = ?", [{"k": "own", "h": 130, "marks": [["t", 426, 112, "4,812", "g", 28], ["ring", 455, 6, 84, 36]]}, {"k": "open", "stops": ["4,812", "?", ""], "jumps": [[0, 1, "+ 200"]]}]],
-    ["4,812 + 200 = 5,012.", [{"k": "own", "h": 130, "marks": [["t", 426, 112, "4,812", "g", 28], ["ring", 455, 6, 84, 36]]}, {"k": "open", "stops": ["4,812", "5,012", ""], "jumps": [[0, 1, "+ 200"]]}]],
-    ["Jump 200 more. The 2 jumps of 200 make 400.", [{"k": "own", "h": 130, "marks": [["t", 426, 112, "4,812", "g", 28], ["ring", 455, 6, 84, 36]]}, {"k": "open", "stops": ["4,812", "5,012", "?"], "jumps": [[0, 1, "+ 200"], [1, 2, "+ 200"]]}]],
-    ["So write the last number on the line. Then write the total.", {"k": "own", "marks": [["t", 426, 112, "4,812", "g", 28]]}]
-   ]
-  },
-  "box": ["5,212"]
+  "answer": "3,625 + 400 = 4,025 · 3,625 + 500 = 4,125 · 3,625 + 700 = 4,325. 400, 500, 600, 700, 800 and 900 work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3,625 + ? = ?"]}]], "write": [{"k": "eq", "rows": ["3,625 + ? = ?"]}, {"k": "eq", "rows": ["3,625 + ? = ?"]}, {"k": "eq", "rows": ["3,625 + ? = ?"]}, {"k": "eq", "rows": ["3,625 + 400 = 4,025", "3,625 + 500 = 4,125", "3,625 + 700 = 4,325"]}]}
  },
  "exit-0": {
   "goal": "We find: 3,825 + 400.",
@@ -305,21 +284,21 @@
   "keep": [0, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["6", "9", "5", "1"], ["6", "9", "2", "1"]], {"hl": 2}], ["eq", "5 tens − 2 tens = [?] tens", 34]]}, 1, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["1", "7", "6", "6"], ["1", "7", "0", "6"]], {"hl": 2}], ["eq", "6 tens − 0 tens = [?] tens", 34]]}, {"k": "gk", "p": [["eq", "6,951 − [30] = 6,921", 38], ["eq", "1,706 + [60] = 1,766", 38]]}]
  },
  "youdo-6": {
-  "goal": "We find: 4,958 + 50, and the places that change.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Tens: 5 + 5 = 10 tens.",
-   "Exchange 10 tens for 1 hundred: now 10 hundreds.",
-   "Exchange 10 hundreds for 1 thousand.",
-   "Now 5 thousands, 0 hundreds, 0 tens, 8 ones.",
-   "So 4,958 + 50 = 5,008. Circle thousands, hundreds and tens."
+   "I must take away more than I add.",
+   "5,378 + 60 = 5,438.",
+   "5,438 − 400 = 5,038.",
+   "So + 60 and − 400 end on 5,038, less than 5,378."
   ],
-  "why": "We exchange twice, so the tens, hundreds and thousands all change. The ones stay 8.",
+  "why": "Taking away more than we add makes the number smaller.",
   "say": [
-   "10 tens make 1 hundred.",
-   "10 hundreds make 1 thousand.",
-   "4,958 + 50 = 5,008."
+   "We must take away",
+   "more than we add.",
+   "5,378 +60 −400 = 5,038"
   ],
-  "answer": "4,958 + 50 = 5,008. The thousands, hundreds and tens change."
+  "answer": "5,378 +60 −400 = 5,038 · 5,378 +300 −400 = 5,278 · 5,378 −50 −400 = 4,928. All 3 ways use − 400. The card order can change.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["5,378 ? ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["5,378 ? ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["5,378 ? ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["5,378 ? ? = 5,038"]}], [{"k": "own"}, {"k": "eq", "rows": ["5,378 +60 −400 = 5,038", "5,378 +300 −400 = 5,278", "5,378 −50 −400 = 4,928"]}]]}
  },
  "warm-0": {
   "goal": "We find: 7 × 3 = ?",

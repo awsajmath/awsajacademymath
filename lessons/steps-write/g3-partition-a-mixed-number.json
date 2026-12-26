@@ -716,5 +716,22 @@
    ]
   },
   "fill": ["3"]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Break the 5 wholes into 1 and 4.",
+   "Keep the 2 thirds with the 4.",
+   "1 + 4 and 2 thirds makes 5 and 2 thirds.",
+   "So the parts are 1 and 4 and 2 thirds."
+  ],
+  "why": "The parts change, but the total stays the same.",
+  "say": [
+   "1 and 4 make 5.",
+   "The 2 thirds stay the same.",
+   "5 2/3 = 1 + 4 2/3"
+  ],
+  "answer": "5 2/3 = 1 + 4 2/3 · 5 2/3 = 2 + 3 2/3 · 5 2/3 = 4 + 1 2/3. The whole numbers make 5. There are 4 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["5 2/3 = 1 + 4 ?/3"]}]], "write": [{"k": "eq", "rows": ["5 2/3 = 1 + 4 ?/3"]}, {"k": "eq", "rows": ["5 2/3 = 1 + 4 2/3"]}, {"k": "eq", "rows": ["5 2/3 = 1 + 4 2/3"]}, {"k": "eq", "rows": ["5 2/3 = 1 + 4 2/3", "5 2/3 = 2 + 3 2/3", "5 2/3 = 4 + 1 2/3"]}]}
  }
 }

@@ -174,15 +174,24 @@
   },
   {
    "n": 20,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "Is 28.600 right for 14.3 × 200?",
+   "say": "The digits move left. Count the zeros.",
+   "ask": "How many places do the digits move?",
    "look_for": {
-    "right": "1: 57 · 2: b) 360 (the digits move 2 places to the left) · 3: 86 · 4: 265.3, 607, 382 · 5: Khadija is not correct. 14.3 × 2 = 28.6, and × 100 moves the digits 2 places left: 2,860.",
-    "mistake": "Says yes: thinks adding 2 zeros after the point multiplies by 100."
+    "right": "2.35 × 100 = 235 · 14.62 × 10 = 146.2. Many answers work. Check that the product is between 100 and 500.",
+    "mistake": "Writes extra zeros at the end, like 2.3500."
    }
   },
   {
    "n": 21,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Is 28.600 right for 14.3 × 200?",
+   "look_for": {
+    "right": "1: 57 · 2: b) 360 (the digits move 2 places to the left) · 3: 86 · 4: 265.3, 607, 382 · 5: Khadija is not correct. 14.3 × 2 = 28.6, and × 100 moves the digits 2 places left: 2,860. · 6: 2.35 × 100 = 235 · 14.62 × 10 = 146.2. Many answers work. Check that the product is between 100 and 500.",
+    "mistake": "Says yes: thinks adding 2 zeros after the point multiplies by 100."
+   }
+  },
+  {
+   "n": 22,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 4.7 × 100?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Use the inverse to find each missing number.",
    "ask": "What times 1,000 makes 5,500?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Each × 10 moves the digits 1 place to the left.",
    "ask": "What is 6.058 × 1,000?",
    "look_for": {
@@ -209,12 +218,21 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Check each one.",
    "ask": "What is 0.4 × 100?",
    "look_for": {
     "right": "True. False (0.4 × 100 = 40). True.",
     "mistake": "Says true for 0.4 × 100 = 4: moves the digits only 1 place."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Think where the 5 was before it moved.",
+   "ask": "Where was the 5 before it moved 2 places?",
+   "look_for": {
+    "right": "2.5 × 100 = 250 · 13.58 × 100 = 1,358. The first number must have a 5 in the tenths place.",
+    "mistake": "Puts the 5 in the tens place at the start."
    }
   }
  ]

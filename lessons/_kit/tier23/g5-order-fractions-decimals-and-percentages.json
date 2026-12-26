@@ -25,6 +25,8 @@
   "c1e9350fa2": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "0ad009c21f": "Fewer: check 0.09 > 10% only. Say 0.09 = 9% first.",
   "d16e2e10a8": "Give the first step: 1 fourth = 25% and 0.3 = 30% are written. Student finds the most, then what is left.",
-  "5852b4521e": "Fewer: place 0.1 and 90% only. Say 90% = 0.9 first."
+  "5852b4521e": "Fewer: place 0.1 and 90% only. Say 90% = 0.9 first.",
+  "30f8d1eaa4": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "e2f15d668c": "Do 1 way together. Then the student makes a different one."
  }
 }

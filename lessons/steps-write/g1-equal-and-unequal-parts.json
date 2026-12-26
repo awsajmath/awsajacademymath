@@ -566,5 +566,22 @@
     {"k": "own", "marks": [["ring", 1, 60, 44, 102], ["ring", 161, 60, 44, 102], ["t", 23, 178, "3", "b", 24], ["t", 103, 178, "5", "b", 24], ["t", 183, 178, "3", "b", 24]], "crop": [-10, -6, 226, 206]}
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Draw a line down the middle.",
+   "Draw a line across the middle.",
+   "Draw a line from corner to corner.",
+   "So there are 3 ways to make 2 equal parts."
+  ],
+  "why": "Equal parts are the same size.",
+  "say": [
+   "Go through the middle each time.",
+   "There are 3 ways",
+   "to make 2 equal parts."
+  ],
+  "answer": "There are 3 ways to make 2 equal parts. Across, down, or corner to corner.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["line", 102.0, 4, 102.0, 194, "r"], ["line", 225.0, 99.0, 415.0, 99.0, "r"], ["line", 443.0, 194, 633.0, 4, "r"]]}]}
  }
 }

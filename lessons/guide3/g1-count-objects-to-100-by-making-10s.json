@@ -1,31 +1,266 @@
-{"slug": "g1-count-objects-to-100-by-making-10s",
+{
+ "slug": "g1-count-objects-to-100-by-making-10s",
  "slides": [
-  {"n": 1, "say": "Today we count objects by making groups of 10.", "ask": "How many is 3 groups of 10?", "look_for": {"right": "30. We count 10, 20, 30.", "mistake": "Says 3, counting the groups as ones."}},
-  {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "What goes with 6 to make 10?", "look_for": {"right": "1: 14 · 2: 40 · 3: 4 · 4: 13", "mistake": "Box 1: writes 104, putting 10 and 4 side by side."}},
-  {"n": 3, "say": "Let's check each box together.", "ask": "How many is a full ten frame and 3?", "look_for": {"right": "1: 14 · 2: 40 · 3: 4 · 4: 13", "mistake": "Box 2: writes 31 after 30, counting in 1s."}},
-  {"n": 4, "say": "Look at our path: today we count objects by making groups of 10.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to read, write and make numbers to 20.", "mistake": "Names today’s lesson, not last lesson."}},
-  {"n": 5, "say": "Show me what you already know about tens.", "ask": "What comes after 40 in 10s?", "look_for": {"right": "5: 50 · 6: 14 · 7: 30", "mistake": "7: writes 3 for 3 tens."}},
-  {"n": 6, "say": "Check off each answer that matches.", "ask": "How many is 3 tens?", "look_for": {"right": "5: 50 · 6: 14 · 7: 30", "mistake": "6: writes 4, forgetting the full ten frame."}},
-  {"n": 7, "say": "Count the groups in tens, then count on the ones.", "ask": "How many straws are in the picture?", "look_for": {"right": "43. 4 groups of 10 and 3 more.", "mistake": "Writes 7, adding 4 and 3."}},
-  {"n": 8, "say": "Count the groups of 10 first.", "ask": "How many groups of 10 are there?", "look_for": {"right": "3 groups of 10 and 6 more. 36.", "mistake": "Counts every straw in 1s and loses count."}},
-  {"n": 9, "say": "Circle groups of 10, then count.", "ask": "How many are left over?", "look_for": {"right": "2 groups of 10 and 3 more. 23.", "mistake": "Circles groups that do not have 10."}},
-  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What is 4 groups of 10 and 7 more?", "look_for": {"right": "Jassim: 47", "mistake": "Noor: swaps the tens and the ones."}},
-  {"n": 11, "say": "Count the groups in tens.", "ask": "How many groups of 10 are there?", "look_for": {"right": "4 groups of 10 and 5 more. 45.", "mistake": "Writes 9, adding 4 and 5."}},
-  {"n": 12, "say": "Check if the last row is full.", "ask": "How many full rows of 10 are there?", "look_for": {"right": "48", "mistake": "Counts the last row as 10."}},
-  {"n": 13, "say": "Count the bundles first, then the single straws.", "ask": "How many groups of 10 are there?", "look_for": {"right": "No. 4 groups of 10 is 40, and 2 more: 42.", "mistake": "Agrees with Luay, swapping tens and ones."}},
-  {"n": 14, "say": "Count the bundles first.", "ask": "How many straws are in each bundle?", "look_for": {"right": "2 groups of 10 and 7 more. 27.", "mistake": "Writes 9."}},
-  {"n": 15, "say": "Count the bundles first.", "ask": "How many bundles of 10 are there?", "look_for": {"right": "6 groups of 10 and 1 more. 61.", "mistake": "Writes 7."}},
-  {"n": 16, "say": "Count the loops in tens.", "ask": "How many loops of 10 are there?", "look_for": {"right": "5 groups of 10 and 1 more. 51.", "mistake": "Writes 6."}},
-  {"n": 17, "say": "Mark your own work with a colored pen.", "ask": "How many is 6 groups of 10 and 1 more?", "look_for": {"right": "1: 2 groups of 10 and 7 more. 27. · 2: 6 groups of 10 and 1 more. 61. · 3: 5 groups of 10 and 1 more. 51.", "mistake": "Writes 16 for 6 groups of 10 and 1."}},
-  {"n": 18, "say": "Show me what you learned today on your own.", "ask": "How many groups of 10 are there?", "look_for": {"right": "5 groups of 10 and 4 more. 54.", "mistake": "Writes 45, swapping tens and ones."}},
-  {"n": 19, "say": "Check if the last row is full.", "ask": "How many full rows of 10 are there?", "look_for": {"right": "35", "mistake": "Counts the last row as a full 10."}},
-  {"n": 20, "say": "Each group has exactly 10.", "ask": "How many are left over?", "look_for": {"right": "3 groups of 10 and 2 more. 32.", "mistake": "Circles groups of 9 or 11."}},
-  {"n": 21, "say": "1 bag is a group of 10.", "ask": "How many is 6 bags of 10?", "look_for": {"right": "6 groups of 10 and 4 more. 64 dates.", "mistake": "Writes 10, adding 6 and 4."}},
-  {"n": 22, "say": "Check if the last row is full.", "ask": "How many full rows are there?", "look_for": {"right": "46", "mistake": "Counts the last row as a full 10."}},
-  {"n": 23, "say": "Count the bundles first, then the single straws.", "ask": "How many groups of 10 are there?", "look_for": {"right": "No. 3 groups of 10 is 30, and 7 more: 37.", "mistake": "Agrees with Dana, mixing up tens and ones."}},
-  {"n": 24, "say": "Check if the last row is full.", "ask": "How many full rows of 10 are there?", "look_for": {"right": "56", "mistake": "Counts the last row as 10."}},
-  {"n": 25, "say": "Count the groups in tens.", "ask": "How many groups of 10 are there?", "look_for": {"right": "5 groups of 10 and 8 more. 58.", "mistake": "Writes 13, adding 5 and 8."}},
-  {"n": 26, "say": "Let's count Ali's groups of 10.", "ask": "How many groups of 10 does Ali have now?", "look_for": {"right": "No. 10 more is 1 more group of 10. 10 groups of 10 is 100.", "mistake": "Agrees with Ali that it is 910."}},
-  {"n": 27, "say": "Count in tens.", "ask": "How many is 8 groups of 10?", "look_for": {"right": "True. False: 8 groups of 10 is 80.", "mistake": "Says True for 8 groups of 10 is 18."}},
-  {"n": 28, "say": "Count the tens first, then the ones.", "ask": "How many tens are there?", "look_for": {"right": "b) 67", "mistake": "Circles 76 or 607, mixing up tens and ones."}}
- ]}
+  {
+   "n": 1,
+   "say": "Today we count objects by making groups of 10.",
+   "ask": "How many is 3 groups of 10?",
+   "look_for": {
+    "right": "30. We count 10, 20, 30.",
+    "mistake": "Says 3, counting the groups as ones."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own, then we check.",
+   "ask": "What goes with 6 to make 10?",
+   "look_for": {
+    "right": "1: 14 · 2: 40 · 3: 4 · 4: 13",
+    "mistake": "Box 1: writes 104, putting 10 and 4 side by side."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each box together.",
+   "ask": "How many is a full ten frame and 3?",
+   "look_for": {
+    "right": "1: 14 · 2: 40 · 3: 4 · 4: 13",
+    "mistake": "Box 2: writes 31 after 30, counting in 1s."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Look at our path: today we count objects by making groups of 10.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to read, write and make numbers to 20.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Show me what you already know about tens.",
+   "ask": "What comes after 40 in 10s?",
+   "look_for": {
+    "right": "5: 50 · 6: 14 · 7: 30",
+    "mistake": "7: writes 3 for 3 tens."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Check off each answer that matches.",
+   "ask": "How many is 3 tens?",
+   "look_for": {
+    "right": "5: 50 · 6: 14 · 7: 30",
+    "mistake": "6: writes 4, forgetting the full ten frame."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count the groups in tens, then count on the ones.",
+   "ask": "How many straws are in the picture?",
+   "look_for": {
+    "right": "43. 4 groups of 10 and 3 more.",
+    "mistake": "Writes 7, adding 4 and 3."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Count the groups of 10 first.",
+   "ask": "How many groups of 10 are there?",
+   "look_for": {
+    "right": "3 groups of 10 and 6 more. 36.",
+    "mistake": "Counts every straw in 1s and loses count."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Circle groups of 10, then count.",
+   "ask": "How many are left over?",
+   "look_for": {
+    "right": "2 groups of 10 and 3 more. 23.",
+    "mistake": "Circles groups that do not have 10."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Talk to your partner about who is right and why.",
+   "ask": "What is 4 groups of 10 and 7 more?",
+   "look_for": {
+    "right": "Jassim: 47",
+    "mistake": "Noor: swaps the tens and the ones."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Count the groups in tens.",
+   "ask": "How many groups of 10 are there?",
+   "look_for": {
+    "right": "4 groups of 10 and 5 more. 45.",
+    "mistake": "Writes 9, adding 4 and 5."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Check if the last row is full.",
+   "ask": "How many full rows of 10 are there?",
+   "look_for": {
+    "right": "48",
+    "mistake": "Counts the last row as 10."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Count the bundles first, then the single straws.",
+   "ask": "How many groups of 10 are there?",
+   "look_for": {
+    "right": "No. 4 groups of 10 is 40, and 2 more: 42.",
+    "mistake": "Agrees with Luay, swapping tens and ones."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Count the bundles first.",
+   "ask": "How many straws are in each bundle?",
+   "look_for": {
+    "right": "2 groups of 10 and 7 more. 27.",
+    "mistake": "Writes 9."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Count the bundles first.",
+   "ask": "How many bundles of 10 are there?",
+   "look_for": {
+    "right": "6 groups of 10 and 1 more. 61.",
+    "mistake": "Writes 7."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Count the loops in tens.",
+   "ask": "How many loops of 10 are there?",
+   "look_for": {
+    "right": "5 groups of 10 and 1 more. 51.",
+    "mistake": "Writes 6."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Draw a bag for 10. Draw dots for more.",
+   "ask": "How many groups of 10 do you have?",
+   "look_for": {
+    "right": "3 groups of 10 and 4 more. The number is 34. Check: fewer than 10 are left. Count the groups first.",
+    "mistake": "Counts a bag as 1, not as 10: 7."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "How many is 6 groups of 10 and 1 more?",
+   "look_for": {
+    "right": "1: 2 groups of 10 and 7 more. 27. · 2: 6 groups of 10 and 1 more. 61. · 3: 5 groups of 10 and 1 more. 51. · 4: 3 groups of 10 and 4 more. The number is 34. Check: fewer than 10 are left. Count the groups first.",
+    "mistake": "Writes 16 for 6 groups of 10 and 1."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Show me what you learned today on your own.",
+   "ask": "How many groups of 10 are there?",
+   "look_for": {
+    "right": "5 groups of 10 and 4 more. 54.",
+    "mistake": "Writes 45, swapping tens and ones."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Check if the last row is full.",
+   "ask": "How many full rows of 10 are there?",
+   "look_for": {
+    "right": "35",
+    "mistake": "Counts the last row as a full 10."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Each group has exactly 10.",
+   "ask": "How many are left over?",
+   "look_for": {
+    "right": "3 groups of 10 and 2 more. 32.",
+    "mistake": "Circles groups of 9 or 11."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Pick the groups of 10 first.",
+   "ask": "How many groups of 10 make 60?",
+   "look_for": {
+    "right": "6 groups of 10 and 8 more is 68 · 8 groups of 10 and 4 more is 84. 64 and 86 also work. 46 and 48 are too small.",
+    "mistake": "Puts 4 for the groups of 10. That is only 40."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Check if the last row is full.",
+   "ask": "How many full rows are there?",
+   "look_for": {
+    "right": "46",
+    "mistake": "Counts the last row as a full 10."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Count the bundles first, then the single straws.",
+   "ask": "How many groups of 10 are there?",
+   "look_for": {
+    "right": "No. 3 groups of 10 is 30, and 7 more: 37.",
+    "mistake": "Agrees with Dana, mixing up tens and ones."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Check if the last row is full.",
+   "ask": "How many full rows of 10 are there?",
+   "look_for": {
+    "right": "56",
+    "mistake": "Counts the last row as 10."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Count the groups in tens.",
+   "ask": "How many groups of 10 are there?",
+   "look_for": {
+    "right": "5 groups of 10 and 8 more. 58.",
+    "mistake": "Writes 13, adding 5 and 8."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Let's count Ali's groups of 10.",
+   "ask": "How many groups of 10 does Ali have now?",
+   "look_for": {
+    "right": "No. 10 more is 1 more group of 10. 10 groups of 10 is 100.",
+    "mistake": "Agrees with Ali that it is 910."
+   }
+  },
+  {
+   "n": 28,
+   "say": "Count in tens.",
+   "ask": "How many is 8 groups of 10?",
+   "look_for": {
+    "right": "True. False: 8 groups of 10 is 80.",
+    "mistake": "Says True for 8 groups of 10 is 18."
+   }
+  },
+  {
+   "n": 29,
+   "say": "Count the tens first, then the ones.",
+   "ask": "How many tens are there?",
+   "look_for": {
+    "right": "b) 67",
+    "mistake": "Circles 76 or 607, mixing up tens and ones."
+   }
+  }
+ ]
+}

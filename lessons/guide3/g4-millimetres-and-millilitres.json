@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Change 2 L to 2,000 mL, then take away the 3 glasses.",
-   "ask": "How much juice is left in the pitcher?",
+   "say": "Change liters to milliliters first.",
+   "ask": "How many mL are in 2 L?",
    "look_for": {
-    "right": "900 mL; 1,100 mL left",
-    "mistake": "Takes 900 from 2: does not change 2 L into 2,000 mL first."
+    "right": "2,000 mL + 1,250 mL = 3,250 mL · 2,000 mL + 750 mL = 2,750 mL. Only 2 ways. 2 L and 500 mL is exactly 2,500.",
+    "mistake": "Adds 2 and 750 without converting."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 8,000 mL · 2: 3 m · 3: False, True, True · 4: 900 mL; 1,100 mL",
+    "right": "1: 8,000 mL · 2: 3 m · 3: False, True, True · 4: 2,000 mL + 1,250 mL = 3,250 mL · 2,000 mL + 750 mL = 2,750 mL. Only 2 ways. 2 L and 500 mL is exactly 2,500.",
     "mistake": "Writes 800 mL for 8 L: multiplies by 100, not 1,000."
    }
   },
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "4.5 m. 4,500 ÷ 1,000 = 4.5, not 45.",
     "mistake": "Agrees with Dalal: divides by 100."
+   }
+  },
+  {
+   "n": 25,
+   "say": "1 m is 1,000 mm.",
+   "ask": "How many mm are in 3 m?",
+   "look_for": {
+    "right": "3.5 m = 3,500 mm · 3.2 m = 3,200 mm · 3.9 m = 3,900 mm. Any length between 3,000 mm and 4,000 mm.",
+    "mistake": "Multiplies by 100, not by 1,000."
    }
   }
  ]

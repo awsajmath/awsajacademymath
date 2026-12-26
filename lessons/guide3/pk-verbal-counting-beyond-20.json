@@ -16,9 +16,10 @@
   {"n": 14, "say": "Count back from 25.", "ask": "What comes before 21?", "look_for": {"right": "25, 24, 23, 22, 21, 20", "mistake": "Counts forward: 25, 26, 27."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What number comes after 20?", "look_for": {"right": "22", "mistake": "Starts again from 1 after 20."}},
   {"n": 16, "say": "Say the numbers on the track.", "ask": "What comes after 26?", "look_for": {"right": "27.", "mistake": "Circles 72: swaps the digits."}},
-  {"n": 17, "say": "Let's check our answers.", "ask": "What comes after 26?", "look_for": {"right": "1: 22 · 2: 27", "mistake": "Circles 25: that comes before 26."}},
-  {"n": 18, "say": "Start at 18 and count on.", "ask": "What comes after 24?", "look_for": {"right": "25. Then count on from 18 to 25.", "mistake": "Circles 52: swaps the digits."}},
-  {"n": 19, "say": "Count the starfish, row by row.", "ask": "How many starfish?", "look_for": {"right": "24 (in the middle).", "mistake": "Circles 42: swaps the digits."}},
-  {"n": 20, "say": "Now try this one on your own.", "ask": "What number comes after 20?", "look_for": {"right": "25", "mistake": "Starts again from 1 after 20."}},
-  {"n": 21, "say": "Count along the track to the gap.", "ask": "What is the missing number?", "look_for": {"right": "25 (on the right).", "mistake": "Circles 52: swaps the digits."}}
+  {"n": 17, "say": "There are 20 fish. Count on.", "ask": "What comes after 20?", "look_for": {"right": "23 fish. 21, 22, 24 and 25 also work.", "mistake": "Starts from 1 again for the new fish."}},
+  {"n": 18, "say": "Let's check our answers.", "ask": "What comes after 26?", "look_for": {"right": "1: 22 · 2: 27 · 3: 23 fish. 21, 22, 24 and 25 also work.", "mistake": "Circles 25: that comes before 26."}},
+  {"n": 19, "say": "Start at 18 and count on.", "ask": "What comes after 24?", "look_for": {"right": "25. Then count on from 18 to 25.", "mistake": "Circles 52: swaps the digits."}},
+  {"n": 20, "say": "Count the starfish, row by row.", "ask": "How many starfish?", "look_for": {"right": "24 (in the middle).", "mistake": "Circles 42: swaps the digits."}},
+  {"n": 21, "say": "Now try this one on your own.", "ask": "What number comes after 20?", "look_for": {"right": "25", "mistake": "Starts again from 1 after 20."}},
+  {"n": 22, "say": "Pick a card. Say what comes next.", "ask": "What comes after 24?", "look_for": {"right": "22, 23, 24 · 23, 24, 25. There are 2 ways. Card 52 does not fit.", "mistake": "Uses 52, not 25."}}
  ]}

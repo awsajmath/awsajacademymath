@@ -226,25 +226,22 @@
   "seePics": [-1, -1, [{"k": "own", "marks": [["t", 176.4, 60.5, "1", "k", 32], ["t", 222.4, 93.9, "2", "k", 32], ["t", 240.0, 148.0, "3", "k", 32], ["t", 222.4, 202.1, "4", "k", 32], ["t", 176.4, 235.5, "5", "k", 32]]}, {"k": "eq", "rows": ["? parts of 10"]}], [{"k": "own", "marks": [["t", 176.4, 60.5, "1", "k", 32], ["t", 222.4, 93.9, "2", "k", 32], ["t", 240.0, 148.0, "3", "k", 32], ["t", 222.4, 202.1, "4", "k", 32], ["t", 176.4, 235.5, "5", "k", 32]]}, {"k": "eq", "rows": ["? parts of 10", "÷ top and bottom"]}], {"k": "eq", "rows": ["fewer than 3 TVs: ?"]}]
  },
  "youdo-7": {
-  "goal": "We find: how many yellow counters there are.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Read the story two times.",
-   "Circle 30 red counters.",
-   "The circle has 6 equal parts. Red is 2 parts: 30 counters.",
-   "Find 1 part: 30 ÷ 2 = 15.",
-   "Every part is worth the same. Yellow is 3 parts: 3 × 15.",
-   "So 3 × 15 = 45. There are 45 yellow counters."
+   "48 ÷ 8 = 6, so 1 part is 6 children.",
+   "1 part is 6. This is too few.",
+   "2, 3, 4, 5 and 6 parts are 12, 18, 24, 30 and 36.",
+   "So apple can be 12, 18, 24, 30 or 36 children."
   ],
-  "why": "Red tells us 2 parts, so we find 1 part, then 3 parts.",
+  "why": "Equal parts show equal numbers of children.",
   "say": [
-   "2 parts are 30.",
-   "1 part is 15.",
-   "3 × 15 = 45."
+   "Find how many children",
+   "are in 1 part.",
+   "Apple can be 12, 18,",
+   "24, 30 or 36 children."
   ],
-  "answer": "Yellow: 45 counters (1 part = 15)",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
-  "keep": [-1, {"k": "story", "nums": ["30 red"], "q": "How many yellow counters are there?"}, 2, [{"k": "pie", "pies": [{"parts": [[1, "15", "r"], [1, "15", "r"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"]]}]}, {"k": "eq", "rows": ["30 ÷ 2 = 15"]}], [{"k": "pie", "pies": [{"parts": [[1, "15", "r"], [1, "15", "r"], [1, "", "b"], [1, "15", "y"], [1, "15", "y"], [1, "15", "y"]]}]}, {"k": "eq", "rows": ["3 × 15 = ?"]}], [{"k": "pie", "pies": [{"parts": [[1, "15", "r"], [1, "15", "r"], [1, "", "b"], [1, "15", "y"], [1, "15", "y"], [1, "15", "y"]]}]}, {"k": "eq", "rows": ["3 × 15 = 45"]}]],
-  "seePics": [-1, {"k": "story", "nums": ["30 red"], "q": "How many yellow counters are there?"}, -1, [{"k": "pie", "pies": [{"parts": [[1, "?", "r"], [1, "?", "r"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"]]}]}, {"k": "eq", "rows": ["30 ÷ 2 = ?"]}], -1, [{"k": "pie", "pies": [{"parts": [[1, "15", "r"], [1, "15", "r"], [1, "", "b"], [1, "15", "y"], [1, "15", "y"], [1, "15", "y"]]}]}, {"k": "eq", "rows": ["3 × 15 = ?"]}], {"k": "eq", "rows": ["yellow: ?"]}]
+  "answer": "12, 18, 24, 30 or 36 children: 2 to 6 parts.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? children chose apple."]}]], "write": [{"k": "eq", "rows": ["? children chose apple."]}, {"k": "eq", "rows": ["? children chose apple."]}, {"k": "eq", "rows": ["? children chose apple."]}, {"k": "eq", "rows": ["? children chose apple."]}]}
  },
  "warm-2": {
   "goal": "We find: the missing angle on a straight line.",
@@ -537,5 +534,22 @@
     ["So read each sentence again. Circle all the true sentences.", [{"k": "own", "marks": [], "h": 150}, {"k": "cards", "items": ["a) 20 children walk.", "b) 10 children come by bus.", "c) More come by car than by bike.", "d) Half the children walk."], "w": 1}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "The pie has 8 equal parts.",
+   "Red is less than 4 parts. Color 3 parts red.",
+   "Blue is more than 2 parts. Color 4 parts blue.",
+   "So 1 part is left for green."
+  ],
+  "why": "A half of 8 is 4, and a fourth of 8 is 2.",
+  "say": [
+   "The pie has 8 equal parts.",
+   "A half is 4 parts.",
+   "1 part is left for green."
+  ],
+  "answer": "1 part is left for green. Red is 1, 2 or 3 parts. Blue is 3 or more.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M320 144L320 6A138 138 0 0 1 417.58 46.42z", "r"], ["paint", "M320 144L417.58 46.42A138 138 0 0 1 458 144z", "r"], ["paint", "M320 144L458 144A138 138 0 0 1 417.58 241.58z", "r"], ["paint", "M320 144L417.58 241.58A138 138 0 0 1 320 282z", "b"], ["paint", "M320 144L320 282A138 138 0 0 1 222.42 241.58z", "b"], ["paint", "M320 144L222.42 241.58A138 138 0 0 1 182 144z", "b"], ["paint", "M320 144L182 144A138 138 0 0 1 222.42 46.42z", "b"], ["paint", "M320 144L222.42 46.42A138 138 0 0 1 320 6z", "g"]]}]}
  }
 }

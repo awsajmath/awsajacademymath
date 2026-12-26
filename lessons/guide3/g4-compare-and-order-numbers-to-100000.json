@@ -165,15 +165,24 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Look at the ten thousands. Then the thousands.",
+   "ask": "Which digit must be in the ten thousands place?",
    "look_for": {
-    "right": "1: < · 2: < · 3: 6,241, 62,401, 62,410, 64,210",
-    "mistake": "Writes > for problem 1: compares the ones, 2 and 1, first."
+    "right": "50,000 < 52,068 < 56,000 · 50,000 < 50,268 < 56,000 · 50,000 < 52,860 < 56,000. Start with 50 or 52. There are 12 ways.",
+    "mistake": "Starts with 56, which is too big."
    }
   },
   {
    "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: < · 2: < · 3: 6,241, 62,401, 62,410, 64,210 · 4: 50,000 < 52,068 < 56,000 · 50,000 < 50,268 < 56,000 · 50,000 < 52,860 < 56,000. Start with 50 or 52. There are 12 ways.",
+    "mistake": "Writes > for problem 1: compares the ones, 2 and 1, first."
+   }
+  },
+  {
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "Which sign goes between 418,532 and 418,352?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Line up the ones and count the digits.",
    "ask": "Is 8,612 greater than 27,430?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Numbers get greater to the right on the number line.",
    "ask": "Which number is greater?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Compare from the left: the thousands are the first digits that differ.",
    "ask": "Which is greater, 726,189 or 725,189?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Find the value of each side first.",
    "ask": "Which sign goes between 4,000 + 10,000 and 13,000?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "There may be more than 1 answer.",
    "ask": "Which numbers are greater than 50,500?",
    "look_for": {
@@ -227,7 +236,7 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "The hundreds column decides.",
    "ask": "Which digits make it true?",
    "look_for": {
@@ -236,7 +245,7 @@
    }
   },
   {
-   "n": 27,
+   "n": 28,
    "say": "Find the first column that is different.",
    "ask": "Is 32,011 greater than 31,520?",
    "look_for": {

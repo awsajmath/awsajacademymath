@@ -338,20 +338,21 @@
   }
  },
  "youdo-7": {
-  "goal": "We decide: the name of a shape with 4 sides, 4 right angles and sides not all equal.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "4 right angles: a square or a rectangle.",
-   "A rhombus does not need right angles. Cross it out.",
-   "A square has all sides equal. Cross it out.",
-   "So circle b) rectangle."
+   "Think of the shapes with 4 sides.",
+   "A rectangle has 2 pairs of parallel sides.",
+   "A rhombus and a parallelogram have 2 pairs too.",
+   "So I could be any of these shapes."
   ],
-  "why": "It has 4 right angles but its sides are not all equal, so it is a rectangle.",
+  "why": "Different shapes can fit the same clue.",
   "say": [
-   "4 right angles,",
-   "sides not all equal.",
-   "I circle b, rectangle."
+   "Opposite sides are parallel",
+   "in all of these shapes.",
+   "I could be a parallelogram."
   ],
-  "answer": "The shape is a rectangle."
+  "answer": "I could be a parallelogram · I could be a rectangle · I could be a rhombus. Also a square. Not a trapezoid.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["I could be a ?."]}]], "write": [{"k": "eq", "rows": ["I could be a ?."]}, {"k": "eq", "rows": ["I could be a ?."]}, {"k": "eq", "rows": ["I could be a parallelogram."]}, {"k": "eq", "rows": ["I could be a parallelogram.", "I could be a rectangle.", "I could be a rhombus."]}]}
  },
  "warm-0": {
   "goal": "We find: 9 × 4 = ?",

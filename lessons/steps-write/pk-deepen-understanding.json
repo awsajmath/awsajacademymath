@@ -393,27 +393,36 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: how many fish there are in all.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Count the fish on the left. How many?",
-   "4 here. Count on. How many in all?",
-   "So there are 7 fish in all. Circle 7."
+   "A cat has 4 legs. Draw 1 cat.",
+   "A bird has 2 legs.",
+   "Draw 2 birds. Count the legs: 4.",
+   "So 1 cat works, and 2 birds work."
   ],
-  "why": "We count both groups. The last number tells how many.",
+  "why": "Different animals can have the same number of legs.",
   "say": [
-   "4 here and 3 there.",
-   "7 in all."
+   "You can draw 1 animal or more.",
+   "1 cat works, and 2 birds work."
   ],
-  "answer": "There are 7 fish in all.",
-  "pic": {
-   "fp": "11cljg",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, 8, 358, 232], "marks": [["t", 57, 79, "1", "k", 26], ["t", 110, 79, "2", "k", 26], ["t", 57, 120, "3", "k", 26], ["t", 110, 120, "? ", "o", 34]]},
-    {"k": "own", "crop": [-4, 8, 358, 232], "marks": [["t", 57, 79, "1", "k", 26], ["t", 110, 79, "2", "k", 26], ["t", 57, 120, "3", "k", 26], ["t", 110, 120, "4", "k", 26], ["t", 247, 79, "5", "k", 26], ["t", 300, 79, "6", "k", 26], ["t", 247, 120, "? ", "o", 34]]},
-    {"k": "own", "crop": [-4, 8, 358, 232], "marks": [["t", 57, 79, "1", "k", 26], ["t", 110, 79, "2", "k", 26], ["t", 57, 120, "3", "k", 26], ["t", 110, 120, "4", "k", 26], ["t", 247, 79, "5", "k", 26], ["t", 300, 79, "6", "k", 26], ["t", 247, 120, "7", "b", 34], ["path", "M151 150h48a14 14 0 0 1 14 14v60a14 14 0 0 1 -14 14h-48a14 14 0 0 1 -14 -14v-60a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "2 children, or 1 child and 1 bird, also work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M83.8 142h15.4v74.8h-15.4z", "o"], ["paint", "M110.2 142h15.4v74.8h-15.4z", "o"], ["paint", "M180.6 142h15.4v74.8h-15.4z", "o"], ["paint", "M207 142h15.4v74.8h-15.4z", "o"], ["paint", "M83.8 120Q39.8 98 61.8 40.8L75 45.2Q66.2 89.2 97 106.8z", "o"], ["paint", "M72.8 128.8a79.2 37.4 0 1 1 158.4 0a79.2 37.4 0 1 1 -158.4 0z", "o"], ["paint", "M193.8 76L196 23.2L226.8 49.6z", "o"], ["paint", "M235.6 49.6L266.4 23.2L268.6 76z", "o"], ["paint", "M189.4 89.2a41.8 41.8 0 1 1 83.6 0a41.8 41.8 0 1 1 -83.6 0z", "o"], ["path", "M215.8 82.6h.1", "k"], ["path", "M246.6 82.6h.1", "k"], ["line", 386.84, 141.5, 386.84, 175.51999999999998, "o"], ["line", 414.56, 141.5, 414.56, 175.51999999999998, "o"], ["paint", "M449.84 69.68L472.52 82.28L449.84 91.1z", "o"], ["paint", "M354.08 112.52a45.36 30.24 0 1 1 90.72 0a45.36 30.24 0 1 1 -90.72 0z", "b"], ["paint", "M408.26 79.76a23.94 23.94 0 1 1 47.88 0a23.94 23.94 0 1 1 -47.88 0z", "b"], ["path", "M438.5 74.72h.1", "k"], ["line", 532.84, 141.5, 532.84, 175.51999999999998, "o"], ["line", 560.56, 141.5, 560.56, 175.51999999999998, "o"], ["paint", "M595.84 69.68L618.52 82.28L595.84 91.1z", "o"], ["paint", "M500.08 112.52a45.36 30.24 0 1 1 90.72 0a45.36 30.24 0 1 1 -90.72 0z", "b"], ["paint", "M554.26 79.76a23.94 23.94 0 1 1 47.88 0a23.94 23.94 0 1 1 -47.88 0z", "b"], ["path", "M584.5 74.72h.1", "k"]]}]}
+ },
+ "youdo-4": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Count the marbles in this boat: 4.",
+   "Draw a boat that is wider.",
+   "Draw 7 marbles in it. Count them.",
+   "So my boat holds more marbles."
+  ],
+  "why": "A bigger boat can hold more.",
+  "say": [
+   "This boat holds 4.",
+   "Your boat holds more.",
+   "My boat holds more marbles."
+  ],
+  "answer": "My boat holds more marbles. 5, 6, 7 or more marbles work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M255 42L625 42L585 158L295 158z", "r"], ["paint", "M313 134a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z", "r"], ["paint", "M350 134a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z", "b"], ["paint", "M387 134a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z", "g"], ["paint", "M424 134a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z", "y"], ["paint", "M461 134a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z", "o"], ["paint", "M498 134a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z", "p"], ["paint", "M535 134a16 16 0 1 0 32 0a16 16 0 1 0 -32 0z", "r"]]}]}
  }
 }

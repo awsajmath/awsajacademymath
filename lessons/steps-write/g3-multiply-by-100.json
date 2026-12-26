@@ -59,7 +59,50 @@
    "4 × 100 = 400."
   ],
   "answer": "4 × 100 = 400.",
-  "keep": [0, {"k": "eq", "rows": ["100 + 100 + 100 + 100", "4 × 100 = ?"]}, {"k": "gk", "p": [["trk", ["100", "200", "300", "?"], {"j": "+100"}]]}, {"k": "gk", "p": [["trk", ["100", "200", "300", "400"], {"j": "+100"}]]}]
+  "keep": [
+   0,
+   {
+    "k": "eq",
+    "rows": [
+     "100 + 100 + 100 + 100",
+     "4 × 100 = ?"
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       "100",
+       "200",
+       "300",
+       "?"
+      ],
+      {
+       "j": "+100"
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "trk",
+      [
+       "100",
+       "200",
+       "300",
+       "400"
+      ],
+      {
+       "j": "+100"
+      }
+     ]
+    ]
+   }
+  ]
  },
  "ido-1": {
   "goal": "We find: 14 × 100.",
@@ -125,9 +168,203 @@
    "200, 800."
   ],
   "answer": "2 × 100 = 200 and 8 × 100 = 800.",
-  "keep": [{"k": "pv", "cols": "H T O", "rows": [["", "2"], ["× 100", "200"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "8"], ["× 100", "800"]], "move": [0, 1]}, {"k": "eq", "rows": ["2 × 100 = [200]", "8 × 100 = [800]"]}],
-  "seePics": [{"k": "pv", "cols": "H T O", "rows": [["", "2"], ["× 100", ""]]}, {"k": "pv", "cols": "H T O", "rows": [["", "2"], ["× 100", "?__"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "2"], ["× 100", "2__"]]}, {"k": "pv", "cols": "H T O", "rows": [["", "2"], ["× 100", "2??"]]}, {"k": "pv", "cols": "H T O", "rows": [["", "8"], ["× 100", "?__"]], "move": [0, 1]}],
-  "makePics": [{"k": "pv", "cols": "H T O", "cnt": [{"O": 2}, {}]}, {"k": "pv", "cols": "H T O", "cnt": [{"O": 2}, {"H": 1}], "gone": {"O": 1}}, {"k": "pv", "cols": "H T O", "cnt": [{"O": 2}, {"H": 2}], "gone": {"O": 2}, "hl": ["H"]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 2}], "rows": ["???"]}, {"k": "pv", "cols": "H T O", "cnt": [{"O": 8}, {"H": 8}], "gone": {"O": 8}}]
+  "keep": [
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     [
+      "",
+      "2"
+     ],
+     [
+      "× 100",
+      "200"
+     ]
+    ],
+    "move": [
+     0,
+     1
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     [
+      "",
+      "8"
+     ],
+     [
+      "× 100",
+      "800"
+     ]
+    ],
+    "move": [
+     0,
+     1
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "2 × 100 = [200]",
+     "8 × 100 = [800]"
+    ]
+   }
+  ],
+  "seePics": [
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     [
+      "",
+      "2"
+     ],
+     [
+      "× 100",
+      ""
+     ]
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     [
+      "",
+      "2"
+     ],
+     [
+      "× 100",
+      "?__"
+     ]
+    ],
+    "move": [
+     0,
+     1
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     [
+      "",
+      "2"
+     ],
+     [
+      "× 100",
+      "2__"
+     ]
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     [
+      "",
+      "2"
+     ],
+     [
+      "× 100",
+      "2??"
+     ]
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     [
+      "",
+      "8"
+     ],
+     [
+      "× 100",
+      "?__"
+     ]
+    ],
+    "move": [
+     0,
+     1
+    ]
+   }
+  ],
+  "makePics": [
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "cnt": [
+     {
+      "O": 2
+     },
+     {}
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "cnt": [
+     {
+      "O": 2
+     },
+     {
+      "H": 1
+     }
+    ],
+    "gone": {
+     "O": 1
+    }
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "cnt": [
+     {
+      "O": 2
+     },
+     {
+      "H": 2
+     }
+    ],
+    "gone": {
+     "O": 2
+    },
+    "hl": [
+     "H"
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "cnt": [
+     {
+      "H": 2
+     }
+    ],
+    "rows": [
+     "???"
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "cnt": [
+     {
+      "O": 8
+     },
+     {
+      "H": 8
+     }
+    ],
+    "gone": {
+     "O": 8
+    }
+   }
+  ]
  },
  "exit-0": {
   "goal": "We find: 27 × 100.",
@@ -145,7 +382,69 @@
    "27 × 100 = 2,700."
   ],
   "answer": "27 × 100 = 2,700.",
-  "keep": [{"k": "pv", "cols": "Th H T O", "rows": ["27", ""], "same": true}, {"k": "pv", "cols": "Th H T O", "rows": ["27", "????"], "move": [0, 1], "same": true}, {"k": "pv", "cols": "Th H T O", "rows": ["27", "27__"], "move": [0, 1], "same": true}, {"k": "pv", "cols": "Th H T O", "rows": ["27", "27??"], "hl": ["T", "O"], "same": true}, {"k": "pv", "cols": "Th H T O", "rows": ["27", "2,700"], "move": [0, 1], "same": true}]
+  "keep": [
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "rows": [
+     "27",
+     ""
+    ],
+    "same": true
+   },
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "rows": [
+     "27",
+     "????"
+    ],
+    "move": [
+     0,
+     1
+    ],
+    "same": true
+   },
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "rows": [
+     "27",
+     "27__"
+    ],
+    "move": [
+     0,
+     1
+    ],
+    "same": true
+   },
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "rows": [
+     "27",
+     "27??"
+    ],
+    "hl": [
+     "T",
+     "O"
+    ],
+    "same": true
+   },
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "rows": [
+     "27",
+     "2,700"
+    ],
+    "move": [
+     0,
+     1
+    ],
+    "same": true
+   }
+  ]
  },
  "youdo-1": {
   "goal": "We find: 32 × 100.",
@@ -178,9 +477,206 @@
    "900, 1,200."
   ],
   "answer": "9 × 100 = 900 and 12 × 100 = 1,200.",
-  "keep": [{"k": "pv", "cols": "Th H T O", "rows": [["", "9"], ["× 100", "900"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "12"], ["× 100", "1,200"]], "move": [0, 1]}, {"k": "eq", "rows": ["9 × 100 = [900]", "12 × 100 = [1,200]"]}],
-  "seePics": [{"k": "pv", "cols": "Th H T O", "rows": [["", "9"], ["× 100", ""]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "9"], ["× 100", "?__"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "9"], ["× 100", "9__"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "9"], ["× 100", "9??"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "12"], ["× 100", "??__"]], "move": [0, 1]}],
-  "makePics": [{"k": "pv", "cols": "Th H T O", "cnt": [{"O": 9}, {}]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 9}, {"H": 1}], "gone": {"O": 1}}, {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 9}, {"H": 9}], "gone": {"O": 9}, "hl": ["H"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 9}], "rows": ["???"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 1, "O": 2}, {"Th": 1, "H": 2}], "gone": {"T": 1, "O": 2}}]
+  "keep": [
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "rows": [
+     [
+      "",
+      "9"
+     ],
+     [
+      "× 100",
+      "900"
+     ]
+    ],
+    "move": [
+     0,
+     1
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "rows": [
+     [
+      "",
+      "12"
+     ],
+     [
+      "× 100",
+      "1,200"
+     ]
+    ],
+    "move": [
+     0,
+     1
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "9 × 100 = [900]",
+     "12 × 100 = [1,200]"
+    ]
+   }
+  ],
+  "seePics": [
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "rows": [
+     [
+      "",
+      "9"
+     ],
+     [
+      "× 100",
+      ""
+     ]
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "rows": [
+     [
+      "",
+      "9"
+     ],
+     [
+      "× 100",
+      "?__"
+     ]
+    ],
+    "move": [
+     0,
+     1
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "rows": [
+     [
+      "",
+      "9"
+     ],
+     [
+      "× 100",
+      "9__"
+     ]
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "rows": [
+     [
+      "",
+      "9"
+     ],
+     [
+      "× 100",
+      "9??"
+     ]
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "rows": [
+     [
+      "",
+      "12"
+     ],
+     [
+      "× 100",
+      "??__"
+     ]
+    ],
+    "move": [
+     0,
+     1
+    ]
+   }
+  ],
+  "makePics": [
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "cnt": [
+     {
+      "O": 9
+     },
+     {}
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "cnt": [
+     {
+      "O": 9
+     },
+     {
+      "H": 1
+     }
+    ],
+    "gone": {
+     "O": 1
+    }
+   },
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "cnt": [
+     {
+      "O": 9
+     },
+     {
+      "H": 9
+     }
+    ],
+    "gone": {
+     "O": 9
+    },
+    "hl": [
+     "H"
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "cnt": [
+     {
+      "H": 9
+     }
+    ],
+    "rows": [
+     "???"
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "cnt": [
+     {
+      "T": 1,
+      "O": 2
+     },
+     {
+      "Th": 1,
+      "H": 2
+     }
+    ],
+    "gone": {
+     "T": 1,
+     "O": 2
+    }
+   }
+  ]
  },
  "ido-2": {
   "goal": "We decide: the sign in each circle.",
@@ -199,7 +695,265 @@
    "Write = and =."
   ],
   "answer": "36 × 100 = 100 × 36 and 30 × 10 = 3 × 100. Write = and =.",
-  "pic": {"fp": "1ekxwjr", "make": [["Make 3 × 100 with 3 hundred flats.", {"k": "gk", "p": [["b10", 3, 0, 0, {"lab": "3 × 100"}]]}], ["Make 30 × 10 with ten rods. Start with 10 rods. Put them side by side.", {"k": "gk", "p": [["b10", 0, 10, 0, {"lab": "10 rods"}]]}], ["How many hundreds do 10 tens make? Put a hundred flat beside them to check.", {"k": "gk", "p": [["row", ["b10", 0, 10, 0, {"lab": "10 rods"}], ["b10", 1, 0, 0, {"lab": "1 flat"}], {"gap": 60}]]}], ["10 tens make 1 hundred. How many flats can you make with all 30 rods?", {"k": "gk", "p": [["b10", 0, 10, 0, {"lab": "10 rods"}], ["b10", 0, 10, 0, {"lab": "10 rods"}], ["b10", 0, 10, 0, {"lab": "10 rods"}]]}]], "see": [["Look at the first one. Which numbers are on each side?", {"k": "own", "marks": [["path", "M4 24H168V74H4Z", "o"], ["path", "M236 24H400V74H236Z", "o"]]}], ["Work out 36 × 100. Each digit moves 2 places to the left. What number is it?", [{"k": "own", "marks": [["path", "M4 24H168V74H4Z", "o"]], "h": 120}, {"k": "pv", "cols": "Th H T O", "rows": ["36", ""]}]], ["36 × 100 = 3,600. Now look at 100 × 36. Does the order change the product?", [{"k": "own", "marks": [["path", "M236 24H400V74H236Z", "o"]], "h": 120}, {"k": "pv", "cols": "Th H T O", "rows": ["36", "3,600"], "move": [0, 1]}]], ["Now the second one. 30 × 10: the digits move 1 place to the left. What number is it?", [{"k": "cards", "items": ["30 × 10", "?", "3 × 100"], "now": [0]}, {"k": "pv", "cols": "Th H T O", "rows": ["30", ""]}]], ["30 × 10 = 300. 3 × 100: the digit 3 moves 2 places. What number is it?", [{"k": "cards", "items": ["30 × 10", "?", "3 × 100"], "now": [2]}, {"k": "pv", "cols": "Th H T O", "rows": [["30 × 10", "300"], ["3 × 100", ""]]}]], ["So compare the 2 sides of each one. Write <, > or = in each circle.", [{"k": "own", "marks": [["t", 202, 48, "?", "o", 34]], "h": 140}, {"k": "cards", "items": ["30 × 10", "?", "3 × 100"]}]]]},
+  "pic": {
+   "fp": "1ekxwjr",
+   "make": [
+    [
+     "Make 3 × 100 with 3 hundred flats.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        3,
+        0,
+        0,
+        {
+         "lab": "3 × 100"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Make 30 × 10 with ten rods. Start with 10 rods. Put them side by side.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        10,
+        0,
+        {
+         "lab": "10 rods"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "How many hundreds do 10 tens make? Put a hundred flat beside them to check.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         0,
+         10,
+         0,
+         {
+          "lab": "10 rods"
+         }
+        ],
+        [
+         "b10",
+         1,
+         0,
+         0,
+         {
+          "lab": "1 flat"
+         }
+        ],
+        {
+         "gap": 60
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "10 tens make 1 hundred. How many flats can you make with all 30 rods?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        10,
+        0,
+        {
+         "lab": "10 rods"
+        }
+       ],
+       [
+        "b10",
+        0,
+        10,
+        0,
+        {
+         "lab": "10 rods"
+        }
+       ],
+       [
+        "b10",
+        0,
+        10,
+        0,
+        {
+         "lab": "10 rods"
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the first one. Which numbers are on each side?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M4 24H168V74H4Z",
+        "o"
+       ],
+       [
+        "path",
+        "M236 24H400V74H236Z",
+        "o"
+       ]
+      ]
+     }
+    ],
+    [
+     "Work out 36 × 100. Each digit moves 2 places to the left. What number is it?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M4 24H168V74H4Z",
+         "o"
+        ]
+       ],
+       "h": 120
+      },
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        "36",
+        ""
+       ]
+      }
+     ]
+    ],
+    [
+     "36 × 100 = 3,600. Now look at 100 × 36. Does the order change the product?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M236 24H400V74H236Z",
+         "o"
+        ]
+       ],
+       "h": 120
+      },
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        "36",
+        "3,600"
+       ],
+       "move": [
+        0,
+        1
+       ]
+      }
+     ]
+    ],
+    [
+     "Now the second one. 30 × 10: the digits move 1 place to the left. What number is it?",
+     [
+      {
+       "k": "cards",
+       "items": [
+        "30 × 10",
+        "?",
+        "3 × 100"
+       ],
+       "now": [
+        0
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        "30",
+        ""
+       ]
+      }
+     ]
+    ],
+    [
+     "30 × 10 = 300. 3 × 100: the digit 3 moves 2 places. What number is it?",
+     [
+      {
+       "k": "cards",
+       "items": [
+        "30 × 10",
+        "?",
+        "3 × 100"
+       ],
+       "now": [
+        2
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        [
+         "30 × 10",
+         "300"
+        ],
+        [
+         "3 × 100",
+         ""
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "So compare the 2 sides of each one. Write <, > or = in each circle.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         202,
+         48,
+         "?",
+         "o",
+         34
+        ]
+       ],
+       "h": 140
+      },
+      {
+       "k": "cards",
+       "items": [
+        "30 × 10",
+        "?",
+        "3 × 100"
+       ]
+      }
+     ]
+    ]
+   ]
+  },
   "fill": [
    "=",
    "="
@@ -224,19 +978,250 @@
   "pic": {
    "fp": "1ekxwjr",
    "make": [
-    ["Build 45 with counters: 4 tens and 5 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 4, "O": 5}]}],
-    ["45 × 10: move every counter 1 column to the left. What number will it be?", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 4, "O": 5}, {}]}],
-    ["Now 4 are in the hundreds and 5 in the tens. It is 450.", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 4, "O": 5}, {"H": 4, "T": 5}]}],
-    ["Build 45 again. 45 × 100: move every counter 2 columns. Is it more than 450?", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 4, "O": 5}, {}]}]
+    [
+     "Build 45 with counters: 4 tens and 5 ones.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "T": 4,
+        "O": 5
+       }
+      ]
+     }
+    ],
+    [
+     "45 × 10: move every counter 1 column to the left. What number will it be?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "T": 4,
+        "O": 5
+       },
+       {}
+      ]
+     }
+    ],
+    [
+     "Now 4 are in the hundreds and 5 in the tens. It is 450.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "T": 4,
+        "O": 5
+       },
+       {
+        "H": 4,
+        "T": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Build 45 again. 45 × 100: move every counter 2 columns. Is it more than 450?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "T": 4,
+        "O": 5
+       },
+       {}
+      ]
+     }
+    ]
    ],
    "see": [
-    ["Look at both sides. Both start with 45. What is different?", {"k": "own", "marks": [["path", "M4 24H166V74H4Z", "o"], ["path", "M232 24H384V74H232Z", "o"]]}],
-    ["Work out 45 × 10. Each digit moves 1 place to the left. What number is it?", [{"k": "own", "marks": [["path", "M232 24H384V74H232Z", "o"]], "h": 120}, {"k": "pv", "cols": "Th H T O", "rows": ["45", ""]}]],
-    ["45 × 10 = 450.", [{"k": "own", "marks": [["path", "M232 24H384V74H232Z", "o"]], "h": 120}, {"k": "pv", "cols": "Th H T O", "rows": ["45", "450"], "move": [0, 1]}]],
-    ["Now 45 × 100. Each digit moves 2 places to the left. What number is it?", [{"k": "own", "marks": [["path", "M4 24H166V74H4Z", "o"]], "h": 120}, {"k": "pv", "cols": "Th H T O", "rows": ["45", ""]}]],
-    ["45 × 100 = 4,500.", [{"k": "own", "marks": [["path", "M4 24H166V74H4Z", "o"]], "h": 120}, {"k": "pv", "cols": "Th H T O", "rows": ["45", "4,500"], "move": [0, 1]}]],
-    ["Compare the 2 products. Look at the thousands first.", [{"k": "own", "h": 120}, {"k": "pv", "cols": "Th H T O", "rows": [["45 × 100", "4,500"], ["45 × 10", "450"]], "hl": ["Th"]}]],
-    ["So write <, > or = in the circle.", [{"k": "own", "marks": [["t", 202, 48, "?", "o", 34]], "h": 120}, {"k": "pv", "cols": "Th H T O", "rows": [["45 × 100", "4,500"], ["45 × 10", "450"]], "hl": ["Th"]}]]
+    [
+     "Look at both sides. Both start with 45. What is different?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M4 24H166V74H4Z",
+        "o"
+       ],
+       [
+        "path",
+        "M232 24H384V74H232Z",
+        "o"
+       ]
+      ]
+     }
+    ],
+    [
+     "Work out 45 × 10. Each digit moves 1 place to the left. What number is it?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M232 24H384V74H232Z",
+         "o"
+        ]
+       ],
+       "h": 120
+      },
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        "45",
+        ""
+       ]
+      }
+     ]
+    ],
+    [
+     "45 × 10 = 450.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M232 24H384V74H232Z",
+         "o"
+        ]
+       ],
+       "h": 120
+      },
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        "45",
+        "450"
+       ],
+       "move": [
+        0,
+        1
+       ]
+      }
+     ]
+    ],
+    [
+     "Now 45 × 100. Each digit moves 2 places to the left. What number is it?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M4 24H166V74H4Z",
+         "o"
+        ]
+       ],
+       "h": 120
+      },
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        "45",
+        ""
+       ]
+      }
+     ]
+    ],
+    [
+     "45 × 100 = 4,500.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M4 24H166V74H4Z",
+         "o"
+        ]
+       ],
+       "h": 120
+      },
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        "45",
+        "4,500"
+       ],
+       "move": [
+        0,
+        1
+       ]
+      }
+     ]
+    ],
+    [
+     "Compare the 2 products. Look at the thousands first.",
+     [
+      {
+       "k": "own",
+       "h": 120
+      },
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        [
+         "45 × 100",
+         "4,500"
+        ],
+        [
+         "45 × 10",
+         "450"
+        ]
+       ],
+       "hl": [
+        "Th"
+       ]
+      }
+     ]
+    ],
+    [
+     "So write <, > or = in the circle.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         202,
+         48,
+         "?",
+         "o",
+         34
+        ]
+       ],
+       "h": 120
+      },
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        [
+         "45 × 100",
+         "4,500"
+        ],
+        [
+         "45 × 10",
+         "450"
+        ]
+       ],
+       "hl": [
+        "Th"
+       ]
+      }
+     ]
+    ]
    ]
   }
  },
@@ -255,26 +1240,291 @@
    "3,000 ÷ 100 = 30."
   ],
   "answer": "65 and 30.",
-  "keep": [{"k": "eq", "rows": ["? × 100 = 6,500", "6,500 ÷ 100 = ?"]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "6500"], ["÷ 100", "65"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "3000"], ["÷ 100", "30"]], "move": [0, 1]}, {"k": "eq", "rows": ["[65] × 100 = 6,500", "100 × [30] = 3,000"]}],
-  "seePics": [{"k": "pv", "cols": "Th H T O", "rows": [["", "6500"], ["÷ 100", ""]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "6500"], ["÷ 100", "??"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "6500"], ["÷ 100", "6?"]], "hl": ["O"]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "6?"], ["× 100", "6500"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "3000"], ["÷ 100", "??"]], "move": [0, 1]}],
-  "makePics": [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6, "H": 5}, {}]}, {"k": "eq", "rows": ["? × 100 = 6,500", "6,500 ÷ 100 = ?"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6, "H": 5}, {"T": 1, "O": 1}], "gone": {"Th": 1, "H": 1}}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6, "H": 5}, {"T": 6, "O": 5}], "gone": {"Th": 6, "H": 5}, "hl": ["T", "O"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 6, "O": 5}], "rows": ["??"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3}, {"T": 3}], "gone": {"Th": 3}}]
+  "keep": [
+   {
+    "k": "eq",
+    "rows": [
+     "? × 100 = 6,500",
+     "6,500 ÷ 100 = ?"
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "rows": [
+     [
+      "",
+      "6500"
+     ],
+     [
+      "÷ 100",
+      "65"
+     ]
+    ],
+    "move": [
+     0,
+     1
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "rows": [
+     [
+      "",
+      "3000"
+     ],
+     [
+      "÷ 100",
+      "30"
+     ]
+    ],
+    "move": [
+     0,
+     1
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "[65] × 100 = 6,500",
+     "100 × [30] = 3,000"
+    ]
+   }
+  ],
+  "seePics": [
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "rows": [
+     [
+      "",
+      "6500"
+     ],
+     [
+      "÷ 100",
+      ""
+     ]
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "rows": [
+     [
+      "",
+      "6500"
+     ],
+     [
+      "÷ 100",
+      "??"
+     ]
+    ],
+    "move": [
+     0,
+     1
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "rows": [
+     [
+      "",
+      "6500"
+     ],
+     [
+      "÷ 100",
+      "6?"
+     ]
+    ],
+    "hl": [
+     "O"
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "rows": [
+     [
+      "",
+      "6?"
+     ],
+     [
+      "× 100",
+      "6500"
+     ]
+    ],
+    "move": [
+     0,
+     1
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "rows": [
+     [
+      "",
+      "3000"
+     ],
+     [
+      "÷ 100",
+      "??"
+     ]
+    ],
+    "move": [
+     0,
+     1
+    ]
+   }
+  ],
+  "makePics": [
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "cnt": [
+     {
+      "Th": 6,
+      "H": 5
+     },
+     {}
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "? × 100 = 6,500",
+     "6,500 ÷ 100 = ?"
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "cnt": [
+     {
+      "Th": 6,
+      "H": 5
+     },
+     {
+      "T": 1,
+      "O": 1
+     }
+    ],
+    "gone": {
+     "Th": 1,
+     "H": 1
+    }
+   },
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "cnt": [
+     {
+      "Th": 6,
+      "H": 5
+     },
+     {
+      "T": 6,
+      "O": 5
+     }
+    ],
+    "gone": {
+     "Th": 6,
+     "H": 5
+    },
+    "hl": [
+     "T",
+     "O"
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "cnt": [
+     {
+      "T": 6,
+      "O": 5
+     }
+    ],
+    "rows": [
+     "??"
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "cnt": [
+     {
+      "Th": 3
+     },
+     {
+      "T": 3
+     }
+    ],
+    "gone": {
+     "Th": 3
+    }
+   }
+  ]
  },
  "youdo-6": {
-  "goal": "We find: Khadija's number.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The number is even. 35 is odd. No.",
-   "Try 34: 34 × 100 = 3,400. Too small.",
-   "Try 38: 38 × 100 = 3,800. Too big.",
-   "So circle 36. 36 × 100 = 3,600."
+   "Pick a number: 40.",
+   "40 × 100 = 4,000.",
+   "4,000 is 400 tens, so 400 × 10 = 4,000.",
+   "So 40 × 100 = 400 × 10."
   ],
-  "why": "36 is even and 3,600 is between 3,450 and 3,750.",
+  "why": "1 hundred is 10 tens.",
   "say": [
-   "Try each number.",
-   "36 × 100 = 3,600.",
-   "Circle 36."
+   "40 hundreds is 4,000.",
+   "400 tens is 4,000 too.",
+   "40 × 100 = 400 × 10"
   ],
-  "answer": "Circle 36 (36 × 100 = 3,600).",
-  "keep": [{"k": "gk", "p": [["opt", ["34", ["35", "now"], "36", "38"], {}], ["eq", "35 ends in {r:5}", 30]]}, {"k": "gk", "p": [["cmp", "34 × 100", "3,450", 30], ["eq", "{r:3,400} < 3,450", 34]]}, {"k": "gk", "p": [["cmp", "38 × 100", "3,750", 30], ["eq", "{r:3,800} > 3,750", 34]]}, {"k": "gk", "p": [["nl", 3400, 3800, 50, {"m": {"3450": "r", "3750": "r", "3600": "b"}, "l": []}], ["eq", "36 × 100 = {b:3,600}", 32], ["opt", ["34", "35", "36", "38"], {}]]}]
+  "answer": "40 × 100 = 400 × 10 · 25 × 100 = 250 × 10 · 7 × 100 = 70 × 10. The second number is 10 times the first. Not 0.",
+  "pic": {
+   "first": true,
+   "see": [
+    [
+     "Look at the question. What can we choose?",
+     {
+      "k": "eq",
+      "rows": [
+       "40 × 100 = ? × 10"
+      ]
+     }
+    ]
+   ],
+   "write": [
+    {
+     "k": "eq",
+     "rows": [
+      "40 × 100 = ? × 10"
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "40 × 100 = ? × 10"
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "40 × 100 = 400 × 10"
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "40 × 100 = 400 × 10",
+      "25 × 100 = 250 × 10",
+      "7 × 100 = 70 × 10"
+     ]
+    }
+   ]
+  }
  },
  "exit-1": {
   "goal": "We decide: the sign between 60 × 100 and 600 × 10.",
@@ -292,7 +1542,87 @@
   ],
   "answer": "60 × 100 = 600 × 10.",
   "note": "Exit answer key is empty and the sides are only in the picture; the guide gives 60 × 100 and 600 × 10.",
-  "keep": [{"k": "pv", "cols": "Th H T O", "rows": [["60", "60"], ["× 100", "6,000"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["600", "600"], ["× 10", "6,000"]], "move": [0, 1]}, [{"k": "own", "h": 110, "marks": []}, {"k": "gk", "p": [["eq", "6,000   ?   6,000", 34]]}], [{"k": "own", "marks": [["t", 202, 48, "=", "b", 57]], "h": 140}, {"k": "gk", "p": [["eq", "6,000 = 6,000", 34]]}]]
+  "keep": [
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "rows": [
+     [
+      "60",
+      "60"
+     ],
+     [
+      "× 100",
+      "6,000"
+     ]
+    ],
+    "move": [
+     0,
+     1
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "Th H T O",
+    "rows": [
+     [
+      "600",
+      "600"
+     ],
+     [
+      "× 10",
+      "6,000"
+     ]
+    ],
+    "move": [
+     0,
+     1
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 110,
+     "marks": []
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "6,000   ?   6,000",
+       34
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       202,
+       48,
+       "=",
+       "b",
+       57
+      ]
+     ],
+     "h": 140
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "6,000 = 6,000",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
  },
  "youdo-2": {
   "goal": "We find: how many pencils.",
@@ -309,7 +1639,65 @@
    "800 pencils."
   ],
   "answer": "There are 800 pencils.",
-  "keep": [2, {"k": "pv", "cols": "H T O", "rows": [["8", "8"], ["× 100", "8??"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["8", "8"], ["× 100", "8??"]], "ring": [[1, "T"], [1, "O"]]}, {"k": "bar", "rows": [{"n": [8, 100, "100", "r"], "top": "800"}]}]
+  "keep": [
+   2,
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     [
+      "8",
+      "8"
+     ],
+     [
+      "× 100",
+      "8??"
+     ]
+    ],
+    "move": [
+     0,
+     1
+    ]
+   },
+   {
+    "k": "pv",
+    "cols": "H T O",
+    "rows": [
+     [
+      "8",
+      "8"
+     ],
+     [
+      "× 100",
+      "8??"
+     ]
+    ],
+    "ring": [
+     [
+      1,
+      "T"
+     ],
+     [
+      1,
+      "O"
+     ]
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       8,
+       100,
+       "100",
+       "r"
+      ],
+      "top": "800"
+     }
+    ]
+   }
+  ]
  },
  "youdo-4": {
   "goal": "We find: all the ways to find the total crayons.",
@@ -326,25 +1714,690 @@
    "700 crayons."
   ],
   "answer": "Circle 100 × 7 and 7 × 100 (700 crayons).",
-  "pic": {"fp": "fgecz5", "make": [["Take 1 hundred flat for 1 box of 100 crayons.", {"k": "gk", "p": [["b10", 1, 0, 0, {"lab": "1 box: 100"}]]}], ["Take 1 flat for each box. Stop at 7.", {"k": "gk", "p": [["b10", 7, 0, 0, {"lab": "7 boxes"}]]}], ["Count in 100s: 100, 200, ... How many crayons in all?", {"k": "gk", "p": [["b10", 7, 0, 0, {"lab": "? crayons"}]]}], ["Now make 100 + 7: 1 flat and 7 small cubes. Is it the same as 7 flats?", {"k": "gk", "p": [["row", ["b10", 1, 0, 7, {"lab": "100 + 7"}], ["b10", 7, 0, 0, {"lab": "7 boxes"}], {"gap": 30}]]}]], "see": [["Read the story two times. Each box has 100 crayons. Count the boxes.", {"k": "own"}], ["There are 7 boxes. That is 7 equal groups of 100.", {"k": "own", "marks": [["t", 34, -14, "1", "r", 22], ["t", 98, -14, "2", "r", 22], ["t", 162, -14, "3", "r", 22], ["t", 226, -14, "4", "r", 22], ["t", 290, -14, "5", "r", 22], ["t", 354, -14, "6", "r", 22], ["t", 418, -14, "7", "r", 22]], "crop": [0, -28, 452, 84]}], ["Look at 100 + 7. It is 1 box and 7 more crayons. Is that all the boxes?", [{"k": "own", "marks": [["t", 34, -14, "1", "r", 22], ["t", 98, -14, "2", "r", 22], ["t", 162, -14, "3", "r", 22], ["t", 226, -14, "4", "r", 22], ["t", 290, -14, "5", "r", 22], ["t", 354, -14, "6", "r", 22], ["t", 418, -14, "7", "r", 22]], "crop": [0, -28, 452, 84], "h": 120}, {"k": "bar", "rows": [{"parts": [[100, "100", "o"], [7, "", "g"]], "under": [[1, 1, "7"]]}]}]], ["Look at 7 + 100. The 2 numbers are turned around. Is it a different total?", [{"k": "own", "marks": [["t", 34, -14, "1", "r", 22], ["t", 98, -14, "2", "r", 22], ["t", 162, -14, "3", "r", 22], ["t", 226, -14, "4", "r", 22], ["t", 290, -14, "5", "r", 22], ["t", 354, -14, "6", "r", 22], ["t", 418, -14, "7", "r", 22]], "crop": [0, -28, 452, 84], "h": 120}, {"k": "bar", "rows": [{"parts": [[7, "", "g"], [100, "100", "o"]], "under": [[0, 0, "7"]]}]}]], ["Look at 7 × 100. It means 7 groups of 100. Does the picture show that?", [{"k": "own", "marks": [["t", 34, -14, "1", "r", 22], ["t", 98, -14, "2", "r", 22], ["t", 162, -14, "3", "r", 22], ["t", 226, -14, "4", "r", 22], ["t", 290, -14, "5", "r", 22], ["t", 354, -14, "6", "r", 22], ["t", 418, -14, "7", "r", 22]], "crop": [0, -28, 452, 84], "h": 120}, {"k": "bar", "rows": [{"n": [7, 100, "100", "o"]}]}]], ["Look at 100 × 7. The factors are turned around. Does the product change?", [{"k": "own", "marks": [["t", 34, -14, "1", "r", 22], ["t", 98, -14, "2", "r", 22], ["t", 162, -14, "3", "r", 22], ["t", 226, -14, "4", "r", 22], ["t", 290, -14, "5", "r", 22], ["t", 354, -14, "6", "r", 22], ["t", 418, -14, "7", "r", 22]], "crop": [0, -28, 452, 84], "h": 120}, {"k": "cards", "items": ["100 + 7", "100 × 7", "7 + 100", "7 × 100"], "w": 4, "now": [1]}]], ["So circle every way that gives the total of all 7 boxes.", [{"k": "own", "marks": [["t", 34, -14, "1", "r", 22], ["t", 98, -14, "2", "r", 22], ["t", 162, -14, "3", "r", 22], ["t", 226, -14, "4", "r", 22], ["t", 290, -14, "5", "r", 22], ["t", 354, -14, "6", "r", 22], ["t", 418, -14, "7", "r", 22]], "crop": [0, -28, 452, 84], "h": 120}, {"k": "cards", "items": ["100 + 7", "100 × 7", "7 + 100", "7 × 100"], "w": 4}]]]}
+  "pic": {
+   "fp": "fgecz5",
+   "make": [
+    [
+     "Take 1 hundred flat for 1 box of 100 crayons.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        1,
+        0,
+        0,
+        {
+         "lab": "1 box: 100"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Take 1 flat for each box. Stop at 7.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        7,
+        0,
+        0,
+        {
+         "lab": "7 boxes"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Count in 100s: 100, 200, ... How many crayons in all?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        7,
+        0,
+        0,
+        {
+         "lab": "? crayons"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Now make 100 + 7: 1 flat and 7 small cubes. Is it the same as 7 flats?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         1,
+         0,
+         7,
+         {
+          "lab": "100 + 7"
+         }
+        ],
+        [
+         "b10",
+         7,
+         0,
+         0,
+         {
+          "lab": "7 boxes"
+         }
+        ],
+        {
+         "gap": 30
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Each box has 100 crayons. Count the boxes.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "There are 7 boxes. That is 7 equal groups of 100.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        34,
+        -14,
+        "1",
+        "r",
+        22
+       ],
+       [
+        "t",
+        98,
+        -14,
+        "2",
+        "r",
+        22
+       ],
+       [
+        "t",
+        162,
+        -14,
+        "3",
+        "r",
+        22
+       ],
+       [
+        "t",
+        226,
+        -14,
+        "4",
+        "r",
+        22
+       ],
+       [
+        "t",
+        290,
+        -14,
+        "5",
+        "r",
+        22
+       ],
+       [
+        "t",
+        354,
+        -14,
+        "6",
+        "r",
+        22
+       ],
+       [
+        "t",
+        418,
+        -14,
+        "7",
+        "r",
+        22
+       ]
+      ],
+      "crop": [
+       0,
+       -28,
+       452,
+       84
+      ]
+     }
+    ],
+    [
+     "Look at 100 + 7. It is 1 box and 7 more crayons. Is that all the boxes?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         34,
+         -14,
+         "1",
+         "r",
+         22
+        ],
+        [
+         "t",
+         98,
+         -14,
+         "2",
+         "r",
+         22
+        ],
+        [
+         "t",
+         162,
+         -14,
+         "3",
+         "r",
+         22
+        ],
+        [
+         "t",
+         226,
+         -14,
+         "4",
+         "r",
+         22
+        ],
+        [
+         "t",
+         290,
+         -14,
+         "5",
+         "r",
+         22
+        ],
+        [
+         "t",
+         354,
+         -14,
+         "6",
+         "r",
+         22
+        ],
+        [
+         "t",
+         418,
+         -14,
+         "7",
+         "r",
+         22
+        ]
+       ],
+       "crop": [
+        0,
+        -28,
+        452,
+        84
+       ],
+       "h": 120
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           100,
+           "100",
+           "o"
+          ],
+          [
+           7,
+           "",
+           "g"
+          ]
+         ],
+         "under": [
+          [
+           1,
+           1,
+           "7"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Look at 7 + 100. The 2 numbers are turned around. Is it a different total?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         34,
+         -14,
+         "1",
+         "r",
+         22
+        ],
+        [
+         "t",
+         98,
+         -14,
+         "2",
+         "r",
+         22
+        ],
+        [
+         "t",
+         162,
+         -14,
+         "3",
+         "r",
+         22
+        ],
+        [
+         "t",
+         226,
+         -14,
+         "4",
+         "r",
+         22
+        ],
+        [
+         "t",
+         290,
+         -14,
+         "5",
+         "r",
+         22
+        ],
+        [
+         "t",
+         354,
+         -14,
+         "6",
+         "r",
+         22
+        ],
+        [
+         "t",
+         418,
+         -14,
+         "7",
+         "r",
+         22
+        ]
+       ],
+       "crop": [
+        0,
+        -28,
+        452,
+        84
+       ],
+       "h": 120
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           7,
+           "",
+           "g"
+          ],
+          [
+           100,
+           "100",
+           "o"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           0,
+           "7"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Look at 7 × 100. It means 7 groups of 100. Does the picture show that?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         34,
+         -14,
+         "1",
+         "r",
+         22
+        ],
+        [
+         "t",
+         98,
+         -14,
+         "2",
+         "r",
+         22
+        ],
+        [
+         "t",
+         162,
+         -14,
+         "3",
+         "r",
+         22
+        ],
+        [
+         "t",
+         226,
+         -14,
+         "4",
+         "r",
+         22
+        ],
+        [
+         "t",
+         290,
+         -14,
+         "5",
+         "r",
+         22
+        ],
+        [
+         "t",
+         354,
+         -14,
+         "6",
+         "r",
+         22
+        ],
+        [
+         "t",
+         418,
+         -14,
+         "7",
+         "r",
+         22
+        ]
+       ],
+       "crop": [
+        0,
+        -28,
+        452,
+        84
+       ],
+       "h": 120
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "n": [
+          7,
+          100,
+          "100",
+          "o"
+         ]
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Look at 100 × 7. The factors are turned around. Does the product change?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         34,
+         -14,
+         "1",
+         "r",
+         22
+        ],
+        [
+         "t",
+         98,
+         -14,
+         "2",
+         "r",
+         22
+        ],
+        [
+         "t",
+         162,
+         -14,
+         "3",
+         "r",
+         22
+        ],
+        [
+         "t",
+         226,
+         -14,
+         "4",
+         "r",
+         22
+        ],
+        [
+         "t",
+         290,
+         -14,
+         "5",
+         "r",
+         22
+        ],
+        [
+         "t",
+         354,
+         -14,
+         "6",
+         "r",
+         22
+        ],
+        [
+         "t",
+         418,
+         -14,
+         "7",
+         "r",
+         22
+        ]
+       ],
+       "crop": [
+        0,
+        -28,
+        452,
+        84
+       ],
+       "h": 120
+      },
+      {
+       "k": "cards",
+       "items": [
+        "100 + 7",
+        "100 × 7",
+        "7 + 100",
+        "7 × 100"
+       ],
+       "w": 4,
+       "now": [
+        1
+       ]
+      }
+     ]
+    ],
+    [
+     "So circle every way that gives the total of all 7 boxes.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         34,
+         -14,
+         "1",
+         "r",
+         22
+        ],
+        [
+         "t",
+         98,
+         -14,
+         "2",
+         "r",
+         22
+        ],
+        [
+         "t",
+         162,
+         -14,
+         "3",
+         "r",
+         22
+        ],
+        [
+         "t",
+         226,
+         -14,
+         "4",
+         "r",
+         22
+        ],
+        [
+         "t",
+         290,
+         -14,
+         "5",
+         "r",
+         22
+        ],
+        [
+         "t",
+         354,
+         -14,
+         "6",
+         "r",
+         22
+        ],
+        [
+         "t",
+         418,
+         -14,
+         "7",
+         "r",
+         22
+        ]
+       ],
+       "crop": [
+        0,
+        -28,
+        452,
+        84
+       ],
+       "h": 120
+      },
+      {
+       "k": "cards",
+       "items": [
+        "100 + 7",
+        "100 × 7",
+        "7 + 100",
+        "7 × 100"
+       ],
+       "w": 4
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-7": {
-  "mid": {"1": ["1,700"], "3": ["120"]},
-  "goal": "We find: who has the bigger number, and how much bigger.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Eman: 17 hundreds = 17 × 100 = 1,700.",
-   "Rashid: 15 hundreds and 8 tens = 1,500 + 80 = 1,580.",
-   "1,700 is bigger. 1,700 − 1,580 = 120.",
-   "So Eman has the bigger number, by 120."
+   "24 × 100 = 2,400. That is too small.",
+   "25 × 100 = 2,500. That works.",
+   "26, 27 and 28 work too. 29 × 100 = 2,900 is too big.",
+   "So the numbers are 25, 26, 27 and 28."
   ],
-  "why": "1,700 − 1,580 = 120.",
+  "why": "Each new hundred adds 100.",
   "say": [
-   "Eman: 1,700.",
-   "Rashid: 1,580.",
-   "Eman, by 120."
+   "2,450 is between 24 hundreds",
+   "and 25 hundreds.",
+   "The numbers are 25,",
+   "26, 27 and 28."
   ],
-  "answer": "Eman: 1,700. Rashid: 1,580. Eman by 120.",
-  "keep": [0, 1, 3, [{"k": "bar", "rows": [{"lab": "Eman", "parts": [[1700, "1,700", "r"]]}, {"lab": "Rashid", "parts": [[1580, "1,580", "b"], [120, "", "g"]], "under": [[1, 1, "120"]]}]}, {"k": "gk", "p": [["eq", "1,700 − 1,580 = {b:120}", 34], ["t", "Eman: bigger by 120", "b", 28]]}]]
+  "answer": "25, 26, 27 and 28.",
+  "pic": {
+   "first": true,
+   "see": [
+    [
+     "Look at the question. What can we choose?",
+     {
+      "k": "eq",
+      "rows": [
+       "? × 100"
+      ]
+     }
+    ]
+   ],
+   "write": [
+    {
+     "k": "eq",
+     "rows": [
+      "? × 100"
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "? × 100"
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "? × 100"
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "? × 100"
+     ]
+    }
+   ]
+  },
+  "mid": {
+   "1": [
+    "1,700"
+   ],
+   "3": [
+    "120"
+   ]
+  }
  },
  "pre-0": {
   "goal": "We find: the number for 4 hundreds.",

@@ -174,15 +174,24 @@
   },
   {
    "n": 20,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is 9/4 × 1/2?",
+   "say": "Half of 3 m is 1 length and 1 width.",
+   "ask": "What do 1 length and 1 width add to?",
    "look_for": {
-    "right": "1: 6/5 = 1 1/5 · 2: 1/4 · 3: 1 3/4 m. 3 1/2 m · 4: 1 1/8 cups ( 9/4 × 1/2 = 9/8 ) · 5: 15/24 = 5/8 of an hour · 6: False (2 2/3). True. True.",
-    "mistake": "Halving only the whole: 1 1/4."
+    "right": "Length 5/4 m, width 1/4 m · length 7/8 m, width 5/8 m. The length and width add to 1 and 1 half.",
+    "mistake": "Makes the length and width add to 3."
    }
   },
   {
    "n": 21,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 9/4 × 1/2?",
+   "look_for": {
+    "right": "1: 6/5 = 1 1/5 · 2: 1/4 · 3: 1 3/4 m. 3 1/2 m · 4: 1 1/8 cups ( 9/4 × 1/2 = 9/8 ) · 5: 15/24 = 5/8 of an hour · 6: False (2 2/3). True. True. · 7: Length 5/4 m, width 1/4 m · length 7/8 m, width 5/8 m. The length and width add to 1 and 1 half.",
+    "mistake": "Halving only the whole: 1 1/4."
+   }
+  },
+  {
+   "n": 22,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is the perimeter?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "A square has 4 equal sides.",
    "ask": "What is 3/4 × 4?",
    "look_for": {
@@ -200,12 +209,12 @@
    }
   },
   {
-   "n": 23,
-   "say": "There are 2 steps.",
-   "ask": "How many boys wear glasses?",
+   "n": 24,
+   "say": "The last card tells how many times we take the second fraction.",
+   "ask": "Which part do you find first?",
    "look_for": {
-    "right": "2/3 × 24 = 16 boys. 1/4 × 16 = 4 boys wear glasses.",
-    "mistake": "Finding 1 fourth of 24 (6)."
+    "right": "1/2 + 1/3 × 4 · 1/4 + 1/2 × 3. 4 ways work. The whole number must be 3 or 4.",
+    "mistake": "Adds first, then multiplies."
    }
   }
  ]

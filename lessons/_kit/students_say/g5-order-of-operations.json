@@ -27,6 +27,8 @@
   "0a298ec25b": "Each row / has *1 + 2*. | 4 rows of 3. / [4 × (1 + 2)] = [12]. / I circle [b].",
   "1268285286": "Gets is +. / Buys is −. / × has *greater priority*. | 100 + 25 − 7 × 5 / = [125] − [35] / = QR [90].",
   "b90a0aaec2": "Each row / has [1 + 2]. | [4] rows of [3]. / [4 × (1 + 2)] = [12]. / I circle [b].",
-  "22f3b3ad1e": "+ and − are / on the *same level*. / I go left to right. | 12 − 5 = [7]. / [7] + 3 = [10]."
+  "22f3b3ad1e": "+ and − are / on the *same level*. / I go left to right. | 12 − 5 = [7]. / [7] + 3 = [10].",
+  "f9b995c1bc": "Do × first. / Then do +. | [2] + [3] × [5] = [17]",
+  "479d8224c6": "First choose 2 numbers / that multiply to 18. | ([8] − [2]) × [3] = 18"
  }
 }

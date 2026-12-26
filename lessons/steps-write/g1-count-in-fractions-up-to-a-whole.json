@@ -407,41 +407,21 @@
   "fill": ["3"]
  },
  "youdo-6": {
-  "goal": "We find: how many halves and how many whole apples.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Count the halves: 1, 2, 3, 4, 5, 6, 7, 8. There are 8 halves.",
-   "2 halves make 1 whole apple.",
-   "Ring 2 halves each time. Count the rings.",
-   "So there are 8 halves. Saad started with 4 whole apples."
+   "The bar has 5 equal parts.",
+   "I color 2 parts: 2 fifths.",
+   "The next one is 1 more fifth: 3 fifths.",
+   "So I write 2 fifths, then 3 fifths."
   ],
-  "why": "2 halves make 1 whole.",
+  "why": "Each part is 1 fifth. Count on 1 fifth.",
   "say": [
-   "8 halves.",
-   "2 halves make 1 whole.",
-   "4 whole apples."
+   "Color some parts.",
+   "Leave 1 or more white.",
+   "2/5, then 3/5"
   ],
-  "answer": "8 halves. 4 whole apples.",
-  "pic": {
-   "fp": "1n9opp",
-   "make": [
-    ["Cut a paper apple in half. Now you have 2 halves.", {"k": "frac", "items": [[2, 2, "2 halves"]], "as": "circle"}],
-    ["Cut more apples. Put down 1 half for each half you see.", {"k": "own"}],
-    ["Put 2 halves together. They make 1 whole apple.", {"k": "frac", "items": [[2, 2, "1 whole"]], "as": "circle"}],
-    ["Keep putting 2 halves together. How many whole apples?", [{"k": "frac", "items": [[2, 2, "1 whole"]], "as": "circle"}, {"k": "own", "h": 110, "crop": [96, -2, 290, 68]}]]
-   ],
-   "see": [
-    ["Look at Saad's apples. Each piece is 1 half.", {"k": "own"}],
-    ["Touch each half. Count: 1, 2, and go on.", {"k": "own", "marks": [["t", 22, 84, "1", "r", 30], ["t", 69, 84, "2", "r", 30]], "crop": [-2, -8, 392, 104]}],
-    ["2 halves make 1 whole apple. Draw a ring around 2 halves.", {"k": "own", "marks": [["path", "M1 -4H88V65H1Z", "r"], ["t", 43, 82, "1 whole", "r", 26]], "crop": [-2, -8, 392, 104]}],
-    ["So count all the halves. Then ring 2 each time and count the whole apples.", {"k": "own", "marks": [["path", "M1 -4H88V65H1Z", "r"], ["t", 43, 82, "1 whole", "r", 26], ["t", 137, 82, "?", "n", 32]], "crop": [-2, -8, 392, 104]}]
-   ],
-   "write": [
-    {"k": "own", "marks": [["t", 22, 84, "1", "r", 30], ["t", 69, 84, "2", "r", 30], ["t", 116, 84, "3", "r", 30], ["t", 163, 84, "4", "r", 30], ["t", 210, 84, "5", "r", 30], ["t", 257, 84, "6", "r", 30], ["t", 304, 84, "7", "r", 30], ["t", 351, 84, "8", "r", 30]], "crop": [-2, -8, 392, 104]},
-    {"k": "own", "marks": [["path", "M1 -4H88V65H1Z", "r"], ["t", 43, 82, "1 whole", "r", 26]], "crop": [-2, -8, 392, 104]},
-    [{"k": "own", "marks": [["path", "M1 -4h87v69h-87Z", "r"], ["path", "M95 -4h87v69h-87Z", "r"], ["path", "M189 -4h87v69h-87Z", "r"], ["path", "M283 -4h87v69h-87Z", "r"]], "crop": [-2, -8, 392, 104]}, {"k": "gk", "p": [["eq", "8 halves = [?] whole apples", 32]]}],
-    [{"k": "own", "marks": [["path", "M1 -4h87v69h-87Z", "r"], ["path", "M95 -4h87v69h-87Z", "r"], ["path", "M189 -4h87v69h-87Z", "r"], ["path", "M283 -4h87v69h-87Z", "r"], ["t", 44, 84, "1", "b", 30], ["t", 138, 84, "2", "b", 30], ["t", 232, 84, "3", "b", 30], ["t", 326, 84, "4", "b", 30]], "crop": [-2, -8, 392, 104]}, {"k": "gk", "p": [["eq", "8 halves = {b:4} whole apples", 32]]}]
-   ]
-  }
+  "answer": "2/5, then 3/5. Check: both have 5 under the line. The top is 1 more.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/5, then ?/5"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?/5, then ?/5"]}], [{"k": "own"}, {"k": "eq", "rows": ["2/5, then ?/5"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M20 8h120v100h-120z", "r"], ["paint", "M140 8h120v100h-120z", "r"]]}, {"k": "eq", "rows": ["2/5, then 3/5"]}]]}
  },
  "youdo-4": {
   "goal": "We find: the fraction that comes next.",
@@ -599,5 +579,22 @@
   ],
   "answer": "True. All 5 parts are shaded.",
   "pic": {"fp": "1t6tqr5", "make": [["Fold a paper strip into 5 equal parts.", {"k": "frac", "items": [[0, 5]]}], ["Color 1 part, then 1 more. Keep going to 4 parts.", {"k": "frac", "items": [[4, 5, "4/5"]]}], ["Color the last part. Is any part white?", {"k": "frac", "items": [[5, 5, "5/5"]]}]], "see": [["Look at the bar. Count the equal parts.", {"k": "own", "marks": [["t", 26, 39, "1", "n", 34], ["t", 70, 39, "2", "n", 34], ["t", 114, 39, "3", "n", 34], ["t", 158, 39, "4", "n", 34], ["t", 202, 39, "5", "n", 34]]}], ["Count the shaded parts. How many are shaded?", {"k": "own"}], ["Read 5/5. The top is shaded parts. The bottom is all parts.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["5/5"]}]], ["So circle True if the whole bar is shaded. Circle False if not.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["True", "False"]}]]]}
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Cut the whole into 3 equal parts.",
+   "Count: 1 third, 2 thirds, 3 thirds.",
+   "All 3 parts make 1 whole.",
+   "So 3 thirds is 1 whole."
+  ],
+  "why": "All the equal parts together make 1 whole.",
+  "say": [
+   "Pick how many equal parts.",
+   "Color them all.",
+   "3/3 = 1 whole"
+  ],
+  "answer": "3/3 = 1 whole · 4/4 = 1 whole · 5/5 = 1 whole. Check: the 2 numbers are the same.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3/3 = 1 whole"]}]], "write": [{"k": "eq", "rows": ["3/3 = 1 whole"]}, {"k": "eq", "rows": ["3/3 = 1 whole"]}, {"k": "eq", "rows": ["3/3 = 1 whole"]}, {"k": "eq", "rows": ["3/3 = 1 whole", "4/4 = 1 whole", "5/5 = 1 whole"]}]}
  }
 }

@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Pick rule A. Then multiply it by 3.",
+   "ask": "If A is Add 2, what is the 2nd term of B?",
    "look_for": {
-    "right": "70, because each B term is 2 times the A term: 2 × 35 = 70.",
-    "mistake": "Guesses without looking at the picture."
+    "right": "A: Add 2 B: Add 6 · A: Add 5 B: Add 15 · A: Add 10 B: Add 30. The B rule is 3 times the A rule.",
+    "mistake": "Makes B add 3 more: Add 2 and Add 5."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is the B term when the A term is 35?",
    "look_for": {
-    "right": "1: 15, 20 · 2: 0, 4, 8, 12, 16 · 0, 12, 24, 36, 48 · 3 times · 3: 2 times · 4: Pattern A: Add 6. Pattern B: Add 12. Each B term is 2 times the A term. · 5: 70, because each B term is 2 times the A term: 2 × 35 = 70.",
+    "right": "1: 15, 20 · 2: 0, 4, 8, 12, 16 · 0, 12, 24, 36, 48 · 3 times · 3: 2 times · 4: Pattern A: Add 6. Pattern B: Add 12. Each B term is 2 times the A term. · 5: A: Add 2 B: Add 6 · A: Add 5 B: Add 15 · A: Add 10 B: Add 30. The B rule is 3 times the A rule.",
     "mistake": "Writes 42 for 5: adds 7 to 35 instead of doubling it."
    }
   },
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Each B term must be 4 times the A term.",
-   "ask": "What rule gives B?",
+   "say": "From the 1st term to the 5th there are 4 jumps.",
+   "ask": "How many times do you add to get the 5th term?",
    "look_for": {
-    "right": "Add 8: 0, 8, 16, 24, 32",
-    "mistake": "Writes Add 4: uses the × 4, not 4 times the jump of 2."
+    "right": "Add 6: 0, 6, 12, 18, 24 · Add 9: 0, 9, 18, 27, 36. Also Add 7 (28) and Add 8 (32).",
+    "mistake": "Counts 5 jumps: 5 × 6 = 30."
    }
   }
  ]

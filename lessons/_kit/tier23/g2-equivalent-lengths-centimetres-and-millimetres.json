@@ -28,6 +28,8 @@
   "fabd0e970a": "Give the first step: 9 cm = 90 mm is written. Student does 90 − 65.",
   "8e7969bbcc": "Give the first step: 8 cm = 80 mm is written. Student adds 4.",
   "a01025c60f": "Prerequisite first: 90 mm = 9 cm. Then ask, is 95 mm 90 cm?",
-  "79306339eb": "Smaller: 1 bar first, 1 cm = 10 mm. Then 3 bars."
+  "79306339eb": "Smaller: 1 bar first, 1 cm = 10 mm. Then 3 bars.",
+  "920011a07c": "Give the first number. The student finds the rest, then tries a different first number.",
+  "3ae6d54f6b": "Do 1 way together. Then the student makes a different one."
  }
 }

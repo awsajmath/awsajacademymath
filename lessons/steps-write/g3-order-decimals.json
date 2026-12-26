@@ -339,21 +339,21 @@
   "keep": [{"k": "gk", "p": [["nl", 1, 2.2, 0.1, {"j": [], "m": {"1.5": "r", "2": "r"}, "l": [1]}], ["t", "between 1.5 and 2", "k", 24]]}, {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["1", "5", " "], ["1", "0", "5"], ["1", "4", "8"]], {"names": ["1.5", "1.05", "1.48"], "pt": 0, "hl": 1}]]}, {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["2", " ", " "], ["2", "1", " "]], {"names": ["2", "2.1"], "pt": 0, "hl": 0}]]}, {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["1", "5", " "], ["1", "6", "2"], ["1", "9", " "]], {"names": ["1.5", "1.62", "1.9"], "pt": 0, "hl": 1}]]}, {"k": "gk", "p": [["nl", 1.4, 2.1, 0.1, {"j": [], "m": {"1.5": "r", "2": "r", "1.62": "b", "1.9": "b"}, "l": []}], ["opt", [["1.05", "dim"], ["1.62", "now"], ["2.1", "dim"], ["1.9", "now"], ["1.48", "dim"]], {}]]}]
  },
  "youdo-6": {
-  "goal": "We find: the names in order from fastest to slowest.",
+  "goal": "We find: one that works.",
   "steps": [
-   "The smallest time is the fastest.",
-   "Ones: all 12. Tenths: 0, 7, 1 and 7.",
-   "Huda 12.70 and Sara 12.71: hundredths 0 and 1.",
-   "So Amir, Omar, Huda, Sara."
+   "Make 3 decimals: 5.82, 2.58 and 8.25.",
+   "Compare the ones: 2, 5 and 8.",
+   "2.58 is the smallest. 8.25 is the greatest.",
+   "So the order is 2.58, 5.82, 8.25."
   ],
-  "why": "Amir has 0 tenths, Omar 1 tenth. Huda beats Sara by 1 hundredth.",
+  "why": "The ones are worth more than the tenths.",
   "say": [
-   "The smallest time is fastest.",
-   "Tenths, then hundredths.",
-   "Amir, Omar, Huda, Sara."
+   "Compare the ones first.",
+   "2 is the smallest.",
+   "2.58 < 5.82 < 8.25"
   ],
-  "answer": "Fastest to slowest: Amir, Omar, Huda, Sara.",
-  "keep": [0, 1, 2, {"k": "gk", "p": [["tbl", [["1st", "2nd", "3rd", "4th"], ["Amir", "Omar", "Huda", "Sara"], ["12.07", "12.17", "12.70", "12.71"]], {"hl": [[1, 0], [1, 1], [1, 2], [1, 3]]}], ["row", ["t", "fastest", "k", 24], ["t", "→", "k", 34], ["t", "slowest", "k", 24], {"gap": 70}]]}]
+  "answer": "2.58 < 5.82 < 8.25. Also 2.85, 5.28 and 8.52. Check the order.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?.?? < ?.?? < ?.??"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?.?? < ?.?? < ?.??"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["2.58 < 5.82 < 8.25"]}]]}
  },
  "youdo-5": {
   "goal": "We decide: is 0.9, 0.45, 0.3 in descending order?",

@@ -26,6 +26,8 @@
   "66336b0940": "Give the first step: 9.90, 9.95 (halfway) and 10.00 are written. Student rounds 9.96.",
   "442aa3efcf": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "fae20d2967": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "3c97eaa1c0": "Give the first step: 5.60, 5.65 (halfway) and 5.70 are written. Student says which is closer."
+  "3c97eaa1c0": "Give the first step: 5.60, 5.65 (halfway) and 5.70 are written. Student says which is closer.",
+  "1de5ea7e38": "Give the first number. The student finds the rest, then tries a different first number.",
+  "f3ab07c9cc": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

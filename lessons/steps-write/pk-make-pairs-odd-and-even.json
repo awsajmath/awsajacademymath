@@ -490,30 +490,38 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: if 8 apples is odd or even.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Look at the 8 apples.",
-   "Join 1 apple on top to 1 under.",
-   "Join them all. Is one left over?",
-   "So 8 is even. Circle even."
+   "Make pairs in each group.",
+   "4, 6 and 8 have no ball left over.",
+   "5 and 7 have 1 left over. They are odd.",
+   "So the even groups are 4, 6 and 8."
   ],
-  "why": "Every apple has a partner, so 8 is even.",
+  "why": "Even groups make pairs with none left over.",
   "say": [
-   "4 pairs.",
-   "None left over.",
-   "8 is even."
+   "Loop the pairs.",
+   "Look for one left over.",
+   "The even groups are 4,",
+   "6 and 8."
   ],
-  "answer": "4 pairs. 8 is even.",
-  "pic": {
-   "fp": "i9ppcs",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -6, 364, 296]},
-    {"k": "own", "crop": [-6, -6, 364, 296], "marks": [["line", 33, 53.6, 42.6, 93.6, "o"]]},
-    {"k": "own", "crop": [-6, -6, 364, 296], "marks": [["line", 33, 53.6, 42.6, 93.6, "o"], ["line", 115, 53.6, 124.6, 93.6, "o"], ["line", 197, 53.6, 206.6, 93.6, "o"], ["line", 279, 53.6, 288.6, 93.6, "o"]]},
-    {"k": "own", "crop": [-6, -6, 364, 296], "marks": [["line", 33, 53.6, 42.6, 93.6, "b"], ["line", 115, 53.6, 124.6, 93.6, "b"], ["line", 197, 53.6, 206.6, 93.6, "b"], ["line", 279, 53.6, 288.6, 93.6, "b"], ["path", "M15 164h134a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-134a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "There are 3 even groups: 4, 6 and 8.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["oval", 16, 6, 184, 144, "k"], ["oval", 432, 6, 200, 144, "k"], ["oval", 326, 162, 248, 144, "k"]]}]}
+ },
+ "youdo-7": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 5 dots. Make pairs.",
+   "There are 2 pairs and 1 left over. 5 is odd.",
+   "Draw 4 dots. There are 2 pairs and none left over.",
+   "So 5 is odd and 4 is even."
+  ],
+  "why": "Even means everyone has a partner.",
+  "say": [
+   "Loop the pairs.",
+   "Odd has 1 left over.",
+   "5 is odd and 4 is even."
+  ],
+  "answer": "5 is odd and 4 is even. Odd: 1, 3, 5, 7, 9. Even: 2, 4, 6, 8, 10.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M412.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}]}
  }
 }

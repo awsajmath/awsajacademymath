@@ -373,5 +373,39 @@
     {"k": "own", "crop": [-30, -6, 296, 468], "marks": [["t", 103, 66, "1", "k", 26], ["t", 103, 118, "2", "k", 26], ["t", 68, 298, "1", "k", 26], ["t", 138, 298, "2", "k", 26], ["t", 68, 350, "3", "k", 26], ["t", 138, 350, "4", "k", 26], ["t", 68, 403, "5", "k", 26], ["t", 138, 403, "6", "k", 26], ["path", "M10 192h216a14 14 0 0 1 14 14v236a14 14 0 0 1 -14 14h-216a14 14 0 0 1 -14 -14v-236a14 14 0 0 1 14 -14Z", "b"]], "h": 500}
    ]
   }
+ },
+ "youdo-4": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Draw big stones up to the top: 4.",
+   "Draw small stones up to the top: 9.",
+   "Count the stones in each jar.",
+   "So the jar holds more small stones."
+  ],
+  "why": "Small stones take less space, so more fit.",
+  "say": [
+   "Fill both jars to the top.",
+   "Count the stones.",
+   "The jar holds more small stones."
+  ],
+  "answer": "The jar holds more small stones. Any numbers work. Small stones need more.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M118.5 157a44.5 43.5 0 1 1 89 0a44.5 43.5 0 1 1 -89 0z", "o"], ["paint", "M118.5 65a44.5 43.5 0 1 1 89 0a44.5 43.5 0 1 1 -89 0z", "o"], ["paint", "M210.5 157a44.5 43.5 0 1 1 89 0a44.5 43.5 0 1 1 -89 0z", "o"], ["paint", "M210.5 65a44.5 43.5 0 1 1 89 0a44.5 43.5 0 1 1 -89 0z", "o"], ["paint", "M439.5 172.33a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M439.5 111a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M439.5 49.67a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M500.83 172.33a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M500.83 111a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M500.83 49.67a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M562.17 172.33a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M562.17 111a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"], ["paint", "M562.17 49.67a29.17 28.17 0 1 1 58.33 0a29.17 28.17 0 1 1 -58.33 0z", "o"]]}]}
+ },
+ "youdo-5": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Count the shells in this pitcher: 3.",
+   "Draw a pitcher that is taller and wider.",
+   "Draw 6 shells in it.",
+   "So my pitcher holds more: 6 shells."
+  ],
+  "why": "A bigger pitcher has more space inside.",
+  "say": [
+   "This pitcher holds 3 shells.",
+   "Yours holds more.",
+   "My pitcher holds more: 6 shells."
+  ],
+  "answer": "4, 5, 6 or more shells work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M329 28L351 40H515V290H345V54z", "b"], ["path", "M515 80q71.4 0 64.6 75q-8.5 65 -64.6 65", "b"], ["paint", "M387.46 275.08h15.08v8.12h-15.08z", "o"], ["paint", "M395 278.56L371.41 254.27Q395 214.76 418.59 254.27z", "o"], ["paint", "M395 278.56L384.66 247.73", "o"], ["paint", "M395 278.56L395 244.32", "o"], ["paint", "M395 278.56L405.34 247.73", "o"], ["paint", "M387.46 217.08h15.08v8.12h-15.08z", "o"], ["paint", "M395 220.56L371.41 196.27Q395 156.76 418.59 196.27z", "o"], ["paint", "M395 220.56L384.66 189.73", "o"], ["paint", "M395 220.56L395 186.32", "o"], ["paint", "M395 220.56L405.34 189.73", "o"], ["paint", "M387.46 159.08h15.08v8.12h-15.08z", "o"], ["paint", "M395 162.56L371.41 138.27Q395 98.76 418.59 138.27z", "o"], ["paint", "M395 162.56L384.66 131.73", "o"], ["paint", "M395 162.56L395 128.32", "o"], ["paint", "M395 162.56L405.34 131.73", "o"], ["paint", "M457.46 275.08h15.08v8.12h-15.08z", "o"], ["paint", "M465 278.56L441.41 254.27Q465 214.76 488.59 254.27z", "o"], ["paint", "M465 278.56L454.66 247.73", "o"], ["paint", "M465 278.56L465 244.32", "o"], ["paint", "M465 278.56L475.34 247.73", "o"], ["paint", "M457.46 217.08h15.08v8.12h-15.08z", "o"], ["paint", "M465 220.56L441.41 196.27Q465 156.76 488.59 196.27z", "o"], ["paint", "M465 220.56L454.66 189.73", "o"], ["paint", "M465 220.56L465 186.32", "o"], ["paint", "M465 220.56L475.34 189.73", "o"], ["paint", "M457.46 159.08h15.08v8.12h-15.08z", "o"], ["paint", "M465 162.56L441.41 138.27Q465 98.76 488.59 138.27z", "o"], ["paint", "M465 162.56L454.66 131.73", "o"], ["paint", "M465 162.56L465 128.32", "o"], ["paint", "M465 162.56L475.34 131.73", "o"]]}]}
  }
 }

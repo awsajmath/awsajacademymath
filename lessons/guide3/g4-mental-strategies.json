@@ -165,15 +165,24 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "2,999 is 1 less than 3,000. Round and adjust.",
+   "ask": "What is 6,250 − 3,000?",
    "look_for": {
-    "right": "1: 5,741 · 2: 900. 9,000. · 3: a) 2,459 · 4: 5,300 − 1,999 = 3,301 (− 2,000, + 1). 3,301 + 3,000 = 6,301. QR 6,301.",
-    "mistake": "Picks b) 2,461 in problem 3: adds 1 instead of taking it away."
+    "right": "6,250 − 2,999 = 3,251 · 6,250 − 2,499 = 3,751. Any number from 2,299 to 3,199 that ends in 99.",
+    "mistake": "Takes away 1 more. It should add 1 back."
    }
   },
   {
    "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 5,741 · 2: 900. 9,000. · 3: a) 2,459 · 4: 5,300 − 1,999 = 3,301 (− 2,000, + 1). 3,301 + 3,000 = 6,301. QR 6,301. · 5: 6,250 − 2,999 = 3,251 · 6,250 − 2,499 = 3,751. Any number from 2,299 to 3,199 that ends in 99.",
+    "mistake": "Picks b) 2,461 in problem 3: adds 1 instead of taking it away."
+   }
+  },
+  {
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 3,724 − 999?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Only the hundreds digit changes.",
    "ask": "What are 4,150 + 100 and 4,150 − 100?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Check which digit changes.",
    "ask": "Which sentences are true?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Start with the ones and exchange when the top digit is smaller.",
    "ask": "What is 6,254 − 2,138?",
    "look_for": {
@@ -209,12 +218,21 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Let's think about what subtracting 1,000 does.",
    "ask": "Is Luay right?",
    "look_for": {
     "right": "No. 1,000 takes away 1 too many, so add 1 back. 5,241 − 999 = 4,242.",
     "mistake": "Agrees with Luay: takes away 1 more."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Find 2 digits that add to 13.",
+   "ask": "Which addition facts make 13?",
+   "look_for": {
+    "right": "9,000 + 4,000 = 13,000 · 8,000 + 5,000 = 13,000 · 7,000 + 6,000 = 13,000. You can also turn the digits around.",
+    "mistake": "Uses digits that add to 3."
    }
   }
  ]

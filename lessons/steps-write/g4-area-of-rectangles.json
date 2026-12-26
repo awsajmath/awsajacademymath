@@ -292,20 +292,22 @@
   "answer": "a), b) and d) have an area of 24 square cm."
  },
  "youdo-7": {
-  "goal": "We find: the area of the rug.",
+  "goal": "We find: one that works.",
   "steps": [
-   "The sides are 9 feet and 8 feet. That makes 8 rows of 9 squares.",
-   "8 rows of 9: 9 × 8.",
-   "Count in 9s on the number line, 8 jumps: 9, 18, 27, 36, 45, 54, 63.",
-   "So 9 × 8 = 72. The area is 72 square feet."
+   "Draw A with 2 rows of 3. The area is 6 squares.",
+   "2 × 6 = 12, so B has 12 squares.",
+   "Draw B with 4 rows of 3.",
+   "So the areas are 6 and 12 squares."
   ],
-  "why": "8 rows of 9 squares is 9 × 8. Area counts every square inside.",
+  "why": "2 times the rows gives 2 times the area.",
   "say": [
-   "8 rows of 9.",
-   "Count in 9s, 8 jumps.",
-   "The area is 72 square feet."
+   "Count the rows",
+   "and the squares in 1 row.",
+   "A = 6 squares B",
+   "= 12 squares"
   ],
-  "answer": "The area is 72 square feet."
+  "answer": "A = 6 squares B = 12 squares. Example: A is 2 by 3. B is 4 by 3.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A = 6 squares B = ? squares"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A = 6 squares B = ? squares"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["fill", 123.75, 42.25, 39.25, 39.25, "y"], ["fill", 123.75, 81.5, 39.25, 39.25, "y"], ["fill", 163.0, 42.25, 39.25, 39.25, "y"], ["fill", 163.0, 81.5, 39.25, 39.25, "y"], ["fill", 202.25, 42.25, 39.25, 39.25, "y"], ["fill", 202.25, 81.5, 39.25, 39.25, "y"], ["path", "M123.75 42.25L241.5 42.25L241.5 120.75L123.75 120.75z", "r"], ["fill", 359.25, 42.25, 39.25, 39.25, "y"], ["fill", 359.25, 81.5, 39.25, 39.25, "y"], ["fill", 359.25, 120.75, 39.25, 39.25, "y"], ["fill", 359.25, 160.0, 39.25, 39.25, "y"], ["fill", 398.5, 42.25, 39.25, 39.25, "y"], ["fill", 398.5, 81.5, 39.25, 39.25, "y"], ["fill", 398.5, 120.75, 39.25, 39.25, "y"], ["fill", 398.5, 160.0, 39.25, 39.25, "y"], ["fill", 437.75, 42.25, 39.25, 39.25, "y"], ["fill", 437.75, 81.5, 39.25, 39.25, "y"], ["fill", 437.75, 120.75, 39.25, 39.25, "y"], ["fill", 437.75, 160.0, 39.25, 39.25, "y"], ["path", "M359.25 42.25L477 42.25L477 199.25L359.25 199.25z", "r"], ["t", 182.625, 222.79999999999998, "A = 6", "r", 26], ["t", 418.125, 222.79999999999998, "B = 12", "r", 26]]}, {"k": "eq", "rows": ["A = 6 squares B = 12 squares"]}]]}
  },
  "warm-0": {
   "goal": "We find: 7 × 8 = ?",
@@ -370,36 +372,22 @@
   "answer": "95° is obtuse."
  },
  "youdo-6": {
-  "goal": "We find: the area of square A and the width of rectangle B.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Area of A: 6 × 6 = 36 square cm.",
-   "B has the same area: 9 × ? = 36.",
-   "Divide to find the missing side.",
-   "So 36 ÷ 9 = 4. The area of A is 36 square cm. The width of B is 4 cm."
+   "Area is length × width.",
+   "I need 2 numbers with a product of 40.",
+   "4 × 10 = 40.",
+   "So the sides can be 4 cm and 10 cm."
   ],
-  "why": "Same area means the same number of squares, in different rows.",
+  "why": "Different rectangles can have the same area.",
   "say": [
-   "A is 6 times 6.",
-   "B has the same area.",
-   "I divide by 9."
+   "Find 2 numbers",
+   "that multiply to make 40.",
+   "4 cm × 10 cm",
+   "= 40 square cm"
   ],
-  "answer": "The area of A is 36 square cm. The width of B is 4 cm.",
-  "pic": {
-   "fp": "1nhalmo",
-   "make": [
-    ["Make square A with tiles: 6 rows of 6.", {"k": "arr", "r": 6, "c": 6, "as": "sq", "top": "6", "side": "6"}],
-    ["Use the same 36 tiles for B. B is 9 long. Put 9 tiles in the first row.", {"k": "arr", "r": 1, "c": 9, "as": "sq", "top": "9"}],
-    ["Make more rows of 9 until all 36 tiles are used. Count the rows.", {"k": "arr", "r": 4, "c": 9, "as": "sq", "top": "9", "side": "?"}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 6 cm, same area and 9 cm.", {"k": "story", "nums": ["6 cm", "same area", "9 cm"], "q": "Find the area of A. Find the width of B."}],
-    ["Draw square A. It has 6 rows of 6 squares: 6 × 6 = 36.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 6], [0, 6]], "c": "o", "grid": true, "sides": ["6 cm", "6 cm", "", ""], "t": "A"}]}],
-    ["B has the same area, 36 squares. B is 9 cm long. We do not know the width.", {"k": "shape", "shapes": [{"p": [[0, 0], [9, 0], [9, 4], [0, 4]], "c": "g", "sides": ["9 cm", "?", "", ""], "t": "B", "in": "36 squares"}]}],
-    ["How many rows of 9 make 36? Count in 9s: 9, 18, 27, 36.", {"k": "line", "lo": 0, "hi": 36, "step": 3, "lab": 9, "jumps": [[0, 9, "9"], [9, 18, "9"], [18, 27, "9"], [27, 36, "9"]]}],
-    ["So write the area of A. Then count the rows of 9 to find the width of B.", [{"k": "arr", "r": 4, "c": 9, "as": "sq", "top": "9", "side": "?"}, {"k": "eq", "rows": ["9 × ? = 36"]}]]
-   ]
-  },
-  "fill": ["4", "4"]
+  "answer": "4 cm × 10 cm = 40 square cm · 5 cm × 8 cm = 40 square cm · 2 cm × 20 cm = 40 square cm. Also 1 and 40. Turned-around pairs are the same rectangle.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? cm × ? cm = 40 square cm"]}]], "write": [{"k": "eq", "rows": ["? cm × ? cm = 40 square cm"]}, {"k": "eq", "rows": ["? cm × ? cm = 40 square cm"]}, {"k": "eq", "rows": ["4 cm × 10 cm = 40 square cm"]}, {"k": "eq", "rows": ["4 cm × 10 cm = 40 square cm", "5 cm × 8 cm = 40 square cm", "2 cm × 20 cm = 40 square cm"]}]}
  },
  "wedo-3": {
   "goal": "We decide: is the area of a 4 cm by 3 cm rectangle 7 square cm?",

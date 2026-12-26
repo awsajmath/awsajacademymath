@@ -277,38 +277,22 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the times of the next 3 buses.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Add 25 minutes for each bus.",
-   "Bus 2: 07:50 + 10 minutes is 08:00. Add 15 more.",
-   "Bus 3: add 25 minutes again.",
-   "Bus 4: add 20 minutes to 09:00, then 5 more.",
-   "So the next buses leave at 08:15, 08:40 and 09:05."
+   "Pick a start: 08:10.",
+   "1 hour later is 09:10. 15 minutes more is 09:25.",
+   "Pick a Park time in between: 08:40.",
+   "So the times are 08:10, 08:40 and 09:25."
   ],
-  "why": "The bus comes every 25 minutes, and each new hour starts after 60 minutes.",
+  "why": "The bus stops in order, so the times go up.",
   "say": [
-   "Add 25 minutes each time.",
-   "Stop at the o'clock first.",
-   "08:15, 08:40, 09:05."
+   "The Park time",
+   "is between the other 2 times.",
+   "School 08:10 Park",
+   "08:40 Library 09:25"
   ],
-  "answer": "The next 3 buses are at 08:15, 08:40 and 09:05.",
-  "pic": {
-   "fp": "v8iloy",
-   "make": [
-    ["Set a clock to 07:50. This is the first bus.", {"k": "clock", "times": ["7:50"], "names": ["first bus"]}],
-    ["Turn on 25 minutes. First turn 10 minutes to 8 o'clock.", {"k": "clock", "times": ["7:50", "8:00"], "names": ["07:50", "08:00"], "shade": [50, 60]}],
-    ["Then turn 15 more minutes. 10 + 15 = 25. Write the time.", {"k": "clock", "times": ["8:00"], "names": ["turn 15 more"], "shade": [0, 15]}],
-    ["Turn on 25 minutes again, and again. Write each time.", {"k": "tab", "head": ["Bus 1", "Bus 2", "Bus 3", "Bus 4"], "rows": [["07:50", "?", "?", "?"]], "top": [[0, 1, "+ 25"], [1, 2, "+ 25"], [2, 3, "+ 25"]]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 25 minutes, 07:50 and 3 buses.", {"k": "story", "nums": ["25 minutes", "07:50", "3 buses"], "q": "What times are the next 3 buses?"}],
-    ["Draw a time line. Each bus is a jump of 25 minutes.", {"k": "open", "stops": ["07:50", "?", "?", "?"], "jumps": [[0, 1, "+ 25"], [1, 2, "+ 25"], [2, 3, "+ 25"]]}],
-    ["Make the first jump in 2 parts: 10 minutes to 08:00, then 15.", {"k": "open", "stops": ["07:50", "08:00", "?"], "at": [0, 10, 25], "jumps": [[0, 1, "+ 10"], [1, 2, "+ 15"]]}],
-    ["The last jump passes 09:00. Jump 20 to 09:00, then 5 more.", {"k": "open", "stops": ["?", "09:00", "?"], "at": [0, 20, 25], "jumps": [[0, 1, "+ 20"], [1, 2, "+ 5"]]}],
-    ["So write the 3 times on the time line.", {"k": "open", "stops": ["07:50", "?", "?", "?"], "jumps": [[0, 1, "+ 25"], [1, 2, "+ 25"], [2, 3, "+ 25"]]}]
-   ]
-  },
-  "fill": ["08:15", "08:40", "09:05"]
+  "answer": "School 08:10 Park 08:40 Library 09:25. Check: School to Library is 1 h 15 min.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["School 08:10 Park ? Library ?"]}]], "write": [{"k": "eq", "rows": ["School 08:10 Park ? Library ?"]}, {"k": "eq", "rows": ["School 08:10 Park ? Library 09:25"]}, {"k": "eq", "rows": ["School 08:10 Park 08:40 Library 09:25"]}, {"k": "eq", "rows": ["School 08:10 Park 08:40 Library 09:25"]}]}
  },
  "ido-0": {
   "goal": "We find: the duration from 09:54 to 11:12.",
@@ -521,38 +505,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the latest train for Sara, and how long the trip is.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Train 3 gets there at 11:33. This is after 11:10. Too late.",
-   "Train 2 gets there at 11:05. This is before 11:10.",
-   "Train 2 leaves Al Wakra at 10:20.",
-   "10:20 to 11:00 is 40 min. 11:00 to 11:05 is 5 min.",
-   "So Sara takes Train 2. 40 + 5 = 45. The trip is 45 minutes."
+   "Pick a start before 10:00: 09:45.",
+   "From 09:45 to 10:00 is 15 minutes.",
+   "35 − 15 = 20 more minutes.",
+   "So the trip is 09:45 to 10:20."
   ],
-  "why": "Look at the end time first. Then find the start time of the same train.",
+  "why": "1 hour is 60 minutes, so we stop at 10:00.",
   "say": [
-   "11:33 is too late.",
-   "11:05 is before 11:10.",
-   "40 and 5 make 45 minutes."
+   "Go to 10:00 first.",
+   "Then add the rest.",
+   "09:45 to 10:20"
   ],
-  "answer": "Train 2 is the latest train. It takes 45 minutes, from 10:20 to 11:05.",
-  "pic": {
-   "fp": "26icfa",
-   "make": [
-    ["Use the metro schedule. Put a green paper strip under the Stadium row.", {"k": "own", "marks": [["fill", -4, 293, 596, 9, "g"]], "crop": [-8, -2, 605, 308]}],
-    ["Sara must be there by 11:10. Train 3 comes at 11:33. This is too late. Cover it.", {"k": "own", "marks": [["fill", -4, 293, 596, 9, "g"], ["fill", 453, 4, 132, 290, "w"]], "crop": [-8, -2, 605, 308]}],
-    ["Look at the trains that are left. Find the latest time in the Stadium row.", {"k": "own", "marks": [["fill", -4, 293, 596, 9, "g"], ["fill", 453, 4, 132, 290, "w"], ["arrow", 150, 283, 440, 283, "r"]], "crop": [-8, -2, 605, 308]}],
-    ["Move your finger up to Al Wakra. Read when that train leaves. Write 2 times on cards.", [{"k": "own", "marks": [["fill", 453, 4, 132, 290, "w"], ["ring", 7, 67, 180, 48], ["ring", 7, 241, 180, 48]], "crop": [-8, -2, 605, 308]}, {"k": "cards", "items": [["?", "leaves"], ["?", "gets there"]]}]]
-   ],
-   "see": [
-    ["Read it two times. Teacher reads, class says it back. Sara must be at the Stadium by 11:10.", {"k": "own", "marks": [["ring", 7, 243, 180, 44]], "crop": [-8, -2, 605, 308]}],
-    ["Look at the Stadium row. These are the times the trains get there.", {"k": "own", "marks": [["path", "M7,240 H582 V290 H7 Z", "g"]], "crop": [-8, -2, 605, 308]}],
-    ["Put 11:10 on a time line. T1, T2 and T3 are when the 3 trains get there.", [{"k": "own", "h": 120, "marks": [["fill", -6, 176, 600, 60.5, "w"], ["t", 255, 210, "Train 1", "b", 26], ["t", 387, 210, "Train 2", "b", 26], ["t", 519, 210, "Train 3", "b", 26], ["ring", 199, 243, 112, 44], ["ring", 331, 243, 112, 44], ["ring", 463, 243, 112, 44]], "crop": [-8, 186, 605, 110]}, {"k": "line", "lo": 630, "hi": 705, "step": 5, "fmt": "t", "lab": [635, 650, 665, 693], "pts": [[635, "T1", "o"], [665, "T2", "o"], [670, "11:10", "r"], [693, "T3, 11:33", "o"]]}]],
-    ["Sara needs a train before 11:10. The latest one is the nearest to 11:10.", [{"k": "own", "h": 120, "marks": [["fill", -6, 176, 600, 60.5, "w"], ["t", 255, 210, "Train 1", "b", 26], ["t", 387, 210, "Train 2", "b", 26], ["t", 519, 210, "Train 3", "b", 26], ["path", "M7,240 H582 V290 H7 Z", "g"]], "crop": [-8, 186, 605, 110]}, {"k": "line", "lo": 630, "hi": 705, "step": 5, "fmt": "t", "lab": [635, 650, 665, 693], "pts": [[635, "T1", "o"], [665, "T2", "o"], [670, "11:10", "r"], [693, "T3, 11:33", "n"]], "shade": [[630, 670, "y"]]}]],
-    ["So write the train. Find when it leaves Al Wakra. Jump to 11:00, then to the end.", [{"k": "own", "marks": [["path", "M7,66 H582 V116 H7 Z", "g"], ["path", "M7,240 H582 V290 H7 Z", "g"]], "crop": [-8, -2, 605, 308]}, {"k": "open", "stops": ["?", "11:00", "?"], "at": [0, 40, 55], "jumps": [[0, 1, "? min"], [1, 2, "? min"]]}]]
-   ]
-  },
-  "fill": ["10:20", "11:05", "40", "5"]
+  "answer": "09:45 to 10:20 · 09:30 to 10:05 · 09:50 to 10:25. The start can be any time from 09:26 to 09:59.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["09:45 to ?"]}]], "write": [{"k": "eq", "rows": ["09:45 to ?"]}, {"k": "eq", "rows": ["09:45 to ?"]}, {"k": "eq", "rows": ["09:45 to ?"]}, {"k": "eq", "rows": ["09:45 to 10:20", "09:30 to 10:05", "09:50 to 10:25"]}]}
  },
  "exit-1": {
   "goal": "We find: the time of the next bus at the Souq.",

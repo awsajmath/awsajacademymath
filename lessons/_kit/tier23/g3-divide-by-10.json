@@ -28,6 +28,8 @@
   "a14d4a717d": "Choice of 2: show 46 and 406. Ask, which has every digit moved 1 place right?",
   "b28b100740": "Smaller: 80 pencils in boxes of 10 first, then 180.",
   "fa8e9bbaf9": "Smaller: 30 ÷ 10 with 3 rows first, then 70 ÷ 10.",
-  "6d182c3501": "Smaller: ? ÷ 10 = 4 first. 4 tens are 40, so 40 ÷ 10 = 4."
+  "6d182c3501": "Smaller: ? ÷ 10 = 4 first. 4 tens are 40, so 40 ÷ 10 = 4.",
+  "c3d82827f1": "Give the first number. The student finds the rest, then tries a different first number.",
+  "1a0f76b01c": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

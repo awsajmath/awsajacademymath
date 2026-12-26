@@ -303,21 +303,20 @@
   "answer": "100 more than 718 is 818. The hundreds digit changes."
  },
  "youdo-6": {
-  "goal": "We find: the number that 10 more makes 297.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "297 is 10 more than the number.",
-   "Then the number is 10 less than 297.",
-   "9 tens − 1 ten = 8 tens.",
-   "Check: 10 more than 287 is 297.",
-   "So the number is 287."
+   "Pick 10 more.",
+   "The number must be 10 less than 297.",
+   "297 − 10 = 287.",
+   "So 10 more than 287 is 297."
   ],
-  "why": "10 less undoes 10 more: 297 − 10 = 287.",
+  "why": "More and less are opposites.",
   "say": [
-   "I work backward.",
-   "10 less than 297 is 287.",
+   "10 more than 287 is 297.",
    "10 more than 287 is 297."
   ],
-  "answer": "10 more than 287 is 297."
+  "answer": "10 more than 287 is 297 · 100 less than 397 is 297 · 1 less than 298 is 297. Also 296 (1 more), 197 (100 more) and 307 (10 less).",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["10 more than ? is 297."]}]], "write": [{"k": "eq", "rows": ["10 more than ? is 297."]}, {"k": "eq", "rows": ["10 more than ? is 297."]}, {"k": "eq", "rows": ["10 more than 287 is 297."]}, {"k": "eq", "rows": ["10 more than 287 is 297.", "100 less than 397 is 297.", "1 less than 298 is 297."]}]}
  },
  "youdo-7": {
   "goal": "We decide: is 1 more than 459 equal to 4510?",
@@ -421,5 +420,21 @@
    "1 less than 600 is 599."
   ],
   "answer": "1 less than 600 is 599."
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick a number with 0 tens: 504.",
+   "Exchange 1 hundred for 10 tens.",
+   "Take away 1 ten. 9 tens are left.",
+   "So 10 less than 504 is 494."
+  ],
+  "why": "With 0 tens, we need a ten from the hundreds.",
+  "say": [
+   "0 tens: we must exchange 1 hundred.",
+   "10 less than 504 is 494"
+  ],
+  "answer": "10 less than 504 is 494 · 10 less than 300 is 290 · 10 less than 709 is 699. Check: the first number has 0 tens.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["10 less than 504 is ?"]}]], "write": [{"k": "eq", "rows": ["10 less than 504 is ?"]}, {"k": "eq", "rows": ["10 less than 504 is ?"]}, {"k": "eq", "rows": ["10 less than 504 is ?"]}, {"k": "eq", "rows": ["10 less than 504 is 494", "10 less than 300 is 290", "10 less than 709 is 699"]}]}
  }
 }

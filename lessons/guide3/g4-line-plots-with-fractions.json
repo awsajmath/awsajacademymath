@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Add one fraction for each X, so add 3/8 twice.",
-   "ask": "How many laps did all the students run?",
+   "say": "The other 3 X go between the shortest and the longest.",
+   "ask": "If the shortest is 3 eighths, what is the longest?",
    "look_for": {
-    "right": "24/8 = 3 laps",
-    "mistake": "Writes 21/8: adds 3/8 only once, not once for each X."
+    "right": "Longest 7/8 − shortest 3/8 = 4/8. Check: 5 X, with 4 spaces from first to last.",
+    "mistake": "Counts the marks, not the spaces between them."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 3 shells · 2: 2/8 : 1 X · 4/8 : 3 X · 5/8 : 1 X · 7/8 : 1 X · 3: 1/8 + 3/8 + 3/8 + 4/8 + 6/8 + 7/8 = 24/8 = 3 laps",
+    "right": "1: 3 shells · 2: 2/8 : 1 X · 4/8 : 3 X · 5/8 : 1 X · 7/8 : 1 X · 3: Longest 7/8 − shortest 3/8 = 4/8. Check: 5 X, with 4 spaces from first to last.",
     "mistake": "3: writes 21/8: adds 3/8 only once, not once for each X."
    }
   },
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Count the X marks first: 4.",
-   "ask": "What is the total laps?",
+   "say": "Add the numerators to make 7.",
+   "ask": "If 2 bugs are 1 and 2 eighths, how long is the third?",
    "look_for": {
-    "right": "2/8 + 3/8 + 3/8 + 6/8 = 14/8 = 1 6/8 laps",
-    "mistake": "Writes 11/8: adds each column once."
+    "right": "1/8 + 2/8 + 4/8 = 7/8 · 1/8 + 3/8 + 3/8 = 7/8 · 2/8 + 2/8 + 3/8 = 7/8. Also 1, 1 and 5 eighths. Order does not matter.",
+    "mistake": "Adds the denominators too."
    }
   },
   {

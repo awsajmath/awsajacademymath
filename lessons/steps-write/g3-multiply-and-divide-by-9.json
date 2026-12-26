@@ -297,20 +297,22 @@
   "answer": "11 × 9 = 99, so we circle c) 99."
  },
  "youdo-6": {
-  "goal": "We find: how many pens does Sara have now?",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "4 boxes. 9 pens in each box.",
-   "4 × 9: 4 × 10 = 40. Take away 4: 36.",
-   "Sara gives away 6. Subtract: 36 − 6 = 30.",
-   "So 4 × 9 = 36. Sara has 30 pens now."
+   "6 × 10 = 60, so 6 × 9 = 54. That is too small.",
+   "7 × 10 = 70, so 7 × 9 = 63. That is greater than 60.",
+   "8, 9 and 10 make even more.",
+   "So the numbers are 7, 8, 9 and 10."
   ],
-  "why": "4 boxes of 9 is 36 pens, and 36 − 6 = 30.",
+  "why": "Each new group adds 9.",
   "say": [
-   "4 × 10 = 40.",
-   "40 − 4 = 36.",
-   "36 − 6 = 30."
+   "Think of 10s first.",
+   "Then take away.",
+   "The numbers are 7,",
+   "8, 9 and 10."
   ],
-  "answer": "4 × 9 = 36, so Sara has 30 pens now."
+  "answer": "7, 8, 9 and 10.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 9 > 60"]}]], "write": [{"k": "eq", "rows": ["? × 9 > 60"]}, {"k": "eq", "rows": ["? × 9 > 60"]}, {"k": "eq", "rows": ["? × 9 > 60"]}, {"k": "eq", "rows": ["? × 9 > 60"]}]}
  },
  "youdo-7": {
   "goal": "We decide: is Majid right that 7 × 9 = 70 − 7?",
@@ -399,5 +401,23 @@
    "That is 6 boxes."
   ],
   "answer": "There are 6 boxes."
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick a number: 5.",
+   "5 × 10 = 50.",
+   "Each group has 1 too many. Take away 5.",
+   "So 5 × 9 = 50 − 5 = 45."
+  ],
+  "why": "9 is 1 less than 10 in every group.",
+  "say": [
+   "5 tens is 50.",
+   "Take away 5.",
+   "5 × 9",
+   "= 50 − 5 = 45"
+  ],
+  "answer": "5 × 9 = 50 − 5 = 45 · 8 × 9 = 80 − 8 = 72. Check: take away the number you picked.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["5 × 9 = ? − 5 = ?"]}]], "write": [{"k": "eq", "rows": ["5 × 9 = ? − 5 = ?"]}, {"k": "eq", "rows": ["5 × 9 = 50 − 5 = ?"]}, {"k": "eq", "rows": ["5 × 9 = 50 − 5 = ?"]}, {"k": "eq", "rows": ["5 × 9 = 50 − 5 = 45", "8 × 9 = 80 − 8 = 72"]}]}
  }
 }

@@ -456,5 +456,23 @@
    "Add the exchanged digit."
   ],
   "answer": "46 × 3 = 138."
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Try 4: 0.543 is less than 0.546. No.",
+   "Try 5: 0.553 works.",
+   "6 and 7 work too: 0.563 and 0.573.",
+   "Try 8: 0.583 is not less than 0.583. No.",
+   "So the digits are 5, 6 and 7."
+  ],
+  "why": "We compare tenths, then hundredths, then thousandths.",
+  "say": [
+   "The tenths are the same.",
+   "Look at the hundredths.",
+   "The digits are 5, 6 and 7."
+  ],
+  "answer": "5, 6 and 7. With 8, the last 2 numbers are equal.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["0.546 < 0.5?3 < 0.583"]}]], "write": [{"k": "eq", "rows": ["0.546 < 0.5?3 < 0.583"]}, {"k": "eq", "rows": ["0.546 < 0.5?3 < 0.583"]}, {"k": "eq", "rows": ["0.546 < 0.5?3 < 0.583"]}, {"k": "eq", "rows": ["0.546 < 0.5?3 < 0.583"]}, {"k": "eq", "rows": ["0.546 < 0.5?3 < 0.583"]}]}
  }
 }

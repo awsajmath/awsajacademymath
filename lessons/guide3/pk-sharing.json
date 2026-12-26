@@ -15,8 +15,9 @@
   {"n": 13, "say": "Share 9 cookies between 3 teddies, one at a time.", "ask": "How many each?", "look_for": {"right": "3 each: 3 in each, 9 in all.", "mistake": "Counts all 9 and says 9 each."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "Does each plate have the same number?", "look_for": {"right": "2 cookies on each plate", "mistake": "Puts more on 1 plate."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "Are there more buttons to share?", "look_for": {"right": "2 buttons for each teddy", "mistake": "Gives 1 button to each teddy and stops."}},
-  {"n": 16, "say": "Let's check our answers.", "ask": "How many buttons does each teddy get?", "look_for": {"right": "1: 2 cookies on each plate · 2: 2 buttons each", "mistake": "Draws 4 buttons each: shares between 2, not 4."}},
-  {"n": 17, "say": "Share 8 cookies and draw them.", "ask": "How many on each plate?", "look_for": {"right": "4 on each plate (8 in all).", "mistake": "Draws 5 and 3: does not share one at a time."}},
-  {"n": 18, "say": "Share the 3 apples, one at a time.", "ask": "How many apples does each teddy get?", "look_for": {"right": "1 apple each.", "mistake": "Circles 3: counts all the apples."}},
-  {"n": 19, "say": "Share one at a time and look.", "ask": "Is there one left over?", "look_for": {"right": "2 on each plate; 1 cookie circled (left over).", "mistake": "Draws 3 on one plate and 2 on the other."}}
+  {"n": 16, "say": "Share one at a time.", "ask": "Does each teddy have the same?", "look_for": {"right": "3 teddies. 2 buttons each. 2 teddies get 3 buttons each.", "mistake": "Gives one teddy more buttons."}},
+  {"n": 17, "say": "Let's check our answers.", "ask": "How many buttons does each teddy get?", "look_for": {"right": "1: 2 cookies on each plate · 2: 2 buttons each · 3: 3 teddies. 2 buttons each. 2 teddies get 3 buttons each.", "mistake": "Draws 4 buttons each: shares between 2, not 4."}},
+  {"n": 18, "say": "Share 8 cookies and draw them.", "ask": "How many on each plate?", "look_for": {"right": "4 on each plate (8 in all).", "mistake": "Draws 5 and 3: does not share one at a time."}},
+  {"n": 19, "say": "Share the 3 apples, one at a time.", "ask": "How many apples does each teddy get?", "look_for": {"right": "1 apple each.", "mistake": "Circles 3: counts all the apples."}},
+  {"n": 20, "say": "Same on both plates. 1 more is left.", "ask": "Are the 2 plates the same?", "look_for": {"right": "7 cookies make 3 each and 1 left over. You could start with 3, 5, 7 or 9.", "mistake": "Puts the left over cookie on a plate."}}
  ]}

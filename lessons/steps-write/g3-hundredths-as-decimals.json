@@ -414,5 +414,22 @@
    "The denominator stays 8."
   ],
   "answer": "3 eighths"
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "4 tenths make 0.4.",
+   "3 tenths and 1 hundredth make 0.31.",
+   "2 and 2 make 0.22. 1 and 3 make 0.13.",
+   "4 hundredths make 0.04.",
+   "So there are 5 numbers."
+  ],
+  "why": "Tenths go first after the point, then hundredths.",
+  "say": [
+   "Change 1 counter each time.",
+   "There are 5 numbers."
+  ],
+  "answer": "There are 5 numbers. 0.4, 0.31, 0.22, 0.13 and 0.04.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}]}
  }
 }

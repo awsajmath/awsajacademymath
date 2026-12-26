@@ -202,24 +202,21 @@
   "keep": [0, [{"k": "line", "lo": 0, "hi": 36, "step": 9, "lab": 9, "jumps": [[0, 9, "+9"], [9, 18, "+9"], [18, 27, "+9"], [27, 36, "+9"]]}, {"k": "eq", "rows": ["9 × ? = 36"], "size": 36}], [{"k": "line", "lo": 0, "hi": 36, "step": 9, "lab": 9, "jumps": [[0, 9, "1"], [9, 18, "2"], [18, 27, "3"], [27, 36, "4"]]}, {"k": "arr", "r": 4, "c": 9, "as": "sq", "top": "9 cm", "side": "4 cm"}], [{"k": "shape", "shapes": [{"p": [[0, 0], [9, 0], [9, 4], [0, 4]], "sides": ["9 cm", "4 cm", "9 cm", "4 cm"], "trace": [0, 1, 2], "in": "36 square cm"}]}, {"k": "eq", "rows": ["9 + 4 = 13      13 + 9 = 22"], "size": 32}], [{"k": "shape", "shapes": [{"p": [[0, 0], [9, 0], [9, 4], [0, 4]], "sides": ["9 cm", "4 cm", "9 cm", "4 cm"], "trace": [0, 1, 2, 3], "in": "36 square cm"}]}, {"k": "eq", "rows": ["22 + 4 = 26      Perimeter = 26 cm"], "size": 30}]]
  },
  "youdo-7": {
-  "goal": "We find: the area and the perimeter of the classroom.",
+  "goal": "We find: one that works.",
   "steps": [
-   "The sides are 9 feet and 8 feet. That makes 8 rows of 9 squares.",
-   "8 rows of 9: 9 × 8.",
-   "Count in 9s on the number line, 8 jumps: 9, 18, 27, 36, 45, 54, 63.",
-   "9 × 8 = 72. The area is 72 square feet.",
-   "Now the perimeter. Add each side once: 9 + 8 = 17. 17 + 9 = 26.",
-   "So 26 + 8 = 34. The perimeter is 34 feet. The area is 72 square feet."
+   "Break 10 into 2 rectangles: 8 and 2.",
+   "Draw a 4 by 2 rectangle.",
+   "Put 2 squares side by side on top, at the left end. Count around it.",
+   "So the perimeter is 14."
   ],
-  "why": "Area counts the squares inside: 9 × 8. Perimeter adds every side once.",
+  "why": "Shapes with the same area can have different perimeters.",
   "say": [
-   "8 rows of 9.",
-   "Area is 72 square feet.",
-   "Add each side once.",
-   "Perimeter is 34 feet."
+   "Count squares for area.",
+   "Count sides for perimeter.",
+   "Shape 1: perimeter = 14"
   ],
-  "answer": "The area is 72 square feet. The perimeter is 34 feet.",
-  "keep": [{"k": "arr", "r": 8, "c": 9, "as": "sq", "top": "9 feet", "side": "8 feet"}, [{"k": "arr", "r": 8, "c": 9, "as": "sq", "top": "9 feet", "side": "8 feet"}, {"k": "eq", "rows": ["9 × 8 = ?"], "size": 36}], 1, [{"k": "arr", "r": 8, "c": 9, "as": "sq", "top": "9 feet", "side": "8 feet"}, {"k": "eq", "rows": ["9 × 8 = 72", "Area = 72 square feet"], "size": 32}], [{"k": "shape", "shapes": [{"p": [[0, 0], [9, 0], [9, 8], [0, 8]], "sides": ["9 feet", "8 feet", "9 feet", "8 feet"], "trace": [0, 1, 2], "in": "72 square feet"}]}, {"k": "eq", "rows": ["9 + 8 = 17      17 + 9 = 26"], "size": 32}], [{"k": "shape", "shapes": [{"p": [[0, 0], [9, 0], [9, 8], [0, 8]], "sides": ["9 feet", "8 feet", "9 feet", "8 feet"], "trace": [0, 1, 2, 3], "in": "72 square feet"}]}, {"k": "eq", "rows": ["26 + 8 = 34      Perimeter = 34 feet"], "size": 30}]]
+  "answer": "Shape 1: perimeter = 14 · Shape 2: perimeter = 16. L shapes in a 3 by 4 rectangle have perimeter 14.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Shape 1: perimeter = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Shape 1: perimeter = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["Shape 1: perimeter = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["Shape 1: perimeter = ?"]}], [{"k": "own", "marks": [["path", "M45.25 238.5L202.25 238.5L202.25 160L123.75 160L123.75 120.75L45.25 120.75z", "r"], ["t", 143.375, 61.875, "perimeter 14", "r", 24], ["path", "M359.25 238.5L516.25 238.5L516.25 199.25L437.75 199.25L437.75 81.5L359.25 81.5z", "b"], ["t", 457.375, 61.875, "perimeter 16", "b", 24]]}, {"k": "eq", "rows": ["Shape 1: perimeter = 14", "Shape 2: perimeter = 16"]}]]}
  },
  "warm-0": {
   "goal": "We find: 12 × 7 = ?",

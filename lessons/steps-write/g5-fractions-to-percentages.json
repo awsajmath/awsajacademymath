@@ -270,37 +270,22 @@
   "answer": "1/5, 2/10 and 20/100 equal 20%."
  },
  "youdo-7": {
-  "goal": "We find: the percent of students who walk.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "2/5 come by car. 2/5 = 40/100 = 40%.",
-   "Car and bus: 40% + 37% = 77%.",
-   "The whole is 100%.",
-   "So 100% − 77% = 23% walk."
+   "Color 3 columns red: 3 tenths = 30%.",
+   "Color 4 columns blue: 2 fifths = 40%.",
+   "30 + 40 = 70 and 100 − 70 = 30.",
+   "So 30% is green."
   ],
-  "why": "Car and bus are 77%, and the rest of 100% is 23%.",
+  "why": "The whole square is 100 hundredths.",
   "say": [
-   "2/5 is 40%.",
-   "40% and 37% is 77%.",
-   "The rest is 23%."
+   "1 tenth is 1 column.",
+   "1 fifth is 2 columns.",
+   "red 3/10 = 30% blue 2/5",
+   "= 40% green = 30%"
   ],
-  "answer": "23% walk.",
-  "pic": {
-   "fp": "1k4qwq2",
-   "make": [
-    ["Take a hundred square for all the students. 1/5 is 2 columns: 20 squares.", {"k": "sq100", "n": 20, "names": ["1/5"]}],
-    ["2/5 come by car. Color 4 columns orange: 40 squares.", {"+": 1, "n": 40, "names": ["car"]}],
-    ["37% come by bus. Color 37 more squares green.", {"+": 1, "n2": 37, "names": ["car and bus"]}],
-    ["The white squares are the students who walk. Count the white squares.", {"+": 1, "names": ["white: walk"]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 2/5 and 37%.", {"k": "story", "nums": ["2/5", "37%"], "q": "What percent of the students walk?"}],
-    ["Draw a bar for all the students: 100%. Cut it into 5 parts of 20%. Car: 2 parts, 40%.", {"k": "bar", "rows": [{"top": "100%", "n": [5, 20, "20%", "o"], "shade": 2, "under": [[0, 1, "car 40%"]]}]}],
-    ["Draw the bus part next to the car part: 37%. The rest walk.", {"k": "bar", "rows": [{"top": "100%", "parts": [[40, "40%", "o"], [37, "37%", "g"], [23, "?", "w"]], "under": [[0, 0, "car"], [1, 1, "bus"], [2, 2, "walk"]]}]}],
-    ["Put car and bus together: 40% + 37% = 77%.", {"k": "bar", "rows": [{"top": "100%", "parts": [[40, "40%", "o"], [37, "37%", "g"], [23, "?", "w"]], "under": [[0, 1, "77%"], [2, 2, "walk"]]}]}],
-    ["So take 77% away from 100%. Write the percent who walk.", {"k": "bar", "rows": [{"top": "100%", "parts": [[77, "77%", "n"], [23, "?", "w"]], "under": [[0, 0, "car and bus"], [1, 1, "walk"]]}]}]
-   ]
-  },
-  "fill": ["23"]
+  "answer": "Red 3/10 = 30% blue 2/5 = 40% green = 30%. Check: the 3 percents add to 100%.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["red 3/10 = 30% blue ?/5 = ?% green = 30%"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["red 3/10 = 30% blue ?/5 = ?% green = 30%"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["fill", 155.0, 3.0, 99.0, 330.0, "r"], ["t", 204.5, 168.0, "30%", "k", 30], ["fill", 254.0, 3.0, 132.0, 330.0, "b"], ["t", 320.0, 168.0, "40%", "k", 30], ["fill", 386.0, 3.0, 99.0, 330.0, "g"], ["t", 435.5, 168.0, "30%", "k", 30]]}, {"k": "eq", "rows": ["red 3/10 = 30% blue 2/5 = 40% green = 30%"]}]]}
  },
  "exit-1": {
   "goal": "We find: 3 fifths as a percentage, and the × number.",
@@ -427,5 +412,23 @@
    "Then read the percent."
   ],
   "answer": "9/10 = 9% is false (90%); 1/5 = 20% is true; 3/20 = 15% is true."
+ },
+ "youdo-9": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "20 × 5 = 100, so 1 twentieth is 5%.",
+   "10 twentieths is 50%. 15 twentieths is 75%.",
+   "The numerator is between 10 and 15.",
+   "So the numerators are 11, 12, 13 and 14."
+  ],
+  "why": "Percent means out of 100.",
+  "say": [
+   "20 × 5 = 100.",
+   "So multiply the top by 5.",
+   "The numerators are 11,",
+   "12, 13 and 14."
+  ],
+  "answer": "11, 12, 13 and 14. They are 55%, 60%, 65% and 70%.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["50% < ?/20 < 75%"]}]], "write": [{"k": "eq", "rows": ["50% < ?/20 < 75%"]}, {"k": "eq", "rows": ["50% < ?/20 < 75%"]}, {"k": "eq", "rows": ["50% < ?/20 < 75%"]}, {"k": "eq", "rows": ["50% < ?/20 < 75%"]}]}
  }
 }

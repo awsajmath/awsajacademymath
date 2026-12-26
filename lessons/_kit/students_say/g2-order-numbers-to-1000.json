@@ -28,6 +28,8 @@
   "64f96877ec": "99 has *no hundreds*. / Then I compare the tens, / then the ones. | [99], [900], [909], [990].",
   "3159a3a6a6": "Most to least. / I compare the *hundreds*, / then tens and ones. | [279], [199], [195], [179] riyals.",
   "739d317144": "Most to least. / I compare the *hundreds*, / then the tens. | [520], [250], [205] riyals.",
-  "061519bfbf": "Same hundreds: / I compare the *tens*. / 1 ten is less than 3 tens. | 341, [413], [431]."
+  "061519bfbf": "Same hundreds: / I compare the *tens*. / 1 ten is less than 3 tens. | 341, [413], [431].",
+  "9a67a30b60": "Look at the hundreds first. | [258] , [528] , [852]",
+  "1be1a24c81": "Both numbers are between 405 and 429. | 405 , [412] , [420] , 429"
  }
 }

@@ -755,5 +755,23 @@
   ],
   "answer": "False. Each side meets the other 2 sides.",
   "pic": {"fp": "10qkyms", "first": true, "make": [["Make a right triangle with 3 straws. The ends must touch.", {"k": "own"}], ["Pick up 2 straws. Where do they touch?", {"k": "own", "marks": [["line", 8.0, 8.0, 248.0, 198.0, "g"], ["line", 248.0, 198.0, 8.0, 198.0, "g"], ["dot", 248.0, 198.0, "r"]]}], ["Try to make 2 straws parallel. Can the 3 straws still close the shape?", {"k": "own", "marks": [["line", 8.0, 8.0, 248.0, 198.0, "g"], ["line", 248.0, 198.0, 8.0, 198.0, "g"]]}]], "see": [["Look at the triangle. Parallel sides never meet.", {"k": "own"}], ["Look at the red side. Does it meet the other 2 sides?", {"k": "own", "marks": [["line", 248.0, 198.0, 8.0, 198.0, "r"], ["dot", 248.0, 198.0, "r"], ["dot", 8.0, 198.0, "r"]]}], ["Look at another side. Does it meet the other 2 sides?", {"k": "own", "marks": [["line", 8.0, 8.0, 248.0, 198.0, "r"], ["dot", 8.0, 8.0, "r"], ["dot", 248.0, 198.0, "r"]]}], ["So look at the last side. Are any 2 sides parallel? Circle True or False.", {"k": "own", "marks": [["line", 8.0, 198.0, 8.0, 8.0, "r"], ["dot", 8.0, 198.0, "r"], ["dot", 8.0, 8.0, "r"]]}]], "w": [0, 1, 2, 3]}
+ },
+ "youdo-9": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "2 pairs: draw a rectangle.",
+   "1 pair: draw a flat top and a longer flat bottom. Join the ends.",
+   "0 pairs: draw 4 sides that all lean in different ways.",
+   "So the shapes have 2 pairs, 1 pair and 0 pairs."
+  ],
+  "why": "2 sides that never meet make 1 pair.",
+  "say": [
+   "Look at the sides that",
+   "are across from each other.",
+   "The shapes have 2 pairs,",
+   "1 pair and 0 pairs."
+  ],
+  "answer": "The shapes have 2 pairs, 1 pair and 0 pairs. Check: parallel sides stay the same distance apart.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M55.29 14L161.18 49.29L196.47 155.18L20 119.88z", "r"], ["t", 108.23529411764707, 190.47058823529414, "0 pairs", "r", 26], ["path", "M267.06 49.29L337.65 49.29L408.24 155.18L231.76 155.18z", "b"], ["t", 320.0, 190.47058823529414, "1 pair", "b", 26], ["path", "M514.12 49.29L620 49.29L584.71 155.18L478.82 155.18z", "g"], ["t", 549.4117647058824, 190.47058823529414, "2 pairs", "g", 26]]}]}
  }
 }

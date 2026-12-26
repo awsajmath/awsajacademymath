@@ -17,12 +17,13 @@
   {"n": 15, "say": "Now try this one on your own.", "ask": "How many cubes from end to end?", "look_for": {"right": "7", "mistake": "Skips a cube, or counts one 2 times."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "How many cubes from end to end?", "look_for": {"right": "5", "mistake": "Skips a cube, or counts one 2 times."}},
   {"n": 17, "say": "Now try this one on your own.", "ask": "How many paper clips from end to end?", "look_for": {"right": "2", "mistake": "Skips a paper clip, or counts one 2 times."}},
-  {"n": 18, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 4 · 2: 7 · 3: 5 · 4: 2", "mistake": "Writes 5 (counting a cube twice)."}},
-  {"n": 19, "say": "Show me what you learned today.", "ask": "How long is the pencil?", "look_for": {"right": "5", "mistake": "Writes 6: counts a cube twice."}},
-  {"n": 20, "say": "Let's check Noor.", "ask": "Is Noor right?", "look_for": {"right": "No.", "mistake": "Says Yes: counts all 8 cubes, not from the straw's start."}},
-  {"n": 21, "say": "Let's find the longer one.", "ask": "Which one is longer?", "look_for": {"right": "the straw (6 cubes is longer than 3 cubes)", "mistake": "Circles the crayon: mixes up longer and shorter."}},
-  {"n": 22, "say": "Let's check Asma.", "ask": "Is Asma right?", "look_for": {"right": "No.", "mistake": "Says Yes: counts 5 cubes and misses the gaps."}},
-  {"n": 23, "say": "Let's check Rashid.", "ask": "Is Rashid right?", "look_for": {"right": "No.", "mistake": "Says Yes: both are 3, but the units are not the same."}},
-  {"n": 24, "say": "Let's draw a ribbon 5 cubes long.", "ask": "Where does the ribbon end?", "look_for": {"right": "a ribbon from the start line to the end of cube 5", "mistake": "Draws to the middle of cube 5."}},
-  {"n": 25, "say": "Let's check Joud.", "ask": "Is Joud right?", "look_for": {"right": "No. The pen does not start level. It is 4 cubes long.", "mistake": "Says Yes: counts all 6 cubes, not from the pen's start."}}
+  {"n": 18, "say": "Start at the line. Go past 4 cubes.", "ask": "How many cubes long is the crayon?", "look_for": {"right": "The straw is 6 cubes long. The crayon is 4 cubes. 5 to 10 cubes are right.", "mistake": "Does not start at the line."}},
+  {"n": 19, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 4 · 2: 7 · 3: 5 · 4: 2 · 5: The straw is 6 cubes long. The crayon is 4 cubes. 5 to 10 cubes are right.", "mistake": "Writes 5 (counting a cube twice)."}},
+  {"n": 20, "say": "Show me what you learned today.", "ask": "How long is the pencil?", "look_for": {"right": "5", "mistake": "Writes 6: counts a cube twice."}},
+  {"n": 21, "say": "Let's check Noor.", "ask": "Is Noor right?", "look_for": {"right": "No.", "mistake": "Says Yes: counts all 8 cubes, not from the straw's start."}},
+  {"n": 22, "say": "Let's find the longer one.", "ask": "Which one is longer?", "look_for": {"right": "the straw (6 cubes is longer than 3 cubes)", "mistake": "Circles the crayon: mixes up longer and shorter."}},
+  {"n": 23, "say": "Let's check Asma.", "ask": "Is Asma right?", "look_for": {"right": "No.", "mistake": "Says Yes: counts 5 cubes and misses the gaps."}},
+  {"n": 24, "say": "Start level. Leave no gaps. Count.", "ask": "Do you need more cubes or more paper clips?", "look_for": {"right": "It is 6 cubes long · It is 3 paper clips long. Paper clips are longer than cubes, so you need fewer.", "mistake": "Leaves gaps, so the number is too small."}},
+  {"n": 25, "say": "Let's draw a ribbon 5 cubes long.", "ask": "Where does the ribbon end?", "look_for": {"right": "a ribbon from the start line to the end of cube 5", "mistake": "Draws to the middle of cube 5."}},
+  {"n": 26, "say": "Let's check Joud.", "ask": "Is Joud right?", "look_for": {"right": "No. The pen does not start level. It is 4 cubes long.", "mistake": "Says Yes: counts all 6 cubes, not from the pen's start."}}
  ]}

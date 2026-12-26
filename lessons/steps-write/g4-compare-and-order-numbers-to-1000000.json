@@ -319,38 +319,20 @@
   "note": "Some numbers are only in the card picture or choice chips."
  },
  "youdo-6": {
-  "goal": "We find: a digit for 43?,500 > 438,500 and for 9?5,000 < 915,000.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "43?,500 > 438,500: the thousands decide.",
-   "The digit must be more than 8.",
-   "9?5,000 < 915,000: the ten thousands decide.",
-   "The digit must be less than 1.",
-   "So write 9 in the first box and 0 in the second."
+   "The first number is more than 99,000 and has 5 digits: 99,500.",
+   "The second has 6 digits and is less than 101,000: 100,200.",
+   "So 99,000 < 99,500 < 100,200 < 101,000."
   ],
-  "why": "439,500 > 438,500 and 905,000 < 915,000.",
+  "why": "More digits means a greater whole number.",
   "say": [
-   "Find the deciding column.",
-   "Choose a digit that works.",
-   "9, then 0."
+   "A 6-digit number is greater",
+   "than a 5-digit number.",
+   "99,000 < 99,500 < 100,200 < 101,000"
   ],
-  "answer": "9 (439,500 > 438,500) and 0 (905,000 < 915,000).",
-  "pic": {
-   "fp": "43oarf",
-   "make": [
-    ["Make 438,500 with number cards. Make 43?,500 over it. Leave a space.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["43?,500", "438,500"]}],
-    ["Try 8. The numbers are the same. 8 does not work. Try a greater digit.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["438,500", "438,500"], "hl": ["Th"]}],
-    ["Make 915,000 with cards. Make 9?5,000 over it. Leave a space.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["9?5,000", "915,000"]}],
-    ["Try 1. The numbers are the same. 1 does not work. Try a smaller digit.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["915,000", "915,000"], "hl": ["TTh"]}]
-   ],
-   "see": [
-    ["First box. 4 and 3 are the same. The thousands decide. The bottom number has 8.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["43?,500", "438,500"], "hl": ["Th"], "ring": [[1, "Th"]]}],
-    ["The top number must be right of 438,500. The yellow part is small.", {"k": "line", "lo": 429000, "hi": 441000, "step": 1000, "lab": [430000, 435000, 440000], "shade": [[438500, 440000, "y"]], "pts": [[438500, "438,500"]]}],
-    ["Second box. 9 is the same. The ten thousands decide. The bottom number has 1.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["9?5,000", "915,000"], "hl": ["TTh"], "ring": [[1, "TTh"]]}],
-    ["The top number must be left of 915,000. It must be in the yellow part.", {"k": "line", "lo": 890000, "hi": 970000, "step": 5000, "lab": [900000, 930000, 960000], "shade": [[900000, 915000, "y"]], "pts": [[915000, "915,000"]]}],
-    ["So write a digit greater than 8 in the first box. Write a digit less than 1 in the second box.", [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["43?,500"]}, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["9?5,000"]}]]
-   ]
-  },
-  "fill": ["9", "0"]
+  "answer": "99,000 < 99,500 < 100,200 < 101,000 · 99,000 < 99,999 < 100,001 < 101,000. First: 99,001 to 99,999. Second: 100,000 to 100,999.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["99,000 < 99,500 < ? < 101,000"]}]], "write": [{"k": "eq", "rows": ["99,000 < 99,500 < ? < 101,000"]}, {"k": "eq", "rows": ["99,000 < 99,500 < 100,200 < 101,000"]}, {"k": "eq", "rows": ["99,000 < 99,500 < 100,200 < 101,000", "99,000 < 99,999 < 100,001 < 101,000"]}]}
  },
  "youdo-7": {
   "goal": "We decide: is Mariam right that 318,240 is less than 318,420?",
@@ -473,5 +455,22 @@
    ]
   },
   "fill": ["0", "2", "1", "5", "1"]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "The second number is less than 370,000, so the digit is not 7 or more.",
+   "It is greater than 360,000, so the digit is 6.",
+   "The first number must be less than 365,900.",
+   "So 363,400 < 365,900 works."
+  ],
+  "why": "The first different digit from the left tells which is greater.",
+  "say": [
+   "Compare from the left,",
+   "one place at a time.",
+   "360,400 < 365,900 < 370,000"
+  ],
+  "answer": "360,400 < 365,900 < 370,000 · 363,400 < 365,900 < 370,000 · 365,400 < 365,900 < 370,000. The first digit can be 0 to 5. The second is 6.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["36?,400 < 3?5,900 < 370,000"]}]], "write": [{"k": "eq", "rows": ["36?,400 < 3?5,900 < 370,000"]}, {"k": "eq", "rows": ["36?,400 < 365,900 < 370,000"]}, {"k": "eq", "rows": ["36?,400 < 365,900 < 370,000"]}, {"k": "eq", "rows": ["360,400 < 365,900 < 370,000", "363,400 < 365,900 < 370,000", "365,400 < 365,900 < 370,000"]}]}
  }
 }

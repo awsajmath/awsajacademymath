@@ -372,38 +372,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: how many boxes go on each truck.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Find the boxes first: 8,532 ÷ 9 = 948.",
-   "4 trucks share the boxes: 948 ÷ 4. Split 948 into 800, 120 and 28.",
-   "800 ÷ 4 = 200. 120 ÷ 4 = 30. 28 ÷ 4 = 7.",
-   "So 200 + 30 + 7 = 237. 237 boxes go on each truck."
+   "If the answer has 3 digits, there are 0 thousands in it.",
+   "5 ÷ 5 = 1, so 5 is too big.",
+   "The digit must be less than 5.",
+   "So it can be 1, 2, 3 or 4."
   ],
-  "why": "First the dates make boxes of 9. Then 4 trucks share the boxes equally.",
+  "why": "When there are not enough thousands, we exchange them for hundreds.",
   "say": [
-   "8,532 ÷ 9 = 948 boxes.",
-   "948 ÷ 4 = 237.",
-   "237 boxes on each truck."
+   "Look at the thousands first.",
+   "It can be 1,",
+   "2, 3 or 4."
   ],
-  "answer": "237 boxes go on each truck.",
-  "pic": {
-   "fp": "gd57ef",
-   "make": [
-    ["Act it out. Put 9 counters in a box. This is 1 box of dates.", {"k": "grp", "n": 1, "each": 9, "as": "dot", "names": "1 box"}],
-    ["8,532 ÷ 9 = 948, and that is how many boxes there are. Make 948 with counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 9, "T": 4, "O": 8}]}],
-    ["Make 4 rows for 4 trucks. Share the hundreds: 2 in each row. 1 hundred is left.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 4, "O": 8}]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 2}, {"H": 2}, {"H": 2}, {"H": 2}]}]],
-    ["Exchange the 1 hundred for 10 tens. Share the 14 tens. Then share the ones the same way.", [{"k": "pv", "cols": "H T O", "cnt": [{"T": 14, "O": 8}], "add": {"T": 10}}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 2}, {"H": 2}, {"H": 2}, {"H": 2}]}]]
-   ],
-   "see": [
-    ["Read the story two times. Circle 8,532 dates, boxes of 9 and 4 trucks.", {"k": "story", "nums": ["8,532 dates", "boxes of 9", "4 trucks"], "q": "How many boxes go on each truck?"}],
-    ["First find the boxes. Each box is a part of 9 dates. How many 9s are in 8,532?", {"k": "bar", "rows": [{"top": "8,532 dates", "parts": [[9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [50, "more 9s", "o", "d"], [9, "9", "o"]]}]}],
-    ["Split 8,532 into 8,100, 360 and 72. The 9s are 900 + 40 + 8 = 948 boxes.", {"k": "area", "w": [900, 40, 8], "h": [9], "cells": [["8,100", "360", "72"]]}],
-    ["Now share the 948 boxes. 4 trucks take the same number. Draw 4 equal parts.", {"k": "bar", "rows": [{"top": "948 boxes", "n": [4, 1, "?", "g"], "under": [[0, 0, "1 truck"]]}]}],
-    ["So divide 948 by 4. Split 948 into 800, 120 and 28 and add the 3 parts.", {"k": "area", "w": [200, 30, 7], "h": [4], "cells": [["800", "120", "28"]], "wl": ["?", "?", "?"]}]
-   ]
-  },
-  "fill": ["200", "30", "7"],
-  "mid": {"3": [null, null, "7"]}
+  "answer": "1, 2, 3 and 4. With 5, the answer is 1,145.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?,725 ÷ 5"]}]], "write": [{"k": "eq", "rows": ["?,725 ÷ 5"]}, {"k": "eq", "rows": ["?,725 ÷ 5"]}, {"k": "eq", "rows": ["?,725 ÷ 5"]}, {"k": "eq", "rows": ["?,725 ÷ 5"]}]}
  },
  "warm-3": {
   "goal": "We find: the total of the 4 coins.",
@@ -478,45 +461,20 @@
   "fill": ["5", "0"]
  },
  "youdo-7": {
-  "goal": "We find: Amir's number.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Amir's number ÷ 6 = 1,045. To go back, multiply by 6.",
-   "5 × 6 = 30 and 40 × 6 = 240.",
-   "1,000 × 6 = 6,000.",
-   "Put the 3 parts together.",
-   "So 6,000 + 240 + 30 = 6,270. Amir's number is 6,270."
+   "Pick a number to divide by: 2.",
+   "Multiply back: 1,212 × 2 = 2,424.",
+   "Check: 2,424 ÷ 2 = 1,212.",
+   "So 2,424 ÷ 2 works."
   ],
-  "why": "× 6 undoes ÷ 6. Check: 6,270 ÷ 6 = 1,045.",
+  "why": "Multiplying is the inverse of dividing.",
   "say": [
-   "Go back with × 6.",
-   "Multiply each part.",
-   "Add the parts."
+   "Multiply back to find the first number.",
+   "2,424 ÷ 2 = 1,212"
   ],
-  "answer": "1,045 × 6 = 6,270. Amir's number is 6,270.",
-  "pic": {
-   "fp": "1lpuplw",
-   "make": [
-    ["Put 6 cups on the table. Put a card 1,045 in each cup. The 6 cups together are Amir's number.", {"k": "grp", "n": 6, "each": 1, "as": "txt", "t": "1,045"}],
-    ["Make 1 cup with counters: 1 thousand, 4 tens, 5 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "T": 4, "O": 5}]}],
-    ["Make it for all 6 cups. Put the counters together. Count each column.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6, "T": 24, "O": 30}]}],
-    ["Exchange 30 ones for 3 tens. Then look at the tens. Can you exchange again?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6, "T": 27}], "add": {"T": 3}}]
-   ],
-   "see": [
-    ["Look at the card. It has 1,045 and × 6. The story says: Amir's number ÷ 6 = 1,045.", {"k": "own", "marks": []}],
-    ["Draw Amir's number as a bar. Cut it into 6 equal parts. Each part is 1,045.", [{"k": "own", "marks": [], "h": 150}, {"k": "bar", "rows": [{"lab": "Number", "top": "?", "n": [6, 1045, "1,045"]}]}]],
-    ["To go back from ÷ 6, do × 6. Put the 6 parts together.", [{"k": "own", "marks": [], "h": 150}, {"k": "mach", "in": "?", "ops": ["÷ 6"], "out": "1,045", "back": ["× 6"]}]],
-    ["Multiply each part of 1,045 by 6. How big is each part?", [{"k": "own", "marks": [], "h": 150}, {"k": "area", "w": [1000, 40, 5], "h": [6], "wl": ["1,000", "40", "5"], "cells": [["?", "?", "?"]]}]],
-    ["1,000 × 6 = 6,000. 40 × 6 = 240. 5 × 6 = 30.", [{"k": "own", "marks": [], "h": 150}, {"k": "area", "w": [1000, 40, 5], "h": [6], "wl": ["1,000", "40", "5"], "cells": [["6,000", "240", "30"]]}]],
-    ["So add the 3 parts. Write Amir's number in the last row.", [{"k": "own", "marks": [["path", "M8,112 L320,112 L320,164 L8,164 Z", "y"]], "h": 150}, {"k": "area", "w": [1000, 40, 5], "h": [6], "wl": ["1,000", "40", "5"], "cells": [["6,000", "240", "30"]]}]]
-   ],
-   "write": [
-    [{"k": "own", "marks": [], "h": 150}, {"k": "mach", "in": "?", "ops": ["÷ 6"], "out": "1,045", "back": ["× 6"]}],
-    [{"k": "own", "marks": [], "h": 150}, {"k": "area", "w": [1000, 40, 5], "h": [6], "wl": ["1,000", "40", "5"], "cells": [["?", "240", "30"]]}],
-    [{"k": "own", "marks": [], "h": 150}, {"k": "area", "w": [1000, 40, 5], "h": [6], "wl": ["1,000", "40", "5"], "cells": [["6,000", "240", "30"]]}],
-    [{"k": "own", "marks": [["path", "M8,112 L320,112 L320,164 L8,164 Z", "y"]], "h": 150}, {"k": "area", "w": [1000, 40, 5], "h": [6], "wl": ["1,000", "40", "5"], "cells": [["6,000", "240", "30"]]}],
-    [{"k": "own", "marks": [["t", 138, 139, "6", "b", 31], ["t", 190, 139, "2", "b", 31], ["t", 242, 139, "7", "b", 31], ["t", 294, 139, "0", "b", 31]], "h": 190}, {"k": "area", "w": [1000, 40, 5], "h": [6], "wl": ["1,000", "40", "5"], "cells": [["6,000", "240", "30"]]}]
-   ]
-  }
+  "answer": "2,424 ÷ 2 = 1,212 · 3,636 ÷ 3 = 1,212 · 4,848 ÷ 4 = 1,212. Also ÷ 5, ÷ 6, ÷ 7, ÷ 8 or ÷ 1.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 2 = 1,212"]}]], "write": [{"k": "eq", "rows": ["? ÷ 2 = 1,212"]}, {"k": "eq", "rows": ["2,424 ÷ 2 = 1,212"]}, {"k": "eq", "rows": ["2,424 ÷ 2 = 1,212"]}, {"k": "eq", "rows": ["2,424 ÷ 2 = 1,212", "3,636 ÷ 3 = 1,212", "4,848 ÷ 4 = 1,212"]}]}
  },
  "exit-1": {
   "goal": "We find: the tens digit of 9,306 ÷ 3, and the answer.",

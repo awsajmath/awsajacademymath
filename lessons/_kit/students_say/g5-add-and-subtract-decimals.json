@@ -26,6 +26,8 @@
   "cf6d772a2a": "I *exchange* 10 hundredths / for 1 [tenth]. | 10 hundredths = 1 [tenth].",
   "28a0d07cdd": "I compare the *tenths* first. / 5 tenths is [greater] than 4 tenths. | [0.5] is greater than 0.45.",
   "4fb0b2e335": "I line up the / *decimal points*. / 1.3 is 1.30. | 6.73 − 1.30 = [5.43].",
-  "2e0e519301": "8 + 5 = 13 hundredths. / I *exchange* 10 hundredths / for 1 tenth. | 4.38 + 2.45 = [6.83]. / 3.18 − 1.6 = [1.58]."
+  "2e0e519301": "8 + 5 = 13 hundredths. / I *exchange* 10 hundredths / for 1 tenth. | 4.38 + 2.45 = [6.83]. / 3.18 − 1.6 = [1.58].",
+  "a320f63365": "8.5 is the same as 8.50. | [5.25] + [3.25] = 8.5",
+  "4cbb9a8598": "Write 8.4 as 8.40. / Line up the points. | 8.4 − [3].[1][5] = [5.25]"
  }
 }

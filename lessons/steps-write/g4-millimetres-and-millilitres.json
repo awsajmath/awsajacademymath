@@ -287,22 +287,21 @@
   "fill": ["✗", "✓", "✓"]
  },
  "youdo-6": {
-  "goal": "We find: how much juice is left.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Ali pours 3 × 300 = 900 mL.",
-   "1 L = 1,000 mL, so 2 L = 2,000 mL.",
-   "Take it away: 2,000 − 900.",
-   "So 3 × 300 = 900 mL, and 1,100 mL is left."
+   "2 L is 2,000 mL.",
+   "1 L 250 mL is 1,250 mL.",
+   "2,000 + 1,250 = 3,250. That is more than 2,500.",
+   "So 2 L and 1 L 250 mL work."
   ],
-  "why": "2,000 − 900 = 1,100. Check: 1,100 + 900 = 2,000.",
+  "why": "1 L is 1,000 mL.",
   "say": [
-   "Ali pours 900 mL.",
-   "2 L = 2,000 mL.",
-   "1,100 mL is left."
+   "Change liters to milliliters first.",
+   "2,000 mL + 1,250 mL",
+   "= 3,250 mL"
   ],
-  "answer": "3 × 300 = 900 mL, and 1,100 mL is left.",
-  "keep": [{"k": "bar", "rows": [{"parts": [[300, "300 mL", "b"], [300, "300 mL", "b"], [300, "300 mL", "b"]], "top": "900 mL"}]}, {"k": "bar", "rows": [{"parts": [[1, "1 L", "b"], [1, "1 L", "b"]]}, {"parts": [[1, "1,000 mL", "g"], [1, "1,000 mL", "g"]], "under": [[0, 1, "2,000 mL"]]}], "fit": true}, {"k": "bar", "rows": [{"parts": [[900, "900 mL", "b", "x"], [1100, "?", "y", "d"]], "top": "2,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[900, "900 mL", "b", "x"], [1100, "1,100 mL", "y"]], "top": "2,000 mL"}]}],
-  "seePics": [-1, -1, {"k": "eq", "rows": ["3 × 300 mL = ? mL", "2,000 mL − ? mL = ? mL"]}, {"k": "eq", "rows": ["2,000 mL − 900 mL = ? mL"]}]
+  "answer": "2,000 mL + 1,250 mL = 3,250 mL · 2,000 mL + 750 mL = 2,750 mL. Only 2 ways. 2 L and 500 mL is exactly 2,500.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2,000 mL + ? mL = ? mL"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2,000 mL + ? mL = ? mL"]}], [{"k": "own"}, {"k": "eq", "rows": ["2,000 mL + 1,250 mL = ? mL"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["2,000 mL + 1,250 mL = 3,250 mL", "2,000 mL + 750 mL = 2,750 mL"]}]]}
  },
  "youdo-4": {
   "goal": "We decide: the best estimate for a cup.",
@@ -465,5 +464,21 @@
     ["So compare the shaded parts. Write <, > or =.", [{"k": "sq100", "n": [40, 40], "names": ["0.4", "0.40"]}, {"k": "eq", "rows": ["0.4 ? 0.40"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick a length between 3 m and 4 m: 3.5 m.",
+   "1 m is 1,000 mm.",
+   "3.5 × 1,000 = 3,500.",
+   "So 3.5 m = 3,500 mm."
+  ],
+  "why": "Every meter is 1,000 millimeters.",
+  "say": [
+   "1 m is 1,000 mm.",
+   "3.5 m = 3,500 mm"
+  ],
+  "answer": "3.5 m = 3,500 mm · 3.2 m = 3,200 mm · 3.9 m = 3,900 mm. Any length between 3,000 mm and 4,000 mm.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3.5 m = ? mm"]}]], "write": [{"k": "eq", "rows": ["3.5 m = ? mm"]}, {"k": "eq", "rows": ["3.5 m = ? mm"]}, {"k": "eq", "rows": ["3.5 m = 3,500 mm"]}, {"k": "eq", "rows": ["3.5 m = 3,500 mm", "3.2 m = 3,200 mm", "3.9 m = 3,900 mm"]}]}
  }
 }

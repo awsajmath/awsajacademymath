@@ -343,21 +343,21 @@
   "answer": "53 − 46 = 7."
  },
  "youdo-6": {
-  "goal": "We find: the difference between 94 and 37.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Write 94 over 37, ones under ones. Ones: 4 is less than 7.",
-   "Exchange 1 ten for 10 ones. Ones: 14 − 7 = 7.",
-   "Tens: 9 is now 8. 8 − 3 = 5.",
-   "So 94 − 37 = 57."
+   "6 tens take away 2 tens is 4 tens. The answer has 3 tens, so we exchange 1 ten.",
+   "Pick 1 for the first digit. After the exchange there are 11 ones.",
+   "11 − 3 = 8, so the other digit is 3.",
+   "So 61 − 23 = 38."
   ],
-  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "why": "When we exchange 1 ten, we have 10 more ones and 1 ten less.",
   "say": [
-   "Not enough ones: exchange.",
-   "Ones: 14 − 7 = 7.",
-   "Tens: 8 − 3 = 5.",
-   "94 − 37 = 57."
+   "We exchange 1 ten,",
+   "so the first ones digit is smaller.",
+   "61 − 23 = 38"
   ],
-  "answer": "94 − 37 = 57."
+  "answer": "61 − 23 = 38 · 64 − 26 = 38 · 60 − 22 = 38. The second digit is 2 more than the first. 8 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["61 − 23 = 38"]}]], "write": [{"k": "eq", "rows": ["61 − 23 = 38"]}, {"k": "eq", "rows": ["61 − 23 = 38"]}, {"k": "eq", "rows": ["61 − 23 = 38"]}, {"k": "eq", "rows": ["61 − 23 = 38", "64 − 26 = 38", "60 − 22 = 38"]}]}
  },
  "warm-3": {
   "goal": "We find: 74 − 10 = ?",
@@ -776,166 +776,21 @@
   ]
  },
  "youdo-7": {
-  "goal": "We find: 3 more facts with 74, 28 and 46.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "The whole is 74. The parts are 28 and 46.",
-   "Put the parts together: 28 + 46.",
-   "Start with the other part: 46 + 28.",
-   "Take away the other part: 74 − 46.",
-   "So the facts are 28 + 46 = 74, 46 + 28 = 74, 74 − 46 = 28."
+   "Pick a number to take away: 18.",
+   "Add it to 27: 27 + 18 = 45.",
+   "5 ones is less than 8 ones, so we exchange 1 ten.",
+   "So 45 − 18 = 27."
   ],
-  "why": "All the facts use the same whole and parts.",
+  "why": "Adding the part and the answer gives the whole.",
   "say": [
-   "28 + 46 = 74.",
-   "46 + 28 = 74.",
-   "74 − 46 = 28."
+   "Pick a number to take away.",
+   "Then add 27.",
+   "45 − 18 = 27"
   ],
-  "answer": "28 + 46 = 74, 46 + 28 = 74 and 74 − 46 = 28.",
-  "keep": [
-   0,
-   {
-    "k": "gk",
-    "p": [
-     [
-      "bar",
-      [
-       [
-        "",
-        [
-         [
-          28,
-          "28",
-          "r"
-         ],
-         [
-          46,
-          "46",
-          "b"
-         ]
-        ]
-       ]
-      ],
-      {
-       "top": "74"
-      }
-     ],
-     [
-      "eq",
-      "{r:28} + {b:46} = [?]",
-      34
-     ]
-    ]
-   },
-   {
-    "k": "gk",
-    "p": [
-     [
-      "bar",
-      [
-       [
-        "",
-        [
-         [
-          28,
-          "28",
-          "r"
-         ],
-         [
-          46,
-          "46",
-          "b"
-         ]
-        ]
-       ]
-      ],
-      {
-       "top": "74"
-      }
-     ],
-     [
-      "eq",
-      "{b:46} + {r:28} = [?]",
-      34
-     ]
-    ]
-   },
-   {
-    "k": "gk",
-    "p": [
-     [
-      "bar",
-      [
-       [
-        "",
-        [
-         [
-          28,
-          "28",
-          "r"
-         ],
-         [
-          46,
-          "46",
-          "b"
-         ]
-        ]
-       ]
-      ],
-      {
-       "top": "74"
-      }
-     ],
-     [
-      "eq",
-      "74 − {b:46} = [?]",
-      34
-     ]
-    ]
-   },
-   {
-    "k": "gk",
-    "p": [
-     [
-      "bar",
-      [
-       [
-        "",
-        [
-         [
-          28,
-          "28",
-          "r"
-         ],
-         [
-          46,
-          "46",
-          "b"
-         ]
-        ]
-       ]
-      ],
-      {
-       "top": "74"
-      }
-     ],
-     [
-      "eq",
-      "{r:28} + {b:46} = 74",
-      34
-     ],
-     [
-      "eq",
-      "{b:46} + {r:28} = 74",
-      34
-     ],
-     [
-      "eq",
-      "74 − {b:46} = {r:28}",
-      34
-     ]
-    ]
-   }
-  ]
+  "answer": "45 − 18 = 27 · 52 − 25 = 27. Check: the second number has more ones than the first.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? − 18 = 27"]}]], "write": [{"k": "eq", "rows": ["? − 18 = 27"]}, {"k": "eq", "rows": ["45 − 18 = 27"]}, {"k": "eq", "rows": ["45 − 18 = 27"]}, {"k": "eq", "rows": ["45 − 18 = 27", "52 − 25 = 27"]}]}
  },
  "youdo-0": {
   "goal": "We find: the 2 numbers, and what we notice.",

@@ -26,6 +26,8 @@
   "3bb907e80b": "Fewer: do 42 × 30 only (126 × 10). Then the other 2.",
   "68014060b0": "Fewer: check 60 × 30 only. Give the fact 6 × 3 = 18, then × 100.",
   "e4f0cad9f1": "Fewer: match the 2 multiply ones first (8 × 40, 4 × 800). Then the 2 divide ones.",
-  "9fc9f196e2": "Smaller: 12 × 2 first (24). Then × 10."
+  "9fc9f196e2": "Smaller: 12 × 2 first (24). Then × 10.",
+  "9cea647d9b": "Give the first number. The student finds the rest, then tries a different first number.",
+  "d00b32a514": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

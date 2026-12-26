@@ -447,38 +447,36 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: my number.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "The end number is 37.2. Work backward.",
-   "Undo ÷ 100 first. 37.2 × 100 = 3,720.",
-   "Then undo × 1,000. Use ÷ 1,000.",
-   "So 3,720 ÷ 1,000 = 3.72. My number is 3.72."
+   "Try × 100: 4.6 × 100 = 460.",
+   "I need 46.",
+   "460 ÷ 10 = 46.",
+   "So 4.6 × 100 ÷ 10 = 46."
   ],
-  "why": "We undo the last step first. Check: 3.72 × 1,000 = 3,720 and 3,720 ÷ 100 = 37.2.",
+  "why": "The digits move left, then move right.",
   "say": [
-   "Start at the end.",
-   "Undo the last step first.",
-   "Then undo the first step."
+   "46 is 10 times 4.6.",
+   "4.6 × 100 ÷ 10 = 46"
   ],
-  "answer": "My number is 3.72.",
-  "pic": {
-   "fp": "49v9nr",
-   "make": [
-    ["Put 37.2 on the chart with counters.", {"k": "pv", "cols": "Th H T O . t h", "cnt": [{"T": 3, "O": 7, "t": 2}]}],
-    ["Undo ÷ 100 first. Move every counter 2 places left. What number is it?", {"+": 1, "hl": ["T", "O", "t"]}],
-    ["It is 3,720.", {"k": "pv", "cols": "Th H T O . t h", "cnt": [{"T": 3, "O": 7, "t": 2}, {"Th": 3, "H": 7, "T": 2}], "hl": ["Th", "H", "T"]}],
-    ["Undo × 1,000. Move every counter 3 places right. Read your number.", {"+": 1}]
-   ],
-   "see": [
-    ["Look at the machine. The first box is empty. The end is 37.2.", {"k": "own", "marks": [["ring", 440, 36, 110, 88]]}],
-    ["Start at the end. Undo the last step first. What undoes ÷ 100?", {"k": "own", "marks": [["arrow", 490, 150, 290, 150, "r"], ["t", 390, 174, "?", "r", 24]], "crop": [0, 0, 554, 196]}],
-    ["× 100 undoes ÷ 100. 37.2 × 100 = ?", {"k": "own", "marks": [["arrow", 490, 150, 290, 150, "r"], ["t", 390, 174, "× 100", "r", 24], ["t", 274, 80, "?", "r", 34]], "crop": [0, 0, 554, 196]}],
-    ["37.2 × 100 = 3,720. It goes in the middle box.", {"k": "own", "marks": [["arrow", 490, 150, 290, 150, "r"], ["t", 390, 174, "× 100", "r", 24], ["t", 274, 80, "3,720", "r", 30]], "crop": [0, 0, 554, 196]}],
-    ["Now undo × 1,000. What undoes it?", {"k": "own", "marks": [["arrow", 490, 150, 290, 150, "r"], ["t", 390, 174, "× 100", "r", 24], ["t", 274, 80, "3,720", "r", 30], ["arrow", 260, 150, 60, 150, "r"], ["t", 160, 174, "?", "r", 24]], "crop": [0, 0, 554, 196]}],
-    ["÷ 1,000 undoes it. Every digit moves 3 places right.", {"k": "own", "marks": [["arrow", 490, 150, 290, 150, "r"], ["t", 390, 174, "× 100", "r", 24], ["t", 274, 80, "3,720", "r", 30], ["arrow", 260, 150, 60, 150, "r"], ["t", 160, 174, "÷ 1,000", "r", 24]], "crop": [0, 0, 554, 196]}],
-    ["So find 3,720 ÷ 1,000. Write my number in the first box.", {"k": "own", "marks": [["arrow", 490, 150, 290, 150, "r"], ["t", 390, 174, "× 100", "r", 24], ["t", 274, 80, "3,720", "r", 30], ["arrow", 260, 150, 60, 150, "r"], ["t", 160, 174, "÷ 1,000", "r", 24], ["t", 54, 80, "?", "r", 34]], "crop": [0, 0, 554, 196]}]
-   ]
-  },
-  "fill": ["3.72"]
+  "answer": "4.6 × 100 ÷ 10 = 46 · 4.6 × 1,000 ÷ 100 = 46. These are the only 2 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4.6 × 100 ÷ ? = 46"]}]], "write": [{"k": "eq", "rows": ["4.6 × 100 ÷ ? = 46"]}, {"k": "eq", "rows": ["4.6 × 100 ÷ ? = 46"]}, {"k": "eq", "rows": ["4.6 × 100 ÷ 10 = 46"]}, {"k": "eq", "rows": ["4.6 × 100 ÷ 10 = 46", "4.6 × 1,000 ÷ 100 = 46"]}]}
+ },
+ "youdo-7": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick × 10.",
+   "I need a number that makes 52 when it is × 10.",
+   "52 ÷ 10 = 5.2.",
+   "So 5.2 × 10 = 52."
+  ],
+  "why": "Division undoes multiplication.",
+  "say": [
+   "The digits 5 and 2 stay.",
+   "They move places.",
+   "5.2 × 10 = 52"
+  ],
+  "answer": "5.2 × 10 = 52 · 0.52 × 100 = 52 · 5,200 ÷ 100 = 52. Also 0.052 × 1,000, 520 ÷ 10 and 52,000 ÷ 1,000.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 10 = 52"]}]], "write": [{"k": "eq", "rows": ["? × 10 = 52"]}, {"k": "eq", "rows": ["? × 10 = 52"]}, {"k": "eq", "rows": ["5.2 × 10 = 52"]}, {"k": "eq", "rows": ["5.2 × 10 = 52", "0.52 × 100 = 52", "5,200 ÷ 100 = 52"]}]}
  }
 }

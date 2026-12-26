@@ -228,40 +228,38 @@
   "answer": "163 × 5 = 815."
  },
  "youdo-6": {
-  "goal": "We find: the km the bus travels in 3 days.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "The story is 156 × 3.",
-   "Break apart 156: 100 + 50 + 6.",
-   "100 × 3 = 300. 50 × 3 = 150.",
-   "6 × 3 = 18.",
-   "300 + 150 + 18 = 468.",
-   "So 156 × 3 = 468 km."
+   "Estimate: 150 × 4 = 600.",
+   "1 hundred, 4 tens and 2 ones is 142. That is too small.",
+   "152 × 4 = 608. That is greater than 600.",
+   "So the digits are 5, 6, 7, 8 and 9."
   ],
-  "why": "Each part is multiplied by 3, so the parts add up to the whole answer.",
+  "why": "More tens make a greater product.",
   "say": [
-   "Break apart the number.",
-   "Multiply each part.",
-   "Add the parts."
+   "150 × 4 is exactly 600.",
+   "The digits are 5,",
+   "6, 7, 8 and 9."
   ],
-  "answer": "156 × 3 = 468 km."
+  "answer": "5, 6, 7, 8 and 9. With 4, the product is 568.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1?2 × 4 > 600"]}]], "write": [{"k": "eq", "rows": ["1?2 × 4 > 600"]}, {"k": "eq", "rows": ["1?2 × 4 > 600"]}, {"k": "eq", "rows": ["1?2 × 4 > 600"]}, {"k": "eq", "rows": ["1?2 × 4 > 600"]}]}
  },
  "youdo-7": {
-  "goal": "We find: the students in 7 grades of 112.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "The story is 112 × 7.",
-   "Break apart 112: 100 + 10 + 2.",
-   "100 × 7 = 700. 10 × 7 = 70.",
-   "2 × 7 = 14.",
-   "700 + 70 + 14 = 784.",
-   "So 112 × 7 = 784 students."
+   "200 × 5 = 1,000, so the number is less than 200.",
+   "Pick an even ones digit: 124.",
+   "4 × 5 = 20, 20 × 5 = 100, 100 × 5 = 500.",
+   "So 124 × 5 = 620."
   ],
-  "why": "Each part is multiplied by 7, so the parts add up to the whole answer.",
+  "why": "An even number times 5 ends in 0.",
   "say": [
-   "Break apart the number.",
-   "Multiply each part.",
-   "Add the parts."
+   "4 × 5 = 20,",
+   "so the product ends in 0.",
+   "124 × 5 = 620"
   ],
-  "answer": "112 × 7 = 784 students."
+  "answer": "124 × 5 = 620 · 160 × 5 = 800. Any even number from 100 to 198 works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 5 = ?"]}]], "write": [{"k": "eq", "rows": ["? × 5 = ?"]}, {"k": "eq", "rows": ["124 × 5 = ?"]}, {"k": "eq", "rows": ["124 × 5 = ?"]}, {"k": "eq", "rows": ["124 × 5 = 620", "160 × 5 = 800"]}]}
  },
  "warm-0": {
   "goal": "We find: 305 − 128 = .",

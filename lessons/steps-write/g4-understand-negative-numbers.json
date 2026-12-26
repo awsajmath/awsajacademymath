@@ -236,21 +236,21 @@
   "answer": "−2 °C"
  },
  "youdo-6": {
-  "goal": "We find: the difference between −3 °C and 4 °C.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Mark −3 and 4 on the thermometer.",
-   "Jump to 0. From −3 to 0 is 3 degrees.",
-   "From 0 to 4 is 4 degrees.",
-   "Add the 2 parts: 3 + 4.",
-   "So 3 + 4 = 7. The difference is 7 degrees."
+   "Pick a temperature below 0: −2 °C.",
+   "Count 2 degrees up to 0.",
+   "Count 4 more. That is 6 degrees.",
+   "So −2 °C and 4 °C are 6 degrees apart."
   ],
-  "why": "The 2 numbers are on each side of 0. We jump to 0, then on, and add the 2 parts.",
+  "why": "We count across 0 on the number line.",
   "say": [
-   "I jump to 0.",
-   "Then I jump from 0.",
-   "3 + 4 = 7."
+   "Count up to 0.",
+   "Then count on.",
+   "−2 °C and 4 °C"
   ],
-  "answer": "7 degrees"
+  "answer": "−2 °C and 4 °C · −1 °C and 5 °C · −4 °C and 2 °C. Also −3 and 3, or −5 and 1.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["−2 °C and ? °C"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["−2 °C and ? °C"]}], [{"k": "own"}, {"k": "eq", "rows": ["−2 °C and ? °C"]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M224.67 138V116H510.67V138", "r"], ["dot", 224.66666666666666, 150, "r"], ["dot", 510.6666666666667, 150, "r"], ["t", 343.8333333333333, 116, "6°", "r", 24], ["path", "M272.33 138V82H558.33V138", "b"], ["dot", 272.33333333333337, 150, "b"], ["dot", 558.3333333333334, 150, "b"], ["t", 486.8333333333333, 82, "6°", "b", 24], ["path", "M129.33 138V48H415.33V138", "g"], ["dot", 129.33333333333331, 150, "g"], ["dot", 415.3333333333333, 150, "g"], ["t", 272.33333333333337, 48, "6°", "g", 24]]}, {"k": "eq", "rows": ["−2 °C and 4 °C", "−1 °C and 5 °C", "−4 °C and 2 °C"]}]]}
  },
  "ido-2": {
   "goal": "We decide: which temperature is colder.",
@@ -465,5 +465,22 @@
   ],
   "answer": "−6 °C is colder: −6 is further below 0.",
   "keep": [{"k": "line", "lo": -7, "hi": 2, "step": 1, "pts": [[-1, "−1 °C", "o"], [-6, "−6 °C", "b"]]}, {"k": "line", "lo": -7, "hi": 2, "step": 1, "pts": [[-1, "−1 °C", "o"], [-6, "−6 °C", "b"]], "jumps": [[0, -1, "1 step", "b"]]}, {"k": "line", "lo": -7, "hi": 2, "step": 1, "pts": [[-1, "−1 °C", "o"], [-6, "−6 °C", "b"]], "jumps": [[0, -6, "6 steps", "b"]]}, [{"k": "line", "lo": -7, "hi": 2, "step": 1, "pts": [[-1, "−1 °C", "o"], [-6, "−6 °C", "b"]], "jumps": [[0, -6, "6 steps", "b"]], "h": 210}, {"k": "gk", "p": [["opt", ["−1 °C", ["−6 °C", "now"]], {"per": 2}]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick 2 temperatures below 0: −2 and −7.",
+   "−7 is farther below 0, so it is colder.",
+   "Pick 1 above 0: 3.",
+   "So the order is −7 °C, −2 °C, 3 °C."
+  ],
+  "why": "Negative numbers get smaller as we go away from 0.",
+  "say": [
+   "Farther below 0 is colder.",
+   "−7 °C,",
+   "−2 °C, 3 °C"
+  ],
+  "answer": "−7 °C, −2 °C, 3 °C · −5 °C, −4 °C, 1 °C. The first is the farthest below 0.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["−7 °C, −2 °C, ? °C"]}]], "write": [{"k": "eq", "rows": ["−7 °C, −2 °C, ? °C"]}, {"k": "eq", "rows": ["−7 °C, −2 °C, ? °C"]}, {"k": "eq", "rows": ["−7 °C, −2 °C, 3 °C"]}, {"k": "eq", "rows": ["−7 °C, −2 °C, 3 °C", "−5 °C, −4 °C, 1 °C"]}]}
  }
 }

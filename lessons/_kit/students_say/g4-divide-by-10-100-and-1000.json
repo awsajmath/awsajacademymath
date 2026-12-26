@@ -25,6 +25,8 @@
   "807023e103": "÷ 100: every digit / moves *2 places right*. | 4,700 ÷ 100 = [47].",
   "2148d31111": "100 cm = 1 m, / so I *divide* by 100. | 900 ÷ 100 = [9]. / 900 cm = [9] m.",
   "8dda9a29d9": "÷ 10: every digit / moves *1 place right*. / The 0 holds the ones. | 4,500 ÷ 10 = [450].",
-  "52603775b2": "÷ 10: every digit / moves *1 place right*. | 150 ÷ 10 = [15]."
+  "52603775b2": "÷ 10: every digit / moves *1 place right*. | 150 ÷ 10 = [15].",
+  "6c3cbf908a": "Every digit moves right when we divide. | [450] ÷ [10] = 45",
+  "fdc48dd892": "The digit 3 / must move 4 places right. | 30,000 ÷ [10] ÷ [1,000] = 3"
  }
 }

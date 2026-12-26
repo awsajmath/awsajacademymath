@@ -26,6 +26,7 @@
   "a37deba3ba": "Give the fact: 46 + 27 = 73 is written. Student checks it, then says yes or no.",
   "92e2f68d7a": "Fewer: do 27 + 35 only. Add the ones, then ask, 10 or more?",
   "109ab14ba6": "Give the first step: 8 + 5 = 13 is written, 3 in the ones. Student adds the tens.",
-  "4305b8960a": "Prerequisite first: 8 + 4 = 12 alone, say 1 ten and 2 ones. Then 38 + 24."
+  "4305b8960a": "Prerequisite first: 8 + 4 = 12 alone, say 1 ten and 2 ones. Then 38 + 24.",
+  "26cd2e63f0": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

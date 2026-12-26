@@ -27,6 +27,8 @@
   "a443e66ec6": "Fewer: check the first and last cards only. Ask, how many ones?",
   "4415c9aac2": "Say it first: read A aloud, 1 one and 4 tenths. Then read B.",
   "0a43e7e006": "Smaller: 1 in the ones and 2 in the tenths first (1.2). Then 5 and 8.",
-  "77e5b988f1": "Fewer: count the ones only (3). Then count the tenths (7)."
+  "77e5b988f1": "Fewer: count the ones only (3). Then count the tenths (7).",
+  "44739f30a6": "Give the first number. The student finds the rest, then tries a different first number.",
+  "7060940a45": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

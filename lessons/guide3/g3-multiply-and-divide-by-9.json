@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "In this problem we multiply, then subtract.",
-   "ask": "How many pens does Sara have now?",
+   "say": "Think of 10s first. Then take away.",
+   "ask": "What is 6 × 9?",
    "look_for": {
-    "right": "36; 30",
-    "mistake": "Stops at 36."
+    "right": "7, 8, 9 and 10.",
+    "mistake": "Writes 6, but 6 × 9 is only 54."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Let's check your answers.",
    "ask": "How many pens does Sara have now?",
    "look_for": {
-    "right": "1: 18 · 2: 63 · 3: 10 · 4: 45 · 5: 9 · 6: c) 99 · 7: 36; 30",
+    "right": "1: 18 · 2: 63 · 3: 10 · 4: 45 · 5: 9 · 6: c) 99 · 7: 7, 8, 9 and 10.",
     "mistake": "Stops at 36 pens: forgets Sara gives 6 away."
    }
   },
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "True: 7 × 10 = 70, take 1 from each group of 10, 70 − 7 = 63.",
     "mistake": "Circles False: thinks you take away 1, so 70 − 1."
+   }
+  },
+  {
+   "n": 25,
+   "say": "5 tens is 50. Take away 5.",
+   "ask": "How many do you take away from the 10s fact?",
+   "look_for": {
+    "right": "5 × 9 = 50 − 5 = 45 · 8 × 9 = 80 − 8 = 72. Check: take away the number you picked.",
+    "mistake": "Takes away 1 or 9, not 1 for each group."
    }
   }
  ]

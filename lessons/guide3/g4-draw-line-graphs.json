@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Number the axis 0, 5, 10 up to 50, then plot each hour.",
-   "ask": "Where does the point for hour 2 go?",
+   "say": "Flat means the number does not change.",
+   "ask": "What does the line look like when nothing changes?",
    "look_for": {
-    "right": "axis 0 to 50 in 5s, titles hour and water, points going down",
-    "mistake": "Numbers the axis in 1s, so 50 does not fit, or plots up first."
+    "right": "The points are 2, 6, 6 and 3. Example: 2, 6, 6, 3. Joined points, titles on both axes.",
+    "mistake": "Forgets the flat part."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: Points (0, 2), (1, 4), (2, 7), (3, 9), (4, 12), (5, 14) joined. · 2: a) horizontal · 3: 60, 80 · 4: Points 24, 27, 30, 33, 35, 34 plotted above each time and joined. · 5: c) 100s · 6: Vertical axis 0, 5, 10 ... 50. Titles: hour, water (liters). Points joined, going down.",
+    "right": "1: Points (0, 2), (1, 4), (2, 7), (3, 9), (4, 12), (5, 14) joined. · 2: a) horizontal · 3: 60, 80 · 4: Points 24, 27, 30, 33, 35, 34 plotted above each time and joined. · 5: c) 100s · 6: The points are 2, 6, 6 and 3. Example: 2, 6, 6, 3. Joined points, titles on both axes.",
     "mistake": "Plots up first, then across."
    }
   },
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "First make the table, then find when it is 0.",
-   "ask": "When is the tank empty?",
+   "say": "The scale must fit all the numbers.",
+   "ask": "How many jumps of 10 reach your greatest number?",
    "look_for": {
-    "right": "Hour 1: 40, hour 2: 30, hour 3: 20 liters. 50 ÷ 10 = 5, so it is empty at hour 5.",
-    "mistake": "Says hour 4: stops too early."
+    "right": "15, 40, 55, 80. The greatest number is about 30 to 100.",
+    "mistake": "Picks numbers up to 900, which need 100s."
    }
   }
  ]

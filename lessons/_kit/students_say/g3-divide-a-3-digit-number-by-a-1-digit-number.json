@@ -23,6 +23,8 @@
   "3f8e725f05": "4 *equal pieces* / means divide by 4. | 848 ÷ 4 = [212]. / 1 piece is [212] cm.",
   "cc490fac15": "408 has *0 tens*. | 431 and 123 are [true]. / 408 ÷ 4 = [102]. / 12 is [false].",
   "b00eed47fd": "I *break apart*, / divide each part, / then add. | [100] + [20] + [5] / = [125]. / 375 ÷ 3 = [125].",
-  "9b4686710e": "*Multiply* undoes divide. / Then add the remainder. | 5 × 63 = [315]. / [315] + 2 = [317]. / Jassim is [right]."
+  "9b4686710e": "*Multiply* undoes divide. / Then add the remainder. | 5 × 63 = [315]. / [315] + 2 = [317]. / Jassim is [right].",
+  "a9e03f2088": "*Divide* the hundreds, / the tens and the ones by 3. | [369] ÷ 3 = [123]",
+  "f16351afaa": "The answer / is the same both times: 114. | [400] + [40] + [16] / = 456 456 ÷ 4 = [114]"
  }
 }

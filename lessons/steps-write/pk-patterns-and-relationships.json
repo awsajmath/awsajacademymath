@@ -397,28 +397,21 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: how many red rods match the long rod.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Look. 1 red rod is too short.",
-   "Draw 1 more. Do the ends match?",
-   "So 3 red rods match the long rod."
+   "Draw a rod 3 squares long.",
+   "Double means 3 squares and 3 more squares.",
+   "Draw a rod 6 squares long.",
+   "So the long rod is double the first rod."
   ],
-  "why": "We stop when the ends match.",
+  "why": "2 of the short rod measure the same as the long rod.",
   "say": [
-   "Draw 1 more. Draw 1 more.",
-   "3 red rods match."
+   "Double means 2 of the first rod.",
+   "The long rod",
+   "is double the first rod."
   ],
-  "answer": "Draw 2 more red rods. 3 red rods measure the same as the long rod.",
-  "pic": {
-   "fp": "reshss",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-10, -8, 292, 130]},
-    {"k": "own", "crop": [-10, -8, 292, 130], "marks": [["paint", "M92 67.6h88v39.6h-88Z", "r", 1], ["oval", 260, -2, 16, 52], ["oval", 172, 61, 16, 52], ["t", 48, 87, "1", "k", 36], ["t", 136, 87, "2", "k", 36]]},
-    {"k": "own", "crop": [-10, -8, 292, 130], "marks": [["paint", "M92 67.6h88v39.6h-88Z", "r", 1], ["paint", "M180 67.6h88v39.6h-88Z", "r", 1], ["line", 268, -5, 268, 116, "g"], ["t", 48, 87, "1", "k", 36], ["t", 136, 87, "2", "k", 36], ["t", 224, 87, "3", "b", 44]]}
-   ]
-  }
+  "answer": "The long rod is double the first rod. 1 and 2, 2 and 4, or 4 and 8.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M58.33 3h157v52.33h-157z", "g"], ["paint", "M58.33 107.67h314v52.33h-314z", "b"]]}]}
  },
  "youdo-4": {
   "goal": "We find: how many small rods match the red rod.",
@@ -449,5 +442,22 @@
   ],
   "answer": "The middle row matches. It has 3 small rods.",
   "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-40, -8, 298, 274], "marks": [["path", "M11 -4h196a14 14 0 0 1 14 14v51a14 14 0 0 1 -14 14h-196a14 14 0 0 1 -14 -14v-51a14 14 0 0 1 14 -14Z", "y"]]}, {"k": "own", "crop": [-40, -8, 298, 274], "marks": [["line", 214, -5, 214, 262, "g"], ["oval", 202, 90, 24, 76], ["oval", 132, 183, 24, 76]]}, {"k": "own", "crop": [-40, -8, 298, 274], "marks": [["line", 214, -5, 214, 262, "g"], ["t", 39, 128, "1", "k", 32], ["t", 109, 128, "2", "k", 32], ["t", 179, 128, "3", "k", 32], ["path", "M11 89h196a14 14 0 0 1 14 14v51a14 14 0 0 1 -14 14h-196a14 14 0 0 1 -14 -14v-51a14 14 0 0 1 14 -14Z", "b"]]}]}
+ },
+ "youdo-6": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Put small rods under the purple rod: 4 fit.",
+   "Now use red rods.",
+   "2 red rods fit.",
+   "So 4 small rods or 2 red rods match."
+  ],
+  "why": "Different rods can make the same length.",
+  "say": [
+   "Use small rods or red rods.",
+   "4 small rods",
+   "or 2 red rods match."
+  ],
+  "answer": "4 small rods or 2 red rods match. 1 red rod and 2 small rods also work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M8 92h50v50h-50z", "k"], ["path", "M62 92h50v50h-50z", "k"], ["path", "M116 92h50v50h-50z", "k"], ["path", "M170 92h50v50h-50z", "k"], ["paint", "M258 90h108v54h-108z", "r"], ["paint", "M366 90h108v54h-108z", "r"]]}]}
  }
 }

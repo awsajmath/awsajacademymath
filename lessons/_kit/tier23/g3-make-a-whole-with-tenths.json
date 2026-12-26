@@ -26,6 +26,8 @@
   "9b12c396d6": "Give the first step: 0.2 + 0.2 = 0.4 is written. Student finds the bond to 1.",
   "734787eed7": "Prerequisite first: 9 + 1 = 10, so 9 tenths + 1 tenth = 10 tenths. Then say 1 whole.",
   "99ebd89435": "Give the first step: 3 rows on the left is written. Student counts the rows on the right.",
-  "d4fb3da8ae": "Give the first step: 6 tenths are shaded. Student counts the white columns."
+  "d4fb3da8ae": "Give the first step: 6 tenths are shaded. Student counts the white columns.",
+  "82e89a762c": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "d308d421f0": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

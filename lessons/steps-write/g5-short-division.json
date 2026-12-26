@@ -482,5 +482,39 @@
    "394 remainder 5."
   ],
   "answer": "3,157 ÷ 8 = 394 r 5."
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Choose an answer: 26.",
+   "Multiply: 26 × 6 = 156.",
+   "Add the remainder: 156 + 4 = 160.",
+   "So 160 ÷ 6 = 26 r 4."
+  ],
+  "why": "The remainder is what is left after full groups of 6.",
+  "say": [
+   "Find a multiple of 6.",
+   "Then add 4.",
+   "160 ÷ 6 = 26 r 4"
+  ],
+  "answer": "160 ÷ 6 = 26 r 4 · 724 ÷ 6 = 120 r 4. Check: 6 × the answer, then add 4.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 6 = 26 r 4"]}]], "write": [{"k": "eq", "rows": ["? ÷ 6 = 26 r 4"]}, {"k": "eq", "rows": ["? ÷ 6 = 26 r 4"]}, {"k": "eq", "rows": ["160 ÷ 6 = 26 r 4"]}, {"k": "eq", "rows": ["160 ÷ 6 = 26 r 4", "724 ÷ 6 = 120 r 4"]}]}
+ },
+ "youdo-11": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Choose 4 to divide by.",
+   "Try 352 ÷ 4.",
+   "35 tens ÷ 4 = 8 tens, with 3 tens left. 32 ÷ 4 = 8.",
+   "So 352 ÷ 4 = 88 with no remainder."
+  ],
+  "why": "No remainder means the number is a multiple of the divisor.",
+  "say": [
+   "Look at the ones digit.",
+   "Can you divide with nothing left?",
+   "352 ÷ 4 = 88"
+  ],
+  "answer": "352 ÷ 4 = 88 · 534 ÷ 2 = 267. Divide by 2 or by 4. 6 ways work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["??? ÷ 4 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["??? ÷ 4 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["??? ÷ 4 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3?? ÷ 4 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["352 ÷ 4 = 88", "534 ÷ 2 = 267"]}]]}
  }
 }

@@ -351,44 +351,20 @@
   "fill": ["30", "20"]
  },
  "youdo-5": {
-  "goal": "We find: how long Yusuf's ribbon is.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Yusuf's ribbon is the shorter one. Take 9 away from 47. Circle −.",
-   "Take 7 away first: 47 − 7 = 40.",
-   "Take 2 more away. 7 and 2 make 9.",
-   "So 40 − 2 = 38. 47 − 9 = 38. Yusuf's ribbon is 38 cm."
+   "Pick the blue length: 30 cm.",
+   "The red ribbon is 15 cm longer.",
+   "30 + 15 = 45.",
+   "So red is 45 cm and blue is 30 cm."
   ],
-  "why": "Yusuf's ribbon is the short bar. Check: 38 + 9 = 47.",
+  "why": "The difference is the extra part of the longer bar.",
   "say": [
-   "Yusuf's ribbon is shorter.",
-   "47 − 9 = 38.",
-   "Yusuf's ribbon is 38 cm."
+   "Pick the blue length first.",
+   "red 45 cm blue 30 cm"
   ],
-  "answer": "Yusuf's ribbon is 38 cm.",
-  "pic": {
-   "fp": "120ptqn",
-   "make": [
-    ["Build Fatima's ribbon: 47. It is 4 rods and 7 cubes.", {"k": "gk", "p": [["col", ["t", "Fatima 47"], ["b10", 0, 4, 7]]]}],
-    ["Yusuf's ribbon is 9 cm shorter. We take 9 away. Can you take 9 cubes from 7?", {"k": "gk", "p": [["col", ["t", "Fatima 47"], ["b10", 0, 4, 7], ["t", "take away 9"], ["b10", 0, 0, 9]]]}],
-    ["No. Exchange 1 rod for 10 cubes. How many rods and cubes are there now?", [{"k": "gk", "p": [["col", ["t", "Fatima 47"], ["b10", 0, 4, 7, {"x": [0, 1, 0]}]]]}, {"k": "eq", "rows": ["1 rod = 10 cubes"]}]],
-    ["Now there are 3 rods and 17 cubes. Take 9 cubes away. How long is Yusuf's ribbon?", {"k": "gk", "p": [["col", ["t", "take away 9 cubes"], ["b10", 0, 3, 17]]]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 47 and 9.", {"k": "own", "marks": [["ring", 195, 86, 52, 44], ["ring", 296, 10, 52, 44]]}],
-    ["Fatima's ribbon is 9 cm longer. Whose ribbon is shorter?", {"k": "own", "marks": [["path", "M298,2 V140", "r"]]}],
-    ["Yusuf's is shorter. The ? is Yusuf's ribbon. Yusuf's ribbon and 9 make 47.", [{"k": "own", "marks": [["ring", 98, 6, 198, 54]]}, {"k": "eq", "rows": ["? + 9 = 47"]}]],
-    ["Find 47 − 9 = ? Jump back 7 from 47. Where do you land?", [{"k": "own", "marks": [["ring", 98, 6, 198, 54]], "h": 130}, {"k": "line", "lo": 35, "hi": 50, "step": 1, "lab": [47], "jumps": [[47, 40, "7"]], "ask": [40]}]],
-    ["You land on 40. 7 and how many more make 9?", [{"k": "own", "marks": [["ring", 98, 6, 198, 54]], "h": 130}, {"k": "line", "lo": 35, "hi": 50, "step": 1, "lab": [40, 47], "jumps": [[47, 40, "7"]]}]],
-    ["7 and 2 make 9. Jump back 2 more from 40.", [{"k": "own", "marks": [["ring", 98, 6, 198, 54]], "h": 130}, {"k": "line", "lo": 35, "hi": 50, "step": 1, "lab": [40, 47], "jumps": [[47, 40, "7"], [40, 38, "2"]], "ask": [38]}]],
-    ["So write the number where you land. That is Yusuf's ribbon.", [{"k": "own", "marks": [["ring", 98, 6, 198, 54]], "h": 130}, {"k": "line", "lo": 35, "hi": 50, "step": 1, "lab": [40, 47], "jumps": [[47, 40, "7"], [40, 38, "2"]], "ask": [38]}]]
-   ],
-   "write": [
-    [{"k": "own", "marks": [["ring", 98, 6, 198, 54]]}, {"k": "eq", "rows": ["? + 9 = 47"]}],
-    [{"k": "own", "marks": [["ring", 98, 6, 198, 54]], "h": 130}, {"k": "line", "lo": 35, "hi": 50, "step": 1, "lab": [40, 47], "jumps": [[47, 40, "7"]]}],
-    [{"k": "own", "marks": [["ring", 98, 6, 198, 54]], "h": 130}, {"k": "line", "lo": 35, "hi": 50, "step": 1, "lab": [40, 47], "jumps": [[47, 40, "7"], [40, 38, "2"]], "ask": [38]}],
-    [{"k": "own", "h": 130, "marks": [["ring", 98, 6, 198, 54], ["fill", 172, 10, 50, 46, "w"], ["t", 197, 33, "38", "b", 28]]}, {"k": "line", "lo": 35, "hi": 50, "step": 1, "lab": [40, 47], "jumps": [[47, 40, "7"], [40, 38, "2"]], "pts": [[38, "38", "b"]]}, {"k": "gk", "p": [["eq", "47 − 9 = {b:38}", 30]]}]
-   ]
-  }
+  "answer": "Red 45 cm blue 30 cm · red 60 cm blue 45 cm · red 27 cm blue 12 cm. Check: red − blue = 15 cm.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["red ? cm blue 30 cm"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["red ? cm blue 30 cm"]}], [{"k": "own"}, {"k": "eq", "rows": ["red ? cm blue 30 cm"]}], {"k": "own"}, [{"k": "own", "marks": [["t", 278.0, 78.0, 30, "b", 32], ["t", 365.0, 168.0, 45, "r", 32]]}, {"k": "eq", "rows": ["red 45 cm blue 30 cm", "red 60 cm blue 45 cm", "red 27 cm blue 12 cm"]}]]}
  },
  "ido-1": {
   "goal": "We find: how long the blue rope is.",
@@ -473,46 +449,20 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: how long the red rope is.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Red is as long as blue, and 17 more. Circle +.",
-   "Start at 56. Jump 10: 56 + 10 = 66.",
-   "Now jump 4: 66 + 4 = 70.",
-   "17 is 10, 4 and 3. Jump the last 3 from 70.",
-   "So 70 + 3 = 73. 56 + 17 = 73. The red rope is 73 inches."
+   "Start with the shortest rope: 28.",
+   "28 + 17 = 45.",
+   "There is a 45 card.",
+   "So 45 − 28 = 17."
   ],
-  "why": "The long bar is the short bar and the gap together. Check: 73 − 17 = 56.",
+  "why": "Longer minus shorter gives the difference.",
   "say": [
-   "Red is 56 and 17 more.",
-   "56 + 17 = 73.",
-   "Red is 73 inches."
+   "Look at the ones first.",
+   "45 − 28 = 17"
   ],
-  "answer": "The red rope is 73 inches.",
-  "pic": {
-   "fp": "10p5onf",
-   "make": [
-    ["Build the blue rope: 56.", {"k": "gk", "p": [["col", ["t", "blue 56"], ["b10", 0, 5, 6]]]}],
-    ["Build the red rope: as long as blue, and 17 more.", {"k": "gk", "p": [["col", ["t", "blue 56"], ["b10", 0, 5, 6], ["t", "red: 56"], ["b10", 0, 5, 6], ["t", "and 17 more"], ["b10", 0, 1, 7]]]}],
-    ["Put the cubes of the red rope together. 6 + 7 = ?", {"k": "gk", "p": [["col", ["t", "red: 56"], ["b10", 0, 5, 6], ["t", "and 17 more"], ["b10", 0, 1, 7]]]}],
-    ["6 + 7 = 13. Exchange 10 cubes for 1 rod. How long is the red rope?", [{"k": "gk", "p": [["col", ["t", "red rope"], ["b10", 0, 6, 13]]]}, {"k": "eq", "rows": ["10 cubes = 1 rod"]}]]
-   ],
-   "see": [
-    ["Read the story two times. Circle 56 and 17.", {"k": "own", "marks": [["t", 221, 110, "?", "r", 30], ["ring", 165.9, 10, 52, 44], ["ring", 290.9, 10, 52, 44]]}],
-    ["Both ropes start at the same place. Which rope is longer?", {"k": "own", "marks": [["t", 221, 110, "?", "r", 30]]}],
-    ["Red is longer. It is as long as blue, and 17 more. Put the 2 parts together.", [{"k": "own", "marks": [["t", 221, 110, "?", "r", 30], ["path", "M287.8,2 V140", "r"]]}, {"k": "eq", "rows": ["56 + 17 = ?"]}]],
-    ["Start at 56. Jump 10. Where do you land?", [{"k": "own", "marks": [["t", 221, 110, "?", "r", 30]], "h": 130}, {"k": "line", "lo": 55, "hi": 80, "step": 1, "lab": [56], "jumps": [[56, 66, "10"]], "ask": [66]}]],
-    ["You land on 66. Now jump 4. Where do you land?", [{"k": "own", "marks": [["t", 221, 110, "?", "r", 30]], "h": 130}, {"k": "line", "lo": 55, "hi": 80, "step": 1, "lab": [56, 66], "jumps": [[56, 66, "10"], [66, 70, "4"]], "ask": [70]}]],
-    ["So jump the last 3 from 70. Write how many inches.", [{"k": "own", "marks": [["t", 221, 110, "?", "r", 30]], "h": 130}, {"k": "line", "lo": 55, "hi": 80, "step": 1, "lab": [56, 66, 70], "jumps": [[56, 66, "10"], [66, 70, "4"], [70, 73, "3"]], "ask": [73]}]]
-   ],
-   "w": [
-    2,
-    3,
-    4,
-    5,
-    5
-   ]
-  },
-  "fill": ["73", "73"]
+  "answer": "45 − 28 = 17 · 73 − 56 = 17. These are the only 2 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? − 28 = 17"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? − 28 = 17"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["45 − 28 = 17", "73 − 56 = 17"]}]]}
  },
  "exit-1": {
   "goal": "We find: how long the rug is.",

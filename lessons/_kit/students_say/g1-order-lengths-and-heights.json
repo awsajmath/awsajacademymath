@@ -26,6 +26,8 @@
   "37df246fc5": "1 *m* is 100 cm. | [12 cm] and [1 m] / are longer than 10 cm.",
   "6519001e85": "The units must be / the *same*. / 1 m is 100 cm. | 9 cm is [less] / than 100 cm. / 1 m is [longer].",
   "71e8bb44d6": "*Same unit*, / so I order the numbers. | [4 cm], [6 cm], [9 cm].",
-  "8be1ee187b": "Same *start line*. / The one that ends first / is the shortest. | [C], [A], [B]."
+  "8be1ee187b": "Same *start line*. / The one that ends first / is the shortest. | [C], [A], [B].",
+  "906b5cbe41": "Start the 3 lines / at the same place. | A [3] squares · B / [6] squares · C [10] squares",
+  "ae082db666": "C is between A and B. | C = [17], [18] or [19] m"
  }
 }

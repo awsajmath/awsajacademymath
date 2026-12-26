@@ -646,40 +646,21 @@
   "fill": ["125"]
  },
  "youdo-7": {
-  "goal": "We find: the number that cubed makes 1,000.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Guess a number, then check it.",
-   "Try 5: 5 × 5 × 5 = 125. It is too small.",
-   "Try 8: 8 × 8 × 8 = 512. It is still too small.",
-   "So try 10: 10 × 10 × 10 = 1,000. The missing number is 10."
+   "2³ = 2 × 2 × 2 = 8.",
+   "3³ = 3 × 3 × 3 = 27.",
+   "8 + 27 = 35, and 35 is less than 100.",
+   "So she can build 2³ and 3³."
   ],
-  "why": "Cubed means the number is used 3 times: 10 × 10 × 10 = 1,000.",
+  "why": "A big cube has the same number of layers, rows and cubes in a row.",
   "say": [
-   "I guess a number, then check.",
-   "10 × 10 = 100.",
-   "100 × 10 = 1,000."
+   "Find each cube number.",
+   "Then add.",
+   "2³ + 3³ = 35"
   ],
-  "answer": "The missing number is 10.",
-  "pic": {
-   "fp": "1kahf2r",
-   "make": [
-    ["Take a big 1,000 cube. All its edges are the same length.", {"k": "box", "l": 10, "w": 10, "h": 10, "cubes": true, "labs": ["?", "?", "?"]}],
-    ["Take off 1 flat layer. Count the small cubes along one edge.", {"k": "box", "l": 10, "w": 10, "h": 1, "cubes": true, "labs": ["?", "?", ""]}],
-    ["Put flat layers on top until the big cube is made again. Count the layers.", {"k": "box", "l": 10, "w": 10, "h": 10, "cubes": true, "labs": ["?", "?", "?"]}]
-   ],
-   "see": [
-    ["Something³ means the same number 3 times: length, width and height.", [{"k": "box", "l": 10, "w": 10, "h": 10, "labs": ["?", "?", "?"]}, {"k": "eq", "rows": ["? × ? × ? = 1,000"]}]],
-    ["Guess and check. Try 5: 5 × 5 × 5 = 125. It is too small.", {"k": "tab", "head": ["Edge", "Edge × edge × edge", "Small cubes"], "rows": [["5", "5 × 5 × 5", "125"], ["?", "? × ? × ?", "1,000"]]}],
-    ["Try 8: 8 × 8 × 8 = 512. It is still too small.", {"k": "tab", "head": ["Edge", "Edge × edge × edge", "Small cubes"], "rows": [["5", "5 × 5 × 5", "125"], ["8", "8 × 8 × 8", "512"], ["?", "? × ? × ?", "1,000"]]}],
-    ["So try greater numbers. Write the one that makes 1,000.", {"+": 1}]
-   ],
-   "write": [
-    [{"k": "box", "l": 10, "w": 10, "h": 10, "labs": ["?", "?", "?"]}, {"k": "eq", "rows": ["? × ? × ? = 1,000"]}],
-    {"k": "tab", "head": ["Edge", "Edge × edge × edge", "Small cubes"], "rows": [["5", "5 × 5 × 5", "125"], ["?", "? × ? × ?", "1,000"]]},
-    {"k": "tab", "head": ["Edge", "Edge × edge × edge", "Small cubes"], "rows": [["5", "5 × 5 × 5", "125"], ["8", "8 × 8 × 8", "512"], ["?", "? × ? × ?", "1,000"]]},
-    {"k": "tab", "head": ["Edge", "Edge × edge × edge", "Small cubes"], "rows": [["5", "5 × 5 × 5", "125"], ["8", "8 × 8 × 8", "512"], ["10", "10 × 10 × 10", "1,000"]], "hr": [2]}
-   ]
-  }
+  "answer": "2³ + 3³ = 35 · 1³ + 4³ = 65. Use any 2 of 1³, 2³, 3³ and 4³.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2³ + ?³ = ?"]}]], "write": [{"k": "eq", "rows": ["2³ + ?³ = ?"]}, {"k": "eq", "rows": ["2³ + 3³ = ?"]}, {"k": "eq", "rows": ["2³ + 3³ = 35"]}, {"k": "eq", "rows": ["2³ + 3³ = 35", "1³ + 4³ = 65"]}]}
  },
  "warm-0": {
   "goal": "We find: 7 × 8 = ?",
@@ -758,5 +739,21 @@
    "476 + 315 = 791."
   ],
   "answer": "476 + 315 = 791."
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Try 3³.",
+   "3 × 3 = 9.",
+   "9 × 3 = 27, and 27 is between 20 and 220.",
+   "So 27 is a cube number that works."
+  ],
+  "why": "3³ means 3 × 3 × 3.",
+  "say": [
+   "Multiply the number by itself, then again.",
+   "3³ = 27"
+  ],
+  "answer": "3³ = 27 · 4³ = 64 · 5³ = 125. 6³ = 216 also works. 2³ = 8 is too small.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?³ = ?"]}]], "write": [{"k": "eq", "rows": ["?³ = ?"]}, {"k": "eq", "rows": ["3³ = ?"]}, {"k": "eq", "rows": ["3³ = 27"]}, {"k": "eq", "rows": ["3³ = 27", "4³ = 64", "5³ = 125"]}]}
  }
 }

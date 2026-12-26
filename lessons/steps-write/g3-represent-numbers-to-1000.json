@@ -568,5 +568,39 @@
    ]
   },
   "fill": ["5"]
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Put 2 counters in the hundreds.",
+   "Put 1 in the tens and 1 in the ones.",
+   "That is 4 counters.",
+   "So the number is 211."
+  ],
+  "why": "The same counters make a new number in a new place.",
+  "say": [
+   "Count the counters in each column.",
+   "2 hundreds, 1 tens,",
+   "1 ones = 211"
+  ],
+  "answer": "2 hundreds, 1 tens, 1 ones = 211 · 1 hundreds, 0 tens, 3 ones = 103 · 4 hundreds, 0 tens, 0 ones = 400. The hundreds need 1 or more. There are 10 numbers.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 hundreds, ? tens, ? ones = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2 hundreds, ? tens, ? ones = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 hundreds, 1 tens, 1 ones = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 hundreds, 1 tens, 1 ones = ?"]}], [{"k": "own", "marks": [["paint", "M44 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M112 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M290 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M502 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"]]}, {"k": "eq", "rows": ["2 hundreds, 1 tens, 1 ones = 211", "1 hundreds, 0 tens, 3 ones = 103", "4 hundreds, 0 tens, 0 ones = 400"]}]]}
+ },
+ "youdo-11": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Write 4 in the hundreds.",
+   "Pick the ones: 1.",
+   "2 more than 1 is 3, so write 3 in the tens.",
+   "So one number is 431."
+  ],
+  "why": "Each digit tells how many hundreds, tens and ones.",
+  "say": [
+   "3 tens",
+   "is 2 more than 1 one.",
+   "431"
+  ],
+  "answer": "431 · 420 · 475. Also 442, 453, 464, 486 and 497.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["431", "420", "475"]}]}
  }
 }

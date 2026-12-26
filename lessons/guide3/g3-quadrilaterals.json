@@ -23,5 +23,5 @@
   {"n": 21, "say": "Do the exit ticket on your own.", "ask": "What has 4 equal sides and no right angles?", "look_for": {"right": "1: A and C · 2: b) rhombus", "mistake": "Picks a) square: forgets a square needs right angles."}},
   {"n": 22, "say": "Count the sides and the parallel sides.", "ask": "How many pairs of parallel sides?", "look_for": {"right": "4 sides; 1 pair of parallel sides", "mistake": "Writes 2 pairs: thinks the slanted sides are parallel."}},
   {"n": 23, "say": "Luay says 4 equal sides make a square.", "ask": "Does it have right angles?", "look_for": {"right": "False: it is a rhombus.", "mistake": "Says true: checks only the sides."}},
-  {"n": 24, "say": "The shape has 4 right angles, but the sides are not all equal.", "ask": "Which name fits?", "look_for": {"right": "b) rectangle", "mistake": "Picks a) square: forgets the sides are not equal."}}
+  {"n": 24, "say": "Opposite sides are parallel in all of these shapes.", "ask": "Which shapes have 2 pairs of parallel sides?", "look_for": {"right": "I could be a parallelogram · I could be a rectangle · I could be a rhombus. Also a square. Not a trapezoid.", "mistake": "Writes trapezoid. It has only 1 pair."}}
  ]}

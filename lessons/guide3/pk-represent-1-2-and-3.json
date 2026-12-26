@@ -17,9 +17,10 @@
   {"n": 15, "say": "Now try this one on your own.", "ask": "How many apples did you touch?", "look_for": {"right": "2", "mistake": "Counts one apple 2 times."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "How many cups did you touch?", "look_for": {"right": "3", "mistake": "Skips a cup."}},
   {"n": 17, "say": "Now try this one on your own.", "ask": "How many bananas did you touch?", "look_for": {"right": "1", "mistake": "Says 1, 2, 3 without touching."}},
-  {"n": 18, "say": "Let's check our answers.", "ask": "How many cups?", "look_for": {"right": "1: 2 · 2: 3 · 3: 1", "mistake": "Circles a number without touching each cup."}},
-  {"n": 19, "say": "Put 3 counters on the five frame.", "ask": "How many counters?", "look_for": {"right": "3 counters. There are 3 in all.", "mistake": "Puts 4 counters: does not stop at 3."}},
-  {"n": 20, "say": "Draw 1 candle on the cake.", "ask": "How many candles?", "look_for": {"right": "1 candle drawn.", "mistake": "Draws 3, like Baby Bear's cake."}},
-  {"n": 21, "say": "There are 5 cups; color 3.", "ask": "When do you stop?", "look_for": {"right": "Any 3 cups colored.", "mistake": "Colors all 5 cups."}},
-  {"n": 22, "say": "Draw 2 spoons.", "ask": "How many spoons?", "look_for": {"right": "2 spoons drawn.", "mistake": "Draws 3 spoons: one for each bear."}}
+  {"n": 18, "say": "1 spoon for each cup.", "ask": "Does each cup have a spoon?", "look_for": {"right": "There are 2 cups and 2 spoons. 1 and 1, or 3 and 3, also work.", "mistake": "Draws more spoons than cups."}},
+  {"n": 19, "say": "Let's check our answers.", "ask": "How many cups?", "look_for": {"right": "1: 2 · 2: 3 · 3: 1 · 4: There are 2 cups and 2 spoons. 1 and 1, or 3 and 3, also work.", "mistake": "Circles a number without touching each cup."}},
+  {"n": 20, "say": "Put 3 counters on the five frame.", "ask": "How many counters?", "look_for": {"right": "3 counters. There are 3 in all.", "mistake": "Puts 4 counters: does not stop at 3."}},
+  {"n": 21, "say": "Draw 1 candle on the cake.", "ask": "How many candles?", "look_for": {"right": "1 candle drawn.", "mistake": "Draws 3, like Baby Bear's cake."}},
+  {"n": 22, "say": "There are 5 cups; color 3.", "ask": "When do you stop?", "look_for": {"right": "Any 3 cups colored.", "mistake": "Colors all 5 cups."}},
+  {"n": 23, "say": "You pick the cake for each number.", "ask": "Which cake gets 3 candles?", "look_for": {"right": "The cakes show 1, 2 and 3. There are 6 ways to do it.", "mistake": "Draws the same number on 2 cakes."}}
  ]}

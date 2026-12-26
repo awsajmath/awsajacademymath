@@ -417,41 +417,35 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the 2 missing digits.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Ones: 5 is less than 6. A ten was exchanged, and there are 15 ones.",
-   "15 − 9 = 6. The bottom ones digit is 9.",
-   "Tens: put back 7 tens. 7 + 7 = 14.",
-   "Put back the exchanged ten, too. 14 + 1 = 15.",
-   "15 tens is 1 hundred and 5 tens. The top tens digit is 5.",
-   "So the digits are 5 and 9: 455 − 79 = 376."
+   "Pick a 2-digit number: 24.",
+   "Add it to 276: 276 + 24 = 300.",
+   "Check in columns: 300 − 24 = 276.",
+   "So 300 − 24 = 276 works."
   ],
-  "why": "Adding back undoes the subtraction: 376 + 79 = 455.",
+  "why": "Adding undoes subtracting.",
   "say": [
-   "The digits are 5 and 9.",
-   "I add to check.",
-   "376 + 79 = 455."
+   "Pick the 2-digit number first.",
+   "300 − 24 = 276"
   ],
-  "answer": "The missing digits are 5 and 9: 455 − 79 = 376.",
-  "pic": {
-   "fp": "39wv4m",
-   "make": [
-    ["Look at the ones. Put down 5 counters. 6 must be left. Are 5 counters enough?", [{"k": "own", "marks": [["ring", 157, 43, 40, 42], ["ring", 157, 155, 40, 42]], "h": 170}, {"k": "gk", "p": [["cu", [[5, "r"]], {"per": 11}]]}]],
-    ["Not enough. Exchange 1 ten for 10 ones. How many counters now?", [{"k": "own", "marks": [["ring", 157, 43, 40, 42], ["ring", 157, 155, 40, 42]], "h": 170}, {"k": "gk", "p": [["cu", [[5, "r"], [10, "b"]], {"per": 15, "lab": "5 + 10 = ?"}]]}]],
-    ["15 counters. Take counters until 6 are left. How many did you take?", [{"k": "own", "marks": [["ring", 157, 99, 40, 42]], "h": 170}, {"k": "gk", "p": [["cu", [[5, "r"], [10, "b"]], {"per": 15, "lab": "15"}]]}]],
-    ["Now the tens. 7 rods are left. Put back the 7 rods that were taken. How many rods?", [{"k": "own", "marks": [["ring", 103, 99, 40, 42], ["ring", 103, 155, 40, 42]], "h": 170}, {"k": "gk", "p": [["row", ["b10", 0, 7, 0, {"lab": "left"}], ["b10", 0, 7, 0, {"lab": "put back"}]]]}]],
-    ["14 rods. Put back the exchanged ten, too. How many tens were there?", [{"k": "own", "marks": [["ring", 103, 43, 40, 42]], "h": 170}, {"k": "gk", "p": [["row", ["b10", 0, 7, 0, {"lab": "left"}], ["b10", 0, 7, 0, {"lab": "put back"}], ["b10", 0, 1, 0, {"lab": "+ 1 ten"}]]]}]]
-   ],
-   "see": [
-    ["Look at the chart. 2 digits are missing.", {"k": "own", "marks": [["ring", 103, 43, 40, 42], ["ring", 157, 99, 40, 42]], "crop": [0, -4, 380, 215]}],
-    ["Ones: 5 take away something leaves 6. Are 5 ones enough?", {"k": "own", "marks": [["path", "M152,36 h50 v165 h-50 Z", "o"], ["t", 292, 64, "5 − ? = 6", "n", 34]], "crop": [0, -4, 380, 215]}],
-    ["No. 1 ten was exchanged for 10 ones. How many ones now?", {"k": "own", "marks": [["path", "M152,36 h50 v165 h-50 Z", "o"], ["t", 292, 64, "5 + 10 = ?", "n", 34]], "crop": [0, -4, 380, 215]}],
-    ["15 ones. Think: 15 take away what leaves 6?", {"k": "own", "marks": [["path", "M152,36 h50 v165 h-50 Z", "o"], ["t", 162, 50, "1", "r", 22], ["t", 292, 64, "15 − ? = 6", "n", 34]], "crop": [0, -4, 380, 215]}],
-    ["Tens: 7 are left. Put back the 7 that were taken: 7 + 7 = ?", {"k": "own", "marks": [["path", "M98,36 h50 v165 h-50 Z", "o"], ["t", 162, 50, "1", "r", 22], ["t", 292, 64, "15 − ? = 6", "n", 34], ["t", 292, 120, "7 + 7 = ?", "n", 34]], "crop": [0, -4, 380, 215]}],
-    ["7 + 7 = 14. Put back the exchanged ten, too: 14 + 1 = ?", {"k": "own", "marks": [["path", "M98,36 h50 v165 h-50 Z", "o"], ["t", 162, 50, "1", "r", 22], ["t", 292, 64, "15 − ? = 6", "n", 34], ["t", 292, 120, "14 + 1 = ?", "n", 34]], "crop": [0, -4, 380, 215]}],
-    ["So write the 2 missing digits. Add to check.", [{"k": "own", "marks": [["t", 123, 63, "?", "r", 28], ["t", 177, 119, "?", "r", 28]], "h": 190}, {"k": "eq", "rows": ["376 + 7? = 4?5"]}]]
-   ]
-  },
-  "fill": ["5", "9", "9", "5"]
+  "answer": "300 − 24 = 276 · 352 − 76 = 276. Check: 276 + the second number = the first number.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? − 24 = 276"]}]], "write": [{"k": "eq", "rows": ["? − 24 = 276"]}, {"k": "eq", "rows": ["300 − 24 = 276"]}, {"k": "eq", "rows": ["300 − 24 = 276"]}, {"k": "eq", "rows": ["300 − 24 = 276", "352 − 76 = 276"]}]}
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "352 has 2 ones.",
+   "Put 8 in the ones. 2 is not enough, so exchange.",
+   "12 − 8 = 4. Then 4 tens − 1 ten = 3 tens.",
+   "So 352 − 18 = 334."
+  ],
+  "why": "We exchange when there are not enough ones.",
+  "say": [
+   "Look at the 2 ones in 352.",
+   "352 − 18 = 334"
+  ],
+  "answer": "352 − 18 = 334 · 352 − 24 = 328 · 352 − 48 = 304. The ones card must be 4 or 8.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["352 − ?? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["352 − ?? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["352 − ?8 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["352 − 18 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["352 − 18 = 334", "352 − 24 = 328", "352 − 48 = 304"]}]]}
  }
 }

@@ -358,23 +358,21 @@
   "answer": "80 ÷ 8 = 10 is true, 36 ÷ 8 = 4 is false, and 8 ÷ 8 = 0 is false."
  },
  "youdo-7": {
-  "goal": "We find: 50 eggs, 2 break, the rest go in boxes of 8. How many boxes?",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "There are 50 eggs. 2 eggs break. A box has 8 eggs.",
-   "First find the eggs left: 50 − 2 = 48.",
-   "Put 48 eggs in boxes of 8: divide.",
-   "Jump in 8s to 48. Count the jumps.",
-   "So 48 ÷ 8 = 6. There are 6 boxes."
+   "Pick the boxes: 3 boxes of 8.",
+   "3 × 8 = 24 eggs.",
+   "Add the 2 broken eggs: 24 + 2 = 26.",
+   "So 26 − 2 = 24 and 24 ÷ 8 = 3."
   ],
-  "why": "48 eggs in groups of 8 make 6 boxes. 6 × 8 = 48.",
+  "why": "The eggs in full boxes are equal groups of 8.",
   "say": [
-   "First take away the broken eggs.",
-   "50 − 2 = 48.",
-   "48 ÷ 8 = 6.",
-   "6 boxes."
+   "3 boxes of 8 hold 24 eggs.",
+   "26 − 2 = 24",
+   "and 24 ÷ 8 = 3"
   ],
-  "answer": "There are 6 boxes.",
-  "keep": [1, {"k": "gk", "p": [["bar", [["", [[48, "48", "y"], [2, "", "r"]]]], {"top": "50"}]]}, {"k": "gk", "p": [["bar", [["", [[8, "8", "g"], [8, "8", "g"], [32, "how many 8s?", "e"]]]], {"top": "48"}]]}, {"k": "gk", "p": [["nl", 0, 48, 8, {"m": {"48": "b"}, "l": 1, "j": [[0, 8, "+8", 1], [8, 16, "+8", 1], [16, 24, "+8", 1], [24, 32, "+8", 1], [32, 40, "+8", 1], [40, 48, "+8", 1]]}]]}, {"k": "gk", "p": [["nl", 0, 48, 8, {"m": {"48": "b"}, "l": 1, "j": [[0, 8, "1", 1], [8, 16, "2", 1], [16, 24, "3", 1], [24, 32, "4", 1], [32, 40, "5", 1], [40, 48, "6", 1]]}], ["eq", "48 ÷ 8 = [6]", 34]]}]
+  "answer": "26 − 2 = 24 and 24 ÷ 8 = 3 · 42 − 2 = 40 and 40 ÷ 8 = 5. Check: start with 2 more than a number in the 8s.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? − 2 = ? and 24 ÷ 8 = 3"]}]], "write": [{"k": "eq", "rows": ["? − 2 = ? and 24 ÷ 8 = 3"]}, {"k": "eq", "rows": ["? − 2 = 24 and 24 ÷ 8 = 3"]}, {"k": "eq", "rows": ["26 − 2 = 24 and 24 ÷ 8 = 3"]}, {"k": "eq", "rows": ["26 − 2 = 24 and 24 ÷ 8 = 3", "42 − 2 = 40 and 40 ÷ 8 = 5"]}]}
  },
  "exit-0": {
   "goal": "We find: 48 coins shared between 8 people. How many each?",
@@ -411,5 +409,22 @@
   ],
   "answer": "40 ÷ 8 = 5, because 5 groups of 8 make 40.",
   "keep": [{"k": "eq", "rows": ["5 × 8 = 40"]}, [{"k": "grp", "n": 5, "each": 8}, {"k": "eq", "rows": ["5 × 8 = 40"]}], [{"k": "line", "lo": 0, "hi": 40, "step": 8, "lab": 8, "jumps": [[0, 8, "8"], [8, 16, "8"], [16, 24, "8"], [24, 32, "8"], [32, 40, "8"]]}, {"k": "eq", "rows": ["40 ÷ 8 = ?"]}], [{"k": "grp", "n": 5, "each": 8, "names": ["1", "2", "3", "4", "5"]}, {"k": "eq", "rows": ["40 ÷ 8 = 5"]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Count in 8s: 8, 16, 24, 32.",
+   "32 is more than 30.",
+   "Go on: 40, 48, 56. 64 is too big.",
+   "So the numbers are 32, 40, 48 and 56."
+  ],
+  "why": "Numbers in the 8s count divide by 8 with none left.",
+  "say": [
+   "4 groups of 8 are 32.",
+   "The numbers are 32,",
+   "40, 48 and 56."
+  ],
+  "answer": "32, 40, 48 and 56.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 8"]}]], "write": [{"k": "eq", "rows": ["? ÷ 8"]}, {"k": "eq", "rows": ["? ÷ 8"]}, {"k": "eq", "rows": ["? ÷ 8"]}, {"k": "eq", "rows": ["? ÷ 8"]}]}
  }
 }

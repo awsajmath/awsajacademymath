@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "−32 is 32 below 0 and 65 is 65 above 0, so add the jumps.",
-   "ask": "What is the difference between −32 and 65?",
+   "say": "Jump to 0. Then jump from 0.",
+   "ask": "How many jumps from −3 to 0?",
    "look_for": {
-    "right": "97",
-    "mistake": "Writes 33: subtracts 65 − 32 instead of adding the two jumps."
+    "right": "−3 and 5 · −1 and 7 · −6 and 2. The jumps to 0 and from 0 make 8.",
+    "mistake": "Picks −3 and 11, and counts only 11 − 3."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 5 · 2: 12 · 3: 97",
+    "right": "1: 5 · 2: 12 · 3: −3 and 5 · −1 and 7 · −6 and 2. The jumps to 0 and from 0 make 8.",
     "mistake": "Writes 1 for 2 and −3: subtracts 3 − 2."
    }
   },
@@ -228,6 +228,15 @@
   },
   {
    "n": 26,
+   "say": "You can jump right or left from −3.",
+   "ask": "Where do you land if you jump left?",
+   "look_for": {
+    "right": "The difference between −3 and 3 is 6 · The difference between −3 and −9 is 6. These are the only 2 ways: right 6 or left 6.",
+    "mistake": "Finds only 1 number, to the right."
+   }
+  },
+  {
+   "n": 27,
    "say": "Both numbers are below 0, so count the jumps between them.",
    "ask": "What is the difference between −11 and −7?",
    "look_for": {

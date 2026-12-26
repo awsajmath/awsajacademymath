@@ -15,8 +15,9 @@
   {"n": 13, "say": "Let's make wrapping paper with a pattern.", "ask": "What comes next?", "look_for": {"right": "Star, heart, star, heart.", "mistake": "Draws a heart first: repeats the last one."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "Which strip has a part that repeats?", "look_for": {"right": "the top strip (circle, triangle, circle, triangle)", "mistake": "Picks a strip where nothing repeats."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What part repeats?", "look_for": {"right": "green, red, green", "mistake": "Colors the same color again."}},
-  {"n": 16, "say": "Let's check our answers.", "ask": "What color came before the gap?", "look_for": {"right": "1: the top strip (circle, triangle, circle, triangle) · 2: green, red, green", "mistake": "Starts again with red after the gap."}},
-  {"n": 17, "say": "Circle the pattern and say it.", "ask": "Which one is a pattern?", "look_for": {"right": "The star, moon fabric: this is a star, moon pattern.", "mistake": "Circles the spots: does not look for a part that repeats."}},
-  {"n": 18, "say": "Say the scarf colors with me.", "ask": "What comes next?", "look_for": {"right": "The yellow stripe (on the left).", "mistake": "Circles blue again."}},
-  {"n": 19, "say": "Keep the pattern going around the plate.", "ask": "How many blues before yellow?", "look_for": {"right": "Blue, blue, yellow.", "mistake": "Colors blue, yellow, blue: one blue only."}}
+  {"n": 16, "say": "Pick your colors. Say them again and again.", "ask": "Which color comes next?", "look_for": {"right": "It is a red, white pattern. Blue, blue, yellow also repeats.", "mistake": "Colors with no part that repeats."}},
+  {"n": 17, "say": "Let's check our answers.", "ask": "What color came before the gap?", "look_for": {"right": "1: the top strip (circle, triangle, circle, triangle) · 2: green, red, green · 3: It is a red, white pattern. Blue, blue, yellow also repeats.", "mistake": "Starts again with red after the gap."}},
+  {"n": 18, "say": "Circle the pattern and say it.", "ask": "Which one is a pattern?", "look_for": {"right": "The star, moon fabric: this is a star, moon pattern.", "mistake": "Circles the spots: does not look for a part that repeats."}},
+  {"n": 19, "say": "Say the scarf colors with me.", "ask": "What comes next?", "look_for": {"right": "The yellow stripe (on the left).", "mistake": "Circles blue again."}},
+  {"n": 20, "say": "Look at clothes, bags, books and the floor.", "ask": "Does it repeat?", "look_for": {"right": "It is a blue, white pattern. Tiles, stripes and dots can be patterns too.", "mistake": "Draws a picture that does not repeat."}}
  ]}

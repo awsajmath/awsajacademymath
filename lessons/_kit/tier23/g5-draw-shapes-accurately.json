@@ -26,6 +26,8 @@
   "9bb8690adf": "Choice of 2: show only a) 90 and 95, b) 60 and 60. Add each pair first.",
   "5194b10f72": "Give the first step: the pairs 1 × 12, 2 × 6, 3 × 4 are written. Student finds each perimeter.",
   "486b2f34d4": "Prerequisite first: 30 + 80 = 110. Then 180 − 110. Ask, is it 80?",
-  "57409fd4c6": "Prerequisite first: 110 + 85 = 195. Ask, is it more than 180?"
+  "57409fd4c6": "Prerequisite first: 110 + 85 = 195. Ask, is it more than 180?",
+  "76efd2a1a4": "Give the first number. The student finds the rest, then tries a different first number.",
+  "d5f33640a6": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

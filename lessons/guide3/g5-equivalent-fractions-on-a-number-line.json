@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Count the gaps, not the marks.",
-   "ask": "What is your answer?",
+   "say": "The line is in sixths. Count the sixths after 1.",
+   "ask": "Do 4 and 6 have a common factor?",
    "look_for": {
-    "right": "12/8 = 1 4/8 = 1 1/2",
-    "mistake": "Writing 12/16 (counting 0 to 2 as one whole)."
+    "right": "1 4/6 = 1 2/3 · 1 3/6 = 1 1/2. 1 and 2 sixths = 1 and 1 third also works.",
+    "mistake": "Draws the point at 1 and 5 sixths. It does not simplify."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is 12/8 as a mixed number?",
    "look_for": {
-    "right": "1: 2/4 = 1/2 · 2: 2/3 = 4/6 · 3: 9/12 = 3/4 · 4: 12/8 = 1 4/8 = 1 1/2",
+    "right": "1: 2/4 = 1/2 · 2: 2/3 = 4/6 · 3: 9/12 = 3/4 · 4: 1 4/6 = 1 2/3 · 1 3/6 = 1 1/2. 1 and 2 sixths = 1 and 1 third also works.",
     "mistake": "Writing 1 4/8 and not simplifying."
    }
   },
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Each eighth is 2 sixteenths.",
-   "ask": "Where does 3/16 go?",
+   "say": "Jump by thirds. Then jump by fourths.",
+   "ask": "How many twelfths are in 1 third?",
    "look_for": {
-    "right": "halfway between 1/8 and 2/8 ( 1/8 = 2/16 , 2/8 = 4/16 )",
-    "mistake": "Putting the arrow at 3/8."
+    "right": "4/12 = 1/3 8/12 = 2/3 · 3/12 = 1/4 9/12 = 3/4. 4 points: 3, 4, 8 and 9 twelfths.",
+    "mistake": "Adds 6 twelfths, but that simplifies to 1 half."
    }
   }
  ]

@@ -610,5 +610,40 @@
     ["We add 14. Jump + 14 again. Where do you land?", {"k": "line", "lo": 0, "hi": 49, "step": 7, "lab": [0, 7, 21], "jumps": [[7, 21, "+ 14"], [21, 35, "+ 14"]], "ask": [35]}],
     ["Or multiply: 7 × 3 = 21. Now take 3 bars of 21.", {"k": "bar", "rows": [{"parts": [[7, "7", "o"]], "lab": "7"}, {"parts": [[7, "7", "o"], [7, "7", "o"], [7, "7", "o"]], "lab": "7 × 3"}, {"parts": [[21, "21", "g"], [21, "21", "g"], [21, "21", "g"]], "lab": "21 × 3", "top": "?"}]}],
     ["So write the 2 real next numbers.", {"k": "eq", "rows": [["21 + 14 = ?", "Add 14"], ["21 × 3 = ?", "Multiply by 3"]]}]]}
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Try × 3. Work backward from 36.",
+   "36 ÷ 3 = 12.",
+   "12 ÷ 3 = 4.",
+   "So the numbers are 4, 12, 36."
+  ],
+  "why": "Dividing takes us back to the number before.",
+  "say": [
+   "Use the same times",
+   "rule for each step.",
+   "4, 12, 36"
+  ],
+  "answer": "4, 12, 36 · 9, 18, 36 · 1, 6, 36. The rules are × 3, × 2 and × 6.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, ?, 36"]}]], "write": [{"k": "eq", "rows": ["?, ?, 36"]}, {"k": "eq", "rows": ["?, 12, 36"]}, {"k": "eq", "rows": ["4, 12, 36"]}, {"k": "eq", "rows": ["4, 12, 36", "9, 18, 36", "1, 6, 36"]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick a start number: 6.",
+   "24 − 6 = 18, so 6 + 18 = 24.",
+   "24 ÷ 6 = 4, so 6 × 4 = 24.",
+   "So 6 links to 24 in 2 ways."
+  ],
+  "why": "We can link 2 numbers by adding or by multiplying.",
+  "say": [
+   "Link the same number",
+   "to 24 in 2 ways.",
+   "6 + 18",
+   "= 24 6 × 4 = 24"
+  ],
+  "answer": "6 + 18 = 24 6 × 4 = 24 · 8 + 16 = 24 8 × 3 = 24 · 12 + 12 = 24 12 × 2 = 24. Start with 1, 2, 3, 4, 6, 8, 12 or 24.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6 + ? = 24 6 × ? = 24"]}]], "write": [{"k": "eq", "rows": ["6 + ? = 24 6 × ? = 24"]}, {"k": "eq", "rows": ["6 + 18 = 24 6 × ? = 24"]}, {"k": "eq", "rows": ["6 + 18 = 24 6 × 4 = 24"]}, {"k": "eq", "rows": ["6 + 18 = 24 6 × 4 = 24", "8 + 16 = 24 8 × 3 = 24", "12 + 12 = 24 12 × 2 = 24"]}]}
  }
 }

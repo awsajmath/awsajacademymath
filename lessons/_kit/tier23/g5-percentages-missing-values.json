@@ -27,6 +27,8 @@
   "509a0f76a5": "Fewer: do the first one only. Ask, how many 100s make 400?",
   "48538cfe32": "Fewer: check 2 cards only, 50% of 80 and 25% of 40. Say what each one is.",
   "635beff288": "Give the first step: 10% = 5 is written. Student finds 100%, then compares with 18.",
-  "4d34c97d26": "Give the first step: 1% = 8 is written. Student multiplies by 100."
+  "4d34c97d26": "Give the first step: 1% = 8 is written. Student multiplies by 100.",
+  "6e72abc32b": "Give the first number. The student finds the rest, then tries a different first number.",
+  "6f193c3be9": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

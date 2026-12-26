@@ -26,6 +26,8 @@
   "55a946148a": "I count to *every vertex*, / the inside corners too. | I mark each and join. / It is an [I shape].",
   "fba8c3c958": "A *reflection* keeps / [the same] distance / from the line. | 2 squares, then [2] squares. / It is [true].",
   "2801dc80a5": "Every vertex / has a *partner* / the same distance away. | I mark each, then join. / It is a [T shape].",
-  "f00db42153": "[3] squares this side, / [3] squares on the other side. | The line goes / down the *middle*. / Both halves [match]."
+  "f00db42153": "[3] squares this side, / [3] squares on the other side. | The line goes / down the *middle*. / Both halves [match].",
+  "c257ddd38b": "Start on the line / and end on the line. | Join the vertices and both sides [match].",
+  "7d8258d95e": "Draw the line first. / Then draw 2 matching sides. | Draw its line down the middle [too]."
  }
 }

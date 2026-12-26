@@ -17,13 +17,14 @@
   {"n": 15, "say": "Now try this one on your own.", "ask": "Which side is down?", "look_for": {"right": "the book", "mistake": "Picks the side that is up."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "Which side is up?", "look_for": {"right": "the spoon", "mistake": "Picks the side that is down."}},
   {"n": 17, "say": "Now try this one on your own.", "ask": "Which side is down?", "look_for": {"right": "heavier", "mistake": "Mixes up heavier and lighter."}},
-  {"n": 18, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: the book · 2: the spoon · 3: heavier", "mistake": "1: circles the clip, thinks the higher side is heavier."}},
-  {"n": 19, "say": "Show me what you learned today.", "ask": "Is the bucket heavier or lighter?", "look_for": {"right": "heavier", "mistake": "Circles lighter: mixes up the two words."}},
-  {"n": 20, "say": "Now try this one on your own.", "ask": "Is one side lower than the other?", "look_for": {"right": "the same", "mistake": "Says not the same: they look different."}},
-  {"n": 21, "say": "Let's match a sentence to a scale.", "ask": "Which picture shows this?", "look_for": {"right": "A (the ball side is up)", "mistake": "Circles B: picks the scale where the ball side is down."}},
-  {"n": 22, "say": "Majid thinks bigger is heavier.", "ask": "Is Majid right?", "look_for": {"right": "False. The can side went down: the can is heavier.", "mistake": "Says true: thinks bigger means heavier."}},
-  {"n": 23, "say": "Let's describe a paper clip.", "ask": "Which words fit the paper clip?", "look_for": {"right": "light, small", "mistake": "Circles one word only: misses that 2 words fit."}},
-  {"n": 24, "say": "Let's describe a melon.", "ask": "Which words fit the melon?", "look_for": {"right": "heavy, large", "mistake": "Circles one word only: misses that 2 words fit."}},
-  {"n": 25, "say": "Let's describe a camel.", "ask": "Which words fit the camel?", "look_for": {"right": "heavy, large", "mistake": "Circles one word only: misses that 2 words fit."}},
-  {"n": 26, "say": "Let's think about a real book and pencil.", "ask": "Which picture is right?", "look_for": {"right": "A (the heavier book goes down)", "mistake": "Circles B: thinks the long pencil is heavier."}}
+  {"n": 18, "say": "Think of 2 things you can pick up.", "ask": "Which one is hard to lift?", "look_for": {"right": "The chair is heavier. Circle it. Check: is the circled thing really heavier?", "mistake": "Circles the bigger picture, not the heavier thing."}},
+  {"n": 19, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: the book · 2: the spoon · 3: heavier · 4: The chair is heavier. Circle it. Check: is the circled thing really heavier?", "mistake": "1: circles the clip, thinks the higher side is heavier."}},
+  {"n": 20, "say": "Show me what you learned today.", "ask": "Is the bucket heavier or lighter?", "look_for": {"right": "heavier", "mistake": "Circles lighter: mixes up the two words."}},
+  {"n": 21, "say": "Now try this one on your own.", "ask": "Is one side lower than the other?", "look_for": {"right": "the same", "mistake": "Says not the same: they look different."}},
+  {"n": 22, "say": "Let's match a sentence to a scale.", "ask": "Which picture shows this?", "look_for": {"right": "A (the ball side is up)", "mistake": "Circles B: picks the scale where the ball side is down."}},
+  {"n": 23, "say": "Majid thinks bigger is heavier.", "ask": "Is Majid right?", "look_for": {"right": "False. The can side went down: the can is heavier.", "mistake": "Says true: thinks bigger means heavier."}},
+  {"n": 24, "say": "The heavier thing goes on side A.", "ask": "Which side goes down, heavier or lighter?", "look_for": {"right": "Draw the book on A and the pencil on B. The thing on side A must be heavier.", "mistake": "Puts the lighter thing on side A."}},
+  {"n": 25, "say": "Let's describe a melon.", "ask": "Which words fit the melon?", "look_for": {"right": "heavy, large", "mistake": "Circles one word only: misses that 2 words fit."}},
+  {"n": 26, "say": "Let's describe a camel.", "ask": "Which words fit the camel?", "look_for": {"right": "heavy, large", "mistake": "Circles one word only: misses that 2 words fit."}},
+  {"n": 27, "say": "Let's think about a real book and pencil.", "ask": "Which picture is right?", "look_for": {"right": "A (the heavier book goes down)", "mistake": "Circles B: thinks the long pencil is heavier."}}
  ]}

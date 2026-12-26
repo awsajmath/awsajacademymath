@@ -26,6 +26,8 @@
   "d2a0b766ae": "The 3 is in the *tens* place, / so it is worth [30]. | 500 + 3 + 8 is [false]. / 538 = 500 + [30] + 8.",
   "937759b807": "Each part / tells its own *place*. / Hundreds first. | 700 + 5 = [705]. / 60 + 2 + 400 = [462].",
   "490296aab4": "The 3 is in / the *hundreds* place. | The 3 in 390 / is worth [300].",
-  "0c1b9e7148": "The 5 is / in the *ones* place. | 425 = 400 + 20 + [5]."
+  "0c1b9e7148": "The 5 is / in the *ones* place. | 425 = 400 + 20 + [5].",
+  "6c1318d9e8": "Start with 5 hundreds. | [500] + [30] + [4] = [534]",
+  "357d5cac2e": "60 is 6 tens. | [362] , [861] , [465]"
  }
 }

@@ -28,6 +28,8 @@
   "adc33ec9a9": "*Forward* is / the way it faces. | It faces [down]. / I circle [b].",
   "11ad871033": "A route can have / *2 moves*. | [4] squares left, / then [2] squares down.",
   "1d31688a6d": "I count the squares / it *moves into*. | [3] squares [up].",
-  "5548ab2e49": "I do *1 move* / at a time. | Up: 1, 2, 3. Right: 1, 2. / The dot is / [3 up and 2 right]."
+  "5548ab2e49": "I do *1 move* / at a time. | Up: 1, 2, 3. Right: 1, 2. / The dot is / [3 up and 2 right].",
+  "82d9ba69d3": "*Move* right first, or move up first. | [2] squares [right], then [1] square [up]",
+  "06de662a90": "Start at the counter each time. | There are [4] dots."
  }
 }

@@ -29,6 +29,7 @@
   "2383d9ba64": "I start at / the *greatest place*. / The first different digit decides. | 2 thousands is [more] / than 1 thousand. / It is [true].",
   "1a4884982f": "I line up / the *ones*. / More digits means greater. | 27,430 is [greater]. / Khalid is [not right]. / I circle [False].",
   "3a1ecdc5f2": "Numbers get greater / to the *right*. | A is further right. / [68,400] is greater. / I circle [a].",
-  "644f437d9a": "I start at / the *greatest place*. / The first different digit decides. | 1 ten is less / than 7 tens. / 53,418 [<] 53,472."
+  "644f437d9a": "I start at / the *greatest place*. / The first different digit decides. | 1 ten is less / than 7 tens. / 53,418 [<] 53,472.",
+  "999d6558f5": "Look at the ten thousands. / Then the thousands. | 50,000 < [52,068] < 56,000"
  }
 }

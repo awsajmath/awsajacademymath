@@ -30,6 +30,8 @@
   "48e38a85b7": "I count *forward* / past 30. | 27, [28], [29], / [30], [31].",
   "cf3dadd09a": "The track counts *back*. / Left is 1 more. / Right is 1 less. | [27], [26], [25], / 24, 23, / [22], [21], [20].",
   "4dc1f90612": "I keep going / the *same way* / past a ten. | 33, 32, 31, 30, / then [29]. / Ali [turns around] at 30.",
-  "c597d2d90f": "*1 more* each time. / After 39, / a new ten. | 40, 41, / [42]."
+  "c597d2d90f": "*1 more* each time. / After 39, / a new ten. | 40, 41, / [42].",
+  "df249f158f": "Put 30 in any box. / Then fill the track. | [28], [29], [30], [31]",
+  "b55715f259": "Start with the greatest number. | [41], [40], [39]"
  }
 }

@@ -165,15 +165,24 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Color Row A. Then color it 3 times in Row B.",
+   "ask": "How many groups of Row A go in Row B?",
    "look_for": {
-    "right": "1: 28 = 4 × 7 · 2: 20 is 4 times as many as 5. · 3: 42 is 6 times as many as 7. 42 is 7 times as many as 6. · 4: False. 3 more than 4 is 7. 12 is 3 times as many as 4.",
-    "mistake": "Mixes up times as many and more."
+    "right": "Row B 12 = 3 × Row A 4. Row A can have 1, 2, 3, 4 or 5 squares.",
+    "mistake": "Colors 3 more squares, not 3 times as many."
    }
   },
   {
    "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 28 = 4 × 7 · 2: 20 is 4 times as many as 5. · 3: 42 is 6 times as many as 7. 42 is 7 times as many as 6. · 4: False. 3 more than 4 is 7. 12 is 3 times as many as 4. · 5: Row B 12 = 3 × Row A 4. Row A can have 1, 2, 3, 4 or 5 squares.",
+    "mistake": "Mixes up times as many and more."
+   }
+  },
+  {
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "How much does the big dog weigh?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "The big bar must be copies of the small bar.",
    "ask": "Which bars show 24 is 3 times as many as 8?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Times means × and is means =.",
    "ask": "Which equation shows it?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Is means equals.",
    "ask": "What is the equation?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Every cell is 7, and Luay's bar is 3 copies.",
    "ask": "How many stickers does Luay have?",
    "look_for": {
@@ -218,12 +227,12 @@
    }
   },
   {
-   "n": 25,
-   "say": "Find the fact for 56 first.",
-   "ask": "What are the missing numbers?",
+   "n": 26,
+   "say": "Find 2 numbers that multiply to make 36.",
+   "ask": "Which facts make 36?",
    "look_for": {
-    "right": "7 and 8, because 56 = 7 × 8.",
-    "mistake": "Writes 8 and 8: copies the 8 and does not find 56 ÷ 8."
+    "right": "36 is 4 times as many as 9 · 36 is 9 times as many as 4 · 36 is 6 times as many as 6. Also 2 and 18, or 3 and 12, in any order.",
+    "mistake": "Uses 2 numbers that add to 36."
    }
   }
  ]

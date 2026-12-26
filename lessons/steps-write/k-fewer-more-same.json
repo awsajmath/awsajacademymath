@@ -28796,5 +28796,23 @@
     }
    ]
   }
+ },
+ "youdo-12": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 6 dots for Ali.",
+   "Draw 3 dots for Sara.",
+   "Match them. Ali has dots left over.",
+   "So Sara has fewer dots."
+  ],
+  "why": "Fewer means not as many.",
+  "say": [
+   "Draw dots for Ali.",
+   "Draw fewer for Sara.",
+   "Ali has 6.",
+   "Sara has 3."
+  ],
+  "answer": "Ali has 6. Sara has 3. Sara's number must be less than Ali's number.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Ali has 6. Sara has ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Ali has 6. Sara has ?."]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}, {"k": "eq", "rows": ["Ali has 6. Sara has 3."]}]]}
  }
 }

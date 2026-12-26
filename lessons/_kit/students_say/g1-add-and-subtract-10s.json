@@ -24,6 +24,8 @@
   "2adaf05372": "50 is *5 tens*. / I make 5 jumps of 10. | [33], [43], [53], [63], [73]. / 23 + 50 = [73].",
   "6db27f1d9a": "*Tens under tens*. / 0 ones taken, / so the ones stay. | 90 − 60 = [30]. / 75 − [30] = [45].",
   "93a3ee5f3a": "Each pack is *1 ten*. / Tens add like ones. | 40 + 20 = [60]. / [60] − 30 = [30].",
-  "0105078c9b": "Only the *tens* change. / The ones stay 3. | 93 − 30 = [63]. / 13 + 50 = [63]. / Both are [6] tens, [3] ones."
+  "0105078c9b": "Only the *tens* change. / The ones stay 3. | 93 − 30 = [63]. / 13 + 50 = [63]. / Both are [6] tens, [3] ones.",
+  "bd392fb2e9": "Add too many tens. / Then take some away. | 35 + [30] − [10] = 55",
+  "4ff9bb691b": "Pick 2 cards. / Look at the tens. | [63] + [20] = [83]"
  }
 }

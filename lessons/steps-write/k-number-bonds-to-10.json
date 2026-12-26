@@ -573,5 +573,22 @@
    "10"
   ],
   "ask": "0 red. 10 yellow. Is it a bond to 10? {*Yes|No} // [0] + [10] = 10"
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Give Sara 6.",
+   "Count on to 10: 7, 8, 9, 10. That is 4 for Ali.",
+   "6 is more than 4.",
+   "So 6 + 4 = 10."
+  ],
+  "why": "There are many bonds to 10.",
+  "say": [
+   "Make 10.",
+   "Give Sara the greater number.",
+   "Sara 6 + Ali 4 = 10"
+  ],
+  "answer": "Sara 6 + Ali 4 = 10 · Sara 8 + Ali 2 = 10 · Sara 9 + Ali 1 = 10. 7 + 3 and 10 + 0 also work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Sara 6 + Ali ? = 10"]}]], "write": [{"k": "eq", "rows": ["Sara 6 + Ali ? = 10"]}, {"k": "eq", "rows": ["Sara 6 + Ali 4 = 10"]}, {"k": "eq", "rows": ["Sara 6 + Ali 4 = 10"]}, {"k": "eq", "rows": ["Sara 6 + Ali 4 = 10", "Sara 8 + Ali 2 = 10", "Sara 9 + Ali 1 = 10"]}]}
  }
 }

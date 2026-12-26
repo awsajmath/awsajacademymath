@@ -30,6 +30,8 @@
   "84108ab3b3": "Give the first step: 4 × 10 = 40 is written. Student does 40 × 10, then 4 × 20.",
   "bb9bfa8d5c": "Give the first step: 361 × 10 = 3,610 is written. Student moves 1 more place.",
   "c246954032": "Give the first step: 361 × 10 = 3,610 is written. Student moves 1 more place.",
-  "69aa315ab0": "Smaller: how many tens in 600 first (60). Then 3,600."
+  "69aa315ab0": "Smaller: how many tens in 600 first (60). Then 3,600.",
+  "45acbcae66": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "8dbad80d0c": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

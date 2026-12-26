@@ -1,29 +1,248 @@
-{"slug": "g1-four-operations-with-mass",
+{
+ "slug": "g1-four-operations-with-mass",
  "slides": [
-  {"n": 1, "say": "Today we add and subtract masses in g and kg.", "ask": "What do we do to find the total mass?", "look_for": {"right": "Add the masses.", "mistake": "Takes away to find the total."}},
-  {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "What is half of 12?", "look_for": {"right": "1: 15 · 2: 5 · 3: 6 · 4: 70", "mistake": "Box 4: writes 7, adding the tens digits only."}},
-  {"n": 3, "say": "Let's check each box together.", "ask": "What is 9 + 6?", "look_for": {"right": "1: 15 · 2: 5 · 3: 6 · 4: 70", "mistake": "Box 2: writes 8, taking away 2."}},
-  {"n": 4, "say": "Look at our path: today we add and subtract masses.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to measure mass in kilograms.", "mistake": "Names today’s lesson, not last lesson."}},
-  {"n": 5, "say": "Show me what you already know about mass.", "ask": "How many grams does the scale show?", "look_for": {"right": "5: 70 g · 6: 24 g · 7: 36", "mistake": "6: picks 12 g because 1 comes first."}},
-  {"n": 6, "say": "Let's check each answer together.", "ask": "What is 24 + 12?", "look_for": {"right": "5: 70 g · 6: 24 g · 7: 36", "mistake": "5: writes 80 g, reading the number after the pointer."}},
-  {"n": 7, "say": "Add for the total, subtract for how much heavier.", "ask": "How much heavier is 40 g than 20 g?", "look_for": {"right": "20 g. 40 − 20 = 20.", "mistake": "Adds and writes 60 g."}},
-  {"n": 8, "say": "Put together: add.", "ask": "What is 40 + 20?", "look_for": {"right": "60 g", "mistake": "Writes 20 g, taking away."}},
-  {"n": 9, "say": "How much heavier means subtract.", "ask": "What is 40 − 20?", "look_for": {"right": "20 g", "mistake": "Writes 60 g, adding."}},
-  {"n": 10, "say": "Each bag is 5 kg, so count in 5s.", "ask": "What comes after 15 in 5s?", "look_for": {"right": "20; 20 kg", "mistake": "Writes 9 kg, adding 4 and 5."}},
-  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 30 + 50?", "look_for": {"right": "Aisha: 80 g", "mistake": "Majid: takes away to find a total."}},
-  {"n": 12, "say": "How much lighter means subtract.", "ask": "What is 50 − 30?", "look_for": {"right": "20 g", "mistake": "Writes 80 g, adding."}},
-  {"n": 13, "say": "Share 30 into 5 equal parts.", "ask": "What is 30 ÷ 5?", "look_for": {"right": "6 g", "mistake": "Writes 25 g, taking away 5."}},
-  {"n": 14, "say": "Start with the ones.", "ask": "What is 4 − 3?", "look_for": {"right": "41 g", "mistake": "Writes 87 g, adding."}},
-  {"n": 15, "say": "Start at 1 star and go as far as you can.", "ask": "What is 10 + 70?", "look_for": {"right": "80 g", "mistake": "Writes 60 g, taking away."}},
-  {"n": 16, "say": "Put together: add, so start with the ones.", "ask": "What is 45 + 32?", "look_for": {"right": "77 kg", "mistake": "Writes 13 kg, taking away."}},
-  {"n": 17, "say": "Find the oranges first, then add both bags.", "ask": "What is 8 − 3?", "look_for": {"right": "5 kg; 13 kg", "mistake": "Adds 8 and 3 for the oranges."}},
-  {"n": 18, "say": "Mark your own work with a colored pen.", "ask": "What is 8 − 3?", "look_for": {"right": "1: 80 g · 2: 77 kg · 3: 5 kg; 13 kg", "mistake": "Writes 11 kg, using 3 kg for the oranges."}},
-  {"n": 19, "say": "Show me what you learned today on your own.", "ask": "What is 40 + 50?", "look_for": {"right": "1: 90 g · 2: 12 kg", "mistake": "Writes 8 kg for 6 bags of 2 kg, adding."}},
-  {"n": 20, "say": "The cube is 35 g. We cut it into 5 equal parts.", "ask": "How many groups of 5 make 35?", "look_for": {"right": "7 g", "mistake": "Writes 30 g: takes away 5 instead of sharing."}},
-  {"n": 21, "say": "How much heavier means subtract.", "ask": "What is 50 − 20?", "look_for": {"right": "30 g", "mistake": "Writes 70 g, adding."}},
-  {"n": 22, "say": "Count in 2s.", "ask": "What is 2 + 2 + 2 + 2 + 2?", "look_for": {"right": "10 kg", "mistake": "Writes 7 kg, adding 5 and 2."}},
-  {"n": 23, "say": "Read the whole question.", "ask": "What is 12 + 5?", "look_for": {"right": "b) 17 kg (12 + 5)", "mistake": "Circles 7 kg, taking away."}},
-  {"n": 24, "say": "Each part is the same.", "ask": "What is 40 ÷ 4?", "look_for": {"right": "10 g", "mistake": "Writes 36 g, taking away 4."}},
-  {"n": 25, "say": "Find the mass of each side.", "ask": "What is 12 + 8?", "look_for": {"right": "True. 12 + 8 = 20 kg and 4 × 5 = 20 kg.", "mistake": "Says False: uses 3 bags, 15 kg, not 4 bags."}},
-  {"n": 26, "say": "Start with the ones.", "ask": "What is 6 − 4?", "look_for": {"right": "32 g", "mistake": "Writes 60 g, adding."}}
- ]}
+  {
+   "n": 1,
+   "say": "Today we add and subtract masses in g and kg.",
+   "ask": "What do we do to find the total mass?",
+   "look_for": {
+    "right": "Add the masses.",
+    "mistake": "Takes away to find the total."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own, then we check.",
+   "ask": "What is half of 12?",
+   "look_for": {
+    "right": "1: 15 · 2: 5 · 3: 6 · 4: 70",
+    "mistake": "Box 4: writes 7, adding the tens digits only."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each box together.",
+   "ask": "What is 9 + 6?",
+   "look_for": {
+    "right": "1: 15 · 2: 5 · 3: 6 · 4: 70",
+    "mistake": "Box 2: writes 8, taking away 2."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Look at our path: today we add and subtract masses.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to measure mass in kilograms.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Show me what you already know about mass.",
+   "ask": "How many grams does the scale show?",
+   "look_for": {
+    "right": "5: 70 g · 6: 24 g · 7: 36",
+    "mistake": "6: picks 12 g because 1 comes first."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Let's check each answer together.",
+   "ask": "What is 24 + 12?",
+   "look_for": {
+    "right": "5: 70 g · 6: 24 g · 7: 36",
+    "mistake": "5: writes 80 g, reading the number after the pointer."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Add for the total, subtract for how much heavier.",
+   "ask": "How much heavier is 40 g than 20 g?",
+   "look_for": {
+    "right": "20 g. 40 − 20 = 20.",
+    "mistake": "Adds and writes 60 g."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Put together: add.",
+   "ask": "What is 40 + 20?",
+   "look_for": {
+    "right": "60 g",
+    "mistake": "Writes 20 g, taking away."
+   }
+  },
+  {
+   "n": 9,
+   "say": "How much heavier means subtract.",
+   "ask": "What is 40 − 20?",
+   "look_for": {
+    "right": "20 g",
+    "mistake": "Writes 60 g, adding."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Each bag is 5 kg, so count in 5s.",
+   "ask": "What comes after 15 in 5s?",
+   "look_for": {
+    "right": "20; 20 kg",
+    "mistake": "Writes 9 kg, adding 4 and 5."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Talk to your partner about who is right and why.",
+   "ask": "What is 30 + 50?",
+   "look_for": {
+    "right": "Aisha: 80 g",
+    "mistake": "Majid: takes away to find a total."
+   }
+  },
+  {
+   "n": 12,
+   "say": "How much lighter means subtract.",
+   "ask": "What is 50 − 30?",
+   "look_for": {
+    "right": "20 g",
+    "mistake": "Writes 80 g, adding."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Share 30 into 5 equal parts.",
+   "ask": "What is 30 ÷ 5?",
+   "look_for": {
+    "right": "6 g",
+    "mistake": "Writes 25 g, taking away 5."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start with the ones.",
+   "ask": "What is 4 − 3?",
+   "look_for": {
+    "right": "41 g",
+    "mistake": "Writes 87 g, adding."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Start at 1 star and go as far as you can.",
+   "ask": "What is 10 + 70?",
+   "look_for": {
+    "right": "80 g",
+    "mistake": "Writes 60 g, taking away."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Put together: add, so start with the ones.",
+   "ask": "What is 45 + 32?",
+   "look_for": {
+    "right": "77 kg",
+    "mistake": "Writes 13 kg, taking away."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Start with the greatest mass.",
+   "ask": "How many more grams to make 60?",
+   "look_for": {
+    "right": "50 g + 10 g = 60 g · 40 g + 20 g = 60 g · 30 g + 20 g + 10 g = 60 g. There are 3 ways. A different order is the same way.",
+    "mistake": "Uses 30 g two times. There is only 1 card."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 8 − 3?",
+   "look_for": {
+    "right": "1: 80 g · 2: 77 kg · 3: 50 g + 10 g = 60 g · 40 g + 20 g = 60 g · 30 g + 20 g + 10 g = 60 g. There are 3 ways. A different order is the same way.",
+    "mistake": "Writes 11 kg, using 3 kg for the oranges."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Show me what you learned today on your own.",
+   "ask": "What is 40 + 50?",
+   "look_for": {
+    "right": "1: 90 g · 2: 12 kg",
+    "mistake": "Writes 8 kg for 6 bags of 2 kg, adding."
+   }
+  },
+  {
+   "n": 20,
+   "say": "The cube is 35 g. We cut it into 5 equal parts.",
+   "ask": "How many groups of 5 make 35?",
+   "look_for": {
+    "right": "7 g",
+    "mistake": "Writes 30 g: takes away 5 instead of sharing."
+   }
+  },
+  {
+   "n": 21,
+   "say": "How much heavier means subtract.",
+   "ask": "What is 50 − 20?",
+   "look_for": {
+    "right": "30 g",
+    "mistake": "Writes 70 g, adding."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Count in 2s.",
+   "ask": "What is 2 + 2 + 2 + 2 + 2?",
+   "look_for": {
+    "right": "10 kg",
+    "mistake": "Writes 7 kg, adding 5 and 2."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Read the whole question.",
+   "ask": "What is 12 + 5?",
+   "look_for": {
+    "right": "b) 17 kg (12 + 5)",
+    "mistake": "Circles 7 kg, taking away."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Each part is the same.",
+   "ask": "What is 40 ÷ 4?",
+   "look_for": {
+    "right": "10 g",
+    "mistake": "Writes 36 g, taking away 4."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Find the mass of each side.",
+   "ask": "What is 12 + 8?",
+   "look_for": {
+    "right": "True. 12 + 8 = 20 kg and 4 × 5 = 20 kg.",
+    "mistake": "Says False: uses 3 bags, 15 kg, not 4 bags."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Start with the ones.",
+   "ask": "What is 6 − 4?",
+   "look_for": {
+    "right": "32 g",
+    "mistake": "Writes 60 g, adding."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Pick a small mass for B. Add 6.",
+   "ask": "What is the total? Is it less than 20?",
+   "look_for": {
+    "right": "A 8 kg + B 2 kg = 10 kg · A 10 kg + B 4 kg = 14 kg. B can be 1, 2, 3, 4, 5 or 6 kg.",
+    "mistake": "Makes B 6 kg, but does not add 6 for A."
+   }
+  }
+ ]
+}

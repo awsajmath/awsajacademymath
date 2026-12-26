@@ -319,23 +319,22 @@
   "answer": "The total volume is 20 L."
  },
  "youdo-6": {
-  "goal": "We find: how much drink Majid has left.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Draw a bar model. First put 15 mL and 68 mL together.",
-   "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten.",
-   "15 + 68 = 83 mL.",
-   "Then take away 34 mL from the total.",
-   "83 − 34 = 49 mL.",
-   "So 49 mL is left."
+   "Pick A: 50 mL.",
+   "70 − 50 = 20. B has 20 mL.",
+   "50 is more than 20.",
+   "So A has 50 mL and B has 20 mL."
   ],
-  "why": "He makes the drink, so we add first; he drinks some, so then we take away.",
+  "why": "The 2 volumes add to the total.",
   "say": [
-   "First add.",
-   "15 + 68 = 83 mL.",
-   "Then take away.",
-   "83 − 34 = 49 mL."
+   "Pick a volume for A.",
+   "Find the rest for B.",
+   "A 50 mL + B 20 mL",
+   "= 70 mL"
   ],
-  "answer": "15 + 68 = 83 mL; 83 − 34 = 49 mL. 49 mL is left."
+  "answer": "A 50 mL + B 20 mL = 70 mL. A is more than 35 mL. Check: the total is 70 mL.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A 50 mL + B ? mL = 70 mL"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A 50 mL + B ? mL = 70 mL"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["fill", 84, 175.0, 190, 109.0, "b"], ["line", 86, 175.0, 272, 175.0, "b"], ["fill", 410, 240.4, 190, 43.599999999999994, "b"], ["line", 412, 240.4, 598, 240.4, "b"]]}, {"k": "eq", "rows": ["A 50 mL + B 20 mL = 70 mL"]}]]}
  },
  "pre-1": {
   "goal": "We find: 70 + 15 = ?",
@@ -447,5 +446,23 @@
   "answer": "Each cup has b) 25 mL.",
   "ask": "50 mL of juice is shared equally into 2 cups. How much is in each cup? Circle it. // {a) 100 mL|*b) 25 mL|c) 48 mL}",
   "pic": {"fp": "rn8q8x", "first": true, "make": [["Build 50 with 5 tens.", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "50"}]]}], ["Share the tens into 2 cups. 1 ten is left.", {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "cup 1"}], ["b10", 0, 2, 0, {"lab": "cup 2"}], ["b10", 0, 1, 0, {"lab": "left"}], {"gap": 80}]]}], ["Exchange the last ten for 10 ones. Share them too.", {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "cup 1"}], ["b10", 0, 2, 0, {"lab": "cup 2"}], ["b10", 0, 0, 10, {"lab": "10 ones"}], {"gap": 70}]]}]], "see": [["Draw a bar for 50 mL.", {"k": "gk", "p": [["bar", [["", [[50, "50 mL", "b"]]]]]]}], ["Cut it into 2 equal parts. Each part is 1 cup.", {"k": "gk", "p": [["bar", [["", [[25, "?", "b"], [25, "?", "b"]]]], {"top": "50 mL"}]]}], ["50 is 5 tens. How many tens for each cup? Is any left?", {"k": "gk", "p": [["bar", [["", [[25, "?", "b"], [25, "?", "b"]]]], {"top": "50 mL"}], ["b10", 0, 5, 0]]}], ["So how much is in each cup? Circle a, b or c.", {"k": "gk", "p": [["bar", [["", [[25, "?", "b"], [25, "?", "b"]]]], {"top": "50 mL"}], ["opt", ["a) 100 mL", "b) 25 mL", "c) 48 mL"]]]}]], "write": [{"k": "gk", "p": [["bar", [["", [[25, "?", "b"], [25, "?", "b"]]]], {"top": "50 mL"}]]}, {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "cup 1"}], ["b10", 0, 2, 0, {"lab": "cup 2"}], ["b10", 0, 1, 0, {"lab": "left"}], {"gap": 80}]]}, {"k": "gk", "p": [["row", ["b10", 0, 2, 5, {"lab": "cup 1"}], ["b10", 0, 2, 5, {"lab": "cup 2"}], {"gap": 90}]]}, {"k": "gk", "p": [["bar", [["", [[25, "25 mL", "b"], [25, "25 mL", "b"]]]], {"top": "50 mL"}], ["opt", ["a) 100 mL", "b) 25 mL", "c) 48 mL"]]]}]}
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "2 bottles of 5 L hold 10 L.",
+   "I need 10 L more.",
+   "Count in 2s: 2, 4, 6, 8, 10. That is 5 bottles.",
+   "So 2 bottles of 5 L and 5 bottles of 2 L hold 20 L."
+  ],
+  "why": "Both groups of bottles add to 20 L.",
+  "say": [
+   "Start with the 5 L bottles.",
+   "Count in 5s.",
+   "2 bottles of 5 L",
+   "and 5 bottles of 2 L"
+  ],
+  "answer": "2 bottles of 5 L and 5 bottles of 2 L · 4 bottles of 5 L and 0 bottles of 2 L. 0 bottles of 5 L and 10 of 2 L also works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 bottles of 5 L and 5 bottles of 2 L"]}]], "write": [{"k": "eq", "rows": ["2 bottles of 5 L and 5 bottles of 2 L"]}, {"k": "eq", "rows": ["2 bottles of 5 L and 5 bottles of 2 L"]}, {"k": "eq", "rows": ["2 bottles of 5 L and 5 bottles of 2 L"]}, {"k": "eq", "rows": ["2 bottles of 5 L and 5 bottles of 2 L", "4 bottles of 5 L and 0 bottles of 2 L"]}]}
  }
 }

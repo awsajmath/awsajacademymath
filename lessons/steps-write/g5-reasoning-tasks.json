@@ -514,35 +514,22 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: 2 numbers with a sum of 20 and a product of 96.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "List pairs that make 20. Find each product.",
-   "10 and 10: 10 × 10 = 100. Too big.",
-   "9 and 11: 9 × 11 = 99. Too big.",
-   "So try the next pair: 8 + 12 = 20 and 8 × 12 = 96. The numbers are 8 and 12."
+   "Factor pairs of 36: 1 and 36, 2 and 18, 3 and 12, 4 and 9, 6 and 6.",
+   "The sums are 37, 20, 15, 13 and 12.",
+   "37, 15 and 13 are odd.",
+   "So the pairs are 1 and 36, 3 and 12, 4 and 9."
   ],
-  "why": "The pair must fit both clues: the sum and the product.",
+  "why": "An odd sum needs 1 odd and 1 even number.",
   "say": [
-   "First clue: the sum is 20.",
-   "Next clue: the product is 96."
+   "Write all the factor pairs",
+   "of 36 first.",
+   "The pairs are 1 and 36,",
+   "3 and 12, 4 and 9."
   ],
-  "answer": "The numbers are 8 and 12.",
-  "pic": {
-   "fp": "s7gags",
-   "make": [
-    ["Take 20 counters. Make 2 groups: 10 and 10. The sum is 20.", {"k": "grp", "n": 2, "each": [10, 10], "names": ["10", "10"]}],
-    ["Find the product with an array: 10 × 10 = 100. It is too big.", {"k": "arr", "r": 10, "c": 10, "as": "sq", "top": "10", "side": "10"}],
-    ["Move 1 counter: 9 and 11. The product is 9 × 11 = 99. Still too big.", {"k": "grp", "n": 2, "each": [9, 11], "names": ["9", "11"]}],
-    ["Move 1 more counter to the big group. Multiply again. Is the product 96?", [{"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "?"}, {"k": "eq", "rows": ["? × ? = 96"]}]]
-   ],
-   "see": [
-    ["We have 2 clues. The 2 numbers make 20. Their product is 96.", {"k": "bar", "rows": [{"top": "20", "parts": [[8, "?", "o"], [12, "?", "g"]]}]}],
-    ["Start with a pair that makes 20: 10 and 10. The product is 100.", {"k": "tab", "head": ["1st number", "2nd number", "sum", "product"], "rows": [["10", "10", "20", "100"]]}],
-    ["Move 1 across: 9 and 11. The product is 99. It gets smaller.", {"k": "tab", "head": ["1st number", "2nd number", "sum", "product"], "rows": [["10", "10", "20", "100"], ["9", "11", "20", "99"]]}],
-    ["Move 1 across again. The sum stays 20.", {"k": "tab", "head": ["1st number", "2nd number", "sum", "product"], "rows": [["10", "10", "20", "100"], ["9", "11", "20", "99"], ["?", "?", "20", "96"]]}],
-    ["So write the pair with sum 20 and product 96.", {"k": "eq", "rows": ["? + ? = 20", "? × ? = 96"]}]
-   ]
-  }
+  "answer": "1 and 36, 3 and 12, 4 and 9. There are 3.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["The pairs are ?."]}]], "write": [{"k": "eq", "rows": ["The pairs are ?."]}, {"k": "eq", "rows": ["The pairs are ?."]}, {"k": "eq", "rows": ["The pairs are ?."]}, {"k": "eq", "rows": ["The pairs are ?."]}]}
  },
  "youdo-7": {
   "goal": "We decide: does adding 1 to the top and the bottom keep a fraction equal?",
@@ -603,5 +590,21 @@
     ["2 yellow ones make a pair. Is 1 left over?", [{"k": "gk", "p": [["grid", 5, 2, {"f": [[0, 0, "b"], [0, 1, "b"], [1, 0, "b"], [1, 1, "b"], [2, 0, "b"], [2, 1, "b"], [3, 0, "y"], [3, 1, "y"], [4, 0, "y"]]}]]}, {"k": "eq", "rows": ["1 + 3 + 5 = 9"]}]],
     ["Try 3, 5 and 7. There are 3 extras again. What happens?", [{"k": "gk", "p": [["row", ["col", ["grid", 2, 2, {"f": [[0, 0, "b"], [0, 1, "b"], [1, 0, "y"]]}], ["t", "3", "k", 30]], ["col", ["grid", 3, 2, {"f": [[0, 0, "b"], [0, 1, "b"], [1, 0, "b"], [1, 1, "b"], [2, 0, "y"]]}], ["t", "5", "k", 30]], ["col", ["grid", 4, 2, {"f": [[0, 0, "b"], [0, 1, "b"], [1, 0, "b"], [1, 1, "b"], [2, 0, "b"], [2, 1, "b"], [3, 0, "y"]]}], ["t", "7", "k", 30]], {"gap": 44}]]}, {"k": "gk", "p": [["grid", 8, 2, {"f": [[0, 0, "b"], [0, 1, "b"], [1, 0, "b"], [1, 1, "b"], [2, 0, "b"], [2, 1, "b"], [3, 0, "b"], [3, 1, "b"], [4, 0, "b"], [4, 1, "b"], [5, 0, "b"], [5, 1, "b"], [6, 0, "y"], [6, 1, "y"], [7, 0, "y"]]}]]}]],
     ["So think of any 3 odd numbers. Circle always, sometimes or never.", [{"k": "gk", "p": [["grid", 8, 2, {"f": [[0, 0, "b"], [0, 1, "b"], [1, 0, "b"], [1, 1, "b"], [2, 0, "b"], [2, 1, "b"], [3, 0, "b"], [3, 1, "b"], [4, 0, "b"], [4, 1, "b"], [5, 0, "b"], [5, 1, "b"], [6, 0, "y"], [6, 1, "y"], [7, 0, "y"]]}]]}, {"k": "gk", "p": [["opt", ["always", "sometimes", "never"]]]}]]]}
+ },
+ "youdo-8": {
+  "goal": "We find: our own problem that works.",
+  "steps": [
+   "Choose 3 fourths.",
+   "As a decimal, it is 0.75.",
+   "Multiply top and bottom by 2: 6 eighths.",
+   "So 3 fourths, 0.75 and 6 eighths are equal, and 0.34 is the odd one out."
+  ],
+  "why": "A number can be a fraction or a decimal.",
+  "say": [
+   "Write 1 number in 3 different ways.",
+   "3/4 0.75 6/8 0.34"
+  ],
+  "answer": "3/4 0.75 6/8 0.34. Check: the first 3 numbers are equal. The last is different.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3/? ? ?/? ?"]}]], "write": [{"k": "eq", "rows": ["3/? ? ?/? ?"]}, {"k": "eq", "rows": ["3/? 0.75 ?/? ?"]}, {"k": "eq", "rows": ["3/? 0.75 6/? ?"]}, {"k": "eq", "rows": ["3/4 0.75 6/8 0.34"]}]}
  }
 }

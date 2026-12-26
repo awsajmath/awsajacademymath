@@ -94,21 +94,21 @@
   "answer": "Mo got 3 more. 4 + 3 = 7."
  },
  "youdo-6": {
-  "goal": "We find: how many more coins Mom gave Khadija. 3 + ? = 8",
+  "goal": "We find: one that works.",
   "steps": [
-   "Khadija has 3 coins first. Now Khadija has 8.",
-   "The whole is 8. One part is 3.",
-   "Draw more, counting on: 4, 5, 6, 7, 8.",
-   "Count the new ones: 5.",
-   "So 3 + 5 = 8. Mom gave 5 more."
+   "First draw 4 frogs.",
+   "Then draw 3 more.",
+   "Count on from 4: 5, 6, 7.",
+   "So 4 + 3 = 7."
   ],
-  "why": "3 and 5 make 8, so Mom gave Khadija 5 coins.",
+  "why": "When more come, we add.",
   "say": [
-   "Khadija had 3.",
-   "Draw more to make 8.",
-   "Mom gave 5 more."
+   "Draw dots for frogs.",
+   "Make 10 or less.",
+   "4 + 3 = 7"
   ],
-  "answer": "Mom gave 5 more. 3 + 5 = 8."
+  "answer": "4 + 3 = 7. Dots are fine. The total must match the picture.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4 + ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["4 + ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 + 3 = ?"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}, {"k": "eq", "rows": ["4 + 3 = 7"]}]]}
  },
  "youdo-0": {
   "goal": "We find: how many frogs there are now.",
@@ -415,5 +415,22 @@
    ]
   },
   "fill": ["5"]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Start on 5.",
+   "Jump: 6, 7, 8, 9.",
+   "That is 4 jumps.",
+   "So 5 + 4 = 9."
+  ],
+  "why": "Each jump adds 1 more.",
+  "say": [
+   "Pick a start number.",
+   "Jump until you land on 9.",
+   "5 + 4 = 9"
+  ],
+  "answer": "5 + 4 = 9 · 7 + 2 = 9. Any start and jumps that make 9 are right.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["5 + ? = 9"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["5 + ? = 9"]}], [{"k": "own"}, {"k": "eq", "rows": ["5 + ? = 9"]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M320 137Q434.4 -63 548.8 137M548.8 137L534.32 128.1M548.8 137L548.47 120", "r"], ["t", 434.4, 17, "+4", "r", 26], ["path", "M434.4 137Q491.6 69 548.8 137M548.8 137L532.96 130.83M548.8 137L545.43 120.34", "b"], ["t", 469.59999999999997, 83, "+2", "b", 26]]}, {"k": "eq", "rows": ["5 + 4 = 9", "7 + 2 = 9"]}]]}
  }
 }

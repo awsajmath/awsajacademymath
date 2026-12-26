@@ -31,6 +31,7 @@
   "04466e01eb": "I put the *parts* together / in order: hundreds, tens, ones. | 900 + 40 = [940]. / 700 + 5 = [705]. / 200 + 60 + 3 = [263].",
   "758d21d2c2": "I *count* each column. | [8] hundreds, [2] tens, [4] ones. / The number is [824]. / [824] = [800] + [20] + [4].",
   "b38635d44c": "A flat is *1 hundred*. / A rod is 1 ten. / A cube is 1 one. | 376 = [300] + [70] + [6].",
-  "5d3bef9c20": "The digit's *place* / gives its value. | 538 = [500] + [30] + [8]."
+  "5d3bef9c20": "The digit's *place* / gives its value. | 538 = [500] + [30] + [8].",
+  "190419cccd": "4 hundreds, 3 tens and 1 one. | [431] = [400] + [30] + [1]"
  }
 }

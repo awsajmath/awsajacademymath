@@ -339,22 +339,22 @@
   "seePics": [{"k": "tab", "head": ["", "L", "mL"], "rows": [["", "5", "800"], ["−", "2", "300"], ["Left", "", ""]], "first": true}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "5", "800"], ["−", "2", "300"], ["Left", "?", "?"]], "first": true}, {"k": "eq", "rows": ["5 L 800 mL", "− 2 L 300 mL", "= ? L ? mL"]}]
  },
  "youdo-6": {
-  "goal": "We find: how much more is in pitcher M.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Draw 2 bars from the same start: 700 mL and 300 mL.",
-   "The extra part of the longer bar is the difference.",
-   "Think in hundreds: 7 hundreds − 3 hundreds = 4 hundreds.",
-   "So pitcher M has 400 mL more."
+   "Pick liters that add to 5: 3 and 2.",
+   "Pick milliliters that add to 900: 500 and 400.",
+   "Check: 3 L 500 mL + 2 L 400 mL.",
+   "So the tanks have 3 L 500 mL and 2 L 400 mL."
   ],
-  "why": "The gap between the bars is how much more.",
+  "why": "We add liters to liters and milliliters to milliliters.",
   "say": [
-   "How much more: subtract.",
-   "7 − 3 = 4.",
-   "Pitcher M has 400 mL more."
+   "Add the liters.",
+   "Add the milliliters.",
+   "3 L 500 mL + 2 L",
+   "400 mL = 5 L 900 mL"
   ],
-  "answer": "700 mL − 300 mL = 400 mL more.",
-  "keep": [{"k": "bar", "rows": [{"parts": [[700, "700 mL", "r"]], "lab": "Pitcher M"}, {"parts": [[300, "300 mL", "b"]], "lab": "Pitcher N"}]}, 0, {"k": "gk", "p": [["b10", 7, 0, 0, {"x": [3, 0, 0], "lab": "7 hundreds − 3 hundreds = 4 hundreds"}]]}, {"k": "bar", "rows": [{"parts": [[700, "700 mL", "r"]], "lab": "Pitcher M"}, {"parts": [[300, "300 mL", "b"], [400, "400 mL", "y"]], "lab": "Pitcher N"}]}],
-  "seePics": [{"k": "bar", "rows": [{"parts": [[700, "700 mL", "r"]], "lab": "Pitcher M"}, {"parts": [[300, "300 mL", "b"], [400, "?", "y", "d"]], "lab": "Pitcher N"}]}, {"k": "gk", "p": [["b10", 7, 0, 0, {"x": [3, 0, 0], "lab": "7 hundreds − 3 hundreds"}]]}, {"k": "eq", "rows": ["700 mL − 300 mL = ? mL"]}]
+  "answer": "3 L 500 mL + 2 L 400 mL = 5 L 900 mL · 4 L 200 mL + 1 L 700 mL = 5 L 900 mL. The liters add to 5. The milliliters add to 900.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 L ? mL + 2 L ? mL = 5 L 900 mL"]}]], "write": [{"k": "eq", "rows": ["3 L ? mL + 2 L ? mL = 5 L 900 mL"]}, {"k": "eq", "rows": ["3 L 500 mL + 2 L 400 mL = 5 L 900 mL"]}, {"k": "eq", "rows": ["3 L 500 mL + 2 L 400 mL = 5 L 900 mL"]}, {"k": "eq", "rows": ["3 L 500 mL + 2 L 400 mL = 5 L 900 mL", "4 L 200 mL + 1 L 700 mL = 5 L 900 mL"]}]}
  },
  "pre-1": {
   "goal": "We find: how many milliliters are in 1 liter.",
@@ -405,22 +405,21 @@
   "keep": [{"k": "gk", "p": [["opt", ["a) 750 mL", "b) 850 mL", "c) 1,250 mL"]]]}, {"k": "gk", "p": [["bar", [["", [[1000, "1,000 mL", "b"]]]], {"top": "1 L"}]]}, 0, 2, {"k": "gk", "p": [["bar", [["", [[250, "250", "b"], [250, "250", "b"], [250, "250", "b"], [250, "− 250", "e"]]]], {"top": "1 L = 1,000 mL"}], ["eq", "1,000 − 250 = [750]", 34], ["opt", [["a) 750 mL", "now"], "b) 850 mL", "c) 1,250 mL"]]]}]
  },
  "youdo-7": {
-  "goal": "We decide: which pairs make 1 L (1,000 mL)?",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "a) 600 + 400 = 1,000. Yes.",
-   "b) 500 + 400 = 900. No.",
-   "c) 750 + 250 = 1,000. Yes.",
-   "d) 300 + 800 = 1,100. No.",
-   "So circle a) and c)."
+   "1 L = 1,000 mL.",
+   "Pick 2 cups: 200 mL and 300 mL. That is 500 mL.",
+   "1,000 − 500 = 500.",
+   "So the cups have 200 mL, 300 mL and 500 mL."
   ],
-  "why": "1 L is 1,000 mL, and only a) and c) make 1,000.",
+  "why": "1 L is the same as 1,000 mL.",
   "say": [
    "1 L is 1,000 mL.",
-   "600 + 400 = 1,000.",
-   "750 + 250 = 1,000."
+   "200 mL + 300",
+   "mL + 500 mL = 1 L"
   ],
-  "answer": "a) and c) make 1 L.",
-  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", [["a) 600 and 400", "now"], "b) 500 and 400", ["c) 750 and 250", "now"], "d) 300 and 800"], {"per": 2}]]}]
+  "answer": "200 mL + 300 mL + 500 mL = 1 L · 100 mL + 500 mL + 400 mL = 1 L. The 3 numbers add to 1,000.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? mL + ? mL + ? mL = 1 L"]}]], "write": [{"k": "eq", "rows": ["? mL + ? mL + ? mL = 1 L"]}, {"k": "eq", "rows": ["200 mL + 300 mL + 500 mL = 1 L"]}, {"k": "eq", "rows": ["200 mL + 300 mL + 500 mL = 1 L"]}, {"k": "eq", "rows": ["200 mL + 300 mL + 500 mL = 1 L", "100 mL + 500 mL + 400 mL = 1 L"]}]}
  },
  "youdo-8": {
   "goal": "We find: 450 mL − 150 mL = ? mL",

@@ -29,6 +29,8 @@
   "54e8c7f39a": "A rhombus needs / *4 equal sides*. / Every square [has them]. | All squares are rhombuses: / [true].",
   "f6d4001cf6": "A rhombus needs / 2 pairs of parallel sides / and *4 equal sides*. | All parallelograms are rhombuses: / [false].",
   "a63169cba5": "A *rhombus* has / 4 equal sides. | I circle / [4 equal sides].",
-  "54bc4b2732": "A rectangle has / 4 right angles, / but not always 4 *equal sides*. | It is a [quadrilateral], / a [parallelogram] / and a [rectangle]."
+  "54bc4b2732": "A rectangle has / 4 right angles, / but not always 4 *equal sides*. | It is a [quadrilateral], / a [parallelogram] / and a [rectangle].",
+  "4f2291153b": "A rhombus has 4 equal sides. | Draw 1 square and [1] longer rectangle.",
+  "9a3c5e65b2": "Start low in the family tree. / Then go up. | Every [square] is a [rectangle]."
  }
 }

@@ -27,6 +27,8 @@
   "9d6bf07619": "Fewer: do the estimate only (2,000 + 4,000). Then give the actual answer 5,867 to compare.",
   "1bf7820acf": "Give the first step: 6,000 and 6,600 are written. Ask, which is closer to 6,684?",
   "a5d39f92ba": "Fewer: estimate Shop A and Shop B only. Then compare.",
-  "b7f61bbdfa": "Fewer: do the estimate only (3,000 + 2,000). Then give the actual answer 4,807 to compare."
+  "b7f61bbdfa": "Fewer: do the estimate only (3,000 + 2,000). Then give the actual answer 4,807 to compare.",
+  "493c025c5d": "Give the first number. The student finds the rest, then tries a different first number.",
+  "32ed08719b": "Do 1 way together. Then the student makes a different one."
  }
 }

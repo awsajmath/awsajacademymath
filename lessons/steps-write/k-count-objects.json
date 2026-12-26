@@ -483,5 +483,39 @@
   "fill": [
    "7"
   ]
+ },
+ "youdo-8": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 7 dots in a row.",
+   "Draw 7 dots in a circle.",
+   "Touch and count each dot.",
+   "So both boxes have 7 dots."
+  ],
+  "why": "Moving the dots does not change how many.",
+  "say": [
+   "Draw 7 dots.",
+   "Then move them to new places.",
+   "Both boxes have 7 dots."
+  ],
+  "answer": "Both boxes have 7 dots. The dots are in different places.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M23 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M63 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M103 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M143 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M183 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M223 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M263 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M469 43a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M525.29 70.11a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M539.19 131.02a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M500.24 179.87a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M437.76 179.87a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M398.81 131.02a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M412.71 70.11a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"]]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 8 dots in the frame.",
+   "2 spaces are empty.",
+   "Touch and count the dots.",
+   "So there are 8 dots."
+  ],
+  "why": "The last number we say is how many.",
+  "say": [
+   "Draw 1 dot in a space.",
+   "Stop before it is full.",
+   "There are 8 dots."
+  ],
+  "answer": "There are 8 dots. Any number from 1 to 9. It must match the picture.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M121.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M373.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M457.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M121.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"]]}, {"k": "eq", "rows": ["There are 8 dots."]}]]}
  }
 }

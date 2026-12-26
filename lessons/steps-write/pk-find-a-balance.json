@@ -461,57 +461,36 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: which one is heavier.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Look at the apple and the ball.",
-   "Count the cubes for the apple.",
-   "3 cubes. Now count for the ball.",
-   "So the ball is heavier. Circle it."
+   "Count the cubes for the plum: 3.",
+   "The cup is heavier, so it needs more than 3.",
+   "Draw 5 cubes.",
+   "So the mass of the cup is 5 cubes."
   ],
-  "why": "The heavier one needs more cubes. 5 is more than 3.",
+  "why": "A heavier thing needs more cubes to balance.",
   "say": [
-   "3 cubes and 5 cubes.",
-   "5 is more than 3.",
-   "The ball is heavier."
+   "Heavier needs more cubes to balance.",
+   "The mass of the cup",
+   "is 5 cubes."
   ],
-  "answer": "The ball is heavier. It needs 5 cubes.",
-  "pic": {
-   "fp": "j1mvk9",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, 46, 268, 342]},
-    {"k": "own", "crop": [-4, 46, 268, 342], "marks": [["t", 199.2, 127.6, "1", "k", 24], ["t", 199.2, 97.3, "2", "k", 24], ["t", 199.2, 67.1, "?", "k", 14]]},
-    {"k": "own", "crop": [-4, 46, 268, 342], "marks": [["t", 199.2, 127.6, "1", "k", 24], ["t", 199.2, 97.3, "2", "k", 24], ["t", 199.2, 67.1, "3", "k", 24], ["t", 184.1, 322.8, "1", "k", 24], ["t", 214.3, 322.8, "2", "k", 24], ["t", 184.1, 292.5, "3", "k", 24], ["t", 214.3, 292.5, "4", "k", 24], ["t", 184.1, 262.3, "?", "k", 14]]},
-    {"k": "own", "crop": [-4, 46, 268, 342], "marks": [["t", 199.2, 127.6, "1", "k", 24], ["t", 199.2, 97.3, "2", "k", 24], ["t", 199.2, 67.1, "3", "k", 24], ["t", 184.1, 322.8, "1", "k", 24], ["t", 214.3, 322.8, "2", "k", 24], ["t", 184.1, 292.5, "3", "k", 24], ["t", 214.3, 292.5, "4", "k", 24], ["t", 184.1, 262.3, "5", "b", 32], ["oval", 26, 272, 68, 68, "b"]]}
-   ]
-  }
+  "answer": "The mass of the cup is 5 cubes. 4 or 6 cubes also work. More than 3.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M501 112h38v38h-38z", "y"], ["paint", "M539 112h38v38h-38z", "y"], ["paint", "M577 112h38v38h-38z", "y"], ["paint", "M501 74h38v38h-38z", "y"], ["paint", "M539 74h38v38h-38z", "y"]]}]}
  },
  "youdo-8": {
-  "goal": "We find: which one is lighter.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Look at the teddy and the ball.",
-   "Count the cubes for the teddy.",
-   "4 cubes. Now count for the ball.",
-   "So the ball is lighter. Circle it."
+   "The teddy needs 4 cubes.",
+   "The ball needs 2 and the cup needs 3. That is fewer.",
+   "The book needs 6. That is more.",
+   "So the ball and the cup are lighter."
   ],
-  "why": "The lighter one needs fewer cubes. 2 is fewer than 4.",
+  "why": "Fewer cubes means a smaller mass.",
   "say": [
-   "4 cubes and 2 cubes.",
-   "2 is fewer than 4.",
-   "The ball is lighter."
+   "Lighter things need fewer cubes.",
+   "The ball and the cup are lighter."
   ],
-  "answer": "The ball is lighter. It needs 2 cubes.",
-  "pic": {
-   "fp": "3g3vht",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, 50, 268, 316]},
-    {"k": "own", "crop": [-4, 50, 268, 316], "marks": [["t", 184.1, 78.6, "1", "k", 24], ["t", 214.3, 78.6, "2", "k", 24], ["t", 184.1, 108.9, "3", "k", 24], ["t", 214.3, 108.9, "?", "k", 14]]},
-    {"k": "own", "crop": [-4, 50, 268, 316], "marks": [["t", 184.1, 78.6, "1", "k", 24], ["t", 214.3, 78.6, "2", "k", 24], ["t", 184.1, 108.9, "3", "k", 24], ["t", 214.3, 108.9, "4", "k", 24], ["t", 199.2, 300.5, "1", "k", 24], ["t", 199.2, 270.2, "?", "k", 14]]},
-    {"k": "own", "crop": [-4, 50, 268, 316], "marks": [["t", 184.1, 78.6, "1", "k", 24], ["t", 214.3, 78.6, "2", "k", 24], ["t", 184.1, 108.9, "3", "k", 24], ["t", 214.3, 108.9, "4", "k", 24], ["t", 199.2, 300.5, "1", "k", 24], ["t", 199.2, 270.2, "2", "b", 32], ["oval", 26, 249, 68, 68, "b"]]}
-   ]
-  }
+  "answer": "The ball and the cup are lighter. There are 2: the ball and the cup.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 340, 10, 118, 110, "r"], ["ring", 344, 184, 118, 110, "r"]]}]}
  }
 }

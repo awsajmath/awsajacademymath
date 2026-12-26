@@ -569,5 +569,39 @@
    "60, 65, 70, 75."
   ],
   "answer": "The missing numbers are 45, 50, 55, 60, 65 and 70."
+ },
+ "youdo-13": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "In 5s: 5, 10, 15, 20, 25, 30.",
+   "In 2s you say 10, 20 and 30.",
+   "In 2s you do not say 5, 15 or 25.",
+   "So 10, 20 and 30 are in both."
+  ],
+  "why": "The numbers in both have 0 ones.",
+  "say": [
+   "Circle the 2s.",
+   "Then draw a box",
+   "10, 20 and 30 are in both."
+  ],
+  "answer": "10, 20 and 30. 0 is in both too.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Both counts have ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Both counts have ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["Both counts have ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["Both counts have ?."]}], [{"k": "own", "marks": [["path", "M34 66Q81.67 2 129.33 66M120.33 53L129.33 66L113.33 64", "r"], ["path", "M129.33 66Q177 2 224.67 66M215.67 53L224.67 66L208.67 64", "r"], ["path", "M224.67 66Q272.33 2 320 66M311 53L320 66L304 64", "r"], ["path", "M320 66Q367.67 2 415.33 66M406.33 53L415.33 66L399.33 64", "r"], ["path", "M415.33 66Q463 2 510.67 66M501.67 53L510.67 66L494.67 64", "r"], ["path", "M510.67 66Q558.33 2 606 66M597 53L606 66L590 64", "r"], ["ring", 207.16666666666666, 88, 35, 36, "b"], ["ring", 397.8333333333333, 88, 35, 36, "b"], ["ring", 588.5, 88, 35, 36, "b"]]}, {"k": "eq", "rows": ["Both counts have ?."]}]]}
+ },
+ "youdo-14": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Put 40 last.",
+   "Count back in 5s: 35, 30, 25.",
+   "Write the numbers in order.",
+   "So the numbers are 25, 30, 35, 40."
+  ],
+  "why": "Each number is 5 more than the one before.",
+  "say": [
+   "Pick a place for 40.",
+   "Count in 5s.",
+   "25, 30, 35, 40"
+  ],
+  "answer": "25, 30, 35, 40 · 35, 40, 45, 50. Start at 25, 30, 35 or 40. Counting back also works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, ?, ?, 40"]}]], "write": [{"k": "eq", "rows": ["?, ?, ?, 40"]}, {"k": "eq", "rows": ["25, 30, 35, 40"]}, {"k": "eq", "rows": ["25, 30, 35, 40"]}, {"k": "eq", "rows": ["25, 30, 35, 40", "35, 40, 45, 50"]}]}
  }
 }

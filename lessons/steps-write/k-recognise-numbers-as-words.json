@@ -12531,5 +12531,38 @@
     ]
    ]
   }
+ },
+ "youdo-11": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick the word four.",
+   "Say it. Count: 1, 2, 3, 4.",
+   "Write the numeral 4.",
+   "So four is 4."
+  ],
+  "why": "A word and a numeral can show the same number.",
+  "say": [
+   "Read the word.",
+   "Count to that number.",
+   "four is 4."
+  ],
+  "answer": "Four is 4 · nine is 9. seven is 7 and ten is 10 also work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["four is ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["four is ?."]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["four is 4.", "nine is 9."]}]]}
+ },
+ "youdo-12": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "six is 6.",
+   "two is 2, five is 5 and four is 4. They are less.",
+   "eight is 8 and ten is 10. They are more.",
+   "So circle two, five and four."
+  ],
+  "why": "The number matters, not how long the word is.",
+  "say": [
+   "Write the numeral under each word first.",
+   "Circle two, five and four."
+  ],
+  "answer": "Circle two, five and four. two is 2, five is 5, four is 4.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 99.25, 1, 140.5, 86, "r"], ["ring", 400.25, 1, 140.5, 86, "r"], ["ring", 325.0, 97, 140.5, 86, "r"]]}]}
  }
 }

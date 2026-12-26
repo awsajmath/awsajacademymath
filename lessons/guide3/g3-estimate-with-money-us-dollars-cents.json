@@ -17,11 +17,12 @@
   {"n": 15, "say": "In this problem we round to the nearest riyal.", "ask": "What do you do first?", "look_for": {"right": "QR 5", "mistake": "Writes QR 6."}},
   {"n": 16, "say": "In this problem we estimate a total.", "ask": "What do you do first?", "look_for": {"right": "about QR 8 (QR 3 + QR 5)", "mistake": "Writes QR 8 and 5 dh (exact)."}},
   {"n": 17, "say": "In this problem Omar buys 3 things.", "ask": "Is QR 12 enough?", "look_for": {"right": "about QR 6 + QR 2 + QR 4 = QR 12; yes (exact QR 11 and 85 dh)", "mistake": "Adds exact prices slowly."}},
-  {"n": 18, "say": "Let's check your estimates.", "ask": "What do you do first?", "look_for": {"right": "1: QR 5 · 2: about QR 8 (QR 3 + QR 5) · 3: about QR 6 + QR 2 + QR 4 = QR 12; yes (exact QR 11 and 85 dh)", "mistake": "Writes QR 6."}},
-  {"n": 19, "say": "Do the exit ticket on your own.", "ask": "What is QR 4 and 85 dh to the nearest riyal?", "look_for": {"right": "1: QR 8 · 2: QR 8", "mistake": "Writes QR 7 and 55 dh for box 2: finds the exact total."}},
-  {"n": 20, "say": "In this problem we round to the nearest riyal.", "ask": "Which end is closer?", "look_for": {"right": "QR 8", "mistake": "Writes QR 7."}},
-  {"n": 21, "say": "In this problem we round to the nearest 10 dirhams.", "ask": "What do you do first?", "look_for": {"right": "150 dh", "mistake": "Writes 100 dh (nearest 100)."}},
-  {"n": 22, "say": "In this problem we check a statement.", "ask": "True or false?", "look_for": {"right": "False. QR 6 and 50 dh is halfway, and halfway rounds up to QR 7.", "mistake": "Circles true."}},
-  {"n": 23, "say": "In this problem we circle all that apply.", "ask": "What do you do first?", "look_for": {"right": "QR 3 and 60 dh and QR 4 and 45 dh", "mistake": "Circles only amounts that start with QR 4."}},
-  {"n": 24, "say": "In this problem Huda gets change.", "ask": "What do you do first?", "look_for": {"right": "about QR 11 (QR 20 − QR 9)", "mistake": "Adds instead of subtracting."}}
+  {"n": 18, "say": "Pick 2 whole riyals that make QR 9 first.", "ask": "Which 2 whole riyals make QR 9?", "look_for": {"right": "QR 4 and 80 dh + QR 3 and 90 dh · QR 6 and 20 dh + QR 2 and 75 dh. 50 dh or more rounds up. Check: the riyals make 9.", "mistake": "Rounds QR 4 and 80 dh down to QR 4."}},
+  {"n": 19, "say": "Let's check your estimates.", "ask": "What do you do first?", "look_for": {"right": "1: QR 5 · 2: about QR 8 (QR 3 + QR 5) · 3: about QR 6 + QR 2 + QR 4 = QR 12; yes (exact QR 11 and 85 dh) · 4: QR 4 and 80 dh + QR 3 and 90 dh · QR 6 and 20 dh + QR 2 and 75 dh. 50 dh or more rounds up. Check: the riyals make 9.", "mistake": "Writes QR 6."}},
+  {"n": 20, "say": "Do the exit ticket on your own.", "ask": "What is QR 4 and 85 dh to the nearest riyal?", "look_for": {"right": "1: QR 8 · 2: QR 8", "mistake": "Writes QR 7 and 55 dh for box 2: finds the exact total."}},
+  {"n": 21, "say": "In this problem we round to the nearest riyal.", "ask": "Which end is closer?", "look_for": {"right": "QR 8", "mistake": "Writes QR 7."}},
+  {"n": 22, "say": "In this problem we round to the nearest 10 dirhams.", "ask": "What do you do first?", "look_for": {"right": "150 dh", "mistake": "Writes 100 dh (nearest 100)."}},
+  {"n": 23, "say": "In this problem we check a statement.", "ask": "True or false?", "look_for": {"right": "False. QR 6 and 50 dh is halfway, and halfway rounds up to QR 7.", "mistake": "Circles true."}},
+  {"n": 24, "say": "In this problem we circle all that apply.", "ask": "What do you do first?", "look_for": {"right": "QR 3 and 60 dh and QR 4 and 45 dh", "mistake": "Circles only amounts that start with QR 4."}},
+  {"n": 25, "say": "QR 20 − QR 12 = QR 8.", "ask": "What whole-riyal price gives QR 8 change?", "look_for": {"right": "QR 11 and 70 dh · QR 12 and 20 dh · QR 11 and 95 dh. Prices that round to QR 12 work.", "mistake": "Finds prices that round to QR 8."}}
  ]}

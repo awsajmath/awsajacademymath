@@ -281,31 +281,21 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: how to draw a small triangle.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Look at the empty box.",
-   "Draw 3 dots. They are the corners.",
-   "Draw a side. How many sides?",
-   "So draw 3 sides. It is a triangle."
+   "Draw 2 circles. They are round.",
+   "Draw 3 triangles. Each has 3 straight sides.",
+   "Count all the shapes: 5.",
+   "So 2 circles and 3 triangles work."
   ],
-  "why": "A triangle has 3 sides and 3 corners.",
+  "why": "Circles are round. Triangles have 3 straight sides.",
   "say": [
-   "3 corners. 3 sides.",
-   "It is a small triangle."
+   "You can make them big,",
+   "small or turned.",
+   "2 circles and 3 triangles work."
   ],
-  "answer": "A small triangle has 3 straight sides and 3 corners.",
-  "pic": {
-   "fp": "i3zskv",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, -4, 336, 216]},
-    {"k": "own", "crop": [-4, -4, 336, 216], "marks": [["dot", 164, 62, "k"], ["dot", 208, 138, "k"], ["dot", 120, 138, "k"]]},
-    {"k": "own", "crop": [-4, -4, 336, 216], "marks": [["dot", 164, 62, "k"], ["dot", 208, 138, "k"], ["dot", 120, 138, "k"], ["line", 164, 62, 120, 138, "k"], ["t", 126, 96, "1", "k", 28], ["t", 202, 96, "?", "k", 24]]},
-    {"k": "own", "crop": [-4, -4, 336, 216], "marks": [["paint", "M164 62L208 138L120 138Z", "y"], ["dot", 164, 62, "k"], ["dot", 208, 138, "k"], ["dot", 120, 138, "k"], ["t", 126, 96, "1", "k", 28], ["t", 164, 158, "2", "k", 28], ["t", 204, 96, "3", "b", 34]]}
-   ]
-  },
-  "note": "Any small shape with 3 straight sides is right."
+  "answer": "2 circles and 3 triangles work. 1 and 4, 3 and 2, 4 and 1 also work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M126 75a44 44 0 1 1 88 0a44 44 0 1 1 -88 0z", "r"], ["path", "M370 180a50 50 0 1 1 100 0a50 50 0 1 1 -100 0z", "r"], ["path", "M250 115L350 115L300 28z", "b"], ["path", "M420 105L510 105L510 28z", "b"], ["path", "M135 225L325 225L210 150z", "b"]]}]}
  },
  "warm-0": {
   "goal": "We find: how many fingers are up.",
@@ -427,5 +417,22 @@
     {"k": "own", "crop": [-6, -8, 310, 178], "marks": [["oval", 131, -1, 164, 164, "b"]]}
    ]
   }
+ },
+ "youdo-4": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick 3 dots that are not in one line.",
+   "Join them with 3 straight lines.",
+   "Do it again. Make a bigger one.",
+   "So I made 2 different triangles."
+  ],
+  "why": "Every triangle has 3 straight sides and 3 corners.",
+  "say": [
+   "Use 3 dots",
+   "and 3 straight lines each time.",
+   "I made 2 different triangles."
+  ],
+  "answer": "I made 2 different triangles. Check: 3 straight sides and 3 corners each time.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M74.55 68.55L74.55 177.64L183.64 177.64z", "r"], ["path", "M347.27 286.73L565.45 286.73L456.36 14z", "b"]]}]}
  }
 }

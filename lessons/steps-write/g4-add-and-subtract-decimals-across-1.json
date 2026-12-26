@@ -272,22 +272,20 @@
   "answer": "1.2 − 0.5 = 0.7."
  },
  "youdo-6": {
-  "goal": "We find: how long the ribbon is after both cuts.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Read the story two times.",
-   "Circle 1.4, 0.6 and 0.5.",
-   "Draw a bar model. The whole is 1.4 m. Mark 0.6 m on it.",
-   "First work out 1.4 − 0.6. That is what is left.",
-   "Then take away 0.5 from what is left.",
-   "So 1.4 − 0.6 = 0.8, and 0.8 − 0.5 = 0.3. The ribbon is 0.3 m long."
+   "1.3 is 13 tenths.",
+   "I need 2 digits that add to 13.",
+   "4 + 9 = 13.",
+   "So 0.4 + 0.9 = 1.3."
   ],
-  "why": "The bar shows each part taken away. Work out what is left, one part at a time.",
+  "why": "10 tenths make 1.",
   "say": [
-   "The ribbon gets shorter.",
-   "First work out what is left.",
-   "The ribbon is 0.3 m long."
+   "1.3 is 13 tenths.",
+   "0.4 + 0.9 = 1.3"
   ],
-  "answer": "1.4 − 0.6 = 0.8, then 0.8 − 0.5 = 0.3. The ribbon is 0.3 m long."
+  "answer": "0.4 + 0.9 = 1.3 · 0.5 + 0.8 = 1.3 · 0.6 + 0.7 = 1.3. The 2 digits add to 13. There are 6 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["0.? + 0.? = 1.3"]}]], "write": [{"k": "eq", "rows": ["0.? + 0.? = 1.3"]}, {"k": "eq", "rows": ["0.? + 0.? = 1.3"]}, {"k": "eq", "rows": ["0.4 + 0.9 = 1.3"]}, {"k": "eq", "rows": ["0.4 + 0.9 = 1.3", "0.5 + 0.8 = 1.3", "0.6 + 0.7 = 1.3"]}]}
  },
  "pre-1": {
   "goal": "We find: 8 + 5.",
@@ -479,5 +477,22 @@
   "answer": "0.86 + 0.14 = 1, then 1 + 0.23 = 1.23. 0.86 + 0.37 = 1.23.",
   "keep": [{"k": "line", "lo": 0.7, "hi": 1.3, "step": 0.01, "lab": [0.86], "pts": [[0.86, null, "r"]]}, {"k": "line", "lo": 0.7, "hi": 1.3, "step": 0.01, "lab": [0.86, 1], "pts": [[0.86, null, "r"]], "jumps": [[0.86, 1, "+ 0.14"]]}, {"k": "line", "lo": 0.7, "hi": 1.3, "step": 0.01, "lab": [0.86, 1], "pts": [[0.86, null, "r"]], "jumps": [[0.86, 1, "+ 0.14"], [1, 1.23, "+ 0.23"]], "ask": [1.23]}, {"k": "line", "lo": 0.7, "hi": 1.3, "step": 0.01, "lab": [0.86, 1, 1.23], "pts": [[0.86, null, "r"]], "jumps": [[0.86, 1, "+ 0.14"], [1, 1.23, "+ 0.23"]], "ring": [1.23]}],
   "ask": "Add 0.86 + 0.37. Break apart 0.37 to make 1. // 0.86 + 0.14 = 1, then 1 + [0.23] = [1.23]"
+ },
+ "youdo-9": {
+  "goal": "We find: our own problem that works.",
+  "steps": [
+   "Start at 1.4.",
+   "Take away 0.4 to get to 1.",
+   "Take away 0.2 more. That is 0.6 in all.",
+   "So 1.4 − 0.6 = 0.8."
+  ],
+  "why": "Taking away more than the tenths goes past 1.",
+  "say": [
+   "We take away more than 4 tenths,",
+   "so we pass 1.",
+   "1.4 − 0.6 = 0.8"
+  ],
+  "answer": "1.4 − 0.6 = 0.8. Check: the second digit is bigger than the first.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1.? − 0.? = ?"]}]], "write": [{"k": "eq", "rows": ["1.? − 0.? = ?"]}, {"k": "eq", "rows": ["1.? − 0.? = ?"]}, {"k": "eq", "rows": ["1.? − 0.? = ?"]}, {"k": "eq", "rows": ["1.4 − 0.6 = 0.8"]}]}
  }
 }

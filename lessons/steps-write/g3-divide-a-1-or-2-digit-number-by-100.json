@@ -190,22 +190,20 @@
   "makePics": [{"k": "pv", "cols": "T O . t h", "cnt": [{"t": 5}, {}]}, {"k": "eq", "rows": ["? ÷ 100 = 0.5", "0.5 × 100 = ?"]}, {"k": "pv", "cols": "T O . t h", "cnt": [{"t": 5}, {"T": 1}], "gone": {"t": 1}}, {"k": "pv", "cols": "T O . t h", "cnt": [{"t": 5}, {"T": 5}], "gone": {"t": 5}, "hl": ["T"]}, {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 5}], "rows": ["??"]}, {"k": "pv", "cols": "T O . t h", "cnt": [{"t": 2, "h": 9}, {"T": 2, "O": 9}], "gone": {"t": 2, "h": 9}}]
  },
  "youdo-5": {
-  "goal": "We find: all that equal 0.4.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "40 ÷ 100: 4 tens become 4 tenths. 0.4. Yes.",
-   "4 ÷ 100 = 0.04. No.",
-   "4 ÷ 10 = 0.4. Yes.",
-   "0.40 is 4 tenths. Yes.",
-   "So circle 40 ÷ 100, 4 ÷ 10 and 0.40."
+   "0.5 is 50 ÷ 100.",
+   "The number must be greater than 50.",
+   "Put 5 or 7 in the tens: 52, 57, 72, 75.",
+   "So the answers are 0.52, 0.57, 0.72 and 0.75."
   ],
-  "why": "0.4 is 4 tenths; 40 ÷ 100, 4 ÷ 10 and 0.40 are all 4 tenths.",
+  "why": "Every digit moves 2 places right.",
   "say": [
-   "0.4 is 4 tenths.",
-   "4 ÷ 100 is 0.04.",
-   "Three of them match."
+   "The tens digit becomes the tenths digit.",
+   "52 ÷ 100 = 0.52"
   ],
-  "answer": "Circle 40 ÷ 100, 4 ÷ 10 and 0.40.",
-  "keep": [0, 1, 2, 3, [{"k": "gk", "p": [["opt", ["40 ÷ 100", "4 ÷ 100", "4 ÷ 10", "0.40"], {}]]}, {"k": "sq100", "n": [40, 40, 40], "names": ["40 ÷ 100", "4 ÷ 10", "0.40"]}]]
+  "answer": "52 ÷ 100 = 0.52 · 57 ÷ 100 = 0.57 · 72 ÷ 100 = 0.72. Also 75 ÷ 100 = 0.75.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? ÷ 100 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? ÷ 100 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? ÷ 100 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["52 ÷ 100 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["52 ÷ 100 = 0.52", "57 ÷ 100 = 0.57", "72 ÷ 100 = 0.72"]}]]}
  },
  "exit-1": {
   "goal": "We find: the missing number.",
@@ -259,20 +257,22 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["tbl", [["", "True or False"], ["7 ÷ 100 = 0.07", "True"], ["45 ÷ 100 = 4.5", "False"], ["60 ÷ 100 = 0.6", "True"]], {"hl": [[1, 1], [2, 1], [3, 1]]}]]}]
  },
  "youdo-6": {
-  "goal": "We find: the total in dirhams, then in riyals.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Add: 23 + 35 = 58 dh.",
-   "100 dh is QR 1, so divide by 100.",
-   "÷ 100: the digits move 2 places right. 0.58.",
-   "So they have 58 dh, which is QR 0.58."
+   "Choose 50 dh and 25 dh.",
+   "50 + 25 = 75 dh.",
+   "Divide by 100: 7 tenths and 5 hundredths.",
+   "So 75 dh = QR 0.75."
   ],
-  "why": "58 dirhams is 58 hundredths of a riyal: 0.58.",
+  "why": "Dividing by 100 moves every digit 2 places right.",
   "say": [
-   "23 + 35 = 58.",
-   "58 ÷ 100 = 0.58.",
-   "It is QR 0.58."
+   "100 dh = QR 1,",
+   "so divide by 100.",
+   "50 + 25",
+   "= 75 dh 75 ÷ 100"
   ],
-  "answer": "58 dh; 58 ÷ 100 = QR 0.58."
+  "answer": "50 + 25 = 75 dh 75 ÷ 100 = QR 0.75 · 25 + 10 = 35 dh 35 ÷ 100 = QR 0.35 · 10 + 5 = 15 dh 15 ÷ 100 = QR 0.15. Also QR 0.55, QR 0.60 and QR 0.30.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["50 + 25 = ? dh ? ÷ 100 = QR ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["50 + 25 = ? dh ? ÷ 100 = QR ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["50 + 25 = 75 dh 75 ÷ 100 = QR ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["50 + 25 = 75 dh 75 ÷ 100 = QR ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["50 + 25 = 75 dh 75 ÷ 100 = QR 0.75", "25 + 10 = 35 dh 35 ÷ 100 = QR 0.35", "10 + 5 = 15 dh 15 ÷ 100 = QR 0.15"]}]]}
  },
  "warm-3": {
   "goal": "We find: 1 m = ? cm.",

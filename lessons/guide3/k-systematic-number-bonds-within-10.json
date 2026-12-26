@@ -14,10 +14,11 @@
   {"n": 12, "say": "Let's find the next bond to 5.", "ask": "What is the next bond to 5?", "look_for": {"right": "3 + 2 = 5", "mistake": "Writes 2 + 3: skips 3 + 2 in the order."}},
   {"n": 13, "say": "Now try this one on your own.", "ask": "How many are not yellow?", "look_for": {"right": "0 + 7 = 7", "mistake": "Forgets the 0: writes only 7."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "How many more make 9?", "look_for": {"right": "4 + 5 = 9", "mistake": "Writes 9, not the missing part."}},
-  {"n": 15, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 0 + 7 = 7 · 2: 4 + 5 = 9", "mistake": "Writes 7 + 0: puts the yellow part first."}},
-  {"n": 16, "say": "Show me what you learned today.", "ask": "What are the last 2 bonds to 5?", "look_for": {"right": "1: 1 + 4 = 5 and 0 + 5 = 5 · 2: No. Missing 4 + 0 and 0 + 4", "mistake": "Stops at 1 + 4: leaves out 0 + 5."}},
-  {"n": 17, "say": "Let's check Ali's bonds to 5.", "ask": "Has Ali found them all?", "look_for": {"right": "No. Missing 5 + 0 = 5 and 0 + 5 = 5", "mistake": "Says Yes: thinks 0 cannot be a part."}},
-  {"n": 18, "say": "Let's complete the bonds to 2.", "ask": "What are the bonds to 2?", "look_for": {"right": "2 + 0, 1 + 1, 0 + 2", "mistake": "Stops before 0 + 2."}},
-  {"n": 19, "say": "Let's finish the bonds to 6, in order.", "ask": "What are the last 2 bonds to 6?", "look_for": {"right": "1 + 5 = 6 and 0 + 6 = 6", "mistake": "Stops at 1 + 5: leaves out 0 + 6."}},
-  {"n": 20, "say": "Let's find the bond Eman missed.", "ask": "What is the missing bond?", "look_for": {"right": "2 + 3 = 5", "mistake": "Picks a bond Eman already has."}}
+  {"n": 15, "say": "Start with 3 and 0. Move 1 each time.", "ask": "What happens to each part?", "look_for": {"right": "3 + 0 = 3 · 2 + 1 = 3 · 1 + 2 = 3 · 0 + 3 = 3. There are 4 bonds. Starting with 0 + 3 is right too.", "mistake": "Forgets the bonds with 0."}},
+  {"n": 16, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 0 + 7 = 7 · 2: 4 + 5 = 9 · 3: 3 + 0 = 3 · 2 + 1 = 3 · 1 + 2 = 3 · 0 + 3 = 3. There are 4 bonds. Starting with 0 + 3 is right too.", "mistake": "Writes 7 + 0: puts the yellow part first."}},
+  {"n": 17, "say": "Show me what you learned today.", "ask": "What are the last 2 bonds to 5?", "look_for": {"right": "1: 1 + 4 = 5 and 0 + 5 = 5 · 2: No. Missing 4 + 0 and 0 + 4", "mistake": "Stops at 1 + 4: leaves out 0 + 5."}},
+  {"n": 18, "say": "Let's check Ali's bonds to 5.", "ask": "Has Ali found them all?", "look_for": {"right": "No. Missing 5 + 0 = 5 and 0 + 5 = 5", "mistake": "Says Yes: thinks 0 cannot be a part."}},
+  {"n": 19, "say": "Let's complete the bonds to 2.", "ask": "What are the bonds to 2?", "look_for": {"right": "2 + 0, 1 + 1, 0 + 2", "mistake": "Stops before 0 + 2."}},
+  {"n": 20, "say": "Let's finish the bonds to 6, in order.", "ask": "What are the last 2 bonds to 6?", "look_for": {"right": "1 + 5 = 6 and 0 + 6 = 6", "mistake": "Stops at 1 + 5: leaves out 0 + 6."}},
+  {"n": 21, "say": "Write the bonds in order. Then count them.", "ask": "Did you use 0?", "look_for": {"right": "There are 5 bonds to 4. The number of bonds is 1 more than the whole.", "mistake": "Forgets the bonds with 0."}}
  ]}

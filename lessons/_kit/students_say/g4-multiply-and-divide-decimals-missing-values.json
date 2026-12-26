@@ -23,6 +23,8 @@
   "83278123de": "7 tens become *7 ones*. / That is 1 place right. | 72 ÷ [10] = 7.2.",
   "bccf92e666": "I use the *inverse*. / ÷ 10 undoes × 10. / × 1,000 undoes ÷ 1,000. | 6.5 ÷ 10 = [0.65]. / 0.024 × 1,000 = [24].",
   "2a5be93810": "I *undo* the last step first. / × 100 undoes ÷ 100. / ÷ 1,000 undoes × 1,000. | 37.2 × 100 = [3,720]. / [3,720] ÷ 1,000 = [3.72].",
-  "fcc4831cee": "1 place is 10. / [2 places] is 100. | × 100 moves the digits / [2] places."
+  "fcc4831cee": "1 place is 10. / [2 places] is 100. | × 100 moves the digits / [2] places.",
+  "a5322fa848": "The digits 5 and 2 stay. / They move *places*. | [5.2] × [10] = 52",
+  "6427c7786d": "46 is 10 times 4.6. | 4.6 × [100] ÷ [10] = 46"
  }
 }

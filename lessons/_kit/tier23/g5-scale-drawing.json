@@ -27,6 +27,8 @@
   "623afbb256": "Prerequisite first: 1 square is 2 m, so half a square is 1 m. Then 3 m.",
   "567303ce40": "Fewer: find the long side only (6 × 2 = 12 m). Then the short side.",
   "cfa2c4b4b3": "Give the fact: 1 square is 6 m, 2 squares are 12 m. Student finds 7 squares.",
-  "8052286564": "Give the first step: 6 ÷ 3 = 2 squares is written. Student does 30 ÷ 3."
+  "8052286564": "Give the first step: 6 ÷ 3 = 2 squares is written. Student does 30 ÷ 3.",
+  "c601d4944e": "Give the first number. The student finds the rest, then tries a different first number.",
+  "dab8cbe520": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

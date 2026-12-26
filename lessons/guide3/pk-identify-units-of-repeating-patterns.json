@@ -15,8 +15,9 @@
   {"n": 13, "say": "Listen: drum, bell, bell.", "ask": "Where does it start again?", "look_for": {"right": "After drum, bell, bell: the next drum.", "mistake": "Loops drum, bell: misses the second bell."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "What part comes again and again?", "look_for": {"right": "the stone, shell card", "mistake": "Picks stone, stone."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What part comes again and again?", "look_for": {"right": "green, red, blue; green, red, blue", "mistake": "Colors only 1 or 2 colors."}},
-  {"n": 16, "say": "Let's check our answers.", "ask": "What color is first?", "look_for": {"right": "1: the stone, shell card (on the left) · 2: green, red, blue; green, red, blue", "mistake": "Colors green, red, green: misses the blue."}},
-  {"n": 17, "say": "Show the repeat and say it.", "ask": "What is the repeat?", "look_for": {"right": "Red, blue, blue. The repeat is red, blue, blue.", "mistake": "Takes out red, blue: misses a blue."}},
-  {"n": 18, "say": "Draw a loop around 1 repeat.", "ask": "Where does the repeat stop?", "look_for": {"right": "A loop around yellow, yellow, green.", "mistake": "Loops 2 cubes: leaves out the green."}},
-  {"n": 19, "say": "Draw the repeat: big ball, small ball.", "ask": "Which ball is small?", "look_for": {"right": "A big ball, then a small ball.", "mistake": "Draws 2 balls the same size."}}
+  {"n": 16, "say": "Use 2 or 3 things. Then copy them.", "ask": "What is your repeat?", "look_for": {"right": "The repeat is stone, shell. Any things work if both boxes have the same order.", "mistake": "Changes the order the second time."}},
+  {"n": 17, "say": "Let's check our answers.", "ask": "What color is first?", "look_for": {"right": "1: the stone, shell card (on the left) · 2: green, red, blue; green, red, blue · 3: The repeat is stone, shell. Any things work if both boxes have the same order.", "mistake": "Colors green, red, green: misses the blue."}},
+  {"n": 18, "say": "Show the repeat and say it.", "ask": "What is the repeat?", "look_for": {"right": "Red, blue, blue. The repeat is red, blue, blue.", "mistake": "Takes out red, blue: misses a blue."}},
+  {"n": 19, "say": "Draw a loop around 1 repeat.", "ask": "Where does the repeat stop?", "look_for": {"right": "A loop around yellow, yellow, green.", "mistake": "Loops 2 cubes: leaves out the green."}},
+  {"n": 20, "say": "Put 2 reds and 1 blue in a new order.", "ask": "Where can the blue go?", "look_for": {"right": "There are 2 different repeats. Red, blue, red also works.", "mistake": "Colors the second row in the same order."}}
  ]}

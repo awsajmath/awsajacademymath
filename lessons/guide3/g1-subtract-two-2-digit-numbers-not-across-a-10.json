@@ -21,7 +21,7 @@
   {"n": 19, "say": "Write what you took away, then what is left.", "ask": "How many did you cross out?", "look_for": {"right": "45 − 34 = 11", "mistake": "Writes 45 − 11 = 34, swapping."}},
   {"n": 20, "say": "Write the ones under the ones.", "ask": "What is 8 − 1?", "look_for": {"right": "37", "mistake": "Writes 59, adding."}},
   {"n": 21, "say": "The top bar is the whole.", "ask": "What is 7 − 3?", "look_for": {"right": "87 − 53 = 34", "mistake": "Writes 140, adding."}},
-  {"n": 22, "say": "Find the gap between 59 and 33.", "ask": "What is 9 − 3?", "look_for": {"right": "59 − 33 = 26", "mistake": "Writes 92, adding."}},
+  {"n": 22, "say": "The first number needs enough tens and enough ones.", "ask": "Do you have enough ones to take away?", "look_for": {"right": "85 − 32 = 53 · 58 − 23 = 35. 83 − 52 = 31 also works.", "mistake": "Makes 82 − 35. There are not enough ones."}},
   {"n": 23, "say": "Check by adding.", "ask": "What is 4 − 4?", "look_for": {"right": "54 − 24 = 30 · 24 + 30 = 54", "mistake": "Writes 78, adding."}},
   {"n": 24, "say": "Khalid gives some away, so Khalid has fewer.", "ask": "What is 5 − 3?", "look_for": {"right": "65 − 23 = 42 shells", "mistake": "Writes 88, adding."}},
   {"n": 25, "say": "The whole is on top. A part is missing, so subtract.", "ask": "What is 86 − 35?", "look_for": {"right": "86 − 35 = 51", "mistake": "Writes 121, adding 86 and 35."}},

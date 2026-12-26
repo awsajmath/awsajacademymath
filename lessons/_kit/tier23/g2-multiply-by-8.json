@@ -26,6 +26,8 @@
   "38c5cf3037": "Choice of 2: show only a) 7 + 8 and b) 8 × 7. Turn an array round first.",
   "3236f81809": "Give the first step: 3 × 8 = 24 is written. Student does 24 − 5.",
   "de38b0ce68": "Prerequisite first: double 30 is 60, double 6 is 12. Then 60 + 12 = 72.",
-  "6138f75a97": "Prerequisite first: double 8 is 16. Then 2 × 8."
+  "6138f75a97": "Prerequisite first: double 8 is 16. Then 2 × 8.",
+  "b600e77c81": "Give the first number. The student finds the rest, then tries a different first number.",
+  "9475c305b4": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

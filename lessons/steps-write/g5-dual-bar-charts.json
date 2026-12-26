@@ -298,26 +298,20 @@
   "seePics": [{"k": "own", "h": 290, "marks": [["ring", 154.0, 28.8, 134.8, 34], ["ring", 324.0, 28.8, 134.8, 34]]}, {"k": "own", "h": 290, "marks": [["ring", 448.0, 191.2, 44.0, 86.8], ["ring", 488.0, 151.9, 44.0, 126.1]]}, {"k": "own", "h": 290, "marks": [["ring", 448.0, 191.2, 44.0, 86.8], ["ring", 488.0, 151.9, 44.0, 126.1], ["arrow", 450.0, 195.2, 70.5, 195.2], ["arrow", 490.0, 155.9, 70.5, 155.9], ["t", 470.0, 213.6, "6", "k", 25], ["t", 510.0, 174.3, "9", "k", 25]]}, [{"k": "own", "h": 240, "marks": [["t", 470.0, 217.4, "6", "k", 25], ["t", 510.0, 178.1, "9", "k", 25]]}, {"k": "bar", "rows": [{"parts": [[6, "6", "b"], [9, "9", "o"]], "top": "?"}]}], [{"k": "own", "h": 240, "marks": [["t", 470.0, 217.4, "6", "k", 25], ["t", 510.0, 178.1, "9", "k", 25]]}, {"k": "bar", "rows": [{"parts": [[6, "6", "b"], [9, "9", "o"]], "top": "?"}]}]]
  },
  "youdo-6": {
-  "goal": "We find: how many more students chose football than swimming.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Look at the key. Blue is Grade 4. Orange is Grade 5.",
-   "Find the Football bars and the Swimming bars. The scale goes up in 2s.",
-   "Put the 2 Football bars together: 14 + 10 = 24.",
-   "Put the 2 Swimming bars together: 10 + 6 = 16.",
-   "Football has more. Find the extra part: 24 − 16.",
-   "So 24 − 16 = 8. 8 more students chose football than swimming."
+   "Half of 20 is 10, so Grade 5 is more than 10.",
+   "Pick 12 for Grade 5.",
+   "20 − 12 = 8 for Grade 4.",
+   "So draw bars at 8 and 12."
   ],
-  "why": "We find each total first. Then we find the extra part.",
+  "why": "The color of the bar shows the grade.",
   "say": [
-   "I add each pair of bars.",
-   "14 + 10 = 24.",
-   "10 + 6 = 16.",
-   "24 − 16 = 8 more."
+   "The 2 bars together show 20 students.",
+   "Grade 4: 8 Grade 5: 12"
   ],
-  "answer": "Football 14 + 10 = 24. Swimming 10 + 6 = 16. 24 − 16 = 8 more students.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
-  "keep": [{"k": "own", "h": 290, "marks": [["ring", 154.0, 28.8, 134.8, 34], ["ring", 324.0, 28.8, 134.8, 34]]}, {"k": "own", "h": 290, "marks": [["ring", 88.0, 86.2, 44.0, 191.8], ["ring", 128.0, 138.8, 44.0, 139.2], ["ring", 328.0, 138.8, 44.0, 139.2], ["ring", 368.0, 191.2, 44.0, 86.8]]}, [{"k": "bar", "rows": [{"lab": "Football", "parts": [[14, "14", "b"], [10, "10", "o"]], "top": "24"}]}], [{"k": "bar", "rows": [{"lab": "Football", "parts": [[14, "14", "b"], [10, "10", "o"]], "top": "24"}, {"lab": "Swimming", "parts": [[10, "10", "b"], [6, "6", "o"]], "under": [[0, 1, "16"]]}]}], [{"k": "bar", "rows": [{"lab": "Football", "parts": [[14, "14", "b"], [10, "10", "o"]], "top": "24"}, {"lab": "Swimming", "parts": [[10, "10", "b"], [6, "6", "o"], [8, "?", "w", "d"]], "under": [[0, 1, "16"]]}]}, {"k": "eq", "rows": ["24 − 16 = ?"]}], [{"k": "bar", "rows": [{"lab": "Football", "parts": [[14, "14", "b"], [10, "10", "o"]], "top": "24"}, {"lab": "Swimming", "parts": [[10, "10", "b"], [6, "6", "o"], [8, "8", "w", "d"]], "under": [[0, 1, "16"]]}]}, {"k": "eq", "rows": ["24 − 16 = 8"]}]],
-  "seePics": [{"k": "own", "h": 290, "marks": [["ring", 154.0, 28.8, 134.8, 34], ["ring", 324.0, 28.8, 134.8, 34]]}, {"k": "own", "h": 290, "marks": [["ring", 88.0, 86.2, 44.0, 191.8], ["ring", 128.0, 138.8, 44.0, 139.2], ["ring", 328.0, 138.8, 44.0, 139.2], ["ring", 368.0, 191.2, 44.0, 86.8]]}, {"k": "own", "h": 290, "marks": [["ring", 88.0, 86.2, 44.0, 191.8], ["ring", 128.0, 138.8, 44.0, 139.2], ["ring", 328.0, 138.8, 44.0, 139.2], ["ring", 368.0, 191.2, 44.0, 86.8], ["arrow", 90.0, 90.2, 70.5, 90.2], ["arrow", 130.0, 142.8, 70.5, 142.8], ["arrow", 330.0, 142.8, 70.5, 142.8], ["arrow", 370.0, 195.2, 70.5, 195.2], ["t", 110.0, 108.6, "14", "k", 25], ["t", 150.0, 161.2, "10", "k", 25], ["t", 350.0, 161.2, "10", "k", 25], ["t", 390.0, 213.6, "6", "k", 25]]}, [{"k": "bar", "rows": [{"lab": "Football", "parts": [[14, "14", "b"], [10, "10", "o"]], "top": "?"}, {"lab": "Swimming", "parts": [[10, "10", "b"], [6, "6", "o"]], "under": [[0, 1, "?"]]}]}], [{"k": "bar", "rows": [{"lab": "Football", "parts": [[14, "14", "b"], [10, "10", "o"]], "top": "24"}, {"lab": "Swimming", "parts": [[10, "10", "b"], [6, "6", "o"], [8, "?", "w", "d"]], "under": [[0, 1, "16"]]}]}, {"k": "eq", "rows": ["24 − 16 = ?"]}], [{"k": "bar", "rows": [{"lab": "Football", "parts": [[14, "14", "b"], [10, "10", "o"]], "top": "24"}, {"lab": "Swimming", "parts": [[10, "10", "b"], [6, "6", "o"], [8, "?", "w", "d"]], "under": [[0, 1, "16"]]}]}, {"k": "eq", "rows": ["24 − 16 = ?"]}]]
+  "answer": "Grade 4: 8 Grade 5: 12. Check: the bars add to 20. Grade 5 is taller.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Grade 4: ? Grade 5: ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Grade 4: ? Grade 5: ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["Grade 4: ? Grade 5: 12"]}], {"k": "own"}, [{"k": "own", "marks": [["fill", 260.0, 188.0, 70, 136.0, "g"], ["paint", "M330 324V120h70V324z", "g"], ["path", "M260 324V188h70V324z", "k"], ["path", "M330 324V120h70V324z", "k"], ["t", 295.0, 170.0, 8, "r", 26], ["t", 365.0, 102.0, 12, "r", 26]]}, {"k": "eq", "rows": ["Grade 4: 8 Grade 5: 12"]}]]}
  },
  "pre-1": {
   "goal": "We find: the next number in 2s.",
@@ -518,5 +512,22 @@
    ]
   },
   "fill": ["10", "6", "4"]
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Read January: 500 adults and 300 children.",
+   "500 − 300 = 200. January works.",
+   "February is 400. April is 300. They do not work.",
+   "So the months are January, March and May."
+  ],
+  "why": "The difference is how much taller one bar is.",
+  "say": [
+   "Read the 2 bars.",
+   "Subtract the smaller number.",
+   "Jan: 500 − 300 = 200"
+  ],
+  "answer": "Jan: 500 − 300 = 200 · Mar: 600 − 400 = 200 · May: 1,000 − 800 = 200. In March there are more children than adults.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?: 500 − 300 = 200"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?: 500 − 300 = 200"]}], [{"k": "own"}, {"k": "eq", "rows": ["?: 500 − 300 = 200"]}], [{"k": "own"}, {"k": "eq", "rows": ["?: 500 − 300 = 200"]}], [{"k": "own", "marks": [["ring", 115.6, 334, 72, 38, "r"], ["ring", 330.0, 334, 72, 38, "r"], ["ring", 544.4000000000001, 334, 72, 38, "r"]]}, {"k": "eq", "rows": ["Jan: 500 − 300 = 200", "Mar: 600 − 400 = 200", "May: 1,000 − 800 = 200"]}]]}
  }
 }

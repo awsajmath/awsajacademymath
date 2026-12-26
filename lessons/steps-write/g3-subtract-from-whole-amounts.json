@@ -373,39 +373,21 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the missing fraction in 4 − ? = 3 3/8.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Start at 4. Each jump back is 1/8.",
-   "Count the jumps back to 3 3/8.",
-   "So it is 5 jumps. 4 − 5/8 = 3 3/8. The missing fraction is 5/8."
+   "2 − 1 = 1, so they drink 1 liter in all.",
+   "1 liter is 6 sixths.",
+   "Sara drinks 1 sixth. 6 − 1 = 5.",
+   "So Noor drinks 5 sixths."
   ],
-  "why": "The missing fraction is how far it is from 4 back to 3 3/8.",
+  "why": "6 sixths make 1 whole.",
   "say": [
-   "I start at 4.",
-   "I count back in eighths.",
-   "5 jumps is 5 eighths."
+   "Sara and Noor drink 6 sixths",
+   "in all.",
+   "2 − 1/6 − 5/6 = 1"
   ],
-  "answer": "The missing fraction is 5/8.",
-  "pic": {
-   "fp": "1ej07zk",
-   "make": [
-    ["Take 4 whole strips. You want 3 3/8 left.", {"k": "frac", "items": [[4, 1, "4"]]}],
-    ["Cut the last strip into 8 equal parts. Each part is 1/8.", {"k": "frac", "items": [[3, 1, "3"], [8, 8, "8/8", "g"]]}],
-    ["Keep 3 of these parts. Take the other parts away. How many do you take?", {"k": "frac", "items": [[3, 1, "3"], [8, 8, "8/8", "g"], [3, 8, "keep", "y"]]}]
-   ],
-   "see": [
-    ["Look at the number sentence. We start at 4 and end at 3 3/8.", {"k": "own"}],
-    ["Mark 4 and 3 3/8 on a number line. There are 8 equal spaces from 3 to 4.", [{"k": "own", "h": 110}, {"k": "line", "lo": 3, "hi": 4, "step": 0.125, "lab": [3, 4], "pts": [[4, "", "r"], [3.375, "3 3/8", "b"]], "jumps": []}]],
-    ["Start at 4. Jump back 1 space. How long is the jump?", [{"k": "own", "h": 110}, {"k": "line", "lo": 3, "hi": 4, "step": 0.125, "lab": [3, 4], "pts": [[4, "", "r"], [3.375, "3 3/8", "b"]], "jumps": [[4, 3.875, "?"]]}]],
-    ["It is 1/8. Keep jumping back until you reach 3 3/8.", [{"k": "own", "h": 110}, {"k": "line", "lo": 3, "hi": 4, "step": 0.125, "lab": [3, 4], "pts": [[4, "", "r"], [3.375, "3 3/8", "b"]], "jumps": [[4.0, 3.875, "1/8"]]}]],
-    ["So count all the jumps from 4 to 3 3/8. Write the missing fraction.", [{"k": "own", "h": 110}, {"k": "line", "lo": 3, "hi": 4, "step": 0.125, "lab": [3, 4], "pts": [[4, "", "r"], [3.375, "3 3/8", "b"]], "jumps": [[4.0, 3.875, "1/8"], [3.875, 3.75, "1/8"]]}]]
-   ],
-   "write": [
-    [{"k": "own", "h": 110}, {"k": "line", "lo": 3, "hi": 4, "step": 0.125, "lab": [3, 4], "pts": [[4, "", "r"], [3.375, "3 3/8", "b"]], "jumps": [[4, 3.875, "?"]]}],
-    [{"k": "own", "h": 110}, {"k": "line", "lo": 3, "hi": 4, "step": 0.125, "lab": [3, 4], "pts": [[4, "", "r"], [3.375, "3 3/8", "b"]], "jumps": [[4.0, 3.875, "1/8"]]}],
-    [{"k": "gk", "p": [["eq", "4 − {b:5/8} = 3 3/8", 40]]}, {"k": "line", "lo": 3, "hi": 4, "step": 0.125, "lab": [3, 4], "pts": [[4, "", "r"], [3.375, "3 3/8", "b"]], "jumps": [[4.0, 3.875, "1/8"], [3.875, 3.75, "1/8"], [3.75, 3.625, "1/8"], [3.625, 3.5, "1/8"], [3.5, 3.375, "1/8"]]}]
-   ]
-  }
+  "answer": "2 − 1/6 − 5/6 = 1 · 2 − 2/6 − 4/6 = 1 · 2 − 3/6 − 3/6 = 1. The numerators add to 6. Each is more than 0.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 − 1/6 − ?/6 = 1"]}]], "write": [{"k": "eq", "rows": ["2 − 1/6 − ?/6 = 1"]}, {"k": "eq", "rows": ["2 − 1/6 − ?/6 = 1"]}, {"k": "eq", "rows": ["2 − 1/6 − 5/6 = 1"]}, {"k": "eq", "rows": ["2 − 1/6 − 5/6 = 1", "2 − 2/6 − 4/6 = 1", "2 − 3/6 − 3/6 = 1"]}]}
  },
  "exit-1": {
   "goal": "We find: the missing fraction in 3 − ? = 2 3/10.",
@@ -478,41 +460,20 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: how many liters of juice are left.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Talal pours 3 times. 3/4 + 3/4 + 3/4 = 9/4.",
-   "9/4 is the same as 2 1/4.",
-   "Subtract the poured juice from 4 liters. First take away 2 liters. 4 − 2 = 2.",
-   "So 2 − 1/4 = 1 3/4. 1 3/4 liters are left."
+   "Take away more than 1 whole. The top card must be bigger.",
+   "Pick 5 fourths.",
+   "2 wholes are 8 fourths. 8 − 5 = 3.",
+   "So 2 − 5 fourths = 3 fourths."
   ],
-  "why": "First find what is poured. Then take it away from the start.",
+  "why": "The denominator stays the same.",
   "say": [
-   "3 pitchers take 9 fourths.",
-   "That is 2 and 1 fourth liters.",
-   "1 and 3 fourths liters are left."
+   "5 fourths is more than 1 whole.",
+   "2 − 5/4 = 3/4"
   ],
-  "answer": "Talal poured 2 1/4 liters. 1 3/4 liters are left.",
-  "pic": {
-   "fp": "wr6l6y",
-   "make": [
-    ["Fill 4 pitchers with water. Each pitcher has 1 liter. This is Talal's juice.", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}, {"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}, {"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}, {"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}]}],
-    ["Take a new pitcher. Pour 3/4 of a liter from the first pitcher into it. How much is left in the first pitcher?", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lev": 0.25, "unit": "L", "lab": 1, "t": "?"}, {"max": 1, "step": 0.25, "lev": 0.75, "unit": "L", "lab": 1, "t": "new pitcher: 3/4 L"}]}],
-    ["1/4 of a liter is left in it. Pour 3/4 of a liter 2 more times. Then count what is left.", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lev": 0.25, "unit": "L", "lab": 1, "t": "1/4 L"}, {"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}, {"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}, {"max": 1, "step": 0.25, "lev": 1, "unit": "L", "lab": 1, "t": "1 L"}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 4 liters, 3/4 and 3 pitchers. Each bar is 1 liter.", {"k": "own"}],
-    ["First find how much Talal pours. 3 pitchers of 3/4. 3 + 3 + 3 = ? fourths", [{"k": "own", "h": 150}, {"k": "frac", "items": [[3, 4, "pitcher 1", "g"], [3, 4, "pitcher 2", "g"], [3, 4, "pitcher 3", "g"]]}]],
-    ["3 + 3 + 3 = 9. Talal pours 9/4. How many whole liters are in 9/4?", [{"k": "own", "h": 150}, {"k": "frac", "items": [[9, 4, "9/4", "g"]]}]],
-    ["4/4 make 1 liter. 9/4 is 2 liters and 1/4. Talal pours 2 1/4 liters.", [{"k": "own", "h": 150}, {"k": "frac", "items": [[9, 4, "2 1/4", "g"]]}]],
-    ["So take 2 1/4 liters away from the 4 liters. Write how many liters are left.", [{"k": "own", "h": 190}, {"k": "frac", "items": [[9, 4, "2 1/4", "g"]]}]]
-   ],
-   "write": [
-    [{"k": "own", "h": 150}, {"k": "frac", "items": [[3, 4, "pitcher 1", "g"], [3, 4, "pitcher 2", "g"], [3, 4, "pitcher 3", "g"]]}],
-    [{"k": "own", "h": 150}, {"k": "frac", "items": [[9, 4, "2 1/4", "g"]]}],
-    [{"k": "frac", "items": [[16, 4, "4 liters", "b"]], "x": [0, 8]}, {"k": "gk", "p": [["eq", "4 − 2 = 2", 34]]}],
-    [{"k": "frac", "items": [[16, 4, "4 liters", "b"]], "x": [0, 9]}, {"k": "gk", "p": [["eq", "4 − 2 1/4 = {b:1 3/4} liters", 34]]}]
-   ]
-  }
+  "answer": "2 − 5/4 = 3/4 · 2 − 4/3 = 2/3. Also 5 thirds. Then the answer is 1 third.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 − ?/? = ?/?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2 − ?/? = ?/?"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 − 5/? = ?/?"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 − 5/? = 3/?"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 − 5/4 = 3/4", "2 − 4/3 = 2/3"]}]]}
  },
  "youdo-8": {
   "goal": "We decide: is Noor right that 3 − 2/6 = 1/6?",

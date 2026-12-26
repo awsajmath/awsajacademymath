@@ -263,20 +263,21 @@
   "answer": "39 = 3 tens and 9 ones."
  },
  "youdo-5": {
-  "goal": "We find: 2 tens and 10 ones = ?",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "2 tens is 20.",
-   "10 ones make 1 ten. Exchange them for 1 ten rod.",
-   "Now count all the tens in 10s.",
-   "So 2 tens and 10 ones = 3 tens = 30."
+   "4 tens are 40.",
+   "Pick 2 ones.",
+   "Write 4, then 2.",
+   "So 4 tens and 2 ones = 42."
   ],
-  "why": "10 ones make 1 more ten: 3 tens. 3 tens is 30.",
+  "why": "The first digit tells the tens.",
   "say": [
-   "10 ones make 1 ten.",
-   "Exchange them for 1 ten.",
-   "3 tens is 30."
+   "The tens stay the same.",
+   "Pick the ones.",
+   "4 tens and 2 ones = 42"
   ],
-  "answer": "2 tens and 10 ones = 30: 10 ones make 1 more ten, 3 tens."
+  "answer": "4 tens and 2 ones = 42 · 4 tens and 7 ones = 47 · 4 tens and 0 ones = 40. Any number from 40 to 49 is right.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4 tens and ? ones = ?"]}]], "write": [{"k": "eq", "rows": ["4 tens and ? ones = ?"]}, {"k": "eq", "rows": ["4 tens and 2 ones = ?"]}, {"k": "eq", "rows": ["4 tens and 2 ones = ?"]}, {"k": "eq", "rows": ["4 tens and 2 ones = 42", "4 tens and 7 ones = 47", "4 tens and 0 ones = 40"]}]}
  },
  "exit-1": {
   "goal": "We find: how to draw 32 in tens and ones.",
@@ -458,5 +459,22 @@
   ],
   "answer": "There is 1 ten and 7 ones: 17.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Use 3 rods and 2 cubes. That is 5 blocks.",
+   "Count the tens: 10, 20, 30.",
+   "Count the ones: 31, 32.",
+   "So 3 tens and 2 ones = 32."
+  ],
+  "why": "A ten is worth more than a one.",
+  "say": [
+   "A rod is 1 ten.",
+   "A cube is 1 one.",
+   "3 tens and 2 ones = 32"
+  ],
+  "answer": "3 tens and 2 ones = 32 · 2 tens and 3 ones = 23. 14 and 41 also work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 tens and 2 ones = ?"]}]], "write": [{"k": "eq", "rows": ["3 tens and 2 ones = ?"]}, {"k": "eq", "rows": ["3 tens and 2 ones = ?"]}, {"k": "eq", "rows": ["3 tens and 2 ones = 32"]}, {"k": "eq", "rows": ["3 tens and 2 ones = 32", "2 tens and 3 ones = 23"]}]}
  }
 }

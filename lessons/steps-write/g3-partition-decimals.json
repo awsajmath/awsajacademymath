@@ -201,21 +201,20 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-6": {
-  "goal": "We find: the 2 missing parts of 8.75.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Write 8.75 in a place value chart.",
-   "One part is 0.7: the 7 in the tenths.",
-   "The 8 is in the ones: write just the digit.",
-   "The 5 is in the hundredths: write 0, the point, a 0 for the tenths, then the digit.",
-   "So 8.75 = 8 + 0.7 + 0.05."
+   "Pick 5 for the ones. Make 5.37.",
+   "The 3 is in the tenths: 0.3.",
+   "The 7 is in the hundredths: 0.07.",
+   "So 5.37 = 5 + 0.3 + 0.07."
   ],
-  "why": "Each digit is worth that many of its column: 8.75 = 8 + 0.7 + 0.05.",
+  "why": "The place of a digit tells its value.",
   "say": [
-   "Find the part you know.",
-   "Find the digit left.",
-   "8.75 = 8 + 0.7 + 0.05."
+   "5 ones, 3 tenths and 7 hundredths.",
+   "5.37 = 5 + 0.3 + 0.07"
   ],
-  "answer": "8.75 = 8 + 0.7 + 0.05."
+  "answer": "5.37 = 5 + 0.3 + 0.07 · 7.53 = 7 + 0.5 + 0.03. Also 5.73 and 7.35. There are 4 numbers.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["5.?? = 5 + ? + ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["5.?? = 5 + ? + ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["5.3? = 5 + 0.3 + ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["5.37 = 5 + 0.3 + 0.07", "7.53 = 7 + 0.5 + 0.03"]}]]}
  },
  "exit-0": {
   "goal": "We find: 3.45 split into ones, tenths and hundredths.",
@@ -448,5 +447,21 @@
    "0.65 = 0.6 + 0.05."
   ],
   "answer": "0.65 = 0.6 + 0.05."
+ },
+ "youdo-9": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Put 3 counters in the ones.",
+   "Put the other 2 counters in the hundredths.",
+   "There are 0 tenths. Write 0 to keep the place.",
+   "So the number is 3.02 = 3 + 0.02."
+  ],
+  "why": "The 0 keeps the hundredths in the right place.",
+  "say": [
+   "The 0 shows there are no tenths.",
+   "3.02 = 3 + 0.02"
+  ],
+  "answer": "3.02 = 3 + 0.02 · 1.04 = 1 + 0.04. Also 2.03, 4.01, 5.00 and 0.05.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3.0? = 3 + ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3.0? = 3 + ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3.02 = 3 + ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3.02 = 3 + ?"]}], [{"k": "own", "marks": [["paint", "M26 79a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "y"], ["paint", "M26 121a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "y"], ["paint", "M26 163a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "y"], ["paint", "M202 121a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "y"], ["paint", "M244 121a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "y"], ["paint", "M356 121a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "y"], ["paint", "M532 100a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "y"], ["paint", "M574 100a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "y"], ["paint", "M532 142a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "y"], ["paint", "M574 142a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "y"]]}, {"k": "eq", "rows": ["3.02 = 3 + 0.02", "1.04 = 1 + 0.04"]}]]}
  }
 }

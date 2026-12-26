@@ -31,6 +31,7 @@
   "21d869f375": "I count only / the *shaded* squares, / row by row. | 2 + 4 + 7 = [13]. / 6 + 4 + 3 = [13]. / [13] + [13] = [26] square units.",
   "c3570ef89c": "I count the *squares* / in each shape. | Shape [c] has an area / of 7 square units.",
   "800eefc959": "I count the *squares* / in A, then B. | A = [12], B = [10]. / A [>] B.",
-  "ac57b148a1": "I count *row by row*. / 3 rows of 5. | 5, 10, [15]. / The area is / [15] square units."
+  "ac57b148a1": "I count *row by row*. / 3 rows of 5. | 5, 10, [15]. / The area is / [15] square units.",
+  "47aeb2daa0": "A is longer, / but B covers more squares. | A = [6] square units B / = [8] square units"
  }
 }

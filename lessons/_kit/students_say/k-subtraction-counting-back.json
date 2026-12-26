@@ -29,6 +29,8 @@
   "e35922ce01": "Start at 8. / *Count back* 5. | 7, 6, 5, 4, [3]. / 8 − 5 = [3].",
   "43861c9cc8": "The *first jump* / lands on 7. | 7, 6, [5]. / 8 − 3 = [5]. / Majid is [not right].",
   "081d39599b": "The *jumps* from 8 to 2 / are the part taken away. | 7, 6, 5, 4, 3, 2: [6] jumps. / 8 − [6] = 2.",
-  "8b680b89cd": "*Subtract* means take away. / Start at 7. / Jump back 2. | 6, [5]. / 7 − 2 = [5]."
+  "8b680b89cd": "*Subtract* means take away. / Start at 7. / Jump back 2. | 6, [5]. / 7 − 2 = [5].",
+  "3769ac5721": "Circle a start. / Jump back to 4. / Count the jumps. | [7] − [3] = 4",
+  "db1a285ab2": "Pick how many. / *Count back* from 9. | 9 − [2] = [7]"
  }
 }

@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Count only the sides on the outside of the shape.",
-   "ask": "How many 6 cm sides go around the outside?",
+   "say": "30 ÷ 5 = 6, so we need 6 outside sides.",
+   "ask": "How many sides of 5 cm make 30 cm?",
    "look_for": {
-    "right": "5 × 6 = 30 cm",
-    "mistake": "Writes 42: counts all 7 sides, but the shared side is inside the shape."
+    "right": "The perimeter is 6 × 5 = 30 cm. Count only the outside sides. There must be 6.",
+    "mistake": "Counts the sides inside the shape too."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 30 · 2: 12; 5 · 3: 4; 4 · 4: 5 sides of 6 cm: 5 × 6 = 30 cm",
+    "right": "1: 30 · 2: 12; 5 · 3: 4; 4 · 4: The perimeter is 6 × 5 = 30 cm. Count only the outside sides. There must be 6.",
     "mistake": "Guesses from how the shape looks, not from facts."
    }
   },
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "90; 45",
     "mistake": "Agrees with Mo: writes 50."
+   }
+  },
+  {
+   "n": 25,
+   "say": "The corner of a rectangle is 90°.",
+   "ask": "How big are the 2 angles if they are equal?",
+   "look_for": {
+    "right": "A = 50° b = 40° · a = 65° b = 25° · a = 80° b = 10°. Angle a is more than 45°. Together they make 90°.",
+    "mistake": "Makes the 2 angles add to 180°."
    }
   }
  ]

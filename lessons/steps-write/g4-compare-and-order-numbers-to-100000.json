@@ -505,5 +505,22 @@
    "68,400 is greater."
   ],
   "answer": "68,400 is the greater number."
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "The ten thousands digit must be 5.",
+   "The thousands digit must be less than 6: use 2.",
+   "Put 0, 6 and 8 in the other places.",
+   "So 52,068 works."
+  ],
+  "why": "We compare from the left, one place at a time.",
+  "say": [
+   "Look at the ten thousands.",
+   "Then the thousands.",
+   "50,000 < 52,068 < 56,000"
+  ],
+  "answer": "50,000 < 52,068 < 56,000 · 50,000 < 50,268 < 56,000 · 50,000 < 52,860 < 56,000. Start with 50 or 52. There are 12 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["50,000 < ? < 56,000"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["50,000 < ? < 56,000"]}], [{"k": "own"}, {"k": "eq", "rows": ["50,000 < ? < 56,000"]}], [{"k": "own"}, {"k": "eq", "rows": ["50,000 < ? < 56,000"]}], [{"k": "own"}, {"k": "eq", "rows": ["50,000 < 52,068 < 56,000", "50,000 < 50,268 < 56,000", "50,000 < 52,860 < 56,000"]}]]}
  }
 }

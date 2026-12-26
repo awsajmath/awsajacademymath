@@ -28,6 +28,8 @@
   "bd5d45b8ef": "10 L in 5 lines, / so each line / is *2 L*. | [6] L, / so it is [false].",
   "4f9fadfa80": "Half full is 4 L. / *Full* is 2 halves. | 4 + 4 = [8]. / The capacity is [8] L.",
   "7170a21683": "The numbers / *jump by 5*. | Each line is [5] L. / The volume is [15] L.",
-  "6a25e3291b": "A bucket holds a *lot* of water. / I use [liters]. | Each line is [2] L. / The volume is [8] L."
+  "6a25e3291b": "A bucket holds a *lot* of water. / I use [liters]. | Each line is [2] L. / The volume is [8] L.",
+  "6af94446ff": "Each line is 2 L. / Read both buckets. | A [6] L + B [4] L / = 10 L",
+  "ddc9f43612": "Halfway is the number in the middle. | [3] L"
  }
 }

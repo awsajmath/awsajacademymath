@@ -497,5 +497,39 @@
   "answer": "The non-unit fractions are 3/7, 6/8 and 5/12.",
   "ask": "Circle the non-unit fraction in each pair. // Pair 1: {*3/7|1/7} Pair 2: {1/8|*6/8} Pair 3: {*5/12|1/4}",
   "pic": {"fp": "c07y1p", "first": true, "make": [["Make 3/7 and 1/7 with strips. Count the colored parts.", {"k": "frac", "items": [[3, 7, "3/7", "o"], [1, 7, "1/7", "o"]]}], ["Make 1/8 and 6/8. Count the colored parts.", {"k": "frac", "items": [[1, 8, "1/8", "o"], [6, 8, "6/8", "o"]]}], ["Make 5/12 and 1/4. Count the colored parts.", {"k": "frac", "items": [[5, 12, "5/12", "o"], [1, 4, "1/4", "o"]]}]], "see": [["A unit fraction has 1 part. A non-unit fraction has more than 1 part.", {"k": "frac", "items": [[1, 5, "1/5"], [2, 5, "2/5"]]}], ["Pair 1: 3/7 and 1/7. Which has more than 1 part?", {"k": "frac", "items": [[3, 7, "3/7", "o"], [1, 7, "1/7", "o"]]}], ["Pair 2: 1/8 and 6/8. Which has more than 1 part?", {"k": "frac", "items": [[1, 8, "1/8", "o"], [6, 8, "6/8", "o"]]}], ["Pair 3: 5/12 and 1/4. Which has more than 1 part?", {"k": "frac", "items": [[5, 12, "5/12", "o"], [1, 4, "1/4", "o"]]}], ["So circle the fraction with more than 1 part in each pair.", {"k": "gk", "p": [["opt", ["3/7", "1/7", "1/8", "6/8", "5/12", "1/4"], {"per": 2}]]}]], "write": [{"k": "frac", "items": [[3, 7, "3/7", "b"], [1, 7, "1/7", "o"]]}, {"k": "frac", "items": [[1, 8, "1/8", "o"], [6, 8, "6/8", "b"]]}, {"k": "frac", "items": [[5, 12, "5/12", "b"], [1, 4, "1/4", "o"]]}, {"k": "gk", "p": [["opt", [["3/7", "now"], "1/7", "1/8", ["6/8", "now"], ["5/12", "now"], "1/4"], {"per": 2}]]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "A unit fraction has 1 on top, so do not use 1.",
+   "The top number is less than the bottom number.",
+   "Pick 2 on top and 5 on the bottom.",
+   "So 2 fifths is a non-unit fraction."
+  ],
+  "why": "A non-unit fraction has more than 1 part.",
+  "say": [
+   "2 fifths is 2 groups",
+   "of 1 fifth.",
+   "2/5"
+  ],
+  "answer": "2/5 · 2/8 · 5/8. These are the only 3.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?/?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?/?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["2/5", "2/8", "5/8"]}]]}
+ },
+ "youdo-10": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw a bar with 6 equal parts.",
+   "Shade 4 parts. The fraction is 4 sixths.",
+   "Each part is 1 sixth.",
+   "So 4 sixths is 4 groups of 1 sixth."
+  ],
+  "why": "The numerator counts the shaded parts.",
+  "say": [
+   "4 parts are shaded.",
+   "Each part is 1 sixth.",
+   "4/6 is 4 groups of 1/6"
+  ],
+  "answer": "4/6 is 4 groups of 1/6. Check: the bar matches the numbers.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/6 is ? groups of ?/6"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?/6 is ? groups of ?/6"]}], [{"k": "own"}, {"k": "eq", "rows": ["4/6 is 4 groups of ?/6"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M116 81h68v88h-68z", "b"], ["paint", "M184 81h68v88h-68z", "b"], ["paint", "M252 81h68v88h-68z", "b"], ["paint", "M320 81h68v88h-68z", "b"], ["path", "M116 81h408v88h-408zM184 81v88M252 81v88M320 81v88M388 81v88M456 81v88", "k"]]}, {"k": "eq", "rows": ["4/6 is 4 groups of 1/6"]}]]}
  }
 }

@@ -29,6 +29,7 @@
   "cc11708728": "The *difference* is 100. / There are 10 intervals. | 100 ÷ 10 = [10] each. / The arrow is on [7,140].",
   "cd2b834aff": "Each *interval* is worth 1,000. / I jump from 0. | 4,000 is [4] jumps. / 9,000 is [9] jumps.",
   "bccbd83d40": "The *midpoint* is halfway. / The difference is 1,000. | 1,000 ÷ 2 = [500]. / 7,000 + [500] = [7,500].",
-  "ca4d37b1ae": "Each *interval* is worth 200. / The midpoint is halfway. | 8,600 is on a mark. / 8,100 is halfway to 8,200. / The arrows are [8,100] and [8,600]."
+  "ca4d37b1ae": "Each *interval* is worth 200. / The midpoint is halfway. | 8,600 is on a mark. / 8,100 is halfway to 8,200. / The arrows are [8,100] and [8,600].",
+  "e5f4147b0f": "3 *intervals* of 1,000 make 3,000. | [2,000] and [5,000]"
  }
 }

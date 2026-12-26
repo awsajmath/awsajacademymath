@@ -30,6 +30,8 @@
   "ffa083f63d": "Every 6-digit number / has a *hundred thousands* digit. | The least is [100,000], / [1] more than 99,999.",
   "400e3d0d1e": "The *0s hold* / the empty places. | 300 thousand, 42 / is [300,042].",
   "533e547243": "The *comma* goes / between the 2 groups. | 325 thousand, 140 / is [325,140].",
-  "e05d9b90b3": "The *0s hold* / the empty places. | The number is [420,036]. / The 2 is worth [20,000]."
+  "e05d9b90b3": "The *0s hold* / the empty places. | The number is [420,036]. / The 2 is worth [20,000].",
+  "729dedb1ab": "Only 1 digit changes. | [540,310]",
+  "d5c065e792": "A digit to the left / is worth more. | [724,900]"
  }
 }

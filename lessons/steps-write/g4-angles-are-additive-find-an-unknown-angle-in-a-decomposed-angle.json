@@ -252,39 +252,38 @@
   "answer": "The whole angle is 90°."
  },
  "youdo-6": {
-  "goal": "We find: the missing angle.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "25°, 40° and the missing angle make a right angle.",
-   "A right angle is 90°.",
-   "Add the angles you know: 25° + 40° = 65°.",
-   "Take 65° from 90°.",
-   "So 90° − 65° = 25°. The missing angle is 25°."
+   "Pick the first angle: 20°.",
+   "90 − 20 = 70, so 70° is left.",
+   "Break 70° into 30° and 40°.",
+   "So 20° + 30° + 40° = 90°."
   ],
-  "why": "The parts fill the right angle, 90°. Check: all the angles add to 90°.",
+  "why": "Angles that fit together add to the whole angle.",
   "say": [
-   "A right angle is 90°.",
-   "25° + 40° = 65°.",
-   "90° − 65° = 25°."
+   "The 3 small angles",
+   "make the whole angle.",
+   "20° + 30° + 40° = 90°"
   ],
-  "answer": "The missing angle is 25°.",
-  "keep": [0, [{"k": "angle", "from": 0, "parts": [[90, "90°", "y"]]}, {"k": "eq", "rows": ["a right angle = 90°"], "size": 32}], [{"k": "angle", "from": 0, "parts": [[25, "25°", "b"], [25, "?", "w"], [40, "40°", "g"]]}, {"k": "eq", "rows": ["25° + 40° = 65°"], "size": 36}], [{"k": "angle", "from": 0, "parts": [[25, "25°", "b"], [25, "?", "y"], [40, "40°", "g"]]}, {"k": "eq", "rows": ["90° − 65° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[25, "25°", "b"], [25, "25°", "y"], [40, "40°", "g"]]}, {"k": "eq", "rows": ["90° − 65° = 25°"], "size": 32}]],
-  "seePics": [-1, [{"k": "angle", "from": 0, "parts": [[25, "25°", "b"], [25, "?", "w"], [40, "40°", "g"]]}, {"k": "eq", "rows": ["25° + 40° = ?"], "size": 36}], [{"k": "angle", "from": 0, "parts": [[25, "25°", "b"], [25, "?", "y"], [40, "40°", "g"]]}, {"k": "eq", "rows": ["25° + 40° = 65°", "90° − 65° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[25, "25°", "b"], [25, "?", "y"], [40, "40°", "g"]]}, {"k": "eq", "rows": ["missing angle = ?"], "size": 36}]]
+  "answer": "20° + 30° + 40° = 90° · 10° + 35° + 45° = 90°. Check: the 3 angles add to 90°.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["20° + ?° + ?° = 90°"]}]], "write": [{"k": "eq", "rows": ["20° + ?° + ?° = 90°"]}, {"k": "eq", "rows": ["20° + ?° + ?° = 90°"]}, {"k": "eq", "rows": ["20° + 30° + 40° = 90°"]}, {"k": "eq", "rows": ["20° + 30° + 40° = 90°", "10° + 35° + 45° = 90°"]}]}
  },
  "youdo-7": {
-  "goal": "We find: the total turn of the fan.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The fan turns 35°, then 40° more.",
-   "More turn means add.",
-   "Add: 35° + 40°.",
-   "So 35° + 40° = 75°. The total turn is 75°."
+   "Start with 80°.",
+   "100 − 80 = 20.",
+   "There is a 20° card.",
+   "So 20° + 80° = 100°."
   ],
-  "why": "The 2 turns sit side by side with no gap, so their sizes add.",
+  "why": "The parts add to the whole angle.",
   "say": [
-   "More turn means add.",
-   "35 + 40 = 75.",
-   "The fan turns 75°."
+   "Add the angles.",
+   "The whole is 100°.",
+   "20° + 80° = 100°"
   ],
-  "answer": "35° + 40° = 75°."
+  "answer": "20° + 80° = 100° · 45° + 55° = 100° · 20° + 30° + 50° = 100°. These are the only 3 ways. Order does not matter.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?° + 80° = 100°"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?° + 80° = 100°"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["20° + 80° = 100°", "45° + 55° = 100°", "20° + 30° + 50° = 100°"]}]]}
  },
  "warm-1": {
   "goal": "We find: the missing numerator in 1/2 = ?/4.",

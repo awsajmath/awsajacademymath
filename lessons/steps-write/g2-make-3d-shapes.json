@@ -568,5 +568,39 @@
   ],
   "answer": "True. 4 + 4 + 4 = 12.",
   "keep": [{"k": "grid", "x": [0, 9], "y": [0, 6], "noax": 1, "polys": [{"p": [[1, 4], [6, 4]], "c": "k"}, {"p": [[6, 4], [7.6, 5.2]], "c": "k"}, {"p": [[7.6, 5.2], [2.6, 5.2]], "c": "k"}, {"p": [[2.6, 5.2], [1, 4]], "c": "k"}, {"p": [[1, 1], [6, 1]], "c": "k"}, {"p": [[6, 1], [7.6, 2.2]], "c": "k"}, {"p": [[7.6, 2.2], [2.6, 2.2]], "c": "k"}, {"p": [[2.6, 2.2], [1, 1]], "c": "k"}, {"p": [[1, 1], [1, 4]], "c": "k"}, {"p": [[6, 1], [6, 4]], "c": "k"}, {"p": [[7.6, 2.2], [7.6, 5.2]], "c": "k"}, {"p": [[2.6, 2.2], [2.6, 5.2]], "c": "k"}]}, {"k": "grid", "x": [0, 9], "y": [0, 6], "noax": 1, "polys": [{"p": [[1, 4], [6, 4]], "c": "r"}, {"p": [[6, 4], [7.6, 5.2]], "c": "r"}, {"p": [[7.6, 5.2], [2.6, 5.2]], "c": "r"}, {"p": [[2.6, 5.2], [1, 4]], "c": "r"}, {"p": [[1, 1], [6, 1]], "c": "b"}, {"p": [[6, 1], [7.6, 2.2]], "c": "b"}, {"p": [[7.6, 2.2], [2.6, 2.2]], "c": "b"}, {"p": [[2.6, 2.2], [1, 1]], "c": "b"}, {"p": [[1, 1], [1, 4]], "c": "g"}, {"p": [[6, 1], [6, 4]], "c": "g"}, {"p": [[7.6, 2.2], [7.6, 5.2]], "c": "g"}, {"p": [[2.6, 2.2], [2.6, 5.2]], "c": "g"}]}, [{"k": "grid", "x": [0, 9], "y": [0, 6], "noax": 1, "polys": [{"p": [[1, 4], [6, 4]], "c": "r"}, {"p": [[6, 4], [7.6, 5.2]], "c": "r"}, {"p": [[7.6, 5.2], [2.6, 5.2]], "c": "r"}, {"p": [[2.6, 5.2], [1, 4]], "c": "r"}, {"p": [[1, 1], [6, 1]], "c": "b"}, {"p": [[6, 1], [7.6, 2.2]], "c": "b"}, {"p": [[7.6, 2.2], [2.6, 2.2]], "c": "b"}, {"p": [[2.6, 2.2], [1, 1]], "c": "b"}, {"p": [[1, 1], [1, 4]], "c": "g"}, {"p": [[6, 1], [6, 4]], "c": "g"}, {"p": [[7.6, 2.2], [7.6, 5.2]], "c": "g"}, {"p": [[2.6, 2.2], [2.6, 5.2]], "c": "g"}]}, {"k": "eq", "rows": ["4 + 4 + 4 = ?"]}], [{"k": "grid", "x": [0, 9], "y": [0, 6], "noax": 1, "polys": [{"p": [[1, 4], [6, 4]], "c": "r"}, {"p": [[6, 4], [7.6, 5.2]], "c": "r"}, {"p": [[7.6, 5.2], [2.6, 5.2]], "c": "r"}, {"p": [[2.6, 5.2], [1, 4]], "c": "r"}, {"p": [[1, 1], [6, 1]], "c": "b"}, {"p": [[6, 1], [7.6, 2.2]], "c": "b"}, {"p": [[7.6, 2.2], [2.6, 2.2]], "c": "b"}, {"p": [[2.6, 2.2], [1, 1]], "c": "b"}, {"p": [[1, 1], [1, 4]], "c": "g"}, {"p": [[6, 1], [6, 4]], "c": "g"}, {"p": [[7.6, 2.2], [7.6, 5.2]], "c": "g"}, {"p": [[2.6, 2.2], [2.6, 5.2]], "c": "g"}]}, {"k": "eq", "rows": ["4 + 4 + 4 = 12"]}, {"k": "gk", "p": [["opt", [["True", "now"], "False"], {"per": 4}]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "A cube needs 12 straws.",
+   "18 − 12 = 6 straws are left.",
+   "A triangular pyramid needs 6 straws.",
+   "So he can make a cube and a triangular pyramid."
+  ],
+  "why": "Each straw is one edge of the shape.",
+  "say": [
+   "12 straws",
+   "and 6 straws make 18 straws.",
+   "cube and triangular pyramid: 18 straws"
+  ],
+  "answer": "Cube and triangular pyramid: 18 straws · triangular prism and square-based pyramid: 17 straws · triangular prism and triangular prism: 18 straws. Straws: cube 12, triangular prism 9, square pyramid 8, triangular pyramid 6.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["cube and ?: ? straws"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["cube and ?: ? straws"]}], [{"k": "own"}, {"k": "eq", "rows": ["cube and ?: 18 straws"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["cube and triangular pyramid: 18 straws", "triangular prism and square-based pyramid: 17 straws", "triangular prism and triangular prism: 18 straws"]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Make 1 row of 4 cubes.",
+   "Make 1 more row of 4 next to it.",
+   "4 + 4 = 8 cubes.",
+   "So it is 4 long, 2 wide and 1 tall."
+  ],
+  "why": "The same number of cubes can make different shapes.",
+  "say": [
+   "4 cubes in a row,",
+   "2 rows, 1 layer.",
+   "4 long, 2 wide, 1 tall"
+  ],
+  "answer": "4 long, 2 wide, 1 tall · 8 long, 1 wide, 1 tall. Also 2 long, 2 wide, 2 tall. Turned shapes are the same.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4 long, ? wide, 1 tall"]}]], "write": [{"k": "eq", "rows": ["4 long, ? wide, 1 tall"]}, {"k": "eq", "rows": ["4 long, ? wide, 1 tall"]}, {"k": "eq", "rows": ["4 long, ? wide, 1 tall"]}, {"k": "eq", "rows": ["4 long, 2 wide, 1 tall", "8 long, 1 wide, 1 tall"]}]}
  }
 }

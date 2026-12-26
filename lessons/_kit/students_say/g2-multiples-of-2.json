@@ -29,6 +29,8 @@
   "5265e1ef9b": "*Count on* adds 2. / *Count back* takes away 2. | 72, [74], [76], [78], [80], 82. / 106, [104], [102], [100], 98.",
   "13e13e387b": "A multiple of 2 / is *always even*. / 19 is [odd]. | 2 × 8 = 16 is [true]. / 2 × 9 = [18], [not 19]. / So it is [false].",
   "94d36bf5d9": "I count on 2 / and *count back* 2. | 298 + 2 = [300]. / 298 − 2 = [296].",
-  "7967ad7374": "*Count on* adds 2. / *Count back* takes away 2. | 72, [74], [76], [78], [80], 82. / 106, [104], [102], [100], 98."
+  "7967ad7374": "*Count on* adds 2. / *Count back* takes away 2. | 72, [74], [76], [78], [80], 82. / 106, [104], [102], [100], 98.",
+  "adb6dcdc30": "Check that both numbers are odd. | [3] + [17] = 20",
+  "2297e62f77": "Only the *ones digit* matters. | The missing digit can be 0, / 2, 4, 6 or [8]."
  }
 }

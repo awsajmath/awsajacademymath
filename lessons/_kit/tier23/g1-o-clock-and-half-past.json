@@ -25,6 +25,8 @@
   "f3aab74cef": "Prerequisite first: show 12 o’clock. Turn to half past 12 and ask, which number did the hour hand pass?",
   "5934a26a63": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "78efd96035": "Choice of 2: show only b and c. Ask, which number has the hour hand passed?",
-  "2d447e820e": "Choice of 2: show only A and B. Ask, which hour hand has passed 7?"
+  "2d447e820e": "Choice of 2: show only A and B. Ask, which hour hand has passed 7?",
+  "68da9140a9": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "5f17e6087d": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

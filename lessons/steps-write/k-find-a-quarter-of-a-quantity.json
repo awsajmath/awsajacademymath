@@ -301,21 +301,22 @@
   "note": "Any 1 plate is right."
  },
  "youdo-6": {
-  "goal": "We find: how many in all when a fourth is 2.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "A fourth is 1 of 4 equal groups.",
-   "Put 2 in each of the 4 groups.",
-   "Count them all: 2, 4, 6, 8.",
-   "So there are 8 in all."
+   "Share 8: 2 on each plate. Yes.",
+   "Share 10: 2 on each plate and 2 left over. No.",
+   "Share 12: 3 on each plate. Yes.",
+   "Share 14: 2 left over. No. Share 16: 4 each. Yes.",
+   "So circle 8, 12 and 16."
   ],
-  "why": "4 equal groups of 2 make 8, so 2 is a fourth of 8.",
+  "why": "4 equal groups must use all the counters.",
   "say": [
-   "1 group is 2.",
-   "4 equal groups make the whole.",
-   "2, 4, 6, 8.",
-   "2 is a fourth of 8."
+   "Draw 4 plates.",
+   "Share the counters.",
+   "Circle 8, 12 and 16."
   ],
-  "answer": "There are 8 in all."
+  "answer": "8, 12 and 16. The other numbers have 2 left over.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 125.0, 1, 70, 86, "r"], ["ring", 285.0, 1, 70, 86, "r"], ["ring", 445.0, 1, 70, 86, "r"]]}]}
  },
  "youdo-7": {
   "goal": "We find: half of 12 and a fourth of 12.",
@@ -482,5 +483,22 @@
   "answer": "A fourth of 24 is 6.",
   "pic": {"fp": "1mdw3nv", "first": true, "make": [["Count out 24 counters. Put out 4 plates.", [{"k": "gk", "p": [["cu", [[24, "r"]], {"per": 12}]]}, {"k": "grp", "n": 4, "each": 0, "as": "dot"}]], ["Share the counters, 1 at a time, until none are left.", {"k": "grp", "n": 4, "each": 6, "as": "dot"}], ["Count 1 plate. 1 plate is a fourth.", {"k": "grp", "n": 4, "each": 6, "as": "dot", "ring": [0], "names": ["?", "", "", ""]}]], "see": [["Look at the whole bar. It is 24.", {"k": "own", "crop": [0, -26, 312, 140]}], ["The bar has 4 equal parts. 1 part is a fourth.", {"k": "own", "crop": [0, -26, 312, 140], "marks": [["ring", 4, 46, 76, 64]]}], ["Share 24 dots into the 4 parts. Count 1 part.", [{"k": "own", "crop": [0, -26, 312, 140], "h": 170, "marks": [["ring", 4, 46, 76, 64]]}, {"k": "grp", "n": 4, "each": 6, "as": "dot", "ring": [0]}]], ["So write how many are in 1 part.", [{"k": "own", "crop": [0, -26, 312, 140], "marks": [["ring", 4, 46, 76, 64]]}, {"k": "gk", "p": [["eq", "A fourth of 24 is [?]", 36]]}]]], "write": [{"k": "own", "crop": [0, -26, 312, 140]}, {"k": "own", "crop": [0, -26, 312, 140], "marks": [["ring", 4, 46, 76, 64]]}, [{"k": "own", "crop": [0, -26, 312, 140], "h": 170, "marks": [["ring", 4, 46, 76, 64], ["fill", 14, 60, 56, 40, "w"], ["t", 42, 78, "6", "b", 34]]}, {"k": "grp", "n": 4, "each": 6, "as": "dot", "ring": [0]}], [{"k": "own", "crop": [0, -26, 312, 140], "marks": [["ring", 4, 46, 76, 64], ["fill", 14, 60, 56, 40, "w"], ["t", 42, 78, "6", "b", 34]]}, {"k": "gk", "p": [["eq", "A fourth of 24 is {b:6}", 36]]}]]},
   "ask": "Complete the sentence. // A fourth of 24 is [6]."
+ },
+ "youdo-9": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 2 dots in each box.",
+   "Count all the dots: 8.",
+   "1 group has 2.",
+   "So a fourth of 8 is 2."
+  ],
+  "why": "A fourth is 1 of 4 equal groups.",
+  "say": [
+   "Put the same number",
+   "of dots in each box.",
+   "A fourth of 8 is 2."
+  ],
+  "answer": "A fourth of 8 is 2. A fourth of 4 is 1. A fourth of 12 is 3.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A fourth of ? is 2."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A fourth of ? is 2."]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M38.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M81.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M201.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "y"], ["paint", "M244.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "y"], ["paint", "M364.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "b"], ["paint", "M407.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "b"], ["paint", "M527.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M570.52 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"]]}, {"k": "eq", "rows": ["A fourth of 8 is 2."]}]]}
  }
 }

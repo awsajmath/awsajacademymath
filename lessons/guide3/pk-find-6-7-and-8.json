@@ -17,10 +17,11 @@
   {"n": 15, "say": "Now try this one on your own.", "ask": "How many counters did you touch?", "look_for": {"right": "7", "mistake": "Skips a counter."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "How many ducks did you touch?", "look_for": {"right": "8", "mistake": "Skips a duck."}},
   {"n": 17, "say": "Now try this one on your own.", "ask": "How many apples did you touch?", "look_for": {"right": "6", "mistake": "Counts one apple 2 times."}},
-  {"n": 18, "say": "Let's check our answers.", "ask": "How many ducks?", "look_for": {"right": "1: 7 · 2: 8 · 3: 6", "mistake": "Circles 7: misses one duck."}},
-  {"n": 19, "say": "Count the dots and point to the number.", "ask": "How many dots?", "look_for": {"right": "6", "mistake": "Loses the start on the ring of dots."}},
-  {"n": 20, "say": "Touch each strawberry and count.", "ask": "How many strawberries?", "look_for": {"right": "6", "mistake": "Counts one twice and circles 7."}},
-  {"n": 21, "say": "The top row is 5; count on.", "ask": "Which ten frame shows 8?", "look_for": {"right": "The bottom ten frame (8).", "mistake": "Circles the frame with 7."}},
-  {"n": 22, "say": "Color 7 circles.", "ask": "When do you stop?", "look_for": {"right": "7 circles colored; 3 left white.", "mistake": "Colors all 10 circles."}},
-  {"n": 23, "say": "Count each card, then match.", "ask": "Which number goes with the fish?", "look_for": {"right": "Dots to 6, fingers to 7, fish to 8.", "mistake": "Matches straight across, not by how many."}}
+  {"n": 18, "say": "Pick 6, 7 or 8. Count as you draw.", "ask": "How many counters now?", "look_for": {"right": "Count the counters to check: 6, 7 or 8.", "mistake": "Draws 5 counters and stops."}},
+  {"n": 19, "say": "Let's check our answers.", "ask": "How many ducks?", "look_for": {"right": "1: 7 · 2: 8 · 3: 6 · 4: Count the counters to check: 6, 7 or 8.", "mistake": "Circles 7: misses one duck."}},
+  {"n": 20, "say": "Count the dots and point to the number.", "ask": "How many dots?", "look_for": {"right": "6", "mistake": "Loses the start on the ring of dots."}},
+  {"n": 21, "say": "Touch each strawberry and count.", "ask": "How many strawberries?", "look_for": {"right": "6", "mistake": "Counts one twice and circles 7."}},
+  {"n": 22, "say": "The top row is 5; count on.", "ask": "Which ten frame shows 8?", "look_for": {"right": "The bottom ten frame (8).", "mistake": "Circles the frame with 7."}},
+  {"n": 23, "say": "Color 7 circles.", "ask": "When do you stop?", "look_for": {"right": "7 circles colored; 3 left white.", "mistake": "Colors all 10 circles."}},
+  {"n": 24, "say": "Count each card. Look for 7.", "ask": "How many are on this card?", "look_for": {"right": "3 cards show 7. There are 3 cards: ten frame, hands and fish.", "mistake": "Circles 6 or 8 because it looks close."}}
  ]}

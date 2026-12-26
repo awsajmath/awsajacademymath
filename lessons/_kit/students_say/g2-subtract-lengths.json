@@ -28,6 +28,7 @@
   "801aa29247": "I measure / *from 0*. / Difference is length − width. | For example, / 28 − 21 = [7]. / The difference is [7] cm.",
   "ee4bb3f1d3": "4 − 8: not enough. / I *exchange* 1 ten / for 10 ones. | 14 − 8 = [6]. / 8 − 3 = [5]. / 94 − 38 = [56] cm.",
   "15088b5c1f": "*Convert* first. / 40 mm is 4 cm. / 1 m is 100 cm. | 7 − 4 = 3 cm, / not 3 mm: [false]. / 100 − 60 = 40: [true].",
-  "fefa3609b8": "*How much longer* / means the difference. / I subtract. | 74 − 38 = [36]. / The rope is [36] cm longer."
+  "fefa3609b8": "*How much longer* / means the difference. / I subtract. | 74 − 38 = [36]. / The rope is [36] cm longer.",
+  "af99cd33ca": "10 mm = 1 cm. | 9 cm − [20] mm / = [7] cm"
  }
 }

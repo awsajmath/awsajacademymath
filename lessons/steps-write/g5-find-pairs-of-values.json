@@ -461,36 +461,22 @@
   "fill": ["9", "6", "3", "0"]
  },
  "youdo-6": {
-  "goal": "We find: every pair of pens and pencils that costs QR 7.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "1 pen: QR 2. 7 − 2 = 5. Sara buys 5 pencils.",
-   "2 pens: QR 4. 7 − 4 = 3. Sara buys 3 pencils.",
-   "3 pens: QR 6. Find the money that is left.",
-   "So 7 − 6 = 1. The pencils are 5, 3 and 1 for 1, 2 and 3 pens."
+   "Pairs that add to 10: 0 and 10, 1 and 9, 2 and 8, 3 and 7.",
+   "2 × 8 = 16 is too small. 3 × 7 = 21 works.",
+   "4 × 6 = 24 and 5 × 5 = 25 work.",
+   "So a can be 3, 4, 5, 6 or 7."
   ],
-  "why": "Pens and pencils together cost QR 7. 4 pens cost QR 8. That is too much.",
+  "why": "Both rules must be true.",
   "say": [
-   "1 pen and 5 pencils.",
-   "2 pens and 3 pencils.",
-   "3 pens and 1 pencil."
+   "List the pairs in order.",
+   "Then multiply.",
+   "a = 3,",
+   "b = 7 a = 4,"
   ],
-  "answer": "1 pen and 5 pencils, 2 pens and 3 pencils, or 3 pens and 1 pencil.",
-  "pic": {
-   "fp": "1pykwq6",
-   "make": [
-    ["Take 7 notes of QR 1. This is Sara's money.", {"k": "money", "items": ["QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1"]}],
-    ["Buy 1 pen: pay 2 notes. Each note that is left buys 1 pencil. How many pencils?", {"k": "money", "items": ["QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1"], "x": 2}],
-    ["Start again with QR 7. Buy 2 pens: pay 4 notes. Then try 3 pens.", [{"k": "own", "marks": [], "h": 130}, {"k": "money", "items": ["QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1"], "x": 4}]]
-   ],
-   "see": [
-    ["Read the story two times. Look at the table: 1, 2 or 3 pens. Sara has QR 7.", [{"k": "own", "marks": [], "h": 170}, {"k": "money", "items": ["QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1"]}]],
-    ["1 pen is QR 2. The other money is for pencils. Each pencil is QR 1.", [{"k": "own", "marks": [["path", "M175.2,7 H247.2 V129 H175.2 Z", "y"], ["t", 211.2, 100, "?", "r", 32]], "h": 150}, {"k": "bar", "rows": [{"parts": [[2, "pen QR 2"], [5, "pencils ?", "g"]], "top": "QR 7"}]}]],
-    ["2 pens are QR 4. How much money is for pencils now?", [{"k": "own", "marks": [["path", "M253.2,7 H325.2 V129 H253.2 Z", "y"], ["t", 211.2, 100, "?", "r", 32], ["t", 289.2, 100, "?", "r", 32]], "h": 150}, {"k": "bar", "rows": [{"parts": [[2, "pen QR 2"], [2, "pen QR 2"], [3, "pencils ?", "g"]], "top": "QR 7"}]}]],
-    ["3 pens are QR 6. How much money is for pencils now?", [{"k": "own", "marks": [["path", "M331.2,7 H403.2 V129 H331.2 Z", "y"], ["t", 211.2, 100, "?", "r", 32], ["t", 289.2, 100, "?", "r", 32], ["t", 367.2, 100, "?", "r", 32]], "h": 150}, {"k": "bar", "rows": [{"parts": [[2, "pen QR 2"], [2, "pen QR 2"], [2, "pen QR 2"], [1, "?", "g"]], "top": "QR 7"}]}]],
-    ["So write the pencils under every number of pens. Check: the total is QR 7.", {"k": "own", "marks": [["t", 211.2, 100, "?", "r", 32], ["t", 289.2, 100, "?", "r", 32], ["t", 367.2, 100, "?", "r", 32]]}]
-   ]
-  },
-  "fill": ["5", "3", "1"]
+  "answer": "A = 3, b = 7 a = 4, b = 6 · a = 5, b = 5 a = 6, b = 4 · a = 7, b = 3. 5 pairs. 2 and 8 make only 16.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["a = 3, b = 7 a = ?, b = ?"]}]], "write": [{"k": "eq", "rows": ["a = 3, b = 7 a = ?, b = ?"]}, {"k": "eq", "rows": ["a = 3, b = 7 a = ?, b = ?"]}, {"k": "eq", "rows": ["a = 3, b = 7 a = 4, b = 6"]}, {"k": "eq", "rows": ["a = 3, b = 7 a = 4, b = 6", "a = 5, b = 5 a = 6, b = 4", "a = 7, b = 3"]}]}
  },
  "exit-0": {
   "goal": "We find: every pair for a + b = 8.",
@@ -527,5 +513,22 @@
   ],
   "answer": "1 × 24, 2 × 12 and 3 × 8 (4 × 6 works too).",
   "keep": [{"k": "gk", "p": [["eq", "ab = 24", 46], ["eq", "a × b = 24", 46]]}, [{"k": "arr", "r": 1, "c": 24, "as": "sq"}, {"k": "gk", "p": [["eq", "1 × 24 = 24", 38]]}], [{"k": "arr", "r": 2, "c": 12, "as": "sq"}, {"k": "gk", "p": [["eq", "2 × [?] = 24", 38]]}], [{"k": "arr", "r": 3, "c": 8, "as": "sq"}, {"k": "gk", "p": [["eq", "3 × [?] = 24", 38]]}], {"k": "gk", "p": [["eq", "{b:1 × 24}", 42], ["eq", "{b:2 × 12}", 42], ["eq", "{b:3 × 8}", 42]]}]
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Use + with a and b.",
+   "2 + 6 = 8.",
+   "Write the letters: a + b.",
+   "So a + b = 8 is true."
+  ],
+  "why": "Letters stand for numbers.",
+  "say": [
+   "Put in 2 and 6.",
+   "Then add, subtract, multiply or divide.",
+   "a + b = 8"
+  ],
+  "answer": "A + b = 8 · ab = 12 · b − a = 4. Check: put 2 for a and 6 for b. Is it true?",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["a + b = 8", "ab = 12", "b − a = 4"]}]}
  }
 }

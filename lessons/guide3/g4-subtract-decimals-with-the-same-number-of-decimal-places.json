@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is 5.86 − 3.42?",
+   "say": "The top tenths must be fewer than the bottom tenths.",
+   "ask": "Which tenths digit must be bigger?",
    "look_for": {
-    "right": "5.62 − 3.25 = 2.37 km. 5.62 + 3.25 = 8.87 km.",
-    "mistake": "Forgets to write the decimal point."
+    "right": "6.2 − 3.8 = 2.4 · 8.3 − 2.6 = 5.7. Also 6.3 − 2.8 = 3.5 and 8.2 − 3.6 = 4.6.",
+    "mistake": "Takes the small tenths from the big tenths."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 5.86 − 3.42?",
    "look_for": {
-    "right": "1: 2.44 · 2: 5.4 · 3: 0.3 · 4: 3.57 · 5: 8.39 · 6: 5.62 − 3.25 = 2.37 km. 5.62 + 3.25 = 8.87 km.",
+    "right": "1: 2.44 · 2: 5.4 · 3: 0.3 · 4: 3.57 · 5: 8.39 · 6: 6.2 − 3.8 = 2.4 · 8.3 − 2.6 = 5.7. Also 6.3 − 2.8 = 3.5 and 8.2 − 3.6 = 4.6.",
     "mistake": "Forgets to write the decimal point."
    }
   },
@@ -206,6 +206,15 @@
    "look_for": {
     "right": "No. 3.7",
     "mistake": "Says Yes: takes 4 from 7."
+   }
+  },
+  {
+   "n": 24,
+   "say": "7 − 2 = 5, but the answer has 4 ones.",
+   "ask": "Is there an exchange in the tenths?",
+   "look_for": {
+    "right": "7.15 − 2.45 = 4.70 · 7.25 − 2.55 = 4.70 · 7.65 − 2.95 = 4.70. The second digit is 3 more. There are 7 ways.",
+    "mistake": "Makes the first digit bigger, so there is no exchange."
    }
   }
  ]

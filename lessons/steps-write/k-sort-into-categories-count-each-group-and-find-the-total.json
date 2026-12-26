@@ -536,5 +536,40 @@
   ],
   "answer": "Circle the apple in the balls hoop.",
   "pic": {"fp": "1lilzzz", "make": [["Make 2 hoops of real things like this.", {"k": "own", "crop": [0, 0, 456, 215]}], ["Pick up this one. Is it a ball?", {"k": "own", "crop": [0, 0, 456, 215], "marks": [["ring", 271, 56, 44, 46], ["t", 293, 115, "?", "b", 30]]}], ["Yes. It is a ball. It stays.", {"k": "own", "crop": [0, 0, 456, 215], "marks": [["ring", 271, 56, 44, 46], ["t", 293, 115, "ball", "k", 24]]}], ["Pick up the others here. Is each one a ball?", {"k": "own", "crop": [0, 0, 456, 215], "marks": [["ring", 323, 56, 44, 46], ["ring", 375, 56, 44, 46], ["ring", 323, 108, 44, 46], ["t", 345, 198, "?", "b", 30]]}]], "see": [["Read the name on each hoop.", {"k": "own", "crop": [0, 0, 456, 215], "marks": [["ring", 76, 2, 70, 35], ["ring", 306, 2, 78, 35]]}], ["Look in this hoop. Is each one a cat?", {"k": "own", "crop": [0, 0, 456, 215], "marks": [["path", "M8,105 a103,73 0 1,0 206,0 a103,73 0 1,0 -206,0", "y"], ["t", 111, 198, "?", "b", 30]]}], ["Yes. Each one is a cat.", {"k": "own", "crop": [0, 0, 456, 215], "marks": [["path", "M8,105 a103,73 0 1,0 206,0 a103,73 0 1,0 -206,0", "y"], ["t", 111, 198, "yes", "k", 26]]}], ["Look in this hoop. Is each one a ball?", {"k": "own", "crop": [0, 0, 456, 215], "marks": [["path", "M242,105 a103,73 0 1,0 206,0 a103,73 0 1,0 -206,0", "y"], ["t", 111, 198, "yes", "k", 26], ["t", 345, 198, "?", "b", 30]]}], ["So circle the one that is not a ball.", {"k": "own"}]], "first": true, "write": [{"k": "own", "crop": [0, 0, 456, 215], "marks": [["path", "M242,105 a103,73 0 1,0 206,0 a103,73 0 1,0 -206,0", "y"]]}, {"k": "own", "crop": [0, 0, 456, 215], "marks": [["path", "M242,105 a103,73 0 1,0 206,0 a103,73 0 1,0 -206,0", "y"], ["t", 345, 198, "?", "b", 30]]}, {"k": "own", "crop": [0, 0, 456, 215], "marks": [["path", "M242,105 a103,73 0 1,0 206,0 a103,73 0 1,0 -206,0", "y"], ["t", 345, 198, "?", "b", 30]]}, {"k": "own", "crop": [0, 0, 456, 215], "marks": [["ring", 323, 56, 44, 46, "b"]]}]}
+ },
+ "youdo-10": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 5 apples.",
+   "Draw balls. Count on: 6, 7, 8.",
+   "That is 3 balls.",
+   "So 5 apples and 3 balls is a total of 8."
+  ],
+  "why": "The 2 groups together make the total.",
+  "say": [
+   "Draw the apples.",
+   "Draw balls until there are 8.",
+   "apples 5 · balls 3 · total 8"
+  ],
+  "answer": "Apples 5 · balls 3 · total 8. Any 2 numbers that make 8, like 4 and 4.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["apples 5 · balls ? · total 8"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["apples 5 · balls ? · total 8"]}], [{"k": "own"}, {"k": "eq", "rows": ["apples 5 · balls ? · total 8"]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M140 53L146 33.5", "k"], ["paint", "M140 52.4C167 36.5 180.5 77 158 99.5Q149 107 140 101Q131 107 122 99.5C99.5 77 113 36.5 140 52.4z", "r"], ["path", "M230 53L236 33.5", "k"], ["paint", "M230 52.4C257 36.5 270.5 77 248 99.5Q239 107 230 101Q221 107 212 99.5C189.5 77 203 36.5 230 52.4z", "r"], ["path", "M320 53L326 33.5", "k"], ["paint", "M320 52.4C347 36.5 360.5 77 338 99.5Q329 107 320 101Q311 107 302 99.5C279.5 77 293 36.5 320 52.4z", "r"], ["path", "M410 53L416 33.5", "k"], ["paint", "M410 52.4C437 36.5 450.5 77 428 99.5Q419 107 410 101Q401 107 392 99.5C369.5 77 383 36.5 410 52.4z", "r"], ["path", "M500 53L506 33.5", "k"], ["paint", "M500 52.4C527 36.5 540.5 77 518 99.5Q509 107 500 101Q491 107 482 99.5C459.5 77 473 36.5 500 52.4z", "r"], ["paint", "M106 176a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "b"], ["path", "M110 176Q140 152.2 170 176", "k"], ["paint", "M196 176a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "b"], ["path", "M200 176Q230 152.2 260 176", "k"], ["paint", "M286 176a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "b"], ["path", "M290 176Q320 152.2 350 176", "k"]]}, {"k": "eq", "rows": ["apples 5 · balls 3 · total 8"]}]]}
+ },
+ "youdo-11": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Sort by kind: cars and balls.",
+   "Count: 5 cars and 4 balls. The total is 9.",
+   "Sort by color: 6 red and 3 blue.",
+   "So the total is 9 both times."
+  ],
+  "why": "A new way to sort does not change the total.",
+  "say": [
+   "Sort by kind first.",
+   "Then sort by color.",
+   "Group 1: 5 · Group 2:",
+   "4 · Total: 9"
+  ],
+  "answer": "Group 1: 5 · Group 2: 4 · Total: 9 · Group 1: 6 · Group 2: 3 · Total: 9. Cars 5, balls 4. Or red 6, blue 3.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Group 1: ? · Group 2: ? · Total: ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Group 1: ? · Group 2: ? · Total: ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["Group 1: 5 · Group 2: 4 · Total: 9", "Group 1: 6 · Group 2: 3 · Total: 9"]}]]}
  }
 }

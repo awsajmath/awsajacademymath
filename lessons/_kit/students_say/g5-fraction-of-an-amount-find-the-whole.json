@@ -27,6 +27,8 @@
   "d220381030": "I find one part, / then the *parts I need*. | 1 third of 60 = 20: [true]. / 2 fifths of 40 = [16]. / 20 is [false].",
   "1b37e4af63": "20 is *4 parts*. / I find one part first. | 20 ÷ 4 = [5]. / [5] × [5] = [25]. / The whole is [25].",
   "c0c3b86300": "50 is 5 *tens*. / 5 × 5 tens = [25] tens. | [25] tens = [250]. / 50 × 5 = [250].",
-  "0f464d7510": "75 is *5 parts*. / I find one part first. | 75 ÷ 5 = [15]. / [15] × 8 = [120]. / The whole is [120]."
+  "0f464d7510": "75 is *5 parts*. / I find one part first. | 75 ÷ 5 = [15]. / [15] × 8 = [120]. / The whole is [120].",
+  "1296387750": "2 parts are 10. / Find 1 part. | [2/3] of [15] = 10",
+  "e9e38af7d0": "He has 2 fifths left. | left: QR [12] start: QR [30]"
  }
 }

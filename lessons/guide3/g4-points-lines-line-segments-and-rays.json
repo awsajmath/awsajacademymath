@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "Which one is the line in problem 1?",
+   "say": "A line has 2 arrows. A ray has 1.",
+   "ask": "Where does each one stop?",
    "look_for": {
-    "right": "3 rays",
-    "mistake": "Circles the ray in problem 1: does not check for an arrow at both ends."
+    "right": "Line AB · ray BC · line segment AC. Arrows: line 2, ray 1, line segment 0.",
+    "mistake": "Draws an arrow on the line segment."
    }
   },
   {
@@ -186,7 +186,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "Which one is the line in problem 1?",
    "look_for": {
-    "right": "1: B · 2: line (line EF) · 3: A straight segment from E to F, no arrows · 4: line segment GH (or HG) · 5: A line through J and K with an arrow at each end · 6: 3 rays",
+    "right": "1: B · 2: line (line EF) · 3: A straight segment from E to F, no arrows · 4: line segment GH (or HG) · 5: A line through J and K with an arrow at each end · 6: Line AB · ray BC · line segment AC. Arrows: line 2, ray 1, line segment 0.",
     "mistake": "Circles the ray in problem 1: does not check for an arrow at both ends."
    }
   },
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "Ray MN (arrow past N); line segment NP (no arrows)",
     "mistake": "Puts an arrow on the line segment NP."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Start at a point. Go one way forever.",
+   "ask": "Which 2 ways can you go from Q?",
+   "look_for": {
+    "right": "Ray PQ · ray QR · ray QP. Also ray RQ. Ray PQ and ray PR are the same ray.",
+    "mistake": "Writes ray PQ and ray PR as 2 different rays."
    }
   }
  ]

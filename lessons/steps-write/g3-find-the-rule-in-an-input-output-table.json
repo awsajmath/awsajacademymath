@@ -296,22 +296,22 @@
   "answer": "The missing inputs are 4 and 11."
  },
  "youdo-12": {
-  "goal": "We find: the eggs in 4 boxes and 5 boxes, and the rule.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "1 box has 6 eggs.",
-   "First pair: 1 goes in, 6 comes out.",
-   "Adding the same number does not fit every pair. Try ×: 1 times what makes 6?",
-   "Check the other pairs: 2 and 12. The same rule must work for every pair.",
-   "Then use the same rule on 4 and 5.",
-   "So the rule is multiply by 6. 4 × 6 = 24 eggs. 5 × 6 = 30 eggs."
+   "Pick an input: 4.",
+   "4 × 6 = 24.",
+   "The rule is multiply by 6.",
+   "So In 4 with multiply by 6 makes Out 24."
   ],
-  "why": "A rule makes the same change for every pair.",
+  "why": "The rule changes the input into the output.",
   "say": [
-   "1 box has 6 eggs.",
-   "Check every pair.",
-   "The rule is multiply by 6."
+   "A rule can add,",
+   "subtract, multiply or divide.",
+   "In 4 → Rule:",
+   "multiply by 6 → Out 24"
   ],
-  "answer": "The missing numbers are 24 and 30. The rule is multiply by 6."
+  "answer": "In 4 → Rule: multiply by 6 → Out 24 · In 20 → Rule: add 4 → Out 24 · In 30 → Rule: subtract 6 → Out 24. Check: use the rule on the input. It must make 24.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["In 4 → Rule: ? → Out 24"]}]], "write": [{"k": "eq", "rows": ["In 4 → Rule: ? → Out 24"]}, {"k": "eq", "rows": ["In 4 → Rule: ? → Out 24"]}, {"k": "eq", "rows": ["In 4 → Rule: multiply by 6 → Out 24"]}, {"k": "eq", "rows": ["In 4 → Rule: multiply by 6 → Out 24", "In 20 → Rule: add 4 → Out 24", "In 30 → Rule: subtract 6 → Out 24"]}]}
  },
  "youdo-2": {
   "goal": "We find: the rule and the output for 7.",
@@ -387,22 +387,22 @@
   "answer": "The missing inputs are 7 and 14."
  },
  "youdo-7": {
-  "goal": "We find: the cost of 4 books and 5 books, and the rule.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "1 book costs QR 3.",
-   "First pair: 1 goes in, 3 comes out.",
-   "Adding the same number does not fit every pair. Try ×: 1 times what makes 3?",
-   "Check the other pairs: 2 and 6. The same rule must work for every pair.",
-   "Then use the same rule on 4 and 5.",
-   "So the rule is multiply by 3. 4 books cost QR 12. 5 books cost QR 15."
+   "3 + 9 = 12, so the rule can be add 9.",
+   "3 × 4 = 12, so the rule can be multiply by 4.",
+   "Use add 9: 5 + 9 = 14.",
+   "So use multiply by 4 too: 5 × 4 = 20."
   ],
-  "why": "A rule makes the same change for every pair.",
+  "why": "We need more pairs to be sure of the rule.",
   "say": [
-   "1 book costs QR 3.",
-   "Check every pair.",
-   "The rule is multiply by 3."
+   "1 pair",
+   "can fit more than 1 rule.",
+   "Rule: multiply by 4 In 3 → Out",
+   "12 In 5 → Out 20"
   ],
-  "answer": "The missing costs are QR 12 and QR 15. The rule is multiply by 3."
+  "answer": "Rule: multiply by 4 In 3 → Out 12 In 5 → Out 20 · Rule: add 9 In 3 → Out 12 In 5 → Out 14. The 2 rules give different outputs for 5.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Rule: ? In 3 → Out 12 In 5 → Out ?"]}]], "write": [{"k": "eq", "rows": ["Rule: ? In 3 → Out 12 In 5 → Out ?"]}, {"k": "eq", "rows": ["Rule: multiply by 4 In 3 → Out 12 In 5 → Out ?"]}, {"k": "eq", "rows": ["Rule: multiply by 4 In 3 → Out 12 In 5 → Out ?"]}, {"k": "eq", "rows": ["Rule: multiply by 4 In 3 → Out 12 In 5 → Out 20", "Rule: add 9 In 3 → Out 12 In 5 → Out 14"]}]}
  },
  "youdo-8": {
   "goal": "We find: the rule and the output for 5.",

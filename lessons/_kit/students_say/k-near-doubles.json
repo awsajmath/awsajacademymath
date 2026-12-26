@@ -27,6 +27,8 @@
   "a3c980972e": "*Double 7* / and 1 more. | 7 + 7 = [14]. / 1 more is [15]. / It is [true].",
   "0a8290f0f3": "A *near double* has / 2 numbers 1 apart. | 5 and 6 are 1 apart. / I circle [5 + 6].",
   "f72404d4e5": "8 + 9 is / *double 8* / and 1 more. | Double 8 is 16. / 8 + 9 = [17], not 16. / It is [false].",
-  "996d9185b1": "2 + 3 is / *double 2* / and 1 more. | 2 + 2 = [4]. / 1 more: 2 + 3 = [5]."
+  "996d9185b1": "2 + 3 is / *double 2* / and 1 more. | 2 + 2 = [4]. / 1 more: 2 + 3 = [5].",
+  "1888f197f0": "Pick a *double*. / Then make 1 number 1 more. | [4] + [4] / = [8] · [4] + [5] = [9]",
+  "3c53bc6d1b": "Find 2 cards that are 1 apart. | [3] + [4] = [7]"
  }
 }

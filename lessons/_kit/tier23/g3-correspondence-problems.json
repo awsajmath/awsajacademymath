@@ -27,6 +27,8 @@
   "eece50fc09": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "ec70c177de": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "66bbdc208a": "Smaller: 1 cup with 4 juices first (4 drinks). Then 2 cups.",
-  "c7a0d44503": "Smaller: 1 cup with 4 juices first (4 drinks). Then 2 cups."
+  "c7a0d44503": "Smaller: 1 cup with 4 juices first (4 drinks). Then 2 cups.",
+  "33bec2f702": "Give the first number. The student finds the rest, then tries a different first number.",
+  "211bc5082d": "Do 1 way together. Then the student makes a different one."
  }
 }

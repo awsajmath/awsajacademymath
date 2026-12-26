@@ -265,37 +265,20 @@
   "makePics": [-1, {"k": "arr", "r": 1, "c": 25}, -1, [{"k": "arr", "r": 1, "c": 25}, {"k": "arr", "r": 5, "c": 5}], [{"k": "arr", "r": 1, "c": 25}, {"k": "arr", "r": 5, "c": 5}, {"k": "eq", "rows": ["factors: ?"]}]]
  },
  "youdo-6": {
-  "goal": "We find: Talal's prime number from the clues.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "3 less than a multiple of 10: 17, 27 or 37.",
-   "27 = 3 × 9. It is not prime.",
-   "17 = 16 + 1. 16 is not a multiple of 6. No.",
-   "Test the last number: 36 is a multiple of 6.",
-   "So 36 + 1 = 37 and 40 − 3 = 37. Talal's number is 37."
+   "Try the prime number 7.",
+   "30 − 7 = 23.",
+   "The factors of 23 are 1 and 23. It is prime.",
+   "So 7 + 23 = 30."
   ],
-  "why": "37 is prime, and it fits every clue.",
+  "why": "Both numbers have only 2 factors.",
   "say": [
-   "I use each clue.",
-   "36 + 1 = 37.",
-   "40 − 3 = 37."
+   "A prime number has exactly 2 factors.",
+   "7 + 23 = 30"
   ],
-  "answer": "Talal's number is 37.",
-  "pic": {
-   "fp": "1yu764h",
-   "make": [
-    ["Stand on 20, 30 and 40. Step back 3 each time. You land on 17, 27 and 37.", {"k": "line", "lo": 10, "hi": 40, "step": 1, "lab": 10, "jumps": [[20, 17, "− 3"], [30, 27, "− 3"], [40, 37, "− 3"]], "pts": [[17, null], [27, null], [37, null]]}],
-    ["Test 27 with counters. 3 rows of 9 work. 27 is not prime. Put it away.", {"k": "arr", "r": 3, "c": 9}],
-    ["Take 1 away from 17: 16. Try to make rows of 6. There are gaps.", {"k": "arr", "r": 3, "c": 6, "on": 16}],
-    ["Take 1 away from 37: 36. Try to make rows of 6. Are there gaps?", {"k": "arr", "r": 6, "c": 6}]
-   ],
-   "see": [
-    ["Shade the prime numbers between 10 and 39.", {"k": "sq100", "nums": true, "upto": 40, "shade": [11, 13, 17, 19, 23, 29, 31, 37]}],
-    ["Ring the numbers that are 1 more than a multiple of 6: 12 + 1, 18 + 1, 24 + 1 ...", {"k": "sq100", "nums": true, "upto": 40, "shade": [11, 13, 17, 19, 23, 29, 31, 37], "ring": [13, 19, 25, 31, 37]}],
-    ["13, 19, 31 and 37 pass both tests. Add 3 to each one.", {"k": "tab", "rows": [["number", "13", "19", "31", "37"], ["+ 3", "16", "22", "34", "40"]], "first": true}],
-    ["So find the number where + 3 makes a multiple of 10. Write Talal's number.", [{"k": "tab", "rows": [["number", "13", "19", "31", "37"], ["+ 3", "16", "22", "34", "40"]], "first": true}, {"k": "eq", "rows": ["Talal's number = ?"]}]]
-   ]
-  },
-  "fill": ["37"]
+  "answer": "7 + 23 = 30 · 11 + 19 = 30 · 13 + 17 = 30. These are the only 3 ways. 1 and 29 does not work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["7 + ? = 30"]}]], "write": [{"k": "eq", "rows": ["7 + ? = 30"]}, {"k": "eq", "rows": ["7 + 23 = 30"]}, {"k": "eq", "rows": ["7 + 23 = 30"]}, {"k": "eq", "rows": ["7 + 23 = 30", "11 + 19 = 30", "13 + 17 = 30"]}]}
  },
  "exit-0": {
   "goal": "We find: the factors of 15. We decide: is 15 prime?",
@@ -449,35 +432,21 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: Khadija's prime number from the clues.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Factors of 48: 1, 2, 3, 4, 6, 8, 12, 16, 24, 48.",
-   "Take away 1 from each: 0, 1, 2, 3, 5, 7, 11, 15, 23, 47.",
-   "1 more than a multiple of 11: 12, 23, 34, 45.",
-   "Find the number in both lists. Check that it is prime.",
-   "So 24 − 1 = 23 and 22 + 1 = 23. Khadija's number is 23."
+   "Try 1 and 3. That makes 13.",
+   "2, 3 and 5 do not divide 13.",
+   "The factors of 13 are 1 and 13.",
+   "So 13 is prime."
   ],
-  "why": "23 is prime, and it fits both clues.",
+  "why": "A prime number has exactly 2 factors.",
   "say": [
-   "I use each clue.",
-   "22 + 1 = 23.",
-   "24 − 1 = 23."
+   "Check if 3",
+   "or 5 is a factor.",
+   "13"
   ],
-  "answer": "Khadija's number is 23.",
-  "pic": {
-   "fp": "eh1os8",
-   "make": [
-    ["Make equal rows with 48 counters. 6 rows of 8 work. 6 and 8 are factors of 48.", {"k": "arr", "r": 6, "c": 8}],
-    ["Find every way. Write each factor of 48 on a card.", {"k": "cards", "items": ["1", "2", "3", "4", "6", "8", "12", "16", "24", "48"], "w": 5}],
-    ["Khadija's number is 1 less than a factor. Take 1 away from each card.", {"k": "cards", "items": [["0", "1 − 1"], ["1", "2 − 1"], ["2", "3 − 1"], ["3", "4 − 1"], ["5", "6 − 1"], ["7", "8 − 1"], ["11", "12 − 1"], ["15", "16 − 1"], ["23", "24 − 1"], ["47", "48 − 1"]], "w": 5}]
-   ],
-   "see": [
-    ["List the factors of 48 in pairs.", {"k": "tab", "head": ["pairs that make 48"], "rows": [["1 × 48"], ["2 × 24"], ["3 × 16"], ["4 × 12"], ["6 × 8"]]}],
-    ["Write 1 less than each factor. Khadija's number is in this row.", {"k": "tab", "rows": [["factor", "1", "2", "3", "4", "6", "8", "12", "16", "24", "48"], ["1 less", "0", "1", "2", "3", "5", "7", "11", "15", "23", "47"]], "first": true, "hr": [1]}],
-    ["Mark 1 more than each multiple of 11: 11 + 1, 22 + 1, 33 + 1, 44 + 1.", {"k": "line", "lo": 0, "hi": 55, "step": 1, "lab": 11, "pts": [[12, "12"], [23, "23"], [34, "34"], [45, "45"]]}],
-    ["So find the prime number that is in both pictures. Write it.", [{"k": "tab", "rows": [["factor", "1", "2", "3", "4", "6", "8", "12", "16", "24", "48"], ["1 less", "0", "1", "2", "3", "5", "7", "11", "15", "23", "47"]], "first": true, "hr": [1]}, {"k": "line", "lo": 0, "hi": 55, "step": 1, "lab": 11, "pts": [[12, "12"], [23, "23"], [34, "34"], [45, "45"]]}]]
-   ]
-  }
+  "answer": "13 · 37 · 53. Also 17, 31, 71 and 73.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["13", "37", "53"]}]]}
  },
  "exit-1": {
   "goal": "We decide: which number is the only even prime?",

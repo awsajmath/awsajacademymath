@@ -23,6 +23,8 @@
   "d6bddcd738": "Divide by 100: / every digit moves / *2 places right*. | 7 ÷ 100 = 0.07 is [true]. / 45 ÷ 100 = 4.5 is [false]. / 60 ÷ 100 = 0.6 is [true].",
   "db9b0a6914": "First add. / 100 dh is QR 1, / so I *divide by 100*. | 23 + 35 = [58] dh. / [58] ÷ 100 = QR [0.58].",
   "dfb3ad54fc": "*Every digit* moves, / not only the 8. | 48 ÷ 100 = [0.48]. / Ahmed is [not right]. / I circle [No].",
-  "ef8cd9ad96": "÷ 100: 2 places *right*. / Go back: 2 places *left*. | 32 ÷ 100 = [0.32]. / [70] ÷ 100 = 0.7."
+  "ef8cd9ad96": "÷ 100: 2 places *right*. / Go back: 2 places *left*. | 32 ÷ 100 = [0.32]. / [70] ÷ 100 = 0.7.",
+  "7cf8e1c2db": "The tens digit becomes the tenths digit. | [52] ÷ 100 = [0.52]",
+  "dcf24081a5": "100 dh = QR 1, / so *divide by 100*. | [50] + [25] / = [75] dh [75] ÷ 100 / = QR [0.75]"
  }
 }

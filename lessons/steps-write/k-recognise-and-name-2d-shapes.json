@@ -417,38 +417,22 @@
   "fill": ["3"]
  },
  "youdo-7": {
-  "goal": "We decide: is Laith right that the turned shape is not a square?",
+  "goal": "We find: one that works.",
   "steps": [
-   "Trace each side once.",
-   "Check the sides. They are all the same length.",
-   "Turning does not change the sides or the corners.",
-   "So it has 4 equal sides. It is a square. Circle False."
+   "Draw a square for a house. Put a triangle on top.",
+   "Draw a rectangle door and a rectangle window.",
+   "Draw a circle for the sun.",
+   "So there is 1 triangle, 1 square, 2 rectangles and 1 circle."
   ],
-  "why": "Turning a shape does not change its name.",
+  "why": "We name a shape by its sides.",
   "say": [
-   "Turning does not change the name.",
-   "4 sides, all the same.",
-   "It is a square."
+   "Draw a house or a car.",
+   "Use shapes.",
+   "triangles 1 · squares 1",
+   "· rectangles 2 · circles 1"
   ],
-  "answer": "False. It is a square. It has 4 sides, all the same.",
-  "pic": {
-   "fp": "109cvv",
-   "make": [
-    ["Take a paper copy of the shape. Put a stick on each side.", {"k": "own", "crop": [-4, -4, 174, 174], "marks": [["line", 83, 18, 148, 83, "r"], ["line", 148, 83, 83, 148, "r"], ["line", 83, 148, 18, 83, "r"], ["line", 18, 83, 83, 18, "r"]]}],
-    ["Count the sticks. What is the last number?", {"k": "own", "crop": [-4, -4, 174, 174], "marks": [["line", 83, 18, 148, 83, "r"], ["line", 148, 83, 83, 148, "r"], ["line", 83, 148, 18, 83, "r"], ["line", 18, 83, 83, 18, "r"], ["t", 127.5208152801713, 38.479184719828694, "1", "k", 30], ["t", 127.5208152801713, 127.5208152801713, "2", "k", 30], ["t", 38.479184719828694, 127.5208152801713, "3", "k", 30], ["t", 38.479184719828694, 38.479184719828694, "?", "k", 30]]}],
-    ["Put the sticks side by side. Are they the same length?", {"k": "own", "crop": [0, 0, 640, 180], "marks": [["fill", -100, -100, 1000, 900, "w"], ["fill", 150, 20, 260, 18, "r"], ["fill", 150, 60, 260, 18, "r"], ["fill", 150, 100, 260, 18, "r"], ["fill", 150, 140, 260, 18, "r"], ["path", "M150,20 L410,20 L410,38 L150,38 Z", "k"], ["path", "M150,60 L410,60 L410,78 L150,78 Z", "k"], ["path", "M150,100 L410,100 L410,118 L150,118 Z", "k"], ["path", "M150,140 L410,140 L410,158 L150,158 Z", "k"]]}],
-    ["Yes, the same length. Turn the paper. Did a side change?", {"k": "shape", "shapes": [{"p": [[83, -18], [148, -83], [83, -148], [18, -83]], "c": "y", "t": "before"}, {"p": [[0, 0], [91.9, 0], [91.9, 91.9], [0, 91.9]], "c": "y", "t": "after the turn"}]}]
-   ],
-   "see": [
-    ["Read what Laith says. Look at the turned shape.", [{"k": "own", "crop": [-4, -4, 174, 174], "h": 290}, {"k": "gk", "p": [["t", "Laith: It is turned. It is not a square.", "k", 26]]}]],
-    ["Trace each side. What is the last number?", {"k": "own", "crop": [-4, -4, 174, 174], "marks": [["line", 83, 18, 148, 83, "r"], ["line", 148, 83, 83, 148, "r"], ["line", 83, 148, 18, 83, "r"], ["line", 18, 83, 83, 18, "r"], ["t", 127.5208152801713, 38.479184719828694, "1", "k", 30], ["t", 127.5208152801713, 127.5208152801713, "2", "k", 30], ["t", 38.479184719828694, 127.5208152801713, "3", "k", 30], ["t", 38.479184719828694, 38.479184719828694, "?", "k", 30]]}],
-    ["Look at the sides. Are they the same length?", {"k": "own", "crop": [-4, -4, 174, 174], "marks": [["line", 83, 18, 148, 83, "r"], ["line", 148, 83, 83, 148, "r"], ["line", 83, 148, 18, 83, "r"], ["line", 18, 83, 83, 18, "r"]]}],
-    ["Yes. The small marks show equal sides.", {"k": "shape", "shapes": [{"p": [[83, -18], [148, -83], [83, -148], [18, -83]], "c": "y", "ticks": [1, 1, 1, 1]}]}],
-    ["Turn it. Did the sides or corners change?", {"k": "shape", "shapes": [{"p": [[83, -18], [148, -83], [83, -148], [18, -83]], "c": "y", "ticks": [1, 1, 1, 1], "t": "turned"}, {"p": [[0, 0], [91.9, 0], [91.9, 91.9], [0, 91.9]], "c": "y", "ticks": [1, 1, 1, 1], "t": "flat"}]}],
-    ["So circle True or False. Write how many sides.", [{"k": "own", "crop": [-12, -12, 190, 190], "h": 230, "marks": [["t", 129.64213562373095, 36.35786437626905, "1", "k", 30], ["t", 129.64213562373095, 129.64213562373095, "2", "k", 30], ["t", 36.35786437626905, 129.64213562373095, "3", "k", 30], ["t", 27.35786437626905, 30.35786437626905, "?", "k", 30]]}, {"k": "cards", "items": ["True", "False"]}]]
-   ]
-  },
-  "fill": ["4"]
+  "answer": "Triangles 1 · squares 1 · rectangles 2 · circles 1. The numbers must match the picture. One can be 0.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["triangles ? · squares ? · rectangles ? · circles ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["triangles ? · squares ? · rectangles ? · circles ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["triangles ? · squares ? · rectangles ? · circles ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["triangles ? · squares ? · rectangles ? · circles ?"]}], [{"k": "own", "marks": [["paint", "M230 104h128v128h-128z", "y"], ["paint", "M214 104L294 20L374 104z", "r"], ["paint", "M248 158h38v74h-38z", "b"], ["paint", "M304 134h40v26h-40z", "b"], ["paint", "M446 60a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "o"]]}, {"k": "eq", "rows": ["triangles 1 · squares 1 · rectangles 2 · circles 1"]}]]}
  },
  "youdo-8": {
   "goal": "We find: the flat shape on the cube.",
@@ -555,5 +539,23 @@
   ],
   "answer": "The flat shape on the front of the box is a rectangle.",
   "pic": {"fp": "1964pq3", "make": [["Take a box. Touch the flat front.", {"k": "own", "crop": [0, 6, 168, 114], "marks": [["path", "M14,36.6 L121.9,58.1 L121.9,111.4 L14,89.9 Z", "r"]]}], ["Press the front into play dough. Lift the box.", [{"k": "own", "crop": [0, 6, 168, 114], "h": 190, "marks": [["path", "M14,36.6 L121.9,58.1 L121.9,111.4 L14,89.9 Z", "r"]]}, {"k": "shape", "shapes": [{"p": [[-66, -33], [66, -33], [66, 33], [-66, 33]], "c": "y", "t": "print"}]}]], ["Touch the edge of the print. Do you feel corners?", [{"k": "own", "crop": [0, 6, 168, 114], "h": 190}, {"k": "shape", "shapes": [{"p": [[-66, -33], [66, -33], [66, 33], [-66, 33]], "c": "y", "t": "print"}]}]], ["4 corners. Which name fits the print?", [{"k": "shape", "shapes": [{"p": [[-66, -33], [66, -33], [66, 33], [-66, 33]], "c": "y", "t": "print"}]}, {"k": "cards", "items": ["triangle", "rectangle"]}]]], "see": [["Look at the box. Trace the flat front.", {"k": "own", "crop": [0, 6, 168, 114], "marks": [["path", "M14,36.6 L121.9,58.1 L121.9,111.4 L14,89.9 Z", "r"]]}], ["Look at the front. Does it have corners?", [{"k": "own", "crop": [0, 6, 168, 114], "h": 170, "marks": [["path", "M14,36.6 L121.9,58.1 L121.9,111.4 L14,89.9 Z", "r"]]}, {"k": "shape", "shapes": [{"p": [[-66, -33], [66, -33], [66, 33], [-66, 33]], "c": "g", "t": "the front"}]}]], ["It has 4 corners. It has 4 straight sides.", [{"k": "own", "crop": [0, 6, 168, 114], "h": 170, "marks": [["path", "M14,36.6 L121.9,58.1 L121.9,111.4 L14,89.9 Z", "r"]]}, {"k": "shape", "shapes": [{"p": [[-66, -33], [66, -33], [66, 33], [-66, 33]], "c": "g", "t": "4 corners"}]}]], ["So circle the name of the flat shape.", [{"k": "own", "crop": [0, 6, 168, 114], "h": 220, "marks": [["path", "M14,36.6 L121.9,58.1 L121.9,111.4 L14,89.9 Z", "r"]]}, {"k": "cards", "items": ["triangle", "rectangle"]}]]]}
+ },
+ "youdo-10": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Pick 3 dots that are not in a line.",
+   "Join them with 3 straight sides.",
+   "Pick 3 other dots. Make a big triangle.",
+   "So both shapes have 3 sides. Both are triangles."
+  ],
+  "why": "Every shape with 3 straight sides is a triangle.",
+  "say": [
+   "Join 3 dots with straight lines.",
+   "Close the shape.",
+   "Both shapes have 3 sides.",
+   "Both are triangles."
+  ],
+  "answer": "Check: each shape has 3 straight sides.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M66.15 198.62L158.46 198.62L66.15 106.31z", "r"], ["path", "M296.92 244.77L573.85 244.77L435.38 14z", "b"]]}]}
  }
 }

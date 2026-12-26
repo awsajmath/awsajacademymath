@@ -26,6 +26,8 @@
   "9eafcb02c1": "3rd is a *place*. / It is [1] cube. | 3rd is [not] 3 cubes. / It is [false].",
   "2b343371bf": "There are 5 stars. / The 5th is the [last]. | I color the [5th] star. / It is [last]: [Yes].",
   "a2998bf428": "The yellow cube goes. / *Red* is 1st now. | Blue is [3rd]. / I circle [b].",
-  "5cc03f7624": "The number and the word / say the *same place*. | 1st is [first]. / 2nd is [second]. / 3rd is [third]."
+  "5cc03f7624": "The number and the word / say the *same place*. | 1st is [first]. / 2nd is [second]. / 3rd is [third].",
+  "fe6dc008b9": "Start at the front. / Count to find the 2nd. | Box 2 and box [5] are circles. / Draw any other shapes.",
+  "b065b82e14": "Draw 5 dots in a line. / Mark the front. | Ali is [1st]. / Sara is [3rd]."
  }
 }

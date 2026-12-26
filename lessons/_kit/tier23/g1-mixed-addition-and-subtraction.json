@@ -30,6 +30,8 @@
   "45b67e0b30": "Smaller: 14 counters, 7 blue first. Then 34 and 17.",
   "936117b84b": "Smaller: count on from 8: 9, 10. Then from 98.",
   "fc685837cb": "Fewer: do 37 + 2 only. Then 44 − 3.",
-  "1baf70670d": "Fewer: do 37 + 6 only. Then 44 − 7."
+  "1baf70670d": "Fewer: do 37 + 6 only. Then 44 − 7.",
+  "b0dca56e6b": "Give the first number. The student finds the rest, then tries a different first number.",
+  "aee142eb44": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

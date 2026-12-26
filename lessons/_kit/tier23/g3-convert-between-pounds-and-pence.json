@@ -27,6 +27,8 @@
   "518ab54837": "Fewer: check only QR 1 and 20 dh and QR 1 and 2 dh. Convert each to dirhams.",
   "cd5a902596": "Give the first step: QR 3 and 50 dh = 350 dh and QR 3 and 5 dh = 305 dh are written. Student orders.",
   "1c60462f73": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "a9dd6688d7": "Give the first step: QR 3 = 300 dh is written. Student adds 65 dh."
+  "a9dd6688d7": "Give the first step: QR 3 = 300 dh is written. Student adds 65 dh.",
+  "b18b7a5079": "Give the first number. The student finds the rest, then tries a different first number.",
+  "184c9789d2": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

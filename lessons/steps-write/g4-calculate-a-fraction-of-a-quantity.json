@@ -190,36 +190,21 @@
   "answer": "12 students walk."
  },
  "youdo-6": {
-  "goal": "We find: how much money Noor has left.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Draw a bar for QR 60 in 3 equal parts.",
-   "Find 1 part: 60 ÷ 3 = 20.",
-   "Noor spends 2 parts. 1 part is left.",
-   "So Noor has QR 20 left."
+   "Try fourths: 24 ÷ 4 = 6.",
+   "I need 12, and 6 × 2 = 12.",
+   "2 parts of 6 make 12.",
+   "So 2 fourths of 24 = 12."
   ],
-  "why": "Noor spends 2 × 20 = 40 riyals, and 60 − 40 = 20.",
+  "why": "The denominator tells how many equal parts there are.",
   "say": [
-   "1 part: 60 ÷ 3 = 20.",
-   "1 part is left.",
-   "Noor has QR 20 left."
+   "Divide by the denominator.",
+   "Multiply by the numerator.",
+   "1/2 of 24 = 12"
   ],
-  "answer": "Noor has QR 20 left.",
-  "pic": {
-   "fp": "52sv5",
-   "make": [
-    ["Take 6 notes of QR 10. That is all of Noor's money.", {"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10"]}],
-    ["The bottom number is 3. Share the notes into 3 equal groups.", {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "10 + 10", "names": "1/3"}],
-    ["Noor spends 2 groups. Move them away. Count what is left.", {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "10 + 10", "names": ["spent", "spent", "left"], "ring": [2]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle QR 60 and 2/3.", {"k": "story", "nums": ["QR 60", "2/3"], "q": "How much money does Noor have left?"}],
-    ["Draw one bar for all the money. Cut it into 3 equal parts.", {"k": "bar", "rows": [{"n": [3, 20, "", "o"], "top": "QR 60", "shade": 0}]}],
-    ["Share 60 into the 3 parts. Each part is 60 ÷ 3 = 20.", {"k": "bar", "rows": [{"n": [3, 20, "20", "o"], "top": "QR 60", "shade": 0}]}],
-    ["Noor spends 2 parts. Cross them out.", {"k": "bar", "rows": [{"top": "QR 60", "parts": [[20, "20", "o", "x"], [20, "20", "o", "x"], [20, "", "w"]], "under": [[0, 1, "spent"]]}]}],
-    ["So write how much is in the part that is left.", {"k": "bar", "rows": [{"top": "QR 60", "parts": [[20, "20", "o", "x"], [20, "20", "o", "x"], [20, "", "w"]], "under": [[0, 1, "spent"], [2, 2, "?"]]}]}]
-   ]
-  },
-  "fill": ["20"]
+  "answer": "1/2 of 24 = 12 · 2/4 of 24 = 12 · 3/6 of 24 = 12. Also 4 eighths, 6 twelfths and 12 twenty-fourths.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/? of 24 = 12"]}]], "write": [{"k": "eq", "rows": ["?/? of 24 = 12"]}, {"k": "eq", "rows": ["?/2 of 24 = 12"]}, {"k": "eq", "rows": ["?/2 of 24 = 12"]}, {"k": "eq", "rows": ["1/2 of 24 = 12", "2/4 of 24 = 12", "3/6 of 24 = 12"]}]}
  },
  "exit-0": {
   "goal": "We find: 2/5 of 15.",
@@ -483,5 +468,22 @@
    ]
   },
   "fill": ["5"]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "The number must divide by 4: try 16.",
+   "16 ÷ 4 = 4.",
+   "4 × 3 = 12, and 12 is less than 20.",
+   "So 3 fourths of 16 = 12."
+  ],
+  "why": "Fourths need 4 equal parts.",
+  "say": [
+   "Choose a number we",
+   "can divide by 4.",
+   "3/4 of 8 = 6"
+  ],
+  "answer": "3/4 of 8 = 6 · 3/4 of 16 = 12 · 3/4 of 24 = 18. 4, 8, 12, 16, 20 or 24 all work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3/4 of ? = ?"]}]], "write": [{"k": "eq", "rows": ["3/4 of ? = ?"]}, {"k": "eq", "rows": ["3/4 of ? = ?"]}, {"k": "eq", "rows": ["3/4 of ? = ?"]}, {"k": "eq", "rows": ["3/4 of 8 = 6", "3/4 of 16 = 12", "3/4 of 24 = 18"]}]}
  }
 }

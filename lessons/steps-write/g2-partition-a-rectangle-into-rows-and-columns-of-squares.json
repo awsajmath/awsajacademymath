@@ -445,43 +445,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: how many tiles in 3 rows of 5.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Join the marks across. This makes 3 rows.",
-   "Join the marks down. This makes 5 columns.",
-   "Each row has 5 tiles. Add the rows.",
-   "So 5 + 5 + 5 = 15. There are 15 tiles."
+   "Draw 1 row of 8 squares.",
+   "Draw 1 more row of 8 under it.",
+   "8 + 8 = 16.",
+   "So 2 rows of 8 is 16 squares."
   ],
-  "why": "Every row has the same number of tiles, so we add the rows.",
+  "why": "Equal rows add to the total.",
   "say": [
-   "Draw the rows.",
-   "Draw the columns.",
-   "Add the rows."
+   "Every row has the same number",
+   "of squares.",
+   "2 rows of 8"
   ],
-  "answer": "There are 15 tiles: 3 rows of 5.",
-  "pic": {
-   "fp": "1vazgrd",
-   "make": [
-    ["Take square tiles. This is the tray. Look at the small marks.", {"k": "own", "crop": [-50.4, 0, 332.8, 144], "h": 200}],
-    ["Put 5 tiles in the top row.", {"k": "arr", "r": 3, "c": 5, "as": "sq", "on": 5}],
-    ["Put 5 tiles in the next row.", {"k": "arr", "r": 3, "c": 5, "as": "sq", "on": 10}],
-    ["Put 5 tiles in the last row too. Count your tiles row by row.", {"k": "arr", "r": 3, "c": 5, "as": "sq", "on": 10, "side": "3 rows", "top": "5"}]
-   ],
-   "see": [
-    ["Read it two times. Look at the tray. We want 3 rows of 5 tiles.", {"k": "own", "crop": [-30.5, 0, 293.1, 144], "h": 330}],
-    ["Use a ruler. Join the marks across. Draw 2 lines. This makes 3 rows.", {"k": "own", "marks": [["fill", 6, 94, 220, 13, "o"], ["path", "M6,94 H226 v13 H6 Z M14,94 v5 M22,94 v5 M30,94 v5 M38,94 v5 M46,94 v5 M54,94 v5 M62,94 v5 M70,94 v5 M78,94 v5 M86,94 v5 M94,94 v5 M102,94 v5 M110,94 v5 M118,94 v5 M126,94 v5 M134,94 v5 M142,94 v5 M150,94 v5 M158,94 v5 M166,94 v5 M174,94 v5 M182,94 v5 M190,94 v5 M198,94 v5 M206,94 v5 M214,94 v5 M222,94 v5", "o"], ["line", 6, 50, 226, 50, "r"], ["line", 6, 94, 226, 94, "r"]], "crop": [-30.5, 0, 293.1, 144], "h": 330}],
-    ["Now join the marks down. Start in the top row. This makes 5 columns.", {"k": "own", "marks": [["line", 6, 50, 226, 50, "r"], ["line", 6, 94, 226, 94, "r"], ["line", 50, 6, 50, 50, "r"], ["line", 94, 6, 94, 50, "r"], ["line", 138, 6, 138, 50, "r"], ["line", 182, 6, 182, 50, "r"]], "crop": [-30.5, 0, 293.1, 144], "h": 330}],
-    ["Count the tiles in the top row.", {"k": "own", "marks": [["fill", 6, 6, 220, 44, "b"], ["line", 6, 50, 226, 50, "r"], ["line", 6, 94, 226, 94, "r"], ["line", 50, 6, 50, 50, "r"], ["line", 94, 6, 94, 50, "r"], ["line", 138, 6, 138, 50, "r"], ["line", 182, 6, 182, 50, "r"], ["t", 245.1, 28.0, "?", "r", 30]], "crop": [-30.5, 0, 293.1, 144], "h": 330}],
-    ["There are 5 tiles in the top row. Every row has 5 too.", {"k": "own", "marks": [["fill", 6, 6, 220, 44, "b"], ["line", 6, 50, 226, 50, "r"], ["line", 6, 94, 226, 94, "r"], ["line", 50, 6, 50, 50, "r"], ["line", 94, 6, 94, 50, "r"], ["line", 138, 6, 138, 50, "r"], ["line", 182, 6, 182, 50, "r"], ["t", 245.1, 28.0, "5", "b", 30], ["t", 245.1, 72.0, "5", "b", 30], ["t", 245.1, 116.0, "5", "b", 30]], "crop": [-30.5, 0, 293.1, 144], "h": 330}],
-    ["So draw the lines down to the bottom. Add the rows. Write how many tiles.", [{"k": "own", "marks": [["line", 6, 50, 226, 50, "r"], ["line", 6, 94, 226, 94, "r"], ["line", 50, 6, 50, 50, "r"], ["line", 94, 6, 94, 50, "r"], ["line", 138, 6, 138, 50, "r"], ["line", 182, 6, 182, 50, "r"], ["t", 252.6, 28.0, "5", "b", 30], ["t", 252.6, 72.0, "5", "b", 30], ["t", 252.6, 116.0, "5", "b", 30]], "crop": [-48.0, 0, 328.0, 144], "h": 210}, {"k": "eq", "rows": ["5 + 5 + 5 = ?"]}]]
-   ],
-   "write": [
-    {"k": "own", "marks": [["fill", 6, 94, 220, 13, "o"], ["path", "M6,94 H226 v13 H6 Z M14,94 v5 M22,94 v5 M30,94 v5 M38,94 v5 M46,94 v5 M54,94 v5 M62,94 v5 M70,94 v5 M78,94 v5 M86,94 v5 M94,94 v5 M102,94 v5 M110,94 v5 M118,94 v5 M126,94 v5 M134,94 v5 M142,94 v5 M150,94 v5 M158,94 v5 M166,94 v5 M174,94 v5 M182,94 v5 M190,94 v5 M198,94 v5 M206,94 v5 M214,94 v5 M222,94 v5", "o"], ["line", 6, 50, 226, 50, "r"], ["line", 6, 94, 226, 94, "r"]], "crop": [-30.5, 0, 293.1, 144], "h": 330},
-    {"k": "own", "marks": [["line", 6, 50, 226, 50, "r"], ["line", 6, 94, 226, 94, "r"], ["line", 50, 6, 50, 138, "r"], ["line", 94, 6, 94, 138, "r"], ["line", 138, 6, 138, 138, "r"], ["line", 182, 6, 182, 138, "r"]], "crop": [-30.5, 0, 293.1, 144], "h": 330},
-    {"k": "own", "marks": [["fill", 6, 6, 220, 44, "b"], ["line", 6, 50, 226, 50, "r"], ["line", 6, 94, 226, 94, "r"], ["line", 50, 6, 50, 138, "r"], ["line", 94, 6, 94, 138, "r"], ["line", 138, 6, 138, 138, "r"], ["line", 182, 6, 182, 138, "r"], ["t", 245.1, 28.0, "5", "b", 30], ["t", 245.1, 72.0, "5", "b", 30], ["t", 245.1, 116.0, "5", "b", 30]], "crop": [-30.5, 0, 293.1, 144], "h": 330},
-    [{"k": "own", "marks": [["line", 6, 50, 226, 50, "r"], ["line", 6, 94, 226, 94, "r"], ["line", 50, 6, 50, 138, "r"], ["line", 94, 6, 94, 138, "r"], ["line", 138, 6, 138, 138, "r"], ["line", 182, 6, 182, 138, "r"], ["t", 252.6, 28.0, "5", "b", 30], ["t", 252.6, 72.0, "5", "b", 30], ["t", 252.6, 116.0, "5", "b", 30]], "crop": [-48.0, 0, 328.0, 144], "h": 230}, {"k": "gk", "p": [["eq", "5 + 5 + 5 = {b:15}", 36]]}]
-   ]
-  }
+  "answer": "2 rows of 8 · 4 rows of 4. 1 row of 16 or 8 rows of 2 also works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? rows of 8"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? rows of 8"]}], [{"k": "own"}, {"k": "eq", "rows": ["? rows of 8"]}], [{"k": "own"}, {"k": "eq", "rows": ["? rows of 8"]}], [{"k": "own", "marks": [["fill", 45.25, 42.25, 314.0, 78.5, "y"], ["path", "M45.25 42.25h314v78.5h-314z", "r"], ["t", 202.25, 142.3375, "2 rows of 8", "k", 26], ["fill", 437.75, 42.25, 157.0, 157.0, "y"], ["path", "M437.75 42.25h157v157h-157z", "b"], ["t", 516.25, 220.8375, "4 rows of 4", "k", 26]]}, {"k": "eq", "rows": ["2 rows of 8", "4 rows of 4"]}]]}
  },
  "wedo-3": {
   "goal": "We find: how many squares in 4 rows of 2.",
@@ -669,5 +647,22 @@
     ["Join the top and bottom marks. 3 lines make 4 columns.", {"k": "own", "marks": [["line", 6, 56, 206, 56, "r"], ["line", 56, 6, 56, 106, "b"], ["line", 106, 6, 106, 106, "b"], ["line", 156, 6, 156, 106, "b"]], "crop": [0, 0, 250, 112]}],
     ["Count the squares in the top row. How many are there?", {"k": "own", "marks": [["line", 6, 56, 206, 56, "r"], ["line", 56, 6, 56, 106, "b"], ["line", 106, 6, 106, 106, "b"], ["line", 156, 6, 156, 106, "b"], ["t", 31, 31, "1", "k", 26], ["t", 81, 31, "2", "k", 26], ["t", 131, 31, "3", "k", 26], ["t", 181, 31, "?", "k", 26]], "crop": [0, 0, 250, 112]}],
     ["So add the 2 rows. Write how many squares.", [{"k": "own", "marks": [["line", 6, 56, 206, 56, "r"], ["line", 56, 6, 56, 106, "b"], ["line", 106, 6, 106, 106, "b"], ["line", 156, 6, 156, 106, "b"], ["t", 230, 31, "4", "r", 28], ["t", 230, 81, "4", "r", 28]], "crop": [0, 0, 250, 112]}, {"k": "eq", "rows": ["4 + 4 = ?"]}]]]}
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Try 4 squares in each row.",
+   "4 + 4 + 4 = 12.",
+   "12 is more than 8 and less than 16.",
+   "So 3 rows of 4 works."
+  ],
+  "why": "All 3 rows have the same number of squares.",
+  "say": [
+   "Add the 3 rows.",
+   "Then check the total.",
+   "3 rows of 3 is 9 squares."
+  ],
+  "answer": "3 rows of 3 is 9 squares · 3 rows of 4 is 12 squares · 3 rows of 5 is 15 squares. These are the only 3 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 rows of ? is ? squares."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 rows of ? is ? squares."]}], [{"k": "own"}, {"k": "eq", "rows": ["3 rows of ? is ? squares."]}], [{"k": "own"}, {"k": "eq", "rows": ["3 rows of ? is ? squares."]}], [{"k": "own", "marks": [["fill", 6.0, 3.0, 235.5, 235.5, "y"], ["path", "M6 3h235.5v235.5h-235.5z", "r"], ["t", 123.75, 120.75, "3 rows of 3", "k", 26], ["fill", 320.0, 3.0, 314.0, 235.5, "y"], ["path", "M320 3h314v235.5h-314z", "b"], ["t", 477.0, 120.75, "3 rows of 4", "k", 26]]}, {"k": "eq", "rows": ["3 rows of 3 is 9 squares.", "3 rows of 4 is 12 squares.", "3 rows of 5 is 15 squares."]}]]}
  }
 }

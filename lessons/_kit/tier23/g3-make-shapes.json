@@ -25,6 +25,8 @@
   "e4f762e729": "Give the first step: the 3 by 3 box is drawn. Student shades the empty squares.",
   "77169e3fb3": "Partly done: 3 rows of 3 tiles are laid out. Ask, is it a square? Is 9 odd?",
   "b7d63ed475": "Smaller: area of 3 first (a row of 3). Then add 2 more.",
-  "a068a472fe": "Smaller: area of 5 first (a row of 5). Then add a row of 4."
+  "a068a472fe": "Smaller: area of 5 first (a row of 5). Then add a row of 4.",
+  "a2c2d00d9a": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "726617885a": "Do 1 way together. Then the student makes a different one."
  }
 }

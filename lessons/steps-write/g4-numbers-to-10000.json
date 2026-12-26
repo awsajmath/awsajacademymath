@@ -491,24 +491,21 @@
   "fill": ["7,004", "7,004"]
  },
  "youdo-8": {
-  "goal": "We find: how many books are left after 100 more come and 1,000 go.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Read the story two times. Circle 4,250, 100 and 1,000.",
-   "Step 1: draw a Put together bar. The parts are 4,250 and 100. The whole is the ? box.",
-   "Add the parts: 4,250 + 100 = 4,350.",
-   "Step 2: draw a Take away bar. The whole is 4,350. 1,000 go away. The part that is left is the ? box.",
-   "Take away 1,000 from 4,350.",
-   "So 4,350 − 1,000 = 3,350. 3,350 books are left."
+   "Put 3 counters in the thousands.",
+   "Put 2 in the hundreds and 1 in the tens.",
+   "3 + 2 + 1 = 6 counters. There are 0 ones.",
+   "So the number is 3,210."
   ],
-  "why": "Step 1 makes the number we need for Step 2.",
+  "why": "The column tells what each counter is worth.",
   "say": [
-   "Step 1: 4,250 + 100 = 4,350.",
-   "Step 2: 4,350 − 1,000 = 3,350.",
-   "3,350 books are left."
+   "A counter",
+   "is worth more in a bigger place.",
+   "3,210"
   ],
-  "answer": "4,350; 3,350 books",
-  "keep": [1, 2, [{"k": "bar", "rows": [{"parts": [[4250, "4,250", "r"], [478.5, "100", "b"]], "top": "4,350"}]}, {"k": "eq", "rows": ["4,250 + 100 = 4,350"]}], {"k": "bar", "rows": [{"parts": [[1000, "1,000", "g"], [3350, "?", "o", "d"]], "top": "4,350"}]}, [{"k": "bar", "rows": [{"parts": [[1000, "1,000", "g"], [3350, "?", "o", "d"]], "top": "4,350"}]}, {"k": "eq", "rows": ["4,350 − 1,000 = ?"]}], [{"k": "bar", "rows": [{"parts": [[1000, "1,000", "g"], [3350, "3,350", "y"]], "top": "4,350"}]}, {"k": "eq", "rows": ["4,350 − 1,000 = 3,350"]}]],
-  "seePics": [{"k": "gk", "p": ["t", "Find how many books are left after 100 more come and 1,000 go.", "k", 26]}, {"k": "story", "nums": ["4,250", "100", "1,000"], "q": "Find how many books are left after 100 more come and 1,000 go."}, {"k": "bar", "rows": [{"parts": [[4250, "4,250", "r"], [478.5, "100", "b"]], "top": "?"}]}, {"k": "pv", "cols": "Th H T O", "rows": ["4,250"], "hl": ["Th", "H"]}, [{"k": "bar", "rows": [{"parts": [[4250, "4,250", "r"], [478.5, "100", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["4,250 + 100 = ?"]}], {"k": "bar", "rows": [{"parts": [[1000, "1,000", "g"], [3350, "?", "o", "d"]], "top": "Step 1"}]}, [{"k": "bar", "rows": [{"parts": [[1000, "1,000", "g"], [3350, "?", "o", "d"]], "top": "Step 1"}]}, {"k": "eq", "rows": ["_ − 1,000 = ?"]}], [{"k": "bar", "fit": true, "rows": [{"parts": [[4250, "4,250", "r"], [478.5, "100", "b"]], "top": "?"}, {"parts": [[1000, "1,000", "g"], [3350, "?", "o", "d"]], "top": "Step 1"}]}, {"k": "eq", "rows": ["4,250 + 100 = ?", "_ − 1,000 = ?"]}]]
+  "answer": "3,210 · 2,022 · 1,401. Check: the 4 digits add to 6. The thousands cannot be 0.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["paint", "M17.5 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M85.5 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M51.5 155a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M176.5 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M244.5 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M369.5 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"]]}, {"k": "eq", "rows": ["3,210", "2,022", "1,401"]}]]}
  },
  "youdo-9": {
   "goal": "We find: why 3,050 has a 0 in the hundreds place.",
@@ -540,5 +537,21 @@
    ]
   },
   "fill": ["100s"]
+ },
+ "youdo-10": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "500 is 5 hundreds. Put 5 in the hundreds place.",
+   "0 cannot go first. Put 3 or 7 first.",
+   "Put the other 2 cards in the tens and ones.",
+   "So 3,507, 3,570, 7,503 and 7,530 work."
+  ],
+  "why": "The place of a digit tells its value.",
+  "say": [
+   "5 hundreds are 500.",
+   "3,507"
+  ],
+  "answer": "3,507 · 3,570 · 7,503 · 7,530. 0 cannot go first, because then it has only 3 digits.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?,5??"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?,5??"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["3,507", "3,570", "7,503"]}]]}
  }
 }

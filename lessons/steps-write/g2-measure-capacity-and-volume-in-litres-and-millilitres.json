@@ -261,20 +261,20 @@
   "answer": "500 mL"
  },
  "youdo-6": {
-  "goal": "We find: the volume of water.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Find the top of the water.",
-   "It is halfway between 200 mL and 400 mL.",
-   "From 200 mL to 400 mL is 200 mL. Find half of 200 mL.",
-   "So half of 200 mL is 100 mL. 200 + 100 = 300. The volume is 300 mL."
+   "Each interval is 200 mL.",
+   "Pick 2 marks: 400 mL and 600 mL.",
+   "Halfway is 100 mL more than 400.",
+   "So there could be 500 mL."
   ],
-  "why": "Halfway between 2 marks is half the jump past the first mark.",
+  "why": "Half of 200 mL is 100 mL.",
   "say": [
-   "It is halfway.",
    "Halfway between 200 and 400 is 300.",
-   "The volume is 300 mL."
+   "300 mL"
   ],
-  "answer": "300 mL"
+  "answer": "300 mL · 500 mL · 900 mL. Also 700 mL. 100 mL is halfway from 0 to 200.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? mL"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? mL"]}], [{"k": "own"}, {"k": "eq", "rows": ["? mL"]}], [{"k": "own"}, {"k": "eq", "rows": ["? mL"]}], [{"k": "own", "marks": [["fill", 252, 178.0, 186, 140.0, "b"], ["line", 253, 178.0, 437, 178.0, "b"]]}, {"k": "eq", "rows": ["300 mL", "500 mL", "900 mL"]}]]}
  },
  "warm-2": {
   "goal": "We find: 64 + 29 = .",
@@ -492,5 +492,22 @@
   "mid": {"2": ["2,000"]},
   "ask": "Dhiyab says: “900 mL is more than 2 L.” Circle True or False. {True|*False} // 2 L = [2,000] mL",
   "pic": {"fp": "23h8jo", "first": true, "make": [["Fill 2 bottles of 1 L. Fill a pitcher to 900 mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 1000, "unit": "mL", "t": "1 L"}, {"max": 1000, "step": 100, "lab": 500, "lev": 1000, "unit": "mL", "t": "1 L"}, {"max": 1000, "step": 100, "lab": 500, "lev": 900, "unit": "mL", "t": "900 mL"}]}], ["Look at the pitcher. Is 900 mL more or less than 1 bottle?", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 1000, "unit": "mL", "t": "1 L"}, {"max": 1000, "step": 100, "lab": 500, "lev": 900, "unit": "mL", "t": "900 mL"}]}], ["Now look at the 2 bottles. How many mL are in 2 L?", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 1000, "unit": "mL", "t": "1,000 mL"}, {"max": 1000, "step": 100, "lab": 500, "lev": 1000, "unit": "mL", "t": "1,000 mL"}]}]], "see": [["1 L is 1,000 mL. Jump 1 L.", {"k": "line", "lo": 0, "hi": 2000, "step": 100, "lab": [0, 1000], "jumps": [[0, 1000, "1 L"]]}], ["Jump 1 L more. How many mL is 2 L?", {"k": "line", "lo": 0, "hi": 2000, "step": 100, "lab": [0, 1000], "jumps": [[0, 1000, "1 L"], [1000, 2000, "1 L"]], "ask": [2000]}], ["Mark 900 mL on the line.", {"k": "line", "lo": 0, "hi": 2000, "step": 100, "lab": [0, 1000], "jumps": [[0, 1000, "1 L"], [1000, 2000, "1 L"]], "ask": [2000], "pts": [[900, "900 mL"]]}], ["So write the mL in 2 L. Is 900 mL more? Circle True or False.", [{"k": "line", "lo": 0, "hi": 2000, "step": 100, "lab": [0, 1000], "jumps": [[0, 1000, "1 L"], [1000, 2000, "1 L"]], "ask": [2000], "pts": [[900, "900 mL"]]}, {"k": "gk", "p": [["opt", ["True", "False"], {"per": 2}]]}]]], "write": [{"k": "line", "lo": 0, "hi": 2000, "step": 100, "lab": [0, 1000], "jumps": [[0, 1000, "1 L"]]}, {"k": "line", "lo": 0, "hi": 2000, "step": 100, "lab": [0, 1000], "jumps": [[0, 1000, "1 L"], [1000, 2000, "1 L"]], "ask": [2000]}, {"k": "line", "lo": 0, "hi": 2000, "step": 100, "lab": 1000, "jumps": [[0, 1000, "1 L"], [1000, 2000, "1 L"]], "pts": [[900, "900 mL"]]}, [{"k": "line", "lo": 0, "hi": 2000, "step": 100, "lab": 1000, "jumps": [[0, 1000, "1 L"], [1000, 2000, "1 L"]], "pts": [[900, "900 mL"]]}, {"k": "gk", "p": [["opt", ["True", "False"], {"per": 2}]]}]]}
+ },
+ "youdo-10": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Each mark is 200 mL.",
+   "Shade up to 1 L.",
+   "Shade 2 more marks: 200, 400.",
+   "So the volume is 1 L 400 mL."
+  ],
+  "why": "5 marks of 200 mL make 1 L.",
+  "say": [
+   "1 L and 2 more marks",
+   "is 1 L 400 mL.",
+   "1 L 400 mL"
+  ],
+  "answer": "1 L 400 mL. Check: the water is between 1 L and 2 L.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? L ? mL"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? L ? mL"]}], [{"k": "own"}, {"k": "eq", "rows": ["1 L ? mL"]}], {"k": "own"}, [{"k": "own", "marks": [["fill", 252, 121.19999999999999, 186, 196.8, "b"], ["line", 253, 121.19999999999999, 437, 121.19999999999999, "b"]]}, {"k": "eq", "rows": ["1 L 400 mL"]}]]}
  }
 }

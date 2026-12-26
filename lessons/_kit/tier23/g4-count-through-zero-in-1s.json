@@ -26,6 +26,8 @@
   "6e800cbed1": "Smaller: count back 4 from 4 first (land on 0). Then 2 more.",
   "ab6e0cd030": "Smaller: count back 3 from 3 first (0, nothing left). Then 2 more.",
   "d055a11023": "Smaller: count back 3 from 3 first (0, nothing left). Then 2 more.",
-  "431221298d": "Give the first step: 0 is written. Student writes the next number."
+  "431221298d": "Give the first step: 0 is written. Student writes the next number.",
+  "429cfe17ba": "Give the first number. The student finds the rest, then tries a different first number.",
+  "d3cc41e265": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

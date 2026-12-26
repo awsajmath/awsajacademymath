@@ -220,22 +220,21 @@
   "seePics": [-1, -1, {"k": "gk", "p": [["row", ["jug", 1000, 200, 1000, {"u": "mL", "l": 1, "lab": "1 L"}], ["t", "=", "k", 50], ["jug", 1000, 200, 100, {"u": "mL", "l": 1, "lab": "100 mL"}]], ["t", "Tariq: equal"]]}, -1]
  },
  "youdo-6": {
-  "goal": "We find: how much water is left.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
    "1 L = 1,000 mL.",
-   "Sara pours out 200 + 300 = 500 mL.",
-   "Take it away: 1,000 − 500.",
-   "So 500 mL of water is left."
+   "1,000 − 400 = 600. She pours out 600 mL.",
+   "200 + 400 = 600.",
+   "So she could pour out 200 mL, then 400 mL."
   ],
-  "why": "1,000 − 500 = 500 mL. Check: 500 + 500 = 1,000.",
+  "why": "All the parts together make 1 L.",
   "say": [
    "1 L is 1,000 mL.",
-   "Take away 500 mL.",
-   "500 mL is left."
+   "200 mL + 400",
+   "mL + 400 mL = 1 L"
   ],
-  "answer": "500 mL of water is left.",
-  "keep": [0, {"k": "eq", "rows": ["200 mL + 300 mL = ? mL"]}, {"k": "bar", "rows": [{"parts": [[500, "500 mL", "b", "x"], [500, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "bar", "rows": [{"parts": [[200, "200 mL", "r"], [300, "300 mL", "b"], [500, "500 mL", "y"]], "top": "1,000 mL"}]}],
-  "seePics": [{"k": "bar", "rows": [{"parts": [[1, "1 L", "b"]], "lab": "L"}, {"parts": [[1, "1,000 mL", "g"]], "lab": "mL"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[200, "200 mL", "r"], [300, "300 mL", "b"], [500, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "eq", "rows": ["1,000 mL − 200 mL = ? mL", "? mL − 300 mL = ? mL"]}, {"k": "eq", "rows": ["1,000 mL − 200 mL − 300 mL = ? mL"]}]
+  "answer": "200 mL + 400 mL + 400 mL = 1 L · 350 mL + 250 mL + 400 mL = 1 L. The 2 amounts she pours out add to 600 mL.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? mL + ? mL + 400 mL = 1 L"]}]], "write": [{"k": "eq", "rows": ["? mL + ? mL + 400 mL = 1 L"]}, {"k": "eq", "rows": ["? mL + 400 mL + 400 mL = 1 L"]}, {"k": "eq", "rows": ["200 mL + 400 mL + 400 mL = 1 L"]}, {"k": "eq", "rows": ["200 mL + 400 mL + 400 mL = 1 L", "350 mL + 250 mL + 400 mL = 1 L"]}]}
  },
  "exit-0": {
   "goal": "We find: how many more mL make 1 L.",
@@ -455,5 +454,22 @@
   "answer": "Circle False. 1 L = 1,000 mL.",
   "ask": "Sara says: “200 mL = 1 L.” {True|*False} // 1 L = [1,000] mL",
   "pic": {"fp": "xtxzub", "first": true, "make": [["Pour 1 cup of 200 mL into a 1 L pitcher. Is it full?", {"k": "gk", "p": [["jug", 1000, 200, 200, {"u": "mL", "l": 1, "lab": "1 cup"}]]}], ["Pour more cups of 200 mL. Count: 200, 400, 600.", {"k": "gk", "p": [["jug", 1000, 200, 600, {"u": "mL", "l": 1, "lab": "3 cups"}]]}], ["Pour until the pitcher is full. How many mL now?", {"k": "gk", "p": [["jug", 1000, 200, 1000, {"u": "mL", "l": 1, "lab": "? mL"}]]}]], "see": [["This is 200 mL in a 1 L pitcher.", {"k": "gk", "p": [["jug", 1000, 200, 200, {"u": "mL", "l": 1, "lab": "200 mL"}]]}], ["This is a full 1 L pitcher.", {"k": "gk", "p": [["row", ["jug", 1000, 200, 200, {"u": "mL", "l": 1, "lab": "200 mL"}], ["jug", 1000, 200, 1000, {"u": "mL", "l": 1, "lab": "1 L"}]]]}], ["Sara says they are equal. Look at the water.", {"k": "gk", "p": [["row", ["jug", 1000, 200, 200, {"u": "mL", "l": 1, "lab": "200 mL"}], ["t", "= ?", "k", 44], ["jug", 1000, 200, 1000, {"u": "mL", "l": 1, "lab": "1 L"}]]]}], ["So circle True or False. Write how many mL make 1 L.", {"k": "gk", "p": [["row", ["jug", 1000, 200, 200, {"u": "mL", "l": 1, "lab": "200 mL"}], ["jug", 1000, 200, 1000, {"u": "mL", "l": 1, "lab": "1 L"}]], ["eq", "1 L = [?] mL", 34]]}]], "write": [{"k": "gk", "p": [["jug", 1000, 200, 1000, {"u": "mL", "l": 1, "lab": "1 L = 1,000 mL"}]]}, {"k": "gk", "p": [["row", ["jug", 1000, 200, 200, {"u": "mL", "l": 1, "lab": "200 mL"}], ["jug", 1000, 200, 1000, {"u": "mL", "l": 1, "lab": "1,000 mL"}]]]}, {"k": "gk", "p": [["row", ["jug", 1000, 200, 200, {"u": "mL", "l": 1, "lab": "200 mL"}], ["jug", 1000, 200, 1000, {"u": "mL", "l": 1, "lab": "1 L"}]], ["eq", "1 L = [1,000] mL", 34]]}]}
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "Pick a cup size: 500 mL.",
+   "500 + 500 = 1,000.",
+   "So 2 × 500 mL = 1 L."
+  ],
+  "why": "Equal cups add up to 1,000 mL.",
+  "say": [
+   "2 cups",
+   "of 500 mL make 1,000 mL.",
+   "2 × 500 mL = 1 L"
+  ],
+  "answer": "2 × 500 mL = 1 L · 5 × 200 mL = 1 L · 10 × 100 mL = 1 L. Also 4 × 250 mL and 20 × 50 mL.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × ? mL = 1 L"]}]], "write": [{"k": "eq", "rows": ["? × ? mL = 1 L"]}, {"k": "eq", "rows": ["? × 500 mL = 1 L"]}, {"k": "eq", "rows": ["? × 500 mL = 1 L"]}, {"k": "eq", "rows": ["2 × 500 mL = 1 L", "5 × 200 mL = 1 L", "10 × 100 mL = 1 L"]}]}
  }
 }

@@ -174,15 +174,24 @@
   },
   {
    "n": 20,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "1 week is 7 days.",
+   "ask": "How many days are in 2 weeks?",
    "look_for": {
-    "right": "1: 48 (2 × 24). · 2: 28 (4 × 7). · 3: 180 (3 × 60). · 4: 4 (240 ÷ 60). · 5: No. 52 days = 7 weeks and 3 days. Some days are left over.",
-    "mistake": "Uses 100 for time, like 1 hour = 100 minutes."
+    "right": "2 weeks and 3 days = 17 days · 2 weeks and 4 days = 18 days · 2 weeks and 6 days = 20 days. Any number from 15 to 20 days.",
+    "mistake": "Uses 10 days or 5 days in 1 week."
    }
   },
   {
    "n": 21,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 48 (2 × 24). · 2: 28 (4 × 7). · 3: 180 (3 × 60). · 4: 4 (240 ÷ 60). · 5: No. 52 days = 7 weeks and 3 days. Some days are left over. · 6: 2 weeks and 3 days = 17 days · 2 weeks and 4 days = 18 days · 2 weeks and 6 days = 20 days. Any number from 15 to 20 days.",
+    "mistake": "Uses 100 for time, like 1 hour = 100 minutes."
+   }
+  },
+  {
+   "n": 22,
    "say": "Work alone and show me what you learned today.",
    "ask": "How many seconds are in 7 minutes?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Count in 7s: 7, 14, 21, 28, then 2 days are left.",
    "ask": "How many weeks and days are in 30 days?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Think about how long you stay at school each day.",
    "ask": "Is a school day closer to 6 minutes or 6 hours?",
    "look_for": {
@@ -209,12 +218,21 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Change to the same unit first, then compare.",
    "ask": "Who is faster?",
    "look_for": {
     "right": "5 × 60 = 300. 300 + 6 = 306 seconds. 298 is less than 306, so Eman is faster.",
     "mistake": "Chooses Mo: compares 5 and 6 with 298 without changing to seconds."
+   }
+  },
+  {
+   "n": 26,
+   "say": "2 × 60 = 120.",
+   "ask": "Which units have 60 in 1?",
+   "look_for": {
+    "right": "2 hours = 120 minutes · 2 minutes = 120 seconds. These are the only 2 ways.",
+    "mistake": "Writes 2 days = 120 hours. 1 day is 24 hours."
    }
   }
  ]

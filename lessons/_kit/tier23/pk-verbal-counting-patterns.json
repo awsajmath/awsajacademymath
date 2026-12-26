@@ -24,6 +24,8 @@
   "c9894a653c": "Point: child points to 1, 2, 3, 4 first. Then 21, 22, 23 and points to the gap.",
   "1aaa0b48a2": "Pair it: say 20, 21. Then 30, what comes next?",
   "28caed8322": "Pattern first: I say 1, you say 2. I say 5, you say 6. Then 10.",
-  "8c9c80a4b9": "Choice of 2: after 29, is it 30 or 20? Say 19, 20 first."
+  "8c9c80a4b9": "Choice of 2: after 29, is it 30 or 20? Say 19, 20 first.",
+  "5d561d51d7": "Do 1 way together. Then the student makes a different one.",
+  "4e24d84685": "Do 1 way together. Then the student makes a different one."
  }
 }

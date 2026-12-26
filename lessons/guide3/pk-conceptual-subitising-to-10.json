@@ -20,5 +20,6 @@
   {"n": 18, "say": "Say the groups, then show 10 in 2 parts.", "ask": "How many in all?", "look_for": {"right": "1: I see 6 and 2. There are 8. · 2: 10 in two parts, like 9 and 1.", "mistake": "Counts every dot."}},
   {"n": 19, "say": "Now try this one on your own.", "ask": "How many dots are in each group?", "look_for": {"right": "9", "mistake": "Counts only 1 group."}},
   {"n": 20, "say": "Look at the plates.", "ask": "Which 2 plates show 8?", "look_for": {"right": "4 and 4 (top left) and 5 and 3 (bottom).", "mistake": "Circles 6 and 1: that is 7."}},
-  {"n": 21, "say": "Now try this one on your own.", "ask": "How many are in each group?", "look_for": {"right": "7", "mistake": "Counts only 1 group."}}
+  {"n": 21, "say": "Now try this one on your own.", "ask": "How many are in each group?", "look_for": {"right": "7", "mistake": "Counts only 1 group."}},
+  {"n": 22, "say": "Use red and blue. Color all 9 dots.", "ask": "How many red? How many blue? How many in all?", "look_for": {"right": "6 and 3 make 9, and 5 and 4 make 9. 8 and 1, and 7 and 2, also work.", "mistake": "Colors the same 2 parts on both plates."}}
  ]}

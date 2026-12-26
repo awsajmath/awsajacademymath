@@ -327,23 +327,20 @@
   "answer": "60 + 40 = 100."
  },
  "youdo-7": {
-  "goal": "We find: the number that fits all the clues.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Between 11 and 15: 12, 13, 14.",
-   "Even: 12 and 14.",
-   "Not 12: only 14 is left.",
-   "14 in 2 equal parts is 7 and 7.",
-   "So the number is 14. 14 = 7 + 7."
+   "Pick 16.",
+   "16 is more than 13 and less than 21.",
+   "16 makes 2 equal parts: 8 and 8.",
+   "So I could be 16. 16 = 8 + 8."
   ],
-  "why": "14 is the only number that fits all 3 clues.",
+  "why": "Every even number is a double.",
   "say": [
-   "12, 13, 14.",
-   "Even: 12 and 14.",
-   "Not 12: it is 14.",
-   "14 = 7 + 7."
+   "An even number has 2 equal parts.",
+   "14 = 7 + 7"
   ],
-  "answer": "The number is 14. 14 = 7 + 7.",
-  "keep": [0, {"k": "gk", "p": [["trk", ["11", "12", "13", "14", "15"], {"x": [0, 2, 4]}], ["t", "Even numbers end in 0, 2, 4, 6 or 8."]]}, {"k": "gk", "p": [["trk", ["11", "12", "13", "14", "15"], {"x": [0, 1, 2, 4]}]]}, {"k": "gk", "p": [["pw", "14", ["?", "?"]]]}, {"k": "gk", "p": [["pw", "14", ["7", "7"]], ["eq", "{b:14} = {b:7} + {b:7}", 40]]}]
+  "answer": "14 = 7 + 7 · 16 = 8 + 8 · 20 = 10 + 10. 18 = 9 + 9 works too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = ? + ?"]}]], "write": [{"k": "eq", "rows": ["? = ? + ?"]}, {"k": "eq", "rows": ["? = ? + ?"]}, {"k": "eq", "rows": ["? = ? + ?"]}, {"k": "eq", "rows": ["14 = 7 + 7", "16 = 8 + 8", "20 = 10 + 10"]}]}
  },
  "pre-2": {
   "goal": "We decide: are the 2 groups equal?",
@@ -453,5 +450,23 @@
   "answer": "18 is even. 18 = 9 + 9.",
   "ask": "Is 18 odd or even? How do you know? 18 is {odd|*even} // Then write 18 as 2 equal parts. 18 = [9] + [9]",
   "pic": {"fp": "1jd1b17", "first": true, "make": [["Take 18 cubes. Put them in pairs: 2 in each column.", {"k": "arr", "r": 2, "c": 9, "as": "cube"}], ["Look for a cube with no partner. Is a cube left over?", {"k": "arr", "r": 2, "c": 9, "as": "cube"}]], "see": [["Look at the 18 cubes. The end is flat.", {"k": "own"}], ["Draw 18 dots in pairs. Put 2 dots in each column.", {"k": "arr", "r": 2, "c": 9}], ["Draw a loop around each pair. Is a dot left over?", {"k": "arr", "r": 2, "c": 9, "hc": [0, 1, 2, 3, 4, 5, 6, 7, 8]}], ["Look at the top row and the bottom row. How many dots are in each row?", {"k": "arr", "r": 2, "c": 9, "rcuts": [1]}], ["So circle odd or even. Write 18 as 2 equal parts.", [{"k": "arr", "r": 2, "c": 9, "rcuts": [1]}, {"k": "gk", "p": [["opt", ["odd", "even"], {"per": 2}], ["eq", "18 = [?] + [?]", 38]]}]]], "write": [{"k": "arr", "r": 2, "c": 9}, {"k": "arr", "r": 2, "c": 9, "hc": [0, 1, 2, 3, 4, 5, 6, 7, 8]}, {"k": "arr", "r": 2, "c": 9, "hc": [0, 1, 2, 3, 4, 5, 6, 7, 8]}, [{"k": "arr", "r": 2, "c": 9, "rcuts": [1]}, {"k": "eq", "rows": ["9 in each row"]}], [{"k": "arr", "r": 2, "c": 9, "rcuts": [1]}, {"k": "gk", "p": [["opt", ["odd", ["even", "now"]], {"per": 2}], ["eq", "18 = {b:9} + {b:9}", 38]]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Draw 5 pairs. That is 10 dots.",
+   "Draw 1 more dot with no partner.",
+   "10 + 1 = 11.",
+   "So 11 is odd: 5 pairs and 1 left over."
+  ],
+  "why": "An odd number always has 1 left over.",
+  "say": [
+   "Draw pairs first.",
+   "Then draw 1 more dot.",
+   "5 pairs",
+   "and 1 left over is 11."
+  ],
+  "answer": "5 pairs and 1 left over is 11 · 3 pairs and 1 left over is 7. Every right number is odd.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["5 pairs and 1 left over is ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["5 pairs and 1 left over is ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["5 pairs and 1 left over is ?."]}], {"k": "own"}, [{"k": "own", "marks": [["oval", 13.0, 67.0, 38, 96, "k"], ["paint", "M19 92a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "r"], ["paint", "M19 138a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "r"], ["oval", 63.0, 67.0, 38, 96, "k"], ["paint", "M69 92a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "r"], ["paint", "M69 138a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "r"], ["oval", 113.0, 67.0, 38, 96, "k"], ["paint", "M119 92a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "r"], ["paint", "M119 138a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "r"], ["oval", 163.0, 67.0, 38, 96, "k"], ["paint", "M169 92a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "r"], ["paint", "M169 138a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "r"], ["oval", 213.0, 67.0, 38, 96, "k"], ["paint", "M219 92a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "r"], ["paint", "M219 138a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "r"], ["paint", "M269 92a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "y"], ["oval", 389.0, 67.0, 38, 96, "k"], ["paint", "M395 92a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "b"], ["paint", "M395 138a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "b"], ["oval", 439.0, 67.0, 38, 96, "k"], ["paint", "M445 92a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "b"], ["paint", "M445 138a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "b"], ["oval", 489.0, 67.0, 38, 96, "k"], ["paint", "M495 92a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "b"], ["paint", "M495 138a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "b"], ["paint", "M545 92a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "y"]]}, {"k": "eq", "rows": ["5 pairs and 1 left over is 11.", "3 pairs and 1 left over is 7."]}]]}
  }
 }

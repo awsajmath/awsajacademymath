@@ -514,5 +514,22 @@
    "6,285 rounds to 6,290."
   ],
   "answer": "6,285 rounds to 6,290."
+ },
+ "youdo-12": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Try 3,997. To the nearest 10, it rounds to 4,000.",
+   "To the nearest 100, it rounds to 4,000.",
+   "To the nearest 1,000, it rounds to 4,000.",
+   "So 3,997 works."
+  ],
+  "why": "A number this close to 4,000 rounds to it each time.",
+  "say": [
+   "The number",
+   "must be very close to 4,000.",
+   "3,997"
+  ],
+  "answer": "3,997 · 4,002 · 3,995. The numbers from 3,995 to 4,004 work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3,997"]}]], "write": [{"k": "eq", "rows": ["3,997"]}, {"k": "eq", "rows": ["3,997"]}, {"k": "eq", "rows": ["3,997"]}, {"k": "eq", "rows": ["3,997", "4,002", "3,995"]}]}
  }
 }

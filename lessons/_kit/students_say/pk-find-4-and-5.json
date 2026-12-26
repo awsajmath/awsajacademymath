@@ -23,6 +23,8 @@
   "fd64d8981c": "I *stop* at 4. | 1, 2, 3, 4. / [4] colored. / [1] stays white.",
   "56cd9bbbe8": "Big or small, / I *count*. | [4] big stars. / [5] small stars. / [The bottom box] has 5.",
   "010f1eff5f": "The *same amount* / as the dice. | 1, 2, 3, [4]. / I draw [4] dots.",
-  "1043214f85": "I *count on*. / 1, 2, 3. | 4, 5. / There are [5] fish."
+  "1043214f85": "I *count on*. / 1, 2, 3. | 4, 5. / There are [5] fish.",
+  "ee264dfdd2": "Draw 5. / Then draw 5 another way. | Both boxes show [5].",
+  "142d60120d": "*Count* 4. / Leave a different star white. | Both boxes show [4]."
  }
 }

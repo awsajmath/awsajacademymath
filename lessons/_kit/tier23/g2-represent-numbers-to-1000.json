@@ -28,6 +28,8 @@
   "0e3015feaf": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "4939690084": "Smaller: 400 and 3 first (403). Then 400, 60 and 3.",
   "e392c31b58": "Fewer: find only the hidden hundreds first (4 − 3 = 1). Then tens, then ones.",
-  "d8289c58c1": "Smaller: 1 hundred, 2 tens, 3 ones (123) first, then 362."
+  "d8289c58c1": "Smaller: 1 hundred, 2 tens, 3 ones (123) first, then 362.",
+  "fbecc732ad": "Give the first number. The student finds the rest, then tries a different first number.",
+  "7751e34169": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

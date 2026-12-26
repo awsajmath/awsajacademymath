@@ -26,6 +26,8 @@
   "4e6242c7c7": "Fewer: area only first, 7 × 5. Then do perimeter.",
   "e983b90e89": "Fewer: check a) and c) only. Ask, which makes 24?",
   "653f7aff26": "Smaller: a 3 by 2 rug first. Then 9 by 8.",
-  "3e3f21cae3": "Smaller: 1 row of 7 first, then 2 rows."
+  "3e3f21cae3": "Smaller: 1 row of 7 first, then 2 rows.",
+  "422f5fa43c": "Give the first number. The student finds the rest, then tries a different first number.",
+  "5bccb823fe": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

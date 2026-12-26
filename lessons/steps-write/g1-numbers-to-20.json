@@ -610,5 +610,39 @@
   ],
   "answer": "10 + 9 = 19.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-14": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "The first ten frame is full: 10.",
+   "Draw 4 counters in the second ten frame.",
+   "10 and 4 more is 14.",
+   "So the number is 14."
+  ],
+  "why": "The full ten frame is 1 ten. The other counters are ones.",
+  "say": [
+   "The first frame is full.",
+   "That is 10.",
+   "10 + 4 = 14"
+  ],
+  "answer": "10 + 4 = 14. You can draw 1 to 10 counters.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["10 + ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["10 + ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["10 + 4 = ?"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M340.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M400.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M460.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M520.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"]]}, {"k": "eq", "rows": ["10 + 4 = 14"]}]]}
+ },
+ "youdo-15": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "1 ten is 10.",
+   "More than 6 ones is 7, 8 or 9 ones.",
+   "10 + 7 = 17, 10 + 8 = 18, 10 + 9 = 19.",
+   "So the numbers are 17, 18 and 19."
+  ],
+  "why": "The numbers from 11 to 19 are 1 ten and some ones.",
+  "say": [
+   "More than 6 ones:",
+   "start with 7 ones.",
+   "17, 18, 19"
+  ],
+  "answer": "17, 18, 19. 3 numbers. 16 has only 6 ones.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, ?, ?"]}]], "write": [{"k": "eq", "rows": ["?, ?, ?"]}, {"k": "eq", "rows": ["?, ?, ?"]}, {"k": "eq", "rows": ["17, 18, 19"]}, {"k": "eq", "rows": ["17, 18, 19"]}]}
  }
 }

@@ -229,20 +229,22 @@
   "fill": ["2", "6"]
  },
  "youdo-6": {
-  "goal": "We find: how much Khadija and Joud have.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Mo has QR 27.",
-   "Khadija has 10 more. Add 10 to 27.",
-   "Joud has 10 less. Take 10 from 27.",
-   "So Khadija has QR 37. Joud has QR 17."
+   "Use cards 5 and 7. Make 57.",
+   "10 less is 1 ten less: 47.",
+   "10 more is 1 ten more: 67.",
+   "So 10 less is 47 and 10 more is 67."
   ],
-  "why": "10 more and 10 less change only the tens digit of 27.",
+  "why": "Only the tens digit changes by 1.",
   "say": [
-   "10 more than 27 is 37.",
-   "10 less than 27 is 17."
+   "Put 2 cards together",
+   "to make your number.",
+   "10 less: 47 · My number:",
+   "57 · 10 more: 67"
   ],
-  "answer": "Khadija has QR 37, and Joud has QR 17.",
-  "keep": [{"k": "gk", "p": [["bar", [["Mo", [[27, "QR 27", "r"]]]]]]}, 2, 3, {"k": "bar", "rows": [{"lab": "Mo", "parts": [[27, "QR 27", "r"]]}, {"lab": "Khadija", "parts": [[37, "QR 37", "b"]]}, {"lab": "Joud", "parts": [[17, "QR 17", "g"]]}]}]
+  "answer": "10 less: 47 · My number: 57 · 10 more: 67. 35, 37, 53, 73 and 75 also work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["10 less: ? · My number: 57 · 10 more: ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["10 less: ? · My number: 57 · 10 more: ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["10 less: 47 · My number: 57 · 10 more: ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["10 less: 47 · My number: 57 · 10 more: 67"]}]]}
  },
  "exit-0": {
   "goal": "We find: 10 more than 13 and 10 less than 81.",
@@ -496,5 +498,22 @@
    "The ones stay the same."
   ],
   "answer": "10 more than 54 is 64. 10 less than 54 is 44. 10 more than 18 is 28. 10 less than 71 is 61."
+ },
+ "youdo-10": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "10 more has 8 tens.",
+   "1 ten less than 8 tens is 7 tens.",
+   "Pick 7 tens and 2 ones: 72.",
+   "So 10 more than 72 is 82."
+  ],
+  "why": "10 more is 1 more ten. The ones stay the same.",
+  "say": [
+   "The new number has 8 tens.",
+   "Go back 1 ten.",
+   "10 more than 72 is 82."
+  ],
+  "answer": "10 more than 72 is 82 · 10 more than 75 is 85 · 10 more than 79 is 89. All the numbers from 70 to 79 work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["10 more than ? is ?."]}]], "write": [{"k": "eq", "rows": ["10 more than ? is ?."]}, {"k": "eq", "rows": ["10 more than ? is ?."]}, {"k": "eq", "rows": ["10 more than 72 is ?."]}, {"k": "eq", "rows": ["10 more than 72 is 82.", "10 more than 75 is 85.", "10 more than 79 is 89."]}]}
  }
 }

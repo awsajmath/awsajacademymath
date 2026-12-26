@@ -165,15 +165,24 @@
   },
   {
    "n": 19,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "Is 15 divisible by 10?",
+   "say": "First find 3 cards that add to 9.",
+   "ask": "Which 3 cards add to 9?",
    "look_for": {
-    "right": "1: 35, 70, 125 · 2: 46, 108, 990 · 3: Digit sum 18: ÷3 yes, ÷9 yes. Ends in 5: ÷5 yes. · 4: No. 15 is divisible by 5 but not by 10.",
-    "mistake": "Says yes for 4: thinks of 10, 20 and 30, and forgets 15."
+    "right": "450 · 270 · 504. Also 540, 702 and 720. There are 6 ways.",
+    "mistake": "Checks the digit sum but makes an odd number, like 405."
    }
   },
   {
    "n": 20,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Is 15 divisible by 10?",
+   "look_for": {
+    "right": "1: 35, 70, 125 · 2: 46, 108, 990 · 3: Digit sum 18: ÷3 yes, ÷9 yes. Ends in 5: ÷5 yes. · 4: No. 15 is divisible by 5 but not by 10. · 5: 450 · 270 · 504. Also 540, 702 and 720. There are 6 ways.",
+    "mistake": "Says yes for 4: thinks of 10, 20 and 30, and forgets 15."
+   }
+  },
+  {
+   "n": 21,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "Is 14 divisible by 4?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Divide a few numbers from the 3 times table by 6 to check.",
    "ask": "Is 9 divisible by 6?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "For 12, the number must pass the rule for 3 and the rule for 4.",
    "ask": "Is 69 divisible by 4?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Add the digits of 261.",
    "ask": "What is 2 + 6 + 1?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Check each number with each rule.",
    "ask": "Is 448 divisible by 3?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "The number must be even and its digit sum divisible by 3.",
    "ask": "Is 111 even?",
    "look_for": {
@@ -227,12 +236,12 @@
    }
   },
   {
-   "n": 26,
-   "say": "Use a rule for each box size.",
-   "ask": "What is the digit sum of 315?",
+   "n": 27,
+   "say": "Use the rule for 5. Then use the rule for 3.",
+   "ask": "What is the ones digit of a number divisible by 5?",
    "look_for": {
-    "right": "3, 5 and 9. Digit sum 9 (÷3, ÷9); ends in 5 (÷5); odd (not ÷2); not 0 (not ÷10).",
-    "mistake": "Circling 10 because 315 ends in 5."
+    "right": "60, 75 or 90 books. There are 3 answers.",
+    "mistake": "Checks only 1 rule and writes 55."
    }
   }
  ]

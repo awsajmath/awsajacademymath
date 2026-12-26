@@ -24,6 +24,8 @@
   "e3e2966548": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "ade14f8788": "Give the first step: 3 × a is written for each a. Student does 12 − 3a.",
   "9922301311": "Give the first step: 2 × 6 = 12 is written. Student adds 6 and checks if 2 and 6 are odd.",
-  "70eaaf6b95": "Give the first step: e = 6, f = 0 is written. Student does e = 7, 8."
+  "70eaaf6b95": "Give the first step: e = 6, f = 0 is written. Student does e = 7, 8.",
+  "7bd02993ec": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "b0fc0cac66": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

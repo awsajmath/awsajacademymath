@@ -537,5 +537,21 @@
   "fill": [
    "20"
   ]
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Choose L, X and V.",
+   "L is 50, X is 10 and V is 5.",
+   "The letters go from big to small, so add.",
+   "So LXV = 65."
+  ],
+  "why": "A small letter before a big letter means take away.",
+  "say": [
+   "50 + 10 + 5 = 65.",
+   "LXV = 65"
+  ],
+  "answer": "LXV = 65 · XIV = 14 · LVI = 56. Also LXI, LIX, LIV, XLV, XLI and XVI.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["LXV = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["LXV = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["LXV = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["LXV = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["LXV = 65", "XIV = 14", "LVI = 56"]}]]}
  }
 }

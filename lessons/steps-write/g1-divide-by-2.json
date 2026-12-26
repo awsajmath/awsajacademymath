@@ -340,21 +340,22 @@
   "answer": "Yes, Wafa is right."
  },
  "youdo-7": {
-  "goal": "We find: how many pairs?",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "We know: Joud has 10 grapes. Mo has 6 grapes.",
-   "Put them all together: 10 + 6 = 16.",
-   "A pair is 2. Ring 2 at a time. Count the rings.",
-   "So there are 8 pairs."
+   "6 pairs are 6 groups of 2: 12 grapes.",
+   "Pick 7 grapes for Ali.",
+   "7 + 5 = 12. Sara has 5.",
+   "So Ali has 7 and Sara has 5."
   ],
-  "why": "10 + 6 = 16, and 8 × 2 = 16, so 16 grapes make 8 pairs.",
+  "why": "12 grapes make 6 groups of 2.",
   "say": [
-   "2 steps: add, then divide.",
-   "10 + 6 = 16.",
-   "16 ÷ 2 = 8 pairs."
+   "A pair is 2 grapes.",
+   "How many in 6 pairs?",
+   "Ali 7 + Sara 5 = 12.",
+   "12 ÷ 2 = 6"
   ],
-  "answer": "There are 8 pairs.",
-  "keep": [0, {"k": "bar", "rows": [{"lab": "", "parts": [[10, "10", "r"], [6, "6", "b"]], "top": "16"}]}, 3, {"k": "gk", "p": [["grp", 8, 2, {"k": "ring", "lab": ["1", "2", "3", "4", "5", "6", "7", "8"], "c": ["r", "r", "r", "r", "r", "b", "b", "b"]}]]}]
+  "answer": "Ali 7 + Sara 5 = 12. 12 ÷ 2 = 6 · Ali 4 + Sara 8 = 12. 12 ÷ 2 = 6. Check: Ali's grapes and Sara's grapes make 12.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Ali ? + Sara ? = 12. 12 ÷ 2 = 6"]}]], "write": [{"k": "eq", "rows": ["Ali ? + Sara ? = 12. 12 ÷ 2 = 6"]}, {"k": "eq", "rows": ["Ali 7 + Sara ? = 12. 12 ÷ 2 = 6"]}, {"k": "eq", "rows": ["Ali 7 + Sara 5 = 12. 12 ÷ 2 = 6"]}, {"k": "eq", "rows": ["Ali 7 + Sara 5 = 12. 12 ÷ 2 = 6", "Ali 4 + Sara 8 = 12. 12 ÷ 2 = 6"]}]}
  },
  "exit-0": {
   "goal": "We find: 16 ÷ 2 = ?",
@@ -405,5 +406,21 @@
    "So 20 ÷ 2 = 10."
   ],
   "answer": "2 × 10 = 20 and 20 ÷ 2 = 10."
+ },
+ "youdo-9": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 4 counters on each plate.",
+   "Count all: 8 counters.",
+   "8 shared between 2 plates is 4 on each.",
+   "So 8 ÷ 2 = 4."
+  ],
+  "why": "2 equal plates, so we divide by 2.",
+  "say": [
+   "Draw 1 counter here, 1 counter there.",
+   "8 ÷ 2 = 4"
+  ],
+  "answer": "8 ÷ 2 = 4. Any number works if both plates are the same.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? ÷ 2 = 4"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? ÷ 2 = 4"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M412.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}, {"k": "eq", "rows": ["8 ÷ 2 = 4"]}]]}
  }
 }

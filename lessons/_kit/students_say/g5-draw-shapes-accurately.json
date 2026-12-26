@@ -26,6 +26,8 @@
   "9bb8690adf": "The angles in a triangle / *sum to 180* degrees. / 2 angles must be less than 180. | 60 + 60 = [120]. / I circle [b].",
   "5194b10f72": "Pairs that make *12*: / check the perimeter. | Perimeter of [4 by 3] is 14. / It is [4 by 3].",
   "486b2f34d4": "The angles in a triangle / *sum to 180* degrees. | 180 − 30 − 80 = [70]. / The 3rd angle should be [70], / not 80.",
-  "57409fd4c6": "The 3 angles *make 180* degrees. | 110 + 85 = [195], / more than 180. / It is [false]."
+  "57409fd4c6": "The 3 angles *make 180* degrees. | 110 + 85 = [195], / more than 180. / It is [false].",
+  "76efd2a1a4": "Choose the base angles first. / Then draw. | [40]° + [60]° + 80° = 180°",
+  "d5f33640a6": "The 4 sides add to 16. | [6] + [2] + [6] + [2] / = 16"
  }
 }

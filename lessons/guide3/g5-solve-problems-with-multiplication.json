@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Round to QR 2,000, then adjust.",
-   "ask": "What is your answer?",
+   "say": "Multiply by 100. Then adjust.",
+   "ask": "What is 12 × 100?",
    "look_for": {
-    "right": "QR 6,000; QR 6,000 − QR 3 = QR 5,997",
-    "mistake": "Answers without counting or checking."
+    "right": "12 × 99 = 1,188 · 18 × 99 = 1,782. The numbers 11 to 20 work.",
+    "mistake": "Subtracts 1, not 12, and gets 1,199."
    }
   },
   {
@@ -150,7 +150,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How much less than QR 2,000 is each laptop?",
    "look_for": {
-    "right": "1: 5,140 · 2: 12 · 3: QR 6,000",
+    "right": "1: 5,140 · 2: 12 · 3: 12 × 99 = 1,188 · 18 × 99 = 1,782. The numbers 11 to 20 work.",
     "mistake": "Writing QR 5,999 for 3: takes away only QR 1."
    }
   },
@@ -219,6 +219,15 @@
   },
   {
    "n": 25,
+   "say": "Make 1 number smaller and the other number bigger.",
+   "ask": "24 is 12 × what number?",
+   "look_for": {
+    "right": "24 × 15 = 12 × 30 · 24 × 15 = 6 × 60 · 24 × 15 = 8 × 45. The product is 360. Many other ways work.",
+    "mistake": "Halves both numbers: 12 × 7.5."
+   }
+  },
+  {
+   "n": 26,
    "say": "Split 1,010 into 1,000 and 10.",
    "ask": "What is 32 × 10?",
    "look_for": {

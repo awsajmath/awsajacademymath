@@ -28,6 +28,8 @@
   "ef1f05aa86": "Prerequisite first: 0.8 is 8 columns on a hundred square. Count the squares: 80.",
   "f9f74964ed": "Fewer: do 70% and 0.7 only. Then 0.72 and 58%.",
   "36f58ea4ad": "Smaller: 0.6 = 60 hundredths = 60% first. Then 0.67.",
-  "2ee4cc88fb": "Give the first step: 4 out of 100 is written. Student writes 4% and 0.04."
+  "2ee4cc88fb": "Give the first step: 4 out of 100 is written. Student writes 4% and 0.04.",
+  "e663af4ad9": "Give the first number. The student finds the rest, then tries a different first number.",
+  "976549abca": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }
