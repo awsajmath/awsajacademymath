@@ -1080,7 +1080,8 @@
     "4,100 is less than 4,120.",
     "So 4,085 < 4,090 < 4,100 < 4,120."
    ],
-   "why": "Compare the thousands, then the hundreds, then the tens."
+   "why": "Compare the thousands, then the hundreds, then the tens.",
+   "one_line": true
   }
  },
  "g3-partition-a-mixed-number": {
@@ -2821,7 +2822,8 @@
     "Another quarter turn clockwise. Now he faces south.",
     "So 2 quarter turns clockwise work."
    ],
-   "why": "2 quarter turns make a half turn."
+   "why": "2 quarter turns make a half turn.",
+   "one_line": true
   },
   "e": {
    "mode": "add",
@@ -2843,7 +2845,8 @@
     "That is a quarter turn, against the clock.",
     "So it is a quarter turn counterclockwise."
    ],
-   "why": "The same end can come from different turns."
+   "why": "The same end can come from different turns.",
+   "one_line": true
   }
  },
  "g3-understand-improper-fractions": {

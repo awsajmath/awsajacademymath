@@ -306,7 +306,8 @@
     "1,000 − 500 = 500.",
     "So the cups have 200 mL, 300 mL and 500 mL."
    ],
-   "why": "1 L is the same as 1,000 mL."
+   "why": "1 L is the same as 1,000 mL.",
+   "one_line": true
   }
  },
  "g2-add-and-subtract-mass": {
@@ -762,7 +763,8 @@
     "Tens: 10 + 10 + 20 + 30 = 70.",
     "So 70 + 10 = 80."
    ],
-   "why": "10 ones make 1 more ten."
+   "why": "10 ones make 1 more ten.",
+   "one_line": true
   }
  },
  "g2-apply-number-bonds-within-10": {
@@ -1011,7 +1013,8 @@
    "mode": "add",
    "p": "Color water in A and B. A > B. Both have more than half a liter.",
    "lines": [
-    "A: {800} mL > B: {600} mL"
+    "A: {800} mL",
+    "B: {600} mL"
    ],
    "draw": {
     "pic": "2 empty measuring pitchers, A and B, the same size. Each has a mark every 100 mL, with labels 200, 400, 600, 800 and 1000 mL. Finished picture: water in A up to 800 mL and in B up to 600 mL."
@@ -1474,7 +1477,8 @@
     "24 − 16 = 8.",
     "So 10 + 6 + 8 = 24 hours."
    ],
-   "why": "A whole day has 24 hours, day and night."
+   "why": "A whole day has 24 hours, day and night.",
+   "one_line": true
   }
  },
  "g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning": {
@@ -1956,7 +1960,8 @@
     "200 + 400 = 600.",
     "So she could pour out 200 mL, then 400 mL."
    ],
-   "why": "All the parts together make 1 L."
+   "why": "All the parts together make 1 L.",
+   "one_line": true
   },
   "e": {
    "mode": "add",
@@ -2214,7 +2219,8 @@
     "200 + 100 + 100 + 100 = 500.",
     "So 500 + 200 + 100 + 100 + 100 = 1,000."
    ],
-   "why": "The weights must add to 1,000 g."
+   "why": "The weights must add to 1,000 g.",
+   "one_line": true
   },
   "e": {
    "mode": "swap",
@@ -2388,7 +2394,8 @@
     "297 − 10 = 287.",
     "So 10 more than 287 is 297."
    ],
-   "why": "More and less are opposites."
+   "why": "More and less are opposites.",
+   "one_line": true
   }
  },
  "g2-find-change-us-dollars-cents": {

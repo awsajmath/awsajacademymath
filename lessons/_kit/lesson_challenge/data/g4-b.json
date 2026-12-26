@@ -232,7 +232,8 @@
     "350 − 250 = 100.",
     "So Mona has 100 more."
    ],
-   "why": "The 2 parts add to 600."
+   "why": "The 2 parts add to 600.",
+   "one_line": true
   },
   "e": {
    "mode": "add",
@@ -1018,7 +1019,8 @@
     "That is 3 jumps.",
     "So the arrow is at mark 3."
    ],
-   "why": "All the intervals are worth the same."
+   "why": "All the intervals are worth the same.",
+   "one_line": true
   },
   "e": {
    "mode": "swap",
@@ -1287,7 +1289,8 @@
     "Now there are 4 thousands and 12 hundreds.",
     "So 5,240 = 4,000 + 1,200 + 40."
    ],
-   "why": "The parts change, but the total stays the same."
+   "why": "The parts change, but the total stays the same.",
+   "one_line": true
   },
   "e": {
    "mode": "swap",
@@ -2299,7 +2302,8 @@
     "Nearest 100: 298 is closer to 300 than to 200.",
     "So both answers are 300."
    ],
-   "why": "Every hundred is also a ten."
+   "why": "Every hundred is also a ten.",
+   "one_line": true
   }
  },
  "g4-round-to-the-nearest-whole-number": {
@@ -2572,7 +2576,8 @@
     "3 seats are empty: 40 − 3 = 37.",
     "So there are 37 people."
    ],
-   "why": "The people and the empty seats make all the seats."
+   "why": "The people and the empty seats make all the seats.",
+   "one_line": true
   },
   "e": {
    "mode": "swap",

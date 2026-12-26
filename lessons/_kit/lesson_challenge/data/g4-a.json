@@ -41,7 +41,8 @@
     "9 hundreds and 1 hundred make 1 thousand.",
     "So 100 more than 4,950 is 5,050."
    ],
-   "why": "10 hundreds are 1 thousand."
+   "why": "10 hundreds are 1 thousand.",
+   "one_line": true
   }
  },
  "g4-3d-shapes": {
@@ -1204,7 +1205,8 @@
     "The second has 6 digits and is less than 101,000: 100,200.",
     "So 99,000 < 99,500 < 100,200 < 101,000."
    ],
-   "why": "More digits means a greater whole number."
+   "why": "More digits means a greater whole number.",
+   "one_line": true
   }
  },
  "g4-compare-calculations": {
@@ -3230,7 +3232,8 @@
     "5,500 − 3,000 = 2,500.",
     "So 2,500 + 3,000 + 2,500 = 8,000."
    ],
-   "why": "Whole minus the parts we know gives the rest."
+   "why": "Whole minus the parts we know gives the rest.",
+   "one_line": true
   }
  },
  "g4-kilograms-and-kilometres": {

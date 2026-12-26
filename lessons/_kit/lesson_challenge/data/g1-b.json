@@ -869,7 +869,8 @@
     "60 − 40 = 20 minutes are left to draw.",
     "So Omar reads for 40 minutes and draws for 20 minutes."
    ],
-   "why": "60 minutes is the same as 1 hour."
+   "why": "60 minutes is the same as 1 hour.",
+   "one_line": true
   },
   "e": {
    "mode": "add",
@@ -2414,10 +2415,10 @@
   "e": {
    "mode": "swap",
    "slide": 24,
-   "p": "Ali and Sara have 60 pens. The pens are in bags of 10. How many bags each?",
+   "p": "Ali and Sara have 60 pens. The pens are in bags of 10. How many bags each? Find 2 ways.",
    "lines": [
     "Ali {4} bags · Sara {2} bags",
-    "Ali {5} bags · Sara {1} bag"
+    "Ali {3} bags · Sara {3} bags"
    ],
    "test": "10*v[0]+10*v[1]==60 and min(v)>0",
    "find": "[(a,6-a) for a in range(1,6)]",

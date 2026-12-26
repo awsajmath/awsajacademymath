@@ -68,8 +68,8 @@ def width(l):
 def cut(l, most=27):
     """a line too wide for a slide, in two parts at a good place: after the arrow, between two sentences, before the last ="""
     if width(l) <= most: return [l]
-    for at in (r' {3,}', r'(?<=[.;]) | · ', r' (?=and )', r'(?<=→) ', r'(?<=[,:]) ', r' (?=has |is worth )', r' (?==)'):
-        P = [m.end() for m in re.finditer(at, l) if l[:m.end()].count('{') == l[:m.end()].count('}') and min(width(l[:m.end()]), width(l[m.end():])) >= width(l) * .2]
+    for at in (r' {3,}', r'(?<=[.;]) | · ', r' (?=and )', r'(?<=→) ', r'(?<=[^ ][,:]) ', r' (?=has |is worth )', r' (?==)'):
+        P = [m.end() for m in re.finditer(at, l) if l[:m.end()].count('(') == l[:m.end()].count(')') and l[:m.end()].count('{') == l[:m.end()].count('}') and min(width(l[:m.end()]), width(l[m.end():])) >= width(l) * .2]
         if '==' in at and width(l) < 40: P = P[1:]
         if P: break
     else: return [l]
@@ -87,6 +87,12 @@ def cuts(L, most=27, whole=False):
     return out
 
 
+def one_line(d, body):
+    """each line of the slide stays on one line, and is made smaller if it must be (one_line.py marks the problems that need it)"""
+    if not d.get('one_line') or '<span style="white-space:nowrap">' in body: return body
+    return ''.join(x if x.startswith('<br') or not x.strip() else f'<span style="white-space:nowrap">{x}</span>' for x in re.split(r'(<br>(?:<span style="display:block;height:[.\d]+em"></span>)?)', body))
+
+
 def slide_body(d, svg):
     import render_html as R, fix_box_words as FB
     def box(x):
@@ -102,7 +108,7 @@ def slide_body(d, svg):
         if sum(map(len, P)) > (3 if svg else 4) or max(W, default=0) < 30: P = [[l] for l in L]      # more rows would only be smaller
         gap = '<br><span style="display:block;height:.4em"></span>' if any(len(p) > 1 for p in P) else '<br>'
         body = gap.join('<br>'.join(map(one, p)) for p in P)
-    if L: pic += f'<div class="frame{"" if svg else " huge"}">{body}</div>'
+    if L: pic += f'<div class="frame{"" if svg else " huge"}">{one_line(d, body)}</div>'
     return pic
 
 

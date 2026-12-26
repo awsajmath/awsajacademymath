@@ -1591,7 +1591,8 @@
     "The day after is Wednesday.",
     "So I write Monday, Tuesday, Wednesday."
    ],
-   "why": "The days always come in the same order."
+   "why": "The days always come in the same order.",
+   "one_line": true
   },
   "e": {
    "mode": "swap",

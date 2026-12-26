@@ -806,7 +806,8 @@
     "Check: 3,650 − 2,400 = 1,250.",
     "So 1,250, 2,400 and 3,650 work."
    ],
-   "why": "Subtraction is the inverse of addition."
+   "why": "Subtraction is the inverse of addition.",
+   "one_line": true
   }
  },
  "g3-compare-amounts-of-money": {
@@ -2108,7 +2109,8 @@
     "5 gems are 5 hundreds: 500 points.",
     "So Sara has 2,000 points and Ali has 500 points."
    ],
-   "why": "2,500 ÷ 100 = 25."
+   "why": "2,500 ÷ 100 = 25.",
+   "one_line": true
   }
  },
  "g3-draw-2-d-shapes-on-a-grid": {
@@ -2285,7 +2287,8 @@
     "4,003 − 4 = 3,999 and 1,256 − 4 = 1,252.",
     "So 3,999 − 1,252 = 2,747, with no exchange."
    ],
-   "why": "The difference stays the same when both numbers change the same way."
+   "why": "The difference stays the same when both numbers change the same way.",
+   "one_line": true
   },
   "e": {
    "mode": "add",
@@ -3211,7 +3214,8 @@
     "5 × 6 = 30.",
     "So 35 × 6 = 180 + 30 = 210."
    ],
-   "why": "The parts can change, but the answer stays the same."
+   "why": "The parts can change, but the answer stays the same.",
+   "one_line": true
   },
   "e": {
    "mode": "add",

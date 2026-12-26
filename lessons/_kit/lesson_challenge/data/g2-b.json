@@ -251,7 +251,8 @@
     "120 + 10 = 130. 130 is less than 150.",
     "So 2 minutes and 10 seconds works."
    ],
-   "why": "Every minute is 60 seconds."
+   "why": "Every minute is 60 seconds.",
+   "one_line": true
   },
   "e": {
    "mode": "add",
@@ -2797,7 +2798,8 @@
     "Double the 6 for the 2s: 12 × 2 = 24.",
     "So 24 is in the 2s, the 4s and the 8s."
    ],
-   "why": "8 is double 4, and 4 is double 2."
+   "why": "8 is double 4, and 4 is double 2.",
+   "one_line": true
   },
   "e": {
    "mode": "add",
@@ -3021,7 +3023,8 @@
     "Make a quarter turn clockwise again. It faces S.",
     "So 2 quarter turns clockwise work."
    ],
-   "why": "2 quarter turns the same way make a half turn."
+   "why": "2 quarter turns the same way make a half turn.",
+   "one_line": true
   }
  },
  "g2-two-way-tables": {
@@ -3285,7 +3288,8 @@
     "Hours are very long: sleep at night.",
     "So each thing has a unit that fits."
    ],
-   "why": "Short things use small units. Long things use big units."
+   "why": "Short things use small units. Long things use big units.",
+   "one_line": true
   }
  },
  "g2-use-am-and-pm": {

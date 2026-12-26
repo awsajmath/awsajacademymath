@@ -223,7 +223,8 @@
     "Check: 41,382 + 33,618 = 75,000.",
     "So 41,382 and 33,618 work."
    ],
-   "why": "The total minus one part is the other part."
+   "why": "The total minus one part is the other part.",
+   "one_line": true
   },
   "e": {
    "mode": "add",
@@ -579,7 +580,8 @@
     "Pick 120° and 110°. 360 − 230 = 130.",
     "So the angles are 120°, 110° and 130°."
    ],
-   "why": "A pentagon splits into 3 triangles."
+   "why": "A pentagon splits into 3 triangles.",
+   "one_line": true
   }
  },
  "g5-angles-in-quadrilaterals": {
@@ -900,7 +902,8 @@
     "1,200 ÷ 1,000 = 1.2.",
     "So 3 packages of 400 g are 1.2 kg."
    ],
-   "why": "1,000 g is the same mass as 1 kg."
+   "why": "1,000 g is the same mass as 1 kg.",
+   "one_line": true
   },
   "e": {
    "mode": "swap",
@@ -1359,7 +1362,8 @@
     "6 × 12 = 72 inches.",
     "So 2 yards = 6 feet = 72 inches."
    ],
-   "why": "A smaller unit needs a greater number."
+   "why": "A smaller unit needs a greater number.",
+   "one_line": true
   },
   "e": {
    "mode": "swap",
@@ -1977,7 +1981,8 @@
     "Each child is 360 ÷ 36 = 10°.",
     "So the angles are 200°, 100° and 60°."
    ],
-   "why": "All the children together make the full circle, 360°."
+   "why": "All the children together make the full circle, 360°.",
+   "one_line": true
   },
   "e": {
    "mode": "add",
@@ -2819,7 +2824,8 @@
     "20 × 2 = 40.",
     "So 40 is between 35 and 50. 2 thirds works."
    ],
-   "why": "The denominator tells how many equal parts."
+   "why": "The denominator tells how many equal parts.",
+   "one_line": true
   }
  },
  "g5-fraction-of-an-amount-find-the-whole": {

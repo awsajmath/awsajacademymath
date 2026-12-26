@@ -1420,7 +1420,8 @@
     "50 dh + 50 dh = 100 dh. That is QR 1.",
     "So QR 5, QR 1, 50 dh and 50 dh make QR 7."
    ],
-   "why": "100 dh is the same as QR 1."
+   "why": "100 dh is the same as QR 1.",
+   "one_line": true
   },
   "e": {
    "mode": "swap",

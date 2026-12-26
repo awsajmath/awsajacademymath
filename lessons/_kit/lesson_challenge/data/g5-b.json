@@ -728,7 +728,8 @@
     "Go 1,000,000 more after the midpoint.",
     "So the end is 6,000,000."
    ],
-   "why": "The midpoint is halfway between the start and the end."
+   "why": "The midpoint is halfway between the start and the end.",
+   "one_line": true
   }
  },
  "g5-numbers-to-1000000": {
@@ -783,7 +784,8 @@
     "Put 0 in the 3 empty columns.",
     "So 503,900 = 500,000 + 3,000 + 900."
    ],
-   "why": "0 in a column is worth 0, so it adds nothing."
+   "why": "0 in a column is worth 0, so it adds nothing.",
+   "one_line": true
   }
  },
  "g5-numbers-to-10000000": {
@@ -839,7 +841,8 @@
     "Put 0 in the 3 empty columns.",
     "So the number is 5,070,406."
    ],
-   "why": "Zeros hold the empty places."
+   "why": "Zeros hold the empty places.",
+   "one_line": true
   }
  },
  "g5-order-fractions-decimals-and-percentages": {
@@ -1253,7 +1256,8 @@
     "We get 36,000. It is less than 100,000.",
     "So 3,600 is one-tenth the size of 36,000."
    ],
-   "why": "÷ 10 undoes × 10."
+   "why": "÷ 10 undoes × 10.",
+   "one_line": true
   },
   "e": {
    "mode": "swap",
@@ -2949,7 +2953,8 @@
     "6 × 1 = 6.",
     "So there are 6 blue beads."
    ],
-   "why": "Every group has the same number of blue beads."
+   "why": "Every group has the same number of blue beads.",
+   "one_line": true
   }
  },
  "g5-use-scale-factors": {
@@ -3218,7 +3223,8 @@
     "The number must be more than 3 and less than 8.",
     "So the numbers are 4, 5, 6 and 7."
    ],
-   "why": "More groups of the same amount make a larger total."
+   "why": "More groups of the same amount make a larger total.",
+   "one_line": true
   }
  }
 }

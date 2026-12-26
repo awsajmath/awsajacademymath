@@ -2,3 +2,11 @@
 k-recognise-numbers-as-words/extra.html
 g1-count-in-2s-5s-and-10s/extra.html
 g1-hours-in-a-day/extra.html
+g1-the-5-and-10-times-tables/extra.html
+g1-two-step-problems-us-dollars-cents/sheet.html
+g2-add-up-to-four-two-digit-numbers/extra.html
+g2-subtract-money-us-dollars-cents/extra.html
+g3-add-two-4-digit-numbers-more-than-one-exchange/sheet.html
+g3-subtract-two-4-digit-numbers-one-exchange/sheet.html
+g2-solve-shorter-by-problems-using-bar-models/extra.html
+g3-compare-amounts-of-money/extra.html
