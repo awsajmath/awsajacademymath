@@ -60,6 +60,10 @@ function judge(p, tool) {
   if (/^(?:[+−]\d[\d,]* to \d[\d,]* · )+\d[\d,]*$/.test(core)) core = core.split(' · ').pop();
   // "33. 7 + 6 = 13: write 3 ones ...": the answer is said first, the rest explains it
   const lead = core.match(/^((?:QR )?[\d.,/]*\d(?: ?[a-z%°²]+)?(?:(?:[;,·] ?| and )[\d.,/]*\d(?: ?[a-z%°²]+)?)*)\. (.+)$/i); if (lead && (lead[2].match(/[a-z]{2,}/gi) || []).length > 2) core = lead[1];
+  // "Draw the money", "Draw the hands", "Draw a bar": the amount or the time is the answer, the rest says how the drawing looks
+  if (/\bdraw\b/i.test(p.words || p.text || '')) core = core.replace(/^((?:QR \d+)?(?: and )?(?:\d+ dh)?): .*\+.*$/, '$1').replace(/^(\d+:\d\d)\. (?:Short|Long) hand.*$/i, '$1').replace(/\bbar from 0 to\b/i, 'bar to');
+  // "9 ones, 0 tenths and 4 hundredths": an empty place need not be said when the whole number is
+  if (/\b0 (?:ones|tens|hundreds|tenths|hundredths)\b/.test(core) && given.length === 1 && has(E, given[0])) core = core.replace(/\b0 (?:ones|tens|hundreds|tenths|hundredths)\b,?/g, ' ');
   const open = /\b(?:e\.g\.|for example|any |such as|answers? (?:may|can|will)|sample|more than one (?:answer|way)|one way:)/i.test(key0), v = key0.match(VERDICT);
   // what each sum of the key comes to
   const sums = [...core.replace(/(\d),(?=\d{3}\b)/g, '$1').matchAll(/[+−×÷*x][^=.;·]*?=\s*(?:QR\s*)?((?:\d+ )?\d+\/\d+|\d+(?:\.\d+)?)(?![\d/]|\s*[+−×÷])/g)].map(m => asked(m[1])[0]);
@@ -99,6 +103,8 @@ function judge(p, tool) {
   if (need.length) {
     let miss = need.filter(x => !has(N, x));
     if (miss.length && /\b(?:QR|riyals?|dh|dirhams?|hours?|h|min|minutes?|cm|m|ft|in|kg|g|L|mL)\b|:/.test(core)) { const A = asked(core); A.forEach((x, i) => { if (i + 1 < A.length && pair(x, A[i + 1])) miss = miss.filter(y => y !== x && y !== A[i + 1]); }); }
+    // riyals compared as dirhams: QR 11 > QR 5 and 75 dh is 1,100 > 575
+    if (/QR [\d,]+(?: and \d+ dh)? [<>] QR/.test(core)) miss = miss.filter(x => !has(E, x * 100));
     // "7 tenths" may be said as 7/10
     if (miss.length) tidy(core).replace(/(\d+) (thirds?|quarters?|fourths?|fifths?|sixths?|sevenths?|eighths?|ninths?|tenths?|twelfths?|hundredths?|thousandths?)\b/gi, (m, n, d) => { const f = n / FRACW[d.toLowerCase()]; if (has(N, f) && !has(given, f)) miss = miss.filter(x => x !== +n); return m; });
     // the tool ends on the last answer, and what it leaves out is only a step on the way there (46 + 4 = 50, 50 + 3 = 53)

@@ -685,6 +685,7 @@
       if (!n.nodeValue.trim()) continue; const p = n.parentElement; if (!p || p.closest(FILL_SKIP) || p.closest('svg')) continue;
       const rg = document.createRange(); rg.selectNodeContents(n); [...rg.getClientRects()].forEach(add);
     }
+    root.querySelectorAll('aw-why').forEach(e => { if (e.shadowRoot) e.shadowRoot.querySelectorAll('span').forEach(x => add(x.getBoundingClientRect())); });   // the sentence start (whystart.js)
     root.querySelectorAll('img, svg, canvas, aw-more, .sbox, .jbox, td, th').forEach(e => {
       if (e.closest(FILL_SKIP) || (e.tagName.toLowerCase() === 'svg' && e.parentElement.closest('svg'))) return; add(e.getBoundingClientRect()); });
     return x1 < x0 ? null : { x: (x0 - t.left) / k, y: (y0 - t.top) / k, w: (x1 - x0) / k, h: (y1 - y0) / k };
@@ -917,6 +918,7 @@
   function fillCellBox(area) {
     fillPicture(area, area.querySelector('.fillin > .wside') ? [0.6, 0.7, 0.8] : [0.6, 0.7]);
     if (area.parentElement && area.parentElement.matches('.cgrid:not(.fillone) > .ccell')) fillStack(area);
+    bigSum(area);
   }
   // a narrow Check box (three across) with one picture (Ana, 11 Dec, M3 option A, "the wording on the top"): the words
   // wrap at their own size across the top, the picture fills the box's width under them, the answer box below. The
@@ -966,6 +968,50 @@
     const small = () => Math.min(...[...inn.children].filter(e => !e.matches('style, script, template') && inkBox(e)).map(e => +e.style.zoom || 1));
     if (small() < 0.5 && A.w > A.h * 3) {
       if (!(fillLine(area, 0.55) > 0) && !(fillSide(area, 0.5, 0.5) > 0)) { unSide(area); fillBlocks(area); } }
+  }
+  /* the number sentence is at least as big as the directions (Tim, 25 Dec, audit R04-3): after a problem is laid out, a line
+     with numbers or answer boxes under or beside the directions ("10 + 7 = 13 + [box]") grows to the directions' size, a
+     short one up to a quarter bigger when there is room. It never takes more lines than before. When there is no room the
+     picture gives some up (about a quarter), then the directions come down a little to meet it; at the most the picture goes
+     to 0.6 of its size and the directions to 34 px. */
+  const SUM_PIC = 0.6, SUM_MORE = 1.25, SUM_READ = 34, SUM_WHY = 0.85;   // SUM_WHY: a sentence start (whystart.js) beside a picture may be a little smaller
+  function sumSize(e) {      // the size its words are drawn at, before its zoom
+    const t = document.createTreeWalker(e, 4, { acceptNode: n => n.nodeValue.trim() && !n.parentElement.closest('.jbox, .sbox, .fn, .fd, style, script') ? 1 : 3 }).nextNode();
+    return parseFloat(getComputedStyle(t ? t.parentElement : e).fontSize);
+  }
+  function bigSum(area) {
+    const inn = area.querySelector(':scope > .fillin'); if (!inn || inn.matches('.fillline, .fillearn')) return;
+    const kids = [...inn.children].filter(e => !e.matches('style, script, template')), z0 = e => +e.style.zoom || 1;
+    const pics = kids.filter(e => e.matches(FILL_PIC)), dirs = kids.filter(e => e.matches('.prompt, .etxt, .ctxt') && e.textContent.trim());
+    const sums = kids.filter(e => e.matches('aw-why') || e.matches('.frame') && !e.querySelector('svg, img') && (/\d/.test(e.textContent) || e.querySelector('.jbox, .sbox')));
+    if (!dirs.length || !sums.length) return;
+    const A = slideRect(area), D = Math.max(...dirs.map(e => sumSize(e) * z0(e))); if (!A.w || !A.h || !D) return;
+    const side = inn.classList.contains('fillside'), wide = e => slideRect(e).w, tall = e => slideRect(e).h / z0(e);
+    const S = sums.map(e => ({ e, f: sumSize(e), z: z0(e), h: tall(e), r: e.matches('aw-why') && pics.length ? SUM_WHY : 1, talk: e.matches('aw-why') || (e.textContent.match(/[A-Za-z]{2,}/g) || []).length > 6 }));   // talk: a sentence of words, it may wrap
+    if (S.every(s => s.f * s.z >= D * s.r * (s.talk ? 1 : SUM_MORE))) return;
+    const css = kids.map(e => [e, e.style.cssText]), words = kids.filter(e => !pics.includes(e)), Wt = Math.max(...words.map(wide));
+    const P = pics.map(e => ({ e, z: z0(e), w: parseFloat(e.style.width) || 0, v: wide(e) })), Dz = dirs.map(e => [e, z0(e)]);
+    const back = () => css.forEach(([e, c]) => { e.style.cssText = c; });
+    // pf: the picture's share of its size, df: the directions', m: the number sentence against the directions
+    const lay = (pf, df, m) => { back();
+      const W = side ? Wt + P.reduce((s, p) => s + p.v, 0) * (1 - pf) : Wt, put = (e, z) => { e.style.zoom = z; e.style.width = (W / z) + 'px'; };
+      if (pf < 1) P.forEach(p => { p.e.style.zoom = p.z * pf; if (p.w) p.e.style.width = (side ? p.w : p.w / pf) + 'px'; });
+      if (side && pf < 1) words.forEach(e => put(e, z0(e)));
+      if (df < 1) Dz.forEach(([e, z]) => put(e, z * df));
+      S.forEach(s => put(s.e, Math.max(s.z, D * df * s.r * (s.talk ? Math.min(m, 1) : m) / s.f))); };
+    const i0 = inkBox(inn), slack = i0 ? Math.max(1, A.y - i0.y, i0.y + i0.h - A.y - A.h) : 1;
+    const fits = () => { const i = inkBox(inn), r = slideRect(inn); if (!i) return true;
+      return Math.max(i.y + i.h, r.y + r.h) - Math.min(i.y, r.y) <= A.h + 1 && i.y >= A.y - slack && i.y + i.h <= A.y + A.h + slack && i.w <= A.w + 1 &&
+        S.every(s => (s.talk || tall(s.e) <= s.h * 1.05) && s.e.scrollWidth <= s.e.clientWidth + 2) && dirs.every(e => e.scrollWidth <= e.clientWidth + 2); };
+    const tryAt = (pf, df, m) => { lay(pf, df, m); return fits(); };
+    const more = (pf, df) => { let lo = 1, hi = SUM_MORE; if (tryAt(pf, df, hi)) return;
+      for (let n = 0; n < 4; n++) { const m = (lo + hi) / 2; if (tryAt(pf, df, m)) lo = m; else hi = m; } lay(pf, df, lo); };
+    // the picture down to 0.75 first, then the directions a little, then more of both; the directions stay readable
+    const seen = new Set(), go = (p0, d0) => { for (let df = 1; df >= d0 - 0.001; df -= 0.05) for (let pf = 1; pf >= (P.length ? p0 : 1) - 0.001; pf -= 0.05) {
+      const k = pf.toFixed(2) + df.toFixed(2); if (seen.has(k) || (df < 0.999 && D * df < SUM_READ)) continue; seen.add(k);
+      if (tryAt(pf, df, 1)) { more(pf, df); return true; } } return false; };
+    if (go(0.75, 1) || go(0.75, 0.85) || go(SUM_PIC, 0.7) || go(SUM_PIC, 0.5) || go(SUM_PIC, 0.35)) return;
+    back();
   }
   // a box and the mark right after it ("□." "□?") stay on one line when the sentence wraps
   function glue(e) {
@@ -1135,7 +1181,7 @@
     area.querySelectorAll(':scope > .fillin.fillearn').forEach(e => { e.classList.remove('fillearn', 'learntop'); e.style.zoom = ''; e.style.width = ''; e.querySelectorAll(':scope > .learn').forEach(x => { x.style.maxWidth = ''; }); const v = e.querySelector(':scope > .lvis'), sv = v && [...v.querySelectorAll('svg, img')].find(x => !x.parentElement.closest('svg'));
       if (sv && sv.dataset.ls != null) { sv.style.cssText = sv.dataset.ls; delete sv.dataset.ls; } });
     area.querySelectorAll('.learn > .lvis [data-gl]').forEach(e => { e.style.cssText = e.dataset.gl; delete e.dataset.gl; });   // growLearn's size off first
-    fillPicture(area, [0.66, 0.74, 0.8]); growLearn(area); learnSide(area); }
+    fillPicture(area, [0.66, 0.74, 0.8]); growLearn(area); learnSide(area); bigSum(area); }
   // a Learn slide built with the picture as its own block (.learn.lsplit, M8): besides the picture rule's layouts, try the
   // key words beside the picture with the rule and "Say it" lines under both, the picture grown into all the room left.
   // The layout with the bigger picture is kept (the rule's layouts keep the words big, but leave the picture small when
@@ -3592,6 +3638,8 @@
   Object.assign(window.AwsajPlayer, { setTool, tool: () => tool, spaceDown: () => spaceDown, spaceUse: () => { spaceUsed = true; } });
   if (PLAYER_DIR && !window.AwsajMagic) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'magic.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'magic.js'; document.body.appendChild(sc); }
+  // the sentence start on "explain" problems (whystart.js)
+  if (PLAYER_DIR && !window.AwsajWhy) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'whystart.js'; document.body.appendChild(sc); }
   // nav.js (Contents and Print, lessons/README.md): go to a slide (and pick a problem on it), or to a problem on the sheet
   // A+ (aplus.js) drives the same functions from its own bar, deck and camera
   Object.assign(window.AwsajPlayer, { aplus: APLUS, setMode, show, setPick, step: d => arrowStep(d), pick: () => pick, popOpen: () => pop >= 0,

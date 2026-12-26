@@ -991,7 +991,47 @@
   function storyEnd(ctx, p) {
     if (ctx.opts.problem != null || ctx.opts.store || ctx.opts.as || !ctx.loaded || !probEl()) return '';
     const ms = window.AwsajMastery && window.AwsajMastery.sum && window.AwsajMastery.sum(probKey());
-    return ms && ms.fin && !planSays(p, ms.fin.replace(/^The answer is |\.$/g, '')) ? ms.fin : '';
+    return ms && ms.fin && !planSays(p, ms.fin.replace(/^The answer is |\.$/g, '')) ? ms.fin : verdictEnd(ctx, p);
+  }
+  // "Is Ali right?", "True or False?": the tool shows the sum, and the slide wants the word. The word comes from the answer key, never
+  // from the tool's own sum, and only when the tool has shown every sum of the key ("So the answer is No, because 21 + 46 = 67, not 58.")
+  function verdictEnd(ctx, p) {
+    if (ctx.parts && ctx.partI < ctx.parts.length - 1) return '';
+    const work = probWork(), K = work.replace(/\([^()]*\)/g, ' '), m = K.match(/^\W*(Yes|No|True|False)\b/); if (!m || (K.match(/\b(?:Yes|No|True|False)\b/g) || []).length !== 1) return '';
+    const want = /^(Yes|True)$/.test(m[1]), said = planText({ steps: p.steps.slice(-1) }).replace(/\bWhy\?.*$/, '');
+    if ((want ? /\b(?:yes|true|right|correct)\b(?<!\bnot \w+)/i : /\b(?:no|not|false|wrong|incorrect)\b/i).test(said)) return '';
+    if (want && /\b(?:not|isn.t) (?:right|true|correct)\b|\bis (?:false|wrong)\b/i.test(said)) return '';      // the tool's own words say the opposite: a person looks at it (the tool check lists it)
+    const N = numsIn((ctx.parts || []).map(o => o.p ? planText(o.p) : '').join(' ') + ' ' + planText(p)), rest = K.slice(m.index + m[0].length), sums = [...rest.matchAll(new RegExp('=\\s*(?:QR\\s*)?(' + PN + ')', 'g'))].map(x => parseNum(x[1])), need = sums.length ? sums : numsIn(rest);
+    const has = v => N.some(k => near(k, v)); if (!(need.length && (need.every(has) || sums.length && has(sums[sums.length - 1])))) return '';
+    const why = verdictWhy(m[1], rest, textOf(probEl(), false, true), said); return `So the answer is ${m[1]}${why ? ', because ' + why.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;') : ''}.`;
+  }
+  // why the word is right, in the answer key's own words: "No. It is QR 20. Khalid counted the notes." -> "it is QR 20". Of the key's
+  // sentences it takes the one with the number the tool ends on. What only tells the student what to do ("Compare the tens") is no reason.
+  const WHY_LOW = /^(?:It|The|Both|Same|They|There|That|This|These|Those|All|Each|Only|Every|Some|One|Two|Three|Four|Five|Six|Seven|Eight|Nine|Ten|When|If|Not|Adding|Counting|We|You|Its|He|She|His|Her|Their|Equal|Fair|Hal(?:f|ves)|Thirds|Fourths|Fifths|Sixths|Eighths|Tens|Ones|Hundreds|Thousands|Tenths|Hundredths|Different|More|Less|Most|After|Before|For|With|Double|Factors|Angles|Points|Bottom|Top|Still|Now|Children|At|In|On|From|To|An|Multiples|Numbers|Digits|Halfway)\b/;
+  const WHY_DO = /^(?:Use|Compare|Count|Look|Add|Subtract|Take|Start|Check|Line|Write|Draw|Try|Think|Multiply|Divide|Find|Work|Read|Put|Move|Make|Change|Keep|Remember|Go|Do|Don.t|Split|Swap|Exchange|Regroup|Round|Trade|Say|See|Turn|Always|Jump|Circle|Break|Estimate|Double \d+ again|Then|So|But|And|Any|Answers?|Accept|Example|Sample|One way|First|Next|Also|Yes|No|True|False|I)\b/;
+  function verdictWhy(word, rest, words, last) {
+    const no = /No|False/.test(word), end = numsIn(last), slide = words.replace(/\s+/g, ' '), LABEL = /^[A-Z]\w*(?: \w+)?: [\d,]+$/;
+    let S = rest.replace(/\b(?:e\.g\.|for example),?\s*/gi, '').replace(/\s+([.,;])/g, '$1').replace(/^[\s.,:;·−–—-]+/, '').split(/(?<=[.!?])\s+(?=[A-Z0-9“])|\s+·\s+/)
+      .map(t => t.trim().replace(/\. (?=[a-z]\b).*$/, '').replace(/[.!\s]+$/, '').replace(/^Because\s+/i, ''));
+    S = S.map((t, i) => LABEL.test(t) && LABEL.test(S[i + 1] || '') ? t + ', ' + S[i + 1] : t).map(t => WHY_DO.test(t) && /^[^:=]*: ./.test(t) ? t.replace(/^[^:]*: /, '') : t);
+    S = S.filter(t => t && t.length <= 90 && !/[?“”]/.test(t) && !WHY_DO.test(t)).map(t => {
+      if (/^(?:−?[\d.,]*\d|\d+ \d+\/\d+|\d+\/\d+)$/.test(t)) return no ? 'the right number is ' + t : '';
+      if (/^(?:[−\d.,;\s]+$|(?:All|Children): )/.test(t)) return '';
+      const m = t.match(/^Missing (.+)$/); if (m) return m[1] + (/ and /.test(m[1]) ? ' are' : ' is') + ' missing';
+      if (/^\d+ (?:groups|rows) of \d+$/.test(t)) return 'there are ' + t;
+      if (/^1 part of /.test(t) || /^\d+ \d+\/\d+ [a-z]+$/.test(t)) return 'it is ' + t;
+      // an amount with no verb: "60 minutes", "3 left and 1 up"
+      if (/^(?:QR )?\d[\d.,/ ]*\b(?![^:]*[=<>:≠+×÷−])(?!.*\b(?:is|are|has|have|makes?|was|were|can|needs?|goes|means|equals?|rounds?|comes|does|leaves?|gives?|costs?|adds?|left over|of)\b)/.test(t))
+        return (/^QR|^\d[\d.,/ ]*(?:dh|cm|m|km|mm|kg|g|L|mL|left|right|up|down|and|tens?|ones?|hundreds?|°|%|o.clock|a\.m|p\.m)\b/.test(t) ? 'it is ' : 'there are ') + t;
+      return t.replace(/^Both (\d+)$/, 'Both are $1');
+    }).filter(t => /[a-z]{2,}|[=<>≠]/.test(t));
+    const has = v => t => numsIn(t).some(x => near(x, v));
+    let t = S.find(t => /^[A-Z]\w* has (?:the )?(?:greater|more|less|smaller)\b(?: area)?$/.test(t)) || (end.length && S.find(has(end[end.length - 1]))) || S.find(t => end.some(v => has(v)(t))) || S[0]; if (!t) return '';
+    if (WHY_LOW.test(t) || (/^A [a-z]+/.test(t) && !/^A (?:is|has|and|was|shows|goes|costs|does|can|covers)\b/.test(t))) t = t[0].toLowerCase() + t.slice(1);
+    // the slide's own wrong number: "21 + 46 = 67, not 58"
+    const e = no && t.match(/^([^=]*[+−×÷][^=]*) = ([\d.,/ ]*\d)$/), i = e ? slide.indexOf(e[1] + ' = ') : -1;
+    const c = i < 0 ? null : slide.slice(i + e[1].length + 3).match(/^\d[\d,]*(?:\.\d+)?(?:\/\d+)?(?! ?[+−×÷/\d]| \d)/);
+    return t + (c && c[0] !== e[2] ? ', not ' + c[0] : '');
   }
   function partsOf(ctx, own) {
     if (ctx.opts.problem != null || ctx.opts.store || ctx.opts.as) return null;
@@ -1089,7 +1129,7 @@
     if (ctx.dplan) p.steps = Object.assign(p.steps.map(z => Object.create(z, { say: { get: () => one1(z.say), enumerable: true } })), p.steps.D0 ? { D0: p.steps.D0 } : null);
     // the part's closing line ("Yes. It makes 13.") goes after the answer, before Why; so does a Mastery story's ("The answer is
     // Hamad.", "0.6 = 6/10.") when the tool's own plan does not say the answer, or not who or what
-    const fin = ctx.dplan && (ctx.part ? ctx.part.fin : storyEnd(ctx, ctx.dplan));
+    const fin = ctx.dplan && (ctx.part ? ctx.part.fin || verdictEnd(ctx, ctx.dplan) : storyEnd(ctx, ctx.dplan));
     if (fin) {
       const k = p.steps.length - 1, z = p.steps[k], f = ` <span class="dm-fin">${fin.replace(/(\d+)\/(\d+)/g, (m, n, d) => fracHTML(n, d))}</span>`, put = t => { const i = t.indexOf('<span class="dm-whyl">'); return i < 0 ? t + f : t.slice(0, i) + f + t.slice(i); };
       p.steps[k] = Object.create(z, { say: { get: () => put(z.say), enumerable: true } });      // the fraction tools' words are made when they are read
