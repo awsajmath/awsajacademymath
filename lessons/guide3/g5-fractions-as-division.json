@@ -16,7 +16,7 @@
    "ask": "What is 1,476 ÷ 4?",
    "look_for": {
     "right": "1: 7 · 2: 7 ninths · 3: 9 · 4: 369",
-    "mistake": "Writes 311: does not carry the remainders to the next digit."
+    "mistake": "Writes 311: does not exchange what is left for the next place."
    }
   },
   {

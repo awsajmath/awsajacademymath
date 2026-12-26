@@ -124,7 +124,7 @@
    "ask": "What is 0.78 + 0.47?",
    "look_for": {
     "right": "0.25; 1.25",
-    "mistake": "Writes 1.15: forgets to carry from the hundredths."
+    "mistake": "Writes 1.15: forgets to exchange 10 hundredths."
    }
   },
   {

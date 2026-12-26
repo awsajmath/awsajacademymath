@@ -25,7 +25,7 @@
    "ask": "What is 1,205 × 4?",
    "look_for": {
     "right": "1: 8 · 2: 36 · 3: 115 · 4: 4,820",
-    "mistake": "Writes 4,800: drops the 2 tens carried from 5 × 4."
+    "mistake": "Writes 4,800: forgets the 2 new tens from 5 × 4."
    }
   },
   {

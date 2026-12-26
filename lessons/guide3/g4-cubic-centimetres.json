@@ -205,7 +205,7 @@
    "ask": "What is the volume of the shape in problem 1?",
    "look_for": {
     "right": "1: 10 cm³ · 2: Any solid of 11 cubes, e.g. a 4 by 2 layer and 3 cubes on top.",
-    "mistake": "Counts only the cubes it can see."
+    "mistake": "Writes 8 for 1: misses the 2 cubes on top."
    }
   },
   {

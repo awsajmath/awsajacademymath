@@ -79,7 +79,7 @@
    "ask": "What is 2,345 + 1,786?",
    "look_for": {
     "right": "4,131",
-    "mistake": "Forgetting to carry: 3,021."
+    "mistake": "Forgetting to exchange: 3,021."
    }
   },
   {

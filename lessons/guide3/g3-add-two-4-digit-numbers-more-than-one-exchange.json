@@ -1,239 +1,29 @@
-{
- "slug": "g3-add-two-4-digit-numbers-more-than-one-exchange",
+{"slug": "g3-add-two-4-digit-numbers-more-than-one-exchange",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we add two 3-digit numbers with more than one exchange.",
-   "ask": "When do we make an exchange?",
-   "look_for": {
-    "right": "When a column makes 10 or more.",
-    "mistake": "Writes a 2-digit number in one column."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes on your own.",
-   "ask": "What is 42 ÷ 6?",
-   "look_for": {
-    "right": "1: 7 · 2: 60 · 3: 2 fifths · 4: 577",
-    "mistake": "Writes 100 minutes in 1 hour: thinks time counts in 100s."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check the warm-up answers.",
-   "ask": "Why is 2 fifths greater than 2 ninths?",
-   "look_for": {
-    "right": "1: 7 · 2: 60 · 3: 2 fifths · 4: 577",
-    "mistake": "Circles 2 ninths: thinks 9 is bigger, so ninths are bigger."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Look at our path: today we add two 3-digit numbers with more than one exchange.",
-   "ask": "What did we learn last lesson?",
-   "look_for": {
-    "right": "We learned to add two 3-digit numbers with one exchange.",
-    "mistake": "Names today’s lesson, not last lesson."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Show me what you already know.",
-   "ask": "How many tens make 1 hundred?",
-   "look_for": {
-    "right": "5: 10 · 6: 6 · 7: 782",
-    "mistake": "Writes 772 for 345 + 437: forgets the small 1."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Let's check what we know.",
-   "ask": "16 tens is 1 hundred and how many tens?",
-   "look_for": {
-    "right": "5: 10 · 6: 6 · 7: 782",
-    "mistake": "Writes 16 for problem 6: does not take 10 tens into the hundred."
-   }
-  },
-  {
-   "n": 7,
-   "say": "In every column, we check for 10 or more, then exchange.",
-   "ask": "Can the small 1 make the next column 10 or more?",
-   "look_for": {
-    "right": "Yes, so we check every column.",
-    "mistake": "Makes only one exchange and stops checking."
-   }
-  },
-  {
-   "n": 8,
-   "say": "I add 348 and 275 with counters.",
-   "ask": "How many ones are there?",
-   "look_for": {
-    "right": "623",
-    "mistake": "Makes only one exchange and writes 613."
-   }
-  },
-  {
-   "n": 9,
-   "say": "I add 735 and 86, starting with the ones.",
-   "ask": "Where do the ones of 86 go?",
-   "look_for": {
-    "right": "821",
-    "mistake": "Lines up 86 under the hundreds and tens."
-   }
-  },
-  {
-   "n": 10,
-   "say": "I say the stem in every column of 357 + 465.",
-   "ask": "How many tens are there with the small 1?",
-   "look_for": {
-    "right": "822",
-    "mistake": "Writes 812: forgets a small 1."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Talk to your partner about who is right and why.",
-   "ask": "What is 4 + 5 + 1 in the tens?",
-   "look_for": {
-    "right": "Sara: 402",
-    "mistake": "Nasser: forgets the small 1 from the ones."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Let's add 248 and 376.",
-   "ask": "How many tens are there with the small 1?",
-   "look_for": {
-    "right": "624",
-    "mistake": "Writes 12 in the tens column."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Ahmed says 567 + 345 has only one exchange.",
-   "ask": "Is the tens column 10 or more?",
-   "look_for": {
-    "right": "False: 2 exchanges. 912",
-    "mistake": "Agrees with Ahmed: forgets the small 1 in the tens."
-   }
-  },
-  {
-   "n": 14,
-   "say": "A farm has 368 chickens and 456 ducks.",
-   "ask": "How many birds are there in all?",
-   "look_for": {
-    "right": "824 birds",
-    "mistake": "Writes 714: misses the exchanges."
-   }
-  },
-  {
-   "n": 15,
-   "say": "In this problem we add 457 and 365.",
-   "ask": "Ask in every column: 10 or more?",
-   "look_for": {
-    "right": "822",
-    "mistake": "722."
-   }
-  },
-  {
-   "n": 16,
-   "say": "In this problem we add 679 and 248.",
-   "ask": "What do you do first?",
-   "look_for": {
-    "right": "927",
-    "mistake": "Writes 17 in the ones."
-   }
-  },
-  {
-   "n": 17,
-   "say": "In this problem we add on grid paper.",
-   "ask": "What do you do first?",
-   "look_for": {
-    "right": "831",
-    "mistake": "Digits not lined up."
-   }
-  },
-  {
-   "n": 18,
-   "say": "In this problem the answer has zeros.",
-   "ask": "What do you do first?",
-   "look_for": {
-    "right": "905",
-    "mistake": "Writes 95."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Put the small digits in the hundreds.",
-   "ask": "Which 2 cards make 10 or more?",
-   "look_for": {
-    "right": "157 + 268 = 425 · 165 + 278 = 443. Check: the ones and the tens both make 10 or more.",
-    "mistake": "Puts 1 and 2 in the ones, so there is no exchange."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Let's check your answers.",
-   "ask": "Why does 905 have a 0 in the tens?",
-   "look_for": {
-    "right": "1: 822 · 2: 927 · 3: 831 · 4: 905 · 5: 157 + 268 = 425 · 165 + 278 = 443. Check: the ones and the tens both make 10 or more.",
-    "mistake": "Writes 631 books: stops before adding the June books."
-   }
-  },
-  {
-   "n": 21,
-   "say": "In this problem we add with 2 exchanges.",
-   "ask": "What do you do first?",
-   "look_for": {
-    "right": "725",
-    "mistake": "Missed small 1s. Note it for tomorrow. This shows Exchanges in every column that needs it."
-   }
-  },
-  {
-   "n": 22,
-   "say": "A farm has 275 goats and 467 sheep.",
-   "ask": "How many animals are there in all?",
-   "look_for": {
-    "right": "742 animals",
-    "mistake": "Writes 632: misses the exchanges."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Check the ones and tens of each sum.",
-   "ask": "Which columns make 10 or more?",
-   "look_for": {
-    "right": "278 + 456 = 734",
-    "mistake": "Circles 234 + 345: thinks 4 + 5 makes 10, but it is 9."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Work out 476 + 259 first.",
-   "ask": "What is 476 + 259?",
-   "look_for": {
-    "right": "True",
-    "mistake": "Circles False without working it out."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Remember the 1 ten from the ones.",
-   "ask": "What do 8 and 6 make?",
-   "look_for": {
-    "right": "178 + 256 = 434 · 188 + 246 = 434 · 198 + 236 = 434. The 2 tens digits add to 12. There are 7 ways.",
-    "mistake": "Uses digits that add to 13. Forgets the exchanged ten."
-   }
-  },
-  {
-   "n": 26,
-   "say": "In this problem we count the exchanges.",
-   "ask": "How many exchanges are in 294 + 528?",
-   "look_for": {
-    "right": "2 (ones 12, tens 12). 822",
-    "mistake": "Circles 1 (missed 9 + 2 + 1). Note who for tomorrow. This shows Sees that a small 1 can."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we add two 3-digit numbers with more than one exchange.", "ask": "When do we make an exchange?", "look_for": {"right": "When a column makes 10 or more.", "mistake": "Writes a 2-digit number in one column."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 42 ÷ 6?", "look_for": {"right": "1: 7 · 2: 60 · 3: 2 fifths · 4: 577", "mistake": "Writes 100 minutes in 1 hour: thinks time counts in 100s."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "Why is 2 fifths greater than 2 ninths?", "look_for": {"right": "1: 7 · 2: 60 · 3: 2 fifths · 4: 577", "mistake": "Circles 2 ninths: thinks 9 is bigger, so ninths are bigger."}},
+  {"n": 4, "say": "Look at our path: today we add two 3-digit numbers with more than one exchange.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to add two 3-digit numbers with one exchange.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 5, "say": "Show me what you already know.", "ask": "How many tens make 1 hundred?", "look_for": {"right": "5: 10 · 6: 6 · 7: 782", "mistake": "Writes 772 for 345 + 437: forgets the small 1."}},
+  {"n": 6, "say": "Let's check what we know.", "ask": "16 tens is 1 hundred and how many tens?", "look_for": {"right": "5: 10 · 6: 6 · 7: 782", "mistake": "Writes 16 for problem 6: does not take 10 tens into the hundred."}},
+  {"n": 7, "say": "In every column, we check for 10 or more, then exchange.", "ask": "Can the small 1 make the next column 10 or more?", "look_for": {"right": "Yes, so we check every column.", "mistake": "Makes only one exchange and stops checking."}},
+  {"n": 8, "say": "I add 348 and 275 with counters.", "ask": "How many ones are there?", "look_for": {"right": "623", "mistake": "Makes only one exchange and writes 613."}},
+  {"n": 9, "say": "I add 735 and 86, starting with the ones.", "ask": "Where do the ones of 86 go?", "look_for": {"right": "821", "mistake": "Lines up 86 under the hundreds and tens."}},
+  {"n": 10, "say": "I say the stem in every column of 357 + 465.", "ask": "How many tens are there with the small 1?", "look_for": {"right": "822", "mistake": "Writes 812: forgets a small 1."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 4 + 5 + 1 in the tens?", "look_for": {"right": "Sara: 402", "mistake": "Nasser: forgets the small 1 from the ones."}},
+  {"n": 12, "say": "Let's add 248 and 376.", "ask": "How many tens are there with the small 1?", "look_for": {"right": "624", "mistake": "Writes 12 in the tens column."}},
+  {"n": 13, "say": "Ahmed says 567 + 345 has only one exchange.", "ask": "Is the tens column 10 or more?", "look_for": {"right": "False: 2 exchanges. 912", "mistake": "Agrees with Ahmed: forgets the small 1 in the tens."}},
+  {"n": 14, "say": "A farm has 368 chickens and 456 ducks.", "ask": "How many birds are there in all?", "look_for": {"right": "824 birds", "mistake": "Writes 714: misses the exchanges."}},
+  {"n": 15, "say": "In this problem we add 457 and 365.", "ask": "Ask in every column: 10 or more?", "look_for": {"right": "822", "mistake": "722."}},
+  {"n": 16, "say": "In this problem we add 679 and 248.", "ask": "What do you do first?", "look_for": {"right": "927", "mistake": "Writes 17 in the ones."}},
+  {"n": 17, "say": "In this problem we add on grid paper.", "ask": "What do you do first?", "look_for": {"right": "831", "mistake": "Digits not lined up."}},
+  {"n": 18, "say": "In this problem the answer has zeros.", "ask": "What do you do first?", "look_for": {"right": "905", "mistake": "Writes 95."}},
+  {"n": 19, "say": "Put the small digits in the hundreds.", "ask": "Which 2 cards make 10 or more?", "look_for": {"right": "157 + 268 = 425 · 165 + 278 = 443. Check: the ones and the tens both make 10 or more.", "mistake": "Puts 1 and 2 in the ones, so there is no exchange."}},
+  {"n": 20, "say": "Let's check your answers.", "ask": "Why does 905 have a 0 in the tens?", "look_for": {"right": "1: 822 · 2: 927 · 3: 831 · 4: 905 · 5: 157 + 268 = 425 · 165 + 278 = 443. Check: the ones and the tens both make 10 or more.", "mistake": "Writes 631 books: stops before adding the June books."}},
+  {"n": 21, "say": "In this problem we add with 2 exchanges.", "ask": "Do we exchange in 8 + 7?", "look_for": {"right": "725", "mistake": "Writes 615: forgets to add the small 1s."}},
+  {"n": 22, "say": "A farm has 275 goats and 467 sheep.", "ask": "How many animals are there in all?", "look_for": {"right": "742 animals", "mistake": "Writes 632: misses the exchanges."}},
+  {"n": 23, "say": "Check the ones and tens of each sum.", "ask": "Which columns make 10 or more?", "look_for": {"right": "278 + 456 = 734", "mistake": "Circles 234 + 345: thinks 4 + 5 makes 10, but it is 9."}},
+  {"n": 24, "say": "Work out 476 + 259 first.", "ask": "What is 476 + 259?", "look_for": {"right": "True", "mistake": "Circles False without working it out."}},
+  {"n": 25, "say": "Remember the 1 ten from the ones.", "ask": "What do 8 and 6 make?", "look_for": {"right": "178 + 256 = 434 · 188 + 246 = 434 · 198 + 236 = 434. The 2 tens digits add to 12. There are 7 ways.", "mistake": "Uses digits that add to 13. Forgets the exchanged ten."}},
+  {"n": 26, "say": "In this problem we count the exchanges.", "ask": "How many exchanges are in 294 + 528?", "look_for": {"right": "2 (ones 12, tens 12). 822", "mistake": "Circles 1: misses the exchange in the tens, 9 + 2 + 1."}}
+ ]}

@@ -43,7 +43,7 @@
    "ask": "What is 623 + 358?",
    "look_for": {
     "right": "5: 981 · 6: 1 · 7: M",
-    "mistake": "Forgetting to carry: 971."
+    "mistake": "Forgetting to exchange: 971."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "How many ones make 1 ten?",
    "look_for": {
     "right": "5: 981 · 6: 1 · 7: M",
-    "mistake": "Not carrying the 1 ten in 3 + 8 = 11."
+    "mistake": "Not adding the new ten from 3 + 8 = 11."
    }
   },
   {
@@ -60,7 +60,7 @@
    "say": "Line up the ones, add from the right, and exchange when a column has 10 or more.",
    "ask": "What do we do when a column makes 13?",
    "look_for": {
-    "right": "Write 3 and carry 1 to the next column.",
+    "right": "Write 3 and exchange 10 for 1 in the next column.",
     "mistake": "Writing 13 in one column."
    }
   },
@@ -79,7 +79,7 @@
    "ask": "What is 34,608 + 29,087?",
    "look_for": {
     "right": "63,695",
-    "mistake": "Forgetting to carry: 53,685."
+    "mistake": "Forgetting to exchange: 53,685."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Add from the ones and carry when you need to.",
+   "say": "Add from the ones and exchange when you need to.",
    "ask": "What is 245,872 + 136,519?",
    "look_for": {
     "right": "382,391",
-    "mistake": "Forgetting a carried 1: 381,391."
+    "mistake": "Forgetting to add an exchanged 1: 381,391."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "What is 46,729 + 28,456?",
    "look_for": {
     "right": "1: 75,185 · 2: a) − 200,000, then + 1",
-    "mistake": "Forgetting to carry: 64,175."
+    "mistake": "Forgetting to exchange: 64,175."
    }
   },
   {

@@ -3,7 +3,7 @@
  "module": "g1_find_a_quarter",
  "new": {
   "exit-0": {
-   "item": "dict(wide=True, multistep=False, prompt=\"Share 24 into 4 equal groups. Find a quarter of 24.\", svg=plates([0, 0, 0, 0], empty=True), work=big(f\"{Q} of 24 = {{B}}\"), a=\"6\")",
+   "item": "dict(wide=True, multistep=False, prompt=\"Share 24 into 4 equal groups. Find a fourth of 24.\", svg=plates([0, 0, 0, 0], empty=True), work=big(f\"{Q} of 24 = {{B}}\"), a=\"6\")",
    "num": {
     "16": "24"
    },

@@ -193,10 +193,10 @@
   {
    "n": 22,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is (−3, 2) reflected in the y-axis?",
+   "ask": "Which number changes when we reflect in the x-axis?",
    "look_for": {
     "right": "(1, −1) (3, −1) (1, −4)",
-    "mistake": "Writes (−3, −2) for 2: changes y, not x."
+    "mistake": "Writes (−1, 1): changes x, not y."
    }
   },
   {

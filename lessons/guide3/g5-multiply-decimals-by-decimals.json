@@ -25,7 +25,7 @@
    "ask": "What is 2,345 × 6?",
    "look_for": {
     "right": "1: 42 · 2: > · 3: 14,070 · 4: 48 m²",
-    "mistake": "Writes 12,840 for 3: writes each product's ones digit and drops the carried digits."
+    "mistake": "Writes 12,840 for 3: writes the ones digit of each product and forgets to exchange."
    }
   },
   {
