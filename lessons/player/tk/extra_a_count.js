@@ -315,13 +315,100 @@
   function grow(Q, k, L0) { const A = L0 || Q, S = Q.slice(1).map((v, i) => [`${i ? '' : `Start at {${Q[0]}}. `}${Q[i]} × ${k} = ${A.includes(v) ? `*${v}*` : v}.${i === Q.length - 2 ? ` The numbers are ${A.map(x => `*${x}*`).join(', ')}.` : ''}`, { L: k, t: Q.slice(0, i + 2).join(', '), G: range(k, j => ({ n: Q[i], c: 'rby'[j] })) }]); return mk(`× ${k} : *${A.join(',_')}*`, S, `Each number is ${k} times the one before.`, `Multiply by *${k}* each time.`); }
   function fdiv(t, g, what, ans, lo, hi, top) { const k = Math.floor(t / g), r = t % g; return share(t, g, { say: `There are {${t}} ${what}. Share them with {${g}} children.`, un: ['child', 'children'], put: 'Give 1 to each child', mid: [`Cut ${r === 1 ? 'the 1 left over' : `each of the ${r} left over`} into ${g} equal parts. Each child gets [${r}/${g}] more.`, ''], fin: `${t} ÷ ${g} = ${ans} ${what}. That is between *${lo}* and *${hi}*.`, eq: `${t} ÷ ${g} = *${k}_${r}/${g}*`, why: `${g} × ${k} = ${g * k}, and ${r} more to share.`, echo: `Each child gets *${k}* and *${r}/${g}*.`.replace(/(\d+)\/(\d+)/, '$1/$2') }); }
 
+  /* ---- makers for the lessons added 26 Dec */
+  const facL = n => [...new Set(fp(n).flat())].sort((p, q) => p - q), rows1 = n => ({ L: 1, t: `Pairs of ${n}`, G: fp(n).map((p, i) => ({ l: p.join(' × '), n, cols: p[1], b: 0, id: `m${n}_${i}` })) });
+  // common factors of two numbers, from the rows each one makes
+  function comF(p, q, fin) { const A = facL(p), B = facL(q), C = A.filter(v => B.includes(v)), g = Math.max(...C); return mk(`common_factors: *${C.join(',_')}*`, [[`Put {${p}} counters in equal rows. Factors of ${p}: [${A.join(', ')}].`, rows1(p)], [`Now {${q}}. Factors of ${q}: [${B.join(', ')}].`, rows1(q)], [fin || `Find the numbers in both lists. The common factors are ${ands(C.map(v => `*${v}*`))}.`, { G: [p, q].map((n, i) => ({ n, cols: g, b: 0, c: i ? 'b' : 'r', t: `${n} = ${n / g} × ${g}`, id: 'w' + i })) }]], 'A common factor is a factor of both.', `*${g}* is a factor of both.`); }
+  // is k a factor of each number: rows of k, the ones left over in yellow
+  function rowK(N, k, S, why, echo, eq) { const g = z => ({ L: N.length, G: N.map((n, i) => ({ n, cols: k, b: 0, c: 'r'.repeat(n - n % k) + 'y'.repeat(n % k), t: z ? (n % k ? `${n % k} left over` : `${n / k} ${n / k === 1 ? 'row' : 'rows'} of ${k}`) : String(n), id: 'n' + i, r: z > 1 && !(n % k) ? 'b' : 0 })) }); return mk(eq, S.map((w, i) => [w, g(i)]), why, echo); }
+  function prime(N, v, k, why) { return mk(`prime: *${v}*`, [[`Put each number in rows of {${k}}.`, { G: N.map(n => ({ n, cols: k, b: 0, t: String(n), id: 'n' + n })) }], [`${ands(N.filter(n => n % k === 0).map(n => `[${n}]`))} make full rows of ${k}. They are not prime.`, { G: N.map(n => ({ n, cols: k, b: 0, c: 'r'.repeat(n - n % k) + 'y'.repeat(n % k), t: String(n), id: 'n' + n, r: n % k ? 0 : 'r' })) }], [`${v} does not. Rows of 2${v > 9 && k === 3 ? ', 3 or 4' : ''} leave some over. Only 1 row of ${v} works. *${v}* is prime.`, { t: `${v} = 1 × ${v}`, G: [{ n: v, cols: v, b: 0, r: 'b' }] }]], why || 'A prime has only 2 factors.', `*${v}* is prime.`); }
+  // the same things in groups of 2, 4, 6: how many wholes
+  function wholes(Z, nm) { const L = Z.map(([t, k]) => t / k); return mk(L.map((v, i) => `${Z[i][0]}/${Z[i][1]} = *${v}*`).join(' , '), Z.map(([t, k], i) => [`${k} ${nm[i]} make 1 whole. Put {${t}} in groups of {${k}}: [${t / k}] groups. ${t}/${k} = *${t / k}*.${i === Z.length - 1 ? ` The answers are ${L.map(v => `*${v}*`).join(', ')}.` : ''}`, { t: `${t}/${k} = ${t / k} wholes`.replace(/(\d+)\/(\d+)/, '$1 ' + nm[i]), G: range(t / k, () => ({ n: k })) }]), 'A whole is all of its equal parts.', `*${Z[0][1]}* ${nm[0]} make *1* whole.`); }
+  function threes(Z) { return mk(Z.map(z => z[2]).join(' , '), Z.map(([t, w], i) => [`${w} Groups of 3: count ${range(t / 3, j => (j + 1) * 3).join(', ')}. That is *${t / 3}* groups.${i === Z.length - 1 ? ` The missing numbers are ${Z.map(z => `*${z[0] / 3}*`).join(', ')}.` : ''}`, { L: Math.min(6, t / 3), t: `${t / 3} × 3 = ${t}`, G: range(t / 3, () => ({ n: 3 })) }]), 'Each group is 3.', `*${Z[0][0] / 3}* groups of *3* make *${Z[0][0]}*.`); }
+  // circle n of a bigger group: 1 number for each thing
+  function circ(n, w, th, fin, why, echo) { return c => { const tr = c.k === 'numbertrack', V = { ...Object.fromEntries(range(n, i => [i + 1, '#cfe8d8'])) }, k = pic(c), g = z => tr ? { from: 1, to: w, m: z ? n : 1, v: z ? V : {}, on: z > 1 ? [n] : [], t: z > 1 && w > n ? `${n} circled, ${w - n} not circled` : '' } : { G: z ? [{ n, c: k, id: 'a', r: 'b', t: 'circled' }, { n: w - n, c: k, id: 'b', b: 0, t: 'not circled' }] : [{ n: w, c: k, b: 0 }] }; return mk(`circled: *${n}*`, [[`Touch 1 ${th} for each number. Start at [1].`, g(0)], [`Count and stop at {${n}}: ${range(n, i => i + 1).join(', ')}.`, g(1)], [fin, g(2)]], why || 'The last number tells how many.', echo || `Stop at *${n}*.`); }; }
+  function ordT(N, fin, eq, why, echo, on) { const V = Object.fromEntries(N.map(v => [v, '#ffd9a8'])), Q = N.slice().sort((p, q) => p - q); return mk(eq, [[`Find ${ands(N.map(v => `{${v}}`))} on the track.`, { from: 0, to: 10, v: V }], [`Read from left to right. The first is the smallest: ${Q.map(v => `[${v}]`).join(', ')}.`, { from: 0, to: 10, v: V, m: Q[0], t: Q.join(', ') }], [fin, { from: 0, to: 10, v: V, on: on || N, t: Q.join(', ') }]], why || 'Numbers get greater as we count on.', echo); }
+  const ordUp = N => { const Q = N.slice().sort((p, q) => p - q); return ordT(N, `From smallest to greatest: *${Q.join(', ')}*.`, `*${Q.join(',_')}*`, '', `Smallest to greatest: *${Q.join(', ')}*.`); }, ordNo = N => { const Q = N.slice().sort((p, q) => p - q); return ordT(N, `It is *False*. *${N[0]}* is the greatest, not the smallest. The order is *${Q.join(', ')}*.`, `*${Q.join(',_')}*`, '', `Start with the smallest, *${Q[0]}*.`); };
+  // count each kind, then all of them
+  function cats(Z, O) { O = O || {}; return c => { const C = ['r', 'b', 'g'], w = sum(Z.map(z => z[1])), th = c.k === 'countmat', g = z => ({ L: 1, al: 1, t: z > 1 && !O.pick ? `${Z.map(x => x[1]).join(' + ')} = ${w}` : '', G: Z.map(([l, n], i) => ({ l: z ? `${l}: ${n}` : l, n, cols: Math.max(...Z.map(x => x[1])), b: 0, c: th ? l.replace(/s$/, '') : (O.c || C)[i], r: z > 1 && O.pick === l ? 'b' : 0 })) }), say = Z.map(([l, n]) => `${l} {${n}}`).join(', ');
+    if (O.pick) { const [p, q] = Z, m = O.pick === p[0] ? p : q, n = m === p ? q : p; return mk(`${O.ask}: *${m[0]}*`, [['Look at each group.', g(0)], [`Count each group: ${say}.`, g(1)], [`Circle the *${m[0]}*. *${m[1]}* is ${O.ask} than ${n[1]}.`, g(2)]], O.ask === 'more' ? 'The one with some left over has more.' : 'The shorter row has fewer.', `*${m[1]}* is ${O.ask} than *${n[1]}*.`); }
+    const run1 = Z.slice(1).map(([, n], i) => { const f = sum(Z.slice(0, i + 1).map(x => x[1])); return range(n, j => f + j + 1).join(', '); }).join(', '); return mk(`${Z.map(z => z[1]).join(' + ')} = *${w}*`, [['Look at each group.', g(0)], [`Count each group: ${say}.`, g(1)], [`Count on from ${Z[0][1]}: ${run1}. The total is *${w}*.`, g(2)]], 'The total is all of the groups together.', `The total is *${w}*.`); }; }
+  // a tower on the track: 10, then the ones
+  function tower(n, fin) { const k = n - 10, V = z => Object.fromEntries([[10, '#ffe27a']].concat(z ? range(k, i => [11 + i, '#a9cdf5']) : [])); return mk(`10 + ${k} = *${n}*`, [['Start at {10}: *10* yellow cubes.', { from: 10, to: 20, m: 10, v: V(0) }], [`Add blue cubes. Count on: ${range(k, i => 11 + i).join(', ')}.`, { from: 10, to: 20, m: n, v: V(1) }], [fin || `*10* yellow cubes and *${k}* blue cubes. *${n}* has *10* and *${k}*.`, { from: 10, to: 20, m: n, v: V(1), on: [n], t: `${n} has 10 and ${k}` }]], `${n} is ${k} more than 10.`, `*${n}* has *10* and *${k}*.`); }
+  // 2 or 3 parts of a small number
+  function made(P, th, A, fin, why) { return c => { const n = sum(P), q = c.k === 'dotcards' ? 'd' : 'r', g = z => ({ G: P.map((v, i) => ({ n: v, c: q, id: 'p' + i, t: z ? String(v) : '' })), t: z > 1 ? `${n} is made up of ${ands(P)}` : '' }); return mk(`${n}: *${P.join('_and_')}*`, [[`Count the ${th}: {${n}}.`, { G: [{ n, c: q, b: 0 }] }], [`${A} Count each part: ${ands(P.map(v => `[${v}]`))}.`, g(1)], [fin, g(2)]], why || 'We did not add or take away any.', `*${n}* is made up of ${ands(P.map(v => `*${v}*`))}.`); }; }
+  // is it fair: the 2 plates, 1 to 1
+  function fair(m, n, fin, A, B) { const ok = m === n, w = two(A || 'left', m, B || 'right', n, fin, ok ? 'Fair means the same for each one.' : 'It is not fair when 1 plate has more.', ok ? `*${m}* and *${n}* is fair.` : `*${m}* and *${n}* is not fair.`, 'r', 'r'); w.eq = ok ? `${m} and ${n} : *fair*` : `${m} and ${n} : *not_fair*`; return w; }
+  function zero(m, n, th, fin, A, B) { return c => { const q = pic(c), g = z => G({ n: m, c: q, t: z ? String(m) : A, r: z > 1 && !m ? 'b' : 0, id: 'a', cols: 2, e: 0 }, { n, c: q, t: z ? String(n) : B, r: z > 1 && !n ? 'b' : 0, id: 'b', cols: 2 }); return mk('empty = *0*', [['Look at the 2 pictures.', g(0)], [`Count the ${th}: [${m}] and [${n}].`, g(1)], [fin, g(2)]], 'Zero means none.', `Empty is *zero* ${th}.`); }; }
+  function pl4(Z, ok, fin, say, echo) { const g = z => ({ G: Z.map((n, i) => ({ n: sum(arr(n)), d: Array.isArray(n) ? 0 : 1, c: 'r', cols: Array.isArray(n) ? 3 : 0, t: z ? String(sum(arr(n))) : '', r: z > 1 && ok.includes(i) ? 'b' : 0 })) }); return mk(`dots: *${sum(arr(Z[ok[0]]))}*`, [['Look at the dots. Do you see small groups?', g(0)], [say, g(1)], [fin, g(2)]], 'We can see small groups fast.', echo); }
+
+  Object.assign(TB, {
+    'g1-add-three-1-digit-numbers': { 'youdo-6': () => mk('5 + 8 + 5 *=* 8 + 10 , 3 + 7 + 4 *≠* 15', [['Add 5 and 5 first: that is {10}. Then 10 and 8 make [18].', { L: 1, al: 1, G: [{ l: '5 + 8 + 5', n: 18, c: 'rrrrrrrrrryyyyyyyy', cols: 10, b: 0, id: 'a' }] }], ['8 + 10 is [18] too. 18 = 18, so the first one is *True*.', { L: 1, al: 1, G: [{ l: '5 + 8 + 5', n: 18, c: 'rrrrrrrrrryyyyyyyy', cols: 10, b: 0, id: 'a' }, { l: '8 + 10', n: 18, c: 'rrrrrrrrrryyyyyyyy', cols: 10, b: 0, id: 'b' }] }], ['3 and 7 make {10}. 10 and 4 make [14], not 15. The second one is *False*.', { L: 1, al: 1, G: [{ l: '3 + 7 + 4', n: 14, c: 'rrrrrrrrrryyyy', cols: 10, b: 0, id: 'c' }] }]], 'Look for 2 numbers that make 10.', '*3 + 7 + 4* is *14*.') },
+    'g1-find-the-whole': { 'ido-1': () => { const g = z => ({ G: range(3, i => ({ n: i && !z ? 0 : 4, e: i && !z ? 4 : 0, c: i ? 'y' : 'r', id: 'p' + i, t: z ? String(4 * i + 4) : i ? '' : 'eaten' })) }); return mk('1/3 of *12* = 4', [['1 of 3 equal parts is {4} candies.', g(0)], ['Every part is the same. Put [4] in each part.', g(1)], ['Count in 4s: 4, 8, 12. There were *12* candies. 1/3 of *12* = 4.', g(1)]], '3 × 4 = 12.', '*3* groups of *4* make *12*.'); } },
+    'g1-the-5-times-table': { 'ido-0': () => mk('3 × 5 = *15*', [['1 hand is {5} fingers.', { H: [5], u: [5] }], ['2 hands: 5, [10].', { H: [5, 5], u: [5, 10] }], ['3 hands: 5, 10, *15*. 3 groups of 5 is 3 × 5 = *15*.', { H: [5, 5, 5], u: [5, 10, 15], b: [15] }]], '5 + 5 + 5 = 15.', '*3* groups of *5* make *15*.') },
+    'g2-add-two-numbers-across-a-10': { 'youdo-3': () => { const Z = [[7, 8, '427 + 268'], [8, 4, '308 + 154'], [8, 1, '238 + 141'], [2, 5, '562 + 135']], g = z => ({ L: 2, G: Z.map(([p, q, t]) => ({ n: p + q, f: p + q > 10 ? 20 : 10, c: 'r'.repeat(p) + 'y'.repeat(q), t: z ? `${p} + ${q} = ${p + q}` : t, r: z > 1 && p + q > 9 ? 'b' : 0 })) }); return mk('exchange: *427_+_268* , *308_+_154*', [['Look only at the ones in each addition. Red and yellow are the ones.', g(0)], ['Add the ones: 7 + 8 = [15], 8 + 4 = [12], 8 + 1 = [9], 2 + 5 = [7].', g(1)], ['15 and 12 are 10 or more. Circle *427 + 268* and *308 + 154*. Not 238 + 141 or 562 + 135.', g(2)]], '10 ones make 1 ten.', '*10* ones or more: exchange.'); } },
+    'g2-multiples-of-5-and-10': { 'warm-3': fracOf(1, 2, 8) },
+    'g2-the-3-times-table': { 'wedo-3': () => threes([[27, 'First: how many 3s make {27}?', '*9* × 3 = 27'], [18, 'Next: {18} ÷ 3.', '18 ÷ 3 = *6*'], [30, 'Last: how many 3s make {30}?', '3 × *10* = 30']]), 'youdo-8': () => threes([[21, 'First: how many 3s make {21}?', '*7* × 3 = 21'], [24, 'Next: {24} ÷ 3.', '24 ÷ 3 = *8*'], [36, 'Last: how many 3s make {36}?', '3 × *12* = 36']]) },
+    'g3-understand-improper-fractions': { 'youdo-1': () => wholes([[12, 2], [12, 4], [12, 6]], ['halves', 'fourths', 'sixths']), 'youdo-5': () => wholes([[15, 3], [15, 5], [20, 10]], ['thirds', 'fifths', 'tenths']) },
+    'g4-add-fractions-within-1': { 'warm-1': () => prime([9, 15, 17, 21], 17, 3) },
+    'g5-write-and-interpret-numerical': { 'warm-1': () => prime([21, 23, 27], 23, 3) },
+    'g5-common-factors': { 'ido-1': () => comF(12, 8), 'ido-2': () => comF(12, 20), 'youdo-0': () => comF(6, 9), 'youdo-3': () => comF(20, 50),
+      'pre-1': () => rowK([21], 7, ['Put {21} counters in rows of {7}.', 'There are [3] full rows. None are left over.', '*Yes*, 7 is a factor of 21. 7 × 3 = *21*.'], 'A factor leaves none over.', '*7* is a factor of *21*.', '7 × *3* = 21'),
+      'wedo-0': () => comF(15, 24, 'Both: *1* and *3*. 15 only: 5, 15. 24 only: 2, 4, 6, 8, 12, 24. The common factors are *1* and *3*.'), 'youdo-1': () => comF(8, 10, 'Both: *1* and *2*. 8 only: 4, 8. 10 only: 5, 10.'),
+      'wedo-1': () => rowK([30, 45], 15, ['15 is a factor of both numbers. Wafa has {30}: 2 rows of 15.', 'The next number that makes rows of 15 is [45]. It is between 20 and 50.', "Tamim's number is *45*. Factors of 45: 1, 3, 5, 9, 15, 45. Common with 30: 1, 3, 5, 15."], '45 is a multiple of 15.', '*15* is a factor of *30* and *45*.', 'number: *45*'),
+      'wedo-3': () => rowK([5, 8], 1, ['Try any 2 numbers, like {5} and {8}. Make rows of {1}.', '5 rows of 1, and 8 rows of 1. None are left over.', '*Yes*. *1* is a factor of every number, so it is always a common factor.'], '1 × any number is that number.', '*1* is a factor of every number.', '*1* is a common factor'),
+      'youdo-8': () => rowK([8, 14], 2, ['Try any 2 even numbers, like {8} and {14}. Make rows of {2}.', '8 is 4 rows of 2. 14 is 7 rows of 2. None are left over.', '*Yes*. *2* is a factor of every even number.'], 'An even number is 2 × a whole number.', '*2* is a factor of every even number.', '*2* is a common factor'),
+      'youdo-2': () => rowK([32, 44], 4, ['Put {32} and {44} in rows of {4}.', '32 ÷ 4 = [8] rows. 44 ÷ 4 = [11] rows. None are left over.', '*Yes*, 4 is a common factor. 32 ÷ 4 = *8* and 44 ÷ 4 = *11*.'], '4 is a factor of both numbers.', '*4* is a factor of *32* and *44*.', '32 ÷ 4 = *8* , 44 ÷ 4 = *11*'),
+      'youdo-5': () => { const g = (N, k) => ({ G: N.map((n, i) => ({ n, cols: k, b: 0, c: 'r'.repeat(n - n % k) + 'y'.repeat(n % k), t: n % k ? `${n}: ${n % k} left over` : `${n}: ${n / k} rows of ${k}`, id: 'n' + i })) }); return mk('*True* , *False* , *True*', [['Is 5 a common factor of {15} and {20}? Both make full rows of 5. *True*.', g([15, 20], 5)], ['Is 4 a common factor of {12} and {18}? 18 has [2] left over. *False*: 4 is not a factor of 18.', g([12, 18], 4)], ['Is 1 a common factor of {7} and {9}? Both make rows of 1. *True*. The answers are *True, False, True*.', g([7, 9], 1)]], 'A common factor is a factor of both.', '*4* is not a factor of *18*.'); } },
+    'g5-rules-of-divisibility': { 'pre-0': () => { const g = t => ({ t, G: [{ n: 96, cols: 24, b: 0, c: t ? 'r'.repeat(24) + 'y'.repeat(24) : 'r' }] }); return mk('4 × *24* = 96', [['Put {96} counters in {4} equal rows.', g('')], ['Each row has [24]. None are left over.', g('4 rows of 24')], ['*Yes*, 96 is a multiple of 4. 4 × *24* = *96*.', g('4 × 24 = 96')]], '4 × 20 = 80 and 4 × 4 = 16. 80 + 16 = 96.', '*96* is a multiple of *4*.'); }, 'wedo-3': () => div12(36, 93), 'youdo-9': () => div12(48, 69),
+      'youdo-6': () => { const g = (k, t) => ({ G: [{ n: 15, cols: k, b: 0, c: 'r'.repeat(15 - 15 % k) + 'y'.repeat(15 % k), t }] }); return mk('15 ÷ 5 = 3 , 15 ÷ 10 = *1_r_5*', [['Test one number. Put {15} in rows of {5}: 3 full rows. 15 is divisible by 5.', g(5, '3 rows of 5')], ['Now put {15} in rows of {10}: 1 full row and [5] left over.', g(10, '5 left over')], ['*No*. *15* is divisible by *5* but not by *10*.', g(10, '5 left over')]], '1 example is enough to show it is false.', '*15* is not divisible by *10*.'); } },
+    'g5-substitution': { 'pre-2': () => { const g = z => ({ L: 4, G: range(3, i => ({ n: 5, t: z ? String(5 * i + 5) : '' })).concat(z ? [{ n: 1, c: 'y', t: '1 more' }] : []) }); return mk('3 × 5 + 1 = *16*', [['Do × first. Make {3} groups of {5}.', g(0)], ['Count: 5, 10, 15. Then put [1] more.', g(1)], ['3 × 5 = 15. 15 + 1 = *16*.', { ...g(1), t: '15 + 1 = 16' }]], 'We do × before +.', '*15* and *1* more is *16*.'); }, 'warm-1': () => scaleUp('red bead', 'blue beads', 1, 4, 3, 'There are {3} red beads, so make [3] groups.', '3 groups of 4 blue: 3 × 4 = *12* blue beads.'), 'youdo-1': () => { return mk('4a = 4 × 6 = *24*', [['4a means 4 × a. Make {4} groups of a.', { G: range(4, () => ({ n: 0, f: 6, t: 'a' })) }], ['a = 6. Put {6} in each group.', { G: range(4, () => ({ n: 6, f: 6, t: 'a = 6' })) }], ['Count in 6s: 6, 12, 18, 24. 4a = *24*.', { G: range(4, i => ({ n: 6, f: 6, t: String(6 * i + 6) })) }]], '4 × 6 = 24.', '*4* times *6* is *24*.'); } },
+    'k-1-less': { 'wedo-4': no1(6), 'youdo-10': no1(7) },
+    'k-add-ones-using-number-bonds': { 'wedo-3': () => bonds(16, [[14, 2], [10, 6], [13, 3]], [[15, 2]], 'Circle *14 + 2*, *10 + 6* and *13 + 3*. 15 + 2 makes 17.'), 'youdo-9': () => bonds(18, [[11, 7], [10, 8], [14, 4]], [[11, 8]], 'Circle *11 + 7*, *10 + 8* and *14 + 4*. 11 + 8 makes 19.'), 'youdo-2': () => { const g = (n, t) => ({ L: 2, t, G: [{ n: 10, f: 10, id: 'a', t: '10' }, { n, f: 10, c: 'rrrryyy', id: 'b', t: String(n) }] }); return mk('14 + 3 = *17*', [['14 is {10} and {4}.', g(4, '')], ['Add 3 to the ones: 4 + 3 = [7].', g(7, '4 + 3 = 7')], ['10 and 7 make *17*. 14 + 3 = *17*.', g(7, '14 + 3 = 17')]], 'The ten stays the same.', '*14* and *3* make *17*.'); } },
+    'k-addition-add-together': { 'pre-1': () => mk('1 less than 10 = *9*', [['A full ten frame is {10}. Start at 10.', { from: 5, to: 10, m: 10 }], ['1 space is empty. Go back 1: [9].', { from: 5, to: 10, m: 9 }], ['There are *9* counters.', { from: 5, to: 10, m: 9, on: [9] }]], '9 and 1 more is 10.', '1 less than *10* is *9*.') },
+    'k-count-from-20-to-50': { 'warm-2': () => two('top', 6, 'bottom', 4, 'The *bottom row* has fewer: *4*.', 'The top row has 2 with no partner.', '*4* is fewer than *6*.') },
+    'k-count-objects-from-a-larger-group': { 'exit-0': circ(5, 7, 'apple', 'Circle *5* apples. The last number I said was *5*.'), 'exit-1': circ(4, 9, 'ball', '*4* balls are circled. Count the rest: 1, 2, 3, 4, 5. *5* are not circled.'), 'ido-1': circ(3, 8, 'car', 'Circle *3* cars. The last number I said was *3*.'), 'wedo-2': circ(3, 8, 'apple', '*3* apples are circled. Count the rest: 1, 2, 3, 4, 5. *5* are not circled.'), 'wedo-3': circ(5, 7, 'frog', 'It is *False*. Ebtisam circled only *1* frog. Circle *5* frogs.', '1 is not enough. Count on to 5.'), 'youdo-3': circ(4, 7, 'ball', 'Circle *4* balls. The last number I said was *4*.'), 'youdo-5': circ(6, 9, 'car', 'Circle *6* cars. The last number I said was *6*.'), 'youdo-7': circ(4, 7, 'cube', 'It is *False*. Noor has *7* cubes. Noor needs only *4* cubes.', 'Stop at 4. Do not take them all.'), 'youdo-9': circ(6, 8, 'bear', 'It is *False*. Ebtisam circled only *1* bear. Circle *6* bears.', '1 is not enough. Count on to 6.') },
+    'k-find-a-quarter-of-a-quantity': { 'youdo-7': () => mk('half: *6* , fourth: *3*', [['There are {12} counters.', G({ n: 12, cols: 6, b: 0 })], ['Half: share into 2 equal groups. Each group has *6*.', { G: range(2, () => ({ n: 6, t: '6' })) }], ['A fourth: share into 4 equal groups. Each group has *3*. Half of 12 is *6*. A fourth of 12 is *3*.', { L: 4, G: range(4, () => ({ n: 3, cols: 2, t: '3' })) }]], 'A fourth is half of a half.', 'A fourth of *12* is *3*.') },
+    'k-heavier-and-lighter': { 'pre-1': () => two('red', 5, 'blue', 3, 'The *red* row has more. *5* is more than *3*.', '', '*5* is more than *3*.') },
+    'k-make-arrays': { 'exit-0': c => { const k = pic(c), g = (n, t) => ({ t, G: [{ n, c: k === 'r' ? 'r' : k, cols: 4, b: 0 }] }); return mk('*2* rows of *4* : *8*', [['Count 1 row: 1, 2, 3, 4. A row has {4}.', g(4, '1 row of 4')], ['Count the rows: 1, 2. There are {2} rows of 4.', g(8, '2 rows of 4')], ['Count them all: 4, 8. There are *2* rows of *4*. There are *8* in all.', g(8, '8 in all')]], '4 and 4 make 8.', '*2* rows of *4* make *8*.'); } },
+    'k-order-objects-and-numbers': { 'exit-0': () => ordUp([5, 2, 8]), 'wedo-2': () => ordUp([6, 3, 9]), 'youdo-1': () => ordUp([2, 7, 4]), 'youdo-2': () => ordUp([1, 9, 4]), 'exit-1': () => ordT([7, 4, 9], 'The smallest is *4*. Circle *4*.', 'smallest: *4*', '', '*4* is the smallest.', [4]), 'youdo-4': () => ordT([8, 3, 5], 'The last is the greatest: *8*. Circle *8*.', 'greatest: *8*', '', '*8* is the greatest.', [8]), 'youdo-6': () => ordT([0, 6, 5], 'Now read from right to left: *6, 5, 0*. That is greatest to smallest.', '*6,_5,_0*', '', 'Greatest to smallest: *6, 5, 0*.'), 'wedo-3': () => ordNo([9, 4, 1]), 'youdo-9': () => ordNo([8, 6, 2]),
+      'youdo-7': () => { const V = { 2: '#ffd9a8', 8: '#ffd9a8' }, B = { ...V, ...Object.fromEntries([3, 4, 5, 6, 7].map(v => [v, '#cfe8d8'])) }; return mk('fits: *5* , *7*', [['Find {2} and {8} on the track.', { from: 0, to: 10, v: V }], ['The number must be between 2 and 8. Look at [1], [5], [7], [9].', { from: 0, to: 10, v: B }], ['*5* and *7* are between 2 and 8. They fit. 1 is too small. 9 is too big.', { from: 0, to: 10, v: B, on: [5, 7] }]], 'The order goes from smallest to greatest.', '*5* and *7* are between *2* and *8*.'); } },
+    'k-part-whole-model': { 'pre-1': () => { const g = z => G({ n: 4, c: 'r', b: 0 }, { n: 3, c: 'y', b: 0, r: z ? 'b' : 0, t: z ? '3 yellow' : '' }); return mk('yellow: *3*', [['Look at the 2 colors: red and yellow.', g(0)], ['Touch only the yellow ones. Count: 1, 2, 3.', g(1)], ['*3* counters are yellow.', g(1)]], 'We do not count the red ones.', '*3* are yellow.'); } },
+    'k-recognise-a-quarter-of-a-quantity': { 'exit-1': () => eqs([2, 2, 3, 1], '*No*. The groups are *not equal*. These are not fourths.', 'Fourths are 4 equal groups.', 'Fourths must be equal.', { each: 'plate', say: 'Look at the 4 plates.' }), 'youdo-6': () => eqs([3, 3, 2, 4], '*No*. The groups are *not equal*. These are not fourths.', 'Fourths are 4 equal groups.', 'Fourths must be equal.', { each: 'plate', say: 'Look at the 4 plates.' }) },
+    'k-recognise-equal-groups': { 'pre-1': () => two('A', 5, 'B', 3, '*Plate A* has more. *5* is more than *3*.', '', '*5* is more than *3*.'), 'pre-2': () => two('first', 3, 'second', 3, '*Yes*, *3* is the same as *3*.', '', '*3* is the same as *3*.') },
+    'k-sort-into-categories-count-each-group': { 'exit-0': cats([['balls', 4], ['bears', 3]]), 'exit-1': cats([['frogs', 5], ['cats', 3]]), 'ido-0': cats([['apples', 3], ['cars', 2]]), 'ido-1': cats([['red', 4], ['blue', 3]]), 'wedo-0': cats([['yellow', 5], ['red', 3]], { c: ['y', 'r'] }), 'wedo-1': cats([['cookies', 6], ['balls', 4]]), 'wedo-2': cats([['cars', 4], ['bears', 6]], { pick: 'cars', ask: 'fewer' }), 'youdo-0': cats([['apples', 3], ['balls', 2]]), 'youdo-1': cats([['cars', 3], ['balls', 4]]), 'youdo-2': cats([['frogs', 4], ['birds', 2]]), 'youdo-3': cats([['cars', 3], ['boats', 4]]), 'youdo-4': cats([['bears', 3], ['balls', 4], ['cars', 2]]), 'youdo-5': cats([['balloons', 5], ['bananas', 7]], { pick: 'bananas', ask: 'more' }), 'youdo-6': cats([['cookies', 7], ['stars', 5]]), 'youdo-8': cats([['apples', 5], ['pears', 4], ['oranges', 3]]) },
+    'k-subtraction-take-away-how-many-left': { 'pre-0': () => away(6, 2, 'r', 'counters', 'are crossed out', '*4* are left.') },
+    'pk-build-numbers-beyond-10-14-20': { 'ido-0': () => tower(14), 'ido-1': () => tower(18), 'wedo-0': () => tower(16, 'There are *16* cubes. *16* has *10* and *6*.'), 'wedo-2': () => tower(17), 'wedo-4': () => tower(20), 'youdo-3': () => tower(19) },
+    'pk-composition-of-1-2-and-3': { 'exit-0': made([2, 1], 'dots', 'Put 2 dots in 1 hoop and 1 in the other.', '*3* is made up of *2* and *1*. Another way is right too.'), 'ido-0': made([1, 1], 'sheep', 'Put 1 sheep in each field.', '*2* is made up of *1* and *1*.'), 'ido-1': made([2, 1], 'sheep', 'Put 2 sheep in 1 field and 1 in the other.', '*3* is made up of *2* and *1*.'), 'wedo-1': made([3, 0], 'sheep', 'All 3 sheep go in 1 field. The other field is empty.', 'The other field has *0*. *3* is made up of *3* and *0*.', 'Zero means none.'), 'wedo-2': made([1, 2], 'beanbags', 'Put 1 in 1 hoop and 2 in the other.', '*3* is made up of *1* and *2*.'), 'wedo-4': made([1, 1, 1], 'apples', 'Give 1 apple to each child.', '*3* is made up of *1* and *1* and *1*.'), 'youdo-1': made([1, 2], 'sheep', 'Draw 1 sheep in 1 field and 2 in the other.', '*1 and 2* make *3*. *2 and 1*, *3 and 0* or *0 and 3* are right too.'), 'youdo-5': made([1, 2], 'dots', 'Move 1 dot to make a new way.', '*3* is made up of *1* and *2*. A different way is right too.'), 'warm-3': c => fewT(3, 1, 'left', 'right', 'The plate on the *left* has more. It has *3* apples.', pic(c)) },
+    'pk-composition-of-6-7-and-8': { 'exit-0': () => bond1(4, 2, '*2* spots go on the other wing. *4* and *2* make *6*.', { s1: 'The whole is {6}. 1 wing has {4} spots.', s2: 'Draw more spots until there are 6. Count the new ones: 1, 2.' }) },
+    'pk-conceptual-subitising-to-10': { 'exit-0': () => mk('6 and 2 : *8*', [['I see 1 group of {6}. It is 5 and 1.', G({ n: 6, f: 10 })], ['I see 1 group of {2}. Count on: 7, 8.', G({ n: 8, f: 10, c: 'rrrrrryy' })], ['I see *6* and *2*. There are *8*.', G({ n: 8, f: 10, c: 'rrrrrryy', t: '6 and 2 make 8' })]], 'We can see the 2 small groups.', '*6* and *2* make *8*.') },
+    'pk-deepen-understanding': { 'pre-0': () => two('left', 3, 'right', 5, 'The plate on the *right* has more. It has *5*.', '', '*5* is more than *3*.') },
+    'pk-double-to-8-make-a-double': { 'ido-0': () => mk('double 1 : *2*', [['Put {1} in. Hold up 1 finger.', { H: [1, 0], u: [1, ''] }], ['Hold up 1 more on the other hand: the same.', { H: [1, 1], u: [1, 1] }], ['Count: 1, 2. *2* strawberries come out. Double *1* is *2*.', { H: [1, 1], u: [1, 1], t: '1 and 1 make 2' }]], 'A double has the same on both sides.', 'Double *1* is *2*.') },
+    'pk-explore-even-and-odd': { 'exit-0': () => evod([4, 5], '*4* is *even*. *5* is *odd*.', '4 : *even* , 5 : *odd*'), 'youdo-2': () => evod([5], '*5* spots: *2* pairs and *1* left over. So *5* is *odd*.', '5 : *odd*'), 'youdo-4': () => evod([3, 4], 'The *green* alien has *4* eyes. *4* is *even*. Circle the green alien.', 'even : *4*'), 'pre-1': c => { const k = pic(c), g = z => ({ L: 2, G: [3, 3, 3, 2].map((n, i) => ({ n, c: k, id: 'g' + i, t: z ? String(n) : i < 2 ? 'top' : 'bottom', r: z > 1 && i < 2 ? 'b' : 0 })) }); return mk('top: *3_and_3*', [['Look at the top box and the bottom box.', g(0)], ['Count each group. Top: [3] and [3]. Bottom: [3] and [2].', g(1)], ['Circle the *top* box. It has *3* and *3*: the same.', g(2)]], 'Every one has a partner.', '*3* and *3* are the same.'); } },
+    'pk-explore-sharing': { 'exit-0': () => fair(5, 2, '*No*, it is not fair. 1 plate has *5* and 1 has *2*.'), 'ido-0': () => fair(4, 2, 'It is *not fair*. *4* is more than *2*.'), 'wedo-0': () => fair(4, 4, 'It is *fair*: *4* shells and *4* shells.'), 'wedo-1': () => fair(3, 3, 'It is *fair*: *3* cars and *3* cars.'), 'youdo-0': () => fair(3, 3, 'The *top* plates are *fair*: *3* and *3*. Circle them.'), 'youdo-1': () => fair(3, 1, '*No*, it is not fair. *3* is more than *1*.'), 'wedo-2': () => { const g = (p, q, z) => ({ L: 1, al: 1, G: [{ l: 'left', n: p, cols: 5, b: 0, id: 'a', r: z ? 'g' : 0 }, { l: 'right', n: q, c: q > 3 ? 'rrry' : 'r', cols: 5, b: 0, id: 'b', r: z ? 'g' : 0 }] }); return mk('*4* and *4* : *fair*', [['Count each plate: {5} and {3}. It is not fair.', g(5, 3)], ['Move *1* cookie to the other plate.', g(4, 4)], ['Now it is *4* and *4*. It is *fair*.', g(4, 4, 1)]], 'Fair means the same for each one.', '*4* and *4* is fair.'); } },
+    'pk-sharing': { 'pre-0': () => fair(2, 2, '*Yes*, it is *fair*. Each plate has *2* apples.') },
+    'pk-find-0-to-5': { 'wedo-3': () => mk('3 dots = *3* fingers', [['Count the dots: 1, 2, 3. Stop at {3}.', { from: 0, to: 5, m: 3 }], ['Count the fingers: 1, 2, 3. Stop at [3].', { from: 0, to: 5, m: 3, v: { 3: '#cfe8d8' } }], ['The number *3*, *3* dots and *3* fingers are partners.', { from: 0, to: 5, m: 3, on: [3] }]], 'They all stop at 3.', '*3* dots, *3* fingers: the same.') },
+    'pk-introduce-zero': { 'exit-0': zero(0, 4, 'dates', 'Circle *plate A*. It has *zero* dates.', 'A', 'B'), 'ido-1': zero(0, 4, 'apples', 'The *empty* tree has *zero* apples. The other tree has 4.', 'empty tree', 'tree'), 'wedo-0': zero(0, 2, 'fish', 'The *empty* bowl has *zero* fish.', 'empty bowl', 'bowl'), 'youdo-0': zero(2, 0, 'fish', 'Circle the bowl on the *right*. It has *zero* fish.', 'left', 'right'), 'youdo-1': zero(0, 3, 'apples', 'Circle the tree on the *left*. It has *zero* apples.', 'left', 'right'), 'youdo-2': zero(3, 0, 'dates', 'Circle the plate on the *right*. It has *zero* dates.', 'left', 'right') },
+    'pk-represent-0-to-5': { 'ido-0': () => mk('*4* = 4 fingers = 4 counters', [['Hold up fingers and count: 1, 2, 3, 4.', { from: 0, to: 5, m: 4 }], ['Put 4 counters on the five frame: 1, 2, 3, 4.', { from: 0, to: 5, m: 4, v: Object.fromEntries([1, 2, 3, 4].map(v => [v, '#cfe8d8'])) }], ['Find the number *4*. *4* fingers, *4* counters and the number *4* are the same.', { from: 0, to: 5, m: 4, on: [4] }]], 'They all show how many.', 'They all show *4*.'), 'wedo-2': () => mk('shells: *3*', [['Touch 1 shell at a time. Start at 1.', { from: 0, to: 5, m: 1 }], ['Count: 1, 2, 3. Stop at {3}.', { from: 0, to: 5, m: 3 }], ['Here are *3* shells.', { from: 0, to: 5, m: 3, on: [3] }]], 'The last number tells how many.', 'There are *3* shells.'), 'pre-1': () => mk('no fingers = *0*', [['Close your hand. No fingers are up.', { H: [0] }], ['No fingers is [0]. We say zero.', { H: [0], u: [0] }], ['The *0* is in the *middle*. Circle it.', { H: [0], u: [0], b: [0] }]], 'Zero means none.', 'No fingers is *0*.') },
+    'pk-subitise-4-and-5': { 'youdo-0': () => pl4([4], [0], 'The *first* plate has *4* dots. Color it.', 'I see 2 and 2. That is [4].', '*2* and *2* make *4*.'), 'youdo-1': () => pl4([4, 5], [1], 'The plate on the *right* has *5* dots. Color it.', 'Left: 2 and 2 is [4]. Right: 4 and 1 is [5].', '*4* and *1* make *5*.'), 'youdo-2': () => pl4([4, 5], [0], 'The plate on the *left* has *4* dots. Color it.', 'Left: [4] dots. Right: [5] dots.', '*4* is 1 less than *5*.'), 'youdo-4': () => pl4([5, 4, [2, 3]], [0, 2], 'The *first* plate and the *last* plate have *5* dots. Circle them.', 'First: [5]. Middle: [4]. Last: 2 and 3 is [5].', '*2* and *3* make *5*.'), 'youdo-5': () => { const g = z => G({ n: z ? 5 : 2, c: 'rryyy', e: z ? 0 : 3, cols: 3, t: z > 1 ? '2 and 3 make 5' : '' }); return mk('draw *5*', [['Draw {2} dots.', g(0)], ['Draw 3 more: 3, 4, 5. Stop at 5.', g(1)], ['There are *5* dots: 2 and 3. Any way to draw *5* is right.', g(2)]], '2 and 3 make 5.', '*2* and *3* make *5*.'); } },
+    'pk-verbal-counting-patterns': { 'ido-1': () => mk('19 → *20*', [['Here is {19}: 10 and 9.', { L: 2, G: F(19) }], ['Put 1 more. The frame is full.', { L: 2, G: F(20) }], ['After 19 comes *20*. That is a new ten.', { L: 2, t: '20', G: F(20) }]], '20 is 1 more than 19.', 'After *19* comes *20*.') }
+  });
+  function fewT(m, n, A, B, fin, k) { return two(A, m, B, n, fin, '', '', k, k); }
+  function no1(n) { return c => { const k = pic(c), g = z => G({ n, c: k, cols: n, b: 0, x: z ? 1 : 0, t: z > 1 ? `${n - 1} left` : '' }); return mk(`${n} − 1 = *${n - 1}*`, [[`Start with {${n}} cubes.`, g(0)], ['1 less: take 1 away.', g(1)], [`*${n - 1}* are left. It is *False*. 1 less than ${n} is *${n - 1}*. ${n + 1} is *1* more.`, g(2)]], 'Less means fewer, so we take away.', `1 less than *${n}* is *${n - 1}*.`); }; }
+  function evod(N, fin, eq) { const g = z => ({ L: 1, al: 1, G: N.map(n => ({ l: String(n), n, cols: Math.ceil(n / 2), b: 0, c: z && n % 2 ? 'r'.repeat((n - 1) / 2) + 'y' + 'r'.repeat((n - 1) / 2) : 'r', id: 'n' + n, t: z > 1 ? (n % 2 ? 'odd' : 'even') : '' })) }); const o1 = N.find(n => n % 2); return mk(eq, [['Put them in pairs: 2 and 2.', g(0)], [`Look for 1 with no partner. [${o1}] has 1 left over.`, g(1)], [fin, g(2)]], 'Even: every one has a partner. Odd: 1 is left over.', o1 && N.length === 1 ? `*${o1}* is odd.` : '*4* is even.'); }
+  function div12(p, q) { const g = (n, k, t) => ({ t, G: [{ n, cols: Math.ceil(n / k), b: 0, c: 'r'.repeat(n) }] }), row = (n, k) => { const m = Math.floor(n / k), r = n % k; return { t: `${k} rows of ${m}: ${r} left over`, G: [{ n, cols: m, b: 0, c: 'r'.repeat(m * k) + 'y'.repeat(r) }] }; }; return mk(`${p}: *÷3,_÷4,_÷12* , ${q}: *÷3*`, [[`Put {${p}} in 12 equal rows: ${p / 12} in each. None are left over, so check *÷ 12*.`, g(p, 12, `12 rows of ${p / 12}`)], [`12 is 3 × 4, so ${p} makes 3 rows and 4 rows too. Check *÷ 3* and *÷ 4*.`, g(p, 4, `4 rows of ${p / 4}`)], [`Put {${q}} in 3 equal rows: ${q / 3} in each. Check *÷ 3*.`, g(q, 3, `3 rows of ${q / 3}`)], [`In 4 rows, [${q % 4}] is left over. So ${q} is not divisible by 4 or 12. ${p}: *÷ 3, ÷ 4, ÷ 12*. ${q}: only *÷ 3*.`, row(q, 4)]], 'A number divisible by 12 is divisible by 3 and 4.', `*${q}* is divisible by *3*, not *4*.`); }
+
   /* ---- the same tool twice on one problem (two set-ups): only the first one is played, a second button would show the same steps */
   const TWICE = new Set([
+    'g1-add-three-1-digit-numbers|youdo-6|counters|14',
     'g1-add-two-2-digit-numbers-across-a-10|youdo-0|tenframe|0-2',
     'g1-bonds-to-10|youdo-4|dotcards|10-4',
     'g1-compare-number-sentences|wedo-1|counters|18-9',
     'g1-compare-number-sentences|youdo-4|counters|19-10',
     'g1-subtract-across-10|exit-1|counters|6',
+    'g2-add-two-numbers-across-a-10|youdo-3|tenframe|7-8',
+    'g2-add-two-numbers-across-a-10|youdo-3|tenframe|7-8-2',
+    'g2-add-two-numbers-across-a-10|youdo-3|tenframe|8-4-2',
     'g2-measure-and-estimate-in-inches-and-feet|warm-1|counters|12-2',
     'g2-multiplication-equal-groups|pre-1|counters|11',
     'g2-multiplication-equal-groups|youdo-2|counters|12',
@@ -351,17 +438,22 @@
     'k-order-numbers-to-20|wedo-4|tenframe|3',
     'k-order-numbers-to-20|youdo-8|tenframe|9',
     'k-order-numbers-to-20|youdo-9|tenframe|12-2',
+    'k-order-objects-and-numbers|youdo-7|numbertrack|10',
     'k-recognise-a-half-of-a-quantity|wedo-1|sharemat|6-3',
+    'k-sort-into-categories-count-each-group-and-find-the-total|wedo-1|countmat|4',
     'k-subtraction-finding-the-difference|youdo-3|numbertrack|9',
     'pk-1-less|youdo-4|dotcards|5',
     'pk-bonds-to-10-2-parts|youdo-4|dotcards|10-4',
     'pk-composition-to-10|exit-0|dotcards|6-4',
     'pk-composition|exit-0|counters|5',
+    'pk-explore-even-and-odd|exit-0|tenframe|5',
+    'pk-explore-even-and-odd|youdo-4|tenframe|3',
     'pk-find-6-7-and-8|wedo-3|counters|8-yellow',
     'pk-how-many-did-i-take-away|pre-0|counters|3-red',
     'pk-subitise-0-to-5|youdo-4|counters|4-red']);
   /* ---- problems where the tool's own steps never reach the answer: the steps here are played instead */
   const FIRST = new Set([
+    'g1-add-three-1-digit-numbers|youdo-6|counters',
     'g1-bonds-to-10|youdo-4|dotcards',
     'g1-compare-number-sentences|exit-1|tenframe',
     'g1-compare-number-sentences|wedo-1|counters',
@@ -369,11 +461,14 @@
     'g1-recognise-equal-groups|exit-0|counters',
     'g1-recognise-equal-groups|youdo-1|counters',
     'g1-unit-fractions|youdo-5|sharemat',
+    'g2-add-two-numbers-across-a-10|youdo-3|tenframe',
     'g2-multiples-of-10|ido-1|tenframe',
     'g2-multiples-of-10|wedo-2|tenframe',
     'g2-multiples-of-10|youdo-3|tenframe',
     'g2-multiples-of-10|youdo-9|tenframe',
     'g2-subtract-two-numbers-across-a-10|pre-0|tenframe',
+    'g2-the-3-times-table|wedo-3|sharemat',
+    'g2-the-3-times-table|youdo-8|sharemat',
     'g3-divide-a-1-digit-number-by-10|wedo-3|sharemat',
     'g3-factor-pairs|wedo-2|counters',
     'g3-factor-pairs|youdo-4|counters',
@@ -384,12 +479,19 @@
     'g3-properties-of-multiplication-commutative-identity-and-distributive|youdo-3|counters',
     'g3-the-3-6-and-9-times-tables|pre-2|sharemat',
     'g3-the-3-6-and-9-times-tables|wedo-3|sharemat',
+    'g3-understand-improper-fractions|youdo-1|sharemat',
+    'g3-understand-improper-fractions|youdo-5|sharemat',
     'g3-use-factor-pairs|youdo-4|sharemat',
     'g3-years-months-weeks-and-days|exit-0|sharemat',
     'g4-divide-with-remainders|ido-2|sharemat',
     'g4-equivalent-fractions-and-decimals-hundredths|warm-1|counters',
     'g4-factors|wedo-3|counters',
     'g5-2-step-function-machines|youdo-4|sharemat',
+    'g5-common-factors|ido-2|counters',
+    'g5-common-factors|pre-1|counters',
+    'g5-common-factors|youdo-2|counters',
+    'g5-common-factors|youdo-3|counters',
+    'g5-common-factors|youdo-5|counters',
     'g5-end-of-year-investigation-projects|exit-1|sharemat',
     'g5-end-of-year-investigation-projects|ido-1|sharemat',
     'g5-end-of-year-investigation-projects|pre-2|sharemat',
@@ -404,34 +506,51 @@
     'g5-primes-to-100|ido-0|counters',
     'g5-primes-to-100|pre-1|counters',
     'g5-primes-to-100|wedo-1|counters',
+    'g5-rules-of-divisibility|youdo-6|sharemat',
+    'k-1-less|wedo-4|objects',
+    'k-1-less|youdo-10|objects',
+    'k-add-ones-using-number-bonds|youdo-2|tenframe',
     'k-count-backwards-within-10|exit-0|fingers',
     'k-count-backwards-within-10|ido-2|fingers',
     'k-count-in-10s|youdo-0|tenframe',
+    'k-count-objects-from-a-larger-group|exit-1|numbertrack',
+    'k-count-objects-from-a-larger-group|wedo-2|numbertrack',
     'k-fewer-more-same|exit-0|objects',
     'k-fewer-more-same|wedo-1|objects',
     'k-fewer-more-same|youdo-3|objects',
     'k-fewer-more-same|youdo-4|objects',
+    'k-find-a-quarter-of-a-quantity|youdo-7|counters',
     'k-find-and-make-number-bonds-to-20|youdo-7|tenframe',
+    'k-make-arrays|exit-0|countmat',
     'k-make-equal-groups-sharing|youdo-7|counters',
     'k-near-doubles|exit-1|counters',
     'k-near-doubles|youdo-7|counters',
+    'k-order-objects-and-numbers|youdo-7|numbertrack',
     'k-recognise-a-half-of-a-quantity|exit-0|objects',
+    'k-sort-into-categories-count-each-group-and-find-the-total|wedo-1|countmat',
     'k-understand-10|exit-0|dotcards',
     'k-understand-10|wedo-3|countmat',
     'k-understand-10|youdo-11|countmat',
     'k-understand-11-12-and-13|pre-0|countmat',
     'k-understand-14-15-and-16|pre-1|countmat',
     'pk-bonds-to-10-3-parts|wedo-4|counters',
+    'pk-composition-of-1-2-and-3|youdo-5|counters',
     'pk-composition-of-1-5|exit-0|tenframe',
     'pk-composition-of-4-and-5|wedo-4|tenframe',
     'pk-continue-patterns-beyond-10-14-20|pre-0|numbertrack',
+    'pk-explore-even-and-odd|youdo-2|objects',
     'pk-find-9-and-10|youdo-5|counters',
     'pk-make-arrangements-of-10|exit-0|counters',
     'pk-make-pairs-odd-and-even|exit-0|tenframe',
     'pk-represent-1-2-and-3|youdo-4|objects',
     'pk-represent-6-7-and-8|youdo-1|fingers',
     'pk-represent-6-7-and-8|youdo-2|fingers',
-    'pk-subitise-0-to-5|youdo-4|counters']);
+    'pk-subitise-0-to-5|youdo-4|counters',
+    'pk-subitise-4-and-5|youdo-0|counters',
+    'pk-subitise-4-and-5|youdo-1|counters',
+    'pk-subitise-4-and-5|youdo-2|counters',
+    'pk-subitise-4-and-5|youdo-5|counters',
+    'pk-verbal-counting-patterns|ido-1|tenframe']);
   const slug = () => (/\/lessons\/([^/]+)\//.exec(location.pathname) || [])[1] || '', keyOf = P => P && P.key != null ? P.key : (() => { try { return window.AwsajPlayer.currentProblem().key; } catch (e) { return ''; } })();
   const nums = s => (String(s).match(/\d+(?:,\d{3})*(?:\.\d+)?/g) || []).map(x => +x.replace(/,/g, ''));
   const KEYS = 'counters objects dotcards tenframe fingers countmat sharemat numbertrack rekenrek', sig = c => [c.n, c.count, c.count2, c.frames, c.total, c.each, c.to, c.rows, c.color, c.start && c.start[0], c.parts && c.parts[0], c.hide && 'h'].filter(v => v != null).join('-');
