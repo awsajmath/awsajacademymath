@@ -103,6 +103,8 @@
     if (shown) { const s = shown; shown = null; s.el.remove(); s.b.setAttribute('aria-pressed', 'false'); refit(s.sec); }
     if (pdf && pdf.classList.contains('open')) { pdf.classList.remove('open'); pdf.querySelectorAll('.wp-ar,.wp-x').forEach(x => x.remove()); pdf.querySelector('[data-wp="ar"]').setAttribute('aria-pressed', 'false'); put(); }
   }
+  // a long problem is fitted smaller, and the X with it: keep the X at least 34 pixels on the screen, so a finger can hit it
+  function bigX(x, sec) { for (let n = 0; n < 3; n++) { const w = x.getBoundingClientRect().width; if (!w || w >= 32) return; x.style.width = x.style.height = x.offsetWidth * 34 / w + 'px'; refit(sec); } }
   const refit = sec => { if (sec.classList.contains('on')) P.refit(); };
   // the PDF view's free area: between the pens and the Guide, above the bottom bar
   function area() {
@@ -130,7 +132,7 @@
     const open = b.getAttribute('aria-pressed') === 'true'; stop(); hide(); if (open) return;
     b.setAttribute('aria-pressed', 'true');
     const sec = b.closest('section');
-    if (sec) { const el = words(r[0]); el.append(closer()); sec.querySelector('.prompt').appendChild(el); shown = { el, b, sec }; refit(sec); } else showBar(r[0]);
+    if (sec) { const el = words(r[0]); el.append(closer()); sec.querySelector('.prompt').appendChild(el); shown = { el, b, sec }; refit(sec); bigX(el.lastChild, sec); } else showBar(r[0]);
     arabic(r, b);
   }
   function pair(t) {
