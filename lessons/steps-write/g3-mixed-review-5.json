@@ -1,0 +1,122 @@
+{
+ "wedo-0": {
+  "goal": "We find: 274 rounded to the nearest 10.",
+  "steps": [
+   "274 is between 270 and 280.",
+   "Halfway is 275. 274 is closer to 270.",
+   "274 rounds to 270."
+  ],
+  "why": "5 or more goes up. 4 or less stays down.",
+  "say": [
+   "274 is between 270 and 280.",
+   "Halfway is 275.",
+   "274 rounds to 270."
+  ],
+  "answer": "274 rounds to 270."
+ },
+ "wedo-1": {
+  "goal": "We find: the 2 division facts for 7 × 8 = 56.",
+  "steps": [
+   "The total is 56. It goes first when we divide.",
+   "56 shared into 7 equal groups: 56 ÷ 7 = 8.",
+   "56 shared into 8 equal groups: 56 ÷ 8 = 7."
+  ],
+  "why": "Multiplication and division use the same 3 numbers.",
+  "say": [
+   "The total goes first.",
+   "56 ÷ 7 = 8.",
+   "56 ÷ 8 = 7."
+  ],
+  "answer": "56 ÷ 8 = 7."
+ },
+ "wedo-2": {
+  "goal": "We find: the area of the whole rectangle.",
+  "steps": [
+   "First part: 4 × 5 = 20.",
+   "Next part: 4 × 3 = 12.",
+   "Add the parts: 20 + 12 = 32 square units."
+  ],
+  "why": "We can cut a rectangle into 2 parts. The area stays the same.",
+  "say": [
+   "Find each part.",
+   "Add the 2 parts.",
+   "The area is 32 square units."
+  ],
+  "answer": "The area is 32 square units."
+ },
+ "wedo-3": {
+  "goal": "We find: how many minutes it takes.",
+  "steps": [
+   "Start at 9:10. End at 9:45.",
+   "Count on in 5s from the start to the end.",
+   "From 10 to 45 is 35. It takes 35 minutes."
+  ],
+  "why": "Count on from the start time to the end time.",
+  "say": [
+   "Find the start time.",
+   "Count on to the end time.",
+   "It takes 35 minutes."
+  ],
+  "answer": "It takes 35 minutes."
+ },
+ "youdo-0": {
+  "goal": "We find: how many minutes it takes.",
+  "steps": [
+   "Start at 1:15. End at 1:55.",
+   "Count on in 5s from the start to the end.",
+   "From 15 to 55 is 40. It takes 40 minutes."
+  ],
+  "why": "Count on from the start time to the end time.",
+  "say": [
+   "Find the start time.",
+   "Count on to the end time.",
+   "It takes 40 minutes."
+  ],
+  "answer": "It takes 40 minutes."
+ },
+ "youdo-1": {
+  "goal": "We find: the area of the whole rectangle.",
+  "steps": [
+   "First part: 6 × 5 = 30.",
+   "Next part: 6 × 2 = 12.",
+   "Add the parts: 30 + 12 = 42 square units."
+  ],
+  "why": "We can cut a rectangle into 2 parts. The area stays the same.",
+  "say": [
+   "Find each part.",
+   "Add the 2 parts.",
+   "The area is 42 square units."
+  ],
+  "answer": "The area is 42 square units."
+ },
+ "youdo-2": {
+  "goal": "We find: 485 rounded to the nearest 10.",
+  "steps": [
+   "485 is between 480 and 490.",
+   "Halfway is 485. 485 is exactly halfway, so it goes up.",
+   "485 rounds to 490."
+  ],
+  "why": "5 or more goes up. 4 or less stays down.",
+  "say": [
+   "485 is between 480 and 490.",
+   "Halfway is 485.",
+   "485 rounds to 490."
+  ],
+  "answer": "485 rounds to 490."
+ },
+ "youdo-3": {
+  "goal": "We find: how many days there are in all.",
+  "steps": [
+   "There are 4 equal groups of 7.",
+   "Equal groups, so multiply: 4 × 7.",
+   "4 × 7 = 28. There are 28 days."
+  ],
+  "why": "Every group has the same number, so we can multiply.",
+  "say": [
+   "4 groups of 7.",
+   "Equal groups, so multiply.",
+   "There are 28 days."
+  ],
+  "answer": "There are 28 days."
+ }
+}

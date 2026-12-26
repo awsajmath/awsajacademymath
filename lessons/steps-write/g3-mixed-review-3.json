@@ -1,0 +1,339 @@
+{
+ "wedo-0": {
+  "goal": "We find: 278 + 356.",
+  "steps": [
+   "8 + 6 = 14 ones. Write 4. Exchange 10 ones for 1 ten.",
+   "7 + 5 + 1 = 13 tens. Write 3. Exchange 10 tens for 1 hundred.",
+   "2 + 3 + 1 = 6 hundreds. The answer is 634."
+  ],
+  "why": "10 ones make 1 ten. 10 tens make 1 hundred.",
+  "say": [
+   "Add the ones first.",
+   "10 in a column? Exchange.",
+   "The total is 634."
+  ],
+  "answer": "The total is 634."
+ },
+ "wedo-1": {
+  "goal": "We find: the number for Swimming.",
+  "steps": [
+   "The scale goes up in 2s.",
+   "Find the bar for Swimming. Go across from the top of the bar.",
+   "It is between 10 and 12. That is 11 children."
+  ],
+  "why": "The top of the bar shows the number.",
+  "say": [
+   "The scale goes up in 2s.",
+   "Go across from the top.",
+   "The bar shows 11 children."
+  ],
+  "answer": "The bar shows 11 children."
+ },
+ "wedo-2": {
+  "goal": "We find: the fraction at the arrow.",
+  "steps": [
+   "From 0 to 1 there are 6 equal spaces. Each space is 1/6.",
+   "Count the spaces from 0: 5.",
+   "5 spaces of 1/6 is 5/6."
+  ],
+  "why": "Count the spaces, not the marks.",
+  "say": [
+   "6 equal spaces.",
+   "Count the spaces from 0.",
+   "The arrow is at 5/6."
+  ],
+  "answer": "The arrow is at 5/6.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 1,
+    "step": 0.16666666666666666,
+    "lab": "ends",
+    "fmt": "f6",
+    "jumps": [
+     [
+      0,
+      0.16666666666666666,
+      "1"
+     ],
+     [
+      0.16666666666666666,
+      0.3333333333333333,
+      "2"
+     ],
+     [
+      0.3333333333333333,
+      0.5,
+      "3"
+     ],
+     [
+      0.5,
+      0.6666666666666666,
+      "4"
+     ],
+     [
+      0.6666666666666666,
+      0.8333333333333334,
+      "5"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 1,
+    "step": 0.16666666666666666,
+    "lab": "ends",
+    "fmt": "f6",
+    "jumps": [
+     [
+      0,
+      0.16666666666666666,
+      "1"
+     ],
+     [
+      0.16666666666666666,
+      0.3333333333333333,
+      "2"
+     ],
+     [
+      0.3333333333333333,
+      0.5,
+      "3"
+     ],
+     [
+      0.5,
+      0.6666666666666666,
+      "4"
+     ],
+     [
+      0.6666666666666666,
+      0.8333333333333334,
+      "5"
+     ]
+    ],
+    "pts": [
+     [
+      0.8333333333333334,
+      "5/6",
+      "b"
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: the 2 division facts for 6 × 9 = 54.",
+  "steps": [
+   "The total is 54. It goes first when we divide.",
+   "54 shared into 6 equal groups: 54 ÷ 6 = 9.",
+   "54 shared into 9 equal groups: 54 ÷ 9 = 6."
+  ],
+  "why": "Multiplication and division use the same 3 numbers.",
+  "say": [
+   "The total goes first.",
+   "54 ÷ 6 = 9.",
+   "54 ÷ 9 = 6."
+  ],
+  "answer": "54 ÷ 9 = 6."
+ },
+ "youdo-0": {
+  "goal": "We find: the place of 3/8 on the line.",
+  "steps": [
+   "From 0 to 1 there are 8 equal spaces. Each space is 1/8.",
+   "Count the spaces from 0: 3.",
+   "3 spaces of 1/8 is 3/8."
+  ],
+  "why": "Count the spaces, not the marks.",
+  "say": [
+   "8 equal spaces.",
+   "Count the spaces from 0.",
+   "B shows 3/8."
+  ],
+  "answer": "B shows 3/8.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 1,
+    "step": 0.125,
+    "lab": "ends",
+    "fmt": "f8",
+    "jumps": [
+     [
+      0,
+      0.125,
+      "1"
+     ],
+     [
+      0.125,
+      0.25,
+      "2"
+     ],
+     [
+      0.25,
+      0.375,
+      "3"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 1,
+    "step": 0.125,
+    "lab": "ends",
+    "fmt": "f8",
+    "jumps": [
+     [
+      0,
+      0.125,
+      "1"
+     ],
+     [
+      0.125,
+      0.25,
+      "2"
+     ],
+     [
+      0.25,
+      0.375,
+      "3"
+     ]
+    ],
+    "pts": [
+     [
+      0.375,
+      "3/8",
+      "b"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the number that goes with 6 to make 24.",
+  "steps": [
+   "6 groups of a number make 24.",
+   "Think of division: 24 ÷ 6.",
+   "6 × 4 = 24. The missing number is 4."
+  ],
+  "why": "A missing number in × is a division question.",
+  "say": [
+   "6 times what makes 24?",
+   "24 ÷ 6 = 4.",
+   "The missing number is 4."
+  ],
+  "answer": "The missing number is 4."
+ },
+ "youdo-2": {
+  "goal": "We find: the number for Huda.",
+  "steps": [
+   "The scale goes up in 10s.",
+   "Find the bar for Huda. Go across from the top of the bar.",
+   "It is halfway between 30 and 40. That is 35 books."
+  ],
+  "why": "The top of the bar shows the number.",
+  "say": [
+   "The scale goes up in 10s.",
+   "Go across from the top.",
+   "The bar shows 35 books."
+  ],
+  "answer": "The bar shows 35 books."
+ },
+ "youdo-3": {
+  "goal": "We find: how many pens there are in all.",
+  "steps": [
+   "The 2 groups go together, so add: 467 + 385.",
+   "7 + 5 = 12 ones. Write 2. Exchange 10 ones for 1 ten.",
+   "6 + 8 + 1 = 15 tens. Write 5. Exchange 10 tens for 1 hundred.",
+   "4 + 3 + 1 = 8 hundreds. There are 852 pens."
+  ],
+  "why": "10 ones make 1 ten. 10 tens make 1 hundred.",
+  "say": [
+   "Add the ones first.",
+   "10 in a column? Exchange.",
+   "The total is 852 pens."
+  ],
+  "answer": "The total is 852 pens.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        467,
+        "467",
+        "o"
+       ],
+       [
+        385,
+        "385",
+        "b"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "467",
+     "385"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__2",
+    "carry": {
+     "1": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "467",
+     "385"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_52",
+    "carry": {
+     "1": "1",
+     "2": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "467",
+     "385"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "852",
+    "carry": {
+     "1": "1",
+     "2": "1"
+    }
+   }
+  ]
+ }
+}

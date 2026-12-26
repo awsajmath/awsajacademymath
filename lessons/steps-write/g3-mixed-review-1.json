@@ -1,0 +1,345 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many apples there are in all.",
+  "steps": [
+   "There are 6 equal groups of 3.",
+   "Equal groups, so multiply: 6 × 3.",
+   "6 × 3 = 18. There are 18 apples."
+  ],
+  "why": "Every group has the same number, so we can multiply.",
+  "say": [
+   "6 groups of 3.",
+   "Equal groups, so multiply.",
+   "There are 18 apples."
+  ],
+  "answer": "There are 18 apples."
+ },
+ "wedo-1": {
+  "goal": "We find: the perimeter.",
+  "steps": [
+   "The perimeter is all the way around: 7, 7, 7 and 7.",
+   "7 + 7 = 14. That is half the way around.",
+   "Double it: 2 × 14 = 28. The perimeter is 28 cm."
+  ],
+  "why": "All 4 sides of a square are equal.",
+  "say": [
+   "Go all the way around.",
+   "Add each side once.",
+   "The perimeter is 28 cm."
+  ],
+  "answer": "The perimeter is 28 cm."
+ },
+ "wedo-2": {
+  "goal": "We find: 452 − 187.",
+  "steps": [
+   "2 ones is not enough to take 7. Exchange: 12 − 7 = 5.",
+   "4 tens is not enough to take 8. Exchange: 14 − 8 = 6.",
+   "3 hundreds − 1 hundred = 2 hundreds. The answer is 265."
+  ],
+  "why": "When the top digit is too small, exchange 1 from the next column.",
+  "say": [
+   "Not enough? Exchange.",
+   "Subtract each column.",
+   "The answer is 265."
+  ],
+  "answer": "The answer is 265."
+ },
+ "wedo-3": {
+  "goal": "We find: which fraction is greater.",
+  "steps": [
+   "Look at the bars for 3/4 and 3/8.",
+   "Both have 3 parts. Fourths are bigger parts than eighths.",
+   "3/4 is greater than 3/8."
+  ],
+  "why": "The longer shaded part is the greater fraction.",
+  "say": [
+   "Look at the shaded parts.",
+   "The longer part is greater.",
+   "3/4 is greater than 3/8."
+  ],
+  "answer": "3/4 is greater than 3/8.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[3/4] > 3/8"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many books are left.",
+  "steps": [
+   "Some go away, so subtract: 613 − 245.",
+   "3 ones is not enough to take 5. Exchange: 13 − 5 = 8.",
+   "0 tens is not enough to take 4. Exchange: 10 − 4 = 6.",
+   "5 hundreds − 2 hundreds = 3 hundreds. 368 books are left."
+  ],
+  "why": "When the top digit is too small, exchange 1 from the next column.",
+  "say": [
+   "Not enough? Exchange.",
+   "Subtract each column.",
+   "The answer is 368 books."
+  ],
+  "answer": "The answer is 368 books.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        245,
+        "245",
+        "o"
+       ],
+       [
+        368,
+        "?",
+        "b"
+       ]
+      ],
+      "top": "613"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "613",
+     "245"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__8",
+    "ex": {
+     "0": "13",
+     "1": "0"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "613",
+     "245"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_68",
+    "ex": {
+     "0": "13",
+     "1": "10",
+     "2": "5"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "613",
+     "245"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "368",
+    "ex": {
+     "0": "13",
+     "1": "10",
+     "2": "5"
+    }
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: which fraction is greater.",
+  "steps": [
+   "Look at the bars for 5/6 and 2/6.",
+   "All the parts are sixths. 5 parts is more than 2 parts.",
+   "5/6 is greater than 2/6."
+  ],
+  "why": "The longer shaded part is the greater fraction.",
+  "say": [
+   "Look at the shaded parts.",
+   "The longer part is greater.",
+   "5/6 is greater than 2/6."
+  ],
+  "answer": "5/6 is greater than 2/6.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      150.1,
+      243.2,
+      ">",
+      "b",
+      57.8
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many pencils there are in all.",
+  "steps": [
+   "There are 4 equal groups of 8.",
+   "Equal groups, so multiply: 4 × 8.",
+   "4 × 8 = 32. There are 32 pencils."
+  ],
+  "why": "Every group has the same number, so we can multiply.",
+  "say": [
+   "4 groups of 8.",
+   "Equal groups, so multiply.",
+   "There are 32 pencils."
+  ],
+  "answer": "There are 32 pencils."
+ },
+ "youdo-3": {
+  "goal": "We find: the perimeter.",
+  "steps": [
+   "The perimeter is all the way around: 9, 4, 9 and 4.",
+   "9 + 4 = 13. That is half the way around.",
+   "Double it: 2 × 13 = 26. The perimeter is 26 m."
+  ],
+  "why": "A rectangle has 2 long sides and 2 short sides.",
+  "say": [
+   "Go all the way around.",
+   "Add each side once.",
+   "The perimeter is 26 m."
+  ],
+  "answer": "The perimeter is 26 m.",
+  "keep": [
+   {
+    "k": "shape",
+    "shapes": [
+     {
+      "p": [
+       [
+        0,
+        0
+       ],
+       [
+        9,
+        0
+       ],
+       [
+        9,
+        4
+       ],
+       [
+        0,
+        4
+       ]
+      ],
+      "sides": [
+       "9 m",
+       "4 m",
+       "9 m",
+       "4 m"
+      ],
+      "trace": []
+     }
+    ]
+   },
+   {
+    "k": "shape",
+    "shapes": [
+     {
+      "p": [
+       [
+        0,
+        0
+       ],
+       [
+        9,
+        0
+       ],
+       [
+        9,
+        4
+       ],
+       [
+        0,
+        4
+       ]
+      ],
+      "sides": [
+       "9 m",
+       "4 m",
+       "9 m",
+       "4 m"
+      ],
+      "trace": [
+       0,
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "k": "shape",
+    "shapes": [
+     {
+      "p": [
+       [
+        0,
+        0
+       ],
+       [
+        9,
+        0
+       ],
+       [
+        9,
+        4
+       ],
+       [
+        0,
+        4
+       ]
+      ],
+      "sides": [
+       "9 m",
+       "4 m",
+       "9 m",
+       "4 m"
+      ],
+      "trace": [
+       0,
+       1,
+       2,
+       3
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

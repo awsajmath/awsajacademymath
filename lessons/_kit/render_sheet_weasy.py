@@ -622,12 +622,24 @@ def _save_html(html, pdf_path):
     open(os.path.splitext(pdf_path)[0] + '.html', 'w', encoding='utf-8').write(html)
 
 
+def _build_review(L, pdf_path, fc):
+    """A mixed review day (defs/_mixed_review.py): its problems only, We Do on the first page and You Do on the second."""
+    items = [['wedo', i] for i in range(len(L['wedo']))] + [['youdo', i] for i in range(len(L['youdo']))]
+    M = Measure(*_parts(L, extra=items), fc)
+    level, t, pages, over = _plan(M, 2)
+    rep = _print(M, level, t, pages, fc, pdf_path, kid=True)
+    rep.update(mstepCompact=False, cap=2, overCap=len(pages) > 2 or bool(over), youdo=list(range(len(L['youdo']))), wedo=list(range(len(L['wedo']))),
+               exits=[], exitSmall=False, extra=[], extraPages=0, extraPdf=None, dropped=[])
+    return rep
+
+
 def build_pdf(L, pdf_path, extra_path=None):
     """Print the student sheet for lesson L to pdf_path with WeasyPrint, at most page_cap(L) pages. You Do problems
     that do not fit move (from the end, see move_order) to a second PDF, the Extra Practice sheet, at extra_path
     (default: extra.pdf beside sheet.pdf, else <name>_extra.pdf). Returns the print_sheet.js report
     {map, pages, youdoPage, level, overflow} plus youdo (kept indexes), extra (moved indexes), extraPages, extraPdf, cap."""
     fc = FontConfiguration(); cache = {}
+    if L.get('review'): return _build_review(L, pdf_path, fc)
     cap = page_cap(L); n = len(L['youdo']); order = move_order(L['youdo'], L.get('grade'))
     nw, nx = len(L['wedo']), len(L['exit'])
     exits, small = exit_plan(L, fc, cache)

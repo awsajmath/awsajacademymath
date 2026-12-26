@@ -1,0 +1,402 @@
+{
+ "wedo-0": {
+  "goal": "We find: the name of the shape.",
+  "steps": [
+   "Count the sides: 4 equal sides.",
+   "Look at the corners: there are no right angles.",
+   "4 equal sides and no right angles: it is a rhombus."
+  ],
+  "why": "The sides and the angles tell us the name.",
+  "say": [
+   "It has 4 equal sides.",
+   "It has no right angles.",
+   "It is a rhombus."
+  ],
+  "answer": "It is a rhombus."
+ },
+ "wedo-1": {
+  "goal": "We find: the perimeter.",
+  "steps": [
+   "The perimeter is all the way around: 5, 3, 5 and 3.",
+   "5 + 3 = 8. That is half the way around.",
+   "Double it: 2 × 8 = 16. The perimeter is 16 cm."
+  ],
+  "why": "A rectangle has 2 long sides and 2 short sides.",
+  "say": [
+   "Go all the way around.",
+   "Add each side once.",
+   "The perimeter is 16 cm."
+  ],
+  "answer": "The perimeter is 16 cm."
+ },
+ "wedo-2": {
+  "goal": "We find: the fraction with 8 parts that is the same as 3/4.",
+  "steps": [
+   "Each part of the top bar becomes 2 parts of the bottom bar.",
+   "3 shaded parts become 3 × 2 = 6 parts.",
+   "So 3/4 = 6/8."
+  ],
+  "why": "Equivalent fractions show the same amount.",
+  "say": [
+   "The bars have the same length.",
+   "The same amount is shaded.",
+   "3/4 is the same as 6/8."
+  ],
+  "answer": "3/4 is the same as 6/8.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "frac",
+    "items": [
+     [
+      3,
+      4,
+      "3/4"
+     ],
+     [
+      6,
+      8,
+      "?"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "fill",
+      73.2,
+      115,
+      37.5,
+      46,
+      "b"
+     ],
+     [
+      "fill",
+      110.7,
+      115,
+      37.5,
+      46,
+      "b"
+     ],
+     [
+      "fill",
+      148.2,
+      115,
+      37.5,
+      46,
+      "b"
+     ],
+     [
+      "fill",
+      185.7,
+      115,
+      37.5,
+      46,
+      "b"
+     ],
+     [
+      "fill",
+      223.2,
+      115,
+      37.5,
+      46,
+      "b"
+     ],
+     [
+      "fill",
+      260.7,
+      115,
+      37.5,
+      46,
+      "b"
+     ],
+     [
+      "t",
+      33.6,
+      116.2,
+      "6",
+      "b",
+      42
+     ],
+     [
+      "t",
+      33.6,
+      159.8,
+      "8",
+      "b",
+      42
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how many pens Omar has now.",
+  "steps": [
+   "First: 3 × 5 = 15.",
+   "Next: 15 − 4 = 11.",
+   "The answer is 11 pens."
+  ],
+  "why": "The first answer helps us find the second answer.",
+  "say": [
+   "There are 2 steps.",
+   "First, 3 × 5 = 15.",
+   "The answer is 11 pens."
+  ],
+  "answer": "The answer is 11 pens.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       3,
+       5,
+       "5"
+      ],
+      "top": "15"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        4,
+        "4",
+        "o"
+       ],
+       [
+        11,
+        "?",
+        "b"
+       ]
+      ],
+      "top": "15"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        4,
+        "4",
+        "o"
+       ],
+       [
+        11,
+        "11",
+        "b"
+       ]
+      ],
+      "top": "15"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Start at a corner. Count the edge of each side: 3, 4, 1, 2, 2 and 2.",
+   "Add each side once: 3 + 4 + 1 + 2 + 2 + 2.",
+   "The perimeter is 14 cm."
+  ],
+  "why": "Count the edges, not the squares inside.",
+  "say": [
+   "Start at a corner.",
+   "Count each edge once.",
+   "The perimeter is 14 cm."
+  ],
+  "answer": "The perimeter is 14 cm."
+ },
+ "youdo-1": {
+  "goal": "We find: all the shapes with 4 sides.",
+  "steps": [
+   "A quadrilateral has 4 straight sides.",
+   "Count the sides: A has 3, B has 4, C has 5, D has 4.",
+   "B and D have 4 sides. Circle B and D."
+  ],
+  "why": "Quad means 4. The shape can be tilted or long.",
+  "say": [
+   "Quad means 4.",
+   "Count the sides.",
+   "B and D have 4 sides."
+  ],
+  "answer": "B and D have 4 sides."
+ },
+ "youdo-2": {
+  "goal": "We find: the fraction with 10 parts that is the same as 1/2.",
+  "steps": [
+   "Each part of the top bar becomes 5 parts of the bottom bar.",
+   "1 shaded part becomes 1 × 5 = 5 parts.",
+   "So 1/2 = 5/10."
+  ],
+  "why": "Equivalent fractions show the same amount.",
+  "say": [
+   "The bars have the same length.",
+   "The same amount is shaded.",
+   "1/2 is the same as 5/10."
+  ],
+  "answer": "1/2 is the same as 5/10.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "frac",
+    "items": [
+     [
+      1,
+      2,
+      "1/2"
+     ],
+     [
+      5,
+      10,
+      "?"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "fill",
+      73.2,
+      115,
+      30,
+      46,
+      "b"
+     ],
+     [
+      "fill",
+      103.2,
+      115,
+      30,
+      46,
+      "b"
+     ],
+     [
+      "fill",
+      133.2,
+      115,
+      30,
+      46,
+      "b"
+     ],
+     [
+      "fill",
+      163.2,
+      115,
+      30,
+      46,
+      "b"
+     ],
+     [
+      "fill",
+      193.2,
+      115,
+      30,
+      46,
+      "b"
+     ],
+     [
+      "t",
+      33.6,
+      116.2,
+      "5",
+      "b",
+      42
+     ],
+     [
+      "t",
+      33.6,
+      159.8,
+      "10",
+      "b",
+      42
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how much money Sara has left.",
+  "steps": [
+   "First: 4 × 9 = 36.",
+   "Next: 50 − 36 = 14.",
+   "The answer is 14 riyals."
+  ],
+  "why": "The first answer helps us find the second answer.",
+  "say": [
+   "There are 2 steps.",
+   "First, 4 × 9 = 36.",
+   "The answer is 14 riyals."
+  ],
+  "answer": "The answer is 14 riyals.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       4,
+       9,
+       "9"
+      ],
+      "top": "36"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        36,
+        "36",
+        "o"
+       ],
+       [
+        14,
+        "?",
+        "b"
+       ]
+      ],
+      "top": "50"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        36,
+        "36",
+        "o"
+       ],
+       [
+        14,
+        "14",
+        "b"
+       ]
+      ],
+      "top": "50"
+     }
+    ]
+   }
+  ]
+ }
+}

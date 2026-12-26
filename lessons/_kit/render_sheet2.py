@@ -1093,7 +1093,7 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
     css = RS.css(s)
     css = re.sub(r'@page\s*\{.*?\}\s*\}', '', css, flags=re.S)            # drop the weasyprint page rules
     head = (f'<div class="hdr"><div>Name: <span style="width:78mm">&nbsp;</span></div><div>Date: <span style="width:34mm">&nbsp;</span></div></div>'
-            f'<div class="title">{RH.stack_fracs(L["title"])}{": Extra Practice" if extra is not None else ""}<small>{L["grade"]}</small></div>')
+            f'<div class="title">{RH.stack_fracs(L["title"])}{": Extra Practice" if extra is not None and not L.get("review") else ""}<small>{L["grade"]}</small></div>')
     foot = f'<span>{" · ".join(x for x in (L.get("grade", ""), L.get("wrm", ""), L.get("ccss", "")) if x and x.strip())}</span>'
     B_ = []                                                                 # blocks, in order
     def blk(inner, cls='', grow=False, newpage=False):
@@ -1125,10 +1125,16 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
         items = [('youdo', x) if isinstance(x, int) else tuple(x) for x in extra]
         def xcell(n, kind, i):
             p = L[kind][i]
-            c = _plain(p, n + 1) if p.get('big') else _cell(p, n + 1, 'youdo', p.get('stars') if kind == 'youdo' else None)
+            c = _plain(p, n + 1) if p.get('big') else _cell(p, n + 1, 'youdo', p.get('stars') if kind == 'youdo' and not L.get('review') else None)
             return _tag(c, f'{kind}-{i}')
         rs = rows([xcell(n, k, i) for n, (k, i) in enumerate(items)])
-        if rs:
+        if L.get('review'):                                 # a mixed review day: 1 to 4 together, then 5 to 8 alone
+            nw = len(L['wedo'])
+            for sec, name, hint, part in (('wedo', 'We Do', f'Do 1 to {nw} together.', items[:nw]), ('youdo', 'You Do', f'Now do {nw + 1} to {len(items)} on your own.', items[nw:])):
+                ps = rows([xcell(n + (nw if sec == 'youdo' else 0), k, i) for n, (k, i) in enumerate(part)])
+                blk(f'<div class="bar sec-{sec}">{name}<span class="hint">{hint}</span></div>' + ps[0], grow=True, newpage=sec == 'youdo')
+                for r in ps[1:]: blk(r, grow=True)
+        elif rs:
             blk('<div class="bar sec-youdo">Extra Practice<span class="hint">More practice. Start at the top. Go as far as you can.</span></div>' + rs[0], grow=True)
             for r in rs[1:]: blk(r, grow=True)
     else: _main(L, blk, rows, G_, youdo, wedo, exits, exit_small)

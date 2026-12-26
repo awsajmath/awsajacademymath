@@ -1,0 +1,220 @@
+{
+ "wedo-0": {
+  "goal": "We find: the cost of the toy and the book.",
+  "steps": [
+   "We know 28 riyals and 15 riyals.",
+   "Put the 2 prices together, so add: 28 + 15.",
+   "28 + 15 = 43. They cost 43 riyals."
+  ],
+  "why": "The 2 prices are parts. The total is the whole.",
+  "say": [
+   "28 riyals and 15 riyals.",
+   "Put together, so add.",
+   "They cost 43 riyals."
+  ],
+  "answer": "They cost 43 riyals."
+ },
+ "wedo-1": {
+  "goal": "We find: the mass of the bag.",
+  "steps": [
+   "The dial goes up to 1,000 g. Each long mark is 100 g.",
+   "Count in 100s to the needle: 600.",
+   "The needle is at 600 g."
+  ],
+  "why": "Read the numbers on the scale. Then count the marks between them.",
+  "say": [
+   "Look at the numbers.",
+   "Count the marks.",
+   "It shows 600 g."
+  ],
+  "answer": "It shows 600 g."
+ },
+ "wedo-2": {
+  "goal": "We find: the 2 division facts for 9 × 7 = 63.",
+  "steps": [
+   "The total is 63. It goes first when we divide.",
+   "63 shared into 9 equal groups: 63 ÷ 9 = 7.",
+   "63 shared into 7 equal groups: 63 ÷ 7 = 9."
+  ],
+  "why": "Multiplication and division use the same 3 numbers.",
+  "say": [
+   "The total goes first.",
+   "63 ÷ 9 = 7.",
+   "63 ÷ 7 = 9."
+  ],
+  "answer": "63 ÷ 7 = 9."
+ },
+ "wedo-3": {
+  "goal": "We find: which fraction is greater.",
+  "steps": [
+   "Look at the bars for 1/4 and 1/10.",
+   "Both have 1 part. A fourth is a bigger part than a tenth.",
+   "1/4 is greater than 1/10."
+  ],
+  "why": "The longer shaded part is the greater fraction.",
+  "say": [
+   "Look at the shaded parts.",
+   "The longer part is greater.",
+   "1/4 is greater than 1/10."
+  ],
+  "answer": "1/4 is greater than 1/10.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[1/4] > 1/10"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: the order of the 3 fractions.",
+  "steps": [
+   "Each fraction has 1 part.",
+   "More parts make smaller parts. Twelfths are the smallest parts.",
+   "The order is 1/12, 1/6, 1/3."
+  ],
+  "why": "The more equal parts, the smaller each part is.",
+  "say": [
+   "1 part of each bar.",
+   "More parts, smaller parts.",
+   "1/12, then 1/6, then 1/3."
+  ],
+  "answer": "1/12, then 1/6, then 1/3.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "frac",
+    "items": [
+     [
+      1,
+      3,
+      "1/3"
+     ],
+     [
+      1,
+      6,
+      "1/6"
+     ],
+     [
+      1,
+      12,
+      "1/12"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      55,
+      163.2,
+      "1",
+      "b",
+      50.3
+     ],
+     [
+      "t",
+      55,
+      215.2,
+      "12",
+      "b",
+      50.3
+     ],
+     [
+      "t",
+      161,
+      163.2,
+      "1",
+      "b",
+      50.3
+     ],
+     [
+      "t",
+      161,
+      215.2,
+      "6",
+      "b",
+      50.3
+     ],
+     [
+      "t",
+      267,
+      163.2,
+      "1",
+      "b",
+      50.3
+     ],
+     [
+      "t",
+      267,
+      215.2,
+      "3",
+      "b",
+      50.3
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the number that goes with 9 to make 45.",
+  "steps": [
+   "9 groups of a number make 45.",
+   "Think of division: 45 ÷ 9.",
+   "9 × 5 = 45. The missing number is 5."
+  ],
+  "why": "A missing number in × is a division question.",
+  "say": [
+   "9 times what makes 45?",
+   "45 ÷ 9 = 5.",
+   "The missing number is 5."
+  ],
+  "answer": "The missing number is 5."
+ },
+ "youdo-2": {
+  "goal": "We find: how much money Noor has left.",
+  "steps": [
+   "We know 50 riyals and 32 riyals.",
+   "Some money goes away, so subtract: 50 − 32.",
+   "50 − 32 = 18. Noor has 18 riyals left."
+  ],
+  "why": "The money at first is the whole. What she spends is a part.",
+  "say": [
+   "50 riyals and 32 riyals.",
+   "Take away, so subtract.",
+   "Noor has 18 riyals left."
+  ],
+  "answer": "Noor has 18 riyals left."
+ },
+ "youdo-3": {
+  "goal": "We find: the mass of the watermelon.",
+  "steps": [
+   "The needle is past 2 kg. Each small mark is 100 g.",
+   "Count the small marks after 2 kg: 4 marks is 400 g.",
+   "The needle is at 2 kg 400 g."
+  ],
+  "why": "Read the numbers on the scale. Then count the marks between them.",
+  "say": [
+   "Look at the numbers.",
+   "Count the marks.",
+   "It shows 2 kg 400 g."
+  ],
+  "answer": "It shows 2 kg 400 g."
+ }
+}

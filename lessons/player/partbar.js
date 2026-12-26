@@ -107,7 +107,7 @@
     if (Array.isArray(L.partsNav)) { decks = L.partsNav.filter(d => d && d.key !== 'lesson'); return Promise.resolve(); }
     // only a lesson page (lessons/<slug>/ with a Title slide) has a parts.json; the paper player (lessons/paper/) and
     // other pages that load the player do not: no request (a 404 is a console error there)
-    if (!slug || /^papers?$/.test(slug) || !document.querySelector('#stage section[data-sec="Title"]')) { decks = []; return Promise.resolve(); }
+    if (!slug || L.review || /^papers?$/.test(slug) || !document.querySelector('#stage section[data-sec="Title"]')) { decks = []; return Promise.resolve(); }
     return fetch(new URL('lessons/papers/' + slug + '/parts.json', siteRoot).href, { cache: 'no-cache' })
       .then(r => r.ok ? r.json() : null).catch(() => null).then(j => {
         const parts = j && Array.isArray(j.parts) ? j.parts : [];
@@ -175,6 +175,7 @@
     PILLS.forEach(([k, name, ic]) => {
       const d = (decks || []).find(x => x.key === k);
       if (k === 'assessment' && !(d && d.today)) return;     // only when one is due today
+      if (k === 'homework' && (window.LESSON || {}).review) return;   // a mixed review day has no homework of its own
       if (k === 'homework' && parts.some(p => p.hw)) return;  // Homework is a part of the lesson (Tim, 23 Dec: "I don't know how to get back")
       if (k === 'practice' && !(d && d.url)) return;         // no Practice deck yet: no grey "coming" pill (Extra Practice is a lesson part)
       const sub = d && d.url ? (k === 'assessment' ? '<b class="pb-today">Today</b> · ' : '') + (d.slides ? d.slides + ' slides' : 'open') : (decks === null ? '...' : 'coming');
