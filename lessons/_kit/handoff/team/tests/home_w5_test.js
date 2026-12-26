@@ -33,14 +33,14 @@ async function ctxWith(b, groups, setup) {
   await p.goto(BASE + 'index.html'); await p.waitForSelector('[data-act=opengroups]', { timeout: 30000 }); await p.click('[data-act=opengroups]'); await p.waitForSelector('[data-hm2-group="gT"]', { timeout: 30000 }); await p.waitForTimeout(800);
   const home = () => p.evaluate(() => { const one = id => { const c = document.querySelector('[data-hm2-group="' + id + '"]'); if (!c) return null; const a = c.querySelector('[data-hm2-today] a, [data-hm2-today] button');
       return { todoDot: !!c.querySelector('.hm2-dots i.todo'), tag: !!c.querySelector('[data-aw-todo-tag]'), line: (c.querySelector('[data-aw-todo-line]') || {}).textContent || '',
-        paper: (c.querySelector('[data-aw-todo-paper]') || {}).href || '', step: c.querySelector('.hm2-apk .gold').textContent, name: c.querySelector('.hm2-asn').childNodes[0].textContent,
+        paper: (c.querySelector('[data-aw-todo-paper]') || {}).href || '', ns: (c.querySelector('[data-ns-title]') || {}).textContent || '', nsPaper: (c.querySelector('.ns-3 a.p') || {}).href || '', step: (c.querySelector('.hm2-apk .gold') || {}).textContent, name: (c.querySelector('.hm2-asn') || { childNodes: [{}] }).childNodes[0].textContent,
         next: (c.querySelector('.hm2-apb small') || {}).textContent, dots: c.querySelectorAll('.hm2-dots i').length, ticks: [...c.querySelectorAll('.hm2-dots i')].map(i => i.className).join(',') }; };
     return { T: one('gT'), F: one('gF'), strip: !!document.querySelector('[data-hm2-path] .hm2-dots i.todo'), stray: /No switch to flip first/.test(document.body.innerText) }; });
   let H = await home();
-  ok(H.T && H.T.todoDot && H.T.tag && H.F && H.F.todoDot, 'R04 Home: step 3 is an open gold ring with "To do" on both group cards: ' + JSON.stringify([H.T && H.T.ticks, H.F && H.F.ticks]));
+  ok(H.T && H.T.todoDot && H.T.tag && H.F, 'R04 Home: step 3 is an open gold ring with "To do" on the grade level card: ' + JSON.stringify([H.T && H.T.ticks, H.F && H.F.ticks]));
   ok(H.strip, 'R04 Home: the top Your path strip shows step 3 as to do');
   ok(/Strand assessment not given yet/.test(H.T.line) && /Paper/.test(H.T.line) && /\.pdf$/i.test(H.T.paper), 'R04 Home: Tigers card line "Strand assessment not given yet · Paper ›" opens a PDF: ' + H.T.line + ' ' + H.T.paper);
-  ok(/Strand assessment not given yet/.test(H.F.line) && /\.pdf$/i.test(H.F.paper), 'R04 Home: Falcons card line + Paper: ' + H.F.paper);
+  ok(/^Give the strand assessment \(Form A\)/.test(H.F.ns) && /\.pdf$/i.test(H.F.nsPaper), 'audit #42: the Intervention card says the one next step, Form A, with its Paper: ' + H.F.ns + ' ' + H.F.nsPaper);
   ok(H.T.dots === 6 && H.T.step === 'Step 5 of 6', 'R05 Home: 6 dots, Step 5 of 6: ' + H.T.dots + ' ' + H.T.step);
   ok(!H.stray, 'R07: the stray line "Pick a grade or a strand. No switch to flip first." is gone');
 
@@ -65,12 +65,12 @@ async function ctxWith(b, groups, setup) {
   ok(M && !M.todo && !M.line, 'R04: Mark given on ' + key + ' clears the Tigers band');
   await p.click('[data-nav=home]'); await p.click('[data-act=opengroups]'); await p.waitForSelector('[data-hm2-group="gT"]', { timeout: 20000 }); await p.waitForTimeout(600);
   H = await home();
-  ok(!H.T.todoDot && !H.T.line && H.F.todoDot && H.F.line, 'R04 Home: Tigers cleared, Falcons still to do');
+  ok(!H.T.todoDot && !H.T.line && /Form A/.test(H.F.ns), 'R04 Home: Tigers cleared, Falcons still to do');
   // "I have given it" clears every group
   await p.evaluate(() => { const s = JSON.parse(localStorage.getItem('awsaj_setup_v2')); s.a = 'given'; localStorage.setItem('awsaj_setup_v2', JSON.stringify(s)); window.dispatchEvent(new Event('awsaj-setup2')); });
   await p.waitForTimeout(500); H = await home();
-  ok(!H.F.todoDot && !H.F.line && !H.strip, 'R04: "I have given it" clears every group card and the strip');
-  ok(H.F.ticks.split(',')[2] === 'done', 'R04: step 3 is a black tick once given: ' + H.F.ticks);
+  ok(!/Form A/.test(H.F.ns) && !H.strip, 'R04: "I have given it" clears every group card and the strip');
+  ok(H.T.ticks.split(',')[2] === 'done', 'R04: step 3 is a black tick once given: ' + H.T.ticks);
 
   // ================= R07 counts
   await p.click('[data-act=homeback]'); await p.waitForSelector('#maStrands [data-strand]');
