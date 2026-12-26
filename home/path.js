@@ -41,7 +41,7 @@
     var step = ended ? 0 : (due && /unit|domain|strand2/.test(f1.kind)) || (!left && v.C) ? 5 : 4;
     var next = step === 0 ? "Next: where we are in the year, then the strand assessment"
       : step === 5 ? "Next: a new domain. Back to step 2."
-      : up ? "Next: " + up.name + " \u00b7 " + nice(up.date) : v.iv ? "Next: the strand retest and the domain assessment" : "Next: the unit and domain assessments";
+      : up ? "Next: " + up.name + " \u00b7 " + nice(up.date) : !A.all.some(function (x) { return !x.prev && !x.state && /unit|domain|strand2/.test(x.kind); }) ? (left ? "Next: the lessons that are left" : "Next: a new domain. Back to step 2.") : v.iv ? "Next: the strand retest and the domain assessment" : "Next: the unit and domain assessments";
     var todo = laterOf(g, A, s);
     return { step: step, next: next, due: due, ended: ended, ckey: ckey, left: left, later: todo.length > 0, todo: todo, name: stepName(step, ended, v.iv) };
   }

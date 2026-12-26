@@ -420,7 +420,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       test(true, 'Start here: strand assessment', 'before the strand is first taught', 'Stop after 2 missed grades in a row (0 or 1 right). Start at the first of the two. Use teacher judgement too.', [['Form A', sf.A, sf.AKey], ['Form B', sf.B, sf.BKey]]) + '</section>';
     // Tim, 25 Dec ("Both tests"): at the end of a domain an Intervention group takes the strand retest AND the grade level test
     const after = `<section class="pc-one pw-end pwl-strand" data-after="${esc(s.id)}">` +
-      test(true, 'End of the domain, test 1: strand retest', '<span data-end-day="1">the school day before the domain assessment</span>', 'Compare it with the first strand assessment to see growth.', [['Form B', sf.B, sf.BKey]]) +
+      test(true, '<span data-end-title>End of the domain, test 1: strand retest</span>', '<span data-end-day="1">the school day before the domain assessment</span>', 'Compare it with the first strand assessment to see growth.', [['Form B', sf.B, sf.BKey]]) +
       `<div class="pc-test req" data-domain-test><span class="pc-tag" data-aw-req="1">Required</span><div class="pc-tt"><b>End of the domain, test 2: grade level domain assessment</b><small><span data-end-day="2">the last school day of the domain</span></small><small class="nt" data-end-what>Print it from your grade's page in Assessments.</small></div><div class="pc-f"></div></div></section>`;
     const TOPICS = [[/\bgrams\b|\bmass\b|litre|liter|capacity|\bscales\b/i, 'Mass and Capacity'], [/\bratio|proportion/i, 'Ratio'], [/percent/i, 'Percents'], [/\bcoins?\b|money/i, 'Money'], [/equations?\b|expression|substitution/i, 'Expressions and Equations'],
       [/decimal|\btenths|hundredths|by 100?\b|complements to 1|nearest whole/i, 'Decimals']];
@@ -703,16 +703,25 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       const a = okDay(st.a) && st.a > t ? st.a : t;
       return draw({ n: st.z > a ? daysTo(a, st.z) : 0, stop: st.z, stopLab: 'Your stop day', sub: (a > t ? 'Starts ' + niceD(a) + ' · ' : '') + 'Your own dates <button type="button" class="pwp-back" data-pw-pace-reset>Put back</button>', nextLab: 'Strand assessment', nextSub: 'next strand, first day' });
     }
+    // the boxes under the chart: two tests at the end of a domain; on the pathway itself one, the retest on the strand's last day
+    const endBoxes = day => { const bx = el.querySelector('[data-domain-test]'), ti = el.querySelector('[data-end-title]'), d1 = el.querySelector('[data-end-day="1"]'); if (!bx || !ti || !d1) return;
+      bx.style.display = day ? 'none' : ''; ti.textContent = day ? 'End of the strand: strand retest' : 'End of the domain, test 1: strand retest';
+      d1.textContent = day ? niceD(day) : 'the school day before the domain assessment'; };
+    endBoxes('');
     if (mode === 'path') {
       // Tim, 21 Dec: fixed weeks for each strand, in the pathway's order (first to last through the year). Each strand's block
       // is its share of the school days by key lessons; the strand assessment opens the block and the retest closes it.
       const S = schoolDays(); if (!S || !window.AwsajWhen) return draw({ na: true });
-      const slotOf = window.AwsajWhen.slotOf, sl = slotOf(s, strands, S), AW = window.AwsajWhen, wk = d => (AW && AW.weekOf ? 'W' + String(AW.wn(AW.weekOf(d))).padStart(2, '0') : '');
+      const slotOf = window.AwsajWhen.slotOf, sl = slotOf(s, strands, S);
+      // a group that began the strand later than its weeks: its own days, as My Teaching and Home show them
+      if (g && g.path === 'iv' && window.AwsajWhen.ownSlot) Object.assign(sl, window.AwsajWhen.ownSlot(g, s, strands, S));
+      endBoxes(sl.z);
+      const AW = window.AwsajWhen, wk = d => (AW && AW.weekOf ? 'W' + String(AW.wn(AW.weekOf(d))).padStart(2, '0') : '');
       const before = t < sl.a, stop = sl.z;
       if (t > stop) { const now = strands.find(x => { const o = slotOf(x, strands, S); return t >= o.a && t <= o.z; });
         return draw({ n: 0, stop, stopLab: 'Weeks ended', sub: 'This strand: ' + (wk(sl.a) ? wk(sl.a) + ' to ' + wk(stop) + ', ' : '') + niceD(sl.a) + ' to ' + niceD(stop) + ' · its weeks are over',
           nextLab: now ? 'Now: ' + now.name : 'End of the year', nextSub: now ? 'the strand in this week' : '' }); }
-      return draw({ n: stop >= t ? daysTo(t, stop) : 0, stop, stopLab: 'Stop: retest', before: 'the retest', sub: 'This strand: ' + (wk(sl.a) && wk(stop) ? wk(sl.a) + ' to ' + wk(stop) + ', ' : '') + niceD(sl.a) + ' to ' + niceD(stop) + (before ? ' · starts ' + niceD(sl.a) : ''),
+      return draw({ n: stop >= t ? daysTo(t, stop) : 0, stop, stopLab: 'Stop: strand retest', stopReq: true, before: 'the retest', sub: 'This strand: ' + (wk(sl.a) && wk(stop) ? wk(sl.a) + ' to ' + wk(stop) + ', ' : '') + niceD(sl.a) + ' to ' + niceD(stop) + (before ? ' · starts ' + niceD(sl.a) : ''),
         nextLab: sl.next ? 'Next: ' + sl.next.name : 'End of the year', nextSub: sl.next ? 'strand assessment, ' + niceD(sl.nextDay) : '' });
     }
     // a grade's calendar: the domain blocks of My Teaching's calendar (home/teaching.js view, home/progress.js gradeLists);

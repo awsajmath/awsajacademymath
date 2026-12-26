@@ -20,6 +20,12 @@ const done = async (p, n) => { ok(!p.errs.length, n + ': page errors ' + p.errs)
 const view = p => p.evaluate(async () => { const D = await AwsajProgressPage.loadAll(), T = AwsajTeaching; return T.store.get().groups.map(g => { const v = T.view(g, D), A = T.assess(v, D), P = T.plan(v);
   return { C: v.C.name, a: v.C.a, z: v.C.z, all: A.all.filter(x => x.req).map(x => ({ d: x.date, n: x.name, s: x.state, prev: !!x.prev })), on: Object.keys(P.on).map(d => [d, P.on[d].date]), first: (v.seq.find(q => !q.pre) || {}).date }; }); });
 const jobs = [
+  // second check, 27 Dec: the strand page counts to the same days as My Teaching, and shows only the assessments that group takes
+  async () => { for (const [own, st, day, title, dom] of [[1, 'fractions-decimals-percentages', 'Wed 3 Mar', 'End of the strand: strand retest', false], [1, 'counting-place-value', 'Sun 17 Jan', 'End of the strand: strand retest', false], [0, 'fractions-decimals-percentages', 'Tue 16 Feb', 'End of the domain, test 1: strand retest', true]]) {
+    const p = await open('2027-01-11', [G({ strand: st })], { awsaj_setup_v2: JSON.stringify({ s1: 1, s2: 1, s4: 1, sched: own ? 'pathway' : 'grade' }) });
+    await p.goto(B + 'lessons/intervention/' + st + '/'); await p.waitForSelector('.pwp-line'); await p.waitForFunction(d => (document.querySelector('[data-end-day="1"]') || {}).textContent === d, day, { timeout: 8000 }).catch(() => {});
+    const r = await p.evaluate(() => ({ d: document.querySelector('[data-end-day="1"]').textContent, t: document.querySelector('[data-end-title]').textContent, dom: !!document.querySelector('[data-domain-test]').offsetHeight, line: document.querySelector('.pwp-line').innerText }));
+    ok(r.d === day && r.t === title && r.dom === dom && r.line.includes(day), 'strand page ' + st + (own ? ' own weeks' : ' grade') + ': ' + JSON.stringify(r)); await done(p, 'strand page'); } },
   async () => { // #10: the group moved from Fractions to Geometry on 18 Feb
     const p = await open('2027-02-21', [G({ strand: 'geometry', ok: { 'd:4': 1 }, was: [{ u: '2027-02-18', path: 'iv', grade: '', pace: 'Standard', strand: 'fractions-decimals-percentages', start: 'G2', follow: 'G4' }] })]);
     const [v] = await view(p), n = v.all.map(x => x.n).join(' | ');
