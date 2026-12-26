@@ -8,17 +8,13 @@ html[data-tk-theme="dark"] .wy {
   --p1-wood: #e3bf7f; --p1-wood-edge: #f0d7a8; --p1-wood-line: #9a6f34; --p1-c0: #2c261b; --p1-c1: #1c2a3c; --p1-c2: #1d2633; --p1-c3: #261f33;
   --p1-glow: #6b5520; --p1-ans: #4cc38a; --p1-carry: #ef6f5e; --p1-card: #10161e; --p1-tray: #1a222d; --p1-lit: #6b5520;
 }
-/* base10: the new set-up (Tim, 21 Dec: white columns, a short bar in the block's colour under each heading, blocks in rows,
-   true scale) with the old solid block look back (Tim, 21 Dec, sheet 46: "I like the old blocks"): strong fills, a crisp
-   grid in the dark edge colour, a lighter top face and a darker side face (.b10-shade), a dark outline. Lines keep their
-   screen width at any zoom (vector-effect) */
+/* base10: white columns, blocks in rows, true scale; flat blocks like the slide's (Tim, 26 Dec): strong fills, a thin grid in
+   the dark edge colour, a dark outline; only the big cube has a lighter top and a darker side face (.b10-shade). Lines keep
+   their screen width at any zoom (vector-effect) */
 .wyt .b10-mat { fill: var(--win); stroke: var(--line); stroke-width: 2; }
 .wyt .b10-cell { fill: var(--win); stroke: var(--colEdge); stroke-width: 2; cursor: pointer; vector-effect: non-scaling-stroke; }
 .wyt .b10-cell.ten { stroke: #c98a00; stroke-width: 4; }
 .wyt .b10-cell.hi { stroke: var(--accent); stroke-width: 5; }
-.wyt .b10-hb { pointer-events: none; } .wyt .b10-hb.k0 { fill: var(--b10-one-edge); } .wyt .b10-hb.k1 { fill: var(--b10-ten-edge); }
-.wyt .b10-hb.k2 { fill: var(--b10-hun-edge); } .wyt .b10-hb.k3 { fill: var(--b10-th-edge); }
-html[data-tk-theme="dark"] .wyt .b10-hb { fill: var(--muted); }
 .wyt .b10-p { cursor: grab; }
 .wyt .b10-b { stroke: none; }
 .wyt .b10-shade { pointer-events: none; } .wyt .b10-shade.t { fill: #fff; opacity: .3; } .wyt .b10-shade.s { fill: #000; opacity: .28; }
@@ -29,6 +25,22 @@ html[data-tk-theme="dark"] .wyt .b10-hb { fill: var(--muted); }
 .wyt .b10-p.k2 .b10-b { fill: var(--b10-hun); } .wyt .b10-p.k2 .b10-gl { stroke: var(--b10-hun-gl); } .wyt .b10-p.k2 .b10-o { stroke: var(--b10-hun-edge); }
 .wyt .b10-p.k3 .b10-b { fill: var(--b10-th); } .wyt .b10-p.k3 .b10-gl { stroke: var(--b10-th-gl); } .wyt .b10-p.k3 .b10-o { stroke: var(--b10-th-edge); }
 .wyt .b10-hit { fill: transparent; }
+/* a place has the color of its blocks everywhere: its heading, its column (a slight shade) and its words in the steps (Tim, 26 Dec) */
+.wyt { --b10-t0: #fcdad8; --b10-e0: #c62828; --b10-t1: #ffe45e; --b10-e1: #9a7400; --b10-t2: #cdeaca; --b10-e2: #2f7d2b; --b10-t3: #d2e5fb; --b10-e3: #2267b5; --b10-c0: #fef5f4; --b10-c1: #fffbe6; --b10-c2: #f3faf2; --b10-c3: #f2f7fe; }
+.wyt .b10-hp { stroke-width: 2; pointer-events: none; } .wyt .b10-ht { fill: #1d2733; pointer-events: none; }
+.wyt .b10-hp.k0 { fill: var(--b10-t0); stroke: var(--b10-e0); } .wyt .b10-hp.k1 { fill: var(--b10-t1); stroke: var(--b10-e1); } .wyt .b10-hp.k2 { fill: var(--b10-t2); stroke: var(--b10-e2); } .wyt .b10-hp.k3 { fill: var(--b10-t3); stroke: var(--b10-e3); }
+.wyt .b10-w.k0:not(:has(.tr-s, .dm-q)) { background: var(--b10-t0); border-color: var(--b10-e0); } .wyt .b10-w.k1:not(:has(.tr-s, .dm-q)) { background: var(--b10-t1); border-color: var(--b10-e1); }
+.wyt .b10-w.k2:not(:has(.tr-s, .dm-q)) { background: var(--b10-t2); border-color: var(--b10-e2); } .wyt .b10-w.k3:not(:has(.tr-s, .dm-q)) { background: var(--b10-t3); border-color: var(--b10-e3); }
+.wyt .dm-card.ask .b10-w:has(> .dm-q:only-child) { background: none; border: 0; padding: 0; }
+/* the sum in Show me and Try it (Tim, 26 Dec, layout A): both numbers stay, the answer row under the line; the column a step
+   works on is wide, the others wait */
+.wyt .b10-sc { fill: var(--win); stroke: var(--colEdge); stroke-width: 2; } .wyt .b10-sc.k0 { fill: var(--b10-c0); } .wyt .b10-sc.k1 { fill: var(--b10-c1); } .wyt .b10-sc.k2 { fill: var(--b10-c2); } .wyt .b10-sc.k3 { fill: var(--b10-c3); } .wyt .b10-sc.z, .wyt .b10-sc.z.wy-shi { stroke: #f59e0b; stroke-width: 3; filter: none; }
+.wyt .b10-sc.ans { fill: #eef4fd; stroke: #1857b8; stroke-width: 2.5; } .wyt .b10-line { stroke: var(--ink); stroke-width: 3; stroke-linecap: round; }
+.wyt .b10-sum { pointer-events: none; } .wyt .b10-sum .b10-p.nw .b10-o { stroke: #1857b8; stroke-width: 3; }
+.wyt .b10-sum .b10-p.out .b10-b { fill: transparent; } .wyt .b10-sum .b10-p.left .b10-b { fill-opacity: .16; } .wyt .b10-sum .b10-p.left .b10-gl, .wyt .b10-sum .b10-p.out .b10-gl { display: none; }
+.wyt .b10-sum .b10-p.left .b10-o, .wyt .b10-sum .b10-p.out .b10-o { stroke-dasharray: 4 3; stroke-width: 1.5; stroke-opacity: .7; } .wyt .b10-old { stroke: #c0392b; stroke-width: 2.2; stroke-linecap: round; }
+html[data-tk-theme="dark"] .wyt { --b10-c0: #2c1f22; --b10-c1: #29261a; --b10-c2: #1b2a20; --b10-c3: #1a2636; }
+html[data-tk-theme="dark"] .wyt .b10-sc.ans { fill: #16243a; stroke: #6fa3ec; } html[data-tk-theme="dark"] .wyt .b10-sum .b10-p.nw .b10-o { stroke: #6fa3ec; }
 /* a block lit in Show me keeps its own look, with an orange glow round it (an orange outline hid the small blocks) */
 .wyt svg g.b10-p.wy-shi { filter: drop-shadow(0 0 2.5px var(--wy-shi)) drop-shadow(0 0 2.5px var(--wy-shi)); }
 .wyt svg g.b10-p.wy-shi > * { stroke: none; } .wyt svg g.b10-p.wy-shi > .b10-gl { stroke-width: var(--b10-gw, 1.6px); } .wyt svg g.b10-p.wy-shi > .b10-o { stroke-width: var(--b10-ow, 3px); }
