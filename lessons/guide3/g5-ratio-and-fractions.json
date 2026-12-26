@@ -25,7 +25,7 @@
    "ask": "What is 3,605 + 2,798?",
    "look_for": {
     "right": "1: 8 · 2: 600 · 3: 12 · 4: 6,403",
-    "mistake": "Writing 5,393 by forgetting to carry."
+    "mistake": "Writing 5,393 by forgetting to exchange."
    }
   },
   {

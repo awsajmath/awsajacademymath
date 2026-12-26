@@ -25,7 +25,7 @@
    "ask": "What is 4,562 + 3,819?",
    "look_for": {
     "right": "1: 63 · 2: 60,000 · 3: 34 · 4: 8,381",
-    "mistake": "Writing 7,371 by forgetting to carry."
+    "mistake": "Writing 7,371 by forgetting to exchange."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 147 × 6?",
    "look_for": {
     "right": "5: 882 · 6: 720 · 7: 43,452",
-    "mistake": "Writing 642 by forgetting to carry."
+    "mistake": "Writing 642 by forgetting to exchange."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 1,207 × 6?",
    "look_for": {
     "right": "7,242",
-    "mistake": "Forgetting the carried 4: 7,202."
+    "mistake": "Forgetting the exchanged 4: 7,202."
    }
   },
   {
