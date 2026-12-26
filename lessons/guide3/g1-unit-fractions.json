@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "The bottom number is how many equal groups.",
-   "ask": "Do all your groups have the same number?",
-   "look_for": {
-    "right": "3 equal groups · 1/3 is circled. 2, 4, 6 or 12 equal groups also work.",
-    "mistake": "Writes how many counters are in the group on the bottom."
-   }
-  },
-  {
-   "n": 26,
    "say": "Look at the top number only.",
    "ask": "Which fractions have 1 on top?",
    "look_for": {
     "right": "1/2 and 1/4",
     "mistake": "Circles 2/3: thinks a small top number is enough, not only 1."
+   }
+  },
+  {
+   "n": 26,
+   "say": "The bottom number is how many equal groups.",
+   "ask": "Do all your groups have the same number?",
+   "look_for": {
+    "right": "3 equal groups · 1/3 is circled. 2, 4, 6 or 12 equal groups also work.",
+    "mistake": "Writes how many counters are in the group on the bottom."
    }
   }
  ]
