@@ -5,7 +5,7 @@
    3 MW4K sheets (a blank page stands in for the PDF): the sheet's own steps ask first too, and end with the Why.
    Needs a server on the repo (python3 -m http.server 8977). ONLY=1, 2 or 3: that part only. */
 require('./tools_ready.js');
-const { chromium } = require('playwright'), path = require('path'), fs = require('fs'), ROOT = path.join(__dirname, '../../../../..');
+const { chromium } = require('./long_steps'), path = require('path'), fs = require('fs'), ROOT = path.join(__dirname, '../../../../..');
 const PORT = process.argv[2] || 8977, B = `http://127.0.0.1:${PORT}`, ONLY = process.env.ONLY || '123';
 let good = 0, bad = 0; const ok = (c, m) => { c ? good++ : (bad++, console.log('  FAIL ' + m)); };
 const TOOLS = [

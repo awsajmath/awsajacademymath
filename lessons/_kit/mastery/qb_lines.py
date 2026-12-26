@@ -259,3 +259,12 @@ def g3poly(slug, r):
     return [t1, t2, t3], [names(K(6)), drawreg(6, K(6), False)]
 def lessons(): I = index(); return {s: build(s, *f(s, random.Random(s)), I) for s, f in MAKE.items()}
 MAKE = {'g2-horizontal-and-vertical': g2hv, 'g2-parallel-and-perpendicular': g2pp, 'g2-draw-polygons': g2poly, 'g3-polygons': g3poly}
+
+
+# ------------------------------------------------------------------ the skill pages (skill.py): new problems for each type
+def skill_more():
+    R = lambda w, h: [(0, 0), (w, 0), (w, h), (0, h)]
+    return {
+        'g2-horizontal-and-vertical': [[], [], [sidesw(R(3, 3)), sidesw([(0, 0), (4, 0), (4, 3)]), sidesw([(0, 0), (5, 0), (4, 3), (1, 3)]), sidesw([(0, 0), (4, 0), (4, 2), (2, 4), (0, 2)]), sidesw([(0, 0), (3, 0), (3, 2), (5, 2), (5, 4), (0, 4)]), sidesw([(0, 0), (3, 2), (3, 4), (0, 4)]), sidesw([(2, 0), (4, 2), (2, 4), (0, 2)]), drawhv(3, 3), drawhv(4, 2), drawhv(6, 3), drawhv(2, 4)]],
+        'g2-parallel-and-perpendicular': [[], [], [howpar(R(4, 4)), howpar([(0, 0), (6, 0), (4, 3), (2, 3)]), howpar([(0, 0), (4, 0), (2, 3)]), howpar([(0, 0), (3, 0), (5, 4), (2, 4)]), howpar([(0, 0), (4, 0), (5, 3), (0, 3)]), howpar([(0, 0), (4, 1), (3, 4), (0, 3)]), howpar([(1, 0), (4, 0), (5, 2), (4, 4), (1, 4), (0, 2)]), drawpar(2, R(3, 3), '2 pairs'), drawpar(1, [(0, 0), (5, 0), (3, 3), (0, 3)], 'only 1 pair'), drawpar(2, [(0, 0), (4, 0), (6, 3), (2, 3)], '2 pairs')]],
+        'g2-draw-polygons': [[], [size(R(5, 3)), size(R(2, 2)), size(R(3, 2)), size(R(4, 4)), size(R(6, 4)), size(R(4, 2)), drawz(5, 4), drawz(3, 3), drawz(6, 2), drawz(4, 3), drawz(2, 2)], []]}

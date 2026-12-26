@@ -2,18 +2,18 @@
  "about": "Weekly quizzes: grade level (per grade, pacing and week) and pathway review-day quizzes (per strand, grade step and week). Built by lessons/_kit/render_weekly_quiz.py. Not read by assess.js yet. The site serves one student PDF and one key PDF per week (files); the HTML sources and items.json stay on GitHub (git_only).",
  "generated": "2026-12-25",
  "counts": {
-  "quizzes": 818,
-  "questions": 3918,
-  "week": 2709,
-  "as_is": 3037,
+  "quizzes": 819,
+  "questions": 3944,
+  "week": 2733,
+  "as_is": 3034,
   "same_question": 683,
-  "new_problem": 3146,
+  "new_problem": 3172,
   "gate_fail": 0,
-  "gate_warn": 4639,
+  "gate_warn": 4624,
   "layout_fail": 1,
-  "layout_warn": 1361,
-  "review": 1209,
-  "numbers": 881,
+  "layout_warn": 1365,
+  "review": 1211,
+  "numbers": 910,
   "same_problem": 89
  },
  "quizzes": [
@@ -7646,7 +7646,6 @@
    "week": 21,
    "title": "Week 2 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Count on and count back to 20",
    "files": {
     "paper": "lessons/tests/quiz-g1-standard/w21.pdf",
     "key": "lessons/tests/quiz-g1-standard/w21-key.pdf"
@@ -7657,15 +7656,19 @@
     "items": "lessons/tests/quiz-g1-standard/items.json"
    },
    "path": "versions.standard.forms.w21.items",
-   "questions": 4,
+   "questions": 6,
    "review": 2,
    "lessons": [
     "k-add-by-counting-on-within-20",
-    "k-subtraction-counting-back"
+    "k-subtraction-counting-back",
+    "g1-add-three-1-digit-numbers",
+    "g1-subtract-across-10"
    ],
    "ccss": [
     "1.MD.A.1",
     "1.NBT.C.4",
+    "1.OA.A.2",
+    "1.OA.B.3",
     "1.OA.B.4",
     "1.OA.C.5",
     "1.OA.C.6"
@@ -7675,7 +7678,8 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count on and back; subtract across 10"
   },
   {
    "kind": "grade",
@@ -7685,7 +7689,6 @@
    "week": 22,
    "title": "Week 3 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Add three numbers; subtract across 10",
    "files": {
     "paper": "lessons/tests/quiz-g1-standard/w22.pdf",
     "key": "lessons/tests/quiz-g1-standard/w22-key.pdf"
@@ -7696,25 +7699,30 @@
     "items": "lessons/tests/quiz-g1-standard/items.json"
    },
    "path": "versions.standard.forms.w22.items",
-   "questions": 4,
+   "questions": 7,
    "review": 2,
    "lessons": [
-    "g1-add-three-1-digit-numbers",
-    "g1-subtract-across-10"
+    "g1-find-the-missing-number-within-20",
+    "g1-compare-number-sentences",
+    "g1-missing-number-problems",
+    "g1-word-problems-join-and-take-away",
+    "g1-word-problems-put-together-and-take-apart"
    ],
    "ccss": [
     "1.MD.C.4",
-    "1.OA.A.2",
+    "1.OA.A.1",
     "1.OA.B.3",
     "1.OA.B.4",
-    "1.OA.C.6"
+    "1.OA.D.7",
+    "1.OA.D.8"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Missing numbers; word problems to 20"
   },
   {
    "kind": "grade",
@@ -7723,8 +7731,7 @@
    "strand": null,
    "week": 23,
    "title": "Week 4 quiz",
-   "subtitle": "Addition and subtraction",
-   "topic": "Compare number sentences; word problems to 20",
+   "subtitle": "Addition and subtraction · Multiplication and division",
    "files": {
     "paper": "lessons/tests/quiz-g1-standard/w23.pdf",
     "key": "lessons/tests/quiz-g1-standard/w23-key.pdf"
@@ -7735,22 +7742,17 @@
     "items": "lessons/tests/quiz-g1-standard/items.json"
    },
    "path": "versions.standard.forms.w23.items",
-   "questions": 5,
+   "questions": 4,
    "review": 2,
    "lessons": [
-    "g1-compare-number-sentences",
-    "g1-missing-number-problems",
+    "g1-word-problems-how-many-more-how-many-fewer",
     "g1-solve-one-step-word-problems-within-20-using-bar-models",
     "g1-doubling-and-halving",
     "g1-temperature"
    ],
    "ccss": [
     "1.MD.C.4",
-    "1.OA.A.1",
-    "1.OA.A.2",
-    "1.OA.B.3",
-    "1.OA.D.7",
-    "1.OA.D.8"
+    "1.OA.A.1"
    ],
    "merged_weeks": [
     32,
@@ -7758,9 +7760,10 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "“How many more” and “how many fewer” problems"
   },
   {
    "kind": "grade",
@@ -8460,7 +8463,6 @@
    "week": 21,
    "title": "Week 2 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Count on and count back to 20",
    "files": {
     "paper": "lessons/tests/quiz-g1-priority/w21.pdf",
     "key": "lessons/tests/quiz-g1-priority/w21-key.pdf"
@@ -8471,15 +8473,18 @@
     "items": "lessons/tests/quiz-g1-priority/items.json"
    },
    "path": "versions.priority.forms.w21.items",
-   "questions": 4,
+   "questions": 5,
    "review": 2,
    "lessons": [
     "k-add-by-counting-on-within-20",
-    "k-subtraction-counting-back"
+    "k-subtraction-counting-back",
+    "g1-add-three-1-digit-numbers"
    ],
    "ccss": [
     "1.MD.C.4",
     "1.NBT.C.4",
+    "1.OA.A.2",
+    "1.OA.B.3",
     "1.OA.B.4",
     "1.OA.C.5",
     "1.OA.C.6"
@@ -8489,7 +8494,8 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count on and back; add three numbers"
   },
   {
    "kind": "grade",
@@ -8499,7 +8505,6 @@
    "week": 22,
    "title": "Week 3 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Add three numbers; subtract across 10",
    "files": {
     "paper": "lessons/tests/quiz-g1-priority/w22.pdf",
     "key": "lessons/tests/quiz-g1-priority/w22-key.pdf"
@@ -8510,27 +8515,29 @@
     "items": "lessons/tests/quiz-g1-priority/items.json"
    },
    "path": "versions.priority.forms.w22.items",
-   "questions": 5,
+   "questions": 6,
    "review": 2,
    "lessons": [
-    "g1-add-three-1-digit-numbers",
     "g1-subtract-across-10",
-    "g1-compare-number-sentences"
+    "g1-find-the-missing-number-within-20",
+    "g1-compare-number-sentences",
+    "g1-missing-number-problems"
    ],
    "ccss": [
     "1.MD.C.4",
-    "1.OA.A.2",
     "1.OA.B.3",
     "1.OA.B.4",
     "1.OA.C.6",
-    "1.OA.D.7"
+    "1.OA.D.7",
+    "1.OA.D.8"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 3,
+    "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "Subtract across 10; missing numbers to 20"
   },
   {
    "kind": "grade",
@@ -8540,7 +8547,6 @@
    "week": 23,
    "title": "Week 4 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Missing numbers; word problems to 20",
    "files": {
     "paper": "lessons/tests/quiz-g1-priority/w23.pdf",
     "key": "lessons/tests/quiz-g1-priority/w23-key.pdf"
@@ -8551,25 +8557,26 @@
     "items": "lessons/tests/quiz-g1-priority/items.json"
    },
    "path": "versions.priority.forms.w23.items",
-   "questions": 4,
+   "questions": 6,
    "review": 2,
    "lessons": [
-    "g1-missing-number-problems",
+    "g1-word-problems-join-and-take-away",
+    "g1-word-problems-put-together-and-take-apart",
+    "g1-word-problems-how-many-more-how-many-fewer",
     "g1-solve-one-step-word-problems-within-20-using-bar-models"
    ],
    "ccss": [
     "1.MD.C.4",
     "1.OA.A.1",
-    "1.OA.A.2",
-    "1.OA.B.3",
-    "1.OA.D.8"
+    "1.OA.C.6"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 2,
     "layout_fail": 0
-   }
+   },
+   "topic": "One-step word problems to 20"
   },
   {
    "kind": "grade",
@@ -8599,8 +8606,7 @@
    ],
    "ccss": [
     "1.NBT.A.1",
-    "1.OA.A.1",
-    "1.OA.D.8"
+    "1.OA.A.1"
    ],
    "merged_weeks": [
     33,
@@ -8608,7 +8614,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -8639,12 +8645,12 @@
    "ccss": [
     "1.G.A.3",
     "1.NBT.A.1",
-    "1.OA.D.8"
+    "1.OA.A.1"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -9397,7 +9403,6 @@
    "week": 21,
    "title": "Week 1 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Fact families to 20; add and subtract 1s",
    "files": {
     "paper": "lessons/tests/quiz-g1-essential/w21.pdf",
     "key": "lessons/tests/quiz-g1-essential/w21-key.pdf"
@@ -9408,11 +9413,12 @@
     "items": "lessons/tests/quiz-g1-essential/items.json"
    },
    "path": "versions.essential.forms.w21.items",
-   "questions": 4,
+   "questions": 5,
    "review": 2,
    "lessons": [
     "g1-fact-families-addition-and-subtraction-bonds-within-20",
-    "g1-add-and-subtract-1s"
+    "g1-add-and-subtract-1s",
+    "k-add-by-counting-on-within-20"
    ],
    "ccss": [
     "1.MD.B.3",
@@ -9420,14 +9426,16 @@
     "1.NBT.C.4",
     "1.OA.B.3",
     "1.OA.B.4",
-    "1.OA.C.5"
+    "1.OA.C.5",
+    "1.OA.C.6"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Count on; fact families; add and subtract 1s"
   },
   {
    "kind": "grade",
@@ -9437,7 +9445,6 @@
    "week": 22,
    "title": "Week 2 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Count on; subtract across 10",
    "files": {
     "paper": "lessons/tests/quiz-g1-essential/w22.pdf",
     "key": "lessons/tests/quiz-g1-essential/w22-key.pdf"
@@ -9448,22 +9455,26 @@
     "items": "lessons/tests/quiz-g1-essential/items.json"
    },
    "path": "versions.essential.forms.w22.items",
-   "questions": 4,
+   "questions": 5,
    "review": 2,
    "lessons": [
-    "k-add-by-counting-on-within-20",
-    "g1-subtract-across-10"
+    "g1-subtract-across-10",
+    "g1-find-the-missing-number-within-20",
+    "g1-compare-number-sentences"
    ],
    "ccss": [
     "1.MD.C.4",
-    "1.OA.C.6"
+    "1.OA.C.6",
+    "1.OA.D.7",
+    "1.OA.D.8"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Subtract across 10; missing numbers to 20"
   },
   {
    "kind": "grade",
@@ -9471,9 +9482,8 @@
    "pacing": "essential",
    "strand": null,
    "week": 23,
-   "title": "Week 4 quiz",
+   "title": "Week 3 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Compare number sentences; word problems to 20",
    "files": {
     "paper": "lessons/tests/quiz-g1-essential/w23.pdf",
     "key": "lessons/tests/quiz-g1-essential/w23-key.pdf"
@@ -9484,29 +9494,66 @@
     "items": "lessons/tests/quiz-g1-essential/items.json"
    },
    "path": "versions.essential.forms.w23.items",
-   "questions": 5,
+   "questions": 6,
    "review": 2,
    "lessons": [
-    "g1-compare-number-sentences",
-    "g1-solve-one-step-word-problems-within-20-using-bar-models",
     "g1-missing-number-problems",
-    "g1-doubling-and-halving"
+    "g1-word-problems-join-and-take-away",
+    "g1-word-problems-put-together-and-take-apart",
+    "g1-word-problems-how-many-more-how-many-fewer"
    ],
    "ccss": [
     "1.MD.C.4",
     "1.OA.A.1",
     "1.OA.C.6",
-    "1.OA.D.7",
     "1.OA.D.8"
+   ],
+   "merged_weeks": [],
+   "gate": {
+    "fail": 0,
+    "warn": 3,
+    "layout_fail": 0
+   },
+   "topic": "Missing numbers; word problems to 20"
+  },
+  {
+   "kind": "grade",
+   "grade": "G1",
+   "pacing": "essential",
+   "strand": null,
+   "week": 24,
+   "title": "Week 4 quiz",
+   "subtitle": "Addition and subtraction · Multiplication and division",
+   "files": {
+    "paper": "lessons/tests/quiz-g1-essential/w24.pdf",
+    "key": "lessons/tests/quiz-g1-essential/w24-key.pdf"
+   },
+   "git_only": {
+    "html": "lessons/tests/quiz-g1-essential/w24.html",
+    "key_html": "lessons/tests/quiz-g1-essential/w24-key.html",
+    "items": "lessons/tests/quiz-g1-essential/items.json"
+   },
+   "path": "versions.essential.forms.w24.items",
+   "questions": 3,
+   "review": 2,
+   "lessons": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models",
+    "g1-doubling-and-halving"
+   ],
+   "ccss": [
+    "1.MD.C.4",
+    "1.OA.A.1",
+    "1.OA.D.7"
    ],
    "merged_weeks": [
     32
    ],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "One-step word problems to 20"
   },
   {
    "kind": "grade",
@@ -9634,8 +9681,8 @@
    "strand": null,
    "week": 4,
    "title": "Week 4 quiz",
-   "subtitle": "Addition and subtraction",
-   "topic": "Add and subtract 1s and 10s",
+   "subtitle": "Number and operations in base ten",
+   "topic": "Number bonds to 20; near doubles",
    "files": {
     "paper": "lessons/tests/quiz-g2-standard/w04.pdf",
     "key": "lessons/tests/quiz-g2-standard/w04-key.pdf"
@@ -9649,15 +9696,13 @@
    "questions": 4,
    "review": 2,
    "lessons": [
-    "g2-add-and-subtract-1s",
-    "g2-add-and-subtract-10s"
+    "k-find-and-make-number-bonds-to-20",
+    "k-near-doubles"
    ],
    "ccss": [
     "2.NBT.A.1",
     "2.NBT.A.3",
-    "2.NBT.B.5",
-    "2.NBT.B.7",
-    "2.NBT.B.8"
+    "2.OA.B.2"
    ],
    "merged_weeks": [],
    "gate": {
@@ -9674,7 +9719,7 @@
    "week": 5,
    "title": "Week 5 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Add and subtract 100s; add across a 10 or 100",
+   "topic": "Add and subtract within 20; 1s and 10s",
    "files": {
     "paper": "lessons/tests/quiz-g2-standard/w05.pdf",
     "key": "lessons/tests/quiz-g2-standard/w05-key.pdf"
@@ -9688,16 +9733,17 @@
    "questions": 6,
    "review": 2,
    "lessons": [
-    "g2-add-and-subtract-100s",
-    "g2-spot-the-pattern",
-    "g2-add-1s-across-a-10",
-    "g2-add-10s-across-a-100"
+    "g2-add-within-20-pick-a-fast-way",
+    "g2-subtract-within-20-think-of-the-add-fact",
+    "g2-add-and-subtract-1s",
+    "g2-add-and-subtract-10s"
    ],
    "ccss": [
     "2.NBT.A.1",
     "2.NBT.B.5",
     "2.NBT.B.7",
-    "2.NBT.B.8"
+    "2.NBT.B.8",
+    "2.OA.B.2"
    ],
    "merged_weeks": [],
    "gate": {
@@ -9714,7 +9760,7 @@
    "week": 6,
    "title": "Week 6 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Subtract across a 10 or 100; add and subtract",
+   "topic": "Add and subtract 100s; across a 10 or 100",
    "files": {
     "paper": "lessons/tests/quiz-g2-standard/w06.pdf",
     "key": "lessons/tests/quiz-g2-standard/w06-key.pdf"
@@ -9725,21 +9771,23 @@
     "items": "lessons/tests/quiz-g2-standard/items.json"
    },
    "path": "versions.standard.forms.w06.items",
-   "questions": 7,
+   "questions": 8,
    "review": 2,
    "lessons": [
+    "g2-add-and-subtract-100s",
+    "g2-spot-the-pattern",
+    "g2-add-1s-across-a-10",
+    "g2-add-10s-across-a-100",
     "g2-subtract-1s-across-a-10",
-    "g2-subtract-10s-across-a-100",
-    "g2-make-connections",
-    "g2-add-two-numbers-no-exchange",
-    "g2-subtract-two-numbers-no-exchange"
+    "g2-subtract-10s-across-a-100"
    ],
    "ccss": [
     "2.NBT.A.1",
     "2.NBT.A.3",
     "2.NBT.B.5",
     "2.NBT.B.7",
-    "2.NBT.B.9"
+    "2.NBT.B.8",
+    "2.OA.B.2"
    ],
    "merged_weeks": [],
    "gate": {
@@ -9756,7 +9804,7 @@
    "week": 7,
    "title": "Week 7 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Add and subtract across a 10 or 100",
+   "topic": "Add across a 10 or 100; subtract with no exchange",
    "files": {
     "paper": "lessons/tests/quiz-g2-standard/w07.pdf",
     "key": "lessons/tests/quiz-g2-standard/w07-key.pdf"
@@ -9770,16 +9818,17 @@
    "questions": 7,
    "review": 2,
    "lessons": [
+    "g2-make-connections",
+    "g2-add-two-numbers-no-exchange",
+    "g2-subtract-two-numbers-no-exchange",
     "g2-add-two-numbers-across-a-10",
-    "g2-add-two-numbers-across-a-100",
-    "g1-subtract-two-2-digit-numbers-across-a-10",
-    "g2-subtract-two-numbers-across-a-10",
-    "g2-subtract-two-numbers-across-a-100"
+    "g2-add-two-numbers-across-a-100"
    ],
    "ccss": [
     "2.NBT.A.4",
     "2.NBT.B.5",
-    "2.NBT.B.7"
+    "2.NBT.B.7",
+    "2.NBT.B.9"
    ],
    "merged_weeks": [],
    "gate": {
@@ -9796,7 +9845,7 @@
    "week": 8,
    "title": "Week 8 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Add and subtract to 1,000; estimate and check",
+   "topic": "Add and subtract 2-digit and 3-digit numbers",
    "files": {
     "paper": "lessons/tests/quiz-g2-standard/w08.pdf",
     "key": "lessons/tests/quiz-g2-standard/w08-key.pdf"
@@ -9807,18 +9856,19 @@
     "items": "lessons/tests/quiz-g2-standard/items.json"
    },
    "path": "versions.standard.forms.w08.items",
-   "questions": 6,
-   "review": 1,
+   "questions": 7,
+   "review": 2,
    "lessons": [
+    "g1-subtract-two-2-digit-numbers-across-a-10",
+    "g2-subtract-two-numbers-across-a-10",
+    "g2-subtract-two-numbers-across-a-100",
     "g2-add-2-digit-and-3-digit-numbers",
-    "g2-subtract-a-2-digit-number-from-a-3-digit-number",
-    "g2-complements-to-100",
-    "g2-estimate-answers",
-    "g2-inverse-operations"
+    "g2-subtract-a-2-digit-number-from-a-3-digit-number"
    ],
    "ccss": [
     "2.NBT.B.5",
-    "2.NBT.B.7"
+    "2.NBT.B.7",
+    "2.OA.B.2"
    ],
    "merged_weeks": [],
    "gate": {
@@ -9835,7 +9885,7 @@
    "week": 9,
    "title": "Week 9 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Choose a method; add up to four numbers",
+   "topic": "Make 100; estimate, check, and add up to four numbers",
    "files": {
     "paper": "lessons/tests/quiz-g2-standard/w09.pdf",
     "key": "lessons/tests/quiz-g2-standard/w09-key.pdf"
@@ -9846,9 +9896,12 @@
     "items": "lessons/tests/quiz-g2-standard/items.json"
    },
    "path": "versions.standard.forms.w09.items",
-   "questions": 4,
+   "questions": 7,
    "review": 2,
    "lessons": [
+    "g2-complements-to-100",
+    "g2-estimate-answers",
+    "g2-inverse-operations",
     "g2-make-decisions",
     "g2-add-up-to-four-two-digit-numbers"
    ],
@@ -9856,7 +9909,7 @@
     "2.NBT.B.5",
     "2.NBT.B.6",
     "2.NBT.B.7",
-    "2.NBT.B.8"
+    "2.OA.B.2"
    ],
    "merged_weeks": [],
    "gate": {
@@ -9899,7 +9952,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 3,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -9930,12 +9983,13 @@
    "ccss": [
     "2.MD.B.6",
     "2.NBT.A.1",
-    "2.NBT.B.7"
+    "2.NBT.B.5",
+    "2.NBT.B.9"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -10011,7 +10065,7 @@
     "2.MD.A.1",
     "2.MD.A.4",
     "2.MD.B.5",
-    "2.NBT.B.6"
+    "2.NBT.B.7"
    ],
    "merged_weeks": [],
    "gate": {
@@ -10827,8 +10881,8 @@
    "strand": null,
    "week": 5,
    "title": "Week 5 quiz",
-   "subtitle": "Addition and subtraction",
-   "topic": "Add and subtract 1s and 10s",
+   "subtitle": "Number and operations in base ten",
+   "topic": "Number bonds to 20; near doubles",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w05.pdf",
     "key": "lessons/tests/quiz-g2-priority/w05-key.pdf"
@@ -10842,16 +10896,14 @@
    "questions": 4,
    "review": 2,
    "lessons": [
-    "g2-add-and-subtract-1s",
-    "g2-add-and-subtract-10s"
+    "k-find-and-make-number-bonds-to-20",
+    "k-near-doubles"
    ],
    "ccss": [
     "2.MD.B.6",
     "2.NBT.A.1",
     "2.NBT.A.3",
-    "2.NBT.B.5",
-    "2.NBT.B.7",
-    "2.NBT.B.8"
+    "2.OA.B.2"
    ],
    "merged_weeks": [],
    "gate": {
@@ -10868,7 +10920,6 @@
    "week": 6,
    "title": "Week 6 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Add and subtract 100s; add and subtract across a 10",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w06.pdf",
     "key": "lessons/tests/quiz-g2-priority/w06-key.pdf"
@@ -10879,27 +10930,30 @@
     "items": "lessons/tests/quiz-g2-priority/items.json"
    },
    "path": "versions.priority.forms.w06.items",
-   "questions": 6,
+   "questions": 7,
    "review": 2,
    "lessons": [
-    "g2-add-and-subtract-100s",
-    "g2-spot-the-pattern",
-    "g2-add-1s-across-a-10",
-    "g2-subtract-1s-across-a-10"
+    "g2-add-within-20-pick-a-fast-way",
+    "g2-subtract-within-20-think-of-the-add-fact",
+    "g2-add-and-subtract-1s",
+    "g2-add-and-subtract-10s",
+    "g2-add-and-subtract-100s"
    ],
    "ccss": [
     "2.MD.B.6",
     "2.NBT.A.1",
     "2.NBT.B.5",
     "2.NBT.B.7",
-    "2.NBT.B.8"
+    "2.NBT.B.8",
+    "2.OA.B.2"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract within 20; 1s, 10s and 100s"
   },
   {
    "kind": "grade",
@@ -10909,7 +10963,6 @@
    "week": 7,
    "title": "Week 7 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Add and subtract; add across a 10",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w07.pdf",
     "key": "lessons/tests/quiz-g2-priority/w07-key.pdf"
@@ -10920,13 +10973,14 @@
     "items": "lessons/tests/quiz-g2-priority/items.json"
    },
    "path": "versions.priority.forms.w07.items",
-   "questions": 6,
+   "questions": 7,
    "review": 2,
    "lessons": [
+    "g2-spot-the-pattern",
+    "g2-add-1s-across-a-10",
+    "g2-subtract-1s-across-a-10",
     "g2-make-connections",
-    "g2-add-two-numbers-no-exchange",
-    "g2-subtract-two-numbers-no-exchange",
-    "g2-add-two-numbers-across-a-10"
+    "g2-add-two-numbers-no-exchange"
    ],
    "ccss": [
     "2.MD.B.6",
@@ -10939,9 +10993,10 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 2,
+    "warn": 5,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract across a 10; use a fact you know"
   },
   {
    "kind": "grade",
@@ -10951,7 +11006,6 @@
    "week": 8,
    "title": "Week 8 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Add and subtract 2-digit and 3-digit numbers",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w08.pdf",
     "key": "lessons/tests/quiz-g2-priority/w08-key.pdf"
@@ -10962,26 +11016,29 @@
     "items": "lessons/tests/quiz-g2-priority/items.json"
    },
    "path": "versions.priority.forms.w08.items",
-   "questions": 6,
+   "questions": 7,
    "review": 2,
    "lessons": [
+    "g2-subtract-two-numbers-no-exchange",
+    "g2-add-two-numbers-across-a-10",
     "g1-subtract-two-2-digit-numbers-across-a-10",
     "g2-subtract-two-numbers-across-a-10",
-    "g2-add-2-digit-and-3-digit-numbers",
-    "g2-subtract-a-2-digit-number-from-a-3-digit-number"
+    "g2-add-2-digit-and-3-digit-numbers"
    ],
    "ccss": [
     "2.MD.B.6",
     "2.NBT.A.1",
     "2.NBT.B.5",
-    "2.NBT.B.7"
+    "2.NBT.B.7",
+    "2.OA.B.2"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract 2-digit and 3-digit numbers"
   },
   {
    "kind": "grade",
@@ -10991,7 +11048,6 @@
    "week": 9,
    "title": "Week 9 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Estimate, check, and add up to four numbers",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w09.pdf",
     "key": "lessons/tests/quiz-g2-priority/w09-key.pdf"
@@ -11003,24 +11059,24 @@
    },
    "path": "versions.priority.forms.w09.items",
    "questions": 5,
-   "review": 2,
+   "review": 1,
    "lessons": [
+    "g2-subtract-a-2-digit-number-from-a-3-digit-number",
     "g2-estimate-answers",
     "g2-inverse-operations",
     "g2-add-up-to-four-two-digit-numbers"
    ],
    "ccss": [
-    "2.NBT.B.5",
     "2.NBT.B.6",
-    "2.NBT.B.7",
-    "2.NBT.B.8"
+    "2.NBT.B.7"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   }
+   },
+   "topic": "Estimate, check, and add up to four numbers"
   },
   {
    "kind": "grade",
@@ -11048,12 +11104,14 @@
    ],
    "ccss": [
     "2.MD.B.6",
-    "2.NBT.B.5"
+    "2.NBT.B.5",
+    "2.NBT.B.7",
+    "2.NBT.B.8"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -11088,7 +11146,7 @@
     "2.MD.A.2",
     "2.MD.B.6",
     "2.NBT.B.5",
-    "2.NBT.B.7"
+    "2.NBT.B.8"
    ],
    "merged_weeks": [],
    "gate": {
@@ -11126,12 +11184,13 @@
     "2.MD.A.4",
     "2.MD.B.5",
     "2.MD.B.6",
-    "2.NBT.B.5"
+    "2.NBT.B.5",
+    "2.NBT.B.7"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -11164,7 +11223,7 @@
     "2.MD.A.3",
     "2.MD.A.4",
     "2.MD.B.5",
-    "2.NBT.B.6"
+    "2.NBT.B.7"
    ],
    "merged_weeks": [],
    "gate": {
@@ -12075,7 +12134,6 @@
    "week": 5,
    "title": "Week 5 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Number bonds to 10; add and subtract 1s",
    "files": {
     "paper": "lessons/tests/quiz-g2-essential/w05.pdf",
     "key": "lessons/tests/quiz-g2-essential/w05-key.pdf"
@@ -12090,13 +12148,13 @@
    "review": 2,
    "lessons": [
     "g2-apply-number-bonds-within-10",
-    "g2-add-and-subtract-1s"
+    "k-find-and-make-number-bonds-to-20"
    ],
    "ccss": [
     "1.NBT.C.4",
     "2.NBT.A.1",
     "2.NBT.A.3",
-    "2.NBT.B.7",
+    "2.OA.B.2",
     "2.OA.C.3"
    ],
    "merged_weeks": [],
@@ -12104,7 +12162,8 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Number bonds to 10 and to 20"
   },
   {
    "kind": "grade",
@@ -12114,7 +12173,6 @@
    "week": 6,
    "title": "Week 6 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Add and subtract 10s; add and subtract across a 10",
    "files": {
     "paper": "lessons/tests/quiz-g2-essential/w06.pdf",
     "key": "lessons/tests/quiz-g2-essential/w06-key.pdf"
@@ -12125,26 +12183,28 @@
     "items": "lessons/tests/quiz-g2-essential/items.json"
    },
    "path": "versions.essential.forms.w06.items",
-   "questions": 5,
+   "questions": 6,
    "review": 2,
    "lessons": [
-    "g2-add-and-subtract-10s",
-    "g2-add-1s-across-a-10",
-    "g2-subtract-1s-across-a-10"
+    "k-near-doubles",
+    "g2-add-within-20-pick-a-fast-way",
+    "g2-subtract-within-20-think-of-the-add-fact",
+    "g2-add-and-subtract-1s"
    ],
    "ccss": [
     "2.NBT.A.1",
     "2.NBT.A.3",
-    "2.NBT.B.5",
-    "2.NBT.B.8",
+    "2.NBT.B.7",
+    "2.OA.B.2",
     "2.OA.C.3"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract within 20; add and subtract 1s"
   },
   {
    "kind": "grade",
@@ -12154,7 +12214,6 @@
    "week": 7,
    "title": "Week 7 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Add and subtract with no exchange; 100s",
    "files": {
     "paper": "lessons/tests/quiz-g2-essential/w07.pdf",
     "key": "lessons/tests/quiz-g2-essential/w07-key.pdf"
@@ -12165,25 +12224,28 @@
     "items": "lessons/tests/quiz-g2-essential/items.json"
    },
    "path": "versions.essential.forms.w07.items",
-   "questions": 5,
+   "questions": 6,
    "review": 2,
    "lessons": [
+    "g2-add-and-subtract-10s",
     "g2-add-and-subtract-100s",
-    "g2-add-two-numbers-no-exchange",
-    "g2-subtract-two-numbers-no-exchange"
+    "g2-add-1s-across-a-10",
+    "g2-subtract-1s-across-a-10"
    ],
    "ccss": [
     "2.NBT.A.4",
     "2.NBT.B.5",
     "2.NBT.B.7",
-    "2.NBT.B.8"
+    "2.NBT.B.8",
+    "2.OA.B.2"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 2,
+    "warn": 4,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract 10s and 100s; across a 10"
   },
   {
    "kind": "grade",
@@ -12193,7 +12255,6 @@
    "week": 8,
    "title": "Week 8 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Add and subtract across a 10",
    "files": {
     "paper": "lessons/tests/quiz-g2-essential/w08.pdf",
     "key": "lessons/tests/quiz-g2-essential/w08-key.pdf"
@@ -12204,9 +12265,11 @@
     "items": "lessons/tests/quiz-g2-essential/items.json"
    },
    "path": "versions.essential.forms.w08.items",
-   "questions": 5,
+   "questions": 7,
    "review": 2,
    "lessons": [
+    "g2-add-two-numbers-no-exchange",
+    "g2-subtract-two-numbers-no-exchange",
     "g2-add-two-numbers-across-a-10",
     "g1-subtract-two-2-digit-numbers-across-a-10",
     "g2-subtract-two-numbers-across-a-10"
@@ -12214,14 +12277,16 @@
    "ccss": [
     "2.NBT.B.5",
     "2.NBT.B.7",
+    "2.OA.B.2",
     "2.OA.C.3"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 3,
     "layout_fail": 0
-   }
+   },
+   "topic": "Add and subtract with and without an exchange"
   },
   {
    "kind": "grade",
@@ -12250,14 +12315,14 @@
     "g2-add-up-to-four-two-digit-numbers"
    ],
    "ccss": [
-    "2.NBT.B.5",
     "2.NBT.B.6",
-    "2.NBT.B.7"
+    "2.NBT.B.7",
+    "2.OA.B.2"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 3,
+    "warn": 2,
     "layout_fail": 0
    }
   },
@@ -12288,12 +12353,13 @@
    "ccss": [
     "2.MD.B.6",
     "2.NBT.B.5",
-    "2.NBT.B.7"
+    "2.NBT.B.7",
+    "2.OA.B.2"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -12325,14 +12391,12 @@
     "2.MD.A.1",
     "2.MD.A.2",
     "2.MD.B.6",
-    "2.NBT.B.5",
-    "2.NBT.B.7",
-    "2.NBT.B.8"
+    "2.NBT.B.5"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -12365,12 +12429,13 @@
     "2.MD.A.4",
     "2.MD.B.5",
     "2.MD.B.6",
-    "2.NBT.B.5"
+    "2.NBT.B.5",
+    "2.NBT.B.7"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },

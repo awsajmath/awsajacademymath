@@ -410,6 +410,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-8": {
+  "mid": {"2": ["20"]},
   "goal": "We decide: which pictures show 20?",
   "steps": [
    "A: 2 full frames. That is 20. Yes.",

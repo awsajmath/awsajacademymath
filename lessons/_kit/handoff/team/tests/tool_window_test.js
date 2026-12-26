@@ -7,7 +7,10 @@ const PORT = process.argv[2] || 8000;
 const CASES = [
   ['g4-divide-by-10-100-and-1000', 'ido-1', /slider/i], ['g1-compare-number-sentences', 'wedo-3', /equation balance/i],
   ['g2-calculate-perimeter', 'youdo-3', /walk the edge/i], ['g2-spot-the-pattern', 'wedo-1', /rule table/i],
-  ['g2-solve-problems-with-time', 'exit-0', /time line/i], ['g1-10s-on-the-number-line-to-100', 'wedo-0', /stick/i]];
+  ['g2-solve-problems-with-time', 'exit-0', /time line/i], ['g1-10s-on-the-number-line-to-100', 'wedo-0', /stick/i],
+  // the other tools (Tim, 25 Dec: every tool can pop out)
+  ['g1-compare-mass', 'wedo-1', /ten frame/i], ['g2-add-money-us-dollars-cents', 'ido-0', /money/i], ['g1-recognise-a-half', 'ido-0', /fraction circles/i],
+  ['g3-convert-to-the-24-hour-clock', 'ido-0', /clock/i], ['g1-make-patterns-with-2d-and-3d-shapes', 'ido-0', /pattern maker/i], ['g1-lines-of-symmetry-on-shapes', 'wedo-1', /geoboard/i]];
 let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; console.log('  FAIL', m); } };
 (async () => {
   const b = await chromium.launch(), jobs = CASES.flatMap(c => [[1366, 768], [1280, 640]].map(v => [c, v]));

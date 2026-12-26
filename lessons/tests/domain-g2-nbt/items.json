@@ -838,8 +838,8 @@
      "name": "Version A",
      "paper": "domain-g2-nbt/domain-pre.pdf",
      "key": "domain-g2-nbt/domain-pre-key.pdf",
-     "pages": 4,
-     "minutes": 25,
+     "pages": 5,
+     "minutes": 31,
      "items": [
       {
        "id": "DOMAIN_G2_NBT-domain-pre-1",
@@ -1434,48 +1434,51 @@
        "id": "DOMAIN_G2_NBT-domain-pre-12",
        "n": 12,
        "ccss": [
-        "2.NBT.B.5",
         "2.NBT.B.9"
        ],
        "review": false,
-       "ccss_label": "2.NBT.B.5 · 2.NBT.B.9",
-       "prompt": "Use the bar model. Write 2 subtraction facts.",
-       "form_prompt": "Use the bar model. Write 2 subtraction facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
+       "ccss_label": "2.NBT.B.9",
+       "prompt": "Ali finds 90 − 50. Ali thinks: 50 + 40 = 90. Why does this work? Circle one.",
+       "form_prompt": "Ali finds 90 − 50. Ali thinks: 50 + 40 = 90. Why does this work? Circle one.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) Adding undoes subtracting",
+        "b) 90 is greater than 40",
+        "c) 50 and 40 are both tens"
        ],
-       "paper_answer": "40",
-       "answer_full": "40. 50.",
+       "answer": "a) Adding undoes subtracting",
+       "accept": [
+        "a) Adding undoes subtracting",
+        "a",
+        "Adding undoes subtracting",
+        "a) adding undoes subtracting"
+       ],
+       "paper_answer": "a) Adding undoes subtracting",
+       "answer_full": "a) Adding undoes subtracting.",
        "points": 1,
-       "help": "Say: \"Use the bar model. Write 2 subtraction facts.\" Point to the picture. Read the answer line: \"90 − 50 = blank 90 − 40 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the bar model. Write 2 subtraction facts.\" Point to the picture. Read the answer line: \"90 − 50 = blank 90 − 40 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Ali finds 90 − 50. Ali thinks: 50 + 40 = 90. Why does this work? Circle one.\" Point to the picture. Read the choices: \"a) Adding undoes subtracting.\", \"b) 90 is greater than 40.\", \"c) 50 and 40 are both tens.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Ali finds 90 − 50. Ali thinks: 50 + 40 = 90. Why does this work? Circle one.\" Point to the picture. Read the choices: \"a) Adding undoes subtracting.\", \"b) 90 is greater than 40.\", \"c) 50 and 40 are both tens.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "90 − 50 = ___ 90 − 40 = ___",
-       "scoring": "teacher",
+       "answer_line": "a) Adding undoes subtracting. b) 90 is greater than 40. c) 50 and 40 are both tens.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-12.png",
        "source_lesson": {
-        "id": "G2_Make_connections",
-        "title": "Make connections",
-        "url": "/lessons/g2-make-connections/",
-        "week": "W06",
-        "problem": "You Do 2",
-        "helper": "len_bars",
-        "slug": "g2-make-connections"
+        "id": "G2_Inverse_operations",
+        "title": "Inverse operations",
+        "url": "/lessons/g2-inverse-operations/",
+        "week": "W08",
+        "problem": "New question",
+        "helper": "WR",
+        "slug": "g2-inverse-operations"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "30": "40",
-        "40": "50",
-        "70": "90"
-       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
        "pacings": [
         "S",
-        "P"
+        "P",
+        "E"
        ],
        "blocks": [
         {
@@ -1587,6 +1590,160 @@
          "weeks": "W01-W10"
         }
        ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-pre-15",
+       "n": 15,
+       "ccss": [
+        "2.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
+       "prompt": "Count by 10s. Then count by 100s.",
+       "form_prompt": "Count by 10s. Then count by 100s. 340, 350, (a) ___ , 370 400, 500, (b) ___ , 700 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "360; 600",
+       "accept": [
+        "360; 600",
+        "360, 600"
+       ],
+       "paper_answer": "600",
+       "answer_full": "360; 600",
+       "points": 1,
+       "help": "Say: \"Count by 10s. Then count by 100s.\" Read the answer line: \"340, 350, blank , 370 400, 500, blank , 700\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count by 10s. Then count by 100s.\" Read the answer line: \"340, 350, blank , 370 400, 500, blank , 700\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "340, 350, ___ , 370 400, 500, ___ , 700",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Count_in_2s_5s_and_10s",
+        "title": "Count in 2s, 5s and 10s",
+        "url": "/lessons/g1-count-in-2s-5s-and-10s/",
+        "week": "W03",
+        "problem": "New question",
+        "helper": "groups",
+        "slug": "g1-count-in-2s-5s-and-10s"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-pre-16",
+       "n": 16,
+       "ccss": [
+        "2.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.3",
+       "prompt": "Write the number: four hundred twenty-six.",
+       "form_prompt": "Write the number: four hundred twenty-six.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "426",
+       "accept": [
+        "426"
+       ],
+       "paper_answer": "426",
+       "answer_full": "426",
+       "points": 1,
+       "help": "Say: \"Write the number: four hundred twenty-six.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number: four hundred twenty-six.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Read_write_numbers_to_1000",
+        "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
+        "url": "/lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
+        "week": "W02",
+        "problem": "New question",
+        "helper": "pv_table",
+        "slug": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-pre-17",
+       "n": 17,
+       "ccss": [
+        "2.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
+       "prompt": "Subtract.",
+       "form_prompt": "Subtract. 584 − 260 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "324",
+       "accept": [
+        "324"
+       ],
+       "paper_answer": "324",
+       "answer_full": "324",
+       "points": 1,
+       "help": "Say: \"Subtract.\" Read the answer line: \"584 − 260 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract.\" Read the answer line: \"584 − 260 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "584 − 260 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Subtract_two_numbers_no_exchange",
+        "title": "Subtract two numbers (no exchange)",
+        "url": "/lessons/g2-subtract-two-numbers-no-exchange/",
+        "week": "W06",
+        "problem": "New question",
+        "helper": "cm",
+        "slug": "g2-subtract-two-numbers-no-exchange"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
       }
      ],
      "week": "W10"
@@ -1595,8 +1752,8 @@
      "name": "Version B",
      "paper": "domain-g2-nbt/domain-post.pdf",
      "key": "domain-g2-nbt/domain-post-key.pdf",
-     "pages": 4,
-     "minutes": 25,
+     "pages": 5,
+     "minutes": 31,
      "items": [
       {
        "id": "DOMAIN_G2_NBT-domain-post-1",
@@ -2196,48 +2353,51 @@
        "id": "DOMAIN_G2_NBT-domain-post-12",
        "n": 12,
        "ccss": [
-        "2.NBT.B.5",
         "2.NBT.B.9"
        ],
        "review": false,
-       "ccss_label": "2.NBT.B.5 · 2.NBT.B.9",
-       "prompt": "Use the bar model. Write 2 subtraction facts.",
-       "form_prompt": "Use the bar model. Write 2 subtraction facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
+       "ccss_label": "2.NBT.B.9",
+       "prompt": "Sara finds 80 − 60. Sara thinks: 60 + 20 = 80. Why does this work? Circle one.",
+       "form_prompt": "Sara finds 80 − 60. Sara thinks: 60 + 20 = 80. Why does this work? Circle one.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 80 is greater than 20",
+        "b) 60 and 20 are both tens",
+        "c) Adding undoes subtracting"
        ],
-       "paper_answer": "20",
-       "answer_full": "20. 60.",
+       "answer": "c) Adding undoes subtracting",
+       "accept": [
+        "c) Adding undoes subtracting",
+        "c",
+        "Adding undoes subtracting",
+        "c) adding undoes subtracting"
+       ],
+       "paper_answer": "c) Adding undoes subtracting",
+       "answer_full": "c) Adding undoes subtracting.",
        "points": 1,
-       "help": "Say: \"Use the bar model. Write 2 subtraction facts.\" Point to the picture. Read the answer line: \"80 − 60 = blank 80 − 20 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the bar model. Write 2 subtraction facts.\" Point to the picture. Read the answer line: \"80 − 60 = blank 80 − 20 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Sara finds 80 − 60. Sara thinks: 60 + 20 = 80. Why does this work? Circle one.\" Point to the picture. Read the choices: \"a) 80 is greater than 20.\", \"b) 60 and 20 are both tens.\", \"c) Adding undoes subtracting.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Sara finds 80 − 60. Sara thinks: 60 + 20 = 80. Why does this work? Circle one.\" Point to the picture. Read the choices: \"a) 80 is greater than 20.\", \"b) 60 and 20 are both tens.\", \"c) Adding undoes subtracting.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "80 − 60 = ___ 80 − 20 = ___",
-       "scoring": "teacher",
+       "answer_line": "a) 80 is greater than 20. b) 60 and 20 are both tens. c) Adding undoes subtracting.",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-12.png",
        "source_lesson": {
-        "id": "G2_Make_connections",
-        "title": "Make connections",
-        "url": "/lessons/g2-make-connections/",
-        "week": "W06",
-        "problem": "You Do 2",
-        "helper": "len_bars",
-        "slug": "g2-make-connections"
+        "id": "G2_Inverse_operations",
+        "title": "Inverse operations",
+        "url": "/lessons/g2-inverse-operations/",
+        "week": "W08",
+        "problem": "New question",
+        "helper": "WR",
+        "slug": "g2-inverse-operations"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "30": "20",
-        "40": "60",
-        "70": "80"
-       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
        "pacings": [
         "S",
-        "P"
+        "P",
+        "E"
        ],
        "blocks": [
         {
@@ -2338,6 +2498,160 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-post-15",
+       "n": 15,
+       "ccss": [
+        "2.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
+       "prompt": "Count by 10s. Then count by 100s.",
+       "form_prompt": "Count by 10s. Then count by 100s. 620, 630, (a) ___ , 650 200, 300, (b) ___ , 500 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "640; 400",
+       "accept": [
+        "640; 400",
+        "640, 400"
+       ],
+       "paper_answer": "400",
+       "answer_full": "640; 400",
+       "points": 1,
+       "help": "Say: \"Count by 10s. Then count by 100s.\" Read the answer line: \"620, 630, blank , 650 200, 300, blank , 500\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count by 10s. Then count by 100s.\" Read the answer line: \"620, 630, blank , 650 200, 300, blank , 500\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "620, 630, ___ , 650 200, 300, ___ , 500",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Count_in_2s_5s_and_10s",
+        "title": "Count in 2s, 5s and 10s",
+        "url": "/lessons/g1-count-in-2s-5s-and-10s/",
+        "week": "W03",
+        "problem": "New question",
+        "helper": "groups",
+        "slug": "g1-count-in-2s-5s-and-10s"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-post-16",
+       "n": 16,
+       "ccss": [
+        "2.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.3",
+       "prompt": "Write the number: three hundred fifty-eight.",
+       "form_prompt": "Write the number: three hundred fifty-eight.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "358",
+       "accept": [
+        "358"
+       ],
+       "paper_answer": "358",
+       "answer_full": "358",
+       "points": 1,
+       "help": "Say: \"Write the number: three hundred fifty-eight.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number: three hundred fifty-eight.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Read_write_numbers_to_1000",
+        "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
+        "url": "/lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
+        "week": "W02",
+        "problem": "New question",
+        "helper": "pv_table",
+        "slug": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-post-17",
+       "n": 17,
+       "ccss": [
+        "2.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
+       "prompt": "Subtract.",
+       "form_prompt": "Subtract. 675 − 340 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "335",
+       "accept": [
+        "335"
+       ],
+       "paper_answer": "335",
+       "answer_full": "335",
+       "points": 1,
+       "help": "Say: \"Subtract.\" Read the answer line: \"675 − 340 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract.\" Read the answer line: \"675 − 340 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "675 − 340 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Subtract_two_numbers_no_exchange",
+        "title": "Subtract two numbers (no exchange)",
+        "url": "/lessons/g2-subtract-two-numbers-no-exchange/",
+        "week": "W06",
+        "problem": "New question",
+        "helper": "cm",
+        "slug": "g2-subtract-two-numbers-no-exchange"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
        "pacings": [
         "S",
         "P",

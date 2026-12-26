@@ -13121,6 +13121,81 @@
     "counters",
     "cubes"
    ]
+  },
+  "g1-find-the-missing-number-within-20": {
+   "title": "Find the missing number within 20",
+   "grade": "G1",
+   "manipulatives": [
+    "cubes",
+    "number_line",
+    "counters",
+    "base10_rods",
+    "base10_units",
+    "ten_frames"
+   ]
+  },
+  "g1-word-problems-how-many-more-how-many-fewer": {
+   "title": "Word problems: how many more, how many fewer",
+   "grade": "G1",
+   "manipulatives": [
+    "cubes",
+    "number_line",
+    "paper_to_fold",
+    "counters",
+    "base10_rods",
+    "base10_units",
+    "ten_frames"
+   ]
+  },
+  "g1-word-problems-join-and-take-away": {
+   "title": "Word problems: join and take away",
+   "grade": "G1",
+   "manipulatives": [
+    "cubes",
+    "number_line",
+    "counters",
+    "base10_rods",
+    "base10_units",
+    "ten_frames"
+   ]
+  },
+  "g1-word-problems-put-together-and-take-apart": {
+   "title": "Word problems: put together and take apart",
+   "grade": "G1",
+   "manipulatives": [
+    "cubes",
+    "number_line",
+    "plates",
+    "counters",
+    "base10_rods",
+    "base10_units",
+    "ten_frames"
+   ]
+  },
+  "g2-add-within-20-pick-a-fast-way": {
+   "title": "Add within 20: pick a fast way",
+   "grade": "G2",
+   "manipulatives": [
+    "counters",
+    "cubes",
+    "ten_frames",
+    "number_line",
+    "plates",
+    "base10_rods",
+    "base10_units"
+   ]
+  },
+  "g2-subtract-within-20-think-of-the-add-fact": {
+   "title": "Subtract within 20: think of the add fact",
+   "grade": "G2",
+   "manipulatives": [
+    "cubes",
+    "number_line",
+    "counters",
+    "base10_rods",
+    "base10_units",
+    "ten_frames"
+   ]
   }
  }
 }

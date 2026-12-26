@@ -2,7 +2,7 @@
 // goal, its Why and its last ("So ...") step as written. Write it alone (window.AWSAJ_CPA_OFF), like the other Steps tests.
 //   node lessons/_kit/handoff/team/tests/steps_write_test.js PORT [regex of lessons]
 // Serve the repo root first: python3 -m http.server PORT
-const { chromium } = require('playwright'); const fs = require('fs'), path = require('path');
+const { chromium } = require('./long_steps'); const fs = require('fs'), path = require('path');
 const PORT = +(process.argv[2] || 8977), ROOT = path.resolve(__dirname, '../../../../..'), DIR = path.join(ROOT, 'lessons/steps-write');
 let pass = 0, fail = 0; const bad = m => { fail++; console.log('FAIL ' + m); };
 (async () => {

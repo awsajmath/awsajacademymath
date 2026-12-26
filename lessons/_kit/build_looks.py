@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Dark look for Number Fluency (UX wave 3; lessons/player/looks.css).
 
-Number Fluency's own styles (lessons/player/numfluency.js: CSS_IN and RD_CSS; number-fluency.html's page style) are
+Number Fluency's own styles (lessons/player/numfluency.js: CSS_IN and RD_CSS; nfwritten.js: WM and CSS; number-fluency.html's page style) are
 written with fixed colours. This script reads them and writes, for every rule that uses a light background or dark
 words, the same rule under html[data-look=dark] with the Dark colours, between the @generated markers in looks.css.
 Run it after changing those styles:   python3 lessons/_kit/build_looks.py        (--check: exit 1 if out of date)
@@ -55,6 +55,8 @@ def css_of_nf():
     for name in ('CSS_IN', 'RD_CSS'):
         m = re.search(r'const ' + name + r' = `(.*?)`;', s, re.S)
         out.append(m.group(1))
+    w = open(os.path.join(ROOT, 'lessons/player/nfwritten.js'), encoding='utf-8').read()      # Written methods: its own styles, in the same panel
+    out += re.findall(r'const (?:WM = |CSS = WM \+ )`(.*?)`;', w, re.S)
     return '\n'.join(out)
 
 
@@ -145,6 +147,7 @@ HAND_NF = '''
 @D .nf .top .ttl small{color:#D2C7B4}
 @D .nf .pc,@D .nf .echo,@D .nf .bigc{background:#211D1A}
 @D .nf .pc{border-color:#8FB8F0}
+@D .nf .wmbar .b.nx{background:#F6C96A;color:#1A1614}@D .nf .wmbd .wmc.hc .wmh{color:#1A1614}
 @D .nf .pc .bigf,@D .nf .fb .bf,@D .nf .snm,@D .nf .srow,@D .nf .el,@D .nf .sst{color:#F6EEDC}
 @D .nf .n:not(.todo):not(.off):not(.miss):not(.done):not(.back){background:#8FB8F0;color:#0E0C0B}
 @D .nf .tbar{background:#3A332E}@D .nf .tbar i{background:#8FB8F0}

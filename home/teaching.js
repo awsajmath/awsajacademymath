@@ -310,7 +310,7 @@
     var A = window.AwsajAssess, o = { paper: "", key: "", board: "" }; if (!A || !D || !D.as) return o;
     try {
       if (x.kind === "strand" || x.kind === "strand2") { var f = A.pick(A.strandTest(D.as.T || {}, x.slug)); if (x.kind === "strand") { o.paper = f.A || ""; o.key = f.AKey || ""; } else { o.paper = f.B || f.A || ""; o.key = f.BKey || f.AKey || ""; } }
-      else if (x.kind === "domain") { var e = A.domainExam(D.as.D, x.grade, x.dom); if (e) { o.paper = e.pre || e.post || ""; o.key = (e.pre ? e.preKey : e.postKey) || ""; } }
+      else if (x.kind === "domain") { var e = A.domainExam(D.as.D, x.grade, x.dom); if (e) { o.paper = e.pre || e.post || ""; o.key = (e.pre ? e.preKey : e.postKey) || ""; o.min = (e.min || {}).A || ""; o.minKey = (e.min || {}).AKey || ""; } }
       else if (x.kind === "unit") { var u = A.unitTests(D.as.T || {}, x.unit, x.pace)[0] || A.unitTests(D.as.T || {}, x.unit)[0], p = A.pick(u ? u.links : []); o.paper = p.post || p.one || ""; o.key = p.postKey || p.oneKey || ""; }
       else if (x.kind === "quiz") { o.paper = x.paper || ""; o.key = x.qkey || ""; }
       o.board = o.paper && A.slidesHref ? A.slidesHref(o.paper) || "" : "";
@@ -401,6 +401,9 @@
     var x = props.x, g = props.g;
     return h("div", { className: "mt-aacts" }, h(Three, { f: x.files }),
       x.files.paper ? h("button", { type: "button", className: "ll-b", onClick: printIt(x.files.paper), title: "Print the paper" }, Ic("print"), "Print") : null,
+      // a domain assessment's second choice (Tim, 25 Dec): only the problems, with room to work
+      x.files.min ? h("span", { className: "ab3-min", "data-mt-min": x.key }, h("b", null, "Minimal help"), h("a", { href: x.files.min, target: "_blank", rel: "noreferrer", title: "Only the problems, with room to work (PDF)" }, "Paper"),
+        x.files.minKey ? h("a", { className: "k", href: x.files.minKey, target: "_blank", rel: "noreferrer", title: "The answer key of the minimal help paper (PDF)" }, "Key") : null) : null,
       h(GiveBtn, { x: x, g: g }),
       !x.req ? h("button", { type: "button", className: "aw-skip", "data-mt-skip": x.key, "aria-pressed": x.state === "x", title: "Suggested: you can skip it. A skipped one stops showing as Upcoming.", onClick: function (e) { e.stopPropagation(); Store.give(g.id, x.key, x.state === "x" ? "" : "x"); } }, x.state === "x" ? "Skipped · undo" : "Skip") : null);
   }

@@ -538,19 +538,23 @@
        "prompt": "Count the groups of 2. Circle the number.",
        "form_prompt": "Count the groups of 2. Circle the number.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
+       "kind": "choice",
+       "choices": [
+        "3",
+        "4",
+        "5"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "Say: \"Count the groups of 2. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the groups of 2. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the groups of 2. Circle the number.\" Point to the picture. Read the choices: \"3\", \"4\", \"5\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the groups of 2. Circle the number.\" Point to the picture. Read the choices: \"3\", \"4\", \"5\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "3 4 5",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-standard-post-3.png",
@@ -562,7 +566,7 @@
         "problem": "You Do 1",
         "helper": "stack"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       },
       {
@@ -1277,19 +1281,23 @@
        "prompt": "Count the groups of 2. Circle the number.",
        "form_prompt": "Count the groups of 2. Circle the number.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
+       "kind": "choice",
+       "choices": [
+        "3",
+        "4",
+        "5"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "Say: \"Count the groups of 2. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the groups of 2. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the groups of 2. Circle the number.\" Point to the picture. Read the choices: \"3\", \"4\", \"5\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the groups of 2. Circle the number.\" Point to the picture. Read the choices: \"3\", \"4\", \"5\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "3 4 5",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/pk-sharing-grouping-doubles/img/PK_CC_8-priority-post-5.png",
@@ -1301,7 +1309,7 @@
         "problem": "You Do 1",
         "helper": "stack"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       },
       {

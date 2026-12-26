@@ -14,14 +14,18 @@ They become <script src="../player/databundles.js"></script> (the decoder) and, 
 The packed text is base64 of: the length of the JSON (4 bytes, little-endian), then raw deflate of a JSON list of pieces.
 A piece is text, or [start, length]: a copy of text that came earlier. (The same Guide text is often in the page twice, too
 far apart for deflate to see.) The pieces joined give '[first,second]', the two objects.
+A lesson's mastery.js (window.MASTERY = {...};) is packed the same way: window.MASTERY = __awz("..."); (25 Dec). It runs after the
+page's decoder; lessons/mastery/index.html loads the decoder itself. It stays plain when the page of its lesson does.
 window.awsajLessonOf(html), in databundles.js, reads the lesson data from a page's text, packed or plain."""
 import base64, json, os, re, struct, sys, zlib
 from concurrent.futures import ProcessPoolExecutor
 
 PAGE_RE = re.compile(r'^lessons/(?:pk|k|g[1-5])-[^/]+/index\.html$')
+PACKED_RE = re.compile(r'^lessons/(?:pk|k|g[1-5])-[^/]+/(?:index\.html|mastery\.js)$')   # everything this script packs
 FIRST_RE = re.compile(r'<script>window\.LESSON = (\{.*\});</script>')
 SECOND_RE = re.compile(r'<script>Object\.assign\(window\.LESSON, (\{.*\})\);</script>')
 DECODER = '<script src="../player/databundles.js"></script>'
+MASTERY_RE = re.compile(r'^((?:/\*.*?\*/\s*)?)window\.MASTERY = (\{.*\});\s*$', re.S)
 MIN_COPY = 120
 
 
@@ -93,12 +97,29 @@ def compress_html(h, name=''):
     return SECOND_RE.sub(lambda m: '<script>Object.assign(window.LESSON, __awz(1));</script>', h)
 
 
+def compress_mastery(js, name=''):
+    """mastery.js with its data packed. Stops (ValueError) when the file is not in the known shape."""
+    m = MASTERY_RE.match(js)
+    if not m:
+        raise ValueError(f'{name}: no window.MASTERY = {{...}}; on its own')
+    z = pack('[' + m[2] + ',null]')
+    if json.loads(unpack(z)) != [json.loads(m[2]), None]:
+        raise ValueError(f'{name}: the packed data does not read back the same')
+    return f'{m[1]}window.MASTERY = __awz("{z}");\n'
+
+
 def one(p, write=True):
     """(size before, size after, problem). A page that cannot be packed stays plain, which works too: it is only bigger."""
     h = open(p, encoding='utf-8', newline='').read()
     n = len(h.encode('utf-8'))
     try:
-        out = compress_html(h, p)
+        if p.endswith('mastery.js'):
+            # the decoder must be on the lesson's page before mastery.js: only when that page was packed too
+            if write and DECODER not in open(os.path.join(os.path.dirname(p), 'index.html'), encoding='utf-8').read():
+                raise ValueError(f'{p}: the page of its lesson is plain')
+            out = compress_mastery(h, p)
+        else:
+            out = compress_html(h, p)
     except ValueError as e:
         return n, n, str(e)
     if write:
@@ -124,11 +145,18 @@ def compress_dir(dest):
         raise SystemExit(f'no lesson pages in {root}')
     with ProcessPoolExecutor() as ex:
         sizes = list(ex.map(one, pages, chunksize=16))
+    report(sizes, 'lesson pages')
+    ms = [p for p in (os.path.join(os.path.dirname(x), 'mastery.js') for x in pages) if os.path.isfile(p)]
+    with ProcessPoolExecutor() as ex:
+        report(list(ex.map(one, ms, chunksize=16)), 'Mastery Practice files')
+
+
+def report(sizes, what):
     for s in sizes:
         if s[2]:
             print('left plain:', s[2])
     a, b = sum(s[0] for s in sizes), sum(s[1] for s in sizes)
-    print(f'packed {sum(not s[2] for s in sizes)} of {len(pages)} lesson pages: {a / 1e6:.1f} MB to {b / 1e6:.1f} MB (freed {(a - b) / 1e6:.1f} MB)')
+    print(f'packed {sum(not s[2] for s in sizes)} of {len(sizes)} {what}: {a / 1e6:.1f} MB to {b / 1e6:.1f} MB (freed {(a - b) / 1e6:.1f} MB)')
 
 
 if __name__ == '__main__':

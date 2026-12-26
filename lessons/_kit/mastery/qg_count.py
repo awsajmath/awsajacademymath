@@ -261,3 +261,23 @@ def lessons_():
         ty('Is it right?', chClaim(19, 23), [claim(w(), 18, 31, 1), claim(w(), 27, 24)], [claim(w(), 39, 42), claim(w(), 45, 37), claim(w(), 29, 30, draws=True), claim(w(), 22, 17, draws=True)])],
         [cmpb(37, 41), cmpb(28, 26, draws=True)])
     return O
+
+# ---------------------------------------------------------------- the skill pages (skill.py): new problems for each type
+def skill_more():
+    PK[0] = 0
+    try: return skill_more_()
+    finally: PK[0] = 1
+def skill_more_():
+    r = random.Random('skill pages: count')
+    return {
+        'k-count-objects': [[count('leaf', 6, r), count('cup', 9, r), count('apple', 5, r), count('star', 10, r), count('cat', 7, r), drawn('circle', 7), drawn('dot', 9)],
+                            [onframe(5), onframe(7), onframe(4), fillframe(6), fillframe(8), fillframe(9), fillframe(4)],
+                            [which('star', 4, (4, 3)), which('car', 9, (10, 9)), which('fish', 6, (7, 6)), which('ball', 8, (8, 7)), upto_(4, 7), upto_(2, 6), upto_(6, 10)]],
+        'k-count-objects-from-a-larger-group': [[only('leaf', 4, 'apple', 5, r), only('star', 6, 'car', 4, r), only('cup', 5, 'ball', 6, r), only('bird', 7, 'fish', 4, r)],
+                                                [circ('leaf', 5, 8), circ('car', 4, 9), circ('apple', 7, 9), inring('star', 5, 8), inring('ball', 8, 10), circ('cookie', 9, 10)],
+                                                [notin('apple', 3, 6), notin('fish', 5, 9), notin('star', 6, 8), circ('leaf', 4, 7, left=True), circ('ball', 5, 9, left=True), notin('car', 4, 7)]],
+        'k-represent-objects': [[], [onframe(5), onframe(8), onframe(10), fillframe(9), fillframe(6), fillframe(7), fillframe(3)], []],
+        'k-compare-groups-by-matching': [[enough(4, 'cat', 4, 'fish'), enough(5, 'child', 3, 'cup'), enough(3, 'bear', 4, 'spoon'), enough(4, 'bird', 3, 'apple'), each1(4, 'child', 'hat'), each1(2, 'bear', 'ball')],
+                                         [more(3, 'star', 4, 'leaf'), more(5, 'child', 4, 'hat'), more(2, 'bear', 5, 'cookie'), more(4, 'car', 2, 'ball'), moredraw(2, 'cat', 'ball'), more(3, 'bird', 5, 'apple')],
+                                         [missing(4, 'child', 2, 'cookie'), missing(5, 'bird', 4, 'leaf'), missing(3, 'cat', 1, 'fish'), missing(5, 'bear', 3, 'spoon'), missing(4, 'child', 1, 'cup', draws=True), missing(3, 'child', 2, 'hat', draws=True)]],
+        'g1-compare-objects': [[cmpb(35, 27), cmpb(41, 44), cmpb(32, 32), cmpb(18, 29), cmpb(24, 42, draws=True), cmpb(37, 35, draws=True)], [], []]}

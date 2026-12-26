@@ -732,9 +732,9 @@
     /* ---------------- the large tool window (Tim, 25 Dec, look B). A tool opens in the panel beside the slide; the large window
        is only an option: its ⤢ button gives the tool the whole room between the pens and the edge, with the problem in one line
        on top. The same button, "Back to the slide", or another tab gives the slide its room again. First the six tools that had the smallest pictures. */
-    const WIDE_TOOLS = new Set(['pvslide', 'equationbalance', 'countingstick', 'walkedge', 'ruletable', 'timeline']);
+    const NOT_WIDE = new Set(['objects', 'grid']);   // their picture is not larger there; a ruler, protractor or angle maker lies on the problem
     let twOn = false, twQ = null, twId = null;
-    function canWide(w) { return !!w && w.where === 'tab' && WIDE_TOOLS.has(w.k) && !S.two && !window.AWSAJ_TOOL_NARROW && innerWidth > 900; }
+    function canWide(w) { return !!w && w.where === 'tab' && !NOT_WIDE.has(w.k) && catPlace(w.k) !== 'overlay' && !S.two && !window.AWSAJ_TOOL_NARROW && innerWidth > 900; }
     function isWide(w) { return canWide(w) && twId === w.id; }
     function wide(id) { twId = id; render(); schedule(); }
     function placeTitle(w, st) { return canWide(w) ? (st ? 'Back to the slide' : 'Larger window') : st ? 'Back into its tab' : `Bigger: ${catPlace(w.k) === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)]}`; }

@@ -36,8 +36,9 @@
       fetch(root + 'lessons/intervention/intervention_units.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})),
       fetch(root + T0 + 'forms-manifest.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})),
       fetch(root + T0 + 'weekly-quizzes.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})),
-      fetch(root + T0 + 'domain-exams.json').then(r => (r.ok ? r.json() : {})).catch(() => ({}))
-    ]).then(([T, IU, F, W, D]) => { paperDirs([T, W, D]); ROOT = root; return { T, IU, F, W, D }; });
+      fetch(root + T0 + 'domain-exams.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})),
+      fetch(root + T0 + 'minimal/minimal.json').then(r => (r.ok ? r.json() : {})).catch(() => ({}))
+    ]).then(([T, IU, F, W, D, M]) => { D.minimal = M.tests || []; paperDirs([T, W, D]); ROOT = root; return { T, IU, F, W, D }; });
     return P;
   }
   let ROOT = '';
@@ -67,8 +68,8 @@
   function domainExam(D, grade, dom) {
     const g = normG(grade), e = ((D && D.exams) || []).find(x => normG(x.grade) === g && String(x.domain).toUpperCase() === String(dom || '').toUpperCase());
     if (!e) return null;
-    const f = e.files || {};
-    return { name: e.name, slug: e.slug, pre: sRel(f.pre), preKey: sRel(f.pre_key), post: sRel(f.post), postKey: sRel(f.post_key), ccss: e.standards_covered || e.standards_taught || [], minutes: e.minutes || 0, items: e.items || 0, preWeek: e.pre_week, postWeek: e.post_week };
+    const f = e.files || {}, m = (((D.minimal || []).find(x => x.slug === e.slug)) || {}).files || {};   // m: the minimal help one (Tim, 25 Dec)
+    return { min: m.pre ? { A: sRel(m.pre), AKey: sRel(m.pre_key), B: sRel(m.post), BKey: sRel(m.post_key) } : null, name: e.name, slug: e.slug, pre: sRel(f.pre), preKey: sRel(f.pre_key), post: sRel(f.post), postKey: sRel(f.post_key), explain: f.explain ? { A: sRel(f.explain.pre), AKey: sRel(f.explain.pre_key), B: sRel(f.explain.post), BKey: sRel(f.explain.post_key), ask: f.explain.ask || [] } : null, ccss: e.standards_covered || e.standards_taught || [], minutes: e.minutes || 0, items: e.items || 0, preWeek: e.pre_week, postWeek: e.post_week };
   }
   // the placement check of a strand: {A, AKey, B, BKey}
   const placement = (T, slug) => pick(strandTest(T, slug));
@@ -324,7 +325,8 @@
      ink outline and a hard shadow, in three EQUAL parts: green PRINT Paper, black SHOW On the board, purple CHECK Key. A fixed
      width Form switch (Form A | B, Pre | Post, Version A | B) sits before it, so the three parts line up on every row; a row
      with one form leaves that space empty. Extras after the block: Print (no new tab) and Key on the board (key slides).
-     forms: [[label, paper, key], ...] (1 or 2; empty papers are dropped). Used by assess-lib.js (Assessments page) and
+     forms: [[label, paper, key, minimal help], ...] (1 or 2; empty papers are dropped; the last one only for a domain
+     assessment, {paper, key}: see examForms; it follows the Version switch). Used by assess-lib.js (Assessments page) and
      index.html (assessment rows in the grade page lesson list). */
   const IC3 = {
     paper: '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M6 4l14 8-14 8z"/></svg>',
@@ -342,7 +344,19 @@
     return `<span class="ab3-blk${as ? ' ab3-4' : ''}">${part3('paper', 'Print', 'Paper', f[1], 'The paper (PDF) to print for each student')}` +
       `${part3('board', 'Show', 'On the board', sl, 'The questions on the board, one at a time, no answers')}${part3('key', 'Check', 'Key', f[2], 'The answer key (PDF)')}${as ? `<button type="button" class="ab3-p ab3-assign" data-assign-test="${esc(at)}" title="Assign: send it to Seesaw or Google Classroom"><small>Send</small><b>Assign</b></button>` : ''}</span>` +
       `<span class="ab3-x">${f[1] ? `<button type="button" class="ab3-xb" data-print-pdf="${esc(url(f[1]))}" title="Print the paper without leaving the page">Print</button>` : ''}` +
-      `${ks ? `<a class="ab3-xb ab3-ks" href="${esc(url(ks))}" target="_blank" rel="noreferrer" title="Go over the key one question at a time (Show answer, step by step)">Key on the board</a>` : ''}</span>`;
+      `${ks ? `<a class="ab3-xb ab3-ks" href="${esc(url(ks))}" target="_blank" rel="noreferrer" title="Go over the key one question at a time (Show answer, step by step)">Key on the board</a>` : ''}</span>` + minimalBtns(f[0], f[3]);
+  }
+  // a domain test's minimal help paper (Tim, 25 Dec): only the problems, with room to work; its own line under the block. x = {paper, key}
+  function minimalBtns(name, x) {
+    if (!x || !x.paper) return '';
+    return `<span class="ab3-min" data-ab3-min><b>Minimal help</b><a href="${esc(url(x.paper))}" target="_blank" rel="noreferrer" title="${esc(name)} with only the problems and room to work (PDF)" data-min-part="paper">${IC3.paper}Paper</a>` +
+      (x.key ? `<a class="k" href="${esc(url(x.key))}" target="_blank" rel="noreferrer" title="The answer key of this minimal help paper (PDF)" data-min-part="key">${IC3.key}Key</a>` : '') + '</span>';
+  }
+  // the two forms of a domain test for block3. Its explain page opens from the Challenge button (home/challenge.js), not here (Tim, 25 Dec)
+  // each is [name, paper, key, its minimal help paper and key]
+  function examForms(e) {
+    const m = (e && e.min) || {};
+    return e && (e.pre || e.post) ? [['Version A', e.pre, e.preKey, { paper: m.A, key: m.AKey }], ['Version B', e.post, e.postKey, { paper: m.B, key: m.BKey }]] : [];
   }
   function block3(forms, attrs) {
     forms = (forms || []).filter(f => f && f[1]);
@@ -360,5 +374,5 @@
   });
 
   window.AwsajAssess = { load, weeklyQuiz, pathQuizzes, domainExam, placement, stepChecks, ccssOf, strandTest, unitIds, unitTests, rungTests, siteUnits, links, gname, WHEN,
-    pick, url, strip, unitAbout, NAMES, chip, namesKey, block3, strandPanel, strandStep, prePostSteps, ccssBtn, keys, btn, ckBtn, slidesHref, printBtn, printPdf, formOf, formBtn, setPrefix: p => { PREFIX = p || ''; } };
+    pick, url, strip, unitAbout, NAMES, chip, namesKey, block3, examForms, strandPanel, strandStep, prePostSteps, ccssBtn, keys, btn, ckBtn, slidesHref, printBtn, printPdf, formOf, formBtn, setPrefix: p => { PREFIX = p || ''; } };
 })();

@@ -25,13 +25,16 @@
   // and its tools (Tim, 24 Dec). This plain page stays for printing (&print), for the answer key, and for the player itself.
   if (!key && !q.has('print') && window.parent === window) return location.replace('../' + l + '/#mastery&sheet');
   var load = function (src, then) { var s = document.createElement('script'); s.src = src; s.onload = then; s.onerror = function () { msg('This lesson has no Mastery Practice yet.'); }; document.head.appendChild(s); };
-  load('../' + l + '/mastery.js', function () { load('../player/mastery.js', function () {
+  load('../player/databundles.js', function () { load('../' + l + '/mastery.js', function () { load('../player/mastery.js', function () {   // databundles: the live site packs mastery.js (compress_lessons.py)
     var M = window.AwsajMastery, p = M.pages(key); document.getElementById('pages').innerHTML = p.join('');
+    // the skill page prints on a sheet of its own, so the front and back of the other sheets stay together
+    var sk = document.querySelector('.page.msk'); if (sk && !key && sk.nextElementSibling) sk.insertAdjacentHTML('afterend', '<div class="ms-blank"></div>');
+    if (q.has('skill') && sk) document.getElementById('pages').replaceChildren(sk);
     document.title = 'Mastery Practice' + (key ? ' answer key' : '') + ' · ' + M.data.title;
-    top_.innerHTML = '<button class="p" type="button">Print or save as PDF</button><a class="' + (key ? '' : 'on') + '" href="?l=' + l + '&amp;print">Student pages</a><a class="' + (key ? 'on' : '') + '" href="?l=' + l + '&amp;key">Answer key</a><a href="../' + l + '/#mastery&amp;sheet">Open with tools</a><small>' + (key ? 'For the teacher' : 'Print on both sides: the front is the chart, the back is on your own') + '</small>';
+    top_.innerHTML = '<button class="p" type="button">Print or save as PDF</button><a class="' + (key || q.has('skill') ? '' : 'on') + '" href="?l=' + l + '&amp;print">Student pages</a><a class="' + (key && !q.has('skill') ? 'on' : '') + '" href="?l=' + l + '&amp;key">Answer key</a>' + (sk ? '<a class="' + (q.has('skill') ? 'on' : '') + '" href="?l=' + l + '&amp;' + (key ? 'key' : 'print') + '&amp;skill">Only the skill page</a>' : '') + '<a href="../' + l + '/#mastery&amp;sheet">Open with tools</a><small>' + (key ? 'For the teacher' : 'Print on both sides: the front is the chart, the back is on your own') + '</small>';
     top_.querySelector('button').onclick = function () { print(); };
     (document.fonts && document.fonts.ready || Promise.resolve()).then(function () { window.__report = { pages: p.length }; });
-  }); });
+  }); }); });
 })();
 </script>
 </body>

@@ -304,6 +304,16 @@
     if (Mo && fwd) requestAnimationFrame(() => { if (st.pi === i && host.isConnected && !card) st.mo = Mo.play(host, was, { text: ask ? ask.text.replace(/\?.*$/, '') : x.text, fresh, still: !x.pic, again: nav }); });
     window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: 1, step: i + 1, total: N, stage: x.stage, at: i + 1, of: N, stAt: i - L2.findIndex(y => y.stage === x.stage) + 1, stOf: L2.filter(y => y.stage === x.stage).length, text: x.text, ask: ask ? ask.text : '', guide: {} } }));
   }
+  // the picture never runs a step behind the words (25 Dec): the step says "43 + 37 = 80", its picture still has a ? there and the next one
+  // has the 80: the next one is shown now. Only when it is the same picture further on, and never when it also gives away what a later step works out.
+  const plainNum = t => String(t).replace(/[\u00a0\u202f]/g, ' ').replace(/\u2044/g, '/').replace(/(\d),(?=\d{3})/g, '$1'), numsIn = t => plainNum(t).match(/\d+(?:[.\/]\d+)?|\?/g) || [];
+  const sumsIn = t => [...plainNum(t).matchAll(/=\s*(?:QR\s*)?[−-]?(\d+(?:[.\/]\d+)?)/g)].map(m => m[1]), picNums = (d, h) => { d.innerHTML = h; return numsIn([...d.querySelectorAll('text')].map(t => t.textContent).join(' | ') || d.textContent); };
+  function caughtUp(h, own, steps, k, answer) {
+    const n = sumsIn(steps[k]).pop(); if (!n) return h; const d = document.createElement('div'), A = picNums(d, h); if (!A.includes('?') || A.includes(n)) return h;
+    let h2 = ''; try { h2 = own.write(steps.slice(0, k + 2).join(' '), steps[k + 1], { k: k + 1, last: k + 1 === steps.length - 1, all: steps }); } catch (e) { return h; } if (!h2) return h;
+    const B = picNums(d, h2), of = (L, x) => L.filter(y => y === x).length, said = numsIn(steps.slice(0, k + 1).join(' ')), known = A.filter(x => x !== '?'); if (!B.includes(n) || known.filter(x => B.includes(x)).length < known.length * .75) return h;
+    const later = steps.slice(k + 1).flatMap(sumsIn).flatMap(x => [x, ...x.split('/')]).concat(numsIn(answer)); return later.some(x => x !== '?' && x !== n && !said.includes(x) && of(B, x) > of(A, x)) ? h : h2;
+  }
   // Write it with no picture of its own (a choice list, a Warm-up box): the type's last See it picture stays, so the numbers are
   // written beside the model and not beside an empty half; on the last step its gold ? turns into the answer
   function keepPic(st) {
@@ -315,6 +325,7 @@
     if (!all && !(own.always && ((st.data || {}).model || {}).kind !== 'b10') && (host.querySelector('svg, img, table') || host.textContent.trim())) return;
     const said = own.write ? ((st.data.src || {}).steps || []).slice(0, k + 1).map(s => s.text || '').join(' ') : '';
     let h = ''; try { h = own.write ? own.write(said, String((((st.data.src || {}).steps || [])[k] || {}).text || ''), { k, last: k === st.data.plan.M - 1, all: ((st.data.src || {}).steps || []).map(s => String(s.text || '')) }) : own.pic(); } catch (e) { return; } if (!h) return;
+    if (all && own.write && !st.ask && k < st.data.plan.M - 1) h = caughtUp(h, own, ((st.data.src || {}).steps || []).map(s => String(s.text || '')), k, String((st.data.src || {}).answer || ''));
     if (all) st.box.classList.add('cpa-ownpic');
     host.innerHTML = `<div class="cpa-pic cpa-own">${h}</div>`; fitWords(host, st.pre.type);
     const at = txt(String((st.data.src || {}).answer || '')).replace(/^Answer:\s*/, '').replace(/^[a-d]\)\s*/, ''), a = /^(?:[\d\s+−-]+=\s*)?(\d[\d,]*)(?![\d\/.]*\d)(?!\s*[+−×÷])/.exec(at), last = k === st.data.plan.M - 1, qs = [...host.querySelectorAll('svg text')].filter(t => t.textContent.trim() === '?');   // "18", "b) 19", "4 + 2 = 6", "16 (7 + 3 = 10 ...)"

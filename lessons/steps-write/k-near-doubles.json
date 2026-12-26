@@ -342,6 +342,7 @@
   "box": ["90"]
  },
  "wedo-2": {
+  "mid": {"1": ["12"]},
   "goal": "We decide: is 6 + 7 = 12 true or false?",
   "steps": [
    "Double 6 is 6 + 6 = 12.",
@@ -376,6 +377,7 @@
   "fill": ["13"]
  },
  "youdo-7": {
+  "mid": {"1": ["14"]},
   "goal": "We decide: is 15 double 7 and 1 more?",
   "steps": [
    "Double 7 is 7 + 7 = 14.",
@@ -407,6 +409,7 @@
   }
  },
  "exit-1": {
+  "mid": {"1": ["8"]},
   "goal": "We decide: is 10 double 4 and 1 more?",
   "steps": [
    "Double 4 is 4 + 4 = 8.",
@@ -458,6 +461,7 @@
   "ask": "Circle the near double. // {5 + 5|5 + 2|*5 + 6}"
  },
  "youdo-9": {
+  "mid": {"1": ["16"]},
   "goal": "We decide: is 8 + 9 = 16 true or false?",
   "steps": [
    "Double 8 is 8 + 8 = 16.",

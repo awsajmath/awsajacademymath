@@ -785,8 +785,8 @@
      "name": "Version A",
      "paper": "domain-g5-nbt/domain-pre.pdf",
      "key": "domain-g5-nbt/domain-pre-key.pdf",
-     "pages": 4,
-     "minutes": 28,
+     "pages": 5,
+     "minutes": 34,
      "items": [
       {
        "id": "DOMAIN_G5_NBT-domain-pre-1",
@@ -1523,6 +1523,157 @@
          "weeks": "W01-W10"
         }
        ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-pre-15",
+       "n": 15,
+       "ccss": [
+        "5.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.3",
+       "prompt": "Write the decimal: three and forty-five thousandths.",
+       "form_prompt": "Write the decimal: three and forty-five thousandths.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3.045",
+       "accept": [
+        "3.045"
+       ],
+       "paper_answer": "3.045",
+       "answer_full": "3.045",
+       "points": 1,
+       "help": "Say: \"Write the decimal: three and forty-five thousandths.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the decimal: three and forty-five thousandths.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Read_write_decimals_thousandths",
+        "title": "Read and write decimals to thousandths in word form and expanded form",
+        "url": "/lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/",
+        "week": "W07",
+        "problem": "New question",
+        "helper": "pv",
+        "slug": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-pre-16",
+       "n": 16,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Multiply.",
+       "form_prompt": "Multiply. 0.6 × 0.4 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "0.24",
+       "accept": [
+        "0.24"
+       ],
+       "paper_answer": "0.24",
+       "answer_full": "0.24",
+       "points": 1,
+       "help": "Say: \"Multiply.\" Read the answer line: \"0.6 × 0.4 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Multiply.\" Read the answer line: \"0.6 × 0.4 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "0.6 × 0.4 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Multiply_decimals_by_decimals",
+        "title": "Multiply decimals by decimals",
+        "url": "/lessons/g5-multiply-decimals-by-decimals/",
+        "week": "W08",
+        "problem": "New question",
+        "helper": "hgrid",
+        "slug": "g5-multiply-decimals-by-decimals"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-pre-17",
+       "n": 17,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Divide.",
+       "form_prompt": "Divide. 3.6 ÷ 4 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "0.9",
+       "accept": [
+        "0.9"
+       ],
+       "paper_answer": "0.9",
+       "answer_full": "0.9",
+       "points": 1,
+       "help": "Say: \"Divide.\" Read the answer line: \"3.6 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Divide.\" Read the answer line: \"3.6 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3.6 ÷ 4 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Divide_decimals_by_integers",
+        "title": "Divide decimals by integers",
+        "url": "/lessons/g5-divide-decimals-by-integers/",
+        "week": "W09",
+        "problem": "New question",
+        "helper": "dpv",
+        "slug": "g5-divide-decimals-by-integers"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
       }
      ],
      "week": "W10"
@@ -1531,8 +1682,8 @@
      "name": "Version B",
      "paper": "domain-g5-nbt/domain-post.pdf",
      "key": "domain-g5-nbt/domain-post-key.pdf",
-     "pages": 4,
-     "minutes": 28,
+     "pages": 5,
+     "minutes": 34,
      "items": [
       {
        "id": "DOMAIN_G5_NBT-domain-post-1",
@@ -2261,6 +2412,157 @@
         "S",
         "P",
         "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-post-15",
+       "n": 15,
+       "ccss": [
+        "5.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.3",
+       "prompt": "Write the decimal: two and sixty-eight thousandths.",
+       "form_prompt": "Write the decimal: two and sixty-eight thousandths.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2.068",
+       "accept": [
+        "2.068"
+       ],
+       "paper_answer": "2.068",
+       "answer_full": "2.068",
+       "points": 1,
+       "help": "Say: \"Write the decimal: two and sixty-eight thousandths.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the decimal: two and sixty-eight thousandths.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Read_write_decimals_thousandths",
+        "title": "Read and write decimals to thousandths in word form and expanded form",
+        "url": "/lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/",
+        "week": "W07",
+        "problem": "New question",
+        "helper": "pv",
+        "slug": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-post-16",
+       "n": 16,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Multiply.",
+       "form_prompt": "Multiply. 0.7 × 0.3 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "0.21",
+       "accept": [
+        "0.21"
+       ],
+       "paper_answer": "0.21",
+       "answer_full": "0.21",
+       "points": 1,
+       "help": "Say: \"Multiply.\" Read the answer line: \"0.7 × 0.3 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Multiply.\" Read the answer line: \"0.7 × 0.3 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "0.7 × 0.3 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Multiply_decimals_by_decimals",
+        "title": "Multiply decimals by decimals",
+        "url": "/lessons/g5-multiply-decimals-by-decimals/",
+        "week": "W08",
+        "problem": "New question",
+        "helper": "hgrid",
+        "slug": "g5-multiply-decimals-by-decimals"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-post-17",
+       "n": 17,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Divide.",
+       "form_prompt": "Divide. 5.6 ÷ 7 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "0.8",
+       "accept": [
+        "0.8"
+       ],
+       "paper_answer": "0.8",
+       "answer_full": "0.8",
+       "points": 1,
+       "help": "Say: \"Divide.\" Read the answer line: \"5.6 ÷ 7 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Divide.\" Read the answer line: \"5.6 ÷ 7 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "5.6 ÷ 7 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Divide_decimals_by_integers",
+        "title": "Divide decimals by integers",
+        "url": "/lessons/g5-divide-decimals-by-integers/",
+        "week": "W09",
+        "problem": "New question",
+        "helper": "dpv",
+        "slug": "g5-divide-decimals-by-integers"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S"
        ],
        "blocks": [
         {

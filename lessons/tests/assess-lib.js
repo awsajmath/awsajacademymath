@@ -81,7 +81,7 @@
           `${AA.block3([['Pre', rel(u.pre), rel(u.preKey)], ['Post', rel(u.post), rel(u.postKey)]])}</div></div>`;
       });
       if (b.quizzes.length) h += `<div class="al-row al-c-teal"><span class="al-wk"></span><div class="al-main"><div class="al-head">${AA.chip('quiz')}<span class="al-rt al-rq">Weekly quizzes</span><span class="al-rs">One each week · tap a quiz</span></div><div class="al-qw">${quizChips(b.quizzes)}</div></div></div>`;
-      if (e && (e.pre || e.post)) h += `<div class="al-row al-c-red"><span class="al-wk">${esc(e.postWeek || '')}</span><div class="al-main"><div class="al-head">${AA.chip('domain')}<span class="al-rt">Domain assessment: ${esc(b.name)}</span><span class="al-rs">End of the domain · Version A for everyone, Version B to retake${b.items ? ' · ' + plural(b.items, 'question') : ''}</span></div>${AA.block3([['Version A', e.pre, e.preKey], ['Version B', e.post, e.postKey]])}</div></div>`;
+      if (e && (e.pre || e.post)) h += `<div class="al-row al-c-red"><span class="al-wk">${esc(e.postWeek || '')}</span><div class="al-main"><div class="al-head">${AA.chip('domain')}<span class="al-rt">Domain assessment: ${esc(b.name)}</span><span class="al-rs">End of the domain · Version A for everyone, Version B to retake${b.items ? ' · ' + plural(b.items, 'question') : ''}</span></div>${AA.block3(AA.examForms(e))}</div></div>`;
       h += '</section>';
     });
     return h;

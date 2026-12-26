@@ -47,7 +47,7 @@
     return h(React.Fragment, null,
       h('div', Object.assign({ className: 'pc-row' + (now ? ' now' : '') + (open ? ' open' : '') + (big ? ' big' : '') + (cls ? ' ' + cls : ''), 'data-pc-row': sl || '' }, a),
         h('span', { className: 'pc-w' }, wk || ''), h('span', { className: 'pc-d' }, date || ''),
-        h('div', { className: 'pc-t', title: st.n + (whyText ? ' \u00b7 ' + whyText : '') }, h('b', { role: 'button', tabIndex: 0, 'data-pc-big': 1, 'aria-expanded': big, title: big ? 'Back to one line' : 'Show this lesson big', onClick: () => setBig(!big), onKeyDown: e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setBig(!big); } } }, st.n),
+        h('div', { className: 'pc-t', title: st.n + (whyText ? ' \u00b7 ' + whyText : '') }, h('b', { role: 'button', tabIndex: 0, 'data-pc-big': 1, 'aria-expanded': big, title: big ? 'Back to one line' : 'Show this lesson big', onClick: () => setBig(!big), onKeyDown: e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setBig(!big); } } }, st.n), window.AwsajTwoDays ? window.AwsajTwoDays.Chip(h, sl) : null,
           st.g && st.g !== gid && wk ? h('span', { className: 'pc-why' }, (GN[st.g] || st.g) + ' lesson') : null, why ? h('span', { className: 'pc-why' }, why) : null),
         h('div', { className: 'pc-b ll-lb ll-lb3' }, cl ? maRowGroups(cl, more, chips) : [h('span', { key: 'n', className: 'll-none' }, 'Not built yet'), h('span', { key: 'm', className: 'll-g ll-g-help' }, h('span', { className: 'll-gb' }, more, chips))]),
         h('button', { type: 'button', className: 'pc-more', 'data-pc-more': 1, 'aria-expanded': open, onClick: () => setOpen(!open) }, open ? 'Less' : 'More', h('i', { 'aria-hidden': 'true' }, '\u25be'))),
@@ -126,7 +126,7 @@
     const quizT = (P, wk) => { const q = quizO(P, wk); return (q && q.topic) || ''; };   // what it tests
     const unitF = (id, P, k) => { const ut = A ? A.unitTests(T, id, P)[0] : null, f = ut ? A.pick(ut.links) : {}; return f[k] ? [['PDF', f[k], f[k + 'Key']]] : []; };
     const strandF = (sl, f) => (f = A && sl ? A.pick(A.strandTest(T, sl)) : {}, [['Form A', f.A, f.AKey], ['Form B', f.B, f.BKey]]);
-    const examF = q => (q.DX && q.DX.pre ? [['Version A', q.DX.pre, q.DX.preKey], ['Version B', q.DX.post, q.DX.postKey]] : []);
+    const examF = q => (A && q.DX && q.DX.pre ? A.examForms(q.DX) : []);
     const quizRow = (q, wk) => { const f = quizF(pace, wk); return f ? h(Test, { key: 'q' + wk, title: 'Weekly check-in quiz' + (quizT(pace, wk) ? ': ' + quizT(pace, wk) : ''), date: wk + ' \u00b7 end of the week', forms: [f], now: wk === wkNow, attrs: { 'data-week-quiz': wk } }) : null; };
     const lessons = (q, L, id) => L.map((r, i) => { const end = !L[i + 1] || L[i + 1].wk !== r.wk; return h(React.Fragment, { key: i }, row(r), end && q.quiz[r.wk] === id ? quizRow(q, r.wk) : null); });
     const isLast = (q, u) => u === q.units[q.units.length - 1];
@@ -148,8 +148,10 @@
     const uhead = (t, s, isNow, extra) => h('div', { className: 'pc-uh' }, h('b', null, t), h('span', null, s), extra || null, isNow ? h('em', null, 'This week') : null);
     const uline = u => span(u.d0, u.d1) + ' \u00b7 ' + wks(u.w) + ' \u00b7 ' + plural(u.n, 'lesson');
     const check = u => (x.ckHtml ? h('span', { className: 'pc-ck', dangerouslySetInnerHTML: { __html: x.ckHtml(u.id) } }) : null);
-    // the unit's challenge task: Paper, On the board and Key in a small pop-up (home/challenge.js)
-    const chal = (u, full) => h('button', { key: u.id, type: 'button', className: 'pc-chal', 'data-challenge': u.id, 'data-challenge-name': u.name, 'aria-haspopup': 'dialog', 'aria-expanded': 'false', title: 'One open task for this unit: early finishers, or the whole class at the end' }, '\u2605 Challenge' + (full ? ': ' + u.name : ''));
+    // the unit's challenge task: Paper, On the board and Key in a small pop-up (home/challenge.js). In the domain's last unit the
+    // pop-up also has the domain's explain pages (Tim, 25 Dec); a domain with no units of its own has a button with only those
+    const exOf = q => (q && q.exE && q.DX && q.DX.explain ? { name: q.name, x: q.DX.explain } : null);
+    const chal = (u, full, ex) => h('button', { key: u.id, type: 'button', className: 'pc-chal', 'data-challenge': u.id, 'data-challenge-name': u.name, 'data-challenge-explain': ex ? JSON.stringify(ex) : undefined, 'aria-haspopup': 'dialog', 'aria-expanded': 'false', title: 'One open task for this unit: early finishers, or the whole class at the end' }, '\u2605 Challenge' + (full ? ': ' + u.name : ''));
     const chart = (cls, l1, c1, l2, c2, l3, c3, st) => h('div', { className: 'pc-one ' + cls, style: st }, [[l1, c1, 'do'], [l2, c2, 'un'], [l3, c3, 'le']].map(([l, c, k], i) => h('div', { key: k, className: 'pc-rw ' + k }, h('div', { className: 'pc-rl' }, h('i', null, i + 1), l), c)));
     const bar = (t, s, r) => h('div', { className: 'pc-bar' }, h('h2', null, t), h('span', null, s), r || null);
     const nowBtn = h('button', { type: 'button', className: 'pc-now', 'data-gp-thisweek': wkNow, onClick: toNow }, 'Go to this week');
@@ -165,7 +167,7 @@
     const teach = () => { const id = uid(b), u = b.units.find(z => z.id === id), nw = u ? u.rows.some(r => r.wk === wkNow) : b.others.some(r => r.wk === wkNow);
       return h(React.Fragment, null, bar('The year, in order', 'Tap a domain, then a unit.', nowBtn),
         chart('', 'Domain', domCells, 'Unit', unitCells(b, true), 'Lessons', h('div', { className: 'pc-le', id: 'maLessonList', 'data-kind': b.u.kind || '', tabIndex: -1 },
-          u ? uhead(u.name, uline(u), nw, [h(React.Fragment, { key: 'ch' }, chal(u)), h(React.Fragment, { key: 'ck' }, check(u))]) : uhead(b.units.length ? 'More lessons' : b.name, plural(b.others.length, 'lesson') + (b.units.length ? ' \u00b7 reviews, and lessons outside these units' : ''), nw, b.small.map(u => chal(u, true))), inside(b, id)), vars(b))); };
+          u ? uhead(u.name, uline(u), nw, [h(React.Fragment, { key: 'ch' }, chal(u, false, isLast(b, u) ? exOf(b) : null)), h(React.Fragment, { key: 'ck' }, check(u))]) : uhead(b.units.length ? 'More lessons' : b.name, plural(b.others.length, 'lesson') + (b.units.length ? ' \u00b7 reviews, and lessons outside these units' : ''), nw, b.small.map(u => chal(u, true)).concat(!b.units.length && exOf(b) ? [chal({ id: 'explain:' + b.c, name: b.name }, true, exOf(b))] : [])), inside(b, id)), vars(b))); };
     // ---------- Quarters: a unit in every quarter it is taught in
     const quarters = () => { const W = (window.PACING || {}).weekDates || {}, QL = { Q1: 'Sep to Oct', Q2: 'Nov to Dec', Q3: 'Jan to Mar', Q4: 'Apr to Jun' }, qOf = w => (W[w] || {}).q || 'Q1', Q = ['Q1', 'Q2', 'Q3', 'Q4'], inQ = (w, q) => Q.indexOf(qOf(w[0])) <= Q.indexOf(q) && Q.indexOf(q) <= Q.indexOf(qOf(w[1]));
       return h(React.Fragment, null, bar('The year in four quarters', 'Tap a unit to open its lessons. The date is its first lesson.'),

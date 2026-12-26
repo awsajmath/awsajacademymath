@@ -420,6 +420,7 @@
   "answer": "The longest time is 1 hour."
  },
  "youdo-5": {
+  "mid": {"2": ["=1 minute", null]},
   "goal": "We find: the order, shortest first.",
   "steps": [
    "Change to the same unit: minutes.",

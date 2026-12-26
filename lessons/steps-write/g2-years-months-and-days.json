@@ -140,6 +140,7 @@
   "answer": "72 − 31 = 41."
  },
  "ido-2": {
+  "mid": {"2": ["28"]},
   "goal": "We find: is 1 month the same as 4 weeks?",
   "steps": [
    "1 week has 7 days. 4 × 7 = 28.",

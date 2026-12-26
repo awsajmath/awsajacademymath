@@ -2128,8 +2128,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "lines from 2 spoons to 2 mugs; 2 mugs have no spoon; circle the mugs",
-       "answer_full": "lines from 2 spoons to 2 mugs; 2 mugs have no spoon; circle the mugs (more)",
+       "paper_answer": "the spoons",
+       "answer_full": "the spoons",
        "points": 1,
        "help": "Say: \"Match each mug to a spoon. Circle the set with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each mug to a spoon. Circle the set with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -2143,10 +2143,10 @@
         "title": "Compare amounts",
         "url": "/lessons/pk-compare-amounts/",
         "week": "W02",
-        "problem": "You Do 5",
+        "problem": "You Do 1",
         "helper": "_w"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       }
      ]
