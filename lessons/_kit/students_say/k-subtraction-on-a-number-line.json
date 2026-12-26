@@ -27,6 +27,8 @@
   "c2627d50fa": "*Work back*: / start on 4, / count on 5. | 5, 6, 7, 8, [9]. / [9] − 5 = 4.",
   "ae6c115f69": "The *landing number* / is the answer. | 8 − 3 = [5]. / I circle [5].",
   "b613879847": "Noor starts with 10. / 7 go away: / *jump back* 7. | 10 − 7 = [3]. / Noor has [3] left.",
-  "7b611a10e1": "4 *jumps back* from 5. | 5 − 4 = [1]."
+  "7b611a10e1": "4 *jumps back* from 5. | 5 − 4 = [1].",
+  "b63a5fbf98": "Circle your start. / Draw 3 jumps back. | [8] − 3 = [5]",
+  "fb5fac9c21": "Pick a number less than 4. / Jump back to it. | 8 − [5] = [3]"
  }
 }

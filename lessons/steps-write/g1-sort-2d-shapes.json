@@ -444,24 +444,21 @@
   "answer": "For example, a square and a rectangle: they have 4 vertices each."
  },
  "youdo-6": {
-  "goal": "We find: all the rectangles.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Count the sides. Check the corners with a paper corner.",
-   "A, B and E: 4 sides and 4 square corners.",
-   "C: 4 sides, but no square corners. Not a rectangle.",
-   "D and F do not have 4 sides and 4 square corners.",
-   "A square is a special rectangle, even when turned.",
-   "So circle A, B and E. Leave C, D and F."
+   "4 sides: draw a square.",
+   "Draw a rectangle too. It has 4 sides.",
+   "Not 4 sides: draw a triangle with 3 sides.",
+   "So draw a pentagon too. It has 5 sides."
   ],
-  "why": "A, B and E have 4 straight sides and 4 square corners; C has no square corners.",
+  "why": "The rule tells which group a shape goes in.",
   "say": [
-   "A rectangle has 4 sides",
-   "and 4 square corners.",
-   "A square is a rectangle.",
-   "I circle A, B and E."
+   "Count the sides before you draw.",
+   "Draw a pentagon too.",
+   "It has 5 sides."
   ],
-  "answer": "The rectangles are A, B and E.",
-  "note": "Key and guide teach 'a square is a special rectangle' at G1; the brief keeps this for G3+ hierarchy lessons. Entry follows the key (it is correct); please confirm it should stay."
+  "answer": "Draw a pentagon too. It has 5 sides. Check: count the sides of all 4 shapes.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M62 126h84v84h-84z", "b"], ["paint", "M168 136h106v64h-106z", "g"], ["paint", "M422 126L467.03 204L376.97 204z", "r"], ["paint", "M536 120L583.55 154.55L565.39 210.45L506.61 210.45L488.45 154.55z", "y"]]}]}
  },
  "youdo-7": {
   "goal": "We find: our own rule, the labels and the sort.",

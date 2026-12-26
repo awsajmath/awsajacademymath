@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Change 2 m to cm first, then take away 45 cm.",
-   "ask": "How long is the ribbon now in cm?",
+   "say": "1 cm is 10 mm.",
+   "ask": "How many mm is 6 cm?",
    "look_for": {
-    "right": "200 cm; 155 cm",
-    "mistake": "Writes 165 cm: does not take 1 ten away after the exchange."
+    "right": "6 cm 4 mm = 64 mm · 6 cm 1 mm = 61 mm · 6 cm 8 mm = 68 mm. Any length from 61 mm to 69 mm.",
+    "mistake": "Writes 6 cm 4 mm as 604 mm."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 90 mm · 2: 700 cm · 3: 6 cm = 60 mm · 4: 350 cm · 5: 200 cm; 155 cm",
+    "right": "1: 90 mm · 2: 700 cm · 3: 6 cm = 60 mm · 4: 350 cm · 5: 6 cm 4 mm = 64 mm · 6 cm 1 mm = 61 mm · 6 cm 8 mm = 68 mm. Any length from 61 mm to 69 mm.",
     "mistake": "2: Writes 70 cm: uses 1 m = 10 cm."
    }
   },
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "1,000; 1,000. Multiply by 100 is m to cm.",
     "mistake": "Agrees with Hamad: says 100."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Change all the lengths to cm.",
+   "ask": "How many cm is 5 m?",
+   "look_for": {
+    "right": "4,000 mm < 450 cm < 5 m · 4,000 mm < 401 cm < 5 m · 4,000 mm < 490 cm < 5 m. Any length between 400 cm and 500 cm.",
+    "mistake": "Writes 4,500 and forgets to convert."
    }
   }
  ]

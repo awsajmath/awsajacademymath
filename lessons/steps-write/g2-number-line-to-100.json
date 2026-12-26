@@ -296,22 +296,21 @@
   "answer": "Each interval is worth 5. Draw arrows on the 2nd, 7th and 9th marks after 0."
  },
  "youdo-6": {
-  "goal": "We find: about what numbers the arrows point to.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "There are 10 intervals from 0 to 100.",
-   "100 ÷ 10 = 10. Each interval is 10.",
-   "First arrow: halfway between 10 and 20. About 15.",
-   "Second arrow: halfway between 40 and 50. About 45.",
-   "Third arrow: halfway between 80 and 90. About 85.",
-   "So the arrows show about 15, 45 and 85."
+   "Halfway between 60 and 70 is 65.",
+   "The number must be more than 65.",
+   "The number must be less than 70.",
+   "So it can be 66, 67, 68 or 69."
   ],
-  "why": "Find the 2 marks each arrow is between. Then use halfway to estimate.",
+  "why": "Numbers past halfway are closer to 70.",
   "say": [
-   "Find the 2 marks.",
-   "Before or after halfway?",
-   "About 15, 45 and 85."
+   "Find halfway first.",
+   "It can be 66,",
+   "67, 68 or 69."
   ],
-  "answer": "The arrows show about 15, 45 and 85."
+  "answer": "66, 67, 68 and 69. 65 is exactly halfway.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The arrow could be at ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The arrow could be at ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The arrow could be at ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The arrow could be at ?."]}], [{"k": "own", "marks": [["line", 411.52, 92, 428.68, 92, "r"], ["path", "M411.52 80V60H428.68V80", "r"], ["t", 420.1, 36, "66, 67, 68, 69", "r", 28]]}, {"k": "eq", "rows": ["The arrow could be at ?."]}]]}
  },
  "youdo-7": {
   "goal": "We decide: where 27, 48 and 79 go.",
@@ -480,5 +479,23 @@
    "5, 10, 15, 20 and 25."
   ],
   "answer": "The missing numbers are 5, 10, 15, 20 and 25. Each interval is worth 5."
+ },
+ "youdo-12": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Count the intervals: 5.",
+   "Pick 50 for the end.",
+   "50 ÷ 5 = 10.",
+   "So each interval is worth 10."
+  ],
+  "why": "All the intervals are worth the same.",
+  "say": [
+   "Share the end number",
+   "into 5 equal intervals.",
+   "0 to 50:",
+   "each interval is worth 10"
+  ],
+  "answer": "0 to 50: each interval is worth 10 · 0 to 10: each interval is worth 2 · 0 to 100: each interval is worth 20. 0 to 5 and 0 to 25 work too.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["0 to ?: each interval is worth ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["0 to ?: each interval is worth ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["0 to 50: each interval is worth ?"]}], {"k": "own"}, [{"k": "own", "marks": [["t", 164.0, 78, 10, "b", 28], ["t", 268.0, 78, 20, "b", 28], ["t", 372.0, 78, 30, "b", 28], ["t", 476.0, 78, 40, "b", 28], ["t", 580.0, 78, 50, "r", 28]]}, {"k": "eq", "rows": ["0 to 50: each interval is worth 10", "0 to 10: each interval is worth 2", "0 to 100: each interval is worth 20"]}]]}
  }
 }

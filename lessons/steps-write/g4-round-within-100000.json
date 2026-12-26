@@ -526,5 +526,38 @@
   "answer": "The numbers that round to 60,000: 62,300, 55,000.",
   "pic": {"fp": "3pisaj", "make": [["Put a paper line on the floor from 50,000 to 70,000.", {"k": "line", "lo": 50000, "hi": 70000, "step": 5000, "lab": 10000}], ["Put tape on the 2 halfway numbers: 55,000 and 65,000.", {"k": "line", "lo": 50000, "hi": 70000, "step": 5000, "ring": [55000, 65000], "lab": 5000}], ["Put the cards 62,300 and 65,000 on the line.", {"k": "line", "lo": 50000, "hi": 70000, "step": 5000, "pts": [[62300, "62,300"], [65000, "65,000"]], "lab": 5000}], ["54,999 and 55,000 are only 1 apart. Look closely: which one is before halfway?", {"k": "line", "lo": 54998, "hi": 55002, "step": 1, "half": 55000, "pts": [[54999, "", "r"], [55000, "", "b"]], "lab": 1}]], "see": [["Draw 50,000, 60,000 and 70,000. Each number goes to the nearest one.", {"k": "line", "lo": 50000, "hi": 70000, "step": 5000, "pts": [[60000, "60,000", "g"]], "hide": [60000], "lab": 10000}], ["54,999 is 1 before halfway. 55,000 is on halfway. Halfway rounds up.", {"k": "line", "lo": 54998, "hi": 55002, "step": 1, "half": 55000, "pts": [[54999, "", "r"], [55000, "", "b"]], "lab": 1}], ["65,000 is halfway too. It rounds up to 70,000.", {"k": "line", "lo": 50000, "hi": 70000, "step": 5000, "jumps": [[65000, 70000, "up"]], "pts": [[65000]], "lab": 5000}], ["62,300 is between 55,000 and 65,000. Which ten thousand is nearest?", {"k": "line", "lo": 50000, "hi": 70000, "step": 5000, "shade": [[55000, 65000, "y"]], "pts": [[62300, "62,300"]], "lab": 5000}], ["So circle every number that rounds to 60,000.", {"k": "cards", "items": ["65,000", "54,999", "62,300", "55,000"]}]], "write": [{"k": "line", "lo": 50000, "hi": 70000, "step": 5000, "lab": 5000, "pts": [[54999, "54,999"], [62300, "62,300"], [65000, "65,000"]]}, {"k": "line", "lo": 50000, "hi": 70000, "step": 5000, "lab": 5000, "jumps": [[65000, 70000, "up"]], "pts": [[65000]]}, {"k": "line", "lo": 50000, "hi": 60000, "step": 1000, "lab": "ends", "half": 55000, "jumps": [[54999, 50000, "down"]], "pts": [[54999, "54,999"]]}, {"k": "line", "lo": 50000, "hi": 70000, "step": 5000, "lab": 5000, "jumps": [[62300, 60000, "down"]], "pts": [[62300, "62,300"]]}, {"k": "line", "lo": 50000, "hi": 60000, "step": 1000, "lab": "ends", "half": 55000, "jumps": [[55000, 60000, "up"]], "pts": [[55000, "55,000"]]}, {"k": "gk", "p": [["opt", ["65,000", "54,999", ["62,300", "now"], ["55,000", "now"]]]]}]},
   "ask": "Circle all the numbers that round to 60,000 (nearest 10,000). {65,000|54,999|*62,300|*55,000}"
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "35,000 is halfway.",
+   "Pick a number just before it: 34,980. It rounds to 30,000.",
+   "Pick a number just after it: 35,010. It rounds to 40,000.",
+   "35,010 − 34,980 = 30.",
+   "So 34,980 and 35,010 work."
+  ],
+  "why": "Halfway or more rounds up.",
+  "say": [
+   "Find halfway between 30,000 and 40,000.",
+   "34,980 → 30,000 35,010 → 40,000"
+  ],
+  "answer": "34,980 → 30,000 35,010 → 40,000 · 34,999 → 30,000 35,050 → 40,000. One is less than 35,000. One is 35,000 or more.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? → 30,000 ? → 40,000"]}]], "write": [{"k": "eq", "rows": ["? → 30,000 ? → 40,000"]}, {"k": "eq", "rows": ["34,980 → 30,000 ? → 40,000"]}, {"k": "eq", "rows": ["34,980 → 30,000 35,010 → 40,000"]}, {"k": "eq", "rows": ["34,980 → 30,000 35,010 → 40,000"]}, {"k": "eq", "rows": ["34,980 → 30,000 35,010 → 40,000", "34,999 → 30,000 35,050 → 40,000"]}]}
+ },
+ "youdo-11": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Try 2 in the ten thousands.",
+   "The thousands digit must be 5 or more: 6.",
+   "Put 3, 4 and 7 in the other places: 26,347.",
+   "So 26,347 rounds up to 30,000."
+  ],
+  "why": "5 or more thousands rounds up.",
+  "say": [
+   "Look at the thousands digit.",
+   "26,347"
+  ],
+  "answer": "26,347 · 32,476 · 27,634. It starts with 26, 27, 32 or 34.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["26,347", "32,476", "27,634"]}]]}
  }
 }

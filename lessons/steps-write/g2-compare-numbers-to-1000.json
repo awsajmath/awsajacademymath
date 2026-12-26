@@ -444,5 +444,22 @@
    "50 more than 150 is 200."
   ],
   "answer": "50 more than 150 is 200."
+ },
+ "youdo-9": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "7 hundreds is more than 6 hundreds: 726 and 762.",
+   "With 6 hundreds, look at the tens.",
+   "7 tens is more than 2 tens: 672.",
+   "So the numbers are 672, 726 and 762."
+  ],
+  "why": "If the hundreds are the same, the tens tell us.",
+  "say": [
+   "Look at the hundreds first.",
+   "Then look at the tens.",
+   "672 > 627"
+  ],
+  "answer": "672 > 627 · 726 > 627 · 762 > 627. The cards also make 267, 276 and 627.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? > 627"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? > 627"]}], [{"k": "own"}, {"k": "eq", "rows": ["? > 627"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["672 > 627", "726 > 627", "762 > 627"]}]]}
  }
 }

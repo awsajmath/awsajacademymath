@@ -248,20 +248,21 @@
   "keep": [{"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60]}], ["t", "1 minute = 60 seconds", "k", 30]]]}, 0, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [60, "60", "g"], [42, "42", "g"]], "under": [[0, 3, "240"]], "top": "? seconds"}]}, {"k": "bar", "rows": [{"parts": [[240, "240", "g"], [42, "42", "g"]], "top": "? seconds"}]}, {"k": "bar", "rows": [{"parts": [[240, "240", "g"], [42, "42", "g"]], "top": "282 seconds"}]}]
  },
  "youdo-6": {
-  "goal": "We find: 2 minutes and 10 seconds in seconds, and the longer ride.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "1. 1 minute is 60 seconds: 60 + 60 + 10 = 130 seconds.",
-   "2. Compare 137 and 130. 137 is greater.",
-   "So 2 minutes and 10 seconds = 130 seconds. The 137 second ride is longer."
+   "2 minutes = 60 + 60 = 120 seconds.",
+   "Add some seconds: 10.",
+   "120 + 10 = 130. 130 is less than 150.",
+   "So 2 minutes and 10 seconds works."
   ],
-  "why": "137 seconds is 7 seconds more than 130 seconds.",
+  "why": "Every minute is 60 seconds.",
   "say": [
-   "Change to the same unit.",
-   "60 + 60 + 10 = 130.",
-   "The 137 second ride is longer."
+   "2 minutes is 120 seconds.",
+   "2 minutes and 10 seconds",
+   "= 130 seconds"
   ],
-  "answer": "2 minutes and 10 seconds = 130 seconds. The 137 second ride is longer.",
-  "keep": [2, 3, {"k": "gk", "p": [["bar", [["Ride 1", [[137, "137 seconds", "r"]]], ["Ride 2", [[60, "60", "b"], [60, "60", "b"], [10, "10", "b"]]]]], ["eq", "60 + 60 + 10 = {b:130}", 32], ["eq", "{r:137} > {b:130}", 32], ["t", "The 137 second ride is longer.", "b", 26]]}]
+  "answer": "2 minutes and 10 seconds = 130 seconds · 2 minutes and 5 seconds = 125 seconds · 2 minutes and 20 seconds = 140 seconds. Any time from 121 to 149 seconds is right.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 minutes and ? seconds = ? seconds"]}]], "write": [{"k": "eq", "rows": ["2 minutes and ? seconds = ? seconds"]}, {"k": "eq", "rows": ["2 minutes and 10 seconds = ? seconds"]}, {"k": "eq", "rows": ["2 minutes and 10 seconds = 130 seconds"]}, {"k": "eq", "rows": ["2 minutes and 10 seconds = 130 seconds", "2 minutes and 5 seconds = 125 seconds", "2 minutes and 20 seconds = 140 seconds"]}]}
  },
  "exit-0": {
   "goal": "We find: 3 minutes and 25 seconds in seconds.",
@@ -501,5 +502,22 @@
    "Khalid"
   ],
   "ask": "Order the race times. Write the names, fastest first. // 1st [Noor] 2nd [Maryam] 3rd [Khalid]"
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick 2 minutes and 15 seconds.",
+   "60 + 60 = 120.",
+   "120 + 15 = 135.",
+   "So 2 minutes and 15 seconds is 135 seconds."
+  ],
+  "why": "1 minute is 60 seconds.",
+  "say": [
+   "Write 60 for each minute.",
+   "2 minutes and 40 seconds",
+   "= 160 seconds"
+  ],
+  "answer": "2 minutes and 40 seconds = 160 seconds · 2 minutes and 15 seconds = 135 seconds · 3 minutes and 40 seconds = 220 seconds. Check: 60 for each minute, then add the seconds.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 minutes and ? seconds = ? seconds"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2 minutes and ? seconds = ? seconds"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 minutes and ? seconds = ? seconds"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 minutes and ? seconds = ? seconds"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 minutes and 40 seconds = 160 seconds", "2 minutes and 15 seconds = 135 seconds", "3 minutes and 40 seconds = 220 seconds"]}]]}
  }
 }

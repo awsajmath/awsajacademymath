@@ -19,6 +19,8 @@
   "4bbb5513df": "*3 on each* cookie. / Count the cookies. | 1, 2, [3]. / [3] groups of 3.",
   "cef45c46da": "*Groups of 2*. / Count the loops. | 1, 2, [3]. / [3] groups of 2. / I circle [3].",
   "254e69690b": "*Groups of 4*. / Count the loops. | 1, 2, [3]. / [3] teams of 4. / I circle [3].",
-  "17606e45e3": "*2 on each* cookie. / Count the cookies. | 1, 2, 3, [4]. / [4] groups of 2."
+  "17606e45e3": "*2 on each* cookie. / Count the cookies. | 1, 2, 3, [4]. / [4] groups of 2.",
+  "7e602d14e1": "Use 6 raisins. / Same number in each group. | There are 2 groups of [3].",
+  "0696732bb7": "Pick your number. / Every group has that many. | There are 4 groups of [3]."
  }
 }

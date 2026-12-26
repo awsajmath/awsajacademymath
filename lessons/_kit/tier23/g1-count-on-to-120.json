@@ -37,6 +37,8 @@
   "6f6c8b7a16": "Choice of 2: show only 109 and 190. Say: 100 and 9 more.",
   "a8042828e8": "Pair it: 1, 2, 3, 4, then 101, 102, 103, 104. Ask, what is the same?",
   "d02f95cf6f": "Fewer: fill the top row only (96, 99). Then the bottom row.",
-  "8bb2d211d5": "Say it first: read 98 to 101 together. Student says only the next number."
+  "8bb2d211d5": "Say it first: read 98 to 101 together. Student says only the next number.",
+  "a7e54a32a2": "Do 1 way together. Then the student makes a different one.",
+  "5ae6c2db2c": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

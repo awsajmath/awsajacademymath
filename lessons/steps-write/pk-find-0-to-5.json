@@ -404,27 +404,37 @@
   }
  },
  "youdo-5": {
-  "goal": "We find: how many fish there are.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Look in the bowl. Do you see fish?",
-   "No fish. What number means none?",
-   "So there are 0 fish. Circle 0."
+   "Count each card.",
+   "4 dots in a line. 4 dots in a square. 4 ducks.",
+   "The other cards have 5, 3 and 0.",
+   "So 3 cards show 4."
   ],
-  "why": "Zero means none. The bowl has no fish.",
+  "why": "4 can look different and still be 4.",
   "say": [
-   "No fish.",
-   "Zero means none."
+   "Count each card.",
+   "Look for 4.",
+   "3 cards show 4."
   ],
-  "answer": "There are 0 fish in the bowl.",
-  "pic": {
-   "fp": "199stys",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, 8, 280, 252]},
-    {"k": "own", "crop": [-6, 8, 280, 252], "marks": [["path", "M92 16h84a30 30 0 0 1 30 30v72a30 30 0 0 1 -30 30h-84a30 30 0 0 1 -30 -30v-72a30 30 0 0 1 30 -30Z", "y"], ["t", 134, 84, "?", "k", 34]]},
-    {"k": "own", "crop": [-6, 8, 280, 252], "marks": [["path", "M18 166h36a20 20 0 0 1 20 20v48a20 20 0 0 1 -20 20h-36a20 20 0 0 1 -20 -20v-48a20 20 0 0 1 20 -20Z", "b"]]}
-   ]
-  }
+  "answer": "3 cards show 4. There are 3 cards: 2 dot cards and the ducks.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 3, 3, 200, 132, "r"], ["ring", 220, 3, 200, 132, "r"], ["ring", 437, 3, 200, 132, "r"]]}]}
+ },
+ "youdo-6": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Circle 4.",
+   "Draw dots and count: 1, 2, 3, 4.",
+   "Stop at 4.",
+   "So 4 dots match the number 4."
+  ],
+  "why": "The last number we count tells how many.",
+  "say": [
+   "Pick a number.",
+   "Count as you draw.",
+   "4 dots match the number 4."
+  ],
+  "answer": "4 dots match the number 4. If you circle 0, draw no dots.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M242 73a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M346 73a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M242 177a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M346 177a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"]]}]}
  }
 }

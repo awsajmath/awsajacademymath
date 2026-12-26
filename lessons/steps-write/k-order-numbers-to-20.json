@@ -669,5 +669,22 @@
   ],
   "answer": "It is true. 6, 12, 18 and 18, 12, 6: 12 is in the middle.",
   "pic": {"fp": "ul1pok", "make": [["Build 18, 6 and 12. Match the cards.", [{"k": "own", "crop": [-4, -4, 254, 78], "h": 130}, {"k": "gk", "p": [["row", ["cu", [[10, "r"], [8, "y"]], {"per": 5}], ["cu", [[6, "y"]], {"per": 5}], ["cu", [[10, "r"], [2, "y"]], {"per": 5}], {"gap": 40}]]}]], ["Put the cards in a row. Smallest first. Which is in the middle?", [{"k": "own", "crop": [-4, -4, 254, 78], "h": 150}, {"k": "gk", "p": [["trk", ["?", "?", "?"]]]}]], ["Turn the row around: greatest first. Which is in the middle now?", [{"k": "own", "crop": [-4, -4, 254, 78], "h": 150}, {"k": "gk", "p": [["trk", ["?", "?", "?"]]]}]]], "see": [["Look at the 3 cards: 18, 6 and 12.", {"k": "own", "crop": [-4, -4, 254, 78]}], ["Find 18, 6 and 12 on the line.", [{"k": "own", "crop": [-4, -4, 254, 78], "h": 150}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 1, "pts": [[18, "", "r"], [6, "", "r"], [12, "", "r"]]}]], ["Go right: smallest first. Which one is in the middle?", [{"k": "own", "crop": [-4, -4, 254, 78], "h": 130}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 1, "pts": [[6, "", "r"], [12, "", "r"], [18, "", "r"]], "jumps": [[0, 20, "smallest first"]]}]], ["Go left: greatest first. Which one is in the middle?", [{"k": "own", "crop": [-4, -4, 254, 78], "h": 130}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 1, "pts": [[6, "", "r"], [12, "", "r"], [18, "", "r"]], "jumps": [[20, 0, "greatest first"]]}]], ["So is 12 in the middle both times? Circle True or False.", [{"k": "own", "crop": [-4, -4, 254, 78], "h": 150}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]], "write": [[{"k": "own", "crop": [-4, -4, 254, 78], "h": 110}, {"k": "gk", "p": [["t", "smallest first", "k", 24]]}, {"k": "cards", "items": ["6", "12", "18"], "w": 3}], [{"k": "gk", "p": [["t", "smallest first", "k", 24]]}, {"k": "cards", "items": ["6", "12", "18"], "w": 3}, {"k": "gk", "p": [["t", "greatest first", "k", 24]]}, {"k": "cards", "items": ["18", "12", "6"], "w": 3}], [{"k": "gk", "p": [["t", "smallest first", "k", 24]]}, {"k": "cards", "items": ["6", "12", "18"], "w": 3, "now": [1]}, {"k": "gk", "p": [["t", "greatest first", "k", 24]]}, {"k": "cards", "items": ["18", "12", "6"], "w": 3, "now": [1]}], [{"k": "gk", "p": [["t", "smallest first", "k", 24]]}, {"k": "cards", "items": ["6", "12", "18"], "w": 3, "now": [1]}, {"k": "gk", "p": [["t", "greatest first", "k", 24]]}, {"k": "cards", "items": ["18", "12", "6"], "w": 3, "now": [1]}, {"k": "gk", "p": [["opt", [["True", "now"], "False"]]]}]]}
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick 7, 15 and 12.",
+   "7 has no ten. It is the smallest.",
+   "12 is less than 15.",
+   "So the order is 7, 12, 15."
+  ],
+  "why": "Tens first, then ones, tell us the order.",
+  "say": [
+   "Pick 3 cards.",
+   "Find the smallest first.",
+   "7, 12, 15"
+  ],
+  "answer": "7, 12, 15 · 12, 15, 20. 7, 12, 20 and 7, 15, 20 also work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["7, 12, 15", "12, 15, 20"]}]]}
  }
 }

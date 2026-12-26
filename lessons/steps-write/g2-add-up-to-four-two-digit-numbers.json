@@ -196,22 +196,21 @@
   "keep": [{"k": "gk", "p": [["ruler", 13, {"o": [0, 12, "pencil: 12 cm"]}]]}, {"k": "gk", "p": [["em", "🚌", null, 84], ["nl", 0, 12, 1, {"j": [[0, 1, "", 1], [1, 2, "", 1], [2, 3, "", 1], [3, 4, "", 1], [4, 5, "", 1], [5, 6, "", 1], [6, 7, "", 1], [7, 8, "", 1], [8, 9, "", 1], [9, 10, "", 1], [10, 11, "", 1], [11, 12, "", 1]], "l": 1}], ["t", "12 big steps", "k", 24]]}, {"k": "gk", "p": [["em", "🚌", null, 84], ["eq", "A bus is 12 {b:m} long.", 30], ["opt", ["cm", "m"], {}]]}]
  },
  "youdo-6": {
-  "goal": "We decide: which sums are equal to 60?",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "25 + 15 = 40, and 40 + 20 = 60. Yes.",
-   "14 + 16 = 30, and 30 + 30 = 60. Yes.",
-   "25 + 25 = 50, and 50 + 5 = 55. No.",
-   "11 + 19 = 30, and 30 + 30 = 60. Yes.",
-   "So circle 20 + 25 + 15, 30 + 14 + 16 and 11 + 19 + 30."
+   "4 ones and 6 ones make 10.",
+   "14 + 16 = 30.",
+   "30 + 30 = 60.",
+   "So 14 + 16 + 30 = 60."
   ],
-  "why": "We look for ones that make 10, because they are quick to add.",
+  "why": "Making a 10 in the ones helps us add.",
   "say": [
-   "Look for a ten.",
-   "60 is 6 tens.",
-   "25 + 25 + 5 is only 55."
+   "Look for 2 ones digits",
+   "that make 10.",
+   "10 + 20 + 30 = 60"
   ],
-  "answer": "20 + 25 + 15, 30 + 14 + 16 and 11 + 19 + 30 are equal to 60.",
-  "keep": [{"k": "gk", "p": [["bar", [["60", [[60, "60", "y"]]], ["sum", [[20, "20", "r"], [25, "25", "b"], [15, "15", "g"]]]]], ["eq", "40 + 20 = 60", 34]]}, {"k": "gk", "p": [["bar", [["60", [[60, "60", "y"]]], ["sum", [[30, "30", "r"], [14, "14", "b"], [16, "16", "g"]]]]], ["eq", "30 + 30 = 60", 34]]}, {"k": "gk", "p": [["bar", [["60", [[60, "60", "y"]]], ["sum", [[25, "25", "r"], [25, "25", "b"], [5, "5", "g"]]]]], ["eq", "50 + 5 = 55", 34]]}, {"k": "gk", "p": [["bar", [["60", [[60, "60", "y"]]], ["sum", [[11, "11", "r"], [19, "19", "b"], [30, "30", "g"]]]]], ["eq", "30 + 30 = 60", 34]]}, {"k": "gk", "p": [["opt", [["20 + 25 + 15", "now"], ["30 + 14 + 16", "now"], "25 + 25 + 5", ["11 + 19 + 30", "now"]], {"per": 2}]]}]
+  "answer": "10 + 20 + 30 = 60 · 14 + 16 + 30 = 60 · 16 + 20 + 24 = 60. The order can change.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["10 + ? + ? = 60"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["10 + ? + ? = 60"]}], [{"k": "own"}, {"k": "eq", "rows": ["10 + ? + 30 = 60"]}], [{"k": "own"}, {"k": "eq", "rows": ["10 + ? + 30 = 60"]}], [{"k": "own"}, {"k": "eq", "rows": ["10 + 20 + 30 = 60", "14 + 16 + 30 = 60", "16 + 20 + 24 = 60"]}]]}
  },
  "youdo-7": {
   "goal": "We find: 26 + 14 + 35, and why Ray is wrong.",
@@ -509,5 +508,22 @@
     ["Split each number. Add the ones first. How many ones?", {"k": "bar", "fit": true, "rows": [{"lab": "Ones", "parts": [[4, "4", "r"], [2, "2", "b"], [1, "1", "g"], [3, "3", "o"]], "under": [[0, 3, "?"]]}]}],
     ["There are 10 ones. Now add the tens. How many?", {"k": "bar", "fit": true, "rows": [{"lab": "Ones", "parts": [[4, "4", "r"], [2, "2", "b"], [1, "1", "g"], [3, "3", "o"]], "under": [[0, 3, "10"]]}, {"lab": "Tens", "parts": [[30, "30", "r"], [10, "10", "b"], [20, "20", "g"], [20, "20", "o"]], "under": [[0, 3, "?"]]}]}],
     ["So put the tens and the ones together. Write the total.", [{"k": "bar", "rows": [{"top": "?", "parts": [[80, "80 (tens)", "y"], [10, "10", "n"]]}]}, {"k": "eq", "rows": ["80 + 10 = ?"]}]]]}
+ },
+ "youdo-8": {
+  "goal": "We find: our own problem that works.",
+  "steps": [
+   "Pick ones that make 10: 2, 3, 1 and 4.",
+   "Give each one a ten: 12, 13, 21, 34.",
+   "Tens: 10 + 10 + 20 + 30 = 70.",
+   "So 70 + 10 = 80."
+  ],
+  "why": "10 ones make 1 more ten.",
+  "say": [
+   "2, 3, 1 and 4 make 10.",
+   "12 + 13 + 21 + 34",
+   "= 80"
+  ],
+  "answer": "12 + 13 + 21 + 34 = 80. Check: the total ends in 0.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? + ? + ? + ? = ?"]}]], "write": [{"k": "eq", "rows": ["? + ? + ? + ? = ?"]}, {"k": "eq", "rows": ["12 + 13 + 21 + 34 = ?"]}, {"k": "eq", "rows": ["12 + 13 + 21 + 34 = ?"]}, {"k": "eq", "rows": ["12 + 13 + 21 + 34 = 80"]}]}
  }
 }

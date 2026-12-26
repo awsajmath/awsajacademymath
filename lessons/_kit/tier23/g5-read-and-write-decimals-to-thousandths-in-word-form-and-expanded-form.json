@@ -29,6 +29,8 @@
   "e8568bd1b2": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "2d125c71b9": "Fewer: do part 1 only. Point to each column and say its digit.",
   "3077ebea8b": "Partly done: 7 is in the ones. Student writes 0, 5 and 2.",
-  "6887ea089d": "Smaller: 0.38 first (38 hundredths). Then 0.384."
+  "6887ea089d": "Smaller: 0.38 first (38 hundredths). Then 0.384.",
+  "b493bbd3bf": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "742a7e2f45": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

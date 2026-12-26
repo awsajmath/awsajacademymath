@@ -17,9 +17,10 @@
   {"n": 15, "say": "Let's find how many apples were eaten.", "ask": "What goes in the box?", "look_for": {"right": "2. 6 − 2 = 4", "mistake": "Writes 10: adds 6 + 4."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "How many jumps do you make?", "look_for": {"right": "6", "mistake": "Counts the start number as the first jump."}},
   {"n": 17, "say": "Let's use the number line to find the start.", "ask": "What is the missing number?", "look_for": {"right": "7. 7 − 2 = 5", "mistake": "Writes 3: takes 2 from 5."}},
-  {"n": 18, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 2 · 2: 2 · 3: 6 · 4: 7", "mistake": "Writes 8 for 1: adds 3 + 5."}},
-  {"n": 19, "say": "Show me what you learned today.", "ask": "What is the missing number?", "look_for": {"right": "7. 2 + 7 = 9", "mistake": "Writes 11: adds 2 + 9."}},
-  {"n": 20, "say": "Let's find Dana's number.", "ask": "What is the number?", "look_for": {"right": "3. 3 + 4 = 7", "mistake": "Writes 11: adds 4 + 7."}},
-  {"n": 21, "say": "Let's find Khadija's number.", "ask": "What is the number?", "look_for": {"right": "2. 2 + 8 = 10", "mistake": "Writes 18: adds 8 + 10."}},
-  {"n": 22, "say": "Let's find how many birds flew away.", "ask": "What goes in the box?", "look_for": {"right": "2. 9 − 2 = 7", "mistake": "Writes 16: adds 9 + 7."}}
+  {"n": 18, "say": "Start with more than 5. Jump back to 5.", "ask": "How many jumps back to 5?", "look_for": {"right": "8 − 3 = 5 · 6 − 1 = 5. 7 − 2, 9 − 4 and 10 − 5 also work.", "mistake": "Starts with 5 and takes some away."}},
+  {"n": 19, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 2 · 2: 2 · 3: 6 · 4: 7 · 5: 8 − 3 = 5 · 6 − 1 = 5. 7 − 2, 9 − 4 and 10 − 5 also work.", "mistake": "Writes 8 for 1: adds 3 + 5."}},
+  {"n": 20, "say": "Show me what you learned today.", "ask": "What is the missing number?", "look_for": {"right": "7. 2 + 7 = 9", "mistake": "Writes 11: adds 2 + 9."}},
+  {"n": 21, "say": "Let's find Dana's number.", "ask": "What is the number?", "look_for": {"right": "3. 3 + 4 = 7", "mistake": "Writes 11: adds 4 + 7."}},
+  {"n": 22, "say": "Write it. Cover the 3. A friend finds it.", "ask": "Is your number sentence true?", "look_for": {"right": "3 + 5 = 8 · 7 − 3 = 4. A friend finds the 3. Any true sentence with 3 works.", "mistake": "Uses 3, but the number sentence is not true."}},
+  {"n": 23, "say": "Let's find how many birds flew away.", "ask": "What goes in the box?", "look_for": {"right": "2. 9 − 2 = 7", "mistake": "Writes 16: adds 9 + 7."}}
  ]}

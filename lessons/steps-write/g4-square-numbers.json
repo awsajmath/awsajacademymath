@@ -242,36 +242,20 @@
   "answer": "No. 5 × 5 = 25 and 6 × 6 = 36, and 30 is between them."
  },
  "youdo-6": {
-  "boxes": ["81", "81", "31"],
-  "goal": "We find: how many more tiles the garden needs.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The garden is 9 m by 9 m. It needs 9² tiles.",
-   "9² = 9 × 9 = 81 tiles in all.",
-   "50 tiles are already on the garden.",
-   "So 81 − 50 = 31. 31 more tiles are needed."
+   "Pick 4²: 4 × 4 = 16.",
+   "Pick 6²: 6 × 6 = 36.",
+   "16 + 36 = 52.",
+   "So 4² + 6² = 52, and 52 is between 50 and 100."
   ],
-  "why": "The whole garden is 81 tiles. Take away the tiles that are already there.",
+  "why": "A square number is a number times itself.",
   "say": [
-   "9 squared is 81.",
-   "50 tiles are on already.",
-   "Take away 50."
+   "Find each square number first.",
+   "4² + 6² = 52"
   ],
-  "answer": "9² = 81 and 81 − 50 = 31. 31 more tiles are needed.",
-  "pic": {
-   "fp": "188sz9v",
-   "make": [
-    ["Make the garden: 9 rows of 9 tiles. Each tile is 1 square meter.", {"k": "arr", "r": 9, "c": 9, "as": "sq", "on": 0, "side": "9 m", "top": "9 m"}],
-    ["Color 50 tiles. They are already on the garden.", {"k": "arr", "r": 9, "c": 9, "as": "sq", "on": 50, "side": "9 m", "top": "9 m"}],
-    ["Count the white squares. They still need a tile.", {"+": 1}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 9 m, 9 m and 50 tiles.", {"k": "story", "nums": ["9 m long", "9 m wide", "50 tiles"], "q": "How many more tiles are needed?"}],
-    ["The garden is a square. 9² is 9 × 9 = 81. It needs 81 tiles in all.", {"k": "arr", "r": 9, "c": 9, "as": "sq", "on": 0, "side": "9 m", "top": "9 m"}],
-    ["Draw a bar for 81 tiles. 50 are already on the garden. Find the other part.", {"k": "bar", "rows": [{"top": "81 tiles", "parts": [[50, "50 on", "o"], [31, "?", "y", "d"]]}]}],
-    ["So take 50 away from 81. Write how many more tiles are needed.", [{"k": "bar", "rows": [{"top": "81 tiles", "parts": [[50, "50 on", "o"], [31, "?", "y", "d"]]}]}, {"k": "eq", "rows": ["81 − 50 = ?"]}]]
-   ]
-  },
-  "fill": ["31", "31"]
+  "answer": "4² + 6² = 52 · 1² + 8² = 65 · 3² + 7² = 58. There are many ways. 1² + 7² is exactly 50.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4² + ?² = ?"]}]], "write": [{"k": "eq", "rows": ["4² + ?² = ?"]}, {"k": "eq", "rows": ["4² + 6² = ?"]}, {"k": "eq", "rows": ["4² + 6² = 52"]}, {"k": "eq", "rows": ["4² + 6² = 52", "1² + 8² = 65", "3² + 7² = 58"]}]}
  },
  "exit-0": {
   "goal": "We decide: is 81 a square number?",
@@ -491,5 +475,24 @@
   ],
   "answer": "b) 36 and c) 49 are square numbers.",
   "pic": {"first": true, "make": [["Take 24 tiles. Try to make a square. 5 rows of 5 needs 1 more tile.", {"k": "arr", "r": 5, "c": 5, "as": "sq", "on": 24}], ["Take 36 tiles. Make 6 rows. How many tiles are in each row?", {"k": "arr", "r": 6, "c": 6, "as": "sq"}], ["Try 49 tiles and 56 tiles. Which one makes a square?", [{"k": "arr", "r": 7, "c": 7, "as": "sq", "top": "49"}, {"k": "arr", "r": 7, "c": 8, "as": "sq", "top": "56"}]]], "see": [["Write the numbers times themselves: 5, 6, 7 and 8.", {"k": "eq", "rows": ["5 × 5 = 25", "6 × 6 = 36", "7 × 7 = 49", "8 × 8 = 64"]}], ["Look for 24, 36, 49 and 56 in your list. 24 and 56 are not there.", {"k": "eq", "rows": ["5 × 5 = 25", "6 × 6 = 36", "7 × 7 = 49", "8 × 8 = 64"]}], ["So circle the numbers that make a square.", [{"k": "arr", "r": 6, "c": 6, "as": "sq", "top": "36"}, {"k": "arr", "r": 7, "c": 7, "as": "sq", "top": "49"}]]], "write": [{"k": "eq", "rows": ["5 × 5 = 25", "6 × 6 = 36"]}, {"k": "eq", "rows": ["7 × 7 = 49"]}, {"k": "eq", "rows": ["7 × 7 = 49", "8 × 8 = 64"]}, [{"k": "arr", "r": 6, "c": 6, "as": "sq", "top": "36"}, {"k": "arr", "r": 7, "c": 7, "as": "sq", "top": "49"}]]}
+ },
+ "youdo-10": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "4 × 4 = 16. Too few.",
+   "5 × 5 = 25 works.",
+   "6 × 6 = 36, 7 × 7 = 49, 8 × 8 = 64 and 9 × 9 = 81 work.",
+   "10 × 10 = 100. Too many.",
+   "So 1 side can be 5, 6, 7, 8 or 9 tiles."
+  ],
+  "why": "A square number makes a square.",
+  "say": [
+   "The length and the width",
+   "are the same.",
+   "1 side: 5, 6,",
+   "7, 8 or 9 tiles"
+  ],
+  "answer": "1 side: 5, 6, 7, 8 or 9 tiles. 10 × 10 = 100 is too many.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 side: ?, ?, ?, ? or ? tiles"]}]], "write": [{"k": "eq", "rows": ["1 side: ?, ?, ?, ? or ? tiles"]}, {"k": "eq", "rows": ["1 side: 5, ?, ?, ? or ? tiles"]}, {"k": "eq", "rows": ["1 side: 5, 6, 7, 8 or 9 tiles"]}, {"k": "eq", "rows": ["1 side: 5, 6, 7, 8 or 9 tiles"]}, {"k": "eq", "rows": ["1 side: 5, 6, 7, 8 or 9 tiles"]}]}
  }
 }

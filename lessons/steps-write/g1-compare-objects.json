@@ -623,5 +623,38 @@
   ],
   "answer": "Yousef has fewer. 47 is less than 50.",
   "pic": {"fp": "erymwl", "make": [["Build Sara's shells: 5 rods. 1 rod is 10.", {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "Sara"}], {"gap": 60}]]}], ["Build Yousef's shells: 4 rods and 7 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "Sara"}], ["b10", 0, 4, 7, {"lab": "Yousef"}], {"gap": 60}]]}], ["Look at the rods first. Who has fewer rods?", "="]], "see": [["Read it two times. Teacher reads, class says it back.", [{"k": "own", "crop": [-6, -6, 310, 194]}, {"k": "gk", "p": [["t", "Who has fewer shells?"]]}]], ["Look at Sara. Count the rods in 10s. There are no ones.", {"k": "own", "marks": [["path", "M0 0H93V138H0Z", "b"]], "crop": [-6, -6, 310, 194]}], ["Look at Yousef. Count the rods in 10s. Then count the ones.", {"k": "own", "marks": [["path", "M175 -1H299V139H175Z", "b"]], "crop": [-6, -6, 310, 194]}], ["Look at the tens first. Who has fewer rods?", {"k": "own", "marks": [["path", "M0 0H93V138H0Z", "b"], ["path", "M176 0H251V138H176Z", "b"]], "crop": [-6, -6, 310, 194]}], ["So circle the name with fewer shells.", [{"k": "own", "marks": [["path", "M0 0H93V138H0Z", "b"], ["path", "M176 0H251V138H176Z", "b"]], "crop": [-6, -6, 310, 194]}, {"k": "cards", "items": ["Sara", "Yousef"]}]]]}
+ },
+ "youdo-12": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 3 tens and 1 one for A: 31.",
+   "Draw 1 ten and 7 ones for B: 17.",
+   "1 one is fewer than 7 ones.",
+   "3 tens are more than 1 ten.",
+   "So 31 > 17."
+  ],
+  "why": "Tens are worth more than ones. Compare tens first.",
+  "say": [
+   "Give A more tens.",
+   "A 31 > B 17"
+  ],
+  "answer": "A 31 > B 17. Check: A has more tens and fewer ones.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A 31 > B ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A 31 > B ?"]}], {"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M93 55h16v16h-16zM93 71h16v16h-16zM93 87h16v16h-16zM93 103h16v16h-16zM93 119h16v16h-16zM93 135h16v16h-16zM93 151h16v16h-16zM93 167h16v16h-16zM93 183h16v16h-16zM93 199h16v16h-16z", "b"], ["paint", "M121 55h16v16h-16zM121 71h16v16h-16zM121 87h16v16h-16zM121 103h16v16h-16zM121 119h16v16h-16zM121 135h16v16h-16zM121 151h16v16h-16zM121 167h16v16h-16zM121 183h16v16h-16zM121 199h16v16h-16z", "b"], ["paint", "M149 55h16v16h-16zM149 71h16v16h-16zM149 87h16v16h-16zM149 103h16v16h-16zM149 119h16v16h-16zM149 135h16v16h-16zM149 151h16v16h-16zM149 167h16v16h-16zM149 183h16v16h-16zM149 199h16v16h-16z", "b"], ["paint", "M195 199h16v16h-16z", "y"], ["paint", "M433 55h16v16h-16zM433 71h16v16h-16zM433 87h16v16h-16zM433 103h16v16h-16zM433 119h16v16h-16zM433 135h16v16h-16zM433 151h16v16h-16zM433 167h16v16h-16zM433 183h16v16h-16zM433 199h16v16h-16z", "b"], ["paint", "M479 199h16v16h-16z", "y"], ["paint", "M505 199h16v16h-16z", "y"], ["paint", "M531 199h16v16h-16z", "y"], ["paint", "M479 173h16v16h-16z", "y"], ["paint", "M505 173h16v16h-16z", "y"], ["paint", "M531 173h16v16h-16z", "y"], ["paint", "M479 147h16v16h-16z", "y"]]}, {"k": "eq", "rows": ["A 31 > B 17"]}]]}
+ },
+ "youdo-13": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "3 tens 2 ones is 32.",
+   "2 tens 8 ones is 28. It works.",
+   "3 tens 8 ones is 38. It is too big.",
+   "So 0, 1 and 2 work."
+  ],
+  "why": "Fewer tens makes a smaller number.",
+  "say": [
+   "Compare the tens first.",
+   "0, 1 and 2 work."
+  ],
+  "answer": "0, 1 and 2. 3 tens 8 ones is 38.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 tens 2 ones > ? tens 8 ones"]}]], "write": [{"k": "eq", "rows": ["3 tens 2 ones > ? tens 8 ones"]}, {"k": "eq", "rows": ["3 tens 2 ones > ? tens 8 ones"]}, {"k": "eq", "rows": ["3 tens 2 ones > ? tens 8 ones"]}, {"k": "eq", "rows": ["3 tens 2 ones > ? tens 8 ones"]}]}
  }
 }

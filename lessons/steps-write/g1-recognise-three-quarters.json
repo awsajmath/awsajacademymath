@@ -340,21 +340,22 @@
   "answer": "3/4 is shaded."
  },
  "youdo-6": {
-  "goal": "We find: how much is not shaded when 3 fourths are shaded.",
+  "goal": "We find: 4 ways that work.",
   "steps": [
-   "Count all the equal parts: 4.",
-   "Count the white parts: 1.",
-   "1 of 4 equal parts is one fourth.",
-   "So circle a), one fourth."
+   "The tower has 4 equal cubes.",
+   "Three fourths is 3 cubes. Color 3 green.",
+   "1 cube is left. Color it yellow.",
+   "So move the yellow cube to a new place each time."
   ],
-  "why": "3 fourths are shaded, so 1 of the 4 parts is left: one fourth.",
+  "why": "Three fourths is 3 of 4 equal parts, in any place.",
   "say": [
-   "3 fourths and 1 fourth",
-   "make the whole.",
-   "1 fourth is not shaded.",
-   "I circle a."
+   "Three fourths is 3",
+   "of the 4 cubes.",
+   "Move the yellow cube",
+   "to a new place each time."
   ],
-  "answer": "One fourth is not shaded."
+  "answer": "Move the yellow cube to a new place each time. There are only 4 ways. The yellow cube moves.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M65.0 4h60v60h-60z", "y"], ["paint", "M65.0 64h60v60h-60z", "g"], ["paint", "M65.0 124h60v60h-60z", "g"], ["paint", "M65.0 184h60v60h-60z", "g"], ["paint", "M215.0 4h60v60h-60z", "g"], ["paint", "M215.0 64h60v60h-60z", "y"], ["paint", "M215.0 124h60v60h-60z", "g"], ["paint", "M215.0 184h60v60h-60z", "g"], ["paint", "M365.0 4h60v60h-60z", "g"], ["paint", "M365.0 64h60v60h-60z", "g"], ["paint", "M365.0 124h60v60h-60z", "y"], ["paint", "M365.0 184h60v60h-60z", "g"], ["paint", "M515.0 4h60v60h-60z", "g"], ["paint", "M515.0 64h60v60h-60z", "g"], ["paint", "M515.0 124h60v60h-60z", "g"], ["paint", "M515.0 184h60v60h-60z", "y"]]}]}
  },
  "youdo-7": {
   "goal": "We find: the word that says why Ahmed is wrong.",
@@ -469,5 +470,22 @@
   "fill": [
    "3"
   ]
+ },
+ "youdo-10": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw a circle. Draw 1 line down and 1 line across the middle.",
+   "Color 3 of the 4 parts.",
+   "Draw a bar. Make 4 equal parts. Color 3 parts.",
+   "So both shapes show three fourths."
+  ],
+  "why": "Three fourths means 3 of 4 equal parts are colored.",
+  "say": [
+   "Make the parts equal first.",
+   "Then color 3.",
+   "Both shapes show three fourths."
+  ],
+  "answer": "Both shapes show three fourths. Check: 4 equal parts, 3 colored, 1 not colored.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M157 115L157 27A88 88 0 0 1 245 115z", "g"], ["paint", "M157 115L245 115A88 88 0 0 1 157 203z", "g"], ["paint", "M157 115L157 203A88 88 0 0 1 69 115z", "g"], ["oval", 69.0, 27.0, 176, 176, "k"], ["line", 69.0, 115.0, 245.0, 115.0, "k"], ["line", 157.0, 27.0, 157.0, 203.0, "k"], ["paint", "M353.0 70h65.0v90h-65.0z", "g"], ["paint", "M418.0 70h65.0v90h-65.0z", "g"], ["paint", "M483.0 70h65.0v90h-65.0z", "g"], ["path", "M353 70h65v90h-65zM418 70h65v90h-65zM483 70h65v90h-65zM548 70h65v90h-65z", "k"]]}]}
  }
 }

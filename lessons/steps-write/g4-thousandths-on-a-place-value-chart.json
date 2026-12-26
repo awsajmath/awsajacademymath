@@ -420,36 +420,20 @@
   "fill": ["0", "0", "4"]
  },
  "youdo-6": {
-  "goal": "We find: the greatest number and the smallest number with the cards 0, 4, 7 and 2.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Greatest: put the biggest digits first: 7, 4, 2, 0.",
-   "Smallest: put the smallest digits first: 0, 2, 4, 7.",
-   "So the greatest number is 7.420 and the smallest number is 0.247."
+   "Less than 1 means no counters in the ones.",
+   "Put 2 counters in the tenths.",
+   "Put 0 in the hundredths and 1 in the thousandths.",
+   "So the number is 0.201."
   ],
-  "why": "The first places are worth the most. The digit there matters most.",
+  "why": "0 holds the empty place.",
   "say": [
-   "Greatest: biggest digit first.",
-   "Smallest: smallest digit first."
+   "Leave the ones column empty.",
+   "0.111"
   ],
-  "answer": "The greatest number is 7.420. The smallest number is 0.247.",
-  "pic": {
-   "fp": "9u4rz5",
-   "make": [
-    ["Put the 4 cards on the table: 0, 4, 7, 2. Draw a chart with 4 places.", [{"k": "own", "marks": [], "crop": [-6, -6, 294, 96], "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": ["?.???"]}]],
-    ["Greatest number: which card do you put in the ones?", [{"k": "own", "marks": [], "crop": [-6, -6, 294, 96], "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": [["Greatest", "?.???"]], "hl": ["O"]}]],
-    ["The ones place is worth the most. Put the card with 7 there.", [{"k": "own", "marks": [["ring", 143, -1, 68, 86]], "crop": [-6, -6, 294, 96], "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": [["Greatest", "7.???"]], "hl": ["O"]}]],
-    ["Put the other cards in from greatest to smallest. Then start again for the smallest number.", [{"k": "own", "marks": [["x", 153, 9, 48, 66]], "crop": [-6, -6, 294, 96], "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": [["Greatest", "7.???"], ["Smallest", "?.???"]]}]]
-   ],
-   "see": [
-    ["Look at the 4 cards. We use each card once.", {"k": "own", "marks": [], "crop": [-6, -6, 294, 96]}],
-    ["Greatest number: the ones place is worth the most. Which card goes there?", [{"k": "own", "marks": [], "crop": [-6, -6, 294, 96], "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": [["Greatest", "?.???"]], "hl": ["O"]}]],
-    ["7 is the greatest digit. It goes in the ones.", [{"k": "own", "marks": [["ring", 143, -1, 68, 86]], "crop": [-6, -6, 294, 96], "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": [["Greatest", "7.???"]], "hl": ["O"]}]],
-    ["Smallest number: we use all 4 cards again. Which card goes in the ones?", [{"k": "own", "marks": [], "crop": [-6, -6, 294, 96], "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": [["Greatest", "7.???"], ["Smallest", "?.???"]], "hl": ["O"]}]],
-    ["0 is the smallest digit. It goes in the ones.", [{"k": "own", "marks": [["ring", -1, -1, 68, 86]], "crop": [-6, -6, 294, 96], "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": [["Greatest", "7.???"], ["Smallest", "0.???"]], "hl": ["O"]}]],
-    ["So fill the places. Greatest: big digits first. Smallest: small digits first.", [{"k": "own", "marks": [], "crop": [-6, -6, 294, 96], "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": [["Greatest", "7.???"], ["Smallest", "0.???"]]}]]
-   ]
-  },
-  "fill": ["4", "2", "0", "2", "4", "7"]
+  "answer": "0.111 · 0.201 · 0.030. There are 10 ways. Check: the 3 digits add to 3.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["paint", "M139 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 169.0, 121.0, "0.1", "k", 22], ["paint", "M207 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 237.0, 121.0, "0.1", "k", 22], ["paint", "M507 121a36 36 0 1 0 72 0a36 36 0 1 0 -72 0z", "y"], ["t", 543.0, 121.0, "0.001", "k", 23]]}, {"k": "eq", "rows": ["0.111", "0.201", "0.030"]}]]}
  },
  "youdo-8": {
   "goal": "We find: the counters that show 0.409.",
@@ -468,5 +452,21 @@
   ],
   "answer": "0.409 is 4 tenths, 0 hundredths and 9 thousandths: 4 counters of 0.1 and 9 counters of 0.001."
  },
- "exit-1": {"goal": "We find: the missing parts of 0.348, in 2 ways.", "steps": ["0.348 is 3 tenths, 4 hundredths and 8 thousandths.", "Way 1: 4 hundredths is 0.04. 8 thousandths is 0.008.", "Way 2: 0.03 uses 3 of the 4 hundredths. 1 hundredth is left.", "1 hundredth is 10 thousandths. 10 + 8 = 18 thousandths: 0.018.", "So 0.348 = 0.3 + 0.04 + 0.008 and 0.348 = 0.3 + 0.03 + 0.018."], "why": "The parts change, but the total stays 0.348.", "say": ["4 hundredths and 8 thousandths.", "1 hundredth is 10 thousandths.", "The total stays 0.348."], "answer": "0.04 + 0.008 and 0.018.", "pic": {"fp": "11qsovn", "first": true, "see": [["Write 0.348 in the chart. Each digit has its own part.", {"k": "pv", "cols": "O . t h th", "rows": ["0.348"]}], ["Way 1: the 0.3 is given. Which parts are left?", {"k": "pv", "cols": "O . t h th", "rows": ["0.348", "0.3", "0.0?", "0.00?"]}], ["Way 2: 0.3 and 0.03 are given. Which part is left?", {"k": "pv", "cols": "O . t h th", "rows": ["0.348", "0.3", "0.03", "0.0??"]}]], "write": [{"k": "pv", "cols": "O . t h th", "rows": ["0.348"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.348", "0.3", "0.04", "0.008"], "hl": ["h", "th"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.348", "0.3", "0.03", "0.0??"], "hl": ["h"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.348", "0.3", "0.03", "0.018"], "hl": ["h", "th"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.348", "0.3", "0.03", "0.018"]}]}}
+ "exit-1": {"goal": "We find: the missing parts of 0.348, in 2 ways.", "steps": ["0.348 is 3 tenths, 4 hundredths and 8 thousandths.", "Way 1: 4 hundredths is 0.04. 8 thousandths is 0.008.", "Way 2: 0.03 uses 3 of the 4 hundredths. 1 hundredth is left.", "1 hundredth is 10 thousandths. 10 + 8 = 18 thousandths: 0.018.", "So 0.348 = 0.3 + 0.04 + 0.008 and 0.348 = 0.3 + 0.03 + 0.018."], "why": "The parts change, but the total stays 0.348.", "say": ["4 hundredths and 8 thousandths.", "1 hundredth is 10 thousandths.", "The total stays 0.348."], "answer": "0.04 + 0.008 and 0.018.", "pic": {"fp": "11qsovn", "first": true, "see": [["Write 0.348 in the chart. Each digit has its own part.", {"k": "pv", "cols": "O . t h th", "rows": ["0.348"]}], ["Way 1: the 0.3 is given. Which parts are left?", {"k": "pv", "cols": "O . t h th", "rows": ["0.348", "0.3", "0.0?", "0.00?"]}], ["Way 2: 0.3 and 0.03 are given. Which part is left?", {"k": "pv", "cols": "O . t h th", "rows": ["0.348", "0.3", "0.03", "0.0??"]}]], "write": [{"k": "pv", "cols": "O . t h th", "rows": ["0.348"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.348", "0.3", "0.04", "0.008"], "hl": ["h", "th"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.348", "0.3", "0.03", "0.0??"], "hl": ["h"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.348", "0.3", "0.03", "0.018"], "hl": ["h", "th"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.348", "0.3", "0.03", "0.018"]}]}},
+ "youdo-9": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "The ones digit is 3.",
+   "0 tenths: write 0 after the point.",
+   "Pick a hundredths digit: 1. Then write 4.",
+   "So the number is 3.014."
+  ],
+  "why": "0 holds the empty tenths place.",
+  "say": [
+   "Put 1 digit in each column.",
+   "3.014"
+  ],
+  "answer": "3.014 · 3.074 · 3.004. The hundredths can be any digit. There are 10 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["3.014", "3.074", "3.004"]}]}
+ }
 }

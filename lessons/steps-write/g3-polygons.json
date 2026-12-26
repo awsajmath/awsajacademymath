@@ -435,20 +435,21 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the perimeter of the octagon.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "All 8 sides are equal. Each side is 4 inches.",
-   "8 sides of 4 inches: 8 × 4.",
-   "Count in 4s, 8 jumps: 4, 8, 12, 16, 20, 24, 28.",
-   "So 8 × 4 = 32. The perimeter is 32 inches."
+   "Draw a triangle. It has 3 sides.",
+   "9 − 3 = 6, so the other shape has 6 sides.",
+   "A shape with 6 sides is a hexagon.",
+   "So a triangle and a hexagon have 9 sides together."
   ],
-  "why": "All 8 sides are the same length. 8 sides of 4 is 8 × 4.",
+  "why": "The number of sides gives the name.",
   "say": [
-   "All the sides are equal.",
-   "Count in 4s, 8 jumps.",
-   "The perimeter is 32 inches."
+   "3 sides",
+   "and 6 sides make 9 sides.",
+   "triangle and hexagon"
   ],
-  "answer": "The perimeter is 32 inches."
+  "answer": "Triangle and hexagon · quadrilateral and pentagon. These are the only 2 ways: 3 + 6 and 4 + 5.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["triangle and ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["triangle and ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["triangle and ?"]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M86.16 38L143.32 137L29 137z", "r"], ["t", 86.16000000000001, 190, "triangle", "k", 22], ["path", "M237.08 35L289.04 65L289.04 125L237.08 155L185.12 125L185.12 65z", "b"], ["t", 237.08, 190, "hexagon", "k", 22], ["path", "M350.16 55h108l18 84h-126z", "r"], ["t", 412.16, 190, "quadrilateral", "k", 22], ["path", "M563.08 37L622.05 79.84L599.52 149.16L526.64 149.16L504.11 79.84z", "b"], ["t", 563.08, 190, "pentagon", "k", 22]]}, {"k": "eq", "rows": ["triangle and hexagon", "quadrilateral and pentagon"]}]]}
  },
  "pre-1": {
   "goal": "We find: the perimeter of the rectangle.",

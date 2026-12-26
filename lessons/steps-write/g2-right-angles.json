@@ -494,5 +494,22 @@
     ["So circle every angle that fits the checker exactly.", [{"k": "own", "marks": [["path", "M134.0,134.0 L134.0,86.0 A48,48 0 0 0 86.0,134.0 Z", "g"], ["path", "M282.7,121.2 L330.7,121.2 A48,48 0 0 0 282.7,73.2 Z", "g"], ["path", "M574.1,27.3 L529.0,43.7 A48,48 0 0 0 590.5,72.4 Z", "g"], ["path", "M689.7,124.0 L734.8,107.6 A48,48 0 0 0 673.3,78.9 Z", "g"]], "crop": [-20, -20, 862, 224], "h": 190}, {"k": "cards", "items": ["A", "B", "C", "D"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "A quarter turn is 1 right angle.",
+   "A three-quarter turn is 3 right angles.",
+   "1 + 3 = 4.",
+   "So a quarter turn and a three-quarter turn make 4 right angles."
+  ],
+  "why": "4 right angles make a full turn.",
+  "say": [
+   "First write the right angles",
+   "in each turn.",
+   "half turn + half turn"
+  ],
+  "answer": "Half turn + half turn · quarter turn + three-quarter turn · quarter turn + quarter turn + half turn. 4 quarter turns work too. Order does not matter.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? + ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? + ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? + ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? + ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["half turn + half turn", "quarter turn + three-quarter turn", "quarter turn + quarter turn + half turn"]}]]}
  }
 }

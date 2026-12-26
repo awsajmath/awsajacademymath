@@ -396,29 +396,37 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: the repeat drawn: big ball, small ball.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Say: big, small, big, small.",
-   "Draw a big ball in the top box.",
-   "What comes after big?",
-   "So draw a small ball."
+   "Color red, red, blue. Do it again.",
+   "In the next row, put blue first.",
+   "Color blue, red, red. Do it again.",
+   "So there are 2 different repeats."
   ],
-  "why": "The repeat is big, then small. The sizes look different.",
+  "why": "A new order makes a new repeat.",
   "say": [
-   "Big ball, small ball.",
-   "Big, small."
+   "Put 2 reds and 1 blue",
+   "in a new order.",
+   "There are 2 different repeats."
   ],
-  "answer": "A big ball, then a small ball.",
-  "pic": {
-   "fp": "1avul0j",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -8, 312, 634]},
-    {"k": "own", "crop": [-8, -8, 312, 634], "marks": [["paint", "M177 228a50 50 0 1 0 100 0a50 50 0 1 0 -100 0Z", "y", 1]]},
-    {"k": "own", "crop": [-8, -8, 312, 634], "marks": [["paint", "M177 228a50 50 0 1 0 100 0a50 50 0 1 0 -100 0Z", "y", 1], ["t", 227, 390, "?", "k", 40]]},
-    {"k": "own", "crop": [-8, -8, 312, 634], "marks": [["paint", "M177 228a50 50 0 1 0 100 0a50 50 0 1 0 -100 0Z", "y", 1], ["paint", "M205 390a22 22 0 1 0 44 0a22 22 0 1 0 -44 0Z", "y", 1]]}
-   ]
-  }
+  "answer": "There are 2 different repeats. Red, blue, red also works.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M9 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M107 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M205 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "b"], ["paint", "M353 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M451 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M549 46a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "b"], ["paint", "M9 150a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "b"], ["paint", "M107 150a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M205 150a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M353 150a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "b"], ["paint", "M451 150a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"], ["paint", "M549 150a41 41 0 1 0 82 0a41 41 0 1 0 -82 0z", "r"]]}]}
+ },
+ "youdo-4": {
+  "goal": "We find: our own problem that works.",
+  "steps": [
+   "Draw the repeat: stone, shell.",
+   "In the next box, draw stone, shell again.",
+   "Say it: stone, shell, stone, shell.",
+   "So the repeat is stone, shell."
+  ],
+  "why": "The repeat is the part that comes again and again.",
+  "say": [
+   "Use 2 or 3 things.",
+   "Then copy them.",
+   "The repeat is stone, shell."
+  ],
+  "answer": "The repeat is stone, shell. Any things work if both boxes have the same order.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M33.26 127.2C30.96 95 65.46 83.5 95.36 88.1C127.56 92.7 145.96 113.4 139.06 131.8C132.16 154.8 40.16 157.1 33.26 127.2z", "p"], ["path", "M60.86 108.8C70.06 101.9 79.26 100.75 88.46 101.9", "k"], ["paint", "M227.84 157.1L177.24 108.8C188.74 65.1 266.94 65.1 278.44 108.8z", "y"], ["path", "M227.84 152.5L202.54 85.8M227.84 152.5L227.84 78.9M227.84 152.5L253.14 85.8", "k"], ["paint", "M359.26 127.2C356.96 95 391.46 83.5 421.36 88.1C453.56 92.7 471.96 113.4 465.06 131.8C458.16 154.8 366.16 157.1 359.26 127.2z", "p"], ["path", "M386.86 108.8C396.06 101.9 405.26 100.75 414.46 101.9", "k"], ["paint", "M553.84 157.1L503.24 108.8C514.74 65.1 592.94 65.1 604.44 108.8z", "y"], ["path", "M553.84 152.5L528.54 85.8M553.84 152.5L553.84 78.9M553.84 152.5L579.14 85.8", "k"]]}]}
  }
 }

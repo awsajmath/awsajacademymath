@@ -331,20 +331,21 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["row", ["eq", "561 − 3 = 558", 34], ["opt", [["True", "now"], ["False", "dim"]]], {"gap": 26}], ["row", ["eq", "238 − 7 = 221", 34], ["opt", [["True", "dim"], ["False", "now"]]], {"gap": 26}], ["eq", "238 − 7 = {b:231}", 32]]}]
  },
  "youdo-6": {
-  "goal": "We find: how much money Omar has left.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The pen: 72 − 2 = 70, and 70 − 3 = 67.",
-   "The ruler: find 67 − 4.",
-   "So Omar has 63 dh left."
+   "Start at 42.",
+   "Jump back 2 to 40.",
+   "Jump back 3 more to 37.",
+   "So 42 − 5 = 37."
   ],
-  "why": "Omar pays 2 times, and we take away both amounts.",
+  "why": "We go back to 40 first, then jump the rest.",
   "say": [
-   "72 − 5 = 67.",
-   "67 − 4 = 63.",
-   "63 dirhams are left."
+   "Go from 37 up to 40.",
+   "Then go up more.",
+   "42 − 5 = 37"
   ],
-  "answer": "Omar has 63 dh left.",
-  "keep": [{"k": "gk", "p": [["nl", 60, 74, 1, {"j": [[72, 70, "−2", 1], [70, 67, "−3", 1]], "m": {"72": "r", "67": "b"}, "l": [60, 65, 70]}], ["eq", "72 − 5 = 67", 38]]}, {"k": "gk", "p": [["nl", 60, 74, 1, {"j": [[72, 70, "−2", 0], [70, 67, "−3", 0], [67, 63, "−4", 1]], "m": {"72": "r", "67": "b", "63": "?"}, "l": [60, 65, 70]}], ["eq", "67 − 4 = [?]", 38]]}, {"k": "gk", "p": [["nl", 60, 74, 1, {"j": [[72, 70, "−2", 0], [70, 67, "−3", 0], [67, 63, "−4", 0]], "m": {"72": "r", "67": "b", "63": "b"}, "l": [60, 65, 70]}], ["eq", "72 − 5 − 4 = {b:63} dh", 38]]}]
+  "answer": "42 − 5 = 37 · 45 − 8 = 37 · 41 − 4 = 37. 43 − 6, 44 − 7 and 46 − 9 work too.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["42 − ? = 37"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["42 − ? = 37"]}], [{"k": "own"}, {"k": "eq", "rows": ["42 − ? = 37"]}], [{"k": "own"}, {"k": "eq", "rows": ["42 − ? = 37"]}], [{"k": "own", "marks": [["path", "M346 96Q294 13.76 242 96M251 83L242 96L258 94", "r"], ["t", 294.0, 38.879999999999995, "−2", "r", 24], ["path", "M242 96Q164 -15.36 86 96M95 83L86 96L102 94", "b"], ["t", 164.0, 24.319999999999993, "−3", "b", 24], ["dot", 346.0, 100, "r"], ["ring", 63.0, 118, 46, 36, "b"]]}, {"k": "eq", "rows": ["42 − 5 = 37", "45 − 8 = 37", "41 − 4 = 37"]}]]}
  },
  "youdo-7": {
   "goal": "We find: why 95 − 8 is not 93.",
@@ -362,5 +363,21 @@
    "Ali did 8 − 5."
   ],
   "answer": "Ali did 8 − 5. The right answer is 95 − 8 = 87."
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "34 − 4 = 30.",
+   "He must eat more than 4. Pick 6.",
+   "6 is 4 and 2. 30 − 2 = 28.",
+   "So 34 − 6 = 28."
+  ],
+  "why": "When the ones run out, we take from a ten.",
+  "say": [
+   "Take the 4 ones first.",
+   "34 − 6 = 28"
+  ],
+  "answer": "34 − 6 = 28 · 34 − 8 = 26 · 34 − 5 = 29. 7 (27 left) and 9 (25 left) work too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["34 − ? = ?"]}]], "write": [{"k": "eq", "rows": ["34 − ? = ?"]}, {"k": "eq", "rows": ["34 − 6 = ?"]}, {"k": "eq", "rows": ["34 − 6 = 28"]}, {"k": "eq", "rows": ["34 − 6 = 28", "34 − 8 = 26", "34 − 5 = 29"]}]}
  }
 }

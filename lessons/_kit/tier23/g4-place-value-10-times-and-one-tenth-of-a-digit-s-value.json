@@ -33,6 +33,8 @@
   "ac2b282aa5": "Give the first step: one tenth of 5,000 is 500 is written. Student finds a 5 in the hundreds.",
   "d60a8960b1": "Give the fact: 80 × 10 = 800 is written. Student says 800 ÷ 80.",
   "fa21669dea": "Smaller: 2 and 20 first. Then 20 and 200.",
-  "8f49e5eecc": "Smaller: the 4 in 40 and the 4 in 4 first. Then 400 and 40."
+  "8f49e5eecc": "Smaller: the 4 in 40 and the 4 in 4 first. Then 400 and 40.",
+  "a4498b6ce2": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "08670b0574": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

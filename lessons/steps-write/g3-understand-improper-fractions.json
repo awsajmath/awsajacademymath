@@ -638,39 +638,22 @@
   "fill": ["3/3", "4/3", "6/3", "9/3"]
  },
  "youdo-7": {
-  "goal": "We find: 2 fractions between 1 and 3.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "1 = 6/6 and 3 = 18/6. The top number must be between 6 and 18.",
-   "5/6: 5 is less than 6. No.",
-   "13/6: 13 is between 6 and 18. Yes.",
-   "20/6: 20 is more than 18. No.",
-   "17/6: 17 is between 6 and 18. Yes.",
-   "So circle 13/6 and 17/6."
+   "1 whole is 5 fifths.",
+   "2 wholes are 10 fifths.",
+   "The numerator is between 5 and 10.",
+   "So the numerators are 6, 7, 8 and 9."
   ],
-  "why": "All the fractions are sixths, so we can compare the top numbers.",
+  "why": "More than 5 fifths is more than 1 whole.",
   "say": [
-   "1 is 6 sixths.",
-   "3 is 18 sixths.",
-   "13 and 17 are between."
+   "5 fifths is 1.",
+   "10 fifths is 2.",
+   "The numerators are 6,",
+   "7, 8 and 9."
   ],
-  "answer": "13/6 and 17/6 are between 1 and 3.",
-  "pic": {
-   "fp": "p3gpg",
-   "make": [
-    ["Put sixth pieces on a whole strip. How many fill it?", {"k": "bar", "rows": [{"parts": [[6, "1 whole", "w"]]}, {"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 5, "? sixths"]]}]}],
-    ["6 sixths fill 1 whole. How many sixths fill 3 wholes?", {"k": "frac", "items": [[18, 6, "? sixths"]]}],
-    ["6 + 6 + 6 = 18. 18 sixths fill 3 wholes.", {"k": "frac", "items": [[18, 6, "18/6"]]}],
-    ["Make each card with sixth pieces. Which cards are more than 1 whole and less than 3?", {"k": "frac", "items": [[5, 6, "5/6"], [13, 6, "13/6"], [20, 6, "20/6"], [17, 6, "17/6"]]}]
-   ],
-   "see": [
-    ["Look at the box. The fraction must be more than 1 and less than 3.", {"k": "own", "marks": [["ring", 168, 19, 74, 74]]}],
-    ["Draw a number line in sixths. How many sixths are at 1? How many are at 3?", [{"k": "own", "h": 170, "crop": [-4, 0, 418, 246]}, {"k": "line", "lo": 0, "hi": 4, "step": 0.16666666666666666, "lab": [0, 1, 2, 3, 4], "pts": [[1, "?"], [3, "?"]]}]],
-    ["6 sixths are at 1. 18 sixths are at 3. We look between them.", [{"k": "own", "h": 170, "crop": [-4, 0, 418, 246]}, {"k": "line", "lo": 0, "hi": 4, "step": 0.16666666666666666, "lab": [0, 1, 2, 3, 4], "pts": [[1, "6/6", "p"], [3, "18/6", "p"]], "shade": [[1, 3, "g"]]}]],
-    ["Find 5/6 and 13/6 on the line. Are they in the green part?", [{"k": "own", "marks": [["ring", 2, 128, 88, 114], ["ring", 104, 128, 92, 114]], "h": 170, "crop": [-4, 0, 418, 246]}, {"k": "line", "lo": 0, "hi": 4, "step": 0.16666666666666666, "lab": [0, 1, 2, 3, 4], "pts": [[0.8333333333333334, "5/6", "o"], [2.1666666666666665, "13/6", "o"]], "shade": [[1, 3, "g"]]}]],
-    ["Find 20/6 and 17/6 on the line. Are they in the green part?", [{"k": "own", "marks": [["ring", 210, 128, 92, 114], ["ring", 316, 128, 92, 114]], "h": 170, "crop": [-4, 0, 418, 246]}, {"k": "line", "lo": 0, "hi": 4, "step": 0.16666666666666666, "lab": [0, 1, 2, 3, 4], "pts": [[0.8333333333333334, "5/6", "o"], [2.1666666666666665, "13/6", "o"], [3.3333333333333335, "20/6", "o"], [2.8333333333333335, "17/6", "o"]], "shade": [[1, 3, "g"]]}]],
-    ["So circle the 2 cards that are between 1 and 3.", [{"k": "own", "h": 170, "crop": [-4, 0, 418, 246]}, {"k": "line", "lo": 0, "hi": 4, "step": 0.16666666666666666, "lab": [0, 1, 2, 3, 4], "pts": [[0.8333333333333334, "5/6", "o"], [2.1666666666666665, "13/6", "o"], [3.3333333333333335, "20/6", "o"], [2.8333333333333335, "17/6", "o"]], "shade": [[1, 3, "g"]]}]]
-   ]
-  }
+  "answer": "6, 7, 8 and 9.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 < ?/5 < 2"]}]], "write": [{"k": "eq", "rows": ["1 < ?/5 < 2"]}, {"k": "eq", "rows": ["1 < ?/5 < 2"]}, {"k": "eq", "rows": ["1 < ?/5 < 2"]}, {"k": "eq", "rows": ["1 < ?/5 < 2"]}]}
  },
  "exit-1": {
   "goal": "We find: the improper fractions.",
@@ -710,5 +693,22 @@
   "fill": [
    "3"
   ]
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick a denominator: 2.",
+   "1 whole is 2 halves.",
+   "4 wholes are 4 × 2 = 8 halves.",
+   "So 8 halves = 4 wholes."
+  ],
+  "why": "Each whole has the same number of parts.",
+  "say": [
+   "2 halves make 1 whole,",
+   "so 8 halves make 4.",
+   "8/2 = 4"
+  ],
+  "answer": "8/2 = 4 · 12/3 = 4 · 20/5 = 4. The top number is 4 times the bottom number.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/2 = 4"]}]], "write": [{"k": "eq", "rows": ["?/2 = 4"]}, {"k": "eq", "rows": ["?/2 = 4"]}, {"k": "eq", "rows": ["8/2 = 4"]}, {"k": "eq", "rows": ["8/2 = 4", "12/3 = 4", "20/5 = 4"]}]}
  }
 }

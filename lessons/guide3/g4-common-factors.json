@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "say": "6 must be a factor of both numbers.",
+   "ask": "Is there a common factor greater than 6?",
    "look_for": {
-    "right": "8 bags (the greatest common factor of 32 and 40), each with 4 dates and 5 apricots",
-    "mistake": "Forgets 1 as a common factor, or lists multiples."
+    "right": "12 and 18 · 6 and 30 · 24 and 42. Check: 6 is a factor of both, and no greater factor.",
+    "mistake": "Picks 12 and 24, but their greatest is 12."
    }
   },
   {
@@ -195,7 +195,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 6: 1, 2, 3, 6. 15: 1, 3, 5, 15. Common factors: 1 and 3 · 2: Factors of 8 only: 4, 8. Both: 1, 2. Factors of 14 only: 7, 14 · 3: True (3 × 7, 3 × 9), False (9 is odd), True (5 × 3, 5 × 8) · 4: 1 and 11 · 5: b) 6 · 6: 9 (common factors 1, 3, 9) · 7: 8 bags (the greatest common factor of 32 and 40), each with 4 dates and 5 apricots",
+    "right": "1: 6: 1, 2, 3, 6. 15: 1, 3, 5, 15. Common factors: 1 and 3 · 2: Factors of 8 only: 4, 8. Both: 1, 2. Factors of 14 only: 7, 14 · 3: True (3 × 7, 3 × 9), False (9 is odd), True (5 × 3, 5 × 8) · 4: 1 and 11 · 5: b) 6 · 6: 9 (common factors 1, 3, 9) · 7: 12 and 18 · 6 and 30 · 24 and 42. Check: 6 is a factor of both, and no greater factor.",
     "mistake": "Forgets 1 as a common factor, or lists multiples."
    }
   },
@@ -233,6 +233,15 @@
    "look_for": {
     "right": "Agree: 15 is a factor of 45, so 1, 3, 5 and 15 are factors of 45",
     "mistake": "Disagrees: does not check that 15 is a factor of 45."
+   }
+  },
+  {
+   "n": 27,
+   "say": "8 has factors 1, 2, 4 and 8.",
+   "ask": "Does your number have the factor 2?",
+   "look_for": {
+    "right": "8 and 5 · 8 and 9 · 8 and 15. 3, 5, 7, 9, 11, 13, 15, 17 or 19.",
+    "mistake": "Picks an even number, so 2 is a common factor."
    }
   }
  ]

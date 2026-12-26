@@ -263,21 +263,22 @@
   "keep": [{"k": "gk", "p": [["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]], {}], ["row", ["em", "", "", 20], ["nl", 0, 24, 1, {"w": 588, "l": [], "n": {"0": "12 midnight", "12": "12 noon", "24": "12 midnight"}, "j": [[0, 0.22, "12:13", 1], [0, 7.98, "7:59", 1]]}], ["em", "", "", 20], {"gap": 0}]]}, {"k": "gk", "p": [["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]], {}], ["row", ["em", "", "", 20], ["nl", 0, 24, 1, {"w": 588, "l": [], "n": {"0": "12 midnight", "12": "12 noon", "24": "12 midnight"}, "j": [[0, 0.22, "12:13", 1], [0, 7.98, "7:59", 0]]}], ["em", "", "", 20], {"gap": 0}]]}, {"k": "gk", "p": [["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]], {}], ["row", ["em", "", "", 20], ["nl", 0, 24, 1, {"w": 588, "l": [], "n": {"0": "12 midnight", "12": "12 noon", "24": "12 midnight"}, "j": [[0, 0.22, "12:13", 0], [0, 7.98, "7:59", 1]]}], ["em", "", "", 20], {"gap": 0}]]}, {"k": "gk", "p": [["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]], {}], ["row", ["em", "", "", 20], ["nl", 0, 24, 1, {"w": 588, "l": [], "n": {"0": "12 midnight", "12": "12 noon", "24": "12 midnight"}, "j": [[0, 0.22, "12:13", 1], [0, 7.98, "7:59", 0], [12, 12.18, "12:11", 0], [12, 23.3, "11:18", 0]]}], ["em", "", "", 20], {"gap": 0}], ["opt", ["a) 12:13 a.m.", "b) 11:18 p.m.", "c) 12:11 p.m.", "d) 7:59 a.m."], {"per": 2, "z": 34}]]}]
  },
  "youdo-6": {
-  "goal": "We find: the 3 times in order, earliest first.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "7:15 a.m. is before noon. It is first.",
-   "12:10 p.m. is 10 minutes after noon. It is next.",
-   "10:04 p.m. is at night. It is last.",
-   "So the order is 7:15 a.m., 12:10 p.m., 10:04 p.m."
+   "The time must be after 9:30 in the morning.",
+   "11:00 in the morning is after 9:30.",
+   "11:00 is before noon, so write a.m.",
+   "So 11:00 a.m. can come between."
   ],
-  "why": "12:10 p.m. is just after noon, before the other p.m. hours.",
+  "why": "The day goes from a.m. to p.m. at noon.",
   "say": [
-   "a.m. comes first.",
-   "12:10 p.m. is just after noon.",
-   "10:04 p.m. is last."
+   "a.m. is before noon. p.m.",
+   "is after noon.",
+   "9:30 a.m.",
+   ", 11:00 a.m."
   ],
-  "answer": "The order is 7:15 a.m., 12:10 p.m., 10:04 p.m.",
-  "keep": [1, 2, 3, {"k": "gk", "p": [["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]], {}], ["row", ["em", "", "", 20], ["nl", 0, 24, 1, {"w": 588, "l": [], "n": {"0": "12 midnight", "12": "12 noon", "24": "12 midnight"}, "j": [[0, 7.25, "7:15", 1], [12, 12.17, "12:10", 1], [12, 22.07, "10:04", 1]]}], ["em", "", "", 20], {"gap": 0}], ["trk", ["7:15 a.m.", "12:10 p.m.", "10:04 p.m."], {"j": ["then", "then"], "z": 28}]]}]
+  "answer": "9:30 a.m. , 11:00 a.m. , 1:15 p.m · 9:30 a.m. , 12:20 p.m. , 1:15 p.m · 9:30 a.m. , 1:00 p.m. , 1:15 p.m. After 9:30 a.m. and before 1:15 p.m. 12:00 noon is p.m.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["9:30 a.m. , ? , 1:15 p.m."]}]], "write": [{"k": "eq", "rows": ["9:30 a.m. , ? , 1:15 p.m."]}, {"k": "eq", "rows": ["9:30 a.m. , ? , 1:15 p.m."]}, {"k": "eq", "rows": ["9:30 a.m. , ? , 1:15 p.m."]}, {"k": "eq", "rows": ["9:30 a.m. , 11:00 a.m. , 1:15 p.m.", "9:30 a.m. , 12:20 p.m. , 1:15 p.m.", "9:30 a.m. , 1:00 p.m. , 1:15 p.m."]}]}
  },
  "youdo-7": {
   "boxes": ["before", "night"],
@@ -489,5 +490,22 @@
     ["a.m. is before noon. p.m. is after noon.", [{"k": "gk", "p": [["row", ["em", "🍳", "breakfast", 60], ["clk", 8, 0, {"r": 56}], {"gap": 40}]]}, {"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 12, 24], "n": {"0": "midnight", "12": "noon", "24": "midnight"}, "j": [[0, 12, "a.m."], [12, 24, "p.m."]]}]]}]],
     ["Breakfast is in the morning. Put a dot at 8:00 in the morning.", [{"k": "gk", "p": [["row", ["em", "🍳", "breakfast", 60], ["clk", 8, 0, {"r": 56}], {"gap": 40}]]}, {"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 12, 24], "n": {"0": "midnight", "12": "noon", "24": "midnight", "8": "8:00"}, "m": {"8": "r"}, "j": [[0, 12, "a.m."], [12, 24, "p.m."]]}]]}]],
     ["So is the dot before noon or after noon? Circle a.m. or p.m.", [{"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 12, 24], "n": {"0": "midnight", "12": "noon", "24": "midnight", "8": "8:00"}, "m": {"8": "r"}, "j": [[0, 12, "a.m."], [12, 24, "p.m."]]}]]}, {"k": "cards", "items": ["a.m.", "p.m."]}]]]}
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "7:00 a.m. is in the morning.",
+   "In the morning I eat breakfast.",
+   "7:00 p.m. is in the evening. I do homework.",
+   "So I eat breakfast at 7:00 a.m. and do homework at 7:00 p.m."
+  ],
+  "why": "Each hour comes 1 time in a.m. and 1 time in p.m.",
+  "say": [
+   "7:00 comes 2 times every day.",
+   "7:00 a.m.:",
+   "eat breakfast 7:00 p.m.:"
+  ],
+  "answer": "7:00 a.m.: eat breakfast 7:00 p.m.: do homework. a.m. is a morning thing. p.m. is an evening thing.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["7:00 a.m.: ? 7:00 p.m.: ?"]}]], "write": [{"k": "eq", "rows": ["7:00 a.m.: ? 7:00 p.m.: ?"]}, {"k": "eq", "rows": ["7:00 a.m.: eat breakfast 7:00 p.m.: ?"]}, {"k": "eq", "rows": ["7:00 a.m.: eat breakfast 7:00 p.m.: do homework"]}, {"k": "eq", "rows": ["7:00 a.m.: eat breakfast 7:00 p.m.: do homework"]}]}
  }
 }

@@ -323,23 +323,22 @@
   "seePics": [-1, {"k": "bar", "rows": [{"parts": [[1, "QR 2", "b"], [1, "QR 2", "b"], [1, "QR 2", "b"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[1, "50 dh", "b"], [1, "50 dh", "b"], [1, "50 dh", "b"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[100, "100 dh", "g"], [50, "50 dh", "b"]], "top": "150 dh"}, {"parts": [[100, "QR 1", "y"], [50, "50 dh", "b"]]}]}, {"k": "eq", "rows": ["QR 7 and 50 dh = QR ?"]}]
  },
  "youdo-7": {
-  "goal": "We find: 2 × QR 6.50, then the change from QR 20.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Draw a bar model. The whole is QR 20, Omar's money.",
-   "Riyals: 2 × QR 6 = QR 12. Dirhams: 2 × 50 dh = 100 dh.",
-   "Exchange 100 dh for QR 1. The cost is QR 13.",
-   "Count up from QR 13 to QR 20. How many jumps of QR 1?",
-   "So the jump is QR 7. The cost is QR 13. The change is QR 7."
+   "Pick 2 things: book and cap.",
+   "7.50 + 8.00 = 15.50.",
+   "20 − 15.50 = 4.50. That is less than QR 5.",
+   "So Omar can buy the book and the cap."
   ],
-  "why": "First we find the total cost. Then we count up to the money at the start.",
+  "why": "The change is less than QR 5 when Omar spends more than QR 15.",
   "say": [
-   "2 books cost QR 13.",
-   "Count up to QR 20.",
-   "The change is QR 7."
+   "Add the 2 prices.",
+   "Then find the change.",
+   "QR 20 − QR",
+   "7.50 − QR 8.00 = QR 4.50"
   ],
-  "answer": "cost QR 13 · change QR 7",
-  "keep": [0, {"k": "bar", "rows": [{"parts": [[1, "QR 6", "b"], [1, "QR 6", "b"]], "top": "QR 12"}, {"parts": [[1, "50 dh", "g"], [1, "50 dh", "g"]], "top": "100 dh"}], "fit": true}, [{"k": "bar", "rows": [{"parts": [[100, "100 dh", "g"]], "top": "100 dh"}, {"parts": [[100, "QR 1", "y"]]}]}, {"k": "eq", "rows": ["QR 12 + QR 1 = QR 13"]}], {"k": "line", "lo": 13, "hi": 20, "step": 1, "lab": 1, "jumps": [[13, 14, "1"], [14, 15, "1"], [15, 16, "1"], [16, 17, "1"], [17, 18, "1"], [18, 19, "1"], [19, 20, "1"]]}, {"k": "line", "lo": 13, "hi": 20, "step": 1, "lab": 1, "jumps": [[13, 14, "1"], [14, 15, "1"], [15, 16, "1"], [16, 17, "1"], [17, 18, "1"], [18, 19, "1"], [19, 20, "1"], [13, 20, "QR 7", "b"]]}],
-  "makePics": [-1, {"k": "gk", "p": [["mon", ["n5", "n1", "c50"], {}], ["mon", ["n5", "n1", "c50"], {}]]}, {"k": "gk", "p": [["mon", ["n5", "n5", "n1", "n1"], {}]]}, {"k": "gk", "p": [["mon", ["c50", "c50"], {}]]}, {"k": "gk", "p": [["mon", ["n5", "n5", "n1", "n1", "n1"], {}], ["t", "100 dh → QR 1", "g", 30]]}, {"k": "open", "stops": ["QR 13", "QR 20"], "jumps": []}, {"k": "gk", "p": [["mon", ["n5", "n1", "n1"], {}], ["t", "QR 13 → QR 20", "b", 30]]}, {"k": "gk", "p": [["mon", ["n5", "n1", "n1"], {}], ["t", "?", "r", 40]]}]
+  "answer": "QR 20 − QR 7.50 − QR 8.00 = QR 4.50 · QR 20 − QR 7.50 − QR 9.50 = QR 3 · QR 20 − QR 8.00 − QR 9.50 = QR 2.50. These are the only 3 ways. The pen costs too little.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["QR 20 − QR ? − QR ? = QR ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["QR 20 − QR ? − QR ? = QR ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["QR 20 − QR 7.50 − QR 8.00 = QR ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["QR 20 − QR 7.50 − QR 8.00 = QR 4.50", "QR 20 − QR 7.50 − QR 9.50 = QR 3", "QR 20 − QR 8.00 − QR 9.50 = QR 2.50"]}]]}
  },
  "pre-1": {
   "goal": "We find: how many minutes are in 1 hour.",
@@ -430,37 +429,22 @@
   "fill": ["8"]
  },
  "youdo-6": {
-  "goal": "We find: the pounds and the ounces for 1 book.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Share 12 pounds equally between 6 books.",
-   "12 ÷ 6 = 2. 1 book is 2 pounds.",
-   "1 pound = 16 ounces.",
-   "So 2 × 16 = 32. 1 book is 2 pounds, or 32 ounces."
+   "1 L is 1,000 mL.",
+   "Pick a cup: 100 mL.",
+   "3 × 100 = 300 mL.",
+   "1,000 − 300 = 700.",
+   "So 700 mL is left."
   ],
-  "why": "The books weigh the same, so we divide. Each pound is 16 ounces, so we multiply.",
+  "why": "The 3 cups and the juice left make 1 L.",
   "say": [
-   "12 divided by 6 is 2.",
-   "1 pound is 16 ounces.",
-   "2 pounds is 32 ounces."
+   "1 L is 1,000 mL.",
+   "3 cups of 100 mL.",
+   "700 mL is left."
   ],
-  "answer": "1 book weighs 2 pounds. That is 32 ounces.",
-  "pic": {
-   "fp": "h1v77a",
-   "make": [
-    ["Take 12 cubes. Each cube is 1 pound. Take 6 cups for the 6 books.", [{"k": "arr", "r": 2, "c": 6, "as": "cube", "top": "12 cubes"}, {"k": "grp", "n": 6, "each": 0, "as": "cube", "names": "book"}]],
-    ["Put 1 cube in each cup. 6 cubes are left. Share them too. How many in 1 cup?", {"k": "grp", "n": 6, "each": 1, "as": "cube", "left": 6, "names": "book"}],
-    ["There are 2 cubes in each cup. 1 book weighs 2 pounds.", {"k": "grp", "n": 6, "each": 2, "as": "cube", "names": "book", "ring": [0]}],
-    ["Each cube is 16 ounces. How many ounces are in 1 cup?", [{"k": "grp", "n": 1, "each": 2, "as": "cube", "names": "1 book"}, {"k": "cards", "items": [["1 pound", "16 ounces"], ["1 pound", "16 ounces"]]}]]
-   ],
-   "see": [
-    ["Read the story two times. Circle 6 books and 12 pounds.", {"k": "own", "marks": []}],
-    ["The bar is 12 pounds. Each part is 1 book. 12 ÷ 6 = ?", {"k": "own", "marks": [["path", "M4,70 L59,70 L59,136 L4,136 Z", "r"]]}],
-    ["12 ÷ 6 = 2. Each book weighs 2 pounds.", {"k": "own", "marks": [["fill", 5.5, 71.5, 52, 63, "w"], ["fill", 5.5, 71.5, 52, 63, "g"], ["t", 31.5, 103.0, "2", "b", 30], ["fill", 60.5, 71.5, 52, 63, "w"], ["fill", 60.5, 71.5, 52, 63, "g"], ["t", 86.5, 103.0, "2", "b", 30], ["fill", 115.5, 71.5, 52, 63, "w"], ["fill", 115.5, 71.5, 52, 63, "g"], ["t", 141.5, 103.0, "2", "b", 30], ["fill", 170.5, 71.5, 52, 63, "w"], ["fill", 170.5, 71.5, 52, 63, "g"], ["t", 196.5, 103.0, "2", "b", 30], ["fill", 225.5, 71.5, 52, 63, "w"], ["fill", 225.5, 71.5, 52, 63, "g"], ["t", 251.5, 103.0, "2", "b", 30], ["fill", 280.5, 71.5, 52, 63, "w"], ["fill", 280.5, 71.5, 52, 63, "g"], ["t", 306.5, 103.0, "2", "b", 30]]}],
-    ["Now look at 1 book, 2 pounds. Read the card: 1 pound = 16 ounces.", [{"k": "own", "marks": [["fill", 5.5, 71.5, 52, 63, "w"], ["fill", 5.5, 71.5, 52, 63, "g"], ["t", 31.5, 103.0, "2", "b", 30], ["fill", 60.5, 71.5, 52, 63, "w"], ["fill", 60.5, 71.5, 52, 63, "g"], ["t", 86.5, 103.0, "2", "b", 30], ["fill", 115.5, 71.5, 52, 63, "w"], ["fill", 115.5, 71.5, 52, 63, "g"], ["t", 141.5, 103.0, "2", "b", 30], ["fill", 170.5, 71.5, 52, 63, "w"], ["fill", 170.5, 71.5, 52, 63, "g"], ["t", 196.5, 103.0, "2", "b", 30], ["fill", 225.5, 71.5, 52, 63, "w"], ["fill", 225.5, 71.5, 52, 63, "g"], ["t", 251.5, 103.0, "2", "b", 30], ["fill", 280.5, 71.5, 52, 63, "w"], ["fill", 280.5, 71.5, 52, 63, "g"], ["t", 306.5, 103.0, "2", "b", 30]], "h": 150}, {"k": "bar", "rows": [{"lab": "pounds", "n": [2, 16, "1 pound"]}, {"lab": "ounces", "n": [2, 16, "16", "g"]}]}]],
-    ["So find 2 groups of 16 ounces. Write the pounds and the ounces for 1 book.", [{"k": "own", "marks": [["fill", 5.5, 71.5, 52, 63, "w"], ["fill", 5.5, 71.5, 52, 63, "g"], ["t", 31.5, 103.0, "2", "b", 30], ["fill", 60.5, 71.5, 52, 63, "w"], ["fill", 60.5, 71.5, 52, 63, "g"], ["t", 86.5, 103.0, "2", "b", 30], ["fill", 115.5, 71.5, 52, 63, "w"], ["fill", 115.5, 71.5, 52, 63, "g"], ["t", 141.5, 103.0, "2", "b", 30], ["fill", 170.5, 71.5, 52, 63, "w"], ["fill", 170.5, 71.5, 52, 63, "g"], ["t", 196.5, 103.0, "2", "b", 30], ["fill", 225.5, 71.5, 52, 63, "w"], ["fill", 225.5, 71.5, 52, 63, "g"], ["t", 251.5, 103.0, "2", "b", 30], ["fill", 280.5, 71.5, 52, 63, "w"], ["fill", 280.5, 71.5, 52, 63, "g"], ["t", 306.5, 103.0, "2", "b", 30]], "h": 150}, {"k": "bar", "rows": [{"lab": "pounds", "n": [2, 16, "1 pound"]}, {"lab": "ounces", "n": [2, 16, "16", "g"], "under": [[0, 1, "? ounces"]]}]}]]
-   ]
-  },
-  "fill": [null, null, null, null, null, null, "32"]
+  "answer": "3 cups of 100 mL. 700 mL is left · 3 cups of 250 mL. 250 mL is left · 3 cups of 300 mL. 100 mL is left. Each cup must be less than 334 mL.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 cups of ? mL. ? mL is left."]}]], "write": [{"k": "eq", "rows": ["3 cups of ? mL. ? mL is left."]}, {"k": "eq", "rows": ["3 cups of 100 mL. ? mL is left."]}, {"k": "eq", "rows": ["3 cups of 100 mL. ? mL is left."]}, {"k": "eq", "rows": ["3 cups of 100 mL. 700 mL is left."]}, {"k": "eq", "rows": ["3 cups of 100 mL. 700 mL is left.", "3 cups of 250 mL. 250 mL is left.", "3 cups of 300 mL. 100 mL is left."]}]}
  },
  "youdo-5": {
   "goal": "We find: the total distance that Kareem runs.",

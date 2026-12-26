@@ -17,12 +17,13 @@
   {"n": 15, "say": "Now try this one on your own.", "ask": "What part repeats?", "look_for": {"right": "square", "mistake": "Does not look at what repeats."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "What part repeats?", "look_for": {"right": "B (square)", "mistake": "Picks the last shape again."}},
   {"n": 17, "say": "Now try this one on your own.", "ask": "What comes before the gap?", "look_for": {"right": "A (triangle, circle)", "mistake": "Puts the 2 shapes in the wrong order."}},
-  {"n": 18, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: blue circle, yellow circle · 2: square · 3: B (square) · 4: A (triangle, circle)", "mistake": "Box 1: draws 2 blue circles, misses the color change."}},
-  {"n": 19, "say": "Show me what you learned today.", "ask": "Can you draw the next 2 shapes?", "look_for": {"right": "circle, circle", "mistake": "Draws circle, square: thinks 1 circle comes before each square."}},
-  {"n": 20, "say": "Now try this one on your own.", "ask": "What comes after the rectangle?", "look_for": {"right": "triangle, circle, rectangle, triangle, circle, rectangle", "mistake": "Does not start again with the triangle."}},
-  {"n": 21, "say": "Now try this one on your own.", "ask": "What part repeats?", "look_for": {"right": "cylinder", "mistake": "Picks the last shape again."}},
-  {"n": 22, "say": "Now try this one on your own.", "ask": "What part repeats?", "look_for": {"right": "circle, circle, square, circle, circle, square", "mistake": "Draws only 1 circle before the square."}},
-  {"n": 23, "say": "Let's check a row of shapes.", "ask": "Is this a repeating pattern?", "look_for": {"right": "No. triangle, square repeats, then square, square breaks it.", "mistake": "Circles Yes: looks at the start only."}},
-  {"n": 24, "say": "Let's make our own pattern.", "ask": "What is your pattern?", "look_for": {"right": "Any 2 shapes that repeat, like circle, square, circle, square.", "mistake": "Draws shapes with no order."}},
-  {"n": 25, "say": "Now try this one on your own.", "ask": "What part comes again and again?", "look_for": {"right": "square, triangle", "mistake": "Picks square, square."}}
+  {"n": 18, "say": "Say the part that repeats. Then draw it again.", "ask": "Which part repeats?", "look_for": {"right": "There are 2 different patterns. Circle, square, triangle, then again, also works.", "mistake": "Draws any shapes. No part repeats."}},
+  {"n": 19, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: blue circle, yellow circle · 2: square · 3: B (square) · 4: A (triangle, circle) · 5: There are 2 different patterns. Circle, square, triangle, then again, also works.", "mistake": "Box 1: draws 2 blue circles, misses the color change."}},
+  {"n": 20, "say": "Show me what you learned today.", "ask": "Can you draw the next 2 shapes?", "look_for": {"right": "circle, circle", "mistake": "Draws circle, square: thinks 1 circle comes before each square."}},
+  {"n": 21, "say": "Now try this one on your own.", "ask": "What comes after the rectangle?", "look_for": {"right": "triangle, circle, rectangle, triangle, circle, rectangle", "mistake": "Does not start again with the triangle."}},
+  {"n": 22, "say": "Now try this one on your own.", "ask": "What part repeats?", "look_for": {"right": "cylinder", "mistake": "Picks the last shape again."}},
+  {"n": 23, "say": "Now try this one on your own.", "ask": "What part repeats?", "look_for": {"right": "circle, circle, square, circle, circle, square", "mistake": "Draws only 1 circle before the square."}},
+  {"n": 24, "say": "Let's check a row of shapes.", "ask": "Is this a repeating pattern?", "look_for": {"right": "No. triangle, square repeats, then square, square breaks it.", "mistake": "Circles Yes: looks at the start only."}},
+  {"n": 25, "say": "Let's make our own pattern.", "ask": "What is your pattern?", "look_for": {"right": "Any 2 shapes that repeat, like circle, square, circle, square.", "mistake": "Draws shapes with no order."}},
+  {"n": 26, "say": "Now try this one on your own.", "ask": "What part comes again and again?", "look_for": {"right": "square, triangle", "mistake": "Picks square, square."}}
  ]}

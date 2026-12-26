@@ -287,37 +287,22 @@
   "fill": ["70°", "60°"]
  },
  "youdo-6": {
-  "goal": "We find: b first, then c.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "b is on a straight line with 115°. The 2 angles make 180°.",
-   "Take 115 away from 180 to find b. Write b in the triangle.",
-   "The 3 angles of the triangle make 180°. Take 90 and b away from 180 to find c.",
-   "So b = 180 − 115 = 65° and c = 180 − 90 − 65 = 25°."
+   "b and 120° are on a straight line.",
+   "180 − 120 = 60, so b = 60°.",
+   "a + c = 180 − 60 = 120. Pick a = 50°.",
+   "So c = 120 − 50 = 70°."
   ],
-  "why": "A straight line is 180°. The 3 angles of a triangle make 180° too.",
+  "why": "A straight line and a triangle both make 180°.",
   "say": [
-   "b is on the straight line.",
-   "180 minus 115 is 65.",
-   "180 minus 155 is 25."
+   "Find b first.",
+   "Use the straight line.",
+   "a = 50° b",
+   "= 60° c = 70°"
   ],
-  "answer": "b = 65° (straight line) and c = 25° (triangle).",
-  "pic": {
-   "fp": "q95rkt",
-   "make": [
-    ["Put a protractor on the straight line. Turn from 0° to 115°.", {"k": "angle", "parts": [[115, "115°", "o"]], "turn": 180, "prot": true}],
-    ["Keep turning to the end of the line, 180°. This last part is b. Count on from 115.", {"k": "angle", "parts": [[115, "115°", "o"], [65, "b", "g"]], "turn": 180, "prot": true}],
-    ["Cut out a paper triangle like this. Its corners are 90°, b and c.", {"k": "own", "marks": [["path", "M26,497.8 L78.0,497.8 A52,52 0 0 0 26.0,445.8 Z", "o"], ["path", "M246,497.8 L224.0,450.7 A52,52 0 0 0 194.0,497.8 Z", "g"], ["path", "M26,26 L26.0,78.0 A52,52 0 0 0 48.0,73.1 Z", "p"]]}],
-    ["Tear off the corners. Put 90° and b on a straight edge. Corner c fills the gap.", {"k": "angle", "parts": [[90, "90°", "o"], [65, "b", "g"], [25, "c = ?", "p"]], "turn": 180}]
-   ],
-   "see": [
-    ["Look at b. It sits on a straight line next to 115°.", {"k": "own", "marks": [["path", "M246,497.8 L306.0,497.8 A60,60 0 0 0 220.6,443.4 Z", "o"], ["path", "M246,497.8 L224.0,450.7 A52,52 0 0 0 194.0,497.8 Z", "g"]]}],
-    ["Draw a bar for the straight line: 180°. One part is 115°. The other part is b.", [{"k": "own", "marks": [["path", "M246,497.8 L306.0,497.8 A60,60 0 0 0 220.6,443.4 Z", "o"], ["path", "M246,497.8 L224.0,450.7 A52,52 0 0 0 194.0,497.8 Z", "g"]], "h": 194}, {"k": "bar", "rows": [{"parts": [[115, "115°", "o"], [65, "b = ?", "g"]], "top": "180° (straight line)"}]}]],
-    ["Now look inside the triangle. The angles are 90° (the square corner), b and c.", {"k": "own", "marks": [["path", "M26,497.8 L78.0,497.8 A52,52 0 0 0 26.0,445.8 Z", "o"], ["path", "M246,497.8 L224.0,450.7 A52,52 0 0 0 194.0,497.8 Z", "g"], ["path", "M26,26 L26.0,78.0 A52,52 0 0 0 48.0,73.1 Z", "p"]]}],
-    ["Draw a bar for the triangle: 180° too. The parts are 90°, b and c.", [{"k": "own", "marks": [["path", "M26,497.8 L78.0,497.8 A52,52 0 0 0 26.0,445.8 Z", "o"], ["path", "M246,497.8 L224.0,450.7 A52,52 0 0 0 194.0,497.8 Z", "g"], ["path", "M26,26 L26.0,78.0 A52,52 0 0 0 48.0,73.1 Z", "p"]], "h": 194}, {"k": "bar", "rows": [{"parts": [[90, "90°", "o"], [65, "b", "g"], [25, "c = ?", "p"]], "top": "180° (triangle)"}]}]],
-    ["So find b first. Then take both known angles away from 180 to find c.", [{"k": "own", "marks": [["path", "M246,497.8 L306.0,497.8 A60,60 0 0 0 220.6,443.4 Z", "o"], ["path", "M246,497.8 L224.0,450.7 A52,52 0 0 0 194.0,497.8 Z", "g"], ["path", "M26,497.8 L78.0,497.8 A52,52 0 0 0 26.0,445.8 Z", "o"], ["path", "M26,26 L26.0,78.0 A52,52 0 0 0 48.0,73.1 Z", "p"]], "h": 194}, {"k": "bar", "rows": [{"parts": [[115, "115°", "o"], [65, "b = ?", "g"]], "top": "180° (straight line)"}, {"parts": [[90, "90°", "o"], [65, "b", "g"], [25, "c = ?", "p"]], "top": "180° (triangle)"}]}]]
-   ]
-  },
-  "fill": ["65°", "25°"]
+  "answer": "A = 50° b = 60° c = 70° · a = 90° b = 60° c = 30°. b is always 60°. a and c add to 120°.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["a = ?° b = ?° c = ?°"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["a = ?° b = ?° c = ?°"]}], [{"k": "own"}, {"k": "eq", "rows": ["a = ?° b = 60° c = ?°"]}], [{"k": "own"}, {"k": "eq", "rows": ["a = 50° b = 60° c = ?°"]}], [{"k": "own", "marks": [["t", 358.8393472388333, 38, "a = 50°", "r", 26], ["t", 400, 254, "b = 60°", "r", 26], ["t", 215.5011813226576, 254, "c = 70°", "r", 26]]}, {"k": "eq", "rows": ["a = 50° b = 60° c = 70°", "a = 90° b = 60° c = 30°"]}]]}
  },
  "ido-1": {
   "goal": "We find: a first, then b.",
@@ -633,5 +618,23 @@
     [{"k": "own", "marks": [["path", "M586,407.9 L646.0,407.9 A60,60 0 0 0 543.6,365.5 Z", "o"], ["path", "M586,407.9 L549.2,371.1 A52,52 0 0 0 534.0,407.9 Z", "g"], ["path", "M26,407.9 L78.0,407.9 A52,52 0 0 0 48.0,360.8 Z", "o"], ["path", "M204.1,26 L182.1,73.1 A52,52 0 0 0 240.9,62.8 Z", "p"], ["t", 395, 364, "45°", "b", 24], ["t", 226, 190, "70°", "b", 24]], "h": 170}, {"k": "bar", "rows": [{"parts": [[65, "65°", "o"], [45, "b = 45°", "g"], [70, "c = 70°", "p"]], "top": "180° (triangle)"}]}, {"k": "cards", "items": ["True", "False"]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick a = 70°.",
+   "a and b are on a straight line: 180 − 70 = 110.",
+   "c is across from a. d is across from b.",
+   "So b = 110°, c = 70° and d = 110°."
+  ],
+  "why": "Vertical angles are equal.",
+  "say": [
+   "a and c are vertical angles,",
+   "so they are equal.",
+   "a = 70° b = 110° c",
+   "= 70° d = 110°"
+  ],
+  "answer": "A = 70° b = 110° c = 70° d = 110° · a = 45° b = 135° c = 45° d = 135°. a = c, b = d. a + b = 180°.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["a = 70° b = ?° c = 70° d = ?°"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["a = 70° b = ?° c = 70° d = ?°"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["t", 198.0, 139.99999999999997, "70°", "r", 28], ["t", 320.0, 40.0, "110°", "r", 28], ["t", 442.0, 140.0, "70°", "r", 28], ["t", 320.0, 240.0, "110°", "r", 28]]}, {"k": "eq", "rows": ["a = 70° b = 110° c = 70° d = 110°", "a = 45° b = 135° c = 45° d = 135°"]}]]}
  }
 }

@@ -24,6 +24,7 @@
   "803eaf1f85": "Smaller: count 1 row of each shape first (5 and 4). Then count the rows.",
   "a70e6f865b": "Fewer: compare c and d only first (13 and 12). Then check a and b.",
   "f3f8d8bba5": "Fewer: count A only, then do the first sentence. Then count B.",
-  "c5031a1010": "Smaller: draw 3 squares, then a shape 2 squares greater (5). Then count A and add 2."
+  "c5031a1010": "Smaller: draw 3 squares, then a shape 2 squares greater (5). Then count A and add 2.",
+  "101b3c5bca": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

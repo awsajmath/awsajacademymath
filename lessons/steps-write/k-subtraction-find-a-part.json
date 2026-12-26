@@ -365,35 +365,21 @@
   "box": ["5", "3"]
  },
  "youdo-6": {
-  "goal": "We find: 2 subtractions for the whole 9.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "The whole is 9. It goes first.",
-   "Take away the part 6. The other part is left.",
-   "Then take away the part 3. The other part is left.",
-   "So 9 − 6 = 3 and 9 − 3 = 6."
+   "One part is 4.",
+   "Pick 2 for the other part.",
+   "4 and 2 make 6. The whole is 6.",
+   "So 6 − 2 = 4."
   ],
-  "why": "6 and 3 make 9, so taking away one part leaves the other.",
+  "why": "The same part can be in many wholes.",
   "say": [
-   "One model, 2 subtractions.",
-   "9 − 6 = 3.",
-   "9 − 3 = 6."
+   "Pick a whole. Take away a part.",
+   "Leave 4.",
+   "6 − 2 = 4"
   ],
-  "answer": "9 − 6 = 3 and 9 − 3 = 6.",
-  "pic": {
-   "fp": "1jv35if",
-   "make": [
-    ["Take 6 red and 3 blue counters. That is 9.", {"k": "gk", "p": [["cu", [[6, "r"], [3, "b"]], {"per": 11}]]}],
-    ["Take the 6 red away. How many are left?", {"k": "gk", "p": [["cu", [[6, "e"], [3, "b"]], {"per": 11}], ["eq", "9 − 6 = [?]", 44]]}],
-    ["Put them back. Take the 3 blue away. How many are left?", {"k": "gk", "p": [["cu", [[6, "r"], [3, "e"]], {"per": 11}], ["eq", "9 − 3 = [?]", 44]]}]
-   ],
-   "see": [
-    ["Look at the top circle. The whole is 9.", {"k": "own", "crop": [-6, -4, 174, 162], "marks": [["path", "M44,38 a37,37 0 1,0 74,0 a37,37 0 1,0 -74,0", "b"]]}],
-    ["Take away the part 6. Which part is left?", [{"k": "own", "crop": [-6, -4, 174, 162], "h": 190, "marks": [["x", 14, 92, 48, 48]]}, {"k": "gk", "p": [["eq", "9 − 6 = [?]", 44]]}]],
-    ["Now take away the part 3. Which part is left?", [{"k": "own", "crop": [-6, -4, 174, 162], "h": 190, "marks": [["x", 100, 92, 48, 48]]}, {"k": "gk", "p": [["eq", "9 − 3 = [?]", 44]]}]],
-    ["So write the 2 subtractions. Put the whole first.", [{"k": "own", "crop": [-6, -4, 174, 162], "h": 190}, {"k": "gk", "p": [["eq", "9 − [ ] = [ ]", 44], ["eq", "9 − [ ] = [ ]", 44]]}]]
-   ]
-  },
-  "box": ["6", "3", "3", "6"]
+  "answer": "6 − 2 = 4 · 9 − 5 = 4. 10 − 6, 8 − 4, 7 − 3 and 5 − 1 also work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? − ? = 4"]}]], "write": [{"k": "eq", "rows": ["? − ? = 4"]}, {"k": "eq", "rows": ["? − 2 = 4"]}, {"k": "eq", "rows": ["6 − 2 = 4"]}, {"k": "eq", "rows": ["6 − 2 = 4", "9 − 5 = 4"]}]}
  },
  "youdo-7": {
   "goal": "We decide: Wafa writes 2 − 5 = 3. True or False?",
@@ -479,5 +465,22 @@
   "answer": "5 cars are not blue.",
   "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[2, "2", "b"], [5, "5", "g"]], "top": "7"}]}, {"k": "eq", "rows": ["7 − 2 = 5"]}]],
   "seePics": [{"k": "gk", "p": ["t", "Find how many cars are not blue.", "k", 26]}, {"k": "story", "nums": ["7", "2"], "q": "Find how many cars are not blue."}, {"k": "bar", "rows": [{"parts": [[2, "2", "b"], [5, "?", "o", "d"]], "top": "7"}]}, [{"k": "bar", "rows": [{"parts": [[2, "2", "b"], [5, "?", "o", "d"]], "top": "7"}]}, {"k": "eq", "rows": ["7 − 2 = ?"]}], [{"k": "bar", "rows": [{"parts": [[2, "2", "b"], [5, "?", "o", "d"]], "top": "7"}]}, {"k": "eq", "rows": ["7 − 2 = ?"]}]]
+ },
+ "youdo-9": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "The whole is 7 balloons.",
+   "Color 3 red.",
+   "Count the white ones: 4.",
+   "So 7 − 3 = 4. 4 are not red."
+  ],
+  "why": "The whole take away one part is the other part.",
+  "say": [
+   "The whole is 7.",
+   "Take away the red part.",
+   "7 − 3 = 4"
+  ],
+  "answer": "7 − 3 = 4. The red part and the other part make 7.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["7 − ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["7 − ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["7 − 3 = ?"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M45.71 92C-0.49 71 1.61 8 45.71 8C89.81 8 91.91 71 45.71 92z", "r"], ["paint", "M137.14 92C90.94 71 93.04 8 137.14 8C181.24 8 183.34 71 137.14 92z", "r"], ["paint", "M228.57 92C182.37 71 184.47 8 228.57 8C272.67 8 274.77 71 228.57 92z", "r"]]}, {"k": "eq", "rows": ["7 − 3 = 4"]}]]}
  }
 }

@@ -28,6 +28,8 @@
   "722d9d2cfc": "Taking tens / can go *past a hundred*. / The hundreds change. | 320, 310, 300, / 290, 280, [270]. / 330 − 60 = [270].",
   "df26d5ae63": "70 is *7 tens*, / not 7 ones. | 648 − 40 = [608]. / [608] − 30 = [578]. / Yousef is wrong. I circle [No].",
   "1c1dd2c1f1": "I *split* 70 / into 40 and 30. / The ones stay 7. | 247 − 40 = [207]. / [207] − 30 = [177].",
-  "68d2ed8cb5": "I jump back *in tens*. / The 8 ones stay. | 528 − 20 = [508]. / 508 − 40 = [468]."
+  "68d2ed8cb5": "I jump back *in tens*. / The 8 ones stay. | 528 − 20 = [508]. / 508 − 40 = [468].",
+  "09ea242f87": "Jump back to 400 first. | 430 − [40] = [390]",
+  "bf674a10a9": "The 2 jumps make 80. | 250 − [50] − [30] = 170"
  }
 }

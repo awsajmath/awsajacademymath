@@ -23,6 +23,8 @@
   "74c4ddf5e5": "Each sector starts / where the *last one ends*. | 120 + 90 + 80 + [70] / = [360] degrees.",
   "275ca230d6": "The whole pie chart / is *360 degrees*. | 100 + 50 + 30 + 170 / = [350] degrees. / [10] degrees are missing.",
   "63ae0c4c79": "360 ÷ 36 = [10]. / 1 child is [10 degrees]. | Swimming [90], running [80], / basketball [70] degrees.",
-  "7f6a6d9409": "360 ÷ 8 = 45. / 1 part is *45 degrees*. | Running [180], swimming [45], / cycling [90], rowing [45] degrees."
+  "7f6a6d9409": "360 ÷ 8 = 45. / 1 part is *45 degrees*. | Running [180], swimming [45], / cycling [90], rowing [45] degrees.",
+  "54dcd42b11": "360° ÷ 36 / = 10° for each child. | football: [20] children, [200]° swimming: / [10] children, [100]° running: [6] children, [60]°",
+  "846b2faf93": "The full circle is 360°. | 90° + [120]° + [100]° + [50]° / = 360°"
  }
 }

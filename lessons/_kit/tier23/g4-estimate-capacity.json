@@ -24,6 +24,8 @@
   "0f42d32e59": "Fewer: do sentence 3 only (1,000 mL = 1 L). Then sentence 1.",
   "2039f8dd54": "Fewer: order spoon and bucket only. Then put the cup between.",
   "9fe1312067": "Prerequisite first: half full with 200 mL, so full is 2 × 200. Then ask, is Jaber right?",
-  "ce0f3568a6": "Smaller: half full with 2,000 mL first (4,000 mL). Then a quarter full."
+  "ce0f3568a6": "Smaller: half full with 2,000 mL first (4,000 mL). Then a quarter full.",
+  "18bd01a2ae": "Give the first number. The student finds the rest, then tries a different first number.",
+  "3a441fe58e": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

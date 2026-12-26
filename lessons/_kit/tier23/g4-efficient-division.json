@@ -25,6 +25,7 @@
   "4fb0216dc3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "0a12649120": "Give the first step: 342 ÷ 2 = 171 is written. Student does 171 ÷ 3.",
   "615afe34d0": "Fewer: do 180 ÷ 3 only. Say 18 tens ÷ 3 = 6 tens.",
-  "e9afcbcb7d": "Fewer: test 2, 3 and 5 only. Ask, is 2,436 even? Does it end in 0 or 5?"
+  "e9afcbcb7d": "Fewer: test 2, 3 and 5 only. Ask, is 2,436 even? Does it end in 0 or 5?",
+  "abee58a300": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

@@ -27,6 +27,8 @@
   "130f4aa78a": "Fewer: check 2 cards only, 1 day = 24 hours and 1 day = 60 hours.",
   "54957f77b5": "Give the fact: 1 day = 24 hours. Student adds 24 + 24, then says yes or no.",
   "aed0820a70": "Choice of 2: show 7 a.m. and 7 p.m. on the day line. Ask, can we tell which?",
-  "e36a8831c6": "Give the first step: 2 days = 48 hours is written. Student adds 24."
+  "e36a8831c6": "Give the first step: 2 days = 48 hours is written. Student adds 24.",
+  "e3e7ad593b": "Give the first number. The student finds the rest, then tries a different first number.",
+  "fc8c74cc4a": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

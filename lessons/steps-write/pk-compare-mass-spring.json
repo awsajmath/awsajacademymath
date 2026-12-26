@@ -422,5 +422,22 @@
    ]
   },
   "note": "Any heavier thing is right, such as a book, a bag or a brick."
+ },
+ "youdo-4": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Look at the balance. The left side is low.",
+   "Draw a heavy object there: a brick.",
+   "Draw a lighter object on the high side: a leaf.",
+   "So the brick is heavier than the leaf."
+  ],
+  "why": "The heavier object makes its side go down.",
+  "say": [
+   "The heavier object goes",
+   "on the low side.",
+   "The brick is heavier than the leaf."
+  ],
+  "answer": "The brick is heavier than the leaf. A book and a key also work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M55 130h150v68h-150z", "o"], ["paint", "M55 164L205 164", "o"], ["paint", "M130 130L130 164", "o"], ["paint", "M92.5 164L92.5 198", "o"], ["paint", "M167.5 164L167.5 198", "o"], ["paint", "M440 104Q470 44 560 66Q540 128 440 104z", "g"], ["paint", "M424 110L520 80", "g"]]}]}
  }
 }

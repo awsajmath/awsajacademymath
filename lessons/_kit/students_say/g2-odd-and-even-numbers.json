@@ -25,6 +25,8 @@
   "ea0a7fb0f7": "2 equal lines / is *2 equal groups*. | [5] in each line. / 10 = [5] + [5].",
   "2d3c9e3a6b": "12, 13, 14 / are between 11 and 15. / *Even*, not 12. | I am [14]. / 14 = [7] + [7].",
   "ba794f8c86": "18 is *even*: / 2 equal parts. | 18 = [9] + [9].",
-  "9667e395f1": "A flat end is *even*. / One row is half. | 18 is [even]. / 18 = [9] + [9]."
+  "9667e395f1": "A flat end is *even*. / One row is half. | 18 is [even]. / 18 = [9] + [9].",
+  "90d0cf1be9": "Draw *pairs* first. / Then draw 1 more dot. | [5] pairs / and 1 left over is [11].",
+  "0bef65c315": "An *even* number has 2 equal parts. | [14] = [7] + [7]"
  }
 }

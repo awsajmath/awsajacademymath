@@ -36,6 +36,8 @@
   "e6ba06e2e6": "Each step must be *+3*. | 40 + 3 = [43]. / So [42] is wrong.",
   "45645dfd32": "Count in *3s*. / Each 3s number / is colored. | 21, 24, [27]. / Yousef misses [27].",
   "fc57b4f7a4": "Count *back* in 3s: / take away 3 each time. | 51, 48, [45], [42], [39], / [36], [33], [30], 27.",
-  "210a35db28": "Each tower is *3 more*. / The last tower / is 3 more. | 3, 6, 9, 12, 15, / [18]."
+  "210a35db28": "Each tower is *3 more*. / The last tower / is 3 more. | 3, 6, 9, 12, 15, / [18].",
+  "bd23666a75": "Put the cards in order. / Look for +3. | [12], [15], [18]",
+  "0e126914e3": "*Count back* in 3s from 30. | Starts with [24] stickers. / Days: [2]"
  }
 }

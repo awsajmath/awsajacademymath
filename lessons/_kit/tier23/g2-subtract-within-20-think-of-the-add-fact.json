@@ -27,6 +27,7 @@
   "4eac4b086f": "Fewer: find 7 + 6 only. Ask, is it 12?",
   "ee41d2385d": "Smaller: 3 + 2 = 5 first. Write 5 − 3 and 5 − 2. Then 14.",
   "333851b3ac": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "cc3762f30c": "Smaller: 6 − 3 first: 3 and what make 6? Then 12 − 5."
+  "cc3762f30c": "Smaller: 6 − 3 first: 3 and what make 6? Then 12 − 5.",
+  "3880a40560": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

@@ -400,36 +400,20 @@
   "box": ["3", "2", "1", "3", "1", "2"]
  },
  "youdo-3": {
-  "goal": "We find: a fact from the cards 6, 9, 3. The whole goes first.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Find the biggest card: 9. That is the whole.",
-   "The parts are 6 and 3.",
-   "Write the whole first, then the parts.",
-   "So 9 = 6 + 3 (or 9 = 3 + 6)."
+   "2 and 3 make 5.",
+   "5 is the whole.",
+   "Write the whole first.",
+   "So 5 = 2 + 3."
   ],
-  "why": "6 and 3 make 9, so 9 is the whole.",
+  "why": "The whole is equal to its 2 parts together.",
   "say": [
-   "The whole is the biggest.",
-   "6 and 3 make 9.",
-   "9 = 6 + 3."
+   "Find 2 parts and their whole.",
+   "5 = 2 + 3"
   ],
-  "answer": "9 = 6 + 3.",
-  "pic": {
-   "fp": "1htzbrn",
-   "make": [
-    ["Lay the cards 6, 9 and 3 on the table.", {"k": "cards", "items": ["6", "9", "3"]}],
-    ["Make a line of counters for each card.", {"k": "gk", "p": [["col", ["cu", [[6, "r"]], {"lab": "6", "per": 11}], ["cu", [[9, "b"]], {"lab": "9", "per": 11}], ["cu", [[3, "y"]], {"lab": "3", "per": 11}]]]}],
-    ["Push 6 and 3 together. Match them with 9.", {"k": "gk", "p": [["cu", [[6, "r"], [3, "y"]], {"per": 11}], ["cu", [[9, "b"]], {"per": 11}]]}]
-   ],
-   "see": [
-    ["Point to each card. Say the number.", {"k": "own"}],
-    ["Find the biggest number: 9. It is the whole.", {"k": "own", "marks": [["ring", 74, 2, 62, 78]]}],
-    ["The other 2 cards are the parts.", {"k": "own", "marks": [["ring", 2, 2, 62, 78], ["ring", 146, 2, 62, 78]]}],
-    ["The whole goes first. Then the parts.", [{"k": "own"}, {"k": "gk", "p": [["eq", "whole = part + part", 34]]}]],
-    ["So write the fact. Put the whole first.", [{"k": "own"}, {"k": "gk", "p": [["eq", "[] = [] + []"]]}]]
-   ]
-  },
-  "box": ["9", "6", "3"]
+  "answer": "5 = 2 + 3 · 8 = 3 + 5. The parts can change places: 5 = 3 + 2.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["5 = 2 + 3", "8 = 3 + 5"]}]]}
  },
  "exit-0": {
   "goal": "We find: 2 facts with the whole first. Parts 6 and 1, whole 7.",
@@ -489,5 +473,22 @@
   ],
   "answer": "4 + 4 = 8 and 8 = 4 + 4.",
   "pic": {"fp": "1fko4yd", "make": [["Put 4 red and 4 yellow counters in 2 rows.", {"k": "gk", "p": [["cu", [[4, "r"]], {"per": 11}], ["cu", [[4, "y"]], {"per": 11}]]}], ["Count on from 4. How many is the whole?", {"k": "gk", "p": [["cu", [[4, "r"]], {"per": 11}], ["cu", [[4, "y"]], {"lab": "?", "per": 11}]]}], ["Turn it around. Is it still 4 and 4?", {"k": "gk", "p": [["cu", [[4, "y"]], {"per": 11}], ["cu", [[4, "r"]], {"per": 11}]]}]], "see": [["Point to 4 red. Point to 4 yellow.", {"k": "own", "marks": [["ring", 2, 2, 220, 52], ["ring", 2, 70, 220, 52]]}], ["The parts are 4 and 4. Find the whole.", [{"k": "own", "marks": [["ring", 2, 2, 220, 52], ["ring", 2, 70, 220, 52]], "h": 150}, {"k": "gk", "p": [["pw", "?", ["4", "4"]]]}]], ["Switch the parts: 4 and 4 again.", [{"k": "own", "marks": [["ring", 2, 2, 220, 52], ["ring", 2, 70, 220, 52]], "h": 130}, {"k": "gk", "p": [["row", ["pw", "?", ["4", "4"]], ["pw", "?", ["4", "4"]], {"gap": 40}]]}]], ["So write the whole in both facts.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "4 + 4 = [?]"], ["eq", "[?] = 4 + 4"]]}]]]}
+ },
+ "youdo-5": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick 5 for one part.",
+   "5 and 4 make 9.",
+   "Write 5 + 4 = 9.",
+   "So 4 + 5 = 9 too."
+  ],
+  "why": "The parts can change places. The whole is the same.",
+  "say": [
+   "Pick 2 parts that make 9.",
+   "Then change the order.",
+   "5 + 4 = 9"
+  ],
+  "answer": "5 + 4 = 9 · 4 + 5 = 9. Fact 2 has the same parts, turned around.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["5 + ? = 9"]}]], "write": [{"k": "eq", "rows": ["5 + ? = 9"]}, {"k": "eq", "rows": ["5 + 4 = 9"]}, {"k": "eq", "rows": ["5 + 4 = 9"]}, {"k": "eq", "rows": ["5 + 4 = 9", "4 + 5 = 9"]}]}
  }
 }

@@ -485,5 +485,38 @@
    "702 − 358 = 344."
   ],
   "answer": "702 − 358 = 344."
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "2 × 7 = 14, so 2 weeks is 14 days.",
+   "Pick some more days, less than 7: 3.",
+   "14 + 3 = 17.",
+   "So 2 weeks and 3 days = 17 days."
+  ],
+  "why": "Each week is 7 days.",
+  "say": [
+   "1 week is 7 days.",
+   "2 weeks and 3 days",
+   "= 17 days"
+  ],
+  "answer": "2 weeks and 3 days = 17 days · 2 weeks and 4 days = 18 days · 2 weeks and 6 days = 20 days. Any number from 15 to 20 days.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 weeks and ? days = ? days"]}]], "write": [{"k": "eq", "rows": ["2 weeks and ? days = ? days"]}, {"k": "eq", "rows": ["2 weeks and 3 days = ? days"]}, {"k": "eq", "rows": ["2 weeks and 3 days = 17 days"]}, {"k": "eq", "rows": ["2 weeks and 3 days = 17 days", "2 weeks and 4 days = 18 days", "2 weeks and 6 days = 20 days"]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "120 ÷ 2 = 60.",
+   "I need a unit with 60 smaller units in it.",
+   "1 hour is 60 minutes.",
+   "So 2 hours = 120 minutes."
+  ],
+  "why": "1 hour is 60 minutes, and 1 minute is 60 seconds.",
+  "say": [
+   "2 × 60 = 120.",
+   "2 hours = 120 minutes"
+  ],
+  "answer": "2 hours = 120 minutes · 2 minutes = 120 seconds. These are the only 2 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 ? = 120 ?"]}]], "write": [{"k": "eq", "rows": ["2 ? = 120 ?"]}, {"k": "eq", "rows": ["2 ? = 120 ?"]}, {"k": "eq", "rows": ["2 ? = 120 minutes"]}, {"k": "eq", "rows": ["2 hours = 120 minutes", "2 minutes = 120 seconds"]}]}
  }
 }

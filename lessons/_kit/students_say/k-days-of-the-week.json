@@ -27,6 +27,8 @@
   "f9ab2ae592": "The week / *starts again*. | After Saturday / comes [Sunday].",
   "82da9fb568": "I count *each day* / once. | There are [7] days / in a week.",
   "f71132e97a": "The week / *starts again*. | Before Sunday / comes [Saturday]. / Badr is [not right].",
-  "b93e4de066": "*Yesterday* is / 1 day back. | Today is Monday. / Yesterday was [Sunday]."
+  "b93e4de066": "*Yesterday* is / 1 day back. | Today is Monday. / Yesterday was [Sunday].",
+  "c1719ea319": "Pick 1 day. / Say the days in order. | Before: [Monday] · My day: [Tuesday] · After: [Wednesday]",
+  "98afa2d111": "The blue days are school days. / Circle 2 together. | Monday and Tuesday are [right]."
  }
 }

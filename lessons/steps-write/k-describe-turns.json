@@ -429,5 +429,39 @@
    "Right turns to down."
   ],
   "answer": "An arrow pointing down."
+ },
+ "youdo-9": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick a half turn.",
+   "Start: the arrow points up.",
+   "Turn it halfway around.",
+   "So the end arrow points down."
+  ],
+  "why": "The turn tells us where the arrow points at the end.",
+  "say": [
+   "Pick 1 turn. Turn your arrow.",
+   "Draw the end.",
+   "The end arrow points down."
+  ],
+  "answer": "The end arrow points down. Quarter: right or left. Half: down. Full: up.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M440 176L476 134H452V58H428V134H404z", "r"], ["ring", 254, 208, 152, 48, "r"]]}]}
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Make a half turn. I look back.",
+   "Make a half turn again.",
+   "I look to the front again.",
+   "So 2 half turns make a full turn."
+  ],
+  "why": "After a full turn, we are back at the start.",
+  "say": [
+   "Stand up.",
+   "Turn 2 times the same way.",
+   "half turn, then half turn"
+  ],
+  "answer": "Half turn, then half turn · quarter turn, then three-quarter turn. Three-quarter, then quarter is right too. Turn the same way.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["half turn, then half turn"]}]], "write": [{"k": "eq", "rows": ["half turn, then half turn"]}, {"k": "eq", "rows": ["half turn, then half turn"]}, {"k": "eq", "rows": ["half turn, then half turn"]}, {"k": "eq", "rows": ["half turn, then half turn", "quarter turn, then three-quarter turn"]}]}
  }
 }

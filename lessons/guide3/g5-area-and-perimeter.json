@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "Multiply for area and add for perimeter.",
-   "ask": "What is the area of the classroom?",
+   "say": "Count squares for area. Count sides for perimeter.",
+   "ask": "How can you break 10 into 2 rectangles?",
    "look_for": {
-    "right": "Area: 9 × 8 = 72 square feet. Perimeter: 9 + 8 + 9 + 8 = 34 feet.",
-    "mistake": "Writes 34 square feet for the area: adds the sides instead of multiplying."
+    "right": "Shape 1: perimeter = 14 · Shape 2: perimeter = 16. L shapes in a 3 by 4 rectangle have perimeter 14.",
+    "mistake": "Counts the squares inside for the perimeter."
    }
   },
   {

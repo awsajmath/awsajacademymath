@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Find the water in the 3 glasses, then take it from 1,000 mL.",
-   "ask": "How much water is left in the bottle?",
+   "say": "1 L is 1,000 mL.",
+   "ask": "How many cups of 500 mL make 1,000 mL?",
    "look_for": {
-    "right": "600 mL in the glasses; 400 mL left",
-    "mistake": "Writes 600 mL as the answer: stops before taking it from 1,000 mL."
+    "right": "4 cups of 250 mL = 1 L · 5 cups of 200 mL = 1 L · 2 cups of 500 mL = 1 L. Also 10 cups of 100 mL.",
+    "mistake": "Uses 1 L = 100 mL."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 600 mL · 2: 600 mL; 1,000 mL · 3: d) 10 L · 4: 1,000 mL = 1 L · 5: 600 mL; 400 mL",
+    "right": "1: 600 mL · 2: 600 mL; 1,000 mL · 3: d) 10 L · 4: 1,000 mL = 1 L · 5: 4 cups of 250 mL = 1 L · 5 cups of 200 mL = 1 L · 2 cups of 500 mL = 1 L. Also 10 cups of 100 mL.",
     "mistake": "Writes 300 mL for problem 1: gives the volume, not the capacity."
    }
   },
@@ -197,6 +197,15 @@
    "look_for": {
     "right": "200 mL is the volume. The capacity is about 400 mL.",
     "mistake": "Agrees with Jaber: mixes up volume and capacity."
+   }
+  },
+  {
+   "n": 23,
+   "say": "The capacity is 2 times the volume inside.",
+   "ask": "If 300 mL is half, how much is full?",
+   "look_for": {
+    "right": "Inside: 300 mL capacity: 600 mL · inside: 250 mL capacity: 500 mL · inside: 400 mL capacity: 800 mL. The volume inside is between 200 mL and 500 mL.",
+    "mistake": "Writes the same number for inside and capacity."
    }
   }
  ]

@@ -257,23 +257,22 @@
   "keep": [1, 2, 3, 4, 5, [{"k": "grid", "x": [-6, 6], "y": [-1, 6], "mirror": "x=0", "polys": [{"p": [[2, 1], [5, 1], [5, 4], [2, 4]], "c": "b"}, {"p": [[-2, 1], [-5, 1], [-5, 4], [-2, 4]], "c": "g"}], "pts": [[-2, 1, "", "g"], [-5, 1, "", "g"], [-5, 4, "", "g"], [-2, 4, "", "g"]]}, {"k": "gk", "p": [["eq", "{g:(−2, 1)  (−5, 1)  (−5, 4)  (−2, 4)}", 30]]}]]
  },
  "youdo-7": {
-  "goal": "We find: the rectangle's last vertices after 2 reflections.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Plot the rectangle on a grid. First, the y-axis is the mirror line.",
-   "Count from each vertex across to the y-axis. Count the same number on the other side.",
-   "Join the new vertices: (−1, 2), (−4, 2), (−4, 5), (−1, 5).",
-   "Now the x-axis is the mirror line. Count from each new vertex to the x-axis. Count the same number on the other side.",
-   "Join the last vertices. Read each one: x first, then y.",
-   "So the last vertices are (−1, −2), (−4, −2), (−4, −5) and (−1, −5)."
+   "The left half must land on the right half.",
+   "So the y-axis goes through the middle.",
+   "Go 3 squares left and 3 squares right.",
+   "So (−3, 1), (3, 1), (3, 4) and (−3, 4) work."
   ],
-  "why": "Each vertex and its reflection are the same distance from the mirror line, on opposite sides.",
+  "why": "The left and right sides are the same distance from the y-axis.",
   "say": [
-   "First the y-axis.",
-   "Then the x-axis.",
-   "I read x first, then y."
+   "The y-axis",
+   "must go through the middle.",
+   "(−3, 1), (3, 1),",
+   "(3, 4), (−3, 4)"
   ],
-  "answer": "After the y-axis: (−1, 2), (−4, 2), (−4, 5), (−1, 5). After the x-axis: (−1, −2), (−4, −2), (−4, −5), (−1, −5).",
-  "keep": [1, 4, [{"k": "grid", "x": [-7, 7], "y": [-6, 6], "mirror": "x=0", "polys": [{"p": [[1, 2], [4, 2], [4, 5], [1, 5]], "c": "b"}, {"p": [[-1, 2], [-4, 2], [-4, 5], [-1, 5]], "c": "r"}], "pts": [[-1, 2, "", "r"], [-4, 2, "", "r"], [-4, 5, "", "r"], [-1, 5, "", "r"]]}, {"k": "gk", "p": [["t", "(−1, 2), (−4, 2), (−4, 5), (−1, 5)", "r", 26]]}], {"k": "grid", "x": [-7, 7], "y": [-6, 6], "mirror": "y=0", "polys": [{"p": [[1, 2], [4, 2], [4, 5], [1, 5]], "c": "b"}, {"p": [[-1, 2], [-4, 2], [-4, 5], [-1, 5]], "c": "r"}], "pts": []}, {"k": "grid", "x": [-7, 7], "y": [-6, 6], "mirror": "y=0", "polys": [{"p": [[1, 2], [4, 2], [4, 5], [1, 5]], "c": "b"}, {"p": [[-1, 2], [-4, 2], [-4, 5], [-1, 5]], "c": "r"}, {"p": [[-1, -2], [-4, -2], [-4, -5], [-1, -5]], "c": "g"}], "pts": [[-1, -2, "", "g"], [-4, -2, "", "g"], [-4, -5, "", "g"], [-1, -5, "", "g"]]}, [{"k": "grid", "x": [-7, 7], "y": [-6, 6], "mirror": "y=0", "polys": [{"p": [[1, 2], [4, 2], [4, 5], [1, 5]], "c": "b"}, {"p": [[-1, 2], [-4, 2], [-4, 5], [-1, 5]], "c": "r"}, {"p": [[-1, -2], [-4, -2], [-4, -5], [-1, -5]], "c": "g"}], "pts": [[-1, -2, "", "g"], [-4, -2, "", "g"], [-4, -5, "", "g"], [-1, -5, "", "g"]]}, {"k": "gk", "p": [["t", "(−1, −2), (−4, −2), (−4, −5), (−1, −5)", "g", 26]]}]]
+  "answer": "(−3, 1), (3, 1), (3, 4), (−3, 4). Check: x is the same number, with − on the left side.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["(?, ?), (?, ?), (?, ?), (?, ?)"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["(?, ?), (?, ?), (?, ?), (?, ?)"]}], [{"k": "own"}, {"k": "eq", "rows": ["(?, ?), (?, ?), (?, ?), (?, ?)"]}], [{"k": "own"}, {"k": "eq", "rows": ["(?, ?), (3, ?), (3, ?), (?, ?)"]}], [{"k": "own", "marks": [["path", "M212 174L428 174L428 66L212 66z", "r"], ["t", 307.0, 174, "1", "k", 21], ["t", 307.0, 66, "4", "k", 21], ["dot", 212.0, 174, "r"], ["dot", 428.0, 174, "r"], ["dot", 428.0, 66, "r"], ["dot", 212.0, 66, "r"]]}, {"k": "eq", "rows": ["(−3, 1), (3, 1), (3, 4), (−3, 4)"]}]]}
  },
  "exit-1": {
   "goal": "We find: the point after the reflection.",
@@ -527,5 +526,22 @@
    ]
   },
   "fill": ["−2", "1"]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "The 2 points are 8 squares apart.",
+   "The y-axis is in the middle. Each point is 4 squares from it.",
+   "Pick (4, 2). Only x changes sign.",
+   "So (4, 2) goes to (−4, 2)."
+  ],
+  "why": "The 2 points are the same distance from the y-axis.",
+  "say": [
+   "Both points are the same distance",
+   "from the y-axis.",
+   "(4, 2) → (−4, 2)"
+  ],
+  "answer": "(4, 2) → (−4, 2) · (−4, 5) → (4, 5) · (4, −3) → (−4, −3). x must be 4 or −4. y can be any number.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["(?, 2) → (?, 2)"]}]], "write": [{"k": "eq", "rows": ["(?, 2) → (?, 2)"]}, {"k": "eq", "rows": ["(4, 2) → (?, 2)"]}, {"k": "eq", "rows": ["(4, 2) → (?, 2)"]}, {"k": "eq", "rows": ["(4, 2) → (−4, 2)", "(−4, 5) → (4, 5)", "(4, −3) → (−4, −3)"]}]}
  }
 }

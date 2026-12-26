@@ -29,6 +29,7 @@
   "c41d04b136": "Smaller: pay QR 1 for 75 dh first: count on to 100, change 25 dh. Then pay QR 2.",
   "3e6d590d73": "Smaller: the 7 in 71 first. Then 2,471.",
   "a73eb68fc1": "Smaller: draw 25 first (2 tens, 5 ones). Then add 1 thousand and leave the hundreds empty.",
-  "58ecdaa85d": "First: count only the tens counters: 10, 20, 30 ... 80. Then write the number."
+  "58ecdaa85d": "First: count only the tens counters: 10, 20, 30 ... 80. Then write the number.",
+  "c79fdb5d1d": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

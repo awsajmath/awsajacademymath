@@ -326,36 +326,21 @@
   "fill": ["8"]
  },
  "youdo-6": {
-  "goal": "We find: the total distance in km.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "5 miles ≈ 8 km. 15 miles is 3 times 5 miles.",
-   "15 miles ≈ 8 × 3 = 24 km.",
-   "Add day 2: 24 + 32.",
-   "So Ali cycles about 56 km in total."
+   "5 miles are about 8 km.",
+   "40 is 8 × 5, so 40 km are about 5 × 5 = 25 miles.",
+   "Break 25 into 2 parts: 10 and 15.",
+   "So he could cycle 10 miles, then 15 miles."
   ],
-  "why": "15 miles ≈ 24 km, and 24 + 32 = 56.",
+  "why": "The 2 days together must be the same distance as 40 km.",
   "say": [
-   "15 miles ≈ 24 km.",
-   "Add 32 km.",
-   "About 56 km."
+   "First change 40 km to miles:",
+   "about 25 miles.",
+   "10 miles + 15 miles ≈ 40 km"
   ],
-  "answer": "15 miles ≈ 24 km. Ali cycles about 56 km in total.",
-  "pic": {
-   "fp": "x218y2",
-   "make": [
-    ["Take a strip. One side says 5 miles. The other side says 8 km.", {"k": "cards", "items": [["5 miles", "one side"], ["8 km", "other side"]]}],
-    ["Day 1 is 15 miles. Put 3 strips: 5, 10, 15 miles. Turn them over to read the km.", {"k": "bar", "rows": [{"lab": "miles", "n": [3, 8, "5 miles", "o"]}, {"lab": "km", "n": [3, 8, "8 km", "g"]}]}],
-    ["Day 2 is 32 km. Put 4 more strips of 8 km. Count all the km.", {"k": "bar", "rows": [{"top": "?", "parts": [[8, "8 km", "g"], [8, "8 km", "g"], [8, "8 km", "g"], [8, "8 km", "p"], [8, "8 km", "p"], [8, "8 km", "p"], [8, "8 km", "p"]], "under": [[0, 2, "Monday"], [3, 6, "Tuesday"]]}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 15 miles and 32 km.", {"k": "story", "nums": ["15 miles", "32 km"], "q": "What is the total in km?"}],
-    ["The units are different. Change miles to km. Every 5 miles is about 8 km.", {"k": "dline", "top": ["miles", 0, 5, 10, 15], "bot": ["km", 0, 8, "", ""], "jumps": [[0, 1, "+ 5"], [0, 1, "+ 8", "b"]]}],
-    ["15 miles is 3 jumps of 5 miles. 3 × 8 = 24 km.", {"k": "dline", "top": ["miles", 0, 5, 10, 15], "bot": ["km", 0, 8, 16, 24], "jumps": [[0, 1, "+ 5"], [1, 2, "+ 5"], [2, 3, "+ 5"], [0, 1, "+ 8", "b"], [1, 2, "+ 8", "b"], [2, 3, "+ 8", "b"]]}],
-    ["Now both days are in km. Draw Monday and Tuesday in one bar.", {"k": "bar", "rows": [{"top": "?", "parts": [[24, "24 km", "g"], [32, "32 km", "p"]], "under": [[0, 0, "Monday"], [1, 1, "Tuesday"]]}]}],
-    ["So add the 2 parts and write the total.", [{"k": "bar", "rows": [{"parts": [[24, "24 km", "g"], [32, "32 km", "p"]], "under": [[0, 0, "Monday"], [1, 1, "Tuesday"]]}]}, {"k": "eq", "rows": ["24 + 32 = ? km"]}]]
-   ]
-  },
-  "fill": ["56"]
+  "answer": "10 miles + 15 miles ≈ 40 km · 5 miles + 20 miles ≈ 40 km. The 2 numbers add to 25 miles.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? miles + ? miles ≈ 40 km"]}]], "write": [{"k": "eq", "rows": ["? miles + ? miles ≈ 40 km"]}, {"k": "eq", "rows": ["? miles + ? miles ≈ 40 km"]}, {"k": "eq", "rows": ["10 miles + 15 miles ≈ 40 km"]}, {"k": "eq", "rows": ["10 miles + 15 miles ≈ 40 km", "5 miles + 20 miles ≈ 40 km"]}]}
  },
  "youdo-2": {
   "goal": "We decide: which sentence is true.",
@@ -507,5 +492,22 @@
     ["So look at which one covers more. Write <, > or =.", [{"k": "sq100", "n": [46, 60], "names": ["0.46", "0.6"]}, {"k": "eq", "rows": ["0.46 ? 0.6"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Start with 5 miles and 8 km.",
+   "Multiply both by 7.",
+   "5 × 7 = 35 and 8 × 7 = 56.",
+   "So 35 miles are about 56 km."
+  ],
+  "why": "Both numbers grow by the same × number.",
+  "say": [
+   "Multiply 5 miles and 8 km",
+   "by the same number.",
+   "35 miles ≈ 56 km"
+  ],
+  "answer": "35 miles ≈ 56 km · 50 miles ≈ 80 km. The km can be 56, 64, 72, 80, 88 or 96.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? miles ≈ ? km"]}]], "write": [{"k": "eq", "rows": ["? miles ≈ ? km"]}, {"k": "eq", "rows": ["? miles ≈ ? km"]}, {"k": "eq", "rows": ["35 miles ≈ 56 km"]}, {"k": "eq", "rows": ["35 miles ≈ 56 km", "50 miles ≈ 80 km"]}]}
  }
 }

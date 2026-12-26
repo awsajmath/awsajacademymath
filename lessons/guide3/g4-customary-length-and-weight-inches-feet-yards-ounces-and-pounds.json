@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Pounds to ounces: multiply by 16.",
-   "ask": "How many ounces are in 5 pounds?",
+   "say": "1 foot is 12 inches.",
+   "ask": "How many inches is 2 feet?",
    "look_for": {
-    "right": "80 ounces",
-    "mistake": "Writes 21 ounces: adds 5 + 16."
+    "right": "3 feet = 36 inches · 4 feet = 48 inches · 6 feet = 72 inches. Also 5 feet = 60 inches.",
+    "mistake": "Uses 10 inches in 1 foot."
    }
   },
   {
@@ -186,7 +186,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 24 · 2: 6 · 3: 64 · 4: 60, 72, 84 · 5: 96, 112 · 6: 80 ounces",
+    "right": "1: 24 · 2: 6 · 3: 64 · 4: 60, 72, 84 · 5: 96, 112 · 6: 3 feet = 36 inches · 4 feet = 48 inches · 6 feet = 72 inches. Also 5 feet = 60 inches.",
     "mistake": "Adds instead of multiplying: writes 14 for 2 feet."
    }
   },
@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "Two steps: change the feet, then add the inches.",
-   "ask": "How tall is Hamad in inches?",
+   "say": "1 yard is 3 feet.",
+   "ask": "How many feet is 4 yards?",
    "look_for": {
-    "right": "54 inches (4 × 12 = 48, 48 + 6 = 54)",
-    "mistake": "Writes 48: forgets the 6 inches."
+    "right": "4 yards = 5 feet + 7 feet · 4 yards = 3 feet + 9 feet · 4 yards = 6 feet + 6 feet. Check: the 2 pieces add to 12 feet.",
+    "mistake": "Makes the 2 pieces add to 4."
    }
   },
   {

@@ -333,20 +333,22 @@
   "keep": [{"k": "gk", "p": [["bar", [["", [[9, "9 ball", "r"], [7, "7 kite", "b"]]]], {"top": "cost 16"}]]}, {"k": "gk", "p": [["bar", [["", [[16, "cost 16", "g"], [4, "?", "e"]]]], {"top": "QR 20"}], ["t", "? is the change"]]}, {"k": "gk", "p": [["bar", [["", [[16, "cost 16", "g"], [4, "?", "e"]]]], {"top": "QR 20"}], ["eq", "20 − 16 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[16, "cost 16", "g"], [4, "4", "e"]]]], {"top": "QR 20"}], ["eq", "20 − 16 = [4]", 34]]}]
  },
  "youdo-7": {
-  "goal": "We find: how much more the book and the game cost than the cap.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Step 1: the book and the game cost 6 + 12 = 18.",
-   "Step 2: compare with the cap. Find 18 − 9.",
-   "So the book and the game cost QR 9 more. 18 − 9 = 9."
+   "Pick the book and the game.",
+   "Add: 6 + 12 = 18.",
+   "Subtract: 30 − 18 = 12.",
+   "So QR 12 is left."
   ],
-  "why": "The gap between the 2 bars is how much more.",
+  "why": "First find the total cost. Then take it away from the money.",
   "say": [
-   "6 + 12 = 18.",
-   "18 − 9 = 9.",
-   "QR 9 more."
+   "Add first.",
+   "Then take away from 30.",
+   "6 + 12",
+   "= 18 · 30 − 18 = 12"
   ],
-  "answer": "The book and the game cost QR 9 more than the cap.",
-  "keep": [{"k": "gk", "p": [["bar", [["", [[6, "6", "r"], [12, "12", "b"]]]], {"top": "18"}], ["eq", "6 + 12 = 18", 38]]}, {"k": "gk", "p": [["bar", [["book, game", [[6, "6", "r"], [12, "12", "b"]]], ["cap", [[9, "9", "g"], [9, "?", "e"]]]], {"top": "18"}], ["eq", "18 − 9 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["book, game", [[6, "6", "r"], [12, "12", "b"]]], ["cap", [[9, "9", "g"], [9, "9 more", "y"]]]], {"top": "18"}], ["eq", "18 − 9 = {b:9}", 38]]}]
+  "answer": "6 + 12 = 18 · 30 − 18 = 12 · 6 + 9 = 15 · 30 − 15 = 15. You cannot buy the game and the bag. That is QR 32.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? + ? = ? · 30 − ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? + ? = ? · 30 − ? = ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["ring", 8, 4, 144, 246, "r"], ["ring", 328, 4, 144, 246, "r"], ["ring", 16, 12, 128, 230, "b"], ["ring", 168, 4, 144, 246, "b"]]}, {"k": "eq", "rows": ["6 + 12 = 18 · 30 − 18 = 12", "6 + 9 = 15 · 30 − 15 = 15"]}]]}
  },
  "pre-2": {
   "goal": "We find: the other part of QR 10.",
@@ -460,5 +462,21 @@
   "keep": [{"k": "col", "op": "−", "rows": ["73", "46"], "ans": "??", "heads": true}, {"k": "col", "op": "−", "rows": ["73", "46"], "ans": "??", "heads": true, "hi": [0, 1], "ex": {"0": "13", "1": "6"}}, {"k": "col", "op": "−", "rows": ["73", "46"], "ans": "?7", "heads": true, "hi": [0], "ex": {"0": "13", "1": "6"}}, {"k": "col", "op": "−", "rows": ["73", "46"], "ans": "?7", "heads": true, "hi": [1], "ex": {"0": "13", "1": "6"}}, {"k": "col", "op": "−", "rows": ["73", "46"], "ans": "27", "heads": true, "ex": {"0": "13", "1": "6"}}],
   "seePics": [-1, {"k": "col", "op": "−", "rows": ["73", "46"], "ans": "??", "heads": true, "hi": [0], "ex": {"0": "13", "1": "6"}}, {"k": "col", "op": "−", "rows": ["73", "46"], "ans": "?7", "heads": true, "hi": [1], "ex": {"0": "13", "1": "6"}}],
   "makePics": [{"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {"x": [13, 14, 15, 16, 17, 18]}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {"x": [2, 3, 4, 5]}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {}]]}]
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "20 − 5 = 15. Omar spends QR 15.",
+   "Break apart 15: 8 and 7.",
+   "20 − 8 = 12 and 12 − 7 = 5.",
+   "So the toys can cost QR 8 and QR 7."
+  ],
+  "why": "The money spent and the money left make QR 20.",
+  "say": [
+   "First find how much money Omar spends.",
+   "20 − 8 − 7 = 5"
+  ],
+  "answer": "20 − 8 − 7 = 5 · 20 − 12 − 3 = 5. Check: the 2 toys cost QR 15 in all.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["20 − ? − ? = 5"]}]], "write": [{"k": "eq", "rows": ["20 − ? − ? = 5"]}, {"k": "eq", "rows": ["20 − 8 − 7 = 5"]}, {"k": "eq", "rows": ["20 − 8 − 7 = 5"]}, {"k": "eq", "rows": ["20 − 8 − 7 = 5", "20 − 12 − 3 = 5"]}]}
  }
 }

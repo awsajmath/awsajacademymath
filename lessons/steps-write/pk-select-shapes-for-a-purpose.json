@@ -393,29 +393,37 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: the shape for the tent.",
+  "goal": "We find: one that works.",
   "steps": [
-   "The tent needs a shape.",
-   "Count the sides. How many?",
-   "It has 3 sides. What shape is it?",
-   "So it is a triangle. Draw it."
+   "Draw a big square for the house.",
+   "Pick a tall rectangle for the door.",
+   "Pick a circle for the window.",
+   "So each part has a good shape."
   ],
-  "why": "A shape with 3 straight sides is a triangle.",
+  "why": "We pick a shape that is good for the job.",
   "say": [
-   "Count the sides. 1, 2, 3.",
-   "Draw a triangle."
+   "Think: which shape",
+   "is good for a door?",
+   "Each part has a good shape."
   ],
-  "answer": "A triangle is drawn for the tent.",
-  "pic": {
-   "fp": "wue2iu",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-14, -4, 194, 234]},
-    {"k": "own", "crop": [-14, -4, 194, 234], "marks": [["t", 33, 140, "1", "k", 34], ["t", 133, 140, "2", "k", 34], ["t", 83, 198, "?", "k", 34]]},
-    {"k": "own", "crop": [-14, -4, 194, 234], "marks": [["dot", 8, 213, "r"], ["dot", 158, 213, "r"], ["dot", 83, 83, "r"], ["t", 33, 140, "1", "k", 34], ["t", 133, 140, "2", "k", 34], ["t", 83, 198, "3", "k", 34]]},
-    {"k": "own", "crop": [-14, -4, 194, 234], "marks": [["path", "M8 213L158 213L83 83Z", "b"]]}
-   ]
-  }
+  "answer": "Each part has a good shape. A square window also works.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M390 90L390 230L250 230L250 90z", "y"], ["paint", "M232 90L320 14L408 90z", "r"], ["paint", "M268 144h44v86h-44z", "o"], ["paint", "M331 146a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "b"]]}]}
+ },
+ "youdo-4": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 2 blue circles.",
+   "Draw 1 blue triangle.",
+   "The triangle is not a circle.",
+   "So the triangle does not belong."
+  ],
+  "why": "A shape can be different in shape, size or color.",
+  "say": [
+   "Make 2 go together.",
+   "Make 1 different.",
+   "The triangle does not belong."
+  ],
+  "answer": "The triangle does not belong. A different size or color also works.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M133 125a52 52 0 1 0 104 0a52 52 0 1 0 -104 0z", "b"], ["paint", "M268 125a52 52 0 1 0 104 0a52 52 0 1 0 -104 0z", "b"], ["paint", "M456 77.65L510 171.18L402 171.18z", "b"]]}]}
  }
 }

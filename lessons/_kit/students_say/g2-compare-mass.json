@@ -27,6 +27,8 @@
   "73b9b67b12": "The kilograms are *the same*, / so I compare the grams. | 400 g [<] 900 g. / 2 kg 400 g [<] / 2 kg 900 g.",
   "f1057fbaa9": "Look at the *unit* first. / 1 kg is 1,000 g. | Kilograms are [heavier] / than grams. / 50 kg is [heavier] than 750 g.",
   "2c9879c8f8": "Look at the *unit* first. / 1 kg is 1,000 g. | 1,000 g > 800 g. / Hamad's idea is [false].",
-  "830933bb2f": "Each long mark / is *100 g*. | 100, 200, 300, [400]. / The mass is [400] g."
+  "830933bb2f": "Each long mark / is *100 g*. | 100, 200, 300, [400]. / The mass is [400] g.",
+  "6e593995e7": "500 g is lighter than 3 kg. | 500 [g] > 3 [g]",
+  "3aa3c60e80": "The bag has 2 kg / and more than 400 g. | [2] kg [500] g"
  }
 }

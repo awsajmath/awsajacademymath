@@ -142,29 +142,21 @@
   "answer": "0.35 and 0.86."
  },
  "youdo-4": {
-  "goal": "We find: the greatest and the smallest number with 0, 2 and 5.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Greatest: put the biggest digit, 5, in the ones.",
-   "Then put 2 in the tenths and 0 in the hundredths.",
-   "Smallest: put the smallest digit, 0, in the ones.",
-   "Then put 2 in the tenths and 5 in the hundredths.",
-   "So the greatest number is 5.20. The smallest number is 0.25."
+   "Pick a tenths digit: 1.",
+   "1 + 2 = 3, so the hundredths digit is 3.",
+   "Write tenths first, then hundredths.",
+   "So one number is 3.13."
   ],
-  "why": "The ones place is worth the most, then tenths, then hundredths.",
+  "why": "The first place after the point is tenths.",
   "say": [
-   "Greatest: biggest digit first.",
-   "Smallest: smallest digit first."
+   "Tenths come first after the point.",
+   "Then hundredths.",
+   "3.13"
   ],
-  "answer": "The greatest number is 5.20. The smallest number is 0.25.",
-  "pic": {"fp": "1zfe4d", "make": [["Put cards 0, 2 and 5 on the table. Draw a chart: 1 place before the point, 2 places after it.", [{"k": "cards", "items": ["0", "2", "5"]}, {"k": "pv", "cols": "O . t h", "rows": ["?.??"]}]], ["Try each card in the ones place. Which one makes the biggest number? Which one makes the smallest?", {"k": "pv", "cols": "O . t h", "rows": ["0.??", "2.??", "5.??"], "hl": ["O"]}], ["Try the other 2 cards both ways. Here is 2 in the ones. Which number is more?", {"k": "pv", "cols": "O . t h", "rows": ["2.05", "2.50"], "hl": ["t"]}]], "see": [["Look at the 3 cards. Use each card one time in each number.", {"k": "own", "marks": []}], ["The ones place is worth the most. For the greatest number, find the biggest digit for the ones.", [{"k": "own", "marks": [], "h": 130}, {"k": "pv", "cols": "O . t h", "rows": [["Greatest", "?.??"]], "hl": ["O"]}]], ["Next is the tenths place. Put the bigger digit that is left there.", [{"k": "own", "marks": [], "h": 130}, {"k": "pv", "cols": "O . t h", "rows": [["Greatest", "?.??"]], "hl": ["t"]}]], ["For the smallest number, start with the smallest digit in the ones. Then use the next smallest.", [{"k": "own", "marks": [], "h": 130}, {"k": "pv", "cols": "O . t h", "rows": [["Greatest", "?.??"], ["Smallest", "?.??"]], "hl": ["O"]}]], ["So write both numbers. Check that you used 0, 2 and 5 in each one.", [{"k": "own", "marks": [], "h": 130}, {"k": "pv", "cols": "O . t h", "rows": [["Greatest", "?.??"], ["Smallest", "?.??"]]}]]]},
-  "fill": [
-   "5",
-   "2",
-   "0",
-   "0",
-   "2",
-   "5"
-  ]
+  "answer": "3.13 · 3.46 · 3.79. 3.02, 3.13, 3.24, 3.35, 3.46, 3.57, 3.68 or 3.79.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3.1?"]}]], "write": [{"k": "eq", "rows": ["3.1?"]}, {"k": "eq", "rows": ["3.13"]}, {"k": "eq", "rows": ["3.13"]}, {"k": "eq", "rows": ["3.13", "3.46", "3.79"]}]}
  },
  "warm-0": {
   "goal": "We find: 8 × 7 = ?",
@@ -540,5 +532,21 @@
    ]
   },
   "fill": ["0", "8"]
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Put 1 counter in the Tenths column.",
+   "Put the other 3 in the Hundredths column.",
+   "1 tenth and 3 hundredths is 0.13.",
+   "So one decimal is 0.13."
+  ],
+  "why": "The column tells what each counter is worth.",
+  "say": [
+   "Each counter in Tenths is worth 0.1.",
+   "0.13"
+  ],
+  "answer": "0.13 · 0.22 · 0.40. Also 0.31 and 0.04. There are 5 decimals.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["0.1?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["0.1?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M290 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M468 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M536 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M502 155a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["x", 185.0, 212, 48, 48], ["x", 259.0, 212, 48, 48], ["x", 333.0, 212, 48, 48], ["x", 407.0, 212, 48, 48]]}, {"k": "eq", "rows": ["0.13", "0.22", "0.40"]}]]}
  }
 }

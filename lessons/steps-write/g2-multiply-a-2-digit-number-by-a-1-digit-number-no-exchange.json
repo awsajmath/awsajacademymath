@@ -291,20 +291,22 @@
   "answer": "33 × 3 = 99. Circle b)."
  },
  "youdo-5": {
-  "goal": "We find: 13 × 3 − 9 = ?",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "3 boxes of 13 pens.",
-   "3 × 3 = 9 and 10 × 3 = 30: 13 × 3 = 39.",
-   "Mr. Ali gives away 9. Take 9 from 39.",
-   "So 39 − 9 = 30. There are 30 pens now."
+   "Try 21 × 3.",
+   "Ones: 3 × 1 = 3.",
+   "Tens: 3 × 20 = 60.",
+   "60 + 3 = 63.",
+   "So 21 × 3 = 63, with no exchange."
   ],
-  "why": "First we find all the pens. Then we take away 9.",
+  "why": "Less than 10 ones do not make a new ten.",
   "say": [
-   "13 × 3 = 39.",
-   "39 − 9 = 30."
+   "Multiply the ones first.",
+   "Stay less than 10.",
+   "21 × 3 = 63"
   ],
-  "answer": "Mr. Ali has 30 pens now.",
-  "keep": [{"k": "gk", "p": [["bar", [["", [[13, "13", "r"], [13, "13", "r"], [13, "13", "r"]]]], {"top": "? pens"}]]}, {"k": "gk", "p": [["bar", [["", [[13, "13", "r"], [13, "13", "r"], [13, "13", "r"]]]], {"top": "39 pens"}], ["eq", "13 × 3 = {b:39}", 38]]}, {"k": "gk", "p": [["bar", [["", [[30, "?", "e"], [9, "gives 9", "o"]]]], {"top": "39 pens"}], ["eq", "39 − 9 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["", [[30, "30", "b"], [9, "gives 9", "o"]]]], {"top": "39 pens"}], ["eq", "39 − 9 = {b:30}", 38]]}]
+  "answer": "21 × 3 = 63 · 12 × 4 = 48 · 34 × 2 = 68. Check: ones and tens both stay less than 10.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?? × 3 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?? × 3 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?1 × 3 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?1 × 3 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?1 × 3 = 63"]}], [{"k": "own"}, {"k": "eq", "rows": ["21 × 3 = 63", "12 × 4 = 48", "34 × 2 = 68"]}]]}
  },
  "pre-1": {
   "goal": "We find: the tens part and the ones part of 24.",
@@ -362,5 +364,21 @@
    ]
   },
   "fill": ["90", "90"]
+ },
+ "youdo-7": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "66 is 6 tens and 6 ones.",
+   "Pick × 2.",
+   "3 tens × 2 = 6 tens, and 3 ones × 2 = 6 ones.",
+   "So 33 × 2 = 66."
+  ],
+  "why": "The tens and the ones are both multiplied.",
+  "say": [
+   "66 is 6 tens and 6 ones.",
+   "33 × 2 = 66"
+  ],
+  "answer": "33 × 2 = 66 · 22 × 3 = 66 · 11 × 6 = 66. 66 × 1 is right too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × ? = 66"]}]], "write": [{"k": "eq", "rows": ["? × ? = 66"]}, {"k": "eq", "rows": ["? × 2 = 66"]}, {"k": "eq", "rows": ["? × 2 = 66"]}, {"k": "eq", "rows": ["33 × 2 = 66", "22 × 3 = 66", "11 × 6 = 66"]}]}
  }
 }

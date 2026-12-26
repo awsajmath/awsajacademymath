@@ -469,5 +469,23 @@
   ],
   "answer": "There are 7 counters in all. 5 and 2 make 7.",
   "pic": {"fp": "1phi65o", "first": true, "see": [], "write": [{"k": "own", "crop": [-46, -8, 400, 246]}, {"k": "own", "crop": [-46, -8, 400, 246], "marks": [["ring", 6, 6, 296, 56], ["t", 328, 34, "5", "k", 30], ["t", 34, 94, "6", "k", 30], ["t", 94, 94, "?", "k", 20]]}, {"k": "own", "crop": [-46, -8, 400, 246], "marks": [["ring", 6, 6, 296, 56], ["t", 328, 34, "5", "k", 30], ["t", 328, 94, "2", "k", 30], ["path", "M130 148h48a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-48a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "b"]]}]}
+ },
+ "youdo-5": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Color 6 dots red and 3 dots blue.",
+   "On the next plate, color 5 dots red.",
+   "Color the other 4 dots blue.",
+   "So 6 and 3 make 9, and 5 and 4 make 9."
+  ],
+  "why": "9 stays the same. The parts change.",
+  "say": [
+   "Use red and blue.",
+   "Color all 9 dots.",
+   "6 and 3 make 9,",
+   "and 5 and 4 make 9."
+  ],
+  "answer": "6 and 3 make 9, and 5 and 4 make 9. 8 and 1, and 7 and 2, also work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M79 74a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "r"], ["paint", "M137 74a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "r"], ["paint", "M195 74a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "r"], ["paint", "M79 132a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "r"], ["paint", "M137 132a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "r"], ["paint", "M195 132a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "r"], ["paint", "M79 190a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "b"], ["paint", "M137 190a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "b"], ["paint", "M195 190a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "b"], ["paint", "M399 74a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "r"], ["paint", "M457 74a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "r"], ["paint", "M515 74a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "r"], ["paint", "M399 132a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "r"], ["paint", "M457 132a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "r"], ["paint", "M515 132a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "b"], ["paint", "M399 190a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "b"], ["paint", "M457 190a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "b"], ["paint", "M515 190a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "b"]]}]}
  }
 }

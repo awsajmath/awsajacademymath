@@ -457,5 +457,22 @@
    "Stop at the arrow."
   ],
   "answer": "Khalid's number is 48."
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Go up in 1s. Put 30 in the third box.",
+   "Count back: 29, 28. Count on: 31.",
+   "Go up in 10s. Before 30 is 20, then 10. After 30 is 40.",
+   "So 30 is on 2 different lines."
+  ],
+  "why": "A number line can go up in 1s or in 10s.",
+  "say": [
+   "Put 30 in a box.",
+   "Then count on and back.",
+   "28, 29, 30, 31"
+  ],
+  "answer": "28, 29, 30, 31 · 10, 20, 30, 40. 20, 30, 40, 50 and 30, 31, 32, 33 also work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, ?, 30, ?"]}]], "write": [{"k": "eq", "rows": ["?, ?, 30, ?"]}, {"k": "eq", "rows": ["28, 29, 30, 31"]}, {"k": "eq", "rows": ["28, 29, 30, 31"]}, {"k": "eq", "rows": ["28, 29, 30, 31", "10, 20, 30, 40"]}]}
  }
 }

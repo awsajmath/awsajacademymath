@@ -29,6 +29,8 @@
   "31be5598d6": "Pair it: read 3,050 and 350. Ask, what is the 3 worth in each?",
   "8b8635a78a": "Smaller: 256 − 100 = 156 first. Then 1,256 − 100.",
   "51755ea8a5": "Give the first step: the digits 3, 2, 1, 5 are written. Student puts the comma after the thousands.",
-  "d7d8859d47": "Fewer: find the value of the 6 only. Then ask: what is the value of the 8?"
+  "d7d8859d47": "Fewer: find the value of the 6 only. Then ask: what is the value of the 8?",
+  "fd1b8fbc88": "Give the first number. The student finds the rest, then tries a different first number.",
+  "e4921a5b1e": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

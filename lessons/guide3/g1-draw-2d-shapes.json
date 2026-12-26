@@ -23,6 +23,6 @@
   {"n": 21, "say": "Put 2 dots close together and 1 dot high up.", "ask": "How many sides does a triangle have?", "look_for": {"right": "any tall, thin triangle. A triangle has 3 sides and 3 vertices.", "mistake": "Draws a short, wide triangle."}},
   {"n": 22, "say": "Count each side as you draw, then make the second one different.", "ask": "How many sides does each hexagon have?", "look_for": {"right": "any two different 6-sided shapes. Each has 6 sides and 6 vertices.", "mistake": "Draws 2 hexagons that are the same."}},
   {"n": 23, "say": "Look at the bottom and count the sides.", "ask": "How many sides does it have?", "look_for": {"right": "No. It has 4 sides, so it is not a triangle.", "mistake": "Agrees with Saad because it looks like a triangle."}},
-  {"n": 24, "say": "Read all three before you start.", "ask": "What goes above the rectangle?", "look_for": {"right": "a rectangle in the middle, a triangle above it and a square below it", "mistake": "Puts the square above and the triangle below."}},
+  {"n": 24, "say": "Put 4 dots. Join them with straight lines.", "ask": "Does your shape look like a rectangle?", "look_for": {"right": "A kite is one answer. Check: 4 straight sides, not all square corners.", "mistake": "Turns a square. It is still a square."}},
   {"n": 25, "say": "Think about what makes 2 rectangles the same.", "ask": "Can you draw the same rectangle twice?", "look_for": {"right": "Yes (true): draw the same rectangle twice.", "mistake": "Says No because each shape must be different."}}
  ]}

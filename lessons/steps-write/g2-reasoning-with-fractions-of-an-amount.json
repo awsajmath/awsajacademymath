@@ -293,22 +293,21 @@
   "keep": [2, 3, 2, {"k": "gk", "p": [["bar", [["", [[6, "icing", "o"], [6, "icing", "o"], [6, "6 plain", "b"]]]], {"top": "18 cakes"}], ["eq", "18 ÷ 3 = {b:6}", 38]]}]
  },
  "youdo-6": {
-  "goal": "We find: how many candies Eman has now.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "1/4 of 24: 24 ÷ 4 = 6. Eman eats 6.",
-   "24 − 6 = 18 are left.",
-   "Draw a new bar for 18 in 3 parts: 18 ÷ 3 = 6 to Mo.",
-   "18 − 6 = 12.",
-   "So Eman has 12 candies now."
+   "20 ÷ 5 = 4, so 1 part is 4 dates.",
+   "Ali eats 2 parts. 3 parts are left.",
+   "3 × 4 = 12.",
+   "So 12 dates are left."
   ],
-  "why": "Eman eats 6 and gives Mo 6: 24 − 6 − 6 = 12.",
+  "why": "The parts left and the parts eaten make the whole.",
   "say": [
-   "She eats 6.",
-   "She gives Mo 6.",
-   "She has 12 now."
+   "First find 1 fifth of 20.",
+   "Ali eats 1/5.",
+   "16 dates are left."
   ],
-  "answer": "Eman has 12 candies now.",
-  "keep": [2, 2, 3, 3, {"k": "gk", "p": [["bar", [["", [[6, "6 eaten", "e"], [6, "6", "r"], [6, "6", "r"], [6, "6", "r"]]]], {"top": "24 candies"}], ["bar", [["", [[6, "6 to Mo", "e"], [6, "6", "b"], [6, "6", "b"]]]], {"top": "the rest: 18"}], ["eq", "18 − 6 = {b:12}", 36]]}]
+  "answer": "Ali eats 1/5. 16 dates are left · Ali eats 2/5. 12 dates are left · Ali eats 4/5. 4 dates are left. 3 fifths leaves 8 dates.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Ali eats 1/5. ? dates are left."]}]], "write": [{"k": "eq", "rows": ["Ali eats 1/5. ? dates are left."]}, {"k": "eq", "rows": ["Ali eats 1/5. ? dates are left."]}, {"k": "eq", "rows": ["Ali eats 1/5. ? dates are left."]}, {"k": "eq", "rows": ["Ali eats 1/5. 16 dates are left.", "Ali eats 2/5. 12 dates are left.", "Ali eats 4/5. 4 dates are left."]}]}
  },
  "exit-0": {
   "goal": "We find: how many cakes are plain.",
@@ -646,5 +645,22 @@
   ],
   "answer": "Each child gets 95 riyals.",
   "pic": {"fp": "19pjiz1", "make": [["Make QR 190: 1 note of 100 and 9 notes of 10.", {"k": "gk", "p": [["mon", ["n100"]], ["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n10", "n10", "n10"]]]}], ["Share the QR 100 first. Exchange it for 2 equal notes. 100 ÷ 2 = ?", {"k": "gk", "p": [["row", ["mon", ["n100"]], ["t", "=", "n", 34], ["mon", [], {"q": 1}], ["mon", [], {"q": 1}], {"gap": 14}], ["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n10", "n10", "n10"]]]}], ["100 ÷ 2 = 50. Give each child QR 50.", {"k": "gk", "p": [["row", ["col", ["t", "child 1", "n", 20], ["mon", ["n50"]]], ["col", ["t", "child 2", "n", 20], ["mon", ["n50"]]], {"gap": 40}], ["t", "still to share", "n", 20], ["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n10", "n10", "n10"]]]}], ["Now the 9 tens. Give each child 4 tens. 1 ten is left.", {"k": "gk", "p": [["row", ["col", ["t", "child 1", "n", 20], ["mon", ["n50"]], ["mon", ["n10", "n10", "n10", "n10"]]], ["col", ["t", "child 2", "n", 20], ["mon", ["n50"]], ["mon", ["n10", "n10", "n10", "n10"]]], {"gap": 40}], ["t", "still to share", "n", 20], ["mon", ["n10"]]]}], ["Exchange the last ten for 2 fives. Share them. How much does each child get?", {"k": "gk", "p": [["row", ["col", ["t", "child 1", "n", 20], ["mon", ["n50"]], ["mon", ["n10", "n10", "n10", "n10"]]], ["col", ["t", "child 2", "n", 20], ["mon", ["n50"]], ["mon", ["n10", "n10", "n10", "n10"]]], {"gap": 40}], ["t", "still to share", "n", 20], ["mon", ["n5", "n5"]]]}]], "see": [["Read the story two times. The bar is 190 riyals. Each part is for 1 child.", {"k": "own", "marks": [["fill", 14, 90, 194, 52, "w"], ["fill", 224, 90, 194, 52, "w"], ["t", 111, 176, "child 1", "n", 24], ["t", 321, 176, "child 2", "n", 24]], "crop": [0, 20, 432, 172]}], ["Split 190 into 100 and 90. First halve the 100. 100 ÷ 2 = ?", [{"k": "own", "marks": [["fill", 14, 90, 194, 52, "w"], ["fill", 224, 90, 194, 52, "w"], ["t", 111, 116, "?", "n", 30], ["t", 321, 116, "?", "n", 30], ["t", 111, 176, "child 1", "n", 24], ["t", 321, 176, "child 2", "n", 24]], "crop": [0, 20, 432, 172], "h": 170}, {"k": "bar", "rows": [{"parts": [[100, "100", "o"], [90, "90", "w"]]}]}]], ["100 ÷ 2 = 50. Write 50 for each child.", [{"k": "own", "marks": [["fill", 14, 90, 194, 52, "w"], ["fill", 224, 90, 194, 52, "w"], ["t", 111, 116, "50", "n", 30], ["t", 321, 116, "50", "n", 30], ["t", 111, 176, "child 1", "n", 24], ["t", 321, 176, "child 2", "n", 24]], "crop": [0, 20, 432, 172], "h": 170}, {"k": "bar", "rows": [{"parts": [[100, "100", "o"], [90, "90", "w"]]}]}]], ["Now halve the 90. 90 ÷ 2 = ?", [{"k": "own", "marks": [["fill", 14, 90, 194, 52, "w"], ["fill", 224, 90, 194, 52, "w"], ["t", 111, 116, "50 + ?", "n", 30], ["t", 321, 116, "50 + ?", "n", 30], ["t", 111, 176, "child 1", "n", 24], ["t", 321, 176, "child 2", "n", 24]], "crop": [0, 20, 432, 172], "h": 170}, {"k": "bar", "rows": [{"parts": [[100, "100", "w"], [90, "90", "g"]]}]}]], ["90 ÷ 2 = 45. Write 45 for each child.", [{"k": "own", "marks": [["fill", 14, 90, 194, 52, "w"], ["fill", 224, 90, 194, 52, "w"], ["t", 111, 116, "50 + 45", "n", 30], ["t", 321, 116, "50 + 45", "n", 30], ["t", 111, 176, "child 1", "n", 24], ["t", 321, 176, "child 2", "n", 24]], "crop": [0, 20, 432, 172], "h": 170}, {"k": "bar", "rows": [{"parts": [[100, "100", "w"], [90, "90", "g"]]}]}]], ["So add the 2 numbers in one part. Write how much each child gets.", {"k": "own", "marks": [["fill", 14, 90, 194, 52, "w"], ["fill", 224, 90, 194, 52, "w"], ["t", 111, 116, "50 + 45", "n", 30], ["t", 321, 116, "50 + 45", "n", 30], ["t", 111, 176, "child 1", "n", 24], ["t", 321, 176, "child 2", "n", 24]], "crop": [0, 20, 432, 172]}]], "write": [[{"k": "own", "marks": [["fill", 14, 90, 194, 52, "w"], ["fill", 224, 90, 194, 52, "w"], ["t", 111, 116, "?", "n", 30], ["t", 321, 116, "?", "n", 30], ["t", 111, 176, "child 1", "n", 24], ["t", 321, 176, "child 2", "n", 24]], "crop": [0, 20, 432, 172], "h": 170}, {"k": "bar", "rows": [{"parts": [[100, "100", "o"], [90, "90", "w"]]}]}], [{"k": "own", "marks": [["fill", 14, 90, 194, 52, "w"], ["fill", 224, 90, 194, 52, "w"], ["t", 111, 116, "50", "n", 30], ["t", 321, 116, "50", "n", 30], ["t", 111, 176, "child 1", "n", 24], ["t", 321, 176, "child 2", "n", 24]], "crop": [0, 20, 432, 172], "h": 170}, {"k": "bar", "rows": [{"parts": [[100, "100", "o"], [90, "90", "w"]]}]}], [{"k": "own", "marks": [["fill", 14, 90, 194, 52, "w"], ["fill", 224, 90, 194, 52, "w"], ["t", 111, 116, "50 + 45", "n", 30], ["t", 321, 116, "50 + 45", "n", 30], ["t", 111, 176, "child 1", "n", 24], ["t", 321, 176, "child 2", "n", 24]], "crop": [0, 20, 432, 172], "h": 170}, {"k": "bar", "rows": [{"parts": [[100, "100", "w"], [90, "90", "g"]]}]}], [{"k": "own", "marks": [["fill", 14, 90, 194, 52, "w"], ["fill", 224, 90, 194, 52, "w"], ["t", 111, 116, "95", "b", 36], ["t", 321, 116, "95", "b", 36], ["t", 111, 176, "child 1", "n", 24], ["t", 321, 176, "child 2", "n", 24]], "crop": [0, 20, 432, 172], "h": 210}, {"k": "gk", "p": [["eq", "50 + 45 = {b:95}", 36]]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick 12 riyals. It makes 3 equal parts.",
+   "12 ÷ 3 = 4, so he spends QR 4.",
+   "2 parts are left: 2 × 4 = 8.",
+   "So he had QR 12 and has QR 8 left."
+  ],
+  "why": "1 third is gone, so 2 thirds are left.",
+  "say": [
+   "Draw a bar with 3 equal parts.",
+   "He had QR 12.",
+   "He has QR 8 left."
+  ],
+  "answer": "He had QR 12. He has QR 8 left · He had QR 30. He has QR 20 left · He had QR 9. He has QR 6 left. Check: the money left is 2 of the 3 equal parts.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["He had QR 12. He has QR ? left."]}]], "write": [{"k": "eq", "rows": ["He had QR 12. He has QR ? left."]}, {"k": "eq", "rows": ["He had QR 12. He has QR ? left."]}, {"k": "eq", "rows": ["He had QR 12. He has QR 8 left."]}, {"k": "eq", "rows": ["He had QR 12. He has QR 8 left.", "He had QR 30. He has QR 20 left.", "He had QR 9. He has QR 6 left."]}]}
  }
 }

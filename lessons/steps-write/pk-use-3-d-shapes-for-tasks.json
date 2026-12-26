@@ -452,5 +452,23 @@
   ],
   "answer": "The sphere does not stack. It rolls away.",
   "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-10, -10, 418, 138]}, {"k": "own", "crop": [-10, -10, 418, 138], "marks": [["path", "M16 34L69 47L69 104L16 91Z", "r"], ["path", "M154 42L224 56L224 90L154 76Z", "r"], ["t", 339, 60, "?", "k", 40]]}, {"k": "own", "crop": [-10, -10, 418, 138], "marks": [["path", "M301 5h76a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "b"]]}]}
+ },
+ "youdo-6": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick the sphere.",
+   "It rolls every way.",
+   "A ball game needs a shape that rolls. Draw it.",
+   "So the sphere is good for a ball game."
+  ],
+  "why": "Curved shapes roll. Flat shapes stack.",
+  "say": [
+   "Will it roll?",
+   "Will it stack?",
+   "The sphere",
+   "is good for a ball game."
+  ],
+  "answer": "The sphere is good for a ball game. Cube: a tower. Cylinder: roll it down a ramp.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 27.0, 7.0, 106.0, 106.0, "r"], ["path", "M230 242.96L211.28 296", "k"], ["path", "M230 242.96L276.8 274.16", "k"], ["path", "M192.56 218L230 199.28L267.44 218", "k"], ["paint", "M215.96 189.92L244.04 189.92L250.28 242.96L209.72 242.96z", "b"], ["paint", "M205.04 164.96a24.96 24.96 0 1 0 49.92 0a24.96 24.96 0 1 0 -49.92 0z", "y"], ["path", "M221.26 162.46h.1", "k"], ["path", "M238.74 162.46h.1", "k"], ["path", "M220.02 174.94Q230 183.68 239.98 174.94", "k"], ["paint", "M290 256a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["path", "M291.4 247.6Q318 233.6 344.6 247.6", "k"], ["arrow", 362, 242, 440, 210, "k"]]}]}
  }
 }

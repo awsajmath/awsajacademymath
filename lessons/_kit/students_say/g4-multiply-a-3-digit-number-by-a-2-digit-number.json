@@ -24,6 +24,8 @@
   "ce58d06a20": "*Area* is / length × width. / Ones, then tens. | 128 × 3 = [384]. / 128 × 70 = [8,960]. / The area is [9,344] square meters.",
   "159925f42b": "20 is *2 tens*. / The answer is tens, / so 0 holds the ones place. | 345 × 2 = [690]. / 345 × 20 = [6,900].",
   "eb41b8dab0": "I multiply by the *ones*. / Then a *placeholder* 0, / and I multiply by the tens. | 214 × 1 = [214]. / 214 × 20 = [4,280]. / [214] + [4,280] = [4,494].",
-  "28fdc4862d": "I multiply by the *ones*. / Then a *placeholder* 0, / and I multiply by the tens. | 214 × 2 = [428]. / 214 × 30 = [6,420]. / [428] + [6,420] = [6,848]."
+  "28fdc4862d": "I multiply by the *ones*. / Then a *placeholder* 0, / and I multiply by the tens. | 214 × 2 = [428]. / 214 × 30 = [6,420]. / [428] + [6,420] = [6,848].",
+  "3a983fa77c": "*Estimate*: 300 × 12 = 3,600. | [310] × 12 = QR [3,720]",
+  "acc7b3ad6e": "Try a digit. / Multiply. / Then compare. | The digits are 0, / 1, 2 and [3]."
  }
 }

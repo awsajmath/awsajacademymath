@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Grams, not kilograms.",
-   "ask": "What is your answer?",
+   "say": "1 pen costs QR 2.50. Then multiply.",
+   "ask": "How much do 2 pens cost?",
    "look_for": {
-    "right": "300 g",
-    "mistake": "Answers without counting or checking."
+    "right": "2 pens cost QR 5 · 6 pens cost QR 15 · 10 pens cost QR 25. Any even number of pens works.",
+    "mistake": "Subtracts 2 pens and QR 2, and gets QR 8."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How much sugar for 3 cakes?",
    "look_for": {
-    "right": "1: QR 15 · 2: 15 liters · 3: QR 75 · 4: 300 g",
+    "right": "1: QR 15 · 2: 15 liters · 3: QR 75 · 4: 2 pens cost QR 5 · 6 pens cost QR 15 · 10 pens cost QR 25. Any even number of pens works.",
     "mistake": "Writes 0.3 g for 4: finds 0.3 kg but does not change it to grams."
    }
   },
@@ -233,6 +233,15 @@
    "look_for": {
     "right": "QR 1.40 at Shop B",
     "mistake": "Choosing Shop A because QR 6 is less."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Find the price of 1 juice at Shop A first.",
+   "ask": "How much is 1 juice at Shop A?",
+   "look_for": {
+    "right": "3 juices for QR 4.50 · 4 juices for QR 6. Check: the riyals are less than double the juices.",
+    "mistake": "Uses a total less than QR 10 but not a cheaper juice."
    }
   }
  ]

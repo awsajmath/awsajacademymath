@@ -27,6 +27,8 @@
   "6c7cb4b5e0": "I count the *counters*, / not the spaces. | There are [9] counters.",
   "b129ccf19c": "I draw *1 for each* number. / I stop at 6. | I drew [6] counters.",
   "94297917b1": "I count the *cars*, / not the spaces. | There are [7] cars. / Noor is [not right].",
-  "78a5ccb9c5": "1 to 5 are done. / I *go on*: 6, 7, 8. | The last number is [8], / so 8 in total."
+  "78a5ccb9c5": "1 to 5 are done. / I *go on*: 6, 7, 8. | The last number is [8], / so 8 in total.",
+  "2c16fec229": "Draw 7 dots. / Then move them to new places. | Both boxes have [7] dots.",
+  "d6e9edc6fe": "Draw 1 dot in a space. / Stop before it is full. | There are [8] dots."
  }
 }

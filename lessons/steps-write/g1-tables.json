@@ -229,23 +229,20 @@
   "pic": {"fp": "lhjyu2", "make": [["Make a cube train for apple: 7 cubes.", {"k": "bar", "rows": [{"lab": "apple", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}]}], ["Make a train for each row. Start at the same line.", {"k": "bar", "rows": [{"lab": "apple", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}, {"lab": "banana", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "orange", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "grapes", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}]}], ["Now find the shortest train. Which one is it?", [{"k": "bar", "rows": [{"lab": "apple", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}, {"lab": "banana", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "orange", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "grapes", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}]}, {"k": "cards", "items": ["apple", "banana", "orange", "grapes"], "w": 4}]]], "see": [["Look at the table. Point to each number. Read it.", {"k": "own", "marks": [["path", "M194 56H350V258H194Z", "o"]]}], ["The number is how many children. 7 children chose apple. Draw the bar.", [{"k": "own", "marks": [["ring", 196, 57, 152, 46]], "h": 170}, {"k": "chart", "as": "bar", "cats": ["apple", "banana", "orange", "grapes"], "vals": [7, 0, 0, 0], "max": 10, "step": 2}]], ["Draw a bar for each row.", [{"k": "own", "marks": [["path", "M194 56H350V258H194Z", "o"]], "h": 170}, {"k": "chart", "as": "bar", "cats": ["apple", "banana", "orange", "grapes"], "vals": [7, 4, 9, 5], "max": 10, "step": 2}]], ["“Least popular” means the smallest number of children. Look for the shortest bar.", [{"k": "own", "h": 170}, {"k": "chart", "as": "bar", "cats": ["apple", "banana", "orange", "grapes"], "vals": [7, 4, 9, 5], "max": 10, "step": 2}]], ["So circle the word under that bar.", [{"k": "chart", "as": "bar", "cats": ["apple", "banana", "orange", "grapes"], "vals": [7, 4, 9, 5], "max": 10, "step": 2}, {"k": "cards", "items": ["apple", "banana", "orange", "grapes"], "w": 4}]]]}
  },
  "youdo-6": {
-  "goal": "We find: how many children there are in all.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Find the Children column: 7, 4, 9 and 5.",
-   "Put all the rows together. Add 2 numbers first: 7 + 4 = 11.",
-   "Add the next number: 11 + 9 = 20.",
-   "Add the last number: 20 + 5.",
-   "So 20 + 5 = 25. There are 25 children in all."
+   "Apple is the biggest. Pick 9.",
+   "20 − 9 = 11 children are left.",
+   "Break apart 11: 6 and 5.",
+   "So apple 9, banana 6 and orange 5 make 20."
   ],
-  "why": "Each row is a part of the class. All the rows together make the whole class.",
+  "why": "The most popular fruit has the biggest number.",
   "say": [
-   "I put all the rows together.",
-   "7 + 4 = 11.",
-   "11 + 9 = 20.",
-   "20 + 5 = 25."
+   "Pick a big number for apple first.",
+   "apple 9 · banana 6 · orange 5"
   ],
-  "answer": "7 + 4 + 9 + 5 = 25 children.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "Apple 9 · banana 6 · orange 5. Check: the total is 20 and apple is the biggest.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["apple 9 · banana ? · orange ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["apple 9 · banana ? · orange ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["apple 9 · banana ? · orange ?"]}], {"k": "own"}, [{"k": "own", "marks": [["t", 435.0, 81.0, "9", "r", 34], ["t", 435.0, 133.0, "6", "r", 34], ["t", 435.0, 185.0, "5", "r", 34]]}, {"k": "eq", "rows": ["apple 9 · banana 6 · orange 5"]}]]}
  },
  "warm-2": {
   "goal": "We decide: is 1 half shaded?",
@@ -515,5 +512,22 @@
    ]
   },
   "fill": ["5", "5"]
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick orange and banana.",
+   "Orange is 9. Banana is 4.",
+   "9 − 4 = 5.",
+   "So 5 more children chose orange than banana."
+  ],
+  "why": "We subtract to find how many more.",
+  "say": [
+   "Pick 2 fruits.",
+   "Find the difference.",
+   "5 more children chose orange than banana."
+  ],
+  "answer": "5 more children chose orange than banana · 2 more children chose apple than grapes. Check: subtract the 2 numbers.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? more children chose orange than banana."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? more children chose orange than banana."]}], [{"k": "own"}, {"k": "eq", "rows": ["? more children chose orange than banana."]}], {"k": "own"}, [{"k": "own", "marks": [["ring", 395.0, 164.0, 80, 42, "r"], ["ring", 395.0, 112.0, 80, 42, "r"], ["ring", 395.0, 60.0, 80, 42, "b"], ["ring", 395.0, 216.0, 80, 42, "b"]]}, {"k": "eq", "rows": ["5 more children chose orange than banana.", "2 more children chose apple than grapes."]}]]}
  }
 }

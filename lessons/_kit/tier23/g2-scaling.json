@@ -27,6 +27,8 @@
   "8fe0679ff9": "Smaller: twice as many, 6 in total first (2 and 4). Then 24 in total.",
   "7cf1ac3bf5": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "c09800b89e": "Pair it: 7 + 2 and 2 × 7 side by side. Ask, which is twice as many?",
-  "3fc53b20e0": "Give the first step: 1 spotted ribbon (4) is marked on the plain one. Student counts how many fit."
+  "3fc53b20e0": "Give the first step: 1 spotted ribbon (4) is marked on the plain one. Student counts how many fit.",
+  "6abb2706e5": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "9cc3e1c719": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

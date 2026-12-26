@@ -309,22 +309,20 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the end time of lunch as a 12-hour time.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Start at 11:50.",
-   "Jump on 10 minutes to 12:00.",
-   "Jump on 30 more minutes to 12:30.",
-   "Is 12:30 before or after 12 noon?",
-   "So lunch ends at 12:30 p.m."
+   "Make an hour less than 24: 13.",
+   "Use 2 and 5 for the minutes: 13:25.",
+   "13 is after 12, so it is p.m. 13 − 12 = 1.",
+   "So 13:25 is 1:25 p.m."
   ],
-  "why": "From 11:50 to 12:30 is 40 minutes.",
+  "why": "After 12:59, we subtract 12 from the hour.",
   "say": [
-   "Start at 11:50.",
-   "Jump to the o’clock first.",
-   "It ends at 12:30."
+   "The hour must be less than 24.",
+   "13:25 = 1:25 p.m."
   ],
-  "answer": "Lunch ends at 12:30 p.m.",
-  "keep": [{"k": "open", "stops": ["11:50", "", "?"], "at": [0.0, 25.0, 100.0]}, {"k": "open", "stops": ["11:50", "12:00", "?"], "at": [0.0, 25.0, 100.0], "jumps": [[0, 1, "+10 min"]]}, {"k": "open", "stops": ["11:50", "12:00", "12:30"], "at": [0.0, 25.0, 100.0], "jumps": [[0, 1, "+10 min"], [1, 2, "+30 min"]]}, {"k": "open", "stops": ["11:50", "12 noon", "12:30"], "at": [0.0, 25.0, 100.0], "jumps": [[0, 1, "a.m."], [1, 2, "?"]]}, {"k": "open", "stops": ["11:50", "12 noon", "12:30"], "at": [0.0, 25.0, 100.0], "jumps": [[0, 1, "a.m."], [1, 2, "p.m."]]}]
+  "answer": "13:25 = 1:25 p.m · 21:35 = 9:35 p.m. Also 12:35, 12:53, 13:52, 15:23, 15:32, 21:53, 23:15 or 23:51.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? = ? p.m."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? = ? p.m."]}], [{"k": "own"}, {"k": "eq", "rows": ["13:25 = ? p.m."]}], [{"k": "own"}, {"k": "eq", "rows": ["13:25 = ? p.m."]}], [{"k": "own"}, {"k": "eq", "rows": ["13:25 = 1:25 p.m.", "21:35 = 9:35 p.m."]}]]}
  },
  "exit-0": {
   "goal": "We find: 22:35 as a 12-hour time.",
@@ -495,5 +493,22 @@
   ],
   "answer": "13:15 is b) 1:15 p.m.",
   "pic": {"first": true, "make": [["Put a counter on 13 on the day line. Is it before or after noon?", {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 6, 12, 18, 24], "pts": [[12, "noon", "r"], [13, "13", "b"]]}], ["Move the counter back 12 hours. Where does it land?", {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 6, 12, 18, 24], "pts": [[13, "13", "b"]], "jumps": [[13, 1, "− 12"]]}], ["The minutes stay 15. Cross out each choice that does not match.", {"k": "cards", "items": ["a) 3:15 p.m.", "b) 1:15 p.m.", "c) 1:15 a.m.", "d) 11:15 p.m."]}]], "see": [["Draw the day line. Mark 13. Is it before or after noon?", {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 6, 12, 18, 24], "pts": [[12, "noon", "r"], [13, "13", "b"]]}], ["Draw a jump back of 12. Where do you land?", {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 6, 12, 18, 24], "pts": [[13, "13", "b"]], "jumps": [[13, 1, "− 12"]]}], ["The minutes stay 15. Which choice matches?", {"k": "cards", "items": ["a) 3:15 p.m.", "b) 1:15 p.m.", "c) 1:15 a.m.", "d) 11:15 p.m."]}]], "write": [{"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 6, 12, 18, 24], "pts": [[1, "1", "g"], [13, "13", "b"]], "jumps": [[13, 1, "− 12"]]}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 6, 12, 18, 24], "pts": [[12, "noon", "r"], [13, "13", "b"]]}, {"k": "gk", "p": [["opt", [["a) 3:15 p.m.", "dim"], ["b) 1:15 p.m.", ""], ["c) 1:15 a.m.", "dim"], ["d) 11:15 p.m.", "dim"]], {"per": 2}]]}, {"k": "gk", "p": [["eq", "13 − 12 = {b:1}", 34], ["opt", [["a) 3:15 p.m.", "dim"], ["b) 1:15 p.m.", "now"], ["c) 1:15 a.m.", "dim"], ["d) 11:15 p.m.", "dim"]], {"per": 2}]]}]}
+ },
+ "youdo-10": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick a time after 15:00: 15:30.",
+   "15 is after 12, so it is p.m.",
+   "15 − 12 = 3.",
+   "So 15:30 is 3:30 p.m."
+  ],
+  "why": "For p.m. hours after 12, we subtract 12.",
+  "say": [
+   "The hour is 15,",
+   "16, 17 or 18. Subtract 12.",
+   "15:30 = 3:30 p.m."
+  ],
+  "answer": "15:30 = 3:30 p.m · 16:45 = 4:45 p.m · 18:10 = 6:10 p.m. Any time from 3:00 p.m. to 7:00 p.m. works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["15:30 = ? p.m."]}]], "write": [{"k": "eq", "rows": ["15:30 = ? p.m."]}, {"k": "eq", "rows": ["15:30 = ? p.m."]}, {"k": "eq", "rows": ["15:30 = ? p.m."]}, {"k": "eq", "rows": ["15:30 = 3:30 p.m.", "16:45 = 4:45 p.m.", "18:10 = 6:10 p.m."]}]}
  }
 }

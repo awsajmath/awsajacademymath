@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "The octagon has 8 equal sides of 4 inches.",
-   "ask": "What is 8 × 4?",
+   "say": "3 sides and 6 sides make 9 sides.",
+   "ask": "How many sides does your first shape have?",
    "look_for": {
-    "right": "8 × 4 = 32 inches",
-    "mistake": "Writes 12 inches: adds 8 + 4."
+    "right": "Triangle and hexagon · quadrilateral and pentagon. These are the only 2 ways: 3 + 6 and 4 + 5.",
+    "mistake": "Draws 1 shape with 9 sides."
    }
   }
  ]

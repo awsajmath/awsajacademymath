@@ -483,35 +483,22 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the expression that comes out.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The first box is × 3. 3 groups of x is 3x.",
-   "The next box is + 2. It adds 2 ones to 3x.",
-   "So the output is 3x + 2."
+   "The answer has 6 b cubes.",
+   "Pick 2 b cubes first.",
+   "6 − 2 = 4, so 4 more b cubes.",
+   "So 2b + 3 + 4b = 6b + 3."
   ],
-  "why": "The machine works in order. First 3 groups of x, then 2 more ones.",
+  "why": "We can add b cubes to b cubes.",
   "say": [
-   "x times 3 is 3x.",
-   "Then plus 2.",
-   "The output is 3x plus 2."
+   "Put the b cubes together.",
+   "The 3 ones stay.",
+   "2b + 3 + 4b",
+   "= 6b + 3"
   ],
-  "answer": "The output is 3x + 2.",
-  "pic": {
-   "fp": "3ym97l",
-   "make": [
-    ["Take 1 paper strip. Write x on it. This is the input.", {"k": "bar", "rows": [{"parts": [[3, "x", "g"]]}]}],
-    ["The first box is × 3. Put 3 strips x in a row.", {"k": "bar", "rows": [{"parts": [[3, "x", "g"], [3, "x", "g"], [3, "x", "g"]]}]}],
-    ["The next box is + 2. Put 2 small squares at the end. Each square is 1.", {"k": "bar", "rows": [{"parts": [[3, "x", "g"], [3, "x", "g"], [3, "x", "g"], [1, "1", "r"], [1, "1", "r"]]}]}]
-   ],
-   "see": [
-    ["Look at the machine. x goes in. The arrows show the order of the boxes.", {"k": "own", "marks": [["ring", 1, 19, 76, 68]]}],
-    ["The first box is × 3. How many groups of x do we have now?", [{"k": "own", "marks": [["ring", 117, 19, 73, 68]], "h": 140}, {"k": "bar", "rows": [{"parts": [[3, "x", "g"], [3, "x", "g"], [3, "x", "g"]], "under": [[0, 2, "? x's"]]}]}]],
-    ["We have 3 groups of x.", [{"k": "own", "marks": [["ring", 117, 19, 73, 68]], "h": 140}, {"k": "bar", "rows": [{"parts": [[3, "x", "g"], [3, "x", "g"], [3, "x", "g"]], "under": [[0, 2, "3 x's"]]}]}]],
-    ["The next box is + 2. Put 2 ones after the 3 x's.", [{"k": "own", "marks": [["ring", 229, 19, 73, 68]], "h": 140}, {"k": "bar", "rows": [{"parts": [[3, "x", "g"], [3, "x", "g"], [3, "x", "g"], [1, "1", "r"], [1, "1", "r"]], "under": [[0, 2, "3 x's"], [3, 4, "+ 2"]]}]}]],
-    ["So write the 3 x's the short way. Then add 2. This is the output.", {"k": "own", "marks": [["t", 380, 53, "?", "r", 32]]}]
-   ]
-  },
-  "fill": ["3x+2"]
+  "answer": "2b + 3 + 4b = 6b + 3 · 1b + 3 + 5b = 6b + 3 · 3b + 3 + 3b = 6b + 3. The 2 numbers add to 6. 1b is the same as b.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?b + 3 + ?b = 6b + 3"]}]], "write": [{"k": "eq", "rows": ["?b + 3 + ?b = 6b + 3"]}, {"k": "eq", "rows": ["2b + 3 + ?b = 6b + 3"]}, {"k": "eq", "rows": ["2b + 3 + 4b = 6b + 3"]}, {"k": "eq", "rows": ["2b + 3 + 4b = 6b + 3", "1b + 3 + 5b = 6b + 3", "3b + 3 + 3b = 6b + 3"]}]}
  },
  "youdo-5": {
   "goal": "We decide: is n + 3 the same as 3n?",
@@ -547,45 +534,21 @@
   }
  },
  "youdo-7": {
-  "boxes": ["a", "b", "2a + 2b"],
-  "goal": "We find: the perimeter, first the long way, then the short way.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Write all 4 sides in a line: a, b, a, b.",
-   "Put the a's together: a + a = 2a.",
-   "Put the b's together: b + b = 2b.",
-   "So a + b + a + b = 2a + 2b."
+   "Half of 8a is 4a.",
+   "1 length and 1 width make 4a.",
+   "Pick a and 3a.",
+   "So the sides are a, 3a, a and 3a."
   ],
-  "why": "We can put the same letters together. a and b can be different lengths, so we keep them apart.",
+  "why": "The perimeter is all 4 sides together.",
   "say": [
-   "2 a's are 2a.",
-   "2 b's are 2b.",
-   "2a plus 2b."
+   "Opposite sides of a rectangle are equal.",
+   "a + 3a",
+   "+ a + 3a"
   ],
-  "answer": "a + b + a + b = 2a + 2b.",
-  "pic": {
-   "fp": "1cxodrf",
-   "make": [
-    ["Take 2 long straws. Call each one a. Take 2 short straws. Call each one b. Make a rectangle.", {"k": "shape", "shapes": [{"p": [[0, 0], [19, 0], [19, 10], [0, 10]], "sides": ["a", "b", "a", "b"]}]}],
-    ["Open the rectangle. Put the straws in one line: a, b, a, b. This line is the perimeter.", {"k": "bar", "rows": [{"parts": [[190, "a", "o"], [100, "b", "g"], [190, "a", "o"], [100, "b", "g"]]}]}],
-    ["Move the straws. Put the a straws together. Put the b straws together. Is the line still as long?", {"k": "bar", "rows": [{"parts": [[190, "a", "o"], [190, "a", "o"], [100, "b", "g"], [100, "b", "g"]]}]}]
-   ],
-   "see": [
-    ["Perimeter is the way all around. Trace the 4 sides with your finger.", {"k": "own", "marks": [["path", "M30,26 H220 V126 H30 Z", "r"]]}],
-    ["Start at the top. Go along a, then down b. Draw them in a line.", [{"k": "own", "marks": [["path", "M30,26 H220 V126", "r"]], "h": 180}, {"k": "bar", "rows": [{"parts": [[190, "a", "o"], [100, "b", "g"], [190, "?", "w"], [100, "?", "w"]]}]}]],
-    ["Keep going, along the bottom and up the left side. Which letters come next?", [{"k": "own", "marks": [["path", "M220,126 H30 V26", "r"]], "h": 180}, {"k": "bar", "rows": [{"parts": [[190, "a", "o"], [100, "b", "g"], [190, "?", "w"], [100, "?", "w"]]}]}]],
-    ["The bottom is a. The left side is b.", [{"k": "own", "marks": [["path", "M220,126 H30 V26", "r"]], "h": 180}, {"k": "bar", "rows": [{"parts": [[190, "a", "o"], [100, "b", "g"], [190, "a", "o"], [100, "b", "g"]]}]}]],
-    ["Put the same letters together. How many a's? How many b's?", [{"k": "own", "marks": [], "h": 180}, {"k": "bar", "rows": [{"parts": [[190, "a", "o"], [190, "a", "o"], [100, "b", "g"], [100, "b", "g"]], "under": [[0, 1, "? a's"], [2, 3, "? b's"]]}]}]],
-    ["There are 2 a's and 2 b's.", [{"k": "own", "marks": [], "h": 180}, {"k": "bar", "rows": [{"parts": [[190, "a", "o"], [190, "a", "o"], [100, "b", "g"], [100, "b", "g"]], "under": [[0, 1, "2 a's"], [2, 3, "2 b's"]]}]}]],
-    ["So write all 4 sides with +. Then write the a's and the b's the short way.", [{"k": "own", "marks": [], "h": 180}, {"k": "eq", "rows": ["a + b + ? + ? = ?"]}]]
-   ],
-   "w": [
-    3,
-    5,
-    5,
-    6
-   ]
-  },
-  "fill": ["a", "b", "2a+2b"]
+  "answer": "A + 3a + a + 3a = 8a · 2a + 2a + 2a + 2a = 8a. Check: sides across from each other are equal.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? + ? + ? + ? = 8a"]}]], "write": [{"k": "eq", "rows": ["? + ? + ? + ? = 8a"]}, {"k": "eq", "rows": ["? + ? + ? + ? = 8a"]}, {"k": "eq", "rows": ["a + 3a + a + 3a = 8a"]}, {"k": "eq", "rows": ["a + 3a + a + 3a = 8a", "2a + 2a + 2a + 2a = 8a"]}]}
  },
  "exit-0": {
   "boxes": ["y + 5", "2y"],

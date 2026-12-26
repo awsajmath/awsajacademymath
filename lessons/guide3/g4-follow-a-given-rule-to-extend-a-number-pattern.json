@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "48 to 45 is subtract 3, so keep subtracting 3.",
-   "ask": "What are the 2 missing numbers?",
+   "say": "Count on from 4. Stop when you reach 24.",
+   "ask": "If you add 5 each time, do you say 24?",
    "look_for": {
-    "right": "Rule: subtract 3. 42 and 36",
-    "mistake": "Says the rule is subtract 6: misses the box between 45 and 39."
+    "right": "Start at 4. Add 5 · Start at 4. Add 4 · Start at 4. Add 10. Also add 1, add 2 or add 20.",
+    "mistake": "Uses add 6, but 24 is not in 4, 10, 16, 22, 28."
    }
   },
   {
@@ -204,7 +204,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 15, 20, 25 · 2: a) 34 (40, 38, 36, 34) · 3: 14, 16, 18, 20 · 4: 63, 56, 49 · 5: Rule: add 3. 15, 18 · 6: True. False (30, 27, 24, 21). True. · 7: Rule: subtract 3. 42 and 36 · 8: No: 7, 11, 15, 19, 23, 27, 31 (it jumps from 27 to 31).",
+    "right": "1: 15, 20, 25 · 2: a) 34 (40, 38, 36, 34) · 3: 14, 16, 18, 20 · 4: 63, 56, 49 · 5: Rule: add 3. 15, 18 · 6: True. False (30, 27, 24, 21). True. · 7: Start at 4. Add 5 · Start at 4. Add 4 · Start at 4. Add 10. Also add 1, add 2 or add 20. · 8: No: 7, 11, 15, 19, 23, 27, 31 (it jumps from 27 to 31).",
     "mistake": "6: Circles True for 30, 27, 23, 21: does not check each jump."
    }
   },
@@ -260,6 +260,15 @@
    "look_for": {
     "right": "No: 6, 12, 18, 24, 30, 36, 42. It jumps past 40.",
     "mistake": "Says yes: thinks every even number is in the pattern."
+   }
+  },
+  {
+   "n": 30,
+   "say": "The rule can add, or it can multiply.",
+   "ask": "3 times what is 6?",
+   "look_for": {
+    "right": "3, 6, 9, 12 · 3, 6, 12, 24. The rules are add 3 and multiply by 2.",
+    "mistake": "Finds only add 3."
    }
   }
  ]

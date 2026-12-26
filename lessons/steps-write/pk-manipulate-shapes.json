@@ -380,29 +380,20 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: the piece that fits the space.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Look at the space. 2 sides lean.",
-   "Which piece has 2 sides that lean?",
-   "So circle this piece. Flip it to fit."
+   "The space is a triangle.",
+   "One triangle fits now.",
+   "The other 2 triangles fit when we turn them.",
+   "So 3 pieces fit."
   ],
-  "why": "A flipped shape is still the same shape.",
+  "why": "A turned triangle is still the same triangle.",
   "say": [
-   "2 sides lean.",
-   "Flip it over.",
-   "It fits."
+   "Turn each piece in your head.",
+   "3 pieces fit."
   ],
-  "answer": "The blue-green piece fits. Flip it over.",
-  "pic": {
-   "fp": "n5awxh",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-9.5, -9.5, 417.0, 399.0], "marks": [["line", 234, 8, 304, 78], ["line", 94, 8, 164, 78]]},
-    {"k": "own", "crop": [-9.5, -9.5, 417.0, 399.0], "marks": [["line", 234, 8, 304, 78], ["line", 94, 8, 164, 78], ["path", "M17.0 115.8h218.0a18.2 18.2 0 0 1 18.2 18.2v78.0a18.2 18.2 0 0 1 -18.2 18.2h-218.0a18.2 18.2 0 0 1 -18.2 -18.2v-78.0a18.2 18.2 0 0 1 18.2 -18.2Z", "y"], ["path", "M293.0 110.8h88.0a18.2 18.2 0 0 1 18.2 18.2v88.0a18.2 18.2 0 0 1 -18.2 18.2h-88.0a18.2 18.2 0 0 1 -18.2 -18.2v-88.0a18.2 18.2 0 0 1 18.2 -18.2Z", "y"], ["path", "M155.0 256.8h88.0a18.2 18.2 0 0 1 18.2 18.2v88.0a18.2 18.2 0 0 1 -18.2 18.2h-88.0a18.2 18.2 0 0 1 -18.2 -18.2v-88.0a18.2 18.2 0 0 1 18.2 -18.2Z", "y"]]},
-    {"k": "own", "crop": [-9.5, -9.5, 417.0, 399.0], "marks": [["paint", "M94 8L234 8L304 78L164 78Z", "g", 1], ["fill", 98.0, 9, 137.0, 3, "g"], ["fill", 101.0, 12, 137.0, 3, "g"], ["fill", 104.0, 15, 137.0, 3, "g"], ["fill", 107.0, 18, 137.0, 3, "g"], ["fill", 110.0, 21, 137.0, 3, "g"], ["fill", 113.0, 24, 137.0, 3, "g"], ["fill", 116.0, 27, 137.0, 3, "g"], ["fill", 119.0, 30, 137.0, 3, "g"], ["fill", 122.0, 33, 137.0, 3, "g"], ["fill", 125.0, 36, 137.0, 3, "g"], ["fill", 128.0, 39, 137.0, 3, "g"], ["fill", 131.0, 42, 137.0, 3, "g"], ["fill", 134.0, 45, 137.0, 3, "g"], ["fill", 137.0, 48, 137.0, 3, "g"], ["fill", 140.0, 51, 137.0, 3, "g"], ["fill", 143.0, 54, 137.0, 3, "g"], ["fill", 146.0, 57, 137.0, 3, "g"], ["fill", 149.0, 60, 137.0, 3, "g"], ["fill", 152.0, 63, 137.0, 3, "g"], ["fill", 155.0, 66, 137.0, 3, "g"], ["fill", 158.0, 69, 137.0, 3, "g"], ["fill", 161.0, 72, 137.0, 3, "g"], ["fill", 163.5, 75, 137.0, 2, "g"], ["fill", 97.2, 9, 137.0, 1.5, "b"], ["fill", 99.5, 10.5, 137.0, 3.0, "b"], ["fill", 102.5, 13.5, 137.0, 3.0, "b"], ["fill", 105.5, 16.5, 137.0, 3.0, "b"], ["fill", 108.5, 19.5, 137.0, 3.0, "b"], ["fill", 111.5, 22.5, 137.0, 3.0, "b"], ["fill", 114.5, 25.5, 137.0, 3.0, "b"], ["fill", 117.5, 28.5, 137.0, 3.0, "b"], ["fill", 120.5, 31.5, 137.0, 3.0, "b"], ["fill", 123.5, 34.5, 137.0, 3.0, "b"], ["fill", 126.5, 37.5, 137.0, 3.0, "b"], ["fill", 129.5, 40.5, 137.0, 3.0, "b"], ["fill", 132.5, 43.5, 137.0, 3.0, "b"], ["fill", 135.5, 46.5, 137.0, 3.0, "b"], ["fill", 138.5, 49.5, 137.0, 3.0, "b"], ["fill", 141.5, 52.5, 137.0, 3.0, "b"], ["fill", 144.5, 55.5, 137.0, 3.0, "b"], ["fill", 147.5, 58.5, 137.0, 3.0, "b"], ["fill", 150.5, 61.5, 137.0, 3.0, "b"], ["fill", 153.5, 64.5, 137.0, 3.0, "b"], ["fill", 156.5, 67.5, 137.0, 3.0, "b"], ["fill", 159.5, 70.5, 137.0, 3.0, "b"], ["fill", 162.5, 73.5, 137.0, 3.0, "b"], ["fill", 164.2, 76.5, 137.0, 0.5, "b"], ["path", "M17.0 115.8h218.0a18.2 18.2 0 0 1 18.2 18.2v78.0a18.2 18.2 0 0 1 -18.2 18.2h-218.0a18.2 18.2 0 0 1 -18.2 -18.2v-78.0a18.2 18.2 0 0 1 18.2 -18.2Z", "b"]]}
-   ]
-  }
+  "answer": "There are 3 pieces: all the triangles.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["oval", 267, 15, 126, 126, "r"], ["oval", 509, 15, 126, 126, "r"], ["oval", 457, 149, 126, 126, "r"]]}]}
  },
  "wedo-3": {
   "goal": "We find: how each shape moves to make a picture.",
@@ -462,5 +453,21 @@
   ],
   "answer": "The square fits the space. Slide it in.",
   "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-9, -9, 564, 336], "marks": [["path", "M232.8 88h80v80h-80Z", "r"], ["t", 272, 106, "1", "k", 26], ["t", 298, 130, "2", "k", 26], ["t", 272, 154, "3", "k", 26], ["t", 248, 130, "?", "k", 22]]}, {"k": "own", "crop": [-9, -9, 564, 336], "marks": [["path", "M232.8 88h80v80h-80Z", "r"], ["t", 272, 106, "1", "k", 26], ["t", 298, 130, "2", "k", 26], ["t", 272, 154, "3", "k", 26], ["t", 248, 130, "4", "k", 26], ["path", "M77 215h58a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-58a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "y"], ["path", "M256 215h72a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-72a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "y"], ["path", "M451 211h64a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "y"]]}, {"k": "own", "crop": [-9, -9, 564, 336], "marks": [["paint", "M232.8 88h80v80h-80Z", "o", 1], ["path", "M451 211h64a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "b"]]}]}
+ },
+ "youdo-6": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 1 square.",
+   "Put a triangle on top. It is a house.",
+   "Draw 1 more triangle next to it. It is a tree.",
+   "So I made a house and a tree."
+  ],
+  "why": "The same shapes can make many pictures.",
+  "say": [
+   "Slide, turn or flip the shapes.",
+   "I made a house and a tree."
+  ],
+  "answer": "I made a house and a tree. A boat, a fish or a kite also works.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M292 118L292 222L188 222L188 118z", "y"], ["paint", "M172 118L240 34L308 118z", "r"], ["line", 430, 176, 430, 222, "k"], ["paint", "M366 176L430 48L494 176z", "g"]]}]}
  }
 }

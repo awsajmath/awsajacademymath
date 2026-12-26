@@ -435,36 +435,21 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the length of Omar's line.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Sara: 5 cm and 4 mm = 54 mm.",
-   "Omar's line is 5 mm shorter. Take 4 mm away: 54 − 4 = 50.",
-   "Take 1 mm more away.",
-   "So 50 − 1 = 49 mm. Omar's line is 4 cm and 9 mm."
+   "Pick line A: 4 cm and 2 mm.",
+   "Add 5 mm: 2 + 5 = 7 mm.",
+   "The cm stay the same: 4 cm.",
+   "So line B is 4 cm and 7 mm."
   ],
-  "why": "Shorter means less. We change to mm first, then take 5 mm away.",
+  "why": "5 mm is half of a centimeter.",
   "say": [
-   "Sara has 54 mm.",
-   "5 mm shorter: 54 − 5.",
-   "49 mm is 4 cm 9 mm."
+   "5 mm is 5 small marks.",
+   "A: 4 cm and 2 mm B:",
+   "4 cm and 7 mm"
   ],
-  "answer": "Omar's line is 4 cm and 9 mm long. That is 49 mm.",
-  "pic": {
-   "fp": "ndk7h8",
-   "make": [
-    ["Draw Sara's line with a ruler. It is 5 cm and 4 mm.", {"k": "own", "marks": [["dot", 46, 12, "r"], ["dot", 348.4, 12, "r"]]}],
-    ["Omar's line is 5 mm shorter. Start at the end of Sara's line. Go back 5 small marks.", {"k": "own", "marks": [["arrow", 348.4, 2, 322, 2, "r"], ["t", 400, 12, "5 mm back", "r", 22]], "crop": [284, -12, 180, 110]}],
-    ["Rub out this part. Read where Omar's line ends.", {"k": "own", "marks": [["fill", 320.4, 3, 31, 18, "w"], ["t", 400, 12, "5 mm gone", "r", 22]], "crop": [284, -12, 180, 110]}]
-   ],
-   "see": [
-    ["Look at Sara's line. It is 5 cm and 4 mm. Omar's line is 5 mm shorter.", {"k": "own"}],
-    ["5 cm is 50 mm. 50 mm and 4 mm is 54 mm.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"top": "54 mm", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [4, "4", "o"]]}]}]],
-    ["Start at 54. Jump back 4 mm to 50 mm.", [{"k": "own", "h": 130}, {"k": "line", "lo": 44, "hi": 56, "step": 1, "lab": [44, 46, 50, 54, 56], "jumps": [[54, 50, "− 4"]]}]],
-    ["4 and 1 make 5. Jump back 1 mm more.", [{"k": "own", "h": 130}, {"k": "line", "lo": 44, "hi": 56, "step": 1, "lab": [44, 46, 50, 54, 56], "jumps": [[54, 50, "− 4"], [50, 49, "− 1"]], "pts": [[49, "?", "r"]]}]],
-    ["So write how many mm. Then write it as cm and mm. 10 mm = 1 cm.", [{"k": "own", "h": 130}, {"k": "line", "lo": 44, "hi": 56, "step": 1, "lab": [44, 46, 50, 54, 56], "jumps": [[54, 50, "− 4"], [50, 49, "− 1"]], "pts": [[49, "?", "r"]]}]]
-   ]
-  },
-  "fill": ["49"]
+  "answer": "A: 4 cm and 2 mm B: 4 cm and 7 mm. Check with a ruler: B − A = 5 mm.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A: 4 cm and 2 mm B: 4 cm and ? mm"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A: 4 cm and 2 mm B: 4 cm and ? mm"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["line", 35.19999999999999, 129.0, 278.8, 129.0, "r"], ["line", 35.19999999999999, 118.0, 35.19999999999999, 140.0, "r"], ["line", 278.8, 118.0, 278.8, 140.0, "r"], ["t", 157.0, 93.0, "A: 4 cm and 2 mm", "k", 28], ["line", 346.7, 129.0, 619.3, 129.0, "r"], ["line", 346.7, 118.0, 346.7, 140.0, "r"], ["line", 619.3, 118.0, 619.3, 140.0, "r"], ["t", 483.0, 93.0, "B: 4 cm and 7 mm", "k", 28]]}, {"k": "eq", "rows": ["A: 4 cm and 2 mm B: 4 cm and 7 mm"]}]]}
  },
  "youdo-8": {
   "goal": "We find: how to draw a line 7 cm and 4 mm long.",
@@ -503,5 +488,22 @@
   "mid": {"3": ["72"]},
   "ask": "Circle the length that is the same as 7 cm and 2 mm. // {72 cm|9 mm|*72 mm}",
   "pic": {"fp": "1vbheqz", "first": true, "make": [["Take 7 rods and 2 cubes. 1 rod is 1 cm. 1 cube is 1 mm.", {"k": "gk", "p": [["row", ["b10", 0, 7, 0, {"lab": "7 cm"}], ["b10", 0, 0, 2, {"lab": "2 mm"}]]]}], ["1 rod is 10 mm. Count the rods in 10s. How many mm?", {"k": "gk", "p": [["row", ["b10", 0, 7, 0, {"lab": "? mm"}], ["b10", 0, 0, 2, {"lab": "2 mm"}]]]}]], "see": [["This line is 7 cm and 2 mm long.", {"k": "gk", "p": [["ruler", 8, {"mm": 1, "o": [[0, 7, "7 cm"], [7, 7.2, "2 mm"]]}]]}], ["1 cm is 10 mm.", {"k": "gk", "p": [["ruler", 8, {"mm": 1, "o": [0, 1, "10 mm"]}]]}], ["7 cm is 7 groups of 10 mm. How many mm?", {"k": "gk", "p": [["ruler", 8, {"mm": 1, "o": [[0, 7, "7 cm = ? mm"], [7, 7.2, "2 mm"]]}]]}], ["So add the 2 mm. Circle the length that is the same.", {"k": "gk", "p": [["ruler", 8, {"mm": 1, "o": [0, 7.2, "? mm"]}], ["opt", ["72 cm", "9 mm", "72 mm"], {"per": 3}]]}]], "write": [{"k": "gk", "p": [["ruler", 8, {"mm": 1, "o": [0, 1, "10 mm"]}]]}, {"k": "gk", "p": [["ruler", 8, {"mm": 1, "o": [[0, 7, "70 mm"], [7, 7.2, "2 mm"]]}]]}, [{"k": "gk", "p": [["ruler", 8, {"mm": 1, "o": [[0, 7, "70 mm"], [7, 7.2, "2 mm"]]}]]}, {"k": "eq", "rows": ["70 + 2 = ?"]}], {"k": "gk", "p": [["ruler", 8, {"mm": 1, "o": [0, 7.2, "72 mm"]}], ["opt", ["72 cm", "9 mm", "72 mm"], {"per": 3}]]}]}
+ },
+ "youdo-10": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Start the line at 0.",
+   "Draw past 6 cm.",
+   "Go on 4 small marks. Each one is 1 mm.",
+   "So the line is 6 cm and 4 mm."
+  ],
+  "why": "There are 10 mm in each centimeter.",
+  "say": [
+   "Go past 6 cm.",
+   "Stop before 7 cm.",
+   "6 cm and 4 mm"
+  ],
+  "answer": "6 cm and 4 mm. 6 cm and 1 mm, up to 6 cm and 9 mm.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? cm and ? mm"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? cm and ? mm"]}], [{"k": "own"}, {"k": "eq", "rows": ["6 cm and ? mm"]}], {"k": "own"}, [{"k": "own", "marks": [["line", 121.6, 139.0, 518.4, 139.0, "r"], ["line", 121.6, 128.0, 121.6, 150.0, "r"], ["line", 518.4, 128.0, 518.4, 150.0, "r"], ["t", 320.0, 103.0, "6 cm and 4 mm", "k", 28]]}, {"k": "eq", "rows": ["6 cm and 4 mm"]}]]}
  }
 }

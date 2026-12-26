@@ -16,10 +16,11 @@
   {"n": 14, "say": "I count the dots on the domino.", "ask": "How many dots in all?", "look_for": {"right": "6 here and 3 here: 9 dots in all.", "mistake": "Counts a spot twice and says 10."}},
   {"n": 15, "say": "Look at the ducks and the fish.", "ask": "Which group has more?", "look_for": {"right": "the balls (top row): 9 is more than 6", "mistake": "Circles the fish: does not match each duck to a fish."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "How many are in each row?", "look_for": {"right": "the pears (bottom row): 8 is more than 5", "mistake": "Picks the longer row without counting."}},
-  {"n": 17, "say": "Let's check our answers.", "ask": "Is 8 more than 5?", "look_for": {"right": "1: the balls: 9 is more than 6 · 2: the pears: 8 is more than 5", "mistake": "Circles the apples: the top row comes first."}},
-  {"n": 18, "say": "Find more, then compare the stars.", "ask": "Which group has more?", "look_for": {"right": "8 cookies is more than 6 strawberries; the stars are the same.", "mistake": "Says the stars are different: does not match top to bottom."}},
-  {"n": 19, "say": "Now try this one on your own.", "ask": "How many are in each row?", "look_for": {"right": "the ducks (top row): 10 is more than 7", "mistake": "Picks the longer row without counting."}},
-  {"n": 20, "say": "Look at the 2 ten frames.", "ask": "Which ten frame has fewer?", "look_for": {"right": "The bottom ten frame (7).", "mistake": "Circles the full frame: looks for more, not fewer."}},
-  {"n": 21, "say": "Count the spots on each domino.", "ask": "Which 2 have the same?", "look_for": {"right": "2 and 5, and 3 and 4 (both 7).", "mistake": "Picks the 2 that look alike."}},
-  {"n": 22, "say": "Draw more dots than this group.", "ask": "How many dots will you draw?", "look_for": {"right": "9 or 10 dots drawn (more than 8).", "mistake": "Draws 8 dots: the same, not more."}}
+  {"n": 17, "say": "Count all the spots on each domino. Use 10 or fewer.", "ask": "Are the 2 numbers the same?", "look_for": {"right": "Both dominoes have 8 spots. 6 and 1, and 5 and 2, also work.", "mistake": "Draws the same domino two times."}},
+  {"n": 18, "say": "Let's check our answers.", "ask": "Is 8 more than 5?", "look_for": {"right": "1: the balls: 9 is more than 6 · 2: the pears: 8 is more than 5 · 3: Both dominoes have 8 spots. 6 and 1, and 5 and 2, also work.", "mistake": "Circles the apples: the top row comes first."}},
+  {"n": 19, "say": "Find more, then compare the stars.", "ask": "Which group has more?", "look_for": {"right": "8 cookies is more than 6 strawberries; the stars are the same.", "mistake": "Says the stars are different: does not match top to bottom."}},
+  {"n": 20, "say": "Now try this one on your own.", "ask": "How many are in each row?", "look_for": {"right": "the ducks (top row): 10 is more than 7", "mistake": "Picks the longer row without counting."}},
+  {"n": 21, "say": "Look at the 2 ten frames.", "ask": "Which ten frame has fewer?", "look_for": {"right": "The bottom ten frame (7).", "mistake": "Circles the full frame: looks for more, not fewer."}},
+  {"n": 22, "say": "Count the spots on each domino.", "ask": "Which 2 have the same?", "look_for": {"right": "2 and 5, and 3 and 4 (both 7).", "mistake": "Picks the 2 that look alike."}},
+  {"n": 23, "say": "Draw more dots than this group.", "ask": "How many dots will you draw?", "look_for": {"right": "9 or 10 dots drawn (more than 8).", "mistake": "Draws 8 dots: the same, not more."}}
  ]}

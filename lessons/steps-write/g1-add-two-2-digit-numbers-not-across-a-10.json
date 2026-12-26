@@ -437,5 +437,21 @@
   "answer": "Yousef has 36. Altogether 21 + 36 = 57.",
   "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[36, "36", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["21 + 15 = 36"]}], [{"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[36, "36", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["21 + 36 = ?"]}], [{"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[36, "36", "b"]]]], {"right": "57"}]]}, {"k": "eq", "rows": ["21 + 36 = 57"]}]],
   "seePics": [{"k": "gk", "p": ["t", "Find how many marbles Yousef has, then how many altogether.", "k", 26]}, {"k": "story", "nums": ["21", "15"], "q": "Find how many marbles Yousef has, then how many altogether."}, {"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[21, "21", "r"], [15, "15", "b"]]]], {"right": "?"}]]}, {"k": "col", "op": "+", "rows": ["21", "15"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[21, "21", "r"], [15, "15", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["21 + 15 = ?"]}], [{"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[36, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["21 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Sara", [[21, "21", "r"]]], ["Yousef", [[21, "21", "r"], [15, "15", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["21 + 15 = ?", "21 + _ = ?"]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "The ones make 9: 3 and 6.",
+   "The tens make 5: 2 and 3.",
+   "So 23 + 36 = 59."
+  ],
+  "why": "Add ones to ones and tens to tens.",
+  "say": [
+   "Make 9 ones.",
+   "Then make 5 tens.",
+   "23 + 36 = 59"
+  ],
+  "answer": "23 + 36 = 59 · 14 + 45 = 59 · 32 + 27 = 59. The ones make 9. The tens make 5.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? + ? = 59"]}]], "write": [{"k": "eq", "rows": ["? + ? = 59"]}, {"k": "eq", "rows": ["? + ? = 59"]}, {"k": "eq", "rows": ["23 + 36 = 59", "14 + 45 = 59", "32 + 27 = 59"]}]}
  }
 }

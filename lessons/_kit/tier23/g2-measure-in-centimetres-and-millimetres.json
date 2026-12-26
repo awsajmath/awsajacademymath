@@ -29,6 +29,8 @@
   "a47230bd65": "Smaller: draw a 5 cm line first. Then add 6 small spaces.",
   "e39003b933": "Smaller: draw a 7 cm line first. Then add 4 small spaces.",
   "9d9fc9c849": "Prerequisite first: 1 cm = 10 mm, so 7 cm = 70 mm. Then add 2 mm.",
-  "43544c7bef": "Give the first step: 4 whole cm is written. Student says the extra mm."
+  "43544c7bef": "Give the first step: 4 whole cm is written. Student says the extra mm.",
+  "f103fcc28f": "Give the first number. The student finds the rest, then tries a different first number.",
+  "f0e14b794f": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

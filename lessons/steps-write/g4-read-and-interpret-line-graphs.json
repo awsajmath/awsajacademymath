@@ -273,36 +273,21 @@
   "fill": ["26", "26"]
  },
  "youdo-7": {
-  "goal": "We find: the total for March, April and June.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "June is half of April: 3,000 ÷ 2 = 1,500.",
-   "March and April: 2,500 + 3,000 = 5,500.",
-   "Now add June.",
-   "So 5,500 + 1,500 = 7,000. The total is 7,000 cars."
+   "At week 3 the plant is 40 cm.",
+   "It grows more than 10 cm. Pick 20 cm.",
+   "40 + 20 = 60.",
+   "So the dot for week 4 can be at 60 cm."
   ],
-  "why": "We must find June first. Then we can add all 3 months.",
+  "why": "The line goes up when the plant grows.",
   "say": [
-   "June is half of April.",
-   "Find June first.",
-   "Then add 3 months."
+   "Read week 3 first.",
+   "Then add.",
+   "Week 4: 60 cm"
   ],
-  "answer": "The total is 7,000 cars.",
-  "pic": {
-   "fp": "xb8p2l",
-   "make": [
-    ["Make strips from blocks of 500 cars. March: 5 blocks. April: 6 blocks.", {"k": "bar", "rows": [{"lab": "March", "parts": [[500, "500", "o"], [500, "500", "o"], [500, "500", "o"], [500, "500", "o"], [500, "500", "o"]]}, {"lab": "April", "parts": [[500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"]]}]}],
-    ["Fold April in half. Half is 3 blocks. Make June with 3 blocks.", {"k": "bar", "rows": [{"lab": "March", "parts": [[500, "500", "o"], [500, "500", "o"], [500, "500", "o"], [500, "500", "o"], [500, "500", "o"]]}, {"lab": "April", "parts": [[500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"]], "under": [[0, 2, "half"], [3, 5, "half"]]}, {"lab": "June", "parts": [[500, "500", "p"], [500, "500", "p"], [500, "500", "p"]]}]}],
-    ["Put the 3 strips end to end. Count the blocks in 500s.", {"k": "bar", "rows": [{"top": "?", "parts": [[500, "500", "o"], [500, "500", "o"], [500, "500", "o"], [500, "500", "o"], [500, "500", "o"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "g"], [500, "500", "p"], [500, "500", "p"], [500, "500", "p"]], "under": [[0, 4, "March"], [5, 10, "April"], [11, 13, "June"]]}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 2,500, 3,000 and half of April.", {"k": "story", "nums": ["March 2,500", "April 3,000", "June: half of April"], "q": "What is the total for March, April and June?"}],
-    ["Draw a bar for March and a bar for April.", {"k": "bar", "rows": [{"lab": "March", "parts": [[2500, "2,500", "o"]]}, {"lab": "April", "parts": [[3000, "3,000", "g"]]}]}],
-    ["June is half of April: 3,000 ÷ 2 = 1,500. Draw June.", {"k": "bar", "rows": [{"lab": "March", "parts": [[2500, "2,500", "o"]]}, {"lab": "April", "n": [2, 1500, "1,500", "g"]}, {"lab": "June", "parts": [[1500, "1,500", "p"]]}]}],
-    ["Put the 3 bars in 1 row. Add March and April: 2,500 + 3,000 = 5,500.", {"k": "bar", "rows": [{"top": "?", "parts": [[2500, "2,500", "o"], [3000, "3,000", "g"], [1500, "1,500", "p"]], "under": [[0, 1, "5,500"]]}]}],
-    ["So add June to 5,500. Write the total.", [{"k": "bar", "rows": [{"top": "?", "parts": [[2500, "2,500", "o"], [3000, "3,000", "g"], [1500, "1,500", "p"]], "under": [[0, 1, "5,500"]]}]}, {"k": "eq", "rows": ["5,500 + 1,500 = ?"]}]]
-   ]
-  },
-  "fill": ["7,000", "7,000"]
+  "answer": "Week 4: 60 cm · Week 4: 55 cm · Week 4: 65 cm. Any height between 50 cm and 70 cm.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Week 4: ? cm"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Week 4: ? cm"]}], [{"k": "own"}, {"k": "eq", "rows": ["Week 4: ? cm"]}], {"k": "own"}, [{"k": "own", "marks": [["line", 400.4, 182.66666666666669, 503.2, 116.00000000000001, "r"], ["dot", 503.2, 116.00000000000001, "r"], ["t", 509.2, 90.00000000000001, "60 cm", "r", 25]]}, {"k": "eq", "rows": ["Week 4: 60 cm", "Week 4: 55 cm", "Week 4: 65 cm"]}]]}
  },
  "wedo-2": {
   "goal": "We decide: is the sunflower 75 cm at week 4?",
@@ -580,5 +565,24 @@
   ],
   "answer": "a), c) and d) are true.",
   "pic": {"fp": "1wyk3e4", "make": [["Cut a paper strip for each week, as tall as its point.", {"k": "own", "marks": [["fill", 168.1, 198.1995, 18, 33.400499999999994, "y"], ["fill", 245.39999999999998, 153.6655, 18, 77.93449999999999, "y"], ["fill", 322.7, 97.99799999999999, 18, 133.602, "y"], ["fill", 400.0, 75.731, 18, 155.869, "y"], ["fill", 477.3, 53.46399999999997, 18, 178.13600000000002, "y"], ["fill", 554.5999999999999, 42.33049999999997, 18, 189.26950000000002, "y"]]}], ["Stand the strips in a line. How much taller is each strip than the one before?", {"k": "chart", "as": "bar", "cats": ["0", "1", "2", "3", "4", "5", "6"], "vals": [0, 15, 35, 60, 70, 80, 85], "max": 90, "step": 10, "xl": "week", "yl": "cm"}], ["a) Look at the extra piece from strip 1 to strip 2. Is it 20 cm?", {"k": "chart", "as": "bar", "cats": ["0", "1", "2", "3", "4", "5", "6"], "vals": [0, 15, 35, 60, 70, 80, 85], "max": 90, "step": 10, "xl": "week", "yl": "cm", "hl": [1, 2]}], ["c) and d) Look at strips 3, 4, 5 and 6. Is the extra piece on strip 5 equal to 10 cm? Which extra piece is the smallest?", {"k": "chart", "as": "bar", "cats": ["0", "1", "2", "3", "4", "5", "6"], "vals": [0, 15, 35, 60, 70, 80, 85], "max": 90, "step": 10, "xl": "week", "yl": "cm", "hl": [3, 4, 5, 6]}], ["b) Hold a thread at 60. Is the week 4 strip as tall as the thread?", {"k": "own", "marks": [["fill", 400.0, 75.731, 18, 155.869, "y"], ["line", 99.8, 98.0, 573.6, 98.0, "r"]]}]], "see": [["Look at the sunflower graph. Each small space on the scale is 5 cm.", {"k": "own", "marks": [["ring", 38, 195.333, 58, 50.266999999999996]]}], ["Read the height at each point. Write it in the table.", [{"k": "own", "marks": [], "h": 170}, {"k": "tab", "head": ["Week", "0", "1", "2", "3", "4", "5", "6"], "rows": [["cm", "0", "?", "?", "?", "?", "?", "?"]], "first": true}]], ["Now the table shows the height for every week.", [{"k": "own", "marks": [], "h": 170}, {"k": "tab", "head": ["Week", "0", "1", "2", "3", "4", "5", "6"], "rows": [["cm", "0", "15", "35", "60", "70", "80", "85"]], "first": true}]], ["How much does it grow each week? Subtract: 15 − 0 = ?, 35 − 15 = ?, and so on.", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "head": ["Week", "0", "1", "2", "3", "4", "5", "6"], "rows": [["cm", "0", "15", "35", "60", "70", "80", "85"]], "first": true, "top": [[1, 2, "?"], [2, 3, "?"], [3, 4, "?"], [4, 5, "?"], [5, 6, "?"], [6, 7, "?"]]}]], ["Now we see the growth each week. Check a), c) and d) with it.", [{"k": "own", "marks": [], "h": 150}, {"k": "tab", "head": ["Week", "0", "1", "2", "3", "4", "5", "6"], "rows": [["cm", "0", "15", "35", "60", "70", "80", "85"]], "first": true, "top": [[1, 2, "+ 15"], [2, 3, "+ 20"], [3, 4, "+ 25"], [4, 5, "+ 10"], [5, 6, "+ 10"], [6, 7, "+ 5"]]}]], ["b) says 60 cm at week 4. Check week 4 in the table.", [{"k": "own", "marks": [["ring", 393.0, 59.73, 32, 32], ["ring", 391.0, 240, 36, 34]], "h": 170}, {"k": "tab", "head": ["Week", "0", "1", "2", "3", "4", "5", "6"], "rows": [["cm", "0", "15", "35", "60", "70", "80", "85"]], "first": true, "hc": [5]}]], ["So check each sentence. Circle all that are true.", {"k": "cards", "items": ["a) Week 1 to 2 it grows 20 cm.", "b) It is 60 cm at week 4.", "c) Week 4 to 5 it grows 10 cm.", "d) It grows least in week 5 to 6."], "w": 1}]]}
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Go up from Sunday to the dot: 20 °C.",
+   "I need a day with 30 °C or 10 °C.",
+   "Tuesday is 30 °C.",
+   "30 − 20 = 10.",
+   "So Sunday and Tuesday work."
+  ],
+  "why": "The difference tells how far apart the 2 dots are.",
+  "say": [
+   "Read both dots.",
+   "Then subtract.",
+   "Sunday and Tuesday:",
+   "30 − 20 = 10"
+  ],
+  "answer": "Sunday and Tuesday: 30 − 20 = 10 · Monday and Friday: 35 − 25 = 10 · Wednesday and Saturday: 30 − 20 = 10. Also Sunday and Wednesday, Tuesday and Saturday, Thursday and Friday.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Sunday and ?: ? − 20 = 10"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Sunday and ?: ? − 20 = 10"]}], [{"k": "own"}, {"k": "eq", "rows": ["Sunday and ?: 30 − 20 = 10"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["oval", 112.42857142857144, 143.0, 36, 36, "r"], ["oval", 266.14285714285717, 70.5, 36, 36, "r"]]}, {"k": "eq", "rows": ["Sunday and Tuesday: 30 − 20 = 10", "Monday and Friday: 35 − 25 = 10", "Wednesday and Saturday: 30 − 20 = 10"]}]]}
  }
 }

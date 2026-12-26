@@ -15,8 +15,9 @@
   {"n": 13, "say": "Make a story map with toys.", "ask": "What is your route?", "look_for": {"right": "A path with toys along it; children tell the route.", "mistake": "Puts the toys in a pile with no path."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "Where do you start?", "look_for": {"right": "a line traced along the path to Grandma's house", "mistake": "Goes off the path."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What do we see next on the way?", "look_for": {"right": "the mud", "mistake": "Picks what comes before the river."}},
-  {"n": 16, "say": "Let's check our answers.", "ask": "What comes after the river?", "look_for": {"right": "1: a line along the path to Grandma's house · 2: the mud", "mistake": "Circles the grass: picks what comes before the river."}},
-  {"n": 17, "say": "Follow the map path to the end.", "ask": "Where does the map lead?", "look_for": {"right": "To the park.", "mistake": "Names the shop as the end."}},
-  {"n": 18, "say": "Follow the map.", "ask": "Where does the map lead?", "look_for": {"right": "The cave.", "mistake": "Circles the tree in the forest."}},
-  {"n": 19, "say": "Draw where your route ends.", "ask": "Where does your route end?", "look_for": {"right": "Any place drawn at the end of the path.", "mistake": "Draws it in the middle of the path."}}
+  {"n": 16, "say": "Walk along the path with your finger.", "ask": "What comes first? What comes next?", "look_for": {"right": "I pass the tree, the duck and the river. Any 3 things work. The story follows the path.", "mistake": "Tells the story in a different order from the path."}},
+  {"n": 17, "say": "Let's check our answers.", "ask": "What comes after the river?", "look_for": {"right": "1: a line along the path to Grandma's house · 2: the mud · 3: I pass the tree, the duck and the river. Any 3 things work. The story follows the path.", "mistake": "Circles the grass: picks what comes before the river."}},
+  {"n": 18, "say": "Follow the map path to the end.", "ask": "Where does the map lead?", "look_for": {"right": "To the park.", "mistake": "Names the shop as the end."}},
+  {"n": 19, "say": "Follow the map.", "ask": "Where does the map lead?", "look_for": {"right": "The cave.", "mistake": "Circles the tree in the forest."}},
+  {"n": 20, "say": "Draw where your route ends.", "ask": "Where does your route end?", "look_for": {"right": "Any place drawn at the end of the path.", "mistake": "Draws it in the middle of the path."}}
  ]}

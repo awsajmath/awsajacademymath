@@ -539,73 +539,38 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the fraction of children with no glasses.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "All the people are 12/12. Take away the adults.",
-   "12/12 − 7/12 = 5/12. The children are 5/12.",
-   "Now take away the children with glasses, 2/12.",
-   "So 5/12 − 2/12 = 3/12. The children with no glasses are 3/12."
+   "Shade 7 parts of the first bar.",
+   "3 parts must be left.",
+   "7 − 3 = 4, so cross out 4 parts.",
+   "So 7 eighths − 4 eighths = 3 eighths."
   ],
-  "why": "First find all the children. Then take away the children with glasses.",
+  "why": "The parts are all eighths, so subtract the numerators.",
   "say": [
-   "Take away the adults.",
-   "Take away the children with glasses.",
-   "The parts are still twelfths."
+   "7 parts, take away 4 parts,",
+   "leaves 3 parts.",
+   "7/8 − 4/8 = 3/8"
   ],
-  "answer": "The children with no glasses are 3/12 of the people.",
-  "pic": {
-   "fp": "1s81kmb",
-   "make": [
-    ["Take 12 counters for 12 people. 12/12 is all the people.", {"k": "gk", "p": [["cu", [[12, "y"]], {"per": 12}]]}],
-    ["7/12 are adults. Make 7 counters red. The others are children. How many children?", {"k": "gk", "p": [["cu", [[7, "r"], [5, "y"]], {"per": 12}]]}],
-    ["5 counters are children: 5/12. Make them blue.", {"k": "gk", "p": [["cu", [[7, "r"], [5, "b"]], {"per": 12}]]}],
-    ["2/12 are children with glasses. Put 2 green counters on 2 blue counters. Who has no glasses?", {"k": "gk", "p": [["cu", [[7, "r"], [5, "b"]], {"per": 12}], ["row", ["t", "glasses:"], ["cu", [[2, "g"]], {"per": 12}]]]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 7/12 and 2/12. We look for children with no glasses.", {"k": "own"}],
-    ["Draw a bar for all the people. Color 7/12 for adults. 12/12 − 7/12 = ?", [{"k": "own", "marks": [["ring", -6, 3, 232, 98]], "h": 150, "crop": [-10, 0, 358, 204]}, {"k": "bar", "rows": [{"top": "all the people: 12/12", "parts": [[7, "adults 7/12", "o"], [5, "children ?", "w"]]}]}]],
-    ["12/12 − 7/12 = 5/12. The children are 5/12.", [{"k": "own", "marks": [["ring", -6, 3, 232, 98]], "h": 150, "crop": [-10, 0, 358, 204]}, {"k": "bar", "rows": [{"top": "all the people: 12/12", "parts": [[7, "adults 7/12", "o"], [5, "children 5/12", "g"]]}]}]],
-    ["2/12 are children with glasses. Mark them in the children's part.", [{"k": "own", "marks": [["ring", -6, 104, 345, 98]], "h": 150, "crop": [-10, 0, 358, 204]}, {"k": "bar", "rows": [{"top": "all the people: 12/12", "parts": [[7, "adults 7/12", "o"], [2, "2/12", "p"], [3, "?", "g"]], "under": [[1, 1, "glasses"], [2, 2, "no glasses"]]}]}]],
-    ["So take 2/12 from 5/12. Write the fraction of children with no glasses.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "all the people: 12/12", "parts": [[7, "adults 7/12", "o"], [2, "2/12", "p"], [3, "?", "g"]], "under": [[1, 2, "children 5/12"]]}]}]]
-   ]
-  },
-  "fill": ["3/12"]
+  "answer": "7/8 − 4/8 = 3/8 · 5/8 − 2/8 = 3/8. The top numbers differ by 3. Also 4 and 1.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["7/8 − ?/8 = 3/8"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["7/8 − ?/8 = 3/8"]}], [{"k": "own"}, {"k": "eq", "rows": ["7/8 − ?/8 = 3/8"]}], {"k": "own"}, [{"k": "own", "marks": [["fill", 8.0, 4, 78.0, 74, "b"], ["fill", 86.0, 4, 78.0, 74, "b"], ["fill", 164.0, 4, 78.0, 74, "b"], ["fill", 242.0, 4, 78.0, 74, "b"], ["fill", 320.0, 4, 78.0, 74, "b"], ["fill", 398.0, 4, 78.0, 74, "b"], ["fill", 476.0, 4, 78.0, 74, "b"], ["x", 256.0, 16, 50.0, 50], ["x", 334.0, 16, 50.0, 50], ["x", 412.0, 16, 50.0, 50], ["x", 490.0, 16, 50.0, 50], ["fill", 8.0, 104, 78.0, 74, "b"], ["fill", 86.0, 104, 78.0, 74, "b"], ["fill", 164.0, 104, 78.0, 74, "b"], ["fill", 242.0, 104, 78.0, 74, "b"], ["fill", 320.0, 104, 78.0, 74, "b"], ["x", 256.0, 116, 50.0, 50], ["x", 334.0, 116, 50.0, 50]]}, {"k": "eq", "rows": ["7/8 − 4/8 = 3/8", "5/8 − 2/8 = 3/8"]}]]}
  },
  "youdo-7": {
-  "goal": "We find: the missing numerators.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "First one: the parts are elevenths. 10 − ? = 7.",
-   "Count on from 7 to 10 to find the numerator.",
-   "Second one: 2 wholes are 8/4. 15 − ? = 8.",
-   "Count on from 8 to 15 to find the numerator.",
-   "So the missing numerators are 3 and 7: 10/11 − 3/11 = 7/11 and 15/4 − 7/4 = 2."
+   "1 whole is 4 fourths.",
+   "The numerators must differ by 4: 9 and 5.",
+   "9 fourths − 5 fourths = 4 fourths.",
+   "So the answer is 1."
   ],
-  "why": "Change 2 wholes to fourths first. Then all the parts are the same size.",
+  "why": "4 fourths are 1 whole.",
   "say": [
-   "10 take away what is 7?",
-   "2 wholes are 8 fourths.",
-   "15 take away what is 8?"
+   "4 fourths make 1.",
+   "8 fourths make 2.",
+   "9/4 − 5/4 = 1"
   ],
-  "answer": "The missing numerators are 3 and 7. 10/11 − 3/11 = 7/11 and 15/4 − 7/4 = 2.",
-  "pic": {
-   "fp": "1lggske",
-   "make": [
-    ["Take 10 pieces. Each piece is 1/11.", {"k": "bar", "rows": [{"parts": [[1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"]]}]}],
-    ["We want 7 pieces left. How many pieces do you take away?", {"k": "bar", "rows": [{"parts": [[1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"]]}, {"parts": [[1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [1, "1/11", "o"], [3, "?", "w", "d"]]}]}],
-    ["Take 15 pieces of 1/4. Put them together to make wholes.", {"k": "frac", "items": [[15, 4]]}],
-    ["We want 2 wholes left. How many fourths make 2 wholes?", {"k": "frac", "items": [[4, 4], [4, 4]]}],
-    ["2 wholes are 8 fourths. Start with 15 fourths. How many do you take away?", {"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"]]}, {"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [7, "?", "w", "d"]]}]}]
-   ],
-   "see": [
-    ["Look at the 2 number sentences. In each one, a top number is missing.", {"k": "own"}],
-    ["Look at the first one. The parts are elevenths. Think: 10 − ? = 7.", [{"k": "own", "marks": [["ring", 4, 2, 335, 104]], "h": 170}, {"k": "line", "lo": 0, "hi": 11, "step": 1, "jumps": [[10, 7, "− ?"]]}]],
-    ["Look at the second one. The answer is 2 wholes. How many fourths is that?", [{"k": "own", "marks": [["ring", 14, 128, 315, 104]], "h": 170}, {"k": "frac", "items": [[4, 4], [4, 4]]}]],
-    ["4 + 4 = 8. 2 wholes are 8/4.", [{"k": "own", "marks": [["ring", 14, 128, 315, 104]], "h": 170}, {"k": "frac", "items": [[4, 4, "4/4"], [4, 4, "4/4"]]}]],
-    ["The parts are fourths. Think: 15 − ? = 8.", [{"k": "own", "marks": [["ring", 14, 128, 315, 104]], "h": 170}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "jumps": [[15, 8, "− ?"]]}]],
-    ["So write the missing top number in each box.", {"k": "own"}]
-   ]
-  },
-  "box": ["3", "7"]
+  "answer": "9/4 − 5/4 = 1 · 11/4 − 3/4 = 2 · 7/4 − 3/4 = 1. The numerators differ by 4, 8, 12 and so on.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/4 − ?/4 = 1"]}]], "write": [{"k": "eq", "rows": ["?/4 − ?/4 = 1"]}, {"k": "eq", "rows": ["9/4 − 5/4 = 1"]}, {"k": "eq", "rows": ["9/4 − 5/4 = 1"]}, {"k": "eq", "rows": ["9/4 − 5/4 = 1", "11/4 − 3/4 = 2", "7/4 − 3/4 = 1"]}]}
  },
  "youdo-8": {
   "goal": "We find: the missing part.",

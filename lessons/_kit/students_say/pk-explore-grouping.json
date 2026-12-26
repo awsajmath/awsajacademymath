@@ -18,6 +18,8 @@
   "f3bd6c921b": "*2 in each* field. / I count the fields. | [3] groups of 2. / 6 sheep in all.",
   "50517f284a": "*2 in each* loop. | [3] groups of 2. / 6 balls in all.",
   "b1cc955ac8": "*3 in each* loop. / 1 is *left over*. | [2] groups of 3. / [1] left over.",
-  "ac8291f259": "*4 in each* field. / I count the fields. | [2] groups of 4. / 8 cows in all."
+  "ac8291f259": "*4 in each* field. / I count the fields. | [2] groups of 4. / 8 cows in all.",
+  "32ee3b2108": "Every loop has the same number. / Use all the sheep. | 2 in each group works, / and [4] in each group works.",
+  "33b5911078": "Put the same number / of sheep in each field. | There are 3 equal groups of [2]."
  }
 }

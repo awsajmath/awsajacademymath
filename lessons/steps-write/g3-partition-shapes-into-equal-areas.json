@@ -347,36 +347,21 @@
   "answer": "Rashid is not right: the parts have 2, 2 and 4 squares, so they are not thirds."
  },
  "youdo-6": {
-  "goal": "We decide: who shaded more, Amira or Omar?",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "The 2 squares are the same size.",
-   "Each square is cut into 4 equal parts.",
-   "Amira shaded 1 part: 1/4. Omar shaded 1 part: 1/4.",
-   "So Amira and Omar shaded the same area. Circle The same."
+   "Count the small squares: 16.",
+   "16 ÷ 4 = 4, so each part has 4 squares.",
+   "Split the first into 4 rows. Split the second into 4 blocks of 2 by 2.",
+   "So 1 part is 1 fourth of each square."
   ],
-  "why": "1/4 of a square is the same area as 1/4 of another square of the same size. The shape can be different.",
+  "why": "Equal parts have the same area.",
   "say": [
-   "The squares are the same size.",
-   "Both shaded 1 fourth.",
-   "The areas are the same."
+   "Each part has 4 small squares.",
+   "1 part is 1 fourth",
+   "of each square."
   ],
-  "answer": "The same. Both shaded 1/4 of a square of the same size.",
-  "pic": {
-   "fp": "1jpelob",
-   "make": [
-    ["Take 2 paper squares of the same size.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "t": "Amira"}, {"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "t": "Omar"}]}],
-    ["Fold Amira's square corner to corner, 2 times. Fold Omar's square into 4 equal strips.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "t": "Amira", "cut": [[0, 2], [1, 3]]}, {"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "t": "Omar", "cut": [[0, 1, 4, 1], [0, 2, 4, 2], [0, 3, 4, 3]]}]}],
-    ["Cut out 1 triangle from Amira's square. Cut it into 3 pieces, like this.", {"k": "gk", "p": [["grid", 10, 6, {"p": [[[[0, 5], [8, 5], [6, 3], [2, 3]], "b"], [[[4, 1], [4, 3], [2, 3]], "g"], [[[4, 1], [6, 3], [4, 3]], "o"]]}]]}],
-    ["Turn the green piece into the corner. Do the same with orange. Compare with Omar's purple strip.", {"k": "gk", "p": [["grid", 10, 9, {"p": [[[[0, 5], [8, 5], [6, 3], [2, 3]], "b"], [[[0, 5], [0, 3], [2, 3]], "g"], [[[4, 1], [6, 3], [4, 3]], "o"], [[[0, 6], [8, 6], [8, 8], [0, 8]], "p"]]}]]}]
-   ],
-   "see": [
-    ["Look at the 2 squares. They are the same size.", {"k": "own"}],
-    ["Each square is cut into equal parts. Count the parts in each square. How many?", {"k": "own", "marks": [["ring", 1, 1, 140, 140], ["ring", 193, 1, 140, 140]], "crop": [-4, -4, 342, 190]}],
-    ["There are 4 equal parts in each square. Amira shaded 1 part. Omar shaded 1 part.", {"k": "own", "marks": [["t", 71, 24, "1", "r"], ["t", 116, 71, "2", "r"], ["t", 71, 118, "3", "r"], ["t", 26, 71, "4", "r"], ["t", 263, 22.0, "1", "r"], ["t", 263, 54.5, "2", "r"], ["t", 263, 87.0, "3", "r"], ["t", 263, 119.5, "4", "r"]]}],
-    ["Draw 2 bars of the same length for the 2 squares. Amira's 1/4 is colored. Color 1/4 for Omar.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "Amira", "n": [4, 1, "", "b"], "shade": 1}, {"lab": "Omar", "n": [4, 1, "", "w"]}]}]],
-    ["So compare the 2 shaded parts. Circle Amira, Omar or The same.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["Amira", "Omar", "The same"]}]]
-   ]
-  }
+  "answer": "1 part is 1 fourth of each square. Check: every part has 4 small squares.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["fill", 50, 3, 58, 58, "r"], ["fill", 108, 3, 58, 58, "r"], ["fill", 166, 3, 58, 58, "r"], ["fill", 224, 3, 58, 58, "r"], ["line", 50, 61, 282, 61, "b"], ["line", 50, 119, 282, 119, "b"], ["line", 50, 177, 282, 177, "b"], ["fill", 358, 3, 58, 58, "r"], ["fill", 416, 3, 58, 58, "r"], ["fill", 358, 61, 58, 58, "r"], ["fill", 416, 61, 58, 58, "r"], ["line", 474, 3, 474, 235, "b"], ["line", 358, 119, 590, 119, "b"]]}]}
  },
  "youdo-7": {
   "goal": "We find: how to split the rectangle into 3 equal parts with at least 2 different shapes.",

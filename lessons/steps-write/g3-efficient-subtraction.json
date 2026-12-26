@@ -106,7 +106,64 @@
    "4 fourths is 1 whole."
   ],
   "answer": "4 fourths = 1 whole.",
-  "keep": [{"k": "gk", "p": [["fr", [[0, 4, "whole"]]]]}, {"k": "gk", "p": [["fr", [[4, 4, "4 fourths"]]]]}, {"k": "gk", "p": [["fr", [[4, 4, "4 fourths"], [1, 1, "1 whole", "g"]]], ["eq", "4 fourths = {b:1 whole}", 34]]}]
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "fr",
+      [
+       [
+        0,
+        4,
+        "whole"
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "fr",
+      [
+       [
+        4,
+        4,
+        "4 fourths"
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "fr",
+      [
+       [
+        4,
+        4,
+        "4 fourths"
+       ],
+       [
+        1,
+        1,
+        "1 whole",
+        "g"
+       ]
+      ]
+     ],
+     [
+      "eq",
+      "4 fourths = {b:1 whole}",
+      34
+     ]
+    ]
+   }
+  ]
  },
  "wedo-1": {
   "goal": "We find: 5,900 − 1,652.",
@@ -123,10 +180,81 @@
    "It is 4,248."
   ],
   "answer": "5,899 − 1,651 = 4,248.",
-  "keep": [{"k": "gk", "p": [["eq", "5,900 − 1 = {b:5,899}", 36], ["eq", "1,652 − 1 = {b:1,651}", 36]]}, {"k": "col", "op": "−", "rows": ["5,899", "1,651"], "ans": "__48", "hi": [0, 1], "heads": true}, {"k": "col", "op": "−", "rows": ["5,899", "1,651"], "ans": "4,248", "hi": [2, 3], "heads": true}, [{"k": "col", "op": "−", "rows": ["5,899", "1,651"], "ans": "4,248", "hi": [], "heads": true}, {"k": "gk", "p": [["eq", "5,899 − 1,651 = {b:4,248}", 34]]}]]
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "eq",
+      "5,900 − 1 = {b:5,899}",
+      36
+     ],
+     [
+      "eq",
+      "1,652 − 1 = {b:1,651}",
+      36
+     ]
+    ]
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "5,899",
+     "1,651"
+    ],
+    "ans": "__48",
+    "hi": [
+     0,
+     1
+    ],
+    "heads": true
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "5,899",
+     "1,651"
+    ],
+    "ans": "4,248",
+    "hi": [
+     2,
+     3
+    ],
+    "heads": true
+   },
+   [
+    {
+     "k": "col",
+     "op": "−",
+     "rows": [
+      "5,899",
+      "1,651"
+     ],
+     "ans": "4,248",
+     "hi": [],
+     "heads": true
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "5,899 − 1,651 = {b:4,248}",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
  },
  "wedo-2": {
-  "boxes": ["5,385", "5,385", "5,386"],
+  "boxes": [
+   "5,385",
+   "5,385",
+   "5,386"
+  ],
   "goal": "We find: 7,385 − 1,999.",
   "steps": [
    "1,999 is 1 less than 2,000.",
@@ -141,10 +269,145 @@
    "It is 5,386."
   ],
   "answer": "7,385 − 2,000 = 5,385, then 5,385 + 1 = 5,386.",
-  "keep": [{"k": "line", "lo": 1997, "hi": 2002, "step": 1, "lab": [1997, 1999, 2000, 2002], "pts": [[1999, "", "r"], [2000, "", "b"]], "jumps": [[1999, 2000, "+1"]]}, {"k": "gk", "p": [["nl", 4000, 8000, 500, {"j": [[7385, 5385, "−2,000", 1]], "m": {"7385": "r", "5385": "b"}, "l": [4000, 8000]}], ["eq", "7,385 − 2,000 = {b:5,385}"]]}, {"k": "gk", "p": [["nl", 5383, 5389, 1, {"j": [[5385, 5386, "+1", 1]], "m": {"5385": "b", "5386": "?"}, "l": [5383, 5389]}], ["eq", "5,385 + 1 = [?]"]]}, {"k": "gk", "p": [["nl", 5383, 5389, 1, {"j": [[5385, 5386, "+1", 1]], "m": {"5385": "b", "5386": "r"}, "l": [5383, 5389]}], ["eq", "5,385 + 1 = {r:5,386}"]]}]
+  "keep": [
+   {
+    "k": "line",
+    "lo": 1997,
+    "hi": 2002,
+    "step": 1,
+    "lab": [
+     1997,
+     1999,
+     2000,
+     2002
+    ],
+    "pts": [
+     [
+      1999,
+      "",
+      "r"
+     ],
+     [
+      2000,
+      "",
+      "b"
+     ]
+    ],
+    "jumps": [
+     [
+      1999,
+      2000,
+      "+1"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      4000,
+      8000,
+      500,
+      {
+       "j": [
+        [
+         7385,
+         5385,
+         "−2,000",
+         1
+        ]
+       ],
+       "m": {
+        "7385": "r",
+        "5385": "b"
+       },
+       "l": [
+        4000,
+        8000
+       ]
+      }
+     ],
+     [
+      "eq",
+      "7,385 − 2,000 = {b:5,385}"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      5383,
+      5389,
+      1,
+      {
+       "j": [
+        [
+         5385,
+         5386,
+         "+1",
+         1
+        ]
+       ],
+       "m": {
+        "5385": "b",
+        "5386": "?"
+       },
+       "l": [
+        5383,
+        5389
+       ]
+      }
+     ],
+     [
+      "eq",
+      "5,385 + 1 = [?]"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      5383,
+      5389,
+      1,
+      {
+       "j": [
+        [
+         5385,
+         5386,
+         "+1",
+         1
+        ]
+       ],
+       "m": {
+        "5385": "b",
+        "5386": "r"
+       },
+       "l": [
+        5383,
+        5389
+       ]
+      }
+     ],
+     [
+      "eq",
+      "5,385 + 1 = {r:5,386}"
+     ]
+    ]
+   }
+  ]
  },
  "youdo-2": {
-  "boxes": ["27", "27", "28"],
+  "boxes": [
+   "27",
+   "27",
+   "28"
+  ],
   "goal": "We find: 2,027 − 1,999.",
   "steps": [
    "1,999 is 1 less than 2,000.",
@@ -159,7 +422,138 @@
    "It is 28."
   ],
   "answer": "2,027 − 2,000 = 27, then 27 + 1 = 28.",
-  "keep": [{"k": "line", "lo": 1997, "hi": 2002, "step": 1, "lab": [1997, 1999, 2000, 2002], "pts": [[1999, "", "r"], [2000, "", "b"]], "jumps": [[1999, 2000, "+1"]]}, {"k": "gk", "p": [["nl", 0, 2500, 500, {"j": [[2027, 27, "−2,000", 1]], "m": {"2027": "r", "27": "b"}, "l": [500, 2500]}], ["eq", "2,027 − 2,000 = {b:27}"]]}, {"k": "gk", "p": [["nl", 25, 31, 1, {"j": [[27, 28, "+1", 1]], "m": {"27": "b", "28": "?"}, "l": [25, 31]}], ["eq", "27 + 1 = [?]"]]}, {"k": "gk", "p": [["nl", 25, 31, 1, {"j": [[27, 28, "+1", 1]], "m": {"27": "b", "28": "r"}, "l": [25, 31]}], ["eq", "27 + 1 = {r:28}"]]}]
+  "keep": [
+   {
+    "k": "line",
+    "lo": 1997,
+    "hi": 2002,
+    "step": 1,
+    "lab": [
+     1997,
+     1999,
+     2000,
+     2002
+    ],
+    "pts": [
+     [
+      1999,
+      "",
+      "r"
+     ],
+     [
+      2000,
+      "",
+      "b"
+     ]
+    ],
+    "jumps": [
+     [
+      1999,
+      2000,
+      "+1"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      0,
+      2500,
+      500,
+      {
+       "j": [
+        [
+         2027,
+         27,
+         "−2,000",
+         1
+        ]
+       ],
+       "m": {
+        "2027": "r",
+        "27": "b"
+       },
+       "l": [
+        500,
+        2500
+       ]
+      }
+     ],
+     [
+      "eq",
+      "2,027 − 2,000 = {b:27}"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      25,
+      31,
+      1,
+      {
+       "j": [
+        [
+         27,
+         28,
+         "+1",
+         1
+        ]
+       ],
+       "m": {
+        "27": "b",
+        "28": "?"
+       },
+       "l": [
+        25,
+        31
+       ]
+      }
+     ],
+     [
+      "eq",
+      "27 + 1 = [?]"
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "nl",
+      25,
+      31,
+      1,
+      {
+       "j": [
+        [
+         27,
+         28,
+         "+1",
+         1
+        ]
+       ],
+       "m": {
+        "27": "b",
+        "28": "r"
+       },
+       "l": [
+        25,
+        31
+       ]
+      }
+     ],
+     [
+      "eq",
+      "27 + 1 = {r:28}"
+     ]
+    ]
+   }
+  ]
  },
  "youdo-5": {
   "goal": "We find: 5,147 − 997.",
@@ -178,7 +572,14 @@
   "answer": "5,147 − 997 = 4,150."
  },
  "youdo-7": {
-  "mid": {"2": ["1"], "3": ["2,562"]},
+  "mid": {
+   "2": [
+    "1"
+   ],
+   "3": [
+    "2,562"
+   ]
+  },
   "goal": "We decide: why does Eman add 1?",
   "steps": [
    "Eman must take away 1,999.",
@@ -193,7 +594,66 @@
    "Eman adds 1 back."
   ],
   "answer": "Eman took away 1 too many, so Eman adds 1 back. The answer is 2,563.",
-  "keep": [0, 0, 1, [{"k": "bar", "rows": [{"lab": "took", "parts": [[1999, "1,999", "r"], [700, "1 too many", "g"]], "top": "2,000"}, {"lab": "need", "parts": [[1999, "1,999", "b"]]}]}, {"k": "gk", "p": [["t", "the 1 part is drawn big", "m", 20], ["t", "Eman adds 1 back", "b", 30], ["eq", "2,562 + 1 = 2,563", 32]]}]]
+  "keep": [
+   0,
+   0,
+   1,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "lab": "took",
+       "parts": [
+        [
+         1999,
+         "1,999",
+         "r"
+        ],
+        [
+         700,
+         "1 too many",
+         "g"
+        ]
+       ],
+       "top": "2,000"
+      },
+      {
+       "lab": "need",
+       "parts": [
+        [
+         1999,
+         "1,999",
+         "b"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "t",
+       "the 1 part is drawn big",
+       "m",
+       20
+      ],
+      [
+       "t",
+       "Eman adds 1 back",
+       "b",
+       30
+      ],
+      [
+       "eq",
+       "2,562 + 1 = 2,563",
+       32
+      ]
+     ]
+    }
+   ]
+  ]
  },
  "wedo-3": {
   "goal": "We decide: is 6,800 − 4,538 = 6,799 − 4,537?",
@@ -210,7 +670,86 @@
    "It is True."
   ],
   "answer": "True. Both numbers are 1 less, so the difference is the same.",
-  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"lab": "", "parts": [[6800, "6,800", "r"]]}, {"lab": "", "parts": [[4538, "4,538", "b"], [2262, "2,262", "g"]]}, {"lab": "", "parts": [[6799, "6,799", "r"]]}, {"lab": "", "parts": [[4537, "4,537", "b"], [2262, "2,262", "g"]]}]}, {"k": "gk", "p": [["opt", [["True", "now"], "False"], {"per": 4}]]}]]
+  "keep": [
+   0,
+   1,
+   2,
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "lab": "",
+       "parts": [
+        [
+         6800,
+         "6,800",
+         "r"
+        ]
+       ]
+      },
+      {
+       "lab": "",
+       "parts": [
+        [
+         4538,
+         "4,538",
+         "b"
+        ],
+        [
+         2262,
+         "2,262",
+         "g"
+        ]
+       ]
+      },
+      {
+       "lab": "",
+       "parts": [
+        [
+         6799,
+         "6,799",
+         "r"
+        ]
+       ]
+      },
+      {
+       "lab": "",
+       "parts": [
+        [
+         4537,
+         "4,537",
+         "b"
+        ],
+        [
+         2262,
+         "2,262",
+         "g"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "opt",
+       [
+        [
+         "True",
+         "now"
+        ],
+        "False"
+       ],
+       {
+        "per": 4
+       }
+      ]
+     ]
+    }
+   ]
+  ]
  },
  "youdo-4": {
   "goal": "We decide: which are equal to 3,000 − 1,276?",
@@ -228,25 +767,137 @@
    "Circle 3 cards."
   ],
   "answer": "2,999 − 1,275, 3,001 − 1,277 and 3,010 − 1,286 are equal to it.",
-  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", [["2,999 − 1,275", "now"], ["3,001 − 1,277", "now"], ["2,999 − 1,276", "dim"], ["3,010 − 1,286", "now"]], {"per": 2}], ["tbl", [["card", "first", "second"], ["2,999 − 1,275", "1 less", "1 less"], ["3,001 − 1,277", "1 more", "1 more"], ["2,999 − 1,276", "1 less", "same"], ["3,010 − 1,286", "10 more", "10 more"]]]]}]
+  "keep": [
+   0,
+   1,
+   2,
+   3,
+   {
+    "k": "gk",
+    "p": [
+     [
+      "opt",
+      [
+       [
+        "2,999 − 1,275",
+        "now"
+       ],
+       [
+        "3,001 − 1,277",
+        "now"
+       ],
+       [
+        "2,999 − 1,276",
+        "dim"
+       ],
+       [
+        "3,010 − 1,286",
+        "now"
+       ]
+      ],
+      {
+       "per": 2
+      }
+     ],
+     [
+      "tbl",
+      [
+       [
+        "card",
+        "first",
+        "second"
+       ],
+       [
+        "2,999 − 1,275",
+        "1 less",
+        "1 less"
+       ],
+       [
+        "3,001 − 1,277",
+        "1 more",
+        "1 more"
+       ],
+       [
+        "2,999 − 1,276",
+        "1 less",
+        "same"
+       ],
+       [
+        "3,010 − 1,286",
+        "10 more",
+        "10 more"
+       ]
+      ]
+     ]
+    ]
+   }
+  ]
  },
  "youdo-6": {
-  "mid": {"3": ["1", "2", "1", "9", "2", "7"]},
-  "goal": "We find: how many lights are not blue.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Take 3 from both: 3,002 − 3 = 2,999.",
-   "1,785 − 3 = 1,782.",
-   "2,999 − 1,782 = 1,217. No exchange.",
-   "So 1,217 lights are not blue."
+   "4,003 has 0 tens and 0 hundreds. I must exchange.",
+   "Subtract 4 from both numbers.",
+   "4,003 − 4 = 3,999 and 1,256 − 4 = 1,252.",
+   "So 3,999 − 1,252 = 2,747, with no exchange."
   ],
-  "why": "Both numbers are 3 less, and the gap stays the same.",
+  "why": "The difference stays the same when both numbers change the same way.",
   "say": [
-   "Take 3 from both.",
-   "2,999 − 1,782 = 1,217.",
-   "1,217 lights are not blue."
+   "Get to 3,999 or a little less.",
+   "4,003 − 1,256 = 3,999 − 1,252"
   ],
-  "answer": "2,999 − 1,782 = 1,217 lights are not blue.",
-  "keep": [2, 2, 3, {"k": "gk", "p": [["bar", [["", [[1785, "1,785 blue", "b"], [1217, "1,217 not blue", "y"]]]], {"top": "3,002 lights"}], ["eq", "2,999 − 1,782 = {b:1,217}", 34]]}]
+  "answer": "4,003 − 1,256 = 3,999 − 1,252 · 4,003 − 1,256 = 3,998 − 1,251. Also 3,997 − 1,250. The difference is 2,747.",
+  "pic": {
+   "first": true,
+   "see": [
+    [
+     "Look at the question. What can we choose?",
+     {
+      "k": "eq",
+      "rows": [
+       "4,003 − 1,256 = ? − ?"
+      ]
+     }
+    ]
+   ],
+   "write": [
+    {
+     "k": "eq",
+     "rows": [
+      "4,003 − 1,256 = ? − ?"
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4,003 − 1,256 = ? − ?"
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4,003 − 1,256 = 3,999 − 1,252"
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4,003 − 1,256 = 3,999 − 1,252",
+      "4,003 − 1,256 = 3,998 − 1,251"
+     ]
+    }
+   ]
+  },
+  "mid": {
+   "3": [
+    "1",
+    "2",
+    "1",
+    "9",
+    "2",
+    "7"
+   ]
+  }
  },
  "ido-0": {
   "goal": "We find: 3,008 − 2,990.",
@@ -266,19 +917,174 @@
   "pic": {
    "fp": "g5he9v",
    "make": [
-    ["Put 2 cards on a floor number line: 2,990 and 3,008.", {"k": "line", "lo": 2990, "hi": 3008, "step": 1, "lab": [2990, 3008], "ring": [2990, 3008]}],
-    ["Start at 2,990. Walk to the round number 3,000. Count 10 steps.", {"k": "line", "lo": 2990, "hi": 3008, "step": 1, "lab": [2990, 3000, 3008], "jumps": [[2990, 3000, "10 steps"]]}],
-    ["Walk on to 3,008. Count 8 more steps.", {"+": 1, "jumps": [[2990, 3000, "10 steps"], [3000, 3008, "8 steps"]]}],
-    ["Put the steps together. How many steps did you walk in all?", {"+": 1, "jumps": [[2990, 3000, "10 steps"], [3000, 3008, "8 steps"], [2990, 3008, "?", "b"]]}]
+    [
+     "Put 2 cards on a floor number line: 2,990 and 3,008.",
+     {
+      "k": "line",
+      "lo": 2990,
+      "hi": 3008,
+      "step": 1,
+      "lab": [
+       2990,
+       3008
+      ],
+      "ring": [
+       2990,
+       3008
+      ]
+     }
+    ],
+    [
+     "Start at 2,990. Walk to the round number 3,000. Count 10 steps.",
+     {
+      "k": "line",
+      "lo": 2990,
+      "hi": 3008,
+      "step": 1,
+      "lab": [
+       2990,
+       3000,
+       3008
+      ],
+      "jumps": [
+       [
+        2990,
+        3000,
+        "10 steps"
+       ]
+      ]
+     }
+    ],
+    [
+     "Walk on to 3,008. Count 8 more steps.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        2990,
+        3000,
+        "10 steps"
+       ],
+       [
+        3000,
+        3008,
+        "8 steps"
+       ]
+      ]
+     }
+    ],
+    [
+     "Put the steps together. How many steps did you walk in all?",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        2990,
+        3000,
+        "10 steps"
+       ],
+       [
+        3000,
+        3008,
+        "8 steps"
+       ],
+       [
+        2990,
+        3008,
+        "?",
+        "b"
+       ]
+      ]
+     }
+    ]
    ],
    "see": [
-    ["Look at the 2 ends of the line. The numbers 2,990 and 3,008 are close.", {"k": "own", "marks": [["ring", 36, 103, 68, 30], ["ring", 296, 103, 68, 30]]}],
-    ["Start at 2,990. The first jump goes to the round number 3,000. It is 10.", {"k": "own", "marks": [["ring", 118, 12, 50, 28]]}],
-    ["The next jump goes from 3,000 to 3,008. It is 8.", {"k": "own", "marks": [["ring", 250, 12, 46, 28]]}],
-    ["So put the 2 jumps together. Add 10 and 8. Write the answer.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"parts": [[10, "10", "o"], [8, "8", "g"]], "top": "?"}]}]]
+    [
+     "Look at the 2 ends of the line. The numbers 2,990 and 3,008 are close.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        36,
+        103,
+        68,
+        30
+       ],
+       [
+        "ring",
+        296,
+        103,
+        68,
+        30
+       ]
+      ]
+     }
+    ],
+    [
+     "Start at 2,990. The first jump goes to the round number 3,000. It is 10.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        118,
+        12,
+        50,
+        28
+       ]
+      ]
+     }
+    ],
+    [
+     "The next jump goes from 3,000 to 3,008. It is 8.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        250,
+        12,
+        46,
+        28
+       ]
+      ]
+     }
+    ],
+    [
+     "So put the 2 jumps together. Add 10 and 8. Write the answer.",
+     [
+      {
+       "k": "own",
+       "h": 150
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           10,
+           "10",
+           "o"
+          ],
+          [
+           8,
+           "8",
+           "g"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      }
+     ]
+    ]
    ]
   },
-  "fill": ["18"]
+  "fill": [
+   "18"
+  ]
  },
  "ido-1": {
   "goal": "We find: what stays the same when we take 1 off both towers.",
@@ -298,16 +1104,180 @@
   "pic": {
    "fp": "16sf88r",
    "make": [
-    ["Build a red tower of 6 cubes. Build a blue tower of 4 cubes.", {"k": "own", "crop": [0, -2, 76, 172], "h": 230}],
-    ["Take 1 cube off the top of each tower. Now you have 5 and 3.", {"k": "own", "marks": [["x", 8, 6, 26, 26], ["x", 42, 58, 26, 26]], "crop": [0, -2, 76, 172], "h": 230}],
-    ["Take 1 cube off each tower again. How many more red cubes are there each time?", {"k": "own", "marks": [["x", 136, 32, 26, 26], ["x", 170, 84, 26, 26]], "crop": [0, -2, 204, 172], "h": 230}]
+    [
+     "Build a red tower of 6 cubes. Build a blue tower of 4 cubes.",
+     {
+      "k": "own",
+      "crop": [
+       0,
+       -2,
+       76,
+       172
+      ],
+      "h": 230
+     }
+    ],
+    [
+     "Take 1 cube off the top of each tower. Now you have 5 and 3.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "x",
+        8,
+        6,
+        26,
+        26
+       ],
+       [
+        "x",
+        42,
+        58,
+        26,
+        26
+       ]
+      ],
+      "crop": [
+       0,
+       -2,
+       76,
+       172
+      ],
+      "h": 230
+     }
+    ],
+    [
+     "Take 1 cube off each tower again. How many more red cubes are there each time?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "x",
+        136,
+        32,
+        26,
+        26
+       ],
+       [
+        "x",
+        170,
+        84,
+        26,
+        26
+       ]
+      ],
+      "crop": [
+       0,
+       -2,
+       204,
+       172
+      ],
+      "h": 230
+     }
+    ]
    ],
    "see": [
-    ["Look at the first 2 towers: 6 red cubes and 4 blue cubes.", {"k": "own", "marks": [["ring", 3, 1, 70, 166]]}],
-    ["Look at the red cubes above the blue tower. This is the difference.", {"k": "own", "marks": [["ring", 4, 2, 34, 55], ["t", 55, 30, "?", "r", 24]]}],
-    ["Take 1 cube off each tower: 5 and 3. Look at the difference again.", {"k": "own", "marks": [["ring", 132, 28, 34, 55], ["t", 183, 56, "?", "r", 24]]}],
-    ["Take 1 cube off again: 4 and 2. Look at the difference again.", {"k": "own", "marks": [["ring", 260, 54, 34, 55], ["t", 311, 82, "?", "r", 24]]}],
-    ["So write the 3 differences. Say what stays the same.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["6 − 4 = ?", "5 − 3 = ?", "4 − 2 = ?"]}]]
+    [
+     "Look at the first 2 towers: 6 red cubes and 4 blue cubes.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        3,
+        1,
+        70,
+        166
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the red cubes above the blue tower. This is the difference.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        4,
+        2,
+        34,
+        55
+       ],
+       [
+        "t",
+        55,
+        30,
+        "?",
+        "r",
+        24
+       ]
+      ]
+     }
+    ],
+    [
+     "Take 1 cube off each tower: 5 and 3. Look at the difference again.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        132,
+        28,
+        34,
+        55
+       ],
+       [
+        "t",
+        183,
+        56,
+        "?",
+        "r",
+        24
+       ]
+      ]
+     }
+    ],
+    [
+     "Take 1 cube off again: 4 and 2. Look at the difference again.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        260,
+        54,
+        34,
+        55
+       ],
+       [
+        "t",
+        311,
+        82,
+        "?",
+        "r",
+        24
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the 3 differences. Say what stays the same.",
+     [
+      {
+       "k": "own",
+       "h": 170
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6 − 4 = ?",
+        "5 − 3 = ?",
+        "4 − 2 = ?"
+       ]
+      }
+     ]
+    ]
    ]
   }
  },
@@ -330,19 +1300,229 @@
   "pic": {
    "fp": "dhukk5",
    "make": [
-    ["Try with small numbers. Put 7 red counters and 3 blue counters in rows.", {"k": "gk", "p": [["col", ["cu", [[7, "r"]], {"per": 11, "x": 0}], ["cu", [[3, "b"]], {"per": 11, "x": 0}]]]}],
-    ["Take 1 away from each row. Red still has 4 more than blue.", {"k": "gk", "p": [["col", ["cu", [[7, "r"]], {"per": 11, "x": 1}], ["cu", [[3, "b"]], {"per": 11, "x": 1}]]]}],
-    ["Do the same with 700 and 348. Take 1 away from each number.", {"k": "cards", "items": [["700", "take 1 away: 699"], ["348", "take 1 away: 347"]]}]
+    [
+     "Try with small numbers. Put 7 red counters and 3 blue counters in rows.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "cu",
+         [
+          [
+           7,
+           "r"
+          ]
+         ],
+         {
+          "per": 11,
+          "x": 0
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           3,
+           "b"
+          ]
+         ],
+         {
+          "per": 11,
+          "x": 0
+         }
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Take 1 away from each row. Red still has 4 more than blue.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "cu",
+         [
+          [
+           7,
+           "r"
+          ]
+         ],
+         {
+          "per": 11,
+          "x": 1
+         }
+        ],
+        [
+         "cu",
+         [
+          [
+           3,
+           "b"
+          ]
+         ],
+         {
+          "per": 11,
+          "x": 1
+         }
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Do the same with 700 and 348. Take 1 away from each number.",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "700",
+        "take 1 away: 699"
+       ],
+       [
+        "348",
+        "take 1 away: 347"
+       ]
+      ]
+     }
+    ]
    ],
    "see": [
-    ["Look at the columns. They show 699 − 347, not 700 − 348.", {"k": "own", "marks": [["ring", 83, 33, 146, 46], ["ring", 83, 83, 146, 46]]}],
-    ["Both numbers are 1 less.", [{"k": "own", "h": 150}, {"k": "tab", "head": ["", "First number", "Second number"], "rows": [["Start", "700", "348"], ["Take 1 away", "699", "347"]], "side": [[0, 1, "− 1"]]}]],
-    ["The orange part is 1 less and the whole is 1 less. The ? part stays the same.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "700", "parts": [[348, "348", "o"], [352, "?", "w"]]}, {"top": "699", "parts": [[347, "347", "o"], [352, "?", "w"]]}]}]],
-    ["Start with the ones: 9 − 7. We can do it. We do not exchange.", {"k": "own", "marks": [["ring", 183, 33, 46, 96]]}],
-    ["So subtract the ones, the tens and the hundreds. Write the answer.", {"k": "own"}]
+    [
+     "Look at the columns. They show 699 − 347, not 700 − 348.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        83,
+        33,
+        146,
+        46
+       ],
+       [
+        "ring",
+        83,
+        83,
+        146,
+        46
+       ]
+      ]
+     }
+    ],
+    [
+     "Both numbers are 1 less.",
+     [
+      {
+       "k": "own",
+       "h": 150
+      },
+      {
+       "k": "tab",
+       "head": [
+        "",
+        "First number",
+        "Second number"
+       ],
+       "rows": [
+        [
+         "Start",
+         "700",
+         "348"
+        ],
+        [
+         "Take 1 away",
+         "699",
+         "347"
+        ]
+       ],
+       "side": [
+        [
+         0,
+         1,
+         "− 1"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "The orange part is 1 less and the whole is 1 less. The ? part stays the same.",
+     [
+      {
+       "k": "own",
+       "h": 150
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "700",
+         "parts": [
+          [
+           348,
+           "348",
+           "o"
+          ],
+          [
+           352,
+           "?",
+           "w"
+          ]
+         ]
+        },
+        {
+         "top": "699",
+         "parts": [
+          [
+           347,
+           "347",
+           "o"
+          ],
+          [
+           352,
+           "?",
+           "w"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Start with the ones: 9 − 7. We can do it. We do not exchange.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        183,
+        33,
+        46,
+        96
+       ]
+      ]
+     }
+    ],
+    [
+     "So subtract the ones, the tens and the hundreds. Write the answer.",
+     {
+      "k": "own"
+     }
+    ]
    ]
   },
-  "box": [null, "3", "5", "2"]
+  "box": [
+   null,
+   "3",
+   "5",
+   "2"
+  ]
  },
  "wedo-0": {
   "goal": "We find: 704 − 696.",
@@ -362,15 +1542,164 @@
   "pic": {
    "fp": "1g1nnc4",
    "make": [
-    ["Put 2 cards on a floor number line: 696 and 704.", {"k": "line", "lo": 696, "hi": 704, "step": 1, "lab": [696, 704], "ring": [696, 704]}],
-    ["Start at 696. Walk to 700. Count 4 steps.", {"k": "line", "lo": 696, "hi": 704, "step": 1, "lab": [696, 700, 704], "jumps": [[696, 700, "4 steps"]]}],
-    ["Walk on to 704. Count 4 steps. How many steps is it in all?", {"+": 1, "jumps": [[696, 700, "4 steps"], [700, 704, "4 steps"], [696, 704, "?", "b"]]}]
+    [
+     "Put 2 cards on a floor number line: 696 and 704.",
+     {
+      "k": "line",
+      "lo": 696,
+      "hi": 704,
+      "step": 1,
+      "lab": [
+       696,
+       704
+      ],
+      "ring": [
+       696,
+       704
+      ]
+     }
+    ],
+    [
+     "Start at 696. Walk to 700. Count 4 steps.",
+     {
+      "k": "line",
+      "lo": 696,
+      "hi": 704,
+      "step": 1,
+      "lab": [
+       696,
+       700,
+       704
+      ],
+      "jumps": [
+       [
+        696,
+        700,
+        "4 steps"
+       ]
+      ]
+     }
+    ],
+    [
+     "Walk on to 704. Count 4 steps. How many steps is it in all?",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        696,
+        700,
+        "4 steps"
+       ],
+       [
+        700,
+        704,
+        "4 steps"
+       ],
+       [
+        696,
+        704,
+        "?",
+        "b"
+       ]
+      ]
+     }
+    ]
    ],
    "see": [
-    ["Look at the line. It starts at 696 and ends at 704.", {"k": "own", "marks": [["ring", 36, 102, 68, 32], ["ring", 516, 102, 68, 32]]}],
-    ["Jump from 696 to the round number 700. Write +4 on the jump.", {"k": "own", "marks": [["t", 190.0, 23, "+4", "g", 24]]}],
-    ["Jump from 700 to 704. Write +4 on the jump.", {"k": "own", "marks": [["t", 190.0, 23, "+4", "g", 24], ["t", 430.0, 23, "+4", "g", 24]]}],
-    ["So add the 2 jumps. Write the answer.", [{"k": "own", "marks": [["t", 190.0, 23, "+4", "g", 24], ["t", 430.0, 23, "+4", "g", 24]]}, {"k": "eq", "rows": ["704 − 696 = ?"]}]]
+    [
+     "Look at the line. It starts at 696 and ends at 704.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        36,
+        102,
+        68,
+        32
+       ],
+       [
+        "ring",
+        516,
+        102,
+        68,
+        32
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump from 696 to the round number 700. Write +4 on the jump.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        190.0,
+        23,
+        "+4",
+        "g",
+        24
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump from 700 to 704. Write +4 on the jump.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        190.0,
+        23,
+        "+4",
+        "g",
+        24
+       ],
+       [
+        "t",
+        430.0,
+        23,
+        "+4",
+        "g",
+        24
+       ]
+      ]
+     }
+    ],
+    [
+     "So add the 2 jumps. Write the answer.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         190.0,
+         23,
+         "+4",
+         "g",
+         24
+        ],
+        [
+         "t",
+         430.0,
+         23,
+         "+4",
+         "g",
+         24
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "704 − 696 = ?"
+       ]
+      }
+     ]
+    ]
    ]
   }
  },
@@ -392,15 +1721,164 @@
   "pic": {
    "fp": "107966y",
    "make": [
-    ["Put 2 cards on a floor number line: 897 and 902.", {"k": "line", "lo": 897, "hi": 902, "step": 1, "lab": [897, 902], "ring": [897, 902]}],
-    ["Start at 897. Walk to 900. Count 3 steps.", {"k": "line", "lo": 897, "hi": 902, "step": 1, "lab": [897, 900, 902], "jumps": [[897, 900, "3 steps"]]}],
-    ["Walk on to 902. Count 2 steps. How many steps is it in all?", {"+": 1, "jumps": [[897, 900, "3 steps"], [900, 902, "2 steps"], [897, 902, "?", "b"]]}]
+    [
+     "Put 2 cards on a floor number line: 897 and 902.",
+     {
+      "k": "line",
+      "lo": 897,
+      "hi": 902,
+      "step": 1,
+      "lab": [
+       897,
+       902
+      ],
+      "ring": [
+       897,
+       902
+      ]
+     }
+    ],
+    [
+     "Start at 897. Walk to 900. Count 3 steps.",
+     {
+      "k": "line",
+      "lo": 897,
+      "hi": 902,
+      "step": 1,
+      "lab": [
+       897,
+       900,
+       902
+      ],
+      "jumps": [
+       [
+        897,
+        900,
+        "3 steps"
+       ]
+      ]
+     }
+    ],
+    [
+     "Walk on to 902. Count 2 steps. How many steps is it in all?",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        897,
+        900,
+        "3 steps"
+       ],
+       [
+        900,
+        902,
+        "2 steps"
+       ],
+       [
+        897,
+        902,
+        "?",
+        "b"
+       ]
+      ]
+     }
+    ]
    ],
    "see": [
-    ["Look at the line. It starts at 897 and ends at 902.", {"k": "own", "marks": [["ring", 36, 102, 68, 32], ["ring", 516, 102, 68, 32]]}],
-    ["Jump from 897 to the round number 900. Write +3 on the jump.", {"k": "own", "marks": [["t", 214.0, 23, "+3", "g", 24]]}],
-    ["Jump from 900 to 902. Write +2 on the jump.", {"k": "own", "marks": [["t", 214.0, 23, "+3", "g", 24], ["t", 454.0, 23, "+2", "g", 24]]}],
-    ["So add the 2 jumps. Write the answer.", [{"k": "own", "marks": [["t", 214.0, 23, "+3", "g", 24], ["t", 454.0, 23, "+2", "g", 24]]}, {"k": "eq", "rows": ["902 − 897 = ?"]}]]
+    [
+     "Look at the line. It starts at 897 and ends at 902.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        36,
+        102,
+        68,
+        32
+       ],
+       [
+        "ring",
+        516,
+        102,
+        68,
+        32
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump from 897 to the round number 900. Write +3 on the jump.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        214.0,
+        23,
+        "+3",
+        "g",
+        24
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump from 900 to 902. Write +2 on the jump.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        214.0,
+        23,
+        "+3",
+        "g",
+        24
+       ],
+       [
+        "t",
+        454.0,
+        23,
+        "+2",
+        "g",
+        24
+       ]
+      ]
+     }
+    ],
+    [
+     "So add the 2 jumps. Write the answer.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         214.0,
+         23,
+         "+3",
+         "g",
+         24
+        ],
+        [
+         "t",
+         454.0,
+         23,
+         "+2",
+         "g",
+         24
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "902 − 897 = ?"
+       ]
+      }
+     ]
+    ]
    ]
   }
  },
@@ -422,20 +1900,200 @@
   "pic": {
    "fp": "1uaoy8b",
    "make": [
-    ["Make 6,000 with counters. There are no ones, so it is hard to take away 2,145.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6}]}],
-    ["Make 1 less than 6,000. It is 5,999. Now every place has counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5, "H": 9, "T": 9, "O": 9}]}],
-    ["Take 1 from the other number too.", {"k": "cards", "items": [["6,000", "take 1 away: 5,999"], ["2,145", "take 1 away: 2,144"]]}],
-    ["Take away 4 ones. We do not exchange. Then do the tens, hundreds and thousands.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5, "H": 9, "T": 9, "O": 9}], "gone": {"O": 4}}]
+    [
+     "Make 6,000 with counters. There are no ones, so it is hard to take away 2,145.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 6
+       }
+      ]
+     }
+    ],
+    [
+     "Make 1 less than 6,000. It is 5,999. Now every place has counters.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 5,
+        "H": 9,
+        "T": 9,
+        "O": 9
+       }
+      ]
+     }
+    ],
+    [
+     "Take 1 from the other number too.",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "6,000",
+        "take 1 away: 5,999"
+       ],
+       [
+        "2,145",
+        "take 1 away: 2,144"
+       ]
+      ]
+     }
+    ],
+    [
+     "Take away 4 ones. We do not exchange. Then do the tens, hundreds and thousands.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 5,
+        "H": 9,
+        "T": 9,
+        "O": 9
+       }
+      ],
+      "gone": {
+       "O": 4
+      }
+     }
+    ]
    ],
    "see": [
-    ["Look at the columns. They show 5,999 − 2,144.", {"k": "own", "marks": [["ring", 33, 33, 196, 46], ["ring", 33, 83, 196, 46]]}],
-    ["Both numbers are 1 less than 6,000 and 2,145.", [{"k": "own", "h": 150}, {"k": "tab", "head": ["", "First number", "Second number"], "rows": [["Start", "6,000", "2,145"], ["Take 1 away", "5,999", "2,144"]], "side": [[0, 1, "− 1"]]}]],
-    ["The orange part is 1 less and the whole is 1 less. The ? part stays the same.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "6,000", "parts": [[2145, "2,145", "o"], [3855, "?", "w"]]}, {"top": "5,999", "parts": [[2144, "2,144", "o"], [3855, "?", "w"]]}]}]],
-    ["Start with the ones: 9 − 4. We do not exchange.", {"k": "own", "marks": [["ring", 183, 33, 46, 96]]}],
-    ["So subtract in each column. Write one digit in each box.", {"k": "own"}]
+    [
+     "Look at the columns. They show 5,999 − 2,144.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        33,
+        33,
+        196,
+        46
+       ],
+       [
+        "ring",
+        33,
+        83,
+        196,
+        46
+       ]
+      ]
+     }
+    ],
+    [
+     "Both numbers are 1 less than 6,000 and 2,145.",
+     [
+      {
+       "k": "own",
+       "h": 150
+      },
+      {
+       "k": "tab",
+       "head": [
+        "",
+        "First number",
+        "Second number"
+       ],
+       "rows": [
+        [
+         "Start",
+         "6,000",
+         "2,145"
+        ],
+        [
+         "Take 1 away",
+         "5,999",
+         "2,144"
+        ]
+       ],
+       "side": [
+        [
+         0,
+         1,
+         "− 1"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "The orange part is 1 less and the whole is 1 less. The ? part stays the same.",
+     [
+      {
+       "k": "own",
+       "h": 150
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "6,000",
+         "parts": [
+          [
+           2145,
+           "2,145",
+           "o"
+          ],
+          [
+           3855,
+           "?",
+           "w"
+          ]
+         ]
+        },
+        {
+         "top": "5,999",
+         "parts": [
+          [
+           2144,
+           "2,144",
+           "o"
+          ],
+          [
+           3855,
+           "?",
+           "w"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Start with the ones: 9 − 4. We do not exchange.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        183,
+        33,
+        46,
+        96
+       ]
+      ]
+     }
+    ],
+    [
+     "So subtract in each column. Write one digit in each box.",
+     {
+      "k": "own"
+     }
+    ]
    ]
   },
-  "box": ["3", "8", "5", "5"]
+  "box": [
+   "3",
+   "8",
+   "5",
+   "5"
+  ]
  },
  "youdo-1": {
   "goal": "We find: 1,902 − 1,894.",
@@ -455,15 +2113,164 @@
   "pic": {
    "fp": "1o0n7en",
    "make": [
-    ["Put 2 cards on a floor number line: 1,894 and 1,902.", {"k": "line", "lo": 1894, "hi": 1902, "step": 1, "lab": [1894, 1902], "ring": [1894, 1902]}],
-    ["Start at 1,894. Walk to 1,900. Count 6 steps.", {"k": "line", "lo": 1894, "hi": 1902, "step": 1, "lab": [1894, 1900, 1902], "jumps": [[1894, 1900, "6 steps"]]}],
-    ["Walk on to 1,902. Count 2 steps. How many steps is it in all?", {"+": 1, "jumps": [[1894, 1900, "6 steps"], [1900, 1902, "2 steps"], [1894, 1902, "?", "b"]]}]
+    [
+     "Put 2 cards on a floor number line: 1,894 and 1,902.",
+     {
+      "k": "line",
+      "lo": 1894,
+      "hi": 1902,
+      "step": 1,
+      "lab": [
+       1894,
+       1902
+      ],
+      "ring": [
+       1894,
+       1902
+      ]
+     }
+    ],
+    [
+     "Start at 1,894. Walk to 1,900. Count 6 steps.",
+     {
+      "k": "line",
+      "lo": 1894,
+      "hi": 1902,
+      "step": 1,
+      "lab": [
+       1894,
+       1900,
+       1902
+      ],
+      "jumps": [
+       [
+        1894,
+        1900,
+        "6 steps"
+       ]
+      ]
+     }
+    ],
+    [
+     "Walk on to 1,902. Count 2 steps. How many steps is it in all?",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        1894,
+        1900,
+        "6 steps"
+       ],
+       [
+        1900,
+        1902,
+        "2 steps"
+       ],
+       [
+        1894,
+        1902,
+        "?",
+        "b"
+       ]
+      ]
+     }
+    ]
    ],
    "see": [
-    ["Look at the line. It starts at 1,894 and ends at 1,902.", {"k": "own", "marks": [["ring", 36, 102, 68, 32], ["ring", 516, 102, 68, 32]]}],
-    ["Jump from 1,894 to the round number 1,900. Write +6 on the jump.", {"k": "own", "marks": [["t", 250.0, 23, "+6", "g", 24]]}],
-    ["Jump from 1,900 to 1,902. Write +2 on the jump.", {"k": "own", "marks": [["t", 250.0, 23, "+6", "g", 24], ["t", 490.0, 23, "+2", "g", 24]]}],
-    ["So add the 2 jumps. Write the answer.", [{"k": "own", "marks": [["t", 250.0, 23, "+6", "g", 24], ["t", 490.0, 23, "+2", "g", 24]]}, {"k": "eq", "rows": ["1,902 − 1,894 = ?"]}]]
+    [
+     "Look at the line. It starts at 1,894 and ends at 1,902.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        36,
+        102,
+        68,
+        32
+       ],
+       [
+        "ring",
+        516,
+        102,
+        68,
+        32
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump from 1,894 to the round number 1,900. Write +6 on the jump.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        250.0,
+        23,
+        "+6",
+        "g",
+        24
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump from 1,900 to 1,902. Write +2 on the jump.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        250.0,
+        23,
+        "+6",
+        "g",
+        24
+       ],
+       [
+        "t",
+        490.0,
+        23,
+        "+2",
+        "g",
+        24
+       ]
+      ]
+     }
+    ],
+    [
+     "So add the 2 jumps. Write the answer.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         250.0,
+         23,
+         "+6",
+         "g",
+         24
+        ],
+        [
+         "t",
+         490.0,
+         23,
+         "+2",
+         "g",
+         24
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1,902 − 1,894 = ?"
+       ]
+      }
+     ]
+    ]
    ]
   }
  },
@@ -482,7 +2289,198 @@
    "The difference is 908."
   ],
   "answer": "2,907 − 1,999 = 908.",
-  "keep": [[{"k": "bar", "rows": [{"lab": "", "parts": [[1999, "1,999", "r"], [908, "?", "d"]], "top": "2,907"}]}, {"k": "gk", "p": [["eq", "1,999 + 1 = 2,000", 36]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1999, "1,999", "r"], [908, "?", "d"]], "top": "2,907"}, {"lab": "", "parts": [[2000, "2,000", "b"], [908, "?", "d"]], "top": "2,908"}]}, {"k": "gk", "p": [["eq", "2,907 + 1 = 2,908", 36], ["eq", "1,999 + 1 = 2,000", 36]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1999, "1,999", "r"], [908, "?", "d"]], "top": "2,907"}, {"lab": "", "parts": [[2000, "2,000", "b"], [908, "?", "d"]], "top": "2,908"}]}, {"k": "gk", "p": [["eq", "2,908 − 2,000 = [?]", 36]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1999, "1,999", "r"], [908, "908", "g"]], "top": "2,907"}, {"lab": "", "parts": [[2000, "2,000", "b"], [908, "908", "g"]], "top": "2,908"}]}, {"k": "gk", "p": [["eq", "2,908 − 2,000 = {b:908}", 36], ["eq", "2,907 − 1,999 = {b:908}", 36]]}]]
+  "keep": [
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "lab": "",
+       "parts": [
+        [
+         1999,
+         "1,999",
+         "r"
+        ],
+        [
+         908,
+         "?",
+         "d"
+        ]
+       ],
+       "top": "2,907"
+      }
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "1,999 + 1 = 2,000",
+       36
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "lab": "",
+       "parts": [
+        [
+         1999,
+         "1,999",
+         "r"
+        ],
+        [
+         908,
+         "?",
+         "d"
+        ]
+       ],
+       "top": "2,907"
+      },
+      {
+       "lab": "",
+       "parts": [
+        [
+         2000,
+         "2,000",
+         "b"
+        ],
+        [
+         908,
+         "?",
+         "d"
+        ]
+       ],
+       "top": "2,908"
+      }
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "2,907 + 1 = 2,908",
+       36
+      ],
+      [
+       "eq",
+       "1,999 + 1 = 2,000",
+       36
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "lab": "",
+       "parts": [
+        [
+         1999,
+         "1,999",
+         "r"
+        ],
+        [
+         908,
+         "?",
+         "d"
+        ]
+       ],
+       "top": "2,907"
+      },
+      {
+       "lab": "",
+       "parts": [
+        [
+         2000,
+         "2,000",
+         "b"
+        ],
+        [
+         908,
+         "?",
+         "d"
+        ]
+       ],
+       "top": "2,908"
+      }
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "2,908 − 2,000 = [?]",
+       36
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "lab": "",
+       "parts": [
+        [
+         1999,
+         "1,999",
+         "r"
+        ],
+        [
+         908,
+         "908",
+         "g"
+        ]
+       ],
+       "top": "2,907"
+      },
+      {
+       "lab": "",
+       "parts": [
+        [
+         2000,
+         "2,000",
+         "b"
+        ],
+        [
+         908,
+         "908",
+         "g"
+        ]
+       ],
+       "top": "2,908"
+      }
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "2,908 − 2,000 = {b:908}",
+       36
+      ],
+      [
+       "eq",
+       "2,907 − 1,999 = {b:908}",
+       36
+      ]
+     ]
+    }
+   ]
+  ]
  },
  "exit-1": {
   "goal": "We decide: is it true or false?",
@@ -499,10 +2497,197 @@
    "It is true."
   ],
   "answer": "True. Both numbers are 1 less, so the difference stays the same.",
-  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[3724, "3,724", "r"], [1276, "?", "d"]], "top": "5,000"}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[3724, "3,724", "r"], [1276, "?", "d"]], "top": "5,000"}, {"lab": "", "parts": [[3723, "3,723", "b"], [1276, "?", "d"]], "top": "4,999"}]}, {"k": "gk", "p": [["eq", "5,000 − 1 = 4,999", 36], ["eq", "3,724 − 1 = 3,723", 36]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[3724, "3,724", "r"], [1276, "?", "d"]], "top": "5,000"}, {"lab": "", "parts": [[3723, "3,723", "b"], [1276, "?", "d"]], "top": "4,999"}]}, {"k": "gk", "p": [["t", "Is the gap the same?", "k", 28]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[3724, "3,724", "r"], [1276, "same", "g"]], "top": "5,000"}, {"lab": "", "parts": [[3723, "3,723", "b"], [1276, "same", "g"]], "top": "4,999"}]}, {"k": "gk", "p": [["opt", [["True", "now"], "False"], {"per": 4}]]}]]
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "lab": "",
+      "parts": [
+       [
+        3724,
+        "3,724",
+        "r"
+       ],
+       [
+        1276,
+        "?",
+        "d"
+       ]
+      ],
+      "top": "5,000"
+     }
+    ]
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "lab": "",
+       "parts": [
+        [
+         3724,
+         "3,724",
+         "r"
+        ],
+        [
+         1276,
+         "?",
+         "d"
+        ]
+       ],
+       "top": "5,000"
+      },
+      {
+       "lab": "",
+       "parts": [
+        [
+         3723,
+         "3,723",
+         "b"
+        ],
+        [
+         1276,
+         "?",
+         "d"
+        ]
+       ],
+       "top": "4,999"
+      }
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "5,000 − 1 = 4,999",
+       36
+      ],
+      [
+       "eq",
+       "3,724 − 1 = 3,723",
+       36
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "lab": "",
+       "parts": [
+        [
+         3724,
+         "3,724",
+         "r"
+        ],
+        [
+         1276,
+         "?",
+         "d"
+        ]
+       ],
+       "top": "5,000"
+      },
+      {
+       "lab": "",
+       "parts": [
+        [
+         3723,
+         "3,723",
+         "b"
+        ],
+        [
+         1276,
+         "?",
+         "d"
+        ]
+       ],
+       "top": "4,999"
+      }
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "t",
+       "Is the gap the same?",
+       "k",
+       28
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "lab": "",
+       "parts": [
+        [
+         3724,
+         "3,724",
+         "r"
+        ],
+        [
+         1276,
+         "same",
+         "g"
+        ]
+       ],
+       "top": "5,000"
+      },
+      {
+       "lab": "",
+       "parts": [
+        [
+         3723,
+         "3,723",
+         "b"
+        ],
+        [
+         1276,
+         "same",
+         "g"
+        ]
+       ],
+       "top": "4,999"
+      }
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "opt",
+       [
+        [
+         "True",
+         "now"
+        ],
+        "False"
+       ],
+       {
+        "per": 4
+       }
+      ]
+     ]
+    }
+   ]
+  ]
  },
  "youdo-8": {
-  "boxes": ["3,254", "3,254", "3,255"],
+  "boxes": [
+   "3,254",
+   "3,254",
+   "3,255"
+  ],
   "goal": "We find: 6,254 − 2,999.",
   "steps": [
    "2,999 is 1 less than 3,000.",
@@ -518,7 +2703,319 @@
   ],
   "answer": "6,254 − 3,000 = 3,254, then 3,254 + 1 = 3,255.",
   "ask": "Find 6,254 − 2,999. Subtract 3,000. Then add 1. // 6,254 − 3,000 = [3,254] // [3,254] + 1 = [3,255]",
-  "pic": {"fp": "o9vvve", "first": true, "make": [["Make 6,254 with place value counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6, "H": 2, "T": 5, "O": 4}]}], ["Taking away 3,000 is easy. Take away 3 thousands.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6, "H": 2, "T": 5, "O": 4}], "gone": {"Th": 3}}], ["3,000 is 1 more than 2,999. We took 1 too many. Put 1 back.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 2, "T": 5, "O": 5}], "add": {"O": 1}}]], "see": [["Look at 2,999 and 3,000 on a line. How far apart are they?", {"k": "line", "lo": 2997, "hi": 3002, "step": 1, "lab": [2997, 2999, 3000, 3002], "pts": [[2999, "", "r"], [3000, "", "b"]], "jumps": [[2999, 3000, "?"]]}], ["Start at 6,254. Jump back 3,000. Where do you land?", {"k": "gk", "p": [["nl", 2000, 7000, 500, {"j": [[6254, 3254, "−3,000", 1]], "m": {"6254": "r", "3254": "?"}, "l": [2000, 7000]}], ["eq", "6,254 − 3,000 = [?]"]]}], ["We jumped back 1 too many. Look close. Jump 1 forward.", {"k": "gk", "p": [["nl", 3252, 3258, 1, {"j": [[3254, 3255, "+1", 1]], "m": {"3254": "b", "3255": "?"}, "l": [3252, 3258]}], ["eq", "3,254 + 1 = [?]"]]}], ["So write both answers: after − 3,000 and after + 1.", {"k": "gk", "p": [["eq", "6,254 − 3,000 = [?]"], ["eq", "[?] + 1 = [?]"]]}]], "write": [{"k": "line", "lo": 2997, "hi": 3002, "step": 1, "lab": [2997, 2999, 3000, 3002], "pts": [[2999, "", "r"], [3000, "", "b"]], "jumps": [[2999, 3000, "+1"]]}, {"k": "gk", "p": [["nl", 2000, 7000, 500, {"j": [[6254, 3254, "−3,000", 1]], "m": {"6254": "r", "3254": "b"}, "l": [2000, 7000]}], ["eq", "6,254 − 3,000 = {b:3,254}"]]}, {"k": "gk", "p": [["nl", 3252, 3258, 1, {"j": [[3254, 3255, "+1", 1]], "m": {"3254": "b", "3255": "?"}, "l": [3252, 3258]}], ["eq", "3,254 + 1 = [?]"]]}, {"k": "gk", "p": [["nl", 3252, 3258, 1, {"j": [[3254, 3255, "+1", 1]], "m": {"3254": "b", "3255": "r"}, "l": [3252, 3258]}], ["eq", "3,254 + 1 = {r:3,255}"]]}]}
+  "pic": {
+   "fp": "o9vvve",
+   "first": true,
+   "make": [
+    [
+     "Make 6,254 with place value counters.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 6,
+        "H": 2,
+        "T": 5,
+        "O": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Taking away 3,000 is easy. Take away 3 thousands.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 6,
+        "H": 2,
+        "T": 5,
+        "O": 4
+       }
+      ],
+      "gone": {
+       "Th": 3
+      }
+     }
+    ],
+    [
+     "3,000 is 1 more than 2,999. We took 1 too many. Put 1 back.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 3,
+        "H": 2,
+        "T": 5,
+        "O": 5
+       }
+      ],
+      "add": {
+       "O": 1
+      }
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at 2,999 and 3,000 on a line. How far apart are they?",
+     {
+      "k": "line",
+      "lo": 2997,
+      "hi": 3002,
+      "step": 1,
+      "lab": [
+       2997,
+       2999,
+       3000,
+       3002
+      ],
+      "pts": [
+       [
+        2999,
+        "",
+        "r"
+       ],
+       [
+        3000,
+        "",
+        "b"
+       ]
+      ],
+      "jumps": [
+       [
+        2999,
+        3000,
+        "?"
+       ]
+      ]
+     }
+    ],
+    [
+     "Start at 6,254. Jump back 3,000. Where do you land?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        2000,
+        7000,
+        500,
+        {
+         "j": [
+          [
+           6254,
+           3254,
+           "−3,000",
+           1
+          ]
+         ],
+         "m": {
+          "6254": "r",
+          "3254": "?"
+         },
+         "l": [
+          2000,
+          7000
+         ]
+        }
+       ],
+       [
+        "eq",
+        "6,254 − 3,000 = [?]"
+       ]
+      ]
+     }
+    ],
+    [
+     "We jumped back 1 too many. Look close. Jump 1 forward.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        3252,
+        3258,
+        1,
+        {
+         "j": [
+          [
+           3254,
+           3255,
+           "+1",
+           1
+          ]
+         ],
+         "m": {
+          "3254": "b",
+          "3255": "?"
+         },
+         "l": [
+          3252,
+          3258
+         ]
+        }
+       ],
+       [
+        "eq",
+        "3,254 + 1 = [?]"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write both answers: after − 3,000 and after + 1.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "6,254 − 3,000 = [?]"
+       ],
+       [
+        "eq",
+        "[?] + 1 = [?]"
+       ]
+      ]
+     }
+    ]
+   ],
+   "write": [
+    {
+     "k": "line",
+     "lo": 2997,
+     "hi": 3002,
+     "step": 1,
+     "lab": [
+      2997,
+      2999,
+      3000,
+      3002
+     ],
+     "pts": [
+      [
+       2999,
+       "",
+       "r"
+      ],
+      [
+       3000,
+       "",
+       "b"
+      ]
+     ],
+     "jumps": [
+      [
+       2999,
+       3000,
+       "+1"
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "nl",
+       2000,
+       7000,
+       500,
+       {
+        "j": [
+         [
+          6254,
+          3254,
+          "−3,000",
+          1
+         ]
+        ],
+        "m": {
+         "6254": "r",
+         "3254": "b"
+        },
+        "l": [
+         2000,
+         7000
+        ]
+       }
+      ],
+      [
+       "eq",
+       "6,254 − 3,000 = {b:3,254}"
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "nl",
+       3252,
+       3258,
+       1,
+       {
+        "j": [
+         [
+          3254,
+          3255,
+          "+1",
+          1
+         ]
+        ],
+        "m": {
+         "3254": "b",
+         "3255": "?"
+        },
+        "l": [
+         3252,
+         3258
+        ]
+       }
+      ],
+      [
+       "eq",
+       "3,254 + 1 = [?]"
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "nl",
+       3252,
+       3258,
+       1,
+       {
+        "j": [
+         [
+          3254,
+          3255,
+          "+1",
+          1
+         ]
+        ],
+        "m": {
+         "3254": "b",
+         "3255": "r"
+        },
+        "l": [
+         3252,
+         3258
+        ]
+       }
+      ],
+      [
+       "eq",
+       "3,254 + 1 = {r:3,255}"
+      ]
+     ]
+    }
+   ]
+  }
  },
  "youdo-9": {
   "goal": "We decide: is 7,300 − 2,646 = 7,299 − 2,645?",
@@ -536,6 +3033,543 @@
   ],
   "answer": "True. Both numbers are 1 less, so the difference is the same.",
   "ask": "True or false? Circle one. // 7,300 − 2,646 = 7,299 − 2,645 {*True|False}",
-  "pic": {"fp": "14alfoj", "first": true, "make": [["Try small numbers first. Make a row of 8 and a row of 3. How big is the gap?", {"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]], "lab": "8"}, {"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [5, "?", "y"]], "lab": "3"}]}], ["Take 1 cube from each row: 7 and 2. Is the gap still the same?", {"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]], "lab": "7"}, {"parts": [[1, "", "b"], [1, "", "b"], [5, "?", "y"]], "lab": "2"}]}]], "see": [["Draw 7,300 and 2,646. The gap is the difference.", {"k": "bar", "rows": [{"parts": [[7300, "7,300", "r"]]}, {"parts": [[2646, "2,646", "b"], [4654, "?", "y"]]}]}], ["Put the 2 sides in a table. How does each number change?", {"k": "tab", "rows": [["7,300", "2,646"], ["7,299", "2,645"]], "side": [[0, 1, "− ?"]]}], ["Draw 7,299 and 2,645 too. Both bars lose 1. Does the gap change?", {"k": "bar", "rows": [{"parts": [[7300, "7,300", "r"]]}, {"parts": [[2646, "2,646", "b"], [4654, "?", "y"]]}, {"parts": [[7299, "7,299", "r"]]}, {"parts": [[2645, "2,645", "b"], [4654, "?", "y"]]}]}], ["So look at the 2 gaps. Circle True or False.", {"k": "bar", "rows": [{"parts": [[7300, "7,300", "r"]]}, {"parts": [[2646, "2,646", "b"], [4654, "?", "y"]]}, {"parts": [[7299, "7,299", "r"]]}, {"parts": [[2645, "2,645", "b"], [4654, "?", "y"]]}]}]], "write": [{"k": "tab", "rows": [["7,300", "2,646"], ["7,299", "2,645"]], "side": [[0, 1, "− 1"]], "ring": [[0, 0], [1, 0]]}, {"k": "tab", "rows": [["7,300", "2,646"], ["7,299", "2,645"]], "side": [[0, 1, "− 1"]], "ring": [[0, 1], [1, 1]]}, {"k": "bar", "rows": [{"parts": [[7300, "7,300", "r"]]}, {"parts": [[2646, "2,646", "b"], [4654, "4,654", "g"]]}, {"parts": [[7299, "7,299", "r"]]}, {"parts": [[2645, "2,645", "b"], [4654, "4,654", "g"]]}]}, {"k": "bar", "rows": [{"parts": [[7300, "7,300", "r"]]}, {"parts": [[2646, "2,646", "b"], [4654, "4,654", "g"]]}, {"parts": [[7299, "7,299", "r"]]}, {"parts": [[2645, "2,645", "b"], [4654, "4,654", "g"]]}]}]}
+  "pic": {
+   "fp": "14alfoj",
+   "first": true,
+   "make": [
+    [
+     "Try small numbers first. Make a row of 8 and a row of 3. How big is the gap?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ]
+        ],
+        "lab": "8"
+       },
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          5,
+          "?",
+          "y"
+         ]
+        ],
+        "lab": "3"
+       }
+      ]
+     }
+    ],
+    [
+     "Take 1 cube from each row: 7 and 2. Is the gap still the same?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ]
+        ],
+        "lab": "7"
+       },
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          5,
+          "?",
+          "y"
+         ]
+        ],
+        "lab": "2"
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 7,300 and 2,646. The gap is the difference.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          7300,
+          "7,300",
+          "r"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          2646,
+          "2,646",
+          "b"
+         ],
+         [
+          4654,
+          "?",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put the 2 sides in a table. How does each number change?",
+     {
+      "k": "tab",
+      "rows": [
+       [
+        "7,300",
+        "2,646"
+       ],
+       [
+        "7,299",
+        "2,645"
+       ]
+      ],
+      "side": [
+       [
+        0,
+        1,
+        "− ?"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw 7,299 and 2,645 too. Both bars lose 1. Does the gap change?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          7300,
+          "7,300",
+          "r"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          2646,
+          "2,646",
+          "b"
+         ],
+         [
+          4654,
+          "?",
+          "y"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          7299,
+          "7,299",
+          "r"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          2645,
+          "2,645",
+          "b"
+         ],
+         [
+          4654,
+          "?",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So look at the 2 gaps. Circle True or False.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          7300,
+          "7,300",
+          "r"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          2646,
+          "2,646",
+          "b"
+         ],
+         [
+          4654,
+          "?",
+          "y"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          7299,
+          "7,299",
+          "r"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          2645,
+          "2,645",
+          "b"
+         ],
+         [
+          4654,
+          "?",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "write": [
+    {
+     "k": "tab",
+     "rows": [
+      [
+       "7,300",
+       "2,646"
+      ],
+      [
+       "7,299",
+       "2,645"
+      ]
+     ],
+     "side": [
+      [
+       0,
+       1,
+       "− 1"
+      ]
+     ],
+     "ring": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "k": "tab",
+     "rows": [
+      [
+       "7,300",
+       "2,646"
+      ],
+      [
+       "7,299",
+       "2,645"
+      ]
+     ],
+     "side": [
+      [
+       0,
+       1,
+       "− 1"
+      ]
+     ],
+     "ring": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         7300,
+         "7,300",
+         "r"
+        ]
+       ]
+      },
+      {
+       "parts": [
+        [
+         2646,
+         "2,646",
+         "b"
+        ],
+        [
+         4654,
+         "4,654",
+         "g"
+        ]
+       ]
+      },
+      {
+       "parts": [
+        [
+         7299,
+         "7,299",
+         "r"
+        ]
+       ]
+      },
+      {
+       "parts": [
+        [
+         2645,
+         "2,645",
+         "b"
+        ],
+        [
+         4654,
+         "4,654",
+         "g"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         7300,
+         "7,300",
+         "r"
+        ]
+       ]
+      },
+      {
+       "parts": [
+        [
+         2646,
+         "2,646",
+         "b"
+        ],
+        [
+         4654,
+         "4,654",
+         "g"
+        ]
+       ]
+      },
+      {
+       "parts": [
+        [
+         7299,
+         "7,299",
+         "r"
+        ]
+       ]
+      },
+      {
+       "parts": [
+        [
+         2645,
+         "2,645",
+         "b"
+        ],
+        [
+         4654,
+         "4,654",
+         "g"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Break apart 12 into 7 and 5.",
+   "7 less than 4,000 is 3,993.",
+   "5 more than 4,000 is 4,005.",
+   "So 4,005 − 3,993 = 12."
+  ],
+  "why": "The 2 jumps, to 4,000 and past it, add to 12.",
+  "say": [
+   "Count on to 4,000.",
+   "Then count on some more.",
+   "4,005 − 3,993 = 12"
+  ],
+  "answer": "4,005 − 3,993 = 12 · 4,002 − 3,990 = 12 · 4,010 − 3,998 = 12. The first number can be 4,001 to 4,011.",
+  "pic": {
+   "first": true,
+   "see": [
+    [
+     "Look at the question. What can we choose?",
+     {
+      "k": "eq",
+      "rows": [
+       "? − ? = 12"
+      ]
+     }
+    ]
+   ],
+   "write": [
+    {
+     "k": "eq",
+     "rows": [
+      "? − ? = 12"
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "? − 3,993 = 12"
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4,005 − 3,993 = 12"
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4,005 − 3,993 = 12",
+      "4,002 − 3,990 = 12",
+      "4,010 − 3,998 = 12"
+     ]
+    }
+   ]
+  }
  }
 }

@@ -27,6 +27,8 @@
   "2c389c7c7a": "Prerequisite first: 3 × 2 = 6, so 6 × 2 = 12, double. Then 3 × 8 and 6 × 8.",
   "f0e1469fec": "Prerequisite first: double 9 is 9 + 9. Then triple 9 is 9 + 9 + 9.",
   "b39e11f637": "Fewer: do 24 ÷ 6 only. Give the fact 4 × 6 = 24.",
-  "c3d5af7fda": "Give the split: 6 × 4 = 24 is written. Student finds 3 × 4, adds, then counts the rows of 9."
+  "c3d5af7fda": "Give the split: 6 × 4 = 24 is written. Student finds 3 × 4, adds, then counts the rows of 9.",
+  "0d90a1b936": "Give the first number. The student finds the rest, then tries a different first number.",
+  "056d64fc31": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

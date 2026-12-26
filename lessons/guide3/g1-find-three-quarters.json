@@ -1,27 +1,230 @@
-{"slug": "g1-find-three-quarters",
+{
+ "slug": "g1-find-three-quarters",
  "slides": [
-  {"n": 1, "say": "Today we find three fourths of an amount.", "ask": "If a fourth of 8 is 2, what is three fourths?", "look_for": {"right": "6. 2 + 2 + 2 = 6.", "mistake": "Says 2, giving only 1 fourth."}},
-  {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "What is half of 10?", "look_for": {"right": "1: 14 · 2: 5 · 3: 55 · 4: 13", "mistake": "Box 4: writes 27, adding instead of taking away."}},
-  {"n": 3, "say": "Let's check each box together.", "ask": "What is 45 + 10?", "look_for": {"right": "1: 14 · 2: 5 · 3: 55 · 4: 13", "mistake": "Box 3: writes 46, adding 1 instead of 10."}},
-  {"n": 4, "say": "Look at our path: today we find three fourths of an amount.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find and shade three fourths.", "mistake": "Names today’s lesson, not last lesson."}},
-  {"n": 5, "say": "Show me what you already know about fourths.", "ask": "How many fourths are shaded?", "look_for": {"right": "5: 2 · 6: 3 fourths · 7: no", "mistake": "5: writes 4, finding half."}},
-  {"n": 6, "say": "Check off each answer that matches.", "ask": "Are the 4 groups equal?", "look_for": {"right": "5: 2 · 6: 3 fourths · 7: no", "mistake": "6: counts the white part and says 1 fourth."}},
-  {"n": 7, "say": "Share into 4 equal groups, and 3 groups are 3 fourths.", "ask": "What is three fourths of 8?", "look_for": {"right": "6. A fourth is 2, and 2 + 2 + 2 = 6.", "mistake": "Says 2, giving only 1 fourth."}},
-  {"n": 8, "say": "Find 1 fourth, then add 3 of them.", "ask": "What is a fourth of 8?", "look_for": {"right": "2. 6 (2 + 2 + 2).", "mistake": "Writes 2 for three fourths, stopping at 1 fourth."}},
-  {"n": 9, "say": "Count 3 groups, not 1.", "ask": "How many groups do we count?", "look_for": {"right": "9 (3 + 3 + 3)", "mistake": "Writes 3, giving only 1 fourth."}},
-  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What is a fourth of 16?", "look_for": {"right": "Khalid: 4. 12.", "mistake": "Amna: stops at 1 row."}},
-  {"n": 11, "say": "Let's count the counters in each group first.", "ask": "What is 3 + 3 + 3?", "look_for": {"right": "No. 3 is 1 fourth of 12. 3 fourths is 3 + 3 + 3 = 9.", "mistake": "Agrees with Ebtisam that three fourths of 12 is 3."}},
-  {"n": 12, "say": "Write the same number in each part.", "ask": "What is 5 + 5 + 5?", "look_for": {"right": "5 in each part. 15.", "mistake": "Writes 5, giving only 1 fourth."}},
-  {"n": 13, "say": "Find 1 fourth first.", "ask": "What is a fourth of 8?", "look_for": {"right": "B. 6", "mistake": "Circles 2, giving only 1 fourth."}},
-  {"n": 14, "say": "Start at 1 star and go as far as you can.", "ask": "What is three fourths of 4?", "look_for": {"right": "3", "mistake": "Writes 1, giving only 1 fourth."}},
-  {"n": 15, "say": "Write the same number in each part.", "ask": "What is a fourth of 24?", "look_for": {"right": "6 in each part. 18.", "mistake": "Writes 6 for three fourths of 24, giving 1 fourth."}},
-  {"n": 16, "say": "Use the fourth you know to find 3 fourths.", "ask": "What is 10 + 10 + 10?", "look_for": {"right": "30. 10 + 10 + 10 = 30, or 40 − 10 = 30.", "mistake": "Writes 10, giving only 1 fourth."}},
-  {"n": 17, "say": "Mark your own work with a colored pen.", "ask": "What is 10 + 10 + 10?", "look_for": {"right": "1: 3 · 2: 6 in each part. 18. · 3: 30. 10 + 10 + 10 = 30, or 40 − 10 = 30.", "mistake": "Writes 6 for three fourths of 24, giving 1 fourth."}},
-  {"n": 18, "say": "Show me what you learned today on your own.", "ask": "What is a fourth of 8?", "look_for": {"right": "6", "mistake": "Writes 2, giving only 1 fourth."}},
-  {"n": 19, "say": "Count 3 groups, not 1.", "ask": "What is 2 + 2 + 2?", "look_for": {"right": "6", "mistake": "Writes 2, giving only 1 fourth."}},
-  {"n": 20, "say": "1 row is 1 fourth.", "ask": "How many rows make three fourths?", "look_for": {"right": "9", "mistake": "Writes 3, counting only 1 row."}},
-  {"n": 21, "say": "Each step adds 1 more group.", "ask": "What is 2 + 2?", "look_for": {"right": "4. 6.", "mistake": "Writes 3 for 2 fourths, adding 1."}},
-  {"n": 22, "say": "Work out both, then compare.", "ask": "What is half of 12?", "look_for": {"right": "3 fourths of 12 (9 is greater than 6).", "mistake": "Circles half because half sounds bigger."}},
-  {"n": 23, "say": "Find how many she eats, then how many are left.", "ask": "What is a fourth of 16?", "look_for": {"right": "1 fourth of 16 is 4. She eats 12. 4 are left.", "mistake": "Stops at 12 and forgets how many are left."}},
-  {"n": 24, "say": "Find 1 fourth, then add 3 of them.", "ask": "What is a fourth of 20?", "look_for": {"right": "15", "mistake": "Writes 5, giving only 1 fourth."}}
- ]}
+  {
+   "n": 1,
+   "say": "Today we find three fourths of an amount.",
+   "ask": "If a fourth of 8 is 2, what is three fourths?",
+   "look_for": {
+    "right": "6. 2 + 2 + 2 = 6.",
+    "mistake": "Says 2, giving only 1 fourth."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own, then we check.",
+   "ask": "What is half of 10?",
+   "look_for": {
+    "right": "1: 14 · 2: 5 · 3: 55 · 4: 13",
+    "mistake": "Box 4: writes 27, adding instead of taking away."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each box together.",
+   "ask": "What is 45 + 10?",
+   "look_for": {
+    "right": "1: 14 · 2: 5 · 3: 55 · 4: 13",
+    "mistake": "Box 3: writes 46, adding 1 instead of 10."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Look at our path: today we find three fourths of an amount.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to find and shade three fourths.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Show me what you already know about fourths.",
+   "ask": "How many fourths are shaded?",
+   "look_for": {
+    "right": "5: 2 · 6: 3 fourths · 7: no",
+    "mistake": "5: writes 4, finding half."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Check off each answer that matches.",
+   "ask": "Are the 4 groups equal?",
+   "look_for": {
+    "right": "5: 2 · 6: 3 fourths · 7: no",
+    "mistake": "6: counts the white part and says 1 fourth."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Share into 4 equal groups, and 3 groups are 3 fourths.",
+   "ask": "What is three fourths of 8?",
+   "look_for": {
+    "right": "6. A fourth is 2, and 2 + 2 + 2 = 6.",
+    "mistake": "Says 2, giving only 1 fourth."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Find 1 fourth, then add 3 of them.",
+   "ask": "What is a fourth of 8?",
+   "look_for": {
+    "right": "2. 6 (2 + 2 + 2).",
+    "mistake": "Writes 2 for three fourths, stopping at 1 fourth."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Count 3 groups, not 1.",
+   "ask": "How many groups do we count?",
+   "look_for": {
+    "right": "9 (3 + 3 + 3)",
+    "mistake": "Writes 3, giving only 1 fourth."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Talk to your partner about who is right and why.",
+   "ask": "What is a fourth of 16?",
+   "look_for": {
+    "right": "Khalid: 4. 12.",
+    "mistake": "Amna: stops at 1 row."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Let's count the counters in each group first.",
+   "ask": "What is 3 + 3 + 3?",
+   "look_for": {
+    "right": "No. 3 is 1 fourth of 12. 3 fourths is 3 + 3 + 3 = 9.",
+    "mistake": "Agrees with Ebtisam that three fourths of 12 is 3."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Write the same number in each part.",
+   "ask": "What is 5 + 5 + 5?",
+   "look_for": {
+    "right": "5 in each part. 15.",
+    "mistake": "Writes 5, giving only 1 fourth."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Find 1 fourth first.",
+   "ask": "What is a fourth of 8?",
+   "look_for": {
+    "right": "B. 6",
+    "mistake": "Circles 2, giving only 1 fourth."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at 1 star and go as far as you can.",
+   "ask": "What is three fourths of 4?",
+   "look_for": {
+    "right": "3",
+    "mistake": "Writes 1, giving only 1 fourth."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Write the same number in each part.",
+   "ask": "What is a fourth of 24?",
+   "look_for": {
+    "right": "6 in each part. 18.",
+    "mistake": "Writes 6 for three fourths of 24, giving 1 fourth."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Use the fourth you know to find 3 fourths.",
+   "ask": "What is 10 + 10 + 10?",
+   "look_for": {
+    "right": "30. 10 + 10 + 10 = 30, or 40 − 10 = 30.",
+    "mistake": "Writes 10, giving only 1 fourth."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Pick a number that makes 4 equal groups.",
+   "ask": "Can you share your number into 4 equal groups?",
+   "look_for": {
+    "right": "1/4 of 16 = 4, so 3/4 of 16 = 12. 12, 20, 24 and 28 also work.",
+    "mistake": "Picks 10. It does not make 4 equal groups."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 10 + 10 + 10?",
+   "look_for": {
+    "right": "1: 3 · 2: 6 in each part. 18. · 3: 30. 10 + 10 + 10 = 30, or 40 − 10 = 30. · 4: 1/4 of 16 = 4, so 3/4 of 16 = 12. 12, 20, 24 and 28 also work.",
+    "mistake": "Writes 6 for three fourths of 24, giving 1 fourth."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Show me what you learned today on your own.",
+   "ask": "What is a fourth of 8?",
+   "look_for": {
+    "right": "6",
+    "mistake": "Writes 2, giving only 1 fourth."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Count 3 groups, not 1.",
+   "ask": "What is 2 + 2 + 2?",
+   "look_for": {
+    "right": "6",
+    "mistake": "Writes 2, giving only 1 fourth."
+   }
+  },
+  {
+   "n": 21,
+   "say": "1 row is 1 fourth.",
+   "ask": "How many rows make three fourths?",
+   "look_for": {
+    "right": "9",
+    "mistake": "Writes 3, counting only 1 row."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Each step adds 1 more group.",
+   "ask": "What is 2 + 2?",
+   "look_for": {
+    "right": "4. 6.",
+    "mistake": "Writes 3 for 2 fourths, adding 1."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Work out both, then compare.",
+   "ask": "What is half of 12?",
+   "look_for": {
+    "right": "3 fourths of 12 (9 is greater than 6).",
+    "mistake": "Circles half because half sounds bigger."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Draw 4 equal groups. Cross out 3 groups.",
+   "ask": "How many groups are left?",
+   "look_for": {
+    "right": "All: 8 · eats 6 · left 2 · All: 20 · eats 15 · left 5. Check: 4 equal groups. Sara eats 3. 1 is left.",
+    "mistake": "Eats 1 group and leaves 3 groups."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Find 1 fourth, then add 3 of them.",
+   "ask": "What is a fourth of 20?",
+   "look_for": {
+    "right": "15",
+    "mistake": "Writes 5, giving only 1 fourth."
+   }
+  }
+ ]
+}

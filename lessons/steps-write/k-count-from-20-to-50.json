@@ -375,21 +375,20 @@
   "answer": "Before 31 is 30, after 47 is 48, and after 39 is 40."
  },
  "youdo-7": {
-  "goal": "We find: the missing numbers on the backward track.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Read the track: 24, 23. It counts back.",
-   "Going left, each box is 1 more: 25, 26, 27.",
-   "Going right, each box is 1 less: 22, 21, 20.",
-   "Read it all: 27, 26, 25, 24, 23, 22, 21, 20.",
-   "So the boxes are 27, 26, 25 and 22, 21, 20."
+   "Start with 41.",
+   "Before 41 is 40.",
+   "Before 40 is 39.",
+   "So I count 41, 40, 39."
   ],
-  "why": "Each box is 1 less than the box on its left.",
+  "why": "Counting backward is 1 less each time.",
   "say": [
-   "The track counts back.",
-   "Left is 1 more.",
-   "Right is 1 less."
+   "Start with the greatest number.",
+   "41, 40, 39"
   ],
-  "answer": "The missing numbers are 27, 26, 25 and 22, 21, 20."
+  "answer": "41, 40, 39 · 40, 39, 38. 42, 41, 40 also works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["41, ?, ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["41, ?, ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["41, 40, ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["41, 40, 39", "40, 39, 38"]}]]}
  },
  "youdo-8": {
   "goal": "We decide: do Mariam and Yousef both say 29?",
@@ -533,5 +532,22 @@
    "Counting back, 30 then 29."
   ],
   "answer": "Ali turns around at 30. Counting back, after 30 comes 29."
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Write 30 in box 3.",
+   "Just before 30 is 29. Before 29 is 28.",
+   "After 30 is 31.",
+   "So the track is 28, 29, 30, 31."
+  ],
+  "why": "Counting forward is 1 more each time.",
+  "say": [
+   "Put 30 in any box.",
+   "Then fill the track.",
+   "28, 29, 30, 31"
+  ],
+  "answer": "28, 29, 30, 31 · 30, 31, 32, 33. 27 to 30, and 29 to 32, also work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, ?, 30, ?"]}]], "write": [{"k": "eq", "rows": ["?, ?, 30, ?"]}, {"k": "eq", "rows": ["28, 29, 30, ?"]}, {"k": "eq", "rows": ["28, 29, 30, 31"]}, {"k": "eq", "rows": ["28, 29, 30, 31", "30, 31, 32, 33"]}]}
  }
 }

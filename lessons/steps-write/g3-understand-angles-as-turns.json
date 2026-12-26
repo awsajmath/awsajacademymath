@@ -157,21 +157,21 @@
   "seePics": [-1, {"k": "own", "marks": [["path", "M262.1,177.5 A95.0,95.0 0 0 1 177.5,262.1 M191.0,249.3 L177.5,262.1 L196.5,268.5", "o"], ["t", 213.6, 213.6, "1", "k", 32], ["path", "M157.7,262.1 A95.0,95.0 0 0 1 73.1,177.5 M85.9,191.0 L73.1,177.5 L66.7,196.5", "o"], ["t", 121.6, 213.6, "2", "k", 32]], "crop": [-8.0, -8.0, 351.0, 351.0]}, {"k": "own", "marks": [["path", "M262.1,177.5 A95.0,95.0 0 0 1 177.5,262.1 M191.0,249.3 L177.5,262.1 L196.5,268.5", "o"], ["t", 213.6, 213.6, "1", "k", 32], ["path", "M157.7,262.1 A95.0,95.0 0 0 1 73.1,177.5 M85.9,191.0 L73.1,177.5 L66.7,196.5", "o"], ["t", 121.6, 213.6, "2", "k", 32], ["ring", 143.6, 291, 48, 48]], "crop": [-8.0, -8.0, 351.0, 351.0]}, {"k": "own", "marks": [["path", "M262.1,177.5 A95.0,95.0 0 0 1 177.5,262.1 M191.0,249.3 L177.5,262.1 L196.5,268.5", "o"], ["t", 213.6, 213.6, "1", "k", 32], ["path", "M157.7,262.1 A95.0,95.0 0 0 1 73.1,177.5 M85.9,191.0 L73.1,177.5 L66.7,196.5", "o"], ["t", 121.6, 213.6, "?", "r", 32], ["t", 167.5, 365.2, "Sara faces ?", "r", 30]], "crop": [-8.0, -8.0, 351.0, 395.3]}]
  },
  "youdo-6": {
-  "goal": "We find: which way Ali faces after each turn.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Ali starts facing north. Each quarter turn moves 1 letter around the circle.",
-   "Turn 1: a quarter turn clockwise moves 1 letter from N.",
-   "A half turn is 2 quarter turns.",
-   "Turn 2: start from the new letter. Move 2 letters more.",
-   "So N to E, then E, S, W. Ali faces east after turn 1 and west after turn 2."
+   "Ali faces north.",
+   "A quarter turn clockwise. Now he faces east.",
+   "Another quarter turn clockwise. Now he faces south.",
+   "So 2 quarter turns clockwise work."
   ],
-  "why": "Each quarter turn moves 1 letter, so we do 1 turn at a time.",
+  "why": "2 quarter turns make a half turn.",
   "say": [
-   "1 turn at a time.",
-   "After turn 1: east.",
-   "After turn 2: west."
+   "North to east.",
+   "Then east to south.",
+   "quarter turn clockwise, then quarter turn clockwise"
   ],
-  "answer": "After turn 1: east. After turn 2: west."
+  "answer": "Quarter turn clockwise, then quarter turn clockwise · three-quarter turn counterclockwise, then quarter turn clockwise. Also 2 quarter turns counterclockwise.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? turn ?, then ? turn ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? turn ?, then ? turn ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M330.58 84.74A76 76 0 0 1 395.81 154.7M384.62 142.31L395.81 154.7L401.98 137.56", "r"], ["path", "M395.81 165.3A76 76 0 0 1 327.94 235.58M339.93 223.97L327.94 235.58L345.29 241.15", "g"], ["t", 470, 82, "quarter turn", "r", 25], ["t", 470, 238, "quarter turn", "g", 25]]}, {"k": "eq", "rows": ["quarter turn clockwise, then quarter turn clockwise", "three-quarter turn counterclockwise, then quarter turn clockwise"]}]]}
  },
  "wedo-0": {
   "goal": "We find: the size of the turn.",
@@ -453,5 +453,22 @@
     [{"k": "own", "marks": [["t", 100, -14, "start", "n", 26], ["dot", 100, 180, "r"], ["path", "M100 12 A88 88 0 0 1 112 187", "r"], ["arrow", 116, 186, 104, 188, "r"], ["path", "M100 12 A88 88 0 0 0 88 187", "g"], ["arrow", 84, 186, 96, 188, "g"], ["t", 100, 212, "same end", "b", 26]], "crop": [-20, -34, 240, 270], "h": 260}, {"k": "cards", "items": ["True", "False"], "now": [0], "dim": [1]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "The arrow starts pointing up.",
+   "It turns to the left.",
+   "That is a quarter turn, against the clock.",
+   "So it is a quarter turn counterclockwise."
+  ],
+  "why": "The same end can come from different turns.",
+  "say": [
+   "Work back from left.",
+   "Start: up.",
+   "quarter turn counterclockwise"
+  ],
+  "answer": "Start: up. quarter turn counterclockwise · Start: down. quarter turn clockwise · Start: right. half turn clockwise. Also up, with a three-quarter turn clockwise.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Start: up. ? turn ?"]}]], "write": [{"k": "eq", "rows": ["Start: up. ? turn ?"]}, {"k": "eq", "rows": ["Start: up. ? turn ?"]}, {"k": "eq", "rows": ["Start: up. quarter turn ?"]}, {"k": "eq", "rows": ["Start: up. quarter turn counterclockwise", "Start: down. quarter turn clockwise", "Start: right. half turn clockwise"]}]}
  }
 }

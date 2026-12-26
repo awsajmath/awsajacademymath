@@ -319,22 +319,21 @@
   "fill": ["30", "30"]
  },
  "youdo-7": {
-  "goal": "We find: how many dates Sara eats, and how many are left.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Share 16 dates into 4 equal groups. How many in each?",
-   "One fourth of 16 is 4.",
-   "Sara eats 3 groups: 4 + 4 + 4. The last group is left.",
-   "So 1: Sara eats 12 dates. 2: 4 dates are left."
+   "Draw 4 groups with 2 dates each: 8 dates.",
+   "Sara eats 3 groups: 2 + 2 + 2 = 6.",
+   "1 group is left: 2.",
+   "So all is 8, eats 6 and left 2."
   ],
-  "why": "Three fourths of 16 is 12, and 16 − 12 leaves 4 dates.",
+  "why": "3 fourths and 1 fourth make the whole.",
   "say": [
-   "One fourth of 16 is 4.",
-   "She eats 12 dates.",
-   "16 − 12 = 4.",
-   "4 dates are left."
+   "Draw 4 equal groups.",
+   "Cross out 3 groups.",
+   "All: 8 · eats 6 · left 2"
   ],
-  "answer": "Sara eats 12 dates, and 4 dates are left.",
-  "keep": [2, {"k": "bar", "rows": [{"lab": "", "parts": [[4, "4", "y"], [4, "4", "y"], [4, "4", "y"], [4, "4", "y"]], "top": "16 dates"}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[4, "4", "o"], [4, "4", "o"], [4, "4", "o"], [4, "4", "b"]], "top": "16 dates", "under": [[0, 2, "eats ?"], [3, 3, "left ?"]]}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[4, "4", "o"], [4, "4", "o"], [4, "4", "o"], [4, "4", "b"]], "top": "16 dates", "under": [[0, 2, "eats 12"], [3, 3, "left 4"]]}]}]
+  "answer": "All: 8 · eats 6 · left 2 · All: 20 · eats 15 · left 5. Check: 4 equal groups. Sara eats 3. 1 is left.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["All: 8 · eats ? · left 2"]}]], "write": [{"k": "eq", "rows": ["All: 8 · eats ? · left 2"]}, {"k": "eq", "rows": ["All: 8 · eats 6 · left 2"]}, {"k": "eq", "rows": ["All: 8 · eats 6 · left 2"]}, {"k": "eq", "rows": ["All: 8 · eats 6 · left 2", "All: 20 · eats 15 · left 5"]}]}
  },
  "warm-0": {
   "goal": "We find: 8 + 6 = ?",
@@ -436,5 +435,23 @@
     ["So are all 4 numbers the same? Circle.", [{"k": "own", "marks": [["t", 58, 132, "3", "r", 30], ["t", 180, 132, "3", "r", 30], ["t", 302, 132, "2", "r", 30], ["t", 424, 132, "4", "r", 30]], "crop": [0, 0, 482, 154], "h": 190}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick 16. Share it into 4 equal groups.",
+   "4 in each group. A fourth is 4.",
+   "3 groups: 4 + 4 + 4 = 12.",
+   "So three fourths of 16 is 12."
+  ],
+  "why": "Three fourths is 3 of the 4 equal groups.",
+  "say": [
+   "Pick a number",
+   "that makes 4 equal groups.",
+   "1/4 of 16 = 4,",
+   "so 3/4 of 16 = 12"
+  ],
+  "answer": "1/4 of 16 = 4, so 3/4 of 16 = 12. 12, 20, 24 and 28 also work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/4 of 16 = 4, so 3/4 of 16 = ?"]}]], "write": [{"k": "eq", "rows": ["1/4 of 16 = 4, so 3/4 of 16 = ?"]}, {"k": "eq", "rows": ["1/4 of 16 = 4, so 3/4 of 16 = ?"]}, {"k": "eq", "rows": ["1/4 of 16 = 4, so 3/4 of 16 = 12"]}, {"k": "eq", "rows": ["1/4 of 16 = 4, so 3/4 of 16 = 12"]}]}
  }
 }

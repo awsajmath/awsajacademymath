@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is the temperature in problem 1?",
+   "say": "Count up to 0. Then count on.",
+   "ask": "How many degrees from your temperature up to 0?",
    "look_for": {
-    "right": "7 degrees (3 up to 0, then 4 more)",
-    "mistake": "Writes 4 °C: leaves out the minus sign."
+    "right": "−2 °C and 4 °C · −1 °C and 5 °C · −4 °C and 2 °C. Also −3 and 3, or −5 and 1.",
+    "mistake": "Uses −2 and 6. They are 8 degrees apart."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is the temperature in problem 1?",
    "look_for": {
-    "right": "1: −4 °C · 2: −5 °C, −1 °C, 3 °C · 3: −1, −2 · 4: a) −6 and d) −12 · 5: 7 degrees (3 up to 0, then 4 more)",
+    "right": "1: −4 °C · 2: −5 °C, −1 °C, 3 °C · 3: −1, −2 · 4: a) −6 and d) −12 · 5: −2 °C and 4 °C · −1 °C and 5 °C · −4 °C and 2 °C. Also −3 and 3, or −5 and 1.",
     "mistake": "Writes 4 °C: leaves out the minus sign."
    }
   },
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "False. −1 is greater.",
     "mistake": "Circles True: compares 10 and 1."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Farther below 0 is colder.",
+   "ask": "Which is colder, −2 °C or −7 °C?",
+   "look_for": {
+    "right": "−7 °C, −2 °C, 3 °C · −5 °C, −4 °C, 1 °C. The first is the farthest below 0.",
+    "mistake": "Writes −2 before −7, because 2 is less than 7."
    }
   }
  ]

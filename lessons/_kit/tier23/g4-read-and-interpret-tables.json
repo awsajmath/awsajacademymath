@@ -26,6 +26,8 @@
   "8a995fec66": "Give the first step: the rows 4 (2 children) and 5 or more (3 children) are marked. Student adds.",
   "77b3673cc4": "Choice of 2: exactly 5, or 5 or more? Point to the label 5 or more.",
   "97b5e47cc7": "Choice of 2: show only Rami 8 and Omar 12. Ask, which time is less?",
-  "189e7111e1": "Fewer: add Swimming and Football only (46 and 20). Ask, which is more?"
+  "189e7111e1": "Fewer: add Swimming and Football only (46 and 20). Ask, which is more?",
+  "75fca09a90": "Give the first number. The student finds the rest, then tries a different first number.",
+  "190517bed0": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

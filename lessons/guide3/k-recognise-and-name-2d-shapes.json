@@ -17,13 +17,14 @@
   {"n": 15, "say": "Now try this one on your own.", "ask": "How many sides does it have?", "look_for": {"right": "rectangle", "mistake": "Picks triangle: does not count the sides."}},
   {"n": 16, "say": "Let's find the triangles.", "ask": "Which shapes are triangles?", "look_for": {"right": "A and C", "mistake": "Misses C: does not see the turned triangle."}},
   {"n": 17, "say": "Now try this one on your own.", "ask": "How many sides does each shape have?", "look_for": {"right": "Red: 3 triangles", "mistake": "Misses a shape that is turned."}},
-  {"n": 18, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: circle · 2: rectangle · 3: A and C · 4: Red: 3 triangles", "mistake": "1: circles square, mixes up the names circle and square."}},
-  {"n": 19, "say": "Show me what you learned today.", "ask": "What is the name of this shape?", "look_for": {"right": "4 sides · square", "mistake": "Circles triangle: the turned square points up like a triangle."}},
-  {"n": 20, "say": "Let's find the squares.", "ask": "Which shapes are squares?", "look_for": {"right": "B and C", "mistake": "Circles A or D: thinks any 4-sided shape is a square."}},
-  {"n": 21, "say": "Let's color the shapes by their names.", "ask": "What color is each shape?", "look_for": {"right": "red: 2 triangles · blue: 2 squares · green: 2 rectangles · yellow: 2 circles", "mistake": "Colors the turned square green: thinks it is not a square."}},
-  {"n": 22, "say": "Let's name a long thin shape.", "ask": "What is the name of this shape?", "look_for": {"right": "3 sides · triangle", "mistake": "Circles rectangle because it is long."}},
-  {"n": 23, "say": "Laith says this shape is not a square.", "ask": "Is Laith right?", "look_for": {"right": "False. It is a square. It has 4 sides, all the same.", "mistake": "Says true: thinks turning a square changes its name."}},
-  {"n": 24, "say": "Let's find the triangles.", "ask": "Which shapes are triangles?", "look_for": {"right": "B and C", "mistake": "Circles A: thinks the pointy house is a triangle."}},
-  {"n": 25, "say": "Let's find a flat shape on a box.", "ask": "What shape is on the front?", "look_for": {"right": "rectangle", "mistake": "Says rectangular prism: names the box, not the flat front."}},
-  {"n": 26, "say": "Let's find a flat shape on a cube.", "ask": "What shape is on the cube?", "look_for": {"right": "square", "mistake": "Says cube: names the solid, not its flat face."}}
+  {"n": 18, "say": "Join 3 dots with straight lines. Close the shape.", "ask": "How many sides does it have?", "look_for": {"right": "Check: each shape has 3 straight sides.", "mistake": "Leaves a gap, so the shape is not closed."}},
+  {"n": 19, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: circle · 2: rectangle · 3: A and C · 4: Red: 3 triangles · 5: Check: each shape has 3 straight sides.", "mistake": "1: circles square, mixes up the names circle and square."}},
+  {"n": 20, "say": "Show me what you learned today.", "ask": "What is the name of this shape?", "look_for": {"right": "4 sides · square", "mistake": "Circles triangle: the turned square points up like a triangle."}},
+  {"n": 21, "say": "Let's find the squares.", "ask": "Which shapes are squares?", "look_for": {"right": "B and C", "mistake": "Circles A or D: thinks any 4-sided shape is a square."}},
+  {"n": 22, "say": "Let's color the shapes by their names.", "ask": "What color is each shape?", "look_for": {"right": "red: 2 triangles · blue: 2 squares · green: 2 rectangles · yellow: 2 circles", "mistake": "Colors the turned square green: thinks it is not a square."}},
+  {"n": 23, "say": "Let's name a long thin shape.", "ask": "What is the name of this shape?", "look_for": {"right": "3 sides · triangle", "mistake": "Circles rectangle because it is long."}},
+  {"n": 24, "say": "Draw a house or a car. Use shapes.", "ask": "How many sides does each shape have?", "look_for": {"right": "Triangles 1 · squares 1 · rectangles 2 · circles 1. The numbers must match the picture. One can be 0.", "mistake": "Counts a rectangle as a square."}},
+  {"n": 25, "say": "Let's find the triangles.", "ask": "Which shapes are triangles?", "look_for": {"right": "B and C", "mistake": "Circles A: thinks the pointy house is a triangle."}},
+  {"n": 26, "say": "Let's find a flat shape on a box.", "ask": "What shape is on the front?", "look_for": {"right": "rectangle", "mistake": "Says rectangular prism: names the box, not the flat front."}},
+  {"n": 27, "say": "Let's find a flat shape on a cube.", "ask": "What shape is on the cube?", "look_for": {"right": "square", "mistake": "Says cube: names the solid, not its flat face."}}
  ]}

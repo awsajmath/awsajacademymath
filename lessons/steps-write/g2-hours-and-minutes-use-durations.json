@@ -188,22 +188,21 @@
   "makePics": [-1, -1, {"k": "gk", "p": [["row", ["clk", 2, 0, {"a": [0, 15]}], ["t", "15 minutes later: ?", "k", 26], {"gap": 40}]]}]
  },
  "youdo-6": {
-  "goal": "We find: the time Ali starts to drive.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Start at 7:10 a.m. Count back.",
-   "Jump back 1 hour to 6:10 a.m.",
-   "Jump back 10 minutes. Where do you land?",
-   "So Ali starts at 6:00 a.m."
+   "Pick how long: 45 minutes.",
+   "Count back 30 minutes: 5:00.",
+   "Count back 15 minutes more: 4:45.",
+   "So the show starts at 4:45 p.m."
   ],
-  "why": "From 6:00 a.m. to 7:10 a.m. is 1 hour and 10 minutes.",
+  "why": "We count back from the end to find the start.",
   "say": [
-   "Count back from 7:10 a.m.",
-   "Jump the hours first.",
-   "It starts at 6:00 a.m."
+   "Count back from 5:30.",
+   "Start: 5:00.",
+   "It lasts 30 minutes."
   ],
-  "answer": "Ali starts at 6:00 a.m.",
-  "keep": [{"k": "open", "stops": ["?", "", "7:10"], "at": [0.0, 21.900000000000006, 100.0]}, {"k": "open", "stops": ["?", "6:10", "7:10"], "at": [0.0, 21.900000000000006, 100.0], "jumps": [[2, 1, "−1 h"]]}, {"k": "open", "stops": ["?", "6:10", "7:10"], "at": [0.0, 21.900000000000006, 100.0], "jumps": [[2, 1, "−1 h"], [1, 0, "−10 min"]]}, {"k": "open", "stops": ["6:00", "6:10", "7:10"], "at": [0.0, 21.900000000000006, 100.0], "jumps": [[2, 1, "−1 h"], [1, 0, "−10 min"]]}],
-  "makePics": [-1, {"k": "gk", "p": [["row", ["clk", 6, 10, {"lab": "6:10"}], ["t", "1 hour back", "k", 26], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["clk", 6, 10, {"lab": "6:10"}], ["turn", 60, -60, "10 minutes back: ?"], {"gap": 40}]]}]
+  "answer": "Start: 5:00. It lasts 30 minutes · Start: 5:10. It lasts 20 minutes · Start: 4:45. It lasts 45 minutes. Any time after 4:30 and before 5:30.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Start: ?:?. It lasts ? minutes."]}]], "write": [{"k": "eq", "rows": ["Start: ?:?. It lasts ? minutes."]}, {"k": "eq", "rows": ["Start: 5:00. It lasts 30 minutes."]}, {"k": "eq", "rows": ["Start: 5:00. It lasts 30 minutes."]}, {"k": "eq", "rows": ["Start: 5:00. It lasts 30 minutes.", "Start: 5:10. It lasts 20 minutes.", "Start: 4:45. It lasts 45 minutes."]}]}
  },
  "exit-0": {
   "goal": "We find: the end time.",
@@ -440,5 +439,22 @@
   "answer": "False. It ends at 5:20 p.m.",
   "ask": "A show starts at 4:00 p.m. It lasts 80 minutes. Amna says: “It ends at 4:80.” Circle True or False. Explain why. {True|*False} It ends at [5:20] p.m.",
   "pic": {"fp": "2ti9gx", "first": true, "make": [["Set a clock to 4:00.", {"k": "gk", "p": [["clk", 4, 0, {"r": 88, "lab": "4:00"}]]}], ["Turn the minute hand all the way around: 60 minutes. Now it is 5:00.", {"k": "gk", "p": [["row", ["clk", 4, 0, {"r": 88, "lab": "4:00"}], ["clk", 5, 0, {"r": 88, "lab": "5:00"}]]]}], ["The show lasts 80 minutes. How many more minutes must you turn?", {"k": "bar", "rows": [{"top": "80 minutes", "parts": [[60, "60 = 1 hour", "r"], [20, "?", "y"]]}]}], ["Turn the minute hand 20 more minutes. What time is it?", {"k": "gk", "p": [["row", ["clk", 5, 0, {"r": 88, "lab": "5:00"}], ["clk", 5, 0, {"r": 88, "a": [0, 20], "lab": "?"}]]]}]], "see": [["Draw a time line. Start at 4:00.", {"k": "open", "stops": ["4:00", "", ""], "at": [0, 60, 80], "jumps": []}], ["Jump 60 minutes. That is 1 hour. You land on 5:00.", {"k": "open", "stops": ["4:00", "5:00", ""], "at": [0, 60, 80], "jumps": [[0, 1, "60 min"]]}], ["80 is 60 and 20. Jump 20 more minutes.", {"k": "open", "stops": ["4:00", "5:00", "?"], "at": [0, 60, 80], "jumps": [[0, 1, "60 min"], [1, 2, "20 min"]]}], ["So write the time you land on. Is it 4:80? Circle True or False.", [{"k": "open", "stops": ["4:00", "5:00", "?"], "at": [0, 60, 80], "jumps": [[0, 1, "60 min"], [1, 2, "20 min"]]}, {"k": "gk", "p": [["opt", ["True", "False"], {"per": 2}]]}]]], "write": [{"k": "gk", "p": [["row", ["clk", 4, 0, {"r": 88, "lab": "4:00"}], ["t", "1 hour = 60 minutes", "k", 26]]]}, {"k": "bar", "rows": [{"top": "80 minutes", "parts": [[60, "60 = 1 hour", "r"], [20, "20", "y"]]}]}, {"k": "open", "stops": ["4:00", "5:00", ""], "at": [0, 60, 80], "jumps": [[0, 1, "60 min"]]}, {"k": "open", "stops": ["4:00", "5:00", "?"], "at": [0, 60, 80], "jumps": [[0, 1, "60 min"], [1, 2, "20 min"]]}, [{"k": "open", "stops": ["4:00", "5:00", "5:20"], "at": [0, 60, 80], "jumps": [[0, 1, "60 min"], [1, 2, "20 min"]]}, {"k": "gk", "p": [["opt", ["True", "False"], {"per": 2}]]}]]}
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "From 4:10 to 5:00 is 50 minutes.",
+   "Pick 20 minutes to read: 4:30.",
+   "4:30 to 5:00 is 30 minutes.",
+   "So he reads 20 minutes and plays 30 minutes."
+  ],
+  "why": "The 2 durations together make the whole time.",
+  "say": [
+   "4:10 to 5:00",
+   "is 50 minutes.",
+   "read 20 minutes, play 30 minutes"
+  ],
+  "answer": "Read 20 minutes, play 30 minutes · read 15 minutes, play 35 minutes. The 2 times add to 50 minutes.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["read ? minutes, play ? minutes"]}]], "write": [{"k": "eq", "rows": ["read ? minutes, play ? minutes"]}, {"k": "eq", "rows": ["read 20 minutes, play 30 minutes"]}, {"k": "eq", "rows": ["read 20 minutes, play 30 minutes"]}, {"k": "eq", "rows": ["read 20 minutes, play 30 minutes", "read 15 minutes, play 35 minutes"]}]}
  }
 }

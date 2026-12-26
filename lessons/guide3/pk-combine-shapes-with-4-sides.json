@@ -15,8 +15,9 @@
   {"n": 13, "say": "Fill the big square with shapes.", "ask": "Are there any gaps?", "look_for": {"right": "Like 1 rectangle and 2 squares, with no gaps.", "mistake": "Leaves gaps between the shapes."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "What do they make side by side?", "look_for": {"right": "the square", "mistake": "Does not put the 2 shapes side by side."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What do 2 squares make side by side?", "look_for": {"right": "the rectangle (in the middle)", "mistake": "Does not put the 2 squares side by side."}},
-  {"n": 16, "say": "Let's check our answers.", "ask": "What shape do 2 squares make?", "look_for": {"right": "1: the square · 2: the rectangle", "mistake": "Circles the circle: does not look for 4 sides."}},
-  {"n": 17, "say": "Fold the square.", "ask": "What shape do you make?", "look_for": {"right": "The rectangle (on the left).", "mistake": "Circles the triangle: folds corner to corner, not on the line."}},
-  {"n": 18, "say": "Fold the square.", "ask": "What shape do you make?", "look_for": {"right": "The rectangle (in the middle).", "mistake": "Circles the circle: does not see the straight sides."}},
-  {"n": 19, "say": "Draw lines to make 4 small squares.", "ask": "How many lines do you need?", "look_for": {"right": "2 lines (1 down, 1 across).", "mistake": "Draws lines that stop in the middle."}}
+  {"n": 16, "say": "Join small squares, side by side, with no gaps.", "ask": "Does your shape have 4 sides?", "look_for": {"right": "I made 2 different rectangles. A big square is right too.", "mistake": "Leaves a gap or makes a step shape."}},
+  {"n": 17, "say": "Let's check our answers.", "ask": "What shape do 2 squares make?", "look_for": {"right": "1: the square · 2: the rectangle · 3: I made 2 different rectangles. A big square is right too.", "mistake": "Circles the circle: does not look for 4 sides."}},
+  {"n": 18, "say": "Fold the square.", "ask": "What shape do you make?", "look_for": {"right": "The rectangle (on the left).", "mistake": "Circles the triangle: folds corner to corner, not on the line."}},
+  {"n": 19, "say": "Fold the square.", "ask": "What shape do you make?", "look_for": {"right": "The rectangle (in the middle).", "mistake": "Circles the circle: does not see the straight sides."}},
+  {"n": 20, "say": "Fold a paper square first. Then draw the fold.", "ask": "Can you fold it another way?", "look_for": {"right": "A line down and a line across both work. A line not in the middle works too.", "mistake": "Draws a line from corner to corner. That makes triangles."}}
  ]}

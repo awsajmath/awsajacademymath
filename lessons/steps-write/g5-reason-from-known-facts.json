@@ -376,37 +376,20 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: how much Omar pays for 8 pens.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Pay QR 1 for each pen: 8 × QR 1 = QR 8.",
-   "QR 0.99 is QR 0.01 less than QR 1.",
-   "That is too much by 8 × QR 0.01 = QR 0.08.",
-   "Take the QR 0.08 away from QR 8.",
-   "So QR 8 − QR 0.08 = QR 7.92. Omar pays QR 7.92."
+   "6 × 8 = 48.",
+   "4,800 is 48 × 100.",
+   "Make 6 ten times greater. Make 8 ten times greater.",
+   "So 60 × 80 = 4,800."
   ],
-  "why": "QR 0.99 is almost QR 1. Take away 1 dirham for each pen.",
+  "why": "10 times and 10 times is 100 times.",
   "say": [
-   "8 pens at QR 1: QR 8.",
-   "Take away 8 dirhams.",
-   "Omar pays QR 7.92."
+   "4,800 is 100 times 48.",
+   "60 × 80 = 4,800"
   ],
-  "answer": "8 × QR 1 = QR 8; 8 × QR 0.01 = QR 0.08; Omar pays QR 7.92.",
-  "pic": {
-   "fp": "1ky6fss",
-   "make": [
-    ["Put a QR 1 note for each of the 8 pens.", {"k": "money", "items": ["QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1"]}],
-    ["Each pen is QR 0.99. That is 1 dirham less than QR 1. Omar gets back 1 dh for each pen.", {"k": "money", "items": ["1 dh", "1 dh", "1 dh", "1 dh", "1 dh", "1 dh", "1 dh", "1 dh"]}],
-    ["Omar gives 8 notes. The shop gives back 8 dirhams. How much does Omar pay?", [{"k": "money", "items": ["QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1", "QR 1"]}, {"k": "money", "items": ["1 dh", "1 dh", "1 dh", "1 dh", "1 dh", "1 dh", "1 dh", "1 dh"]}]]
-   ],
-   "see": [
-    ["Read the story two times. Circle QR 0.99 and 8 pens.", {"k": "story", "nums": ["QR 0.99", "8 pens"], "q": "How much does Omar pay?"}],
-    ["QR 0.99 is 1 dirham (QR 0.01) less than QR 1. The thin green part is 1 dirham.", {"k": "bar", "rows": [{"lab": "1 pen", "top": "QR 1", "parts": [[99, "QR 0.99", "o"], [1, "", "g"]]}]}],
-    ["Pay QR 1 for each of the 8 pens. This is 8 × QR 1.", {"k": "bar", "rows": [{"lab": "8 pens", "top": "?", "n": [8, 100, "QR 1", "o"]}]}],
-    ["That is 1 dirham too much for each pen. This is 8 × QR 0.01, or 8 hundredths.", {"k": "pv", "cols": "O . t h", "rows": [["1 pen", "0.01"], ["8 pens", "0.??"]], "hl": ["h"]}],
-    ["So take the 8 dirhams (the thin green part) away from the riyals. Write the price.", {"k": "bar", "rows": [{"lab": "8 pens", "top": "8 × QR 1", "parts": [[792, "", "o"], [8, "", "g"]], "under": [[0, 0, "?"]]}]}]
-   ]
-  },
-  "fill": ["7.92"]
+  "answer": "60 × 80 = 4,800 · 6 × 800 = 4,800 · 600 × 8 = 4,800. Also 6,000 × 0.8 and more. Turned-around facts work too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × ? = 4,800"]}]], "write": [{"k": "eq", "rows": ["? × ? = 4,800"]}, {"k": "eq", "rows": ["? × ? = 4,800"]}, {"k": "eq", "rows": ["? × ? = 4,800"]}, {"k": "eq", "rows": ["60 × 80 = 4,800", "6 × 800 = 4,800", "600 × 8 = 4,800"]}]}
  },
  "youdo-7": {
   "goal": "We find: why Esraa is wrong.",
@@ -563,5 +546,22 @@
   ],
   "answer": "65 × 6 = 390.",
   "keep": [{"k": "bar", "rows": [{"parts": [[65, "65", "b"], [65, "65", "b"], [65, "65", "b"], [65, "65", "b"], [65, "65", "b"]], "top": "325"}]}, {"k": "bar", "rows": [{"parts": [[65, "65", "b"], [65, "65", "b"], [65, "65", "b"], [65, "65", "b"], [65, "65", "b"], [65, "65", "y"]], "top": "?"}]}, {"k": "eq", "rows": ["325 + 65 = ?"]}, {"k": "eq", "rows": ["65 × 6 = 325 + 65 = 390"]}]
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Change 40 to 41.",
+   "41 × 15 has 1 more group of 15.",
+   "600 + 15 = 615.",
+   "So 41 × 15 = 615."
+  ],
+  "why": "1 more group adds the size of 1 group.",
+  "say": [
+   "Add 1 more group,",
+   "or take away 1 group.",
+   "41 × 15 = 615"
+  ],
+  "answer": "41 × 15 = 615 · 39 × 15 = 585 · 40 × 16 = 640. 40 × 14 = 560 works too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["41 × ? = ?"]}]], "write": [{"k": "eq", "rows": ["41 × ? = ?"]}, {"k": "eq", "rows": ["41 × 15 = ?"]}, {"k": "eq", "rows": ["41 × 15 = 615"]}, {"k": "eq", "rows": ["41 × 15 = 615", "39 × 15 = 585", "40 × 16 = 640"]}]}
  }
 }

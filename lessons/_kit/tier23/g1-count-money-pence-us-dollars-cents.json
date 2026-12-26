@@ -26,6 +26,8 @@
   "7b81eda065": "Smaller: 3 coins of 10 dh first (30 dh). Then add 25, then 5.",
   "cef9178081": "Prerequisite first: compare 25 and 5 as numbers. Then point to the coin.",
   "e08a940b02": "Prerequisite first: 5 + 6 = 11 is 1 ten and 1 one. Then add the tens.",
-  "bcae7dacb9": "Smaller: 3 coins of 5 dh first: 5, 10, 15. Then 6 coins."
+  "bcae7dacb9": "Smaller: 3 coins of 5 dh first: 5, 10, 15. Then 6 coins.",
+  "2aac604a8b": "Give the first number. The student finds the rest, then tries a different first number.",
+  "b5305ebf90": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

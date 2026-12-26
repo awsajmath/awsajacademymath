@@ -27,6 +27,8 @@
   "945bf9d5b4": "Smaller: move 1 square forward first. Then 2.",
   "02b2a7cb6a": "Smaller: count 1 jump first. Then jump to the dot: 1, 2, 3.",
   "914c5272ff": "Prerequisite first: point to the bus front and say forward is that way, backward is the other way. Then true or false.",
-  "57cce9b7db": "Smaller: move 1 square backward first. Then 2."
+  "57cce9b7db": "Smaller: move 1 square backward first. Then 2.",
+  "8113a5ab20": "Do 1 way together. Then the student makes a different one.",
+  "5a5687f978": "Do 1 way together. Then the student makes a different one."
  }
 }

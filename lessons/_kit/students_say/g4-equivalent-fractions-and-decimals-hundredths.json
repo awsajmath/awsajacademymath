@@ -29,6 +29,8 @@
   "a2374fa66a": "4 columns are 4 *tenths*. / 1 square is 1 hundredth. | 41 hundredths = [0.41].",
   "218cc84ab7": "70 hundredths fill / 7 columns, / which are 7 *tenths*. | 70 hundredths = 0.70 / = 0.7 is [true].",
   "77c3437d7a": "2 columns and 7 squares / are 27 *hundredths*. | 27 hundredths = [0.27].",
-  "3ebcd8f816": "Hundredths fill / *2 places* / after the point. | 0.08 = [8] hundredths. / 58 hundredths = [0.58]."
+  "3ebcd8f816": "Hundredths fill / *2 places* / after the point. | 0.08 = [8] hundredths. / 58 hundredths = [0.58].",
+  "0cb0488b0c": "The denominator is 100, / so we read *hundredths*. | 0.[4][7] = [47/100]",
+  "06f83d834d": "1 full column is 10 *hundredths*, / or 1 tenth. | [43/100] = [0.43]"
  }
 }

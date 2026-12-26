@@ -16,8 +16,8 @@
   {"n": 14, "say": "Think about which number goes first on a digital clock.", "ask": "Is Khawla right?", "look_for": {"right": "False. 4:20", "mistake": "Circles True: writes the numbers in the order we say them."}},
   {"n": 15, "say": "Start at the first star and go as far as you can.", "ask": "What is the time?", "look_for": {"right": "7:10", "mistake": "Writes 10:7: puts the minutes before the hour."}},
   {"n": 16, "say": "Find the hour hand first, then count in 5s.", "ask": "What is the time?", "look_for": {"right": "8:05", "mistake": "Writes 8:50: forgets the 0 in 8:05."}},
-  {"n": 17, "say": "Check the clocks with hands and the digital clocks.", "ask": "Which clocks show 6:35?", "look_for": {"right": "A and B", "mistake": "Circles only B: does not read the clock with hands."}},
-  {"n": 18, "say": "Let's check your You Do answers.", "ask": "What is the time in problem 2?", "look_for": {"right": "1: 7:10 · 2: 8:05 · 3: A and B", "mistake": "Writes 8:50 for 2: forgets the 0 in 8:05."}},
+  {"n": 17, "say": "The minutes must be less than 60.", "ask": "Can a clock show 75 minutes?", "look_for": {"right": "3:57 5:37 7:35 7:53. Not 3:75 or 5:73. There are only 60 minutes.", "mistake": "Writes 3:75."}},
+  {"n": 18, "say": "Let's check your You Do answers.", "ask": "What is the time in problem 2?", "look_for": {"right": "1: 7:10 · 2: 8:05 · 3: 3:57 5:37 7:35 7:53. Not 3:75 or 5:73. There are only 60 minutes.", "mistake": "Writes 8:50 for 2: forgets the 0 in 8:05."}},
   {"n": 19, "say": "Work alone, then check how you feel.", "ask": "What is the time?", "look_for": {"right": "9:45", "mistake": "Writes 10:45: reads the hour hand as 10, the next hour."}},
   {"n": 20, "say": "Count in 5s to find 50 minutes on the clock.", "ask": "Where does the minute hand go?", "look_for": {"right": "minute hand on 10; hour hand between 1 and 2", "mistake": "Puts the minute hand on 5: reads 50 minutes as 5."}},
   {"n": 21, "say": "Think about which number goes first on a digital clock.", "ask": "Is Hamad right?", "look_for": {"right": "False. 7:25", "mistake": "Circles True: writes the numbers in the order we say them."}},
@@ -26,5 +26,6 @@
   {"n": 24, "say": "Find the hour first, then count the minutes past.", "ask": "What is the time?", "look_for": {"right": "10:50", "mistake": "Writes 11:50: reads the hour hand as 11, the next hour."}},
   {"n": 25, "say": "Count in 5s to find 25 minutes on the clock.", "ask": "Where does the minute hand go?", "look_for": {"right": "minute hand on 5; hour hand between 4 and 5", "mistake": "Putting the minute hand on 25."}},
   {"n": 26, "say": "Look at whether the hour hand has reached 6.", "ask": "What is 5 minutes to 6?", "look_for": {"right": "55; 5:55", "mistake": "Writing 6:05."}},
-  {"n": 27, "say": "Count in 5s to find 20 minutes on the clock.", "ask": "Where does the minute hand go?", "look_for": {"right": "minute hand on 4; hour hand between 8 and 9", "mistake": "Puts the minute hand on 2: reads 20 minutes as 2."}}
+  {"n": 27, "say": "Count in 5s to find 20 minutes on the clock.", "ask": "Where does the minute hand go?", "look_for": {"right": "minute hand on 4; hour hand between 8 and 9", "mistake": "Puts the minute hand on 2: reads 20 minutes as 2."}},
+  {"n": 28, "say": "Count in 5s to the 4.", "ask": "How many minutes is the 4?", "look_for": {"right": "3:20 · 7:20 · 11:20. Any hour from 1 to 12 works. The minutes are 20.", "mistake": "Writes 4 minutes: 3:04."}}
  ]}

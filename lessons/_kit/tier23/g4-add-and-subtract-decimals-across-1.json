@@ -28,6 +28,8 @@
   "f5c3f584e5": "Prerequisite first: compare 0.80 and 0.78. Then ask, 1.78 − 0.78 is 1, so is 1.78 − 0.80 more or less?",
   "1faaf3c1e6": "Give the first step: the jump 1.5 − 0.5 = 1 is drawn. Student takes away 0.1 more.",
   "690b89cf66": "Smaller: 0.9 + 0.4 first by making 1. Then 0.86 + 0.37 with 0.14 given.",
-  "890a77d1ed": "Give the split: 0.5 is 0.4 and 0.1 is written. Student fills the frame, then adds 0.1."
+  "890a77d1ed": "Give the split: 0.5 is 0.4 and 0.1 is written. Student fills the frame, then adds 0.1.",
+  "0ccd6c39af": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "0e59b8b7b4": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

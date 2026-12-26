@@ -256,35 +256,20 @@
   "answer": "The book costs about QR 13."
  },
  "youdo-6": {
-  "goal": "We find: the smallest and largest numbers with 1 decimal place that round to 6.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "The number halfway from 5 to 6 rounds up to 6. It is the smallest.",
-   "Halfway from 6 to 7 is 6.5. It rounds up to 7. It is too big.",
-   "The largest is 1 tenth less than 6.5.",
-   "So the smallest is 5 + 0.5 = 5.5 and the largest is 6.5 − 0.1 = 6.4."
+   "13.5 is halfway. It rounds up to 14.",
+   "Pick 13.6. It has 1 decimal place.",
+   "Pick 14.25. It is less than 14.5.",
+   "So 13.6 and 14.25 both round to 14."
   ],
-  "why": "5.5 is halfway and rounds up to 6; 6.5 rounds up to 7, so 6.4 is the largest.",
+  "why": "5 tenths or more rounds up.",
   "say": [
-   "The smallest is 5.5.",
-   "The largest is 6.4."
+   "Look at the tenths digit.",
+   "13.6 and 14.25"
   ],
-  "answer": "The smallest is 5.5. The largest is 6.4.",
-  "pic": {
-   "fp": "170o3hf",
-   "make": [
-    ["Lay a paper strip from 5 to 7, cut into tenths. Put a card on 6.", {"k": "line", "lo": 5, "hi": 7, "step": 0.1, "lab": [5, 6, 7], "fmt": "d0", "ring": [6]}],
-    ["Fold each side in half to find the 2 halfway points. Put a counter on each fold.", {"+": 1, "pts": [[5.5, "fold"], [6.5, "fold"]]}],
-    ["Halfway rounds up. Color from the first fold to just before the second fold.", {"+": 1, "shade": [[5.5, 6.45]]}]
-   ],
-   "see": [
-    ["6 is between 5 and 7. Each small mark is a number with 1 decimal place.", {"k": "line", "lo": 5, "hi": 7, "step": 0.1, "lab": [5, 6, 7], "fmt": "d0", "ring": [6]}],
-    ["Mark halfway from 5 to 6. Halfway rounds up, and this number rounds to 6.", {"+": 1, "pts": [[5.5, "?"]]}],
-    ["Mark halfway from 6 to 7: 6.5. It rounds up to 7. It is too big.", {"+": 1, "pts": [[5.5, "?"], [6.5, "6.5"]]}],
-    ["Shade the numbers that round to 6. Stop at the last mark before 6.5.", {"+": 1, "shade": [[5.5, 6.45]]}],
-    ["So write the first and the last mark in the shaded part.", {"+": 1, "pts": [[5.5, "?"], [6.4, "?"]]}]
-   ]
-  },
-  "fill": ["5.5", "6.4"]
+  "answer": "13.6 and 14.25 · 14.3 and 13.75. Any number from 13.5 up to 14.49.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? and ?"]}]], "write": [{"k": "eq", "rows": ["? and ?"]}, {"k": "eq", "rows": ["13.6 and ?"]}, {"k": "eq", "rows": ["13.6 and 14.25"]}, {"k": "eq", "rows": ["13.6 and 14.25", "14.3 and 13.75"]}]}
  },
  "youdo-7": {
   "goal": "We decide: is Reem right that 9.5 rounds to 9?",
@@ -567,5 +552,22 @@
     {"k": "own", "marks": [["path", "M34,46 Q58.6,22 83.2,46 M83.2,46 Q107.80000000000001,22 132.4,46 M132.4,46 Q157.0,22 181.6,46", "r"], ["t", 83.2, 102, "4.1", "n", 22], ["t", 132.4, 102, "4.2", "n", 22], ["t", 181.6, 102, "4.3", "b", 26]]}
    ]
   }
+ },
+ "youdo-13": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Start with 3. The tenths must be 5 or more: 3.5 and 3.6.",
+   "Start with 4. The tenths must be less than 5: 4.3.",
+   "4.5 and 4.6 round to 5.",
+   "So 3.5, 3.6 and 4.3 round to 4."
+  ],
+  "why": "5 tenths or more rounds up.",
+  "say": [
+   "It can round up",
+   "from 3 or down from 4.",
+   "3.5"
+  ],
+  "answer": "3.5 · 3.6 · 4.3. These are the only 3 ways. 4.5 rounds to 5.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["3.5", "3.6", "4.3"]}]]}
  }
 }

@@ -26,6 +26,8 @@
   "f1a27b1a9d": "Fewer: do Amna's first 2 steps only: turn left, 2 squares up. Then the rest.",
   "fced2ffb0c": "Fewer: do the first move only, 1 square forward. Then the turn, then 3.",
   "b5923402ee": "Act it out: turn right, then turn left. Ask, which way do you face now?",
-  "5066051857": "Fewer: do the first move only, 3 squares forward. Then the turn, then 2."
+  "5066051857": "Fewer: do the first move only, 3 squares forward. Then the turn, then 2.",
+  "ef38c8d024": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "fdb12dbdb2": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

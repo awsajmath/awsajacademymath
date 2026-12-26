@@ -279,20 +279,21 @@
   "keep": [0, 1, {"k": "gk", "p": [["nl", 2, 3, 0.1, {"j": [[2.2, 2, "close"], [2.2, 3, "far"]], "m": {"2.2": "k"}, "n": {"2.2": "end"}, "l": [2, 3]}]]}, {"k": "gk", "p": [["ruler", 3, {"o": [0, 2.2, "whiteboard"], "mm": 1, "u": "m"}], ["eq", "about {b:2} m", 40]]}]
  },
  "youdo-6": {
-  "goal": "We find: the length of the wall.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The stick is 1 m long.",
-   "Rashid puts it in 3 places with no gaps.",
-   "Count the places: 1 m, 2 m, 3 m.",
-   "So the wall is 3 m long."
+   "The rope is 6 m long.",
+   "Cut it on the 4 m mark. The first part is 4 m.",
+   "Count the meters from 4 to 6: 2 m.",
+   "So the parts are 4 m and 2 m."
   ],
-  "why": "1 stick used 3 times measures 3 m.",
+  "why": "The 2 parts together are as long as the whole rope.",
   "say": [
-   "1 stick is 1 m.",
-   "1 m, 2 m, 3 m."
+   "Count the meters",
+   "on each side of the cut.",
+   "4 m and 2 m"
   ],
-  "answer": "The wall is 3 m long.",
-  "keep": [0, 3, 2, {"k": "gk", "p": [["bar", [["wall", [[3, "", "o"]]], ["stick", [[1, "1 m", "r"], [1, "1 m", "b"], [1, "1 m", "r"]]]], {"top": "3 m"}], ["eq", "1 + 1 + 1 = {b:3} m", 32]]}]
+  "answer": "4 m and 2 m · 1 m and 5 m · 3 m and 3 m. Check: the 2 parts make 6 m.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? m and ? m"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? m and ? m"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 m and ? m"]}], {"k": "own"}, [{"k": "own", "marks": [["line", 412, 58, 412, 128, "r"], ["t", 412, 36, "4 + 2", "r", 30], ["line", 136, 58, 136, 128, "b"], ["t", 136, 36, "1 + 5", "b", 30], ["line", 320, 58, 320, 128, "g"], ["t", 320, 36, "3 + 3", "g", 30]]}, {"k": "eq", "rows": ["4 m and 2 m", "1 m and 5 m", "3 m and 3 m"]}]]}
  },
  "wedo-1": {
   "goal": "We find: the height of the door.",
@@ -434,5 +435,23 @@
   ],
   "answer": "m",
   "keep": [{"k": "own"}, {"k": "gk", "p": [["ruler", 10, {"o": [0, 1, "1 cm"], "u": "cm"}]]}, {"k": "own", "marks": [["arrow", 60, 186, 60, 26, "b"], ["arrow", 60, 26, 60, 186, "b"], ["t", 35, 106, "? m", "b", 26]]}, [{"k": "own", "marks": [["arrow", 60, 186, 60, 26, "b"], ["arrow", 60, 26, 60, 186, "b"], ["t", 35, 106, "m", "b", 30]], "h": 280}, {"k": "gk", "p": [["opt", ["cm", ["m", "now"]], {"per": 4}]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Stand the meter stick on the floor.",
+   "A door is above the top, so it is taller.",
+   "A chair is below the top, so it is shorter.",
+   "So find 1 more thing for each line."
+  ],
+  "why": "A meter stick is 1 m, so we can compare things with it.",
+  "say": [
+   "Put the meter stick next",
+   "to the thing.",
+   "taller than 1 m:",
+   "door and date palm"
+  ],
+  "answer": "Taller than 1 m: door and date palm · shorter than 1 m: chair and school bag. Check each thing next to a meter stick.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["taller than 1 m: ? and ?"]}]], "write": [{"k": "eq", "rows": ["taller than 1 m: ? and ?"]}, {"k": "eq", "rows": ["taller than 1 m: door and ?"]}, {"k": "eq", "rows": ["taller than 1 m: door and ?"]}, {"k": "eq", "rows": ["taller than 1 m: door and date palm", "shorter than 1 m: chair and school bag"]}]}
  }
 }

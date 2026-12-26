@@ -28,6 +28,8 @@
   "056866d54e": "A *line segment* / has 2 endpoints. / I count each one once. | [4] in the square, / [2] in the roof. / There are [6] line segments.",
   "4e821b03a2": "*Ray*: 1 arrow. / *Line segment*: no arrows. | Ray MN: [1] arrow, past N. / Line segment NP: [no] arrows.",
   "84ab70c01f": "A *ray* has / 1 endpoint and 1 arrow. | [C] has 1 endpoint / and 1 arrow. / I circle [C].",
-  "abfa9931a5": "A *ray* has / 1 endpoint and 1 arrow. | B has 1 endpoint / and 1 arrow. / I circle [B]."
+  "abfa9931a5": "A *ray* has / 1 endpoint and 1 arrow. | B has 1 endpoint / and 1 arrow. / I circle [B].",
+  "2efab7c03f": "A *line* has 2 arrows. / A ray has 1. | line [AB]",
+  "e8c4f518ba": "Start at a point. / Go one way forever. | ray [PQ]"
  }
 }

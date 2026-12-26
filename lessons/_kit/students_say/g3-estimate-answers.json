@@ -28,6 +28,8 @@
   "1254fcf79a": "I *round* both numbers, / then check. | 600 + 300 = [900]: [true]. / 4,000 − 1,000 = [3,000]: / [not] 1,000, [false].",
   "7885d289fd": "The *estimate* / checks the answer. | [2,600] + [1,700] = [4,300]. / 3,213 is [far away]. / Exact: [4,313].",
   "32c166596a": "I *round* each number / to the nearest 100. | [600] + [400] = [1,000].",
-  "98054b2e57": "An *estimate* / is a close answer. | 1,002 is [close] / to [1,000]. / So [yes]."
+  "98054b2e57": "An *estimate* / is a close answer. | 1,002 is [close] / to [1,000]. / So [yes].",
+  "0e94f44286": "Pick the rounded numbers first. | [389] + [512] is about 900.",
+  "711bb81b1b": "*Round* each price. / Then add. | [bike] and [helmet]: about QR [700]"
  }
 }

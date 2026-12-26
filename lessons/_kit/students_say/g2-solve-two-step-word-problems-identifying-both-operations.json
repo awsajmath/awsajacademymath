@@ -27,6 +27,8 @@
   "c7506385a5": "*10 more* / changes only the tens. | 4 tens and 1 ten / is [5] tens. / 10 more than 46 is [56].",
   "0838c4d918": "I work it out / *first*, / then compare. | 62 − 25 = [37]. / [37] + 14 = [51]. / It is [true].",
   "804334bf47": "I *work back*. / I undo each step. | 41 + 20 = [61]. / [61] − 16 = [45]. / There were [45] birds at first.",
-  "de302c97a7": "Selling *takes away*. / I subtract 2 times. | 45 − 18 = [27]. / [27] − 12 = [15]. / [15] apples are left."
+  "de302c97a7": "Selling *takes away*. / I subtract 2 times. | 45 − 18 = [27]. / [27] − 12 = [15]. / [15] apples are left.",
+  "7e89e5ce20": "Pick how many get on first. | 28 + [10] − [8] = 30",
+  "9c19d63c53": "Step 1: add the 2 prices. / Step 2: subtract from 50. | [12] + [15] / = [27] 50 − [27] = [23]"
  }
 }

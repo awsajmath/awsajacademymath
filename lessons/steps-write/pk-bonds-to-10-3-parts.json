@@ -486,5 +486,22 @@
    ]
   },
   "note": "Other answers are right too: any 3 parts that make 10 ducks in all."
+ },
+ "youdo-6": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw a line after 5 ducks.",
+   "Draw a line after 3 more ducks.",
+   "Count the last part: 2.",
+   "So 5, 3 and 2 make 10."
+  ],
+  "why": "We can break apart 10 in many ways.",
+  "say": [
+   "Draw 2 lines between the ducks.",
+   "Count each part.",
+   "5, 3 and 2 make 10."
+  ],
+  "answer": "5, 3 and 2 make 10. Check: 3 parts, and 10 ducks in all.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["line", 319.75, 8, 319.75, 142, "r"], ["line", 510.25, 8, 510.25, 142, "r"], ["t", 161.0, 122, 5, "r", 32], ["t", 415.0, 122, 3, "r", 32], ["t", 573.75, 122, 2, "r", 32]]}]}
  }
 }

@@ -27,6 +27,8 @@
   "29f2c411f8": "Give the first step: try 5 + 5 + 5 + 5. Student counts 5, 10, 15, 20.",
   "852d1a3d6e": "Give the first step: write 3 in all 4 parts. Student counts 3, 6, 9, 12.",
   "70f4af4213": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "d36927fd0f": "Smaller: a fourth of 4 first (1 each), then a fourth of 8."
+  "d36927fd0f": "Smaller: a fourth of 4 first (1 each), then a fourth of 8.",
+  "b51454590d": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "44c792e501": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

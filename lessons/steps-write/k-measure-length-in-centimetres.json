@@ -471,5 +471,40 @@
   "answer": "Maryam's line could be 9 cm.",
   "pic": {"fp": "gqx40y", "make": [["Cut an 8 cm strip and an 11 cm strip.", {"k": "own", "marks": [["fill", -50, -100, 900, 600, "w"], ["fill", 20, 6, 360, 34, "g"], ["fill", 20, 6, 360, 34, "g"], ["path", "M20,6 h360 v34 h-360 Z", "k"], ["t", 200.0, 23, "8 cm", "k", 24], ["fill", 20, 168, 495, 34, "r"], ["fill", 20, 168, 495, 34, "r"], ["path", "M20,168 h495 v34 h-495 Z", "k"], ["t", 267.5, 185, "11 cm", "k", 24]], "crop": [0, 0, 600, 212]}], ["Cut strips of 7 cm, 12 cm and 9 cm.", {"k": "own", "marks": [["fill", -50, -100, 900, 600, "w"], ["fill", 20, 6, 315, 34, "y"], ["fill", 20, 6, 315, 34, "y"], ["path", "M20,6 h315 v34 h-315 Z", "k"], ["t", 177.5, 23, "7 cm", "k", 24], ["fill", 20, 60, 540, 34, "y"], ["fill", 20, 60, 540, 34, "y"], ["path", "M20,60 h540 v34 h-540 Z", "k"], ["t", 290.0, 77, "12 cm", "k", 24], ["fill", 20, 114, 405, 34, "y"], ["fill", 20, 114, 405, 34, "y"], ["path", "M20,114 h405 v34 h-405 Z", "k"], ["t", 222.5, 131, "9 cm", "k", 24]], "crop": [0, 0, 600, 160]}], ["Put the yellow strips between green and red. Which one fits?", {"k": "gk", "p": [["bar", [["", [[8, "8 cm", "g"]]], ["", [[7, "7 cm", "y"]]], ["", [[12, "12 cm", "y"]]], ["", [[9, "9 cm", "y"]]], ["", [[11, "11 cm", "r"]]]]]]}]], "see": [["Point to the green 8 cm. Point to the red 11 cm.", {"k": "own", "marks": [["t", 146, 23, "8 cm", "k", 24], ["t", 194, 135, "11 cm", "k", 24]]}], ["Maryam's line ends between the 2 lines.", {"k": "own", "marks": [["line", 274, -46, 274, 71, "g"], ["line", 370, -46, 370, 71, "r"], ["line", 370, 114, 370, 184, "r"], ["arrow", 278, -26, 366, -26, "k"], ["arrow", 366, -26, 278, -26, "k"]], "crop": [0, -52, 450, 270]}], ["Test 7 cm. Is it longer than green?", {"k": "own", "marks": [["line", 274, -46, 274, 71, "g"], ["line", 370, -46, 370, 71, "r"], ["line", 370, 114, 370, 184, "r"], ["fill", 18, -40, 224, 30, "y"], ["fill", 18, -40, 224, 30, "y"], ["path", "M18,-40 h224 v30 h-224 Z", "k"], ["t", 130, -25, "7 cm", "k", 24]], "crop": [0, -52, 450, 270]}], ["Test 12 cm. Is it shorter than red?", {"k": "own", "marks": [["line", 274, -46, 274, 71, "g"], ["line", 370, -46, 370, 71, "r"], ["line", 370, 114, 370, 184, "r"], ["fill", 18, -40, 384, 30, "y"], ["fill", 18, -40, 384, 30, "y"], ["path", "M18,-40 h384 v30 h-384 Z", "k"], ["t", 210, -25, "12 cm", "k", 24]], "crop": [0, -52, 450, 270]}], ["Test 9 cm. Longer than green? Shorter than red?", {"k": "own", "marks": [["line", 274, -46, 274, 71, "g"], ["line", 370, -46, 370, 71, "r"], ["line", 370, 114, 370, 184, "r"], ["fill", 18, -40, 288, 30, "y"], ["fill", 18, -40, 288, 30, "y"], ["path", "M18,-40 h288 v30 h-288 Z", "k"], ["t", 162, -25, "9 cm", "k", 24]], "crop": [0, -52, 450, 270]}], ["So circle the length that fits.", [{"k": "own", "marks": [["line", 274, -46, 274, 71, "g"], ["line", 370, -46, 370, 71, "r"], ["line", 370, 114, 370, 184, "r"]], "crop": [0, -52, 450, 270], "h": 230}, {"k": "gk", "p": [["opt", ["7", "12", "9"]]]}]]], "first": true},
   "note": "10 cm is right too, but it is not a choice."
+ },
+ "youdo-9": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Start line A at 0. Stop at 7.",
+   "Start line B at 0. Stop before 7, at 4.",
+   "7 is more than 4.",
+   "So A is 7 cm and B is 4 cm."
+  ],
+  "why": "The end number tells how long when we start at 0.",
+  "say": [
+   "Start each line at 0.",
+   "Stop on a number.",
+   "A is 7 cm.",
+   "B is 4 cm."
+  ],
+  "answer": "A is 7 cm. B is 4 cm. A must have the greater number. Start at 0.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A is 7 cm. B is ? cm."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A is 7 cm. B is ? cm."]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M46 36H417M46 26v20M417 26v20", "r"], ["path", "M46 162H258M46 152v20M258 152v20", "b"]]}, {"k": "eq", "rows": ["A is 7 cm. B is 4 cm."]}]]}
+ },
+ "youdo-10": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Find an eraser. Draw it.",
+   "Put one end at 0.",
+   "The other end is near 4.",
+   "So the eraser is about 4 cm long."
+  ],
+  "why": "A ruler tells how long in centimeters.",
+  "say": [
+   "Put one end at 0.",
+   "Read the other end.",
+   "It is about 4 cm long."
+  ],
+  "answer": "It is about 4 cm long · It is about 9 cm long. Measure the real things again to check. Start at 0.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["It is about ? cm long."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["It is about ? cm long."]}], [{"k": "own"}, {"k": "eq", "rows": ["It is about ? cm long."]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M103 70h108v44h-108z", "r"], ["line", 133.0, 72, 133.0, 112, "k"], ["paint", "M361.5 74h207v36h-207z", "g"], ["line", 385.5, 76, 385.5, 108, "k"], ["line", 544.5, 76, 544.5, 108, "k"], ["paint", "M568.5 79L604.5 88v8L568.5 105z", "g"], ["line", 103.0, 142, 211.0, 142, "k"], ["line", 103.0, 132, 103.0, 152, "k"], ["line", 211.0, 132, 211.0, 152, "k"], ["t", 157.0, 178, "about 4 cm", "r", 28], ["t", 157.0, 40, "eraser", "k", 26], ["line", 361.5, 142, 604.5, 142, "k"], ["line", 361.5, 132, 361.5, 152, "k"], ["line", 604.5, 132, 604.5, 152, "k"], ["t", 483.0, 178, "about 9 cm", "r", 28], ["t", 483.0, 40, "crayon", "k", 26]]}, {"k": "eq", "rows": ["It is about 4 cm long.", "It is about 9 cm long."]}]]}
  }
 }

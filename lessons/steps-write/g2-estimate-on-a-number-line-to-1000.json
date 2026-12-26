@@ -339,43 +339,21 @@
   "answer": "Draw 506 near 500, 545 just before 550, 599 near 600."
  },
  "youdo-8": {
-  "goal": "We decide: is Dawood's arrow right for 109?",
+  "goal": "We find: one that works.",
   "steps": [
-   "The line goes from 100 to 200. Halfway is 150.",
-   "109 is less than 150.",
-   "109 is only 9 more than 100.",
-   "Dawood's arrow is near 200.",
-   "So circle No. 109 goes just after 100."
+   "Halfway between 500 and 1,000 is 750.",
+   "A is before 750 and near 500: 600.",
+   "B is after 750: 900.",
+   "So A is about 600 and B is about 900."
   ],
-  "why": "109 is 100 and 9 more, so it is very close to 100.",
+  "why": "Halfway shows which end is closer.",
   "say": [
-   "Halfway is 150.",
-   "109 is 100 and 9.",
-   "Circle No."
+   "Halfway between 500 and 1,000 is 750.",
+   "A is about 600.",
+   "B is about 900."
   ],
-  "answer": "Circle No. 109 goes just after 100.",
-  "pic": {
-   "fp": "zsakb",
-   "make": [
-    ["Put tape on the floor, from 100 to 200. Make a mark every 10.", {"k": "line", "lo": 100, "hi": 200, "step": 10, "lab": [100, 200]}],
-    ["Put Dawood's card, 109, near 200. This is where Dawood puts it.", {"k": "line", "lo": 100, "hi": 200, "step": 10, "lab": [100, 200], "pts": [[190, "109", "o"]]}],
-    ["Stand on 100. Walk 10 steps of 1 to the first mark. This is 110.", {"k": "line", "lo": 100, "hi": 200, "step": 10, "lab": [100, 110, 200], "jumps": [[100, 110, "10"]], "pts": [[190, "109", "o"]]}],
-    ["109 is 1 step before 110. Is Dawood's card in the right place?", [{"k": "line", "lo": 100, "hi": 200, "step": 10, "lab": [100, 110, 200], "pts": [[190, "109", "o"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
-   ],
-   "see": [
-    ["Look at Dawood's arrow. It says 109. The line goes from 100 to 200.", {"k": "own"}],
-    ["Find halfway. It is 150. 109 is less than 150.", {"k": "own", "marks": [["line", 200, 64, 200, 112, "r"], ["t", 200, 130, "150", "r", 22]]}],
-    ["Mark 110. It is 10 more than 100. 109 is just before 110.", {"k": "own", "marks": [["line", 200, 64, 200, 112, "r"], ["t", 200, 130, "150", "r", 22], ["line", 67.2, 72, 67.2, 104, "g"], ["t", 67.2, 58, "110", "g", 22]]}],
-    ["So is Dawood's arrow in the right place? Circle Yes or No. Draw a better arrow.", [{"k": "own", "marks": [["line", 200, 64, 200, 112, "r"], ["t", 200, 130, "150", "r", 22], ["line", 67.2, 72, 67.2, 104, "g"], ["t", 67.2, 58, "110", "g", 22]]}, {"k": "cards", "items": ["Yes", "No"]}]]
-   ],
-   "write": [
-    {"k": "own"},
-    {"k": "own", "marks": [["line", 200, 64, 200, 112, "r"], ["t", 200, 130, "150", "r", 22]]},
-    {"k": "own", "marks": [["line", 200, 64, 200, 112, "r"], ["t", 200, 130, "150", "r", 22], ["line", 67.2, 72, 67.2, 104, "g"], ["t", 67.2, 58, "110", "g", 22]]},
-    [{"k": "own", "marks": [["line", 200, 64, 200, 112, "r"], ["t", 200, 130, "150", "r", 22], ["line", 67.2, 72, 67.2, 104, "g"], ["t", 67.2, 58, "110", "g", 22]]}, {"k": "cards", "items": ["Yes", "No"]}],
-    [{"k": "own", "marks": [["line", 200, 64, 200, 112, "r"], ["t", 200, 130, "150", "r", 22], ["line", 67.2, 72, 67.2, 104, "g"], ["t", 98, 62, "110", "g", 22], ["arrow", 63.9, 32, 63.9, 86, "b"], ["t", 63.9, 16, "109", "b", 28]]}, {"k": "cards", "items": ["Yes", "No"]}]
-   ]
-  }
+  "answer": "A is about 600. B is about 900. A is 501 to 749. B is 751 to 999.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A is about ?. B is about ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A is about ?. B is about ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["A is about 600. B is about ?."]}], {"k": "own"}, [{"k": "own", "marks": [["arrow", 148.4, 52, 148.4, 102, "r"], ["t", 148.4, 30, "A", "r", 28], ["t", 148.4, 144, 600, "r", 24], ["arrow", 491.6, 52, 491.6, 102, "b"], ["t", 491.6, 30, "B", "b", 28], ["t", 491.6, 144, 900, "b", 24]]}, {"k": "eq", "rows": ["A is about 600. B is about 900."]}]]}
  },
  "youdo-9": {
   "goal": "We decide: where Huda's number goes on the other line.",
@@ -577,5 +555,22 @@
   "answer": "629 is just after 625. 648 is just before 650. 690 is closer to 700.",
   "ask": "Estimate where 629, 690 and 648 go. Draw arrows. // 690 is closer to [700] than to 675.",
   "pic": {"fp": "5g6nfq", "first": true, "make": [["Make a paper strip from 600 to 700. Fold it into 4 equal parts. Mark each fold.", {"k": "own", "crop": [0, -62, 700, 164]}], ["Take the card 629. Which 2 marks is it between?", [{"k": "own", "marks": [["line", 192.0, 44, 350.0, 44, "o"]], "crop": [0, -62, 700, 164]}, {"k": "cards", "items": ["629"]}]], ["Take the cards 648 and 690. Put each card near the closest mark.", [{"k": "own", "crop": [0, -62, 700, 164]}, {"k": "cards", "items": ["629", "648", "690"]}]]], "see": [["Count the intervals from 600 to 700. How much is each one? 100 ÷ 4 = ?", {"k": "own", "marks": [["t", 113.0, 18, "1", "n", 26], ["t", 271.0, 18, "2", "n", 26], ["t", 429.0, 18, "3", "n", 26], ["t", 587.0, 18, "4", "n", 26]], "crop": [0, -62, 700, 164]}], ["Each interval is 25. The marks are 625, 650 and 675.", {"k": "own", "marks": [["t", 113.0, 18, "+25", "n", 24], ["t", 271.0, 18, "+25", "n", 24], ["t", 429.0, 18, "+25", "n", 24], ["t", 587.0, 18, "+25", "n", 24], ["ring", 158, 62, 68, 32], ["ring", 316, 62, 68, 32], ["ring", 474, 62, 68, 32]], "crop": [0, -62, 700, 164]}], ["629 is between 625 and 650. Which mark is closer?", [{"k": "own", "marks": [["line", 192.0, 44, 350.0, 44, "o"]], "crop": [0, -62, 700, 164]}, {"k": "cards", "items": ["629"]}]], ["So draw an arrow for each number. Write the mark that is closer to 690.", [{"k": "own", "crop": [0, -62, 700, 164]}, {"k": "cards", "items": ["629", "648", "690"]}]]], "write": [{"k": "own", "marks": [["ring", 158, 62, 68, 32], ["ring", 316, 62, 68, 32], ["ring", 474, 62, 68, 32]], "crop": [0, -62, 700, 164]}, {"k": "own", "marks": [["line", 192.0, 44, 217.3, 44, "o"], ["arrow", 217.3, -28, 217.3, 26, "r"], ["t", 217.3, -44, "629", "r", 26]], "crop": [0, -62, 700, 164]}, {"k": "own", "marks": [["line", 337.4, 44, 350.0, 44, "o"], ["arrow", 217.3, -28, 217.3, 26, "r"], ["t", 217.3, -44, "629", "r", 26], ["arrow", 337.4, -28, 337.4, 26, "r"], ["t", 337.4, -44, "648", "r", 26]], "crop": [0, -62, 700, 164]}, {"k": "own", "marks": [["line", 508.0, 44, 666.0, 44, "o"], ["arrow", 217.3, -28, 217.3, 26, "r"], ["t", 217.3, -44, "629", "r", 26], ["arrow", 337.4, -28, 337.4, 26, "r"], ["t", 337.4, -44, "648", "r", 26], ["arrow", 602.8, -28, 602.8, 26, "r"], ["t", 602.8, -44, "690", "r", 26], ["t", 545.9, 18, "15", "o", 22], ["t", 643.9, 18, "10", "o", 22]], "crop": [0, -62, 700, 164]}, {"k": "own", "marks": [["arrow", 217.3, -28, 217.3, 26, "b"], ["t", 217.3, -44, "629", "b", 26], ["arrow", 337.4, -28, 337.4, 26, "b"], ["t", 337.4, -44, "648", "b", 26], ["arrow", 602.8, -28, 602.8, 26, "b"], ["t", 602.8, -44, "690", "b", 26], ["ring", 633, 62, 66, 32, "b"]], "crop": [0, -62, 700, 164]}]}
+ },
+ "youdo-13": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Halfway between 600 and 700 is 650.",
+   "Closer to 700 means more than 650.",
+   "660 is past halfway.",
+   "So 660 works."
+  ],
+  "why": "Past halfway, a number is closer to the end.",
+  "say": [
+   "Halfway is 650.",
+   "My number is past 650.",
+   "660"
+  ],
+  "answer": "660 · 685 · 699. Any number from 651 to 699.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["660"]}, {"k": "eq", "rows": ["660", "685", "699"]}]}
  }
 }

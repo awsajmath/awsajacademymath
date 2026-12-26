@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What number is on the chart in problem 1?",
+   "say": "Leave the ones column empty.",
+   "ask": "What is 1 counter worth in each column?",
    "look_for": {
-    "right": "7.420. 0.247.",
-    "mistake": "Writes 253: leaves out the 0 ones and the point."
+    "right": "0.111 · 0.201 · 0.030. There are 10 ways. Check: the 3 digits add to 3.",
+    "mistake": "Writes 0.21 and forgets the empty hundredths column."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What number is on the chart in problem 1?",
    "look_for": {
-    "right": "1: 0.253 · 2: 0.507 · 3: 0.005. 0.02. · 4: 7.420. 0.247.",
+    "right": "1: 0.253 · 2: 0.507 · 3: 0.005. 0.02. · 4: 0.111 · 0.201 · 0.030. There are 10 ways. Check: the 3 digits add to 3.",
     "mistake": "Writes 253: leaves out the 0 ones and the point."
    }
   },
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "True. False: 0.004 is only 4 thousandths.",
     "mistake": "Circles True for 0.4 = 0.004: thinks zeros after the point do not matter."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Put 1 digit in each column.",
+   "ask": "Which digit goes right after the point?",
+   "look_for": {
+    "right": "3.014 · 3.074 · 3.004. The hundredths can be any digit. There are 10 ways.",
+    "mistake": "Writes 3.04, with the 4 in the hundredths."
    }
   }
  ]

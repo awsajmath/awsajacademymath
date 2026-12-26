@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Do step 1, then step 2.",
-   "ask": "What is your answer?",
+   "say": "1 pound is 16 ounces.",
+   "ask": "How many ounces are in 3 pounds?",
    "look_for": {
-    "right": "4 gallons = 32 pints",
-    "mistake": "Converting 16 gallons (128)."
+    "right": "3 pounds 4 ounces = 52 ounces · 3 pounds 7 ounces = 55 ounces · 3 pounds 10 ounces = 58 ounces. All of them have 3 pounds and 3 to 11 ounces.",
+    "mistake": "Uses 10 ounces for 1 pound: 5 pounds 2 ounces."
    }
   },
   {
@@ -195,7 +195,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How many pints are in the tank?",
    "look_for": {
-    "right": "1: 12 · 2: 16 · 3: 24 · 4: 6 · 5: 240 · 6: > (26 gallons = 208 pints) · 7: 4 gallons = 32 pints",
+    "right": "1: 12 · 2: 16 · 3: 24 · 4: 6 · 5: 240 · 6: > (26 gallons = 208 pints) · 7: 3 pounds 4 ounces = 52 ounces · 3 pounds 7 ounces = 55 ounces · 3 pounds 10 ounces = 58 ounces. All of them have 3 pounds and 3 to 11 ounces.",
     "mistake": "Changing all 16 gallons to pints."
    }
   },
@@ -237,11 +237,11 @@
   },
   {
    "n": 27,
-   "say": "Change the pounds to ounces first.",
-   "ask": "How many ounces in all?",
+   "say": "Multiply by 12 for feet, 8 for gallons, 16 for pounds.",
+   "ask": "How many pints are in 1 gallon?",
    "look_for": {
-    "right": "36 ounces (32 + 4)",
-    "mistake": "Writing 24 by using 10 ounces in a pound."
+    "right": "3 feet = 36 inches · 3 gallons = 24 pints · 2 pounds = 32 ounces. 2 also works for feet and gallons. 3 also works for pounds.",
+    "mistake": "Uses 12 for every line."
    }
   }
  ]

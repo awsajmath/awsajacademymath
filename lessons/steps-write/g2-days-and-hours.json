@@ -177,22 +177,21 @@
   "answer": "72 hours = 3 days."
  },
  "youdo-6": {
-  "goal": "We find: the hours at school, and how many more in 4 whole days.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "School: add 6 four times. 6 + 6 + 6 + 6 = 24 hours.",
-   "4 whole days: 24 + 24 + 24 + 24 = 96 hours.",
-   "Find the difference: 96 − 24.",
-   "So Sara is at school 24 hours. 4 whole days have 72 more hours."
+   "2 days: 24 + 24 = 48 hours.",
+   "3 days: 48 + 24 = 72 hours.",
+   "Pick a number between 48 and 72: 50.",
+   "So the trip could be 50 hours."
   ],
-  "why": "4 days are 96 hours, and 96 − 24 = 72.",
+  "why": "Each day is 24 hours.",
   "say": [
-   "School is 6 hours, 4 times.",
-   "That is 24 hours.",
-   "4 days is 96 hours.",
-   "96 − 24 = 72 more."
+   "2 days is 48 hours.",
+   "3 days is 72 hours.",
+   "50 hours"
   ],
-  "answer": "Sara is at school 24 hours. 4 whole days have 72 more hours.",
-  "keep": [{"k": "gk", "p": [["bar", [["school", [[6, "6", "r"], [6, "6", "r"], [6, "6", "r"], [6, "6", "r"]]]], {"top": "24"}]]}, {"k": "gk", "p": [["bar", [["4 whole days", [[24, "24", "b"], [24, "24", "b"], [24, "24", "b"], [24, "24", "b"]]]], {"top": "96"}]]}, {"k": "gk", "p": [["bar", [["4 whole days", [[24, "24", "b"], [24, "24", "b"], [24, "24", "b"], [24, "24", "b"]]], ["school", [[24, "24", "r"], [72, "?", "e"]]]], {"top": "96"}], ["eq", "96 − 24 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["4 whole days", [[24, "24", "b"], [24, "24", "b"], [24, "24", "b"], [24, "24", "b"]]], ["school", [[24, "24", "r"], [72, "72", "e"]]]], {"top": "96"}]]}]
+  "answer": "50 hours · 60 hours · 70 hours. Any whole number from 49 to 71.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? hours"]}]], "write": [{"k": "eq", "rows": ["? hours"]}, {"k": "eq", "rows": ["? hours"]}, {"k": "eq", "rows": ["50 hours"]}, {"k": "eq", "rows": ["50 hours", "60 hours", "70 hours"]}]}
  },
  "exit-0": {
   "goal": "We find: the hours in 1 day and the days in 1 week.",
@@ -426,5 +425,22 @@
   ],
   "answer": "We cannot tell.",
   "pic": {"fp": "3i5lvm", "make": [["Set a clock to 7 o’clock. Say it is morning. This is 7 a.m.", {"k": "gk", "p": [["clk", 7, 0, {"lab": "7 a.m., morning"}]]}], ["Turn the hour hand all the way round. 12 hours go by.", {"k": "gk", "p": [["row", ["clk", 7, 0, {"lab": "7 a.m., morning", "a": [0, 59.9]}], ["t", "+ 12 hours", "o", 26]]]}], ["The clock shows 7 o’clock again. Now it is evening. Do the 2 clocks look the same?", {"k": "gk", "p": [["row", ["clk", 7, 0, {"lab": "7 a.m., morning"}], ["clk", 7, 0, {"lab": "7 p.m., evening"}]]]}]], "see": [["Look at the clock. Lulwa drinks water at 7 o’clock.", {"k": "own"}], ["Find 7 in the morning on the day line. This is 7 a.m.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [], "pts": [[0, "midnight", "n"], [7, "7 a.m.", "o"]], "jumps": []}]], ["Find 7 in the evening on the day line. This is 7 p.m. The clock looks the same.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [], "pts": [[0, "midnight", "n"], [7, "7 a.m.", "o"], [19, "7 p.m.", "p"]], "jumps": [[7, 19, "12 hours"]]}]], ["So ask: does the story say a.m. or p.m.? Circle one.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["Omar is right", "Omar is wrong", "We cannot tell"]}]]]}
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "1 day = 24 hours.",
+   "Pick sleep 10 and school 6. That is 16 hours.",
+   "24 − 16 = 8.",
+   "So 10 + 6 + 8 = 24 hours."
+  ],
+  "why": "A whole day has 24 hours, day and night.",
+  "say": [
+   "1 day is 24 hours.",
+   "sleep 10 + school",
+   "6 + other 8 = 1 day"
+  ],
+  "answer": "Sleep 10 + school 6 + other 8 = 1 day · sleep 9 + school 5 + other 10 = 1 day. Check: the 3 numbers add to 24.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["sleep ? + school ? + other ? = 1 day"]}]], "write": [{"k": "eq", "rows": ["sleep ? + school ? + other ? = 1 day"]}, {"k": "eq", "rows": ["sleep 10 + school 6 + other ? = 1 day"]}, {"k": "eq", "rows": ["sleep 10 + school 6 + other 8 = 1 day"]}, {"k": "eq", "rows": ["sleep 10 + school 6 + other 8 = 1 day", "sleep 9 + school 5 + other 10 = 1 day"]}]}
  }
 }

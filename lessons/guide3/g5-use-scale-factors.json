@@ -165,15 +165,24 @@
   },
   {
    "n": 19,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "How do we go back from the new shape?",
+   "say": "Divide both sides by the scale factor.",
+   "ask": "If the scale factor is 2, what is 24 ÷ 2?",
    "look_for": {
-    "right": "1: A rectangle 6 by 2 squares. · 2: 21 cm. 6 cm. · 3: 4 (5 × 4 = 20, 2 × 4 = 8) · 4: 30 ÷ 5 = 6 cm. 15 ÷ 5 = 3 cm. The original is 6 cm by 3 cm.",
-    "mistake": "Writing 10 cm and 5 cm for 2: adds 3."
+    "right": "Scale factor 2: 12 cm by 6 cm · scale factor 3: 8 cm by 4 cm · scale factor 4: 6 cm by 3 cm. Scale factors 6 and 12 work too.",
+    "mistake": "Multiplies and makes the original larger."
    }
   },
   {
    "n": 20,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How do we go back from the new shape?",
+   "look_for": {
+    "right": "1: A rectangle 6 by 2 squares. · 2: 21 cm. 6 cm. · 3: 4 (5 × 4 = 20, 2 × 4 = 8) · 4: 30 ÷ 5 = 6 cm. 15 ÷ 5 = 3 cm. The original is 6 cm by 3 cm. · 5: Scale factor 2: 12 cm by 6 cm · scale factor 3: 8 cm by 4 cm · scale factor 4: 6 cm by 3 cm. Scale factors 6 and 12 work too.",
+    "mistake": "Writing 10 cm and 5 cm for 2: adds 3."
+   }
+  },
+  {
+   "n": 21,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "How long was the side before × 3?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Think about what a scale factor tells us.",
    "ask": "If each side is 3 times as long, what is the scale factor?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Multiply the side by 3.",
    "ask": "What is 4 × 3?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Both sides must be × the same number.",
    "ask": "Is 4 by 3 both sides × 2?",
    "look_for": {
@@ -209,12 +218,21 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Find both perimeters, then compare.",
    "ask": "What is the perimeter of B?",
    "look_for": {
     "right": "A: 12 cm. B is 12 cm by 6 cm: 36 cm. The perimeter is 3 times as long too.",
     "mistake": "Says 108 cm for B: multiplies by 3 twice, as for area."
+   }
+  },
+  {
+   "n": 26,
+   "say": "The new length and width add to half of 36.",
+   "ask": "What do the new length and width add to?",
+   "look_for": {
+    "right": "Original 4 cm by 2 cm, new 12 cm by 6 cm · original 5 cm by 1 cm, new 15 cm by 3 cm. The original length and width add to 6 cm.",
+    "mistake": "Makes the original perimeter 36 cm."
    }
   }
  ]

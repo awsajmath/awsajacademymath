@@ -539,36 +539,20 @@
   }
  },
  "youdo-8": {
-  "goal": "We find: how many dates?",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Each bag has 10 dates.",
-   "Touch each bag. Count in 10s.",
-   "Each bag is 1 ten.",
-   "So there are 50 dates."
+   "Ali has 2 tens.",
+   "3 tens is more than 2 tens.",
+   "Count in tens: 10, 20, 30.",
+   "So Noor could have 3 tens = 30."
   ],
-  "why": "5 bags of 10 is 5 tens: 50.",
+  "why": "More tens make a greater number.",
   "say": [
-   "Each bag is 10.",
-   "Count in 10s.",
-   "There are 50 dates."
+   "Noor needs more than 2 tens.",
+   "Noor has 3 tens = 30."
   ],
-  "answer": "There are 50 dates.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
-  "pic": {
-   "fp": "oderbb",
-   "make": [
-    ["Put 10 counters in 1 cup.", {"k": "grp", "n": 5, "each": 10, "done": 1}],
-    ["Put 10 counters in each cup.", {"k": "grp", "n": 5, "each": 10}],
-    ["Touch each cup. Count in 10s.", {"k": "grp", "n": 5, "each": 10, "names": ["10", "20", "30", "40", "?"]}]
-   ],
-   "see": [
-    ["Read it two times. Teacher reads, class says it back. Look at the bags.", {"k": "own"}],
-    ["Point to 1 bag. It has 10 dates.", {"k": "own", "marks": [["ring", 2, 2, 48, 61]]}],
-    ["Jump 10 for each bag. Count in 10s.", [{"k": "own", "h": 120}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "lab": 10, "jumps": [[0, 10, "1 bag"], [10, 20, "1 bag"], [20, 30, "1 bag"], [30, 40, "1 bag"], [40, 50, "1 bag"]], "ask": [50]}]],
-    ["So write how many dates there are.", [{"k": "own"}, {"k": "gk", "p": [["eq", "[?] dates", 38]]}]]
-   ]
-  },
-  "fill": ["50"]
+  "answer": "Noor has 3 tens = 30 · Noor has 5 tens = 50. 4 tens = 40 also works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Noor has ? tens = ?."]}]], "write": [{"k": "eq", "rows": ["Noor has ? tens = ?."]}, {"k": "eq", "rows": ["Noor has 3 tens = ?."]}, {"k": "eq", "rows": ["Noor has 3 tens = 30."]}, {"k": "eq", "rows": ["Noor has 3 tens = 30.", "Noor has 5 tens = 50."]}]}
  },
  "youdo-9": {
   "goal": "We decide: is 5 tens equal to 5?",
@@ -697,5 +681,22 @@
   "answer": "Dana has 4 bean bags.",
   "pic": {"fp": "p9rhgr", "make": [["Put 1 bean bag in the hoop. Say 10.", {"k": "grp", "n": 1, "each": 1, "as": "cube", "names": ["10 points"]}], ["Put in 1 more. Say 20.", {"k": "grp", "n": 1, "each": 2, "as": "cube", "names": ["20 points"]}], ["Put in 1 more each time. Stop at 40.", [{"k": "grp", "n": 1, "each": 3, "as": "cube", "names": ["30 points"]}, {"k": "gk", "p": [["t", "Keep going. Stop at 40 points."]]}]]], "see": [["Read it two times. Teacher reads, class says it back. Look at the hoop.", {"k": "own"}], ["Look at the hoop. We draw 1 bag for each 10.", {"k": "own", "marks": [["fill", 33, 44, 34, 32, "r"], ["path", "M33 44 H67 V76 H33 Z", "r"], ["t", 50, 60, "10", "n", 26]]}], ["Each jump is 1 bag. Keep going to 40.", [{"k": "own", "h": 150, "marks": [["fill", 33, 44, 34, 32, "r"], ["path", "M33 44 H67 V76 H33 Z", "r"], ["t", 50, 60, "10", "n", 26], ["fill", 77, 44, 34, 32, "r"], ["path", "M77 44 H111 V76 H77 Z", "r"], ["t", 94, 60, "10", "n", 26], ["t", 135, 58, "...", "k", 30]]}, {"k": "line", "lo": 0, "hi": 40, "step": 10, "lab": 10, "jumps": [[0, 10, "1 bag"], [10, 20, "1 bag"]]}]], ["So draw all the bags. Write how many.", [{"k": "own", "marks": [["fill", 33, 44, 34, 32, "r"], ["path", "M33 44 H67 V76 H33 Z", "r"], ["t", 50, 60, "10", "n", 26], ["fill", 77, 44, 34, 32, "r"], ["path", "M77 44 H111 V76 H77 Z", "r"], ["t", 94, 60, "10", "n", 26], ["t", 135, 58, "...", "k", 30]]}, {"k": "gk", "p": [["eq", "[?] bean bags", 38]]}]]], "write": [{"k": "own", "marks": [["fill", 33, 44, 34, 32, "r"], ["path", "M33 44 H67 V76 H33 Z", "r"], ["t", 50, 60, "10", "n", 26]]}, [{"k": "own", "h": 150, "marks": [["fill", 33, 44, 34, 32, "r"], ["path", "M33 44 H67 V76 H33 Z", "r"], ["t", 50, 60, "10", "n", 26], ["fill", 77, 44, 34, 32, "r"], ["path", "M77 44 H111 V76 H77 Z", "r"], ["t", 94, 60, "10", "n", 26], ["fill", 121, 44, 34, 32, "r"], ["path", "M121 44 H155 V76 H121 Z", "r"], ["t", 138, 60, "10", "n", 26], ["fill", 165, 44, 34, 32, "r"], ["path", "M165 44 H199 V76 H165 Z", "r"], ["t", 182, 60, "10", "n", 26]]}, {"k": "line", "lo": 0, "hi": 40, "step": 10, "lab": 10, "jumps": [[0, 10, "1 bag"], [10, 20, "1 bag"], [20, 30, "1 bag"], [30, 40, "1 bag"]]}], {"k": "own", "marks": [["fill", 33, 44, 34, 32, "r"], ["path", "M33 44 H67 V76 H33 Z", "r"], ["t", 50, 60, "10", "n", 26], ["fill", 77, 44, 34, 32, "r"], ["path", "M77 44 H111 V76 H77 Z", "r"], ["t", 94, 60, "10", "n", 26], ["fill", 121, 44, 34, 32, "r"], ["path", "M121 44 H155 V76 H121 Z", "r"], ["t", 138, 60, "10", "n", 26], ["fill", 165, 44, 34, 32, "r"], ["path", "M165 44 H199 V76 H165 Z", "r"], ["t", 182, 60, "10", "n", 26]]}, [{"k": "own", "marks": [["fill", 33, 44, 34, 32, "r"], ["path", "M33 44 H67 V76 H33 Z", "r"], ["t", 50, 60, "10", "n", 26], ["fill", 77, 44, 34, 32, "r"], ["path", "M77 44 H111 V76 H77 Z", "r"], ["t", 94, 60, "10", "n", 26], ["fill", 121, 44, 34, 32, "r"], ["path", "M121 44 H155 V76 H121 Z", "r"], ["t", 138, 60, "10", "n", 26], ["fill", 165, 44, 34, 32, "r"], ["path", "M165 44 H199 V76 H165 Z", "r"], ["t", 182, 60, "10", "n", 26]]}, {"k": "gk", "p": [["eq", "{b:4} bean bags", 38]]}]], "first": true},
   "ask": "Dana gets 10 points for each bean bag in the hoop. Dana has 40 points. Draw the bean bags in the hoop. How many bean bags? // 10, 20, 30, 40. [4] bean bags"
+ },
+ "youdo-12": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick 3 tens.",
+   "Draw 3 full ten frames.",
+   "Count in tens: 10, 20, 30.",
+   "So 3 tens = 30."
+  ],
+  "why": "Each full ten frame has 10.",
+  "say": [
+   "Draw your tens.",
+   "Count in tens.",
+   "3 tens = 30"
+  ],
+  "answer": "3 tens = 30. 2 tens = 20, 4 tens = 40, 5 tens = 50.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 tens = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 tens = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3 tens = ?"]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M113 24h200v80h-200zM113 64h200M153 24v80M193 24v80M233 24v80M273 24v80", "k"], ["paint", "M121 44a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M161 44a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M201 44a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M241 44a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M281 44a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M121 84a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M161 84a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M201 84a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M241 84a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M281 84a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["path", "M327 24h200v80h-200zM327 64h200M367 24v80M407 24v80M447 24v80M487 24v80", "k"], ["paint", "M335 44a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M375 44a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M415 44a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M455 44a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M495 44a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M335 84a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M375 84a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M415 84a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M455 84a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M495 84a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["path", "M113 134h200v80h-200zM113 174h200M153 134v80M193 134v80M233 134v80M273 134v80", "k"], ["paint", "M121 154a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M161 154a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M201 154a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M241 154a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M281 154a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M121 194a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M161 194a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M201 194a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M241 194a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M281 194a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"]]}, {"k": "eq", "rows": ["3 tens = 30"]}]]}
  }
 }

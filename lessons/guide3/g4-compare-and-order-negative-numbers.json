@@ -174,15 +174,24 @@
   },
   {
    "n": 20,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Numbers get smaller as we go left.",
+   "ask": "Which is farther left, −8 or −5?",
    "look_for": {
-    "right": "1: −5 < −2 · 2: −3 < 2 · 0 > −4 · 3: B: −2 °C · 4: −8, −2, 1, 4 · 5: True · False · False (−81, −45, 0, 56)",
-    "mistake": "Thinks −5 is greater than −2 because 5 is greater than 2."
+    "right": "−8 < −5 < 0 · −8 < −1 < 0 · −5 < −1 < 0. These are the only 3 ways. 3 is not less than 0.",
+    "mistake": "Thinks −8 is greater than −5."
    }
   },
   {
    "n": 21,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: −5 < −2 · 2: −3 < 2 · 0 > −4 · 3: B: −2 °C · 4: −8, −2, 1, 4 · 5: True · False · False (−81, −45, 0, 56) · 6: −8 < −5 < 0 · −8 < −1 < 0 · −5 < −1 < 0. These are the only 3 ways. 3 is not less than 0.",
+    "mistake": "Thinks −5 is greater than −2 because 5 is greater than 2."
+   }
+  },
+  {
+   "n": 22,
    "say": "Work alone and show me what you learned today.",
    "ask": "Which sign goes between −6 and −2?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Descending means start with the greatest.",
    "ask": "What is the order from greatest to smallest?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "The smallest number is furthest left.",
    "ask": "Which is the smallest number?",
    "look_for": {
@@ -209,12 +218,21 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Use the number line to explain.",
    "ask": "What 3 numbers are between −4 and 0?",
    "look_for": {
     "right": "−3, −2, −1: they are right of −4 and left of 0.",
     "mistake": "Writes −5: it is left of −4."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Colder means farther left on the number line.",
+   "ask": "Is −6 colder than −4?",
+   "look_for": {
+    "right": "Monday −6 °C Tuesday −3 °C · Monday −9 °C Tuesday −7 °C. Check: Monday, Tuesday, 0 go from smallest to greatest.",
+    "mistake": "Thinks −2 is colder than −4."
    }
   }
  ]

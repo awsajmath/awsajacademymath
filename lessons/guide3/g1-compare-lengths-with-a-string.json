@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "There is no picture, so draw 3 lines to help.",
-   "ask": "Which line is as long as the string?",
+   "say": "Start at the left line. Look at both ends.",
+   "ask": "Where can the end of the belt be?",
    "look_for": {
-    "right": "rug",
-    "mistake": "Circles door: hears string and picks the match."
+    "right": "The belt is between the book and the string. Check: longer than the book, shorter than the string.",
+    "mistake": "Draws a belt longer than the string."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "How does the string help us?",
    "look_for": {
-    "right": "1: longer · 2: belt · 3: stick · 4: rug",
+    "right": "1: longer · 2: belt · 3: stick · 4: The belt is between the book and the string. Check: longer than the book, shorter than the string.",
     "mistake": "4: circles door: does not draw the rug longer."
    }
   },
@@ -219,6 +219,15 @@
   },
   {
    "n": 25,
+   "say": "Make your path turn or bend.",
+   "ask": "Is a straight path or a bent path longer?",
+   "look_for": {
+    "right": "Both paths are longer than the string. Any path that is not straight is longer. Check with string.",
+    "mistake": "Draws the same straight path again."
+   }
+  },
+  {
+   "n": 26,
    "say": "Show me what you know on your own.",
    "ask": "Which one is shorter than the string?",
    "look_for": {

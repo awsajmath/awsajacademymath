@@ -27,6 +27,7 @@
   "4eac4b086f": "Check with / the *add fact*. | 7 + [5] = 12. / Lina is [not right].",
   "ee41d2385d": "Start with / the *whole*: 14. | 14 − 9 = [5]. / 14 − 5 = [9].",
   "333851b3ac": "The *add fact* helps. / 8 and what make 16? | 8 + [8] = 16. / So 16 − 8 = [8].",
-  "cc3762f30c": "The *add fact* helps. / 5 and what make 12? | 5 + [7] = 12. / So 12 − 5 = [7]."
+  "cc3762f30c": "The *add fact* helps. / 5 and what make 12? | 5 + [7] = 12. / So 12 − 5 = [7].",
+  "3880a40560": "The 2 *parts* make 14. | [9] + [5] = 14, / so 14 − [9] = [5]"
  }
 }

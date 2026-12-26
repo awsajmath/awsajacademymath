@@ -377,29 +377,36 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: the next 3 beads.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Point and say each color.",
-   "Red, blue, blue, red goes again.",
-   "What comes next? Say 3 colors.",
-   "So color red, blue, blue."
+   "Color the 3 white beads blue.",
+   "The pattern is red, blue, blue.",
+   "On the next string, color them red.",
+   "So the new pattern is red, blue, red."
   ],
-  "why": "The part that goes again is: red, blue, blue, red.",
+  "why": "The same part must come again and again.",
   "say": [
-   "Red, blue, blue, red.",
-   "Next: red, blue, blue."
+   "Use 1 color for",
+   "all the white beads.",
+   "The new pattern is red, blue, red."
   ],
-  "answer": "The next 3 beads are red, blue, blue.",
-  "pic": {
-   "fp": "9hkyz0",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, -6, 730, 122]},
-    {"k": "own", "crop": [-4, -6, 730, 122], "marks": [["ring", 2, 1, 238, 105], ["ring", 242, 1, 238, 105]]},
-    {"k": "own", "crop": [-4, -6, 730, 122], "marks": [["t", 511, 31, "?", "k", 30], ["t", 571, 76, "?", "k", 30], ["t", 631, 31, "?", "k", 30]]},
-    {"k": "own", "crop": [-4, -6, 730, 122], "marks": [["paint", "M486 31a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "r", 1], ["paint", "M506.0 31a5.0 5.0 0 1 0 10.0 0a5.0 5.0 0 1 0 -10.0 0Z", "w"], ["paint", "M546 76a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "b", 1], ["paint", "M566.0 76a5.0 5.0 0 1 0 10.0 0a5.0 5.0 0 1 0 -10.0 0Z", "w"], ["paint", "M606 31a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "b", 1], ["paint", "M626.0 31a5.0 5.0 0 1 0 10.0 0a5.0 5.0 0 1 0 -10.0 0Z", "w"]]}
-   ]
-  }
+  "answer": "The new pattern is red, blue, red. Yellow works too: red, blue, yellow.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M148 46a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "b"], ["paint", "M358 46a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "b"], ["paint", "M568 46a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "b"], ["paint", "M148 150a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"], ["paint", "M358 150a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"], ["paint", "M568 150a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"]]}]}
+ },
+ "youdo-4": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick red and blue.",
+   "Color 1 square red. Color 2 squares blue.",
+   "Do it again and again to the end.",
+   "So my pattern is red, blue, blue."
+  ],
+  "why": "A pattern has a part that comes again and again.",
+  "say": [
+   "Say your pattern as you color.",
+   "My pattern is red, blue, blue."
+  ],
+  "answer": "My pattern is red, blue, blue. Any 2 colors work. Check: 1, 2, 1, 2, 1, 2.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M6 3h69.78v69.78h-69.78z", "r"], ["paint", "M75.78 3h69.78v69.78h-69.78z", "b"], ["paint", "M145.56 3h69.78v69.78h-69.78z", "b"], ["paint", "M215.33 3h69.78v69.78h-69.78z", "r"], ["paint", "M285.11 3h69.78v69.78h-69.78z", "b"], ["paint", "M354.89 3h69.78v69.78h-69.78z", "b"], ["paint", "M424.67 3h69.78v69.78h-69.78z", "r"], ["paint", "M494.44 3h69.78v69.78h-69.78z", "b"], ["paint", "M564.22 3h69.78v69.78h-69.78z", "b"]]}]}
  }
 }

@@ -26,6 +26,8 @@
   "ba7435cce2": "Choice of 2: show only 5 g and 5 kg. Ask, is a bag of rice as light as a coin?",
   "b8b8e47a8c": "Smaller: 1,200 g first (1 kg 200 g). Then 4,750 g.",
   "006447cda1": "Prerequisite first: half of 10 is 5, half of 100 is 50, half of 1,000 is 500. Then 0.5 kg.",
-  "2a9c64f202": "Fewer: do 3 kg first, then 5,000 g. Say: kilo means 1,000."
+  "2a9c64f202": "Fewer: do 3 kg first, then 5,000 g. Say: kilo means 1,000.",
+  "ad2560a0b7": "Give the first number. The student finds the rest, then tries a different first number.",
+  "6dd099719b": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

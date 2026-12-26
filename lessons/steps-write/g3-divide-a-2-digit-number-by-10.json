@@ -194,23 +194,22 @@
   "keep": [{"k": "pv", "cols": "T O . t", "rows": [["start", "52"], ["÷ 10", ""]], "same": true}, [{"k": "pv", "cols": "T O . t", "rows": [["start", "52"], ["÷ 10", "?.?"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "52 ÷ 10 = [?]", 36]]}], [{"k": "pv", "cols": "T O . t", "rows": [["start", "52"], ["÷ 10", "5.2"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "52 ÷ 10 = [?]", 36]]}], [{"k": "pv", "cols": "T O . t", "rows": [["start", "52"], ["÷ 10", "5.2"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "52 ÷ 10 = {b:5.2}", 36]]}]]
  },
  "youdo-7": {
-  "goal": "We find: 68 ÷ 10.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Write 68 in a place value chart: 6 tens and 8 ones.",
-   "÷ 10: every digit moves 1 place to the right.",
-   "6 tens become 6 ones. 8 ones become 8 tenths.",
-   "So 68 ÷ 10 = 6.8."
+   "60 ÷ 10 = 6. This is too short.",
+   "65 ÷ 10 = 6.5. This is too long.",
+   "61 ÷ 10 = 6.1 works.",
+   "So the ribbon can be 61, 62, 63 or 64 cm."
   ],
-  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 6.8 × 10 = 68.",
+  "why": "Dividing by 10 moves every digit 1 place right.",
   "say": [
-   "÷ 10: 1 place right.",
-   "The digits move.",
-   "68 ÷ 10 = 6.8."
+   "The ribbon is 10 times",
+   "as long as 1 piece.",
+   "The ribbon can be 61,",
+   "62, 63 or 64 cm."
   ],
-  "answer": "68 ÷ 10 = 6.8.",
-  "keep": [{"k": "pv", "cols": "T O . t", "rows": [["", "68"], ["÷ 10", ""]]}, {"k": "pv", "cols": "T O . t", "rows": [["", "68"], ["÷ 10", "?.?"]], "move": [0, 1]}, {"k": "pv", "cols": "T O . t", "rows": [["", "68"], ["÷ 10", "6.8"]], "hl": ["t", "O"]}, {"k": "pv", "cols": "T O . t", "rows": [["", "68"], ["÷ 10", "6.8"]], "ring": [[1, "O"], [1, "t"]]}],
-  "seePics": [{"k": "pv", "cols": "T O . t", "rows": [["", "68"], ["÷ 10", ""]]}, {"k": "pv", "cols": "T O . t", "rows": [["", "68"], ["÷ 10", "?.?"]], "move": [0, 1]}, {"k": "pv", "cols": "T O . t", "rows": [["", "68"], ["÷ 10", "6.?"]], "hl": ["t"]}],
-  "makePics": [{"k": "pv", "cols": "T O . t", "cnt": [{"T": 6, "O": 8}, {}]}, {"k": "pv", "cols": "T O . t", "cnt": [{"T": 6, "O": 8}, {"O": 1, "t": 1}], "gone": {"T": 1, "O": 1}}, {"k": "pv", "cols": "T O . t", "cnt": [{"T": 6, "O": 8}, {"O": 6, "t": 8}], "gone": {"T": 6, "O": 8}, "hl": ["O", "t"]}, {"k": "pv", "cols": "T O . t", "cnt": [{"O": 6, "t": 8}], "rows": ["?.?"]}]
+  "answer": "The ribbon can be 61, 62, 63 or 64 cm. 61 cm, 62 cm, 63 cm and 64 cm.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? cm"]}]], "write": [{"k": "eq", "rows": ["? cm"]}, {"k": "eq", "rows": ["? cm"]}, {"k": "eq", "rows": ["? cm"]}, {"k": "eq", "rows": ["? cm"]}]}
  },
  "exit-1": {
   "goal": "We find: 47 ÷ 10.",
@@ -298,22 +297,20 @@
   "box": ["5.6"]
  },
  "youdo-6": {
-  "goal": "We find: all that equal 4.5.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "45 ÷ 10 = 4.5. Yes.",
-   "54 ÷ 10 = 5.4. No.",
-   "4 + 0.5 = 4.5. Yes.",
-   "4.05 has 0 tenths. No.",
-   "So circle 45 ÷ 10 and 4 + 0.5."
+   "Every digit moves 1 place right.",
+   "3 ones become 3 tenths.",
+   "Pick a number with 3 ones: 43.",
+   "So 43 ÷ 10 = 4.3."
   ],
-  "why": "4.5 is 4 ones and 5 tenths.",
+  "why": "3 ones divided by 10 are 3 tenths.",
   "say": [
-   "4.5 is 4 and 5 tenths.",
-   "45 ÷ 10 = 4.5.",
-   "4 + 0.5 = 4.5."
+   "The ones digit becomes the tenths digit.",
+   "43 ÷ 10 = 4.3"
   ],
-  "answer": "Circle 45 ÷ 10 and 4 + 0.5.",
-  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["tbl", [["Card", "Value", "4.5?"], ["45 ÷ 10", "4.5", "Yes"], ["54 ÷ 10", "5.4", "No"], ["4 + 0.5", "4.5", "Yes"], ["4.05", "4.05", "No"]], {"hl": [[1, 0], [1, 2], [3, 0], [3, 2]]}]]}]
+  "answer": "43 ÷ 10 = 4.3 · 73 ÷ 10 = 7.3 · 93 ÷ 10 = 9.3. Any 2-digit number with 3 ones works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 10 = ?"]}]], "write": [{"k": "eq", "rows": ["? ÷ 10 = ?"]}, {"k": "eq", "rows": ["? ÷ 10 = ?"]}, {"k": "eq", "rows": ["43 ÷ 10 = ?"]}, {"k": "eq", "rows": ["43 ÷ 10 = 4.3", "73 ÷ 10 = 7.3", "93 ÷ 10 = 9.3"]}]}
  },
  "youdo-2": {
   "goal": "We find: 71 ÷ 10, one part at a time.",

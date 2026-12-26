@@ -27,6 +27,8 @@
   "a756bc1c94": "A vertex *on the line* / is 0 squares away. / It [stays]. | (3, 2) is [2] left. / Its image is [(7, 2)]. / (5, 2) and (5, 6) [stay].",
   "dffcf3d024": "*Same distance* from the line, / on the other side. | (1, 5) is [4] squares away. / Its image is ([9], 5). / Mo [slid] the shape.",
   "56181a71bb": "A *reflection* flips. / The nearest vertex / stays nearest the line. | B is a slide, not a flip. / I circle [A].",
-  "1ddac7a28c": "The line is *vertical*, / so A moves across. | A′ is [(9, 6)]. / The [y]-coordinate / stays the same."
+  "1ddac7a28c": "The line is *vertical*, / so A moves across. | A′ is [(9, 6)]. / The [y]-coordinate / stays the same.",
+  "5d2be95597": "The image is the same distance / from the line. | line x = [6] A′ ([8], [3])",
+  "06169ee390": "Count squares to the line. / Count the same past it. | ([2], [3]) → ([2], [7])"
  }
 }

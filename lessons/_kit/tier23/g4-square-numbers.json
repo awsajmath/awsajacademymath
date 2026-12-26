@@ -28,6 +28,8 @@
   "ccf4c124b3": "Give the first step: 3 × 3 and 8 × 8 are written. Student finds the answers.",
   "d9d73ab468": "Give the first step: 5 × 5, 6 × 6, 7 × 7 and 8 × 8 are written. Student finds the answers in the list.",
   "29913162c1": "Say it first: squared means times itself. Then 2 squared (4), then 5 squared.",
-  "bf32a3d0c6": "Smaller: 16 first. 16 = 4 × 4 = 4². Then 100."
+  "bf32a3d0c6": "Smaller: 16 first. 16 = 4 × 4 = 4². Then 100.",
+  "6ce938a47b": "Give the first number. The student finds the rest, then tries a different first number.",
+  "29e613261d": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

@@ -423,28 +423,37 @@
   }
  },
  "youdo-4": {
-  "goal": "We find: how to draw 1 more button for the set.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Count the holes in each button. How many?",
-   "Each has 4 holes. Draw 1 more button.",
-   "So draw 4 holes in the new button."
+   "Pick a rule: all are round.",
+   "Draw 3 round buttons.",
+   "Draw 1 square button.",
+   "So the square button is the odd one out."
   ],
-  "why": "Each button in the set must have 4 holes.",
+  "why": "The odd one out does not fit the rule.",
   "say": [
-   "The rule is: 4 holes.",
-   "1, 2, 3, 4 holes."
+   "Pick a rule. 3 buttons fit.",
+   "1 does not.",
+   "The square button",
+   "is the odd one out."
   ],
-  "answer": "The new button has 4 holes, so it fits the rule.",
-  "pic": {
-   "fp": "11okk70",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-2, -2, 392, 222], "marks": [["t", 112, 154, "?", "k", 32], ["t", 194, 154, "?", "k", 32], ["t", 276, 154, "?", "k", 32]]},
-    {"k": "own", "crop": [-2, -2, 392, 222], "marks": [["t", 112, 154, "4", "k", 32], ["t", 194, 154, "4", "k", 32], ["t", 276, 154, "4", "k", 32], ["paint", "M318 109a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "g", 1]]},
-    {"k": "own", "crop": [-2, -2, 392, 222], "marks": [["t", 112, 154, "4", "k", 32], ["t", 194, 154, "4", "k", 32], ["t", 276, 154, "4", "k", 32], ["paint", "M318 109a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "g", 1], ["paint", "M331.5 102a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0Z", "w", 1], ["paint", "M331.5 116a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0Z", "w", 1], ["paint", "M345.5 102a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0Z", "w", 1], ["paint", "M345.5 116a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0Z", "w", 1], ["t", 341, 152, "4", "b", 38]]}
-   ]
-  },
-  "note": "The new button can be any color and any shape. It must have 4 holes."
+  "answer": "The square button is the odd one out. You can change the color, shape or holes.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M106 125a46 46 0 1 1 92 0a46 46 0 1 1 -92 0zM131.3 111.2a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0zM158.9 111.2a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0zM131.3 138.8a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0zM158.9 138.8a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0z", "b"], ["paint", "M218 125a46 46 0 1 1 92 0a46 46 0 1 1 -92 0zM243.3 111.2a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0zM270.9 111.2a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0zM243.3 138.8a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0zM270.9 138.8a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0z", "b"], ["paint", "M330 125a46 46 0 1 1 92 0a46 46 0 1 1 -92 0zM355.3 111.2a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0zM382.9 111.2a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0zM355.3 138.8a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0zM382.9 138.8a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0z", "b"], ["paint", "M451.2 79h73.6a9.2 9.2 0 0 1 9.2 9.2v73.6a9.2 9.2 0 0 1 -9.2 9.2h-73.6a9.2 9.2 0 0 1 -9.2 -9.2v-73.6a9.2 9.2 0 0 1 9.2 -9.2zM467.3 111.2a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0zM494.9 111.2a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0zM467.3 138.8a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0zM494.9 138.8a6.9 6.9 0 1 0 13.8 0a6.9 6.9 0 1 0 -13.8 0z", "b"]]}]}
+ },
+ "youdo-5": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Pick a rule: all are red.",
+   "Look at each button.",
+   "Circle every red button.",
+   "So my rule finds 3 buttons."
+  ],
+  "why": "A rule tells what is the same.",
+  "say": [
+   "Think of color, shape or holes.",
+   "My rule finds 3 buttons."
+  ],
+  "answer": "My rule finds 3 buttons. All round, or all have 2 holes, also work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 59, 7, 122, 122, "g"], ["ring", 259, 7, 122, 122, "g"], ["ring", 259, 139, 122, 122, "g"]]}]}
  }
 }

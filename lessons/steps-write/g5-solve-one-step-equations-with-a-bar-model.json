@@ -313,24 +313,21 @@
   "answer": "n = 45. Check: 45 ÷ 5 = 9."
  },
  "youdo-6": {
-  "goal": "We find: n in n + 12 = 30.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Read the story two times.",
-   "Circle 12 and 30.",
-   "n is the stickers Sara had first.",
-   "Draw a bar. 30 is the whole. n and 12 are the parts.",
-   "The inverse of + 12 is − 12: take 12 away from 30.",
-   "So n = 18. Check: 18 + 12 = 30."
+   "Cut the bar into 3 equal parts.",
+   "3 × n = 24.",
+   "24 ÷ 3 = 8.",
+   "So n = 8. Check: 3 × 8 = 24."
   ],
-  "why": "Taking away undoes adding.",
+  "why": "× and ÷ are inverses, so we divide the whole.",
   "say": [
-   "Take it away from the total.",
-   "Work out what is left.",
-   "n = 18."
+   "The equal parts add to 24.",
+   "3 × n = 24,",
+   "n = 8"
   ],
-  "answer": "n = 18. Check: 18 + 12 = 30.",
-  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[30, "30", "g"]]}, {"parts": [[18, "n", "o"], [12, "12", "", "x"]]}]}, {"k": "eq", "rows": ["30 − 12 = ?"]}], [{"k": "bar", "rows": [{"parts": [[30, "30", "g"]]}, {"parts": [[18, "18", "o"], [12, "12", "b"]]}]}, {"k": "eq", "rows": ["n = 18", "18 + 12 = 30"], "size": 32}]],
-  "seePics": [{"k": "eq", "rows": ["gets 12 more", "now has 30"], "size": 34}, {"k": "story", "nums": ["12", "30"], "q": "How many stickers did Sara have first?"}, {"k": "eq", "rows": ["n = stickers at first", "n + 12 = 30"], "size": 34}, -1, -1, [{"k": "bar", "rows": [{"parts": [[30, "30", "g"]]}, {"parts": [[18, "n", "o"], [12, "12", "", "x"]]}]}, {"k": "eq", "rows": ["n = ?", "? + 12 = 30"], "size": 32}]]
+  "answer": "3 × n = 24, n = 8 · 4 × n = 24, n = 6. Also 2 and 12, 6 and 4, and more.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 × n = 24, n = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 × n = 24, n = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3 × n = 24, n = ?"]}], {"k": "own"}, [{"k": "own", "marks": [["line", 220.0, 56, 220.0, 114, "r"], ["line", 420.0, 56, 420.0, 114, "r"], ["t", 120.0, 85.0, "n = 8", "r", 28], ["t", 320.0, 85.0, "n = 8", "r", 28], ["t", 520.0, 85.0, "n = 8", "r", 28], ["line", 170.0, 188, 170.0, 246, "r"], ["line", 320.0, 188, 320.0, 246, "r"], ["line", 470.0, 188, 470.0, 246, "r"], ["t", 95.0, 217.0, "n = 6", "r", 28], ["t", 245.0, 217.0, "n = 6", "r", 28], ["t", 395.0, 217.0, "n = 6", "r", 28], ["t", 545.0, 217.0, "n = 6", "r", 28]]}, {"k": "eq", "rows": ["3 × n = 24, n = 8", "4 × n = 24, n = 6"]}]]}
  },
  "warm-3": {
   "goal": "We find: the output for input 6 and rule × 4.",
@@ -349,24 +346,22 @@
   "keep": [{"k": "mach", "in": "6", "ops": ["× 4"], "out": "?"}, [{"k": "mach", "in": "6", "ops": ["× 4"], "out": "?"}, {"k": "grp", "n": 6, "each": 4, "as": "dot"}, {"k": "eq", "rows": ["6 × 4 = ?"], "size": 36}], [{"k": "mach", "in": "6", "ops": ["× 4"], "out": "24"}, {"k": "gk", "p": [["eq", "6 × 4 = {b:24}", 36]]}]]
  },
  "youdo-7": {
-  "goal": "We find: the equation for 5 boxes and 40 pens, then n.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Read the story two times.",
-   "Circle 5 and 40.",
-   "n is the pens in 1 box.",
-   "Draw a bar. 40 is the whole. It is 5 equal parts. Each part is n.",
-   "The inverse of × 5 is ÷ 5. n is 1 part: work out 40 ÷ 5.",
-   "So the equation is 5 × n = 40, and n = 8. Check: 5 × 8 = 40."
+   "Choose how many Ali eats: 5.",
+   "n − 5 = 12.",
+   "12 + 5 = 17.",
+   "So n = 17. Check: 17 − 5 = 12."
   ],
-  "why": "Sharing into equal groups undoes multiplying.",
+  "why": "+ is the inverse of −.",
   "say": [
-   "Share into equal groups.",
-   "1 group is the unknown.",
-   "n = 8."
+   "n is the whole bar.",
+   "The 2 parts are eaten and left.",
+   "n − 5 = 12,",
+   "n = 17"
   ],
-  "answer": "5 × n = 40, n = 8. Check: 5 × 8 = 40.",
-  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[40, "40", "g"]]}, {"n": [5, 8, "n", "o"]}]}, {"k": "eq", "rows": ["40 ÷ 5 = ?"]}], [{"k": "bar", "rows": [{"parts": [[40, "40", "g"]]}, {"n": [5, 8, "8", "o"]}]}, {"k": "eq", "rows": ["5 × n = 40", "n = 8", "5 × 8 = 40"], "size": 30}]],
-  "seePics": [{"k": "eq", "rows": ["5 boxes", "40 pens in all"], "size": 34}, {"k": "story", "nums": ["5", "40"], "q": "How many pens are in each box?"}, [{"k": "bar", "rows": [{"n": [5, 8, "n", "o"]}]}, {"k": "eq", "rows": ["n = pens in 1 box"], "size": 32}], -1, -1, [{"k": "bar", "rows": [{"parts": [[40, "40", "g"]]}, {"n": [5, 8, "n", "o"]}]}, {"k": "eq", "rows": ["? × n = ?", "n = ?", "5 × ? = 40"], "size": 30}]]
+  "answer": "N − 5 = 12, n = 17 · n − 3 = 12, n = 15 · n − 7 = 12, n = 19. He can eat 1 to 7 dates.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["n − 5 = 12, n = ?"]}]], "write": [{"k": "eq", "rows": ["n − 5 = 12, n = ?"]}, {"k": "eq", "rows": ["n − 5 = 12, n = ?"]}, {"k": "eq", "rows": ["n − 5 = 12, n = 17"]}, {"k": "eq", "rows": ["n − 5 = 12, n = 17", "n − 3 = 12, n = 15", "n − 7 = 12, n = 19"]}]}
  },
  "pre-1": {
   "goal": "We find: the inverse of × 4.",

@@ -17,12 +17,13 @@
   {"n": 15, "say": "Let's find the last cube.", "ask": "Which cube is last?", "look_for": {"right": "the blue cube", "mistake": "Circles the green cube at the front."}},
   {"n": 16, "say": "Let's say the star's position.", "ask": "What position is the star?", "look_for": {"right": "b) 2nd", "mistake": "Circles 1st: forgets to count the circle."}},
   {"n": 17, "say": "Now try this one on your own.", "ask": "Which cube is 1st?", "look_for": {"right": "the 4th cube from the front", "mistake": "Colors 4 cubes, not the 4th one."}},
-  {"n": 18, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: the 2nd apple from the front · 2: the blue cube · 3: b) 2nd · 4: the 4th cube from the front", "mistake": "Circles 2 apples, not the 2nd one."}},
-  {"n": 19, "say": "Show me what you learned today.", "ask": "Which one is 3rd?", "look_for": {"right": "the apple", "mistake": "Circles 3 things, not the 3rd one."}},
-  {"n": 20, "say": "Let's find the 5th ball.", "ask": "Which ball is 5th?", "look_for": {"right": "the 5th ball from the front", "mistake": "Circles the 6th ball, the last one."}},
-  {"n": 21, "say": "The front is on the right.", "ask": "What position is the green cube?", "look_for": {"right": "c) 4th", "mistake": "Circles 2nd (counts from the left)."}},
-  {"n": 22, "say": "Let's draw shapes in order.", "ask": "Which shape goes 1st?", "look_for": {"right": "circle, square, triangle from the front", "mistake": "Draws the triangle 1st: starts at the wrong end."}},
-  {"n": 23, "say": "Let's check what Dalal says about 3rd.", "ask": "Is Dalal right?", "look_for": {"right": "False. 3rd is 1 cube: the one in place 3.", "mistake": "Says True: colors 3 cubes for 3rd."}},
-  {"n": 24, "say": "Let's color the 5th star.", "ask": "Is it the last one?", "look_for": {"right": "the 5th star; Yes, it is last", "mistake": "Colors all 5 stars, not the 5th one."}},
-  {"n": 25, "say": "Let's take the yellow cube away.", "ask": "What position is the blue cube now?", "look_for": {"right": "b) 3rd", "mistake": "Circles 4th: forgets the yellow cube is gone."}}
+  {"n": 18, "say": "Start at the front. Count to find the 2nd.", "ask": "Which box is last?", "look_for": {"right": "Boxes 2 and 5 are circles. The others can be any shape.", "mistake": "Draws 2 circles at the front."}},
+  {"n": 19, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: the 2nd apple from the front · 2: the blue cube · 3: b) 2nd · 4: the 4th cube from the front · 5: Boxes 2 and 5 are circles. The others can be any shape.", "mistake": "Circles 2 apples, not the 2nd one."}},
+  {"n": 20, "say": "Show me what you learned today.", "ask": "Which one is 3rd?", "look_for": {"right": "the apple", "mistake": "Circles 3 things, not the 3rd one."}},
+  {"n": 21, "say": "Let's find the 5th ball.", "ask": "Which ball is 5th?", "look_for": {"right": "the 5th ball from the front", "mistake": "Circles the 6th ball, the last one."}},
+  {"n": 22, "say": "The front is on the right.", "ask": "What position is the green cube?", "look_for": {"right": "c) 4th", "mistake": "Circles 2nd (counts from the left)."}},
+  {"n": 23, "say": "Draw 5 dots in a line. Mark the front.", "ask": "Who is nearer to the front?", "look_for": {"right": "Ali is 1st. Sara is 3rd · Ali is 2nd. Sara is 5th. Ali's position comes first. There are 10 ways.", "mistake": "Puts Sara in front of Ali."}},
+  {"n": 24, "say": "Let's check what Dalal says about 3rd.", "ask": "Is Dalal right?", "look_for": {"right": "False. 3rd is 1 cube: the one in place 3.", "mistake": "Says True: colors 3 cubes for 3rd."}},
+  {"n": 25, "say": "Let's color the 5th star.", "ask": "Is it the last one?", "look_for": {"right": "the 5th star; Yes, it is last", "mistake": "Colors all 5 stars, not the 5th one."}},
+  {"n": 26, "say": "Let's take the yellow cube away.", "ask": "What position is the blue cube now?", "look_for": {"right": "b) 3rd", "mistake": "Circles 4th: forgets the yellow cube is gone."}}
  ]}

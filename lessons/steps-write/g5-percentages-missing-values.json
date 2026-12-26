@@ -240,37 +240,21 @@
   "fill": ["300", "400"]
  },
  "youdo-6": {
-  "goal": "We find: how many girls there are.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "40% is 4 parts of 10%. 10%: 188 ÷ 4 = 47.",
-   "100% is 10 parts: 10 × 47 = 470 children.",
-   "Take the boys away from all the children.",
-   "So 10% = 47 and 100% = 470. Girls: 470 − 188 = 282."
+   "Choose 50%.",
+   "50% of the number is 36.",
+   "100% is 2 × 36 = 72.",
+   "So 50% of 72 = 36."
   ],
-  "why": "First find all the children. The children who are not boys are girls.",
+  "why": "The parts make 100%, the whole number.",
   "say": [
-   "10% is 47.",
-   "100% is 470.",
-   "There are 282 girls."
+   "Choose a percent first.",
+   "Then find 100%.",
+   "50% of 72 = 36"
   ],
-  "answer": "10% = 47. 100% = 470. There are 282 girls.",
-  "pic": {
-   "fp": "1r0zvgd",
-   "make": [
-    ["Make 188 boys with counters: 1 hundred, 8 tens, 8 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 8, "O": 8}]}],
-    ["40% is 4 parts of 10%. Share the 188 into 4 equal groups. Each group is 10%: 47.", {"k": "grp", "n": 4, "each": 1, "t": "47", "as": "txt", "names": "10%"}],
-    ["100% is 10 groups. Put down 10 groups of 47: 470 children.", {"k": "grp", "n": 10, "each": 1, "t": "47", "as": "txt", "names": ["boys", "boys", "boys", "boys", "10%", "10%", "10%", "10%", "10%", "10%"]}],
-    ["The other groups are girls. Count the girls.", {"k": "grp", "n": 10, "each": 1, "t": "47", "ring": [4, 5, 6, 7, 8, 9], "as": "txt", "names": ["boys", "boys", "boys", "boys", "girls", "girls", "girls", "girls", "girls", "girls"]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 40% and 188 boys.", {"k": "story", "nums": ["40%", "188 boys"], "q": "How many girls are there?"}],
-    ["Draw a bar for all the children in 10 equal parts. 40% are boys: 4 parts are 188.", {"k": "bar", "rows": [{"n": [10, 47, "", "o"], "top": "100%", "under": [[0, 3, "188 boys"]], "shade": 4}]}],
-    ["Share 188 into the 4 parts. 10% is 188 ÷ 4 = 47.", {"k": "bar", "rows": [{"parts": [[47, "47", "o"], [47, "47", "o"], [47, "47", "o"], [47, "47", "o"], [47, "", "w"], [47, "", "w"], [47, "", "w"], [47, "", "w"], [47, "", "w"], [47, "", "w"]], "top": "100%", "under": [[0, 3, "188 boys"]]}]}],
-    ["All 10 parts are the same. 100% is 10 × 47 = 470 children.", {"k": "bar", "rows": [{"parts": [[47, "47", "o"], [47, "47", "o"], [47, "47", "o"], [47, "47", "o"], [47, "47", "w"], [47, "47", "w"], [47, "47", "w"], [47, "47", "w"], [47, "47", "w"], [47, "47", "w"]], "top": "470 children", "under": [[0, 3, "188 boys"]]}]}],
-    ["So take the boys away from all the children. Write how many girls.", {"k": "bar", "rows": [{"parts": [[47, "47", "o"], [47, "47", "o"], [47, "47", "o"], [47, "47", "o"], [47, "", "g"], [47, "", "g"], [47, "", "g"], [47, "", "g"], [47, "", "g"], [47, "", "g"]], "top": "470 children", "under": [[0, 3, "188 boys"], [4, 9, "?"]]}]}]
-   ]
-  },
-  "fill": ["282"]
+  "answer": "50% of 72 = 36 · 25% of 144 = 36 · 10% of 360 = 36. Also 20% of 180, 75% of 48 and more.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["50% of ? = 36"]}]], "write": [{"k": "eq", "rows": ["50% of ? = 36"]}, {"k": "eq", "rows": ["50% of ? = 36"]}, {"k": "eq", "rows": ["50% of 72 = 36"]}, {"k": "eq", "rows": ["50% of 72 = 36", "25% of 144 = 36", "10% of 360 = 36"]}]}
  },
  "exit-0": {
   "goal": "We find: the number when 25% of it is 45.",
@@ -534,5 +518,21 @@
     {"k": "bar", "rows": [{"n": [4, 25, "25%", "o"], "top": "100%", "under": [[0, 3, "4 parts"]]}]}
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "If 10% is 20, the number is 200. So it is less than 200.",
+   "If 25% is 25, the number is 100. So it is more than 100.",
+   "Try 120: 10% is 12 and 25% is 30.",
+   "So 120 works."
+  ],
+  "why": "Each clue gives a limit for the number.",
+  "say": [
+   "Find 100% for each clue.",
+   "120"
+  ],
+  "answer": "120 · 140 · 160. 180 works too. There are 4 numbers.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["120"]}, {"k": "eq", "rows": ["120", "140", "160"]}]}
  }
 }

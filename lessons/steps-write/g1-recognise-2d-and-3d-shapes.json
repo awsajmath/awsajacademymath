@@ -79,22 +79,20 @@
   "keep": [{"k": "gk", "p": [["sh", "square", {"c": "g", "lab": "A", "n": 1, "z": 150}]]}, 1, {"k": "gk", "p": [["sol", "cube", "C: a cube"]]}, {"k": "gk", "p": [["row", ["sh", "square", {"c": "g"}], ["sh", [[50, 2], [98, 50], [50, 98], [2, 50]], {"c": "y"}], ["sol", "cube", ""], ["sh", "square", {"c": "r", "z": 84}], {"gap": 40}], ["row", ["opt", ["A"], {}], ["opt", ["B"], {}], ["opt", ["C"], {}], ["opt", ["D"], {}], {"gap": 94}]]}]
  },
  "youdo-6": {
-  "goal": "We find: the flat shape with 5 sides.",
+  "goal": "We find: one that works.",
   "steps": [
-   "B is a pyramid. It is 3D, not 2D.",
-   "A has 6 sides.",
-   "D has 4 sides.",
-   "C is flat and has 5 sides.",
-   "So circle C. Jaber’s shape is the pentagon."
+   "More than 4 sides is 5, 6 or more.",
+   "Draw 5 straight sides that join: a pentagon.",
+   "Draw 6 straight sides that join: a hexagon.",
+   "So a pentagon and a hexagon both work."
   ],
-  "why": "A pentagon is a flat shape with 5 sides.",
+  "why": "We name 2D shapes by counting their sides.",
   "say": [
-   "2D means flat.",
-   "A pentagon has 5 sides.",
-   "Jaber’s shape is C."
+   "Count the sides as you draw.",
+   "A pentagon and a hexagon both work."
   ],
-  "answer": "Jaber’s shape is C, the pentagon.",
-  "keep": [{"k": "gk", "p": [["sol", "pyramid", "B: not flat"]]}, {"k": "gk", "p": [["sh", "hexagon", {"c": "p", "lab": "A", "n": 1, "z": 170}]]}, {"k": "gk", "p": [["sh", "square", {"c": "p", "lab": "D", "n": 1, "z": 170}]]}, {"k": "gk", "p": [["sh", [[10, 18], [66, 4], [98, 50], [60, 96], [8, 74]], {"c": "p", "lab": "C", "n": 1, "z": 170}]]}, {"k": "gk", "p": [["row", ["col", ["sh", "hexagon", {"c": "p"}], ["opt", ["A"], {}]], ["col", ["sol", "pyramid"], ["opt", ["B"], {}]], ["col", ["sh", [[10, 18], [66, 4], [98, 50], [60, 96], [8, 74]], {"c": "p"}], ["opt", ["C"], {}]], ["col", ["sh", "square", {"c": "p"}], ["opt", ["D"], {}]], {"gap": 30}]]}]
+  "answer": "A pentagon and a hexagon both work. A pentagon (5 sides) and a hexagon (6 sides) work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M157 30L240.69 90.81L208.73 189.19L105.27 189.19L73.31 90.81z", "b"], ["paint", "M527 36.79L571 113L527 189.21L439 189.21L395 113L439 36.79z", "y"]]}]}
  },
  "pre-0": {
   "goal": "We find: the triangle.",
@@ -586,39 +584,21 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: how many of each shape.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Count each kind. Mark a shape when you count it.",
-   "Count the triangles: 1, 2, 3, 4, 5.",
-   "Count the circles: 1, 2, 3, 4.",
-   "Count the squares: 1, 2, 3.",
-   "Count the rectangles: 1, 2.",
-   "So write triangle 5, circle 4, square 3, rectangle 2."
+   "Pick up a ball. It is round all over: a sphere.",
+   "Pick up a book. It has 6 flat faces: a rectangular prism.",
+   "Pick up a can. It has 2 circle faces: a cylinder.",
+   "So we have 3 things and 3 names."
   ],
-  "why": "Mark each shape so you count it only 1 time.",
+  "why": "Real things we can hold are 3D.",
   "say": [
-   "Find 1 kind of shape.",
-   "Mark each one.",
-   "Then count."
+   "3D shapes are solid.",
+   "We can pick them up.",
+   "The ball is a sphere."
   ],
-  "answer": "Triangle 5, circle 4, square 3, rectangle 2.",
-  "pic": {
-   "fp": "1syqnkc",
-   "make": [
-    ["Make shape cards like the picture.", {"k": "own", "crop": [0, 0, 378, 304]}],
-    ["Put each card in the right pile.", [{"k": "own", "crop": [0, 0, 378, 304], "h": 170}, {"k": "gk", "p": [["row", ["sh", "triangle", {"lab": "triangles", "z": 130}], ["sh", "circle", {"lab": "circles", "z": 130}], ["sh", "square", {"lab": "squares", "z": 130}], ["sh", "rectangle", {"lab": "rectangles", "z": 130}], {"gap": 30}]]}]],
-    ["Count the cards in each pile.", [{"k": "own", "crop": [0, 0, 378, 304], "h": 170}, {"k": "gk", "p": [["row", ["sh", "triangle", {"lab": "?", "z": 130}], ["sh", "circle", {"lab": "?", "z": 130}], ["sh", "square", {"lab": "?", "z": 130}], ["sh", "rectangle", {"lab": "?", "z": 130}], {"gap": 30}]]}]]
-   ],
-   "see": [
-    ["Look at all the shapes. Read the table.", {"k": "own"}],
-    ["Find the triangles. Write a number on each one.", {"k": "own", "marks": [["t", 188, 130, "1", "k", 26], ["t", 112, 200, "2", "k", 26]]}],
-    ["Now do the same with the circles.", {"k": "own", "marks": [["t", 188, 130, "1", "k", 26], ["t", 112, 200, "2", "k", 26], ["t", 258, 39, "1", "k", 26], ["t", 110, 119, "2", "k", 26]]}],
-    ["Look at a square and a rectangle. How are they different?", {"k": "own", "marks": [["path", "M311.2 91.3L359.8 91.3L359.8 139.9L311.2 139.9Z", "r"], ["path", "M242.7 117.6L281.6 117.6L281.6 137.1L242.7 137.1Z", "r"]]}],
-    ["All 4 sides of a square are the same length.", {"k": "own", "marks": [["path", "M311.2 91.3L359.8 91.3L359.8 139.9L311.2 139.9Z", "r"]], "crop": [230, 80, 142, 70]}],
-    ["So count each kind of shape. Write how many.", {"k": "own", "marks": [["t", 692, 78, "?", "n", 26], ["t", 692, 138, "?", "n", 26], ["t", 692, 198, "?", "n", 26], ["t", 692, 258, "?", "n", 26]]}]
-   ]
-  },
-  "fill": ["5", "4", "3", "2"]
+  "answer": "The ball is a sphere · The book is a rectangular prism · The can is a cylinder. Names: cube, rectangular prism, cylinder, sphere, pyramid, cone.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["The ball is a sphere."]}]], "write": [{"k": "eq", "rows": ["The ball is a sphere."]}, {"k": "eq", "rows": ["The ball is a sphere."]}, {"k": "eq", "rows": ["The ball is a sphere."]}, {"k": "eq", "rows": ["The ball is a sphere.", "The book is a rectangular prism.", "The can is a cylinder."]}]}
  },
  "exit-1": {
   "goal": "We find: which shapes are 2D and which are 3D.",

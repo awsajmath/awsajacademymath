@@ -27,6 +27,7 @@
   "a2fb7628cc": "*Between* means / greater than 48 / and less than 61. | For example, / [50] is between.",
   "83e8b06049": "More *tens* / is greater. | 6 tens, 5 tens. / 61 [>] 59.",
   "0af577c2df": "Fewer *tens* / is less. | 2 tens, 7 tens. / 29 [<] 73. / I circle [c].",
-  "97186e48ff": "More *tens* / is greater. | 1 ten, 4 tens. / 19 is [less than] 41."
+  "97186e48ff": "More *tens* / is greater. | 1 ten, 4 tens. / 19 is [less than] 41.",
+  "f245b63d83": "Look at the *tens* first. | [7]3 > 65"
  }
 }

@@ -412,38 +412,22 @@
   "box": ["6", "1", "5"]
  },
  "youdo-6": {
-  "goal": "We find: 2 subtract facts with 4, 6 and 10.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "The biggest card is the whole: 10.",
-   "The parts are 4 and 6.",
-   "Take away 4 from 10. 10 − 4 = 6.",
-   "Now take away 6 from 10. Count what is left.",
-   "So 10 − 4 = 6 and 10 − 6 = 4."
+   "Pick 8 for the whole.",
+   "8 − 3 = 5. The other part is 5.",
+   "Take away the other part.",
+   "So 8 − 5 = 3."
   ],
-  "why": "The whole goes first. Take away one part, and the other part is left.",
+  "why": "The whole take away one part leaves the other part.",
   "say": [
-   "The biggest number is the whole.",
-   "10 − 4 = 6.",
-   "10 − 6 = 4."
+   "Pick a whole.",
+   "Take away 3 to find the part.",
+   "8 − 3",
+   "= 5 · 8 − 5 = 3"
   ],
-  "answer": "10 − 4 = 6 and 10 − 6 = 4.",
-  "pic": {
-   "fp": "1l3topc",
-   "make": [
-    ["Put out the cards 4, 6 and 10.", {"k": "cards", "items": ["4", "6", "10"]}],
-    ["10 is the biggest. Put 4 red and 6 blue counters.", [{"k": "cards", "items": ["4", "6", "10"], "now": [2]}, {"k": "gk", "p": [["tf", 4, 6]]}]],
-    ["Take the 4 red away. What is left?", {"k": "gk", "p": [["col", ["cu", [[4, "r"]], {"x": 4, "per": 11}], ["cu", [[6, "b"]], {"per": 11}]], ["eq", "10 − {r:4} = [?]", 40]]}],
-    ["Put them back. Take the 6 blue away. What is left?", {"k": "gk", "p": [["col", ["cu", [[4, "r"]], {"per": 11}], ["cu", [[6, "b"]], {"x": 6, "per": 11}]], ["eq", "10 − {b:6} = [?]", 40]]}]
-   ],
-   "see": [
-    ["Read the 3 cards. Which number is the biggest?", {"k": "own"}],
-    ["10 is the whole. 4 and 6 are the parts.", [{"k": "own", "h": 120, "marks": [["path", "M147,3 h60 v76 h-60 Z", "g"]]}, {"k": "gk", "p": [["pw", "10", ["4", "6"]]]}]],
-    ["Start with 10. Take away the part 4.", [{"k": "own", "h": 120, "marks": [["path", "M147,3 h60 v76 h-60 Z", "g"], ["path", "M3,3 h60 v76 h-60 Z", "r"], ["fill", 84, 16, 42, 50, "w"], ["t", 105, 41, "?", "b", 30]]}, {"k": "gk", "p": [["col", ["cu", [[4, "r"]], {"x": 4, "per": 11}], ["cu", [[6, "b"]], {"per": 11}]], ["eq", "10 − {r:4} = [?]", 40]]}]],
-    ["Start with 10. Take away the part 6.", [{"k": "own", "h": 120, "marks": [["path", "M147,3 h60 v76 h-60 Z", "g"], ["path", "M75,3 h60 v76 h-60 Z", "b"], ["fill", 12, 16, 42, 50, "w"], ["t", 33, 41, "?", "b", 30]]}, {"k": "gk", "p": [["col", ["cu", [[4, "r"]], {"per": 11}], ["cu", [[6, "b"]], {"x": 6, "per": 11}]], ["eq", "10 − {b:6} = [?]", 40]]}]],
-    ["So write the 2 subtract facts.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "10 − [] = []", 40], ["eq", "10 − [] = []", 40]]}]]
-   ]
-  },
-  "box": ["4", "6", "6", "4"]
+  "answer": "8 − 3 = 5 · 8 − 5 = 3. Any whole from 3 to 10. Use it in both facts.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["8 − 3 = ? · 8 − ? = 3"]}]], "write": [{"k": "eq", "rows": ["8 − 3 = ? · 8 − ? = 3"]}, {"k": "eq", "rows": ["8 − 3 = 5 · 8 − 5 = 3"]}, {"k": "eq", "rows": ["8 − 3 = 5 · 8 − 5 = 3"]}, {"k": "eq", "rows": ["8 − 3 = 5 · 8 − 5 = 3"]}]}
  },
  "youdo-7": {
   "mid": {"2": ["4", "4"]},
@@ -591,5 +575,23 @@
     ["So circle True or False.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["eq", "3 − 8 = 5", 40], ["opt", ["True", "False"]]]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick parts 6 and 4.",
+   "6 + 4 = 10.",
+   "Take away 6 from the whole. 4 is left.",
+   "So 10 − 6 = 4."
+  ],
+  "why": "The same parts and whole make add and subtract facts.",
+  "say": [
+   "Pick 2 parts that make 10.",
+   "Use them again.",
+   "6 + 4",
+   "= 10 · 10 − 6 = 4"
+  ],
+  "answer": "6 + 4 = 10 · 10 − 6 = 4. Use the same 2 parts in both facts.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6 + 4 = 10 · 10 − 6 = 4"]}]], "write": [{"k": "eq", "rows": ["6 + 4 = 10 · 10 − 6 = 4"]}, {"k": "eq", "rows": ["6 + 4 = 10 · 10 − 6 = 4"]}, {"k": "eq", "rows": ["6 + 4 = 10 · 10 − 6 = 4"]}, {"k": "eq", "rows": ["6 + 4 = 10 · 10 − 6 = 4"]}]}
  }
 }

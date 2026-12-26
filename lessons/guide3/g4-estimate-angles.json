@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Draw almost a straight line, just 10° less than 180°.",
-   "ask": "How much less than a straight line is 170°?",
+   "say": "Think of a right angle first.",
+   "ask": "Is your angle more or less than a right angle?",
    "look_for": {
-    "right": "An obtuse angle, a bit less than a straight line.",
-    "mistake": "Draws an acute angle near 10°: opens the wrong way."
+    "right": "About 80° about 105°. Check: compare each angle with the corner of a page.",
+    "mistake": "Writes more than 90° for the smaller angle."
    }
   },
   {
@@ -186,7 +186,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: a) 40° · 2: b) 120° · 3: a) 10° · 4: 80 (accept 70 to 85) · 5: 150 (accept 140 to 160) · 6: An obtuse angle, a bit less than a straight line.",
+    "right": "1: a) 40° · 2: b) 120° · 3: a) 10° · 4: 80 (accept 70 to 85) · 5: 150 (accept 140 to 160) · 6: About 80° about 105°. Check: compare each angle with the corner of a page.",
     "mistake": "Does not name the type first, so picks an estimate that is too big or too small."
    }
   },
@@ -219,6 +219,15 @@
   },
   {
    "n": 25,
+   "say": "Half a right angle is 45°.",
+   "ask": "What is half of 90°?",
+   "look_for": {
+    "right": "About 60° · about 70° · about 80°. Any size between 45° and 90°.",
+    "mistake": "Thinks half a right angle is 50°."
+   }
+  },
+  {
+   "n": 26,
    "say": "Name the type first, then find the closest benchmark.",
    "ask": "About how big is the angle?",
    "look_for": {

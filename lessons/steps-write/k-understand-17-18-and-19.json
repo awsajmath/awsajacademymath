@@ -420,40 +420,21 @@
   "answer": "Draw 10 counters in the first frame and 8 in the second frame."
  },
  "youdo-8": {
-  "goal": "We decide: does this show 108?",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Count the full frame: 1 ten.",
-   "Count the ones in the next frame: 8.",
-   "Write 1 for the ten, then 8 for the ones.",
-   "So circle False. It shows 18."
+   "More than 6 ones: start with 7.",
+   "1 ten and 7 ones is 17.",
+   "1 ten and 8 ones is 18. 1 ten and 9 ones is 19.",
+   "So the numbers are 17, 18 and 19."
   ],
-  "why": "Khawla wrote 10 and then 8. The 1 already means the ten.",
+  "why": "17, 18 and 19 all have 1 ten.",
   "say": [
-   "1 ten and 8 ones.",
-   "Write 1, then 8.",
-   "It shows 18."
+   "Start with 7 ones.",
+   "Add 1 more each time.",
+   "1 ten and 7 ones is 17."
   ],
-  "answer": "False. It shows 18.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
-  "pic": {
-   "fp": "iqc1f7",
-   "make": [
-    ["Fill a ten frame with 10 red counters. This is 1 ten.", {"k": "gk", "p": [["tf", 10, 0]]}],
-    ["Copy the yellow counters. Use blue counters.", [{"k": "own", "crop": [-84, -4, 424, 230], "h": 130, "marks": [["path", "M1,123 h236 v98 h-236 Z", "b"]]}, {"k": "gk", "p": [["tf", 10, 8]]}]],
-    ["Now build 108 with blocks.", {"k": "gk", "p": [["tf", 10, 8], ["b10", 1, 0, 8, {"lab": "108"}]]}],
-    ["Do they show the same number?", {"k": "gk", "p": [["tf", 10, 8], ["b10", 1, 0, 8, {"lab": "108"}], ["opt", ["Yes", "No"]]]}]
-   ],
-   "see": [
-    ["Khawla says this is 108. Look at the 2 ten frames.", {"k": "own", "crop": [-140, -4, 520, 230], "h": 300}],
-    ["Look at the red frame. How many tens?", {"k": "own", "crop": [-140, -4, 520, 230], "h": 300, "marks": [["path", "M1,1 h236 v98 h-236 Z", "b"], ["t", 312, 50, "? ten", "b", 22]]}],
-    ["The red frame is full. It is 1 ten.", {"k": "own", "crop": [-140, -4, 520, 230], "h": 300, "marks": [["path", "M1,1 h236 v98 h-236 Z", "b"], ["t", 312, 50, "1 ten", "b", 22]]}],
-    ["Count the yellow counters: 1, 2 ...", {"k": "own", "crop": [-140, -4, 520, 230], "h": 300, "marks": [["path", "M1,123 h236 v98 h-236 Z", "b"], ["t", 312, 50, "1 ten", "b", 22], ["t", 312, 172, "? ones", "b", 22]]}],
-    ["There are 8 yellow counters. That is 8 ones.", {"k": "own", "crop": [-140, -4, 520, 230], "h": 300, "marks": [["path", "M1,123 h236 v98 h-236 Z", "b"], ["t", 312, 50, "1 ten", "b", 22], ["t", 312, 172, "8 ones", "b", 22]]}],
-    ["This is 108. It has 1 hundred. Is that the same?", [{"k": "own", "crop": [-140, -4, 520, 230], "h": 150, "marks": [["t", 312, 50, "1 ten", "b", 22], ["t", 312, 172, "8 ones", "b", 22]]}, {"k": "gk", "p": [["b10", 1, 0, 8, {"lab": "108"}]]}]],
-    ["So circle True or False. Write the number.", [{"k": "own", "crop": [-140, -4, 520, 230], "h": 150, "marks": [["t", 312, 50, "1 ten", "b", 22], ["t", 312, 172, "8 ones", "b", 22]]}, {"k": "gk", "p": [["eq", "“This shows 108.”", 36], ["opt", ["True", "False"]], ["eq", "It shows [?]", 36]]}]]
-   ]
-  },
-  "fill": ["18"]
+  "answer": "1 ten and 7 ones is 17 · 1 ten and 8 ones is 18 · 1 ten and 9 ones is 19. These are all: 17, 18 and 19.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 ten and 7 ones is ?."]}]], "write": [{"k": "eq", "rows": ["1 ten and 7 ones is ?."]}, {"k": "eq", "rows": ["1 ten and 7 ones is 17."]}, {"k": "eq", "rows": ["1 ten and 7 ones is 17."]}, {"k": "eq", "rows": ["1 ten and 7 ones is 17.", "1 ten and 8 ones is 18.", "1 ten and 9 ones is 19."]}]}
  },
  "youdo-9": {
   "goal": "We find: the whole in the part-whole model.",
@@ -574,5 +555,23 @@
   ],
   "answer": "The missing number is 17.",
   "pic": {"fp": "156z1pj", "make": [["Put the number cards in order.", {"k": "cards", "items": ["11", "12", "13", "14", "15", "16", "18", "19"], "w": 9}], ["Touch each card. Say the number. Stop at 16.", {"k": "cards", "items": ["11", "12", "13", "14", "15", "16", "18", "19"], "w": 9, "now": [5]}], ["Touch the next card. Does 18 come just after 16?", {"k": "cards", "items": ["11", "12", "13", "14", "15", "16", "18", "19"], "w": 9, "now": [6]}], ["Move 18 and 19 along. One card is missing here.", {"k": "cards", "items": ["11", "12", "13", "14", "15", "16", "?", "18", "19"], "w": 9}]], "see": [["Look at Maryam's cards. Point and say each number.", {"k": "own"}], ["Count from 11. Stop at 16.", {"k": "own", "marks": [["ring", 363, 3, 64, 62]]}], ["Look at the next card. It is 18.", {"k": "own", "marks": [["ring", 435, 3, 64, 62]]}], ["Count on from 16. What comes next?", [{"k": "own", "h": 90, "marks": [["ring", 363, 3, 64, 62]]}, {"k": "gk", "p": [["trk", ["15", "16", "?", "18"], {"now": 2}]]}]], ["So write the missing number.", [{"k": "own", "h": 90}, {"k": "gk", "p": [["trk", ["15", "16", "?", "18"], {"now": 2}]]}]]], "first": true, "write": [{"k": "own"}, {"k": "own", "marks": [["ring", 2, 2, 426, 64]]}, {"k": "own", "marks": [["ring", 435, 3, 64, 62]]}, [{"k": "own", "h": 90, "marks": [["ring", 363, 3, 64, 62]]}, {"k": "gk", "p": [["trk", ["15", "16", "?", "18"], {"now": 2}]]}], [{"k": "own", "h": 90}, {"k": "gk", "p": [["trk", ["15", "16", "17", "18"], {"now": 2}]]}]]}
+ },
+ "youdo-11": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Pick 18.",
+   "Fill the first frame: 10.",
+   "Draw 8 in the next frame.",
+   "So 2 spaces are empty."
+  ],
+  "why": "2 full ten frames have 20 spaces.",
+  "say": [
+   "Fill 1 ten. Draw the ones.",
+   "Count the spaces.",
+   "18 counters.",
+   "2 empty spaces."
+  ],
+  "answer": "18 counters. 2 empty spaces. 17 has 3 empty spaces. 19 has 1.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["18 counters. ? empty spaces."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["18 counters. ? empty spaces."]}], [{"k": "own"}, {"k": "eq", "rows": ["18 counters. ? empty spaces."]}], [{"k": "own"}, {"k": "eq", "rows": ["18 counters. ? empty spaces."]}], [{"k": "own", "marks": [["paint", "M16.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M16.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M340.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M400.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M460.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M520.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M580.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M340.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M400.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M460.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"]]}, {"k": "eq", "rows": ["18 counters. 2 empty spaces."]}]]}
  }
 }

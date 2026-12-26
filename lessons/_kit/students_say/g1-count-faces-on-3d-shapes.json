@@ -27,6 +27,8 @@
   "cde693c29c": "The *curved* part / is not a face. | Cone [C], cylinder [A], / sphere [B].",
   "ca7d73f817": "I look at the *flat* faces / on each shape. | The cube has 6 square faces. / It is [C].",
   "c5ebe1495c": "A face must be *flat*. / The curved side / is not a face. | A cone has [1] flat face / and [1] curved surface.",
-  "b3d8edd2a4": "A face is *flat*. / A curved surface / is not a face. | The pyramid has [5] faces. / The cone has [1] face."
+  "b3d8edd2a4": "A face is *flat*. / A curved surface / is not a face. | The pyramid has [5] faces. / The cone has [1] face.",
+  "af2cb18847": "Look at each *face*. / Find the triangles. | B: [5] faces · D: / [5] faces · E: [4] faces",
+  "2e5a9d4197": "Find a shape with 6 *faces* first. | [cube] + [square-based pyramid] / = 11 faces"
  }
 }

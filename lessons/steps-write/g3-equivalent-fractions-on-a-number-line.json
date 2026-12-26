@@ -226,38 +226,38 @@
   "answer": "4 1/3 = 4 2/6 and 5 4/6 = 5 2/3."
  },
  "youdo-6": {
-  "goal": "We find: the missing numerators in 4/3 = ?/9 and ?/3 = 15/9.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Draw lines from 0 to 2. 1 whole = 3/3 = 9/9.",
-   "Go straight across from 4/3. Count the ninths from 0.",
-   "Go straight across from 15/9. Count the thirds from 0.",
-   "So 4/3 = 12/9 and 5/3 = 15/9."
+   "There are 5 fifths and 10 tenths from 2 to 3.",
+   "Each fifth splits into 2 tenths.",
+   "2 fifths line up with 4 tenths.",
+   "So 2 and 2 fifths = 2 and 4 tenths."
   ],
-  "why": "Fractions at the same point on lines of the same length are equivalent.",
+  "why": "Equal fractions are at the same point.",
   "say": [
-   "The same point",
-   "is the same value.",
-   "Each third is 3 ninths."
+   "1 fifth is the same length",
+   "as 2 tenths.",
+   "2 1/5 = 2 2/10"
   ],
-  "answer": "4/3 = 12/9 and 5/3 = 15/9.",
-  "keep": [0, 1, 1, [{"k": "line", "lo": 0, "hi": 2, "step": 0.33333333, "lab": [0.0, 1.0, 2.0], "fmt": "f3", "pts": [[1.33333333, "4/3"], [1.66666667, "5/3", "b"]]}, {"k": "line", "lo": 0, "hi": 2, "step": 0.11111111, "lab": [0.0, 1.0, 2.0], "fmt": "f9", "pts": [[1.33333333, "12/9"], [1.66666667, "15/9", "b"]]}]]
+  "answer": "2 1/5 = 2 2/10 · 2 2/5 = 2 4/10 · 2 3/5 = 2 6/10. Also 2 and 4 fifths = 2 and 8 tenths.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 ?/5 = 2 2/10"]}]], "write": [{"k": "eq", "rows": ["2 ?/5 = 2 2/10"]}, {"k": "eq", "rows": ["2 ?/5 = 2 2/10"]}, {"k": "eq", "rows": ["2 ?/5 = 2 2/10"]}, {"k": "eq", "rows": ["2 1/5 = 2 2/10", "2 2/5 = 2 4/10", "2 3/5 = 2 6/10"]}]}
  },
  "youdo-7": {
-  "goal": "We find: the missing numerator in 4 3/4 = 4 ?/8.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Split each fourth into 2 equal parts: 8 eighths in each whole.",
-   "Mark 4 3/4. Go straight down.",
-   "Count the eighths after 4.",
-   "So there are 6 eighths after 4: 4 3/4 = 4 6/8."
+   "1 whole is 12 twelfths and 4 fourths.",
+   "12 ÷ 4 = 3, so 1 fourth is 3 twelfths.",
+   "Count in 3s: 3, 6, 9.",
+   "So 3, 6 and 9 twelfths line up with fourths."
   ],
-  "why": "Fractions at the same point on lines of the same length are equivalent.",
+  "why": "Equal fractions are at the same point.",
   "say": [
-   "The same point",
-   "is the same value.",
-   "4 3/4 = 4 6/8."
+   "Each fourth splits into 3 twelfths.",
+   "3, 6",
+   "and 9 twelfths line up with fourths."
   ],
-  "answer": "Each fourth splits into 2 eighths: 4 3/4 = 4 6/8.",
-  "keep": [0, 1, [{"k": "line", "lo": 4, "hi": 5, "step": 0.25, "lab": [4.0, 5.0], "fmt": "f4", "pts": [[4.75, "4 3/4"]]}, {"k": "line", "lo": 4, "hi": 5, "step": 0.125, "lab": [4.0, 5.0], "fmt": "f8", "jumps": [[4.0, 4.125], [4.125, 4.25], [4.25, 4.375], [4.375, 4.5], [4.5, 4.625], [4.625, 4.75]], "pts": [[4.75, "?"]]}], [{"k": "line", "lo": 4, "hi": 5, "step": 0.25, "lab": [4.0, 5.0], "fmt": "f4", "pts": [[4.75, "4 3/4"]]}, {"k": "line", "lo": 4, "hi": 5, "step": 0.125, "lab": [4.0, 5.0], "fmt": "f8", "jumps": [[4.0, 4.125], [4.125, 4.25], [4.25, 4.375], [4.375, 4.5], [4.5, 4.625], [4.625, 4.75]], "pts": [[4.75, "4 6/8"]]}]]
+  "answer": "3, 6 and 9 twelfths. They match 1, 2 and 3 fourths.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/12"]}]], "write": [{"k": "eq", "rows": ["?/12"]}, {"k": "eq", "rows": ["?/12"]}, {"k": "eq", "rows": ["?/12"]}, {"k": "eq", "rows": ["?/12"]}]}
  },
  "warm-3": {
   "goal": "We find: 648 + 275.",

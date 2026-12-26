@@ -31,6 +31,8 @@
   "11104d82a0": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "ef81c84cde": "Give the fact: 3 × 10 = 30 is written. Student says 30 ÷ 10.",
   "a50bc127e0": "Give the fact: 8 × 10 = 80 is written. Student says 80 ÷ 10.",
-  "34dfb05d43": "Smaller: tens in 30 first (3). Then tens in 80."
+  "34dfb05d43": "Smaller: tens in 30 first (3). Then tens in 80.",
+  "685e2c9b73": "Give the first number. The student finds the rest, then tries a different first number.",
+  "ba71fec99f": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

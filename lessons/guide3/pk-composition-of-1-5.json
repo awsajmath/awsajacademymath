@@ -16,9 +16,10 @@
   {"n": 14, "say": "I throw the 5 beanbags again.", "ask": "Is the whole still 5?", "look_for": {"right": "4 and 1 are the parts; the whole is 5.", "mistake": "Thinks the whole changed."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "Which beanbags are outside?", "look_for": {"right": "1", "mistake": "Counts all the beanbags."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "How many inside and how many outside?", "look_for": {"right": "3", "mistake": "Counts only the beanbags inside."}},
-  {"n": 17, "say": "Let's check our answers.", "ask": "How many beanbags in all?", "look_for": {"right": "1: 1 · 2: 3", "mistake": "Circles 2: one part only."}},
-  {"n": 18, "say": "5 beanbags, and 1 is inside.", "ask": "How many are outside?", "look_for": {"right": "4. 1 is a part and 4 is a part.", "mistake": "Says 1: gives the part inside."}},
-  {"n": 19, "say": "Look at the hoop.", "ask": "How many beanbags are inside?", "look_for": {"right": "2.", "mistake": "Circles 3: counts the ones outside."}},
-  {"n": 20, "say": "The whole is 4; color 2 parts.", "ask": "What are your 2 parts?", "look_for": {"right": "2 parts of 4, like 1 and 3, or 2 and 2.", "mistake": "Uses 1 color only."}},
-  {"n": 21, "say": "The whole is 5, and 2 are inside.", "ask": "How many will you draw outside?", "look_for": {"right": "3 beanbags drawn outside (2 and 3 make 5).", "mistake": "Draws 5 outside."}}
+  {"n": 17, "say": "Draw some in the hoop. Draw the rest outside.", "ask": "How many inside? How many outside?", "look_for": {"right": "3 and 2 make 5. 4 and 1, 2 and 3, 1 and 4 also work.", "mistake": "Draws 5 inside and more outside."}},
+  {"n": 18, "say": "Let's check our answers.", "ask": "How many beanbags in all?", "look_for": {"right": "1: 1 · 2: 3 · 3: 3 and 2 make 5. 4 and 1, 2 and 3, 1 and 4 also work.", "mistake": "Circles 2: one part only."}},
+  {"n": 19, "say": "5 beanbags, and 1 is inside.", "ask": "How many are outside?", "look_for": {"right": "4. 1 is a part and 4 is a part.", "mistake": "Says 1: gives the part inside."}},
+  {"n": 20, "say": "Look at the hoop.", "ask": "How many beanbags are inside?", "look_for": {"right": "2.", "mistake": "Circles 3: counts the ones outside."}},
+  {"n": 21, "say": "The whole is 4; color 2 parts.", "ask": "What are your 2 parts?", "look_for": {"right": "2 parts of 4, like 1 and 3, or 2 and 2.", "mistake": "Uses 1 color only."}},
+  {"n": 22, "say": "Draw 1, 2 or 3 inside. Then count them all.", "ask": "What is one part? What is the other part?", "look_for": {"right": "2 and 2 make 4. 1 inside makes 3. 3 inside makes 5.", "mistake": "Circles only the part inside."}}
  ]}

@@ -29,6 +29,8 @@
   "dccbb95db5": "Choice of 2: show 619 and 519. Ask, did Khalid add the new hundred?",
   "ad575ff8b9": "Give the first step: the ones digit 6 is written. Student finds the tens digit: ? + 9 = 13.",
   "e99142ff53": "Fewer: do the ones column only: 8 + 6 = 14, exchange. Then the tens.",
-  "4ba705254f": "Prerequisite first: 5 + 6 = 11, so 11 tens is 1 hundred and 1 ten. Then 254 + 162."
+  "4ba705254f": "Prerequisite first: 5 + 6 = 11, so 11 tens is 1 hundred and 1 ten. Then 254 + 162.",
+  "99c62da7af": "Give the first number. The student finds the rest, then tries a different first number.",
+  "d70829d684": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

@@ -241,21 +241,21 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-6": {
-  "goal": "We find: how many groups of 10 in 20.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Count the counters: 20.",
-   "Circle 10 counters. Then circle 10 more, until every one is in a ring.",
-   "Count the rings.",
-   "So there are 2 groups of 10."
+   "6 makes 3 groups of 2. Circle 6.",
+   "7 has 1 left over.",
+   "8 makes 4 groups of 2. 10 makes 5 groups of 2.",
+   "So circle 6, 8 and 10."
   ],
-  "why": "Each ring holds 10. The rings are the groups.",
+  "why": "Some numbers make groups of 2 with 0 left over.",
   "say": [
-   "Each ring has 10.",
-   "Count the rings.",
-   "2 groups of 10."
+   "Draw the counters.",
+   "Circle groups of 2.",
+   "Circle 6, 8 and 10."
   ],
-  "answer": "There are 2 groups of 10.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "6, 8 and 10. 7 and 9 have 1 left over.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 125.0, 1, 70, 86, "r"], ["ring", 285.0, 1, 70, 86, "r"], ["ring", 445.0, 1, 70, 86, "r"]]}]}
  },
  "youdo-5": {
   "goal": "We find: how many groups of 2 in 10, then circle it.",
@@ -456,5 +456,22 @@
     ["So circle Yes or No.", [{"k": "own", "h": 220}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Count the counters: 12.",
+   "Circle 2 counters. Do it again until none are left.",
+   "Count the groups: 6.",
+   "So 12 is 6 groups of 2."
+  ],
+  "why": "12 can make different equal groups.",
+  "say": [
+   "Use all 12 counters.",
+   "Make each group the same.",
+   "6 groups of 2"
+  ],
+  "answer": "6 groups of 2 · 4 groups of 3. 3 groups of 4 and 2 groups of 6 also work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? groups of ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? groups of ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? groups of 2"]}], {"k": "own"}, [{"k": "own", "marks": [["ring", 16.0, 28, 42, 100, "r"], ["ring", 64.0, 28, 42, 100, "r"], ["ring", 112.0, 28, 42, 100, "r"], ["ring", 160.0, 28, 42, 100, "r"], ["ring", 208.0, 28, 42, 100, "r"], ["ring", 256.0, 28, 42, 100, "r"], ["ring", 341.0, 29, 140, 46, "b"], ["ring", 485.0, 29, 140, 46, "b"], ["ring", 341.0, 81, 140, 46, "b"], ["ring", 485.0, 81, 140, 46, "b"]]}, {"k": "eq", "rows": ["6 groups of 2", "4 groups of 3"]}]]}
  }
 }

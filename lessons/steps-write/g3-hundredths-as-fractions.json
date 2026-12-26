@@ -283,20 +283,21 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["tbl", [["", "True or False?"], ["4/10 = 40/100", "True"], ["1/100 is greater than 1/10", "False"], ["25/100 = 2/10 + 5/100", "True"]], {"hl": [[1, 1], [2, 1], [3, 1]]}]]}]
  },
  "youdo-7": {
-  "goal": "We find: how many more hundredths Sara shades than Ali.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Use the same unit: hundredths.",
-   "Ali shades 3/10: 3 columns, 30 hundredths.",
-   "Sara shades 45 hundredths. Take away 30.",
-   "So 45 − 30 = 15. Sara shades 15/100 more."
+   "6 tenths are 60 hundredths. 8 more make 68.",
+   "Exchange 1 tenth for 10 hundredths.",
+   "Now there are 5 tenths and 18 hundredths.",
+   "So 5 tenths + 18 hundredths = 68 hundredths."
   ],
-  "why": "3 tenths is 30 hundredths, and 45 − 30 = 15.",
+  "why": "10 hundredths = 1 tenth.",
   "say": [
-   "Same unit first.",
-   "3 tenths is 30 hundredths.",
-   "45 take away 30 is 15."
+   "1 tenth",
+   "is the same as 10 hundredths.",
+   "68/100 = 6/10 + 8/100"
   ],
-  "answer": "Sara shades 15/100 more."
+  "answer": "68/100 = 6/10 + 8/100 · 68/100 = 5/10 + 18/100 · 68/100 = 4/10 + 28/100. Also 3 and 38, 2 and 48, or 1 and 58.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["68/100 = 6/10 + 8/100"]}]], "write": [{"k": "eq", "rows": ["68/100 = 6/10 + 8/100"]}, {"k": "eq", "rows": ["68/100 = 6/10 + 8/100"]}, {"k": "eq", "rows": ["68/100 = 6/10 + 8/100"]}, {"k": "eq", "rows": ["68/100 = 6/10 + 8/100", "68/100 = 5/10 + 18/100", "68/100 = 4/10 + 28/100"]}]}
  },
  "exit-1": {
   "goal": "We find: 3/10 = ?/100 and 20/100 = ?/10.",
@@ -405,5 +406,21 @@
   ],
   "answer": "90/100, 90 hundredths and 9/10 are equal to 9 tenths.",
   "keep": [0, 1, 2, 3, [{"k": "gk", "p": [["opt", [["90/100", "now"], ["9/100", "dim"], ["90 hundredths", "now"], ["9/10", "now"]], {}]]}, {"k": "sq100", "n": [90, 90, 90], "names": ["90/100", "90 hundredths", "9/10"]}]]
+ },
+ "youdo-9": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "3 tenths = 30 hundredths.",
+   "4 tenths = 40 hundredths.",
+   "35 is between 30 and 40.",
+   "So shade 35 squares: 35 hundredths."
+  ],
+  "why": "1 full column is 10 hundredths, or 1 tenth.",
+  "say": [
+   "1 tenth is 10 hundredths.",
+   "3/10 < 35/100 < 4/10"
+  ],
+  "answer": "3/10 < 35/100 < 4/10 · 3/10 < 32/100 < 4/10 · 3/10 < 39/100 < 4/10. Any number from 31 to 39 works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3/10 < ?/100 < 4/10"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3/10 < ?/100 < 4/10"]}], [{"k": "own"}, {"k": "eq", "rows": ["3/10 < ?/100 < 4/10"]}], {"k": "own"}, [{"k": "own", "marks": [["fill", 155.0, 3.0, 33.0, 33.0, "b"], ["fill", 155.0, 36.0, 33.0, 33.0, "b"], ["fill", 155.0, 69.0, 33.0, 33.0, "b"], ["fill", 155.0, 102.0, 33.0, 33.0, "b"], ["fill", 155.0, 135.0, 33.0, 33.0, "b"], ["fill", 155.0, 168.0, 33.0, 33.0, "b"], ["fill", 155.0, 201.0, 33.0, 33.0, "b"], ["fill", 155.0, 234.0, 33.0, 33.0, "b"], ["fill", 155.0, 267.0, 33.0, 33.0, "b"], ["fill", 155.0, 300.0, 33.0, 33.0, "b"], ["fill", 188.0, 3.0, 33.0, 33.0, "b"], ["fill", 188.0, 36.0, 33.0, 33.0, "b"], ["fill", 188.0, 69.0, 33.0, 33.0, "b"], ["fill", 188.0, 102.0, 33.0, 33.0, "b"], ["fill", 188.0, 135.0, 33.0, 33.0, "b"], ["fill", 188.0, 168.0, 33.0, 33.0, "b"], ["fill", 188.0, 201.0, 33.0, 33.0, "b"], ["fill", 188.0, 234.0, 33.0, 33.0, "b"], ["fill", 188.0, 267.0, 33.0, 33.0, "b"], ["fill", 188.0, 300.0, 33.0, 33.0, "b"], ["fill", 221.0, 3.0, 33.0, 33.0, "b"], ["fill", 221.0, 36.0, 33.0, 33.0, "b"], ["fill", 221.0, 69.0, 33.0, 33.0, "b"], ["fill", 221.0, 102.0, 33.0, 33.0, "b"], ["fill", 221.0, 135.0, 33.0, 33.0, "b"], ["fill", 221.0, 168.0, 33.0, 33.0, "b"], ["fill", 221.0, 201.0, 33.0, 33.0, "b"], ["fill", 221.0, 234.0, 33.0, 33.0, "b"], ["fill", 221.0, 267.0, 33.0, 33.0, "b"], ["fill", 221.0, 300.0, 33.0, 33.0, "b"], ["fill", 254.0, 3.0, 33.0, 33.0, "b"], ["fill", 254.0, 36.0, 33.0, 33.0, "b"], ["fill", 254.0, 69.0, 33.0, 33.0, "b"], ["fill", 254.0, 102.0, 33.0, 33.0, "b"], ["fill", 254.0, 135.0, 33.0, 33.0, "b"]]}, {"k": "eq", "rows": ["3/10 < 35/100 < 4/10", "3/10 < 32/100 < 4/10", "3/10 < 39/100 < 4/10"]}]]}
  }
 }

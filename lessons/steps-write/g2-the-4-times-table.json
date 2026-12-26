@@ -3679,22 +3679,22 @@
   "answer": "7 × 4 = 28, 4 × 12 = 48, and 24 ÷ 4 = 6."
  },
  "youdo-6": {
-  "goal": "We decide: <, > or = for each one.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "4 × 5 and 5 × 4: same numbers turned around. Write =.",
-   "15 × 4 and 17 × 4: 15 groups of 4 is fewer. Write <.",
-   "3 × 4: count in 4s, 3 times: 4, 8, 12.",
-   "12 is more than 10. Write >.",
-   "So 4 × 5 = 5 × 4, 15 × 4 < 17 × 4, 3 × 4 > 10."
+   "2 × 4 = 8 is too small.",
+   "3 × 4 = 12 works.",
+   "7 × 4 = 28 works. 8 × 4 = 32 is too big.",
+   "So the numbers are 3, 4, 5, 6 and 7."
   ],
-  "why": "Turned-round facts are equal, fewer 4s is less, and 12 is more than 10.",
+  "why": "Each new group adds 4.",
   "say": [
-   "4 × 5 = 5 × 4.",
-   "15 × 4 < 17 × 4.",
-   "3 × 4 = 12.",
-   "12 > 10."
+   "Count in 4s.",
+   "Look for numbers between 10 and 30.",
+   "The numbers are 3,",
+   "4, 5, 6 and 7."
   ],
-  "answer": "4 × 5 = 5 × 4, 15 × 4 < 17 × 4, and 3 × 4 > 10."
+  "answer": "3, 4, 5, 6 and 7. 8 × 4 = 32 is too big.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["10 < ? × 4 < 30"]}]], "write": [{"k": "eq", "rows": ["10 < ? × 4 < 30"]}, {"k": "eq", "rows": ["10 < ? × 4 < 30"]}, {"k": "eq", "rows": ["10 < ? × 4 < 30"]}, {"k": "eq", "rows": ["10 < ? × 4 < 30"]}]}
  },
  "youdo-7": {
   "goal": "We decide: is Talal correct that 3 × 4 = 6? We circle Yes or No.",
@@ -4803,5 +4803,21 @@
    ]
   },
   "ask": "Here is an array. Write 4 facts. // [4] × [9] = [36] , [9] × [4] = [36] , [36] ÷ [4] = [9] , [36] ÷ [9] = [4]"
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Each child gets 7 dates.",
+   "There are 4 children: 4 × 7 = 28.",
+   "28 shared into 4 equal groups is 7.",
+   "So 28 ÷ 4 = 7."
+  ],
+  "why": "Each × 4 fact gives a ÷ 4 fact.",
+  "say": [
+   "Pick how many each child gets.",
+   "28 ÷ 4 = 7"
+  ],
+  "answer": "28 ÷ 4 = 7 · 32 ÷ 4 = 8 · 40 ÷ 4 = 10. 36 ÷ 4 = 9 works too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 4 = 7"]}]], "write": [{"k": "eq", "rows": ["? ÷ 4 = 7"]}, {"k": "eq", "rows": ["28 ÷ 4 = 7"]}, {"k": "eq", "rows": ["28 ÷ 4 = 7"]}, {"k": "eq", "rows": ["28 ÷ 4 = 7", "32 ÷ 4 = 8", "40 ÷ 4 = 10"]}]}
  }
 }

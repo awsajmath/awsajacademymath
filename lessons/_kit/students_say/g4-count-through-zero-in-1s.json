@@ -26,6 +26,8 @@
   "6e800cbed1": "I count every jump. / *0 is a jump* too. | 4, 3, 2, 1, 0, / −1, [−2]. / I circle [a].",
   "ab6e0cd030": "She spends more / than she has. / *Negative* means she owes. | 3, 2, 1, 0, / −1, [−2]. / She owes QR [2].",
   "d055a11023": "She spends more / than she has. / *Negative* means she owes. | 3, 2, 1, 0, / −1, [−2]. / She owes QR [2].",
-  "431221298d": "I count down 1 / at a time. / *Never skip 0*. | 2, 1, [0], / [−1], −2, −3."
+  "431221298d": "I count down 1 / at a time. / *Never skip 0*. | 2, 1, [0], / [−1], −2, −3.",
+  "429cfe17ba": "Count 5 jumps back. / Go past 0. | [3], count back 5, [−2]",
+  "d3cc41e265": "Count on. / −1 comes just before 0. | [−3], [−2], / [−1], [0], [1]"
  }
 }

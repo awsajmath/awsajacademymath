@@ -28,6 +28,8 @@
   "5ca85f4638": "B must be *4 times* A. / 4 × 2 = [8]. / The jump is [8]. | The rule is [add 8]. / 0, [8], [16], [24], [32].",
   "a36b72d9b2": "The *rule* is what I do / each time. / From 5 to 10, [add 5]. | The rule is [add 5].",
   "5cbc886606": "Both start at 0. / 12 is [3 jumps] of 4. | Add 4: 0, [4], [8], [12], [16]. / Add 12: 0, [12], [24], [36], [48]. / Each B term is [3] times A.",
-  "23c38e4ca0": "I compare terms / in the *same column*. / 8 is [2] jumps of 4. | Each Add 8 term is / [2] times the Add 4 term."
+  "23c38e4ca0": "I compare terms / in the *same column*. / 8 is [2] jumps of 4. | Each Add 8 term is / [2] times the Add 4 term.",
+  "b4e46500bc": "Pick *rule* A. / Then multiply it by 3. | A: Add [2] B: Add [6]",
+  "ccfbedf6f6": "From the 1st *term* / to the 5th there / are 4 jumps. | Add [6]: 0, [6], [12], [18], [24]"
  }
 }

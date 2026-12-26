@@ -27,6 +27,8 @@
   "b11cee2499": "Point: trace the line from J to K. Ask, which number stays the same?",
   "8bd64f9c24": "Fewer: find x only first (12). Then find y.",
   "89fdd62d88": "Fewer: test 42 and 58 only. Add the digits, then ask, is it in the 3s?",
-  "5ccfee102d": "Fewer: do A and B only. Say across, then up, for each."
+  "5ccfee102d": "Fewer: do A and B only. Say across, then up, for each.",
+  "2ed34e58b9": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "e902d77cb3": "Do 1 way together. Then the student makes a different one."
  }
 }

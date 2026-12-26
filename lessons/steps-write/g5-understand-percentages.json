@@ -205,37 +205,21 @@
   "answer": "Shade 3 columns and 6 squares. 64% is not shaded."
  },
  "youdo-6": {
-  "goal": "We find: the percent of students who come by car.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The whole class is 100%.",
-   "Walk and bus: 45% + 30% = 75%.",
-   "The rest come by car.",
-   "So 100% − 75% = 25% come by car."
+   "100% − 20% = 80% do not come by car.",
+   "Break 80% into 2 parts: 50% and 30%.",
+   "50% is more than 30%.",
+   "So 50% walk and 30% come by bus."
   ],
-  "why": "Walk and bus are 75%, and the rest of 100% is 25%.",
+  "why": "All the parts together make 100%.",
   "say": [
-   "The class is 100%.",
-   "45% and 30% is 75%.",
-   "The rest is 25%."
+   "All the students are 100%.",
+   "Take away the car part.",
+   "walk 50%, bus 30%"
   ],
-  "answer": "25% come by car.",
-  "pic": {
-   "fp": "nh90sa",
-   "make": [
-    ["Take a hundred square. Each small square is 1 student, or 1% of the class.", {"k": "sq100", "n": 0, "names": ["100 students"]}],
-    ["Cover 45 squares for the students who walk.", {"k": "sq100", "n": 45, "names": ["45% walk"]}],
-    ["Use a new color. Cover 30 more squares for the bus.", {"k": "sq100", "n": 45, "n2": 30, "names": ["45% walk, 30% bus"]}],
-    ["The white squares are the students who come by car. Count them.", {"k": "sq100", "n": 45, "n2": 30, "names": ["white: car"]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 100 students, 45% and 30%.", {"k": "story", "nums": ["100 students", "45% walk", "30% bus"], "q": "What percent come by car?"}],
-    ["Draw one bar for the whole class, 100%. Mark 45% for walk.", {"k": "bar", "rows": [{"parts": [[45, "walk 45%"], [55, "", "w"]], "top": "100%"}]}],
-    ["Mark 30% for the bus. The rest of the bar is car.", {"k": "bar", "rows": [{"parts": [[45, "walk 45%"], [30, "bus 30%", "g"], [25, "?", "w"]], "top": "100%", "under": [[2, 2, "car"]]}]}],
-    ["Put walk and bus together: 45% + 30% = 75%.", {"k": "bar", "rows": [{"parts": [[75, "walk and bus 75%", "o"], [25, "?", "w"]], "top": "100%", "under": [[1, 1, "car"]]}]}],
-    ["So count on from 75 to 100. Write the percent for car.", {"k": "line", "lo": 0, "hi": 100, "step": 25, "lab": [0, 75, 100], "jumps": [[0, 75, "75"], [75, 100, "?"]]}]
-   ]
-  },
-  "fill": ["25"]
+  "answer": "Walk 50%, bus 30% · walk 60%, bus 20% · walk 45%, bus 35%. The 2 percents add to 80%. Walk is more than 40%.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["walk ?%, bus ?%"]}]], "write": [{"k": "eq", "rows": ["walk ?%, bus ?%"]}, {"k": "eq", "rows": ["walk 50%, bus 30%"]}, {"k": "eq", "rows": ["walk 50%, bus 30%"]}, {"k": "eq", "rows": ["walk 50%, bus 30%", "walk 60%, bus 20%", "walk 45%, bus 35%"]}]}
  },
  "exit-0": {
   "goal": "We find: the percent shaded and not shaded.",

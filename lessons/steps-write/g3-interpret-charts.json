@@ -94,22 +94,20 @@
   "answer": "346 + 278 = 624."
  },
  "youdo-7": {
-  "goal": "We find: how many children in all.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Find the Children column: 6, 11, 3 and 9.",
-   "Put all the parts together. Make 10s first: 11 + 9 = 20.",
-   "Add the other two: 6 + 3 = 9.",
-   "Add the two totals: 20 + 9.",
-   "So 20 + 9 = 29. There are 29 children in all."
+   "6 + 11 = 17. Cats and Dogs work.",
+   "6 + 9 = 15. Cats and Birds work.",
+   "11 + 9 = 20. Dogs and Birds work.",
+   "So there are 3 ways. All pairs with Fish are too small."
   ],
-  "why": "The total is all the parts put together, so we add every number.",
+  "why": "We add to find how many children together.",
   "say": [
-   "Check off each number you add.",
-   "11 + 9 = 20.",
-   "6 + 3 = 9.",
-   "There are 29 children."
+   "Add 2 numbers from the table.",
+   "Cats and Dogs: 17 children"
   ],
-  "answer": "6 + 11 + 3 + 9 = 29 children."
+  "answer": "Cats and Dogs: 17 children · Cats and Birds: 15 children · Dogs and Birds: 20 children. Dogs and Fish make exactly 14, so they do not work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["Cats and Dogs: 17 children", "Cats and Birds: 15 children", "Dogs and Birds: 20 children"]}]]}
  },
  "ido-1": {
   "goal": "We find: how many children chose music.",
@@ -368,21 +366,20 @@
   "seePics": [{"k": "own", "h": 290, "marks": [["path", "M6.0 88.0L476.0 88.0L476.0 164.0L6.0 164.0z", "o"], ["path", "M78.0 172.0L420.3 172.0L420.3 240.0L78.0 240.0z", "o"]]}, [{"k": "own", "h": 290, "marks": [["path", "M6.0 88.0L476.0 88.0L476.0 164.0L6.0 164.0z", "o"], ["ring", 283.0, 93.0, 36.0, 66.0]]}, {"k": "eq", "rows": ["half of 4 = 2"]}], {"k": "own", "h": 290, "marks": [["path", "M6.0 88.0L476.0 88.0L476.0 164.0L6.0 164.0z", "o"], ["path", "M181.0 93.0L247.0 93.0L247.0 159.0L181.0 159.0z", "o"], ["ring", 283.0, 93.0, 36.0, 66.0]]}, [{"k": "own", "h": 230, "marks": [["path", "M6.0 88.0L476.0 88.0L476.0 164.0L6.0 164.0z", "o"]]}, {"k": "own", "h": 110, "marks": [["t", 214.0, 126.0, "4", "k", 27], ["t", 301.0, 126.0, "+2", "k", 27]], "crop": [1.0, 83.0, 480.0, 86.0]}, {"k": "eq", "rows": ["4 + 2 = ?"]}], [{"k": "own", "h": 230, "marks": [["path", "M6.0 88.0L476.0 88.0L476.0 164.0L6.0 164.0z", "o"]]}, {"k": "own", "h": 110, "marks": [["t", 214.0, 126.0, "4", "k", 27], ["t", 301.0, 126.0, "+2", "k", 27]], "crop": [1.0, 83.0, 480.0, 86.0]}, {"k": "eq", "rows": ["4 + 2 = ?"]}]]
  },
  "youdo-12": {
-  "goal": "We find: how many children in all.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Look at every row. The key: 1 circle = 2.",
-   "Count each row in 2s, 1 count for each circle.",
-   "Red is 8, Blue is 6 and Green is 10.",
-   "Add 2 numbers first. Then add the next one.",
-   "So 8 + 6 = 14 and 14 + 10 = 24. 8 + 6 + 10 = 24 children."
+   "1 circle is 2 children.",
+   "6 children are 3 circles.",
+   "Draw 2 circles for Blue. Draw 2 + 3 = 5 for Red.",
+   "So Red has 10 children and Blue has 4: 6 more."
   ],
-  "why": "All the rows added together give the total.",
+  "why": "Each circle is worth 2, so 3 circles are worth 6.",
   "say": [
-   "Count each row.",
-   "Add 2 numbers at a time.",
-   "There are 24 children."
+   "6 children are 3 circles.",
+   "Red 5 circles Blue 2 circles"
   ],
-  "answer": "8 + 6 + 10 = 24 children."
+  "answer": "Red 5 circles Blue 2 circles · Red 4 circles Blue 1 circle. Red must have 3 more circles than Blue.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Red ? circles Blue 2 circles"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Red ? circles Blue 2 circles"]}], [{"k": "own"}, {"k": "eq", "rows": ["Red ? circles Blue 2 circles"]}], {"k": "own"}, [{"k": "own", "marks": [["t", 43.0, 73, "Red", "r", 27], ["paint", "M83 73a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "r"], ["paint", "M128 73a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "r"], ["paint", "M173 73a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "r"], ["paint", "M218 73a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "r"], ["paint", "M263 73a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "r"], ["t", 43.0, 157, "Blue", "b", 27], ["paint", "M83 157a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "b"], ["paint", "M128 157a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "b"], ["t", 369.0, 73, "Red", "r", 27], ["paint", "M409 73a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "r"], ["paint", "M454 73a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "r"], ["paint", "M499 73a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "r"], ["paint", "M544 73a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "r"], ["t", 369.0, 157, "Blue", "b", 27], ["paint", "M409 157a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "b"]]}, {"k": "eq", "rows": ["Red 5 circles Blue 2 circles", "Red 4 circles Blue 1 circle"]}]]}
  },
  "warm-1": {
   "goal": "We find: 3:00 p.m. in 24-hour time.",

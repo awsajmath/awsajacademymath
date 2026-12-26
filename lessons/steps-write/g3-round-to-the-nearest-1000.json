@@ -333,25 +333,22 @@
   "answer": "2,463 rounds to 2,460 (nearest 10), 2,500 (nearest 100) and 2,000 (nearest 1,000)."
  },
  "youdo-7": {
-  "goal": "We find: the numbers that round to 3,000.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Round each number to the nearest 1,000.",
-   "2,400: look at the digit next to the thousands. Up the score, or let it rest? || 4 is 4 or less. Let it rest: 2,000. No.",
-   "2,500: look at the digit next to the thousands. Up the score, or let it rest? || 5 is 5 or more. Up the score: 3,000. Yes.",
-   "2,950: look at the digit next to the thousands. Up the score, or let it rest? || 9 is 5 or more. Up the score: 3,000. Yes.",
-   "3,499: look at the digit next to the thousands. Up the score, or let it rest? || 4 is 4 or less. Let it rest: 3,000. Yes.",
-   "3,500: look at the digit next to the thousands. Up the score, or let it rest? || 5 is 5 or more. Up the score: 4,000. No.",
-   "Check on the number line. Each number goes to its nearer end. Halfway goes up.",
-   "So circle 2,500, 2,950 and 3,499."
+   "To the nearest 1,000, look at the hundreds. Pick 7 hundreds.",
+   "To the nearest 100, look at the tens. Pick 3 tens.",
+   "2,730 is closer to 3,000 than to 2,000.",
+   "2,730 is closer to 2,700 than to 2,800.",
+   "So 2,730 works."
   ],
-  "why": "Only the numbers whose nearer thousand is 3,000 round to it.",
+  "why": "The place next to it tells us how to round.",
   "say": [
-   "Round each number.",
-   "Is it 3,000?",
-   "Circle the ones that are."
+   "7 hundreds goes up.",
+   "3 tens goes down.",
+   "2,730 rounds to 3,000 and to 2,700."
   ],
-  "answer": "The numbers that round to 3,000: 2,500, 2,950, 3,499.",
-  "keep": [{"k": "rnd", "rd": {"kind": "list", "it": [["2,400", 3], ["2,500", 3], ["2,950", 3], ["3,499", 3], ["3,500", 3]], "target": "3,000"}, "at": "start"}, {"k": "rnd", "rd": {"kind": "list", "it": [["2,400", 3], ["2,500", 3], ["2,950", 3], ["3,499", 3], ["3,500", 3]], "target": "3,000"}, "at": 0}, {"k": "rnd", "rd": {"kind": "list", "it": [["2,400", 3], ["2,500", 3], ["2,950", 3], ["3,499", 3], ["3,500", 3]], "target": "3,000"}, "at": 1}, {"k": "rnd", "rd": {"kind": "list", "it": [["2,400", 3], ["2,500", 3], ["2,950", 3], ["3,499", 3], ["3,500", 3]], "target": "3,000"}, "at": 2}, {"k": "rnd", "rd": {"kind": "list", "it": [["2,400", 3], ["2,500", 3], ["2,950", 3], ["3,499", 3], ["3,500", 3]], "target": "3,000"}, "at": 3}, {"k": "rnd", "rd": {"kind": "list", "it": [["2,400", 3], ["2,500", 3], ["2,950", 3], ["3,499", 3], ["3,500", 3]], "target": "3,000"}, "at": 4}, {"k": "rnd", "rd": {"kind": "list", "it": [["2,400", 3], ["2,500", 3], ["2,950", 3], ["3,499", 3], ["3,500", 3]], "target": "3,000"}, "at": 5}, {"k": "rnd", "rd": {"kind": "list", "it": [["2,400", 3], ["2,500", 3], ["2,950", 3], ["3,499", 3], ["3,500", 3]], "target": "3,000"}, "at": "end"}]
+  "answer": "2,730 rounds to 3,000 and to 2,700 · 5,620 rounds to 6,000 and to 5,600. Hundreds digit: 5 or more. Tens digit: 4 or less.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? rounds to ? and to ?."]}]], "write": [{"k": "eq", "rows": ["? rounds to ? and to ?."]}, {"k": "eq", "rows": ["? rounds to ? and to ?."]}, {"k": "eq", "rows": ["2,730 rounds to 3,000 and to ?."]}, {"k": "eq", "rows": ["2,730 rounds to 3,000 and to 2,700."]}, {"k": "eq", "rows": ["2,730 rounds to 3,000 and to 2,700.", "5,620 rounds to 6,000 and to 5,600."]}]}
  },
  "warm-0": {
   "goal": "We find: 8 × 5 = ?",

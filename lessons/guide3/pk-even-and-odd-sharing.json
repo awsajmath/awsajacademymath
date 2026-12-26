@@ -14,8 +14,9 @@
   {"n": 12, "say": "Share 4, then 7, and match each card.", "ask": "Is 7 odd or even?", "look_for": {"right": "4 in the even hoop; 7 in the odd hoop", "mistake": "Puts 7 in the even hoop: forgets the 1 left over."}},
   {"n": 13, "say": "Now try this one on your own.", "ask": "Does each plate have the same number?", "look_for": {"right": "2 counters on each plate", "mistake": "Puts more on 1 plate."}},
   {"n": 14, "say": "Look for 1 left over.", "ask": "Is it even or odd?", "look_for": {"right": "odd (2 and 2, 1 left over)", "mistake": "Circles odd because 3 is odd."}},
-  {"n": 15, "say": "Let's check our answers.", "ask": "Is 1 counter left over?", "look_for": {"right": "1: 2 counters on each plate (4 is even) · 2: odd", "mistake": "Circles even: does not see the 1 left over."}},
-  {"n": 16, "say": "Share 10 counters between the 2 plates.", "ask": "Is 10 odd or even?", "look_for": {"right": "5 and 5: even.", "mistake": "Says odd: counts one plate as 6."}},
-  {"n": 17, "say": "Now try this one on your own.", "ask": "Is one left over?", "look_for": {"right": "even (3 and 3, none left over)", "mistake": "Says odd: does not check if one is left over."}},
-  {"n": 18, "say": "Share 9 counters between 2.", "ask": "How many are left over?", "look_for": {"right": "4 and 4, 1 left over: odd", "mistake": "Says even: puts the last counter on a plate."}}
+  {"n": 15, "say": "Pick up to 10 counters. Share them equally. Any left over?", "ask": "Is there 1 left over?", "look_for": {"right": "7 is odd. None left over: even. 1 left over: odd.", "mistake": "Puts the left over counter on a plate."}},
+  {"n": 16, "say": "Let's check our answers.", "ask": "Is 1 counter left over?", "look_for": {"right": "1: 2 counters on each plate (4 is even) · 2: odd · 3: 7 is odd. None left over: even. 1 left over: odd.", "mistake": "Circles even: does not see the 1 left over."}},
+  {"n": 17, "say": "Share 10 counters between the 2 plates.", "ask": "Is 10 odd or even?", "look_for": {"right": "5 and 5: even.", "mistake": "Says odd: counts one plate as 6."}},
+  {"n": 18, "say": "Now try this one on your own.", "ask": "Is one left over?", "look_for": {"right": "even (3 and 3, none left over)", "mistake": "Says odd: does not check if one is left over."}},
+  {"n": 19, "say": "Use counters. Make 2 equal groups for each number.", "ask": "Are there any left over?", "look_for": {"right": "4, 6 and 8 are even. Find all 3. 5, 7 and 9 have 1 left over.", "mistake": "Colors 9 because 4 and 4 look equal."}}
  ]}

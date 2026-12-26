@@ -156,15 +156,24 @@
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Write 4 numbers. Look at the units digits.",
+   "ask": "What happens if you add an odd number?",
    "look_for": {
-    "right": "1: 6, 8, 10. All even. · 2: 13, 17, 21. All odd. · 3: No. Every number is even (units 2, 6, 0, 4, 8), and 47 is odd.",
-    "mistake": "Circles 15 and 20: thinks every number with 5 or 0 in it is in the pattern."
+    "right": "Start at 2. Add 6 · Start at 4. Add 10 · Start at 8. Add 2. Start at an even number. Add an even number.",
+    "mistake": "Starts even, but adds an odd number."
    }
   },
   {
    "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 6, 8, 10. All even. · 2: 13, 17, 21. All odd. · 3: No. Every number is even (units 2, 6, 0, 4, 8), and 47 is odd. · 4: Start at 2. Add 6 · Start at 4. Add 10 · Start at 8. Add 2. Start at an even number. Add an even number.",
+    "mistake": "Circles 15 and 20: thinks every number with 5 or 0 in it is in the pattern."
+   }
+  },
+  {
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "What do you notice about odd and even?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Keep adding 5: the units digit goes 3, 8, 3, 8.",
    "ask": "Which units digits are in the pattern?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Look at the units digit of each number on the line.",
    "ask": "What is the units digit of every number?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Write O or E under each number, then choose.",
    "ask": "Are the numbers odd or even?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Keep adding 4 and watch the units digits.",
    "ask": "What units digit comes next?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Look at the units digit of each number on the line.",
    "ask": "Will you ever get an even number?",
    "look_for": {
@@ -218,7 +227,16 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
+   "say": "Look only at the units digits.",
+   "ask": "What can you add to 5 to get a units digit of 0?",
+   "look_for": {
+    "right": "Start at 5. Add 5 · Start at 15. Add 25. Both numbers must have the units digit 5.",
+    "mistake": "Adds 10, so every units digit is 5."
+   }
+  },
+  {
+   "n": 27,
    "say": "Keep adding 4 and watch the units digits.",
    "ask": "What units digit comes next?",
    "look_for": {

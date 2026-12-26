@@ -286,21 +286,21 @@
   "keep": [0, {"k": "gk", "p": [["row", ["b10", 0, 3, 0], ["b10", 0, 0, 0, {"a": [0, 3, 0]}]], ["t", "6 tens in 2 equal groups", "k", 26]]}, 2, {"k": "gk", "p": [["eq", "{r:20} + {b:20} = [40]", 38], ["eq", "half of 60 = [30]", 38], ["eq", "{r:50} + {b:50} = [100]", 38]]}]
  },
  "youdo-7": {
-  "goal": "We find: the 3 missing numbers.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Double ☐ = 10. Share 10 dots into 2 equal parts. Count 1 part.",
-   "Halve ☐ = 10. Both halves are 10. Count 10 dots and 10 more.",
-   "Double ☐ = 20. Share 20 dots into 2 equal parts. Count 1 part.",
-   "So the missing numbers are 5, 20 and 10."
+   "Start at the end: 3.",
+   "Double 3 = 6.",
+   "Double 6 = 12.",
+   "So half of 12 is 6, and half of 6 is 3."
   ],
-  "why": "Double and halve undo each other. Share into 2 equal parts to undo a double. Put 2 equal halves together to undo a halve.",
+  "why": "Doubling undoes halving.",
   "say": [
-   "Share into 2 equal parts.",
-   "2 halves make the whole.",
-   "5, 20 and 10."
+   "Half of 12 is 6.",
+   "Half of 6 is 3.",
+   "12 → 6 → 3"
   ],
-  "answer": "5, 20 and 10. Double 5 = 10. Halve 20 = 10. Double 10 = 20.",
-  "keep": [0, 1, 2, {"k": "gk", "p": [["eq", "double [5] = 10", 38], ["eq", "half of [20] = 10", 38], ["eq", "double [10] = 20", 38]]}]
+  "answer": "12 → 6 → 3 · 20 → 10 → 5. The first number is in the 4s: 4, 8, 12, 16.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? → ? → 3"]}]], "write": [{"k": "eq", "rows": ["? → ? → 3"]}, {"k": "eq", "rows": ["? → 6 → 3"]}, {"k": "eq", "rows": ["12 → 6 → 3"]}, {"k": "eq", "rows": ["12 → 6 → 3", "20 → 10 → 5"]}]}
  },
  "pre-2": {
   "goal": "We decide: are the 2 parts equal?",
@@ -417,5 +417,22 @@
    ]
   },
   "fill": ["8"]
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Double 5 = 10. That is not more than 10.",
+   "Double 6 = 12. This works.",
+   "Double 9 = 18 works. Double 10 = 20 is too big.",
+   "So the numbers are 6, 7, 8 and 9."
+  ],
+  "why": "Double means add the number to itself.",
+  "say": [
+   "Double 6 is 12.",
+   "The numbers are 6,",
+   "7, 8 and 9."
+  ],
+  "answer": "6, 7, 8 and 9.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 2"]}]], "write": [{"k": "eq", "rows": ["? × 2"]}, {"k": "eq", "rows": ["? × 2"]}, {"k": "eq", "rows": ["? × 2"]}, {"k": "eq", "rows": ["? × 2"]}]}
  }
 }

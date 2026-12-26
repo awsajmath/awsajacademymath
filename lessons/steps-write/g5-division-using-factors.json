@@ -346,37 +346,20 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the cost of 1 laptop, then of 3 laptops.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "18 = 2 × 9. Divide by 2, then by 9.",
-   "7,200 ÷ 2 = 3,600.",
-   "3,600 ÷ 9 = 400. 1 laptop costs QR 400.",
-   "So 3 × 400 = 1,200. 3 laptops cost QR 1,200."
+   "48 = 6 × 8.",
+   "1,440 ÷ 6 = 240.",
+   "240 ÷ 8 = 30.",
+   "So 1,440 ÷ 48 = 30."
   ],
-  "why": "18 equal parts make QR 7,200. 1 part is 1 laptop.",
+  "why": "Dividing by 6, then by 8, is dividing by 48.",
   "say": [
-   "18 is 2 times 9.",
-   "1 laptop costs QR 400.",
-   "3 laptops: 3 times 400."
+   "Find a factor pair of 48.",
+   "1,440 ÷ 6 ÷ 8 = 30"
   ],
-  "answer": "1 laptop costs QR 400. 3 laptops cost QR 1,200.",
-  "pic": {
-   "fp": "h8geta",
-   "make": [
-    ["Put 72 paper squares on the table. Each one is a QR 100 note. That is QR 7,200.", {"k": "arr", "r": 8, "c": 9, "as": "sq"}],
-    ["18 = 2 × 9. First make 2 equal groups. Each group has 36 notes: QR 3,600.", {"+": 1, "rcuts": [4]}],
-    ["Take one group. Share it between 9 laptops, one column each. Count the notes for 1 laptop.", {"k": "arr", "r": 4, "c": 9, "hc": [0], "top": "9 laptops", "as": "sq"}],
-    ["Now take the notes for 3 laptops. Count in hundreds.", {"k": "arr", "r": 4, "c": 9, "hc": [0, 1, 2], "top": "9 laptops", "as": "sq"}]
-   ],
-   "see": [
-    ["Read the story two times. Circle QR 7,200, 18 laptops and 3 laptops.", {"k": "story", "nums": ["QR 7,200", "18 laptops", "3 laptops"], "q": "What do 1 laptop and 3 laptops cost?"}],
-    ["Draw a bar for all the money. Cut it into 18 equal parts, 1 for each laptop.", {"k": "bar", "rows": [{"top": "QR 7,200", "n": [18, 400, "", "w"]}]}],
-    ["18 = 2 × 9. Find half first: 7,200 ÷ 2 = 3,600. Each half has 9 parts.", {"k": "bar", "rows": [{"top": "QR 7,200", "n": [18, 400, "", "w"], "under": [[0, 8, "QR 3,600"], [9, 17, "QR 3,600"]]}]}],
-    ["Share 3,600 into its 9 parts. 1 part is the cost of 1 laptop.", {"k": "bar", "rows": [{"top": "QR 7,200", "n": [18, 400, ["?", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""], "o"], "shade": 1, "under": [[0, 8, "QR 3,600"], [9, 17, "QR 3,600"]]}]}],
-    ["So write the cost of 1 laptop. Then write the cost of 3 parts.", {"k": "bar", "rows": [{"top": "QR 7,200", "n": [18, 400, "", "o"], "shade": 3, "under": [[0, 2, "?"]]}]}]
-   ]
-  },
-  "fill": ["1,200"]
+  "answer": "1,440 ÷ 6 ÷ 8 = 30 · 1,440 ÷ 4 ÷ 12 = 30 · 1,440 ÷ 2 ÷ 24 = 30. Also 3 and 16. Turned-around pairs count.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1,440 ÷ 6 ÷ 8 = ?"]}]], "write": [{"k": "eq", "rows": ["1,440 ÷ 6 ÷ 8 = ?"]}, {"k": "eq", "rows": ["1,440 ÷ 6 ÷ 8 = ?"]}, {"k": "eq", "rows": ["1,440 ÷ 6 ÷ 8 = 30"]}, {"k": "eq", "rows": ["1,440 ÷ 6 ÷ 8 = 30", "1,440 ÷ 4 ÷ 12 = 30", "1,440 ÷ 2 ÷ 24 = 30"]}]}
  },
  "youdo-7": {
   "goal": "We decide: who is correct, Mo or Dana? Then we find 2,560 ÷ 16.",
@@ -664,5 +647,22 @@
   ],
   "answer": "864 ÷ 24 = 36.",
   "keep": [{"k": "tree", "t": [24, 4, 6]}, [{"k": "tree", "t": [24, 4, 6]}, {"k": "mach", "in": "864", "ops": ["÷ 4", "÷ 6"], "out": "?", "mid": ["?"]}], {"k": "mach", "in": "864", "ops": ["÷ 4", "÷ 6"], "out": "?", "mid": ["216"]}, [{"k": "mach", "in": "864", "ops": ["÷ 4", "÷ 6"], "out": "36", "mid": ["216"]}, {"k": "gk", "p": [["eq", "864 ÷ 24 = {b:36}", 38]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick 180. 180 ÷ 5 = 36.",
+   "36 ÷ 3 = 12.",
+   "5 × 3 = 15, so 1 step is ÷ 15.",
+   "So 180 ÷ 15 = 12."
+  ],
+  "why": "2 factors make 1 divisor.",
+  "say": [
+   "5 × 3 gives the 1 step.",
+   "180 ÷ 5 ÷ 3",
+   "= 12 180 ÷ 15 = 12"
+  ],
+  "answer": "180 ÷ 5 ÷ 3 = 12 180 ÷ 15 = 12 · 450 ÷ 5 ÷ 3 = 30 450 ÷ 15 = 30. The number is a multiple of 15. 1 step: ÷ 15.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["180 ÷ 5 ÷ 3 = ? 180 ÷ ? = ?"]}]], "write": [{"k": "eq", "rows": ["180 ÷ 5 ÷ 3 = ? 180 ÷ ? = ?"]}, {"k": "eq", "rows": ["180 ÷ 5 ÷ 3 = 12 180 ÷ ? = 12"]}, {"k": "eq", "rows": ["180 ÷ 5 ÷ 3 = 12 180 ÷ 15 = 12"]}, {"k": "eq", "rows": ["180 ÷ 5 ÷ 3 = 12 180 ÷ 15 = 12", "450 ÷ 5 ÷ 3 = 30 450 ÷ 15 = 30"]}]}
  }
 }

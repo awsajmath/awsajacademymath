@@ -325,20 +325,20 @@
   "answer": "From smallest to greatest: 1/9, 2/9, 4/9, 7/9."
  },
  "youdo-6": {
-  "goal": "We find: the order from smallest to greatest.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "All have numerator 3: 3 parts each.",
-   "More equal parts means smaller parts.",
-   "Order the denominators, greatest first: 10, 8, 5, 4.",
-   "So the order is 3/10, 3/8, 3/5, 3/4."
+   "All the numerators are 3.",
+   "The parts must be bigger than eighths. The denominator is less than 8.",
+   "The parts must be smaller than fourths. The denominator is more than 4.",
+   "So the denominators are 5, 6 and 7."
   ],
-  "why": "Tenths are the smallest parts and fourths are the biggest, so 3/10 is the smallest and 3/4 the greatest.",
+  "why": "More equal parts means each part is smaller.",
   "say": [
-   "All have 3 parts.",
-   "More equal parts means",
-   "smaller parts."
+   "A smaller denominator makes bigger parts.",
+   "The denominators are 5, 6 and 7."
   ],
-  "answer": "From smallest to greatest: 3/10, 3/8, 3/5, 3/4."
+  "answer": "5, 6 and 7. They are between 4 and 8.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3/8 < 3/? < 3/4"]}]], "write": [{"k": "eq", "rows": ["3/8 < 3/? < 3/4"]}, {"k": "eq", "rows": ["3/8 < 3/? < 3/4"]}, {"k": "eq", "rows": ["3/8 < 3/? < 3/4"]}, {"k": "eq", "rows": ["3/8 < 3/? < 3/4"]}]}
  },
  "youdo-7": {
   "goal": "We find: a digit card that could be the missing numerator.",

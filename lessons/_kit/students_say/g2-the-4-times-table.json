@@ -31,6 +31,8 @@
   "6310698a26": "× 4 is *double* × 2. | 8 × 2 = [16]. / Double [16] is [32]. / So 8 × 4 = [32].",
   "e427ac1dba": "× 4 is *double* × 2. | 12 × 2 = [24]. / Double 24 is [48]. / So 12 × 4 = [48].",
   "b786cb3d2b": "*One array* gives 4 facts. / 4 × 9 = 9 × 4. | 4 × 9 = [36]. / [36] ÷ 4 = [9]. / [36] ÷ 9 = [4].",
-  "1f3ad1012f": "Count in 4s: / *add 4* each time. | The answers are [16], [20], / [28], [36] and [44]."
+  "1f3ad1012f": "Count in 4s: / *add 4* each time. | The answers are [16], [20], / [28], [36] and [44].",
+  "b70d4216d9": "Count in 4s. / Look for numbers between 10 and 30. | The numbers are 3, / 4, 5, 6 and [7].",
+  "45dd4151f3": "Pick how many each child gets. | [28] ÷ 4 = [7]"
  }
 }

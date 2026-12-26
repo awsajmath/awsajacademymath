@@ -202,20 +202,21 @@
   "answer": "The area is 28 square m."
  },
  "youdo-7": {
-  "goal": "We find: the area of the shape.",
+  "goal": "We find: one that works.",
   "steps": [
-   "The red line splits the shape into 2 rectangles, A and B.",
-   "A is 4 rows of 9. Count in 9s: 9, 18, 27, 36. 9 × 4 = 36.",
-   "B is 3 rows of 5. Count in 5s: 5, 10, 15. 5 × 3 = 15.",
-   "So 36 + 15 = 51. The area is 51 square m."
+   "Break apart 20 into 12 and 8.",
+   "Draw A: 2 rows of 6 squares. The area is 12.",
+   "Draw B under one end of A: 4 rows of 2. The area is 8.",
+   "So A + B = 12 + 8 = 20 square units."
   ],
-  "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
+  "why": "The area of the shape is the sum of its parts.",
   "say": [
-   "Split it into A and B.",
-   "Find each area.",
-   "Add the 2 areas."
+   "The 2 parts add to 20.",
+   "A 12 + B 8",
+   "= 20 square units"
   ],
-  "answer": "The area is 51 square m."
+  "answer": "A 12 + B 8 = 20 square units. Example: A is 2 by 6. B is 4 by 2.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["fill", 196.25, 44.25, 41.25, 41.25, "y"], ["fill", 196.25, 85.5, 41.25, 41.25, "y"], ["fill", 196.25, 126.75, 41.25, 41.25, "y"], ["fill", 196.25, 168.0, 41.25, 41.25, "y"], ["fill", 196.25, 209.25, 41.25, 41.25, "y"], ["fill", 196.25, 250.5, 41.25, 41.25, "y"], ["fill", 237.5, 44.25, 41.25, 41.25, "y"], ["fill", 237.5, 85.5, 41.25, 41.25, "y"], ["fill", 237.5, 126.75, 41.25, 41.25, "y"], ["fill", 237.5, 168.0, 41.25, 41.25, "y"], ["fill", 237.5, 209.25, 41.25, 41.25, "y"], ["fill", 237.5, 250.5, 41.25, 41.25, "y"], ["fill", 278.75, 209.25, 41.25, 41.25, "y"], ["fill", 278.75, 250.5, 41.25, 41.25, "y"], ["fill", 320.0, 209.25, 41.25, 41.25, "y"], ["fill", 320.0, 250.5, 41.25, 41.25, "y"], ["fill", 361.25, 209.25, 41.25, 41.25, "y"], ["fill", 361.25, 250.5, 41.25, 41.25, "y"], ["fill", 402.5, 209.25, 41.25, 41.25, "y"], ["fill", 402.5, 250.5, 41.25, 41.25, "y"], ["path", "M196.25 44.25L278.75 44.25L278.75 209.25L443.75 209.25L443.75 291.75L196.25 291.75z", "r"], ["line", 278.75, 209.25, 278.75, 291.75, "b"], ["t", 237.5, 151.5, "A", "k", 25], ["t", 237.5, 184.50000000000003, 12, "k", 25], ["t", 361.25, 250.5, "B = 8", "k", 25]]}, {"k": "eq", "rows": ["A 12 + B 8 = 20 square units"]}]]}
  },
  "warm-3": {
   "goal": "We find: 8 × 7 = ?",

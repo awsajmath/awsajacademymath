@@ -25,6 +25,8 @@
   "11e995d58b": "Fewer: check 2 cards only, 0.5 and 0.2. Ask, which is 50 squares?",
   "d353f87c22": "Fewer: do 2 lines only. Say 1 fourth is 25 squares first.",
   "6877024136": "Fewer: step 1 only: 1 fourth of QR 1 is QR 0.25. Then step 2 as a new task.",
-  "45ad193ecb": "Fewer: find B (half way, 0.5) only. Then A."
+  "45ad193ecb": "Fewer: find B (half way, 0.5) only. Then A.",
+  "6da80cfe66": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "f317c80351": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

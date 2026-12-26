@@ -29,6 +29,8 @@
   "3370cb695a": "I find / each *duration* first. | A is [1] hour [35] minutes. / B is [1] hour [45] minutes. / Movie [B] is longer.",
   "ffe27c6c0e": "I stop at / the *o'clock*. | 7:35 to 8:00 is [25]. / 8:00 to 8:21 is [21]. / [25] + [21] = [46] minutes.",
   "da107a0285": "I *count on* / from the start time. | 5:25 to 5:50 / is [25] minutes.",
-  "51fdbcffbc": "I find *how long* / each one is. | A is [30] minutes. / B is [35] minutes. / [B] is longer."
+  "51fdbcffbc": "I find *how long* / each one is. | A is [30] minutes. / B is [35] minutes. / [B] is longer.",
+  "4cc7242c05": "Jump 1 hour. / Then jump 20 minutes. | From [3]:[00] p.m. / to [4]:[20] p.m.",
+  "10177773a7": "From 2:10 / to 2:45 is 35 minutes. | From [2]:[10] to [2]:[45]"
  }
 }

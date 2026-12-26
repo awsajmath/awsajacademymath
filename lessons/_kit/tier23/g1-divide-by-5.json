@@ -29,6 +29,8 @@
   "9c046c94e6": "Smaller: share 10 dirhams between 5 first (2 each). Then 50.",
   "56aa6e119e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "7bf52392cf": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "cbea6a7e8b": "Smaller: 15 dh in 5 dh coins first (3). Then 25 dh."
+  "cbea6a7e8b": "Smaller: 15 dh in 5 dh coins first (3). Then 25 dh.",
+  "490a4aa6ee": "Give the first number. The student finds the rest, then tries a different first number.",
+  "e297ab4e47": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

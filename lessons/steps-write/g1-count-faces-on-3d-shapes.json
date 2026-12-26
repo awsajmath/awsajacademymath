@@ -200,22 +200,23 @@
   "keep": [{"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sol", "cuboid", "this box"], {"gap": 70}], ["opt", ["Yes", "No"], {}]]}, {"k": "gk", "p": [["sol", "cube", "cube: 6 faces"]]}, {"k": "gk", "p": [["sol", "cuboid", "rectangular prism"]]}, {"k": "gk", "p": [["row", ["sol", "cuboid", null], ["tbl", [["Faces", "How many"], ["front and back", "2"], ["top and bottom", "2"], ["left and right", "2"]]]]]}, {"k": "gk", "p": [["row", ["sol", "cube", "6 faces"], ["sol", "cuboid", "6 faces"], {"gap": 70}]]}, {"k": "gk", "p": [["row", ["sol", "cube", "cube: 6"], ["sol", "cuboid", "prism: 6"], {"gap": 70}], ["opt", ["Yes", "No"], {}]]}]
  },
  "youdo-6": {
-  "goal": "We find: which shape Joud has.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "5 shapes have 10 circle faces.",
-   "Count in 2s: 2, 4, 6, 8, 10. Each shape has 2.",
-   "A cylinder has 2 circle faces.",
-   "A cone has 1. A sphere has 0.",
-   "So Joud has 5 cylinders."
+   "A has only squares. C has circles.",
+   "B has 4 triangles and 1 square: 5 faces.",
+   "D has 2 triangles and 3 rectangles: 5 faces.",
+   "E has 4 triangles: 4 faces.",
+   "So B, D and E have a triangle face."
   ],
-  "why": "5 cylinders have 2 circle faces each: 10 in all.",
+  "why": "A face is a flat side of a shape.",
   "say": [
-   "Each shape has 2 circles.",
-   "A cylinder has 2 circle faces.",
-   "Joud has 5 cylinders."
+   "Look at each face.",
+   "Find the triangles.",
+   "B: 5 faces · D:",
+   "5 faces · E: 4 faces"
   ],
-  "answer": "Joud has 5 cylinders.",
-  "keep": [2, {"k": "gk", "p": [["bar", [["", [[2, "2", "y"], [2, "2", "y"], [2, "2", "y"], [2, "2", "y"], [2, "2", "y"]]]], {"top": "10 circle faces"}]]}, {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder: 2"], ["sol", "cone", "cone"], ["sol", "sphere", "sphere"], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder: 2"], ["sol", "cone", "cone: 1"], ["sol", "sphere", "sphere: 0"], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["sol", "cylinder", "2"], ["sol", "cylinder", "4"], ["sol", "cylinder", "6"], ["sol", "cylinder", "8"], ["sol", "cylinder", "10"], {"gap": 0}], ["eq", "Joud has 5 {b:cylinders}.", 48]]}]
+  "answer": "B: 5 faces · D: 5 faces · E: 4 faces. B, D and E have triangle faces. A and C do not.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["B: ? faces · D: ? faces · E: ? faces"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["B: ? faces · D: ? faces · E: ? faces"]}], {"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["ring", 130, 4, 124, 168, "r"], ["t", 192, 214, "5", "r", 36], ["ring", 386, 4, 124, 168, "r"], ["t", 448, 214, "5", "r", 36], ["ring", 514, 4, 124, 168, "r"], ["t", 576, 214, "4", "r", 36]]}, {"k": "eq", "rows": ["B: 5 faces · D: 5 faces · E: 4 faces"]}]]}
  },
  "pre-0": {
   "goal": "We find: the cube.",
@@ -473,38 +474,21 @@
   "fill": ["C", "A", "B"]
  },
  "youdo-7": {
-  "goal": "We find: how many cubes Dawood can cover.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "1 cube has 6 faces. It needs 6 stickers.",
-   "Count in 6s to 18: 6, 12, 18.",
-   "So that is 3 groups of 6. Dawood can cover 3 cubes."
+   "A cube has 6 faces.",
+   "6 + 5 = 11. I need a shape with 5 faces.",
+   "A square-based pyramid has 5 faces.",
+   "So the shapes are a cube and a square-based pyramid."
   ],
-  "why": "Each cube takes a group of 6 stickers.",
+  "why": "6 faces and 5 faces make 11 faces.",
   "say": [
-   "6, 12, 18.",
-   "3 groups of 6.",
-   "3 cubes."
+   "Find a shape with 6 faces first.",
+   "cube + square-based pyramid",
+   "= 11 faces"
   ],
-  "answer": "Dawood can cover 3 cubes.",
-  "pic": {
-   "fp": "90hvjy",
-   "make": [
-    ["Take 18 counters for the stickers.", {"k": "gk", "p": [["cu", [[18, "r"]], {"lab": "18"}]]}],
-    ["Put 6 counters next to a cube, 1 for each face.", {"k": "gk", "p": [["row", ["sol", "cube"], ["cu", [[6, "r"]], {"per": 11}]], ["cu", [[12, "r"]]]]}],
-    ["Fill the next cube. Stop when no counters are left.", {"k": "gk", "p": [["row", ["sol", "cube"], ["cu", [[6, "r"]], {"per": 11}]], ["row", ["sol", "cube"], ["cu", [[6, "e"]], {"per": 11}]], ["cu", [[12, "r"]]]]}]
-   ],
-   "see": [
-    ["Read it two times. Teacher reads, class says it back.", [{"k": "own", "h": 150}, {"k": "story", "nums": ["18 stickers", "1 on each face"], "q": "How many cubes?"}]],
-    ["1 cube has 6 faces. It needs 6 stickers.", [{"k": "own"}, {"k": "eq", "rows": ["1 cube = 6 stickers"]}]],
-    ["Jump 6. That is 1 cube.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": 2, "jumps": [[0, 6, "1 cube"]]}]],
-    ["So keep jumping 6. Stop at 18. Count the jumps.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": 2, "jumps": [[0, 6, "1 cube"]], "ring": [18]}]]
-   ],
-   "write": [
-    [{"k": "own"}, {"k": "eq", "rows": ["1 cube = 6 stickers"]}],
-    [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": [0, 6, 12, 18], "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"]]}],
-    [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": [0, 6, 12, 18], "jumps": [[0, 6, "1 cube"], [6, 12, "2 cubes"], [12, 18, "3 cubes"]]}, {"k": "gk", "p": [["eq", "18 stickers = {b:3} cubes", 32]]}]
-   ]
-  }
+  "answer": "Cube + square-based pyramid = 11 faces · rectangular prism + triangular prism = 11 faces. One shape has 6 faces. The other has 5 faces.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["cube + ? = 11 faces"]}]], "write": [{"k": "eq", "rows": ["cube + ? = 11 faces"]}, {"k": "eq", "rows": ["cube + ? = 11 faces"]}, {"k": "eq", "rows": ["cube + square-based pyramid = 11 faces"]}, {"k": "eq", "rows": ["cube + square-based pyramid = 11 faces", "rectangular prism + triangular prism = 11 faces"]}]}
  },
  "exit-1": {
   "goal": "We decide: does a square-based pyramid have 4 faces?",

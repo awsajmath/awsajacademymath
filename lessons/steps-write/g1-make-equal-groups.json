@@ -196,21 +196,21 @@
   "answer": "The missing numbers are 8 and 10."
  },
  "youdo-6": {
-  "goal": "We find: the groups of 5, then all the dates.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Ali has 2 bags. Sara has 2 bags. 5 dates are in each.",
-   "Put the bags together: 2 + 2.",
-   "Count in 5s. Jump 1 time for each bag.",
-   "So there are 4 groups of 5 and 20 dates."
+   "Count the counters: 12.",
+   "Ring 3 counters. Ring 3 more each time.",
+   "There are 4 rings and none are left.",
+   "So there are 4 equal groups of 3."
   ],
-  "why": "Every bag has 5 dates, and 4 groups of 5 make 20.",
+  "why": "Every group has the same number, and no counters are left.",
   "say": [
-   "2 + 2 = 4 bags.",
-   "5, 10, 15, 20.",
-   "20 dates altogether."
+   "Equal groups have the same number.",
+   "Use all 12.",
+   "There are 4 equal groups of 3."
   ],
-  "answer": "There are 4 equal groups of 5. There are 20 dates altogether.",
-  "keep": [0, 2, 3, {"k": "gk", "p": [["grp", 4, 5, {"k": "ring", "lab": ["5", "10", "15", "20"], "c": ["r", "r", "b", "b"]}], ["t", "4 groups of 5 = 20 dates", "k"]]}]
+  "answer": "There are 4 equal groups of 3 · There are 2 equal groups of 6. 3 groups of 4 and 6 groups of 2 also work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["There are ? equal groups of ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["There are ? equal groups of ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["There are ? equal groups of 3."]}], {"k": "own"}, [{"k": "own", "marks": [["ring", 37.0, 16.0, 54, 168, "r"], ["ring", 99.0, 16.0, 54, 168, "r"], ["ring", 161.0, 16.0, 54, 168, "r"], ["ring", 223.0, 16.0, 54, 168, "r"], ["ring", 363.0, 16.0, 116, 168, "b"], ["ring", 487.0, 16.0, 116, 168, "b"]]}, {"k": "eq", "rows": ["There are 4 equal groups of 3.", "There are 2 equal groups of 6."]}]]}
  },
  "pre-0": {
   "goal": "We decide: are the groups equal?",
@@ -606,5 +606,22 @@
   ],
   "answer": "There are 4 equal groups of 10.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-9": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick 3 for the groups. Draw 3 circles.",
+   "Pick 5 for each group.",
+   "Draw 5 dots in every circle.",
+   "So there are 3 equal groups of 5."
+  ],
+  "why": "Equal groups all have the same number in them.",
+  "say": [
+   "First card: groups.",
+   "Second card: how many in each.",
+   "There are 3 equal groups of 5."
+  ],
+  "answer": "There are 3 equal groups of 5. There are 6 answers. 5 groups of 3 also works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["There are 3 equal groups of ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["There are 3 equal groups of ?."]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["oval", 100.66666666666669, 136.0, 132, 132, "b"], ["paint", "M124.43 174.28a14.52 14.52 0 1 0 29.04 0a14.52 14.52 0 1 0 -29.04 0z", "r"], ["paint", "M179.87 174.28a14.52 14.52 0 1 0 29.04 0a14.52 14.52 0 1 0 -29.04 0z", "r"], ["paint", "M152.15 202a14.52 14.52 0 1 0 29.04 0a14.52 14.52 0 1 0 -29.04 0z", "r"], ["paint", "M124.43 229.72a14.52 14.52 0 1 0 29.04 0a14.52 14.52 0 1 0 -29.04 0z", "r"], ["paint", "M179.87 229.72a14.52 14.52 0 1 0 29.04 0a14.52 14.52 0 1 0 -29.04 0z", "r"], ["oval", 254.0, 136.0, 132, 132, "b"], ["paint", "M277.76 174.28a14.52 14.52 0 1 0 29.04 0a14.52 14.52 0 1 0 -29.04 0z", "r"], ["paint", "M333.2 174.28a14.52 14.52 0 1 0 29.04 0a14.52 14.52 0 1 0 -29.04 0z", "r"], ["paint", "M305.48 202a14.52 14.52 0 1 0 29.04 0a14.52 14.52 0 1 0 -29.04 0z", "r"], ["paint", "M277.76 229.72a14.52 14.52 0 1 0 29.04 0a14.52 14.52 0 1 0 -29.04 0z", "r"], ["paint", "M333.2 229.72a14.52 14.52 0 1 0 29.04 0a14.52 14.52 0 1 0 -29.04 0z", "r"], ["oval", 407.3333333333333, 136.0, 132, 132, "b"], ["paint", "M431.09 174.28a14.52 14.52 0 1 0 29.04 0a14.52 14.52 0 1 0 -29.04 0z", "r"], ["paint", "M486.53 174.28a14.52 14.52 0 1 0 29.04 0a14.52 14.52 0 1 0 -29.04 0z", "r"], ["paint", "M458.81 202a14.52 14.52 0 1 0 29.04 0a14.52 14.52 0 1 0 -29.04 0z", "r"], ["paint", "M431.09 229.72a14.52 14.52 0 1 0 29.04 0a14.52 14.52 0 1 0 -29.04 0z", "r"], ["paint", "M486.53 229.72a14.52 14.52 0 1 0 29.04 0a14.52 14.52 0 1 0 -29.04 0z", "r"]]}, {"k": "eq", "rows": ["There are 3 equal groups of 5."]}]]}
  }
 }

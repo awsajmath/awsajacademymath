@@ -318,21 +318,21 @@
   "answer": "16 − 9 = 7 fewer stickers."
  },
  "youdo-6": {
-  "goal": "We find: how many fish were in the tank at first.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Read it two times. Teacher reads, class says it back.",
-   "Circle 6 and 13.",
-   "Draw a Put together bar. The whole is 13. One part is 6. The ? box is the part at first.",
-   "Take the part from the whole: 13 − 6.",
-   "So 13 − 6 = 7. There were 7 fish at first."
+   "8 birds are left. 8 is one part.",
+   "Pick how many fly away: 7.",
+   "Add the parts: 7 + 8 = 15.",
+   "So there were 15 birds: 15 − 7 = 8."
   ],
-  "why": "A part is missing. We take the part we know from the whole. Check: 6 + 7 = 13.",
+  "why": "The birds that fly away and the birds that are left make the whole.",
   "say": [
-   "A part is missing.",
-   "13 − 6 = 7.",
-   "There were 7 fish at first."
+   "8 is a part.",
+   "The first number is the whole.",
+   "15 − 7 = 8 birds"
   ],
-  "answer": "? + 6 = 13, so ? = 7. There were 7 fish at first."
+  "answer": "15 − 7 = 8 birds · 12 − 4 = 8 birds. Check: 8 and the birds that fly away make the whole.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? − ? = 8 birds"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? − ? = 8 birds"]}], [{"k": "own"}, {"k": "eq", "rows": ["? − 7 = 8 birds"]}], {"k": "own"}, [{"k": "own", "marks": [["t", 154, 42, "15", "r", 40], ["t", 80, 118, "7", "r", 40], ["t", 486, 42, "12", "b", 40], ["t", 412, 118, "4", "b", 40]]}, {"k": "eq", "rows": ["15 − 7 = 8 birds", "12 − 4 = 8 birds"]}]]}
  },
  "warm-1": {
   "goal": "We find: how many dots.",
@@ -457,5 +457,22 @@
   "answer": "9 + 4 = 13 shells.",
   "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "Noor", "parts": [[9, "9", "r"]]}, {"lab": "Khalid", "parts": [[9, "9", "r"], [4, "4", "b"]], "under": [[0, 1, "13"]]}]}, {"k": "eq", "rows": ["9 + 4 = 13"]}]],
   "seePics": [{"k": "gk", "p": ["t", "Find how many shells Khalid has.", "k", 26]}, {"k": "story", "nums": ["9", "4"], "q": "Find how many shells Khalid has."}, {"k": "bar", "rows": [{"lab": "Noor", "parts": [[9, "9", "r"]]}, {"lab": "Khalid", "parts": [[9, "9", "r"], [4, "4", "b"]], "under": [[0, 1, "?"]]}]}, [{"k": "bar", "rows": [{"lab": "Noor", "parts": [[9, "9", "r"]]}, {"lab": "Khalid", "parts": [[9, "9", "r"], [4, "4", "b"]], "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["9 + 4 = ?"]}], {"k": "line", "lo": 8, "hi": 14, "step": 1, "lab": 1, "jumps": [[9, 10, "1"], [10, 11, "2"], [11, 12, "3"], [12, 13, "4"]], "ask": [13], "ring": [9]}, [{"k": "bar", "rows": [{"lab": "Noor", "parts": [[9, "9", "r"]]}, {"lab": "Khalid", "parts": [[9, "9", "r"], [4, "4", "b"]], "under": [[0, 1, "?"]]}]}, {"k": "eq", "rows": ["9 + 4 = ?"]}]]
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick a number for Mona: 7.",
+   "Omar has 6 more: 7 + 6 = 13.",
+   "Check: 13 − 7 = 6.",
+   "So Mona has 7 and Omar has 13."
+  ],
+  "why": "The difference stays 6 when both numbers go up by the same amount.",
+  "say": [
+   "Pick a number for Mona.",
+   "Omar has 6 more.",
+   "Mona 4 · Omar 10"
+  ],
+  "answer": "Mona 4 · Omar 10 · Mona 7 · Omar 13 · Mona 9 · Omar 15. Check: Omar minus Mona is 6.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Mona ? · Omar ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Mona ? · Omar ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["Mona ? · Omar ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["Mona ? · Omar ?"]}], [{"k": "own", "marks": [["t", 239.0, 39, "7", "r", 40], ["t", 341.0, 218, "13", "r", 40]]}, {"k": "eq", "rows": ["Mona 4 · Omar 10", "Mona 7 · Omar 13", "Mona 9 · Omar 15"]}]]}
  }
 }

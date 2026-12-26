@@ -165,21 +165,20 @@
   "answer": "300 seconds = 5 minutes."
  },
  "youdo-6": {
-  "goal": "We find: the time the class ends.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Start at 9:45.",
-   "Jump on 15 minutes to 10:00.",
-   "Jump on 35 more minutes. Where do you land?",
-   "So the class ends at 10:35."
+   "1 minute = 60 seconds.",
+   "3 minutes = 180 seconds.",
+   "4 minutes = 240 seconds.",
+   "So 190, 200 and 225 seconds work."
   ],
-  "why": "From 9:45 to 10:35 is 50 minutes.",
+  "why": "The number must be between 180 and 240.",
   "say": [
-   "Start at 9:45.",
-   "Jump to the o’clock first.",
-   "It ends at 10:35."
+   "1 minute is 60 seconds.",
+   "190 seconds"
   ],
-  "answer": "The class ends at 10:35.",
-  "keep": [{"k": "open", "stops": ["9:45", "", "?"], "at": [0.0, 30.0, 100.0]}, {"k": "open", "stops": ["9:45", "10:00", "?"], "at": [0.0, 30.0, 100.0], "jumps": [[0, 1, "+15 min"]]}, {"k": "open", "stops": ["9:45", "10:00", "?"], "at": [0.0, 30.0, 100.0], "jumps": [[0, 1, "+15 min"], [1, 2, "+35 min"]]}, {"k": "open", "stops": ["9:45", "10:00", "10:35"], "at": [0.0, 30.0, 100.0], "jumps": [[0, 1, "+15 min"], [1, 2, "+35 min"]]}]
+  "answer": "190 seconds · 200 seconds · 225 seconds. Any number from 181 to 239 works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? seconds"]}]], "write": [{"k": "eq", "rows": ["? seconds"]}, {"k": "eq", "rows": ["? seconds"]}, {"k": "eq", "rows": ["? seconds"]}, {"k": "eq", "rows": ["190 seconds", "200 seconds", "225 seconds"]}]}
  },
  "exit-0": {
   "goal": "We find: 4 minutes in seconds.",
@@ -438,5 +437,22 @@
   "answer": "False. 1 hour = 60 minutes.",
   "ask": "Hamad says: “1 hour = 100 minutes.” Circle True or False. {True|*False}",
   "pic": {"fp": "uqzexi", "first": true, "make": [["Take a clock. Put the long hand on 12.", {"k": "gk", "p": [["clk", 3, 0, {"r": 120}]]}], ["Turn the long hand once round, back to 12. This is 1 hour.", {"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}]], "see": [["Look at a clock. The long hand counts the minutes. It starts at 12.", {"k": "gk", "p": [["clk", 3, 0, {"r": 120}]]}], ["Count in 5s from 12: 5, 10, 15 ... Go all the way round.", {"k": "gk", "p": [["clk", 3, 15, {"r": 120, "a": [0, 15]}]]}], ["The long hand is back at 12. 1 hour is over. How many minutes did you count?", [{"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}, {"k": "eq", "rows": ["1 hour = ? minutes"]}]], ["So compare your number with 100. Circle True or False.", [{"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}, {"k": "eq", "rows": ["Hamad: 1 hour = 100 minutes"], "size": 30}]]], "write": [{"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}, [{"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}, {"k": "eq", "rows": ["12 × 5 = 60 minutes"]}], [{"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}, {"k": "eq", "rows": ["60 is not 100"]}], [{"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}, {"k": "eq", "rows": ["1 hour = 60 minutes"]}]]}
+ },
+ "youdo-10": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "1 day = 24 hours, so 2 days = 48 hours.",
+   "1 hour = 60 minutes, so 3 hours = 180 minutes.",
+   "1 minute = 60 seconds, so 5 minutes = 300 seconds.",
+   "So all 3 lines are equal times."
+  ],
+  "why": "The smaller unit needs a bigger number.",
+  "say": [
+   "1 day is 24 hours.",
+   "1 hour is 60 minutes.",
+   "2 days = 48 hours"
+  ],
+  "answer": "2 days = 48 hours · 3 hours = 180 minutes · 5 minutes = 300 seconds. Check: days × 24, hours × 60, minutes × 60.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 days = 48 hours"]}]], "write": [{"k": "eq", "rows": ["2 days = 48 hours"]}, {"k": "eq", "rows": ["2 days = 48 hours"]}, {"k": "eq", "rows": ["2 days = 48 hours"]}, {"k": "eq", "rows": ["2 days = 48 hours", "3 hours = 180 minutes", "5 minutes = 300 seconds"]}]}
  }
 }

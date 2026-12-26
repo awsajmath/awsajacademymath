@@ -27,6 +27,8 @@
   "1e4a180878": "Doubles it is 2n. / Adds 3 is + 3. / I *undo* the + 3 first. | [2n + 3] = 15. / 2n = [12]. / n = [6].",
   "be4dee3b85": "Ahmed is y. / Badr is y + 3. / I *undo* the + 3 first. | 2y + 3 = 25. / 2y = [22]. y = [11]. / Badr is [14].",
   "16a1bce104": "The *equal sign* works / both ways. / I undo the + 2 first. | 26 − 2 = [24]. / 4b = [24]. b = [6]. / 4 × [6] + 2 = 26.",
-  "e76ad5b7f2": "I take 4 away / from *both sides*. / Then I share into 2 boxes. | 16 − 4 = 12. / 2y = [12]. / y = [6]."
+  "e76ad5b7f2": "I take 4 away / from *both sides*. / Then I share into 2 boxes. | 16 − 4 = 12. / 2y = [12]. / y = [6].",
+  "73fd61f2a8": "Choose x first. / Then find the missing number. | 3x + [2] = 20, / so x = [6]",
+  "4e8f660bc7": "Do the × first. / Then add or subtract to get 17. | [3]n + [2] = 17"
  }
 }

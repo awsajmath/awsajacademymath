@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Pick the 2 greatest cards first, then add them.",
-   "ask": "Which 2 cards make the greatest total?",
+   "say": "Line up the decimal points. Only one number has hundredths.",
+   "ask": "Which number gives the 5 hundredths?",
    "look_for": {
-    "right": "11.46 + 4.19 = 15.65",
-    "mistake": "Writes 15.55: forgets to exchange 15 hundredths for 1 tenth and 5 hundredths."
+    "right": "4.3 + 2.45 = 6.75 · 1.6 + 5.15 = 6.75. The second number must have 5 hundredths.",
+    "mistake": "Lines up the last digits, not the points."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 5.85 · 2: 6.85 · 3: 2.321 · 4: 11.46 + 4.19 = 15.65",
+    "right": "1: 5.85 · 2: 6.85 · 3: 2.321 · 4: 4.3 + 2.45 = 6.75 · 1.6 + 5.15 = 6.75. The second number must have 5 hundredths.",
     "mistake": "Lines up the last digits on the right, not the decimal points."
    }
   },
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Work one place at a time, then check by adding.",
-   "ask": "What are the 2 missing digits?",
+   "say": "The ones add to 7.",
+   "ask": "Which 2 cards add to 7?",
    "look_for": {
-    "right": "24.3 + 15.37 = 39.67 (2 and 5)",
-    "mistake": "Mixes up the tens and the ones: puts 5 in the first box."
+    "right": "3.1 + 4.25 = 7.35 · 2.4 + 5.13 = 7.53. The ones must be 3 and 4, or 2 and 5.",
+    "mistake": "Forgets the placeholder 0 when adding."
    }
   }
  ]

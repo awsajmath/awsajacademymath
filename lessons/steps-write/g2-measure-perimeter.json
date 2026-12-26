@@ -411,5 +411,21 @@
    ]
   },
   "note": "3 cm by 3 cm (a square) is also correct. Any way of turning the rectangles is correct."
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "The 2 long sides are 6 + 6 = 12.",
+   "Try a width of 2: 2 + 2 = 4.",
+   "12 + 4 = 16. 16 is between 15 and 21.",
+   "So the width can be 2 cm."
+  ],
+  "why": "Perimeter is all 4 sides added.",
+  "say": [
+   "Add all 4 sides.",
+   "width 2 cm, perimeter 16 cm"
+  ],
+  "answer": "Width 2 cm, perimeter 16 cm · width 3 cm, perimeter 18 cm · width 4 cm, perimeter 20 cm. These are the only 3 whole numbers.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["width 2 cm, perimeter ? cm"]}]], "write": [{"k": "eq", "rows": ["width 2 cm, perimeter ? cm"]}, {"k": "eq", "rows": ["width 2 cm, perimeter ? cm"]}, {"k": "eq", "rows": ["width 2 cm, perimeter 16 cm"]}, {"k": "eq", "rows": ["width 2 cm, perimeter 16 cm", "width 3 cm, perimeter 18 cm", "width 4 cm, perimeter 20 cm"]}]}
  }
 }

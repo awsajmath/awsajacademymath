@@ -187,23 +187,21 @@
   "keep": [{"k": "col", "op": "+", "rows": ["25", "13"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["25", "13"], "ans": "?8", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["25", "13"], "ans": "?8", "heads": true, "hi": [1]}, {"k": "col", "op": "+", "rows": ["25", "13"], "ans": "38", "heads": true}]
  },
  "youdo-6": {
-  "goal": "We find: 20 dh + 15 dh, then what is left of 50 dh.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Draw a bar model. The whole is 50 dh, Huda's money.",
-   "The parts are the money spent and what is left.",
-   "Add the money spent: 20 dh + 15 dh = 35 dh.",
-   "Jump from 35 dh to 40 dh: 5 dh.",
-   "Jump from 40 dh to 50 dh: 10 dh.",
-   "So 5 dh + 10 dh = 15 dh. Huda has 15 dh left."
+   "Pick Omar's money: 20 dh.",
+   "Sara has 5 dh more.",
+   "20 + 5 = 25.",
+   "So Sara has 25 dh and Omar has 20 dh."
   ],
-  "why": "First we find the money spent. Then we count up to the money at the start.",
+  "why": "5 more means add 5.",
   "say": [
-   "Add the prices first.",
-   "Count up to 50 dh.",
-   "15 dh is left."
+   "Pick Omar's money.",
+   "Then add 5 dh.",
+   "Sara 25 dh · Omar 20 dh"
   ],
-  "answer": "35 dh spent; 15 dh left",
-  "keep": [{"k": "bar", "rows": [{"top": "50 dh", "parts": [[20, "20 dh", "r"], [15, "15 dh", "b"], [15, "?", "y", "d"]]}]}, {"k": "bar", "rows": [{"top": "50 dh", "parts": [[20, "20 dh", "r"], [15, "15 dh", "b"], [15, "?", "y", "d"]]}]}, {"k": "bar", "rows": [{"top": "50 dh", "parts": [[20, "20 dh", "r"], [15, "15 dh", "b"], [15, "?", "y", "d"]], "under": [[0, 1, "35 dh"]]}]}, {"k": "open", "stops": ["35 dh", "40 dh", "50 dh"], "jumps": [[0, 1, "5 dh"]]}, {"k": "open", "stops": ["35 dh", "40 dh", "50 dh"], "jumps": [[0, 1, "5 dh"], [1, 2, "10 dh"]]}, {"k": "open", "stops": ["35 dh", "40 dh", "50 dh"], "jumps": [[0, 1, "5 dh"], [1, 2, "10 dh"], [0, 2, "15 dh", "b"]]}]
+  "answer": "Sara 25 dh · Omar 20 dh · Sara 40 dh · Omar 35 dh. Check: Sara's money − Omar's money = 5 dh.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Sara ? dh · Omar 20 dh"]}]], "write": [{"k": "eq", "rows": ["Sara ? dh · Omar 20 dh"]}, {"k": "eq", "rows": ["Sara ? dh · Omar 20 dh"]}, {"k": "eq", "rows": ["Sara 25 dh · Omar 20 dh"]}, {"k": "eq", "rows": ["Sara 25 dh · Omar 20 dh", "Sara 40 dh · Omar 35 dh"]}]}
  },
  "ido-0": {
   "goal": "We find: QR 5 + QR 2 = ?",

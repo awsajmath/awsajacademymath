@@ -318,36 +318,39 @@
   "answer": "56 dogs"
  },
  "youdo-6": {
-  "goal": "We find: the cups of milk for 8 cups of flour.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Ratio table: cups of flour and cups of milk down the left. First column: 2 and 3.",
-   "8 cups of flour in the next column: 2 × 4 = 8. The arrow is × 4.",
-   "Do the same to the other row: × 4.",
-   "So there are 3 × 4 = 12 cups of milk."
+   "Choose 6 groups.",
+   "12 ÷ 6 = 2 red in each group.",
+   "18 ÷ 6 = 3 blue in each group.",
+   "So for every 2 red, there are 3 blue."
   ],
-  "why": "Each group keeps the same ratio. Both rows change in the same way.",
+  "why": "Each group has the same red and the same blue.",
   "say": [
-   "Flour first, then milk.",
-   "2 to 8 is × 4.",
-   "12 cups of milk."
+   "Divide both numbers",
+   "by the number of groups.",
+   "For every 2 red,",
+   "there are 3 blue."
   ],
-  "answer": "12 cups of milk"
+  "answer": "For every 2 red, there are 3 blue · For every 4 red, there are 6 blue · For every 6 red, there are 9 blue. These are 6 groups, 3 groups and 2 groups.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["For every ? red, there are ? blue."]}]], "write": [{"k": "eq", "rows": ["For every ? red, there are ? blue."]}, {"k": "eq", "rows": ["For every 2 red, there are ? blue."]}, {"k": "eq", "rows": ["For every 2 red, there are 3 blue."]}, {"k": "eq", "rows": ["For every 2 red, there are 3 blue.", "For every 4 red, there are 6 blue.", "For every 6 red, there are 9 blue."]}]}
  },
  "youdo-7": {
-  "goal": "We find: the boys for 12 girls.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Ratio table: boys and girls down the left. First column: 2 and 3.",
-   "12 girls in the next column: 3 × 4 = 12. The arrow is × 4.",
-   "Do the same to the other row: × 4.",
-   "So there are 2 × 4 = 8 boys."
+   "Multiply both numbers by 3.",
+   "2 × 3 = 6 boys and 3 × 3 = 9 girls.",
+   "6 + 9 = 15 children. 15 is between 10 and 35.",
+   "So there could be 6 boys and 9 girls."
   ],
-  "why": "Each group keeps the same ratio. Both rows change in the same way.",
+  "why": "Both rows of the table × the same number.",
   "say": [
-   "For every 2 boys, 3 girls.",
-   "3 to 12 is × 4.",
-   "8 boys."
+   "Multiply both numbers.",
+   "Then add to find the class.",
+   "6 boys and 9 girls"
   ],
-  "answer": "8 boys"
+  "answer": "6 boys and 9 girls · 8 boys and 12 girls · 10 boys and 15 girls. 12 boys and 18 girls works too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? boys and ? girls"]}]], "write": [{"k": "eq", "rows": ["? boys and ? girls"]}, {"k": "eq", "rows": ["6 boys and 9 girls"]}, {"k": "eq", "rows": ["6 boys and 9 girls"]}, {"k": "eq", "rows": ["6 boys and 9 girls", "8 boys and 12 girls", "10 boys and 15 girls"]}]}
  },
  "warm-3": {
   "goal": "We find: the next number after 5, 10, 15.",

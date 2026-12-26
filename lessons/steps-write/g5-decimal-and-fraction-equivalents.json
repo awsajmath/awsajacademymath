@@ -492,5 +492,38 @@
    "5,608 − 2,749 = 2,859."
   ],
   "answer": "5,608 − 2,749 = 2,859."
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Try 11 twentieths.",
+   "20 × 5 = 100 and 11 × 5 = 55.",
+   "55 hundredths is 0.55.",
+   "So 0.55 is between 0.5 and 0.7. 11 twentieths works."
+  ],
+  "why": "Hundredths are easy to write as a decimal.",
+  "say": [
+   "Make the denominator 100.",
+   "Then write the decimal.",
+   "11/20 = 0.55"
+  ],
+  "answer": "11/20 = 0.55 · 13/20 = 0.65 · 16/25 = 0.64. 20ths: 11, 12, 13. 25ths: 13, 14, 15, 16, 17.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["11/? = ?"]}]], "write": [{"k": "eq", "rows": ["11/? = ?"]}, {"k": "eq", "rows": ["11/20 = ?"]}, {"k": "eq", "rows": ["11/20 = 0.55"]}, {"k": "eq", "rows": ["11/20 = 0.55", "13/20 = 0.65", "16/25 = 0.64"]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "0.6 is 6 tenths.",
+   "Divide the top and the bottom by 2: 3 fifths.",
+   "Multiply the top and the bottom of 6 tenths by 10: 60 hundredths.",
+   "So 6 tenths, 3 fifths and 60 hundredths are all 0.6."
+  ],
+  "why": "Equal fractions have the same decimal.",
+  "say": [
+   "0.6 is 6 tenths.",
+   "6/10 = 0.6"
+  ],
+  "answer": "6/10 = 0.6 · 3/5 = 0.6 · 60/100 = 0.6. Also 12 twentieths, 15 twenty-fifths and 30 fiftieths.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6/? = 0.6"]}]], "write": [{"k": "eq", "rows": ["6/? = 0.6"]}, {"k": "eq", "rows": ["6/? = 0.6"]}, {"k": "eq", "rows": ["6/10 = 0.6"]}, {"k": "eq", "rows": ["6/10 = 0.6", "3/5 = 0.6", "60/100 = 0.6"]}]}
  }
 }

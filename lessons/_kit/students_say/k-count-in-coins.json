@@ -23,6 +23,8 @@
   "683b18f570": "The *value* is 10, / so I count in 10s. | 10, 20, 30, [40]. / The total is [40] dirhams.",
   "6ed64250ba": "The *value* is 10, / so I count in 10s. | 10, 20, 30, 40, [50]. / The total is [50] dirhams.",
   "8b7152eba2": "I count in 10s / and *stop* at 30. | 10, 20, 30. / I need [3] coins.",
-  "d5de8a0667": "The *value* is 10, / so I count in 10s. | 10, 20, 30, [40]. / The total is [40] dirhams."
+  "d5de8a0667": "The *value* is 10, / so I count in 10s. | 10, 20, 30, [40]. / The total is [40] dirhams.",
+  "5bd245e271": "Pick 1 dh, / 5 dh or 10 dh. / Count to 10. | [2] coins of [5] dh",
+  "d3b3391906": "Draw 4 *coins*, all the same. / Count the money. | 4 coins of [5] dh. / [20] dirhams."
  }
 }

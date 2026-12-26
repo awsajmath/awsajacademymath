@@ -50,23 +50,21 @@
   "seePics": [{"k": "gk", "p": ["t", "Find how many books the school has now.", "k", 26]}, {"k": "story", "nums": ["1,550", "1,302"], "q": "Find how many books the school has now."}, {"k": "bar", "rows": [{"parts": [[1550, "1,550", "r"], [1302, "1,302", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[1550, "1,550", "r"], [1302, "1,302", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["1,550 + 1,302 = ?"]}], {"k": "col", "op": "+", "rows": ["1,550", "1,302"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[1550, "1,550", "r"], [1302, "1,302", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["1,550 + 1,302 = ?"]}]]
  },
  "youdo-6": {
-  "goal": "We find: how many points Yusuf scores, then how many points they score altogether.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Read the story two times.",
-   "Circle 1,323 and 230.",
-   "Draw a Compare bar. Mariam’s bar is 1,323. Yusuf’s bar is the same and 230 more. Both bars together are the ? box.",
-   "Step 1: Yusuf scores 230 more than Mariam: 1,323 + 230 = 1,553.",
-   "Step 2: add Mariam’s 1,323 and 1,553.",
-   "So 1,323 + 1,553 = 2,876. Yusuf scores 1,553 points. Altogether they score 2,876 points."
+   "Thousands: 4 = 2 + 2. Hundreds: 7 = 3 + 4.",
+   "Tens: 5 = 1 + 4. Ones: 8 = 4 + 4.",
+   "The 2 numbers are 2,314 and 2,444.",
+   "So 2,314 m + 2,444 m = 4,758 m."
   ],
-  "why": "Step 1 finds the second bar. Both bars together make the whole.",
+  "why": "Each column adds on its own when there is no exchange.",
   "say": [
-   "Step 1: 1,323 + 230 = 1,553.",
-   "Step 2: 1,323 + 1,553 = 2,876."
+   "Break apart each digit of 4,758.",
+   "2,314 m + 2,444 m",
+   "= 4,758 m"
   ],
-  "answer": "Yusuf: 1,553 points. Altogether: 2,876 points.",
-  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Mariam", [[1323, "1,323", "r"]]], ["Yusuf", [[1553, "1,553", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,323 + 230 = 1,553"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[1323, "1,323", "r"]]], ["Yusuf", [[1553, "1,553", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,323 + 1,553 = ?"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[1323, "1,323", "r"]]], ["Yusuf", [[1553, "1,553", "b"]]]], {"right": "2,876"}]]}, {"k": "eq", "rows": ["1,323 + 1,553 = 2,876"]}]],
-  "seePics": [{"k": "gk", "p": ["t", "Find how many points Yusuf scores, then how many points they score altogether.", "k", 26]}, {"k": "story", "nums": ["1,323", "230"], "q": "Find how many points Yusuf scores, then how many points they score altogether."}, {"k": "gk", "p": [["bar", [["Mariam", [[1323, "1,323", "r"]]], ["Yusuf", [[1323, "1,323", "r"], [230, "230", "b"]]]], {"right": "?"}]]}, {"k": "col", "op": "+", "rows": ["1,323", "230"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Mariam", [[1323, "1,323", "r"]]], ["Yusuf", [[1323, "1,323", "r"], [230, "230", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,323 + 230 = ?"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[1323, "1,323", "r"]]], ["Yusuf", [[1553, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,323 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[1323, "1,323", "r"]]], ["Yusuf", [[1323, "1,323", "r"], [230, "230", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,323 + 230 = ?", "1,323 + _ = ?"]}]]
+  "answer": "2,314 m + 2,444 m = 4,758 m · 1,250 m + 3,508 m = 4,758 m. Check: the digits in each column add to 4, 7, 5, 8.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? m + ? m = 4,758 m"]}]], "write": [{"k": "eq", "rows": ["? m + ? m = 4,758 m"]}, {"k": "eq", "rows": ["? m + ? m = 4,758 m"]}, {"k": "eq", "rows": ["2,314 m + 2,444 m = 4,758 m"]}, {"k": "eq", "rows": ["2,314 m + 2,444 m = 4,758 m", "1,250 m + 3,508 m = 4,758 m"]}]}
  },
  "ido-2": {
   "goal": "We find: how far Omar runs in total.",
@@ -445,35 +443,20 @@
   "fill": ["4", "2"]
  },
  "youdo-7": {
-  "goal": "We find: the 2 missing digits.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Ones: 7 + ? = 8. Think 8 − 7.",
-   "Hundreds: ? + 8 = 9. Think 9 − 8.",
-   "So 8 − 7 = 1 and 9 − 8 = 1. Write 1 in the ones and 1 in the hundreds: 5,107 + 3,801 = 8,908."
+   "6 fits in the hundreds: 3 + 6 = 9.",
+   "3 fits in the thousands: 5 + 3 = 8.",
+   "2 tens and 4 ones fit too.",
+   "So 5,342 + 3,624 = 8,966."
   ],
-  "why": "The total of a column take away the digit we know gives the missing digit.",
+  "why": "9 or less in a column needs no exchange.",
   "say": [
-   "Look at one column.",
-   "Total take away the part.",
-   "That is the missing digit."
+   "Each column must make 9 or less.",
+   "5,342 + 3,624 = 8,966"
   ],
-  "answer": "The missing digits are 1 (hundreds) and 1 (ones): 5,107 + 3,801 = 8,908.",
-  "pic": {
-   "fp": "39wv4m",
-   "make": [
-    ["Ones: put down 7 counters. The total has 8 ones.", {"k": "gk", "p": [["pvc", [1], [7]], ["eq", "7 + [?] = 8"]]}],
-    ["Add counters until you have 8. Count how many you add.", {"k": "gk", "p": [["row", ["col", ["t", "7 ones"], ["pvc", [1], [7]]], ["col", ["t", "add"], ["t", "?", "r", 60]], ["col", ["t", "8 ones"], ["pvc", [1], [8]]]]]}],
-    ["Hundreds: put down 8 counters of 100. How many more make 9?", {"k": "gk", "p": [["pvc", [100], [8]], ["eq", "[?] + 8 = 9"]]}]
-   ],
-   "see": [
-    ["Look at the ones. 7 and a number make 8.", {"k": "own", "marks": [["path", "M183 33H229V179H183Z", "b"]]}],
-    ["Draw a bar for the ones. The total is 8. One part is 7.", [{"k": "own", "h": 170, "marks": [["path", "M183 33H229V179H183Z", "b"]]}, {"k": "bar", "rows": [{"lab": "Ones", "top": "8", "parts": [[7, "7", "o"], [1, "?", "y"]]}]}]],
-    ["Look at the hundreds. A number and 8 make 9.", {"k": "own", "marks": [["path", "M83 33H129V179H83Z", "b"]]}],
-    ["Draw a bar for the hundreds. The total is 9. One part is 8.", [{"k": "own", "h": 170, "marks": [["path", "M83 33H129V179H83Z", "b"]]}, {"k": "bar", "rows": [{"lab": "Hundreds", "top": "9", "parts": [[1, "?", "y"], [8, "8", "o"]]}]}]],
-    ["So find the 2 missing parts. Write one digit in each empty box.", {"k": "own", "marks": [["t", 106, 56, "?", "r", 34], ["t", 206, 106, "?", "r", 34]]}]
-   ]
-  },
-  "fill": ["1", "1"]
+  "answer": "5,342 + 3,624 = 8,966 · 5,342 + 4,236 = 9,578. 6 cannot go in the thousands or the tens.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["5,342 + ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["5,342 + ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["5,342 + ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["5,342 + ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["5,342 + 3,624 = 8,966", "5,342 + 4,236 = 9,578"]}]]}
  },
  "youdo-8": {
   "goal": "We find: the 2 missing digits.",

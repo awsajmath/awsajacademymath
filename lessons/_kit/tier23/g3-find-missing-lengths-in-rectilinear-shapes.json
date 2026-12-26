@@ -27,6 +27,8 @@
   "d5cb44d12d": "Choice of 2: show only b) 14 − 6 and 14 + 6. Ask, is the step a part or the whole?",
   "827227b087": "Prerequisite first: a bar model, whole 13, part 9. Ask, can a part be 22?",
   "9f960fa9c6": "Smaller: 8 − 6 first (count on 7, 8). Then 11 − 6.",
-  "75eaa8e780": "Give the first step: the whole 10 and the part 6 are labeled. Student subtracts."
+  "75eaa8e780": "Give the first step: the whole 10 and the part 6 are labeled. Student subtracts.",
+  "6dbfb63719": "Give the first number. The student finds the rest, then tries a different first number.",
+  "344ff25d8f": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

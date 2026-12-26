@@ -27,6 +27,8 @@
   "a956f6d5a8": "Same units first. / 1 L is *1,000 mL*. | [1,000] is the greatest. / [1 L] is the greatest.",
   "c28e622511": "Same units first. / 1 L is *1,000 mL*. | 2 L = 2,000 mL: [true]. / 4 L is [4,000] mL. / 4 L < 400 mL: [false].",
   "9c702c6423": "The water is *halfway* / between 200 and 300. | The pitcher has [250] mL.",
-  "14a53f04b7": "*Half* a liter / is [500] mL. | 500 mL is more / than 300 mL. / Half a liter [>] 300 mL."
+  "14a53f04b7": "*Half* a liter / is [500] mL. | 500 mL is more / than 300 mL. / Half a liter [>] 300 mL.",
+  "7da4b7de91": "Half a liter is 500 mL. / 1 L is 1,000 mL. | The answers are 600, / 700, 800 and [900].",
+  "20003fc4ba": "Half a liter / is at the 500 mL mark. | A: [800] mL > B: [600] mL"
  }
 }

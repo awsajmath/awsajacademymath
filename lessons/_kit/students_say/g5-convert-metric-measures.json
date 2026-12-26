@@ -27,6 +27,8 @@
   "06729add12": "Big to small: *multiply*. / Small to big: *divide*. | 4 km = [4,000] m. / 900 cm = [9] m.",
   "4d3a647d3d": "L to mL is *big to small*: / multiply by 1,000. | 4 L = [4,000] mL. / Yousef is [not right].",
   "72d0ce078e": "*Kilo* means 1,000. / 1 kg = [1,000] g. / 1 L = [1,000] mL. | 1 m = [100] cm. / 1 cm = [10] mm.",
-  "78dbd13cc5": "Big unit to small unit: / I *multiply* by 100. | 4.2 m = [420] cm. / 420 cm is *greater* than 45 cm. / [4.2 m] is greater."
+  "78dbd13cc5": "Big unit to small unit: / I *multiply* by 100. | 4.2 m = [420] cm. / 420 cm is *greater* than 45 cm. / [4.2 m] is greater.",
+  "a24ae4a88c": "The first unit is 1,000 times bigger. | 3 [km] = 3,000 [m]",
+  "af87cb6c10": "1 m is 100 cm. / Multiply by 100. | [1].[4][6] m = [146] cm"
  }
 }

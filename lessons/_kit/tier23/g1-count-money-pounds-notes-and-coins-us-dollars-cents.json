@@ -25,6 +25,8 @@
   "347e4f6be1": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "acd307d035": "Smaller: 2 notes of QR 10 and 3 of QR 5 first (QR 35). Then add QR 50.",
   "13aa36f548": "Fewer: count set A only (QR 12). Then set B. Ask, which is greater?",
-  "a74b48dd9b": "Smaller: 2 notes of QR 10 first: 10, 20. Then 3 notes."
+  "a74b48dd9b": "Smaller: 2 notes of QR 10 first: 10, 20. Then 3 notes.",
+  "827681e46a": "Give the first number. The student finds the rest, then tries a different first number.",
+  "a1c0da14e9": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

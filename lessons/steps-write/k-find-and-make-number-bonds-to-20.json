@@ -347,23 +347,21 @@
   "answer": "b) 11 + 9 makes 20."
  },
  "youdo-6": {
-  "goal": "We decide: which make 20? Circle all.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Check 10 + 10: 2 tens make 20. Yes.",
-   "Check 13 + 6: 3 + 6 = 9, so 19. No.",
-   "Check 18 + 2: 8 + 2 = 10, so 20. Yes.",
-   "Check 15 + 5: 5 + 5 = 10, so 20. Yes.",
-   "So circle 10 + 10, 18 + 2 and 15 + 5."
+   "Pick card 16.",
+   "6 + 4 = 10, so 16 + 4 = 20.",
+   "Use cards 16 and 4.",
+   "So 16 + 4 = 20."
   ],
-  "why": "10 + 10, 18 + 2 and 15 + 5 fill 2 tens. 13 + 6 is 19.",
+  "why": "Bonds to 10 help us make 20.",
   "say": [
-   "10 + 10 makes 20.",
-   "18 + 2 makes 20.",
-   "15 + 5 makes 20.",
-   "13 + 6 is 19."
+   "Pick a big number.",
+   "Find the card that makes 20.",
+   "16 + 4 = 20"
   ],
-  "answer": "10 + 10, 18 + 2 and 15 + 5 make 20.",
-  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["row", ["eq", "10 + 10 = {b:20}", 32], ["eq", "13 + 6 = 19", 32], {"gap": 50}], ["row", ["eq", "18 + 2 = {b:20}", 32], ["eq", "15 + 5 = {b:20}", 32], {"gap": 50}], ["opt", ["10 + 10", "13 + 6", "18 + 2", "15 + 5"], {"per": 4}]]}]
+  "answer": "16 + 4 = 20 · 18 + 2 = 20 · 13 + 7 = 20. These are all the pairs. Turned around is right too.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["16 + ? = 20"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["16 + ? = 20"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["16 + 4 = 20", "18 + 2 = 20", "13 + 7 = 20"]}]]}
  },
  "youdo-7": {
   "goal": "We find: 20 = 19 + ? and 20 = 3 + ?",
@@ -445,5 +443,21 @@
   ],
   "answer": "11 and 9 make 20.",
   "ask": "The picture shows 11. How many more make 20? Use 12 + 8 = 20 to help. // 12 + 8 = 20 // 11 and [9] make 20."
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "20 is 10 and 10 more.",
+   "The missing digits must make 10.",
+   "4 + 6 = 10.",
+   "So 14 + 6 = 20."
+  ],
+  "why": "If 4 + 6 = 10, then 14 + 6 = 20.",
+  "say": [
+   "Use a bond to 10.",
+   "14 + 6 = 20"
+  ],
+  "answer": "14 + 6 = 20 · 11 + 9 = 20 · 17 + 3 = 20. Check: the 2 missing digits make 10.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1? + ? = 20"]}]], "write": [{"k": "eq", "rows": ["1? + ? = 20"]}, {"k": "eq", "rows": ["1? + ? = 20"]}, {"k": "eq", "rows": ["14 + 6 = 20"]}, {"k": "eq", "rows": ["14 + 6 = 20", "11 + 9 = 20", "17 + 3 = 20"]}]}
  }
 }

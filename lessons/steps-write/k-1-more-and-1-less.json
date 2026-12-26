@@ -460,5 +460,23 @@
   "fill": [
    "11"
   ]
+ },
+ "youdo-11": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick 13 on the track.",
+   "Go back 1: 12.",
+   "Go forward 1 from 13: 14.",
+   "So 1 less is 12 and 1 more is 14."
+  ],
+  "why": "1 less is just before. 1 more is just after.",
+  "say": [
+   "Go back 1.",
+   "Then go forward 1.",
+   "My number is 13.",
+   "1 less is 12."
+  ],
+  "answer": "My number is 13. 1 less is 12. 1 more is 14 · My number is 18. 1 less is 17. 1 more is 19. There are 9 right answers. Check on the track.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["My number is 13. 1 less is ?. 1 more is ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["My number is 13. 1 less is ?. 1 more is ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["My number is 13. 1 less is 12. 1 more is ?."]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M205.6 91Q177 31 148.4 91M148.4 91L152.37 74.47M148.4 91L164.46 85.41", "r"], ["t", 177.0, 41, "−1", "r", 26], ["path", "M205.6 91Q234.2 31 262.8 91M262.8 91L246.74 85.41M262.8 91L258.83 74.47", "r"], ["t", 234.2, 41, "+1", "r", 26], ["path", "M491.6 91Q463 31 434.4 91M434.4 91L438.37 74.47M434.4 91L450.46 85.41", "b"], ["t", 463.0, 41, "−1", "b", 26], ["path", "M491.6 91Q520.2 31 548.8 91M548.8 91L532.74 85.41M548.8 91L544.83 74.47", "b"], ["t", 520.2, 41, "+1", "b", 26], ["ring", 182.6, 114, 46, 36, "r"], ["ring", 468.6, 114, 46, 36, "b"]]}, {"k": "eq", "rows": ["My number is 13. 1 less is 12. 1 more is 14.", "My number is 18. 1 less is 17. 1 more is 19."]}]]}
  }
 }

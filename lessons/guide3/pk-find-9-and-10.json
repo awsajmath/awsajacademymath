@@ -17,10 +17,11 @@
   {"n": 15, "say": "Now try this one on your own.", "ask": "How many counters did you touch?", "look_for": {"right": "9", "mistake": "Skips a counter."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "How many apples did you touch?", "look_for": {"right": "10", "mistake": "Skips an apple."}},
   {"n": 17, "say": "Now try this one on your own.", "ask": "How many ducks did you touch?", "look_for": {"right": "9", "mistake": "Skips a duck."}},
-  {"n": 18, "say": "Let's check our answers.", "ask": "How many apples?", "look_for": {"right": "1: 9 · 2: 10 · 3: 9", "mistake": "Circles 9 apples: misses one."}},
-  {"n": 19, "say": "Count the strawberries, then find 10.", "ask": "How many strawberries?", "look_for": {"right": "9 strawberries; the full ten frame shows 10.", "mistake": "Says 10 for 9 strawberries."}},
-  {"n": 20, "say": "Touch each cookie and count.", "ask": "How many cookies?", "look_for": {"right": "10", "mistake": "Misses a cookie and circles 9."}},
-  {"n": 21, "say": "Look at the 3 ten frames.", "ask": "Which ten frame shows 9?", "look_for": {"right": "The middle ten frame.", "mistake": "Circles the full frame: full is 10."}},
-  {"n": 22, "say": "Count each card.", "ask": "Which cards show 10?", "look_for": {"right": "The hands and the ten frame.", "mistake": "Circles the 9 stars without counting."}},
-  {"n": 23, "say": "There are 10 circles; color 9.", "ask": "When do you stop?", "look_for": {"right": "9 circles colored, 1 left white.", "mistake": "Colors all 10 circles."}}
+  {"n": 18, "say": "Draw 9 counters. 1 box stays empty.", "ask": "Which box will you leave empty?", "look_for": {"right": "Both ten frames show 9. Any 1 box can be empty.", "mistake": "Fills all 10 boxes."}},
+  {"n": 19, "say": "Let's check our answers.", "ask": "How many apples?", "look_for": {"right": "1: 9 · 2: 10 · 3: 9 · 4: Both ten frames show 9. Any 1 box can be empty.", "mistake": "Circles 9 apples: misses one."}},
+  {"n": 20, "say": "Count the strawberries, then find 10.", "ask": "How many strawberries?", "look_for": {"right": "9 strawberries; the full ten frame shows 10.", "mistake": "Says 10 for 9 strawberries."}},
+  {"n": 21, "say": "Touch each cookie and count.", "ask": "How many cookies?", "look_for": {"right": "10", "mistake": "Misses a cookie and circles 9."}},
+  {"n": 22, "say": "Look at the 3 ten frames.", "ask": "Which ten frame shows 9?", "look_for": {"right": "The middle ten frame.", "mistake": "Circles the full frame: full is 10."}},
+  {"n": 23, "say": "Count each card.", "ask": "Which cards show 10?", "look_for": {"right": "The hands and the ten frame.", "mistake": "Circles the 9 stars without counting."}},
+  {"n": 24, "say": "Draw your cookies. Then count them all.", "ask": "How many cookies did you draw?", "look_for": {"right": "I circle 9. 10 cookies also works. Then circle 10.", "mistake": "Counts one cookie two times."}}
  ]}

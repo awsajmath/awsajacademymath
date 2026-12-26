@@ -226,22 +226,22 @@
   "makePics": [{"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 100, "unit": "mL", "lev": 900, "t": "900 mL"}]}, {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 100, "unit": "mL", "lev": 550, "t": "pitcher"}, {"max": 1000, "step": 50, "lab": 100, "unit": "mL", "lev": 350, "t": "350 mL poured out"}]}, {"k": "jug", "jugs": [{"max": 1000, "step": 50, "lab": 100, "unit": "mL", "lev": 550, "t": "?"}]}]
  },
  "youdo-6": {
-  "goal": "We find: how much flour is left.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Draw a bar with 4 equal parts. Each part is 2 kg.",
-   "Count in 2s: 2, 4, 6, 8. Or find 4 × 2 = 8.",
-   "The total is 8 kg.",
-   "Then take away 3 kg: 8 − 3 = 5.",
-   "So 5 kg of flour is left."
+   "Pick 2 bags of 5 kg. That is 10 kg.",
+   "20 − 10 = 10 kg more.",
+   "10 ÷ 2 = 5 bags of 2 kg.",
+   "So 5 small bags and 2 big bags make 20 kg."
   ],
-  "why": "Equal bags make a total, then using some leaves less.",
+  "why": "Multiply the bags by the kg in each bag.",
   "say": [
-   "Equal bags: I multiply.",
-   "4 × 2 = 8.",
-   "Uses some: I take away.",
-   "8 − 3 = 5 kg."
+   "10 kg",
+   "and 10 kg make 20 kg.",
+   "5 bags of 2 kg",
+   "and 2 bags of 5 kg"
   ],
-  "answer": "4 × 2 = 8 kg. 8 − 3 = 5 kg. 5 kg of flour is left."
+  "answer": "5 bags of 2 kg and 2 bags of 5 kg · 10 bags of 2 kg and 0 bags of 5 kg. Also 0 small bags and 4 big bags. There are 3 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["5 bags of 2 kg and 2 bags of 5 kg"]}]], "write": [{"k": "eq", "rows": ["5 bags of 2 kg and 2 bags of 5 kg"]}, {"k": "eq", "rows": ["5 bags of 2 kg and 2 bags of 5 kg"]}, {"k": "eq", "rows": ["5 bags of 2 kg and 2 bags of 5 kg"]}, {"k": "eq", "rows": ["5 bags of 2 kg and 2 bags of 5 kg", "10 bags of 2 kg and 0 bags of 5 kg"]}]}
  },
  "warm-0": {
   "goal": "We find: 36 + 45 = ?",
@@ -388,37 +388,21 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: how much water is in each bucket.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "20 L is shared equally into 4 buckets.",
-   "Equal sharing is division: 20 ÷ 4.",
-   "Think: 4 × ? = 20.",
-   "So 20 ÷ 4 = 5. There are 5 L in each bucket."
+   "Put 200 mL in the first jug.",
+   "Put 300 mL in the next jug. That is 500 mL.",
+   "1,000 − 500 = 500 mL for the last jug.",
+   "So the jugs have 200, 300 and 500 mL."
   ],
-  "why": "Sharing equally makes equal parts.",
+  "why": "The total stays 1,000 mL.",
   "say": [
-   "Share 20 into 4 equal parts.",
-   "20 divided by 4 is 5."
+   "The 3 amounts make 1,000 mL.",
+   "200 mL + 300",
+   "mL + 500 mL = 1,000 mL"
   ],
-  "answer": "20 ÷ 4 = 5. There are 5 L of water in each bucket.",
-  "pic": {
-   "fp": "1ssgqnt",
-   "make": [
-    ["Take 20 counters. Each counter is 1 L of water. Take 4 cups for the buckets.", [{"k": "grp", "n": 4, "each": 0, "as": "dot", "names": ["bucket", "bucket", "bucket", "bucket"]}, {"k": "gk", "p": [["cu", [[20, "r"]], {"per": 10}]]}]],
-    ["Put 1 counter in each cup. How many counters are left?", [{"k": "grp", "n": 4, "each": 1, "as": "dot"}, {"k": "gk", "p": [["cu", [[16, "r"]], {"per": 10}]]}]],
-    ["16 are left. Put 1 more in each cup. Keep sharing until none are left.", [{"k": "grp", "n": 4, "each": 2, "as": "dot"}, {"k": "gk", "p": [["cu", [[12, "r"]], {"per": 10}]]}]],
-    ["Count the counters in 1 cup.", {"k": "grp", "n": 4, "each": 1, "as": "txt", "t": "?"}]
-   ],
-   "see": [
-    ["Look at the 4 buckets. They share 20 L equally.", {"k": "own"}],
-    ["Draw 1 bar for 20 L. Cut it into 4 equal parts, 1 for each bucket.", [{"k": "own", "h": 110}, {"k": "bar", "rows": [{"lab": "", "n": [4, 5, "?"], "top": "20 L"}]}]],
-    ["Put 1 L in each bucket. How many L is that?", [{"k": "own", "marks": [["t", 32, 76, "1 L", "b", 15], ["t", 108, 76, "1 L", "b", 15], ["t", 184, 76, "1 L", "b", 15], ["t", 260, 76, "1 L", "b", 15]], "crop": [0, 0, 292, 88], "h": 140}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 20], "jumps": [[0, 4, "?"]]}]],
-    ["That is 4 L. Put 1 more L in each bucket. How many L now?", [{"k": "own", "marks": [["t", 32, 76, "2 L", "b", 15], ["t", 108, 76, "2 L", "b", 15], ["t", 184, 76, "2 L", "b", 15], ["t", 260, 76, "2 L", "b", 15]], "crop": [0, 0, 292, 88], "h": 140}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 20], "jumps": [[0, 4, "4 L"], [4, 8, "?"]]}]],
-    ["That is 8 L. Keep jumping in 4s to 20. Count the jumps.", [{"k": "own", "h": 110}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 8, 20], "jumps": [[0, 4, "4 L"], [4, 8, "4 L"]]}]],
-    ["So write the division. Then write the liters in 1 bucket.", [{"k": "own", "h": 110}, {"k": "bar", "rows": [{"lab": "", "n": [4, 5, "?"], "top": "20 L"}]}]]
-   ]
-  },
-  "fill": ["5", "5", "5", "5"]
+  "answer": "200 mL + 300 mL + 500 mL = 1,000 mL. Example: 100, 400 and 500. Each jug has some water.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["200 mL + ? mL + ? mL = 1,000 mL"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["200 mL + ? mL + ? mL = 1,000 mL"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["fill", 76, 238.0, 100, 44.0, "b"], ["line", 76, 238.0, 176, 238.0, "b"], ["t", 126.0, 310, "200 mL", "r", 26], ["fill", 284, 215.0, 100, 67.0, "b"], ["line", 284, 215.0, 384, 215.0, "b"], ["t", 334.0, 310, "300 mL", "r", 26], ["fill", 492, 169.0, 100, 113.0, "b"], ["line", 492, 169.0, 592, 169.0, "b"], ["t", 542.0, 310, "500 mL", "r", 26]]}, {"k": "eq", "rows": ["200 mL + 300 mL + 500 mL = 1,000 mL"]}]]}
  },
  "exit-1": {
   "goal": "We decide: the better estimate for the mass of a melon.",

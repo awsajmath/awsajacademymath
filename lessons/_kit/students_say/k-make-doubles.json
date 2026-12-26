@@ -26,6 +26,8 @@
   "057559cf46": "I draw the *same* / on the empty frame. | 5 + 5 = [10]. / Double 5 is [10].",
   "6f352a1310": "Double 5 is 5 / and the *same again*. | Double 5 is [10], not 6. / It is [false].",
   "941f1ef009": "I draw the *same again*. / Then I count them all. | Double 5 is [10].",
-  "aa59f50cdd": "I draw the *same* / on the empty frame. | 4 + 4 = [8]. / Double 4 is [8]."
+  "aa59f50cdd": "I draw the *same* / on the empty frame. | 4 + 4 = [8]. / Double 4 is [8].",
+  "b966414974": "Pick a number. / Make the *same* again. / Count all. | Double [2] is [4].",
+  "2a7426d703": "Try to make 2 groups / that are the *same*. | Circle 4, 10 and [14]."
  }
 }

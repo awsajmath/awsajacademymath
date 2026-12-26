@@ -23,6 +23,8 @@
   "26dd44d62a": "Give the split: 9 is 6 and 3 is written. Student takes away 3 from 50, then checks 47 = 47.",
   "cdf881c2a6": "Give the first step: 28 + 43 = 71 is written. Student finds 41 and what make 71.",
   "a0b9c82eec": "Give the split: 8 is 3 and 5 is written. Student takes away 5 from 40, then checks 35 = 35.",
-  "5f0a3f01f9": "Prerequisite first: 64 + 3 = 67. Then ask, 62 and what make 67?"
+  "5f0a3f01f9": "Prerequisite first: 64 + 3 = 67. Then ask, 62 and what make 67?",
+  "7a02cfa13d": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "902a2c6e9c": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

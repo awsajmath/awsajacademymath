@@ -26,6 +26,8 @@
   "95fedb9b38": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "e694a63693": "Fewer: do N first (all positive). Then M.",
   "e3e268bead": "Give the first step: x is −2 is written. Student finds y and says x comes first.",
-  "4fe3c0c2ca": "Give the first step: x is 4 is written. Student finds y."
+  "4fe3c0c2ca": "Give the first step: x is 4 is written. Student finds y.",
+  "928b697b58": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "e64c26503f": "Do 1 way together. Then the student makes a different one."
  }
 }

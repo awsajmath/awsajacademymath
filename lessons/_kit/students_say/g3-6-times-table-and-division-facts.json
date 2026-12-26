@@ -27,6 +27,8 @@
   "52b498bd47": "12 is *10 and 2*. | 10 × 6 = [60]. / 2 × 6 = [12]. / 12 × 6 = [72].",
   "b8ea1ebff3": "A *multiple* of 6 / is in the 6s count. / It is always even. | [12], [42] and [30] are. / [27], [26] and [51] are not.",
   "548660511c": "I count *back* in 6s. / Each jump takes away 6. | 60, 54, [48], / [42], 36, [30].",
-  "6e58f4c6aa": "Divide *undoes* multiply. | 6 × [4] = 24. / 24 ÷ 6 = [4]. / [24] ÷ 4 = 6."
+  "6e58f4c6aa": "Divide *undoes* multiply. | 6 × [4] = 24. / 24 ÷ 6 = [4]. / [24] ÷ 4 = 6.",
+  "7f447d7c0f": "Count in 6s. / Look for the digits on the cards. | The numbers are 24, 36 and [42].",
+  "aa9a33041d": "12 groups can be split / in many ways. | [10] × 6 + [2] × 6 / = 72"
  }
 }

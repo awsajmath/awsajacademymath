@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Find the whole garden, then take away the pond.",
-   "ask": "What is the area of the grass?",
+   "say": "The part cut out is 12 m².",
+   "ask": "What is the area of the whole rectangle?",
    "look_for": {
-    "right": "96 − 12 = 84 m²",
-    "mistake": "Writes 108: adds the pond area instead of taking it away."
+    "right": "10 × 6 − 3 × 4 = 48 · 10 × 6 − 2 × 6 = 48. Order does not matter. 1 × 12 is too long.",
+    "mistake": "Uses 48 as the area of the cut-out."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: A 24, B 12, total 36 cm² · 2: False. A corner is missing. The area is 16 + 30 = 46 cm². · 3: 96 − 12 = 84 m²",
+    "right": "1: A 24, B 12, total 36 cm² · 2: False. A corner is missing. The area is 16 + 30 = 46 cm². · 3: 10 × 6 − 3 × 4 = 48 · 10 × 6 − 2 × 6 = 48. Order does not matter. 1 × 12 is too long.",
     "mistake": "2: circles True: multiplies 8 × 8 and does not see the missing corner."
    }
   },

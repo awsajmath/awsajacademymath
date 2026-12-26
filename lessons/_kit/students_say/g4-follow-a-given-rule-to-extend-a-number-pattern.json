@@ -47,6 +47,8 @@
   "769ebf170d": "I find the *jump*. / The same jump every time / is the rule. | 35 to 31 is [− 4]. / The rule is [subtract 4]. / 23, [19], [15].",
   "433cd9bbbd": "The rule is *multiply by 3*. / I multiply / the last number by 3. | 1, 3, / [9], [27], [81].",
   "7371b2a057": "The rule is *add 6*. / I add 6 / to the last number. | 6, 12, [18], [24], / [30], [36], [42]. / Exactly 40? [No].",
-  "83452b4d2b": "The rule is *add 8*. / I add 8 / to the last number. | 18, [26], [34], / [42], [50], [58]."
+  "83452b4d2b": "The rule is *add 8*. / I add 8 / to the last number. | 18, [26], [34], / [42], [50], [58].",
+  "090f790aa1": "Count on from 4. / Stop when you reach 24. | Start at 4. / Add [5].",
+  "b28c490767": "The *rule* can add, / or it can multiply. | 3, 6, [9], [12]"
  }
 }

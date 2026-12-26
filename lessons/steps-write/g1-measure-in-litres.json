@@ -361,41 +361,22 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the line for 6 L.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Read the numbers up the bucket: 2, 4, 6.",
-   "Find the 6 L line.",
-   "Start at the bottom.",
-   "So shade the bucket up to the 6 L line."
+   "Each line is 2 L.",
+   "Shade A up to 6 L.",
+   "6 and 4 make 10, so B needs 4 L.",
+   "So A is 6 L and B is 4 L."
   ],
-  "why": "The top of the water shows how many liters.",
+  "why": "The 2 volumes together make the total.",
   "say": [
-   "Find 6 L.",
-   "Shade from the bottom.",
-   "Stop at the 6 L line."
+   "Each line is 2 L.",
+   "Read both buckets.",
+   "A 6 L + B 4 L",
+   "= 10 L"
   ],
-  "answer": "Shade up to the 6 L line, the 3rd line.",
-  "pic": {
-   "fp": "6x0ixg",
-   "make": [
-    ["Pour 2 L of water in the bucket.", {"k": "own", "marks": [["fill", 147, 269.2, 149, 54, "b"]], "crop": [60, 10, 300, 320]}],
-    ["Pour 2 L more. 2 + 2 = ?", {"k": "own", "marks": [["fill", 147, 269.2, 149, 54, "b"], ["arrow", 225, 262, 225, 222, "r"]], "crop": [60, 10, 300, 320]}],
-    ["2 + 2 = 4. The water is at 4 L.", {"k": "own", "marks": [["fill", 147, 214.4, 149, 109, "b"]], "crop": [60, 10, 300, 320]}],
-    ["Pour more. Stop at 6 L. Which line is it?", {"k": "own", "marks": [["fill", 147, 214.4, 149, 109, "b"], ["arrow", 225, 207, 225, 170, "r"]], "crop": [60, 10, 300, 320]}]
-   ],
-   "see": [
-    ["Look at the lines on the bucket. Read up: 2, 4 ...", {"k": "own", "marks": [["ring", 78, 254, 62, 30], ["ring", 78, 199, 62, 30]], "crop": [60, 10, 300, 320]}],
-    ["Find 6 L.", {"k": "own", "marks": [["ring", 78, 144, 62, 30]], "crop": [60, 10, 300, 320]}],
-    ["Put your finger on the 6 L line. Go across the bucket.", {"k": "own", "marks": [["ring", 78, 144, 62, 30], ["arrow", 150, 159.6, 290, 159.6, "r"]], "crop": [60, 10, 300, 320]}],
-    ["So shade from the bottom. Stop at the 6 L line.", {"k": "own", "marks": [["ring", 78, 144, 62, 30], ["fill", 147, 296, 149, 27, "b"], ["arrow", 225, 290, 225, 250, "b"]], "crop": [60, 10, 300, 320]}]
-   ],
-   "write": [
-    {"k": "own", "marks": [["ring", 78, 254, 62, 30], ["ring", 78, 199, 62, 30], ["ring", 78, 144, 62, 30]], "crop": [60, 10, 300, 320]},
-    {"k": "own", "marks": [["ring", 78, 144, 62, 30]], "crop": [60, 10, 300, 320]},
-    {"k": "own", "marks": [["ring", 78, 144, 62, 30], ["fill", 147, 296, 149, 27, "b"], ["arrow", 225, 290, 225, 250, "b"]], "crop": [60, 10, 300, 320]},
-    {"k": "own", "marks": [["ring", 78, 144, 62, 30], ["fill", 147, 159.6, 149, 163, "b"], ["line", 147, 159.6, 296, 159.6, "b"]], "crop": [60, 10, 300, 320]}
-   ]
-  }
+  "answer": "A 6 L + B 4 L = 10 L. Any 2 amounts that make 10 L are right.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A ? L + B ? L = 10 L"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A ? L + B ? L = 10 L"]}], [{"k": "own"}, {"k": "eq", "rows": ["A 6 L + B ? L = 10 L"]}], {"k": "own"}, [{"k": "own", "marks": [["fill", 96, 157.2, 180, 118.80000000000001, "b"], ["line", 98, 157.2, 274, 157.2, "b"], ["fill", 420, 196.8, 180, 79.19999999999999, "b"], ["line", 422, 196.8, 598, 196.8, "b"]]}, {"k": "eq", "rows": ["A 6 L + B 4 L = 10 L"]}]]}
  },
  "youdo-5": {
   "goal": "We find: how many liters in all.",
@@ -503,5 +484,21 @@
   ],
   "answer": "The capacity of the pitcher is 8 L.",
   "pic": {"fp": "1xwhy15", "make": [["Pour 4 L of water in a pitcher. It is half full.", {"k": "own", "crop": [40, 10, 310, 320]}], ["Pour 4 L more on top. Now it is full.", {"k": "own", "marks": [["fill", 147, 50, 144, 136, "b"], ["path", "M147 50H291V187H147Z", "n"], ["t", 236, 118, "4 L more", "r", 24], ["t", 236, 255, "4 L", "r", 32]], "crop": [40, 10, 310, 320]}], ["Say 4. Count on 4 more. Where do you stop?", "="]], "see": [["Look at the pitcher. The water is 4 L. It is half full.", {"k": "own", "marks": [["ring", 78, 172, 62, 30]], "crop": [40, 10, 310, 320]}], ["The water is 1 half. The empty part is the other half.", {"k": "own", "marks": [["t", 236, 255, "4 L", "r", 32], ["path", "M147 50H291V187H147Z", "g"]], "crop": [40, 10, 310, 320]}], ["The 2 halves are the same size. How much fits on top?", {"k": "own", "marks": [["t", 236, 255, "4 L", "r", 32], ["fill", 147, 50, 144, 136, "b"], ["path", "M147 50H291V187H147Z", "n"], ["t", 236, 118, "?", "b", 32]], "crop": [40, 10, 310, 320]}], ["4 L more fits on top.", {"k": "own", "marks": [["t", 236, 255, "4 L", "r", 32], ["fill", 147, 50, 144, 136, "b"], ["path", "M147 50H291V187H147Z", "n"], ["t", 236, 118, "4 L", "r", 32]], "crop": [40, 10, 310, 320]}], ["So add the 2 halves. Write the capacity.", [{"k": "own", "marks": [["t", 236, 255, "4 L", "r", 32], ["fill", 147, 50, 144, 136, "b"], ["path", "M147 50H291V187H147Z", "n"], ["t", 236, 118, "4 L", "r", 32]], "h": 200, "crop": [40, 10, 310, 320]}, {"k": "eq", "rows": ["4 + 4 = ?"]}]]]}
+ },
+ "youdo-9": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "The lines are 2, 4, 6, 8 and 10.",
+   "Halfway between 2 and 4 is 3.",
+   "Halfway between 4 and 6 is 5.",
+   "So the water could be 3 L or 5 L. 9 L also works."
+  ],
+  "why": "Each line is 2 L, so halfway is 1 L more than a line.",
+  "say": [
+   "Halfway is the number in the middle.",
+   "3 L"
+  ],
+  "answer": "3 L · 5 L · 9 L. 7 L also works. 1 L works too.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? L"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? L"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["line", 203, 223.6, 407, 223.6, "b"], ["t", 446, 223.6, "3 L", "b", 30], ["line", 203, 182.0, 407, 182.0, "b"], ["t", 446, 182.0, "5 L", "b", 30], ["line", 203, 98.80000000000001, 407, 98.80000000000001, "b"], ["t", 446, 98.80000000000001, "9 L", "b", 30]]}, {"k": "eq", "rows": ["3 L", "5 L", "9 L"]}]]}
  }
 }

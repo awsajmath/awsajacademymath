@@ -156,15 +156,24 @@
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "Which shape had parallel sides and no right angles?",
+   "say": "Look at the sides that are across from each other.",
+   "ask": "Which 4-sided shape has 2 pairs of parallel sides?",
    "look_for": {
-    "right": "1: 2; 4 · 2: A, C, D · 3: 2; 0; no",
-    "mistake": "3: circles yes: does not check the corners."
+    "right": "The shapes have 2 pairs, 1 pair and 0 pairs. Check: parallel sides stay the same distance apart.",
+    "mistake": "Counts 2 parallel sides as 2 pairs."
    }
   },
   {
    "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "Which shape had parallel sides and no right angles?",
+   "look_for": {
+    "right": "1: 2; 4 · 2: A, C, D · 3: 2; 0; no · 4: The shapes have 2 pairs, 1 pair and 0 pairs. Check: parallel sides stay the same distance apart.",
+    "mistake": "3: circles yes: does not check the corners."
+   }
+  },
+  {
+   "n": 20,
    "say": "Show me what you learned today on your own.",
    "ask": "What are the 2 things we need?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Omar says a right triangle can have parallel sides, so check each side.",
    "ask": "Do lines that meet stay the same distance apart?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Use a paper corner on each triangle.",
    "ask": "Which corner looks like a square corner?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Look for the shape where no sides are parallel.",
    "ask": "How many parallel pairs does C have?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "We need 2 things: 1 parallel pair and 2 right angles.",
    "ask": "Which shape has 2 pairs of parallel sides?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Perpendicular sides meet at a right angle.",
    "ask": "Which shapes have a right angle?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Draw 1 side first, and then draw 2 right angles.",
    "ask": "Which 2 sides are parallel in your shape?",
    "look_for": {
@@ -227,7 +236,7 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "Show me what you know on your own.",
    "ask": "Does the paper corner fit?",
    "look_for": {

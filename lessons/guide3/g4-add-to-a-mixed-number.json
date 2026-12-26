@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Change 2/3 into sixths, then exchange 6/6 for 1 whole.",
-   "ask": "What is 1 2/3 + 5/6?",
+   "say": "The whole stays 3. The fractions make 5 sixths.",
+   "ask": "How many sixths are in 1 third?",
    "look_for": {
-    "right": "1 4/6 + 5/6 = 1 9/6 = 2 3/6",
-    "mistake": "Stops at 1 9/6: does not exchange 6/6 for 1 whole."
+    "right": "3 1/6 + 2/3 = 3 5/6 · 3 3/6 + 1/3 = 3 5/6. These are the only 2 ways.",
+    "mistake": "Makes the numerators add to 5."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 1 + 2 = 3; 3 1/4 · 2: 2 2/6 + 3/6 = 2 5/6 · 3: 1/4 = 2/8 ; 1 2/8 + 3/8 = 1 5/8 · 4: 1 4/6 + 5/6 = 1 9/6 = 2 3/6",
+    "right": "1: 1 + 2 = 3; 3 1/4 · 2: 2 2/6 + 3/6 = 2 5/6 · 3: 1/4 = 2/8 ; 1 2/8 + 3/8 = 1 5/8 · 4: 3 1/6 + 2/3 = 3 5/6 · 3 3/6 + 1/3 = 3 5/6. These are the only 2 ways.",
     "mistake": "Adds the whole number to the numerator: writes 1 3/4 for 1 1/4 + 2."
    }
   },
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "The wholes match, so look at the parts.",
-   "ask": "What is the missing fraction?",
+   "say": "1 half is 4 eighths.",
+   "ask": "How many eighths do you need to reach 2?",
    "look_for": {
-    "right": "5/8 (3 1/4 = 3 2/8; 3 2/8 + 5/8 = 3 7/8)",
-    "mistake": "Writes 6/8: takes 1 from 7 without changing 1/4 to 2/8."
+    "right": "1, 2 and 3. With 4, the total is exactly 2.",
+    "mistake": "Writes 4, but then the total equals 2."
    }
   }
  ]

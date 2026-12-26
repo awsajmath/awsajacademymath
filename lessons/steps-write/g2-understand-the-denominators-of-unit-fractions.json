@@ -491,5 +491,21 @@
   ],
   "answer": "No: the parts are not equal, so the denominator is not 4.",
   "ask": "Maryam says the denominator is 4. Do you agree? Circle. {Yes|*No} // The parts are not [equal]."
+ },
+ "youdo-9": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Split the first bar into 3 equal parts. Shade 1.",
+   "It shows 1 third.",
+   "Split the second bar into 6 equal parts. Shade 1.",
+   "So the denominators are 3 and 6."
+  ],
+  "why": "More parts make a different denominator.",
+  "say": [
+   "The denominator counts all the equal parts.",
+   "shaded: 1/3 shaded: 1/6"
+  ],
+  "answer": "Shaded: 1/3 shaded: 1/6. Check: the parts in a bar are equal. 1 is shaded.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["shaded: 1/3 shaded: 1/?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["shaded: 1/3 shaded: 1/?"]}], [{"k": "own"}, {"k": "eq", "rows": ["shaded: 1/3 shaded: 1/?"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M20 4h200v84h-200z", "r"], ["line", 220.0, 4, 220.0, 88, "k"], ["line", 420.0, 4, 420.0, 88, "k"], ["paint", "M20 116h100v84h-100z", "b"], ["line", 120.0, 116, 120.0, 200, "k"], ["line", 220.0, 116, 220.0, 200, "k"], ["line", 320.0, 116, 320.0, 200, "k"], ["line", 420.0, 116, 420.0, 200, "k"], ["line", 520.0, 116, 520.0, 200, "k"]]}, {"k": "eq", "rows": ["shaded: 1/3 shaded: 1/6"]}]]}
  }
 }

@@ -174,15 +174,24 @@
   },
   {
    "n": 20,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is the perimeter of the triangle in problem 1?",
+   "say": "All the sides of a regular polygon are equal.",
+   "ask": "Which facts make 30?",
    "look_for": {
-    "right": "1: 18 · 2: 24 · 3: 24 · 4: 7 · 5: A, C, E and F (all sides equal: the square, hexagon, pentagon and rhombus) · 6: False. 2 sides are inside now. 10 + 5 + 10 + 5 = 30 cm.",
-    "mistake": "6: circles True: counts the 2 sides that are now inside the shape."
+    "right": "5 sides × 6 cm = 30 cm · 6 sides × 5 cm = 30 cm · 3 sides × 10 cm = 30 cm. Also 10 sides of 3 cm, or 15 sides of 2 cm.",
+    "mistake": "Uses 2 sides of 15 cm. That is not a polygon."
    }
   },
   {
    "n": 21,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is the perimeter of the triangle in problem 1?",
+   "look_for": {
+    "right": "1: 18 · 2: 24 · 3: 24 · 4: 7 · 5: A, C, E and F (all sides equal: the square, hexagon, pentagon and rhombus) · 6: False. 2 sides are inside now. 10 + 5 + 10 + 5 = 30 cm. · 7: 5 sides × 6 cm = 30 cm · 6 sides × 5 cm = 30 cm · 3 sides × 10 cm = 30 cm. Also 10 sides of 3 cm, or 15 sides of 2 cm.",
+    "mistake": "6: circles True: counts the 2 sides that are now inside the shape."
+   }
+  },
+  {
+   "n": 22,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is the perimeter of the regular pentagon?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Add all 4 sides of the rectangle.",
    "ask": "What is the perimeter of the rectangle?",
    "look_for": {
@@ -200,16 +209,16 @@
    }
   },
   {
-   "n": 23,
-   "say": "First find 1 side, then the whole octagon.",
-   "ask": "What is the perimeter of the octagon?",
+   "n": 24,
+   "say": "A square has 4 sides. A hexagon has 6 sides.",
+   "ask": "Which numbers are in the 4s and the 6s?",
    "look_for": {
-    "right": "21 ÷ 3 = 7 cm. 7 × 8 = 56 cm",
-    "mistake": "Writes 168: thinks 21 cm is 1 side."
+    "right": "Square: 4 × 6 cm = 24 cm Hexagon: 6 × 4 cm = 24 cm · Square: 4 × 9 cm = 36 cm Hexagon: 6 × 6 cm = 36 cm. Also square 3 cm and hexagon 2 cm.",
+    "mistake": "Uses the same side length for both shapes."
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Check off each side as you add it.",
    "ask": "What is the perimeter of the triangle?",
    "look_for": {

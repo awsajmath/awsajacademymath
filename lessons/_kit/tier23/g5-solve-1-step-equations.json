@@ -26,6 +26,8 @@
   "7220b46645": "Give the first step: 3b = 12 is written. Student does 12 ÷ 3.",
   "19034d69d3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "7f074905d2": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "4d2d2a4c00": "Give the first step: the inverse is − 6 is written. Student does 13 − 6."
+  "4d2d2a4c00": "Give the first step: the inverse is − 6 is written. Student does 13 − 6.",
+  "998b92a0c7": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "3b34f10bf9": "Do 1 way together. Then the student makes a different one."
  }
 }

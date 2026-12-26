@@ -283,20 +283,21 @@
   "keep": [-1, 2, {"k": "gk", "p": [["tbl", [["", "kg", "g"], ["flour", "3", "200"], ["sugar", "1", "600"], ["total", "4", "?"]], {"hl": [[1, 2], [2, 2], [3, 2]]}]]}, {"k": "gk", "p": [["tbl", [["", "kg", "g"], ["flour", "3", "200"], ["sugar", "1", "600"], ["total", "4", "800"]], {"hl": [[3, 1], [3, 2]]}], ["opt", ["2 kg 400 g", "4 kg 200 g", ["4 kg 800 g", "now"], "5 kg 800 g"], {"per": 2}]]}]
  },
  "youdo-6": {
-  "goal": "We find: what mass Huda carries now.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Kilograms: 2 + 1 = 3. Grams: 400 + 300 = 700.",
-   "The 2 boxes are 3 kg 700 g.",
-   "Take out 500 g: 700 − 500 = 200.",
-   "So Huda carries 3 kg 200 g."
+   "Pick the light bag: 200 g.",
+   "The heavy bag is 500 g more.",
+   "200 + 500 = 700.",
+   "So 700 g − 200 g = 500 g."
   ],
-  "why": "We add the 2 boxes, then take away what comes out.",
+  "why": "The difference is how much heavier one bag is.",
   "say": [
-   "3 kg 700 g in all.",
-   "700 − 500 = 200.",
-   "3 kg 200 g now."
+   "The difference is 500 g.",
+   "700 g − 200 g",
+   "= 500 g"
   ],
-  "answer": "Huda carries 3 kg 200 g now."
+  "answer": "700 g − 200 g = 500 g · 900 g − 400 g = 500 g · 650 g − 150 g = 500 g. Check: the small mass + 500 is the big mass.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? g − 200 g = 500 g"]}]], "write": [{"k": "eq", "rows": ["? g − 200 g = 500 g"]}, {"k": "eq", "rows": ["? g − 200 g = 500 g"]}, {"k": "eq", "rows": ["700 g − 200 g = 500 g"]}, {"k": "eq", "rows": ["700 g − 200 g = 500 g", "900 g − 400 g = 500 g", "650 g − 150 g = 500 g"]}]}
  },
  "youdo-7": {
   "goal": "We decide: is 1 kg − 400 g = 600 g?",
@@ -475,5 +476,23 @@
     [{"k": "own", "h": 150, "marks": [["ring", 225, 96, 86, 48]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 2, 4, 6, 7, 8, 10], "jumps": [[4, 6, "+2"], [6, 7, "+1"]], "ring": [7]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Pick 2 bags: 1 kg 100 g and 1 kg 700 g.",
+   "1 kg + 1 kg = 2 kg.",
+   "100 g + 700 g = 800 g.",
+   "So the total is 2 kg 800 g. It is less than 4 kg."
+  ],
+  "why": "We add kilograms to kilograms and grams to grams.",
+  "say": [
+   "Add the kilograms.",
+   "Then add the grams.",
+   "1 kg 100 g + 1 kg",
+   "700 g = 2 kg 800 g"
+  ],
+  "answer": "1 kg 100 g + 1 kg 700 g = 2 kg 800 g · 1 kg 100 g + 2 kg 200 g = 3 kg 300 g · 1 kg 700 g + 2 kg 200 g = 3 kg 900 g. The 3 kg 300 g bag is too heavy for every pair.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1 kg 100 g + 1 kg 700 g = 2 kg ? g"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1 kg 100 g + 1 kg 700 g = 2 kg ? g"]}], [{"k": "own"}, {"k": "eq", "rows": ["1 kg 100 g + 1 kg 700 g = 2 kg ? g"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["1 kg 100 g + 1 kg 700 g = 2 kg 800 g", "1 kg 100 g + 2 kg 200 g = 3 kg 300 g", "1 kg 700 g + 2 kg 200 g = 3 kg 900 g"]}]]}
  }
 }

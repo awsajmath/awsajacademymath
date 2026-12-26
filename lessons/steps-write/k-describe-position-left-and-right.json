@@ -291,23 +291,20 @@
   "makePics": [{"k": "own", "marks": [["dot", 100, 36, "r"]], "crop": [0, -66, 392.0, 172.0]}, {"k": "own", "marks": [["ring", 70, 6, 60, 60], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["path", "M232.0,2.0 Q260.0,-32.0 288.0,2.0 M286.8,-6.9 L288.0,2.0 L279.5,-0.9", "o"]], "crop": [0, -66, 392.0, 172.0]}]
  },
  "youdo-6": {
-  "goal": "We find: where the star stops after 2 moves.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Put your finger on the star. Do not count the start square.",
-   "Move 3 squares right: 1, 2, 3.",
-   "Then move 1 square left: 1.",
-   "So the star stops in the 3rd square, 2 squares right of the start."
+   "Draw the circle in the 1st square.",
+   "Draw the square shape in the 2nd square.",
+   "Draw the triangle in the 3rd square.",
+   "So the circle is left of the square."
   ],
-  "why": "3 squares right, then 1 back left, leaves it 2 squares from the start.",
+  "why": "Left of means on the left side.",
   "say": [
-   "3 to the right.",
-   "Then 1 to the left.",
-   "2 squares from the start."
+   "Draw the circle and the square first.",
+   "The circle is left of the square."
   ],
-  "answer": "A star in the 3rd square (2 squares to the right of the start).",
-  "keep": [{"k": "own", "marks": [["ring", 6, 6, 60, 60]], "crop": [0, -66, 392.0, 226.0]}, {"k": "own", "marks": [["ring", 6, 6, 60, 60], ["path", "M40.0,2.0 Q68.0,-32.0 96.0,2.0 M94.8,-6.9 L96.0,2.0 L87.5,-0.9", "o"], ["t", 68.0, -32.0, "1", "r", 28], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["t", 132.0, -32.0, "2", "r", 28], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["t", 196.0, -32.0, "3", "r", 28]], "crop": [0, -66, 392.0, 226.0]}, {"k": "own", "marks": [["ring", 6, 6, 60, 60], ["path", "M40.0,2.0 Q68.0,-32.0 96.0,2.0 M94.8,-6.9 L96.0,2.0 L87.5,-0.9", "o"], ["t", 68.0, -32.0, "1", "r", 28], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["t", 132.0, -32.0, "2", "r", 28], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["t", 196.0, -32.0, "3", "r", 28], ["path", "M224.0,72.0 Q196.0,106.0 168.0,72.0 M169.2,80.9 L168.0,72.0 L176.5,74.9", "b"], ["t", 196.0, 106.0, "1", "b", 28]], "crop": [0, -66, 392.0, 226.0]}, {"k": "own", "marks": [["path", "M40.0,2.0 Q68.0,-32.0 96.0,2.0 M94.8,-6.9 L96.0,2.0 L87.5,-0.9", "o"], ["t", 68.0, -32.0, "1", "r", 28], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["t", 132.0, -32.0, "2", "r", 28], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["t", 196.0, -32.0, "3", "r", 28], ["path", "M224.0,72.0 Q196.0,106.0 168.0,72.0 M169.2,80.9 L168.0,72.0 L176.5,74.9", "b"], ["t", 196.0, 106.0, "1", "b", 28], ["t", 164, 36, "★", "y", 50]], "crop": [0, -66, 392.0, 226.0]}],
-  "seePics": [{"k": "own", "marks": [["ring", 6, 6, 60, 60], ["path", "M40.0,2.0 Q68.0,-32.0 96.0,2.0 M94.8,-6.9 L96.0,2.0 L87.5,-0.9", "o"], ["t", 68.0, -32.0, "1", "r", 28], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["t", 132.0, -32.0, "2", "r", 28], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["t", 196.0, -32.0, "3", "r", 28]], "crop": [0, -66, 392.0, 226.0]}, {"k": "own", "marks": [["ring", 6, 6, 60, 60], ["path", "M40.0,2.0 Q68.0,-32.0 96.0,2.0 M94.8,-6.9 L96.0,2.0 L87.5,-0.9", "o"], ["t", 68.0, -32.0, "1", "r", 28], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["t", 132.0, -32.0, "2", "r", 28], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["t", 196.0, -32.0, "3", "r", 28], ["path", "M224.0,72.0 Q196.0,106.0 168.0,72.0 M169.2,80.9 L168.0,72.0 L176.5,74.9", "b"], ["t", 196.0, 106.0, "1", "b", 28]], "crop": [0, -66, 392.0, 226.0]}, {"k": "own", "marks": [["path", "M40.0,2.0 Q68.0,-32.0 96.0,2.0 M94.8,-6.9 L96.0,2.0 L87.5,-0.9", "o"], ["t", 68.0, -32.0, "1", "r", 28], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["t", 132.0, -32.0, "2", "r", 28], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["t", 196.0, -32.0, "3", "r", 28], ["path", "M224.0,72.0 Q196.0,106.0 168.0,72.0 M169.2,80.9 L168.0,72.0 L176.5,74.9", "b"], ["t", 196.0, 106.0, "1", "b", 28], ["t", 164, 36, "?", "r", 44]], "crop": [0, -66, 392.0, 226.0]}],
-  "makePics": [{"k": "own", "marks": [["dot", 36, 36, "r"]], "crop": [0, -66, 392.0, 226.0]}, {"k": "own", "marks": [["path", "M40.0,2.0 Q68.0,-32.0 96.0,2.0 M94.8,-6.9 L96.0,2.0 L87.5,-0.9", "o"], ["t", 68.0, -32.0, "1", "r", 28], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["t", 132.0, -32.0, "2", "r", 28], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["t", 196.0, -32.0, "3", "r", 28]], "crop": [0, -66, 392.0, 226.0]}, {"k": "own", "marks": [["path", "M40.0,2.0 Q68.0,-32.0 96.0,2.0 M94.8,-6.9 L96.0,2.0 L87.5,-0.9", "o"], ["t", 68.0, -32.0, "1", "r", 28], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["t", 132.0, -32.0, "2", "r", 28], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["t", 196.0, -32.0, "3", "r", 28], ["path", "M224.0,72.0 Q196.0,106.0 168.0,72.0 M169.2,80.9 L168.0,72.0 L176.5,74.9", "b"], ["t", 196.0, 106.0, "1", "b", 28]], "crop": [0, -66, 392.0, 226.0]}]
+  "answer": "The circle is left of the square. There are 3 ways. The triangle can be in any place.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M162 64a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "r"], ["paint", "M284 28h72v72h-72z", "b"], ["paint", "M440 26L484 100H396z", "y"]]}]}
  },
  "youdo-7": {
   "goal": "We find: all the shapes to the right of the heart.",
@@ -438,5 +435,23 @@
   ],
   "answer": "True. The star is to the left of the heart.",
   "pic": {"fp": "1maukuq", "make": [["Put the heart on the paper track.", {"k": "own", "marks": [["fill", 70, 14, 58, 46, "w"]]}], ["Put the star on the track.", {"k": "own"}], ["Put your finger on the heart. Move it to the star.", {"k": "own", "marks": [["dot", 228, 36, "k"], ["arrow", 222, 36, 176, 36, "b"]]}]], "see": [["Read the sentence. Look at the heart and the star.", {"k": "own"}], ["Start at the heart.", {"k": "own", "marks": [["path", "M196,4 h64 v64 h-64 Z", "b"]]}], ["Draw an arrow to the star.", {"k": "own", "marks": [["arrow", 202, 36, 124, 36, "b"]]}], ["Look at the words. Which word does the arrow point to?", {"k": "own", "crop": [-6, 0, 276, 108], "marks": [["arrow", 202, 36, 124, 36, "b"], ["path", "M-3,75 h84 v30 h-84 Z", "g"], ["path", "M170,75 h97 v30 h-97 Z", "g"]]}], ["So circle True or False.", [{"k": "own", "h": 220}, {"k": "cards", "items": ["True", "False"]}]]]}
+ },
+ "youdo-9": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Find the heart.",
+   "Go to the right: 1, 2 squares.",
+   "The star is still to the right.",
+   "So the circle can go in the 4th square."
+  ],
+  "why": "The squares between them are right of one and left of the other.",
+  "say": [
+   "Look right of the heart.",
+   "Stop before the star.",
+   "The circle can go",
+   "in the 4th square."
+  ],
+  "answer": "The 3rd, 4th or 5th square is right.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M256 43a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "b"]]}]}
  }
 }

@@ -35,6 +35,8 @@
   "e39a447103": "After 7 / comes *8*. | 5, 6, 7, [8]. / Khalid skips 8. / Khalid is [not right].",
   "336a4a84f5": "I *start* at 4. / I count on 4. | 5, 6, 7, [8]. / I end at [8].",
   "3661d22664": "I say *every number*. | 3, 4, [5], [6], [7], / 8, [9], [10].",
-  "7556c1f175": "I start at 4. / 5 is the *number after*. | 4, 5, then [6], [7]."
+  "7556c1f175": "I start at 4. / 5 is the *number after*. | 4, 5, then [6], [7].",
+  "9d37c81cfd": "Pick a *start* number. / Count the jumps to 9. | Start at [6]. / Count on [3]. / End at 9.",
+  "e933da82f1": "Put 8 in any box. / Then fill the track. | [6], [7], [8], [9]"
  }
 }

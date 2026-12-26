@@ -230,21 +230,22 @@
   "keep": [0, 1, {"k": "gk", "p": [["tbl", [["", "Riyals", "Dirhams"], ["QR 2 and 50 dh", "2", "50"], ["QR 1 + QR 1 + 50 dh", "1 + 1 = 2", "50"]], {"hl": [[2, 1], [2, 2]]}]]}, 3, {"k": "cards", "items": [["QR 2 + 50 dh", "= QR 2 and 50 dh"], ["QR 2 and 5 dh", "only 5 dh"], ["QR 1 + QR 1 + 50 dh", "= QR 2 and 50 dh"], ["QR 25", "25 riyals"]], "now": [], "w": 2}]
  },
  "youdo-6": {
-  "goal": "We find: how much money Huda and Ali have altogether.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Huda: QR 5 and 3 coins of 25 dh: QR 5 and 75 dh.",
-   "Ali: QR 1 and 2 coins of 10 dh: QR 1 and 20 dh.",
-   "Add the riyals: 5 + 1. Add the dirhams: 75 + 20.",
-   "So they have QR 6 and 95 dh altogether."
+   "Make QR 6 with a QR 5 note and a QR 1 note.",
+   "Draw a 50 dh coin.",
+   "For a new way, use 2 coins of 25 dh.",
+   "So both ways make QR 6 and 50 dh."
   ],
-  "why": "95 dh is less than 100, so the riyals stay QR 6.",
+  "why": "25 dh + 25 dh = 50 dh.",
   "say": [
-   "Huda: QR 5 and 75 dh.",
-   "Ali: QR 1 and 20 dh.",
-   "QR 6 and 95 dh."
+   "QR 5",
+   "and QR 1 make QR 6.",
+   "Both ways make QR 6",
+   "and 50 dh."
   ],
-  "answer": "They have QR 6 and 95 dh altogether.",
-  "keep": [{"k": "gk", "p": [["row", ["t", "Huda", "r", 24], ["mon", ["n5", "c25", "c25", "c25"]], {"gap": 16}], ["eq", "25 + 25 + 25 = {b:75} dh", 34]]}, {"k": "gk", "p": [["row", ["t", "Ali", "b", 24], ["mon", ["n1", "c10", "c10"]], {"gap": 16}], ["eq", "10 + 10 = {b:20} dh", 34]]}, {"k": "gk", "p": [["tbl", [["", "Riyals", "Dirhams"], ["Huda", "5", "75"], ["Ali", "1", "20"], ["altogether", "?", "?"]], {"hl": [[3, 1], [3, 2]]}]]}, {"k": "gk", "p": [["tbl", [["", "Riyals", "Dirhams"], ["Huda", "5", "75"], ["Ali", "1", "20"], ["altogether", "6", "95"]], {"hl": [[3, 1], [3, 2]]}], ["eq", "QR {b:6} and {b:95} dh", 38]]}]
+  "answer": "Both ways make QR 6 and 50 dh. Also 6 notes of QR 1 and 5 coins of 10 dh.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M23 31h128v70h-128z", "o"], ["t", 87.0, 66, "QR 5", "k", 28], ["paint", "M163 31h128v70h-128z", "g"], ["t", 227.0, 66, "QR 1", "k", 28], ["paint", "M114 163a43 43 0 1 0 86 0a43 43 0 1 0 -86 0z", "y"], ["t", 157.0, 163, "50 dh", "k", 22], ["paint", "M349 31h128v70h-128z", "o"], ["t", 413.0, 66, "QR 5", "k", 28], ["paint", "M489 31h128v70h-128z", "g"], ["t", 553.0, 66, "QR 1", "k", 28], ["paint", "M389 163a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 431.0, 163, "25 dh", "k", 22], ["paint", "M493 163a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 535.0, 163, "25 dh", "k", 22]]}]}
  },
  "exit-0": {
   "goal": "We find: how much money in all.",

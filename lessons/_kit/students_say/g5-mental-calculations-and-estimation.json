@@ -32,6 +32,8 @@
   "8722090fe5": "I *round up*, / then take the extra off. / I added QR [2] too many. | QR [50] + QR [80] / = QR [130]. / Take off QR [2]: QR [128].",
   "a5bac8349f": "I can multiply / in *any order*. / 4 × 5 = [20] is easy. | 4 × 5 = [20]. / [20] × 23 = [460].",
   "159c87c6a6": "I round *both up*: / 30 × 60 = 1,800. | 29 and 59 are [less], / so 29 × 59 is [less] / than 1,800.",
-  "0636a39bec": "I round to / the nearest *100*. | 790 is about [800]. / 210 is about [200]. / [800] − [200] = [600]."
+  "0636a39bec": "I round to / the nearest *100*. | 790 is about [800]. / 210 is about [200]. / [800] − [200] = [600].",
+  "64fb05525b": "*Round* both numbers up. / Then take away 2. | [49] + [69] = 118",
+  "0e57efc9ac": "Look at the tens digit to *round*. | [790] − [310] ≈ 800 − 300"
  }
 }

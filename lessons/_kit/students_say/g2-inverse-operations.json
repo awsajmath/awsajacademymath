@@ -24,6 +24,8 @@
   "4fb1a3ddcb": "The greatest number / is the *whole*. / 24 and 51 make 75. | 51 + 24 = [75]. / 75 − 24 = [51]. / 75 − 51 = [24].",
   "d054817768": "I check a subtraction / with *addition*. | 63 + 32 = [95], [not 85]. / Saad is [not correct]. / 85 − 32 = [53].",
   "570b9770a6": "I check an addition / with *subtraction*. | 74 − 46 = [28], [not 38]. / Talal is [not correct]. / 46 + 38 = [84].",
-  "53a8babae9": "I take away *both parts*. / Then I *add back* to check. | 90 − 35 = [55]. / [55] − 25 = [30] pages left. / [30] + 25 + 35 = 90."
+  "53a8babae9": "I take away *both parts*. / Then I *add back* to check. | 90 − 35 = [55]. / [55] − 25 = [30] pages left. / [30] + 25 + 35 = 90.",
+  "41a6c66c82": "40 and 24 make 64. / Take 24 away. / 40 is left. | [40] + [24] = 64 / and 64 − [24] = [40]",
+  "7015cf6e0f": "35 + 28 = 63, / so 63 − 28 = 35. | [63] − [28] = [35]. / Check: [35] + [28] = 63"
  }
 }

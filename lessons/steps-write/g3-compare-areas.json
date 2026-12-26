@@ -330,36 +330,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the 2 playing fields and the difference.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Each school is 5 × 5 = 25 squares.",
-   "Main Street: 25 − 3 = 22 square units.",
-   "Main Road: 25 − 6 = 19 square units.",
-   "So 22 − 19 = 3. The difference is 3 square units."
+   "Draw B with 3 rows of 3. The area is 9.",
+   "A has 2 rows. It needs more than 9 squares.",
+   "Draw A with 2 rows of 6. The area is 12.",
+   "So 12 > 9, and A has the greater area."
   ],
-  "why": "The playing field is all the squares that are not garden.",
+  "why": "Area is the number of squares, not the number of rows.",
   "say": [
-   "Take away the garden squares.",
-   "22 squares and 19 squares.",
-   "The difference is 3 squares."
+   "Fewer rows can still cover more squares.",
+   "A = 12 squares B",
+   "= 9 squares"
   ],
-  "answer": "Main Street is 22 square units and Main Road is 19 square units. The difference is 3 square units.",
-  "pic": {
-   "fp": "1wssw5o",
-   "make": [
-    ["Make a school with 25 green tiles: 5 rows of 5.", {"k": "gk", "p": [["grid", 5, 5, {"f": [[0, 0, "g"], [1, 0, "g"], [2, 0, "g"], [3, 0, "g"], [4, 0, "g"], [0, 1, "g"], [1, 1, "g"], [2, 1, "g"], [3, 1, "g"], [4, 1, "g"], [0, 2, "g"], [1, 2, "g"], [2, 2, "g"], [3, 2, "g"], [4, 2, "g"], [0, 3, "g"], [1, 3, "g"], [2, 3, "g"], [3, 3, "g"], [4, 3, "g"], [0, 4, "g"], [1, 4, "g"], [2, 4, "g"], [3, 4, "g"], [4, 4, "g"]]}]]}],
-    ["Main Street has a garden of 3 squares. Use 3 orange tiles for it.", {"k": "gk", "p": [["grid", 5, 5, {"f": [[0, 0, "o"], [1, 0, "o"], [2, 0, "o"], [3, 0, "g"], [4, 0, "g"], [0, 1, "g"], [1, 1, "g"], [2, 1, "g"], [3, 1, "g"], [4, 1, "g"], [0, 2, "g"], [1, 2, "g"], [2, 2, "g"], [3, 2, "g"], [4, 2, "g"], [0, 3, "g"], [1, 3, "g"], [2, 3, "g"], [3, 3, "g"], [4, 3, "g"], [0, 4, "g"], [1, 4, "g"], [2, 4, "g"], [3, 4, "g"], [4, 4, "g"]]}]]}],
-    ["Make Main Road the same way. Its garden has 6 orange tiles.", {"k": "gk", "p": [["grid", 11, 5, {"f": [[0, 0, "o"], [1, 0, "o"], [2, 0, "o"], [3, 0, "g"], [4, 0, "g"], [0, 1, "g"], [1, 1, "g"], [2, 1, "g"], [3, 1, "g"], [4, 1, "g"], [0, 2, "g"], [1, 2, "g"], [2, 2, "g"], [3, 2, "g"], [4, 2, "g"], [0, 3, "g"], [1, 3, "g"], [2, 3, "g"], [3, 3, "g"], [4, 3, "g"], [0, 4, "g"], [1, 4, "g"], [2, 4, "g"], [3, 4, "g"], [4, 4, "g"], [6, 0, "g"], [7, 0, "g"], [8, 0, "g"], [9, 0, "g"], [10, 0, "g"], [6, 1, "g"], [7, 1, "g"], [8, 1, "g"], [9, 1, "g"], [10, 1, "g"], [6, 2, "g"], [7, 2, "g"], [8, 2, "g"], [9, 2, "o"], [10, 2, "o"], [6, 3, "g"], [7, 3, "g"], [8, 3, "g"], [9, 3, "o"], [10, 3, "o"], [6, 4, "g"], [7, 4, "g"], [8, 4, "g"], [9, 4, "o"], [10, 4, "o"]]}]]}],
-    ["Count the green tiles in each school. Find the difference.", {"k": "gk", "p": [["grid", 11, 5, {"f": [[0, 0, "o"], [1, 0, "o"], [2, 0, "o"], [3, 0, "g"], [4, 0, "g"], [0, 1, "g"], [1, 1, "g"], [2, 1, "g"], [3, 1, "g"], [4, 1, "g"], [0, 2, "g"], [1, 2, "g"], [2, 2, "g"], [3, 2, "g"], [4, 2, "g"], [0, 3, "g"], [1, 3, "g"], [2, 3, "g"], [3, 3, "g"], [4, 3, "g"], [0, 4, "g"], [1, 4, "g"], [2, 4, "g"], [3, 4, "g"], [4, 4, "g"], [6, 0, "g"], [7, 0, "g"], [8, 0, "g"], [9, 0, "g"], [10, 0, "g"], [6, 1, "g"], [7, 1, "g"], [8, 1, "g"], [9, 1, "g"], [10, 1, "g"], [6, 2, "g"], [7, 2, "g"], [8, 2, "g"], [9, 2, "o"], [10, 2, "o"], [6, 3, "g"], [7, 3, "g"], [8, 3, "g"], [9, 3, "o"], [10, 3, "o"], [6, 4, "g"], [7, 4, "g"], [8, 4, "g"], [9, 4, "o"], [10, 4, "o"]]}]]}]
-   ],
-   "see": [
-    ["Look at the 2 schools. Brown is the garden. Green is the playing field.", {"k": "own"}],
-    ["Main Street has 25 squares. The garden is 3 squares. The rest is the playing field.", [{"k": "own", "marks": [["ring", 2, 2, 88, 32]], "h": 150}, {"k": "bar", "rows": [{"lab": "Main Street", "top": "25", "parts": [[3, "3", "n"], [22, "?", "g"]]}]}]],
-    ["Main Road has 25 squares. The garden is 6 squares. The rest is the playing field.", [{"k": "own", "marks": [["ring", 274, 58, 60, 88]], "h": 150}, {"k": "bar", "rows": [{"lab": "Main Road", "top": "25", "parts": [[6, "6", "n"], [19, "?", "g"]]}]}]],
-    ["Put the 2 playing fields side by side. The dashed part is the difference.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "Main Street", "parts": [[22, "?", "g"]]}, {"lab": "Main Road", "parts": [[19, "?", "g"], [3, "?", "w", "d"]]}]}]],
-    ["So write the 2 playing fields. Then subtract to find the difference.", {"k": "own"}]
-   ]
-  }
+  "answer": "A = 12 squares B = 9 squares. Example: A has rows of 6. B has rows of 3.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A = ? squares B = 9 squares"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A = ? squares B = 9 squares"]}], [{"k": "own"}, {"k": "eq", "rows": ["A = ? squares B = 9 squares"]}], {"k": "own"}, [{"k": "own", "marks": [["fill", 93.125, 44.25, 247.5, 82.5, "y"], ["path", "M93.12 44.25h247.5v82.5h-247.5z", "r"], ["t", 216.875, 85.5, "A = 12", "k", 26], ["fill", 93.125, 168.0, 123.75, 123.75, "y"], ["path", "M93.12 168h123.75v123.75h-123.75z", "r"], ["t", 155.0, 229.875, "B = 9", "k", 26]]}, {"k": "eq", "rows": ["A = 12 squares B = 9 squares"]}]]}
  },
  "youdo-5": {
   "goal": "We decide: is each sentence about A and B true or false?",

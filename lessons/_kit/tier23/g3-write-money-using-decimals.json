@@ -27,6 +27,8 @@
   "97dcd5b0a3": "Fewer: draw the notes only for QR 6. Then the coins for 46 dh.",
   "c53955cab8": "Smaller: 2 coins of 0.50 make QR 1 first. Then 3 coins.",
   "e6a78ff6f2": "Smaller: count 1 jump = 10 dh, 2 jumps = 20 dh first. Then 7 jumps.",
-  "2b3553410b": "Fewer: count the notes only and say QR 15. Then count the coins."
+  "2b3553410b": "Fewer: count the notes only and say QR 15. Then count the coins.",
+  "8cd815f298": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "198010d6c3": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

@@ -27,6 +27,8 @@
   "79c4c0df44": "Same glasses: / *higher* water / is more volume. | A < B is [True]. / A = C is [True].",
   "b13bdd16c1": "Different shapes: / looking is not enough. / I [pour] to check. | I circle / [pour one into the other].",
   "e4548f950d": "I find / the *least* first. | [C], [A], [B].",
-  "316ea6de46": "*Nearly empty* / means a little water. | [B] is nearly empty."
+  "316ea6de46": "*Nearly empty* / means a little water. | [B] is nearly empty.",
+  "787a765f07": "A is half *full*. / Look at the line. | B > A and C < [A].",
+  "8de5ae8f9e": "Think of things that hold water. | The [bottle] holds more than the cup / and less than the bucket."
  }
 }

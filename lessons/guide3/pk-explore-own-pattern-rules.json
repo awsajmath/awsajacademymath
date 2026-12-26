@@ -15,8 +15,9 @@
   {"n": 13, "say": "Read each line with me.", "ask": "Which line is a pattern?", "look_for": {"right": "The top line is a pattern; the bottom line is not.", "mistake": "Picks the bottom line: does not check for a repeat."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "What comes first?", "look_for": {"right": "shell, stone, shell, stone", "mistake": "Changes the order."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What color comes first?", "look_for": {"right": "purple, red, green", "mistake": "Changes the order."}},
-  {"n": 16, "say": "Let's check our answers.", "ask": "What color is first in the rule?", "look_for": {"right": "1: shell, stone, shell, stone · 2: purple, red, green", "mistake": "Colors red, purple, green: changes the order."}},
-  {"n": 17, "say": "Copy the pattern and say the rule.", "ask": "What is the rule?", "look_for": {"right": "Stone, shell, shell; stone, shell, shell. The rule is stone, shell, shell.", "mistake": "Copies stone, shell: misses the second shell."}},
-  {"n": 18, "say": "Read each line with me.", "ask": "Which line is a pattern?", "look_for": {"right": "The top line: cup, spoon, again and again.", "mistake": "Circles the bottom line: does not check for a repeat."}},
-  {"n": 19, "say": "Color the cubes with the same rule.", "ask": "How many colors do you need?", "look_for": {"right": "2 colors: same, same, different, like red, red, blue.", "mistake": "Uses 3 colors: one for each cube."}}
+  {"n": 16, "say": "Use 2 or 3 colors. Do it again and again.", "ask": "What part comes again and again?", "look_for": {"right": "My rule is red, red, green. Red, green or red, blue, green also works.", "mistake": "Colors with no part that comes again."}},
+  {"n": 17, "say": "Let's check our answers.", "ask": "What color is first in the rule?", "look_for": {"right": "1: shell, stone, shell, stone · 2: purple, red, green · 3: My rule is red, red, green. Red, green or red, blue, green also works.", "mistake": "Colors red, purple, green: changes the order."}},
+  {"n": 18, "say": "Copy the pattern and say the rule.", "ask": "What is the rule?", "look_for": {"right": "Stone, shell, shell; stone, shell, shell. The rule is stone, shell, shell.", "mistake": "Copies stone, shell: misses the second shell."}},
+  {"n": 19, "say": "Read each line with me.", "ask": "Which line is a pattern?", "look_for": {"right": "The top line: cup, spoon, again and again.", "mistake": "Circles the bottom line: does not check for a repeat."}},
+  {"n": 20, "say": "Color the cubes with the same rule.", "ask": "How many colors do you need?", "look_for": {"right": "2 colors: same, same, different, like red, red, blue.", "mistake": "Uses 3 colors: one for each cube."}}
  ]}

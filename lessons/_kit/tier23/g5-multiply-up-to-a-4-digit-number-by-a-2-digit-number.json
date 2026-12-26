@@ -24,6 +24,8 @@
   "f041b55ad6": "Fewer: estimate only: 1,000 × 40 and 2,000 × 30. Ask, which is greater?",
   "97d79dcc65": "Give the first step: 230 × 17 = 3,910 is written. Student subtracts 1,250.",
   "f9c1b6bbb7": "Prerequisite first: count the digits in 10,000. Then ask, is it 6 digits?",
-  "e17151d10a": "Smaller: 356 × 7 first, alone. Then 356 × 40."
+  "e17151d10a": "Smaller: 356 × 7 first, alone. Then 356 × 40.",
+  "21efbe231e": "Give the first number. The student finds the rest, then tries a different first number.",
+  "e0c50d1516": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

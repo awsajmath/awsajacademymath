@@ -27,6 +27,8 @@
   "65aec654ce": "Prerequisite first: show 2.80 and 2.8 on 2 hundred squares. Ask, are they the same? Then add 1.62 + 1.18.",
   "75d275889c": "Fewer: add the hundredths only, 3 + 2 = 5. Ask, does it match the 5 in 3.85?",
   "78bf8be8ca": "Give the first step: the hundredths, 5 + 3 = 8, are done. Student adds the tenths and exchanges.",
-  "ca380a078a": "Give the first step: the hundredths, 7 + 8 = 15, are done with the 1 tenth written. Student adds the tenths."
+  "ca380a078a": "Give the first step: the hundredths, 7 + 8 = 15, are done with the 1 tenth written. Student adds the tenths.",
+  "7af3a8ec5c": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "257892f41e": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

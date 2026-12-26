@@ -497,34 +497,22 @@
   "fill": ["G", "H"]
  },
  "youdo-6": {
-  "goal": "We find: how many rays there are.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Find the endpoint O. Each ray starts at O.",
-   "Trace each ray from O to its arrow. Count each ray once.",
-   "So there are 3 rays."
+   "Draw 3 points that are not in a row.",
+   "Draw a line through A and B. It has 2 arrows.",
+   "Draw a ray from B through C. It has 1 arrow.",
+   "Draw a line segment from A to C. It has no arrows.",
+   "So I have line AB, ray BC and line segment AC."
   ],
-  "why": "Rays can share the same endpoint. Each arrow is a different ray.",
+  "why": "The arrows show where it goes on forever.",
   "say": [
-   "Each ray starts at O.",
-   "Each ray has 1 arrow.",
-   "I count the arrows."
+   "A line has 2 arrows.",
+   "A ray has 1.",
+   "line AB"
   ],
-  "answer": "There are 3 rays.",
-  "pic": {
-   "fp": "eixgwk",
-   "make": [
-    ["Put a sticky dot O on the desk.", {"k": "own", "marks": [["fill", 0, 0, 360, 224, "w"], ["dot", 180, 170, "g"], ["t", 180, 200, "O", "k", 30]], "crop": [0, 0, 360, 224]}],
-    ["Look at the card. Lay a string from O for each ray.", {"k": "own", "marks": [["fill", 0, 0, 360, 224, "w"], ["line", 180, 170, 39, 118.7, "o"], ["line", 180, 170, 154, 22.3, "o"], ["line", 180, 170, 321, 118.7, "o"], ["dot", 180, 170, "g"], ["t", 180, 200, "O", "k", 30]], "crop": [0, 0, 360, 224]}],
-    ["Touch each string at O. Move your finger along it. Count the strings.", {"k": "own", "marks": [["fill", 0, 0, 360, 224, "w"], ["line", 180, 170, 39, 118.7, "o"], ["line", 180, 170, 154, 22.3, "o"], ["line", 180, 170, 321, 118.7, "o"], ["dot", 180, 170, "g"], ["t", 180, 200, "O", "k", 30], ["ring", 163.0, 153.0, 34, 34]], "crop": [0, 0, 360, 224]}]
-   ],
-   "see": [
-    ["Look at point O. Each ray starts at this endpoint.", {"k": "own", "marks": [["ring", 156.0, 153.0, 44, 62]], "crop": [0, 0, 360, 224]}],
-    ["Trace one ray from O to its arrow. Count: 1.", {"k": "own", "marks": [["line", 180, 170, 43, 120.2, "r"], ["t", 100, 122, "1", "r", 25]], "crop": [0, 0, 360, 224]}],
-    ["Trace the next ray from O to its arrow. Count: 2.", {"k": "own", "marks": [["line", 180, 170, 43, 120.2, "r"], ["t", 100, 122, "1", "r", 25], ["line", 180, 170, 155, 27, "g"], ["t", 140, 95, "2", "r", 25]], "crop": [0, 0, 360, 224]}],
-    ["So trace each ray that is left. Count on. Write how many rays.", {"k": "own", "marks": [["line", 180, 170, 43, 120.2, "r"], ["t", 100, 122, "1", "r", 25], ["line", 180, 170, 155, 27, "g"], ["t", 140, 95, "2", "r", 25], ["t", 262, 122, "?", "r", 25]], "crop": [0, 0, 360, 224]}]
-   ]
-  },
-  "fill": ["3"]
+  "answer": "Line AB · ray BC · line segment AC. Arrows: line 2, ray 1, line segment 0.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["line ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["line ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["line ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["line ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["line ?"]}], [{"k": "own", "marks": [["arrow", 183.63636363636363, 232.1818181818182, 598.1818181818181, 232.1818181818182, "r"], ["arrow", 456.3636363636364, 232.1818181818182, 41.81818181818182, 232.1818181818182, "r"], ["arrow", 456.3636363636364, 232.1818181818182, 260.0, 35.81818181818182, "b"], ["line", 183.63636363636363, 232.1818181818182, 347.27272727272725, 123.0909090909091, "g"], ["dot", 183.63636363636363, 232.1818181818182, "k"], ["dot", 456.3636363636364, 232.1818181818182, "k"], ["dot", 347.27272727272725, 123.0909090909091, "k"], ["t", 183.63636363636363, 264.1818181818182, "A", "k", 30], ["t", 456.3636363636364, 264.1818181818182, "B", "k", 30], ["t", 373.27272727272725, 109.0909090909091, "C", "k", 30]]}, {"k": "eq", "rows": ["line AB", "ray BC", "line segment AC"]}]]}
  },
  "youdo-5": {
   "goal": "We find: how many line segments are in the house.",
@@ -643,5 +631,22 @@
     ["R and S are the 2 endpoints. The line segment stops here.", {"k": "own", "marks": [["ring", 50, 108, 36, 36], ["ring", 242, 60, 36, 36]], "crop": [0, 0, 328, 175]}],
     ["Put your ruler on R and S. The edge touches both dots.", {"k": "own", "marks": [["path", "M44.8 135L286 74.7L292 99L51 159.3Z", "g"]], "crop": [0, 0, 328, 175]}],
     ["So start at R. Draw a straight line. Where do you stop?", {"k": "own", "marks": [["path", "M44.8 135L286 74.7L292 99L51 159.3Z", "g"], ["line", 68, 126, 164, 102, "b"], ["ring", 242, 60, 36, 36]], "crop": [0, 0, 328, 175]}]]}
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Start at P. Go through Q. That is ray PQ.",
+   "Start at Q. Go through R. That is ray QR.",
+   "Start at Q. Go the other way. That is ray QP.",
+   "So 3 different rays are PQ, QR and QP."
+  ],
+  "why": "The first letter is the point where the ray starts.",
+  "say": [
+   "Start at a point.",
+   "Go one way forever.",
+   "ray PQ"
+  ],
+  "answer": "Ray PQ · ray QR · ray QP. Also ray RQ. Ray PQ and ray PR are the same ray.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["arrow", 310, 60, 616, 60, "r"], ["dot", 310, 60, "r"], ["dot", 470, 60, "r"], ["t", 540, 28, "ray QR", "r", 26]]}, {"k": "eq", "rows": ["ray PQ", "ray QR", "ray QP"]}]]}
  }
 }

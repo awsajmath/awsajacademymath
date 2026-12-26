@@ -308,21 +308,22 @@
   "keep": [{"k": "gk", "p": [["opt", ["a) 25", "b) 40", "c) 45"]]]}, 0, 1, 2, {"k": "gk", "p": [["opt", ["a) 25", ["b) 40", "now"], "c) 45"]], ["t", "40 is in the 5s and in the 10s"]]}]
  },
  "youdo-6": {
-  "goal": "We find: how much Ali spends.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Pens: 3 × 5 = 15 dh.",
-   "Books: 2 × 10 = 20 dh.",
-   "Add the 2 totals: 15 + 20.",
-   "So Ali spends 35 dh."
+   "Pick 2 books: 2 × 10 = 20 dh.",
+   "40 − 20 = 20 dh is left for pens.",
+   "4 × 5 = 20, so buy 4 pens.",
+   "So 4 pens and 2 books cost 40 dh."
   ],
-  "why": "First find each total. Then put them together.",
+  "why": "2 fives make 1 ten.",
   "say": [
-   "3 × 5 = 15.",
-   "2 × 10 = 20.",
-   "15 + 20 = 35 dh."
+   "2 pens cost",
+   "the same as 1 book.",
+   "4 pens and 2 books",
+   "= 40 dh"
   ],
-  "answer": "Ali spends 35 dh.",
-  "keep": [{"k": "gk", "p": [["bar", [["pens 15", [[5, "5", "r"], [5, "5", "r"], [5, "5", "r"]]], ["books ?", [[10, "10", "b"], [10, "10", "b"]]]]]]}, {"k": "gk", "p": [["bar", [["pens 15", [[5, "5", "r"], [5, "5", "r"], [5, "5", "r"]]], ["books 20", [[10, "10", "b"], [10, "10", "b"]]]]]]}, {"k": "gk", "p": [["bar", [["", [[15, "pens 15", "r"], [20, "books 20", "b"]]]], {"top": "?"}]]}, {"k": "gk", "p": [["bar", [["", [[15, "pens 15", "r"], [20, "books 20", "b"]]]], {"top": "35 dh"}]]}]
+  "answer": "4 pens and 2 books = 40 dh · 2 pens and 3 books = 40 dh. 6 pens and 1 book also works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? pens and 2 books = 40 dh"]}]], "write": [{"k": "eq", "rows": ["? pens and 2 books = 40 dh"]}, {"k": "eq", "rows": ["? pens and 2 books = 40 dh"]}, {"k": "eq", "rows": ["4 pens and 2 books = 40 dh"]}, {"k": "eq", "rows": ["4 pens and 2 books = 40 dh", "2 pens and 3 books = 40 dh"]}]}
  },
  "ido-1": {
   "goal": "We find: the missing numbers. 6 × 10 = ? × 5",
@@ -377,5 +378,22 @@
     [{"k": "own", "marks": [["line", 56, 90, 70, 90, "r"], ["line", 56, 138, 70, 138, "r"], ["line", 56, 186, 70, 186, "r"], ["path", "M140 76L150 87L169 63", "g"], ["path", "M340 124L350 135L369 111", "g"], ["path", "M140 172L150 183L169 159", "g"]], "h": 210}, {"k": "tab", "head": ["", "Numbers", "Ones digit"], "rows": [["5s", "5, 10, 15, 20", "5 or 0"], ["10s", "10, 20, 30, 40", "0"]], "first": true}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick 2 tens: 2 × 10 = 20.",
+   "Count in 5s to 20: 5, 10, 15, 20.",
+   "That is 4 fives.",
+   "So 2 × 10 = 4 × 5."
+  ],
+  "why": "1 ten is 2 fives, so we need 2 times as many fives.",
+  "say": [
+   "1 ten",
+   "is the same as 2 fives.",
+   "2 × 10 = 4 × 5"
+  ],
+  "answer": "2 × 10 = 4 × 5 · 3 × 10 = 6 × 5 · 6 × 10 = 12 × 5. You need 2 times as many fives as tens.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 × 10 = ? × 5"]}]], "write": [{"k": "eq", "rows": ["2 × 10 = ? × 5"]}, {"k": "eq", "rows": ["2 × 10 = ? × 5"]}, {"k": "eq", "rows": ["2 × 10 = 4 × 5"]}, {"k": "eq", "rows": ["2 × 10 = 4 × 5", "3 × 10 = 6 × 5", "6 × 10 = 12 × 5"]}]}
  }
 }

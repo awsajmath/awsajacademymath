@@ -21,6 +21,8 @@
   "4e0a204bcd": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "8f7a473ccb": "Give the first step: 3 + 5 = 8 is written. Student says true or false, then finds 3 and 6.",
   "584b988454": "Assessment: no change to the task. Read it aloud; answer by pointing or saying.",
-  "f425727ebe": "Prerequisite first: bonds to 10 with 9 + 1 and 8 + 2. Then 3 and what make 10?"
+  "f425727ebe": "Prerequisite first: bonds to 10 with 9 + 1 and 8 + 2. Then 3 and what make 10?",
+  "4e3708fdbc": "Do 1 way together. Then the student makes a different one.",
+  "65d50159bb": "Do 1 way together. Then the student makes a different one."
  }
 }

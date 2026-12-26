@@ -33,6 +33,8 @@
   "92a4295ad4": "27 is between 0 and 100. / It is *closer* to 0. | 27 rounds to [0].",
   "a0419b9008": "840 does not end in 00. / 842 is *closer* to 800. | 842 rounds to [800]. / Aisha is [not right].",
   "a5bb8a3437": "460 is between / 400 and 500. / It is *after halfway*. | 460 rounds to [500].",
-  "596540f53c": "36 is before halfway. / 36 rounds to [0]. | *Halfway* goes to the next hundred. / 350 rounds to [400]."
+  "596540f53c": "36 is before halfway. / 36 rounds to [0]. | *Halfway* goes to the next hundred. / 350 rounds to [400].",
+  "7d1589b53a": "575 is past 550, / so it rounds to 600. | [575]",
+  "0925268b34": "Look at the tens. / 5 tens or more goes up. | [834] and [843] round to [800]."
  }
 }

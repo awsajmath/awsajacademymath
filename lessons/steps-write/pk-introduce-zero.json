@@ -434,28 +434,35 @@
   }
  },
  "youdo-4": {
-  "goal": "We find: the pictures that show zero.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Look at A, B and C.",
-   "Look at each one. How many?",
-   "So A and C show 0. Circle them."
+   "Look at the picture.",
+   "I look for cats. I cannot see any.",
+   "I look for cars. I cannot see any.",
+   "So there are zero cats and zero cars."
   ],
-  "why": "Zero means none: no dots and no fingers up.",
+  "why": "When there are none, the number is zero.",
   "say": [
-   "A has no dots.",
-   "C has no fingers up.",
-   "Both show zero."
+   "Zero means you cannot see any.",
+   "There are zero cats."
   ],
-  "answer": "A (the empty five frame) and C (the closed hand) show zero.",
-  "pic": {
-   "fp": "1my5zew",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -8, 734, 162]},
-    {"k": "own", "crop": [-6, -8, 734, 162], "marks": [["t", 166, 73, "?", "k", 30], ["t", 440, 72, "1", "k", 22], ["t", 472, 66, "2", "k", 22], ["t", 690, 40, "?", "k", 30]]},
-    {"k": "own", "crop": [-6, -8, 734, 162], "marks": [["t", 166, 73, "0", "b", 44], ["t", 440, 72, "1", "k", 22], ["t", 472, 66, "2", "k", 22], ["t", 690, 40, "0", "b", 40], ["path", "M57 31h232a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-232a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "b"], ["path", "M623 2h87a14 14 0 0 1 14 14v114a14 14 0 0 1 -14 14h-87a14 14 0 0 1 -14 -14v-114a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "There are zero cats · There are zero cars. Anything not in the picture works.",
+  "pic": {"first": true, "see": [], "write": [[{"k": "own"}, {"k": "eq", "rows": ["There are zero ?."]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["There are zero cats.", "There are zero cars."]}]]}
+ },
+ "youdo-5": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 3 dates on the first plate.",
+   "Draw 2 dates on the last plate.",
+   "Leave the middle plate empty.",
+   "So the middle plate has zero dates."
+  ],
+  "why": "Zero means there are none.",
+  "say": [
+   "Zero means no dates at all.",
+   "The middle plate has zero dates."
+  ],
+  "answer": "The middle plate has zero dates. Any 1 of the 3 plates can be empty.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M46.2 105a16.8 28 0 1 0 33.6 0a16.8 28 0 1 0 -33.6 0z", "o"], ["paint", "M90.2 105a16.8 28 0 1 0 33.6 0a16.8 28 0 1 0 -33.6 0z", "o"], ["paint", "M134.2 105a16.8 28 0 1 0 33.6 0a16.8 28 0 1 0 -33.6 0z", "o"], ["paint", "M488.2 105a16.8 28 0 1 0 33.6 0a16.8 28 0 1 0 -33.6 0z", "o"], ["paint", "M544.2 105a16.8 28 0 1 0 33.6 0a16.8 28 0 1 0 -33.6 0z", "o"]]}]}
  }
 }

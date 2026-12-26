@@ -28,6 +28,8 @@
   "5e8bbf7550": "Prerequisite first: 15 × 3 = 45, so 15 is a factor of 45. Then check 5.",
   "f5b704b32e": "Give the fact: 5 × 8 = 40 is written. Student adds 1 more 8.",
   "9ad9840cf3": "Partly done: the factors of 25 are written. Student lists the factors of 35 and finds the common ones.",
-  "766a6ad873": "Partly done: the factors of 20 are written. Student lists the factors of 50 and finds the greatest common one."
+  "766a6ad873": "Partly done: the factors of 20 are written. Student lists the factors of 50 and finds the greatest common one.",
+  "d195a24818": "Give the first number. The student finds the rest, then tries a different first number.",
+  "19446b06dd": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

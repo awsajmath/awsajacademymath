@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Check each card: multiply or divide 9 and 12 by the same number.",
-   "ask": "Which fractions are equivalent to 9/12?",
+   "say": "Multiply the top and the bottom by the same number.",
+   "ask": "What do you multiply 2 by to get 8?",
    "look_for": {
-    "right": "18/24 , 81/108 , 3/4",
-    "mistake": "Circles 12/15: adds 3 to both numbers, which does not keep the value."
+    "right": "1/2 = 4/8 · 2/3 = 4/6 · 3/4 = 6/8. Also 1 half and 3 sixths, or 1 third and 2 sixths.",
+    "mistake": "Multiplies only the denominator."
    }
   },
   {
@@ -204,7 +204,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What are the equivalent fractions in problem 1?",
    "look_for": {
-    "right": "1: 1/2 = 2/4 = 4/8 · 2: Yes. 1/3 = 2/6 · 3: × 5 and × 5. Yes. · 4: × 2 and × 3. No. · 5: ÷ 3 and ÷ 3. Yes. · 6: 4/32 , 100/800 , 5/40 · 7: Both are equivalent to 4/5 : 16/20 = 4/5 (÷ 4 top and bottom) and 20/25 = 4/5 (÷ 5 top and bottom) . So they are equivalent. · 8: 18/24 , 81/108 , 3/4",
+    "right": "1: 1/2 = 2/4 = 4/8 · 2: Yes. 1/3 = 2/6 · 3: × 5 and × 5. Yes. · 4: × 2 and × 3. No. · 5: ÷ 3 and ÷ 3. Yes. · 6: 4/32 , 100/800 , 5/40 · 7: Both are equivalent to 4/5 : 16/20 = 4/5 (÷ 4 top and bottom) and 20/25 = 4/5 (÷ 5 top and bottom) . So they are equivalent. · 8: 1/2 = 4/8 · 2/3 = 4/6 · 3/4 = 6/8. Also 1 half and 3 sixths, or 1 third and 2 sixths.",
     "mistake": "Counts the whole row, not the shaded part."
    }
   },
@@ -237,6 +237,15 @@
   },
   {
    "n": 27,
+   "say": "Do the same to the top and the bottom.",
+   "ask": "What times your numerator makes 12?",
+   "look_for": {
+    "right": "3/4 = 12/16 · 2/4 = 12/24 · 1/4 = 12/48. These are the only 3 ways with whole numbers.",
+    "mistake": "Uses × 4 for the top and × 3 for the bottom."
+   }
+  },
+  {
+   "n": 28,
    "say": "Check both arrows for each fraction.",
    "ask": "Which fractions are equivalent to 5/7?",
    "look_for": {

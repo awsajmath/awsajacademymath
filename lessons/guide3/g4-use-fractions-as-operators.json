@@ -165,15 +165,24 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is 1/4 of 20?",
+   "say": "2 thirds × 18 is the same as 2 thirds of 18.",
+   "ask": "If 2 thirds is 12, what is 1 third?",
    "look_for": {
-    "right": "1: 5. 5. · 2: 10. 10. · 3: 18 (24 ÷ 4 = 6, 6 × 3 = 18) · 4: 2/3 of 9. 9 × 2/3 . 18/3 . (All are 6.) · 5: Both: 126 ÷ 7 = 18 and 6 × 3 = 18. Amna's way uses smaller numbers.",
-    "mistake": "Writes 80: multiplies 4 × 20."
+    "right": "2/3 × 18 = 12 · 3/4 × 16 = 12 · 1/2 × 24 = 12. Check: divide by the denominator. Then multiply by the numerator.",
+    "mistake": "Divides by the denominator, but forgets to multiply."
    }
   },
   {
    "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 1/4 of 20?",
+   "look_for": {
+    "right": "1: 5. 5. · 2: 10. 10. · 3: 18 (24 ÷ 4 = 6, 6 × 3 = 18) · 4: 2/3 of 9. 9 × 2/3 . 18/3 . (All are 6.) · 5: Both: 126 ÷ 7 = 18 and 6 × 3 = 18. Amna's way uses smaller numbers. · 6: 2/3 × 18 = 12 · 3/4 × 16 = 12 · 1/2 × 24 = 12. Check: divide by the denominator. Then multiply by the numerator.",
+    "mistake": "Writes 80: multiplies 4 × 20."
+   }
+  },
+  {
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "Are 3/5 of 10 and 10 × 3/5 the same?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Work out each one before you circle.",
    "ask": "Which ones are true?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Work out 3/10 × 5, then look at every choice.",
    "ask": "What is 3/10 of 5?",
    "look_for": {
@@ -200,16 +209,16 @@
    }
   },
   {
-   "n": 23,
-   "say": "Find each day's boxes first, then subtract.",
-   "ask": "How many boxes are left?",
+   "n": 24,
+   "say": "The boxes sold must be fewer than 15.",
+   "ask": "What is 1 half of 40?",
    "look_for": {
-    "right": "45 boxes",
-    "mistake": "Writes 75: finds the boxes sold, not the boxes left."
+    "right": "1/4 of 40 = 10 sold 30 left · 1/5 of 40 = 8 sold 32 left · 1/8 of 40 = 5 sold 35 left. Also 1 tenth: 4 sold and 36 left.",
+    "mistake": "Finds the boxes sold, but not the boxes left."
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Find 1 fifth of 25, then 4 fifths.",
    "ask": "What is 4/5 of 25?",
    "look_for": {

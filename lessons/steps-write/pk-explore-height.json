@@ -422,5 +422,23 @@
    ]
   },
   "note": "Any tower that starts on the ground and reaches higher than the purple tower is right."
+ },
+ "youdo-4": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Color a tower 5 squares tall.",
+   "Color one more tower 5 squares tall.",
+   "Color a tower 2 squares tall.",
+   "So 2 are the same height and 1 is shorter."
+  ],
+  "why": "Same height means they stop at the same place.",
+  "say": [
+   "Start all the towers",
+   "on the bottom line.",
+   "2 are the same height",
+   "and 1 is shorter."
+  ],
+  "answer": "2 are the same height and 1 is shorter. Any heights work. Count the squares to check.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M155 97.29h47.14v47.14h-47.14z", "r"], ["paint", "M155 144.43h47.14v47.14h-47.14z", "r"], ["paint", "M155 191.57h47.14v47.14h-47.14z", "r"], ["paint", "M155 238.71h47.14v47.14h-47.14z", "r"], ["paint", "M155 285.86h47.14v47.14h-47.14z", "r"], ["paint", "M296.43 97.29h47.14v47.14h-47.14z", "r"], ["paint", "M296.43 144.43h47.14v47.14h-47.14z", "r"], ["paint", "M296.43 191.57h47.14v47.14h-47.14z", "r"], ["paint", "M296.43 238.71h47.14v47.14h-47.14z", "r"], ["paint", "M296.43 285.86h47.14v47.14h-47.14z", "r"], ["paint", "M437.86 238.71h47.14v47.14h-47.14z", "b"], ["paint", "M437.86 285.86h47.14v47.14h-47.14z", "b"]]}]}
  }
 }

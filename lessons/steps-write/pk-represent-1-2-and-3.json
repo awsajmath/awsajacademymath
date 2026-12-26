@@ -456,29 +456,35 @@
   "note": "Any 3 cups colored is right."
  },
  "youdo-5": {
-  "goal": "We find: how to draw 2 spoons.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Look at the empty box.",
-   "Draw 1 spoon. Count: 1.",
-   "So draw 1 more. Now there are 2 spoons."
+   "Pick a cake for 1 candle.",
+   "Pick a cake for 2 candles.",
+   "Put 3 candles on the last cake.",
+   "So the cakes show 1, 2 and 3."
   ],
-  "why": "We draw 1 spoon, then 1 more. 1 and 1 more is 2.",
+  "why": "Each number has its own cake.",
   "say": [
-   "Draw 1 spoon.",
-   "Draw 1 more.",
-   "2 spoons."
+   "You pick the cake for each number.",
+   "The cakes show 1, 2 and 3."
   ],
-  "answer": "There are 2 spoons in the box.",
-  "pic": {
-   "fp": "1a10ipq",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -6, 400, 190]},
-    {"k": "own", "crop": [-6, -6, 400, 190], "marks": [["paint", "M145 70h10v62h-10Z", "n", 1], ["paint", "M133 52a17 25 0 1 0 34 0a17 25 0 1 0 -34 0Z", "n", 1], ["t", 150, 156, "1", "k", 34]]},
-    {"k": "own", "crop": [-6, -6, 400, 190], "marks": [["paint", "M145 70h10v62h-10Z", "n", 1], ["paint", "M133 52a17 25 0 1 0 34 0a17 25 0 1 0 -34 0Z", "n", 1], ["paint", "M235 70h10v62h-10Z", "n", 1], ["paint", "M223 52a17 25 0 1 0 34 0a17 25 0 1 0 -34 0Z", "n", 1], ["t", 150, 156, "1", "k", 34], ["t", 240, 156, "2", "b", 40]]}
-   ]
-  },
-  "note": "The spoons can be drawn anywhere in the box."
+  "answer": "The cakes show 1, 2 and 3. There are 6 ways to do it.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["line", 85.0, 98, 85.0, 58, "b"], ["paint", "M76 41a9 14 0 1 0 18 0a9 14 0 1 0 -18 0z", "y"], ["line", 129.0, 98, 129.0, 58, "b"], ["paint", "M120 41a9 14 0 1 0 18 0a9 14 0 1 0 -18 0z", "y"], ["line", 276.0, 98, 276.0, 58, "r"], ["paint", "M267 41a9 14 0 1 0 18 0a9 14 0 1 0 -18 0z", "y"], ["line", 320.0, 98, 320.0, 58, "r"], ["paint", "M311 41a9 14 0 1 0 18 0a9 14 0 1 0 -18 0z", "y"], ["line", 364.0, 98, 364.0, 58, "r"], ["paint", "M355 41a9 14 0 1 0 18 0a9 14 0 1 0 -18 0z", "y"], ["line", 533.0, 98, 533.0, 58, "g"], ["paint", "M524 41a9 14 0 1 0 18 0a9 14 0 1 0 -18 0z", "y"]]}]}
+ },
+ "youdo-6": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Pick 2. Draw 2 cups.",
+   "Draw 1 spoon for each cup.",
+   "Count the spoons: 1, 2.",
+   "So there are 2 cups and 2 spoons."
+  ],
+  "why": "1 for each makes the same number.",
+  "say": [
+   "1 spoon for each cup.",
+   "There are 2 cups and 2 spoons."
+  ],
+  "answer": "There are 2 cups and 2 spoons. 1 and 1, or 3 and 3, also work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M191 104C224.6 99.8 220.4 148.1 186.8 143.9", "b"], ["paint", "M132.2 87.2L195.2 87.2L188.9 164.9L138.5 164.9z", "b"], ["path", "M258 116.6L258 173.3", "k"], ["paint", "M243.3 97.7C243.3 85.53 249.88 75.65 258 75.65C266.12 75.65 272.7 85.53 272.7 97.7C272.7 109.87 266.12 119.75 258 119.75C249.88 119.75 243.3 109.87 243.3 97.7z", "y"], ["path", "M417 104C450.6 99.8 446.4 148.1 412.8 143.9", "b"], ["paint", "M358.2 87.2L421.2 87.2L414.9 164.9L364.5 164.9z", "b"], ["path", "M484 116.6L484 173.3", "k"], ["paint", "M469.3 97.7C469.3 85.53 475.88 75.65 484 75.65C492.12 75.65 498.7 85.53 498.7 97.7C498.7 109.87 492.12 119.75 484 119.75C475.88 119.75 469.3 109.87 469.3 97.7z", "y"]]}]}
  }
 }

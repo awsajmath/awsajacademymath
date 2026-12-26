@@ -25,6 +25,8 @@
   "bd16601692": "561 has *only 1 one*. / I take 3, / so the ones [run out]. | It crosses: [Yes]. / 560 − 2 = [558].",
   "754ed69499": "I *check* each fact. / 238 has enough ones. | 561 − 3 = 558 / is [true]. / 238 − 7 = [231], so [false].",
   "3d179daeed": "I jump back / to the *ten* first. / 5 is 1 and 4. | 341 − 1 = [340]. / [340] − 4 = [336].",
-  "4f4468fb4f": "I take the *ones* first. / 7 is 3 and 4. | 43 − 3 = [40]. / [40] − 4 = [36]."
+  "4f4468fb4f": "I take the *ones* first. / 7 is 3 and 4. | 43 − 3 = [40]. / [40] − 4 = [36].",
+  "2dc19c33ab": "Go from 37 up to 40. / Then go up more. | [42] − [5] = 37",
+  "daa0a60269": "Take the 4 ones first. | 34 − [6] = [28]"
  }
 }

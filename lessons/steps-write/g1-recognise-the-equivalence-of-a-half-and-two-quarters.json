@@ -509,58 +509,40 @@
   "fill": ["2"]
  },
  "youdo-6": {
-  "goal": "We find: 2/4 of a bar that has 2 equal parts.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The bar has 2 equal parts: halves.",
-   "Draw a line in each half: now 4 equal parts.",
-   "2/4 is 2 of the 4 parts.",
-   "So 2 fourths fill 1 half. Color 1 of the 2 parts."
+   "Each square has 4 equal parts.",
+   "2 fourths is 2 of the parts.",
+   "Color the 2 top parts.",
+   "So color 2 other parts in the next squares."
   ],
-  "why": "2/4 is the same amount as 1/2, so 1 of the 2 parts is colored.",
+  "why": "Any 2 of the 4 equal parts make 2 fourths, the same amount as 1 half.",
   "say": [
-   "2 fourths equals 1 half.",
-   "I color 1 part."
+   "Color any 2",
+   "of the 4 equal parts.",
+   "Color 2 other parts",
+   "in the next squares."
   ],
-  "answer": "Color 1 of the 2 parts, because 2/4 is the same amount as 1/2.",
-  "pic": {
-   "fp": "62r5z6",
-   "make": [
-    ["Fold a paper strip in half. It has 2 equal parts.", {"k": "frac", "items": [[0, 2]]}],
-    ["Fold it again and open it. How many parts now?", [{"k": "frac", "items": [[0, 4]]}, {"k": "eq", "rows": ["? equal parts"]}]],
-    ["Now it has 4 equal parts. Color 1 part.", [{"k": "frac", "items": [[1, 4]]}, {"k": "eq", "rows": ["4 equal parts"]}]],
-    ["Color until you have 2/4. How many halves is that?", {"k": "frac", "items": [[0, 2, "halves"], [1, 4, "fourths"]]}]
-   ],
-   "see": [
-    ["Look at the bar. It has 2 equal parts.", {"k": "own"}],
-    ["We need 2/4. Draw a line in each half. How many parts now?", [{"k": "own", "marks": [["line", 59, 4, 59, 104, "r"], ["line", 169, 4, 169, 104, "r"]], "h": 250}, {"k": "eq", "rows": ["? equal parts"]}]],
-    ["Now there are 4 equal parts. Each part is 1 fourth.", [{"k": "own", "marks": [["line", 59, 4, 59, 104, "r"], ["line", 169, 4, 169, 104, "r"], ["t", 31.5, 54, "1/4", "b", 24], ["t", 86.5, 54, "1/4", "b", 24], ["t", 141.5, 54, "1/4", "b", 24], ["t", 196.5, 54, "1/4", "b", 24]], "h": 250}, {"k": "eq", "rows": ["4 equal parts"]}]],
-    ["2/4 means 2 of the 4 parts. Start with this part.", {"k": "own", "marks": [["line", 59, 4, 59, 104, "r"], ["line", 169, 4, 169, 104, "r"], ["path", "M4 4H59V104H4Z", "b"], ["t", 31.5, 54, "1", "b", 28], ["t", 86.5, 54, "?", "b", 28]]}],
-    ["So color 2 of the fourths. See how many halves you fill.", {"k": "own", "marks": [["line", 59, 4, 59, 104, "r"], ["line", 169, 4, 169, 104, "r"], ["path", "M4 4H59V104H4Z", "b"], ["t", 31.5, 54, "1", "b", 28], ["t", 86.5, 54, "?", "b", 28]]}]
-   ],
-   "write": [
-    {"k": "own"},
-    [{"k": "own", "marks": [["line", 59, 4, 59, 104, "r"], ["line", 169, 4, 169, 104, "r"]], "h": 250}, {"k": "eq", "rows": ["? equal parts"]}],
-    {"k": "own", "marks": [["line", 59, 4, 59, 104, "r"], ["line", 169, 4, 169, 104, "r"], ["path", "M4 4H59V104H4Z", "b"], ["t", 31.5, 54, "1", "b", 28], ["t", 86.5, 54, "?", "b", 28]]},
-    [{"k": "own", "marks": [["fill", 4, 4, 110, 100, "b"], ["fill", 4, 4, 110, 100, "b"], ["line", 59, 4, 59, 104, "r"], ["line", 169, 4, 169, 104, "r"], ["path", "M4 4H114V104H4Z", "b"], ["t", 31.5, 54, "1/4", "b", 24], ["t", 86.5, 54, "1/4", "b", 24]], "h": 250}, {"k": "gk", "p": [["eq", "2 fourths = {b:1 half}", 34]]}]
-   ]
-  }
+  "answer": "Color 2 other parts in the next squares. There are 6 ways. Each way is 1 half too.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M6.0 4h90v90h-90z", "b"], ["paint", "M96.0 4h90v90h-90z", "b"], ["paint", "M230.0 4h90v90h-90z", "b"], ["paint", "M230.0 94h90v90h-90z", "b"], ["paint", "M454.0 4h90v90h-90z", "b"], ["paint", "M544.0 94h90v90h-90z", "b"]]}]}
  },
  "youdo-7": {
-  "goal": "We find: 2/4 of 8 dirhams.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Share 8 dirhams into 4 equal groups: 2 in each.",
-   "2/4 means take 2 groups.",
-   "Add: 2 + 2 = 4.",
-   "So 2/4 of 8 dirhams is 4 dirhams."
+   "Pick 16. Make 2 equal groups: 8 in each. 1 half is 8.",
+   "Make 4 equal groups: 4 in each.",
+   "2 fourths is 2 groups: 4 + 4 = 8.",
+   "So 1 half of 16 and 2 fourths of 16 are both 8."
   ],
-  "why": "8 dirhams in 4 equal groups has 2 in each, and 2 groups is 4 dirhams.",
+  "why": "2 fourths is the same amount as 1 half.",
   "say": [
-   "8 in 4 equal groups.",
-   "Each group has 2.",
-   "2 fourths of 8",
-   "is 4 dirhams."
+   "Make 2 equal groups.",
+   "Then make 4 equal groups.",
+   "1/2 of 4 = 2 · 2/4",
+   "of 4 = 2"
   ],
-  "answer": "2/4 of 8 dirhams is 4 dirhams."
+  "answer": "1/2 of 4 = 2 · 2/4 of 4 = 2 · 1/2 of 16 = 8 · 2/4 of 16 = 8. Check: both answers are the same.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1/2 of ? = 2 · 2/4 of ? = 2"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1/2 of ? = 2 · 2/4 of ? = 2"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["1/2 of 4 = 2 · 2/4 of 4 = 2", "1/2 of 16 = 8 · 2/4 of 16 = 8"]}]]}
  },
  "warm-0": {
   "goal": "We find: 8 + 7 = ?",

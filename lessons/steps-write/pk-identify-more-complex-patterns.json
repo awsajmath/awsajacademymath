@@ -416,5 +416,39 @@
     {"k": "own", "crop": [-8, -8, 644, 84], "marks": [["path", "M504 -4h40a14 14 0 0 1 14 14v46a14 14 0 0 1 -14 14h-40a14 14 0 0 1 -14 -14v-46a14 14 0 0 1 14 -14Z", "b"]]}
    ]
   }
+ },
+ "youdo-4": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Pick red and blue.",
+   "Color the first 3 beads red, red, blue.",
+   "Do it again: red, red, blue. And again.",
+   "So red, red, blue repeats."
+  ],
+  "why": "In a pattern the same part comes again and again.",
+  "say": [
+   "Color 3 beads.",
+   "Then do the same again.",
+   "Red, red, blue repeats."
+  ],
+  "answer": "Red, red, blue repeats. Red, blue, blue also works.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M17 42a31 31 0 1 0 62 0a31 31 0 1 0 -62 0z", "r"], ["paint", "M85 42a31 31 0 1 0 62 0a31 31 0 1 0 -62 0z", "r"], ["paint", "M153 42a31 31 0 1 0 62 0a31 31 0 1 0 -62 0z", "b"], ["paint", "M221 42a31 31 0 1 0 62 0a31 31 0 1 0 -62 0z", "r"], ["paint", "M289 42a31 31 0 1 0 62 0a31 31 0 1 0 -62 0z", "r"], ["paint", "M357 42a31 31 0 1 0 62 0a31 31 0 1 0 -62 0z", "b"], ["paint", "M425 42a31 31 0 1 0 62 0a31 31 0 1 0 -62 0z", "r"], ["paint", "M493 42a31 31 0 1 0 62 0a31 31 0 1 0 -62 0z", "r"], ["paint", "M561 42a31 31 0 1 0 62 0a31 31 0 1 0 -62 0z", "b"]]}]}
+ },
+ "youdo-5": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Draw a star in both empty cards.",
+   "Say it: star, star, flower, star, star, flower.",
+   "In the next row, draw a flower in both.",
+   "So both rows are patterns."
+  ],
+  "why": "The part that repeats must be the same each time.",
+  "say": [
+   "Draw the same thing",
+   "in both empty cards.",
+   "Both rows are patterns."
+  ],
+  "answer": "Both rows are patterns. A moon works too, if both gaps have a moon.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M159 16L169.58 41.44L197.04 43.64L176.12 61.56L182.51 88.36L159 74L135.49 88.36L141.88 61.56L120.96 43.64L148.42 41.44z", "y"], ["paint", "M141.9 147.7a17.1 17.1 0 1 0 34.2 0a17.1 17.1 0 1 0 -34.2 0z", "p"], ["paint", "M165.01 164.49a17.1 17.1 0 1 0 34.2 0a17.1 17.1 0 1 0 -34.2 0z", "p"], ["paint", "M156.18 191.66a17.1 17.1 0 1 0 34.2 0a17.1 17.1 0 1 0 -34.2 0z", "p"], ["paint", "M127.62 191.66a17.1 17.1 0 1 0 34.2 0a17.1 17.1 0 1 0 -34.2 0z", "p"], ["paint", "M118.79 164.49a17.1 17.1 0 1 0 34.2 0a17.1 17.1 0 1 0 -34.2 0z", "p"], ["paint", "M145.5 172a13.5 13.5 0 1 0 27 0a13.5 13.5 0 1 0 -27 0z", "y"], ["paint", "M480 16L490.58 41.44L518.04 43.64L497.12 61.56L503.51 88.36L480 74L456.49 88.36L462.88 61.56L441.96 43.64L469.42 41.44z", "y"], ["paint", "M462.9 147.7a17.1 17.1 0 1 0 34.2 0a17.1 17.1 0 1 0 -34.2 0z", "p"], ["paint", "M486.01 164.49a17.1 17.1 0 1 0 34.2 0a17.1 17.1 0 1 0 -34.2 0z", "p"], ["paint", "M477.18 191.66a17.1 17.1 0 1 0 34.2 0a17.1 17.1 0 1 0 -34.2 0z", "p"], ["paint", "M448.62 191.66a17.1 17.1 0 1 0 34.2 0a17.1 17.1 0 1 0 -34.2 0z", "p"], ["paint", "M439.79 164.49a17.1 17.1 0 1 0 34.2 0a17.1 17.1 0 1 0 -34.2 0z", "p"], ["paint", "M466.5 172a13.5 13.5 0 1 0 27 0a13.5 13.5 0 1 0 -27 0z", "y"]]}]}
  }
 }

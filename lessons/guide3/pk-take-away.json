@@ -15,8 +15,9 @@
   {"n": 13, "say": "6 shells; close your eyes; 2 are taken.", "ask": "How many shells are left?", "look_for": {"right": "4 shells left.", "mistake": "Says 6: counts the shells from before."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "Which apples have no X?", "look_for": {"right": "X on 1 apple", "mistake": "Counts the apple with the X too."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "Which buns have no X?", "look_for": {"right": "X on 2 buns", "mistake": "Counts the buns with an X too."}},
-  {"n": 16, "say": "Let's check our answers.", "ask": "How many buns have no X?", "look_for": {"right": "1: X on 1 apple; 3 are left · 2: X on 2 buns; 7 are left", "mistake": "Circles 2: counts the buns with an X."}},
-  {"n": 17, "say": "First 7 buns; take away 3.", "ask": "How many are left?", "look_for": {"right": "4 are left.", "mistake": "Circles 3: counts the ones taken away."}},
-  {"n": 18, "say": "Count the ducks that stay.", "ask": "How many ducks are left?", "look_for": {"right": "2 ducks are left.", "mistake": "Circles 3: counts the ducks that swim away."}},
-  {"n": 19, "say": "Count the fish with no X.", "ask": "How many fish are left?", "look_for": {"right": "X on 4 fish; 6 are left.", "mistake": "Circles 4: counts the fish with an X."}}
+  {"n": 16, "say": "Draw an X on the ones you take.", "ask": "How many buns have no X?", "look_for": {"right": "4 taken away. 6 left. Any number from 1 to 10 works.", "mistake": "Counts the buns with an X."}},
+  {"n": 17, "say": "Let's check our answers.", "ask": "How many buns have no X?", "look_for": {"right": "1: X on 1 apple; 3 are left · 2: X on 2 buns; 7 are left · 3: 4 taken away. 6 left. Any number from 1 to 10 works.", "mistake": "Circles 2: counts the buns with an X."}},
+  {"n": 18, "say": "First 7 buns; take away 3.", "ask": "How many are left?", "look_for": {"right": "4 are left.", "mistake": "Circles 3: counts the ones taken away."}},
+  {"n": 19, "say": "Count the ducks that stay.", "ask": "How many ducks are left?", "look_for": {"right": "2 ducks are left.", "mistake": "Circles 3: counts the ducks that swim away."}},
+  {"n": 20, "say": "Draw more than 3. Take away until 3 stay.", "ask": "How many will you take away?", "look_for": {"right": "First 5. Take away 2. 3 left. First 7, take away 4 also works.", "mistake": "Takes away 3, but 3 must stay."}}
  ]}

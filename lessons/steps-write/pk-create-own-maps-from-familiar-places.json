@@ -436,5 +436,22 @@
    ]
   },
   "note": "Open task: any house, school and place the child really passes is right."
+ },
+ "youdo-4": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Start at the house.",
+   "Draw a red line past the palm trees.",
+   "Go back. Draw a blue line past the shop.",
+   "So there are 2 ways to the school."
+  ],
+  "why": "A map can show more than one way.",
+  "say": [
+   "Use a new color",
+   "for the second way.",
+   "There are 2 ways to the school."
+  ],
+  "answer": "There are 2 ways to the school. The road past the park also works.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M100 199L146 199L146 96L494 96L494 199L526 199", "r"], ["path", "M100 213L146 213L146 316L494 316L494 213L526 213", "b"]]}]}
  }
 }

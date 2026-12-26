@@ -32,6 +32,8 @@
   "aca452ac5b": "*Left* takes away from x. / *Down* takes away from y. | 8 − 3 = [5]. / 6 − 4 = [2]. / I circle [b], [(5, 2)].",
   "8590826141": "x is how far *across*. / y is how far *up*. | Up changes [y]. / 2 + 4 = [6]. / The new point is [(6, 6)].",
   "e605b1c1c7": "*Left* takes away from x. / *Down* takes away from y. | 9 − 1 = [8]. / 6 − 2 = [4]. / The new point is [(8, 4)].",
-  "a886a1c735": "*Left*: x gets smaller. / *Down*: y gets smaller. | 9 − 2 = [7]. / 7 − 4 = [3]. / The new point is [(7, 3)]."
+  "a886a1c735": "*Left*: x gets smaller. / *Down*: y gets smaller. | 9 − 2 = [7]. / 7 − 4 = [3]. / The new point is [(7, 3)].",
+  "4f19073a96": "Go back: left, then down. | ([5], [2]) moves [3] right / and [4] up.",
+  "2513207df4": "Move every vertex the same way. | [4] right and [2] up: / ([5], [3]), ([7], [3]), ([5], [6])"
  }
 }

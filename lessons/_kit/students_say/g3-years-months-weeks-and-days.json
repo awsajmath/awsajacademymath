@@ -28,6 +28,8 @@
   "0d3b8b5383": "Months have / *different* numbers of days. | 31 + 30 = [61]. / 31 + 31 = [62]. / It is [sometimes true].",
   "a170048915": "I change to / the *same unit* first. / 1 week = 7 days. | 7 days [<] 8 days. / 12 months [=] 1 year.",
   "b0ac169e2e": "1 year = 12 months. / 4 years: *multiply*. / 4 × 12 = [48] months. | Months to years: *divide*. / 36 ÷ 12 = [3] years.",
-  "04caa7db9e": "A *leap year* comes / every 4 years. | The gap is [16] years. / 16 ÷ 4 = [4]. / 2028 is a leap year: [yes]."
+  "04caa7db9e": "A *leap year* comes / every 4 years. | The gap is [16] years. / 16 ÷ 4 = [4]. / 2028 is a leap year: [yes].",
+  "e6b3fe802d": "3 *weeks* is 21 days. / 21 + 3 = 24. | [3] weeks and [3] days",
+  "f5b3a8ab82": "Count on in 4s from 2020. | The leap years are 2024, / 2028, 2032 and [2036]."
  }
 }

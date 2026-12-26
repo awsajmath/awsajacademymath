@@ -26,6 +26,7 @@
   "a3cc95da31": "Prerequisite first: compare 12 and 21. Then read 4,512 > 4,521 and check it.",
   "dc9b5eb222": "Prerequisite first: compare 500 and 60. Then put 2 thousands with each.",
   "dc658f52d3": "Smaller: make the greatest number with 2 cards first (7 and 4: 74). Then use all 4.",
-  "629baea72e": "Prerequisite first: compare 7 and 5. Then 718 and 518, then the thousands."
+  "629baea72e": "Prerequisite first: compare 7 and 5. Then 718 and 518, then the thousands.",
+  "bbb6317ddc": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

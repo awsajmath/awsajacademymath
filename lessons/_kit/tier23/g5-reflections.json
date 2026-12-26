@@ -26,6 +26,8 @@
   "1aa38c4f93": "Fewer: reflect 3 vertices. Join them, then do the other 3.",
   "07632c2dbf": "Fewer: reflect in the y-axis only. Then the x-axis.",
   "4d083fab33": "Fewer: do the y-axis reflection only. Then reflect 1 new vertex in the x-axis.",
-  "ce88c45fb8": "Smaller: reflect (−2, 1) first (1 down). Then C."
+  "ce88c45fb8": "Smaller: reflect (−2, 1) first (1 down). Then C.",
+  "4302e0699e": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "44078a4bd6": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

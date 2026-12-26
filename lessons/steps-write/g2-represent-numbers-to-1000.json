@@ -432,39 +432,20 @@
   "fill": ["2", "2", "2"]
  },
  "youdo-6": {
-  "goal": "We decide: do Dana and Aisha make the same number?",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Dana has 2 hundreds, 2 tens and 2 ones.",
-   "Aisha has 1 hundred, 12 tens and 2 ones.",
-   "Exchange 10 tens for 1 hundred.",
-   "Now Aisha has 2 hundreds, 2 tens and 2 ones.",
-   "So both make 222. Tamim is right. Circle Yes. The number is 222."
+   "Put 3 in the hundreds. Then 0 and 7: 307.",
+   "Change the places of 0 and 7: 370.",
+   "Put 7 in the hundreds. Do the same.",
+   "So the numbers are 307, 370, 703 and 730."
   ],
-  "why": "10 tens is the same as 1 hundred. We can make a number in different ways.",
+  "why": "The place of each digit changes the number.",
   "say": [
-   "10 tens is 1 hundred.",
-   "Both make 222.",
-   "Tamim is right."
+   "0 cannot be the hundreds digit.",
+   "307 , 370 , 703 , 730"
   ],
-  "answer": "Yes, Tamim is right. Aisha uses 10 tens for 1 hundred. Both make 222.",
-  "pic": {
-   "fp": "1l5qcfn",
-   "make": [
-    ["Build Dana’s number: 2 hundreds, 2 tens, 2 ones.", {"k": "gk", "p": [["b10", 2, 2, 2, {"lab": "Dana"}]]}],
-    ["Build Aisha’s number: 1 hundred, 12 tens, 2 ones.", [{"k": "gk", "p": [["b10", 2, 2, 2, {"lab": "Dana"}]]}, {"k": "gk", "p": [["b10", 1, 12, 2, {"lab": "Aisha"}]]}]],
-    ["Take 10 of Aisha’s tens. Put them on a hundred square. Do they cover it?", {"k": "gk", "p": [["row", ["b10", 0, 10, 0, {"lab": "10 tens"}], ["b10", 1, 0, 0, {"lab": "100"}]]]}],
-    ["Exchange the 10 tens for 1 hundred. The new hundred is blue. Now compare the two numbers.", [{"k": "gk", "p": [["b10", 2, 2, 2, {"lab": "Dana"}]]}, {"k": "gk", "p": [["b10", 1, 12, 2, {"x": [0, 10, 0], "a": [1, 0, 0], "lab": "Aisha"}]]}]]
-   ],
-   "see": [
-    ["Look at the 2 numbers. Dana has 2 hundreds. Aisha has 1 hundred and many tens.", {"k": "own"}],
-    ["Count the tens for Dana. Count the tens for Aisha.", [{"k": "own", "h": 190}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["Dana", 2, "?", 2], ["Aisha", 1, "?", 2]]}]],
-    ["Dana has 2 tens. Aisha has 12 tens.", [{"k": "own", "h": 190}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["Dana", 2, 2, 2], ["Aisha", 1, 12, 2]]}]],
-    ["Look at 10 of Aisha’s tens. 10 tens = ? hundred.", [{"k": "own", "marks": [["path", "M190,101 H332 V189 H190 Z", "o"]], "h": 190}, {"k": "eq", "rows": ["10 tens = ? hundred"]}]],
-    ["10 tens = 1 hundred. Exchange them. How many hundreds and tens does Aisha have now?", [{"k": "own", "marks": [["path", "M190,101 H332 V189 H190 Z", "o"]], "h": 190}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["Dana", 2, 2, 2], ["Aisha", "?", "?", 2]]}]],
-    ["So compare the 2 numbers. Is Tamim right? Circle Yes or No. Write the number.", [{"k": "own", "marks": [["path", "M190,101 H332 V189 H190 Z", "o"]], "h": 190}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "The number is [?]", 32]]}]]
-   ]
-  },
-  "fill": ["222"]
+  "answer": "307 , 370 , 703 , 730. 307, 370, 703 and 730.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["307 , ? , ? , ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["307 , ? , ? , ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["307 , 370 , ? , ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["307 , 370 , ? , ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["307 , 370 , 703 , 730"]}]]}
  },
  "warm-3": {
   "goal": "We find: how much longer the pencil is.",
@@ -546,5 +527,22 @@
    "2",
    "2"
   ]
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Count the pieces you see: 230.",
+   "Pick 2 hidden pieces: 1 hundred and 1 one.",
+   "That is 101 more. 230 + 101 = 331.",
+   "So the number could be 331."
+  ],
+  "why": "The same number of pieces can have different values.",
+  "say": [
+   "Each hidden piece is 100,",
+   "10 or 1.",
+   "430"
+  ],
+  "answer": "430 · 250 · 331. The number could be 232, 241, 250, 331, 340 or 430.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["paint", "M424 62h12.5v125h-12.5z", "y"], ["paint", "M566 62h12.5v125h-12.5z", "y"], ["t", 501, 124, 250, "r", 42]]}, {"k": "eq", "rows": ["430", "250", "331"]}]]}
  }
 }

@@ -287,23 +287,20 @@
   "answer": "3 + 9 + 6 + 10 = 28. 28 ÷ 4 = 7. The mean is 7."
  },
  "youdo-6": {
-  "goal": "We find: the third number.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The mean is 8 for 3 numbers.",
-   "All 3 numbers make a total of 3 × 8 = 24.",
-   "Add the numbers we know: 6 + 10 = 16.",
-   "Take that away from the total: 24 − 16.",
-   "So 24 − 16 = 8. The third number is 8."
+   "The mean is 8, so the total is 3 × 8 = 24.",
+   "24 − 10 = 14 is left.",
+   "Break 14 into 2 numbers: 6 and 8.",
+   "So the numbers could be 10, 6 and 8."
   ],
-  "why": "The mean times how many numbers gives the total.",
+  "why": "The total is the mean × how many numbers.",
   "say": [
-   "Total first: 3 × 8 = 24.",
-   "6 + 10 = 16.",
-   "24 − 16 = 8."
+   "Find the total first: 3 × 8.",
+   "10, 6, 8"
   ],
-  "answer": "Total 3 × 8 = 24. 6 + 10 = 16. 24 − 16 = 8. The third number is 8.",
-  "keep": [{"k": "bar", "rows": [{"lab": "level", "n": [3, 8, "8", "b"], "top": "?"}]}, [{"k": "bar", "rows": [{"lab": "level", "n": [3, 8, "8", "b"], "top": "24"}]}, {"k": "eq", "rows": ["3 × 8 = 24"]}], [{"k": "bar", "rows": [{"lab": "level", "n": [3, 8, "8", "b"], "top": "24"}, {"lab": "numbers", "parts": [[6, "6", "o"], [10, "10", "o"], [8, "?", "g"]], "under": [[0, 1, "16"]]}]}, {"k": "eq", "rows": ["6 + 10 = 16"]}], [{"k": "bar", "rows": [{"lab": "level", "n": [3, 8, "8", "b"], "top": "24"}, {"lab": "numbers", "parts": [[6, "6", "o"], [10, "10", "o"], [8, "?", "g"]], "under": [[0, 1, "16"]]}]}, {"k": "eq", "rows": ["24 − 16 = ?"]}], [{"k": "bar", "rows": [{"lab": "level", "n": [3, 8, "8", "b"], "top": "24"}, {"lab": "numbers", "parts": [[6, "6", "o"], [10, "10", "o"], [8, "8", "g"]], "under": [[0, 1, "16"]]}]}, {"k": "eq", "rows": ["24 − 16 = 8"]}]],
-  "seePics": [-1, -1, -1, {"k": "eq", "rows": ["third number: ?"]}]
+  "answer": "10, 6, 8 · 10, 4, 10 · 10, 11, 3. The other 2 numbers add to 14.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["10, ?, 8"]}]], "write": [{"k": "eq", "rows": ["10, ?, 8"]}, {"k": "eq", "rows": ["10, ?, 8"]}, {"k": "eq", "rows": ["10, 6, 8"]}, {"k": "eq", "rows": ["10, 6, 8", "10, 4, 10", "10, 11, 3"]}]}
  },
  "youdo-7": {
   "goal": "We find: how many goals in game 5.",
@@ -427,5 +424,22 @@
    ]
   },
   "fill": ["=18 ÷ 3 = 6"]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "2 + 5 + 8 = 15.",
+   "The new total must be a multiple of 4. Choose 16.",
+   "15 + 1 = 16, so add the number 1.",
+   "So the mean is 16 ÷ 4 = 4."
+  ],
+  "why": "The mean is the total ÷ how many numbers.",
+  "say": [
+   "Now there are 4 numbers.",
+   "Divide the total by 4.",
+   "2, 5, 8, 1: mean = 4"
+  ],
+  "answer": "2, 5, 8, 1: mean = 4 · 2, 5, 8, 5: mean = 5 · 2, 5, 8, 9: mean = 6. Also 13, 17, 21 and more. Go up by 4.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2, 5, 8, ?: mean = ?"]}]], "write": [{"k": "eq", "rows": ["2, 5, 8, ?: mean = ?"]}, {"k": "eq", "rows": ["2, 5, 8, ?: mean = 4"]}, {"k": "eq", "rows": ["2, 5, 8, 1: mean = 4"]}, {"k": "eq", "rows": ["2, 5, 8, 1: mean = 4", "2, 5, 8, 5: mean = 5", "2, 5, 8, 9: mean = 6"]}]}
  }
 }

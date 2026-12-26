@@ -551,5 +551,22 @@
   "fill": [
    "6"
   ]
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick card 2.",
+   "Try 5 with it.",
+   "Count all: 7.",
+   "So 2 + 5 = 7."
+  ],
+  "why": "Different parts can make the same whole.",
+  "say": [
+   "Pick 2 cards.",
+   "Put the parts together.",
+   "2 + 5 = 7"
+  ],
+  "answer": "2 + 5 = 7 · 1 + 6 = 7. Turned around, 5 + 2 and 6 + 1, is right too.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 + ? = 7"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2 + ? = 7"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["2 + 5 = 7", "1 + 6 = 7"]}]]}
  }
 }

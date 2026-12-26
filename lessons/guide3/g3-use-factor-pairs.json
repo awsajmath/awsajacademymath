@@ -23,5 +23,5 @@
   {"n": 21, "say": "I split 16 into 8 × 2.", "ask": "What is 8 × 6?", "look_for": {"right": "16 × 3 = 8 × 6 = 48", "mistake": "Writes 8 × 2 × 3 = 13: adds."}},
   {"n": 22, "say": "Find the missing numbers.", "ask": "What is 7 × 10?", "look_for": {"right": "70; 8", "mistake": "Writes 17 for ? ÷ 7 = 10: adds 7 + 10."}},
   {"n": 23, "say": "Split 8 into 2 × 4.", "ask": "What is 30 × 4?", "look_for": {"right": "15 × 2 × 4 = 30 × 4 = 120 crayons", "mistake": "Writes 30 crayons: stops after × 2."}},
-  {"n": 24, "say": "Look at the factors on each side of the equals sign.", "ask": "Which factor is missing on the right?", "look_for": {"right": "b = 3", "mistake": "Writes b = 18: works out 3 × 6."}}
+  {"n": 24, "say": "2 × 5 = 10, so 6 × 10 = 60.", "ask": "Which 2 numbers have a product of 12?", "look_for": {"right": "12 × 5 = 6 × 2 × 5 = 60 · 12 × 5 = 3 × 4 × 5 = 60. Only 6 and 2, or 3 and 4. The order can change.", "mistake": "Splits 12 into 10 and 2, a pair that adds to 12."}}
  ]}

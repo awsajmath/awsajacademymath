@@ -687,5 +687,22 @@
   ],
   "answer": "We wake up in the morning.",
   "pic": {"fp": "l1xox4", "make": [["Act out: wake up.", {"k": "own"}], ["What do you see in the sky then?", {"k": "own", "marks": [["ring", 112, 8, 46, 42]]}], ["Put the picture by one of these words.", [{"k": "own"}, {"k": "gk", "p": [["trk", ["morning", "afternoon", "evening"], {}]]}]]], "see": [["Point to the picture. Say its name.", {"k": "own"}], ["Look at the sky. Is it light or dark?", {"k": "own", "marks": [["ring", 112, 8, 46, 42]]}], ["Read the 3 words. When does the day start?", [{"k": "own", "marks": [["ring", 112, 8, 46, 42]]}, {"k": "gk", "p": [["tbl", [["morning", "The sun comes up."], ["afternoon", "The sun is high."], ["evening", "The sky gets dark."]]]]}]], ["So circle the word for wake up.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["morning", "afternoon", "evening"]]]}]]]}
+ },
+ "youdo-10": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Think: what do I do before bed?",
+   "Draw: I eat dinner. I brush my teeth.",
+   "Dinner is first. Write 1.",
+   "So brushing teeth is 2."
+  ],
+  "why": "Before means it happens first.",
+  "say": [
+   "Draw 2 things.",
+   "Then number them in order.",
+   "Brushing teeth is 2."
+  ],
+  "answer": "Any 2 things before bed. 1 is what happens first.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M97 118a60 60 0 1 0 120 0a60 60 0 1 0 -120 0z", "y"], ["oval", 117.0, 78, 80, 80, "k"], ["paint", "M129 112a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M157 122a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "g"], ["line", 65.0, 70, 65.0, 166, "k"], ["path", "M53 66v22q12 14 24 0v-22", "k"], ["line", 249.0, 100, 249.0, 166, "k"], ["paint", "M237 84a12 18 0 1 0 24 0a12 18 0 1 0 -24 0z", "b"], ["paint", "M375 128h160v20h-160z", "b"], ["paint", "M535 124h58v28h-58z", "b"], ["paint", "M541 96h46v28h-46z", "g"], ["line", 552.5, 98, 552.5, 122, "k"], ["line", 564.0, 98, 564.0, 122, "k"], ["line", 575.5, 98, 575.5, 122, "k"], ["t", 29.0, 32, "1", "r", 40], ["t", 355.0, 32, "2", "r", 40], ["t", 157.0, 204, "dinner", "k", 26], ["t", 483.0, 204, "brush teeth", "k", 26]]}]}
  }
 }

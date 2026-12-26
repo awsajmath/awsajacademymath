@@ -25,6 +25,8 @@
   "e11459cdc3": "Each hand is / *1 group of 5*. | 5, 10, 15, 20, [25].",
   "be5ed4d7ff": "Each ring / is *1 group of 5*. | 5, 10, 15, [20].",
   "16346771c0": "The 5s / *end in 5 or 0*. | After 20 comes [25]. / Jassim is [not right].",
-  "e4f804939b": "Each row / is *5*. | 5, 10, [15]."
+  "e4f804939b": "Each row / is *5*. | 5, 10, [15].",
+  "89dc0968c9": "Draw or trace your hand. / *Count in 5s*. | [3] hands. / [15] fingers.",
+  "111fa56b33": "Find a number we say / in 5s. / Then find the next. | [15], [20], [25]"
  }
 }

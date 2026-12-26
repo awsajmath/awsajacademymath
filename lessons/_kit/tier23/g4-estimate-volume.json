@@ -26,6 +26,8 @@
   "1523e0be21": "Choice of 2: 5 cm³ or 500 cm³? Show 5 cubes. Ask, is that a pencil case?",
   "88de4f1929": "Fewer: find A only (9 × 2). Then B.",
   "69ea75d0a0": "Prerequisite first: point to the gaps at the curved edge. Then fill the 2 words.",
-  "8a99560952": "Give the split: 10 × 8 = 80 is written. Student finds 4 × 8 and adds."
+  "8a99560952": "Give the split: 10 × 8 = 80 is written. Student finds 4 × 8 and adds.",
+  "a90dd74cfa": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "f92cebe41f": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

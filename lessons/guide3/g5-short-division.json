@@ -1,230 +1,31 @@
 {
  "slug": "g5-short-division",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we divide a 4-digit number by a 1-digit number with short division.",
-   "ask": "What do we do with a remainder in one place?",
-   "look_for": {
-    "right": "Exchange it: it moves to the next place as 10 times more.",
-    "mistake": "Drops the remainder and does not exchange."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes on your own.",
-   "ask": "What is 45,210 − 18,635?",
-   "look_for": {
-    "right": "1: 72 · 2: 5,000,000 · 3: 26,575 · 4: 38 cm",
-    "mistake": "Writing 19 cm for the perimeter: adds 12 + 7 once."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Check each box and fix any mistake.",
-   "ask": "What is 4,562,318 to the nearest million?",
-   "look_for": {
-    "right": "1: 72 · 2: 5,000,000 · 3: 26,575 · 4: 38 cm",
-    "mistake": "Writes 4,000,000: rounds down and ignores the 5 hundred thousands."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Look at our path: today we divide a 4-digit number by a 1-digit number with short division.",
-   "ask": "What did we learn last lesson?",
-   "look_for": {
-    "right": "We learned to choose a quick way to multiply and solve word problems.",
-    "mistake": "Names today’s lesson, not last lesson."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "How many hundreds make 1 thousand?",
-   "look_for": {
-    "right": "5: 7 · 6: 300 · 7: 10",
-    "mistake": "Writes 30 for 900 ÷ 3: drops a zero."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Check your answers and check the ones you got right.",
-   "ask": "What is 900 ÷ 3?",
-   "look_for": {
-    "right": "5: 7 · 6: 300 · 7: 10",
-    "mistake": "Writes 100 for problem 7: counts tens, not hundreds."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Start with the greatest place and exchange what is left for the next place.",
-   "ask": "What is the divisor in 5,291 ÷ 4?",
-   "look_for": {
-    "right": "4",
-    "mistake": "Says 5,291 is the divisor."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Share each place into groups of 4.",
-   "ask": "How many 4s are in 8 hundreds?",
-   "look_for": {
-    "right": "1,221",
-    "mistake": "Writes 221: forgets to divide the thousands."
-   }
-  },
-  {
-   "n": 9,
-   "say": "143 tables are full. 1 guest is left. This guest needs a table too.",
-   "ask": "How many tables do we need?",
-   "look_for": {
-    "right": "144 tables (143 r 1, so 1 more)",
-    "mistake": "Says 143 tables: forgets the 1 guest left."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Some places will have a 0.",
-   "ask": "How many 6s are in 4 tens?",
-   "look_for": {
-    "right": "4,107",
-    "mistake": "Writing 417: leaves out the 0."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Talk to your partner about who is right and why.",
-   "ask": "How many 3s are in 9 thousands?",
-   "look_for": {
-    "right": "Saad: 3,123",
-    "mistake": "Hessa: miscounts the 3s in the last 9."
-   }
-  },
-  {
-   "n": 12,
-   "say": "3 does not go into 2, so look at 26.",
-   "ask": "How many 3s are in 26?",
-   "look_for": {
-    "right": "87 r 1",
-    "mistake": "Writing 86 r 4: the remainder is bigger than 3."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Check Jaber's answer with short division.",
-   "ask": "How many 4s are in 0 hundreds?",
-   "look_for": {
-    "right": "False. 8,036 ÷ 4 = 2,009: Jaber lost the 0s.",
-    "mistake": "Saying True: forgets to write 0 in the quotient."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Now try this one on your own.",
-   "ask": "How many 4s are in 5, and what is left?",
-   "look_for": {
-    "right": "2,141",
-    "mistake": "Writes 2,41: loses the 1 in the hundreds."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "How many 5s are in 7, and what is left?",
-   "look_for": {
-    "right": "1,417",
-    "mistake": "Forgets to carry the 2 thousands that are left."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "What is left over at the end?",
-   "look_for": {
-    "right": "127 r 2",
-    "mistake": "Leaves out the remainder."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "How many 3s are in 7, and what is left?",
-   "look_for": {
-    "right": "23,609",
-    "mistake": "Forgets to carry the 1 that is left."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Now try this one on your own.",
-   "ask": "Which division has a remainder of 2?",
-   "look_for": {
-    "right": "c) 758 ÷ 4 = 189 r 2",
-    "mistake": "Does not work out what is left over."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Only full boxes count.",
-   "ask": "What is 18,451 ÷ 8?",
-   "look_for": {
-    "right": "2,306 full boxes (18,451 ÷ 8 = 2,306 r 3)",
-    "mistake": "Writing 2,307: rounds up the 3 strawberries."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Now try this one on your own.",
-   "ask": "How many rides so all go once?",
-   "look_for": {
-    "right": "163 rides",
-    "mistake": "Writes 162: leaves the last people out."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "In 637 ÷ 5, can the remainder be 7?",
-   "look_for": {
-    "right": "1: 2,141 · 2: 1,417 · 3: 127 r 2 · 4: 23,609 · 5: c) 758 ÷ 4 = 189 r 2 · 6: 2,306 full boxes · 7: 163 rides",
-    "mistake": "Writing 126 r 7 for 637 ÷ 5."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What do we do with the 5 guests left over?",
-   "look_for": {
-    "right": "1: 1,563 · 2: 44 tables (349 ÷ 8 = 43 r 5, so 1 more table)",
-    "mistake": "Writing 43 tables: leaves 5 guests out."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Find 7,398 divided by 6. Start from the left.",
-   "ask": "What do we do with the 1 thousand that is left?",
-   "look_for": {
-    "right": "1,233",
-    "mistake": "Forgets the small exchanged 1s."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Find 3,157 divided by 8. There is a remainder.",
-   "ask": "Why do we start with 31?",
-   "look_for": {
-    "right": "394 r 5",
-    "mistake": "Forgets to write the remainder 5."
-   }
-  },
-  {
-   "n": 25,
-   "say": "The remainder must be less than the divisor.",
-   "ask": "Can another 3 fit in 5?",
-   "look_for": {
-    "right": "87 r 2. 5 is more than 3, so 1 more group of 3 fits. The remainder must be less than 3.",
-    "mistake": "Agreeing with 86 r 5."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we divide a 4-digit number by a 1-digit number with short division.", "ask": "What do we do with a remainder in one place?", "look_for": {"right": "Exchange it: it moves to the next place as 10 times more.", "mistake": "Drops the remainder and does not exchange."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 45,210 − 18,635?", "look_for": {"right": "1: 72 · 2: 5,000,000 · 3: 26,575 · 4: 38 cm", "mistake": "Writing 19 cm for the perimeter: adds 12 + 7 once."}},
+  {"n": 3, "say": "Check each box and fix any mistake.", "ask": "What is 4,562,318 to the nearest million?", "look_for": {"right": "1: 72 · 2: 5,000,000 · 3: 26,575 · 4: 38 cm", "mistake": "Writes 4,000,000: rounds down and ignores the 5 hundred thousands."}},
+  {"n": 4, "say": "Look at our path: today we divide a 4-digit number by a 1-digit number with short division.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to choose a quick way to multiply and solve word problems.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 5, "say": "Answer the 3 checks on your own.", "ask": "How many hundreds make 1 thousand?", "look_for": {"right": "5: 7 · 6: 300 · 7: 10", "mistake": "Writes 30 for 900 ÷ 3: drops a zero."}},
+  {"n": 6, "say": "Check your answers and check the ones you got right.", "ask": "What is 900 ÷ 3?", "look_for": {"right": "5: 7 · 6: 300 · 7: 10", "mistake": "Writes 100 for problem 7: counts tens, not hundreds."}},
+  {"n": 7, "say": "Start with the greatest place and exchange what is left for the next place.", "ask": "What is the divisor in 5,291 ÷ 4?", "look_for": {"right": "4", "mistake": "Says 5,291 is the divisor."}},
+  {"n": 8, "say": "Share each place into groups of 4.", "ask": "How many 4s are in 8 hundreds?", "look_for": {"right": "1,221", "mistake": "Writes 221: forgets to divide the thousands."}},
+  {"n": 9, "say": "143 tables are full. 1 guest is left. This guest needs a table too.", "ask": "How many tables do we need?", "look_for": {"right": "144 tables (143 r 1, so 1 more)", "mistake": "Says 143 tables: forgets the 1 guest left."}},
+  {"n": 10, "say": "Some places will have a 0.", "ask": "How many 6s are in 4 tens?", "look_for": {"right": "4,107", "mistake": "Writing 417: leaves out the 0."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many 3s are in 9 thousands?", "look_for": {"right": "Saad: 3,123", "mistake": "Hessa: miscounts the 3s in the last 9."}},
+  {"n": 12, "say": "3 does not go into 2, so look at 26.", "ask": "How many 3s are in 26?", "look_for": {"right": "87 r 1", "mistake": "Writing 86 r 4: the remainder is bigger than 3."}},
+  {"n": 13, "say": "Check Jaber's answer with short division.", "ask": "How many 4s are in 0 hundreds?", "look_for": {"right": "False. 8,036 ÷ 4 = 2,009: Jaber lost the 0s.", "mistake": "Saying True: forgets to write 0 in the quotient."}},
+  {"n": 14, "say": "Now try this one on your own.", "ask": "How many 4s are in 5, and what is left?", "look_for": {"right": "2,141", "mistake": "Writes 2,41: loses the 1 in the hundreds."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "How many 5s are in 7, and what is left?", "look_for": {"right": "1,417", "mistake": "Forgets to carry the 2 thousands that are left."}},
+  {"n": 16, "say": "Now try this one on your own.", "ask": "What is left over at the end?", "look_for": {"right": "127 r 2", "mistake": "Leaves out the remainder."}},
+  {"n": 17, "say": "Now try this one on your own.", "ask": "How many 3s are in 7, and what is left?", "look_for": {"right": "23,609", "mistake": "Forgets to carry the 1 that is left."}},
+  {"n": 18, "say": "Now try this one on your own.", "ask": "Which division has a remainder of 2?", "look_for": {"right": "c) 758 ÷ 4 = 189 r 2", "mistake": "Does not work out what is left over."}},
+  {"n": 19, "say": "Only full boxes count.", "ask": "What is 18,451 ÷ 8?", "look_for": {"right": "2,306 full boxes (18,451 ÷ 8 = 2,306 r 3)", "mistake": "Writing 2,307: rounds up the 3 strawberries."}},
+  {"n": 20, "say": "Now try this one on your own.", "ask": "How many rides so all go once?", "look_for": {"right": "163 rides", "mistake": "Writes 162: leaves the last people out."}},
+  {"n": 21, "say": "Find a multiple of 6. Then add 4.", "ask": "What number is 4 more than 6 × 26?", "look_for": {"right": "160 ÷ 6 = 26 r 4 · 724 ÷ 6 = 120 r 4. Check: 6 × the answer, then add 4.", "mistake": "Uses a number that ends in 4, like 114."}},
+  {"n": 22, "say": "Check your answers and fix any mistakes.", "ask": "In 637 ÷ 5, can the remainder be 7?", "look_for": {"right": "1: 2,141 · 2: 1,417 · 3: 127 r 2 · 4: 23,609 · 5: c) 758 ÷ 4 = 189 r 2 · 6: 2,306 full boxes · 7: 163 rides · 8: 160 ÷ 6 = 26 r 4 · 724 ÷ 6 = 120 r 4. Check: 6 × the answer, then add 4.", "mistake": "Writing 126 r 7 for 637 ÷ 5."}},
+  {"n": 23, "say": "Do the exit ticket on your own, then check how you feel.", "ask": "What do we do with the 5 guests left over?", "look_for": {"right": "1: 1,563 · 2: 44 tables (349 ÷ 8 = 43 r 5, so 1 more table)", "mistake": "Writing 43 tables: leaves 5 guests out."}},
+  {"n": 24, "say": "Find 7,398 divided by 6. Start from the left.", "ask": "What do we do with the 1 thousand that is left?", "look_for": {"right": "1,233", "mistake": "Forgets the small exchanged 1s."}},
+  {"n": 25, "say": "Find 3,157 divided by 8. There is a remainder.", "ask": "Why do we start with 31?", "look_for": {"right": "394 r 5", "mistake": "Forgets to write the remainder 5."}},
+  {"n": 26, "say": "The remainder must be less than the divisor.", "ask": "Can another 3 fit in 5?", "look_for": {"right": "87 r 2. 5 is more than 3, so 1 more group of 3 fits. The remainder must be less than 3.", "mistake": "Agreeing with 86 r 5."}},
+  {"n": 27, "say": "Look at the ones digit. Can you divide with nothing left?", "ask": "Can an odd number be divided by 2 with no remainder?", "look_for": {"right": "352 ÷ 4 = 88 · 534 ÷ 2 = 267. Divide by 2 or by 4. 6 ways work.", "mistake": "Divides by 5 when there is no 0 or 5 in the ones."}}
+ ]}

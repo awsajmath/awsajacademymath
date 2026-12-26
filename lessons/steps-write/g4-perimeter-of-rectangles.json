@@ -434,5 +434,22 @@
   },
   "note": "Many answers. Whole numbers: 8 by 1, 7 by 2, 6 by 3, 5 by 4. The last See it picture is a sketch, not to scale.",
   "fill": ["6", "3", "5", "4"]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "The square: 4 × 6 = 24 cm.",
+   "The rectangle also needs 24 cm.",
+   "Half of 24 is 12, so length + width = 12.",
+   "8 + 4 = 12.",
+   "So the rectangle can be 8 cm by 4 cm."
+  ],
+  "why": "Opposite sides of a rectangle are equal.",
+  "say": [
+   "Find the perimeter of the square first.",
+   "8 cm by 4 cm"
+  ],
+  "answer": "8 cm by 4 cm · 7 cm by 5 cm · 10 cm by 2 cm. Also 9 by 3 or 11 by 1.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? cm by 4 cm"]}]], "write": [{"k": "eq", "rows": ["? cm by 4 cm"]}, {"k": "eq", "rows": ["? cm by 4 cm"]}, {"k": "eq", "rows": ["? cm by 4 cm"]}, {"k": "eq", "rows": ["8 cm by 4 cm"]}, {"k": "eq", "rows": ["8 cm by 4 cm", "7 cm by 5 cm", "10 cm by 2 cm"]}]}
  }
 }

@@ -29,6 +29,8 @@
   "7e29647884": "Start at 7 / for *fewer jumps*. | 2 + 7 = [9]. / [Khadija] makes fewer jumps.",
   "7a329e523c": "The start number / is *not a jump*. | 6, 7, 8, 9, [10]. / 5 + 5 = [10]. / [Maryam] is correct.",
   "e5df90be22": "Start at 8 / for *fewer jumps*. | 2 + 8 = [10]. / [Lulwa] makes fewer jumps.",
-  "bcbc66f3e7": "Each jump / is *1 more*. | 7, 8, 9, [10]. / 6 + 4 = [10]."
+  "bcbc66f3e7": "Each jump / is *1 more*. | 7, 8, 9, [10]. / 6 + 4 = [10].",
+  "5aafd27338": "Pick 1, 2 or 3 jumps. / End on 9. | [8] + [1] = 9",
+  "14d6663195": "Pick how many jumps. / *Count on* from 5. | 5 + [2] = [7]"
  }
 }

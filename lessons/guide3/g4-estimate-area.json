@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "Count the squares, then multiply by 100.",
-   "ask": "What is the area of the park?",
+   "say": "2 half squares make 1 whole square.",
+   "ask": "How much area do 4 half squares make?",
    "look_for": {
-    "right": "14 × 100 = 1,400. The park is about 1,400 m².",
-    "mistake": "Writes 14 m²: forgets that 1 square is 100 m²."
+    "right": "9 whole squares and 2 half squares · 8 whole squares and 4 half squares · 6 whole squares and 8 half squares. Check: 2 half squares make 1 whole square.",
+    "mistake": "Counts each half square as 1 whole square."
    }
   },
   {
