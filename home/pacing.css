@@ -45,6 +45,9 @@
 .do .pc-cell{padding:0 14px 18px;min-height:158px}
 .do .pc-cell .k{align-self:stretch;margin:0 -14px 11px;padding:6px 14px;background:var(--c);border-bottom:2px solid var(--pk);font-weight:900;font-size:27px;letter-spacing:-.04em;line-height:1.1;display:flex;align-items:center;justify-content:space-between;gap:6px}
 .pc-cell .k em{font:700 12.5px Archivo,sans-serif;letter-spacing:0;background:rgba(255,255,255,.82);border-radius:6px;padding:3px 8px;white-space:nowrap}.pc-cell .k em.now{background:var(--pk);color:var(--pg)}
+/* the same chip on this week's unit (top right, as on the domain) and on today's lesson */
+.pc-nw{font:700 12.5px Archivo,sans-serif;letter-spacing:0;background:var(--pk);color:var(--pg);border-radius:6px;padding:3px 8px;white-space:nowrap;flex:none}
+.un .pc-cell .pc-nw{grid-column:2;justify-self:end;margin:0 -6px 4px 0}.un .pc-cell:has(.pc-nw){padding-top:8px;align-content:start}.un .pc-cell:has(.pc-nw) .n{grid-row:1/4}.pc-t .pc-nw{margin-left:auto}
 .do .pc-cell.on{background:var(--c)}.do .pc-cell.on .k{font-size:44px;border-bottom:0;margin-bottom:2px;padding-top:9px}.do .pc-cell.on b{font-size:19px}.pc-cell.on small{color:var(--pk);font-weight:600}
 .do .pc-cell.on::before,.do .pc-cell.on::after,.un .pc-cell.on::before,.un .pc-cell.on::after{content:"";position:absolute;left:50%;border:solid transparent;border-bottom:0;z-index:2;pointer-events:none}
 .pc-cell.on::before{bottom:-20px;margin-left:-20px;border-width:20px 20px 0!important;border-top-color:var(--pk)!important}.pc-cell.on::after{bottom:-15px;margin-left:-17px;border-width:17px 17px 0!important;border-top-color:var(--c)!important}
