@@ -111,7 +111,11 @@
     f.onload = () => { try { f.contentWindow.focus(); f.contentWindow.print(); } catch (e) { window.open(u, '_blank'); } setTimeout(() => f.remove(), 60000); };
     document.body.appendChild(f);
   }
-  document.querySelector('[data-av-print]').onclick = () => printPdf(site(mode === 'key' || mode === 'keyboard' ? (has.key ? key : paper) : paper));
+  document.querySelector('[data-av-print]').onclick = () => {
+    const rt = mode === 'reteach' && document.querySelector('[data-av-view=reteach]');
+    if (rt && rt.contentWindow.AwsajReteach && rt.contentWindow.AwsajReteach.on.size) { rt.contentWindow.focus(); return rt.contentWindow.print(); }   // the page made there
+    printPdf(site(mode === 'key' || mode === 'keyboard' ? (has.key ? key : paper) : paper));
+  };
 
   function fail(msg) {
     main.innerHTML = `<div class="av-msg" data-av-fail><h1>This assessment could not be opened</h1><p>${esc(msg)}</p><p><button type="button" class="av-back" data-av-back2>${IC.back}<span>Back to ${esc(from)}</span></button></p></div>`;
