@@ -25,7 +25,7 @@
   }
 
   function svgOf(marks, u) {
-    let m = ''; const col = (c, d) => C[c] || d || RED;
+    let m = ''; const col = (c, d) => C[c] || (/^#/.test(c) ? c : d) || RED;   // a letter, or the slide's own color as #rrggbb (colors.json)
     // lines of one color drawn after each other (a shape colored in with many lines): all their white edges go under all of them
     let edge = '', ink = '', inkCol = ''; const flush = () => { m += edge + ink; edge = ink = inkCol = ''; };
     const seg = (d, stroke, w) => { if (stroke !== inkCol) flush(); inkCol = stroke; const p = (c, o, z) => `<path d="${d}" fill="none" stroke="${c}"${o} stroke-width="${z}" stroke-linecap="round" stroke-linejoin="round"/>`; edge += p('#fff', ' stroke-opacity=".85"', w + 3.5 * u); ink += p(stroke, '', w); return ''; };
@@ -94,6 +94,8 @@
         v.setAttribute('data-mg-over', JSON.stringify([v.getAttribute('style'), v.getAttribute('viewBox')])); v.style.overflow = 'visible'; v.appendChild(g);
         // a number that Show answer has just written in its box is not written twice (nor hidden under a white patch)
         const full = [...v.querySelectorAll('[data-mg-on]')].map(b => b.getBoundingClientRect()), inside = (x, y, b) => x > b.left && x < b.right && y > b.top && y < b.bottom, mid = e => { const r = e.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; };
+        // counters drawn in a box of a chart: the number that Show answer wrote in that box would sit behind them, so it goes and the counters keep theirs
+        const dots = [...g.querySelectorAll('circle')].map(mid); v.querySelectorAll('[data-mg-on]').forEach(b => { const r = b.getBoundingClientRect(); if (!b._mg || !dots.some(d => inside(...d, r))) return; [].concat(b._mg).forEach(e => { e.style.display = 'none'; }); full.splice(full.findIndex(f => f.left === r.left && f.top === r.top), 1); });
         const T = [...g.querySelectorAll('text')], white = [...g.querySelectorAll('rect[fill="#fff"][fill-opacity="1"]')];
         full.forEach(b => { const t = T.filter(e => e.isConnected && inside(...mid(e), b)), w = white.filter(e => e.isConnected && inside((b.left + b.right) / 2, (b.top + b.bottom) / 2, e.getBoundingClientRect())); if (!t.length) w.forEach(e => e.remove()); else if (!w.length) t.forEach(e => e.remove()); });
         fit(sec, v, g);
