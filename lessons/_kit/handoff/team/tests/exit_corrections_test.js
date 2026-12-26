@@ -26,7 +26,8 @@ const pages = pdf => (pdf.toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []
       await open(p, s); await p.click('.fe-tm'); const n = await p.locator('#tmPage [data-tm-i]').count(); ok(n >= 4, `${s}: ${n} choices`);
       for (let k = 0; k < n; k++) { await p.click(`#tmPage [data-tm-i="${k}"]`); const f = await p.evaluate(FIT); ok(!f.length, `${s} ${k}: ${f.join(' | ')}`);
         if (k !== n - 2) ok(await p.locator('#tmPage .tm-s > div').count() === 3, `${s} ${k}: 3 steps`); if (SHOTS && k < n - 2) await p.screenshot({ path: `${SHOTS}/${s}-${k}.jpg`, type: 'jpeg', quality: 70 }); }
-      const html = await p.evaluate(() => window.AwsajExitFix.paper()), q = await c.newPage(); await q.goto(`http://localhost:${PORT}/about.html`); await q.setContent(html); await q.evaluate(() => document.fonts.ready);
+      const html = await p.evaluate(() => window.AwsajExitFix.paper()), q = await c.newPage(); await q.goto(`http://localhost:${PORT}/about.html`); await q.setContent(html); await q.waitForFunction(() => document.documentElement.dataset.fit);
+      ok(+(await q.evaluate(() => document.documentElement.dataset.fit)) > 12, `${s}: printed pictures too small`);
       for (const format of ['Letter', 'A4']) { const pdf = await q.pdf({ format, landscape: true, printBackground: true, margin: { top: '9mm', bottom: '9mm', left: '9mm', right: '9mm' } }); ok(pages(pdf) === 1, `${s}: ${pages(pdf)} ${format} pages`); if (SHOTS && format === 'A4') fs.writeFileSync(`${SHOTS}/${s}.pdf`, pdf); }
       await q.close(); ok(!errs.length, `${s}: ${errs[0]}`);
     } catch (e) { ok(false, `${s}: ${e.message.split('\n')[0]}`); }

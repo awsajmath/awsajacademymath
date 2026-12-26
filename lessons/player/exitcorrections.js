@@ -110,8 +110,9 @@
 #tmPage .tm-m{min-width:0;padding:13px 20px;display:flex;flex-direction:column;gap:10px;background:#fff;overflow:auto}
 #tmPage .tm-mean{display:flex;align-items:center;gap:18px;padding:8px 18px;border:2px solid ${RED};border-radius:14px;font-size:22px}
 #tmPage .tm-mean>b{flex:none;font:700 46px/1.3 Andika,sans-serif;color:${RED}}#tmPage .tm-mean>b.s{font-size:32px}#tmPage .tm-mean .tm-k{color:${RED}}
+#tmPage .tm-ask{padding:7px 18px;border-radius:12px;background:#FFF1C9;font-size:19px}#tmPage .tm-ask .tm-r{color:${RED};font-weight:800}#tmPage .tm-ask small{margin-left:8px;font-size:16px;color:#3B322A;white-space:nowrap}
 #tmPage .tm-mean.o{border-color:${INK}}#tmPage .tm-mean.o>b,#tmPage .tm-mean.o .tm-k{color:${INK}}
-#tmPage .tm-s{flex:1;min-height:270px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+#tmPage .tm-s{flex:1;min-height:240px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
 #tmPage .tm-s>div{display:flex;flex-direction:column;gap:8px;min-height:0;padding:11px 13px;border:2px solid ${INK};border-radius:14px}
 #tmPage .tm-tt{display:flex;align-items:center;gap:11px;min-height:46px;font:700 20px/1.15 Lexend,sans-serif}
 #tmPage .tm-c{flex:none;width:44px;height:44px;border-radius:50%;background:#1F4E8C;color:#fff;font:800 23px/44px Lexend,sans-serif;text-align:center}
@@ -125,7 +126,7 @@
 @media (max-width:1000px){#tmPage .tm-b{grid-template-columns:210px 1fr}#tmPage .tm-q{display:none}#tmPage h2{flex:1;font-size:22px}}
 @media (max-width:720px){#tmPage .tm-b{display:block;overflow:auto}#tmPage .tm-l{border:0}#tmPage .tm-s{grid-template-columns:1fr}#tmPage .tm-s svg{height:200px}#tmPage .tm-ck{flex-wrap:wrap}}
 @media print{#tmPage{display:none!important}}`;
-  const PRINT = E + `@page{size:landscape;margin:9mm}*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}body{margin:0;font:500 12.5pt/1.3 Lexend,sans-serif;color:${INK}}
+  const PRINT = E + `@page{size:landscape;margin:9mm}*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}body{width:261mm;margin:0 auto;font:500 12.5pt/1.3 Lexend,sans-serif;color:${INK}}
 h1{margin:0;font:800 19pt Archivo,Lexend,sans-serif}.sub{margin:1mm 0 3mm;font-size:11.5pt}.r{display:grid;grid-template-columns:47mm 1fr 78mm 53mm;gap:4mm;align-items:center;border:1.6px solid ${INK};border-radius:3mm;padding:2mm 4mm;margin-top:2.2mm;break-inside:avoid}
 .r.k{border:0;margin:0;padding:0 4mm;font:700 9pt 'JetBrains Mono',monospace;letter-spacing:.08em;text-transform:uppercase}.w{display:flex;align-items:center;gap:3mm;font:700 27pt/1.15 Andika,sans-serif;color:${RED}}.w.m{font-size:22pt}.w.s{font-size:14pt}
 .c{flex:none;width:9mm;height:9mm;border-radius:50%;background:#1F4E8C;color:#fff;font:800 13pt/9mm Lexend,sans-serif;text-align:center}.p{height:var(--ph,26mm);display:flex;align-items:center;justify-content:center;margin-top:1mm}.p svg{width:100%;height:100%}.p .tm-e{font-size:17pt;line-height:1.35}
@@ -147,10 +148,12 @@ h1{margin:0;font:800 19pt Archivo,Lexend,sans-serif}.sub{margin:1mm 0 3mm;font-s
   function steps(w) {
     return `<div class="tm-k">5-minute reteach${w.use ? ' · ' + esc(w.use) : ''}</div><div class="tm-s">${w.steps.map((s, i) => `<div><div class="tm-tt"><span class="tm-c">${i + 1}</span><span>${esc(s.h)}</span></div><div class="tm-p">${pic(s.p)}</div><div class="tm-y"><span>${md(s.say)}</span></div></div>`).join('')}</div>`;
   }
+  // Tim, 26 Dec: good error analysis even when no student wrote it
+  const ask = w => `<div class="tm-ask"><b>Ask the class:</b> “Someone wrote <b class="tm-r">${esc(w.w)}</b>. Why is it wrong?” <small>Good to do even if no student wrote it.</small></div>`;
   const check = w => `<div class="tm-ck"><span class="tm-k">Then check</span><b class="${w.check.q.length > 16 ? 's' : ''}">${md(w.check.q)} <span class="tm-w">${md(w.check.a)}</span></b><span><b>${md(w.check.a)}:</b> ready for the next lesson.<br><b>${esc(w.check.same)}:</b> same mistake. Do the 3 steps again.</span></div>`;
   function main(all) {
     const w = all[pick];
-    if (w) return `<div class="tm-mean"><b class="${size(w.w) ? 's' : ''}">${esc(w.w)}</b><span><span class="tm-k">What it means</span><br>${md(w.means)}</span></div>${steps(w)}${check(w)}`;
+    if (w) return `<div class="tm-mean"><b class="${size(w.w) ? 's' : ''}">${esc(w.w)}</b><span><span class="tm-k">What it means</span><br>${md(w.means)}</span></div>${ask(w)}${steps(w)}${check(w)}`;
     if (pick === all.length) return `<div class="tm-go"><strong class="${right().length > 9 ? 's' : ''}">${esc(right())}</strong>Correct. These students are ready.${next ? `<br>Next lesson: <b>${esc(next)}</b><br><button type="button" data-tm="next">Open the next lesson</button>` : ''}</div>`;
     const f = all[0];
     return `<div class="tm-mean o"><b>?</b><span><span class="tm-k">First, ask</span><br>“Show me how you did it.” Then do these 3 steps together.</span></div>${steps(f)}<div class="tm-ck"><span class="tm-k">Then check</span><b class="${f.check.q.length > 16 ? 's' : ''}">${md(f.check.q)} <span class="tm-w">${esc(f.check.a)}</span></b><span><b>${esc(f.check.a)}:</b> ready for the next lesson.</span></div>`;
@@ -168,11 +171,11 @@ h1{margin:0;font:800 19pt Archivo,Lexend,sans-serif}.sub{margin:1mm 0 3mm;font-s
     const all = list(), many = D.length > 1, h = document.querySelector('#aphdr .ttl b'), t = (h && h.textContent.trim()) || document.title;
     return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Exit ticket corrections ${esc(t)}</title><link rel="stylesheet" href="${esc(SITE)}../home/fonts.css"><style>${['lexend', 'andika'].flatMap(n => [400, 700].map(w => `@font-face{font-family:${n[0].toUpperCase() + n.slice(1)};src:url('${SITE}player/fonts/${n}-${w}.woff') format('woff');font-weight:${w}}`)).join('')}${PRINT}</style></head><body style="--ph:${all.length > 3 ? 20 : 28}mm"><h1>Exit ticket corrections</h1><p class="sub">${esc(t)} · ${D.map(said).join(' · ')}</p>
       <div class="r k"><span>They wrote</span><span>What it means</span><span>5-minute reteach</span><span>Then check</span></div>${all.map((w, i) => `<div class="r"><div class="w ${size(w.w)}"><span class="c">${i + 1}</span>${esc(w.w)}</div><div>${many ? `<b>${esc(w.q.short || w.q.q)}</b><br>` : ''}${md(w.means)}</div><div><b>${esc(w.short)}</b><div class="p">${pic(w.steps[w.show == null ? 1 : w.show].p)}</div></div><div class="t ${w.check.q.length > 16 ? 's' : ''}">${md(w.check.q)} <span class="tm-w">${md(w.check.a)}</span><small>Same mistake: ${esc(w.check.same)}</small></div></div>`).join('')}
-      <div class="r g"><div class="w ${size(right())}"><span class="c">✓</span>${esc(right())}</div><div><b>Ready.</b> Go on to the next lesson${next ? ': ' + esc(next) : ''}.</div></div><p class="ft"><b>Many students?</b> Reteach the whole class first. &nbsp; <b>A few?</b> Teach them in a small group during You Do.</p></body></html>`;
+      <div class="r g"><div class="w ${size(right())}"><span class="c">✓</span>${esc(right())}</div><div><b>Ready.</b> Go on to the next lesson${next ? ': ' + esc(next) : ''}.</div></div><p class="ft"><b>Many students?</b> Reteach the whole class first. &nbsp; <b>A few?</b> Teach them in a small group during You Do.<br><b>No one wrote it?</b> Still ask: “Someone wrote this answer. Why is it wrong?” Finding the mistake is good practice for everyone.</p><script>(document.fonts ? document.fonts.ready : Promise.resolve()).then(function () { var b = document.body, h = parseFloat(b.style.getPropertyValue('--ph')); while (b.offsetHeight > 188 * 96 / 25.4 && h > 10) b.style.setProperty('--ph', (h -= 1) + 'mm'); document.documentElement.dataset.fit = h; });<\/script></body></html>`;
   }
   function print() {
     let f = document.getElementById('tmPrint'); if (f) f.remove();
-    f = document.createElement('iframe'); f.id = 'tmPrint'; f.setAttribute('aria-hidden', 'true'); f.style.cssText = 'position:fixed;left:-9999px;top:0;width:1060px;height:760px;border:0';
+    f = document.createElement('iframe'); f.id = 'tmPrint'; f.setAttribute('aria-hidden', 'true'); f.style.cssText = 'position:fixed;left:-9999px;top:0;width:1060px;height:900px;border:0';
     f.onload = () => { const w = f.contentWindow, go = () => { w.focus(); w.print(); }; (w.document.fonts && w.document.fonts.ready ? w.document.fonts.ready : Promise.resolve()).then(() => setTimeout(go, 150)); };
     f.srcdoc = paper(); document.body.appendChild(f);
   }
