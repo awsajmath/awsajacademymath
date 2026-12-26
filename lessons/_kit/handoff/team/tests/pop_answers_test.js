@@ -1,5 +1,5 @@
-// Answers after the big view (Tim 16 Dec): on an answer slide, a tap on a problem opens the big view and shows its answer;
-// after Close the slide's answers are back as they were before the tap (only those the class reached with Next).
+// Answers and the big view: on an answer slide, a tap on a problem opens the big view with its answer still hidden (Tim 26
+// Dec: only Show answer shows an answer); Show answer works there, and the slide behind it keeps its answers hidden.
 //   python3 -m http.server PORT (repo root)   then   node lessons/_kit/handoff/team/tests/pop_answers_test.js PORT
 const { chromium } = require('playwright');
 const PORT = process.argv[2] || '8000', BASE = `http://127.0.0.1:${PORT}/`;
@@ -13,18 +13,18 @@ const ok = (c, m) => { if (c) { passes++; console.log('ok   ' + m); } else { fai
     const i = await p.evaluate(() => window.AwsajPlayer.slides.findIndex(s => s.querySelector('.ylist.ans .a')));
     await p.evaluate(i => window.AwsajPlayer.nav.go(i), i); await p.waitForTimeout(1200);
     const st = () => p.evaluate(() => [...document.querySelector('#stage section.on').querySelectorAll('.ylist.ans .a')].map(x => x.classList.contains('stephide') ? 0 : 1).join(''));
-    ok(await st() === '0000', 'You Do answers: every answer starts hidden');
-    await p.evaluate(() => document.getElementById('next').click()); await p.waitForTimeout(500);
-    ok(await st() === '1000', 'Next shows answer 1');
+    ok(/^0+$/.test(await st()), 'You Do answers: every answer starts hidden');
+    const big = () => p.evaluate(() => { const a = document.querySelector('#ydpop .a'); return !!a && getComputedStyle(a).visibility === 'visible'; });
+    const press = () => p.evaluate(() => window.AwsajPlayer.answer.toggle()).then(() => p.waitForTimeout(300));
     const r = await p.evaluate(() => { const q = document.querySelectorAll('#stage section.on .ylist li')[2].getBoundingClientRect(); return { x: q.x + q.width * 0.3, y: q.y + q.height / 2 }; });
     await p.mouse.click(r.x, r.y); await p.waitForTimeout(1000);
     ok(await p.evaluate(() => document.body.classList.contains('popopen')), 'a tap on problem 3 opens the big view');
-    ok(await st() === '1010', 'the tap shows answer 3 while the big view is open');
+    ok(/^0+$/.test(await st()) && !(await big()), 'the tap shows no answer');
+    await press(); ok(await big(), 'Show answer shows it in the big view');
     await p.evaluate(() => document.querySelector('.ypf').click()); await p.waitForTimeout(600);
+    ok(!(await big()) && !(await p.evaluate(() => window.AwsajPlayer.answer.shown())), 'the next problem in the big view starts hidden');
     await p.evaluate(() => document.querySelector('.ypx').click()); await p.waitForTimeout(800);
-    ok(await st() === '1000', `after Close only answer 1 shows again (${await st()})`);
-    await p.evaluate(() => document.getElementById('next').click()); await p.waitForTimeout(500);
-    ok(await st() === '1100', 'Next then shows answer 2, in order');
+    ok(/^0+$/.test(await st()), `after Close the slide's answers are hidden (${await st()})`);
     ok(!errs.length, 'no page errors ' + errs.join(' | ').slice(0, 200));
   } finally { await b.close(); }
   console.log(`\npop_answers_test: ${passes} passed, ${fails} failed`);

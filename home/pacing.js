@@ -36,7 +36,7 @@
   const h = React.createElement;
 
   // ---------- one lesson, one line
-  function MaPcRow({ gid, st, cl, wk, date, why, whyText, attrs, now, big: bigNow }) {
+  function MaPcRow({ gid, st, cl, wk, date, why, whyText, attrs, now, today, big: bigNow }) {
     const sup = useMaSup(), [mr, setMr] = useMaMrOpen(), [spop, setSpop] = React.useState(null), [open, setOpen] = React.useState(false), [bg, setBig] = React.useState(null), big = bg == null ? !!bigNow : bg;
     const sl = maSlugOf(cl), chain = (sup && sl && sup[sl]) || [], a = Object.assign({}, attrs || {}), cls = a.className || ''; delete a.className;
     const chips = chain.length ? h('span', { key: 'sup', className: 'll-sup', 'data-support-chain': sl }, h('small', null, 'Support'),
@@ -48,7 +48,7 @@
       h('div', Object.assign({ className: 'pc-row' + (now ? ' now' : '') + (open ? ' open' : '') + (big ? ' big' : '') + (cls ? ' ' + cls : ''), 'data-pc-row': sl || '' }, a),
         h('span', { className: 'pc-w' }, wk || ''), h('span', { className: 'pc-d' }, date || ''),
         h('div', { className: 'pc-t', title: st.n + (whyText ? ' \u00b7 ' + whyText : '') }, h('b', { role: 'button', tabIndex: 0, 'data-pc-big': 1, 'aria-expanded': big, title: big ? 'Back to one line' : 'Show this lesson big', onClick: () => setBig(!big), onKeyDown: e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setBig(!big); } } }, st.n), window.AwsajTwoDays ? window.AwsajTwoDays.Chip(h, sl) : null,
-          st.g && st.g !== gid && wk ? h('span', { className: 'pc-why' }, (GN[st.g] || st.g) + ' lesson') : null, why ? h('span', { className: 'pc-why' }, why) : null),
+          st.g && st.g !== gid && wk ? h('span', { className: 'pc-why' }, (GN[st.g] || st.g) + ' lesson') : null, why ? h('span', { className: 'pc-why' }, why) : null, today ? h('em', { className: 'pc-nw', 'data-now-chip': 'lesson' }, 'Today') : null),
         h('div', { className: 'pc-b ll-lb ll-lb3' }, cl ? maRowGroups(cl, more, chips) : [h('span', { key: 'n', className: 'll-none' }, 'Not built yet'), h('span', { key: 'm', className: 'll-g ll-g-help' }, h('span', { className: 'll-gb' }, more, chips))]),
         h('button', { type: 'button', className: 'pc-more', 'data-pc-more': 1, 'aria-expanded': open, onClick: () => setOpen(!open) }, open ? 'Less' : 'More', h('i', { 'aria-hidden': 'true' }, '\u25be'))),
       mr ? h(MaMoreRes, { gid: st.g || gid, st, chain, sl, onClose: () => setMr(false) }) : null,
@@ -119,7 +119,10 @@
       window.__maShowLesson = f; return () => { if (window.__maShowLesson === f) window.__maShowLesson = null; }; });
 
     // ---------- the pieces the views share
-    const row = (r, o) => h(MaPcRow, Object.assign({ key: r.c + '-' + r.j, gid: grade.id, st: r.st, cl: r.cl, wk: r.wk, date: fmt(r.iso), now: r.wk === wkNow, big: tab === 'teach' && r.wk === wkNow, why: r.other ? r.why : null, whyText: r.other ? r.whyText : '',
+    // "This week" on the domain, on the unit and "Today" on the lesson are one chip (Tim, 26 Dec). No lesson that day: no Today chip.
+    // A week with no lesson (a slow pacing, or PK): the chip stays on the unit the week falls in
+    const TODAY = AWn ? AWn.today() : '', hasNow = L => L.some(r => r.wk === wkNow), wkChip = on => (on ? h('em', { className: 'pc-nw', 'data-now-chip': 'unit' }, STX.now) : null);
+    const row = (r, o) => h(MaPcRow, Object.assign({ key: r.c + '-' + r.j, gid: grade.id, st: r.st, cl: r.cl, wk: r.wk, date: fmt(r.iso), now: r.wk === wkNow, today: !!r.iso && r.iso === TODAY, big: tab === 'teach' && r.wk === wkNow, why: r.other ? r.why : null, whyText: r.other ? r.whyText : '',
       attrs: { className: r.other ? 'o' : '', 'data-lesson-row': r.j, 'data-lesson-unit': r.other ? '' : r.id, 'data-other': r.other ? r.why || '' : undefined, 'data-week': r.wk, 'data-date': r.iso, 'data-block': r.c } }, o || {}));
     const quizO = (P, wk) => (A && A.weeklyQuiz && x.asA ? A.weeklyQuiz(WQ, grade.id, P, maWn(wk)) : null);
     const quizF = (P, wk) => { const q = quizO(P, wk); return q && q.paper ? ['PDF', q.paper, q.key] : null; };
@@ -167,8 +170,8 @@
     const domCells = h('div', { className: 'pc-cells' + (B.length > 9 ? ' many' : ''), lang: 'en' }, B.map(q => h('button', { key: q.c, type: 'button', className: 'pc-cell' + (q === b ? ' on' : ''), style: vars(q), 'data-unit': q.c, 'aria-pressed': q === b, onClick: () => choose(q.c) },
       h('span', { className: 'k' }, q.code, h('em', { className: q.stat }, STX[q.stat])), h('b', null, q.name), h('small', null, h('strong', null, span(q.d0, q.d1)), wks(q.w) + ' \u00b7 ' + plural(q.n, 'lesson')))));
     const unitCells = (q, all) => { const id = uid(q); return h('div', { className: 'pc-cells' }, q.units.map(u => h('button', { key: u.id, type: 'button', className: 'pc-cell' + (id === u.id ? ' on' : ''), 'data-gp-unit': u.id, 'aria-pressed': id === u.id, onClick: () => pickU(q.c, u.id) },
-      h('span', { className: 'n' }, u.k), h('b', null, u.name), h('small', null, uline(u)))),
-      all && q.others.length ? h('button', { type: 'button', className: 'pc-cell' + (id === 'other' ? ' on' : ''), 'data-gp-unit': 'other', 'aria-pressed': id === 'other', onClick: () => pickU(q.c, 'other') }, h('span', { className: 'n' }, '+'), h('b', null, q.units.length ? 'More lessons' : 'All lessons'), h('small', null, plural(q.others.length, 'lesson') + (q.units.length ? ' \u00b7 reviews and extras' : ''))) : null,
+      h('span', { className: 'n' }, u.k), wkChip(hasNow(u.rows) || (!hasNow(q.rows) && maWn(u.w[0]) <= now && now <= maWn(u.w[1]))), h('b', null, u.name), h('small', null, uline(u)))),
+      all && q.others.length ? h('button', { type: 'button', className: 'pc-cell' + (id === 'other' ? ' on' : ''), 'data-gp-unit': 'other', 'aria-pressed': id === 'other', onClick: () => pickU(q.c, 'other') }, h('span', { className: 'n' }, '+'), wkChip(hasNow(q.others)), h('b', null, q.units.length ? 'More lessons' : 'All lessons'), h('small', null, plural(q.others.length, 'lesson') + (q.units.length ? ' \u00b7 reviews and extras' : ''))) : null,
       all && q.exE ? h('button', { type: 'button', className: 'pc-cell as', 'data-gp-exam': q.exE.key, onClick: () => { pickU(q.c, q.units.length ? q.units[q.units.length - 1].id : 'other'); show('#maLessonList [data-block-stop]'); } }, h('span', { className: 'n' }, '\u2605'), h('b', null, 'Domain assessment'), h('small', null, 'Required \u00b7 ' + fmt(q.exIso))) : null); };
     const nUnits = B.reduce((n, q) => n + q.units.length, 0);
 
