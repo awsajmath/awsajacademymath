@@ -114,7 +114,7 @@
     return null;
   }
   function shape(o) {
-    const f = col(o.c || 'b'), t = o.t; let s = solid(t, f), P = null; if (s) return s;
+    const f = col(o.c || 'b'), t = o.t; let s = solid(t, f), P = null; if (s) return (o.rot ? `<g transform="rotate(${o.rot} 50 50)">${s}</g>` : s) + (o.x ? X(8, 8, 84, 84) : '');
     if (t === 'circle') s = `<circle cx="50" cy="50" r="44" fill="${f}" stroke="${INK}" stroke-width="3"/>`; else if (t === 'oval') s = `<ellipse cx="50" cy="50" rx="48" ry="30" fill="${f}" stroke="${INK}" stroke-width="3"/>`;
     else if (t === 'semicircle') s = FACE('M4 72A46 46 0 0 1 96 72Z', f);
     else { P = o.p || SHP[t] || t; if (typeof P === 'number') { const n = P, a0 = n % 2 ? -90 : -90 + 180 / n; P = Array.from({ length: n }, (_, i) => pol(50, 50, 46, (a0 + i * 360 / n) * D2)); }

@@ -8,12 +8,13 @@ Run:   python3 lessons/_kit/exit_corrections/build.py                  write the
 Edit the words in words/*.py, never the json. kit.py says how to write them. The checks: every number sentence is true, the wrong
 answer is not the right one, 3 steps each, the right answer is on the lesson's own exit slide, words are short enough for the page.
 """
-import glob, importlib, json, os, re, sys
+import glob, importlib, json, os, re, sys, warnings
 from fractions import Fraction
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.join(HERE, 'words')]
 sys.dont_write_bytecode = True
+warnings.simplefilter("ignore", SyntaxWarning)   # "0.5 (" in a text is not a call
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
 OUT = os.path.join(ROOT, 'lessons', 'exit-corrections')
 LIMIT = {'w': 22, 'name': 34, 'means': 150, 'short': 80, 'h': 34, 'say': 110}
