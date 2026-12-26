@@ -25,7 +25,7 @@
    "5 does not work. 6 is in a pair already. Stop.",
    "So the pairs are 1 × 24, 2 × 12, 3 × 8 and 4 × 6."
   ],
-  "why": "5 rows of 24 leave 4 over, so 5 is not a factor. Then the pairs repeat.",
+  "why": "5 rows of 4 make 20, and 4 are left over, so 5 is not a factor. Then the pairs repeat.",
   "say": [
    "I try 1, 2, 3 in order.",
    "I stop when a pair repeats.",
