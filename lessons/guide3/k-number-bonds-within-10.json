@@ -201,20 +201,20 @@
   },
   {
    "n": 23,
-   "say": "Pick the other part. Then find the whole.",
-   "ask": "What do 4 and your part make?",
-   "look_for": {
-    "right": "4 + 2 = 6 · 4 + 3 = 7 · 4 + 6 = 10. 0, 1, 4 and 5 also work for the other part.",
-    "mistake": "Writes the whole in the first box."
-   }
-  },
-  {
-   "n": 24,
    "say": "Let's check Joud.",
    "ask": "Is Joud right?",
    "look_for": {
     "right": "No. 5 + 1 = 6, not 5.",
     "mistake": "Says Yes because 5 is in the sentence."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Pick the other part. Then find the whole.",
+   "ask": "What do 4 and your part make?",
+   "look_for": {
+    "right": "4 + 2 = 6 · 4 + 3 = 7 · 4 + 6 = 10. 0, 1, 4 and 5 also work for the other part.",
+    "mistake": "Writes the whole in the first box."
    }
   }
  ]

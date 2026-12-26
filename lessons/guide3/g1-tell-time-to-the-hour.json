@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "The minute hand tells the minutes. Pick any hour.",
-   "ask": "How many minutes from 10 to 12 on the clock?",
-   "look_for": {
-    "right": "10 minutes to 4 · 10 minutes to 9 · 10 minutes to 12. Any hour from 1 to 12 works.",
-    "mistake": "Writes 50 minutes to 4. The hand is 10 minutes from 12."
-   }
-  },
-  {
-   "n": 26,
    "say": "Minute hand on 9 for quarter to.",
    "ask": "Where does the hour hand go?",
    "look_for": {
     "right": "minute hand on 9; hour hand just before 5",
     "mistake": "Puts the hour hand right on 4."
+   }
+  },
+  {
+   "n": 26,
+   "say": "The minute hand tells the minutes. Pick any hour.",
+   "ask": "How many minutes from 10 to 12 on the clock?",
+   "look_for": {
+    "right": "10 minutes to 4 · 10 minutes to 9 · 10 minutes to 12. Any hour from 1 to 12 works.",
+    "mistake": "Writes 50 minutes to 4. The hand is 10 minutes from 12."
    }
   }
  ]

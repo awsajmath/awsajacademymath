@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Half a right angle is 45°.",
-   "ask": "What is half of 90°?",
-   "look_for": {
-    "right": "About 60° · about 70° · about 80°. Any size between 45° and 90°.",
-    "mistake": "Thinks half a right angle is 50°."
-   }
-  },
-  {
-   "n": 26,
    "say": "Name the type first, then find the closest benchmark.",
    "ask": "About how big is the angle?",
    "look_for": {
     "right": "30 (accept 20 to 40)",
     "mistake": "Writes 150: reads the angle outside."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Half a right angle is 45°.",
+   "ask": "What is half of 90°?",
+   "look_for": {
+    "right": "About 60° · about 70° · about 80°. Any size between 45° and 90°.",
+    "mistake": "Thinks half a right angle is 50°."
    }
   }
  ]

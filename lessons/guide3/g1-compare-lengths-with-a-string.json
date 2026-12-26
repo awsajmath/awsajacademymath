@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Make your path turn or bend.",
-   "ask": "Is a straight path or a bent path longer?",
-   "look_for": {
-    "right": "Both paths are longer than the string. Any path that is not straight is longer. Check with string.",
-    "mistake": "Draws the same straight path again."
-   }
-  },
-  {
-   "n": 26,
    "say": "Show me what you know on your own.",
    "ask": "Which one is shorter than the string?",
    "look_for": {
     "right": "stick",
     "mistake": "Circles broom: finds the longer one."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Make your path turn or bend.",
+   "ask": "Is a straight path or a bent path longer?",
+   "look_for": {
+    "right": "Both paths are longer than the string. Any path that is not straight is longer. Check with string.",
+    "mistake": "Draws the same straight path again."
    }
   }
  ]

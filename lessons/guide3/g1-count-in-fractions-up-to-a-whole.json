@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Pick how many equal parts. Color them all.",
-   "ask": "If all the parts are colored, what do you write?",
-   "look_for": {
-    "right": "3/3 = 1 whole · 4/4 = 1 whole · 5/5 = 1 whole. Check: the 2 numbers are the same.",
-    "mistake": "Writes 1 part, like 1 fourth, for 1 whole."
-   }
-  },
-  {
-   "n": 26,
    "say": "Count the halves in 1 whole.",
    "ask": "How many halves make 1 whole?",
    "look_for": {
     "right": "2 halves",
     "mistake": "Says 1 half makes a whole."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Pick how many equal parts. Color them all.",
+   "ask": "If all the parts are colored, what do you write?",
+   "look_for": {
+    "right": "3/3 = 1 whole · 4/4 = 1 whole · 5/5 = 1 whole. Check: the 2 numbers are the same.",
+    "mistake": "Writes 1 part, like 1 fourth, for 1 whole."
    }
   }
  ]

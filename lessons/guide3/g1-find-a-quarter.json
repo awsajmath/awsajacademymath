@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "1 group has 3. There are 4 groups.",
-   "ask": "How many equal groups are there?",
-   "look_for": {
-    "right": "1/4 of 12 = 3 · 1/4 of 16 = 4 · 1/4 of 20 = 5. 3 numbers: 12, 16 and 20.",
-    "mistake": "Finds 2 groups, not 4: 3 + 3 = 6."
-   }
-  },
-  {
-   "n": 25,
    "say": "A fourth of the number is 3.",
    "ask": "What is 3 + 3 + 3 + 3?",
    "look_for": {
     "right": "12",
     "mistake": "Writes 6, doubling only once."
+   }
+  },
+  {
+   "n": 25,
+   "say": "1 group has 3. There are 4 groups.",
+   "ask": "How many equal groups are there?",
+   "look_for": {
+    "right": "1/4 of 12 = 3 · 1/4 of 16 = 4 · 1/4 of 20 = 5. 3 numbers: 12, 16 and 20.",
+    "mistake": "Finds 2 groups, not 4: 3 + 3 = 6."
    }
   }
  ]

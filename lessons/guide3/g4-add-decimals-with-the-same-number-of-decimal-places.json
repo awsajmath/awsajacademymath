@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "The hundredths make 10. We exchange, and exchange again.",
-   "ask": "What goes with 0.36 to make 1?",
-   "look_for": {
-    "right": "2.36 + 1.64 = 4 · 5.25 + 3.75 = 9. Check: the parts after the points make 1.",
-    "mistake": "Forgets to exchange, so tenths are left."
-   }
-  },
-  {
-   "n": 26,
    "say": "Add each place and check the answer.",
    "ask": "Is 2.43 + 1.42 = 3.85 true?",
    "look_for": {
     "right": "True (3 ones, 8 tenths, 5 hundredths)",
     "mistake": "Mixes up tenths and hundredths, gets 3.58 and circles False."
+   }
+  },
+  {
+   "n": 26,
+   "say": "The hundredths make 10. We exchange, and exchange again.",
+   "ask": "What goes with 0.36 to make 1?",
+   "look_for": {
+    "right": "2.36 + 1.64 = 4 · 5.25 + 3.75 = 9. Check: the parts after the points make 1.",
+    "mistake": "Forgets to exchange, so tenths are left."
    }
   }
  ]

@@ -25,6 +25,6 @@
   {"n": 22, "say": "The part is always 30.", "ask": "3/5 of what number is 30?", "look_for": {"right": "60, 150, 50", "mistake": "Writing 18 by finding 3/5 of 30."}},
   {"n": 23, "say": "3 parts are 45.", "ask": "What is the number?", "look_for": {"right": "a) 60 (45 ÷ 3 = 15, 15 × 4 = 60)", "mistake": "Circles c) 33.75: finds 3/4 of 45, but 45 is the part, not the whole."}},
   {"n": 24, "say": "Check each one.", "ask": "What is 2/5 of 40?", "look_for": {"right": "True. False ( 2/5 of 40 = 16; 2/5 of 50 = 20).", "mistake": "Says true for the second: thinks 2/5 of 40 is 20, half of 40."}},
-  {"n": 25, "say": "He has 2 fifths left.", "ask": "If he spends 3 fifths, what fraction is left?", "look_for": {"right": "Left: QR 12 start: QR 30 · left: QR 16 start: QR 40 · left: QR 18 start: QR 45. Also QR 14 left from QR 35.", "mistake": "Uses 3 parts for the money that is left."}},
-  {"n": 26, "say": "4 parts are 20.", "ask": "What is one part?", "look_for": {"right": "5 and 25", "mistake": "Writing 16 by finding 4/5 of 20."}}
+  {"n": 25, "say": "4 parts are 20.", "ask": "What is one part?", "look_for": {"right": "5 and 25", "mistake": "Writing 16 by finding 4/5 of 20."}},
+  {"n": 26, "say": "He has 2 fifths left.", "ask": "If he spends 3 fifths, what fraction is left?", "look_for": {"right": "Left: QR 12 start: QR 30 · left: QR 16 start: QR 40 · left: QR 18 start: QR 45. Also QR 14 left from QR 35.", "mistake": "Uses 3 parts for the money that is left."}}
  ]}

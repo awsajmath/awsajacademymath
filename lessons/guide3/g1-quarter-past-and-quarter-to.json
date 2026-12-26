@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "Use each word with each number.",
-   "ask": "Which time did you not make yet?",
-   "look_for": {
-    "right": "Quarter past 2 · quarter to 2 · quarter to 7. Quarter past 7 also works. There are 4 times.",
-    "mistake": "Says quarter past 2 and quarter to 2 are the same time."
-   }
-  },
-  {
-   "n": 25,
    "say": "Look where the minute hand points.",
    "ask": "What hour comes next?",
    "look_for": {
     "right": "quarter to 2",
     "mistake": "Writes quarter past 1."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Use each word with each number.",
+   "ask": "Which time did you not make yet?",
+   "look_for": {
+    "right": "Quarter past 2 · quarter to 2 · quarter to 7. Quarter past 7 also works. There are 4 times.",
+    "mistake": "Says quarter past 2 and quarter to 2 are the same time."
    }
   }
  ]
