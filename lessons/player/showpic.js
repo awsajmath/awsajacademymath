@@ -85,7 +85,7 @@
   }
 
   function draw(sec, slideKey) {
-    const d = DATA && DATA[slideKey + '.' + hash(sec)]; if (!d) return false;
+    const NN = window.AwsajNewNums, own = NN && NN.marks && NN.marks(sec), d = own ? own.pic : DATA && DATA[slideKey + '.' + hash(sec)]; if (!d) return false;
     if (d.m && !sec.querySelector('g[data-mg="pic"]')) {
       const all = pics(sec);
       for (const [n, marks, u] of [[d.n || 0, d.m, d.u], ...(d.more || [])]) {

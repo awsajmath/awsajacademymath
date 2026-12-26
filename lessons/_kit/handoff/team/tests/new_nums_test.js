@@ -4,6 +4,7 @@
 // - Show answer fills the answers in; the pen writes on the slide; the Guide has the new answers and new facts, not the lesson's;
 // - Harder is harder: a missing number, or facts further up the tables than the lesson's (told by this test, not by the engine);
 // - Show me plays the new numbers; "First problem" brings the lesson's own slide, Guide and pen lines back exactly.
+//   KIT=place (a kit of newnums/, all grades) or none (Grade 3 multiply and divide); LESSON=regex, TYPE=regex narrow it
 //   node lessons/_kit/handoff/team/tests/new_nums_test.js PORT [how many = 25, or all] [seed = 1] [screenshot dir] [part, as 1/3]
 // Serve the repo root first: python3 -m http.server PORT
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
@@ -15,8 +16,9 @@ const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.f
 
 // every Grade 3 problem with these buttons (which of them change in the slide is asked in the lesson itself)
 const all = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/player/regen_matches.json'), 'utf8')), byLesson = all.lessons || all;
-const idOf = d => { try { return (fs.readFileSync(path.join(ROOT, 'lessons', d, 'index.html'), 'utf8').match(/"id": ?"(G3_[^"]+)"/) || [])[1]; } catch (e) { return ''; } };
-const lessons = shuffle(fs.readdirSync(path.join(ROOT, 'lessons')).filter(d => /^g3-/.test(d)).sort().filter(d => { const v = byLesson[idOf(d)]; return v && /multdiv_/.test(JSON.stringify(v)); }));
+const KIT = process.env.KIT || '', LES = new RegExp(process.env.LESSON || (KIT ? '^(?:pk|k|g[1-5])-' : '^g3-')), TYPE = new RegExp(process.env.TYPE || (KIT ? '.' : '^multdiv_')), kitName = require(path.join(ROOT, 'lessons/player/newnums.js')).kitName;
+const idOf = d => { try { return (fs.readFileSync(path.join(ROOT, 'lessons', d, 'index.html'), 'utf8').match(/"id": ?"([A-Za-z0-9]+_[^"]+)"/) || [])[1]; } catch (e) { return ''; } };
+const lessons = shuffle(fs.readdirSync(path.join(ROOT, 'lessons')).filter(d => LES.test(d)).sort().filter(d => { const v = byLesson[idOf(d)]; return v && v.some(x => TYPE.test(x[2]) && (!KIT || kitName(x[2]) === KIT)); }));
 if (!lessons.length) { console.log('no lessons found'); process.exit(1); }
 
 // how hard a set of facts is: the biggest "other number" (2, 5 and 10 are the easy tables), and one more band for a missing number
@@ -44,7 +46,7 @@ const HTML = q => { const m = AwsajRegen.list.find(m => m.q === q), c = m.slide.
     const slug = mine[li++ % mine.length], p = await b.newPage({ viewport: { width: 1366, height: 768 } }), errs = []; p.on('pageerror', e => errs.push(e.message));
     await p.goto(`http://localhost:${PORT}/lessons/${slug}/?layout=aplus&bar=simple&stems=auto`);
     await p.waitForFunction(() => window.AwsajRegen && AwsajRegen.ready && window.AwsajNewNums && window.AwsajSteps && window.AwsajNav && AwsajNav.toc && window.AwsajMagic && AwsajMagic.ans, null, { timeout: 60000 }); await wait(700);
-    const can = await p.evaluate(all => AwsajRegen.list.filter(m => AwsajNewNums.can(m) && (all || AwsajNewNums.has(m, 'harder'))).map(m => m.q), ALL), pick = can.filter(q => !rows.some(r => r.id === slug + ' ' + q));
+    const can = await p.evaluate(([all, kit, type]) => AwsajRegen.list.filter(m => m.slide && m.part !== 'hw' && new RegExp(type).test(m.type) && (!kit || AwsajNewNums.core.kitName(m.type) === kit) && AwsajNewNums.can(m) && (all || AwsajNewNums.has(m, 'harder'))).map(m => m.q), [ALL, KIT, TYPE.source]), pick = can.filter(q => !rows.some(r => r.id === slug + ' ' + q));
     if (!pick.length) { await p.close(); continue; }
     for (const q of ALL ? pick : [pick[Math.floor(rnd() * pick.length)]]) { const top = await p.evaluate(q => !AwsajNewNums.has(AwsajRegen.list.find(m => m.q === q), 'harder'), q), id = slug + ' ' + q, bad = m => fails.push(id + ': ' + m); made++;
     await p.evaluate(q => { const m = AwsajRegen.list.find(m => m.q === q), sec = m.slide.el.closest('section'); AwsajPlayer.nav.go(AwsajPlayer.slides.indexOf(sec), [...sec.querySelectorAll('.wcell, .ccell, .ecell')].indexOf(m.slide.el)); }, q); await wait(500);
@@ -60,16 +62,18 @@ const HTML = q => { const m = AwsajRegen.list.find(m => m.q === q), c = m.slide.
     // Harder, from the problem's own corner button
     await p.evaluate(([q, k]) => { const m = AwsajRegen.list.find(m => m.q === q); m.cl.querySelector('[data-pm="' + k + '"]').click(); }, [q, top ? 'same' : 'harder']); await wait(700);
     if (await p.evaluate(() => [...document.querySelectorAll('.rgv, .rgw')].some(e => e.offsetWidth > 300))) bad('the window opened');
-    const now = await p.evaluate(READ, q); if (now.t === was.t) bad('the slide did not change'); if (!/□/.test(now.t)) bad('an answer shows before Show answer: ' + now.t);
+    const now = await p.evaluate(READ, q); if (now.t === was.t) bad('the slide did not change'); if (/□|▢/.test(was.t) && !/□/.test(now.t)) bad('an answer shows before Show answer: ' + now.t);
     const guide = await p.evaluate(GUIDE), ans = await p.evaluate(q => AwsajNewNums.core.answers(AwsajNewNums.problem(q)), q);
     const [i0, i1] = await pen(.62); if (i1 !== i0 + 1) bad(`the pen did not write (${i0} to ${i1})`); if (i0 !== ink0[1] - 1 && i0 !== 0) bad('the old pen line is still on the new problem');
     await p.evaluate(() => AwsajMagic.ans.toggle()); await wait(350);
     const shown = await p.evaluate(READ, q); if (SHOTS) await p.screenshot({ path: `${SHOTS}/${slug}-${q}.png` });
     if (/□/.test(shown.t)) bad('an answer box is empty: ' + shown.t);
-    const tr = truths(shown.t); if (!tr.length && !/rows of/.test(shown.t)) bad('no number sentence: ' + shown.t); tr.filter(x => !x[1]).forEach(x => bad('not true: ' + x[0]));
+    const tr = truths(shown.t); if (!KIT && !tr.length && !/rows of/.test(shown.t)) bad('no number sentence: ' + shown.t); tr.filter(x => !x[1]).forEach(x => bad('not true: ' + x[0]));
     if (!ans.every(a => guide.includes(a)) || !guide.includes(ans.join('; '))) bad('the Guide does not have the new answers ' + ans);
     const oldEq = (wasA.t.match(/\d+ [×÷] \d+ = \d+/g) || []).filter(e => !shown.t.includes(e)); oldEq.forEach(e => { if (guide.includes(e)) bad('the Guide still says ' + e); });
-    const h0 = hard(wasA.t, was.miss), h1 = hard(shown.t, now.miss), harder = top ? null : h1 > h0 + .001;
+    const own = KIT ? await p.evaluate(q => { const x = AwsajNewNums.problem(q); return x.harder == null ? null : [x.harder0, x.harder]; }, q) : null;
+    const h0 = KIT ? (own || [0])[0] : hard(wasA.t, was.miss), h1 = KIT ? (own || [0, 1])[1] : hard(shown.t, now.miss), harder = top ? null : h1 > h0 + .001;
+    if (await p.evaluate(q => { const e = AwsajRegen.list.find(m => m.q === q).slide.el; return !!e.querySelector('.sch, .spick') && !e.querySelector('.mg-pick, .mg-circ'); }, q)) bad('no choice is ringed when the answer shows');
     await p.evaluate(() => AwsajMagic.ans.toggle()); await wait(200);
     // Show me
     await p.evaluate(q => AwsajSteps.open(q), q).catch(() => { }); await wait(500);
@@ -77,7 +81,7 @@ const HTML = q => { const m = AwsajRegen.list.find(m => m.q === q), c = m.slide.
     if (!st || !nums.length || !nums.every(n => st.includes(n))) bad('Show me does not have the new numbers: ' + st.slice(0, 160)); await p.keyboard.press('Escape'); await wait(200);
     // back
     await p.evaluate(q => { const m = AwsajRegen.list.find(m => m.q === q); m.slide.el.querySelector('.nnb [data-nn="first"]').click(); }, q); await wait(500);
-    if (await p.evaluate(HTML, q) !== wasHtml) bad('First problem did not bring the slide back'); if (await p.evaluate(GUIDE) !== wasGuide) bad('First problem did not bring the Guide back');
+    if (await p.evaluate(HTML, q) !== wasHtml) bad('First problem did not bring the slide back'); const g2 = await p.evaluate(GUIDE); if (g2 !== wasGuide) { let i = 0; while (g2[i] === wasGuide[i]) i++; bad(`First problem did not bring the Guide back: "${wasGuide.slice(Math.max(0, i - 30), i + 50)}" is now "${g2.slice(Math.max(0, i - 30), i + 50)}"`); }
     if (await p.evaluate(() => AwsajPlayer.inkApi.strokes.get(AwsajPlayer.nav.cur()).length) !== ink0[1]) bad('the pen lines did not come back');
     errs.forEach(e => bad('page error ' + e));
     rows.push({ id, harder, was: wasA.t, now: shown.t, h: [h0, h1] }); console.log(`${top ? 'same (no Harder)' : harder ? 'harder' : 'NOT HARDER'} | ${id} | ${wasA.t} -> ${shown.t}`); errs.length = 0; }

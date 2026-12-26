@@ -1718,13 +1718,13 @@
     if (window.AwsajShowPic && window.AwsajShowPic.draw(S.root, slideKey(S.root))) { S.root.setAttribute('data-mg-red', '1'); S.root.setAttribute('data-mg-rev', '1'); }
   }
   function fillBoxes(S) {
-    const d = SHOWN[slideKey(S.root)];
+    const NN = window.AwsajNewNums, d = NN && NN.marks && NN.marks(S.root) || SHOWN[slideKey(S.root)];      // new numbers in the slide bring their own (newnums.js)
     // boxes that hold their answer (data-an, written by the lesson)
     const own = [...S.root.querySelectorAll('.sbox[data-an]')].filter(b => !b.closest('.answer'));
     own.forEach(b => { if (!b.hasAttribute('data-mg-on')) showSlot(b, b.getAttribute('data-an'), true); b.setAttribute('data-mg-rev', '1'); });
     if (own.length) { S.root.setAttribute('data-mg-red', '1'); S.root.setAttribute('data-mg-rev', '1'); }
     if (!d) return;
-    const v = Array.isArray(d) ? d : d.v, all = slotsIn(S.root); if (all.length !== v.length) return;
+    const v = Array.isArray(d) ? d : d.v || [], all = slotsIn(S.root); if (all.length !== v.length && !(d.nn && !v.length)) return;
     const fill = (s, x) => { if (!s || x === '') return; if (!s.hasAttribute('data-mg-on')) showSlot(s, x, true); s.setAttribute('data-mg-rev', '1'); };
     const at = d.at ? shapesIn(S.root) : []; for (const i in d.at || {}) fill(at[i], d.at[i]);
     all.forEach((s, i) => fill(s, v[i]));

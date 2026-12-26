@@ -360,8 +360,8 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
   R.inSlide = (m, p) => {
     if (m.part !== 'warm') return;
     if (p) { const c = m.slide.el.cloneNode(true); c.querySelectorAll('.badge, .pm, .nnb, .wtag, .rgw-same, .rgw-p, .answer, .wansv, .kd.ans').forEach(x => x.remove());
-      const t = c.querySelector('.wtxt'), v = c.querySelector('.wvis'); [t, v, ...(v ? v.querySelectorAll('svg') : [])].forEach(x => x && x.removeAttribute('style'));
-      WS.inl[m.q] = { html: (t ? t.outerHTML : '') + (v ? v.outerHTML : ''), code: 'n' + p.key }; } else delete WS.inl[m.q];
+      const bl = [...c.querySelectorAll('.wtxt, .wvis')].filter(x => !x.parentElement.closest('.wtxt, .wvis')); bl.forEach(v => { v.removeAttribute('style'); if (v.matches('.wvis')) v.querySelectorAll('svg').forEach(x => x.removeAttribute('style')); });
+      WS.inl[m.q] = { html: bl.map(x => x.outerHTML).join(''), code: 'n' + p.key }; } else delete WS.inl[m.q];
     drawSheetWarm(m); labelSet(); };
   WS.drop = q => { delete WS.cur[q]; drawWarm(q); labelSet(); };
   WS.put = (m, p, j) => { WS.cur[m.q] = { p, j, Ld: m.L || null }; WS.made = true; drawWarm(m.q); labelSet(); };
@@ -669,7 +669,8 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
     if (!(P && P.nav && P.slides && P.openGen && PM && PM.ready) && tries++ < 300) return setTimeout(wait, 50);
     if (!P || !P.nav || !PM || !L.id) { R.ready = true; return; }
     GP = L.guideProblems || {};
-    matches().then(list => {
+    matches().then(async list => {
+      if (window.AwsajNewNums && AwsajNewNums.load) await AwsajNewNums.load(list);      // the kits of its problem types (newnums/)
       R.list = list;
       if (R.list.length) { placeSlides(); if (!L.paper) warmStart(); }
       R.ready = true;
