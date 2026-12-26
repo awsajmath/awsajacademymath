@@ -1,7 +1,7 @@
 {
  "slug": "g1-language-of-position",
  "scripts": {
-  "f9088d47cd": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15].",
+  "f9088d47cd": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15]. / 8 + 7 = [15].",
   "ed79f4b1c8": "Each step / adds *5 more*. | 5, 10, 15, / then [20].",
   "3ebd5d7a52": "A *side* is a straight edge. / I count each side once. | A hexagon has / [6] sides.",
   "cc03bcbfb8": "1 *fourth* is 1 / of 4 equal parts. | Shape [A] has / 1 fourth shaded.",
