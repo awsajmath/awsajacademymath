@@ -92,7 +92,7 @@
    "A pentagon and a hexagon both work."
   ],
   "answer": "A pentagon and a hexagon both work. A pentagon (5 sides) and a hexagon (6 sides) work.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M157 30L240.69 90.81L208.73 189.19L105.27 189.19L73.31 90.81z", "b"], ["paint", "M527 36.79L571 113L527 189.21L439 189.21L395 113L439 36.79z", "y"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own", "marks": [["paint", "M157 30L240.69 90.81L208.73 189.19L105.27 189.19L73.31 90.81z", "b"]]}, {"k": "own", "marks": [["paint", "M157 30L240.69 90.81L208.73 189.19L105.27 189.19L73.31 90.81z", "b"], ["paint", "M527 36.79L571 113L527 189.21L439 189.21L395 113L439 36.79z", "y"]]}, {"k": "own", "marks": [["paint", "M157 30L240.69 90.81L208.73 189.19L105.27 189.19L73.31 90.81z", "b"], ["paint", "M527 36.79L571 113L527 189.21L439 189.21L395 113L439 36.79z", "y"]]}]}
  },
  "pre-0": {
   "goal": "We find: the triangle.",

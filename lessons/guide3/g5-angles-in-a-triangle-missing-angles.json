@@ -25,6 +25,6 @@
   {"n": 22, "say": "Find a first, then use the triangle to find b.", "ask": "What is b?", "look_for": {"right": "a = 65°; b = 25°", "mistake": "Forgetting the right angle and writing b = 115°."}},
   {"n": 23, "say": "Now try this one on your own.", "ask": "Which angle is opposite a?", "look_for": {"right": "a = 75°", "mistake": "Subtracts from 180°: writes 105°."}},
   {"n": 24, "say": "Find b first, then c.", "ask": "Is Rashid right?", "look_for": {"right": "False. b = 45°, so c = 180 − 65 − 45 = 70°.", "mistake": "Agreeing with 50° without checking b."}},
-  {"n": 25, "say": "a and c are vertical angles, so they are equal.", "ask": "Which angle is across from a?", "look_for": {"right": "A = 70° b = 110° c = 70° d = 110° · a = 45° b = 135° c = 45° d = 135°. a = c, b = d. a + b = 180°.", "mistake": "Makes all 4 angles equal to angle a."}},
-  {"n": 26, "say": "Find a first, then use the triangle to find b.", "ask": "What is b?", "look_for": {"right": "a = 40°; b = 50°", "mistake": "Writing b = 140° from the straight line."}}
+  {"n": 25, "say": "Find a first, then use the triangle to find b.", "ask": "What is b?", "look_for": {"right": "a = 40°; b = 50°", "mistake": "Writing b = 140° from the straight line."}},
+  {"n": 26, "say": "a and c are vertical angles, so they are equal.", "ask": "Which angle is across from a?", "look_for": {"right": "A = 70° b = 110° c = 70° d = 110° · a = 45° b = 135° c = 45° d = 135°. a = c, b = d. a + b = 180°.", "mistake": "Makes all 4 angles equal to angle a."}}
  ]}

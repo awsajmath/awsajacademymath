@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Heavier means more kilograms.",
-   "ask": "Which animal has more kilograms?",
-   "look_for": {
-    "right": "Dog 8 kg + cat 4 kg = 12 kg · dog 9 kg + cat 3 kg = 12 kg. The dog can be 7, 8, 9, 10 or 11 kg.",
-    "mistake": "Writes 6 kg and 6 kg. Then the dog is not heavier."
-   }
-  },
-  {
-   "n": 26,
    "say": "Add the weights.",
    "ask": "What is 2 + 1?",
    "look_for": {
     "right": "3 kg",
     "mistake": "Writes 2 kg, counting the weights."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Heavier means more kilograms.",
+   "ask": "Which animal has more kilograms?",
+   "look_for": {
+    "right": "Dog 8 kg + cat 4 kg = 12 kg · dog 9 kg + cat 3 kg = 12 kg. The dog can be 7, 8, 9, 10 or 11 kg.",
+    "mistake": "Writes 6 kg and 6 kg. Then the dog is not heavier."
    }
   }
  ]

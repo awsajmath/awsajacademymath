@@ -228,20 +228,20 @@
   },
   {
    "n": 26,
-   "say": "Count on 35 minutes.",
-   "ask": "How many minutes to the next hour?",
-   "look_for": {
-    "right": "School 14:00 Library 14:35 · School 15:10 Library 15:45 · School 16:40 Library 17:15. Check: every Library time is 35 minutes later.",
-    "mistake": "Writes 16:75, but 1 hour has only 60 minutes."
-   }
-  },
-  {
-   "n": 27,
    "say": "Count on 2 hours to 14:15, then the minutes.",
    "ask": "How long does the trip take?",
    "look_for": {
     "right": "2 hours 16 minutes",
     "mistake": "Subtracts like numbers and writes 216 minutes."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Count on 35 minutes.",
+   "ask": "How many minutes to the next hour?",
+   "look_for": {
+    "right": "School 14:00 Library 14:35 · School 15:10 Library 15:45 · School 16:40 Library 17:15. Check: every Library time is 35 minutes later.",
+    "mistake": "Writes 16:75, but 1 hour has only 60 minutes."
    }
   }
  ]

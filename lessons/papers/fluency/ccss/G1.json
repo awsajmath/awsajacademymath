@@ -31,7 +31,9 @@
    },
    "lessons": [
     "g1-recognise-tens-and-ones",
-    "g1-partition-numbers-to-100"
+    "g1-partition-numbers-to-100",
+    "g1-count-objects-to-100-by-making-10s",
+    "g1-flexibly-partition-numbers-to-100"
    ]
   },
   "G1-c-cmp": {
@@ -112,7 +114,8 @@
     "total": 10
    },
    "lessons": [
-    "g1-bonds-to-10"
+    "g1-bonds-to-10",
+    "g1-add-to-the-next-10"
    ]
   },
   "G1-c-add20": {
@@ -123,7 +126,8 @@
     "kind": "add20"
    },
    "lessons": [
-    "g1-add-by-making-10"
+    "g1-add-by-making-10",
+    "g1-add-across-a-10"
    ]
   },
   "G1-c-sub20": {
@@ -145,7 +149,8 @@
     "kind": "miss20"
    },
    "lessons": [
-    "g1-missing-number-problems"
+    "g1-missing-number-problems",
+    "g1-find-the-missing-number-within-20"
    ]
   },
   "G1-c-as20": {
@@ -156,7 +161,10 @@
     "kind": "addsub20"
    },
    "lessons": [
-    "g1-fact-families-addition-and-subtraction-bonds-within-20"
+    "g1-fact-families-addition-and-subtraction-bonds-within-20",
+    "g1-related-facts",
+    "k-add-by-counting-on-within-20",
+    "k-subtraction-counting-back"
    ]
   },
   "G1-c-dbl": {
@@ -203,116 +211,122 @@
    ]
   },
   {
-   "mix": {
-    "G1-c-10ml": 24,
-    "G1-c-c120": 6,
-    "G1-c-tens": 6,
-    "G1-c-r5": 4
-   },
    "new": [
-    "G1-c-10ml"
-   ]
-  },
-  {
+    "G1-c-make10"
+   ],
    "mix": {
-    "G1-c-t10s": 24,
+    "G1-c-make10": 20,
     "G1-c-10ml": 8,
-    "G1-c-c120": 4,
-    "G1-c-cmp": 4
-   },
-   "new": [
-    "G1-c-t10s"
-   ]
+    "G1-c-t10s": 6,
+    "G1-c-c120": 3,
+    "G1-c-tens": 3
+   }
   },
   {
+   "new": [
+    "G1-c-add20"
+   ],
    "mix": {
-    "G1-c-as10": 26,
-    "G1-c-t10s": 6,
-    "G1-c-10ml": 4,
-    "G1-c-tens": 4
-   },
+    "G1-c-add20": 22,
+    "G1-c-make10": 6,
+    "G1-c-as10": 4,
+    "G1-c-t10s": 4,
+    "G1-c-10ml": 4
+   }
+  },
+  {
    "new": [
     "G1-c-as10"
-   ]
+   ],
+   "mix": {
+    "G1-c-as10": 22,
+    "G1-c-add20": 8,
+    "G1-c-make10": 6,
+    "G1-c-t10s": 4
+   }
   },
   {
+   "new": [
+    "G1-c-10ml"
+   ],
    "mix": {
-    "G1-c-as10": 20,
+    "G1-c-10ml": 20,
     "G1-c-t10s": 8,
-    "G1-c-10ml": 6,
-    "G1-c-cmp": 6
-   },
-   "name": "Practice: add and subtract within 10"
+    "G1-c-add20": 6,
+    "G1-c-c120": 3,
+    "G1-c-tens": 3
+   }
   },
   {
+   "new": [
+    "G1-c-t10s"
+   ],
    "mix": {
-    "G1-c-10ml": 12,
-    "G1-c-t10s": 12,
-    "G1-c-tens": 6,
-    "G1-c-as10": 10
-   },
-   "name": "Practice: 10 more, 10 less and 10s"
+    "G1-c-t10s": 20,
+    "G1-c-10ml": 8,
+    "G1-c-make10": 6,
+    "G1-c-as10": 6
+   }
   },
   {
+   "name": "Practice: count to 120 and compare",
    "mix": {
     "G1-c-c120": 12,
     "G1-c-cmp": 12,
-    "G1-c-as10": 16
-   },
-   "name": "Practice: count to 120 and compare"
+    "G1-c-as10": 8,
+    "G1-c-add20": 8
+   }
   },
   {
+   "name": "Practice: make 10 and add across 10",
    "mix": {
-    "G1-c-make10": 20,
-    "G1-c-as10": 14,
-    "G1-c-t10s": 6
-   },
-   "new": [
-    "G1-c-make10"
-   ]
+    "G1-c-make10": 14,
+    "G1-c-add20": 14,
+    "G1-c-as10": 12
+   }
   },
   {
-   "mix": {
-    "G1-c-add20": 24,
-    "G1-c-make10": 8,
-    "G1-c-as10": 8
-   },
-   "new": [
-    "G1-c-add20"
-   ]
-  },
-  {
-   "mix": {
-    "G1-c-sub20": 24,
-    "G1-c-add20": 8,
-    "G1-c-make10": 4,
-    "G1-c-as10": 4
-   },
    "new": [
     "G1-c-sub20"
-   ]
+   ],
+   "mix": {
+    "G1-c-sub20": 20,
+    "G1-c-as20": 8,
+    "G1-c-add20": 6,
+    "G1-c-make10": 3,
+    "G1-c-as10": 3
+   }
   },
   {
-   "mix": {
-    "G1-c-miss": 22,
-    "G1-c-sub20": 8,
-    "G1-c-add20": 6,
-    "G1-c-as10": 4
-   },
    "new": [
     "G1-c-miss"
-   ]
+   ],
+   "mix": {
+    "G1-c-miss": 20,
+    "G1-c-sub20": 8,
+    "G1-c-as20": 8,
+    "G1-c-as10": 4
+   }
   },
   {
-   "mix": {
-    "G1-c-as20": 24,
-    "G1-c-miss": 8,
-    "G1-c-10ml": 4,
-    "G1-c-t10s": 4
-   },
    "new": [
     "G1-c-as20"
-   ]
+   ],
+   "mix": {
+    "G1-c-as20": 24,
+    "G1-c-miss": 6,
+    "G1-c-sub20": 6,
+    "G1-c-make10": 4
+   }
+  },
+  {
+   "name": "Review: add and subtract within 20",
+   "mix": {
+    "G1-c-as20": 14,
+    "G1-c-sub20": 10,
+    "G1-c-miss": 8,
+    "G1-c-add20": 8
+   }
   },
   {
    "mix": {

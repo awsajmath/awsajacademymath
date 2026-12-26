@@ -1,6 +1,8 @@
 /* Show answer finishes the picture (Tim, 25 Dec). Makes lessons/player/showpic/<grade>.json (read by lessons/player/showpic.js) from:
      drawn.json   {slug: {key: [marks]}}      finished pictures drawn for this job (Show me had none)
                                             {"0": [marks], "1": [marks]} = an exit ticket with 2 pictures
+                                            {m: [marks], n: which picture, u: line width, more: [[picture, marks, line width]], w: [words on the writing
+                                            lines]} = the same, with its own line width (Show me's marks with something added keep theirs)
      picks.json   {slug: {key: [choices]}}    the right choices, by place among the choice boxes ({x: [..]} = crossed out instead)
      skip.json    {slug: {key: "why"}}        Show me's last picture is not used on this slide
      steps-write/<slug>.json                  Show me's own last picture of the problem (pic.write, else keep), used everywhere else
@@ -67,10 +69,10 @@ function showMe(e, o) {
     for (let s; (s = slugs[at++]);) { const html = fs.readFileSync(path.join(LES, s, 'index.html'), 'utf8'), id = (/window\.LESSON\s*=\s*\{"id":\s*"([^"]+)"/.exec(html) || [])[1]; if (!id) continue;
       const S = await p.evaluate(slidesOf, html), W = read(path.join(LES, 'steps-write', s + '.json'), {}), L = {};
       for (const o of S) { const d = (DRAWN[s] || {})[o.key], c = (PICKS[s] || {})[o.key], no = (SKIP[s] || {})[o.key], e = {};
-        if (d) { seen.drawn.add(s + ' ' + o.key); const U = i => Math.max(o.box[i][0] / 640, o.box[i][1] / 400, .18); if (Array.isArray(d)) { e.m = d; e.u = U(0); } else { const [f, ...more] = Object.keys(d).map(Number); e.m = d[f]; e.u = U(f); if (f) e.n = f; if (more.length) e.more = more.map(i => [i, d[i], Math.round(U(i) * 1000) / 1000]); } } else if (no) seen.skip.add(s + ' ' + o.key); else { const w = o.q && showMe(W[o.q], o); if (w) { e.m = w.m; e.u = w.u; if (w.n) e.n = w.n; } }
+        if (d) { seen.drawn.add(s + ' ' + o.key); const U = i => Math.max(o.box[i][0] / 640, o.box[i][1] / 400, .18); if (d.m || d.w) { if (d.m) { e.m = d.m; e.u = d.u || U(d.n || 0); if (d.n) e.n = d.n; if (d.more) e.more = d.more; } if (d.w) e.w = d.w; } else if (Array.isArray(d)) { e.m = d; e.u = U(0); } else { const [f, ...more] = Object.keys(d).map(Number); e.m = d[f]; e.u = U(f); if (f) e.n = f; if (more.length) e.more = more.map(i => [i, d[i], Math.round(U(i) * 1000) / 1000]); } } else if (no) seen.skip.add(s + ' ' + o.key); else { const w = o.q && showMe(W[o.q], o); if (w) { e.m = w.m; e.u = w.u; if (w.n) e.n = w.n; } }
         if (e.u) e.u = Math.round(e.u * 1000) / 1000;
         if (c) { seen.picks.add(s + ' ' + o.key); if (Array.isArray(c)) e.p = c; else e.x = c.x; }
-        if (e.m || e.p || e.x) L[o.key] = e; if (LIST) list.push(Object.assign({ s, src: d ? 'drawn' : e.m ? 'showme' : '' }, o, { m: e.m, pick: e.p, out: e.x })); }
+        if (e.m || e.p || e.x || e.w) L[o.key] = e; if (LIST) list.push(Object.assign({ s, src: d ? 'drawn' : e.m ? 'showme' : '' }, o, { m: e.m, pick: e.p, out: e.x })); }
       if (Object.keys(L).length) out[s] = { id, L }; } }));
   await b.close(); let bad = 0;
   for (const [n, F] of [['drawn', DRAWN], ['picks', PICKS], ['skip', SKIP]]) for (const s in F) for (const k in F[s]) if (!seen[n].has(s + ' ' + k)) { bad++; console.log(`  ${n}.json: no slide of ${s} has the key ${k} any more (its words, choices or picture changed)`); }

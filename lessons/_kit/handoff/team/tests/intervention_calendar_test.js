@@ -31,9 +31,9 @@ const jobs = [
     const k = await p.evaluate(async () => { const D = await AwsajProgressPage.loadAll(), T = AwsajTeaching, g = T.store.get().groups[0], A = T.assess(T.view(g, D), D); const x = A.all.find(x => /retest/i.test(x.name) && /Fractions/.test(x.name)); if (x) T.store.patch(g.id, { given: { [x.key]: 'g' } }); const h = T.store.get().groups[0], B = T.assess(T.view(h, D), D); return { k: x && x.key, up: B.up && B.up.name, todo: B.all.filter(y => !y.state && /retest.*Fractions/i.test(y.name)).length }; });
     ok(k.k && !k.todo && !/retest.*Fractions/i.test(k.up || ''), '#10 a retest marked given stays given: ' + JSON.stringify(k)); await done(p, '#10 given');
   },
-  async () => { // #11: no lesson is planned on a required assessment's day; no lesson before its own calendar day
+  async () => { // #11 (Bears must first give the new strand's Form A, audit #42: no lessons yet): no lesson is planned on a required assessment's day; no lesson before its own calendar day
     for (const day of ['2027-01-03', '2027-02-14']) { const p = await open(day, [G({}), G({ id: 'g2', name: 'Lions', path: 'grade', grade: 'G4', strand: '', start: '', follow: '' }), G({ id: 'g3', name: 'Bears', strand: 'multiplication-division-operations', start: 'G1', follow: 'G3' })]);
-      const V = await view(p); V.forEach((v, i) => { const T = v.all.filter(x => !x.s && x.d >= day).map(x => x.d); ok(v.on.length > 0 && !v.on.some(([d]) => T.includes(d)), `#11 ${day} group ${i + 1}: a lesson on an assessment day ${JSON.stringify(v.on.filter(([d]) => T.includes(d)))}`); ok(!v.on.some(([d, q]) => q && q > d), `#11 ${day} group ${i + 1}: a lesson before its day`); });
+      const V = await view(p); V.forEach((v, i) => { const T = v.all.filter(x => !x.s && x.d >= day).map(x => x.d); ok((v.on.length > 0 || i === 2) && !v.on.some(([d]) => T.includes(d)), `#11 ${day} group ${i + 1}: a lesson on an assessment day ${JSON.stringify(v.on.filter(([d]) => T.includes(d)))}`); ok(!v.on.some(([d, q]) => q && q > d), `#11 ${day} group ${i + 1}: a lesson before its day`); });
       await done(p, '#11 ' + day); }
   },
   async () => { // #24: Grade 4 Geometry, all three pacings

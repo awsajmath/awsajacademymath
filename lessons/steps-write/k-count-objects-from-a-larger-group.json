@@ -390,7 +390,7 @@
    "Each box has 3 circled balls."
   ],
   "answer": "Any 3 balls, but not the same 3 in both boxes.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 15.0, 11, 284.0, 92, "k"], ["ring", 341.0, 107, 284.0, 92, "k"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 15.0, 11, 284.0, 92, "k"]]}, {"k": "own", "marks": [["ring", 15.0, 11, 284.0, 92, "k"], ["ring", 341.0, 107, 284.0, 92, "k"]]}, {"k": "own", "marks": [["ring", 15.0, 11, 284.0, 92, "k"], ["ring", 341.0, 107, 284.0, 92, "k"]]}]}
  },
  "exit-1": {
   "goal": "We find: how many balls are not circled.",
@@ -593,6 +593,6 @@
    "3 not circled."
   ],
   "answer": "5 circled. 3 not circled. Check: the 2 numbers make 8 apples.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["5 circled. ? not circled."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["5 circled. ? not circled."]}], {"k": "own"}, [{"k": "own", "marks": [["ring", 4, 6, 392, 92, "b"]]}, {"k": "eq", "rows": ["5 circled. 3 not circled."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["5 circled. ? not circled."]}]]], "write": [[{"k": "own", "marks": [["ring", 4, 6, 392, 92, "b"]]}, {"k": "eq", "rows": ["5 circled. ? not circled."]}], [{"k": "own", "marks": [["ring", 4, 6, 392, 92, "b"], ["t", 440.3, 56.2, "1", "k", 30], ["t", 520.2, 56.2, "2", "k", 30], ["t", 600.1, 56.2, "3", "k", 30]]}, {"k": "eq", "rows": ["5 circled. ? not circled."]}], [{"k": "own", "marks": [["ring", 4, 6, 392, 92, "b"]]}, {"k": "eq", "rows": ["5 circled. 3 not circled."]}]]}
  }
 }
