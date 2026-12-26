@@ -15,7 +15,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import explain_starts as X, extra_new as XN, students_say as SS, talk_first as TF
 
 OLD = re.compile(r'<div class="why( small| line| say)?" style=.*?<!--/why--></div>', re.S)
-SKIP = {('g4-prime-numbers', 'wedo-2')}        # its 3 lines are the whole reason already, and the page has no room
+# no room on the page: prime numbers has 3 lines that are the whole reason already; reasoning tasks is the teacher's own problem
+SKIP = {('g4-prime-numbers', 'wedo-2'), ('g5-reasoning-tasks', 'ido-2')}
 nz = lambda h: re.sub(r'[^0-9A-Za-z]', '', X.words(h))
 FONT = "font:400 13pt/1.3 Andika,sans-serif"
 
