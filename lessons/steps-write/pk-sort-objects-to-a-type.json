@@ -476,6 +476,7 @@
   "note": "Any fruit is right."
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "What is not a leaf?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a green leaf and a red leaf.",

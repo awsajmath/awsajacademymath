@@ -1,5 +1,6 @@
 {
  "ido-0": {
+  "asks": {"n": 4, "1": "How many places did each digit move?"},
   "goal": "We find: the missing number in 6.2 × ? = 620.",
   "steps": [
    "Write 6.2 in a place value chart, and 620 under it.",
@@ -19,6 +20,7 @@
   "makePics": [{"k": "pv", "cols": "H T O . t", "cnt": [{"O": 6, "t": 2}, {}]}, {"k": "pv", "cols": "H T O . t", "cnt": [{"O": 6, "t": 2}, {"T": 6, "O": 2}], "gone": {"O": 6, "t": 2}}, {"k": "pv", "cols": "H T O . t", "cnt": [{"T": 6, "O": 2}, {"H": 6, "T": 2}], "gone": {"T": 6, "O": 2}}, {"k": "pv", "cols": "H T O . t", "cnt": [{"O": 6, "t": 2}, {"T": 6, "O": 2}, {"H": 6, "T": 2}]}]
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "From 43 to 0.43, how many places did each digit move?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "4.3 and 4,300: each digit moved 3 places left. × 1,000.",
@@ -56,6 +58,7 @@
   "makePics": [{"k": "pv", "cols": "T O . t h th", "cnt": [{"t": 5, "h": 9, "th": 4}, {}]}, {"k": "eq", "rows": ["? ÷ 100 = 0.594", "0.594 × 100 = ?"]}, {"k": "pv", "cols": "T O . t h th", "cnt": [{"t": 5, "h": 9, "th": 4}, {"T": 1, "O": 1, "t": 1}], "gone": {"t": 1, "h": 1, "th": 1}}, {"k": "pv", "cols": "T O . t h th", "cnt": [{"t": 5, "h": 9, "th": 4}, {"T": 5, "O": 9, "t": 4}], "gone": {"t": 5, "h": 9, "th": 4}, "hl": ["T", "O", "t"]}, {"k": "pv", "cols": "T O . t h th", "cnt": [{"T": 5, "O": 9, "t": 4}], "rows": ["??.?"]}]
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "What did the 8 ones become?"},
   "goal": "We find: how the digits moved, and the missing number.",
   "steps": [
    "Look at 8.1 and 81 in the chart.",
@@ -75,6 +78,7 @@
   "makePics": [{"k": "pv", "cols": "T O . t", "cnt": [{"O": 8, "t": 1}, {}]}, {"k": "pv", "cols": "T O . t", "cnt": [{"O": 8, "t": 1}, {"T": 8, "O": 1}], "gone": {"O": 8, "t": 1}}, {"k": "pv", "cols": "T O . t", "cnt": [{"T": 8, "O": 1}], "rows": ["81"]}, {"k": "pv", "cols": "T O . t", "cnt": [{"O": 8, "t": 1}, {"T": 8, "O": 1}]}]
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "How many places did each digit move?"},
   "goal": "We find: the missing number in 5.6 × ? = 560.",
   "steps": [
    "Write 5.6 in a place value chart, and 560 under it.",
@@ -130,6 +134,7 @@
   "keep": [[{"k": "eq", "rows": ["? ÷ 10 = 0.95"]}, {"k": "pv", "cols": "T O . t h", "rows": [["start", ""], ["÷ 10", "0.95"]], "same": true}], {"k": "pv", "cols": "T O . t h", "rows": [["÷ 10", "0.95"], ["start", "?.?"]], "same": true, "move": [0, 1]}, {"k": "pv", "cols": "T O . t h", "rows": [["÷ 10", "0.95"], ["start", "9.?"]], "same": true, "move": [0, 1]}, [{"k": "pv", "cols": "T O . t h", "rows": [["start", "9.5"], ["÷ 10", "0.95"]], "same": true, "move": [0, 1]}, {"k": "eq", "rows": ["9.5 ÷ 10 = 0.95"]}]]
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "How many places did each digit move?"},
   "goal": "We find: the missing number in 72 ÷ ? = 7.2.",
   "steps": [
    "Write 72 in a place value chart, and 7.2 under it.",
@@ -164,6 +169,7 @@
   "answer": "6 × 9 = 54."
  },
  "pre-2": {
+  "asks": {"n": 4, "1": "To get back, do we make the number bigger or smaller?"},
   "goal": "We decide: what undoes × 100? We circle it.",
   "steps": [
    "× 100 makes a number 100 times bigger.",
@@ -195,6 +201,7 @@
   "keep": [{"k": "pv", "cols": "T O . t", "rows": [["", "4.3"], ["× 10", ""]]}, {"k": "pv", "cols": "T O . t", "rows": [["", "4.3"], ["× 10", "??"]], "move": [0, 1]}, {"k": "pv", "cols": "T O . t", "rows": [["", "4.3"], ["× 10", "43"]], "hl": ["O", "T"]}, {"k": "pv", "cols": "T O . t", "rows": [["", "4.3"], ["× 10", "43"]], "ring": [[1, "T"], [1, "O"]]}]
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "What undoes ÷ 1,000?"},
   "goal": "We find: the start numbers. ? × 10 = 6.5 and ? ÷ 1,000 = 0.024.",
   "steps": [
    "× 10 is undone by ÷ 10: 6.5 ÷ 10. Each digit moves 1 place right: 0.65.",
@@ -213,6 +220,7 @@
   "makePics": [{"k": "pv", "cols": "O . t h", "cnt": [{"O": 6, "t": 5}, {}]}, {"k": "eq", "rows": ["? × 10 = 6.5", "6.5 ÷ 10 = ?"]}, {"k": "pv", "cols": "O . t h", "cnt": [{"O": 6, "t": 5}, {"t": 1, "h": 1}], "gone": {"O": 1, "t": 1}}, {"k": "pv", "cols": "O . t h", "cnt": [{"O": 6, "t": 5}, {"t": 6, "h": 5}], "gone": {"O": 6, "t": 5}, "hl": ["t", "h"]}, {"k": "pv", "cols": "O . t h", "cnt": [{"t": 6, "h": 5}], "rows": ["?.??"]}, {"k": "eq", "rows": ["? ÷ 1,000 = 0.024"]}, {"k": "pv", "cols": "T O . t h th", "rows": [["", "0.024"], ["× 1,000", "??"]], "move": [0, 1]}]
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "How many places do the digits move for ÷ 100?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "3.4 × 100: digits move 2 places left. 340. True.",
@@ -314,6 +322,7 @@
   }
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "Is an obtuse angle more or less than 90°?"},
   "goal": "We find: the angle less than a right angle.",
   "steps": [
    "A right angle is a square corner: 90°.",
@@ -408,6 +417,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Which is smaller: 27.5 or 2.75?"},
   "goal": "We decide: was 27.5 multiplied or divided?",
   "steps": [
    "The 2 was 2 tens. Now it is 2 ones.",

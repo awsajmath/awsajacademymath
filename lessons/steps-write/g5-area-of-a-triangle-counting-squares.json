@@ -92,6 +92,7 @@
   "answer": "16 square cm. 8 square cm."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 3,650 rounded to the nearest thousand.",
   "steps": [
    "Circle the thousands digit: 3.",
@@ -110,6 +111,7 @@
   "answer": "3,650 rounds to 4,000."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "How much of the square do the 2 halves fill?"},
   "goal": "We find: how many whole squares 2 half squares make.",
   "steps": [
    "A half square is one half of a whole square.",

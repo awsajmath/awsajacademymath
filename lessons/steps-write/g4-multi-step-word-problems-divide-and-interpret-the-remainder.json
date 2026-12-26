@@ -374,6 +374,7 @@
   "answer": "b = 50. 50 ÷ 8 = 6 r 2. 6 bracelets."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Must the missing number be more or less than 38?"},
   "goal": "We find: the missing number in 47 + 38 = 50 + ?.",
   "steps": [
    "50 is 3 more than 47.",

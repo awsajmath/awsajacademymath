@@ -1,5 +1,6 @@
 {
  "youdo-5": {
+  "asks": {"n": 4, "1": "Does a part square count as 1 whole square?"},
   "goal": "We decide: True or False for each sentence.",
   "steps": [
    "2 half squares make 1 whole square: True.",
@@ -45,6 +46,7 @@
   "answer": "7 × 8 = 56."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 347 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 4.",
@@ -153,6 +155,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Push the 2 parts together. Is there a gap?"},
   "goal": "We find: how many whole squares 2 half squares make.",
   "steps": [
    "A half square is 1 of 2 equal parts.",
@@ -479,6 +482,7 @@
   "fill": ["30"]
  },
  "youdo-6": {
+  "asks": {"n": 5, "2": "What do we do with the parts of squares?"},
   "goal": "We find: a curved shape with an area of about 10 cm².",
   "steps": [
    "Draw a curved shape with a pencil.",
@@ -617,6 +621,7 @@
   "fill": ["23", "2,300"]
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "About how many squares do we have in all?"},
   "goal": "We find: about how many cm² the shape covers.",
   "steps": [
    "Count the whole squares inside the shape.",

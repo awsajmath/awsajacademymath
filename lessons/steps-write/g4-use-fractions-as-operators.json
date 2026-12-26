@@ -77,6 +77,7 @@
   "answer": "12 ÷ 3 = 4."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 3,482 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 4.",
@@ -113,6 +114,7 @@
   "answer": "400 − 165 = 235."
  },
  "warm-2": {
+  "asks": {"n": 4, "3": "How many full bars? How many fourths are left over?"},
   "goal": "We find: 9 fourths as a mixed number.",
   "steps": [
    "9/4 is 9 fourths. 4 fourths make 1 whole.",
@@ -339,6 +341,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "What is 3⁄4 of 8?"},
   "goal": "We decide: is each sentence true or false?",
   "steps": [
    "1/5 × 10 = 10/5 = 2 and 1/5 of 10 = 2. Same: True.",
@@ -377,6 +380,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 5, "1": "How many wholes do 15 tenths make?"},
   "goal": "We find: 3/10 of 5, and circle one.",
   "steps": [
    "3/10 of 5 = 3/10 × 5 = 15/10. a) is right.",

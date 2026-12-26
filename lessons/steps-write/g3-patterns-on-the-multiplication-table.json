@@ -16,6 +16,7 @@
   "answer": "The missing numbers are 6 and 8."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 367 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 6.",
@@ -49,6 +50,7 @@
   "answer": "3 × 5 = 15."
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Which factor is even? What does that tell us?"},
   "goal": "We decide: is 5 × 8 even or odd?",
   "steps": [
    "Look at the factors: 5 and 8.",
@@ -83,6 +85,7 @@
   "answer": "4 × 3 = 12. The 4 column is double the 2 column."
  },
  "wedo-1": {
+  "asks": {"n": 4, "0": "Is 6 even or odd?"},
   "goal": "We decide: is 6 × 7 even or odd?",
   "steps": [
    "Is 6 even or odd? 6 is even.",
@@ -154,6 +157,7 @@
   "answer": "Odd, odd, so the product is odd (63)."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "We made 7 pairs. Is any dot left over?"},
   "goal": "We decide: is 14 odd or even.",
   "steps": [
    "Put 14 dots in pairs: 2 in each column.",
@@ -379,6 +383,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "What do you see in the last digits?"},
   "goal": "We find: the last digit of every product in the 10 column.",
   "steps": [
    "The 10 column is 10, 20, 30, 40.",
@@ -414,6 +419,7 @@
   "fill": ["0"]
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "4 is even. Is 4 × 7 even or odd?"},
   "goal": "We decide: even or odd for 3 facts.",
   "steps": [
    "3 × 7: both factors are odd. The product is odd.",
@@ -503,6 +509,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "Which numbers are in both columns?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Look down the 2 column: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20.",

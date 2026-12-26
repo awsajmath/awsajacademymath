@@ -530,6 +530,7 @@
   "answer": "15 blue cubes."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "How many tenths does each number have?"},
   "goal": "We find: which number is larger, 3.6 or 3.06.",
   "steps": [
    "The ones are the same: 3 and 3.",

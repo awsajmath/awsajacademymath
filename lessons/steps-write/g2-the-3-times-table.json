@@ -1,5 +1,6 @@
 {
  "warm-0": {
+  "asks": {"n": 5, "3": "Where is the long hand at half past 2?"},
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to 12. That means o’clock.",
@@ -17,6 +18,7 @@
   "answer": "The time is 2 o’clock. Circle 2 o’clock."
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "We have 45. Where do 1 and 1 more take us?"},
   "goal": "We find: the money in 25 dh, 10 dh, 10 dh, 1 dh, 1 dh.",
   "steps": [
    "Start with the biggest coin: 25.",
@@ -107,6 +109,7 @@
   "answer": "5 × 3 = 15."
  },
  "pre-2": {
+  "asks": {"n": 3, "0": "How many counters are in each circle?"},
   "goal": "We find: how many groups of 3?",
   "steps": [
    "Each circle has 3 counters.",
@@ -195,6 +198,7 @@
   "answer": "12 × 3 = 36."
  },
  "wedo-0": {
+  "asks": {"n": 5, "2": "We are at 18. What comes next when we count in 3s?"},
   "goal": "We find: the missing numbers on the track when we count in 3s.",
   "steps": [
    "Start at 3. Each number is 3 more.",
@@ -268,6 +272,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 5, "2": "We are at 15. What number do we shade next?"},
   "goal": "We decide: which numbers to shade for the 3 times table.",
   "steps": [
    "Start at 3. Shade it.",

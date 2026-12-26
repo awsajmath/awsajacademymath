@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 2, "0": "How can we count on the notes to find the total?"},
   "goal": "We find: the total of QR 5, QR 5, QR 1 and QR 1.",
   "steps": [
    "Count on the notes: QR 5, QR 10, QR 11, QR 12.",
@@ -79,6 +80,7 @@
   "answer": "7,000 ÷ 100 = 70."
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "How many places did the 5 move in 500?"},
   "goal": "We decide: is Rashid right that 5,000 ÷ 100 = 500?",
   "steps": [
    "÷ 100: every digit moves 2 places to the right.",
@@ -126,6 +128,7 @@
   "answer": "260 ÷ 10 = 26."
  },
  "youdo-1": {
+  "asks": {"n": 5, "2": "We divide by 100. How many places do the digits move?"},
   "goal": "We find: 5,000 ÷ 10, 5,000 ÷ 100 and 5,000 ÷ 1,000.",
   "steps": [
    "Write 5,000 in a place value chart.",
@@ -163,6 +166,7 @@
   "answer": "3,600 ÷ 100 = 36."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "We divide by 1,000. How many places do the digits move?"},
   "goal": "We find: 320 ÷ 10, 3,200 ÷ 100 and 32,000 ÷ 1,000.",
   "steps": [
    "320 ÷ 10: digits move 1 place right. 320 ÷ 10 = 32.",
@@ -195,6 +199,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "What do 4 thousands become after ÷ 100?"},
   "goal": "We decide: is 4,000 ÷ 100 = 400 true or false?",
   "steps": [
    "÷ 100: every digit moves 2 places to the right.",
@@ -226,6 +231,7 @@
   "fill": ["0"]
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Which number is 45 with the digits 1 place bigger?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "÷ 10 moves the digits 1 place right.",
@@ -291,6 +297,7 @@
   "fill": ["0"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Which way do the digits move when we multiply by 10?"},
   "goal": "We find: the missing number.",
   "steps": [
    "? ÷ 10 = 23. Use the inverse: 23 × 10.",
@@ -310,6 +317,7 @@
   "makePics": [{"k": "pv", "cols": "H T O", "cnt": [{"T": 2, "O": 3}, {}]}, {"k": "eq", "rows": ["? ÷ 10 = 23", "23 × 10 = ?"]}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 2, "O": 3}, {"H": 1, "T": 1}], "gone": {"T": 1, "O": 1}}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 2, "O": 3}, {"H": 2, "T": 3}], "gone": {"T": 2, "O": 3}, "hl": ["H", "T"]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 3}], "rows": ["???"]}]
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "What is 6,000 ÷ 10? Is it 60?"},
   "goal": "We find: all that equal 60.",
   "steps": [
    "600 ÷ 10 = 60. Yes.",
@@ -374,6 +382,7 @@
   "answer": "1 hundred = 10 tens."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which column is the 5 in?"},
   "goal": "We find: the value of the 5 in 2,050.",
   "steps": [
    "Find the 5 in 2,050.",
@@ -418,6 +427,7 @@
   "answer": "60 ÷ 10 = 6."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 46 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 4.",
@@ -436,6 +446,7 @@
   "answer": "46 rounds to 50."
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "Which column is the first with different digits?"},
   "goal": "We find: the smaller number, 7,050 or 7,005.",
   "steps": [
    "Line up the places. Start at the greatest place.",

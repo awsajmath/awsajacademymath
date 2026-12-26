@@ -31,6 +31,7 @@
   "answer": "8 + 5 = 13."
  },
  "warm-2": {
+  "asks": {"n": 3, "0": "How many tens and how many ones are in 15?"},
   "goal": "We find: 15 = 10 + ?",
   "steps": [
    "15 is 1 ten and 5 ones.",
@@ -46,6 +47,7 @@
   "answer": "15 = 10 + 5."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "How many boxes are empty on the ten frame?"},
   "goal": "We find: 10 = ? + 7",
   "steps": [
    "Show 7 on the ten frame.",
@@ -304,6 +306,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "How many do we count on from 8 to 10?"},
   "goal": "We find: 10 = ? + 8",
   "steps": [
    "Start at 8. We want 10.",
@@ -320,6 +323,7 @@
   "answer": "10 = 2 + 8."
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "14 is 10 and 4. What is left without the 4?"},
   "goal": "We find: 14 − 4 = ?",
   "steps": [
    "14 is 10 and 4.",
@@ -335,6 +339,7 @@
   "answer": "14 − 4 = 10."
  },
  "ido-0": {
+  "asks": {"n": 3, "2": "We take the 8 ones from 18. What is left?"},
   "goal": "We find: 18 − 8 = ?",
   "steps": [
    "18 is 10 and 8.",
@@ -1006,6 +1011,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 5, "4": "Should Joud add 6 or take away 6?"},
   "goal": "We decide: is Joud right? True or false.",
   "steps": [
    "9 is 3 and 6.",
@@ -1683,6 +1689,7 @@
   ]
  },
  "youdo-6": {
+  "asks": {"n": 5, "4": "Do your 2 jumps match Amir's parts, 7 and 1?"},
   "goal": "We decide: is Amir right? True or false.",
   "steps": [
    "Split 8: get to the ten, then the rest.",
@@ -2635,6 +2642,7 @@
   ]
  },
  "youdo-9": {
+  "asks": {"n": 5, "4": "Should Sara add 7 or take away 7?"},
   "goal": "We decide: is Sara right? True or false.",
   "steps": [
    "9 is 2 and 7.",

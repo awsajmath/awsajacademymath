@@ -215,6 +215,7 @@
   "answer": "3/10 = 0.3 and 9/10 = 0.9."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Is 0.07 the same as 7 tenths or 7 hundredths?"},
   "goal": "We decide: which are equal to 0.7?",
   "steps": [
    "0.7 is 7 tenths.",
@@ -245,6 +246,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Is 5⁄10 equal to 0.5 or 0.05?"},
   "goal": "We decide: is each one true or false?",
   "steps": [
    "1/10 is 1 tenth: 0.1. True.",
@@ -281,6 +283,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "What do 10 tenths make?"},
   "goal": "We decide: is Laith right to count 0.8, 0.9, 0.10?",
   "steps": [
    "Count in tenths: 0.8, 0.9, then 10 tenths.",
@@ -311,6 +314,7 @@
   "fill": ["1"]
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "How many whole bars do 10 tenths fill?"},
   "goal": "We find: how many wholes 10 tenths make.",
   "steps": [
    "Each tenth is 1 of 10 equal parts of a bar.",
@@ -325,6 +329,7 @@
   "answer": "10 tenths = 1 whole."
  },
  "pre-1": {
+  "asks": {"n": 4, "1": "What is the denominator when the parts are tenths?"},
   "goal": "We find: the fraction of the bar that is shaded.",
   "steps": [
    "The bar has 10 equal parts. Each part is 1 tenth.",
@@ -390,6 +395,7 @@
   "answer": "46 × 3 = 138."
  },
  "warm-1": {
+  "asks": {"n": 6, "4": "Which are bigger parts: thirds or fifths?"},
   "goal": "We decide: which is greater, 1 third or 1 fifth.",
   "steps": [
    "Draw 2 bars the same length, in 3 and 5 equal parts.",
@@ -407,6 +413,7 @@
   "answer": "1 third is greater."
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "3 of the 10 parts are red. How many are left?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Color 3 parts red. That is 3 tenths.",

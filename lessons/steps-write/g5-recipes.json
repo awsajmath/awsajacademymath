@@ -362,6 +362,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 5, "4": "Is 70 mL enough milk for 4 waffles?"},
   "goal": "We decide: can Mo make 4 waffles?",
   "steps": [
    "From 8 waffles to 4 waffles is ÷ 2.",
@@ -395,6 +396,7 @@
   "fill": ["100 mL"]
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "What is 300 × 2? Does Ali have the right milk?"},
   "goal": "We decide: does Ali have the right amounts?",
   "steps": [
    "From 4 to 8 people: 4 × 2 = 8. Multiply every ingredient by 2.",

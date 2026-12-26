@@ -14,6 +14,7 @@
   "answer": "54 ÷ 6 = 9."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4,682 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 6.",

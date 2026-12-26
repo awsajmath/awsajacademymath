@@ -16,6 +16,7 @@
   "answer": "3 × 3 = 9 and 3² = 9."
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "Can 100 make the same number of rows and columns?"},
   "goal": "We decide: which is a square number, 18 or 100?",
   "steps": [
    "A square has the same number of rows and columns.",
@@ -82,6 +83,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "How many are in 4 rows of 4?"},
   "goal": "We decide: is Khadija right that 4² = 8?",
   "steps": [
    "Squared means times itself, not times 2.",
@@ -194,6 +196,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "Is 10² the same as 10 × 10 or 10 + 10?"},
   "goal": "We decide: true or false for each square number fact.",
   "steps": [
    "Squared means times itself.",
@@ -276,6 +279,7 @@
   "keep": [{"k": "eq", "rows": ["? × ? = 81"]}, [{"k": "arr", "r": 9, "c": 9, "rcuts": [1, 2, 3, 4, 5, 6, 7, 8], "h": 210}, {"k": "eq", "rows": ["9 × 9 = 81"]}], {"k": "arr", "r": 9, "c": 9, "as": "sq", "top": "9", "side": "9"}, [{"k": "arr", "r": 9, "c": 9, "as": "sq", "top": "9", "side": "9", "h": 210}, {"k": "eq", "rows": ["81 = 9 × 9 = 9²"]}]]
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Does 6² mean 6 × 6 or 6 × 2?"},
   "goal": "We decide: what is 6², and is Nasser right that it is 12?",
   "steps": [
    "Squared means times itself, not times 2.",
@@ -400,6 +404,7 @@
   "answer": "3 × 3 = 9."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 3. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4,637 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 6.",

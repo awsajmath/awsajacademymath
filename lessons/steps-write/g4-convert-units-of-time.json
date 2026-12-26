@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 3, "1": "Count in 5s around the clock. Where do we stop?"},
   "goal": "We find: the seconds in 1 minute.",
   "steps": [
    "The second hand goes around once in 1 minute.",
@@ -15,6 +16,7 @@
   "answer": "1 minute = 60 seconds."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Count in 5s around the clock. Where do we stop?"},
   "goal": "We find: the minutes in 1 hour.",
   "steps": [
    "The long hand goes around once in 1 hour.",
@@ -30,6 +32,7 @@
   "answer": "1 hour = 60 minutes."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "How many days are there from Sunday to Saturday?"},
   "goal": "We find: the days in 1 week.",
   "steps": [
    "Say the days of the week, Sunday to Saturday.",
@@ -45,6 +48,7 @@
   "answer": "1 week = 7 days."
  },
  "ido-0": {
+  "asks": {"n": 5, "1": "How many months are there from January to December?"},
   "goal": "We find: 4 time facts.",
   "steps": [
    "The hour hand goes around 2 times a day: 1 day = 24 hours.",
@@ -175,6 +179,7 @@
   "answer": "180 minutes = 3 hours."
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "How many days are in 2 weeks?"},
   "mid": {"2": ["14"], "3": ["48"]},
   "goal": "We decide: true or false for 3 time facts.",
   "steps": [
@@ -358,6 +363,7 @@
   "answer": "30 days = 4 weeks and 2 days."
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "Which time is not too short and not too long?"},
   "goal": "We decide: the best estimate for a school day.",
   "steps": [
    "6 seconds is too short. Cross it out.",
@@ -450,6 +456,7 @@
   "answer": "7 × 8 = 56."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 647 rounded to the nearest ten.",
   "steps": [
    "Circle the tens digit: 4.",

@@ -59,6 +59,7 @@
   "answer": "4 cm = 40 mm."
  },
  "ido-2": {
+  "asks": {"n": 3, "1": "How many cm are in 50 mm?"},
   "goal": "We find: 52 mm = ? cm ? mm.",
   "steps": [
    "Split 52: 50 and 2.",
@@ -166,6 +167,7 @@
   "keep": [{"k": "rule", "hi": 7, "unit": "cm", "mm": true, "obj": [0, 1, "1 cm = 10 mm"]}, [{"k": "rule", "hi": 7, "unit": "cm", "mm": true, "obj": [0, 7, "7 cm"]}, {"k": "eq", "rows": ["7 × 10 = ?"]}], [{"k": "rule", "hi": 7, "unit": "cm", "mm": true, "obj": [0, 7, "7 cm = 70 mm"]}, {"k": "eq", "rows": ["7 × 10 = 70"]}]]
  },
  "exit-1": {
+  "asks": {"n": 3, "1": "How many cm are in 60 mm?"},
   "goal": "We find: 64 mm = ? cm ? mm.",
   "steps": [
    "Split 64: 60 and 4.",
@@ -213,6 +215,7 @@
   "answer": "40 mm = 4 cm."
  },
  "youdo-4": {
+  "asks": {"n": 3, "1": "30 mm is the same as how many cm?"},
   "goal": "We find: 38 mm = ? cm ? mm.",
   "steps": [
    "Split 38: 30 and 8.",
@@ -228,6 +231,7 @@
   "answer": "38 mm = 3 cm 8 mm."
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "How many groups of 10 mm are in 70 mm?"},
   "goal": "We decide: is 72 mm = 70 cm 2 mm right?",
   "steps": [
    "1 cm = 10 mm.",
@@ -400,6 +404,7 @@
   "answer": "8 cm 4 mm = 84 mm."
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "How many groups of 10 mm are in 90 mm?"},
   "goal": "We decide: is 95 mm = 90 cm 5 mm right?",
   "steps": [
    "1 cm = 10 mm.",
