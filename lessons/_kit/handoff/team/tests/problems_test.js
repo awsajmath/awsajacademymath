@@ -1,10 +1,10 @@
 /* Word problems in English and Arabic (lessons/player/wordproblem.js, lessons/_kit/hearit/problems.py).
-   node lessons/_kit/handoff/team/tests/problems_test.js [port] [slug | 1/4]      (needs a server at the repo root; 1/4 = the first of four parts, to run side by side)
+   node lessons/_kit/handoff/team/tests/problems_test.js [port] [slug,slug | 1/4]      (needs a server at the repo root; 1/4 = the first of four parts, to run side by side)
    Every problem with Arabic has its two buttons; the Arabic words fit on the slide, under the title bar and clear of the
    buttons; the sound is the problem's own; English is read one sentence at a time; the PDF view has the buttons too. */
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '../../../../..'), PORT = +process.argv[2] || 8811, ONE = process.argv[3], SHOTS = process.env.SHOTS;
-const IX = JSON.parse(fs.readFileSync(ROOT + '/lessons/player/wordproblems/index.json')), PT = /^(\d+)\/(\d+)$/.exec(ONE || ''), L = PT ? IX.filter((x, i) => i % PT[2] === PT[1] - 1) : ONE ? [ONE] : IX;
+const IX = JSON.parse(fs.readFileSync(ROOT + '/lessons/player/wordproblems/index.json')), PT = /^(\d+)\/(\d+)$/.exec(ONE || ''), L = PT ? IX.filter((x, i) => i % PT[2] === PT[1] - 1) : ONE ? ONE.split(',') : IX;
 let bad = 0, good = 0; const ok = (c, m) => { if (c) good++; else { bad++; console.log('FAIL ' + m); } };
 const FAKE = () => {
   const V = [{ name: undefined, lang: undefined }, { name: 'Microsoft David - English (United States)', lang: 'en-US' }]; window.said = []; window.played = [];
@@ -31,7 +31,8 @@ async function lesson(p, slug) {
         bs.length && s.querySelectorAll('.wp-b i').forEach(e => { if (!/^(none|normal)$/.test(getComputedStyle(e, '::after').content)) out.push('extra words on a button'); });
         a.querySelectorAll('svg rect,svg circle,svg image,svg path,img,.jbox,.sbox').forEach(e => { if (!e.closest('.wp-bs,.pm,.answer')) hit(e.getBoundingClientRect(), e.tagName); }); return [...new Set(out)]; };
       const o = { a: cut() }, [en, ar] = s.querySelectorAll('.wp-b'); said.length = played.length = 0;
-      en.click(); await w(250); o.said = said.slice(); ar.click(); await w(700); o.b = cut(); o.ar = (s.querySelector('.wp-ar') || {}).textContent; o.px = s.querySelector('.wp-ar') ? parseFloat(getComputedStyle(s.querySelector('.wp-ar')).fontSize) * s.getBoundingClientRect().width / s.offsetWidth : 0; o.played = played.length; o.on = P.slides.indexOf(s) === P.slides.findIndex(x => x.classList.contains('on')); return o;
+      en.click(); for (let n = 0; n < 20 && (await w(250), en.classList.contains('on')); n++); o.said = said.slice(); ar.click(); await w(400); for (let n = 0; n < 20 && !played.length; n++) await w(250);      // the lesson's sounds load at the first tap
+      o.b = cut(); o.ar = (s.querySelector('.wp-ar') || {}).textContent; o.px = s.querySelector('.wp-ar') ? parseFloat(getComputedStyle(s.querySelector('.wp-ar')).fontSize) * s.getBoundingClientRect().width / s.offsetWidth : 0; o.played = played.length; o.on = P.slides.indexOf(s) === P.slides.findIndex(x => x.classList.contains('on')); return o;
     }, [i, t]);
     if (SHOTS) await p.screenshot({ path: `${SHOTS}/${slug}-${i}.png` });
     const again = await p.evaluate(async i => { const s = [...document.querySelectorAll('#stage section[data-sec]')][i]; const b = s.querySelectorAll('.wp-b')[1], w = () => new Promise(r => setTimeout(r, 300)), gone = () => !s.querySelector('.wp-ar') && !s.querySelector('.wp-b.on'), x = s.querySelector('.wp-x'), q = x.getBoundingClientRect(); x.click(); await w(); const one = gone() && Math.min(q.width, q.height) >= 28; b.click(); await w(); const back = !!s.querySelector('.wp-ar'); b.click(); await w(); return one && back && gone(); }, i);
