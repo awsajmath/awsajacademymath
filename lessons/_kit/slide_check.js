@@ -11,7 +11,8 @@
 //   ... --check         write nothing; exit 1 when there is a NEW fault (one that is not on the list and that nobody marked as fine)
 //   ... --publish       as --check, but always exit 0 and start no new lesson after 6 minutes
 //   ... --csv FILE      the whole list as a table
-//   ... --save DIR      keep what was read, one file for each lesson;  --from DIR  judge what was kept, open nothing
+//   ... --save DIR      keep what was read, one file for each lesson;  --from DIR  judge what was kept, open nothing (--again: open the
+//                       slides with a finding once more)
 //   ... --workers N     lessons read at the same time (4)
 //   node lessons/_kit/slide_check.js --fine LESSON SLIDE KIND    a person looked and it is right: the finding leaves the list while the
 //                                                    problem and the finding stay as they are (KIND: a name from slide_rules.js KINDS)
@@ -46,7 +47,7 @@ const csv = s => { const q = v => '"' + String(v == null ? '' : v).replace(/"/g,
 async function main(A) {
   const opt = n => { const i = A.indexOf('--' + n); if (i < 0) return null; return A.splice(i, 2)[1]; }, flag = n => { const i = A.indexOf('--' + n); if (i < 0) return false; A.splice(i, 1); return true; };
   const s = load(), out = opt('csv'), keep = opt('save'), from = opt('from'), workers = +opt('workers') || 4;
-  const all = flag('all'), only = flag('changed'), publish = flag('publish'), check = flag('check') || publish, fine = flag('fine'), have = lessons();
+  const all = flag('all'), only = flag('changed'), publish = flag('publish'), check = flag('check') || publish, fine = flag('fine'), twice = flag('again'), have = lessons();
   if (fine) {
     const [slug, n, is] = A, F = (s.faults[slug] || []).filter(f => f.n === +n && f.is === is); if (!F.length) { console.log('no such finding on the list'); return 1; }
     F.forEach(f => { (s.fine[slug] = s.fine[slug] || {})[keyOf(f)] = `${f.is}: ${f.what}`; }); s.faults[slug] = s.faults[slug].filter(f => !F.includes(f)); if (!s.faults[slug].length) delete s.faults[slug]; save(s); console.log(`${F.length} marked as fine`); return 0;
@@ -54,17 +55,30 @@ async function main(A) {
   const bad = A.filter(a => !have.includes(a)); if (bad.length) { console.log('no such lesson: ' + bad.join(' ')); return 1; }
   const L = from ? have.filter(x => fs.existsSync(path.join(from, x + '.json')) && (!A.length || A.includes(x))) : A.length ? A : all ? have : have.filter(x => s.seen[x] !== markOf(x));
   if (only) { L.forEach(x => console.log(x)); return 0; }
+  if (publish && L.length > 40) L.push(...L.splice(0, Math.floor(Math.random() * L.length)));      // when the time is not enough for all, another part each time
   const t0 = Date.now(), news = []; let done = 0, failed = 0;
+  const got = {};
+  // every slide with a finding is opened a second time, with more time to settle; only what is there twice counts
+  const again = async list => {
+    const S = {}; list.forEach(x => { const n = new Set(judgeLesson(got[x].slides).flatMap(f => [f.n, f.n + 1])); if (n.size) S[x] = n; });
+    if (Object.keys(S).length) await readLessons(Object.keys(S), (x, r) => { if (r.fail) return; const by = new Map(r.slides.map(s => [s.n, s])); got[x].slides = got[x].slides.map(s => by.get(s.n) || s); got[x].twice = 1; if (keep || from) fs.writeFileSync(path.join(keep || from, x + '.json'), JSON.stringify(got[x])); }, { workers, slow: true, only: (x, n) => S[x].has(n) });
+  };
+  const one0 = (x, r) => { fs.mkdirSync(keep, { recursive: true }); fs.writeFileSync(path.join(keep, x + '.json'), JSON.stringify(r)); };
   const one = (slug, r) => {
     if (r.fail) { failed++; console.log(`${slug}: did not open. ${r.fail}`); return; }
-    if (keep) { fs.mkdirSync(keep, { recursive: true }); fs.writeFileSync(path.join(keep, slug + '.json'), JSON.stringify(r)); }
     const known = new Set((s.faults[slug] || []).map(keyOf)), ok = s.fine[slug] || {}, F = judgeLesson(r.slides).filter(f => !ok[keyOf(f)]);
     F.filter(f => !known.has(keyOf(f))).forEach(f => { news.push([slug, f]); if (!from) console.log(`NEW ${slug} slide ${f.n} (${f.part}${f.no ? ' ' + f.no : ''}): ${KINDS[f.is]}. ${f.what}`); });
     if (F.length) s.faults[slug] = F; else delete s.faults[slug];
     s.seen[slug] = markOf(slug); if (++done % 25 === 0 && !from) console.log(`${done} of ${L.length} lessons, ${Math.round((Date.now() - t0) / 1000)} seconds`);
   };
-  if (from) L.forEach(x => one(x, JSON.parse(read(path.join(from, x + '.json')))));
-  else if (L.length) await readLessons(L, one, { workers, stop: publish ? () => Date.now() - t0 > MINUTES * 60000 : null });
+  if (from) { L.forEach(x => { got[x] = JSON.parse(read(path.join(from, x + '.json'))); }); if (twice) await again(L.filter(x => !got[x].twice)); L.forEach(x => one(x, got[x])); }
+  else if (L.length) {
+    // in groups, so that --publish can stop in between with whole lessons
+    for (let i = 0; i < L.length && !(publish && Date.now() - t0 > MINUTES * 60000); i += 40) {
+      const G = L.slice(i, i + 40); await readLessons(G, (x, r) => { if (r.fail) one(x, r); else { got[x] = r; if (keep) one0(x, r); } }, { workers, stop: publish ? () => Date.now() - t0 > MINUTES * 60000 : null });
+      const ok = G.filter(x => got[x]); await again(ok); ok.forEach(x => { one(x, got[x]); delete got[x]; });
+    }
+  }
   for (const x of Object.keys(s.faults).concat(Object.keys(s.seen))) if (!have.includes(x)) { delete s.faults[x]; delete s.seen[x]; }
   if (!check) save(s);
   if (out) fs.writeFileSync(out, csv(s));

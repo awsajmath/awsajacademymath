@@ -25,6 +25,7 @@ function pageCode() {
       if (n.tagName === 'BR') { out += ' ¶ '; return; }
       if (n.matches('.gdp')) { out += '.'; return; }
       if (n.matches('.jp')) { if (dotted(n)) out += '.'; return; }
+      if (n.matches('.js[data-c]')) { out += n.dataset.c; return; }      // the : of a time
       const now = ans || n.matches('.kd, .mg-a, .mg-pick, [data-mg]');
       if (n.matches(FRAC)) {
         const a = n.querySelector('.fn, .n') || n.firstElementChild, b = n.querySelector('.fd, .d') || n.lastElementChild;
@@ -66,7 +67,7 @@ function pageCode() {
     .map(b => { const o = { got: words(b) }; if (b.dataset.an) o.an = b.dataset.an; if (o.an && o.an.includes('.') && b.querySelector('.jp') && ![...b.querySelectorAll('.jp.ans')].some(dotted)) o.point = 1; const p = b.closest('.ylist li, .ccell, .wcell, .acell, .ecell'); if (p && p !== root) o.in = 1; return o; });
   // what is inside each red ring that Show answer drew on a picture
   const rings = S => { const T = [], w = document.createTreeWalker(S, 4); let n; while ((n = w.nextNode())) { const e = n.parentElement; if (!n.nodeValue.trim() || e.closest('.pm, .bar, .ps-layer, style, script, button') || !shown(e)) continue; const g = document.createRange(); g.selectNodeContents(n); const r = g.getBoundingClientRect(); T.push([n.nodeValue.trim(), r.left + r.width / 2, r.top + r.height / 2]); }
-    const out = [], sr = S.getBoundingClientRect(); S.querySelectorAll('[data-mg] rect, [data-mg] ellipse, rect[data-mg], ellipse[data-mg]').forEach(m => { const c = getComputedStyle(m); if (c.fill !== 'none' || !/^rgb\((?:19[89]|2\d\d), [2-4]\d, [2-4]\d\)$/.test(c.stroke)) return; const r = m.getBoundingClientRect(); if (r.width < 8 || r.width * r.height > sr.width * sr.height * .4) return; out.push(T.filter(t => t[1] > r.left && t[1] < r.right && t[2] > r.top && t[2] < r.bottom).map(t => t[0]).join(' ')); });
+    const out = [], sr = S.getBoundingClientRect(); S.querySelectorAll('[data-mg] rect, [data-mg] ellipse, rect[data-mg], ellipse[data-mg], [data-mg] path').forEach(m => { if (m.tagName === 'path' && !/z\s*$/i.test(m.getAttribute('d') || '')) return; const c = getComputedStyle(m); if (c.fill !== 'none' || !/^rgb\((?:19[89]|2\d\d), [2-4]\d, [2-4]\d\)$/.test(c.stroke)) return; const r = m.getBoundingClientRect(); if (r.width < 8 || r.width * r.height > sr.width * sr.height * .4) return; out.push(T.filter(t => t[1] > r.left && t[1] < r.right && t[2] > r.top && t[2] < r.bottom).map(t => t[0]).join(' ')); });
     S.querySelectorAll('svg .mg-pick').forEach(m => { if (!shown(m)) return; const r = m.getBoundingClientRect(); out.push(T.filter(t => t[1] > r.left && t[1] < r.right && t[2] > r.top && t[2] < r.bottom).map(t => t[0]).join(' ')); });
     return out; };
   // boxes in a picture that stay empty while others like them were filled by Show answer: [filled, empty]
@@ -76,7 +77,8 @@ function pageCode() {
     root.querySelectorAll('svg').forEach(v => {
       if (v.closest('.pm, .bar, .ps-layer, button') || v.parentElement.closest('svg') || !shown(v)) return;
       const T = [...v.querySelectorAll('text')].filter(shown).map(t => { const r = t.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2, mg: !!t.closest('[data-mg]') }; }), like = {};
-      v.querySelectorAll(RECT).forEach(b => { if (b.closest('[data-mg]')) return; const r = b.getBoundingClientRect(), c = getComputedStyle(b); if (r.width < 9 || r.height < 9 || c.stroke === 'none') return;
+      v.querySelectorAll(RECT).forEach(b => { if (b.closest('[data-mg]')) return; const r = b.getBoundingClientRect(), c = getComputedStyle(b); if (r.width < 9 || r.height < 9 || c.stroke === 'none' || !(parseFloat(b.getAttribute('rx')) > 0)) return;      // answer boxes have round corners, the parts of a bar or a grid do not
+       
         const k = [b.getAttribute('rx') || 0, c.fill, c.stroke, c.strokeDasharray, Math.round(parseFloat(c.strokeWidth) * 4)].join('|'), inn = T.filter(t => t.x > r.left && t.x < r.right && t.y > r.top && t.y < r.bottom), o = like[k] = like[k] || []; o.push({ r, n: inn.length, mg: inn.some(t => t.mg) }); });
       for (const k in like) { const F = like[k].filter(b => b.mg), E = like[k].filter(b => !b.n && F.some(f => f.r.width / b.r.width < 2.6 && b.r.width / f.r.width < 2.6 && f.r.height / b.r.height < 2 && b.r.height / f.r.height < 2)); if (F.length) { full += F.length; empty += E.length; } }
     });
@@ -123,14 +125,15 @@ function pageCode() {
   }
   // waits until nothing on the slide has changed for a moment (at least `least`, at most `most` ms)
   const still = async (S, least, most) => { let last = performance.now(); const t = last, m = new MutationObserver(() => { last = performance.now(); }); m.observe(S, { subtree: true, childList: true, attributes: true, characterData: true }); await wait(least); while (performance.now() - last < 90 && performance.now() - t < most) await wait(20); m.disconnect(); };
-  window.awsajSlide = async i => {
-    P().nav.go(i, -1); const S = P().slides[i]; await still(S, 70, 900);
+  // slow: more time before each reading (a second look at a slide with a finding)
+  window.awsajSlide = async (i, slow) => {
+    P().nav.go(i, -1); const S = P().slides[i]; await still(S, slow ? 700 : 70, slow ? 2500 : 900);
     const o = { n: i + 1, sec: S.dataset.sec || '', bar: ((S.querySelector('.bar span') || {}).textContent || '').trim() };
     if (/^(Title|Where)/.test(o.sec) || S.classList.contains('msc') || S.dataset.msc) return Object.assign(o, { skip: 1 });
     const cells = [...S.querySelectorAll('.wcell, .acell, .ccell, .ecell, .ylist > li')], roots = cells.length ? cells : [S];
     const had = [...document.querySelectorAll('button')].filter(x => x.offsetParent && /^Show answer/.test(x.innerText.trim()))[0]; o.button = !!had;
     const before = roots.map(r => words(r)), hid = roots.map(hidden);
-    if (had) { had.click(); await still(S, 130, 1500); }
+    if (had) { had.click(); await still(S, slow ? 1000 : 130, slow ? 3000 : 1500); }
     o.probs = roots.map((r, k) => {
       const q = r.matches('section') ? (r.querySelector(':scope > .pm') || {}).dataset : ((r.querySelector('.pm') || {}).dataset), b = r.querySelector('.badge');
       const ab = r.querySelector('.answer:not([hidden])') || (r.matches('section') ? null : r.querySelector('.a, .aval, .lp')), z = { q: (q && q.q) || S.dataset.q || '', no: b ? b.textContent.trim() : '', before: before[k], after: words(r, 1), boxes: boxes(r) };
@@ -153,6 +156,9 @@ function pageCode() {
 }
 
 // slugs -> each(slug, { slides, errors } or { fail }) as they are done; stop() true ends early; size [w, h]
+// opt.slow: more time for each slide (a second look)
+// opt.only(slug, n): read only these slides
+// opt.first: run in the page before the slides are read
 // parts: 'main' (all but Mastery Practice and Homework) or 'all'
 async function readLessons(slugs, each, opt = {}) {
   const { chromium } = require('playwright'), srv = opt.port ? { port: opt.port, close() {} } : await serve(), b = await chromium.launch(), Q = slugs.slice(), [width, height] = opt.size || [1366, 768];
@@ -168,8 +174,9 @@ async function readLessons(slugs, each, opt = {}) {
           await p.waitForFunction(() => window.AwsajPlayer && AwsajPlayer.slides && AwsajPlayer.nav && window.AwsajMagic && window.AwsajWarmAns && window.AwsajAplus && AwsajAplus.ready);
           await p.evaluate(() => document.fonts && document.fonts.ready.then(() => 1)); await p.waitForTimeout(400);
           await p.evaluate(pageCode);
+          if (opt.first) await p.evaluate(opt.first);
           const all = await p.evaluate(() => AwsajPlayer.slides.map(s => s.classList.contains('ms') || 'ms' in s.dataset ? 'Mastery' : s.dataset.sec)), slides = [];
-          for (let i = 0; i < all.length; i++) { if ((all[i] === 'Mastery' || all[i] === 'Homework') && opt.parts !== 'all') continue; const r = await p.evaluate(i => awsajSlide(i), i); if (r.skip) continue; r.part = all[i]; slides.push(r); }
+          for (let i = 0; i < all.length; i++) { if (opt.only ? !opt.only(slug, i + 1) : (all[i] === 'Mastery' || all[i] === 'Homework') && opt.parts !== 'all') continue; const r = await p.evaluate(([i, slow]) => awsajSlide(i, slow), [i, !!opt.slow]); if (r.skip) continue; r.part = all[i]; slides.push(r); }
           res = { slides, errors: [...new Set(errors)] };
         } catch (e) { res = { fail: String(e).slice(0, 300) }; }
         await x.close();
@@ -179,4 +186,6 @@ async function readLessons(slugs, each, opt = {}) {
   };
   await Promise.all(Array.from({ length: opt.workers || 4 }, one)); await b.close(); srv.close();
 }
-module.exports = { readLessons };
+// one lesson; first: something to do in the page before it is read (the test puts faults in)
+const readSlides = async (slug, first) => { let out; await readLessons([slug], (s, r) => { out = r; }, { first, workers: 1 }); return out; };
+module.exports = { readLessons, readSlides };
