@@ -351,6 +351,7 @@
   }
  },
  "wedo-2": {
+  "mid": {"1": ["19"]},
   "goal": "We decide: <, > or = for box A and box B.",
   "steps": [
    "Count A: 5 + 1 = 6 and 10 + 5 + 4 = 19. A is QR 6 and 19 dh.",

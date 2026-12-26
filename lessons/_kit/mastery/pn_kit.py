@@ -5,7 +5,7 @@ import random
 from qg_kit import *
 from qg_count import *
 from qg_shape import ty_ as ty
-from pa_count import pk, choose, begun
+from pa_count import pk, choose, begun, new
 from qg_count import count as count_
 
 IC.update(

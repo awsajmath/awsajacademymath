@@ -501,8 +501,8 @@
      "name": "Version A",
      "paper": "domain-g5-nf/domain-pre.pdf",
      "key": "domain-g5-nf/domain-pre-key.pdf",
-     "pages": 5,
-     "minutes": 28,
+     "pages": 6,
+     "minutes": 32,
      "items": [
       {
        "id": "DOMAIN_G5_NF-domain-pre-1",
@@ -1249,6 +1249,109 @@
          "weeks": "W11-W16"
         }
        ]
+      },
+      {
+       "id": "DOMAIN_G5_NF-domain-pre-15",
+       "n": 15,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.3",
+       "prompt": "5 children share 3 pizzas equally. How much pizza does each child get?",
+       "form_prompt": "5 children share 3 pizzas equally. How much pizza does each child get? 3 ÷ 5 = ___ of a pizza",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "3/5",
+       "accept": [
+        "3/5",
+        "0.6"
+       ],
+       "paper_answer": "3/5",
+       "answer_full": "3/5",
+       "points": 1,
+       "help": "Say: \"5 children share 3 pizzas equally. How much pizza does each child get?\" Read the answer line: \"3 ÷ 5 = blank of a pizza\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"5 children share 3 pizzas equally. How much pizza does each child get?\" Read the answer line: \"3 ÷ 5 = blank of a pizza\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 ÷ 5 = ___ of a pizza",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Fractions_as_division",
+        "title": "Fractions as division",
+        "url": "/lessons/g5-fractions-as-division/",
+        "week": "W14",
+        "problem": "New question",
+        "helper": "",
+        "slug": "g5-fractions-as-division"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W11-W16"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NF-domain-pre-16",
+       "n": 16,
+       "ccss": [
+        "5.NF.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.7",
+       "prompt": "A rope is 4 m long. Each piece is 1/3 m. How many pieces are there?",
+       "form_prompt": "A rope is 4 m long. Each piece is 1/3 m. How many pieces are there? 4 ÷ 1/3 = ___ pieces",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "12",
+       "answer_full": "12",
+       "points": 1,
+       "help": "Say: \"A rope is 4 m long. Each piece is 1/3 m. How many pieces are there?\" Read the answer line: \"4 ÷ 1/3 = blank pieces\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A rope is 4 m long. Each piece is 1/3 m. How many pieces are there?\" Read the answer line: \"4 ÷ 1/3 = blank pieces\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "4 ÷ 1/3 = ___ pieces",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Divide_whole_by_unit_fraction",
+        "title": "Divide a whole number by a unit fraction",
+        "url": "/lessons/g5-divide-a-whole-number-by-a-unit-fraction/",
+        "week": "W14",
+        "problem": "New question",
+        "helper": "whole_bars",
+        "slug": "g5-divide-a-whole-number-by-a-unit-fraction"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W11-W16"
+        }
+       ]
       }
      ],
      "week": "W16"
@@ -1257,8 +1360,8 @@
      "name": "Version B",
      "paper": "domain-g5-nf/domain-post.pdf",
      "key": "domain-g5-nf/domain-post-key.pdf",
-     "pages": 5,
-     "minutes": 28,
+     "pages": 6,
+     "minutes": 32,
      "items": [
       {
        "id": "DOMAIN_G5_NF-domain-post-1",
@@ -1981,6 +2084,108 @@
         "4": "5",
         "12": "20"
        },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W11-W16"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NF-domain-post-15",
+       "n": 15,
+       "ccss": [
+        "5.NF.B.3"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.3",
+       "prompt": "6 children share 5 melons equally. How much melon does each child get?",
+       "form_prompt": "6 children share 5 melons equally. How much melon does each child get? 5 ÷ 6 = ___ of a melon",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "5/6",
+       "accept": [
+        "5/6"
+       ],
+       "paper_answer": "5/6",
+       "answer_full": "5/6",
+       "points": 1,
+       "help": "Say: \"6 children share 5 melons equally. How much melon does each child get?\" Read the answer line: \"5 ÷ 6 = blank of a melon\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"6 children share 5 melons equally. How much melon does each child get?\" Read the answer line: \"5 ÷ 6 = blank of a melon\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "5 ÷ 6 = ___ of a melon",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Fractions_as_division",
+        "title": "Fractions as division",
+        "url": "/lessons/g5-fractions-as-division/",
+        "week": "W14",
+        "problem": "New question",
+        "helper": "",
+        "slug": "g5-fractions-as-division"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W11-W16"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NF-domain-post-16",
+       "n": 16,
+       "ccss": [
+        "5.NF.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.7",
+       "prompt": "A jug holds 3 liters of juice. Each cup holds 1/5 liter. How many cups can you fill?",
+       "form_prompt": "A jug holds 3 liters of juice. Each cup holds 1/5 liter. How many cups can you fill? 3 ÷ 1/5 = ___ cups",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15"
+       ],
+       "paper_answer": "15",
+       "answer_full": "15",
+       "points": 1,
+       "help": "Say: \"A jug holds 3 liters of juice. Each cup holds 1/5 liter. How many cups can you fill?\" Read the answer line: \"3 ÷ 1/5 = blank cups\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A jug holds 3 liters of juice. Each cup holds 1/5 liter. How many cups can you fill?\" Read the answer line: \"3 ÷ 1/5 = blank cups\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 ÷ 1/5 = ___ cups",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Divide_whole_by_unit_fraction",
+        "title": "Divide a whole number by a unit fraction",
+        "url": "/lessons/g5-divide-a-whole-number-by-a-unit-fraction/",
+        "week": "W14",
+        "problem": "New question",
+        "helper": "whole_bars",
+        "slug": "g5-divide-a-whole-number-by-a-unit-fraction"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
        "pacings": [
         "S",
         "P",

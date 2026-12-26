@@ -217,6 +217,7 @@
   "fill": ["300"]
  },
  "wedo-1": {
+  "mid": {"2": ["1,704"]},
   "goal": "We find: the mass of 4 packages in kilograms.",
   "steps": [
    "There are 4 equal packages. Each is 426 g.",
@@ -366,6 +367,7 @@
   }
  },
  "youdo-5": {
+  "mid": {"2": ["2,000 g"]},
   "goal": "We find: the total of 1.2 kg and 800 g.",
   "steps": [
    "Change to grams: 1.2 kg = 1,200 g.",

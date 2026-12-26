@@ -56496,6 +56496,1111 @@ null,
 "why": "We can subtract only parts of the same size."
 }
 },
+"570ae2e9f510": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Multiply decimals by integers</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Use the column method. Work out 6.3 × 6.</div><div class=\"pvis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 246 154\" width=\"246\" height=\"154\"><rect x=\"8\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"8\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"8\" y=\"100\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"54\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"54\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"54\" y=\"100\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"100\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"100\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"100\" y=\"100\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"146\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"146\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"146\" y=\"100\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"192\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"192\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"192\" y=\"100\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><text x=\"215.0\" y=\"41.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><circle cx=\"169.0\" cy=\"40.0\" r=\"4.5\" fill=\"#222\"></circle><text x=\"123.0\" y=\"41.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6</text><text x=\"215.0\" y=\"87.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6</text><text x=\"31.0\" y=\"87.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">×</text><line x1=\"8\" y1=\"100\" x2=\"238\" y2=\"100\" stroke=\"#222\" stroke-width=\"3\"></line></svg></div><div class=\"frame\">6.3 × 6 = <span class=\"jbox\" data-an=\"37.8\"><span class=\"jd\"><span class=\"kd ans\">37.8</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 37.8</div></section>",
+"card": "<h4>Teaching point</h4><p>Column method, start with the tenths: 6.3 × 6 = 37.8.</p><h4>How to do it</h4><ol><li>1. Tenths: 3 × 6 = 18.</li><li>2. Ones: 6 × 6 + 1 = 37.</li><li>3. Put in the point: 37.8.</li></ol><h4>ELL access</h4><p>Students say: “The points are *in line*. / I exchange 10 for 1. | 6.3 × 6 = [37.8].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make 6.3 with place value counters, 6 times.</li><li>18 tenths: exchange 10 for 1 one, 8 left.</li><li>37 ones. The answer is 37.8.</li></ol><h5>Visual</h5><ol><li>Use the column method on squared paper.</li><li>Draw an area model: 6 + 0.3 by 6. Add the parts.</li></ol><h5>Teacher words</h5><p>“Exchange 10 tenths for 1 one.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;×&quot;, &quot;a&quot;: &quot;6.3&quot;, &quot;b&quot;: 6}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;], &quot;digits&quot;: &quot;6.3&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 6, &quot;each&quot;: 6.3, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 37.8}]\"></div>",
+"l": "g5-multiply-decimals-by-integers",
+"q": "exit-0",
+"write": {
+"answer": "6.3 × 6 = 37.8.",
+"goal": "We find: 6.3 × 6 with the column method.",
+"keep": [
+{
+"ans": "__._",
+"end": true,
+"heads": true,
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"6.3",
+"6"
+]
+},
+{
+"ans": "__.8",
+"carry": {
+"0": "1"
+},
+"end": true,
+"heads": true,
+"hi": [
+-1
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"6.3",
+"6"
+]
+},
+{
+"ans": "37.8",
+"carry": {
+"0": "1"
+},
+"end": true,
+"heads": true,
+"hi": [
+0,
+1
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"6.3",
+"6"
+]
+},
+{
+"ans": "37.8",
+"carry": {
+"0": "1"
+},
+"end": true,
+"heads": true,
+"k": "col",
+"op": "×",
+"rows": [
+"6.3",
+"6"
+]
+},
+[
+{
+"ans": "37.8",
+"carry": {
+"0": "1"
+},
+"end": true,
+"heads": true,
+"k": "col",
+"op": "×",
+"rows": [
+"6.3",
+"6"
+]
+},
+{
+"k": "eq",
+"rows": [
+"6.3 × 6 = 37.8"
+]
+}
+]
+],
+"say": [
+"I start with the tenths.",
+"I exchange 10 for 1.",
+"6.3 × 6 = 37.8."
+],
+"steps": [
+"Write 6.3. Write 6 under the last digit.",
+"Tenths: 3 × 6 = 18. Write 8. Exchange 10 for 1 one.",
+"Ones: 6 × 6 = 36. Add 1: 36 + 1 = 37. Write both digits.",
+"Put the point in the answer, under the other point.",
+"So 6.3 × 6 = 37.8."
+],
+"why": "We multiply each place, and 10 of one place make 1 of the next place."
+}
+},
+"89c426f92a18": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Add decimals with the same number of decimal places</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Add. Use the column method.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 242\" width=\"270\" height=\"242\"><rect x=\"52\" y=\"4\" width=\"70\" height=\"40\" fill=\"#f4b6b0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"87.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"52\" y=\"44\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"52\" y=\"104\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"52\" y=\"174\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"122\" y=\"4\" width=\"70\" height=\"40\" fill=\"#fbe7a1\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"157.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Tth</text><rect x=\"122\" y=\"44\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"122\" y=\"104\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"122\" y=\"174\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"192\" y=\"4\" width=\"70\" height=\"40\" fill=\"#cfe8cf\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"227.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Hth</text><rect x=\"192\" y=\"44\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"192\" y=\"104\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"192\" y=\"174\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"12\" y1=\"169\" x2=\"264\" y2=\"169\" stroke=\"#222\" stroke-width=\"3.5\"/><text x=\"24.0\" y=\"146.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">+</text><line x1=\"122\" y1=\"4\" x2=\"122\" y2=\"234\" stroke=\"#222\" stroke-width=\"3.5\"/><circle cx=\"122\" cy=\"88.4\" r=\"6.5\" fill=\"#222\"/><circle cx=\"122\" cy=\"148.4\" r=\"6.5\" fill=\"#222\"/><circle cx=\"122\" cy=\"218.4\" r=\"6.5\" fill=\"#222\"/><text x=\"87.0\" y=\"87.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"157.0\" y=\"87.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"227.0\" y=\"87.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"87.0\" y=\"147.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"157.0\" y=\"147.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">7</text><text x=\"227.0\" y=\"147.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8</text></svg></div><div class=\"frame\">4.15 + 1.78 = <span class=\"jbox\" data-an=\"5.93\"><span class=\"jd\"><span class=\"kd ans\">5.93</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 5.93</div></section>",
+"card": "<h4>Teaching point</h4><p>Line up the decimal points. Start with the hundredths. 10 or more in a place: exchange.</p><h4>How to do it</h4><ol><li>Line up the decimal points: 4.15 over 1.78.</li><li>Hundredths: 5 + 8 = 13. Write 3. Exchange 10 hundredths for 1 tenth.</li><li>Tenths: 1 + 7 + 1 = 9.</li><li>Ones: 4 + 1 = 5.</li><li>So 4.15 + 1.78 = 5.93.</li></ol><h4>ELL access</h4><p>Students say: “I line up the *decimal points*. / I start on the right. | I exchange 10 hundredths / for [1] tenth. / 4.15 + 1.78 = [5.93].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make 4.15 and 1.78 with place value counters.</li><li>Put the hundredths together first.</li><li>Exchange 10 counters for 1 in the next place.</li></ol><h5>Visual</h5><ol><li>Write 4.15 over 1.78 in a place value chart. Line up the points.</li><li>Add each column from the right.</li></ol><h5>Teacher words</h5><p>“When a place has 10 or more, we exchange 10 for 1 in the next place.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: &quot;4.15&quot;, &quot;b&quot;: &quot;1.78&quot;, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;4.15&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: &quot;4.15&quot;, &quot;b&quot;: &quot;1.78&quot;, &quot;op&quot;: &quot;+&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;]}]\"></div>",
+"l": "g4-add-decimals-with-the-same-number-of-decimal-places",
+"q": "exit-0",
+"write": {
+"answer": "4.15 + 1.78 = 5.93.",
+"goal": "We find: 4.15 + 1.78 = ?",
+"say": [
+"Line up the decimal points: 4.15 over 1.78.",
+"Hundredths: 5 + 8 = 13. Write 3. Exchange 10 hundredths for 1 tenth.",
+"Tenths: 1 + 7 + 1 = 9.",
+"Ones: 4 + 1 = 5.",
+"So 4.15 + 1.78 = 5.93."
+],
+"steps": [
+"Line up the decimal points: 4.15 over 1.78.",
+"Hundredths: 5 + 8 = 13. Write 3. Exchange 10 hundredths for 1 tenth.",
+"Tenths: 1 + 7 + 1 = 9.",
+"Ones: 4 + 1 = 5.",
+"So 4.15 + 1.78 = 5.93."
+],
+"why": "When a place has 10 or more, we exchange 10 for 1 in the next place."
+}
+},
+"ca2133e399ac": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Add decimals with the same number of decimal places</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Add. Use the column method.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 242\" width=\"270\" height=\"242\"><rect x=\"52\" y=\"4\" width=\"70\" height=\"40\" fill=\"#f4b6b0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"87.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"52\" y=\"44\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"52\" y=\"104\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"52\" y=\"174\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"122\" y=\"4\" width=\"70\" height=\"40\" fill=\"#fbe7a1\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"157.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Tth</text><rect x=\"122\" y=\"44\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"122\" y=\"104\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"122\" y=\"174\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"192\" y=\"4\" width=\"70\" height=\"40\" fill=\"#cfe8cf\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"227.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Hth</text><rect x=\"192\" y=\"44\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"192\" y=\"104\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"192\" y=\"174\" width=\"70\" height=\"60\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"12\" y1=\"169\" x2=\"264\" y2=\"169\" stroke=\"#222\" stroke-width=\"3.5\"/><text x=\"24.0\" y=\"146.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">+</text><line x1=\"122\" y1=\"4\" x2=\"122\" y2=\"234\" stroke=\"#222\" stroke-width=\"3.5\"/><circle cx=\"122\" cy=\"88.4\" r=\"6.5\" fill=\"#222\"/><circle cx=\"122\" cy=\"148.4\" r=\"6.5\" fill=\"#222\"/><circle cx=\"122\" cy=\"218.4\" r=\"6.5\" fill=\"#222\"/><text x=\"87.0\" y=\"87.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><text x=\"157.0\" y=\"87.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"227.0\" y=\"87.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"87.0\" y=\"147.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text><text x=\"157.0\" y=\"147.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">7</text><text x=\"227.0\" y=\"147.0\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8</text></svg></div><div class=\"frame\">3.45 + 2.78 = <span class=\"jbox\" data-an=\"6.23\"><span class=\"jd\"><span class=\"kd ans\">6.23</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 6.23</div></section>",
+"card": "<h4>Teaching point</h4><p>Line up the decimal points. Start with the hundredths. 10 or more in a place: exchange.</p><h4>How to do it</h4><ol><li>Line up the decimal points: 3.45 over 2.78.</li><li>Hundredths: 5 + 8 = 13. Write 3. Exchange 10 hundredths for 1 tenth.</li><li>Tenths: 4 + 7 + 1 = 12. Write 2. Exchange 10 tenths for 1 one.</li><li>Ones: 3 + 2 + 1 = 6.</li><li>So 3.45 + 2.78 = 6.23.</li></ol><h4>ELL access</h4><p>Students say: “I line up the *decimal points*. / I start on the right. | 10 or more? / I exchange 10 for [1]. / 3.45 + 2.78 = [6.23].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make 3.45 and 2.78 with place value counters.</li><li>Put the hundredths together first.</li><li>Exchange 10 counters for 1 in the next place.</li></ol><h5>Visual</h5><ol><li>Write 3.45 over 2.78 in a place value chart. Line up the points.</li><li>Add each column from the right.</li></ol><h5>Teacher words</h5><p>“When a place has 10 or more, we exchange 10 for 1 in the next place.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: &quot;3.45&quot;, &quot;b&quot;: &quot;2.78&quot;, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;3.45&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: &quot;3.45&quot;, &quot;b&quot;: &quot;2.78&quot;, &quot;op&quot;: &quot;+&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;]}]\"></div>",
+"l": "g4-add-decimals-with-the-same-number-of-decimal-places",
+"q": "exit-0",
+"write": {
+"answer": "3.45 + 2.78 = 6.23.",
+"goal": "We find: 3.45 + 2.78 = ?",
+"say": [
+"Line up the decimal points: 3.45 over 2.78.",
+"Hundredths: 5 + 8 = 13. Write 3. Exchange 10 hundredths for 1 tenth.",
+"Tenths: 4 + 7 + 1 = 12. Write 2. Exchange 10 tenths for 1 one.",
+"Ones: 3 + 2 + 1 = 6.",
+"So 3.45 + 2.78 = 6.23."
+],
+"steps": [
+"Line up the decimal points: 3.45 over 2.78.",
+"Hundredths: 5 + 8 = 13. Write 3. Exchange 10 hundredths for 1 tenth.",
+"Tenths: 4 + 7 + 1 = 12. Write 2. Exchange 10 tenths for 1 one.",
+"Ones: 3 + 2 + 1 = 6.",
+"So 3.45 + 2.78 = 6.23."
+],
+"why": "When a place has 10 or more, we exchange 10 for 1 in the next place."
+}
+},
+"b2ee15c9d3d3": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Subtract decimals with the same number of decimal places</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Subtract in columns.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 332\" width=\"410\" height=\"332\"><rect data-cell=\"1\" x=\"0\" y=\"0\" width=\"90.5\" height=\"60.4\" fill=\"white\" stroke=\"none\" opacity=\"0\"/><rect data-cell=\"0\" x=\"64\" y=\"4\" width=\"112\" height=\"56\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"120.0\" y=\"39.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Ones</text><rect data-cell=\"0\" x=\"176\" y=\"4\" width=\"112\" height=\"56\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"232.0\" y=\"39.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Tenths</text><rect data-cell=\"0\" x=\"288\" y=\"4\" width=\"112\" height=\"56\" fill=\"#cfe6fa\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"344.0\" y=\"39.0\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Hundredths</text><text x=\"120.0\" y=\"126.2\" font-family=\"Andika, sans-serif\" font-size=\"52\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"232.0\" y=\"126.2\" font-family=\"Andika, sans-serif\" font-size=\"52\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"344.0\" y=\"126.2\" font-family=\"Andika, sans-serif\" font-size=\"52\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><circle cx=\"176\" cy=\"123.04\" r=\"6\" fill=\"#222\"/><text x=\"120.0\" y=\"204.2\" font-family=\"Andika, sans-serif\" font-size=\"52\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text><text x=\"232.0\" y=\"204.2\" font-family=\"Andika, sans-serif\" font-size=\"52\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text><text x=\"344.0\" y=\"204.2\" font-family=\"Andika, sans-serif\" font-size=\"52\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8</text><circle cx=\"176\" cy=\"201.04000000000002\" r=\"6\" fill=\"#222\"/><text x=\"32.0\" y=\"204.2\" font-family=\"Andika, sans-serif\" font-size=\"52\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">−</text><line x1=\"14\" y1=\"232\" x2=\"400\" y2=\"232\" stroke=\"#222\" stroke-width=\"5\"/><rect x=\"74\" y=\"248\" width=\"92\" height=\"70\" rx=\"6\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\"/><rect x=\"186\" y=\"248\" width=\"92\" height=\"70\" rx=\"6\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\"/><rect x=\"298\" y=\"248\" width=\"92\" height=\"70\" rx=\"6\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\"/><circle cx=\"176\" cy=\"297.04\" r=\"6\" fill=\"#222\"/></svg></div><div class=\"frame\">5.43 − 2.28 = <span class=\"jbox\" data-an=\"3.15\"><span class=\"jd\"><span class=\"kd ans\">3.15</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 3.15</div></section>",
+"card": "<h4>Teaching point</h4><p>Line up the decimal points. Start with the hundredths. Not enough in a place: exchange 1 from the next place.</p><h4>How to do it</h4><ol><li>Line up the decimal points: 5.43 over 2.28.</li><li>Hundredths: 3 is less than 8. Exchange 1 tenth for 10 hundredths. 13 − 8 = 5.</li><li>Tenths: 3 − 2 = 1.</li><li>Ones: 5 − 2 = 3.</li><li>So 5.43 − 2.28 = 3.15.</li></ol><h4>ELL access</h4><p>Students say: “I line up the *decimal points*. / I start on the right. | Not enough? / I exchange [1] for 10. / 5.43 − 2.28 = [3.15].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make 5.43 with place value counters.</li><li>Not enough hundredths? Exchange 1 tenth for 10 hundredths.</li><li>Take away 2.28.</li></ol><h5>Visual</h5><ol><li>Write 5.43 over 2.28 in a place value chart. Line up the points.</li><li>Subtract each column from the right.</li></ol><h5>Teacher words</h5><p>“Can I take away 8 hundredths from 3 hundredths? No. So exchange 1 tenth.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: &quot;5.43&quot;, &quot;b&quot;: &quot;2.28&quot;, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;5.43&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: &quot;5.43&quot;, &quot;b&quot;: &quot;2.28&quot;, &quot;op&quot;: &quot;-&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;]}]\"></div>",
+"l": "g4-subtract-decimals-with-the-same-number-of-decimal-places",
+"q": "exit-0",
+"write": {
+"answer": "5.43 − 2.28 = 3.15.",
+"goal": "We find: 5.43 − 2.28 = ?",
+"say": [
+"Line up the decimal points: 5.43 over 2.28.",
+"Hundredths: 3 is less than 8. Exchange 1 tenth for 10 hundredths. 13 − 8 = 5.",
+"Tenths: 3 − 2 = 1.",
+"Ones: 5 − 2 = 3.",
+"So 5.43 − 2.28 = 3.15."
+],
+"steps": [
+"Line up the decimal points: 5.43 over 2.28.",
+"Hundredths: 3 is less than 8. Exchange 1 tenth for 10 hundredths. 13 − 8 = 5.",
+"Tenths: 3 − 2 = 1.",
+"Ones: 5 − 2 = 3.",
+"So 5.43 − 2.28 = 3.15."
+],
+"why": "1 tenth is the same as 10 hundredths, so the exchange does not change the number."
+}
+},
+"ec0e354aa063": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Subtract decimals with the same number of decimal places</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Subtract in columns.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 332\" width=\"410\" height=\"332\"><rect data-cell=\"1\" x=\"0\" y=\"0\" width=\"90.5\" height=\"60.4\" fill=\"white\" stroke=\"none\" opacity=\"0\"/><rect data-cell=\"0\" x=\"64\" y=\"4\" width=\"112\" height=\"56\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"120.0\" y=\"39.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Ones</text><rect data-cell=\"0\" x=\"176\" y=\"4\" width=\"112\" height=\"56\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"232.0\" y=\"39.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Tenths</text><rect data-cell=\"0\" x=\"288\" y=\"4\" width=\"112\" height=\"56\" fill=\"#cfe6fa\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"344.0\" y=\"39.0\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Hundredths</text><text x=\"120.0\" y=\"126.2\" font-family=\"Andika, sans-serif\" font-size=\"52\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6</text><text x=\"232.0\" y=\"126.2\" font-family=\"Andika, sans-serif\" font-size=\"52\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"344.0\" y=\"126.2\" font-family=\"Andika, sans-serif\" font-size=\"52\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><circle cx=\"176\" cy=\"123.04\" r=\"6\" fill=\"#222\"/><text x=\"120.0\" y=\"204.2\" font-family=\"Andika, sans-serif\" font-size=\"52\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text><text x=\"232.0\" y=\"204.2\" font-family=\"Andika, sans-serif\" font-size=\"52\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"344.0\" y=\"204.2\" font-family=\"Andika, sans-serif\" font-size=\"52\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8</text><circle cx=\"176\" cy=\"201.04000000000002\" r=\"6\" fill=\"#222\"/><text x=\"32.0\" y=\"204.2\" font-family=\"Andika, sans-serif\" font-size=\"52\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">−</text><line x1=\"14\" y1=\"232\" x2=\"400\" y2=\"232\" stroke=\"#222\" stroke-width=\"5\"/><rect x=\"74\" y=\"248\" width=\"92\" height=\"70\" rx=\"6\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\"/><rect x=\"186\" y=\"248\" width=\"92\" height=\"70\" rx=\"6\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\"/><rect x=\"298\" y=\"248\" width=\"92\" height=\"70\" rx=\"6\" fill=\"white\" stroke=\"#555\" stroke-width=\"2.4\"/><circle cx=\"176\" cy=\"297.04\" r=\"6\" fill=\"#222\"/></svg></div><div class=\"frame\">6.43 − 2.48 = <span class=\"jbox\" data-an=\"3.95\"><span class=\"jd\"><span class=\"kd ans\">3.95</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 3.95</div></section>",
+"card": "<h4>Teaching point</h4><p>Line up the decimal points. Start with the hundredths. Not enough in a place: exchange 1 from the next place.</p><h4>How to do it</h4><ol><li>Line up the decimal points: 6.43 over 2.48.</li><li>Hundredths: 3 is less than 8. Exchange 1 tenth for 10 hundredths. 13 − 8 = 5.</li><li>Tenths: 3 is less than 4. Exchange 1 one for 10 tenths. 13 − 4 = 9.</li><li>Ones: 5 − 2 = 3.</li><li>So 6.43 − 2.48 = 3.95.</li></ol><h4>ELL access</h4><p>Students say: “I line up the *decimal points*. / I start on the right. | Not enough? / I exchange [1] for 10. / 6.43 − 2.48 = [3.95].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make 6.43 with place value counters.</li><li>Not enough hundredths? Exchange 1 tenth for 10 hundredths.</li><li>Take away 2.48.</li></ol><h5>Visual</h5><ol><li>Write 6.43 over 2.48 in a place value chart. Line up the points.</li><li>Subtract each column from the right.</li></ol><h5>Teacher words</h5><p>“Can I take away 8 hundredths from 3 hundredths? No. So exchange 1 tenth.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: &quot;6.43&quot;, &quot;b&quot;: &quot;2.48&quot;, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;6.43&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: &quot;6.43&quot;, &quot;b&quot;: &quot;2.48&quot;, &quot;op&quot;: &quot;-&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;]}]\"></div>",
+"l": "g4-subtract-decimals-with-the-same-number-of-decimal-places",
+"q": "exit-0",
+"write": {
+"answer": "6.43 − 2.48 = 3.95.",
+"goal": "We find: 6.43 − 2.48 = ?",
+"say": [
+"Line up the decimal points: 6.43 over 2.48.",
+"Hundredths: 3 is less than 8. Exchange 1 tenth for 10 hundredths. 13 − 8 = 5.",
+"Tenths: 3 is less than 4. Exchange 1 one for 10 tenths. 13 − 4 = 9.",
+"Ones: 5 − 2 = 3.",
+"So 6.43 − 2.48 = 3.95."
+],
+"steps": [
+"Line up the decimal points: 6.43 over 2.48.",
+"Hundredths: 3 is less than 8. Exchange 1 tenth for 10 hundredths. 13 − 8 = 5.",
+"Tenths: 3 is less than 4. Exchange 1 one for 10 tenths. 13 − 4 = 9.",
+"Ones: 5 − 2 = 3.",
+"So 6.43 − 2.48 = 3.95."
+],
+"why": "1 tenth is the same as 10 hundredths, so the exchange does not change the number."
+}
+},
+"c70028e0964a": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Order and compare any decimals with up to 3 decimal places</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Order from smallest to greatest: 0.25, 0.674, 0.446, 0.105</div><div class=\"frame\"><span class=\"jbox\" data-an=\"0.105\"><span class=\"jd\"><span class=\"kd ans\">0.105</span></span></span> &nbsp; <span class=\"jbox\" data-an=\"0.25\"><span class=\"jd\"><span class=\"kd ans\">0.25</span></span></span> &nbsp; <span class=\"jbox\" data-an=\"0.446\"><span class=\"jd\"><span class=\"kd ans\">0.446</span></span></span> &nbsp; <span class=\"jbox\" data-an=\"0.674\"><span class=\"jd\"><span class=\"kd ans\">0.674</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 0.105, 0.25, 0.446, 0.674</div></section>",
+"card": "<h4>Teaching point</h4><p>Give each number 3 decimal places. Then compare the tenths first.</p><h4>How to do it</h4><ol><li>Give each number 3 decimal places: 0.25 = 0.250.</li><li>Compare the tenths: 2, 6, 4, 1.</li><li>Write them from smallest to greatest: 0.105, 0.25, 0.446, 0.674.</li></ol><h4>ELL access</h4><p>Students say: “I compare the *tenths* first. / [0.105] is the smallest. / [0.674] is the greatest.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Write each number on a card.</li><li>Line up the decimal points.</li><li>Put the cards in order.</li></ol><h5>Visual</h5><ol><li>Write the 4 numbers in a place value chart.</li><li>Circle the tenths digits. Compare them.</li></ol><h5>Teacher words</h5><p>“More digits does not mean a greater number. Look at the tenths.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;, &quot;th&quot;], &quot;rows&quot;: [&quot;0.250&quot;, &quot;0.674&quot;, &quot;0.446&quot;, &quot;0.105&quot;], &quot;data&quot;: [[0, 2, 5, 0], [0, 6, 7, 4], [0, 4, 4, 6], [0, 1, 0, 5]]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;0.250&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;, &quot;th&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;step&quot;: 0.1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [0.25, 0.674, 0.446, 0.105]}]\"></div>",
+"l": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places",
+"q": "exit-1",
+"write": {
+"answer": "The order is 0.105, 0.25, 0.446, 0.674.",
+"goal": "We put the numbers in order.",
+"say": [
+"Give each number 3 decimal places: 0.25 = 0.250.",
+"Compare the tenths: 2, 6, 4, 1.",
+"Write them from smallest to greatest: 0.105, 0.25, 0.446, 0.674."
+],
+"steps": [
+"Give each number 3 decimal places: 0.25 = 0.250.",
+"Compare the tenths: 2, 6, 4, 1.",
+"Write them from smallest to greatest: 0.105, 0.25, 0.446, 0.674."
+],
+"why": "The tenths are the biggest part after the decimal point, so they decide first."
+}
+},
+"bc06349a7d2f": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Order and compare any decimals with up to 3 decimal places</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Order from smallest to greatest: 0.35, 0.664, 0.576, 0.205</div><div class=\"frame\"><span class=\"jbox\" data-an=\"0.205\"><span class=\"jd\"><span class=\"kd ans\">0.205</span></span></span> &nbsp; <span class=\"jbox\" data-an=\"0.35\"><span class=\"jd\"><span class=\"kd ans\">0.35</span></span></span> &nbsp; <span class=\"jbox\" data-an=\"0.576\"><span class=\"jd\"><span class=\"kd ans\">0.576</span></span></span> &nbsp; <span class=\"jbox\" data-an=\"0.664\"><span class=\"jd\"><span class=\"kd ans\">0.664</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 0.205, 0.35, 0.576, 0.664</div></section>",
+"card": "<h4>Teaching point</h4><p>Give each number 3 decimal places. Then compare the tenths first.</p><h4>How to do it</h4><ol><li>Give each number 3 decimal places: 0.35 = 0.350.</li><li>Compare the tenths: 3, 6, 5, 2.</li><li>Write them from smallest to greatest: 0.205, 0.35, 0.576, 0.664.</li></ol><h4>ELL access</h4><p>Students say: “I compare the *tenths* first. / [0.205] is the smallest. / [0.664] is the greatest.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Write each number on a card.</li><li>Line up the decimal points.</li><li>Put the cards in order.</li></ol><h5>Visual</h5><ol><li>Write the 4 numbers in a place value chart.</li><li>Circle the tenths digits. Compare them.</li></ol><h5>Teacher words</h5><p>“More digits does not mean a greater number. Look at the tenths.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;, &quot;th&quot;], &quot;rows&quot;: [&quot;0.350&quot;, &quot;0.664&quot;, &quot;0.576&quot;, &quot;0.205&quot;], &quot;data&quot;: [[0, 3, 5, 0], [0, 6, 6, 4], [0, 5, 7, 6], [0, 2, 0, 5]]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;0.350&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;, &quot;th&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;step&quot;: 0.1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [0.35, 0.664, 0.576, 0.205]}]\"></div>",
+"l": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places",
+"q": "exit-1",
+"write": {
+"answer": "The order is 0.205, 0.35, 0.576, 0.664.",
+"goal": "We put the numbers in order.",
+"say": [
+"Give each number 3 decimal places: 0.35 = 0.350.",
+"Compare the tenths: 3, 6, 5, 2.",
+"Write them from smallest to greatest: 0.205, 0.35, 0.576, 0.664."
+],
+"steps": [
+"Give each number 3 decimal places: 0.35 = 0.350.",
+"Compare the tenths: 3, 6, 5, 2.",
+"Write them from smallest to greatest: 0.205, 0.35, 0.576, 0.664."
+],
+"why": "The tenths are the biggest part after the decimal point, so they decide first."
+}
+},
+"a334a3d10e42": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Read and plot coordinates</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Plot (0, 8). Label it B.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 619.5999999999999 375.6\" width=\"619.5999999999999\" height=\"375.6\"><g transform=\"translate(0,0.0)\"><rect data-cell=\"1\" x=\"0\" y=\"0\" width=\"140.9\" height=\"93.9\" fill=\"white\" stroke=\"none\" opacity=\"0\"/><rect x=\"46.2\" y=\"33.6\" width=\"300\" height=\"300\" fill=\"#fff\"/><line x1=\"46.2\" y1=\"33.6\" x2=\"46.2\" y2=\"333.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"76.2\" y1=\"33.6\" x2=\"76.2\" y2=\"333.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"106.2\" y1=\"33.6\" x2=\"106.2\" y2=\"333.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"136.2\" y1=\"33.6\" x2=\"136.2\" y2=\"333.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"166.2\" y1=\"33.6\" x2=\"166.2\" y2=\"333.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"196.2\" y1=\"33.6\" x2=\"196.2\" y2=\"333.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"226.2\" y1=\"33.6\" x2=\"226.2\" y2=\"333.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"256.2\" y1=\"33.6\" x2=\"256.2\" y2=\"333.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"286.2\" y1=\"33.6\" x2=\"286.2\" y2=\"333.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"316.2\" y1=\"33.6\" x2=\"316.2\" y2=\"333.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"346.2\" y1=\"33.6\" x2=\"346.2\" y2=\"333.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"46.2\" y1=\"33.6\" x2=\"346.2\" y2=\"33.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"46.2\" y1=\"63.6\" x2=\"346.2\" y2=\"63.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"46.2\" y1=\"93.6\" x2=\"346.2\" y2=\"93.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"46.2\" y1=\"123.6\" x2=\"346.2\" y2=\"123.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"46.2\" y1=\"153.6\" x2=\"346.2\" y2=\"153.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"46.2\" y1=\"183.6\" x2=\"346.2\" y2=\"183.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"46.2\" y1=\"213.6\" x2=\"346.2\" y2=\"213.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"46.2\" y1=\"243.6\" x2=\"346.2\" y2=\"243.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"46.2\" y1=\"273.6\" x2=\"346.2\" y2=\"273.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"46.2\" y1=\"303.6\" x2=\"346.2\" y2=\"303.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"46.2\" y1=\"333.6\" x2=\"346.2\" y2=\"333.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"46.2\" y1=\"333.6\" x2=\"366.78\" y2=\"333.6\" stroke=\"#222\" stroke-width=\"2.6\"/><polygon points=\"366.78,327.6 377.78,333.6 366.78,339.6\" fill=\"#222\"/><line x1=\"46.2\" y1=\"333.6\" x2=\"46.2\" y2=\"15.119999999999997\" stroke=\"#222\" stroke-width=\"2.6\"/><polygon points=\"40.2,15.119999999999997 46.2,4.119999999999997 52.2,15.119999999999997\" fill=\"#222\"/><text x=\"370.78\" y=\"364.05\" font-family=\"Andika, sans-serif\" font-size=\"23.1\" font-weight=\"700\" fill=\"#2f6fd0\" text-anchor=\"middle\" font-style=\"italic\">x</text><text x=\"27.3\" y=\"17.22\" font-family=\"Andika, sans-serif\" font-size=\"23.1\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\" font-style=\"italic\">y</text><text x=\"46.2\" y=\"359.85\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">0</text><text x=\"76.2\" y=\"359.85\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">1</text><text x=\"106.2\" y=\"359.85\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">2</text><text x=\"136.2\" y=\"359.85\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">3</text><text x=\"166.2\" y=\"359.85\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">4</text><text x=\"196.2\" y=\"359.85\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">5</text><text x=\"226.2\" y=\"359.85\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">6</text><text x=\"256.2\" y=\"359.85\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">7</text><text x=\"286.2\" y=\"359.85\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">8</text><text x=\"316.2\" y=\"359.85\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">9</text><text x=\"346.2\" y=\"359.85\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">10</text><text x=\"36.75\" y=\"311.16\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"end\">1</text><text x=\"36.75\" y=\"281.16\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"end\">2</text><text x=\"36.75\" y=\"251.16000000000003\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"end\">3</text><text x=\"36.75\" y=\"221.16000000000003\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"end\">4</text><text x=\"36.75\" y=\"191.16000000000003\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"end\">5</text><text x=\"36.75\" y=\"161.16000000000003\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"end\">6</text><text x=\"36.75\" y=\"131.16000000000003\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"end\">7</text><text x=\"36.75\" y=\"101.16000000000003\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"end\">8</text><text x=\"36.75\" y=\"71.16000000000003\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"end\">9</text><text x=\"36.75\" y=\"41.160000000000025\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"end\">10</text></g><g transform=\"translate(417.59999999999997,161.8)\"><g transform=\"translate(0,0)\"><text x=\"4\" y=\"40\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\">B (<tspan fill=\"#2f6fd0\">0</tspan>, <tspan fill=\"#d62828\">8</tspan>)</text></g></g></svg></div><div class=\"frame\">B (0, 8) is on the <span class=\"jbox\" data-an=\"y-axis\"><span class=\"jd\"><span class=\"kd ans\">y-axis</span></span></span> at <span class=\"jbox\" data-an=\"8\"><span class=\"jd\"><span class=\"kd ans\">8</span></span></span>.</div><div class=\"answer\" hidden=\"\">Answer: B on the y-axis at 8.</div></section>",
+"card": "<h4>Teaching point</h4><p>The first number tells how far across. The second number tells how far up.</p><h4>How to do it</h4><ol><li>Start at (0, 0).</li><li>The first number is 0. Stay on the y-axis.</li><li>The second number is 8. Go up 8.</li><li>Draw a dot. Label it B.</li></ol><h4>ELL access</h4><p>Students say: “First across, / then up. | Across [0]. Up [8]. / B is on the *y-axis*.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put a counter at (0, 0) on a floor grid.</li><li>Across 0: do not move.</li><li>Go up 8 steps.</li></ol><h5>Visual</h5><ol><li>Put a finger on (0, 0).</li><li>Count up 8 on the y-axis.</li></ol><h5>Teacher words</h5><p>“Across 0 means we stay on the y-axis.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;job&quot;: &quot;grid&quot;, &quot;x1&quot;: 10, &quot;y1&quot;: 10, &quot;steps&quot;: [[&quot;Start at (0, 0). Read the point {(0, 8)}.&quot;, [&quot;pt&quot;, &quot;s&quot;, 0, 0, &quot;start&quot;, &quot;y&quot;, &quot;r&quot;]], [&quot;The 1st number is |0|. Go across 0. Stay on the y-axis.&quot;, [&quot;rg&quot;, &quot;r&quot;, -0.35, 10.2, 0.7, 10.4, &quot;o&quot;]], [&quot;The 2nd number is ~8~. Go up 8.&quot;, [&quot;go&quot;, &quot;u&quot;, 0, 0, 0, 8, &quot;g&quot;, &quot;count&quot;]], [&quot;Draw a dot. Label it [B]. // Across 0 means the point is on the y-axis. // B is at *(0, 8)*.&quot;, [&quot;pt&quot;, &quot;b&quot;, 0, 8, &quot;B&quot;, &quot;b&quot;, &quot;r&quot;]]], &quot;eq&quot;: [&quot;Plot:&quot;, &quot;B (0, 8)&quot;]}, {&quot;k&quot;: &quot;datatable&quot;, &quot;corner&quot;: &quot;Read&quot;, &quot;cols&quot;: [&quot;Number&quot;, &quot;Move&quot;], &quot;rows&quot;: [&quot;1st number&quot;, &quot;2nd number&quot;], &quot;data&quot;: [[&quot;0&quot;, &quot;across 0&quot;], [&quot;8&quot;, &quot;?&quot;]], &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Read&quot;, &quot;Number&quot;, &quot;Move&quot;], &quot;rows&quot;: [[&quot;1st number&quot;, &quot;0&quot;, &quot;across 0@1&quot;], [&quot;2nd number&quot;, &quot;8&quot;, &quot;up 8@2&quot;]], &quot;hl&quot;: [-1, 0, 1], &quot;say&quot;: [&quot;Read the point {(0, 8)}. It has 2 numbers.&quot;, &quot;The 1st number is 0: |go across 0|. Stay on the y-axis.&quot;, &quot;The 2nd number is 8: go up 8. Draw [B]. // First across, then up. // B is on the *y-axis*.&quot;], &quot;eq&quot;: [&quot;B is on the y-axis at&quot;, 8]}}]\"></div>",
+"l": "g4-read-and-plot-coordinates",
+"q": "exit-1",
+"write": {
+"answer": "B is on the y-axis at 8.",
+"goal": "We plot (0, 8).",
+"say": [
+"Start at (0, 0).",
+"The first number is 0. Stay on the y-axis.",
+"The second number is 8. Go up 8.",
+"Draw a dot. Label it B."
+],
+"steps": [
+"Start at (0, 0).",
+"The first number is 0. Stay on the y-axis.",
+"The second number is 8. Go up 8.",
+"Draw a dot. Label it B."
+],
+"why": "Across 0 means the point is on the y-axis."
+}
+},
+"ad192fbd54a3": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Read and plot coordinates</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Plot (0, 9). Label it B.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 619.5999999999999 375.6\" width=\"619.5999999999999\" height=\"375.6\"><g transform=\"translate(0,0.0)\"><rect data-cell=\"1\" x=\"0\" y=\"0\" width=\"140.9\" height=\"93.9\" fill=\"white\" stroke=\"none\" opacity=\"0\"/><rect x=\"46.2\" y=\"33.6\" width=\"300\" height=\"300\" fill=\"#fff\"/><line x1=\"46.2\" y1=\"33.6\" x2=\"46.2\" y2=\"333.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"76.2\" y1=\"33.6\" x2=\"76.2\" y2=\"333.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"106.2\" y1=\"33.6\" x2=\"106.2\" y2=\"333.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"136.2\" y1=\"33.6\" x2=\"136.2\" y2=\"333.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"166.2\" y1=\"33.6\" x2=\"166.2\" y2=\"333.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"196.2\" y1=\"33.6\" x2=\"196.2\" y2=\"333.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"226.2\" y1=\"33.6\" x2=\"226.2\" y2=\"333.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"256.2\" y1=\"33.6\" x2=\"256.2\" y2=\"333.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"286.2\" y1=\"33.6\" x2=\"286.2\" y2=\"333.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"316.2\" y1=\"33.6\" x2=\"316.2\" y2=\"333.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"346.2\" y1=\"33.6\" x2=\"346.2\" y2=\"333.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"46.2\" y1=\"33.6\" x2=\"346.2\" y2=\"33.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"46.2\" y1=\"63.6\" x2=\"346.2\" y2=\"63.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"46.2\" y1=\"93.6\" x2=\"346.2\" y2=\"93.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"46.2\" y1=\"123.6\" x2=\"346.2\" y2=\"123.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"46.2\" y1=\"153.6\" x2=\"346.2\" y2=\"153.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"46.2\" y1=\"183.6\" x2=\"346.2\" y2=\"183.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"46.2\" y1=\"213.6\" x2=\"346.2\" y2=\"213.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"46.2\" y1=\"243.6\" x2=\"346.2\" y2=\"243.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"46.2\" y1=\"273.6\" x2=\"346.2\" y2=\"273.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"46.2\" y1=\"303.6\" x2=\"346.2\" y2=\"303.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"46.2\" y1=\"333.6\" x2=\"346.2\" y2=\"333.6\" stroke=\"#c9d3de\" stroke-width=\"1.3\"/><line x1=\"46.2\" y1=\"333.6\" x2=\"366.78\" y2=\"333.6\" stroke=\"#222\" stroke-width=\"2.6\"/><polygon points=\"366.78,327.6 377.78,333.6 366.78,339.6\" fill=\"#222\"/><line x1=\"46.2\" y1=\"333.6\" x2=\"46.2\" y2=\"15.119999999999997\" stroke=\"#222\" stroke-width=\"2.6\"/><polygon points=\"40.2,15.119999999999997 46.2,4.119999999999997 52.2,15.119999999999997\" fill=\"#222\"/><text x=\"370.78\" y=\"364.05\" font-family=\"Andika, sans-serif\" font-size=\"23.1\" font-weight=\"700\" fill=\"#2f6fd0\" text-anchor=\"middle\" font-style=\"italic\">x</text><text x=\"27.3\" y=\"17.22\" font-family=\"Andika, sans-serif\" font-size=\"23.1\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\" font-style=\"italic\">y</text><text x=\"46.2\" y=\"359.85\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">0</text><text x=\"76.2\" y=\"359.85\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">1</text><text x=\"106.2\" y=\"359.85\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">2</text><text x=\"136.2\" y=\"359.85\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">3</text><text x=\"166.2\" y=\"359.85\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">4</text><text x=\"196.2\" y=\"359.85\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">5</text><text x=\"226.2\" y=\"359.85\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">6</text><text x=\"256.2\" y=\"359.85\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">7</text><text x=\"286.2\" y=\"359.85\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">8</text><text x=\"316.2\" y=\"359.85\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">9</text><text x=\"346.2\" y=\"359.85\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">10</text><text x=\"36.75\" y=\"311.16\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"end\">1</text><text x=\"36.75\" y=\"281.16\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"end\">2</text><text x=\"36.75\" y=\"251.16000000000003\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"end\">3</text><text x=\"36.75\" y=\"221.16000000000003\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"end\">4</text><text x=\"36.75\" y=\"191.16000000000003\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"end\">5</text><text x=\"36.75\" y=\"161.16000000000003\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"end\">6</text><text x=\"36.75\" y=\"131.16000000000003\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"end\">7</text><text x=\"36.75\" y=\"101.16000000000003\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"end\">8</text><text x=\"36.75\" y=\"71.16000000000003\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"end\">9</text><text x=\"36.75\" y=\"41.160000000000025\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"end\">10</text></g><g transform=\"translate(417.59999999999997,161.8)\"><g transform=\"translate(0,0)\"><text x=\"4\" y=\"40\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\">B (<tspan fill=\"#2f6fd0\">0</tspan>, <tspan fill=\"#d62828\">9</tspan>)</text></g></g></svg></div><div class=\"frame\">B (0, 9) is on the <span class=\"jbox\" data-an=\"y-axis\"><span class=\"jd\"><span class=\"kd ans\">y-axis</span></span></span> at <span class=\"jbox\" data-an=\"9\"><span class=\"jd\"><span class=\"kd ans\">9</span></span></span>.</div><div class=\"answer\" hidden=\"\">Answer: B on the y-axis at 9.</div></section>",
+"card": "<h4>Teaching point</h4><p>The first number tells how far across. The second number tells how far up.</p><h4>How to do it</h4><ol><li>Start at (0, 0).</li><li>The first number is 0. Stay on the y-axis.</li><li>The second number is 9. Go up 9.</li><li>Draw a dot. Label it B.</li></ol><h4>ELL access</h4><p>Students say: “First across, / then up. | Across [0]. Up [9]. / B is on the *y-axis*.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put a counter at (0, 0) on a floor grid.</li><li>Across 0: do not move.</li><li>Go up 9 steps.</li></ol><h5>Visual</h5><ol><li>Put a finger on (0, 0).</li><li>Count up 9 on the y-axis.</li></ol><h5>Teacher words</h5><p>“Across 0 means we stay on the y-axis.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;job&quot;: &quot;grid&quot;, &quot;x1&quot;: 10, &quot;y1&quot;: 10, &quot;steps&quot;: [[&quot;Start at (0, 0). Read the point {(0, 9)}.&quot;, [&quot;pt&quot;, &quot;s&quot;, 0, 0, &quot;start&quot;, &quot;y&quot;, &quot;r&quot;]], [&quot;The 1st number is |0|. Go across 0. Stay on the y-axis.&quot;, [&quot;rg&quot;, &quot;r&quot;, -0.35, 10.2, 0.7, 10.4, &quot;o&quot;]], [&quot;The 2nd number is ~9~. Go up 9.&quot;, [&quot;go&quot;, &quot;u&quot;, 0, 0, 0, 9, &quot;g&quot;, &quot;count&quot;]], [&quot;Draw a dot. Label it [B]. // Across 0 means the point is on the y-axis. // B is at *(0, 9)*.&quot;, [&quot;pt&quot;, &quot;b&quot;, 0, 9, &quot;B&quot;, &quot;b&quot;, &quot;r&quot;]]], &quot;eq&quot;: [&quot;Plot:&quot;, &quot;B (0, 9)&quot;]}, {&quot;k&quot;: &quot;datatable&quot;, &quot;corner&quot;: &quot;Read&quot;, &quot;cols&quot;: [&quot;Number&quot;, &quot;Move&quot;], &quot;rows&quot;: [&quot;1st number&quot;, &quot;2nd number&quot;], &quot;data&quot;: [[&quot;0&quot;, &quot;across 0&quot;], [&quot;9&quot;, &quot;?&quot;]], &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Read&quot;, &quot;Number&quot;, &quot;Move&quot;], &quot;rows&quot;: [[&quot;1st number&quot;, &quot;0&quot;, &quot;across 0@1&quot;], [&quot;2nd number&quot;, &quot;9&quot;, &quot;up 9@2&quot;]], &quot;hl&quot;: [-1, 0, 1], &quot;say&quot;: [&quot;Read the point {(0, 9)}. It has 2 numbers.&quot;, &quot;The 1st number is 0: |go across 0|. Stay on the y-axis.&quot;, &quot;The 2nd number is 9: go up 9. Draw [B]. // First across, then up. // B is on the *y-axis*.&quot;], &quot;eq&quot;: [&quot;B is on the y-axis at&quot;, 9]}}]\"></div>",
+"l": "g4-read-and-plot-coordinates",
+"q": "exit-1",
+"write": {
+"answer": "B is on the y-axis at 9.",
+"goal": "We plot (0, 9).",
+"say": [
+"Start at (0, 0).",
+"The first number is 0. Stay on the y-axis.",
+"The second number is 9. Go up 9.",
+"Draw a dot. Label it B."
+],
+"steps": [
+"Start at (0, 0).",
+"The first number is 0. Stay on the y-axis.",
+"The second number is 9. Go up 9.",
+"Draw a dot. Label it B."
+],
+"why": "Across 0 means the point is on the y-axis."
+}
+},
+"740094352188": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Powers of 10</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Complete.</div><div class=\"frame\">512 × 10 = <span class=\"jbox\" data-an=\"5,120\"><span class=\"jd\"><span class=\"kd ans\">5,120</span></span></span> &nbsp; 512 × 100 = <span class=\"jbox\" data-an=\"51,200\"><span class=\"jd\"><span class=\"kd ans\">51,200</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 5,120; 51,200</div></section>",
+"card": "<h4>Teaching point</h4><p>× 10 moves every digit 1 place left. × 100 moves every digit 2 places left.</p><h4>How to do it</h4><ol><li>Write 512 in a place value chart.</li><li>× 10: every digit moves 1 place left. Write 0 in the ones. 5,120.</li><li>× 100: every digit moves 2 places left. Write 0 in the tens and the ones. 51,200.</li></ol><h4>ELL access</h4><p>Students say: “× 10: / [1] place left. | × 100: / [2] places left. | 0 fills the *empty places*.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make 512 on digit cards.</li><li>Slide every card 1 place left. Put 0 in the ones.</li><li>Slide 1 more place. Put another 0.</li></ol><h5>Visual</h5><ol><li>Point to each digit in the chart.</li><li>Move each digit left. Fill the empty places with 0.</li></ol><h5>Teacher words</h5><p>“The digits move. The 0 holds the empty place.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvslide&quot;, &quot;n&quot;: &quot;512&quot;, &quot;op&quot;: &quot;×&quot;, &quot;by&quot;: 10, &quot;steps&quot;: true}, {&quot;k&quot;: &quot;pvslide&quot;, &quot;n&quot;: &quot;512&quot;, &quot;op&quot;: &quot;×&quot;, &quot;by&quot;: 100, &quot;steps&quot;: true}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;512&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div>",
+"l": "g5-powers-of-10",
+"q": "youdo-1",
+"write": {
+"answer": "512 × 10 = 5,120 and 512 × 100 = 51,200.",
+"goal": "We find: 512 × 10 and 512 × 100.",
+"say": [
+"Write 512 in a place value chart.",
+"× 10: every digit moves 1 place left. Write 0 in the ones. 5,120.",
+"× 100: every digit moves 2 places left. Write 0 in the tens and the ones. 51,200."
+],
+"steps": [
+"Write 512 in a place value chart.",
+"× 10: every digit moves 1 place left. Write 0 in the ones. 5,120.",
+"× 100: every digit moves 2 places left. Write 0 in the tens and the ones. 51,200."
+],
+"why": "Every × 10 moves each digit 1 place left, so the number is 10 times as large."
+}
+},
+"97344d113a3f": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Add and subtract decimals</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Use the place value chart. 22.35 + 3.82 = ?</div><div class=\"pvis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 308 230\" width=\"308\" height=\"230\"><rect x=\"52\" y=\"4\" width=\"62\" height=\"40\" fill=\"#f6e0a8\" stroke=\"#222\" stroke-width=\"2\"></rect><text x=\"83.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">T</text><rect x=\"52\" y=\"44\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect x=\"52\" y=\"100\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect x=\"52\" y=\"166\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect x=\"114\" y=\"4\" width=\"62\" height=\"40\" fill=\"#f4b6b0\" stroke=\"#222\" stroke-width=\"2\"></rect><text x=\"145.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><rect x=\"114\" y=\"44\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect x=\"114\" y=\"100\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect x=\"114\" y=\"166\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect x=\"176\" y=\"4\" width=\"62\" height=\"40\" fill=\"#fbe7a1\" stroke=\"#222\" stroke-width=\"2\"></rect><text x=\"207.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Tth</text><rect x=\"176\" y=\"44\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect x=\"176\" y=\"100\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect x=\"176\" y=\"166\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect x=\"238\" y=\"4\" width=\"62\" height=\"40\" fill=\"#cfe8cf\" stroke=\"#222\" stroke-width=\"2\"></rect><text x=\"269.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Hth</text><rect x=\"238\" y=\"44\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect x=\"238\" y=\"100\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect x=\"238\" y=\"166\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><line x1=\"12\" y1=\"161\" x2=\"302\" y2=\"161\" stroke=\"#222\" stroke-width=\"3.5\"></line><text x=\"24.0\" y=\"140.0\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">+</text><line x1=\"176\" y1=\"4\" x2=\"176\" y2=\"222\" stroke=\"#222\" stroke-width=\"3.5\"></line><circle cx=\"176\" cy=\"85.44\" r=\"6.5\" fill=\"#222\"></circle><circle cx=\"176\" cy=\"141.44\" r=\"6.5\" fill=\"#222\"></circle><circle cx=\"176\" cy=\"207.44\" r=\"6.5\" fill=\"#222\"></circle><text x=\"83.0\" y=\"83.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text><text x=\"145.0\" y=\"83.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text><text x=\"207.0\" y=\"83.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><text x=\"269.0\" y=\"83.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"145.0\" y=\"139.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><text x=\"207.0\" y=\"139.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8</text><text x=\"269.0\" y=\"139.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text></svg></div><div class=\"frame\">22.35 + 3.82 = <span class=\"jbox\" data-an=\"26.17\"><span class=\"jd\"><span class=\"kd ans\">26.17</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 26.17</div></section>",
+"card": "<h4>Teaching point</h4><p>Exchange in the tenths. 22.35 + 3.82 = 26.17.</p><h4>How to do it</h4><ol><li>Line up the decimal points.</li><li>Add from the right.</li><li>10 or more in a place? Exchange 10 for 1.</li></ol><h4>ELL access</h4><p>Students say: “I line up the *points*. / I start on the right. | 22.35 + 3.82 / = [26.17].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 22.35 with counters.</li><li>Build 3.82 under it. Put each place together. Exchange 10 for 1.</li></ol><h5>Visual</h5><ol><li>Write 22.35 + 3.82 in columns.</li><li>Write the 1 under the next place when you exchange.</li></ol><h5>Teacher words</h5><p>“An exchange does not change the value of the number.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: &quot;22.35&quot;, &quot;b&quot;: &quot;3.82&quot;, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;22.35&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;, &quot;t&quot;, &quot;h&quot;]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: &quot;22.35&quot;, &quot;b&quot;: &quot;3.82&quot;, &quot;op&quot;: &quot;+&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;, &quot;t&quot;, &quot;h&quot;]}]\"></div>",
+"l": "g5-add-and-subtract-decimals",
+"q": "youdo-0",
+"write": {
+"answer": "22.35 + 3.82 = 26.17.",
+"goal": "We find: 22.35 + 3.82.",
+"say": [
+"Points in line.",
+"Start on the right.",
+"22.35 + 3.82 = 26.17."
+],
+"steps": [
+"Line up the decimal points.",
+"Hundredths: 5 + 2 = 7.",
+"Tenths: 3 + 8 = 11. Exchange 10 tenths for 1 one.",
+"Ones: 2 + 3 + 1 = 6.",
+"Tens: 2 + 0 = 2.",
+"Tens: only 22.35 has tens. || Write 2.",
+"So 22.35 + 3.82 = 26.17."
+],
+"why": "We add only the same places, and an exchange keeps the value the same."
+}
+},
+"d30369d70492": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Calculate with metric measures</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Find the total of 2.4 kg and 600 g. Circle it.</div><div class=\"frame\"></div><div class=\"answer\" hidden=\"\">Answer: 3 kg</div></section>",
+"card": "<h4>Teaching point</h4><p>Use the same unit first. Then add.</p><h4>How to do it</h4><ol><li>Change kg to g: 2.4 kg = 2,400 g.</li><li>Add: 2,400 g + 600 g = 3,000 g.</li><li>Change back: 3,000 g = 3 kg. Circle 3 kg.</li></ol><h4>ELL access</h4><p>Students say: “1 kg is [1,000] *grams*. / 2.4 kg is [2,400] g. | 2,400 + 600 = [3,000] g. / That is [3] kg.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Write 2,400 g on a card and 600 g on a card.</li><li>Put them together: 3,000 g. Trade each 1,000 g for 1 kg.</li></ol><h5>Visual</h5><ol><li>Draw a bar with 2 parts: 2,400 g and 600 g.</li><li>Write the total under the bar.</li></ol><h5>Teacher words</h5><p>“We cannot add kg and g until the unit is the same.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;kg-g&quot;, &quot;rows&quot;: [2.4, 3]}, {&quot;k&quot;: &quot;doublenumberline&quot;, &quot;top&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 3, &quot;step&quot;: 1, &quot;label&quot;: &quot;kg&quot;}, &quot;bottom&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 3000, &quot;step&quot;: 1000, &quot;label&quot;: &quot;g&quot;}, &quot;pairs&quot;: [[2.4, 2400], [3, 3000]]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [2400, 600], &quot;unit&quot;: &quot;g&quot;, &quot;answer&quot;: 3000}]\"></div>",
+"l": "g5-calculate-with-metric-measures",
+"q": "youdo-5",
+"write": {
+"answer": "2.4 kg + 600 g = 3 kg.",
+"goal": "We find the total of 2.4 kg and 600 g.",
+"say": [
+"Change kg to g: 2.4 kg = 2,400 g.",
+"Add: 2,400 g + 600 g = 3,000 g.",
+"Change back: 3,000 g = 3 kg. Circle 3 kg."
+],
+"steps": [
+"Change kg to g: 2.4 kg = 2,400 g.",
+"Add: 2,400 g + 600 g = 3,000 g.",
+"Change back: 3,000 g = 3 kg. Circle 3 kg."
+],
+"why": "600 g is 0.6 kg, and 2.4 + 0.6 = 3."
+}
+},
+"d31914af6bc8": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Form ordered pairs from corresponding terms</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Draw a dot for each pair: (1, 2), (2, 4), (3, 6).</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 268\" width=\"290\" height=\"268\"><line x1=\"40\" y1=\"20\" x2=\"40\" y2=\"236\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><line x1=\"40\" y1=\"20\" x2=\"256\" y2=\"20\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"40\" y=\"260\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">0</text><line x1=\"76\" y1=\"20\" x2=\"76\" y2=\"236\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><line x1=\"40\" y1=\"56\" x2=\"256\" y2=\"56\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"76\" y=\"260\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">1</text><text x=\"28\" y=\"206\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"end\" fill=\"#222\">1</text><line x1=\"112\" y1=\"20\" x2=\"112\" y2=\"236\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><line x1=\"40\" y1=\"92\" x2=\"256\" y2=\"92\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"112\" y=\"260\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">2</text><text x=\"28\" y=\"170\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"end\" fill=\"#222\">2</text><line x1=\"148\" y1=\"20\" x2=\"148\" y2=\"236\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><line x1=\"40\" y1=\"128\" x2=\"256\" y2=\"128\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"148\" y=\"260\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">3</text><text x=\"28\" y=\"134\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"end\" fill=\"#222\">3</text><line x1=\"184\" y1=\"20\" x2=\"184\" y2=\"236\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><line x1=\"40\" y1=\"164\" x2=\"256\" y2=\"164\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"184\" y=\"260\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">4</text><text x=\"28\" y=\"98\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"end\" fill=\"#222\">4</text><line x1=\"220\" y1=\"20\" x2=\"220\" y2=\"236\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><line x1=\"40\" y1=\"200\" x2=\"256\" y2=\"200\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"220\" y=\"260\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">5</text><text x=\"28\" y=\"62\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"end\" fill=\"#222\">5</text><line x1=\"256\" y1=\"20\" x2=\"256\" y2=\"236\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><line x1=\"40\" y1=\"236\" x2=\"256\" y2=\"236\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"256\" y=\"260\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">6</text><text x=\"28\" y=\"26\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"end\" fill=\"#222\">6</text><line x1=\"40\" y1=\"236\" x2=\"262\" y2=\"236\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"40\" y1=\"14\" x2=\"40\" y2=\"236\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"274\" y=\"242\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">x</text><text x=\"40\" y=\"10\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">y</text></svg></div><div class=\"frame\"></div><div class=\"answer\" hidden=\"\">Answer: dots at (1, 2), (2, 4) and (3, 6)</div></section>",
+"card": "<h4>Teaching point</h4><p>The first number goes across. The second number goes up.</p><h4>How to do it</h4><ol><li>Start at 0. (1, 2): go across 1, up 2. Draw a dot.</li><li>(2, 4): go across 2, up 4. Draw a dot.</li><li>(3, 6): go across 3, up 6. Draw a dot.</li></ol><h4>ELL access</h4><p>Students say: “First *across*, / then *up*. | Start at 0 / each time.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a grid on the floor with tape.</li><li>Walk across, then up. Put a counter there.</li></ol><h5>Visual</h5><ol><li>Put a finger on 0. Move across, then up.</li><li>The 3 dots make a straight line.</li></ol><h5>Teacher words</h5><p>“Across first, then up.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;job&quot;: &quot;grid&quot;, &quot;x1&quot;: 6, &quot;y1&quot;: 6, &quot;steps&quot;: [[&quot;Start at 0. Go across first, then up.&quot;], [&quot;(1, 2): go |1 across|, then ~2 up~.&quot;, [&quot;go&quot;, &quot;a0&quot;, 0, 0, 1, 0, &quot;o&quot;, &quot;1&quot;], [&quot;go&quot;, &quot;b0&quot;, 1, 0, 1, 2, &quot;g&quot;, &quot;2&quot;], [&quot;pt&quot;, &quot;p0&quot;, 1, 2, &quot;(1, 2)&quot;, &quot;y&quot;]], [&quot;(2, 4): go |2 across|, then ~4 up~.&quot;, [&quot;go&quot;, &quot;a1&quot;, 0, 0, 2, 0, &quot;o&quot;, &quot;2&quot;], [&quot;go&quot;, &quot;b1&quot;, 2, 0, 2, 4, &quot;g&quot;, &quot;4&quot;], [&quot;pt&quot;, &quot;p1&quot;, 2, 4, &quot;(2, 4)&quot;, &quot;y&quot;]], [&quot;(3, 6): go |3 across|, then ~6 up~. // The first number is across. // *Across first, then up*.&quot;, [&quot;go&quot;, &quot;a2&quot;, 0, 0, 3, 0, &quot;o&quot;, &quot;3&quot;], [&quot;go&quot;, &quot;b2&quot;, 3, 0, 3, 6, &quot;g&quot;, &quot;6&quot;], [&quot;pt&quot;, &quot;p2&quot;, 3, 6, &quot;(3, 6)&quot;, &quot;y&quot;]]], &quot;eq&quot;: [&quot;Dots:&quot;, &quot;(1, 2), (2, 4), (3, 6)&quot;]}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;y&quot;], &quot;rows&quot;: [1, 2, 3], &quot;data&quot;: [[&quot;2&quot;], [&quot;4&quot;], [&quot;6&quot;]], &quot;corner&quot;: &quot;x&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;x&quot;, &quot;y&quot;], &quot;rows&quot;: [[&quot;1&quot;, &quot;2&quot;], [&quot;2&quot;, &quot;4&quot;], [&quot;3&quot;, &quot;6&quot;]], &quot;hl&quot;: [0, 1, 2], &quot;say&quot;: [&quot;(1, 2): across {1}, up |2|.&quot;, &quot;(2, 4): across {2}, up |4|.&quot;, &quot;(3, 6): across {3}, up |6|.&quot;], &quot;eq&quot;: [&quot;Dots:&quot;, &quot;3&quot;]}}]\"></div>",
+"l": "g5-form-ordered-pairs-from-corresponding-terms",
+"q": "youdo-0",
+"write": {
+"answer": "Dots at (1, 2), (2, 4), (3, 6).",
+"goal": "We graph 3 points.",
+"say": [
+"Start at 0. (1, 2): go across 1, up 2. Draw a dot.",
+"(2, 4): go across 2, up 4. Draw a dot.",
+"(3, 6): go across 3, up 6. Draw a dot."
+],
+"steps": [
+"Start at 0. (1, 2): go across 1, up 2. Draw a dot.",
+"(2, 4): go across 2, up 4. Draw a dot.",
+"(3, 6): go across 3, up 6. Draw a dot."
+],
+"why": "Each pair tells across, then up."
+}
+},
+"ba263c48d3da": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Form ordered pairs from corresponding terms</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Draw a dot for each pair: (1, 3), (2, 4), (3, 5).</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 268\" width=\"290\" height=\"268\"><line x1=\"40\" y1=\"20\" x2=\"40\" y2=\"236\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><line x1=\"40\" y1=\"20\" x2=\"256\" y2=\"20\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"40\" y=\"260\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">0</text><line x1=\"76\" y1=\"20\" x2=\"76\" y2=\"236\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><line x1=\"40\" y1=\"56\" x2=\"256\" y2=\"56\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"76\" y=\"260\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">1</text><text x=\"28\" y=\"206\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"end\" fill=\"#222\">1</text><line x1=\"112\" y1=\"20\" x2=\"112\" y2=\"236\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><line x1=\"40\" y1=\"92\" x2=\"256\" y2=\"92\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"112\" y=\"260\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">2</text><text x=\"28\" y=\"170\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"end\" fill=\"#222\">2</text><line x1=\"148\" y1=\"20\" x2=\"148\" y2=\"236\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><line x1=\"40\" y1=\"128\" x2=\"256\" y2=\"128\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"148\" y=\"260\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">3</text><text x=\"28\" y=\"134\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"end\" fill=\"#222\">3</text><line x1=\"184\" y1=\"20\" x2=\"184\" y2=\"236\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><line x1=\"40\" y1=\"164\" x2=\"256\" y2=\"164\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"184\" y=\"260\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">4</text><text x=\"28\" y=\"98\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"end\" fill=\"#222\">4</text><line x1=\"220\" y1=\"20\" x2=\"220\" y2=\"236\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><line x1=\"40\" y1=\"200\" x2=\"256\" y2=\"200\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"220\" y=\"260\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">5</text><text x=\"28\" y=\"62\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"end\" fill=\"#222\">5</text><line x1=\"256\" y1=\"20\" x2=\"256\" y2=\"236\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><line x1=\"40\" y1=\"236\" x2=\"256\" y2=\"236\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"256\" y=\"260\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">6</text><text x=\"28\" y=\"26\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"end\" fill=\"#222\">6</text><line x1=\"40\" y1=\"236\" x2=\"262\" y2=\"236\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"40\" y1=\"14\" x2=\"40\" y2=\"236\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"274\" y=\"242\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">x</text><text x=\"40\" y=\"10\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">y</text></svg></div><div class=\"frame\"></div><div class=\"answer\" hidden=\"\">Answer: dots at (1, 3), (2, 4) and (3, 5)</div></section>",
+"card": "<h4>Teaching point</h4><p>The first number goes across. The second number goes up.</p><h4>How to do it</h4><ol><li>Start at 0. (1, 3): go across 1, up 3. Draw a dot.</li><li>(2, 4): go across 2, up 4. Draw a dot.</li><li>(3, 5): go across 3, up 5. Draw a dot.</li></ol><h4>ELL access</h4><p>Students say: “First *across*, / then *up*. | Start at 0 / each time.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a grid on the floor with tape.</li><li>Walk across, then up. Put a counter there.</li></ol><h5>Visual</h5><ol><li>Put a finger on 0. Move across, then up.</li><li>The 3 dots make a straight line.</li></ol><h5>Teacher words</h5><p>“Across first, then up.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;job&quot;: &quot;grid&quot;, &quot;x1&quot;: 6, &quot;y1&quot;: 6, &quot;steps&quot;: [[&quot;Start at 0. Go across first, then up.&quot;], [&quot;(1, 3): go |1 across|, then ~3 up~.&quot;, [&quot;go&quot;, &quot;a0&quot;, 0, 0, 1, 0, &quot;o&quot;, &quot;1&quot;], [&quot;go&quot;, &quot;b0&quot;, 1, 0, 1, 3, &quot;g&quot;, &quot;3&quot;], [&quot;pt&quot;, &quot;p0&quot;, 1, 3, &quot;(1, 3)&quot;, &quot;y&quot;]], [&quot;(2, 4): go |2 across|, then ~4 up~.&quot;, [&quot;go&quot;, &quot;a1&quot;, 0, 0, 2, 0, &quot;o&quot;, &quot;2&quot;], [&quot;go&quot;, &quot;b1&quot;, 2, 0, 2, 4, &quot;g&quot;, &quot;4&quot;], [&quot;pt&quot;, &quot;p1&quot;, 2, 4, &quot;(2, 4)&quot;, &quot;y&quot;]], [&quot;(3, 5): go |3 across|, then ~5 up~. // The first number is across. // *Across first, then up*.&quot;, [&quot;go&quot;, &quot;a2&quot;, 0, 0, 3, 0, &quot;o&quot;, &quot;3&quot;], [&quot;go&quot;, &quot;b2&quot;, 3, 0, 3, 5, &quot;g&quot;, &quot;5&quot;], [&quot;pt&quot;, &quot;p2&quot;, 3, 5, &quot;(3, 5)&quot;, &quot;y&quot;]]], &quot;eq&quot;: [&quot;Dots:&quot;, &quot;(1, 3), (2, 4), (3, 5)&quot;]}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;y&quot;], &quot;rows&quot;: [1, 2, 3], &quot;data&quot;: [[&quot;3&quot;], [&quot;4&quot;], [&quot;5&quot;]], &quot;corner&quot;: &quot;x&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;x&quot;, &quot;y&quot;], &quot;rows&quot;: [[&quot;1&quot;, &quot;3&quot;], [&quot;2&quot;, &quot;4&quot;], [&quot;3&quot;, &quot;5&quot;]], &quot;hl&quot;: [0, 1, 2], &quot;say&quot;: [&quot;(1, 3): across {1}, up |3|.&quot;, &quot;(2, 4): across {2}, up |4|.&quot;, &quot;(3, 5): across {3}, up |5|.&quot;], &quot;eq&quot;: [&quot;Dots:&quot;, &quot;3&quot;]}}]\"></div>",
+"l": "g5-form-ordered-pairs-from-corresponding-terms",
+"q": "youdo-0",
+"write": {
+"answer": "Dots at (1, 3), (2, 4), (3, 5).",
+"goal": "We graph 3 points.",
+"say": [
+"Start at 0. (1, 3): go across 1, up 3. Draw a dot.",
+"(2, 4): go across 2, up 4. Draw a dot.",
+"(3, 5): go across 3, up 5. Draw a dot."
+],
+"steps": [
+"Start at 0. (1, 3): go across 1, up 3. Draw a dot.",
+"(2, 4): go across 2, up 4. Draw a dot.",
+"(3, 5): go across 3, up 5. Draw a dot."
+],
+"why": "Each pair tells across, then up."
+}
+},
+"566f49dd7a51": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Read and write decimals to thousandths in word form and expanded form</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Write the decimal: three and forty-five thousandths.</div><div class=\"frame\"><span class=\"jbox\" data-an=\"3.045\"><span class=\"jd\"><span class=\"kd ans\">3.045</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 3.045</div></section>",
+"card": "<h4>Teaching point</h4><p>And means the decimal point. Thousandths needs 3 places after the point.</p><h4>How to do it</h4><ol><li>Three: write 3, then the decimal point.</li><li>Forty-five thousandths: write 3 places after the point.</li><li>There are no tenths, so write 0. The decimal is 3.045.</li></ol><h4>ELL access</h4><p>Students say: “3 *and* / 45 *thousandths* | is [3.045].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put digit cards on a decimal place value mat.</li><li>The last digit goes in the thousandths place.</li></ol><h5>Visual</h5><ol><li>Draw 3 places after the point.</li><li>Fill the places from the right. Put 0 in the empty place.</li></ol><h5>Teacher words</h5><p>“3.45 is 45 hundredths, not thousandths.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;3.045&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;, &quot;th&quot;]}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: &quot;3.045&quot;}, {&quot;k&quot;: &quot;zoomline&quot;, &quot;n&quot;: 3.045, &quot;from&quot;: 3, &quot;to&quot;: 4, &quot;levels&quot;: 2, &quot;answer&quot;: 3.045}]\"></div>",
+"l": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form",
+"q": "youdo-0",
+"write": {
+"answer": "3.045.",
+"goal": "We write the decimal in digits.",
+"say": [
+"Three: write 3, then the decimal point.",
+"Forty-five thousandths: write 3 places after the point.",
+"There are no tenths, so write 0. The decimal is 3.045."
+],
+"steps": [
+"Three: write 3, then the decimal point.",
+"Forty-five thousandths: write 3 places after the point.",
+"There are no tenths, so write 0. The decimal is 3.045."
+],
+"why": "45 thousandths is 5 thousandths and 4 hundredths."
+}
+},
+"941821e1d8d6": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Read and write decimals to thousandths in word form and expanded form</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Write the decimal: two and sixty-eight thousandths.</div><div class=\"frame\"><span class=\"jbox\" data-an=\"2.068\"><span class=\"jd\"><span class=\"kd ans\">2.068</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 2.068</div></section>",
+"card": "<h4>Teaching point</h4><p>And means the decimal point. Thousandths needs 3 places after the point.</p><h4>How to do it</h4><ol><li>Two: write 2, then the decimal point.</li><li>Sixty-eight thousandths: write 3 places after the point.</li><li>There are no tenths, so write 0. The decimal is 2.068.</li></ol><h4>ELL access</h4><p>Students say: “2 *and* / 68 *thousandths* | is [2.068].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put digit cards on a decimal place value mat.</li><li>The last digit goes in the thousandths place.</li></ol><h5>Visual</h5><ol><li>Draw 3 places after the point.</li><li>Fill the places from the right. Put 0 in the empty place.</li></ol><h5>Teacher words</h5><p>“2.68 is 68 hundredths, not thousandths.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;2.068&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;, &quot;th&quot;]}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: &quot;2.068&quot;}, {&quot;k&quot;: &quot;zoomline&quot;, &quot;n&quot;: 2.068, &quot;from&quot;: 2, &quot;to&quot;: 3, &quot;levels&quot;: 2, &quot;answer&quot;: 2.068}]\"></div>",
+"l": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form",
+"q": "youdo-0",
+"write": {
+"answer": "2.068.",
+"goal": "We write the decimal in digits.",
+"say": [
+"Two: write 2, then the decimal point.",
+"Sixty-eight thousandths: write 3 places after the point.",
+"There are no tenths, so write 0. The decimal is 2.068."
+],
+"steps": [
+"Two: write 2, then the decimal point.",
+"Sixty-eight thousandths: write 3 places after the point.",
+"There are no tenths, so write 0. The decimal is 2.068."
+],
+"why": "68 thousandths is 8 thousandths and 6 hundredths."
+}
+},
+"16d6a974a9a1": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Multiply decimals by decimals</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Multiply.</div><div class=\"frame\">0.6 × 0.4 = <span class=\"jbox\" data-an=\"0.24\"><span class=\"jd\"><span class=\"kd ans\">0.24</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 0.24</div></section>",
+"card": "<h4>Teaching point</h4><p>Tenths × tenths = hundredths.</p><h4>How to do it</h4><ol><li>6 × 4 = 24.</li><li>Tenths × tenths makes hundredths.</li><li>24 hundredths is 0.24.</li></ol><h4>ELL access</h4><p>Students say: “6 × 4 = [24]. | *Tenths* times *tenths* / is *hundredths*: / [0.24].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Take a 10 by 10 grid. The whole grid is 1.</li><li>Color 6 columns. Color 4 rows. Count where they cross: 24.</li></ol><h5>Visual</h5><ol><li>Shade 0.6 one way and 0.4 the other way.</li><li>Count the squares with 2 colors.</li></ol><h5>Teacher words</h5><p>“The answer is less than 1 because both numbers are less than 1.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;areamodel&quot;, &quot;mode&quot;: &quot;fraction&quot;, &quot;a&quot;: &quot;6/10&quot;, &quot;b&quot;: &quot;4/10&quot;}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 24}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Work&quot;, &quot;Result&quot;], &quot;rows&quot;: [&quot;Digits&quot;, &quot;Places&quot;, &quot;Answer&quot;], &quot;data&quot;: [[&quot;6 × 4&quot;, &quot;24&quot;], [&quot;tenths × tenths&quot;, &quot;hundredths&quot;], [&quot;24 hundredths&quot;, &quot;0.24&quot;]], &quot;corner&quot;: &quot;Step&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Step&quot;, &quot;Work&quot;, &quot;Result&quot;], &quot;rows&quot;: [[&quot;Digits&quot;, &quot;6 × 4&quot;, &quot;24@1&quot;], [&quot;Places&quot;, &quot;tenths × tenths&quot;, &quot;hundredths@2&quot;], [&quot;Answer&quot;, &quot;24 hundredths&quot;, &quot;0.24@1&quot;]], &quot;hl&quot;: [0, 1, 2], &quot;say&quot;: [&quot;Multiply the digits: {6 × 4} = 24.&quot;, &quot;|Tenths × tenths| = hundredths.&quot;, &quot;~24 hundredths~ is 0.24.&quot;], &quot;eq&quot;: [&quot;0.6 × 0.4 =&quot;, &quot;0.24&quot;]}}]\"></div>",
+"l": "g5-multiply-decimals-by-decimals",
+"q": "youdo-0",
+"write": {
+"answer": "0.6 × 0.4 = 0.24.",
+"goal": "We find 0.6 × 0.4.",
+"say": [
+"6 × 4 = 24.",
+"Tenths × tenths makes hundredths.",
+"24 hundredths is 0.24."
+],
+"steps": [
+"6 × 4 = 24.",
+"Tenths × tenths makes hundredths.",
+"24 hundredths is 0.24."
+],
+"why": "6/10 × 4/10 = 24/100."
+}
+},
+"0234848efb8f": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Multiply decimals by decimals</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Multiply.</div><div class=\"frame\">0.7 × 0.3 = <span class=\"jbox\" data-an=\"0.21\"><span class=\"jd\"><span class=\"kd ans\">0.21</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 0.21</div></section>",
+"card": "<h4>Teaching point</h4><p>Tenths × tenths = hundredths.</p><h4>How to do it</h4><ol><li>7 × 3 = 21.</li><li>Tenths × tenths makes hundredths.</li><li>21 hundredths is 0.21.</li></ol><h4>ELL access</h4><p>Students say: “7 × 3 = [21]. | *Tenths* times *tenths* / is *hundredths*: / [0.21].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Take a 10 by 10 grid. The whole grid is 1.</li><li>Color 7 columns. Color 3 rows. Count where they cross: 21.</li></ol><h5>Visual</h5><ol><li>Shade 0.7 one way and 0.3 the other way.</li><li>Count the squares with 2 colors.</li></ol><h5>Teacher words</h5><p>“The answer is less than 1 because both numbers are less than 1.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;areamodel&quot;, &quot;mode&quot;: &quot;fraction&quot;, &quot;a&quot;: &quot;7/10&quot;, &quot;b&quot;: &quot;3/10&quot;}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 21}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Work&quot;, &quot;Result&quot;], &quot;rows&quot;: [&quot;Digits&quot;, &quot;Places&quot;, &quot;Answer&quot;], &quot;data&quot;: [[&quot;7 × 3&quot;, &quot;21&quot;], [&quot;tenths × tenths&quot;, &quot;hundredths&quot;], [&quot;21 hundredths&quot;, &quot;0.21&quot;]], &quot;corner&quot;: &quot;Step&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Step&quot;, &quot;Work&quot;, &quot;Result&quot;], &quot;rows&quot;: [[&quot;Digits&quot;, &quot;7 × 3&quot;, &quot;21@1&quot;], [&quot;Places&quot;, &quot;tenths × tenths&quot;, &quot;hundredths@2&quot;], [&quot;Answer&quot;, &quot;21 hundredths&quot;, &quot;0.21@1&quot;]], &quot;hl&quot;: [0, 1, 2], &quot;say&quot;: [&quot;Multiply the digits: {7 × 3} = 21.&quot;, &quot;|Tenths × tenths| = hundredths.&quot;, &quot;~21 hundredths~ is 0.21.&quot;], &quot;eq&quot;: [&quot;0.7 × 0.3 =&quot;, &quot;0.21&quot;]}}]\"></div>",
+"l": "g5-multiply-decimals-by-decimals",
+"q": "youdo-0",
+"write": {
+"answer": "0.7 × 0.3 = 0.21.",
+"goal": "We find 0.7 × 0.3.",
+"say": [
+"7 × 3 = 21.",
+"Tenths × tenths makes hundredths.",
+"21 hundredths is 0.21."
+],
+"steps": [
+"7 × 3 = 21.",
+"Tenths × tenths makes hundredths.",
+"21 hundredths is 0.21."
+],
+"why": "7/10 × 3/10 = 21/100."
+}
+},
+"cc2470f569ad": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Divide decimals by integers</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Divide.</div><div class=\"frame\">3.6 ÷ 4 = <span class=\"jbox\" data-an=\"0.9\"><span class=\"jd\"><span class=\"kd ans\">0.9</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 0.9</div></section>",
+"card": "<h4>Teaching point</h4><p>3.6 is 36 tenths. Divide the tenths.</p><h4>How to do it</h4><ol><li>3.6 = 36 tenths.</li><li>36 tenths ÷ 4 = 9 tenths.</li><li>9 tenths is 0.9.</li></ol><h4>ELL access</h4><p>Students say: “36 *tenths* / ÷ 4 is [9] *tenths*. | That is [0.9].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make 3.6 with ones and tenths. Trade each one for 10 tenths.</li><li>Share the 36 tenths into 4 equal groups.</li></ol><h5>Visual</h5><ol><li>Write 36 ÷ 4 = 9 first.</li><li>Then write the answer in tenths.</li></ol><h5>Teacher words</h5><p>“Check: 0.9 × 4 = 3.6.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 4, &quot;step&quot;: 0.1, &quot;decimals&quot;: 1, &quot;labels&quot;: [0, 1, 2, 3, 4], &quot;jumps&quot;: [[0.0, 0.9, &quot;&quot;], [0.9, 1.8, &quot;&quot;], [1.8, 2.7, &quot;&quot;], [2.7, 3.6, &quot;&quot;]]}, {&quot;k&quot;: &quot;sharemat&quot;, &quot;total&quot;: 36, &quot;groups&quot;: 4, &quot;mode&quot;: &quot;share&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 3.6, &quot;groups&quot;: 4, &quot;each&quot;: &quot;?&quot;, &quot;answer&quot;: 0.9}]\"></div>",
+"l": "g5-divide-decimals-by-integers",
+"q": "youdo-0",
+"write": {
+"answer": "3.6 ÷ 4 = 0.9.",
+"goal": "We find 3.6 ÷ 4.",
+"say": [
+"3.6 = 36 tenths.",
+"36 tenths ÷ 4 = 9 tenths.",
+"9 tenths is 0.9."
+],
+"steps": [
+"3.6 = 36 tenths.",
+"36 tenths ÷ 4 = 9 tenths.",
+"9 tenths is 0.9."
+],
+"why": "0.9 × 4 = 3.6."
+}
+},
+"8f184f16321d": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Divide decimals by integers</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Divide.</div><div class=\"frame\">5.6 ÷ 7 = <span class=\"jbox\" data-an=\"0.8\"><span class=\"jd\"><span class=\"kd ans\">0.8</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 0.8</div></section>",
+"card": "<h4>Teaching point</h4><p>5.6 is 56 tenths. Divide the tenths.</p><h4>How to do it</h4><ol><li>5.6 = 56 tenths.</li><li>56 tenths ÷ 7 = 8 tenths.</li><li>8 tenths is 0.8.</li></ol><h4>ELL access</h4><p>Students say: “56 *tenths* / ÷ 7 is [8] *tenths*. | That is [0.8].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make 5.6 with ones and tenths. Trade each one for 10 tenths.</li><li>Share the 56 tenths into 7 equal groups.</li></ol><h5>Visual</h5><ol><li>Write 56 ÷ 7 = 8 first.</li><li>Then write the answer in tenths.</li></ol><h5>Teacher words</h5><p>“Check: 0.8 × 7 = 5.6.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 6, &quot;step&quot;: 0.1, &quot;decimals&quot;: 1, &quot;labels&quot;: [0, 1, 2, 3, 4, 5, 6], &quot;jumps&quot;: [[0.0, 0.8, &quot;&quot;], [0.8, 1.6, &quot;&quot;], [1.6, 2.4, &quot;&quot;], [2.4, 3.2, &quot;&quot;], [3.2, 4.0, &quot;&quot;], [4.0, 4.8, &quot;&quot;], [4.8, 5.6, &quot;&quot;]]}, {&quot;k&quot;: &quot;sharemat&quot;, &quot;total&quot;: 56, &quot;groups&quot;: 7, &quot;mode&quot;: &quot;share&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 5.6, &quot;groups&quot;: 7, &quot;each&quot;: &quot;?&quot;, &quot;answer&quot;: 0.8}]\"></div>",
+"l": "g5-divide-decimals-by-integers",
+"q": "youdo-0",
+"write": {
+"answer": "5.6 ÷ 7 = 0.8.",
+"goal": "We find 5.6 ÷ 7.",
+"say": [
+"5.6 = 56 tenths.",
+"56 tenths ÷ 7 = 8 tenths.",
+"8 tenths is 0.8."
+],
+"steps": [
+"5.6 = 56 tenths.",
+"56 tenths ÷ 7 = 8 tenths.",
+"8 tenths is 0.8."
+],
+"why": "0.8 × 7 = 5.6."
+}
+},
+"18b24acaf0ce": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Fractions as division</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">5 children share 3 pizzas equally. How much pizza does each child get?</div><div class=\"frame\">3 ÷ 5 = <span class=\"jbox\" data-an=\"3/5\"><span class=\"jd\"><span class=\"kd ans\">3/5</span></span></span> of a pizza</div><div class=\"answer\" hidden=\"\">Answer: 3/5</div></section>",
+"card": "<h4>Teaching point</h4><p>3 ÷ 5 is the same as the fraction <span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">5</span></span>.</p><h4>How to do it</h4><ol><li>3 pizzas shared by 5 children: 3 ÷ 5.</li><li>Cut each pizza into 5 equal parts. Each child gets <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">5</span></span> of each pizza.</li><li>3 parts of <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">5</span></span> is <span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">5</span></span>.</li></ol><h4>ELL access</h4><p>Students say: “3 *shared equally* by 5 / is 3 ÷ 5. | Each child gets [3/5].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Take 3 paper circles. Cut each into 5 equal parts.</li><li>Give 1 part of each circle to each of 5 children. Each gets 3 parts.</li></ol><h5>Visual</h5><ol><li>Draw 3 bars. Split each into 5 parts.</li><li>Color 1 part of each bar for 1 child.</li></ol><h5>Teacher words</h5><p>“There are fewer pizzas than children, so each child gets less than 1.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 3}, {&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 5], &quot;shade&quot;: {&quot;5&quot;: 3}}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;den&quot;: 5, &quot;labels&quot;: &quot;ends&quot;, &quot;jumps&quot;: [[0, &quot;1/5&quot;, &quot;+1/5&quot;], [&quot;1/5&quot;, &quot;2/5&quot;, &quot;+1/5&quot;], [&quot;2/5&quot;, &quot;3/5&quot;, &quot;+1/5&quot;]]}]\"></div>",
+"l": "g5-fractions-as-division",
+"q": "youdo-0",
+"write": {
+"answer": "3 ÷ 5 = 3/5.",
+"goal": "We share 3 pizzas by 5 children.",
+"say": [
+"3 pizzas shared by 5 children: 3 ÷ 5.",
+"Cut each pizza into 5 equal parts. Each child gets 1/5 of each pizza.",
+"3 parts of 1/5 is 3/5."
+],
+"steps": [
+"3 pizzas shared by 5 children: 3 ÷ 5.",
+"Cut each pizza into 5 equal parts. Each child gets 1/5 of each pizza.",
+"3 parts of 1/5 is 3/5."
+],
+"why": "5 × 3/5 = 3."
+}
+},
+"0b7d4ce0861e": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Fractions as division</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">6 children share 5 melons equally. How much melon does each child get?</div><div class=\"frame\">5 ÷ 6 = <span class=\"jbox\" data-an=\"5/6\"><span class=\"jd\"><span class=\"kd ans\">5/6</span></span></span> of a melon</div><div class=\"answer\" hidden=\"\">Answer: 5/6</div></section>",
+"card": "<h4>Teaching point</h4><p>5 ÷ 6 is the same as the fraction <span class=\"sfrac\"><span class=\"fn\">5</span><span class=\"fd\">6</span></span>.</p><h4>How to do it</h4><ol><li>5 melons shared by 6 children: 5 ÷ 6.</li><li>Cut each melon into 6 equal parts. Each child gets <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">6</span></span> of each melon.</li><li>5 parts of <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">6</span></span> is <span class=\"sfrac\"><span class=\"fn\">5</span><span class=\"fd\">6</span></span>.</li></ol><h4>ELL access</h4><p>Students say: “5 *shared equally* by 6 / is 5 ÷ 6. | Each child gets [5/6].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Take 5 paper circles. Cut each into 6 equal parts.</li><li>Give 1 part of each circle to each of 6 children. Each gets 5 parts.</li></ol><h5>Visual</h5><ol><li>Draw 5 bars. Split each into 6 parts.</li><li>Color 1 part of each bar for 1 child.</li></ol><h5>Teacher words</h5><p>“There are fewer melons than children, so each child gets less than 1.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 6, &quot;shaded&quot;: 5}, {&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 6], &quot;shade&quot;: {&quot;6&quot;: 5}}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;den&quot;: 6, &quot;labels&quot;: &quot;ends&quot;, &quot;jumps&quot;: [[0, &quot;1/6&quot;, &quot;+1/6&quot;], [&quot;1/6&quot;, &quot;2/6&quot;, &quot;+1/6&quot;], [&quot;2/6&quot;, &quot;3/6&quot;, &quot;+1/6&quot;], [&quot;3/6&quot;, &quot;4/6&quot;, &quot;+1/6&quot;], [&quot;4/6&quot;, &quot;5/6&quot;, &quot;+1/6&quot;]]}]\"></div>",
+"l": "g5-fractions-as-division",
+"q": "youdo-0",
+"write": {
+"answer": "5 ÷ 6 = 5/6.",
+"goal": "We share 5 melons by 6 children.",
+"say": [
+"5 melons shared by 6 children: 5 ÷ 6.",
+"Cut each melon into 6 equal parts. Each child gets 1/6 of each melon.",
+"5 parts of 1/6 is 5/6."
+],
+"steps": [
+"5 melons shared by 6 children: 5 ÷ 6.",
+"Cut each melon into 6 equal parts. Each child gets 1/6 of each melon.",
+"5 parts of 1/6 is 5/6."
+],
+"why": "6 × 5/6 = 5."
+}
+},
+"c3f327f661db": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Divide a whole number by a unit fraction</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">A rope is 4 m long. Each piece is <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">3</span></span> m. How many pieces are there?</div><div class=\"frame\">4 ÷ 1/3 = <span class=\"jbox\" data-an=\"12\"><span class=\"jd\"><span class=\"kd ans\">12</span></span></span> pieces</div><div class=\"answer\" hidden=\"\">Answer: 12</div></section>",
+"card": "<h4>Teaching point</h4><p>Find how many <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">3</span></span>s are in 4. There are 3 in each whole.</p><h4>How to do it</h4><ol><li>1 whole has 3 parts of <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">3</span></span>.</li><li>4 wholes have 4 × 3 parts.</li><li>4 × 3 = 12, so 4 ÷ <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">3</span></span> = 12.</li></ol><h4>ELL access</h4><p>Students say: “[3] pieces in 1. | In 4: / 4 × 3 = [12] pieces.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Take 4 paper strips.</li><li>Cut each strip into 3 equal parts. Count all: 12.</li></ol><h5>Visual</h5><ol><li>Draw a line from 0 to 4.</li><li>Make jumps of <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">3</span></span>. Count the jumps.</li></ol><h5>Teacher words</h5><p>“Each part is small, so there are more than 4.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 4, &quot;den&quot;: 3, &quot;labels&quot;: [0, 1, 2, 3, 4], &quot;jumps&quot;: [[0, &quot;1/3&quot;, &quot;&quot;], [&quot;1/3&quot;, &quot;2/3&quot;, &quot;&quot;], [&quot;2/3&quot;, 1, &quot;&quot;], [1, &quot;1 1/3&quot;, &quot;&quot;], [&quot;1 1/3&quot;, &quot;1 2/3&quot;, &quot;&quot;], [&quot;1 2/3&quot;, 2, &quot;&quot;], [2, &quot;2 1/3&quot;, &quot;&quot;], [&quot;2 1/3&quot;, &quot;2 2/3&quot;, &quot;&quot;], [&quot;2 2/3&quot;, 3, &quot;&quot;], [3, &quot;3 1/3&quot;, &quot;&quot;], [&quot;3 1/3&quot;, &quot;3 2/3&quot;, &quot;&quot;], [&quot;3 2/3&quot;, 4, &quot;&quot;]]}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 1}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 3, &quot;total&quot;: 12}]\"></div>",
+"l": "g5-divide-a-whole-number-by-a-unit-fraction",
+"q": "youdo-0",
+"write": {
+"answer": "4 ÷ 1/3 = 12.",
+"goal": "We find how many 1/3s are in 4.",
+"say": [
+"1 whole has 3 parts of 1/3.",
+"4 wholes have 4 × 3 parts.",
+"4 × 3 = 12, so 4 ÷ 1/3 = 12."
+],
+"steps": [
+"1 whole has 3 parts of 1/3.",
+"4 wholes have 4 × 3 parts.",
+"4 × 3 = 12, so 4 ÷ 1/3 = 12."
+],
+"why": "12 × 1/3 = 4."
+}
+},
+"ed22ec197584": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Divide a whole number by a unit fraction</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">A jug holds 3 liters of juice. Each cup holds <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">5</span></span> liter. How many cups can you fill?</div><div class=\"frame\">3 ÷ 1/5 = <span class=\"jbox\" data-an=\"15\"><span class=\"jd\"><span class=\"kd ans\">15</span></span></span> cups</div><div class=\"answer\" hidden=\"\">Answer: 15</div></section>",
+"card": "<h4>Teaching point</h4><p>Find how many <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">5</span></span>s are in 3. There are 5 in each whole.</p><h4>How to do it</h4><ol><li>1 whole has 5 parts of <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">5</span></span>.</li><li>3 wholes have 3 × 5 parts.</li><li>3 × 5 = 15, so 3 ÷ <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">5</span></span> = 15.</li></ol><h4>ELL access</h4><p>Students say: “[5] cups in 1. | In 3: / 3 × 5 = [15] cups.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Take 3 paper strips.</li><li>Cut each strip into 5 equal parts. Count all: 15.</li></ol><h5>Visual</h5><ol><li>Draw a line from 0 to 3.</li><li>Make jumps of <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">5</span></span>. Count the jumps.</li></ol><h5>Teacher words</h5><p>“Each part is small, so there are more than 3.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 3, &quot;den&quot;: 5, &quot;labels&quot;: [0, 1, 2, 3], &quot;jumps&quot;: [[0, &quot;1/5&quot;, &quot;&quot;], [&quot;1/5&quot;, &quot;2/5&quot;, &quot;&quot;], [&quot;2/5&quot;, &quot;3/5&quot;, &quot;&quot;], [&quot;3/5&quot;, &quot;4/5&quot;, &quot;&quot;], [&quot;4/5&quot;, 1, &quot;&quot;], [1, &quot;1 1/5&quot;, &quot;&quot;], [&quot;1 1/5&quot;, &quot;1 2/5&quot;, &quot;&quot;], [&quot;1 2/5&quot;, &quot;1 3/5&quot;, &quot;&quot;], [&quot;1 3/5&quot;, &quot;1 4/5&quot;, &quot;&quot;], [&quot;1 4/5&quot;, 2, &quot;&quot;], [2, &quot;2 1/5&quot;, &quot;&quot;], [&quot;2 1/5&quot;, &quot;2 2/5&quot;, &quot;&quot;], [&quot;2 2/5&quot;, &quot;2 3/5&quot;, &quot;&quot;], [&quot;2 3/5&quot;, &quot;2 4/5&quot;, &quot;&quot;], [&quot;2 4/5&quot;, 3, &quot;&quot;]]}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 1}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 5, &quot;total&quot;: 15}]\"></div>",
+"l": "g5-divide-a-whole-number-by-a-unit-fraction",
+"q": "youdo-0",
+"write": {
+"answer": "3 ÷ 1/5 = 15.",
+"goal": "We find how many 1/5s are in 3.",
+"say": [
+"1 whole has 5 parts of 1/5.",
+"3 wholes have 3 × 5 parts.",
+"3 × 5 = 15, so 3 ÷ 1/5 = 15."
+],
+"steps": [
+"1 whole has 5 parts of 1/5.",
+"3 wholes have 3 × 5 parts.",
+"3 × 5 = 15, so 3 ÷ 1/5 = 15."
+],
+"why": "15 × 1/5 = 3."
+}
+},
+"129d9a005ce0": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Write and interpret numerical expressions (words to expressions, expressions to words)</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Write an expression: add 8 and 7, then multiply by 3.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 367.0 134.1\" width=\"367.0\" height=\"134.1\"><rect x=\"4\" y=\"4\" width=\"205.4\" height=\"46.8\" rx=\"10.4\" fill=\"#e3edfb\" stroke=\"#1f63c6\" stroke-width=\"2.4\"></rect><text x=\"106.7\" y=\"36.8\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">add 8 and 7</text><text x=\"221.4\" y=\"35.2\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"700\" fill=\"#1f63c6\">1st: in ( )</text><line x1=\"106.7\" y1=\"54.8\" x2=\"106.7\" y2=\"75.3\" stroke=\"#e07b00\" stroke-width=\"3\"></line><polygon points=\"99.7,71.3 106.7,82.3 113.7,71.3\" fill=\"#e07b00\"></polygon><text x=\"118.7\" y=\"74.9\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#e07b00\">then</text><rect x=\"4\" y=\"83.3\" width=\"205.4\" height=\"46.8\" rx=\"10.4\" fill=\"#eeeeee\" stroke=\"#555\" stroke-width=\"2.4\"></rect><text x=\"106.7\" y=\"116.1\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">multiply by 3</text><text x=\"221.4\" y=\"114.5\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"700\" fill=\"#555\">2nd: outside</text></svg></div><div class=\"frame\">Expression:<span class=\"jbox\" data-an=\"3 × (8 + 7)\"><span class=\"jd\"><span class=\"kd ans\">3 × (8 + 7)</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 3 × (8 + 7)</div></section>",
+"card": "<h4>Teaching point</h4><p>Words to expression: 3 × (8 + 7).</p><h4>How to do it</h4><ol><li>1. Add 8 and 7: 8 + 7.</li><li>2. It is first, so put it in ( ): (8 + 7).</li><li>3. Multiply by 3, outside: 3 × (8 + 7).</li></ol><h4>ELL access</h4><p>Students say: “The *first step* goes in ( ). / Then the second step / goes outside. | Add 8 and 7: [(8 + 7)]. / Then multiply by 3: / [3 × (8 + 7)].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a pile of 8 cubes and 7 cubes.</li><li>Make 3 piles the same.</li><li>Write what you did: 3 × (8 + 7).</li></ol><h5>Visual</h5><ol><li>Draw 1 bar for 8 + 7.</li><li>Draw 3 bars the same.</li><li>Write 3 × (8 + 7).</li></ol><h5>Teacher words</h5><p>“What do we do first? Put that part in ( ).”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barchart&quot;, &quot;cats&quot;: [&quot;8 + 7&quot;, &quot;3 × (8 + 7)&quot;], &quot;vals&quot;: [15, 45], &quot;step&quot;: 1, &quot;max&quot;: 45, &quot;work&quot;: {&quot;do&quot;: &quot;bars&quot;, &quot;bars&quot;: [[&quot;8 + 7&quot;, [[8, &quot;b&quot;, 1, &quot;8&quot;], [7, &quot;o&quot;, 1, &quot;7&quot;]]], [&quot;3 × (8 + 7)&quot;, [[8, &quot;b&quot;, 2, &quot;8&quot;], [7, &quot;o&quot;, 2, &quot;7&quot;], [8, &quot;b&quot;, 2, &quot;8&quot;], [7, &quot;o&quot;, 2, &quot;7&quot;], [8, &quot;b&quot;, 2, &quot;8&quot;], [7, &quot;o&quot;, 2, &quot;7&quot;]]]], &quot;max&quot;: 45, &quot;say&quot;: [&quot;Read the words one step at a time.&quot;, &quot;First add 8 and 7: |8 + 7|.&quot;, &quot;Then make 3 of them: ~3 times (8 + 7)~.&quot;, &quot;The expression is [3 × (8 + 7)]. // The bar for 8 + 7 comes 3 times. // *First step* in ( ).&quot;], &quot;eq&quot;: [&quot;Expression:&quot;, &quot;3 × (8 + 7)&quot;], &quot;step&quot;: 15}}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Expression&quot;], &quot;rows&quot;: [&quot;add 8 and 7&quot;, &quot;then multiply by 3&quot;], &quot;data&quot;: [[&quot;(8 + 7)&quot;], [&quot;3 × (8 + 7)&quot;]], &quot;corner&quot;: &quot;Words&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Words&quot;, &quot;Expression&quot;], &quot;rows&quot;: [[&quot;add 8 and 7&quot;, &quot;(8 + 7)@1&quot;], [&quot;then multiply by 3&quot;, &quot;3 × (8 + 7)@2&quot;]], &quot;hl&quot;: [-1, 0, 1, -1], &quot;say&quot;: [&quot;Read the words one step at a time.&quot;, &quot;First add 8 and 7. It goes in ( ): |(8 + 7)|.&quot;, &quot;Then multiply by 3: ~3 × (8 + 7)~.&quot;, &quot;The expression is [3 × (8 + 7)]. // Without ( ), × would come first. // *First step* in ( ).&quot;], &quot;eq&quot;: [&quot;Expression:&quot;, &quot;3 × (8 + 7)&quot;]}}]\"></div>",
+"l": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
+"q": "exit-0",
+"write": {
+"answer": "3 × (8 + 7)",
+"goal": "We find: the expression that matches the words.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put 8 cubes and 7 cubes together in 1 row.",
+{
+"as": "cube",
+"c": 15,
+"cuts": [
+8
+],
+"k": "arr",
+"r": 1
+}
+],
+[
+"Make more rows just like it, until there are 3 rows.",
+{
+"as": "cube",
+"c": 15,
+"cuts": [
+8
+],
+"k": "arr",
+"r": 3
+}
+],
+[
+"Point to your cubes. What did you do first? What did you do next?",
+[
+{
+"as": "cube",
+"c": 15,
+"cuts": [
+8
+],
+"k": "arr",
+"r": 3
+},
+{
+"k": "eq",
+"rows": [
+[
+"?",
+"first"
+],
+[
+"?",
+"next"
+]
+]
+}
+]
+]
+],
+"see": [
+[
+"Read the words. Step 1 is add 8 and 7. Draw it.",
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+8,
+"8",
+"b"
+],
+[
+7,
+"7",
+"o"
+]
+],
+"top": "8 + 7"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+[
+"step 1",
+"add 8 and 7"
+]
+]
+}
+]
+],
+[
+"Step 2 is multiply by 3. Draw 3 bars, all the same.",
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+8,
+"8",
+"b"
+],
+[
+7,
+"7",
+"o"
+]
+],
+"top": "8 + 7"
+},
+{
+"parts": [
+[
+8,
+"8",
+"b"
+],
+[
+7,
+"7",
+"o"
+]
+]
+},
+{
+"parts": [
+[
+8,
+"8",
+"b"
+],
+[
+7,
+"7",
+"o"
+]
+]
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+[
+"step 1",
+"add 8 and 7"
+],
+[
+"step 2",
+"multiply by 3"
+]
+]
+}
+]
+],
+[
+"Which step must come first? That step goes in parentheses. What do you write in them?",
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+8,
+"8",
+"b"
+],
+[
+7,
+"7",
+"o"
+]
+],
+"top": "8 + 7"
+},
+{
+"parts": [
+[
+8,
+"8",
+"b"
+],
+[
+7,
+"7",
+"o"
+]
+]
+},
+{
+"parts": [
+[
+8,
+"8",
+"b"
+],
+[
+7,
+"7",
+"o"
+]
+]
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"( ? )"
+]
+}
+]
+],
+[
+"So write the whole expression. The part in parentheses is first. The × part goes outside.",
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+8,
+"8",
+"b"
+],
+[
+7,
+"7",
+"o"
+]
+],
+"top": "8 + 7"
+},
+{
+"parts": [
+[
+8,
+"8",
+"b"
+],
+[
+7,
+"7",
+"o"
+]
+]
+},
+{
+"parts": [
+[
+8,
+"8",
+"b"
+],
+[
+7,
+"7",
+"o"
+]
+]
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"? × ( ? )"
+]
+}
+]
+]
+],
+"write": [
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+8,
+"8",
+"b"
+],
+[
+7,
+"7",
+"o"
+]
+],
+"top": "8 + 7"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"8 + 7"
+]
+}
+],
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+8,
+"8",
+"b"
+],
+[
+7,
+"7",
+"o"
+]
+],
+"top": "8 + 7"
+},
+{
+"parts": [
+[
+8,
+"8",
+"b"
+],
+[
+7,
+"7",
+"o"
+]
+]
+},
+{
+"parts": [
+[
+8,
+"8",
+"b"
+],
+[
+7,
+"7",
+"o"
+]
+]
+}
+]
+},
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+8,
+"8",
+"b"
+],
+[
+7,
+"7",
+"o"
+]
+],
+"top": "8 + 7"
+},
+{
+"parts": [
+[
+8,
+"8",
+"b"
+],
+[
+7,
+"7",
+"o"
+]
+]
+},
+{
+"parts": [
+[
+8,
+"8",
+"b"
+],
+[
+7,
+"7",
+"o"
+]
+]
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"[(8 + 7)]"
+]
+}
+],
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+8,
+"8",
+"b"
+],
+[
+7,
+"7",
+"o"
+]
+],
+"top": "8 + 7"
+},
+{
+"parts": [
+[
+8,
+"8",
+"b"
+],
+[
+7,
+"7",
+"o"
+]
+]
+},
+{
+"parts": [
+[
+8,
+"8",
+"b"
+],
+[
+7,
+"7",
+"o"
+]
+]
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"[3 × (8 + 7)]"
+]
+}
+]
+]
+},
+"say": [
+"First: 8 + 7.",
+"Put it in ( ).",
+"3 × (8 + 7)."
+],
+"steps": [
+"Step 1 in the words: add 8 and 7. Write 8 + 7.",
+"Step 2 in the words: multiply by 3.",
+"Step 1 must come first. Put it in ( ): (8 + 7).",
+"So the expression is 3 × (8 + 7)."
+],
+"why": "( ) tells us to do 8 + 7 first. Then we multiply the result by 3."
+}
+},
 "3abcbf487740": {
 "ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Write and interpret numerical expressions (words to expressions, expressions to words)</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Write an expression: add 5 and 6, then multiply by 4.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 367.0 134.1\" width=\"367.0\" height=\"134.1\"><rect x=\"4\" y=\"4\" width=\"205.4\" height=\"46.8\" rx=\"10.4\" fill=\"#e3edfb\" stroke=\"#1f63c6\" stroke-width=\"2.4\"></rect><text x=\"106.7\" y=\"36.8\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">add 5 and 6</text><text x=\"221.4\" y=\"35.2\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"700\" fill=\"#1f63c6\">1st: in ( )</text><line x1=\"106.7\" y1=\"54.8\" x2=\"106.7\" y2=\"75.3\" stroke=\"#e07b00\" stroke-width=\"3\"></line><polygon points=\"99.7,71.3 106.7,82.3 113.7,71.3\" fill=\"#e07b00\"></polygon><text x=\"118.7\" y=\"74.9\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#e07b00\">then</text><rect x=\"4\" y=\"83.3\" width=\"205.4\" height=\"46.8\" rx=\"10.4\" fill=\"#eeeeee\" stroke=\"#555\" stroke-width=\"2.4\"></rect><text x=\"106.7\" y=\"116.1\" font-family=\"Andika, sans-serif\" font-size=\"26\" text-anchor=\"middle\">multiply by 4</text><text x=\"221.4\" y=\"114.5\" font-family=\"Andika, sans-serif\" font-size=\"21\" font-weight=\"700\" fill=\"#555\">2nd: outside</text></svg></div><div class=\"frame\">Expression:<span class=\"jbox\" data-an=\"4 × (5 + 6)\"><span class=\"jd\"><span class=\"kd ans\">4 × (5 + 6)</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 4 × (5 + 6)</div></section>",
 "card": "<h4>Teaching point</h4><p>Words to expression: 4 × (5 + 6).</p><h4>How to do it</h4><ol><li>1. Add 5 and 6: 5 + 6.</li><li>2. It is first, so put it in ( ): (5 + 6).</li><li>3. Multiply by 4, outside: 4 × (5 + 6).</li></ol><h4>ELL access</h4><p>Students say: “The *first step* goes in ( ). / Then the second step / goes outside. | Add 5 and 6: [(5 + 6)]. / Then multiply by 4: / [4 × (5 + 6)].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a pile of 5 cubes and 6 cubes.</li><li>Make 4 piles the same.</li><li>Write what you did: 4 × (5 + 6).</li></ol><h5>Visual</h5><ol><li>Draw 1 bar for 5 + 6.</li><li>Draw 4 bars the same.</li><li>Write 4 × (5 + 6).</li></ol><h5>Teacher words</h5><p>“What do we do first? Put that part in ( ).”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barchart&quot;, &quot;cats&quot;: [&quot;5 + 6&quot;, &quot;4 × (5 + 6)&quot;], &quot;vals&quot;: [11, 44], &quot;step&quot;: 1, &quot;max&quot;: 44, &quot;work&quot;: {&quot;do&quot;: &quot;bars&quot;, &quot;bars&quot;: [[&quot;5 + 6&quot;, [[5, &quot;b&quot;, 1, &quot;5&quot;], [6, &quot;o&quot;, 1, &quot;6&quot;]]], [&quot;4 × (5 + 6)&quot;, [[5, &quot;b&quot;, 2, &quot;5&quot;], [6, &quot;o&quot;, 2, &quot;6&quot;], [5, &quot;b&quot;, 2, &quot;5&quot;], [6, &quot;o&quot;, 2, &quot;6&quot;], [5, &quot;b&quot;, 2, &quot;5&quot;], [6, &quot;o&quot;, 2, &quot;6&quot;], [5, &quot;b&quot;, 2, &quot;5&quot;], [6, &quot;o&quot;, 2, &quot;6&quot;]]]], &quot;max&quot;: 44, &quot;say&quot;: [&quot;Read the words one step at a time.&quot;, &quot;First add 5 and 6: |5 + 6|.&quot;, &quot;Then make 4 of them: ~4 times (5 + 6)~.&quot;, &quot;The expression is [4 × (5 + 6)]. // The bar for 5 + 6 comes 4 times. // *First step* in ( ).&quot;], &quot;eq&quot;: [&quot;Expression:&quot;, &quot;4 × (5 + 6)&quot;], &quot;step&quot;: 11}}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Expression&quot;], &quot;rows&quot;: [&quot;add 5 and 6&quot;, &quot;then multiply by 4&quot;], &quot;data&quot;: [[&quot;(5 + 6)&quot;], [&quot;4 × (5 + 6)&quot;]], &quot;corner&quot;: &quot;Words&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Words&quot;, &quot;Expression&quot;], &quot;rows&quot;: [[&quot;add 5 and 6&quot;, &quot;(5 + 6)@1&quot;], [&quot;then multiply by 4&quot;, &quot;4 × (5 + 6)@2&quot;]], &quot;hl&quot;: [-1, 0, 1, -1], &quot;say&quot;: [&quot;Read the words one step at a time.&quot;, &quot;First add 5 and 6. It goes in ( ): |(5 + 6)|.&quot;, &quot;Then multiply by 4: ~4 × (5 + 6)~.&quot;, &quot;The expression is [4 × (5 + 6)]. // Without ( ), × would come first. // *First step* in ( ).&quot;], &quot;eq&quot;: [&quot;Expression:&quot;, &quot;4 × (5 + 6)&quot;]}}]\"></div>",

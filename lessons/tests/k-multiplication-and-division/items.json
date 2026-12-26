@@ -363,21 +363,21 @@
        "review": false,
        "ccss_label": "K.OA.A.1",
        "prompt": "Draw the same again in the box. Complete.",
-       "form_prompt": "Draw the same again in the box. Complete. Double 2 is ___ .",
+       "form_prompt": "Draw the same again in the box. Complete. Double 3 is ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "6",
        "accept": [
-        "4"
+        "6"
        ],
-       "paper_answer": "Double 2 is 4",
-       "answer_full": "Double 2 is 4.",
+       "paper_answer": "6",
+       "answer_full": "6",
        "points": 1,
-       "help": "Say: \"Draw the same again in the box. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw the same again in the box. Complete.\" Point to the picture. Read the answer line: \"Double 2 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw the same again in the box. Complete.\" Point to the picture. Read the answer line: \"Double 3 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the same again in the box. Complete.\" Point to the picture. Read the answer line: \"Double 3 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "Double 2 is ___ .",
+       "answer_line": "Double 3 is ___ .",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-post-3.png",
@@ -389,7 +389,7 @@
         "problem": "You Do 1",
         "helper": "arrow_pair"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       },
       {

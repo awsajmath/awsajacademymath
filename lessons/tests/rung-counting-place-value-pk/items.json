@@ -419,12 +419,13 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "4",
        "accept": [
-        "5"
+        "4",
+        "four"
        ],
-       "paper_answer": "5",
-       "answer_full": "5 (touches each cookie once and says “5 in all”)",
+       "paper_answer": "4",
+       "answer_full": "4 (touches each cookie once and says “4 in all”)",
        "points": 1,
        "help": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -441,7 +442,7 @@
         "problem": "Exit ticket 1",
         "helper": "line_of"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "skill": 1,
        "step": "pk-find-4-and-5"
@@ -583,8 +584,8 @@
        ],
        "review": false,
        "ccss_label": "K.CC.B.5 · K.NBT.A.1",
-       "prompt": "Color 16 cubes. Say: “16 has 10 and ___.”",
-       "form_prompt": "Color 16 cubes. Say: “16 has 10 and ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Color 17 cubes. Say: “17 has 10 and ___.”",
+       "form_prompt": "Color 17 cubes. Say: “17 has 10 and ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -592,11 +593,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "10 cubes and 6 more: “16 has 10 and 6.”",
-       "answer_full": "10 cubes and 6 more: “16 has 10 and 6.”",
+       "paper_answer": "10 cubes and 7 more: “17 has 10 and 7.”",
+       "answer_full": "10 cubes and 7 more: “17 has 10 and 7.”",
        "points": 1,
-       "help": "Say: \"Color 16 cubes. Say: “16 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Color 16 cubes. Say: “16 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Color 17 cubes. Say: “17 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color 17 cubes. Say: “17 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -610,7 +611,7 @@
         "problem": "Exit ticket 1",
         "helper": "side"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "skill": 3,
        "step": "pk-build-numbers-beyond-10-14-20"

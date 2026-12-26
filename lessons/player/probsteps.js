@@ -5214,7 +5214,8 @@
      the walk, with the type's own picture; the See it steps say the same words, so they wait behind "More steps" (the long
      version). Steps that belong together share one card. Make it is one card on the first We Do, else it is behind "More
      steps" too. The engine draws each step as before (show, paintPre, paintKnow); shortLook puts the cards on top. */
-  const SHORT = /^(tell-time|pictogram-tally|bar-model-word-problem|powers-of-10|add-sub-one-place|(add|subtract)-2-digit-exchange|add-sub-2-digit-no-exchange|column-subtract|make-10-to-add|tens-ones|place-value-3-4-digit|compare-multi-digit|times-table-array|money-calculation|count-money|count-sequence|quick-fact|doubles-halves|share-group-divide)$/;
+  // every type since 25 Dec (Tim: "Yes, and do the rest without asking"); a type put here keeps the long version
+  const LONG_TYPES = new Set([]);
   // a step that goes on the card of the next one / of the one before
   const SH_NEXT = [/^Read (it|the (story|problem)) (two|2) times/, /“to” side\.$/, /^10+ times the size means/, /^Each (X|dot|gate|tally|block|square|circle|star|picture) (is|=|means) /, /^Write the hour, then :/, /^\d+ \S+ show \d+ \S+\.$/, /^(Add|Take away|Subtract|Find the difference|Find what is left)[^=]*: \d[\d,]* [+−] \d[\d,]*( [+−] \d[\d,]*)*\.$/, /^Line up the digits/, /^Build \d[\d,]*\.?$/, /^Draw a number line\. Start at/, /^\d+ is \d+ and \d+\.$/, /^Split \d+ into \d+ and \d+\.$/, /^Start at \d+\.$/, /= \?$/];
   const SH_MAX = 6, SH_BARE = /^\d[\d,]*\.?( \d+ (tens?|ones?|hundreds?)\.)?$/, SH_COUNT = /\d[\d,]*\.?$/;
@@ -5227,13 +5228,13 @@
     try { it.el.awsajQ = it.q; } catch (e) { }
     return shortOn(shortType(it));
   }
-  const shortOn = t => SHORT.test(t) || !!window.AWSAJ_STEPS_SHORT && new RegExp(window.AWSAJ_STEPS_SHORT).test(t);   // AWSAJ_STEPS_SHORT: look at a type before it is on the list
+  const shortOn = t => window.AWSAJ_STEPS_SHORT ? new RegExp(window.AWSAJ_STEPS_SHORT).test(t) : !LONG_TYPES.has(t);   // AWSAJ_STEPS_SHORT: look at some types only
   // the written steps in cards: [[0, 1], [2], [3]] (never more than 3 steps or about 30 words on a card)
   function shortGroups(steps, max) {
     const T = steps.map(x => clean(String(x.text || '')).replace(/[\u00a0\u202f]/g, ' ').trim()), G = [], words = L => L.reduce((n, i) => n + T[i].split(/\s+/).length, 0);
     T.forEach((t, i) => {
       const g = G[G.length - 1], last = i === T.length - 1, prev = i ? T[i - 1] : '';
-      const join = g && !last && g.length < 3 && words(g.concat(i)) <= 30 && (SH_NEXT.some(r => r.test(prev)) || SH_PREV.some(r => r.test(t)));
+      const join = g && !last && g.length < (/^Write the new /.test(t) ? 4 : 3) && words(g.concat(i)) <= (/^Write the new /.test(t) ? 36 : 30) && (SH_NEXT.some(r => r.test(prev)) || SH_PREV.some(r => r.test(t)));
       if (join) g.push(i); else G.push([i]);
     });
     // a run of bare counts ("20", "30", "40") is one card
@@ -5304,17 +5305,19 @@
   }
   // the words of a step as the card shows them: short words, then the number sentence large
   const SH_NB = '\u00a0', shTie = t => t.replace(/(\d) ([+−×÷]) (?=[\d?□])/g, '$1' + SH_NB + '$2' + SH_NB).replace(/\b(QR|[a-f]\)) (?=\d)/g, '$1' + SH_NB).replace(/(\d) (?=(dh|mm|cm|m|km|g|kg|ml|L|°C)\b)/g, '$1' + SH_NB).replace(/ (\d[\d,]*\.?)$/, SH_NB + '$1');   // 40 − 3 never breaks over two lines
-  function shortWords(st, texts, last) {
-    texts = shortRun(texts.map(t => String(t || '')));
+  const shDone = t => t.replace(/(^|\s)(\d[\d,]*) ([+−×]) (\d[\d,]*) = \?$/, (m, w, a, o, b) => { const x = +a.replace(/,/g, ''), y = +b.replace(/,/g, ''), z = o === '+' ? x + y : o === '×' ? x * y : x - y; return w + a + ' ' + o + ' ' + b + ' = ' + z.toLocaleString('en-US') + '.'; });
+  function shortWords(st, texts, last, past) {
+    texts = shortRun(texts.map(t => String(t || ''))); if (past) texts = texts.map(shDone);   // an earlier card keeps no open question
     const an = nums(ansCore(st.data.src.answer)), H = (x, l) => { x = shTie(x); const e = x.lastIndexOf('='), f = (y, a) => stackFr(noteHTML(y, st.given, a, l, true)); return e > 0 ? f(x.slice(0, e + 1), []) + f(x.slice(e + 1), an) : f(x, an); }, out = [];   // blue: only what comes after the =
     const isM = x => /\d/.test(x) && (/\d[\d,.\u2044\/]*\s*[+−×÷]\s*[\d?□]/.test(x) || /=/.test(x) || /^[\d,.\s?☐□]+$/.test(x));
-    texts.forEach((t, ti) => String(t || '').replace(/^Read (it|the story|the problem) two times\. Teacher reads, class says it back\./, 'Read $1 two times.').split(/(?<=[.!?])\s+(?=(?:So\b|[A-Z\d][^.]*))/).forEach(x => {
+    texts.forEach((t, ti) => String(t || '').replace(/^Read (it|the story|the problem) two times\. Teacher reads, class says it back\./, 'Read $1 two times.').split(/(?<=(?:^|[^.])[.!?])\s+(?=(?:So\b|[A-Z\d][^.]*))/).forEach(x => {
       x = x.trim(); if (!x) return; const l = last && ti === texts.length - 1;
       const c = /^([^:]{3,}?):\s+(.+)$/.exec(x), math = c && isM(c[2]) ? c[2] : null;
-      if (math && !isM(c[1])) { out.push(`<span class="ps-cw">${H(c[1], l)}:</span> <span class="ps-cm">${H(math.replace(/\.$/, ''), l)}</span>`); return; }
+      if (math && !isM(c[1]) && /^[\d,]+\.?$/.test(math)) { out.push(`<span class="ps-cw">${H(c[1], l)}: <span class="ps-cbn">${H(math.replace(/(^|[^.])\.$/, '$1'), l)}</span></span>`); return; }   // one number stays beside its words
+      if (math && !isM(c[1])) { out.push(`<span class="ps-cw">${H(c[1], l)}:</span> <span class="ps-cm">${H(math.replace(/(^|[^.])\.$/, '$1'), l)}</span>`); return; }
       const two = /^So ([^a-z]*=[^a-z]*) and ([^a-z]*=[^a-z]*)$/.exec(x);   // two number sentences: a line each
-      if (two) { two.slice(1).forEach(y => out.push(`<span class="ps-cm">${H(y.replace(/\.$/, ''), l)}</span>`)); return; }
-      if (/^(So )?[^a-z]*$/.test(x) && isM(x)) { out.push(`<span class="ps-cm">${H(x.replace(/^So /, '').replace(/\.$/, ''), l)}</span>`); return; }
+      if (two) { two.slice(1).forEach(y => out.push(`<span class="ps-cm">${H(y.replace(/(^|[^.])\.$/, '$1'), l)}</span>`)); return; }
+      if (/^(So )?[^a-z]*$/.test(x) && isM(x)) { out.push(`<span class="ps-cm">${H(x.replace(/^So /, '').replace(/(^|[^.])\.$/, '$1'), l)}</span>`); return; }
       out.push(`<span class="${l && /^So\b/.test(x) ? 'ps-cm ps-cso' : 'ps-cw'}">${H(x, l)}</span>`); }));
     return out.join(' ');
   }
@@ -5324,7 +5327,7 @@
     const card = (i, html, x) => `<li class="ps-card${i === at ? ' ps-cnow' : ''}${x || ''}" data-at="${i}"${i === at ? '' : ' role="button" tabindex="0" title="Go back to this step"'}><b class="ps-cn">${i + 1}</b><span class="ps-cb">${html}</span></li>`;
     pre.forEach((x, i) => { if (i <= at) C.push(card(i, `<b class="ps-cmk">Make it</b> <span class="ps-cw">${esc(st.pi === i && st.ask ? st.ask.text : x.text)}</span>`)); });
     st.grp.forEach((G, i) => { if (i > g) return; const now = i === g, K = now ? G.filter(k => k <= st.k) : G;
-      C.push(card(P0 + i, shortWords(st, K.map(k => now && st.ask && k === st.k ? st.ask.text : src[k].text), K[K.length - 1] === M - 1 && !(now && st.ask)), K[K.length - 1] === M - 1 && !(now && st.ask) ? ' ps-clast' : '')); });
+      C.push(card(P0 + i, shortWords(st, K.map(k => now && st.ask && k === st.k ? st.ask.text : src[k].text), K[K.length - 1] === M - 1 && !(now && st.ask), !now), K[K.length - 1] === M - 1 && !(now && st.ask) ? ' ps-clast' : '')); });
     if (st.kn) { const w = box.querySelector('.ps-big .ps-w'), c = w ? w.cloneNode(true) : null; if (c) c.querySelectorAll('.cpa-tag').forEach(e => e.remove()); K0.innerHTML = c ? `<b class="ps-cn">${N}</b><span class="ps-cb">${c.innerHTML}</span>` : ''; }
     K0.hidden = !st.kn; box.classList.toggle('ps-shknow', !!st.kn);   // Know it: a strip under the picture and the cards, so every step stays on screen
     if (at < P0 + st.grp.length - 1) C.push('<li class="ps-cnext" aria-hidden="true"></li>');

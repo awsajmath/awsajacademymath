@@ -834,8 +834,8 @@
      "name": "Version A",
      "paper": "domain-g4-nbt/domain-pre.pdf",
      "key": "domain-g4-nbt/domain-pre-key.pdf",
-     "pages": 3,
-     "minutes": 24,
+     "pages": 4,
+     "minutes": 30,
      "items": [
       {
        "id": "DOMAIN_G4_NBT-domain-pre-1",
@@ -1475,6 +1475,158 @@
          "weeks": "W01-W10"
         }
        ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-pre-13",
+       "n": 13,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
+       "prompt": "Write the number: forty-two thousand, three hundred six.",
+       "form_prompt": "Write the number: forty-two thousand, three hundred six.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "42,306",
+       "accept": [
+        "42,306",
+        "42306"
+       ],
+       "paper_answer": "42,306",
+       "answer_full": "42,306",
+       "points": 1,
+       "help": "Say: \"Write the number: forty-two thousand, three hundred six.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number: forty-two thousand, three hundred six.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Read_and_write_numbers_to_1000000",
+        "title": "Read and write numbers to 1,000,000",
+        "url": "/lessons/g4-read-and-write-numbers-to-1000000/",
+        "week": "W02",
+        "problem": "New question",
+        "helper": "pwl",
+        "slug": "g4-read-and-write-numbers-to-1000000"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-pre-14",
+       "n": 14,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.B.4",
+       "prompt": "Subtract. Use the columns.",
+       "form_prompt": "Subtract. Use the columns. 45,382 − 12,157 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "33,225",
+       "accept": [
+        "33,225",
+        "33225"
+       ],
+       "paper_answer": "33,225",
+       "answer_full": "33,225",
+       "points": 1,
+       "help": "Say: \"Subtract. Use the columns.\" Point to the picture. Read the answer line: \"45,382 − 12,157 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Read the answer line: \"45,382 − 12,157 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "45,382 − 12,157 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nbt/img/DOMAIN_G4_NBT-domain-pre-14.png",
+       "source_lesson": {
+        "id": "G4_Subtract_whole_numbers_more_than_four_digits",
+        "title": "Subtract whole numbers with more than four digits",
+        "url": "/lessons/g4-subtract-whole-numbers-with-more-than-four-digits/",
+        "week": "W06",
+        "problem": "New question",
+        "helper": "S",
+        "slug": "g4-subtract-whole-numbers-with-more-than-four-digits"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-pre-15",
+       "n": 15,
+       "ccss": [
+        "4.NBT.B.5"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.B.5",
+       "prompt": "Find 23 × 14.",
+       "form_prompt": "Find 23 × 14. 23 × 10 = (a) ___ 23 × 4 = (b) ___ 23 × 14 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "230; 92; 322",
+       "accept": [
+        "230; 92; 322",
+        "230, 92, 322"
+       ],
+       "paper_answer": "322",
+       "answer_full": "230; 92; 322",
+       "points": 1,
+       "help": "Say: \"Find 23 × 14.\" Read the answer line: \"23 × 10 = blank 23 × 4 = blank 23 × 14 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 23 × 14.\" Read the answer line: \"23 × 10 = blank 23 × 4 = blank 23 × 14 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "23 × 10 = ___ 23 × 4 = ___ 23 × 14 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Multiply_2digit_by_2digit",
+        "title": "Multiply a 2-digit number by a 2-digit number",
+        "url": "/lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number/",
+        "week": "W08",
+        "problem": "New question",
+        "helper": "",
+        "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
       }
      ],
      "week": "W10"
@@ -1483,8 +1635,8 @@
      "name": "Version B",
      "paper": "domain-g4-nbt/domain-post.pdf",
      "key": "domain-g4-nbt/domain-post-key.pdf",
-     "pages": 3,
-     "minutes": 24,
+     "pages": 4,
+     "minutes": 30,
      "items": [
       {
        "id": "DOMAIN_G4_NBT-domain-post-1",
@@ -2118,6 +2270,158 @@
         "S",
         "P",
         "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-post-13",
+       "n": 13,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
+       "prompt": "Write the number: sixty-one thousand, four hundred five.",
+       "form_prompt": "Write the number: sixty-one thousand, four hundred five.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "61,405",
+       "accept": [
+        "61,405",
+        "61405"
+       ],
+       "paper_answer": "61,405",
+       "answer_full": "61,405",
+       "points": 1,
+       "help": "Say: \"Write the number: sixty-one thousand, four hundred five.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number: sixty-one thousand, four hundred five.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Read_and_write_numbers_to_1000000",
+        "title": "Read and write numbers to 1,000,000",
+        "url": "/lessons/g4-read-and-write-numbers-to-1000000/",
+        "week": "W02",
+        "problem": "New question",
+        "helper": "pwl",
+        "slug": "g4-read-and-write-numbers-to-1000000"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-post-14",
+       "n": 14,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.B.4",
+       "prompt": "Subtract. Use the columns.",
+       "form_prompt": "Subtract. Use the columns. 68,451 − 23,126 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "45,325",
+       "accept": [
+        "45,325",
+        "45325"
+       ],
+       "paper_answer": "45,325",
+       "answer_full": "45,325",
+       "points": 1,
+       "help": "Say: \"Subtract. Use the columns.\" Point to the picture. Read the answer line: \"68,451 − 23,126 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract. Use the columns.\" Point to the picture. Read the answer line: \"68,451 − 23,126 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "68,451 − 23,126 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nbt/img/DOMAIN_G4_NBT-domain-post-14.png",
+       "source_lesson": {
+        "id": "G4_Subtract_whole_numbers_more_than_four_digits",
+        "title": "Subtract whole numbers with more than four digits",
+        "url": "/lessons/g4-subtract-whole-numbers-with-more-than-four-digits/",
+        "week": "W06",
+        "problem": "New question",
+        "helper": "S",
+        "slug": "g4-subtract-whole-numbers-with-more-than-four-digits"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-post-15",
+       "n": 15,
+       "ccss": [
+        "4.NBT.B.5"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.B.5",
+       "prompt": "Find 32 × 13.",
+       "form_prompt": "Find 32 × 13. 32 × 10 = (a) ___ 32 × 3 = (b) ___ 32 × 13 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "320; 96; 416",
+       "accept": [
+        "320; 96; 416",
+        "320, 96, 416"
+       ],
+       "paper_answer": "416",
+       "answer_full": "320; 96; 416",
+       "points": 1,
+       "help": "Say: \"Find 32 × 13.\" Read the answer line: \"32 × 10 = blank 32 × 3 = blank 32 × 13 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 32 × 13.\" Read the answer line: \"32 × 10 = blank 32 × 3 = blank 32 × 13 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "32 × 10 = ___ 32 × 3 = ___ 32 × 13 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Multiply_2digit_by_2digit",
+        "title": "Multiply a 2-digit number by a 2-digit number",
+        "url": "/lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number/",
+        "week": "W08",
+        "problem": "New question",
+        "helper": "",
+        "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S"
        ],
        "blocks": [
         {

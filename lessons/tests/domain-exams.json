@@ -27,11 +27,15 @@
      "pre": "domain-k-cc/explain-pre.pdf",
      "post": "domain-k-cc/explain-post.pdf",
      "pre_key": "domain-k-cc/explain-pre-key.pdf",
-     "post_key": "domain-k-cc/explain-post-key.pdf"
+     "post_key": "domain-k-cc/explain-post-key.pdf",
+     "ask": [
+      "Sam counts 5 cups. Sam moves the cups. Sam says there are 6 cups now. Is Sam right?",
+      "Huda has 4 big balls. Ali has 6 small balls. Huda says: I have more, because my balls are big. Is Huda right?"
+     ]
     }
    },
-   "items": 10,
-   "minutes": 15,
+   "items": 11,
+   "minutes": 16,
    "pages": {
     "pre": 4,
     "post": 4
@@ -86,7 +90,11 @@
      "pre": "domain-k-nbt/explain-pre.pdf",
      "post": "domain-k-nbt/explain-post.pdf",
      "pre_key": "domain-k-nbt/explain-pre-key.pdf",
-     "post_key": "domain-k-nbt/explain-post-key.pdf"
+     "post_key": "domain-k-nbt/explain-post-key.pdf",
+     "ask": [
+      "Omar says 14 is 1 ten and 4 ones. Is Omar right?",
+      "Noor says 17 is 7 tens and 1 one. Is Noor right?"
+     ]
     }
    },
    "items": 8,
@@ -133,7 +141,11 @@
      "pre": "domain-k-md/explain-pre.pdf",
      "post": "domain-k-md/explain-post.pdf",
      "pre_key": "domain-k-md/explain-pre-key.pdf",
-     "post_key": "domain-k-md/explain-post-key.pdf"
+     "post_key": "domain-k-md/explain-post-key.pdf",
+     "ask": [
+      "Ali and Sara put 2 pencils side by side. The ends do not start together. Ali says the pencil that sticks out is longer. Can Ali be sure?",
+      "Sam puts 2 ribbons side by side. Both start at the same line. The red ribbon goes past the blue ribbon. Sam says red is longer. Is Sam right?"
+     ]
     }
    },
    "items": 8,
@@ -184,7 +196,11 @@
      "pre": "domain-k-g/explain-pre.pdf",
      "post": "domain-k-g/explain-post.pdf",
      "pre_key": "domain-k-g/explain-pre-key.pdf",
-     "post_key": "domain-k-g/explain-post-key.pdf"
+     "post_key": "domain-k-g/explain-post-key.pdf",
+     "ask": [
+      "Huda turns a triangle upside down. Huda says it is not a triangle now. Is Huda right?",
+      "Omar has a small square and a big square. Omar says the small one is not a square. Is Omar right?"
+     ]
     }
    },
    "items": 10,
@@ -241,7 +257,11 @@
      "pre": "domain-k-oa/explain-pre.pdf",
      "post": "domain-k-oa/explain-post.pdf",
      "pre_key": "domain-k-oa/explain-pre-key.pdf",
-     "post_key": "domain-k-oa/explain-post-key.pdf"
+     "post_key": "domain-k-oa/explain-post-key.pdf",
+     "ask": [
+      "Ali says there is only 1 way to make 5. Is Ali right?",
+      "Sara says 6 is 3 and 3. Omar says 6 is 4 and 2. Sara says Omar is wrong. Is Sara right?"
+     ]
     }
    },
    "items": 10,
@@ -296,14 +316,18 @@
      "pre": "domain-g1-nbt/explain-pre.pdf",
      "post": "domain-g1-nbt/explain-post.pdf",
      "pre_key": "domain-g1-nbt/explain-pre-key.pdf",
-     "post_key": "domain-g1-nbt/explain-post-key.pdf"
+     "post_key": "domain-g1-nbt/explain-post-key.pdf",
+     "ask": [
+      "Omar says 39 is greater than 42, because 9 is greater than 2. Is Omar right?",
+      "Noor says 51 is greater than 48. Is Noor right?"
+     ]
     }
    },
-   "items": 12,
-   "minutes": 20,
+   "items": 13,
+   "minutes": 22,
    "pages": {
     "pre": 4,
-    "post": 4
+    "post": 5
    },
    "standards_taught": [
     "1.NBT.A.1",
@@ -353,11 +377,15 @@
      "pre": "domain-g1-g/explain-pre.pdf",
      "post": "domain-g1-g/explain-post.pdf",
      "pre_key": "domain-g1-g/explain-pre-key.pdf",
-     "post_key": "domain-g1-g/explain-post-key.pdf"
+     "post_key": "domain-g1-g/explain-post-key.pdf",
+     "ask": [
+      "Sam cuts a pizza into 2 equal parts. Sara cuts the same pizza into 4 equal parts. Sam says a fourth is bigger than a half. Is Sam right?",
+      "Omar draws a blue shape with 3 sides that meet. Omar says it is a triangle because it is blue. Is that a good reason?"
+     ]
     }
    },
-   "items": 8,
-   "minutes": 14,
+   "items": 9,
+   "minutes": 15,
    "pages": {
     "pre": 3,
     "post": 3
@@ -404,13 +432,17 @@
      "pre": "domain-g1-md/explain-pre.pdf",
      "post": "domain-g1-md/explain-post.pdf",
      "pre_key": "domain-g1-md/explain-pre-key.pdf",
-     "post_key": "domain-g1-md/explain-post-key.pdf"
+     "post_key": "domain-g1-md/explain-post-key.pdf",
+     "ask": [
+      "Ali measures a book with cubes. Ali leaves gaps. Ali counts 5 cubes. Is 5 cubes the right length?",
+      "Huda measures a pencil. Huda uses 3 big cubes and 2 small cubes. Huda says it is 5 cubes long. Is this a good way to measure?"
+     ]
     }
    },
-   "items": 9,
-   "minutes": 15,
+   "items": 10,
+   "minutes": 17,
    "pages": {
-    "pre": 4,
+    "pre": 5,
     "post": 4
    },
    "standards_taught": [
@@ -457,14 +489,18 @@
      "pre": "domain-g1-oa/explain-pre.pdf",
      "post": "domain-g1-oa/explain-post.pdf",
      "pre_key": "domain-g1-oa/explain-pre-key.pdf",
-     "post_key": "domain-g1-oa/explain-post-key.pdf"
+     "post_key": "domain-g1-oa/explain-post-key.pdf",
+     "ask": [
+      "Ali says 5 + 3 = 4 + 4 is true. Is Ali right?",
+      "Sara knows 9 + 2 = 11. Sara says 2 + 9 is 11 too. Is Sara right?"
+     ]
     }
    },
-   "items": 12,
-   "minutes": 20,
+   "items": 13,
+   "minutes": 22,
    "pages": {
-    "pre": 4,
-    "post": 4
+    "pre": 5,
+    "post": 5
    },
    "standards_taught": [
     "1.OA.A.1",
@@ -518,14 +554,18 @@
      "pre": "domain-g2-nbt/explain-pre.pdf",
      "post": "domain-g2-nbt/explain-post.pdf",
      "pre_key": "domain-g2-nbt/explain-pre-key.pdf",
-     "post_key": "domain-g2-nbt/explain-post-key.pdf"
+     "post_key": "domain-g2-nbt/explain-post-key.pdf",
+     "ask": [
+      "Omar says 298 is greater than 304, because 9 is greater than 0. Is Omar right?",
+      "Noor finds 47 + 25. Noor says the answer is 612. Is Noor right?"
+     ]
     }
    },
-   "items": 14,
-   "minutes": 25,
+   "items": 17,
+   "minutes": 31,
    "pages": {
-    "pre": 4,
-    "post": 4
+    "pre": 5,
+    "post": 5
    },
    "standards_taught": [
     "2.NBT.A.1",
@@ -581,14 +621,18 @@
      "pre": "domain-g2-md/explain-pre.pdf",
      "post": "domain-g2-md/explain-post.pdf",
      "pre_key": "domain-g2-md/explain-pre-key.pdf",
-     "post_key": "domain-g2-md/explain-post-key.pdf"
+     "post_key": "domain-g2-md/explain-post-key.pdf",
+     "ask": [
+      "Ali measures a desk in inches. Sara measures the same desk in feet. Ali has the bigger number. Ali says the desk is longer now. Is Ali right?",
+      "Omar puts a crayon at 1 on the ruler. It ends at 5. Omar says it is 5 inches long. Is Omar right?"
+     ]
     }
    },
-   "items": 14,
-   "minutes": 25,
+   "items": 16,
+   "minutes": 29,
    "pages": {
-    "pre": 5,
-    "post": 5
+    "pre": 6,
+    "post": 6
    },
    "standards_taught": [
     "2.MD.A.1",
@@ -646,7 +690,11 @@
      "pre": "domain-g2-g/explain-pre.pdf",
      "post": "domain-g2-g/explain-post.pdf",
      "pre_key": "domain-g2-g/explain-pre-key.pdf",
-     "post_key": "domain-g2-g/explain-post-key.pdf"
+     "post_key": "domain-g2-g/explain-post-key.pdf",
+     "ask": [
+      "Sara cuts a square into 4 equal squares. Ali cuts the same square into 4 equal strips. Ali says the strips are not fourths. Is Ali right?",
+      "Omar cuts a rectangle into 3 parts. One part is bigger. Omar says each part is a third. Is Omar right?"
+     ]
     }
    },
    "items": 8,
@@ -697,7 +745,11 @@
      "pre": "domain-g2-oa/explain-pre.pdf",
      "post": "domain-g2-oa/explain-post.pdf",
      "pre_key": "domain-g2-oa/explain-pre-key.pdf",
-     "post_key": "domain-g2-oa/explain-post-key.pdf"
+     "post_key": "domain-g2-oa/explain-post-key.pdf",
+     "ask": [
+      "Ali says 9 is an even number. Is Ali right?",
+      "Sara says 14 is an even number. Is Sara right?"
+     ]
     }
    },
    "items": 8,
@@ -750,7 +802,11 @@
      "pre": "domain-g3-nbt/explain-pre.pdf",
      "post": "domain-g3-nbt/explain-post.pdf",
      "pre_key": "domain-g3-nbt/explain-pre-key.pdf",
-     "post_key": "domain-g3-nbt/explain-post-key.pdf"
+     "post_key": "domain-g3-nbt/explain-post-key.pdf",
+     "ask": [
+      "Omar rounds 348 to the nearest 100. Omar says 400. Is Omar right?",
+      "Noor rounds 462 to the nearest 100. Noor says 500. Is Noor right?"
+     ]
     }
    },
    "items": 8,
@@ -801,14 +857,18 @@
      "pre": "domain-g3-oa/explain-pre.pdf",
      "post": "domain-g3-oa/explain-post.pdf",
      "pre_key": "domain-g3-oa/explain-pre-key.pdf",
-     "post_key": "domain-g3-oa/explain-post-key.pdf"
+     "post_key": "domain-g3-oa/explain-post-key.pdf",
+     "ask": [
+      "Ali says 4 × 6 is the same as 6 × 4. Is Ali right?",
+      "Sara does not know 7 × 6. Sara finds 5 × 6 and 2 × 6. Then Sara adds. Does this work?"
+     ]
     }
    },
-   "items": 16,
-   "minutes": 30,
+   "items": 17,
+   "minutes": 32,
    "pages": {
-    "pre": 5,
-    "post": 5
+    "pre": 6,
+    "post": 6
    },
    "standards_taught": [
     "3.OA.A.1",
@@ -864,14 +924,18 @@
      "pre": "domain-g3-nf/explain-pre.pdf",
      "post": "domain-g3-nf/explain-post.pdf",
      "pre_key": "domain-g3-nf/explain-pre-key.pdf",
-     "post_key": "domain-g3-nf/explain-post-key.pdf"
+     "post_key": "domain-g3-nf/explain-post-key.pdf",
+     "ask": [
+      "Ali says 1/6 is greater than 1/3, because 6 is greater than 3. Is Ali right?",
+      "Sara says 1/2 and 3/6 are the same amount. Is Sara right?"
+     ]
     }
    },
-   "items": 8,
-   "minutes": 15,
+   "items": 9,
+   "minutes": 17,
    "pages": {
-    "pre": 3,
-    "post": 3
+    "pre": 4,
+    "post": 4
    },
    "standards_taught": [
     "3.NF.A.1",
@@ -915,14 +979,18 @@
      "pre": "domain-g3-md/explain-pre.pdf",
      "post": "domain-g3-md/explain-post.pdf",
      "pre_key": "domain-g3-md/explain-pre-key.pdf",
-     "post_key": "domain-g3-md/explain-post-key.pdf"
+     "post_key": "domain-g3-md/explain-post-key.pdf",
+     "ask": [
+      "Omar has 2 rectangles. One is 5 by 1. One is 3 by 3. Both have a perimeter of 12. Omar says they have the same area. Is Omar right?",
+      "Huda has a rectangle 4 by 7. Huda splits it into 4 by 5 and 4 by 2. Huda adds the 2 areas. Does this work?"
+     ]
     }
    },
-   "items": 16,
-   "minutes": 30,
+   "items": 22,
+   "minutes": 42,
    "pages": {
-    "pre": 5,
-    "post": 5
+    "pre": 7,
+    "post": 7
    },
    "standards_taught": [
     "3.MD.A.1",
@@ -976,7 +1044,11 @@
      "pre": "domain-g3-g/explain-pre.pdf",
      "post": "domain-g3-g/explain-post.pdf",
      "pre_key": "domain-g3-g/explain-pre-key.pdf",
-     "post_key": "domain-g3-g/explain-post-key.pdf"
+     "post_key": "domain-g3-g/explain-post-key.pdf",
+     "ask": [
+      "Ali says every square is a rectangle. Is Ali right?",
+      "Sara says every rectangle is a square. Is Sara right?"
+     ]
     }
    },
    "items": 8,
@@ -1025,14 +1097,18 @@
      "pre": "domain-g4-nbt/explain-pre.pdf",
      "post": "domain-g4-nbt/explain-post.pdf",
      "pre_key": "domain-g4-nbt/explain-pre-key.pdf",
-     "post_key": "domain-g4-nbt/explain-post-key.pdf"
+     "post_key": "domain-g4-nbt/explain-post-key.pdf",
+     "ask": [
+      "Noor says the 5 in 5,300 is worth 10 times the 5 in 530. Is Noor right?",
+      "Ali finds 23 × 14. Ali adds 20 × 10 and 3 × 4. Ali says 212. Is Ali right?"
+     ]
     }
    },
-   "items": 12,
-   "minutes": 24,
+   "items": 15,
+   "minutes": 30,
    "pages": {
-    "pre": 3,
-    "post": 3
+    "pre": 4,
+    "post": 4
    },
    "standards_taught": [
     "4.NBT.A.1",
@@ -1082,14 +1158,18 @@
      "pre": "domain-g4-nf/explain-pre.pdf",
      "post": "domain-g4-nf/explain-post.pdf",
      "pre_key": "domain-g4-nf/explain-pre-key.pdf",
-     "post_key": "domain-g4-nf/explain-post-key.pdf"
+     "post_key": "domain-g4-nf/explain-post-key.pdf",
+     "ask": [
+      "Sara says 2/5 + 1/5 = 3/10. Is Sara right?",
+      "Omar says 0.35 is greater than 0.4, because 35 is greater than 4. Is Omar right?"
+     ]
     }
    },
-   "items": 14,
-   "minutes": 28,
+   "items": 17,
+   "minutes": 34,
    "pages": {
-    "pre": 4,
-    "post": 4
+    "pre": 5,
+    "post": 5
    },
    "standards_taught": [
     "4.NF.A.1",
@@ -1141,7 +1221,11 @@
      "pre": "domain-g4-g/explain-pre.pdf",
      "post": "domain-g4-g/explain-post.pdf",
      "pre_key": "domain-g4-g/explain-pre-key.pdf",
-     "post_key": "domain-g4-g/explain-post-key.pdf"
+     "post_key": "domain-g4-g/explain-post-key.pdf",
+     "ask": [
+      "Sara draws 2 lines. They do not touch on the paper. They would meet if they were longer. Sara says they are parallel. Is Sara right?",
+      "Omar draws a line from corner to corner on a 6 by 3 rectangle. Omar says it is a line of symmetry. Is Omar right?"
+     ]
     }
    },
    "items": 9,
@@ -1192,7 +1276,11 @@
      "pre": "domain-g4-md/explain-pre.pdf",
      "post": "domain-g4-md/explain-post.pdf",
      "pre_key": "domain-g4-md/explain-pre-key.pdf",
-     "post_key": "domain-g4-md/explain-post-key.pdf"
+     "post_key": "domain-g4-md/explain-post-key.pdf",
+     "ask": [
+      "Ali draws the same angle 2 times. One has longer lines. Ali says the angle with longer lines is bigger. Is Ali right?",
+      "Noor has a rectangle. The area is 24 square cm. The length is 6 cm. Noor says the width is 4 cm. Is Noor right?"
+     ]
     }
    },
    "items": 14,
@@ -1251,7 +1339,11 @@
      "pre": "domain-g4-oa/explain-pre.pdf",
      "post": "domain-g4-oa/explain-post.pdf",
      "pre_key": "domain-g4-oa/explain-pre-key.pdf",
-     "post_key": "domain-g4-oa/explain-post-key.pdf"
+     "post_key": "domain-g4-oa/explain-post-key.pdf",
+     "ask": [
+      "Ali has 3 stickers. Sara has 4 times as many. Ali says Sara has 7 stickers. Is Ali right?",
+      "Omar says 9 is a prime number, because it is odd. Is Omar right?"
+     ]
     }
    },
    "items": 10,
@@ -1306,14 +1398,18 @@
      "pre": "domain-g5-nbt/explain-pre.pdf",
      "post": "domain-g5-nbt/explain-post.pdf",
      "pre_key": "domain-g5-nbt/explain-pre-key.pdf",
-     "post_key": "domain-g5-nbt/explain-post-key.pdf"
+     "post_key": "domain-g5-nbt/explain-post-key.pdf",
+     "ask": [
+      "Omar says 0.3 × 0.2 = 0.6. Is Omar right?",
+      "Noor says 0.7 is less than 0.65, because 7 is less than 65. Is Noor right?"
+     ]
     }
    },
-   "items": 14,
-   "minutes": 28,
+   "items": 17,
+   "minutes": 34,
    "pages": {
-    "pre": 4,
-    "post": 4
+    "pre": 5,
+    "post": 5
    },
    "standards_taught": [
     "5.NBT.A.1",
@@ -1365,14 +1461,18 @@
      "pre": "domain-g5-nf/explain-pre.pdf",
      "post": "domain-g5-nf/explain-post.pdf",
      "pre_key": "domain-g5-nf/explain-pre-key.pdf",
-     "post_key": "domain-g5-nf/explain-post-key.pdf"
+     "post_key": "domain-g5-nf/explain-post-key.pdf",
+     "ask": [
+      "Ali says 1/2 × 8 is greater than 8, because we multiply. Is Ali right?",
+      "Sara says 1/2 + 1/3 = 2/5. Is Sara right?"
+     ]
     }
    },
-   "items": 14,
-   "minutes": 28,
+   "items": 16,
+   "minutes": 32,
    "pages": {
-    "pre": 5,
-    "post": 5
+    "pre": 6,
+    "post": 6
    },
    "standards_taught": [
     "5.NF.A.1",
@@ -1424,7 +1524,11 @@
      "pre": "domain-g5-md/explain-pre.pdf",
      "post": "domain-g5-md/explain-post.pdf",
      "pre_key": "domain-g5-md/explain-pre-key.pdf",
-     "post_key": "domain-g5-md/explain-post-key.pdf"
+     "post_key": "domain-g5-md/explain-post-key.pdf",
+     "ask": [
+      "Omar has a box 3 by 2 by 4. Omar turns it on its side. Omar says the volume changes. Is Omar right?",
+      "Noor changes 3 m to cm. Noor divides by 100, because a cm is smaller. Is Noor right?"
+     ]
     }
    },
    "items": 10,
@@ -1479,7 +1583,11 @@
      "pre": "domain-g5-g/explain-pre.pdf",
      "post": "domain-g5-g/explain-post.pdf",
      "pre_key": "domain-g5-g/explain-pre-key.pdf",
-     "post_key": "domain-g5-g/explain-post-key.pdf"
+     "post_key": "domain-g5-g/explain-post-key.pdf",
+     "ask": [
+      "Ali says (2, 5) and (5, 2) are the same point. Is Ali right?",
+      "Sara says every square is a rhombus. Is Sara right?"
+     ]
     }
    },
    "items": 8,
@@ -1532,14 +1640,18 @@
      "pre": "domain-g5-oa/explain-pre.pdf",
      "post": "domain-g5-oa/explain-post.pdf",
      "pre_key": "domain-g5-oa/explain-pre-key.pdf",
-     "post_key": "domain-g5-oa/explain-post-key.pdf"
+     "post_key": "domain-g5-oa/explain-post-key.pdf",
+     "ask": [
+      "Ali says 2 × (3 + 4) and 2 × 3 + 4 are equal. Is Ali right?",
+      "Sara starts at 0 and adds 2. Omar starts at 0 and adds 6. Sara says Omar’s number is always 3 times Sara’s number. Is Sara right?"
+     ]
     }
    },
-   "items": 8,
-   "minutes": 16,
+   "items": 9,
+   "minutes": 18,
    "pages": {
-    "pre": 2,
-    "post": 2
+    "pre": 3,
+    "post": 3
    },
    "standards_taught": [
     "5.OA.A.1",

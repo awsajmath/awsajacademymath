@@ -315,8 +315,8 @@
      "name": "Version A",
      "paper": "domain-g3-nf/domain-pre.pdf",
      "key": "domain-g3-nf/domain-pre-key.pdf",
-     "pages": 3,
-     "minutes": 15,
+     "pages": 4,
+     "minutes": 17,
      "items": [
       {
        "id": "DOMAIN_G3_NF-domain-pre-1",
@@ -729,6 +729,57 @@
          "weeks": "W16-W19"
         }
        ]
+      },
+      {
+       "id": "DOMAIN_G3_NF-domain-pre-9",
+       "n": 9,
+       "ccss": [
+        "3.NF.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.2",
+       "prompt": "Draw a dot at 3/4 .",
+       "form_prompt": "Draw a dot at 3/4 . (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "a dot on the third mark after 0",
+       "answer_full": "a dot on the third mark after 0",
+       "points": 1,
+       "help": "Say: \"Draw a dot at 3/4 .\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a dot at 3/4 .\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-nf/img/DOMAIN_G3_NF-domain-pre-9.png",
+       "source_lesson": {
+        "id": "G3_Equivalent_fractions_on_a_number_line",
+        "title": "Equivalent fractions on a number line",
+        "url": "/lessons/g3-equivalent-fractions-on-a-number-line/",
+        "week": "W18",
+        "problem": "New question",
+        "helper": "nc",
+        "slug": "g3-equivalent-fractions-on-a-number-line"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W16-W19"
+        }
+       ]
       }
      ],
      "week": "W19"
@@ -737,8 +788,8 @@
      "name": "Version B",
      "paper": "domain-g3-nf/domain-post.pdf",
      "key": "domain-g3-nf/domain-post-key.pdf",
-     "pages": 3,
-     "minutes": 15,
+     "pages": 4,
+     "minutes": 17,
      "items": [
       {
        "id": "DOMAIN_G3_NF-domain-post-1",
@@ -1144,6 +1195,57 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W16-W19"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_NF-domain-post-9",
+       "n": 9,
+       "ccss": [
+        "3.NF.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.2",
+       "prompt": "Draw a dot at 2/3 .",
+       "form_prompt": "Draw a dot at 2/3 . (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "a dot on the second mark after 0",
+       "answer_full": "a dot on the second mark after 0",
+       "points": 1,
+       "help": "Say: \"Draw a dot at 2/3 .\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a dot at 2/3 .\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-nf/img/DOMAIN_G3_NF-domain-post-9.png",
+       "source_lesson": {
+        "id": "G3_Equivalent_fractions_on_a_number_line",
+        "title": "Equivalent fractions on a number line",
+        "url": "/lessons/g3-equivalent-fractions-on-a-number-line/",
+        "week": "W18",
+        "problem": "New question",
+        "helper": "nc",
+        "slug": "g3-equivalent-fractions-on-a-number-line"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
        "pacings": [
         "S",
         "P",

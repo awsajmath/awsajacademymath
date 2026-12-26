@@ -477,3 +477,40 @@ LESSONS = {
     'g4-add-fractions-within-1': G4,
     'g5-multiply-decimals-by-integers': G5,
 }
+
+
+# ------------------------------------------------------------------ the skill pages (skill.py): new problems for each type
+def skill_more():
+    return {
+        'k-addition-add-together': [
+            [k_add(a, b) for a, b in ((2, 2), (5, 1), (3, 4), (6, 4), (4, 1), (5, 5), (8, 1), (3, 6), (1, 7), (4, 3))],
+            [k_word('{a} brown dogs. {b} black dogs. How many dogs in all?', 3, 3, 'dogs'), k_word('{a} green leaves. {b} yellow leaves. How many leaves in all?', 5, 3, 'leaves'),
+             k_word('{a} big shells. {b} small shells. How many shells in all?', 4, 6, 'shells'), k_word('{a} red blocks. {b} blue blocks. How many blocks in all?', 7, 1, 'blocks'),
+             k_word('{a} dates on a plate. {b} dates in a cup. How many dates in all?', 2, 3, 'dates')]],
+        'g1-add-by-making-10': [
+            [g1_add(a, b) for a, b in ((9, 3), (8, 8), (7, 6), (9, 8), (8, 5), (6, 6), (7, 9), (9, 2))],
+            [g1_same(a, b) for a, b in ((9, 5), (8, 6), (7, 5), (9, 9), (8, 4), (6, 7), (7, 7))],
+            [g1_word('{a} children are on a bus. {b} more children get on. How many children are on the bus now?', 9, 7, 'children'), g1_word('Noor picks {a} flowers. Then Noor picks {b} more. How many flowers does Noor have?', 7, 6, 'flowers'),
+             g1_word('A box has {a} red pens and {b} blue pens. How many pens in all?', 8, 8, 'pens'), g1_word('Saad has {a} shells. Saad finds {b} more shells. How many shells now?', 6, 5, 'shells')]],
+        'g2-add-two-numbers-across-a-10': [
+            [g2_add(a, b) for a, b in ((236, 145), (418, 327), (153, 629), (507, 264), (345, 238), (729, 156), (264, 217), (638, 144))],
+            [g2_right('Omar', 327, 248, 565), g2_right('Huda', 436, 129, 565), g2_right('Saad', 219, 354, 573), g2_right('Noor', 508, 176, 674)],
+            [g2_word('A shop has {a} red balloons and {b} blue balloons. How many balloons in all?', 128, 246, 'balloons'), g2_word('A plane flies {a} km. Then it flies {b} km. How far does it fly in all?', 435, 328, 'km'),
+             g2_word('A bag costs QR {a}. A coat costs QR {b}. How much do they cost in all?', 126, 257, '', 0, 'QR'), g2_word('A garden has {a} tomato plants and {b} bean plants. How many plants in all?', 319, 146, 'plants')]],
+        'g3-multiply-a-2-digit-number-by-a-1-digit-number': [
+            [g3_mul(a, b) for a, b in ((34, 5), (47, 3), (26, 8), (85, 6), (59, 4), (72, 7), (68, 9), (93, 5), (48, 6), (39, 8))],
+            [g3_right('Omar', 46, 4, 164), g3_right('Reem', 57, 3, 171), g3_right('Saad', 83, 6, 488), g3_right('Sara', 29, 7, 203)],
+            [g3_word('A farm has {n} fields. Each field has {e} trees. How many trees in all?', 56, 4, 'trees'), g3_word('Omar runs {e} minutes every day. How many minutes does Omar run in {n} days?', 25, 7, 'minutes'),
+             g3_word('A shirt costs QR {e}. A coach buys {n} shirts. How much does the coach pay?', 47, 8, '', 0, 'QR'), g3_word('A hall has {n} rows. Each row has {e} chairs. How many chairs in all?', 18, 9, 'chairs')]],
+        'g4-add-fractions-within-1': [
+            [g4_add(s, t) for s, t in (('1/2', '1/4'), ('2/3', '1/6'), ('1/4', '5/12'), ('3/10', '3/5'), ('5/12', '1/3'), ('1/2', '5/14'), ('3/8', '1/4'), ('2/7', '5/14'))],
+            [g4_miss('1/2', '7/8'), g4_miss('1/3', '5/6', False), g4_miss('2/3', '11/12'), g4_miss('3/4', '15/16', False), g4_miss('1/5', '7/10'), g4_miss('3/7', '13/14', False)],
+            [g4_word('Reem uses {f} m of ribbon. Then Reem uses {t} m. How much ribbon does Reem use in all?', '1/5', '7/10', 'm'), g4_word('Ali eats {f} of a pizza. Huda eats {t} of it. How much of the pizza do they eat?', '1/4', '3/8', 'of the pizza'),
+             g4_word('A farmer plants {f} of a field with dates. The farmer plants {t} of it with corn. How much of the field is planted?', '2/3', '2/9', 'of the field'), g4_word('Saad runs {f} km. Then Saad runs {t} km. How far does Saad run in all?', '1/2', '5/12', 'km')]],
+        'g5-multiply-decimals-by-integers': [
+            [g5_mul(a, b) for a, b in ((246, 3), (357, 4), (589, 2), (468, 7), (873, 6), (694, 8), (756, 9), (365, 3))],
+            [g5_fact(42, 6, 1), g5_fact(135, 7, 2), g5_fact(306, 4, 1), g5_fact(68, 3, 2), g5_fact(214, 5, 2), g5_fact(75, 9, 1)],
+            [g5_word('A plank is {e} m long. How long are {n} planks end to end?', 235, 2, 4, 'm'), g5_word('A bag of rice has a mass of {e} kg. What is the mass of {n} bags?', 25, 1, 9, 'kg'),
+             g5_word('A sandwich costs QR {e}. Noor buys {n} sandwiches. How much does Noor pay?', 1475, 2, 6, '', 0, 'QR'), g5_word('A tap fills {e} L every minute. How much water does it fill in {n} minutes?', 84, 1, 8, 'L')]]}
+OWN = dict(LESSONS)      # build.py adds the other files to LESSONS
+def lessons(): return OWN
