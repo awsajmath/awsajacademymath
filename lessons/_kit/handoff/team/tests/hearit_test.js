@@ -31,5 +31,17 @@ ok(n > 2000 && !miss.size, `${n} key words on the slides all have their sounds` 
   ok(got.join() === `${D.en.side}.mp3,${D.ar['ضلع']}.mp3`, 'the first tap plays English, the second plays Arabic');
   ok(await p.locator('.hear-b.on').count() <= 1, 'one sound at a time');
   ok(await p.evaluate(() => document.querySelector('section.on').dataset.sec) === 'Learn', 'a tap does not move the slide');
+  // the PDF view: a pair on every key word line of the Learn box, clear of the words, and the box as tall as before
+  for (const s of ['g3-one-step-multiplication-and-division-word-problems', 'k-compare-mass', 'k-recognise-notes-us-dollars-cents']) {
+    await p.goto(`http://localhost:${srv.address().port}/lessons/${s}/index.html?layout=aplus&bar=simple`); await p.waitForFunction(() => window.AwsajHear && window.AwsajPlayer);
+    await p.evaluate(() => AwsajPlayer.setMode('sheet')); await p.waitForSelector('.hear-pg .hear-p', { timeout: 20000, state: 'attached' });
+    const r = await p.evaluate(() => {
+      const y = document.querySelector('.hear-pg'), f = y.parentElement.querySelector('iframe'), d = f.contentDocument, w = d.querySelector('[data-q="learn"] .words'), fr = f.getBoundingClientRect(), k = fr.width / f.offsetWidth;
+      const ps = [...y.querySelectorAll('.hear-p')].map(x => x.getBoundingClientRect()), tw = d.createTreeWalker(w, 4); let hit = 0;
+      for (let n = tw.nextNode(); n; n = tw.nextNode()) { const g = d.createRange(); g.selectNodeContents(n); for (const c of n.data.trim() ? g.getClientRects() : [])
+        if (ps.some(q => fr.left + c.right * k > q.left && fr.left + c.left * k < q.right && fr.top + c.bottom * k > q.top && fr.top + c.top * k < q.bottom)) hit++; }
+      const tall = w.offsetHeight; d.querySelectorAll('.hk').forEach(c => c.classList.remove('hk')); return { lines: w.querySelectorAll('.chip').length, pairs: ps.length, both: y.querySelectorAll('.hear-b').length, hit, more: tall - w.offsetHeight }; });
+    ok(r.pairs === r.lines && r.both === 2 * r.lines && !r.hit && r.more <= 0, `PDF view, ${s}: ${JSON.stringify(r)}`);
+  }
   await b.close(); srv.close(); console.log(bad ? bad + ' failed' : 'all passed'); process.exit(bad ? 1 : 0);
 })();

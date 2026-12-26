@@ -28,7 +28,16 @@
 body.fill .fillin.fillearn.learntop .chip>b:first-child:has(+.hear-b){display:inline-block;margin:0 8px 6px 0;vertical-align:middle}
 .learntop .chip>.hear-b{margin:0 0 6px}
 .learntop .chip>.hear-br{display:block;height:0}
-@media print{.hear-b{display:none!important}}`;
+/* the PDF view (Tim, 26 Dec): an English and an Arabic button on every key word line of the page. They lie over the page and grow with it */
+.hear-pg{position:absolute;inset:0;container-type:inline-size;pointer-events:none;z-index:3}
+.hear-p{position:absolute;display:flex;gap:.7cqw;transform:translateY(-50%)}
+.hear-p>.hear-b{pointer-events:auto;width:auto;height:3.8cqw;padding:0 1cqw 0 3.5cqw;border-width:max(1px,.2cqw);border-radius:.8cqw;background-position:.7cqw center;background-size:2.4cqw;color:#0D47A1;font:700 1.9cqw/1 Lexend,Arial,sans-serif;white-space:nowrap}
+.hear-p>.hear-b.on{color:#1A1614}
+.hear-p>.hear-b::after{content:attr(data-l)}
+.hear-p.hear-s1>.hear-b{padding:0 .6cqw 0 3.1cqw;background-position:.4cqw center}
+.hear-p.hear-s2>.hear-b,.hear-p.hear-s3>.hear-b{padding:0;width:3.8cqw;background-position:center}
+.hear-p.hear-s3{flex-direction:column;gap:.4cqw}
+@media print{.hear-b,.hear-pg{display:none!important}}`;
   document.head.appendChild(css);
   function stop() { if (au) { au.pause(); au = null; } if (onB) onB.classList.remove('on'); onB = null; }
   function play(lang, word, b) {
@@ -61,6 +70,36 @@ body.fill .fillin.fillearn.learntop .chip>b:first-child:has(+.hear-b){display:in
       if (ar && A.has('ar', ar.textContent)) ar.after(button('ar', ar.textContent));
     });
   }
+  // the PDF view: the Learn box of the student sheet. Each line gives up some of its right side, so its words stay clear of the pair;
+  // where the box would get taller the line gives up less, and the buttons get short names (EN, ع) or none
+  function pages() {
+    document.querySelectorAll('.hpage iframe.hframe').forEach(f => {
+      const d = f.contentDocument, pg = f.parentElement, box = d && d.readyState === 'complete' && d.querySelector('[data-q="learn"]'); if (!box || !f.offsetWidth) return;
+      let lay = pg.querySelector(':scope > .hear-pg'); if (lay && lay._d === d) return;
+      if (lay) lay.remove();
+      lay = document.createElement('div'); lay.className = 'hear-pg'; lay._d = d;
+      const W = f.offsetWidth, H = f.offsetHeight, st = d.createElement('style');
+      st.textContent = '@media screen{.chip.hk{box-sizing:border-box;padding-right:var(--hk)!important;font-size:calc(var(--fs) * var(--hf))!important}}'; d.head.append(st);      // the printed page stays as it was
+      const words = box.querySelector('.words'), h = words && words.offsetHeight, rows = [];
+      const TRY = [[198, 1, 0], [116, 1, 1], [80, 1, 2], [44, 1, 3], [44, .92, 3], [44, .85, 3], [44, .78, 3]];      // [px of the 794 px wide page, size of the words, look of the buttons]
+      const set = (c, k) => { c.style.setProperty('--hk', TRY[k][0] + 'px'); c.style.setProperty('--hf', TRY[k][1]); };
+      if (words) words.querySelectorAll('.chip').forEach(c => {
+        const w = c.querySelector(':scope > b'), ar = c.querySelector('.arw [lang="ar"]'), en = w && A.has('en', w.textContent), a = ar && A.has('ar', ar.textContent);
+        if (en || a) { c.style.setProperty('--fs', getComputedStyle(c).fontSize); rows.push([c, 0, en && w, a && ar]); }
+      });
+      rows.forEach(r => r[0].classList.add('hk'));
+      let k = TRY.findIndex((_, i) => { rows.forEach(r => set(r[0], i)); return words.offsetHeight <= h; });      // the same for the whole box, then each line takes the largest that still fits
+      if (k < 0) rows.splice(0).forEach(r => r[0].classList.remove('hk'));
+      rows.forEach(r => { let i = 0; while (i < k && (set(r[0], i), words.offsetHeight > h)) i++; set(r[0], i); r[1] = TRY[i][2]; });
+      rows.forEach(([c, size, w, ar]) => {
+        const r = c.getBoundingClientRect(), p = document.createElement('div'); p.className = 'hear-p hear-s' + size;
+        p.style.right = (W - r.right + 8) / W * 100 + '%'; p.style.top = (r.top + r.height / 2) / H * 100 + '%';
+        [['en', w, ['English', 'EN', '', '']], ['ar', ar, ['العربية', 'ع', '', '']]].forEach(([l, x, n]) => { if (x) { const b = button(l, x.textContent); b.dataset.l = n[size]; p.append(b); } });
+        lay.append(p);
+      });
+      pg.append(lay);
+    });
+  }
   // a tap plays the word and nothing else: the slide does not move on and no problem is picked
   const mine = e => e.target && e.target.closest && e.target.closest('.hear-b');
   ['pointerdown', 'pointerup', 'mousedown', 'mouseup', 'touchstart', 'touchend', 'dblclick'].forEach(t => window.addEventListener(t, e => { if (mine(e)) e.stopPropagation(); }, { capture: true, passive: true }));
@@ -68,11 +107,12 @@ body.fill .fillin.fillearn.learntop .chip>b:first-child:has(+.hear-b){display:in
     if (b === onB) stop(); else play(b.dataset.hear, b.dataset.word, b); }, true);
   window.addEventListener('keydown', e => { if (mine(e) && (e.key === ' ' || e.key === 'Enter')) e.stopPropagation(); }, true);
   A.ready = fetch(DIR + 'audio.json').then(r => (r.ok ? r.json() : D)).then(d => {
-    D = d; slides(); lists();
+    D = d; slides(); lists(); pages();
+    document.addEventListener('load', e => { if (e.target.classList && e.target.classList.contains('hframe')) pages(); }, true);
     // a Learn slide that is already open is laid out again, so its picture keeps clear of the wider lines
     const on = stage.querySelector('section.on[data-sec="Learn"]'), nav = window.AwsajPlayer && window.AwsajPlayer.nav;
     if (on && nav && nav.mode() === 'slides') nav.go(nav.cur());
-    let t = 0; new MutationObserver(m => { if (!t && m.some(x => x.addedNodes.length)) t = setTimeout(() => { t = 0; lists(); }, 120); })
+    let t = 0; new MutationObserver(m => { if (!t && m.some(x => x.addedNodes.length)) t = setTimeout(() => { t = 0; lists(); pages(); }, 120); })
       .observe(document.body, { childList: true, subtree: true });
   }).catch(() => { });
 })();

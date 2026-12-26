@@ -2,7 +2,7 @@
 
 Each key word on a lesson's "Let's learn" slide and in the Support tab has a sound button for English and one for Arabic (Tim, 25 Dec 2026).
 
-- `lessons/player/hearit.js` draws the buttons and plays the sound.
+- `lessons/player/hearit.js` draws the buttons and plays the sound (slide, Support tab, and the Learn box in the PDF view, where the names get shorter in a small word box).
 - `lessons/player/wordcards/audio/*.mp3` are the sounds (24 kHz, one channel, 48 kbps).
 - `lessons/player/wordcards/audio.json` says which file goes with which word. A word that is not in it gets no button.
 
