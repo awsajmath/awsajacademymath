@@ -22,7 +22,9 @@ Read `kit.py` (all the names, with how to call them) and `words/g2_add_subtract.
 7. Repeat good reteaches: write small functions at the top of your file (like `sub_exchange` in kit.py) when several lessons fix the same mistake. But each page must read as if it was written for that question.
 
 8. Multiplication: a × b is a groups (rows) of b: 4 × 3 is 4 groups of 3. When another order is easier, say it: "8 × 6 has the same answer as 6 × 8".
-9. The page never prints a wrong picture with a right word: check counts, clock hands (the short hand moves on between hours), scale marks and shaded parts.
+9. A lesson with 4 wrong answers prints on one page only when the texts are short: `means` about 85 letters, `short` about 38, the check question about 45.
+10. True for every case, not only here: not "4 sides is a square" (a rectangle has 4 too), not "a square is not a rhombus". The new problem must give everything needed to do it, and the same mistake must really happen on it.
+11. The page never prints a wrong picture with a right word: check counts, clock hands (the short hand moves on between hours), scale marks and shaded parts.
 
 ## Words
 US words: math, meters, liters, color, center, zero. "Exchange" (never regroup, borrow, carry). "Assessment", never "test". Qatar: riyals and dirhams unless the slide itself uses dollars. No names of real students. No em dashes or en dashes. Minus is −, times ×, divide ÷. Fractions as 3/4 and 1 3/4 (drawn as real fractions). Grades K and PK: `say` very short, "What do you see?" style; the wrong answer is often something the child says or does.
