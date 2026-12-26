@@ -175,7 +175,10 @@
   }
   // the lessons of a block this group still has to teach. Lessons dated before the group was set up do not count:
   // a new group starts where the calendar is (Tim: the current unit follows the calendar unless changed by hand)
-  function left(g, L) { return sched(L).filter(function (q) { return !g.marks[q.key] && q.date >= g.since; }); }
+  function left(g, L) { return sched(L).filter(function (q) { return !g.marks[q.key] && q.date >= g.since && !added(q); }); }
+  // a lesson added to the pacing after its day had passed (step key ad, lessons/_kit/pacing_priority.py): it never makes a
+  // group late, it waits in "lessons to come back to"
+  function added(q) { var st = q.x.L && q.x.L.st; return !!(st && st.ad && q.date && q.date < st.ad); }
   // The domain assessment's day: the last school day of the block, as Home's Today and the Assessments panel put it
   // (home.js yearAssessments). domain-exams.json's post_week is NOT used: it can lag the pacing calendar (G3 OA says
   // W05-W16 while the calendar teaches OA in W05-W15 and starts NF in W16), which put the test a week late on My Teaching.
@@ -260,7 +263,7 @@
     if (!iv && !g.dom) lists.forEach(function (L) { if (L.z < t && L.z >= g.since && !g.stop[L.id] && !g.keep[L.id] && left(g, L).length) ended = L; });
     var next = !ns && !keep && !ended && cal.a <= t && cal.a > g.since && !g.ok[cal.id] && !(own && cal === C) ? cal : null;
     var seq = [];
-    if (!iv) seq = sched(C).map(function (q) { return { x: q.x, key: q.key, date: q.date, pre: q.date < g.since && !g.marks[q.key] }; });
+    if (!iv) seq = sched(C).map(function (q) { return { x: q.x, key: q.key, date: q.date, pre: (q.date < g.since || added(q)) && !g.marks[q.key] }; });
     else {
       var SL = PP().strandList ? PP().strandList(g.strand, D, g.start || null) : null, all = ns ? AwsajNext.rowsOf(g, ns) : SL ? SL.lessons : [];
       var days = []; C.wks.forEach(function (w) { var d = daysOf(w); days = days.concat(d.length > 4 ? d.slice(0, d.length - 1) : d); });   // the last day of a full week is the review day
@@ -285,8 +288,8 @@
     if (!iv) lists.slice(0, Math.max(0, pi + (old.length ? 0 : 1))).forEach(function (L) { if (L.end && L.end.length && examDay(L) >= g.since && examDay(L) > L.z) old = old.concat(testsOf(groupIn(g, L, D), L, D, [], true, lists[lists.indexOf(L) + 1]).filter(function (x) { return x.kind === "domain" || x.kind === "strand2"; })); });
     var due = old.concat(tests).filter(function (x) { return x.date <= t && x.date >= g.since && !x.state && x.req; });
     var back = [];
-    if (!iv) lists.forEach(function (L) { if ((L !== C || stopped) && L.z < t && L.z >= g.since) sched(L).forEach(function (q) { var m = g.marks[q.key]; if (q.date >= g.since && (!m || m[0] === "s")) back.push({ x: q.x, key: q.key, from: m ? "skipped" : L.name }); }); });
-    if (!stopped) seq.forEach(function (q) { var m = g.marks[q.key]; if (m && m[0] === "s") back.push({ x: q.x, key: q.key, from: "skipped" }); });
+    if (!iv) lists.forEach(function (L) { if ((L !== C || stopped) && L.z < t && L.z >= g.since) sched(L).forEach(function (q) { var m = g.marks[q.key]; if (q.date >= g.since && (!m || m[0] === "s")) back.push({ x: q.x, key: q.key, from: m ? "skipped" : added(q) ? "added" : L.name }); }); });
+    if (!stopped) seq.forEach(function (q) { var m = g.marks[q.key]; if (!m && q.date >= g.since && added(q)) back.push({ x: q.x, key: q.key, from: "added" }); if (m && m[0] === "s") back.push({ x: q.x, key: q.key, from: "skipped" }); });
     var v = { g: g, lists: lists, C: C, cal: cal, keep: going, stopped: stopped, ended: ended, next: next, seq: seq, live: live, done: done, expected: due0, behind: Math.max(0, due0 - done), tests: tests, old: old, due: due, back: back, iv: iv, ns: ns };
     // the step is a test of an earlier domain (Grade 3 Base Ten: its assessment comes long after its lessons)
     if (ns && /retest|domain/.test(ns.kind) && !old.concat(tests).some(function (x) { return x.key === ns.key; })) lists.forEach(function (L) { if (L === C || own) return;
@@ -647,7 +650,7 @@
         h(Week, { v: v, A: A, P: P, wb: wb, moreS: moreS }),
         v.ns && !v.ns.set ? null : h(ToEnd, { v: v, A: A, P: P, allS: allS, D: D }),
         v.back.length ? h("div", { className: "mt-sec" }, h("button", { type: "button", className: "mt-fold", "aria-expanded": backS[0], onClick: function () { backS[1](!backS[0]); } }, h("span", { className: "mt-car" + (backS[0] ? " up" : ""), "aria-hidden": "true" }, "▾"), (backS[0] ? "Hide " : "Show ") + "lessons to come back to (" + v.back.length + ")"),
-          backS[0] ? h("div", { className: "mt-rows", "data-mt-back-rows": 1 }, v.back.map(function (q) { return h(Row, { key: "b" + q.key, q: q, g: g, note: q.from === "skipped" ? "skipped" : "not reached in " + q.from }); })) : null) : null),
+          backS[0] ? h("div", { className: "mt-rows", "data-mt-back-rows": 1 }, v.back.map(function (q) { return h(Row, { key: "b" + q.key, q: q, g: g, note: q.from === "skipped" ? "skipped" : q.from === "added" ? "catch-up: new on this pacing" : "not reached in " + q.from }); })) : null) : null),
       h(Pop, { P: P, v: v, A: A }));
   }
   // audit #42: the one next step (home/nextstep.js), the same card as Home and the strand page. Under it, folded: every

@@ -66169,5 +66169,473 @@
 ],
 "why": "Each interval is 1 tenth. So each number is 0.1 more than the number before it."
 }
+},
+"52fa34370ac7": {
+"l": "g3-understand-the-whole",
+"q": "youdo-4"
+},
+"fb8931befc5e": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Equivalent fractions on a number line</small></div><b class=\"badge pb\">4</b><div class=\"prompt\">★★★ Split each quarter into 2 equal parts. Complete.</div><div class=\"pvis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 540 228\" width=\"540\" height=\"228\"><g transform=\"translate(0,0) scale(1) translate(-0,-0)\"><line x1=\"16\" y1=\"20\" x2=\"524.0\" y2=\"20\" stroke=\"#222\" stroke-width=\"3\"></line><line x1=\"30.0\" y1=\"4\" x2=\"30.0\" y2=\"36\" stroke=\"#222\" stroke-width=\"3\"></line><text x=\"30.0\" y=\"76.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><line x1=\"150.0\" y1=\"9\" x2=\"150.0\" y2=\"31\" stroke=\"#222\" stroke-width=\"2\"></line><line x1=\"270.0\" y1=\"9\" x2=\"270.0\" y2=\"31\" stroke=\"#222\" stroke-width=\"2\"></line><line x1=\"390.0\" y1=\"9\" x2=\"390.0\" y2=\"31\" stroke=\"#222\" stroke-width=\"2\"></line><line x1=\"510.0\" y1=\"4\" x2=\"510.0\" y2=\"36\" stroke=\"#222\" stroke-width=\"3\"></line><text x=\"510.0\" y=\"76.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text></g><g transform=\"translate(153.5,124) scale(1) translate(-0,-0)\"><text x=\"21.16\" y=\"67.0\" font-family=\"Andika, sans-serif\" font-size=\"45\" font-weight=\"700\" text-anchor=\"middle\">4</text><line x1=\"49.019999999999996\" y1=\"50.800000000000004\" x2=\"80.61999999999999\" y2=\"50.800000000000004\" stroke=\"#222\" stroke-width=\"2.5\"></line><text x=\"64.82\" y=\"41.800000000000004\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">3</text><text x=\"64.82\" y=\"86.08000000000001\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"114.22\" y=\"63.4\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">=</text><text x=\"152.28\" y=\"67.0\" font-family=\"Andika, sans-serif\" font-size=\"45\" font-weight=\"700\" text-anchor=\"middle\">4</text><line x1=\"171.44\" y1=\"50.800000000000004\" x2=\"224.64\" y2=\"50.800000000000004\" stroke=\"#222\" stroke-width=\"2.5\"></line><rect x=\"175.54\" y=\"8.0\" width=\"45.0\" height=\"37.800000000000004\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"></rect><text x=\"198.04\" y=\"86.08000000000001\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">8</text></g></svg></div><div class=\"answer\" hidden=\"\">Answer: Each quarter splits into 2 eighths. 4 3/4 = 4 6/8</div></section>",
+"card": "<h4>Teaching point</h4><p>Splitting every quarter (fourth) into 2 equal parts makes eighths. The point does not move: 4 3/4 = 4 6/8.</p><h4>How to do it</h4><ol><li>Split every quarter into 2.</li><li>Count the new parts from 4 to 5: 8.</li><li>Find 4 3/4.</li><li>Count the eighths after 4: 6.</li></ol><h4>ELL access</h4><p>Students say: “I split every quarter / into 2 *eighths*. / The point does not move. | 4 3/4 = [4 6/8].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put a counter on 4 and 3 quarters on your desk number line, 4 to 5.</li><li>Mark the middle of each quarter.</li><li>Count the eighths from 4 to the counter.</li></ol><h5>Visual</h5><ol><li>Point to the line from 4 to 5 on the page.</li><li>Draw a mark in the middle of each quarter.</li><li>Count the eighths to 4 and 3 quarters.</li></ol><h5>Teacher words</h5><p>“1 quarter (fourth) is 2 eighths.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;corner&quot;: &quot;&quot;, &quot;cols&quot;: [&quot;Quarters&quot;, &quot;Eighths&quot;], &quot;rows&quot;: [&quot;after 4&quot;], &quot;data&quot;: [[&quot;3&quot;, &quot;?&quot;]], &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Quarters&quot;, &quot;Eighths&quot;], &quot;rows&quot;: [[&quot;1&quot;, &quot;2@1&quot;], [&quot;2&quot;, &quot;4@1&quot;], [&quot;3&quot;, &quot;6@2&quot;]], &quot;hl&quot;: [0, 1, 2], &quot;say&quot;: [&quot;Split each quarter into 2 equal parts. Each {quarter} is 2 eighths.&quot;, &quot;2 quarters is |4 eighths|.&quot;, &quot;3 quarters is 6 eighths. 4 3/4 = [4 6/8]. // The point does not move. Only its name changes. // 4 and 3 quarters is *4 and 6 eighths*.&quot;], &quot;eq&quot;: [&quot;4 3/4 =&quot;, &quot;4 6/8&quot;]}}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: &quot;1/8&quot;, &quot;from&quot;: 4, &quot;ask&quot;: [6]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 4, &quot;to&quot;: 5, &quot;den&quot;: 8, &quot;labels&quot;: &quot;ends&quot;, &quot;jumps&quot;: [[4, 4.25, &quot;2/8&quot;], [4.25, 4.5, &quot;2/8&quot;], [4.5, 4.75, &quot;2/8&quot;]]}]\"></div>",
+"l": "g3-equivalent-fractions-on-a-number-line",
+"q": "youdo-7",
+"write": {
+"answer": "Each quarter splits into 2 eighths. 4 3/4 = 4 6/8.",
+"goal": "We find: the missing number in 4 3/4 = 4 ?/8.",
+"say": [
+"Each quarter is 2 eighths.",
+"3 quarters is 6 eighths.",
+"4 3/4 = 4 6/8."
+],
+"steps": [
+"Split each quarter into 2 equal parts. || That makes 8 eighths.",
+"Find 4 3/4 on the line.",
+"3 quarters is 3 groups of 2 eighths: 3 × 2 = 6.",
+"So 4 3/4 = 4 6/8."
+],
+"why": "The point does not move. Only its name changes."
+}
+},
+"4595970a2ffb": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Understand the numerators of non-unit fractions</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Complete.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 130\" width=\"300\" height=\"130\"><rect data-cell=\"0\" x=\"10.0\" y=\"10\" width=\"35.0\" height=\"110\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"45.0\" y=\"10\" width=\"35.0\" height=\"110\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"80.0\" y=\"10\" width=\"35.0\" height=\"110\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"115.0\" y=\"10\" width=\"35.0\" height=\"110\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"150.0\" y=\"10\" width=\"35.0\" height=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"185.0\" y=\"10\" width=\"35.0\" height=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"220.0\" y=\"10\" width=\"35.0\" height=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"255.0\" y=\"10\" width=\"35.0\" height=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg></div><div class=\"frame\">4/8 is <span class=\"jbox\" data-an=\"4\"><span class=\"jd\"><span class=\"kd ans\">4</span></span></span> groups of 1/8</div><div class=\"answer\" hidden=\"\">Answer: 4</div></section>",
+"card": "<h4>Teaching point</h4><p>The numerator is the top number. It counts how many equal parts we have.</p><h4>How to do it</h4><ol><li>The whole has 8 equal parts. Each part is 1/8.</li><li>Count the shaded parts: 4.</li><li>4/8 is 4 groups of 1/8.</li></ol><h4>ELL access</h4><p>Students say: “Each part is 1/8. / I count [4] parts. / 4/8 is [4] groups of 1/8.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Fold a paper strip into 8 equal parts.</li><li>Color 4 parts.</li><li>Count the colored parts.</li></ol><h5>Visual</h5><ol><li>Point to one part: 1/8.</li><li>Count the shaded parts by eighths.</li></ol><h5>Teacher words</h5><p>“1/8, 2/8, 3/8. Keep counting. How many eighths?”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 8, &quot;shaded&quot;: 4}, {&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;rectangle&quot;, &quot;parts&quot;: 8, &quot;shade&quot;: 4}, {&quot;k&quot;: &quot;paperfold&quot;, &quot;shape&quot;: &quot;strip&quot;, &quot;parts&quot;: 8, &quot;shade&quot;: 4}]\"></div>",
+"l": "g2-understand-the-numerators-of-non-unit-fractions",
+"q": "exit-1",
+"write": {
+"answer": "4/8 is 4 groups of 1/8.",
+"goal": "We find: how many groups of 1/8 make 4/8.",
+"say": [
+"The whole has 8 equal parts. Each part is 1/8.",
+"Count the shaded parts: 4.",
+"4/8 is 4 groups of 1/8."
+],
+"steps": [
+"The whole has 8 equal parts. Each part is 1/8.",
+"Count the shaded parts: 4.",
+"4/8 is 4 groups of 1/8."
+],
+"why": "The numerator counts the parts. The denominator names the parts."
+}
+},
+"578214b64d52": {
+"l": "g2-understand-the-denominators-of-unit-fractions",
+"q": "exit-0"
+},
+"833cfdf750ec": {
+"l": "g3-correspondence-problems",
+"q": "youdo-3"
+},
+"58a6668e3117": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Understand the numerators of non-unit fractions</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Complete the sentence.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 320 150\" width=\"320\" height=\"150\"><rect data-cell=\"0\" x=\"10.0\" y=\"10\" width=\"50.0\" height=\"130\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"></rect><rect data-cell=\"0\" x=\"60.0\" y=\"10\" width=\"50.0\" height=\"130\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"></rect><rect data-cell=\"0\" x=\"110.0\" y=\"10\" width=\"50.0\" height=\"130\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"></rect><rect data-cell=\"0\" x=\"160.0\" y=\"10\" width=\"50.0\" height=\"130\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"></rect><rect data-cell=\"0\" x=\"210.0\" y=\"10\" width=\"50.0\" height=\"130\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect data-cell=\"0\" x=\"260.0\" y=\"10\" width=\"50.0\" height=\"130\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"4\"><span class=\"jd\"><span class=\"kd ans\">4</span></span></span> out of <span class=\"jbox\" data-an=\"6\"><span class=\"jd\"><span class=\"kd ans\">6</span></span></span> equal parts are shaded.</div><div class=\"answer\" hidden=\"\">Answer: 4 out of 6</div></section>",
+"card": "<h4>Teaching point</h4><p>6 equal parts, 4 shaded: 4 out of 6.</p><h4>How to do it</h4><ol><li>Count all the equal parts.</li><li>Count the shaded parts.</li><li>Write 4 out of 6.</li></ol><h4>ELL access</h4><p>Students say: “I count *all* the equal parts, / then the shaded parts. | [4] out of [6] equal parts / are shaded.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Take a paper strip like the card. Count the equal parts. How many are there?</li><li>There are 6. Color the same parts as the card. How many do you color?</li></ol><h5>Visual</h5><ol><li>Look at the bar. Are the parts equal?</li><li>Yes. Count all the equal parts. How many are there?</li><li>There are 6. Now count the shaded parts.</li><li>How do you write it?</li></ol><h5>Teacher words</h5><p>“There are 6 equal parts, and 4 of them are shaded.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 6, &quot;shaded&quot;: 4}, {&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;rectangle&quot;, &quot;parts&quot;: 6, &quot;shade&quot;: 4}, {&quot;k&quot;: &quot;paperfold&quot;, &quot;shape&quot;: &quot;strip&quot;, &quot;parts&quot;: 6, &quot;shade&quot;: 4}]\"></div>",
+"l": "g3-understand-the-numerators-of-non-unit-fractions",
+"q": "youdo-0",
+"write": {
+"answer": "4 out of 6 equal parts are shaded.",
+"goal": "We find: how many of the equal parts are shaded.",
+"keep": [
+{
+"k": "own",
+"marks": [
+[
+"t",
+35.0,
+75,
+"1",
+"b",
+30
+],
+[
+"t",
+85.0,
+75,
+"2",
+"b",
+30
+],
+[
+"t",
+135.0,
+75,
+"3",
+"b",
+30
+],
+[
+"t",
+185.0,
+75,
+"4",
+"b",
+30
+],
+[
+"t",
+235.0,
+75,
+"5",
+"b",
+30
+],
+[
+"t",
+285.0,
+75,
+"6",
+"b",
+30
+]
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"t",
+35.0,
+75,
+"1",
+"r",
+30
+],
+[
+"t",
+85.0,
+75,
+"2",
+"r",
+30
+],
+[
+"t",
+135.0,
+75,
+"3",
+"r",
+30
+],
+[
+"t",
+185.0,
+75,
+"4",
+"r",
+30
+]
+]
+},
+[
+{
+"h": 180,
+"k": "own"
+},
+{
+"k": "eq",
+"rows": [
+"4 out of 6"
+]
+}
+],
+[
+{
+"h": 180,
+"k": "own",
+"marks": [
+[
+"t",
+35.0,
+75,
+"1",
+"r",
+30
+],
+[
+"t",
+85.0,
+75,
+"2",
+"r",
+30
+],
+[
+"t",
+135.0,
+75,
+"3",
+"r",
+30
+],
+[
+"t",
+185.0,
+75,
+"4",
+"r",
+30
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"4 out of 6"
+]
+}
+]
+],
+"pic": {
+"make": [
+[
+"Take a paper strip like the card. Count the equal parts. How many are there?",
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+]
+]
+}
+]
+}
+],
+[
+"There are 6. Color the same parts as the card. How many do you color?",
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"b"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+]
+]
+}
+]
+}
+]
+],
+"see": [
+[
+"Look at the bar. Are the parts equal?",
+{
+"k": "own"
+}
+],
+[
+"Yes. Count all the equal parts. How many are there?",
+{
+"k": "own",
+"marks": [
+[
+"t",
+35.0,
+75,
+"1",
+"b",
+30
+],
+[
+"t",
+85.0,
+75,
+"2",
+"b",
+30
+],
+[
+"t",
+135.0,
+75,
+"3",
+"b",
+30
+],
+[
+"t",
+185.0,
+75,
+"4",
+"b",
+30
+],
+[
+"t",
+235.0,
+75,
+"5",
+"b",
+30
+],
+[
+"t",
+285.0,
+75,
+"6",
+"b",
+30
+]
+]
+}
+],
+[
+"There are 6. Now count the shaded parts.",
+{
+"k": "own",
+"marks": [
+[
+"t",
+35.0,
+75,
+"1",
+"r",
+30
+],
+[
+"t",
+85.0,
+75,
+"2",
+"r",
+30
+],
+[
+"t",
+135.0,
+75,
+"3",
+"r",
+30
+],
+[
+"t",
+185.0,
+75,
+"4",
+"r",
+30
+]
+]
+}
+],
+[
+"How do you write it?",
+[
+{
+"h": 180,
+"k": "own",
+"marks": [
+[
+"t",
+35.0,
+75,
+"1",
+"r",
+30
+],
+[
+"t",
+85.0,
+75,
+"2",
+"r",
+30
+],
+[
+"t",
+135.0,
+75,
+"3",
+"r",
+30
+],
+[
+"t",
+185.0,
+75,
+"4",
+"r",
+30
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"[?] out of 6"
+]
+}
+]
+]
+]
+},
+"say": [
+"6 equal parts.",
+"4 are shaded.",
+"4 out of 6 are shaded."
+],
+"steps": [
+"Count all the equal parts. || There are 6.",
+"Count the shaded parts. || There are 4.",
+"Write the shaded parts first: 4 out of 6.",
+"So 4 out of 6 equal parts are shaded."
+],
+"why": "There are 6 equal parts, and 4 of them are shaded."
+}
 }
 }
