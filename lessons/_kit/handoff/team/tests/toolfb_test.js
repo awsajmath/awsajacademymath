@@ -11,6 +11,7 @@
 //    waits in localStorage awsaj_feedback_queue
 // --shots DIR saves screenshots (deviceScaleFactor 2) of the Feedback button and the open form, light and dark.
 'use strict';
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const path = require('path'), fs = require('fs');

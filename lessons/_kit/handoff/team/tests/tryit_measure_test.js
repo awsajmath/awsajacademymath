@@ -5,6 +5,7 @@
    ("Right!"), to the last step. In a move the place to touch is on top and big (48 px; 32 px in the ruler's low window on an upright iPad; a clock is touched in 12 slices, from its
    middle to past its rim), and Check does not pass before it is done.
    No page errors, the card is not cut off. S.cm (tk/scale.js, AwsajTry) says which taps finish a move. */
+require('./tools_ready.js');
 const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/playwright'), fs = require('fs');
 const port = process.argv[2] || 8998, only = (process.env.ONLY || '').split(',').filter(Boolean), [w, h] = (process.env.SIZE || '1366x768').split('x').map(Number), SHOT = process.env.SHOT, LIM = +(process.env.LIM || 1e6) * 1000, T0 = Date.now();
 const S = {

@@ -12,6 +12,7 @@
       recolour by bubble and by the 🪄 pen, remembered after a reload, 💬 feedback, dock / float.
    C. New tools (beta) off still opens these (no old tool); mount() in a box; first-time tips; 1160 light / dark screenshots.
    ONLY=A,K,B,C picks parts. Screenshots (jpg) with --shots: lessons/_kit/handoff/team/qa/planned1/. Exit 1 on any failure. */
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const http = require('http'), path = require('path'), fs = require('fs');

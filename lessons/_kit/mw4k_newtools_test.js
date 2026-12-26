@@ -1,6 +1,7 @@
 /* node lessons/_kit/mw4k_newtools_test.js [port] : the 3 tools made for the MW4K sheets (US coins and bills, Grid: slide, flip, turn,
    Pie graph). Without a port: every set-up of every sheet problem is worked out again in a second way and compared.
    With a port (python3 -m http.server <port> in the repo): also opens each tool in a browser, plays Show me to the end and works Try it with real taps. */
+require('./handoff/team/tests/tools_ready.js');
 const fs = require('fs'), path = require('path'), ROOT = path.join(__dirname, '../..'), { T } = require('../sheet/types.js'), pie = require('../player/tk/piegraph.js');
 let n = 0, bad = 0; const fail = (...m) => { bad++; console.log('FAIL', ...m); };
 global.window = { AwsajTK: { util: { esc: x => x }, define() {}, EQ: {} }, AwsajSM: { a: x => x } };

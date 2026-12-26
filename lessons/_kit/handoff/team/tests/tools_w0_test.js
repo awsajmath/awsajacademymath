@@ -12,6 +12,7 @@
       moves with A+, kept on re-open, cleared by ✕), A− / A+, dock / float, keyboard, remembering after a reload,
       💬 feedback payload (mocked /api/feedback), mount(container) for the A+ layout, ⚙ New tools (beta) off = old tools.
    Screenshots (jpg, deviceScaleFactor 1) with --shots: lessons/_kit/handoff/team/qa/tools-w0/. Exit 1 on any failure. */
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const path = require('path'), fs = require('fs');

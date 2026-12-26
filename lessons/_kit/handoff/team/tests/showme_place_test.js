@@ -4,6 +4,7 @@
 // on every step is right; the blue answer is only in the last step and is the problem's answer; Why and Class echo end it;
 // nothing is cut off or scrolls; a step's motion stops at once and leaves the end picture; no page errors.
 'use strict';
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8991), ONLY = process.argv.slice(2).find(a => !/^\d+$/.test(a)) || process.env.ONLY || '';

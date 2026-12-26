@@ -3630,7 +3630,9 @@
     if (it.data) return it.data;
     // the problem types load beside the page (cpa.js): a problem worked out before them would keep plain words in place of its own steps
     for (let t = 0; !window.AwsajCPA && t < 60 && document.querySelector('script[src*="player/cpa.js"]'); t++) await new Promise(ok => setTimeout(ok, 50));
-    if (window.AwsajTypesReady && !window.AwsajCPATypes) await window.AwsajTypesReady;
+    if (window.AwsajTypesReady && !window.AwsajCPATypes) await (window.AwsajTypesLoad ? window.AwsajTypesLoad() : window.AwsajTypesReady);
+    // the Steps of a rounding or estimating problem draw the Rounding tool's own work (tk/rounding.js), which comes with the tools (tk/later.js)
+    if (window.AwsajToolsLoad && !window.AwsajRounding && /\bround(?!ed corner)|\bestimat|\bnearest\b/i.test(document.title + ' ' + document.body.textContent)) await window.AwsajToolsLoad();
     if (it.data) return it.data;
     try { it.el.awsajQ = it.q; } catch (e) { }   // the type gaps-g4-g5 finds the problem's own pictures by it
     const ask = it.ask, from = ask ? ask.el : it.el, tpl = ask ? ask.tpl : it.tpl;   // an assessment question is read as its lesson shows it
@@ -4188,7 +4190,8 @@
     let i = 0; const go = () => { const it = S.list[i++]; if (!it) { window.AwsajSteps.pruned = true; return; }
       if (it.data || it.hidden) return setTimeout(go, 0);
       resolve(it).then(d => { if (!d && S.hidden[it.q]) hideSteps(it); }, () => { }).then(() => setTimeout(go, 30)); };
-    setTimeout(go, 1200);
+    const start = () => setTimeout(go, 1200);   // after the page has loaded, so the problem types (1.7 MB) do not slow it
+    if (document.readyState === 'complete') start(); else window.addEventListener('load', start);
   }
   // while the steps play in place, the layer follows the slide's size
   function sizeOwn() {

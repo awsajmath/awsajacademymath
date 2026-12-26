@@ -13,6 +13,7 @@
    P. The A+ layout (localStorage awsajPlayer:layout = aplus) at 1920 light and 1366 dark: each tool opens at its place, fitted.
    ONLY=A,K,B,C,P picks parts; BV=1366-dark one size of part B; BF=geoboardB,... some tools.
    Screenshots (jpg) with --shots: lessons/_kit/handoff/team/qa/planned_c/. Exit 1 on any failure. */
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const path = require('path'), fs = require('fs');
