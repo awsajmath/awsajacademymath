@@ -26,6 +26,6 @@
   {"n": 24, "say": "Let's order the notes, greatest first.", "ask": "What order do the notes go in?", "look_for": {"right": "50, 5, 1", "mistake": "Writes 1 first: puts the smallest first."}},
   {"n": 25, "say": "Let's check which notes there are.", "ask": "Is there a QR 30 note?", "look_for": {"right": "no (notes are QR 1, 5, 10, 50, 100, 200, 500)", "mistake": "Circles yes: thinks every number has a note."}},
   {"n": 26, "say": "Let's check Lulwa's idea.", "ask": "Is Lulwa right?", "look_for": {"right": "False. 5 and 5 make 10. They are the same.", "mistake": "Circles True: counts notes, not riyals."}},
-  {"n": 27, "say": "Count your notes. Stop before 5.", "ask": "How many QR 1 notes make QR 5?", "look_for": {"right": "I drew 3 QR 1 notes. 1, 2, 3 or 4 notes are right.", "mistake": "Draws 5 notes. That is the same as QR 5."}},
-  {"n": 28, "say": "Let's order the notes.", "ask": "What order do the notes go in?", "look_for": {"right": "1, 10, 50", "mistake": "Writes 50 first: puts the greatest first."}}
+  {"n": 27, "say": "Let's order the notes.", "ask": "What order do the notes go in?", "look_for": {"right": "1, 10, 50", "mistake": "Writes 50 first: puts the greatest first."}},
+  {"n": 28, "say": "Count your notes. Stop before 5.", "ask": "How many QR 1 notes make QR 5?", "look_for": {"right": "I drew 3 QR 1 notes. 1, 2, 3 or 4 notes are right.", "mistake": "Draws 5 notes. That is the same as QR 5."}}
  ]}

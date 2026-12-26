@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "C is between A and B.",
-   "ask": "Which numbers are between 16 and 20?",
-   "look_for": {
-    "right": "A = 16 m · B = 20 m · C = 17, 18 or 19 m. There are 3 answers. 16 and 20 do not work.",
-    "mistake": "Writes 16 or 20. Then C is the same as A or B."
-   }
-  },
-  {
-   "n": 26,
    "say": "Start with the shortest.",
    "ask": "Which is the shortest, 6, 9 or 4 cm?",
    "look_for": {
     "right": "4 cm, 6 cm, 9 cm",
     "mistake": "Starts with 6 cm, the first one."
+   }
+  },
+  {
+   "n": 26,
+   "say": "C is between A and B.",
+   "ask": "Which numbers are between 16 and 20?",
+   "look_for": {
+    "right": "A = 16 m · B = 20 m · C = 17, 18 or 19 m. There are 3 answers. 16 and 20 do not work.",
+    "mistake": "Writes 16 or 20. Then C is the same as A or B."
    }
   }
  ]

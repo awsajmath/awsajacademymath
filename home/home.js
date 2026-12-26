@@ -1636,7 +1636,7 @@
   }
   // the footer: the old "Across the whole curriculum" tiles live on here as links, with About this site
   function Foot(props) {
-    var P = [["howto", "How we teach"], ["ccss", "Common Core coverage"], ["fluency", "Fluency Up!"], ["boost", "Power Up!"], ["assess", "Assessments"], ["track", "My Teaching"]];
+    var P = [["howto", "How we teach"], ["extra", "Extra files"], ["assess", "Assessments"], ["track", "My Teaching"]];
     return h("footer", { className: "hm2-foot", "data-hm2-foot": 1 },
       h("span", { className: "hm2-fa" }, h("i", null, "E"), h("span", { className: "mono" }, "Elementary Math \u00b7 Doha \u00b7 SPED / ELL \u00b7 2026-2027")),
       h("nav", { "aria-label": "Across the whole curriculum" }, P.map(function (x) { return h("button", { key: x[0], type: "button", "data-hm2-page": x[0], onClick: function () { props.onGo({ p: x[0] }); window.scrollTo(0, 0); } }, x[1]); }),

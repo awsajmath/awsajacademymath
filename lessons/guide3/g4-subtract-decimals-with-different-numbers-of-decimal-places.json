@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Write 4.5 as 4.50. Then subtract.",
-   "ask": "How much is left if you cut 1.5 m?",
-   "look_for": {
-    "right": "4.5 − 1.85 = 2.65 · 4.5 − 2.32 = 2.18. The piece is between 1.5 m and 2.5 m.",
-    "mistake": "Lines up the last digits, not the decimal points."
-   }
-  },
-  {
-   "n": 26,
    "say": "Write 9.5 as 9.50 and exchange.",
    "ask": "What is 9.5 − 3.82?",
    "look_for": {
     "right": "5.68",
     "mistake": "Writes 6.32: takes the top digit from the bottom."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Write 4.5 as 4.50. Then subtract.",
+   "ask": "How much is left if you cut 1.5 m?",
+   "look_for": {
+    "right": "4.5 − 1.85 = 2.65 · 4.5 − 2.32 = 2.18. The piece is between 1.5 m and 2.5 m.",
+    "mistake": "Lines up the last digits, not the decimal points."
    }
   }
  ]

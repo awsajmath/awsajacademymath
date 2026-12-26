@@ -174,20 +174,20 @@
   },
   {
    "n": 20,
-   "say": "Pick a small ones digit. Take away a bigger number.",
-   "ask": "Do you have enough ones?",
-   "look_for": {
-    "right": "42 − 7 = 35 · 74 − 8 = 66. Check: you do not have enough ones to take away.",
-    "mistake": "Uses 48 − 2. There are enough ones, so no exchange."
-   }
-  },
-  {
-   "n": 21,
    "say": "Choose a way and say why.",
    "ask": "What is 46 − 6?",
    "look_for": {
     "right": "46 − 9 = 37 (46 − 6 = 40, 40 − 3 = 37)",
     "mistake": "Writes 43, taking 6 from 9."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Pick a small ones digit. Take away a bigger number.",
+   "ask": "Do you have enough ones?",
+   "look_for": {
+    "right": "42 − 7 = 35 · 74 − 8 = 66. Check: you do not have enough ones to take away.",
+    "mistake": "Uses 48 − 2. There are enough ones, so no exchange."
    }
   }
  ]
