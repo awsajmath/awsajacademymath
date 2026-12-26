@@ -29,3 +29,14 @@ Two buttons on a word problem, English and Arabic (Tim, 26 Dec 2026). English is
 - Words to avoid (the check found children could read them wrong): "لدى علي 4 أقلام أكثر من سارة" (looks like Ali has 4), write "لدى علي أكثر من سارة بـ 4 أقلام"; "تسع" for "holds" (looks like nine), write "تتسع لـ"; "كم ... أكثر", write "بكم ... يزيد".
 - `problems.py` makes the sounds and the lessons' files. Then `publish.py --write` and `problems_test.js`.
 - No Arabic reader checks it (Tim). So: keep the Arabic simple, then have it translated back to English by someone who has not seen the English, and compare every number and the question.
+
+## Every line of the key word box
+
+What each key word means, the Rule and the Say it line have an English and an Arabic button too, on the Let's learn slide and in the PDF view.
+English is the computer's own voice (no voice on the computer: no button). Arabic is a saved recording, and its words show in a bar with an X.
+
+- `lines_ar.json`: every English line with its Arabic, as shown and as said. A line whose English changes loses its Arabic until it is written again.
+- A new or changed line: `python3 lessons/_kit/hearit/arabic_lines.py "English" "Arabic"`, then `lines.py --voice DIR --ear DIR2` (the model folders above;
+  about 12 s a sentence on one core; it goes on from its cache), then `publish.py --write`. `lines.py --check` names the lines with no Arabic or no sound.
+- The site's files are `lessons/player/lines/`: about 10 lessons share one pack (.json and .bin), because one file a lesson would be too many for the site.
+- Test: `node lessons/_kit/handoff/team/tests/lines_test.js PORT 1/3` (all lessons in 3 parts), or a list of lessons.

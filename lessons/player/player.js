@@ -1078,7 +1078,9 @@
     sec.dataset.fillcol = col ? Math.round(col) : '';
     Object.assign(area.style, { top: top + 'px', left: side + 'px', right: side + 'px' });
     const talk = sec.querySelector(':scope > .talkf');      // Talk first (We Do 1): the problem fills the room over the two answers
-    if (talk) area.style.bottom = Math.ceil(900 - slideRect(talk).y + 16) + 'px';
+    // important: stems.css sets the area's bottom for the "I can" line with !important, which let the Talk first box cover the
+    // picture on teachers' screens (Tim, 26 Dec; test browsers have the line off, open a lesson with ?stems=auto to see it)
+    if (talk) area.style.setProperty('bottom', Math.ceil(900 - slideRect(talk).y + 16) + 'px', 'important');
     const inn = area.querySelector(':scope > .fillin');
     const onlyPrompt = !talk && inn.querySelector(':scope > .prompt') && !inn.querySelector(':scope > :not(.prompt)');
     sec.classList.toggle('filllist', !!inn.querySelector(':scope > .ylist'));
