@@ -31,6 +31,7 @@
   "answer": "7 × 9 = 63."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 9. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 6,749 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 4.",

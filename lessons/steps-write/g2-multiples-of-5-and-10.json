@@ -1,5 +1,6 @@
 {
  "ido-1": {
+  "asks": {"n": 5, "3": "Start at 50 and jump +10. Which numbers do you land on?"},
   "goal": "We find: the missing numbers on the 5s track and the 10s track.",
   "steps": [
    "5s track: start at 40. Jump +5 each time.",
@@ -51,6 +52,7 @@
   "answer": "The missing numbers are 30, 50, 60 and 80."
  },
  "warm-1": {
+  "asks": {"n": 5, "3": "When do we stop counting the vertices?"},
   "goal": "We find: how many vertices the shape has.",
   "steps": [
    "A vertex is where 2 sides meet.",
@@ -100,6 +102,7 @@
   "answer": "Half of 8 = 4."
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "Start at 10. How do we count on with the other coins?"},
   "goal": "We find: how much money in all.",
   "steps": [
    "Start with the biggest coin: 10 dh.",
@@ -115,6 +118,7 @@
   "answer": "The total is 60 dirhams."
  },
  "youdo-5": {
+  "asks": {"n": 3, "1": "Start at 10. How do we count on with the other coins?"},
   "goal": "We find: how much money in all.",
   "steps": [
    "Start with the biggest coin: 10 dh.",
@@ -130,6 +134,7 @@
   "answer": "The total is 40 dirhams."
  },
  "exit-1": {
+  "asks": {"n": 6, "2": "Is 52 in the 5s count? How do you know?"},
   "goal": "We decide: which of 45, 52, 70, 63 are multiples of 5?",
   "steps": [
    "Count in 5s: 5, 10, 15 ... 45, 50, 55 ... 70.",
@@ -1570,6 +1575,7 @@
   "answer": "The missing number is 80."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Where is the ones digit in a number?"},
   "goal": "We find: the ones digit in 45.",
   "steps": [
    "45 is 4 tens and 5 ones.",
@@ -1584,6 +1590,7 @@
   "answer": "The ones digit in 45 is 5."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Is a desk taller or shorter than 1 meter stick?"},
   "goal": "We decide: 70 cm or 70 m?",
   "steps": [
    "1 m is as long as a meter stick. 70 m is taller than a big building.",
@@ -1598,6 +1605,7 @@
   "answer": "The unit is cm: a desk is 70 cm tall."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Are 5, 15 and 25 in the 10s count too?"},
   "goal": "We decide: true or false for each sentence.",
   "steps": [
    "10 = 5 + 5. Every ten is 2 fives.",
@@ -1736,6 +1744,7 @@
   ]
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "Count in 5s. What pattern do you see in the ones place?"},
   "goal": "We find: the ones digits of multiples of 10 and 5.",
   "steps": [
    "10, 20, 30, 40: each number ends in 0.",
@@ -1848,6 +1857,7 @@
   ]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "What ones digit will the other part have?"},
   "boxes": ["5", "60", "15", "50"],
   "goal": "We find: two pairs that add to 65.",
   "steps": [
@@ -2471,6 +2481,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 5, "4": "What is the same in the ones place of the circled numbers?"},
   "goal": "We find: the multiples of 5 and the multiples of 10 to 50.",
   "steps": [
    "Shade the 5s: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50.",
@@ -3957,6 +3968,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "Which circled numbers end in 0?"},
   "boxes": ["40", "90"],
   "goal": "We decide: which numbers are multiples of 5, and which are also multiples of 10?",
   "steps": [
@@ -5111,6 +5123,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Which ones digits can a number in the “neither” box not have?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "5s, not 10s: the ones digit is 5. Pick 65.",
@@ -5128,6 +5141,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["5s, not 10s: 65 5s and 10s: ? neither: ?"]}]], "write": [{"k": "eq", "rows": ["5s, not 10s: 65 5s and 10s: ? neither: ?"]}, {"k": "eq", "rows": ["5s, not 10s: 65 5s and 10s: 80 neither: ?"]}, {"k": "eq", "rows": ["5s, not 10s: 65 5s and 10s: 80 neither: 72"]}, {"k": "eq", "rows": ["5s, not 10s: 65 5s and 10s: 80 neither: 72"]}]}
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "90 ends in 0. Which counts is it in: 5s, 10s or both?"},
   "goal": "We decide: is 90 a multiple of 5? Is it a multiple of 10?",
   "steps": [
    "Look at the ones digit of 90. It is 0.",
@@ -5456,6 +5470,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Is 35 in the 5s count, the 10s count or both?"},
   "goal": "We decide: true or false for each sentence.",
   "steps": [
    "10 = 5 + 5. Every ten is 2 fives.",
@@ -6138,6 +6153,7 @@
   }
  },
  "youdo-9": {
+  "asks": {"n": 3, "1": "Start at 10. How do we count on with the other coins?"},
   "goal": "We find: how much money in all.",
   "steps": [
    "Start with the biggest coin: 10 dh.",

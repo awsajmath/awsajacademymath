@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 3, "1": "Are all 3 parts the same size?"},
   "goal": "We decide: does this show 1 third? Then we write the fraction.",
   "steps": [
    "Count the parts: 3.",
@@ -20,6 +21,7 @@
   "keep": [{"k": "own", "marks": [["t", 59, 49, "1", "k", 25], ["t", 169, 49, "2", "k", 25], ["t", 279, 49, "3", "k", 25]]}, [{"k": "own"}, {"k": "gk", "p": [["t", "3 parts, all the same size", "m", 26]]}], [{"k": "own"}, {"k": "gk", "p": [["eq", "{b:1/3}", 60]]}, {"k": "gk", "p": [["opt", [["Yes", "now"], "No"], {"per": 4}]]}]]
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "Are part 1 and part 3 the same size?"},
   "goal": "We decide: does this show a third?",
   "steps": [
    "Count the parts: 3.",
@@ -37,6 +39,7 @@
   "answer": "No, it does not show a third, because the parts are not equal."
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "What is the name for 1 of 3 equal parts?"},
   "goal": "We find: the fraction that is shaded.",
   "steps": [
    "The parts are the same size.",
@@ -70,6 +73,7 @@
   "fill": ["3"]
  },
  "ido-1": {
+  "asks": {"n": 5, "3": "Is part 1 the same size as part 2?"},
   "goal": "We decide: does this show a third?",
   "steps": [
    "Count the parts: 3.",
@@ -88,6 +92,7 @@
   "answer": "No, it does not show a third, because the 3 parts are not equal."
  },
  "pre-0": {
+  "asks": {"n": 5, "3": "Are part 1 and part 2 the same size?"},
   "goal": "We decide: are the parts equal?",
   "steps": [
    "Look at each part.",
@@ -103,6 +108,7 @@
   "answer": "No, the parts are not equal."
  },
  "pre-1": {
+  "asks": {"n": 4, "1": "Are the 2 parts the same size?"},
   "goal": "We decide: is 1 half shaded?",
   "steps": [
    "Count the parts: 2.",
@@ -120,6 +126,7 @@
   "answer": "Yes, 1 half is shaded."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "How many parts do you count?"},
   "goal": "We find: how many equal parts.",
   "steps": [
    "Touch each part of the bar.",
@@ -134,6 +141,7 @@
   "answer": "There are 3 equal parts."
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "How many of the 3 parts make a third?"},
   "goal": "We find: 1 third of the square, and color it.",
   "steps": [
    "Count the equal parts of the square: 3.",
@@ -169,6 +177,7 @@
   "answer": "No, it shows 1 fourth (quarter), not a third."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "How many equal parts are halves? How many are fourths?"},
   "goal": "We decide: is the shape split into halves, thirds or fourths?",
   "steps": [
    "The parts are the same size.",
@@ -199,6 +208,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "What do we call 1 of 3 equal parts?"},
   "goal": "We find: how much is shaded.",
   "steps": [
    "Count the equal parts: 3.",
@@ -217,6 +227,7 @@
   "answer": "B, one third, is shaded."
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "There are 3 equal parts. How many do we color?"},
   "goal": "We find: 1 third of the circle, and color it.",
   "steps": [
    "Count the equal parts of the circle: 3.",
@@ -233,6 +244,7 @@
   "answer": "Color any 1 of the 3 parts of the circle."
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "Are the 3 parts the same size?"},
   "goal": "We decide: is 1 third shaded?",
   "steps": [
    "Count the parts: 3.",
@@ -250,6 +262,7 @@
   "answer": "Yes, 1 third is shaded."
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "What do we call 1 of 2 equal parts?"},
   "goal": "We find: how much is shaded.",
   "steps": [
    "Count the equal parts. There are 2.",
@@ -282,6 +295,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 5, "1": "Look at B. Are the parts equal?"},
   "goal": "We find: all the shapes with 1 third shaded.",
   "steps": [
    "A: 3 equal parts, 1 shaded. Circle A.",
@@ -299,6 +313,7 @@
   "answer": "Circle A and C."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How many equal parts are halves? How many are thirds?"},
   "goal": "We decide: is the shape split into halves, thirds or fourths?",
   "steps": [
    "The parts are the same size.",
@@ -329,6 +344,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "How many equal parts do 2 lines make?"},
   "goal": "We find: 3 equal parts with 2 lines, then color 1 third.",
   "steps": [
    "Draw 2 lines down the shape.",
@@ -347,6 +363,7 @@
   "answer": "Draw 2 lines down to make 3 equal parts, then color 1 part."
  },
  "youdo-6": {
+  "asks": {"n": 6, "1": "How many pieces like this make the whole?"},
   "goal": "We find: the whole shape, when this piece is 1 third.",
   "steps": [
    "1 third is 1 of 3 equal parts.",
@@ -365,6 +382,7 @@
   "answer": "The whole is 3 of these pieces side by side: a rectangle in 3 equal parts."
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Do more equal parts make bigger or smaller parts?"},
   "goal": "We decide: is Amna right that 1 third is bigger than 1 half?",
   "steps": [
    "The 2 bars are the same size.",
@@ -432,6 +450,7 @@
   "answer": "70 − 30 = 40."
  },
  "warm-1": {
+  "asks": {"n": 8, "7": "What do 4 tens and 7 ones make?"},
   "goal": "We find: 4 tens and 7 ones = ?",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40.",
@@ -462,6 +481,7 @@
   "answer": "The missing number is 40."
  },
  "youdo-8": {
+  "asks": {"n": 4, "3": "1 of 3 equal parts is shaded. What is its name?"},
   "goal": "We find: how much is shaded.",
   "steps": [
    "Count the equal parts: 3.",
@@ -480,6 +500,7 @@
   "pic": {"fp": "1tj49l1", "first": true, "make": [["Cut a paper circle into 3 equal parts.", {"k": "own", "h": 290, "marks": [["path", "M70,70 L70,4 M70,70 L127.2,103 M70,70 L12.8,103", "r"]]}], ["Lay the parts on each other. Are they the same size?", {"k": "own", "h": 290}], ["How many parts are blue?", [{"k": "own", "h": 230}, {"k": "eq", "rows": ["? of 3 parts"]}]]], "see": [["Look at the circle. Count the equal parts.", {"k": "own", "h": 290}], ["There are 3 equal parts.", {"k": "own", "h": 290, "marks": [["t", 98, 52, "1", "n", 42], ["t", 70, 104, "2", "n", 42], ["t", 42, 52, "3", "n", 42]]}], ["Now count the blue parts.", {"k": "own", "h": 290, "marks": [["path", "M70,70 L127.2,103 A66,66 0 0 1 12.8,103 Z", "y"]]}], ["1 of the 3 equal parts is blue.", {"k": "own", "h": 290, "marks": [["path", "M70,70 L127.2,103 A66,66 0 0 1 12.8,103 Z", "y"], ["t", 70, 104, "1", "n", 42]]}], ["So read A, B and C. Circle the words for 1 of 3 equal parts.", {"k": "own", "h": 290, "marks": [["path", "M70,70 L127.2,103 A66,66 0 0 1 12.8,103 Z", "y"], ["t", 70, 104, "1", "n", 42]]}]], "write": [[{"k": "own", "h": 230, "marks": [["t", 98, 52, "1", "n", 42], ["t", 70, 104, "2", "n", 42], ["t", 42, 52, "3", "n", 42]]}, {"k": "eq", "rows": ["3 equal parts"]}], [{"k": "own", "h": 230, "marks": [["path", "M70,70 L127.2,103 A66,66 0 0 1 12.8,103 Z", "y"], ["t", 70, 104, "1", "n", 42]]}, {"k": "eq", "rows": ["1 part is shaded"]}], [{"k": "own", "h": 230, "marks": [["path", "M70,70 L127.2,103 A66,66 0 0 1 12.8,103 Z", "y"], ["t", 98, 52, "1", "n", 42], ["t", 70, 104, "2", "n", 42], ["t", 42, 52, "3", "n", 42]]}, {"k": "eq", "rows": ["1 of 3 equal parts"]}], [{"k": "own", "h": 230, "marks": [["path", "M70,70 L127.2,103 A66,66 0 0 1 12.8,103 Z", "y"]]}, {"k": "eq", "rows": ["C. one third"]}]]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "1 part is red and 1 is blue. How many are white?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "The bar has 3 equal parts. Each part is 1 third.",

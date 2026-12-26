@@ -48,6 +48,7 @@
   "answer": "9 − 7 = 2."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Which tower reaches highest?"},
   "goal": "We decide: which tower is the tallest?",
   "steps": [
    "They stand on the same floor.",
@@ -82,6 +83,7 @@
   "keep": [{"k": "own"}, {"k": "own"}, {"k": "gk", "p": [["bar", [["yellow", [[10, "10", "y"]]], ["red", [[3, "3", "r"]]]]]]}, {"k": "gk", "p": [["bar", [["yellow", [[10, "10", "y"]]], ["red", [[3, "3", "r"], [7, "?", "e"]]]]], ["eq", "10 − 3 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["yellow", [[10, "10", "y"]]], ["red", [[3, "3", "r"], [7, "7", "e"]]]]], ["eq", "10 − 3 = {b:7}", 38]]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "How many blocks are shaded for mint?"},
   "goal": "We find: how many children chose mint.",
   "steps": [
    "Find the mint column.",
@@ -134,6 +136,7 @@
   "answer": "2 more chose chocolate than strawberry."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "What is 5 and another gate?"},
   "goal": "We find: how many tally marks there are.",
   "steps": [
    "Each gate is 5 marks: 4 marks and 1 across.",
@@ -233,6 +236,7 @@
   "keep": [{"k": "gk", "p": [["cu", [[4, "r"], [4, "b"]], {"per": 4}], ["eq", "{r:4} + {b:4}", 44]]}, 0, {"k": "gk", "p": [["cu", [[4, "r"], [4, "b"]], {"per": 4}], ["eq", "{r:4} + {b:4} = [8]", 44]]}]
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "How many blocks do you count?"},
   "goal": "We find: how many yellow blocks.",
   "steps": [
    "Each block is 1.",
@@ -257,6 +261,7 @@
   "fill": ["3", "4", "5", "6"]
  },
  "wedo-0": {
+  "asks": {"n": 3, "2": "Which column has no blocks?"},
   "goal": "We find: the flavor 0 children chose.",
   "steps": [
    "0 children means no blocks.",
@@ -287,6 +292,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 3, "2": "Which column is the tallest?"},
   "goal": "We find: the most popular color.",
   "steps": [
    "The most popular color has the tallest column.",
@@ -316,6 +322,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Where do we start to shade?"},
   "goal": "We find: how many blocks to shade for each sport.",
   "steps": [
    "Read the number for each sport in the table.",
@@ -353,6 +360,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "Which column is the shortest?"},
   "goal": "We find: the least popular pet.",
   "steps": [
    "The least popular pet has the shortest column.",
@@ -382,6 +390,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "Where do we start to shade?"},
   "goal": "We find: which blocks to shade for red.",
   "steps": [
    "Each block is 1.",
@@ -415,6 +424,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "How many tally marks are there for the eraser?"},
   "goal": "We find: how many blocks to shade for each item.",
   "steps": [
    "Scissors: 4 marks.",
@@ -452,6 +462,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Which pets have 6 or more?"},
   "goal": "We find: all the pets chosen by more than 5 children.",
   "steps": [
    "More than 5 means 6 or more.",

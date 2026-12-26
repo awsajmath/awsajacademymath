@@ -122,6 +122,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Which number has a 1 and a 7?"},
   "goal": "We find: the number 17.",
   "steps": [
    "Look at the 3 numbers.",
@@ -432,6 +433,7 @@
   "note": "The student may use other colors."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "19 is 10 and how many more?"},
   "goal": "We find: how to color 19 cubes.",
   "steps": [
    "Look at the number. It is 19.",
@@ -484,6 +486,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Look at 14. Is 4 more than 5?"},
   "goal": "We find: one that works.",
   "steps": [
    "17 has 10 and 7. 7 is more than 5.",

@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 4, "2": "Which shape has 3 straight sides?"},
   "goal": "We find: which shape is the triangle.",
   "steps": [
    "Look at each shape.",
@@ -31,6 +32,7 @@
   "answer": "4 + 2 = 6."
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "What numbers come after 5?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -46,6 +48,7 @@
   "answer": "There are 8 counters."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Which ribbon goes further?"},
   "goal": "We decide: which ribbon is longer?",
   "steps": [
    "They start at the same line.",
@@ -60,6 +63,7 @@
   "answer": "The top ribbon is longer."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which tower reaches higher?"},
   "goal": "We decide: which tower is taller?",
   "steps": [
    "They stand on the same floor.",
@@ -74,6 +78,7 @@
   "answer": "The tower of 6 is taller."
  },
  "youdo-4": {
+  "asks": {"n": 5, "3": "Which is more: 3 cubes or 6 cubes?"},
   "goal": "We decide: which is longer, the crayon or the straw?",
   "steps": [
    "They start at the same line.",
@@ -91,6 +96,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "How many cubes did you count?"},
   "goal": "We find: how many cubes long the pencil is.",
   "steps": [
    "The cubes start at one end of the pencil. There are no gaps.",
@@ -268,6 +274,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "Are the objects the same size?"},
   "goal": "We decide: is Amna right?",
   "steps": [
    "Amna used 3 objects.",
@@ -428,6 +435,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "How many paper clips fit under it?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick a pencil.",
@@ -445,6 +453,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["It is ? cubes long."]}]], "write": [{"k": "eq", "rows": ["It is ? cubes long."]}, {"k": "eq", "rows": ["It is 6 cubes long."]}, {"k": "eq", "rows": ["It is 6 cubes long."]}, {"k": "eq", "rows": ["It is 6 cubes long.", "It is 3 paper clips long."]}]}
  },
  "youdo-7": {
+  "asks": {"n": 3, "2": "Where does the ribbon stop?"},
   "goal": "We decide: where a ribbon of 5 cubes stops.",
   "steps": [
    "Start at the dashed line.",
@@ -497,6 +506,7 @@
   "pic": {"fp": "lftkvo", "make": [["Put 8 cubes in a row. Put a straw over them like this.", {"k": "own", "crop": [0, -4, 482, 152]}], ["Point to the start of the cubes. Is the straw there?", {"k": "own", "marks": [["line", 14, 4, 14, 128, "r"], ["arrow", 26, 35, 120, 35, "r"]], "crop": [0, -4, 482, 152]}], ["Move the straw. Now both start at the line.", {"k": "own", "marks": [["fill", 18, 8, 482, 48, "w"], ["fill", 14, 28, 336, 15, "r"], ["fill", 14, 28, 336, 15, "r"], ["path", "M14,28 h336 v15 h-336 Z", "k"], ["line", 14, 6, 14, 126, "k"]], "crop": [0, -4, 482, 152]}], ["Count only the cubes under the straw.", {"k": "own", "marks": [["fill", 18, 8, 482, 48, "w"], ["fill", 14, 28, 336, 15, "r"], ["fill", 14, 28, 336, 15, "r"], ["path", "M14,28 h336 v15 h-336 Z", "k"], ["line", 14, 6, 14, 126, "k"], ["t", 42, 90, "1", "k", 28], ["t", 98, 90, "2", "k", 28], ["t", 154, 90, "?", "b", 28]], "crop": [0, -4, 482, 152]}]], "see": [["Read what Noor says. Point to the straw.", {"k": "own", "crop": [0, -4, 482, 152]}], ["Where do the cubes start? Where does the straw start?", {"k": "own", "marks": [["line", 14, 2, 14, 130, "r"], ["line", 126, 2, 126, 130, "b"]], "crop": [0, -4, 482, 152]}], ["The orange cubes are not under the straw.", {"k": "own", "marks": [["fill", 14, 62, 56, 56, "r"], ["fill", 70, 62, 56, 56, "r"], ["line", 126, 2, 126, 130, "b"]], "crop": [0, -4, 482, 152]}], ["Count only the cubes under the straw.", {"k": "own", "marks": [["fill", 14, 62, 56, 56, "r"], ["fill", 70, 62, 56, 56, "r"], ["t", 154, 90, "1", "k", 28], ["t", 210, 90, "2", "k", 28], ["t", 266, 90, "3", "k", 28], ["t", 322, 90, "4", "k", 28], ["t", 378, 90, "5", "k", 28], ["t", 434, 90, "?", "k", 28]], "crop": [0, -4, 482, 152]}], ["So circle Yes or No.", [{"k": "own", "marks": [["fill", 14, 62, 56, 56, "r"], ["fill", 70, 62, 56, 56, "r"]], "crop": [0, -4, 482, 152], "h": 190}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Where can the longer straw stop?"},
   "goal": "We find: one that works.",
   "steps": [
    "Count the cubes under the crayon: 4.",

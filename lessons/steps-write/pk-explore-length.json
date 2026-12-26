@@ -382,6 +382,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "How do we draw a short worm?"},
   "goal": "We find: how to draw a long and a short worm.",
   "steps": [
    "Draw a worm that goes far.",
@@ -408,6 +409,7 @@
   "note": "Any 2 worms are right when one goes clearly farther from end to end."
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "What long thing can you find?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Look around the room.",

@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 4, "2": "What sides does a rectangle have?"},
   "goal": "We find: the rectangle.",
   "steps": [
    "Look at the 3 shapes.",
@@ -284,6 +285,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "Which pictures have nothing in them?"},
   "goal": "We find: which pictures show zero.",
   "steps": [
    "Look at the 4 pictures.",
@@ -310,6 +312,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "Which bowl has no fish?"},
   "goal": "We find: the bowl with zero fish.",
   "steps": [
    "Look at bowl A and bowl B.",
@@ -335,6 +338,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "Which plate has no dates?"},
   "goal": "We find: the plate with zero dates.",
   "steps": [
    "Look at plate A and plate B.",
@@ -360,6 +364,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "Which tree has no apples?"},
   "goal": "We find: the tree with zero apples.",
   "steps": [
    "Look at tree A and tree B.",
@@ -385,6 +390,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 3, "2": "Which plate is empty: A or B?"},
   "goal": "We find: the plate with zero dates.",
   "steps": [
    "Look at plate A and plate B.",
@@ -410,6 +416,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 3, "2": "Which number means none?"},
   "goal": "We find: the card that says 0.",
   "steps": [
    "Look at the 3 number cards.",
@@ -434,6 +441,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "How many cats and cars are there?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Look at the picture.",
@@ -450,6 +458,7 @@
   "pic": {"first": true, "see": [], "write": [[{"k": "own"}, {"k": "eq", "rows": ["There are zero ?."]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["There are zero cats.", "There are zero cars."]}]]}
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "How do we show zero dates?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 3 dates on the first plate.",

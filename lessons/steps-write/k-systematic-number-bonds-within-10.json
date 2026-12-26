@@ -1,5 +1,6 @@
 {
  "warm-0": {
+  "asks": {"n": 4, "2": "What is the last number you say?"},
   "goal": "We find: how many counters?",
   "steps": [
    "Touch each counter.",
@@ -15,6 +16,7 @@
   "answer": "There are 9 counters."
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Which shape has 4 sides the same?"},
   "goal": "We find: the square.",
   "steps": [
    "Look at the 3 shapes.",
@@ -31,6 +33,7 @@
   "answer": "The square is on the right."
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "Which tower is shorter?"},
   "goal": "We find: the smaller number, 8 or 5.",
   "steps": [
    "Build 8 cubes and 5 cubes.",
@@ -60,6 +63,7 @@
   "answer": "6 comes before 7."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "What are the 3 numbers after 6?"},
   "goal": "We find: the whole. The parts are 6 and 3.",
   "steps": [
    "The parts are 6 and 3.",
@@ -74,6 +78,7 @@
   "answer": "The whole is 9."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "What is the last number you say?"},
   "goal": "We find: how many dots?",
   "steps": [
    "Touch each dot once.",
@@ -89,6 +94,7 @@
   "answer": "There are 7 dots."
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "5 and how many make 7?"},
   "goal": "We find: 5 red and 2 yellow. 5 and ? make 7.",
   "steps": [
    "Count the red: 5.",
@@ -139,6 +145,7 @@
   "fill": ["5"]
  },
  "ido-1": {
+  "asks": {"n": 5, "3": "All are yellow. Does Khadija have it?"},
   "goal": "We decide: Khadija found 2 + 1 and 1 + 2 for 3. Has Khadija found them all?",
   "steps": [
    "Start with all red: 3 + 0. Khadija does not have it.",
@@ -371,6 +378,7 @@
   "fill": ["1", "5", "6", "0", "6", "6"]
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How many bonds did you write?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Pick 4.",
@@ -433,6 +441,7 @@
   "keep": [{"k": "gk", "p": [["trk", ["4 + 0 ?", "3 + 1", "2 + 2", "1 + 3"], {"now": 0, "per": 5}]]}, {"k": "gk", "p": [["trk", ["4 + 0 ?", "3 + 1", "2 + 2", "1 + 3"], {"per": 5}], ["cu", [[3, "r"], [1, "y"]]], ["cu", [[2, "r"], [2, "y"]]], ["cu", [[1, "r"], [3, "y"]]]]}, {"k": "gk", "p": [["trk", ["4 + 0 ?", "3 + 1", "2 + 2", "1 + 3", "0 + 4 ?"], {"now": 4, "per": 5}]]}, {"k": "gk", "p": [["cu", [[4, "r"]]], ["eq", "{b:4 + 0} = 4", 30], ["cu", [[4, "y"]]], ["eq", "{b:0 + 4} = 4", 30], ["opt", [["Yes", "dim"], ["No", "now"]]]]}]
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "All are yellow. Does Ali have it?"},
   "goal": "We decide: Ali found 4 + 1, 3 + 2, 2 + 3 and 1 + 4 for 5. Has Ali found them all?",
   "steps": [
    "Start with all red: 5 + 0. Ali does not have it.",

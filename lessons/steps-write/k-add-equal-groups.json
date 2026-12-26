@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 5, "3": "Are the 4 sides the same length?"},
   "goal": "We find: which shape is the square.",
   "steps": [
    "Look at each shape.",
@@ -32,6 +33,7 @@
   "answer": "7 + 2 = 9."
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "Count the dots. What numbers do you say?"},
   "goal": "We find: how many dots?",
   "steps": [
    "Touch each dot once.",
@@ -47,6 +49,7 @@
   "answer": "There are 6 dots."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which side of the scale is up?"},
   "goal": "We decide: which is lighter?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -205,6 +208,7 @@
   "keep": [{"k": "own", "marks": []}, 0, 1, [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 5, 10], "jumps": [[0, 5, "5"], [5, 10, "5"]]}, {"k": "eq", "rows": ["5 + 5 = 10"]}]]
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "How many are on each plate?"},
   "goal": "We find: how many groups, and how many in each.",
   "steps": [
    "Count the plates: 3. There are 3 groups.",
@@ -344,6 +348,7 @@
   "box": ["20"]
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Which picture has 2 plates with 3?"},
   "goal": "We decide: which picture shows 3 + 3?",
   "steps": [
    "3 + 3 means 2 groups of 3.",
@@ -374,6 +379,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Does each plate have the same number?"},
   "goal": "We decide: is Jassim right?",
   "steps": [
    "Count the plates: 1, 2, 3, 4.",
@@ -405,6 +411,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Are the groups in B the same?"},
   "goal": "We find: the pictures with equal groups.",
   "steps": [
    "A has 2, 2, 2. All the same.",
@@ -436,6 +443,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 3, "2": "How many groups of 5 make 10?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Draw 5 dots.",
@@ -452,6 +460,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? groups of 5"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? groups of 5"]}], [{"k": "own"}, {"k": "eq", "rows": ["? groups of 5"]}], [{"k": "own", "marks": [["oval", 9.0, 44.0, 142.0, 142.0, "b"], ["paint", "M37.19 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M69.14 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M101.09 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M37.19 130.97a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M69.14 130.97a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["oval", 163.0, 44.0, 142.0, 142.0, "b"], ["paint", "M191.19 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M223.14 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M255.09 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M191.19 130.97a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M223.14 130.97a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["oval", 335.0, 13.666666666666664, 90.66666666666667, 90.66666666666667, "b"], ["paint", "M354.63 59a10.4 10.4 0 1 0 20.81 0a10.4 10.4 0 1 0 -20.81 0z", "r"], ["paint", "M385.23 59a10.4 10.4 0 1 0 20.81 0a10.4 10.4 0 1 0 -20.81 0z", "r"], ["oval", 437.6666666666667, 13.666666666666664, 90.66666666666667, 90.66666666666667, "b"], ["paint", "M457.3 59a10.4 10.4 0 1 0 20.81 0a10.4 10.4 0 1 0 -20.81 0z", "r"], ["paint", "M487.9 59a10.4 10.4 0 1 0 20.81 0a10.4 10.4 0 1 0 -20.81 0z", "r"], ["oval", 540.3333333333334, 13.666666666666664, 90.66666666666667, 90.66666666666667, "b"], ["paint", "M559.96 59a10.4 10.4 0 1 0 20.81 0a10.4 10.4 0 1 0 -20.81 0z", "r"], ["paint", "M590.56 59a10.4 10.4 0 1 0 20.81 0a10.4 10.4 0 1 0 -20.81 0z", "r"], ["oval", 335.0, 125.66666666666666, 90.66666666666667, 90.66666666666667, "b"], ["paint", "M354.63 171a10.4 10.4 0 1 0 20.81 0a10.4 10.4 0 1 0 -20.81 0z", "r"], ["paint", "M385.23 171a10.4 10.4 0 1 0 20.81 0a10.4 10.4 0 1 0 -20.81 0z", "r"], ["oval", 437.6666666666667, 125.66666666666666, 90.66666666666667, 90.66666666666667, "b"], ["paint", "M457.3 171a10.4 10.4 0 1 0 20.81 0a10.4 10.4 0 1 0 -20.81 0z", "r"], ["paint", "M487.9 171a10.4 10.4 0 1 0 20.81 0a10.4 10.4 0 1 0 -20.81 0z", "r"]]}, {"k": "eq", "rows": ["2 groups of 5", "5 groups of 2"]}]]}
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "The plates have 3, 2, 3. Equal groups?"},
   "goal": "We decide: is Hamad right?",
   "steps": [
    "Count each plate: 3, 2, 3.",

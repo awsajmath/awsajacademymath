@@ -15,6 +15,7 @@
   "answer": "The next number is 40."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "What is 2 more than 2?"},
   "goal": "We find: how many, counting in 2s?",
   "steps": [
    "Put 2 counters in the frame. Say 2.",
@@ -51,6 +52,7 @@
   ]
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "What is 2 more than 8?"},
   "goal": "We find: how many socks?",
   "steps": [
    "Each pair is 2 socks.",
@@ -82,6 +84,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 5, "2": "Which number do we skip after 14?"},
   "goal": "We find: the next 3 numbers in the 2s.",
   "steps": [
    "Read the yellow numbers: 2, 4, 6 ... 14.",
@@ -184,6 +187,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "What is 2 more than 6?"},
   "goal": "We find: how many eyes?",
   "steps": [
    "Each face has 2 eyes.",
@@ -214,6 +218,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "How many bikes are there?"},
   "goal": "We find: how many wheels?",
   "steps": [
    "Each bike has 2 wheels.",
@@ -354,6 +359,7 @@
   "fill": ["6", "10"]
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "How many pairs of shoes are there?"},
   "goal": "We find: how many shoes?",
   "steps": [
    "Each pair is 2 shoes.",
@@ -385,6 +391,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "Where does the jump from 6 land?"},
   "goal": "We find: the missing numbers on the number line.",
   "steps": [
    "Each jump is +2.",
@@ -402,6 +409,7 @@
   "answer": "The missing numbers are 8 and 14."
  },
  "youdo-6": {
+  "asks": {"n": 3, "1": "Count 4 groups in 2s. How many?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 4 groups of 2.",
@@ -418,6 +426,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4 groups of 2. ? in all."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["4 groups of 2. ? in all."]}], {"k": "own"}, [{"k": "own", "marks": [["oval", 111, 50, 88, 146, "b"], ["paint", "M133 92a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "r"], ["paint", "M133 152a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "r"], ["oval", 221, 50, 88, 146, "b"], ["paint", "M243 92a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "r"], ["paint", "M243 152a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "r"], ["oval", 331, 50, 88, 146, "b"], ["paint", "M353 92a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "r"], ["paint", "M353 152a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "r"], ["oval", 441, 50, 88, 146, "b"], ["paint", "M463 92a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "r"], ["paint", "M463 152a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "r"]]}, {"k": "eq", "rows": ["4 groups of 2. 8 in all."]}]]}
  },
  "youdo-7": {
+  "asks": {"n": 5, "4": "What is 2 more than 14?"},
   "goal": "We find: Huda's mistake.",
   "steps": [
    "Read the yellow numbers in order.",
@@ -472,6 +481,7 @@
   "answer": "5 + 5 = 10."
  },
  "warm-1": {
+  "asks": {"n": 2, "0": "How many tens are in the frame?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -487,6 +497,7 @@
   "answer": "There are 10 counters. The frame is full."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which is greater: 3 tens or 1 ten?"},
   "goal": "We find: the smaller number, 31 or 13.",
   "steps": [
    "Compare the tens: 3 and 1.",
@@ -542,6 +553,7 @@
   "fill": ["8", "8"]
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "How many socks did you touch?"},
   "goal": "We find: how many socks are in 1 pair.",
   "steps": [
    "Look at 1 pair of socks.",
@@ -581,6 +593,7 @@
   "pic": {"fp": "1rbg055", "make": [["Put down 18 cubes.", {"k": "arr", "r": 2, "c": 9, "as": "cube"}], ["Take 2 away each time: 16, 14, 12.", {"k": "arr", "r": 2, "c": 9, "as": "cube", "xo": 6}], ["Take 2 more away. Count the cubes left.", {"k": "arr", "r": 2, "c": 9, "as": "cube", "xo": 8}], ["Esraa says 11. Look at your cubes. Is it 11?", [{"k": "arr", "r": 2, "c": 9, "as": "cube", "xo": 8}, {"k": "own", "crop": [-4, -54, 336, 130], "h": 130}]]], "see": [["Read Esraa's numbers. Esraa counts back in 2s.", {"k": "own", "crop": [-4, -54, 336, 130]}], ["Check each jump: 18, 16, 14, 12. Each is 2 less.", {"k": "own", "crop": [-4, -54, 336, 130], "marks": [["path", "M42.0,0 Q68.0,-36 94.0,0 M94.0,0 l-11,-4 M94.0,0 l-2,-12", "b"], ["t", 68.0, -32.4, "−2", "b", 22], ["path", "M106.0,0 Q132.0,-36 158.0,0 M158.0,0 l-11,-4 M158.0,0 l-2,-12", "b"], ["t", 132.0, -32.4, "−2", "b", 22], ["path", "M170.0,0 Q196.0,-36 222.0,0 M222.0,0 l-11,-4 M222.0,0 l-2,-12", "b"], ["t", 196.0, -32.4, "−2", "b", 22]]}], ["Jump back 2 from 12. Did Esraa land here?", [{"k": "own", "crop": [-4, -54, 336, 130], "h": 130}, {"k": "line", "lo": 8, "hi": 18, "step": 1, "jumps": [[18, 16, "2"], [16, 14, "2"], [14, 12, "2"], [12, 10, "2"]], "ask": [10]}]], ["So circle the number that is not right.", {"k": "own", "crop": [-4, -54, 336, 130]}]], "first": true, "write": [{"k": "own", "crop": [-4, -54, 336, 130]}, {"k": "own", "crop": [-4, -54, 336, 130], "marks": [["path", "M42.0,0 Q68.0,-36 94.0,0 M94.0,0 l-11,-4 M94.0,0 l-2,-12", "b"], ["t", 68.0, -32.4, "−2", "b", 22], ["path", "M106.0,0 Q132.0,-36 158.0,0 M158.0,0 l-11,-4 M158.0,0 l-2,-12", "b"], ["t", 132.0, -32.4, "−2", "b", 22], ["path", "M170.0,0 Q196.0,-36 222.0,0 M222.0,0 l-11,-4 M222.0,0 l-2,-12", "b"], ["t", 196.0, -32.4, "−2", "b", 22]]}, {"k": "own", "crop": [-4, -54, 336, 130], "marks": [["path", "M42.0,0 Q68.0,-36 94.0,0 M94.0,0 l-11,-4 M94.0,0 l-2,-12", "b"], ["t", 68.0, -32.4, "−2", "b", 22], ["path", "M106.0,0 Q132.0,-36 158.0,0 M158.0,0 l-11,-4 M158.0,0 l-2,-12", "b"], ["t", 132.0, -32.4, "−2", "b", 22], ["path", "M170.0,0 Q196.0,-36 222.0,0 M222.0,0 l-11,-4 M222.0,0 l-2,-12", "b"], ["t", 196.0, -32.4, "−2", "b", 22], ["path", "M234,0 Q260,-36 286,0 M286,0 l-11,-4 M286,0 l-2,-12", "r"], ["t", 260, -32.4, "−1", "r", 22]]}, {"k": "own", "crop": [-4, -54, 336, 130]}]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "1": "What is 2 less than 10?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Write 10 in box 3.",

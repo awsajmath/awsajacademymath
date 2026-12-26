@@ -16,6 +16,7 @@
   "answer": "8 + 7 = 15."
  },
  "warm-2": {
+  "asks": {"n": 9, "8": "What do 5 tens and 3 ones make?"},
   "goal": "We find: 5 tens and 3 ones = ?",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40, 50.",
@@ -62,6 +63,7 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 4, 6, {"x": [0, 2, 0]}], ["eq", "4 tens − 2 tens = 2 tens", 30]]}, {"k": "gk", "p": [["b10", 0, 4, 6, {"x": [0, 2, 0]}], ["eq", "The ones stay: {r:6}", 30]]}, {"k": "gk", "p": [["nl", 20, 50, 10, {"j": [[46, 36, "−10"], [36, 26, "−10"]], "m": {"46": "r", "26": "b"}, "l": 1}], ["eq", "46 − 20 = {b:26}", 38]]}]
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "A, B and D are flat. Is C flat too?"},
   "goal": "We find: the odd one out.",
   "steps": [
    "A is a flat square with 4 sides.",
@@ -79,6 +81,7 @@
   "keep": [{"k": "gk", "p": [["sh", "square", {"c": "g", "lab": "A", "n": 1, "z": 150}]]}, 1, {"k": "gk", "p": [["sol", "cube", "C: a cube"]]}, {"k": "gk", "p": [["row", ["sh", "square", {"c": "g"}], ["sh", [[50, 2], [98, 50], [50, 98], [2, 50]], {"c": "y"}], ["sol", "cube", ""], ["sh", "square", {"c": "r", "z": 84}], {"gap": 40}], ["row", ["opt", ["A"], {}], ["opt", ["B"], {}], ["opt", ["C"], {}], ["opt", ["D"], {}], {"gap": 94}]]}]
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Which shape has 5 straight sides?"},
   "goal": "We find: one that works.",
   "steps": [
    "More than 4 sides is 5, 6 or more.",
@@ -95,6 +98,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M157 30L240.69 90.81L208.73 189.19L105.27 189.19L73.31 90.81z", "b"], ["paint", "M527 36.79L571 113L527 189.21L439 189.21L395 113L439 36.79z", "y"]]}]}
  },
  "pre-0": {
+  "asks": {"n": 4, "1": "How many sides does A have? Is it a triangle?"},
   "goal": "We find: the triangle.",
   "steps": [
    "A triangle has 3 sides.",
@@ -120,6 +124,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 4, "1": "Does A have flat faces? Is it a sphere?"},
   "goal": "We find: the sphere.",
   "steps": [
    "A sphere is round like a ball. It has no flat faces.",
@@ -152,6 +157,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "How many sides does a hexagon have?"},
   "goal": "We decide: is it a pentagon or a hexagon?",
   "steps": [
    "Count the sides. There are 5 sides.",
@@ -176,6 +182,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "Is the cube flat or solid?"},
   "goal": "We decide: is each shape 2D or 3D?",
   "steps": [
    "2D shapes are flat. 3D shapes are solid.",
@@ -211,6 +218,7 @@
   "fill": ["2D", "3D"]
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "C looks different. How many sides does it have?"},
   "goal": "We find: all the hexagons.",
   "steps": [
    "A hexagon has 6 sides.",
@@ -252,6 +260,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "Which shapes are flat?"},
   "goal": "We decide: is each shape 2D or 3D?",
   "steps": [
    "2D shapes are flat. 3D shapes are solid.",
@@ -293,6 +302,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "How many flat circles does C have?"},
   "goal": "We find: the letter for each name.",
   "steps": [
    "A is round like a ball.",
@@ -327,6 +337,7 @@
   "fill": ["C", "A", "B"]
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "A, B and D are solid. Is C flat or solid?"},
   "goal": "We find: the odd one out.",
   "steps": [
    "A, B and D are solid. They are 3D shapes.",
@@ -359,6 +370,7 @@
   "fill": ["flat", "solid"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "A square is flat. Is this shape flat or solid?"},
   "goal": "We decide: is Esraa right that this is a square?",
   "steps": [
    "Each face of the shape is a square.",
@@ -399,6 +411,7 @@
   "fill": ["cube"]
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "How many sides do B, C and D have?"},
   "goal": "We find: the letter for each name.",
   "steps": [
    "A is round. It has no straight sides.",
@@ -434,6 +447,7 @@
   "fill": ["D", "A", "C", "B"]
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "Which shapes are flat?"},
   "goal": "We find: the 3D shape.",
   "steps": [
    "3D shapes are solid.",
@@ -468,6 +482,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "Which shape has a point at the top?"},
   "goal": "We find: the letter for each name.",
   "steps": [
    "A has 6 square faces.",
@@ -502,6 +517,7 @@
   "fill": ["C", "A", "B"]
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "B, D and F are flat. Which shapes are solid?"},
   "goal": "We decide: is each shape 2D or 3D?",
   "steps": [
    "2D shapes are flat. 3D shapes are solid.",
@@ -543,6 +559,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "How many sides does C have? Is it a triangle?"},
   "goal": "We find: all the triangles.",
   "steps": [
    "A triangle has 3 sides.",
@@ -584,6 +601,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Which 3D shape is a can?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick up a ball. It is round all over: a sphere.",
@@ -601,6 +619,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["The ball is a sphere."]}]], "write": [{"k": "eq", "rows": ["The ball is a sphere."]}, {"k": "eq", "rows": ["The ball is a sphere."]}, {"k": "eq", "rows": ["The ball is a sphere."]}, {"k": "eq", "rows": ["The ball is a sphere.", "The book is a rectangular prism.", "The can is a cylinder."]}]}
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which shapes are solid?"},
   "goal": "We find: which shapes are 2D and which are 3D.",
   "steps": [
    "A 2D shape is flat. A 3D shape is solid.",
@@ -618,6 +637,7 @@
   "keep": [[{"k": "own"}, {"k": "gk", "p": [["t", "2D: flat     3D: solid", "m", 26]]}], {"k": "own", "marks": [["ring", 3, 6, 78, 104], ["ring", 171, 6, 78, 104], ["t", 480, 92, "?", "b", 34]]}, {"k": "own", "marks": [["ring", 87, 6, 78, 104], ["ring", 255, 6, 78, 104], ["t", 480, 92, "A, C", "b", 34], ["t", 680, 92, "?", "b", 34]]}, {"k": "own", "marks": [["t", 480, 92, "A, C", "b", 34], ["t", 680, 92, "B, D", "b", 34]]}]
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "Is the cube flat or solid?"},
   "goal": "We decide: is a cube a 3D shape?",
   "steps": [
    "A 2D shape is flat. A 3D shape is solid.",

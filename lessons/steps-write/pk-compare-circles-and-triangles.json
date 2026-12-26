@@ -281,6 +281,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "How many sides does a triangle have?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 2 circles. They are round.",
@@ -419,6 +420,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "How many straight lines make a triangle?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick 3 dots that are not in one line.",

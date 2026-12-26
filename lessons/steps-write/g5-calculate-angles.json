@@ -380,6 +380,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Are the 64° angle and b at the same point?"},
   "goal": "We decide: is Saad right that b = 116°?",
   "steps": [
    "Angles add to 180° when they are side by side at one point on a line.",

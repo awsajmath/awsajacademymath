@@ -372,6 +372,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Which other shape has a circle face?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "The can has circle faces.",
@@ -390,6 +391,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 385.9156626506024, 13.0, 88.16867469879517, 122.0, "r"], ["ring", 296.7142857142857, 161.0, 106.57142857142857, 122.0, "r"]]}]}
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Which shape has triangle faces?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a triangle.",

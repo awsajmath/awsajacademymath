@@ -60,6 +60,7 @@
   "answer": "72 ÷ 8 = 9."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 356,812 rounded to the nearest 1,000.",
   "steps": [
    "Circle the thousands digit: 6.",
@@ -102,6 +103,7 @@
   "fill": ["520"]
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "Which cards have the same answer: a), b) or c)?"},
   "goal": "We find: the cards with the same answer.",
   "steps": [
    "a) 70 and 8 groups of 35 make 2,730. The answer is 78.",

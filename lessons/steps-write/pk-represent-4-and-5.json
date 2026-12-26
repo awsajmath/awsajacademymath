@@ -248,6 +248,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "What do 3 and 2 make?"},
   "goal": "We find: 2 ways to show 5 on fingers.",
   "steps": [
    "Look at the hands.",
@@ -428,6 +429,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 3, "2": "When do we stop drawing candles?"},
   "goal": "We find: how to draw 5 candles on the cake.",
   "steps": [
    "Look at the cake.",
@@ -453,6 +455,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 3, "2": "How many boxes are empty?"},
   "goal": "We find: how to color 4 boxes and leave 1 gap.",
   "steps": [
    "Look at the 5 boxes.",
@@ -506,6 +509,7 @@
   "note": "Any new way with 4 dots is right, for example 3 and 1."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "2 and how many more make 5?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 2 shells in one group.",

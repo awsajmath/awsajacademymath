@@ -14,6 +14,7 @@
   "answer": "1 liter = 1,000 milliliters."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "615 and 651 both have 6 hundreds. What do we compare next?"},
   "goal": "We find: the greatest number, 615, 651 or 156.",
   "steps": [
    "Compare the hundreds: 6, 6 and 1.",
@@ -108,6 +109,7 @@
   "answer": "70 mL"
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "How can we find how much 1 interval is?"},
   "goal": "We find: what 1 interval is worth, then the volume.",
   "steps": [
    "Find 0 at the bottom of the pitcher and the labeled mark 1,000 mL. There are 10 small steps between them.",
@@ -277,6 +279,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["5 intervals of ? mL"]}]], "write": [{"k": "eq", "rows": ["5 intervals of ? mL"]}, {"k": "eq", "rows": ["5 intervals of 200 mL"]}, {"k": "eq", "rows": ["5 intervals of 200 mL"]}, {"k": "eq", "rows": ["5 intervals of 200 mL", "4 intervals of 250 mL", "10 intervals of 100 mL"]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "What mark comes after 180? Do we stop there?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Start at 100 mL.",

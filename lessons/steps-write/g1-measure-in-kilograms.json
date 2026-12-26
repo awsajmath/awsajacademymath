@@ -32,6 +32,7 @@
   "answer": "10 + 5 = 15."
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "Which number does the pointer show?"},
   "goal": "We find: the mass on the scale.",
   "steps": [
    "Find the pointer.",
@@ -176,6 +177,7 @@
   "keep": [{"k": "col", "op": "−", "rows": ["47", "25"], "ans": "??", "heads": true}, {"k": "col", "op": "−", "rows": ["47", "25"], "ans": "?2", "heads": true, "hi": [0]}, {"k": "col", "op": "−", "rows": ["47", "25"], "ans": "?2", "heads": true, "hi": [1]}, {"k": "col", "op": "−", "rows": ["47", "25"], "ans": "22", "heads": true}]
  },
  "youdo-5": {
+  "asks": {"n": 3, "2": "Which number is at the pointer?"},
   "goal": "We find: the mass, then circle it in the list.",
   "steps": [
    "Find the pointer.",
@@ -236,6 +238,7 @@
   "answer": "The missing numbers are 14 and 18."
  },
  "youdo-2": {
+  "asks": {"n": 6, "4": "Is a child light or heavy?"},
   "goal": "We decide: which thing we measure in kilograms.",
   "steps": [
    "We use kilograms for heavy things.",
@@ -253,6 +256,7 @@
   "answer": "We measure c) a child in kilograms."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Which 2 weights make 4 kg?"},
   "goal": "We find: 2 ways to make 9 kg.",
   "steps": [
    "Start with 5. We need 4 more to make 9.",
@@ -270,6 +274,7 @@
   "keep": [{"k": "gk", "p": [["bar", [["", [[5, "5", "r"], [4, "4", "e"]]]], {"top": "9 kg"}]]}, {"k": "gk", "p": [["bar", [["way 1", [[5, "5", "r"], [2, "2", "b"], [2, "2", "b"]]]], {"top": "9 kg"}]]}, {"k": "gk", "p": [["bar", [["way 1", [[5, "5", "r"], [2, "2", "b"], [2, "2", "b"]]], ["way 2", [[5, "5", "r"], [2, "2", "b"], [1, "1", "g"], [1, "1", "g"]]]], {"top": "9 kg"}]]}, {"k": "gk", "p": [["bar", [["way 1", [[5, "5", "r"], [2, "2", "b"], [2, "2", "b"]]], ["way 2", [[5, "5", "r"], [2, "2", "b"], [1, "1", "g"], [1, "1", "g"]]]], {"top": "9 kg"}], ["eq", "5 + {b:2} + {b:2} = 9", 30], ["eq", "5 + {b:2} + {b:1} + {b:1} = 9", 30]]}]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Do we need many or few gram weights for a dog?"},
   "boxes": ["heavy", "gram"],
   "goal": "We find: why we use kilograms for a dog.",
   "steps": [
@@ -384,6 +389,7 @@
   "fill": ["8"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Which side of the balance goes down: 1 g or 1 kg?"},
   "goal": "We decide: is 1 g heavier than 1 kg?",
   "steps": [
    "1 g is very light, like a paper clip.",
@@ -477,6 +483,7 @@
   "fill": ["3"]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "The cat is 4 kg. How heavy is the dog?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "The 2 masses make 12 kg.",

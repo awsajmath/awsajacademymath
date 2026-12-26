@@ -1,5 +1,6 @@
 {
  "pre-1": {
+  "asks": {"n": 3, "2": "We counted 4, 8. What number comes next?"},
   "goal": "We find: 3 rows of 4 = ?",
   "steps": [
    "3 rows of 4 squares.",
@@ -222,6 +223,7 @@
   "answer": "4 + 4 + 4 = 12."
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "How many squares cover the shape? What is its area?"},
   "goal": "We find: a shape with an area of 5 square units.",
   "steps": [
    "1 square has an area of 1 square unit.",
@@ -260,6 +262,7 @@
   "note": "Many shapes are possible. Any 5 whole squares joined along full sides."
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "Where do Rashid's squares touch?"},
   "goal": "We decide: do Rashid's 4 squares make 1 shape?",
   "steps": [
    "In 1 shape, the squares join along full sides.",
@@ -292,6 +295,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "How many squares do we need for 7 square units?"},
   "goal": "We find: a shape with an area of 7 square units.",
   "steps": [
    "1 square has an area of 1 square unit.",
@@ -331,6 +335,7 @@
   "note": "Many shapes are possible. Any 7 whole squares joined along full sides."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "How must the 6 squares join to make 1 shape?"},
   "goal": "We find: a shape with an area of 6 square units.",
   "steps": [
    "1 square has an area of 1 square unit.",
@@ -370,6 +375,7 @@
   "note": "Many shapes are possible. Any 6 whole squares joined along full sides."
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "How must the squares join to make 1 shape?"},
   "goal": "We find: a shape with an area of 5 square units.",
   "steps": [
    "1 square has an area of 1 square unit.",
@@ -409,6 +415,7 @@
   "note": "Many shapes are possible. Any 5 whole squares joined along full sides."
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "How can we make Dana's shape fit on Tamim's shape?"},
   "goal": "We decide: is Tamim right that the shapes are different?",
   "steps": [
    "Dana's shape has 6 squares. Tamim's shape has 6 squares.",
@@ -532,6 +539,7 @@
   "note": "1 and 25 are also odd numbers that make a square."
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "How many squares go in each row?"},
   "goal": "We find: 2 different rectangles with an area of 12 square units.",
   "steps": [
    "Rows × squares in a row = area.",
@@ -572,6 +580,7 @@
   "note": "Other right answers: 1 row of 12, and 4 rows of 3."
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "How many squares do we need for 9 square units?"},
   "goal": "We find: a shape with an area of 9 square units.",
   "steps": [
    "1 square has an area of 1 square unit.",
@@ -608,6 +617,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A = 5 square units B = ? square units"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A = 5 square units B = ? square units"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["fill", 47.86666666666667, 44.86666666666667, 41.86666666666667, 41.86666666666667, "y"], ["fill", 47.86666666666667, 86.73333333333333, 41.86666666666667, 41.86666666666667, "y"], ["fill", 89.73333333333333, 44.86666666666667, 41.86666666666667, 41.86666666666667, "y"], ["fill", 89.73333333333333, 86.73333333333333, 41.86666666666667, 41.86666666666667, "y"], ["fill", 131.6, 44.86666666666667, 41.86666666666667, 41.86666666666667, "y"], ["path", "M47.87 44.87L173.47 44.87L173.47 86.73L131.6 86.73L131.6 128.6L47.87 128.6z", "r"], ["fill", 299.06666666666666, 44.86666666666667, 41.86666666666667, 41.86666666666667, "y"], ["fill", 299.06666666666666, 86.73333333333333, 41.86666666666667, 41.86666666666667, "y"], ["fill", 340.93333333333334, 44.86666666666667, 41.86666666666667, 41.86666666666667, "y"], ["fill", 340.93333333333334, 86.73333333333333, 41.86666666666667, 41.86666666666667, "y"], ["fill", 382.8, 44.86666666666667, 41.86666666666667, 41.86666666666667, "y"], ["fill", 382.8, 86.73333333333333, 41.86666666666667, 41.86666666666667, "y"], ["fill", 424.6666666666667, 44.86666666666667, 41.86666666666667, 41.86666666666667, "y"], ["fill", 424.6666666666667, 86.73333333333333, 41.86666666666667, 41.86666666666667, "y"], ["path", "M299.07 44.87L466.53 44.87L466.53 128.6L299.07 128.6z", "r"], ["t", 89.73333333333333, 153.72, "A = 5", "r", 26], ["t", 382.8, 153.72, "B = 8", "r", 26]]}, {"k": "eq", "rows": ["A = 5 square units B = 8 square units"]}]]}
  },
  "youdo-10": {
+  "asks": {"n": 4, "1": "How can we change the row to make a new shape?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 4 squares in a row.",

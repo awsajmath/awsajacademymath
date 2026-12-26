@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 4, "3": "Which shape has 3 straight sides?"},
   "goal": "We find: the triangle.",
   "steps": [
    "Look at each shape.",
@@ -17,6 +18,7 @@
   "answer": "The triangle is on the right."
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "What numbers do we say?"},
   "goal": "We find: how many cubes?",
   "steps": [
    "Touch each cube once.",
@@ -32,6 +34,7 @@
   "answer": "There are 3 cubes."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "What number comes after 5?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -47,6 +50,7 @@
   "answer": "There are 6 counters."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "What numbers do we say?"},
   "goal": "We find: how many apples?",
   "steps": [
    "Touch each apple once.",
@@ -1407,6 +1411,7 @@
   ]
  },
  "exit-1": {
+  "asks": {"n": 5, "1": "What number is the word four?"},
   "goal": "We find: the word for 5.",
   "steps": [
    "Four is the word for 4.",
@@ -1423,6 +1428,7 @@
   "answer": "The word for 5 is five."
  },
  "pre-1": {
+  "asks": {"n": 5, "2": "Where is the loop on 9?"},
   "goal": "We find: the number 9.",
   "steps": [
    "Look at the shape of each number.",
@@ -1438,6 +1444,7 @@
   "answer": "The number is 9, nine."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "How are four and five different?"},
   "goal": "We find: the word for the number of counters.",
   "steps": [
    "Touch each counter: 1, 2, 3, 4.",
@@ -1455,6 +1462,7 @@
   "pic": {"fp": "jeo54t", "make": [["Put 1 counter on each red dot.", {"k": "own", "marks": [["path", "M4,4 h240 v60 h-240 Z", "b"]]}], ["Move your counters to a new ten frame. Count.", {"k": "gk", "p": [["tf", 4, 0], ["eq", "[?]", 36]]}], ["There are 4 counters. Read the word cards.", {"k": "gk", "p": [["tf", 4, 0], ["opt", ["four", "five", "six"], {}]]}], ["Put the right word card under the counters.", {"k": "gk", "p": [["tf", 4, 0], ["eq", "[?]", 36], ["opt", ["four", "five", "six"], {}]]}]], "see": [["Touch each counter. Count.", {"k": "own"}], ["There are 4 counters.", {"k": "own", "marks": [["t", 34, 34, "1", "w", 30], ["t", 94, 34, "2", "w", 30], ["t", 154, 34, "3", "w", 30], ["t", 214, 34, "4", "w", 30]]}], ["Read the 3 words. Which 2 start with f?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["opt", ["four", "five", "six"], {}]]}]], ["four and five start with f. Look at the next letter.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "f{r:o}ur     f{b:i}ve", 52]]}]], ["So circle the word for 4.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["opt", ["four", "five", "six"], {}]]}]]]}
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "Which digits make the number ten?"},
   "goal": "We find: the number for one and for ten.",
   "steps": [
    "One is just 1 dot.",
@@ -1512,6 +1520,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "Which numeral goes with each word?"},
   "goal": "We find: the number for four and for six.",
   "steps": [
    "Count four dots: 1, 2, 3, 4.",
@@ -1569,6 +1578,7 @@
   ]
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "How can we count to nine?"},
   "goal": "We find: the number for two and for nine.",
   "steps": [
    "Count two dots: 1, 2.",
@@ -1583,6 +1593,7 @@
   "answer": "Two is 2. Nine is 9."
  },
  "youdo-7": {
+  "asks": {"n": 5, "1": "What number is the word six?"},
   "goal": "We find: the word for 7.",
   "steps": [
    "Six is the word for 6.",
@@ -1821,6 +1832,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 3, "2": "Which numeral and word are left?"},
   "goal": "We find: the numeral for each word.",
   "steps": [
    "five is 5.",
@@ -2945,6 +2957,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 3, "2": "Which numeral and word are left?"},
   "goal": "We find: the numeral for each word.",
   "steps": [
    "two is 2.",
@@ -4447,6 +4460,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 3, "2": "Which numeral and word are left?"},
   "goal": "We find: the numeral for each word.",
   "steps": [
    "zero is 0.",
@@ -5835,6 +5849,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "Which numeral and word are left?"},
   "goal": "We find: the numeral for each word.",
   "steps": [
    "7 is seven. This line is done.",
@@ -6737,6 +6752,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 3, "1": "How many dots does zero mean?"},
   "goal": "We find: the number for seven and for zero.",
   "steps": [
    "Count seven dots: 1, 2, 3, 4, 5, 6, 7.",
@@ -6752,6 +6768,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["row", ["col", ["tf", 7, 0, {}], ["eq", "seven {b:7}", 38]], ["col", ["tf", 0, 0, {}], ["eq", "zero {b:0}", 38]], {"gap": 50}]]}]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "What number is the word nine?"},
   "goal": "We find: how to draw nine counters.",
   "steps": [
    "Read the word nine.",
@@ -9205,6 +9222,7 @@
   }
  },
  "wedo-4": {
+  "asks": {"n": 4, "2": "Which letter is different first?"},
   "goal": "We decide: is this word four?",
   "steps": [
    "four is f, o, u, r.",
@@ -9428,6 +9446,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 3, "2": "How many more make two?"},
   "goal": "We find: how to draw two counters.",
   "steps": [
    "Read the word: two is 2.",
@@ -9880,6 +9899,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "When do we stop?"},
   "goal": "We find: four cubes to circle.",
   "steps": [
    "Read the word: four is 4.",
@@ -10233,6 +10253,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "3": "Which word is left for 8?"},
   "goal": "We find: the word for the number of cubes.",
   "steps": [
    "Touch each cube: 1, 2, 3, 4, 5, 6, 7, 8.",
@@ -10512,6 +10533,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Which row is longer: 7 or 10?"},
   "goal": "We decide: is seven bigger than ten?",
   "steps": [
    "The word seven has more letters.",
@@ -10969,6 +10991,7 @@
   }
  },
  "youdo-9": {
+  "asks": {"n": 4, "3": "What is the order, smallest first?"},
   "goal": "We find: the numerals in order.",
   "steps": [
    "three is 3.",
@@ -11760,6 +11783,7 @@
   ]
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "Which numeral goes with each word?"},
   "goal": "We find: the numerals for eight and three.",
   "steps": [
    "Read each word: eight, three.",
@@ -12226,6 +12250,7 @@
   }
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "Which letter is different first?"},
   "goal": "We decide: is this word six?",
   "steps": [
    "six is s, i, x.",
@@ -12533,6 +12558,7 @@
   }
  },
  "youdo-11": {
+  "asks": {"n": 4, "2": "Which numeral do we write for four?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick the word four.",
@@ -12550,6 +12576,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["four is ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["four is ?."]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["four is 4.", "nine is 9."]}]]}
  },
  "youdo-12": {
+  "asks": {"n": 4, "1": "Which words are less than 6?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "six is 6.",

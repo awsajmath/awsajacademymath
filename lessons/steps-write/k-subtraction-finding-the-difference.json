@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 4, "3": "Which shape is round with no corners?"},
   "goal": "We find: the circle.",
   "steps": [
    "Look at each shape.",
@@ -273,6 +274,7 @@
   "fill": ["60"]
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "Do all the B dots have a partner?"},
   "goal": "We find: which row has more.",
   "steps": [
    "Join each A dot to a B dot.",
@@ -298,6 +300,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 3, "2": "How many have no partner?"},
   "goal": "We decide: the difference between 11 and 4 is 7. True or False?",
   "steps": [
    "Match 4 to 4 of the 11.",
@@ -420,6 +423,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Is 16 the difference, or both together?"},
   "goal": "We decide: the difference between 6 and 10 is 16. True or False?",
   "steps": [
    "Match 6 to 6 of the 10.",
@@ -453,6 +457,7 @@
   "fill": ["4"]
  },
  "exit-1": {
+  "asks": {"n": 3, "2": "How many have no partner?"},
   "goal": "We decide: the difference between 8 and 3 is 5. True or False?",
   "steps": [
    "Match 3 to 3 of the 8.",

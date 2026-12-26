@@ -452,6 +452,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "What is double 4?"},
   "goal": "We find: one that works.",
   "steps": [
    "Pick 4.",

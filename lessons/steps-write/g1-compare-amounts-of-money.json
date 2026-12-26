@@ -33,6 +33,7 @@
   "answer": "50 − 20 = 30."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "What is 25 dh and 10 dh and 1 dh?"},
   "goal": "We find: the total of 25 dh, 10 dh and 1 dh.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
@@ -48,6 +49,7 @@
   "answer": "The total is 36 dh."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "How much is 3 tens?"},
   "goal": "We find: the total of 10 dh, 10 dh and 10 dh.",
   "steps": [
    "Count the 10 dh coins in 10s: 10, 20, 30 dh.",
@@ -61,6 +63,7 @@
   "answer": "The total is 30 dh."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Which is less: 5 tens or 6 tens?"},
   "goal": "We find: the greater number, 56 or 65.",
   "steps": [
    "Compare the tens: 5 and 6.",
@@ -76,6 +79,7 @@
   "answer": "65 is the greater number."
  },
  "exit-1": {
+  "asks": {"n": 6, "4": "Who has more: 300 dh or 30 dh?"},
   "goal": "We decide: who has more, Sara or Ali?",
   "steps": [
    "Sara has 30 dirhams.",
@@ -94,6 +98,7 @@
   "keep": [-1, {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "Sara: 30 dh"}]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1"]], ["b10", 1, 0, 0, {"lab": "QR 1 = 100 dh"}]]}, {"k": "gk", "p": [["b10", 3, 0, 0, {"lab": "Ali: QR 3 = 300 dh"}]]}, 3, {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "30 dh"}], ["b10", 3, 0, 0, {"lab": "300 dh"}], {"gap": 60}], ["opt", [["Sara", "dim"], ["Ali", "now"]]]]}]
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "Which is more: 5 riyals or 2 riyals?"},
   "goal": "We find: <, > or = for the two amounts.",
   "steps": [
    "Riyals first: QR 5 and QR 2.",
@@ -111,6 +116,7 @@
   "keep": [1, {"k": "gk", "p": [["col", ["mon", ["n1", "n1", "n1", "n1", "n1"]], ["mon", ["n1", "n1"]]]]}, 2, 3]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which money here is paper: riyals or dirhams?"},
   "goal": "We find: the riyal note.",
   "steps": [
    "QR means riyals. dh means dirhams.",
@@ -126,6 +132,7 @@
   "keep": [{"k": "gk", "p": [["row", ["mon", ["n5"], {"lab": "riyals"}], ["mon", ["c5"], {"lab": "dirhams"}], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["mon", ["n5"], {"lab": "paper note"}], ["mon", ["c5"], {"lab": "coin"}], {"gap": 40}]]}, {"k": "cards", "items": [["QR 5", "paper note"], ["5 dh", "coin"]]}]
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Which comes first when we count: 6 or 10?"},
   "goal": "We decide: which sign goes between QR 6 and QR 10?",
   "steps": [
    "Count A: 5 and 1 more. A is QR 6.",
@@ -146,6 +153,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Which is less: 20 dh or 27 dh?"},
   "goal": "We find: <, > or = for the two amounts.",
   "steps": [
    "Riyals first: QR 3 and QR 3. They are the same.",
@@ -163,6 +171,7 @@
   "keep": [1, 2, 2, {"k": "gk", "p": [["row", ["opt", ["QR 3 and 20 dh"], {"z": 28}], ["eq", "{b:<}", 50], ["opt", ["QR 3 and 27 dh"], {"z": 28}], {"gap": 16}]]}]
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "Which is worth more: 1 riyal or 1 dirham?"},
   "goal": "We decide: who has more, Bilal or Amal?",
   "steps": [
    "Bilal has 23 dirhams. Amal has 23 riyals.",
@@ -179,6 +188,7 @@
   "answer": "Amal has more, because a riyal is worth more than a dirham."
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "How many dirhams is QR 1?"},
   "goal": "We find: which amounts are more than 50 dh?",
   "steps": [
    "25 is less than 50. No.",
@@ -197,6 +207,7 @@
   "keep": [0, 1, 2, 3, {"k": "cards", "items": [["25 dh", "less"], ["60 dh", "more"], ["QR 1", "100 dh: more"], ["45 dh", "less"]], "w": 4}]
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "Which is less: 3 tens or 5 tens?"},
   "goal": "We find: <, > or = for 35 dh and 53 dh.",
   "steps": [
    "35 has 3 tens. 53 has 5 tens.",
@@ -212,6 +223,7 @@
   "keep": [0, {"k": "gk", "p": [["row", ["b10", 0, 3, 5, {"lab": "35 dh"}], ["b10", 0, 5, 3, {"lab": "53 dh"}], {"gap": 60}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "5"], ["5", "3"]], {"hl": 0, "names": ["35 dh", "53 dh"]}], ["eq", "{r:35 dh} < {b:53 dh}"]]}]
  },
  "youdo-5": {
+  "asks": {"n": 5, "1": "Which amounts have the most riyals?"},
   "goal": "We find: the greatest amount.",
   "steps": [
    "Riyals first: 2, 5, 2 and 5. 5 is the most.",
@@ -230,6 +242,7 @@
   "keep": [{"k": "gk", "p": [["tbl", [["", "Riyals", "Dirhams"], ["a)", "2", "5"], ["b)", "5", "2"], ["c)", "2", "50"], ["d)", "5", "20"]], {"hl": [[1, 1], [2, 1], [3, 1], [4, 1]]}]]}, {"k": "gk", "p": [["tbl", [["", "Riyals", "Dirhams"], ["a)", "2", "5"], ["b)", "5", "2"], ["c)", "2", "50"], ["d)", "5", "20"]], {"hl": [[2, 1], [4, 1]]}]]}, {"k": "gk", "p": [["tbl", [["", "Riyals", "Dirhams"], ["a)", "2", "5"], ["b)", "5", "2"], ["c)", "2", "50"], ["d)", "5", "20"]], {"hl": [[2, 2], [4, 2]]}]]}, {"k": "gk", "p": [["tbl", [["", "Riyals", "Dirhams"], ["a)", "2", "5"], ["b)", "5", "2"], ["c)", "2", "50"], ["d)", "5", "20"]], {"hl": [[4, 2]]}]]}, 3]
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Must the riyals be more or less than 5?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Compare the riyals first.",
@@ -271,6 +284,7 @@
   "fill": ["70", "80"]
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "How much is 25 and 25 more?"},
   "goal": "We find: which amount is greater, A or B.",
   "steps": [
    "Count A: 10, 20, 25. A is 25 dh.",
@@ -308,6 +322,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "The riyals are the same. What do we compare next?"},
   "goal": "We find: <, > or = for the two amounts.",
   "steps": [
    "Riyals first: QR 10 and QR 10. They are the same.",
@@ -325,6 +340,7 @@
   "keep": [1, 2, 2, {"k": "gk", "p": [["tbl", [["", "Riyals", "Dirhams"], ["A", "10", "9"], ["B", "10", "20"]], {"hl": [[1, 2], [2, 2]]}], ["eq", "{r:QR 10 and 9 dh}  <  {b:QR 10 and 20 dh}", 32]]}]
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "How much money is in B?"},
   "goal": "We decide: which sign goes between A and B?",
   "steps": [
    "Count A: 25, 35, 40. A is 40 dh.",
@@ -357,6 +373,7 @@
   "fill": ["=", "40", "40"]
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "Which is more: 20 dh or 10 dh?"},
   "goal": "We find: which amount is greater, A or B.",
   "steps": [
    "Count A: 10, 20. A is 20 dh.",
@@ -393,6 +410,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Which comes first when we count: 5 or 10?"},
   "goal": "We find: which amount is less, A or B.",
   "steps": [
    "Read A: QR 5.",
@@ -455,6 +473,7 @@
   "fill": ["=", "50"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "Which has more money: A or B?"},
   "goal": "We decide: does A have more money because it has more coins?",
   "steps": [
    "Count A: 5, 10, 15, 20. A is 20 dh.",
@@ -487,6 +506,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "8 and 8 are the same. What do we compare next?"},
   "boxes": ["<", ">"],
   "goal": "We find: <, > or = for 2 pairs of amounts.",
   "steps": [
@@ -505,6 +525,7 @@
   "keep": [{"k": "gk", "p": [["tbl", [["", "riyals", "dirhams"], ["QR 4 and 15 dh", "4", "15"], ["QR 7 and 15 dh", "7", "15"]], {"hl": [[1, 1], [2, 1]]}]]}, {"k": "gk", "p": [["tbl", [["", "riyals", "dirhams"], ["QR 8 and 30 dh", "8", "30"], ["QR 8 and 3 dh", "8", "3"]], {"hl": [[1, 1], [2, 1]]}]]}, {"k": "gk", "p": [["tbl", [["", "riyals", "dirhams"], ["QR 8 and 30 dh", "8", "30"], ["QR 8 and 3 dh", "8", "3"]], {"hl": [[1, 2], [2, 2]]}]]}, {"k": "gk", "p": [["eq", "QR 4 and 15 dh {b:<} QR 7 and 15 dh", 32], ["eq", "QR 8 and 30 dh {b:>} QR 8 and 3 dh", 32]]}]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "How many coins does A have? How many does B have?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 3 coins of 5 dh for A: 15 dh.",

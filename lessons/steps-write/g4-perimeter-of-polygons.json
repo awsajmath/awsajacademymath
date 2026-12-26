@@ -319,6 +319,7 @@
   "answer": "A square has 4 lines of symmetry."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Do the 6 corners look the same or different?"},
   "goal": "We decide: is the hexagon regular?",
   "steps": [
    "Every side has the same mark. The 6 sides are equal.",
@@ -343,6 +344,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 5, "1": "Are all 4 sides of B equal?"},
   "goal": "We find: the shapes where 1 side × the number of sides works.",
   "steps": [
    "This works only when all the sides are equal.",

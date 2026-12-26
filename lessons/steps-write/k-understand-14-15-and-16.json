@@ -15,6 +15,7 @@
   "answer": "The next number is 40."
  },
  "warm-0": {
+  "asks": {"n": 4, "2": "What numbers come after 6?"},
   "goal": "We find: how many apples?",
   "steps": [
    "Touch each apple once.",
@@ -46,6 +47,7 @@
   "answer": "6 comes before 7."
  },
  "pre-1": {
+  "asks": {"n": 2, "1": "Are there any empty spaces?"},
   "goal": "We decide: is the ten frame full? How many?",
   "steps": [
    "Look for an empty space in the ten frame.",
@@ -61,6 +63,7 @@
   "answer": "Yes, the ten frame is full. There are 10 counters."
  },
  "pre-0": {
+  "asks": {"n": 5, "3": "What number comes after 12?"},
   "goal": "We find: 1 ten and 3 ones = ?",
   "steps": [
    "1 ten is 10.",
@@ -76,6 +79,7 @@
   "answer": "1 ten and 3 ones is 13."
  },
  "youdo-3": {
+  "asks": {"n": 3, "2": "How many rods? How many cubes?"},
   "goal": "We find: how many tens? How many ones?",
   "steps": [
    "Each rod is 1 ten. Count the rods.",
@@ -92,6 +96,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-0": {
+  "asks": {"n": 3, "2": "How many counters are in the next frame?"},
   "goal": "We find: 14 = 1 full ten and ? ones.",
   "steps": [
    "Point to the full frame: 1 ten.",
@@ -108,6 +113,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
+  "asks": {"n": 7, "5": "What number comes after 14?"},
   "goal": "We find: how many beads.",
   "steps": [
    "The 10 red beads are 1 ten: say 10.",
@@ -125,6 +131,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "How many yellow counters did you count?"},
   "goal": "We find: 15 = 1 full ten and ? ones.",
   "steps": [
    "The red frame is full: 1 ten.",
@@ -159,6 +166,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Where does the 4 go?"},
   "goal": "We decide: is 1 ten and 4 ones 41?",
   "steps": [
    "Say 1 ten and 4 ones.",
@@ -194,6 +202,7 @@
   "fill": ["14"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "How many ones did you count?"},
   "goal": "We find: 16 is 10 and ?",
   "steps": [
    "The whole is 16.",
@@ -231,6 +240,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Which do we write first: ten or ones?"},
   "goal": "We find: the number on the ten frames.",
   "steps": [
    "The full frame is 1 ten: say 10.",
@@ -248,6 +258,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "Say 10. What numbers come next?"},
   "goal": "We find: the number on the ten frames.",
   "steps": [
    "The full frame is 1 ten: say 10.",
@@ -265,6 +276,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "How many tens? How many ones?"},
   "goal": "We find: the number shown by the rod and the cubes.",
   "steps": [
    "The rod is 1 ten: say 10.",
@@ -282,6 +294,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "How many tens? How many ones?"},
   "goal": "We find: the number on the ten frames.",
   "steps": [
    "The full frame is 1 ten: say 10.",
@@ -300,6 +313,7 @@
   "keep": [{"k": "own", "marks": [["ring", 0, -2, 266, 116], ["t", 133, 132, "10", "b", 28]], "crop": [0, -4, 570, 150]}, {"k": "own", "marks": [["ring", 0, -2, 266, 116], ["t", 133, 132, "10", "b", 28], ["t", 332, 30, "11", "k", 24], ["t", 384, 30, "12", "k", 24], ["t", 436, 30, "13", "k", 24], ["t", 488, 30, "?", "k", 24]], "crop": [0, -4, 570, 150]}, [{"k": "own", "crop": [0, 0, 570, 112], "h": 120}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", "4"]]]]}], [{"k": "own", "crop": [0, 0, 570, 112], "h": 120}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", "4"]]], ["eq", "10 + 4 = {b:14}", 34]]}]]
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "Is 105 one ten and 5 ones?"},
   "goal": "We decide: which number is fifteen?",
   "steps": [
    "Fifteen is 1 ten and 5 ones.",
@@ -334,6 +348,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "What is the other part: tens or ones?"},
   "goal": "We find: 15 is 10 and ?",
   "steps": [
    "The whole is 15.",
@@ -371,6 +386,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "How many dots did you draw?"},
   "goal": "We find: how to draw 16, and how many ones go with the 10.",
   "steps": [
    "The first frame is full: say 10.",
@@ -450,6 +466,7 @@
   "answer": "1 more than 6 is 7."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "How many cubes are not in the rod?"},
   "goal": "We find: how many single cubes.",
   "steps": [
    "The rod is 1 ten.",
@@ -467,6 +484,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-10": {
+  "asks": {"n": 4, "3": "How many ones did you count?"},
   "goal": "We find: the other part of 14.",
   "steps": [
    "The whole is 14.",
@@ -485,6 +503,7 @@
   "ask": "Complete the part-whole model. 14 is 10 and [4]."
  },
  "youdo-11": {
+  "asks": {"n": 4, "2": "10 is done. How many more to 15?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick 15.",

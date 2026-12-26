@@ -32,6 +32,7 @@
   "answer": "9 − 6 = 3."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "What number do we say for the last circle?"},
   "goal": "We find: how many circles?",
   "steps": [
    "Touch each circle once.",
@@ -47,6 +48,7 @@
   "answer": "There are 7 circles."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which side of the scale is down?"},
   "goal": "We decide: which is heavier?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -61,6 +63,7 @@
   "answer": "The book is heavier."
  },
  "warm-2": {
+  "asks": {"n": 8, "3": "We have 30. What is one more ten?"},
   "goal": "We find: 4 tens and 3 ones = ?",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40.",
@@ -76,6 +79,7 @@
   "answer": "4 tens and 3 ones is 43."
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "Rice is 6 and fish is 3. What do we do next?"},
   "goal": "We find: how many more teachers had rice than fish.",
   "steps": [
    "Find the rice row and the fish row. The key: 1 triangle = 1 teacher.",
@@ -176,6 +180,7 @@
   "answer": "5 + 2 + 0 = 7 insects."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Which row shows the fewest children?"},
   "goal": "We find: the least popular color.",
   "steps": [
    "1 circle is 1 child.",
@@ -261,6 +266,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["red ? children · blue 3 children"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["red ? children · blue 3 children"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M130 33a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M143.65 27.75h.1M158.35 27.75h.1M140.5 37.62Q151 50.85 161.5 37.62", "k"], ["paint", "M180 33a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M193.65 27.75h.1M208.35 27.75h.1M190.5 37.62Q201 50.85 211.5 37.62", "k"], ["paint", "M230 33a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M243.65 27.75h.1M258.35 27.75h.1M240.5 37.62Q251 50.85 261.5 37.62", "k"], ["paint", "M280 33a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M293.65 27.75h.1M308.35 27.75h.1M290.5 37.62Q301 50.85 311.5 37.62", "k"], ["paint", "M330 33a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M343.65 27.75h.1M358.35 27.75h.1M340.5 37.62Q351 50.85 361.5 37.62", "k"], ["paint", "M130 93a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M143.65 87.75h.1M158.35 87.75h.1M140.5 97.62Q151 110.85 161.5 97.62", "k"], ["paint", "M180 93a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M193.65 87.75h.1M208.35 87.75h.1M190.5 97.62Q201 110.85 211.5 97.62", "k"], ["paint", "M230 93a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M243.65 87.75h.1M258.35 87.75h.1M240.5 97.62Q251 110.85 261.5 97.62", "k"]]}, {"k": "eq", "rows": ["red 5 children · blue 3 children"]}]]}
  },
  "pre-1": {
+  "asks": {"n": 6, "3": "How many dots have no partner?"},
   "goal": "We decide: which number is bigger, 9 or 6.",
   "steps": [
    "Line up 9 dots and 6 dots, one under the other.",
@@ -366,6 +372,7 @@
   "answer": "3 + 5 + 7 = 15."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "What does the longest row tell us?"},
   "goal": "We find: the most popular sandwich.",
   "steps": [
    "1 square is 1 child.",
@@ -619,6 +626,7 @@
   "answer": "6 children chose yellow."
  },
  "youdo-4": {
+  "asks": {"n": 5, "3": "Purple has 5 children. Is 5 more than 4?"},
   "goal": "We find: all the colors chosen by more than 4 children.",
   "steps": [
    "Yellow: 6 children. 6 is more than 4. Yes.",
@@ -909,6 +917,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 3, "1": "How do we find how many more?"},
   "goal": "We decide: did 4 more children choose yellow than green?",
   "steps": [
    "6 children chose yellow. 1 child chose green.",
@@ -1266,6 +1275,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "Which number is the greatest: 3, 6 or 2?"},
   "goal": "We find: the lunch that the most teachers had.",
   "steps": [
    "Look at the key: 1 triangle = 1 teacher.",

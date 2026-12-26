@@ -412,6 +412,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "What size is the other button?"},
   "goal": "We find: one that works.",
   "steps": [
    "Pick blue.",
@@ -430,6 +431,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M75 115a82 82 0 1 0 164 0a82 82 0 1 0 -164 0z", "b"], ["paint", "M118.46 115a12.3 12.3 0 1 0 24.6 0a12.3 12.3 0 1 0 -24.6 0z", "y"], ["paint", "M170.94 115a12.3 12.3 0 1 0 24.6 0a12.3 12.3 0 1 0 -24.6 0z", "y"], ["paint", "M449 115a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "b"], ["paint", "M467.02 115a5.1 5.1 0 1 0 10.2 0a5.1 5.1 0 1 0 -10.2 0z", "y"], ["paint", "M488.78 115a5.1 5.1 0 1 0 10.2 0a5.1 5.1 0 1 0 -10.2 0z", "y"]]}]}
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "How can we sort the buttons?"},
   "boxes": ["size"],
   "goal": "We find: a way to sort the buttons.",
   "steps": [
@@ -457,6 +459,7 @@
   "note": "This is 1 way. Sorting by color, by shape or by holes is right too. Then the students sort in another way."
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Which buttons are the same color?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Look at the color.",

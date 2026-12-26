@@ -283,6 +283,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "What does the picture look like now?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a square on its corner.",
@@ -431,6 +432,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Where else can the point go?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Turn the triangle so its point is down. Draw it.",

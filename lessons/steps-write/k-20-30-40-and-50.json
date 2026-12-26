@@ -15,6 +15,7 @@
   "answer": "The next number is 7."
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "Touch each dot. What numbers do you say?"},
   "goal": "We find: how many dots?",
   "steps": [
    "Touch each dot once.",
@@ -30,6 +31,7 @@
   "answer": "There are 5 dots."
  },
  "pre-0": {
+  "asks": {"n": 2, "0": "How many tens are in a full frame?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -45,6 +47,7 @@
   "answer": "There are 10 counters. The frame is full."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which ribbon goes further?"},
   "goal": "We decide: which ribbon is longer?",
   "steps": [
    "They start at the same line.",
@@ -59,6 +62,7 @@
   "answer": "The bottom ribbon is longer."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Count in tens. What comes after 10?"},
   "goal": "We find: 2 tens = ?",
   "steps": [
    "Each ten is 10.",
@@ -105,6 +109,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "How many tens? What number is that?"},
   "goal": "We find: how many tens? What number?",
   "steps": [
    "Each full frame is 1 ten. Count the frames.",
@@ -252,6 +257,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 5, "4": "How many tens are in row 1?"},
   "goal": "We find: the missing tens and numbers in the table.",
   "steps": [
    "Each rod is 1 ten. Count the rods in each row.",
@@ -322,6 +328,7 @@
   }
  },
  "wedo-4": {
+  "asks": {"n": 4, "2": "Which is more: 2 tens or 1 ten?"},
   "goal": "We decide: is 19 greater than 20?",
   "steps": [
    "20 is 2 full tens.",
@@ -352,6 +359,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "How many jumps of 10 do we make?"},
   "goal": "We find: how many straws?",
   "steps": [
    "1 bundle is 10 straws.",
@@ -389,6 +397,7 @@
   "fill": ["30"]
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "How many ones are in 2 full frames?"},
   "goal": "We find: 2 full frames in ones and in tens.",
   "steps": [
    "1 full frame has 10 ones. That is 1 ten.",
@@ -539,6 +548,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "What number of tens is more than 2?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Ali has 2 tens.",
@@ -601,6 +611,7 @@
   "keep": [{"k": "gk", "p": [["col", ["b10", 0, 4, 0], ["t", "Omar", "k", 24]]]}, 2, 3, [{"k": "gk", "p": [["b10", 0, 5, 0]]}, {"k": "eq", "rows": ["Khalid: 50"]}]]
  },
  "warm-3": {
+  "asks": {"n": 3, "2": "Count on from 10. Where is the arrow?"},
   "goal": "We find: the number the arrow is on.",
   "steps": [
    "Start at 10.",
@@ -648,6 +659,7 @@
   "fill": ["1"]
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "Which has more tens: 20 or 18?"},
   "goal": "We decide: is 18 greater than 20?",
   "steps": [
    "20 is 2 full tens.",
@@ -683,6 +695,7 @@
   "ask": "Dana gets 10 points for each bean bag in the hoop. Dana has 40 points. Draw the bean bags in the hoop. How many bean bags? // 10, 20, 30, 40. [4] bean bags"
  },
  "youdo-12": {
+  "asks": {"n": 4, "2": "Count 3 tens. What numbers do you say?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick 3 tens.",

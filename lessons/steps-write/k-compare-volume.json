@@ -1,5 +1,6 @@
 {
  "warm-0": {
+  "asks": {"n": 4, "2": "We counted 6. What numbers come next?"},
   "goal": "We find: how many cubes?",
   "steps": [
    "Touch each cube once.",
@@ -16,6 +17,7 @@
   "answer": "There are 8 cubes."
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "Which water is higher: A or B?"},
   "goal": "We decide: does glass A have more or less water than glass B?",
   "steps": [
    "The glasses are the same.",
@@ -31,6 +33,7 @@
   "answer": "Glass A has more water than glass B."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Which water is lower: A or B?"},
   "goal": "We decide: does glass A have more or less water than glass B?",
   "steps": [
    "The glasses are the same.",
@@ -46,6 +49,7 @@
   "answer": "Glass A has less water than glass B."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Which water is lower: A or B?"},
   "goal": "We decide: does bottle A have more or less water than bottle B?",
   "steps": [
    "The bottles are the same.",
@@ -61,6 +65,7 @@
   "answer": "Bottle A has less water than bottle B."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Which glass has the highest water?"},
   "goal": "We decide: which glass has the most water?",
   "steps": [
    "The glasses are the same.",
@@ -76,6 +81,7 @@
   "answer": "B has the most water."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Which water is higher: A or B?"},
   "goal": "We decide: does glass A have more or less water than glass B?",
   "steps": [
    "The glasses are the same.",
@@ -91,6 +97,7 @@
   "answer": "Glass A has more water than glass B."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Which water is lower: A or B?"},
   "goal": "We decide: does glass A have more or less water than glass B?",
   "steps": [
    "The glasses are the same.",
@@ -106,6 +113,7 @@
   "answer": "Glass A has less water than glass B."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Which glass has the lowest water?"},
   "goal": "We decide: which glass has the least water?",
   "steps": [
    "The glasses are the same.",
@@ -121,6 +129,7 @@
   "answer": "B has the least water."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Which water is lower: A or B?"},
   "goal": "We decide: does pitcher B have more or less water than pitcher A?",
   "steps": [
    "The pitchers are the same.",
@@ -136,6 +145,7 @@
   "answer": "Pitcher B has less water than pitcher A."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Which water is lowest? Which is highest?"},
   "goal": "We find: the glasses in order, least water first.",
   "steps": [
    "The glasses are the same.",
@@ -151,6 +161,7 @@
   "answer": "The order is B, A, C."
  },
  "ido-2": {
+  "asks": {"n": 4, "3": "In which glass is water at the middle?"},
   "goal": "We decide: which glass is half full?",
   "steps": [
    "Find the middle of each glass.",
@@ -181,6 +192,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Which glass is wider?"},
   "goal": "We decide: is Eman right that they have the same water?",
   "steps": [
    "The water is at the same height.",
@@ -210,6 +222,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Less water: is the line higher or lower?"},
   "goal": "We find: where to draw the water in glass B.",
   "steps": [
    "Look at the water line in glass A.",
@@ -246,6 +259,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "In which glass is water at the middle?"},
   "goal": "We decide: which glass is half full?",
   "steps": [
    "Find the middle of each glass.",
@@ -276,6 +290,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "Which is more: nearly full or nearly empty?"},
   "boxes": ["more"],
   "goal": "We decide: does A have more or less water than B?",
   "steps": [
@@ -294,6 +309,7 @@
   "keep": [{"k": "own", "marks": [["ring", 3, 6, 118, 170]]}, {"k": "own", "marks": [["ring", 180, 6, 118, 170]]}, {"k": "own", "marks": [["arrow", 152, 150, 152, 36, "b"], ["line", 12, 34.6, 290, 34.6, "b"], ["line", 128, 152.4, 290, 152.4, "r"]]}, [{"k": "own", "marks": [["ring", 3, 2, 118, 218]], "h": 290}, {"k": "gk", "p": [["opt", [["more", "now"], "less"], {"per": 2}]]}]]
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Which glass is wider?"},
   "goal": "We decide: is Tariq right that they have the same water?",
   "steps": [
    "The water is at the same height.",
@@ -323,6 +339,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Less water: is the line higher or lower?"},
   "goal": "We find: where to draw the water in glass A.",
   "steps": [
    "Look at the water line in glass B.",
@@ -359,6 +376,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Where do we draw the water line?"},
   "goal": "We find: where to draw the water to make the glass half full.",
   "steps": [
    "Find the top and the bottom of the glass.",
@@ -437,6 +455,7 @@
   "box": ["16"]
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "Is the water near the top or bottom?"},
   "goal": "We decide: is the glass nearly empty or nearly full?",
   "steps": [
    "Find the top of the water.",
@@ -486,6 +505,7 @@
   "fill": ["6"]
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "Is there space for more water?"},
   "goal": "We decide: is the glass empty or full?",
   "steps": [
    "Find the top of the water.",
@@ -510,6 +530,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 4, "1": "Is the water near the top or bottom?"},
   "goal": "We decide: is the glass nearly empty or nearly full?",
   "steps": [
    "Find the top of the water.",
@@ -534,6 +555,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "More water: is the line higher or lower?"},
   "goal": "We find: where to draw the water in glass B.",
   "steps": [
    "Look at the water line in glass A.",
@@ -551,6 +573,7 @@
   "pic": {"fp": "6xkbm7", "make": [["Fill glass A. Put tape at the top of the water.", {"k": "own", "crop": [-10, -4, 354, 240], "marks": [["line", 6, 112.2, 122, 112.2, "r"]]}], ["Put tape on glass B at the same height.", {"k": "own", "crop": [-10, -4, 354, 240], "marks": [["line", 6, 112.2, 122, 112.2, "r"], ["line", 208, 112.2, 324, 112.2, "r"]]}], ["Pour water in B. Stop above the tape.", {"k": "own", "crop": [-10, -4, 354, 240], "marks": [["line", 6, 112.2, 122, 112.2, "r"], ["line", 208, 112.2, 324, 112.2, "r"], ["t", 266, 72, "?", "b", 46]]}]], "see": [["Point to the top of the water in A.", {"k": "own", "crop": [-10, -4, 354, 240], "marks": [["arrow", 238, 112.2, 118, 112.2, "b"]]}], ["Draw a dotted line across to B.", {"k": "own", "crop": [-10, -4, 354, 240], "marks": [["line", 10, 112.2, 17, 112.2, "r"], ["line", 22, 112.2, 29, 112.2, "r"], ["line", 34, 112.2, 41, 112.2, "r"], ["line", 46, 112.2, 53, 112.2, "r"], ["line", 58, 112.2, 65, 112.2, "r"], ["line", 70, 112.2, 77, 112.2, "r"], ["line", 82, 112.2, 89, 112.2, "r"], ["line", 94, 112.2, 101, 112.2, "r"], ["line", 106, 112.2, 113, 112.2, "r"], ["line", 118, 112.2, 125, 112.2, "r"], ["line", 130, 112.2, 137, 112.2, "r"], ["line", 142, 112.2, 149, 112.2, "r"], ["line", 154, 112.2, 161, 112.2, "r"], ["line", 166, 112.2, 173, 112.2, "r"], ["line", 178, 112.2, 185, 112.2, "r"], ["line", 190, 112.2, 197, 112.2, "r"], ["line", 202, 112.2, 209, 112.2, "r"], ["line", 214, 112.2, 221, 112.2, "r"], ["line", 226, 112.2, 233, 112.2, "r"], ["line", 238, 112.2, 245, 112.2, "r"], ["line", 250, 112.2, 257, 112.2, "r"], ["line", 262, 112.2, 269, 112.2, "r"], ["line", 274, 112.2, 281, 112.2, "r"], ["line", 286, 112.2, 293, 112.2, "r"], ["line", 298, 112.2, 305, 112.2, "r"], ["line", 310, 112.2, 317, 112.2, "r"], ["line", 322, 112.2, 325, 112.2, "r"]]}], ["B has more water. Do you go up or down?", {"k": "own", "crop": [-10, -4, 354, 240], "marks": [["line", 10, 112.2, 17, 112.2, "r"], ["line", 22, 112.2, 29, 112.2, "r"], ["line", 34, 112.2, 41, 112.2, "r"], ["line", 46, 112.2, 53, 112.2, "r"], ["line", 58, 112.2, 65, 112.2, "r"], ["line", 70, 112.2, 77, 112.2, "r"], ["line", 82, 112.2, 89, 112.2, "r"], ["line", 94, 112.2, 101, 112.2, "r"], ["line", 106, 112.2, 113, 112.2, "r"], ["line", 118, 112.2, 125, 112.2, "r"], ["line", 130, 112.2, 137, 112.2, "r"], ["line", 142, 112.2, 149, 112.2, "r"], ["line", 154, 112.2, 161, 112.2, "r"], ["line", 166, 112.2, 173, 112.2, "r"], ["line", 178, 112.2, 185, 112.2, "r"], ["line", 190, 112.2, 197, 112.2, "r"], ["line", 202, 112.2, 209, 112.2, "r"], ["line", 214, 112.2, 221, 112.2, "r"], ["line", 226, 112.2, 233, 112.2, "r"], ["line", 238, 112.2, 245, 112.2, "r"], ["line", 250, 112.2, 257, 112.2, "r"], ["line", 262, 112.2, 269, 112.2, "r"], ["line", 274, 112.2, 281, 112.2, "r"], ["line", 286, 112.2, 293, 112.2, "r"], ["line", 298, 112.2, 305, 112.2, "r"], ["line", 310, 112.2, 317, 112.2, "r"], ["line", 322, 112.2, 325, 112.2, "r"], ["arrow", 244, 104.2, 244, 68.2, "b"], ["arrow", 288, 120.2, 288, 156.2, "b"]]}], ["So draw the water in B. Color under it.", {"k": "own", "crop": [-10, -4, 354, 240], "marks": [["line", 10, 112.2, 17, 112.2, "r"], ["line", 22, 112.2, 29, 112.2, "r"], ["line", 34, 112.2, 41, 112.2, "r"], ["line", 46, 112.2, 53, 112.2, "r"], ["line", 58, 112.2, 65, 112.2, "r"], ["line", 70, 112.2, 77, 112.2, "r"], ["line", 82, 112.2, 89, 112.2, "r"], ["line", 94, 112.2, 101, 112.2, "r"], ["line", 106, 112.2, 113, 112.2, "r"], ["line", 118, 112.2, 125, 112.2, "r"], ["line", 130, 112.2, 137, 112.2, "r"], ["line", 142, 112.2, 149, 112.2, "r"], ["line", 154, 112.2, 161, 112.2, "r"], ["line", 166, 112.2, 173, 112.2, "r"], ["line", 178, 112.2, 185, 112.2, "r"], ["line", 190, 112.2, 197, 112.2, "r"], ["line", 202, 112.2, 209, 112.2, "r"], ["line", 214, 112.2, 221, 112.2, "r"], ["line", 226, 112.2, 233, 112.2, "r"], ["line", 238, 112.2, 245, 112.2, "r"], ["line", 250, 112.2, 257, 112.2, "r"], ["line", 262, 112.2, 269, 112.2, "r"], ["line", 274, 112.2, 281, 112.2, "r"], ["line", 286, 112.2, 293, 112.2, "r"], ["line", 298, 112.2, 305, 112.2, "r"], ["line", 310, 112.2, 317, 112.2, "r"], ["line", 322, 112.2, 325, 112.2, "r"]]}]], "write": [{"k": "own", "crop": [-10, -4, 354, 240], "marks": [["arrow", 238, 112.2, 118, 112.2, "b"]]}, {"k": "own", "crop": [-10, -4, 354, 240], "marks": [["line", 10, 112.2, 17, 112.2, "r"], ["line", 22, 112.2, 29, 112.2, "r"], ["line", 34, 112.2, 41, 112.2, "r"], ["line", 46, 112.2, 53, 112.2, "r"], ["line", 58, 112.2, 65, 112.2, "r"], ["line", 70, 112.2, 77, 112.2, "r"], ["line", 82, 112.2, 89, 112.2, "r"], ["line", 94, 112.2, 101, 112.2, "r"], ["line", 106, 112.2, 113, 112.2, "r"], ["line", 118, 112.2, 125, 112.2, "r"], ["line", 130, 112.2, 137, 112.2, "r"], ["line", 142, 112.2, 149, 112.2, "r"], ["line", 154, 112.2, 161, 112.2, "r"], ["line", 166, 112.2, 173, 112.2, "r"], ["line", 178, 112.2, 185, 112.2, "r"], ["line", 190, 112.2, 197, 112.2, "r"], ["line", 202, 112.2, 209, 112.2, "r"], ["line", 214, 112.2, 221, 112.2, "r"], ["line", 226, 112.2, 233, 112.2, "r"], ["line", 238, 112.2, 245, 112.2, "r"], ["line", 250, 112.2, 257, 112.2, "r"], ["line", 262, 112.2, 269, 112.2, "r"], ["line", 274, 112.2, 281, 112.2, "r"], ["line", 286, 112.2, 293, 112.2, "r"], ["line", 298, 112.2, 305, 112.2, "r"], ["line", 310, 112.2, 317, 112.2, "r"], ["line", 322, 112.2, 325, 112.2, "r"]]}, {"k": "own", "crop": [-10, -4, 354, 240], "marks": [["line", 10, 112.2, 17, 112.2, "r"], ["line", 22, 112.2, 29, 112.2, "r"], ["line", 34, 112.2, 41, 112.2, "r"], ["line", 46, 112.2, 53, 112.2, "r"], ["line", 58, 112.2, 65, 112.2, "r"], ["line", 70, 112.2, 77, 112.2, "r"], ["line", 82, 112.2, 89, 112.2, "r"], ["line", 94, 112.2, 101, 112.2, "r"], ["line", 106, 112.2, 113, 112.2, "r"], ["line", 118, 112.2, 125, 112.2, "r"], ["line", 130, 112.2, 137, 112.2, "r"], ["line", 142, 112.2, 149, 112.2, "r"], ["line", 154, 112.2, 161, 112.2, "r"], ["line", 166, 112.2, 173, 112.2, "r"], ["line", 178, 112.2, 185, 112.2, "r"], ["line", 190, 112.2, 197, 112.2, "r"], ["line", 202, 112.2, 209, 112.2, "r"], ["line", 214, 112.2, 221, 112.2, "r"], ["line", 226, 112.2, 233, 112.2, "r"], ["line", 238, 112.2, 245, 112.2, "r"], ["line", 250, 112.2, 257, 112.2, "r"], ["line", 262, 112.2, 269, 112.2, "r"], ["line", 274, 112.2, 281, 112.2, "r"], ["line", 286, 112.2, 293, 112.2, "r"], ["line", 298, 112.2, 305, 112.2, "r"], ["line", 310, 112.2, 317, 112.2, "r"], ["line", 322, 112.2, 325, 112.2, "r"], ["arrow", 244, 104.2, 244, 68.2, "b"], ["arrow", 288, 120.2, 288, 156.2, "b"]]}, {"k": "own", "crop": [-10, -4, 354, 240], "marks": [["fill", 214, 56, 104, 120, "b"], ["fill", 214, 56, 104, 120, "b"], ["line", 214, 56, 318, 56, "b"], ["line", 10, 112.2, 17, 112.2, "r"], ["line", 22, 112.2, 29, 112.2, "r"], ["line", 34, 112.2, 41, 112.2, "r"], ["line", 46, 112.2, 53, 112.2, "r"], ["line", 58, 112.2, 65, 112.2, "r"], ["line", 70, 112.2, 77, 112.2, "r"], ["line", 82, 112.2, 89, 112.2, "r"], ["line", 94, 112.2, 101, 112.2, "r"], ["line", 106, 112.2, 113, 112.2, "r"], ["line", 118, 112.2, 125, 112.2, "r"], ["line", 130, 112.2, 137, 112.2, "r"], ["line", 142, 112.2, 149, 112.2, "r"], ["line", 154, 112.2, 161, 112.2, "r"], ["line", 166, 112.2, 173, 112.2, "r"], ["line", 178, 112.2, 185, 112.2, "r"], ["line", 190, 112.2, 197, 112.2, "r"], ["line", 202, 112.2, 209, 112.2, "r"], ["line", 214, 112.2, 221, 112.2, "r"], ["line", 226, 112.2, 233, 112.2, "r"], ["line", 238, 112.2, 245, 112.2, "r"], ["line", 250, 112.2, 257, 112.2, "r"], ["line", 262, 112.2, 269, 112.2, "r"], ["line", 274, 112.2, 281, 112.2, "r"], ["line", 286, 112.2, 293, 112.2, "r"], ["line", 298, 112.2, 305, 112.2, "r"], ["line", 310, 112.2, 317, 112.2, "r"], ["line", 322, 112.2, 325, 112.2, "r"]]}]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Does C need more or less than B?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a little water in A.",

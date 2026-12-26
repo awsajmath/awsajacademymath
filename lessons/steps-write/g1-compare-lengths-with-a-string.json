@@ -1,5 +1,22 @@
 {
+ "warm-2": {
+  "asks": {"n": 3, "1": "How many tens are in 36? How many in 63?"},
+  "goal": "We find: <, > or = for 36 and 63.",
+  "steps": [
+   "Look at the tens first.",
+   "36 has 3 tens. 63 has 6 tens.",
+   "Write <. So 36 < 63."
+  ],
+  "why": "The tens decide: 3 tens is less than 6 tens.",
+  "say": [
+   "Look at the tens.",
+   "3 tens is less.",
+   "36 < 63."
+  ],
+  "answer": "36 < 63."
+ },
  "warm-1": {
+  "asks": {"n": 3, "1": "Look at the other ends. Which goes farther?"},
   "goal": "We decide: which is longer, the ribbon or the pencil?",
   "steps": [
    "They start at the same place.",
@@ -68,6 +85,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which one goes farther at the other end?"},
   "goal": "We decide: which is longer, the crayon or the stick?",
   "steps": [
    "They start at the same place.",
@@ -136,6 +154,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Which starts later: the pencil or the pen?"},
   "goal": "We decide: do they start at the same place?",
   "steps": [
    "Find the start of the pencil.",
@@ -212,6 +231,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Where do the string and the box stop?"},
   "goal": "We decide: is the string as long as the box?",
   "steps": [
    "They start at the same place.",
@@ -280,6 +300,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 3, "1": "Is the desk longer or shorter than the string?"},
   "goal": "We decide: which is longer, the shelf or the desk?",
   "steps": [
    "The shelf is as long as the string.",
@@ -502,6 +523,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 3, "1": "Is the mat longer or shorter than the string?"},
   "goal": "We decide: which is shorter, the bench or the mat?",
   "steps": [
    "The bench is as long as the string.",
@@ -724,6 +746,7 @@
   }
  },
  "ido-2": {
+  "asks": {"n": 3, "1": "Is the picture longer or shorter than the string?"},
   "goal": "We decide: which is longer, the window or the picture?",
   "steps": [
    "The window is longer than the string.",
@@ -946,6 +969,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 3, "1": "Is the crayon longer or shorter than the string?"},
   "goal": "We decide: which is longer, the ribbon or the crayon?",
   "steps": [
    "The ribbon is longer than the string.",
@@ -1168,6 +1192,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "Is the belt longer or shorter than the string?"},
   "goal": "We decide: which is shorter, the scarf or the belt?",
   "steps": [
    "The scarf is as long as the string.",
@@ -1390,6 +1415,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "Is the stick longer or shorter than the string?"},
   "goal": "We decide: which is longer, the leaf or the stick?",
   "steps": [
    "The leaf is shorter than the string.",
@@ -1612,6 +1638,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 3, "1": "Is the stick longer or shorter than the string?"},
   "goal": "We decide: which is shorter, the broom or the stick?",
   "steps": [
    "The broom is longer than the string.",
@@ -1834,6 +1861,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "Is the pencil longer or shorter than the string?"},
   "goal": "We decide: is the pencil longer or shorter than the book?",
   "steps": [
    "The book is as long as the string.",
@@ -2056,6 +2084,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "Pull the string straight. Does it get longer?"},
   "goal": "We decide: which path is longer, A or B?",
   "steps": [
    "Lay a string on path A. Follow every bend.",
@@ -2234,6 +2263,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Is the string longer or shorter than path B?"},
   "goal": "We decide: which path is longer, A or B?",
   "steps": [
    "Lay a string on path A. Follow every bend.",
@@ -2412,6 +2442,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Which one goes in the middle?"},
   "goal": "We find: the order, shortest first.",
   "steps": [
    "B, the shelf, is shorter than the string.",
@@ -2574,6 +2605,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Which one goes in the middle?"},
   "goal": "We find: the order, longest first.",
   "steps": [
    "C, the rope, is longer than the string.",
@@ -2736,6 +2768,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "Is the board longer or shorter than the string?"},
   "goal": "We decide: is it true? The door is longer than the board.",
   "steps": [
    "The door is as long as the string.",
@@ -2958,6 +2991,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "Is the lamp longer or shorter than the bed?"},
   "goal": "We decide: is it true? The lamp is longer than the bed.",
   "steps": [
    "The lamp is shorter than the string.",
@@ -3174,6 +3208,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Where must the belt stop?"},
   "goal": "We find: one that works.",
   "steps": [
    "Start the belt at the left line.",
@@ -3192,6 +3227,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M40 200h373v40h-373z", "o"], ["path", "M66 193h32v54h-32z", "k"], ["path", "M379 220h.1", "k"], ["path", "M345 220h.1", "k"], ["path", "M311 220h.1", "k"], ["path", "M277 220h.1", "k"]]}]}
  },
  "youdo-2": {
+  "asks": {"n": 3, "2": "Both are as long as the string. What does that tell us?"},
   "goal": "We decide: are the 2 ribbons the same length?",
   "steps": [
    "The red ribbon is as long as the string.",
@@ -3414,6 +3450,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Where should the string start?"},
   "goal": "We find: what is wrong with how Hamad uses the string?",
   "steps": [
    "Hamad starts the string in the middle of the table.",
@@ -3775,6 +3812,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "How can we make a path that is longer?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Go from start to end.",

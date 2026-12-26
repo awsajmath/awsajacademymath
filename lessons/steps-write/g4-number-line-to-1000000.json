@@ -80,6 +80,7 @@
   "answer": "The missing numbers are 4,250, 4,500 and 4,750. Each interval is worth 250."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Is the arrow nearer to 35,000 or to 37,500?"},
   "goal": "We find: about what number the arrow points to.",
   "steps": [
    "The arrow is between 35,000 and 40,000.",
@@ -285,6 +286,7 @@
   "answer": "Draw the arrow halfway between 500,000 and 600,000."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "10 intervals make 100,000. How much is each interval?"},
   "goal": "We find: about what number the arrow points to.",
   "steps": [
    "From 200,000 to 300,000 is 100,000. There are 10 intervals.",
@@ -527,6 +529,7 @@
   "fill": ["950"]
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Is the arrow before or after 65,000?"},
   "goal": "We find: about what number the arrow points to.",
   "steps": [
    "The arrow is between 60,000 and 70,000.",
@@ -578,6 +581,7 @@
   "pic": {"fp": "l6nkx3", "make": [["Take a paper strip. It is the line from 0 to 300,000.", {"k": "bar", "rows": [{"top": "300,000", "parts": [[6, "", "w"]]}]}], ["Fold it into 6 equal parts, like the 6 spaces on the line. 300,000 ÷ 6 = ?", {"k": "bar", "rows": [{"top": "300,000", "parts": [[1, "?", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}], ["Each part is 50,000. Write it on part 1.", {"k": "bar", "rows": [{"top": "300,000", "parts": [[1, "50,000", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}], ["The arrow is at the end of part 4. Count in 50,000s to the end of part 4.", [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"top": "300,000", "parts": [[1, "50,000", "o"], [1, "?", "o"], [1, "?", "o"], [1, "?", "o"], [1, "", "w"], [1, "", "w"]]}]}]]], "see": [["Look at the line. It goes from 0 to 300,000. Find the red arrow.", {"k": "own", "marks": [["ring", 423.3, 24, 41, 82]]}], ["Count the spaces, not the marks. How many equal spaces are there?", {"k": "own", "marks": [["fill", 68.7, 78, 93.8, 16, "o"]]}], ["There are 6 equal spaces. 300,000 ÷ 6 = ?", {"k": "own", "marks": [["t", 115.6, 58, "1", "o", 26], ["t", 209.4, 58, "2", "o", 26], ["t", 303.1, 58, "3", "o", 26], ["t", 396.9, 58, "4", "o", 26], ["t", 490.7, 58, "5", "o", 26], ["t", 584.4, 58, "6", "o", 26], ["t", 162.5, 130, "?", "r", 19]]}], ["Each space is 50,000. Write it under the first mark. What comes next?", {"k": "own", "marks": [["t", 162.5, 130, "50,000", "r", 19], ["t", 256.2, 130, "?", "r", 19]]}], ["Next are 100,000 and 150,000. Jump one more space to the arrow.", {"k": "own", "marks": [["t", 162.5, 130, "50,000", "r", 19], ["t", 256.2, 130, "100,000", "r", 19], ["t", 350.0, 130, "150,000", "r", 19], ["t", 443.8, 130, "?", "r", 19]]}], ["So find the number at the arrow. Is it 240,000? Circle True or False.", [{"k": "own", "marks": [["t", 162.5, 130, "50,000", "r", 19], ["t", 256.2, 130, "100,000", "r", 19], ["t", 350.0, 130, "150,000", "r", 19], ["t", 443.8, 130, "?", "r", 19]], "h": 150}, {"k": "cards", "items": ["True", "False"]}]]], "write": [{"k": "own", "marks": [["ring", 423.3, 24, 41, 82]]}, {"k": "own", "marks": [["t", 115.6, 58, "1", "o", 26], ["t", 209.4, 58, "2", "o", 26], ["t", 303.1, 58, "3", "o", 26], ["t", 396.9, 58, "4", "o", 26], ["t", 490.7, 58, "5", "o", 26], ["t", 584.4, 58, "6", "o", 26], ["t", 162.5, 130, "?", "r", 19]]}, {"k": "own", "marks": [["t", 115.6, 58, "1", "o", 26], ["t", 209.4, 58, "2", "o", 26], ["t", 303.1, 58, "3", "o", 26], ["t", 396.9, 58, "4", "o", 26], ["t", 490.7, 58, "5", "o", 26], ["t", 584.4, 58, "6", "o", 26], ["t", 162.5, 130, "?", "r", 19]]}, {"k": "own", "marks": [["t", 162.5, 130, "50,000", "r", 19], ["t", 256.2, 130, "100,000", "r", 19], ["t", 350.0, 130, "150,000", "r", 19], ["t", 443.8, 130, "?", "r", 19]]}, [{"k": "own", "marks": [["t", 162.5, 130, "50,000", "r", 19], ["t", 256.2, 130, "100,000", "r", 19], ["t", 350.0, 130, "150,000", "r", 19], ["t", 443.8, 130, "200,000", "b", 22]]}, {"k": "cards", "items": ["True", "False"]}]]}
  },
  "youdo-12": {
+  "asks": {"n": 4, "2": "How many jumps of 100,000 make 300,000?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Pick an interval: 100,000.",

@@ -381,6 +381,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "How many boxes are full now?"},
   "goal": "We find: how to show 3 on the five frame.",
   "steps": [
    "Look at the five frame.",
@@ -406,6 +407,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "Where does the candle go?"},
   "goal": "We find: how to draw 1 candle on the cake.",
   "steps": [
    "Look at the cake.",
@@ -430,6 +432,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 3, "2": "When do we stop coloring?"},
   "goal": "We find: how to color 3 cups.",
   "steps": [
    "Look at the 5 cups.",
@@ -456,6 +459,7 @@
   "note": "Any 3 cups colored is right."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "How many candles on the last cake?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick a cake for 1 candle.",
@@ -472,6 +476,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["line", 85.0, 98, 85.0, 58, "b"], ["paint", "M76 41a9 14 0 1 0 18 0a9 14 0 1 0 -18 0z", "y"], ["line", 129.0, 98, 129.0, 58, "b"], ["paint", "M120 41a9 14 0 1 0 18 0a9 14 0 1 0 -18 0z", "y"], ["line", 276.0, 98, 276.0, 58, "r"], ["paint", "M267 41a9 14 0 1 0 18 0a9 14 0 1 0 -18 0z", "y"], ["line", 320.0, 98, 320.0, 58, "r"], ["paint", "M311 41a9 14 0 1 0 18 0a9 14 0 1 0 -18 0z", "y"], ["line", 364.0, 98, 364.0, 58, "r"], ["paint", "M355 41a9 14 0 1 0 18 0a9 14 0 1 0 -18 0z", "y"], ["line", 533.0, 98, 533.0, 58, "g"], ["paint", "M524 41a9 14 0 1 0 18 0a9 14 0 1 0 -18 0z", "y"]]}]}
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "How many spoons go with 2 cups?"},
   "goal": "We find: one that works.",
   "steps": [
    "Pick 2. Draw 2 cups.",

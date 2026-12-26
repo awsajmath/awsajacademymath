@@ -443,6 +443,7 @@
   "note": "This is 1 way. The spotted T-shirt and the flower T-shirt are right too."
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "Which pattern can we match next?"},
   "goal": "We find: the patterns that are the same.",
   "steps": [
    "Look at the stripes. Find more stripes.",
@@ -470,6 +471,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "3": "Does every pattern have a match?"},
   "goal": "We find: the patterns that are the same.",
   "steps": [
    "Look at the checks. Find more checks.",
@@ -497,6 +499,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "What is different on the T-shirts?"},
   "goal": "We find: one that works.",
   "steps": [
    "Color the first T-shirt red, white, red, white.",
@@ -539,6 +542,7 @@
   }
  },
  "youdo-9": {
+  "asks": {"n": 3, "1": "What different pattern can we draw?"},
   "goal": "We find: one that works.",
   "steps": [
    "Pick stripes. Draw stripes on the first T-shirt.",

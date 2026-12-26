@@ -358,6 +358,7 @@
   "fill": ["0.60"]
  },
  "youdo-4": {
+  "asks": {"n": 5, "1": "1 kg costs QR 6. How much do 3 kg cost?"},
   "goal": "We decide: which sentences are true.",
   "steps": [
    "2 kg: 2 × 6 = 12. True.",
@@ -455,6 +456,7 @@
   "fill": ["100", "100"]
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "4 pens cost QR 10. How much do 2 pens cost?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "4 pens cost QR 10.",

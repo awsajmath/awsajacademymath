@@ -99,6 +99,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "Which toy is the teddy?"},
   "goal": "We find: the teddy.",
   "steps": [
    "Look at the 3 toys.",
@@ -273,6 +274,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "Where else can teddy go?"},
   "goal": "We find: the place for teddy: in, behind, on the box.",
   "steps": [
    "Look at teddy and the box.",
@@ -325,6 +327,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "Which part of the table is \"on\"?"},
   "goal": "We find: the place for the ball: on the table.",
   "steps": [
    "Look at the table.",
@@ -402,6 +405,7 @@
   "note": "Any color is right."
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "How many ducks are under something?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Look under the table. Color the duck.",
@@ -419,6 +423,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M67.28 244a25.6 16 0 1 1 51.2 0a25.6 16 0 1 1 -51.2 0z", "y"], ["paint", "M119.76 218.4L131.28 225.44L119.76 229.92z", "o"], ["paint", "M98 223.52a12.8 12.8 0 1 1 25.6 0a12.8 12.8 0 1 1 -25.6 0z", "y"], ["paint", "M80.08 241.44q10.24 11.52 20.48 0", "y"], ["path", "M114 220.96h.1", "k"], ["paint", "M229.28 244a25.6 16 0 1 1 51.2 0a25.6 16 0 1 1 -51.2 0z", "y"], ["paint", "M281.76 218.4L293.28 225.44L281.76 229.92z", "o"], ["paint", "M260 223.52a12.8 12.8 0 1 1 25.6 0a12.8 12.8 0 1 1 -25.6 0z", "y"], ["paint", "M242.08 241.44q10.24 11.52 20.48 0", "y"], ["path", "M276 220.96h.1", "k"], ["paint", "M521.28 244a25.6 16 0 1 1 51.2 0a25.6 16 0 1 1 -51.2 0z", "y"], ["paint", "M573.76 218.4L585.28 225.44L573.76 229.92z", "o"], ["paint", "M552 223.52a12.8 12.8 0 1 1 25.6 0a12.8 12.8 0 1 1 -25.6 0z", "y"], ["paint", "M534.08 241.44q10.24 11.52 20.48 0", "y"], ["path", "M568 220.96h.1", "k"]]}]}
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Where else can a ball go?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a ball on top of the table.",

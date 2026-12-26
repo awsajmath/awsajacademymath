@@ -46,6 +46,7 @@
   "answer": "10 hundredths = 1 tenth."
  },
  "pre-2": {
+  "asks": {"n": 4, "1": "Is the 4 in the tenths or the hundredths?"},
   "goal": "We find: the value of the 4 in 0.34.",
   "steps": [
    "Find the 4 in 0.34.",
@@ -81,6 +82,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "wedo-0": {
+  "asks": {"n": 5, "2": "Which place is the 3 in?"},
   "goal": "We find: the missing parts in 0.137 = 0.1 + ? + ?.",
   "steps": [
    "Write 0.137 in a place value chart.",
@@ -98,6 +100,7 @@
   "answer": "0.137 = 0.1 + 0.03 + 0.007."
  },
  "wedo-1": {
+  "asks": {"n": 6, "2": "Take away 2 hundredths. How many hundredths are left?"},
   "goal": "We find: the missing part in 0.137 = 0.1 + 0.02 + ?.",
   "steps": [
    "Write 0.137 in a place value chart. Write 0.1 and 0.02 under it.",
@@ -153,6 +156,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-1": {
+  "asks": {"n": 6, "3": "Which decimal has a 1 in the third place?"},
   "goal": "We decide: which decimal is 1 thousandth?",
   "steps": [
    "1 thousandth: 1 in the thousandths, the third place after the point.",
@@ -208,6 +212,7 @@
   "keep": [[{"k": "eq", "rows": ["6/10 + 2/100 + 5/1000 = ?"], "size": 32, "h": 210}, {"k": "pv", "cols": "O . t h th", "rows": ["?.6??"], "hl": ["t"]}], [{"k": "eq", "rows": ["6/10 + 2/100 + 5/1000 = ?"], "size": 32, "h": 210}, {"k": "pv", "cols": "O . t h th", "rows": ["?.62?"], "hl": ["h"]}], [{"k": "eq", "rows": ["6/10 + 2/100 + 5/1000 = ?"], "size": 32, "h": 210}, {"k": "pv", "cols": "O . t h th", "rows": ["?.625"], "hl": ["th"]}], [{"k": "eq", "rows": ["6/10 + 2/100 + 5/1000 = ?"], "size": 32, "h": 210}, {"k": "pv", "cols": "O . t h th", "rows": ["?.625"], "hl": ["O"]}], [{"k": "pv", "cols": "O . t h th", "rows": ["0.625"], "hl": ["O"], "h": 210}, {"k": "eq", "rows": ["6/10 + 2/100 + 5/1000 = 0.625"], "size": 32}]]
  },
  "exit-1": {
+  "asks": {"n": 5, "2": "There are no hundredths. What do we write?"},
   "goal": "We find: the number with 2 ones, 4 tenths and 2 thousandths.",
   "steps": [
    "2 ones: write 2 in the ones column.",
@@ -318,6 +323,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Is the 5 in the tenths, hundredths or thousandths?"},
   "goal": "We decide: is each one true or false?",
   "steps": [
    "0.009: the 9 is in the thousandths. It is 9 thousandths. True.",
@@ -480,6 +486,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "The tenths digit is 1. What is the thousandths digit?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Write 4 in the hundredths place.",
@@ -497,6 +504,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["0.143", "0.345", "0.547"]}]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "1": "Which card can be the tenths?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "5 tenths or 7 tenths is too much.",

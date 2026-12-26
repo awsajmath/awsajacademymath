@@ -1,5 +1,6 @@
 {
  "pre-1": {
+  "asks": {"n": 4, "1": "Is the number after 1 more or 1 less?"},
   "goal": "We find: what number comes after 14?",
   "steps": [
    "Find 14 on the track.",
@@ -47,6 +48,7 @@
   "answer": "4 + 3 = 7."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Start at 5. What do we count on to?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -62,6 +64,7 @@
   "answer": "There are 8 counters."
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "Start at 10. What do we count on to?"},
   "goal": "We find: what number is shown?",
   "steps": [
    "The first frame is full: 10.",
@@ -77,6 +80,7 @@
   "answer": "There are 13 counters."
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "One frame is 10. How many counters with the second frame?"},
   "goal": "We find: what number is shown?",
   "steps": [
    "The first frame is full: 10.",
@@ -92,6 +96,7 @@
   "answer": "There are 16 counters."
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "Count on from 10. Which number do we reach?"},
   "goal": "We find: what number is shown?",
   "steps": [
    "The first frame is full: 10.",
@@ -176,6 +181,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-3": {
+  "asks": {"n": 5, "2": "Match the dots. How many dots have no partner?"},
   "goal": "We find: the greater number, 6 or 9.",
   "steps": [
    "Line up 6 dots and 9 dots, one under the other.",
@@ -243,6 +249,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-7": {
+  "asks": {"n": 6, "4": "Count on 2 from 10. Where do we land?"},
   "goal": "We find: Rami's number.",
   "steps": [
    "Read it two times. Teacher reads, class says it back.",
@@ -277,6 +284,7 @@
   "keep": [0, {"k": "gk", "p": [["b10", 0, 1, 5, {}], ["eq", "1 ten and 5 ones = {b:15}", 32]]}, {"k": "gk", "p": [["b10", 0, 1, 8, {}], ["eq", "1 ten and 8 ones = [?]", 32]]}, {"k": "gk", "p": [["row", ["col", ["b10", 0, 1, 5, {}], ["eq", "fifteen = {b:15}", 32]], ["col", ["b10", 0, 1, 8, {}], ["eq", "eighteen = {b:18}", 32]], {"gap": 60}]]}]
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Which number do we write for seven?"},
   "goal": "We find: seven in numerals.",
   "steps": [
    "Read the word: seven.",
@@ -292,6 +300,7 @@
   "keep": [{"k": "gk", "p": [["t", "seven", "k", 60]]}, {"k": "gk", "p": [["cu", [[7, "r"]], {"per": 11}], ["trk", ["1", "2", "3", "4", "5", "6", "7"]]]}, {"k": "gk", "p": [["cu", [[7, "r"]], {"per": 11}], ["eq", "seven = {b:7}", 48]]}]
  },
  "youdo-6": {
+  "asks": {"n": 5, "2": "How many tens and ones are in 41?"},
   "goal": "We find: all the ways to show 14.",
   "steps": [
    "1 ten and 4 ones is 14. Yes.",
@@ -473,6 +482,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "What is the real name for 10 and 7?"},
   "goal": "We decide: is it right to say ten seven?",
   "steps": [
    "The bundle is 10 straws.",
@@ -506,6 +516,7 @@
   "fill": ["17"]
  },
  "youdo-8": {
+  "asks": {"n": 4, "3": "What do 2 tens make?"},
   "goal": "We decide: is Jaber's number 2?",
   "steps": [
    "Each rod is 1 ten.",
@@ -558,6 +569,7 @@
   "pic": {"fp": "hbryd8", "first": true, "make": [["Fill a ten frame. This is 10.", {"k": "gk", "p": [["tf", 10, 0]]}], ["Put 6 more counters on a new frame.", {"k": "gk", "p": [["tf", 10, 6]]}], ["Count on from 10: 11, 12... How many in all?", {"k": "gk", "p": [["tf", 10, 6], ["eq", "10 + 6 = [?]", 38]]}]], "see": [["Look at the column. 10 is 1 ten and 0 ones. The 6 is 6 ones.", {"k": "own"}], ["Add the ones first. What is 0 + 6?", {"k": "own", "marks": [["t", 144, 201, "?", "o", 30], ["ring", 114, 40, 60, 124]]}], ["Now look at the tens. Is anything added to 1 ten?", {"k": "own", "marks": [["t", 80, 201, "?", "o", 30], ["ring", 50, 40, 60, 124]]}], ["So write the ones. Then write the tens.", {"k": "own", "marks": [["t", 80, 201, "?", "o", 30], ["t", 144, 201, "?", "o", 30]]}]], "write": [{"k": "own"}, {"k": "own", "marks": [["t", 144, 201, "6", "b", 44], ["ring", 114, 40, 60, 124]]}, {"k": "own", "marks": [["t", 80, 201, "1", "b", 44], ["t", 144, 201, "6", "b", 44], ["ring", 50, 40, 60, 124]]}, [{"k": "own", "marks": [["t", 80, 201, "1", "b", 44], ["t", 144, 201, "6", "b", 44]], "h": 290}, {"k": "gk", "p": [["eq", "10 + 6 = {b:16}", 38]]}]]}
  },
  "youdo-11": {
+  "asks": {"n": 4, "3": "What is the real name for 10 and 3?"},
   "goal": "We decide: is it right to say ten three?",
   "steps": [
    "The bundle is 10 straws.",

@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 5, "3": "Where do we stop counting?"},
   "goal": "We find: how many vertices the shape has.",
   "steps": [
    "A vertex is a corner where 2 sides meet.",
@@ -17,6 +18,7 @@
   "answer": "The shape has 5 vertices."
  },
  "youdo-6": {
+  "asks": {"n": 5, "3": "Is the sun in the house?"},
   "goal": "We decide: is the sun a part of the house?",
   "steps": [
    "The house is the whole.",
@@ -66,6 +68,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-3": {
+  "asks": {"n": 5, "2": "A part is one piece. What is the whole?"},
   "goal": "We decide: is the whole all of it?",
   "steps": [
    "A part is a piece of the tower.",
@@ -81,6 +84,7 @@
   "answer": "True. The whole is all of it."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Is a shoe a part of the hand?"},
   "goal": "We find: all the parts of a hand.",
   "steps": [
    "The hand is the whole.",
@@ -98,6 +102,7 @@
   "keep": [{"k": "gk", "p": [["em", "✋", "the whole: a hand", 110]]}, {"k": "gk", "p": [["row", ["em", "✋", "the whole", 84], ["em", "☝️", "finger", 72], ["em", "👍", "thumb", 72], ["em", "💅", "nail", 72], {"gap": 24}]]}, {"k": "gk", "p": [["row", ["em", "✋", "the whole", 100], ["em", "👟", "shoe: not on the hand", 100], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["em", "☝️", "finger", 72], ["em", "👍", "thumb", 72], ["em", "💅", "nail", 72], ["em", "👟", "shoe", 72], {"gap": 30}], ["opt", ["finger", "thumb", "nail", "shoe"], {}]]}]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "The tree is the whole. What are 2 of its parts?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick a whole thing: a tree.",
@@ -251,6 +256,7 @@
   "fill": ["5"]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Is 1 slice all of the pizza, or a piece?"},
   "goal": "We decide: is a slice a part or the whole?",
   "steps": [
    "The whole pizza is all the slices together.",
@@ -274,6 +280,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 6, "4": "Are the tree and the car in the house?"},
   "goal": "We find: the parts of the house.",
   "steps": [
    "The house is the whole.",
@@ -316,6 +323,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 6, "4": "Is the ball in the house?"},
   "goal": "We find: the parts of the house.",
   "steps": [
    "The house is the whole.",
@@ -358,6 +366,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 5, "3": "Is the bird a part of the tree?"},
   "goal": "We find: the parts of the tree.",
   "steps": [
    "The tree is the whole.",
@@ -390,6 +399,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 6, "4": "Is the house in the car?"},
   "goal": "We find: the parts of the car.",
   "steps": [
    "The car is the whole.",
@@ -492,6 +502,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "Is 4 in the top bar or in a bar under it?"},
   "goal": "We decide: is 4 the whole?",
   "steps": [
    "The top bar is as long as both parts.",
@@ -522,6 +533,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 3, "1": "The whole is 20. Which numbers are the parts?"},
   "goal": "We find: the greater part.",
   "steps": [
    "20 is the whole. It is not a part.",
@@ -576,6 +588,7 @@
     ["So write the number in the whole circle.", [{"k": "own", "marks": [["ring", 36, 1, 58, 58], ["t", -16, 97, "part", "r", 32], ["t", 146, 97, "part", "r", 32], ["t", 122, 16, "whole", "b", 32]], "crop": [-34, -4, 198, 136], "h": 300}, {"k": "eq", "rows": ["4 + 3 = ?"]}]]]}
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "5 of the 8 cubes are red. How many are left?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "The whole tower is 8 cubes.",

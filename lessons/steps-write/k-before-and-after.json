@@ -45,6 +45,7 @@
   "answer": "6 + 3 = 9."
  },
  "warm-0": {
+  "asks": {"n": 4, "2": "We counted 6. What numbers come next?"},
   "goal": "We find: how many stars?",
   "steps": [
    "Touch each star once.",
@@ -61,6 +62,7 @@
   "answer": "There are 8 stars."
  },
  "warm-1": {
+  "asks": {"n": 4, "3": "What number is the last cup?"},
   "goal": "We find: how many cups fill the pitcher.",
   "steps": [
    "The pitcher is full of water.",
@@ -110,6 +112,7 @@
   "box": ["30"]
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "When does the morning start?"},
   "goal": "We decide: what do we do first in the morning?",
   "steps": [
    "Look at bed: the sky is dark. It is night.",
@@ -134,6 +137,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "Which is earlier: breakfast or school?"},
   "goal": "We find: what happens before school.",
   "steps": [
    "Before means earlier.",
@@ -164,6 +168,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "What do we do after breakfast?"},
   "goal": "We find: the order of the 3 pictures.",
   "steps": [
    "The day starts when we wake up.",
@@ -201,6 +206,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "Which is first: wake up or breakfast?"},
   "goal": "We find: what we do after breakfast.",
   "steps": [
    "After means later.",
@@ -231,6 +237,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Which is first? Which is last?"},
   "goal": "We decide: is Rashid's order right?",
   "steps": [
    "Bed has a dark sky. It is night.",
@@ -262,6 +269,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "When is the sky light?"},
   "goal": "We find: when we go to bed.",
   "steps": [
    "Look at the picture. The sky is dark.",
@@ -292,6 +300,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "At night, what do we do first?"},
   "goal": "We decide: do we brush our teeth before or after bed?",
   "steps": [
    "Think about night time.",
@@ -323,6 +332,7 @@
   "fill": ["before"]
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "Where are we when the day starts?"},
   "goal": "We find: what happens first.",
   "steps": [
    "Look at both pictures.",
@@ -359,6 +369,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "Which is first? Which is last?"},
   "goal": "We find: the order of the 3 pictures.",
   "steps": [
    "The day starts when we wake up.",
@@ -396,6 +407,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "Which is first: breakfast or school?"},
   "goal": "We decide: do we eat breakfast before or after school?",
   "steps": [
    "Think about the morning.",
@@ -433,6 +445,7 @@
   "fill": ["before"]
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "When does the day start?"},
   "goal": "We find: when we eat breakfast.",
   "steps": [
    "Look at the picture. The sun is up.",
@@ -463,6 +476,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Which is first: wake up or school?"},
   "goal": "We decide: is Khawla right?",
   "steps": [
    "Khawla puts school first and wake up next.",
@@ -493,6 +507,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 5, "1": "Is bed in the morning or evening?"},
   "goal": "We find: all the things we do in the morning.",
   "steps": [
    "A is wake up. The sun is up: morning.",
@@ -525,6 +540,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Is the sky light or dark at bedtime?"},
   "goal": "We find: the order of the 3 pictures.",
   "steps": [
    "The day starts when we wake up.",
@@ -562,6 +578,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "What can you do after school?"},
   "goal": "We decide: what do I do after school?",
   "steps": [
    "After means later.",
@@ -598,6 +615,7 @@
   "note": "Any activity that comes after school is right."
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "Which is first? Which is last?"},
   "goal": "We find: the order of the 3 pictures.",
   "steps": [
    "The day starts when we wake up.",
@@ -652,6 +670,7 @@
   "keep": [{"k": "own", "marks": []}, {"k": "gk", "p": [["trk", ["?", "school"], {}], ["t", "What comes before school?", "n", 30]]}, {"k": "own", "marks": [["ring", 94, 6, 38, 38]]}, [{"k": "own", "marks": [["ring", -6, -6, 146, 200, "b"]], "h": 210, "crop": [-14, -14, 302, 216]}, {"k": "gk", "p": [["trk", ["wake up", "school"], {"now": 0}], ["t", "First I wake up. Then school.", "n", 26]]}]]
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Which is first: school or bed?"},
   "goal": "We decide: do we go to bed before or after school?",
   "steps": [
    "Think about one day.",
@@ -672,6 +691,7 @@
   ]
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "When does the sky get dark?"},
   "goal": "We find: when we wake up.",
   "steps": [
    "Look at the picture. The sky is light.",

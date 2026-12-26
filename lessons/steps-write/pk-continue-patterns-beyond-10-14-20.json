@@ -474,6 +474,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Which numbers are between 16 and 20?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Start at 16. Count on.",
@@ -491,6 +492,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M327 3h66v82h-66z", "y"], ["t", 360.0, 44, "17", "k", 36], ["paint", "M87 3h66v82h-66z", "y"], ["t", 120.0, 44, "18", "k", 36], ["paint", "M487 3h66v82h-66z", "y"], ["t", 520.0, 44, "19", "k", 36]]}]}
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Which number is just before 16?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Circle tower 16.",

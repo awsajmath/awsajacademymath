@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 4, "2": "Which number goes on the bottom: 1 or 3?"},
   "goal": "We find: the fraction that is shaded.",
   "steps": [
    "Count the equal parts: 3.",
@@ -18,6 +19,7 @@
   "keep": [{"k": "own", "marks": [["t", 84, 45, "1", "k", 25], ["t", 59, 88, "2", "k", 25], ["t", 34, 45, "3", "k", 25]], "h": 300}, {"k": "own", "marks": [["t", 84, 45, "1", "k", 25]], "h": 300}, [{"k": "own", "h": 220}, {"k": "gk", "p": [["eq", "1/3", 60]]}], [{"k": "own", "h": 220}, {"k": "gk", "p": [["eq", "{b:1/3}", 60]]}, {"k": "gk", "p": [["t", "one third", "b", 28]]}]]
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Is 2⁄3 a unit fraction?"},
   "goal": "We find: the unit fractions.",
   "steps": [
    "A unit fraction has 1 on top.",
@@ -53,6 +55,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 5, "3": "Which number goes on the bottom: 1 or 4?"},
   "boxes": ["4", "1", "4"],
   "goal": "We find: the fraction of the triangle that Amir shades.",
   "steps": [
@@ -71,6 +74,7 @@
   "answer": "1/4 of the triangle is shaded."
  },
  "ido-1": {
+  "asks": {"n": 5, "3": "Where do we write the 3: top or bottom?"},
   "boxes": ["3", "1", "3"],
   "goal": "We find: the fraction that is shaded.",
   "steps": [
@@ -125,6 +129,7 @@
   "fill": ["1", "1", "1"]
  },
  "pre-2": {
+  "asks": {"n": 5, "3": "Are part 1 and part 2 the same size?"},
   "goal": "We decide: are the parts equal?",
   "steps": [
    "Look at the 2 parts.",
@@ -140,6 +145,7 @@
   "answer": "No, the parts are not equal."
  },
  "wedo-0": {
+  "asks": {"n": 5, "3": "There are 3 balls. 1 is circled. Which number goes on top?"},
   "goal": "We find: the fraction that is circled.",
   "steps": [
    "Count all the balls: 3.",
@@ -157,6 +163,7 @@
   "answer": "1/3 is circled."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Which number is on top in a unit fraction?"},
   "goal": "We decide: is 2/4 a unit fraction?",
   "steps": [
    "Count the shaded parts: 2.",
@@ -191,6 +198,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "1 is on top. Is 1⁄4 a unit fraction?"},
   "goal": "We decide: is 1/4 a unit fraction?",
   "steps": [
    "Check: the 4 parts are equal.",
@@ -225,6 +233,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 5, "4": "What fraction is 1 of 2 equal parts?"},
   "goal": "We find: 2 equal parts of the square, and the fraction for 1 part.",
   "steps": [
    "Draw 1 line through the middle of the square.",
@@ -243,6 +252,7 @@
   "answer": "1/2 of the square is shaded."
  },
  "youdo-0": {
+  "asks": {"n": 5, "4": "What do we call 1 of 2 equal parts?"},
   "boxes": ["2", "1", "2"],
   "goal": "We find: the fraction that is shaded.",
   "steps": [
@@ -261,6 +271,7 @@
   "answer": "1/2 of the kite is shaded."
  },
  "youdo-1": {
+  "asks": {"n": 5, "3": "What goes on top, and what goes on the bottom?"},
   "boxes": ["4", "4"],
   "goal": "We find: the fraction that is circled.",
   "steps": [
@@ -279,6 +290,7 @@
   "keep": [{"k": "gk", "p": [["row", ["t", "🍎", "k", 30], ["t", "🍎", "k", 30], ["t", "🍎", "k", 30], ["t", "🍎", "k", 30], {"gap": 50}], ["eq", "4 apples", 32]]}, {"k": "gk", "p": [["row", ["t", "🍎", "k", 30], ["t", "🍎", "k", 30], ["t", "🍎", "k", 30], ["t", "🍎", "k", 30], {"gap": 50}], ["fr", [[0, 4]]], ["t", "4 equal parts", "k", 26]]}, {"k": "gk", "p": [["row", ["grp", 1, 1, {"t": "🍎"}], ["t", "🍎", "k", 30], ["t", "🍎", "k", 30], ["t", "🍎", "k", 30], {"gap": 50}], ["eq", "1 circled", 32]]}, 2, {"k": "gk", "p": [["row", ["grp", 1, 1, {"t": "🍎"}], ["t", "🍎", "k", 30], ["t", "🍎", "k", 30], ["t", "🍎", "k", 30], {"gap": 50}], ["fr", [[1, 4, "1/4"]]], ["t", "1/4 is circled", "b", 34]]}]
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "There are 5 equal parts. Where do we write the 5?"},
   "goal": "We find: the fraction that is shaded.",
   "steps": [
    "Count all the parts of the bar: 5.",
@@ -295,6 +307,7 @@
   "answer": "1/5 of the bar is shaded."
  },
  "youdo-3": {
+  "asks": {"n": 4, "0": "A: are the parts equal?"},
   "goal": "We find: the shapes with 1 equal part shaded.",
   "steps": [
    "A: are the parts equal? Yes. 1 is shaded. Circle A.",
@@ -312,6 +325,7 @@
   "answer": "Circle A and C."
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "2⁄3 has 2 on top. Is it a unit fraction?"},
   "goal": "We find: the unit fractions.",
   "steps": [
    "A unit fraction has 1 on top.",
@@ -347,6 +361,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "1 of 3 equal groups is circled. What fraction is it?"},
   "goal": "We find: the fraction that is circled.",
   "steps": [
    "Count the groups, not the balls: 3.",
@@ -381,6 +396,7 @@
   "fill": ["1", "3"]
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "What do we call 1 of 3 equal parts?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a bar. Make 3 equal parts. Shade 1.",
@@ -398,6 +414,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M27.0 70h87.66666666666667v90h-87.66666666666667z", "r"], ["path", "M27 70h87.67v90h-87.67zM114.67 70h87.67v90h-87.67zM202.33 70h87.67v90h-87.67z", "k"], ["paint", "M353.0 70h43.833333333333336v90h-43.833333333333336z", "b"], ["path", "M353 70h43.83v90h-43.83zM396.83 70h43.83v90h-43.83zM440.67 70h43.83v90h-43.83zM484.5 70h43.83v90h-43.83zM528.33 70h43.83v90h-43.83zM572.17 70h43.83v90h-43.83z", "k"]]}, {"k": "eq", "rows": ["1/3", "1/6"]}]]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "What number must be on top in a unit fraction?"},
   "goal": "We decide: is Nouf right that 2/3 is a unit fraction?",
   "steps": [
    "Look at 2/3: the top number is 2.",
@@ -560,6 +577,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "There are 12 counters in 3 rows. How many in each row?"},
   "goal": "We find: one that works.",
   "steps": [
    "There are 12 counters in 3 rows.",

@@ -458,6 +458,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "How can the next frame look different?"},
   "goal": "We find: one that works.",
   "steps": [
    "Put 3 counters in the first 3 boxes.",
@@ -475,6 +476,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M121 45a31 31 0 1 0 62 0a31 31 0 1 0 -62 0z", "r"], ["paint", "M205 45a31 31 0 1 0 62 0a31 31 0 1 0 -62 0z", "r"], ["paint", "M289 45a31 31 0 1 0 62 0a31 31 0 1 0 -62 0z", "r"], ["paint", "M121 155a31 31 0 1 0 62 0a31 31 0 1 0 -62 0z", "r"], ["paint", "M289 155a31 31 0 1 0 62 0a31 31 0 1 0 -62 0z", "r"], ["paint", "M457 155a31 31 0 1 0 62 0a31 31 0 1 0 -62 0z", "r"]]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "How else can we show 3?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Circle 3.",

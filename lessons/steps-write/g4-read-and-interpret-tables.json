@@ -102,6 +102,7 @@
   "keep": [{"k": "own", "marks": [["ring", 10, 64, 158, 48], ["ring", 10, 120, 158, 48]]}, {"k": "own", "marks": [["ring", 178, 64, 168, 48], ["ring", 178, 120, 168, 48]]}, {"k": "bar", "rows": [{"lab": "blue", "parts": [[17, "17", "b"]]}, {"lab": "red", "parts": [[3, "3", "r"], [14, "?", "n", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "blue", "parts": [[17, "17", "b"]]}, {"lab": "red", "parts": [[3, "3", "r"], [14, "?", "n", "d"]]}]}, {"k": "eq", "rows": ["17 − 3 = ?"]}], [{"k": "bar", "rows": [{"lab": "blue", "parts": [[17, "17", "b"]]}, {"lab": "red", "parts": [[3, "3", "r"], [14, "14 more", "n", "d"]]}]}, {"k": "eq", "rows": ["17 − 3 = 14"]}]]
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "Which number is in the Thursday row?"},
   "goal": "We find: how many people swim on Thursday.",
   "steps": [
    "Find Thu in the Day column.",
@@ -140,6 +141,7 @@
   "seePics": [-1, {"k": "story", "nums": ["103"], "q": "103 people swim on the weekend (Fri and Sat). Find how many swim on Friday."}, [{"k": "own", "h": 250, "marks": [["ring", 6.0, 306.0, 281.6, 96.0]]}, {"k": "eq", "rows": ["Fri + Sat = 103"]}], {"k": "bar", "rows": [{"top": "103", "parts": [[62, "Fri: ?", "w", "d"], [41, "Sat: 41", "b"]]}]}, [{"k": "bar", "rows": [{"top": "103", "parts": [[62, "Fri: ?", "w", "d"], [41, "Sat: 41", "b"]]}]}, {"k": "eq", "rows": ["103 − 41 = ?"]}], [{"k": "bar", "rows": [{"top": "103", "parts": [[62, "Fri: ?", "w", "d"], [41, "Sat: 41", "b"]]}]}, {"k": "eq", "rows": ["103 − 41 = ?"]}]]
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "Which number is in the same row as banana?"},
   "goal": "We find: how many children chose banana.",
   "steps": [
    "Find banana in the Fruit column.",
@@ -265,6 +267,7 @@
   "answer": "2 + 3 = 5. 5 children saw more than 3 birds."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Is 120° more or less than a right angle?"},
   "goal": "We decide: is 120° acute, right or obtuse?",
   "steps": [
    "A right angle is 90°.",
@@ -334,6 +337,7 @@
   "fill": ["46"]
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "Which runner has the smallest time?"},
   "goal": "We decide: did Omar win the race?",
   "steps": [
    "The numbers are seconds. Fewer seconds means faster.",
@@ -372,6 +376,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 3, "2": "Which time is the smallest?"},
   "goal": "We find: the winner of the 50 m run.",
   "steps": [
    "The numbers are seconds. Fewer seconds means faster.",
@@ -419,6 +424,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 sandwiches + 1 juice + ? fruit cups = QR 15"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2 sandwiches + 1 juice + ? fruit cups = QR 15"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 sandwiches + 1 juice + ? fruit cups = QR 15"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 sandwiches + 1 juice + ? fruit cups = QR 15"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 sandwiches + 1 juice + 0 fruit cups = QR 15", "1 sandwich + 3 juices + 0 fruit cups = QR 15", "0 sandwiches + 1 juice + 3 fruit cups = QR 15"]}]]}
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "Which number has 3 tens?"},
   "goal": "We find: the day with the most books.",
   "steps": [
    "Compare the tens first. 14 and 17 have 1 ten.",
@@ -450,6 +456,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "In 4B, are there more girls or more boys?"},
   "goal": "We decide: which classes have more girls than boys?",
   "steps": [
    "4A: 13 girls > 12 boys. Yes.",
@@ -481,6 +488,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 3, "1": "Which numbers can “5 or more” mean?"},
   "goal": "We decide: why is Tamim wrong?",
   "steps": [
    "Tamim says exactly 5 birds. Exactly 5 means only 5.",

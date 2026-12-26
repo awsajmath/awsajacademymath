@@ -415,6 +415,7 @@
   "note": "Any thing that is smaller than the box is right."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How do we draw a bigger cup?"},
   "goal": "We find: one that works.",
   "steps": [
    "Look at the cup in the middle.",

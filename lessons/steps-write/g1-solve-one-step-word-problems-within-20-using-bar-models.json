@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 5, "3": "We counted 2 sides. How many with one more?"},
   "goal": "We find: how many sides the triangle has.",
   "steps": [
    "Count only the straight lines, not the corners.",
@@ -61,6 +62,7 @@
   "answer": "12 − 4 = 8."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "We said 6, 7, 8, 9. How many did we count on?"},
   "goal": "We find: the other part when the whole is 9 and one part is 5.",
   "steps": [
    "The whole is 9. One part is 5.",
@@ -77,6 +79,7 @@
   "answer": "The other part is 4."
  },
  "wedo-2": {
+  "asks": {"n": 5, "1": "Which number is the whole: 6 or 11?"},
   "goal": "We find: how many books Huda got. 6 + ? = 11",
   "steps": [
    "Huda has 6 books first. Now Huda has 11.",
@@ -335,6 +338,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? − ? = 8 birds"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? − ? = 8 birds"]}], [{"k": "own"}, {"k": "eq", "rows": ["? − 7 = 8 birds"]}], {"k": "own"}, [{"k": "own", "marks": [["t", 154, 42, "15", "r", 40], ["t", 80, 118, "7", "r", 40], ["t", 486, 42, "12", "b", 40], ["t", 412, 118, "4", "b", 40]]}, {"k": "eq", "rows": ["15 − 7 = 8 birds", "12 − 4 = 8 birds"]}]]}
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Start at 10. What numbers do we say for 4 more?"},
   "goal": "We find: how many dots.",
   "steps": [
    "The full frame is 1 ten: 10.",
@@ -403,6 +407,7 @@
   "seePics": [{"k": "gk", "p": ["t", "Find how many cars there are in all.", "k", 26]}, {"k": "story", "nums": ["7", "8"], "q": "Find how many cars there are in all."}, {"k": "bar", "rows": [{"parts": [[7, "7", "r"], [8, "8", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[7, "7", "r"], [8, "8", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["7 + 8 = ?"]}], {"k": "line", "lo": 7, "hi": 16, "step": 1, "lab": 1, "jumps": [[8, 9, "1"], [9, 10, "2"], [10, 11, "3"], [11, 12, "4"], [12, 13, "5"], [13, 14, "6"], [14, 15, "7"]], "ask": [15], "ring": [8]}, [{"k": "bar", "rows": [{"parts": [[7, "7", "r"], [8, "8", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["7 + 8 = ?"]}]]
  },
  "youdo-7": {
+  "asks": {"n": 5, "2": "There are 18 cookies. Can 27 cookies be left?"},
   "goal": "We decide: is 18 + 9 = 27 true for this story?",
   "steps": [
    "18 is all the cookies. 9 is one part.",

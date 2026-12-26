@@ -99,6 +99,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "What can we look at to check?"},
   "goal": "We find: if the balls are the same or different.",
   "steps": [
    "Look at the 2 balls.",
@@ -147,6 +148,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 3, "2": "What size is the other bear?"},
   "goal": "We find: which bear is small and which is big.",
   "steps": [
    "Look at the 2 bears.",
@@ -400,6 +402,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "How many stars are smaller?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Look at the red star.",
@@ -447,6 +450,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-6, -2, 328, 172]}, {"k": "own", "crop": [-6, -2, 328, 172], "marks": [["path", "M14 38h130a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-130a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "y"], ["path", "M242 97h56a14 14 0 0 1 14 14v26a14 14 0 0 1 -14 14h-56a14 14 0 0 1 -14 -14v-26a14 14 0 0 1 14 -14Z", "y"]]}, {"k": "own", "crop": [-6, -2, 328, 172], "marks": [["path", "M14 38h130a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-130a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "youdo-6": {
+  "asks": {"n": 4, "3": "Which ball is the biggest?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a small ball.",

@@ -443,6 +443,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 3, "1": "Which things make a group of 3?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Count the balls: 1, 2. Circle them.",
@@ -458,6 +459,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 49, 18, 232, 120, "b"], ["paint", "M342 240a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "r"], ["paint", "M437 240a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "r"], ["paint", "M532 240a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "r"]]}]}
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "How else can we show 2?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 2 dots on the first card.",

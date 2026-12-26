@@ -47,6 +47,7 @@
   "answer": "8 + 5 = 13."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "The shape has 3 sides. How many corners does it have?"},
   "goal": "We decide: is this shape a triangle?",
   "steps": [
    "Number each side as you count it: 1, 2, 3.",
@@ -96,6 +97,7 @@
   "answer": "A square-based pyramid has 5 vertices."
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "Which shape has a curved surface?"},
   "goal": "We find: the odd one out.",
   "steps": [
    "A, B and C are pyramids. Their faces are all flat.",
@@ -191,6 +193,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "What is the same about all 3 shapes?"},
   "goal": "We find: the rule for the set.",
   "steps": [
    "The set has a cylinder, a sphere and a cone.",
@@ -207,6 +210,7 @@
   "answer": "The rule is curved surface."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "C has a point. Why is it not a cone?"},
   "goal": "We find: which shape is a cone.",
   "steps": [
    "A cone has 1 point and a round bottom.",
@@ -313,6 +317,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 5, "3": "E has a point. Does it have a curved side too?"},
   "goal": "We find: which shapes have a curved surface.",
   "steps": [
    "A and D have only flat faces.",
@@ -801,6 +806,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "Which shape has only flat faces?"},
   "goal": "We find: the odd one out.",
   "steps": [
    "A, C and D are cylinders. They have a curved surface.",
@@ -1165,6 +1171,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 5, "1": "Do A, C and E roll or slide?"},
   "goal": "We find: which shapes roll.",
   "steps": [
    "A shape rolls on a curved surface.",
@@ -1623,6 +1630,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 5, "3": "How many vertices does the square-based pyramid have?"},
   "goal": "We decide: are all the shapes in the right group?",
   "steps": [
    "The sphere and the cylinder have 0 vertices. They fit.",
@@ -2326,6 +2334,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 5, "1": "How many faces do 4 triangles and 1 square make?"},
   "goal": "We find: which shapes have 6 faces.",
   "steps": [
    "A and C have 6 faces.",
@@ -2870,6 +2879,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "Which shape has a curved surface?"},
   "goal": "We find: the shape that can go in the group.",
   "steps": [
    "The rule is: has a curved surface.",
@@ -3172,6 +3182,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 5, "2": "Which shapes have a triangle face?"},
   "goal": "We find: our own rule, the labels and the sort.",
   "steps": [
    "Look at all the shapes. Pick a rule about the faces.",
@@ -3887,6 +3898,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "A and B are cubes. How is C different?"},
   "goal": "We find: the odd one out.",
   "steps": [
    "A is a cube. It has flat faces.",
@@ -4266,6 +4278,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 5, "2": "What kind of side does A have?"},
   "goal": "We find: the shapes with a curved surface.",
   "steps": [
    "B has only flat faces.",
@@ -4775,6 +4788,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Which shape in the rolls group has only flat faces?"},
   "goal": "We decide: is Khawla right?",
   "steps": [
    "The ball has a curved surface. It rolls.",
@@ -6424,6 +6438,7 @@
   ]
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "Which shape has a curved surface?"},
   "goal": "We find: the shape that rolls.",
   "steps": [
    "A shape rolls on a curved surface.",
@@ -6764,6 +6779,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "Which shape is different? What does it have?"},
   "goal": "We find: the odd one out and why.",
   "steps": [
    "Look at A and B. They have flat faces and straight edges.",
@@ -7152,6 +7168,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "3": "A and B are flat. Which shape has a curved surface?"},
   "goal": "We find: the shape that can go in the group.",
   "steps": [
    "The rule is: has a curved surface.",
@@ -7454,6 +7471,7 @@
   }
  },
  "youdo-9": {
+  "asks": {"n": 5, "3": "How many faces do 4 triangles and 1 square make?"},
   "goal": "We find: which shapes have 6 faces.",
   "steps": [
    "A, C and D have 6 faces.",
@@ -8028,6 +8046,7 @@
   }
  },
  "youdo-10": {
+  "asks": {"n": 4, "3": "Which shape goes with the cone?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Look at the cube. It has 6 faces.",

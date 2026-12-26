@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 5, "4": "What do we call a shape with 5 straight sides?"},
   "goal": "We find: a shape with 5 straight sides and its name.",
   "steps": [
    "Use a ruler. Join the dots with straight lines.",
@@ -19,6 +20,7 @@
   "keep": [{"k": "gk", "p": [["grid", 10, 6, {"d": [[5, 1], [8, 3], [7, 5], [3, 5], [2, 3]], "a": [[5, 1, 8, 3]]}]]}, {"k": "gk", "p": [["grid", 10, 6, {"d": [[5, 1], [8, 3], [7, 5], [3, 5], [2, 3]], "a": [[5, 1, 8, 3], [8, 3, 7, 5], [7, 5, 3, 5], [3, 5, 2, 3]]}]]}, {"k": "gk", "p": [["grid", 10, 6, {"d": [[5, 1], [8, 3], [7, 5], [3, 5], [2, 3]], "p": [[[[5, 1], [8, 3], [7, 5], [3, 5], [2, 3]], "b"]]}]]}, {"k": "gk", "p": [["grid", 10, 6, {"d": [[5, 1], [8, 3], [7, 5], [3, 5], [2, 3]], "p": [[[[5, 1], [8, 3], [7, 5], [3, 5], [2, 3]], "b"]]}]]}, {"k": "gk", "p": [["grid", 10, 6, {"d": [[5, 1], [8, 3], [7, 5], [3, 5], [2, 3]], "p": [[[[5, 1], [8, 3], [7, 5], [3, 5], [2, 3]], "b"]]}]]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "The side lengths are the same. Are the rectangles the same?"},
   "goal": "We decide: can you draw 2 rectangles that are the same?",
   "steps": [
    "Use a ruler. Draw a rectangle.",
@@ -57,6 +59,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 12, "11": "Are the numbers of sides and vertices the same?"},
   "goal": "We find: how to draw a rectangle, and its sides and vertices.",
   "steps": [
    "Start on the green dot.",
@@ -76,6 +79,7 @@
   "answer": "For example, a rectangle 6 squares long and 3 squares tall: it has 4 sides and 4 vertices."
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "Both shapes have 3 straight sides. What are they called?"},
   "goal": "We find: 2 shapes with 3 straight sides, and their name.",
   "steps": [
    "Use a ruler. Draw 3 straight sides. Count: 1, 2, 3.",
@@ -92,6 +96,7 @@
   "answer": "They are triangles."
  },
  "pre-0": {
+  "asks": {"n": 4, "1": "Are the 4 sides the same length?"},
   "goal": "We decide: is it a square?",
   "steps": [
    "Count the sides: 4.",
@@ -108,6 +113,7 @@
   "answer": "Yes, it is a square, because a turned square is still a square."
  },
  "pre-1": {
+  "asks": {"n": 8, "7": "We counted each side once. How many sides in all?"},
   "goal": "We find: how many sides a hexagon has.",
   "steps": [
    "Put a finger on one side. Mark the start.",
@@ -122,6 +128,7 @@
   "answer": "A hexagon has 6 sides."
  },
  "pre-2": {
+  "asks": {"n": 5, "4": "We counted each corner once. How many vertices in all?"},
   "goal": "We find: how many vertices a triangle has.",
   "steps": [
    "A vertex is where 2 sides meet.",
@@ -137,6 +144,7 @@
   "answer": "A triangle has 3 vertices."
  },
  "wedo-0": {
+  "asks": {"n": 16, "15": "Does a hexagon have the same number of sides and vertices?"},
   "goal": "We find: how to draw a hexagon, and its sides and vertices.",
   "steps": [
    "Use a ruler. Join the dots with straight lines.",
@@ -154,6 +162,7 @@
   "answer": "For example, an L shape: a hexagon has 6 sides and 6 vertices."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Are the sides of Nouf's shape straight?"},
   "goal": "We decide: is Nouf's shape a triangle?",
   "steps": [
    "A triangle has 3 straight sides.",
@@ -170,6 +179,7 @@
   "answer": "No, it is not a triangle, because the sides are not straight."
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "How many sides does a kite have?"},
   "goal": "We find: a shape with 4 vertices that is not a square or a rectangle.",
   "steps": [
    "Draw 4 dots for the 4 vertices.",
@@ -208,6 +218,7 @@
   "note": "Many shapes are correct: any shape with 4 straight sides that is not a square or a rectangle."
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "How many sides can you see? Is it more than 3?"},
   "goal": "We decide: can Mo's shape be a triangle?",
   "steps": [
    "A triangle has just 3 sides.",
@@ -239,6 +250,7 @@
   "fill": ["4"]
  },
  "youdo-0": {
+  "asks": {"n": 12, "11": "Does a square have the same number of sides and vertices?"},
   "goal": "We find: how to draw a square, and its sides and vertices.",
   "steps": [
    "Start on a dot.",
@@ -294,6 +306,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 10, "9": "Are the numbers of sides and vertices the same?"},
   "goal": "We find: how to draw a tall, thin triangle, and its sides and vertices.",
   "steps": [
    "Pick 2 dots close together at the bottom.",
@@ -312,6 +325,7 @@
   "answer": "A tall, thin triangle has 3 sides and 3 vertices."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "How many equal sides does each square have?"},
   "goal": "We find: 2 different squares, and how many sides each has.",
   "steps": [
    "Use a ruler. Draw a small square: 2 by 2.",
@@ -329,6 +343,7 @@
   "answer": "For example, a 2 by 2 and a 4 by 4 square: each square has 4 sides."
  },
  "youdo-4": {
+  "asks": {"n": 5, "3": "Each hexagon has 6 sides. How many vertices does it have?"},
   "goal": "We find: 2 different hexagons, and how many sides each has.",
   "steps": [
    "Draw a hexagon. Count each side: 1 to 6.",
@@ -347,6 +362,7 @@
   "answer": "Each hexagon has 6 sides and 6 vertices."
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "How many sides does a triangle have? Is it 4?"},
   "goal": "We decide: is Saad right that it is a triangle?",
   "steps": [
    "Mark each side.",
@@ -364,6 +380,7 @@
   "answer": "No, Saad is not right: it has 4 sides, so it is not a triangle."
  },
  "youdo-6": {
+  "asks": {"n": 5, "0": "A shape has 8 vertices. How many sides does it have?"},
   "goal": "We find: a shape with 8 vertices and its name.",
   "steps": [
    "8 vertices means 8 sides.",
@@ -381,6 +398,7 @@
   "answer": "It is an octagon."
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "What can we call a shape like this?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 4 dots.",
@@ -414,6 +432,7 @@
   "answer": "10 − 3 = 7."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "41 and 40 have the same tens. What do we compare next?"},
   "goal": "We find: 41, 14 and 40 in order, smallest first.",
   "steps": [
    "Compare the tens: 4, 1 and 4.",
@@ -445,6 +464,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["row", ["clk", 5, 0, {"lab": "5 o’clock"}], ["clk", null, 0, {"lab": "?"}], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["clk", 5, 0, {"lab": "5 o’clock"}], ["clk", 6, 0, {"lab": "6 o’clock"}], {"gap": 40}], ["eq", "1 hour after: {b:6 o’clock}", 28]]}]
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "What is the order from tall to short?"},
   "goal": "We find: who is the shortest.",
   "steps": [
    "Ali is taller than Omar.",
@@ -461,6 +481,7 @@
   "keep": [0, 1, 1, {"k": "gk", "p": [["row", ["sh", [[30, 0], [70, 0], [70, 100], [30, 100]], {"c": "r", "lab": "Ali", "z": 120}], ["sh", [[30, 25], [70, 25], [70, 100], [30, 100]], {"c": "b", "lab": "Omar", "z": 120}], ["sh", [[30, 50], [70, 50], [70, 100], [30, 100]], {"c": "g", "lab": "Sara", "z": 120}]], ["eq", "shortest: {b:Sara}", 32]]}]
  },
  "youdo-8": {
+  "asks": {"n": 4, "3": "How many sides can you see? Is it more than 4?"},
   "goal": "We decide: can Noor's shape be a square?",
   "steps": [
    "A square has just 4 sides.",

@@ -385,6 +385,7 @@
   "note": "Any night picture is right: sleeping, putting on pajamas, a bedtime story."
  },
  "youdo-4": {
+  "asks": {"n": 3, "1": "What do you do at night?"},
   "goal": "We find: one that works.",
   "steps": [
    "Think of the day: I go to school. Draw it.",

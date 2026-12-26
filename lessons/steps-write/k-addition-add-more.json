@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 4, "2": "Which shape has 3 straight sides?"},
   "goal": "We find: which shape is the triangle.",
   "steps": [
    "Look at each shape.",
@@ -30,6 +31,7 @@
   "answer": "1 more than 5 is 6."
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "The top row is 5. What comes next?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -45,6 +47,7 @@
   "answer": "There are 8 counters."
  },
  "warm-3": {
+  "asks": {"n": 6, "5": "What number is 2 tens and 7 ones?"},
   "goal": "We find: the number the tens and ones show.",
   "steps": [
    "Count the tens in 10s: 10, 20.",
@@ -61,6 +64,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "4 red. What numbers do we say next?"},
   "goal": "We find: how many in all, 4 red and 3 yellow.",
   "steps": [
    "The parts are 4 red and 3 yellow.",
@@ -77,6 +81,7 @@
   "answer": "There are 7 in all."
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "How many more from 4 to 7?"},
   "goal": "We find: how many more stickers Mo got. 4 + ? = 7",
   "steps": [
    "Mo has 4 first. Now Mo has 7.",
@@ -385,6 +390,7 @@
   "box": ["4", "1", "5"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "What does 0 more mean?"},
   "goal": "We decide: is Esraa right?",
   "steps": [
    "There are 5 counters.",

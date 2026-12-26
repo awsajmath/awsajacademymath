@@ -483,6 +483,7 @@
   "pic": {"fp": "13i1e5g", "first": true, "see": [], "write": [{"k": "own", "crop": [-4, -4, 398, 194]}, {"k": "own", "crop": [-4, -4, 398, 194], "marks": [["ring", 15.0, 20, 64, 146], ["ring", 89.0, 20, 64, 146], ["ring", 163.0, 20, 64, 146], ["ring", 237.0, 20, 64, 146]]}, {"k": "own", "crop": [-4, -4, 398, 194], "marks": [["ring", 15.0, 20, 64, 146], ["ring", 89.0, 20, 64, 146], ["ring", 163.0, 20, 64, 146], ["ring", 237.0, 20, 64, 146], ["oval", 309, 18, 68, 60, "b"]]}]}
  },
  "youdo-6": {
+  "asks": {"n": 4, "3": "Is 4 even or odd?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw an alien.",
@@ -500,6 +501,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M214 160L160 120M426 160L480 120M280 215V240M360 215V240", "g"], ["paint", "M212 216V120Q212 14 320 14Q428 14 428 120V216z", "g"], ["paint", "M225 92a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["paint", "M274 92a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["paint", "M324 92a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["paint", "M373 92a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M241 92a5 5 0 1 1 10 0a5 5 0 1 1 -10 0zM246 92h.1", "k"], ["path", "M290 92a5 5 0 1 1 10 0a5 5 0 1 1 -10 0zM295 92h.1", "k"], ["path", "M340 92a5 5 0 1 1 10 0a5 5 0 1 1 -10 0zM345 92h.1", "k"], ["path", "M389 92a5 5 0 1 1 10 0a5 5 0 1 1 -10 0zM394 92h.1", "k"], ["path", "M280 152Q320 184 360 152", "k"]]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Which groups have one with no partner?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Look at 4. Everyone has a partner. It is even.",

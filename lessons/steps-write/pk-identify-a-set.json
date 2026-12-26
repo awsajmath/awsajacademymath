@@ -276,6 +276,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Which color do we still need?"},
   "goal": "We find: a red, a blue and a yellow button.",
   "steps": [
    "Find a red button.",
@@ -474,6 +475,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Which colors must the second set be?"},
   "goal": "We find: one that works.",
   "steps": [
    "Color the first set red, blue and yellow.",
@@ -491,6 +493,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M20 65a40 40 0 1 0 80 0a40 40 0 1 0 -80 0z", "r"], ["paint", "M116 65a40 40 0 1 0 80 0a40 40 0 1 0 -80 0z", "b"], ["paint", "M212 65a40 40 0 1 0 80 0a40 40 0 1 0 -80 0z", "y"], ["paint", "M346 65a40 40 0 1 0 80 0a40 40 0 1 0 -80 0z", "r"], ["paint", "M442 65a40 40 0 1 0 80 0a40 40 0 1 0 -80 0z", "b"], ["paint", "M538 65a40 40 0 1 0 80 0a40 40 0 1 0 -80 0z", "y"]]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "Why do the 3 things belong together?"},
   "goal": "We find: our own problem that works.",
   "steps": [
    "Draw a sandwich. We eat it at lunch.",

@@ -67,6 +67,7 @@
   "fill": ["2", "3", "23"]
  },
  "wedo-0": {
+  "asks": {"n": 3, "2": "Count on 7 from 40. Where do we stop?"},
   "goal": "We find: the number. 4 groups of 10 and 7 more.",
   "steps": [
    "Touch the bundles in tens: 10, 20, 30, 40.",
@@ -131,6 +132,7 @@
   "fill": ["4", "45"]
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "How many cubes are in the 4 full rows?"},
   "goal": "We find: how many cubes.",
   "steps": [
    "A full row is 10 cubes.",
@@ -163,6 +165,7 @@
   "fill": ["48"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "How many tens does 24 have? How many tens are here?"},
   "goal": "We decide: Luay says there are 24 straws. Is Luay right?",
   "steps": [
    "Count the bundles first: 10, 20, 30, 40.",
@@ -273,6 +276,7 @@
     ["So write the groups of 10, the straws left and the number.", [{"k": "own", "marks": [["ring", -2, -3, 142, 138], ["ring", 158, -3, 142, 138], ["ring", 318, -3, 142, 138], ["ring", 478, -3, 142, 138], ["ring", 638, -3, 142, 138], ["ring", 798, -3, 94, 138, "b"]], "crop": [-6, -8, 908, 200]}, {"k": "eq", "rows": ["? groups of 10 and ? more", "The number is ?"]}]]]}
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "Count on 5 from 30. Where do we stop?"},
   "goal": "We find: how many cubes.",
   "steps": [
    "A full row is 10 cubes.",
@@ -340,6 +344,7 @@
   "fill": ["3", "32"]
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "Which number is 60 and 7 more?"},
   "goal": "We find: how many cubes. Circle the answer.",
   "steps": [
    "A full row is 10 cubes.",
@@ -371,6 +376,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 5, "3": "Is 8 groups of 10 the same as 18?"},
   "goal": "We decide: True or False for each sentence.",
   "steps": [
    "5 groups of 10: 10, 20, 30, 40, 50.",
@@ -424,6 +430,7 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 9, 0, {"lab": "90"}]]}, 2, 3, {"k": "gk", "p": [["b10", 0, 9, 0, {"a": [0, 1, 0], "lab": "10 groups of 10 = 100"}], ["opt", [["Yes", "dim"], ["No", "now"]]]]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Count the 4 full rows in tens. How many cubes?"},
   "goal": "We find: how many cubes.",
   "steps": [
    "A full row is 10 cubes.",
@@ -502,6 +509,7 @@
   "answer": "10 and 4 more is 14."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "We have 20. What is one more ten?"},
   "goal": "We find: 3 tens = ?",
   "steps": [
    "Each ten is 10.",
@@ -532,6 +540,7 @@
   "answer": "The missing number is 40."
  },
  "warm-2": {
+  "asks": {"n": 3, "2": "6 squares are full. How many more make 10?"},
   "goal": "We find: 6 + ? = 10",
   "steps": [
    "Draw 6 dots on a ten frame.",
@@ -562,6 +571,7 @@
   "answer": "The missing number is 50."
  },
  "youdo-9": {
+  "asks": {"n": 4, "1": "How many tens does 73 have? How many tens are here?"},
   "goal": "We decide: Dana says there are 73 straws. Is Dana right?",
   "steps": [
    "Count the bundles first: 10, 20, 30.",
@@ -583,6 +593,7 @@
   ]
  },
  "youdo-10": {
+  "asks": {"n": 4, "3": "How many cubes are 50 and 6 more?"},
   "goal": "We find: how many cubes.",
   "steps": [
    "A full row is 10 cubes.",
@@ -622,6 +633,7 @@
   "ask": "Count the stars. // [5] groups of 10. [58] in all."
  },
  "youdo-12": {
+  "asks": {"n": 4, "2": "How many are 3 tens and 4 more?"},
   "goal": "We find: our own problem that works.",
   "steps": [
    "Draw 3 bags of 10.",

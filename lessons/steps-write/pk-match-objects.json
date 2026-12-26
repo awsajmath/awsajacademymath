@@ -330,6 +330,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "3": "Which balls match?"},
   "goal": "We find: one that works.",
   "steps": [
    "Pick red. Color 2 balls red.",
@@ -532,6 +533,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "What matches a red ball?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a red ball.",

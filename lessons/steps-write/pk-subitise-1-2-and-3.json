@@ -466,6 +466,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Which 2 numbers are the same?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Look at each plate: 2, 3, 1, 2, 3.",
@@ -483,6 +484,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["oval", 3, 10, 126, 126, "b"], ["oval", 384, 10, 126, 126, "b"]]}]}
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "How else can we draw 3 dots?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 3 dots in a line.",

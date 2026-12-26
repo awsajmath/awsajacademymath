@@ -1,5 +1,6 @@
 {
  "warm-0": {
+  "asks": {"n": 3, "1": "How do we count on from 5?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -30,6 +31,7 @@
   "answer": "The missing number is 18."
  },
  "warm-1": {
+  "asks": {"n": 3, "2": "What shape is higher up?"},
   "goal": "We find: the shape above the circle.",
   "steps": [
    "Find the circle. It is in the middle.",
@@ -116,6 +118,7 @@
   }
  },
  "warm-2": {
+  "asks": {"n": 3, "2": "Which glass has water to the top?"},
   "goal": "We find: the full glass.",
   "steps": [
    "A has a little water. It is not full.",
@@ -306,6 +309,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "Which shape has no corners?"},
   "goal": "We find: the circle.",
   "steps": [
    "A has 4 corners. It is a square.",
@@ -402,6 +406,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Is B flat or solid?"},
   "goal": "We find: the shape you can hold.",
   "steps": [
    "A is a square. It is flat.",
@@ -475,6 +480,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Is B flat or curved?"},
   "goal": "We find: the shape that rolls.",
   "steps": [
    "A is a cube. It has flat faces. It does not roll.",
@@ -533,6 +539,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 5, "2": "C is small. Is it a cube?"},
   "goal": "We find: the cubes.",
   "steps": [
    "A: all the faces are squares. It is a cube.",
@@ -815,6 +822,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 5, "1": "How many circle faces does B have?"},
   "goal": "We find: the cylinders.",
   "steps": [
    "A: it has 2 circle faces. It is a cylinder.",
@@ -1077,6 +1085,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 3, "2": "Which shape is round all over?"},
   "goal": "We find: the sphere.",
   "steps": [
    "A has a point and a flat face. It is a cone.",
@@ -1266,6 +1275,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 5, "2": "C is small. Is it a cube?"},
   "goal": "We find: the cubes.",
   "steps": [
    "A: all the faces are squares. It is a cube.",
@@ -1568,6 +1578,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "Which has a point and a circle face?"},
   "goal": "We find: the cone.",
   "steps": [
    "C is round all over. It has no point.",
@@ -1824,6 +1835,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 5, "1": "B has a point. Is it a pyramid?"},
   "goal": "We find: all the pyramids.",
   "steps": [
    "A: it has a point and triangle faces. It is a pyramid.",
@@ -2058,6 +2070,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "Which thing matches each shape?"},
   "goal": "We find: the thing that matches each shape.",
   "steps": [
    "The sphere is round all over. Find a round thing.",
@@ -2561,6 +2574,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Which thing has a point?"},
   "goal": "We find: the thing that matches each shape.",
   "steps": [
    "The cube has square faces, like the dice.",
@@ -3048,6 +3062,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "Are all the faces squares?"},
   "goal": "We decide: is it a cube or a rectangular prism?",
   "steps": [
    "Look at the faces.",
@@ -3468,6 +3483,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "What shape are all the faces?"},
   "goal": "We decide: is it a cube or a rectangular prism?",
   "steps": [
    "Look at the faces.",
@@ -3826,6 +3842,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Are all the faces squares?"},
   "goal": "We decide: is Rania right?",
   "steps": [
    "Look at the faces.",
@@ -4261,6 +4278,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 3, "1": "Are all the faces squares?"},
   "goal": "We decide: is it a cube or a rectangular prism?",
   "steps": [
    "Look at the faces.",
@@ -4681,6 +4699,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 5, "1": "Is B flat or solid?"},
   "goal": "We decide: which shapes are flat and which are solid?",
   "steps": [
    "A is a triangle. It is flat: blue.",
@@ -5155,6 +5174,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "Which shapes do we color blue?"},
   "goal": "We decide: which shapes are flat and which are solid?",
   "steps": [
    "A, a square, is flat. B, a cone, is solid.",
@@ -5625,6 +5645,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 3, "1": "Does A have a flat face?"},
   "goal": "We find: the shape that fits the 2 clues.",
   "steps": [
    "It rolls. A and B roll. C does not roll.",
@@ -5967,6 +5988,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "Which shape has 2 flat circles?"},
   "goal": "We find: the cylinder.",
   "steps": [
    "Say each name: cube, cylinder, cone.",
@@ -6306,6 +6328,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 5, "1": "Is B flat or solid?"},
   "goal": "We decide: which shapes are flat and which are solid?",
   "steps": [
    "A is a cone. It is solid: red.",
@@ -6761,6 +6784,7 @@
   }
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "What thing looks like a cylinder?"},
   "goal": "We find: one that works.",
   "steps": [
    "A sphere is round like a ball.",
@@ -6779,6 +6803,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M91 98a66 66 0 1 0 132 0a66 66 0 1 0 -132 0z", "r"], ["path", "M95 98Q157 51.8 219 98", "k"], ["paint", "M435 44V146a48 16 0 0 0 96 0V44z", "g"], ["paint", "M435 44a48 16 0 1 0 96 0a48 16 0 1 0 -96 0z", "y"], ["t", 157.0, 200, "ball", "k", 26], ["t", 483.0, 200, "can", "k", 26]]}]}
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "Which shape has no flat face?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "The cube and the pyramid have flat faces.",

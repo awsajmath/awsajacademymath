@@ -515,6 +515,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "What do 5 and 5 make?"},
   "goal": "We find: our own problem that works.",
   "steps": [
    "Color a row of 5 squares.",
@@ -532,6 +533,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M163 107.67h52.33v52.33h-52.33z", "b"], ["paint", "M215.33 107.67h52.33v52.33h-52.33z", "b"], ["paint", "M267.67 107.67h52.33v52.33h-52.33z", "b"], ["paint", "M320 107.67h52.33v52.33h-52.33z", "b"], ["paint", "M372.33 107.67h52.33v52.33h-52.33z", "b"], ["paint", "M163 160h52.33v52.33h-52.33z", "b"], ["paint", "M215.33 160h52.33v52.33h-52.33z", "b"], ["paint", "M267.67 160h52.33v52.33h-52.33z", "b"], ["paint", "M320 160h52.33v52.33h-52.33z", "b"], ["paint", "M372.33 160h52.33v52.33h-52.33z", "b"]]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "How else can we draw 9 dots?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 5 dots in a row, and 4 dots below.",

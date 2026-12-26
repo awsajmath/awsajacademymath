@@ -17,6 +17,7 @@
   "answer": "The next numbers are 12 and 14."
  },
  "ido-1": {
+  "asks": {"n": 5, "3": "We are at 20. What are the next two numbers?"},
   "goal": "We find: the missing numbers. Count the counters in 5s.",
   "steps": [
    "Each plate has 5 counters.",
@@ -34,6 +35,7 @@
   "answer": "The missing numbers are 15, 20, 25 and 30."
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "Go backward from 46. What is 1 ten less each time?"},
   "goal": "We find: the numbers. Count in 10s from 46, forward and backward.",
   "steps": [
    "46 is 4 tens and 6 ones.",
@@ -120,6 +122,7 @@
   "answer": "The missing numbers are 14, 12, 10, 8, 6 and 4."
  },
  "wedo-4": {
+  "asks": {"n": 4, "2": "What is the same at the end of the colored numbers?"},
   "goal": "We find: the numbers we say when we count in 5s.",
   "steps": [
    "Start at 5. Count 5 more each time.",
@@ -164,6 +167,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 5, "3": "We are at 10. What are the next two numbers?"},
   "goal": "We find: the missing numbers. Count the counters in 2s.",
   "steps": [
    "Each plate has 2 counters.",
@@ -265,6 +269,7 @@
   "answer": "The missing numbers are 4, 6 and 10."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "We are at 10. What are the next two numbers in 5s?"},
   "goal": "We find: the missing numbers. Count the counters in 5s.",
   "steps": [
    "Each plate has 5 counters.",
@@ -337,6 +342,7 @@
   "answer": "The missing numbers are 45, 40 and 30."
  },
  "youdo-7": {
+  "asks": {"n": 5, "3": "Count in 5s. What comes after 20?"},
   "goal": "We find: the number that does not belong in each count.",
   "steps": [
    "2s: say 2, 4, 6, 8, 10.",
@@ -356,6 +362,7 @@
   "keep": [0, {"k": "gk", "p": [["nl", 0, 10, 1, {"j": [[2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"]], "m": {}, "l": 1}], ["trk", ["2", "4", "6", "9", "10"], {"now": 3}]]}, 2, {"k": "gk", "p": [["nl", 10, 35, 1, {"j": [[15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"]], "m": {}, "l": 5}], ["trk", ["15", "20", "26", "30", "35"], {"now": 2}]]}, {"k": "gk", "p": [["row", ["t", "2s"], ["trk", ["2", "4", "6", "9", "10"]], {"gap": 40}], ["row", ["t", "5s"], ["trk", ["15", "20", "26", "30", "35"]], {"gap": 40}]]}]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "We are at 20. What do we say for the next rods?"},
   "goal": "We find: the missing numbers. Count the rods in 10s.",
   "steps": [
    "Each rod is 10.",
@@ -372,6 +379,7 @@
   "answer": "The missing numbers are 30, 40, 50 and 60."
  },
  "youdo-9": {
+  "asks": {"n": 5, "3": "How do the numbers in the 5s end?"},
   "goal": "We decide: Mariam counts in 5s from 0. Does Mariam say 32?",
   "steps": [
    "Count in 5s from 0: 5, 10, 15, 20, 25, 30, 35, 40.",
@@ -390,6 +398,7 @@
   "keep": [-1, 0, 1, 2, {"k": "gk", "p": [["opt", [["5", ""], ["10", ""], ["15", ""], ["20", ""], ["25", ""], ["30", ""], ["35", ""], ["40", ""]], {"per": 8}], ["opt", [["32", ""]]], ["opt", [["Yes", "dim"], ["No", "now"]]]]}]
  },
  "warm-1": {
+  "asks": {"n": 5, "2": "How many sides does the middle shape have?"},
   "goal": "We find: the shape with 6 sides.",
   "steps": [
    "Put a finger on one side. Count each side once.",
@@ -423,6 +432,7 @@
   "answer": "10 − 7 = 3."
  },
  "warm-3": {
+  "asks": {"n": 9, "3": "We have 30. What is one more?"},
   "goal": "We find: 3 tens and 5 ones = ?",
   "steps": [
    "Count the tens in 10s: 10, 20, 30.",
@@ -438,6 +448,7 @@
   "answer": "3 tens and 5 ones is 35."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which is less: 4 tens or 6 tens?"},
   "goal": "We find: the greater number, 46 or 64.",
   "steps": [
    "Compare the tens: 4 and 6.",
@@ -495,6 +506,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "How many counters are on 1 plate?"},
   "goal": "We find: how many counters are on each plate.",
   "steps": [
    "There are 3 plates.",
@@ -518,6 +530,7 @@
   }
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "How do the colored numbers end?"},
   "goal": "We find: the numbers we say when we count in 2s.",
   "steps": [
    "Start at 2. Count 2 more each time.",
@@ -571,6 +584,7 @@
   "answer": "The missing numbers are 45, 50, 55, 60, 65 and 70."
  },
  "youdo-13": {
+  "asks": {"n": 4, "1": "Which of these numbers do we also say in 2s?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "In 5s: 5, 10, 15, 20, 25, 30.",
@@ -588,6 +602,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Both counts have ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Both counts have ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["Both counts have ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["Both counts have ?."]}], [{"k": "own", "marks": [["path", "M34 66Q81.67 2 129.33 66M120.33 53L129.33 66L113.33 64", "r"], ["path", "M129.33 66Q177 2 224.67 66M215.67 53L224.67 66L208.67 64", "r"], ["path", "M224.67 66Q272.33 2 320 66M311 53L320 66L304 64", "r"], ["path", "M320 66Q367.67 2 415.33 66M406.33 53L415.33 66L399.33 64", "r"], ["path", "M415.33 66Q463 2 510.67 66M501.67 53L510.67 66L494.67 64", "r"], ["path", "M510.67 66Q558.33 2 606 66M597 53L606 66L590 64", "r"], ["ring", 207.16666666666666, 88, 35, 36, "b"], ["ring", 397.8333333333333, 88, 35, 36, "b"], ["ring", 588.5, 88, 35, 36, "b"]]}, {"k": "eq", "rows": ["Both counts have ?."]}]]}
  },
  "youdo-14": {
+  "asks": {"n": 4, "1": "Count back in 5s from 40. What do we say?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Put 40 last.",

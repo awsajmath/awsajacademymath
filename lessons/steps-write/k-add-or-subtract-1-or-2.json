@@ -94,6 +94,7 @@
   "answer": "9 − 1 = 8 and 6 + 2 = 8. Both are 8."
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Jump back 2 from 5. What numbers?"},
   "goal": "We decide: is 5 − 2 = 4 true?",
   "steps": [
    "Circle 5.",
@@ -227,6 +228,7 @@
   "answer": "2 + 2 = 4."
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "Jump back 2 from 3. Where are you?"},
   "goal": "We find: 1 + 2, 5 − 1, 0 + 2 and 3 − 2.",
   "steps": [
    "1 + 2: jump forward 2 from 1: 2, 3.",
@@ -243,6 +245,7 @@
   "answer": "1 + 2 = 3, 5 − 1 = 4, 0 + 2 = 2, 3 − 2 = 1."
  },
  "youdo-6": {
+  "asks": {"n": 3, "1": "What is 2 more than 3?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Pick 3 apples for Sara.",
@@ -291,6 +294,7 @@
   "answer": "Nasser has 6 carrots left."
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "Start at 5. What numbers come next?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -306,6 +310,7 @@
   "answer": "There are 9 counters."
  },
  "warm-3": {
+  "asks": {"n": 4, "2": "How many more from 4 to 6?"},
   "goal": "We find: the whole is 6, one part is 4. What is the other part?",
   "steps": [
    "The whole is 6.",
@@ -389,6 +394,7 @@
   "box": ["5"]
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "Which row has more counters?"},
   "goal": "We find: the row with fewer counters.",
   "steps": [
    "Match each red counter with a blue counter.",
@@ -413,6 +419,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Jump back 2 from 10. What numbers?"},
   "goal": "We decide: is 10 − 2 = 9 true?",
   "steps": [
    "Start at 10.",

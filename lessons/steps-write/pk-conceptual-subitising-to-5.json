@@ -443,6 +443,7 @@
   "note": "The student may color any 1 circle red and the other 3 blue."
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "What do 3 and 1 make?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a group of 3 dots.",
@@ -461,6 +462,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M186 135a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M221 80a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M256 135a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M401 110a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["ring", 289.0, 225, 62, 62, "r"]]}]}
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "1 and how many more make 5?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 1 red dot.",

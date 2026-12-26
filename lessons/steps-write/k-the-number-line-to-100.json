@@ -15,6 +15,7 @@
   "answer": "The next number is 70."
  },
  "ido-0": {
+  "asks": {"n": 5, "1": "What number comes after 83?"},
   "goal": "We find: the missing numbers from 80 to 90. Then the number after 85.",
   "steps": [
    "The marks go up by 1.",
@@ -32,6 +33,7 @@
   "answer": "The missing numbers are 84, 86 and 87. After 85 is 86."
  },
  "wedo-0": {
+  "asks": {"n": 5, "3": "What number is 1 more than 67?"},
   "goal": "We find: the missing numbers from 60 to 70. Then the number after 67.",
   "steps": [
    "The marks go up by 1.",
@@ -49,6 +51,7 @@
   "answer": "The missing numbers are 63, 65 and 68. After 67 is 68."
  },
  "wedo-2": {
+  "asks": {"n": 5, "1": "What is 10 more than 10?"},
   "goal": "We find: the missing numbers. Count in 10s from 0 to 100.",
   "steps": [
    "Each mark is 10 more.",
@@ -66,6 +69,7 @@
   "answer": "The missing numbers are 20, 40, 60 and 80."
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "Keep counting in 10s. What comes after 30?"},
   "goal": "We find: the missing numbers. Count in 10s from 0 to 100.",
   "steps": [
    "Each mark is 10 more.",
@@ -82,6 +86,7 @@
   "answer": "The missing numbers are 30, 50, 70 and 90."
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "What number is 6 marks after 73?"},
   "goal": "We find: the numbers the arrows point to.",
   "steps": [
    "Each mark is 1 more.",
@@ -99,6 +104,7 @@
   "answer": "The arrows point to 73, 79 and 81."
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "Count in 10s. What are the missing numbers?"},
   "goal": "We find: the missing numbers. And what the line goes up in.",
   "steps": [
    "Count in 10s from 0 to 50: 5 jumps.",
@@ -115,6 +121,7 @@
   "answer": "The missing numbers are 10, 20, 30 and 40. It goes up in 10s."
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "What numbers come after 53?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Each mark is 1 more.",
@@ -131,6 +138,7 @@
   "answer": "The missing numbers are 54, 55, 62 and 63."
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Is 21 more or less than 50?"},
   "goal": "We decide: is 21 left of the midpoint?",
   "steps": [
    "The midpoint is 50.",
@@ -162,6 +170,7 @@
   }
  },
  "wedo-4": {
+  "asks": {"n": 4, "2": "Is 94 closer to 50 or to 100?"},
   "goal": "We decide: which arrow shows 94.",
   "steps": [
    "The middle is 50.",
@@ -194,6 +203,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Count on from 72. Where do you stop?"},
   "goal": "We find: the numbers the arrows point to.",
   "steps": [
    "Each mark is 1 more.",
@@ -210,6 +220,7 @@
   "answer": "The arrows point to 72 and 77."
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "What number is 5 jumps after 70?"},
   "goal": "We find: the number the arrow points to.",
   "steps": [
    "Each mark is 1 more.",
@@ -228,6 +239,7 @@
   "keep": [{"k": "own"}, {"k": "line", "lo": 70, "hi": 80, "step": 1, "lab": [70, 80], "pts": [[70, "start", "r"], [75, "?"]], "jumps": [[70, 71, "+1"], [71, 72, "+1"], [72, 73, "+1"]]}, {"k": "line", "lo": 70, "hi": 80, "step": 1, "lab": [70, 80], "ask": [75], "jumps": [[70, 71, "1"], [71, 72, "2"], [72, 73, "3"], [73, 74, "4"], [74, 75, "5"]]}, {"k": "line", "lo": 70, "hi": 80, "step": 1, "lab": [70, 71, 72, 73, 74, 75, 80], "ring": [75], "jumps": [[70, 71, "+1"], [71, 72, "+1"], [72, 73, "+1"], [73, 74, "+1"], [74, 75, "+1"]]}]
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "What numbers come after 55?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Each mark is 1 more.",
@@ -244,6 +256,7 @@
   "answer": "The missing numbers are 52, 55 and 59."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "What numbers come after 95?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Each mark is 1 more.",
@@ -260,6 +273,7 @@
   "answer": "The missing numbers are 92, 93, 95 and 99."
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "What number is 1 more than 66?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Each mark is 1 more.",
@@ -275,6 +289,7 @@
   "answer": "The missing numbers are 67, 70 and 72."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "What numbers come after 5?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Each mark is 1 more.",
@@ -291,6 +306,7 @@
   "answer": "The missing numbers are 2, 5 and 9."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Count from 80. Where is the arrow?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw an arrow at a mark.",
@@ -308,6 +324,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? and ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? and ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["83 and ?"]}], {"k": "own"}, [{"k": "own", "marks": [["arrow", 205.6, 38, 205.6, 84, "r"], ["t", 205.6, 24, "83", "r", 24], ["arrow", 434.4, 38, 434.4, 84, "b"], ["t", 434.4, 24, "87", "b", 24]]}, {"k": "eq", "rows": ["83 and 87"]}]]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Which way is more: left or right?"},
   "goal": "We decide: is 59 left of 50?",
   "steps": [
    "Find 50.",
@@ -345,6 +362,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Is 39 more or less than 50?"},
   "goal": "We decide: is 39 before or after the middle?",
   "steps": [
    "The middle is 50.",
@@ -401,6 +419,7 @@
   "seePics": [{"k": "bar", "rows": [{"parts": [[5, "5", "r"], [2, "2", "b"]], "top": "?"}]}]
  },
  "warm-1": {
+  "asks": {"n": 5, "3": "How many of the 18 have no partner?"},
   "goal": "We find: the bigger number, 18 or 12.",
   "steps": [
    "Line up 18 dots and 12 dots, one under the other.",
@@ -479,6 +498,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "How do you find the missing number?"},
   "goal": "We find: the missing number.",
   "steps": [
    "Say 26, 27.",
@@ -510,6 +530,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Is 46 close to 50?"},
   "goal": "We decide: which arrow shows 46.",
   "steps": [
    "The middle is 50.",
@@ -527,6 +548,7 @@
   "pic": {"fp": "1wt4mxw", "make": [["Make a floor line. Stand on 50, the middle.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[50, "middle"]]}], ["Build 46 and 50. Is 46 less or more?", {"k": "gk", "p": [["row", ["b10", 0, 4, 6, {"lab": "46"}], ["b10", 0, 5, 0, {"lab": "50"}]]]}], ["46 is less than 50. It has 4 tens.", {"k": "gk", "p": [["b10", 0, 4, 6, {"lab": "46"}]]}], ["Step 4 tens from 0. Say 10, 20, 30 ...", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"]]}]], "see": [["Look at the line. Point to arrows A, B and C.", {"k": "own"}], ["50 is the middle. Is 46 less or more than 50?", [{"k": "own", "h": 150, "marks": [["path", "M276,70 h48 v66 h-48 Z", "b"]]}, {"k": "gk", "p": [["row", ["b10", 0, 4, 6, {"lab": "46"}], ["b10", 0, 5, 0, {"lab": "50"}]]]}]], ["46 is less than 50. Look on the left side.", {"k": "own", "marks": [["fill", 34, 74, 266, 28, "o"]]}], ["Is 46 close to 0, or close to 50?", {"k": "own", "marks": [["path", "M14,108 h40 v29 h-40 Z", "b"], ["path", "M280,108 h40 v29 h-40 Z", "b"]]}], ["So circle the arrow for 46: A, B or C.", {"k": "own"}]]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "1": "Which is more: 82 or 50?"},
   "goal": "We decide: is 82 right of the midpoint?",
   "steps": [
    "The midpoint is 50.",
@@ -544,6 +566,7 @@
   "pic": {"fp": "1orr3pl", "make": [["Make a floor line. Stand on 50, the middle.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[50, "middle"]]}], ["Build 82 and 50. Is 82 less or more?", {"k": "gk", "p": [["row", ["b10", 0, 8, 2, {"lab": "82"}], ["b10", 0, 5, 0, {"lab": "50"}]]]}], ["82 is more than 50. Step to that side.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[50]], "jumps": [[50, 20, "less"], [50, 80, "more"]]}]], "see": [["Look at the line. 50 is the middle, the midpoint.", {"k": "own", "crop": [-4, -34, 608, 182], "marks": [["path", "M276,70 h48 v66 h-48 Z", "b"]]}], ["Is 82 less or more than 50?", [{"k": "own", "crop": [-4, -34, 608, 182], "h": 130}, {"k": "gk", "p": [["row", ["b10", 0, 8, 2, {"lab": "82"}], ["b10", 0, 5, 0, {"lab": "50"}]]]}]], ["82 is more than 50.", [{"k": "own", "crop": [-4, -34, 608, 182], "h": 130}, {"k": "gk", "p": [["row", ["b10", 0, 8, 2, {"lab": "82"}], ["b10", 0, 5, 0, {"lab": "50"}]], ["eq", "82 is more than 50", 34]]}]], ["More than 50 is on the right side.", {"k": "own", "crop": [-4, -34, 608, 182], "marks": [["fill", 300, 74, 266, 28, "o"], ["t", 167.0, -16, "less than 50", "k", 18], ["t", 433.0, -16, "more than 50", "k", 18]]}], ["So is Hamad right? Circle Yes or No.", [{"k": "own", "crop": [-4, -34, 608, 182], "h": 150, "marks": [["t", 167.0, -16, "less than 50", "k", 18], ["t", 433.0, -16, "more than 50", "k", 18]]}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]]}
  },
  "youdo-10": {
+  "asks": {"n": 5, "3": "What is 10 more than 50?"},
   "goal": "We find: the missing numbers. Count in 10s from 0 to 100.",
   "steps": [
    "Each mark is 10 more.",
@@ -561,6 +584,7 @@
   "answer": "The missing numbers are 10, 30, 60 and 80."
  },
  "youdo-11": {
+  "asks": {"n": 4, "3": "Is 64 left or right of 50?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Right of 50 means more than 50.",

@@ -1,5 +1,6 @@
 {
  "pre-1": {
+  "asks": {"n": 3, "1": "Count the days, Sunday to Saturday. How many are there?"},
   "goal": "We find: how many days are in 1 week.",
   "steps": [
    "Say the days of the week, Sunday to Saturday.",
@@ -66,6 +67,7 @@
   "pic": {"make": [["Write 2012 on a card. Leap years are 4 years apart. Write the next card: 2016.", {"k": "cards", "items": ["2012", "2016"], "now": [1]}], ["Go on in 4s: 2020, 2024 and 1 more card.", {"k": "cards", "items": ["2012", "2016", "2020", "2024", "?"], "now": [4], "w": 5}], ["Step from card to card. Each step is 4 years. How many steps are there?", {"k": "cards", "items": ["2012", "2016", "2020", "2024", "2028"], "now": [0, 1, 2, 3, 4], "w": 5}]], "see": [["Draw a line from 2012 to 2028.", {"k": "open", "stops": ["2012", "2028"], "jumps": [[0, 1, "? years"]]}], ["Find the gap: take away 2012 from 2028.", [{"k": "open", "stops": ["2012", "2028"], "jumps": [[0, 1, "? years"]]}, {"k": "gk", "p": [["eq", "2028 − 2012 = [?]", 36]]}]], ["Draw jumps of 4 years. How many jumps are there?", {"k": "open", "stops": ["2012", "2016", "2020", "2024", "2028"], "jumps": [[0, 1, "+4"], [1, 2, "+4"], [2, 3, "+4"], [3, 4, "+4"]]}], ["So divide the gap by 4. Is anything left over? Circle Yes or No.", [{"k": "open", "stops": ["2012", "2016", "2020", "2024", "2028"], "jumps": [[0, 1, "+4"], [1, 2, "+4"], [2, 3, "+4"], [3, 4, "+4"]]}, {"k": "gk", "p": [["eq", "[?] ÷ 4 = [?]", 36]]}]]]}
  },
  "wedo-0": {
+  "asks": {"n": 3, "0": "Which is less: the days in 1 week or 8 days?"},
   "goal": "We decide: <, > or = for 2 pairs of times.",
   "steps": [
    "1 week is 7 days. 7 days and 8 days: 7 is less.",
@@ -82,6 +84,7 @@
   "keep": [{"k": "gk", "p": [["cmp", "7 days", "8 days"], ["col", ["cu", [[7, "r"]]], ["cu", [[8, "b"]]]]]}, {"k": "gk", "p": [["cmp", "12 months", "12 months"], ["col", ["cu", [[12, "r"]], {"per": 12}], ["cu", [[12, "b"]], {"per": 12}]]]}, {"k": "gk", "p": [["eq", "1 week {b:<} 8 days", 38], ["t", "7 days is less than 8 days", "n", 24], ["eq", "12 months {b:=} 1 year", 38], ["t", "1 year is 12 months", "n", 24]]}]
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "What date is in the 3rd Friday box?"},
   "goal": "We find: the date of the third Friday in September.",
   "steps": [
    "Find Fri at the top of the calendar.",
@@ -121,6 +124,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "How many days does July have?"},
   "goal": "We decide: which months have 31 days.",
   "steps": [
    "April has 30 days. No.",
@@ -172,6 +176,7 @@
   "answer": "5 weeks = 35 days."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Is November on a knuckle or in a gap?"},
   "goal": "We find: the days in March and in November.",
   "steps": [
    "Say the months on your fist. Knuckle months have 31 days. Gap months have 30 days, but not February.",
@@ -447,6 +452,7 @@
   "answer": "54 − 28 = 26."
  },
  "pre-0": {
+  "asks": {"n": 2, "1": "Which month comes between February and April?"},
   "goal": "We find: the month between February and April.",
   "steps": [
    "Say the months: January, February, March, April.",

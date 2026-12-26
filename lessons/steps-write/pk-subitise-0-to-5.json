@@ -442,6 +442,7 @@
   "note": "The 4 dots can be in any place on the plate."
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "How can we draw 4 dots?"},
   "goal": "We find: one that works.",
   "steps": [
    "Pick 4.",

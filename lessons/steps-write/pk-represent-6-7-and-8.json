@@ -365,6 +365,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "5 and how many more make 7?"},
   "goal": "We find: how to color 7 on the ten frame.",
   "steps": [
    "Look at the ten frame.",
@@ -390,6 +391,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "5 and how many more make 6?"},
   "goal": "We find: how to color 6 on the ten frame.",
   "steps": [
    "Look at the ten frame.",
@@ -415,6 +417,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 3, "2": "5 and how many more make 8?"},
   "goal": "We find: how to color 8 on the ten frame.",
   "steps": [
    "Look at the ten frame.",
@@ -467,6 +470,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How many are on the other plate?"},
   "goal": "We find: which ten frame matches each plate.",
   "steps": [
    "Look at the plates and the ten frames.",
@@ -494,6 +498,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "How else can we draw 8 dates?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 8 dates in 2 rows on the first plate.",

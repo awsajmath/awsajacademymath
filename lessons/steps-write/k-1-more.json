@@ -1,5 +1,6 @@
 {
  "pre-2": {
+  "asks": {"n": 4, "2": "We count 1, 2, 3. What is next?"},
   "goal": "We find: which number comes after 3?",
   "steps": [
    "Count 1, 2, 3.",
@@ -14,6 +15,7 @@
   "answer": "4 comes after 3."
  },
  "warm-1": {
+  "asks": {"n": 5, "2": "Which shape has 4 straight sides?"},
   "goal": "We find: which shape is the square.",
   "steps": [
    "Look at each shape.",
@@ -106,6 +108,7 @@
   "answer": "1 more than 7 is 8."
  },
  "wedo-2": {
+  "asks": {"n": 3, "2": "Step 1 right from 6. Where are you?"},
   "goal": "We find: 1 more than 6. Circle it.",
   "steps": [
    "Find 6.",
@@ -135,6 +138,7 @@
   "answer": "False. 1 more than 5 is 6."
  },
  "wedo-4": {
+  "asks": {"n": 4, "3": "What number is just before 5?"},
   "goal": "We find: the number that 1 more makes 5.",
   "steps": [
    "Find 5 on the track.",
@@ -241,6 +245,7 @@
   "answer": "1 more than 3 is 4."
  },
  "youdo-4": {
+  "asks": {"n": 3, "2": "Step 1 right from 1. Where are you?"},
   "goal": "We find: 1 more than 1. Circle it.",
   "steps": [
    "Find 1.",
@@ -270,6 +275,7 @@
   "answer": "There are 6 balls. 1 more than 5 is 6."
  },
  "youdo-6": {
+  "asks": {"n": 4, "3": "What number comes just after 7?"},
   "goal": "We find: 1 more than 7. Circle it.",
   "steps": [
    "Start at 7.",
@@ -329,6 +335,7 @@
   "keep": [0, {"k": "gk", "p": [["trk", ["1", "2", "?", "4"], {"now": 3}]]}, {"k": "gk", "p": [["nl", 0, 6, 1, {"j": [[3, 4, "1 more"]], "m": {"3": "b", "4": "r"}, "l": 1}], ["eq", "1 more than {b:3} is 4.", 34]]}]
  },
  "youdo-10": {
+  "asks": {"n": 3, "2": "What number comes next after 8?"},
   "goal": "We find: 1 more than 8. Color it.",
   "steps": [
    "Find 8 on the track.",
@@ -357,6 +364,7 @@
   "answer": "1 more than 0 is 1."
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "Count the apples. What numbers do you say?"},
   "goal": "We find: how many apples?",
   "steps": [
    "Touch each apple once.",
@@ -372,6 +380,7 @@
   "answer": "There are 4 apples."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "The top row has 5. What comes next?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -450,6 +459,7 @@
   "box": ["5"]
  },
  "youdo-11": {
+  "asks": {"n": 4, "3": "Count back 1 from 8. What number?"},
   "goal": "We find: the number that 1 more makes 8.",
   "steps": [
    "Find 8 on the track.",

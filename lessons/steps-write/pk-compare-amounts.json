@@ -455,6 +455,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How many mugs have no spoon?"},
   "goal": "We find: which set has more.",
   "steps": [
    "Look at the mugs and the spoons.",
@@ -482,6 +483,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Which other plates have fewer than 4?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Ali has 4 dates.",
@@ -499,6 +501,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M7 204a59 59 0 1 1 118 0a59 59 0 1 1 -118 0zM33 181a10 15.5 0 1 0 20 0a10 15.5 0 1 0 -20 0zM79 227a10 15.5 0 1 0 20 0a10 15.5 0 1 0 -20 0z", "y"], ["paint", "M261 204a59 59 0 1 1 118 0a59 59 0 1 1 -118 0zM287 181a10 15.5 0 1 0 20 0a10 15.5 0 1 0 -20 0zM310 204a10 15.5 0 1 0 20 0a10 15.5 0 1 0 -20 0zM333 227a10 15.5 0 1 0 20 0a10 15.5 0 1 0 -20 0z", "y"], ["paint", "M515 204a59 59 0 1 1 118 0a59 59 0 1 1 -118 0zM564 204a10 15.5 0 1 0 20 0a10 15.5 0 1 0 -20 0z", "y"]]}]}
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "How can we make red more?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 3 yellow dots.",

@@ -329,6 +329,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "How many raisins on the last cookie?"},
   "goal": "We find: how to put 2 raisins on each cookie.",
   "steps": [
    "Look at the 3 cookies.",
@@ -408,6 +409,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "How many groups of 3 are there?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick 3.",
