@@ -15059,33 +15059,45 @@
 "block": "E",
 "standard": [
 {
-"slug": "g3-perimeter-on-a-grid",
-"name": "Perimeter on a grid",
+"slug": "g3-mixed-review-1",
+"name": "Mixed review 1",
 "ccss": [
-"3.MD.D.8"
+"3.OA.A.1",
+"3.MD.D.8",
+"3.NBT.A.2",
+"3.NF.A.3.D"
 ],
 "review": true
 },
 {
-"slug": "g3-calculate-the-perimeter-of-rectilinear-shapes",
-"name": "Calculate the perimeter of rectilinear shapes",
+"slug": "g3-mixed-review-2",
+"name": "Mixed review 2",
 "ccss": [
-"3.MD.D.8"
+"3.MD.C.7",
+"3.NBT.A.1",
+"3.MD.A.1",
+"3.OA.A.2"
 ],
 "review": true
 },
 {
-"slug": "g3-find-missing-lengths-in-rectilinear-shapes",
-"name": "Find missing lengths in rectilinear shapes",
+"slug": "g3-mixed-review-3",
+"name": "Mixed review 3",
 "ccss": [
-"3.MD.D.8"
+"3.NBT.A.2",
+"3.MD.B.3",
+"3.NF.A.2",
+"3.OA.C.7"
 ],
 "review": true
 },
 {
-"slug": "g3-perimeter-of-a-rectangle",
-"name": "Perimeter of a rectangle",
+"slug": "g3-mixed-review-4",
+"name": "Mixed review 4",
 "ccss": [
+"3.G.A.1",
+"3.OA.D.8",
+"3.NF.A.3.B",
 "3.MD.D.8"
 ],
 "review": true
@@ -15093,26 +15105,35 @@
 ],
 "priority": [
 {
-"slug": "g3-what-is-area",
-"name": "What is area?",
+"slug": "g3-mixed-review-1",
+"name": "Mixed review 1",
 "ccss": [
-"3.MD.C.5"
+"3.OA.A.1",
+"3.MD.D.8",
+"3.NBT.A.2",
+"3.NF.A.3.D"
 ],
 "review": true
 },
 {
-"slug": "g3-perimeter-on-a-grid",
-"name": "Perimeter on a grid",
+"slug": "g3-mixed-review-2",
+"name": "Mixed review 2",
 "ccss": [
-"3.MD.D.8"
+"3.MD.C.7",
+"3.NBT.A.1",
+"3.MD.A.1",
+"3.OA.A.2"
 ],
 "review": true
 },
 {
-"slug": "g3-calculate-the-perimeter-of-rectilinear-shapes",
-"name": "Calculate the perimeter of rectilinear shapes",
+"slug": "g3-mixed-review-3",
+"name": "Mixed review 3",
 "ccss": [
-"3.MD.D.8"
+"3.NBT.A.2",
+"3.MD.B.3",
+"3.NF.A.2",
+"3.OA.C.7"
 ],
 "review": true
 }
@@ -15134,76 +15155,103 @@
 "block": "E",
 "standard": [
 {
-"slug": "g3-perimeter-of-rectilinear-shapes",
-"name": "Perimeter of rectilinear shapes",
+"slug": "g3-mixed-review-5",
+"name": "Mixed review 5",
 "ccss": [
-"3.MD.D.8"
-],
-"review": true
-},
-{
-"slug": "g3-perimeter-of-regular-polygons",
-"name": "Perimeter of regular polygons",
-"ccss": [
-"3.MD.D.8"
-],
-"review": true
-},
-{
-"slug": "g3-perimeter-of-polygons",
-"name": "Perimeter of polygons",
-"ccss": [
-"3.MD.D.8"
-],
-"review": true
-},
-{
-"slug": "g3-years-months-weeks-and-days",
-"name": "Years, months, weeks and days",
-"ccss": [
+"3.NBT.A.1",
+"3.OA.C.7",
+"3.MD.C.7",
 "3.MD.A.1"
 ],
 "review": true
 },
 {
-"slug": "g3-convert-between-analogue-and-digital-times",
-"name": "Convert between analogue and digital times",
+"slug": "g3-mixed-review-6",
+"name": "Mixed review 6",
 "ccss": [
-"3.MD.A.1"
+"3.MD.B.4",
+"3.NBT.A.2",
+"3.OA.C.7",
+"3.NF.A.1"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-7",
+"name": "Mixed review 7",
+"ccss": [
+"3.OA.D.8",
+"3.MD.A.2",
+"3.OA.C.7",
+"3.NF.A.3.D"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-8",
+"name": "Mixed review 8",
+"ccss": [
+"3.G.A.1",
+"3.OA.A.3",
+"3.MD.C.6",
+"3.NF.A.3.B"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-9",
+"name": "Mixed review 9",
+"ccss": [
+"3.MD.A.2",
+"3.NBT.A.2",
+"3.OA.B.6",
+"3.MD.B.3"
 ],
 "review": true
 }
 ],
 "priority": [
 {
-"slug": "g3-perimeter-of-a-rectangle",
-"name": "Perimeter of a rectangle",
+"slug": "g3-mixed-review-5",
+"name": "Mixed review 5",
 "ccss": [
-"3.MD.D.8"
-],
-"review": true
-},
-{
-"slug": "g3-years-months-weeks-and-days",
-"name": "Years, months, weeks and days",
-"ccss": [
+"3.NBT.A.1",
+"3.OA.C.7",
+"3.MD.C.7",
 "3.MD.A.1"
 ],
 "review": true
 },
 {
-"slug": "g3-convert-between-analogue-and-digital-times",
-"name": "Convert between analogue and digital times",
+"slug": "g3-mixed-review-6",
+"name": "Mixed review 6",
 "ccss": [
-"3.MD.A.1"
+"3.MD.B.4",
+"3.NBT.A.2",
+"3.OA.C.7",
+"3.NF.A.1"
 ],
 "review": true
 },
 {
-"slug": "g3-convert-to-the-24-hour-clock",
-"name": "Convert to the 24 hour clock",
+"slug": "g3-mixed-review-7",
+"name": "Mixed review 7",
 "ccss": [
-"3.MD.A.1"
+"3.OA.D.8",
+"3.MD.A.2",
+"3.OA.C.7",
+"3.NF.A.3.D"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-8",
+"name": "Mixed review 8",
+"ccss": [
+"3.G.A.1",
+"3.OA.A.3",
+"3.MD.C.6",
+"3.NF.A.3.B"
 ],
 "review": true
 }

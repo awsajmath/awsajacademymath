@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
-"""Works out every answer of the Grade 3 mixed review days again, from the words and the picture on the slide only, and
+"""Works out every answer of the mixed review days again, from the words and the picture on the slide only, and
 compares it with the answer key. It reads the built pages (lessons/g3-mixed-review-N/index.html), never the numbers in
 defs/_g3_mixed.py. It also checks that no problem repeats the numbers of a problem in its old lesson (index.html of that
 lesson), and that the written Steps, the Class echo and the teacher notes give the same answer.
 
-  python3 lessons/_kit/handoff/team/tests/mixed_review_check.py"""
+  python3 lessons/_kit/handoff/team/tests/mixed_review_check.py            # every review day of every grade
+  python3 lessons/_kit/handoff/team/tests/mixed_review_check.py g2 1 2 3   # these days
+
+Grade 3 days 1 to 9 are worked out by solve() here. The other days have their own way to work it out, in
+mixed_review_solve_<name>.py next to this file: DAYS = {"g2": range(1, 20)} and solve(q, svg, body)."""
 import html, json, math, os, re, sys
 from fractions import Fraction as Fr
 LES = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', '..'))
@@ -175,18 +179,32 @@ def same(r, key):
 def name(t): return re.sub(r'\W+', ' ', t.replace('litre', 'liter')).lower()
 
 
+def solvers():
+    """{(grade, day): solve}"""
+    import glob, importlib
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); out = {('g3', d): solve for d in range(1, 10)}
+    for f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'mixed_review_solve_*.py'))):
+        m = importlib.import_module(os.path.basename(f)[:-3]); out.update({(g, d): m.solve for g, r in m.DAYS.items() for d in r})
+    return out
+
+
 def main():
-    bad = done = 0
-    titles = {}
-    for x in json.load(open(f'{LES}/index.json', encoding='utf-8'))['lessons']: titles.setdefault(name(x['title']), []).append((x['grade'] != 'G3', x['path'].split('/')[1]))
-    for d in range(1, 10):
-        s = f'g3-mixed-review-{d}'; S = slides(s); t = open(f'{LES}/{s}/index.html', encoding='utf-8').read()
+    bad = done = 0; how = solvers(); ORDER = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']
+    have = sorted((m[1], int(m[2])) for m in (re.fullmatch(r'(\w+)-mixed-review-(\d+)', x) for x in os.listdir(LES)) if m)
+    if len(sys.argv) > 2: have = [(sys.argv[1], int(n)) for n in sys.argv[2:]]
+    lessons = json.load(open(f'{LES}/index.json', encoding='utf-8'))['lessons']
+    for g, d in have:
+        solve = how.get((g, d))
+        if not solve: print(f'{g} {d}: nobody works this day out'); bad += 1; continue
+        titles = {}                                        # this grade first, then the grades below, then above
+        for x in lessons: k = ORDER.index(g.upper()) - ORDER.index(x['grade']); titles.setdefault(name(x['title']), []).append((k if k >= 0 else 9 - k, x['path'].split('/')[1]))
+        s = f'{g}-mixed-review-{d}'; S = slides(s); t = open(f'{LES}/{s}/index.html', encoding='utf-8').read()
         src = json.JSONDecoder().raw_decode(t[t.index('"reviewOf": ') + 12:])[0]
         steps = json.load(open(f'{LES}/steps-write/{s}.json', encoding='utf-8')); g3 = json.load(open(f'{LES}/guide3/{s}.json', encoding='utf-8'))['slides']
         if [x[0] for x in S] != list(range(1, 9)): print(s, 'numbers', [x[0] for x in S]); bad += 1
         old = {}
         for ti in src:
-            sl = min(titles.get(name(ti), [(0, '')]))[1]   # Grade 3 first, then the grade below
+            sl = min(titles.get(name(ti), [(0, '')]))[1]   
             if not sl: print(s, 'no old lesson with the title', ti); bad += 1; continue
             old[ti] = {(re.sub(r'\W+', ' ', q), p) for _, q, p, _, _ in slides(sl)}
         for n, q, svg, body, key in S:

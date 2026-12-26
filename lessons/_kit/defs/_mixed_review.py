@@ -53,12 +53,12 @@ def col_pics(op, a, b):
     return out
 
 
-def day(n, grade, ps, ccss):
+def day(n, grade, ps, ccss, tools=("multchart", "grid", "numberline", "barmodel")):
     assert len(ps) == 8
     a, b = [p["_r"]["src"] for p in ps[:4]], [p["_r"]["src"] for p in ps[4:]]
     assert len(set(a)) == 4 and sorted(a) == sorted(b) and a != b, (n, a, b)     # 4 lessons, 2 problems each, another order
     for p in ps[4:]: p["stars"] = 1
-    g = "G" + grade[-1]
+    g = "K" if grade.startswith("K") else "G" + grade[-1]
     guide = {"Title": "<h4>Mixed review</h4><p>8 new problems from 4 old lessons. Do 1 to 4 together. Students do 5 to 8 alone.</p>"
              "<h4>Ask first, every time</h4><p>“What do we need to find? What can we do to find it?” Do not name the old lesson before students choose.</p>"
              "<h4>The 4 old lessons</h4><ol>" + "".join(f"<li>{s}: problems {i + 1} and {5 + b.index(s)}</li>" for i, s in enumerate(a)) + "</ol>"
@@ -66,5 +66,5 @@ def day(n, grade, ps, ccss):
     return dict(id=f"{g}_Mixed_review_{n}", slug=f"{g.lower()}-mixed-review-{n}", grade=grade, title=f"Mixed review {n}",
                 ican="I can choose how to solve a problem.", ccss=ccss, wrm="", review=True, review_src=a,
                 student_intro="In this lesson we will solve 8 new problems. We choose how to solve each one.",
-                tools=["multchart", "grid", "numberline", "barmodel"], warm=[], warm4=[], prereq=[], ido=[], exit=[],
+                tools=list(tools), warm=[], warm4=[], prereq=[], ido=[], exit=[],
                 intro=dict(vocab=[], rule="", stem=""), wedo=ps[:4], youdo=ps[4:], guide=guide)

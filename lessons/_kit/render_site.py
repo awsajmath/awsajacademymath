@@ -211,7 +211,8 @@ if __name__ == '__main__':
     mine = {}
     for L in LESSONS:
         if want and L['id'] not in want: continue
-        e = render(L); mine[e['id']] = e
+        e = render(L)
+        if not L.get('review'): mine[e['id']] = e          # a mixed review day is listed by review_days.py
         import fix_box_words as BW, fix_box_sums as BS     # boxes whose answer is a sign, word, fraction ... (box_words.tsv)
         BS.reprint([f for f in BW.main(only=(slug(L),)) if not f.endswith('index.html')])
         import add_keys; add_keys.main([slug(L)])          # answer key block in sheet.html / extra.html (Tim 17 Dec)
