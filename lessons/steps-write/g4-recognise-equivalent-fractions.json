@@ -76,6 +76,7 @@
   "answer": "56 ÷ 7 = 8."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 6,750 rounded to the nearest 1,000.",
   "steps": [
    "Circle the thousands digit: 6.",
@@ -138,6 +139,7 @@
   "answer": "1/2 = 2/4 = 4/8."
  },
  "warm-1": {
+  "asks": {"n": 5, "2": "With more parts, is each part bigger or smaller?"},
   "goal": "We decide: which is greater, 1/3 or 1/5.",
   "steps": [
    "Draw 2 bars the same length, in 3 and 5 equal parts.",
@@ -155,6 +157,7 @@
   "answer": "1/3 is greater."
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Does the shading end at the same place?"},
   "goal": "We decide: are the shaded parts of 1/2 and 2/4 the same size?",
   "steps": [
    "The 2 bars are the same length.",

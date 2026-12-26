@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 5, "3": "How many corners does the square have?"},
   "goal": "We find: the shape with 4 corners.",
   "steps": [
    "Draw a dot on each corner (vertex).",
@@ -81,6 +82,7 @@
   "answer": "14 = 1 ten and 4 ones."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "How many ones make 1 ten?"},
   "goal": "We find: 14 ones = ? ten and ? ones.",
   "steps": [
    "Count 14 ones.",
@@ -251,6 +253,7 @@
   "answer": "6 tens and 3 ones is 63."
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "Take 10 ones from 12 ones. How many are left?"},
   "boxes": ["1", "2"],
   "goal": "We find: what 10 ones make.",
   "steps": [

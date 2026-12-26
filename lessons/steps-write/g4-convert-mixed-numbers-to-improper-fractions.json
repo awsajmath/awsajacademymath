@@ -93,6 +93,7 @@
   "answer": "5 1/6 = 31/6."
  },
  "ido-0": {
+  "asks": {"n": 5, "2": "How many halves are in 1 whole cake?"},
   "goal": "We find: how many halves are in 3 cakes.",
   "steps": [
    "Read the story two times.",
@@ -269,6 +270,7 @@
   "answer": "19, 23"
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "In which number is the top greater than the bottom?"},
   "goal": "We decide: which one is the improper fraction?",
   "steps": [
    "An improper fraction has a top number equal to or greater than the bottom number.",
@@ -316,6 +318,7 @@
   "fill": ["6"]
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "How many equal parts are in the whole circle?"},
   "goal": "We find: how many sixths make one whole.",
   "steps": [
    "The circle is 1 whole.",

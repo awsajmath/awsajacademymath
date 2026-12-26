@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 3, "2": "How many strips of 1 ten make 1 hundred?"},
   "goal": "We find: how many tens make 1 hundred.",
   "steps": [
    "Split 1 hundred into tens. Each strip is 1 ten.",
@@ -14,6 +15,7 @@
   "answer": "10 tens make 1 hundred."
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "How many tens are left outside the ring?"},
   "goal": "We find: 16 tens is 1 hundred and ? tens.",
   "steps": [
    "Ring a group of 10 tens. The ring is a hundred.",

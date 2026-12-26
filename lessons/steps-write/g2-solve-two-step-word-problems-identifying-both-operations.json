@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 3, "0": "Which coin do we count first?"},
   "goal": "We find: the total of 50 dh, 10 dh, 10 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 50 dh.",
@@ -15,6 +16,7 @@
   "answer": "The total is 75 dirhams."
  },
  "warm-3": {
+  "asks": {"n": 4, "2": "How many equal parts are fourths?"},
   "goal": "We find: the shape cut into fourths (quarters).",
   "steps": [
    "Number the parts of each shape.",
@@ -272,6 +274,7 @@
   "answer": "70 − 30 = 40."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "Some birds fly away. Do we put together or take away?"},
   "goal": "We decide: add or subtract to find how many are left?",
   "steps": [
    "The whole is 10 birds. 4 fly away.",

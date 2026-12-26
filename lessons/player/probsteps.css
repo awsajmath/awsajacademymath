@@ -463,6 +463,9 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-short .ps-ctight .ps-card:not(.ps-cnow) .ps-cm:not(.ps-cso){display:inline-block;max-width:100%}
 .ps-layer.ps-new.ps-short:not(.ps-all) .ps-big .cpa-fold{display:none}
 .ps-short .ps-know .cpa-why>b{font-size:max(14px,.8em)}
+.ps-short .ps-know.ps-whyonly{display:block}
+.ps-short .ps-know.ps-whyonly[hidden]{display:none}
+.ps-short .ps-know.ps-whyonly .cpa-why{display:block;font-size:max(15px,.86em);font-weight:600;margin:0}
 .ps-layer.ps-short:focus{outline:none}
 /* two pictures (Part 1, Part 2): both keep their whole drawing, one above the other */
 .ps-layer.ps-new.ps-short:not(.ps-all) .ps-parts > .ps-part:not(:only-child):has(svg){flex:1 1 0;max-height:none}

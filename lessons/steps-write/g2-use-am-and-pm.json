@@ -46,6 +46,7 @@
   "answer": "68 − 23 = 45."
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "The short hand is between 2 numbers. Which one is the hour?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35.",
@@ -62,6 +63,7 @@
   "answer": "The time is 4:35."
  },
  "pre-0": {
+  "asks": {"n": 4, "0": "How many minutes from 12 to the long hand?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10.",
@@ -78,6 +80,7 @@
   "answer": "The time is 3:10."
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "How far has the short hand gone past 7 at 7:40?"},
   "goal": "We find: where the hands go for 7:40 a.m.",
   "steps": [
    "7:40 is 40 minutes past 7.",
@@ -94,6 +97,7 @@
   "answer": "The long hand points to 8. The short hand is between 7 and 8."
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "It is morning. Do we write a.m. or p.m.?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
@@ -128,6 +132,7 @@
   "answer": "46 + 37 = 83."
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Is 10:00 a.m. before or after noon?"},
   "goal": "We find: the earlier time.",
   "steps": [
    "Earlier means it comes first in the day.",
@@ -145,6 +150,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]], {}], ["row", ["em", "", "", 20], ["nl", 0, 24, 1, {"w": 588, "l": [], "n": {"0": "12 midnight", "12": "12 noon", "24": "12 midnight"}, "j": [[0, 10, "10:00 a.m.", 1], [12, 14, "2:00 p.m.", 0]]}], ["em", "", "", 20], {"gap": 0}], ["eq", "{b:10:00 a.m.} is earlier.", 30], ["opt", [["10:00 a.m.", "now"], "2:00 p.m."], {}]]}]
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Does school end in the night or in the afternoon?"},
   "goal": "We find: does school end at 3:10 a.m. or 3:10 p.m.?",
   "steps": [
    "3:10 a.m. is in the night. It is dark.",
@@ -162,6 +168,7 @@
   "keep": [1, 2, 3, {"k": "gk", "p": [["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]], {}], ["row", ["em", "", "", 20], ["nl", 0, 24, 1, {"w": 588, "l": [], "n": {"0": "12 midnight", "12": "12 noon", "24": "12 midnight"}, "j": [[0, 3.17, "3:10", 0], [12, 15.17, "3:10 p.m.", 1]]}], ["em", "", "", 20], {"gap": 0}], ["eq", "School ends at {b:3:10 p.m.}", 30], ["opt", ["3:10 a.m.", ["3:10 p.m.", "now"]], {}]]}]
  },
  "ido-2": {
+  "asks": {"n": 4, "3": "Which time is first in the day? Which is last?"},
   "goal": "We find: the 3 times in order, earliest first.",
   "steps": [
    "10:00 a.m. is before noon. It is 10 hours after midnight.",
@@ -180,6 +187,7 @@
   "makePics": [-1, {"k": "gk", "p": [["tbl", [["a.m.", "p.m."], ["10:00 a.m.", "8:00 p.m."], ["", "2:00 p.m."]]]]}, {"k": "gk", "p": [["tbl", [["a.m.", "p.m."], ["10:00 a.m.", "?"], ["", "?"]]], ["cmp", "2:00 p.m.", "8:00 p.m."]]}]
  },
  "pre-2": {
+  "asks": {"n": 5, "3": "What do we do after we wake up?"},
   "goal": "We find: what do we do in the morning?",
   "steps": [
    "The morning is the start of the day.",
@@ -195,6 +203,7 @@
   "answer": "We eat breakfast in the morning."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Which hour is the smallest: 9, 6, 10 or 7?"},
   "goal": "We find: the earliest time.",
   "steps": [
    "All the times are a.m.",
@@ -212,6 +221,7 @@
   "keep": [{"k": "gk", "p": [["opt", ["a) 9:13 a.m.", "b) 6:18 a.m.", "c) 10:11 a.m.", "d) 7:59 a.m."], {"per": 2}]]}, {"k": "gk", "p": [["t", "before noon: a.m. hours", "k", 22], ["nl", 5, 12, 1, {"j": [[9, 9.22, "9:13", 1], [6, 6.3, "6:18", 1], [10, 10.18, "10:11", 1], [7, 7.98, "7:59", 1]], "m": {}, "l": 1}]]}, {"k": "gk", "p": [["t", "before noon: a.m. hours", "k", 22], ["nl", 5, 12, 1, {"j": [[9, 9.22, "9:13", 0], [6, 6.3, "6:18", 1], [10, 10.18, "10:11", 0], [7, 7.98, "7:59", 0]], "m": {}, "l": 1}]]}, {"k": "gk", "p": [["t", "before noon: a.m. hours", "k", 22], ["nl", 5, 12, 1, {"j": [[9, 9.22, "9:13", 0], [6, 6.3, "6:18", 1], [10, 10.18, "10:11", 0], [7, 7.98, "7:59", 0]], "m": {}, "l": 1}], ["opt", ["a) 9:13 a.m.", "b) 6:18 a.m.", "c) 10:11 a.m.", "d) 7:59 a.m."], {"per": 2}]]}]
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Which hour is the biggest: 9, 6, 10 or 7?"},
   "goal": "We find: the latest time.",
   "steps": [
    "All the times are p.m.",
@@ -229,6 +239,7 @@
   "keep": [{"k": "gk", "p": [["opt", ["a) 9:13 p.m.", "b) 6:18 p.m.", "c) 10:11 p.m.", "d) 7:59 p.m."], {"per": 2}]]}, {"k": "gk", "p": [["t", "after noon: p.m. hours", "k", 22], ["nl", 5, 12, 1, {"j": [[9, 9.22, "9:13", 1], [6, 6.3, "6:18", 1], [10, 10.18, "10:11", 1], [7, 7.98, "7:59", 1]], "m": {}, "l": 1}]]}, {"k": "gk", "p": [["t", "after noon: p.m. hours", "k", 22], ["nl", 5, 12, 1, {"j": [[9, 9.22, "9:13", 0], [6, 6.3, "6:18", 0], [10, 10.18, "10:11", 1], [7, 7.98, "7:59", 0]], "m": {}, "l": 1}]]}, {"k": "gk", "p": [["t", "after noon: p.m. hours", "k", 22], ["nl", 5, 12, 1, {"j": [[9, 9.22, "9:13", 0], [6, 6.3, "6:18", 0], [10, 10.18, "10:11", 1], [7, 7.98, "7:59", 0]], "m": {}, "l": 1}], ["opt", ["a) 9:13 p.m.", "b) 6:18 p.m.", "c) 10:11 p.m.", "d) 7:59 p.m."], {"per": 2}]]}]
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Do we eat lunch in the day or at night?"},
   "goal": "We find: is lunch at 12:30 a.m. or 12:30 p.m.?",
   "steps": [
    "12:30 a.m. is just after midnight. It is dark.",
@@ -246,6 +257,7 @@
   "keep": [1, 2, 3, {"k": "gk", "p": [["em", "🥪", "", 60], ["row", ["em", "", "", 20], ["nl", 0, 24, 1, {"w": 588, "l": [], "n": {"0": "12 midnight", "12": "12 noon", "24": "12 midnight"}, "j": [[0, 0.5, "12:30", 0], [12, 12.5, "12:30 p.m.", 1]]}], ["em", "", "", 20], {"gap": 0}], ["eq", "Lunch is at {b:12:30 p.m.}", 30], ["opt", ["a.m.", ["p.m.", "now"]], {}]]}]
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "How long after midnight is 12:13 a.m.?"},
   "goal": "We find: the earliest time.",
   "steps": [
    "a.m. comes before p.m. Look at 12:13 a.m. and 7:59 a.m.",
@@ -263,6 +275,7 @@
   "keep": [{"k": "gk", "p": [["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]], {}], ["row", ["em", "", "", 20], ["nl", 0, 24, 1, {"w": 588, "l": [], "n": {"0": "12 midnight", "12": "12 noon", "24": "12 midnight"}, "j": [[0, 0.22, "12:13", 1], [0, 7.98, "7:59", 1]]}], ["em", "", "", 20], {"gap": 0}]]}, {"k": "gk", "p": [["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]], {}], ["row", ["em", "", "", 20], ["nl", 0, 24, 1, {"w": 588, "l": [], "n": {"0": "12 midnight", "12": "12 noon", "24": "12 midnight"}, "j": [[0, 0.22, "12:13", 1], [0, 7.98, "7:59", 0]]}], ["em", "", "", 20], {"gap": 0}]]}, {"k": "gk", "p": [["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]], {}], ["row", ["em", "", "", 20], ["nl", 0, 24, 1, {"w": 588, "l": [], "n": {"0": "12 midnight", "12": "12 noon", "24": "12 midnight"}, "j": [[0, 0.22, "12:13", 0], [0, 7.98, "7:59", 1]]}], ["em", "", "", 20], {"gap": 0}]]}, {"k": "gk", "p": [["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]], {}], ["row", ["em", "", "", 20], ["nl", 0, 24, 1, {"w": 588, "l": [], "n": {"0": "12 midnight", "12": "12 noon", "24": "12 midnight"}, "j": [[0, 0.22, "12:13", 1], [0, 7.98, "7:59", 0], [12, 12.18, "12:11", 0], [12, 23.3, "11:18", 0]]}], ["em", "", "", 20], {"gap": 0}], ["opt", ["a) 12:13 a.m.", "b) 11:18 p.m.", "c) 12:11 p.m.", "d) 7:59 a.m."], {"per": 2, "z": 34}]]}]
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Is 11:00 in the morning a.m. or p.m.?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "The time must be after 9:30 in the morning.",
@@ -281,6 +294,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["9:30 a.m. , ? , 1:15 p.m."]}]], "write": [{"k": "eq", "rows": ["9:30 a.m. , ? , 1:15 p.m."]}, {"k": "eq", "rows": ["9:30 a.m. , ? , 1:15 p.m."]}, {"k": "eq", "rows": ["9:30 a.m. , ? , 1:15 p.m."]}, {"k": "eq", "rows": ["9:30 a.m. , 11:00 a.m. , 1:15 p.m.", "9:30 a.m. , 12:20 p.m. , 1:15 p.m.", "9:30 a.m. , 1:00 p.m. , 1:15 p.m."]}]}
  },
  "youdo-7": {
+  "asks": {"n": 5, "2": "Is the sky light or dark at 3:00 a.m.?"},
   "boxes": ["before", "night"],
   "goal": "We find: why is Mo wrong about 3:00 a.m.?",
   "steps": [
@@ -300,6 +314,7 @@
   "keep": [0, 1, 2, 3, {"k": "gk", "p": [["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]], {}], ["row", ["em", "", "", 20], ["nl", 0, 24, 1, {"w": 588, "l": [], "n": {"0": "12 midnight", "12": "12 noon", "24": "12 midnight"}, "j": [[0, 3, "3:00 a.m.", 1]]}], ["em", "", "", 20], {"gap": 0}], ["eq", "a.m. is {b:before} noon.", 30], ["eq", "3:00 a.m. is in the {b:night}.", 30]]}]
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "Is morning before or after 12 noon?"},
   "goal": "We decide: is this 7:00 a.m. or p.m.?",
   "steps": [
    "The sun comes up. It is morning.",
@@ -333,6 +348,7 @@
   "fill": ["7:00", "7:00"]
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Morning is before noon. Is that a.m. or p.m.?"},
   "goal": "We decide: is 7:30 a.m. or p.m.?",
   "steps": [
    "The clue is “morning”.",
@@ -366,6 +382,7 @@
   "fill": ["7:30", "7:30"]
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "Is evening before or after 12 noon?"},
   "goal": "We decide: does Noor go to bed at 8:15 a.m. or 8:15 p.m.?",
   "steps": [
    "The clue is “goes to bed”. It is evening.",
@@ -399,6 +416,7 @@
   "fill": ["8:15", "8:15"]
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "Is it dark or light at 1:45 p.m.?"},
   "goal": "We decide: does Ali wake up at 1:45 a.m. or 1:45 p.m.?",
   "steps": [
    "The clue is “dark”.",
@@ -431,6 +449,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Which is shorter: 15 minutes or 4 hours?"},
   "goal": "We decide: is 12:15 p.m. later than 4:00 p.m.?",
   "steps": [
    "12:15 p.m. is 15 minutes after noon.",
@@ -465,6 +484,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "Is 8:00 in the morning before or after 12 noon?"},
   "goal": "We decide: is breakfast at 8:00 a.m. or p.m.?",
   "steps": [
    "Find the clue: breakfast. We eat breakfast in the morning.",
@@ -492,6 +512,7 @@
     ["So is the dot before noon or after noon? Circle a.m. or p.m.", [{"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 12, 24], "n": {"0": "midnight", "12": "noon", "24": "midnight", "8": "8:00"}, "m": {"8": "r"}, "j": [[0, 12, "a.m."], [12, 24, "p.m."]]}]]}, {"k": "cards", "items": ["a.m.", "p.m."]}]]]}
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Is 7:00 p.m. in the morning or in the evening?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "7:00 a.m. is in the morning.",

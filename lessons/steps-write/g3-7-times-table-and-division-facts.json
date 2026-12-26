@@ -15,6 +15,7 @@
   "answer": "5 × 4 = 20."
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "What number plus itself makes 18?"},
   "goal": "We find: half of 18 = ?",
   "steps": [
    "Half means 2 equal parts.",
@@ -219,6 +220,7 @@
   "answer": "8 × 7 = 56, 7 × 8 = 56, 56 ÷ 7 = 8, 56 ÷ 8 = 7."
  },
  "ido-1": {
+  "asks": {"n": 3, "2": "How many jumps of 11 make 33?"},
   "goal": "We find: 11 × ? = 33 and 18 ÷ ? = 9.",
   "steps": [
    "11 × ? = 33. Count in 11s: 11, 22, 33. Count the jumps.",
@@ -737,6 +739,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["bar", [["", [[70, "70", "r"], [70, "70", "r"], [70, "70", "r"]]]], {"top": "21 tens = 210"}], ["eq", "21 tens = {b:210}", 36]]}, {"k": "gk", "p": [["bar", [["", [[3, "3 tens", "b"], [3, "3 tens", "b"], [3, "3 tens", "b"], [3, "3 tens", "b"], [3, "3 tens", "b"], [3, "3 tens", "b"], [3, "3 tens", "b"]]]], {"top": "21 tens"}], ["eq", "21 tens ÷ 7 = {b:3 tens}", 32]]}, {"k": "gk", "p": [["bar", [["", [[70, "70", "r"], [70, "70", "r"], [70, "70", "r"]]]], {"top": "210"}], ["eq", "70 × 3 = {b:210}", 32], ["bar", [["", [[3, "30", "b"], [3, "30", "b"], [3, "30", "b"], [3, "30", "b"], [3, "30", "b"], [3, "30", "b"], [3, "30", "b"]]]], {"top": "210"}], ["eq", "210 ÷ 7 = {b:30}", 32]]}]
  },
  "wedo-3": {
+  "asks": {"n": 6, "3": "Which choices are in the count of 7s?"},
   "goal": "We find: all the multiples of 7.",
   "steps": [
    "Count in 7s: 7, 14, 21, 28, 35.",
@@ -1803,6 +1806,7 @@
   "answer": "5 × 7 = 35, 7 × 5 = 35, 35 ÷ 7 = 5, 35 ÷ 5 = 7."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "How many jumps of 7 make 63?"},
   "goal": "We find: 14 ÷ 7 = ? and 63 ÷ 7 = ?",
   "steps": [
    "Count up in 7s to 14: 7, 14. That is 2 jumps.",
@@ -2055,6 +2059,7 @@
   ]
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "Do 8 × 7 and 7 × 8 make the same total?"},
   "goal": "We decide: true or false, for each one.",
   "steps": [
    "7 × 7: 7, 14, 21, 28, 35, 42, 49. True.",
@@ -2090,6 +2095,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["30 < 7 × ? < 60"]}]], "write": [{"k": "eq", "rows": ["30 < 7 × ? < 60"]}, {"k": "eq", "rows": ["30 < 7 × ? < 60"]}, {"k": "eq", "rows": ["30 < 7 × ? < 60"]}, {"k": "eq", "rows": ["30 < 7 × ? < 60"]}]}
  },
  "youdo-7": {
+  "asks": {"n": 5, "2": "How many jumps of 7 make 35?"},
   "goal": "We decide: why is Dhiyab wrong about 35 ÷ 7?",
   "steps": [
    "Dhiyab shared 5. We must share 35 into 7 groups.",
@@ -3106,6 +3112,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 5, "3": "47 is between which multiples of 7?"},
   "goal": "We find: all the multiples of 7.",
   "steps": [
    "Count in 7s: 7, 14, 21, 28, 35.",

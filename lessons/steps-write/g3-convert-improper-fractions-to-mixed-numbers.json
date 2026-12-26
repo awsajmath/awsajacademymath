@@ -63,6 +63,7 @@
   "answer": "19 cakes are left."
  },
  "pre-0": {
+  "asks": {"n": 4, "3": "Which one has a whole number and a fraction?"},
   "goal": "We find: the mixed number.",
   "steps": [
    "A mixed number has a whole number and a fraction.",
@@ -111,6 +112,7 @@
   "box": ["4", "3"]
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "How many parts are in the whole bar?"},
   "goal": "We find: how many fifths make 1 whole.",
   "steps": [
    "The whole bar is cut into equal parts. Each part is 1 fifth.",
@@ -347,6 +349,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "Is 5⁄4 more or less than 1 whole?"},
   "goal": "We decide: is each one a finished mixed number for the fraction?",
   "steps": [
    "7 ÷ 5 = 1 r 2. 7/5 = 1 2/5. It is finished: True.",

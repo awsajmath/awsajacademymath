@@ -14,6 +14,7 @@
   "answer": "7 + 3 is 10."
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "After 89, how many tens do we have?"},
   "goal": "We find: the next number in 88, 89, ?",
   "steps": [
    "Each number is 1 more.",
@@ -41,6 +42,7 @@
   "fill": ["90"]
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "Which line goes further?"},
   "goal": "We decide: which line is longer, the top or the bottom.",
   "steps": [
    "Look where the lines start. They start together.",
@@ -73,6 +75,7 @@
   "answer": "50 − 20 is 30."
  },
  "pre-0": {
+  "asks": {"n": 9, "8": "What do 3 tens and 5 ones make?"},
   "goal": "We find: the number shown, 3 tens and 5 ones.",
   "steps": [
    "Count the rods in 10s: 10, 20, 30.",
@@ -119,6 +122,7 @@
   "answer": "The other part is 12."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "The rods make 20. How many ones are there?"},
   "goal": "We find: the parts of 25.",
   "steps": [
    "Count the rods: 2 tens is 20.",
@@ -213,6 +217,7 @@
   "fill": ["40", "8"]
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "What does the 9 in 79 tell us?"},
   "goal": "We find: how many tens and ones 79 has.",
   "steps": [
    "The tens digit is 7: 7 tens.",
@@ -261,6 +266,7 @@
   }
  },
  "wedo-4": {
+  "asks": {"n": 4, "2": "What do 8 + 7 and 70 + 8 make?"},
   "goal": "We decide: which one makes 87.",
   "steps": [
    "87 has 8 tens: 80.",
@@ -277,6 +283,7 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 8, 0, {}], ["eq", "8 tens = {r:80}", 38]]}, {"k": "gk", "p": [["b10", 0, 8, 0, {"a": [0, 0, 7]}], ["eq", "7 ones = {b:7}", 38]]}, {"k": "gk", "p": [["opt", [["8 + 7", "now"], "80 + 7", ["70 + 8", "now"]], {}], ["eq", "8 + 7 = 15", 38], ["eq", "70 + 8 = 78", 38]]}, {"k": "gk", "p": [["b10", 0, 8, 0, {"a": [0, 0, 7], "lab": "87"}], ["opt", ["8 + 7", "80 + 7", "70 + 8"], {}]]}]
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "The parts are 30 and 4. What is the whole?"},
   "goal": "We find: the parts of 34.",
   "steps": [
    "Count the rods: 10, 20, 30. That is 30.",
@@ -292,6 +299,7 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 3, 0, {}], ["pw", "34", ["30", "?"]]]}, {"k": "gk", "p": [["b10", 0, 0, 0, {"a": [0, 0, 4]}], ["pw", "34", ["30", "?"]]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 0, 4]}], ["pw", "34", ["30", "4"]], ["eq", "34 = {b:30} + {b:4}", 38]]}]
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "The rods make 40. How many ones are there?"},
   "goal": "We find: the parts of 41.",
   "steps": [
    "Count the rods: 10, 20, 30, 40. That is 40.",
@@ -307,6 +315,7 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 4, 0, {}], ["pw", "41", ["40", "?"]]]}, {"k": "gk", "p": [["b10", 0, 0, 0, {"a": [0, 0, 1]}], ["pw", "41", ["40", "?"]]]}, {"k": "gk", "p": [["b10", 0, 4, 0, {"a": [0, 0, 1]}], ["pw", "41", ["40", "1"]], ["eq", "41 = {b:40} + {b:1}", 38]]}]
  },
  "youdo-2": {
+  "asks": {"n": 3, "2": "What do 7 tens and 2 ones make?"},
   "goal": "We find: the parts of 72.",
   "steps": [
    "Count the rods in 10s to 70. That is 7 tens.",
@@ -354,6 +363,7 @@
   "fill": ["5", "2", "52"]
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "80 is the tens. How many ones are in 86?"},
   "goal": "We find: 86 = 80 + ?",
   "steps": [
    "The whole is 86.",
@@ -452,6 +462,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 6, "3": "C has 50 and 4. What number does it make?"},
   "goal": "We decide: which models show 45.",
   "steps": [
    "45 is 4 tens and 5 ones: 40 and 5.",
@@ -488,6 +499,7 @@
   }
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "What is 1 ten worth? What are 5 ones worth?"},
   "goal": "We find: a number made from 2 cards, and its parts.",
   "steps": [
    "Pick a tens card: 1. Pick a ones card: 5.",
@@ -521,6 +533,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "What number is 7 tens?"},
   "goal": "We find: the tens and ones in 74.",
   "steps": [
    "The tens digit is 7: 7 tens.",
@@ -537,6 +550,7 @@
   "answer": "74 has 7 tens and 4 ones."
  },
  "exit-1": {
+  "asks": {"n": 9, "8": "What do 5 tens and 8 ones make?"},
   "goal": "We find: the number with 5 tens and 8 ones.",
   "steps": [
    "5 tens is 50.",
@@ -553,6 +567,7 @@
   "answer": "The number is 58."
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "What do 6 + 8 and 80 + 6 make?"},
   "goal": "We decide: which one makes 68.",
   "steps": [
    "68 has 6 tens: 60.",
@@ -587,6 +602,7 @@
   "pic": {"fp": "qeekm6", "make": [["Build 54 with rods and cubes.", {"k": "gk", "p": [["b10", 0, 5, 4, {"lab": "54"}]]}], ["Show Faisal’s parts: 5 counters and 4 counters. How many counters?", {"k": "gk", "p": [["row", ["b10", 0, 5, 4, {"lab": "54"}], ["cu", [[5, "r"], [4, "b"]], {"lab": "5 + 4 = ?"}], {"gap": 70}]]}], ["5 + 4 = 9. Is it the same as 54?", {"k": "gk", "p": [["row", ["b10", 0, 5, 4, {"lab": "54"}], ["cu", [[5, "r"], [4, "b"]], {"lab": "5 + 4 = 9"}], {"gap": 70}]]}], ["Look at the 5 rods. How much are they?", {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "?"}], ["b10", 0, 0, 4, {"lab": "4"}], {"gap": 80}]]}]], "see": [["Read what Faisal does. Look at the 2 parts.", {"k": "own", "marks": [["ring", 2, 106, 84, 84], ["ring", 116, 106, 84, 84]], "crop": [-6, -6, 214, 204]}], ["Put Faisal’s parts together. 5 + 4 = ?", [{"k": "own", "marks": [["ring", 2, 106, 84, 84], ["ring", 116, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["cu", [[5, "r"], [4, "b"]], {"lab": "5 + 4 = ?"}]]}]], ["5 + 4 = 9. Is 9 the same as the whole, 54?", [{"k": "own", "marks": [["ring", 59, 2, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["cu", [[5, "r"], [4, "b"]], {"lab": "5 + 4 = 9"}]]}]], ["Draw 54. How many rods?", [{"k": "own", "marks": [["ring", 59, 2, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["b10", 0, 5, 4, {"lab": "54"}]]}]], ["5 rods. Count them in tens.", [{"k": "own", "marks": [["ring", 2, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "5 tens = ?"}], ["b10", 0, 0, 4, {"lab": "4 ones"}], {"gap": 80}]]}]], ["So circle Yes or No. Then write the missing part.", [{"k": "own", "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "54 = [?] + 4", 32]]}]]]}
  },
  "youdo-12": {
+  "asks": {"n": 4, "2": "One 4 is tens. One 4 is ones. What is each worth?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Pick a number: 44.",

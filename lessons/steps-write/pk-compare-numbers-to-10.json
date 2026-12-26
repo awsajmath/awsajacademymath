@@ -248,6 +248,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "Which is more: 9 or 10?"},
   "goal": "We find: the ten frame with more.",
   "steps": [
    "Look at the 2 ten frames.",
@@ -506,6 +507,7 @@
   "note": "Any number of dots more than 8 is right, for example 10."
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Which other 2 numbers make 8?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 5 and 3 on the first domino.",

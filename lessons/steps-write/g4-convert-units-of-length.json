@@ -142,6 +142,7 @@
   "answer": "3.5 m = 350 cm."
  },
  "exit-0": {
+  "asks": {"n": 5, "2": "We multiply by 100. How do the digits move?"},
   "goal": "We find: 16.5 m = ? cm.",
   "steps": [
    "1 m = 100 cm. Big to small: multiply by 100.",
@@ -161,6 +162,7 @@
   "keep": [{"k": "eq", "rows": ["1 m = 100 cm", "16.5 m = 16.5 × 100 cm"], "size": 32}, {"k": "pv", "cols": "Th H T O . t", "rows": [["m", "16.5"]]}, {"k": "pv", "cols": "Th H T O . t", "rows": [["m", "16.5"], ["cm", "165?"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O . t", "rows": [["m", "16.5"], ["cm", "1,650"]], "ring": [[1, "O"]]}, [{"k": "pv", "cols": "Th H T O . t", "rows": [["m", "16.5"], ["cm", "1,650"]]}, {"k": "eq", "rows": ["16.5 m = 1,650 cm"]}]]
  },
  "exit-1": {
+  "asks": {"n": 5, "2": "We divide by 1,000. How do the digits move?"},
   "goal": "We find: 52,000 mm = ? m.",
   "steps": [
    "1 m = 1,000 mm. Small to big: divide by 1,000.",
@@ -212,6 +214,7 @@
   "fill": ["4"]
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "Do we multiply or divide to change m to cm?"},
   "goal": "We find: the length equal to 2 m.",
   "steps": [
    "1 m = 100 cm.",
@@ -241,6 +244,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "Do we multiply or divide to change mm to cm?"},
   "goal": "We decide: is 45 mm = 450 cm true?",
   "steps": [
    "10 mm = 1 cm.",
@@ -322,6 +326,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6 cm ? mm = ? mm"]}]], "write": [{"k": "eq", "rows": ["6 cm ? mm = ? mm"]}, {"k": "eq", "rows": ["6 cm 4 mm = ? mm"]}, {"k": "eq", "rows": ["6 cm 4 mm = 64 mm"]}, {"k": "eq", "rows": ["6 cm 4 mm = 64 mm", "6 cm 1 mm = 61 mm", "6 cm 8 mm = 68 mm"]}]}
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "What part of 1 m is 50 cm?"},
   "goal": "We decide: True or False for each.",
   "steps": [
    "1 m = 1,000 mm. True.",
@@ -459,6 +464,7 @@
   "answer": "508 + 294 = 802."
  },
  "warm-2": {
+  "asks": {"n": 4, "3": "Which is less: 6 tenths or 7 tenths?"},
   "goal": "We decide: <, > or = for 0.63 and 0.7.",
   "steps": [
    "0.63 is 63 hundredths. 0.7 is 70 hundredths.",
@@ -489,6 +495,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "The length is between which two numbers of cm?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "4,000 mm is 4 m. That is 400 cm.",

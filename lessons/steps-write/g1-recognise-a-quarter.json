@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 4, "2": "Which number goes on top? Which goes on the bottom?"},
   "goal": "We find: how to color 1 fourth, and the fraction to write.",
   "steps": [
    "Count the equal parts: 4.",
@@ -18,6 +19,7 @@
   "keep": [{"k": "own", "marks": [["t", 49, 49, "1", "k", 25], ["t", 139, 49, "2", "k", 25], ["t", 229, 49, "3", "k", 25], ["t", 319, 49, "4", "k", 25]]}, {"k": "own", "marks": [["fill", 6, 6, 87, 86, "b"]]}, [{"k": "own", "marks": [["fill", 6, 6, 87, 86, "b"]]}, {"k": "gk", "p": [["eq", "?/4", 60]]}], [{"k": "own", "marks": [["fill", 6, 6, 87, 86, "b"]]}, {"k": "gk", "p": [["eq", "{b:1/4}", 60]]}]]
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "Are part 1 and part 2 the same size?"},
   "goal": "We decide: does this show a fourth?",
   "steps": [
    "Count the parts: 4.",
@@ -34,6 +36,7 @@
   "answer": "No, it does not show a fourth, because the parts are not equal."
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "1 of 4 equal parts is shaded. What is the fraction?"},
   "goal": "We find: the fraction that is shaded.",
   "steps": [
    "The parts are the same size.",
@@ -67,6 +70,7 @@
   "fill": ["4"]
  },
  "ido-1": {
+  "asks": {"n": 5, "3": "Are part 1 and part 2 the same size?"},
   "goal": "We decide: does this show a fourth?",
   "steps": [
    "Count the parts: 4.",
@@ -83,6 +87,7 @@
   "answer": "No, it does not show a fourth: there are 4 parts, but they are not equal."
  },
  "ido-2": {
+  "asks": {"n": 3, "1": "Are all 4 parts the same size?"},
   "goal": "We decide: does this show a fourth?",
   "steps": [
    "Count the parts: 4 triangles.",
@@ -100,6 +105,7 @@
   "answer": "Yes, it shows a fourth: 4 equal triangles, 1 shaded."
  },
  "pre-0": {
+  "asks": {"n": 5, "3": "Are part 1 and part 4 the same size?"},
   "goal": "We decide: are the parts equal?",
   "steps": [
    "Look at each part.",
@@ -115,6 +121,7 @@
   "answer": "No, the parts are not equal."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Do we count the parts or the lines?"},
   "goal": "We find: how many equal parts.",
   "steps": [
    "Touch each part.",
@@ -129,6 +136,7 @@
   "answer": "There are 4 equal parts."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "How many of the 2 parts are shaded?"},
   "goal": "We decide: is 1 half shaded?",
   "steps": [
    "Count the equal parts: 2.",
@@ -144,6 +152,7 @@
   "answer": "Yes, 1 half is shaded."
  },
  "wedo-0": {
+  "asks": {"n": 3, "1": "How many parts do we color for 1 fourth?"},
   "goal": "We find: how to color 1 fourth of the square.",
   "steps": [
    "Count the equal parts of the square: 4.",
@@ -159,6 +168,7 @@
   "answer": "Color any 1 of the 4 equal parts."
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "How many equal parts does a fourth need?"},
   "goal": "We decide: does this show a fourth?",
   "steps": [
    "Count the parts: 5.",
@@ -175,6 +185,7 @@
   "answer": "No, it does not show a fourth: there are 5 equal parts, not 4."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Does it matter which 1 of the 4 parts we color?"},
   "goal": "We decide: are Ali and Mona both right?",
   "steps": [
    "Look at Ali's square: 1 of 4 equal parts colored.",
@@ -192,6 +203,7 @@
   "answer": "Yes, Ali and Mona are both right."
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "1 of 4 equal parts is shaded. What is its name?"},
   "goal": "We find: how much is shaded.",
   "steps": [
    "Count the equal parts. There are 4.",
@@ -225,6 +237,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "There are 4 equal parts. How many do we color?"},
   "goal": "We find: how to color 1 fourth of the circle.",
   "steps": [
    "Count the equal parts of the circle: 4.",
@@ -240,6 +253,7 @@
   "answer": "Color any 1 of the 4 equal parts."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Which of the 4 equal parts can be a fourth?"},
   "goal": "We decide: is 1 fourth shaded?",
   "steps": [
    "Count the equal parts: 4.",
@@ -257,6 +271,7 @@
   "answer": "Yes, 1 fourth is shaded."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "What do we call 1 of 4 equal parts?"},
   "goal": "We find: how much is shaded.",
   "steps": [
    "Count the equal parts: 4.",
@@ -273,6 +288,7 @@
   "answer": "B: one fourth is shaded."
  },
  "youdo-3": {
+  "asks": {"n": 6, "2": "B has 4 parts. Are they equal?"},
   "goal": "We find: all the shapes with 1 fourth shaded.",
   "steps": [
    "A fourth needs 4 equal parts, with 1 shaded.",
@@ -292,6 +308,7 @@
   "note": "The card text does not describe B and C; \"B: 4 parts, not equal\" and \"C: 3 parts\" are taken from the guide's watch-for line."
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "4 of 4 parts are shaded. Is that some or all?"},
   "goal": "We find: how much is shaded.",
   "steps": [
    "Count the equal parts: 4.",
@@ -309,6 +326,7 @@
   "answer": "D: one whole is shaded."
  },
  "youdo-5": {
+  "asks": {"n": 5, "1": "We have 2 parts. Where can we draw line 2?"},
   "goal": "We find: how to draw lines to make 4 equal parts and color 1 fourth.",
   "steps": [
    "Draw 1 line down the middle.",
@@ -327,6 +345,7 @@
   "answer": "Draw 2 lines through the middle (or 3 lines down) to make 4 equal parts, and color 1 part."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "How many fourths make the whole?"},
   "goal": "We find: the whole shape when this square is 1 fourth.",
   "steps": [
    "The square is 1 fourth.",
@@ -345,6 +364,7 @@
   "seePics": [-1, -1, {"k": "gk", "p": [["row", ["grid", 3, 1, {"f": [[0, 0, "b"], [1, 0, "g"], [2, 0, "g"]]}], ["t", "3 of 4 equal parts", "k", 26], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["grid", 3, 1, {"f": [[0, 0, "b"], [1, 0, "g"], [2, 0, "g"]]}], ["t", "and then ?", "y", 26], {"gap": 40}]]}]
  },
  "youdo-7": {
+  "asks": {"n": 5, "3": "Is part 1 the same size as part 4?"},
   "goal": "We decide: is Laith right that this shows 1 fourth because it has 4 parts?",
   "steps": [
    "Count the parts: 4.",
@@ -394,6 +414,7 @@
   "answer": "60 − 20 = 40."
  },
  "warm-1": {
+  "asks": {"n": 9, "8": "What do 5 tens and 3 ones make?"},
   "goal": "We find: 5 tens and 3 ones = ?",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40, 50.",
@@ -424,6 +445,7 @@
   "answer": "The missing number is 20."
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "They color different parts. Can both parts be a fourth?"},
   "goal": "We decide: are Lulwa and Yousef both right?",
   "steps": [
    "Look at Lulwa's circle: 1 of 4 equal parts colored.",
@@ -441,6 +463,7 @@
   "answer": "Yes, Lulwa and Yousef are both right."
  },
  "youdo-9": {
+  "asks": {"n": 4, "3": "What do we call 1 of 4 equal parts?"},
   "goal": "We find: how much is shaded.",
   "steps": [
    "Count the equal parts. There are 4.",
@@ -459,6 +482,7 @@
   "ask": "How much is shaded? // {A. one half|B. one whole|*C. one fourth|D. two fourths}"
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "How can we make 4 equal parts another way?"},
   "goal": "We find: one that works.",
   "steps": [
    "Flag 1: draw 3 lines down. Make 4 equal strips.",

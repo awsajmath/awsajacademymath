@@ -347,6 +347,7 @@
   "answer": "100 cm − 30 cm = 70 cm."
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Look at the opposite sides. Are they the same length?"},
   "goal": "We decide: are opposite sides of a rectangle equal?",
   "steps": [
    "The top is 6 squares. The bottom is 6 squares.",
@@ -363,6 +364,7 @@
   "keep": [{"k": "gk", "p": [["rect", ["6 squares", null, "6 squares", null], {"g": [6, 4]}]]}, {"k": "gk", "p": [["rect", [null, "4 squares", null, "4 squares"], {"g": [6, 4]}]]}, {"k": "gk", "p": [["rect", ["6 squares", "4 squares", "6 squares", "4 squares"], {"g": [6, 4]}], ["opt", ["equal", "not equal"], {}]]}]
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "How many sides did Reem add?"},
   "goal": "We decide: who is right, Reem or Eman?",
   "steps": [
    "Perimeter is all the way around. The rectangle has 4 sides.",

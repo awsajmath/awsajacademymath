@@ -147,6 +147,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 3, "2": "How many small rods match 1 purple rod?"},
   "goal": "We find: how many small rods match 1 purple rod.",
   "steps": [
    "Look at the purple rod.",
@@ -172,6 +173,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 3, "2": "How many small rods match 1 green rod?"},
   "goal": "We find: how many small rods match 1 green rod.",
   "steps": [
    "Look at the green rod.",
@@ -197,6 +199,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 3, "2": "How many red rods match 1 green rod?"},
   "goal": "We find: how many red rods match 1 green rod.",
   "steps": [
    "Look at the green rod.",
@@ -222,6 +225,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "How many red rods match 1 brown rod?"},
   "goal": "We find: how many red rods match 1 brown rod.",
   "steps": [
    "Look at the brown rod.",
@@ -325,6 +329,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "How many small rods match the green rod?"},
   "goal": "We find: how many small rods match the long rod.",
   "steps": [
    "Look at the green rod.",
@@ -397,6 +402,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "What is double 3?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a rod 3 squares long.",
@@ -414,6 +420,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M58.33 3h157v52.33h-157z", "g"]]}, {"k": "own", "marks": [["paint", "M58.33 3h157v52.33h-157z", "g"], ["ring", 59.5, 108.1, 156.2, 49.7], ["ring", 217.5, 108.1, 156.2, 49.7]]}, {"k": "own", "marks": [["paint", "M58.33 3h157v52.33h-157z", "g"], ["paint", "M58.33 107.67h314v52.33h-314z", "b"]]}, {"k": "own", "marks": [["paint", "M58.33 3h157v52.33h-157z", "g"], ["paint", "M58.33 107.67h314v52.33h-314z", "b"]]}]}
  },
  "youdo-4": {
+  "asks": {"n": 3, "2": "How many small rods match the red rod?"},
   "goal": "We find: how many small rods match the red rod.",
   "steps": [
    "Look at the red rod.",
@@ -444,6 +451,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-40, -8, 298, 274], "marks": [["path", "M11 -4h196a14 14 0 0 1 14 14v51a14 14 0 0 1 -14 14h-196a14 14 0 0 1 -14 -14v-51a14 14 0 0 1 14 -14Z", "y"]]}, {"k": "own", "crop": [-40, -8, 298, 274], "marks": [["line", 214, -5, 214, 262, "g"], ["oval", 202, 90, 24, 76], ["oval", 132, 183, 24, 76]]}, {"k": "own", "crop": [-40, -8, 298, 274], "marks": [["line", 214, -5, 214, 262, "g"], ["t", 39, 128, "1", "k", 32], ["t", 109, 128, "2", "k", 32], ["t", 179, 128, "3", "k", 32], ["path", "M11 89h196a14 14 0 0 1 14 14v51a14 14 0 0 1 -14 14h-196a14 14 0 0 1 -14 -14v-51a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "How many red rods fit?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Put small rods under the purple rod: 4 fit.",

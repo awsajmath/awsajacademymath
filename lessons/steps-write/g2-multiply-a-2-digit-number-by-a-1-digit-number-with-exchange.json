@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 3, "1": "Start at 50. How do we count on with the other coins?"},
   "goal": "We find: the total of 50 dh, 25 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 50 dh.",
@@ -15,6 +16,7 @@
   "answer": "The total is 80 dirhams."
  },
  "warm-1": {
+  "asks": {"n": 9, "4": "There are no tens. What do we write in the tens place?"},
   "goal": "We find: the number for 4 hundreds, 0 tens, 6 ones.",
   "steps": [
    "Hundreds: 4. Tens: 0. Ones: 6.",
@@ -63,6 +65,7 @@
   "answer": "4 × 5 = 20, 4 × 10 = 40, 40 + 20 = 60."
  },
  "warm-3": {
+  "asks": {"n": 5, "3": "Can it be 2 o’clock? Where is the long hand?"},
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way around: half past.",

@@ -48,6 +48,7 @@
   "answer": "Half of 12 = 6."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "What do we say when we touch each apple?"},
   "goal": "We find: how many apples?",
   "steps": [
    "Touch each apple once.",
@@ -63,6 +64,7 @@
   "answer": "There are 7 apples."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which side of the scale is down?"},
   "goal": "We decide: which is heavier?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -77,6 +79,7 @@
   "answer": "The melon is heavier."
  },
  "pre-0": {
+  "asks": {"n": 6, "1": "A gate is 5. What do we say for the next mark?"},
   "goal": "We find: how many tally marks there are.",
   "steps": [
    "Each gate is 5 marks: 4 marks and 1 across.",
@@ -109,6 +112,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Birds are fewer than 4. How many circles can we draw?"},
   "goal": "We find: one that works.",
   "steps": [
    "There are 4 cats.",
@@ -141,6 +145,7 @@
   "keep": [{"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 3}], ["eq", "{r:3} + {b:3}", 44]]}, 0, {"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 3}], ["eq", "{r:3} + {b:3} = [6]", 44]]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "We draw 1 circle for each vote. When do we stop?"},
   "goal": "We find: how many circles show 8 votes.",
   "steps": [
    "The key says 1 circle = 1 vote.",
@@ -159,6 +164,7 @@
   "keep": [{"k": "gk", "p": [["cu", [[1, "y"]], {"per": 11}], ["t", "1 circle = 1 vote", "k", 28]]}, {"k": "gk", "p": [["trk", ["1", "2", "3", "4", "5", "6", "7", "8"]], ["t", "8 votes", "k", 26]]}, {"k": "gk", "p": [["cu", [[7, "y"]], {"per": 11}], ["t", "1, 2, 3, 4, 5, 6, 7, ...", "k", 28]]}, {"k": "gk", "p": [["cu", [[8, "y"]], {"per": 11}], ["t", "8 votes = 8 circles", "b", 28]]}]
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "How many circles does plain need?"},
   "goal": "We find: how many circles to draw for each sock.",
   "steps": [
    "Spotted is 5. Draw 5 circles.",
@@ -196,6 +202,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "How many circles do we draw for yellow?"},
   "goal": "We find: how many circles to draw for each color.",
   "steps": [
    "Blue is 6. Draw 6 circles.",
@@ -233,6 +240,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "How many dogs are there? How many circles do we draw?"},
   "goal": "We find: how many circles to draw for each animal.",
   "steps": [
    "Count the cats: 4. Draw 4 circles.",
@@ -269,6 +277,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "How many does the pear tally show?"},
   "goal": "We find: how many circles to draw for each fruit.",
   "steps": [
    "Count the apple tally: 7. Draw 7 circles.",
@@ -306,6 +315,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "How many does the eraser tally show?"},
   "goal": "We find: how many circles to draw for each item.",
   "steps": [
    "Count the pencil tally: 4. Draw 4 circles.",
@@ -343,6 +353,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "How many circles does each child need?"},
   "goal": "We find: how many circles to draw in the red row.",
   "steps": [
    "Read the key: 1 circle = 1 child.",
@@ -376,6 +387,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "How many circles does the dog row need?"},
   "goal": "We find: how many circles to draw for cat and dog.",
   "steps": [
    "Cat is 3. Draw 3 circles.",
@@ -411,6 +423,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "How many triangles are there? How many circles do we draw?"},
   "goal": "We find: how many circles to draw for each shape.",
   "steps": [
    "Count the squares: 5. Draw 5 circles.",
@@ -445,6 +458,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Does the graph say what 1 triangle shows?"},
   "goal": "We decide: what is missing from Tamim's picture graph?",
   "steps": [
    "Check the rows. All 3 foods have a row.",
@@ -498,6 +512,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["blue ? · red ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["blue ? · red ?"]}], [{"k": "own", "marks": [["paint", "M122.5 34a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "o"], ["paint", "M187.5 34a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "o"], ["paint", "M252.5 34a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "o"], ["paint", "M317.5 34a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "o"], ["paint", "M382.5 34a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "o"]]}, {"k": "eq", "rows": ["blue 5 · red ?"]}], [{"k": "own", "marks": [["paint", "M122.5 34a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "o"], ["paint", "M187.5 34a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "o"], ["paint", "M252.5 34a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "o"], ["paint", "M317.5 34a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "o"], ["paint", "M382.5 34a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "o"], ["paint", "M122.5 96a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "o"], ["paint", "M187.5 96a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "o"], ["paint", "M252.5 96a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "o"]]}, {"k": "eq", "rows": ["blue 5 · red ?"]}], [{"k": "own", "marks": [["paint", "M122.5 34a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "o"], ["paint", "M187.5 34a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "o"], ["paint", "M252.5 34a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "o"], ["paint", "M317.5 34a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "o"], ["paint", "M382.5 34a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "o"], ["paint", "M122.5 96a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "o"], ["paint", "M187.5 96a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "o"], ["paint", "M252.5 96a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "o"]]}, {"k": "eq", "rows": ["blue 5 · red 3"]}]]}
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Are 6 circles enough for 7 children?"},
   "goal": "We decide: is Saad right?",
   "steps": [
    "Count Saad's circles: 6.",
@@ -530,6 +545,7 @@
   "fill": ["7"]
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "How many circles do we draw for the red votes?"},
   "goal": "We find: how many circles to draw in each row.",
   "steps": [
    "Look at the key: 1 circle = 1 vote.",

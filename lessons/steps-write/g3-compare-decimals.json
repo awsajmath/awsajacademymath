@@ -14,6 +14,7 @@
   "answer": "34 hundredths = 0.34."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which is less: 0 tens or 7 tens?"},
   "goal": "We find: < or > for 4,307 and 4,370.",
   "steps": [
    "The thousands and hundreds are the same. Compare the tens: 0 and 7.",
@@ -29,6 +30,7 @@
   "answer": "4,307 < 4,370."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which is greater: 7 ones or 1 one?"},
   "goal": "We find: < or > for 27 and 21.",
   "steps": [
    "The tens are the same. Compare the ones: 7 and 1.",
@@ -44,6 +46,7 @@
   "answer": "27 > 21."
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "Which is greater: 2 ones or 1 one?"},
   "goal": "We find: < or > for 2.35 and 1.62.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -79,6 +82,7 @@
   "pic": {"make": [["Shade 0.58 on a hundred square: 5 columns and 8 squares.", {"k": "sq100", "n": 50, "n2": 8, "names": ["0.58"]}], ["Shade 0.9 on a hundred square: 9 columns. Which has more squares, 0.58 or 0.9?", {"k": "sq100", "n": 90, "names": ["0.9"]}], ["Shade 0.2: 2 columns. Shade 0.20: 20 squares. Are they the same?", {"k": "sq100", "n": 20, "names": ["0.2"]}]], "see": [["Write 0.58 and 0.9 in a place value chart.", {"k": "pv", "cols": "O . t h", "rows": ["0.58", "0.9"]}], ["Write a 0 at the end of 0.9. Look at the tenths. Which is less?", [{"k": "pv", "cols": "O . t h", "rows": ["0.58", "0.90"], "hl": ["t"]}, {"k": "gk", "p": [["eq", "0.58 [?] 0.9", 36]]}]], ["Write 0.2 and 0.20. Look at each digit. Are they the same?", [{"k": "pv", "cols": "O . t h", "rows": ["0.20", "0.20"]}, {"k": "gk", "p": [["eq", "0.2 [?] 0.20", 36]]}]]]}
  },
  "ido-2": {
+  "asks": {"n": 5, "2": "Ones and tenths are the same. What do we compare next?"},
   "goal": "We find: < or > for 4.56 and 4.52.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -96,6 +100,7 @@
   "answer": "4.56 > 4.52."
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "How can 0.4 have 2 decimal places too?"},
   "goal": "We find: <, > or = for 0.4 and 0.40.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -112,6 +117,7 @@
   "answer": "0.4 = 0.40."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Which place is different in 5.34 and 5.39?"},
   "goal": "We find: < or > for each pair.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -128,6 +134,7 @@
   "answer": "3.16 > 2.76 and 5.34 < 5.39."
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "Which place do we compare first?"},
   "goal": "We find: < or > for 1.47 and 0.76.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -144,6 +151,7 @@
   "answer": "1.47 > 0.76."
  },
  "youdo-3": {
+  "asks": {"n": 5, "4": "Which is the most: 7, 8, 0 or 5 tenths?"},
   "goal": "We find: the greatest number, 0.75, 0.8, 0.09 or 0.5.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -160,6 +168,7 @@
   "answer": "0.8 is the greatest number."
  },
  "exit-0": {
+  "asks": {"n": 5, "1": "Which has fewer tenths: 0.43 or 0.6?"},
   "boxes": ["<", "<", "="],
   "goal": "We find: <, > or = for each pair.",
   "steps": [
@@ -180,6 +189,7 @@
   "keep": [{"k": "pv", "cols": "O . t h", "rows": ["0.43", "0.6"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.43", "0.60"], "hl": ["t"]}, {"k": "pv", "cols": "O . t h", "rows": ["7.04", "7.09"], "hl": ["h"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.40", "0.40"], "hl": ["h"]}, {"k": "eq", "rows": ["0.43 < 0.6", "7.04 < 7.09", "0.4 = 0.40"]}]
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "The ones are the same. Which has fewer tenths?"},
   "goal": "We find: < or > for each pair.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -196,6 +206,7 @@
   "answer": "6.73 > 2.98 and 4.5 < 4.8."
  },
  "youdo-2": {
+  "asks": {"n": 5, "3": "Which has more tenths: 0.5 or 0.29?"},
   "goal": "We find: <, > or = for each pair.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -213,6 +224,7 @@
   "answer": "0.63 < 0.7, 0.4 = 0.40 and 0.5 > 0.29."
  },
  "youdo-4": {
+  "asks": {"n": 6, "3": "Is 2.05 greater or less than 2.5?"},
   "goal": "We find: all the numbers greater than 2.5.",
   "steps": [
    "Line up each number under 2.5. Start at the left.",
@@ -231,6 +243,7 @@
   "answer": "2.6, 3.1 and 2.52."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Which has fewer tenths: 3.08 or 3.8?"},
   "goal": "We decide: is each one true or false?",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -247,6 +260,7 @@
   "answer": "True; False."
  },
  "exit-1": {
+  "asks": {"n": 7, "4": "Both have 0 ones. What do we compare next?"},
   "goal": "We decide: is 0.5 < 0.72 true or false?",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -265,6 +279,7 @@
   "answer": "True: 0.5 < 0.72."
  },
  "pre-1": {
+  "asks": {"n": 5, "2": "How do we write 5 tenths: 5, 0.5 or 0.05?"},
   "goal": "We decide: what is the 5 in 6.51 worth?",
   "steps": [
    "Find the 5 in 6.51. It is in the tenths column.",
@@ -311,6 +326,7 @@
   "answer": "8 × 7 = 56."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Which is less: 1 tenth or 3 tenths?"},
   "goal": "We decide: is Khadija right that 0.16 is greater than 0.3?",
   "steps": [
    "Line up the decimal points.",
@@ -348,6 +364,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 5, "1": "Are greater numbers to the left or to the right?"},
   "boxes": ["5", "0"],
   "goal": "We find: a digit for 0.34 < 0.3? and a digit for 2.42 > 2.4?.",
   "steps": [
@@ -367,6 +384,7 @@
   "keep": [0, 1, 2, 3, {"k": "gk", "p": [["eq", "0.34 < 0.3{b:5}", 34], ["row", ["t", "or", "k", 24], ["opt", ["6", "7", "8", "9"]], {"gap": 18}], ["eq", "2.42 > 2.4{b:0}", 34], ["row", ["t", "or", "k", 24], ["opt", ["1"]], {"gap": 18}]]}]
  },
  "youdo-7": {
+  "asks": {"n": 5, "3": "Is 3.1 greater or less than 3.19?"},
   "goal": "We find: a number between 3.04 and 3.19.",
   "steps": [
    "The ones are 3.",

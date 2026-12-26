@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 6, "2": "Look at 3. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 437 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 4.",
@@ -18,6 +19,7 @@
   "answer": "437 rounds to 400."
  },
  "pre-1": {
+  "asks": {"n": 6, "2": "Look at 9. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 795 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 7.",
@@ -233,6 +235,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? + ? is about 900."]}]], "write": [{"k": "eq", "rows": ["? + ? is about 900."]}, {"k": "eq", "rows": ["389 + ? is about 900."]}, {"k": "eq", "rows": ["389 + 512 is about 900."]}, {"k": "eq", "rows": ["389 + 512 is about 900.", "240 + 675 is about 900."]}]}
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "Is 395 closer to 300 or 400?"},
   "goal": "We find: an estimate of 607 + 395.",
   "steps": [
    "607 is between 600 and 700. It rounds to 600.",
@@ -269,6 +272,7 @@
   "keep": [-1, {"k": "line", "lo": 990, "hi": 1010, "step": 1, "lab": [990, 1000, 1010], "pts": [[1002, "1,002", "r"]]}, {"k": "line", "lo": 990, "hi": 1010, "step": 1, "lab": [990, 1000, 1010], "pts": [[1002, "1,002", "r"]], "jumps": [[1000, 1002, "+2", "b"]]}, [{"k": "line", "lo": 990, "hi": 1010, "step": 1, "lab": [990, 1000, 1010], "pts": [[1002, "1,002", "r"]], "jumps": [[1000, 1002, "+2", "b"]]}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}]]}]]
  },
  "youdo-1": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 682 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 6.",
@@ -325,6 +329,7 @@
   "answer": "4,762 + 3,195 is about 8,000."
  },
  "youdo-5": {
+  "asks": {"n": 3, "1": "Round 3,812 and 1,490 to the nearest 1,000. What is the difference?"},
   "goal": "We decide: True or False for each estimate.",
   "steps": [
    "615 + 287: 600 + 300 = 900. True.",
@@ -426,6 +431,7 @@
   "answer": "1,000 more than 3,450 is 4,450."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Same size parts. Which is more: 3 parts or 2?"},
   "goal": "We decide: which is bigger, 3 fourths or 2 fourths?",
   "steps": [
    "Both are fourths. The parts are the same size.",
