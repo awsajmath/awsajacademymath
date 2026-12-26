@@ -84,7 +84,7 @@ const FLAT = {
       + poly(mv(sq(1), 112, 168), C.blue) + poly(mv(trap(1), 296, 166), C.blue) + poly(mv(kite(.98), 118, 306), C.blue)
       + poly(mv(rect(1), lerp(536, 296, a), lerp(150, 306, a)), C.blue)
       + poly(mv(tri(1), 536 - 96 * b, 292), C.gold) + cross(604, 206, ez(t, 4, 4.4)); } },
-  odd: { dur: 3.4, draw(t) {
+  oddoneout: { dur: 3.4, draw(t) {
     const u = ez(t, .8, 1.7), v = ez(t, 1.8, 2.8);
     return poly(mv(sq(1.12), 104, 114), C.blue) + poly(mv(rect(1.12), 312, 114), C.blue) + poly(mv(trap(1.12), 180, 292), C.blue)
       + poly(mv(tri(1.25), lerp(400, 498, u), lerp(292, 234, u)), C.gold)
@@ -93,11 +93,11 @@ const FLAT = {
     const u = ez(t, 1.1, 2.6), f = ez(t, .5, .9);
     return poly(mv(JOIN.a, 116, 236), C.gold) + poly(mv(JOIN.b, 176, 164), C.blue) + arrow([282, 200], [372, 200], ez(t, .5, 1.3))
       + (f > 0 ? G(poly(mv(JOIN.a, lerp(116, 500, u), lerp(236, 200, u), lerp(1, 1.4, u)), C.gold) + poly(mv(JOIN.b, lerp(176, 500, u), lerp(164, 200, u), lerp(1, 1.4, u)), C.blue)) : ''); } },
-  composite: { dur: 3.4, draw(t) {
+  compositeshape: { dur: 3.4, draw(t) {
     const g = 1 - ez(t, .8, 2), v = ez(t, 2.1, 3);
     const S = [[226, 176], [414, 176], [414, 364], [226, 364]], T = [[320, 40], [414, 176], [226, 176]], O = [[320, 40], [414, 176], [414, 364], [226, 364], [226, 176]], L = perim(O);
     return poly(mv(S, -120 * g, 0), C.blue) + poly(mv(T, 130 * g, 60 * g), C.gold) + (v > 0 ? `<polygon points="${pts(O)}" fill="none" stroke="${C.red}" stroke-width="10" stroke-linejoin="round" stroke-dasharray="${v >= 1 ? 'none' : r(L * v) + ' 9999'}"/>` : ''); } },
-  half: { dur: 3.4, draw(t) {
+  halfcircle: { dur: 3.4, draw(t) {
     const u = ez(t, .3, 1.1), g = 20 * ez(t, 1.4, 2.4), f = ez(t, 2.2, 2.9);
     const top = `<path d="M176 ${206 - g}A144 144 0 0 1 464 ${206 - g}Z" fill="${C.gold}" stroke="${f > .5 ? C.red : C.ink}" stroke-width="${lerp(6, 9, f)}" stroke-linejoin="round"/>`;
     return `<path d="M176 ${206 + g}A144 144 0 0 0 464 ${206 + g}Z" fill="${C.gold}" fill-opacity="${r(1 - f * .8)}" stroke="${C.ink}" stroke-opacity="${r(1 - f * .6)}" stroke-width="6" stroke-linejoin="round"/>` + top

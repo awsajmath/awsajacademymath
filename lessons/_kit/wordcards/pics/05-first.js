@@ -12,10 +12,10 @@ card('solid', 'solid', 'A cube is a solid.', 0, null, { m: 'it takes up space', 
 card('sort', 'sort', 'Sort the shapes by sides.', 0, null, { m: 'put shapes into groups', ar: 'تصنيف', tr: 'tasnif', f: 'sort,sorted,sorts', pic: 'sort' });
 card('group', 'group', 'This is a group of triangles.', 0, null, { m: 'shapes that are the same in one way', ar: 'مجموعة', tr: "majmu'a", f: 'group,groups', pic: 'group' });
 card('rule', 'rule', 'The rule is 4 sides.', 0, null, { m: 'what is the same in a group', ar: 'قاعدة', tr: "qa'ida", f: 'rule', pic: 'rule' });
-card('odd-one-out', 'odd one out', 'The triangle is the odd one out.', 0, null, { m: 'the one that is different', ar: 'المختلف عن الباقي', tr: "al-mukhtalif 'an al-baqi", f: 'odd one out', pic: 'odd' });
+card('odd-one-out', 'odd one out', 'The triangle is the odd one out.', 0, null, { m: 'the one that is different', ar: 'المختلف عن الباقي', tr: "al-mukhtalif 'an al-baqi", f: 'odd one out', pic: 'oddoneout' });
 card('compose', 'compose', 'Compose a square from 2 triangles.', 0, null, { m: 'join shapes to make a new shape', ar: 'تركيب', tr: 'tarkib', f: 'compose,composed', pic: 'compose' });
-card('composite-shape', 'composite shape', 'A square and a triangle make this shape.', 0, null, { m: 'a shape made of smaller shapes', ar: 'شكل مركب', tr: 'shakl murakkab', f: 'composite shape,composite shapes', pic: 'composite' });
-card('half-circle', 'half circle', '2 half circles make a circle.', 0, null, { m: '1 of 2 equal parts of a circle', ar: 'نصف دائرة', tr: "nisf da'ira", f: 'half circle,half circles', pic: 'half' });
+card('composite-shape', 'composite shape', 'A square and a triangle make this shape.', 0, null, { m: 'a shape made of smaller shapes', ar: 'شكل مركب', tr: 'shakl murakkab', f: 'composite shape,composite shapes', pic: 'compositeshape' });
+card('half-circle', 'half circle', '2 half circles make a circle.', 0, null, { m: '1 of 2 equal parts of a circle', ar: 'نصف دائرة', tr: "nisf da'ira", f: 'half circle,half circles', pic: 'halfcircle' });
 card('turn', 'turn', 'The arrow turns around the dot.', 0, null, { m: 'spin around a point', ar: 'دوران', tr: 'dawaran', f: 'turn,turns,turned', pic: 'turn' });
 card('clockwise', 'clockwise', 'Turn clockwise.', 0, null, { m: 'the way clock hands go', ar: 'في اتجاه عقارب الساعة', tr: "fi ittijah 'aqarib as-sa'a", f: 'clockwise', pic: 'cw' });
 card('counterclockwise', 'counterclockwise', 'Turn counterclockwise.', 0, null, { m: 'the other way from clock hands', ar: 'عكس اتجاه عقارب الساعة', tr: "'aks ittijah 'aqarib as-sa'a", f: 'counterclockwise', pic: 'ccw' });

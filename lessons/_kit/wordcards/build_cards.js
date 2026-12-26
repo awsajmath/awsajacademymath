@@ -15,7 +15,7 @@ const src = fs.readdirSync(P).filter(f => f.endsWith('.js')).sort().map(f => fs.
 const box = { window: { AwsajCards: [] }, console }; vm.runInNewContext(src, box); const CARDS = box.window.AwsajCards, { FLAT } = box.window.AwsajWordPics;
 const SOLID = new Set(['vertex', 'face', 'edge', 'flat', 'curved', 'shape3d', 'solid']);
 const name = s => s.replace(/['`]/g, '’').replace(/\s+/g, ' ').trim().toLowerCase();
-const plain = s => s.replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&#39;|&rsquo;/g, '’').replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+const plain = s => s.replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&#x27;/g, "'").replace(/&#39;|&rsquo;/g, '’').replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 
 // ---- the lessons' key words
 const LES = {}; for (const d of fs.readdirSync(path.join(ROOT, 'lessons'))) {

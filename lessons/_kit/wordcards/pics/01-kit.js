@@ -1,5 +1,5 @@
 // ==== the kit: small parts that every card's picture is made from. u(i) is how far step i has come, 0 to 1
-const card = (id, words, say, n, f, o = {}) => { if (typeof f === 'function') FLAT[id] = { dur: r(1 + n * .7), draw: t => f(i => ez(t, .3 + i * .7, .95 + i * .7), t) }; if (window.AwsajCards) window.AwsajCards.push({ id, words, say, o }); };
+const card = (id, words, say, n, f, o = {}) => { if (typeof f === 'function') { if (FLAT[id]) throw new Error('2 pictures with the name ' + id); FLAT[id] = { dur: r(1 + n * .7), draw: t => f(i => ez(t, .3 + i * .7, .95 + i * .7), t) }; } if (window.AwsajCards) window.AwsajCards.push({ id, words, say, o }); };
 const q = (u, s) => (u <= 0 ? '' : u >= 1 ? s : G(s, { o: u }));
 const at = (x, y, s, k = 1, a = 0) => G(s, { t: `translate(${r(x)} ${r(y)})${a ? ` rotate(${r(a)})` : ''}${k !== 1 ? ` scale(${r(k)})` : ''}` });
 const T = (x, y, s, z = 40, f = C.ink, o) => text(x, y + 1, String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'), z, f, o);

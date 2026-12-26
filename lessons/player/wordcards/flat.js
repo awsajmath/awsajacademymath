@@ -84,7 +84,7 @@ const FLAT = {
       + poly(mv(sq(1), 112, 168), C.blue) + poly(mv(trap(1), 296, 166), C.blue) + poly(mv(kite(.98), 118, 306), C.blue)
       + poly(mv(rect(1), lerp(536, 296, a), lerp(150, 306, a)), C.blue)
       + poly(mv(tri(1), 536 - 96 * b, 292), C.gold) + cross(604, 206, ez(t, 4, 4.4)); } },
-  odd: { dur: 3.4, draw(t) {
+  oddoneout: { dur: 3.4, draw(t) {
     const u = ez(t, .8, 1.7), v = ez(t, 1.8, 2.8);
     return poly(mv(sq(1.12), 104, 114), C.blue) + poly(mv(rect(1.12), 312, 114), C.blue) + poly(mv(trap(1.12), 180, 292), C.blue)
       + poly(mv(tri(1.25), lerp(400, 498, u), lerp(292, 234, u)), C.gold)
@@ -93,11 +93,11 @@ const FLAT = {
     const u = ez(t, 1.1, 2.6), f = ez(t, .5, .9);
     return poly(mv(JOIN.a, 116, 236), C.gold) + poly(mv(JOIN.b, 176, 164), C.blue) + arrow([282, 200], [372, 200], ez(t, .5, 1.3))
       + (f > 0 ? G(poly(mv(JOIN.a, lerp(116, 500, u), lerp(236, 200, u), lerp(1, 1.4, u)), C.gold) + poly(mv(JOIN.b, lerp(176, 500, u), lerp(164, 200, u), lerp(1, 1.4, u)), C.blue)) : ''); } },
-  composite: { dur: 3.4, draw(t) {
+  compositeshape: { dur: 3.4, draw(t) {
     const g = 1 - ez(t, .8, 2), v = ez(t, 2.1, 3);
     const S = [[226, 176], [414, 176], [414, 364], [226, 364]], T = [[320, 40], [414, 176], [226, 176]], O = [[320, 40], [414, 176], [414, 364], [226, 364], [226, 176]], L = perim(O);
     return poly(mv(S, -120 * g, 0), C.blue) + poly(mv(T, 130 * g, 60 * g), C.gold) + (v > 0 ? `<polygon points="${pts(O)}" fill="none" stroke="${C.red}" stroke-width="10" stroke-linejoin="round" stroke-dasharray="${v >= 1 ? 'none' : r(L * v) + ' 9999'}"/>` : ''); } },
-  half: { dur: 3.4, draw(t) {
+  halfcircle: { dur: 3.4, draw(t) {
     const u = ez(t, .3, 1.1), g = 20 * ez(t, 1.4, 2.4), f = ez(t, 2.2, 2.9);
     const top = `<path d="M176 ${206 - g}A144 144 0 0 1 464 ${206 - g}Z" fill="${C.gold}" stroke="${f > .5 ? C.red : C.ink}" stroke-width="${lerp(6, 9, f)}" stroke-linejoin="round"/>`;
     return `<path d="M176 ${206 + g}A144 144 0 0 0 464 ${206 + g}Z" fill="${C.gold}" fill-opacity="${r(1 - f * .8)}" stroke="${C.ink}" stroke-opacity="${r(1 - f * .6)}" stroke-width="6" stroke-linejoin="round"/>` + top
@@ -227,7 +227,7 @@ const PAPER = {
   solid: () => poly([[66, 128], [214, 128], [214, 276], [66, 276]], '#fff', { s: '#8995a1' }) + arrow([252, 200], [340, 200]) + box3(490, 196, 170, 1, 1, 1, { front: C.gold, top: '#ffe9ad', side: '#f0bd45' }).s + text(140, 352, 'flat', 30, '#6b7682') + text(490, 352, 'solid', 32, C.red),
 };
 // ==== the kit: small parts that every card's picture is made from. u(i) is how far step i has come, 0 to 1
-const card = (id, words, say, n, f, o = {}) => { if (typeof f === 'function') FLAT[id] = { dur: r(1 + n * .7), draw: t => f(i => ez(t, .3 + i * .7, .95 + i * .7), t) }; if (window.AwsajCards) window.AwsajCards.push({ id, words, say, o }); };
+const card = (id, words, say, n, f, o = {}) => { if (typeof f === 'function') { if (FLAT[id]) throw new Error('2 pictures with the name ' + id); FLAT[id] = { dur: r(1 + n * .7), draw: t => f(i => ez(t, .3 + i * .7, .95 + i * .7), t) }; } if (window.AwsajCards) window.AwsajCards.push({ id, words, say, o }); };
 const q = (u, s) => (u <= 0 ? '' : u >= 1 ? s : G(s, { o: u }));
 const at = (x, y, s, k = 1, a = 0) => G(s, { t: `translate(${r(x)} ${r(y)})${a ? ` rotate(${r(a)})` : ''}${k !== 1 ? ` scale(${r(k)})` : ''}` });
 const T = (x, y, s, z = 40, f = C.ink, o) => text(x, y + 1, String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'), z, f, o);
@@ -302,10 +302,10 @@ card('solid', 'solid', 'A cube is a solid.', 0, null, { m: 'it takes up space', 
 card('sort', 'sort', 'Sort the shapes by sides.', 0, null, { m: 'put shapes into groups', ar: 'تصنيف', tr: 'tasnif', f: 'sort,sorted,sorts', pic: 'sort' });
 card('group', 'group', 'This is a group of triangles.', 0, null, { m: 'shapes that are the same in one way', ar: 'مجموعة', tr: "majmu'a", f: 'group,groups', pic: 'group' });
 card('rule', 'rule', 'The rule is 4 sides.', 0, null, { m: 'what is the same in a group', ar: 'قاعدة', tr: "qa'ida", f: 'rule', pic: 'rule' });
-card('odd-one-out', 'odd one out', 'The triangle is the odd one out.', 0, null, { m: 'the one that is different', ar: 'المختلف عن الباقي', tr: "al-mukhtalif 'an al-baqi", f: 'odd one out', pic: 'odd' });
+card('odd-one-out', 'odd one out', 'The triangle is the odd one out.', 0, null, { m: 'the one that is different', ar: 'المختلف عن الباقي', tr: "al-mukhtalif 'an al-baqi", f: 'odd one out', pic: 'oddoneout' });
 card('compose', 'compose', 'Compose a square from 2 triangles.', 0, null, { m: 'join shapes to make a new shape', ar: 'تركيب', tr: 'tarkib', f: 'compose,composed', pic: 'compose' });
-card('composite-shape', 'composite shape', 'A square and a triangle make this shape.', 0, null, { m: 'a shape made of smaller shapes', ar: 'شكل مركب', tr: 'shakl murakkab', f: 'composite shape,composite shapes', pic: 'composite' });
-card('half-circle', 'half circle', '2 half circles make a circle.', 0, null, { m: '1 of 2 equal parts of a circle', ar: 'نصف دائرة', tr: "nisf da'ira", f: 'half circle,half circles', pic: 'half' });
+card('composite-shape', 'composite shape', 'A square and a triangle make this shape.', 0, null, { m: 'a shape made of smaller shapes', ar: 'شكل مركب', tr: 'shakl murakkab', f: 'composite shape,composite shapes', pic: 'compositeshape' });
+card('half-circle', 'half circle', '2 half circles make a circle.', 0, null, { m: '1 of 2 equal parts of a circle', ar: 'نصف دائرة', tr: "nisf da'ira", f: 'half circle,half circles', pic: 'halfcircle' });
 card('turn', 'turn', 'The arrow turns around the dot.', 0, null, { m: 'spin around a point', ar: 'دوران', tr: 'dawaran', f: 'turn,turns,turned', pic: 'turn' });
 card('clockwise', 'clockwise', 'Turn clockwise.', 0, null, { m: 'the way clock hands go', ar: 'في اتجاه عقارب الساعة', tr: "fi ittijah 'aqarib as-sa'a", f: 'clockwise', pic: 'cw' });
 card('counterclockwise', 'counterclockwise', 'Turn counterclockwise.', 0, null, { m: 'the other way from clock hands', ar: 'عكس اتجاه عقارب الساعة', tr: "'aks ittijah 'aqarib as-sa'a", f: 'counterclockwise', pic: 'ccw' });
@@ -510,7 +510,7 @@ card('taken-away', 'taken away', '2 were taken away.', 2, u => dots(3, 170, 190,
 card('added', 'added', '2 dots were added.', 2, u => dots(3, 170, 190, { d: 84, r: 32 }) + [0, 1].map(i => q(u(i), dot(400 + i * 84, lerp(80, 190, u(i)), 32, C.gold))).join('') + q(u(1), rc(350, 138, 186, 104, 'none', { s: RED, w: 7, rx: 40 })), { m: 'put more in' });
 card('way', 'way', 'Here are 2 ways to make 5.', 2, u => ['4 + 1', '3 + 2'].map((s, i) => q(u(i), rc(60 + i * 270, 110, 250, 150, i ? C.blue : C.gold, { rx: 20 }) + T(185 + i * 270, 186, s, 66))).join('') + T(320, 330, '= 5', 56, RED), { m: 'how we do it' });
 card('not-a-double', 'not a double', '3 + 2 is not a double.', 1, u => dots(3, 180, 180, { c: 1, d: 78, r: 30, f: C.gold }) + dots(2, 460, 219, { c: 1, d: 78, r: 30 }) + T(320, 190, '≠', 90, RED), { m: 'the 2 sides are different' });
-card('i-know', 'i know', 'I know 5 + 5 = 10.', 1, u => kid(150, 200, 1.4) + pa('M250 80H590V220H330L270 260L286 220H250Z', '#fff') + q(u(0), T(420, 150, '5 + 5 = 10', 48, RED)), { ...NO, m: 'a fact I am sure of', ar: 'أعرف', tr: "a'rif" });
+card('i-know', 'i know', 'I know 5 + 5 = 10.', 1, u => kid(150, 200, 1.4) + pa('M250 80H590V220H330L270 260L286 220H250Z', '#fff') + q(u(0), T(420, 150, '5 + 5 = 10', 48, RED)), { ...NO, w: 'I know', m: 'a fact I am sure of', ar: 'أعرف', tr: "a'rif" });
 // ---- days, weeks, months
 card('day-night-light', 'day', 'In the day, the sun is up.', 1, u => rc(60, 40, 520, 300, '#cfe6fa') + at(0, 130 * (1 - u(0)), sun(320, 150)) + rc(60, 270, 520, 70, C.green), { w: 'day', m: 'it is light: the sun is up', ar: 'النهار', tr: 'an-nahar', when: 'النهار', f: '-' });
 card('night', 'night', 'At night, the moon is up.', 1, u => rc(60, 40, 520, 300, '#2d4373') + [[130, 90], [500, 80], [180, 200], [460, 220], [240, 70]].map(([x, y]) => star(x, y, 1.3)).join('') + at(0, 130 * (1 - u(0)), moon(320, 150, 1.8)) + rc(60, 270, 520, 70, '#3c6b4a'), { m: 'it is dark: the moon is up' });
@@ -545,7 +545,7 @@ card('no-tens', 'no tens', '205 has no tens.', 1, u => B(2, 0, 5, 200, 80, 15, 1
 card('expanded-form', 'expanded form', '345 = 300 + 40 + 5.', 3, u => T(320, 100, 345, 100) + [['300', C.green], ['40', C.blue], ['5', C.gold]].map(([s, f], i) => q(u(i), rc(60 + i * 184, 220, 150, 100, f, { rx: 16 }) + T(135 + i * 184, 272, s, 54) + (i ? T(60 + i * 184 - 17, 272, '+', 44, RED) : ''))).join(''), { m: 'a number written as its parts' });
 card('standard-form', 'standard form', 'Three hundred forty-five in standard form is 345.', 1, u => T(320, 100, 'three hundred forty-five', 42) + arr([320, 150], [320, 206], u(0)) + q(u(0), T(320, 280, 345, 120, RED)), { m: 'a number written in digits', ar: 'الصيغة القياسية', tr: 'as-sigha al-qiyasiyya' });
 card('hyphen', 'hyphen', 'Twenty-six has a hyphen.', 1, u => run(320, 180, [['twenty'], ['-', RED], ['six']], 88) + q(u(0), arr([397, 320], [397, 236], 1, RED, 10)), { m: 'a short line that joins 2 words', ar: 'واصلة', tr: 'wasila' });
-card('roman-numerals', 'roman numerals', 'V is 5. VI is 6. X is 10.', 3, u => [['I', 1], ['V', 5], ['X', 10]].map(([a, b], i) => rc(50 + i * 190, 80, 160, 150, C.gold, { rx: 16 }) + T(130 + i * 190, 158, a, 100) + q(u(i), T(130 + i * 190, 290, '= ' + b, 56, RED))).join(''), { m: 'letters for numbers: I, V, X' });
+card('roman-numerals', 'roman numerals', 'V is 5. VI is 6. X is 10.', 3, u => [['I', 1], ['V', 5], ['X', 10]].map(([a, b], i) => rc(50 + i * 190, 80, 160, 150, C.gold, { rx: 16 }) + T(130 + i * 190, 158, a, 100) + q(u(i), T(130 + i * 190, 290, '= ' + b, 56, RED))).join(''), { w: 'Roman numerals', m: 'letters for numbers: I, V, X' });
 card('symbol-roman', 'symbol', 'V is a symbol for 5.', 1, u => T(200, 190, 'V', 180, RED) + T(330, 190, '=', 90) + q(u(0), T(460, 190, 5, 180)), { m: 'a letter that stands for a number', when: 'letter' });
 card('symbol', 'symbol', '1 star is 1 book. The star is a symbol.', 1, u => [0, 1, 2].map(i => star5(150 + i * 170, 140, 64)).join('') + q(u(0), T(320, 290, '1 star = 1 book', 46, RED)), { m: 'a picture that stands for something' });
 card('chart-120', '120 chart', 'The chart shows 1 to 120.', 1, u => grid(110, 20, 10, 12, 30, '#fff', { t: 2 }).replace(/$/, '') + Array.from({ length: 120 }, (_, i) => (u(0) * 120 > i ? T(125 + (i % 10) * 30, 35 + Math.floor(i / 10) * 30, i + 1, i > 98 ? 13 : 15, (i + 1) % 10 ? INK : RED) : '')).join('') + T(500, 200, '1 to 120', 38, RED));
