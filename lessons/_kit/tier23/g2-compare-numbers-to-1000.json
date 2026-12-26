@@ -1,8 +1,8 @@
 {
  "slug": "g2-compare-numbers-to-1000",
  "lines": {
+  "4620d0886b": "Give the split: 7 is 2 and 5 is written. Student makes 10, then adds 5.",
   "7fc49ccd51": "Prerequisite first: 4 + 3 = 7. Then 4 tens + 3 tens. Then 45 + 30.",
-  "76581152c3": "Smaller: 2 groups of 5, then 3 groups of 5. Count in 5s each time.",
   "a7ec3610b0": "Prerequisite first: 50 + 50 = 100. Then 150 + 50.",
   "9ecffe64bf": "Pattern first: 10 more than 6, 16, 26, then 46. Ask, what changes?",
   "567ec3214d": "Prerequisite first: compare 4 and 6. Then 4 tens and 6 tens.",

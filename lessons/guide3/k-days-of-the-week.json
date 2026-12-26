@@ -1,248 +1,30 @@
-{
- "slug": "k-days-of-the-week",
+{"slug": "k-days-of-the-week",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we say the days of the week in order.",
-   "ask": "What will we learn today?",
-   "look_for": {
-    "right": "I can say the days of the week in order.",
-    "mistake": "Mixes yesterday and tomorrow."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
-   "ask": "How many apples are there?",
-   "look_for": {
-    "right": "1: 9 · 2: wake up · 3: 40 · 4: 5",
-    "mistake": "Counts an apple twice."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check the warm-up boxes.",
-   "ask": "What number is missing?",
-   "look_for": {
-    "right": "1: 9 · 2: wake up · 3: 40 · 4: 5",
-    "mistake": "Writes 30 after 39, not 40."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Today we say the days of the week in order.",
-   "ask": "What did we learn last lesson?",
-   "look_for": {
-    "right": "We learned to put events in order.",
-    "mistake": "Names today’s lesson, not last lesson."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's see what we already know.",
-   "ask": "What number comes after 4: 3 or 5?",
-   "look_for": {
-    "right": "5: 5 · 6: 6 · 7: 7",
-    "mistake": "Circles 3: picks the number before 4, not after."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Let's check our answers.",
-   "ask": "How many stars are there?",
-   "look_for": {
-    "right": "5: 5 · 6: 6 · 7: 7",
-    "mistake": "Counts a star twice."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Let's learn 3 words: week, yesterday and tomorrow.",
-   "ask": "What does “week” mean?",
-   "look_for": {
-    "right": "Week means 7 days in order.",
-    "mistake": "Swaps yesterday and tomorrow."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Let's find the missing day.",
-   "ask": "Which day is missing?",
-   "look_for": {
-    "right": "Tuesday",
-    "mistake": "Circles Monday: it is next to the gap."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Let's find tomorrow.",
-   "ask": "Which day is tomorrow?",
-   "look_for": {
-    "right": "Thursday",
-    "mistake": "Circles Tuesday: picks the day before."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Talk to your partner about who is right and why.",
-   "ask": "Which day is yesterday?",
-   "look_for": {
-    "right": "Amna: Sunday",
-    "mistake": "Jassim: picks the day after today."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Let's find the weekend.",
-   "ask": "Which days are the weekend?",
-   "look_for": {
-    "right": "Friday and Saturday",
-    "mistake": "Circles Sunday and Saturday: does not look at the pink days."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Let's check Badr.",
-   "ask": "Is Badr right?",
-   "look_for": {
-    "right": "False. After Saturday comes Sunday again.",
-    "mistake": "Says True: thinks the week ends on Saturday."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Let's count the days.",
-   "ask": "How many days are in a week?",
-   "look_for": {
-    "right": "7",
-    "mistake": "Writes 5: counts only the school days."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "Monday",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "Which day is missing?",
-   "look_for": {
-    "right": "Friday",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Pick 1 day. Say the days in order.",
-   "ask": "Which day comes next?",
-   "look_for": {
-    "right": "Before: Monday · My day: Tuesday · After: Wednesday. There are 7 right answers. Check the week.",
-    "mistake": "Mixes up before and after."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Mark your work with a colored pen.",
-   "ask": "Which problems did you get right?",
-   "look_for": {
-    "right": "1: Monday · 2: Friday · 3: Before: Monday · My day: Tuesday · After: Wednesday. There are 7 right answers. Check the week.",
-    "mistake": "Circles Saturday: picks the day before Sunday."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Show me what you learned today.",
-   "ask": "Which day is tomorrow?",
-   "look_for": {
-    "right": "Tuesday",
-    "mistake": "Circles Sunday: picks yesterday."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Let's find the day before Thursday.",
-   "ask": "Which day comes before Thursday?",
-   "look_for": {
-    "right": "Wednesday",
-    "mistake": "Circles Friday: picks the day after."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Let's count the school days.",
-   "ask": "How many school days are there?",
-   "look_for": {
-    "right": "5",
-    "mistake": "Writes 7: counts all the days."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Let's check Khadija.",
-   "ask": "Is Khadija right?",
-   "look_for": {
-    "right": "False. Tuesday comes before Wednesday.",
-    "mistake": "Says True: mixes up before and after."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Let's find all the school days.",
-   "ask": "Which days are school days?",
-   "look_for": {
-    "right": "Sunday, Tuesday, Thursday",
-    "mistake": "Circles Friday too: Friday is a weekend day."
-   }
-  },
-  {
-   "n": 23,
-   "say": "The blue days are school days. Circle 2 together.",
-   "ask": "Which day comes after your day?",
-   "look_for": {
-    "right": "Monday and Tuesday are right. Sun and Mon, Tue and Wed, Wed and Thu also work.",
-    "mistake": "Circles Thursday and Friday. Friday is not a school day."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "Friday and Saturday",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Let's count the days. Start on Wednesday.",
-   "ask": "How many days are in 1 week?",
-   "look_for": {
-    "right": "7",
-    "mistake": "Writes 5: counts only the school days."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Let's check Badr.",
-   "ask": "Is Badr right?",
-   "look_for": {
-    "right": "False. Saturday comes before Sunday.",
-    "mistake": "Says True: thinks no day comes before the first day of the week."
-   }
-  },
-  {
-   "n": 27,
-   "say": "Today is Saturday, so let's find tomorrow.",
-   "ask": "Which is tomorrow?",
-   "look_for": {
-    "right": "Sunday (the week starts again)",
-    "mistake": "Circles Friday: picks the day before."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we say the days of the week in order.", "ask": "What will we learn today?", "look_for": {"right": "I can say the days of the week in order.", "mistake": "Mixes yesterday and tomorrow."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many apples are there?", "look_for": {"right": "1: 9 · 2: wake up · 3: 40 · 4: 5", "mistake": "Counts an apple twice."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What number is missing?", "look_for": {"right": "1: 9 · 2: wake up · 3: 40 · 4: 5", "mistake": "Writes 30 after 39, not 40."}},
+  {"n": 4, "say": "Today we say the days of the week in order.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to put events in order.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 5, "say": "Let's see what we already know.", "ask": "What number comes after 4: 3 or 5?", "look_for": {"right": "5: 5 · 6: 6 · 7: 7", "mistake": "Circles 3: picks the number before 4, not after."}},
+  {"n": 6, "say": "Let's check our answers.", "ask": "How many stars are there?", "look_for": {"right": "5: 5 · 6: 6 · 7: 7", "mistake": "Counts a star twice."}},
+  {"n": 7, "say": "Let's learn 3 words: week, yesterday and tomorrow.", "ask": "What does “week” mean?", "look_for": {"right": "Week means 7 days in order.", "mistake": "Swaps yesterday and tomorrow."}},
+  {"n": 8, "say": "Let's find the missing day.", "ask": "Which day is missing?", "look_for": {"right": "Tuesday", "mistake": "Circles Monday: it is next to the gap."}},
+  {"n": 9, "say": "Let's find tomorrow.", "ask": "Which day is tomorrow?", "look_for": {"right": "Thursday", "mistake": "Circles Tuesday: picks the day before."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Which day is yesterday?", "look_for": {"right": "Amna: Sunday", "mistake": "Jassim: picks the day after today."}},
+  {"n": 11, "say": "Let's find the weekend.", "ask": "Which days are the weekend?", "look_for": {"right": "Friday and Saturday", "mistake": "Circles Sunday and Saturday: does not look at the pink days."}},
+  {"n": 12, "say": "Let's check Badr.", "ask": "Is Badr right?", "look_for": {"right": "False. After Saturday comes Sunday again.", "mistake": "Says True: thinks the week ends on Saturday."}},
+  {"n": 13, "say": "Let's count the days.", "ask": "How many days are in a week?", "look_for": {"right": "7", "mistake": "Writes 5: counts only the school days."}},
+  {"n": 14, "say": "Now try this one on your own.", "ask": "What day comes after Sunday?", "look_for": {"right": "Monday", "mistake": "Picks the day before Sunday."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "What day comes after Thursday?", "look_for": {"right": "Friday", "mistake": "Does not say the days in order."}},
+  {"n": 16, "say": "Pick 1 day. Say the days in order.", "ask": "Which day comes next?", "look_for": {"right": "Before: Monday · My day: Tuesday · After: Wednesday. There are 7 right answers. Check the week.", "mistake": "Mixes up before and after."}},
+  {"n": 17, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: Monday · 2: Friday · 3: Before: Monday · My day: Tuesday · After: Wednesday. There are 7 right answers. Check the week.", "mistake": "Circles Saturday: picks the day before Sunday."}},
+  {"n": 18, "say": "Show me what you learned today.", "ask": "Which day is tomorrow?", "look_for": {"right": "Tuesday", "mistake": "Circles Sunday: picks yesterday."}},
+  {"n": 19, "say": "Let's find the day before Thursday.", "ask": "Which day comes before Thursday?", "look_for": {"right": "Wednesday", "mistake": "Circles Friday: picks the day after."}},
+  {"n": 20, "say": "Let's count the school days.", "ask": "How many school days are there?", "look_for": {"right": "5", "mistake": "Writes 7: counts all the days."}},
+  {"n": 21, "say": "Let's check Khadija.", "ask": "Is Khadija right?", "look_for": {"right": "False. Tuesday comes before Wednesday.", "mistake": "Says True: mixes up before and after."}},
+  {"n": 22, "say": "Let's find all the school days.", "ask": "Which days are school days?", "look_for": {"right": "Sunday, Tuesday, Thursday", "mistake": "Circles Friday too: Friday is a weekend day."}},
+  {"n": 23, "say": "The blue days are school days. Circle 2 together.", "ask": "Which day comes after your day?", "look_for": {"right": "Monday and Tuesday are right. Sun and Mon, Tue and Wed, Wed and Thu also work.", "mistake": "Circles Thursday and Friday. Friday is not a school day."}},
+  {"n": 24, "say": "Now try this one on your own.", "ask": "On which 2 days is there no school?", "look_for": {"right": "Friday and Saturday", "mistake": "Picks Saturday and Sunday."}},
+  {"n": 25, "say": "Let's count the days. Start on Wednesday.", "ask": "How many days are in 1 week?", "look_for": {"right": "7", "mistake": "Writes 5: counts only the school days."}},
+  {"n": 26, "say": "Let's check Badr.", "ask": "Is Badr right?", "look_for": {"right": "False. Saturday comes before Sunday.", "mistake": "Says True: thinks no day comes before the first day of the week."}},
+  {"n": 27, "say": "Today is Saturday, so let's find tomorrow.", "ask": "Which is tomorrow?", "look_for": {"right": "Sunday (the week starts again)", "mistake": "Circles Friday: picks the day before."}}
+ ]}

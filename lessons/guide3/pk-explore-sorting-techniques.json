@@ -1,203 +1,25 @@
-{
- "slug": "pk-explore-sorting-techniques",
+{"slug": "pk-explore-sorting-techniques",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we sort in different ways.",
-   "ask": "How can we sort buttons?",
-   "look_for": {
-    "right": "By color, by size or by shape.",
-    "mistake": "Thinks there is only one right way to sort."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 boxes on your page.",
-   "ask": "Which apple is green?",
-   "look_for": {
-    "right": "1: the green apple (in the middle) · 2: 2 · 3: the cat (middle) · 4: the 3 stones",
-    "mistake": "Circles the acorn as a stone."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check the 4 boxes.",
-   "ask": "How many fingers?",
-   "look_for": {
-    "right": "1: the green apple (in the middle) · 2: 2 · 3: the cat (middle) · 4: the 3 stones",
-    "mistake": "Says 3: touches a finger twice."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Look at our path: today we sort in different ways.",
-   "ask": "What did we learn last lesson?",
-   "look_for": {
-    "right": "We learned to sort objects.",
-    "mistake": "Names today’s lesson, not last lesson."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Show me what you know.",
-   "ask": "Which buttons are red?",
-   "look_for": {
-    "right": "5: the 2 red buttons · 6: different shape, same color",
-    "mistake": "Touches only one red button and stops."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Let's check our answers.",
-   "ask": "Are the buttons the same shape?",
-   "look_for": {
-    "right": "5: the 2 red buttons · 6: different shape, same color",
-    "mistake": "Says same: looks at the color only."
-   }
-  },
-  {
-   "n": 7,
-   "say": "We can sort the same things in different ways.",
-   "ask": "What can we sort by?",
-   "look_for": {
-    "right": "I sorted by color.",
-    "mistake": "Mixes 2 rules in one sort."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Look at the buttons in the 2 hoops.",
-   "ask": "How are the buttons sorted?",
-   "look_for": {
-    "right": "By color: red and not red.",
-    "mistake": "Says buttons: does not look for what is the same."
-   }
-  },
-  {
-   "n": 9,
-   "say": "I pick 1 way to sort: size.",
-   "ask": "How did I sort the buttons?",
-   "look_for": {
-    "right": "By size: big and small.",
-    "mistake": "Mixes 2 ways: size and color."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Talk to your partner about who is right and why.",
-   "ask": "Where does the last button go?",
-   "look_for": {
-    "right": "Amna: With the red buttons. I sorted by color: red and not red.",
-    "mistake": "Saad: looks at shape, not color."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Look closely at the buttons in each hoop.",
-   "ask": "How are the buttons sorted?",
-   "look_for": {
-    "right": "By holes: 2 holes and 4 holes.",
-    "mistake": "Says color, but the colors in a hoop are different."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Look at the shapes in each hoop.",
-   "ask": "How are the buttons sorted?",
-   "look_for": {
-    "right": "By shape: round and not round.",
-    "mistake": "Says circles and squares, but hearts and stars are there too."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Let's sort the animals.",
-   "ask": "What is another way to sort them?",
-   "look_for": {
-    "right": "Can fly and cannot fly, or 4 legs and not 4 legs.",
-    "mistake": "Finds one way only."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Line up if you are wearing a hat.",
-   "ask": "Which group are you in?",
-   "look_for": {
-    "right": "Children sort themselves into 2 groups: hat and no hat.",
-    "mistake": "Stands in both groups."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "the 3 big buttons",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "the 3 round buttons",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Look at color, size or shape.",
-   "ask": "What is the same about your buttons?",
-   "look_for": {
-    "right": "I sorted by color. Big, small, round, square or blue also work.",
-    "mistake": "Mixes 2 rules, like red and big."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Let's check our answers.",
-   "ask": "Which buttons are round?",
-   "look_for": {
-    "right": "1: the 3 big buttons · 2: the 3 round buttons · 3: I sorted by color. Big, small, round, square or blue also work.",
-    "mistake": "Circles the star: misses its points."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Sort the buttons and say your rule.",
-   "ask": "How did you sort?",
-   "look_for": {
-    "right": "Any one way: color, size, shape or holes; then another way.",
-    "mistake": "Cannot find a second way."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Find all the red buttons.",
-   "ask": "Which buttons are red?",
-   "look_for": {
-    "right": "The 3 red buttons.",
-    "mistake": "Circles the red circle only: misses the heart and star."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Look at the holes in each button.",
-   "ask": "Which buttons have 2 holes?",
-   "look_for": {
-    "right": "The 3 buttons with 2 holes.",
-    "mistake": "Circles all the round ones: forgets the rule is holes."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Pick 1 color. Draw big, then small.",
-   "ask": "Which button is big?",
-   "look_for": {
-    "right": "The color is the same and the sizes are different. Any color and any shape works.",
-    "mistake": "Draws 2 buttons of the same size."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we sort in different ways.", "ask": "How can we sort buttons?", "look_for": {"right": "By color, by size or by shape.", "mistake": "Thinks there is only one right way to sort."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which apple is green?", "look_for": {"right": "1: the green apple (in the middle) · 2: 2 · 3: the cat (middle) · 4: the 3 stones", "mistake": "Circles the acorn as a stone."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "How many fingers?", "look_for": {"right": "1: the green apple (in the middle) · 2: 2 · 3: the cat (middle) · 4: the 3 stones", "mistake": "Says 3: touches a finger twice."}},
+  {"n": 4, "say": "Look at our path: today we sort in different ways.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to sort objects.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 5, "say": "Show me what you know.", "ask": "Which buttons are red?", "look_for": {"right": "5: the 2 red buttons · 6: different shape, same color", "mistake": "Touches only one red button and stops."}},
+  {"n": 6, "say": "Let's check our answers.", "ask": "Are the buttons the same shape?", "look_for": {"right": "5: the 2 red buttons · 6: different shape, same color", "mistake": "Says same: looks at the color only."}},
+  {"n": 7, "say": "We can sort the same things in different ways.", "ask": "What can we sort by?", "look_for": {"right": "I sorted by color.", "mistake": "Mixes 2 rules in one sort."}},
+  {"n": 8, "say": "Look at the buttons in the 2 hoops.", "ask": "How are the buttons sorted?", "look_for": {"right": "By color: red and not red.", "mistake": "Says buttons: does not look for what is the same."}},
+  {"n": 9, "say": "I pick 1 way to sort: size.", "ask": "How did I sort the buttons?", "look_for": {"right": "By size: big and small.", "mistake": "Mixes 2 ways: size and color."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Where does the last button go?", "look_for": {"right": "Amna: With the red buttons. I sorted by color: red and not red.", "mistake": "Saad: looks at shape, not color."}},
+  {"n": 11, "say": "Look closely at the buttons in each hoop.", "ask": "How are the buttons sorted?", "look_for": {"right": "By holes: 2 holes and 4 holes.", "mistake": "Says color, but the colors in a hoop are different."}},
+  {"n": 12, "say": "Look at the shapes in each hoop.", "ask": "How are the buttons sorted?", "look_for": {"right": "By shape: round and not round.", "mistake": "Says circles and squares, but hearts and stars are there too."}},
+  {"n": 13, "say": "Let's sort the animals.", "ask": "What is another way to sort them?", "look_for": {"right": "Can fly and cannot fly, or 4 legs and not 4 legs.", "mistake": "Finds one way only."}},
+  {"n": 14, "say": "Line up if you are wearing a hat.", "ask": "Which group are you in?", "look_for": {"right": "Children sort themselves into 2 groups: hat and no hat.", "mistake": "Stands in both groups."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "Which buttons are big?", "look_for": {"right": "the 3 big buttons", "mistake": "Looks at the color, not the size."}},
+  {"n": 16, "say": "Now try this one on your own.", "ask": "Which buttons have no corners?", "look_for": {"right": "the 3 round buttons", "mistake": "Looks at the color, not the shape."}},
+  {"n": 17, "say": "Look at color, size or shape.", "ask": "What is the same about your buttons?", "look_for": {"right": "I sorted by color. Big, small, round, square or blue also work.", "mistake": "Mixes 2 rules, like red and big."}},
+  {"n": 18, "say": "Let's check our answers.", "ask": "Which buttons are round?", "look_for": {"right": "1: the 3 big buttons · 2: the 3 round buttons · 3: I sorted by color. Big, small, round, square or blue also work.", "mistake": "Circles the star: misses its points."}},
+  {"n": 19, "say": "Sort the buttons and say your rule.", "ask": "How did you sort?", "look_for": {"right": "Any one way: color, size, shape or holes; then another way.", "mistake": "Cannot find a second way."}},
+  {"n": 20, "say": "Find all the red buttons.", "ask": "Which buttons are red?", "look_for": {"right": "The 3 red buttons.", "mistake": "Circles the red circle only: misses the heart and star."}},
+  {"n": 21, "say": "Look at the holes in each button.", "ask": "Which buttons have 2 holes?", "look_for": {"right": "The 3 buttons with 2 holes.", "mistake": "Circles all the round ones: forgets the rule is holes."}},
+  {"n": 22, "say": "Pick 1 color. Draw big, then small.", "ask": "Which button is big?", "look_for": {"right": "The color is the same and the sizes are different. Any color and any shape works.", "mistake": "Draws 2 buttons of the same size."}}
+ ]}

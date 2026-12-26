@@ -121,37 +121,37 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do you know about its sides and angles?",
    "look_for": {
     "right": "quadrilateral, parallelogram, rhombus",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles only rhombus: a shape can have more than 1 name."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many pairs of parallel sides does a rhombus have?",
    "look_for": {
     "right": "True: a rhombus has 2 pairs of parallel sides.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles False: looks at the names, not the sides."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Does every parallelogram have right angles?",
    "look_for": {
     "right": "False: a parallelogram does not always have right angles.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles True: thinks every parallelogram has right angles."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What must a shape have to be a rectangle?",
    "look_for": {
     "right": "A square has 4 right angles",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Says a square has a different name, so it is not one."
    }
   },
   {
@@ -193,10 +193,10 @@
   {
    "n": 22,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many square corners do you see?",
    "look_for": {
     "right": "4 right angles",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Counts only 1 or 2 corners."
    }
   },
   {

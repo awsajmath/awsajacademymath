@@ -1,8 +1,8 @@
 {
  "slug": "g2-compare-numbers-to-1000",
  "scripts": {
+  "4620d0886b": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15].",
   "7fc49ccd51": "I add *tens* to tens. / The ones stay. | 4 tens + 3 tens / = [7] tens. / 45 + 30 = [75].",
-  "76581152c3": "*Multiply* is equal groups. / 3 groups of 5. | 5, 10, [15]. / 3 × 5 = [15].",
   "a7ec3610b0": "50 and 50 / *make 100*. | 150 + 50 = [200].",
   "9ecffe64bf": "*10 more*: / the tens digit / goes up by 1. | 4 tens become [5] tens. / 10 more than 46 / is [56].",
   "567ec3214d": "I compare / the *tens* first. | 6 tens is [more] / than 4 tens. / [64] is greater.",

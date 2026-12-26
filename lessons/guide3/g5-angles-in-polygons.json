@@ -1,239 +1,30 @@
 {
  "slug": "g5-angles-in-polygons",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we find the sum of the angles in a polygon.",
-   "ask": "How many triangles fit in a pentagon from 1 vertex?",
-   "look_for": {
-    "right": "3 triangles, so 3 × 180° = 540°.",
-    "mistake": "Drawing lines from the center and counting 5 triangles."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes on your own.",
-   "ask": "What is 9 × 12?",
-   "look_for": {
-    "right": "1: 108 · 2: 70 · 3: 2,500 · 4: 4,245",
-    "mistake": "Writes 98 for 1: does 9 × 10 + 8, not 9 × 10 + 9 × 2."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Check each box and fix any mistake.",
-   "ask": "How many grams is 2 kg 500 g?",
-   "look_for": {
-    "right": "1: 108 · 2: 70 · 3: 2,500 · 4: 4,245",
-    "mistake": "Writes 250: thinks 1 kg is 100 g."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Look at our path: today we find the sum of the angles in a polygon.",
-   "ask": "What did we learn last lesson?",
-   "look_for": {
-    "right": "We learned to find a missing angle in a quadrilateral.",
-    "mistake": "Names today’s lesson, not last lesson."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What do the angles in a quadrilateral add to?",
-   "look_for": {
-    "right": "5: 180 · 6: 360 · 7: 540",
-    "mistake": "Says 180 for 6: uses the triangle sum for a 4-sided shape."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Check your answers and check the ones you got right.",
-   "ask": "What is 180 × 3?",
-   "look_for": {
-    "right": "5: 180 · 6: 360 · 7: 540",
-    "mistake": "Writes 360 for 7: works out 180 × 2, not 180 × 3."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Split the polygon into triangles from 1 vertex.",
-   "ask": "How many triangles does the pentagon make?",
-   "look_for": {
-    "right": "3 triangles, because 5 − 2 = 3.",
-    "mistake": "Says 5 triangles, one per side."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Draw lines from 1 vertex.",
-   "ask": "How many triangles are in the pentagon?",
-   "look_for": {
-    "right": "3; 3, 540",
-    "mistake": "Counts 5 triangles: draws lines from the center, not from 1 vertex."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Draw lines from 1 vertex and count the triangles.",
-   "ask": "How many triangles does the hexagon make?",
-   "look_for": {
-    "right": "4; 4, 720",
-    "mistake": "Writing 1,080° from 6 × 180°."
-   }
-  },
-  {
-   "n": 10,
-   "say": "A regular pentagon has 5 equal angles.",
-   "ask": "What is 540 ÷ 5?",
-   "look_for": {
-    "right": "108",
-    "mistake": "Dividing 360 by 5: 72°."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Talk to your partner about who is right and why.",
-   "ask": "How many triangles does a heptagon make?",
-   "look_for": {
-    "right": "Reem: heptagon: 5, 900°; octagon: 6, 1,080°",
-    "mistake": "Rashid: uses the sides as the triangles."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Let's check Eman's way against lines from 1 vertex.",
-   "ask": "Is Eman right?",
-   "look_for": {
-    "right": "False. Lines from the center add 360° extra. From 1 vertex: 3 triangles, 540°.",
-    "mistake": "Circles True: does not see the extra 360° around the center."
-   }
-  },
-  {
-   "n": 13,
-   "say": "The 5 angles add to 540°.",
-   "ask": "What is p?",
-   "look_for": {
-    "right": "96 + 128 + 135 + 109 = 468; 540 − 468 = 72",
-    "mistake": "Using 360° as the sum, so the angles do not fit."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Use sides − 2 to find the number of triangles.",
-   "ask": "Which is the sum for a hexagon?",
-   "look_for": {
-    "right": "b) 720°",
-    "mistake": "Choosing 1,080° from 6 × 180°."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "4",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "10 − 2 = 8 triangles",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Triangles = sides − 2. Then multiply by 180°.",
-   "ask": "How many triangles are in a pentagon?",
-   "look_for": {
-    "right": "5 sides: 540° · 6 sides: 720° · 7 sides: 900°. 4 sides is 360°. 8 sides is 1,080°.",
-    "mistake": "Multiplies the sides by 180°, not the triangles."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is 1,440 ÷ 10?",
-   "look_for": {
-    "right": "1: 4 · 2: 10 − 2 = 8 triangles; 8 × 180 = 1,440; 1,440 ÷ 10 = 144 · 3: 5 sides: 540° · 6 sides: 720° · 7 sides: 900°. 4 sides is 360°. 8 sides is 1,080°.",
-    "mistake": "Forgetting to divide, and writing 1,440°."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "How many triangles fit in an octagon?",
-   "look_for": {
-    "right": "1: 6; 6, 1,080 · 2: 135",
-    "mistake": "Using 8 triangles: 1,440°."
-   }
-  },
-  {
-   "n": 20,
-   "say": "A nonagon has 9 sides. Count the triangles from 1 vertex.",
-   "ask": "Which is the sum for a nonagon?",
-   "look_for": {
-    "right": "d) 1,260°",
-    "mistake": "Circles 1,620°: multiplies 180 by the 9 sides, not by the 7 triangles."
-   }
-  },
-  {
-   "n": 21,
-   "say": "A heptagon has 7 sides.",
-   "ask": "How many triangles does it make?",
-   "look_for": {
-    "right": "5; 5, 900",
-    "mistake": "Using 7 triangles: 1,260°."
-   }
-  },
-  {
-   "n": 22,
-   "say": "The 6 angles of a regular hexagon are equal.",
-   "ask": "What is 720 ÷ 6?",
-   "look_for": {
-    "right": "120",
-    "mistake": "Dividing 360 by 6: 60°."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Add the 5 angles, then subtract from 720°.",
-   "ask": "What do the 5 angles add to?",
-   "look_for": {
-    "right": "612; 612, 108",
-    "mistake": "Using 540° for a hexagon."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Look at both pentagons before you choose.",
-   "ask": "Which angle can you find?",
-   "look_for": {
-    "right": "a; 108 (A is regular: equal angles)",
-    "mistake": "Choosing b and dividing by 5."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Let's count the triangles a decagon really makes.",
-   "ask": "How many triangles does a decagon make?",
-   "look_for": {
-    "right": "8; 8, 1,440",
-    "mistake": "Agrees with Dalal: uses 10 triangles, one per side."
-   }
-  },
-  {
-   "n": 26,
-   "say": "The 5 angles sum to 540°.",
-   "ask": "How much is left after the 2 right angles?",
-   "look_for": {
-    "right": "90° + 90° + 120° + 110° + 130° = 540° · 90° + 90° + 100° + 150° + 110° = 540°. Check: the 3 angles add to 360°.",
-    "mistake": "Makes the 3 angles add to 540°, and forgets the right angles."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we find the sum of the angles in a polygon.", "ask": "How many triangles fit in a pentagon from 1 vertex?", "look_for": {"right": "3 triangles, so 3 × 180° = 540°.", "mistake": "Drawing lines from the center and counting 5 triangles."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 9 × 12?", "look_for": {"right": "1: 108 · 2: 70 · 3: 2,500 · 4: 4,245", "mistake": "Writes 98 for 1: does 9 × 10 + 8, not 9 × 10 + 9 × 2."}},
+  {"n": 3, "say": "Check each box and fix any mistake.", "ask": "How many grams is 2 kg 500 g?", "look_for": {"right": "1: 108 · 2: 70 · 3: 2,500 · 4: 4,245", "mistake": "Writes 250: thinks 1 kg is 100 g."}},
+  {"n": 4, "say": "Look at our path: today we find the sum of the angles in a polygon.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find a missing angle in a quadrilateral.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 5, "say": "Answer the 3 checks on your own.", "ask": "What do the angles in a quadrilateral add to?", "look_for": {"right": "5: 180 · 6: 360 · 7: 540", "mistake": "Says 180 for 6: uses the triangle sum for a 4-sided shape."}},
+  {"n": 6, "say": "Check your answers and check the ones you got right.", "ask": "What is 180 × 3?", "look_for": {"right": "5: 180 · 6: 360 · 7: 540", "mistake": "Writes 360 for 7: works out 180 × 2, not 180 × 3."}},
+  {"n": 7, "say": "Split the polygon into triangles from 1 vertex.", "ask": "How many triangles does the pentagon make?", "look_for": {"right": "3 triangles, because 5 − 2 = 3.", "mistake": "Says 5 triangles, one per side."}},
+  {"n": 8, "say": "Draw lines from 1 vertex.", "ask": "How many triangles are in the pentagon?", "look_for": {"right": "3; 3, 540", "mistake": "Counts 5 triangles: draws lines from the center, not from 1 vertex."}},
+  {"n": 9, "say": "Draw lines from 1 vertex and count the triangles.", "ask": "How many triangles does the hexagon make?", "look_for": {"right": "4; 4, 720", "mistake": "Writing 1,080° from 6 × 180°."}},
+  {"n": 10, "say": "A regular pentagon has 5 equal angles.", "ask": "What is 540 ÷ 5?", "look_for": {"right": "108", "mistake": "Dividing 360 by 5: 72°."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many triangles does a heptagon make?", "look_for": {"right": "Reem: heptagon: 5, 900°; octagon: 6, 1,080°", "mistake": "Rashid: uses the sides as the triangles."}},
+  {"n": 12, "say": "Let's check Eman's way against lines from 1 vertex.", "ask": "Is Eman right?", "look_for": {"right": "False. Lines from the center add 360° extra. From 1 vertex: 3 triangles, 540°.", "mistake": "Circles True: does not see the extra 360° around the center."}},
+  {"n": 13, "say": "The 5 angles add to 540°.", "ask": "What is p?", "look_for": {"right": "96 + 128 + 135 + 109 = 468; 540 − 468 = 72", "mistake": "Using 360° as the sum, so the angles do not fit."}},
+  {"n": 14, "say": "Use sides − 2 to find the number of triangles.", "ask": "Which is the sum for a hexagon?", "look_for": {"right": "b) 720°", "mistake": "Choosing 1,080° from 6 × 180°."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "How many triangles start at A?", "look_for": {"right": "4", "mistake": "Writes 6: counts the sides."}},
+  {"n": 16, "say": "Now try this one on your own.", "ask": "How many triangles are in a decagon?", "look_for": {"right": "10 − 2 = 8 triangles", "mistake": "Uses 10 triangles, not 8."}},
+  {"n": 17, "say": "Triangles = sides − 2. Then multiply by 180°.", "ask": "How many triangles are in a pentagon?", "look_for": {"right": "5 sides: 540° · 6 sides: 720° · 7 sides: 900°. 4 sides is 360°. 8 sides is 1,080°.", "mistake": "Multiplies the sides by 180°, not the triangles."}},
+  {"n": 18, "say": "Check your answers and fix any mistakes.", "ask": "What is 1,440 ÷ 10?", "look_for": {"right": "1: 4 · 2: 10 − 2 = 8 triangles; 8 × 180 = 1,440; 1,440 ÷ 10 = 144 · 3: 5 sides: 540° · 6 sides: 720° · 7 sides: 900°. 4 sides is 360°. 8 sides is 1,080°.", "mistake": "Forgetting to divide, and writing 1,440°."}},
+  {"n": 19, "say": "Do the exit ticket on your own, then check how you feel.", "ask": "How many triangles fit in an octagon?", "look_for": {"right": "1: 6; 6, 1,080 · 2: 135", "mistake": "Using 8 triangles: 1,440°."}},
+  {"n": 20, "say": "A nonagon has 9 sides. Count the triangles from 1 vertex.", "ask": "Which is the sum for a nonagon?", "look_for": {"right": "d) 1,260°", "mistake": "Circles 1,620°: multiplies 180 by the 9 sides, not by the 7 triangles."}},
+  {"n": 21, "say": "A heptagon has 7 sides.", "ask": "How many triangles does it make?", "look_for": {"right": "5; 5, 900", "mistake": "Using 7 triangles: 1,260°."}},
+  {"n": 22, "say": "The 6 angles of a regular hexagon are equal.", "ask": "What is 720 ÷ 6?", "look_for": {"right": "120", "mistake": "Dividing 360 by 6: 60°."}},
+  {"n": 23, "say": "Add the 5 angles, then subtract from 720°.", "ask": "What do the 5 angles add to?", "look_for": {"right": "612; 612, 108", "mistake": "Using 540° for a hexagon."}},
+  {"n": 24, "say": "Look at both pentagons before you choose.", "ask": "Which angle can you find?", "look_for": {"right": "a; 108 (A is regular: equal angles)", "mistake": "Choosing b and dividing by 5."}},
+  {"n": 25, "say": "Let's count the triangles a decagon really makes.", "ask": "How many triangles does a decagon make?", "look_for": {"right": "8; 8, 1,440", "mistake": "Agrees with Dalal: uses 10 triangles, one per side."}},
+  {"n": 26, "say": "The 5 angles sum to 540°.", "ask": "How much is left after the 2 right angles?", "look_for": {"right": "90° + 90° + 120° + 110° + 130° = 540° · 90° + 90° + 100° + 150° + 110° = 540°. Check: the 3 angles add to 360°.", "mistake": "Makes the 3 angles add to 540°, and forgets the right angles."}}
+ ]}

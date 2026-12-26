@@ -345,28 +345,21 @@
   "answer": "A guitar is about 3 feet long."
  },
  "warm-2": {
-  "goal": "We find: how many dots are in 3 groups of 4.",
+  "goal": "We find: 52 − 28.",
   "steps": [
-   "There are 3 groups. Each group has 4.",
-   "Count in 4s: 4, 8, ...",
-   "So 3 × 4 = 12. There are 12 in all."
+   "Write 52 over 28, ones under ones. Ones: 2 is less than 8.",
+   "Exchange 1 ten for 10 ones. Ones: 12 − 8 = 4.",
+   "Tens: 5 is now 4. 4 − 2 = 2.",
+   "So 52 − 28 = 24."
   ],
-  "why": "The groups are equal, so we can count in 4s.",
+  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
   "say": [
-   "3 groups of 4.",
-   "4, 8, 12.",
-   "3 × 4 = 12."
+   "Not enough ones: exchange.",
+   "Ones: 12 − 8 = 4.",
+   "Tens: 4 − 2 = 2.",
+   "52 − 28 = 24."
   ],
-  "answer": "3 groups of 4 is 12.",
-  "pic": {
-   "fp": "1cmaq2v",
-   "see": [
-    ["Look at the boxes. There are 3 groups. Each group has 4 dots.", {"k": "own"}],
-    ["Count in 4s. The first 2 groups make 8.", {"k": "own", "marks": [["t", 58, 66, "4", "r", 24], ["t", 188, 66, "8", "r", 24]], "crop": [0, 0, 376, 86]}],
-    ["So count 4 more. Write how many in all.", {"k": "own", "marks": [["t", 58, 66, "4", "r", 24], ["t", 188, 66, "8", "r", 24], ["t", 318, 66, "?", "r", 24]], "crop": [0, 0, 376, 86]}]
-   ]
-  },
-  "fill": ["12"]
+  "answer": "52 − 28 = 24."
  },
  "ido-2": {
   "goal": "We find: how many inches are in 1 foot.",

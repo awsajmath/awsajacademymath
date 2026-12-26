@@ -130,19 +130,19 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What are the millions, thousands and ones?",
    "look_for": {
     "right": "two million, six hundred fifteen thousand, three hundred seven",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Leaves out the word “thousand”."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What are the millions, thousands and ones?",
    "look_for": {
     "right": "five million, four hundred eight thousand, one hundred ninety",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Leaves out “one hundred”, or reads the 0."
    }
   },
   {
@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What are the millions, thousands and ones?",
    "look_for": {
     "right": "seven million, three hundred sixty-two thousand, forty-five",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Says “four hundred five” for 045."
    }
   },
   {

@@ -1,239 +1,30 @@
 {
  "slug": "g5-mental-calculations-and-estimation",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we calculate in our heads and estimate.",
-   "ask": "What does estimate mean?",
-   "look_for": {
-    "right": "Find a close answer with easy numbers.",
-    "mistake": "Thinking an estimate must be exact."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes on your own.",
-   "ask": "Is 51 a prime number?",
-   "look_for": {
-    "right": "1: 63 · 2: No (51 = 3 × 17) · 3: 180 · 4: 4/5",
-    "mistake": "Saying yes because 51 is odd."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Check each box and fix any mistake.",
-   "ask": "How many minutes are in 3 hours?",
-   "look_for": {
-    "right": "1: 63 · 2: No (51 = 3 × 17) · 3: 180 · 4: 4/5",
-    "mistake": "Writing 300 by using 100 minutes in an hour."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Today we choose a quick mental strategy for a calculation, and round to estimate and check.",
-   "ask": "What did we learn last lesson?",
-   "look_for": {
-    "right": "We learned to sort quadrilaterals by their properties and use the family tree.",
-    "mistake": "Names today’s lesson, not last lesson."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 39 to the nearest 10?",
-   "look_for": {
-    "right": "5: 40 · 6: 36 · 7: 53",
-    "mistake": "Writes 30: keeps the tens digit and does not see 39 is closer to 40."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Check your answers and check the ones you got right.",
-   "ask": "What is double 18?",
-   "look_for": {
-    "right": "5: 40 · 6: 36 · 7: 53",
-    "mistake": "Writes 26: doubles the 8 to 16 but does not double the 10."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Choose a strategy: break apart, round and adjust, same difference, or double and halve.",
-   "ask": "What is 40 + 13 − 1?",
-   "look_for": {
-    "right": "52",
-    "mistake": "Adding 1 instead of taking it away: 54."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Break apart, or round and adjust.",
-   "ask": "What is 39 + 13?",
-   "look_for": {
-    "right": "52",
-    "mistake": "Rounding to 40 and forgetting to take 1 away: 53."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Move both numbers up by 1.",
-   "ask": "What is 35 − 30?",
-   "look_for": {
-    "right": "5",
-    "mistake": "Moving only one number: 6."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Halve 36 and double 5.",
-   "ask": "What is 18 × 10?",
-   "look_for": {
-    "right": "180",
-    "mistake": "Doubling both: 72 × 10."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Talk to your partner about who is right and why.",
-   "ask": "What is 38 + 21?",
-   "look_for": {
-    "right": "Rashid: 59 (38 + 20 + 1)",
-    "mistake": "Reem: adds 30, not 20."
-   }
-  },
-  {
-   "n": 12,
-   "say": "The numbers are very close.",
-   "ask": "What is 3,001 − 2,999?",
-   "look_for": {
-    "right": "2",
-    "mistake": "Writes 1,998: takes the smaller digit from the larger in every column."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Round each number to the nearest 100.",
-   "ask": "What is 700 − 400?",
-   "look_for": {
-    "right": "700 − 400 = 300",
-    "mistake": "Rounding 680 down to 600."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Double 15 and halve 14.",
-   "ask": "What is 30 × 7?",
-   "look_for": {
-    "right": "30 × 7 = 210",
-    "mistake": "Doubling both: 30 × 28."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "60, 13, 73",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "QR 130",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "QR 0.01 + QR 4 = QR 4.01",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Round both numbers up. Then take away 2.",
-   "ask": "What is 50 + 70? How much too big is it?",
-   "look_for": {
-    "right": "49 + 69 = 118 · 39 + 79 = 118 · 29 + 89 = 118. Also 9 + 109, 19 + 99 and 59 + 59.",
-    "mistake": "Takes away 1, not 2."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is QR 10 − QR 5.99?",
-   "look_for": {
-    "right": "1: 60, 13, 73 · 2: QR 130 · 3: QR 0.01 + QR 4 = QR 4.01 · 4: 49 + 69 = 118 · 39 + 79 = 118 · 29 + 89 = 118. Also 9 + 109, 19 + 99 and 59 + 59.",
-    "mistake": "Writes QR 5.01 for 4: counts 5 from QR 6 to QR 10, not 4."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is 57 + 35?",
-   "look_for": {
-    "right": "92 (e.g. 50 + 30 = 80, 7 + 5 = 12, 80 + 12 = 92)",
-    "mistake": "Writes 82: forgets the new ten from 7 + 5 = 12."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Now try this one on your own.",
-   "ask": "Is each strategy correct?",
-   "look_for": {
-    "right": "True. False (40 + 13 − 1: we added 1 too many). True.",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Round each number to the nearest 100.",
-   "ask": "Which is the best estimate?",
-   "look_for": {
-    "right": "b) 400 (700 − 300; exact: 430)",
-    "mistake": "Choosing 1,000 by adding."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Round each price to the nearest QR 1,000.",
-   "ask": "What is the total estimate?",
-   "look_for": {
-    "right": "QR 3,000 + QR 20,000 + QR 25,000 + QR 45,000 ≈ QR 93,000",
-    "mistake": "Rounding QR 2,750 down to QR 2,000."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Think about 30 × 60 first.",
-   "ask": "Is 29 × 59 more or less than 1,800?",
-   "look_for": {
-    "right": "Less. 30 × 60 = 1,800, and 29 and 59 are both smaller, so the answer is less.",
-    "mistake": "Saying more because the numbers are close."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Look at the tens digit to round.",
-   "ask": "Does 750 round to 700 or to 800?",
-   "look_for": {
-    "right": "790 − 310 ≈ 800 − 300 · 812 − 285 ≈ 800 − 300 · 845 − 349 ≈ 800 − 300. First: 750 to 849. Second: 250 to 349.",
-    "mistake": "Uses 860, but 860 rounds to 900."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Round each number to the nearest 100.",
-   "ask": "What is 800 − 200?",
-   "look_for": {
-    "right": "≈ 800 − 200 = 600",
-    "mistake": "Writing 500 by rounding 790 down."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we calculate in our heads and estimate.", "ask": "What does estimate mean?", "look_for": {"right": "Find a close answer with easy numbers.", "mistake": "Thinking an estimate must be exact."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "Is 51 a prime number?", "look_for": {"right": "1: 63 · 2: No (51 = 3 × 17) · 3: 180 · 4: 4/5", "mistake": "Saying yes because 51 is odd."}},
+  {"n": 3, "say": "Check each box and fix any mistake.", "ask": "How many minutes are in 3 hours?", "look_for": {"right": "1: 63 · 2: No (51 = 3 × 17) · 3: 180 · 4: 4/5", "mistake": "Writing 300 by using 100 minutes in an hour."}},
+  {"n": 4, "say": "Today we choose a quick mental strategy for a calculation, and round to estimate and check.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to sort quadrilaterals by their properties and use the family tree.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 5, "say": "Answer the 3 checks on your own.", "ask": "What is 39 to the nearest 10?", "look_for": {"right": "5: 40 · 6: 36 · 7: 53", "mistake": "Writes 30: keeps the tens digit and does not see 39 is closer to 40."}},
+  {"n": 6, "say": "Check your answers and check the ones you got right.", "ask": "What is double 18?", "look_for": {"right": "5: 40 · 6: 36 · 7: 53", "mistake": "Writes 26: doubles the 8 to 16 but does not double the 10."}},
+  {"n": 7, "say": "Choose a strategy: break apart, round and adjust, same difference, or double and halve.", "ask": "What is 40 + 13 − 1?", "look_for": {"right": "52", "mistake": "Adding 1 instead of taking it away: 54."}},
+  {"n": 8, "say": "Break apart, or round and adjust.", "ask": "What is 39 + 13?", "look_for": {"right": "52", "mistake": "Rounding to 40 and forgetting to take 1 away: 53."}},
+  {"n": 9, "say": "Move both numbers up by 1.", "ask": "What is 35 − 30?", "look_for": {"right": "5", "mistake": "Moving only one number: 6."}},
+  {"n": 10, "say": "Halve 36 and double 5.", "ask": "What is 18 × 10?", "look_for": {"right": "180", "mistake": "Doubling both: 72 × 10."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 38 + 21?", "look_for": {"right": "Rashid: 59 (38 + 20 + 1)", "mistake": "Reem: adds 30, not 20."}},
+  {"n": 12, "say": "The numbers are very close.", "ask": "What is 3,001 − 2,999?", "look_for": {"right": "2", "mistake": "Writes 1,998: takes the smaller digit from the larger in every column."}},
+  {"n": 13, "say": "Round each number to the nearest 100.", "ask": "What is 700 − 400?", "look_for": {"right": "700 − 400 = 300", "mistake": "Rounding 680 down to 600."}},
+  {"n": 14, "say": "Double 15 and halve 14.", "ask": "What is 30 × 7?", "look_for": {"right": "30 × 7 = 210", "mistake": "Doubling both: 30 × 28."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "What are the tens and what are the ones?", "look_for": {"right": "60, 13, 73", "mistake": "Adds the tens and forgets the ones."}},
+  {"n": 16, "say": "Now try this one on your own.", "ask": "How much too much did you add?", "look_for": {"right": "QR 130", "mistake": "Adds 2 at the end, not takes it away."}},
+  {"n": 17, "say": "Now try this one on your own.", "ask": "How much from 5.99 to 6?", "look_for": {"right": "QR 0.01 + QR 4 = QR 4.01", "mistake": "Writes QR 5.01: miscounts the riyals."}},
+  {"n": 18, "say": "Round both numbers up. Then take away 2.", "ask": "What is 50 + 70? How much too big is it?", "look_for": {"right": "49 + 69 = 118 · 39 + 79 = 118 · 29 + 89 = 118. Also 9 + 109, 19 + 99 and 59 + 59.", "mistake": "Takes away 1, not 2."}},
+  {"n": 19, "say": "Check your answers and fix any mistakes.", "ask": "What is QR 10 − QR 5.99?", "look_for": {"right": "1: 60, 13, 73 · 2: QR 130 · 3: QR 0.01 + QR 4 = QR 4.01 · 4: 49 + 69 = 118 · 39 + 79 = 118 · 29 + 89 = 118. Also 9 + 109, 19 + 99 and 59 + 59.", "mistake": "Writes QR 5.01 for 4: counts 5 from QR 6 to QR 10, not 4."}},
+  {"n": 20, "say": "Do the exit ticket on your own, then check how you feel.", "ask": "What is 57 + 35?", "look_for": {"right": "92 (e.g. 50 + 30 = 80, 7 + 5 = 12, 80 + 12 = 92)", "mistake": "Writes 82: forgets the new ten from 7 + 5 = 12."}},
+  {"n": 21, "say": "Now try this one on your own.", "ask": "Is each strategy correct?", "look_for": {"right": "True. False (40 + 13 − 1: we added 1 too many). True.", "mistake": "Does not check how the number was changed."}},
+  {"n": 22, "say": "Round each number to the nearest 100.", "ask": "Which is the best estimate?", "look_for": {"right": "b) 400 (700 − 300; exact: 430)", "mistake": "Choosing 1,000 by adding."}},
+  {"n": 23, "say": "Round each price to the nearest QR 1,000.", "ask": "What is the total estimate?", "look_for": {"right": "QR 3,000 + QR 20,000 + QR 25,000 + QR 45,000 ≈ QR 93,000", "mistake": "Rounding QR 2,750 down to QR 2,000."}},
+  {"n": 24, "say": "Think about 30 × 60 first.", "ask": "Is 29 × 59 more or less than 1,800?", "look_for": {"right": "Less. 30 × 60 = 1,800, and 29 and 59 are both smaller, so the answer is less.", "mistake": "Saying more because the numbers are close."}},
+  {"n": 25, "say": "Look at the tens digit to round.", "ask": "Does 750 round to 700 or to 800?", "look_for": {"right": "790 − 310 ≈ 800 − 300 · 812 − 285 ≈ 800 − 300 · 845 − 349 ≈ 800 − 300. First: 750 to 849. Second: 250 to 349.", "mistake": "Uses 860, but 860 rounds to 900."}},
+  {"n": 26, "say": "Round each number to the nearest 100.", "ask": "What is 800 − 200?", "look_for": {"right": "≈ 800 − 200 = 600", "mistake": "Writing 500 by rounding 790 down."}}
+ ]}

@@ -1,230 +1,29 @@
 {
  "slug": "g5-pie-charts-with-percentages",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we read pie charts with percentages.",
-   "ask": "What percent is the whole pie chart?",
-   "look_for": {
-    "right": "100%",
-    "mistake": "Thinking the whole is 360% or 10%."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes on your own.",
-   "ask": "What is the perimeter of a square with sides of 6 cm?",
-   "look_for": {
-    "right": "1: 63 · 2: 24 · 3: 8 · 4: obtuse",
-    "mistake": "Writing 36 cm, the area."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Check each box and fix any mistake.",
-   "ask": "What type of angle is 120°?",
-   "look_for": {
-    "right": "1: 63 · 2: 24 · 3: 8 · 4: obtuse",
-    "mistake": "Says acute: does not check that 120° is more than a right angle."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Look at our path: today we use percentages to read a pie chart.",
-   "ask": "What did we learn last lesson?",
-   "look_for": {
-    "right": "We learned to read a pie chart.",
-    "mistake": "Names today’s lesson, not last lesson."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What percent is the whole circle?",
-   "look_for": {
-    "right": "5: 100 · 6: 20 · 7: 20",
-    "mistake": "Says 360: gives the degrees in a circle, not the percent."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Check your answers and check the ones you got right.",
-   "ask": "What is 25% of 80?",
-   "look_for": {
-    "right": "5: 100 · 6: 20 · 7: 20",
-    "mistake": "Writing 3.2 by dividing by 25."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Find 10% of the total first.",
-   "ask": "If 150 children chose, what is 10%?",
-   "look_for": {
-    "right": "15",
-    "mistake": "Writes 1.5: divides 150 by 100, not 10, so finds 1%."
-   }
-  },
-  {
-   "n": 8,
-   "say": "10% is 15, so 40% is 4 × 15.",
-   "ask": "How many chose strawberry?",
-   "look_for": {
-    "right": "60 (10% is 15, so 40% is 4 × 15)",
-    "mistake": "Writing 40 by reading the percent."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Find football and dancing, then subtract.",
-   "ask": "How many more chose football?",
-   "look_for": {
-    "right": "30 (football 40, dancing 10)",
-    "mistake": "Writing 15 by subtracting the percents."
-   }
-  },
-  {
-   "n": 10,
-   "say": "4 groups of 25% make 100%.",
-   "ask": "What is the total?",
-   "look_for": {
-    "right": "120",
-    "mistake": "Writes 7.5: divides 30 by 4 instead of multiplying."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Talk to your partner about who is right and why.",
-   "ask": "How many chose apple and banana?",
-   "look_for": {
-    "right": "Amna: 20; 10; 10",
-    "mistake": "Yousef: writes the percent, not the number of children."
-   }
-  },
-  {
-   "n": 12,
-   "say": "10 groups of 10% make the whole.",
-   "ask": "What is the total?",
-   "look_for": {
-    "right": "90 (10 × 9)",
-    "mistake": "Writes 0.9: divides 9 by 10 instead of multiplying by 10."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Look at the total for each class.",
-   "ask": "Is Dana right?",
-   "look_for": {
-    "right": "False. 50% of 20 is 10. 50% of 40 is 20. The totals are different.",
-    "mistake": "Agreeing because both show 50%."
-   }
-  },
-  {
-   "n": 14,
-   "say": "10% of 300 is 30.",
-   "ask": "How many chose red?",
-   "look_for": {
-    "right": "b) 60",
-    "mistake": "Chooses 20: thinks 20% means 20 people, not 20% of 300."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "40",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "20",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 17,
-   "say": "The whole pie is 100%. What percent is left?",
-   "ask": "What percent is not football?",
-   "look_for": {
-    "right": "Tennis 25% = 20 people, swimming 25% = 20 people · tennis 10% = 8 people, swimming 40% = 32 people. The 2 percents add to 50%. The people add to 40.",
-    "mistake": "Makes the 2 parts add to 100%."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is the 40% part worth?",
-   "look_for": {
-    "right": "1: 40 · 2: 20; 32 (tennis is 28) · 3: Tennis 25% = 20 people, swimming 25% = 20 people · tennis 10% = 8 people, swimming 40% = 32 people. The 2 percents add to 50%. The people add to 40.",
-    "mistake": "Writing 40 by reading the percent."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "How many chose football?",
-   "look_for": {
-    "right": "1: 40 · 2: 120",
-    "mistake": "Writing 20 by reading the percent."
-   }
-  },
-  {
-   "n": 20,
-   "say": "All the parts add up to 100%.",
-   "ask": "What is the missing percent?",
-   "look_for": {
-    "right": "20",
-    "mistake": "Writing 80% by adding."
-   }
-  },
-  {
-   "n": 21,
-   "say": "50% is half.",
-   "ask": "How many chose games?",
-   "look_for": {
-    "right": "30",
-    "mistake": "Writing 50 by reading the percent."
-   }
-  },
-  {
-   "n": 22,
-   "say": "5 groups of 20% make the whole.",
-   "ask": "What is the total?",
-   "look_for": {
-    "right": "80 (5 × 16)",
-    "mistake": "Writes 3.2: divides 16 by 5 instead of multiplying."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Find each amount out of 200.",
-   "ask": "Which snacks have more than 50 children?",
-   "look_for": {
-    "right": "A (60) and C (70)",
-    "mistake": "Circles only C: picks the biggest part and does not work out A."
-   }
-  },
-  {
-   "n": 24,
-   "say": "25% is a fourth.",
-   "ask": "Is Nasser right?",
-   "look_for": {
-    "right": "False. 25% is a fourth of the total: 120 ÷ 4 = 30 people.",
-    "mistake": "Agreeing that 25% means 25 people."
-   }
-  },
-  {
-   "n": 25,
-   "say": "How many 25% parts make the whole pie?",
-   "ask": "What numbers are between 10 and 15?",
-   "look_for": {
-    "right": "44, 48, 52 and 56. There are 4 totals.",
-    "mistake": "Divides by 4 and gets a smaller number."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we read pie charts with percentages.", "ask": "What percent is the whole pie chart?", "look_for": {"right": "100%", "mistake": "Thinking the whole is 360% or 10%."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is the perimeter of a square with sides of 6 cm?", "look_for": {"right": "1: 63 · 2: 24 · 3: 8 · 4: obtuse", "mistake": "Writing 36 cm, the area."}},
+  {"n": 3, "say": "Check each box and fix any mistake.", "ask": "What type of angle is 120°?", "look_for": {"right": "1: 63 · 2: 24 · 3: 8 · 4: obtuse", "mistake": "Says acute: does not check that 120° is more than a right angle."}},
+  {"n": 4, "say": "Look at our path: today we use percentages to read a pie chart.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to read a pie chart.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 5, "say": "Answer the 3 checks on your own.", "ask": "What percent is the whole circle?", "look_for": {"right": "5: 100 · 6: 20 · 7: 20", "mistake": "Says 360: gives the degrees in a circle, not the percent."}},
+  {"n": 6, "say": "Check your answers and check the ones you got right.", "ask": "What is 25% of 80?", "look_for": {"right": "5: 100 · 6: 20 · 7: 20", "mistake": "Writing 3.2 by dividing by 25."}},
+  {"n": 7, "say": "Find 10% of the total first.", "ask": "If 150 children chose, what is 10%?", "look_for": {"right": "15", "mistake": "Writes 1.5: divides 150 by 100, not 10, so finds 1%."}},
+  {"n": 8, "say": "10% is 15, so 40% is 4 × 15.", "ask": "How many chose strawberry?", "look_for": {"right": "60 (10% is 15, so 40% is 4 × 15)", "mistake": "Writing 40 by reading the percent."}},
+  {"n": 9, "say": "Find football and dancing, then subtract.", "ask": "How many more chose football?", "look_for": {"right": "30 (football 40, dancing 10)", "mistake": "Writing 15 by subtracting the percents."}},
+  {"n": 10, "say": "4 groups of 25% make 100%.", "ask": "What is the total?", "look_for": {"right": "120", "mistake": "Writes 7.5: divides 30 by 4 instead of multiplying."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many chose apple and banana?", "look_for": {"right": "Amna: 20; 10; 10", "mistake": "Yousef: writes the percent, not the number of children."}},
+  {"n": 12, "say": "10 groups of 10% make the whole.", "ask": "What is the total?", "look_for": {"right": "90 (10 × 9)", "mistake": "Writes 0.9: divides 9 by 10 instead of multiplying by 10."}},
+  {"n": 13, "say": "Look at the total for each class.", "ask": "Is Dana right?", "look_for": {"right": "False. 50% of 20 is 10. 50% of 40 is 20. The totals are different.", "mistake": "Agreeing because both show 50%."}},
+  {"n": 14, "say": "10% of 300 is 30.", "ask": "How many chose red?", "look_for": {"right": "b) 60", "mistake": "Chooses 20: thinks 20% means 20 people, not 20% of 300."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "What percent is chess?", "look_for": {"right": "40", "mistake": "Reads the wrong sector."}},
+  {"n": 16, "say": "Now try this one on your own.", "ask": "What percent is each sport?", "look_for": {"right": "20", "mistake": "Writes the percent as the number of people."}},
+  {"n": 17, "say": "The whole pie is 100%. What percent is left?", "ask": "What percent is not football?", "look_for": {"right": "Tennis 25% = 20 people, swimming 25% = 20 people · tennis 10% = 8 people, swimming 40% = 32 people. The 2 percents add to 50%. The people add to 40.", "mistake": "Makes the 2 parts add to 100%."}},
+  {"n": 18, "say": "Check your answers and fix any mistakes.", "ask": "What is the 40% part worth?", "look_for": {"right": "1: 40 · 2: 20; 32 (tennis is 28) · 3: Tennis 25% = 20 people, swimming 25% = 20 people · tennis 10% = 8 people, swimming 40% = 32 people. The 2 percents add to 50%. The people add to 40.", "mistake": "Writing 40 by reading the percent."}},
+  {"n": 19, "say": "Do the exit ticket on your own, then check how you feel.", "ask": "How many chose football?", "look_for": {"right": "1: 40 · 2: 120", "mistake": "Writing 20 by reading the percent."}},
+  {"n": 20, "say": "All the parts add up to 100%.", "ask": "What is the missing percent?", "look_for": {"right": "20", "mistake": "Writing 80% by adding."}},
+  {"n": 21, "say": "50% is half.", "ask": "How many chose games?", "look_for": {"right": "30", "mistake": "Writing 50 by reading the percent."}},
+  {"n": 22, "say": "5 groups of 20% make the whole.", "ask": "What is the total?", "look_for": {"right": "80 (5 × 16)", "mistake": "Writes 3.2: divides 16 by 5 instead of multiplying."}},
+  {"n": 23, "say": "Find each amount out of 200.", "ask": "Which snacks have more than 50 children?", "look_for": {"right": "A (60) and C (70)", "mistake": "Circles only C: picks the biggest part and does not work out A."}},
+  {"n": 24, "say": "25% is a fourth.", "ask": "Is Nasser right?", "look_for": {"right": "False. 25% is a fourth of the total: 120 ÷ 4 = 30 people.", "mistake": "Agreeing that 25% means 25 people."}},
+  {"n": 25, "say": "How many 25% parts make the whole pie?", "ask": "What numbers are between 10 and 15?", "look_for": {"right": "44, 48, 52 and 56. There are 4 totals.", "mistake": "Divides by 4 and gets a smaller number."}}
+ ]}

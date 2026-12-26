@@ -1,19 +1,26 @@
 {
  "warm-3": {
-  "goal": "We find: 6 − 4 = ?",
+  "goal": "We find: the next number when we count back.",
   "steps": [
-   "Count the counters: 6.",
-   "Take away 4.",
-   "Count the counters left: 1, 2.",
-   "So 6 − 4 = 2."
+   "Read 18, 17, 16.",
+   "Each number is 1 less.",
+   "So 1 less than 16 is 15."
   ],
-  "why": "6 take away 4 leaves 2.",
+  "why": "When we count back, each number is 1 less.",
   "say": [
-   "6 take away 4.",
-   "Count the counters left.",
-   "6 − 4 = 2."
+   "18, 17, 16.",
+   "1 less is 15."
   ],
-  "answer": "6 − 4 = 2."
+  "answer": "The next number is 15.",
+  "pic": {
+   "fp": "1elp0zu",
+   "see": [
+    ["Point and read: 18, 17, 16.", {"k": "own"}],
+    ["Each jump back is 1 less.", {"k": "own", "crop": [-4, -52, 264, 122], "marks": [["path", "M35,0 Q66.0,-34 97,0", "b"], ["t", 66, -34, "1 less", "b", 17], ["path", "M97,0 Q128.0,-34 159,0", "b"], ["t", 128, -34, "1 less", "b", 17]]}],
+    ["So jump 1 more. Write the next number.", {"k": "own", "crop": [-4, -52, 264, 122], "marks": [["path", "M35,0 Q66.0,-34 97,0", "b"], ["t", 66, -34, "1 less", "b", 17], ["path", "M97,0 Q128.0,-34 159,0", "b"], ["t", 128, -34, "1 less", "b", 17], ["path", "M159,0 Q190.0,-34 221,0", "b"], ["t", 190, -34, "1 less", "b", 17], ["t", 221, 33, "?", "r", 34]]}]
+   ]
+  },
+  "fill": ["15"]
  },
  "warm-0": {
   "goal": "We find: how many apples?",

@@ -63,19 +63,20 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A = 15 mm B = ? mm"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A = 15 mm B = ? mm"]}], [{"k": "own"}, {"k": "eq", "rows": ["A = 15 mm B = ? mm"]}], {"k": "own"}, [{"k": "own", "marks": [["arrow", 177.0, 48, 177.0, 98, "r"], ["t", 177.0, 28, "A", "r", 28], ["arrow", 272.33333333333337, 48, 272.33333333333337, 98, "b"], ["t", 272.33333333333337, 28, "B", "b", 28]]}, {"k": "eq", "rows": ["A = 15 mm B = 25 mm"]}]]}
  },
  "warm-1": {
-  "goal": "We find: 4 × 5 = ?",
+  "goal": "We find: 12 − 5 = ?",
   "steps": [
-   "Count in 5s, 4 times: 5, 10, 15, 20.",
-   "That is 4 jumps.",
-   "So 4 × 5 = 20."
+   "Start at 12.",
+   "Jump back 2 to 10. 5 is 2 and 3.",
+   "10 − 3 = 7.",
+   "So 12 − 5 = 7."
   ],
-  "why": "4 jumps of 5 land on 20.",
+  "why": "We jumped back to 10 first. Check: 7 + 5 = 12.",
   "say": [
-   "Count in 5s, 4 times.",
-   "5, 10, 15, 20.",
-   "4 × 5 = 20."
+   "Jump back 2 to 10.",
+   "3 more back is 7.",
+   "12 − 5 = 7."
   ],
-  "answer": "4 × 5 = 20."
+  "answer": "12 − 5 = 7."
  },
  "exit-1": {
   "goal": "We find: how long the line is in mm.",

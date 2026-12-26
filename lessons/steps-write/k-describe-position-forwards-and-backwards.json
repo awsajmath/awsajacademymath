@@ -1,19 +1,18 @@
 {
  "warm-3": {
-  "goal": "We find: 7 − 3 = ?",
+  "goal": "We find: 30, 40, 50, ?",
   "steps": [
-   "Count the counters: 7.",
-   "Take away 3.",
-   "Count the counters left: 1, 2, 3, 4.",
-   "So 7 − 3 = 4."
+   "Each number is 10 more.",
+   "Start at 50. Jump +10.",
+   "50 + 10 = 60.",
+   "So the next number is 60."
   ],
-  "why": "7 take away 3 leaves 4.",
+  "why": "60 is 10 more than 50.",
   "say": [
-   "7 take away 3.",
-   "Count the counters left.",
-   "7 − 3 = 4."
+   "Count in 10s: add 10 each time.",
+   "30, 40, 50, 60."
   ],
-  "answer": "7 − 3 = 4."
+  "answer": "The next number is 60."
  },
  "warm-0": {
   "goal": "We find: how many dots?",

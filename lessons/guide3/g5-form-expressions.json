@@ -1,212 +1,27 @@
 {
  "slug": "g5-form-expressions",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we write expressions with letters.",
-   "ask": "What does a letter stand for?",
-   "look_for": {
-    "right": "A number we do not know yet.",
-    "mistake": "Thinking the letter is a fixed number, like n = 14."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes on your own.",
-   "ask": "What is 3/4 of 20?",
-   "look_for": {
-    "right": "1: 72 · 2: 4,700 · 3: 15 · 4: 70°",
-    "mistake": "Writing 5, only 1 fourth."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Check each box and fix any mistake.",
-   "ask": "What is the other angle on a straight line with 110°?",
-   "look_for": {
-    "right": "1: 72 · 2: 4,700 · 3: 15 · 4: 70°",
-    "mistake": "Says 20°: uses 90° for a straight angle, not 180°."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Look at our path: today we use a letter for a number we do not know.",
-   "ask": "What did we learn last lesson?",
-   "look_for": {
-    "right": "We learned to use a 2-step function machine.",
-    "mistake": "Names today’s lesson, not last lesson."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What is 3 more than 10?",
-   "look_for": {
-    "right": "5: 17 · 6: 13 · 7: 4",
-    "mistake": "Writing 30 by multiplying."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Check your answers and check the ones you got right.",
-   "ask": "What is 4 + 4 + 4 as 3 × something?",
-   "look_for": {
-    "right": "5: 17 · 6: 13 · 7: 4",
-    "mistake": "Writes 12 for 7: gives the total, not the size of each group."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Count the cubes, then the ones.",
-   "ask": "What expression do 2 cubes and 3 ones make?",
-   "look_for": {
-    "right": "2x + 3",
-    "mistake": "Writing 5x by adding the cubes and the ones."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Reem grows 3 cm.",
-   "ask": "What is Reem's new height?",
-   "look_for": {
-    "right": "h + 3",
-    "mistake": "Writes 3h: multiplies by 3 instead of adding 3 cm."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Double x is 2x. Now I count all the cubes. The ones stay apart.",
-   "ask": "What is 2x + 5 + x + x?",
-   "look_for": {
-    "right": "4x + 5",
-    "mistake": "Writes 9x: counts the 5 ones as x too."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Talk to your partner about who is right and why.",
-   "ask": "What is the expression?",
-   "look_for": {
-    "right": "Reem: f + 2",
-    "mistake": "Nasser: multiplies by 2, not adds 2."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Count the cubes, then the ones.",
-   "ask": "What is the expression?",
-   "look_for": {
-    "right": "3 cubes and 3 ones. 3x + 3",
-    "mistake": "Writes 6x: counts the 3 ones as x too."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Put the same input into both machines.",
-   "ask": "Is 2x the same as x + 2?",
-   "look_for": {
-    "right": "2x and x + 2. They are not the same.",
-    "mistake": "Says they are the same: tries only x = 2, where both give 4."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Put cubes with cubes and ones with ones.",
-   "ask": "What is 3y + 2y?",
-   "look_for": {
-    "right": "5y + 4",
-    "mistake": "Writing 9y by adding the 4 too."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Now try this one on your own.",
-   "ask": "What is the expression?",
-   "look_for": {
-    "right": "3x + 5",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "What is the expression?",
-   "look_for": {
-    "right": "x + 3",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "s + 5",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "n + 4",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "6b + 1",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Put the b cubes together. The 3 ones stay.",
-   "ask": "How many b cubes are there in all?",
-   "look_for": {
-    "right": "2b + 3 + 4b = 6b + 3 · 1b + 3 + 5b = 6b + 3 · 3b + 3 + 3b = 6b + 3. The 2 numbers add to 6. 1b is the same as b.",
-    "mistake": "Makes the numbers add to 9, with the 3 ones too."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is double n?",
-   "look_for": {
-    "right": "1: 3x + 5 · 2: x + 3 · 3: s + 5 · 4: n + 4 · 2n · 3n · 5: 6b + 1 · 6: 2b + 3 + 4b = 6b + 3 · 1b + 3 + 5b = 6b + 3 · 3b + 3 + 3b = 6b + 3. The 2 numbers add to 6. 1b is the same as b.",
-    "mistake": "Writing n + 2 for double n."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is 3a + a + a?",
-   "look_for": {
-    "right": "1: y + 5 · 2y · 2: 5a + 2",
-    "mistake": "Writes 7a for 2: adds the 2 ones to the a's."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Build n + 3 and 3n with cubes.",
-   "ask": "Is n + 3 the same as 3n?",
-   "look_for": {
-    "right": "No. n + 3 is 1 cube and 3 ones. 3n is 3 cubes.",
-    "mistake": "Says yes: sees a 3 and an n in both, so thinks they match."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Opposite sides of a rectangle are equal.",
-   "ask": "What do 1 long side and 1 short side make?",
-   "look_for": {
-    "right": "A + 3a + a + 3a = 8a · 2a + 2a + 2a + 2a = 8a. Check: sides across from each other are equal.",
-    "mistake": "Makes 2 sides add to 8a, and forgets the other 2."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we write expressions with letters.", "ask": "What does a letter stand for?", "look_for": {"right": "A number we do not know yet.", "mistake": "Thinking the letter is a fixed number, like n = 14."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 3/4 of 20?", "look_for": {"right": "1: 72 · 2: 4,700 · 3: 15 · 4: 70°", "mistake": "Writing 5, only 1 fourth."}},
+  {"n": 3, "say": "Check each box and fix any mistake.", "ask": "What is the other angle on a straight line with 110°?", "look_for": {"right": "1: 72 · 2: 4,700 · 3: 15 · 4: 70°", "mistake": "Says 20°: uses 90° for a straight angle, not 180°."}},
+  {"n": 4, "say": "Look at our path: today we use a letter for a number we do not know.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to use a 2-step function machine.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 5, "say": "Answer the 3 checks on your own.", "ask": "What is 3 more than 10?", "look_for": {"right": "5: 17 · 6: 13 · 7: 4", "mistake": "Writing 30 by multiplying."}},
+  {"n": 6, "say": "Check your answers and check the ones you got right.", "ask": "What is 4 + 4 + 4 as 3 × something?", "look_for": {"right": "5: 17 · 6: 13 · 7: 4", "mistake": "Writes 12 for 7: gives the total, not the size of each group."}},
+  {"n": 7, "say": "Count the cubes, then the ones.", "ask": "What expression do 2 cubes and 3 ones make?", "look_for": {"right": "2x + 3", "mistake": "Writing 5x by adding the cubes and the ones."}},
+  {"n": 8, "say": "Reem grows 3 cm.", "ask": "What is Reem's new height?", "look_for": {"right": "h + 3", "mistake": "Writes 3h: multiplies by 3 instead of adding 3 cm."}},
+  {"n": 9, "say": "Double x is 2x. Now I count all the cubes. The ones stay apart.", "ask": "What is 2x + 5 + x + x?", "look_for": {"right": "4x + 5", "mistake": "Writes 9x: counts the 5 ones as x too."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What is the expression?", "look_for": {"right": "Reem: f + 2", "mistake": "Nasser: multiplies by 2, not adds 2."}},
+  {"n": 11, "say": "Count the cubes, then the ones.", "ask": "What is the expression?", "look_for": {"right": "3 cubes and 3 ones. 3x + 3", "mistake": "Writes 6x: counts the 3 ones as x too."}},
+  {"n": 12, "say": "Put the same input into both machines.", "ask": "Is 2x the same as x + 2?", "look_for": {"right": "2x and x + 2. They are not the same.", "mistake": "Says they are the same: tries only x = 2, where both give 4."}},
+  {"n": 13, "say": "Put cubes with cubes and ones with ones.", "ask": "What is 3y + 2y?", "look_for": {"right": "5y + 4", "mistake": "Writing 9y by adding the 4 too."}},
+  {"n": 14, "say": "Now try this one on your own.", "ask": "What is the expression?", "look_for": {"right": "3x + 5", "mistake": "Adds all the parts: writes 8x."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "What is the expression?", "look_for": {"right": "x + 3", "mistake": "Writes 3x: multiplies, not adds."}},
+  {"n": 16, "say": "Now try this one on your own.", "ask": "Does “more” mean add or multiply?", "look_for": {"right": "s + 5", "mistake": "Writes 5s: multiplies, not adds."}},
+  {"n": 17, "say": "Now try this one on your own.", "ask": "Which words tell you what to do?", "look_for": {"right": "n + 4", "mistake": "Writes 4n for “4 more than n”."}},
+  {"n": 18, "say": "Now try this one on your own.", "ask": "How many b cubes and how many ones?", "look_for": {"right": "6b + 1", "mistake": "Adds the b cubes and the ones: writes 7b."}},
+  {"n": 19, "say": "Put the b cubes together. The 3 ones stay.", "ask": "How many b cubes are there in all?", "look_for": {"right": "2b + 3 + 4b = 6b + 3 · 1b + 3 + 5b = 6b + 3 · 3b + 3 + 3b = 6b + 3. The 2 numbers add to 6. 1b is the same as b.", "mistake": "Makes the numbers add to 9, with the 3 ones too."}},
+  {"n": 20, "say": "Check your answers and fix any mistakes.", "ask": "What is double n?", "look_for": {"right": "1: 3x + 5 · 2: x + 3 · 3: s + 5 · 4: n + 4 · 2n · 3n · 5: 6b + 1 · 6: 2b + 3 + 4b = 6b + 3 · 1b + 3 + 5b = 6b + 3 · 3b + 3 + 3b = 6b + 3. The 2 numbers add to 6. 1b is the same as b.", "mistake": "Writing n + 2 for double n."}},
+  {"n": 21, "say": "Do the exit ticket on your own, then check how you feel.", "ask": "What is 3a + a + a?", "look_for": {"right": "1: y + 5 · 2y · 2: 5a + 2", "mistake": "Writes 7a for 2: adds the 2 ones to the a's."}},
+  {"n": 22, "say": "Build n + 3 and 3n with cubes.", "ask": "Is n + 3 the same as 3n?", "look_for": {"right": "No. n + 3 is 1 cube and 3 ones. 3n is 3 cubes.", "mistake": "Says yes: sees a 3 and an n in both, so thinks they match."}},
+  {"n": 23, "say": "Opposite sides of a rectangle are equal.", "ask": "What do 1 long side and 1 short side make?", "look_for": {"right": "A + 3a + a + 3a = 8a · 2a + 2a + 2a + 2a = 8a. Check: sides across from each other are equal.", "mistake": "Makes 2 sides add to 8a, and forgets the other 2."}}
+ ]}

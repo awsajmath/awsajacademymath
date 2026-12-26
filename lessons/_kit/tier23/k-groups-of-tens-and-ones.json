@@ -1,10 +1,10 @@
 {
  "slug": "k-groups-of-tens-and-ones",
  "lines": {
+  "0269d2f0de": "Pattern first: 1 more than 9 is 10. Then 1 more than 19.",
   "b7ffb3984d": "Smaller: count 3 balls first, then 6. Say the last number again.",
   "2bf9b1c505": "Choice of 2: show only the circle and one shape with corners. Ask, which is round?",
   "344345633a": "Smaller: 2 or 3 first, which comes later? Then 4 or 7.",
-  "c1fa88fc12": "Smaller: 1 and 1 make 2 first. Then 3 and 2.",
   "64d52af1d3": "Prerequisite first: say 10, then count on 11, 12. Then count on to 14.",
   "cbd055a5ba": "Pattern first: 18, 19, 20, then 28, 29, 30. Then 38, 39, ?",
   "24fb4b9086": "Smaller: count 2 rods in 10s first: 10, 20. Then 5 rods.",

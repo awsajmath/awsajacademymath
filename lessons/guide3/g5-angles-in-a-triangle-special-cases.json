@@ -130,10 +130,10 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do 3 equal angles add to?",
    "look_for": {
     "right": "b) 60°",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles 90°: thinks all special triangles have a right angle."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is a?",
    "look_for": {
     "right": "80",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Uses the top angle as a base angle."
    }
   },
   {
@@ -151,16 +151,16 @@
    "ask": "What is a?",
    "look_for": {
     "right": "62",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Uses the top angle as a base angle."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Is 80° the top angle or a base angle?",
    "look_for": {
     "right": "80° is the top angle: 50° and 50°",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Finds only 1 answer: 50° and 50°."
    }
   },
   {

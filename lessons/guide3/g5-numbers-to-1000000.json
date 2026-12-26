@@ -133,7 +133,7 @@
    "ask": "What is the number?",
    "look_for": {
     "right": "430,562",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Leaves out a 0 that holds a place."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "What is the number?",
    "look_for": {
     "right": "274,031",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 27,431: leaves out the 0."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "What is the number?",
    "look_for": {
     "right": "605,280",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Leaves out a 0 that holds a place."
    }
   },
   {

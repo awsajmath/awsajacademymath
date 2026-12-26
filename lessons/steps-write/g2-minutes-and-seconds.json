@@ -403,19 +403,20 @@
   "seePics": [-1, {"k": "gk", "p": [["bar", [["Child 1", [[20, "20 seconds", "r"]]], ["Child 2", [[30, "30 seconds", "b"]]]], {}], ["t", "Child 1 stops at 20. Child 2 stops at 30.", "k", 24]]}, {"k": "gk", "p": [["bar", [["Child 1", [[20, "20 seconds", "r"]]], ["Child 2", [[30, "30 seconds", "b"]]]], {}], ["opt", ["lowest time", "highest time"]]]}, -1, {"k": "gk", "p": [["bar", [["Child 1", [[20, "20 seconds", "r"]]], ["Child 2", [[30, "30 seconds", "b"]]]], {}], ["opt", ["Yes", "No"]]]}]
  },
  "warm-0": {
-  "goal": "We find: 6 × 10 = ?",
+  "goal": "We find: 14 − 6 = ?",
   "steps": [
-   "Count in 10s, 6 times: 10, 20, 30, 40, 50, 60.",
-   "That is 6 jumps.",
-   "So 6 × 10 = 60."
+   "Start at 14.",
+   "Jump back 4 to 10. 6 is 4 and 2.",
+   "10 − 2 = 8.",
+   "So 14 − 6 = 8."
   ],
-  "why": "6 jumps of 10 land on 60.",
+  "why": "We jumped back to 10 first. Check: 8 + 6 = 14.",
   "say": [
-   "Count in 10s, 6 times.",
-   "10, 20, 30, 40, 50, 60.",
-   "6 × 10 = 60."
+   "Jump back 4 to 10.",
+   "2 more back is 8.",
+   "14 − 6 = 8."
   ],
-  "answer": "6 × 10 = 60."
+  "answer": "14 − 6 = 8."
  },
  "warm-1": {
   "goal": "We find: 45, 50, ?",

@@ -1,34 +1,44 @@
 {
  "warm-0": {
-  "goal": "We find: 2 + 2 = ?",
+  "goal": "We find: how many balls?",
   "steps": [
-   "Count the red counters: 2.",
-   "Keep counting the blue: 3, 4.",
-   "So 2 + 2 = 4."
+   "Touch each ball once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8, 9.",
+   "So there are 9 balls."
   ],
-  "why": "2 + 2 is a double. 2 and 2 more make 4.",
+  "why": "One touch, one number. The last number we said was 9.",
   "say": [
-   "2 and 2 is a double.",
-   "I count them all.",
-   "2 + 2 = 4."
+   "Touch each ball once.",
+   "Say 1 number for each.",
+   "There are 9 balls."
   ],
-  "answer": "2 + 2 = 4."
+  "answer": "There are 9 balls."
  },
  "warm-3": {
-  "goal": "We find: 8 − 2 = ?",
+  "goal": "We find: the number after 29.",
   "steps": [
-   "Count the counters: 8.",
-   "Take away 2.",
-   "Count the counters left: 1, 2, 3, 4, 5, 6.",
-   "So 8 − 2 = 6."
+   "Say 27, 28, 29.",
+   "29 is 2 tens and 9 ones.",
+   "1 more one makes a new ten. Now there are 3 tens.",
+   "So the next number is 30."
   ],
-  "why": "8 take away 2 leaves 6.",
+  "why": "10 ones make 1 new ten.",
   "say": [
-   "8 take away 2.",
-   "Count the counters left.",
-   "8 − 2 = 6."
+   "27, 28, 29 ...",
+   "1 more makes a new ten.",
+   "The next number is 30."
   ],
-  "answer": "8 − 2 = 6."
+  "answer": "The next number is 30.",
+  "pic": {
+   "fp": "iys9c1",
+   "see": [
+    ["Point to 27, 28, 29. Say them.", {"k": "own", "marks": [["ring", 4, 4, 192, 60]]}],
+    ["29 is 2 tens and 9 ones. Add 1 more.", [{"k": "own", "h": 120, "marks": [["ring", 133, 5, 62, 58]]}, {"k": "gk", "p": [["b10", 0, 2, 9, {"a": [0, 0, 1], "lab": "?"}]]}]],
+    ["So say the number after 29. Write it.", {"k": "own", "marks": [["ring", 196, 4, 64, 60]]}]
+   ]
+  },
+  "box": ["30"]
  },
  "warm-2": {
   "goal": "We find: 1 full ten and 5 ones = ?",

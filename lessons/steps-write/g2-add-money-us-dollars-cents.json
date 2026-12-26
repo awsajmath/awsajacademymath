@@ -79,19 +79,21 @@
   "answer": "The total is QR 5 and 85 dh."
  },
  "warm-3": {
-  "goal": "We find: 4 × 10 = ?",
+  "goal": "We find: 54 − 23 = .",
   "steps": [
-   "Count in 10s, 4 times: 10, 20, 30, 40.",
-   "That is 4 jumps.",
-   "So 4 × 10 = 40."
+   "Write 54 and 23 in columns, ones under ones.",
+   "Ones: 4 − 3 = 1.",
+   "Tens: 5 − 2 = 3. That is 30.",
+   "So 54 − 23 = 31."
   ],
-  "why": "4 jumps of 10 land on 40.",
+  "why": "We take ones from ones and tens from tens, so each place is right.",
   "say": [
-   "Count in 10s, 4 times.",
-   "10, 20, 30, 40.",
-   "4 × 10 = 40."
+   "Ones under ones.",
+   "4 − 3 = 1.",
+   "5 − 2 = 3 tens.",
+   "54 − 23 = 31."
   ],
-  "answer": "4 × 10 = 40."
+  "answer": "54 − 23 = 31."
  },
  "exit-0": {
   "goal": "We find: QR 4 and 25 dh + QR 2 and 30 dh = ?",

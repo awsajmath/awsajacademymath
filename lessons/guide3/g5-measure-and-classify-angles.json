@@ -1,239 +1,30 @@
 {
  "slug": "g5-measure-and-classify-angles",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we measure and name angles.",
-   "ask": "What is an obtuse angle?",
-   "look_for": {
-    "right": "An angle between 90° and 180°.",
-    "mistake": "Calling any big-looking angle obtuse."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes on your own.",
-   "ask": "What is 7,350 to the nearest 1,000?",
-   "look_for": {
-    "right": "1: 84 · 2: 24 · 3: 3,000 · 4: 7,000",
-    "mistake": "Writes 8,000: looks at the 5 tens, not the 3 hundreds."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Check each box and fix any mistake.",
-   "ask": "How many meters are in 3 km?",
-   "look_for": {
-    "right": "1: 84 · 2: 24 · 3: 3,000 · 4: 7,000",
-    "mistake": "Writes 300 m: multiplies by 100, not 1,000."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Look at our path: today we classify angles and measure them with a protractor.",
-   "ask": "What did we learn last lesson?",
-   "look_for": {
-    "right": "We learned to read and plot points (x, y) on a coordinate grid.",
-    "mistake": "Names today’s lesson, not last lesson."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "How many degrees is a right angle?",
-   "look_for": {
-    "right": "5: 90 · 6: 180 · 7: 34",
-    "mistake": "Says 180: mixes up a right angle with a straight line."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Check your answers and check the ones you got right.",
-   "ask": "What is 180 − 146?",
-   "look_for": {
-    "right": "5: 90 · 6: 180 · 7: 34",
-    "mistake": "Writes 44: counts on 4 to 150, then 40 more instead of 30."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Compare with a right angle first, then measure.",
-   "ask": "Where does the protractor center go?",
-   "look_for": {
-    "right": "On the vertex, with 0 on one arm.",
-    "mistake": "Lining up the edge of the protractor."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Compare it with a right angle.",
-   "ask": "What type of angle is it?",
-   "look_for": {
-    "right": "acute",
-    "mistake": "Circles obtuse: thinks long arms make a big angle."
-   }
-  },
-  {
-   "n": 9,
-   "say": "I read 115°. That is more than 90° and less than 180°, so it is obtuse.",
-   "ask": "What type is 115°?",
-   "look_for": {
-    "right": "obtuse",
-    "mistake": "Reads 65° and circles acute: uses the wrong scale."
-   }
-  },
-  {
-   "n": 10,
-   "say": "A full turn is 360°.",
-   "ask": "What is 360 − 140?",
-   "look_for": {
-    "right": "220",
-    "mistake": "Writing 40 by using 180."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Talk to your partner about who is right and why.",
-   "ask": "What is the angle?",
-   "look_for": {
-    "right": "Fatima: 125",
-    "mistake": "Ali: reads the wrong scale."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Obtuse is between 90° and 180°.",
-   "ask": "Which angles are obtuse?",
-   "look_for": {
-    "right": "A and C",
-    "mistake": "Circles D: thinks a right angle (90°) is obtuse."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Compare the angle with a right angle first.",
-   "ask": "Is Faisal right?",
-   "look_for": {
-    "right": "False. Faisal read the wrong scale. The angle is acute: 40°.",
-    "mistake": "Says true: reads the outer scale, not the one that starts at 0."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Remember that a right angle is exactly 90°.",
-   "ask": "What type of angle is it?",
-   "look_for": {
-    "right": "obtuse (more than 90°)",
-    "mistake": "Circles right: thinks 91° is close enough to 90°."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "What type of angle is it?",
-   "look_for": {
-    "right": "obtuse",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "What is the angle?",
-   "look_for": {
-    "right": "60",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "acute (less than 90°)",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Now try this one on your own.",
-   "ask": "What is the angle?",
-   "look_for": {
-    "right": "150",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 19,
-   "say": "An obtuse angle is between 90° and 180°.",
-   "ask": "How many degrees are in a full turn?",
-   "look_for": {
-    "right": "Small 120°, reflex 240° · small 150°, reflex 210° · small 95°, reflex 265°. Check: the 2 angles add to 360°.",
-    "mistake": "Makes the 2 angles add to 180°."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is the reflex angle when the small one is 70°?",
-   "look_for": {
-    "right": "1: obtuse · 2: 60 · 3: acute (less than 90°) · 4: 150 · 5: Small 120°, reflex 240° · small 150°, reflex 210° · small 95°, reflex 265°. Check: the 2 angles add to 360°.",
-    "mistake": "Writing 110 by using 180."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What type of angle is 122°?",
-   "look_for": {
-    "right": "obtuse",
-    "mistake": "Circles acute: mixes up acute and obtuse."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Acute is less than 90°.",
-   "ask": "Which angles are acute?",
-   "look_for": {
-    "right": "A and C",
-    "mistake": "Circles B: does not compare each angle with a right angle first."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Line up 0 on one arm.",
-   "ask": "Where do you mark 65°?",
-   "look_for": {
-    "right": "A 65° angle: an acute angle, a little more than 60°.",
-    "mistake": "Drawing 115° from the wrong scale."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Let's remember how big an acute angle can be.",
-   "ask": "Why is Mo wrong?",
-   "look_for": {
-    "right": "90; scale (the angle is 40°)",
-    "mistake": "Writes 180 in the first box: mixes up an acute angle with a straight line."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Pick the acute angle. Then add 50°.",
-   "ask": "Is your second angle more than 90°?",
-   "look_for": {
-    "right": "Acute 60° obtuse 110°. The acute angle is between 40° and 90°.",
-    "mistake": "Picks 30°. Then 80° is acute, not obtuse."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Now try this one on your own.",
-   "ask": "What is the angle?",
-   "look_for": {
-    "right": "40",
-    "mistake": "Guesses without looking at the picture."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we measure and name angles.", "ask": "What is an obtuse angle?", "look_for": {"right": "An angle between 90° and 180°.", "mistake": "Calling any big-looking angle obtuse."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 7,350 to the nearest 1,000?", "look_for": {"right": "1: 84 · 2: 24 · 3: 3,000 · 4: 7,000", "mistake": "Writes 8,000: looks at the 5 tens, not the 3 hundreds."}},
+  {"n": 3, "say": "Check each box and fix any mistake.", "ask": "How many meters are in 3 km?", "look_for": {"right": "1: 84 · 2: 24 · 3: 3,000 · 4: 7,000", "mistake": "Writes 300 m: multiplies by 100, not 1,000."}},
+  {"n": 4, "say": "Look at our path: today we classify angles and measure them with a protractor.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to read and plot points (x, y) on a coordinate grid.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 5, "say": "Answer the 3 checks on your own.", "ask": "How many degrees is a right angle?", "look_for": {"right": "5: 90 · 6: 180 · 7: 34", "mistake": "Says 180: mixes up a right angle with a straight line."}},
+  {"n": 6, "say": "Check your answers and check the ones you got right.", "ask": "What is 180 − 146?", "look_for": {"right": "5: 90 · 6: 180 · 7: 34", "mistake": "Writes 44: counts on 4 to 150, then 40 more instead of 30."}},
+  {"n": 7, "say": "Compare with a right angle first, then measure.", "ask": "Where does the protractor center go?", "look_for": {"right": "On the vertex, with 0 on one arm.", "mistake": "Lining up the edge of the protractor."}},
+  {"n": 8, "say": "Compare it with a right angle.", "ask": "What type of angle is it?", "look_for": {"right": "acute", "mistake": "Circles obtuse: thinks long arms make a big angle."}},
+  {"n": 9, "say": "I read 115°. That is more than 90° and less than 180°, so it is obtuse.", "ask": "What type is 115°?", "look_for": {"right": "obtuse", "mistake": "Reads 65° and circles acute: uses the wrong scale."}},
+  {"n": 10, "say": "A full turn is 360°.", "ask": "What is 360 − 140?", "look_for": {"right": "220", "mistake": "Writing 40 by using 180."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is the angle?", "look_for": {"right": "Fatima: 125", "mistake": "Ali: reads the wrong scale."}},
+  {"n": 12, "say": "Obtuse is between 90° and 180°.", "ask": "Which angles are obtuse?", "look_for": {"right": "A and C", "mistake": "Circles D: thinks a right angle (90°) is obtuse."}},
+  {"n": 13, "say": "Compare the angle with a right angle first.", "ask": "Is Faisal right?", "look_for": {"right": "False. Faisal read the wrong scale. The angle is acute: 40°.", "mistake": "Says true: reads the outer scale, not the one that starts at 0."}},
+  {"n": 14, "say": "Remember that a right angle is exactly 90°.", "ask": "What type of angle is it?", "look_for": {"right": "obtuse (more than 90°)", "mistake": "Circles right: thinks 91° is close enough to 90°."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "What type of angle is it?", "look_for": {"right": "obtuse", "mistake": "Circles acute: does not compare with a right angle."}},
+  {"n": 16, "say": "Now try this one on your own.", "ask": "What is the angle?", "look_for": {"right": "60", "mistake": "Reads the wrong scale: writes 120."}},
+  {"n": 17, "say": "Now try this one on your own.", "ask": "Is it more or less than 90°?", "look_for": {"right": "acute (less than 90°)", "mistake": "Circles right: 89° looks like 90°."}},
+  {"n": 18, "say": "Now try this one on your own.", "ask": "What is the angle?", "look_for": {"right": "150", "mistake": "Reads the wrong scale: writes 30."}},
+  {"n": 19, "say": "An obtuse angle is between 90° and 180°.", "ask": "How many degrees are in a full turn?", "look_for": {"right": "Small 120°, reflex 240° · small 150°, reflex 210° · small 95°, reflex 265°. Check: the 2 angles add to 360°.", "mistake": "Makes the 2 angles add to 180°."}},
+  {"n": 20, "say": "Check your answers and fix any mistakes.", "ask": "What is the reflex angle when the small one is 70°?", "look_for": {"right": "1: obtuse · 2: 60 · 3: acute (less than 90°) · 4: 150 · 5: Small 120°, reflex 240° · small 150°, reflex 210° · small 95°, reflex 265°. Check: the 2 angles add to 360°.", "mistake": "Writing 110 by using 180."}},
+  {"n": 21, "say": "Do the exit ticket on your own, then check how you feel.", "ask": "What type of angle is 122°?", "look_for": {"right": "obtuse", "mistake": "Circles acute: mixes up acute and obtuse."}},
+  {"n": 22, "say": "Acute is less than 90°.", "ask": "Which angles are acute?", "look_for": {"right": "A and C", "mistake": "Circles B: does not compare each angle with a right angle first."}},
+  {"n": 23, "say": "Line up 0 on one arm.", "ask": "Where do you mark 65°?", "look_for": {"right": "A 65° angle: an acute angle, a little more than 60°.", "mistake": "Drawing 115° from the wrong scale."}},
+  {"n": 24, "say": "Let's remember how big an acute angle can be.", "ask": "Why is Mo wrong?", "look_for": {"right": "90; scale (the angle is 40°)", "mistake": "Writes 180 in the first box: mixes up an acute angle with a straight line."}},
+  {"n": 25, "say": "Pick the acute angle. Then add 50°.", "ask": "Is your second angle more than 90°?", "look_for": {"right": "Acute 60° obtuse 110°. The acute angle is between 40° and 90°.", "mistake": "Picks 30°. Then 80° is acute, not obtuse."}},
+  {"n": 26, "say": "Now try this one on your own.", "ask": "What is the angle?", "look_for": {"right": "40", "mistake": "Reads the wrong scale: writes 140."}}
+ ]}

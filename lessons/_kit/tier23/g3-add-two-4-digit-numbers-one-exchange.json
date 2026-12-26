@@ -1,9 +1,9 @@
 {
  "slug": "g3-add-two-4-digit-numbers-one-exchange",
  "lines": {
-  "2b49e554bd": "Give the fact: 8 × 5 = 40 is written. Student adds 8 × 2 = 16.",
+  "5383a548cc": "Give the first step: 83 − 40 = 43 is written. Student takes away 3, then 3 more.",
+  "c5b7d66907": "Give the first step: 50 + 30 = 80 is written. Student does 7 + 6, then 80 + 13.",
   "40bdbe025c": "Fewer: count the coins only: 50, 75, 80 dh. Then say QR 1 and 80 dh.",
-  "d56fecbec6": "Prerequisite first: 1 half or 1 fourth, which is greater? Then 3 fifths and 3 eighths.",
   "3f59da92a1": "Smaller: the 6 in 62 first (60). Then the 6 in 682.",
   "bfa9d52c61": "Prerequisite first: 12 ones is 1 ten and 2 ones. Then 55 + 37.",
   "5248ddc356": "Smaller: 15 ones first: 1 ten and 5 ones. Then 25 ones.",

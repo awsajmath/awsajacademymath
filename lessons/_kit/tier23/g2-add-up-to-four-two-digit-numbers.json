@@ -1,7 +1,7 @@
 {
  "slug": "g2-add-up-to-four-two-digit-numbers",
  "lines": {
-  "624cfc810f": "Smaller: 2 groups of 2, then 5 groups of 2. Count in 2s each time.",
+  "e6f47d5fac": "Give the split: 5 is 2 and 3 is written. Student does 8 + 2, then 10 + 3.",
   "0b058021cf": "Prerequisite first: count in 5s to 60 together. Then ask, how many minutes in 1 hour?",
   "1031b86bd8": "Choice of 2: show a cake in 2 equal parts and one in 3. Ask, which shows thirds?",
   "1f2abb4f2d": "Choice of 2: a pencil or a bus. Ask, which is measured in m?",

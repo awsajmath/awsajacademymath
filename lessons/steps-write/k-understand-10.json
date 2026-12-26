@@ -17,35 +17,34 @@
   "answer": "The rectangle is in the middle."
  },
  "warm-0": {
-  "goal": "We find: 4 + 1 = ?",
+  "goal": "We find: how many balls?",
   "steps": [
-   "Count the red counters: 4.",
-   "Keep counting the blue: 5.",
-   "So 4 + 1 = 5."
+   "Touch each ball once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8.",
+   "So there are 8 balls."
   ],
-  "why": "4 and 1 more make 5.",
+  "why": "One touch, one number. The last number we said was 8.",
   "say": [
-   "4 and 1 more.",
-   "I count them all.",
-   "4 + 1 = 5."
+   "Touch each ball once.",
+   "Say 1 number for each.",
+   "There are 8 balls."
   ],
-  "answer": "4 + 1 = 5."
+  "answer": "There are 8 balls."
  },
  "warm-2": {
-  "goal": "We find: 6 − 2 = ?",
+  "goal": "We find: 1 less than 9.",
   "steps": [
-   "Count the apples: 6.",
-   "Cross out 2.",
-   "Count the apples left: 1, 2, 3, 4.",
-   "So 6 − 2 = 4."
+   "Start at 9.",
+   "Count back 1: 9, 8.",
+   "So 1 less than 9 is 8."
   ],
-  "why": "6 take away 2 leaves 4.",
+  "why": "8 comes just before 9.",
   "say": [
-   "6 take away 2.",
-   "Count the apples left.",
-   "6 − 2 = 4."
+   "1 less: 9 − 1.",
+   "1 less than 9 is 8."
   ],
-  "answer": "6 − 2 = 4."
+  "answer": "1 less than 9 is 8."
  },
  "youdo-3": {
   "goal": "We find: how many apples?",

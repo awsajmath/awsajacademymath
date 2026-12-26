@@ -72,20 +72,20 @@
   "answer": "300 + 40 + 6 = 346."
  },
  "warm-1": {
-  "goal": "We find: 5 × 4 = ?",
+  "goal": "We find: 13 − 6 = ?",
   "steps": [
-   "Turn it: 5 × 4 = 4 × 5.",
-   "Count in 5s, 4 times: 5, 10, 15, 20.",
-   "That is 4 jumps.",
-   "So 5 × 4 = 20."
+   "Start at 13.",
+   "Jump back 3 to 10. 6 is 3 and 3.",
+   "10 − 3 = 7.",
+   "So 13 − 6 = 7."
   ],
-  "why": "4 jumps of 5 land on 20.",
+  "why": "We jumped back to 10 first. Check: 7 + 6 = 13.",
   "say": [
-   "Count in 5s, 4 times.",
-   "5, 10, 15, 20.",
-   "5 × 4 = 20."
+   "Jump back 3 to 10.",
+   "3 more back is 7.",
+   "13 − 6 = 7."
   ],
-  "answer": "5 × 4 = 20."
+  "answer": "13 − 6 = 7."
  },
  "pre-0": {
   "goal": "We find: how long the crayon is.",

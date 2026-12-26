@@ -1,8 +1,8 @@
 {
  "slug": "k-compare-groups-by-matching",
  "lines": {
+  "24a4eef22d": "Smaller: 1 more than 2 first, then 1 more than 4.",
   "d74c48621d": "Smaller: count the top row of 5 first. Then count on 6, 7, 8, 9.",
-  "8a572f5c7a": "Prerequisite first: 1 more than 4, then 5, then 6. Then 4 and 3.",
   "3a336f9ae6": "Prerequisite first: count 4 real cups as you pour each one. Then the picture.",
   "9bbdf71ccc": "Prerequisite first: 10 and 1 is 11, 10 and 2 is 12. Then 10 and 4.",
   "88c847a05b": "Smaller: count 3 birds first, then all 5. Say the last number again.",

@@ -121,28 +121,28 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which shape has a curved surface?",
    "look_for": {
     "right": "the cylinder (in the middle: lying down, it rolls on its curved",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Picks a shape with only flat faces."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which shape rolls every way?",
    "look_for": {
     "right": "the sphere (it rolls every way)",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Picks a shape with flat faces."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Does it have a curved surface?",
    "look_for": {
     "right": "sphere to rolls; cube and rectangular prism to stacks",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Mixes up roll and stack."
    }
   },
   {

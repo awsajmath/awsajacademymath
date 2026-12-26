@@ -100,19 +100,20 @@
   "answer": "Any shape with exactly 2 right angles is right, for example a house shape."
  },
  "warm-0": {
-  "goal": "We find: 6 × 5 = ?",
+  "goal": "We find: 6 hundreds, 0 tens, 4 ones = ?",
   "steps": [
-   "Count in 5s, 6 times: 5, 10, 15, 20, 25, 30.",
-   "That is 6 jumps.",
-   "So 6 × 5 = 30."
+   "Hundreds: 6.",
+   "Tens: 0. The 0 holds the tens place.",
+   "Ones: 4.",
+   "So 6 hundreds, 0 tens, 4 ones = 604."
   ],
-  "why": "6 jumps of 5 land on 30.",
+  "why": "The 0 keeps the 6 in the hundreds place: 600 + 4 = 604.",
   "say": [
-   "Count in 5s, 6 times.",
-   "5, 10, 15, 20, 25, 30.",
-   "6 × 5 = 30."
+   "0 holds the tens place.",
+   "6 hundreds, 0 tens, 4 ones.",
+   "That is 604."
   ],
-  "answer": "6 × 5 = 30."
+  "answer": "The number is 604."
  },
  "exit-0": {
   "goal": "We find: how many right angles are in a half turn and a three-quarter turn.",

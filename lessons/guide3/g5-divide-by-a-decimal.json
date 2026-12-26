@@ -130,37 +130,37 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "5 = ?",
+   "ask": "How many 0.5s make 1?",
    "look_for": {
     "right": "2",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 0.5: thinks dividing always makes less."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "2 = ?",
+   "ask": "How many times does 2 tenths go into 8 tenths?",
    "look_for": {
     "right": "4",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 0.4: divides 8 by 2 and keeps the point."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do you multiply both numbers by?",
    "look_for": {
     "right": "27 ÷ 9 = 3",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Multiplies only the divisor by 10."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "” Is Bilal correct?",
+   "ask": "How many halves are in 1 whole?",
    "look_for": {
     "right": "No. There are 2 halves in each whole, so 6 halves in 3. 3 ÷ 0.5 = 6.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Says Yes: halves 3."
    }
   },
   {

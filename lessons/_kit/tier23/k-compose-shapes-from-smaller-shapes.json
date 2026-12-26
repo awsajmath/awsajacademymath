@@ -1,7 +1,7 @@
 {
  "slug": "k-compose-shapes-from-smaller-shapes",
  "lines": {
-  "264e8701b7": "Smaller: 3 take away 1 first, then 5 take away 1.",
+  "d206b3e4c9": "Smaller: count back 5, 4, 3 first. Then 10, 9, 8, ?",
   "065e63785d": "Prerequisite first: 4 or 9, which is smaller? Then 14 or 19.",
   "d85b654935": "Choice of 2: a very short and a very long line first. Then these 2.",
   "8be174dc0a": "Smaller: 10 and 2 first (12), then 10 and 9. Start at 10 and count on.",

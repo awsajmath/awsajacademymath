@@ -31,20 +31,21 @@
   "answer": "1 cm = 10 mm."
  },
  "warm-0": {
-  "goal": "We find: 10 × 6 = ?",
+  "goal": "We find: 36 + 27 = .",
   "steps": [
-   "Turn it: 10 × 6 = 6 × 10.",
-   "Count in 10s, 6 times: 10, 20, 30, 40, 50, 60.",
-   "That is 6 jumps.",
-   "So 10 × 6 = 60."
+   "Write 36 over 27, ones under ones.",
+   "Ones: 6 + 7 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 3 + 2 + the exchanged 1 = 6.",
+   "So 36 + 27 = 63."
   ],
-  "why": "6 jumps of 10 land on 60.",
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
   "say": [
-   "Count in 10s, 6 times.",
-   "10, 20, 30, 40, 50, 60.",
-   "10 × 6 = 60."
+   "6 + 7 = 13 ones.",
+   "Exchange 10 ones for 1 ten.",
+   "3 + 2 + 1 = 6.",
+   "36 + 27 = 63."
   ],
-  "answer": "10 × 6 = 60."
+  "answer": "36 + 27 = 63."
  },
  "exit-0": {
   "goal": "We find: how long the line is.",

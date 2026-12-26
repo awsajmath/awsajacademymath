@@ -1,10 +1,10 @@
 {
  "slug": "g2-metres-centimetres-and-millimetres",
  "scripts": {
+  "c17cb3a5a0": "Ones, then *tens*. | 5 − 1 = [4] ones. / 6 − 2 = [4] tens. / 65 − 21 = [44].",
   "fb8752abc6": "I take away *to 10* first, / then the rest. / 9 is 6 and 3. | 16 − 6 = [10]. / 10 − 3 = [7]. / So 16 − 9 = [7].",
   "904293608a": "I count the *biggest coins* first, / then count on. | 25, 50, [60]. / It is [60] dirhams.",
   "dda6a42909": "*Odd* means 1 is left over / when I make pairs. | [17] is odd.",
-  "98cb90b5ef": "5 × 7 is / 7 *groups of 5*. | 5, 10, 15, 20, 25, 30, [35]. / 5 × 7 = [35].",
   "98d1cbc222": "1 cm has / 10 *small intervals*. | 1 cm = [10] mm.",
   "248231adf2": "*100 cm* make 1 m. | 1 m = [100] cm.",
   "76c69fb7f1": "mm is the *smallest* unit. / m is the *longest* unit. | [1 m] is longer.",

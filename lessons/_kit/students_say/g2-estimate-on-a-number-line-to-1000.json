@@ -1,9 +1,9 @@
 {
  "slug": "g2-estimate-on-a-number-line-to-1000",
  "scripts": {
+  "a03d7b69f4": "The digit's *place* / gives its value. | 3 hundreds, 4 tens, 6 ones. / 300 + 40 + 6 = [346].",
   "4283c2eef3": "I stop at *10* first. / 6 is 5 and 1. | 15 − 5 = 10. / 10 − 1 = [9]. / So 15 − 6 = [9].",
   "c0f0fbc12f": "More coins / is not always more money. / I count the *value*. | 25 + 25 = [50]. / 10, 20, 30, [40]: [40]. / The [25 dh coins] are more.",
-  "7bc88119f8": "3 rows of 4 / is *3 × 4*. | 4, 8, [12]. / 3 × 4 = [12].",
   "9eb56520dc": "I *count in 50s*. / 2 jumps of 50 make 100. | 150, 200, 250, [300].",
   "6b40fda163": "*Half* is 2 equal parts. / [5] and [5] make 10. | Half of 10 = [5].",
   "354a7f35c9": "*Half* is 2 equal parts. / [50] and [50] make 100. | 100 ÷ 2 = [50].",

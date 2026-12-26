@@ -130,37 +130,37 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many yellow for each red?",
    "look_for": {
     "right": "For every 1 red, there are 3 yellow.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes the numbers in the wrong order."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which color comes first?",
    "look_for": {
     "right": "For every 5 blue, there are 2 green",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes the same sentence 2 times."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many purple for each green?",
    "look_for": {
     "right": "For every 2 purple, there is 1 green.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Says 10 for every 5 and stops."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many groups of 3 green are there?",
    "look_for": {
     "right": "12 ÷ 3 = 4 groups, so 4 red cubes.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 36: multiplies, not divides."
    }
   },
   {

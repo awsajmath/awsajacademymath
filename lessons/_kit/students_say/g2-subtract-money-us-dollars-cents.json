@@ -1,10 +1,10 @@
 {
  "slug": "g2-subtract-money-us-dollars-cents",
  "scripts": {
+  "a75ce9ea0c": "5 + 8 = [13]. / *10 ones make 1 ten*. / The tens go up by 1. | 4 + 3 + 1 = [8]. / 45 + 38 = [83].",
   "b2f10148cf": "Subtract *tens* like ones. | 9 tens − 3 tens / = [6] tens. / 90 − 30 = [60].",
   "24b451bcbb": "I count the *riyals*, / then the dirhams. | 50 dirhams, [60] dirhams. / It is 2 riyals / and [60] dirhams.",
   "e525894265": "I *count on* to 100. | 35 + [5] = 40. / 40 + [60] = 100. / 100 − 35 = [65].",
-  "88a60c4a91": "*Multiply* is equal groups. / 6 groups of 5. | 6 × 5 = [30].",
   "e58375e5a2": "I use a *bond to 100*. | 40 and [60] make 100. / 100 − 40 = [60].",
   "9cd0d3f98f": "*1 riyal* / is [100 dirhams]. | 1 riyal = [100] dirhams.",
   "e9b60f2987": "I subtract *riyals* / like ones. / 7 − 3 = 4. | 7 riyals − 3 riyals / = [4] riyals.",

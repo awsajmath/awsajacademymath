@@ -130,28 +130,28 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many rows, and how many in each row?",
    "look_for": {
     "right": "2 and 8",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes how many counters, not the rows and columns."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What times 1 makes 40?",
    "look_for": {
     "right": "1 × 40, 2 × 20, 4 × 10, 5 × 8",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Forgets 1 × 40."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Is a factor of 10 bigger than 10?",
    "look_for": {
     "right": "They are multiples of 10, not factors",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Mixes up factors and multiples."
    }
   },
   {
@@ -202,19 +202,19 @@
   {
    "n": 23,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "2 times what makes 12?",
    "look_for": {
     "right": "2 × 6, 3 × 4",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Forgets 1 × 12 in the list."
    }
   },
   {
    "n": 24,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Does it divide 30 with 0 left over?",
    "look_for": {
     "right": "5, 15, 3, 30, 2",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Misses a factor: does not check each number."
    }
   },
   {

@@ -130,37 +130,37 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do you multiply each side by?",
    "look_for": {
     "right": "A rectangle 6 by 2 squares.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds 2 to each side."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do you multiply each side by?",
    "look_for": {
     "right": "21 cm",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds 3 to each side."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many times as long is B?",
    "look_for": {
     "right": "4",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Subtracts the sides, not divides."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Are the original sides longer or shorter?",
    "look_for": {
     "right": "30 ÷ 5 = 6 cm",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Multiplies by 5, not divides."
    }
   },
   {

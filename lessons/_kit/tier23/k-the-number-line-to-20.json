@@ -1,9 +1,9 @@
 {
  "slug": "k-the-number-line-to-20",
  "lines": {
+  "e2cd30074a": "Smaller: count back 3, 2, 1 first. Then 6, 5, 4, ?",
   "6412565f91": "Smaller: count the top row of 4 first. Then count on to 8.",
   "2b0fc158c3": "Choice of 2: show only the circle and a square. Ask, which is round?",
-  "c31e8bfeda": "Smaller: 5 and 1 more first. Then 5 and 2 more.",
   "85d81b53ef": "Say it first: echo 10, 20, 30, 40, 50. Then ask, what comes next?",
   "843676f594": "Smaller: 4, 5, ? first. Then 14, 15, ?",
   "e6e36ab11d": "Pair it: 1 less than 3, then 1 less than 13. Ask, what is the same?",

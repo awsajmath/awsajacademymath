@@ -1,275 +1,33 @@
-{
- "slug": "k-the-number-line-to-100",
+{"slug": "k-the-number-line-to-100",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we will find numbers on a number line.",
-   "ask": "What will we learn today?",
-   "look_for": {
-    "right": "I can find numbers on a number line to 100.",
-    "mistake": "Counts the first mark as 1, not the start number."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
-   "ask": "How many more make 10?",
-   "look_for": {
-    "right": "1: 3 · 2: 18 · 3: 7 · 4: 70",
-    "mistake": "1: writes 10: gives the whole, not how many more."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check the warm-up boxes.",
-   "ask": "How many birds now?",
-   "look_for": {
-    "right": "1: 3 · 2: 18 · 3: 7 · 4: 70",
-    "mistake": "3: writes 2: gives the new birds, not how many now."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Today we find numbers on a number line to 100.",
-   "ask": "What did we learn last lesson?",
-   "look_for": {
-    "right": "Count in tens to 100 and say how many tens.",
-    "mistake": "Names today’s lesson, not last lesson."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's see what we already know.",
-   "ask": "What number is missing?",
-   "look_for": {
-    "right": "5: 70 · 6: 80 · 7: 28",
-    "mistake": "A: writes 610: says sixty-ten after 69."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Let's check our answers.",
-   "ask": "What number is missing?",
-   "look_for": {
-    "right": "5: 70 · 6: 80 · 7: 28",
-    "mistake": "C: writes 29: skips a mark on the line."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Let's learn 3 words: number line, mark and midpoint.",
-   "ask": "What does “number line” mean?",
-   "look_for": {
-    "right": "Number line means numbers in order on a line.",
-    "mistake": "Says the numbers on a line can go in any order."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Let's count on from 80 to 90.",
-   "ask": "What is the number after 85?",
-   "look_for": {
-    "right": "84, 86, 87. After 85 is 86.",
-    "mistake": "Says 84: counts back from 85, not on."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Let's read 3 arrows on 72 to 82.",
-   "ask": "What is the number at each arrow?",
-   "look_for": {
-    "right": "73, 79, 81",
-    "mistake": "Writes 80 for 79: miscounts the marks back from 82."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Let's count from 0 to 50 on this line.",
-   "ask": "What numbers are missing?",
-   "look_for": {
-    "right": "10, 20, 30, 40. It goes up in 10s.",
-    "mistake": "Writes 1, 2, 3, 4: counts in 1s, not 10s."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Talk to your partner about who is right and why.",
-   "ask": "What is the number after 67?",
-   "look_for": {
-    "right": "Noor: 63, 65, 68. After 67 is 68.",
-    "mistake": "Majid: skips 68."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Let's count on from 53, past 60.",
-   "ask": "What numbers are missing?",
-   "look_for": {
-    "right": "54, 55 · 62, 63",
-    "mistake": "Writes 52 after 53: counts back, not on."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Let's count in 10s to 100.",
-   "ask": "What numbers are missing?",
-   "look_for": {
-    "right": "20, 40, 60, 80",
-    "mistake": "Writes 11 after 10: counts in 1s, not 10s."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Let's check Asma.",
-   "ask": "Is Asma right?",
-   "look_for": {
-    "right": "Yes.",
-    "mistake": "Says no: thinks smaller numbers go on the right."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Let's find where 94 goes.",
-   "ask": "Where does 94 go?",
-   "look_for": {
-    "right": "C. 94 is very close to 100.",
-    "mistake": "Chooses B: thinks any big number goes near the middle."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Let's read 2 arrows on 70 to 80.",
-   "ask": "What is the number at each arrow?",
-   "look_for": {
-    "right": "72, 77",
-    "mistake": "Writes 71 or 76: counts the 70 mark as the first step."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Right of 50 means more than 50.",
-   "ask": "How many tens are in 50?",
-   "look_for": {
-    "right": "64 is to the right of 50 · 84 is to the right of 50 · 94 is to the right of 50. 5 and 7 also work: 54 and 74.",
-    "mistake": "Writes 4. 44 is to the left of 50."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Let's count on from 90 to 100.",
-   "ask": "Which numbers do the arrows point to?",
-   "look_for": {
-    "right": "1: 72, 77 · 2: 64 is to the right of 50 · 84 is to the right of 50 · 94 is to the right of 50. 5 and 7 also work: 54 and 74.",
-    "mistake": "Counts from 0, not from the start number."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Show me what you learned today.",
-   "ask": "What number is at the arrow?",
-   "look_for": {
-    "right": "75",
-    "mistake": "Writes 74 or 76: miscounts the marks from 70."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Let's count on from 65.",
-   "ask": "What numbers are missing?",
-   "look_for": {
-    "right": "52, 55, 59",
-    "mistake": "Writes 71 at 70: miscounts the marks after 65."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Let's count on from 90 to 100.",
-   "ask": "What numbers are missing?",
-   "look_for": {
-    "right": "92, 93, 95, 99",
-    "mistake": "Writes 92, 94 in the first boxes: skips 93."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Let's count on from 65.",
-   "ask": "What numbers are missing?",
-   "look_for": {
-    "right": "67, 70, 72",
-    "mistake": "Writes 71 at 70: miscounts the marks after 65."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Let's count in 10s to 100.",
-   "ask": "What numbers are missing?",
-   "look_for": {
-    "right": "30, 50, 70, 90",
-    "mistake": "Writes 21 after 20: counts in 1s, not 10s."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Now try this one on your own.",
-   "ask": "What numbers are missing?",
-   "look_for": {
-    "right": "2, 5, 9",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Point to a mark. Count on from 80.",
-   "ask": "How many marks after 80 is your arrow?",
-   "look_for": {
-    "right": "83 and 87. Count the marks from 80 to check each arrow.",
-    "mistake": "Counts 80 as 1, so the number is 1 too many."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Let's check Dawood.",
-   "ask": "Is Dawood right?",
-   "look_for": {
-    "right": "No. 59 is more than 50, so it is to the right.",
-    "mistake": "Says yes: mixes up left and right on the line."
-   }
-  },
-  {
-   "n": 27,
-   "say": "Let's find if 39 is before or after the middle.",
-   "ask": "Is 39 before or after the middle?",
-   "look_for": {
-    "right": "Before. 39 is less than 50 (left of the midpoint).",
-    "mistake": "Circles after: thinks 39 is big, so it goes past the middle."
-   }
-  },
-  {
-   "n": 28,
-   "say": "Let's find where 46 goes.",
-   "ask": "Where does 46 go?",
-   "look_for": {
-    "right": "B. 46 is very close to 50.",
-    "mistake": "Chooses A: thinks any number less than 50 goes near 0."
-   }
-  },
-  {
-   "n": 29,
-   "say": "Let's check Hamad.",
-   "ask": "Is Hamad right?",
-   "look_for": {
-    "right": "Yes.",
-    "mistake": "Says no: thinks bigger numbers go on the left."
-   }
-  },
-  {
-   "n": 30,
-   "say": "Let's count in 10s to 100.",
-   "ask": "What numbers are missing?",
-   "look_for": {
-    "right": "10, 30, 60, 80",
-    "mistake": "Writes 21 after 20: counts in 1s, not 10s."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we will find numbers on a number line.", "ask": "What will we learn today?", "look_for": {"right": "I can find numbers on a number line to 100.", "mistake": "Counts the first mark as 1, not the start number."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many more make 10?", "look_for": {"right": "1: 3 · 2: 18 · 3: 7 · 4: 70", "mistake": "1: writes 10: gives the whole, not how many more."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "How many birds now?", "look_for": {"right": "1: 3 · 2: 18 · 3: 7 · 4: 70", "mistake": "3: writes 2: gives the new birds, not how many now."}},
+  {"n": 4, "say": "Today we find numbers on a number line to 100.", "ask": "What did we learn last lesson?", "look_for": {"right": "Count in tens to 100 and say how many tens.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 5, "say": "Let's see what we already know.", "ask": "What number is missing?", "look_for": {"right": "5: 70 · 6: 80 · 7: 28", "mistake": "A: writes 610: says sixty-ten after 69."}},
+  {"n": 6, "say": "Let's check our answers.", "ask": "What number is missing?", "look_for": {"right": "5: 70 · 6: 80 · 7: 28", "mistake": "C: writes 29: skips a mark on the line."}},
+  {"n": 7, "say": "Let's learn 3 words: number line, mark and midpoint.", "ask": "What does “number line” mean?", "look_for": {"right": "Number line means numbers in order on a line.", "mistake": "Says the numbers on a line can go in any order."}},
+  {"n": 8, "say": "Let's count on from 80 to 90.", "ask": "What is the number after 85?", "look_for": {"right": "84, 86, 87. After 85 is 86.", "mistake": "Says 84: counts back from 85, not on."}},
+  {"n": 9, "say": "Let's read 3 arrows on 72 to 82.", "ask": "What is the number at each arrow?", "look_for": {"right": "73, 79, 81", "mistake": "Writes 80 for 79: miscounts the marks back from 82."}},
+  {"n": 10, "say": "Let's count from 0 to 50 on this line.", "ask": "What numbers are missing?", "look_for": {"right": "10, 20, 30, 40. It goes up in 10s.", "mistake": "Writes 1, 2, 3, 4: counts in 1s, not 10s."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is the number after 67?", "look_for": {"right": "Noor: 63, 65, 68. After 67 is 68.", "mistake": "Majid: skips 68."}},
+  {"n": 12, "say": "Let's count on from 53, past 60.", "ask": "What numbers are missing?", "look_for": {"right": "54, 55 · 62, 63", "mistake": "Writes 52 after 53: counts back, not on."}},
+  {"n": 13, "say": "Let's count in 10s to 100.", "ask": "What numbers are missing?", "look_for": {"right": "20, 40, 60, 80", "mistake": "Writes 11 after 10: counts in 1s, not 10s."}},
+  {"n": 14, "say": "Let's check Asma.", "ask": "Is Asma right?", "look_for": {"right": "Yes.", "mistake": "Says no: thinks smaller numbers go on the right."}},
+  {"n": 15, "say": "Let's find where 94 goes.", "ask": "Where does 94 go?", "look_for": {"right": "C. 94 is very close to 100.", "mistake": "Chooses B: thinks any big number goes near the middle."}},
+  {"n": 16, "say": "Let's read 2 arrows on 70 to 80.", "ask": "What is the number at each arrow?", "look_for": {"right": "72, 77", "mistake": "Writes 71 or 76: counts the 70 mark as the first step."}},
+  {"n": 17, "say": "Right of 50 means more than 50.", "ask": "How many tens are in 50?", "look_for": {"right": "64 is to the right of 50 · 84 is to the right of 50 · 94 is to the right of 50. 5 and 7 also work: 54 and 74.", "mistake": "Writes 4. 44 is to the left of 50."}},
+  {"n": 18, "say": "Let's count on from 90 to 100.", "ask": "Which numbers do the arrows point to?", "look_for": {"right": "1: 72, 77 · 2: 64 is to the right of 50 · 84 is to the right of 50 · 94 is to the right of 50. 5 and 7 also work: 54 and 74.", "mistake": "Counts from 0, not from the start number."}},
+  {"n": 19, "say": "Show me what you learned today.", "ask": "What number is at the arrow?", "look_for": {"right": "75", "mistake": "Writes 74 or 76: miscounts the marks from 70."}},
+  {"n": 20, "say": "Let's count on from 65.", "ask": "What numbers are missing?", "look_for": {"right": "52, 55, 59", "mistake": "Writes 71 at 70: miscounts the marks after 65."}},
+  {"n": 21, "say": "Let's count on from 90 to 100.", "ask": "What numbers are missing?", "look_for": {"right": "92, 93, 95, 99", "mistake": "Writes 92, 94 in the first boxes: skips 93."}},
+  {"n": 22, "say": "Let's count on from 65.", "ask": "What numbers are missing?", "look_for": {"right": "67, 70, 72", "mistake": "Writes 71 at 70: miscounts the marks after 65."}},
+  {"n": 23, "say": "Let's count in 10s to 100.", "ask": "What numbers are missing?", "look_for": {"right": "30, 50, 70, 90", "mistake": "Writes 21 after 20: counts in 1s, not 10s."}},
+  {"n": 24, "say": "Now try this one on your own.", "ask": "What number comes just before the gap?", "look_for": {"right": "2, 5, 9", "mistake": "Skips a number."}},
+  {"n": 25, "say": "Point to a mark. Count on from 80.", "ask": "How many marks after 80 is your arrow?", "look_for": {"right": "83 and 87. Count the marks from 80 to check each arrow.", "mistake": "Counts 80 as 1, so the number is 1 too many."}},
+  {"n": 26, "say": "Let's check Dawood.", "ask": "Is Dawood right?", "look_for": {"right": "No. 59 is more than 50, so it is to the right.", "mistake": "Says yes: mixes up left and right on the line."}},
+  {"n": 27, "say": "Let's find if 39 is before or after the middle.", "ask": "Is 39 before or after the middle?", "look_for": {"right": "Before. 39 is less than 50 (left of the midpoint).", "mistake": "Circles after: thinks 39 is big, so it goes past the middle."}},
+  {"n": 28, "say": "Let's find where 46 goes.", "ask": "Where does 46 go?", "look_for": {"right": "B. 46 is very close to 50.", "mistake": "Chooses A: thinks any number less than 50 goes near 0."}},
+  {"n": 29, "say": "Let's check Hamad.", "ask": "Is Hamad right?", "look_for": {"right": "Yes.", "mistake": "Says no: thinks bigger numbers go on the left."}},
+  {"n": 30, "say": "Let's count in 10s to 100.", "ask": "What numbers are missing?", "look_for": {"right": "10, 30, 60, 80", "mistake": "Writes 21 after 20: counts in 1s, not 10s."}}
+ ]}

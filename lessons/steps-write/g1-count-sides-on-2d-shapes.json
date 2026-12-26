@@ -402,37 +402,55 @@
   "note": "Many answers: 3 + 4 + 8, 4 + 5 + 6 or 3 + 6 + 6 are also right."
  },
  "warm-0": {
-  "goal": "We find: 14 − 6 = ?",
+  "goal": "We find: 1 less than 16.",
   "steps": [
-   "Start at 14.",
-   "Jump back 4 to 10. 6 is 4 and 2.",
-   "10 − 2 = 8.",
-   "So 14 − 6 = 8."
+   "Find 16.",
+   "1 less is the number just before.",
+   "Go back 1 from 16.",
+   "So 1 less than 16 is 15. Write 15."
   ],
-  "why": "We jumped back to 10 first. Check: 8 + 6 = 14.",
+  "why": "When we count back, each number is 1 less.",
   "say": [
-   "Jump back 4 to 10.",
-   "2 more back is 8.",
-   "14 − 6 = 8."
+   "Start at 16.",
+   "Go back 1.",
+   "1 less than 16 is 15."
   ],
-  "answer": "14 − 6 = 8."
+  "answer": "1 less than 16 is 15.",
+  "pic": {
+   "fp": "1ki8hpt",
+   "see": [
+    ["Point to 16. Say it.", {"k": "own", "crop": [-6, -46, 160, 118], "marks": [["path", "M74,4 h70 v62 h-70 Z", "b"]]}],
+    ["1 less is 1 jump back.", {"k": "own", "crop": [-6, -46, 160, 118], "marks": [["path", "M106,2 Q74,-40 42,0 M42,0 l12,-2 M42,0 l0,-13", "g"], ["t", 74, -34, "1 less", "g", 18], ["t", 39, 35, "?", "b", 34]]}],
+    ["Look at 16: 1 ten and 6 ones.", [{"k": "own", "h": 110}, {"k": "gk", "p": [["b10", 0, 1, 6]]}]],
+    ["Take 1 one away. How many now?", [{"k": "own", "h": 110, "marks": [["t", 39, 35, "?", "b", 34]]}, {"k": "gk", "p": [["b10", 0, 1, 6, {"x": [0, 0, 1]}]]}]],
+    ["So write the number just before 16.", {"k": "own", "crop": [-6, -46, 160, 118], "marks": [["path", "M106,2 Q74,-40 42,0 M42,0 l12,-2 M42,0 l0,-13", "g"], ["t", 74, -34, "1 less", "g", 18], ["t", 39, 35, "?", "b", 34]]}]
+   ]
+  },
+  "fill": ["15"]
  },
  "warm-3": {
-  "goal": "We find: 40 + 30 = ?",
+  "goal": "We find: the missing number when we count in 10s.",
   "steps": [
-   "40 is 4 tens. 30 is 3 tens.",
-   "Think 4 + 3 = 7.",
-   "7 tens is 70.",
-   "So 40 + 30 = 70."
+   "Read 40, 50, 60.",
+   "Each number is 10 more.",
+   "Add 10 to 60.",
+   "So 60 + 10 = 70. The missing number is 70."
   ],
-  "why": "4 + 3 = 7, so 4 tens + 3 tens = 7 tens.",
+  "why": "Counting in 10s adds 10 each time.",
   "say": [
-   "40 is 4 tens.",
-   "30 is 3 tens.",
-   "4 + 3 = 7.",
-   "40 + 30 = 70."
+   "Each number is 10 more.",
+   "60 and 10 more is 70."
   ],
-  "answer": "40 + 30 = 70."
+  "answer": "The missing number is 70.",
+  "pic": {
+   "fp": "1htndet",
+   "see": [
+    ["Point to each number. Read: 40, 50, 60.", {"k": "own"}],
+    ["How big is each jump?", {"k": "own", "marks": [["path", "M44.0 2Q74.0 -24 104.0 2", "r"], ["t", 74.0, -23, "+10", "r", 17], ["path", "M114.0 2Q144.0 -24 174.0 2", "r"], ["t", 144.0, -23, "+10", "r", 17]], "crop": [0, -42, 288, 112]}],
+    ["So jump 10 more. Write the missing number.", {"k": "own", "marks": [["path", "M44.0 2Q74.0 -24 104.0 2", "r"], ["t", 74.0, -23, "+10", "r", 17], ["path", "M114.0 2Q144.0 -24 174.0 2", "r"], ["t", 144.0, -23, "+10", "r", 17], ["path", "M184.0 2Q214.0 -24 244.0 2", "r"], ["t", 214.0, -23, "+10", "r", 17], ["t", 249.0, 36, "?", "o", 24]], "crop": [0, -42, 288, 112]}]
+   ]
+  },
+  "fill": ["70"]
  },
  "pre-2": {
   "goal": "We find: how many sticks?",

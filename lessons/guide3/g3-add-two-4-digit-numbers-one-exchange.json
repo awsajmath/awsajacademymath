@@ -1,8 +1,8 @@
 {"slug": "g3-add-two-4-digit-numbers-one-exchange",
  "slides": [
   {"n": 1, "say": "Today we add two 3-digit numbers with one exchange.", "ask": "What do we do with 10 ones?", "look_for": {"right": "Exchange 10 ones for 1 ten.", "mistake": "Writes 10 in the ones column."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 8 × 7?", "look_for": {"right": "1: 56 · 2: QR 1 and 80 dh · 3: 3 fifths · 4: 600", "mistake": "Writes 15 for 8 × 7: adds instead of multiplies."}},
-  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is the 6 in 682 worth?", "look_for": {"right": "1: 56 · 2: QR 1 and 80 dh · 3: 3 fifths · 4: 600", "mistake": "Writes 6: gives the digit, not its value."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 57 + 36?", "look_for": {"right": "1: 93 · 2: QR 1 and 80 dh · 3: 37 · 4: 600", "mistake": "Writes 83 for 57 + 36: forgets the new ten."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is the 6 in 682 worth?", "look_for": {"right": "1: 93 · 2: QR 1 and 80 dh · 3: 37 · 4: 600", "mistake": "Writes 6: gives the digit, not its value."}},
   {"n": 4, "say": "Look at our path: today we add two 3-digit numbers with one exchange.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to use a number bond we know to add and subtract tens and hundreds.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is 55 + 37?", "look_for": {"right": "5: 92 · 6: 2 · 7: 10", "mistake": "Writes 812 for 55 + 37: puts 12 in the ones."}},
   {"n": 6, "say": "Let's check what we know.", "ask": "How many tens are in 25 ones?", "look_for": {"right": "5: 92 · 6: 2 · 7: 10", "mistake": "Writes 25 tens: does not make groups of 10."}},

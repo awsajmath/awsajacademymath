@@ -1,185 +1,23 @@
-{
- "slug": "pk-combine-shapes-with-4-sides",
+{"slug": "pk-combine-shapes-with-4-sides",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we join and fold shapes.",
-   "ask": "What can 2 shapes make?",
-   "look_for": {
-    "right": "2 rectangles can make a square.",
-    "mistake": "Thinks the shapes stay 2 shapes, not a new one."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 boxes on your page.",
-   "ask": "How many dots are there?",
-   "look_for": {
-    "right": "1: 5 · 2: 4 · 3: the second picture · 4: the brick",
-    "mistake": "Counts the middle dot twice and says 6."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check the 4 boxes.",
-   "ask": "Where is the ball under the table?",
-   "look_for": {
-    "right": "1: 5 · 2: 4 · 3: the second picture · 4: the brick",
-    "mistake": "Circles the ball on the table."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Today we join and fold shapes to make new shapes.",
-   "ask": "What did we learn last lesson?",
-   "look_for": {
-    "right": "We learned to find and name squares and rectangles.",
-    "mistake": "Names today’s lesson, not last lesson."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Show me what you know.",
-   "ask": "Which shape is the square?",
-   "look_for": {
-    "right": "5: the square (in the middle) · 6: the rectangle (on the right)",
-    "mistake": "Circles the rectangle for the square."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Let's check our answers.",
-   "ask": "Which shape has 2 long sides?",
-   "look_for": {
-    "right": "5: the square (in the middle) · 6: the rectangle (on the right)",
-    "mistake": "Circles the triangle: it has 3 sides, not 4."
-   }
-  },
-  {
-   "n": 7,
-   "say": "We join or fold shapes to make new shapes.",
-   "ask": "What does fold mean?",
-   "look_for": {
-    "right": "Bend the paper so the edges meet.",
-    "mistake": "Thinks fold means cut."
-   }
-  },
-  {
-   "n": 8,
-   "say": "I join 2 rectangles.",
-   "ask": "What shape do they make?",
-   "look_for": {
-    "right": "A square. The shapes make a square.",
-    "mistake": "Lets the shapes overlap."
-   }
-  },
-  {
-   "n": 9,
-   "say": "I fold the square.",
-   "ask": "What shape do you see?",
-   "look_for": {
-    "right": "A rectangle.",
-    "mistake": "Still calls it a square."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Talk to your partner about who is right and why.",
-   "ask": "What shape do they make?",
-   "look_for": {
-    "right": "Mariam: A rectangle (2 long sides, 2 short sides).",
-    "mistake": "Khalid: does not look at the long sides."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Let's fold the rectangle.",
-   "ask": "What shape do you see?",
-   "look_for": {
-    "right": "A square.",
-    "mistake": "Folds the wrong way and gets a thin rectangle."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Fold the square 2 times.",
-   "ask": "How many small shapes?",
-   "look_for": {
-    "right": "4 small squares inside.",
-    "mistake": "Counts the fold lines, not the shapes."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Fill the big square with shapes.",
-   "ask": "Are there any gaps?",
-   "look_for": {
-    "right": "Like 1 rectangle and 2 squares, with no gaps.",
-    "mistake": "Leaves gaps between the shapes."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "the square",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "the rectangle (in the middle)",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Join small squares, side by side, with no gaps.",
-   "ask": "Does your shape have 4 sides?",
-   "look_for": {
-    "right": "I made 2 different rectangles. A big square is right too.",
-    "mistake": "Leaves a gap or makes a step shape."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Let's check our answers.",
-   "ask": "What shape do 2 squares make?",
-   "look_for": {
-    "right": "1: the square · 2: the rectangle · 3: I made 2 different rectangles. A big square is right too.",
-    "mistake": "Circles the circle: does not look for 4 sides."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Fold the square.",
-   "ask": "What shape do you make?",
-   "look_for": {
-    "right": "The rectangle (on the left).",
-    "mistake": "Circles the triangle: folds corner to corner, not on the line."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Fold the square.",
-   "ask": "What shape do you make?",
-   "look_for": {
-    "right": "The rectangle (in the middle).",
-    "mistake": "Circles the circle: does not see the straight sides."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Fold a paper square first. Then draw the fold.",
-   "ask": "Can you fold it another way?",
-   "look_for": {
-    "right": "A line down and a line across both work. A line not in the middle works too.",
-    "mistake": "Draws a line from corner to corner. That makes triangles."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we join and fold shapes.", "ask": "What can 2 shapes make?", "look_for": {"right": "2 rectangles can make a square.", "mistake": "Thinks the shapes stay 2 shapes, not a new one."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many dots are there?", "look_for": {"right": "1: 5 · 2: 4 · 3: the second picture · 4: the brick", "mistake": "Counts the middle dot twice and says 6."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Where is the ball under the table?", "look_for": {"right": "1: 5 · 2: 4 · 3: the second picture · 4: the brick", "mistake": "Circles the ball on the table."}},
+  {"n": 4, "say": "Today we join and fold shapes to make new shapes.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find and name squares and rectangles.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 5, "say": "Show me what you know.", "ask": "Which shape is the square?", "look_for": {"right": "5: the square (in the middle) · 6: the rectangle (on the right)", "mistake": "Circles the rectangle for the square."}},
+  {"n": 6, "say": "Let's check our answers.", "ask": "Which shape has 2 long sides?", "look_for": {"right": "5: the square (in the middle) · 6: the rectangle (on the right)", "mistake": "Circles the triangle: it has 3 sides, not 4."}},
+  {"n": 7, "say": "We join or fold shapes to make new shapes.", "ask": "What does fold mean?", "look_for": {"right": "Bend the paper so the edges meet.", "mistake": "Thinks fold means cut."}},
+  {"n": 8, "say": "I join 2 rectangles.", "ask": "What shape do they make?", "look_for": {"right": "A square. The shapes make a square.", "mistake": "Lets the shapes overlap."}},
+  {"n": 9, "say": "I fold the square.", "ask": "What shape do you see?", "look_for": {"right": "A rectangle.", "mistake": "Still calls it a square."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What shape do they make?", "look_for": {"right": "Mariam: A rectangle (2 long sides, 2 short sides).", "mistake": "Khalid: does not look at the long sides."}},
+  {"n": 11, "say": "Let's fold the rectangle.", "ask": "What shape do you see?", "look_for": {"right": "A square.", "mistake": "Folds the wrong way and gets a thin rectangle."}},
+  {"n": 12, "say": "Fold the square 2 times.", "ask": "How many small shapes?", "look_for": {"right": "4 small squares inside.", "mistake": "Counts the fold lines, not the shapes."}},
+  {"n": 13, "say": "Fill the big square with shapes.", "ask": "Are there any gaps?", "look_for": {"right": "Like 1 rectangle and 2 squares, with no gaps.", "mistake": "Leaves gaps between the shapes."}},
+  {"n": 14, "say": "Now try this one on your own.", "ask": "What do they make side by side?", "look_for": {"right": "the square", "mistake": "Does not put the 2 shapes side by side."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "What do 2 squares make side by side?", "look_for": {"right": "the rectangle (in the middle)", "mistake": "Does not put the 2 squares side by side."}},
+  {"n": 16, "say": "Join small squares, side by side, with no gaps.", "ask": "Does your shape have 4 sides?", "look_for": {"right": "I made 2 different rectangles. A big square is right too.", "mistake": "Leaves a gap or makes a step shape."}},
+  {"n": 17, "say": "Let's check our answers.", "ask": "What shape do 2 squares make?", "look_for": {"right": "1: the square · 2: the rectangle · 3: I made 2 different rectangles. A big square is right too.", "mistake": "Circles the circle: does not look for 4 sides."}},
+  {"n": 18, "say": "Fold the square.", "ask": "What shape do you make?", "look_for": {"right": "The rectangle (on the left).", "mistake": "Circles the triangle: folds corner to corner, not on the line."}},
+  {"n": 19, "say": "Fold the square.", "ask": "What shape do you make?", "look_for": {"right": "The rectangle (in the middle).", "mistake": "Circles the circle: does not see the straight sides."}},
+  {"n": 20, "say": "Fold a paper square first. Then draw the fold.", "ask": "Can you fold it another way?", "look_for": {"right": "A line down and a line across both work. A line not in the middle works too.", "mistake": "Draws a line from corner to corner. That makes triangles."}}
+ ]}

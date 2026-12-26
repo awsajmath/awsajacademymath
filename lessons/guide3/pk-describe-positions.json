@@ -1,176 +1,22 @@
-{
- "slug": "pk-describe-positions",
+{"slug": "pk-describe-positions",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we say where things are.",
-   "ask": "What words tell where a thing is?",
-   "look_for": {
-    "right": "Above, under, in between, in front, behind.",
-    "mistake": "Says up or down, not a position word."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 boxes on your page.",
-   "ask": "How many apples?",
-   "look_for": {
-    "right": "1: 6 · 2: the teddy · 3: the left one · 4: the square",
-    "mistake": "Counts an apple twice and says 7."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check the 4 boxes.",
-   "ask": "Which one shows a double?",
-   "look_for": {
-    "right": "1: 6 · 2: the teddy · 3: the left one · 4: the square",
-    "mistake": "Circles 2 and 3: not the same."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Look at our path: today we say where things are.",
-   "ask": "What did we learn last lesson?",
-   "look_for": {
-    "right": "We learned to say what we see from here.",
-    "mistake": "Names today’s lesson, not last lesson."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Show me what you know.",
-   "ask": "Which teddy is in front of the box?",
-   "look_for": {
-    "right": "5: the second picture (the teddy is in front of the box) · 6: points to the slide, then to the swing",
-    "mistake": "Circles the teddy behind the box."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Let's check our answers.",
-   "ask": "Where is the slide?",
-   "look_for": {
-    "right": "5: the second picture (the teddy is in front of the box) · 6: points to the slide, then to the swing",
-    "mistake": "Mixes up the slide and the swing."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Position words tell where a thing is.",
-   "ask": "What does in between mean?",
-   "look_for": {
-    "right": "In the middle of 2 things.",
-    "mistake": "Names only one thing, not both."
-   }
-  },
-  {
-   "n": 8,
-   "say": "I look at the children.",
-   "ask": "Where are the children?",
-   "look_for": {
-    "right": "The children are in front of the school.",
-    "mistake": "Says at school, not in front of."
-   }
-  },
-  {
-   "n": 9,
-   "say": "In between means in the middle of 2 things.",
-   "ask": "Where are the plums?",
-   "look_for": {
-    "right": "They are in between the bananas and the apples.",
-    "mistake": "Names only 1 fruit, not both."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Talk to your partner about who is right and why.",
-   "ask": "Where are the trees?",
-   "look_for": {
-    "right": "Mariam: The trees are behind the playground.",
-    "mistake": "Majid: mixes up behind and in front."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Look at the fruit shelves.",
-   "ask": "Where are the apples?",
-   "look_for": {
-    "right": "The apples are above the strawberries.",
-    "mistake": "Says the apples are under the strawberries: mixes up the words."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Look at the bird and the bus.",
-   "ask": "Where is the bird?",
-   "look_for": {
-    "right": "The bird is above the bus.",
-    "mistake": "Says on the bus."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "the picture on the right",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "a ball drawn at the front of the school",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Pick any 2 things. Leave a space for the car.",
-   "ask": "What is on each side of the car?",
-   "look_for": {
-    "right": "The car is between the tree and the school. Any 2 things work. The car is in between.",
-    "mistake": "Draws the car at the end, not in between."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Let's check our answers.",
-   "ask": "Where did you draw the ball?",
-   "look_for": {
-    "right": "1: the picture on the right · 2: a ball at the front of the school · 3: The car is between the tree and the school. Any 2 things work. The car is in between.",
-    "mistake": "Draws the ball on the roof."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Find the ball.",
-   "ask": "Where is the ball?",
-   "look_for": {
-    "right": "The ball is in between the slide and the swing.",
-    "mistake": "Names only one thing."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Look at the fruit shelves.",
-   "ask": "Which fruit is just under the bananas?",
-   "look_for": {
-    "right": "The strawberries (the middle shelf).",
-    "mistake": "Circles the pears at the bottom."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Use a shelf for the bananas and a shelf for the apples.",
-   "ask": "Which shelf is higher up?",
-   "look_for": {
-    "right": "The bananas are above the apples. The middle shelf can have one of the fruits.",
-    "mistake": "Puts both on the same shelf."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we say where things are.", "ask": "What words tell where a thing is?", "look_for": {"right": "Above, under, in between, in front, behind.", "mistake": "Says up or down, not a position word."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many apples?", "look_for": {"right": "1: 6 · 2: the teddy · 3: the left one · 4: the square", "mistake": "Counts an apple twice and says 7."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which one shows a double?", "look_for": {"right": "1: 6 · 2: the teddy · 3: the left one · 4: the square", "mistake": "Circles 2 and 3: not the same."}},
+  {"n": 4, "say": "Look at our path: today we say where things are.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to say what we see from here.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 5, "say": "Show me what you know.", "ask": "Which teddy is in front of the box?", "look_for": {"right": "5: the second picture (the teddy is in front of the box) · 6: points to the slide, then to the swing", "mistake": "Circles the teddy behind the box."}},
+  {"n": 6, "say": "Let's check our answers.", "ask": "Where is the slide?", "look_for": {"right": "5: the second picture (the teddy is in front of the box) · 6: points to the slide, then to the swing", "mistake": "Mixes up the slide and the swing."}},
+  {"n": 7, "say": "Position words tell where a thing is.", "ask": "What does in between mean?", "look_for": {"right": "In the middle of 2 things.", "mistake": "Names only one thing, not both."}},
+  {"n": 8, "say": "I look at the children.", "ask": "Where are the children?", "look_for": {"right": "The children are in front of the school.", "mistake": "Says at school, not in front of."}},
+  {"n": 9, "say": "In between means in the middle of 2 things.", "ask": "Where are the plums?", "look_for": {"right": "They are in between the bananas and the apples.", "mistake": "Names only 1 fruit, not both."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Where are the trees?", "look_for": {"right": "Mariam: The trees are behind the playground.", "mistake": "Majid: mixes up behind and in front."}},
+  {"n": 11, "say": "Look at the fruit shelves.", "ask": "Where are the apples?", "look_for": {"right": "The apples are above the strawberries.", "mistake": "Says the apples are under the strawberries: mixes up the words."}},
+  {"n": 12, "say": "Look at the bird and the bus.", "ask": "Where is the bird?", "look_for": {"right": "The bird is above the bus.", "mistake": "Says on the bus."}},
+  {"n": 13, "say": "Now try this one on your own.", "ask": "Where is the dog in each picture?", "look_for": {"right": "the picture on the right", "mistake": "Mixes up under and on."}},
+  {"n": 14, "say": "Now try this one on your own.", "ask": "Where is the front of the school?", "look_for": {"right": "a ball drawn at the front of the school", "mistake": "Draws the ball behind or on the school."}},
+  {"n": 15, "say": "Pick any 2 things. Leave a space for the car.", "ask": "What is on each side of the car?", "look_for": {"right": "The car is between the tree and the school. Any 2 things work. The car is in between.", "mistake": "Draws the car at the end, not in between."}},
+  {"n": 16, "say": "Let's check our answers.", "ask": "Where did you draw the ball?", "look_for": {"right": "1: the picture on the right · 2: a ball at the front of the school · 3: The car is between the tree and the school. Any 2 things work. The car is in between.", "mistake": "Draws the ball on the roof."}},
+  {"n": 17, "say": "Find the ball.", "ask": "Where is the ball?", "look_for": {"right": "The ball is in between the slide and the swing.", "mistake": "Names only one thing."}},
+  {"n": 18, "say": "Look at the fruit shelves.", "ask": "Which fruit is just under the bananas?", "look_for": {"right": "The strawberries (the middle shelf).", "mistake": "Circles the pears at the bottom."}},
+  {"n": 19, "say": "Use a shelf for the bananas and a shelf for the apples.", "ask": "Which shelf is higher up?", "look_for": {"right": "The bananas are above the apples. The middle shelf can have one of the fruits.", "mistake": "Puts both on the same shelf."}}
+ ]}

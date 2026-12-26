@@ -1,7 +1,7 @@
 {
  "slug": "g2-interpret-bar-charts",
  "scripts": {
-  "8d5b9ba986": "*Multiply* is equal groups. / 3 groups of 5. | 5, 10, [15]. / 5 × 3 = [15].",
+  "7db728f8ec": "The digit's *place* / gives its value. | 300 + 60 + 9 / = [369].",
   "3b7134d645": "A gate is *5*. / I count on. | 5, 6, 7, [8]. / There are [8] marks.",
   "afa33bcada": "I take away / *tens*, then ones. | 60 − 20 = [40]. / [40] − 4 = [36]. / So 60 − 24 = [36].",
   "c3c98b3236": "I add the *tens*, / then make the next ten. | 45 + 30 = [75]. / [75] + 5 = [80]. / [80] + 3 = [83].",

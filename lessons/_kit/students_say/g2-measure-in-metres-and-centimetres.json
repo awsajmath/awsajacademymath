@@ -1,9 +1,9 @@
 {
  "slug": "g2-measure-in-metres-and-centimetres",
  "scripts": {
+  "0a0a3dbe59": "[11] ones: I *exchange* / 10 ones for 1 ten. | 6 + 5 = [11]. / 3 + 2 + 1 = [6]. / 36 + 25 = [61].",
   "e6174db7d5": "The long hand on 6 / means *half past*. / The short hand is past [9]. | It is / [half past 9].",
   "9e0f7f4d07": "I count the *greatest* coins first. / Then I count on. | 10, 20, 25, [26]. / There are [26] dirhams.",
-  "27ab23bb87": "3 *rows* of 5. / Multiply is equal groups. | 5, 10, [15]. / 3 × 5 = [15].",
   "37aae82e37": "4 ones is not enough. / I *exchange* 1 ten / for 10 ones. | 14 − 7 = [7]. / 4 − 2 = [2] tens. / 54 − 27 = [27].",
   "c8b6ecf96f": "I *start at 0*. / I read the end. | The pencil is / [6] cm long.",
   "fdb93f2483": "100 cm / fit in *1 meter*. | [1 m] is longer / than 1 cm.",

@@ -1,212 +1,27 @@
 {
  "slug": "g5-solve-multi-step-problems",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we plan the steps to solve a word problem and check we answered the question.",
-   "ask": "What can you work out first?",
-   "look_for": {
-    "right": "A small fact I need for the next step.",
-    "mistake": "Uses the numbers in the order they appear and does one step only."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes on your own.",
-   "ask": "Which number has only 2 factors: 21, 23 or 27?",
-   "look_for": {
-    "right": "1: 56 · 2: 23 · 3: 30 · 4: 56° (90° − 34°)",
-    "mistake": "Circling 27 because it is odd."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Check each box and fix any mistake.",
-   "ask": "How many hundredths are in 0.3?",
-   "look_for": {
-    "right": "1: 56 · 2: 23 · 3: 30 · 4: 56° (90° − 34°)",
-    "mistake": "Writes 3 for box 3: mixes up tenths and hundredths."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Today we plan the steps to solve a word problem, and check that we answered the question.",
-   "ask": "What did we learn last lesson?",
-   "look_for": {
-    "right": "We learned to work out expressions with ( ), [ ] and { }.",
-    "mistake": "Names today’s lesson, not last lesson."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "How many centimeters are in 4 m?",
-   "look_for": {
-    "right": "5: 330 · 6: × (4 × 6 = 24) · 7: 400",
-    "mistake": "Choosing + for problem 6: adds 6 + 4."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Check your answers and check the ones you got right.",
-   "ask": "Which operation finds the eggs in 4 boxes?",
-   "look_for": {
-    "right": "5: 330 · 6: × (4 × 6 = 24) · 7: 400",
-    "mistake": "Writes 40 for problem 7: uses 10 cm in a meter, not 100."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Read it twice, then do one step at a time.",
-   "ask": "What does left or spare tell us to do?",
-   "look_for": {
-    "right": "Subtract.",
-    "mistake": "Adds whenever there are 2 numbers."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Find the boxes of each fruit first.",
-   "ask": "How many 25 kg boxes make 300 kg?",
-   "look_for": {
-    "right": "300 ÷ 25 = 12 · 600 ÷ 24 = 25 · 12 + 25 = 37 boxes",
-    "mistake": "Adds 300 + 600 and stops."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Find all the pencils, subtract 75, then divide by 24.",
-   "ask": "15 pencils are left over. Do they fill a box?",
-   "look_for": {
-    "right": "No. 375 ÷ 24 = 15 r 15, so 15 full boxes.",
-    "mistake": "Writes 16: counts the box that is not full."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Talk to your partner about who is right and why.",
-   "ask": "What is 40 ÷ 5?",
-   "look_for": {
-    "right": "Rashid: 40 ÷ 5 = 8 cm long · 4 m = 400 cm · 400 ÷ 8 = 50 tiles",
-    "mistake": "Sara: changes meters to cm the wrong way."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Find the bags left first.",
-   "ask": "How many bags are left?",
-   "look_for": {
-    "right": "16 − 9 = 7 bags · 7 × 12 = 84 candies",
-    "mistake": "Takes 9 candies, not 9 bags: writes 183."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Now try this one on your own.",
-   "ask": "How many are left?",
-   "look_for": {
-    "right": "5 × 8 = 40",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Now try this one on your own.",
-   "ask": "How many seats are empty?",
-   "look_for": {
-    "right": "9 × 12 = 108",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Find the cost of each fruit first.",
-   "ask": "What do 6 apples cost?",
-   "look_for": {
-    "right": "6 × 2 = 12 · 5 × 1 = 5 · 12 + 5 = QR 17",
-    "mistake": "Writing QR 3: adds the prices only."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "How many does each person get?",
-   "look_for": {
-    "right": "3 × 123 = 369",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 16,
-   "say": "15 minutes is a quarter of an hour.",
-   "ask": "How far does the car go in 1 hour?",
-   "look_for": {
-    "right": "13 × 4 = 52 miles in 1 hour · 52 × 3 = 156 miles",
-    "mistake": "Writing 39 miles: does 13 × 3."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Multiply first. Then subtract 26.",
-   "ask": "How many pencils are in 6 packs?",
-   "look_for": {
-    "right": "6, 7 or 8 packs. She has 22, 30 or 38 left.",
-    "mistake": "Forgets to subtract the 26 pencils."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "How many people share the marbles?",
-   "look_for": {
-    "right": "1: 5 × 8 = 40 · 2: 9 × 12 = 108 · 3: 6 × 2 = 12 · 4: 3 × 123 = 369 · 5: 13 × 4 = 52 miles in 1 hour · 6: 6, 7 or 8 packs. She has 22, 30 or 38 left.",
-    "mistake": "Writing 108 for 2: stops after the first step."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "Do they eat 9 candies or 9 bags?",
-   "look_for": {
-    "right": "1: 12 × 16 = 192 · 192 − 9 = 183 candies · 2: 561 − 45 = 516 · 516 ÷ 24 = 21 r 12, so 21 full boxes",
-    "mistake": "Writing 84 for 1: takes away 9 bags."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Find the total cost, then compare with QR 20.",
-   "ask": "What do 7 pens cost?",
-   "look_for": {
-    "right": "7 × 3 = 21 · 6 × 1 = 6 · 21 + 6 = QR 27. No, QR 27 is more than QR 20.",
-    "mistake": "Saying Yes: forgets the pencils."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Find what they save in 1 week first.",
-   "ask": "How much do they save each week?",
-   "look_for": {
-    "right": "3 + 4 = QR 7 a week · 7 × 13 = QR 91",
-    "mistake": "Writing QR 39: counts Rashid only."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Find what they save in 1 week first.",
-   "ask": "How many 7s are in 343?",
-   "look_for": {
-    "right": "3 + 4 = QR 7 a week · 343 ÷ 7 = 49 weeks",
-    "mistake": "Divides 343 by 3 or by 4 only."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Choose packs of 6 first. How many bottles are left?",
-   "ask": "Can you make the bottles left with packs of 9?",
-   "look_for": {
-    "right": "3 packs of 6 and 6 packs of 9 cost QR 42 · 6 packs of 6 and 4 packs of 9 cost QR 44. 9 packs of 6 and 2 packs of 9 cost QR 46.",
-    "mistake": "Counts 72 packs, not 72 bottles."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we plan the steps to solve a word problem and check we answered the question.", "ask": "What can you work out first?", "look_for": {"right": "A small fact I need for the next step.", "mistake": "Uses the numbers in the order they appear and does one step only."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "Which number has only 2 factors: 21, 23 or 27?", "look_for": {"right": "1: 56 · 2: 23 · 3: 30 · 4: 56° (90° − 34°)", "mistake": "Circling 27 because it is odd."}},
+  {"n": 3, "say": "Check each box and fix any mistake.", "ask": "How many hundredths are in 0.3?", "look_for": {"right": "1: 56 · 2: 23 · 3: 30 · 4: 56° (90° − 34°)", "mistake": "Writes 3 for box 3: mixes up tenths and hundredths."}},
+  {"n": 4, "say": "Today we plan the steps to solve a word problem, and check that we answered the question.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to work out expressions with ( ), [ ] and { }.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 5, "say": "Answer the 3 checks on your own.", "ask": "How many centimeters are in 4 m?", "look_for": {"right": "5: 330 · 6: × (4 × 6 = 24) · 7: 400", "mistake": "Choosing + for problem 6: adds 6 + 4."}},
+  {"n": 6, "say": "Check your answers and check the ones you got right.", "ask": "Which operation finds the eggs in 4 boxes?", "look_for": {"right": "5: 330 · 6: × (4 × 6 = 24) · 7: 400", "mistake": "Writes 40 for problem 7: uses 10 cm in a meter, not 100."}},
+  {"n": 7, "say": "Read it twice, then do one step at a time.", "ask": "What does left or spare tell us to do?", "look_for": {"right": "Subtract.", "mistake": "Adds whenever there are 2 numbers."}},
+  {"n": 8, "say": "Find the boxes of each fruit first.", "ask": "How many 25 kg boxes make 300 kg?", "look_for": {"right": "300 ÷ 25 = 12 · 600 ÷ 24 = 25 · 12 + 25 = 37 boxes", "mistake": "Adds 300 + 600 and stops."}},
+  {"n": 9, "say": "Find all the pencils, subtract 75, then divide by 24.", "ask": "15 pencils are left over. Do they fill a box?", "look_for": {"right": "No. 375 ÷ 24 = 15 r 15, so 15 full boxes.", "mistake": "Writes 16: counts the box that is not full."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What is 40 ÷ 5?", "look_for": {"right": "Rashid: 40 ÷ 5 = 8 cm long · 4 m = 400 cm · 400 ÷ 8 = 50 tiles", "mistake": "Sara: changes meters to cm the wrong way."}},
+  {"n": 11, "say": "Find the bags left first.", "ask": "How many bags are left?", "look_for": {"right": "16 − 9 = 7 bags · 7 × 12 = 84 candies", "mistake": "Takes 9 candies, not 9 bags: writes 183."}},
+  {"n": 12, "say": "Now try this one on your own.", "ask": "How many are left?", "look_for": {"right": "5 × 8 = 40", "mistake": "Stops at 40: does not take away 26."}},
+  {"n": 13, "say": "Now try this one on your own.", "ask": "How many seats are empty?", "look_for": {"right": "9 × 12 = 108", "mistake": "Stops at 108: does not take away 85."}},
+  {"n": 14, "say": "Find the cost of each fruit first.", "ask": "What do 6 apples cost?", "look_for": {"right": "6 × 2 = 12 · 5 × 1 = 5 · 12 + 5 = QR 17", "mistake": "Writing QR 3: adds the prices only."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "How many does each person get?", "look_for": {"right": "3 × 123 = 369", "mistake": "Shares between 8, not 9 people."}},
+  {"n": 16, "say": "15 minutes is a quarter of an hour.", "ask": "How far does the car go in 1 hour?", "look_for": {"right": "13 × 4 = 52 miles in 1 hour · 52 × 3 = 156 miles", "mistake": "Writing 39 miles: does 13 × 3."}},
+  {"n": 17, "say": "Multiply first. Then subtract 26.", "ask": "How many pencils are in 6 packs?", "look_for": {"right": "6, 7 or 8 packs. She has 22, 30 or 38 left.", "mistake": "Forgets to subtract the 26 pencils."}},
+  {"n": 18, "say": "Check your answers and fix any mistakes.", "ask": "How many people share the marbles?", "look_for": {"right": "1: 5 × 8 = 40 · 2: 9 × 12 = 108 · 3: 6 × 2 = 12 · 4: 3 × 123 = 369 · 5: 13 × 4 = 52 miles in 1 hour · 6: 6, 7 or 8 packs. She has 22, 30 or 38 left.", "mistake": "Writing 108 for 2: stops after the first step."}},
+  {"n": 19, "say": "Do the exit ticket on your own, then check how you feel.", "ask": "Do they eat 9 candies or 9 bags?", "look_for": {"right": "1: 12 × 16 = 192 · 192 − 9 = 183 candies · 2: 561 − 45 = 516 · 516 ÷ 24 = 21 r 12, so 21 full boxes", "mistake": "Writing 84 for 1: takes away 9 bags."}},
+  {"n": 20, "say": "Find the total cost, then compare with QR 20.", "ask": "What do 7 pens cost?", "look_for": {"right": "7 × 3 = 21 · 6 × 1 = 6 · 21 + 6 = QR 27. No, QR 27 is more than QR 20.", "mistake": "Saying Yes: forgets the pencils."}},
+  {"n": 21, "say": "Find what they save in 1 week first.", "ask": "How much do they save each week?", "look_for": {"right": "3 + 4 = QR 7 a week · 7 × 13 = QR 91", "mistake": "Writing QR 39: counts Rashid only."}},
+  {"n": 22, "say": "Find what they save in 1 week first.", "ask": "How many 7s are in 343?", "look_for": {"right": "3 + 4 = QR 7 a week · 343 ÷ 7 = 49 weeks", "mistake": "Divides 343 by 3 or by 4 only."}},
+  {"n": 23, "say": "Choose packs of 6 first. How many bottles are left?", "ask": "Can you make the bottles left with packs of 9?", "look_for": {"right": "3 packs of 6 and 6 packs of 9 cost QR 42 · 6 packs of 6 and 4 packs of 9 cost QR 44. 9 packs of 6 and 2 packs of 9 cost QR 46.", "mistake": "Counts 72 packs, not 72 bottles."}}
+ ]}

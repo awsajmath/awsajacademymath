@@ -1,10 +1,10 @@
 {
  "slug": "g2-make-decisions",
  "lines": {
+  "a52a59146f": "Prerequisite first: 7 − 3 = 4. Then say it as tens: 7 tens − 3 tens.",
   "e5e64a48ac": "Prerequisite first: 7 + 3 = 10. Then 8 is 3 and 5, so 10 + 5.",
   "7f3bed330b": "Smaller: half of 8 first (4 + 4). Then half of 18.",
   "8358910c3b": "Smaller: compare 40 and 49 first. Then 409 and 490: hundreds the same, look at tens.",
-  "64d90d2181": "Pattern first: count in 5s to 20 on fingers. Ask, how many 5s?",
   "0abc5fec22": "Act it out: push 2 piles of counters together. Ask, did we add or subtract?",
   "7b51cf4291": "Choice of 2: hold up + or − card. Show 2 towers and point to the gap first.",
   "a965f9e47f": "Smaller: 2 + ? = 10 first. Then 52 + ? = 60.",

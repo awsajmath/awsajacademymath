@@ -1,221 +1,28 @@
 {
  "slug": "g5-2-step-function-machines",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we use a machine with 2 steps and work backward to find the input.",
-   "ask": "What do we do first in a 2-step machine?",
-   "look_for": {
-    "right": "Do the first box, then put that number into the next box.",
-    "mistake": "Doing the second box first."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes on your own.",
-   "ask": "What is 4 + 3 × 5?",
-   "look_for": {
-    "right": "1: 56 · 2: 19 · 3: 4,944 · 4: 3.5",
-    "mistake": "4 + 3 × 5 = 35 by adding first."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Check each box and fix any mistake.",
-   "ask": "Why is 4 + 3 × 5 equal to 19?",
-   "look_for": {
-    "right": "1: 56 · 2: 19 · 3: 4,944 · 4: 3.5",
-    "mistake": "Working left to right: 7 × 5 = 35."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Look at our path: today we use a 2-step function machine.",
-   "ask": "What did we learn last lesson?",
-   "look_for": {
-    "right": "We learned to use a function machine to find the output.",
-    "mistake": "Names today’s lesson, not last lesson."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What undoes × 5?",
-   "look_for": {
-    "right": "5: 15 · 6: ÷ 5 · 7: 10 (2 + 8)",
-    "mistake": "Says − 5: undoes × with the wrong operation."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Check your answers and check the ones you got right.",
-   "ask": "Why is the input 10 when − 8 gives 2?",
-   "look_for": {
-    "right": "5: 15 · 6: ÷ 5 · 7: 10 (2 + 8)",
-    "mistake": "Doing 2 − 8 or writing 6."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Do the first box, then carry the number into the next box.",
-   "ask": "What is 4 × 3 − 2?",
-   "look_for": {
-    "right": "4 × 3 = 12, then 12 − 2 = 10.",
-    "mistake": "Doing 3 − 2 first and getting 4."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Do × 2 first, then + 1.",
-   "ask": "What is the output for 3?",
-   "look_for": {
-    "right": "6, then 7",
-    "mistake": "Adding first: 3 + 1 = 4, then 8."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Start at the output and undo the last box first.",
-   "ask": "What undoes + 1?",
-   "look_for": {
-    "right": "10, then 5. The input is 5.",
-    "mistake": "Undoing × 2 first: 11 ÷ 2 = 5.5."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Talk to your partner about who is right and why.",
-   "ask": "Are the outputs the same?",
-   "look_for": {
-    "right": "Mariam: Top: 2, then 3. Bottom: 2, then 4. No, the order changes the output.",
-    "mistake": "Ali: thinks the order does not matter."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Put each input through × 5, then + 2.",
-   "ask": "What is the output for 10?",
-   "look_for": {
-    "right": "7, 12, 17, 52",
-    "mistake": "Doing + 2 first: 12 × 5 = 60."
-   }
-  },
-  {
-   "n": 12,
-   "say": "The output is 8; undo − 3 first, then + 10.",
-   "ask": "What is 8 + 3?",
-   "look_for": {
-    "right": "11, then 1. The input is 1.",
-    "mistake": "Writes 15: does + 10 and − 3 again instead of undoing them."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Both machines only multiply.",
-   "ask": "Are both outputs 48?",
-   "look_for": {
-    "right": "Top: 8, then 48. Bottom: 4, then 48. Yes. One step: × 24.",
-    "mistake": "Adding the steps: × 10 or × 14."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Do × 5 first, then + 2.",
-   "ask": "What is 2 × 5?",
-   "look_for": {
-    "right": "10, then 12",
-    "mistake": "Adding first: 5 + 2 = 7, then 2 × 7 = 14."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "19 − 4 = 15, 15 ÷ 3 = 5",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Do one times, then the other. Together it is × 12.",
-   "ask": "If the first step is × 2, what comes next?",
-   "look_for": {
-    "right": "× 2 then × 6 · × 3 then × 4 · × 12 then × 1. Turned-around pairs count, like × 6 then × 2.",
-    "mistake": "Uses 2 numbers that add to 12, like × 5 then × 7."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "How do you undo × 3 and + 4?",
-   "look_for": {
-    "right": "1: 10, then 12 · 2: 19 − 4 = 15, 15 ÷ 3 = 5. The input is 5. · 3: × 2 then × 6 · × 3 then × 4 · × 12 then × 1. Turned-around pairs count, like × 6 then × 2.",
-    "mistake": "Undoing ÷ 3 before − 4."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is 3 × 5 + 4?",
-   "look_for": {
-    "right": "3 × 5 = 15, 15 + 4 = 19",
-    "mistake": "Doing 5 + 4 first and getting 27."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Do − 3 first, then ÷ 2.",
-   "ask": "What is 13 − 3?",
-   "look_for": {
-    "right": "10, then 5",
-    "mistake": "Dividing first: 13 ÷ 2."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "9",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Undo × 4 first, then undo − 3.",
-   "ask": "What is 40 ÷ 4?",
-   "look_for": {
-    "right": "40 ÷ 4 = 10, 10 + 3 = 13. The input is 13.",
-    "mistake": "Doing 40 + 3 first."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Talal thinks the order does not matter.",
-   "ask": "What are the two outputs?",
-   "look_for": {
-    "right": "No. 7 and 15 are different.",
-    "mistake": "Saying yes because the steps are the same."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Multiply first. Then add what is missing.",
-   "ask": "After × 5 you have 20. How many more to 22?",
-   "look_for": {
-    "right": "4 → × 5 → + 2 → 22 · 4 → × 3 → + 10 → 22 · 4 → × 4 → + 6 → 22. Also × 1 then + 18, and × 2 then + 14.",
-    "mistake": "Adds first, then multiplies."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Undo − 4 first, then undo × 5.",
-   "ask": "What is 51 + 4?",
-   "look_for": {
-    "right": "51 + 4 = 55, 55 ÷ 5 = 11. The input is 11.",
-    "mistake": "Doing 51 ÷ 5 first."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we use a machine with 2 steps and work backward to find the input.", "ask": "What do we do first in a 2-step machine?", "look_for": {"right": "Do the first box, then put that number into the next box.", "mistake": "Doing the second box first."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 4 + 3 × 5?", "look_for": {"right": "1: 56 · 2: 19 · 3: 4,944 · 4: 3.5", "mistake": "4 + 3 × 5 = 35 by adding first."}},
+  {"n": 3, "say": "Check each box and fix any mistake.", "ask": "Why is 4 + 3 × 5 equal to 19?", "look_for": {"right": "1: 56 · 2: 19 · 3: 4,944 · 4: 3.5", "mistake": "Working left to right: 7 × 5 = 35."}},
+  {"n": 4, "say": "Look at our path: today we use a 2-step function machine.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to use a function machine to find the output.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 5, "say": "Answer the 3 checks on your own.", "ask": "What undoes × 5?", "look_for": {"right": "5: 15 · 6: ÷ 5 · 7: 10 (2 + 8)", "mistake": "Says − 5: undoes × with the wrong operation."}},
+  {"n": 6, "say": "Check your answers and check the ones you got right.", "ask": "Why is the input 10 when − 8 gives 2?", "look_for": {"right": "5: 15 · 6: ÷ 5 · 7: 10 (2 + 8)", "mistake": "Doing 2 − 8 or writing 6."}},
+  {"n": 7, "say": "Do the first box, then carry the number into the next box.", "ask": "What is 4 × 3 − 2?", "look_for": {"right": "4 × 3 = 12, then 12 − 2 = 10.", "mistake": "Doing 3 − 2 first and getting 4."}},
+  {"n": 8, "say": "Do × 2 first, then + 1.", "ask": "What is the output for 3?", "look_for": {"right": "6, then 7", "mistake": "Adding first: 3 + 1 = 4, then 8."}},
+  {"n": 9, "say": "Start at the output and undo the last box first.", "ask": "What undoes + 1?", "look_for": {"right": "10, then 5. The input is 5.", "mistake": "Undoing × 2 first: 11 ÷ 2 = 5.5."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Are the outputs the same?", "look_for": {"right": "Mariam: Top: 2, then 3. Bottom: 2, then 4. No, the order changes the output.", "mistake": "Ali: thinks the order does not matter."}},
+  {"n": 11, "say": "Put each input through × 5, then + 2.", "ask": "What is the output for 10?", "look_for": {"right": "7, 12, 17, 52", "mistake": "Doing + 2 first: 12 × 5 = 60."}},
+  {"n": 12, "say": "The output is 8; undo − 3 first, then + 10.", "ask": "What is 8 + 3?", "look_for": {"right": "11, then 1. The input is 1.", "mistake": "Writes 15: does + 10 and − 3 again instead of undoing them."}},
+  {"n": 13, "say": "Both machines only multiply.", "ask": "Are both outputs 48?", "look_for": {"right": "Top: 8, then 48. Bottom: 4, then 48. Yes. One step: × 24.", "mistake": "Adding the steps: × 10 or × 14."}},
+  {"n": 14, "say": "Do × 5 first, then + 2.", "ask": "What is 2 × 5?", "look_for": {"right": "10, then 12", "mistake": "Adding first: 5 + 2 = 7, then 2 × 7 = 14."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "Which step do you undo first?", "look_for": {"right": "19 − 4 = 15, 15 ÷ 3 = 5", "mistake": "Works forward from the output, not backward."}},
+  {"n": 16, "say": "Do one times, then the other. Together it is × 12.", "ask": "If the first step is × 2, what comes next?", "look_for": {"right": "× 2 then × 6 · × 3 then × 4 · × 12 then × 1. Turned-around pairs count, like × 6 then × 2.", "mistake": "Uses 2 numbers that add to 12, like × 5 then × 7."}},
+  {"n": 17, "say": "Check your answers and fix any mistakes.", "ask": "How do you undo × 3 and + 4?", "look_for": {"right": "1: 10, then 12 · 2: 19 − 4 = 15, 15 ÷ 3 = 5. The input is 5. · 3: × 2 then × 6 · × 3 then × 4 · × 12 then × 1. Turned-around pairs count, like × 6 then × 2.", "mistake": "Undoing ÷ 3 before − 4."}},
+  {"n": 18, "say": "Do the exit ticket on your own, then check how you feel.", "ask": "What is 3 × 5 + 4?", "look_for": {"right": "3 × 5 = 15, 15 + 4 = 19", "mistake": "Doing 5 + 4 first and getting 27."}},
+  {"n": 19, "say": "Do − 3 first, then ÷ 2.", "ask": "What is 13 − 3?", "look_for": {"right": "10, then 5", "mistake": "Dividing first: 13 ÷ 2."}},
+  {"n": 20, "say": "Now try this one on your own.", "ask": "What do you do after the first step?", "look_for": {"right": "9", "mistake": "Does only the first step."}},
+  {"n": 21, "say": "Undo × 4 first, then undo − 3.", "ask": "What is 40 ÷ 4?", "look_for": {"right": "40 ÷ 4 = 10, 10 + 3 = 13. The input is 13.", "mistake": "Doing 40 + 3 first."}},
+  {"n": 22, "say": "Talal thinks the order does not matter.", "ask": "What are the two outputs?", "look_for": {"right": "No. 7 and 15 are different.", "mistake": "Saying yes because the steps are the same."}},
+  {"n": 23, "say": "Multiply first. Then add what is missing.", "ask": "After × 5 you have 20. How many more to 22?", "look_for": {"right": "4 → × 5 → + 2 → 22 · 4 → × 3 → + 10 → 22 · 4 → × 4 → + 6 → 22. Also × 1 then + 18, and × 2 then + 14.", "mistake": "Adds first, then multiplies."}},
+  {"n": 24, "say": "Undo − 4 first, then undo × 5.", "ask": "What is 51 + 4?", "look_for": {"right": "51 + 4 = 55, 55 ÷ 5 = 11. The input is 11.", "mistake": "Doing 51 ÷ 5 first."}}
+ ]}

@@ -1,10 +1,10 @@
 {
  "slug": "g2-make-decisions",
  "scripts": {
+  "a52a59146f": "Subtract *tens* like ones. / 7 − 3 = [4]. | 7 tens − 3 tens / = [4] tens / = [40].",
   "e5e64a48ac": "7 needs 3 / to *make 10*. / 8 is 3 and 5. | 7 + 3 = 10. / 10 + 5 = [15]. / 7 + 8 = [15].",
   "7f3bed330b": "*Half* means / 2 equal parts. | [9] + [9] = 18. / Half of 18 is [9].",
   "8358910c3b": "The hundreds are the same. / The *tens* decide. | 9 tens is [greater] / than 0 tens. / [490] is greater.",
-  "64d90d2181": "5 *groups* of 4. / Multiply is equal groups. | 5, 10, 15, [20]. / 5 × 4 = [20].",
   "0abc5fec22": "Altogether means / *put together*. / The ? is the whole. | I [add].",
   "7b51cf4291": "The *difference* / is the gap. / The ? is a part. | I [subtract].",
   "a965f9e47f": "52 needs [8] / to *make 60*. | 52 + [8] = 60.",

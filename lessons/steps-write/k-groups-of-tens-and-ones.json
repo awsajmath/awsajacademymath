@@ -48,19 +48,18 @@
   "answer": "The circle is on the right."
  },
  "warm-3": {
-  "goal": "We find: 3 + 2 = ?",
+  "goal": "We find: 1 more than 19.",
   "steps": [
-   "Count the red counters: 3.",
-   "Keep counting the blue: 4, 5.",
-   "So 3 + 2 = 5."
+   "Start at 19.",
+   "Count on 1: 19, 20.",
+   "So 1 more than 19 is 20."
   ],
-  "why": "3 and 2 more make 5.",
+  "why": "20 comes just after 19.",
   "say": [
-   "3 and 2 more.",
-   "I count them all.",
-   "3 + 2 = 5."
+   "1 more: 19 + 1.",
+   "1 more than 19 is 20."
   ],
-  "answer": "3 + 2 = 5."
+  "answer": "1 more than 19 is 20."
  },
  "warm-0": {
   "goal": "We find: how many balls?",

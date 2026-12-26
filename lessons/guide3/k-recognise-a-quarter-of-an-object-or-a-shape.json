@@ -1,230 +1,28 @@
-{
- "slug": "k-recognise-a-quarter-of-an-object-or-a-shape",
+{"slug": "k-recognise-a-quarter-of-an-object-or-a-shape",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we find out if a shape is in fourths.",
-   "ask": "What will we learn today?",
-   "look_for": {
-    "right": "Tell if an object or a shape is cut into fourths.",
-    "mistake": "Thinks any 4 parts are fourths."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
-   "ask": "How many counters are there?",
-   "look_for": {
-    "right": "1: 7 · 2: the circle (3rd shape) · 3: 12 · 4: 40",
-    "mistake": "Counts empty boxes."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check the warm-up boxes.",
-   "ask": "Which is smaller, 16 or 12?",
-   "look_for": {
-    "right": "1: 7 · 2: the circle (3rd shape) · 3: 12 · 4: 40",
-    "mistake": "Circles 16: picks the bigger number."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Look at our path: the star shows today’s lesson.",
-   "ask": "What did we learn last lesson?",
-   "look_for": {
-    "right": "Tell if an object or a shape is cut in half.",
-    "mistake": "Names today’s lesson, not last lesson."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's see what we already know.",
-   "ask": "How many parts are there?",
-   "look_for": {
-    "right": "5: 4 · 6: No · 7: Yes",
-    "mistake": "Says 3: counts the lines, not the parts."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Let's check our answers.",
-   "ask": "Is the circle cut in half?",
-   "look_for": {
-    "right": "5: 4 · 6: No · 7: Yes",
-    "mistake": "Says No: does not check the 2 parts match."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Let's learn 3 words: whole, equal parts and fourth.",
-   "ask": "What does “whole” mean?",
-   "look_for": {
-    "right": "Whole means all of it.",
-    "mistake": "Thinks any 4 parts are fourths."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Let's check if the orange is in fourths.",
-   "ask": "Is the orange split into fourths?",
-   "look_for": {
-    "right": "Yes. The whole is split into 4 equal parts.",
-    "mistake": "Counts only 2 parts and says halves."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Let's check Ahmed.",
-   "ask": "Is Ahmed right?",
-   "look_for": {
-    "right": "No. There are 4 parts, but they are not equal.",
-    "mistake": "Says yes because there are 4 parts."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Talk to your partner about who is right and why.",
-   "ask": "Which squares are split into fourths?",
-   "look_for": {
-    "right": "Yousef: A and C",
-    "mistake": "Lulwa: counts 2 equal parts as fourths."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Let's find the circle in fourths.",
-   "ask": "Which circle is split into fourths?",
-   "look_for": {
-    "right": "B",
-    "mistake": "Circles A: sees 4 parts but they are not equal."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Let's check if one fourth is shaded.",
-   "ask": "Is one fourth shaded?",
-   "look_for": {
-    "right": "Yes. 1 of 4 equal parts is shaded.",
-    "mistake": "Circles No: thinks a fourth means 4 parts shaded."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "A",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Now try this one on your own.",
-   "ask": "” Is Majid right?",
-   "look_for": {
-    "right": "No. There are 4 parts, but they are not equal.",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "B",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "A",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Make 4 parts. All the parts must be equal.",
-   "ask": "Are there 4 equal parts?",
-   "look_for": {
-    "right": "Both squares show fourths. 2 lines from corner to corner also work.",
-    "mistake": "Makes 4 parts, but they are not equal."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Mark your work with a colored pen.",
-   "ask": "Which problems did you get right?",
-   "look_for": {
-    "right": "1: A · 2: No. There are 4 parts, but they are not equal. · 3: B · 4: A · 5: Both squares show fourths. 2 lines from corner to corner also work.",
-    "mistake": "Circles cake B: sees 4 parts but they are not equal."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Show me what you learned today.",
-   "ask": "Which shape is split into fourths?",
-   "look_for": {
-    "right": "1: B · 2: 4",
-    "mistake": "Circles A: sees 4 parts but they are not equal."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Let's check if one fourth is shaded.",
-   "ask": "Is one fourth shaded?",
-   "look_for": {
-    "right": "Yes. 1 of 4 equal parts is shaded.",
-    "mistake": "Circles No: thinks a fourth means 4 parts shaded."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "A and B",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "4",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Let's check Wafa.",
-   "ask": "Is Wafa right?",
-   "look_for": {
-    "right": "No. The 4 small triangles are equal, so they are fourths.",
-    "mistake": "Says Yes: thinks the upside-down middle part is different."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Let's check if the triangle is in fourths.",
-   "ask": "Is the triangle cut into fourths?",
-   "look_for": {
-    "right": "False. There are 4 parts, but they are not equal.",
-    "mistake": "Circles True: sees 4 parts and does not check they are equal."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Color 1 part. Leave 3 parts white.",
-   "ask": "How many equal parts are there? How many do you color?",
-   "look_for": {
-    "right": "One fourth of each rectangle is colored. Any 1 of the 4 parts is one fourth.",
-    "mistake": "Colors more than 1 part."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we find out if a shape is in fourths.", "ask": "What will we learn today?", "look_for": {"right": "Tell if an object or a shape is cut into fourths.", "mistake": "Thinks any 4 parts are fourths."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many counters are there?", "look_for": {"right": "1: 7 · 2: the circle (3rd shape) · 3: 12 · 4: 40", "mistake": "Counts empty boxes."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is smaller, 16 or 12?", "look_for": {"right": "1: 7 · 2: the circle (3rd shape) · 3: 12 · 4: 40", "mistake": "Circles 16: picks the bigger number."}},
+  {"n": 4, "say": "Look at our path: the star shows today’s lesson.", "ask": "What did we learn last lesson?", "look_for": {"right": "Tell if an object or a shape is cut in half.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 5, "say": "Let's see what we already know.", "ask": "How many parts are there?", "look_for": {"right": "5: 4 · 6: No · 7: Yes", "mistake": "Says 3: counts the lines, not the parts."}},
+  {"n": 6, "say": "Let's check our answers.", "ask": "Is the circle cut in half?", "look_for": {"right": "5: 4 · 6: No · 7: Yes", "mistake": "Says No: does not check the 2 parts match."}},
+  {"n": 7, "say": "Let's learn 3 words: whole, equal parts and fourth.", "ask": "What does “whole” mean?", "look_for": {"right": "Whole means all of it.", "mistake": "Thinks any 4 parts are fourths."}},
+  {"n": 8, "say": "Let's check if the orange is in fourths.", "ask": "Is the orange split into fourths?", "look_for": {"right": "Yes. The whole is split into 4 equal parts.", "mistake": "Counts only 2 parts and says halves."}},
+  {"n": 9, "say": "Let's check Ahmed.", "ask": "Is Ahmed right?", "look_for": {"right": "No. There are 4 parts, but they are not equal.", "mistake": "Says yes because there are 4 parts."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Which squares are split into fourths?", "look_for": {"right": "Yousef: A and C", "mistake": "Lulwa: counts 2 equal parts as fourths."}},
+  {"n": 11, "say": "Let's find the circle in fourths.", "ask": "Which circle is split into fourths?", "look_for": {"right": "B", "mistake": "Circles A: sees 4 parts but they are not equal."}},
+  {"n": 12, "say": "Let's check if one fourth is shaded.", "ask": "Is one fourth shaded?", "look_for": {"right": "Yes. 1 of 4 equal parts is shaded.", "mistake": "Circles No: thinks a fourth means 4 parts shaded."}},
+  {"n": 13, "say": "Now try this one on your own.", "ask": "Which cake has 4 equal parts?", "look_for": {"right": "A", "mistake": "Picks a cake with parts that are not equal."}},
+  {"n": 14, "say": "Now try this one on your own.", "ask": "Are the 4 parts equal?", "look_for": {"right": "No. There are 4 parts, but they are not equal.", "mistake": "Says Yes: counts 4 parts but does not check the size."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "Which bar has 4 equal parts?", "look_for": {"right": "B", "mistake": "Picks a bar with parts that are not equal."}},
+  {"n": 16, "say": "Now try this one on your own.", "ask": "Which shape has 1 of 4 parts shaded?", "look_for": {"right": "A", "mistake": "Picks a shape with more than 1 part shaded."}},
+  {"n": 17, "say": "Make 4 parts. All the parts must be equal.", "ask": "Are there 4 equal parts?", "look_for": {"right": "Both squares show fourths. 2 lines from corner to corner also work.", "mistake": "Makes 4 parts, but they are not equal."}},
+  {"n": 18, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: A · 2: No. There are 4 parts, but they are not equal. · 3: B · 4: A · 5: Both squares show fourths. 2 lines from corner to corner also work.", "mistake": "Circles cake B: sees 4 parts but they are not equal."}},
+  {"n": 19, "say": "Show me what you learned today.", "ask": "Which shape is split into fourths?", "look_for": {"right": "1: B · 2: 4", "mistake": "Circles A: sees 4 parts but they are not equal."}},
+  {"n": 20, "say": "Let's check if one fourth is shaded.", "ask": "Is one fourth shaded?", "look_for": {"right": "Yes. 1 of 4 equal parts is shaded.", "mistake": "Circles No: thinks a fourth means 4 parts shaded."}},
+  {"n": 21, "say": "Now try this one on your own.", "ask": "Which shapes have 4 equal parts?", "look_for": {"right": "A and B", "mistake": "Picks a shape with parts that are not equal."}},
+  {"n": 22, "say": "Now try this one on your own.", "ask": "How many equal parts are there?", "look_for": {"right": "4", "mistake": "Counts only the shaded part."}},
+  {"n": 23, "say": "Let's check Wafa.", "ask": "Is Wafa right?", "look_for": {"right": "No. The 4 small triangles are equal, so they are fourths.", "mistake": "Says Yes: thinks the upside-down middle part is different."}},
+  {"n": 24, "say": "Let's check if the triangle is in fourths.", "ask": "Is the triangle cut into fourths?", "look_for": {"right": "False. There are 4 parts, but they are not equal.", "mistake": "Circles True: sees 4 parts and does not check they are equal."}},
+  {"n": 25, "say": "Color 1 part. Leave 3 parts white.", "ask": "How many equal parts are there? How many do you color?", "look_for": {"right": "One fourth of each rectangle is colored. Any 1 of the 4 parts is one fourth.", "mistake": "Colors more than 1 part."}}
+ ]}

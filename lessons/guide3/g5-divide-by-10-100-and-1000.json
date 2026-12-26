@@ -130,28 +130,28 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "64 ÷ 10 = ?",
+   "ask": "How many places do the digits move?",
    "look_for": {
     "right": "6.4",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Moves the digits left: writes 640."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many places do the digits move each time?",
    "look_for": {
     "right": "2.9, 0.614, 0.075",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Moves every number 1 place."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many places do the digits move?",
    "look_for": {
     "right": "True. False (5,400 ÷ 100 = 54). True.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Counts the zeros wrong."
    }
   },
   {
@@ -187,16 +187,16 @@
    "ask": "Which is equal to 48 ÷ 100?",
    "look_for": {
     "right": "b) 0.48",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Picks 4.8: divides by 10, not 100."
    }
   },
   {
    "n": 22,
    "say": "Now try this one on your own.",
-   "ask": "35 ÷ 100 = ?",
+   "ask": "How many places do the digits move?",
    "look_for": {
     "right": "0.35",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 3.5: divides by 10, not 100."
    }
   },
   {

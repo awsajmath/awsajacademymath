@@ -1,284 +1,34 @@
-{
- "slug": "k-1-more",
+{"slug": "k-1-more",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we will find 1 more.",
-   "ask": "What will we learn today?",
-   "look_for": {
-    "right": "I can find 1 more than a number to 10.",
-    "mistake": "Counts all from 1."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes on page 1.",
-   "ask": "How many apples?",
-   "look_for": {
-    "right": "1: 4 · 2: the square (in the middle) · 3: 8 · 4: 7",
-    "mistake": "Counts an apple twice."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check the warm-up boxes.",
-   "ask": "Which is the bigger number: 3 or 8?",
-   "look_for": {
-    "right": "1: 4 · 2: the square (in the middle) · 3: 8 · 4: 7",
-    "mistake": "Circles 3: mixes up bigger and smaller."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Today we find 1 more than a number to 10.",
-   "ask": "What did we learn last lesson?",
-   "look_for": {
-    "right": "We learned to start at any number and count on to 10.",
-    "mistake": "Names today’s lesson, not last lesson."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Let's see what we already know.",
-   "ask": "What number is missing?",
-   "look_for": {
-    "right": "5: 5 · 6: 6 · 7: 4",
-    "mistake": "Writes 6: skips a number."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Let's check our answers.",
-   "ask": "Which number comes after 3?",
-   "look_for": {
-    "right": "5: 5 · 6: 6 · 7: 4",
-    "mistake": "Circles 2: picks the number before 3, not after."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Let's learn 3 words: 1 more, next and count on.",
-   "ask": "What does “1 more” mean?",
-   "look_for": {
-    "right": "1 more means add 1: the next number.",
-    "mistake": "Counts all from 1 instead of saying the next number."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Let's add 1 more cube.",
-   "ask": "What is 1 more than 4?",
-   "look_for": {
-    "right": "1 more than 4 is 5.",
-    "mistake": "Says 4: forgets to count the new cube."
-   }
-  },
-  {
-   "n": 9,
-   "say": "We have 2 frogs, then 1 more frog jumps in.",
-   "ask": "What is 1 more than 2?",
-   "look_for": {
-    "right": "1 more than 2 is 3.",
-    "mistake": "Says 2 (not counting the new frog)."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Let's use the track.",
-   "ask": "What is 1 more than 8?",
-   "look_for": {
-    "right": "1 more than 8 is 9.",
-    "mistake": "Jumps left to 7."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Talk to your partner about who is right and why.",
-   "ask": "What is 1 more than 6?",
-   "look_for": {
-    "right": "Mariam: 7",
-    "mistake": "Rashid: forgets the new cube."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Let's draw 1 more counter.",
-   "ask": "What is 1 more than 7?",
-   "look_for": {
-    "right": "Draw 1 counter. 1 more than 7 is 8.",
-    "mistake": "Draws 2 counters."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Let's circle 1 more on the track.",
-   "ask": "Which is 1 more than 6?",
-   "look_for": {
-    "right": "Circle 7.",
-    "mistake": "Circles 6: circles the start number, not 1 more."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Let's check Luay.",
-   "ask": "Is Luay right?",
-   "look_for": {
-    "right": "False. 1 more than 5 is 6.",
-    "mistake": "Circles True: mixes up 1 more and 1 less."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Let's find the missing number.",
-   "ask": "What is the missing number?",
-   "look_for": {
-    "right": "4",
-    "mistake": "Writes 6: finds 1 more than 5, not 1 less."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "How many now?",
-   "look_for": {
-    "right": "4",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Draw your dots. Draw 1 more. Count all.",
-   "ask": "How many dots now?",
-   "look_for": {
-    "right": "1 more than 4 is 5. Any number from 0 to 9 works.",
-    "mistake": "Draws a new group, not just 1 more dot."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Mark your work with a colored pen.",
-   "ask": "Which problems did you get right?",
-   "look_for": {
-    "right": "1: 4 · 2: 1 more than 4 is 5. Any number from 0 to 9 works.",
-    "mistake": "Writes 3: does not count the new cube."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Show me what you learned today.",
-   "ask": "What is 1 more than 9?",
-   "look_for": {
-    "right": "10",
-    "mistake": "Writes 9 or draws 2."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Now try this one on your own.",
-   "ask": "How many now?",
-   "look_for": {
-    "right": "8",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Now try this one on your own.",
-   "ask": "How many now?",
-   "look_for": {
-    "right": "6",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Let's draw 1 more counter.",
-   "ask": "What is 1 more than 3?",
-   "look_for": {
-    "right": "Draw 1 counter. 4",
-    "mistake": "Draws more than 1."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Let's circle 1 more than 1.",
-   "ask": "Which is 1 more than 1?",
-   "look_for": {
-    "right": "Circle 2.",
-    "mistake": "Circles 1: circles the start number, not 1 more."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Let's count the balls.",
-   "ask": "What is 1 more than 5?",
-   "look_for": {
-    "right": "6",
-    "mistake": "Writes 5: does not count the new ball."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Let's circle 1 more than 7.",
-   "ask": "Which is 1 more than 7?",
-   "look_for": {
-    "right": "8",
-    "mistake": "Circles 6: picks 1 less than 7, not 1 more."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Let's find 1 more than 9.",
-   "ask": "What is 1 more than 9?",
-   "look_for": {
-    "right": "10",
-    "mistake": "Writes 8: jumps back on the track, not forward."
-   }
-  },
-  {
-   "n": 27,
-   "say": "Circle 2 numbers next to each other.",
-   "ask": "Which number comes next?",
-   "look_for": {
-    "right": "1 more than 6 is 7 · 1 more than 2 is 3. Any 2 numbers next to each other work.",
-    "mistake": "Writes the greater number first."
-   }
-  },
-  {
-   "n": 28,
-   "say": "Let's find the missing number.",
-   "ask": "What is the missing number?",
-   "look_for": {
-    "right": "3",
-    "mistake": "Writes 5."
-   }
-  },
-  {
-   "n": 29,
-   "say": "Let's find the missing number.",
-   "ask": "What is the missing number?",
-   "look_for": {
-    "right": "7",
-    "mistake": "Writes 9."
-   }
-  },
-  {
-   "n": 30,
-   "say": "The track goes backward.",
-   "ask": "Which number is 1 more than 8?",
-   "look_for": {
-    "right": "Color 9 (the track goes backward).",
-    "mistake": "Colors 7 (the box to the right)."
-   }
-  },
-  {
-   "n": 31,
-   "say": "Let's find 1 more than 0.",
-   "ask": "What is 1 more than 0?",
-   "look_for": {
-    "right": "1",
-    "mistake": "Writes 0."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we will find 1 more.", "ask": "What will we learn today?", "look_for": {"right": "I can find 1 more than a number to 10.", "mistake": "Counts all from 1."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many apples?", "look_for": {"right": "1: 4 · 2: the square (in the middle) · 3: 8 · 4: 7", "mistake": "Counts an apple twice."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is the bigger number: 3 or 8?", "look_for": {"right": "1: 4 · 2: the square (in the middle) · 3: 8 · 4: 7", "mistake": "Circles 3: mixes up bigger and smaller."}},
+  {"n": 4, "say": "Today we find 1 more than a number to 10.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to start at any number and count on to 10.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 5, "say": "Let's see what we already know.", "ask": "What number is missing?", "look_for": {"right": "5: 5 · 6: 6 · 7: 4", "mistake": "Writes 6: skips a number."}},
+  {"n": 6, "say": "Let's check our answers.", "ask": "Which number comes after 3?", "look_for": {"right": "5: 5 · 6: 6 · 7: 4", "mistake": "Circles 2: picks the number before 3, not after."}},
+  {"n": 7, "say": "Let's learn 3 words: 1 more, next and count on.", "ask": "What does “1 more” mean?", "look_for": {"right": "1 more means add 1: the next number.", "mistake": "Counts all from 1 instead of saying the next number."}},
+  {"n": 8, "say": "Let's add 1 more cube.", "ask": "What is 1 more than 4?", "look_for": {"right": "1 more than 4 is 5.", "mistake": "Says 4: forgets to count the new cube."}},
+  {"n": 9, "say": "We have 2 frogs, then 1 more frog jumps in.", "ask": "What is 1 more than 2?", "look_for": {"right": "1 more than 2 is 3.", "mistake": "Says 2 (not counting the new frog)."}},
+  {"n": 10, "say": "Let's use the track.", "ask": "What is 1 more than 8?", "look_for": {"right": "1 more than 8 is 9.", "mistake": "Jumps left to 7."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 1 more than 6?", "look_for": {"right": "Mariam: 7", "mistake": "Rashid: forgets the new cube."}},
+  {"n": 12, "say": "Let's draw 1 more counter.", "ask": "What is 1 more than 7?", "look_for": {"right": "Draw 1 counter. 1 more than 7 is 8.", "mistake": "Draws 2 counters."}},
+  {"n": 13, "say": "Let's circle 1 more on the track.", "ask": "Which is 1 more than 6?", "look_for": {"right": "Circle 7.", "mistake": "Circles 6: circles the start number, not 1 more."}},
+  {"n": 14, "say": "Let's check Luay.", "ask": "Is Luay right?", "look_for": {"right": "False. 1 more than 5 is 6.", "mistake": "Circles True: mixes up 1 more and 1 less."}},
+  {"n": 15, "say": "Let's find the missing number.", "ask": "What is the missing number?", "look_for": {"right": "4", "mistake": "Writes 6: finds 1 more than 5, not 1 less."}},
+  {"n": 16, "say": "Now try this one on your own.", "ask": "What number comes after 3?", "look_for": {"right": "4", "mistake": "Counts the cubes from 1 and misses the new one."}},
+  {"n": 17, "say": "Draw your dots. Draw 1 more. Count all.", "ask": "How many dots now?", "look_for": {"right": "1 more than 4 is 5. Any number from 0 to 9 works.", "mistake": "Draws a new group, not just 1 more dot."}},
+  {"n": 18, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 4 · 2: 1 more than 4 is 5. Any number from 0 to 9 works.", "mistake": "Writes 3: does not count the new cube."}},
+  {"n": 19, "say": "Show me what you learned today.", "ask": "What is 1 more than 9?", "look_for": {"right": "10", "mistake": "Writes 9 or draws 2."}},
+  {"n": 20, "say": "Now try this one on your own.", "ask": "What number comes after 7?", "look_for": {"right": "8", "mistake": "Counts the cubes from 1 and misses the new one."}},
+  {"n": 21, "say": "Now try this one on your own.", "ask": "What number comes after 5?", "look_for": {"right": "6", "mistake": "Counts the cubes from 1 and misses the new one."}},
+  {"n": 22, "say": "Let's draw 1 more counter.", "ask": "What is 1 more than 3?", "look_for": {"right": "Draw 1 counter. 4", "mistake": "Draws more than 1."}},
+  {"n": 23, "say": "Let's circle 1 more than 1.", "ask": "Which is 1 more than 1?", "look_for": {"right": "Circle 2.", "mistake": "Circles 1: circles the start number, not 1 more."}},
+  {"n": 24, "say": "Let's count the balls.", "ask": "What is 1 more than 5?", "look_for": {"right": "6", "mistake": "Writes 5: does not count the new ball."}},
+  {"n": 25, "say": "Let's circle 1 more than 7.", "ask": "Which is 1 more than 7?", "look_for": {"right": "8", "mistake": "Circles 6: picks 1 less than 7, not 1 more."}},
+  {"n": 26, "say": "Let's find 1 more than 9.", "ask": "What is 1 more than 9?", "look_for": {"right": "10", "mistake": "Writes 8: jumps back on the track, not forward."}},
+  {"n": 27, "say": "Circle 2 numbers next to each other.", "ask": "Which number comes next?", "look_for": {"right": "1 more than 6 is 7 · 1 more than 2 is 3. Any 2 numbers next to each other work.", "mistake": "Writes the greater number first."}},
+  {"n": 28, "say": "Let's find the missing number.", "ask": "What is the missing number?", "look_for": {"right": "3", "mistake": "Writes 5."}},
+  {"n": 29, "say": "Let's find the missing number.", "ask": "What is the missing number?", "look_for": {"right": "7", "mistake": "Writes 9."}},
+  {"n": 30, "say": "The track goes backward.", "ask": "Which number is 1 more than 8?", "look_for": {"right": "Color 9 (the track goes backward).", "mistake": "Colors 7 (the box to the right)."}},
+  {"n": 31, "say": "Let's find 1 more than 0.", "ask": "What is 1 more than 0?", "look_for": {"right": "1", "mistake": "Writes 0."}}
+ ]}

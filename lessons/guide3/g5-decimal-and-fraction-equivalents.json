@@ -130,37 +130,37 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many hundredths are shaded?",
    "look_for": {
     "right": "23/100 = 0.23",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 2.3: reads 23 as tenths."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Is it tenths or hundredths?",
    "look_for": {
     "right": "0.3",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes the numerator in the wrong place."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do you multiply by to make 100?",
    "look_for": {
     "right": "60/100 = 0.6",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Changes the denominator but not the numerator."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "8 × what makes 1,000?",
    "look_for": {
     "right": "× 125: 375/1000 = 0.375",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Changes the denominator but not the numerator."
    }
   },
   {

@@ -130,28 +130,28 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is the area of the whole rectangle?",
    "look_for": {
     "right": "8",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 8: forgets to halve."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is the area of the whole rectangle?",
    "look_for": {
     "right": "9 × 6 ÷ 2 = 27 square cm",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 54: forgets to halve."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How does the area change when the base grows by 1?",
    "look_for": {
     "right": "3, 6 and 9 square cm",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Forgets to halve: writes 6, 12 and 18."
    }
   },
   {
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Work on your own now.",
-   "ask": "What is the answer?",
+   "ask": "What is the area of the whole rectangle?",
    "look_for": {
     "right": "1: 10 × 6 ÷ 2 = 30 square cm · 2: 5 × 4 ÷ 2 = 10 square cm",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Forgets to halve the rectangle."
    }
   },
   {

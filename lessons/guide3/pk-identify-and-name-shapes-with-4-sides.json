@@ -121,10 +121,10 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which shape has 4 sides the same length?",
    "look_for": {
     "right": "the square (in the middle)",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Mixes up the shape names."
    }
   },
   {
@@ -139,10 +139,10 @@
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which shape has 4 sides?",
    "look_for": {
     "right": "the tall rectangle (on the right)",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Mixes up the shape names."
    }
   },
   {

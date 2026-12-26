@@ -15,17 +15,17 @@
    "say": "Do the 4 warm-up boxes on your own.",
    "ask": "What is 90 − 36?",
    "look_for": {
-    "right": "1: 54 · 2: 2/5 · 3: 9:15 · 4: 306",
+    "right": "1: 54 · 2: 28 · 3: 9:15 · 4: 306",
     "mistake": "Writes 66 for 90 − 36: takes 0 from 6."
    }
   },
   {
    "n": 3,
    "say": "Let's check the warm-up answers.",
-   "ask": "How many equal parts are there in all?",
+   "ask": "What is 7 × 4?",
    "look_for": {
-    "right": "1: 54 · 2: 2/5 · 3: 9:15 · 4: 306",
-    "mistake": "Circles 2 thirds for box 2: puts shaded over not shaded."
+    "right": "1: 54 · 2: 28 · 3: 9:15 · 4: 306",
+    "mistake": "Writes 11 for 7 × 4: adds instead of multiplies."
    }
   },
   {

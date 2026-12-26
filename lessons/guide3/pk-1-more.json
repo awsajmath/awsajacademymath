@@ -1,212 +1,26 @@
-{
- "slug": "pk-1-more",
+{"slug": "pk-1-more",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we find 1 more.",
-   "ask": "What number comes after 3?",
-   "look_for": {
-    "right": "4 comes after 3, so 1 more than 3 is 4.",
-    "mistake": "Says 2: goes back, not on."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 boxes on your page.",
-   "ask": "How many dots are there?",
-   "look_for": {
-    "right": "1: 3 · 2: the triangle · 3: the second picture · 4: the brick",
-    "mistake": "Counts a dot twice and says 4."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Let's check the 4 boxes.",
-   "ask": "Which one is heavier?",
-   "look_for": {
-    "right": "1: 3 · 2: the triangle · 3: the second picture · 4: the brick",
-    "mistake": "Circles the side that is up."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Look at our path: today we find 1 more.",
-   "ask": "What did we learn last lesson?",
-   "look_for": {
-    "right": "We learned to show 1, 2 and 3 in different ways.",
-    "mistake": "Names today’s lesson, not last lesson."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Show me what you know.",
-   "ask": "How many strawberries?",
-   "look_for": {
-    "right": "5: 4 · 6: 4",
-    "mistake": "Touches one strawberry twice and says 5."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Let's check our answers.",
-   "ask": "What comes after 1, 2, 3?",
-   "look_for": {
-    "right": "5: 4 · 6: 4",
-    "mistake": "Says 5: skips 4."
-   }
-  },
-  {
-   "n": 7,
-   "say": "1 more is the next number.",
-   "ask": "What does 1 more mean?",
-   "look_for": {
-    "right": "Add one; the next number when we count.",
-    "mistake": "Thinks 1 more means the number before."
-   }
-  },
-  {
-   "n": 8,
-   "say": "3 strawberries, and 1 more.",
-   "ask": "How many strawberries now?",
-   "look_for": {
-    "right": "4. 1 more than 3 is 4.",
-    "mistake": "Counts all again from 1 and loses track."
-   }
-  },
-  {
-   "n": 9,
-   "say": "1 counter, and 1 more.",
-   "ask": "How many counters now?",
-   "look_for": {
-    "right": "2. 1 more than 1 is 2.",
-    "mistake": "Says 1 again: does not count the new one."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Talk to your partner about who is right and why.",
-   "ask": "How many ducks now?",
-   "look_for": {
-    "right": "Nasser: 4. 1 more than 3 is 4.",
-    "mistake": "Dana: does not count the new duck."
-   }
-  },
-  {
-   "n": 11,
-   "say": "2 apples, and 1 more.",
-   "ask": "How many apples now?",
-   "look_for": {
-    "right": "3. 1 more than 2 is 3.",
-    "mistake": "Says 4: adds 2 more, not 1."
-   }
-  },
-  {
-   "n": 12,
-   "say": "4 balls, and 1 more.",
-   "ask": "How many balls now?",
-   "look_for": {
-    "right": "5. The five frame is full.",
-    "mistake": "Says 4: does not count the new ball."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Each tower is 1 more.",
-   "ask": "Which tower is missing?",
-   "look_for": {
-    "right": "The tower of 3 (1 more than 2).",
-    "mistake": "Builds 4 cubes: skips the tower of 3."
-   }
-  },
-  {
-   "n": 14,
-   "say": "The caterpillar eats 1 more each day.",
-   "ask": "How many on day 4?",
-   "look_for": {
-    "right": "4 strawberries on day 4.",
-    "mistake": "Says 3: gives the day before."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "How many now?",
-   "look_for": {
-    "right": "4",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "How many now?",
-   "look_for": {
-    "right": "3",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Color some red. Then 1 more in blue.",
-   "ask": "How many red? How many now?",
-   "look_for": {
-    "right": "1 more than 3 is 4. 1, 2, 3 or 4 red squares all work.",
-    "mistake": "Colors more than 1 square blue."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Let's check our answers.",
-   "ask": "How many balls now?",
-   "look_for": {
-    "right": "1: 4 · 2: 3 · 3: 1 more than 3 is 4. 1, 2, 3 or 4 red squares all work.",
-    "mistake": "Circles 2: does not count the new ball."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Put 1 more counter in the five frame.",
-   "ask": "How many counters now?",
-   "look_for": {
-    "right": "4. 1 more than 3 is 4.",
-    "mistake": "Points to 3: does not count the new counter."
-   }
-  },
-  {
-   "n": 20,
-   "say": "1 car, and 1 more.",
-   "ask": "How many cars now?",
-   "look_for": {
-    "right": "2 cars.",
-    "mistake": "Circles 1: does not count the new car."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Draw 1 more date on the dish.",
-   "ask": "How many dates now?",
-   "look_for": {
-    "right": "1 date drawn; now there are 4 dates.",
-    "mistake": "Draws 2 or more dates."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Here are 3 ducks.",
-   "ask": "Which group has 1 more?",
-   "look_for": {
-    "right": "The group of 4 ducks (on the left).",
-    "mistake": "Circles the 5 ducks because it is more."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Pick 1, 2, 3 or 4 dates for Sara first.",
-   "ask": "Does Omar have the same and 1 more?",
-   "look_for": {
-    "right": "Match the dates. Omar has just 1 left over.",
-    "mistake": "Draws just 1 date for Omar."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we find 1 more.", "ask": "What number comes after 3?", "look_for": {"right": "4 comes after 3, so 1 more than 3 is 4.", "mistake": "Says 2: goes back, not on."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many dots are there?", "look_for": {"right": "1: 3 · 2: the triangle · 3: the second picture · 4: the brick", "mistake": "Counts a dot twice and says 4."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which one is heavier?", "look_for": {"right": "1: 3 · 2: the triangle · 3: the second picture · 4: the brick", "mistake": "Circles the side that is up."}},
+  {"n": 4, "say": "Look at our path: today we find 1 more.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to show 1, 2 and 3 in different ways.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 5, "say": "Show me what you know.", "ask": "How many strawberries?", "look_for": {"right": "5: 4 · 6: 4", "mistake": "Touches one strawberry twice and says 5."}},
+  {"n": 6, "say": "Let's check our answers.", "ask": "What comes after 1, 2, 3?", "look_for": {"right": "5: 4 · 6: 4", "mistake": "Says 5: skips 4."}},
+  {"n": 7, "say": "1 more is the next number.", "ask": "What does 1 more mean?", "look_for": {"right": "Add one; the next number when we count.", "mistake": "Thinks 1 more means the number before."}},
+  {"n": 8, "say": "3 strawberries, and 1 more.", "ask": "How many strawberries now?", "look_for": {"right": "4. 1 more than 3 is 4.", "mistake": "Counts all again from 1 and loses track."}},
+  {"n": 9, "say": "1 counter, and 1 more.", "ask": "How many counters now?", "look_for": {"right": "2. 1 more than 1 is 2.", "mistake": "Says 1 again: does not count the new one."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "How many ducks now?", "look_for": {"right": "Nasser: 4. 1 more than 3 is 4.", "mistake": "Dana: does not count the new duck."}},
+  {"n": 11, "say": "2 apples, and 1 more.", "ask": "How many apples now?", "look_for": {"right": "3. 1 more than 2 is 3.", "mistake": "Says 4: adds 2 more, not 1."}},
+  {"n": 12, "say": "4 balls, and 1 more.", "ask": "How many balls now?", "look_for": {"right": "5. The five frame is full.", "mistake": "Says 4: does not count the new ball."}},
+  {"n": 13, "say": "Each tower is 1 more.", "ask": "Which tower is missing?", "look_for": {"right": "The tower of 3 (1 more than 2).", "mistake": "Builds 4 cubes: skips the tower of 3."}},
+  {"n": 14, "say": "The caterpillar eats 1 more each day.", "ask": "How many on day 4?", "look_for": {"right": "4 strawberries on day 4.", "mistake": "Says 3: gives the day before."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "What number comes after 3?", "look_for": {"right": "4", "mistake": "Counts only the 3 fish."}},
+  {"n": 16, "say": "Now try this one on your own.", "ask": "What number comes after 2?", "look_for": {"right": "3", "mistake": "Counts only the 2 balls."}},
+  {"n": 17, "say": "Color some red. Then 1 more in blue.", "ask": "How many red? How many now?", "look_for": {"right": "1 more than 3 is 4. 1, 2, 3 or 4 red squares all work.", "mistake": "Colors more than 1 square blue."}},
+  {"n": 18, "say": "Let's check our answers.", "ask": "How many balls now?", "look_for": {"right": "1: 4 · 2: 3 · 3: 1 more than 3 is 4. 1, 2, 3 or 4 red squares all work.", "mistake": "Circles 2: does not count the new ball."}},
+  {"n": 19, "say": "Put 1 more counter in the five frame.", "ask": "How many counters now?", "look_for": {"right": "4. 1 more than 3 is 4.", "mistake": "Points to 3: does not count the new counter."}},
+  {"n": 20, "say": "1 car, and 1 more.", "ask": "How many cars now?", "look_for": {"right": "2 cars.", "mistake": "Circles 1: does not count the new car."}},
+  {"n": 21, "say": "Draw 1 more date on the dish.", "ask": "How many dates now?", "look_for": {"right": "1 date drawn; now there are 4 dates.", "mistake": "Draws 2 or more dates."}},
+  {"n": 22, "say": "Here are 3 ducks.", "ask": "Which group has 1 more?", "look_for": {"right": "The group of 4 ducks (on the left).", "mistake": "Circles the 5 ducks because it is more."}},
+  {"n": 23, "say": "Pick 1, 2, 3 or 4 dates for Sara first.", "ask": "Does Omar have the same and 1 more?", "look_for": {"right": "Match the dates. Omar has just 1 left over.", "mistake": "Draws just 1 date for Omar."}}
+ ]}

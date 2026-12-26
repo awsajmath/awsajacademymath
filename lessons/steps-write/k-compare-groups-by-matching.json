@@ -1,18 +1,30 @@
 {
  "warm-1": {
-  "goal": "We find: 4 + 3 = ?",
+  "goal": "We find: 1 more than 4.",
   "steps": [
-   "Count the red counters: 4.",
-   "Keep counting the blue: 5, 6, 7.",
-   "So 4 + 3 = 7."
+   "Find 4 on the track.",
+   "1 more is the next number.",
+   "So 1 more than 4 is 5."
   ],
-  "why": "4 and 3 more make 7.",
+  "why": "5 comes just after 4.",
   "say": [
-   "4 and 3 more.",
-   "I count them all.",
-   "4 + 3 = 7."
+   "1 more is the next number.",
+   "1 more than 4 is 5."
   ],
-  "answer": "4 + 3 = 7."
+  "answer": "1 more than 4 is 5.",
+  "pic": {
+   "fp": "qabc4g",
+   "see": [
+    ["Point to 4 on the track.", {"k": "own", "marks": [["ring", 154, 6, 70, 64]]}],
+    ["1 more means add 1. Put 1 more with the 4.", {"k": "gk", "p": [["cu", [[4, "r"], [1, "b"]], {"per": 11}], ["t", "4 and 1 more"]]}],
+    ["So step to the next box. Write the number.", {"k": "own", "marks": [["arrow", 206, 38, 250, 38, "r"], ["ring", 228, 6, 70, 64]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 154, 6, 70, 64]]},
+    {"k": "gk", "p": [["cu", [[4, "r"], [1, "b"]], {"per": 11}], ["t", "4 and 1 more"]]},
+    {"k": "own", "marks": [["arrow", 206, 38, 238, 38, "r"], ["ring", 228, 6, 70, 64], ["t", 263, 40, "5", "b", 58]]}
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: how many dots?",

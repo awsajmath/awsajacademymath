@@ -1,266 +1,33 @@
 {
  "slug": "g5-solve-1-step-equations",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we solve an equation by doing the inverse to both sides.",
-   "ask": "What undoes + 3?",
-   "look_for": {
-    "right": "− 3, so x + 3 = 8 gives x = 5.",
-    "mistake": "Does the same operation again and adds 3."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes on your own.",
-   "ask": "If 3 pens cost QR 6, what do 9 pens cost?",
-   "look_for": {
-    "right": "1: 7 · 2: 24 · 3: QR 18 · 4: 2,247",
-    "mistake": "Writes 10 for 2: adds 6 + 4 instead of multiplying."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Check each box and fix any mistake.",
-   "ask": "What is 5,031 − 2,784?",
-   "look_for": {
-    "right": "1: 7 · 2: 24 · 3: QR 18 · 4: 2,247",
-    "mistake": "Writing 3,753: takes the smaller digit from the bigger."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Look at our path: today we solve an equation.",
-   "ask": "What did we learn last lesson?",
-   "look_for": {
-    "right": "We learned to write an equation from a picture, a bar model or words.",
-    "mistake": "Names today’s lesson, not last lesson."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What number plus 5 makes 12?",
-   "look_for": {
-    "right": "5: b) ÷ 3 · 6: 7 · 7: 3a",
-    "mistake": "Writing 17 for problem 6: adds 5."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Check your answers and check the ones you got right.",
-   "ask": "What undoes × 3?",
-   "look_for": {
-    "right": "5: b) ÷ 3 · 6: 7 · 7: 3a",
-    "mistake": "Choosing − 3 for problem 5."
-   }
-  },
-  {
-   "n": 7,
-   "say": "An equation is balanced, so do the same to both sides.",
-   "ask": "What do we take from both sides to solve x + 3 = 8?",
-   "look_for": {
-    "right": "Take 3 from both sides, so x = 5.",
-    "mistake": "Adds 3 to both sides and gets x = 11."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Take 3 from both sides.",
-   "ask": "What is 8 − 3?",
-   "look_for": {
-    "right": "5",
-    "mistake": "Writing 11: adds 3 instead."
-   }
-  },
-  {
-   "n": 9,
-   "say": "3c means 3 × c, so divide both sides by 3.",
-   "ask": "What is 9 ÷ 3?",
-   "look_for": {
-    "right": "3",
-    "mistake": "Writing 6: takes away 3."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Undo ÷ 4 with × 4.",
-   "ask": "What is 5 × 4?",
-   "look_for": {
-    "right": "20",
-    "mistake": "Writing 1: divides 5 by 4."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Talk to your partner about who is right and why.",
-   "ask": "What is 13 − 6?",
-   "look_for": {
-    "right": "Sara: 7",
-    "mistake": "Nasser: adds 6 and does not take it away."
-   }
-  },
-  {
-   "n": 12,
-   "say": "4a means 4 × a.",
-   "ask": "What is 20 ÷ 4?",
-   "look_for": {
-    "right": "5",
-    "mistake": "Writing 16: takes away 4."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Let's check Talal's answer by putting 8 back in for x.",
-   "ask": "What is the inverse of + 3?",
-   "look_for": {
-    "right": "False. The inverse of + 3 is − 3: x = 2.",
-    "mistake": "Circles True: adds 3 to 5 instead of taking 3 away."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Work back from the output.",
-   "ask": "What is 20 − 9?",
-   "look_for": {
-    "right": "11",
-    "mistake": "Writing 29: adds 9."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "8",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "7",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "14",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "7",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "18",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "27",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
-   "look_for": {
-    "right": "False. The inverse of − 8 is + 8: x = 28.",
-    "mistake": "Guesses without looking at the picture."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Start with 6. Do the same operation.",
-   "ask": "What is 6 + 5?",
-   "look_for": {
-    "right": "X + 5 = 11 · x − 2 = 4 · 3x = 18. Check: put 6 in place of x.",
-    "mistake": "Writes 6 after the equals sign."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is the inverse of − 8?",
-   "look_for": {
-    "right": "1: 8 · 2: 7 · 3: 14 · 4: 7 (circle d, divide by 6) · 5: 18 · 6: 27 · 7: False. The inverse of − 8 is + 8: x = 28. · 8: X + 5 = 11 · x − 2 = 4 · 3x = 18. Check: put 6 in place of x.",
-    "mistake": "Writing 6 for 5: does 12 − 6."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is the inverse of × 3?",
-   "look_for": {
-    "right": "1: 6 · 2: 7",
-    "mistake": "Writing 18 for 2: takes away 3."
-   }
-  },
-  {
-   "n": 25,
-   "say": "x and 4 make 13.",
-   "ask": "What is the inverse of + 4?",
-   "look_for": {
-    "right": "x = 9",
-    "mistake": "Writes 17: adds 4."
-   }
-  },
-  {
-   "n": 26,
-   "say": "4d means 4 times d.",
-   "ask": "What is the inverse of × 4?",
-   "look_for": {
-    "right": "d = 6",
-    "mistake": "Writes 20: subtracts 4."
-   }
-  },
-  {
-   "n": 27,
-   "say": "The letter is on the other side.",
-   "ask": "5 times what makes 30?",
-   "look_for": {
-    "right": "r = 6",
-    "mistake": "Writes 25: subtracts 5."
-   }
-  },
-  {
-   "n": 28,
-   "say": "h is shared into 6 parts of 4.",
-   "ask": "What is the inverse of ÷ 6?",
-   "look_for": {
-    "right": "h = 24",
-    "mistake": "Writes 10: adds 6 and 4."
-   }
-  },
-  {
-   "n": 29,
-   "say": "4x means 4 × x.",
-   "ask": "What numbers can x be?",
-   "look_for": {
-    "right": "24, 28, 32 and 36. x is 6, 7, 8, 9.",
-    "mistake": "Writes 6, 7, 8 and 9. These are x, not 4x."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we solve an equation by doing the inverse to both sides.", "ask": "What undoes + 3?", "look_for": {"right": "− 3, so x + 3 = 8 gives x = 5.", "mistake": "Does the same operation again and adds 3."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "If 3 pens cost QR 6, what do 9 pens cost?", "look_for": {"right": "1: 7 · 2: 24 · 3: QR 18 · 4: 2,247", "mistake": "Writes 10 for 2: adds 6 + 4 instead of multiplying."}},
+  {"n": 3, "say": "Check each box and fix any mistake.", "ask": "What is 5,031 − 2,784?", "look_for": {"right": "1: 7 · 2: 24 · 3: QR 18 · 4: 2,247", "mistake": "Writing 3,753: takes the smaller digit from the bigger."}},
+  {"n": 4, "say": "Look at our path: today we solve an equation.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to write an equation from a picture, a bar model or words.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 5, "say": "Answer the 3 checks on your own.", "ask": "What number plus 5 makes 12?", "look_for": {"right": "5: b) ÷ 3 · 6: 7 · 7: 3a", "mistake": "Writing 17 for problem 6: adds 5."}},
+  {"n": 6, "say": "Check your answers and check the ones you got right.", "ask": "What undoes × 3?", "look_for": {"right": "5: b) ÷ 3 · 6: 7 · 7: 3a", "mistake": "Choosing − 3 for problem 5."}},
+  {"n": 7, "say": "An equation is balanced, so do the same to both sides.", "ask": "What do we take from both sides to solve x + 3 = 8?", "look_for": {"right": "Take 3 from both sides, so x = 5.", "mistake": "Adds 3 to both sides and gets x = 11."}},
+  {"n": 8, "say": "Take 3 from both sides.", "ask": "What is 8 − 3?", "look_for": {"right": "5", "mistake": "Writing 11: adds 3 instead."}},
+  {"n": 9, "say": "3c means 3 × c, so divide both sides by 3.", "ask": "What is 9 ÷ 3?", "look_for": {"right": "3", "mistake": "Writing 6: takes away 3."}},
+  {"n": 10, "say": "Undo ÷ 4 with × 4.", "ask": "What is 5 × 4?", "look_for": {"right": "20", "mistake": "Writing 1: divides 5 by 4."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 13 − 6?", "look_for": {"right": "Sara: 7", "mistake": "Nasser: adds 6 and does not take it away."}},
+  {"n": 12, "say": "4a means 4 × a.", "ask": "What is 20 ÷ 4?", "look_for": {"right": "5", "mistake": "Writing 16: takes away 4."}},
+  {"n": 13, "say": "Let's check Talal's answer by putting 8 back in for x.", "ask": "What is the inverse of + 3?", "look_for": {"right": "False. The inverse of + 3 is − 3: x = 2.", "mistake": "Circles True: adds 3 to 5 instead of taking 3 away."}},
+  {"n": 14, "say": "Work back from the output.", "ask": "What is 20 − 9?", "look_for": {"right": "11", "mistake": "Writing 29: adds 9."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "What is the inverse of + 7?", "look_for": {"right": "8", "mistake": "Adds 7: writes 22."}},
+  {"n": 16, "say": "Now try this one on your own.", "ask": "What does 5b mean?", "look_for": {"right": "7", "mistake": "Subtracts 5: writes 30."}},
+  {"n": 17, "say": "Now try this one on your own.", "ask": "What is the inverse of − 4?", "look_for": {"right": "14", "mistake": "Subtracts 4: writes 6."}},
+  {"n": 18, "say": "Now try this one on your own.", "ask": "What does 6n mean?", "look_for": {"right": "7", "mistake": "Circles − 6."}},
+  {"n": 19, "say": "Now try this one on your own.", "ask": "What is the inverse of − 6?", "look_for": {"right": "18", "mistake": "Subtracts 6: writes 6."}},
+  {"n": 20, "say": "Now try this one on your own.", "ask": "What is the inverse of ÷ 3?", "look_for": {"right": "27", "mistake": "Divides again: writes 3."}},
+  {"n": 21, "say": "Now try this one on your own.", "ask": "What is the inverse of − 8?", "look_for": {"right": "False. The inverse of − 8 is + 8: x = 28.", "mistake": "Circles True: subtracts 8, not adds."}},
+  {"n": 22, "say": "Start with 6. Do the same operation.", "ask": "What is 6 + 5?", "look_for": {"right": "X + 5 = 11 · x − 2 = 4 · 3x = 18. Check: put 6 in place of x.", "mistake": "Writes 6 after the equals sign."}},
+  {"n": 23, "say": "Check your answers and fix any mistakes.", "ask": "What is the inverse of − 8?", "look_for": {"right": "1: 8 · 2: 7 · 3: 14 · 4: 7 (circle d, divide by 6) · 5: 18 · 6: 27 · 7: False. The inverse of − 8 is + 8: x = 28. · 8: X + 5 = 11 · x − 2 = 4 · 3x = 18. Check: put 6 in place of x.", "mistake": "Writing 6 for 5: does 12 − 6."}},
+  {"n": 24, "say": "Do the exit ticket on your own, then check how you feel.", "ask": "What is the inverse of × 3?", "look_for": {"right": "1: 6 · 2: 7", "mistake": "Writing 18 for 2: takes away 3."}},
+  {"n": 25, "say": "x and 4 make 13.", "ask": "What is the inverse of + 4?", "look_for": {"right": "x = 9", "mistake": "Writes 17: adds 4."}},
+  {"n": 26, "say": "4d means 4 times d.", "ask": "What is the inverse of × 4?", "look_for": {"right": "d = 6", "mistake": "Writes 20: subtracts 4."}},
+  {"n": 27, "say": "The letter is on the other side.", "ask": "5 times what makes 30?", "look_for": {"right": "r = 6", "mistake": "Writes 25: subtracts 5."}},
+  {"n": 28, "say": "h is shared into 6 parts of 4.", "ask": "What is the inverse of ÷ 6?", "look_for": {"right": "h = 24", "mistake": "Writes 10: adds 6 and 4."}},
+  {"n": 29, "say": "4x means 4 × x.", "ask": "What numbers can x be?", "look_for": {"right": "24, 28, 32 and 36. x is 6, 7, 8, 9.", "mistake": "Writes 6, 7, 8 and 9. These are x, not 4x."}}
+ ]}

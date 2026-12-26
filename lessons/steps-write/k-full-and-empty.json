@@ -1,18 +1,18 @@
 {
  "warm-0": {
-  "goal": "We find: 4 + 1 = ?",
+  "goal": "We find: how many stars?",
   "steps": [
-   "Count the red counters: 4.",
-   "Keep counting the blue: 5.",
-   "So 4 + 1 = 5."
+   "Touch each star once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "So there are 7 stars."
   ],
-  "why": "4 and 1 more make 5.",
+  "why": "One touch, one number. The last number we said was 7.",
   "say": [
-   "4 and 1 more.",
-   "I count them all.",
-   "4 + 1 = 5."
+   "Touch each star once.",
+   "Say 1 number for each.",
+   "There are 7 stars."
   ],
-  "answer": "4 + 1 = 5."
+  "answer": "There are 7 stars."
  },
  "warm-3": {
   "goal": "We decide: which is heavier?",

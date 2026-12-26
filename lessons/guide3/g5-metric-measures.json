@@ -121,46 +121,46 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do you use to measure how long?",
    "look_for": {
     "right": "cm, km, mm, m",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles kg or L."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Is it longer or shorter than your hand?",
    "look_for": {
     "right": "b) cm",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles m: a pencil is much shorter than 1 m."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Does it hold more or less than a bottle?",
    "look_for": {
     "right": "L",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles mL: a drop is about that size."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Is it more or less than 1 kg?",
    "look_for": {
     "right": "a) 150 g",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles 150 kg: does not read the unit."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "” Is Eman right?",
+   "ask": "How far is 100 km?",
    "look_for": {
     "right": "No. 100 km is a long drive. A field is about 100 m long.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Says Yes: does not picture how long 1 km is."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "What unit is best?",
    "look_for": {
     "right": "mL",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Picks L: thinks of a big container."
    }
   },
   {
@@ -229,10 +229,10 @@
   {
    "n": 26,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How far is 1 km?",
    "look_for": {
     "right": "m (about 100 m). A km is 1,000 m: too long.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles km: thinks a big thing needs the biggest unit."
    }
   }
  ]
