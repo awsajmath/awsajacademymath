@@ -257,7 +257,7 @@
     const f = document.createElement('iframe'); f.title = 'Show me'; f.setAttribute('allow', 'fullscreen');
     const c = document.createElement('div'); c.className = 'rt-one'; M.append(f, c);
     function go() {
-      const t = T[k]; f.hidden = !!t.f; c.hidden = !t.f; B('a').hidden = !t.f; B('p').disabled = !k; B('n').disabled = k === T.length - 1;
+      const t = T[k]; plays(!t.f); f.hidden = !!t.f; c.hidden = !t.f; B('a').hidden = !t.f; B('p').disabled = !k; B('n').disabled = k === T.length - 1;
       B('a').textContent = key ? 'Hide answer' : 'Show answer';
       bd.querySelector('span').textContent = `Question ${t.q.n}: ` + (t.f ? `new problem ${t.i + 1} of ${t.q.new.length}` : 'Show me') + ` · ${k + 1} of ${T.length}`;
       if (!t.f) { if (inn !== t.q.n) { inn = t.q.n; f.src = board(t.q.n); } return; }
@@ -268,7 +268,9 @@
       if (a === 'x') { closeBoard(); if (from && from.focus) from.focus(); } else if (a === 'a') { key = !key; go(); } else { k = Math.max(0, Math.min(T.length - 1, k + (a === 'n' ? 1 : -1))); key = false; go(); } });
     bd.go = go; document.body.appendChild(bd); go(); B('n').focus();
   }
-  function closeBoard() { if (bd) bd.remove(); bd = null; }
+  function closeBoard() { if (bd) bd.remove(); bd = null; plays(false); }
+  // Show me fills the view (lessons/tests/view.js): its own Help and Feedback are used, the viewer's would cover its Show answer
+  function plays(on) { try { if (parent !== window && parent.document.querySelector('.av-bar')) parent.document.body.classList.toggle('av-play', on); } catch (e) { } }
   addEventListener('keydown', e => { if (!bd) return; const k = { ArrowRight: 'n', PageDown: 'n', ArrowLeft: 'p', PageUp: 'p', Escape: 'x' }[e.key]; if (k) { e.preventDefault(); e.stopPropagation(); bd.querySelector(`[data-b=${k}]`).click(); } });
   addEventListener('resize', () => bd && bd.go());
   addEventListener('resize', () => fit(el));

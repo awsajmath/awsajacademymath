@@ -56,6 +56,7 @@
   .av-nm small{font:600 12px/1.2 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#F6C96A}
   .av-nm b{font-weight:800;font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .av-sw{display:inline-flex;border:2px solid #fff;border-radius:8px;overflow:hidden;flex:0 0 auto}
+  .av-play #awHelpBtn,.av-play #sfbBtn{display:none!important}
   .av-sw[hidden],.av-sw button[hidden]{display:none!important}
   .av-sw button{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:7px 13px;font-weight:700;font-size:14px;color:#fff;background:#1A1614;white-space:nowrap}
   .av-sw button+button{border-left:2px solid #fff}
@@ -196,6 +197,7 @@
   function show(m) {
     if (!has[m]) m = 'paper';
     mode = m;
+    document.body.classList.toggle('av-play', m === 'board' || m === 'keyboard');   // the player has its own Help and Feedback: these two would cover its Show answer (the reteach page sets it too)
     document.querySelectorAll('.av-sw [data-m]').forEach(b => b.setAttribute('aria-pressed', b.dataset.m === m ? 'true' : 'false'));
     const u = new URL(location.href); u.searchParams.set('mode', m); u.searchParams.delete('print'); u.searchParams.delete('q'); history.replaceState(history.state, '', u.href);
     if (m === 'paper') showPdf(paper); else if (m === 'key') showPdf(key); else if (m === 'board') showBoard(paper); else if (m === 'reteach') showReteach(); else showBoard(key);
