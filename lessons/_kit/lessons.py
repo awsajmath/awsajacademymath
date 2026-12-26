@@ -1204,6 +1204,51 @@ def _load_defs():
                 import sys as _s; print(f'  skipped defs/{f}: {type(e).__name__}: {e}', file=_s.stderr); continue
             LESSONS.append(m.L); FRESH.update(getattr(m, 'FRESH', {}))
 _load_defs()
+
+
+# The US words (24 Dec, us_words.py) changed the titles of these lessons, not their folders. A lesson's folder is made from its
+# title (render_site.slug), so every step after that looked for a folder that is not there and left the lesson out: its answer
+# key and its challenge problems stayed old (26 Dec). A title may change; the folder (the live address) stays.
+FOLDERS = {
+    'k-break-apart-into-tens-and-ones': 'k-partition-into-tens-and-ones',
+    'k-count-backward-within-10': 'k-count-backwards-within-10',
+    'k-describe-position-forward-and-backward': 'k-describe-position-forwards-and-backwards',
+    'k-unitizing': 'k-unitising',
+    'g1-break-apart-numbers-to-100': 'g1-partition-numbers-to-100',
+    'g1-break-apart-numbers-to-100-in-different-ways': 'g1-flexibly-partition-numbers-to-100',
+    'g2-break-apart-numbers-to-100': 'g2-partition-numbers-to-100',
+    'g2-break-apart-numbers-to-1000': 'g2-partition-numbers-to-1000',
+    'g2-break-apart-numbers-to-1000-in-different-ways': 'g2-flexible-partitioning-of-numbers-to-1000',
+    'g2-break-apart-the-whole': 'g2-partition-the-whole',
+    'g2-divide-a-2-digit-number-by-a-1-digit-number-breaking-apart-in-different-ways': 'g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning',
+    'g3-break-apart-a-mixed-number': 'g3-partition-a-mixed-number',
+    'g3-break-apart-decimals': 'g3-partition-decimals',
+    'g3-break-apart-decimals-in-different-ways': 'g3-flexibly-partition-decimals',
+    'g3-break-apart-numbers-to-1000': 'g3-partition-numbers-to-1000',
+    'g3-break-apart-numbers-to-10000': 'g3-partition-numbers-to-10000',
+    'g3-break-apart-numbers-to-10000-in-different-ways': 'g3-flexible-partitioning-of-numbers-to-10000',
+    'g3-calculate-with-money-riyals-and-dirhams': 'g3-calculate-with-money-us-dollars-cents',
+    'g3-convert-between-riyals-and-dirhams': 'g3-convert-between-pounds-and-pence',
+    'g3-estimate-with-money-riyals-and-dirhams': 'g3-estimate-with-money-us-dollars-cents',
+    'g3-riyals-tens-ones-and-dirhams': 'g3-pounds-tens-ones-and-pence-us-dollars-cents',
+    'g3-solve-problems-with-money-riyals-and-dirhams': 'g3-solve-problems-with-money-us-dollars-cents',
+    'g4-break-apart-numbers-to-1000000': 'g4-partition-numbers-to-1000000',
+    'g4-calculate-with-schedules': 'g4-calculate-with-timetables',
+    'g4-convert-between-metric-and-customary-units': 'g4-convert-between-metric-and-imperial-units',
+    'g4-read-and-interpret-schedules': 'g4-read-and-interpret-timetables',
+    'g5-area-of-a-right-triangle': 'g5-area-of-a-right-angled-triangle',
+    'g5-customary-measures': 'g5-imperial-measures',
+    'g5-vertical-angles': 'g5-vertically-opposite-angles',
+}
+
+
+def _pin_folders():
+    from render_site import slug
+    for L in LESSONS:
+        L['slug'] = FOLDERS.get(slug(L), slug(L))
+
+
+_pin_folders()
 # a new Extra Practice problem for every We Do problem that Extra Practice used to repeat (extra_new.py, Tim, 23 Dec)
 import extra_new as _XN; _XN.add_items(LESSONS, globals())
 # practice that matches the exit ticket: new numbers for repeated exits, You Do problems on the exit skill (exit_match.py, Tim, 24 Dec)
