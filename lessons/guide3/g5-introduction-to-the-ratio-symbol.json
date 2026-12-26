@@ -1,221 +1,28 @@
 {
  "slug": "g5-introduction-to-the-ratio-symbol",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we use the ratio symbol.",
-   "ask": "How do we read 3 : 2?",
-   "look_for": {
-    "right": "3 to 2.",
-    "mistake": "Reading it as 3 divided by 2."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes on your own.",
-   "ask": "How many meters are in 5 km?",
-   "look_for": {
-    "right": "1: 72 · 2: 4/5 · 3: 5,000 · 4: 8,423",
-    "mistake": "Writes 500 m for 3: thinks 1 km is 100 m."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Check each box and fix any mistake.",
-   "ask": "What is 4,826 + 3,597?",
-   "look_for": {
-    "right": "1: 72 · 2: 4/5 · 3: 5,000 · 4: 8,423",
-    "mistake": "Forgetting to exchange: 7,313."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Look at our path: today we write a ratio with the symbol.",
-   "ask": "What did we learn last lesson?",
-   "look_for": {
-    "right": "We learned to describe a ratio with “for every ___, there are ___”.",
-    "mistake": "Names today’s lesson, not last lesson."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "For every 1 yellow, how many red?",
-   "look_for": {
-    "right": "5: 2 · 6: 2 · 7: 3",
-    "mistake": "Writes 4 for 5: counts all the red, not the red for each yellow."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Check your answers and check the ones you got right.",
-   "ask": "8 is how many times as many as 4?",
-   "look_for": {
-    "right": "5: 2 · 6: 2 · 7: 3",
-    "mistake": "Says 4 for 6: finds 8 − 4, not how many 4s make 8."
-   }
-  },
-  {
-   "n": 7,
-   "say": "The first amount named is written first.",
-   "ask": "What is red to yellow?",
-   "look_for": {
-    "right": "3 : 2",
-    "mistake": "Writing 2 : 3."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Red comes first, then yellow.",
-   "ask": "What is yellow to red?",
-   "look_for": {
-    "right": "3 : 2 and 2 : 3",
-    "mistake": "Writing both ratios the same way."
-   }
-  },
-  {
-   "n": 9,
-   "say": "Write the 3 amounts in order.",
-   "ask": "What is carrots to apples to bananas?",
-   "look_for": {
-    "right": "3 : 5 : 2",
-    "mistake": "Writes 5 : 3 : 2: puts the longest bar first, not carrots."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Talk to your partner about who is right and why.",
-   "ask": "What is circles to triangles?",
-   "look_for": {
-    "right": "Lulwa: 4 : 5",
-    "mistake": "Jassim: writes the triangles first."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Each step adds 4 red and 5 blue.",
-   "ask": "How many blue go with 8 red and with 12 red?",
-   "look_for": {
-    "right": "10, 15",
-    "mistake": "Writes 9 and 13: adds 4 on the blue line, not 5."
-   }
-  },
-  {
-   "n": 12,
-   "say": "The order of a ratio matters.",
-   "ask": "Is 2 : 3 the same as 3 : 2?",
-   "look_for": {
-    "right": "False. The first number is the first amount named; 2 : 3 and 3 : 2 compare different things.",
-    "mistake": "Says true: thinks a ratio, like a sum, can be read in any order."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Green comes first.",
-   "ask": "What is green to purple?",
-   "look_for": {
-    "right": "b) 2 : 6",
-    "mistake": "Circles a) 6 : 2: writes purple first."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Now try this one on your own.",
-   "ask": "Which color comes first?",
-   "look_for": {
-    "right": "5 : 3",
-    "mistake": "Writes blue first: 3 : 5."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "Which shape comes first?",
-   "look_for": {
-    "right": "2 : 7",
-    "mistake": "Writes circles first: 7 : 2."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "Which color comes first?",
-   "look_for": {
-    "right": "1 : 4",
-    "mistake": "Writes green first: 4 : 1."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "Which letter comes first?",
-   "look_for": {
-    "right": "2 : 4 : 1",
-    "mistake": "Writes the parts in the wrong order."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Now try this one on your own.",
-   "ask": "Which word comes first?",
-   "look_for": {
-    "right": "True; False (4 : 6); True",
-    "mistake": "Does not check the order of the words."
-   }
-  },
-  {
-   "n": 19,
-   "say": "The first word goes with the first number.",
-   "ask": "How many are red? How many are blue?",
-   "look_for": {
-    "right": "Red : blue = 5 : 4 blue : red = 4 : 5 · red : blue = 7 : 2 blue : red = 2 : 7. Also 6 : 3 and 8 : 1.",
-    "mistake": "Writes the 2 numbers in the wrong order."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is A to B to C?",
-   "look_for": {
-    "right": "1: 5 : 3 · 2: 2 : 7 · 3: 1 : 4 · 4: 2 : 4 : 1 · 5: True · False (4 : 6) · True · 6: Red : blue = 5 : 4 blue : red = 4 : 5 · red : blue = 7 : 2 blue : red = 2 : 7. Also 6 : 3 and 8 : 1.",
-    "mistake": "Writing the amounts in the wrong order."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is yellow to red?",
-   "look_for": {
-    "right": "1: 4 : 5 and 5 : 4 · 2: False. The order shows which amount comes first.",
-    "mistake": "Writes 4 : 5 for both: does not swap the order for yellow to red."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Each step adds 3 boats and 4 cars.",
-   "ask": "How many cars go with 12 boats?",
-   "look_for": {
-    "right": "boats 9, 12 · cars 8, 16",
-    "mistake": "Writes 13 cars for 12 boats: adds 1, not 4 cars each step."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Multiply both numbers by the same amount.",
-   "ask": "Which ratios are the same as 1 : 2?",
-   "look_for": {
-    "right": "a) 2 : 4 and c) 5 : 10",
-    "mistake": "Circles b) 2 : 1: thinks the order does not matter."
-   }
-  },
-  {
-   "n": 24,
-   "say": "1 group is 3 red and 5 blue.",
-   "ask": "How many pens are in 2 groups?",
-   "look_for": {
-    "right": "3 red and 5 blue · 6 red and 10 blue · 9 red and 15 blue. 12 red and 20 blue make 32. That is too many.",
-    "mistake": "Adds 1 to both numbers: 4 red and 6 blue."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we use the ratio symbol.", "ask": "How do we read 3 : 2?", "look_for": {"right": "3 to 2.", "mistake": "Reading it as 3 divided by 2."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "How many meters are in 5 km?", "look_for": {"right": "1: 72 · 2: 4/5 · 3: 5,000 · 4: 8,423", "mistake": "Writes 500 m for 3: thinks 1 km is 100 m."}},
+  {"n": 3, "say": "Check each box and fix any mistake.", "ask": "What is 4,826 + 3,597?", "look_for": {"right": "1: 72 · 2: 4/5 · 3: 5,000 · 4: 8,423", "mistake": "Forgetting to exchange: 7,313."}},
+  {"n": 4, "say": "Look at our path: today we write a ratio with the symbol.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to describe a ratio with “for every ___, there are ___”.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 5, "say": "Answer the 3 checks on your own.", "ask": "For every 1 yellow, how many red?", "look_for": {"right": "5: 2 · 6: 2 · 7: 3", "mistake": "Writes 4 for 5: counts all the red, not the red for each yellow."}},
+  {"n": 6, "say": "Check your answers and check the ones you got right.", "ask": "8 is how many times as many as 4?", "look_for": {"right": "5: 2 · 6: 2 · 7: 3", "mistake": "Says 4 for 6: finds 8 − 4, not how many 4s make 8."}},
+  {"n": 7, "say": "The first amount named is written first.", "ask": "What is red to yellow?", "look_for": {"right": "3 : 2", "mistake": "Writing 2 : 3."}},
+  {"n": 8, "say": "Red comes first, then yellow.", "ask": "What is yellow to red?", "look_for": {"right": "3 : 2 and 2 : 3", "mistake": "Writing both ratios the same way."}},
+  {"n": 9, "say": "Write the 3 amounts in order.", "ask": "What is carrots to apples to bananas?", "look_for": {"right": "3 : 5 : 2", "mistake": "Writes 5 : 3 : 2: puts the longest bar first, not carrots."}},
+  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What is circles to triangles?", "look_for": {"right": "Lulwa: 4 : 5", "mistake": "Jassim: writes the triangles first."}},
+  {"n": 11, "say": "Each step adds 4 red and 5 blue.", "ask": "How many blue go with 8 red and with 12 red?", "look_for": {"right": "10, 15", "mistake": "Writes 9 and 13: adds 4 on the blue line, not 5."}},
+  {"n": 12, "say": "The order of a ratio matters.", "ask": "Is 2 : 3 the same as 3 : 2?", "look_for": {"right": "False. The first number is the first amount named; 2 : 3 and 3 : 2 compare different things.", "mistake": "Says true: thinks a ratio, like a sum, can be read in any order."}},
+  {"n": 13, "say": "Green comes first.", "ask": "What is green to purple?", "look_for": {"right": "b) 2 : 6", "mistake": "Circles a) 6 : 2: writes purple first."}},
+  {"n": 14, "say": "Now try this one on your own.", "ask": "Which color comes first?", "look_for": {"right": "5 : 3", "mistake": "Writes blue first: 3 : 5."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "Which shape comes first?", "look_for": {"right": "2 : 7", "mistake": "Writes circles first: 7 : 2."}},
+  {"n": 16, "say": "Now try this one on your own.", "ask": "Which color comes first?", "look_for": {"right": "1 : 4", "mistake": "Writes green first: 4 : 1."}},
+  {"n": 17, "say": "Now try this one on your own.", "ask": "Which letter comes first?", "look_for": {"right": "2 : 4 : 1", "mistake": "Writes the parts in the wrong order."}},
+  {"n": 18, "say": "Now try this one on your own.", "ask": "Which word comes first?", "look_for": {"right": "True; False (4 : 6); True", "mistake": "Does not check the order of the words."}},
+  {"n": 19, "say": "The first word goes with the first number.", "ask": "How many are red? How many are blue?", "look_for": {"right": "Red : blue = 5 : 4 blue : red = 4 : 5 · red : blue = 7 : 2 blue : red = 2 : 7. Also 6 : 3 and 8 : 1.", "mistake": "Writes the 2 numbers in the wrong order."}},
+  {"n": 20, "say": "Check your answers and fix any mistakes.", "ask": "What is A to B to C?", "look_for": {"right": "1: 5 : 3 · 2: 2 : 7 · 3: 1 : 4 · 4: 2 : 4 : 1 · 5: True · False (4 : 6) · True · 6: Red : blue = 5 : 4 blue : red = 4 : 5 · red : blue = 7 : 2 blue : red = 2 : 7. Also 6 : 3 and 8 : 1.", "mistake": "Writing the amounts in the wrong order."}},
+  {"n": 21, "say": "Do the exit ticket on your own, then check how you feel.", "ask": "What is yellow to red?", "look_for": {"right": "1: 4 : 5 and 5 : 4 · 2: False. The order shows which amount comes first.", "mistake": "Writes 4 : 5 for both: does not swap the order for yellow to red."}},
+  {"n": 22, "say": "Each step adds 3 boats and 4 cars.", "ask": "How many cars go with 12 boats?", "look_for": {"right": "boats 9, 12 · cars 8, 16", "mistake": "Writes 13 cars for 12 boats: adds 1, not 4 cars each step."}},
+  {"n": 23, "say": "Multiply both numbers by the same amount.", "ask": "Which ratios are the same as 1 : 2?", "look_for": {"right": "a) 2 : 4 and c) 5 : 10", "mistake": "Circles b) 2 : 1: thinks the order does not matter."}},
+  {"n": 24, "say": "1 group is 3 red and 5 blue.", "ask": "How many pens are in 2 groups?", "look_for": {"right": "3 red and 5 blue · 6 red and 10 blue · 9 red and 15 blue. 12 red and 20 blue make 32. That is too many.", "mistake": "Adds 1 to both numbers: 4 red and 6 blue."}}
+ ]}
