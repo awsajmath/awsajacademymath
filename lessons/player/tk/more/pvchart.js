@@ -28,7 +28,7 @@
     o = o || {}; const b = rnd(op === '×' ? a * u(k) : a / u(k)), A = digs(a), B = digs(b), s = op === '×' ? k : -k, mv = {}; if (!(b > 0) || b >= 1e7 || !isI(b * 1000) || !isI(a * 1000)) return null;
     keys(A).forEach(p => { if (!(p === 0 && !A[0]) || a >= 1 && a < 10) mv[p + s] = A[p]; }); const zs = keys(B).filter(p => mv[p] == null), at = Object.fromEntries(keys(mv).filter(p => B[p] != null).map(p => [p, mv[p]])), side = s > 0 ? 'left' : 'right', w = pl(k, 'place');
     const t = `${fn(a)} ${op} ${KT(k)}`;
-    return plan({ eq: o.eq || eqn(`${fn(a)} ${op} ${KT(k)} = [${fn(b)}]`), cols: keys(A), st: [o.lead ? { s: o.lead, R: [row(a)] } : null, { s: `Write {y:${fn(a)}} in the chart.`, R: [row(a)] }, { s: `${op} ${KT(k)}: every digit moves ${w} to the ${side}.`, R: [{ d: at, gap: zs, l: '' }], sl: -s }].concat(o.lead ? [] : [{ s: zs.length ? `The empty places need a 0: ${wo(zs)}.` : `Read the new number. The first digit is now in the ${many(keys(B)[0])}.`, R: [{ d: at, gap: zs, l: '' }], lit: zs.length ? zs : [keys(B)[0]] }]),
+    return plan({ eq: o.eq || eqn(`${fn(a)} ${op} ${KT(k)} = [${fn(b)}]`), cols: keys(A), st: [o.lead ? { s: o.lead, R: [row(a)] } : { s: `Write {y:${fn(a)}} in the chart.`, R: [row(a)] }, { s: `${op} ${KT(k)}: every digit moves ${w} to the ${side}.`, R: [{ d: at, gap: zs, l: '' }], sl: -s }].concat(o.lead ? [] : [{ s: zs.length ? `The empty places need a 0: ${wo(zs)}.` : `Read the new number. The first digit is now in the ${many(keys(B)[0])}.`, R: [{ d: at, gap: zs, l: '' }], lit: zs.length ? zs : [keys(B)[0]] }]),
       end: { s: (o.end || (x => `So ${t} = {a:${x}}.`))(fn(b)), why: o.why || `${op} ${KT(k)} makes each digit worth ${s > 0 ? `${KT(k)} times as much` : `1/${KT(k)} as much`}.`, echo: o.echo ? o.echo(fn(b)) : `${op} ${KT(k)}: move ${w} ${side}. {b:${fn(b)}}.`, R: [row(b)], blue: cell(0, keys(B)) } });
   }
   // ---- numbers in order, or the greater of two. L = [{ t as written, v, id }]
@@ -141,7 +141,7 @@
   }
   // ---- the part that is missing: 9,572 = 9,000 + 300 + ? + 2
   function missing(v, G, o) {
-    o = o || {}; const V = wr(v), k = rnd(G.reduce((a, b) => a + b, 0)), z = rnd(num(V) - k); if (z < 0) return null; const s = sub(V, k, { eq: o.eq, lead: `The parts we know: ${G.length > 1 ? `${G.map(fn).join(' + ')} = ${fn(k)}` : fn(k)}.\n`, why: o.why || `${G.length > 1 ? 'All the parts' : 'The 2 parts'} make the whole, ${V}.`, echo: () => `Whole take away the known parts. {b:${fn(z)}}.`, end: () => o.end || `The missing part is {a:${fn(z)}}.` }); return s;
+    o = o || {}; const V = wr(v), k = rnd(G.reduce((a, b) => a + b, 0)), z = rnd(num(V) - k); if (z < 0) return null; const s = sub(V, k, { eq: o.eq, lead: `The part${G.length > 1 ? 's' : ''} we know: ${G.length > 1 ? `${G.map(fn).join(' + ')} = ${fn(k)}` : fn(k)}.\n`, why: o.why || `${G.length > 1 ? 'All the parts' : 'The 2 parts'} make the whole, ${V}.`, echo: () => `Whole take away the known part${G.length > 1 ? 's' : ''}. {b:${fn(z)}}.`, end: () => o.end || `The missing part is {a:${fn(z)}}.` }); return s;
   }
   // ---- what a digit is worth
   function worth(d, t, o) {
@@ -206,8 +206,8 @@
   // ---- counters in the columns: draw 340. w: { place: what to draw }
   function counters(v, w, o) {
     o = o || {}; const V = digs(wr(v)), ks = keys(V).filter(p => !(p === 0 && !V[0] && v < 1)), full = keys(V), N0 = Object.fromEntries(full.map(p => [p, 0])), st = [{ s: `Read {y:${wr(v)}} one place at a time. Start at the ${many(ks[0])}.`, N: Object.assign({}, N0), sh: [], lit: [ks[0]] }], n = Object.assign({}, N0), seen = []; if (full.length > 4) return null;
-    ks.forEach(p => { n[p] = V[p]; seen.push(p); const y = w && w[p]; st.push({ s: V[p] ? `${nm(p, V[p])}: draw ${V[p]} ${y ? (V[p] === 1 ? y : y + 's') : `counter${V[p] === 1 ? '' : 's'} of ${fn(u(p))}`}.` : `0 ${many(p)}: draw nothing here.`, N: Object.assign({}, n), sh: seen.slice(), lit: [p] }); });
-    return plan({ st, end: { s: o.end || `Draw ${list(ks.map(p => w ? `{a:${V[p]} ${V[p] === 1 ? w[p] : w[p] + 's'}}` : `{a:${V[p]}} counter${V[p] === 1 ? '' : 's'} of ${fn(u(p))}`))}. That is ${wr(v)}: ${list(ks.map(p => nm(p, V[p])))}.`, why: 'Each digit tells how many to draw in its place.', echo: `${wr(v)} is ${list(ks.map(p => `{b:${V[p]}} ${V[p] === 1 ? ONE[p] : many(p)}`))}.`, N: n } });
+    ks.forEach(p => { n[p] = V[p]; seen.push(p); const y = w && w[p]; st.push({ s: V[p] ? `${nm(p, V[p])}: ${o.verb || 'draw'} ${V[p]} ${y ? (V[p] === 1 ? y : y.startsWith('box') ? y.replace('box', 'boxes') : y + 's') : `counter${V[p] === 1 ? '' : 's'} of ${fn(u(p))}`}.` : `0 ${many(p)}: draw nothing here.`, N: Object.assign({}, n), sh: seen.slice(), lit: [p] }); });
+    return plan({ st, end: { s: o.end || `Draw ${list(ks.map(p => w ? `{a:${V[p]} ${V[p] === 1 ? w[p] : w[p] + 's'}}` : `{a:${V[p]}} counter${V[p] === 1 ? '' : 's'} of ${fn(u(p))}`))}. That is ${wr(v)}: ${list(ks.map(p => nm(p, V[p])))}.`, why: `Each digit tells how many ${o.verb ? 'we need' : 'to draw'} in its place.`, echo: `${wr(v)} is ${list(ks.map(p => `{b:${V[p]}} ${V[p] === 1 ? ONE[p] : many(p)}`))}.`, N: n } });
   }
   // ---- the digits added: divisible by 3 and 9
   function digsum(v, o) {
@@ -381,7 +381,7 @@
   const tally = s => { const L = s.match(re(D, 'g')) || []; return L.length && L.every(t => /^(?:1,000|100|10|1|0\.1|0\.01|0\.001)$/.test(t)) ? rnd(L.reduce((a, b) => a + num(b), 0)) : null; };
   // numbers on a track with gaps: all = the full track, L = the missing ones
   function track(all1, L, o) {
-    o = o || {}; const s = rnd(all1[1] - all1[0]), up1 = s > 0, a = Math.abs(s), dp = (String(a).split('.')[1] || '').length, F = x => dp && !isI(x) || o.dp ? x.toFixed(dp) : fn(x), p = Math.round(Math.log10(a)), R = [row(F(all1[0])), row(F(all1[1]))], B = L.map(v => all1[all1.indexOf(v) - 1]); if (L.length > 4 || B.some(b => b == null)) return null;
+    o = o || {}; const s = rnd(all1[1] - all1[0]), up1 = s > 0, a = Math.abs(s), dp = (String(a).split('.')[1] || '').length, F = x => dp && !isI(x) || o.dp ? x.toFixed(dp) : fn(x), p = Math.round(Math.log10(a)), R = L.includes(all1[1]) ? [row(F(all1[0]))] : [row(F(all1[0])), row(F(all1[1]))], B = L.map(v => all1[all1.indexOf(v) - 1]); if (L.length > 4 || B.some(b => b == null)) return null;
     return plan({ st: [{ s: `Each number is {o:${fn(a)}} ${up1 ? 'more' : 'less'} than the one before.`, R, lit: [p] }, { s: `Look at the ${many(p)}. ${up1 ? 'Add 1' : 'Take away 1'} ${ONE[p]} each time.`, R, lit: [p] }, { s: `What comes after ${or([...new Set(B)].filter(b => !L.includes(b)).map(F))}?`, R: [...new Set(B)].filter(b => !L.includes(b)).map(b => row(F(b))), lit: [p] }], end: { s: `The missing numbers: ${list(L.map(v => `{a:${F(v)}}`))}.${o.end || ''}`, why: `${F(B[0])} ${up1 ? '+' : '−'} ${fn(a)} = ${F(L[0])}.`, echo: `Count ${up1 ? 'on' : 'back'} in ${fn(a)}s.`, R: L.map(v => row(F(v))), blue: L.map((v, i) => i + '_' + p) } });
   }
   // tenths × tenths = hundredths
@@ -398,13 +398,13 @@
     // ---- draw, count, read the chart
     [/^draw (?:base 10 to show )?(\d+)( with lines and dots|(?= |\.|$))/i, (m, x) => /lines and dots/.test(m[2]) || /base 10/.test(x) ? counters(+m[1], /lines/.test(m[2]) ? { 1: 'line', 0: 'dot' } : { 2: 'flat', 1: 'rod', 0: 'cube' }, null) : null],
     [/^draw (?:counters|tens and ones) to show (\d+(?:\.\d+)?)/i, (m, x) => counters(m[1], /tens and ones/.test(x) ? { 1: 'rod', 0: 'cube' } : null)],
-    [/^circle 342 crayons/i, () => counters(342, null, { end: 'Circle {a:3 boxes of 100}, {a:4 boxes of 10} and {a:2 single crayons}. That is 342.' })],
+    [/^circle 342 crayons/i, () => counters(342, { 2: 'box of 100', 1: 'box of 10', 0: 'single crayon' }, { verb: 'circle',  end: 'Circle {a:3 boxes of 100}, {a:4 boxes of 10} and {a:2 single crayons}. That is 342.' })],
     [/wants to make (\d+)\. .*?has these counters\. what counters are missing\? ([\d ]+)$/i, m => { const h = tally(m[2]), z = +m[1] - h, V = digs(z); return sub(+m[1], h, { lead: `Count the counters: {o:${h}}. The number must be {y:${m[1]}}.\n`, end: () => `${list([2, 1, 0].map(p => `{a:${nm(p, V[p] || 0)}}`))} are missing.`, why: `${h} + ${z} = ${m[1]}.`, echo: () => `The missing counters make {b:${z}}.` }); }],
     [/^(?:count the ones\. exchange 10 ones|(\d+) ones\. make an exchange)/i, (m, x, K) => { const v = m[1] ? +m[1] : 10 + num((K.match(/and (\d+) one/) || [])[1]); return v < 20 && units(v, 0, { lead: m[1] ? '' : `Count the ones. There are {y:${v}}.\n`, end: (t, L) => `${v} ones is {a:${L[0]}} and {a:${v % 10} ones}.`, echo: `10 ones make {b:1 ten}.` }); }],
     [/^count the tens\. .*(?:groups? of 100)/i, (m, x, K) => { const n = /15 tens/.test(K) || /1 hundred .*5 tens/.test(K) ? 15 : 0; return n && units(n, 1, { lead: `Count the tens. There are {y:${n}}.\n`, end: () => `${n} tens is {a:1} group of 100 and {a:5} tens left.`, echo: '10 tens make {b:1 hundred}.' }); }],
     [/^count the tens\. (\d) tens = /i, m => build(+m[1] * 10, { end: `${m[1]} tens is {a:${m[1]}0}.`, echo: `${m[1]} tens is {b:${m[1]}0}.` })],
     [/^which shows 100\? circle a or b/i, () => units(10, 1, { lead: 'Count the tens. A has {y:10} tens. B has {o:9} tens.\n', end: () => '{a:A} shows 100. B has only 9 tens: 90.', echo: '10 tens make {b:100}.' })],
-    [/^circle all the pictures that show 32/i, () => counters(32, null, { end: 'Circle the pictures with 3 tens and 2 ones: {a:A} and {a:C}.' })],
+    [/^circle all the pictures that show 32/i, () => counters(32, null, { verb: 'look for', end: 'Circle the pictures with 3 tens and 2 ones: {a:A} and {a:C}.' })],
     [/has (\d) bags\. each bag has 100 counters\. \w+ gets (\d) more bags/i, m => { const a = +m[1], b = +m[2]; return add([a * 100, b * 100], { lead: `Each bag is 1 hundred: ${a} hundreds and ${b} hundreds.\n`, end: z => `So there are {a:${z}} counters.`, why: `${a} hundreds + ${b} hundreds = ${a + b} hundreds.` }); }],
     [/^count in 100s\. complete the track\. 100 200 400 700/i, () => track([100, 200, 300, 400, 500, 600, 700], [300, 500, 600])],
     [/^count in 100s\. complete the track\. 200 300 600/i, () => track([200, 300, 400, 500, 600, 700], [400, 500, 700])],
@@ -450,7 +450,7 @@
     [/^10 counters make 1 counter to the left|^complete\. 10 counters make 1/i, () => parts([[-3, 'hundredth'], [-2, 'tenth'], [-1, 'one']].map(([p, w]) => P(`10 ${many(p)} = □ ${w}`, 1, units(10, p, { end: () => `10 ${many(p)} = {a:1} ${w}.`, echo: `10 ${many(p)} make {b:1 ${w}}.` }))))],
     [/^complete\. 1 10 = 100/i, () => inside('0.10', -2, { lead: '1/10 is 1 tenth. ', end: () => '1 tenth is 10 hundredths. So 1/10 = {a:10}/100.', echo: '1 tenth is {b:10} hundredths.' })],
     [/^1\/10 = hundredths/i, () => inside('0.10', -2, { lead: '1/10 is 1 tenth. ', end: () => '1/10 = {a:10} hundredths.', echo: '1 tenth is {b:10} hundredths.' })],
-    [/^4 fifths = hundredths/i, () => frac(4, 5, { vt: '0.80', end: '4 fifths = {a:80} hundredths.' })],
+    [/^4 fifths = hundredths/i, () => plan({ st: [{ s: '4 fifths is 4/5. Make the bottom number 100. 5 × 20 = 100, so 4 × 20 = 80: 4/5 = 80/100.', R: [{ d: { 0: 0 }, gap: [-1, -2], l: '' }] }, { s: '80/100 is 80 hundredths. Put {o:80 hundredths} in the chart.', R: [{ d: { [-2]: 80 }, l: '' }], lit: [-2] }], end: { s: '4 fifths = {a:80} hundredths.', why: '1 fifth is 20 hundredths. 4 × 20 = 80.', echo: '4 fifths is {b:80} hundredths.', R: [{ d: { [-2]: 80 }, l: '' }], blue: cell(0, -2) } })],
     [/^0\.7 = hundredths/i, () => inside('0.70', -2, { lead: '0.7 is the same as 0.70. ', end: () => '0.7 = {a:70} hundredths.', echo: '0.7 is {b:70} hundredths.' })],
     [/^write 6 tenths and 3 hundredths as hundredths/i, () => inside('0.63', -2, { end: () => '6 tenths = {a:60} hundredths. In all: {a:63} hundredths.' })],
     [/says (10|20) tenths = 0\.(?:10|20)\./i, m => units(+m[1], -1, { short: 1, end: () => `${m[1]} tenths = {a:${m[1] / 10}}, not 0.${m[1]}. It is {a:false}.`, echo: `10 tenths make {b:1 whole}.` })],
@@ -544,7 +544,7 @@
     [/^circle multiplied or divided\. then complete\./i, () => places(27.5, 2.75, { noeq: 1, end: () => 'The digits moved {a:1} place to the {a:right}. The number was {a:divided} by 10.' }), 1],
     [/^complete\. 1\/10 = \/100/i, () => inside('0.10', -2, { lead: '1/10 is 1 tenth. ', end: () => '1 tenth is 10 hundredths. So 1/10 = {a:10}/100.', echo: '1 tenth is {b:10} hundredths.' })],
     [/^find 40\.8 ÷ 20\. divide by 2, then by 10/i, () => tens2(40.8, '÷', 20)],
-    [/^complete\. 0 1,000 each interval is|^complete\. each interval is/i, (m, x) => /0 1,000/.test(x) && shift(1000, '÷', 1, { lead: 'The line goes from 0 to {y:1,000} in 10 equal parts. So divide by 10.', end: z => `Each interval is {a:${z}}.` })],
+    [/^complete\. 0 1,000 each interval is|^complete\. each interval is/i, (m, x) => /0 1,000/.test(x) && shift(1000, '÷', 1, { lead: 'The line goes from 0 to {y:1,000} in 10 equal parts. So divide by 10.', why: '10 parts of 100 make 1,000.', end: z => `Each interval is {a:${z}}.` })],
     [/^a line from 0 to 10,000,000 has 5 equal parts/i, () => plan({ st: [{ s: '{y:10,000,000} is 10 millions.', R: [{ d: { 6: 10 }, l: '' }], lit: [6] }, { s: 'Share 10 millions into 5 equal parts. 10 ÷ 5 = ?', R: [{ d: { 6: 10 }, l: '' }], lit: [6] }], end: { s: '10 millions ÷ 5 = 2 millions. Each interval is worth {a:2,000,000}.', why: '5 × 2 millions = 10 millions.', echo: 'Each interval is {b:2 millions}.', R: [row(2000000)], blue: cell(0, 6) } })],
     [/^“9,999,999 < 10,000,000/i, () => plan({ st: [{ s: '{y:10,000,000} is 10 millions. {y:9,999,999} has 9 millions.', R: [row(9999999), { d: { 6: 10, 5: 0, 4: 0, 3: 0, 2: 0, 1: 0, 0: 0 }, l: '10,000,000' }], lit: [6] }, { s: 'Compare the biggest place. Which is less: 9 millions or 10 millions?', R: [row(9999999), { d: { 6: 10, 5: 0, 4: 0, 3: 0, 2: 0, 1: 0, 0: 0 }, l: '10,000,000' }], lit: [6] }], end: { s: '9 millions is less. The claim is {a:true}.', why: '10,000,000 is 1 more than 9,999,999.', echo: '9 millions is less than {b:10 millions}.', R: [row(9999999), { d: { 6: 10, 5: 0, 4: 0, 3: 0, 2: 0, 1: 0, 0: 0 }, l: '10,000,000' }], win: [1] } }), 1],
     // ---- ÷ and × in special words
