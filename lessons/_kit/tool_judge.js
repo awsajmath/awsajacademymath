@@ -58,6 +58,8 @@ function judge(p, tool) {
   let core = key0.replace(/\([^()]*\)/g, ' ').replace(/^\s*[a-e]\)\s*/i, '').replace(/\b(?:e\.g\.|for example,?|any|such as)\b.*$/i, ' ').replace(/\s+/g, ' ').trim();
   // where a mark stands ("40: the 4th mark after 0", "61: 1 mark after 60") is a tip for the teacher, and "The next 2 numbers are" counts them
   core = core.replace(/(?:the )?\d+(?:st|nd|rd|th) mark(?: (?:after|before) \d+)?|\b\d+ marks? (?:after|before) \d+/gi, ' ').replace(/\b(next|last|first|missing) \d (numbers|times|terms)\b/gi, '$1 $2').replace(/(\d tens?(?: and)?) 0 ones/g, '$1').replace(/\s+/g, ' ').trim();
+  // "How many?  2 tens and 8 ones is 28": the 28 is asked for, unless the problem talks about tens
+  if (!/\btens?\b/i.test(p.words || p.text || '')) core = core.replace(/^\d+ tens?(?: and \d+ ones?)? (?:is|are|make) (?=\d+\.?$)/i, '');
   // half past 10 is 10:30
   { const h = core.match(/^half past (\d+); \1:30\.?$/i); if (h) core = 'half past ' + h[1]; }
   // the jumps on the way ("−20 to 508 · −40 to 468 · 468"): the answer is the last number

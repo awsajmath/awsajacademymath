@@ -1,10 +1,11 @@
-// The hand-written parts of lessons/player/tk/ownparts.js: every problem named there still has that answer key, its tools go through all the parts
+// The hand-written parts of lessons/player/tk/ownparts.js and tk/own/<grade>.js: every problem named there still has that answer key, its tools go through all the parts
 // with their own closing lines, every sum they say is true, and no Best tool of these problems stops before the answer (tool_judge.js).
 //   node ownparts_test.js [lesson ...]        (starts its own small server; about 3 minutes for all)
 const fs = require('fs'), path = require('path'), vm = require('vm'), KIT = path.resolve(__dirname, '..', '..', '..');
 const { openLessons, ROOT } = require(path.join(KIT, 'tool_open.js')), { judgeRow } = require(path.join(KIT, 'tool_judge.js'));
 let ok = 0, bad = 0; const is = (c, w, x) => { if (c) ok++; else { bad++; console.log('FAIL', w, x === undefined ? '' : JSON.stringify(x)); } };
-const box = { window: {}, location: { pathname: '/' } }; vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'lessons/player/tk/ownparts.js'), 'utf8'), box);
+const box = { window: {}, location: { pathname: '/' } }; vm.createContext(box);
+['ownparts.js', ...fs.readdirSync(path.join(ROOT, 'lessons/player/tk/own')).filter(f => /\.js$/.test(f)).map(f => 'own/' + f)].forEach(f => vm.runInContext(fs.readFileSync(path.join(ROOT, 'lessons/player/tk', f), 'utf8'), box));
 const ALL = box.window.AwsajOwnParts.all, only = process.argv.slice(2), slugs = [...new Set(Object.keys(ALL).map(k => k.split('|')[0]))].filter(s => !only.length || only.includes(s));
 const flat = t => String(t || '').replace(/<[^>]+>/g, '').replace(/−|–/g, '-').replace(/\s+/g, ''), seen = new Set();
 // "12 − 5 = 7" with two whole numbers or decimals on the left; a remainder or an "about" is left alone
