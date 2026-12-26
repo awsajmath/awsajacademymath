@@ -94,7 +94,7 @@
     return ({ b2: two, c: column, l: line, f: frames, r: bar, v: chart, e: words })[p.k](p); };
 
   /* ---------------------------------------------------------------- the styles (screen and printed page) */
-  const E = `.tm-w{color:${ANS};font-weight:800}.tm-e{font:700 34px/1.5 Andika,Lexend,sans-serif;text-align:center;white-space:nowrap}.tm-e i{font-style:normal;display:inline-block;min-width:1.35em;border:4px solid ${RED};border-radius:1em;padding:0 .18em;line-height:1.25;background:#FFF1C9;text-align:center}.tm-f{display:inline-flex;flex-direction:column;vertical-align:middle;font-size:.84em;line-height:1.08;text-align:center;margin:0 .08em}.tm-f>span+span{border-top:.09em solid currentColor}`;
+  const E = `.tm-w{color:${ANS};font-weight:800}.tm-e{font:700 34px/1.5 Andika,Lexend,sans-serif;text-align:center;white-space:nowrap}.tm-e i{font-style:normal;display:inline-block;min-width:1.35em;border:4px solid ${RED};border-radius:1em;padding:0 .18em;line-height:1.25;background:#FFF1C9;text-align:center}.tm-fw{white-space:nowrap}.tm-f{display:inline-flex;flex-direction:column;vertical-align:middle;font-size:.84em;line-height:1.08;text-align:center;margin:0 .08em}.tm-f>span+span{border-top:.09em solid currentColor}`;
   const CSS = E + `
 #tmPage{position:fixed;inset:0;z-index:100000;display:grid;place-items:center;background:rgba(20,16,12,.5);padding:14px 20px 20px 14px;box-sizing:border-box;font:500 18px/1.35 Lexend,sans-serif;color:${INK}}
 #tmPage[hidden]{display:none}#tmPage *{box-sizing:border-box}
@@ -154,7 +154,7 @@ h1{margin:0;font:800 19pt Archivo,Lexend,sans-serif}.sub{margin:1mm 0 3mm;font-s
   }
   // Tim, 26 Dec: good error analysis even when no student wrote it
   const DID = /^([A-Z][a-z]+ed|Drew|Put|Took|Said|Gave|Went|Made|Left|Wrote|Chose|Cut|Kept|Built|Got|Held|Hid|Did|Swam|Stood|Split|Used) /;   // 'Picked the ball': someone picked the ball
-  const ask = w => `<div class="tm-ask"><b>Ask the class:</b> “Someone ${DID.test(w.w) ? `<b class="tm-r">${et(w.w[0].toLowerCase() + w.w.slice(1))}</b>` : `wrote <b class="tm-r">${et(w.w)}</b>`}. Why is it wrong?” <small>Good to do even if no student did.</small></div>`;
+  const ask = w => `<div class="tm-ask"><b>Ask the class:</b> “Someone ${DID.test(w.w) ? `<b class="tm-r">${et(w.w[0].toLowerCase() + w.w.slice(1))}</b>` : `wrote <b class="tm-r">${et(w.w)}</b>`}. ${/^Right, not/.test(w.name) ? 'Is it finished?' : /wrong reason/.test(w.name) ? 'What is wrong with the reason?' : 'Why is it wrong?'}” <small>Good to do even if no student did.</small></div>`;
   const check = w => `<div class="tm-ck"><span class="tm-k">Then check</span><b class="${w.check.q.length > 16 ? 's' : ''}">${md(w.check.q)} <span class="tm-w">${md(w.check.a)}</span></b><span><b>${md(w.check.a)}:</b> ready for the next lesson.<br><b>${et(w.check.same)}:</b> same mistake. Do the 3 steps again.</span></div>`;
   function main(all) {
     const w = all[pick];
