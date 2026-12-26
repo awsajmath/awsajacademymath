@@ -6,10 +6,10 @@
   "questions": 3968,
   "week": 2751,
   "as_is": 3034,
-  "same_question": 680,
-  "new_problem": 3152,
+  "same_question": 679,
+  "new_problem": 3153,
   "gate_fail": 0,
-  "gate_warn": 4652,
+  "gate_warn": 4651,
   "layout_fail": 1,
   "layout_warn": 1351,
   "review": 1217,
@@ -9436,7 +9436,7 @@
    "pacing": "essential",
    "strand": null,
    "week": 21,
-   "title": "Week 1 quiz",
+   "title": "Week 2 quiz",
    "subtitle": "Addition and subtraction",
    "topic": "Count on; fact families; add and subtract 1s",
    "files": {
@@ -9478,7 +9478,7 @@
    "pacing": "essential",
    "strand": null,
    "week": 22,
-   "title": "Week 2 quiz",
+   "title": "Week 3 quiz",
    "subtitle": "Addition and subtraction",
    "topic": "Subtract across 10; missing numbers to 20",
    "files": {
@@ -9507,7 +9507,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -9517,7 +9517,7 @@
    "pacing": "essential",
    "strand": null,
    "week": 23,
-   "title": "Week 3 quiz",
+   "title": "Week 4 quiz",
    "subtitle": "Addition and subtraction",
    "topic": "Missing numbers; word problems to 20",
    "files": {
@@ -9556,7 +9556,7 @@
    "pacing": "essential",
    "strand": null,
    "week": 24,
-   "title": "Week 4 quiz",
+   "title": "Week 5 quiz",
    "subtitle": "Addition and subtraction · Multiplication and division",
    "topic": "One-step word problems to 20",
    "files": {

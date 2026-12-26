@@ -6,8 +6,8 @@ Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence
 
 - **821 quizzes, 3968 questions** (2751 on the week's lessons, 1217 review).
 - Numbers changed: 934; the lesson problem as printed (no number to change): 3034.
-- Problem source: 3152 use a lesson problem no other assessment uses; 136 the same lesson problem as a unit/domain/rung item (mostly with new numbers); 680 the same question as another assessment (the lesson had nothing else).
-- Gate: 0 FAIL, 4652 WARN. Layout (check_test_layout.py): 1 FAIL, 1351 WARN.
+- Problem source: 3153 use a lesson problem no other assessment uses; 136 the same lesson problem as a unit/domain/rung item (mostly with new numbers); 679 the same question as another assessment (the lesson had nothing else).
+- Gate: 0 FAIL, 4651 WARN. Layout (check_test_layout.py): 1 FAIL, 1351 WARN.
 
 ## Grade level (one folder per grade and pacing)
 
