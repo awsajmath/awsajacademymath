@@ -1,0 +1,88 @@
+// New numbers inside the slide (Tim, 27 Dec, audit #41 "Yes, Grade 3 facts first"; lessons/player/newnums.js): Easier, Same and
+// Harder on a Grade 3 multiply or divide fact change the problem ON its slide. For each random problem:
+// - no window opens; the slide shows a different problem; every number sentence on it is true once the answers show;
+// - Show answer fills the answers in; the pen writes on the slide; the Guide has the new answers and new facts, not the lesson's;
+// - Harder is harder: a missing number, or facts further up the tables than the lesson's (told by this test, not by the engine);
+// - Show me plays the new numbers; "First problem" brings the lesson's own slide, Guide and pen lines back exactly.
+//   node lessons/_kit/handoff/team/tests/new_nums_test.js PORT [how many = 25, or all] [seed = 1] [screenshot dir] [part, as 1/3]
+// Serve the repo root first: python3 -m http.server PORT
+const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
+const { chromium } = require(PW), fs = require('fs'), path = require('path');
+const PORT = +(process.argv[2] || 8977), ALL = process.argv[3] === 'all', N = +(ALL ? 9999 : process.argv[3] || 25), SEED = +(process.argv[4] || 1), SHOTS = process.argv[5] || '', PART = (process.argv[6] || '1/1').split('/').map(Number);
+const ROOT = path.join(__dirname, '../../../../..'), wait = ms => new Promise(r => setTimeout(r, ms));
+let s0 = SEED * 7919; const rnd = () => { s0 = (s0 * 1103515245 + 12345) % 2147483648; return s0 / 2147483648; };
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+// every Grade 3 problem with these buttons (which of them change in the slide is asked in the lesson itself)
+const all = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/player/regen_matches.json'), 'utf8')), byLesson = all.lessons || all;
+const idOf = d => { try { return (fs.readFileSync(path.join(ROOT, 'lessons', d, 'index.html'), 'utf8').match(/"id": ?"(G3_[^"]+)"/) || [])[1]; } catch (e) { return ''; } };
+const lessons = shuffle(fs.readdirSync(path.join(ROOT, 'lessons')).filter(d => /^g3-/.test(d)).sort().filter(d => { const v = byLesson[idOf(d)]; return v && /multdiv_/.test(JSON.stringify(v)); }));
+if (!lessons.length) { console.log('no lessons found'); process.exit(1); }
+
+// how hard a set of facts is: the biggest "other number" (2, 5 and 10 are the easy tables), and one more band for a missing number
+const band = n => [0, 1, 2, 5, 10].includes(n) ? 1 : n <= 4 ? 2 : n <= 9 ? 3 : n <= 12 ? 4 : n <= 30 ? 5 : 6;
+const facts = t => { const o = []; for (const m of t.matchAll(/(\d+) ?([×÷]) ?(\d+) ?= ?(\d+)/g)) o.push(m[2] === '×' ? [+m[1], +m[3]] : [+m[3], +m[4]]); return o; };
+const hard = (t, missing) => { const f = facts(t); return (f.length ? f.reduce((a, [x, y]) => a + band(x) + band(y) + x * y / 1000, 0) / f.length : 0) + (missing ? 2 : 0); };
+const truths = t => { const o = []; for (const m of t.matchAll(/((?:\d+ ?[×÷+−] ?)+\d+) ?= ?(?=((?:\d+ ?[×÷+−] ?)*\d+))/g)) { const v = s => Function('return ' + s.replace(/×/g, '*').replace(/÷/g, '/').replace(/−/g, '-'))(); o.push([m[0] + m[2], v(m[1]) === v(m[2])]); } return o; };
+
+// in the page: the problem's words and numbers as they show (answers too when they show), and its boxes that come before "="
+const READ = q => {
+  const m = AwsajRegen.list.find(m => m.q === q), el = m.slide.el, hid = [...el.querySelectorAll('.kd')].map(k => getComputedStyle(k).visibility === 'hidden' || getComputedStyle(k).opacity === '0'), c = el.cloneNode(true);
+  c.querySelectorAll('.kd').forEach((k, i) => { if (hid[i]) k.textContent = ''; });      // an answer digit that does not show yet
+  c.querySelectorAll('svg, .pm, .nnb, .answer, .talkf, .badge, .bar, .goal, style, script, .wtag, .wansv').forEach(e => e.remove());
+  let t = '', miss = false;
+  const walk = (n, live) => { for (const x of n.childNodes) { if (x.nodeType === 3) t += x.nodeValue; else if (x.nodeType === 1) { if (x.matches('.jbox, .sbox')) { t += ' ' + (x.textContent.trim() || '□') + ' '; if (/^\s*([×÷]|=\s*\d)/.test((x.nextSibling || {}).textContent || '')) miss = true; else if (/^\s*=/.test((x.nextSibling || {}).textContent || '')) miss = true; } else { walk(x); if (/^(DIV|BR|P|LI|TR)$/.test(x.tagName)) t += ' ; '; } } } };
+  walk(c); return { t: t.replace(/\u00a0/g, ' ').replace(/\s+/g, ' ').trim(), miss };
+};
+const GUIDE = () => (document.querySelector('#guide, .guide, #apGuide') || document.body).innerText.replace(/\s+/g, ' ');
+const HTML = q => { const m = AwsajRegen.list.find(m => m.q === q), c = m.slide.el.cloneNode(true); c.querySelectorAll('.pm, .nnb, .pvis svg, [data-mg]').forEach(e => e.remove()); return c.textContent.replace(/\s+/g, ' ') + '|' + [...m.slide.el.querySelectorAll('svg')].filter(s => !s.closest('.pm, .nnb')).map(s => s.querySelectorAll('circle').length).join(); };
+
+(async () => {
+  const b = await chromium.launch(), fails = [], rows = []; let made = 0, li = 0;
+  const mine = lessons.filter((x, i) => i % PART[1] === PART[0] - 1), want = Math.ceil(N / PART[1]) - (PART[0] - 1 >= (N % PART[1] || PART[1]) ? 1 : 0);
+  while (made < want && li < mine.length * (ALL ? 1 : 3)) {
+    const slug = mine[li++ % mine.length], p = await b.newPage({ viewport: { width: 1366, height: 768 } }), errs = []; p.on('pageerror', e => errs.push(e.message));
+    await p.goto(`http://localhost:${PORT}/lessons/${slug}/?layout=aplus&bar=simple&stems=auto`);
+    await p.waitForFunction(() => window.AwsajRegen && AwsajRegen.ready && window.AwsajNewNums && window.AwsajSteps && window.AwsajNav && AwsajNav.toc && window.AwsajMagic && AwsajMagic.ans, null, { timeout: 60000 }); await wait(700);
+    const can = await p.evaluate(all => AwsajRegen.list.filter(m => AwsajNewNums.can(m) && (all || AwsajNewNums.has(m, 'harder'))).map(m => m.q), ALL), pick = can.filter(q => !rows.some(r => r.id === slug + ' ' + q));
+    if (!pick.length) { await p.close(); continue; }
+    for (const q of ALL ? pick : [pick[Math.floor(rnd() * pick.length)]]) { const top = await p.evaluate(q => !AwsajNewNums.has(AwsajRegen.list.find(m => m.q === q), 'harder'), q), id = slug + ' ' + q, bad = m => fails.push(id + ': ' + m); made++;
+    await p.evaluate(q => { const m = AwsajRegen.list.find(m => m.q === q), sec = m.slide.el.closest('section'); AwsajPlayer.nav.go(AwsajPlayer.slides.indexOf(sec), [...sec.querySelectorAll('.wcell, .ccell, .ecell')].indexOf(m.slide.el)); }, q); await wait(500);
+    const was = await p.evaluate(READ, q), wasHtml = await p.evaluate(HTML, q), wasGuide = await p.evaluate(GUIDE);
+    await p.evaluate(() => AwsajMagic.ans.toggle()); await wait(250); const wasA = await p.evaluate(READ, q); await p.evaluate(() => AwsajMagic.ans.toggle()); await wait(200);
+    // a pen line of the teacher's on the lesson's own problem
+    const pen = async dy => {
+      const box = await p.evaluate(([q, dy]) => { const m = AwsajRegen.list.find(m => m.q === q), r = m.slide.el.getBoundingClientRect(); AwsajPlayer.setTool('pen'); return [Math.max(r.left, 80) + 60, r.top + r.height * dy]; }, [q, dy]); await wait(150);
+      const n = () => p.evaluate(() => AwsajPlayer.inkApi.strokes.get(AwsajPlayer.nav.cur()).length), n0 = await n();
+      await p.mouse.move(...box); await p.mouse.down(); await p.mouse.move(box[0] + 90, box[1] + 12, { steps: 6 }); await p.mouse.up(); await wait(150);
+      const n1 = await n(); await p.evaluate(() => AwsajPlayer.setTool('pointer')); return [n0, n1]; };
+    const ink0 = await pen(.6);
+    // Harder, from the problem's own corner button
+    await p.evaluate(([q, k]) => { const m = AwsajRegen.list.find(m => m.q === q); m.cl.querySelector('[data-pm="' + k + '"]').click(); }, [q, top ? 'same' : 'harder']); await wait(700);
+    if (await p.evaluate(() => [...document.querySelectorAll('.rgv, .rgw')].some(e => e.offsetWidth > 300))) bad('the window opened');
+    const now = await p.evaluate(READ, q); if (now.t === was.t) bad('the slide did not change'); if (!/□/.test(now.t)) bad('an answer shows before Show answer: ' + now.t);
+    const guide = await p.evaluate(GUIDE), ans = await p.evaluate(q => AwsajNewNums.core.answers(AwsajNewNums.problem(q)), q);
+    const [i0, i1] = await pen(.62); if (i1 !== i0 + 1) bad(`the pen did not write (${i0} to ${i1})`); if (i0 !== ink0[1] - 1 && i0 !== 0) bad('the old pen line is still on the new problem');
+    await p.evaluate(() => AwsajMagic.ans.toggle()); await wait(350);
+    const shown = await p.evaluate(READ, q); if (SHOTS) await p.screenshot({ path: `${SHOTS}/${slug}-${q}.png` });
+    if (/□/.test(shown.t)) bad('an answer box is empty: ' + shown.t);
+    const tr = truths(shown.t); if (!tr.length && !/rows of/.test(shown.t)) bad('no number sentence: ' + shown.t); tr.filter(x => !x[1]).forEach(x => bad('not true: ' + x[0]));
+    if (!ans.every(a => guide.includes(a)) || !guide.includes(ans.join('; '))) bad('the Guide does not have the new answers ' + ans);
+    const oldEq = (wasA.t.match(/\d+ [×÷] \d+ = \d+/g) || []).filter(e => !shown.t.includes(e)); oldEq.forEach(e => { if (guide.includes(e)) bad('the Guide still says ' + e); });
+    const h0 = hard(wasA.t, was.miss), h1 = hard(shown.t, now.miss), harder = top ? null : h1 > h0 + .001;
+    await p.evaluate(() => AwsajMagic.ans.toggle()); await wait(200);
+    // Show me
+    await p.evaluate(q => AwsajSteps.open(q), q).catch(() => { }); await wait(500);
+    const st = await p.evaluate(() => { const e = document.querySelector('.ps-q'); return e ? (e.closest('.ps') || e.parentElement).innerText.replace(/\s+/g, ' ') : ''; }); const nums = (now.t.match(/\d+/g) || []);
+    if (!st || !nums.length || !nums.every(n => st.includes(n))) bad('Show me does not have the new numbers: ' + st.slice(0, 160)); await p.keyboard.press('Escape'); await wait(200);
+    // back
+    await p.evaluate(q => { const m = AwsajRegen.list.find(m => m.q === q); m.slide.el.querySelector('.nnb [data-nn="first"]').click(); }, q); await wait(500);
+    if (await p.evaluate(HTML, q) !== wasHtml) bad('First problem did not bring the slide back'); if (await p.evaluate(GUIDE) !== wasGuide) bad('First problem did not bring the Guide back');
+    if (await p.evaluate(() => AwsajPlayer.inkApi.strokes.get(AwsajPlayer.nav.cur()).length) !== ink0[1]) bad('the pen lines did not come back');
+    errs.forEach(e => bad('page error ' + e));
+    rows.push({ id, harder, was: wasA.t, now: shown.t, h: [h0, h1] }); console.log(`${top ? 'same (no Harder)' : harder ? 'harder' : 'NOT HARDER'} | ${id} | ${wasA.t} -> ${shown.t}`); errs.length = 0; }
+    await p.close();
+  }
+  fails.forEach(f => console.log('  FAIL', f));
+  console.log(`${rows.length} problems, ${rows.filter(r => r.harder).length} truly harder, ${fails.length} faults`); await b.close(); process.exit(fails.length || rows.filter(r => r.harder === false).length > rows.length * .12 ? 1 : 0);
+})();

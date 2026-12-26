@@ -1,0 +1,21 @@
+/* New numbers in the slide (newnums.js): the strip at the bottom left of a changed problem. --nnu = one screen px in the
+   slide's own px (the corner button's --pmu), so it is the same size at any zoom. Never printed. */
+.nnb{--u:var(--nnu,1);position:absolute;z-index:3;left:calc(8px * var(--u));bottom:calc(5px * var(--u));display:flex;align-items:center;gap:calc(6px * var(--u));font-family:Lexend,Andika,sans-serif;line-height:1}
+.nnb-t,.nnb button{box-sizing:border-box;height:calc(30px * var(--u));display:inline-flex;align-items:center;padding:0 calc(11px * var(--u));border-radius:calc(8px * var(--u));border:calc(1.5px * var(--u)) solid #1F4E8C;font-family:inherit;font-weight:700;font-size:calc(13px * var(--u));white-space:nowrap}
+.nnb-t{background:#1F4E8C;color:#fff}
+.nnb button{position:relative;background:#fff;color:#1F4E8C;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.nnb button::before{content:"";position:absolute;inset:calc(-7px * var(--u)) calc(-3px * var(--u))}
+.nnb button:hover{background:#FFF6CC}
+.nnb button:focus-visible{outline:calc(3px * var(--u)) solid #FFC400;outline-offset:calc(1px * var(--u))}
+.nnb-cell{left:calc(6px * var(--u));bottom:calc(4px * var(--u))}
+.nnb-cell button{height:calc(24px * var(--u));font-size:calc(11.5px * var(--u));padding:0 calc(8px * var(--u))}
+/* the problem keeps clear of the strip */
+body.fill section.pm-host-slide.nn-on>.fillarea{bottom:calc(40px * var(--nnu,1))}
+html.stems body.fill section.st.pm-host-slide.nn-on>.fillarea{bottom:max(var(--st-bot,14px), calc(40px * var(--nnu,1)))!important}
+body.fill .fillcell.pm-host-cell.nn-on>.fillarea{bottom:calc(31px * var(--nnu,1))}
+@media print{.nnb{display:none!important}}
+/* the warm-up box on the student sheet (regenbtns.js drawSheetWarm) */
+.rgw-inl>.rg-body{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;height:100%}
+.rgw-inl .wtxt{font:400 54px Andika,sans-serif;color:#111;white-space:nowrap}
+.rgw-inl .jbox{--js:64px!important}
+.rgw-inl .wvis svg{height:150px;width:auto}

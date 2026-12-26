@@ -623,3 +623,8 @@ html.hm2-lock{overflow:hidden}
 .hm2-judge{margin:0;background:#FBF7EF;border-left:5px solid #E0A526;border-radius:6px;padding:7px 10px;font-size:14.5px;line-height:1.4;color:#3A332D}
 .hm2-guide>.hm2-judge{margin-bottom:10px}
 @media (max-width:900px){.hm2-read3{grid-template-columns:1fr}.hm2-read3 li+li::before{display:none}}
+/* audit #42: the row of a group with the one next step: the whole step can be read, and only a test that is due is red */
+.hm2-rc[data-ns-row] .hm2-rl>b{display:block;overflow:visible;overflow-wrap:anywhere}
+.hm2-rc[data-ns-row] .hm2-rl>small.calm{color:#3B322A;font-weight:500}
+@media (max-width:480px){.hm2-rc[data-ns-row]{flex-wrap:wrap}.hm2-rc[data-ns-row] .hm2-rn{flex:1 0 100%;max-width:none;width:100%}}
+@media (min-width:481px) and (max-height:700px){.hm2-rc[data-ns-row] .hm2-rl>b{display:-webkit-box;-webkit-line-clamp:2;overflow:hidden}}
