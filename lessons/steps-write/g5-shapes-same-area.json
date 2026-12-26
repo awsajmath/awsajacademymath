@@ -240,6 +240,7 @@
   "answer": "3,462 rounds to 3,000."
  },
  "ido-2": {
+  "mid": {"1": ["12"], "2": ["6"], "3": ["4"]},
   "goal": "We find: every rectangle with area 12 cm².",
   "steps": [
    "1 row: 12 ÷ 1 = 12. The pair is 1 × 12.",

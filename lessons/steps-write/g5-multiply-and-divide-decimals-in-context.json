@@ -476,6 +476,7 @@
   }
  },
  "youdo-4": {
+  "mid": {"4": [null, "0.3", "0.3"]},
   "goal": "We find: how far Jassim jumped.",
   "steps": [
    "Eman's jump is 2 equal parts: 4.6 m.",

@@ -78,6 +78,7 @@
   "answer": "356,812 rounds to 357,000."
  },
  "pre-1": {
+  "mid": {"2": ["2", "5"]},
   "goal": "We find: 13 × 40.",
   "steps": [
    "40 is 4 tens.",
