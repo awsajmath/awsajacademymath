@@ -388,6 +388,7 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
     const c = WS.cur[q], i = m.n;
     const swap = (box, keep, key) => {
       if (!box) return;
+      const MA = window.AwsajMagic && window.AwsajMagic.ans; if (MA) MA.cellHide(box);      // a new problem starts with its answer hidden
       [...box.children].forEach(k => {
         if (k.classList.contains('rgw-p')) { k.remove(); return; }
         if (keep(k)) return;

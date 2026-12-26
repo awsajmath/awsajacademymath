@@ -37,7 +37,7 @@
   /* ---------- marks (the same CSS on the page and inside each sheet page's frame) ---------- */
   const MARK_CSS = `.mg-host{position:relative!important}
 .mg-a{position:absolute;left:0;top:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;font-family:Andika,'Comic Sans MS',sans-serif;font-weight:700;color:${ANS};white-space:nowrap;pointer-events:none;line-height:1;z-index:3;overflow:visible}
-[data-mg-red] .mg-a{color:#c62828}section[data-mg-rev="1"] .jbox .kd.ans{visibility:visible}[data-mg-red] svg [data-mg="txt"]{fill:#c62828}
+[data-mg-red] .mg-a{color:#c62828}:is(section,.wcell,.acell,.ccell,.ecell,li)[data-mg-rev="1"] .jbox .kd.ans{visibility:visible}#stage .ansoff .jbox .kd.ans{visibility:hidden}#stage .ansoff .jbox>.jp.ans::after{background:#fff;border-color:#333}#stage .ansoff aw-why{--why:hidden}.answer .lpoff{display:none}[data-mg-red] svg [data-mg="txt"]{fill:#c62828}
 .mg-a.inl{position:static;display:inline-block;margin-left:.25em;font-size:1em}
 .mg-a.blank{background:rgba(255,255,255,.85);border-radius:4px}
 .mg-circ{position:relative!important}
@@ -1546,26 +1546,57 @@
      otherwise the answers go into the problems' boxes (as Magic answer does), the right choice gets a ring, and a problem
      with no box shows "Answer: ..." under it. Disabled only when no problem on screen has an answer. ---------- */
   const isSheet = () => pmode() === 'sheet';
+  // Show answer works on the problem in focus only, and each problem keeps its own answer shown or hidden, so moving to the
+  // next problem never brings answers up (Tim, 26 Dec). On the whole slide or page it works on all of them.
+  const oneNow = () => { const A = window.AwsajAplus; return !(A && A.ready && A.one) || A.one(isSheet()); };
+  function oneAt() {
+    const P = window.AwsajPlayer; if (!P || !P.probs || !P.pick || isSheet() || P.popOpen()) return -1;
+    const k = P.pick(); return k >= 0 && P.probs().length > 1 && oneNow() ? k : -1;
+  }
+  const STEP_SEL = '.aval, .ylist.ans .a';
+  // S.cells: each problem is shown and hidden on its own; S.steps: the answers of an answers slide; S.line: the slide's answer line
   function ansScope() {
     if (isSheet()) {
       if (pdfOnlySheet()) return null;
       // just after Next the sheet is still scrolling: the answers belong on the page it is going to, not the one it leaves
       const nav = (window.AwsajPlayer || {}).nav, go = nav && nav.sheetGoing ? nav.sheetGoing() : -1;
-      const pg = (go >= 0 && document.querySelectorAll('#sheet .spage')[go]) || visiblePage(), fr = pg && pg.querySelector('iframe.hframe'), d = fr && fr.contentDocument;
+      const pages = [...document.querySelectorAll('#sheet .spage')], pg = (go >= 0 && pages[go]) || visiblePage(), fr = pg && pg.querySelector('iframe.hframe'), d = fr && fr.contentDocument;
       if (!d || !d.body) return null;
       addCss(d);
-      return { kind: 'sheet', root: d.body, probs: [...d.body.querySelectorAll('[data-q]')].filter(q => !q.parentElement.closest('[data-q]')) };
+      const all = [...d.body.querySelectorAll('[data-q]')].filter(q => !q.parentElement.closest('[data-q]')), Q = nav && nav.sheetQ && nav.sheetQ();
+      const one = Q && pages[Q.p] === pg && oneNow() ? all.filter(q => q.dataset.q === Q.q) : [], probs = one.length ? one : all;
+      return { kind: 'sheet', root: d.body, probs, cells: probs };
     }
     const pop = $('ydpop');
-    if (pop && !pop.hidden) { const r = pop.querySelector('.ypi') || pop; return { kind: 'pop', root: r, probs: [r] }; }
+    if (pop && !pop.hidden) { const r = pop.querySelector('.ypi') || pop, st = [...r.querySelectorAll(STEP_SEL)]; return { kind: 'pop', root: r, probs: [r], steps: st.length ? st : null }; }
     const sec = slides[cur()]; if (!sec) return null;
+    const cells = [...sec.querySelectorAll(PROB_SEL)], k = oneAt(), one = k >= 0 ? cells[k] : null;
     if (/answers/i.test((sec.querySelector('.bar span') || {}).textContent || '')) {
-      const P = window.AwsajPlayer, st = P && P.answer && P.answer.steps ? P.answer.steps() : [];
+      const st = [...(one || sec).querySelectorAll(STEP_SEL)].filter(x => sec.contains(x));
       return { kind: 'slide', root: sec, probs: [], line: sec.querySelector('.answer'), steps: st.length ? st : null };
     }
-    const cells = [...sec.querySelectorAll(PROB_SEL)];
-    return { kind: 'slide', root: sec, probs: cells.length ? cells : [sec], line: sec.querySelector('.answer') };
+    const line = sec.querySelector('.answer'), parts = line && cells.length > 1 ? lineParts(line, cells.length) : null;
+    const probs = one ? [one] : cells.length ? cells : [sec];
+    return { kind: 'slide', root: sec, probs, line, parts, all: cells, one: parts ? k : -1, cells: line ? null : probs };
   }
+  // an exit ticket's answer line holds the answers of its two problems ("Answer: 48 and 84 | 360"): a part for each
+  function lineParts(line, n) {
+    let p = [...line.querySelectorAll(':scope > .lp')]; if (p.length) return p.length === n ? p : null;
+    const m = line.innerHTML.match(/^(\s*Answer:\s*)?([\s\S]*)$/), t = m[2].split(/(\s\|\s)/); if (t.length !== 2 * n - 1) return null;
+    line.innerHTML = (m[1] || '') + t.map((x, i) => `<span class="${i % 2 ? 'lps' : 'lp'}">${x}</span>`).join('');
+    p = [...line.querySelectorAll(':scope > .lp')]; return p.length === n ? p : null;
+  }
+  // the exit ticket with the answers of problems `on` (their places) shown, the others hidden
+  function showParts(S, on) {
+    hideIn(S.root); S.all.forEach(c => c.classList.remove('ansoff')); S.line.hidden = !on.length;
+    const cut = on.length && on.length < S.parts.length;
+    S.parts.forEach((p, i) => p.classList.toggle('lpoff', !!cut && !on.includes(i)));
+    S.line.querySelectorAll('.lps').forEach(x => x.classList.toggle('lpoff', !!cut));
+    if (!on.length) return;
+    fillLine(S);
+    if (cut) S.all.forEach((c, i) => { if (!on.includes(i)) { hideIn(c); c.classList.add('ansoff'); } });
+  }
+  const partsOn = S => (S.line.hidden ? [] : S.all.map((c, i) => i).filter(i => !S.all[i].classList.contains('ansoff')));
   const probAns = (S, p) => { try { return S.kind === 'sheet' ? sheetAns(p) : slideAns({ kind: S.kind }, p); } catch (e) { return ''; } };
   // a paper's student view (paper.js): Show answer opens the key view at this question, the answer shown there
   // (not when the question slide carries its own answer line, as a warm-up paper's .pp-wans does: that line shows)
@@ -1578,10 +1609,13 @@
     if (S.steps || (S.line && S.kind === 'slide')) return true;
     return S.probs.some(p => !!probAns(S, p));
   }
+  const isRev = p => p.getAttribute('data-mg-rev') === '1';
   function ansShown() {
     const S = ansScope(); if (!S) return false;
     if (S.steps) return !S.steps.some(x => x.classList.contains('stephide'));
+    if (S.parts) { const on = partsOn(S); return S.one >= 0 ? on.includes(S.one) : on.length === S.all.length; }
     if (S.line && S.kind === 'slide') return !S.line.hidden;
+    if (S.cells) return S.cells.some(isRev) && S.cells.every(p => isRev(p) || !probAns(S, p));
     return S.root.getAttribute('data-mg-rev') === '1';
   }
   // the spaces of one fraction or mixed number ("5 eighths − 2 eighths = [ ]": 3 eighths; "19/15 = [ ] [ ]/15": 1 and 4). True when all are filled
@@ -1712,12 +1746,22 @@
   function ansToggle() {
     if (keyUrl()) { if (onQuestion()) location.assign(keyUrl() + '&reveal=1#slide=' + (cur() + 1)); return false; }
     const S = ansScope(); if (!S) return false;
-    // an answers slide (Warm-up, Check, You Do answers): every answer at once, then all hidden again (Tim 23 Dec)
+    // an answers slide (Warm-up, Check, You Do answers): the answer in focus, or every answer at once, then hidden again
     if (S.steps) { const on = S.steps.some(x => x.classList.contains('stephide')); S.steps.forEach(x => x.classList.toggle('stephide', !on)); return on; }
+    if (S.parts) {
+      const was = partsOn(S), on = !ansShown();
+      showParts(S, S.one < 0 ? (on ? S.all.map((c, i) => i) : []) : on ? [...was, S.one] : was.filter(i => i !== S.one)); return on;
+    }
     if (S.line && S.kind === 'slide') { S.line.hidden = !S.line.hidden; if (S.line.hidden) hideIn(S.root); else fillLine(S); return !S.line.hidden; }
+    if (S.cells) {
+      if (ansShown()) { S.cells.forEach(p => { if (isRev(p)) hideIn(p); }); return false; }
+      let n = 0; S.cells.forEach(p => { n += isRev(p) ? 1 : revealIn({ kind: S.kind, root: p, probs: [p] }); });
+      if (!n) { toast('No answer is stored for this problem.'); return false; }
+      if (S.kind === 'sheet') watchSheet(S.root);
+      return true;
+    }
     if (S.root.getAttribute('data-mg-rev') === '1') { hideIn(S.root); return false; }
     if (!revealIn(S)) { toast('No answer is stored for this problem.'); return false; }
-    if (S.kind === 'sheet') watchSheet(S.root);
     return true;
   }
   // the PDF view: a page's answers hide again once another page is the one shown (as a slide's do when it is left)
@@ -1725,13 +1769,17 @@
   function watchSheet(root) {
     sheetRev = root; clearInterval(sheetT);
     sheetT = setInterval(() => {
-      const r = sheetRev, sc = isSheet() ? ansScope() : null;
-      if (!r || !r.isConnected || r.getAttribute('data-mg-rev') !== '1') { sheetRev = null; clearInterval(sheetT); return; }
-      if (!sc || sc.root !== r) { hideIn(r); sheetRev = null; clearInterval(sheetT); try { window.AwsajPlayer.answer.sync(); } catch (e) { } }
+      const r = sheetRev, sc = isSheet() ? ansScope() : null, on = r && r.isConnected ? [...r.querySelectorAll('[data-q][data-mg-rev="1"]')] : [];
+      if (!on.length) { sheetRev = null; clearInterval(sheetT); return; }
+      if (!sc || sc.root !== r) { on.forEach(hideIn); sheetRev = null; clearInterval(sheetT); try { window.AwsajPlayer.answer.sync(); } catch (e) { } }
     }, 400);
   }
   // leaving a slide: its answers hide again (as the answer line does)
-  function ansReset() { document.querySelectorAll('#stage section[data-mg-rev="1"], #ydpop [data-mg-rev="1"]').forEach(r => { if (r.matches('section, .ypi, #ydpop')) hideIn(r); }); }
+  function ansReset() {
+    // each problem first, then the slide: a problem's mark is not one of the slide's filled boxes
+    [PROB_SEL, 'section, .ypi, #ydpop'].forEach(q => document.querySelectorAll('#stage [data-mg-rev="1"], #ydpop [data-mg-rev="1"]').forEach(r => { if (r.matches(q)) hideIn(r); }));
+    document.querySelectorAll('#stage .ansoff, #stage .lpoff').forEach(x => x.classList.remove('ansoff', 'lpoff'));
+  }
 
   // the key view opened by Show answer (&reveal=1): the answer of the question shown, once the page is ready
   if (/[?&]reveal=1\b/.test(location.search)) {
@@ -1746,6 +1794,6 @@
     setTimeout(rv, 400);
   }
   window.AwsajMagic = { set: setMagic, off, mode: () => mode, color: () => col, setColor: pickCol, trans: () => trans, setTrans, transMax: () => T_MAX, eraseAt,
-    ans: { has: ansHas, shown: ansShown, toggle: ansToggle, reset: ansReset, cellShow, cellHide: hideIn }, stepsAnswer, audit, auditSlide, slideKey, slotsIn, shapesIn, solve, sheetAns, slideAns, clear: clearHere, clearRoot: clearMarks };
+    ans: { has: ansHas, shown: ansShown, toggle: ansToggle, reset: ansReset, one: oneAt, cellShow, cellHide: hideIn }, stepsAnswer, audit, auditSlide, slideKey, slotsIn, shapesIn, solve, sheetAns, slideAns, clear: clearHere, clearRoot: clearMarks };
   sync();
 })();

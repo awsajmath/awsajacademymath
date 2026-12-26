@@ -545,11 +545,11 @@
   window.addEventListener('resize', fit); fit();
 
   function secOf(i) { return (slides[i] && slides[i].dataset.sec) || ''; }
-  // answer slides: every answer starts hidden, also when the class comes back to the slide (Tim 23 Dec). They appear one at
-  // a time (next / → / click on a question), or all together with Show answer (magic.js, answer.steps)
+  // answer slides: every answer starts hidden, also when the class comes back to the slide (Tim 23 Dec). Only Show answer
+  // shows them (Tim 26 Dec: Next, the arrows and a tap never do): the problem in focus, or all of them on the whole slide
+  // (magic.js, answer.steps)
   const STEP_SEL = '.aval, .ylist.ans .a';
   function steps() { return [...slides[cur].querySelectorAll(STEP_SEL)]; }
-  function revealNext() { const h = steps().find(x => x.classList.contains('stephide')); if (h) { h.classList.remove('stephide'); syncAns(); } return !!h; }
   // picking a problem: slides with several problems (warm-up, check, You Do, exit) glow yellow on the picked one,
   // and its Guide D note glows too. ↑ / ↓ (or the ▲ ▼ buttons) step through problems with any tool on, pen included.
   const PROB_SEL = '.wcell, .acell, .ccell, .ylist > li, .ecell';
@@ -558,7 +558,7 @@
   function setPick(n) {
     const ps = probs(); pick = ps.length ? Math.max(0, Math.min(ps.length - 1, n)) : -1;
     ps.forEach((el, k) => el.classList.toggle('picked', k === pick));
-    applyGuidePick(true);
+    applyGuidePick(true); syncAns();
     if (pop >= 0 && pick >= 0 && pick !== pop) openPop(pick);
   }
   function applyGuidePick(scroll) {
@@ -597,8 +597,6 @@
     if (pop >= 0) return stepPop(d);
     if (!probs().length) return d > 0 ? $('next').click() : $('prev').click();
     stepProblem(d);
-    // answer slides: moving onto a problem shows its answer
-    const el = probs()[pick], a = el && el.querySelector(STEP_SEL); if (a) { a.classList.remove('stephide'); syncAns(); }
   }
   /* the Short lesson (short.js, Tim 12 Dec): a slide left out of the short path is stepped over by Next, Back and the
      arrows (a jump from Contents still opens it); the count reads "4 / 9" */
@@ -1280,16 +1278,11 @@
   // what the big view shows: the You Do templates, or (Tim, 5 Dec) the problem boxes of any slide with several problems
   // (warm-up, check, exit, answers): a tap on a box shows it big
   const popList = () => { const ts = popTpl(); return ts.length ? ts : probs(); };
-  // the big view on an answer slide (Tim 16 Dec): the tap that opens it also shows that problem's answer on the slide (an
-  // answer slide's tap-to-show), and Next in the big view walked on. After Close the slide's answers are as they were
-  // before the tap, so no answer stays on show that the class has not reached yet
-  let popRev = null, downRev = null;
-  const revNow = () => ({ cur, at: performance.now(), l: steps().map(x => !x.classList.contains('stephide')) });
   function openPop(n) {
     const ts = popList(); if (!ts.length || mode !== 'slides') return false;
-    if (pop < 0) popRev = downRev && downRev.cur === cur && performance.now() - downRev.at < 2000 ? downRev : revNow();
     pop = Math.max(0, Math.min(ts.length - 1, n));
-    const body = popEl.querySelector('.ypi');
+    const body = popEl.querySelector('.ypi'), hideAns = r => { const m = MANS(); if (m && m.cellHide) m.cellHide(r); };
+    hideAns(body);                      // the next problem in the big view starts with its answer hidden
     const it = ts[pop];
     popEl.classList.remove('yppic', 'ypgen'); popHead.classList.remove('yppic', 'ypgen'); popHead.querySelectorAll('.ypgtools').forEach(x => x.remove());
     if (it.tagName === 'TEMPLATE') { popEl.classList.remove('ypcell'); body.replaceChildren(it.content.cloneNode(true)); }
@@ -1297,7 +1290,7 @@
       // a copy of the box inside a copy of its grid (the slide's styles are written for "grid > box"), at its own size
       popEl.classList.add('ypcell');
       const grid = document.createElement(it.parentElement.tagName); grid.className = it.parentElement.className; grid.classList.add('ypgrid');
-      const c = it.cloneNode(true); c.classList.remove('picked'); c.removeAttribute('id'); c.querySelectorAll('[id]').forEach(x => x.removeAttribute('id'));
+      const c = it.cloneNode(true); c.classList.remove('picked', 'wshow'); hideAns(c); c.removeAttribute('id'); c.querySelectorAll('[id]').forEach(x => x.removeAttribute('id'));
       // its size as on the slide (a fill-mode box's own rule is height:auto!important, and its content is placed
       // absolutely: without this the copy collapsed to a thin strip, Tim 6 Dec)
       c.style.width = it.offsetWidth + 'px'; c.style.setProperty('height', it.offsetHeight + 'px', 'important'); c.style.margin = '0';
@@ -1394,8 +1387,6 @@
   function closePop(quiet) {
     if (popM) { popM.remove(); popM = null; popSrc = null; }
     if (pop < 0) return false;
-    if (popRev && popRev.cur === cur) { const st = steps(); if (st.length === popRev.l.length) { st.forEach((x, i) => x.classList.toggle('stephide', !popRev.l[i])); syncAns(); } }
-    popRev = null;
     pop = -1; popEl.hidden = true; popHead.hidden = true; document.body.classList.remove('popopen'); popEl.classList.remove('yppic', 'ypgen'); popHead.classList.remove('yppic', 'ypgen');
     popHead.querySelectorAll('.ypgtools').forEach(x => x.remove());
     if (!quiet) redraw();
@@ -1827,12 +1818,7 @@
     if (was.length || wasP.length) hpush(() => put(was.slice(), wasP.slice()), () => put([], []));
   };
   $('prev').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() - 1) : pop >= 0 ? stepPop(-1) : stepSlide(-1);
-  $('next').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() + 1) : pop >= 0 ? stepPop(1) : (revealNext() || stepSlide(1));
-  // click a question on an answer slide to show just its answer
-  slides.forEach(sl => sl.querySelectorAll(STEP_SEL).forEach(a => {
-    const box = a.closest('.acell, .ccell, li') || a;
-    box.addEventListener('click', () => { if (tool === 'point') { a.classList.remove('stephide'); syncAns(); } });
-  }));
+  $('next').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() + 1) : pop >= 0 ? stepPop(1) : stepSlide(1);
   // a picture view closes on a tap outside it (on the slide area around it)
   window.addEventListener('pointerdown', e => {        // window, capture: before A+'s camera takes the tap
     if (pop < PIC_BASE || tool !== 'point') return;
@@ -1853,7 +1839,6 @@
     const cell = pic.closest(PROB_SEL); if (cell) { const k = probs().indexOf(cell); if (k >= 0) setPick(k); }
     if (openPicture(pic)) e.stopPropagation();
   }, true);
-  stage.addEventListener('pointerdown', () => { if (pop < 0) downRev = revNow(); }, true);   // the answers before a tap (popRev)
   slides.forEach((sl, si) => sl.querySelectorAll(PROB_SEL).forEach((el, k) => el.addEventListener('click', e => {
     if (tool !== 'point' || si !== cur || /\bmg-(color|answer)\b/.test(document.body.className)) return;   // the magic pens use the tap
     if (dragged(e)) return;

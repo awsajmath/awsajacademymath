@@ -500,7 +500,6 @@ html[data-look=dark][data-nf=home] .tb.on::after{box-shadow:0 0 0 1.5px #000;col
 html[data-look=dark][data-nf=home] .tb:focus-visible,html[data-look=dark][data-nf=home] .logo:focus-visible{outline:3px solid #8FB8F0}
 html[data-look=dark][data-nf=home] .poster{border:3px solid #A39887;box-shadow:6px 6px 0 #000}
 html[data-look=dark][data-nf=home] .pg{color:#1A1614}
-html[data-look=dark][data-nf=home] .how{border:2px solid #A39887;background:#36302B;color:#F6EEDC;box-shadow:3px 3px 0 #000}
 html[data-look=dark][data-nf=home] .gp.on{border-color:#A39887}
 html[data-look=dark][data-nf=home] .lvsel{background:#36302B;color:#F6EEDC}
 html[data-look=dark][data-nf=home] .door{background:#27221F;border:3px solid #A39887;box-shadow:6px 6px 0 #000}
