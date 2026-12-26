@@ -22,7 +22,9 @@ add(1, 'guide-1-lights-camera-lesson', 'Lights, camera, lesson!', 'A lesson on t
  'The site opens on today\'s lesson. One tap on Teach and the lesson is on the board, with the words to say beside it.', f"""
 <h2>1. Open today's lesson</h2>
 <ul>
-<li>The site opens on <b>Today</b>. The first time, type your name and tap your grade (tap two or more if you teach several). It stays on this device only.</li>
+<li>The first time, press <b>Start</b> on the yellow <b>Set up my groups</b> bar: 4 short steps: your name (and every grade you teach), the week, the strand assessment, your groups. It stays on this device only.</li>
+<li>No pathway to pick on day one: every class starts on the Grade level pathway, and the strand assessment shows who needs Intervention (Guide 2).</li>
+<li>Then the site opens on <b>Today</b>.</li>
 <li>Teach more than one grade? Tap the grade chip beside <b>Today</b> to switch.</li>
 <li><b>Teach</b> opens the lesson. <b>Parts</b> opens one part on its own. <b>Stations</b> plans a rotation. <b>Mark taught</b> when you are done.</li>
 <li>Another day's lesson: <b>Choose another lesson</b>, or <b>This week</b> under it.</li>
@@ -58,7 +60,8 @@ add(2, 'guide-2-pick-your-path', 'Pick your path', 'The two pathways, units and 
  'Every unit, each strand: the assessment recommends a stream, and you decide with the grade band teacher leaders.', f"""
 <h2>1. Grade level pathway</h2>
 <ul>
-<li>The default: the class's own unit, taught to the whole class. Home, then your grade.</li>
+<li>Where every class starts: the class's own unit, taught to the whole class. Home, then your grade.</li>
+<li>Nobody is placed in advance. The pathway is decided <b>per unit and per strand</b>, from the strand assessment at the start of the unit: a student can be Grade level in one strand and Intervention in another.</li>
 <li>Pacing: <b>Standard</b> (about 4 new steps a week), <b>Priority</b> (about 3) or <b>Essential</b> (2 grade level lessons a week).</li>
 <li>Flex one or two grades up or down for a group or a lesson.</li>
 <li>Assessed at grade level and marked on the report card.</li>
@@ -67,7 +70,7 @@ add(2, 'guide-2-pick-your-path', 'Pick your path', 'The two pathways, units and 
 <ul>
 <li>Generally 3 or more grades behind in the unit's strand. K to Grade 2: students who cannot access the current curriculum.</li>
 <li>8 strands, each a ladder from PK4 to Grade 5. Same unit length as the class. Taught by the teacher or an instructional assistant. Not marked: the report card comment names the level.</li>
-<li><b>Critical path</b>: the power standard steps and the links that lead to them. <b>Full chain</b>: every step.</li>
+<li><b>Short path</b>: the power standard steps and the links that lead to them. <b>Full path</b>: every step.</li>
 </ul>
 {fig('ladder.jpg', 'A strand ladder: the strand assessment on top, then one rung per grade.')}
 <h2>3. A rung, first day to last day</h2>
@@ -111,7 +114,7 @@ add(3, 'guide-3-show-what-you-know', 'Show what you know', 'Assessments: what, w
 <tr><th>Assessment</th><th>When</th><th>What it checks</th></tr>
 <tr><td><b>Strand assessment</b></td><td>Before each unit</td><td>Placement in the unit's strand. Form A and Form B take turns. About 12 minutes.</td></tr>
 <tr><td><b>Unit assessment</b></td><td>Pre: first day. Post: last day.</td><td>The unit's lessons in your pacing. About 6 to 10 minutes; the key gives the time.</td></tr>
-<tr><td><b>Grade N Intervention assessment</b></td><td>Before and after a rung</td><td>The critical path of that rung. The papers still say "Rung assessment".</td></tr>
+<tr><td><b>Grade N Intervention assessment</b></td><td>Before and after a rung</td><td>The short path of that rung. The papers still say "Rung assessment".</td></tr>
 <tr><td><b>Weekly quiz</b></td><td>Once a week</td><td>6 or 7 questions, with review. Pilot: Counting and Place Value.</td></tr>
 <tr><td><b>CCSS domain assessment</b></td><td>End of each domain</td><td>The red outline diamond on the sequence bar.</td></tr>
 </table>
