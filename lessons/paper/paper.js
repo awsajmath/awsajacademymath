@@ -498,9 +498,14 @@
     if (cells.length !== n) return null;
     // the paper's next line in this question already has a box or choices for the answer
     const answerAfter = el => { const l = [...el.closest('.cell').querySelectorAll('.ans, .frame, .choices, .chl5, .drawbox, svg')]; return l.some(x => el.compareDocumentPosition(x) & 4 && (!x.matches('.frame, .ans') || x.querySelector('.box, .pick'))); };
+    // the key: the words to circle that the paper's own key rings in red (_kit/tests/key_rings.py writes rings.json)
+    const PICK = '.pick, span[style*="border:1px solid"]';
+    let rings = null;
+    if (isKey && cells.some(c => c.querySelector(PICK))) try { rings = (await getJSON(site('lessons/paper/rings.json')))[h.replace(/^lessons\/tests\//, '').replace(/\.html$/, '')]; } catch (e) { rings = null; }
     const numOf = c => { const x = c.querySelector('.qh .num, .num'); return x ? x.textContent.trim() : ''; };
-    return cells.map(c => {
-      const parts = [];
+    return cells.map((c, ci) => {
+      const parts = [], mine = [...c.querySelectorAll(PICK)], ring = rings && rings[ci + 1];
+      if (ring && ring[0] === mine.map(x => x.textContent.trim()).join('|')) ring[1].forEach(i => mine[i].setAttribute('data-ring', ''));
       c.querySelectorAll(LINES).forEach(el => {
         const up = el.parentElement.closest(LINES);
         if ((up && c.contains(up)) || el.closest('.qh, .prompt, .cpr')) return;
@@ -520,7 +525,7 @@
           });
           cl.querySelectorAll('svg').forEach(x => x.remove());
           // words to circle: .pick, or a word or sign with its own border ("50 (+) / (−) 16")
-          cl.querySelectorAll('.pick, span[style*="border:1px solid"]').forEach(x => { x.className = 'pp-pick'; });
+          cl.querySelectorAll(PICK).forEach(x => { x.className = 'pp-pick' + (x.hasAttribute('data-ring') ? ' pp-right' : ''); x.removeAttribute('data-ring'); });
           cl.querySelectorAll('.wl').forEach(x => { x.className = 'pp-wl'; });
           // a calculation the paper leaves room under ("85 cm − 13 cm =") gets its answer box on the slide
           if (/=\s*$/.test(cl.textContent) && !cl.querySelector('.pp-box') && !answerAfter(el)) cl.insertAdjacentHTML('beforeend', ' ' + wideBox(null));
@@ -863,12 +868,22 @@
   const isDigits = s => /^\d[\d,]*$/.test(String(s || '').trim());
   // an answer the digit boxes can hold: a whole number, a decimal, a time, a number below 0, or a sign (<, > or =)
   const fitsBoxes = s => /^(?:[−-]?\d[\d,]*(?:[.:]\d+)?|[<>=])$/.test(String(s || '').trim());
-  // the key: the right word of each line of words to circle ("True" / "False"), when the answer names one for each line
+  // the key: the right words to circle ("True" / "False") that the paper's own key does not ring (paperCells), read from the
+  // answer: one part of the answer for each line of words, or, for "light, small, short", each word that is a whole part
   function markPicks(o) {
-    const L = o.parts.filter(p => p.t === 'ans' && /class="pp-pick"/.test(p.h)); if (!L.length) return;
-    const all = String(o.answer), as = L.length === 1 ? [all] : all.split(/\s*(?:[;·|]|,(?=\s*[A-Z<>=]))\s*/); if (as.length !== L.length) return;
-    L.forEach((p, i) => { const a = plain(as[i]).toLowerCase();
-      p.h = p.h.replace(/<span class="pp-pick">([^<]*)<\/span>/g, (m, w) => { const x = plain(w).toLowerCase(); return x && (a === x || a.indexOf(x + '.') === 0 || a.indexOf(x + ',') === 0) ? m.replace('"pp-pick"', '"pp-pick pp-right"') : m; }); });
+    const L = o.parts.filter(p => p.t === 'ans' && /class="pp-pick/.test(p.h)); if (!L.length || L.some(p => /pp-pick pp-right/.test(p.h))) return;
+    const lc = x => plain(x).toLowerCase().replace(/[.\s]+$/, '').trim(), all = String(o.paper_answer != null && o.paper_answer !== '' ? o.paper_answer : o.answer), segs = all.split(/\s*(?:[;·|]|,(?!\d))\s*/).map(lc);
+    const has = (a, x) => new RegExp('(^|[^a-z])' + x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[^a-z])').test(a);
+    const words = p => [...p.h.matchAll(/<span class="pp-pick">([^<]*)<\/span>/g)].map(m => lc(m[1])).filter(Boolean);
+    const mark = (p, ok) => { if (words(p).every(ok)) return; p.h = p.h.replace(/<span class="pp-pick">([^<]*)<\/span>/g, (m, w) => lc(w) && ok(lc(w)) ? m.replace('"pp-pick"', '"pp-pick pp-right"') : m); };
+    // one word of a line is named in its part of the answer, and only one: that word
+    const one = (p, a) => { const W = words(p), in1 = W.filter(x => a === x || a.indexOf(x + '.') === 0), in2 = W.filter(x => has(a, x) && !W.some(y => y !== x && y.length > x.length && has(y, x) && has(a, y)));
+      // "30 + / − 10 = ?" with the answer "30 − 10 = ?": the sign that makes the line in the answer
+      const sg = p.h.match(/([\d,.]+)\s*<span class="pp-pick">([+−×÷-])<\/span>\s*\/\s*<span class="pp-pick">([+−×÷-])<\/span>\s*([\d,.]+)/), in3 = sg ? [sg[2], sg[3]].filter(x => a.replace(/\s/g, '').indexOf(sg[1] + x + sg[4]) >= 0) : [];
+      const r = in3.length === 1 ? in3[0] : in1.length === 1 ? in1[0] : in2.length === 1 && /[a-z]/.test(in2[0]) ? in2[0] : null; if (r) mark(p, x => x === r); return !!r; };
+    if (L.length > 1 && segs.length === L.length) { L.forEach((p, i) => one(p, segs[i])); return; }
+    if (segs.length > 1 && L.some(p => words(p).some(x => segs.indexOf(x) >= 0))) { L.forEach(p => mark(p, x => segs.indexOf(x) >= 0)); return; }
+    if (L.length === 1) one(L[0], lc(all));
   }
   // a question card drawn from the item (items with no cut-out): number, words, the focus picture, the answer room.
   // Key view only (o.answer is there): the right choice and the box digits are written in, shown at the last step.
@@ -953,7 +968,7 @@
     const raw = String(o.paper_answer != null && o.paper_answer !== '' ? o.paper_answer : o.answer || '');
     const fin = isDigits(raw) ? digitBox(0, raw) : `<b>${esc(raw)}</b>`;
     return `<div class="pp-kp" data-n="${st.length}" data-k="0" data-steps="${esc(JSON.stringify(st))}"><div class="pp-kh"><b>Show steps</b><span class="pp-of">Step 0 of ${st.length}</span></div>` +
-      `<ol class="pp-steps">${st.map((x, i) => `<li class="pp-step" style="--sc:${x.color}"><span class="pp-sn">${i + 1}</span><span class="pp-sw">${esc(x.what)}</span>${x.chg ? `<span class="pp-sc">${esc(x.chg)}</span>` : ''}</li>`).join('')}</ol>` +
+      `<ol class="pp-steps">${st.map((x, i) => `<li class="pp-step" style="--sc:${x.color}"><span class="pp-sn">${i + 1}</span><span class="pp-sw">${esc(x.what)}</span>${x.chg ? `<span class="pp-sc${String(x.chg).length > 22 ? ' pp-long' : ''}">${esc(x.chg)}</span>` : ''}</li>`).join('')}</ol>` +
       `<div class="pp-kb"><button type="button" data-step="back">Back a step</button><button type="button" data-step="next" class="pp-go">Next step</button><button type="button" data-step="start">Start over</button></div>` +
       `<div class="answer pp-ans" hidden><span>Answer</span> ${fin}</div></div>`;
   }
@@ -1776,11 +1791,14 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
       S.querySelectorAll('.pp-side .pp-fig svg').forEach(sv => sizeAxisLabels(sv, px));
       S.querySelectorAll('.pp-card .pp-circle').forEach(spaceOut);
       S.querySelectorAll('.pp-card.pp-wide').forEach(fitWide); };
-    // words to circle stand apart, so "flat face" and "corner" do not read as one line
+    // words to circle stand apart, so "flat face" and "corner" do not read as one line; long ones go under each other
     function spaceOut(c) {
       if (c.dataset.fit || c.querySelector('svg, .pp-chpic')) return; c.dataset.fit = 1;
-      const near = () => { const k = c.getBoundingClientRect().width / (c.offsetWidth || 1) || 1; return [...c.children].some((e, i, L) => { const a = e.getBoundingClientRect(), n = L[i + 1] && L[i + 1].getBoundingClientRect(); return n && n.top < a.bottom && n.left - a.right < 60 * k; }); };
-      const px = parseFloat(getComputedStyle(c).fontSize); for (let z = 0.94; z > 0.42 && near(); z -= 0.06) c.style.fontSize = Math.round(px * z) + 'px';
+      const px = parseFloat(getComputedStyle(c).fontSize), K = [...c.children], rect = e => e.getBoundingClientRect();
+      const bad = () => { const k = rect(c).width / (c.offsetWidth || 1) || 1, fs = parseFloat(getComputedStyle(c).fontSize);
+        return K.some((e, i) => { const a = rect(e), n = K[i + 1] && rect(K[i + 1]); return (!e.querySelector('*') && a.height > 2.4 * fs * k) || (n && (n.top >= a.bottom || n.left - a.right < 60 * k)); }); };
+      let z = 1; while (bad() && z > 0.62) { z -= 0.06; c.style.fontSize = Math.round(px * z) + 'px'; }
+      if (bad()) { c.classList.add('pp-stack'); c.style.fontSize = Math.min(px, 64) + 'px'; }
     }
     // a question with many lines: its words, boxes and choices get smaller together until all of it is in its card and its
     // drawings keep a size the class can read (26 Dec: three "True False" lines ran out of the card)

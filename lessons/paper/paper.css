@@ -161,3 +161,6 @@ section[data-sec="Homework"] .pp-fpic svg{width:100%!important;height:100%!impor
 /* a challenge task: its picture is the whole slide */
 #stage section.pp-full>.bar{display:none}#stage section.pp-full>.pp-body{position:absolute;inset:0;margin:0;padding:0}
 .pp-full .pp-pic img{width:100%;height:100%;border-radius:0;box-shadow:none}
+/* a long answer in the steps wraps in its panel, so the question keeps its room; long choices go under each other */
+.pp-kp{min-width:0}.pp-sc.pp-long{white-space:normal;min-width:0;overflow-wrap:break-word}.pp-step:has(.pp-long){flex-wrap:wrap}
+.pp-circle.pp-stack{flex-direction:column;align-items:flex-start;justify-content:space-evenly;gap:8px;line-height:1.2}

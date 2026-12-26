@@ -36,7 +36,7 @@ const look = ([html, isKey]) => {
       kids.forEach(e => { const b = e.getBoundingClientRect(); if (b.top < R.top - 3 * k || b.bottom > R.bottom + 3 * k || b.left < R.left - 3 * k || b.right > R.right + 3 * k || (e.matches('.pp-ch') && b.top < B.bottom)) say('over', e.className + ' ' + Math.round((b.bottom - R.bottom) / k) + ' below, ' + Math.round((b.right - R.right) / k) + ' right'); });
       kids.forEach((e, n) => kids.slice(n + 1).forEach(f => { const a = e.getBoundingClientRect(), b = f.getBoundingClientRect(), x = Math.min(a.right, b.right) - Math.max(a.left, b.left), y = Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top);
         if (x > 6 * k && y > 8 * k) say('over', e.className + ' on ' + f.className); }));
-      s.querySelectorAll('.pp-circle').forEach(c => [...c.children].forEach((e, n, L) => { const a = e.getBoundingClientRect(), b = L[n + 1] && L[n + 1].getBoundingClientRect(); if (b && b.top < a.bottom && b.left - a.right < 24 * k) say('over', 'choices touch: ' + c.textContent.slice(0, 60)); }));
+      s.querySelectorAll('.pp-circle').forEach(c => [...c.children].forEach((e, n, L) => { const a = e.getBoundingClientRect(), b = L[n + 1] && L[n + 1].getBoundingClientRect(); if (b && b.top < a.bottom - 2 * k && b.bottom > a.top && b.left - a.right < 24 * k) say('over', 'choices touch: ' + c.textContent.slice(0, 60)); }));
       const lines = kids.filter(e => !e.matches('.pp-fig')).map(e => words(e.textContent).join(' ')).filter(t => t.split(' ').length > 2);
       lines.forEach((t, n) => { if (lines.indexOf(t) !== n) say('twice', t.slice(0, 80)); });
       if (c && !isKey) {
