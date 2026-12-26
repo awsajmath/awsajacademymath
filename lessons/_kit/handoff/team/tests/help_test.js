@@ -38,7 +38,7 @@ const A = [
   ['lesson', LES, 0, nx(2)],
   ['support', LES, 0, async p => { await nx(2)(p); await p.click('.ap-tab[data-id=support]'); }], ['tools', LES, 0, async p => { await nx(2)(p); await p.click('.ap-tab[data-id=tools]'); }],
   ['tool', LES, 0, async p => { await nx(3)(p); await p.locator('.g3mtb:visible').first().click(); await wait(p, 1500); }],
-  ['pdf', LES, 0, p => p.click('[data-lv=pdf]')], ['resources', LES, 0, p => p.click('#apRes')], ['corrections', LES, 0, async p => { await p.click('#flFin'); await wait(p, 500); await p.click('.fe-tm'); }], ['print-lesson', LES, 0, p => p.click('#apHdrPrint')],
+  ['pdf', LES, 0, p => p.click('[data-lv=pdf]')], ['resources', LES, 0, p => p.click('#apRes')], ['corrections', LES, 0, async p => { await p.click('#flFin'); await wait(p, 500); await p.click('.fe-t.tm button'); }], ['print-lesson', LES, 0, p => p.click('#apHdrPrint')],
   ['stations', LES, 0, p => p.click('#stChip')], ['finish', LES, 0, p => p.click('#flFin')], ['more', LES, 0, p => p.click('#sbMoreBtn')], ['clock', LES, 0, p => p.click('#coachChip')],
   ['steps', LES, 0, async p => { await nx(3)(p); await p.locator('.g3show:visible').first().click(); await wait(p, 900); }],
   ['nf-lesson', LES, 0, async p => { await p.click('#aphdr [data-sw=nf]'); await wait(p, 1200); }]

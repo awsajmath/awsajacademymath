@@ -442,7 +442,10 @@ html[data-look=dark] #guide .g3echob[aria-pressed=true]{background:#8FB8F0;color
 html[data-look=dark] #guide .g3m-echo{--mc:#8FB8F0}
 html[data-look=dark] #guide .g3must .g3l.g3m-echo{background:#22344D}
 html[data-look=dark] #guide .g3m-echo .st-n{color:#8FB8F0}
-/* Must say: what to bring, on one line at the top (audit #36, 26 Dec) */
-#guide .g3must .g3mmat{margin:0 0 7px;padding:4px 11px;border:2px solid #6B6158;border-radius:10px;background:#F6F1E7;font:600 16px/1.25 Lexend,sans-serif;color:#1A1614}
+/* Must say: what to bring, one line under Best tools (audit #36; Tim, 27 Dec) */
+#guide .g3must .g3mmat{margin:0 0 5px;padding:3px 11px;border:2px solid #6B6158;border-radius:10px;background:#F6F1E7;font:600 16px/1.25 Lexend,sans-serif;color:#1A1614}
 #guide .g3must .g3mmat b{margin-right:5px;font-weight:800;color:#5A3D00}
 html[data-look=dark] #guide .g3must .g3mmat{background:var(--lk-box);border-color:#A39887;color:var(--lk-text)}html[data-look=dark] #guide .g3must .g3mmat b{color:#F6C96A}
+#guide .g3must.tight .g3m2{margin-bottom:5px}#guide .g3must.tight .g3m2 button{min-height:40px}
+#guide .g3must.tight :is(.g3mt,.g3l,.g3mmat){margin-bottom:3px}#guide .g3must.tight :is(.g3l,.g3mmat){padding-top:1px;padding-bottom:2px}
+#guide .g3must.tight .g3l p{font-size:16px;line-height:1.2}

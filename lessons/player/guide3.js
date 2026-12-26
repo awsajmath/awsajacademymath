@@ -818,7 +818,7 @@
     const keep = S.filter((t, i) => { const W = [...stems(t)]; return i === S.length - 1 || /^(yes|no|true|false)\b/i.test(t) || W.filter(w => said.has(w)).length < W.length * .6; });
     return keep.length < S.length ? keep.join(' ') : ok;
   }
-  // mat: the problem's Materials line, first of all, only when it needs something (audit #36, 26 Dec)
+  // mat: the problem's Materials line, only when it needs something; mustTop puts the buttons and Best tools over it (Tim, 27 Dec)
   function mustCard(L, h, lab, mat) {
     const M = mustLines(L, h), d = document.createElement('div'); d.className = 'g3own g3must'; d.dataset.words = M.words;
     let first = true; const box = (c, name, body) => { const t = `<div class="g3l g3m-${c}"><span class="g3k">${name}</span>${first ? lab : ''}${body}</div>`; first = false; return t; };
@@ -849,7 +849,7 @@
     const two = document.createElement('div'), box = document.createElement('div'), row = document.createElement('div');
     two.className = 'g3m2'; box.className = 'g3mt'; row.className = 'g3mtr'; box.setAttribute('role', 'group'); box.setAttribute('aria-label', 'Best tools');
     box.innerHTML = '<div class="g3mth2"><i aria-hidden="true">★</i>Best tools</div>'; box.appendChild(row);
-    const mm = must.querySelector('.g3mmat'); if (mm) mm.after(two, box); else must.prepend(two, box);
+    must.prepend(two, box);
     // in sight: on the screen (not folded away) and on the Guide tab (the other tabs hide its pane, class "on")
     let near = false; const see = () => { const b = two.querySelector('.g3show'); showSeen(!!b && near && getComputedStyle(b).visibility === 'visible'); };
     mustIO = new IntersectionObserver(E => { near = E[E.length - 1].isIntersecting; see(); });
@@ -871,6 +871,9 @@
         return `<button type="button" class="g3mtb" title="${esc(b.title || 'Open it with this problem')}"><span class="g3mtn">${i + 1}</span>${ic ? `<span class="g3mti" aria-hidden="true">${esc(ic)}</span>` : ''}<span>${esc(t.slice(ic.length).trim())}</span></button>`; }).join(''), () => tools);
       row.dataset.n = tools.length;          // equal buttons that fill their rows (guide3.css; Tim, 26 Dec: "2x2, not one by itself")
       two.hidden = !big.length; box.hidden = !tools.length;
+      // too long for the screen: a little closer together, so nothing scrolls away
+      must.classList.remove('tight'); let sc = must.parentElement; while (sc && !/auto|scroll/.test(getComputedStyle(sc).overflowY)) sc = sc.parentElement;
+      if (sc && sc.clientHeight && sc.scrollHeight > sc.clientHeight + 1) must.classList.add('tight');
       mustIO.disconnect(); const sb = two.querySelector('.g3show'); if (sb) mustIO.observe(sb); else showSeen(false);
     };
     mustFill();
