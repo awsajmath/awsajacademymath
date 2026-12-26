@@ -8,9 +8,9 @@
   const BL = '#7A9AC2', BD = '#1F4E8C', YE = '#F6C96A', PE = '#F2C8A0', INK = '#1A1614', RED = '#C62828', ANS = '#0D47A1', LT = '#EAF1FB', HI = '#FFF1C9', GN = '#8DBB8F', GR = '#D6CDBD';
   const COL = { b: BL, y: YE, r: '#E58A84', g: GN, p: '#B79AD0', o: '#F0A45D', w: '#fff', n: '#A9A29A', k: '#5B534C', l: LT, h: HI }, col = c => COL[c] || c || BL;
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const r1 = v => Math.round(v * 10) / 10, len = s => [...String(s)].reduce((a, c) => a + (/[ilI.,:'’1 ]/.test(c) ? .36 : /[mwMW%]/.test(c) ? .88 : .58), 0);
+  const r1 = v => Math.round(v * 10) / 10, len = s => [...String(s)].reduce((a, c) => a + (/[ilI.,:'’ ]/.test(c) ? .36 : /[mwMW%]/.test(c) ? .88 : .58), 0);
   const plain = (x, y, s, z, c, an, e) => `<text x="${r1(x)}" y="${r1(y)}" font-size="${z}" fill="${c || INK}" text-anchor="${an || 'middle'}" font-family="Andika,Lexend,sans-serif" font-weight="700" ${e || ''}>${esc(s)}</text>`;
-  const FR = /^([+−×÷=<>] ?\d* ?|−?\d+ )?(\d+|\?)\/(\d+|\?)$/;
+  const FR = /^([+−×÷=<>] ?(?:\d+ )?|−?\d+ )?(\d+|\?)\/(\d+|\?)$/;
   // text; "3/4" and "2 3/4" are written one number over the other. y = the baseline
   function T(x, y, s, z, c, an) {
     s = String(s == null ? '' : s); const m = s.match(FR); if (!m) return plain(x, y, s, z, c, an);
@@ -114,7 +114,7 @@
     return null;
   }
   function shape(o) {
-    const f = col(o.c || 'b'), t = o.t; let s = solid(t, f), P = null; if (s) return s;
+    const f = col(o.c || 'b'), t = o.t; let s = solid(t, f), P = null; if (s) return (o.rot ? `<g transform="rotate(${o.rot} 50 50)">${s}</g>` : s) + (o.x ? X(8, 8, 84, 84) : '');
     if (t === 'circle') s = `<circle cx="50" cy="50" r="44" fill="${f}" stroke="${INK}" stroke-width="3"/>`; else if (t === 'oval') s = `<ellipse cx="50" cy="50" rx="48" ry="30" fill="${f}" stroke="${INK}" stroke-width="3"/>`;
     else if (t === 'semicircle') s = FACE('M4 72A46 46 0 0 1 96 72Z', f);
     else { P = o.p || SHP[t] || t; if (typeof P === 'number') { const n = P, a0 = n % 2 ? -90 : -90 + 180 / n; P = Array.from({ length: n }, (_, i) => pol(50, 50, 46, (a0 + i * 360 / n) * D2)); }
@@ -175,9 +175,9 @@
     const every = p.t ? 1 : [1, 2, 5, 10, 20, 50].find(k => (n + 1) / k * (wide((Math.max(Math.abs(p.a), Math.abs(p.b))).toLocaleString('en-US'), 15) + 8) <= W + 20) || 100, lab = p.t || Array.from({ length: Math.floor(n / every) + 1 }, (_, i) => { i *= every; const v = +(p.a + i * p.st).toFixed(4); return [v, v < 0 ? '−' + -v : v.toLocaleString('en-US')]; }), z = lab.length > 1 ? Math.max(12, Math.min(20, 20 * Math.min(...lab.slice(1).map((r, i) => (at(r[0]) - at(lab[i][0])) / ((wide(r[1], 20) + wide(lab[i][1], 20)) / 2 + 7))))) : 20;
     lab.forEach(([v, w]) => { s += T(at(v), up + 26 + z * (FR.test(w) ? 1.15 : .8), w, r1(z), INK); });
     let lo = 0, hi = W + 48; const room = (x, w, z) => { lo = Math.min(lo, x - wide(w, z) / 2 - 4); hi = Math.max(hi, x + wide(w, z) / 2 + 4); }; lab.forEach(([v, w]) => room(at(v), w, z)); (p.m || []).forEach(([v, w]) => room(at(v), w, 21)); (p.j || []).forEach(([a, b, w]) => w && room((at(a) + at(b)) / 2, w, 18));
-    (p.m || []).forEach(([v, w, c]) => { const x = at(v), k = c === 'r' ? RED : BD; s += `<path d="M${r1(x)} ${up - 24}V${up - 4}" stroke="${k}" stroke-width="4"/><path d="M${r1(x)} ${up + 2}l-7 -13h14Z" fill="${k}"/>` + T(x, up - 32, w, 21, k); });
+    (p.m || []).forEach(([v, w, c]) => { const x = at(v), k = c === 'r' ? RED : BD; s += `<path d="M${r1(x)} ${up - 24}V${up - 4}" stroke="${k}" stroke-width="4"/><path d="M${r1(x)} ${up + 2}l-7 -13h14Z" fill="${k}"/>` + T(x, up - (FR.test(w) ? 40 : 32), w, 21, k); });
     (p.j || []).forEach(([a, b, w]) => { const x = at(a), y = at(b), m = (x + y) / 2, d = Math.sign(y - x), h = Math.min(54, 20 + Math.abs(y - x) * .5); s += `<path d="M${r1(x)} ${up + 6}Q${r1(m)} ${r1(up + 6 - h * 1.5)} ${r1(y - d * 3)} ${up}" fill="none" stroke="${BD}" stroke-width="3"/><path d="M${r1(y)} ${up + 8}l${-d * 11} -7l${d * 8} -7Z" fill="${BD}"/>` + (w ? T(m, up + 2 - h * .78 - (FR.test(w) ? 9 : 0), w, 18, ANS) : ''); });
-    const top = (p.m || []).some(r => FR.test(r[1])) || (p.j || []).some(r => FR.test(r[2])) ? 14 : 0; if (lo || top) s = `<g transform="translate(${r1(-lo)} ${top})">${s}</g>`;
+    const top = (p.m || []).some(r => FR.test(r[1])) ? 22 : (p.j || []).some(r => FR.test(r[2])) ? 14 : 0; if (lo || top) s = `<g transform="translate(${r1(-lo)} ${top})">${s}</g>`;
     return [hi - lo, top + up + 34 + z * (lab.some(r => FR.test(r[1])) ? 1.5 : .8), s];
   }
   /* hundred grids: r = [[squares shaded, word, squares in a second color]]; t = 1 cuts it in tenths only */
@@ -232,7 +232,7 @@
   }
   /* part of a number chart: a to b, c in a row, hi = numbers to look at, by = count by */
   function chart(p) {
-    const c = p.c || 10, by = p.by || 1, N = Math.round((p.b - p.a) / by) + 1, W = Math.max(32, len(p.b) * 17 + 8); let s = ''; for (let i = 0; i < N; i++) { const v = p.a + i * by, on = (p.hi || []).includes(v); s += box(3 + (i % c) * W, 3 + Math.floor(i / c) * 32, W, 32, on ? YE : '#fff', 1.6) + plain(3 + (i % c) * W + W / 2, 3 + Math.floor(i / c) * 32 + 22, (p.q || []).includes(v) ? '?' : v, 17, (p.q || []).includes(v) ? RED : INK); } return [Math.min(N, c) * W + 6, Math.ceil(N / c) * 32 + 6, s];
+    const c = p.c || 10, by = p.by || 1, N = Math.round((p.b - p.a) / by) + 1, W = Math.max(32, len(p.b) * 17 + 10); let s = ''; for (let i = 0; i < N; i++) { const v = p.a + i * by, on = (p.hi || []).includes(v); s += box(3 + (i % c) * W, 3 + Math.floor(i / c) * 32, W, 32, on ? YE : '#fff', 1.6) + plain(3 + (i % c) * W + W / 2, 3 + Math.floor(i / c) * 32 + 22, (p.q || []).includes(v) ? '?' : v, 17, (p.q || []).includes(v) ? RED : INK); } return [Math.min(N, c) * W + 6, Math.ceil(N / c) * 32 + 6, s];
   }
   /* a balance: l and r words, t = 'l' or 'r' the side that goes down, '' level; n = [left cubes, right cubes] */
   function balance(p) {
@@ -268,6 +268,6 @@
   const K = { fr: fbars, fc: fcircles, ck: clocks, mo: money, ob: rows, ar: array, gr: groups, sh: shapes, an: angles, ap: parts, bg: graph, nl: ticks, dg: hundred, rl: ruler, tb: table, co: coords, sq: squares, lb: lengths, bm: model, pw: whole, gm: area, dv: divide, hc: chart, bs: balance, jg: jugs, cu: cubes, ms: measured, ln: lines, x: own, s: raw };
   /* side by side (or one under the other): i = [[picture, word] ...] */
   function many(p, draw) { const q = p.i.map(([a, w]) => [draw(a), w]), H = p.v ? 0 : 170; let s = '', x = 2, y = 2, W = 0, M = 0; q.forEach(([[w, h, b], t]) => { const k = p.v ? 1 : Math.min(1.5, H / h), ww = w * k, hh = h * k, tw = t ? wide(t, 21) : 0, c = Math.max(ww, tw); if (p.v) { s += `<svg x="${x}" y="${r1(y)}" width="${r1(ww)}" height="${r1(hh)}" viewBox="0 0 ${r1(w)} ${r1(h)}">${b}</svg>` + (t ? T(x + ww + 10, y + hh / 2 + 7, t, 21, INK, 'start') : ''); y += hh + 12; W = Math.max(W, x + ww + (t ? 12 + tw : 0)); } else { s += `<svg x="${r1(x + (c - ww) / 2)}" y="${r1(y + (H - hh) / 2)}" width="${r1(ww)}" height="${r1(hh)}" viewBox="0 0 ${r1(w)} ${r1(h)}">${b}</svg>` + (t ? T(x + c / 2, H + 26, t, 21) : ''); x += c + 20; W = x - 18; M = Math.max(M, H + (t ? 38 : 4)); } }); return [W + 2, p.v ? y - 8 : M, s]; }
-  const frac = h => h.replace(/(^|[^\d/.])(\d+|\?)\/(\d+|\?)(?![\d/])/g, (_, a, n, d) => `${a}<span class="tm-f"><span>${n}</span><span>${d}</span></span>`);
+  const frac = h => h.replace(/(^|[^\d/.,])(\d+)[ \u00a0](\d+|\?)\/(\d+|\?)(?![\d/])/g, (_, a, w, n, d) => `${a}<span class="tm-fw">${w}\u00a0<span class="tm-f"><span>${n}</span><span>${d}</span></span></span>`).replace(/(^|[^\d/.])(\d+|\?)\/(\d+|\?)(?![\d/])/g, (_, a, n, d) => `${a}<span class="tm-f"><span>${n}</span><span>${d}</span></span>`);
   window.AwsajExitPics = { draw: (p, more) => (p.k === 'm' ? many(p, more) : K[p.k] ? K[p.k](p) : null), frac, T, has: k => k === 'm' || !!K[k] };
 })();

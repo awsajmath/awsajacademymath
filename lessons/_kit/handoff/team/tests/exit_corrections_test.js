@@ -17,6 +17,7 @@ const url = s => `http://localhost:${PORT}/lessons/${s}/index.html?layout=aplus&
 const FIT = () => { const o = [], q = s => document.querySelectorAll('#tmPage ' + s);
   q('.tm-m,.tm-l').forEach(e => { if (e.scrollHeight > e.clientHeight + 1) o.push(e.className + ' scrolls ' + (e.scrollHeight - e.clientHeight)); });
   q('.tm-p,.tm-t,.tm-mean,.tm-ck,.tm-h').forEach(e => { if (e.scrollWidth > e.clientWidth + 1 || e.scrollHeight > e.clientHeight + 1) o.push(e.className + ' cut: ' + e.textContent.slice(0, 40)); });
+  q('.tm-t').forEach(e => { const [a, b] = e.children, w = document.createRange(); w.selectNodeContents(a); if (w.getBoundingClientRect().right > b.getBoundingClientRect().left - 2) o.push('button words touch: ' + a.textContent); });
   q('.tm-p').forEach(e => { const t = e.querySelector('.tm-e'); if (!e.firstElementChild || (t && t.scrollWidth > e.clientWidth + 1)) o.push('picture empty or too wide: ' + e.textContent.slice(0, 30)); });
   q('.tm-p > svg').forEach(v => { const b = v.getBBox(), V = v.viewBox.baseVal; if (b.x < -4 || b.y < -9 || b.x + b.width > V.width + 4 || b.y + b.height > V.height + 9) o.push(`picture outside its box ${[b.x, b.y, b.x + b.width - V.width, b.y + b.height - V.height].map(Math.round)}`); });
   return o; };
