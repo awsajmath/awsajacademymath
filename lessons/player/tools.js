@@ -1232,6 +1232,8 @@
     'tk/pb.js', 'tk/pb_arrowcards.js', 'tk/pb_countingstick.js', 'tk/pb_sharemat.js', 'tk/pb_partmat.js',
     // planned tools, batch C (tk/pc.js: shared helpers and styles for these tools; each registers its own new key)
     'tk/pc.js', 'tk/geoboard.js', 'tk/paperfold.js', 'tk/partition.js', 'tk/matchline.js',
+    // steps many tools can share, asked last (after every plan a tool has of its own)
+    'tk/extrawork.js', 'tk/extra_a_count.js', 'tk/extra_b_groups.js', 'tk/extra_c_parts.js', 'tk/extra_d_shapes.js',
   ];
   if (!window.AwsajTK && document.readyState === 'loading') {
     const me = document.currentScript && document.currentScript.src, put = f => document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, f) + '"><\/script>');
