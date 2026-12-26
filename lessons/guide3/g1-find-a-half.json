@@ -237,20 +237,20 @@
   },
   {
    "n": 27,
-   "say": "Count all the squares. Find half.",
-   "ask": "How many squares are in 1 rectangle?",
-   "look_for": {
-    "right": "Both rectangles have half colored. Any 4 of the 8 squares is half.",
-    "mistake": "Colors 2 squares. That is not half of 8."
-   }
-  },
-  {
-   "n": 28,
    "say": "Half of the number is 6.",
    "ask": "What is 6 + 6?",
    "look_for": {
     "right": "12",
     "mistake": "Writes 3, halving 6."
+   }
+  },
+  {
+   "n": 28,
+   "say": "Count all the squares. Find half.",
+   "ask": "How many squares are in 1 rectangle?",
+   "look_for": {
+    "right": "Both rectangles have half colored. Any 4 of the 8 squares is half.",
+    "mistake": "Colors 2 squares. That is not half of 8."
    }
   }
  ]

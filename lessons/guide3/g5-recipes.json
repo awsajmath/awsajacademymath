@@ -25,6 +25,6 @@
   {"n": 22, "say": "Compare 6 people with 3 people.", "ask": "Which amounts are for 6 people?", "look_for": {"right": "4 eggs and 300 g flour", "mistake": "Circles 150 g flour: doubles the eggs but not the flour."}},
   {"n": 23, "say": "Find 2 people, then add it to 4 people.", "ask": "How much butter for 6 people?", "look_for": {"right": "60 g; 180 g (120 + 60)", "mistake": "Writing 122 g by adding 2."}},
   {"n": 24, "say": "4 waffles is half of 8 waffles.", "ask": "Is Mo right?", "look_for": {"right": "False. 4 waffles need 100 mL milk. Mo has only 70 mL.", "mistake": "Circles True: checks the flour and eggs but not the milk."}},
-  {"n": 25, "say": "Halve the recipe first. Then multiply.", "ask": "How many cups for 3 people?", "look_for": {"right": "3 people: 2 cups · 12 people: 8 cups · 9 people: 6 cups. The people are 3, 9, 12, 15 and so on.", "mistake": "Takes away 3 from both and gets 1 cup."}},
-  {"n": 26, "say": "Find how many groups of 60 g are in 240 g.", "ask": "How many cookies can Amir make?", "look_for": {"right": "24 (240 ÷ 60 = 4; 6 × 4 = 24)", "mistake": "Writing 4 and not multiplying by 6."}}
+  {"n": 25, "say": "Find how many groups of 60 g are in 240 g.", "ask": "How many cookies can Amir make?", "look_for": {"right": "24 (240 ÷ 60 = 4; 6 × 4 = 24)", "mistake": "Writing 4 and not multiplying by 6."}},
+  {"n": 26, "say": "Halve the recipe first. Then multiply.", "ask": "How many cups for 3 people?", "look_for": {"right": "3 people: 2 cups · 12 people: 8 cups · 9 people: 6 cups. The people are 3, 9, 12, 15 and so on.", "mistake": "Takes away 3 from both and gets 1 cup."}}
  ]}
