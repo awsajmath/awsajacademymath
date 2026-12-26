@@ -1975,6 +1975,8 @@
     const eq = [...all.matchAll(/(\d+) ÷ (\d+) = (\d+)/g)].map(m => m.slice(1).map(Number)).filter(([a, b, c]) => a === b * c && b > 0 && c > 0), O = pic.objs;
     // "Share equally means divide: 27 ÷ 9." and later "Each tank has 3."
     if (!eq.length) [...all.matchAll(/(\d+) ÷ (\d+)/g)].forEach(m => { const a = +m[1], b = +m[2]; if (b > 1 && a % b === 0 && new RegExp('\\b' + a / b + '\\b').test(all)) eq.push([a, b, a / b]); });
+    // a number split into parts (60 ÷ 2 and 6 ÷ 2), short division, or a grid cut by lines has its own picture and its own words
+    if (new Set(eq.map(e => e[0])).size > 1 || /\bunder the (division )?bar\b|\bdraw (\d+ )?lines?\b|\bL shapes?\b|\bby \d+ square\b/i.test(all)) return null;
     const same = L => L.length && Math.max(...L.map(o => o.w)) < 1.15 * Math.min(...L.map(o => o.w)) && Math.max(...L.map(o => o.h)) < 1.15 * Math.min(...L.map(o => o.h));
     // the things of one size together
     const alike = L => { const G = []; L.forEach(o => { const g = G.find(z => Math.abs(z[0].w - o.w) < .06 * o.w && Math.abs(z[0].h - o.h) < .06 * o.h); if (g) g.push(o); else G.push([o]); }); return G; };
@@ -1986,7 +1988,7 @@
       if (!P || b < 2 || /\b(circle|ring) \d+\b|\bgroups of\b/i.test(all) && !dealt.test(low.join(' '))) continue;
       const deals = low.some(t => dealt.test(t) || /\bcount 1 (box|group|plate|part|bag|pot|team)\b/.test(t)), num = c > 12 || !deals || /\bput 1 ten\b/i.test(all); let lev = 0, seen = false;
       const at = low.map((t, k) => { const last = k === T.length - 1;
-        if (num) { if (last || new RegExp('\\b(write|put|try|draw) ' + c + ' (in|on) (each|every)\\b').test(t) || new RegExp('\\beach (part|group|plate|box) (is|has|gets) ' + c + '\\b').test(t)) lev = c; return lev; }
+        if (num) { if (last || new RegExp('\\b(write|put|try|draw) ' + c + ' (in|on) (each|every)\\b').test(t) || /\bfind 1 part\b/.test(t) || new RegExp('\\beach (part|group|plate|box) (is|has|gets) ' + c + '\\b').test(t)) lev = c; return lev; }
         if (lev === c) return lev;
         if (dealt.test(t) && !seen && !/^(so|share equally means)\b/.test(t) && !/\bcount (1|one|the)\b|\buntil\b|\bstop\b|\bnone\b|\ball \d+/.test(t)) { seen = true; lev = 1; }
         else if (seen || last || /\bcount 1 (box|group|plate|part|bag|pot|team)\b/.test(t) || dealt.test(t) && !/^share equally means/.test(t) && /\bcount\b|\buntil\b|\bstop\b|\bnone\b|\ball \d+/.test(t)) { seen = true; lev = c; }
@@ -2002,7 +2004,7 @@
       return { kind: 'group', sets, over: [], at, tags: at.map((v, k) => v > 1 && !/\buntil\b/.test(low[k]) ? 'n' : ''), left: [], split: true }; }
     if (loose.length < 4 || !same(loose)) return null;
     const rows = []; loose.slice().sort((x, y) => x.y - y.y).forEach(o => { const r = rows[rows.length - 1]; if (r && Math.abs(r[0].y - o.y) < o.h / 2) r.push(o); else rows.push([o]); }); rows.forEach(r => r.sort((x, y) => x.x - y.x));
-    const N = loose.length, R = rows.length, W = rows[0].length, full = rows.every(r => r.length === W), pairs = !eq.length && /\bpairs?\b/i.test(all) && /\b(loop|ring|circle)\b/i.test(all);
+    const N = loose.length, R = rows.length, W = rows[0].length, full = rows.every(r => r.length === W), pairs = !eq.length && /\b(in pairs|(around|round) each pair)\b/i.test(all) && /\b(loop|ring|circle)\b/i.test(all) && new RegExp('\\b' + N + ' (dots|counters)\\b').test(all);
     const E = eq.find(e => e[0] === N), byRow = !!E && /\brows?\b/i.test(all) && full && R > 1 && (E[1] === R || E[1] === W);
     if (!E && !pairs) return null;
     const ringing = /\b(circle|ring) (\d|groups?|each|every)|\b(circled|ringed|loop|groups? of|put a ring)\b/i.test(all), shared = !!E && !ringing && /\b(share|deal)/i.test(all);
@@ -2022,7 +2024,9 @@
       return on || k === T.length - 1 ? sets.length : 0; });
     // the numbers on the rings: the running count while the step counts in 3s, else 1, 2, 3
     const run = Array.from({ length: sets.length }, (_, i) => (i + 1) * size).join(', '), tags = low.map((t, k) => at[k] < 2 ? '' : t.includes(run) ? 'run' : /\bcount\b|\brows?: \d|^so\b/.test(t) && !pairs && !shared ? 'n' : '');
-    return { kind: 'group', sets, over, at, tags, left: low.map(t => /\bleft over\b|\bat the end\b/.test(t)) };
+    // "4 columns of 3" of the same array: that step rings the columns
+    const cols = byRow ? low.map(t => /\bcolumns?\b/.test(t) && !/\brows?\b/.test(t)) : [], up = cols.some(Boolean) ? rows[0].map((_, i) => rows.map(r => r[i])) : null;
+    return { kind: 'group', sets, up, cols, over, at, tags, left: low.map(t => /\bleft over\b|\bat the end\b/.test(t)) };
   }
   const DEALROWS = { 1: [1], 2: [2], 3: [1, 2], 4: [2, 2], 5: [2, 1, 2], 6: [3, 3], 7: [2, 3, 2], 8: [3, 2, 3], 9: [3, 3, 3], 10: [3, 4, 3], 11: [4, 3, 4], 12: [4, 4, 4] };
   // where the n counters of one plate lie: like the dots of a dice, inside the plate
@@ -2055,17 +2059,17 @@
     // the space between the counters is shared by the rings on both sides, so two rings never cross
     const L = [].concat(...D.sets), gap = (a, w) => { let g = 1e9; L.forEach(q => L.forEach(z => { const d = z[a] - q[a] - q[w]; if (d > -q[w] * .2 && d < g) g = d; })); return g === 1e9 ? U * 3 : Math.max(0, g); };
     const px = Math.min(U * 1.6, gap('x', 'w') * .42), py = Math.min(U * 1.6, gap('y', 'h') * .42), w = Math.max(U * .5, Math.min(U * 1, Math.min(px, py) * .7));
-    const col = k < 0 ? C.done : st.final ? C.res : C.now;
+    const col = k < 0 ? C.done : st.final ? C.res : C.now, turn = !!D.up && D.cols[kk], sets = turn ? D.up : D.sets;
     if (D.split) { const box = L => { const x = Math.min(...L.map(o => o.x)) - px, y = Math.min(...L.map(o => o.y)) - py, X = Math.max(...L.map(o => o.x + o.w)) + px, Y = Math.max(...L.map(o => o.y + o.h)) + py; return { x, y, X, Y, c: (x + X) / 2 }; };
       D.sets.slice(0, D.at[kk]).forEach((S, i) => { const a = box(S.slice(0, 1)), b = box(S.slice(1)), r = z => `<rect class="ps-ring ps-group" x="${f1(z.x)}" y="${f1(z.y)}" width="${f1(z.X - z.x)}" height="${f1(z.Y - z.y)}" rx="${f1((z.Y - z.y) * .32)}" fill="none" stroke="${col}" stroke-width="${f1(w)}"/>`;
         const f = S[0].h * .42, tag = z => `<rect x="${f1(z.x - f * .3)}" y="${f1(z.y - f * .4)}" width="${f1(f * 1.3)}" height="${f1(f * 1.24)}" rx="${f1(f * .35)}" fill="#fff" stroke="${col}" stroke-width="${f1(f * .1)}"/>` + num(z.x + f * .35, z.y + f * .22, f, String(i + 1), st.final ? 'res' : k < 0 ? 'done' : 'now');
         h += r(a) + r(b) + tag(a) + tag(b); });
       return h; }
-    D.sets.slice(0, D.at[kk]).forEach(S => { const x = Math.min(...S.map(o => o.x)) - px, y = Math.min(...S.map(o => o.y)) - py, X = Math.max(...S.map(o => o.x + o.w)) + px, Y = Math.max(...S.map(o => o.y + o.h)) + py;
+    sets.slice(0, turn ? sets.length : D.at[kk]).forEach(S => { const x = Math.min(...S.map(o => o.x)) - px, y = Math.min(...S.map(o => o.y)) - py, X = Math.max(...S.map(o => o.x + o.w)) + px, Y = Math.max(...S.map(o => o.y + o.h)) + py;
       h += `<rect class="ps-ring ps-group" x="${f1(x)}" y="${f1(y)}" width="${f1(X - x)}" height="${f1(Y - y)}" rx="${f1(Math.min(X - x, Y - y) * .32)}" fill="none" stroke="${col}" stroke-width="${f1(w)}"/>`; });
     // the number of a group never covers a counter: under the ring when all the rings stand side by side, else on its corner
-    const line = D.sets.every(S => Math.abs(S[0].y - D.sets[0][0].y) < S[0].h / 2);
-    if (D.tags[kk]) D.sets.forEach((S, i) => { const t = String(D.tags[kk] === 'run' ? (i + 1) * S.length : i + 1), o = S[0], x0 = Math.min(...S.map(q => q.x)), x1 = Math.max(...S.map(q => q.x + q.w)), y0 = Math.min(...S.map(q => q.y)), y1 = Math.max(...S.map(q => q.y + q.h)), role = st.final ? 'res' : k < 0 ? 'done' : 'now';
+    const line = sets.every(S => Math.abs(S[0].y - sets[0][0].y) < S[0].h / 2);
+    if (D.tags[kk] || turn) sets.forEach((S, i) => { const t = String(!turn && D.tags[kk] === 'run' ? (i + 1) * S.length : i + 1), o = S[0], x0 = Math.min(...S.map(q => q.x)), x1 = Math.max(...S.map(q => q.x + q.w)), y0 = Math.min(...S.map(q => q.y)), y1 = Math.max(...S.map(q => q.y + q.h)), role = st.final ? 'res' : k < 0 ? 'done' : 'now';
       if (line) { const f = Math.min(fs * 1.1, (x1 - x0) * (t.length > 1 ? .75 : 1)); h += num((x0 + x1) / 2, y1 + py + f * .75, f, t, role); return; }
       const f = Math.min(o.h * .42, fs * .9), W = f * (.7 + .6 * t.length), x = x0 - px + W * .28, y = y0 - py + f * .3;
       h += `<rect x="${f1(x - W / 2)}" y="${f1(y - f * .62)}" width="${f1(W)}" height="${f1(f * 1.24)}" rx="${f1(f * .35)}" fill="#fff" stroke="${col}" stroke-width="${f1(f * .1)}"/>` + num(x, y, f, t, role); });
