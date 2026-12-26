@@ -5,16 +5,16 @@
   "quizzes": 821,
   "questions": 3968,
   "week": 2751,
-  "as_is": 3035,
+  "as_is": 3034,
   "same_question": 680,
   "new_problem": 3152,
   "gate_fail": 0,
-  "gate_warn": 4653,
+  "gate_warn": 4652,
   "layout_fail": 1,
-  "layout_warn": 1349,
+  "layout_warn": 1351,
   "review": 1217,
   "same_problem": 136,
-  "numbers": 933
+  "numbers": 934
  },
  "quizzes": [
   {
@@ -11123,7 +11123,7 @@
    "strand": null,
    "week": 10,
    "title": "Week 10 quiz",
-   "subtitle": "Addition and subtraction · Measurement",
+   "subtitle": "Addition and subtraction",
    "topic": "Check your work with the inverse",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w10.pdf",
@@ -11135,14 +11135,12 @@
     "items": "lessons/tests/quiz-g2-priority/items.json"
    },
    "path": "versions.priority.forms.w10.items",
-   "questions": 4,
+   "questions": 3,
    "review": 2,
    "lessons": [
-    "g2-inverse-operations",
-    "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones"
+    "g2-inverse-operations"
    ],
    "ccss": [
-    "2.MD.B.6",
     "2.NBT.B.5",
     "2.NBT.B.7",
     "2.NBT.B.8"
@@ -11173,9 +11171,10 @@
     "items": "lessons/tests/quiz-g2-priority/items.json"
    },
    "path": "versions.priority.forms.w11.items",
-   "questions": 4,
+   "questions": 5,
    "review": 2,
    "lessons": [
+    "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
     "g2-measure-in-metres-and-centimetres",
     "g2-measure-in-millimetres",
     "g2-measure-in-centimetres-and-millimetres"
@@ -11185,12 +11184,13 @@
     "2.MD.A.2",
     "2.MD.B.6",
     "2.NBT.B.5",
+    "2.NBT.B.7",
     "2.NBT.B.8"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 4,
     "layout_fail": 0
    }
   },
