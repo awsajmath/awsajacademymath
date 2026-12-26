@@ -22,6 +22,7 @@ NAME.update({k: k for k in TINT})
 HEAD = re.compile(r'<rect\b([^>]*)>(?:</rect>)?\s*<text\b[^>]*>\s*(' + '|'.join(sorted(NAME, key=len, reverse=True)) + r')\s*</text>')
 RECT = re.compile(r'<rect\b[^>]*>')
 NEAR = 26
+GROUPS = ['O', 'T', 'H', 'Th', 'TTh', 'HTh', 'M']           # the places from the right
 
 
 def rgb(c):
@@ -38,6 +39,14 @@ def fix(s):
         if not f or max(f) - min(f) < 14 or min(f) < 120: continue           # no color, or a strong one with white words
         rows.setdefault(a.get('y'), []).append((a, NAME[m[2]], f))
     new = {}
+    for y, r in rows.items():
+        r = rows[y] = sorted(r, key=lambda h: float(h[0].get('x') or 0))
+        # H T O written once for each group of three (thousands, then ones): the first three are hundred, ten and one thousands
+        # (two charts side by side have a gap between them)
+        near = all(abs(float(a['x']) + float(a.get('width') or 0) - float(b['x'])) < 8 for (a, *_), (b, *_) in zip(r[-6:], r[-5:]))
+        if near and [k for _, k, _ in r][-6:] == ['H', 'T', 'O'] * 2:
+            rows[y] = r = [(a, k if i < 3 else GROUPS[i], f) if i < len(GROUPS) else (a, k, f)
+                           for i, (a, k, f) in reversed(list(enumerate(reversed(r))))]
     for r in rows.values():
         if len({k for _, k, _ in r}) < 2 or len({f for *_, f in r}) < 2: continue      # one color for all of them is no place color
         # the near shades of a row stay, unless another heading of the row is wrong
