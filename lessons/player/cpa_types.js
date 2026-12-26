@@ -35913,7 +35913,10 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       else if (t === 't') m += `<g transform="translate(${a} ${b}) scale(${u})" stroke="#fff" stroke-width="6" paint-order="stroke">${ghL(0, 0, c, { size: e || 25, fill: ghe(d || 'k') })}</g>`; else if (t === 'line') m += `<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="${ghe(e || 'r')}" stroke-width="${5 * u}" stroke-linecap="round"/>`;
       else if (t === 'arrow') m += `<g transform="translate(${a} ${b}) scale(${u})">${ghArr(0, 0, (c - a) * k, (d - b) * k, e ? ghe(e) : GOLD, 5)}</g>`; else if (t === 'x') m += `<path d="M${a} ${b}L${a + c} ${b + d}M${a + c} ${b}L${a} ${b + d}" stroke="#B4530A" stroke-width="${5 * u}" stroke-linecap="round"/>`;
       else if (t === 'path') m += `<path d="${a}" fill="none" stroke="${ghe(b || 'r')}" stroke-width="${6 * u}" stroke-linejoin="round"/>`; else ghErr('own mark ' + t); });
-    return [H + 8, `<svg x="${(640 - W) / 2}" y="4" width="${W}" height="${H}" viewBox="${vb.join(' ')}">${v.innerHTML}${m}</svg>`]; } };
+    // a white fill over the foot of a crop hides the next row: stop the card's drawing there, or its tops show as a dashed line at the cut
+    const cut = o.crop && (o.marks || []).find(q => q[0] === 'fill' && q[5] === 'w' && q[1] <= vb[0] && q[1] + q[3] >= vb[0] + vb[2] && q[2] > vb[1] && q[2] < vb[1] + vb[3] && q[2] + q[4] >= vb[1] + vb[3]), ch = cut ? cut[2] - vb[1] : 0;
+    const card = cut ? `<svg x="${vb[0]}" y="${vb[1]}" width="${vb[2]}" height="${ch}" viewBox="${vb[0]} ${vb[1]} ${vb[2]} ${ch}">${v.innerHTML}</svg>` : v.innerHTML;
+    return [H + 8, `<svg x="${(640 - W) / 2}" y="4" width="${W}" height="${H}" viewBox="${vb.join(' ')}">${card}${m}</svg>`]; } };
 
   /* gk: the K to Grade 3 picture blocks (gkPic above) in a spec: p: [["tf", 8, 5]], or a list of blocks one under the other */
   GH.gk = { keys: 'p', draw(o) { const q = gkPic(o.p, 1), b = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(q), k = Math.min(640 / b[1], 400 / b[2], 1.5), W = b[1] * k, H = b[2] * k; return [H, q.replace(/^<svg[^>]*>/, `<svg x="${(640 - W) / 2}" y="0" width="${W}" height="${H}" viewBox="0 0 ${b[1]} ${b[2]}">`)]; } };
