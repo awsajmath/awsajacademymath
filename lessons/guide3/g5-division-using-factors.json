@@ -130,10 +130,10 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What do you do after ÷ 10?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "36, 12",
-    "mistake": "Divides by 10 and adds 3."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "How many times do you divide by 5?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "25",
-    "mistake": "Divides by 5 only once."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Now try this one on your own.",
-   "ask": "Which 2 factors make 18?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "QR 400",
-    "mistake": "Finds 1 laptop and stops."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

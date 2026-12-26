@@ -193,10 +193,10 @@
   {
    "n": 22,
    "say": "Now try this one on your own.",
-   "ask": "Where does the London line meet 15?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "b) April",
-    "mistake": "Reads the line for the other city."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

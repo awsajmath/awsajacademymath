@@ -29,39 +29,33 @@
   "answer": "1 hundred = 10 tens."
  },
  "warm-3": {
-  "goal": "We find: 47 rounded to the nearest 10.",
+  "goal": "We find: the perimeter of the square.",
   "steps": [
-   "Circle the tens digit: 4.",
-   "Underline its neighbor: 7. The neighbor decides.",
-   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
-   "4 tens and 1 more is how many? || 5 tens.",
-   "The digit to the right of the tens becomes 0.",
-   "So 47 rounds to 50."
+   "Label every side: 5, 5, 5 and 5 cm.",
+   "Add: 5 + 5 = 10. 10 + 5 = 15.",
+   "So 15 + 5 = 20. The perimeter is 20 cm."
   ],
-  "why": "47 is after halfway, 45, so it is nearer 50.",
+  "why": "The perimeter is the distance all the way around. We add every side once.",
   "say": [
-   "7 is 5 or more.",
-   "Up the score.",
-   "47 rounds to 50."
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 20 cm."
   ],
-  "answer": "47 rounds to 50."
+  "answer": "The perimeter is 20 cm."
  },
  "warm-0": {
-  "goal": "We find: 72 − 28 = ?",
+  "goal": "We find: 8 × 4 = ?",
   "steps": [
-   "Take away 20: 72 − 20 = 52.",
-   "Take away 2 to get to 50: 52 − 2 = 50.",
-   "Take away 6 more: 50 − 6 = 44.",
-   "So 72 − 28 = 44."
+   "Count in 4s, 8 times: 4, 8, 12, 16, 20, 24, 28, 32.",
+   "That is 8 jumps.",
+   "So 8 × 4 = 32."
   ],
-  "why": "We took 20, 2 and 6. That is 28. Check: 44 + 28 = 72.",
+  "why": "8 jumps of 4 land on 32.",
   "say": [
-   "72 − 20 = 52.",
-   "52 − 2 = 50.",
-   "50 − 6 = 44.",
-   "72 − 28 = 44."
+   "Count in 4s, 8 times.",
+   "8 × 4 = 32."
   ],
-  "answer": "72 − 28 = 44."
+  "answer": "8 × 4 = 32."
  },
  "youdo-6": {
   "goal": "We find: how much juice is left in the pitcher.",

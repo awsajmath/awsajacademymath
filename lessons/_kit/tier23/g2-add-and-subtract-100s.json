@@ -1,10 +1,10 @@
 {
  "slug": "g2-add-and-subtract-100s",
  "lines": {
-  "fc08c579a7": "Give the split: 6 is 1 and 5 is written. Student does 9 + 1, then 10 + 5.",
   "96e11e0913": "Give the split: 5 is 3 and 2 is written. Student does 13 − 3 = 10, then 10 − 2.",
   "8037f5b0dc": "Smaller: count the sides of a triangle first (3). Then the 5-sided shape.",
   "68db073d6b": "Fewer: 2 coins only, 25 dh and 10 dh. Then add the last 10 dh.",
+  "1045aa15d1": "Prerequisite first: count in 3s: 3, 6, 9. Then 5 groups of 3.",
   "17de326562": "Pair it: 5 + 3 = 8, then 8 − 5. Say: subtract undoes add.",
   "3d85da3c48": "Prerequisite first: say 461 as 4 hundreds, 6 tens, 1 one. Then point to the hundreds digit.",
   "017fafaa81": "Smaller: read 1 hundred and 2 tens first (120). Then 5 hundreds and 2 tens.",

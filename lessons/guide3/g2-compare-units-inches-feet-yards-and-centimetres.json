@@ -1,8 +1,8 @@
 {"slug": "g2-compare-units-inches-feet-yards-and-centimetres",
  "slides": [
   {"n": 1, "say": "Today we measure one object in two units and compare the numbers.", "ask": "Which unit gives the bigger number, inches or centimeters?", "look_for": {"right": "Centimeters, because they are smaller units.", "mistake": "Thinking the object changed length."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "How many sides does a hexagon have?", "look_for": {"right": "1: 6 sides · 2: 7 · 3: 346 · 4: 73", "mistake": "Says 7 sides: counts the first side twice."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 46 + 27?", "look_for": {"right": "1: 6 sides · 2: 7 · 3: 346 · 4: 73", "mistake": "Writing 63: forgetting the exchange."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "How many sides does a hexagon have?", "look_for": {"right": "1: 6 sides · 2: 20 · 3: 346 · 4: 73", "mistake": "Says 7 sides: counts the first side twice."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 46 + 27?", "look_for": {"right": "1: 6 sides · 2: 20 · 3: 346 · 4: 73", "mistake": "Writing 63: forgetting the exchange."}},
   {"n": 4, "say": "Today we measure one object in two units and compare the numbers.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to measure in inches and estimate lengths in inches and feet.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "How long is the crayon?", "look_for": {"right": "5: 4 cm · 6: 5 inches · 7: 1 foot", "mistake": "Counting the marks from 1 and writing 5."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "Is 12 inches 1 foot or 1 yard?", "look_for": {"right": "5: 4 cm · 6: 5 inches · 7: 1 foot", "mistake": "Circles yard for 7: does not know 12 inches make 1 foot."}},

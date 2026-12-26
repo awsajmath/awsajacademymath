@@ -130,28 +130,28 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What do you add to 5 to make 15?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "+ 10 and − 10",
-    "mistake": "Writes × 3: multiplies, not adds."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What do you multiply 5 by to make 15?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "× 3 and ÷ 3",
-    "mistake": "Writes + 10: adds, not multiplies."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "Is it adding 5 or doubling?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "15, 20 and 20, 40",
-    "mistake": "Finds only 1 way: + 5."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "True or false?",
    "look_for": {
     "right": "True. False (20 is 16 more than 4; 5 times the size).",
-    "mistake": "Thinks “16 more” means “16 times”."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

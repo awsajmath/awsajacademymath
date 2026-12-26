@@ -124,7 +124,7 @@
    "ask": "Which fruit did the most children choose?",
    "look_for": {
     "right": "a) banana",
-    "mistake": "Picks a color, not the biggest sector."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What fraction of the children chose grapes?",
    "look_for": {
     "right": "2/8 = 1/4",
-    "mistake": "Counts only the grape parts, not all the parts."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "Did more or less than a fourth choose apple?",
    "look_for": {
     "right": "less than a fourth",
-    "mistake": "Circles more: does not compare with a square corner."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -151,16 +151,16 @@
    "ask": "How many people have 2 TVs?",
    "look_for": {
     "right": "360",
-    "mistake": "Counts the parts, not the people."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "How many children are in each school?",
+   "ask": "” Is Mona right?",
    "look_for": {
     "right": "School A 10, School B 20",
-    "mistake": "Says Yes: looks at the sector, not at the total."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

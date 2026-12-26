@@ -190,7 +190,6 @@ html.printpop :is(#xbOv,#shBox){z-index:9100}html.printpop #toast{z-index:9300}
 .pm-row input{width:24px;height:24px;flex:none;margin:0;accent-color:#1F4E8C}
 .pm-row .ic{width:28px;flex:none;display:grid;place-items:center}.pm-row .ic .lu{width:22px;height:22px}
 .pm-row b{display:block;font:700 16px Lexend,sans-serif}.pm-row small{display:block;font:12.5px Lexend,sans-serif;color:#555}
-.pm-today{display:inline-block;margin-left:6px;padding:1px 9px;border-radius:99px;background:#2E7D32;color:#fff;font:700 13px/1.5 Lexend,sans-serif;white-space:nowrap;font-style:normal}
 .pm-ro{flex:none;display:flex;align-items:center;gap:4px;background:#fff;color:#1F4E8C;border:2px solid #1F4E8C;border-radius:9px;padding:5px 9px;font:700 14px Lexend,sans-serif;cursor:pointer;white-space:nowrap}
 .pm-ro.on{background:#1F4E8C;color:#fff}.pm-ro .lu{width:16px;height:16px}
 .pm-sub{margin:6px 0 2px 34px}

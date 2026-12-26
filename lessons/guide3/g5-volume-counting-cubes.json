@@ -121,28 +121,28 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "How many cubes are in each layer?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "8 cm³",
-    "mistake": "Counts only the cubes you can see."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "How many cubes are in each layer?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "4 × 3 = 12 cm³",
-    "mistake": "Counts only the front cubes."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "How many cubes does each shape have?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "A (3 × 2 × 2 = 12). B is 8, C is 6.",
-    "mistake": "Counts only the front cubes."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "How many layers are there?",
    "look_for": {
     "right": "10 in each layer × 3 layers = 30 cubic inches",
-    "mistake": "Counts only the top layer."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "How many cubes are in each full layer?",
    "look_for": {
     "right": "8 + 4 + 1 = 13 cubic units",
-    "mistake": "Counts only the cubes you can see."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Now try this one on your own.",
-   "ask": "How many cubes are in 1 layer?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "1 layer: 4 × 5 = 20",
-    "mistake": "Finds 1 layer and stops."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

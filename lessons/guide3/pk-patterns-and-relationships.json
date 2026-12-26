@@ -121,28 +121,28 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "How many small rods did you touch?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "3",
-    "mistake": "Counts the long rod too."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "Which row ends at the same place?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "the bottom row (4 small rods)",
-    "mistake": "Picks a row that is too short or too long."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "How long are 2 red rods?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "the purple rod (the third rod: 2 red rods measure the same)",
-    "mistake": "Picks the longest rod."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

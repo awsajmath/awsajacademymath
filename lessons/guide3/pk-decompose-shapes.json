@@ -121,28 +121,28 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "What shapes do you have after the cut?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "the 2 triangles",
-    "mistake": "Picks shapes that do not match the cut."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What shapes do you have after the cut?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "the 2 rectangles",
-    "mistake": "Picks shapes that do not match the cut."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What do the 2 triangles make together?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "the big triangle",
-    "mistake": "Does not put the 2 triangles together."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

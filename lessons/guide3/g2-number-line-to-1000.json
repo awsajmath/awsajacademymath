@@ -1,8 +1,8 @@
 {"slug": "g2-number-line-to-1000",
  "slides": [
   {"n": 1, "say": "Today we read and write numbers on a number line to 1,000.", "ask": "If 0 to 1,000 has 10 intervals, what is each worth?", "look_for": {"right": "100", "mistake": "Counting the marks, not the intervals."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 64 + 25?", "look_for": {"right": "1: 9 · 2: 14 · 3: 20 · 4: 89", "mistake": "Writing 69: adding only the 5."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is double 7?", "look_for": {"right": "1: 9 · 2: 14 · 3: 20 · 4: 89", "mistake": "Writing 9: adding 2."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 64 + 25?", "look_for": {"right": "1: 20 · 2: 14 · 3: 12 · 4: 89", "mistake": "Writing 69: adding only the 5."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is double 7?", "look_for": {"right": "1: 20 · 2: 14 · 3: 12 · 4: 89", "mistake": "Writing 9: adding 2."}},
   {"n": 4, "say": "Today we read and write numbers on a number line to 1,000.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to read numbers on a number line to 100.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What comes next: 200, 300?", "look_for": {"right": "5: 70 · 6: 400 · 7: 150", "mistake": "Writes 301 for 6: counts on in 1s, not 100s."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "What comes next: 50, 100?", "look_for": {"right": "5: 70 · 6: 400 · 7: 150", "mistake": "Writes 200 for 7: doubles 100, not adding 50."}},

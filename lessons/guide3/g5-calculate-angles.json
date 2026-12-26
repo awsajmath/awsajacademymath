@@ -133,7 +133,7 @@
    "ask": "What is a?",
    "look_for": {
     "right": "a = 90° − 62° = 28°",
-    "mistake": "Subtracts from 180°, not from the right angle."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is a?",
    "look_for": {
     "right": "a = 180° − 47° = 133°",
-    "mistake": "Subtracts from 90°, not from the straight line."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -151,16 +151,16 @@
    "ask": "What is a?",
    "look_for": {
     "right": "130 + 120 = 250",
-    "mistake": "Stops at 250: does not subtract from 360°."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "Are the 2 angles next to each other?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "False. The angles are not at the same point (not next to each other), so we cannot use 180°.",
-    "mistake": "Circles True: does not check that the angles share a point."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

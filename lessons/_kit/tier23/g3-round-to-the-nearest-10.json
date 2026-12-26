@@ -1,9 +1,9 @@
 {
  "slug": "g3-round-to-the-nearest-10",
  "lines": {
-  "ac4c9c0293": "Smaller: 4 tens and 2 ones first (42). Then add 3 hundreds: 342.",
-  "55438a2e8d": "Prerequisite first: 13 − 7 = 6 alone. Then show 63 as 5 tens and 13 ones.",
+  "f2849f2dac": "Prerequisite first: double 7 is 14. Then double 14.",
   "72a7e2d3e4": "Smaller: count the sides of a square (4) first. Put a dot on the first side, then count this shape.",
+  "02f7081d39": "Smaller: compare 1 third and 2 thirds first. Ask, which has more parts?",
   "86c3b5d8bb": "Smaller: 50 dh and 25 dh first: 75 dh. Then count on the 10s.",
   "2fdc526040": "Choice of 2: 7 or 3. Write 73 in a tens | ones chart first.",
   "089c701f9d": "Pattern first: count in tens: 50, 60, 70, 80. Ask, which ten comes after 73?",

@@ -461,13 +461,13 @@
     if (every) {
       st.push({ say: 'Look at the top of the red line.', D: cp(V, { look1: v }) });
       const say = `The red line stops at ${fmt(v)}. It is ${Aa(out)}.` + claimEnd();
-      st.push({ say: say + TK.EQ.end('A higher red line means it is warmer.', 'Find the top. Read the number.'), D: cp(V, { ro: v }) });
+      st.push({ say: say + TK.EQ.end('Every mark has a label here.', 'Find the top. Read the number.'), D: cp(V, { ro: v }) });
     } else {
       const J0 = P.J0, J1 = r6(J0 + sc.lab), n = P.jumps;
       st.push({ say: `Count the jumps from ${fmt(J0)} to ${fmt(J1)}: ${range(1, n, 1).join(', ')}.`, D: cp(V, { cnt: { J0 } }) });
       st.push({ say: `${fmt(J0)} to ${fmt(J1)} is ${plural(n, 'jump')}. So ${R.askMark ? Aa('1 mark = ' + fmt(sc.step)) : '1 mark = ' + fmt(sc.step)}.`, D: cp(V, { cnt: { J0 }, mk: true }) });
       let say, D = cp(V, { cnt: { J0 }, mk: true, ro: v }), why, echo;
-      if (P.onLab) { say = `The red line is on the ${fmt(v)} label. It is ${Aa(out)}.`; why = 'A higher red line means it is warmer.'; echo = 'Find the top. Read the label.'; }
+      if (P.onLab) { say = `The red line is on the ${fmt(v)} label. It is ${Aa(out)}.`; why = 'The top of the red line is on a label.'; echo = 'Find the top. Read the label.'; }
       else if (P.half) { say = `${fmt(v)} is the mark halfway between ${fmt(P.L0)} and ${fmt(P.L0 + sc.lab)}. It is ${Aa(out)}.`; D.half = { L0: P.L0, v }; why = `${fmt(P.L0)} and ${fmt(sc.step)} more is ${fmt(v)}. ${fmt(v)} and ${fmt(sc.step)} more is ${fmt(P.L0 + sc.lab)}.`; echo = 'Halfway between the labels.'; }
       else { const pts = range(r6(P.L0 + sc.step), v, sc.step); say = `From ${fmt(P.L0)}, count on by ${fmt(sc.step)}: ${pts.map(x => Gg(fmt(x))).join(', ')}. It is ${Aa(out)}.`; D.on = { a: P.L0, b: v }; why = `${fmt(J0)} to ${fmt(J1)} is ${plural(n, 'jump')}. So each mark is ${fmt(sc.step)}.`; echo = 'Find one mark. Then count up.'; }
       if (R.claim != null) { why = R.verdict ? `The red line is at ${fmt(v)}, as ${R.who || 'they'} said.` : `Each mark is ${fmt(sc.step)}. The red line is at ${fmt(v)}, not ${fmt(R.claim)}.`; echo = 'Find one mark. Then count up.'; }

@@ -1,10 +1,10 @@
 {
  "slug": "k-describe-position-left-and-right",
  "scripts": {
-  "f696236c41": "After 29, / *3 tens* make [30]. | After 29 / comes [30].",
-  "9a174e1d49": "The *last number* / tells how many. | There are [9] balls.",
+  "49fde932fe": "*Add* makes it more. | 2 and 2 make [4].",
   "50e64f54c4": "A *corner* is where / 2 sides meet. | A triangle has / [3] corners.",
   "a473eafa32": "A full ten frame / is *1 ten*. | 10 and 5 more / is [15].",
+  "013c57f45f": "*Take away* makes it less. | 8 take away 2 / is [6].",
   "c5a54bb792": "A square has *4 sides* / the same length. | I circle / [the square].",
   "a5da0b7762": "I count each square / *once*. | There are [5] squares.",
   "a93e7f5e62": "I count each car / *once*. | There are [4] cars.",

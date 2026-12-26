@@ -1,10 +1,10 @@
 {
  "slug": "g1-count-sides-on-2d-shapes",
  "lines": {
-  "0fec781c64": "Say it first: count 40, 50, 60 together. Student says the next ten.",
-  "fd7854bfbe": "Smaller: 1 less than 6, then 1 less than 16. Say the number before.",
+  "f0d8628009": "Give the split: 6 is 4 and 2 is written. Student does 14 − 4, then 10 − 2.",
   "78d09ba42e": "Say it first: count 5, 10, 15, 20 together. Then 25 and the next.",
   "b106d66f72": "Prerequisite first: which is more, 3 tens or 5 tens? Then 35 or 53.",
+  "376d831b75": "Prerequisite first: 4 + 3 = 7. Then say it as tens: 4 tens + 3 tens.",
   "3bf51bccc0": "Choice of 2: circle or square only. Ask, is it round?",
   "7c0cab9e35": "Act it out: trace both lines in the air. Ask, which one bends?",
   "8571943a15": "Smaller: count 4 sticks first, then 9.",

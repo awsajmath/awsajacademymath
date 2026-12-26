@@ -1,8 +1,8 @@
 {
  "slug": "g3-multiply-three-numbers",
  "scripts": {
-  "7e557ddc7a": "4 × 3 is / 4 *groups* of 3. | 3, 6, 9, [12]. / 4 × 3 = [12].",
   "4369d0ad64": "*Ones under ones*. / I exchange 10 ones / for 1 ten. | 4 + 8 = [12]. / 6 + 2 + 1 = [9]. / 64 + 28 = [92].",
+  "c2c645ca2c": "Same *equal parts*: / I add the parts. / They stay sevenths. | 2 + 3 = [5]. / 2 sevenths + 3 sevenths / = [5 sevenths].",
   "7585f2bfde": "I count the *note* first, / then the coins. | 25 + 10 = [35] dirhams. / It is [QR 1 and 35 dh].",
   "c6c3e1e1aa": "The short hand / shows the *hour*. / I count the minutes in 5s. | The hour is [4]. / The minutes are [35]. / It is [4:35].",
   "e20d70674c": "Multiply *turns around*. / Same factors, same product. | 5 × 6 = [30]. / 6 × 5 = [30].",

@@ -22,7 +22,7 @@
   const esc = x => String(x == null ? '' : x).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
   // ---------- small pictures of the real site parts
-  const GR = [['PK4', '#F2C8A0', '#1A1614'], ['K', '#F6C96A', '#1A1614'], ['1', '#E86A5C', '#1A1614'], ['2', '#9AB88B', '#0F1C10'], ['3', '#7A9AC2', '#1A1614'], ['4', '#C291B8', '#1A1614'], ['5', '#8B7FC0', '#1A1614']];
+  const GR = [['PK4', '#F2C8A0', '#1A1614'], ['K', '#F6C96A', '#1A1614'], ['1', '#E86A5C', '#FFF7F3'], ['2', '#9AB88B', '#0F1C10'], ['3', '#7A9AC2', '#F3F7FB'], ['4', '#C291B8', '#FBF5FA'], ['5', '#8B7FC0', '#F5F3FB']];
   const pills = sel => '<div class="awg-pills">' + GR.map(([g, c, t]) => `<span class="awg-pill${g === sel ? ' sel' : ''}" style="background:${c};color:${t}">${g}</span>`).join('') + '</div>';
   const rq = r => `<span class="aw-rq awg-rq ${r ? 'req' : 'sug'}">${r ? 'Required' : 'Suggested'}</span>`;
   const three = '<div class="awg-three"><span class="g"><small>PRINT</small>Paper</span><span class="k"><small>SHOW</small>On the board</span><span class="p"><small>CHECK</small>Key</span></div>';

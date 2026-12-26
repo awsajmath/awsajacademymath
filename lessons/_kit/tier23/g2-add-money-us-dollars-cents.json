@@ -1,10 +1,10 @@
 {
  "slug": "g2-add-money-us-dollars-cents",
  "lines": {
-  "a720ca8860": "Fewer: do the ones only (4 − 3 = 1). Then the tens (5 − 2).",
   "2f1aa32863": "Prerequisite first: 6 + 3 = 9. Then say it in tens: 6 tens + 3 tens.",
   "776f55affa": "Prerequisite first: compare 84 and 48, tens first. Then 384 and 348.",
   "e66eba3a72": "Fewer: 2 coins only, 25 dh and 25 dh. Then add the 10 dh coin.",
+  "f081018892": "Prerequisite first: count in 10s to 40 on fingers. Then 4 groups of 10.",
   "d19932a3e1": "Fewer: 2 coins only, 50 dh and 25 dh. Then add the 10 dh coin.",
   "80cfd108ba": "Prerequisite first: 5 + 3 = 8. Then 5 tens + 3 tens.",
   "e5cbff9f96": "Smaller: QR 4 + QR 1 first. Then QR 4 + QR 3.",

@@ -130,10 +130,10 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "How many cubes make 12?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "4c = 12",
-    "mistake": "Writes c = 12: forgets there are 4 cubes."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is the equation?",
    "look_for": {
     "right": "x + 5 = 9",
-    "mistake": "Writes 5x = 9: multiplies, not adds."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -151,25 +151,25 @@
    "ask": "What is the equation?",
    "look_for": {
     "right": "4p = 32",
-    "mistake": "Writes p + 4 = 32: adds, not multiplies."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "Does it have an equal sign?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "a) 3a = 15 and c) 20 = b − 4",
-    "mistake": "Circles an expression with no equal sign."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 19,
    "say": "Now try this one on your own.",
-   "ask": "What happens to n first?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "3n − 4 = 11",
-    "mistake": "Subtracts before multiplying: 3(n − 4) = 11."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Now try this one on your own.",
-   "ask": "Which parts make 30?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "2x + 6 = 30 and 30 − 6 = 2x",
-    "mistake": "Writes 2x = 30: forgets the 6."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

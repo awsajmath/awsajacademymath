@@ -1,10 +1,10 @@
 {
  "slug": "g2-convert-pounds-and-pence-us-dollars-cents",
  "lines": {
-  "96e11e0913": "Give the split: 5 is 3 and 2 is written. Student does 13 − 3 = 10, then 10 − 2.",
   "851e488bf7": "Prerequisite first: 7 + 3 = 10. Then say it as tens: 7 tens + 3 tens = 10 tens.",
   "b3586d41f7": "Pattern first: count 1, 2, 3, 4, 5. Then say hundred after each: 100, 200, 300.",
   "7ee257dcc3": "Smaller: 4 tens and 5 ones first (45). Then add 3 hundreds: 345.",
+  "dbca5e4d3b": "Smaller: 2 groups of 5 first (10). Then 4 groups of 5.",
   "7ab74f3cd6": "Prerequisite first: 5 + 5 = 10. Then say it as tens: 5 tens + 5 tens.",
   "cecbe292c6": "Fewer: count only 50 dh and 25 dh first (75). Then add 10 dh.",
   "22376f0dff": "Smaller: 40 and ? make 100 first (60). Then 45 and ?.",

@@ -130,55 +130,55 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "How many inches are in 1 foot?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "24",
-    "mistake": "Divides by 12, not multiplies."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "How many feet are in 1 yard?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "9",
-    "mistake": "Uses 12, not 3."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "How many inches are in 1 yard?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "36",
-    "mistake": "Uses 12, not 36."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "How many inches make 1 foot?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "6",
-    "mistake": "Multiplies by 12, not divides."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 19,
    "say": "Now try this one on your own.",
-   "ask": "How many feet make 1 yard?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "5",
-    "mistake": "Multiplies by 3, not divides."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 20,
    "say": "Now try this one on your own.",
-   "ask": "How many feet do they jump in all?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "1",
-    "mistake": "Stops at 11 feet: does not convert to inches."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

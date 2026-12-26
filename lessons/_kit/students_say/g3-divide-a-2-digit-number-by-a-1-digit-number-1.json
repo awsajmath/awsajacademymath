@@ -1,9 +1,9 @@
 {
  "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
  "scripts": {
-  "be562f72c7": "*Divide* undoes multiply. | 3 × [9] = 27. / 27 ÷ 3 = [9].",
   "a25db8178a": "I add the *ones*, / then the tens. | 6 + 8 = [14]. / 40 + 30 = [70]. / [70] + [14] = [84].",
   "652afba96e": "The digit's *place* / gives its value. | [3] hundreds, [4] tens, [2] ones / is [342].",
+  "517e5f59d5": "The parts are / the *same size*. / The denominator stays. | 1 fifth + 2 fifths / = [3 fifths].",
   "f840e74d59": "I count the *greatest* coin first, / then count on. | 50, 75, 85, [95]. / The total is [95] dh.",
   "dddd647c57": "84 is *8 tens* / and [4] ones. | 84 = 80 + [4].",
   "55ecfe7a4c": "80 is *8 tens*. / I know 8 ÷ 4 = 2. | 8 tens ÷ 4 / = [2] tens. / 80 ÷ 4 = [20].",

@@ -130,37 +130,37 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "How many fifths make 1 whole?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "5",
-    "mistake": "Writes 1/5: divides the wrong way."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "How many fourths are in each whole?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "8",
-    "mistake": "Writes 4: counts the fourths in 1 whole only."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "How many jumps make 1 whole?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "12",
-    "mistake": "Counts the marks, not the jumps."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "How many sixths are in 1 liter?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "24 cups",
-    "mistake": "Writes 4/6: does not count sixths in 4 wholes."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

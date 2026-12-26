@@ -15,7 +15,7 @@
   {"n": 13, "say": "Let's fill the gaps.", "ask": "What numbers are missing?", "look_for": {"right": "4, 5, 6, 8, 9", "mistake": "Writes 3, 4, 5 in the gaps: starts at 3, not 4."}},
   {"n": 14, "say": "Let's start at 6 and count on 3.", "ask": "Where do you end?", "look_for": {"right": "9", "mistake": "Ends at 8: counts 6 as the first jump."}},
   {"n": 15, "say": "Let's check Khalid.", "ask": "Is it true or false?", "look_for": {"right": "False. Khalid skips 5.", "mistake": "Circles True: does not notice that 5 is missing."}},
-  {"n": 16, "say": "Now try this one on your own.", "ask": "What number comes after 6?", "look_for": {"right": "7, 8, 9, 10", "mistake": "Starts again from 1."}},
+  {"n": 16, "say": "Now try this one on your own.", "ask": "What numbers are missing?", "look_for": {"right": "7, 8, 9, 10", "mistake": "Guesses without looking at the picture."}},
   {"n": 17, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 7, 8, 9, 10", "mistake": "1: writes 5, 4, 3: counts back from 6."}},
   {"n": 18, "say": "Show me what you learned today.", "ask": "What numbers are missing?", "look_for": {"right": "3, 4, 5, 6", "mistake": "Writes 1, 2, 3, 4: goes back to 1."}},
   {"n": 19, "say": "Let's complete a track from 7.", "ask": "What numbers are missing?", "look_for": {"right": "8, 9, 10", "mistake": "Writes 9, 10, 11: skips 8."}},

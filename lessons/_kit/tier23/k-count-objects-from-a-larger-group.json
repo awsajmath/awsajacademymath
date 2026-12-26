@@ -1,7 +1,7 @@
 {
  "slug": "k-count-objects-from-a-larger-group",
  "lines": {
-  "0fd7f98f20": "Smaller: 1, 2, 3 and the next number first. Then 4, 5, 6.",
+  "75445155e0": "Pattern first: 1 and 1, then 2 and 1, then 3 and 1. Ask, what is the next number?",
   "2b0fc158c3": "Choice of 2: show only the circle and a square. Ask, which is round?",
   "5c53536468": "Choice of 2: point to the 2 far ends only. Ask, which one goes further?",
   "ea4ccdc5d5": "Choice of 2: point to the low side, then the high side. Ask, which side is heavier?",

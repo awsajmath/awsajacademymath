@@ -168268,7 +168268,7 @@
     },
     {
      "k": "barbuilder",
-     "story": "There are 15,600 people at a soccer match. 9,050 are adults. The rest are children. Find how many more adults than children.",
+     "story": "There are 15,600 people at a concert. 9,050 are adults. The rest are children. Find how many more adults than children.",
      "target": {
       "mode": "partwhole",
       "whole": 15600,
@@ -168291,7 +168291,7 @@
     },
     {
      "k": "barbuilder",
-     "story": "There are 15,600 people at a soccer match. 9,050 are adults. The rest are children. Find how many more adults than children.",
+     "story": "There are 15,600 people at a concert. 9,050 are adults. The rest are children. Find how many more adults than children.",
      "target": {
       "mode": "partwhole",
       "whole": 15600,

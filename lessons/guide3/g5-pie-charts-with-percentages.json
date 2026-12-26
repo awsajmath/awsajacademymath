@@ -130,28 +130,28 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What percent is chess?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "40",
-    "mistake": "Reads the wrong sector."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What percent is each sport?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "20",
-    "mistake": "Writes the percent as the number of people."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "How many 5% parts make 40%?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "32",
-    "mistake": "Writes 40."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

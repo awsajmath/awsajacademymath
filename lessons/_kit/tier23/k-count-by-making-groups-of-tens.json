@@ -1,10 +1,10 @@
 {
  "slug": "k-count-by-making-groups-of-tens",
  "lines": {
-  "f39e503c21": "Smaller: 5, 6, 7, ? first. Then 15, 16, 17, ?",
   "7f00901ed5": "Smaller: count 4 stars first, then all 7. Touch each once.",
   "a4c29ea553": "Choice of 2: show only the triangle and a square. Ask, which has 3 sides?",
   "ea4ccdc5d5": "Say it first: heavy goes down. Then point to the side that is down.",
+  "5686886bcd": "Smaller: 3 take away 1 first, then 5 take away 2.",
   "8e3e8af70a": "Prerequisite first: count 1 row (5) first. Then count on to 10.",
   "4c8a92be6e": "Smaller: 10, 20 and the next first. Then 10, 20, 30 and the next.",
   "64956369a1": "Smaller: count 5 balls first, then all 10.",

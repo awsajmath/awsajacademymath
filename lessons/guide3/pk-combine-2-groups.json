@@ -15,10 +15,10 @@
   {"n": 13, "say": "Count each mat, then push them together.", "ask": "How many in all?", "look_for": {"right": "3 here and 4 here: 7 in all.", "mistake": "Says 4, the bigger mat."}},
   {"n": 14, "say": "Count the fish, then the starfish.", "ask": "How many in all?", "look_for": {"right": "5 here and 3 here: 8 in all.", "mistake": "Loses track and counts the fish again."}},
   {"n": 15, "say": "Count both mats.", "ask": "How many in all?", "look_for": {"right": "4", "mistake": "Circles 4, one mat only."}},
-  {"n": 16, "say": "Now try this one on your own.", "ask": "How many are in each group?", "look_for": {"right": "5", "mistake": "Counts only 1 group."}},
+  {"n": 16, "say": "Now try this one on your own.", "ask": "How many in all?", "look_for": {"right": "5", "mistake": "Guesses without looking at the picture."}},
   {"n": 17, "say": "Let's check our answers.", "ask": "How do you know it is 4?", "look_for": {"right": "1: 4 · 2: 5", "mistake": "Circles the number of one mat."}},
   {"n": 18, "say": "Count each group.", "ask": "How many in all?", "look_for": {"right": "2 and 5 make 7.", "mistake": "Says 5, the bigger group."}},
-  {"n": 19, "say": "Now try this one on your own.", "ask": "How many are in each group?", "look_for": {"right": "6", "mistake": "Counts only 1 group."}},
+  {"n": 19, "say": "Now try this one on your own.", "ask": "How many in all?", "look_for": {"right": "6", "mistake": "Guesses without looking at the picture."}},
   {"n": 20, "say": "4 here and 1 here.", "ask": "How many in all?", "look_for": {"right": "5 in all.", "mistake": "Circles 4 and forgets the 1."}},
   {"n": 21, "say": "Draw 1 fish here.", "ask": "How many fish in all?", "look_for": {"right": "1 fish drawn: 6 in all.", "mistake": "Says 5: forgets to count the new fish."}},
   {"n": 22, "say": "Count the flowers.", "ask": "How many flowers in all?", "look_for": {"right": "8 in all.", "mistake": "Circles 5, one group only."}}

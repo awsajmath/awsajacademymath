@@ -1,10 +1,10 @@
 {
  "slug": "k-compare-volume",
  "scripts": {
-  "09019e171d": "*1 more* is / the next number. | 1 more than 15 / is [16].",
-  "1c816b4904": "I count from the *left*. / I touch each cube once. | There are [8] cubes.",
+  "ec690cc8f1": "*Add* makes it more. / I count on from 3. | 3 + 3 = [6].",
   "9bf0b534aa": "Near the top, / not at the top, / is [nearly full]. | The glass is / [nearly full].",
   "db5bbf5735": "I touch each cube *once*. | The ball balances / [6] cubes.",
+  "2f660fbdfa": "The *difference* / is how many more. | 9 is [3] more / than 6.",
   "32395878ad": "Water to the top / is [full]. | The glass is [full].",
   "fb6c67aa64": "A little water / is [nearly empty]. | The glass is / [nearly empty].",
   "d02f8082a0": "7 comes *after* 4. | [7] is bigger / than 4.",

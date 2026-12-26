@@ -121,37 +121,37 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "Is the diameter longer or shorter than the radius?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "8",
-    "mistake": "Writes 2: halves the radius."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "Is the radius longer or shorter than the diameter?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "6",
-    "mistake": "Writes 24: doubles the diameter."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "Do you double or halve?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "7 km",
-    "mistake": "Doubles when it should halve."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "How many radii make 1 diameter?",
+   "ask": "” Is Dana right?",
    "look_for": {
     "right": "Yes. The diameter is 2 radii, so it is 2 times as long as the radius.",
-    "mistake": "Says No: mixes up radius and diameter."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

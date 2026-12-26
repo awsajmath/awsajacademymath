@@ -130,73 +130,73 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What do you do first?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "21",
-    "mistake": "Writes 17: multiplies before the parentheses."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "Can you take 8 ones from 3 ones?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "2,325",
-    "mistake": "Writes 2,475: forgets the exchange."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is 6 × 2 ones?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "2,052",
-    "mistake": "Writes 1,842: forgets to add the new hundreds."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "How many tens are left after 6 ÷ 4?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "216",
-    "mistake": "Loses a place when 1 ten is left over."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 19,
    "say": "Now try this one on your own.",
-   "ask": "Do the denominators change?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "3/5",
-    "mistake": "Adds the denominators: writes 3/10."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 20,
    "say": "Now try this one on your own.",
-   "ask": "Which step comes first in each one?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "(2 + 4) × 4, 48 ÷ (4 − 2) and 30 − 3 × 2 (2 + 4 × 4 =",
-    "mistake": "Circles 2 + 4 × 4: adds before multiplying."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 21,
    "say": "Now try this one on your own.",
-   "ask": "How many hundredths does 6.4 have?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "9.15",
-    "mistake": "Lines up the last digits: writes 3.39."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 22,
    "say": "Now try this one on your own.",
-   "ask": "How many 6s are in 12 hundreds?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "216",
-    "mistake": "Puts the first digit in the wrong place."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -205,16 +205,16 @@
    "ask": "How many pencils are left?",
    "look_for": {
     "right": "558",
-    "mistake": "Stops at 1,008: does not subtract 450."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 24,
    "say": "Now try this one on your own.",
-   "ask": "Which step must come first to make 32?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "(5 + 3) × 4 = 32. Without parentheses it is 17.",
-    "mistake": "Puts the parentheses around the multiplication."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

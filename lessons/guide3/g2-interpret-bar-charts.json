@@ -1,8 +1,8 @@
 {"slug": "g2-interpret-bar-charts",
  "slides": [
   {"n": 1, "say": "Today we read a bar chart, and we check the scale first.", "ask": "What do we read first on a bar chart?", "look_for": {"right": "The scale.", "mistake": "Reading the bar label, not the scale."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "How many tally marks are there?", "look_for": {"right": "1: 369 · 2: 8 · 3: 36 · 4: 83", "mistake": "Writes 9: counts the gate line as one more mark."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 60 − 24?", "look_for": {"right": "1: 369 · 2: 8 · 3: 36 · 4: 83", "mistake": "Writes 44: does 4 − 0 in the ones, not an exchange."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "How many tally marks are there?", "look_for": {"right": "1: 15 · 2: 8 · 3: 36 · 4: 83", "mistake": "Writes 9: counts the gate line as one more mark."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 60 − 24?", "look_for": {"right": "1: 15 · 2: 8 · 3: 36 · 4: 83", "mistake": "Writes 44: does 4 − 0 in the ones, not an exchange."}},
   {"n": 4, "say": "Look at our path: today we read a bar chart.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to subtract amounts of money in riyals and dirhams.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What comes after 30 when we count in 10s?", "look_for": {"right": "5: 40 · 6: 20 · 7: 7", "mistake": "Writing 31: counting in 1s."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "What is 50 − 30?", "look_for": {"right": "5: 40 · 6: 20 · 7: 7", "mistake": "Writing 80: adding."}},

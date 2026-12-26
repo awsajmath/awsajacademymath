@@ -121,10 +121,10 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "Which side is down?",
+   "ask": "Which is heavier?",
    "look_for": {
     "right": "the melon (its side is down)",
-    "mistake": "Picks the side that is up."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -139,10 +139,10 @@
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "Which side is down?",
+   "ask": "Which is heavier?",
    "look_for": {
     "right": "the key (its side is down)",
-    "mistake": "Picks the side that is up, or the bigger thing."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

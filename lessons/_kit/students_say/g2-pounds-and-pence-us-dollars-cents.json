@@ -1,7 +1,7 @@
 {
  "slug": "g2-pounds-and-pence-us-dollars-cents",
  "scripts": {
-  "6eba852e67": "9 needs 1 / to *make 10*. / 9 is 1 and 8. | 9 + 1 = 10. / 10 + 8 = [18]. / So 9 + 9 = [18].",
+  "6fa400ba62": "× 2 is *double*. / 8 groups of 2. | 2, 4, 6, 8, / 10, 12, 14, [16]. / 8 × 2 = [16].",
   "2f222c5b00": "I add *1 ten*. / 5 tens and 1 ten / is [6] tens. | 50 + 10 = [60].",
   "16dae79103": "I *make the next ten*. / 25 is 5 and 20. | 75 + 5 = [80]. / [80] + 20 = [100].",
   "ff35c1ec7c": "100 is *10 tens*. / I take away 3 tens. | 10 tens − 3 tens / = [7] tens. / 100 − 30 = [70].",

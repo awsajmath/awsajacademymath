@@ -1,10 +1,10 @@
 {
  "slug": "k-recognise-and-name-3d-shapes",
  "scripts": {
-  "287b7ee87d": "Counting back, / each number is *1 less*. | 20, 19, [18].",
-  "9113e2a079": "A full row is 5. / I *count on* from 5. | 5, 6, 7, 8, [9]. / There are [9].",
+  "1725cf4be3": "*Add* makes it more. | 3 and 2 / make [5]. / 3 + 2 = [5].",
   "ce253db70a": "*Above* means / higher up. | [The star] / is above the circle.",
   "72be09f1dd": "*Full* means / up to the top. | Glass [B] / is full.",
+  "2b8174e734": "*Take away* makes it less. | 5 take away 2 / is [3]. / 5 − 2 = [3].",
   "330e4b12a5": "A circle is / *flat* and round. | The circle / is [B].",
   "63f319fa3a": "A 3D shape is *solid*. / I can hold it. | I can hold / [the cube], B.",
   "af395ee59f": "A *curved surface* rolls. | [The sphere], B, / rolls.",

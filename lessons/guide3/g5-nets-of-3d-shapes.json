@@ -130,10 +130,10 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "How many squares do you see?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "6",
-    "mistake": "Counts only the faces in the long row."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -142,16 +142,16 @@
    "ask": "Which are nets of a cube?",
    "look_for": {
     "right": "B and C",
-    "mistake": "Picks D: it has only 5 faces."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "How many triangles does it need?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "False. It has only 3 triangles. A square-based pyramid needs 4 triangles.",
-    "mistake": "Circles True: does not count the triangles."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

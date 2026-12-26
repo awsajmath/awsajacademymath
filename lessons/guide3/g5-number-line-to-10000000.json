@@ -142,7 +142,7 @@
    "ask": "Where does the arrow point?",
    "look_for": {
     "right": "4,000,000",
-    "mistake": "Counts the marks but not what each jump is worth."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "Where does the arrow point?",
    "look_for": {
     "right": "100,000",
-    "mistake": "Counts the marks but not what each jump is worth."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "Where does the arrow point?",
    "look_for": {
     "right": "2,000,000",
-    "mistake": "Counts the marks but not what each jump is worth."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

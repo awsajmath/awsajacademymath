@@ -87,7 +87,7 @@
    "Find Fri at the top of the calendar.",
    "Go down the Friday column: 1st, 2nd, 3rd Friday.",
    "Read the date in the 3rd box.",
-   "So Jassim’s family trip is September 19."
+   "So Jassim’s birthday is September 19."
   ],
   "why": "The third Friday is the 3rd date in the Friday column: 19.",
   "say": [
@@ -95,7 +95,7 @@
    "1st, 2nd, 3rd.",
    "It is September 19."
   ],
-  "answer": "Jassim’s family trip is September 19.",
+  "answer": "Jassim’s birthday is September 19.",
   "note": "Card text has no calendar; the date 19 is from the key.",
   "pic": {
    "fp": "enm65l",
@@ -106,7 +106,7 @@
     ["The second Friday is 12. Put a counter on it. Go down 1 more box.", {"k": "own", "marks": [["dot", 408, 110, "r"], ["dot", 408, 158, "r"], ["arrow", 406, 168, 406, 216, "r"]]}]
    ],
    "see": [
-    ["Read the story two times. The trip is the third Friday. Look at the calendar for September.", {"k": "own"}],
+    ["Read the story two times. The birthday is the third Friday. Look at the calendar for September.", {"k": "own"}],
     ["Find Fri at the top. Look at the first date in this column. What is it?", {"k": "own", "marks": [["path", "M394,54 h78 v42 h-78 Z", "r"], ["arrow", 406, 76, 406, 122, "r"]]}],
     ["The 1st Friday is 5. Go down 1 box. What is the date of the 2nd Friday?", {"k": "own", "marks": [["path", "M394,96 h78 v48 h-78 Z", "r"], ["t", 458, 106, "1st", "b", 13], ["arrow", 406, 122, 406, 168, "r"]]}],
     ["The 2nd Friday is 12.", {"k": "own", "marks": [["t", 458, 106, "1st", "b", 13], ["t", 459, 154, "2nd", "b", 13], ["path", "M394,144 h78 v48 h-78 Z", "r"]]}],

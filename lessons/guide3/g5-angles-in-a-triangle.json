@@ -130,37 +130,37 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "How many degrees are left from 180°?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "a = 180° − 110° = 70°",
-    "mistake": "Writes 110°: does not subtract from 180°."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "How many degrees are left from 180°?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "b = 180° − 140° = 40°",
-    "mistake": "Writes 140°: does not subtract from 180°."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "How many degrees are left from 180°?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "d = 180° − 110° = 70°",
-    "mistake": "Writes 110°: does not subtract from 180°."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "How many degrees do the 2 equal angles share?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "180 − 90 = 90",
-    "mistake": "Writes 90°: does not share it between 2 angles."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

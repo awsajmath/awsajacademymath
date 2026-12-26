@@ -1,10 +1,10 @@
 {
  "slug": "k-describe-position-left-and-right",
  "lines": {
-  "f696236c41": "Smaller: after 9 comes 10 first. Then after 19, then after 29.",
-  "9a174e1d49": "Smaller: count a row of 5 first. Then count on: 6, 7, 8, 9.",
+  "49fde932fe": "Smaller: 1 and 1 first, then 2 and 2.",
   "50e64f54c4": "Point: touch one corner and say corner. Then count the 3 corners.",
   "a473eafa32": "Prerequisite first: say 10 for the full frame. Then 10 and 1 more: 11. Then 15.",
+  "013c57f45f": "Smaller: 4 take away 1 first, then 8 take away 2.",
   "c5a54bb792": "Choice of 2: show only the square and a triangle. Count the sides of each.",
   "a5da0b7762": "Smaller: count 3 squares first, then all 5.",
   "a93e7f5e62": "Smaller: count 2 cars first, then all 4.",

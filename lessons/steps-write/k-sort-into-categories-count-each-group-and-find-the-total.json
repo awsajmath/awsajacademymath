@@ -1,19 +1,18 @@
 {
  "warm-0": {
-  "goal": "We find: how many birds?",
+  "goal": "We find: 3 + 2 = ?",
   "steps": [
-   "Touch each bird once.",
-   "Say one number for each bird.",
-   "The last number we say is 6.",
-   "So there are 6 birds."
+   "Count the red counters: 3.",
+   "Keep counting the blue: 4, 5.",
+   "So 3 + 2 = 5."
   ],
-  "why": "We said 6 for the last bird, so there are 6.",
+  "why": "3 and 2 more make 5.",
   "say": [
-   "I touch each bird once.",
-   "The last number is how many.",
-   "There are 6 birds."
+   "3 and 2 more.",
+   "I count them all.",
+   "3 + 2 = 5."
   ],
-  "answer": "There are 6 birds."
+  "answer": "3 + 2 = 5."
  },
  "pre-0": {
   "goal": "We find: how many bears?",

@@ -15,35 +15,35 @@
   "answer": "The next number is 40."
  },
  "warm-0": {
-  "goal": "We find: how many apples?",
+  "goal": "We find: 3 + 2 = ?",
   "steps": [
-   "Touch each apple once.",
-   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
-   "Keep going: 7, 8, 9.",
-   "So there are 9 apples."
+   "Count the red counters: 3.",
+   "Keep counting the blue: 4, 5.",
+   "So 3 + 2 = 5."
   ],
-  "why": "One touch, one number. The last number we said was 9.",
+  "why": "3 and 2 more make 5.",
   "say": [
-   "Touch each apple once.",
-   "Say 1 number for each.",
-   "There are 9 apples."
+   "3 and 2 more.",
+   "I count them all.",
+   "3 + 2 = 5."
   ],
-  "answer": "There are 9 apples."
+  "answer": "3 + 2 = 5."
  },
  "warm-2": {
-  "goal": "We find: what comes before 7?",
+  "goal": "We find: 7 − 3 = ?",
   "steps": [
-   "Find 7.",
-   "Before means 1 less.",
-   "1 less than 7 is 6.",
-   "So 6 comes before 7."
+   "Count the apples: 7.",
+   "Cross out 3.",
+   "Count the apples left: 1, 2, 3, 4.",
+   "So 7 − 3 = 4."
   ],
-  "why": "6, 7, 8: each number is 1 more, so 6 is just before 7.",
+  "why": "7 take away 3 leaves 4.",
   "say": [
-   "Before 7 is 1 less.",
-   "1 less than 7 is 6."
+   "7 take away 3.",
+   "Count the apples left.",
+   "7 − 3 = 4."
   ],
-  "answer": "6 comes before 7."
+  "answer": "7 − 3 = 4."
  },
  "pre-1": {
   "goal": "We decide: is the ten frame full? How many?",
@@ -459,18 +459,20 @@
   "answer": "10 + 5 = 15."
  },
  "warm-3": {
-  "goal": "We find: 1 more than 6.",
+  "goal": "We find: double 2.",
   "steps": [
-   "Find 6 on the track.",
-   "Step on 1 box.",
-   "So 1 more than 6 is 7."
+   "Double 2 is 2 + 2.",
+   "Count 2 dots. Then count on 2 more.",
+   "So double 2 is 4."
   ],
-  "why": "7 comes just after 6.",
+  "why": "Double means the same number again: 2 and 2 more.",
   "say": [
-   "1 more is the next number.",
-   "1 more than 6 is 7."
+   "Double 2 is 2 + 2.",
+   "2 and 2 more.",
+   "Double 2 is 4."
   ],
-  "answer": "1 more than 6 is 7."
+  "answer": "Double 2 is 4.",
+  "keep": [{"k": "gk", "p": [["cu", [[2, "r"], [2, "b"]], {"per": 2}], ["eq", "{r:2} + {b:2}", 44]]}, 0, {"k": "gk", "p": [["cu", [[2, "r"], [2, "b"]], {"per": 2}], ["eq", "{r:2} + {b:2} = [4]", 44]]}]
  },
  "pre-2": {
   "goal": "We find: how many single cubes.",

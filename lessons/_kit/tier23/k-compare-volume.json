@@ -1,10 +1,10 @@
 {
  "slug": "k-compare-volume",
  "lines": {
-  "09019e171d": "Smaller: 1 more than 5 first. Then 1 more than 15.",
-  "1c816b4904": "Smaller: count 4 cubes first, then all 8.",
+  "ec690cc8f1": "Smaller: 2 and 2 first, then 3 and 3. Count on from 3: 4, 5, 6.",
   "9bf0b534aa": "Choice of 2: full or nearly full only. Ask, is the water at the top?",
   "db5bbf5735": "Smaller: count 3 cubes first, then 6. Touch each cube once.",
+  "2f660fbdfa": "Smaller: 4 and 3 first (1 more). Then 9 and 6.",
   "32395878ad": "Choice of 2: full or empty only. Ask, is the water at the top?",
   "fb6c67aa64": "Choice of 2: nearly empty or full only. Ask, is the water near the bottom?",
   "d02f8082a0": "Smaller: 2 or 4 first, then 4 or 7. Ask, which comes after?",

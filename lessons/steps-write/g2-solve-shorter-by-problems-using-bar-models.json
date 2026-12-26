@@ -45,21 +45,20 @@
   "answer": "14 cm is shorter than 19 cm."
  },
  "warm-1": {
-  "goal": "We find: 36 + 42 = .",
+  "goal": "We find: 10 × 6 = ?",
   "steps": [
-   "Write 36 and 42 in columns, ones under ones.",
-   "Ones: 6 + 2 = 8.",
-   "Tens: 3 + 4 = 7. That is 70.",
-   "So 36 + 42 = 78."
+   "Turn it: 10 × 6 = 6 × 10.",
+   "Count in 10s, 6 times: 10, 20, 30, 40, 50, 60.",
+   "That is 6 jumps.",
+   "So 10 × 6 = 60."
   ],
-  "why": "We add ones to ones and tens to tens, so each place is right.",
+  "why": "6 jumps of 10 land on 60.",
   "say": [
-   "Ones under ones.",
-   "6 + 2 = 8.",
-   "3 + 4 = 7 tens.",
-   "36 + 42 = 78."
+   "Count in 10s, 6 times.",
+   "10, 20, 30, 40, 50, 60.",
+   "10 × 6 = 60."
   ],
-  "answer": "36 + 42 = 78."
+  "answer": "10 × 6 = 60."
  },
  "warm-3": {
   "goal": "We find: 85 − 37.",

@@ -1,8 +1,8 @@
 {"slug": "g2-right-angles",
  "slides": [
   {"n": 1, "say": "Today we find right angles.", "ask": "What is a right angle?", "look_for": {"right": "A quarter turn: a square corner.", "mistake": "Thinking only L shapes count."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 36 + 42?", "look_for": {"right": "1: 604 · 2: E · 3: 31 · 4: 78", "mistake": "Writing 87: swapping the digits."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 54 − 23?", "look_for": {"right": "1: 604 · 2: E · 3: 31 · 4: 78", "mistake": "Writing 77: adding."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 36 + 42?", "look_for": {"right": "1: 30 · 2: E · 3: 31 · 4: 78", "mistake": "Writing 87: swapping the digits."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 54 − 23?", "look_for": {"right": "1: 30 · 2: E · 3: 31 · 4: 78", "mistake": "Writing 77: adding."}},
   {"n": 4, "say": "Look at our path: today we find right angles.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to make 3D shapes and count their edges, faces and vertices.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What do 4 quarter turns make?", "look_for": {"right": "5: full · 6: 4 · 7: half", "mistake": "Says half for 5: counts 2 quarters, not all 4."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "What do 2 quarter turns make?", "look_for": {"right": "5: full · 6: 4 · 7: half", "mistake": "Says full for 7: thinks any 2 turns go all the way around."}},

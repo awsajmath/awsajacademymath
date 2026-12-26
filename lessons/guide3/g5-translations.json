@@ -133,34 +133,34 @@
    "ask": "How many squares right does P move?",
    "look_for": {
     "right": "5 squares right",
-    "mistake": "Counts the lines, not the jumps."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "Does the shape move across or down?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "(1, 1)",
-    "mistake": "Changes the x, not the y."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What happens to x and what happens to y?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "a) (3, −1)",
-    "mistake": "Moves up, not down."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "Where does each corner go?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "New vertices (−2, 1), (−2, −3), (2, −2), (2, 0).",
-    "mistake": "Moves only 1 vertex."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

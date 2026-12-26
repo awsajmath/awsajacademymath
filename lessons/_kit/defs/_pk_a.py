@@ -865,7 +865,7 @@ def trace_num(n, h=150):
 
 
 def cake(n, s=220, card=None):
-    """a birthday cake with n candles (and, if card, a number card with that numeral beside it)."""
+    """a birthday cake with n candles (and, if card, a birthday card with that numeral beside it)."""
     W, H = s, s * 0.85
     body = (f'<rect x="{W*0.1}" y="{H*0.5}" width="{W*0.8}" height="{H*0.4}" rx="10" fill="#f6b8d0" {K}/>'
             f'<path d="M{W*0.1},{H*0.6} Q{W*0.2},{H*0.7} {W*0.3},{H*0.6} Q{W*0.4},{H*0.7} {W*0.5},{H*0.6} Q{W*0.6},{H*0.7} {W*0.7},{H*0.6} Q{W*0.8},{H*0.7} {W*0.9},{H*0.6}" fill="none" stroke="white" stroke-width="5"/>'

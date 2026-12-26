@@ -1,8 +1,8 @@
 {
  "slug": "g2-subtract-two-numbers-across-a-100",
  "scripts": {
-  "bea6319b80": "7 needs 3 / to *make 10*. / 6 is 3 and 3. | 7 + 3 = 10. / 10 + 3 = [13].",
   "842a2751a3": "Subtract *tens* like ones. | 9 tens − 4 tens / = [5] tens. / 90 − 40 = [50].",
+  "ee2e6a4b46": "*Multiply* is equal groups. / 6 groups of 10. | 10 × 6 = [60].",
   "0ee5a1c860": "Subtract *tens* like ones. / 5 − 2 = [3]. | 50 − 20 = [30]. / [30] dirhams are left.",
   "4af703abff": "I count / the *hidden* faces too. | 3 I see / and 3 hidden. / A cube has [6] faces.",
   "d06ec1b817": "Subtract *tens* like ones. | 13 tens − 5 tens / = [8] tens.",

@@ -15,7 +15,7 @@
   {"n": 13, "say": "Let's count back on the cube stairs.", "ask": "What is 1 less than 4?", "look_for": {"right": "3", "mistake": "Writes 5: goes back up the stairs."}},
   {"n": 14, "say": "Let's fill in the table.", "ask": "What is 1 less than 8?", "look_for": {"right": "7", "mistake": "Writes 9 in the 1 less box."}},
   {"n": 15, "say": "Let's check Jaber.", "ask": "Is Jaber right?", "look_for": {"right": "False. 1 less than 6 is 5. 7 is 1 more.", "mistake": "Thinks 1 less than 6 is 7."}},
-  {"n": 16, "say": "Now try this one on your own.", "ask": "How many cubes are left?", "look_for": {"right": "4", "mistake": "Says 5: counts the cube that goes away."}},
+  {"n": 16, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "4", "mistake": "Guesses without looking at the picture."}},
   {"n": 17, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 4", "mistake": "Writes 6: adds 1 cube, not takes 1 away."}},
   {"n": 18, "say": "Show me what you learned today.", "ask": "What is 1 less than 6?", "look_for": {"right": "5", "mistake": "Writes 7: adds 1 cube, not takes 1 away."}},
   {"n": 19, "say": "Let's take 1 cube away.", "ask": "What is 1 less than 9?", "look_for": {"right": "8", "mistake": "Writes 10: adds 1 cube, not takes 1 away."}},

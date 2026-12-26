@@ -14,7 +14,7 @@
   {"n": 12, "say": "Let's find Mariam's number.", "ask": "What could Mariam's number be?", "look_for": {"right": "41, 42, 43 or 44 (between 40 and 45)", "mistake": "Writes 45 or 48: misses that the arrow is before 45."}},
   {"n": 13, "say": "The arrow is close to 40, so let's estimate.", "ask": "What number could it be?", "look_for": {"right": "about 39 (accept 38 or 39)", "mistake": "Writes 40: reads close to 40 as on 40."}},
   {"n": 14, "say": "Reem puts 28 in the wrong place.", "ask": "Where does 28 go?", "look_for": {"right": "right of 25 (28 is greater than 25)", "mistake": "Circles left of 25: thinks 28 is less than 25."}},
-  {"n": 15, "say": "Now try this one on your own.", "ask": "Is 43 more or less than 45?", "look_for": {"right": "left of 45", "mistake": "Puts it after 45."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "Where does 43 go?", "look_for": {"right": "left of 45", "mistake": "Guesses without looking at the picture."}},
   {"n": 16, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: left of 45", "mistake": "Circles right of 45: thinks 43 is more than 45."}},
   {"n": 17, "say": "Show me what you learned today.", "ask": "Where does 38 go?", "look_for": {"right": "right of 35", "mistake": "Circles left of 35: thinks 38 is less than 35."}},
   {"n": 18, "say": "Let's place 23 with halfway.", "ask": "Where does 23 go?", "look_for": {"right": "left of 25", "mistake": "Circles right of 25: thinks 23 is more than 25."}},

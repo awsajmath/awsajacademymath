@@ -1,8 +1,8 @@
 {
  "slug": "g3-multiply-three-numbers",
  "lines": {
-  "7e557ddc7a": "Smaller: 2 × 3 first, then 4 × 3. Count in 3s on fingers: 3, 6.",
   "4369d0ad64": "Smaller: 24 + 8 first (exchange 10 ones). Then 64 + 28.",
+  "c2c645ca2c": "Smaller: 1 seventh + 1 seventh first. Then 2 sevenths + 3 sevenths.",
   "7585f2bfde": "Fewer: count the 2 coins only (25, 35). Then add the QR 1 note.",
   "c6c3e1e1aa": "Give the first step: the hour is 4 is written. Student counts the minutes in 5s.",
   "e20d70674c": "Smaller: 2 × 3 and 3 × 2 first. Ask, same or not? Then 5 × 6.",

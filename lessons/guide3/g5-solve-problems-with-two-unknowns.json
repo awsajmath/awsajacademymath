@@ -130,37 +130,37 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is left when you take away the 5 more?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "12",
-    "mistake": "Shares 17 into 2 equal parts."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "How many equal parts are there?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "8",
-    "mistake": "Shares 24 into 2 parts, not 3."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is left when you take away the 12?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "40 − 12 = 28, 28 ÷ 2 = 14: 14 and 26",
-    "mistake": "Halves 40, then adds 12."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "How many parts more is the bag?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "2 parts = 240 g, 1 part = 120 g: box 120 g, bag 360 g, total 480 g",
-    "mistake": "Says 240 g is 3 parts, not 2."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

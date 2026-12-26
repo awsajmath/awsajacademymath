@@ -336,21 +336,18 @@
   "answer": "The total is 95 dh."
  },
  "warm-0": {
-  "goal": "We find: 63 − 27.",
+  "goal": "We find: 7 × 4 = ?",
   "steps": [
-   "Write 63 over 27, ones under ones.",
-   "Ones: 3 is less than 7. Exchange 1 ten: 13 − 7 = 6.",
-   "Tens: 6 is now 5. 5 − 2 = 3.",
-   "So 63 − 27 = 36."
+   "Count in 4s, 7 times: 4, 8, 12, 16, 20, 24, 28.",
+   "That is 7 jumps.",
+   "So 7 × 4 = 28."
   ],
-  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
+  "why": "7 jumps of 4 land on 28.",
   "say": [
-   "Not enough ones.",
-   "Exchange 1 ten for 10 ones.",
-   "13 − 7 = 6.",
-   "63 − 27 = 36."
+   "Count in 4s, 7 times.",
+   "7 × 4 = 28."
   ],
-  "answer": "63 − 27 = 36."
+  "answer": "7 × 4 = 28."
  },
  "ido-0": {
   "goal": "We find: 73 rounded to the nearest 10.",
@@ -389,18 +386,21 @@
   "answer": "27 rounds to 30."
  },
  "warm-2": {
-  "goal": "We find: the number for 3 hundreds, 4 tens and 2 ones.",
+  "goal": "We decide: which is greater, 3/7 or 6/7.",
   "steps": [
-   "Hundreds: 3. Tens: 4. Ones: 2.",
-   "Read the digits from the left.",
-   "So 3 hundreds, 4 tens and 2 ones = 342."
+   "Draw 2 bars the same length, each in 7 equal parts.",
+   "Shade 3 parts and 6 parts.",
+   "The parts are the same size (sevenths).",
+   "Compare the shaded parts: 6 is more than 3.",
+   "So 6/7 is greater. Circle 6/7."
   ],
-  "why": "Each count is the digit in its column: 3 hundreds, 4 tens and 2 ones is 342.",
+  "why": "The parts are the same size, so the fraction with more parts is greater.",
   "say": [
-   "Each count in its column.",
-   "The number is 342."
+   "Both are sevenths.",
+   "More parts is greater.",
+   "6/7 is greater than 3/7."
   ],
-  "answer": "3 hundreds, 4 tens and 2 ones = 342."
+  "answer": "6/7 (circle 6/7)."
  },
  "pre-0": {
   "goal": "We find: the ones in 73.",

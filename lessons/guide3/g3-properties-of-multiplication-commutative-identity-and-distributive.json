@@ -1,8 +1,8 @@
 {"slug": "g3-properties-of-multiplication-commutative-identity-and-distributive",
  "slides": [
   {"n": 1, "say": "Today we use 3 properties to help us multiply.", "ask": "What happens when we switch the factors?", "look_for": {"right": "The product stays the same: 4 × 6 = 6 × 4.", "mistake": "Thinks 6 × 4 gives a different product than 4 × 6."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 24 ÷ 3?", "look_for": {"right": "1: 70 · 2: 8 · 3: 36 · 4: 325", "mistake": "Writes 335 for 352 − 27: takes 2 from 7."}},
-  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is 74 rounded to the nearest 10?", "look_for": {"right": "1: 70 · 2: 8 · 3: 36 · 4: 325", "mistake": "Rounds 74 to 80: rounds up every time."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 24 ÷ 3?", "look_for": {"right": "1: 70 · 2: 8 · 3: 1/4 · 4: 325", "mistake": "Writes 335 for 352 − 27: takes 2 from 7."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is 74 rounded to the nearest 10?", "look_for": {"right": "1: 70 · 2: 8 · 3: 1/4 · 4: 325", "mistake": "Rounds 74 to 80: rounds up every time."}},
   {"n": 4, "say": "Look at our path: today we use the commutative, identity and distributive properties to multiply.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find the rule in an input-output table and use it.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is 6 × 4?", "look_for": {"right": "5: 24 · 6: 15 · 7: 2", "mistake": "Writes 8 for 3 × 5: adds instead of multiplies."}},
   {"n": 6, "say": "Let's check what we know.", "ask": "What goes with 5 to make 7?", "look_for": {"right": "5: 24 · 6: 15 · 7: 2", "mistake": "Writes 12 for problem 7: adds 5 + 7."}},

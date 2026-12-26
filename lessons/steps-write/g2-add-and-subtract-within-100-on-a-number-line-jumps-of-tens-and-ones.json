@@ -1,19 +1,18 @@
 {
  "warm-0": {
-  "goal": "We find: 9 + 7 = ?",
+  "goal": "We find: 6 × 2 = ?",
   "steps": [
-   "Start at 9.",
-   "9 and 1 make 10. 7 is 1 and 6.",
-   "10 and 6 more is 16.",
-   "So 9 + 7 = 16."
+   "Count in 2s, 6 times: 2, 4, 6, 8, 10, 12.",
+   "That is 6 jumps.",
+   "So 6 × 2 = 12."
   ],
-  "why": "We made 10 first. 10 and 6 make 16.",
+  "why": "6 jumps of 2 land on 12.",
   "say": [
-   "9 and 1 make 10.",
-   "7 is 1 and 6.",
-   "10 and 6 is 16."
+   "Count in 2s, 6 times.",
+   "2, 4, 6, 8, 10, 12.",
+   "6 × 2 = 12."
   ],
-  "answer": "9 + 7 = 16."
+  "answer": "6 × 2 = 12."
  },
  "warm-1": {
   "goal": "We decide: which time the clock shows.",
@@ -244,19 +243,34 @@
   }
  },
  "warm-3": {
-  "goal": "We find: 10 more than 45.",
+  "goal": "We find: 4 groups of 4.",
   "steps": [
-   "10 more changes the tens digit.",
-   "4 tens and 1 more is 5 tens.",
-   "The other digits stay the same.",
-   "So 10 more than 45 is 55."
+   "There are 4 groups, with 4 in each group.",
+   "2 groups of 4 make 8.",
+   "8 and 8 more make all 4 groups.",
+   "So 4 × 4 = 16."
   ],
-  "why": "10 is 1 ten.",
+  "why": "4 groups of 4 is the same as 4 + 4 + 4 + 4.",
   "say": [
-   "10 more: 45 + 10.",
-   "10 more than 45 is 55."
+   "Count in 4s.",
+   "4, 8, 12, 16.",
+   "4 groups of 4 is 16."
   ],
-  "answer": "10 more than 45 is 55."
+  "answer": "4 groups of 4 = 16.",
+  "pic": {
+   "fp": "7ph0gb",
+   "see": [
+    ["Look at the 4 groups. There are 4 in each group.", {"k": "own"}],
+    ["Count in 4s. The first group is 4. The next is 8.", {"k": "own", "marks": [["t", 30.7, 76, "4", "b", 20], ["t", 98.1, 76, "8", "b", 20]], "crop": [0, 0, 264, 90]}],
+    ["So count on in 4s for the last 2 groups. Write the total.", {"k": "own", "marks": [["t", 30.7, 76, "4", "b", 20], ["t", 98.1, 76, "8", "b", 20], ["t", 232.9, 76, "?", "r", 20]], "crop": [0, 0, 264, 90]}]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["t", 30.7, 76, "4", "b", 30], ["t", 98.1, 76, "8", "b", 30]], "crop": [0, 0, 264, 90]},
+    {"k": "own", "marks": [["path", "M1,1 H128 V60 H1 Z", "r"], ["path", "M136,1 H263 V60 H136 Z", "g"], ["t", 64.4, 76, "8", "r", 30], ["t", 199.2, 76, "8", "g", 30]], "crop": [-3, -3, 270, 93]},
+    [{"k": "own", "marks": [["t", 30.7, 76, "4", "b", 30], ["t", 98.1, 76, "8", "b", 30], ["t", 165.5, 76, "12", "b", 30], ["t", 232.9, 76, "16", "b", 30]], "crop": [0, 0, 264, 90]}, {"k": "gk", "p": [["eq", "4 × 4 = {b:16}", 36]]}]
+   ]
+  }
  },
  "pre-2": {
   "goal": "We find: where the jump lands.",

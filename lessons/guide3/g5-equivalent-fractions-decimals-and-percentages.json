@@ -121,19 +121,19 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "How many hundredths are shaded?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "31% = 31/100 = 0.31",
-    "mistake": "Writes 3.1: reads 31 as tenths."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "How many hundredths is it?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "50%",
-    "mistake": "Writes the numerator as the percent."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "Who scored the most?",
    "look_for": {
     "right": "Ali 85%, Bea 84%, Cal 80%",
-    "mistake": "Picks 4 fifths: 4 looks big, or 0.84: has more digits."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -166,19 +166,19 @@
   {
    "n": 19,
    "say": "Now try this one on your own.",
-   "ask": "How many hundredths is it?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "45%",
-    "mistake": "Writes 4.5% or 0.45%."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 20,
    "say": "Now try this one on your own.",
-   "ask": "How many hundredths is 27%?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "0.27",
-    "mistake": "Writes 2.7."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "Which is equal to 3%?",
    "look_for": {
     "right": "b) 0.03",
-    "mistake": "Picks 0.3: 3 tenths, not 3 hundredths."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

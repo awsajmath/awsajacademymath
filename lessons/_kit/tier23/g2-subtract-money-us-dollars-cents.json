@@ -1,10 +1,10 @@
 {
  "slug": "g2-subtract-money-us-dollars-cents",
  "lines": {
-  "a75ce9ea0c": "Prerequisite first: 5 + 8 = 13 is 1 ten and 3 ones. Then 45 + 38.",
   "b2f10148cf": "Prerequisite first: 9 − 3 = 6. Then say it as tens: 9 tens − 3 tens.",
   "24b451bcbb": "Fewer: count the 2 coins only first (50, 60). Then say the riyals.",
   "e525894265": "Give the first step: 35 to 40 is 5 is written. Student counts on 40 to 100.",
+  "88a60c4a91": "Smaller: 2 groups of 5 first (10). Then count on in 5s to 6 groups.",
   "e58375e5a2": "Prerequisite first: 10 − 4 = 6. Then 100 − 40.",
   "9cd0d3f98f": "Say it first: teacher says 1 riyal is 100 dirhams; student repeats, then writes 100.",
   "e9b60f2987": "Prerequisite first: 7 − 3 = 4. Then say it in riyals.",

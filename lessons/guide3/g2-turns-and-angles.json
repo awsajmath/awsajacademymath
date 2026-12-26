@@ -1,8 +1,8 @@
 {"slug": "g2-turns-and-angles",
  "slides": [
   {"n": 1, "say": "Today we say the size and the direction of a turn.", "ask": "Which way do clock hands turn?", "look_for": {"right": "Clockwise.", "mistake": "Says counterclockwise: mixes up the two words."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What number is 400 + 70 + 3?", "look_for": {"right": "1: 473 · 2: 3 o’clock · 3: 35 · 4: 74", "mistake": "Writes 64 for 28 + 46: forgets the new ten."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What time is it in box 2?", "look_for": {"right": "1: 473 · 2: 3 o’clock · 3: 35 · 4: 74", "mistake": "Says 12 o'clock: reads the long hand as the hour."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 4 × 5?", "look_for": {"right": "1: 20 · 2: 3 o’clock · 3: 35 · 4: 74", "mistake": "Writes 64 for 28 + 46: forgets the new ten."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What time is it in box 2?", "look_for": {"right": "1: 20 · 2: 3 o’clock · 3: 35 · 4: 74", "mistake": "Says 12 o'clock: reads the long hand as the hour."}},
   {"n": 4, "say": "Look at our path: today we describe a turn: its size and its direction.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to name 3D shapes and count their faces, edges and vertices.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is half of 8?", "look_for": {"right": "5: 30 · 6: 4 · 7: 4", "mistake": "Writes 16 for half of 8: doubles."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "How many quarters make 1 whole circle?", "look_for": {"right": "5: 30 · 6: 4 · 7: 4", "mistake": "Writes 26 for 5: counts on in 1s."}},

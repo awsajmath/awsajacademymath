@@ -51,7 +51,7 @@ L = dict(
     ],
     wedo=[
         dict(wide=True, prompt="Write &lt;, &gt; or =.", work=frs("1 week {B} 8 days", "12 months {B} 1 year"), a="<; ="),
-        dict(prompt="Jassim's family trip is the third Friday in September. Write the date.", svg=calendar("September", 1, 30, cell=78, ch=48, fs=26),
+        dict(prompt="Jassim's birthday is the third Friday in September. Write the date.", svg=calendar("September", 1, 30, cell=78, ch=48, fs=26),
              work=fr("September {B}"), a="September 19"),
         dict(prompt="Circle all the months with 31 days.", work=choices(["April", "May", "June", "July"]), a="May and July"),
         dict(prompt="Amir goes to camp for 2 weeks and 3 days. How many days is that?", work=fr("{B} days"), a="17 days (14 + 3)",

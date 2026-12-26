@@ -130,19 +130,19 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is 10% of 500?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "100",
-    "mistake": "Uses 10% as 10."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "How do you make 15% from 10% and 5%?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "30",
-    "mistake": "Writes 45: adds 15 to 30."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "How much is left to pay?",
    "look_for": {
     "right": "QR 720",
-    "mistake": "Writes QR 900: finds what is paid, not what is left."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

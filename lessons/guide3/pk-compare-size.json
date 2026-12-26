@@ -121,28 +121,28 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "Which ball is the big one?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "the big ball (right)",
-    "mistake": "Mixes up big and small."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "Which camel is the small one?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "the small camel (right)",
-    "mistake": "Mixes up big and small."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "Which cup is for the big bear?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "the big bear to the big cup",
-    "mistake": "Gives the big cup to the small bear."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

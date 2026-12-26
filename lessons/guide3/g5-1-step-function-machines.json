@@ -133,7 +133,7 @@
    "ask": "What is the output?",
    "look_for": {
     "right": "43",
-    "mistake": "Undoes the step: uses the inverse."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is the output?",
    "look_for": {
     "right": "5",
-    "mistake": "Undoes the step: uses the inverse."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is the input?",
    "look_for": {
     "right": "21 + 2 = 23",
-    "mistake": "Works forward: subtracts 2 from 21 and writes 19."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "What rule works for both pairs?",
    "look_for": {
     "right": "× 5",
-    "mistake": "Finds a rule that works for the first pair only."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

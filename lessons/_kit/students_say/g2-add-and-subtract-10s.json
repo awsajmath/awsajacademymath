@@ -1,10 +1,10 @@
 {
  "slug": "g2-add-and-subtract-10s",
  "scripts": {
-  "2724b799be": "7 is 5 and 2. / Take 5 / to *get to 10*. | 15 − 5 = 10. / 10 − 2 = [8].",
   "f11d8155b9": "8 needs 2 / to *make 10*. / 6 is 2 and 4. | 8 + 2 = 10. / 10 + 4 = [14].",
   "3dba02b49f": "I start with the *greatest* coins / and count on. | 10, 20, [25], [26]. / The total is [26] dirhams.",
   "f81ebf5ffa": "The long hand on 6 / means *half past*. / The short hand is past [3]. | It is [half past 3]. / It is [3:30].",
+  "ecf82e5ab8": "*Multiply* is equal groups. / 4 groups of 3. | 3, 6, 9, [12]. / 4 × 3 = [12].",
   "88d27086e3": "10 ones make *1 ten*. | 10, 20, 30, 40. / 40 = [4] tens.",
   "44bf42b961": "20 is 2 tens. / Only the *tens* change. | 45, 55, [65]. / 45 + 20 = [65].",
   "eafdbfe5a9": "*The digit's place* / gives its value. | 342 has / [4] tens.",

@@ -35,19 +35,20 @@
   "answer": "49 + 32 is about 80."
  },
  "warm-2": {
-  "goal": "We find: 5 × 4 = ?",
+  "goal": "We find: the area of the rectangle.",
   "steps": [
-   "Count in 4s, 5 times: 4, 8, 12, 16, 20.",
-   "That is 5 jumps.",
-   "So 5 × 4 = 20."
+   "4 rows of 6: 4 × 6.",
+   "Count in 6s, 4 jumps: 6, 12, 18.",
+   "So 4 × 6 = 24. The area is 24 square units."
   ],
-  "why": "5 jumps of 4 land on 20. 4 groups of 5 is 20 too.",
+  "why": "4 rows of 6 squares is 4 × 6. Area counts every square inside.",
   "say": [
-   "Count in 4s, 5 times.",
-   "4, 8, 12, 16, 20.",
-   "5 × 4 = 20."
+   "4 rows of 6.",
+   "Count in 6s, 4 jumps.",
+   "The area is 24 square units."
   ],
-  "answer": "5 × 4 = 20."
+  "answer": "The area is 24 square units.",
+  "keep": [[{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6", "side": "4"}, {"k": "eq", "rows": ["4 × 6 = ?"], "size": 36}], 0, [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6", "side": "4"}, {"k": "eq", "rows": ["4 × 6 = 24", "Area = 24 square units"], "size": 32}]]
  },
  "warm-3": {
   "goal": "We find: 345 + 428 = ?",

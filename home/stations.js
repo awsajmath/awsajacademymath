@@ -6,7 +6,7 @@
    3 Independent practice (on their own): the same 3 steps every day, get it, answer, check. Default work: the warm-up on
      the front and a full page of fluency on the back (the grade's fluency ladder at the lesson's level); the lesson
      sheet, the homework or IXL are teacher options.
-   About 45 minutes with the changes: 3 groups x 13, or 2 groups x 20. Opened from Today and Parts (AwsajHome) and
+   About 45 minutes: 3 groups x 15 (15 / 18 / 20), or 2 groups x about 22. Opened from Today and Parts (AwsajHome) and
    by the link index.html#stations=<lesson folder>. Settings are kept on this device (localStorage "awsaj_stations").
    The round timer is the shared one (lessons/player/stationtimer.js, window.AwsajStationTimer, loaded first by
    index.html): the lesson player shows the same settings and the same running round. */
@@ -16,7 +16,7 @@
   function h() { return React.createElement.apply(React, arguments); }
   function get(k, d) { try { var v = localStorage.getItem(k); return v == null ? d : v; } catch (e) { return d; } }
   function put(k, v) { try { localStorage.setItem(k, v); } catch (e) { } }
-  function opts() { var o = {}; try { o = JSON.parse(get(KEY, "{}")) || {}; } catch (e) { } return { groups: o.groups === 2 ? 2 : 3, min: [13, 15, 18, 20].indexOf(o.min) >= 0 ? o.min : o.groups === 2 ? 20 : 13, work: ["warmup", "sheet", "homework", "ixl"].indexOf(o.work) >= 0 ? o.work : "warmup" }; }
+  function opts() { var o = {}; try { o = JSON.parse(get(KEY, "{}")) || {}; } catch (e) { } return { groups: o.groups === 2 ? 2 : 3, min: [15, 18, 20, 22].indexOf(o.min) >= 0 ? o.min : 15, work: ["warmup", "sheet", "homework", "ixl"].indexOf(o.work) >= 0 ? o.work : "warmup" }; }
   function Ic(n, s) { return typeof MaIc === "function" ? h(MaIc, { n: n, s: s || 18 }) : null; }
   var ST = window.AwsajStationTimer, COL = ST.COL, NAME = ST.NAME, ROT = ST.ROT;
 

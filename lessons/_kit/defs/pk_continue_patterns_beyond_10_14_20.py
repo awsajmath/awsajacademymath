@@ -2,7 +2,7 @@
 Sources: the teaching slides (a staircase of cube towers 10 to 20; the kangaroo steals a tower: which one is
 missing? 15, then 18; 16 comes after 15 and before 17; 12 comes after 11 and before 13; a puppet removes a tower from a
 jumbled set), the step page (notes and guidance, key questions, sentence stems; adult-led learning: Jassim the Builder
-cityscapes, a missing tower, 20 Big Trucks, a number card number line with a missing card) and its Guide D teaching
+cityscapes, a missing tower, 20 Big Trucks, a birthday card number line with a missing card) and its Guide D teaching
 guide. Towers show the ten in yellow and the extra cubes in blue, as on the slides. All pictures are redrawn."""
 from defs._pk_a import side, stack, caption, numcard, pos, frame
 from defs._g1_shapes import solid
@@ -55,9 +55,9 @@ L = dict(
              a="14, 15, 16, 17 (shortest first)",
              notes="Jumble 4 towers. Children put them in order, shortest first. Count each tower: '14 has 10 and 4.' "
                    "ASK: 'Is each one 1 more?' Point along: '14, 15, 16, 17.'"),
-        dict(prompt="Which number card is missing? Say it.", svg=ntrack(14, 18, s=96, hide=(16,)),
+        dict(prompt="Which birthday card is missing? Say it.", svg=ntrack(14, 18, s=96, hide=(16,)),
              a="16 is missing: 15, 16, 17",
-             notes="Peg number cards 14 to 18 on a washing line. Take one away. ASK: 'Which card is missing? How do you know?' "
+             notes="Peg birthday cards 14 to 18 on a washing line. Take one away. ASK: 'Which card is missing? How do you know?' "
                    "Count along to the gap. Frame: '16 comes after 15 and before 17.'"),
     ],
     youdo=[
@@ -98,7 +98,7 @@ L["guide"] = gdict(
     routine="See it, touch it, say it, build it (rebuild the missing tower).",
     ido=["Count the staircase 10 to 20.", "Take 15 away: count to the gap.", "Take 18 away: “18 comes after 17 and before 19.”"],
     ido_watch=("Guesses the missing tower by size", "“Count along the towers. Where does the count jump?”"),
-    wedo="After and before on a track (16 and 12), order 4 jumbled towers, a number card number line with a missing card.",
+    wedo="After and before on a track (16 and 12), order 4 jumbled towers, a birthday card number line with a missing card.",
     wedo_watch=("Confuses before and after", "Gesture: “After is the next one. Before is the one just gone.”"),
     youdo="Read each prompt aloud. A number track 10 to 20 and cubes on the tables. Children count along before they circle.",
     skip="Protect: the missing tower and the number after 19. Leave before 20 (★★) and coloring the tower (★★★) until after is secure.",
@@ -106,7 +106,7 @@ L["guide"] = gdict(
     showcall="Take one tower from the staircase. “Which tower is missing? How do you know?” (17: it comes after 16 and before 18)",
     stems=["“I can see 1 ten and ___.”", "“___ comes after ___.”", "“___ comes after ___ and before ___.”"],
     support="Use a washing line with number cards 10 to 20 so a missing peg shows the gap before using towers.",
-    resources="WRM Reception Summer Block 1 Step 4 slides and adult-led ideas (the kangaroo and the staircase, cityscapes, 20 Big Trucks, a number card number line). Materials: cube towers 10 to 20 in 2 colors, number cards 10 to 20, a washing line and pegs, a puppet, crayons.",
+    resources="WRM Reception Summer Block 1 Step 4 slides and adult-led ideas (the kangaroo and the staircase, cityscapes, 20 Big Trucks, a birthday card number line). Materials: cube towers 10 to 20 in 2 colors, number cards 10 to 20, a washing line and pegs, a puppet, crayons.",
 )
 L["warm_guide"] = warm_guide("Read each box aloud. Help: put a real ball on and under a table; hold real 3-D shapes.")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: after, before, missing.", point="Each tower is 1 more than the one before.",
@@ -160,7 +160,7 @@ attach(L,
             point="Order the towers so each is 1 more cube than the one before.", say="“Which one comes next? How do you know?”", student="“15 comes after 14.”",
             ell="Point and say each number.", tier2="Order 2 towers, then 3.",
             watch="Ordering by color. Response: “Color does not matter. Count the cubes. Which is 1 more?”"),
-        _gd(intro="In this problem we find the missing number card.",
+        _gd(intro="In this problem we find the missing birthday card.",
             steps=["Count along: 14, 15.", "Stop at the gap.", "Say: 16.", "Say: “16 comes after 15 and before 17.”"],
             tools=[NT(14, 18, hide=[16])],
             point="Cards in order go up by 1 each time: 15, 16, 17. The gap is the missing number.", say="“Which card is missing? How do you know?”", student="“16 is missing.”",

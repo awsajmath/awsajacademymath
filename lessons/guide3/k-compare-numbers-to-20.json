@@ -14,7 +14,7 @@
   {"n": 12, "say": "Let's compare a word and a number.", "ask": "What number is twenty?", "look_for": {"right": "Twenty is equal to 20.", "mistake": "Circles greater than because it is a long word."}},
   {"n": 13, "say": "Let's write < or > for 19 and 20.", "ask": "Which sign: <, > or =?", "look_for": {"right": "19 < 20", "mistake": "Writes 19 > 20 (looks at the 9)."}},
   {"n": 14, "say": "Let's find a number between 12 and 17.", "ask": "How many candies are in jar B?", "look_for": {"right": "13, 14, 15 or 16 (any one)", "mistake": "Writes 12 or 17: picks a jar's number, not one between."}},
-  {"n": 15, "say": "Now try this one on your own.", "ask": "How many does each child have?", "look_for": {"right": "Ali 11, Noor 18", "mistake": "Looks only at the first ten."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "Who made the greater number?", "look_for": {"right": "Ali 11, Noor 18", "mistake": "Guesses without looking at the picture."}},
   {"n": 16, "say": "Mona and Rami make numbers.", "ask": "Who made the greater number?", "look_for": {"right": "Mona 14, Rami 19. Rami made the greater number.", "mistake": "Circles Mona: does not compare 14 and 19."}},
   {"n": 17, "say": "Salma and Yousef make numbers.", "ask": "Who made the greater number?", "look_for": {"right": "Salma 16, Yousef 12. Salma made the greater number.", "mistake": "Circles Yousef: does not compare 16 and 12."}},
   {"n": 18, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: Ali 11, Noor 18 · 2: Mona 14, Rami 19 · 3: Salma 16, Yousef 12", "mistake": "Circles Ali: picks the first name, not the greater number."}},

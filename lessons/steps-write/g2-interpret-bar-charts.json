@@ -17,18 +17,20 @@
   "answer": "50 − 30 = 20."
  },
  "warm-0": {
-  "goal": "We find: the number for 3 hundreds, 6 tens, 9 ones.",
+  "goal": "We find: 5 × 3 = ?",
   "steps": [
-   "Hundreds: 3. Tens: 6. Ones: 9.",
-   "Read the digits from the left.",
-   "So 3 hundreds, 6 tens, 9 ones = 369."
+   "Turn it: 5 × 3 = 3 × 5.",
+   "Count in 5s, 3 times: 5, 10, 15.",
+   "That is 3 jumps.",
+   "So 5 × 3 = 15."
   ],
-  "why": "Each count is the digit in its column: 3 hundreds, 6 tens and 9 ones is 369.",
+  "why": "3 jumps of 5 land on 15.",
   "say": [
-   "Each count in its column.",
-   "The number is 369."
+   "Count in 5s, 3 times.",
+   "5, 10, 15.",
+   "5 × 3 = 15."
   ],
-  "answer": "3 hundreds, 6 tens, 9 ones = 369."
+  "answer": "5 × 3 = 15."
  },
  "pre-2": {
   "goal": "We find: how many tally marks there are.",

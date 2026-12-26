@@ -1,8 +1,8 @@
 {"slug": "g2-days-and-hours",
  "slides": [
   {"n": 1, "say": "Today we change days to hours and hours to days.", "ask": "How many hours are in 1 day?", "look_for": {"right": "24 hours", "mistake": "Saying 12 hours."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 63 + 28?", "look_for": {"right": "1: 44 · 2: 4:25 · 3: 91 · 4: m", "mistake": "Writes 811 for 63 + 28: writes 8 tens and 11 ones side by side."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "Is a door about 2 cm or 2 m tall?", "look_for": {"right": "1: 44 · 2: 4:25 · 3: 91 · 4: m", "mistake": "Circling cm for the door."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 63 + 28?", "look_for": {"right": "1: 20 · 2: 4:25 · 3: 91 · 4: m", "mistake": "Writes 811 for 63 + 28: writes 8 tens and 11 ones side by side."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "Is a door about 2 cm or 2 m tall?", "look_for": {"right": "1: 20 · 2: 4:25 · 3: 91 · 4: m", "mistake": "Circling cm for the door."}},
   {"n": 4, "say": "Look at our path: today we change days to hours and hours to days.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to add amounts of money in riyals and dirhams.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "How many days are in 1 week?", "look_for": {"right": "5: 7 · 6: 12 · 7: 48", "mistake": "Writing 5: only the school days."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "What is 24 + 24?", "look_for": {"right": "5: 7 · 6: 12 · 7: 48", "mistake": "Says 24 for 6: mixes up hours in a day with numbers on the clock."}},

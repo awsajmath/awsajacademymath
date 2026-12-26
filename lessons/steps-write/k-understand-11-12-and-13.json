@@ -14,20 +14,20 @@
   "answer": "1 more than 12 is 13."
  },
  "warm-0": {
-  "goal": "We find: how many cars?",
+  "goal": "We find: 5 − 2 = ?",
   "steps": [
-   "Touch each car once.",
-   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
-   "Keep going: 7, 8.",
-   "So there are 8 cars."
+   "Count the cubes: 5.",
+   "Take away 2.",
+   "Count the cubes left: 1, 2, 3.",
+   "So 5 − 2 = 3."
   ],
-  "why": "One touch, one number. The last number we said was 8.",
+  "why": "5 take away 2 leaves 3.",
   "say": [
-   "Touch each car once.",
-   "Say 1 number for each.",
-   "There are 8 cars."
+   "5 take away 2.",
+   "Count the cubes left.",
+   "5 − 2 = 3."
   ],
-  "answer": "There are 8 cars."
+  "answer": "5 − 2 = 3."
  },
  "pre-0": {
   "goal": "We decide: is the ten frame full? How many?",
@@ -379,42 +379,36 @@
   }
  },
  "warm-2": {
-  "goal": "We find: 10, 9, 8, ?",
+  "goal": "We find: the whole is 7, one part is 5. What is the other part?",
   "steps": [
-   "Count back. Each number is 1 less.",
-   "Start at 8. Jump −1.",
-   "8 − 1 = 7.",
-   "So 10, 9, 8, 7."
+   "The whole is 7.",
+   "One part is 5.",
+   "Count on from 5 to 7: 6, 7. That is 2.",
+   "So the other part is 2."
   ],
-  "why": "7 is 1 less than 8.",
+  "why": "5 and 2 make 7.",
   "say": [
-   "Counting back, each number is 1 less.",
-   "10, 9, 8, 7."
+   "The whole is 7.",
+   "One part is 5.",
+   "The other part is 2."
   ],
-  "answer": "The next number is 7."
+  "answer": "The other part is 2."
  },
  "warm-3": {
-  "goal": "We find: the row with fewer counters.",
+  "goal": "We find: the difference between 6 and 4.",
   "steps": [
-   "Match 1 red with 1 blue.",
-   "2 red counters have no partner.",
-   "The red row has more: 6.",
-   "So the blue row has fewer: 4. Circle the bottom row."
+   "Draw a row of 6 cubes. Draw a row of 4 cubes under it.",
+   "Match them 1 to 1.",
+   "How many have no match?",
+   "So the difference is 2."
   ],
-  "why": "The row with counters left over has more. The other row has fewer.",
+  "why": "The cubes with no match show how many more 6 is than 4.",
   "say": [
-   "6 red. 4 blue.",
-   "4 is fewer than 6."
+   "Match 1 to 1.",
+   "Count the cubes with no match.",
+   "The difference is 2."
   ],
-  "answer": "The bottom row has fewer. It has 4 counters.",
-  "pic": {
-   "fp": "k86b7f",
-   "see": [
-    ["Draw lines. Match 1 red with 1 blue.", {"k": "own", "marks": [["line", 22, 38, 22, 54, "k"], ["line", 62, 38, 62, 54, "k"], ["line", 102, 38, 102, 54, "k"], ["line", 142, 38, 142, 54, "k"]]}],
-    ["Look at the red row. 2 have no partner.", {"k": "own", "marks": [["line", 22, 38, 22, 54, "k"], ["line", 62, 38, 62, 54, "k"], ["line", 102, 38, 102, 54, "k"], ["line", 142, 38, 142, 54, "k"], ["path", "M163,3 h78 v38 h-78 Z", "b"]]}],
-    ["So circle the row with fewer.", {"k": "own", "marks": [["line", 22, 38, 22, 54, "k"], ["line", 62, 38, 62, 54, "k"], ["line", 102, 38, 102, 54, "k"], ["line", 142, 38, 142, 54, "k"]]}]
-   ]
-  }
+  "answer": "The difference is 2."
  },
  "warm-1": {
   "goal": "We find: the number after 17.",

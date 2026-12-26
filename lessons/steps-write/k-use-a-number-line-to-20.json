@@ -100,28 +100,19 @@
   "answer": "1 less than 19 is 18."
  },
  "warm-3": {
-  "goal": "We find: how many counters are left.",
+  "goal": "We find: 4 + 3 = ?",
   "steps": [
-   "There are 9 counters.",
-   "1 counter is taken away.",
-   "Count the counters that are left.",
-   "So 9 − 1 = 8. There are 8 counters now."
+   "Count the red counters: 4.",
+   "Keep counting the blue: 5, 6, 7.",
+   "So 4 + 3 = 7."
   ],
-  "why": "Take 1 away and there is 1 less.",
+  "why": "4 and 3 more make 7.",
   "say": [
-   "9 counters.",
-   "Take 1 away.",
-   "8 counters are left."
+   "4 and 3 more.",
+   "I count them all.",
+   "4 + 3 = 7."
   ],
-  "answer": "9 − 1 = 8. There are 8 counters now.",
-  "pic": {
-   "fp": "170khah",
-   "see": [
-    ["There were 9. Find the 1 taken away.", {"k": "own", "marks": [["path", "M129,45 h40 v40 h-40 Z", "b"]]}],
-    ["Count the counters without an X.", {"k": "own", "marks": [["t", 23, 23, "1", "w", 46], ["t", 65, 23, "2", "w", 46], ["t", 107, 23, "3", "w", 46], ["t", 149, 23, "4", "w", 46], ["t", 191, 23, "5", "w", 46], ["t", 23, 65, "6", "w", 46], ["t", 65, 65, "7", "w", 46], ["t", 107, 65, "?", "b", 46]]}],
-    ["So write how many are left.", [{"k": "own"}, {"k": "gk", "p": [["eq", "9 − 1 = [?]", 44]]}]]
-   ]
-  }
+  "answer": "4 + 3 = 7."
  },
  "ido-0": {
   "goal": "We find: the number the arrow points to.",

@@ -1,8 +1,8 @@
 {"slug": "g2-recognise-and-describe-2d-shapes",
  "slides": [
   {"n": 1, "say": "Today we name a 2D shape by counting its straight sides.", "ask": "What do we call a shape with 5 straight sides?", "look_for": {"right": "A pentagon.", "mistake": "Says hexagon: mixes up the names for 5 and 6 sides."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 52 − 17?", "look_for": {"right": "1: 73 · 2: 4:15 · 3: Yes · 4: 35", "mistake": "Writing 45: taking 2 from 7."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "Is 1 half shaded?", "look_for": {"right": "1: 73 · 2: 4:15 · 3: Yes · 4: 35", "mistake": "Circles No for box 3: thinks a half must be cut down the middle."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 52 − 17?", "look_for": {"right": "1: 12 · 2: 4:15 · 3: Yes · 4: 35", "mistake": "Writing 45: taking 2 from 7."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "Is 1 half shaded?", "look_for": {"right": "1: 12 · 2: 4:15 · 3: Yes · 4: 35", "mistake": "Circles No for box 3: thinks a half must be cut down the middle."}},
   {"n": 4, "say": "Today we name a 2D shape by counting its straight sides.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to say when all the equal parts make 1 whole.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "How many vertices does a square have?", "look_for": {"right": "5: 3 · 6: 4 · 7: b) B", "mistake": "Writes 3 for 6: misses a vertex while counting around."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "Which shape is closed?", "look_for": {"right": "5: 3 · 6: 4 · 7: b) B", "mistake": "Circles A for 7: thinks a shape with a gap is closed."}},

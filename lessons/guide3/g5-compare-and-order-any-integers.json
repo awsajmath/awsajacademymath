@@ -139,10 +139,10 @@
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "Which place is different first?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": ">",
-    "mistake": "Looks at the last digit, not the greatest place."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "Are the 2 values the same?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "=",
-    "mistake": "Picks a sign before finding both values."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Now try this one on your own.",
-   "ask": "Which place is different first?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "<",
-    "mistake": "Looks at the last digit, not the greatest place."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

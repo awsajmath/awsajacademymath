@@ -263,20 +263,19 @@
   "answer": "The time is 4:35."
  },
  "warm-1": {
-  "goal": "We find: 4 × 3 = ?",
+  "goal": "We find: 2 sevenths + 3 sevenths.",
   "steps": [
-   "4 × 3 is 4 groups of 3.",
-   "Count in 3s, 4 times: 3, 6, 9, 12.",
-   "That is 4 jumps.",
-   "So 4 × 3 = 12."
+   "Shade 2 sevenths and then 3 sevenths more on a bar of 7 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 7.",
+   "So 2 + 3 = 5: 2 sevenths + 3 sevenths = 5 sevenths."
   ],
-  "why": "4 jumps of 3 land on 12.",
+  "why": "The parts are all sevenths. We count them, and the denominator stays 7.",
   "say": [
-   "4 groups of 3.",
-   "3, 6, 9, 12.",
-   "4 × 3 = 12."
+   "Sevenths stay sevenths.",
+   "I add the numerators.",
+   "The denominator stays 7."
   ],
-  "answer": "4 × 3 = 12."
+  "answer": "5 sevenths"
  },
  "warm-0": {
   "goal": "We find: 64 + 28 = ?",

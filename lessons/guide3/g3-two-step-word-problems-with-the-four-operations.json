@@ -1,8 +1,8 @@
 {"slug": "g3-two-step-word-problems-with-the-four-operations",
  "slides": [
   {"n": 1, "say": "Today we solve two-step word problems and check the answer makes sense.", "ask": "How many calculations does a two-step problem need?", "look_for": {"right": "2 calculations: find the first number, then use it.", "mistake": "Stops after step 1 and gives that number as the answer."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 6 × 7?", "look_for": {"right": "1: add 3: 6 · 2: 42 · 3: 8 · 4: 94", "mistake": "Writes 84 for 58 + 36: forgets the new ten."}},
-  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is the rule for the In and Out table?", "look_for": {"right": "1: add 3: 6 · 2: 42 · 3: 8 · 4: 94", "mistake": "Writes add 1 for the rule: reads along the Out row, not In to Out."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 6 × 7?", "look_for": {"right": "1: add 3: 6 · 2: 42 · 3: 1/2 · 4: 94", "mistake": "Writes 84 for 58 + 36: forgets the new ten."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is the rule for the In and Out table?", "look_for": {"right": "1: add 3: 6 · 2: 42 · 3: 1/2 · 4: 94", "mistake": "Writes add 1 for the rule: reads along the Out row, not In to Out."}},
   {"n": 4, "say": "Look at our path: today we solve a two-step word problem and check that our answer makes sense.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to use the commutative, identity and distributive properties to multiply.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is 6 × 4?", "look_for": {"right": "5: 24 · 6: 23 · 7: 8", "mistake": "Writes 32 for problem 7: adds 20 + 12."}},
   {"n": 6, "say": "Let's check what we know.", "ask": "What is 20 − 12?", "look_for": {"right": "5: 24 · 6: 23 · 7: 8", "mistake": "Writes 47 for problem 6: adds instead of subtracts."}},

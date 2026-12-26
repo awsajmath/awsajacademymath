@@ -401,35 +401,34 @@
   "fill": ["350", "350"]
  },
  "warm-0": {
-  "goal": "We find: 17 − 8 = ?",
+  "goal": "We find: 4 × 5 = ?",
   "steps": [
-   "Start at 17.",
-   "Jump back 7 to 10. 8 is 7 and 1.",
-   "10 − 1 = 9.",
-   "So 17 − 8 = 9."
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 4 × 5 = 20."
   ],
-  "why": "We jumped back to 10 first. Check: 9 + 8 = 17.",
+  "why": "4 jumps of 5 land on 20.",
   "say": [
-   "Jump back 7 to 10.",
-   "1 more back is 9.",
-   "17 − 8 = 9."
+   "Count in 5s, 4 times.",
+   "5, 10, 15, 20.",
+   "4 × 5 = 20."
   ],
-  "answer": "17 − 8 = 9."
+  "answer": "4 × 5 = 20."
  },
  "warm-2": {
-  "goal": "We find: the next number in 5s: 5, 10, 15, ?",
+  "goal": "We find: 3 rows of 4. 3 × 4 = ?",
   "steps": [
-   "Read 5, 10, 15.",
-   "Each jump is +5.",
-   "Jump +5 from 15: 20.",
-   "So 5, 10, 15, 20."
+   "Count the rows: 3. There are 4 in each row.",
+   "Count in 4s, row by row: 4, 8, 12.",
+   "So 3 × 4 = 12."
   ],
-  "why": "15 and 5 more is 20.",
+  "why": "3 rows of 4 make 12.",
   "say": [
-   "Count in 5s: 5 more each time.",
-   "5, 10, 15, 20."
+   "3 rows of 4.",
+   "4, 8, 12.",
+   "3 × 4 = 12."
   ],
-  "answer": "The next number is 20."
+  "answer": "3 × 4 = 12."
  },
  "warm-3": {
   "goal": "We find: 64 + 25 = .",

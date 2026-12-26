@@ -130,28 +130,28 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "How many triangles start at A?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "4",
-    "mistake": "Writes 6: counts the sides."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "How many triangles are in a decagon?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "10 − 2 = 8 triangles",
-    "mistake": "Uses 10 triangles, not 8."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What do the angles at a point add to?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "210, 150",
-    "mistake": "Forgets one of the 2 triangles."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

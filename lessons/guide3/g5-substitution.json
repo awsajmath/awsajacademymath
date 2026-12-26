@@ -130,46 +130,46 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What number is a?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "15",
-    "mistake": "Writes 69: puts 6 and 9 side by side."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What does 4a mean?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "24",
-    "mistake": "Writes 46: puts 4 and 6 side by side."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What does 3n mean?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "14",
-    "mistake": "Adds first: 3 × 6 = 18."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What number goes in for the letter?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "11",
-    "mistake": "Uses the same value in every row."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 19,
    "say": "Now try this one on your own.",
-   "ask": "What do you get when y is 8?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "2y, y + 8 and 24 − y",
-    "mistake": "Writes 28 for 2y."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Now try this one on your own.",
-   "ask": "What is n in the first row?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "5",
-    "mistake": "Writes 41 for 4n when n is 1."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

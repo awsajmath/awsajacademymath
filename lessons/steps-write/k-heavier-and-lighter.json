@@ -1,51 +1,34 @@
 {
  "warm-0": {
-  "goal": "We find: how many cubes.",
+  "goal": "We find: 2 + 2 = ?",
   "steps": [
-   "Touch each cube once.",
-   "Count: 1, 2, 3, 4, 5 ...",
-   "The last number we say tells how many.",
-   "So there are 6 cubes. Write 6."
+   "Count the red counters: 2.",
+   "Keep counting the blue: 3, 4.",
+   "So 2 + 2 = 4."
   ],
-  "why": "Count each cube once. The last number tells how many.",
+  "why": "2 + 2 is a double. 2 and 2 more make 4.",
   "say": [
-   "Touch and count.",
-   "There are 6 cubes."
+   "2 and 2 is a double.",
+   "I count them all.",
+   "2 + 2 = 4."
   ],
-  "answer": "There are 6 cubes.",
-  "pic": {
-   "fp": "j28zmn",
-   "see": [
-    ["Look at the cubes. Point to the first cube.", {"k": "own", "crop": [-2, -2, 252, 52], "marks": [["ring", 5, 5, 38, 38]]}],
-    ["Touch each cube once. Count.", {"k": "own", "crop": [-2, -2, 252, 82], "marks": [["t", 24, 60, "1", "b", 30], ["t", 64, 60, "2", "b", 30], ["t", 104, 60, "3", "b", 30], ["t", 144, 60, "4", "b", 30], ["t", 184, 60, "5", "b", 30], ["t", 224, 60, "?", "b", 30]]}],
-    ["So write the last number you say.", {"k": "own", "crop": [-2, -2, 252, 52]}]
-   ]
-  }
+  "answer": "2 + 2 = 4."
  },
  "warm-2": {
-  "goal": "We find: the next number when we count back.",
+  "goal": "We find: 6 − 1 = ?",
   "steps": [
-   "Say 20, 19, 18.",
-   "Each number is 1 less.",
-   "The next number is 1 less than 18.",
-   "So the next number is 17."
+   "Count the balls: 6.",
+   "Cross out 1.",
+   "Count the balls left: 1, 2, 3, 4, 5.",
+   "So 6 − 1 = 5."
   ],
-  "why": "When we count back, each number is 1 less.",
+  "why": "6 take away 1 leaves 5.",
   "say": [
-   "20, 19, 18 ...",
-   "1 less than 18.",
-   "The next number is 17."
+   "6 take away 1.",
+   "Count the balls left.",
+   "6 − 1 = 5."
   ],
-  "answer": "The next number is 17.",
-  "pic": {
-   "fp": "e533jk",
-   "see": [
-    ["Point and say: 20, 19, 18.", {"k": "own", "marks": [["ring", 5, 5, 166, 54]]}],
-    ["Each jump back is 1 less.", {"k": "own", "crop": [0, -42, 232, 108], "marks": [["path", "M35,0 Q60.0,-26 84,-2 M76,-2.5 L84,-1.5 L82.5,-10", "g"], ["t", 60.0, -26, "1 less", "g", 20], ["path", "M91,0 Q116.0,-26 140,-2 M132,-2.5 L140,-1.5 L138.5,-10", "g"], ["t", 116.0, -26, "1 less", "g", 20], ["path", "M147,0 Q172.0,-26 196,-2 M188,-2.5 L196,-1.5 L194.5,-10", "g"], ["t", 172.0, -26, "1 less", "g", 20], ["t", 200, 32, "?", "b", 28]]}],
-    ["So say the next number back. Write it.", {"k": "own", "marks": [["ring", 175, 5, 50, 54]]}]
-   ]
-  },
-  "box": ["17"]
+  "answer": "6 − 1 = 5."
  },
  "pre-0": {
   "goal": "We decide: which one is heavy?",
@@ -480,18 +463,20 @@
   }
  },
  "warm-3": {
-  "goal": "We find: 1 more than 19.",
+  "goal": "We find: the difference between 7 and 4.",
   "steps": [
-   "Start at 19.",
-   "Count on 1: 19, 20.",
-   "So 1 more than 19 is 20."
+   "Draw a row of 7 cubes. Draw a row of 4 cubes under it.",
+   "Match them 1 to 1.",
+   "How many have no match?",
+   "So the difference is 3."
   ],
-  "why": "20 comes just after 19.",
+  "why": "The cubes with no match show how many more 7 is than 4.",
   "say": [
-   "1 more: 19 + 1.",
-   "1 more than 19 is 20."
+   "Match 1 to 1.",
+   "Count the cubes with no match.",
+   "The difference is 3."
   ],
-  "answer": "1 more than 19 is 20."
+  "answer": "The difference is 3."
  },
  "warm-1": {
   "goal": "We find: the number after 49.",

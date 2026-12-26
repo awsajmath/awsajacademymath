@@ -130,19 +130,19 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "How many squares are inside?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "12 cm²",
-    "mistake": "Counts the squares around the edge."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "How many squares are inside?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "12 cm²",
-    "mistake": "Counts the squares around the edge."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -157,19 +157,19 @@
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "How many squares does each one cover?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "A and B",
-    "mistake": "Circles shapes that look the same size."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 19,
    "say": "Now try this one on your own.",
-   "ask": "How many squares must the new shape cover?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "24 cm²",
-    "mistake": "Finds the perimeter, or draws the same rectangle."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

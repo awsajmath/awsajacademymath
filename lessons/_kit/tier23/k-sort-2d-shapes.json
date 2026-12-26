@@ -1,7 +1,7 @@
 {
  "slug": "k-sort-2d-shapes",
  "lines": {
-  "66ee08b248": "Smaller: count 4 stars first, then all 8. Say the last number again.",
+  "ade147129e": "Smaller: 2 take away 1 first, then 5 take away 1.",
   "0bc17381de": "Choice of 2: one very long and one very short line first. Then these 2 lines.",
   "85cb12e666": "Pattern first: say 18, 19, 20 aloud. Then 28, 29, what comes next?",
   "c658c71089": "Smaller: count back 10, 9, 8, 7 first. Then 50, 49, 48.",

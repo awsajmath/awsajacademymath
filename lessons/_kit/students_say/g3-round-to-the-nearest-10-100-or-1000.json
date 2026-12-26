@@ -1,7 +1,7 @@
 {
  "slug": "g3-round-to-the-nearest-10-100-or-1000",
  "scripts": {
-  "85e9b2b05f": "I find the difference / by *counting on*: / 48 to 50, to 70, to 72. | 2 + 20 + 2 = [24]. / 72 − 48 = [24].",
+  "f14efe8388": "8 groups of 6 / is *6 groups of 8*. | 8, 16, 24, 32, 40, [48]. / 8 × 6 = [48].",
   "449b13e434": "Long hand on 3: / *3 fives* is 15. | It is [quarter past 7]. / The time is [7:15].",
   "73fb5c3df9": "A pentagon has 5 sides. / An octagon has *8 sides*. | 5 + 8 = [13]. / There are [13] sides.",
   "392bcb9af2": "I *start with* QR 1, / then count on. / 100 dh make QR 1. | QR 1.50, QR 1.75, [QR 1.80]. / The total is QR [1] / and [80] dh.",

@@ -15,19 +15,19 @@
   "answer": "Half of 8 = 4."
  },
  "warm-0": {
-  "goal": "We find: 400 + 70 + 3.",
+  "goal": "We find: 4 × 5 = ?",
   "steps": [
-   "400 is 4 hundreds.",
-   "70 is 7 tens.",
-   "3 is 3 ones.",
-   "So 400 + 70 + 3 = 473."
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 4 × 5 = 20."
   ],
-  "why": "Each part fills its own place: 4 hundreds, 7 tens, 3 ones.",
+  "why": "4 jumps of 5 land on 20.",
   "say": [
-   "Each digit has a place.",
-   "400 + 70 + 3 = 473."
+   "Count in 5s, 4 times.",
+   "5, 10, 15, 20.",
+   "4 × 5 = 20."
   ],
-  "answer": "400 + 70 + 3 = 473."
+  "answer": "4 × 5 = 20."
  },
  "warm-1": {
   "goal": "We find: what time the clock shows.",

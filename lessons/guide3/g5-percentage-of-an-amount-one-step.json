@@ -130,46 +130,46 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What fraction is 50%?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "312",
-    "mistake": "Writes 50."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What fraction is 25%?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "156",
-    "mistake": "Writes 25, or halves only once."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What do you divide by to find 10%?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "342",
-    "mistake": "Writes 34.2: divides by 100."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What do you divide by?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "1,500",
-    "mistake": "Divides by the percent number."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 19,
    "say": "Now try this one on your own.",
-   "ask": "What percent is left?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "1,280",
-    "mistake": "Finds the 2 amounts and stops."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

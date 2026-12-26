@@ -63,20 +63,20 @@
   "answer": "13 tens = 1 hundred + 3 tens."
  },
  "warm-1": {
-  "goal": "We find: 14 − 6 = ?",
+  "goal": "We find: 5 × 6 = ?",
   "steps": [
-   "Start at 14.",
-   "Jump back 4 to 10. 6 is 4 and 2.",
-   "10 − 2 = 8.",
-   "So 14 − 6 = 8."
+   "Turn it: 5 × 6 = 6 × 5.",
+   "Count in 5s, 6 times: 5, 10, 15, 20, 25, 30.",
+   "That is 6 jumps.",
+   "So 5 × 6 = 30."
   ],
-  "why": "We jumped back to 10 first. Check: 8 + 6 = 14.",
+  "why": "6 jumps of 5 land on 30.",
   "say": [
-   "Jump back 4 to 10.",
-   "2 more back is 8.",
-   "14 − 6 = 8."
+   "Count in 5s, 6 times.",
+   "5, 10, 15, 20, 25, 30.",
+   "5 × 6 = 30."
   ],
-  "answer": "14 − 6 = 8."
+  "answer": "5 × 6 = 30."
  },
  "ido-1": {
   "goal": "We find: how many points Omar and Mariam score altogether.",

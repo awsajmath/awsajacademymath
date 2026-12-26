@@ -1,9 +1,9 @@
 {
  "slug": "g3-patterns-on-the-multiplication-table",
  "lines": {
-  "0be2c4bb92": "Choice of 2: 360 or 370? Ask, which is nearer to 367?",
   "b9ce423e3b": "Pattern first: 2 × 0, 5 × 0, then 7 × 0. Ask, what do you notice?",
   "bb63858fb2": "Smaller: 2 groups of 6 first (6, 12). Then 3 groups.",
+  "e48ad11f03": "Prerequisite first: count the equal parts (4). Then count the shaded part (1).",
   "0ea8c01db4": "Smaller: 16 + 7 first (exchange 10 ones for 1 ten). Then 46 + 37.",
   "28b44aa8c2": "Smaller: 2 more than 12 first. Then 4 more than 12.",
   "e3a14179f7": "Pattern first: count in 2s to 14 aloud. Ask, did we say 14? Then it is even.",

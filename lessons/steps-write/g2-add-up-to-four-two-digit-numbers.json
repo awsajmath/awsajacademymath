@@ -81,20 +81,19 @@
   "answer": "7 + 3 = 10."
  },
  "warm-0": {
-  "goal": "We find: 8 + 5 = ?",
+  "goal": "We find: 5 × 2 = ?",
   "steps": [
-   "Start at 8.",
-   "8 and 2 make 10. 5 is 2 and 3.",
-   "10 and 3 more is 13.",
-   "So 8 + 5 = 13."
+   "Count in 2s, 5 times: 2, 4, 6, 8, 10.",
+   "That is 5 jumps.",
+   "So 5 × 2 = 10."
   ],
-  "why": "We made 10 first. 10 and 3 make 13.",
+  "why": "5 jumps of 2 land on 10.",
   "say": [
-   "8 and 2 make 10.",
-   "5 is 2 and 3.",
-   "10 and 3 is 13."
+   "Count in 2s, 5 times.",
+   "2, 4, 6, 8, 10.",
+   "5 × 2 = 10."
   ],
-  "answer": "8 + 5 = 13."
+  "answer": "5 × 2 = 10."
  },
  "ido-1": {
   "goal": "We find: 16 + 24 + 35 + 12 = .",

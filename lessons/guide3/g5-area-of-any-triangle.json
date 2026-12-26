@@ -130,28 +130,28 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "Which line is the height?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "6 × 4 ÷ 2 = 12 square cm",
-    "mistake": "Writes 24: forgets to halve."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "Which line is the height?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "12 × 5 ÷ 2 = 30 square cm",
-    "mistake": "Writes 60: forgets to halve."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the area of the whole rectangle?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "The rectangle is 48 square cm",
-    "mistake": "Writes 2: divides 24 by 12 without doubling first."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Work on your own now.",
-   "ask": "Which line is the height?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "1: 8 × 6 ÷ 2 = 24 square cm · 2: 5 × 4 ÷ 2 = 10 square cm",
-    "mistake": "Forgets to halve, or uses the slanted side."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

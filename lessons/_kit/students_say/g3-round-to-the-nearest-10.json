@@ -1,9 +1,9 @@
 {
  "slug": "g3-round-to-the-nearest-10",
  "scripts": {
-  "ac4c9c0293": "The digit's *place* / gives its value. | 3 hundreds, 4 tens, / 2 ones is [342].",
-  "55438a2e8d": "Not enough ones. / I *exchange* 1 ten / for 10 ones. | 13 − 7 = [6]. / 5 − 2 = [3]. / 63 − 27 = [36].",
+  "f2849f2dac": "× 4 is *double*, / then double again. / 7, 14, [28]. | 7 × 4 = [28].",
   "72a7e2d3e4": "Each straight edge / is a *side*. | It has [8] sides.",
+  "02f7081d39": "Same size parts. / *More parts* is greater. | 6 sevenths is [greater] / than 3 sevenths.",
   "86c3b5d8bb": "I count the *greatest coin* first, / then count on. | 50, 75, 85, [95]. / The total is [95] dh.",
   "2fdc526040": "The last digit / is the *ones*. | The ones digit / in 73 is [3].",
   "089c701f9d": "The *next ten* after 73. | 73 is between / 70 and [80].",

@@ -35,8 +35,7 @@
   const GCOL = ['#C8641E', '#1F5FA8', '#1E7A3C'];                     // the group dots: orange, blue, green
   const SECDEF = [['Warm-up', 3], ['I Do', 4], ['We Do', 4], ['You Do', 3], ['Exit', 1]];
   const SECCOL = { 'Warm-up': '#B4531A', 'I Do': '#1F5FA8', 'We Do': '#1E7A3C', 'You Do': '#B3261E', 'Exit': '#454A55' };
-  const minsFor = g => MIN.concat(g === 3 ? 13 : []).sort((a, b) => a - b);   // 3 groups have 13 (the Group lesson, short.js)
-  const std = g => g === 3 ? 13 : 20;                                // one group plan everywhere: 3 groups x 13, 2 groups x 20
+  const minsFor = g => MIN.concat(g === 2 ? 22 : g === 3 ? 13 : []).sort((a, b) => a - b);   // 2 groups keep "about 22"; 3 groups have 13 (the Group lesson, short.js)
   const cleanName = (v, i) => { v = String(v == null ? '' : v).replace(/\s+/g, ' ').trim().slice(0, 18); return v || 'Group ' + (i + 1); };
   function opts() {
     const o = rd(OKEY) || {};
@@ -44,19 +43,20 @@
     const sc = o.secs && typeof o.secs === 'object' ? o.secs : {};
     const list = Array.isArray(sc.list) && sc.list.length === SECDEF.length ? SECDEF.map((d, i) => [d[0], Math.max(0, Math.min(45, Math.round(+sc.list[i][1]) || 0))]) : SECDEF.map(d => d.slice());
     return {
-      groups, min: minsFor(groups).indexOf(o.min) >= 0 ? o.min : std(groups),
+      groups, min: minsFor(groups).indexOf(o.min) >= 0 ? o.min : 15,
       work: ['warmup', 'sheet', 'homework', 'ixl'].indexOf(o.work) >= 0 ? o.work : 'warmup',
       names: [0, 1, 2].map(i => cleanName((o.names || [])[i], i)),
       sound: o.sound !== false, repeat: !!o.repeat,
       secs: { on: !!sc.on, who: Array.isArray(sc.who) ? sc.who.filter(g => g >= 0 && g < 3) : [0], list }
     };
   }
-  // a new number of groups or minutes starts the rotation again (as on the Stations page): 3 groups x 13, 2 x 20
+  // a new number of groups or minutes starts the rotation again (as on the Stations page); 3 groups x 15 or 2 x about 22
   function setOpt(k, v) {
     const o = Object.assign({}, rd(OKEY) || {}, opts());
     o[k] = v;
-    if (k === 'groups' && v !== 1) o.min = std(v);
-    if (minsFor(o.groups).indexOf(o.min) < 0) o.min = std(o.groups);
+    if (k === 'groups' && v !== 2 && o.min === 22) o.min = 15;
+    if (k === 'groups' && v === 2 && (o.min === 15 || o.min === 13)) o.min = 22;
+    if (minsFor(o.groups).indexOf(o.min) < 0) o.min = 15;
     wr(OKEY, o);
     if (k === 'groups' || k === 'min') reset(); else emit();
   }

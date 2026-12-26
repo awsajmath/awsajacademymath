@@ -1,10 +1,10 @@
 {
  "slug": "k-partition-into-tens-and-ones",
  "lines": {
-  "a8e885bcfa": "Smaller: find 11 first, 1 tick mark from 10. Then count on to the arrow.",
-  "fd7854bfbe": "Smaller: 1 less than 6, then 1 less than 16. Say the number before.",
   "bb04ed4c25": "Smaller: count 3 apples first, then all 6.",
   "7cf47abad6": "Pattern first: after 9 comes 10. Then after 19 comes 20.",
+  "58b3675239": "Act it out: stand and make a quarter turn, then a half turn. Then circle the arrow's turn.",
+  "6dba456f36": "Smaller: 2 and 1 first. Then 4 and 3.",
   "7d3c3e0054": "Act it out: stand and make a quarter turn, then a half turn. Then circle the arrow's turn.",
   "e0650764f0": "Smaller: 1 ten and 4 ones first: 10, 11, up to 14. Then 2 tens and 4 ones.",
   "26a8ed7ac8": "Prerequisite first: 9 and 1 make 10, 8 and 2 make 10. Then 6 and what?",

@@ -310,18 +310,19 @@
   "answer": "48 ÷ 4 = 12."
  },
  "warm-2": {
-  "goal": "We find: 27 ÷ 3 = ?",
+  "goal": "We find: 1/5 + 2/5.",
   "steps": [
-   "Count up in 3s to 27: 3, 6, 9, 12, 15, 18, 21, 24, 27.",
-   "Count the jumps: 9.",
-   "So 27 ÷ 3 = 9."
+   "Shade 1 fifth and then 2 fifths more on a bar of 5 equal parts.",
+   "The parts are the same size. Add the numerators. The denominator stays 5.",
+   "So 1 + 2 = 3: 1/5 + 2/5 = 3/5."
   ],
-  "why": "9 × 3 = 27.",
+  "why": "The parts are all fifths. We count them, and the denominator stays 5.",
   "say": [
-   "How many 3s in 27?",
-   "27 ÷ 3 = 9."
+   "Fifths stay fifths.",
+   "I add the numerators.",
+   "The denominator stays 5."
   ],
-  "answer": "27 ÷ 3 = 9."
+  "answer": "3/5"
  },
  "warm-0": {
   "goal": "We find: 46 + 38 = ?",

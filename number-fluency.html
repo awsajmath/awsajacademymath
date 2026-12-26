@@ -160,7 +160,7 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
   'use strict';
   var NF = window.AwsajNF;
   var GR = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'];
-  var GC = { PK: ['#F2C8A0', '#1A1614'], K: ['#F6C96A', '#1A1614'], G1: ['#E86A5C', '#1A1614'], G2: ['#9AB88B', '#0F1C10'], G3: ['#7A9AC2', '#1A1614'], G4: ['#C291B8', '#1A1614'], G5: ['#8B7FC0', '#1A1614'] };
+  var GC = { PK: ['#F2C8A0', '#1A1614'], K: ['#F6C96A', '#1A1614'], G1: ['#E86A5C', '#FFF7F3'], G2: ['#9AB88B', '#0F1C10'], G3: ['#7A9AC2', '#F3F7FB'], G4: ['#C291B8', '#FBF5FA'], G5: ['#8B7FC0', '#F5F3FB'] };
   var RUNS = ['#7A9AC2', '#F2B562', '#9AB88B', '#B9A6DA', '#E8A0A0', '#7FBFB4'];
   var gname = function (g) { return g === 'PK' ? 'PK4' : g === 'K' ? 'Kindergarten' : 'Grade ' + g.slice(1); };
   var gshort = function (g) { return g === 'PK' ? 'PK4' : g === 'K' ? 'K' : g.slice(1); };
@@ -177,8 +177,8 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
     star: SV('<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/>'),
     book: SV('<path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>'),
     tool: SV('<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>') };
-  var S = { g: 'G3', l: 1 }, IDX = null, DATA = {}, HAD = false;   // HAD: a level was picked on this page before
-  try { var h = JSON.parse(localStorage.getItem('awsajNF:home') || 'null'); if (h && GR.indexOf(h.g) >= 0) { S = { g: h.g, l: +h.l || 1 }; HAD = true; } } catch (e) { }
+  var S = { g: 'G3', l: 1 }, IDX = null, DATA = {};
+  try { var h = JSON.parse(localStorage.getItem('awsajNF:home') || 'null'); if (h && GR.indexOf(h.g) >= 0) S = { g: h.g, l: +h.l || 1 }; } catch (e) { }
   // the top bar's links into the website: the home app keeps its page in localStorage awsaj_route
   document.querySelectorAll('[data-route]').forEach(function (a) { a.addEventListener('click', function () { try { var r = a.getAttribute('data-route'); localStorage.setItem('awsaj_route', r ? r : 'null'); } catch (e) { } }); });
   var levels = function () { return (IDX && IDX.grades[S.g] && IDX.grades[S.g].levels) || []; };
@@ -234,12 +234,7 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
   }
   function activeG() { return active ? teachGroups().find(function (x) { return x.id === active; }) || null : null; }
   function suggHTML() {
-    var G = activeG();
-    if (!G || G.whole) {   // the whole class: this week's level is the first choice (audit 08-06)
-      var wk = suggest({ g: S.g }); if (!wk.wk) return '';
-      return wk.l === S.l ? '<div><span class="sugg" aria-live="polite">Week ' + wk.wk.w + ': Level ' + wk.l + '</span></div>'
-        : '<div><button class="sugg off" data-week="1">This week, week ' + wk.wk.w + ': Level ' + wk.l + ' ›</button></div>';
-    }
+    var G = activeG(); if (!G || G.whole) return '';
     var sg = suggest(G), when = sg.wk ? (G.iv ? gname(G.g) + ' rung' : 'week ' + sg.wk.w) : 'Level 1';
     if (sg.g === S.g && sg.l === S.l) return '<div><span class="sugg" aria-live="polite">Suggested for ' + esc(G.name) + ', ' + when + '</span></div>';
     return '<div><button class="sugg off" data-sugg="1">Suggested for ' + esc(G.name) + ', ' + when + ': ' + (sg.g === S.g ? '' : gname(sg.g) + ' ') + 'Level ' + sg.l + ' ›</button></div>';
@@ -328,8 +323,7 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
     var b = e.target.closest('button'); if (!b || !document.getElementById('app').contains(b) && !b.classList.contains('how')) return;
     if (b.dataset.grp) return pickGroup(b.dataset.grp);
     if (b.dataset.sugg) { var G0 = activeG(); if (G0) { var sg = suggest(G0); NOTE = null; S = { g: sg.g, l: sg.l }; return load(); } }
-    if (b.dataset.week) { setGL(S.g, suggest({ g: S.g }).l); return draw(); }
-    if (b.dataset.g) { setGL(b.dataset.g, suggest({ g: b.dataset.g }).l); return load(); }   // a new grade opens at this week's level
+    if (b.dataset.g) { var keep = S.l; setGL(b.dataset.g, keep); return load(); }
     if (b.dataset.l) { setGL(S.g, +b.dataset.l); return draw(); }
     if (b.dataset.drill) { NF.act({ act: 'rddrill', v: b.dataset.drill }); return draw(); }
     var a = b.dataset.do;
@@ -367,7 +361,7 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
      Whole class is never the first pick; a teacher who wants it taps it, and the page remembers the last group used. */
   (function first() {
     var G = active ? null : teachGroups().filter(function (x) { return !x.whole; })[0];
-    if (!G) return load().then(function () { if (!HAD && !active && IDX) { setGL(S.g, suggest({ g: S.g }).l); draw(); } }).then(skillLink);   // first visit: this week's level
+    if (!G) return load().then(skillLink);
     (IDX ? Promise.resolve() : fetch('lessons/player/fluency/index.json').then(function (r) { return r.json(); }).then(function (d) { IDX = d; }))
       .then(function () { return pickGroup(G.id); }).catch(load).then(skillLink);
   })();

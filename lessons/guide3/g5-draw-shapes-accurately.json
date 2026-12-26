@@ -130,10 +130,10 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "How many squares long is each side?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "A 5 by 5 square on the squares.",
-    "mistake": "Draws sides that are not the same length."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -148,19 +148,19 @@
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "Where does the center of the protractor go?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "80",
-    "mistake": "Measures from the wrong end of the protractor."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What do the 3 angles add to?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "50",
-    "mistake": "Adds only 1 of the 65° angles."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

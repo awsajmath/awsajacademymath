@@ -1,8 +1,8 @@
 {
  "slug": "g3-divide-a-number-by-1-and-itself",
  "scripts": {
-  "240d92bc62": "6 *groups* of 5. / It is half of 6 × 10. | 5, 10, 15, 20, 25, [30]. / 6 × 5 = [30].",
   "5d05767cc7": "I add the *ones* first. | 3 + 5 = [8]. / 60 + 20 = [80]. / 63 + 25 = [88].",
+  "9e91b2933f": "The parts are / the *same size*. / More parts is more. | [5 eighths] is greater / than 3 eighths.",
   "5dcf391fb5": "Minute hand on 6 / is [30 minutes]. | The hour is [4]. / It is [4:30].",
   "9270a06c68": "I count the *riyals* first, / then the dirhams. | 25 + 10 = [35] dh. / QR [1] and [35] dh.",
   "dc118e9a88": "1 group of 8 / is [8]. / × 1 *stays the same*. | 8 × 1 = [8].",

@@ -18,7 +18,7 @@
   {"n": 16, "say": "Let's check our answers.", "ask": "Which plate has 4 dots?", "look_for": {"right": "1: the first plate (4 dots)", "mistake": "Colors the middle plate: misses the dot in the middle."}},
   {"n": 17, "say": "Look at the dots, then show me.", "ask": "How many dots can you see?", "look_for": {"right": "4, then 5, seen without counting. Then fingers.", "mistake": "Counts each dot with a finger before showing."}},
   {"n": 18, "say": "Look fast at each plate, then color.", "ask": "Which plate has 5 dots?", "look_for": {"right": "The right plate (5 dots).", "mistake": "Colors the plate with 4 dots."}},
-  {"n": 19, "say": "Now try this one on your own.", "ask": "Which plate has 4 dots?", "look_for": {"right": "the left plate (4 dots)", "mistake": "Picks the plate with 5 dots."}},
+  {"n": 19, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the left plate (4 dots)", "mistake": "Guesses without looking at the picture."}},
   {"n": 20, "say": "Same number of dots and fingers.", "ask": "Which hand matches this plate?", "look_for": {"right": "Cross of 5 to 5 fingers; line of 3 to 3.", "mistake": "Matches the cross of 5 to 3 fingers."}},
   {"n": 21, "say": "Different place, same number.", "ask": "Which 2 plates have 5 dots?", "look_for": {"right": "The ring of 5 and the 2 and 3 plate.", "mistake": "Circles the middle plate: it has only 4 dots."}},
   {"n": 22, "say": "Make 5 your way.", "ask": "Can your partner see 5?", "look_for": {"right": "5 dots in any arrangement.", "mistake": "Draws 4 or 6 dots."}}

@@ -124,7 +124,7 @@
    "ask": "Is the first sentence true?",
    "look_for": {
     "right": "False (see A and B); True",
-    "mistake": "Circles True: thinks the same area means the same perimeter."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is the perimeter?",
    "look_for": {
     "right": "Area: 24 square cm",
-    "mistake": "Mixes them up: adds for area, multiplies for perimeter."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is the area?",
    "look_for": {
     "right": "Area: 9 × 3 = 27 and 5 × 3 = 15, so 42 square m",
-    "mistake": "Multiplies the 2 longest sides only."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "Which way has the greatest area?",
    "look_for": {
     "right": "Length + width = 10: e.g",
-    "mistake": "Finds 2 rectangles that do not use 20 m."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

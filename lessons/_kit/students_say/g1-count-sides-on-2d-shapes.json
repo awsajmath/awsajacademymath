@@ -1,10 +1,10 @@
 {
  "slug": "g1-count-sides-on-2d-shapes",
  "scripts": {
-  "0fec781c64": "Each step is / *1 more ten*. | 40, 50, 60, [70].",
-  "fd7854bfbe": "1 *less* is 1 step back. | 1 less than 16 / is [15].",
+  "f0d8628009": "6 is 4 and 2. / I *take away* to 10 first. | 14 − 4 = 10. / 10 − 2 = [8].",
   "78d09ba42e": "Count in 5s / is *5 more* each time. | 15, 20, 25, [30].",
   "b106d66f72": "I look at the *tens* first. | 5 tens is [more] / than 3 tens. / [53] is greater.",
+  "376d831b75": "Add *tens* like ones. / 4 + 3 = [7]. | 4 tens + 3 tens / = [7] tens / = [70].",
   "3bf51bccc0": "A [circle] is *round*. / It has no corners. | It is a [circle].",
   "7c0cab9e35": "A *curved* line bends. / A side is straight. | Line [A] is curved.",
   "8571943a15": "I touch each stick *once*. | There are [9] sticks.",

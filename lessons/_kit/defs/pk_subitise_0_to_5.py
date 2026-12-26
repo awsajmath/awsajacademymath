@@ -1,5 +1,5 @@
 """PK4 · Subitise 0 to 5 (WRM Reception Spring Block 1 Step 3).
-Sources: the teaching slides (One Little Candle rhyme; how many candles? show the number on your fingers: 5, 3, 2, 4,
+Sources: the teaching slides (One Birthday Candle rhyme; how many candles? show the number on your fingers: 5, 3, 2, 4,
 1; a memory game: turn over 2 cards with the same quantity: “I can subitise ___”), the step page (notes and guidance,
 key questions, sentence stems, adult-led learning: dot plates 0 to 5 shown quickly, a 0 to 5 dice and a chalk track,
 the 6-card memory game, make your own dot plates with dabbers) and its Guide D teaching guide. All pictures are redrawn."""
@@ -30,7 +30,7 @@ L = dict(
     ido=[
         dict(prompt="Show how many candles on your fingers.", svg=side(cake(3, 240), hand(3, 160), gap=60),
              a="3. “I can subitize 3.”",
-             notes="Say the One Little Candle rhyme. SHOW the cake for 2 seconds, then hide it. ASK: 'How many candles?' "
+             notes="Say the One Birthday Candle rhyme. SHOW the cake for 2 seconds, then hide it. ASK: 'How many candles?' "
                    "SAY: 'I did not count. I just know: 3.' Show 3 fingers. All say: 'I can subitize 3.'"),
         dict(prompt="Show how many candles.", svg=side(cake(0, 240), fist(150), gap=60),
              a="0. A closed hand shows zero.",
@@ -83,14 +83,14 @@ L["guide_url"] = "https://drive.google.com/file/d/1uZo-CcLY3Sk3v6XhmvoXTJxJM6KE7
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>We can see how many are in a small group (0 to 5) without counting, including zero: “I can subitize ___.”</p>
 <div class="dnm"><b>Do not miss:</b> flash the picture for 2 seconds, then hide it, so children see and do not count.</div>
-<h4>Key model</h4><p>Dot plates and cakes with candles for 0 to 5; show the answer on fingers, a closed hand for 0.</p>
+<h4>Key model</h4><p>Dot plates and birthday cakes for 0 to 5; show the answer on fingers, a closed hand for 0.</p>
 <h4>Avoid</h4><p>Making children count to “prove” it. Leaving the picture up long enough to count.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>2 boxes, 3 minutes. Read each question aloud; children point first, then circle. Review: patterns, counting to 4.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Flash 2 dots: “How many? Do not count.”</li><li>Point to the 3.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot see 1 to 3 at a glance, flash dice faces 1 to 3 first, then add 4 and 5.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>subitize</b> = see how many without counting</li><li><b>how many</b> = the number of things</li><li><b>zero</b> = none</li></ul>
 <h4>Teacher words</h4><ul><li>“How many can you see? How do you know?”</li><li>“Show me on your fingers.”</li><li>“Did you count?”</li></ul>
-<h4>Resources</h4><p>Dot plates 0 to 5 (with a blank plate), a 0 to 5 dice, 6 picture cards for the memory game, paper plates and dabbers, One Little Candle rhyme.</p>""",
+<h4>Resources</h4><p>Dot plates 0 to 5 (with a blank plate), a 0 to 5 dice, 6 picture cards for the memory game, paper plates and dabbers, One Birthday Candle rhyme.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Flash a cake with 3 candles: show 3 fingers.</li><li>A cake with 0 candles: a closed hand.</li><li>Say “I can subitize ___.”</li></ol>
 <h4>Watch for</h4><ul><li><b>Counts one by one:</b> flash it faster: “Just look. How many?”</li></ul>""",
     "We Do": """<h4>Whole-class activities</h4><p>Flash cakes of 5, 4 and 1; flash dot plates; the memory game with 0 to 5 cards.</p>

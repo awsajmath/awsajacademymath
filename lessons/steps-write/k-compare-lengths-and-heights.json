@@ -17,18 +17,19 @@
   "answer": "The square is on the right."
  },
  "warm-1": {
-  "goal": "We find: 1 less than 9.",
+  "goal": "We find: 3 + 2 = ?",
   "steps": [
-   "Start at 9.",
-   "Count back 1: 9, 8.",
-   "So 1 less than 9 is 8."
+   "Count the red counters: 3.",
+   "Keep counting the blue: 4, 5.",
+   "So 3 + 2 = 5."
   ],
-  "why": "8 comes just before 9.",
+  "why": "3 and 2 more make 5.",
   "say": [
-   "1 less: 9 − 1.",
-   "1 less than 9 is 8."
+   "3 and 2 more.",
+   "I count them all.",
+   "3 + 2 = 5."
   ],
-  "answer": "1 less than 9 is 8."
+  "answer": "3 + 2 = 5."
  },
  "warm-0": {
   "goal": "We find: how many balls?",

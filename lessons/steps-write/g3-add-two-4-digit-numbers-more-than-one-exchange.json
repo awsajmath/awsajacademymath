@@ -28,21 +28,18 @@
   "answer": "16 tens is 1 hundred and 6 tens."
  },
  "warm-0": {
-  "goal": "We find: 93 − 48.",
+  "goal": "We find: 42 ÷ 6 = ?",
   "steps": [
-   "Write 93 over 48, ones under ones. Ones: 3 is less than 8.",
-   "Exchange 1 ten for 10 ones. Ones: 13 − 8 = 5.",
-   "Tens: 9 is now 8. 8 − 4 = 4.",
-   "So 93 − 48 = 45."
+   "Count up in 6s to 42: 6, 12, 18, 24, 30, 36, 42.",
+   "Count the jumps: 7.",
+   "So 42 ÷ 6 = 7."
   ],
-  "why": "Exchanging 1 ten for 10 ones keeps the number the same, so we can take away.",
+  "why": "7 × 6 = 42.",
   "say": [
-   "Not enough ones: exchange.",
-   "Ones: 13 − 8 = 5.",
-   "Tens: 8 − 4 = 4.",
-   "93 − 48 = 45."
+   "How many 6s in 42?",
+   "42 ÷ 6 = 7."
   ],
-  "answer": "93 − 48 = 45."
+  "answer": "42 ÷ 6 = 7."
  },
  "wedo-3": {
   "goal": "We find: how many birds there are altogether.",
@@ -101,22 +98,21 @@
   "answer": "151 + 426 = 577."
  },
  "warm-2": {
-  "goal": "We find: 74 rounded to the nearest 10.",
+  "goal": "We decide: which is greater, 2 ninths or 2 fifths.",
   "steps": [
-   "Circle the tens digit: 7.",
-   "Underline its neighbor: 4. The neighbor decides.",
-   "Look at 4. Is it 4 or less, or 5 or more? || 4 is 4 or less. Let it rest.",
-   "The tens digit stays the same: 7.",
-   "The digit to the right of the tens becomes 0.",
-   "So 74 to the nearest 10 is 70."
+   "Draw 2 bars the same length, in 9 and 5 equal parts.",
+   "Shade 2 parts on each bar.",
+   "The more parts in a whole, the smaller each part.",
+   "Ninths are smaller parts than fifths.",
+   "So 2 fifths is greater. Circle 2 fifths."
   ],
-  "why": "74 is closer to 70 than to 80.",
+  "why": "Both have 2 parts, and fifths are bigger parts than ninths, so 2 fifths is greater.",
   "say": [
-   "4 is 4 or less.",
-   "Let it rest.",
-   "74 rounds to 70."
+   "More parts means smaller parts.",
+   "Fifths are bigger parts.",
+   "2 fifths is greater."
   ],
-  "answer": "74 to the nearest 10 is 70."
+  "answer": "2 fifths (circle 2 fifths)."
  },
  "exit-0": {
   "goal": "We find: 268 + 457.",

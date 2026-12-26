@@ -1,8 +1,8 @@
 {"slug": "g2-measure-in-metres-and-centimetres",
  "slides": [
   {"n": 1, "say": "Today we measure lengths in centimeters, and in meters and centimeters.", "ask": "How many cm are in 1 m?", "look_for": {"right": "100 cm", "mistake": "Says 10 cm: mixes up cm in a meter with mm in a cm."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 54 − 27?", "look_for": {"right": "1: half past 9 · 2: 26 dirhams · 3: 61 · 4: 27", "mistake": "Writing 33: taking 4 from 7."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 36 + 25?", "look_for": {"right": "1: half past 9 · 2: 26 dirhams · 3: 61 · 4: 27", "mistake": "Writes 51 for 36 + 25: forgets the new ten."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 54 − 27?", "look_for": {"right": "1: half past 9 · 2: 26 dirhams · 3: 15 · 4: 27", "mistake": "Writing 33: taking 4 from 7."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 3 rows of 5?", "look_for": {"right": "1: half past 9 · 2: 26 dirhams · 3: 15 · 4: 27", "mistake": "Writing 8: adding 3 + 5."}},
   {"n": 4, "say": "Today we measure lengths in centimeters, and in meters and centimeters.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to add and subtract on a number line with jumps of tens and ones.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "How long is the pencil?", "look_for": {"right": "5: 6 cm · 6: 1 m · 7: 100 cm", "mistake": "Reading 8: the last number on the ruler."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "How many cm are in 1 m?", "look_for": {"right": "5: 6 cm · 6: 1 m · 7: 100 cm", "mistake": "Writes 10 for 7: mixes up 1 cm = 10 mm with 1 m = 100 cm."}},

@@ -32,20 +32,19 @@
   "answer": "The total is 90 dh."
  },
  "warm-3": {
-  "goal": "We find: 7 + 6 = ?",
+  "goal": "We find: 5 × 10 = ?",
   "steps": [
-   "Start at 7.",
-   "7 and 3 make 10. 6 is 3 and 3.",
-   "10 and 3 more is 13.",
-   "So 7 + 6 = 13."
+   "Count in 10s, 5 times: 10, 20, 30, 40, 50.",
+   "That is 5 jumps.",
+   "So 5 × 10 = 50."
   ],
-  "why": "We made 10 first. 10 and 3 make 13.",
+  "why": "5 jumps of 10 land on 50.",
   "say": [
-   "7 and 3 make 10.",
-   "6 is 3 and 3.",
-   "10 and 3 is 13."
+   "Count in 10s, 5 times.",
+   "10, 20, 30, 40, 50.",
+   "5 × 10 = 50."
   ],
-  "answer": "7 + 6 = 13."
+  "answer": "5 × 10 = 50."
  },
  "exit-0": {
   "goal": "We find: QR 10 − QR 3 = ?",

@@ -760,7 +760,6 @@
       const s = sec(k, name, 'access'); if (fill(k === 'pre' ? 'stu' : k, s.lastChild, items, best)) { acc.appendChild(s); n++; } });
     if (acc.children.length > 1) SUP.appendChild(acc);
     if (!n) SUP.insertAdjacentHTML('beforeend', '<p class="g3sup-none">This problem has no supports yet.</p>');
-    if (window.AwsajTensFirst) window.AwsajTensFirst.add(SUP);      // "Say the tens first", at the top of ELL access (tensfirst.js)
     supBadge(n);
   }
   /* ---------- A+: Must say | Full guide (Tim, 25 Dec; mockup /mnt/project-files/site-audit-25dec/mockups/09-guide-must-say.png)

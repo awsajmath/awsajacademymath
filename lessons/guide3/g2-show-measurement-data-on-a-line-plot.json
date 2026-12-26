@@ -1,8 +1,8 @@
 {"slug": "g2-show-measurement-data-on-a-line-plot",
  "slides": [
   {"n": 1, "say": "Today we show lengths on a line plot and read it.", "ask": "What does each X stand for?", "look_for": {"right": "One object.", "mistake": "Says each X is 1 inch, not 1 object."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 63 + 29?", "look_for": {"right": "1: 40 dirhams · 2: 66 · 3: 43 · 4: 92", "mistake": "Writes 82: forgets the ten from 3 + 9."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 10 more than 56?", "look_for": {"right": "1: 40 dirhams · 2: 66 · 3: 43 · 4: 92", "mistake": "Writing 57: 1 more."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 63 + 29?", "look_for": {"right": "1: 40 dirhams · 2: 66 · 3: 18 · 4: 92", "mistake": "Writes 82: forgets the ten from 3 + 9."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 10 more than 56?", "look_for": {"right": "1: 40 dirhams · 2: 66 · 3: 18 · 4: 92", "mistake": "Writing 57: 1 more."}},
   {"n": 4, "say": "Today we show lengths on a line plot and read the line plot.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to measure objects and write the lengths in a table.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "How long is the pencil?", "look_for": {"right": "5: 6 inches · 6: 5 · 7: 3", "mistake": "Writing 3: reading the crayon."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "How many 4s are in 4, 6, 4, 5, 4?", "look_for": {"right": "5: 6 inches · 6: 5 · 7: 3", "mistake": "Writing 5: all the numbers."}},

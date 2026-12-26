@@ -115,7 +115,7 @@
    "ask": "What is the number?",
    "look_for": {
     "right": "0.257",
-    "mistake": "Writes 0.2057: writes each part side by side."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -124,25 +124,25 @@
    "ask": "What is the number?",
    "look_for": {
     "right": "0.704",
-    "mistake": "Writes 0.74: leaves out the 0 hundredths."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "Is it tenths or hundredths?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "0.04",
-    "mistake": "Writes 0.4: the wrong place."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "Which digit goes in the tenths?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "0.358",
-    "mistake": "Writes 0.853: makes the greatest number."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

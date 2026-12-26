@@ -1,8 +1,8 @@
 {"slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
  "slides": [
   {"n": 1, "say": "Today we divide by sharing the tens first, then the ones.", "ask": "What do we share first, the tens or the ones?", "look_for": {"right": "The tens first, then the ones.", "mistake": "Shares the ones first and loses track of the tens."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 46 + 38?", "look_for": {"right": "1: 84 · 2: 342 · 3: 9 · 4: 95 dh", "mistake": "Writes 74 for 46 + 38: forgets the exchanged ten."}},
-  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is 27 ÷ 3?", "look_for": {"right": "1: 84 · 2: 342 · 3: 9 · 4: 95 dh", "mistake": "Writes 24 for 27 ÷ 3: takes away instead of dividing."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 46 + 38?", "look_for": {"right": "1: 84 · 2: 342 · 3: 3/5 · 4: 95 dh", "mistake": "Writes 74 for 46 + 38: forgets the exchanged ten."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "Why does 1/5 + 2/5 stay in fifths?", "look_for": {"right": "1: 84 · 2: 342 · 3: 3/5 · 4: 95 dh", "mistake": "Writes 3/10 for box 3: adds the denominators."}},
   {"n": 4, "say": "Look at our path: today we divide a 2-digit number by sharing the tens.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to choose an efficient way to multiply.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is 80 ÷ 4?", "look_for": {"right": "5: 4 · 6: 20 · 7: 10", "mistake": "Writes 2 for 80 ÷ 4: forgets it is 2 tens."}},
   {"n": 6, "say": "Let's check what we know.", "ask": "How many ones make 1 ten?", "look_for": {"right": "5: 4 · 6: 20 · 7: 10", "mistake": "Writes 8 for problem 5: gives the tens digit."}},

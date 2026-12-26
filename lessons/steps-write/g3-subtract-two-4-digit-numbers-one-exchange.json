@@ -61,20 +61,18 @@
   "keep": [{"k": "gk", "p": [["row", ["b10", 1, 0, 0], ["t", "=", "k", 50], ["b10", 0, 10, 0]]]}, [{"k": "gk", "p": [["b10", 0, 10, 0]]}, {"k": "cards", "items": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "?"], "w": 10}], [{"k": "gk", "p": [["row", ["b10", 1, 0, 0], ["t", "=", "k", 50], ["b10", 0, 10, 0]]]}, {"k": "gk", "p": [["eq", "1 hundred = {b:10} tens", 44]]}]]
  },
  "warm-0": {
-  "goal": "We find: 92 − 45 = ?",
+  "goal": "We find: 9 × 6 = ?",
   "steps": [
-   "Take away 40: 92 − 40 = 52.",
-   "Take away 5 in 2 jumps: 52 − 2 = 50.",
-   "50 − 3 = 47.",
-   "So 92 − 45 = 47."
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
   ],
-  "why": "Check: 47 + 45 = 92.",
+  "why": "9 jumps of 6 land on 54.",
   "say": [
-   "92 − 40 = 52.",
-   "52 − 2 = 50.",
-   "50 − 3 = 47."
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
   ],
-  "answer": "92 − 45 = 47."
+  "answer": "9 × 6 = 54."
  },
  "youdo-6": {
   "goal": "We find: how many eggs are left.",
@@ -297,22 +295,20 @@
   "answer": "648 + 275 = 923."
  },
  "warm-2": {
-  "goal": "We find: 462 rounded to the nearest 100.",
+  "goal": "We find: the fraction equal to 1.",
   "steps": [
-   "Circle the hundreds digit: 4.",
-   "Underline its neighbor: 6. The neighbor decides.",
-   "Look at 6. Is it 4 or less, or 5 or more? || 6 is 5 or more. Up the score.",
-   "4 hundreds and 1 more is how many? || 5 hundreds.",
-   "Every digit to the right of the hundreds becomes 0.",
-   "So 462 rounds to 500."
+   "The whole has 6 equal parts.",
+   "5 sixths and 1 sixth do not fill the whole.",
+   "6 sixths fill the whole.",
+   "So 6 sixths = 1."
   ],
-  "why": "462 is after halfway, 450, so it is nearer 500.",
+  "why": "6 out of 6 parts is all of the whole.",
   "say": [
-   "6 is 5 or more.",
-   "Up the score.",
-   "462 rounds to 500."
+   "The whole has 6 parts.",
+   "6 sixths is all of it.",
+   "6 sixths = 1."
   ],
-  "answer": "462 rounds to 500."
+  "answer": "6 sixths is equal to 1."
  },
  "wedo-3": {
   "goal": "We find: 450 − 280 = ?",

@@ -115,16 +115,16 @@
    "ask": "What is the number?",
    "look_for": {
     "right": "1 ten, 4 ones, 0 tenths, 6 hundredths, 2 thousandths",
-    "mistake": "Leaves out the 0 tenths."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "Which place is the digit in?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "0.2",
-    "mistake": "Writes the digit, not its value."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Now try this one on your own.",
-   "ask": "How many hundredths is 4.5?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "5",
-    "mistake": "Says more digits always means a greater number."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

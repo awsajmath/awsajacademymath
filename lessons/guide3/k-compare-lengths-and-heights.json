@@ -1,8 +1,8 @@
 {"slug": "k-compare-lengths-and-heights",
  "slides": [
   {"n": 1, "say": "Today we will compare 2 things.", "ask": "What will we learn today?", "look_for": {"right": "I can compare 2 things: longer, shorter or taller.", "mistake": "Compares without lining up."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many balls are there?", "look_for": {"right": "1: 9 · 2: 8 · 3: 8 · 4: the square (on the right)", "mistake": "Counts a ball twice."}},
-  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is greater: 8 or 5?", "look_for": {"right": "1: 9 · 2: 8 · 3: 8 · 4: the square (on the right)", "mistake": "Circles 5 for 3: picks the smaller number."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many balls are there?", "look_for": {"right": "1: 9 · 2: 5 · 3: 8 · 4: the square (on the right)", "mistake": "Counts a ball twice."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is greater: 8 or 5?", "look_for": {"right": "1: 9 · 2: 5 · 3: 8 · 4: the square (on the right)", "mistake": "Circles 5 for 3: picks the smaller number."}},
   {"n": 4, "say": "Today we compare 2 things: longer, shorter or taller.", "ask": "What did we learn last lesson?", "look_for": {"right": "Sort things into groups, count each group and find the total.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "Which tower is tall: A or B?", "look_for": {"right": "5: B (7 cubes) · 6: B · 7: tall", "mistake": "Circles A: mixes up tall and short."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "Which word is for height: tall or long?", "look_for": {"right": "5: B (7 cubes) · 6: B · 7: tall", "mistake": "Circles long for 7: mixes up height and length."}},

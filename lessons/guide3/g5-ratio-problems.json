@@ -130,37 +130,37 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "How many students for 2 teachers?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "20",
-    "mistake": "Adds 5 to 4, not multiplies."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "How many groups of 3 are there?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "8 red, 4 blue",
-    "mistake": "Counts beads without making groups of 3."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What do you multiply by?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "8",
-    "mistake": "Adds the same number to both rows."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "If 3 parts are 12, how much is 1 part?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "20",
-    "mistake": "Writes 14: adds 2, not multiplies."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -220,10 +220,10 @@
   {
    "n": 25,
    "say": "Now try this one on your own.",
-   "ask": "How many more parts are the girls?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "20",
-    "mistake": "Shares 8 between 8 parts."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

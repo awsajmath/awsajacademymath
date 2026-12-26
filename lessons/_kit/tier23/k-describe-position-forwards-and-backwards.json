@@ -1,10 +1,10 @@
 {
  "slug": "k-describe-position-forwards-and-backwards",
  "lines": {
-  "85d81b53ef": "Say it first: echo 10, 20, 30, 40, 50. Then ask, what comes next?",
   "aea9ce9908": "Smaller: count 3 dots first, then all 7.",
   "c3a74651b1": "Choice of 2: point to the 2 right ends only. Ask, which one goes further?",
   "ccd074e16c": "Prerequisite first: say 10 for the full frame. Then 10 and 1 more: 11. Then 13.",
+  "529c4278a8": "Smaller: 4 take away 1 first, then 7 take away 3.",
   "ee799d49f9": "Point: raise the left hand first. Then point to the circle and say left.",
   "2f3bef54d7": "Smaller: count 3 squares first, then all 6.",
   "eee9b6c389": "Point: touch the front light first. Then follow the way it points.",

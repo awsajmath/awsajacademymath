@@ -130,19 +130,19 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the whole?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "240",
-    "mistake": "Finds the percent of the number, not the whole."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the whole?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "300",
-    "mistake": "Finds the percent of the number, not the whole."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "How many girls are there?",
    "look_for": {
     "right": "47",
-    "mistake": "Finds 60% of 188."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

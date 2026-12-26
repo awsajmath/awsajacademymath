@@ -1,18 +1,19 @@
 {
  "warm-0": {
-  "goal": "We find: 10, 9, 8, ?",
+  "goal": "We find: 5 − 1 = ?",
   "steps": [
-   "Count back. Each number is 1 less.",
-   "Start at 8. Jump −1.",
-   "8 − 1 = 7.",
-   "So 10, 9, 8, 7."
+   "Count the counters: 5.",
+   "Take away 1.",
+   "Count the counters left: 1, 2, 3, 4.",
+   "So 5 − 1 = 4."
   ],
-  "why": "7 is 1 less than 8.",
+  "why": "5 take away 1 leaves 4.",
   "say": [
-   "Counting back, each number is 1 less.",
-   "10, 9, 8, 7."
+   "5 take away 1.",
+   "Count the counters left.",
+   "5 − 1 = 4."
   ],
-  "answer": "The next number is 7."
+  "answer": "5 − 1 = 4."
  },
  "warm-2": {
   "goal": "We decide: which line is shorter?",

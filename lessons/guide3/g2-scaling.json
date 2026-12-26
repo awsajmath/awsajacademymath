@@ -7,7 +7,7 @@
   {"n": 5, "say": "Show me what you already know.", "ask": "What is 2 groups of 5?", "look_for": {"right": "5: 10 · 6: 30 · 7: 3 parts", "mistake": "Writing 7: adding."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "How many equal parts are there?", "look_for": {"right": "5: 10 · 6: 30 · 7: 3 parts", "mistake": "Writing 2: counting the lines."}},
   {"n": 7, "say": "3 times as many means multiply by 3.", "ask": "What does twice as many mean?", "look_for": {"right": "2 times as many.", "mistake": "Adding the number of times."}},
-  {"n": 8, "say": "Twice as many as 3 is 2 × 3.", "ask": "How many marbles does Ahmed have?", "look_for": {"right": "2 × 3 = 6 marbles", "mistake": "Writing 5: adding 2."}},
+  {"n": 8, "say": "Twice as many as 3 is 2 × 3.", "ask": "How many snowballs does Ahmed have?", "look_for": {"right": "2 × 3 = 6 snowballs", "mistake": "Writing 5: adding 2."}},
   {"n": 9, "say": "3 times as many as 10 is 3 × 10.", "ask": "How many stickers does Rashid have?", "look_for": {"right": "3 × 10 = 30 stickers", "mistake": "Writing 13: adding 3."}},
   {"n": 10, "say": "9 is 3 groups of 3.", "ask": "How many times as many red are there?", "look_for": {"right": "3 yellow, 9 red: 3 times as many red as yellow.", "mistake": "Writing 6: 9 − 3."}},
   {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many times as long is the plain ribbon?", "look_for": {"right": "Rashid: 4 (16 = 4 × 4)", "mistake": "Amna: guesses and does not measure."}},

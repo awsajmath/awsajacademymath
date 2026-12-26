@@ -121,46 +121,46 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "Which color comes first?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "5 : 3",
-    "mistake": "Writes blue first: 3 : 5."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "Which shape comes first?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "2 : 7",
-    "mistake": "Writes circles first: 7 : 2."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "Which color comes first?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "1 : 4",
-    "mistake": "Writes green first: 4 : 1."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "Which letter comes first?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "2 : 4 : 1",
-    "mistake": "Writes the parts in the wrong order."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "Which word comes first?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "True; False (4 : 6); True",
-    "mistake": "Does not check the order of the words."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

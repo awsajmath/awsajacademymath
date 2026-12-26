@@ -1,18 +1,18 @@
 {
  "warm-1": {
-  "goal": "We find: 10, 20, 30, ?",
+  "goal": "We find: 5 + 2 = ?",
   "steps": [
-   "Each number is 10 more.",
-   "Start at 30. Jump +10.",
-   "30 + 10 = 40.",
-   "So the next number is 40."
+   "Count the red counters: 5.",
+   "Keep counting the blue: 6, 7.",
+   "So 5 + 2 = 7."
   ],
-  "why": "40 is 10 more than 30.",
+  "why": "5 and 2 more make 7.",
   "say": [
-   "Count in 10s: add 10 each time.",
-   "10, 20, 30, 40."
+   "5 and 2 more.",
+   "I count them all.",
+   "5 + 2 = 7."
   ],
-  "answer": "The next number is 40."
+  "answer": "5 + 2 = 7."
  },
  "warm-0": {
   "goal": "We find: how many dots?",

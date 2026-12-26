@@ -1,10 +1,10 @@
 {
  "slug": "g2-add-and-subtract-100s",
  "scripts": {
-  "fc08c579a7": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
   "96e11e0913": "5 is 3 and 2. / 13 − 3 = 10. / Then I *take away* 2 more. | 10 − 2 = [8]. / 13 − 5 = [8].",
   "8037f5b0dc": "A side is / a *straight line*. / I count each side once. | It has [5] sides. / It is a [pentagon].",
   "68db073d6b": "I start with the *greatest* coin / and count on. | 25, [35], [45]. / The total is [45] dirhams.",
+  "1045aa15d1": "*Multiply* is equal groups. / 5 groups of 3. | 3, 6, 9, 12, [15]. / 5 × 3 = [15].",
   "17de326562": "*Take away* makes it less. | 8 − 5 = [3].",
   "3d85da3c48": "*The digit's place* / gives its value. | 461 has / [4] hundreds.",
   "017fafaa81": "I count the *hundreds* first, / then the tens. | 500, [510], [520]. / The number is [520].",

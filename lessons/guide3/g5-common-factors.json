@@ -130,28 +130,28 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "Which numbers divide both 6 and 9?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "1 and 3",
-    "mistake": "Rings 6: a factor of 6 only."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "Which numbers are factors of both?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "8 only: 4, 8",
-    "mistake": "Puts 1 and 2 in one circle, not in the middle."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "Which factors are on both lists?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "20: 1, 2, 4, 5, 10, 20",
-    "mistake": "Lists the factors of 20 only."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is the greatest (biggest) common factor of 24 and 36?",
    "look_for": {
     "right": "24: 1, 2, 3, 4, 6, 8, 12, 24",
-    "mistake": "Picks 6: a common factor, but not the greatest."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

@@ -103,10 +103,10 @@
   {
    "n": 12,
    "say": "Now try this one on your own.",
-   "ask": "What fraction of 40 chose each fruit?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "apple 10/40 = 1/4 , orange 15/40 = 3/8 , pear 10/40 = 1/4",
-    "mistake": "Writes the number of children as the fraction."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -121,10 +121,10 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "How many degrees is 1 child?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "swimming 90°, running 80°, basketball 70°",
-    "mistake": "Writes the number of children as the angle."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "How many chose fish?",
    "look_for": {
     "right": "360 ÷ 60 = 6° each",
-    "mistake": "Uses 60 as the whole circle."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

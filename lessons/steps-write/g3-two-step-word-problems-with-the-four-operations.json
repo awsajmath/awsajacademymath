@@ -711,18 +711,99 @@
   ]
  },
  "warm-2": {
-  "goal": "We find: 40 ÷ 5 = ?",
+  "goal": "We find: what fraction of the bar is shaded.",
   "steps": [
-   "Count up in 5s to 40: 5, 10, 15, 20, 25, 30, 35, 40.",
-   "Count the jumps: 8.",
-   "So 40 ÷ 5 = 8."
+   "The bar has 2 equal parts. The bottom number is 2.",
+   "Count the shaded parts for the top number.",
+   "So 1 of the 2 parts is shaded. The fraction is 1/2."
   ],
-  "why": "8 × 5 = 40.",
+  "why": "The bottom number is all the equal parts. The top number is the shaded parts.",
   "say": [
-   "How many 5s in 40?",
-   "40 ÷ 5 = 8."
+   "2 equal parts.",
+   "1 part is shaded.",
+   "One half."
   ],
-  "answer": "40 ÷ 5 = 8."
+  "answer": "1/2",
+  "pic": {
+   "fp": "161aq8x",
+   "see": [
+    [
+     "Look at the bar. It is cut into equal parts.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Count all the parts, blue and white. How many? This number goes at the bottom.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M6 6 h200 v64 h-200 Z",
+         "r"
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "?/?"
+       ]
+      }
+     ]
+    ],
+    [
+     "There are 2 equal parts. Write 2 at the bottom.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M6 6 h200 v64 h-200 Z",
+         "r"
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "?/2"
+       ]
+      }
+     ]
+    ],
+    [
+     "So count only the blue parts. Write this number at the top.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M6 6 h100 v64 h-100 Z",
+         "r"
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "?/2"
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  "fill": [
+   "1"
+  ]
  },
  "pre-2": {
   "goal": "We find: the missing part of the bar.",

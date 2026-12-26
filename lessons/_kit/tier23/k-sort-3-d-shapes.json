@@ -1,8 +1,8 @@
 {
  "slug": "k-sort-3-d-shapes",
  "lines": {
-  "0269d2f0de": "Pattern first: 1 more than 9 is 10. Then 1 more than 19.",
   "66b759bffd": "Pattern first: show 1 hand, then 2 hands: 5, 10. Then say the next.",
+  "2872e849b6": "Act it out: 5 fingers, then 5 more. Then say 5 + 5.",
   "065ff43508": "Choice of 2: the cube and a sphere. Ask, which has square faces?",
   "b60400dea3": "Prerequisite first: say 15 is 1 ten, 51 is 5 tens. Then ask, which is greater?",
   "57a1a1a1c7": "Act it out: hold a real ball. Then find the shape that looks like it.",

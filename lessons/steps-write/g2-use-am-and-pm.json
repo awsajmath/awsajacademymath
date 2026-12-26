@@ -30,20 +30,20 @@
   "answer": "1 foot = 12 inches."
  },
  "warm-0": {
-  "goal": "We find: 68 − 23 = .",
+  "goal": "We find: 5 × 3 = ?",
   "steps": [
-   "Write 68 and 23 in columns, ones under ones.",
-   "Ones: 8 − 3 = 5.",
-   "Tens: 6 − 2 = 4. That is 40.",
-   "So 68 − 23 = 45."
+   "Turn it: 5 × 3 = 3 × 5.",
+   "Count in 5s, 3 times: 5, 10, 15.",
+   "That is 3 jumps.",
+   "So 5 × 3 = 15."
   ],
-  "why": "We take away ones from ones and tens from tens.",
+  "why": "3 jumps of 5 land on 15.",
   "say": [
-   "Ones under ones.",
-   "Ones first, then tens.",
-   "68 − 23 = 45."
+   "Count in 5s, 3 times.",
+   "5, 10, 15.",
+   "5 × 3 = 15."
   ],
-  "answer": "68 − 23 = 45."
+  "answer": "5 × 3 = 15."
  },
  "warm-3": {
   "goal": "We find: what time the clock shows.",

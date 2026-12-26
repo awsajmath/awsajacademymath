@@ -1,9 +1,9 @@
 {
  "slug": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit",
  "lines": {
-  "b3ca60d4fb": "Give the split: 9 is 2 and 7 is written. Student does 8 + 2, then 10 + 7.",
   "770fb12029": "Smaller: 2 coins first, 10 and 5 make 15. Then all 4 coins.",
   "95d1ccd8d1": "Prerequisite first: count the 3 sides of a triangle. Then the pentagon.",
+  "e7768961be": "Smaller: 5 × 2 = 10 first, then keep counting in 5s to 6 groups.",
   "0b5661c7f8": "Give the first step: 52 is 4 tens and 12 ones is written. Student does 12 − 8, then 4 − 2.",
   "430ea86923": "Prerequisite first: count the inch spaces from 0 to 2. Then to the tip.",
   "e4a69e8cca": "Choice of 2: point to 3, then 4. Ask, which is near the arrow?",

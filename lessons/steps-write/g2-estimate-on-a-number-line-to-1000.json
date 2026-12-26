@@ -509,18 +509,28 @@
   }
  },
  "warm-2": {
-  "goal": "We find: 300 + 40 + 6 = ?",
+  "goal": "We find: how many dots are in 3 rows of 4.",
   "steps": [
-   "300 is 3 hundreds. 40 is 4 tens. 6 is 6 ones.",
-   "Read the digits from the left.",
-   "So 300 + 40 + 6 = 346."
+   "Each row has 4 dots.",
+   "Count in 4s: 4, 8, and 4 more.",
+   "So 3 × 4 = 12. There are 12 dots."
   ],
-  "why": "Each part is one column's value. Together they make 346.",
+  "why": "The rows are equal groups, so we can count in 4s.",
   "say": [
-   "Each part in its column.",
-   "300 + 40 + 6 = 346."
+   "3 rows of 4.",
+   "4, 8, 12.",
+   "3 × 4 = 12."
   ],
-  "answer": "300 + 40 + 6 = 346."
+  "answer": "There are 12 dots.",
+  "pic": {
+   "fp": "1ek9gf8",
+   "see": [
+    ["Look at the dots. There are 3 rows. Each row has 4 dots.", {"k": "own", "marks": [["path", "M2,4 H140 V36 H2 Z", "g"], ["path", "M2,38 H140 V70 H2 Z", "g"], ["path", "M2,72 H140 V104 H2 Z", "g"]], "crop": [-30, -4, 240, 116]}],
+    ["Count in 4s, row by row. 1 row is 4. 2 rows are 8.", {"k": "own", "marks": [["path", "M2,4 H140 V36 H2 Z", "g"], ["path", "M2,38 H140 V70 H2 Z", "g"], ["t", 164, 20, "4", "g", 24], ["t", 164, 54, "8", "g", 24]], "crop": [-30, -4, 240, 116]}],
+    ["So add 4 more for the last row. Write how many dots.", {"k": "own", "marks": [["path", "M2,72 H140 V104 H2 Z", "r"], ["t", 164, 20, "4", "g", 24], ["t", 164, 54, "8", "g", 24], ["t", 164, 88, "?", "r", 24]], "crop": [-30, -4, 240, 116]}]
+   ]
+  },
+  "fill": ["12"]
  },
  "youdo-10": {
   "goal": "We decide: is each number left or right of halfway?",

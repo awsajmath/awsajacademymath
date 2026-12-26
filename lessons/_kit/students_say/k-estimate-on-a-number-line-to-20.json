@@ -1,10 +1,10 @@
 {
  "slug": "k-estimate-on-a-number-line-to-20",
  "scripts": {
-  "37c1bb1bf2": "*Count back*: / each number is 1 less. | 5, 4, 3, [2].",
   "bc3d3ff760": "A *triangle* has / 3 sides and 3 corners. | The triangle is / [the shape on the right].",
   "b1b04b375e": "A full row is *5*. / 5 and 2 more. | There are [7] counters.",
   "9869238ae6": "*1 more* is the next number. | 1 more than 6 / is [7].",
+  "3e7c538bc6": "*Add* makes it more. / I count on from 5. | 5 and 3 make [8]. / 5 + 3 = [8].",
   "934918ea67": "The marks go up / by *1*. | After 6 / comes [7].",
   "8795d8c6fa": "*Halfway* is the middle. / [5] steps from each end. | Halfway from 0 to 10 / is [5].",
   "cee70fee1e": "2 is 2 steps from 0, / 8 steps from 10. / Fewer steps is *closer*. | 2 is closer to [0].",

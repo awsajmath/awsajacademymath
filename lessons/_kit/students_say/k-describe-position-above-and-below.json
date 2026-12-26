@@ -1,10 +1,10 @@
 {
  "slug": "k-describe-position-above-and-below",
  "scripts": {
-  "fd7854bfbe": "1 *less* is 1 step back. | 1 less than 16 / is [15].",
-  "ab6cb47a83": "*Count on*: / 1 more each time. | 36, 37, 38, / [39].",
   "94f0bdb938": "The *last number* / tells how many. | There are [8] dots.",
+  "652c934359": "6 and 4 [make 10]. | 6 + 4 = [10].",
   "ba95aa53bb": "A full ten frame / is *1 ten*. | 1 ten and 2 ones / is [12].",
+  "0b3c4f143f": "*Take away* makes it less. | 10 take away 3 / is [7].",
   "25ebc8376e": "*Higher* means / further up. | The [red] balloon / is higher.",
   "1a5f06e55f": "*Under* means / below something. | The cat is [under] / the table.",
   "ee799d49f9": "I look at / which *side*. | The circle is / on the [left].",

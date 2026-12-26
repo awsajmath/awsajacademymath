@@ -1,54 +1,34 @@
 {
  "warm-1": {
-  "goal": "We find: the next number.",
+  "goal": "We find: 6 + 4 = ?",
   "steps": [
-   "Read 36, 37, 38.",
-   "Each number is 1 more.",
-   "Jump 1 more from 38.",
-   "So 38 + 1 = 39. Write 39."
+   "Count the red counters: 6.",
+   "Keep counting the blue: 7, 8, 9, 10.",
+   "So 6 + 4 = 10."
   ],
-  "why": "When we count on, each number is 1 more.",
+  "why": "6 and 4 more make 10.",
   "say": [
-   "1 more each time.",
-   "36, 37, 38, 39."
+   "6 and 4 more.",
+   "I count them all.",
+   "6 + 4 = 10."
   ],
-  "answer": "The next number is 39.",
-  "pic": {
-   "fp": "jlee8x",
-   "see": [
-    ["Point to 36, 37, 38. Say them.", {"k": "own", "crop": [-4, -54, 216, 120], "marks": [["path", "M35.0,0 Q54.0,-36 73.0,0 M73.0,0 l-11,-4 M73.0,0 l-2,-12", "b"], ["t", 54.0, -32.4, "+1", "b", 22], ["path", "M85.0,0 Q104.0,-36 123.0,0 M123.0,0 l-11,-4 M123.0,0 l-2,-12", "b"], ["t", 104.0, -32.4, "+1", "b", 22]]}],
-    ["Each jump is 1 more. Jump from 38.", {"k": "own", "crop": [-4, -54, 216, 120], "marks": [["path", "M35.0,0 Q54.0,-36 73.0,0 M73.0,0 l-11,-4 M73.0,0 l-2,-12", "b"], ["t", 54.0, -32.4, "+1", "b", 22], ["path", "M85.0,0 Q104.0,-36 123.0,0 M123.0,0 l-11,-4 M123.0,0 l-2,-12", "b"], ["t", 104.0, -32.4, "+1", "b", 22], ["path", "M135.0,0 Q154.0,-36 173.0,0 M173.0,0 l-11,-4 M173.0,0 l-2,-12", "b"], ["t", 154.0, -32.4, "+1", "b", 22], ["t", 179.0, 28.0, "?", "b", 32]]}],
-    ["So write the next number.", {"k": "own", "crop": [-4, -54, 216, 120], "marks": [["t", 179.0, 28.0, "?", "b", 32]]}]
-   ]
-  },
-  "fill": ["39"]
+  "answer": "6 + 4 = 10."
  },
  "warm-3": {
-  "goal": "We find: 1 less than 16.",
+  "goal": "We find: 10 − 3 = ?",
   "steps": [
-   "Find 16.",
-   "1 less is the number just before.",
-   "Go back 1 from 16.",
-   "So 1 less than 16 is 15. Write 15."
+   "Count the counters: 10.",
+   "Take away 3.",
+   "Count the counters left: 1, 2, 3, 4, 5, 6, 7.",
+   "So 10 − 3 = 7."
   ],
-  "why": "When we count back, each number is 1 less.",
+  "why": "10 take away 3 leaves 7.",
   "say": [
-   "Start at 16.",
-   "Go back 1.",
-   "1 less than 16 is 15."
+   "10 take away 3.",
+   "Count the counters left.",
+   "10 − 3 = 7."
   ],
-  "answer": "1 less than 16 is 15.",
-  "pic": {
-   "fp": "1ki8hpt",
-   "see": [
-    ["Point to 16. Say it.", {"k": "own", "crop": [-6, -46, 160, 118], "marks": [["path", "M74,4 h70 v62 h-70 Z", "b"]]}],
-    ["1 less is 1 jump back.", {"k": "own", "crop": [-6, -46, 160, 118], "marks": [["path", "M106,2 Q74,-40 42,0 M42,0 l12,-2 M42,0 l0,-13", "g"], ["t", 74, -34, "1 less", "g", 18], ["t", 39, 35, "?", "b", 34]]}],
-    ["Look at 16: 1 ten and 6 ones.", [{"k": "own", "h": 110}, {"k": "gk", "p": [["b10", 0, 1, 6]]}]],
-    ["Take 1 one away. How many now?", [{"k": "own", "h": 110, "marks": [["t", 39, 35, "?", "b", 34]]}, {"k": "gk", "p": [["b10", 0, 1, 6, {"x": [0, 0, 1]}]]}]],
-    ["So write the number just before 16.", {"k": "own", "crop": [-6, -46, 160, 118], "marks": [["path", "M106,2 Q74,-40 42,0 M42,0 l12,-2 M42,0 l0,-13", "g"], ["t", 74, -34, "1 less", "g", 18], ["t", 39, 35, "?", "b", 34]]}]
-   ]
-  },
-  "fill": ["15"]
+  "answer": "10 − 3 = 7."
  },
  "warm-0": {
   "goal": "We find: how many dots?",

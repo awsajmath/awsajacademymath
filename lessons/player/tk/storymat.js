@@ -138,7 +138,7 @@
       // a big start and a small change: count on (or back) from the start, as the lessons teach (1 more: the next number)
       const on = !s.qb && a > 5 && b <= 3 && b > 0, up = Array.from({ length: n }, (_, k) => k + 1), by = Array.from({ length: b }, (_, k) => leave ? a - k - 1 : a + k + 1);
       const listed = (L, c) => (L.length > 12 ? L.slice(0, 2).concat('…', L.slice(-1)) : L).map((x, i, Z) => i === Z.length - 1 ? SP(c, x) : x).join(', ').replace('…,', '…');
-      const it = W1(2), why = !b ? 'Nothing changed, so there are just as many.' : leave ? 'Some went away, so now there are fewer.' : s.act === 'together' ? `The ${it} are all in one group now.` : `We put more ${it} in, so now there are more.`;
+      const it = W1(2), why = leave ? `${b} ${b === 1 ? 'is' : 'are'} gone. ${n} ${n === 1 ? 'is' : 'are'} left.` : `The ${it} are all in one group now.`;
       const echo = leave ? `<b>${a}</b> take away <b>${b}</b> is <b>${n}</b>.` : `<b>${a}</b> and <b>${b}</b> make <b>${n}</b>.`;
       if (s.qb) {
         steps.push({ say: `Now there ${n === 1 ? 'is' : 'are'} ${SP('y', n)}. How many ${leave ? 'went' : 'came'}?`, run: S => { set(S, 2, 0, 1); S.rev.n = true; S.rev.b = false; }, anim: c => def.appear(c, '[data-it]', 0) });

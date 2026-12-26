@@ -130,73 +130,73 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What does 8s mean?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "24",
-    "mistake": "Writes 83: puts 8 and 3 side by side."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What does lw mean?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "21 cm²",
-    "mistake": "Adds: writes 10 cm²."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What do you do to s each time?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "8",
-    "mistake": "Adds 2, not multiplies by 2."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "How many legs do 2 ants have?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "6a",
-    "mistake": "Writes a + 6: adds, not multiplies."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 19,
    "say": "Now try this one on your own.",
-   "ask": "What does 9h mean?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "18",
-    "mistake": "Adds 9 + 2 + 3: writes 14."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 20,
    "say": "Now try this one on your own.",
-   "ask": "What does 5p mean?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "50",
-    "mistake": "Writes 5 + 10 + 20 = 35."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 21,
    "say": "Now try this one on your own.",
-   "ask": "What does 9h mean?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "39",
-    "mistake": "Circles True: adds 9 and 4, not multiplies."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 22,
    "say": "Now try this one on your own.",
-   "ask": "How do you find the perimeter of a square?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "P = 4t and A = t × t",
-    "mistake": "Circles P = t + 4."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

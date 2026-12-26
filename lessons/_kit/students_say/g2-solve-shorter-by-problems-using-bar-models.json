@@ -1,8 +1,8 @@
 {
  "slug": "g2-solve-shorter-by-problems-using-bar-models",
  "scripts": {
-  "2972046f83": "I add *ones to ones*, / tens to tens. | 6 + 2 = [8]. / 3 + 4 = [7]. / 36 + 42 = [78].",
   "d804d82e07": "I count the *biggest coin* first. / Then I count on. | 50, [75]. / There are [75] dirhams.",
+  "b61e7de3f6": "*Multiply* is equal groups. / 6 groups of 10. | 10, 20, 30, 40, 50, [60]. / 10 × 6 = [60].",
   "d5456c545e": "The line goes / *in 100s*. | 100, 200, 300, / 400, 500, [600]. / The arrow is at [600].",
   "cafe60c5d6": "Not enough ones: / I *exchange* 1 ten / for 10 ones. | 15 − 7 = [8]. / 7 − 3 = [4]. / 85 − 37 = [48].",
   "5637a0b363": "50 is 5 tens. / I take away *3 tens*. | 5 tens − 3 tens / = [2] tens. / 50 − 30 = [20].",

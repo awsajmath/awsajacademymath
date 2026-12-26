@@ -1,9 +1,9 @@
 {
  "slug": "g3-subtract-two-4-digit-numbers-one-exchange",
  "scripts": {
-  "686e19044a": "I *round* to / the closer hundred. / 462 is [past] 450. | 462 rounds to [500].",
-  "e315b7e6c9": "I take away *tens*, / then ones. | 92 − 40 = [52]. / [52] − 5 = [47].",
+  "6876f8e4a8": "9 × 6 means / 9 equal *groups* of 6. | 9 × 6 = [54].",
   "4ef959be70": "I count the *notes*, / then the coins. | Notes: QR [2]. / Coins: 50, [60] dh. / QR [2] and [60] dh.",
+  "27a79c7ed3": "Numerator and denominator *the same* / means 1 whole. | [6 sixths] = 1 whole.",
   "72eb4ce4eb": "10 ones make 1 ten. / I *exchange* in the ones / and in the tens. | Ones [3], tens [2], hundreds [9]. / 648 + 275 = [923].",
   "8af84bb26d": "7 − 8? Not enough. / I *exchange* 1 ten / for 10 ones. | 17 − 8 = [9]. / 4 − 2 = [2]. / 57 − 28 = [29].",
   "ab46bc05b4": "An *exchange* / keeps the value. | [10] ones make 1 ten.",

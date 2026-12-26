@@ -1,33 +1,34 @@
 {
  "warm-0": {
-  "goal": "We find: how many counters?",
+  "goal": "We find: 3 + 2 = ?",
   "steps": [
-   "The top row is full: 5.",
-   "Count on along the bottom row: 6, 7, 8, 9.",
-   "So there are 9 counters."
+   "Count the red counters: 3.",
+   "Keep counting the blue: 4, 5.",
+   "So 3 + 2 = 5."
   ],
-  "why": "5 on top and 4 more on the bottom make 9.",
+  "why": "3 and 2 more make 5.",
   "say": [
-   "The top row is 5.",
-   "Count on along the bottom.",
-   "There are 9 counters."
+   "3 and 2 more.",
+   "I count them all.",
+   "3 + 2 = 5."
   ],
-  "answer": "There are 9 counters."
+  "answer": "3 + 2 = 5."
  },
  "warm-3": {
-  "goal": "We find: 20, 19, ?",
+  "goal": "We find: 5 − 2 = ?",
   "steps": [
-   "20 to 19 is 1 less.",
-   "Every number goes down 1.",
-   "19 and 1 less is 18.",
-   "So the missing number is 18."
+   "Count the counters: 5.",
+   "Take away 2.",
+   "Count the counters left: 1, 2, 3.",
+   "So 5 − 2 = 3."
   ],
-  "why": "We count back in 1s. Every jump is the same size.",
+  "why": "5 take away 2 leaves 3.",
   "say": [
-   "Count back in 1s.",
-   "20, 19, 18."
+   "5 take away 2.",
+   "Count the counters left.",
+   "5 − 2 = 3."
   ],
-  "answer": "The missing number is 18."
+  "answer": "5 − 2 = 3."
  },
  "warm-1": {
   "goal": "We find: the shape above the circle.",

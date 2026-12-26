@@ -15,7 +15,7 @@
    "say": "Do the 4 warm-up boxes on page 1.",
    "ask": "How many stars are there?",
    "look_for": {
-    "right": "1: 7 · 2: the triangle · 3: the book · 4: 18",
+    "right": "1: 7 · 2: the triangle · 3: the book · 4: 3",
     "mistake": "Counts a star twice."
    }
   },
@@ -24,7 +24,7 @@
    "say": "Let's check the warm-up boxes.",
    "ask": "Which is heavier: the cup or the book?",
    "look_for": {
-    "right": "1: 7 · 2: the triangle · 3: the book · 4: 18",
+    "right": "1: 7 · 2: the triangle · 3: the book · 4: 3",
     "mistake": "Circles the side that is up."
    }
   },
@@ -130,10 +130,10 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "How many tens and how many ones?",
+   "ask": "What goes in the boxes?",
    "look_for": {
     "right": "3",
-    "mistake": "Counts each group of ten as 1."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -157,19 +157,19 @@
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "How many groups of ten?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "2",
-    "mistake": "Counts the ones, not the groups."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 19,
    "say": "Now try this one on your own.",
-   "ask": "What do you say counting in tens?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "30",
-    "mistake": "Counts each group of ten as 1."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

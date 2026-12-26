@@ -1,9 +1,9 @@
 {
  "slug": "g3-add-two-4-digit-numbers-more-than-one-exchange",
  "scripts": {
-  "2f14c1e380": "74 is between 70 and 80. / The ones digit 4 [rounds down]. | 74 rounds to [70].",
-  "99ca2a0d8f": "I take away *4 tens*, / then 8 ones. | 93 − 40 = [53]. / [53] − 8 = [45].",
+  "c5ef1bd32e": "*Divide undoes multiply*. / [7] × 6 = 42. | 42 ÷ 6 = [7].",
   "a248a14a99": "1 hour is / 1 full turn / of the *minute hand*. | 1 hour is [60] minutes.",
+  "810e20ba37": "Same numerator. / *More equal parts* / means smaller parts. | 2 fifths is [greater] / than 2 ninths.",
   "51192c7d2d": "*Ones under ones*, / tens under tens. / No exchange. | 151 + 426 = [577].",
   "fb4f676c0f": "10 of one place / is *1 of the next* place. | [10] tens make 1 hundred.",
   "d024769f1d": "10 tens make *1 hundred*. / I exchange 10 of the 16. | 16 tens is 1 hundred / and [6] tens.",

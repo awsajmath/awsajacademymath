@@ -130,28 +130,28 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "How many equal parts does the whole have now?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "1/6",
-    "mistake": "Divides the denominator, not multiplies it."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is half of 4 ninths?",
+   "ask": "Which are equal to 4 9 ÷ 2?",
    "look_for": {
     "right": "2/9 and 4/18",
-    "mistake": "Circles only 2/9: does not see that 4/18 is equal."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "How much drink is there in all?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "1/3 + 1/3 = 2/3",
-    "mistake": "Adds the denominators: writes 2/6."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

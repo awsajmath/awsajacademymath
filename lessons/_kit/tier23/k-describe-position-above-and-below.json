@@ -1,10 +1,10 @@
 {
  "slug": "k-describe-position-above-and-below",
  "lines": {
-  "fd7854bfbe": "Smaller: 1 less than 6, then 1 less than 16. Say the number before.",
-  "ab6cb47a83": "Smaller: 6, 7, 8 and the next first. Then 36, 37, 38 and the next.",
   "94f0bdb938": "Smaller: count the top 4 dots first. Then go on: 5, 6, 7, 8.",
+  "652c934359": "Prerequisite first: 5 and 5 make 10. Then 6 and 4.",
   "ba95aa53bb": "Prerequisite first: say 10 for the full frame. Then 10 and 1 more: 11, then 12.",
+  "0b3c4f143f": "Smaller: 5 take away 1 first, then 10 take away 3.",
   "25ebc8376e": "Act it out: hold one hand high, one low. Ask, which is higher? Then the balloons.",
   "1a5f06e55f": "Act it out: put a hand under the desk, then on it. Then circle under.",
   "ee799d49f9": "Point: raise the left hand first. Then point to the circle and say left.",

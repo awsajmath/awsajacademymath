@@ -1,8 +1,8 @@
 {
  "slug": "g2-order-numbers-to-1000",
  "scripts": {
-  "7b7cf43508": "Subtract *tens* / like ones. / 5 − 3 = [2]. | 5 tens − 3 tens / = [2] tens / = [20].",
   "05e710b3d8": "7 needs 3 / to *make 10*. / 8 is 3 and 5. | 7 + 3 = 10. / 10 + 5 = [15].",
+  "dbca5e4d3b": "4 × 5 is / *4 equal groups* of 5. | 5, 10, 15, [20]. / 4 × 5 = [20].",
   "1cf9ec08f2": "I count *each side* once. | A hexagon has [6] sides.",
   "1cee2c46dd": "Adding tens / changes only the *tens*. | 45, [55], [65], [75]. / 45 + 30 = [75].",
   "cb5d18d16c": "The hundreds are the same. / I compare the *tens*: / 7 is [greater] than 6. | 476 is [greater than] 467.",

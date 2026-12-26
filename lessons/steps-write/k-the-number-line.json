@@ -151,18 +151,19 @@
   "answer": "1 more than 9 is 10."
  },
  "warm-3": {
-  "goal": "We find: 1 more than 6.",
+  "goal": "We find: 4 + 2 = ?",
   "steps": [
-   "Find 6 on the track.",
-   "Step on 1 box.",
-   "So 1 more than 6 is 7."
+   "Count the red counters: 4.",
+   "Keep counting the blue: 5, 6.",
+   "So 4 + 2 = 6."
   ],
-  "why": "7 comes just after 6.",
+  "why": "4 and 2 more make 6.",
   "say": [
-   "1 more is the next number.",
-   "1 more than 6 is 7."
+   "4 and 2 more.",
+   "I count them all.",
+   "4 + 2 = 6."
   ],
-  "answer": "1 more than 6 is 7."
+  "answer": "4 + 2 = 6."
  },
  "ido-0": {
   "goal": "We find: the number 6 on the line.",

@@ -1,18 +1,18 @@
 {
  "warm-3": {
-  "goal": "We find: 12, 11, ?",
+  "goal": "We find: 5 + 3 = ?",
   "steps": [
-   "Read 12, 11.",
-   "Each number is 1 less.",
-   "1 less than 11 is 10.",
-   "So the numbers are 12, 11, 10."
+   "Count the red counters: 5.",
+   "Keep counting the blue: 6, 7, 8.",
+   "So 5 + 3 = 8."
   ],
-  "why": "Counting back, 10 is 1 less than 11.",
+  "why": "5 and 3 more make 8.",
   "say": [
-   "Counting back, 1 less each time.",
-   "12, 11, 10."
+   "5 and 3 more.",
+   "I count them all.",
+   "5 + 3 = 8."
   ],
-  "answer": "The next number is 10."
+  "answer": "5 + 3 = 8."
  },
  "warm-0": {
   "goal": "We find: how many apples?",

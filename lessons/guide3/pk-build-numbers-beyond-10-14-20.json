@@ -15,10 +15,10 @@
   {"n": 13, "say": "Find a partner card.", "ask": "Which cards show 15?", "look_for": {"right": "All three show 15.", "mistake": "Thinks a new picture is a new number."}},
   {"n": 14, "say": "Let's build 20.", "ask": "20 has 10 and how many?", "look_for": {"right": "10 yellow and 10 blue: 20 has 10 and 10.", "mistake": "Stops at 19."}},
   {"n": 15, "say": "Count the cubes.", "ask": "How many cubes?", "look_for": {"right": "15", "mistake": "Circles 13 or 15: 1 less or 1 more."}},
-  {"n": 16, "say": "Now try this one on your own.", "ask": "How many more after the full ten?", "look_for": {"right": "17", "mistake": "Skips a number after 10."}},
+  {"n": 16, "say": "Now try this one on your own.", "ask": "How many cubes?", "look_for": {"right": "17", "mistake": "Guesses without looking at the picture."}},
   {"n": 17, "say": "Let's check our answers.", "ask": "What does 17 have?", "look_for": {"right": "1: 15 · 2: 17", "mistake": "Circles 16 or 18: 1 less or 1 more."}},
   {"n": 18, "say": "Color 16 cubes and say it.", "ask": "16 has 10 and how many?", "look_for": {"right": "10 cubes and 6 more: 16 has 10 and 6.", "mistake": "Colors 6 cubes only."}},
-  {"n": 19, "say": "Now try this one on your own.", "ask": "How many more after the full ten?", "look_for": {"right": "14", "mistake": "Skips a number after 10."}},
+  {"n": 19, "say": "Now try this one on your own.", "ask": "How many cubes?", "look_for": {"right": "14", "mistake": "Guesses without looking at the picture."}},
   {"n": 20, "say": "Color 10 yellow and 9 blue.", "ask": "How many cubes in all?", "look_for": {"right": "10 yellow and 9 blue: 19.", "mistake": "Colors all 19 blue."}},
   {"n": 21, "say": "Match each picture to its number.", "ask": "Which picture shows 19?", "look_for": {"right": "10 and 9 to 19; 10 and 4 to 14.", "mistake": "Matches by the blue counters only."}},
   {"n": 22, "say": "Draw counters to show 18.", "ask": "How many go in the second frame?", "look_for": {"right": "10 counters in the first frame and 8 in the second.", "mistake": "Draws 8 counters only."}}

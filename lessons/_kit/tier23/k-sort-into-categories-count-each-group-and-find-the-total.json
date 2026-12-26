@@ -1,7 +1,7 @@
 {
  "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
  "lines": {
-  "19746ef234": "Smaller: count 3 birds first, then all 6. Say the last number.",
+  "bab9ab1b94": "Smaller: 1 and 1 first, then 3 and 2.",
   "fd81429c9b": "Smaller: compare 2 and 8 first. Then 12 and 18.",
   "237e156aaa": "Smaller: 5, 4, 3, what comes next? Then 15, 14, 13.",
   "9bd8fcf3fc": "Prerequisite first: 10 and 1 make 11, 10 and 2 make 12. Then 10 and 6.",

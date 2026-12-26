@@ -1,8 +1,8 @@
 {"slug": "g2-make-decisions",
  "slides": [
   {"n": 1, "say": "Today we choose to add or subtract and pick a quick way.", "ask": "If we know both parts, do we add or subtract?", "look_for": {"right": "Add.", "mistake": "Choosing subtract because one number is smaller."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is half of 18?", "look_for": {"right": "1: 15 · 2: 9 · 3: 490 · 4: 40", "mistake": "Writes 36 for box 2: doubles 18 instead of halving."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "Which is greater, 409 or 490?", "look_for": {"right": "1: 15 · 2: 9 · 3: 490 · 4: 40", "mistake": "Circling 409 because of the 9 ones."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is half of 18?", "look_for": {"right": "1: 15 · 2: 9 · 3: 490 · 4: 20", "mistake": "Writes 36 for box 2: doubles 18 instead of halving."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "Which is greater, 409 or 490?", "look_for": {"right": "1: 15 · 2: 9 · 3: 490 · 4: 20", "mistake": "Circling 409 because of the 9 ones."}},
   {"n": 4, "say": "Today we choose to add or subtract and pick a quick way.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to use the inverse.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "Do we add or subtract to find how many altogether?", "look_for": {"right": "5: add · 6: subtract · 7: 8", "mistake": "Circles subtract for 5: does not see the ? is the whole."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "What number goes in the box: 52 + ___ = 60?", "look_for": {"right": "5: add · 6: subtract · 7: 8", "mistake": "Writes 112 for 7: adds 52 + 60 instead of finding the missing part."}},

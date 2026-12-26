@@ -1,10 +1,10 @@
 {
  "slug": "g2-find-change-us-dollars-cents",
  "scripts": {
-  "4dc3c4e5f1": "*Make 10* first. / 7 needs 3. / 6 is 3 and 3. | 7 + 3 = 10. / 10 + 3 = [13]. / 7 + 6 = [13].",
   "adcde96946": "100 is 10 tens. / I take away *4 tens*. | 10 − 4 = [6]. / So 100 − 40 = [60].",
   "95697dfbb1": "5 and 5 make 10, / so 50 and 50 / *make 100*. | 50 and [50] / make 100.",
   "9232ea1001": "Same hundreds, / so I compare the *tens*. | 1 ten is [less] / than 2 tens. / 512 [<] 521.",
+  "1dece9d687": "*Multiply* is equal groups. / 5 groups of 10. | 10, 20, 30, 40, [50]. / 5 × 10 = [50].",
   "fbe0e638ad": "I *count up* / from 65 to 100. | 65 to 70 is [5]. / 70 to 100 is [30]. / 65 + [35] = 100.",
   "61f50564cd": "I *count up* / from 4 to 10. | QR 10 − QR 4 / = QR [6].",
   "9097ff9b12": "I count from / the *greatest* coin. | 50, 75, 85, [90]. / There are [90] dirhams.",

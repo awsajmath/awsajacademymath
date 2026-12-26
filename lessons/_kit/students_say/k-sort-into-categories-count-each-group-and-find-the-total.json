@@ -1,7 +1,7 @@
 {
  "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
  "scripts": {
-  "19746ef234": "I touch each bird *once*. / The last number is how many. | There are [6] birds.",
+  "bab9ab1b94": "*Add* puts 2 groups together. | 3 and 2 / make [5].",
   "fd81429c9b": "Both have 1 ten. / I compare the *ones*. | [18] is [greater] / than 12.",
   "237e156aaa": "Counting back, / each number is *1 less*. | 15, 14, 13, [12].",
   "9bd8fcf3fc": "A full ten frame is *10*. / 10 and some ones / is a teen number. | 10 + 6 = [16].",

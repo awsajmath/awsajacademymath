@@ -435,20 +435,18 @@
   "fill": ["100"]
  },
  "warm-0": {
-  "goal": "We find: 9 + 9 = ?",
+  "goal": "We find: 8 × 2 = ?",
   "steps": [
-   "Start at 9.",
-   "9 and 1 make 10. 9 is 1 and 8.",
-   "10 and 8 more is 18.",
-   "So 9 + 9 = 18."
+   "Count in 2s, 8 times: 2, 4, 6, 8, 10, 12, 14, 16.",
+   "That is 8 jumps.",
+   "So 8 × 2 = 16."
   ],
-  "why": "9 + 9 is a double. We made 10 first. 10 and 8 make 18.",
+  "why": "8 jumps of 2 land on 16.",
   "say": [
-   "9 and 1 make 10.",
-   "9 is 1 and 8.",
-   "10 and 8 is 18."
+   "Count in 2s, 8 times.",
+   "8 × 2 = 16."
   ],
-  "answer": "9 + 9 = 18."
+  "answer": "8 × 2 = 16."
  },
  "warm-2": {
   "goal": "We find: 75 + 25 = .",

@@ -1,8 +1,8 @@
 {"slug": "g2-pounds-and-pence-us-dollars-cents",
  "slides": [
   {"n": 1, "say": "Today we count riyals and dirhams.", "ask": "How many dirhams are in 1 riyal?", "look_for": {"right": "100 dirhams", "mistake": "Says 10 dirhams: mixes up 100 and 10."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 75 + 25?", "look_for": {"right": "1: 18 · 2: 60 · 3: 100 · 4: 70", "mistake": "Writing 90: forgetting the 5 ones."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 100 − 30?", "look_for": {"right": "1: 18 · 2: 60 · 3: 100 · 4: 70", "mistake": "Writing 97: taking 3 ones."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 75 + 25?", "look_for": {"right": "1: 16 · 2: 60 · 3: 100 · 4: 70", "mistake": "Writing 90: forgetting the 5 ones."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 100 − 30?", "look_for": {"right": "1: 16 · 2: 60 · 3: 100 · 4: 70", "mistake": "Writing 97: taking 3 ones."}},
   {"n": 4, "say": "Look at our path: today we count riyals and dirhams.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to count coins to find how much money.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "How much money is in 6?", "look_for": {"right": "5: 25 dirhams · 6: 35 dirhams · 7: 50 dh", "mistake": "Writing 4: the number of coins."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "Which coin is worth more, 5 dh or 50 dh?", "look_for": {"right": "5: 25 dirhams · 6: 35 dirhams · 7: 50 dh", "mistake": "Circling 5 dh because the coin looks bigger."}},

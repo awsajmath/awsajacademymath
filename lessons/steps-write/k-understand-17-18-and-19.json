@@ -50,19 +50,20 @@
   "answer": "A triangle has 3 sides."
  },
  "warm-3": {
-  "goal": "We find: 9, 8, 7, ?",
+  "goal": "We find: 6 − 1 = ?",
   "steps": [
-   "Count back. Each number is 1 less.",
-   "Start at 7. Jump −1.",
-   "7 − 1 = 6.",
-   "So the next number is 6."
+   "Count the counters: 6.",
+   "Take away 1.",
+   "Count the counters left: 1, 2, 3, 4, 5.",
+   "So 6 − 1 = 5."
   ],
-  "why": "6 is 1 less than 7.",
+  "why": "6 take away 1 leaves 5.",
   "say": [
-   "Counting back, each is 1 less.",
-   "9, 8, 7, 6."
+   "6 take away 1.",
+   "Count the counters left.",
+   "6 − 1 = 5."
   ],
-  "answer": "The next number is 6."
+  "answer": "6 − 1 = 5."
  },
  "warm-0": {
   "goal": "We find: how many apples?",

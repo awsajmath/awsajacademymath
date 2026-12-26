@@ -1,9 +1,9 @@
 {
  "slug": "g3-subtract-two-4-digit-numbers-one-exchange",
  "lines": {
-  "686e19044a": "Prerequisite first: say the hundreds before and after 462 (400 and 500). Then ask, is it past 450?",
-  "e315b7e6c9": "Give the first step: 92 − 40 = 52 is written. Student takes away 5.",
+  "6876f8e4a8": "Give the fact: 10 × 6 = 60 is written. Student takes away 1 six.",
   "4ef959be70": "Fewer: count the notes only: QR 2. Then the coins: 50, 60 dh.",
+  "27a79c7ed3": "Choice of 2: 5 sixths or 6 sixths. Ask, which one is all the parts?",
   "72eb4ce4eb": "Partly done: the ones are done (13, exchange 1 ten). Student does the tens and hundreds.",
   "8af84bb26d": "Prerequisite first: 17 − 8 = 9 alone. Then 57 − 28.",
   "ab46bc05b4": "Say it first: count in ones to 10, then say, 10 ones make 1 ten.",

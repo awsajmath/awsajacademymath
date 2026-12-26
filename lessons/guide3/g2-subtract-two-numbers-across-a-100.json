@@ -1,8 +1,8 @@
 {"slug": "g2-subtract-two-numbers-across-a-100",
  "slides": [
   {"n": 1, "say": "Today we subtract and exchange 1 hundred for 10 tens.", "ask": "What do we do when there are not enough tens?", "look_for": {"right": "Exchange 1 hundred for 10 tens.", "mistake": "Takes the smaller tens digit from the bigger one."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 90 − 40?", "look_for": {"right": "1: 50 · 2: 13 · 3: 30 dh · 4: 6", "mistake": "Writes 5 for 90 − 40: forgets it is 5 tens."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "How many faces does a cube have?", "look_for": {"right": "1: 50 · 2: 13 · 3: 30 dh · 4: 6", "mistake": "Says 4 or 5 faces: counts only the faces it sees."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 90 − 40?", "look_for": {"right": "1: 50 · 2: 60 · 3: 30 dh · 4: 6", "mistake": "Writes 5 for 90 − 40: forgets it is 5 tens."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "How many faces does a cube have?", "look_for": {"right": "1: 50 · 2: 60 · 3: 30 dh · 4: 6", "mistake": "Says 4 or 5 faces: counts only the faces it sees."}},
   {"n": 4, "say": "Today we subtract 3-digit numbers and exchange 1 hundred for 10 tens.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to subtract in columns.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is 13 tens − 5 tens?", "look_for": {"right": "5: 8 tens · 6: 130 · 7: 126", "mistake": "Writes 13 for 6: forgets 3 tens is 30, so 130."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "What is 451 − 325?", "look_for": {"right": "5: 8 tens · 6: 130 · 7: 126", "mistake": "Writes 134: does 5 − 1 in the ones."}},

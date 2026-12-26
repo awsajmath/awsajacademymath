@@ -112,55 +112,55 @@
   {
    "n": 13,
    "say": "Now try this one on your own.",
-   "ask": "How many hundredths in all?",
+   "ask": "12 = ?",
    "look_for": {
     "right": "16.47",
-    "mistake": "Lines up the last digits, not the decimal points."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "What do you take away in each place?",
+   "ask": "31 = ?",
    "look_for": {
     "right": "14.31",
-    "mistake": "Takes away the wholes only: writes 14.62."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "Do the hundredths make a new tenth?",
+   "ask": "35 = ?",
    "look_for": {
     "right": "8.83",
-    "mistake": "Writes 8.73: forgets the new tenth."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "How many hundredths does 4.5 have?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "a) 6.85",
-    "mistake": "Adds 2.35 and 0.45: writes 2.80."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "Where do the decimal points go?",
+   "ask": "What is the answer?",
    "look_for": {
     "right": "22.36",
-    "mistake": "Lines up the last digits without a check: writes 12.82."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What is 5.3 with 2 decimal places?",
+   "ask": "” Is Nouf correct?",
    "look_for": {
     "right": "No. Nouf lined up the last digits, not the decimal points. 11.84 − 5.30 = 6.54.",
-    "mistake": "Says Yes: does not line up the points."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

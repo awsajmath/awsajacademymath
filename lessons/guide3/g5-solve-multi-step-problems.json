@@ -106,7 +106,7 @@
    "ask": "How many are left?",
    "look_for": {
     "right": "5 × 8 = 40",
-    "mistake": "Stops at 40: does not take away 26."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "How many seats are empty?",
    "look_for": {
     "right": "9 × 12 = 108",
-    "mistake": "Stops at 108: does not take away 85."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "How many does each person get?",
    "look_for": {
     "right": "3 × 123 = 369",
-    "mistake": "Shares between 8, not 9 people."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "How many more stickers does B hold?",
    "look_for": {
     "right": "5 × 12 × 6 = 360",
-    "mistake": "Finds only 1 book."
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

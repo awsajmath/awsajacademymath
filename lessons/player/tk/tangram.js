@@ -427,7 +427,7 @@
     if (R.kind === 'count') {
       st.push({ say: 'Make the triangle with 2 tangram pieces. Where does each one go?', D: cp(V) });
       st.push({ say: `The ${Gg('green')} one slides in. The ${Oo('orange')} one turns, then slides in.`, D: cp(V, { pos: both, mv: { g: ['slide'], o: ['turn', 'slide'] }, seq: { g: 0, o: 1 }, ticks: ['g', 'o'], arrows: [{ k: 'slide', from: cOf(sc, 'g', 'start'), to: cOf(sc, 'g'), bend: -30, seq: 0 }, { k: 'slide', from: cOf(sc, 'o', 'start'), to: cOf(sc, 'o'), bend: 30, seq: 1 }], chips: [{ id: 'g', dx: -78, dy: 34, mv: 'slide', seq: 0 }, { id: 'o', dx: 84, dy: 34, mv: 'turn', seq: 1 }] }) });
-      st.push({ say: `Touch each color. Count: 1, 2. ${Aa('2 pieces')}.` + TK.EQ.end('Every piece has its own color, so we count colors.', 'Each color is 1 piece. 1, 2.'),
+      st.push({ say: `Touch each color. Count: 1, 2. ${Aa('2 pieces')}.` + TK.EQ.end('Each color is 1 piece.', 'Each color is 1 piece. 1, 2.'),
         D: cp(V, { pos: both, ticks: [], nums: [{ id: 'g', n: 1, dx: -6, dy: 8, r: 22 }, { id: 'o', n: 2, dx: 6, dy: 8, r: 22 }], hand: { id: 'o', dx: 30, dy: 30 }, ro: '2 pieces' }) });
       return { kind: 'count', steps: st, eq: on => `How many pieces?${TK.EQ.a('2', on)}`, tr: { mode: 'build', pick: { k: 'n', label: 'Pieces', ans: '2', choices: ['1', '2', '3'] }, ask: 'How many pieces?' } };
     }
@@ -451,7 +451,7 @@
     const sc = 'sq2', V = { sc }, st = [], both = { r: slotPose(sc, 'r'), u: slotPose(sc, 'u') };
     st.push({ say: 'Look at the square. The dashed line shows where 2 pieces join.', D: cp(V) });
     st.push({ say: `The ${Oo('red')} piece slides in. The ${Gg('blue')} piece slides in.`, D: cp(V, { pos: both, mv: { r: ['slide'], u: ['slide'] }, seq: { r: 0, u: 1 }, ticks: ['r', 'u'], chips: [{ id: 'r', dx: -40, dy: -50, mv: 'slide', seq: 0 }, { id: 'u', dx: 40, dy: 50, mv: 'slide', seq: 1 }] }) });
-    st.push({ say: `Touch each color. Count: 1, 2. ${Aa('2 pieces')}.` + TK.EQ.end('Every piece has its own color, so we count colors.', 'Each color is 1 piece. 1, 2.'),
+    st.push({ say: `Touch each color. Count: 1, 2. ${Aa('2 pieces')}.` + TK.EQ.end('Each color is 1 piece.', 'Each color is 1 piece. 1, 2.'),
       D: cp(V, { pos: both, nums: [{ id: 'r', n: 1, dx: -8, dy: -8, r: 24 }, { id: 'u', n: 2, dx: 8, dy: 8, r: 24 }], hand: { id: 'u', dx: 34, dy: 34 }, ro: '2 pieces' }) });
     return { kind: 'count', steps: st, eq: on => `How many pieces?${TK.EQ.a('2', on)}`, tr: { mode: 'build', pick: { k: 'n', label: 'Pieces', ans: '2', choices: ['1', '2', '3'] }, ask: 'How many pieces?' } };
   }
