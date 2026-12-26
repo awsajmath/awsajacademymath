@@ -170,6 +170,7 @@
   "answer": "9 straws and 6 clay balls."
  },
  "warm-1": {
+  "asks": {"n": 3, "2": "How many circles are in the Dog row?"},
   "goal": "We find: the number in the Dog row.",
   "steps": [
    "1 circle is 1 child.",
@@ -198,6 +199,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "What shape are the faces?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "The shape has 6 flat faces.",
@@ -221,6 +223,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "What do we call a shape with 6 rectangle faces?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "The shape has 6 flat faces.",
@@ -390,6 +393,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Does a cube have a curved surface?"},
   "goal": "We decide: can we make a cone from cubes?",
   "steps": [
    "The cone has 1 point and a round bottom.",
@@ -426,6 +430,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Is 10 enough straws? Is 6 enough balls?"},
   "goal": "We decide: can Ali make a square-based pyramid?",
   "steps": [
    "Edges: 4 at the bottom and 4 going up. It needs 8 straws.",
@@ -458,6 +463,7 @@
   "fill": ["8", "5"]
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "How many straws and balls do we need?"},
   "goal": "We find: the kit for a cube.",
   "steps": [
    "Edges: 4 at the bottom, 4 at the top, 4 that stand up.",
@@ -523,6 +529,7 @@
   "fill": ["24", "12", "12"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Do the edges change when the box turns?"},
   "goal": "We decide: is it a new shape?",
   "steps": [
    "Amna turns the box. Nothing is cut and nothing is added.",
@@ -553,6 +560,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "What is 4 + 4 + 4?"},
   "goal": "We decide: does a rectangular prism need 12 straws?",
   "steps": [
    "Think of a frame for a rectangular prism. Each straw is an edge.",

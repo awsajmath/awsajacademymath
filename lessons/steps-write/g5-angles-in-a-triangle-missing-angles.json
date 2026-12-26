@@ -128,6 +128,7 @@
   "answer": "x = 60°."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "What do we know about vertical angles?"},
   "goal": "We find: a, the angle opposite 71°.",
   "steps": [
    "The 2 lines cross. a faces 71°.",
@@ -412,6 +413,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Which angle is on a straight line with b?"},
   "goal": "We decide: is Amal's reason right?",
   "steps": [
    "In the triangle we know only 60°. b and c are both unknown.",
@@ -473,6 +475,7 @@
   "fill": ["60°"]
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "a faces 75° across the crossing. Which reason fits?"},
   "goal": "We decide: which reason goes with a = 75°?",
   "steps": [
    "Straight line: a is not next to 75°. This does not fit.",
@@ -566,6 +569,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 3, "1": "Are vertical angles equal or different?"},
   "goal": "We find: a.",
   "steps": [
    "2 straight lines cross. a faces 75°.",

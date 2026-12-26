@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 5, "2": "Count each side once. How many sides are there?"},
   "goal": "We find: how many sides the shape has.",
   "steps": [
    "Put a finger on one side. Mark it as the start.",
@@ -33,6 +34,7 @@
   "answer": "9 + 6 = 15."
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "Count on in 10s from 10. Which numbers come next?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "The marks go up in 10s.",
@@ -129,6 +131,7 @@
   "answer": "There are 50 cubes. 5 × 10 = 50."
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "Count in 10s, 7 times. Where do we land?"},
   "goal": "We find: the whole of the bar. 7 × 10 = ?",
   "steps": [
    "Count the parts: 7. Each part is 10.",
@@ -187,6 +190,7 @@
   "answer": "2 × 10 = 20."
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "How much do 5 tens make?"},
   "goal": "We find: the whole of the bar. 5 × 10 = ?",
   "steps": [
    "Count the parts: 5. Each part is 10.",
@@ -202,6 +206,7 @@
   "answer": "The whole is 50. 5 × 10 = 50."
  },
  "youdo-4": {
+  "asks": {"n": 3, "0": "Count in 10s, 9 times. Where do we land?"},
   "goal": "We find: 9 × 10 = ? We circle it.",
   "steps": [
    "Count in 10s, 9 times: 10, 20, 30, 40, 50, 60, 70, 80, 90.",
@@ -292,6 +297,7 @@
   "answer": "8 × 10 = 80."
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "What is in each group of 0?"},
   "goal": "We decide: is 10 × 0 = 10?",
   "steps": [
    "10 × 0 is 10 groups of 0.",

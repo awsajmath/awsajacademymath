@@ -49,6 +49,7 @@
   "answer": "6 faces, 12 edges, 8 vertices."
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "Does the sphere have any edges?"},
   "goal": "We find: how many edges and vertices the sphere has.",
   "steps": [
    "The sphere has one curved surface and no flat faces.",
@@ -67,6 +68,7 @@
   "keep": [0, {"k": "own", "marks": [["t", 69.0, 146.7, "edges: 0", "b", 30]], "crop": [0.0, 0.0, 138.0, 155.4]}, 2, [{"k": "own", "marks": [], "crop": [0.0, 0.0, 138.0, 138.0], "h": 200}, {"k": "eq", "rows": ["edges: 0", "vertices: 0"]}]]
  },
  "pre-2": {
+  "asks": {"n": 4, "3": "Which shape has 4 equal sides and 4 right angles?"},
   "goal": "We find: what shape each face of a cube is.",
   "steps": [
    "Look at one face of the cube.",
@@ -189,6 +191,7 @@
   "makePics": [{"k": "gk", "p": [["sol", "cube", "cube"]]}, {"k": "gk", "p": [["grid", 4, 3, {"p": [[[[1, 0], [2, 0], [2, 1], [4, 1], [4, 2], [2, 2], [2, 3], [1, 3], [1, 2], [0, 2], [0, 1], [1, 1]], "b"]], "d": [[1.5, 1.5, "g"], [1.5, 0.5, "g"], [2.5, 1.5, "g"]]}], ["t", "the cube, opened out flat", "k", 22]]}, {"k": "gk", "p": [["grid", 4, 3, {"p": [[[[1, 0], [2, 0], [2, 1], [4, 1], [4, 2], [2, 2], [2, 3], [1, 3], [1, 2], [0, 2], [0, 1], [1, 1]], "b"]], "d": [[1.5, 1.5, "g"], [1.5, 0.5, "g"], [2.5, 1.5, "g"], [1.5, 2.5, "g"], [0.5, 1.5, "g"]]}], ["t", "a green dot is a sticker", "k", 22]]}]
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Is 130° more or less than a right angle?"},
   "goal": "We decide: is 130° acute or obtuse?",
   "steps": [
    "A right angle is 90°.",
@@ -227,6 +230,7 @@
   "fill": ["5"]
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "Which parts are smaller: thirds or fifths?"},
   "goal": "We find: which is bigger, 1/3 or 1/5.",
   "steps": [
    "1/3 is 1 of 3 equal parts.",
@@ -250,6 +254,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Which shape has 2 circle faces and 1 curved surface?"},
   "goal": "We find: the shape with 2 circle faces and 1 curved surface.",
   "steps": [
    "a) A cone has 1 circle face. No.",
@@ -281,6 +286,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "Which 3D shape has no vertex?"},
   "goal": "We decide: do all 3D shapes have at least 1 vertex?",
   "steps": [
    "A cube has 8 vertices.",
@@ -328,6 +334,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["I could be a triangular prism."]}]], "write": [{"k": "eq", "rows": ["I could be a triangular prism."]}, {"k": "eq", "rows": ["I could be a triangular prism."]}, {"k": "eq", "rows": ["I could be a triangular prism."]}, {"k": "eq", "rows": ["I could be a triangular prism.", "I could be a square-based pyramid.", "I could be a triangular pyramid."]}]}
  },
  "ido-2": {
+  "asks": {"n": 5, "3": "What kind of surface does D have?"},
   "goal": "We find: the name of each shape.",
   "steps": [
    "A has 1 circle face and a point.",
@@ -362,6 +369,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "What shape are the faces? Are they all the same size?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "The shape has 6 flat faces.",
@@ -426,6 +434,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 5, "4": "Which shapes have an even number of vertices?"},
   "goal": "We find: the shapes with an even number of vertices.",
   "steps": [
    "A has 8 vertices. 8 is even.",
@@ -458,6 +467,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "Which shape has 6 equal square faces?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "Every face is a square.",

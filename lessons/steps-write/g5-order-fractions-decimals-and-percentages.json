@@ -124,6 +124,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 4, "1": "How many hundredths is 0.5?"},
   "goal": "We decide: how 0.45 and 0.5 compare.",
   "steps": [
    "0.45 is 45 hundredths.",
@@ -206,6 +207,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "70 hundredths is what percent?"},
   "goal": "We decide: how 0.7 and 65% compare.",
   "steps": [
    "0.7 is 7 tenths. 7 tenths = 70 hundredths.",
@@ -304,6 +306,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "What percent is 0.09? Is it more than 10%?"},
   "goal": "We decide: is each sentence true or false?",
   "steps": [
    "0.4 = 40%. 40% is greater than 14%. True.",
@@ -604,6 +607,7 @@
   "keep": [{"k": "cards", "items": ["21%", "0.9", "7/10", "13/100"]}, {"k": "cards", "items": [["21%", "21/100"], ["0.9", "90/100"], ["7/10", "70/100"], ["13/100", "13/100"]]}, {"k": "cards", "items": [["13/100", "13"], ["21%", "21"], ["7/10", "70"], ["0.9", "90"]]}, [{"k": "cards", "items": ["13/100", "21%", "7/10", "0.9"]}, {"k": "gk", "p": [["eq", "{b:13/100, 21%, 7/10, 0.9}", 32]]}]]
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Which decimal is a little more than 60%?"},
   "goal": "We find: our own problem that works.",
   "steps": [
    "Pick a fraction more than 1 half: 3 fifths = 60%.",

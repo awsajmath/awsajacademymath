@@ -28,6 +28,7 @@
   "answer": "6 × 4 cm = 24 cm."
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "Which moves do the other vertices make?"},
   "goal": "We find: the shape after it moves 5 squares right and 3 squares down.",
   "steps": [
    "Put a dot on each vertex of the shape.",
@@ -46,6 +47,7 @@
   "keep": [{"k": "gk", "p": [["grid", 9, 7, {"p": [[[[1, 1], [2, 1], [2, 2], [3, 2], [3, 3], [1, 3]], "b"]], "d": [[1, 1, "r"], [2, 1, "r"], [2, 2, "r"], [3, 2, "r"], [3, 3, "r"], [1, 3, "r"]]}]]}, {"k": "gk", "p": [["grid", 9, 7, {"p": [[[[1, 1], [2, 1], [2, 2], [3, 2], [3, 3], [1, 3]], "b"]], "d": [[1, 1, "r"], [6, 4, "g"]], "a": [[1, 1, 6, 1], [6, 1, 6, 4]]}]]}, {"k": "gk", "p": [["grid", 9, 7, {"p": [[[[1, 1], [2, 1], [2, 2], [3, 2], [3, 3], [1, 3]], "b"]], "d": [[1, 1, "r"], [2, 1, "r"], [2, 2, "r"], [3, 2, "r"], [3, 3, "r"], [1, 3, "r"], [6, 4, "g"], [7, 4, "g"], [7, 5, "g"], [8, 5, "g"], [8, 6, "g"], [6, 6, "g"]], "a": [[3, 3, 8, 3], [8, 3, 8, 6]]}]]}, {"k": "gk", "p": [["grid", 9, 7, {"p": [[[[1, 1], [2, 1], [2, 2], [3, 2], [3, 3], [1, 3]], "b"], [[[6, 4], [7, 4], [7, 5], [8, 5], [8, 6], [6, 6]], "g"]], "d": [[6, 4, "g"], [7, 4, "g"], [7, 5, "g"], [8, 5, "g"], [8, 6, "g"], [6, 6, "g"]]}]]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "How many squares left or right does this vertex move?"},
   "goal": "We find: how A moves to B.",
   "steps": [
    "Pick the top left vertex of shape A. Find the same vertex of shape B.",
@@ -63,6 +65,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "How far do the other vertices move?"},
   "goal": "We find: the square after it moves 3 squares right.",
   "steps": [
    "Put a dot on each vertex of the square.",
@@ -82,6 +85,7 @@
   "makePics": [{"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 134, 54, "r"], ["dot", 134, 134, "r"], ["dot", 54, 134, "r"]], "crop": [0, 0, 348.0, 188.0]}, {"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 134, 54, "r"], ["dot", 134, 134, "r"], ["dot", 54, 134, "r"], ["arrow", 54, 54, 174, 54, "o"], ["arrow", 134, 54, 254, 54, "o"], ["arrow", 134, 134, 254, 134, "o"], ["arrow", 54, 134, 174, 134, "o"], ["dot", 174, 54, "b"], ["dot", 254, 54, "b"], ["dot", 254, 134, "b"], ["dot", 174, 134, "b"]], "crop": [0, 0, 348.0, 188.0]}]
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "How many squares right does this vertex move?"},
   "goal": "We find: how A moves to B.",
   "steps": [
    "Pick the top left vertex of shape A. Find the same vertex of shape B.",
@@ -99,6 +103,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "How many jumps is it from A to B?"},
   "goal": "We find: how many squares it is from A to B.",
   "steps": [
    "Start at A. Count the squares until you reach B.",
@@ -116,6 +121,7 @@
   "keep": [{"k": "own", "marks": [["ring", 36, 76, 36, 36], ["path", "M54.0,94.0 Q74.0,126.0 94.0,94.0 M86.8,97.6 L94.0,94.0 L93.9,102.0", "o"], ["t", 74.0, 124.0, "1", "r", 24]], "crop": [0, 0, 348.0, 188.0]}, {"k": "own", "marks": [["path", "M54.0,94.0 Q74.0,126.0 94.0,94.0 M86.8,97.6 L94.0,94.0 L93.9,102.0", "o"], ["t", 74.0, 124.0, "1", "r", 24], ["path", "M94.0,94.0 Q114.0,126.0 134.0,94.0 M126.8,97.6 L134.0,94.0 L133.9,102.0", "o"], ["t", 114.0, 124.0, "2", "r", 24], ["path", "M134.0,94.0 Q154.0,126.0 174.0,94.0 M166.8,97.6 L174.0,94.0 L173.9,102.0", "o"], ["t", 154.0, 124.0, "3", "r", 24], ["path", "M174.0,94.0 Q194.0,126.0 214.0,94.0 M206.8,97.6 L214.0,94.0 L213.9,102.0", "o"], ["t", 194.0, 124.0, "4", "r", 24], ["path", "M214.0,94.0 Q234.0,126.0 254.0,94.0 M246.8,97.6 L254.0,94.0 L253.9,102.0", "o"], ["t", 234.0, 124.0, "?", "r", 24]], "crop": [0, 0, 348.0, 188.0]}, {"k": "own", "marks": [["path", "M54.0,94.0 Q74.0,126.0 94.0,94.0 M86.8,97.6 L94.0,94.0 L93.9,102.0", "o"], ["t", 74.0, 124.0, "1", "r", 24], ["path", "M94.0,94.0 Q114.0,126.0 134.0,94.0 M126.8,97.6 L134.0,94.0 L133.9,102.0", "o"], ["t", 114.0, 124.0, "2", "r", 24], ["path", "M134.0,94.0 Q154.0,126.0 174.0,94.0 M166.8,97.6 L174.0,94.0 L173.9,102.0", "o"], ["t", 154.0, 124.0, "3", "r", 24], ["path", "M174.0,94.0 Q194.0,126.0 214.0,94.0 M206.8,97.6 L214.0,94.0 L213.9,102.0", "o"], ["t", 194.0, 124.0, "4", "r", 24], ["path", "M214.0,94.0 Q234.0,126.0 254.0,94.0 M246.8,97.6 L254.0,94.0 L253.9,102.0", "o"], ["t", 234.0, 124.0, "5", "r", 24], ["t", 174.0, 201.4, "5 squares", "b", 30]], "crop": [0, 0, 348.0, 214.8]}]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Do we count the dots or the jumps?"},
   "goal": "We find: where A is after it moves 3 squares down.",
   "steps": [
    "Start at A. Count 3 squares down, along the dashed line.",
@@ -131,6 +137,7 @@
   "keep": [{"k": "own", "marks": [["ring", 96, 46, 36, 36]], "crop": [0, 0, 228.0, 278.0]}, {"k": "own", "marks": [["path", "M114.0,64.0 Q154.0,89.0 114.0,114.0 M122.0,113.9 L114.0,114.0 L117.6,106.8", "o"], ["t", 150.0, 89.0, "1", "r", 24], ["path", "M114.0,114.0 Q154.0,139.0 114.0,164.0 M122.0,163.9 L114.0,164.0 L117.6,156.8", "o"], ["t", 150.0, 139.0, "2", "r", 24], ["path", "M114.0,164.0 Q154.0,189.0 114.0,214.0 M122.0,213.9 L114.0,214.0 L117.6,206.8", "o"], ["t", 150.0, 189.0, "3", "r", 24]], "crop": [0, 0, 228.0, 278.0]}, {"k": "own", "marks": [["path", "M114.0,64.0 Q154.0,89.0 114.0,114.0 M122.0,113.9 L114.0,114.0 L117.6,106.8", "o"], ["t", 150.0, 89.0, "1", "r", 24], ["path", "M114.0,114.0 Q154.0,139.0 114.0,164.0 M122.0,163.9 L114.0,164.0 L117.6,156.8", "o"], ["t", 150.0, 139.0, "2", "r", 24], ["path", "M114.0,164.0 Q154.0,189.0 114.0,214.0 M122.0,213.9 L114.0,214.0 L117.6,206.8", "o"], ["t", 150.0, 189.0, "3", "r", 24], ["dot", 114, 214, "r"]], "crop": [0, 0, 228.0, 278.0]}]
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "Does the triangle change size or turn?"},
   "goal": "We find: the triangle after it moves 5 squares left.",
   "steps": [
    "Put a dot on each vertex of the triangle.",
@@ -149,6 +156,7 @@
   "makePics": [{"k": "own", "marks": [["dot", 254, 54, "r"], ["dot", 334, 134, "r"], ["dot", 254, 134, "r"]], "crop": [0, 0, 388.0, 188.0]}, {"k": "own", "marks": [["dot", 254, 54, "r"], ["dot", 334, 134, "r"], ["dot", 254, 134, "r"], ["arrow", 254, 54, 54, 54, "o"], ["arrow", 334, 134, 134, 134, "o"], ["arrow", 254, 134, 54, 134, "o"], ["dot", 54, 54, "b"], ["dot", 134, 134, "b"], ["dot", 54, 134, "b"]], "crop": [0, 0, 388.0, 188.0]}]
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Do the other vertices move the same way?"},
   "goal": "We find: the rectangle after it moves 2 squares right and 3 squares down.",
   "steps": [
    "Put a dot on each vertex of the rectangle.",
@@ -168,6 +176,7 @@
   "makePics": [{"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 174, 54, "r"], ["dot", 174, 134, "r"], ["dot", 54, 134, "r"]], "crop": [0, 0, 348.0, 308.0]}, {"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 174, 54, "r"], ["dot", 174, 134, "r"], ["dot", 54, 134, "r"], ["line", 54, 54, 134, 54, "o"], ["arrow", 134, 54, 134, 174, "o"], ["line", 174, 54, 254, 54, "o"], ["arrow", 254, 54, 254, 174, "o"], ["line", 174, 134, 254, 134, "o"], ["arrow", 254, 134, 254, 254, "o"], ["line", 54, 134, 134, 134, "o"], ["arrow", 134, 134, 134, 254, "o"], ["dot", 134, 174, "b"], ["dot", 254, 174, "b"], ["dot", 254, 254, "b"], ["dot", 134, 254, "b"]], "crop": [0, 0, 348.0, 308.0]}]
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Does A move left or right? How many squares?"},
   "goal": "We find: how A moves to B.",
   "steps": [
    "Pick the top left vertex of shape A. Find the same vertex of shape B.",
@@ -185,6 +194,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "From there, do we go up or down?"},
   "goal": "We find: where the point is after 3 squares right and 1 square down.",
   "steps": [
    "Start at A. Count 3 squares right, along the dashed line.",
@@ -199,6 +209,7 @@
   "answer": "The point 3 squares right and 1 square down from A."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Where do we start to count for the next vertex?"},
   "goal": "We find: the square after it moves 4 squares left.",
   "steps": [
    "Put a dot on each vertex of the square.",
@@ -217,6 +228,7 @@
   "makePics": [{"k": "own", "marks": [["dot", 254, 54, "r"], ["dot", 334, 54, "r"], ["dot", 334, 134, "r"], ["dot", 254, 134, "r"]], "crop": [0, 0, 388.0, 188.0]}, {"k": "own", "marks": [["dot", 254, 54, "r"], ["dot", 334, 54, "r"], ["dot", 334, 134, "r"], ["dot", 254, 134, "r"], ["arrow", 254, 54, 94, 54, "o"], ["arrow", 334, 54, 174, 54, "o"], ["arrow", 334, 134, 174, 134, "o"], ["arrow", 254, 134, 94, 134, "o"], ["dot", 94, 54, "b"], ["dot", 174, 54, "b"], ["dot", 174, 134, "b"], ["dot", 94, 134, "b"]], "crop": [0, 0, 388.0, 188.0]}]
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "How many squares right is the same vertex of B?"},
   "goal": "We find: how many squares A moves right to B.",
   "steps": [
    "Pick the top left vertex of shape A. Find the same vertex of shape B.",
@@ -232,6 +244,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "What stays the same when we translate the triangle?"},
   "goal": "We find: the triangle after it moves 3 squares right and 2 squares up.",
   "steps": [
    "Put a dot on each vertex of the triangle.",
@@ -251,6 +264,7 @@
   "makePics": [{"k": "own", "marks": [["dot", 54, 134, "r"], ["dot", 134, 214, "r"], ["dot", 54, 214, "r"]], "crop": [0, 0, 308.0, 268.0]}, {"k": "own", "marks": [["dot", 54, 134, "r"], ["dot", 134, 214, "r"], ["dot", 54, 214, "r"], ["line", 54, 134, 174, 134, "o"], ["arrow", 174, 134, 174, 54, "o"], ["line", 134, 214, 254, 214, "o"], ["arrow", 254, 214, 254, 134, "o"], ["line", 54, 214, 174, 214, "o"], ["arrow", 174, 214, 174, 134, "o"], ["dot", 174, 54, "b"], ["dot", 254, 134, "b"], ["dot", 174, 134, "b"]], "crop": [0, 0, 308.0, 268.0]}]
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Is B higher or lower than A? How many squares?"},
   "goal": "We find: how A moves to B.",
   "steps": [
    "Pick the top left vertex of shape A. Find the same vertex of shape B.",
@@ -287,6 +301,7 @@
   "answer": "456 + 378 = 834."
  },
  "ido-0": {
+  "asks": {"n": 3, "1": "We went 4 right. Where do we go from there?"},
   "goal": "We find: where the point lands after the move.",
   "steps": [
    "Start at A. Count 4 squares right, along the dashed line.",
@@ -325,6 +340,7 @@
   "fill": ["35", "100"]
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Is the arrow head on the left or the right?"},
   "goal": "We find: the way the arrow points.",
   "steps": [
    "Find the arrow head.",
@@ -348,6 +364,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "How many squares did the right vertices move?"},
   "goal": "We decide: did Dana translate A 3 squares right?",
   "steps": [
    "The left vertices moved 3 squares right.",
@@ -379,6 +396,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "In C, is the 1 square still on top?"},
   "goal": "We find: all the shapes that are translations of A.",
   "steps": [
    "B: the 1 square is on top at the left. The same as A. Yes.",
@@ -411,6 +429,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "We need 3 right. How do we fix 5 right?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Pick move 1: 5 right and 3 down.",
@@ -429,6 +448,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?. Then ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?. Then ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["?. Then ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["?. Then ?."]}], [{"k": "own", "marks": [["line", 113.75, 44.25, 155.0, 44.25, "r"], ["arrow", 155.0, 44.25, 155.0, 74.5, "r"], ["line", 155.0, 85.5, 237.5, 85.5, "b"], ["arrow", 237.5, 85.5, 237.5, 115.75, "b"], ["dot", 113.75, 44.25, "k"], ["t", 91.75, 28.25, "A", "k", 28], ["dot", 155.0, 85.5, "k"], ["dot", 237.5, 126.75, "k"], ["line", 320.0, 126.75, 526.25, 126.75, "r"], ["arrow", 526.25, 126.75, 526.25, 239.5, "r"], ["line", 526.25, 250.5, 443.75, 250.5, "b"], ["arrow", 443.75, 250.5, 443.75, 220.25, "b"], ["dot", 320.0, 126.75, "k"], ["t", 298.0, 110.75, "A", "k", 28], ["dot", 526.25, 250.5, "k"], ["dot", 443.75, 209.25, "k"]]}, {"k": "eq", "rows": ["1 right, 1 down. Then 2 right, 1 down.", "5 right, 3 down. Then 2 left, 1 up."]}]]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "What are the opposites of right and down?"},
   "goal": "We find: the translation from B back to A.",
   "steps": [
    "From A to B is 3 right and 2 down.",
@@ -461,6 +481,7 @@
   "fill": ["3", "2"]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Does A move up or down? How many squares?"},
   "goal": "We find: how A moves to B.",
   "steps": [
    "Pick the top left vertex of shape A. Find the same vertex of shape B.",
@@ -478,6 +499,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Is B still the same size as A?"},
   "goal": "We decide: did Noor translate A 5 squares right?",
   "steps": [
    "The left vertices moved 5 squares right.",
@@ -495,6 +517,7 @@
   "pic": {"fp": "oweymt", "make": [["Trace shape A on paper. Cut it out.", {"k": "own", "marks": [["path", "M54,54 h80 v120 h-80 Z", "r"]]}], ["Slide the paper 5 squares right. Do not turn it.", {"k": "own", "marks": [["path", "M254,54 h80 v120 h-80 Z", "r"], ["arrow", 54, 34, 252, 34, "r"], ["t", 154, 14, "5 squares", "r", 22]], "crop": [0, -12, 468, 320]}], ["Does your paper cover all of B? Look at the right side.", {"k": "own", "marks": [["path", "M254,54 h80 v120 h-80 Z", "r"], ["t", 354, 114, "?", "r", 30]]}]], "see": [["Look at A and B. Noor says A moved 5 squares right.", {"k": "own", "marks": []}], ["Start at the top left vertex of A. Count the squares to the same vertex of B.", {"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 254, 54, "r"], ["arrow", 54, 34, 252, 34, "r"], ["t", 154, 18, "?", "r", 26]], "crop": [0, -12, 468, 320]}], ["It moved 5 squares. Now count for the top right vertex.", {"k": "own", "marks": [["dot", 134, 54, "r"], ["dot", 374, 54, "r"], ["arrow", 134, 34, 372, 34, "r"], ["t", 254, 18, "?", "r", 26], ["dot", 54, 54, "r"], ["dot", 254, 54, "r"], ["arrow", 54, 194, 252, 194, "r"], ["t", 154, 220, "5", "r", 26]], "crop": [0, -12, 468, 320]}], ["It moved 6 squares. Did the 2 vertices move the same number of squares?", {"k": "own", "marks": [["dot", 134, 54, "r"], ["dot", 374, 54, "r"], ["arrow", 134, 34, 372, 34, "r"], ["t", 254, 14, "6", "r", 26], ["dot", 54, 54, "r"], ["dot", 254, 54, "r"], ["arrow", 54, 194, 252, 194, "r"], ["t", 154, 220, "5", "r", 26]], "crop": [0, -12, 468, 320]}], ["So circle Yes or No. Write how many squares every vertex must move for Noor to be right.", [{"k": "own", "marks": [["dot", 134, 54, "r"], ["dot", 374, 54, "r"], ["arrow", 134, 34, 372, 34, "r"], ["t", 254, 14, "6", "r", 26], ["dot", 54, 54, "r"], ["dot", 254, 54, "r"], ["arrow", 54, 194, 252, 194, "r"], ["t", 154, 220, "5", "r", 26]], "crop": [0, -12, 468, 320], "h": 280}, {"k": "cards", "items": ["Yes", "No"]}]]]}
  },
  "youdo-10": {
+  "asks": {"n": 4, "3": "Do some vertices move more than others?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a triangle near the top left.",

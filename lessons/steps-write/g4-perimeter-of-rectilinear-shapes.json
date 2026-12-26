@@ -274,6 +274,7 @@
   "answer": "b) 6 + 3 + 4 + 3 + 2 + 6 = 24 cm."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 2. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 6,250 rounded to the nearest 1,000.",
   "steps": [
    "Circle the thousands digit: 6.",
@@ -292,6 +293,7 @@
   "answer": "6,250 rounds to 6,000."
  },
  "warm-3": {
+  "asks": {"n": 5, "4": "Which is more: 3 parts or 5 parts?"},
   "goal": "We decide: which is greater, 3/8 or 5/8.",
   "steps": [
    "Draw 2 bars the same length, each in 8 equal parts.",
@@ -332,6 +334,7 @@
   "fill": ["28"]
  },
  "warm-2": {
+  "asks": {"n": 4, "1": "Does A open more or less than a right angle?"},
   "goal": "We find: which angle is obtuse.",
   "steps": [
    "An obtuse angle opens more than a right angle.",

@@ -63,6 +63,7 @@
   "answer": "24 ÷ 3 = 8. p = 8. q = 16."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4.68 rounded to 1 decimal place.",
   "steps": [
    "Circle the tenths digit: 6.",
@@ -100,6 +101,7 @@
   "answer": "6,432 − 2,519 = 3,913."
  },
  "exit-0": {
+  "asks": {"n": 6, "2": "How can we make the 2 bars equal?"},
   "goal": "We find: a and b, when a + b = 13 and a is 5 more than b.",
   "steps": [
    "Draw 2 bars. b is the short bar. a is as long as b, and 5 more.",
@@ -420,6 +422,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["pen QR ?, ruler QR 5"]}]], "write": [{"k": "eq", "rows": ["pen QR ?, ruler QR 5"]}, {"k": "eq", "rows": ["pen QR 2, ruler QR 5"]}, {"k": "eq", "rows": ["pen QR 2, ruler QR 5"]}, {"k": "eq", "rows": ["pen QR 2, ruler QR 5", "pen QR 4, ruler QR 4", "pen QR 8, ruler QR 2"]}]}
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "The first parts are the same. Which bar has more after that?"},
   "goal": "We decide: which bar is longer, a or b?",
   "steps": [
    "The first part of a is as long as b.",

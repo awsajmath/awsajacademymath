@@ -385,6 +385,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Which shapes make a circle print?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "The cubes make square prints.",
@@ -402,6 +403,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["ring", 16.9, 81.7, 103, 110.1], ["ring", 561.9, 117.2, 67.5, 74.6]]}, {"k": "own", "marks": [["ring", 247.7, 78.1, 156.2, 113.6]]}, {"k": "own", "marks": [["ring", 143, 2, 90, 204], ["ring", 405, 106, 146, 100]]}, {"k": "own", "marks": [["ring", 150, 9, 76, 190, "r"], ["ring", 412, 113, 132, 86, "r"]]}]}
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "What shape is a cylinder's flat face?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick the cube. Its face is a square. Draw a square.",

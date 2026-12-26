@@ -15,6 +15,7 @@
   "answer": "Half of 16 = 8."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Which is greater: 100 or 45?"},
   "goal": "We decide: which is longer: 45 cm or 1 m?",
   "steps": [
    "1 m = 100 cm.",
@@ -29,6 +30,7 @@
   "answer": "1 m is longer than 45 cm."
  },
  "pre-1": {
+  "asks": {"n": 4, "1": "Is 90 the tens part or the ones part of 93?"},
   "goal": "We find: 93 = 90 + ?",
   "steps": [
    "The whole is 93. One part is 90.",
@@ -45,6 +47,7 @@
   "answer": "93 = 90 + 3."
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "What are 2 hundreds, 5 tens and 9 ones worth?"},
   "goal": "We find: the parts of 259.",
   "steps": [
    "Write 259 in a place value chart.",
@@ -77,6 +80,7 @@
   "answer": "182 = 100 + 80 + 2."
  },
  "ido-2": {
+  "asks": {"n": 5, "2": "The tens digit is 0. Is there a tens part?"},
   "goal": "We find: the parts of 609.",
   "steps": [
    "Write 609 in a place value chart.",
@@ -95,6 +99,7 @@
   "answer": "609 = 600 + 9."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "How do we write the value of each digit?"},
   "goal": "We find: the parts of 538.",
   "steps": [
    "Write 538 in a place value chart.",
@@ -111,6 +116,7 @@
   "answer": "538 = 500 + 30 + 8."
  },
  "wedo-1": {
+  "asks": {"n": 5, "2": "How many hundreds, tens and ones are in 425?"},
   "goal": "We find: the parts of 425.",
   "steps": [
    "Put the counters in order: hundreds, tens, ones.",
@@ -144,6 +150,7 @@
   "answer": "The missing parts are 30 and 5. 735 = 700 + 30 + 5."
  },
  "wedo-3": {
+  "asks": {"n": 5, "1": "How many counters are in each column?"},
   "goal": "We find: the number shown.",
   "steps": [
    "The counters are gray: the column tells their value. Write each count in its box.",
@@ -162,6 +169,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "wedo-4": {
+  "asks": {"n": 4, "3": "What is each digit in 283 worth?"},
   "goal": "We find: the parts of 283.",
   "steps": [
    "Write 283 in a place value chart.",
@@ -178,6 +186,7 @@
   "answer": "283 = 200 + 80 + 3."
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "Which digit in 364 is the hundreds? The tens? The ones?"},
   "goal": "We find: the parts of 364.",
   "steps": [
    "Write 364 in a place value chart.",
@@ -194,6 +203,7 @@
   "answer": "364 = 300 + 60 + 4."
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "Which parts make 452?"},
   "goal": "We find: the parts of 452.",
   "steps": [
    "Write 452 in a place value chart.",
@@ -210,6 +220,7 @@
   "answer": "452 = 400 + 50 + 2."
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "What are 1 hundred, 7 tens and 3 ones worth?"},
   "goal": "We find: the parts of 173.",
   "steps": [
    "Write 173 in a place value chart.",
@@ -226,6 +237,7 @@
   "answer": "173 = 100 + 70 + 3."
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "What is each digit in 486 worth?"},
   "goal": "We find: the parts of 486.",
   "steps": [
    "Write 486 in a place value chart.",
@@ -244,6 +256,7 @@
   "keep": [{"k": "pv", "cols": "H T O", "rows": ["486"]}, {"k": "pv", "cols": "H T O", "rows": ["486"], "hl": ["H", "T", "O"]}, [{"k": "pv", "cols": "H T O", "rows": ["486"]}, {"k": "tab", "head": ["4 hundreds", "8 tens", "6 ones"], "rows": [["400", "80", "6"]]}], {"k": "own", "marks": [["t", 40, 100, "400", "b", 61], ["t", 164.4, 100, "80", "b", 61], ["t", 288.8, 100, "6", "b", 61]]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which part does 405 not have?"},
   "goal": "We find: the missing part in 250 = 200 + ? and 405 = 400 + ?",
   "steps": [
    "250: Hundreds: 2. Tens: 5. Ones: 0. There is no ones part.",
@@ -278,6 +291,7 @@
   "answer": "The missing parts are 90 and 1. 491 = 400 + 90 + 1."
  },
  "youdo-4": {
+  "asks": {"n": 5, "4": "What number has 2 hundreds, 1 ten and 6 ones?"},
   "goal": "We find: the number shown.",
   "steps": [
    "Count each kind of counter. Write each count in its box.",
@@ -296,6 +310,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Which part of 249 is missing?"},
   "goal": "We find: the missing part in each one.",
   "steps": [
    "328 = ? + 20 + 8: the hundreds part is missing. Hundreds: 3.",
@@ -311,6 +326,7 @@
   "answer": "328 = 300 + 20 + 8. 249 = 200 + 40 + 9. 804 = 800 + 4."
  },
  "youdo-6": {
+  "asks": {"n": 5, "1": "Which column has no counters? What do we write there?"},
   "goal": "We find: the number shown.",
   "steps": [
    "The counters are gray: the column tells their value. Write each count in its box.",
@@ -330,6 +346,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-9": {
+  "asks": {"n": 4, "1": "Look at 700 + 5. Which column gets a 0?"},
   "goal": "We find: the missing whole in each one.",
   "steps": [
    "900 + 40: 9 hundreds, 4 tens, no ones. Write 0 for the ones.",
@@ -379,6 +396,7 @@
   "fill": ["400", "30", "5"]
  },
  "youdo-8": {
+  "asks": {"n": 4, "0": "Which cards can go in the hundreds place?"},
   "goal": "We find: a number greater than 500 from the 3 cards, and its parts.",
   "steps": [
    "The hundreds digit must be more than 5. Use 6 or 8.",
@@ -429,6 +447,7 @@
   "answer": "63 − 28 = 35."
  },
  "pre-2": {
+  "asks": {"n": 3, "0": "Is the 3 in the tens column or the ones column?"},
   "goal": "We find: what the 3 is worth in 38.",
   "steps": [
    "The 3 is in the tens column.",
@@ -443,6 +462,7 @@
   "answer": "The 3 in 38 is worth 30."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Can we exchange the coin for 1 riyal? Why?"},
   "goal": "We find: how much money the note and the coin make.",
   "steps": [
    "Count riyals and dirhams apart.",
@@ -468,6 +488,7 @@
   "fill": ["1", "25"]
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "We have the 4 tens. What is the other part of 47?"},
   "goal": "We find: the missing part of 47.",
   "steps": [
    "47 is 4 tens and some ones.",
@@ -493,6 +514,7 @@
   "fill": ["7"]
  },
  "youdo-10": {
+  "asks": {"n": 5, "3": "What are 8 hundreds, 2 tens and 4 ones worth?"},
   "goal": "We find: the number shown.",
   "steps": [
    "Count the hundreds: there are 8. Write 8 under the column.",
@@ -512,6 +534,7 @@
   "pic": {"fp": "14p70k6", "first": true, "make": [["Take place value counters. Make the same as the card: hundreds, tens and ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 8, "T": 2, "O": 4}]}], ["Count each column. How many hundreds, tens and ones are there?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 8, "T": 2, "O": 4}], "hl": ["H"]}]], "see": [["Look at the card. The column tells what each gray counter is worth.", {"k": "own", "crop": [-2, -2, 368, 172]}], ["Count the counters in each column. Write the count under it.", {"k": "own", "crop": [-2, -2, 368, 172], "marks": [["t", 62, 150, "?", "b", 30], ["t", 182, 150, "?", "b", 30], ["t", 302, 150, "?", "b", 30]]}], ["Write what each column is worth. A counter in Hundreds is 100.", {"k": "own", "crop": [-2, -2, 368, 172], "marks": [["t", 62, 150, "? × 100", "b", 30], ["t", 182, 150, "? × 10", "b", 30], ["t", 302, 150, "? × 1", "b", 30]]}], ["So write the number. Then add the 3 values.", [{"k": "own", "h": 200}, {"k": "eq", "rows": ["? = ? + ? + ?"]}]]], "write": [{"k": "own", "crop": [-2, -2, 368, 172], "marks": [["t", 62, 150, "8", "b", 30], ["t", 182, 150, "?", "b", 30], ["t", 302, 150, "?", "b", 30]]}, {"k": "own", "crop": [-2, -2, 368, 172], "marks": [["t", 62, 150, "8", "b", 30], ["t", 182, 150, "2", "b", 30], ["t", 302, 150, "4", "b", 30]]}, {"k": "pv", "cols": "H T O", "rows": ["824"]}, [{"k": "own", "crop": [-2, -2, 368, 172], "marks": [["t", 62, 150, "800", "b", 30], ["t", 182, 150, "20", "b", 30], ["t", 302, 150, "4", "b", 30]], "h": 300}], [{"k": "own", "crop": [-2, -2, 368, 172], "marks": [["t", 62, 150, "800", "b", 30], ["t", 182, 150, "20", "b", 30], ["t", 302, 150, "4", "b", 30]], "h": 230}, {"k": "eq", "rows": ["824 = 800 + 20 + 4"]}]]}
  },
  "youdo-11": {
+  "asks": {"n": 4, "2": "What is each digit in 376 worth?"},
   "goal": "We find: the parts of 376.",
   "steps": [
    "Write 376 in a place value chart.",
@@ -530,6 +553,7 @@
   "pic": {"fp": "63czxv", "first": true, "make": [["Make 376 with base ten blocks: 3 hundreds, 7 tens and 6 ones.", {"k": "gk", "p": [["b10", 3, 7, 6, {}]]}], ["Count the hundreds in 100s, the tens in 10s and the ones in 1s.", {"k": "gk", "p": [["b10", 3, 7, 6, {}]]}]], "see": [["Look at the blocks. Find the hundreds, the tens and the ones.", {"k": "own", "crop": [-2, -2, 375, 112]}], ["Write 376 in a place value chart.", [{"k": "own", "h": 130}, {"k": "pv", "cols": "H T O", "rows": ["376"]}]], ["What is each part worth? The hundreds are worth 300.", {"k": "own", "crop": [-2, -2, 375, 112], "marks": [["t", 109, 98, "300", "b", 26], ["t", 256, 98, "?", "b", 26], ["t", 352, 98, "?", "b", 26]]}], ["So write the value of the tens and the ones.", [{"k": "own", "crop": [-2, -2, 375, 112], "marks": [["t", 109, 98, "300", "b", 26], ["t", 256, 98, "?", "b", 26], ["t", 352, 98, "?", "b", 26]], "h": 190}, {"k": "eq", "rows": ["376 = 300 + ? + ?"]}]]], "write": [[{"k": "own", "h": 130}, {"k": "pv", "cols": "H T O", "rows": ["376"]}], {"k": "own", "crop": [-2, -2, 375, 112], "marks": [["t", 109, 98, "3", "b", 26], ["t", 256, 98, "7", "b", 26], ["t", 352, 98, "6", "b", 26]]}, {"k": "own", "crop": [-2, -2, 375, 112], "marks": [["t", 109, 98, "300", "b", 26], ["t", 256, 98, "70", "b", 26], ["t", 352, 98, "6", "b", 26]]}, [{"k": "own", "crop": [-2, -2, 375, 112], "marks": [["t", 109, 98, "300", "b", 26], ["t", 256, 98, "70", "b", 26], ["t", 352, 98, "6", "b", 26]], "h": 190}, {"k": "eq", "rows": ["376 = 300 + 70 + 6"]}]]}
  },
  "youdo-12": {
+  "asks": {"n": 4, "0": "Which 3 digits add to 8?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Pick 3 digits that add to 8: 4, 3 and 1.",

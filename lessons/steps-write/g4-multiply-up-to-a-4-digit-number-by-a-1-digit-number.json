@@ -61,6 +61,7 @@
   "answer": "9 ones, 3 tens, 6 hundreds, 6 thousands. 2,213 × 3 = 6,639."
  },
  "warm-2": {
+  "asks": {"n": 5, "3": "The tens digit is 0. Does it get a part?"},
   "goal": "We find: 34,605 in parts by place.",
   "steps": [
    "Write 34,605 in a place value chart.",
@@ -397,6 +398,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["QR 1,550 × 3 = QR ? change QR ?"]}]], "write": [{"k": "eq", "rows": ["QR 1,550 × 3 = QR ? change QR ?"]}, {"k": "eq", "rows": ["QR 1,550 × 3 = QR 4,650 change QR ?"]}, {"k": "eq", "rows": ["QR 1,550 × 3 = QR 4,650 change QR 350"]}, {"k": "eq", "rows": ["QR 1,550 × 3 = QR 4,650 change QR 350"]}, {"k": "eq", "rows": ["QR 1,550 × 3 = QR 4,650 change QR 350", "QR 1,620 × 3 = QR 4,860 change QR 140"]}]}
  },
  "youdo-7": {
+  "asks": {"n": 3, "1": "What is there to count in 0 groups?"},
   "goal": "We decide: is 7,423 × 0 = 7,423 true?",
   "steps": [
    "7,423 × 1 is 1 group: 7,423.",

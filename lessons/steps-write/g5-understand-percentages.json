@@ -44,6 +44,7 @@
   "answer": "6 tenths = 60 hundredths."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "Each full column has 10 squares. How can we count them fast?"},
   "goal": "We find: the percent that is shaded.",
   "steps": [
    "The order of the squares does not matter.",
@@ -79,6 +80,7 @@
   "pic": {"make": [["Take a paper strip 100 cm long. It is 100%. Fold it into 4 equal parts.", {"k": "bar", "rows": [{"n": [4, 25, "", "w"], "top": "100% (100 cm)"}]}], ["Measure 1 part. How many cm? How many percent?", {"k": "bar", "rows": [{"n": [4, 25, "?", "w"], "top": "100% (100 cm)"}]}], ["Color 3 parts. Count: 25%, 50%, ...", {"k": "bar", "rows": [{"parts": [[25, "25%", "b"], [25, "50%", "b"], [25, "?", "b"], [25, "", "w"]], "top": "100%"}]}]], "see": [["Look at the bar. Find 1 part first: 100% ÷ 4 = ?", {"k": "bar", "rows": [{"parts": [[25, "?", "b"], [25, "", "b"], [25, "", "b"], [25, "", "w"]], "top": "100%"}]}], ["Each part is 25%. How much are the 3 shaded parts?", {"k": "bar", "rows": [{"parts": [[25, "25%", "b"], [25, "25%", "b"], [25, "25%", "b"], [25, "25%", "w"]], "top": "100%", "under": [[0, 2, "?"]]}]}], ["The rest is not shaded. What is 100% − 75%?", {"k": "bar", "rows": [{"parts": [[25, "25%", "b"], [25, "25%", "b"], [25, "25%", "b"], [25, "?", "w"]], "top": "100%", "under": [[0, 2, "75%"], [3, 3, "?"]]}]}]], "write": [{"k": "bar", "rows": [{"parts": [[25, "", "b"], [25, "", "b"], [25, "", "b"], [25, "", "w"]], "top": "100%"}]}, {"k": "bar", "rows": [{"parts": [[25, "25%", "b"], [25, "25%", "b"], [25, "25%", "b"], [25, "25%", "w"]], "top": "100%"}]}, {"k": "bar", "rows": [{"parts": [[25, "25%", "b"], [25, "25%", "b"], [25, "25%", "b"], [25, "25%", "w"]], "top": "100%", "under": [[0, 2, "75%"]]}]}, {"k": "bar", "rows": [{"parts": [[25, "25%", "b"], [25, "25%", "b"], [25, "25%", "b"], [25, "25%", "w"]], "top": "100%", "under": [[0, 2, "75%"], [3, 3, "25%"]]}]}, {"k": "eq", "rows": ["Shaded: 75%", "Not shaded: 25%"]}]}
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "6 parts are shaded. Count in 10s. What percent is it?"},
   "goal": "We decide: is Dana right that 6 parts is 6%?",
   "steps": [
    "The bar is 100%. It has 10 equal parts.",
@@ -110,6 +112,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "5 equal parts make 100%. What percent is each part?"},
   "goal": "We decide: what percent is shaded?",
   "steps": [
    "The bar is 100%. It has 5 equal parts.",
@@ -142,6 +145,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "What is 100% − 20%? Is it 75%?"},
   "goal": "We decide: is each one true or false?",
   "steps": [
    "50% + 25% = 75%. True.",
@@ -173,6 +177,7 @@
   "fill": [null, "True", "True", "False"]
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "What does the word \"percent\" mean?"},
   "goal": "We find: the percent that is shaded.",
   "steps": [
    "Count the full columns in 10s.",
@@ -256,6 +261,7 @@
   "keep": [{"k": "bar", "rows": [{"parts": [[1, "", "b"], [1, "", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "100%"}]}, [{"k": "bar", "rows": [{"parts": [[1, "20%", "b"], [1, "20%", "b"], [1, "20%", "w"], [1, "20%", "w"], [1, "20%", "w"]], "top": "100%"}]}, {"k": "eq", "rows": ["100% ÷ 5 = 20%"]}], [{"k": "bar", "rows": [{"parts": [[1, "20%", "b"], [1, "20%", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "100%"}]}, {"k": "eq", "rows": ["20%, ?"]}], [{"k": "bar", "rows": [{"parts": [[1, "20%", "b"], [1, "20%", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "100%"}]}, {"k": "eq", "rows": ["20% + 20% = 40%"]}]]
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "Count the shaded parts in 10s. What percent do you get?"},
   "goal": "We find: the percent that is shaded.",
   "steps": [
    "Each part is 10%.",
@@ -344,6 +350,7 @@
   "fill": ["10%", "10"]
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "What is 8 × 1%? Is it 80%?"},
   "goal": "We decide: which ways make 80%?",
   "steps": [
    "4 × 20% = 80%. Yes.",
@@ -461,6 +468,7 @@
   "fill": ["3/4"]
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "What is 100% − 30%? Is it 60%?"},
   "goal": "We decide: is each one true or false?",
   "steps": [
    "50% + 10% = 60%. True.",

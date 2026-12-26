@@ -14,6 +14,7 @@
   "answer": "7 × 6 = 42."
  },
  "wedo-0": {
+  "asks": {"n": 5, "3": "How many jumps of 4 make 36?"},
   "goal": "We find: 1 side of a square with a perimeter of 36 cm.",
   "steps": [
    "A square has 4 equal sides.",
@@ -81,6 +82,7 @@
   "answer": "a = 30°."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "How do we find 1 of the 4 equal parts of 360°?"},
   "goal": "We find: how many degrees in a right angle.",
   "steps": [
    "A full turn is 360°.",
@@ -150,6 +152,7 @@
   "answer": "90 − 35 = 55."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which fraction has more parts: 2⁄6 or 5⁄6?"},
   "goal": "We decide: which fraction is bigger.",
   "steps": [
    "Both fractions are sixths. The parts are the same size.",
@@ -225,6 +228,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Do 2 angles of 40° fill the corner?"},
   "goal": "We decide: is angle a 40°? True or False?",
   "steps": [
    "The corner of a square is 90°.",
@@ -393,6 +397,7 @@
   "fill": ["4", "4"]
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Which side is opposite side a?"},
   "goal": "We find: the missing lengths a and b.",
   "steps": [
    "Opposite sides of a rectangle are equal.",
@@ -424,6 +429,7 @@
   "fill": ["9", "4"]
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Which side is opposite side b?"},
   "goal": "We find: the missing lengths a and b.",
   "steps": [
    "Opposite sides of a rectangle are equal.",

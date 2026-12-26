@@ -32,6 +32,7 @@
   "answer": "16 − 9 = 7."
  },
  "warm-1": {
+  "asks": {"n": 9, "4": "What number is 5 tens?"},
   "goal": "We find: 5 tens and 3 ones = ?",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40, 50.",
@@ -63,6 +64,7 @@
   "answer": "42 = 4 tens and 2 ones."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which is less: 4 tens or 7 tens?"},
   "goal": "We find: the greater number, 47 or 74.",
   "steps": [
    "Compare the tens: 4 and 7.",

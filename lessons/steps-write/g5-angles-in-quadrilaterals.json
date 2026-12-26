@@ -480,6 +480,7 @@
   "fill": ["360°"]
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "3 angles make 270°. How big is the 4th angle?"},
   "goal": "We decide: are there exactly 3 right angles?",
   "steps": [
    "The 4 angles of a quadrilateral make 360°.",
@@ -513,6 +514,7 @@
   "fill": ["90°"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Is any angle in this shape 90°?"},
   "goal": "We decide: do 4 equal sides always make 90° angles?",
   "steps": [
    "The 4 sides are equal.",

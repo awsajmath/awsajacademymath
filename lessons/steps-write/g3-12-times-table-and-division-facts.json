@@ -49,6 +49,7 @@
   "answer": "356 + 247 = 603."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 467 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 6.",
@@ -150,6 +151,7 @@
   "answer": "6 × 10 = 60, 6 × 2 = 12, 60 + 12 = 72."
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "How many groups of 12 make 24?"},
   "goal": "We find: how many boxes for 24 eggs?",
   "steps": [
    "We know: 24 eggs. 12 eggs in each box.",
@@ -184,6 +186,7 @@
   "answer": "3 × 6 = 18 and 3 × 12 = 36."
  },
  "wedo-1": {
+  "asks": {"n": 5, "2": "Is bar B too many, too few or just right?"},
   "goal": "We find: which bar model shows 84 ÷ 12 as groups of 12?",
   "steps": [
    "We need groups of 12 that make 84.",
@@ -288,6 +291,7 @@
   "answer": "We circle a) 8 × 12 and b) 12 × 8."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "How many groups of 12 make 36?"},
   "goal": "We find: how many boxes for 36 eggs?",
   "steps": [
    "We know: 36 eggs. 12 eggs in each box.",

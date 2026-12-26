@@ -37,6 +37,7 @@
   "keep": [{"k": "own", "crop": [80, 80, 236, 236]}, {"k": "own", "marks": [["line", 198, 198, 88, 198, "b"], ["line", 198, 198, 308, 198, "r"], ["t", 143, 226, "?", "b", 58], ["t", 253, 226, "?", "r", 58]], "crop": [80, 80, 236, 236]}, [{"k": "own", "marks": [["line", 198, 198, 88, 198, "b"], ["t", 143, 226, "?", "b", 38]], "h": 250, "crop": [80, 80, 236, 236]}, {"k": "gk", "p": [["eq", "7 ÷ 2 = [?]", 38]]}], [{"k": "own", "marks": [["line", 198, 198, 88, 198, "b"], ["t", 143, 226, "3.5 m", "b", 34]], "h": 250, "crop": [80, 80, 236, 236]}, {"k": "gk", "p": [["eq", "7 ÷ 2 = {b:3.5} m", 38]]}]]
  },
  "ido-0": {
+  "asks": {"n": 5, "2": "What do we call the line across, through the center?"},
   "goal": "We find: the name of each part of the circle.",
   "steps": [
    "Touch the dot in the middle: center.",
@@ -100,6 +101,7 @@
   "fill": ["4"]
  },
  "wedo-0": {
+  "asks": {"n": 5, "2": "Does the red line in B start at the center?"},
   "goal": "We find: all the circles that show a radius.",
   "steps": [
    "A radius starts at the center and stops at the edge.",
@@ -169,6 +171,7 @@
   "box": ["16 cm", "4.2 m", "32 km", "7 mm"]
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Is the diameter longer or shorter than the radius?"},
   "goal": "We decide: is Majid right that the diameter is 6 cm? We find the diameter.",
   "steps": [
    "The diameter is 2 radii: 2 × radius.",
@@ -267,6 +270,7 @@
   "fill": ["6"]
  },
  "youdo-2": {
+  "asks": {"n": 5, "2": "Which line goes through the center dot: B or C?"},
   "goal": "We find: the circle that shows a diameter.",
   "steps": [
    "A diameter goes from edge to edge through the center.",
@@ -367,6 +371,7 @@
   "fill": ["30"]
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Is a line that misses the center a diameter?"},
   "goal": "We decide: is each sentence True or False?",
   "steps": [
    "1: A diameter is 2 radii end to end. True.",
@@ -383,6 +388,7 @@
   "answer": "Sentence 1 is True, sentence 2 is False, sentence 3 is True."
  },
  "youdo-6": {
+  "asks": {"n": 5, "1": "How many radii make 1 diameter?"},
   "goal": "We decide: is Dana right that the diameter is always longer than the radius?",
   "steps": [
    "A diameter is 2 radii, end to end.",
@@ -446,6 +452,7 @@
   "answer": "8 × 12 = 96."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 3.47 rounded to the nearest tenth.",
   "steps": [
    "Circle the tenths digit: 4.",

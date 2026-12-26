@@ -45,6 +45,7 @@
   "answer": "4 × 3 = 12."
  },
  "warm-2": {
+  "asks": {"n": 4, "1": "The short hand is between which 2 numbers?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30.",
