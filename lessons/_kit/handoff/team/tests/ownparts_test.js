@@ -26,6 +26,6 @@ openLessons(slugs, (slug, r) => {
     is(used > 0, id + ': its parts are in use');
   }
 }, { workers: 6, same: (s, p) => !ALL[s + '|' + p.q] }).then(() => {
-  if (!only.length) Object.keys(ALL).forEach(k => is(seen.has(k), k + ': the problem is still there'));
+  Object.keys(ALL).filter(k => slugs.includes(k.split('|')[0])).forEach(k => is(seen.has(k), k + ': the problem is still there'));
   console.log(`ownparts_test: ${ok} passed, ${bad} failed`); process.exit(bad ? 1 : 0);
 });
