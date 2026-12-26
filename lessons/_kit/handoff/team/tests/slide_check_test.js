@@ -4,7 +4,7 @@ const path = require('path'), KIT = path.resolve(__dirname, '..', '..', '..');
 const { untrue, judgeLesson } = require(path.join(KIT, 'slide_rules.js'));
 let good = 0, bad = 0; const ok = (c, m) => { c ? good++ : (bad++, console.log('  FAIL ' + m)); };
 for (const t of ['3 + 4 = ⟦7⟧', '17 ÷ 5 = 3 r 2', '2 m = 200 cm', '3 tens + 4 ones = 34', '5 × 1 2/3 = 8 1/3', '(10 + 6) × 2 = 32', '4 thousands, 6 tens, 2 ones = ⟦4,062⟧', '1/2 of 8 = 4', '40% = 2/5',
-  '6 bags = 5', '“3 = 4”', '13 tenths = 1 and 3 tenths', '3 wholes = 12 fourths, + 1 = 13 fourths', '3² = 9', '4 + □ = 9', '1 kg 200 g = 1,200 g', '0.7 > 0.65']) ok(!untrue(t).length, `"${t}" is true, the check says ${JSON.stringify(untrue(t))}`);
+  '6 bags = 5', '“3 = 4”', '13 tenths = 1 and 3 tenths', '3 wholes = 12 fourths, + 1 = 13 fourths', '3² = 9', '4 + □ = 9', '1 kg 200 g = 1,200 g', '0.7 > 0.65', '8 = 5 and 3 · 45 − 5 = 40', '4 km = 4,000 m 900 cm = 9 m', '10g = 48', '⟦3⟧ : ⟦6⟧ = ⟦4⟧ : ⟦8⟧', '09:50 + 20 minutes = 10:10', '7.4 = 7 × 1 ¶ + 4 × 1/10', '1 tenth ÷ 2 = 0 tenths with 1 left', '5,000 + 7,000 = 1,200, 12,000 or 120,000?', '5?2 − 60 = 462']) ok(!untrue(t).length, `"${t}" is true, the check says ${JSON.stringify(untrue(t))}`);
 for (const t of ['⟦15/24⟧ = 5/6', '17 ÷ 5 = 3 r 1', '1 kg 200 g = 1,300 g', '10 + 6 × 2 = 32', '4 < 3', '5 cm + 3 cm = 9', '0.7 < 0.65', '2 h = 100 min', 'so 4 + 3 = 8']) ok(untrue(t).length === 1, `"${t}" is not true and was not found`);
 const slide = (p, s = {}) => judgeLesson([{ n: 1, sec: 'You Do', bar: 'You Do', ...s, probs: [{ q: 'youdo-0', no: '1', before: '', after: '', boxes: [], ...p }] }]).map(f => f.is).join();
 const case1 = (want, p, s) => { const g = slide(p, s); ok(g === want, `wanted "${want}", got "${g}" for ${JSON.stringify(p)}`); };
@@ -17,6 +17,11 @@ case1('wrongring', { before: 'Circle the longer one. ○(A) ○(B)', after: 'Cir
 case1('code', { before: 'Is 3 &lt; 4?', after: 'Is 3 &lt; 4?' });
 case1('', { before: 'Sara says 3 + 4 = 8. Is she right?', after: 'Sara says 3 + 4 = 8. Is she right? ¶ Answer: No', line: 'Answer: No' });      // the problem asks to judge it
 case1('covered', {}, { covered: [{ why: 'covered', t: 'Faces', by: 'the answer picture' }] });
+case1('wrongring', { before: 'Circle the greater area.', after: '', line: 'Answer: B (9 squares; A has 8)', rings: ['A'], ch: [['A', 1], ['B', 0]] });
+case1('', { before: 'Circle 2. Draw 2 jumps. 2 + 2 = □', after: '2 + 2 = ⟦4⟧', line: 'Answer: 2 + 2 = 4', rings: ['2'], pic: ['2', '4'] });      // the ring is part of the task
+case1('wrongring', { before: 'Read the scale. □ g', after: 'Read the scale. ⟦44⟧ g', line: 'Answer: 44 g', rings: ['40'] });
+case1('spare', { before: 'Measure your eraser. □ cm', after: 'Measure your eraser. □ cm', boxes: [{ got: '' }], line: 'Answer: Answers vary.' });
+case1('', { line: 'Answer: 10', rings: ['10'] }, { covered: [{ why: 'covered', t: '10', by: 'the answer picture' }] });      // a ring round a number that is still there
 (async () => {
   if (process.argv[2] !== 'rules') {
     // a real lesson as it is, and the same lesson with a wrong answer and an empty box
