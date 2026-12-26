@@ -16,13 +16,14 @@
   {"n": 14, "say": "Omar says 412 + 297 = 609; let's round to check.", "ask": "What is 400 + 300?", "look_for": {"right": "About 700, so 609 does not make sense; 412 + 297 = 709.", "mistake": "Says it makes sense: does not estimate first."}},
   {"n": 15, "say": "Work on your own, then check with a partner.", "ask": "What do you do first?", "look_for": {"right": "377 cars", "mistake": "Subtracting."}},
   {"n": 16, "say": "304 seats, 178 people.", "ask": "What do you do first?", "look_for": {"right": "126 seats", "mistake": "Writes 274."}},
-  {"n": 17, "say": "450 pens, sold 128 and 135.", "ask": "What do you do first?", "look_for": {"right": "128 + 135 = 263. 450 − 263 = 187 pens.", "mistake": "Writes 322 (one day only)."}},
-  {"n": 18, "say": "Let's check your answers.", "ask": "What do you do first?", "look_for": {"right": "1: 377 cars · 2: 126 seats · 3: 128 + 135 = 263. 450 − 263 = 187 pens.", "mistake": "Subtracting."}},
+  {"n": 17, "say": "The shop sells 350 pens in 2 days.", "ask": "How many pens does the shop sell in all?", "look_for": {"right": "Monday 200, Tuesday 150 · Monday 125, Tuesday 225. Check: the 2 days add to 350.", "mistake": "Makes the 2 days add to 500."}},
+  {"n": 18, "say": "Let's check your answers.", "ask": "What do you do first?", "look_for": {"right": "1: 377 cars · 2: 126 seats · 3: Monday 200, Tuesday 150 · Monday 125, Tuesday 225. Check: the 2 days add to 350.", "mistake": "Subtracting."}},
   {"n": 19, "say": "Do the exit ticket on your own.", "ask": "Do we add or subtract to find the children?", "look_for": {"right": "1: 663 books · 2: 375 children", "mistake": "Writes 1,145 for 2: adds 760 + 385."}},
   {"n": 20, "say": "Work on your own, then check with a partner.", "ask": "What do you do first?", "look_for": {"right": "500 + 400 = 900. 807 does not make sense. 523 + 384 = 907.", "mistake": "Subtracting."}},
   {"n": 21, "say": "690 seats, 250 full.", "ask": "What do you do first?", "look_for": {"right": "440 seats", "mistake": "Writes 940 (adds)."}},
   {"n": 22, "say": "Work on your own, then check with a partner.", "ask": "How many more?", "look_for": {"right": "220 more", "mistake": "Writes 900."}},
   {"n": 23, "say": "Line up the digits and subtract in columns.", "ask": "What is 837 − 659?", "look_for": {"right": "178", "mistake": "Writes 222: takes the smaller digit from the bigger."}},
   {"n": 24, "say": "Khalid has 147 more than Ali's 386.", "ask": "What is 386 + 147?", "look_for": {"right": "533 marbles", "mistake": "Writes 239: subtracts instead of adds."}},
-  {"n": 25, "say": "Huda says 703 − 348 = 455; round to check.", "ask": "What is 700 − 350?", "look_for": {"right": "About 350, so 455 does not make sense; 703 − 348 = 355.", "mistake": "Says it makes sense: does not estimate first."}}
+  {"n": 25, "say": "Huda says 703 − 348 = 455; round to check.", "ask": "What is 700 − 350?", "look_for": {"right": "About 350, so 455 does not make sense; 703 − 348 = 355.", "mistake": "Says it makes sense: does not estimate first."}},
+  {"n": 26, "say": "Huda's bar is 125 longer than Noor's bar.", "ask": "If Noor has 200, how many does Huda have?", "look_for": {"right": "Huda 325, Noor 200 · Huda 275, Noor 150. Noor can have 1 to 237 stickers.", "mistake": "Gives Huda 125, not 125 more."}}
  ]}

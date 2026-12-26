@@ -28,6 +28,7 @@
   "4201fe6936": "A fourth needs / 4 *equal* parts. | The parts are [not equal]. / I circle [No].",
   "d266b6f162": "*Any 1* of the / 4 equal parts / is a fourth. | They are both right. / I circle [Yes].",
   "25f1c71ca2": "A *fourth* is 1 / of 4 equal parts. | I circle [C], / [one fourth].",
-  "0371a93203": "A *fourth* is 1 / of 4 equal parts. | I color [1] / of the 4 parts."
+  "0371a93203": "A *fourth* is 1 / of 4 equal parts. | I color [1] / of the 4 parts.",
+  "24e1834c1e": "Make 4 *equal parts* first. / Then color 1 red. | Color 1 part red. / [1] fourth of each flag is red."
  }
 }

@@ -165,15 +165,24 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is the perimeter in problem 1?",
+   "say": "Find the perimeter of the square first.",
+   "ask": "What is the perimeter of the square?",
    "look_for": {
-    "right": "1: 18 cm · 2: 20 cm · 3: 9 + 3 + 9 + 3 = 24 cm · 4: 100 ÷ 4 = 25 mm",
-    "mistake": "Adds only 2 sides: writes 9 in problem 1."
+    "right": "8 cm by 4 cm · 7 cm by 5 cm · 10 cm by 2 cm. Also 9 by 3 or 11 by 1.",
+    "mistake": "Adds only 2 sides to make 24."
    }
   },
   {
    "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is the perimeter in problem 1?",
+   "look_for": {
+    "right": "1: 18 cm · 2: 20 cm · 3: 9 + 3 + 9 + 3 = 24 cm · 4: 100 ÷ 4 = 25 mm · 5: 8 cm by 4 cm · 7 cm by 5 cm · 10 cm by 2 cm. Also 9 by 3 or 11 by 1.",
+    "mistake": "Adds only 2 sides: writes 9 in problem 1."
+   }
+  },
+  {
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is the perimeter of the 7 cm by 4 cm rectangle?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Add all 4 sides of the rectangle.",
    "ask": "What is the perimeter?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Label the 2 missing sides first.",
    "ask": "What is the perimeter?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Find each perimeter before you circle.",
    "ask": "Which rectangles have a perimeter of 20 cm?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "The length and the width must add to 9 cm.",
    "ask": "What 2 rectangles did you draw?",
    "look_for": {

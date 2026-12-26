@@ -272,22 +272,20 @@
   "keep": [[{"k": "pv", "cols": "O . t", "rows": ["4.5"]}, {"k": "eq", "rows": ["4 ones and 5 tenths = 4.5"]}], [{"k": "gk", "p": [["row", ["pvc", [1, 0.1], [0, 10], {}], ["pvc", [1, 0.1], [1, 0], {}], {"gap": 40}]]}, {"k": "eq", "rows": ["10 tenths = 1"]}], [{"k": "pv", "cols": "O . t", "rows": ["3.6"]}, {"k": "eq", "rows": ["3.6 = 3 ones and 6 tenths"]}], {"k": "tab", "rows": [["4 ones and 5 tenths = 4.5", "True"], ["10 tenths = 0.10", "False"], ["3.6 = 6 ones and 3 tenths", "False"]], "hc": [1]}]
  },
  "youdo-7": {
-  "goal": "We find: every way that shows 2.4.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "2 ones and 4 tenths is 2.4. Yes.",
-   "24 tenths is 20 tenths and 4 tenths: 2.4. Yes.",
-   "4 tenths and 2 ones is 2.4. The order does not matter. Yes.",
-   "4 ones and 2 tenths is 4.2. No.",
-   "So circle 2 ones and 4 tenths, 24 tenths, and 4 tenths and 2 ones."
+   "3.2 is 3 ones and 2 tenths.",
+   "Exchange 1 one for 10 tenths.",
+   "Now there are 2 ones and 12 tenths.",
+   "So 2 ones and 12 tenths is also 3.2."
   ],
-  "why": "10 tenths make 1 one, so 24 tenths is 2 ones and 4 tenths.",
+  "why": "1 one is the same as 10 tenths.",
   "say": [
-   "2 ones, 4 tenths is 2.4.",
-   "24 tenths is 2.4.",
-   "4 ones, 2 tenths is 4.2."
+   "Exchange 1 one for 10 tenths.",
+   "3.2 = 3 ones and 2 tenths"
   ],
-  "answer": "2 ones and 4 tenths, 24 tenths, and 4 tenths and 2 ones all show 2.4.",
-  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["pv", ["Ones", "Tenths"], [["2", "4"]], {"pt": 0}], ["pvc", [1, 0.1], [2, 4], {}], ["opt", [["2 ones and 4 tenths", "now"], ["24 tenths", "now"], ["4 tenths and 2 ones", "now"], "4 ones and 2 tenths"], {"per": 2, "z": 24}]]}]
+  "answer": "3.2 = 3 ones and 2 tenths · 3.2 = 2 ones and 12 tenths · 3.2 = 0 ones and 32 tenths. Also 1 one and 22 tenths. There are 4 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3.2 = 3 ones and 2 tenths"]}]], "write": [{"k": "eq", "rows": ["3.2 = 3 ones and 2 tenths"]}, {"k": "eq", "rows": ["3.2 = 3 ones and 2 tenths"]}, {"k": "eq", "rows": ["3.2 = 3 ones and 2 tenths"]}, {"k": "eq", "rows": ["3.2 = 3 ones and 2 tenths", "3.2 = 2 ones and 12 tenths", "3.2 = 0 ones and 32 tenths"]}]}
  },
  "warm-1": {
   "goal": "We find: the sum of 2/7 and 3/7.",
@@ -482,5 +480,22 @@
   ],
   "answer": "5 ones and 8 tenths. The number is 5.8.",
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "youdo-10": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick 2 ones.",
+   "3 more than 2 is 5, so there are 5 tenths.",
+   "Write the ones, the point, then the tenths.",
+   "So the number is 2.5."
+  ],
+  "why": "The point is between the ones and the tenths.",
+  "say": [
+   "5 tenths",
+   "is 3 more than 2 ones.",
+   "2.5 = 2 ones and 5 tenths"
+  ],
+  "answer": "2.5 = 2 ones and 5 tenths · 0.3 = 0 ones and 3 tenths · 4.7 = 4 ones and 7 tenths. 0.3, 1.4, 2.5, 3.6, 4.7, 5.8 and 6.9.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2.? = 2 ones and ? tenths"]}]], "write": [{"k": "eq", "rows": ["2.? = 2 ones and ? tenths"]}, {"k": "eq", "rows": ["2.5 = 2 ones and 5 tenths"]}, {"k": "eq", "rows": ["2.5 = 2 ones and 5 tenths"]}, {"k": "eq", "rows": ["2.5 = 2 ones and 5 tenths", "0.3 = 0 ones and 3 tenths", "4.7 = 4 ones and 7 tenths"]}]}
  }
 }

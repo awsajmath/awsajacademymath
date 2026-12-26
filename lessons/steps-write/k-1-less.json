@@ -317,19 +317,20 @@
   "box": ["5", "1"]
  },
  "youdo-8": {
-  "goal": "We decide: is 1 less than 1 equal to 0?",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Find 1.",
-   "Step back 1: 0.",
-   "1 less than 1 is 0.",
-   "So circle True."
+   "Look for numbers next to each other: 3 and 4.",
+   "4 is more, so 4 goes first.",
+   "So 1 less than 4 is 3."
   ],
-  "why": "1 take away 1 leaves 0.",
+  "why": "Numbers next to each other are 1 apart.",
   "say": [
-   "1 less than 1 is 0.",
-   "Fatima is right."
+   "Find 2 cards that",
+   "are next to each other.",
+   "1 less than 4 is 3."
   ],
-  "answer": "True. 1 less than 1 is 0."
+  "answer": "1 less than 4 is 3 · 1 less than 5 is 4. You can use card 4 two times. Card 8 does not fit.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["1 less than 4 is 3.", "1 less than 5 is 4."]}]]}
  },
  "exit-1": {
   "goal": "We find: 1 less than 9.",
@@ -492,5 +493,22 @@
    "Khalid is not right."
   ],
   "answer": "False. 1 less than 7 is 6."
+ },
+ "youdo-11": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick a number: 8.",
+   "Go back 1 on the track.",
+   "I land on 7.",
+   "So 1 less than 8 is 7."
+  ],
+  "why": "1 less is the number just before.",
+  "say": [
+   "Pick a number.",
+   "Go back 1 on the track.",
+   "1 less than 8 is 7."
+  ],
+  "answer": "1 less than 8 is 7 · 1 less than 5 is 4. Check: the second number is 1 step back.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1 less than 8 is ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1 less than 8 is ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["1 less than 8 is ?."]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M491.6 91Q463 23 434.4 91M434.4 91L437.35 74.26M434.4 91L450.08 84.43", "r"], ["t", 463.0, 37, "1 less", "r", 26], ["path", "M320 91Q291.4 23 262.8 91M262.8 91L265.75 74.26M262.8 91L278.48 84.43", "b"], ["t", 291.4, 37, "1 less", "b", 26]]}, {"k": "eq", "rows": ["1 less than 8 is 7.", "1 less than 5 is 4."]}]]}
  }
 }

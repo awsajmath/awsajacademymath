@@ -23,6 +23,8 @@
   "82c8a870d7": "A *shadow* / has the same shape. | Teddy to [teddy]. / Duck to [duck]. / Mug to [mug].",
   "620ca99fc5": "Each object / has *one* card. | Apple to [apple]. / Car to [car]. / Fish to [fish].",
   "71ce1e7ba9": "2 cards / show the *same* thing. | The 2 [ball] cards / match.",
-  "9c5521dd4d": "Not the same: / *no*. / The same: *yes*. | The duck [matches] / the picture."
+  "9c5521dd4d": "Not the same: / *no*. / The same: *yes*. | The duck [matches] / the picture.",
+  "c1089057e5": "Look at the thing. / Draw what you see. | The cup matches the [picture].",
+  "6705349299": "Use 1 color for each pair. | The pairs are ball, / ball and car, [car]."
  }
 }

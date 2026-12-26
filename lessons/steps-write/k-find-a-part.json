@@ -243,20 +243,21 @@
   "answer": "The missing part is 4."
  },
  "youdo-3": {
-  "goal": "We find: Khadija's number. 2 more than it is 9.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Khadija says: 2 more than my number is 9.",
-   "The whole is 9. One part is 2.",
-   "Take away 2 from 9. Count back: 8, 7.",
-   "So Khadija's number is 7. 7 + 2 = 9."
+   "The whole is 9.",
+   "Pick 6 coins out.",
+   "Count on to 9: 7, 8, 9. That is 3.",
+   "So 3 coins are under the cup."
   ],
-  "why": "7 and 2 make 9, so 2 more than 7 is 9.",
+  "why": "The 2 parts make the whole.",
   "say": [
-   "9 is the whole.",
-   "2 is a part.",
-   "Khadija's number is 7."
+   "Pick how many are out.",
+   "Find the other part.",
+   "6 out + 3 under = 9"
   ],
-  "answer": "Khadija's number is 7."
+  "answer": "6 out + 3 under = 9 · 4 out + 5 under = 9. The 2 parts must make 9. 1 or more are under.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? out + ? under = 9"]}]], "write": [{"k": "eq", "rows": ["? out + ? under = 9"]}, {"k": "eq", "rows": ["6 out + ? under = 9"]}, {"k": "eq", "rows": ["6 out + 3 under = 9"]}, {"k": "eq", "rows": ["6 out + 3 under = 9", "4 out + 5 under = 9"]}]}
  },
  "youdo-4": {
   "goal": "We decide: the whole is 9, one part is 3. Is the other part 5?",
@@ -309,5 +310,22 @@
    "3 and 4 make 7."
   ],
   "answer": "The missing number is 4."
+ },
+ "youdo-5": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick 9 for the whole.",
+   "One part is 4.",
+   "Count on to 9: 5, 6, 7, 8, 9. That is 5.",
+   "So the other part is 5."
+  ],
+  "why": "The 2 parts make the whole.",
+  "say": [
+   "The whole is more than 4.",
+   "Pick one.",
+   "9 = 4 + 5"
+  ],
+  "answer": "9 = 4 + 5. Any whole from 4 to 10. Check: 4 and the part.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["9 = 4 + ?"]}]], "write": [{"k": "eq", "rows": ["9 = 4 + ?"]}, {"k": "eq", "rows": ["9 = 4 + ?"]}, {"k": "eq", "rows": ["9 = 4 + 5"]}, {"k": "eq", "rows": ["9 = 4 + 5"]}]}
  }
 }

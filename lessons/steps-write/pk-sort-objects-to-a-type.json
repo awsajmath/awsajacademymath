@@ -474,5 +474,23 @@
    ]
   },
   "note": "Any fruit is right."
+ },
+ "youdo-5": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw a green leaf and a red leaf.",
+   "In the next box, draw a stone.",
+   "Draw a car too. It is not a leaf.",
+   "So one box is leaves and one is not leaves."
+  ],
+  "why": "Things of one type go together.",
+  "say": [
+   "Leaves here.",
+   "Not leaves there.",
+   "One box is leaves",
+   "and one is not leaves."
+  ],
+  "answer": "One box is leaves and one is not leaves. Anything that is not a leaf works.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M33.36 148.6C38.16 83.8 93.36 62.2 141.36 74.2C134.16 127 90.96 163 33.36 148.6z", "g"], ["path", "M23.76 158.2L107.76 95.8", "k"], ["paint", "M181.2 148.6C186 83.8 241.2 62.2 289.2 74.2C282 127 238.8 163 181.2 148.6z", "r"], ["path", "M171.6 158.2L255.6 95.8", "k"], ["paint", "M353.1 129.2C350.8 97 385.3 85.5 415.2 90.1C447.4 94.7 465.8 115.4 458.9 133.8C452 156.8 360 159.1 353.1 129.2z", "p"], ["path", "M380.7 110.8C389.9 103.9 399.1 102.75 408.3 103.9", "k"], ["paint", "M518.36 112.6L531.86 77.5L575.06 77.5L588.56 112.6z", "y"], ["paint", "M485.96 112.6L615.56 112.6L615.56 145L485.96 145z", "b"], ["paint", "M499.46 147.7C499.46 138.76 506.72 131.5 515.66 131.5C524.6 131.5 531.86 138.76 531.86 147.7C531.86 156.64 524.6 163.9 515.66 163.9C506.72 163.9 499.46 156.64 499.46 147.7z", "p"], ["paint", "M569.66 147.7C569.66 138.76 576.92 131.5 585.86 131.5C594.8 131.5 602.06 138.76 602.06 147.7C602.06 156.64 594.8 163.9 585.86 163.9C576.92 163.9 569.66 156.64 569.66 147.7z", "p"]]}]}
  }
 }

@@ -26,6 +26,8 @@
   "ba7435cce2": "1 kg is about / a *bag of sugar*. / Rice is heavier. | It is about [5 kg]. / I circle [b)].",
   "b8b8e47a8c": "1,000 g is *1 kg*. / 4,750 has [4] thousands. | 4,750 g = [4] kg / [750] g.",
   "006447cda1": "0.5 is *half*. / 1 kg is 1,000 g. | 0.5 kg = [500] g, / not 50 g. / Rania is [not right].",
-  "2a9c64f202": "kg to g: *× 1,000*. / g to kg: ÷ 1,000. | 3 kg = [3,000] g. / 8 kg = [8,000] g. / [5] kg = 5,000 g."
+  "2a9c64f202": "kg to g: *× 1,000*. / g to kg: ÷ 1,000. | 3 kg = [3,000] g. / 8 kg = [8,000] g. / [5] kg = 5,000 g.",
+  "ad2560a0b7": "2 kg is 2,000 g. | [750] g + [1,250] g / = 2 kg",
+  "6dd099719b": "1 km is 1,000 m. | [3] km + [2,000] m / = 5 km"
  }
 }

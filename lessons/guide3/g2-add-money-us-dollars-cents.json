@@ -23,5 +23,6 @@
   {"n": 21, "say": "50 dh and 50 dh make one more riyal.", "ask": "What is the total?", "look_for": {"right": "QR 3", "mistake": "Circling QR 2: forgetting the exchange."}},
   {"n": 22, "say": "Add the riyals, then add the dirhams.", "ask": "Is it true or false?", "look_for": {"right": "True. QR 3 and 90 dh.", "mistake": "Circles False: thinks 60 dh + 30 dh needs an exchange to riyals."}},
   {"n": 23, "say": "Find the total, then compare it with QR 10.", "ask": "Does Mariam have enough money?", "look_for": {"right": "QR 9 and 50 dh. Yes, it is less than QR 10.", "mistake": "Writes QR 8 and 150 dh: does not exchange 100 dh for QR 1."}},
-  {"n": 24, "say": "Count the riyals, then count the dirhams.", "ask": "How much money is there?", "look_for": {"right": "QR 5 and 85 dh", "mistake": "Writes QR 4: counts the note and coins, not their value."}}
+  {"n": 24, "say": "Add riyals to riyals and dirhams to dirhams.", "ask": "Which 2 numbers of riyals make 5?", "look_for": {"right": "QR 3 and 50 dh + QR 2 and 30 dh = QR 5 and 80 dh · QR 4 and 20 dh + QR 1 and 60 dh = QR 5 and 80 dh. Check: add the riyals. Then add the dirhams.", "mistake": "Adds riyals and dirhams together."}},
+  {"n": 25, "say": "Count the riyals, then count the dirhams.", "ask": "How much money is there?", "look_for": {"right": "QR 5 and 85 dh", "mistake": "Writes QR 4: counts the note and coins, not their value."}}
  ]}

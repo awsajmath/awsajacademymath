@@ -495,5 +495,22 @@
    ]
   },
   "note": "Other 2 parts of 8 are right too: 6 and 2, or 7 and 1."
+ },
+ "youdo-6": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Circle 7.",
+   "Draw 4 spots on one wing.",
+   "Count on to 7: 5, 6, 7. Draw 3 spots.",
+   "So 4 and 3 make 7."
+  ],
+  "why": "The spots on the 2 wings make the whole.",
+  "say": [
+   "Circle 6, 7 or 8.",
+   "Use both wings.",
+   "4 and 3 make 7."
+  ],
+  "answer": "4 and 3 make 7. Count all the spots. They match the circled number.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 289.0, 5, 62, 62, "r"], ["path", "M276.6 183.4a11 11 0 1 1 22 0a11 11 0 1 1 -22 0zM281.6 183.4a6 6 0 1 1 12 0a6 6 0 1 1 -12 0zM287.6 183.4h.1", "k"], ["path", "M235.56 205a11 11 0 1 1 22 0a11 11 0 1 1 -22 0zM240.56 205a6 6 0 1 1 12 0a6 6 0 1 1 -12 0zM246.56 205h.1", "k"], ["path", "M276.6 280.6a11 11 0 1 1 22 0a11 11 0 1 1 -22 0zM281.6 280.6a6 6 0 1 1 12 0a6 6 0 1 1 -12 0zM287.6 280.6h.1", "k"], ["path", "M235.56 259a11 11 0 1 1 22 0a11 11 0 1 1 -22 0zM240.56 259a6 6 0 1 1 12 0a6 6 0 1 1 -12 0zM246.56 259h.1", "k"], ["path", "M346.8 178a11 11 0 1 1 22 0a11 11 0 1 1 -22 0zM351.8 178a6 6 0 1 1 12 0a6 6 0 1 1 -12 0zM357.8 178h.1", "k"], ["path", "M375.96 232a11 11 0 1 1 22 0a11 11 0 1 1 -22 0zM380.96 232a6 6 0 1 1 12 0a6 6 0 1 1 -12 0zM386.96 232h.1", "k"], ["path", "M346.8 286a11 11 0 1 1 22 0a11 11 0 1 1 -22 0zM351.8 286a6 6 0 1 1 12 0a6 6 0 1 1 -12 0zM357.8 286h.1", "k"]]}]}
  }
 }

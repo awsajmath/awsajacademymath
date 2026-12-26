@@ -26,6 +26,8 @@
   "7aa9ebb71e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "a846a65fb9": "Choice of 2: is 3n 3 cubes, or 1 cube and 3 ones?",
   "ef59b0a9b3": "Smaller: a square with sides of 2 first (2 + 2 + 2 + 2 = 8). Then a + b + a + b.",
-  "a6a8a47572": "Fewer: 2x + x + x only first. Then add the 5 ones."
+  "a6a8a47572": "Fewer: 2x + x + x only first. Then add the 5 ones.",
+  "424af40594": "Give the first number. The student finds the rest, then tries a different first number.",
+  "a97bd74d2f": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

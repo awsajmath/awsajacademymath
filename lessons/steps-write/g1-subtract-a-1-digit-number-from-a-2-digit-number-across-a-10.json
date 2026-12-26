@@ -358,5 +358,39 @@
     ["That is 6. Split 8 into 6 and what?", [{"k": "own", "marks": [["dot", 378, 92, "r"], ["path", "M378 88Q258 14 146 84", "r"], ["path", "M150 71L144 85L160 86", "r"], ["t", 258, 32, "−6", "r", 32]], "crop": [0, 2, 436, 142], "h": 200}, {"k": "gk", "p": [["pw", "8", ["6", "?"]]]}]],
     ["8 is 6 and 2. Jump back 2 more. Where do you land?", {"k": "own", "marks": [["dot", 378, 92, "r"], ["path", "M378 88Q258 14 146 84", "r"], ["path", "M150 71L144 85L160 86", "r"], ["t", 258, 32, "−6", "r", 32], ["path", "M138 88Q98 40 63 84", "b"], ["path", "M65 71L61 86L76 83", "b"], ["t", 98, 46, "−2", "b", 32], ["t", 58, 122, "?", "b", 32]], "crop": [0, 2, 436, 142]}],
     ["So write the 2 steps.", [{"k": "own", "marks": [["dot", 378, 92, "r"], ["path", "M378 88Q258 14 146 84", "r"], ["path", "M150 71L144 85L160 86", "r"], ["t", 258, 32, "−6", "r", 32], ["path", "M138 88Q98 40 63 84", "b"], ["path", "M65 71L61 86L76 83", "b"], ["t", 98, 46, "−2", "b", 32], ["t", 58, 122, "?", "b", 32]], "crop": [0, 2, 436, 142], "h": 200}, {"k": "eq", "rows": ["36 − 6 = 30", "30 − 2 = ?"]}]]]}
+ },
+ "youdo-5": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Take away 3 to land on 40.",
+   "You must take away more than 3. Pick 6.",
+   "6 is 3 and 3: 43 − 3 = 40, 40 − 3 = 37.",
+   "So 43 − 6 = 37."
+  ],
+  "why": "43 has 3 ones, so taking away more than 3 goes below 40.",
+  "say": [
+   "First jump to 40.",
+   "Then jump more.",
+   "43 − 6 = 37"
+  ],
+  "answer": "43 − 6 = 37 · 43 − 4 = 39 · 43 − 9 = 34. You can take away 4, 5, 6, 7, 8 or 9.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["43 − ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["43 − ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["43 − 6 = ?"]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M606 192Q348.6 -120.29 91.2 192M100.2 179L91.2 192L107.2 190", "g"], ["t", 348.6, 53.855999999999995, "−9", "g", 26], ["path", "M606 192Q434.4 -24.19 262.8 192M271.8 179L262.8 192L278.8 190", "r"], ["t", 434.4, 101.904, "−6", "r", 26], ["path", "M606 192Q491.6 39.87 377.2 192M386.2 179L377.2 192L393.2 190", "b"], ["t", 491.6, 133.93599999999998, "−4", "b", 26]]}, {"k": "eq", "rows": ["43 − 6 = 37", "43 − 4 = 39", "43 − 9 = 34"]}]]}
+ },
+ "youdo-6": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Make a number with few ones: 42.",
+   "Take away a card bigger than 2 ones: 7.",
+   "Exchange 1 ten: 3 tens and 12 ones. 12 − 7 = 5.",
+   "So 42 − 7 = 35."
+  ],
+  "why": "When the ones are not enough, we exchange 1 ten for 10 ones.",
+  "say": [
+   "Pick a small ones digit.",
+   "Take away a bigger number.",
+   "42 − 7 = 35"
+  ],
+  "answer": "42 − 7 = 35 · 74 − 8 = 66. Check: you do not have enough ones to take away.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["42 − ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["42 − ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["42 − 7 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["42 − 7 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["42 − 7 = 35", "74 − 8 = 66"]}]]}
  }
 }

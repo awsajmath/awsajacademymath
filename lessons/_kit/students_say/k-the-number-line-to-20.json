@@ -30,6 +30,8 @@
   "d3720861e5": "I count back / to the *start*. / I count on to the *end*. | The start is [7]. / The end is [17].",
   "775c0d91ab": "I *count on* / and count back. | [8], [9], [10]. / [14], [15], [16].",
   "7f482c5939": "I *count back* / from 11. | 10, 9, [8]. / The start is [8]. / Yousef is [not right].",
-  "c3df1da88a": "I *count on* / 1 for each mark. | 14, 15, [16], / [17], [18]. / The last number is [18]."
+  "c3df1da88a": "I *count on* / 1 for each mark. | 14, 15, [16], / [17], [18]. / The last number is [18].",
+  "de8447fa9a": "Put 12 in any box. / Count on and back. | [10], [11], [12], [13]",
+  "7a0ad2b214": "Count on from 15. / Stop before 20. | [16], [17], [18], [19]"
  }
 }

@@ -487,36 +487,21 @@
   "fill": ["50", "5"]
  },
  "youdo-8": {
-  "goal": "We find: the number with a 3 worth 10 times the 3 in 527.31.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "The 3 in 527.31 is in the tenths place. It is worth 0.3.",
-   "10 times 0.3 is 3. We need a 3 in the ones place.",
-   "In 82.03, the 3 is in the hundredths place: 0.03. No.",
-   "In 4,613.82, the 3 is in the ones place: 3. Yes.",
-   "So circle 4,613.82."
+   "Put a 6 in the ones place: 316. It is worth 6.",
+   "10 × 6 = 60.",
+   "Put a 6 in the tens place: 164. It is worth 60.",
+   "So 164 and 316 work."
   ],
-  "why": "10 times as much means 1 place to the left.",
+  "why": "Each place is worth 10 times the place to its right.",
   "say": [
-   "This 3 is worth 0.3.",
-   "10 times 0.3 is 3.",
-   "We need a 3 in the ones."
+   "1 place to the left",
+   "is 10 times the value.",
+   "164 and 316"
   ],
-  "answer": "4,613.82. Its 3 is worth 3, and 3 is 10 times 0.3.",
-  "pic": {
-   "fp": "izgkwv",
-   "make": [
-    ["Build 527.31 in a chart with number cards. Point to the 3.", {"k": "pv", "cols": "Th H T O . t h", "ring": [[0, "t"]], "rows": ["527.31"]}],
-    ["Put 4,613.82 and 82.03 under it. Keep the decimal points in one line.", {"k": "pv", "cols": "Th H T O . t h", "rows": ["527.31", "4,613.82", "82.03"]}],
-    ["Find the 3 in each number. Which 3 is in the place just left of the tenths?", {"k": "pv", "cols": "Th H T O . t h", "ring": [[0, "t"], [1, "O"], [2, "h"]], "rows": ["527.31", "4,613.82", "82.03"]}]
-   ],
-   "see": [
-    ["Look at 527.31. Find the 3. It is in the tenths. It is worth 0.3.", {"k": "own", "marks": [["ring", 340, 52, 56, 46]], "crop": [-4, 0, 536, 116]}],
-    ["10 times as much is 1 place to the left. 10 times 0.3 is 3.", {"k": "own", "marks": [["ring", 340, 52, 56, 46], ["line", 368, 4, 368, -12, "r"], ["line", 368, -12, 264, -12, "r"], ["arrow", 264, -12, 264, 4, "r"], ["t", 316.0, -28, "× 10", "r", 24]], "crop": [-4, -46, 536, 162]}],
-    ["Find the 3 in 4,613.82. Which place is it in?", [{"k": "own", "marks": [["ring", 340, 52, 56, 46], ["line", 368, 4, 368, -12, "r"], ["line", 368, -12, 264, -12, "r"], ["arrow", 264, -12, 264, 4, "r"], ["t", 316.0, -28, "× 10", "r", 24]], "crop": [-4, -46, 536, 162], "h": 140}, {"k": "pv", "cols": "Th H T O . t h", "ring": [[0, "O"]], "rows": ["4,613.82"]}]],
-    ["Find the 3 in 82.03. Which place is it in?", [{"k": "own", "marks": [["ring", 340, 52, 56, 46], ["line", 368, 4, 368, -12, "r"], ["line", 368, -12, 264, -12, "r"], ["arrow", 264, -12, 264, 4, "r"], ["t", 316.0, -28, "× 10", "r", 24]], "crop": [-4, -46, 536, 162], "h": 140}, {"k": "pv", "cols": "Th H T O . t h", "ring": [[0, "h"]], "rows": ["82.03"]}]],
-    ["So circle the number with a 3 worth 10 times 0.3.", [{"k": "own", "marks": [["ring", 340, 52, 56, 46], ["line", 368, 4, 368, -12, "r"], ["line", 368, -12, 264, -12, "r"], ["arrow", 264, -12, 264, 4, "r"], ["t", 316.0, -28, "× 10", "r", 24]], "crop": [-4, -46, 536, 162], "h": 140}, {"k": "cards", "items": ["4,613.82", "82.03"]}]]
-   ]
-  }
+  "answer": "164 and 316 · 2,650 and 4,063. Check: the first 6 is 1 place more to the left.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? and 316"]}]], "write": [{"k": "eq", "rows": ["? and 316"]}, {"k": "eq", "rows": ["? and 316"]}, {"k": "eq", "rows": ["164 and 316"]}, {"k": "eq", "rows": ["164 and 316", "2,650 and 4,063"]}]}
  },
  "youdo-2": {
   "goal": "We decide: is 800 10 times 80, or 1/10 of 80?",
@@ -682,5 +667,22 @@
    "10"
   ],
   "ask": "Find the value of the 6 in each number. Compare. // A: [600], B: [60], A is [10] times B."
+ },
+ "youdo-11": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Put one 4 in the tens place: 40.",
+   "10 × 40 = 400, so put the other 4 in the hundreds place.",
+   "Put 7 and 2 in the other places.",
+   "So 7,442 works."
+  ],
+  "why": "Each place is worth 10 times the place to its right.",
+  "say": [
+   "The two 4s",
+   "must be next to each other.",
+   "7,442"
+  ],
+  "answer": "7,442 · 4,472 · 2,744. Also 4,427, 7,244 and 2,447. The 4s are side by side.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["7,442", "4,472", "2,744"]}]]}
  }
 }

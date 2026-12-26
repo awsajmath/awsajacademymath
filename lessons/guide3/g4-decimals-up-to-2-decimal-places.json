@@ -147,15 +147,24 @@
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Each counter in Tenths is worth 0.1.",
+   "ask": "How many counters are in the Tenths column?",
    "look_for": {
-    "right": "1: 0.23 · 2: A on the 0.4 mark. B just past 0.5 (3 hundredths). C just after 0. D just before 0.9. · 3: 4 ones (4). 4 hundredths (0.04). 4 tens (40).",
-    "mistake": "Writes 4 tenths for the 4 in 8.04: does not see the 0 in the tenths place."
+    "right": "0.13 · 0.22 · 0.40. Also 0.31 and 0.04. There are 5 decimals.",
+    "mistake": "Writes 0.4 for every way."
    }
   },
   {
    "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 0.23 · 2: A on the 0.4 mark. B just past 0.5 (3 hundredths). C just after 0. D just before 0.9. · 3: 4 ones (4). 4 hundredths (0.04). 4 tens (40). · 4: 0.13 · 0.22 · 0.40. Also 0.31 and 0.04. There are 5 decimals.",
+    "mistake": "Writes 4 tenths for the 4 in 8.04: does not see the 0 in the tenths place."
+   }
+  },
+  {
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 0 ones, 5 tenths and 6 hundredths?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "No full column means 0 tenths.",
    "ask": "What is the shaded part as a decimal?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Look at the column of each digit, not the order.",
    "ask": "What is 6 hundredths and 8 tenths?",
    "look_for": {
@@ -182,16 +191,16 @@
    }
   },
   {
-   "n": 21,
-   "say": "For the greatest, put the biggest card in the ones.",
-   "ask": "What is the greatest number you can make?",
+   "n": 22,
+   "say": "Tenths come first after the point. Then hundredths.",
+   "ask": "Which digit is the hundredths digit?",
    "look_for": {
-    "right": "5.20. 0.25.",
-    "mistake": "Writes 5.02 as the greatest: puts 0 in the tenths, not 2."
+    "right": "3.13 · 3.46 · 3.79. 3.02, 3.13, 3.24, 3.35, 3.46, 3.57, 3.68 or 3.79.",
+    "mistake": "Puts the hundredths digit first."
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "A 0 at the end does not change the value.",
    "ask": "Is 3 tenths equal to 0.03?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Look at the column, not the order of the digits.",
    "ask": "Does 5.08 have 8 tenths?",
    "look_for": {

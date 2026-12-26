@@ -28,6 +28,8 @@
   "f5372b11ac": "Smaller: 9 + ? = 10 first, then 6 + ? = 10.",
   "417716fd74": "Give the first step: 74 + 6 = 80 is written. Student counts 80 to 100 in tens.",
   "86779867e8": "Give the first step: 25 + 25 = 50 is written. Student adds the last 25, then says true or false.",
-  "dcb8678e65": "Prerequisite first: 25 + 25 = 50. Then count on in 25s to 100."
+  "dcb8678e65": "Prerequisite first: 25 + 25 = 50. Then count on in 25s to 100.",
+  "ca4611116d": "Give the first number. The student finds the rest, then tries a different first number.",
+  "5978562a9c": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

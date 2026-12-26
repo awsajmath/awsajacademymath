@@ -221,22 +221,20 @@
   "answer": "637 thousandths (six hundred thirty-seven thousandths)."
  },
  "youdo-8": {
-  "goal": "We find: the expanded form of 6.215, then 6.215 in words.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Write 6.215 in a place value chart.",
-   "Each digit times its place: ones × 1, tenths × 1/10, hundredths × 1/100, thousandths × 1/1000.",
-   "Write each missing digit in its box.",
-   "Words: say the whole number, then \"and\".",
-   "Say the digits after the point as one number, then \"thousandths\".",
-   "So the boxes are 2, 1 and 5. In words: six and two hundred fifteen thousandths."
+   "Put “six” before “and”: 6 ones.",
+   "Put “forty-two thousandths” after “and”.",
+   "42 thousandths is 0 tenths, 4 hundredths and 2 thousandths.",
+   "So six and forty-two thousandths is 6.042."
   ],
-  "why": "Each digit is worth that many of its place: 1, 1/10, 1/100 or 1/1000.",
+  "why": "Thousandths need 3 decimal places.",
   "say": [
-   "Each digit times its place.",
-   "Whole number, then \"and\".",
-   "Then say \"thousandths\"."
+   "The word “and” shows the decimal point.",
+   "six and forty-two thousandths = 6.042"
   ],
-  "answer": "6.215 = 6 × 1 + 2 × 1/10 + 1 × 1/100 + 5 × 1/1000. Six and two hundred fifteen thousandths."
+  "answer": "Six and forty-two thousandths = 6.042 · forty-two and six thousandths = 42.006. These are the only 2 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["six and forty-two thousandths = 6.042", "forty-two and six thousandths = 42.006"]}]]}
  },
  "exit-0": {
   "goal": "We find: 5.093 in expanded form with fractions.",
@@ -491,5 +489,21 @@
   ],
   "answer": "7 + 0.05 + 0.002 = 7.052.",
   "ask": "Write the number. // 7 + 0.05 + 0.002 = [7.052]"
+ },
+ "youdo-11": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "3 decimal places means the last digit is thousandths. Pick 6.",
+   "Pick 1 more digit: 4 ones.",
+   "Put 0 in the tenths and in the hundredths.",
+   "So 4.006 = 4 + 0.006."
+  ],
+  "why": "Expanded form has 1 part for each digit that is not 0.",
+  "say": [
+   "A digit 0 gives no part.",
+   "4.006 = 4 + 0.006"
+  ],
+  "answer": "4.006 = 4 + 0.006 · 0.305 = 0.3 + 0.005. Check: only 2 digits are not 0. One is the thousandths.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = ? + ?"]}]], "write": [{"k": "eq", "rows": ["? = ? + ?"]}, {"k": "eq", "rows": ["? = 4 + ?"]}, {"k": "eq", "rows": ["? = 4 + ?"]}, {"k": "eq", "rows": ["4.006 = 4 + 0.006", "0.305 = 0.3 + 0.005"]}]}
  }
 }

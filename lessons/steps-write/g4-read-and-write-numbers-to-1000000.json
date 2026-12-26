@@ -522,5 +522,39 @@
     ["So circle the fraction with all its parts shaded, no part empty.", "="]
    ]
   }
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "The first part is 500,000.",
+   "Pick 2 more parts: 6,000 and 100.",
+   "Write 0 in the empty places.",
+   "So 500,000 + 6,000 + 100 = 506,100."
+  ],
+  "why": "Each digit that is not 0 makes 1 part.",
+  "say": [
+   "We do not write",
+   "a part for a 0.",
+   "506,100 = 500,000 + 6,000 + 100"
+  ],
+  "answer": "506,100 = 500,000 + 6,000 + 100 · 520,030 = 500,000 + 20,000 + 30. Check: 5 and 2 more digits are not 0.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = 500,000 + ? + ?"]}]], "write": [{"k": "eq", "rows": ["? = 500,000 + ? + ?"]}, {"k": "eq", "rows": ["? = 500,000 + 6,000 + 100"]}, {"k": "eq", "rows": ["? = 500,000 + 6,000 + 100"]}, {"k": "eq", "rows": ["506,100 = 500,000 + 6,000 + 100", "520,030 = 500,000 + 20,000 + 30"]}]}
+ },
+ "youdo-11": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick a word: five. That is 305 thousand.",
+   "Pick a word for after the comma: forty.",
+   "Forty needs 3 digits after the comma: 040.",
+   "So the number is 305,040."
+  ],
+  "why": "There are always 3 digits after the comma.",
+  "say": [
+   "The word thousand",
+   "is where the comma goes.",
+   "three hundred five thousand, forty = 305,040"
+  ],
+  "answer": "Three hundred five thousand, forty = 305,040 · three hundred twenty-one thousand, six hundred = 321,600. Read the number out loud to check.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["three hundred five thousand, ? = ?"]}]], "write": [{"k": "eq", "rows": ["three hundred five thousand, ? = ?"]}, {"k": "eq", "rows": ["three hundred five thousand, forty = ?"]}, {"k": "eq", "rows": ["three hundred five thousand, forty = ?"]}, {"k": "eq", "rows": ["three hundred five thousand, forty = 305,040", "three hundred twenty-one thousand, six hundred = 321,600"]}]}
  }
 }

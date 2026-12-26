@@ -25,6 +25,8 @@
   "55070c4294": "*Time* goes across. / The jumps must be equal. | [True], [true], / [false]: 10 to 20 / is a jump of 10.",
   "816991bc18": "10 cakes / *each hour*. | 3 × 10 = [30] cakes. / 5 × 10 = [50] cakes.",
   "01ad7ddbdc": "I go *across*, / then up. | I plot [(1, 3)], [(2, 5)], / [(3, 4)] and [(4, 8)].",
-  "415999f9f8": "The jumps / are *equal*. / Each jump is 10. | 30, [40], 50, / [60], 70."
+  "415999f9f8": "The jumps / are *equal*. / Each jump is 10. | 30, [40], 50, / [60], 70.",
+  "f945991cc7": "The line must go up every day. | Day 1: [4] cm Day 2: / [6] cm Day 3: [9] cm",
+  "ee56046d07": "Every jump on the *scale* / must be the same size. | [10]s: [6] jumps"
  }
 }

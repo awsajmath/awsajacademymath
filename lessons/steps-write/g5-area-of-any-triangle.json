@@ -139,35 +139,20 @@
   "fill": ["3", "3"]
  },
  "youdo-6": {
-  "goal": "We find: the height of the triangle.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The triangle is half of a rectangle. The rectangle is 2 × 24 = 48 square cm.",
-   "Base times height is the rectangle: 12 × ? = 48.",
-   "So 48 ÷ 12 = 4. The height is 4 cm."
+   "The rectangle is 2 × 18 = 36 square cm.",
+   "9 × 4 = 36.",
+   "36 ÷ 2 = 18.",
+   "So base 9 cm and height 4 cm works."
   ],
-  "why": "Double the triangle to get the rectangle. Then divide by the base to find the other side.",
+  "why": "A triangle is half of base × height.",
   "say": [
-   "The triangle is half.",
-   "The rectangle is 48.",
-   "I divide by 12."
+   "The rectangle is 2 times the triangle.",
+   "9 × 4 ÷ 2 = 18"
   ],
-  "answer": "The height is 4 cm.",
-  "pic": {
-   "fp": "q4lm4o",
-   "make": [
-    ["Cut out 2 equal paper triangles. Each one has an area of 24 squares.", {"k": "shape", "shapes": [{"p": [[0, 0], [12, 0], [5, 4]], "c": "o", "t": "24 squares"}, {"p": [[0, 0], [12, 0], [5, 4]], "c": "g", "t": "24 squares"}]}],
-    ["Cut the 2nd one down from the top corner. The 2 pieces fill the corners: 2 × 24 = 48 squares.", {"k": "grid", "noax": true, "x": [0, 12], "y": [0, 4], "polys": [{"p": [[0, 0], [12, 0], [5, 4]], "c": "o"}, {"p": [[0, 0], [5, 4], [0, 4]], "c": "g"}, {"p": [[12, 0], [12, 4], [5, 4]], "c": "g"}]}],
-    ["Take 48 square tiles. The base is 12. Put 12 tiles in the first row.", {"k": "arr", "r": 1, "c": 12, "as": "sq", "top": "12"}],
-    ["Make more rows of 12 until all 48 tiles are used. Count the rows.", {"k": "arr", "r": 4, "c": 12, "as": "sq", "top": "12", "side": "?"}]
-   ],
-   "see": [
-    ["Draw the triangle. The base is 12 cm. We do not know the height.", {"k": "shape", "shapes": [{"p": [[0, 0], [12, 0], [5, 4]], "c": "o", "t": "24 square cm", "sides": ["12 cm", "", ""], "cut": [[5, 0, 5, 4, "?"]]}]}],
-    ["Draw a rectangle around it. The triangle is half, and the rectangle is 2 × 24 = 48.", {"k": "grid", "noax": true, "x": [0, 12], "y": [0, 4], "polys": [{"p": [[0, 0], [12, 0], [12, 4], [0, 4]], "c": "g", "dash": true}, {"p": [[0, 0], [12, 0], [5, 4]], "c": "o", "t": "24"}]}],
-    ["How many rows of 12 make 48? Count in 12s: 12, 24, 36, 48.", {"k": "line", "lo": 0, "hi": 48, "step": 12, "lab": 12, "jumps": [[0, 12, "12"], [12, 24, "12"], [24, 36, "12"], [36, 48, "12"]]}],
-    ["So count the rows of 12. That is the height in cm.", [{"k": "arr", "r": 4, "c": 12, "as": "sq", "top": "12", "side": "?"}, {"k": "eq", "rows": ["12 × ? = 48"]}]]
-   ]
-  },
-  "fill": ["4", "4"]
+  "answer": "9 × 4 ÷ 2 = 18 · 12 × 3 ÷ 2 = 18 · 6 × 6 ÷ 2 = 18. Check: base × height is 36.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × ? ÷ 2 = 18"]}]], "write": [{"k": "eq", "rows": ["? × ? ÷ 2 = 18"]}, {"k": "eq", "rows": ["9 × 4 ÷ 2 = 18"]}, {"k": "eq", "rows": ["9 × 4 ÷ 2 = 18"]}, {"k": "eq", "rows": ["9 × 4 ÷ 2 = 18", "12 × 3 ÷ 2 = 18", "6 × 6 ÷ 2 = 18"]}]}
  },
  "warm-3": {
   "goal": "We find: 3/4 of 20.",
@@ -530,37 +515,20 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the area of the triangle.",
+  "goal": "We find: one that works.",
   "steps": [
-   "The base is 4 cm. The height is 6 cm. It is outside.",
-   "The rectangle is 4 × 6 = 24.",
-   "So 24 ÷ 2 = 12. The area of the triangle is 12 square cm."
+   "6 × height ÷ 2 = 12, so 6 × height = 24.",
+   "6 × 4 = 24, so the height is 4.",
+   "Draw a base of 6. Put the top point 4 squares up.",
+   "So any top point 4 squares up works."
   ],
-  "why": "The height can be outside. It must make a square corner with the line of the base.",
+  "why": "The area depends only on the base and the height.",
   "say": [
-   "The height is outside.",
-   "4 times 6 is 24.",
-   "Half of 24 is 12."
+   "Same base and same height: same area.",
+   "Any top point 4 squares up works."
   ],
-  "answer": "4 × 6 ÷ 2 = 12 square cm.",
-  "pic": {
-   "fp": "5ju9f7",
-   "make": [
-    ["Cut 2 equal triangles from 1 cm grid paper. Base 4 squares, top point 6 squares up.", {"k": "grid", "x": [0, 15], "y": [0, 6], "noax": true, "polys": [{"p": [[0, 0], [4, 0], [7, 6]], "c": "y"}, {"p": [[8, 0], [12, 0], [15, 6]], "c": "b"}], "arrows": [[0, 0, 4, 0, "4 cm"], [8, 0, 12, 0, "4 cm"], [7, 0, 7, 6, "6 cm"]]}],
-    ["Turn the second triangle around. Join the 2 long sides.", {"k": "grid", "x": [0, 7], "y": [0, 6], "noax": true, "polys": [{"p": [[0, 0], [4, 0], [7, 6]], "c": "y"}, {"p": [[0, 0], [7, 6], [3, 6]], "c": "b"}], "arrows": [[0, 0, 4, 0, "4 cm"]]}],
-    ["Cut off the green piece, straight down. Slide it to the other side.", {"k": "grid", "x": [0, 7], "y": [0, 6], "noax": true, "polys": [{"p": [[0, 0], [3, 0], [3, 6]], "c": "g", "dash": true}, {"p": [[3, 0], [4, 0], [7, 6], [3, 6]], "c": "w"}, {"p": [[4, 0], [7, 0], [7, 6]], "c": "g"}], "arrows": [[1.8, 1.2, 5.8, 1.2]]}],
-    ["Now it is a rectangle, 4 by 6. The 2 triangles fill it.", {"k": "grid", "x": [0, 7], "y": [0, 6], "noax": true, "polys": [{"p": [[3, 0], [7, 0], [7, 6], [3, 6]], "c": "w"}], "arrows": [[3, 0, 7, 0, "4 cm"], [3, 0, 3, 6, "6 cm"]]}]
-   ],
-   "see": [
-    ["Find the base. The triangle stands on the 4 cm side.", {"k": "own", "marks": [["line", 78, 198, 182, 198, "r"], ["ring", 86, 205, 90, 38], ["fill", 266, 130, 90, 34, "w"], ["t", 302, 144, "6 cm", "n", 26]], "crop": [30, 24, 330, 226]}],
-    ["Go on along the base. The dashed height, 6 cm, is outside. It still makes a square corner.", {"k": "own", "marks": [["line", 78, 198, 260, 198, "r"], ["line", 260, 198, 260, 42, "r"], ["ring", 236, 174, 32, 32], ["fill", 266, 130, 90, 34, "w"], ["t", 302, 144, "6 cm", "n", 26]], "crop": [30, 24, 330, 226]}],
-    ["Add a second equal triangle. Both triangles together have base 4 cm and height 6 cm.", {"k": "own", "marks": [["path", "M78,198 L182,198 L260,42 L156,42 Z", "b"], ["path", "M78,198 L182,198 L260,42 Z", "r"], ["fill", 266, 130, 90, 34, "w"], ["t", 302, 144, "6 cm", "n", 26]], "crop": [30, 24, 330, 226]}],
-    ["The blue rectangle has the same base and height. 4 × 6 = ?", {"k": "own", "marks": [["path", "M156,198 L260,198 L260,42 L156,42 Z", "b"], ["path", "M78,198 L182,198 L260,42 Z", "r"], ["fill", 266, 130, 90, 34, "w"], ["t", 302, 144, "6 cm", "n", 26], ["t", 92, 60, "4 × 6 = ?", "b", 20]], "crop": [30, 24, 330, 226]}],
-    ["4 × 6 = 24. The rectangle is 24 square cm. This is 2 triangles.", {"k": "own", "marks": [["path", "M156,198 L260,198 L260,42 L156,42 Z", "b"], ["path", "M78,198 L182,198 L260,42 Z", "r"], ["fill", 266, 130, 90, 34, "w"], ["t", 302, 144, "6 cm", "n", 26], ["t", 92, 60, "4 × 6 = 24", "b", 20]], "crop": [30, 24, 330, 226]}],
-    ["So find half of 24. Write the area of 1 triangle.", [{"k": "own", "marks": [["path", "M78,198 L182,198 L260,42 Z", "r"], ["fill", 266, 130, 90, 34, "w"], ["t", 320, 144, "6 cm", "n", 26]], "h": 170, "crop": [30, 24, 330, 226]}, {"k": "eq", "rows": ["4 × 6 ÷ 2 = ? square cm"]}]]
-   ]
-  },
-  "fill": ["12"]
+  "answer": "The height is 4. The top point can move left or right.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M45.25 199.25L280.75 199.25L123.75 42.25z", "r"], ["path", "M123.75 42.25L123.75 199.25", "k"], ["t", 143.375, 140.375, 4, "k", 24], ["t", 163.0, 218.875, 6, "k", 24], ["path", "M320 199.25L555.5 199.25L594.75 42.25z", "b"], ["path", "M594.75 42.25L594.75 199.25", "k"], ["t", 614.375, 120.75, 4, "k", 24], ["t", 437.75, 218.875, 6, "k", 24]]}]}
  },
  "exit-0": {
   "goal": "We find: the area of the triangle.",

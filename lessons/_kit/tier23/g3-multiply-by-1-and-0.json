@@ -33,6 +33,8 @@
   "297dff6463": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "d1320f2bde": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "423f519385": "Smaller: 2 + 1 first, then 12 + 1. Say the number after.",
-  "83f08ae2c0": "Smaller: 2 plates of 1 first (2 × 1 = 2). Then 6 plates."
+  "83f08ae2c0": "Smaller: 2 plates of 1 first (2 × 1 = 2). Then 6 plates.",
+  "1bb4eb5ea5": "Give the first number. The student finds the rest, then tries a different first number.",
+  "3d25735a07": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

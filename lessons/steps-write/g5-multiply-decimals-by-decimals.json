@@ -371,36 +371,36 @@
   "fill": ["0.06"]
  },
  "youdo-5": {
-  "boxes": ["3.60", "1.40"],
-  "goal": "We find: Esraa's change.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Cost: 2.40 × 1.5. Use whole numbers: 24 × 15 = 360.",
-   "Tenths × tenths = hundredths. 360 hundredths = 3.60. The cost is QR 3.60.",
-   "Esraa pays QR 5. Take the cost away.",
-   "So 5 − 3.60 = 1.40. The change is QR 1.40."
+   "Try 1.5 m.",
+   "32 × 15 = 480.",
+   "So 3.20 × 1.5 = 4.80. This is less than 5.",
+   "So Omar can buy 1.5 m for QR 4.80."
   ],
-  "why": "The cost and the change make QR 5 together.",
+  "why": "The cost is the price of 1 m × the number of meters.",
   "say": [
-   "The cost is QR 3.60.",
-   "Take the cost from QR 5.",
-   "The change is QR 1.40."
+   "The cost cannot be",
+   "more than QR 5.",
+   "1.5 m costs QR 4.80"
   ],
-  "answer": "The cost is QR 3.60 and the change is QR 1.40.",
-  "pic": {
-   "fp": "1dkzass",
-   "make": [
-    ["Put out the price of 1 m: QR 2.40.", {"k": "money", "items": ["QR 1", "QR 1", "25 dh", "10 dh", "5 dh"]}],
-    ["Add half of it for half a meter: QR 1.20. Now you have the cost.", {"k": "money", "items": ["QR 1", "QR 1", "25 dh", "10 dh", "5 dh", "QR 1", "10 dh", "10 dh"]}],
-    ["Take QR 5 in small money. Take away the cost, QR 3.60. Count what is left.", {"k": "money", "items": ["QR 1", "25 dh", "10 dh", "5 dh", "QR 1", "QR 1", "QR 1", "50 dh", "10 dh"], "x": 5}]
-   ],
-   "see": [
-    ["Read the story two times. Circle QR 2.40, 1.5 m and QR 5.", {"k": "story", "nums": ["QR 2.40", "1.5 m", "QR 5"], "q": "How much change does Esraa get?"}],
-    ["1 m costs 2.40. Half a meter costs half of it: 1.20.", {"k": "bar", "rows": [{"parts": [[2.4, "2.40", "o"], [1.2, "1.20", "g"]], "top": "?", "under": [[0, 0, "1 m"], [1, 1, "half m"]]}]}],
-    ["Put the 2 parts together. The cost is 2.40 + 1.20 = 3.60.", {"k": "bar", "rows": [{"parts": [[2.4, "2.40", "o"], [1.2, "1.20", "g"]], "top": "3.60", "under": [[0, 0, "1 m"], [1, 1, "half m"]]}]}],
-    ["Esraa pays QR 5. The bar for the cost is shorter. The gap is the change.", {"k": "bar", "rows": [{"lab": "Pays", "parts": [[5, "QR 5", "y"]]}, {"lab": "Cost", "parts": [[3.6, "3.60", "o"], [1.4, "?", "w", "d"]]}]}],
-    ["So count on from 3.60 to 5. Add the 2 jumps to find the change.", [{"k": "bar", "rows": [{"lab": "Pays", "parts": [[5, "QR 5", "y"]]}, {"lab": "Cost", "parts": [[3.6, "3.60", "o"], [1.4, "?", "w", "d"]]}]}, {"k": "line", "lo": 3.6, "hi": 5, "step": 0.2, "lab": [3.6, 4, 5], "jumps": [[3.6, 4, "0.40"], [4, 5, "1"]]}]]
-   ]
-  },
-  "fill": ["1.40"]
+  "answer": "1.5 m costs QR 4.80. The length can be 1.1, 1.2, 1.3, 1.4 or 1.5 m.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1.5 m costs QR ?"]}]], "write": [{"k": "eq", "rows": ["1.5 m costs QR ?"]}, {"k": "eq", "rows": ["1.5 m costs QR ?"]}, {"k": "eq", "rows": ["1.5 m costs QR 4.80"]}, {"k": "eq", "rows": ["1.5 m costs QR 4.80"]}]}
+ },
+ "youdo-6": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "0.24 is 24 hundredths.",
+   "Tenths × tenths = hundredths.",
+   "Find 2 digits that multiply to 24: 3 and 8.",
+   "So 0.3 × 0.8 = 0.24."
+  ],
+  "why": "The whole-number fact gives the hundredths.",
+  "say": [
+   "Tenths × tenths make hundredths.",
+   "0.3 × 0.8 = 0.24"
+  ],
+  "answer": "0.3 × 0.8 = 0.24 · 0.4 × 0.6 = 0.24 · 0.6 × 0.4 = 0.24. 0.8 × 0.3 works too. There are 4 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["0.? × 0.? = 0.24"]}]], "write": [{"k": "eq", "rows": ["0.? × 0.? = 0.24"]}, {"k": "eq", "rows": ["0.? × 0.? = 0.24"]}, {"k": "eq", "rows": ["0.3 × 0.8 = 0.24"]}, {"k": "eq", "rows": ["0.3 × 0.8 = 0.24", "0.4 × 0.6 = 0.24", "0.6 × 0.4 = 0.24"]}]}
  }
 }

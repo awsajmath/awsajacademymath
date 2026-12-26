@@ -1,266 +1,33 @@
 {
  "slug": "g5-formulae",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we write and use formulas.",
-   "ask": "What is a formula?",
-   "look_for": {
-    "right": "A rule with letters and an = sign.",
-    "mistake": "Thinking any expression is a formula."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes on your own.",
-   "ask": "What is 3 fourths of 12?",
-   "look_for": {
-    "right": "1: 63 · 2: 6,500 · 3: 50° · 4: 9",
-    "mistake": "Writes 3 for 4: finds 1/4 of 12 and stops, not taking 3 parts."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Check each box and fix any mistake.",
-   "ask": "What is the other angle on a straight line with 130°?",
-   "look_for": {
-    "right": "1: 63 · 2: 6,500 · 3: 50° · 4: 9",
-    "mistake": "Writes 230° for 3: takes 130 from 360, not from 180."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Last lesson we learned to substitute a number for a letter, and today we use a formula.",
-   "ask": "What did we learn last lesson?",
-   "look_for": {
-    "right": "We learned to substitute a number for a letter.",
-    "mistake": "Names today’s lesson, not last lesson."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "If a = 10 and b = 4, what is 3a + b?",
-   "look_for": {
-    "right": "5: 34 · 6: × 2 · 7: 24 cm²",
-    "mistake": "Writes 314 for 5: reads 3a as 310, not 3 × 10."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Check your answers and check the ones you got right.",
-   "ask": "What is the rule for squares and circles?",
-   "look_for": {
-    "right": "5: 34 · 6: × 2 · 7: 24 cm²",
-    "mistake": "Says + 1 for 6: looks only at 1 square and 2 circles."
-   }
-  },
-  {
-   "n": 7,
-   "say": "Say what each letter stands for, then substitute.",
-   "ask": "What does l stand for in l = 8s?",
-   "look_for": {
-    "right": "Legs.",
-    "mistake": "Mixing up which letter is spiders and which is legs."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Each square has 2 circles.",
-   "ask": "What is the formula for c?",
-   "look_for": {
-    "right": "2s",
-    "mistake": "Writes s = 2c: puts the 2 with the wrong letter."
-   }
-  },
-  {
-   "n": 9,
-   "say": "QR 10 is paid 1 time. QR 3 is paid each visit.",
-   "ask": "What is the cost of 2 visits?",
-   "look_for": {
-    "right": "c = 3v + 10; QR 34",
-    "mistake": "Writes 13v: adds the 10 and the 3."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Multiply first, then add 3.",
-   "ask": "What is the cost for 4 hours?",
-   "look_for": {
-    "right": "36; QR 39",
-    "mistake": "Writes QR 63: adds 4 + 3 first, then multiplies by 9."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Talk to your partner about who is right and why.",
-   "ask": "What is 4 × 6?",
-   "look_for": {
-    "right": "Aisha: 24 cm",
-    "mistake": "Jassim: adds 4 and 6."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Let's remember what a formula must have.",
-   "ask": "Which is a formula?",
-   "look_for": {
-    "right": "b) y = 2x + 5 (it has an = sign)",
-    "mistake": "Circles d) 9h + 3: it has letters but no = sign."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Try it with 1 spider.",
-   "ask": "Is Saad right?",
-   "look_for": {
-    "right": "False. 1 spider has 8 legs, so l = 8s.",
-    "mistake": "Says True: does not check what s and l stand for."
-   }
-  },
-  {
-   "n": 14,
-   "say": "QR 5 to start, then QR 2 each day.",
-   "ask": "What is the formula?",
-   "look_for": {
-    "right": "2d + 5",
-    "mistake": "Writes 5d + 2: multiplies the start cost by the days."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "What does 8s mean?",
-   "look_for": {
-    "right": "24",
-    "mistake": "Writes 83: puts 8 and 3 side by side."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "What does lw mean?",
-   "look_for": {
-    "right": "21 cm²",
-    "mistake": "Adds: writes 10 cm²."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "What do you do to s each time?",
-   "look_for": {
-    "right": "8",
-    "mistake": "Adds 2, not multiplies by 2."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Now try this one on your own.",
-   "ask": "How many legs do 2 ants have?",
-   "look_for": {
-    "right": "6a",
-    "mistake": "Writes a + 6: adds, not multiplies."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Now try this one on your own.",
-   "ask": "What does 9h mean?",
-   "look_for": {
-    "right": "18",
-    "mistake": "Adds 9 + 2 + 3: writes 14."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Now try this one on your own.",
-   "ask": "What does 5p mean?",
-   "look_for": {
-    "right": "50",
-    "mistake": "Writes 5 + 10 + 20 = 35."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Now try this one on your own.",
-   "ask": "What does 9h mean?",
-   "look_for": {
-    "right": "39",
-    "mistake": "Circles True: adds 9 and 4, not multiplies."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Now try this one on your own.",
-   "ask": "How do you find the perimeter of a square?",
-   "look_for": {
-    "right": "P = 4t and A = t × t",
-    "mistake": "Circles P = t + 4."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is c when h = 2?",
-   "look_for": {
-    "right": "1: 24 · 2: 21 cm² · 3: 8 · 20 · 50 · 4: 6a · 5: 18; 21 · 6: 50; QR 70 · 7: 39 · False: 9 times 4 is 36, then add 3 · 8: P = 4t and A = t × t",
-    "mistake": "Writes 45 for 5: adds 2 + 3 first, then multiplies by 9."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is c when h = 5?",
-   "look_for": {
-    "right": "1: 2k + 3 · 2: 45; 48",
-    "mistake": "Writes 72 for 2: adds 5 + 3 first, then multiplies by 9."
-   }
-  },
-  {
-   "n": 25,
-   "say": "w = 4c means 4 times c.",
-   "ask": "How many wheels does 1 car have?",
-   "look_for": {
-    "right": "w = 24",
-    "mistake": "Writes 46: puts the 4 and the 6 side by side."
-   }
-  },
-  {
-   "n": 26,
-   "say": "A square has 4 equal sides.",
-   "ask": "What is 4 × 9?",
-   "look_for": {
-    "right": "P = 36 cm",
-    "mistake": "Writes 13: adds 4 and 9."
-   }
-  },
-  {
-   "n": 27,
-   "say": "Each bicycle has 2 wheels.",
-   "ask": "How many wheels on 3 bicycles?",
-   "look_for": {
-    "right": "w = 2b",
-    "mistake": "Writes b + 2."
-   }
-  },
-  {
-   "n": 28,
-   "say": "Multiply first. Then add 6.",
-   "ask": "What is 4 × 5?",
-   "look_for": {
-    "right": "20; 26",
-    "mistake": "Writes 44: adds 5 + 6 first, then × 4."
-   }
-  },
-  {
-   "n": 29,
-   "say": "Put 5 in place of s.",
-   "ask": "What is 8 × 5?",
-   "look_for": {
-    "right": "40",
-    "mistake": "Writes 85: puts the 8 and the 5 side by side, not 8 × 5."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we write and use formulas.", "ask": "What is a formula?", "look_for": {"right": "A rule with letters and an = sign.", "mistake": "Thinking any expression is a formula."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 3 fourths of 12?", "look_for": {"right": "1: 63 · 2: 6,500 · 3: 50° · 4: 9", "mistake": "Writes 3 for 4: finds 1/4 of 12 and stops, not taking 3 parts."}},
+  {"n": 3, "say": "Check each box and fix any mistake.", "ask": "What is the other angle on a straight line with 130°?", "look_for": {"right": "1: 63 · 2: 6,500 · 3: 50° · 4: 9", "mistake": "Writes 230° for 3: takes 130 from 360, not from 180."}},
+  {"n": 4, "say": "Last lesson we learned to substitute a number for a letter, and today we use a formula.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to substitute a number for a letter.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 5, "say": "Answer the 3 checks on your own.", "ask": "If a = 10 and b = 4, what is 3a + b?", "look_for": {"right": "5: 34 · 6: × 2 · 7: 24 cm²", "mistake": "Writes 314 for 5: reads 3a as 310, not 3 × 10."}},
+  {"n": 6, "say": "Check your answers and check the ones you got right.", "ask": "What is the rule for squares and circles?", "look_for": {"right": "5: 34 · 6: × 2 · 7: 24 cm²", "mistake": "Says + 1 for 6: looks only at 1 square and 2 circles."}},
+  {"n": 7, "say": "Say what each letter stands for, then substitute.", "ask": "What does l stand for in l = 8s?", "look_for": {"right": "Legs.", "mistake": "Mixing up which letter is spiders and which is legs."}},
+  {"n": 8, "say": "Each square has 2 circles.", "ask": "What is the formula for c?", "look_for": {"right": "2s", "mistake": "Writes s = 2c: puts the 2 with the wrong letter."}},
+  {"n": 9, "say": "QR 10 is paid 1 time. QR 3 is paid each visit.", "ask": "What is the cost of 2 visits?", "look_for": {"right": "c = 3v + 10; QR 34", "mistake": "Writes 13v: adds the 10 and the 3."}},
+  {"n": 10, "say": "Multiply first, then add 3.", "ask": "What is the cost for 4 hours?", "look_for": {"right": "36; QR 39", "mistake": "Writes QR 63: adds 4 + 3 first, then multiplies by 9."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 4 × 6?", "look_for": {"right": "Aisha: 24 cm", "mistake": "Jassim: adds 4 and 6."}},
+  {"n": 12, "say": "Let's remember what a formula must have.", "ask": "Which is a formula?", "look_for": {"right": "b) y = 2x + 5 (it has an = sign)", "mistake": "Circles d) 9h + 3: it has letters but no = sign."}},
+  {"n": 13, "say": "Try it with 1 spider.", "ask": "Is Saad right?", "look_for": {"right": "False. 1 spider has 8 legs, so l = 8s.", "mistake": "Says True: does not check what s and l stand for."}},
+  {"n": 14, "say": "QR 5 to start, then QR 2 each day.", "ask": "What is the formula?", "look_for": {"right": "2d + 5", "mistake": "Writes 5d + 2: multiplies the start cost by the days."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "What does 8s mean?", "look_for": {"right": "24", "mistake": "Writes 83: puts 8 and 3 side by side."}},
+  {"n": 16, "say": "Now try this one on your own.", "ask": "What does lw mean?", "look_for": {"right": "21 cm²", "mistake": "Adds: writes 10 cm²."}},
+  {"n": 17, "say": "Now try this one on your own.", "ask": "What do you do to s each time?", "look_for": {"right": "8", "mistake": "Adds 2, not multiplies by 2."}},
+  {"n": 18, "say": "Now try this one on your own.", "ask": "How many legs do 2 ants have?", "look_for": {"right": "6a", "mistake": "Writes a + 6: adds, not multiplies."}},
+  {"n": 19, "say": "Now try this one on your own.", "ask": "What does 9h mean?", "look_for": {"right": "18", "mistake": "Adds 9 + 2 + 3: writes 14."}},
+  {"n": 20, "say": "Now try this one on your own.", "ask": "What does 5p mean?", "look_for": {"right": "50", "mistake": "Writes 5 + 10 + 20 = 35."}},
+  {"n": 21, "say": "Now try this one on your own.", "ask": "What does 9h mean?", "look_for": {"right": "39", "mistake": "Circles True: adds 9 and 4, not multiplies."}},
+  {"n": 22, "say": "5p means 5 × p. Then add 20.", "ask": "What is c when p = 4?", "look_for": {"right": "P = 1, c = 25 · p = 2, c = 30 · p = 3, c = 35. p = 4 does not work: c is 40.", "mistake": "Adds 5 + p + 20."}},
+  {"n": 23, "say": "Check your answers and fix any mistakes.", "ask": "What is c when h = 2?", "look_for": {"right": "1: 24 · 2: 21 cm² · 3: 8 · 20 · 50 · 4: 6a · 5: 18; 21 · 6: 50; QR 70 · 7: 39 · False: 9 times 4 is 36, then add 3 · 8: P = 1, c = 25 · p = 2, c = 30 · p = 3, c = 35. p = 4 does not work: c is 40.", "mistake": "Writes 45 for 5: adds 2 + 3 first, then multiplies by 9."}},
+  {"n": 24, "say": "Do the exit ticket on your own, then check how you feel.", "ask": "What is c when h = 5?", "look_for": {"right": "1: 2k + 3 · 2: 45; 48", "mistake": "Writes 72 for 2: adds 5 + 3 first, then multiplies by 9."}},
+  {"n": 25, "say": "w = 4c means 4 times c.", "ask": "How many wheels does 1 car have?", "look_for": {"right": "w = 24", "mistake": "Writes 46: puts the 4 and the 6 side by side."}},
+  {"n": 26, "say": "A square has 4 equal sides.", "ask": "What is 4 × 9?", "look_for": {"right": "P = 36 cm", "mistake": "Writes 13: adds 4 and 9."}},
+  {"n": 27, "say": "Each bicycle has 2 wheels.", "ask": "How many wheels on 3 bicycles?", "look_for": {"right": "w = 2b", "mistake": "Writes b + 2."}},
+  {"n": 28, "say": "Multiply first. Then add 6.", "ask": "What is 4 × 5?", "look_for": {"right": "20; 26", "mistake": "Writes 44: adds 5 + 6 first, then × 4."}},
+  {"n": 29, "say": "Put 4 for s. The answer must be 20.", "ask": "What is 3 × 4? How many more to 20?", "look_for": {"right": "C = 3s + 8 · c = 4s + 4 · c = 2s + 12. Also s + 16, or 5s + 0.", "mistake": "Writes 4s + 20 and does not check."}}
+ ]}

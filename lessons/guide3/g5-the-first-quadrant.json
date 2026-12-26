@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "All sides of a square are the same length.",
-   "ask": "What is your answer?",
+   "say": "Choose a side length. Count across, then up or down.",
+   "ask": "How long is the first side?",
    "look_for": {
-    "right": "(9, 2) and (9, 6), or (1, 2) and (1, 6)",
-    "mistake": "Making a rectangle, e.g."
+    "right": "(7, 4), (7, 7), (4, 7) · (2, 4), (2, 2), (4, 2). Check: all 4 sides are the same length.",
+    "mistake": "Draws a rectangle with 2 different side lengths."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How long is each side of the square in 3?",
    "look_for": {
-    "right": "1: A (4, 7) · B (8, 2) · 2: P: across 3, up 8. Q: across 6, up 2. R: across 5, up 5. · 3: D (0, 7) · E (5, 0) · 4: x across, y up, origin (0, 0), axes 0 to 10. A: across 8, up 9. E: on the y-axis, up 5. · 5: (9, 2) and (9, 6), or (1, 2) and (1, 6)",
+    "right": "1: A (4, 7) · B (8, 2) · 2: P: across 3, up 8. Q: across 6, up 2. R: across 5, up 5. · 3: D (0, 7) · E (5, 0) · 4: x across, y up, origin (0, 0), axes 0 to 10. A: across 8, up 9. E: on the y-axis, up 5. · 5: (7, 4), (7, 7), (4, 7) · (2, 4), (2, 2), (4, 2). Check: all 4 sides are the same length.",
     "mistake": "Writing A (7, 4) for 1: goes up first."
    }
   },
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "The red corner lines up with 2 of the corners.",
-   "ask": "Which corner has the same x as the red one?",
+   "say": "Start with 0 across. Then try 1 across.",
+   "ask": "If you go 1 across, how far up?",
    "look_for": {
-    "right": "(12, 6): same x as (12, 10), same y as (4, 6).",
-    "mistake": "Writes (4, 10): finds the corner across from red, not the red one."
+    "right": "There are 6 points: (0, 5), (1, 4), (2, 3), (3, 2), (4, 1), (5, 0). (0, 5), (1, 4), (2, 3), (3, 2), (4, 1), (5, 0).",
+    "mistake": "Forgets the points on the axes."
    }
   }
  ]

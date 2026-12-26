@@ -437,41 +437,21 @@
   "fill": ["8"]
  },
  "youdo-6": {
-  "goal": "We find: how many more points Khadija needs.",
+  "goal": "We find: our own problem that works.",
   "steps": [
-   "Khadija has 6, then gets 3: 6 + 3 = 9.",
-   "Khadija needs 10. A full ten frame is 10.",
-   "Count the empty boxes.",
-   "So 9 + 1 = 10. Khadija needs 1 more point."
+   "Draw 3 cookies for Mona.",
+   "Draw 2 cookies for Omar.",
+   "Count all: 5.",
+   "So 3 + 2 = 5 cookies."
   ],
-  "why": "The empty boxes show how many more to 10.",
+  "why": "We add to find how many in total.",
   "say": [
-   "6 add 3 is 9.",
-   "9 and 1 more is 10.",
-   "Khadija needs 1 more point."
+   "Draw 2 groups.",
+   "Count how many in total.",
+   "3 + 2 = 5"
   ],
-  "answer": "6 + 3 = 9. 9 + 1 = 10. Khadija needs 1 more point.",
-  "pic": {
-   "fp": "1f7b2l7",
-   "make": [
-    ["Put 6 red counters on a ten frame.", {"k": "gk", "p": [["tf", 6, 0]]}],
-    ["Khadija gets 3 more. Put 3 blue counters.", {"k": "gk", "p": [["tf", 6, 3]]}],
-    ["Khadija needs 10. A full frame is 10. Fill it.", {"k": "gk", "p": [["tf", 6, 3], ["eq", "9 + [?] = 10", 44]]}]
-   ],
-   "see": [
-    ["Read it two times. Teacher reads, class says it back. Point to the red, then the yellow counters.", {"k": "own", "crop": [-4, -4, 246, 108]}],
-    ["Count the red counters. This is 6.", {"k": "own", "crop": [-4, -4, 246, 108], "marks": [["path", "M4,4 H234 V50 H4 Z", "b"], ["path", "M4,50 H50 V96 H4 Z", "b"], ["t", 27, 27, "1", "w", 26], ["t", 73, 27, "2", "w", 26], ["t", 119, 27, "3", "w", 26], ["t", 165, 27, "4", "w", 26], ["t", 211, 27, "5", "w", 26], ["t", 27, 73, "6", "w", 26]]}],
-    ["Count on the yellow counters: 7, 8, 9.", {"k": "own", "crop": [-4, -4, 246, 108], "marks": [["t", 73, 73, "7", "k", 26], ["t", 119, 73, "8", "k", 26], ["t", 165, 73, "9", "k", 26]]}],
-    ["A full ten frame is 10. Look for empty boxes.", {"k": "own", "crop": [-4, -4, 246, 108], "marks": [["t", 211, 73, "?", "b", 34]]}],
-    ["So write how many more points Khadija needs.", [{"k": "own", "crop": [-4, -4, 246, 108]}, {"k": "gk", "p": [["eq", "9 + [?] = 10", 44]]}]]
-   ],
-   "write": [
-    {"k": "own", "crop": [-4, -4, 246, 108], "marks": [["t", 73, 73, "7", "k", 26], ["t", 119, 73, "8", "k", 26], ["t", 165, 73, "9", "k", 26]]},
-    {"k": "own", "crop": [-4, -4, 246, 108]},
-    {"k": "own", "crop": [-4, -4, 246, 108], "marks": [["t", 211, 73, "?", "b", 34]]},
-    [{"k": "own", "marks": [["path", "M210,73 a1,1 0 1 0 2,0 a1,1 0 1 0 -2,0", "b"], ["path", "M209,73 a2,2 0 1 0 4,0 a2,2 0 1 0 -4,0", "b"], ["path", "M208,73 a3,3 0 1 0 6,0 a3,3 0 1 0 -6,0", "b"], ["path", "M207,73 a4,4 0 1 0 8,0 a4,4 0 1 0 -8,0", "b"], ["path", "M206,73 a5,5 0 1 0 10,0 a5,5 0 1 0 -10,0", "b"], ["path", "M205,73 a6,6 0 1 0 12,0 a6,6 0 1 0 -12,0", "b"], ["path", "M204,73 a7,7 0 1 0 14,0 a7,7 0 1 0 -14,0", "b"], ["path", "M203,73 a8,8 0 1 0 16,0 a8,8 0 1 0 -16,0", "b"], ["path", "M202,73 a9,9 0 1 0 18,0 a9,9 0 1 0 -18,0", "b"], ["path", "M201,73 a10,10 0 1 0 20,0 a10,10 0 1 0 -20,0", "b"], ["path", "M200,73 a11,11 0 1 0 22,0 a11,11 0 1 0 -22,0", "b"], ["path", "M199,73 a12,12 0 1 0 24,0 a12,12 0 1 0 -24,0", "b"], ["path", "M198,73 a13,13 0 1 0 26,0 a13,13 0 1 0 -26,0", "b"], ["path", "M197,73 a14,14 0 1 0 28,0 a14,14 0 1 0 -28,0", "b"], ["path", "M196,73 a15,15 0 1 0 30,0 a15,15 0 1 0 -30,0", "b"], ["path", "M195,73 a16,16 0 1 0 32,0 a16,16 0 1 0 -32,0", "b"], ["t", 211, 73, "10", "w", 22]], "crop": [-4, -4, 246, 108]}, {"k": "gk", "p": [["eq", "9 + {b:1} = 10", 44]]}]
-   ]
-  }
+  "answer": "3 + 2 = 5. The numbers must match the picture. The total is 10 or less.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 + ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 + ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3 + 2 = ?"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M116 80a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "o"], ["line", 136.4, 69.8, 137.0, 69.8, "k"], ["line", 161.9, 65.72, 162.5, 65.72, "k"], ["line", 151.7, 83.4, 152.29999999999998, 83.4, "k"], ["line", 138.1, 95.3, 138.7, 95.3, "k"], ["line", 165.3, 93.6, 165.9, 93.6, "k"], ["paint", "M196 80a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "o"], ["line", 216.4, 69.8, 217.0, 69.8, "k"], ["line", 241.9, 65.72, 242.5, 65.72, "k"], ["line", 231.7, 83.4, 232.29999999999998, 83.4, "k"], ["line", 218.1, 95.3, 218.7, 95.3, "k"], ["line", 245.3, 93.6, 245.9, 93.6, "k"], ["paint", "M156 155a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "o"], ["line", 176.4, 144.8, 177.0, 144.8, "k"], ["line", 201.9, 140.72, 202.5, 140.72, "k"], ["line", 191.7, 158.4, 192.29999999999998, 158.4, "k"], ["line", 178.1, 170.3, 178.7, 170.3, "k"], ["line", 205.3, 168.6, 205.9, 168.6, "k"], ["paint", "M366 80a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "o"], ["line", 386.4, 69.8, 387.0, 69.8, "k"], ["line", 411.9, 65.72, 412.5, 65.72, "k"], ["line", 401.7, 83.4, 402.3, 83.4, "k"], ["line", 388.1, 95.3, 388.70000000000005, 95.3, "k"], ["line", 415.3, 93.6, 415.90000000000003, 93.6, "k"], ["paint", "M446 80a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "o"], ["line", 466.4, 69.8, 467.0, 69.8, "k"], ["line", 491.9, 65.72, 492.5, 65.72, "k"], ["line", 481.7, 83.4, 482.3, 83.4, "k"], ["line", 468.1, 95.3, 468.70000000000005, 95.3, "k"], ["line", 495.3, 93.6, 495.90000000000003, 93.6, "k"], ["t", 190, 218, "Mona", "k", 28], ["t", 440, 218, "Omar", "k", 28]]}, {"k": "eq", "rows": ["3 + 2 = 5"]}]]}
  },
  "youdo-7": {
   "goal": "We decide: do Ahmed and Mo both have 8?",
@@ -536,5 +516,23 @@
   ],
   "answer": "4 + 1 = 5. Then 5 + 5 = 10. There are 10 cars.",
   "pic": {"fp": "lejamg", "make": [["Put 4 red counters and 1 yellow counter for Ali.", {"k": "gk", "p": [["cu", [[4, "r"], [1, "y"]], {"per": 11}]]}], ["Put 5 blue counters for Sara.", {"k": "gk", "p": [["cu", [[4, "r"], [1, "y"]], {"per": 11}], ["cu", [[5, "b"]], {"per": 11}]]}], ["Count Ali's counters. Then count on Sara's.", {"k": "gk", "p": [["cu", [[4, "r"], [1, "y"], [5, "b"]], {"lab": "?", "per": 11}]]}]], "see": [["Read it two times. Teacher reads, class says it back. Point to each color.", {"k": "own", "crop": [-4, -4, 216, 96]}], ["Look at the top row. Count Ali's cars.", {"k": "own", "crop": [-4, -4, 216, 96], "marks": [["path", "M4,4 H204 V44 H4 Z", "b"], ["t", 24, 24, "1", "w", 24], ["t", 64, 24, "2", "w", 24], ["t", 104, 24, "3", "w", 24], ["t", 144, 24, "4", "w", 24], ["t", 184, 24, "5", "k", 24]]}], ["Look at the blue row. Count Sara's cars.", {"k": "own", "crop": [-4, -4, 216, 96], "marks": [["path", "M4,44 H204 V84 H4 Z", "b"], ["t", 24, 64, "1", "w", 24], ["t", 64, 64, "2", "w", 24], ["t", 104, 64, "3", "w", 24], ["t", 144, 64, "4", "w", 24], ["t", 184, 64, "5", "w", 24]]}], ["Start at Ali's 5. Count on 5.", {"k": "own", "crop": [-4, -4, 216, 96], "marks": [["t", 184, 24, "5", "k", 24], ["t", 24, 64, "6", "w", 24], ["t", 64, 64, "7", "w", 24], ["t", 104, 64, "8", "w", 24], ["t", 144, 64, "9", "w", 24], ["t", 184, 64, "?", "w", 24]]}], ["So write the 2 number sentences.", [{"k": "own", "crop": [-4, -4, 216, 96], "h": 150}, {"k": "gk", "p": [["eq", "4 + 1 = [?]", 44], ["eq", "[?] + 5 = [?]", 44]]}]]]}
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Give Sara 5 stickers.",
+   "Count on to 8: 6, 7, 8.",
+   "That is 3 for Ali.",
+   "So 5 + 3 = 8 stickers."
+  ],
+  "why": "In total means both numbers together.",
+  "say": [
+   "Pick a number for Sara.",
+   "Find Ali's number.",
+   "Sara 5 + Ali 3",
+   "= 8 stickers"
+  ],
+  "answer": "Sara 5 + Ali 3 = 8 stickers · Sara 2 + Ali 6 = 8 stickers. Check: the 2 numbers make 8. 0 also works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Sara 5 + Ali ? = 8 stickers"]}]], "write": [{"k": "eq", "rows": ["Sara 5 + Ali ? = 8 stickers"]}, {"k": "eq", "rows": ["Sara 5 + Ali ? = 8 stickers"]}, {"k": "eq", "rows": ["Sara 5 + Ali 3 = 8 stickers"]}, {"k": "eq", "rows": ["Sara 5 + Ali 3 = 8 stickers", "Sara 2 + Ali 6 = 8 stickers"]}]}
  }
 }

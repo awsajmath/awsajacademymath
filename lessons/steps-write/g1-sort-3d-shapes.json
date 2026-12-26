@@ -8026,5 +8026,22 @@
     }
    ]
   }
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Look at the cube. It has 6 faces.",
+   "The rectangular prism has 6 faces too.",
+   "Look at the cone. It has a curved surface.",
+   "So the sphere goes with it. It has a curved surface too."
+  ],
+  "why": "Shapes go in the same group when the rule is true for both.",
+  "say": [
+   "Look at the faces,",
+   "vertices and curved surfaces.",
+   "cube and rectangular prism: 6 faces"
+  ],
+  "answer": "Cube and rectangular prism: 6 faces · cone and sphere: curved surface. Cube and rectangular prism both have 8 vertices too.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["cube and ?: 6 faces"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["cube and ?: 6 faces"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["ring", 6, 4, 116, 192, "r"], ["ring", 377, 4, 142, 192, "r"], ["ring", 262, 4, 110, 192, "b"], ["ring", 524, 4, 112, 192, "b"]]}, {"k": "eq", "rows": ["cube and rectangular prism: 6 faces", "cone and sphere: curved surface"]}]]}
  }
 }

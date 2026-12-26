@@ -500,5 +500,22 @@
    ]
   },
   "fill": ["match"]
+ },
+ "youdo-8": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 1 line down the middle and 1 across the middle.",
+   "Color 2 squares in one corner part.",
+   "Color their partners in the other 3 parts. 4 × 2 = 8.",
+   "So the pattern has 2 lines of symmetry."
+  ],
+  "why": "Each line has the same pattern on both sides.",
+  "say": [
+   "Each colored square needs",
+   "a partner across each line.",
+   "The pattern has 2 lines of symmetry."
+  ],
+  "answer": "The pattern has 2 lines of symmetry. Fold on each line. The colored squares must match.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["fill", 265.0, 3.0, 55.0, 55.0, "b"], ["fill", 320.0, 3.0, 55.0, 55.0, "b"], ["fill", 210.0, 113.0, 55.0, 55.0, "b"], ["fill", 375.0, 113.0, 55.0, 55.0, "b"], ["fill", 210.0, 168.0, 55.0, 55.0, "b"], ["fill", 375.0, 168.0, 55.0, 55.0, "b"], ["fill", 265.0, 278.0, 55.0, 55.0, "b"], ["fill", 320.0, 278.0, 55.0, 55.0, "b"], ["line", 320.0, 3.0, 320.0, 333.0, "r"], ["line", 155.0, 168.0, 485.0, 168.0, "r"]]}]}
  }
 }

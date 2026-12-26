@@ -214,22 +214,21 @@
   "answer": "87 − 53 = 34."
  },
  "youdo-7": {
-  "goal": "We find: the difference between 59 and 33.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Difference means subtract the smaller from the bigger.",
-   "Write 59 and 33 in a place value chart, ones under ones.",
-   "Ones: 9 − 3 = 6.",
-   "Tens: 5 − 3 = 2. That is 20.",
-   "So 59 − 33 = 26."
+   "Put big digits in the first number: 85.",
+   "Use 3 and 2 for the second number: 32.",
+   "5 ones − 2 ones = 3. 8 tens − 3 tens = 5 tens.",
+   "So 85 − 32 = 53."
   ],
-  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "why": "There are enough ones, so we do not exchange.",
   "say": [
-   "Difference means subtract.",
-   "9 − 3 = 6.",
-   "5 − 3 = 2 tens.",
-   "59 − 33 = 26."
+   "The first number needs enough tens",
+   "and enough ones.",
+   "85 − 32 = 53"
   ],
-  "answer": "59 − 33 = 26."
+  "answer": "85 − 32 = 53 · 58 − 23 = 35. 83 − 52 = 31 also works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["85 − ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["85 − ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["85 − 32 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["85 − 32 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["85 − 32 = 53", "58 − 23 = 35"]}]]}
  },
  "warm-2": {
   "goal": "We find: 10 dh + 10 dh + 5 dh = ?",

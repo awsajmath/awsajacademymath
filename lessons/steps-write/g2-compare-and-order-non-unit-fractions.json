@@ -285,21 +285,21 @@
   "keep": [{"k": "gk", "p": [["fr", [[3, 8, "3/8"]]]]}, 0, 1, 2, 3, {"k": "gk", "p": [["opt", [["5/8", "now"], ["1/8", "dim"], ["7/8", "now"], ["2/8", "dim"]], {"z": 30}], ["fr", [[3, 8, "3/8"], [5, 8, "5/8", "g"], [7, 8, "7/8", "g"]]]]}]
  },
  "youdo-6": {
-  "goal": "We find: the order of the fractions from smallest to greatest.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "All have numerator (top number) 2: 2 parts each.",
-   "Smallest parts first: ninths are the smallest.",
-   "Then sevenths, then fifths.",
-   "Thirds are the biggest parts.",
-   "So the order is 2/9, 2/7, 2/5, 2/3."
+   "All the numerators are 2.",
+   "A bigger denominator makes smaller parts.",
+   "Use numbers between 9 and 3: 7, then 5.",
+   "So 2 ninths, 2 sevenths, 2 fifths, 2 thirds is in order."
   ],
-  "why": "All have 2 parts, so the smallest parts (ninths) give the smallest fraction and thirds the greatest.",
+  "why": "More parts in the whole means smaller parts.",
   "say": [
-   "Same numerator.",
-   "More equal parts means smaller parts.",
-   "2/9, 2/7, 2/5, 2/3."
+   "The numerators are the same,",
+   "so look at the denominators.",
+   "2/9 < 2/7 < 2/5 < 2/3"
   ],
-  "answer": "From smallest to greatest, the order is 2/9, 2/7, 2/5, 2/3."
+  "answer": "2/9 < 2/7 < 2/5 < 2/3 · 2/9 < 2/8 < 2/4 < 2/3. Use 4, 5, 6, 7 or 8. Write the bigger number first.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2/9 < 2/? < 2/? < 2/3"]}]], "write": [{"k": "eq", "rows": ["2/9 < 2/? < 2/? < 2/3"]}, {"k": "eq", "rows": ["2/9 < 2/? < 2/? < 2/3"]}, {"k": "eq", "rows": ["2/9 < 2/7 < 2/5 < 2/3"]}, {"k": "eq", "rows": ["2/9 < 2/7 < 2/5 < 2/3", "2/9 < 2/8 < 2/4 < 2/3"]}]}
  },
  "youdo-7": {
   "goal": "We find: which is greater, 5/6 or 5/9, and why.",
@@ -436,5 +436,23 @@
     ["So the numerator tells how many parts we have. Which number is it? Circle it.", [{"k": "own", "crop": [-60, -4, 190, 122]}, {"k": "frac", "items": [[5, 8]]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "All the denominators are 10.",
+   "The numerator must be more than 2.",
+   "It must be less than 7.",
+   "So the numerators are 3, 4, 5 and 6."
+  ],
+  "why": "When the parts are the same size, more parts is greater.",
+  "say": [
+   "The parts are all tenths.",
+   "Compare the numerators.",
+   "The numerators are 3,",
+   "4, 5 and 6."
+  ],
+  "answer": "3, 4, 5 and 6.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2/10 < ?/10 < 7/10"]}]], "write": [{"k": "eq", "rows": ["2/10 < ?/10 < 7/10"]}, {"k": "eq", "rows": ["2/10 < ?/10 < 7/10"]}, {"k": "eq", "rows": ["2/10 < ?/10 < 7/10"]}, {"k": "eq", "rows": ["2/10 < ?/10 < 7/10"]}]}
  }
 }

@@ -28,6 +28,8 @@
   "13ef31332c": "Choice of 2: 22 or 23. Ask, which has only 1 and itself?",
   "37ca7895d6": "Choice of 2: 7 × 4 or 7 × 5, which makes 28?",
   "b34c91e283": "Choice of 2: is 3.5 a whole number, yes or no? Then say the factors of 21.",
-  "d3b94362c4": "Give the first step: 2 × 10 is written. Student finds 4 × ? = 20."
+  "d3b94362c4": "Give the first step: 2 × 10 is written. Student finds 4 × ? = 20.",
+  "aa64a66f3c": "Give the first number. The student finds the rest, then tries a different first number.",
+  "a929e286bb": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

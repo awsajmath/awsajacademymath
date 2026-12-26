@@ -277,22 +277,22 @@
   "keep": [{"k": "gk", "p": [["nl", 0, 24, 1, {"m": {"0": "r"}, "j": [], "l": [0, 6, 12, 18, 24], "n": {}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]]]]}, 1, {"k": "gk", "p": [["dig", "00:00"], ["nl", 0, 24, 1, {"m": {"0": "r"}, "j": [], "l": [0, 6, 12, 18, 24], "n": {}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]]]]}, {"k": "gk", "p": [["row", ["dig", "23:59"], ["t", "then", "k", 24], ["dig", "00:00"], {"gap": 40}], ["eq", "Midnight = {b:00:00}, not 24:00", 28], ["opt", ["True", "False"], {}]]}]
  },
  "youdo-6": {
-  "goal": "We find: the end time of school on the 24-hour clock.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Start at 7:30 a.m.",
-   "Jump on 6 hours to 1:30 p.m.",
-   "Jump on 30 minutes to 2:00 p.m.",
-   "It is p.m. Count on 12 hours: 2 + 12.",
-   "So school ends at 14:00."
+   "The 12-hour times are 6:45, 7:45 and 8:45 p.m.",
+   "Add 12 to each hour.",
+   "6 + 12 = 18, 7 + 12 = 19, 8 + 12 = 20.",
+   "So the times are 18:45, 19:45 and 20:45."
   ],
-  "why": "From 7:30 a.m. to 2:00 p.m. is 6 hours and 30 minutes.",
+  "why": "The 24-hour clock counts on after 12.",
   "say": [
-   "Start at 7:30 a.m.",
-   "Jump the hours first.",
-   "It ends at 2:00 p.m."
+   "p.m.",
+   "means add 12 to the hour here.",
+   "The times are 18:45,",
+   "19:45 and 20:45."
   ],
-  "answer": "School ends at 14:00.",
-  "keep": [{"k": "open", "stops": ["7:30", "", "?"], "at": [0.0, 79.4, 100.0]}, {"k": "open", "stops": ["7:30", "1:30", "?"], "at": [0.0, 79.4, 100.0], "jumps": [[0, 1, "+6 h"]]}, {"k": "open", "stops": ["7:30", "1:30", "2:00"], "at": [0.0, 79.4, 100.0], "jumps": [[0, 1, "+6 h"], [1, 2, "+30 min"]]}, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["12-hour", "2", "00", "p.m."], ["24-hour", "?", "00", ""]], "first": true}, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["12-hour", "2", "00", "p.m."], ["24-hour", "14", "00", ""]], "first": true}]
+  "answer": "18:45, 19:45 and 20:45.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}]}
  },
  "youdo-7": {
   "boxes": ["08:00", "p.m."],
@@ -431,22 +431,22 @@
   "keep": [{"k": "gk", "p": [["nl", 0, 24, 1, {"m": {"3": "r", "15": "b"}, "j": [[3, 15, "+12", 1]], "l": [0, 6, 12, 18, 24], "n": {}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]]], ["eq", "3 + 12 = {b:15}", 36]]}, {"k": "gk", "p": [["row", ["t", "3:45 p.m.", "k", 32], ["dig", "15:45"], {"gap": 40}]]}, {"k": "gk", "p": [["dig", "03:45"], ["nl", 0, 24, 1, {"m": {"3": "r"}, "j": [], "l": [0, 6, 12, 18, 24], "n": {}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]]]]}, {"k": "gk", "p": [["row", ["col", ["dig", "03:45"], ["t", "3:45 a.m.", "k", 24]], ["col", ["dig", "15:45"], ["t", "3:45 p.m.", "k", 24]], {"gap": 70}], ["opt", ["True", "False"], {}]]}]
  },
  "youdo-12": {
-  "goal": "We find: the end time of the trip on the 24-hour clock.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Start at 10:30 a.m.",
-   "Jump on 4 hours to 2:30 p.m.",
-   "Jump on 15 minutes to 2:45 p.m.",
-   "It is p.m. Count on 12 hours: 2 + 12.",
-   "So the trip ends at 14:45."
+   "Breakfast is at 7:15 a.m. a.m. hours stay the same: 07:15.",
+   "Homework is at 4:30 p.m. 4 + 12 = 16.",
+   "Bedtime is at 8:45 p.m. 8 + 12 = 20.",
+   "So the times are 07:15, 16:30 and 20:45."
   ],
-  "why": "From 10:30 a.m. to 2:45 p.m. is 4 hours and 15 minutes.",
+  "why": "The 24-hour clock has a different number for each hour.",
   "say": [
-   "Start at 10:30 a.m.",
-   "Jump the hours first.",
-   "It ends at 2:45 p.m."
+   "A 24-hour time",
+   "always has 4 digits.",
+   "Breakfast: 7:15 a.m.",
+   "= 07:15"
   ],
-  "answer": "The trip ends at 14:45.",
-  "keep": [{"k": "open", "stops": ["10:30", "", "?"], "at": [0.0, 79.7, 100.0]}, {"k": "open", "stops": ["10:30", "2:30", "?"], "at": [0.0, 79.7, 100.0], "jumps": [[0, 1, "+4 h"]]}, {"k": "open", "stops": ["10:30", "2:30", "2:45"], "at": [0.0, 79.7, 100.0], "jumps": [[0, 1, "+4 h"], [1, 2, "+15 min"]]}, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["12-hour", "2", "45", "p.m."], ["24-hour", "?", "45", ""]], "first": true}, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["12-hour", "2", "45", "p.m."], ["24-hour", "14", "45", ""]], "first": true}]
+  "answer": "Breakfast: 7:15 a.m. = 07:15 · Homework: 4:30 p.m. = 16:30 · Bedtime: 8:45 p.m. = 20:45. Check: a.m. hours stay the same. p.m. hours add 12.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Breakfast: 7:15 a.m. = 07:15"]}]], "write": [{"k": "eq", "rows": ["Breakfast: 7:15 a.m. = 07:15"]}, {"k": "eq", "rows": ["Breakfast: 7:15 a.m. = 07:15"]}, {"k": "eq", "rows": ["Breakfast: 7:15 a.m. = 07:15"]}, {"k": "eq", "rows": ["Breakfast: 7:15 a.m. = 07:15", "Homework: 4:30 p.m. = 16:30", "Bedtime: 8:45 p.m. = 20:45"]}]}
  },
  "warm-0": {
   "goal": "We find: 7 × 8 = ?",

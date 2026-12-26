@@ -27,6 +27,8 @@
   "b7d63ed475": "Squares join / *side to side*. / I count to 5. | 1, 2, 3, 4, 5. / The area is [5] square units.",
   "ac7ad5b41f": "*Equal groups* / add the same way. | 4, 8, [12]. / 4 + 4 + 4 = [12].",
   "c759b6c7f0": "*Multiply* is equal groups. / 2 groups of 6. | 6, [12]. / 2 × 6 = [12].",
-  "a068a472fe": "Squares join / *side to side*. / I count to 9. | A row of 5 and 4 / is [9] squares. / The area is [9] square units."
+  "a068a472fe": "Squares join / *side to side*. / I count to 9. | A row of 5 and 4 / is [9] squares. / The area is [9] square units.",
+  "a2c2d00d9a": "5 squares and 3 more squares / is 8 squares. | A = [5] square units B / = [8] square units",
+  "726617885a": "The shapes look different. / The *area* is the same. | The 3 shapes are different, / and each area is [4]."
  }
 }

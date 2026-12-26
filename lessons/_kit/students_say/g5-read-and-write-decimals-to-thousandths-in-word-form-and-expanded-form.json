@@ -29,6 +29,8 @@
   "e8568bd1b2": "Each digit times / its *place value*. / 0 tenths adds nothing. | 5 × 1 / + [9] × 1 hundredth / + [3] × 1 thousandth.",
   "2d125c71b9": "Each digit times / its *place value*. / The last place is thousandths. | [4] × 1 tenth, / [6] × 1 hundredth, / [2] × 1 thousandth.",
   "3077ebea8b": "No tenths, / so I write *0* / to hold the place. | 7 + 0.05 + 0.002 / = [7.052].",
-  "6887ea089d": "The last place / is *thousandths*. | 0.384 is / [384 thousandths]."
+  "6887ea089d": "The last place / is *thousandths*. | 0.384 is / [384 thousandths].",
+  "b493bbd3bf": "The word “and” shows the decimal point. | [six and forty-two thousandths] = [6.042]",
+  "742a7e2f45": "A digit 0 gives no part. | [4.006] = [4] + [0.006]"
  }
 }

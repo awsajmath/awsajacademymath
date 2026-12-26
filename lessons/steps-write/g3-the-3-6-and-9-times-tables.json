@@ -318,22 +318,21 @@
   "answer": "6 × 6 = 36 is true, 4 × 9 = 32 is false, and 27 is a multiple of 3 and 9 is true."
  },
  "youdo-6": {
-  "goal": "We find: how many muffins are left?",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "We know: 7 boxes, 6 muffins in each. 12 given away.",
-   "Find all the muffins: 7 × 6.",
-   "7 × 3 = 21. Double it: 42 muffins.",
-   "Take away the ones given: 42 − 12 = 30.",
-   "So there are 30 muffins left."
+   "Pick a 6s fact: 4 × 6 = 24.",
+   "Find a 3s fact with 24: 8 × 3 = 24.",
+   "24 = 24.",
+   "So 8 × 3 = 4 × 6."
   ],
-  "why": "7 boxes of 6 is 42 muffins, and 42 − 12 = 30.",
+  "why": "1 group of 6 is 2 groups of 3.",
   "say": [
-   "7 boxes of 6.",
-   "7 × 3 = 21.",
-   "Double 21 is 42.",
-   "42 − 12 = 30."
+   "8 groups of 3 is 24.",
+   "4 groups of 6 is 24.",
+   "8 × 3 = 4 × 6"
   ],
-  "answer": "There are 30 muffins left."
+  "answer": "8 × 3 = 4 × 6 · 10 × 3 = 5 × 6 · 6 × 3 = 3 × 6. The first number is double the second number.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 3 = 4 × 6"]}]], "write": [{"k": "eq", "rows": ["? × 3 = 4 × 6"]}, {"k": "eq", "rows": ["8 × 3 = 4 × 6"]}, {"k": "eq", "rows": ["8 × 3 = 4 × 6"]}, {"k": "eq", "rows": ["8 × 3 = 4 × 6", "10 × 3 = 5 × 6", "6 × 3 = 3 × 6"]}]}
  },
  "youdo-7": {
   "goal": "We decide: why is Esraa wrong about 6 × 8?",
@@ -421,5 +420,22 @@
    "To 45 is 5 jumps."
   ],
   "answer": "24 ÷ 6 = 4 and 45 ÷ 9 = 5."
+ },
+ "youdo-10": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Use the 3s table: 5 × 3 = 15, so 15 ÷ 3 = 5.",
+   "Use the 6s table: 5 × 6 = 30, so 30 ÷ 6 = 5.",
+   "Use the 9s table: 5 × 9 = 45.",
+   "So 45 ÷ 9 = 5."
+  ],
+  "why": "Multiplication and division are related facts.",
+  "say": [
+   "5 groups of 3 is 15,",
+   "so 15 ÷ 3 = 5.",
+   "15 ÷ 3 = 5"
+  ],
+  "answer": "15 ÷ 3 = 5 · 30 ÷ 6 = 5 · 45 ÷ 9 = 5. 30 is double 15. 45 is 15 + 30.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["15 ÷ 3 = 5"]}]], "write": [{"k": "eq", "rows": ["15 ÷ 3 = 5"]}, {"k": "eq", "rows": ["15 ÷ 3 = 5"]}, {"k": "eq", "rows": ["15 ÷ 3 = 5"]}, {"k": "eq", "rows": ["15 ÷ 3 = 5", "30 ÷ 6 = 5", "45 ÷ 9 = 5"]}]}
  }
 }

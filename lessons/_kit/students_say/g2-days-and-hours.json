@@ -27,6 +27,8 @@
   "130f4aa78a": "1 day is [24 hours], / [not 60 hours]. | [1 day = 24 hours]. / [1 week = 7 days]. / [1 hour = 60 minutes].",
   "54957f77b5": "Each day / is *24 hours*. | 24 + 24 = [48]. / Maha is [right].",
   "aed0820a70": "7 o'clock happens / *2 times* a day. | It could be [7 a.m.] / or [7 p.m.] / We [cannot tell].",
-  "e36a8831c6": "Each day / *adds 24 hours*. | 48 + 24 = [72]. / 3 days = [72] hours."
+  "e36a8831c6": "Each day / *adds 24 hours*. | 48 + 24 = [72]. / 3 days = [72] hours.",
+  "e3e7ad593b": "2 days is 48 *hours*. / 3 days is 72 hours. | [50] hours",
+  "fc8c74cc4a": "1 day is 24 *hours*. | sleep [10] + school / [6] + other [8] = 1 day"
  }
 }

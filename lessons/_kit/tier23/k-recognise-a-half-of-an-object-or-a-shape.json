@@ -26,6 +26,8 @@
   "4b4200d95f": "Pair it: 2 equal parts, then 2 parts not equal. Ask, which is a half?",
   "74d6e8974f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "810faea3df": "Pair it: a rectangle with half shaded first. Then this rectangle. Ask, same size?",
-  "8c4cf06fde": "Point: student points to the bigger part in A first. Then looks at B."
+  "8c4cf06fde": "Point: student points to the bigger part in A first. Then looks at B.",
+  "2aff7d7560": "Do 1 way together. Then the student makes a different one.",
+  "d60984a8d2": "Do 1 way together. Then the student makes a different one."
  }
 }

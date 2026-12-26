@@ -29,6 +29,8 @@
   "c3bc987b09": "A rod is *1 ten*. / 7 tens is 70. | [7] tens and [1] one. / 70 + 1 = [71].",
   "8e1d15e3e0": "90 is *9 tens*. / 5 is 5 ones. | 5 + 90 = [95], / not 59. / It is [false].",
   "9fe18cb5a6": "The *parts* / are 60 and 6. | 66 = [60] + 6.",
-  "afb14178c3": "6 tens / is *worth* 60. | 64 is equal to / [60] plus 4."
+  "afb14178c3": "6 tens / is *worth* 60. | 64 is equal to / [60] plus 4.",
+  "e77bca4f14": "Every number has 8 tens. | [83] = [80] + [3]",
+  "1ca53c4b3e": "Blue is the tens part. / Red is the ones part. | [30] + [4] = [34]"
  }
 }

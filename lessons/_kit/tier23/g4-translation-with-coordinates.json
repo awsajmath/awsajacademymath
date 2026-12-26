@@ -27,6 +27,8 @@
   "c7c1139784": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "f80876facc": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "e605b1c1c7": "Fewer: move 1 left only, (8, 6). Then 2 down.",
-  "a886a1c735": "Fewer: 2 squares left only (7, 7). Then 4 squares down."
+  "a886a1c735": "Fewer: 2 squares left only (7, 7). Then 4 squares down.",
+  "4f19073a96": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "2513207df4": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

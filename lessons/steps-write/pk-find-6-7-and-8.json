@@ -499,30 +499,37 @@
   "note": "Any 7 of the 10 circles are right."
  },
  "youdo-6": {
-  "goal": "We find: the number for each card.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Count the dots. How many?",
-   "There are 6. Draw a line to 6.",
-   "Count the fingers. Then count the fish.",
-   "So fingers go with 7. Fish go with 8."
+   "Count the first ten frame: 7.",
+   "Count the fingers: 7. Count the fish: 7.",
+   "The other cards show 6, 8 and 6.",
+   "So 3 cards show 7."
   ],
-  "why": "We count each card, then find that number.",
+  "why": "7 can look different and still be 7.",
   "say": [
-   "6 dots go with 6.",
-   "7 fingers go with 7.",
-   "8 fish go with 8."
+   "Count each card.",
+   "Look for 7.",
+   "3 cards show 7."
   ],
-  "answer": "The dots go with 6. The fingers go with 7. The fish go with 8.",
-  "pic": {
-   "fp": "1dbpeg",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, -4, 440, 412], "marks": [["paint", "M102.8 36.8a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["t", 114.8, 36.8, "1", "k", 20], ["paint", "M153.2 36.8a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["t", 165.2, 36.8, "2", "k", 20], ["paint", "M102.8 62a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["t", 114.8, 62, "3", "k", 20], ["paint", "M153.2 62a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["t", 165.2, 62, "4", "k", 20], ["paint", "M102.8 87.2a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["t", 114.8, 87.2, "5", "k", 20], ["t", 46, 62, "?", "k", 30]]},
-    {"k": "own", "crop": [-4, -4, 440, 412], "marks": [["paint", "M102.8 36.8a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["t", 114.8, 36.8, "1", "k", 20], ["paint", "M153.2 36.8a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["t", 165.2, 36.8, "2", "k", 20], ["paint", "M102.8 62a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["t", 114.8, 62, "3", "k", 20], ["paint", "M153.2 62a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["t", 165.2, 62, "4", "k", 20], ["paint", "M102.8 87.2a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["t", 114.8, 87.2, "5", "k", 20], ["paint", "M153.2 87.2a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["t", 165.2, 87.2, "6", "k", 20], ["line", 222, 62, 322, 204, "b"]]},
-    [{"k": "own", "crop": [42, 146, 164, 112], "marks": [["t", 63, 172, "1", "k", 26], ["t", 75, 165, "2", "k", 26], ["t", 90, 161, "3", "k", 26], ["t", 105, 166, "4", "k", 26], ["t", 118, 189, "5", "k", 26], ["t", 158, 161, "6", "k", 26], ["t", 188, 164, "?", "k", 20]], "h": 190}, {"k": "own", "crop": [-4, 288, 210, 118], "marks": [["t", 31, 344, "1", "k", 30], ["t", 75, 344, "2", "k", 30], ["t", 119, 344, "3", "k", 30], ["t", 163, 344, "4", "k", 30], ["t", 31, 388, "5", "k", 30], ["t", 75, 388, "6", "k", 30], ["t", 119, 388, "7", "k", 30], ["t", 163, 388, "?", "k", 30]], "h": 190}],
-    {"k": "own", "crop": [-4, -4, 440, 412], "marks": [["paint", "M102.8 36.8a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["t", 114.8, 36.8, "1", "k", 20], ["paint", "M153.2 36.8a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["t", 165.2, 36.8, "2", "k", 20], ["paint", "M102.8 62a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["t", 114.8, 62, "3", "k", 20], ["paint", "M153.2 62a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["t", 165.2, 62, "4", "k", 20], ["paint", "M102.8 87.2a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["t", 114.8, 87.2, "5", "k", 20], ["paint", "M153.2 87.2a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["t", 165.2, 87.2, "6", "k", 20], ["line", 222, 62, 322, 204, "b"], ["line", 222, 204, 322, 346, "b"], ["line", 222, 346, 322, 62, "b"]]}
-   ]
-  }
+  "answer": "3 cards show 7. There are 3 cards: ten frame, hands and fish.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 3, 3, 200, 140, "r"], ["ring", 220, 3, 200, 140, "r"], ["ring", 437, 3, 200, 140, "r"]]}]}
+ },
+ "youdo-7": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Circle 7.",
+   "Draw counters and count to 7.",
+   "5 on top and 2 below.",
+   "So 7 counters match the number 7."
+  ],
+  "why": "The last number we count tells how many.",
+  "say": [
+   "Pick 6, 7 or 8.",
+   "Count as you draw.",
+   "7 counters match the number 7."
+  ],
+  "answer": "Count the counters to check: 6, 7 or 8.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M121.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M373.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M457.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M121.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"]]}]}
  }
 }

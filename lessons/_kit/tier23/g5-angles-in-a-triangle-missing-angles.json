@@ -27,6 +27,8 @@
   "5f55f7d66f": "Give the first step: b = 45° is written. Student finds c, then checks Rashid.",
   "eb751c9afb": "Give the first step: a = 40° is written on the picture. Student finds b with the 90°.",
   "2243616e02": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "56ee4598be": "Choice of 2: show only a) straight line and c) triangle. Ask, which angle can I find now?"
+  "56ee4598be": "Choice of 2: show only a) straight line and c) triangle. Ask, which angle can I find now?",
+  "ce4e15fb34": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "46574ddf91": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

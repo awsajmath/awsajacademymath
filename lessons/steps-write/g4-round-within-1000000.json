@@ -345,41 +345,21 @@
   "pic": {"fp": "p2g8wi", "make": [["Put a paper strip from 90,000 to 100,000 on the floor. Put tape on halfway: 95,000.", {"k": "line", "lo": 90000, "hi": 100000, "step": 1000, "half": 95000, "lab": [90000, 95000, 100000]}], ["Stand on 96,000. Which end is nearer?", {"+": 1, "pts": [[96000, "96,000"]]}], ["Make a new strip: 800,000 to 900,000. Put tape on halfway: 850,000.", {"k": "line", "lo": 800000, "hi": 900000, "step": 10000, "half": 850000, "lab": [800000, 850000, 900000]}], ["849,999 is 1 before 850,000. Stand on it. Which end is nearer?", {"k": "line", "lo": 849998, "hi": 850002, "step": 1, "half": 850000, "pts": [[849999]], "lab": 1}]], "see": [["96,000 is between 90,000 and 100,000. Halfway is 95,000.", {"k": "line", "lo": 90000, "hi": 100000, "step": 1000, "half": 95000, "lab": [90000, 95000, 100000]}], ["96,000 is 4,000 from 100,000 and 6,000 from 90,000.", {"k": "line", "lo": 90000, "hi": 100000, "step": 1000, "pts": [[96000]], "jumps": [[96000, 100000, "4,000"], [96000, 90000, "6,000"]], "lab": [90000, 95000, 100000]}], ["849,999 is between 800,000 and 900,000. Halfway is 850,000.", {"k": "line", "lo": 800000, "hi": 900000, "step": 10000, "half": 850000, "lab": [800000, 850000, 900000]}], ["Look closely. 849,999 is 1 before halfway.", {"k": "line", "lo": 849998, "hi": 850002, "step": 1, "half": 850000, "pts": [[849999]], "lab": 1}], ["So check each sentence. Does the number round to the nearer end?", {"k": "cards", "items": [["96,000", "to 100,000?"], ["849,999", "to 900,000?"]]}]], "write": [{"k": "rnd", "rd": {"kind": "list", "it": [["96,000", 4], ["849,999", 5]]}, "at": 0}, {"k": "rnd", "rd": {"kind": "list", "it": [["96,000", 4], ["849,999", 5]]}, "at": 1}, {"k": "rnd", "rd": {"kind": "list", "it": [["96,000", 4], ["849,999", 5]]}, "at": 2}, {"k": "rnd", "rd": {"kind": "list", "it": [["96,000", 4], ["849,999", 5]]}, "at": 3}, {"k": "rnd", "rd": {"kind": "list", "it": [["96,000", 4], ["849,999", 5]]}, "at": 4}, {"k": "rnd", "rd": {"kind": "list", "it": [["96,000", 4], ["849,999", 5]]}, "at": "end"}]}
  },
  "youdo-8": {
-  "goal": "We find: the smallest and greatest whole numbers that round to 600,000.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Find halfway between 500,000 and 600,000. Halfway rounds up. This is the smallest.",
-   "Halfway between 600,000 and 700,000 is 650,000. It rounds up to 700,000.",
-   "The greatest number is 1 less than 650,000.",
-   "So the smallest is 500,000 + 50,000 = 550,000. The greatest is 650,000 − 1 = 649,999."
+   "650,000 is halfway.",
+   "The number must be less than 650,000.",
+   "643,000 works. 653,000 is too big.",
+   "So the digits are 0, 1, 2, 3 and 4."
   ],
-  "why": "A halfway number rounds up. The halfway below 600,000 is in. The halfway above it is out.",
+  "why": "Less than 5 ten thousands rounds down.",
   "say": [
-   "Halfway rounds up.",
-   "The smallest is 550,000.",
-   "The greatest is 649,999."
+   "Look at the ten thousands digit.",
+   "The digits are 0,",
+   "1, 2, 3 and 4."
   ],
-  "answer": "The smallest is 550,000. The greatest is 649,999.",
-  "pic": {
-   "fp": "13v40yj",
-   "make": [
-    ["Put a paper line on the floor from 500,000 to 700,000. Stand on 600,000.", {"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ring": [600000], "lab": [500000, 600000, 700000]}],
-    ["Walk left. Stop halfway to 500,000. Halfway rounds up, back to 600,000.", {"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ask": [550000], "jumps": [[600000, 550000, "50,000"]], "lab": [500000, 600000, 700000]}],
-    ["Walk right from 600,000. Halfway is 650,000. It rounds up to 700,000. Stop just before it.", {"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ask": [550000], "jumps": [[600000, 650000, "50,000"]], "lab": [500000, 600000, 700000, 650000]}]
-   ],
-   "see": [
-    ["Draw the line. We want every number that rounds to 600,000.", {"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ring": [600000], "lab": [500000, 600000, 700000]}],
-    ["Jump 50,000 from 500,000. This is halfway. Halfway rounds up: it is in.", {"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ask": [550000], "jumps": [[500000, 550000, "50,000"]], "lab": [500000, 600000, 700000]}],
-    ["Jump 50,000 from 600,000. This is 650,000. It rounds up to 700,000: it is out.", {"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ask": [550000], "jumps": [[600000, 650000, "50,000"]], "shade": [[550000, 650000, "y"]], "lab": [500000, 600000, 700000, 650000]}],
-    ["Look closely at 650,000. What whole number is 1 before it?", {"k": "line", "lo": 649997, "hi": 650001, "step": 1, "lab": [649997, 649998, 650000, 650001], "ask": [649999], "jumps": [[650000, 649999, "1 less"]], "pts": [[650000]]}],
-    ["So write the smallest and the greatest number.", [{"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ask": [550000], "shade": [[550000, 650000, "y"]], "lab": [500000, 600000, 700000]}, {"k": "line", "lo": 649997, "hi": 650001, "step": 1, "lab": [649997, 649998, 650000, 650001], "ask": [649999]}]]
-   ],
-   "write": [
-    {"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ask": [550000], "jumps": [[500000, 550000, "50,000"]], "lab": [500000, 600000, 700000]},
-    {"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ask": [550000], "jumps": [[600000, 650000, "50,000"]], "shade": [[550000, 650000, "y"]], "lab": [500000, 600000, 700000, 650000]},
-    {"k": "line", "lo": 649997, "hi": 650001, "step": 1, "lab": [649997, 649998, 650000, 650001], "ask": [649999], "jumps": [[650000, 649999, "1 less"]], "pts": [[650000]]},
-    [{"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "shade": [[550000, 650000, "y"]], "lab": [500000, 600000, 700000], "pts": [[550000, "550,000", "b"]]}, {"k": "line", "lo": 649997, "hi": 650001, "step": 1, "lab": [649997, 649998, 650000, 650001], "pts": [[649999, "649,999", "b"]]}]
-   ]
-  }
+  "answer": "0, 1, 2, 3 and 4. 653,000 rounds to 700,000.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6?3,000"]}]], "write": [{"k": "eq", "rows": ["6?3,000"]}, {"k": "eq", "rows": ["6?3,000"]}, {"k": "eq", "rows": ["6?3,000"]}, {"k": "eq", "rows": ["6?3,000"]}]}
  },
  "pre-2": {
   "goal": "We find: the number halfway between 20,000 and 30,000.",
@@ -544,5 +524,22 @@
    "46,538 rounds to 47,000."
   ],
   "answer": "46,538 rounds to 47,000. Circle c) 47,000."
+ },
+ "youdo-12": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "The number starts with 3, so it must round up.",
+   "350,000 is halfway. It rounds up.",
+   "Pick 360,000.",
+   "So 360,000 rounds to 400,000."
+  ],
+  "why": "Halfway or more rounds up.",
+  "say": [
+   "The ten thousands digit",
+   "must be 5 or more.",
+   "360,000"
+  ],
+  "answer": "360,000 · 389,500 · 351,200. Any number from 350,000 to 399,999.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["360,000"]}, {"k": "eq", "rows": ["360,000", "389,500", "351,200"]}]}
  }
 }

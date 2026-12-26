@@ -451,38 +451,22 @@
   "fill": ["12", "6"]
  },
  "youdo-7": {
-  "goal": "We find: the order of the shapes from the smallest number of edges.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "A, cube: 4 + 4 + 4 = 12 edges.",
-   "B, ball: 0 edges.",
-   "C, pyramid: 4 + 4 = 8 edges.",
-   "D, cone: 1 edge.",
-   "So 0, 1, 8, 12 is the order. Write B, D, C, A."
+   "A cube has 12 edges.",
+   "A sphere has 0 edges.",
+   "12 is more than 0.",
+   "So a cube has more edges than a sphere."
   ],
-  "why": "Count the edges first. Then order the numbers.",
+  "why": "Count the edges, then compare the numbers.",
   "say": [
-   "B has 0. D has 1.",
-   "C has 8. A has 12.",
-   "B, D, C, A."
+   "Pick 2 shapes.",
+   "Count the edges on both.",
+   "A cube has more edges",
+   "than a sphere."
   ],
-  "answer": "B (0), D (1), C (8), A (12).",
-  "pic": {
-   "fp": "69ysgw",
-   "make": [
-    ["Take the 4 shapes. Feel for edges.", {"k": "own"}],
-    ["Roll B. Can you feel an edge?", {"k": "own", "crop": [175, 4, 172, 176]}],
-    ["Put a sticker on each edge of A. Then do C and D.", {"k": "own", "marks": [["dot", 54.7, 130.8, "g"], ["dot", 66.8, 150.4, "g"], ["dot", 119.3, 145.9, "g"], ["dot", 107.2, 126.2, "g"], ["dot", 74.9, 83.3, "g"], ["dot", 34.5, 107.6, "g"], ["dot", 99.1, 122.7, "g"], ["dot", 139.5, 98.5, "g"], ["dot", 54.7, 60.1, "g"], ["dot", 66.8, 79.8, "g"], ["dot", 119.3, 75.2, "g"], ["dot", 107.2, 55.5, "g"]], "crop": [1, 4, 172, 176]}],
-    ["Count the stickers. Put the shapes in a line.", [{"k": "own"}, {"k": "cards", "items": ["?", "?", "?", "?"]}]]
-   ],
-   "see": [
-    ["A: count the red, blue and green edges.", {"k": "own", "marks": [["line", 74.9, 118.7, 34.5, 142.9, "r"], ["line", 34.5, 142.9, 99.1, 158.0, "r"], ["line", 99.1, 158.0, 139.5, 133.8, "r"], ["line", 139.5, 133.8, 74.9, 118.7, "r"], ["line", 74.9, 118.7, 74.9, 48.0, "b"], ["line", 34.5, 142.9, 34.5, 72.2, "b"], ["line", 99.1, 158.0, 99.1, 87.3, "b"], ["line", 139.5, 133.8, 139.5, 63.1, "b"], ["line", 74.9, 48.0, 34.5, 72.2, "g"], ["line", 34.5, 72.2, 99.1, 87.3, "g"], ["line", 99.1, 87.3, 139.5, 63.1, "g"], ["line", 139.5, 63.1, 74.9, 48.0, "g"]], "crop": [1, 4, 172, 176]}],
-    ["B: it is round. Is there an edge?", {"k": "own", "crop": [175, 4, 172, 176]}],
-    ["C: count the red edges and the blue edges.", {"k": "own", "marks": [["line", 411.7, 128.1, 380.0, 149.7, "r"], ["line", 380.0, 149.7, 458.3, 158.4, "r"], ["line", 458.3, 158.4, 490.0, 136.8, "r"], ["line", 490.0, 136.8, 411.7, 128.1, "r"], ["line", 411.7, 128.1, 435.0, 60.0, "b"], ["line", 380.0, 149.7, 435.0, 60.0, "b"], ["line", 458.3, 158.4, 435.0, 60.0, "b"], ["line", 490.0, 136.8, 435.0, 60.0, "b"]], "crop": [349, 4, 172, 176]}],
-    ["D: trace the circle edge. Is there one more?", {"k": "own", "marks": [["path", "M563.0 143.5A46.2 14.8 0 0 1 655.4000000000001 143.5A46.2 14.8 0 0 1 563.0 143.5Z", "r"]], "crop": [523, 4, 172, 176]}],
-    ["So write the letters. Start with the smallest number of edges.", [{"k": "own"}, {"k": "cards", "items": ["?", "?", "?", "?"]}]]
-   ]
-  },
-  "fill": ["B", "D", "C", "A"]
+  "answer": "A cube has more edges than a sphere · A triangular prism has more edges than a square-based pyramid. 12 is more than 0. 9 is more than 8.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["A cube has more edges than a ?."]}]], "write": [{"k": "eq", "rows": ["A cube has more edges than a ?."]}, {"k": "eq", "rows": ["A cube has more edges than a sphere."]}, {"k": "eq", "rows": ["A cube has more edges than a sphere."]}, {"k": "eq", "rows": ["A cube has more edges than a sphere.", "A triangular prism has more edges than a square-based pyramid."]}]}
  },
  "exit-1": {
   "goal": "We decide: do all 3D shapes have an even number of edges?",
@@ -549,5 +533,21 @@
   "answer": "A cone has 1 curved edge: around the bottom.",
   "ask": "How many edges does a cone have? // Curved edges on a cone: [1]",
   "pic": {"fp": "z6wggx", "first": true, "make": [["Take a paper cone. Touch the top.", {"k": "own", "marks": [["dot", 77, 14, "b"]], "crop": [-30, 0, 214, 176]}], ["Put a finger on the edge at the bottom.", {"k": "own", "marks": [["path", "M14 141.5A63 20.2 0 0 1 140 141.5A63 20.2 0 0 1 14 141.5Z", "r"]], "crop": [-30, 0, 214, 176]}], ["Run your finger all the way around the edge. Does it bend?", {"k": "own", "marks": [["path", "M14 141.5A63 20.2 0 0 1 140 141.5A63 20.2 0 0 1 14 141.5Z", "r"], ["arrow", 50, 172, 104, 172]], "crop": [-30, 0, 214, 176]}]], "see": [["Look at the cone. Find the flat circle at the bottom.", {"k": "own", "crop": [-30, 0, 214, 176]}], ["Trace the edge around the circle.", {"k": "own", "marks": [["path", "M14 141.5A63 20.2 0 0 1 140 141.5A63 20.2 0 0 1 14 141.5Z", "r"]], "crop": [-30, 0, 214, 176]}], ["Touch the top. It is a point, not an edge.", {"k": "own", "marks": [["dot", 77, 14, "b"]], "crop": [-30, 0, 214, 176]}], ["So count the curved edges. Write the number.", {"k": "own", "marks": [["path", "M14 141.5A63 20.2 0 0 1 140 141.5A63 20.2 0 0 1 14 141.5Z", "r"], ["t", 77, 100, "?", "o", 30]], "crop": [-30, 0, 214, 176]}]], "write": [{"k": "own", "marks": [["path", "M14 141.5A63 20.2 0 0 1 140 141.5A63 20.2 0 0 1 14 141.5Z", "r"]], "crop": [-30, 0, 214, 176]}, {"k": "own", "marks": [["dot", 77, 14, "b"]], "crop": [-30, 0, 214, 176]}, {"k": "own", "marks": [["path", "M14 141.5A63 20.2 0 0 1 140 141.5A63 20.2 0 0 1 14 141.5Z", "r"]], "crop": [-30, 0, 214, 176]}, {"k": "own", "marks": [["path", "M14 141.5A63 20.2 0 0 1 140 141.5A63 20.2 0 0 1 14 141.5Z", "b"], ["t", 77, 100, "1", "b", 46]], "crop": [-30, 0, 214, 176]}]}
+ },
+ "youdo-10": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "A: 12 edges.",
+   "B: 8 edges. E: 0 edges.",
+   "C: 9 edges. D: 12 edges.",
+   "So it could be A, C or D."
+  ],
+  "why": "An edge is where 2 faces meet.",
+  "say": [
+   "Count: top, bottom, then sides.",
+   "It could be A, C or D."
+  ],
+  "answer": "It could be A, C or D. A has 12, C has 9, D has 12 edges.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["It could be ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["It could be ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["It could be ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["It could be ?."]}], [{"k": "own", "marks": [["ring", 2, 4, 124, 168, "r"], ["ring", 258, 4, 124, 168, "r"], ["ring", 386, 4, 124, 168, "r"]]}, {"k": "eq", "rows": ["It could be A, C or D."]}]]}
  }
 }

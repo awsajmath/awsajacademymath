@@ -28,6 +28,8 @@
   "1dbcac526f": "The *whole* can go first, / on the left of =. | [9] = 2 + 7. / [7] = [9] − 2.",
   "c4cd1eebb5": "The biggest card / is the *whole*. | 10 − 4 = [6]. / 10 − [6] = [4].",
   "e44933d0dc": "In subtract, / the *whole* comes first. | 3 − 8 does [not] work. / It is [false].",
-  "b89932243f": "The *whole* can be / at the bottom. | 3 + 7 = [10]. / [10] − 3 = [7]."
+  "b89932243f": "The *whole* can be / at the bottom. | 3 + 7 = [10]. / [10] − 3 = [7].",
+  "472ab84e07": "Pick 2 *parts* that make 10. / Use them again. | [6] + [4] / = 10 · 10 − [6] = [4]",
+  "c7745c95c1": "Pick a *whole*. / Take away 3 to find the part. | [8] − 3 / = [5] · [8] − [5] = 3"
  }
 }

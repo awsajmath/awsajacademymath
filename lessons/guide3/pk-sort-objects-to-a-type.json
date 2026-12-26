@@ -17,8 +17,9 @@
   {"n": 15, "say": "Now try this one on your own.", "ask": "Which ones are acorns?", "look_for": {"right": "the 3 acorns", "mistake": "Looks at the color, not the kind."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "Which buttons are stars?", "look_for": {"right": "the 3 star buttons", "mistake": "Circles the heart or the round button."}},
   {"n": 17, "say": "Now try this one on your own.", "ask": "Which ones are leaves?", "look_for": {"right": "the 3 leaves", "mistake": "Looks at the color, not the kind."}},
-  {"n": 18, "say": "Let's check our answers.", "ask": "How many leaves did you circle?", "look_for": {"right": "1: the 3 acorns · 2: the 3 star buttons · 3: the 3 leaves", "mistake": "Circles only the green leaf, not the red and brown."}},
-  {"n": 19, "say": "Sort the toys and tell me your rule.", "ask": "What is your rule?", "look_for": {"right": "The 3 cars: these are cars, these are not.", "mistake": "Sorts but cannot say the rule."}},
-  {"n": 20, "say": "Look at the picture on each hoop.", "ask": "Is it a leaf or a stone?", "look_for": {"right": "Leaves to the leaf hoop, stones to the stone hoop.", "mistake": "Joins a stone to the leaf hoop: misses the picture."}},
-  {"n": 21, "say": "This hoop has fruit.", "ask": "What else belongs?", "look_for": {"right": "Any fruit drawn in the hoop.", "mistake": "Draws a thing that is not fruit, like a ball."}}
+  {"n": 18, "say": "Leaves here. Not leaves there.", "ask": "Is this a leaf?", "look_for": {"right": "One box is leaves and one is not leaves. Anything that is not a leaf works.", "mistake": "Draws a leaf in the 'not leaves' box."}},
+  {"n": 19, "say": "Let's check our answers.", "ask": "How many leaves did you circle?", "look_for": {"right": "1: the 3 acorns · 2: the 3 star buttons · 3: the 3 leaves · 4: One box is leaves and one is not leaves. Anything that is not a leaf works.", "mistake": "Circles only the green leaf, not the red and brown."}},
+  {"n": 20, "say": "Sort the toys and tell me your rule.", "ask": "What is your rule?", "look_for": {"right": "The 3 cars: these are cars, these are not.", "mistake": "Sorts but cannot say the rule."}},
+  {"n": 21, "say": "Look at the picture on each hoop.", "ask": "Is it a leaf or a stone?", "look_for": {"right": "Leaves to the leaf hoop, stones to the stone hoop.", "mistake": "Joins a stone to the leaf hoop: misses the picture."}},
+  {"n": 22, "say": "This hoop has fruit.", "ask": "What else belongs?", "look_for": {"right": "Any fruit drawn in the hoop.", "mistake": "Draws a thing that is not fruit, like a ball."}}
  ]}

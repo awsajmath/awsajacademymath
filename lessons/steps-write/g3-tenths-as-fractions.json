@@ -268,20 +268,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the fraction of the pencils Khadija has left.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "10 pencils are 1 whole: each pencil is 1 tenth.",
-   "Khadija gives away 4 and 1: 4 + 1 = 5 pencils.",
-   "Take them from 10: 10 − 5 = 5 pencils left.",
-   "So Khadija has 5/10 left."
+   "10 pencils are 10 tenths.",
+   "3 tenths are left, so she gives 7 pencils.",
+   "Give 2 to Ali. 7 − 2 = 5 for Sara.",
+   "So Ali has 2 tenths and Sara has 5 tenths."
   ],
-  "why": "5 pencils out of 10 is 5 tenths.",
+  "why": "10 tenths make 1 whole.",
   "say": [
-   "10 pencils is 1 whole.",
-   "5 are left.",
-   "That is 5/10."
+   "Noor gives away 7",
+   "of the 10 pencils.",
+   "Ali 2/10 Sara 5/10"
   ],
-  "answer": "Khadija has 5/10 left."
+  "answer": "Ali 2/10 Sara 5/10 · Ali 6/10 Sara 1/10. The numerators add to 7. There are 6 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Ali ?/10 Sara ?/10"]}]], "write": [{"k": "eq", "rows": ["Ali ?/10 Sara ?/10"]}, {"k": "eq", "rows": ["Ali ?/10 Sara ?/10"]}, {"k": "eq", "rows": ["Ali 2/10 Sara 5/10"]}, {"k": "eq", "rows": ["Ali 2/10 Sara 5/10", "Ali 6/10 Sara 1/10"]}]}
  },
  "exit-0": {
   "goal": "We find: the shaded and not shaded fractions.",
@@ -377,45 +378,20 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the missing part in the part-whole model.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "The whole is 1: 10 tenths.",
-   "The known parts are 2 tenths and 5 tenths: 7 tenths.",
-   "Count on from 7 tenths to 10 tenths.",
-   "So the missing part is 3/10."
+   "There are 10 circles, so each circle is 1 tenth.",
+   "Color 5 red and 3 blue. That is 8.",
+   "10 − 8 = 2 circles are left. Color them green.",
+   "So the fractions are 5, 3 and 2 tenths."
   ],
-  "why": "2 + 5 + 3 = 10 tenths, 1 whole.",
+  "why": "All the parts make 10 tenths.",
   "say": [
-   "The whole is 10 tenths.",
-   "2 and 5 make 7.",
-   "7 and 3 make 10."
+   "5, 3 and 2 make 10 circles.",
+   "red 5/10 blue 3/10 green 2/10"
   ],
-  "answer": "The missing part is 3/10.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key.",
-  "pic": {
-   "fp": "rmpc3",
-   "make": [
-    ["Fold a paper strip into 10 equal parts. The strip is 1 whole: 10/10.", {"k": "bar", "rows": [{"parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
-    ["Color 2 parts orange for 2/10.", {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
-    ["Color 5 parts green for 5/10. How many parts are colored? 2 + 5 = ?", {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
-    ["2 + 5 = 7. 7/10 is colored. How many more tenths make the whole?", {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 6, "7/10"]]}]}]
-   ],
-   "see": [
-    ["Look at the part-whole model. The whole is 10/10. One part is missing.", {"k": "own"}],
-    ["Draw a bar with 10 equal parts. The whole bar is 10/10.", [{"k": "own", "marks": [["ring", 115, 2, 94, 93]], "h": 190, "crop": [-3, -2, 330, 210]}, {"k": "bar", "rows": [{"parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "10/10"}]}]],
-    ["Color 2/10 orange and 5/10 green. 2 + 5 = ?", [{"k": "own", "marks": [["ring", 1, 112, 94, 93], ["ring", 115, 112, 94, 93]], "h": 190, "crop": [-3, -2, 330, 210]}, {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "10/10"}]}]],
-    ["2 + 5 = 7. We know 7/10 of the whole.", [{"k": "own", "marks": [["ring", 115, 2, 94, 93]], "h": 190, "crop": [-3, -2, 330, 210]}, {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "10/10", "under": [[0, 6, "7/10"]]}]}]],
-    ["Now find the part that is not colored. 7/10 and how much more make 10/10?", [{"k": "own", "marks": [["ring", 229, 112, 94, 93]], "h": 190, "crop": [-3, -2, 330, 210]}, {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [3, "?", "w"]], "top": "10/10", "under": [[0, 6, "7/10"]]}]}]],
-    ["So write the missing part.", {"k": "own"}]
-   ],
-   "w": [
-    1,
-    3,
-    4,
-    5
-   ]
-  },
-  "fill": ["3/10"]
+  "answer": "Red 5/10 blue 3/10 green 2/10. The numerators add to 10. All 3 are different.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["red ?/10 blue ?/10 green ?/10"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["red ?/10 blue ?/10 green ?/10"]}], [{"k": "own"}, {"k": "eq", "rows": ["red 5/10 blue 3/10 green ?/10"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M7.5 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M70.7 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M133.9 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M197.1 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M260.3 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M323.5 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "b"], ["paint", "M386.7 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "b"], ["paint", "M449.9 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "b"], ["paint", "M513.1 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "g"], ["paint", "M576.3 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "g"]]}, {"k": "eq", "rows": ["red 5/10 blue 3/10 green 2/10"]}]]}
  },
  "exit-1": {
   "goal": "We find: what comes next when we count in tenths.",

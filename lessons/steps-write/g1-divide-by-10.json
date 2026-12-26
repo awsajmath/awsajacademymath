@@ -318,22 +318,21 @@
   "keep": [{"k": "gk", "p": [["trk", ["10", "20"], {"j": "+10"}], ["eq", "{b:20} ÷ 10 = 2", 38]]}, {"k": "gk", "p": [["trk", ["10", "20", "30", "40", "50", "60"], {"j": "+10"}], ["eq", "{b:60} ÷ 10 = 6", 38]]}, {"k": "gk", "p": [["trk", ["10", "20"], {"j": "+10"}], ["eq", "{b:20} ÷ 10 = 2", 38], ["trk", ["10", "20", "30", "40", "50", "60"], {"j": "+10"}], ["eq", "{b:60} ÷ 10 = 6", 38]]}]
  },
  "youdo-6": {
-  "goal": "We find: all that equal 3.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "30 ÷ 10 = 3. Yes.",
-   "40 ÷ 10 = 4. No.",
-   "1 + 2 = 3. Yes.",
-   "10 ÷ 10 = 1. No.",
-   "So circle 30 ÷ 10 and 1 + 2."
+   "Count in 10s: 10, 20, 30, 40.",
+   "40 is between 35 and 65.",
+   "40 is 4 groups of 10.",
+   "So 40 ÷ 10 = 4 boxes."
   ],
-  "why": "There are 3 tens in 30, and 1 + 2 makes 3.",
+  "why": "Numbers with 0 ones make full groups of 10.",
   "say": [
-   "30 has 3 tens.",
-   "1 + 2 is 3.",
-   "I circle 2 answers."
+   "Count in 10s.",
+   "Stop after 35.",
+   "40 ÷ 10 = 4 boxes"
   ],
-  "answer": "30 ÷ 10 and 1 + 2 equal 3.",
-  "keep": [{"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 0, 0]}], ["eq", "30 ÷ 10 = {b:3}", 38]]}, {"k": "gk", "p": [["b10", 0, 4, 0, {"a": [0, 0, 0]}], ["eq", "40 ÷ 10 = {b:4}", 38]]}, {"k": "gk", "p": [["cu", [[1, "r"], [2, "b"]]], ["eq", "1 + 2 = {b:3}", 38]]}, {"k": "gk", "p": [["b10", 0, 1, 0, {"a": [0, 0, 0]}], ["eq", "10 ÷ 10 = {b:1}", 38]]}, {"k": "cards", "items": [["30 ÷ 10", "= 3"], ["40 ÷ 10", "= 4"], ["1 + 2", "= 3"], ["10 ÷ 10", "= 1"]], "w": 4}]
+  "answer": "40 ÷ 10 = 4 boxes · 50 ÷ 10 = 5 boxes · 60 ÷ 10 = 6 boxes. There are 3 answers: 40, 50 and 60.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["40 ÷ 10 = ? boxes"]}]], "write": [{"k": "eq", "rows": ["40 ÷ 10 = ? boxes"]}, {"k": "eq", "rows": ["40 ÷ 10 = ? boxes"]}, {"k": "eq", "rows": ["40 ÷ 10 = 4 boxes"]}, {"k": "eq", "rows": ["40 ÷ 10 = 4 boxes", "50 ÷ 10 = 5 boxes", "60 ÷ 10 = 6 boxes"]}]}
  },
  "pre-1": {
   "goal": "We find: the missing number when we count in 10s.",
@@ -429,5 +428,21 @@
   "answer": "80 ÷ 10 = 8 boxes.",
   "ask": "Maryam has 80 dates. 10 dates fit in a box. How many boxes? // 80 ÷ 10 = [8] boxes",
   "pic": {"fp": "1j4f9ol", "first": true, "make": [["Put 10 counters in a box. They are 10 dates.", {"k": "gk", "p": [["grp", 1, 10, {"k": "box", "lab": ["10"]}]]}], ["Fill 1 more box. Now count the dates: 10, 20.", {"k": "gk", "p": [["grp", 2, 10, {"k": "box", "lab": ["10", "20"]}]]}], ["Keep going until you count 80 dates.", {"k": "gk", "p": [["grp", 8, 10, {"k": "box", "lab": ["10", "20", "30", "40", "50", "60", "70", "80"]}]]}], ["Now count the boxes, not the dates.", {"k": "gk", "p": [["grp", 8, 10, {"k": "box"}]]}]], "see": [["Read it two times. Teacher reads, class says it back. Find 80 on the line.", {"k": "own", "marks": [["ring", 416.0, 84, 44, 36]], "crop": [0, -10, 474, 134]}], ["Start at 0. Jump 10. This is 1 box.", {"k": "own", "marks": [["path", "M23 56Q48 4 73 56", "o"], ["t", 48.0, 12, "1", "b", 30]], "crop": [0, -10, 464, 130]}], ["Keep jumping 10 until you land on 80.", {"k": "own", "marks": [["path", "M23 56Q48 4 73 56", "o"], ["path", "M75 56Q100 4 125 56", "o"], ["path", "M127 56Q152 4 177 56", "o"], ["path", "M179 56Q204 4 229 56", "o"], ["path", "M231 56Q256 4 281 56", "o"], ["path", "M283 56Q308 4 333 56", "o"], ["path", "M335 56Q360 4 385 56", "o"], ["path", "M387 56Q412 4 437 56", "o"]], "crop": [0, -10, 464, 130]}], ["So count the jumps. Write how many boxes.", [{"k": "own", "marks": [["path", "M23 56Q48 4 73 56", "o"], ["path", "M75 56Q100 4 125 56", "o"], ["path", "M127 56Q152 4 177 56", "o"], ["path", "M179 56Q204 4 229 56", "o"], ["path", "M231 56Q256 4 281 56", "o"], ["path", "M283 56Q308 4 333 56", "o"], ["path", "M335 56Q360 4 385 56", "o"], ["path", "M387 56Q412 4 437 56", "o"]], "crop": [0, -10, 464, 130], "h": 150}, {"k": "eq", "rows": ["80 ÷ 10 = ?"]}]]], "write": [{"k": "own", "marks": [["ring", 416.0, 84, 44, 36]], "crop": [0, -10, 474, 134]}, {"k": "own", "marks": [["path", "M23 56Q48 4 73 56", "o"], ["t", 48.0, 12, "1", "b", 30]], "crop": [0, -10, 464, 130]}, {"k": "own", "marks": [["path", "M23 56Q48 4 73 56", "o"], ["path", "M75 56Q100 4 125 56", "o"], ["path", "M127 56Q152 4 177 56", "o"], ["path", "M179 56Q204 4 229 56", "o"], ["path", "M231 56Q256 4 281 56", "o"], ["path", "M283 56Q308 4 333 56", "o"], ["path", "M335 56Q360 4 385 56", "o"], ["path", "M387 56Q412 4 437 56", "o"]], "crop": [0, -10, 464, 130]}, {"k": "own", "marks": [["path", "M23 56Q48 4 73 56", "o"], ["path", "M75 56Q100 4 125 56", "o"], ["path", "M127 56Q152 4 177 56", "o"], ["path", "M179 56Q204 4 229 56", "o"], ["path", "M231 56Q256 4 281 56", "o"], ["path", "M283 56Q308 4 333 56", "o"], ["path", "M335 56Q360 4 385 56", "o"], ["path", "M387 56Q412 4 437 56", "o"], ["t", 48.0, 12, "1", "b", 30], ["t", 100.0, 12, "2", "b", 30], ["t", 152.0, 12, "3", "b", 30], ["t", 204.0, 12, "4", "b", 30], ["t", 256.0, 12, "5", "b", 30], ["t", 308.0, 12, "6", "b", 30], ["t", 360.0, 12, "7", "b", 30], ["t", 412.0, 12, "8", "b", 30]], "crop": [0, -10, 464, 130]}, [{"k": "own", "marks": [["path", "M23 56Q48 4 73 56", "o"], ["path", "M75 56Q100 4 125 56", "o"], ["path", "M127 56Q152 4 177 56", "o"], ["path", "M179 56Q204 4 229 56", "o"], ["path", "M231 56Q256 4 281 56", "o"], ["path", "M283 56Q308 4 333 56", "o"], ["path", "M335 56Q360 4 385 56", "o"], ["path", "M387 56Q412 4 437 56", "o"], ["t", 48.0, 12, "1", "b", 30], ["t", 100.0, 12, "2", "b", 30], ["t", 152.0, 12, "3", "b", 30], ["t", 204.0, 12, "4", "b", 30], ["t", 256.0, 12, "5", "b", 30], ["t", 308.0, 12, "6", "b", 30], ["t", 360.0, 12, "7", "b", 30], ["t", 412.0, 12, "8", "b", 30]], "crop": [0, -10, 464, 130], "h": 150}, {"k": "gk", "p": [["eq", "80 ÷ 10 = {b:8}", 44]]}]]}
+ },
+ "youdo-10": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Pick 50.",
+   "50 is 5 groups of 10.",
+   "So 50 ÷ 10 = 5."
+  ],
+  "why": "Count the groups of 10.",
+  "say": [
+   "Pick a big number.",
+   "Count the tens in it.",
+   "30 ÷ 10 = 3"
+  ],
+  "answer": "30 ÷ 10 = 3 · 50 ÷ 10 = 5 · 100 ÷ 10 = 10. Card 8 does not fit. You need 80 for 8.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? ÷ 10 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? ÷ 10 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? ÷ 10 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["30 ÷ 10 = 3", "50 ÷ 10 = 5", "100 ÷ 10 = 10"]}]]}
  }
 }

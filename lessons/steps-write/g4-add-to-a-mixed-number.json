@@ -294,22 +294,21 @@
   "answer": "2 3/4 km"
  },
  "youdo-6": {
-  "goal": "We find: 1 2/3 + 5/6.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "1 2/3 is 1 whole and 2 thirds. 5/6 is 5 sixths.",
-   "The parts are not the same size. Split each third into 2: 2/3 = 4/6.",
-   "Put the sixths together: 4 + 5 = 9 sixths.",
-   "6 sixths make 1 whole: 9/6 is 1 whole and 3/6.",
-   "Wholes: 1 + 1 = 2.",
-   "So 1 2/3 + 5/6 = 2 3/6."
+   "The whole number stays 3.",
+   "2 thirds is 4 sixths.",
+   "5 − 4 = 1, so I need 1 sixth.",
+   "So 3 and 1 sixth + 2 thirds = 3 and 5 sixths."
   ],
-  "why": "We add parts of the same size, and 6 sixths make 1 whole.",
+  "why": "Each third is 2 sixths.",
   "say": [
-   "2/3 = 4/6.",
-   "4 + 5 = 9 sixths.",
-   "6 sixths make 1 whole."
+   "The whole stays 3.",
+   "The fractions make 5 sixths.",
+   "3 1/6 + 2/3 = 3 5/6"
   ],
-  "answer": "2 3/6"
+  "answer": "3 1/6 + 2/3 = 3 5/6 · 3 3/6 + 1/3 = 3 5/6. These are the only 2 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 ?/6 + ?/3 = 3 5/6"]}]], "write": [{"k": "eq", "rows": ["3 ?/6 + ?/3 = 3 5/6"]}, {"k": "eq", "rows": ["3 ?/6 + 2/3 = 3 5/6"]}, {"k": "eq", "rows": ["3 1/6 + 2/3 = 3 5/6"]}, {"k": "eq", "rows": ["3 1/6 + 2/3 = 3 5/6", "3 3/6 + 1/3 = 3 5/6"]}]}
  },
  "warm-1": {
   "goal": "We find: the next number after 5, 9, 13, 17.",
@@ -396,40 +395,19 @@
   "box": ["2"]
  },
  "youdo-7": {
-  "goal": "We find: the fraction we add to 3 1/4 to make 3 7/8.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "The wholes are the same: 3 and 3.",
-   "Change fourths to eighths: 1/4 = 2/8.",
-   "Now find the missing part: 2/8 + ?/8 = 7/8.",
-   "So 7 − 2 = 5. The missing fraction is 5/8."
+   "1 half is 4 eighths.",
+   "4 more eighths make 2 wholes. That is too many.",
+   "I need fewer than 4 eighths.",
+   "So the numerators are 1, 2 and 3."
   ],
-  "why": "Make the parts the same size. Then count the parts that are missing.",
+  "why": "8 eighths make 1 whole.",
   "say": [
-   "1 fourth is 2 eighths.",
-   "Add 5 eighths.",
-   "Now there are 7 eighths."
+   "1 half is 4 eighths.",
+   "The numerators are 1, 2 and 3."
   ],
-  "answer": "The missing fraction is 5/8. 3 1/4 + 5/8 = 3 7/8.",
-  "pic": {
-   "fp": "1ej07zk",
-   "make": [
-    ["Build 3 1/4: put down 3 whole strips and 1 fourth.", {"k": "bar", "rows": [{"lab": "3 1/4", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [2, "1/4", "o"], [6, "", "w"]]}]}],
-    ["Put 2 eighths under the fourth. They are the same length.", {"k": "bar", "rows": [{"lab": "3 1/4", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [2, "1/4", "o"], [6, "", "w"]]}, {"lab": "3 2/8", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [1, "", "g"], [1, "", "g"], [6, "", "w"]]}]}],
-    ["Put 3 7/8 above. Add 1 eighth. Go on until the 2 rows are the same length.", {"k": "bar", "rows": [{"lab": "3 7/8", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [7, "7/8", "p"]]}, {"lab": "Start", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [1, "", "g"], [1, "", "g"], [1, "", "o"]]}]}]
-   ],
-   "see": [
-    ["Look at the sum. It starts at 3 1/4 and ends at 3 7/8. A fraction is missing.", {"k": "own", "marks": [["path", "M160,4 H232 V120 H160 Z", "g"]]}],
-    ["Draw 3 7/8. Draw 3 1/4 under it. The 3 wholes are the same.", {"k": "bar", "rows": [{"lab": "3 7/8", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [7, "7/8", "p"]]}, {"lab": "Start", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [2, "1/4", "o"]]}]}],
-    ["Cut 1/4 into eighths. 1/4 is the same as 2/8.", {"k": "bar", "rows": [{"lab": "3 7/8", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [7, "7/8", "p"]]}, {"lab": "Start", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [2, "2/8", "g"]]}]}],
-    ["Look at the gap. The missing fraction fills it.", {"k": "bar", "rows": [{"lab": "3 7/8", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [7, "7/8", "p"]]}, {"lab": "Start", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [2, "2/8", "g"], [5, "?", "w", "d"]]}]}],
-    ["So find how many eighths go from 2/8 to 7/8. Write the number over 8.", [{"k": "own", "marks": [["ring", 160, 4, 72, 112]]}, {"k": "bar", "rows": [{"lab": "7/8", "parts": [[7, "7/8", "p"]]}, {"lab": "2/8", "parts": [[2, "2/8", "g"], [5, "?/8", "w", "d"]]}]}]]
-   ],
-   "write": [
-    {"k": "bar", "rows": [{"lab": "3 7/8", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [7, "7/8", "p"]]}, {"lab": "Start", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [2, "1/4", "o"]]}]},
-    {"k": "bar", "rows": [{"lab": "3 7/8", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [7, "7/8", "p"]]}, {"lab": "Start", "parts": [[8, "1", "y"], [8, "1", "y"], [8, "1", "y"], [2, "2/8", "g"]]}]},
-    [{"k": "own", "marks": [["ring", 160, 4, 72, 112]]}, {"k": "bar", "rows": [{"lab": "7/8", "parts": [[7, "7/8", "p"]]}, {"lab": "2/8", "parts": [[2, "2/8", "g"], [5, "?/8", "w", "d"]]}]}],
-    [{"k": "own", "marks": [["ring", 160, 4, 72, 112], ["t", 196, 34.6, "5", "b", 42]]}, {"k": "bar", "rows": [{"lab": "7/8", "parts": [[7, "7/8", "p"]]}, {"lab": "2/8", "parts": [[2, "2/8", "g"], [5, "5/8", "b"]]}]}]
-   ]
-  }
+  "answer": "1, 2 and 3. With 4, the total is exactly 2.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 1/2 + ?/8 < 2"]}]], "write": [{"k": "eq", "rows": ["1 1/2 + ?/8 < 2"]}, {"k": "eq", "rows": ["1 1/2 + ?/8 < 2"]}, {"k": "eq", "rows": ["1 1/2 + ?/8 < 2"]}, {"k": "eq", "rows": ["1 1/2 + ?/8 < 2"]}]}
  }
 }

@@ -516,5 +516,22 @@
     ["Put a paper corner in A, B, C and D. Which corners are wider?", [{"k": "own", "marks": [["fill", 53.5, 82.5, 36, 36, "y"], ["path", "M53.5 118.5h36v-36h-36Z", "r"], ["fill", 317.6, 85.1, 36, 36, "y"], ["path", "M317.6 121.1h36v-36h-36Z", "r"]], "crop": [20, -6, 420, 190], "h": 215}, {"k": "own", "marks": [["fill", 530, 85.9, 36, 36, "y"], ["path", "M530 121.9h36v-36h-36Z", "r"], ["fill", 797.9, 20.5, 36, 36, "y"], ["path", "M797.9 20.5h36v36h-36Z", "r"]], "crop": [500, -6, 440, 190], "h": 215}]],
     ["Do the same in E, F, G and H. Which corners are wider?", [{"k": "own", "marks": [["fill", 42, 272.1, 36, 36, "y"], ["path", "M42 308.1h36v-36h-36Z", "r"], ["path", "M311.7 222L286.2 247.5L311.7 273L337.2 247.5Z", "r"]], "crop": [20, 180, 460, 190], "h": 215}, {"k": "own", "marks": [["fill", 518, 261.4, 36, 36, "y"], ["path", "M518 297.4h36v-36h-36Z", "r"], ["fill", 799.4, 275.5, 36, 36, "y"], ["path", "M799.4 311.5h36v-36h-36Z", "r"]], "crop": [500, 180, 440, 190], "h": 215}]],
     ["So circle every shape with a corner wider than the paper.", {"k": "own", "marks": [["fill", 53.5, 82.5, 36, 36, "y"], ["path", "M53.5 118.5h36v-36h-36Z", "r"], ["fill", 317.6, 85.1, 36, 36, "y"], ["path", "M317.6 121.1h36v-36h-36Z", "r"], ["fill", 530, 85.9, 36, 36, "y"], ["path", "M530 121.9h36v-36h-36Z", "r"], ["fill", 797.9, 20.5, 36, 36, "y"], ["path", "M797.9 20.5h36v36h-36Z", "r"], ["fill", 42, 272.1, 36, 36, "y"], ["path", "M42 308.1h36v-36h-36Z", "r"], ["path", "M311.7 222L286.2 247.5L311.7 273L337.2 247.5Z", "r"], ["fill", 518, 261.4, 36, 36, "y"], ["path", "M518 297.4h36v-36h-36Z", "r"], ["fill", 799.4, 275.5, 36, 36, "y"], ["path", "M799.4 311.5h36v-36h-36Z", "r"]]}]]}
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Acute is less than 90°: 25°.",
+   "Obtuse is between 90° and 180°: 125°.",
+   "Reflex is between 180° and 360°: 215°.",
+   "So the angles are 25°, 125° and 215°."
+  ],
+  "why": "The size of the angle tells its name.",
+  "say": [
+   "Acute is less than 90°.",
+   "Reflex is more than 180°.",
+   "acute 25° obtuse 125° reflex 215°"
+  ],
+  "answer": "Acute 25° obtuse 125° reflex 215°. Obtuse: 125 or 152. Reflex: 215 or 251.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["acute 25° obtuse ?° reflex ?°"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["acute 25° obtuse ?° reflex ?°"]}], [{"k": "own"}, {"k": "eq", "rows": ["acute 25° obtuse 125° reflex ?°"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["acute 25° obtuse 125° reflex 215°"]}]]}
  }
 }

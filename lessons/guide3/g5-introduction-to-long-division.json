@@ -1,266 +1,33 @@
 {
  "slug": "g5-introduction-to-long-division",
  "slides": [
-  {
-   "n": 1,
-   "say": "Today we learn long division.",
-   "ask": "What are the steps of long division?",
-   "look_for": {
-    "right": "Divide, multiply, subtract, bring down.",
-    "mistake": "Forgetting to bring down the next digit."
-   }
-  },
-  {
-   "n": 2,
-   "say": "Do the 4 warm-up boxes on your own.",
-   "ask": "What is 848 ÷ 4?",
-   "look_for": {
-    "right": "1: 9 · 2: 212 · 3: 357,000 · 4: 54 cm²",
-    "mistake": "Writes 202: puts 0 in the tens instead of 4 ÷ 4 = 1."
-   }
-  },
-  {
-   "n": 3,
-   "say": "Check each box and fix any mistake.",
-   "ask": "What is 356,812 to the nearest 1,000?",
-   "look_for": {
-    "right": "1: 9 · 2: 212 · 3: 357,000 · 4: 54 cm²",
-    "mistake": "Writes 356,000: rounds down though the hundreds digit is 8."
-   }
-  },
-  {
-   "n": 4,
-   "say": "Look at our path: today we divide by a 2-digit number with long division.",
-   "ask": "What did we learn last lesson?",
-   "look_for": {
-    "right": "We learned to divide a 3- or 4-digit number by a 2-digit number with an area model.",
-    "mistake": "Names today’s lesson, not last lesson."
-   }
-  },
-  {
-   "n": 5,
-   "say": "Answer the 3 checks on your own.",
-   "ask": "What comes after 13, 26, 39?",
-   "look_for": {
-    "right": "5: 52, 65, 78, 91, 104 · 6: 520 · 7: 282",
-    "mistake": "Writing 42 by adding 3."
-   }
-  },
-  {
-   "n": 6,
-   "say": "Check your answers and check the ones you got right.",
-   "ask": "What is 13 × 40?",
-   "look_for": {
-    "right": "5: 52, 65, 78, 91, 104 · 6: 520 · 7: 282",
-    "mistake": "Item 6: writes 52: finds 13 × 4 and forgets the 0 for × 40."
-   }
-  },
-  {
-   "n": 7,
-   "say": "List the multiples of the divisor first.",
-   "ask": "What is 19 × 3?",
-   "look_for": {
-    "right": "57",
-    "mistake": "Writes 47: adds 38 + 19 but forgets the new ten."
-   }
-  },
-  {
-   "n": 8,
-   "say": "Take away 13 × 40, then 13 × 6.",
-   "ask": "What is 598 ÷ 13?",
-   "look_for": {
-    "right": "40 + 6 = 46",
-    "mistake": "Writing 40 and forgetting the 6."
-   }
-  },
-  {
-   "n": 9,
-   "say": "The missing number times 22 makes 594. So I divide 594 by 22.",
-   "ask": "What number times 22 makes 594?",
-   "look_for": {
-    "right": "27, because 22 × 27 = 594.",
-    "mistake": "Writes 2: stops before bringing down the 4."
-   }
-  },
-  {
-   "n": 10,
-   "say": "Use the multiples of 32.",
-   "ask": "What is 4,320 ÷ 32?",
-   "look_for": {
-    "right": "135",
-    "mistake": "Writes 130: does not divide the 160 that is left."
-   }
-  },
-  {
-   "n": 11,
-   "say": "Talk to your partner about who is right and why.",
-   "ask": "What is 741 ÷ 13?",
-   "look_for": {
-    "right": "Saad: 57",
-    "mistake": "Sara: uses 78, not the biggest multiple, 91."
-   }
-  },
-  {
-   "n": 12,
-   "say": "Use the multiples of 34.",
-   "ask": "What is 578 ÷ 34?",
-   "look_for": {
-    "right": "17",
-    "mistake": "Writes 16 r 34: takes 204 from 238, not the biggest multiple, 238."
-   }
-  },
-  {
-   "n": 13,
-   "say": "Work out each card.",
-   "ask": "Which cards have the same answer?",
-   "look_for": {
-    "right": "a) and c): both are 78 (2,088 ÷ 24 = 87)",
-    "mistake": "Circles b): reads 87 as the same as 78."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Use the multiples of 68.",
-   "ask": "What is 2,924 ÷ 68?",
-   "look_for": {
-    "right": "43",
-    "mistake": "Writes 42 r 68: takes 136 from 204, not the biggest multiple, 204."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "How many 13s are in 27 tens?",
-   "look_for": {
-    "right": "21",
-    "mistake": "Uses the multiple that is too big."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "How many 13s are in 44 tens?",
-   "look_for": {
-    "right": "34",
-    "mistake": "Uses the multiple that is too big."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "What is 69 + 23?",
-   "look_for": {
-    "right": "92, 115, 138, 161, 184",
-    "mistake": "Adds 20 each time, not 23."
-   }
-  },
-  {
-   "n": 18,
-   "say": "Now try this one on your own.",
-   "ask": "How many 23s are in 94 tens?",
-   "look_for": {
-    "right": "41",
-    "mistake": "Uses the multiple that is too big."
-   }
-  },
-  {
-   "n": 19,
-   "say": "Now try this one on your own.",
-   "ask": "What is 16 × 52?",
-   "look_for": {
-    "right": "True: 16 × 52 = 832",
-    "mistake": "Does not check with multiplication."
-   }
-  },
-  {
-   "n": 20,
-   "say": "Now try this one on your own.",
-   "ask": "How much does each student pay?",
-   "look_for": {
-    "right": "QR 102",
-    "mistake": "Writes QR 12: leaves out the 0 in the tens."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Now try this one on your own.",
-   "ask": "How many flags can Amir make?",
-   "look_for": {
-    "right": "29 flags",
-    "mistake": "Uses only the stars: writes 31."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Now try this one on your own.",
-   "ask": "What times 124 makes 2,852?",
-   "look_for": {
-    "right": "b) 23",
-    "mistake": "Does not check with multiplication."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "Is 832 ÷ 16 equal to 52?",
-   "look_for": {
-    "right": "1: 21 · 2: 34 · 3: 92, 115, 138, 161, 184 · 4: 41 · 5: True: 16 × 52 = 832 · 6: QR 102 (3,264 ÷ 32) · 7: 29 flags (stars: 589 ÷ 19 = 31; hearts: 899 ÷ 31 = 29) · 8: b) 23 (124 × 23 = 2,852)",
-    "mistake": "Item 7: writes 31 flags: uses only the stars and forgets the hearts."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is 714 ÷ 42?",
-   "look_for": {
-    "right": "1: 17 · 2: 18 (360 × 18 = 6,480)",
-    "mistake": "Item 2: writes 16: thinks a bigger total needs a smaller divisor."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Use the multiples of 11.",
-   "ask": "How many 11s in 35?",
-   "look_for": {
-    "right": "32",
-    "mistake": "Writes 3 and stops: does not bring down the 2."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Use the multiples of 12.",
-   "ask": "How many 12s in 50?",
-   "look_for": {
-    "right": "42",
-    "mistake": "Writes 24: swaps the digits."
-   }
-  },
-  {
-   "n": 27,
-   "say": "Use the multiples of 24.",
-   "ask": "How many 24s in 86?",
-   "look_for": {
-    "right": "36",
-    "mistake": "Forgets to subtract 72 before the next digit."
-   }
-  },
-  {
-   "n": 28,
-   "say": "672 riyals is shared by 28 shirts.",
-   "ask": "How many 28s in 67?",
-   "look_for": {
-    "right": "QR 24",
-    "mistake": "Multiplies 672 by 28."
-   }
-  },
-  {
-   "n": 29,
-   "say": "This number has 4 digits.",
-   "ask": "How many 17s in 39?",
-   "look_for": {
-    "right": "234 people",
-    "mistake": "Forgets to bring down the last digit and writes 23."
-   }
-  }
- ]
-}
+  {"n": 1, "say": "Today we learn long division.", "ask": "What are the steps of long division?", "look_for": {"right": "Divide, multiply, subtract, bring down.", "mistake": "Forgetting to bring down the next digit."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 848 ÷ 4?", "look_for": {"right": "1: 9 · 2: 212 · 3: 357,000 · 4: 54 cm²", "mistake": "Writes 202: puts 0 in the tens instead of 4 ÷ 4 = 1."}},
+  {"n": 3, "say": "Check each box and fix any mistake.", "ask": "What is 356,812 to the nearest 1,000?", "look_for": {"right": "1: 9 · 2: 212 · 3: 357,000 · 4: 54 cm²", "mistake": "Writes 356,000: rounds down though the hundreds digit is 8."}},
+  {"n": 4, "say": "Look at our path: today we divide by a 2-digit number with long division.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to divide a 3- or 4-digit number by a 2-digit number with an area model.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 5, "say": "Answer the 3 checks on your own.", "ask": "What comes after 13, 26, 39?", "look_for": {"right": "5: 52, 65, 78, 91, 104 · 6: 520 · 7: 282", "mistake": "Writing 42 by adding 3."}},
+  {"n": 6, "say": "Check your answers and check the ones you got right.", "ask": "What is 13 × 40?", "look_for": {"right": "5: 52, 65, 78, 91, 104 · 6: 520 · 7: 282", "mistake": "Item 6: writes 52: finds 13 × 4 and forgets the 0 for × 40."}},
+  {"n": 7, "say": "List the multiples of the divisor first.", "ask": "What is 19 × 3?", "look_for": {"right": "57", "mistake": "Writes 47: adds 38 + 19 but forgets the new ten."}},
+  {"n": 8, "say": "Take away 13 × 40, then 13 × 6.", "ask": "What is 598 ÷ 13?", "look_for": {"right": "40 + 6 = 46", "mistake": "Writing 40 and forgetting the 6."}},
+  {"n": 9, "say": "The missing number times 22 makes 594. So I divide 594 by 22.", "ask": "What number times 22 makes 594?", "look_for": {"right": "27, because 22 × 27 = 594.", "mistake": "Writes 2: stops before bringing down the 4."}},
+  {"n": 10, "say": "Use the multiples of 32.", "ask": "What is 4,320 ÷ 32?", "look_for": {"right": "135", "mistake": "Writes 130: does not divide the 160 that is left."}},
+  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "What is 741 ÷ 13?", "look_for": {"right": "Saad: 57", "mistake": "Sara: uses 78, not the biggest multiple, 91."}},
+  {"n": 12, "say": "Use the multiples of 34.", "ask": "What is 578 ÷ 34?", "look_for": {"right": "17", "mistake": "Writes 16 r 34: takes 204 from 238, not the biggest multiple, 238."}},
+  {"n": 13, "say": "Work out each card.", "ask": "Which cards have the same answer?", "look_for": {"right": "a) and c): both are 78 (2,088 ÷ 24 = 87)", "mistake": "Circles b): reads 87 as the same as 78."}},
+  {"n": 14, "say": "Use the multiples of 68.", "ask": "What is 2,924 ÷ 68?", "look_for": {"right": "43", "mistake": "Writes 42 r 68: takes 136 from 204, not the biggest multiple, 204."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "How many 13s are in 27 tens?", "look_for": {"right": "21", "mistake": "Uses the multiple that is too big."}},
+  {"n": 16, "say": "Now try this one on your own.", "ask": "How many 13s are in 44 tens?", "look_for": {"right": "34", "mistake": "Uses the multiple that is too big."}},
+  {"n": 17, "say": "Now try this one on your own.", "ask": "What is 69 + 23?", "look_for": {"right": "92, 115, 138, 161, 184", "mistake": "Adds 20 each time, not 23."}},
+  {"n": 18, "say": "Now try this one on your own.", "ask": "How many 23s are in 94 tens?", "look_for": {"right": "41", "mistake": "Uses the multiple that is too big."}},
+  {"n": 19, "say": "Now try this one on your own.", "ask": "What is 16 × 52?", "look_for": {"right": "True: 16 × 52 = 832", "mistake": "Does not check with multiplication."}},
+  {"n": 20, "say": "Now try this one on your own.", "ask": "How much does each student pay?", "look_for": {"right": "QR 102", "mistake": "Writes QR 12: leaves out the 0 in the tens."}},
+  {"n": 21, "say": "Write the multiples of your number first.", "ask": "Is 72 a multiple of 12?", "look_for": {"right": "720 ÷ 24 = 30 · 720 ÷ 12 = 60 · 720 ÷ 15 = 48. Also 16, 18, 20, 30, 36 and 40.", "mistake": "Divides by 14, but there is a remainder."}},
+  {"n": 22, "say": "Now try this one on your own.", "ask": "What times 124 makes 2,852?", "look_for": {"right": "b) 23", "mistake": "Does not check with multiplication."}},
+  {"n": 23, "say": "Check your answers and fix any mistakes.", "ask": "Is 832 ÷ 16 equal to 52?", "look_for": {"right": "1: 21 · 2: 34 · 3: 92, 115, 138, 161, 184 · 4: 41 · 5: True: 16 × 52 = 832 · 6: QR 102 (3,264 ÷ 32) · 7: 720 ÷ 24 = 30 · 720 ÷ 12 = 60 · 720 ÷ 15 = 48. Also 16, 18, 20, 30, 36 and 40. · 8: b) 23 (124 × 23 = 2,852)", "mistake": "Item 7: writes 31 flags: uses only the stars and forgets the hearts."}},
+  {"n": 24, "say": "Do the exit ticket on your own, then check how you feel.", "ask": "What is 714 ÷ 42?", "look_for": {"right": "1: 17 · 2: 18 (360 × 18 = 6,480)", "mistake": "Item 2: writes 16: thinks a bigger total needs a smaller divisor."}},
+  {"n": 25, "say": "Use the multiples of 11.", "ask": "How many 11s in 35?", "look_for": {"right": "32", "mistake": "Writes 3 and stops: does not bring down the 2."}},
+  {"n": 26, "say": "Use the multiples of 12.", "ask": "How many 12s in 50?", "look_for": {"right": "42", "mistake": "Writes 24: swaps the digits."}},
+  {"n": 27, "say": "Use the multiples of 24.", "ask": "How many 24s in 86?", "look_for": {"right": "36", "mistake": "Forgets to subtract 72 before the next digit."}},
+  {"n": 28, "say": "672 riyals is shared by 28 shirts.", "ask": "How many 28s in 67?", "look_for": {"right": "QR 24", "mistake": "Multiplies 672 by 28."}},
+  {"n": 29, "say": "With no remainder, the number is a multiple of 12.", "ask": "12 × what number ends in 8?", "look_for": {"right": "408 ÷ 12 = 34 · 468 ÷ 12 = 39. Only 408 and 468 work.", "mistake": "Writes 2, but 428 ÷ 12 has a remainder."}}
+ ]}

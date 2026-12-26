@@ -545,5 +545,21 @@
   },
   "note": "Many answers are possible. Every number greater than 2 3/5 and less than 4 1/5 is correct, for example 2 4/5, 3, 3 1/5, 3 4/5 or 4.",
   "box": ["3 1/5"]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick the wholes: 1 is less than 2.",
+   "The cards 3 and 4 are left.",
+   "Put the greater numerator, 4, with the 1.",
+   "So 1 and 4 fifths < 2 and 3 fifths."
+  ],
+  "why": "The whole number is more important than the fraction part.",
+  "say": [
+   "Compare the wholes first.",
+   "1 4/5 < 2 3/5"
+  ],
+  "answer": "1 4/5 < 2 3/5 · 2 4/5 < 3 1/5. Check: the first whole is less. The first numerator is greater.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1 ?/5 < 2 ?/5"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1 ?/5 < 2 ?/5"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["1 4/5 < 2 3/5", "2 4/5 < 3 1/5"]}]]}
  }
 }

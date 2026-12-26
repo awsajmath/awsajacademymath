@@ -158,22 +158,21 @@
   "pic": {"fp": "d7chfy", "make": [["A divides by 4 and has 3 left. Put 3 counters on 4 places. Is the group full?", {"k": "arr", "r": 1, "c": 4, "on": 3, "side": "A"}], ["B divides by 3 and has 5 left. Take 5 counters. Can you make a group of 3?", {"k": "arr", "r": 1, "c": 5, "cuts": [3], "side": "B"}], ["C divides by 7 and has 4 left. Put 4 counters on 7 places. Is the group full?", {"k": "arr", "r": 1, "c": 7, "on": 4, "side": "C"}]], "see": [["Do not divide. Look only at the divisor and the remainder.", {"k": "tab", "head": ["", "Divisor", "Remainder"], "rows": [["A", "4", "3"], ["B", "3", "5"], ["C", "7", "4"]], "first": true}], ["A: draw a bar for 1 group of 4 and a bar for the 3 left over.", {"k": "bar", "rows": [{"lab": "1 group", "parts": [[4, "4", "b"]]}, {"lab": "left over", "parts": [[3, "3", "o"]]}]}], ["B: draw 1 group of 3 and the 5 left over. Compare the bars.", {"k": "bar", "rows": [{"lab": "1 group", "parts": [[3, "3", "b"]]}, {"lab": "left over", "parts": [[5, "5", "o"]]}]}], ["C: draw 1 group of 7 and the 4 left over. Compare the bars.", {"k": "bar", "rows": [{"lab": "1 group", "parts": [[7, "7", "b"]]}, {"lab": "left over", "parts": [[4, "4", "o"]]}]}], ["So write the letter where another group still fits. Say why.", {"k": "tab", "head": ["", "Divisor", "Remainder"], "rows": [["A", "4", "3"], ["B", "3", "5"], ["C", "7", "4"]], "first": true}]]}
  },
  "youdo-6": {
-  "goal": "We find: how many full packs and how many bottles are not packed.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Thousands: 6 ÷ 6 = 1. Write 1 above.",
-   "Hundreds: 4 ÷ 6 = 0 r 4. Write 0 above. Exchange: 4 small before the next digit.",
-   "Tens: 48 ÷ 6 = 8. Write 8 above.",
-   "Ones: 5 ÷ 6 = 0 r 5. Write 0 above. 5 is left: write r 5.",
-   "Do the bottles left over fill a pack? No. They are left over.",
-   "So 6,485 ÷ 6 = 1,080 r 5. 1,080 full packs. 5 bottles are not packed."
+   "246 × 5 = 1,230. That has no remainder.",
+   "The remainder must be less than 5: 1, 2, 3 or 4.",
+   "Add each remainder to 1,230.",
+   "So the numbers are 1,231, 1,232, 1,233 and 1,234."
   ],
-  "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
+  "why": "A remainder is less than the number we divide by.",
   "say": [
-   "Divide each place from the left.",
-   "Write what is left small.",
-   "6,485 ÷ 6 = 1,080 r 5."
+   "The remainder is always less than 5.",
+   "The numbers are 1,231,",
+   "1,232, 1,233 and 1,234."
   ],
-  "answer": "6,485 ÷ 6 = 1,080 r 5. 1,080 full packs. 5 bottles are not packed."
+  "answer": "1,231, 1,232, 1,233 and 1,234. The remainders are 1 to 4.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 5 = 246 r ?"]}]], "write": [{"k": "eq", "rows": ["? ÷ 5 = 246 r ?"]}, {"k": "eq", "rows": ["? ÷ 5 = 246 r ?"]}, {"k": "eq", "rows": ["? ÷ 5 = 246 r ?"]}, {"k": "eq", "rows": ["? ÷ 5 = 246 r ?"]}]}
  },
  "exit-0": {
   "goal": "We find: 8,407 ÷ 4 = ? r ?",

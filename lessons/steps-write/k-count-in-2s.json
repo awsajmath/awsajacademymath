@@ -402,21 +402,20 @@
   "answer": "The missing numbers are 8 and 14."
  },
  "youdo-6": {
-  "goal": "We find: how many gloves?",
+  "goal": "We find: one that works.",
   "steps": [
-   "Each pair is 2 gloves.",
-   "There are 5 pairs.",
-   "Count in 2s: 2, 4, 6, 8 ...",
-   "So 2, 4, 6, 8, 10. There are 10 gloves."
+   "Draw 4 groups of 2.",
+   "Count in 2s: 2, 4, 6, 8.",
+   "So there are 8 in all."
   ],
-  "why": "5 jumps of 2 land on 10.",
+  "why": "Each group adds 2 more.",
   "say": [
-   "1 pair is 1 jump of 2.",
-   "2, 4, 6, 8, 10.",
-   "There are 10 gloves."
+   "Put 2 dots in each group.",
+   "4 groups of 2.",
+   "8 in all."
   ],
-  "answer": "There are 10 gloves in all.",
-  "pic": {"fp": "15cl0ua", "make": [["Put 2 cubes on 1 mat for 1 pair.", {"k": "grp", "n": 5, "each": 2, "as": "cube", "names": ["2", " ", " ", " ", " "], "done": 1}], ["Put 2 cubes on a mat for each pair.", {"k": "grp", "n": 5, "each": 2, "as": "cube", "names": [" ", " ", " ", " ", " "]}], ["Touch each mat. Count in 2s.", {"k": "grp", "n": 5, "each": 2, "as": "cube", "names": ["2", "4", "6", "8", "?"]}]], "see": [["Look at 1 pair. Count: 2 gloves.", {"k": "own", "crop": [0, 0, 632, 124], "marks": [["fill", 0, 82, 632, 160, "w"], ["path", "M3,8 h112 v70 h-112 Z", "b"]]}], ["Count in 2s. Say 1 number for each pair.", {"k": "own", "crop": [0, 0, 632, 124], "marks": [["fill", 0, 82, 632, 160, "w"], ["t", 59, 104, "2", "b", 30], ["t", 187, 104, "4", "b", 30], ["t", 315, 104, "6", "b", 30], ["t", 443, 104, "8", "b", 30], ["t", 571, 104, "?", "b", 30]]}], ["Jump 2 for each pair.", [{"k": "own", "h": 110, "crop": [0, 0, 632, 124], "marks": [["fill", 0, 82, 632, 160, "w"]]}, {"k": "line", "lo": 0, "hi": 12, "step": 2, "jumps": [[0, 2, "2"], [2, 4, "2"], [4, 6, "2"], [6, 8, "2"], [8, 10, "2"]], "ask": [10]}]], ["So write how many gloves in all.", {"k": "own", "crop": [0, 0, 632, 124], "marks": [["fill", 0, 82, 632, 160, "w"]]}]]}
+  "answer": "4 groups of 2. 8 in all. Check: 2 dots in each group. Count in 2s.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4 groups of 2. ? in all."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["4 groups of 2. ? in all."]}], {"k": "own"}, [{"k": "own", "marks": [["oval", 111, 50, 88, 146, "b"], ["paint", "M133 92a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "r"], ["paint", "M133 152a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "r"], ["oval", 221, 50, 88, 146, "b"], ["paint", "M243 92a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "r"], ["paint", "M243 152a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "r"], ["oval", 331, 50, 88, 146, "b"], ["paint", "M353 92a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "r"], ["paint", "M353 152a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "r"], ["oval", 441, 50, 88, 146, "b"], ["paint", "M463 92a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "r"], ["paint", "M463 152a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "r"]]}, {"k": "eq", "rows": ["4 groups of 2. 8 in all."]}]]}
  },
  "youdo-7": {
   "goal": "We find: Huda's mistake.",
@@ -580,5 +579,22 @@
   ],
   "answer": "Esraa's mistake is 11. It should be 10.",
   "pic": {"fp": "1rbg055", "make": [["Put down 18 cubes.", {"k": "arr", "r": 2, "c": 9, "as": "cube"}], ["Take 2 away each time: 16, 14, 12.", {"k": "arr", "r": 2, "c": 9, "as": "cube", "xo": 6}], ["Take 2 more away. Count the cubes left.", {"k": "arr", "r": 2, "c": 9, "as": "cube", "xo": 8}], ["Esraa says 11. Look at your cubes. Is it 11?", [{"k": "arr", "r": 2, "c": 9, "as": "cube", "xo": 8}, {"k": "own", "crop": [-4, -54, 336, 130], "h": 130}]]], "see": [["Read Esraa's numbers. Esraa counts back in 2s.", {"k": "own", "crop": [-4, -54, 336, 130]}], ["Check each jump: 18, 16, 14, 12. Each is 2 less.", {"k": "own", "crop": [-4, -54, 336, 130], "marks": [["path", "M42.0,0 Q68.0,-36 94.0,0 M94.0,0 l-11,-4 M94.0,0 l-2,-12", "b"], ["t", 68.0, -32.4, "−2", "b", 22], ["path", "M106.0,0 Q132.0,-36 158.0,0 M158.0,0 l-11,-4 M158.0,0 l-2,-12", "b"], ["t", 132.0, -32.4, "−2", "b", 22], ["path", "M170.0,0 Q196.0,-36 222.0,0 M222.0,0 l-11,-4 M222.0,0 l-2,-12", "b"], ["t", 196.0, -32.4, "−2", "b", 22]]}], ["Jump back 2 from 12. Did Esraa land here?", [{"k": "own", "crop": [-4, -54, 336, 130], "h": 130}, {"k": "line", "lo": 8, "hi": 18, "step": 1, "jumps": [[18, 16, "2"], [16, 14, "2"], [14, 12, "2"], [12, 10, "2"]], "ask": [10]}]], ["So circle the number that is not right.", {"k": "own", "crop": [-4, -54, 336, 130]}]], "first": true, "write": [{"k": "own", "crop": [-4, -54, 336, 130]}, {"k": "own", "crop": [-4, -54, 336, 130], "marks": [["path", "M42.0,0 Q68.0,-36 94.0,0 M94.0,0 l-11,-4 M94.0,0 l-2,-12", "b"], ["t", 68.0, -32.4, "−2", "b", 22], ["path", "M106.0,0 Q132.0,-36 158.0,0 M158.0,0 l-11,-4 M158.0,0 l-2,-12", "b"], ["t", 132.0, -32.4, "−2", "b", 22], ["path", "M170.0,0 Q196.0,-36 222.0,0 M222.0,0 l-11,-4 M222.0,0 l-2,-12", "b"], ["t", 196.0, -32.4, "−2", "b", 22]]}, {"k": "own", "crop": [-4, -54, 336, 130], "marks": [["path", "M42.0,0 Q68.0,-36 94.0,0 M94.0,0 l-11,-4 M94.0,0 l-2,-12", "b"], ["t", 68.0, -32.4, "−2", "b", 22], ["path", "M106.0,0 Q132.0,-36 158.0,0 M158.0,0 l-11,-4 M158.0,0 l-2,-12", "b"], ["t", 132.0, -32.4, "−2", "b", 22], ["path", "M170.0,0 Q196.0,-36 222.0,0 M222.0,0 l-11,-4 M222.0,0 l-2,-12", "b"], ["t", 196.0, -32.4, "−2", "b", 22], ["path", "M234,0 Q260,-36 286,0 M286,0 l-11,-4 M286,0 l-2,-12", "r"], ["t", 260, -32.4, "−1", "r", 22]]}, {"k": "own", "crop": [-4, -54, 336, 130]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Write 10 in box 3.",
+   "Count back 2 from 10: 8.",
+   "Boxes 1 and 2 are 14 and 12.",
+   "So the track is 14, 12, 10, 8."
+  ],
+  "why": "Each number is 2 less.",
+  "say": [
+   "Put 10 in any box.",
+   "Then fill the track.",
+   "14, 12, 10, 8"
+  ],
+  "answer": "14, 12, 10, 8. Start on 10, 12, 14 or 16.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, ?, 10, ?"]}]], "write": [{"k": "eq", "rows": ["?, ?, 10, ?"]}, {"k": "eq", "rows": ["?, ?, 10, 8"]}, {"k": "eq", "rows": ["14, 12, 10, 8"]}, {"k": "eq", "rows": ["14, 12, 10, 8"]}]}
  }
 }

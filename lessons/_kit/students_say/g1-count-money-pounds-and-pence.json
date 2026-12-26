@@ -26,6 +26,8 @@
   "f06a0bc385": "I add the *riyals*, / then the dirhams. | 5 + 1 = [6]. / 20 + 30 = [50]. / [QR 6] and [50 dh].",
   "65e0e53a8f": "The riyals make *QR 16*. | 10 + 1 + [5] = 16. / The missing note is [QR 5].",
   "c4d129fa67": "Riyals and dirhams / are *not the same*. | It is QR 10 / and 25 dh. / Noor is [not right].",
-  "6121cf1432": "*Sort first*. / Count the riyals, / then the dirhams. | QR 10, QR 11. / 50, 75. / [QR 11] and [75 dh]."
+  "6121cf1432": "*Sort first*. / Count the riyals, / then the dirhams. | QR 10, QR 11. / 50, 75. / [QR 11] and [75 dh].",
+  "37b79a7da1": "Count the note first. / Then count the coins. | QR [5] and [35] dh",
+  "68b56f0314": "Make QR 6 with notes. / Then add coins. | QR [6] and [25] dh"
  }
 }

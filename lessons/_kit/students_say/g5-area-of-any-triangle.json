@@ -27,6 +27,8 @@
   "4c205faba7": "The height can be *outside*. / It meets the base line / at a right angle. | 4 × 6 = [24]. / [24] ÷ 2 = [12] square cm.",
   "3f95801aec": "A triangle is *half* / a rectangle / with the same base and height. | 5 × 4 = [20]. / [20] ÷ 2 = [10] square cm.",
   "37b8186524": "The triangle is half, / so the *rectangle* is double. | 21 × 2 = [42]. / 7 × [6] = 42. / The height is [6] cm.",
-  "ef0d32fe44": "A triangle is *half* / a rectangle / with the same base and height. | 8 × 5 = 40. / 40 ÷ 2 = [20] square cm."
+  "ef0d32fe44": "A triangle is *half* / a rectangle / with the same base and height. | 8 × 5 = 40. / 40 ÷ 2 = [20] square cm.",
+  "96dc7322f4": "The rectangle is 2 times the triangle. | [9] × [4] ÷ 2 = 18",
+  "854664663b": "Same *base* and same height: same area. | Any top point [4] squares up works."
  }
 }

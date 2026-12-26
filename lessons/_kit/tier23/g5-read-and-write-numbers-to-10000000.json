@@ -30,6 +30,8 @@
   "c3d9d4a319": "Smaller: 505,000 alone first. Read 505 as one number, then say thousand.",
   "68425df181": "Smaller: three hundred seventeen thousand alone (317,000). Then the full number.",
   "eda8477e9f": "Prerequisite first: say 256 alone. Then the whole number.",
-  "7e4a097a4e": "Smaller: fifty-two thousand alone first (52,000). Then the full number."
+  "7e4a097a4e": "Smaller: fifty-two thousand alone first (52,000). Then the full number.",
+  "4fca51891f": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "7725cce3b3": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

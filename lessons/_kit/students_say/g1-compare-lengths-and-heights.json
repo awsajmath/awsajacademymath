@@ -28,6 +28,8 @@
   "7e3c2d2731": "I find / the *shortest* first. | [C] 6 cm, / [A] 10 cm, / [B] 13 cm.",
   "ac148f8262": "I find / the *shortest* first. | [A] 5 cm, / [C] 8 cm, / [B] 11 cm.",
   "afd0830304": "Look at the *unit*. / A meter is much longer / than a centimeter. | 3 m is longer / than 14 cm. / It is [False].",
-  "a458d8a951": "Same unit, / from 0. / Then I *compare*. | A is [8 cm]. / B is [5 cm]. / 8 cm [>] 5 cm."
+  "a458d8a951": "Same unit, / from 0. / Then I *compare*. | A is [8 cm]. / B is [5 cm]. / 8 cm [>] 5 cm.",
+  "5db0558b9b": "Look at the ruler between 8 / and 12. | Line B could be 9, / 10 or [11] cm.",
+  "09995c929e": "Draw A first. / Measure it. | A [9] cm > B [7] cm"
  }
 }

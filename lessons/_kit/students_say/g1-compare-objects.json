@@ -31,6 +31,8 @@
   "9aecbeb911": "Tens are worth more. / I compare / the *tens* first. | Dana has [44]. / Ali has [37]. / Dana has more: [False].",
   "87faa274d7": "Same digits, / different *places*. / I compare the tens first. | 6 tens is more / than 3 tens. / 63 [>] 36.",
   "a018296c11": "I compare / the *tens* first. | 47 is less than 50. / [Yousef] has fewer.",
-  "43d0f9b959": "A bag is *1 ten*. / I compare / the *tens* first. | 3 tens is greater / than 2 tens. / [Noor] has more."
+  "43d0f9b959": "A bag is *1 ten*. / I compare / the *tens* first. | 3 tens is greater / than 2 tens. / [Noor] has more.",
+  "d68ccb237f": "Give A more tens. | A [31] > B [17]",
+  "908a76e2fa": "Compare the tens first. | 0, 1 and [2] work."
  }
 }

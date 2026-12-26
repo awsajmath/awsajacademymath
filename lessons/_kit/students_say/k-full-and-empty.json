@@ -25,6 +25,8 @@
   "bc06abbab2": "A big pitcher / can be *empty*. / I look inside. | The glass has [more water]. / It is [false].",
   "c04392bf54": "*Nearly empty* is / [a little water] / at the bottom. | I draw [a little water] / at the bottom.",
   "5772c96276": "Water to the top / is *full*. | I circle [A] / and [C].",
-  "b1570cbb4b": "Close to the top / is *nearly full*. | I circle [B]."
+  "b1570cbb4b": "Close to the top / is *nearly full*. | I circle [B].",
+  "c5728a872b": "Circle 1 word for each glass. / Draw the water. | Each glass matches its [word].",
+  "f9e75bd94f": "Think of a small thing / and a big thing. | Circle the [bucket]."
  }
 }

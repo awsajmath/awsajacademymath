@@ -613,36 +613,21 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the shapes with fewer than 5 vertices.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "A has 1 vertex. B has 8 vertices.",
-   "C has 4 vertices. D has 6 vertices.",
-   "Fewer than 5 means 0, 1, 2, 3 or 4.",
-   "So circle A and C."
+   "A cube has 8 vertices.",
+   "A triangular prism has 6 vertices.",
+   "A square-based pyramid has 5 vertices.",
+   "So these 3 shapes work."
   ],
-  "why": "1 and 4 are fewer than 5. 8 and 6 are not.",
+  "why": "A vertex is a corner. Count each one.",
   "say": [
-   "A has 1. C has 4.",
-   "1 and 4 are fewer than 5.",
-   "I circle A and C."
+   "Think of a shape.",
+   "Count its vertices.",
+   "a cube"
   ],
-  "answer": "A (1 vertex) and C (4 vertices).",
-  "pic": {
-   "fp": "1gewwoq",
-   "make": [
-    ["Hold each shape. Put a sticker on each vertex.", {"k": "own", "marks": [["dot", 224.5, 76.4, "r"], ["dot", 268.6, 50, "r"]]}],
-    ["Look at B, the cube. Its top has 4 stickers. Turn it over.", {"k": "own", "marks": [["dot", 224.5, 76.4, "r"], ["dot", 268.6, 50, "r"], ["dot", 339.1, 66.5, "r"], ["dot", 295.0, 92.9, "r"]], "crop": [182, -2, 200, 194]}],
-    ["Count the stickers on each shape. Is it fewer than 5?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["trk", ["0", "1", "2", "3", "4", "5", "6", "7", "8"], {"per": 9}]]}]]
-   ],
-   "see": [
-    ["Look at A, B, C and D. Fewer than 5 means 0, 1, 2, 3 or 4.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["trk", ["0", "1", "2", "3", "4", "5", "6", "7", "8"], {"per": 9}]]}]],
-    ["A: look for corner points. Look at the top.", {"k": "own", "marks": [["path", "M82.9 54A11 11 0 1 1 104.9 54A11 11 0 1 1 82.9 54Z", "r"]], "crop": [-6, -2, 200, 194]}],
-    ["B: count the top vertices. Then count the bottom.", {"k": "own", "marks": [["path", "M224.5 76.4L268.6 50L339.1 66.5L295.0 92.9Z", "b"], ["dot", 224.5, 76.4, "r"], ["dot", 268.6, 50, "r"], ["dot", 339.1, 66.5, "r"], ["dot", 295.0, 92.9, "r"], ["t", 212.5, 76.4, "1", "r", 26], ["t", 254, 45, "2", "r", 26], ["t", 351.1, 66.5, "3", "r", 26], ["t", 308.2, 98.9, "4", "r", 26]], "crop": [182, -2, 200, 194]}],
-    ["C: count the top, then the bottom. D: count both ends.", {"k": "own", "marks": [["dot", 484.4, 50, "r"], ["dot", 417, 149.2, "r"], ["t", 498.7, 50, "1", "r", 24], ["t", 406.6, 159.6, "2", "r", 24], ["path", "M627.3 102.6L598 144.9L656.6 169.5Z", "b"], ["dot", 627.3, 102.6, "r"], ["dot", 598, 144.9, "r"], ["dot", 656.6, 169.5, "r"], ["t", 613.0, 96.1, "1", "r", 24], ["t", 587.6, 155.3, "2", "r", 24], ["t", 665.7, 181.2, "3", "r", 24]], "crop": [376, -2, 376, 194]}],
-    ["So write the 4 numbers. Circle the shapes with fewer than 5.", [{"k": "own", "h": 170}, {"k": "tab", "head": ["A", "B", "C", "D"], "rows": [["?", "?", "?", "?"]]}]]
-   ]
-  },
-  "fill": ["1", "8", "4", "6"]
+  "answer": "A cube · a triangular prism · a square-based pyramid. A rectangular prism also works. It has 8 vertices.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["a cube"]}]], "write": [{"k": "eq", "rows": ["a cube"]}, {"k": "eq", "rows": ["a cube"]}, {"k": "eq", "rows": ["a cube"]}, {"k": "eq", "rows": ["a cube", "a triangular prism", "a square-based pyramid"]}]}
  },
  "youdo-8": {
   "goal": "We decide: is Aisha right that a triangular prism has 8 vertices?",
@@ -683,5 +668,21 @@
   "answer": "D, the cone, is in the wrong place. It has 1 vertex, so it goes first.",
   "pic": {"fp": "1bh7o8k", "make": [["Hold each shape. Put a sticker on each vertex.", {"k": "own", "marks": [["dot", 94, 61, "r"], ["dot", 34, 158.8, "r"], ["dot", 119.5, 168.4, "r"], ["dot", 154, 144.8, "r"], ["dot", 68.5, 135.3, "r"], ["dot", 222, 142.9, "r"], ["dot", 280.6, 167.5, "r"], ["dot", 251.3, 100.6, "r"], ["dot", 312.7, 64, "r"], ["dot", 342, 130.9, "r"], ["dot", 283.4, 106.3, "r"], ["dot", 410, 103.4, "r"], ["dot", 437.5, 84, "r"], ["dot", 530, 102.4, "r"], ["dot", 502.5, 121.8, "r"], ["dot", 410, 149.1, "r"], ["dot", 502.5, 167.5, "r"], ["dot", 530, 148.1, "r"], ["dot", 437.5, 129.7, "r"], ["dot", 657.9, 50, "r"]]}], ["Count the stickers. Write each number on a card.", [{"k": "own", "h": 150}, {"k": "cards", "items": [["?", "A"], ["?", "B"], ["?", "C"], ["?", "D"]]}]], ["Put the cards under the shapes. Do the numbers get bigger each time?", [{"k": "own", "h": 150}, {"k": "cards", "items": [["?", "A"], ["?", "B"], ["?", "C"], ["?", "D"]]}]]], "see": [["Look at the 4 shapes. The one with the fewest vertices goes first.", {"k": "own"}], ["A has 1 vertex at the top. Count the bottom ones too.", {"k": "own", "marks": [["dot", 94.0, 61.0, "r"], ["dot", 34.0, 158.8, "r"], ["t", 94.0, 48.0, "1", "r", 26], ["t", 22.0, 163.8, "2", "r", 26]], "crop": [-4, -2, 196, 204]}], ["B has 3 vertices at each end. Count them all.", {"k": "own", "marks": [["path", "M222.0 142.9L280.6 167.5L251.3 100.6Z", "b"], ["dot", 222.0, 142.9, "r"], ["dot", 280.6, 167.5, "r"], ["dot", 251.3, 100.6, "r"], ["t", 209.9, 147.8, "1", "r", 26], ["t", 280.2, 180.5, "2", "r", 26], ["t", 240.1, 94.0, "3", "r", 26]], "crop": [184, -2, 196, 204]}], ["Look at C. Count the top, then the bottom. Then look at D. It has a point at the top.", {"k": "own", "marks": [["dot", 410, 103.4, "r"], ["dot", 437.5, 84, "r"], ["dot", 530, 102.4, "r"], ["dot", 502.5, 121.8, "r"], ["t", 397, 99.4, "1", "r", 26], ["t", 431.5, 71, "2", "r", 26], ["t", 543, 98.4, "3", "r", 26], ["t", 492.5, 134.8, "4", "r", 26], ["dot", 657.9, 50, "r"]], "crop": [372, -2, 384, 204]}], ["So write the numbers. Circle the shape that is in the wrong place.", [{"k": "own", "h": 170}, {"k": "tab", "head": ["A", "B", "C", "D"], "rows": [["?", "?", "?", "?"]]}]]], "first": true, "write": [{"k": "own", "marks": [["dot", 94, 61, "r"], ["dot", 34, 158.8, "r"], ["dot", 119.5, 168.4, "r"], ["dot", 154, 144.8, "r"], ["dot", 68.5, 135.3, "r"], ["t", 94, 47, "1", "r", 26], ["t", 21, 162.8, "2", "r", 26], ["t", 119.5, 183.4, "3", "r", 26], ["t", 168, 146.8, "4", "r", 26], ["t", 78.5, 122.30000000000001, "5", "r", 26]], "crop": [-4, -2, 196, 204]}, {"k": "own", "marks": [["dot", 222, 142.9, "r"], ["dot", 280.6, 167.5, "r"], ["dot", 251.3, 100.6, "r"], ["dot", 312.7, 64, "r"], ["dot", 342, 130.9, "r"], ["dot", 283.4, 106.3, "r"], ["t", 209, 146.9, "1", "r", 26], ["t", 280.6, 181.5, "2", "r", 26], ["t", 241.3, 91.6, "3", "r", 26], ["t", 314.7, 50, "4", "r", 26], ["t", 355, 136.9, "5", "r", 26], ["t", 295.4, 96.3, "6", "r", 26]], "crop": [184, -2, 196, 204]}, {"k": "own", "marks": [["dot", 410, 103.4, "r"], ["dot", 437.5, 84, "r"], ["dot", 530, 102.4, "r"], ["dot", 502.5, 121.8, "r"], ["dot", 410, 149.1, "r"], ["dot", 502.5, 167.5, "r"], ["dot", 530, 148.1, "r"], ["dot", 437.5, 129.7, "r"], ["t", 397, 99.4, "1", "r", 26], ["t", 431.5, 71, "2", "r", 26], ["t", 543, 98.4, "3", "r", 26], ["t", 492.5, 134.8, "4", "r", 26], ["t", 397, 154.1, "5", "r", 26], ["t", 502.5, 182.5, "6", "r", 26], ["t", 544, 154.1, "7", "r", 26], ["t", 448.5, 118.69999999999999, "8", "r", 26], ["dot", 657.9, 50, "r"], ["t", 672, 42, "1", "r", 26]], "crop": [372, -2, 384, 204]}, [{"k": "own", "h": 170}, {"k": "tab", "head": ["A", "B", "C", "D"], "rows": [["5", "6", "8", "1"]]}], [{"k": "own", "marks": [["ring", 582, -6, 150, 196, "b"]], "h": 170, "crop": [0, -8, 752, 202]}, {"k": "tab", "head": ["A", "B", "C", "D"], "rows": [["5", "6", "8", "1"]]}]]},
   "ask": "These shapes are in order, fewest vertices first. Circle the shape in the wrong place. {A|B|C|*D}"
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "A cube has 8 vertices.",
+   "A rectangular prism has 8 vertices too.",
+   "So a cube and a rectangular prism have the same number."
+  ],
+  "why": "Different shapes can have the same number of vertices.",
+  "say": [
+   "Count the vertices.",
+   "Look for the same number.",
+   "cube and rectangular prism: 8 vertices"
+  ],
+  "answer": "Cube and rectangular prism: 8 vertices · sphere and cylinder: 0 vertices. 8 and 8, or 0 and 0. Check: both numbers match.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["cube and ?: 8 vertices"]}]], "write": [{"k": "eq", "rows": ["cube and ?: 8 vertices"]}, {"k": "eq", "rows": ["cube and rectangular prism: 8 vertices"]}, {"k": "eq", "rows": ["cube and rectangular prism: 8 vertices", "sphere and cylinder: 0 vertices"]}]}
  }
 }

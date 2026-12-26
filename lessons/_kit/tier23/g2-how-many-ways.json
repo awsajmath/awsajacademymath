@@ -27,6 +27,8 @@
   "2c84122cf9": "Choice of 2: 3 × 3 or 3 × 4. Count in 3s to 12 on fingers.",
   "98f325c138": "Fewer: drinks and fruits only first: 2 × 3 = 6. Then add a snack to each.",
   "2ed9d3053c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "cfb1c3a2f7": "Smaller: 2 fruits and 2 drinks first (4 ways). Then 4 fruits."
+  "cfb1c3a2f7": "Smaller: 2 fruits and 2 drinks first (4 ways). Then 4 fruits.",
+  "c3451e76fb": "Give the first number. The student finds the rest, then tries a different first number.",
+  "29b9b6d667": "Do 1 way together. Then the student makes a different one."
  }
 }

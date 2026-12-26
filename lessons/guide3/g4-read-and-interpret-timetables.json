@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "When does the 07:00 bus arrive at School?",
+   "say": "Read down the 07:00 column.",
+   "ask": "What time is the bus at each stop?",
    "look_for": {
-    "right": "1 hour 21 minutes (09:10 to 10:10 is 1 hour, 10:10 to 10:31 is 21 minutes)",
-    "mistake": "Reads another column: writes 07:15."
+    "right": "Palm Street to Market: 25 minutes · Palm Street to School: 35 minutes · Sports Club to School: 23 minutes. These are the only 3 ways.",
+    "mistake": "Reads a time from the 06:40 bus."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "When does the 07:00 bus arrive at School?",
    "look_for": {
-    "right": "1: 07:35 · 2: b) 07:05 · 3: 35 (07:20 to 07:55) · 4: 07:12 (it arrives at 07:35) · 5: 1 hour 21 minutes (09:10 to 10:10 is 1 hour, 10:10 to 10:31 is 21 minutes)",
+    "right": "1: 07:35 · 2: b) 07:05 · 3: 35 (07:20 to 07:55) · 4: 07:12 (it arrives at 07:35) · 5: Palm Street to Market: 25 minutes · Palm Street to School: 35 minutes · Sports Club to School: 23 minutes. These are the only 3 ways.",
     "mistake": "Reads another column: writes 07:15."
    }
   },
@@ -228,6 +228,15 @@
   },
   {
    "n": 26,
+   "say": "Count on 35 minutes.",
+   "ask": "How many minutes to the next hour?",
+   "look_for": {
+    "right": "School 14:00 Library 14:35 · School 15:10 Library 15:45 · School 16:40 Library 17:15. Check: every Library time is 35 minutes later.",
+    "mistake": "Writes 16:75, but 1 hour has only 60 minutes."
+   }
+  },
+  {
+   "n": 27,
    "say": "Count on 2 hours to 14:15, then the minutes.",
    "ask": "How long does the trip take?",
    "look_for": {

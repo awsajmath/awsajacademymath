@@ -319,21 +319,20 @@
   "makePics": [{"k": "pv", "cols": "Th H T O", "cnt": [{"T": 5, "O": 2}, {}]}, {"k": "eq", "rows": ["? ÷ 100 = 52", "52 × 100 = ?"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 5, "O": 2}, {"Th": 1, "H": 1}], "gone": {"T": 1, "O": 1}}, {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 5, "O": 2}, {"Th": 5, "H": 2}], "gone": {"T": 5, "O": 2}, "hl": ["Th", "H"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5, "H": 2}], "rows": ["????"]}, {"k": "eq", "rows": ["100 × ? = 1,800"]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "1800"], ["÷ 100", "??"]], "move": [0, 1]}]
  },
  "youdo-7": {
-  "goal": "We find: how many gems they have in total.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Each gem is 100 points, so divide by 100.",
-   "Sara: 4,300 ÷ 100 = 43 gems.",
-   "Yousef: 800 ÷ 100 = 8 gems.",
-   "Add: 43 + 8 = 51.",
-   "So they have 51 gems in total."
+   "Break apart 25 gems into 20 and 5.",
+   "20 gems are 20 hundreds: 2,000 points.",
+   "5 gems are 5 hundreds: 500 points.",
+   "So Sara has 2,000 points and Ali has 500 points."
   ],
-  "why": "43 gems and 8 gems make 51 gems.",
+  "why": "2,500 ÷ 100 = 25.",
   "say": [
-   "Divide by 100.",
-   "43 and 8 gems.",
-   "51 gems in total."
+   "25 gems are 25 hundreds.",
+   "Sara: 2,000 points Ali: 500 points"
   ],
-  "answer": "Sara: 43 gems. Yousef: 8 gems. They have 51 gems in total."
+  "answer": "Sara: 2,000 points Ali: 500 points · Sara: 1,300 points Ali: 1,200 points · Sara: 900 points Ali: 1,600 points. The points add to 2,500. Each number is full hundreds.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Sara: ? points Ali: ? points"]}]], "write": [{"k": "eq", "rows": ["Sara: ? points Ali: ? points"]}, {"k": "eq", "rows": ["Sara: 2,000 points Ali: ? points"]}, {"k": "eq", "rows": ["Sara: 2,000 points Ali: 500 points"]}, {"k": "eq", "rows": ["Sara: 2,000 points Ali: 500 points", "Sara: 1,300 points Ali: 1,200 points", "Sara: 900 points Ali: 1,600 points"]}]}
  },
  "pre-0": {
   "goal": "We find: 1,000 = ? hundreds.",
@@ -432,5 +431,22 @@
    "9"
   ],
   "ask": "Hamad says: “To find 100 × □ = 1,900, I multiply 1,900 by 100.” Is Hamad right? {Yes|*No} // 1,900 ÷ 100 = [19]"
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "3,000 is 30 hundreds. 3,000 ÷ 100 = 30.",
+   "The other side must be 30 too.",
+   "300 ÷ 10 = 30.",
+   "So 3,000 ÷ 100 = 300 ÷ 10."
+  ],
+  "why": "÷ 100 is the same as ÷ 10 two times.",
+  "say": [
+   "Find both answers.",
+   "They must be the same.",
+   "3,000 ÷ 100 = 300 ÷ 10"
+  ],
+  "answer": "3,000 ÷ 100 = 300 ÷ 10 · 700 ÷ 100 = 70 ÷ 10 · 2,500 ÷ 100 = 250 ÷ 10. The first number is 10 times the second number.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3,000 ÷ 100 = ? ÷ 10"]}]], "write": [{"k": "eq", "rows": ["3,000 ÷ 100 = ? ÷ 10"]}, {"k": "eq", "rows": ["3,000 ÷ 100 = ? ÷ 10"]}, {"k": "eq", "rows": ["3,000 ÷ 100 = 300 ÷ 10"]}, {"k": "eq", "rows": ["3,000 ÷ 100 = 300 ÷ 10", "700 ÷ 100 = 70 ÷ 10", "2,500 ÷ 100 = 250 ÷ 10"]}]}
  }
 }

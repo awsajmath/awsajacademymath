@@ -242,19 +242,20 @@
   "answer": "524 + 373 = 897. No, we do not exchange."
  },
  "youdo-7": {
-  "goal": "We find: 432 + 215 and 215 + 432. Are they the same?",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "432 + 215: ones 7, tens 4, hundreds 6. That is 647.",
-   "215 + 432: ones 7, tens 4, hundreds 6. That is 647.",
-   "So Yes, both totals are 647."
+   "Hundreds: 3 + 2 = 5.",
+   "Tens: 2 + 4 = 6.",
+   "Ones: 5 + 3 = 8.",
+   "So 325 + 243 = 568."
   ],
-  "why": "The parts are the same, so the order does not change the total.",
+  "why": "With no exchange, we add each column by itself.",
   "say": [
-   "432 + 215 = 647.",
-   "215 + 432 = 647.",
-   "The total is the same."
+   "Break apart each digit of 568.",
+   "325 + 243 = 568"
   ],
-  "answer": "Both are 647. Yes, the totals are the same."
+  "answer": "325 + 243 = 568 · 416 + 152 = 568. Hundreds make 5, tens make 6, ones make 8.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? + ? = 568"]}]], "write": [{"k": "eq", "rows": ["? + ? = 568"]}, {"k": "eq", "rows": ["? + ? = 568"]}, {"k": "eq", "rows": ["? + ? = 568"]}, {"k": "eq", "rows": ["325 + 243 = 568", "416 + 152 = 568"]}]}
  },
  "wedo-0": {
   "goal": "We decide: is Amal correct?",
@@ -386,34 +387,21 @@
   "fill": ["6", "3", "8"]
  },
  "youdo-6": {
-  "goal": "We find: the missing digits.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Ones: 5 + 4 = 9.",
-   "Tens: 1 + 0 = 1. This is right.",
-   "Hundreds: 6 + 2 = 8.",
-   "So the missing digits are 6 and 4. 615 + 204 = 819."
+   "Pick hundreds that make 7: 4 and 3.",
+   "Pick tens that make less than 10: 2 and 6.",
+   "Use the last 2 cards for ones: 1 and 5.",
+   "So 421 + 365 = 786."
   ],
-  "why": "Each column is its own small addition.",
+  "why": "No column makes 10, so there is no exchange.",
   "say": [
-   "5 and 4 make 9.",
-   "6 and 2 make 8.",
-   "615 + 204 = 819."
+   "The 2 hundreds must add",
+   "to 7 or more.",
+   "421 + 365 = 786"
   ],
-  "answer": "The missing digits are 6 and 4. 615 + 204 = 819.",
-  "pic": {
-   "fp": "3sgpy8",
-   "make": [
-    ["Ones: take 5 cubes. Add cubes until you have 9. Count what you add.", {"k": "gk", "p": [["row", ["b10", 0, 0, 5], ["t", "+  ?  =", "n", 30], ["b10", 0, 0, 9]]]}],
-    ["Hundreds: take 2 flats. Add flats until you have 8. Count what you add.", {"k": "gk", "p": [["b10", 2, 0, 0], ["t", "+  ?  =", "n", 38], ["b10", 8, 0, 0]]}]
-   ],
-   "see": [
-    ["Look at the ones: 5 + ? = 9.", [{"k": "own", "marks": [["path", "M148,33 H202 V195 H148 Z", "r"], ["t", 175, 114, "?", "r", 28]]}, {"k": "bar", "rows": [{"top": "9", "parts": [[5, "5", "o"], [4, "?", "w"]]}]}]],
-    ["Look at the tens: 1 + 0 = 1. Nothing is missing here.", {"k": "own", "marks": [["path", "M94,33 H148 V195 H94 Z", "g"], ["t", 175, 114, "?", "r", 28]]}],
-    ["Look at the hundreds: ? + 2 = 8.", [{"k": "own", "marks": [["path", "M40,33 H94 V195 H40 Z", "r"], ["t", 67, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28]]}, {"k": "bar", "rows": [{"top": "8", "parts": [[2, "2", "o"], [6, "?", "w"]]}]}]],
-    ["So write the 2 missing digits. Then write the addition.", [{"k": "own", "marks": [["t", 67, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28]]}, {"k": "eq", "rows": ["? + ? = 819"]}]]
-   ]
-  },
-  "fill": ["6", "4", "615", "204"]
+  "answer": "421 + 365 = 786. Check: each column adds to 9 or less.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? + ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? + ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? + ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? + ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["421 + 365 = 786"]}]]}
  },
  "youdo-2": {
   "goal": "We find: 362 + 205.",

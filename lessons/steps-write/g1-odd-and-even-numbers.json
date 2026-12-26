@@ -270,22 +270,20 @@
   "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["4", "5"]], {"hl": 1}]]}, {"k": "gk", "p": [["grp", 5, 2, {"k": "ring"}], ["t", "1 ten = 5 pairs", "k", 26]]}, 1, {"k": "gk", "p": [["row", ["grp", 2, 2, {"k": "ring"}], ["cu", [[1, "b"]], {}]], ["t", "1 dot left over", "k", 26]]}, {"k": "gk", "p": [["cu", [[3, "r"], [2, "b"]], {"per": 3}], ["t", "1 dot left over", "k", 26], ["opt", [["odd", "now"], ["even", "dim"]], {"z": 34}]]}]
  },
  "youdo-6": {
-  "goal": "We decide: is the number odd or even?",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Look at the ones digit: 6.",
-   "The tens are always in pairs.",
-   "Draw 6 dots in pairs. Draw a loop around each pair.",
-   "No dot is left over.",
-   "So the number is even."
+   "The ones digit must be even: 2 or 4.",
+   "2 in the ones: 12 and 42.",
+   "4 in the ones: 14 and 24.",
+   "So the even numbers are 12, 14, 24 and 42."
   ],
-  "why": "The tens are always in pairs. Only the ones digit can leave 1 over.",
+  "why": "The ones digit tells if a number is even.",
   "say": [
    "Look at the ones digit.",
-   "The ones digit is 6.",
-   "The number is even."
+   "12, 14, 24, 42"
   ],
-  "answer": "Even. The ones digit is 6.",
-  "keep": [-1, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["?", "6"]], {"hl": 1}]]}, {"k": "gk", "p": [["grp", 5, 2, {"k": "ring"}], ["t", "1 ten = 5 pairs", "k", 26]]}, 1, {"k": "gk", "p": [["grp", 3, 2, {"k": "ring"}], ["t", "0 dots left over", "k", 26]]}, {"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 3}], ["t", "0 dots left over", "k", 26], ["opt", [["odd", "dim"], ["even", "now"]], {"z": 34}]]}]
+  "answer": "12, 14, 24, 42. 4 numbers. 21 and 41 are odd.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?, ?, ?, ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?, ?, ?, ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["12, ?, ?, 42"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["12, 14, 24, 42"]}]]}
  },
  "wedo-2": {
   "goal": "We find: the odd numbers.",
@@ -370,20 +368,21 @@
   "answer": "The next 2 even numbers are 18 and 20."
  },
  "youdo-7": {
-  "goal": "We find: 3 + 5, and is it odd or even?",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Start at 3. Count on 5 to 8.",
-   "3 has 1 left over. 5 has 1 left over.",
-   "The 2 left-overs make a pair. Nothing is left over.",
-   "So 3 + 5 = 8, and 8 is even."
+   "A pair is 2 shoes, so the number is even.",
+   "Draw 6 pairs. Count in 2s: 12.",
+   "12 is in the numbers from 11 to 19.",
+   "So there could be 12 shoes."
   ],
-  "why": "Two odd left-overs make 1 new pair.",
+  "why": "An even number makes groups of 2 with none left.",
   "say": [
-   "3 + 5 = 8.",
-   "8 makes 4 pairs.",
-   "8 is even."
+   "A pair is 2 shoes.",
+   "No shoe is left.",
+   "12 shoes = 6 pairs"
   ],
-  "answer": "3 + 5 = 8, and 8 is even."
+  "answer": "12 shoes = 6 pairs · 14 shoes = 7 pairs · 18 shoes = 9 pairs. 16 shoes also works. It is 8 pairs.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? shoes = ? pairs"]}]], "write": [{"k": "eq", "rows": ["? shoes = ? pairs"]}, {"k": "eq", "rows": ["12 shoes = 6 pairs"]}, {"k": "eq", "rows": ["12 shoes = 6 pairs"]}, {"k": "eq", "rows": ["12 shoes = 6 pairs", "14 shoes = 7 pairs", "18 shoes = 9 pairs"]}]}
  },
  "warm-2": {
   "goal": "We find: how many dirhams there are.",

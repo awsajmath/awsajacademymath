@@ -27,6 +27,8 @@
   "41b162763c": "I count *across* first, / then *down*. | A moved [4] squares left / and [4] squares down.",
   "f1b502b1a1": "*Add 3* to each first number. / *Add 2* to each second number. | The new vertices are / [(4, 4)], [(6, 4)], / [(6, 6)], [(4, 6)].",
   "8e2fa253fc": "In a *translation*, / every vertex moves the same. / Same shape, same size. | The shape got wider. / It is [false].",
-  "04d64fade6": "Right changes the *first* number. / Down changes the *second*. | 2 + 2 = [4]. / [4] − 3 = [1]. / B moves to [(4, 1)]."
+  "04d64fade6": "Right changes the *first* number. / Down changes the *second*. | 2 + 2 = [4]. / [4] − 3 = [1]. / B moves to [(4, 1)].",
+  "8155f7cd61": "Right and left change x. / Up and down change y. | ([5], [4]) ([1], / [4]) ([3], [6]) ([3], [2])",
+  "1260ccae93": "4 + 3 = 7 / and 3 + 2 = 5. | Start at ([4], [3]). / Move [3] right and [2] up."
  }
 }

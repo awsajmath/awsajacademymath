@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Add the tenths first, then rename 5/10 as 50/100.",
-   "ask": "What is 3/10 + 2/10 + 7/100?",
+   "say": "1 tenth is 10 hundredths.",
+   "ask": "How many hundredths are in 1 tenth?",
    "look_for": {
-    "right": "5/10 + 7/100 = 50/100 + 7/100 = 57/100",
-    "mistake": "Writes 12/100: adds 3 + 2 + 7 without renaming the tenths."
+    "right": "1/10 + 37/100 = 47/100 · 2/10 + 27/100 = 47/100 · 3/10 + 17/100 = 47/100. Also 4 and 7. Using 0 and 47 works too.",
+    "mistake": "Makes the numerators add to 47."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 10/100 + 6/100 = 16/100 · 2: 80/100 + 11/100 = 91/100 · 3: 5/10 + 7/100 = 50/100 + 7/100 = 57/100",
+    "right": "1: 10/100 + 6/100 = 16/100 · 2: 80/100 + 11/100 = 91/100 · 3: 1/10 + 37/100 = 47/100 · 2/10 + 27/100 = 47/100 · 3/10 + 17/100 = 47/100. Also 4 and 7. Using 0 and 47 works too.",
     "mistake": "Adds the tops and the bottoms: writes 7/110 for 1/10 + 6/100."
    }
   },
@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "In all means add.",
-   "ask": "How much does Mona read in all?",
+   "say": "Change tenths to hundredths. Then add.",
+   "ask": "Which cards should make the tenths?",
    "look_for": {
-    "right": "40/100 + 35/100 = 75/100 of the book",
-    "mistake": "Writes 39/100: does not rename 4 tenths as 40 hundredths."
+    "right": "4/10 + 52/100 = 92/100 · 5/10 + 24/100 = 74/100. Also 2 tenths and 54, or 5 tenths and 42.",
+    "mistake": "Adds 4 and 52 to get 56."
    }
   }
  ]

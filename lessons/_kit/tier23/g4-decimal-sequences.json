@@ -27,6 +27,8 @@
   "ffbc15e7f7": "Fewer: find week 3 only. Give QR 3.00 + QR 1.50 as QR 3 + QR 1, then 50 dirhams.",
   "0147328daf": "Fewer: find the 4th term only, 2.7 + 0.9. Then add 0.9 once more.",
   "54bc08008b": "Prerequisite first: 0.8 + 0.2 = 1.0. Then 6.8 + 0.2. Ask, is Yousef right?",
-  "8531e18afc": "Smaller: whole numbers first: 12, 14, 16, next? Then 1.2, 1.4, 1.6."
+  "8531e18afc": "Smaller: whole numbers first: 12, 14, 16, next? Then 1.2, 1.4, 1.6.",
+  "bbc642ea0a": "Give the first number. The student finds the rest, then tries a different first number.",
+  "22a4e3bf7f": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

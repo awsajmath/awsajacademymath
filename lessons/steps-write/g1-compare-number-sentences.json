@@ -232,38 +232,37 @@
   "keep": [{"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[20, 13, "−7"]], "m": {"20": "r", "13": "b"}, "l": [0, 5, 10, 15, 20]}], ["eq", "20 − 7 = {b:13}", 38]]}, {"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[8, 13, "+5"]], "m": {"8": "r", "13": "b"}, "l": [0, 5, 10, 15, 20]}], ["eq", "8 + 5 = {b:13}", 38]]}, {"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[20, 13, "−7"]], "m": {"20": "r", "13": "b"}, "l": [0, 5, 10, 15, 20]}], ["nl", 0, 20, 1, {"j": [[8, 13, "+5"]], "m": {"8": "r", "13": "b"}, "l": [0, 5, 10, 15, 20]}]]}, {"k": "gk", "p": [["eq", "20 − 7 = 8 + 5", 38], ["eq", "{b:13} = {b:13}", 38], ["opt", ["True", "False"], {}]]}]
  },
  "youdo-8": {
-  "goal": "We find: 38 + 12 = ? and 38 − 12 = ?",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "38 + 10 = 48. 48 + 2 = 50.",
-   "38 − 10 = 28. 28 − 2 = 26.",
-   "50 is greater than 26.",
-   "So 38 + 12 > 38 − 12."
+   "Put 8 and 3 on the left: 11.",
+   "Put 6 and 4 on the right: 10.",
+   "11 is greater than 10.",
+   "So 8 + 3 > 6 + 4."
   ],
-  "why": "Adding 12 makes more. Subtracting 12 makes less.",
+  "why": "> means the left side is greater.",
   "say": [
-   "38 + 12 is 50.",
-   "38 − 12 is 26.",
-   "50 is greater than 26."
+   "Find both totals.",
+   "The left total must be greater.",
+   "8 + 3 > 6 + 4"
   ],
-  "answer": "The answers are 50 and 26. 38 + 12 > 38 − 12.",
-  "keep": [0, 1, 2, {"k": "gk", "p": [["nl", 20, 56, 1, {"j": [[38, 48, "+10", 0], [48, 50, "+2", 0], [38, 28, "−10", 0], [28, 26, "−2", 0]], "l": [20], "m": {"38": "r", "50": "b", "26": "b"}}], ["eq", "38 + 12 = {b:50}     38 − 12 = {b:26}", 32], ["eq", "{r:38 + 12}  >  {b:38 − 12}", 38]]}]
+  "answer": "8 + 3 > 6 + 4 · 8 + 6 > 4 + 3. 8 + 4 > 6 + 3 also works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["8 + 3 > ? + ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["8 + 3 > ? + ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["8 + 3 > 6 + 4", "8 + 6 > 4 + 3"]}]]}
  },
  "youdo-9": {
-  "goal": "We find: who has more stickers.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Saad and Mo both start with 65.",
-   "Saad gets 17. Mo gets 16.",
-   "17 is more than 16.",
-   "So circle Saad. 65 + 17 > 65 + 16."
+   "Both sides start with 20.",
+   "The left side must have more left.",
+   "Take away less than 4.",
+   "So 0, 1, 2 and 3 work."
   ],
-  "why": "They start the same, and Saad gets 1 more than Mo.",
+  "why": "When you take away less, more is left.",
   "say": [
-   "Both start with 65.",
-   "17 is more than 16.",
-   "Saad has more."
+   "Both sides start with 20.",
+   "0, 1, 2 and 3 work."
   ],
-  "answer": "Saad has more stickers: 65 + 17 > 65 + 16.",
-  "keep": [2, {"k": "gk", "p": [["bar", [["Saad", [[65, "65", "k"], [17, "17", "r"]]], ["Mo", [[65, "65", "k"], [16, "16", "b"]]]]]]}, 3, {"k": "gk", "p": [["bar", [["Saad", [[65, "65", "k"], [17, "17", "r"]]], ["Mo", [[65, "65", "k"], [16, "16", "b"]]]]], ["cmp", "65 + 17", "65 + 16", 30], ["opt", ["Saad", "Mo"], {}]]}]
+  "answer": "0, 1, 2 and 3. Take away less, more is left.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["20 − ? > 20 − 4"]}]], "write": [{"k": "eq", "rows": ["20 − ? > 20 − 4"]}, {"k": "eq", "rows": ["20 − ? > 20 − 4"]}, {"k": "eq", "rows": ["20 − ? > 20 − 4"]}, {"k": "eq", "rows": ["20 − ? > 20 − 4"]}]}
  },
  "ido-0": {
   "goal": "We find: the symbol for 3 + 6 and 7 + 1.",

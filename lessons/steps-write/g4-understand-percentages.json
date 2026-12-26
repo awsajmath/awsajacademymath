@@ -205,35 +205,22 @@
   "answer": "45% = 4 columns and 5 squares."
  },
  "youdo-6": {
-  "goal": "We find: how many seats are full.",
+  "goal": "We find: one that works.",
   "steps": [
-   "The plane has 100 seats: the whole is 100%.",
-   "15% are empty: 15 seats.",
-   "Take the empty seats from 100: 100 − 15.",
-   "So 85 seats are full."
+   "Color 5 columns red. That is 50 squares, or 50%.",
+   "50 squares are left.",
+   "Color 25 blue and 25 green.",
+   "So 50% + 25% + 25% = 100%."
   ],
-  "why": "100 − 15 = 85, so 85% of the seats are full.",
+  "why": "Percent means out of 100.",
   "say": [
-   "100 seats is 100%.",
-   "15 are empty.",
-   "85 are full."
+   "1 square is 1%.",
+   "A full column is 10%.",
+   "50% red + 25%",
+   "blue + 25% green = 100%"
   ],
-  "answer": "85 seats are full (85%).",
-  "pic": {
-   "fp": "vjadpv",
-   "make": [
-    ["Put out 100 counters. They are the seats on the plane.", {"k": "arr", "r": 10, "c": 10}],
-    ["15% means 15 out of 100. Take away 15 counters. These seats are empty.", {"k": "arr", "r": 10, "c": 10, "xo": 15}],
-    ["Count the counters that are left. Count the rows of 10 first.", {"k": "arr", "r": 10, "c": 10, "xo": 15, "hr": [0, 1, 2, 3, 4, 5, 6, 7]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 100 seats and 15%.", {"k": "story", "nums": ["100 seats", "15%"], "q": "How many seats are full?"}],
-    ["Draw one bar for the whole plane. 100 seats is 100%.", {"k": "bar", "rows": [{"parts": [[100, "100%", "w"]], "top": "100 seats"}]}],
-    ["Mark 15 empty seats. The rest of the bar is the full seats.", {"k": "bar", "rows": [{"parts": [[15, "15", "w"], [85, "?"]], "top": "100 seats", "under": [[0, 0, "empty"], [1, 1, "full"]]}]}],
-    ["So take 15 from 100. Jump back 10, then 5. Write how many seats are full.", {"k": "line", "lo": 70, "hi": 100, "step": 5, "lab": [70, 80, 90, 100], "jumps": [[100, 90, "− 10"], [90, 85, "− 5"]], "ask": [85]}]
-   ]
-  },
-  "fill": ["85"]
+  "answer": "50% red + 25% blue + 25% green = 100%. Check: the 3 percents add to 100.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["50% red + ?% blue + ?% green = 100%"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["50% red + ?% blue + ?% green = 100%"]}], [{"k": "own"}, {"k": "eq", "rows": ["50% red + ?% blue + ?% green = 100%"]}], {"k": "own"}, [{"k": "own", "marks": [["fill", 155.0, 3.0, 33.0, 33.0, "r"], ["fill", 155.0, 36.0, 33.0, 33.0, "r"], ["fill", 155.0, 69.0, 33.0, 33.0, "r"], ["fill", 155.0, 102.0, 33.0, 33.0, "r"], ["fill", 155.0, 135.0, 33.0, 33.0, "r"], ["fill", 155.0, 168.0, 33.0, 33.0, "r"], ["fill", 155.0, 201.0, 33.0, 33.0, "r"], ["fill", 155.0, 234.0, 33.0, 33.0, "r"], ["fill", 155.0, 267.0, 33.0, 33.0, "r"], ["fill", 155.0, 300.0, 33.0, 33.0, "r"], ["fill", 188.0, 3.0, 33.0, 33.0, "r"], ["fill", 188.0, 36.0, 33.0, 33.0, "r"], ["fill", 188.0, 69.0, 33.0, 33.0, "r"], ["fill", 188.0, 102.0, 33.0, 33.0, "r"], ["fill", 188.0, 135.0, 33.0, 33.0, "r"], ["fill", 188.0, 168.0, 33.0, 33.0, "r"], ["fill", 188.0, 201.0, 33.0, 33.0, "r"], ["fill", 188.0, 234.0, 33.0, 33.0, "r"], ["fill", 188.0, 267.0, 33.0, 33.0, "r"], ["fill", 188.0, 300.0, 33.0, 33.0, "r"], ["fill", 221.0, 3.0, 33.0, 33.0, "r"], ["fill", 221.0, 36.0, 33.0, 33.0, "r"], ["fill", 221.0, 69.0, 33.0, 33.0, "r"], ["fill", 221.0, 102.0, 33.0, 33.0, "r"], ["fill", 221.0, 135.0, 33.0, 33.0, "r"], ["fill", 221.0, 168.0, 33.0, 33.0, "r"], ["fill", 221.0, 201.0, 33.0, 33.0, "r"], ["fill", 221.0, 234.0, 33.0, 33.0, "r"], ["fill", 221.0, 267.0, 33.0, 33.0, "r"], ["fill", 221.0, 300.0, 33.0, 33.0, "r"], ["fill", 254.0, 3.0, 33.0, 33.0, "r"], ["fill", 254.0, 36.0, 33.0, 33.0, "r"], ["fill", 254.0, 69.0, 33.0, 33.0, "r"], ["fill", 254.0, 102.0, 33.0, 33.0, "r"], ["fill", 254.0, 135.0, 33.0, 33.0, "r"], ["fill", 254.0, 168.0, 33.0, 33.0, "r"], ["fill", 254.0, 201.0, 33.0, 33.0, "r"], ["fill", 254.0, 234.0, 33.0, 33.0, "r"], ["fill", 254.0, 267.0, 33.0, 33.0, "r"], ["fill", 254.0, 300.0, 33.0, 33.0, "r"], ["fill", 287.0, 3.0, 33.0, 33.0, "r"], ["fill", 287.0, 36.0, 33.0, 33.0, "r"], ["fill", 287.0, 69.0, 33.0, 33.0, "r"], ["fill", 287.0, 102.0, 33.0, 33.0, "r"], ["fill", 287.0, 135.0, 33.0, 33.0, "r"], ["fill", 287.0, 168.0, 33.0, 33.0, "r"], ["fill", 287.0, 201.0, 33.0, 33.0, "r"], ["fill", 287.0, 234.0, 33.0, 33.0, "r"], ["fill", 287.0, 267.0, 33.0, 33.0, "r"], ["fill", 287.0, 300.0, 33.0, 33.0, "r"], ["fill", 320.0, 3.0, 33.0, 33.0, "b"], ["fill", 320.0, 36.0, 33.0, 33.0, "b"], ["fill", 320.0, 69.0, 33.0, 33.0, "b"], ["fill", 320.0, 102.0, 33.0, 33.0, "b"], ["fill", 320.0, 135.0, 33.0, 33.0, "b"], ["fill", 353.0, 3.0, 33.0, 33.0, "b"], ["fill", 353.0, 36.0, 33.0, 33.0, "b"], ["fill", 353.0, 69.0, 33.0, 33.0, "b"], ["fill", 353.0, 102.0, 33.0, 33.0, "b"], ["fill", 353.0, 135.0, 33.0, 33.0, "b"], ["fill", 386.0, 3.0, 33.0, 33.0, "b"], ["fill", 386.0, 36.0, 33.0, 33.0, "b"], ["fill", 386.0, 69.0, 33.0, 33.0, "b"], ["fill", 386.0, 102.0, 33.0, 33.0, "b"], ["fill", 386.0, 135.0, 33.0, 33.0, "b"], ["fill", 419.0, 3.0, 33.0, 33.0, "b"], ["fill", 419.0, 36.0, 33.0, 33.0, "b"], ["fill", 419.0, 69.0, 33.0, 33.0, "b"], ["fill", 419.0, 102.0, 33.0, 33.0, "b"], ["fill", 419.0, 135.0, 33.0, 33.0, "b"], ["fill", 452.0, 3.0, 33.0, 33.0, "b"], ["fill", 452.0, 36.0, 33.0, 33.0, "b"], ["fill", 452.0, 69.0, 33.0, 33.0, "b"], ["fill", 452.0, 102.0, 33.0, 33.0, "b"], ["fill", 452.0, 135.0, 33.0, 33.0, "b"], ["fill", 320.0, 168.0, 33.0, 33.0, "g"], ["fill", 320.0, 201.0, 33.0, 33.0, "g"], ["fill", 320.0, 234.0, 33.0, 33.0, "g"], ["fill", 320.0, 267.0, 33.0, 33.0, "g"], ["fill", 320.0, 300.0, 33.0, 33.0, "g"], ["fill", 353.0, 168.0, 33.0, 33.0, "g"], ["fill", 353.0, 201.0, 33.0, 33.0, "g"], ["fill", 353.0, 234.0, 33.0, 33.0, "g"], ["fill", 353.0, 267.0, 33.0, 33.0, "g"], ["fill", 353.0, 300.0, 33.0, 33.0, "g"], ["fill", 386.0, 168.0, 33.0, 33.0, "g"], ["fill", 386.0, 201.0, 33.0, 33.0, "g"], ["fill", 386.0, 234.0, 33.0, 33.0, "g"], ["fill", 386.0, 267.0, 33.0, 33.0, "g"], ["fill", 386.0, 300.0, 33.0, 33.0, "g"], ["fill", 419.0, 168.0, 33.0, 33.0, "g"], ["fill", 419.0, 201.0, 33.0, 33.0, "g"], ["fill", 419.0, 234.0, 33.0, 33.0, "g"], ["fill", 419.0, 267.0, 33.0, 33.0, "g"], ["fill", 419.0, 300.0, 33.0, 33.0, "g"], ["fill", 452.0, 168.0, 33.0, 33.0, "g"], ["fill", 452.0, 201.0, 33.0, 33.0, "g"], ["fill", 452.0, 234.0, 33.0, 33.0, "g"], ["fill", 452.0, 267.0, 33.0, 33.0, "g"], ["fill", 452.0, 300.0, 33.0, 33.0, "g"]]}, {"k": "eq", "rows": ["50% red + 25% blue + 25% green = 100%"]}]]}
  },
  "exit-0": {
   "goal": "We find: the percent shaded when 24 squares are shaded.",
@@ -462,5 +449,21 @@
   "note": "The bars are only in the picture; they are taken from the guide and key.",
   "pic": {"fp": "6mzova", "make": [["Take a paper strip. The whole strip is 100%. Fold it in 2 equal parts. 1 part is 50%.", {"k": "bar", "rows": [{"lab": "strip", "parts": [[10, "50%", "w"], [10, "50%", "w"]]}]}], ["Take a strip of the same length. Fold it into 8 equal parts. Color 5. Does the color stop at 50%?", {"k": "bar", "rows": [{"lab": "50%", "parts": [[10, "50%", "w"], [10, "50%", "w"]]}, {"lab": "top", "parts": [[2.5, "", "o"], [2.5, "", "o"], [2.5, "", "o"], [2.5, "", "o"], [2.5, "", "o"], [2.5, "", "w"], [2.5, "", "w"], [2.5, "", "w"]]}]}], ["Take the next strip. Fold it into 4 equal parts. Color 2. Does the color stop at 50%?", {"k": "bar", "rows": [{"lab": "50%", "parts": [[10, "50%", "w"], [10, "50%", "w"]]}, {"lab": "middle", "parts": [[5.0, "", "o"], [5.0, "", "o"], [5.0, "", "w"], [5.0, "", "w"]]}]}], ["Take the last strip. Fold it into 6 equal parts. Color 3. Does the color stop at 50%?", {"k": "bar", "rows": [{"lab": "50%", "parts": [[10, "50%", "w"], [10, "50%", "w"]]}, {"lab": "bottom", "parts": [[3.3333333333333335, "", "o"], [3.3333333333333335, "", "o"], [3.3333333333333335, "", "o"], [3.3333333333333335, "", "w"], [3.3333333333333335, "", "w"], [3.3333333333333335, "", "w"]]}]}]], "see": [["Look at the 3 bars. They are the same length. The blue parts are shaded.", {"k": "own", "marks": [["t", -46, 32, "top", "b", 22], ["t", -46, 114, "middle", "b", 22], ["t", -46, 196, "bottom", "b", 22]], "crop": [-90, -12, 618, 252]}], ["The whole bar is 100%. Draw a line at half of each bar. 100 ÷ 2 = ?", {"k": "own", "marks": [["t", -46, 32, "top", "b", 22], ["t", -46, 114, "middle", "b", 22], ["t", -46, 196, "bottom", "b", 22], ["line", 260, -8, 260, 236, "r"], ["t", 260, 250, "?", "r", 24]], "crop": [-90, -12, 618, 280]}], ["100 ÷ 2 = 50. Half is 50%. Look at the top bar. Does the blue stop at the line?", {"k": "own", "marks": [["t", -46, 32, "top", "b", 22], ["t", -46, 114, "middle", "b", 22], ["t", -46, 196, "bottom", "b", 22], ["line", 260, -8, 260, 236, "r"], ["t", 260, 250, "50%", "r", 24], ["path", "M2,2 h516 v60 h-516 Z", "r"]], "crop": [-90, -12, 618, 280]}], ["Look at the middle bar. Does the blue stop at the line?", {"k": "own", "marks": [["t", -46, 32, "top", "b", 22], ["t", -46, 114, "middle", "b", 22], ["t", -46, 196, "bottom", "b", 22], ["line", 260, -8, 260, 236, "r"], ["t", 260, 250, "50%", "r", 24], ["path", "M2,84 h516 v60 h-516 Z", "r"]], "crop": [-90, -12, 618, 280]}], ["Look at the bottom bar. Does the blue stop at the line?", {"k": "own", "marks": [["t", -46, 32, "top", "b", 22], ["t", -46, 114, "middle", "b", 22], ["t", -46, 196, "bottom", "b", 22], ["line", 260, -8, 260, 236, "r"], ["t", 260, 250, "50%", "r", 24], ["path", "M2,166 h516 v60 h-516 Z", "r"]], "crop": [-90, -12, 618, 280]}], ["So circle the answer that names every bar with half shaded.", [{"k": "own", "marks": [["t", -46, 32, "top", "b", 22], ["t", -46, 114, "middle", "b", 22], ["t", -46, 196, "bottom", "b", 22], ["line", 260, -8, 260, 236, "r"], ["t", 260, 250, "50%", "r", 24]], "crop": [-90, -12, 618, 280], "h": 250}, {"k": "cards", "items": ["a) top", "b) middle", "c) middle and bottom", "d) bottom"], "w": 2}]]], "write": [{"k": "own", "marks": [["t", -46, 32, "top", "b", 22], ["t", -46, 114, "middle", "b", 22], ["t", -46, 196, "bottom", "b", 22], ["line", 260, -8, 260, 236, "r"], ["t", 260, 250, "50%", "r", 24]], "crop": [-90, -12, 618, 280]}, {"k": "own", "marks": [["t", -46, 32, "top", "b", 22], ["t", -46, 114, "middle", "b", 22], ["t", -46, 196, "bottom", "b", 22], ["line", 260, -8, 260, 236, "r"], ["t", 260, 250, "50%", "r", 24], ["path", "M2,2 h516 v60 h-516 Z", "r"]], "crop": [-90, -12, 618, 280]}, {"k": "own", "marks": [["t", -46, 32, "top", "b", 22], ["t", -46, 114, "middle", "b", 22], ["t", -46, 196, "bottom", "b", 22], ["line", 260, -8, 260, 236, "r"], ["t", 260, 250, "50%", "r", 24], ["path", "M2,84 h516 v60 h-516 Z", "r"]], "crop": [-90, -12, 618, 280]}, {"k": "own", "marks": [["t", -46, 32, "top", "b", 22], ["t", -46, 114, "middle", "b", 22], ["t", -46, 196, "bottom", "b", 22], ["line", 260, -8, 260, 236, "r"], ["t", 260, 250, "50%", "r", 24], ["path", "M2,166 h516 v60 h-516 Z", "r"]], "crop": [-90, -12, 618, 280]}, [{"k": "own", "marks": [["t", -46, 32, "top", "b", 22], ["t", -46, 114, "middle", "b", 22], ["t", -46, 196, "bottom", "b", 22], ["line", 260, -8, 260, 236, "r"], ["t", 260, 250, "50%", "r", 24]], "crop": [-90, -12, 618, 280], "h": 250}, {"k": "gk", "p": [["opt", ["a) top", "b) middle", ["c) middle and bottom", "now"], "d) bottom"], {"per": 2}]]}]]},
   "ask": "Which bars show 50%? Circle the answer. // {a) the top bar|b) the middle bar|*c) the middle and bottom bars|d) the bottom bar}"
+ },
+ "youdo-9": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "The whole bar is 100%, so 1 part is 10%.",
+   "5 parts is 50%. I need more: 6 parts is 60%.",
+   "10 parts is all of it. That is too many.",
+   "So 6, 7, 8 or 9 parts are shaded."
+  ],
+  "why": "Each of the 10 equal parts is 10%.",
+  "say": [
+   "1 part is 10%.",
+   "6 parts = 60%"
+  ],
+  "answer": "6 parts = 60% · 7 parts = 70% · 8 parts = 80% · 9 parts = 90%. 5 parts is exactly 50%. 10 parts is 100%.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? parts = ?%"]}]], "write": [{"k": "eq", "rows": ["? parts = ?%"]}, {"k": "eq", "rows": ["6 parts = 60%"]}, {"k": "eq", "rows": ["6 parts = 60%"]}, {"k": "eq", "rows": ["6 parts = 60%", "7 parts = 70%", "8 parts = 80%"]}]}
  }
 }

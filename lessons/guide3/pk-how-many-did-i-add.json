@@ -15,8 +15,9 @@
   {"n": 13, "say": "First 3 in the boat, now 5.", "ask": "How many got in?", "look_for": {"right": "2 got in.", "mistake": "Says 5: that is everyone now."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "Which counters are new?", "look_for": {"right": "2", "mistake": "Counts all the counters."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "How many more after 6 make 8?", "look_for": {"right": "2 counters colored yellow: 2 were added", "mistake": "Colors all 8."}},
-  {"n": 16, "say": "Let's check our answers.", "ask": "How many did you color to make 8?", "look_for": {"right": "1: 2 (in the middle) · 2: 2 counters colored yellow: 2 were added", "mistake": "Colors all the boxes, not stopping at 8."}},
-  {"n": 17, "say": "Add yellow counters to make 7.", "ask": "How many did you add?", "look_for": {"right": "3 were added.", "mistake": "Says 7: that is how many now."}},
-  {"n": 18, "say": "First 3 cubes, now 5.", "ask": "How many were added?", "look_for": {"right": "2 (on the left)", "mistake": "Circles 5: that is how many now."}},
-  {"n": 19, "say": "There are 4 ducks; draw more to make 7.", "ask": "How many ducks did you draw?", "look_for": {"right": "3 ducks drawn: 3 were added.", "mistake": "Draws 7 more ducks."}}
+  {"n": 16, "say": "Use a new color for the dots you add.", "ask": "Which dots are new?", "look_for": {"right": "First 3. 2 were added. Now 5. Any number from 1 to 7 works here.", "mistake": "Counts all the dots, not just the new ones."}},
+  {"n": 17, "say": "Let's check our answers.", "ask": "How many did you color to make 8?", "look_for": {"right": "1: 2 (in the middle) · 2: 2 counters colored yellow: 2 were added · 3: First 3. 2 were added. Now 5. Any number from 1 to 7 works here.", "mistake": "Colors all the boxes, not stopping at 8."}},
+  {"n": 18, "say": "Add yellow counters to make 7.", "ask": "How many did you add?", "look_for": {"right": "3 were added.", "mistake": "Says 7: that is how many now."}},
+  {"n": 19, "say": "First 3 cubes, now 5.", "ask": "How many were added?", "look_for": {"right": "2 (on the left)", "mistake": "Circles 5: that is how many now."}},
+  {"n": 20, "say": "Now has the first dots and 2 more.", "ask": "How many did you start with?", "look_for": {"right": "First there were 3, and now there are 5. First 1, Now 3 also works.", "mistake": "Draws only 2 dots in the Now box."}}
  ]}

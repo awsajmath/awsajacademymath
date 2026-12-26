@@ -275,36 +275,20 @@
   "fill": ["27"]
  },
  "youdo-6": {
-  "goal": "We find: how much Mona pays.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Packs: 650 ÷ 15 = 43 r 5.",
-   "43 packs are 5 balloons short. Mona buys 44 packs.",
-   "1 pack costs QR 12. 40 × 12 = 480 and 4 × 12 = 48.",
-   "So 44 × 12 = 528. Mona pays QR 528."
+   "15 × 20 = 300.",
+   "The remainder is more than 11 and less than 15.",
+   "It can be 12, 13 or 14.",
+   "So the numbers are 312, 313 and 314."
   ],
-  "why": "Mona cannot buy part of a pack. The last 5 balloons need 1 more whole pack.",
+  "why": "The remainder is always less than the divisor.",
   "say": [
-   "43 packs are not enough.",
-   "Mona buys 44 packs.",
-   "Mona pays 528 riyals."
+   "The remainder must be less than 15.",
+   "312 ÷ 15 = 20 r 12"
   ],
-  "answer": "Mona pays QR 528.",
-  "pic": {
-   "fp": "cf6d9n",
-   "make": [
-    ["Make 650 balloons with counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 6, "T": 5}]}],
-    ["40 packs hold 40 × 15 = 600. Take 600 away. 50 are left.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 6, "T": 5}], "gone": {"H": 6}}],
-    ["Exchange 1 ten for 10 ones. 3 packs hold 45. Take 45 away. Mona needs 5 more.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 4, "O": 10}], "gone": {"T": 4, "O": 5}}],
-    ["Mona buys 1 more pack to get 5 balloons. Pay QR 12 for every pack.", [{"k": "arr", "r": 3, "c": 5, "on": 5}, {"k": "money", "items": ["QR 10", "QR 1", "QR 1"]}]]
-   ],
-   "see": [
-    ["Read the story two times. Circle 15, QR 12 and 650 balloons.", {"k": "story", "nums": ["packs of 15", "QR 12", "650 balloons"], "q": "How much does Mona pay?"}],
-    ["Draw a bar for 650. 40 packs hold 600. 50 balloons are left.", {"k": "bar", "rows": [{"top": "650", "parts": [[600, "40 packs: 600", "o"], [50, "50", "w"]]}]}],
-    ["Zoom in on 50. 3 more packs hold 45. Mona still needs 5.", {"k": "bar", "rows": [{"top": "650", "parts": [[600, "40 packs: 600", "o"], [50, "50", "w"]]}, {"parts": [[45, "3 packs: 45", "g"], [5, "5", "y"]]}], "fit": 1}],
-    ["43 packs are not enough. Mona buys 1 more: 44 packs. Each pack is QR 12.", {"k": "area", "w": [40, 4], "h": [12], "wl": ["40 packs", "4 packs"], "hl": ["QR 12"], "cells": [["480", "48"]]}],
-    ["So add the 2 parts. Write how much Mona pays.", {"k": "area", "w": [40, 4], "h": [12], "wl": ["40 packs", "4 packs"], "hl": ["QR 12"], "hi": [[0, 0], [0, 1]], "cells": [["480", "48"]]}]
-   ]
-  }
+  "answer": "312 ÷ 15 = 20 r 12 · 313 ÷ 15 = 20 r 13 · 314 ÷ 15 = 20 r 14. 315 ÷ 15 is exactly 21, so 14 is the greatest remainder.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 15 = 20 r ?"]}]], "write": [{"k": "eq", "rows": ["? ÷ 15 = 20 r ?"]}, {"k": "eq", "rows": ["? ÷ 15 = 20 r ?"]}, {"k": "eq", "rows": ["? ÷ 15 = 20 r 12"]}, {"k": "eq", "rows": ["312 ÷ 15 = 20 r 12", "313 ÷ 15 = 20 r 13", "314 ÷ 15 = 20 r 14"]}]}
  },
  "youdo-7": {
   "goal": "We find: the value of ★.",
@@ -774,5 +758,23 @@
   ],
   "answer": "The shop can make 26 full packs.",
   "pic": {"first": true, "make": [["Make 430 pencils with counters. Exchange 1 hundred for 10 tens.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 13}]}], ["20 packs hold 20 × 16 = 320 pencils. Take 320 away. 110 are left.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 13}], "gone": {"H": 3, "T": 2}}], ["Exchange again. 6 packs hold 6 × 16 = 96. Take 96 away.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 10, "O": 10}], "gone": {"T": 9, "O": 6}}], ["14 pencils are left. Put them in a pack with 16 spaces. Is it full?", {"k": "arr", "r": 2, "c": 8, "on": 14}]], "see": [["Read the story two times. Circle 430 pencils, 16 pencils and full packs.", {"k": "story", "nums": ["430 pencils", "16 pencils in each pack"], "q": "How many full packs can it make?"}], ["Draw a bar for 430. 20 packs hold 320. 110 pencils are left.", {"k": "bar", "rows": [{"top": "430", "parts": [[320, "20 packs: 320", "o"], [110, "110", "w"]]}]}], ["Zoom in on 110. 6 more packs hold 96. 14 are left.", {"k": "bar", "rows": [{"top": "430", "parts": [[320, "20 packs: 320", "o"], [110, "110", "w"]]}, {"parts": [[96, "6 packs: 96", "g"], [14, "14", "y"]]}], "fit": 1}], ["So count only the full packs. Write the number.", [{"k": "arr", "r": 2, "c": 8, "on": 14, "top": "14 of 16 spaces"}, {"k": "eq", "rows": ["20 + 6 = ?"]}]]]}
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "4 full tables: 4 × 14 = 56 people.",
+   "5 full tables: 5 × 14 = 70 people.",
+   "Pick 60. 60 − 56 = 4 people are left.",
+   "So 60 people need 5 tables."
+  ],
+  "why": "The people in the remainder need 1 more table.",
+  "say": [
+   "4 tables are full.",
+   "Some people sit at table 5.",
+   "60 people:",
+   "60 ÷ 14 = 4 r 4"
+  ],
+  "answer": "60 people: 60 ÷ 14 = 4 r 4 · 65 people: 65 ÷ 14 = 4 r 9 · 58 people: 58 ÷ 14 = 4 r 2. Any number of people from 57 to 69 works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? people: ? ÷ 14 = 4 r 4"]}]], "write": [{"k": "eq", "rows": ["? people: ? ÷ 14 = 4 r 4"]}, {"k": "eq", "rows": ["? people: ? ÷ 14 = 4 r 4"]}, {"k": "eq", "rows": ["60 people: 60 ÷ 14 = 4 r 4"]}, {"k": "eq", "rows": ["60 people: 60 ÷ 14 = 4 r 4", "65 people: 65 ÷ 14 = 4 r 9", "58 people: 58 ÷ 14 = 4 r 2"]}]}
  }
 }

@@ -421,31 +421,39 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: how many fish are left.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Here are 10 fish.",
-   "Draw an X on 4 fish.",
-   "Count the fish left. How many?",
-   "So 6 fish are left. Circle 6."
+   "Draw 5 fish.",
+   "Draw an X on 2 fish.",
+   "Count the fish with no X: 3.",
+   "So first 5, take away 2, and 3 are left."
   ],
-  "why": "We cross out 4, then count what is left.",
+  "why": "We can start with different numbers and still leave 3.",
   "say": [
-   "10 fish. Cross out 4.",
-   "Count what is left.",
-   "6 fish are left."
+   "Draw more than 3.",
+   "Take away until 3 stay.",
+   "First 5. Take away 2.",
+   "3 left."
   ],
-  "answer": "6 fish are left. Circle 6.",
-  "pic": {
-   "fp": "rfraq9",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [0.0, 0.0, 384.9, 287.2]},
-    {"k": "own", "marks": [["ring", 94, 72, 286, 62]], "crop": [0.0, 0.0, 384.9, 287.2]},
-    {"k": "own", "marks": [["x", 100, 78, 58, 50], ["x", 172, 78, 58, 50], ["x", 244, 78, 58, 50], ["x", 316, 78, 58, 50], ["t", 56.5, 30, "1", "k", 28.2], ["t", 128.5, 30, "2", "k", 28.2], ["t", 200.5, 30, "3", "k", 28.2], ["t", 272.5, 30, "4", "k", 28.2], ["t", 344.5, 30, "5", "k", 28.2], ["t", 56.5, 102, "?", "k", 28.2]], "crop": [0.0, 0.0, 384.9, 287.2]},
-    {"k": "own", "marks": [["x", 100, 78, 58, 50], ["x", 172, 78, 58, 50], ["x", 244, 78, 58, 50], ["x", 316, 78, 58, 50], ["t", 56.5, 30, "1", "k", 28.2], ["t", 128.5, 30, "2", "k", 28.2], ["t", 200.5, 30, "3", "k", 28.2], ["t", 272.5, 30, "4", "k", 28.2], ["t", 344.5, 30, "5", "k", 28.2], ["t", 56.5, 102, "6", "b", 28.2], ["path", "M152 170h70a14 14 0 0 1 14 14v84a14 14 0 0 1 -14 14h-70a14 14 0 0 1 -14 -14v-84a14 14 0 0 1 14 -14Z", "b"]], "crop": [0.0, 0.0, 384.9, 287.2]}
-   ]
-  },
-  "note": "Any 4 of the 10 fish may be crossed out."
+  "answer": "First 5. Take away 2. 3 left. First 7, take away 4 also works.",
+  "pic": {"first": true, "see": [], "write": [[{"k": "own"}, {"k": "eq", "rows": ["First 5. Take away ?. 3 left."]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M162.9 72L134.4 46.35L134.4 97.65z", "o"], ["paint", "M151.5 72C151.5 58.37 167.67 47.3 187.6 47.3C207.53 47.3 223.7 58.37 223.7 72C223.7 85.63 207.53 96.7 187.6 96.7C167.67 96.7 151.5 85.63 151.5 72z", "o"], ["path", "M204.7 66.3L204.89 66.3", "k"], ["paint", "M302.9 72L274.4 46.35L274.4 97.65z", "o"], ["paint", "M291.5 72C291.5 58.37 307.67 47.3 327.6 47.3C347.53 47.3 363.7 58.37 363.7 72C363.7 85.63 347.53 96.7 327.6 96.7C307.67 96.7 291.5 85.63 291.5 72z", "o"], ["path", "M344.7 66.3L344.89 66.3", "k"], ["paint", "M442.9 72L414.4 46.35L414.4 97.65z", "o"], ["paint", "M431.5 72C431.5 58.37 447.67 47.3 467.6 47.3C487.53 47.3 503.7 58.37 503.7 72C503.7 85.63 487.53 96.7 467.6 96.7C447.67 96.7 431.5 85.63 431.5 72z", "o"], ["path", "M484.7 66.3L484.89 66.3", "k"], ["paint", "M232.9 176L204.4 150.35L204.4 201.65z", "o"], ["paint", "M221.5 176C221.5 162.37 237.67 151.3 257.6 151.3C277.53 151.3 293.7 162.37 293.7 176C293.7 189.63 277.53 200.7 257.6 200.7C237.67 200.7 221.5 189.63 221.5 176z", "o"], ["path", "M274.7 170.3L274.89 170.3", "k"], ["paint", "M372.9 176L344.4 150.35L344.4 201.65z", "o"], ["paint", "M361.5 176C361.5 162.37 377.67 151.3 397.6 151.3C417.53 151.3 433.7 162.37 433.7 176C433.7 189.63 417.53 200.7 397.6 200.7C377.67 200.7 361.5 189.63 361.5 176z", "o"], ["path", "M414.7 170.3L414.89 170.3", "k"], ["path", "M210 136l80 80m0 -80l-80 80", "r"], ["path", "M350 136l80 80m0 -80l-80 80", "r"]]}, {"k": "eq", "rows": ["First 5. Take away 2. 3 left."]}]]}
+ },
+ "youdo-4": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "There are 10 buns first.",
+   "Draw an X on 4 buns.",
+   "Count the buns with no X: 6.",
+   "So 10 take away 4 leaves 6."
+  ],
+  "why": "The more we take away, the fewer are left.",
+  "say": [
+   "Draw an X",
+   "on the ones you take.",
+   "4 taken away.",
+   "6 left."
+  ],
+  "answer": "4 taken away. 6 left. Any number from 1 to 10 works.",
+  "pic": {"first": true, "see": [], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? taken away. ? left."]}], [{"k": "own"}, {"k": "eq", "rows": ["4 taken away. ? left."]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M158 122l76 76m0 -76l-76 76", "r"], ["path", "M282 122l76 76m0 -76l-76 76", "r"], ["path", "M406 122l76 76m0 -76l-76 76", "r"], ["path", "M530 122l76 76m0 -76l-76 76", "r"]]}, {"k": "eq", "rows": ["4 taken away. 6 left."]}]]}
  }
 }

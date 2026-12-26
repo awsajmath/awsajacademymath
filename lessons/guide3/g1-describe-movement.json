@@ -1,28 +1,248 @@
-{"slug": "g1-describe-movement",
+{
+ "slug": "g1-describe-movement",
  "slides": [
-  {"n": 1, "say": "Today we say how a thing moves: which way and how many squares.", "ask": "Which way is to the right?", "look_for": {"right": "This way, pointing right.", "mistake": "Points left when we say right."}},
-  {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "What is 9 + 6?", "look_for": {"right": "1: 15 · 2: B · 3: 43 · 4: B", "mistake": "Box 3: writes 34 for 4 tens 3 ones: swaps the tens and ones."}},
-  {"n": 3, "say": "Let's check each box together.", "ask": "Which shape has 2 equal parts?", "look_for": {"right": "1: 15 · 2: B · 3: 43 · 4: B", "mistake": "Box 4: picks the shape with 1 of 4 parts shaded."}},
-  {"n": 4, "say": "Look at our path: today we say how a thing moves.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to say where something is.", "mistake": "Names today’s lesson, not last lesson."}},
-  {"n": 5, "say": "Show me what you already know about position.", "ask": "Is the circle left or right of the square?", "look_for": {"right": "5: left · 6: 6 · 7: down", "mistake": "5: mixes up left and right."}},
-  {"n": 6, "say": "Check off each answer that matches.", "ask": "How many squares are on the track?", "look_for": {"right": "5: left · 6: 6 · 7: down", "mistake": "7: says up: looks at the tail, not the point."}},
-  {"n": 7, "say": "Say the way and the number of squares, but not the start square.", "ask": "How many squares does it move?", "look_for": {"right": "Count only the squares it moves into.", "mistake": "Counts the start square too."}},
-  {"n": 8, "say": "Let's see which way it moves and how many squares.", "ask": "Which way does the counter move?", "look_for": {"right": "3 squares right", "mistake": "Counts the start square and says 4 squares."}},
-  {"n": 9, "say": "Do 1 move, then the next move from the new square.", "ask": "Which way is forward?", "look_for": {"right": "a dot 3 squares up and 2 squares right of the start", "mistake": "Goes back to the start for the second move."}},
-  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Does the counter go up or down?", "look_for": {"right": "Yousef: 3 squares up", "mistake": "Noor: mixes up the words up and down."}},
-  {"n": 11, "say": "The counter faces left, so forward is left.", "ask": "Which way is forward for this counter?", "look_for": {"right": "a dot 3 squares to the left of the counter", "mistake": "Puts the dot to the right: forgets the counter faces left."}},
-  {"n": 12, "say": "Forward is the way the counter faces.", "ask": "Which way does this counter face?", "look_for": {"right": "False. This counter faces down, so forward is down.", "mistake": "Says True because forward is often up."}},
-  {"n": 13, "say": "Do one move at a time.", "ask": "How many squares to the right?", "look_for": {"right": "3 squares right; 2 squares up", "mistake": "Counts the start square in each move."}},
-  {"n": 14, "say": "Look where the star is.", "ask": "Is the star to the left or the right?", "look_for": {"right": "right", "mistake": "Circles left."}},
-  {"n": 15, "say": "Do not count the start square.", "ask": "Which square do we count first?", "look_for": {"right": "3", "mistake": "Writes 4."}},
-  {"n": 16, "say": "Left is this way ←.", "ask": "Which way is left?", "look_for": {"right": "a dot 2 squares to the left", "mistake": "Dot to the right."}},
-  {"n": 17, "say": "Look at the red arrow first.", "ask": "Which way does the counter face?", "look_for": {"right": "a dot 3 squares to the right", "mistake": "Counts the start square."}},
-  {"n": 18, "say": "Look at the red arrow.", "ask": "Is up the same as forward here?", "look_for": {"right": "c) both", "mistake": "Circles Saad only."}},
-  {"n": 19, "say": "Mark your own work with a colored pen.", "ask": "Are Saad and Rashid both right?", "look_for": {"right": "1: right · 2: 3 · 3: a dot 2 squares to the left · 4: a dot 3 squares to the right · 5: c) both", "mistake": "Puts the dot 3 squares left for a counter facing right."}},
-  {"n": 20, "say": "Show me what you learned today on your own.", "ask": "Which way do we move first?", "look_for": {"right": "a dot 2 squares left and 1 square up from the start", "mistake": "Moves 2 squares right instead of left."}},
-  {"n": 21, "say": "Do one move at a time.", "ask": "How many squares to the left?", "look_for": {"right": "4 squares left; 2 squares down", "mistake": "Counts the start square in each move."}},
-  {"n": 22, "say": "Backward is the other way from the arrow.", "ask": "Which way is backward for this counter?", "look_for": {"right": "a dot 2 squares to the right (backward is right)", "mistake": "Moves the dot 2 squares to the left."}},
-  {"n": 23, "say": "Do one move at a time.", "ask": "How many squares up?", "look_for": {"right": "3 squares up; 2 squares right", "mistake": "Writes 2 squares up, 3 squares right: swaps the two counts."}},
-  {"n": 24, "say": "Do one move, then the next move.", "ask": "Where is the counter after 1 square up?", "look_for": {"right": "a dot 1 square up and 3 squares to the right of the start", "mistake": "Moves 3 squares up and 1 to the right."}},
-  {"n": 25, "say": "Forward is the way the counter faces.", "ask": "Which way does this counter face?", "look_for": {"right": "b) down", "mistake": "Picks up because forward feels like up."}}
- ]}
+  {
+   "n": 1,
+   "say": "Today we say how a thing moves: which way and how many squares.",
+   "ask": "Which way is to the right?",
+   "look_for": {
+    "right": "This way, pointing right.",
+    "mistake": "Points left when we say right."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own, then we check.",
+   "ask": "What is 9 + 6?",
+   "look_for": {
+    "right": "1: 15 · 2: B · 3: 43 · 4: B",
+    "mistake": "Box 3: writes 34 for 4 tens 3 ones: swaps the tens and ones."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each box together.",
+   "ask": "Which shape has 2 equal parts?",
+   "look_for": {
+    "right": "1: 15 · 2: B · 3: 43 · 4: B",
+    "mistake": "Box 4: picks the shape with 1 of 4 parts shaded."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Look at our path: today we say how a thing moves.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to say where something is.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Show me what you already know about position.",
+   "ask": "Is the circle left or right of the square?",
+   "look_for": {
+    "right": "5: left · 6: 6 · 7: down",
+    "mistake": "5: mixes up left and right."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Check off each answer that matches.",
+   "ask": "How many squares are on the track?",
+   "look_for": {
+    "right": "5: left · 6: 6 · 7: down",
+    "mistake": "7: says up: looks at the tail, not the point."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Say the way and the number of squares, but not the start square.",
+   "ask": "How many squares does it move?",
+   "look_for": {
+    "right": "Count only the squares it moves into.",
+    "mistake": "Counts the start square too."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Let's see which way it moves and how many squares.",
+   "ask": "Which way does the counter move?",
+   "look_for": {
+    "right": "3 squares right",
+    "mistake": "Counts the start square and says 4 squares."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Do 1 move, then the next move from the new square.",
+   "ask": "Which way is forward?",
+   "look_for": {
+    "right": "a dot 3 squares up and 2 squares right of the start",
+    "mistake": "Goes back to the start for the second move."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Talk to your partner about who is right and why.",
+   "ask": "Does the counter go up or down?",
+   "look_for": {
+    "right": "Yousef: 3 squares up",
+    "mistake": "Noor: mixes up the words up and down."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The counter faces left, so forward is left.",
+   "ask": "Which way is forward for this counter?",
+   "look_for": {
+    "right": "a dot 3 squares to the left of the counter",
+    "mistake": "Puts the dot to the right: forgets the counter faces left."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Forward is the way the counter faces.",
+   "ask": "Which way does this counter face?",
+   "look_for": {
+    "right": "False. This counter faces down, so forward is down.",
+    "mistake": "Says True because forward is often up."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Do one move at a time.",
+   "ask": "How many squares to the right?",
+   "look_for": {
+    "right": "3 squares right; 2 squares up",
+    "mistake": "Counts the start square in each move."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Look where the star is.",
+   "ask": "Is the star to the left or the right?",
+   "look_for": {
+    "right": "right",
+    "mistake": "Circles left."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Do not count the start square.",
+   "ask": "Which square do we count first?",
+   "look_for": {
+    "right": "3",
+    "mistake": "Writes 4."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Left is this way ←.",
+   "ask": "Which way is left?",
+   "look_for": {
+    "right": "a dot 2 squares to the left",
+    "mistake": "Dot to the right."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Look at the red arrow first.",
+   "ask": "Which way does the counter face?",
+   "look_for": {
+    "right": "a dot 3 squares to the right",
+    "mistake": "Counts the start square."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Look at the red arrow.",
+   "ask": "Is up the same as forward here?",
+   "look_for": {
+    "right": "c) both",
+    "mistake": "Circles Saad only."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Move right first, or move up first.",
+   "ask": "How many squares right? How many squares up?",
+   "look_for": {
+    "right": "2 squares right, then 1 square up · 1 square up, then 2 squares right. Longer ways also work. Check each move on the grid.",
+    "mistake": "Counts the square the counter is on."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "Are Saad and Rashid both right?",
+   "look_for": {
+    "right": "1: right · 2: 3 · 3: a dot 2 squares to the left · 4: a dot 3 squares to the right · 5: c) both · 6: 2 squares right, then 1 square up · 1 square up, then 2 squares right. Longer ways also work. Check each move on the grid.",
+    "mistake": "Puts the dot 3 squares left for a counter facing right."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Show me what you learned today on your own.",
+   "ask": "Which way do we move first?",
+   "look_for": {
+    "right": "a dot 2 squares left and 1 square up from the start",
+    "mistake": "Moves 2 squares right instead of left."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Do one move at a time.",
+   "ask": "How many squares to the left?",
+   "look_for": {
+    "right": "4 squares left; 2 squares down",
+    "mistake": "Counts the start square in each move."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Backward is the other way from the arrow.",
+   "ask": "Which way is backward for this counter?",
+   "look_for": {
+    "right": "a dot 2 squares to the right (backward is right)",
+    "mistake": "Moves the dot 2 squares to the left."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Do one move at a time.",
+   "ask": "How many squares up?",
+   "look_for": {
+    "right": "3 squares up; 2 squares right",
+    "mistake": "Writes 2 squares up, 3 squares right: swaps the two counts."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Do one move, then the next move.",
+   "ask": "Where is the counter after 1 square up?",
+   "look_for": {
+    "right": "a dot 1 square up and 3 squares to the right of the start",
+    "mistake": "Moves 3 squares up and 1 to the right."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Start at the counter each time.",
+   "ask": "Did you try all 4 directions?",
+   "look_for": {
+    "right": "4 dots: 1 left, 1 right, 1 up, 1 down.",
+    "mistake": "Starts the next move from a dot, not from the counter."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Forward is the way the counter faces.",
+   "ask": "Which way does this counter face?",
+   "look_for": {
+    "right": "b) down",
+    "mistake": "Picks up because forward feels like up."
+   }
+  }
+ ]
+}

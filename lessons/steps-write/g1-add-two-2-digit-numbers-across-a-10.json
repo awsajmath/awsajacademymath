@@ -461,5 +461,21 @@
   "box": [
    "7"
   ]
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Choose ones that make 10 or more: 5 and 8.",
+   "Put 3 and 1 in the tens: 35 and 18.",
+   "5 + 8 = 13 ones. Exchange 10 ones for 1 ten.",
+   "So 35 + 18 = 53."
+  ],
+  "why": "10 ones or more make a new ten.",
+  "say": [
+   "Choose ones that make 10 or more.",
+   "35 + 18 = 53"
+  ],
+  "answer": "35 + 18 = 53 · 13 + 58 = 71. The ones are 8 and 5, or 8 and 3.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? + ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? + ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["35 + 18 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["35 + 18 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["35 + 18 = 53", "13 + 58 = 71"]}]]}
  }
 }

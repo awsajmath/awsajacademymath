@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is 2.4 to the nearest whole number?",
+   "say": "Look at the tenths digit.",
+   "ask": "What is halfway between 13 and 14?",
    "look_for": {
-    "right": "5.5 and 6.4",
-    "mistake": "Writes 3 for 2.4: always rounds up."
+    "right": "13.6 and 14.25 · 14.3 and 13.75. Any number from 13.5 up to 14.49.",
+    "mistake": "Uses 14.5, but that rounds to 15."
    }
   },
   {
@@ -204,7 +204,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 2.4 to the nearest whole number?",
    "look_for": {
-    "right": "1: 2 · 2: 16 · 3: 4; 10 · 4: a) 7.5 and b) 8.4 · 5: 3,086 (1 tenth is less than 5 tenths) · 6: QR 13 · 7: 5.5 and 6.4 · 8: False. 9.5 is halfway, and halfway rounds up: 10.",
+    "right": "1: 2 · 2: 16 · 3: 4; 10 · 4: a) 7.5 and b) 8.4 · 5: 3,086 (1 tenth is less than 5 tenths) · 6: QR 13 · 7: 13.6 and 14.25 · 14.3 and 13.75. Any number from 13.5 up to 14.49. · 8: False. 9.5 is halfway, and halfway rounds up: 10.",
     "mistake": "Writes 3 for 2.4: always rounds up."
    }
   },
@@ -260,6 +260,15 @@
    "look_for": {
     "right": "False. It is closer to 7.",
     "mistake": "Says True: rounds 7.48 to 7.5, then to 8."
+   }
+  },
+  {
+   "n": 30,
+   "say": "It can round up from 3 or down from 4.",
+   "ask": "What is halfway between 3 and 4?",
+   "look_for": {
+    "right": "3.5 · 3.6 · 4.3. These are the only 3 ways. 4.5 rounds to 5.",
+    "mistake": "Finds 4.3 but forgets the numbers that start with 3."
    }
   }
  ]

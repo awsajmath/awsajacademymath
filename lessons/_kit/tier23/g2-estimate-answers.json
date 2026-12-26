@@ -24,6 +24,8 @@
   "ffc061bee4": "Fewer: do 486 only. Find the halfway mark 450 first.",
   "7275be89e0": "Give the first step: 140 + 80 = 220 is written. Ask, is 220 more than 200?",
   "91ddf57696": "Give the first step: 22 + 21 = 43 is written. Ask, is 43 more than 40?",
-  "e61be5b90b": "Give the first step: 604 is close to 600 is written. Student rounds 38, then adds."
+  "e61be5b90b": "Give the first step: 604 is close to 600 is written. Student rounds 38, then adds.",
+  "10064cd67a": "Give the first number. The student finds the rest, then tries a different first number.",
+  "57657a1724": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Change the fraction to a percent first.",
-   "ask": "Who spends more?",
+   "say": "80% means 80 out of 100.",
+   "ask": "How can you simplify 80 hundredths?",
    "look_for": {
-    "right": "Dana. 1/5 = 20/100 = 20%, and 30% > 20%.",
-    "mistake": "Picks Jassim: thinks 1 fifth is more because 5 > 3."
+    "right": "80% = 80/100 · 80% = 8/10 · 80% = 4/5. Also 40 fiftieths, 20 twenty-fifths and more.",
+    "mistake": "Writes 80 tenths."
    }
   },
   {
@@ -150,7 +150,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 24/100 · 2: 50% > 5/100 . 25% < 50/100 . 40/100 = 40%. · 3: Dana. 1/5 = 20/100 = 20%, and 30% > 20%.",
+    "right": "1: 24/100 · 2: 50% > 5/100 . 25% < 50/100 . 40/100 = 40%. · 3: 80% = 80/100 · 80% = 8/10 · 80% = 4/5. Also 40 fiftieths, 20 twenty-fifths and more.",
     "mistake": "Writes % after the top number when the denominator is not 100."
    }
   },
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "No. It works only when the denominator is 100 (37/100 = 37%). 3/10 is 30%, not 3%.",
     "mistake": "Agrees with Hamad: thinks 3/10 is 3%."
+   }
+  },
+  {
+   "n": 25,
+   "say": "1 tenth is 10%.",
+   "ask": "What percent is 2 tenths?",
+   "look_for": {
+    "right": "3, 4, 5 and 6. 2 tenths is exactly 20%.",
+    "mistake": "Writes 2, but 2 tenths equals 20%."
    }
   }
  ]

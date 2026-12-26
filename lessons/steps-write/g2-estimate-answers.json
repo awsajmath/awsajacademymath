@@ -391,5 +391,41 @@
   "mid": {"1": ["40"], "3": ["43"]},
   "ask": "Class 3A has 22 children. Class 3B has 21 children. A bus has 40 seats. Can both classes go on the bus? {Yes|*No} // Estimate: [20] + [20] = [40]. Exact: 22 + 21 = [43]",
   "pic": {"fp": "pj3s06", "first": true, "make": [["Build 22 and 21 with rods and cubes.", {"k": "gk", "p": [["row", ["b10", 0, 2, 2, {"lab": "3A: 22"}], ["b10", 0, 2, 1, {"lab": "3B: 21"}], {"gap": 60}]]}], ["Put 4 rods below them for the 40 seats.", {"k": "gk", "p": [["row", ["b10", 0, 2, 2, {"lab": "3A: 22"}], ["b10", 0, 2, 1, {"lab": "3B: 21"}], {"gap": 60}], ["b10", 0, 4, 0, {"lab": "40 seats"}]]}], ["Put the children together. Match them with the seats. Does each child have a seat?", {"k": "gk", "p": [["b10", 0, 4, 3, {"lab": "? children"}], ["b10", 0, 4, 0, {"lab": "40 seats"}]]}]], "see": [["22 is close to 20. 21 is close to 20. 20 + 20 = ?", [{"k": "line", "lo": 10, "hi": 30, "step": 1, "lab": 10, "pts": [[22, "22"], [21, "21"]]}, {"k": "eq", "rows": ["20 + 20 = ?"]}]], ["20 + 20 = 40. The bus has 40 seats. That is too close to tell.", [{"k": "line", "lo": 10, "hi": 30, "step": 1, "lab": 10, "pts": [[22, "22"], [21, "21"]]}, {"k": "eq", "rows": ["20 + 20 = 40"]}]], ["Draw a bar for the children and a bar for the seats. 22 + 21 = ?", {"k": "bar", "rows": [{"lab": "children", "parts": [[22, "22", "r"], [21, "21", "b"]], "top": "?"}, {"lab": "seats", "parts": [[40, "40", "g"]]}]}], ["So find the exact total. Compare it with 40. Circle Yes or No.", [{"k": "bar", "rows": [{"lab": "children", "parts": [[22, "22", "r"], [21, "21", "b"]], "top": "?"}, {"lab": "seats", "parts": [[40, "40", "g"]]}]}, {"k": "gk", "p": [["opt", ["Yes", "No"], {"per": 2}]]}]]], "write": [[{"k": "line", "lo": 10, "hi": 30, "step": 1, "lab": 10, "pts": [[22, "22"], [21, "21"]]}, {"k": "eq", "rows": ["20 + 20 = ?"]}], [{"k": "line", "lo": 10, "hi": 30, "step": 1, "lab": 10, "pts": [[22, "22"], [21, "21"]]}, {"k": "eq", "rows": ["20 + 20 = 40", "40 seats"]}], {"k": "bar", "rows": [{"lab": "children", "parts": [[22, "22", "r"], [21, "21", "b"]], "top": "?"}, {"lab": "seats", "parts": [[40, "40", "g"]]}]}, {"k": "bar", "rows": [{"lab": "children", "parts": [[22, "22", "r"], [21, "21", "b"]], "top": "43"}, {"lab": "seats", "parts": [[40, "40", "g"]]}]}, [{"k": "bar", "rows": [{"lab": "children", "parts": [[22, "22", "r"], [21, "21", "b"]], "top": "43"}, {"lab": "seats", "parts": [[40, "40", "g"]]}]}, {"k": "gk", "p": [["opt", ["Yes", "No"], {"per": 2}]]}]]}
+ },
+ "youdo-6": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick a number closest to 300: 312.",
+   "Pick a number closest to 200: 195.",
+   "300 + 200 = 500.",
+   "So the numbers could be 312 and 195."
+  ],
+  "why": "We use the closest hundreds to estimate.",
+  "say": [
+   "312 is closer",
+   "to 300 than to 400.",
+   "312 + 195 Estimate:",
+   "300 + 200 = 500"
+  ],
+  "answer": "312 + 195 Estimate: 300 + 200 = 500 · 289 + 230 Estimate: 300 + 200 = 500. Use 251 to 349, then 151 to 249.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["312 + ? Estimate: 300 + 200 = 500"]}]], "write": [{"k": "eq", "rows": ["312 + ? Estimate: 300 + 200 = 500"]}, {"k": "eq", "rows": ["312 + 195 Estimate: 300 + 200 = 500"]}, {"k": "eq", "rows": ["312 + 195 Estimate: 300 + 200 = 500"]}, {"k": "eq", "rows": ["312 + 195 Estimate: 300 + 200 = 500", "289 + 230 Estimate: 300 + 200 = 500"]}]}
+ },
+ "youdo-7": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "96 is closest to 100.",
+   "198 is closest to 200.",
+   "100 + 200 = 300. That is less than 650.",
+   "So Sara can buy the things for QR 96 and QR 198."
+  ],
+  "why": "An estimate shows quickly if the money is enough.",
+  "say": [
+   "96 is close to 100.",
+   "198 is close to 200.",
+   "96 + 198 Estimate:",
+   "100 + 200 = 300"
+  ],
+  "answer": "96 + 198 Estimate: 100 + 200 = 300 · 198 + 304 Estimate: 200 + 300 = 500 · 96 + 489 Estimate: 100 + 500 = 600. Also 96 + 304. Not 489 with 198 or 304.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["96 + ? Estimate: 100 + ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["96 + ? Estimate: 100 + ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["96 + 198 Estimate: 100 + 200 = ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["96 + 198 Estimate: 100 + 200 = 300", "198 + 304 Estimate: 200 + 300 = 500", "96 + 489 Estimate: 100 + 500 = 600"]}]]}
  }
 }

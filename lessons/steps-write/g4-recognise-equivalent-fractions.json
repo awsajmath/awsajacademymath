@@ -624,39 +624,21 @@
   "fill": ["4", "5", "4/5"]
  },
  "youdo-7": {
-  "goal": "We find: the fractions equivalent to 9/12.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "18/24: 9 × 2 = 18 and 12 × 2 = 24. Yes.",
-   "12/15: we add 3. This is not multiplying. No.",
-   "81/108: 9 × 9 = 81 and 12 × 9 = 108. Yes.",
-   "3/4: 9 ÷ 3 = 3 and 12 ÷ 3 = 4. Yes.",
-   "36/60: 9 × 4 = 36 but 12 × 5 = 60. No.",
-   "So circle 18/24, 81/108 and 3/4."
+   "Pick 1 half.",
+   "1 × 4 = 4 and 2 × 4 = 8.",
+   "The top and the bottom are both × 4.",
+   "So 1 half = 4 eighths."
   ],
-  "why": "The top and the bottom must be multiplied or divided by the same number.",
+  "why": "Both fractions name the same part of the whole.",
   "say": [
-   "Look at the top.",
-   "Look at the bottom.",
-   "The same number? Circle it."
+   "Multiply the top and the bottom",
+   "by the same number.",
+   "1/2 = 4/8"
   ],
-  "answer": "18/24, 81/108 and 3/4 are equivalent to 9/12.",
-  "pic": {
-   "fp": "1sgldpe",
-   "make": [
-    ["Make 9/12: a strip in 12 equal parts, 9 colored.", {"k": "bar", "rows": [{"lab": "9/12", "parts": [[2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "w"], [2, "", "w"], [2, "", "w"]]}]}],
-    ["Cut every part into 2. How many are colored now? How many in all?", {"k": "bar", "rows": [{"lab": "9/12", "parts": [[2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "w"], [2, "", "w"], [2, "", "w"]]}, {"lab": "?/?", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
-    ["Do the 2 colored parts end at the same place? Find your new fraction on the cards.", [{"k": "bar", "rows": [{"lab": "9/12", "parts": [[2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "w"], [2, "", "w"], [2, "", "w"]]}, {"lab": "?/?", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "cards", "items": ["18/24", "12/15", "81/108", "3/4", "36/60"]}]],
-    ["Test each card. Is it × or ÷ the same number, top and bottom?", [{"k": "bar", "rows": [{"lab": "9/12", "parts": [[2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "o"], [2, "", "w"], [2, "", "w"], [2, "", "w"]]}]}, {"k": "cards", "items": ["18/24", "12/15", "81/108", "3/4", "36/60"]}]]
-   ],
-   "see": [
-    ["Look at the 5 fractions. We look for the same amount as 9/12.", {"k": "own", "marks": []}],
-    ["Test 81/108. Top: 9 × ? = 81. Bottom: 12 × ? = 108.", [{"k": "own", "marks": [["ring", 221, 1, 98, 110]], "h": 130}, {"k": "tab", "head": ["card", "top", "bottom"], "rows": [["81/108", "9 × ? = 81", "12 × ? = 108"]], "first": true}]],
-    ["9 × 9 = 81. 12 × 9 = 108. Compare the 2 numbers: × 9 and × 9.", [{"k": "own", "marks": [["ring", 221, 1, 98, 110]], "h": 130}, {"k": "tab", "head": ["card", "top", "bottom"], "rows": [["81/108", "9 × 9 = 81", "12 × 9 = 108"]], "first": true}]],
-    ["Test 12/15. 9 + 3 = 12 and 12 + 3 = 15. This is adding, not multiplying.", [{"k": "own", "marks": [["ring", 111, 1, 98, 110]], "h": 130}, {"k": "tab", "head": ["card", "top", "bottom"], "rows": [["12/15", "9 + 3 = 12", "12 + 3 = 15"]], "first": true}]],
-    ["Draw 9/12 and 12/15. Do the colored parts end at the same place?", [{"k": "own", "marks": [["ring", 111, 1, 98, 110]], "h": 130}, {"k": "bar", "rows": [{"lab": "9/12", "parts": [[5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "w"], [5, "", "w"], [5, "", "w"]]}, {"lab": "12/15", "parts": [[4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "p"], [4, "", "w"], [4, "", "w"], [4, "", "w"]]}]}]],
-    ["So test the other 3 cards. Circle the cards with the same number, top and bottom.", [{"k": "own", "marks": [], "h": 130}, {"k": "tab", "head": ["card", "top", "bottom"], "rows": [["18/24", "9 × ? = 18", "12 × ? = 24"], ["3/4", "9 ÷ ? = 3", "12 ÷ ? = 4"], ["36/60", "9 × ? = 36", "12 × ? = 60"]], "first": true}]]
-   ]
-  }
+  "answer": "1/2 = 4/8 · 2/3 = 4/6 · 3/4 = 6/8. Also 1 half and 3 sixths, or 1 third and 2 sixths.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1/? = ?/?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1/? = ?/?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["1/2 = 4/8", "2/3 = 4/6", "3/4 = 6/8"]}]]}
  },
  "exit-1": {
   "goal": "We find: the fractions equivalent to 5/7.",
@@ -756,5 +738,22 @@
   ],
   "answer": "÷ 3 and ÷ 4. No.",
   "pic": {"first": true, "make": [["Take a strip in 24 equal parts. Color 15 parts. This is 15/24.", {"k": "frac", "items": [[15, 24, "15/24", "o"]]}], ["Take an equal strip in 6 equal parts. Color 5 parts. This is 5/6.", {"k": "frac", "items": [[15, 24, "15/24", "o"], [5, 6, "5/6", "g"]]}], ["Look at the colored parts. Are they the same length?", {"k": "frac", "items": [[15, 24, "15/24", "o"], [5, 6, "5/6", "g"]]}]], "see": [["Look at the top numbers. 15 divided by what makes 5?", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["15 ÷ ? = 5"]}]], ["Look at the bottom numbers. 24 divided by what makes 6?", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["24 ÷ ? = 6"]}]], ["So is it the same number? Look at the 2 bars. Circle Yes or No.", {"k": "frac", "items": [[15, 24, "15/24", "o"], [5, 6, "5/6", "g"]]}]], "write": [[{"k": "own", "marks": []}, {"k": "eq", "rows": ["15 ÷ ? = 5"]}], [{"k": "own", "marks": []}, {"k": "eq", "rows": ["24 ÷ ? = 6"]}], {"k": "eq", "rows": ["15 ÷ ? = 5", "24 ÷ ? = 6"]}, {"k": "frac", "items": [[15, 24, "15/24", "o"], [5, 6, "5/6", "g"]]}]}
+ },
+ "youdo-10": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Pick 3 for the first numerator: 3 fourths.",
+   "3 × 4 = 12, so the top is × 4.",
+   "The bottom is also × 4: 4 × 4 = 16.",
+   "So 3 fourths = 12 sixteenths."
+  ],
+  "why": "× the same number on top and bottom keeps the size.",
+  "say": [
+   "Do the same to the top",
+   "and the bottom.",
+   "3/4 = 12/16"
+  ],
+  "answer": "3/4 = 12/16 · 2/4 = 12/24 · 1/4 = 12/48. These are the only 3 ways with whole numbers.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3/4 = 12/?"]}]], "write": [{"k": "eq", "rows": ["3/4 = 12/?"]}, {"k": "eq", "rows": ["3/4 = 12/?"]}, {"k": "eq", "rows": ["3/4 = 12/16"]}, {"k": "eq", "rows": ["3/4 = 12/16", "2/4 = 12/24", "1/4 = 12/48"]}]}
  }
 }

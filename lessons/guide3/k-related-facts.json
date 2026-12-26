@@ -15,9 +15,11 @@
   {"n": 13, "say": "Now try this one on your own.", "ask": "How does 4 + 3 help?", "look_for": {"right": "17", "mistake": "Says 7: forgets the ten."}},
   {"n": 14, "say": "Let's use 6 + 4 = 10 to find 10 − 4.", "ask": "What is 10 − 4?", "look_for": {"right": "6", "mistake": "Circles 14: adds instead of taking away."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What is left without the 7 ones?", "look_for": {"right": "10", "mistake": "Says 7: takes away the 10."}},
-  {"n": 16, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 17 · 2: 6 · 3: 10", "mistake": "Box 1: circles 7, forgets the ten in 14."}},
-  {"n": 17, "say": "Show me what you learned today.", "ask": "Is each fact true or false?", "look_for": {"right": "True · True · False", "mistake": "Circles True for 6 − 8 = 2."}},
-  {"n": 18, "say": "Let's write 2 facts.", "ask": "What are the 2 facts?", "look_for": {"right": "9 + 10 = 19, 19 − 10 = 9", "mistake": "Writes 19 + 9: adds the whole as a part."}},
-  {"n": 19, "say": "Let's circle all the facts that match.", "ask": "Which ones match?", "look_for": {"right": "10 + 7 = 17, 17 − 7 = 10, 7 + 10 = 17", "mistake": "Circles 7 − 17 = 10: does not start with the whole."}},
-  {"n": 20, "say": "Let's check Saad.", "ask": "Is Saad right?", "look_for": {"right": "No. The whole comes first: 13 − 4 = 9.", "mistake": "Circles Yes: thinks order does not matter in take-away."}}
+  {"n": 16, "say": "Put the whole first when you subtract.", "ask": "What do 10 and your number make?", "look_for": {"right": "10 + 6 = 16 · 16 − 10 = 6. Any number from 1 to 9 works.", "mistake": "Starts the subtraction with 10, not with the whole."}},
+  {"n": 17, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 17 · 2: 6 · 3: 10 · 4: 10 + 6 = 16 · 16 − 10 = 6. Any number from 1 to 9 works.", "mistake": "Box 1: circles 7, forgets the ten in 14."}},
+  {"n": 18, "say": "Show me what you learned today.", "ask": "Is each fact true or false?", "look_for": {"right": "True · True · False", "mistake": "Circles True for 6 − 8 = 2."}},
+  {"n": 19, "say": "Let's write 2 facts.", "ask": "What are the 2 facts?", "look_for": {"right": "9 + 10 = 19, 19 − 10 = 9", "mistake": "Writes 19 + 9: adds the whole as a part."}},
+  {"n": 20, "say": "Let's circle all the facts that match.", "ask": "Which ones match?", "look_for": {"right": "10 + 7 = 17, 17 − 7 = 10, 7 + 10 = 17", "mistake": "Circles 7 − 17 = 10: does not start with the whole."}},
+  {"n": 21, "say": "Let's check Saad.", "ask": "Is Saad right?", "look_for": {"right": "No. The whole comes first: 13 − 4 = 9.", "mistake": "Circles Yes: thinks order does not matter in take-away."}},
+  {"n": 22, "say": "Use the same 3 numbers.", "ask": "Which number is the whole?", "look_for": {"right": "3 + 5 = 8 · 8 − 5 = 3 · 8 − 3 = 5. Each fact uses 3, 5 and 8.", "mistake": "Starts a subtraction with 3 or 5."}}
  ]}

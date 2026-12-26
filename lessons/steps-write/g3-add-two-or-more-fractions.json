@@ -168,22 +168,20 @@
   "answer": "14/11 = 1 3/11"
  },
  "youdo-6": {
-  "goal": "We find: how far they walk altogether.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Draw 2 bars, each in 8 equal parts. Shade 5 eighths in orange.",
-   "Shade 7 eighths more in green and 3 eighths more in purple, next to the orange parts.",
-   "The parts are all eighths. Add the numerators. The denominator stays 8.",
-   "8 eighths make 1 whole. Ring the full bar.",
-   "So 5 + 7 + 3 = 15: 5/8 + 7/8 + 3/8 = 15/8 = 1 7/8. They walk 1 7/8 km."
+   "1 whole is 8 eighths.",
+   "The numerators must add to 8.",
+   "1 + 2 + 5 = 8, and they are all different.",
+   "So 1 eighth + 2 eighths + 5 eighths = 1."
   ],
-  "why": "The parts are all eighths. We count them, and the denominator stays 8. 8 eighths make 1 whole.",
+  "why": "Add the numerators. The denominator stays the same.",
   "say": [
-   "Eighths stay eighths.",
-   "I add the numerators.",
-   "The denominator stays 8.",
-   "8 eighths make 1 whole."
+   "1 whole is 8 eighths.",
+   "1/8 + 2/8 + 5/8 = 1"
   ],
-  "answer": "15/8 km = 1 7/8 km"
+  "answer": "1/8 + 2/8 + 5/8 = 1 · 1/8 + 3/8 + 4/8 = 1. These are the only 2 ways. The order can change.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/8 + ?/8 + ?/8 = 1"]}]], "write": [{"k": "eq", "rows": ["1/8 + ?/8 + ?/8 = 1"]}, {"k": "eq", "rows": ["1/8 + ?/8 + ?/8 = 1"]}, {"k": "eq", "rows": ["1/8 + 2/8 + 5/8 = 1"]}, {"k": "eq", "rows": ["1/8 + 2/8 + 5/8 = 1", "1/8 + 3/8 + 4/8 = 1"]}]}
  },
  "warm-2": {
   "goal": "We find: 475 + 238.",
@@ -488,35 +486,21 @@
   "fill": ["6"]
  },
  "youdo-7": {
-  "goal": "We find: the missing fraction when the total is 2.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Change 2 into sevenths: 2 = 14/7.",
-   "Add the parts we know: 5 + 5 = 10 sevenths.",
-   "The missing part goes from 10 sevenths to 14 sevenths.",
-   "So 14 − 10 = 4. The missing fraction is 4/7."
+   "Pick a denominator: 7.",
+   "Pick numerators that add to more than 7: 5 and 6.",
+   "5 sevenths + 6 sevenths = 11 sevenths.",
+   "So the total is 1 and 4 sevenths."
   ],
-  "why": "When all the parts are sevenths, we can add and subtract the top numbers.",
+  "why": "7 sevenths make 1 whole, and 4 sevenths are left.",
   "say": [
-   "2 wholes are 14 sevenths.",
-   "We have 10 sevenths.",
-   "How many more to 14?"
+   "Go past 1 whole.",
+   "Then write a mixed number.",
+   "5/7 + 6/7 = 1 4/7"
   ],
-  "answer": "5/7 + 4/7 + 5/7 = 14/7 = 2. The missing fraction is 4/7.",
-  "pic": {
-   "fp": "hx9jy2",
-   "make": [
-    ["Fold 2 strips into 7 equal parts. 2 wholes are 14 sevenths.", {"k": "bar", "rows": [{"lab": "Strip 1", "parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "Strip 2", "parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}],
-    ["Color 5 sevenths on strip 1. Color 5 sevenths on strip 2.", {"k": "bar", "rows": [{"lab": "Strip 1", "parts": [[1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "", "w"], [1, "", "w"]]}, {"lab": "Strip 2", "parts": [[1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "g"], [1, "", "w"], [1, "", "w"]]}]}],
-    ["Cover the white parts with paper. How many sevenths fill the 2 strips?", {"k": "bar", "rows": [{"lab": "Strip 1", "parts": [[1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [2, "?", "y"]]}, {"lab": "Strip 2", "parts": [[1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "g"], [2, "?", "y"]]}]}]
-   ],
-   "see": [
-    ["Look at the number sentence. The total is 2. One top number is missing.", {"k": "own", "marks": [["ring", 302, 28, 38, 46], ["ring", 107, 3, 51, 44]], "crop": [-4, -4, 354, 106]}],
-    ["Change 2 into sevenths. 1 whole is 7/7. 2 wholes are 14/7.", [{"k": "own", "h": 110, "marks": [["ring", 302, 28, 38, 46]], "crop": [-4, -4, 354, 106]}, {"k": "bar", "rows": [{"lab": "2", "parts": [[7, "7/7", "y"], [7, "7/7", "y"]]}]}]],
-    ["Put 5/7 and 5/7 under it. Together they are 10/7. What is the other part?", [{"k": "own", "h": 110, "marks": [["ring", 13, 8, 37, 84], ["ring", 215, 8, 37, 84]], "crop": [-4, -4, 354, 106]}, {"k": "bar", "rows": [{"lab": "2", "parts": [[7, "7/7", "y"], [7, "7/7", "y"]]}, {"lab": "Parts", "parts": [[5, "5/7", "o"], [5, "5/7", "g"], [4, "?", "y"]]}]}]],
-    ["So find 14 take away 10. Write the missing top number.", [{"k": "bar", "rows": [{"lab": "2", "parts": [[7, "7/7", "y"], [7, "7/7", "y"]]}, {"lab": "Parts", "parts": [[5, "5/7", "o"], [5, "5/7", "g"], [4, "?", "y"]]}]}, {"k": "eq", "rows": ["10 + ? = 14"]}]]
-   ]
-  },
-  "fill": ["4/7", "4"]
+  "answer": "5/7 + 6/7 = 1 4/7. Check: the numerators add to more than the denominator.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/7 + ?/7 = 1 ?/7"]}]], "write": [{"k": "eq", "rows": ["?/7 + ?/7 = 1 ?/7"]}, {"k": "eq", "rows": ["5/7 + 6/7 = 1 ?/7"]}, {"k": "eq", "rows": ["5/7 + 6/7 = 1 ?/7"]}, {"k": "eq", "rows": ["5/7 + 6/7 = 1 4/7"]}]}
  },
  "ido-2": {
   "goal": "We find: 3/5 + 3/5 + 2/5.",

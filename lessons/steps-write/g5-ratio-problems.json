@@ -160,22 +160,21 @@
   "answer": "20 pencils"
  },
  "youdo-5": {
-  "goal": "We find: how many girls there are.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Girls have more parts: 5 − 3 = 2.",
-   "These 2 parts are the 8 more girls.",
-   "Find 1 part: 8 ÷ 2 = 4.",
-   "So 5 × 4 = 20. There are 20 girls."
+   "Girls are 5 parts: 5, 10, 15, 20 or 25 girls.",
+   "So 1 part is 1, 2, 3, 4 or 5 children.",
+   "Girls have 5 − 3 = 2 more parts than boys.",
+   "So there are 2, 4, 6, 8 or 10 more girls."
   ],
-  "why": "The 8 is only the difference. It fills the 2 extra parts, not all the parts.",
+  "why": "All the parts are the same size.",
   "say": [
-   "Girls have 2 more parts.",
-   "2 parts are 8.",
-   "1 part is 4.",
-   "5 parts are 20."
+   "Girls have 2 more parts than boys.",
+   "There are 2, 4, 6,",
+   "8 or 10 more girls."
   ],
-  "answer": "There are 20 girls.",
-  "pic": {"fp": "nklivf", "make": [["Take 3 boxes for boys and 5 boxes for girls. How many more boxes do girls have?", [{"k": "own", "marks": [], "h": 160}, {"k": "eq", "rows": ["5 − 3 = ?"]}]], ["Girls have 2 more boxes. These 2 boxes are the 8 more girls. Share 8 counters into 2 boxes.", [{"k": "gk", "p": [["cu", [[8, "o"]], {"per": 11}]]}, {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "?", "names": "1 box"}]], ["8 ÷ 2 = 4. Put 4 counters in each of the 5 girls' boxes. How many girls?", [{"k": "grp", "n": 5, "each": 4, "names": "1 box", "done": 2, "c": "o"}, {"k": "eq", "rows": ["5 × 4 = ?"]}]]], "see": [["Read the story two times. Look at the bars. Boys have 3 parts. Girls have 5 parts.", {"k": "own", "marks": []}], ["Girls have more parts. How many more? 5 − 3 = ?", {"k": "own", "marks": [["path", "M260,76 H359 V130 H260 Z", "r"]]}], ["5 − 3 = 2. These 2 parts are the 8 more girls. 8 ÷ 2 = ?", {"k": "own", "marks": [["path", "M260,76 H359 V130 H260 Z", "r"], ["path", "M260,136 V144 H359 V136", "r"], ["t", 309.6, 158, "8 more", "r", 20], ["t", 284.6, 103, "?", "r", 30], ["t", 334.6, 103, "?", "r", 30]], "crop": [0, 0, 372, 172]}], ["8 ÷ 2 = 4. All the parts are the same size. Write 4 in every part.", {"k": "own", "marks": [["path", "M260,76 H359 V130 H260 Z", "r"], ["path", "M260,136 V144 H359 V136", "r"], ["t", 309.6, 158, "8 more", "r", 20], ["t", 134.6, 103, "4", "n", 28], ["t", 184.6, 103, "4", "n", 28], ["t", 234.6, 103, "4", "n", 28], ["t", 284.6, 103, "4", "n", 28], ["t", 334.6, 103, "4", "n", 28], ["t", 134.6, 31, "4", "n", 28], ["t", 184.6, 31, "4", "n", 28], ["t", 234.6, 31, "4", "n", 28]], "crop": [0, 0, 372, 172]}], ["So find 5 parts of 4. Write how many girls there are.", [{"k": "own", "marks": [["path", "M109.6,76 H359.6 V130 H109.6 Z", "r"], ["t", 134.6, 103, "4", "n", 28], ["t", 184.6, 103, "4", "n", 28], ["t", 234.6, 103, "4", "n", 28], ["t", 284.6, 103, "4", "n", 28], ["t", 334.6, 103, "4", "n", 28], ["t", 134.6, 31, "4", "n", 28], ["t", 184.6, 31, "4", "n", 28], ["t", 234.6, 31, "4", "n", 28]], "h": 160}, {"k": "eq", "rows": ["5 × 4 = ?"]}]]]}
+  "answer": "2, 4, 6, 8 or 10 more girls.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? more girls than boys"]}]], "write": [{"k": "eq", "rows": ["? more girls than boys"]}, {"k": "eq", "rows": ["? more girls than boys"]}, {"k": "eq", "rows": ["? more girls than boys"]}, {"k": "eq", "rows": ["? more girls than boys"]}]}
  },
  "warm-1": {
   "goal": "We find: the temperature after it gets 5 °C colder.",
@@ -579,5 +578,22 @@
   "fill": [
    "8"
   ]
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Start with 2 : 3.",
+   "Multiply both numbers by 2.",
+   "2 × 2 = 4 and 3 × 2 = 6.",
+   "So 2 : 3 is the same as 4 : 6."
+  ],
+  "why": "A ratio stays the same when we multiply both numbers.",
+  "say": [
+   "Multiply both numbers in a ratio",
+   "by the same number.",
+   "2 : 3 = 4 : 6"
+  ],
+  "answer": "2 : 3 = 4 : 6 · 2 : 4 = 3 : 6. 8 ways work. Check: both numbers × or ÷ the same number.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 : 3 = ? : ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2 : 3 = ? : ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 : 3 = ? : ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["2 : 3 = 4 : 6", "2 : 4 = 3 : 6"]}]]}
  }
 }

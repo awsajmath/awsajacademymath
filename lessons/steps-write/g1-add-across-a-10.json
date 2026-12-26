@@ -362,21 +362,22 @@
   "fill": ["22"]
  },
  "youdo-8": {
-  "goal": "We find: 76 + 8 = ?",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "How many does 76 need to make the next ten?",
-   "Split 8: fill the ten, then the rest.",
-   "Start at 76. Jump to the next ten.",
-   "Jump the rest.",
-   "So 76 + 4 = 80 and 80 + 4 = 84. 76 + 8 = 84."
+   "Pick a start before 30: 27.",
+   "27 + 3 = 30.",
+   "30 + 2 = 32.",
+   "3 + 2 = 5.",
+   "So 27 + 5 = 32."
   ],
-  "why": "We make the next ten first. Then we add the rest.",
+  "why": "One jump makes 30. Then 2 more makes 32.",
   "say": [
-   "76 needs 4 to make 80.",
-   "8 is 4 and 4.",
-   "76 + 8 = 84."
+   "Jump to 30 first.",
+   "Then jump 2 more.",
+   "27 + 5 = 32"
   ],
-  "answer": "76 + 4 = 80. 80 + 4 = 84. 76 + 8 = 84."
+  "answer": "27 + 5 = 32 · 24 + 8 = 32. Any start from 23 to 29 works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["27 + ? = 32"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["27 + ? = 32"]}], [{"k": "own"}, {"k": "eq", "rows": ["27 + ? = 32"]}], [{"k": "own"}, {"k": "eq", "rows": ["27 + ? = 32"]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M272.33 70Q343.83 -2 415.33 70M406.33 57L415.33 70L399.33 68", "r"], ["t", 343.83333333333337, 18, "+3", "r", 24], ["path", "M415.33 70Q463 -2 510.67 70M501.67 57L510.67 70L494.67 68", "r"], ["t", 463.0, 18, "+2", "r", 24], ["path", "M129.33 206Q272.33 134 415.33 206M406.33 193L415.33 206L399.33 204", "b"], ["t", 272.3333333333333, 154, "+6", "b", 24], ["path", "M415.33 206Q463 134 510.67 206M501.67 193L510.67 206L494.67 204", "b"], ["t", 463.0, 154, "+2", "b", 24]]}, {"k": "eq", "rows": ["27 + 5 = 32", "24 + 8 = 32"]}]]}
  },
  "exit-0": {
   "goal": "We find: 8 + 5 = ?",
@@ -481,5 +482,22 @@
   "answer": "46 + 4 = 50. 50 + 3 = 53. 46 + 7 = 53.",
   "pic": {"fp": "nh88os", "first": true, "write": [{"k": "line", "lo": 46, "hi": 54, "step": 1, "jumps": [[46, 50, "+4"]]}, {"k": "gk", "p": [["pw", "7", ["4", "3"]]]}, {"k": "line", "lo": 46, "hi": 54, "step": 1, "jumps": [[46, 50, "+4"]]}, {"k": "line", "lo": 46, "hi": 54, "step": 1, "jumps": [[46, 50, "+4"], [50, 53, "+3"]], "ask": [53]}, [{"k": "line", "lo": 46, "hi": 54, "step": 1, "jumps": [[46, 50, "+4"], [50, 53, "+3"]], "ring": [53]}, {"k": "gk", "p": [["eq", "46 + 7 = {b:53}", 40]]}]], "see": [["Find 46 on the number line.", {"k": "own"}], ["Jump to the next ten. How big is the jump?", {"k": "line", "lo": 46, "hi": 54, "step": 1, "jumps": [[46, 50, "+?"]]}], ["7 is in 2 parts. What is left to jump?", {"k": "gk", "p": [["pw", "7", ["4", "?"]]]}], ["Jump the rest. Where do you stop?", {"k": "line", "lo": 46, "hi": 54, "step": 1, "jumps": [[46, 50, "+4"], [50, 53, "+?"]], "ask": [53]}], ["So write the missing numbers.", {"k": "line", "lo": 46, "hi": 54, "step": 1, "jumps": [[46, 50, "+4"], [50, 53, "+?"]], "ask": [53]}]], "make": [["Make 46: 4 tens and 6 ones.", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "4 tens"}], ["tf", 6, 0], {"gap": 24}]]}], ["Get 7 blue counters. Fill the frame first.", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "4 tens"}], ["tf", 6, 0], {"gap": 24}], ["cu", [[7, "b"]], {"per": 10}]]}], ["The frame is full. Put the rest on a new frame. How many in all?", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "4 tens"}], ["tf", 6, 7], {"gap": 24}]]}]]},
   "ask": "Find 46 + 7. // 46 + [4] = [50]  [50] + [3] = [53]"
+ },
+ "youdo-11": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Make 26. Add 8.",
+   "26 + 4 = 30.",
+   "30 + 4 = 34. That is past 30.",
+   "So 26 + 8 = 34."
+  ],
+  "why": "Make the ten first. Then add the rest.",
+  "say": [
+   "Make a 2-digit number.",
+   "Then add 1 card.",
+   "26 + 8 = 34"
+  ],
+  "answer": "26 + 8 = 34 · 58 + 6 = 64. The 2 ones digits must add to more than 10.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["26 + 8 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["26 + 8 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["26 + 8 = ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["26 + 8 = 34", "58 + 6 = 64"]}]]}
  }
 }

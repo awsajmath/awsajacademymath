@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Add all 3 numbers in columns, starting with the ones.",
-   "ask": "How many fans come in total?",
+   "say": "The tens give 1 more hundred. Do not forget it.",
+   "ask": "What do the tens, 6 and 8, make?",
    "look_for": {
-    "right": "110,600",
-    "mistake": "Writes 110,400: forgets the 2 hundreds exchanged from the tens."
+    "right": "34,162 + 25,981 = 60,143 · 34,462 + 25,681 = 60,143 · 34,562 + 25,581 = 60,143. The 2 missing digits add to 10. There are 9 ways.",
+    "mistake": "Uses digits that add to 11 and forgets the exchange."
    }
   },
   {
@@ -204,7 +204,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 68,647 · 2: 57,785 · 3: 61,113 · 4: 378,221 · 5: b) 51,050 and d) 51,100 · 6: QR 32,125 · 7: 110,600 · 8: False. Khadija did not add the exchanged 1 ten. 46,375 + 28,519 = 74,894.",
+    "right": "1: 68,647 · 2: 57,785 · 3: 61,113 · 4: 378,221 · 5: b) 51,050 and d) 51,100 · 6: QR 32,125 · 7: 34,162 + 25,981 = 60,143 · 34,462 + 25,681 = 60,143 · 34,562 + 25,581 = 60,143. The 2 missing digits add to 10. There are 9 ways. · 8: False. Khadija did not add the exchanged 1 ten. 46,375 + 28,519 = 74,894.",
     "mistake": "Writes 57,775 for problem 2: forgets the exchanged 1 ten."
    }
   },
@@ -237,11 +237,11 @@
   },
   {
    "n": 27,
-   "say": "Find how many visitors come in total.",
-   "ask": "Do we join the parts or take away?",
+   "say": "2 columns make 10 or more.",
+   "ask": "Which columns will make 10 or more?",
    "look_for": {
-    "right": "86,325 visitors",
-    "mistake": "Writes 75,225: does not add the exchanged 1s."
+    "right": "24,638 + 13,527 = 38,165. Check: exactly 2 columns make 10 or more.",
+    "mistake": "Forgets to add the exchanged 1."
    }
   }
  ]

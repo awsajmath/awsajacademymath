@@ -27,6 +27,8 @@
   "6008149f3d": "5 × 20 = 100. / I multiply *top and bottom* / by 20. | 3 × 20 = [60]. / 3 fifths = [60]%.",
   "c20162906b": "I make each fraction / *out of 100*. | 9 tenths = 9%: [false]. / 1 fifth = 20%: [true]. / 3 twentieths = 15%: [true].",
   "01982c415b": "10 × 10 = 100. / I multiply *top and bottom* / by 10. | [90] hundredths = [90]%.",
-  "7ab9736b08": "4 × 25 = 100. / I multiply *top and bottom* / by 25. | 1 × 25 = [25]. / 1 fourth = [25]%."
+  "7ab9736b08": "4 × 25 = 100. / I multiply *top and bottom* / by 25. | 1 × 25 = [25]. / 1 fourth = [25]%.",
+  "0e59bf37ad": "20 × 5 = 100. / So multiply the top by 5. | The numerators are 11, / 12, 13 and [14].",
+  "b1960b0ade": "1 tenth is 1 column. / 1 fifth is 2 columns. | red [3/10] = [30]% blue [2/5] / = [40]% green = [30]%"
  }
 }

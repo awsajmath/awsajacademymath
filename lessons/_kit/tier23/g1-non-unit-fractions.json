@@ -28,6 +28,8 @@
   "52a357dfeb": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "9335c444dd": "Fewer: look at A and B only. Ask, which has more than 1 shaded?",
   "ed7d646b9e": "Smaller: shade 1 third first. Then 2.",
-  "533bcb3f80": "Point: point to each ball and count 3. Then point to the 2 circled."
+  "533bcb3f80": "Point: point to each ball and count 3. Then point to the 2 circled.",
+  "c28bfcf63c": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "e472106e5b": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

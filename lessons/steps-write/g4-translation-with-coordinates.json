@@ -299,22 +299,21 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-6": {
-  "goal": "We find: the new vertices after 3 right and 4 up.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Each vertex moves 3 right and 4 up.",
-   "3 right: add 3 to each x-coordinate. 2 + 3. 6 + 3.",
-   "4 up: add 4 to each y-coordinate. 1 + 4. 4 + 4.",
-   "So the new vertices are (5, 5), (9, 5), (9, 8), (5, 8)."
+   "Pick a move: 3 right and 4 up.",
+   "Go back 3 left: 8 − 3 = 5.",
+   "Go back 4 down: 6 − 4 = 2.",
+   "So it started at (5, 2)."
   ],
-  "why": "A translation moves every vertex the same way, so the shape stays the same.",
+  "why": "Right changes x. Up changes y.",
   "say": [
-   "Every vertex moves",
-   "the same way."
+   "Go back: left, then down.",
+   "(5, 2) moves 3 right",
+   "and 4 up."
   ],
-  "answer": "(5, 5), (9, 5), (9, 8), (5, 8)",
-  "keep": [{"k": "grid", "x": [0, 10], "y": [0, 9], "polys": [{"p": [[2, 1], [6, 1], [6, 4], [2, 4]], "c": "b", "t": "old"}], "pts": [[2, 1, "(2, 1)", "b"], [6, 1, "(6, 1)", "b"], [6, 4, "(6, 4)", "b"], [2, 4, "(2, 4)", "b"]], "arrows": []}, [{"k": "grid", "x": [0, 10], "y": [0, 9], "polys": [{"p": [[2, 1], [6, 1], [6, 4], [2, 4]], "c": "b", "t": "old"}, {"p": [[5, 1], [9, 1], [9, 4], [5, 4]], "c": "o", "t": "", "dash": true}], "pts": [], "arrows": [[2, 1, 5, 1, "3"], [6, 4, 9, 4, "3"]]}, {"k": "eq", "rows": ["2 + 3 = ?", "6 + 3 = ?"]}], [{"k": "grid", "x": [0, 10], "y": [0, 9], "polys": [{"p": [[2, 1], [6, 1], [6, 4], [2, 4]], "c": "b", "t": "old"}, {"p": [[5, 1], [9, 1], [9, 4], [5, 4]], "c": "o", "t": "", "dash": true}, {"p": [[5, 5], [9, 5], [9, 8], [5, 8]], "c": "g", "t": "", "dash": true}], "pts": [], "arrows": [[5, 1, 5, 5, "4"], [9, 4, 9, 8, "4"]]}, {"k": "eq", "rows": ["1 + 4 = ?", "4 + 4 = ?"]}], {"k": "grid", "x": [0, 10], "y": [0, 9], "polys": [{"p": [[2, 1], [6, 1], [6, 4], [2, 4]], "c": "b", "t": "old"}, {"p": [[5, 5], [9, 5], [9, 8], [5, 8]], "c": "g", "t": "new"}], "pts": [[5, 5, "(5, 5)", "g"], [9, 5, "(9, 5)", "g"], [9, 8, "(9, 8)", "g"], [5, 8, "(5, 8)", "g"]], "arrows": []}],
-  "seePics": [-1, [{"k": "grid", "x": [0, 10], "y": [0, 9], "polys": [{"p": [[2, 1], [6, 1], [6, 4], [2, 4]], "c": "b", "t": "old"}, {"p": [[5, 1], [9, 1], [9, 4], [5, 4]], "c": "o", "t": "", "dash": true}], "pts": [], "arrows": [[2, 1, 5, 1, "3"], [6, 4, 9, 4, "3"]]}, {"k": "eq", "rows": ["x: 2 + 3 = ?", "x: 6 + 3 = ?"]}], [{"k": "grid", "x": [0, 10], "y": [0, 9], "polys": [{"p": [[2, 1], [6, 1], [6, 4], [2, 4]], "c": "b", "t": "old"}, {"p": [[5, 1], [9, 1], [9, 4], [5, 4]], "c": "o", "t": "", "dash": true}, {"p": [[5, 5], [9, 5], [9, 8], [5, 8]], "c": "g", "t": "", "dash": true}], "pts": [], "arrows": [[5, 1, 5, 5, "4"], [9, 4, 9, 8, "4"]]}, {"k": "eq", "rows": ["y: 1 + 4 = ?", "y: 4 + 4 = ?"]}], {"k": "grid", "x": [0, 10], "y": [0, 9], "polys": [{"p": [[2, 1], [6, 1], [6, 4], [2, 4]], "c": "b", "t": "old"}, {"p": [[5, 5], [9, 5], [9, 8], [5, 8]], "c": "g", "t": "new"}], "pts": [[5, 5, "?", "g"], [9, 5, "?", "g"], [9, 8, "?", "g"], [5, 8, "?", "g"]], "arrows": []}],
-  "makePics": [{"k": "grid", "x": [0, 10], "y": [0, 9], "polys": [{"p": [[2, 1], [6, 1], [6, 4], [2, 4]], "c": "b", "t": "old"}], "pts": [[2, 1, "", "r"], [6, 1, "", "r"], [6, 4, "", "r"], [2, 4, "", "r"]], "arrows": []}, {"k": "grid", "x": [0, 10], "y": [0, 9], "polys": [{"p": [[2, 1], [6, 1], [6, 4], [2, 4]], "c": "b", "t": "old"}], "pts": [[2, 1, "", "r"], [6, 1, "", "r"], [6, 4, "", "r"], [2, 4, "", "r"], [5, 5, "", "r"], [9, 5, "", "r"], [9, 8, "", "r"], [5, 8, "", "r"]], "arrows": [[2, 1, 5, 1, ""], [6, 1, 9, 1, ""], [6, 4, 9, 4, ""], [2, 4, 5, 4, ""], [5, 1, 5, 5, ""], [9, 1, 9, 5, ""], [9, 4, 9, 8, ""], [5, 4, 5, 8, ""]]}]
+  "answer": "(5, 2) moves 3 right and 4 up · (7, 1) moves 1 right and 5 up · (2, 4) moves 6 right and 2 up. x + right = 8 and y + up = 6.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["(?, ?) moves 3 right and 4 up."]}]], "write": [{"k": "eq", "rows": ["(?, ?) moves 3 right and 4 up."]}, {"k": "eq", "rows": ["(5, ?) moves 3 right and 4 up."]}, {"k": "eq", "rows": ["(5, 2) moves 3 right and 4 up."]}, {"k": "eq", "rows": ["(5, 2) moves 3 right and 4 up.", "(7, 1) moves 1 right and 5 up.", "(2, 4) moves 6 right and 2 up."]}]}
  },
  "warm-3": {
   "goal": "We find: 23 × 4.",
@@ -556,5 +555,23 @@
    ]
   },
   "fill": ["(8, 8)"]
+ },
+ "youdo-13": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick a move: 4 right and 2 up.",
+   "(1, 1) goes to (5, 3).",
+   "(3, 1) goes to (7, 3).",
+   "(1, 4) goes to (5, 6).",
+   "So the new vertices are (5, 3), (7, 3) and (5, 6)."
+  ],
+  "why": "Add to x to go right. Add to y to go up.",
+  "say": [
+   "Move every vertex the same way.",
+   "4 right and 2 up:",
+   "(5, 3), (7, 3), (5, 6)"
+  ],
+  "answer": "4 right and 2 up: (5, 3), (7, 3), (5, 6). It can move 1 to 5 right and 1 or 2 up.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4 right and 2 up: (?, ?), (?, ?), (?, ?)"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["4 right and 2 up: (?, ?), (?, ?), (?, ?)"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 right and 2 up: (5, 3), (?, 3), (5, ?)"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 right and 2 up: (5, 3), (7, 3), (5, ?)"]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M172 303.33L277.33 303.33L172 145.33z", "b"], ["path", "M382.67 198L488 198L382.67 40z", "r"], ["arrow", 288.9608868163323, 297.51955659183386, 476.3724465170011, 203.81377674149945, "k"], ["dot", 172.0, 303.3333333333333, "b"], ["dot", 382.66666666666663, 198.0, "r"], ["t", 346.66666666666663, 216.0, "(5, 3)", "r", 23], ["dot", 277.33333333333337, 303.3333333333333, "b"], ["dot", 488.0, 198.0, "r"], ["t", 534.0, 216.0, "(7, 3)", "r", 23], ["dot", 172.0, 145.33333333333331, "b"], ["dot", 382.66666666666663, 40.0, "r"], ["t", 426.66666666666663, 40.0, "(5, 6)", "r", 23]]}, {"k": "eq", "rows": ["4 right and 2 up: (5, 3), (7, 3), (5, 6)"]}]]}
  }
 }

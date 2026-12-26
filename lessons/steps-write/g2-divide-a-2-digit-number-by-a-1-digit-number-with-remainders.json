@@ -355,20 +355,21 @@
   "keep": [{"k": "gk", "p": [["opt", ["a) 1", "b) 3", "c) 4", "d) 5"], {}]]}, {"k": "gk", "p": [["cu", [[4, "e"]], {}], ["t", "1 group needs 4", "k", 26]]}, {"k": "gk", "p": [["row", ["cu", [[1, "r"], [3, "e"]], {}], ["cu", [[3, "r"], [1, "e"]], {}], {"gap": 60}], ["t", "1 and 3 do not fill a group", "k", 26]]}, {"k": "gk", "p": [["cu", [[4, "r"]], {}], ["t", "4 fills a group", "k", 26]]}, {"k": "gk", "p": [["row", ["cu", [[4, "r"]], {}], ["cu", [[1, "r"], [3, "e"]], {}], {"gap": 60}], ["t", "5 fills a group too", "k", 26]]}, {"k": "gk", "p": [["row", ["cu", [[1, "r"], [3, "e"]], {}], ["cu", [[3, "r"], [1, "e"]], {}], {"gap": 60}], ["opt", ["a) 1", "b) 3", "c) 4", "d) 5"], {}]]}]
  },
  "youdo-7": {
-  "goal": "We find: ? ÷ 5 = 6 r 2.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "6 groups of 5 is 6 × 5 = 30.",
-   "2 more are left over. Add 2 to 30.",
-   "So 32 ÷ 5 = 6 r 2."
+   "Pick 3 groups of 4.",
+   "3 × 4 = 12.",
+   "Add 2 left over: 12 + 2 = 14.",
+   "So 14 ÷ 4 = 3 r 2."
   ],
-  "why": "We put the groups and the left over back together.",
+  "why": "The remainder is what is left after equal groups.",
   "say": [
-   "6 groups of 5 is 30.",
-   "2 more is 32.",
-   "The number is 32."
+   "3 groups of 4 are 12.",
+   "2 are left.",
+   "14 ÷ 4 = 3 r 2"
   ],
-  "answer": "The missing number is 32.",
-  "keep": [{"k": "gk", "p": [["grp", 6, 5, {"k": "ring"}], ["eq", "6 × 5 = 30", 38]]}, {"k": "gk", "p": [["nl", 0, 35, 5, {"j": [[0, 5, "+5", 0], [5, 10, "+5", 0], [10, 15, "+5", 0], [15, 20, "+5", 0], [20, 25, "+5", 0], [25, 30, "+5", 0], [30, 32, "+2", 1]], "m": {"32": "?"}, "l": [0]}], ["eq", "30 + 2 = [?]", 38]]}, {"k": "gk", "p": [["nl", 0, 35, 5, {"j": [[0, 5, "+5", 0], [5, 10, "+5", 0], [10, 15, "+5", 0], [15, 20, "+5", 0], [20, 25, "+5", 0], [25, 30, "+5", 0], [30, 32, "+2", 0]], "m": {"32": "b"}, "l": [0]}], ["eq", "{b:32} ÷ 5 = 6 r 2", 38]]}]
+  "answer": "14 ÷ 4 = 3 r 2 · 17 ÷ 5 = 3 r 2. Check: groups × size, then add 2.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 4 = 3 r 2"]}]], "write": [{"k": "eq", "rows": ["? ÷ 4 = 3 r 2"]}, {"k": "eq", "rows": ["? ÷ 4 = 3 r 2"]}, {"k": "eq", "rows": ["14 ÷ 4 = 3 r 2"]}, {"k": "eq", "rows": ["14 ÷ 4 = 3 r 2", "17 ÷ 5 = 3 r 2"]}]}
  },
  "pre-0": {
   "goal": "We find: how many groups of 4 there are.",
@@ -436,5 +437,23 @@
   "answer": "b) 7 is not possible.",
   "ask": "We divide by 5. Circle the remainder that is not possible. {a) 4|*b) 7|c) 2}",
   "pic": {"fp": "13xqeko", "first": true, "make": [["Put down 4 counters. Can you make a group of 5?", {"k": "gk", "p": [["cu", [[4, "r"]], {"per": 5}]]}], ["Put down 7 counters. Can you make a group of 5?", {"k": "gk", "p": [["cu", [[7, "r"]], {}]]}], ["Put down 2 counters. Can you make a group of 5?", {"k": "gk", "p": [["cu", [[2, "r"]], {"per": 5}]]}]], "see": [["We make groups of 5. Leftover ones are too few for a group.", {"k": "gk", "p": [["grp", 1, 5, {"k": "ring", "lab": "1 group"}]]}], ["Look at a) 4. Is it less than 5?", {"k": "gk", "p": [["opt", [["a) 4", "now"], "b) 7", "c) 2"], {}], ["cu", [[4, "r"]], {"per": 5}]]}], ["Look at b) 7. Is it less than 5?", {"k": "gk", "p": [["opt", ["a) 4", ["b) 7", "now"], "c) 2"], {}], ["cu", [[7, "r"]], {}]]}], ["Look at c) 2. Is it less than 5?", {"k": "gk", "p": [["opt", ["a) 4", "b) 7", ["c) 2", "now"]], {}], ["cu", [[2, "r"]], {"per": 5}]]}], ["So circle the one that still has a group of 5 in it.", {"k": "gk", "p": [["opt", ["a) 4", "b) 7", "c) 2"], {}]]}]], "write": [{"k": "gk", "p": [["grp", 1, 5, {"k": "ring", "lab": "1 group"}], ["eq", "remainder < 5", 36]]}, {"k": "gk", "p": [["opt", [["a) 4", "now"], "b) 7", "c) 2"], {}], ["cu", [[4, "r"]], {"per": 5}], ["eq", "4 < 5", 36]]}, {"k": "gk", "p": [["opt", ["a) 4", ["b) 7", "now"], "c) 2"], {}], ["row", ["grp", 1, 5, {"k": "ring"}], ["cu", [[2, "r"]], {"per": 5}], {"gap": 30}], ["eq", "7 > 5", 36]]}, {"k": "gk", "p": [["opt", ["a) 4", "b) 7", ["c) 2", "now"]], {}], ["cu", [[2, "r"]], {"per": 5}], ["eq", "2 < 5", 36]]}, {"k": "gk", "p": [["opt", ["a) 4", ["b) 7", "now"], "c) 2"], {}], ["row", ["grp", 1, 5, {"k": "ring"}], ["cu", [[2, "r"]], {"per": 5}], {"gap": 30}]]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Count in 5s: 10, 15, 20, 25.",
+   "Add 3 to each one.",
+   "10 + 3 = 13. 15 + 3 = 18.",
+   "So the numbers are 13, 18, 23 and 28."
+  ],
+  "why": "3 are left after we make groups of 5.",
+  "say": [
+   "2 groups of 5 are 10.",
+   "3 more is 13.",
+   "The numbers are 13,",
+   "18, 23 and 28."
+  ],
+  "answer": "13, 18, 23 and 28.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 5"]}]], "write": [{"k": "eq", "rows": ["? ÷ 5"]}, {"k": "eq", "rows": ["? ÷ 5"]}, {"k": "eq", "rows": ["? ÷ 5"]}, {"k": "eq", "rows": ["? ÷ 5"]}]}
  }
 }

@@ -236,72 +236,40 @@
   "fill": ["41", "41"]
  },
  "youdo-8": {
-  "goal": "We find: how many more stickers Book B holds.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Book A, 1 page: 5 × 12 = 60.",
-   "Book A, 6 pages: 60 × 6 = 360.",
-   "Book B, 1 page: 9 × 16 = 144.",
-   "Book B, 8 pages: 144 × 8 = 1,152.",
-   "So 1,152 − 360 = 792. Book B holds 792 more stickers."
+   "5 packs: 40 − 26 = 14 left. Too few.",
+   "6 packs: 48 − 26 = 22. 7 packs: 56 − 26 = 30. 8 packs: 64 − 26 = 38.",
+   "9 packs: 72 − 26 = 46. Too many.",
+   "So Noor could buy 6, 7 or 8 packs."
   ],
-  "why": "First find the total for each book. Then compare the totals.",
+  "why": "Each new pack adds 8 pencils.",
   "say": [
-   "Book A holds 360 stickers.",
-   "Book B holds 1,152 stickers.",
-   "How many more: subtract."
+   "Multiply first.",
+   "Then subtract 26.",
+   "Noor could buy 6,",
+   "7 or 8 packs."
   ],
-  "answer": "Book B holds 792 more stickers.",
-  "pic": {
-   "fp": "h0i327",
-   "make": [
-    ["Make 1 page of Book A: 5 columns and 12 rows. 5 × 12 = 60 stickers.", {"k": "arr", "r": 12, "c": 5, "as": "sq", "top": "5", "side": "12", "c1": "o"}],
-    ["Make 1 page of Book B: 9 columns and 16 rows. 9 × 16 = 144 stickers.", {"k": "arr", "r": 16, "c": 9, "as": "sq", "top": "9", "side": "16", "c1": "g"}],
-    ["Put out 6 pages for Book A. 6 × 60 = 360.", {"k": "grp", "n": 6, "each": 1, "as": "txt", "t": "60", "names": "A page"}],
-    ["Put out 8 pages for Book B. 8 × 144 = 1,152. How many more is that?", {"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "144", "names": "B page"}]
-   ],
-   "see": [
-    ["Read the story two times. Circle the numbers for Book A and for Book B.", {"k": "story", "nums": ["A: 6 pages of 5 × 12", "B: 8 pages of 9 × 16"], "q": "How many more stickers does B hold?"}],
-    ["Book A: 1 page is 5 × 12 = 60. Draw 6 pages: 6 × 60 = 360.", {"k": "bar", "rows": [{"lab": "A", "n": [6, 60, "60", "o"], "under": [[0, 5, "360"]]}, {"lab": "B", "parts": [[1152, "", "w", "d"]]}]}],
-    ["Book B: 1 page is 9 × 16 = 144. Draw 8 pages: 8 × 144 = 1,152.", {"k": "bar", "rows": [{"lab": "A", "n": [6, 60, "60", "o"], "under": [[0, 5, "360"]]}, {"lab": "B", "n": [8, 144, "144", "g"], "under": [[0, 7, "1,152"]]}]}],
-    ["Compare the 2 bars. The part that is missing in A is how many more B holds.", {"k": "bar", "rows": [{"lab": "A", "parts": [[360, "360", "o"], [792, "?", "w", "d"]]}, {"lab": "B", "parts": [[1152, "1,152", "g"]]}]}],
-    ["So subtract to find the missing part.", [{"k": "bar", "rows": [{"lab": "A", "parts": [[360, "360", "o"], [792, "?", "w", "d"]]}, {"lab": "B", "parts": [[1152, "1,152", "g"]]}]}, {"k": "eq", "rows": ["1,152 − 360 = ?"]}]]
-   ]
-  },
-  "fill": ["792", "792"]
+  "answer": "6, 7 or 8 packs. She has 22, 30 or 38 left.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Noor could buy ? packs."]}]], "write": [{"k": "eq", "rows": ["Noor could buy ? packs."]}, {"k": "eq", "rows": ["Noor could buy ? packs."]}, {"k": "eq", "rows": ["Noor could buy ? packs."]}, {"k": "eq", "rows": ["Noor could buy ? packs."]}]}
  },
  "youdo-9": {
-  "goal": "We find: which packs are cheaper, and how much cheaper.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Packs of 6: 268 ÷ 6 = 44 r 4. We need 45 packs.",
-   "45 × 4 = 180. They cost QR 180.",
-   "Packs of 9: 268 ÷ 9 = 29 r 7. We need 30 packs.",
-   "30 × 5 = 150. They cost QR 150.",
-   "So circle packs of 9. 180 − 150 = 30. They are QR 30 cheaper."
+   "3 packs of 6 are 18 bottles.",
+   "72 − 18 = 54. 54 ÷ 9 = 6 packs of 9.",
+   "Cost: 3 × 4 = 12 and 6 × 5 = 30. 12 + 30 = 42.",
+   "So 3 packs of 6 and 6 packs of 9 cost QR 42."
   ],
-  "why": "Every child needs a bottle. The children left over need 1 more pack.",
+  "why": "The 2 kinds of packs together make 72 bottles.",
   "say": [
-   "Every child needs a bottle.",
-   "Get 1 more pack.",
-   "Then compare the costs."
+   "Choose packs of 6 first.",
+   "How many bottles are left?",
+   "3 packs of 6 and 6 packs",
+   "of 9 cost QR 42"
   ],
-  "answer": "Packs of 9 are QR 30 cheaper.",
-  "pic": {
-   "fp": "eupm57",
-   "make": [
-    ["Look at the packs. A pack of 6 costs QR 4. A pack of 9 costs QR 5.", {"k": "grp", "n": 2, "each": [6, 9], "as": "cube", "names": ["QR 4", "QR 5"], "c": "b"}],
-    ["44 packs of 6 hold 264 bottles. 4 children still need water. Get pack 45.", {"k": "arr", "r": 1, "c": 6, "as": "cube", "on": 4, "top": "pack 45: 4 children"}],
-    ["29 packs of 9 hold 261 bottles. 7 children still need water. Get pack 30.", {"k": "arr", "r": 1, "c": 9, "as": "cube", "on": 7, "top": "pack 30: 7 children"}],
-    ["Pay for the packs: 45 × QR 4 = QR 180 and 30 × QR 5 = QR 150. Compare the money.", [{"k": "money", "items": ["QR 100", "QR 50", "QR 10", "QR 10", "QR 10"]}, {"k": "money", "items": ["QR 100", "QR 50"]}]]
-   ],
-   "see": [
-    ["Read the story two times. Circle 268 children and the 2 packs.", {"k": "story", "nums": ["268 children", "pack of 6: QR 4", "pack of 9: QR 5"], "q": "Which packs are cheaper? How much cheaper?"}],
-    ["268 ÷ 6 = 44 r 4. The 4 children need water too: 44 + 1 = 45 packs.", {"k": "tab", "first": true, "head": ["", "packs of 6", "packs of 9"], "rows": [["cost of 1 pack", "QR 4", "QR 5"], ["packs we need", "45", ""], ["cost", "", ""]]}],
-    ["268 ÷ 9 = 29 r 7. The 7 children need water too: 29 + 1 = 30 packs.", {"k": "tab", "first": true, "head": ["", "packs of 6", "packs of 9"], "rows": [["cost of 1 pack", "QR 4", "QR 5"], ["packs we need", "45", "30"], ["cost", "", ""]]}],
-    ["Find each cost: 45 × 4 = 180 and 30 × 5 = 150.", {"k": "tab", "first": true, "head": ["", "packs of 6", "packs of 9"], "rows": [["cost of 1 pack", "QR 4", "QR 5"], ["packs we need", "45", "30"], ["cost", "QR 180", "QR 150"]]}],
-    ["So circle the cheaper packs. Subtract to find how much cheaper.", {"k": "bar", "rows": [{"lab": "packs of 6", "parts": [[180, "QR 180", "o"]]}, {"lab": "packs of 9", "parts": [[150, "QR 150", "g"], [30, "?", "w", "d"]]}]}]
-   ]
-  },
-  "fill": ["30"]
+  "answer": "3 packs of 6 and 6 packs of 9 cost QR 42 · 6 packs of 6 and 4 packs of 9 cost QR 44. 9 packs of 6 and 2 packs of 9 cost QR 46.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 packs of 6 and 6 packs of 9 cost QR ?"]}]], "write": [{"k": "eq", "rows": ["3 packs of 6 and 6 packs of 9 cost QR ?"]}, {"k": "eq", "rows": ["3 packs of 6 and 6 packs of 9 cost QR ?"]}, {"k": "eq", "rows": ["3 packs of 6 and 6 packs of 9 cost QR 42"]}, {"k": "eq", "rows": ["3 packs of 6 and 6 packs of 9 cost QR 42", "6 packs of 6 and 4 packs of 9 cost QR 44"]}]}
  },
  "warm-3": {
   "goal": "We find: the missing angle.",

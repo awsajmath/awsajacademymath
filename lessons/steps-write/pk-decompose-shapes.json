@@ -404,29 +404,20 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: where to draw the line.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Put your finger on 1 corner.",
-   "Find the corner far across from it.",
-   "So draw a line. It makes 2 triangles."
+   "Draw 1 line down. Now there are 2 shapes.",
+   "Draw 1 more line. Do not cross the first line.",
+   "Count the shapes: 1, 2, 3.",
+   "So 2 lines make 3 shapes."
   ],
-  "why": "A line from corner to corner makes 2 shapes with 3 sides.",
+  "why": "Each line cuts 1 shape into 2.",
   "say": [
-   "Corner to corner.",
-   "I made 2 triangles."
+   "Draw straight lines from side to side.",
+   "2 lines make 3 shapes."
   ],
-  "answer": "A line from corner to corner makes 2 triangles.",
-  "pic": {
-   "fp": "zyu87d",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -8, 232, 232], "marks": [["paint", "M1 8a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z", "y", 1]]},
-    {"k": "own", "crop": [-8, -8, 232, 232], "marks": [["paint", "M1 8a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z", "y", 1], ["paint", "M201 208a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z", "y", 1], ["t", 186, 186, "?", "k", 34]]},
-    {"k": "own", "crop": [-8, -8, 232, 232], "marks": [["line", 8, 8, 208, 208, "b"], ["paint", "M1 8a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z", "y", 1], ["paint", "M201 208a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z", "y", 1], ["t", 145, 72, "1", "k", 44], ["t", 72, 145, "2", "k", 44]]}
-   ]
-  },
-  "note": "A line between the other 2 corners is right too."
+  "answer": "2 lines make 3 shapes. Triangles work too. The lines must not cross.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["line", 240, 8, 240, 248, "r"], ["line", 400, 8, 400, 248, "r"]]}]}
  },
  "youdo-4": {
   "goal": "We find: the shapes we make when we cut.",
@@ -458,5 +449,22 @@
   ],
   "answer": "The 2 rectangles make the square.",
   "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-6, -6, 371, 546], "marks": [["path", "M100 1h50a14 14 0 0 1 14 14v114a14 14 0 0 1 -14 14h-50a14 14 0 0 1 -14 -14v-114a14 14 0 0 1 14 -14Z", "y"], ["path", "M207 1h50a14 14 0 0 1 14 14v114a14 14 0 0 1 -14 14h-50a14 14 0 0 1 -14 -14v-114a14 14 0 0 1 14 -14Z", "y"]]}, {"k": "own", "crop": [-6, -6, 371, 546], "marks": [["line", 158, 8, 158, 138, "r"], ["line", 200, 8, 200, 138, "r"]]}, {"k": "own", "crop": [-6, -6, 371, 546], "marks": [["line", 272, 191, 272, 321, "r"], ["path", "M204 173h137a14 14 0 0 1 14 14v138a14 14 0 0 1 -14 14h-137a14 14 0 0 1 -14 -14v-138a14 14 0 0 1 14 -14Z", "b"]]}]}
+ },
+ "youdo-6": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw a line from corner to corner.",
+   "That makes 2 triangles.",
+   "Draw a line down the next rectangle.",
+   "So I made 2 triangles, then 2 rectangles."
+  ],
+  "why": "The line changes the shapes you make.",
+  "say": [
+   "Cut in your mind.",
+   "What shapes do you get?",
+   "I made 2 triangles, then 2 rectangles."
+  ],
+  "answer": "I made 2 triangles, then 2 rectangles. Slanted lines can make other shapes. That is right too.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["line", 10, 198, 300, 8, "r"], ["line", 485, 8, 485, 198, "r"]]}]}
  }
 }

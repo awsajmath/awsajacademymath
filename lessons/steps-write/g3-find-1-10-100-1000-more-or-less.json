@@ -336,21 +336,22 @@
   "box": ["2,806", "2,896", "2,916", "3,006"]
  },
  "youdo-7": {
-  "goal": "We decide: which numbers Dana could make with 1 more counter on 1,314.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Add a 1,000 counter: 2,314.",
-   "Add a 100 counter: 1,414.",
-   "Add a 10 counter: 1,324. Add a 1 counter: 1,315.",
-   "1,404 and 1,415 change 2 places, so Dana cannot make them.",
-   "So circle 2,314, 1,324 and 1,315."
+   "Take away a 1,000 counter: 2,241.",
+   "Take away a 100 counter: 3,141.",
+   "Take away a 10 counter: 3,231.",
+   "Take away a 1 counter: 3,240.",
+   "So Mona could make 4 numbers."
   ],
-  "why": "1 more counter changes just 1 place by 1.",
+  "why": "Each counter changes only 1 digit here.",
   "say": [
-   "1 more counter changes 1 place.",
-   "2,314, 1,324 and 1,315."
+   "The counter can be 1,000,",
+   "100, 10 or 1.",
+   "Mona could make 4 numbers."
   ],
-  "answer": "Dana could make 2,314, 1,324 and 1,315.",
-  "keep": [{"k": "pv", "cols": "Th H T O", "rows": [["start", "1,314"], ["+ 1,000", "2,314"]], "hl": ["Th"]}, {"k": "pv", "cols": "Th H T O", "rows": [["start", "1,314"], ["+ 100", "1,414"]], "hl": ["H"]}, {"k": "pv", "cols": "Th H T O", "rows": [["start", "1,314"], ["+ 10", "1,324"], ["+ 1", "1,315"]], "ring": [[1, "T"], [2, "O"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["start", "1,314"], ["card", "1,404"], ["card", "1,415"]], "ring": [[1, "H"], [1, "T"], [2, "H"], [2, "O"]]}, {"k": "cards", "items": ["2,314", "1,404", "1,324", "1,315", "1,415"], "now": [0, 2, 3], "dim": [1, 4]}]
+  "answer": "Mona could make 4 numbers. 2,241, 3,141, 3,231 and 3,240.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}]}
  },
  "warm-0": {
   "goal": "We find: 9 × 4 = ?",
@@ -450,5 +451,21 @@
   ],
   "answer": "Ten tens make one hundred.",
   "keep": [0, 1, {"k": "gk", "p": [["row", ["b10", 0, 10, 0, {"lab": "10 tens"}], ["eq", "=", 50], ["b10", 1, 0, 0, {"lab": "1 hundred"}], {"gap": 40}], ["eq", "10 tens = {b:1 hundred} = 100", 32]]}]
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "10 more: start with 9 tens, like 2,495.",
+   "9 tens and 1 ten make 1 hundred: 2,505.",
+   "10 less: start with 0 tens, like 3,607.",
+   "So 10 less than 3,607 is 3,597."
+  ],
+  "why": "10 tens are 1 hundred.",
+  "say": [
+   "10 tens make 1 hundred.",
+   "10 more than 2,495 is 2,505."
+  ],
+  "answer": "10 more than 2,495 is 2,505 · 10 less than 3,607 is 3,597. 10 more: start with 9 tens. 10 less: start with 0 tens.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["10 more than 2,495 is ?."]}]], "write": [{"k": "eq", "rows": ["10 more than 2,495 is ?."]}, {"k": "eq", "rows": ["10 more than 2,495 is 2,505."]}, {"k": "eq", "rows": ["10 more than 2,495 is 2,505."]}, {"k": "eq", "rows": ["10 more than 2,495 is 2,505.", "10 less than 3,607 is 3,597."]}]}
  }
 }

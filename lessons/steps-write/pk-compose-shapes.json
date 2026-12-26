@@ -412,29 +412,38 @@
   "note": "The other green triangle is right too. Then make the triangle a different way with real blocks and count the pieces."
  },
  "youdo-3": {
-  "goal": "We find: how to make 4 small triangles.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Find the 3 red dots.",
-   "Draw a line from dot to dot.",
-   "Draw 2 more lines. How many triangles?",
-   "So 3 lines make 4 small triangles."
+   "Color 2 triangles side by side.",
+   "They make 1 new shape.",
+   "Next, color 3 triangles side by side.",
+   "So I made 2 different shapes."
   ],
-  "why": "Each small triangle has 3 sides.",
+  "why": "Small triangles join to make new shapes.",
   "say": [
-   "3 lines.",
-   "4 small triangles."
+   "Color 2 or more triangles",
+   "with no gaps.",
+   "I made 2 different shapes."
   ],
-  "answer": "3 lines join the dots and make 4 small triangles.",
-  "pic": {
-   "fp": "tvytb8",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -2, 340, 296], "marks": [["oval", 75, 129.9, 28, 28, "y"], ["oval", 225, 129.9, 28, 28, "y"], ["oval", 150, 259.8, 28, 28, "y"]]},
-    {"k": "own", "crop": [-6, -2, 340, 296], "marks": [["line", 89, 143.9, 239, 143.9, "b"]]},
-    {"k": "own", "crop": [-6, -2, 340, 296], "marks": [["line", 89, 143.9, 239, 143.9, "b"], ["line", 89, 143.9, 164, 273.8, "b"], ["line", 239, 143.9, 164, 273.8, "b"], ["t", 164, 106, "1", "k", 30], ["t", 89, 234, "2", "k", 30], ["t", 164, 184, "3", "k", 30], ["t", 239, 234, "?", "k", 30]]},
-    {"k": "own", "crop": [-6, -2, 340, 296], "marks": [["line", 89, 143.9, 239, 143.9, "b"], ["line", 89, 143.9, 164, 273.8, "b"], ["line", 239, 143.9, 164, 273.8, "b"], ["t", 164, 106, "1", "k", 30], ["t", 89, 234, "2", "k", 30], ["t", 164, 184, "3", "k", 30], ["t", 239, 234, "4", "b", 38]]}
-   ]
-  }
+  "answer": "I made 2 different shapes. 4, 5 or 6 triangles also make shapes.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M29.5 149.76L195.5 149.76L112.5 6z", "r"], ["paint", "M112.5 6L278.5 6L195.5 149.76z", "r"], ["paint", "M29.5 321.52L195.5 321.52L112.5 177.76z", "b"], ["paint", "M112.5 177.76L278.5 177.76L195.5 321.52z", "b"], ["paint", "M195.5 321.52L361.5 321.52L278.5 177.76z", "b"]]}]}
+ },
+ "youdo-4": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw a line from the top corner to the bottom.",
+   "That makes 2 triangles.",
+   "Draw a line across the next triangle.",
+   "So I see a triangle and a 4-sided shape."
+  ],
+  "why": "2 smaller shapes can make 1 big triangle.",
+  "say": [
+   "Start each line",
+   "on a side or a corner.",
+   "I see a triangle",
+   "and a 4-sided shape."
+  ],
+  "answer": "I see a triangle and a 4-sided shape. Check: each triangle has 2 pieces.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["line", 160.0, 10, 160.0, 246, "r"], ["line", 410.0, 128.0, 550.0, 128.0, "r"]]}]}
  }
 }

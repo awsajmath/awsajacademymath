@@ -297,44 +297,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: how many circles to draw in each row.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Read the key: 1 circle is 1 vote.",
-   "Blue: 6 votes. Draw 6 circles.",
-   "Yellow: 7 votes. Draw 7 circles.",
-   "Green: 5 votes. Draw 5 circles.",
-   "So draw 2 circles for Red. The rows are Blue 6, Yellow 7, Green 5 and Red 2."
+   "Dog gets the most votes. Draw 5 for Dog.",
+   "10 − 5 = 5 votes are left.",
+   "Draw 3 for Cat and 2 for Fish.",
+   "So the totals are Cat 3, Dog 5 and Fish 2."
   ],
-  "why": "1 circle is 1 vote, so the number of circles is the number in the table.",
+  "why": "Each tally mark is 1 vote.",
   "say": [
-   "1 circle is 1 vote.",
-   "Start each row at the line.",
-   "Count each row again."
+   "5 tally marks make 1 group.",
+   "The totals are Cat 3,",
+   "Dog 5 and Fish 2."
   ],
-  "answer": "The picture graph has 6 circles for Blue, 7 circles for Yellow, 5 circles for Green and 2 circles for Red.",
-  "pic": {
-   "fp": "onhzli",
-   "make": [
-    ["Read the table: Blue 6. Put 6 counters in a row. 1 counter is 1 vote.", [{"k": "own", "marks": [["ring", 148, 60, 102, 54]]}, {"k": "gk", "p": [["col", ["cu", [[6, "b"]], {"per": 11, "lab": "Blue"}]]]}]],
-    ["Yellow is 7. Put 7 counters under the first row. Start at the same place.", {"k": "gk", "p": [["col", ["cu", [[6, "b"]], {"per": 11, "lab": "Blue"}], ["cu", [[7, "y"]], {"per": 11, "lab": "Yellow"}]]]}],
-    ["Green is 5. Put 5 counters in the next row.", {"k": "gk", "p": [["col", ["cu", [[6, "b"]], {"per": 11, "lab": "Blue"}], ["cu", [[7, "y"]], {"per": 11, "lab": "Yellow"}], ["cu", [[5, "g"]], {"per": 11, "lab": "Green"}]]]}],
-    ["Red is 2. Put the first counter down. Then put down the other counters.", {"k": "gk", "p": [["col", ["cu", [[6, "b"]], {"per": 11, "lab": "Blue"}], ["cu", [[7, "y"]], {"per": 11, "lab": "Yellow"}], ["cu", [[5, "g"]], {"per": 11, "lab": "Green"}], ["cu", [[1, "r"]], {"per": 11, "lab": "Red"}]]]}]
-   ],
-   "see": [
-    ["Read the key: 1 circle is 1 vote. Blue is 6. Look at the Blue row.", {"k": "own", "marks": [["ring", 148, 60, 102, 54]]}],
-    ["Draw 6 circles in the Blue row. Start next to the line.", {"k": "own", "marks": [["path", "M268,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M316,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M364,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M412,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M460,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M508,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"]]}],
-    ["Yellow is 7. Draw 7 circles in line with the row above.", {"k": "own", "marks": [["path", "M268,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M316,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M364,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M412,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M460,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M508,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M268,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M316,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M364,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M412,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M460,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M508,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M556,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["ring", 148, 124, 102, 54]]}],
-    ["Green is 5. Draw 5 circles in line with the row above.", {"k": "own", "marks": [["path", "M268,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M316,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M364,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M412,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M460,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M508,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M268,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M316,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M364,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M412,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M460,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M508,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M556,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M268,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M316,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M364,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M412,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M460,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["ring", 148, 188, 102, 54]]}],
-    ["So draw the circles for Red: 2. Then count each row again.", {"k": "own", "marks": [["path", "M268,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M316,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M364,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M412,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M460,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M508,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M268,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M316,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M364,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M412,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M460,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M508,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M556,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M268,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M316,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M364,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M412,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M460,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M268,279 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["ring", 148, 252, 102, 54]]}]
-   ],
-   "write": [
-    {"k": "own", "marks": [["ring", 148, 60, 102, 54]]},
-    {"k": "own", "marks": [["path", "M268,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M316,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M364,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M412,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M460,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M508,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"]]},
-    {"k": "own", "marks": [["path", "M268,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M316,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M364,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M412,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M460,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M508,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M268,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M316,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M364,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M412,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M460,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M508,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M556,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["ring", 148, 124, 102, 54]]},
-    {"k": "own", "marks": [["path", "M268,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M316,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M364,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M412,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M460,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M508,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M268,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M316,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M364,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M412,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M460,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M508,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M556,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M268,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M316,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M364,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M412,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M460,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["ring", 148, 188, 102, 54]]},
-    {"k": "own", "marks": [["path", "M268,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M316,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M364,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M412,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M460,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M508,87 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M268,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M316,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M364,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M412,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M460,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M508,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M556,151 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M268,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M316,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M364,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M412,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M460,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["path", "M268,279 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"], ["ring", 148, 252, 102, 54], ["path", "M316,279 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0", "b"]]}
-   ]
-  }
+  "answer": "The totals are Cat 3, Dog 5 and Fish 2. Check: 10 tally marks in all. Dog has the most.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["line", 315.0, 73.0, 315.0, 107.0, "r"], ["line", 330.0, 73.0, 330.0, 107.0, "r"], ["line", 345.0, 73.0, 345.0, 107.0, "r"], ["t", 540.0, 90.0, 3, "r", 30], ["line", 307.5, 131.0, 307.5, 165.0, "r"], ["line", 322.5, 131.0, 322.5, 165.0, "r"], ["line", 337.5, 131.0, 337.5, 165.0, "r"], ["line", 352.5, 131.0, 352.5, 165.0, "r"], ["line", 298.5, 159.0, 361.5, 137.0, "r"], ["t", 540.0, 148.0, 5, "r", 30], ["line", 322.5, 189.0, 322.5, 223.0, "r"], ["line", 337.5, 189.0, 337.5, 223.0, "r"], ["t", 540.0, 206.0, 2, "r", 30]]}]}
  },
  "wedo-2": {
   "goal": "We find: how many children in all, and how many more chose Jump than Run.",
@@ -413,37 +390,21 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: how many children voted, and how many more chose Yellow than Red.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Count the rows: Blue 6, Yellow 7, Green 5, Red 2.",
-   "Question 1: put all the rows together. Add 6, 7, 5 and 2.",
-   "Question 2: compare Yellow 7 and Red 2. Find 7 − 2.",
-   "So 6 + 7 + 5 + 2 = 20 children voted. 7 − 2 = 5 more chose Yellow."
+   "Green has 4 votes. Draw 4 circles.",
+   "Pick a number for Blue: 2 circles.",
+   "Red has 3 more: 2 + 3 = 5.",
+   "So draw Red 5, Blue 2 and Green 4."
   ],
-  "why": "1 circle is 1 vote. Add the rows for all the votes. Compare two rows for how many more.",
+  "why": "Each circle in the row is 1 vote.",
   "say": [
-   "All the votes: add the rows.",
-   "How many more: compare two rows.",
-   "20 voted. 5 more."
+   "1 circle is 1 vote.",
+   "Draw Red 5,",
+   "Blue 2 and Green 4."
   ],
-  "answer": "20 children voted. 5 more children chose Yellow than Red.",
-  "pic": {
-   "fp": "jlaf4l",
-   "make": [
-    ["Make each row with counters. 1 counter is 1 vote.", {"k": "gk", "p": [["col", ["cu", [[6, "b"]], {"per": 11, "lab": "Blue"}], ["cu", [[7, "y"]], {"per": 11, "lab": "Yellow"}], ["cu", [[5, "g"]], {"per": 11, "lab": "Green"}], ["cu", [[2, "r"]], {"per": 11, "lab": "Red"}]]]}],
-    ["Push the first two rows together: 6 + 7 = ?", {"k": "gk", "p": [["col", ["cu", [[6, "b"], [7, "y"]], {"per": 15, "lab": "?"}], ["cu", [[5, "g"]], {"per": 15, "lab": "+ 5"}], ["cu", [[2, "r"]], {"per": 15, "lab": "+ 2"}]]]}],
-    ["6 + 7 = 13. Then count on with the other counters.", {"k": "gk", "p": [["col", ["cu", [[6, "b"], [7, "y"]], {"per": 15, "lab": "13"}], ["cu", [[5, "g"]], {"per": 15, "lab": "+ 5"}], ["cu", [[2, "r"]], {"per": 15, "lab": "+ 2"}]]]}],
-    ["Now put the Red counters under the Yellow counters. How many Yellow counters have no partner?", {"k": "gk", "p": [["col", ["cu", [[7, "y"]], {"per": 11, "lab": "Yellow"}], ["cu", [[2, "r"]], {"per": 11, "lab": "Red"}]]]}]
-   ],
-   "see": [
-    ["Count the circles in each row. How many?", {"k": "own", "marks": [["t", -28, 35, "?", "r", 26], ["t", -28, 93, "?", "r", 26], ["t", -28, 151, "?", "r", 26], ["t", -28, 209, "?", "r", 26]], "crop": [-58, 0, 534, 288]}],
-    ["The rows show Blue 6, Yellow 7, Green 5 and Red 2.", {"k": "own", "marks": [["t", -28, 35, "6", "r", 26], ["t", -28, 93, "7", "r", 26], ["t", -28, 151, "5", "r", 26], ["t", -28, 209, "2", "r", 26]], "crop": [-58, 0, 534, 288]}],
-    ["Question 1: how many children voted? Put all the rows together. Add the numbers.", [{"k": "own", "marks": [["t", -16, 35, "6", "r", 26], ["t", -16, 93, "7", "r", 26], ["t", -16, 151, "5", "r", 26], ["t", -16, 209, "2", "r", 26]], "crop": [-34, 0, 510, 288], "h": 170}, {"k": "bar", "rows": [{"top": "? votes", "parts": [[6, "Blue 6", "b"], [7, "Yellow 7", "y"], [5, "Green 5", "g"], [2, "Red 2", "r"]]}]}]],
-    ["Question 2: look at the Yellow row and the Red row.", {"k": "own", "marks": [["path", "M6,66 h464 v54 h-464 Z", "g"], ["path", "M6,182 h464 v54 h-464 Z", "g"]]}],
-    ["Draw a bar for Yellow and a bar for Red. Start at the same place. Yellow is longer.", [{"k": "own", "marks": [["path", "M6,66 h464 v54 h-464 Z", "g"], ["path", "M6,182 h464 v54 h-464 Z", "g"]], "h": 170}, {"k": "bar", "rows": [{"lab": "Yellow", "parts": [[7, "Yellow 7", "y"]]}, {"lab": "Red", "parts": [[2, "2", "r"], [5, "? more", "w", "d"]]}]}]],
-    ["So add all the rows for question 1. Subtract Red from Yellow for question 2. Write both numbers.", [{"k": "own", "marks": [["path", "M6,66 h464 v54 h-464 Z", "g"], ["path", "M6,182 h464 v54 h-464 Z", "g"]], "h": 170}, {"k": "eq", "rows": ["6 + 7 + 5 + 2 = ?", "7 − 2 = ?"]}]]
-   ]
-  }
+  "answer": "Draw Red 5, Blue 2 and Green 4. Check: the Red row has 3 more circles than Blue.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M118.2 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M170.6 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M223 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M275.4 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M327.8 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M118.2 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M170.6 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M118.2 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M170.6 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M223 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M275.4 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"]]}]}
  },
  "wedo-3": {
   "goal": "We decide: does each row need a different key picture?",

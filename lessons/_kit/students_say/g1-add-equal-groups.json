@@ -30,6 +30,8 @@
   "6015d98158": "Different *equal groups* / can make the same total. | Both make [15]. / It is [true].",
   "c531c00a53": "One 7 / for *each group*. | 2 groups of 7. / 7 + 7 = [14].",
   "35ba0f626a": "One 4 / for *each group*. | 4 groups of 4. / 4 + 4 + 4 + 4 = [16].",
-  "b466b3e192": "Equal towers / are *equal groups*. | 4 groups of 5. / 5 + 5 + 5 + 5 / = [20]."
+  "b466b3e192": "Equal towers / are *equal groups*. | 4 groups of 5. / 5 + 5 + 5 + 5 / = [20].",
+  "bc6c451345": "Every group needs the same number / of dots. | [6 + 6] = 12",
+  "86ebd3e4b5": "Pick a number. / Draw it 3 times. | [4] + [4] + [4] = [12]"
  }
 }

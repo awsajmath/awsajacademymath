@@ -30,6 +30,8 @@
   "ffa083f63d": "Prerequisite first: 99 + 1 = 100, 999 + 1 = 1,000. Then 99,999 + 1.",
   "400e3d0d1e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "533e547243": "Give the first step: 325 and the comma are written. Student writes 140.",
-  "e05d9b90b3": "Smaller: write thirty-six as 036 first. Then write 420 before the comma."
+  "e05d9b90b3": "Smaller: write thirty-six as 036 first. Then write 420 before the comma.",
+  "729dedb1ab": "Give the first number. The student finds the rest, then tries a different first number.",
+  "d5c065e792": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

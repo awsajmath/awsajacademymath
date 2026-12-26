@@ -31,6 +31,8 @@
   "e3d73cf950": "Smaller: 0 to 2 first (2 jumps). Then −3 to 0 (3 jumps). Add.",
   "eef32f0d31": "Smaller: −3 to −1 first (2 jumps). Then −11 to −7.",
   "c52421df4c": "Choice of 2: show only b) 6 and c) −6. Ask, can a distance be negative?",
-  "54d7494d45": "Smaller: 0 to 2 first (2 jumps). Then start at −1."
+  "54d7494d45": "Smaller: 0 to 2 first (2 jumps). Then start at −1.",
+  "1f2aab19d8": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "9985034971": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

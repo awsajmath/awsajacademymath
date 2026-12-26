@@ -385,27 +385,38 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: the print the cone makes.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Look at the cone.",
-   "Touch the flat bottom. What shape is it?",
-   "So it is a circle. Draw a circle."
+   "The cubes make square prints.",
+   "The rectangular prism makes a rectangle print.",
+   "The tall cylinder and the short cylinder make circle prints.",
+   "So I circle the 2 cylinders."
   ],
-  "why": "Only the flat bottom prints. It is a circle.",
+  "why": "Every cylinder has flat circle faces.",
   "say": [
-   "Touch the flat bottom.",
-   "It prints a circle."
+   "Look for a flat face",
+   "that is round.",
+   "I circle the 2 cylinders."
   ],
-  "answer": "The cone makes a circle print.",
-  "pic": {
-   "fp": "1k08xgm",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own"},
-    {"k": "own", "marks": [["path", "M101 141.5a63 20.2 0 1 0 126 0a63 20.2 0 1 0 -126 0Z", "y"], ["t", 164, 324, "?", "k", 56]]},
-    {"k": "own", "marks": [["path", "M101 141.5a63 20.2 0 1 0 126 0a63 20.2 0 1 0 -126 0Z", "y"], ["path", "M69 324a95 95 0 1 0 190 0a95 95 0 1 0 -190 0Z", "b"]]}
-   ]
-  }
+  "answer": "There are 2: the tall and the short cylinder.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 150, 9, 76, 190, "r"], ["ring", 412, 113, 132, 86, "r"]]}]}
+ },
+ "youdo-4": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick the cube. Its face is a square. Draw a square.",
+   "Pick the cylinder. Its flat face is a circle.",
+   "Draw a circle.",
+   "So the prints are a square and a circle."
+  ],
+  "why": "A print shows 1 flat face.",
+  "say": [
+   "Look at the flat face.",
+   "Draw it.",
+   "The prints are a square",
+   "and a circle."
+  ],
+  "answer": "The prints are a square and a circle. The rectangular prism prints a rectangle.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 50.51282051282051, 4.0, 118.97435897435898, 124.0, "r"], ["ring", 265.5421686746988, 4.000000000000014, 88.9156626506024, 123.99999999999999, "r"], ["path", "M73 162h74v74h-74z", "b"], ["path", "M271 199a39 39 0 1 0 78 0a39 39 0 1 0 -78 0z", "b"]]}]}
  }
 }

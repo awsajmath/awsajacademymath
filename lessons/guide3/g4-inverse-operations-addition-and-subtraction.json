@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Ahmed's number plus 4,550 is 7,460, so subtract to find it.",
-   "ask": "What is Ahmed's number?",
+   "say": "The 2 parts make 5,000.",
+   "ask": "If one part is 3,200, what is the other?",
    "look_for": {
-    "right": "2,910",
-    "mistake": "Writes 12,010: adds 7,460 + 4,550 instead of subtracting."
+    "right": "3,200 + 1,800 = 5,000 · 5,000 − 1,800 = 3,200. Check: both facts use the same 3 numbers.",
+    "mistake": "Uses different parts in the 2 facts."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 1,740 + 2,356 · 2: 4,835 (check: 4,835 − 763 = 4,072) · 3: 2,910",
+    "right": "1: 1,740 + 2,356 · 2: 4,835 (check: 4,835 − 763 = 4,072) · 3: 3,200 + 1,800 = 5,000 · 5,000 − 1,800 = 3,200. Check: both facts use the same 3 numbers.",
     "mistake": "Circles 4,096 + 2,356 for problem 1: adds the whole and a part."
    }
   },
@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "Find the whole, then take away the parts.",
-   "ask": "What is the missing part?",
+   "say": "Subtract to find what is left.",
+   "ask": "What is 8,000 − 2,500?",
    "look_for": {
-    "right": "3,150",
-    "mistake": "Writes 14,850: adds all the numbers."
+    "right": "2,500 + 3,000 + 2,500 = 8,000 · 2,500 + 1,250 + 4,250 = 8,000. Check: the 2 missing parts add to 5,500.",
+    "mistake": "Makes the 2 missing parts add to 8,000."
    }
   }
  ]

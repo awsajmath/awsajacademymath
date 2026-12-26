@@ -1,29 +1,239 @@
-{"slug": "g3-subtract-two-fractions",
+{
+ "slug": "g3-subtract-two-fractions",
  "slides": [
-  {"n": 1, "say": "Today we subtract fractions with the same denominator.", "ask": "What stays the same when we subtract eighths?", "look_for": {"right": "The denominator: the parts are still eighths.", "mistake": "Subtracts the denominators too."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "How much is left from QR 20?", "look_for": {"right": "1: QR 13 · 2: 27 · 3: 265 · 4: 4 × 5", "mistake": "Writes QR 27: adds instead of takes away."}},
-  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is 612 − 347?", "look_for": {"right": "1: QR 13 · 2: 27 · 3: 265 · 4: 4 × 5", "mistake": "Writes 335 for 612 − 347: takes the smaller digit from the bigger."}},
-  {"n": 4, "say": "Look at our path: today we subtract fractions with the same denominator.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to add fractions with the same denominator.", "mistake": "Names today’s lesson, not last lesson."}},
-  {"n": 5, "say": "Show me what you already know.", "ask": "What is 3 sevenths + 2 sevenths?", "look_for": {"right": "5: 5 sevenths · 6: 1 part · 7: 3", "mistake": "Writes 5 fourteenths: adds the denominators."}},
-  {"n": 6, "say": "Let's check what we know.", "ask": "Which number is the numerator?", "look_for": {"right": "5: 5 sevenths · 6: 1 part · 7: 3", "mistake": "Circles 5, the denominator."}},
-  {"n": 7, "say": "Same denominator: subtract the numerators and keep the denominator.", "ask": "Why does the denominator stay the same?", "look_for": {"right": "The parts are the same size.", "mistake": "Thinks the denominator gets smaller too."}},
-  {"n": 8, "say": "I cross out 1 eighth from 7 eighths.", "ask": "How many eighths are left?", "look_for": {"right": "6 eighths", "mistake": "Writes 6 over 0: subtracts the denominators."}},
-  {"n": 9, "say": "I line up the 2 bars to find the difference.", "ask": "How many more eighths does the top bar have?", "look_for": {"right": "4 eighths", "mistake": "Adds the bars and writes 10 eighths."}},
-  {"n": 10, "say": "I start at 9 fifths and count back 4 fifths.", "ask": "How many fifths make 1 whole?", "look_for": {"right": "5 fifths = 1", "mistake": "Writes 5 fifths = 5: reads the numerator as wholes."}},
-  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many fifths are left?", "look_for": {"right": "Hamad: 2 fifths", "mistake": "Dana: subtracts the denominators too."}},
-  {"n": 12, "say": "Compare 9 tenths and 3 tenths.", "ask": "What is the difference?", "look_for": {"right": "6 tenths", "mistake": "Adds and writes 12 tenths."}},
-  {"n": 13, "say": "The whole is 5 ninths and one part is 1 ninth.", "ask": "What is the missing part?", "look_for": {"right": "4 ninths", "mistake": "Adds the parts and writes 6 ninths."}},
-  {"n": 14, "say": "Luay says 7 tenths − 4 tenths = 3 over 0.", "ask": "Is Luay right?", "look_for": {"right": "No: the answer is 3 tenths.", "mistake": "Agrees with Luay and subtracts the denominators."}},
-  {"n": 15, "say": "In this problem we take away 1 fifth.", "ask": "What do you do first?", "look_for": {"right": "3 fifths", "mistake": "Writes 3 over 0."}},
-  {"n": 16, "say": "In this problem we check if each equation is true.", "ask": "What do you do first?", "look_for": {"right": "True. False (9 tenths − 4 tenths = 5 tenths). True.", "mistake": "Circles True for row 2."}},
-  {"n": 17, "say": "In this problem we check Omar's answer and explain why.", "ask": "Is Omar right?", "look_for": {"right": "No. The answer is 5 ninths, not 5 wholes. The parts are still ninths, so the denominator stays 9.", "mistake": "Agrees with Omar."}},
-  {"n": 18, "say": "In this problem we find the children with no glasses.", "ask": "What do you do first?", "look_for": {"right": "Children: 12 twelfths − 7 twelfths = 5 twelfths. No glasses: 5 twelfths − 2 twelfths = 3 twelfths.", "mistake": "Stops at 5 twelfths."}},
-  {"n": 19, "say": "Let's check your answers.", "ask": "Why is Omar not right?", "look_for": {"right": "1: 3 fifths · 2: True, False, True · 3: No: 5 ninths, not 5 wholes · 4: 3 twelfths", "mistake": "Writes 5 twelfths for 4: stops after the first step."}},
-  {"n": 20, "say": "Do the exit ticket on your own.", "ask": "What whole number is 6 sixths?", "look_for": {"right": "1: 6 sixths = 1 · 2: 2 ninths", "mistake": "Writes 6 over 0 and does not see 1 whole."}},
-  {"n": 21, "say": "The whole is 7 eighths and one part is 2 eighths.", "ask": "What is the missing part?", "look_for": {"right": "5 eighths", "mistake": "Adds the parts and writes 9 eighths."}},
-  {"n": 22, "say": "Noor says 8 ninths − 2 ninths = 6 over 0.", "ask": "Is Noor right?", "look_for": {"right": "No: the answer is 6 ninths.", "mistake": "Agrees with Noor and subtracts the denominators."}},
-  {"n": 23, "say": "Shade 7 parts, then cross out 4.", "ask": "How many ninths are left?", "look_for": {"right": "3 ninths", "mistake": "Writes 7 ninths: crosses out parts that are not shaded."}},
-  {"n": 24, "say": "Count the gap between the bars.", "ask": "Which choice keeps the denominator?", "look_for": {"right": "a) 5 tenths", "mistake": "Picks b) 5 over 0: subtracts the denominators too."}},
-  {"n": 25, "say": "Start at 13 eighths and count back 6 eighths.", "ask": "Where do you land?", "look_for": {"right": "7 eighths", "mistake": "Writes 8 eighths: counts the start check as a jump."}},
-  {"n": 26, "say": "Change the 2 wholes into fourths first.", "ask": "How many fourths make 2 wholes?", "look_for": {"right": "3 and 7", "mistake": "Writes 13: does not change 2 into 8 fourths."}}
- ]}
+  {
+   "n": 1,
+   "say": "Today we subtract fractions with the same denominator.",
+   "ask": "What stays the same when we subtract eighths?",
+   "look_for": {
+    "right": "The denominator: the parts are still eighths.",
+    "mistake": "Subtracts the denominators too."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "How much is left from QR 20?",
+   "look_for": {
+    "right": "1: QR 13 · 2: 27 · 3: 265 · 4: 4 × 5",
+    "mistake": "Writes QR 27: adds instead of takes away."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check the warm-up answers.",
+   "ask": "What is 612 − 347?",
+   "look_for": {
+    "right": "1: QR 13 · 2: 27 · 3: 265 · 4: 4 × 5",
+    "mistake": "Writes 335 for 612 − 347: takes the smaller digit from the bigger."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Look at our path: today we subtract fractions with the same denominator.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to add fractions with the same denominator.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Show me what you already know.",
+   "ask": "What is 3 sevenths + 2 sevenths?",
+   "look_for": {
+    "right": "5: 5 sevenths · 6: 1 part · 7: 3",
+    "mistake": "Writes 5 fourteenths: adds the denominators."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Let's check what we know.",
+   "ask": "Which number is the numerator?",
+   "look_for": {
+    "right": "5: 5 sevenths · 6: 1 part · 7: 3",
+    "mistake": "Circles 5, the denominator."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Same denominator: subtract the numerators and keep the denominator.",
+   "ask": "Why does the denominator stay the same?",
+   "look_for": {
+    "right": "The parts are the same size.",
+    "mistake": "Thinks the denominator gets smaller too."
+   }
+  },
+  {
+   "n": 8,
+   "say": "I cross out 1 eighth from 7 eighths.",
+   "ask": "How many eighths are left?",
+   "look_for": {
+    "right": "6 eighths",
+    "mistake": "Writes 6 over 0: subtracts the denominators."
+   }
+  },
+  {
+   "n": 9,
+   "say": "I line up the 2 bars to find the difference.",
+   "ask": "How many more eighths does the top bar have?",
+   "look_for": {
+    "right": "4 eighths",
+    "mistake": "Adds the bars and writes 10 eighths."
+   }
+  },
+  {
+   "n": 10,
+   "say": "I start at 9 fifths and count back 4 fifths.",
+   "ask": "How many fifths make 1 whole?",
+   "look_for": {
+    "right": "5 fifths = 1",
+    "mistake": "Writes 5 fifths = 5: reads the numerator as wholes."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Talk to your partner about who is right and why.",
+   "ask": "How many fifths are left?",
+   "look_for": {
+    "right": "Hamad: 2 fifths",
+    "mistake": "Dana: subtracts the denominators too."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Compare 9 tenths and 3 tenths.",
+   "ask": "What is the difference?",
+   "look_for": {
+    "right": "6 tenths",
+    "mistake": "Adds and writes 12 tenths."
+   }
+  },
+  {
+   "n": 13,
+   "say": "The whole is 5 ninths and one part is 1 ninth.",
+   "ask": "What is the missing part?",
+   "look_for": {
+    "right": "4 ninths",
+    "mistake": "Adds the parts and writes 6 ninths."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Luay says 7 tenths − 4 tenths = 3 over 0.",
+   "ask": "Is Luay right?",
+   "look_for": {
+    "right": "No: the answer is 3 tenths.",
+    "mistake": "Agrees with Luay and subtracts the denominators."
+   }
+  },
+  {
+   "n": 15,
+   "say": "In this problem we take away 1 fifth.",
+   "ask": "What do you do first?",
+   "look_for": {
+    "right": "3 fifths",
+    "mistake": "Writes 3 over 0."
+   }
+  },
+  {
+   "n": 16,
+   "say": "In this problem we check if each equation is true.",
+   "ask": "What do you do first?",
+   "look_for": {
+    "right": "True. False (9 tenths − 4 tenths = 5 tenths). True.",
+    "mistake": "Circles True for row 2."
+   }
+  },
+  {
+   "n": 17,
+   "say": "In this problem we check Omar's answer and explain why.",
+   "ask": "Is Omar right?",
+   "look_for": {
+    "right": "No. The answer is 5 ninths, not 5 wholes. The parts are still ninths, so the denominator stays 9.",
+    "mistake": "Agrees with Omar."
+   }
+  },
+  {
+   "n": 18,
+   "say": "7 parts, take away 4 parts, leaves 3 parts.",
+   "ask": "How many shaded parts must be left?",
+   "look_for": {
+    "right": "7/8 − 4/8 = 3/8 · 5/8 − 2/8 = 3/8. The top numbers differ by 3. Also 4 and 1.",
+    "mistake": "Crosses out white parts."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Let's check your answers.",
+   "ask": "Why is Omar not right?",
+   "look_for": {
+    "right": "1: 3 fifths · 2: True, False, True · 3: No: 5 ninths, not 5 wholes · 4: 7/8 − 4/8 = 3/8 · 5/8 − 2/8 = 3/8. The top numbers differ by 3. Also 4 and 1.",
+    "mistake": "Writes 5 twelfths for 4: stops after the first step."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Do the exit ticket on your own.",
+   "ask": "What whole number is 6 sixths?",
+   "look_for": {
+    "right": "1: 6 sixths = 1 · 2: 2 ninths",
+    "mistake": "Writes 6 over 0 and does not see 1 whole."
+   }
+  },
+  {
+   "n": 21,
+   "say": "The whole is 7 eighths and one part is 2 eighths.",
+   "ask": "What is the missing part?",
+   "look_for": {
+    "right": "5 eighths",
+    "mistake": "Adds the parts and writes 9 eighths."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Noor says 8 ninths − 2 ninths = 6 over 0.",
+   "ask": "Is Noor right?",
+   "look_for": {
+    "right": "No: the answer is 6 ninths.",
+    "mistake": "Agrees with Noor and subtracts the denominators."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Shade 7 parts, then cross out 4.",
+   "ask": "How many ninths are left?",
+   "look_for": {
+    "right": "3 ninths",
+    "mistake": "Writes 7 ninths: crosses out parts that are not shaded."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Count the gap between the bars.",
+   "ask": "Which choice keeps the denominator?",
+   "look_for": {
+    "right": "a) 5 tenths",
+    "mistake": "Picks b) 5 over 0: subtracts the denominators too."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Start at 13 eighths and count back 6 eighths.",
+   "ask": "Where do you land?",
+   "look_for": {
+    "right": "7 eighths",
+    "mistake": "Writes 8 eighths: counts the start check as a jump."
+   }
+  },
+  {
+   "n": 26,
+   "say": "4 fourths make 1. 8 fourths make 2.",
+   "ask": "How many fourths make 1 whole?",
+   "look_for": {
+    "right": "9/4 − 5/4 = 1 · 11/4 − 3/4 = 2 · 7/4 − 3/4 = 1. The numerators differ by 4, 8, 12 and so on.",
+    "mistake": "Writes 4 as the answer, not 1 whole."
+   }
+  }
+ ]
+}

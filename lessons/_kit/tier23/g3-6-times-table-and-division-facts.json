@@ -27,6 +27,8 @@
   "52b498bd47": "Give the first step: 10 × 6 = 60 is written. Student finds 2 × 6 and adds.",
   "b8ea1ebff3": "Fewer: sort 12, 27 and 30 only. Count in 6s to 30.",
   "548660511c": "Smaller: count back in 6s from 18 first: 18, 12, 6. Then from 60.",
-  "6e58f4c6aa": "Smaller: 6 × ___ = 12 and 12 ÷ 6 = ___ first, with 2 rows of 6."
+  "6e58f4c6aa": "Smaller: 6 × ___ = 12 and 12 ÷ 6 = ___ first, with 2 rows of 6.",
+  "7f447d7c0f": "Do 1 way together. Then the student makes a different one.",
+  "aa9a33041d": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

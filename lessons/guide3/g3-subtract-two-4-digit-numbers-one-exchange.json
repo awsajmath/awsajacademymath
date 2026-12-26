@@ -18,10 +18,10 @@
   {"n": 16, "say": "In this problem we subtract 472 from 629.", "ask": "Not enough?", "look_for": {"right": "157", "mistake": "257."}},
   {"n": 17, "say": "In this problem we subtract on grid paper.", "ask": "Not enough?", "look_for": {"right": "419", "mistake": "Digits not lined up."}},
   {"n": 18, "say": "In this problem we subtract a 2-digit number.", "ask": "Not enough?", "look_for": {"right": "465", "mistake": "Lining up 62 from the left."}},
-  {"n": 19, "say": "In this problem a farm sells eggs on 2 days.", "ask": "How many eggs are left?", "look_for": {"right": "852 − 226 = 626. 626 − 315 = 311 eggs", "mistake": "Stops at 626."}},
-  {"n": 20, "say": "Let's check your answers.", "ask": "How many eggs are left after Monday?", "look_for": {"right": "1: 318 · 2: 157 · 3: 419 · 4: 465 · 5: 311 eggs", "mistake": "Writes 626 for 5: stops after Monday."}},
+  {"n": 19, "say": "5 is less than 6. Exchange 1 ten for 10 ones.", "ask": "Is the ones digit big enough to take away 6?", "look_for": {"right": "385 − 146 = 239 · 538 − 146 = 392. Also 583 and 853. 358 has 0 exchanges.", "mistake": "Does not take 1 from the 8 tens after the exchange."}},
+  {"n": 20, "say": "Let's check your answers.", "ask": "How many eggs are left after Monday?", "look_for": {"right": "1: 318 · 2: 157 · 3: 419 · 4: 465 · 5: 385 − 146 = 239 · 538 − 146 = 392. Also 583 and 853. 358 has 0 exchanges.", "mistake": "Writes 626 for 5: stops after Monday."}},
   {"n": 21, "say": "Do the exit ticket on your own.", "ask": "What is 361 − 255?", "look_for": {"right": "1: 106 · 2: 10", "mistake": "Writes 114 for 1: takes 1 from 5."}},
   {"n": 22, "say": "Faisal says 467 − 148 = 321.", "ask": "What is 17 − 8?", "look_for": {"right": "319", "mistake": "Circles 321: takes 7 from 8."}},
   {"n": 23, "say": "Check 436 − 218 = 218.", "ask": "What is 218 + 218?", "look_for": {"right": "True", "mistake": "Says false: takes 6 from 8 in the ones and gets 222."}},
-  {"n": 24, "say": "Find the missing hundreds digit.", "ask": "What is 544 + 318?", "look_for": {"right": "8 (862 − 318 = 544)", "mistake": "Writes 2: takes 3 from 5 instead of adding."}}
+  {"n": 24, "say": "5 tens need more tens. Exchange 1 hundred.", "ask": "When can you not take away 5 tens?", "look_for": {"right": "0, 1, 2, 3 and 4.", "mistake": "Writes 5, but 5 − 5 needs no exchange."}}
  ]}

@@ -25,6 +25,8 @@
   "13e6df0e7f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "43fa9fe07c": "Choice of 2: show only the 6 and 18 column. Ask, 3 more or 3 times?",
   "f931c96762": "Act it out: draw 1 car with 4 dots, then 2 cars. Ask, how many wheels?",
-  "5ca85f4638": "Give the first step: 4 × 2 = 8, so B term 2 is 8, is written. Student finds the jump."
+  "5ca85f4638": "Give the first step: 4 × 2 = 8, so B term 2 is 8, is written. Student finds the jump.",
+  "b4e46500bc": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "ccfbedf6f6": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

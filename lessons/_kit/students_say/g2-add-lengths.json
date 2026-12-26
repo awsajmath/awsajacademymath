@@ -30,6 +30,8 @@
   "85a33e83be": "8 + 5 = [13]. / I *exchange* 10 ones / for 1 ten. | 4 + 3 + 1 = [8]. / 48 + 35 = [83] cm.",
   "354d36759a": "I add, then split. / *100 cm is 1 m*. | 54 + 72 = [126] cm. / [126] cm is / [1] m and [26] cm.",
   "9366092419": "The units are *different*. / I convert first. | 50 mm = [5] cm. / [5] + 8 = [13] cm.",
-  "892e2e0520": "I check the *units*. / 40 mm is 4 cm. / 70 and 30 make 100. | 4 + 10 = [14] cm: [false]. / 1 m 70 cm + 30 cm / = 2 m: [true]."
+  "892e2e0520": "I check the *units*. / 40 mm is 4 cm. / 70 and 30 make 100. | 4 + 10 = [14] cm: [false]. / 1 m 70 cm + 30 cm / = 2 m: [true].",
+  "cae34470c4": "107 cm is 1 m / and 7 cm. | [35] cm + [72] cm / = [1] m [7] cm",
+  "4221a6fe34": "30 mm is 3 cm. | [30] mm + [5] cm / = 8 cm"
  }
 }

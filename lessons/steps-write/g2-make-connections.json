@@ -2628,5 +2628,39 @@
    ]
   },
   "ask": "43 + 25 = 68. Use it. Add in columns. // 430 + 250 = [680]"
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick a fact: 3 + 4 = 7.",
+   "Say it in tens: 3 tens + 4 tens = 7 tens.",
+   "Say it in hundreds: 3 hundreds + 4 hundreds.",
+   "So 30 + 40 = 70 and 300 + 400 = 700."
+  ],
+  "why": "Tens and hundreds work the same way as ones.",
+  "say": [
+   "3 + 4 = 7,",
+   "so 30 + 40 = 70.",
+   "3 + 4 = 7"
+  ],
+  "answer": "3 + 4 = 7 · 30 + 40 = 70 · 300 + 400 = 700. Check: the same digits, with 1 more 0 each time.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 + 4 = 7"]}]], "write": [{"k": "eq", "rows": ["3 + 4 = 7"]}, {"k": "eq", "rows": ["3 + 4 = 7"]}, {"k": "eq", "rows": ["3 + 4 = 7"]}, {"k": "eq", "rows": ["3 + 4 = 7", "30 + 40 = 70", "300 + 400 = 700"]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "140 is 14 tens.",
+   "I know 6 + 8 = 14.",
+   "6 tens + 8 tens = 14 tens.",
+   "So 60 + 80 = 140."
+  ],
+  "why": "A fact with ones helps us add tens.",
+  "say": [
+   "6 + 8 = 14,",
+   "so 60 + 80 = 140.",
+   "60 + 80 = 140"
+  ],
+  "answer": "60 + 80 = 140 · 50 + 90 = 140 · 70 + 70 = 140. Also 80 + 60 and 90 + 50.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? + ? = 140"]}]], "write": [{"k": "eq", "rows": ["? + ? = 140"]}, {"k": "eq", "rows": ["? + ? = 140"]}, {"k": "eq", "rows": ["? + ? = 140"]}, {"k": "eq", "rows": ["60 + 80 = 140", "50 + 90 = 140", "70 + 70 = 140"]}]}
  }
 }

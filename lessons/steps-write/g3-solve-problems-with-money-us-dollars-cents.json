@@ -367,39 +367,40 @@
   "keep": [{"k": "gk", "p": [["bar", [["total", [[480, "480 dh", "r"], [480, "480 dh", "r"]]], ["QR 10", [[1000, "1,000 dh", "k"]]]], {}], ["eq", "2 × 480 = {b:960}", 34], ["eq", "960 < 1,000", 34]]}, {"k": "gk", "p": [["bar", [["total", [[650, "650 dh", "r"], [375, "375 dh", "b"]]], ["QR 10", [[1000, "1,000 dh", "k"]]]], {}], ["eq", "650 + 375 = {b:1,025}", 34], ["eq", "1,025 > 1,000", 34]]}, {"k": "gk", "p": [["bar", [["total", [[320, "320 dh", "r"], [320, "320 dh", "r"], [320, "320 dh", "r"]]], ["QR 10", [[1000, "1,000 dh", "k"]]]], {}], ["eq", "3 × 320 = {b:960}", 34], ["eq", "960 < 1,000", 34]]}, {"k": "cards", "items": [["2 × QR 4 and 80 dh", "960 dh: less than QR 10"], ["QR 6 and 50 dh + QR 3 and 75 dh", "1,025 dh: more than QR 10"], ["3 × QR 3 and 20 dh", "960 dh: less than QR 10"]], "now": [0, 2], "w": 1}]
  },
  "youdo-6": {
-  "goal": "We find: how much Ali pays for 3 caps with QR 5 off.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "QR 3 and 60 dh = 360 dh.",
-   "3 caps: 3 × 360 = 1,080 dh.",
-   "Take off QR 5, which is 500 dh: 1,080 − 500 = 580 dh.",
-   "580 dh is QR 5 and 80 dh.",
-   "So Ali pays QR 5 and 80 dh."
+   "Buy 2 juices. 2 and 50 dh + 2 and 50 dh = QR 5.",
+   "Buy 1 cake: QR 3 and 25 dh.",
+   "QR 5 + QR 3 and 25 dh = QR 8 and 25 dh.",
+   "So the total is less than QR 10."
   ],
-  "why": "580 + 500 = 1,080, the price of 3 caps.",
+  "why": "100 dh make QR 1.",
   "say": [
-   "3 × 360 = 1,080.",
-   "1,080 − 500 = 580.",
-   "QR 5 and 80 dh."
+   "Add the riyals.",
+   "Then add the dirhams.",
+   "juice, juice and cake:",
+   "QR 8 and 25 dh"
   ],
-  "answer": "Ali pays QR 5 and 80 dh."
+  "answer": "Juice, juice and cake: QR 8 and 25 dh · juice, cake and cake: QR 9 and 0 dh. 1 of each costs QR 10 and 50 dh. Too much.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?, ? and ?: QR ? and ? dh"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?, ? and ?: QR ? and ? dh"]}], [{"k": "own"}, {"k": "eq", "rows": ["?, ? and cake: QR ? and 25 dh"]}], [{"k": "own"}, {"k": "eq", "rows": ["?, ? and cake: QR 8 and 25 dh"]}], [{"k": "own"}, {"k": "eq", "rows": ["juice, juice and cake: QR 8 and 25 dh", "juice, cake and cake: QR 9 and 0 dh"]}]]}
  },
  "youdo-7": {
-  "goal": "We find: how much Sara and her brother each get.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "2 books: 2 × 475 dh = 950 dh.",
-   "QR 15 = 1,500 dh.",
-   "Money left: 1,500 − 950 = 550 dh.",
-   "2 people share: 550 ÷ 2 = 275 dh.",
-   "So each gets QR 2 and 75 dh."
+   "Pick a price for the pen: QR 2 and 25 dh.",
+   "Add QR 1 and 50 dh: QR 3 and 75 dh.",
+   "The total is QR 6, and that is less than QR 10.",
+   "So the pen and the book can have these prices."
   ],
-  "why": "275 + 275 = 550, and 550 + 950 = 1,500.",
+  "why": "The difference between the prices is QR 1 and 50 dh.",
   "say": [
-   "2 × 475 = 950.",
-   "1,500 − 950 = 550.",
-   "550 ÷ 2 = 275."
+   "Add QR 1 and 50 dh",
+   "to the pen price.",
+   "pen: QR 2 and 25 dh book:",
+   "QR 3 and 75 dh"
   ],
-  "answer": "Each gets QR 2 and 75 dh.",
-  "keep": [{"k": "bar", "rows": [{"n": [2, 475, "475 dh", "r"], "top": "950 dh"}]}, {"k": "bar", "rows": [{"parts": [[950, "2 books: 950 dh", "r"], [550, "?", "y", "d"]], "top": "QR 15 = 1,500 dh"}]}, {"k": "bar", "rows": [{"parts": [[950, "2 books: 950 dh", "r"], [550, "550 dh", "g"]], "top": "1,500 dh"}]}, {"k": "bar", "rows": [{"n": [2, 275, "275 dh", "g"], "top": "550 dh"}]}, {"k": "gk", "p": [["eq", "275 dh = 200 dh + 75 dh", 32], ["eq", "{r:QR 2 and 75 dh}"]]}]
+  "answer": "Pen: QR 2 and 25 dh book: QR 3 and 75 dh · pen: QR 3 and 0 dh book: QR 4 and 50 dh. The pen must cost less than QR 4 and 25 dh.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR ? and ? dh"]}]], "write": [{"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR ? and ? dh"]}, {"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR 3 and 75 dh"]}, {"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR 3 and 75 dh"]}, {"k": "eq", "rows": ["pen: QR 2 and 25 dh book: QR 3 and 75 dh", "pen: QR 3 and 0 dh book: QR 4 and 50 dh"]}]}
  },
  "ido-0": {
   "goal": "We find: how much the book costs.",

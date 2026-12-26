@@ -311,22 +311,22 @@
   "seePics": [-1, -1, {"k": "eq", "rows": ["5 + 3 = 8", "5 tenths + 3 tenths = ?"]}, -1]
  },
  "youdo-6": {
-  "goal": "We find: how much juice is left.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Read the story two times.",
-   "Circle 0.75, 0.2 and 0.15.",
-   "Draw a bar model. The whole is 0.75 L. Mark 0.2 L on it.",
-   "First work out 0.75 − 0.2. That is what is left.",
-   "Then take away 0.15 from what is left.",
-   "So 0.75 − 0.2 = 0.55, and 0.55 − 0.15 = 0.4. 0.4 L of juice is left."
+   "Pick a fact: 42 + 36 = 78.",
+   "42 hundredths + 36 hundredths = 78 hundredths.",
+   "42 hundredths is 0.42. 36 hundredths is 0.36.",
+   "So 0.42 + 0.36 = 0.78."
   ],
-  "why": "The bar shows each part taken away. Work out what is left, one part at a time.",
+  "why": "The same fact works for ones and for hundredths.",
   "say": [
-   "The juice goes down.",
-   "First work out what is left.",
-   "0.4 L of juice is left."
+   "The digits are the same.",
+   "Now they are hundredths.",
+   "42 + 36",
+   "= 78 0.42 + 0.36 = 0.78"
   ],
-  "answer": "0.75 − 0.2 = 0.55, then 0.55 − 0.15 = 0.4. 0.4 L of juice is left."
+  "answer": "42 + 36 = 78 0.42 + 0.36 = 0.78 · 50 + 28 = 78 0.50 + 0.28 = 0.78. Check: 42 hundredths is 0.42.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["42 + 36 = 78 ? + ? = 0.78"]}]], "write": [{"k": "eq", "rows": ["42 + 36 = 78 ? + ? = 0.78"]}, {"k": "eq", "rows": ["42 + 36 = 78 ? + ? = 0.78"]}, {"k": "eq", "rows": ["42 + 36 = 78 0.42 + 0.36 = 0.78"]}, {"k": "eq", "rows": ["42 + 36 = 78 0.42 + 0.36 = 0.78", "50 + 28 = 78 0.50 + 0.28 = 0.78"]}]}
  },
  "wedo-1": {
   "goal": "We find: 0.8 − 0.3.",
@@ -457,5 +457,22 @@
    ]
   },
   "fill": ["0.53"]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick a fact that makes 35: 75 − 40 = 35.",
+   "75 hundredths − 40 hundredths = 35 hundredths.",
+   "40 hundredths is 0.4.",
+   "So 0.75 − 0.4 = 0.35."
+  ],
+  "why": "Hundredths subtract like whole numbers.",
+  "say": [
+   "Use a fact that makes 35,",
+   "like 75 − 40.",
+   "0.75 − 0.4 = 0.35"
+  ],
+  "answer": "0.75 − 0.4 = 0.35 · 0.89 − 0.54 = 0.35 · 0.47 − 0.12 = 0.35. Check: 0.35 + the second decimal = the first decimal.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? − ? = 0.35"]}]], "write": [{"k": "eq", "rows": ["? − ? = 0.35"]}, {"k": "eq", "rows": ["? − ? = 0.35"]}, {"k": "eq", "rows": ["? − 0.4 = 0.35"]}, {"k": "eq", "rows": ["0.75 − 0.4 = 0.35", "0.89 − 0.54 = 0.35", "0.47 − 0.12 = 0.35"]}]}
  }
 }

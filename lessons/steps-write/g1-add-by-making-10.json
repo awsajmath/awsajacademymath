@@ -318,24 +318,22 @@
   "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", ["a) 9 + 4 = 13", "b) 8 + 5 = 13", "c) 7 + 5 = 12", "d) 6 + 7 = 13"], {"per": 2}]]}]
  },
  "youdo-6": {
-  "goal": "We find: how many cars there are now.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Read it two times. Teacher reads, class says it back.",
-   "Circle 9, 5 and 2.",
-   "Draw a Put together bar. The parts are 9, 5 and 2. The whole is the ? box.",
-   "Step 1: add 2 parts: 9 + 5 = 14.",
-   "Step 2: add 2 to 14.",
-   "So 14 + 2 = 16. There are 16 cars now."
+   "Start with 9. 9 + 1 = 10.",
+   "Then add 4 more.",
+   "1 + 4 = 5.",
+   "So 9 + 5 is the same as 10 + 4."
   ],
-  "why": "Each new part joins the whole, one at a time.",
+  "why": "Both sides make 14.",
   "say": [
-   "Step 1: 9 + 5 = 14.",
-   "Step 2: 14 + 2 = 16.",
-   "There are 16 cars now."
+   "Pick 9.",
+   "How many more do you need?",
+   "9 + 5",
+   "is the same as 10 + 4"
   ],
-  "answer": "9 + 5 = 14. 14 + 2 = 16. 16 cars.",
-  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"parts": [[14, "14", "y"], [2, "2", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["9 + 5 = 14"]}], [{"k": "bar", "rows": [{"parts": [[14, "14", "y"], [2, "2", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["14 + 2 = ?"]}], [{"k": "bar", "rows": [{"parts": [[9, "9", "r"], [5, "5", "b"], [2, "2", "g"]], "top": "16"}]}, {"k": "eq", "rows": ["14 + 2 = 16"]}]],
-  "seePics": [{"k": "gk", "p": ["t", "Find how many cars there are now.", "k", 26]}, {"k": "story", "nums": ["9", "5", "2"], "q": "Find how many cars there are now."}, {"k": "bar", "rows": [{"parts": [[9, "9", "r"], [5, "5", "b"], [2, "2", "g"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[9, "9", "r"], [5, "5", "b"], [2, "2", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["9 + 5 = ?"]}], [{"k": "bar", "rows": [{"parts": [[14, "Step 1", "y"], [2, "2", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["_ + 2 = ?"]}], [{"k": "bar", "rows": [{"parts": [[9, "9", "r"], [5, "5", "b"], [2, "2", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["9 + 5 = ?", "_ + 2 = ?"]}]]
+  "answer": "9 + 5 is the same as 10 + 4 · 8 + 6 is the same as 10 + 4. 7 + 7 also works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["9 + ? is the same as 10 + 4"]}]], "write": [{"k": "eq", "rows": ["9 + ? is the same as 10 + 4"]}, {"k": "eq", "rows": ["9 + ? is the same as 10 + 4"]}, {"k": "eq", "rows": ["9 + 5 is the same as 10 + 4"]}, {"k": "eq", "rows": ["9 + 5 is the same as 10 + 4", "8 + 6 is the same as 10 + 4"]}]}
  },
  "youdo-7": {
   "goal": "We find: 9 + 6 and 10 + 5, and which is easier.",
@@ -409,5 +407,23 @@
   "answer": "The first is false. The second is true.",
   "pic": {"fp": "x6fu8p", "first": true, "write": [{"k": "gk", "p": [["tf", 7, 8], ["pw", "8", ["3", "5"]]]}, {"k": "gk", "p": [["tf", 7, 8], ["eq", "7 + 8 = 10 + {b:5}", 36]]}, {"k": "gk", "p": [["tf", 8, 4], ["pw", "4", ["2", "2"]]]}, {"k": "gk", "p": [["tf", 8, 4], ["eq", "8 + 4 = 10 + {b:2}", 36]]}, {"k": "gk", "p": [["row", ["eq", "7 + 8 = 10 + 6", 36], ["opt", ["True", ["False", "now"]]], {"gap": 26}], ["row", ["eq", "8 + 4 = 10 + 2", 36], ["opt", [["True", "now"], "False"]], {"gap": 26}]]}], "see": [["Read the 2 sentences.", {"k": "gk", "p": [["row", ["eq", "7 + 8 = 10 + 6", 36], ["opt", ["True", "False"]], {"gap": 26}], ["row", ["eq", "8 + 4 = 10 + 2", 36], ["opt", ["True", "False"]], {"gap": 26}]]}], ["Draw 7 and 8. Fill the first frame. 10 and how many?", {"k": "gk", "p": [["tf", 7, 8], ["eq", "7 + 8 = 10 + [?]", 36]]}], ["Draw 8 and 4. Fill the first frame. 10 and how many?", {"k": "gk", "p": [["tf", 8, 4], ["eq", "8 + 4 = 10 + [?]", 36]]}], ["So circle True or False for each one.", {"k": "gk", "p": [["row", ["eq", "7 + 8 = 10 + 6", 36], ["opt", ["True", "False"]], {"gap": 26}], ["row", ["eq", "8 + 4 = 10 + 2", 36], ["opt", ["True", "False"]], {"gap": 26}]]}]], "make": [["Put 7 red and 8 blue counters on 2 ten frames.", {"k": "gk", "p": [["row", ["tf", 7, 0], ["tf", 0, 8], {"gap": 24}]]}], ["Move 3 blue to fill the first frame. How many blue are left?", {"k": "gk", "p": [["tf", 7, 8], ["eq", "7 + 8 = 10 + [?]", 36]]}], ["Now put 8 red and 4 blue counters.", {"k": "gk", "p": [["row", ["tf", 8, 0], ["tf", 0, 4], {"gap": 24}]]}], ["Move 2 blue to fill the first frame. How many blue are left?", {"k": "gk", "p": [["tf", 8, 4], ["eq", "8 + 4 = 10 + [?]", 36]]}]]},
   "ask": "Circle True or False. // 7 + 8 = 10 + 6 {True|*False} // 8 + 4 = 10 + 2 {*True|False}"
+ },
+ "youdo-9": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "8 + 2 = 10.",
+   "10 + 2 = 12.",
+   "2 + 2 = 4, so 8 + 4 = 12.",
+   "1 more each time: 8 + 5, 8 + 6, 8 + 7.",
+   "So Omar gets 4, 5, 6 or 7 cars."
+  ],
+  "why": "2 make the ten. The rest go past 10.",
+  "say": [
+   "Make 10 first.",
+   "Then add some more.",
+   "8 + 4 = 12"
+  ],
+  "answer": "8 + 4 = 12 · 8 + 5 = 13 · 8 + 6 = 14. 8 + 7 = 15 also works. 4 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["8 + ? = ?"]}]], "write": [{"k": "eq", "rows": ["8 + ? = ?"]}, {"k": "eq", "rows": ["8 + ? = 12"]}, {"k": "eq", "rows": ["8 + 4 = 12"]}, {"k": "eq", "rows": ["8 + 4 = 12"]}, {"k": "eq", "rows": ["8 + 4 = 12", "8 + 5 = 13", "8 + 6 = 14"]}]}
  }
 }

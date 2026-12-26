@@ -313,37 +313,22 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the box sizes that leave no books over.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Ones digit 5 is odd. Boxes of 2: no.",
-   "Ones digit 5. Boxes of 5: yes. Boxes of 10: no.",
-   "Digit sum: 3 + 1 + 5 = 9.",
-   "9 is in the 3s and in the 9s. Boxes of 3 and 9: yes.",
-   "So circle 3, 5 and 9."
+   "For 5, the ones digit is 0 or 5: 55, 60, 65, 70, 75, 80, 85, 90, 95.",
+   "For 3, the digit sum is divisible by 3.",
+   "6 + 0 = 6, 7 + 5 = 12 and 9 + 0 = 9 work.",
+   "So there could be 60, 75 or 90 books."
   ],
-  "why": "No books are left over when 315 is divisible by the box size.",
+  "why": "The number must be divisible by 3 and by 5.",
   "say": [
-   "Look at the ones digit.",
-   "Then add the digits."
+   "Use the rule for 5.",
+   "Then use the rule for 3.",
+   "There could be 60,",
+   "75 or 90 books."
   ],
-  "answer": "Boxes of 3, 5 and 9 leave no books over.",
-  "pic": {
-   "fp": "ekvdxl",
-   "make": [
-    ["Make 315 with counters. Look at the 5 ones first.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 1, "O": 5}], "hl": ["O"]}],
-    ["Put the 5 ones in pairs, for boxes of 2. Look at what is left over.", {"k": "grp", "n": 2, "each": 2, "as": "dot", "left": 1}],
-    ["A hundred is 99 and 1 more. A ten is 9 and 1 more. Take out the 99s and the 9.", {"k": "tab", "rows": [["3 hundreds", "99 + 99 + 99", "3 left"], ["1 ten", "9", "1 left"], ["5 ones", "", "5 left"]], "head": ["counters", "take out", "left"]}],
-    ["Put the ones that are left in rows of 3. Can you make groups of 3? Of 9?", {"k": "arr", "r": 3, "c": 3}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 315 and the box sizes.", {"k": "story", "nums": ["315 books", "2", "3", "5", "9", "10"], "q": "Which sizes leave no books over?"}],
-    ["Boxes of 2, 5 and 10: look at the ones digit. It is 5.", {"k": "pv", "cols": "H T O", "rows": ["315"], "hl": ["O"], "ring": [[0, "O"]]}],
-    ["Boxes of 3 and 9: take out the 99s and the orange 9. The green part is 3 + 1 + 5.", [{"k": "bar", "rows": [{"top": "315", "parts": [[99, "99"], [99, "99"], [99, "99"], [9, "9"], [9, "9", "g"]]}]}, {"k": "eq", "rows": ["left to test: 3 + 1 + 5 = 9"]}]],
-    ["Put the rules in a table. Compare each rule with 315.", {"k": "tab", "head": ["box of", "look for", "315 has"], "rows": [["2", "even ones digit", "ones digit 5"], ["5", "ones digit 0 or 5", "ones digit 5"], ["10", "ones digit 0", "ones digit 5"], ["3", "digit sum in the 3s", "digit sum 9"], ["9", "digit sum in the 9s", "digit sum 9"]]}],
-    ["So circle each box size where 315 fits the rule.", {"k": "cards", "items": ["2", "3", "5", "9", "10"]}]
-   ]
-  },
-  "note": "The card's choice list runs together in the lesson text (235910). The sizes 2, 3, 5, 9, 10 are in the question."
+  "answer": "60, 75 or 90 books. There are 3 answers.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["There could be ? books."]}]], "write": [{"k": "eq", "rows": ["There could be ? books."]}, {"k": "eq", "rows": ["There could be ? books."]}, {"k": "eq", "rows": ["There could be ? books."]}, {"k": "eq", "rows": ["There could be ? books."]}]}
  },
  "ido-0": {
   "goal": "We find: the ones digits of multiples of 10 and of 5.",
@@ -699,5 +684,22 @@
   ],
   "answer": "48: ÷ 3, ÷ 4 and ÷ 12. 69: only ÷ 3.",
   "pic": {"fp": "1yfi51p", "make": [["Take 48 counters. Make 3 equal rows. Do any counters stay?", {"k": "arr", "r": 3, "c": 16, "as": "dot", "side": "3 rows"}], ["Now make 4 equal rows with the 48 counters. Do any stay?", {"k": "arr", "r": 4, "c": 12, "as": "dot", "side": "4 rows"}], ["Now start 12 equal groups with the 48 counters. Put 4 in each. Do they fit?", {"k": "grp", "n": 12, "each": 4, "done": 4}], ["Take 69 counters. Make 3 equal rows. Do any stay?", {"k": "arr", "r": 3, "c": 23, "as": "dot", "side": "3 rows"}], ["Now make 4 equal rows with the 69 counters. Do any stay? Look below the rows.", [{"k": "arr", "r": 4, "c": 17, "as": "dot", "side": "4 rows"}, {"k": "arr", "r": 1, "c": 1, "as": "dot"}]]], "see": [["Look at the table. We test 48 and 69 for ÷ 3, ÷ 4 and ÷ 12.", {"k": "own", "marks": []}], ["÷ 3: add the digits of each number.", [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["4 + 8 = ?", "6 + 9 = ?"]}]], ["The digit sums are 12 and 15. Do jumps of 3 land on 12? On 15?", [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "ring": [12, 15]}]], ["÷ 4: try to share 48 and 69 into 4 equal parts. How many in each part?", [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "48", "n": [4, 12, "?"]}, {"lab": "69", "n": [4, 17.25, "?"]}]}]], ["48 makes 4 parts of 12. 69 makes 4 parts of 17, and 1 is left over.", [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "48", "n": [4, 12, "12"]}, {"lab": "69", "parts": [[17, "17"], [17, "17"], [17, "17"], [17, "17"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}]], ["÷ 12 needs ÷ 3 and ÷ 4. Look along each row.", {"k": "own", "marks": [["path", "M326,54 H422 V154 H326 Z", "r"], ["arrow", 150, 94, 320, 94, "p"], ["arrow", 150, 144, 320, 144, "p"]]}], ["So put a check mark in each box that works.", {"k": "own", "marks": []}]], "write": [[{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["4 + 8 = ?", "6 + 9 = ?"]}], [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "ring": [12, 15]}], [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "48", "n": [4, 12, "12"]}, {"lab": "69", "parts": [[17, "17"], [17, "17"], [17, "17"], [17, "17"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}], [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "48", "n": [4, 12, "12"]}, {"lab": "69", "parts": [[17, "17"], [17, "17"], [17, "17"], [17, "17"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}], {"k": "own", "marks": [["path", "M326,54 H422 V154 H326 Z", "r"], ["arrow", 150, 94, 320, 94, "p"], ["arrow", 150, 144, 320, 144, "p"]]}, {"k": "own", "marks": [["path", "M169,80 l9,10 l18,-22", "b"], ["path", "M265,80 l9,10 l18,-22", "b"], ["path", "M361,80 l9,10 l18,-22", "b"], ["path", "M169,130 l9,10 l18,-22", "b"]]}]}
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "For 9, the digit sum must be divisible by 9.",
+   "4 + 5 + 0 = 9.",
+   "For 2, the ones digit must be even. Put 0 in the ones.",
+   "So 450 is divisible by 2 and by 9."
+  ],
+  "why": "We use 2 rules: the digit sum and the ones digit.",
+  "say": [
+   "First find 3 cards",
+   "that add to 9.",
+   "450"
+  ],
+  "answer": "450 · 270 · 504. Also 540, 702 and 720. There are 6 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["???"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["???"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["450", "270", "504"]}]]}
  }
 }

@@ -6759,5 +6759,40 @@
     ]
    ]
   }
+ },
+ "youdo-9": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "A sphere is round like a ball.",
+   "Draw a ball.",
+   "A cylinder is like a can. Draw a can.",
+   "So the ball is a sphere. The can is a cylinder."
+  ],
+  "why": "Solid shapes are all around us.",
+  "say": [
+   "Think of things at home.",
+   "Name the shape.",
+   "The ball is a sphere.",
+   "The can is a cylinder."
+  ],
+  "answer": "The ball is a sphere. The can is a cylinder. Sphere: ball, orange. Cylinder: can, roll of tape.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M91 98a66 66 0 1 0 132 0a66 66 0 1 0 -132 0z", "r"], ["path", "M95 98Q157 51.8 219 98", "k"], ["paint", "M435 44V146a48 16 0 0 0 96 0V44z", "g"], ["paint", "M435 44a48 16 0 1 0 96 0a48 16 0 1 0 -96 0z", "y"], ["t", 157.0, 200, "ball", "k", 26], ["t", 483.0, 200, "can", "k", 26]]}]}
+ },
+ "youdo-10": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "The cube and the pyramid have flat faces.",
+   "The cylinder has 2 flat faces.",
+   "The cone has 1 flat face. The sphere has none.",
+   "So circle A, C, D and E."
+  ],
+  "why": "A sphere is curved all around.",
+  "say": [
+   "Look for a flat face",
+   "on each shape.",
+   "Circle A, C, D and E."
+  ],
+  "answer": "Circle A, C, D and E. A, C, D and E. The sphere has no flat face.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 3.0, 3, 122.0, 144, "r"], ["ring", 259.0, 3, 122.0, 144, "r"], ["ring", 387.0, 3, 122.0, 144, "r"], ["ring", 515.0, 3, 122.0, 144, "r"]]}]}
  }
 }

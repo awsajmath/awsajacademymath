@@ -433,35 +433,37 @@
   }
  },
  "youdo-7": {
-  "goal": "We decide: which row goes cylinder, pyramid, pyramid?",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "A starts with a pyramid. No.",
-   "C goes cylinder, pyramid, cylinder. No.",
-   "So B goes cylinder, pyramid, pyramid. Circle B."
+   "There are 3 places in the repeating part.",
+   "Put the cone last: cube, cube, cone.",
+   "Put the cone in the middle: cube, cone, cube.",
+   "So the last way has the cone first: cone, cube, cube."
   ],
-  "why": "The solids must be in the same order as the words.",
+  "why": "The order of the shapes makes a new repeating part.",
   "say": [
-   "Say each row.",
-   "Cylinder, pyramid, pyramid.",
-   "It is row B."
+   "Move the cone",
+   "to a new place each time.",
+   "cube, cube, cone"
   ],
-  "answer": "B.",
-  "pic": {
-   "fp": "jte7o7",
-   "make": [
-    ["Take 1 cylinder.", {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"]]]}],
-    ["Put 2 pyramids next to it. Say: cylinder, pyramid, pyramid.", {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"], ["sol", "pyramid", "pyramid"], ["sol", "pyramid", "pyramid"]]]}],
-    ["Make it again next to the first part.", {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"], ["sol", "pyramid", "pyramid"], ["sol", "pyramid", "pyramid"], ["sol", "cylinder", "cylinder"], ["sol", "pyramid", "pyramid"], ["sol", "pyramid", "pyramid"]]]}],
-    ["Which row looks the same as yours?", {"k": "own"}]
-   ],
-   "see": [
-    ["Look at rows A, B and C. Say the first solid in each row.", {"k": "own"}],
-    ["This is the rule: cylinder, pyramid, pyramid.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"], ["sol", "pyramid", "pyramid"], ["sol", "pyramid", "pyramid"]]]}]],
-    ["Look at row A. Which solid comes first? Does it fit the rule?", [{"k": "own", "marks": [["path", "M52 14H116V76H52Z", "r"]], "h": 170}, {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"], ["sol", "pyramid", "pyramid"], ["sol", "pyramid", "pyramid"]]]}]],
-    ["Row A starts with a pyramid. The rule starts with a cylinder.", [{"k": "own", "marks": [["fill", 4, 4, 444, 82, "n"]], "h": 170}, {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"], ["sol", "pyramid", "pyramid"], ["sol", "pyramid", "pyramid"]]]}]],
-    ["Look at rows B and C. Point to the first 3 solids. Say the names.", [{"k": "own", "marks": [["fill", 4, 4, 444, 82, "n"], ["path", "M52 108H244V170H52Z", "r"], ["path", "M52 202H244V264H52Z", "r"]], "h": 170}, {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"], ["sol", "pyramid", "pyramid"], ["sol", "pyramid", "pyramid"]]]}]],
-    ["So circle the row that goes cylinder, pyramid, pyramid.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["A", "B", "C"]}]]
-   ]
-  }
+  "answer": "Cube, cube, cone · cube, cone, cube · cone, cube, cube. There are only 3 ways. The cone moves.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, ?, ?"]}]], "write": [{"k": "eq", "rows": ["?, ?, ?"]}, {"k": "eq", "rows": ["cube, cube, cone"]}, {"k": "eq", "rows": ["cube, cube, cone"]}, {"k": "eq", "rows": ["cube, cube, cone", "cube, cone, cube", "cone, cube, cube"]}]}
+ },
+ "youdo-8": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Pick a repeating part: square, circle.",
+   "Draw it again and again: 6 shapes.",
+   "Look at box 5. It is a square.",
+   "So the pattern works."
+  ],
+  "why": "The repeating part tells us every shape in the pattern.",
+  "say": [
+   "Plan the repeating part first.",
+   "Check box 5.",
+   "The pattern works."
+  ],
+  "answer": "The pattern works. Circle, square, circle, square does not work. The 5th is a circle.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M25 23h60v60h-60z", "b"], ["paint", "M129 53a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"], ["paint", "M237 23h60v60h-60z", "b"], ["paint", "M341 53a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"], ["paint", "M449 23h60v60h-60z", "b"], ["paint", "M553 53a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"]]}]}
  }
 }

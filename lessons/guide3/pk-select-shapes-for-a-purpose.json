@@ -15,8 +15,9 @@
   {"n": 13, "say": "Find each part of the boat.", "ask": "Which shapes will you need?", "look_for": {"right": "The red shape for the bottom, the triangle for the sail.", "mistake": "Uses the circle for the sail."}},
   {"n": 14, "say": "Look at the size.", "ask": "Which triangle does not belong?", "look_for": {"right": "The small triangle (the only small one).", "mistake": "Says they all belong: they are all triangles."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What shape is a door?", "look_for": {"right": "the tall rectangle (on the right)", "mistake": "Picks a shape that does not fit the space."}},
-  {"n": 16, "say": "Let's check our answers.", "ask": "Which shape fits the door?", "look_for": {"right": "1: the blue circle · 2: the tall rectangle (on the right)", "mistake": "Circles the triangle: copies the roof shape."}},
-  {"n": 17, "say": "Compare the 2 shapes.", "ask": "Are they the same shape?", "look_for": {"right": "Yes: both are squares; one is turned.", "mistake": "Circles no because one square is turned."}},
-  {"n": 18, "say": "Now try this one on your own.", "ask": "What is different about one of them?", "look_for": {"right": "the small triangle (the only small one)", "mistake": "Picks the triangle that is turned."}},
-  {"n": 19, "say": "Draw on the dashed lines.", "ask": "Which shape fits the tent?", "look_for": {"right": "A triangle drawn in the space.", "mistake": "Draws a square for the tent."}}
+  {"n": 16, "say": "Make 2 go together. Make 1 different.", "ask": "How is it different?", "look_for": {"right": "The triangle does not belong. A different size or color also works.", "mistake": "Draws 3 shapes that are all the same."}},
+  {"n": 17, "say": "Let's check our answers.", "ask": "Which shape fits the door?", "look_for": {"right": "1: the blue circle · 2: the tall rectangle (on the right) · 3: The triangle does not belong. A different size or color also works.", "mistake": "Circles the triangle: copies the roof shape."}},
+  {"n": 18, "say": "Compare the 2 shapes.", "ask": "Are they the same shape?", "look_for": {"right": "Yes: both are squares; one is turned.", "mistake": "Circles no because one square is turned."}},
+  {"n": 19, "say": "Now try this one on your own.", "ask": "What is different about one of them?", "look_for": {"right": "the small triangle (the only small one)", "mistake": "Picks the triangle that is turned."}},
+  {"n": 20, "say": "Think: which shape is good for a door?", "ask": "Can a person walk through it?", "look_for": {"right": "Each part has a good shape. A square window also works.", "mistake": "Draws a triangle for the door."}}
  ]}

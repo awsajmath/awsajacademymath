@@ -183,15 +183,24 @@
   },
   {
    "n": 21,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "Which floor is the lift on now?",
+   "say": "Count from night to 0. Then count from 0 to day.",
+   "ask": "How far is it from the night to 0?",
    "look_for": {
-    "right": "1: −5, −3, −1, 2 · 2: −2. 2. · 3: b) −2 °C · 4: 14 degrees · 5: floor −2 · 6: False (−5 is less than −3). True. True.",
-    "mistake": "Writes floor 2: finds 5 − 3 instead of counting down past 0."
+    "right": "Day 7 °C, night −5 °C · day 4 °C, night −8 °C · day 10 °C, night −2 °C. Drop the minus sign. The 2 numbers add to 12.",
+    "mistake": "Uses 14 and 2. Both are above 0."
    }
   },
   {
    "n": 22,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Which floor is the lift on now?",
+   "look_for": {
+    "right": "1: −5, −3, −1, 2 · 2: −2. 2. · 3: b) −2 °C · 4: 14 degrees · 5: floor −2 · 6: False (−5 is less than −3). True. True. · 7: Day 7 °C, night −5 °C · day 4 °C, night −8 °C · day 10 °C, night −2 °C. Drop the minus sign. The 2 numbers add to 12.",
+    "mistake": "Writes floor 2: finds 5 − 3 instead of counting down past 0."
+   }
+  },
+  {
+   "n": 23,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 2 − 6?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Add: right.",
    "ask": "What is your answer?",
    "look_for": {
@@ -209,12 +218,12 @@
    }
   },
   {
-   "n": 24,
-   "say": "Add 9, then take away 6.",
-   "ask": "What is the temperature at 8 pm?",
+   "n": 25,
+   "say": "Go up past 1. Then come back to 1.",
+   "ask": "How far is it from −2 to 1?",
    "look_for": {
-    "right": "−4 + 9 = 5 °C; 5 − 6 = −1 °C",
-    "mistake": "Writes 1 °C: does 6 − 5, not 5 − 6."
+    "right": "−2 + 5 − 2 = 1 · −2 + 8 − 5 = 1. The jump up is 3 more than the jump down.",
+    "mistake": "Makes both jumps the same and ends at −2."
    }
   }
  ]

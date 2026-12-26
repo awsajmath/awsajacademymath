@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "28 buses with 52 students on each means 52 × 28.",
-   "ask": "How many students can go on the trip?",
+   "say": "Estimate first. Then multiply.",
+   "ask": "What is 24 × 25?",
    "look_for": {
-    "right": "1,456 students",
-    "mistake": "Writes 80: adds 52 + 28 instead of multiplying."
+    "right": "24 × 26 = 624 · 24 × 28 = 672. Also 27 rows (648) or 29 rows (696).",
+    "mistake": "Forgets the 0 when multiplying by the tens."
    }
   },
   {
@@ -132,7 +132,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 56 · 560 · 69 · 690 · 2: 90 + 1,350 = 1,440 · 3: 52 × 28 = 416 + 1,040 = 1,456 students",
+    "right": "1: 56 · 560 · 69 · 690 · 2: 90 + 1,350 = 1,440 · 3: 24 × 26 = 624 · 24 × 28 = 672. Also 27 rows (648) or 29 rows (696).",
     "mistake": "Writes 225 for 45 × 32: forgets the 0 placeholder."
    }
   },
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Estimate first: 60 × 50 is 3,000.",
-   "ask": "What is 56 × 47?",
+   "say": "Look at the ones digits: 5 × 6 = 30.",
+   "ask": "Which 1-digit facts end in 0?",
    "look_for": {
-    "right": "392 + 2,240 = 2,632",
-    "mistake": "Writes 616: forgets the 0 placeholder."
+    "right": "35 × 16 = 560 · 25 × 14 = 350. One number ends in 5. The other number is even.",
+    "mistake": "Uses 2 odd numbers, so the product ends in 5."
    }
   },
   {

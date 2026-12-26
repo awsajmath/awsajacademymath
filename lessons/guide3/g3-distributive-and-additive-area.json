@@ -23,5 +23,5 @@
   {"n": 21, "say": "Find the area of each part, then add.", "ask": "What are 2 × 5 and 2 × 4?", "look_for": {"right": "10 + 8 = 18 square units", "mistake": "Writes 11: adds the sides 2 + 9."}},
   {"n": 22, "say": "Use the split to find 7 × 8.", "ask": "What are 7 × 5 and 7 × 3?", "look_for": {"right": "35 + 21 = 56, so 7 × 8 = 56", "mistake": "Writes 35 + 3 = 38: forgets B is 7 × 3."}},
   {"n": 23, "say": "Cut the L into 2 rectangles, then add.", "ask": "How tall is rectangle B?", "look_for": {"right": "A = 16, B = 12, 16 + 12 = 28 square m", "mistake": "Uses 6 m for the height of B."}},
-  {"n": 24, "say": "The floor is 2 rectangles, so add their areas.", "ask": "What are 9 × 4 and 5 × 3?", "look_for": {"right": "36 + 15 = 51 square m", "mistake": "Adds the outside sides instead of multiplying."}}
+  {"n": 24, "say": "The 2 parts add to 20.", "ask": "Which 2 areas add to 20?", "look_for": {"right": "A 12 + B 8 = 20 square units. Example: A is 2 by 6. B is 4 by 2.", "mistake": "Adds the side lengths, not the areas."}}
  ]}

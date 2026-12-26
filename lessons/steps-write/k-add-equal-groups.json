@@ -436,35 +436,20 @@
   }
  },
  "youdo-6": {
-  "goal": "We decide: do 10 + 10 and 5 + 5 + 5 + 5 make the same total?",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Count in 10s: 10 + 10 = 20.",
-   "Count in 5s: 5, 10, 15, 20.",
-   "Both totals are 20.",
-   "So it is True. Laith is right."
+   "Draw 5 dots.",
+   "Draw 5 more dots. Now there are 10.",
+   "So 10 is 2 groups of 5."
   ],
-  "why": "The groups are different. The total is the same.",
+  "why": "The same number can make different equal groups.",
   "say": [
-   "10, 20.",
-   "5, 10, 15, 20.",
-   "The total is the same."
+   "Use 10 dots each time.",
+   "Make the groups equal.",
+   "2 groups of 5"
   ],
-  "answer": "True. Both make 20.",
-  "pic": {
-   "fp": "1io449j",
-   "make": [
-    ["Make 2 rows of 10 cubes.", {"k": "arr", "r": 2, "c": 10, "as": "cube", "rcuts": [1]}],
-    ["Make 4 rows of 5 cubes.", {"k": "arr", "r": 4, "c": 5, "as": "cube", "rcuts": [1, 2, 3]}],
-    ["Put each set in one long line. Compare.", {"k": "bar", "rows": [{"parts": [[10, "10", "r"], [10, "10", "b"]]}, {"parts": [[5, "5", "r"], [5, "5", "b"], [5, "5", "r"], [5, "5", "b"]]}]}]
-   ],
-   "see": [
-    ["Read both: 10 + 10 and 5 + 5 + 5 + 5.", {"k": "own"}],
-    ["Start at 0. Jump 10 and 10.", [{"k": "own", "h": 170, "marks": [["ring", 0, 1, 64, 206]]}, {"k": "line", "lo": 0, "hi": 22, "step": 1, "lab": [0, 5, 10, 15], "ask": [20], "jumps": [[0, 10, "10"], [10, 20, "10"]]}]],
-    ["Start at 0. Jump 5, 5, 5, 5.", [{"k": "own", "h": 170, "marks": [["ring", 136, 56, 494, 92]]}, {"k": "line", "lo": 0, "hi": 22, "step": 1, "lab": [0, 5, 10, 15], "ask": [20], "jumps": [[0, 10, "10"], [10, 20, "10"], [0, 5, "5", "b"], [5, 10, "5", "b"], [10, 15, "5", "b"], [15, 20, "5", "b"]]}]],
-    ["Look where they stop. Is it the same number?", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 22, "step": 1, "lab": [0, 5, 10, 15], "ask": [20], "jumps": [[0, 10, "10"], [10, 20, "10"], [0, 5, "5", "b"], [5, 10, "5", "b"], [10, 15, "5", "b"], [15, 20, "5", "b"]]}]],
-    ["So circle True or False.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]
-   ]
-  }
+  "answer": "2 groups of 5 · 5 groups of 2. 10 groups of 1 and 1 group of 10 also work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? groups of 5"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? groups of 5"]}], [{"k": "own"}, {"k": "eq", "rows": ["? groups of 5"]}], [{"k": "own", "marks": [["oval", 9.0, 44.0, 142.0, 142.0, "b"], ["paint", "M37.19 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M69.14 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M101.09 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M37.19 130.97a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M69.14 130.97a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["oval", 163.0, 44.0, 142.0, 142.0, "b"], ["paint", "M191.19 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M223.14 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M255.09 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M191.19 130.97a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M223.14 130.97a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["oval", 335.0, 13.666666666666664, 90.66666666666667, 90.66666666666667, "b"], ["paint", "M354.63 59a10.4 10.4 0 1 0 20.81 0a10.4 10.4 0 1 0 -20.81 0z", "r"], ["paint", "M385.23 59a10.4 10.4 0 1 0 20.81 0a10.4 10.4 0 1 0 -20.81 0z", "r"], ["oval", 437.6666666666667, 13.666666666666664, 90.66666666666667, 90.66666666666667, "b"], ["paint", "M457.3 59a10.4 10.4 0 1 0 20.81 0a10.4 10.4 0 1 0 -20.81 0z", "r"], ["paint", "M487.9 59a10.4 10.4 0 1 0 20.81 0a10.4 10.4 0 1 0 -20.81 0z", "r"], ["oval", 540.3333333333334, 13.666666666666664, 90.66666666666667, 90.66666666666667, "b"], ["paint", "M559.96 59a10.4 10.4 0 1 0 20.81 0a10.4 10.4 0 1 0 -20.81 0z", "r"], ["paint", "M590.56 59a10.4 10.4 0 1 0 20.81 0a10.4 10.4 0 1 0 -20.81 0z", "r"], ["oval", 335.0, 125.66666666666666, 90.66666666666667, 90.66666666666667, "b"], ["paint", "M354.63 171a10.4 10.4 0 1 0 20.81 0a10.4 10.4 0 1 0 -20.81 0z", "r"], ["paint", "M385.23 171a10.4 10.4 0 1 0 20.81 0a10.4 10.4 0 1 0 -20.81 0z", "r"], ["oval", 437.6666666666667, 125.66666666666666, 90.66666666666667, 90.66666666666667, "b"], ["paint", "M457.3 171a10.4 10.4 0 1 0 20.81 0a10.4 10.4 0 1 0 -20.81 0z", "r"], ["paint", "M487.9 171a10.4 10.4 0 1 0 20.81 0a10.4 10.4 0 1 0 -20.81 0z", "r"]]}, {"k": "eq", "rows": ["2 groups of 5", "5 groups of 2"]}]]}
  },
  "youdo-8": {
   "goal": "We decide: is Hamad right?",
@@ -483,5 +468,21 @@
   "answer": "False. The groups are not equal. 3 + 2 + 3 = 8.",
   "pic": {"fp": "i11u9p", "make": [["Put 3, 2, 3 counters on 3 plates.", {"k": "gk", "p": [["row", ["grp", 1, 3, {}], ["grp", 1, 2, {}], ["grp", 1, 3, {}]]]}], ["Count each plate. Is it always 3?", "="], ["Put them all in a line. Count.", {"k": "gk", "p": [["cu", [[3, "r"], [2, "b"], [3, "r"]], {"lab": "?", "per": 11}]]}]], "see": [["Read what Hamad says two times. Look at the 3 plates.", {"k": "own"}], ["Count plate 1. It has 3 candies.", {"k": "own", "crop": [0, 0, 478, 126], "marks": [["t", 77, 98, "3", "b", 30]]}], ["Count the other plates. Is it always 3?", {"k": "own", "crop": [0, 0, 478, 126], "marks": [["t", 77, 98, "3", "b", 30], ["t", 239, 98, "?", "b", 30], ["t", 401, 98, "?", "b", 30]]}], ["Count all the candies. Are there 9?", {"k": "own", "crop": [0, 0, 478, 126], "marks": [["t", 37, 98, "1", "b", 30], ["t", 77, 98, "2", "b", 30], ["t", 117, 98, "3", "b", 30], ["t", 219, 98, "4", "b", 30], ["t", 259, 98, "5", "b", 30], ["t", 361, 98, "6", "b", 30], ["t", 401, 98, "7", "b", 30], ["t", 441, 98, "?", "b", 30]]}], ["So circle True or False.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]], "first": true, "write": [{"k": "own", "crop": [0, -6, 478, 132], "marks": [["t", 77, 98, "3", "b", 30], ["t", 239, 98, "2", "b", 30], ["t", 401, 98, "3", "b", 30]]}, {"k": "own", "crop": [0, -6, 478, 132], "marks": [["t", 77, 98, "3", "b", 30], ["t", 239, 98, "2", "b", 30], ["t", 401, 98, "3", "b", 30], ["oval", 162, 0, 154, 76]]}, {"k": "own", "crop": [0, -6, 478, 132], "marks": [["t", 37, 98, "1", "b", 30], ["t", 77, 98, "2", "b", 30], ["t", 117, 98, "3", "b", 30], ["t", 219, 98, "4", "b", 30], ["t", 259, 98, "5", "b", 30], ["t", 361, 98, "6", "b", 30], ["t", 401, 98, "7", "b", 30], ["t", 441, 98, "?", "b", 30]]}, [{"k": "own"}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]},
   "ask": "Hamad says: “Each plate has 3. There are 9 candies.” Circle True or False. // {True|*False}"
+ },
+ "youdo-9": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 2 dots in each box.",
+   "Count in 2s: 2, 4, 6.",
+   "So 2 + 2 + 2 = 6."
+  ],
+  "why": "Equal groups have the same number in each group.",
+  "say": [
+   "Put the same number",
+   "of dots in each box.",
+   "2 + 2 + 2 = 6"
+  ],
+  "answer": "2 + 2 + 2 = 6. 5 + 5 + 5 = 15 also works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 + 2 + 2 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2 + 2 + 2 = ?"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M57.95 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M109.95 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M275.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M327.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M492.61 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "b"], ["paint", "M544.61 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "b"]]}, {"k": "eq", "rows": ["2 + 2 + 2 = 6"]}]]}
  }
 }

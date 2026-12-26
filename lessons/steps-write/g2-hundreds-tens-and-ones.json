@@ -519,5 +519,22 @@
    "0",
    "3"
   ]
+ },
+ "youdo-11": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "The number starts with 4.",
+   "Pick 2 digits that add to 6: 4 and 2.",
+   "4 tens and 2 ones.",
+   "So the number could be 442."
+  ],
+  "why": "Each digit has its own place.",
+  "say": [
+   "442 has 4 hundreds,",
+   "4 tens and 2 ones.",
+   "442"
+  ],
+  "answer": "442 · 415 · 460. Also 406, 424, 433 and 451.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["442", "415", "460"]}]}
  }
 }

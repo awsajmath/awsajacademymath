@@ -264,23 +264,21 @@
   "answer": "9 = 6 + 3. 56 − 9 = 50 − 3. The missing number is 3."
  },
  "youdo-4": {
-  "boxes": ["30", "30"],
-  "goal": "We find: the cost of the banana. 28 + 43 = 41 + ?.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Read the story two times.",
-   "Circle 28, 43 and 41.",
-   "Both sides must be the same: 28 + 43 and 41 + ?.",
-   "41 is 2 less than 43.",
-   "The missing number is 2 more than 28.",
-   "So the banana costs 30 riyals. Check: both sides make 71."
+   "45 is 5 more than 40.",
+   "So take away 5 more from 45.",
+   "8 is 5 more than 3. 9 is 5 more than 4.",
+   "So 45 − 8 = 40 − 3 and 45 − 9 = 40 − 4."
   ],
-  "why": "One number goes up and the other goes down by the same. The total stays the same.",
+  "why": "When we start with 5 more and take away 5 more, the answer is the same.",
   "say": [
-   "41 is 2 less than 43.",
-   "The other number changes the same.",
-   "The banana costs 30 riyals."
+   "45 is 5 more than 40.",
+   "Take away 5 more.",
+   "45 − 8 = 40 − 3"
   ],
-  "answer": "28 + 43 = 41 + 30. The banana costs 30 riyals."
+  "answer": "45 − 8 = 40 − 3 · 45 − 9 = 40 − 4. Card 6 does not fit. There are only 2 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["45 − ? = 40 − ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["45 − ? = 40 − ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["45 − ? = 40 − ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["45 − 8 = 40 − 3", "45 − 9 = 40 − 4"]}]]}
  },
  "pre-2": {
   "goal": "We decide: is 10 + 6 equal to 12 + 4?",
@@ -390,5 +388,22 @@
   "answer": "64 + 3 = 62 + 5. The missing number is 5.",
   "ask": "Find the missing number. Use Khadija's way. // 64 + 3 = 62 + [5]",
   "pic": {"fp": "rrloii", "first": true, "make": [["Build 64 and 3.", {"k": "gk", "p": [["row", ["b10", 0, 6, 4, {"lab": "64"}], ["b10", 0, 0, 3, {"lab": "3"}], {"gap": 60}]]}], ["Move 2 ones from the 64 to the 3. Now it is 62.", {"k": "gk", "p": [["row", ["b10", 0, 6, 2, {"lab": "62"}], ["b10", 0, 0, 3, {"a": [0, 0, 2], "lab": "?"}], {"gap": 60}]]}], ["None were taken away. Count the ones that go with 62.", {"k": "gk", "p": [["row", ["b10", 0, 6, 2, {"lab": "62"}], ["b10", 0, 0, 3, {"a": [0, 0, 2], "lab": "?"}], {"gap": 60}], ["eq", "64 + 3 = 62 + [?]", 34]]}]], "see": [["Read it two times. Teacher reads, class says it back.", {"k": "own", "h": 330}], ["Look at the scale. Both sides must be the same.", {"k": "gk", "p": [["bal", "64 + 3", "62 + ?", 0]]}], ["Look at 64 and 62. How much less is 62?", {"k": "gk", "p": [["nl", 60, 70, 1, {"j": [[64, 62, "−?"]], "l": [60, 62, 64, 70]}]]}], ["The other number must go up the same. Start at 3.", {"k": "gk", "p": [["nl", 0, 10, 1, {"j": [[3, 5, "+2"]], "l": [0, 3, 10], "m": {"5": "?"}}]]}], ["So write the missing number.", [{"k": "own", "h": 200}, {"k": "gk", "p": [["eq", "64 + 3 = 62 + [?]", 38]]}]]], "write": [{"k": "gk", "p": [["bal", "64 + 3", "62 + ?", 0]]}, {"k": "gk", "p": [["nl", 60, 70, 1, {"j": [[64, 62, "−2"]], "l": [60, 62, 64, 70]}]]}, {"k": "gk", "p": [["nl", 0, 10, 1, {"j": [[3, 5, "+2"]], "l": [0, 3, 10], "m": {"5": "?"}}]]}, [{"k": "own", "h": 200}, {"k": "gk", "p": [["eq", "64 + 3 = 62 + {b:5}", 38]]}]]}
+ },
+ "youdo-7": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "20 + 8 = 28.",
+   "Start with 25. It is 5 more than 20.",
+   "The other number must be 5 less than 8: 3.",
+   "So 20 + 8 = 25 + 3."
+  ],
+  "why": "The equal sign means both sides have the same total.",
+  "say": [
+   "Find 20 + 8 first.",
+   "The other side is the same.",
+   "20 + 8 = 25 + 3"
+  ],
+  "answer": "20 + 8 = 25 + 3 · 20 + 8 = 22 + 6 · 20 + 8 = 21 + 7. Check: the 2 numbers make 28.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["20 + 8 = ? + ?"]}]], "write": [{"k": "eq", "rows": ["20 + 8 = ? + ?"]}, {"k": "eq", "rows": ["20 + 8 = 25 + ?"]}, {"k": "eq", "rows": ["20 + 8 = 25 + 3"]}, {"k": "eq", "rows": ["20 + 8 = 25 + 3", "20 + 8 = 22 + 6", "20 + 8 = 21 + 7"]}]}
  }
 }

@@ -444,5 +444,23 @@
   "answer": "B is longer than A.",
   "pic": {"fp": "1os0yxu", "first": true, "make": [["Make a row of 5 cubes. This is A.", {"k": "own", "crop": [0, -4, 384, 132], "marks": [["fill", 0, 60, 384, 70, "w"]]}], ["Make a row of 8 cubes under it. This is B.", {"k": "own", "crop": [0, -4, 384, 132]}], ["Look at the other ends. Which one goes further?", {"k": "own", "crop": [0, -4, 384, 132], "marks": [["line", 247, 2, 247, 50, "r"], ["line", 367, 68, 367, 116, "r"]]}]], "see": [["Look at the card. They start at the same line.", {"k": "own", "crop": [0, -4, 384, 132]}], ["Point to the end of A. Point to the end of B.", {"k": "own", "crop": [0, -4, 384, 132], "marks": [["line", 247, 2, 247, 50, "r"], ["line", 367, 68, 367, 116, "r"]]}], ["Which one goes further?", "="], ["So circle shorter or longer.", [{"k": "own", "crop": [0, -4, 384, 132], "marks": [["line", 247, 2, 247, 50, "r"], ["line", 367, 68, 367, 116, "r"]]}, {"k": "gk", "p": [["opt", ["shorter", ["longer", ""]]]]}]]], "write": [{"k": "own", "crop": [0, -4, 384, 132]}, {"k": "own", "crop": [0, -4, 384, 132], "marks": [["line", 247, 2, 247, 50, "r"], ["line", 367, 68, 367, 116, "r"]]}, {"k": "own", "crop": [0, -4, 384, 132], "marks": [["line", 247, 2, 247, 50, "r"], ["line", 367, 68, 367, 116, "r"], ["arrow", 250, 60, 364, 60, "b"]]}, [{"k": "own", "crop": [0, -4, 384, 132], "marks": [["line", 247, 2, 247, 50, "r"], ["line", 367, 68, 367, 116, "r"], ["arrow", 250, 60, 364, 60, "b"]]}, {"k": "gk", "p": [["opt", ["shorter", ["longer", "now"]]]]}]]},
   "ask": "Circle the word. // B is [longer] than A. {shorter|*longer}"
+ },
+ "youdo-9": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Start on the ground line.",
+   "Draw up past the top of A.",
+   "Stop before the top of B.",
+   "So it is taller than A and shorter than B."
+  ],
+  "why": "We compare heights from the same ground line.",
+  "say": [
+   "Start on the ground line.",
+   "Stop between A and B.",
+   "It is taller than A",
+   "and shorter than B."
+  ],
+  "answer": "It is taller than A and shorter than B. Any height between A and B is right.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M320 164V284", "g"], ["paint", "M320 262Q364 256 366 226Q328 226 320 262z", "g"], ["paint", "M305 113a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M324.97 127.51a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M317.34 150.99a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M292.66 150.99a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M285.03 127.51a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M307 134a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "y"]]}]}
  }
 }

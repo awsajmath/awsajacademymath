@@ -365,35 +365,20 @@
   }
  },
  "youdo-8": {
-  "goal": "We find: the gallons in the tank, then the pints.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "One quarter of 16 gallons: 16 ÷ 4 = 4 gallons.",
-   "1 gallon = 8 pints. Big to small: multiply.",
-   "So 4 gallons = 4 × 8 = 32 pints."
+   "3 × 16 = 48 ounces.",
+   "4 × 16 = 64 is too many.",
+   "Pick 52: 52 − 48 = 4.",
+   "So 52 ounces is 3 pounds 4 ounces."
   ],
-  "why": "A quarter of 16 is 4, and 4 groups of 8 pints make 32 pints.",
+  "why": "Every 16 ounces make 1 pound.",
   "say": [
-   "A quarter of 16 is 4.",
-   "Multiply by 8.",
-   "4 gallons = 32 pints."
+   "1 pound is 16 ounces.",
+   "3 pounds 4 ounces = 52 ounces"
   ],
-  "answer": "4 gallons = 4 × 8 = 32 pints.",
-  "pic": {
-   "fp": "17fuqwc",
-   "make": [
-    ["Take a paper strip. It is the full tank: 16 gallons.", {"k": "bar", "rows": [{"top": "16 gallons", "parts": [[16, "", "w"]]}]}],
-    ["Fold it into 4 equal parts. Color 1 part: one quarter has water.", {"k": "bar", "rows": [{"top": "16 gallons", "n": [4, 4, "", "b"], "shade": 1, "under": [[0, 0, "water"]]}]}],
-    ["One part is 4 gallons. Take 4 gallon pitchers. Put 8 cubes in each: 1 cube is 1 pint. Count the pints.", {"k": "grp", "n": 4, "as": "cube", "names": "1 gallon", "c": "b", "each": 8}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 16 gallons and one quarter.", {"k": "story", "nums": ["16 gallons", "one quarter"], "q": "How much is in the tank? Write gallons, then pints."}],
-    ["Draw the tank as a bar. Cut it into 4 equal parts. One quarter has water.", {"k": "bar", "rows": [{"top": "16 gallons", "n": [4, 4, "", "b"], "shade": 1, "under": [[0, 0, "water"]]}]}],
-    ["Share 16 into the 4 parts. Each part is 16 ÷ 4 = 4 gallons.", {"k": "bar", "rows": [{"top": "16 gallons", "n": [4, 4, "4", "b"], "shade": 1, "under": [[0, 0, "water"]]}]}],
-    ["Draw the 4 gallons bigger. Each gallon is 8 pints.", {"k": "bar", "rows": [{"top": "4 gallons", "n": [4, 8, "8 pints", "b"]}]}],
-    ["So write the gallons. Then write 4 groups of 8 pints.", [{"k": "bar", "rows": [{"top": "4 gallons", "n": [4, 8, "8 pints", "b"], "under": [[0, 3, "?"]]}]}, {"k": "eq", "rows": ["4 × 8 = ? pints"]}]]
-   ]
-  },
-  "fill": ["32", "32"]
+  "answer": "3 pounds 4 ounces = 52 ounces · 3 pounds 7 ounces = 55 ounces · 3 pounds 10 ounces = 58 ounces. All of them have 3 pounds and 3 to 11 ounces.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 pounds ? ounces = ? ounces"]}]], "write": [{"k": "eq", "rows": ["3 pounds ? ounces = ? ounces"]}, {"k": "eq", "rows": ["3 pounds 4 ounces = ? ounces"]}, {"k": "eq", "rows": ["3 pounds 4 ounces = 52 ounces"]}, {"k": "eq", "rows": ["3 pounds 4 ounces = 52 ounces", "3 pounds 7 ounces = 55 ounces", "3 pounds 10 ounces = 58 ounces"]}]}
  },
  "youdo-7": {
   "goal": "We decide: <, > or = for 3 feet and 40 inches.",
@@ -458,34 +443,21 @@
   }
  },
  "youdo-10": {
-  "goal": "We find: 2 pounds 4 ounces in ounces.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Split it: 2 pounds and 4 ounces.",
-   "1 pound = 16 ounces, so 2 pounds = 32 ounces.",
-   "So 2 pounds 4 ounces = 32 + 4 = 36 ounces."
+   "1 foot = 12 inches. 3 × 12 = 36.",
+   "1 gallon = 8 pints. 3 × 8 = 24.",
+   "1 pound = 16 ounces. 2 × 16 = 32.",
+   "So 3 and 36, 3 and 24, 2 and 32 work."
   ],
-  "why": "2 pounds is 32 ounces, and 4 ounces more makes 36 ounces.",
+  "why": "Each unit has its own number to multiply by.",
   "say": [
-   "Split it.",
-   "2 pounds = 32 ounces.",
-   "Join: 36 ounces."
+   "Multiply by 12 for feet,",
+   "8 for gallons, 16 for pounds.",
+   "3 feet = 36 inches"
   ],
-  "answer": "2 pounds 4 ounces = 32 + 4 = 36 ounces.",
-  "pic": {
-   "fp": "pxggry",
-   "make": [
-    ["1 cube is 1 ounce. Put 16 cubes in a bag. That is 1 pound.", {"k": "grp", "n": 1, "as": "cube", "names": "1 pound", "each": 16}],
-    ["Make 2 bags: 2 pounds.", {"k": "grp", "n": 2, "as": "cube", "names": "1 pound", "each": 16}],
-    ["Put 4 more cubes beside the bags. Count all the cubes.", {"k": "grp", "n": 3, "as": "cube", "names": ["1 pound", "1 pound", "4 ounces"], "each": [16, 16, 4]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 2 pounds and 4 ounces.", {"k": "story", "nums": ["2 pounds", "4 ounces"], "q": "How many ounces is that?"}],
-    ["Draw 2 pounds. Each pound is 16 ounces: 2 × 16 = 32.", {"k": "bar", "rows": [{"parts": [[16, "16 oz", "o"], [16, "16 oz", "o"], [4, "", "w"]], "under": [[0, 1, "2 pounds"]]}]}],
-    ["Draw the 4 ounces at the end.", {"k": "bar", "rows": [{"parts": [[16, "16 oz", "o"], [16, "16 oz", "o"], [4, "4 oz", "g"]], "under": [[0, 1, "2 pounds"]]}]}],
-    ["So add the parts and write the ounces.", [{"k": "bar", "rows": [{"parts": [[16, "16 oz", "o"], [16, "16 oz", "o"], [4, "4 oz", "g"]], "under": [[0, 1, "2 pounds"]], "top": "?"}]}, {"k": "eq", "rows": ["32 + 4 = ?"]}]]
-   ]
-  },
-  "fill": ["36", "36"]
+  "answer": "3 feet = 36 inches · 3 gallons = 24 pints · 2 pounds = 32 ounces. 2 also works for feet and gallons. 3 also works for pounds.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["3 feet = 36 inches", "3 gallons = 24 pints", "2 pounds = 32 ounces"]}]]}
  },
  "warm-2": {
   "goal": "We find: 2,450 ÷ 5 = ?",

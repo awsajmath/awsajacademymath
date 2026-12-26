@@ -402,28 +402,38 @@
   "note": "Any color is right."
  },
  "youdo-3": {
-  "goal": "We find: the teddy behind the box.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Look at the 3 teddies.",
-   "Which teddy hides at the back?",
-   "So this teddy is behind the box. Circle it."
+   "Look under the table. Color the duck.",
+   "Look under the chair. Color the duck.",
+   "Look under the bed. Color the duck.",
+   "So 3 ducks are under something."
   ],
-  "why": "Behind means at the back. The box hides a part of teddy.",
+  "why": "Under means below a thing.",
   "say": [
-   "We see a part of teddy.",
-   "The box is in front.",
-   "Teddy is behind the box."
+   "Look at each duck.",
+   "What is above it?",
+   "3 ducks are under something."
   ],
-  "answer": "The teddy in the top right picture is behind the box.",
-  "pic": {
-   "fp": "14jr013",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -6, 460, 436]},
-    {"k": "own", "crop": [-8, -6, 460, 436], "marks": [["path", "M35 89h52a10 10 0 0 1 10 10v78a10 10 0 0 1 -10 10h-52a10 10 0 0 1 -10 -10v-78a10 10 0 0 1 10 -10Z", "y"], ["path", "M366 74h50a10 10 0 0 1 10 10v82a10 10 0 0 1 -10 10h-50a10 10 0 0 1 -10 -10v-82a10 10 0 0 1 10 -10Z", "y"], ["path", "M203 265h40a10 10 0 0 1 10 10v56a10 10 0 0 1 -10 10h-40a10 10 0 0 1 -10 -10v-56a10 10 0 0 1 10 -10Z", "y"]]},
-    {"k": "own", "crop": [-8, -6, 460, 436], "marks": [["path", "M243 -3h190a14 14 0 0 1 14 14v180a14 14 0 0 1 -14 14h-190a14 14 0 0 1 -14 -14v-180a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "Find all 3. The other 2 are on something.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M67.28 244a25.6 16 0 1 1 51.2 0a25.6 16 0 1 1 -51.2 0z", "y"], ["paint", "M119.76 218.4L131.28 225.44L119.76 229.92z", "o"], ["paint", "M98 223.52a12.8 12.8 0 1 1 25.6 0a12.8 12.8 0 1 1 -25.6 0z", "y"], ["paint", "M80.08 241.44q10.24 11.52 20.48 0", "y"], ["path", "M114 220.96h.1", "k"], ["paint", "M229.28 244a25.6 16 0 1 1 51.2 0a25.6 16 0 1 1 -51.2 0z", "y"], ["paint", "M281.76 218.4L293.28 225.44L281.76 229.92z", "o"], ["paint", "M260 223.52a12.8 12.8 0 1 1 25.6 0a12.8 12.8 0 1 1 -25.6 0z", "y"], ["paint", "M242.08 241.44q10.24 11.52 20.48 0", "y"], ["path", "M276 220.96h.1", "k"], ["paint", "M521.28 244a25.6 16 0 1 1 51.2 0a25.6 16 0 1 1 -51.2 0z", "y"], ["paint", "M573.76 218.4L585.28 225.44L573.76 229.92z", "o"], ["paint", "M552 223.52a12.8 12.8 0 1 1 25.6 0a12.8 12.8 0 1 1 -25.6 0z", "y"], ["paint", "M534.08 241.44q10.24 11.52 20.48 0", "y"], ["path", "M568 220.96h.1", "k"]]}]}
+ },
+ "youdo-4": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw a ball on top of the table.",
+   "Draw a ball under the table.",
+   "Say where each ball is.",
+   "So one is on the table and one is under it."
+  ],
+  "why": "Place words tell where a thing is.",
+  "say": [
+   "Use words like on,",
+   "under, behind and between.",
+   "One is on the table",
+   "and one is under it."
+  ],
+  "answer": "One is on the table and one is under it. Between the table and the box also works.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M169 74a36 36 0 1 1 72 0a36 36 0 1 1 -72 0z", "r"], ["paint", "M169 74Q205 48.8 241 74", "r"], ["paint", "M169 74Q205 99.2 241 74", "r"], ["paint", "M169 220a36 36 0 1 1 72 0a36 36 0 1 1 -72 0z", "b"], ["paint", "M169 220Q205 194.8 241 220", "b"], ["paint", "M169 220Q205 245.2 241 220", "b"]]}]}
  }
 }

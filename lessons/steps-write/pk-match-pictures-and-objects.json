@@ -516,27 +516,37 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the 2 cards that match.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Look at the 4 cards.",
-   "Say each name. Which 2 are the same?",
-   "So the 2 balls match. Circle both."
+   "Look at the ball. Find the other ball.",
+   "Look at the car. Find the other car.",
+   "The mug and the fish have no match.",
+   "So the pairs are ball, ball and car, car."
   ],
-  "why": "2 cards match when they show the same thing.",
+  "why": "Cards match when the pictures are the same.",
   "say": [
-   "Car, ball, cat, ball.",
-   "Ball and ball match."
+   "Use 1 color for each pair.",
+   "The pairs are ball,",
+   "ball and car, car."
   ],
-  "answer": "The 2 ball cards match.",
-  "pic": {
-   "fp": "2ml9us",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-7.5, -7.5, 517.1, 121.1]},
-    {"k": "own", "crop": [-7.5, -7.5, 517.1, 121.1], "marks": [["path", "M17.0 -0.3h72.1a17.3 17.3 0 0 1 17.3 17.3v72.1a17.3 17.3 0 0 1 -17.3 17.3h-72.1a17.3 17.3 0 0 1 -17.3 -17.3v-72.1a17.3 17.3 0 0 1 17.3 -17.3Z", "y"], ["path", "M149.0 -0.3h72.1a17.3 17.3 0 0 1 17.3 17.3v72.1a17.3 17.3 0 0 1 -17.3 17.3h-72.1a17.3 17.3 0 0 1 -17.3 -17.3v-72.1a17.3 17.3 0 0 1 17.3 -17.3Z", "y"], ["path", "M281.0 -0.3h72.1a17.3 17.3 0 0 1 17.3 17.3v72.1a17.3 17.3 0 0 1 -17.3 17.3h-72.1a17.3 17.3 0 0 1 -17.3 -17.3v-72.1a17.3 17.3 0 0 1 17.3 -17.3Z", "y"], ["path", "M413.0 -0.3h72.1a17.3 17.3 0 0 1 17.3 17.3v72.1a17.3 17.3 0 0 1 -17.3 17.3h-72.1a17.3 17.3 0 0 1 -17.3 -17.3v-72.1a17.3 17.3 0 0 1 17.3 -17.3Z", "y"]]},
-    {"k": "own", "crop": [-7.5, -7.5, 517.1, 121.1], "marks": [["path", "M149.0 -0.3h72.1a17.3 17.3 0 0 1 17.3 17.3v72.1a17.3 17.3 0 0 1 -17.3 17.3h-72.1a17.3 17.3 0 0 1 -17.3 -17.3v-72.1a17.3 17.3 0 0 1 17.3 -17.3Z", "b"], ["path", "M413.0 -0.3h72.1a17.3 17.3 0 0 1 17.3 17.3v72.1a17.3 17.3 0 0 1 -17.3 17.3h-72.1a17.3 17.3 0 0 1 -17.3 -17.3v-72.1a17.3 17.3 0 0 1 17.3 -17.3Z", "b"]]}
-   ]
-  }
+  "answer": "The pairs are ball, ball and car, car. There are 2 pairs: the balls and the cars.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 3, 3, 200, 132, "r"], ["ring", 220, 3, 200, 132, "b"], ["ring", 3, 151, 200, 132, "b"], ["ring", 437, 151, 200, 132, "r"]]}]}
+ },
+ "youdo-7": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick my cup.",
+   "Look at the color and the shape.",
+   "Draw the cup on the card.",
+   "So the cup matches the picture."
+  ],
+  "why": "A picture card can stand for a real thing.",
+  "say": [
+   "Look at the thing.",
+   "Draw what you see.",
+   "The cup matches the picture."
+  ],
+  "answer": "The cup matches the picture. Anything in the room works. A friend can find it.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M354 87C414.8 79.4 407.2 166.8 346.4 159.2", "b"], ["paint", "M247.6 56.6L361.6 56.6L350.2 197.2L259 197.2z", "b"]]}]}
  }
 }

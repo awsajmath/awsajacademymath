@@ -27,6 +27,8 @@
   "4bb9e1f0b3": "30 is *3 tens*, / so the tens digit changes. | 548 + 30 = [578]. / Dawood is [not right].",
   "05b21d16ff": "Each rule / changes *one digit*. | 476 + 200 = [676]. / [676] + 20 = [696]. / [696] + 2 = [698].",
   "ea4b83fea5": "*Ones under ones*, / tens under tens. / 40 is 4 tens. | 9 tens − 4 tens / = [5] tens. / 697 − 40 = [657].",
-  "b581ab378c": "I compare / *digit by digit*. / The 1 became 3. | The [tens] digit / changed."
+  "b581ab378c": "I compare / *digit by digit*. / The 1 became 3. | The [tens] digit / changed.",
+  "8d3ae00ee6": "Add tens only. | 352 + [10] = [362]",
+  "40c50b9059": "First pick the *digit* / you want 3 times. | 321 + [100] + [20] + [3] / = [444]"
  }
 }

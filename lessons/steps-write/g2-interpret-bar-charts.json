@@ -273,25 +273,21 @@
   "seePics": [{"k": "own", "h": 290, "marks": [["ring", 209.9, 86.0, 70.5, 228.0], ["ring", 411.4, 218.0, 70.5, 96.0]]}, {"k": "own", "h": 290, "marks": [["ring", 209.9, 86.0, 70.5, 228.0], ["ring", 411.4, 218.0, 70.5, 96.0], ["arrow", 211.9, 90.0, 93.4, 90.0], ["arrow", 413.4, 222.0, 93.4, 222.0], ["t", 245.2, 111.1, "10", "k", 25], ["t", 446.6, 243.1, "4", "k", 25]]}, [{"k": "own", "h": 290, "marks": [["ring", 209.9, 86.0, 70.5, 228.0], ["ring", 411.4, 218.0, 70.5, 96.0], ["arrow", 211.9, 90.0, 93.4, 90.0], ["arrow", 413.4, 222.0, 93.4, 222.0], ["t", 245.2, 111.1, "10", "k", 25], ["t", 446.6, 243.1, "4", "k", 25]]}, {"k": "eq", "rows": ["10 − 4"]}], [{"k": "own", "h": 290, "marks": [["t", 245.2, 111.1, "10", "k", 25], ["t", 446.6, 243.1, "4", "k", 25], ["line", 213.9, 222.0, 477.9, 222.0, "b"], ["ring", 210.9, 87.0, 68.5, 138.0], ["t", 313.6, 156.0, "?", "r", 30]]}, {"k": "eq", "rows": ["10 − 4 = ?"]}], [{"k": "own", "h": 290, "marks": [["t", 245.2, 111.1, "10", "k", 25], ["t", 446.6, 243.1, "4", "k", 25], ["line", 213.9, 222.0, 477.9, 222.0, "b"], ["ring", 210.9, 87.0, 68.5, 138.0], ["t", 313.6, 156.0, "?", "r", 30]]}, {"k": "eq", "rows": ["10 − 4 = ?"]}]]
  },
  "youdo-7": {
-  "goal": "We find: how many children are in the class.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Look at every bar. The scale goes up in 1s.",
-   "Look across from the top of each bar: apple is 8, banana is 6, grapes is 4 and orange is 3.",
-   "Put all the bars together. 8 + 6 = 14. 14 + 4 = 18.",
-   "Add the last bar: 18 + 3.",
-   "So 18 + 3 = 21. There are 21 children in the class."
+   "Read the bars: Noor 4, Hamad 8, Sara 7, Ali 5.",
+   "Look for 2 numbers that add to 12.",
+   "4 + 8 = 12.",
+   "So Noor and Hamad have 12 points."
   ],
-  "why": "Every child chose 1 fruit, so adding every bar gives the whole class.",
+  "why": "The top of each bar shows the number.",
   "say": [
-   "I add every bar.",
-   "8 + 6 = 14.",
-   "14 + 4 = 18.",
-   "18 + 3 = 21 children."
+   "The scale goes up in 2s.",
+   "Halfway is 1 more.",
+   "Noor 4 + Hamad 8 = 12"
   ],
-  "answer": "8 + 6 + 4 + 3 = 21 children.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
-  "keep": [{"k": "own", "h": 290, "marks": [["ring", 109.3, 94.8, 70.9, 219.2], ["ring", 210.8, 147.6, 70.9, 166.4], ["ring", 312.3, 200.4, 70.9, 113.6], ["ring", 413.8, 226.8, 70.9, 87.2]]}, {"k": "own", "h": 290, "marks": [["ring", 109.3, 94.8, 70.9, 219.2], ["ring", 210.8, 147.6, 70.9, 166.4], ["ring", 312.3, 200.4, 70.9, 113.6], ["ring", 413.8, 226.8, 70.9, 87.2], ["arrow", 111.3, 98.8, 93.4, 98.8], ["arrow", 212.8, 151.6, 93.4, 151.6], ["arrow", 314.3, 204.4, 93.4, 204.4], ["arrow", 415.8, 230.8, 93.4, 230.8], ["t", 144.8, 119.9, "8", "k", 25], ["t", 246.2, 172.7, "6", "k", 25], ["t", 347.8, 225.5, "4", "k", 25], ["t", 449.2, 251.9, "3", "k", 25]]}, [{"k": "own", "h": 215, "marks": [["t", 144.8, 127.3, "8", "k", 25], ["t", 246.2, 180.1, "6", "k", 25], ["t", 347.8, 232.9, "4", "k", 25], ["t", 449.2, 259.3, "3", "k", 25]]}, {"k": "bar", "rows": [{"parts": [[8, "8", "b"], [6, "6", "y"], [4, "4", "g"], [3, "3", "r"]], "under": [[0, 2, "18"]]}]}], [{"k": "own", "h": 215, "marks": [["t", 144.8, 127.3, "8", "k", 25], ["t", 246.2, 180.1, "6", "k", 25], ["t", 347.8, 232.9, "4", "k", 25], ["t", 449.2, 259.3, "3", "k", 25]]}, {"k": "bar", "rows": [{"parts": [[8, "8", "b"], [6, "6", "y"], [4, "4", "g"], [3, "3", "r"]], "under": [[0, 2, "18"]], "top": "?"}]}], [{"k": "own", "h": 215, "marks": [["t", 144.8, 127.3, "8", "k", 25], ["t", 246.2, 180.1, "6", "k", 25], ["t", 347.8, 232.9, "4", "k", 25], ["t", 449.2, 259.3, "3", "k", 25]]}, {"k": "bar", "rows": [{"parts": [[8, "8", "b"], [6, "6", "y"], [4, "4", "g"], [3, "3", "r"]], "under": [[0, 2, "18"]], "top": "21"}]}]],
-  "seePics": [{"k": "own", "h": 290, "marks": [["ring", 109.3, 94.8, 70.9, 219.2], ["ring", 210.8, 147.6, 70.9, 166.4], ["ring", 312.3, 200.4, 70.9, 113.6], ["ring", 413.8, 226.8, 70.9, 87.2]]}, {"k": "own", "h": 290, "marks": [["ring", 109.3, 94.8, 70.9, 219.2], ["ring", 210.8, 147.6, 70.9, 166.4], ["ring", 312.3, 200.4, 70.9, 113.6], ["ring", 413.8, 226.8, 70.9, 87.2], ["arrow", 111.3, 98.8, 93.4, 98.8], ["arrow", 212.8, 151.6, 93.4, 151.6], ["arrow", 314.3, 204.4, 93.4, 204.4], ["arrow", 415.8, 230.8, 93.4, 230.8], ["t", 144.8, 119.9, "8", "k", 25], ["t", 246.2, 172.7, "6", "k", 25], ["t", 347.8, 225.5, "4", "k", 25], ["t", 449.2, 251.9, "3", "k", 25]]}, [{"k": "own", "h": 215, "marks": [["t", 144.8, 127.3, "8", "k", 25], ["t", 246.2, 180.1, "6", "k", 25], ["t", 347.8, 232.9, "4", "k", 25], ["t", 449.2, 259.3, "3", "k", 25]]}, {"k": "bar", "rows": [{"parts": [[8, "8", "b"], [6, "6", "y"], [4, "4", "g"], [3, "3", "r"]], "top": "?"}]}], [{"k": "own", "h": 215, "marks": [["t", 144.8, 127.3, "8", "k", 25], ["t", 246.2, 180.1, "6", "k", 25], ["t", 347.8, 232.9, "4", "k", 25], ["t", 449.2, 259.3, "3", "k", 25]]}, {"k": "bar", "rows": [{"parts": [[8, "8", "b"], [6, "6", "y"], [4, "4", "g"], [3, "3", "r"]], "top": "?"}]}]]
+  "answer": "Noor 4 + Hamad 8 = 12 · Sara 7 + Ali 5 = 12. These are the only 2 pairs.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["t", 172.5, 177.0, 4, "r", 28], ["t", 297.5, 77.0, 8, "r", 28], ["t", 422.5, 102.0, 7, "r", 28], ["t", 547.5, 152.0, 5, "r", 28]]}, {"k": "eq", "rows": ["Noor 4 + Hamad 8 = 12", "Sara 7 + Ali 5 = 12"]}]]}
  },
  "warm-1": {
   "goal": "We find: how many tally marks there are.",
@@ -448,5 +444,22 @@
     ["So circle True or False for each sentence.", [{"k": "own", "h": 200}, {"k": "tab", "head": ["Sentence", "", ""], "rows": [["Ali read 6 books.", "True", "False"], ["Mona read the most books.", "True", "False"], ["Sara read 2 more than Omar.", "True", "False"]]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Read 2 bars: dog 7 and fish 3.",
+   "Dog is the taller bar.",
+   "Subtract: 7 − 3 = 4.",
+   "So dog has 4 more than fish."
+  ],
+  "why": "How many more is the difference between 2 bars.",
+  "say": [
+   "Dog is 7 and fish is 3.",
+   "7 − 3 = 4.",
+   "dog has 4 more than fish."
+  ],
+  "answer": "Dog has 4 more than fish · cat has 2 more than bird · fish has 1 more than bird. The heights are cat 4, dog 7, fish 3, bird 2.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["dog has ? more than fish."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["dog has ? more than fish."]}], [{"k": "own"}, {"k": "eq", "rows": ["dog has ? more than fish."]}], {"k": "own"}, [{"k": "own", "marks": [["t", 172.5, 152.0, 4, "r", 28], ["t", 297.5, 58.25, 7, "r", 28], ["t", 422.5, 183.25, 3, "r", 28], ["t", 547.5, 214.5, 2, "r", 28]]}, {"k": "eq", "rows": ["dog has 4 more than fish.", "cat has 2 more than bird.", "fish has 1 more than bird."]}]]}
  }
 }

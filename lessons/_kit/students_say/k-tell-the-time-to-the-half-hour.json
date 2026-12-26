@@ -26,6 +26,8 @@
   "9899059108": "*Half past 7* / comes [after] 7 o’clock. | 7 o’clock is [earlier]. / [Saad] wakes up first.",
   "b6ad04ba1a": "*Half past*: / long hand to [6]. | Long hand to [6]. / Short hand between [11] and [12].",
   "97e676724a": "The short hand / *passed 10*, / not 11. | It is half past [10]. / I circle [False].",
-  "760fd937a6": "Long hand on 6: / *half past*. / Short hand between 3 and 4. | I circle [A]. / It is half past 3."
+  "760fd937a6": "Long hand on 6: / *half past*. / Short hand between 3 and 4. | I circle [A]. / It is half past 3.",
+  "93560ef287": "Put the minute hand on 6. | It is half past [3].",
+  "dd288fc923": "Start at 6 o’clock. / Say the *half past* times. | half past [6]"
  }
 }

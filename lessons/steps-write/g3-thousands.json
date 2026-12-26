@@ -184,20 +184,20 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-5": {
-  "goal": "We decide: are all of Reem’s numbers, counting in thousands from 0, even?",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Count in thousands: 1,000, 2,000, 3,000.",
-   "Look at the ones digit of each: 0.",
-   "So every multiple of 1,000 ends in 0, and is even."
+   "Start with 3 thousands. That is 3,000.",
+   "I need 1 more thousand.",
+   "1 thousand is 10 hundreds.",
+   "So 3 thousands and 10 hundreds make 4,000."
   ],
-  "why": "A number that ends in 0 is even.",
+  "why": "10 hundreds = 1 thousand.",
   "say": [
-   "Count in thousands.",
-   "Each ends in 0.",
-   "They are even."
+   "10 hundreds make 1 thousand.",
+   "3 thousands and 10 hundreds = 4,000"
   ],
-  "answer": "Yes. Every multiple of 1,000 ends in 0, so it is even.",
-  "pic": {"fp": "avrhjf", "make": [["Reem says 1,000. Make 1,000 with 10 hundreds counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 10}]}], ["Share them into 2 equal groups. Is any counter left over?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 10}]}, {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "?", "names": ["hundreds", "hundreds"]}]], ["Each group has 5 hundreds. No counter is left over.", {"k": "grp", "n": 2, "each": 5, "names": ["hundreds", "hundreds"]}], ["Now try 3,000. Make it with 30 hundreds counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 30}]}], ["Share the 30 hundreds into 2 equal groups. Is any counter left over?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 30}]}, {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "?", "names": ["hundreds", "hundreds"]}]]], "see": [["Look at what Reem says. Reem counts in thousands from 0.", {"k": "own"}], ["Count in thousands: 1,000, 2,000, 3,000. What is the ones digit each time?", {"k": "pv", "cols": "Th H T O", "rows": ["1,000", "2,000", "3,000"], "hl": ["O"]}], ["The ones digit is 0 each time. How do we know that a number is even?", {"k": "pv", "cols": "Th H T O", "rows": ["1,000", "2,000", "3,000"], "hl": ["O"], "ring": [[0, "O"], [1, "O"], [2, "O"]]}], ["An even number has 0, 2, 4, 6 or 8 in the ones place.", [{"k": "pv", "cols": "Th H T O", "rows": ["1,000", "2,000", "3,000"], "hl": ["O"], "ring": [[0, "O"], [1, "O"], [2, "O"]]}, {"k": "cards", "items": ["0", "2", "4", "6", "8"]}]], ["So look at the ones digits. Is Reem correct? Circle Yes or No. Say why.", [{"k": "pv", "cols": "Th H T O", "rows": ["1,000", "2,000", "3,000"], "hl": ["O"], "ring": [[0, "O"], [1, "O"], [2, "O"]]}, {"k": "cards", "items": ["Yes", "No"]}]]]}
+  "answer": "3 thousands and 10 hundreds = 4,000 · 2 thousands and 20 hundreds = 4,000 · 1 thousands and 30 hundreds = 4,000. These are the only 3 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 thousands and ? hundreds = 4,000"]}]], "write": [{"k": "eq", "rows": ["3 thousands and ? hundreds = 4,000"]}, {"k": "eq", "rows": ["3 thousands and ? hundreds = 4,000"]}, {"k": "eq", "rows": ["3 thousands and 10 hundreds = 4,000"]}, {"k": "eq", "rows": ["3 thousands and 10 hundreds = 4,000", "2 thousands and 20 hundreds = 4,000", "1 thousands and 30 hundreds = 4,000"]}]}
  },
  "warm-0": {
   "goal": "We find: 6 × 8 = ?",
@@ -509,5 +509,22 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key.",
   "ask": "Count the hundreds. // [60] hundreds = [6] thousands",
   "pic": {"fp": "1geb7as", "first": true, "make": [["Put hundred counters in rows of 10. Make 1 row.", {"k": "gk", "p": [["cu", [[10, "g"]], {"per": 10}], ["t", "each counter is 100", "k", 24]]}], ["Make 6 rows. Count in tens: 10, 20, 30 and on.", {"k": "gk", "p": [["cu", [[60, "g"]], {"per": 10}], ["t", "each counter is 100", "k", 24]]}], ["Exchange each row of 10 hundreds for 1 thousand. How many thousands?", "="]], "see": [["Look at the card. Each counter is 100. Each frame holds 10 counters.", {"k": "own", "marks": []}], ["Ring each group of 10 hundreds.", {"k": "own", "marks": [["ring", 1, 1, 126, 54], ["ring", 139, 1, 126, 54], ["ring", 1, 65, 126, 54], ["ring", 139, 65, 126, 54], ["ring", 1, 129, 126, 54], ["ring", 139, 129, 126, 54]]}], ["Each ring is 1 thousand. Count the hundreds in tens. Then count the rings.", "="], ["So write how many hundreds and how many thousands.", "="]], "write": [{"k": "own", "marks": []}, {"k": "own", "marks": [["ring", 1, 1, 126, 54], ["ring", 139, 1, 126, 54], ["ring", 1, 65, 126, 54], ["ring", 139, 65, 126, 54], ["ring", 1, 129, 126, 54], ["ring", 139, 129, 126, 54]]}, {"k": "own", "marks": [["ring", 1, 1, 126, 54], ["fill", 39, 14, 50, 27, "w"], ["t", 64, 28, "1", "r", 24], ["ring", 139, 1, 126, 54], ["fill", 177, 14, 50, 27, "w"], ["t", 202, 28, "2", "r", 24], ["ring", 1, 65, 126, 54], ["fill", 39, 78, 50, 27, "w"], ["t", 64, 92, "3", "r", 24], ["ring", 139, 65, 126, 54], ["fill", 177, 78, 50, 27, "w"], ["t", 202, 92, "4", "r", 24], ["ring", 1, 129, 126, 54], ["fill", 39, 142, 50, 27, "w"], ["t", 64, 156, "5", "r", 24], ["ring", 139, 129, 126, 54], ["fill", 177, 142, 50, 27, "w"], ["t", 202, 156, "6", "r", 24]]}, {"k": "own", "marks": [["ring", 1, 1, 126, 54], ["fill", 39, 14, 50, 27, "w"], ["t", 64, 28, "1", "b", 24], ["ring", 139, 1, 126, 54], ["fill", 177, 14, 50, 27, "w"], ["t", 202, 28, "2", "b", 24], ["ring", 1, 65, 126, 54], ["fill", 39, 78, 50, 27, "w"], ["t", 64, 92, "3", "b", 24], ["ring", 139, 65, 126, 54], ["fill", 177, 78, 50, 27, "w"], ["t", 202, 92, "4", "b", 24], ["ring", 1, 129, 126, 54], ["fill", 39, 142, 50, 27, "w"], ["t", 64, 156, "5", "b", 24], ["ring", 139, 129, 126, 54], ["fill", 177, 142, 50, 27, "w"], ["t", 202, 156, "6", "b", 24]]}]}
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Put 6,000 in the 3rd box.",
+   "1,000 less is 5,000. 1,000 less again is 4,000.",
+   "1,000 more than 6,000 is 7,000.",
+   "So the numbers are 4,000, 5,000, 6,000 and 7,000."
+  ],
+  "why": "Each step changes the thousands by 1.",
+  "say": [
+   "Each number",
+   "is 1,000 more or 1,000 less.",
+   "4,000, 5,000, 6,000, 7,000"
+  ],
+  "answer": "4,000, 5,000, 6,000, 7,000 · 8,000, 7,000, 6,000, 5,000. 6,000 can be in any box.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, ?, 6,000, ?"]}]], "write": [{"k": "eq", "rows": ["?, ?, 6,000, ?"]}, {"k": "eq", "rows": ["4,000, 5,000, 6,000, ?"]}, {"k": "eq", "rows": ["4,000, 5,000, 6,000, 7,000"]}, {"k": "eq", "rows": ["4,000, 5,000, 6,000, 7,000", "8,000, 7,000, 6,000, 5,000"]}]}
  }
 }

@@ -565,5 +565,38 @@
   ],
   "answer": "−6, −3, 0, 2",
   "keep": [{"k": "line", "lo": -7, "hi": 3, "step": 1, "pts": [[-6, "", "b"], [-3, "", "b"], [0, "", "b"], [2, "", "b"]]}, {"k": "line", "lo": -7, "hi": 3, "step": 1, "pts": [[-6, "", "b"], [-3, "", "b"], [0, "", "b"], [2, "", "b"]], "ring": [-6]}, {"k": "line", "lo": -7, "hi": 3, "step": 1, "pts": [[-6, "", "b"], [-3, "", "b"], [0, "", "b"], [2, "", "b"]], "ring": [-6, -3]}, [{"k": "line", "lo": -7, "hi": 3, "step": 1, "pts": [[-6, "", "b"], [-3, "", "b"], [0, "", "b"], [2, "", "b"]], "ring": [-6, -3, 0, 2]}, {"k": "gk", "p": [["eq", "{b:−6}, {b:−3}, {b:0}, {b:2}", 34]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Both numbers must be less than 0. That is −8, −5 or −1.",
+   "−8 is farther left than −5.",
+   "So −8 < −5 < 0."
+  ],
+  "why": "On the number line, smaller numbers are on the left.",
+  "say": [
+   "Numbers get smaller as we go left.",
+   "−8 < −5 < 0"
+  ],
+  "answer": "−8 < −5 < 0 · −8 < −1 < 0 · −5 < −1 < 0. These are the only 3 ways. 3 is not less than 0.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["−8 < −5 < 0", "−8 < −1 < 0", "−5 < −1 < 0"]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick a number less than −4: −6.",
+   "Tuesday is greater than −6 and less than 0.",
+   "−3 is between −6 and 0.",
+   "So Monday is −6 °C and Tuesday is −3 °C."
+  ],
+  "why": "A colder temperature is a smaller number.",
+  "say": [
+   "Colder means farther left",
+   "on the number line.",
+   "Monday −6 °C",
+   "Tuesday −3 °C"
+  ],
+  "answer": "Monday −6 °C Tuesday −3 °C · Monday −9 °C Tuesday −7 °C. Check: Monday, Tuesday, 0 go from smallest to greatest.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Monday −6 °C Tuesday ? °C"]}]], "write": [{"k": "eq", "rows": ["Monday −6 °C Tuesday ? °C"]}, {"k": "eq", "rows": ["Monday −6 °C Tuesday ? °C"]}, {"k": "eq", "rows": ["Monday −6 °C Tuesday −3 °C"]}, {"k": "eq", "rows": ["Monday −6 °C Tuesday −3 °C", "Monday −9 °C Tuesday −7 °C"]}]}
  }
 }

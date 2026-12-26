@@ -24,6 +24,8 @@
   "97d79dcc65": "First all the *spaces*. / Then take away the cars. | 230 × 17 = [3,910]. / [3,910] − 1,250 = [2,660]. / [2,660] spaces are empty.",
   "f9c1b6bbb7": "I try the *smallest* numbers. | 1,000 × 10 = [10,000]. / It has [5] digits. / It is [false].",
   "efb72be51b": "I multiply *each place* by 6. / I exchange 10 for 1. | 147 × 6 = [882].",
-  "e17151d10a": "I multiply by the *ones*, / then by the *tens*. / A 0 holds the ones. | 356 × 7 = [2,492]. / 356 × 40 = [14,240]. / 356 × 47 = [16,732]."
+  "e17151d10a": "I multiply by the *ones*, / then by the *tens*. / A 0 holds the ones. | 356 × 7 = [2,492]. / 356 × 40 = [14,240]. / 356 × 47 = [16,732].",
+  "21efbe231e": "Round to the nearest 1,000 / and the nearest 10. | [2,104] × [29] = [61,016]",
+  "e0c50d1516": "*Estimate* first. / Round both numbers. | [3][4][5] × [2][1] = [7,245]"
  }
 }

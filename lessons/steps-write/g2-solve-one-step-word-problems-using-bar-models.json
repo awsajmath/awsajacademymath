@@ -375,39 +375,22 @@
   "fill": ["+20", null, null, null, null]
  },
  "youdo-6": {
-  "goal": "We find: how many dirhams Rania had at first.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "The money at first is the whole. The parts are 26 and 48.",
-   "? − 26 = 48. Put the parts together: 48 + 26.",
-   "48 + 20 = 68.",
-   "Add 6 more.",
-   "So 68 + 6 = 74. Rania had 74 dirhams at first."
+   "Pick 1 part: 38.",
+   "60 − 38 = 22.",
+   "The other part is 22. Check: 38 + 22 = 60.",
+   "So the parts are 38 and 22."
   ],
-  "why": "The money spent and the money left make the money at first. Check: 74 − 26 = 48.",
+  "why": "The parts add to the whole.",
   "say": [
-   "The whole is missing.",
-   "The parts are 26 and 48.",
-   "48 + 26 = 74."
+   "Pick 1 part.",
+   "Find the other part.",
+   "38 + 22",
+   "= 60 60 − 38 = 22"
   ],
-  "answer": "? on top, 26 and 48 below. Rania had 74 dirhams at first.",
-  "pic": {
-   "fp": "1wca1n8",
-   "make": [
-    ["Put out the 26 dh Rania spent. Put out the 48 dh Rania has now.", {"k": "gk", "p": [["mon", ["c25", "c1"], {"lab": "spent: 26 dh"}], ["mon", ["c25", "c10", "c10", "c1", "c1", "c1"], {"lab": "now: 48 dh"}]]}],
-    ["Put the money together again. Start with the 25 dh coins. 25 + 25 = ?", {"k": "gk", "p": [["mon", ["c25", "c25"], {}], ["mon", ["c10", "c10", "c1", "c1", "c1", "c1"], {}], ["eq", "25 + 25 = [?]", 32]]}],
-    ["25 + 25 = 50. The other coins are still to count.", {"k": "gk", "p": [["mon", ["c25", "c25"], {"lab": "50 dh"}], ["mon", ["c10", "c10", "c1", "c1", "c1", "c1"], {}]]}],
-    ["Count on from 50 with the 10s, then the 1s. How much is there?", {"k": "gk", "p": [["mon", ["c25", "c25"], {"lab": "50 dh"}], ["mon", ["c10", "c10", "c1", "c1", "c1", "c1"], {"lab": "?"}]]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 26 and 48. Look at the empty bar.", {"k": "own"}],
-    ["Which number do we not know? The money at first. It is the whole. Write ? on top.", {"k": "own", "marks": [["t", 154, 27, "?", "r", 30]]}],
-    ["The parts are 26 spent and 48 now. Write them under the whole.", {"k": "own", "marks": [["t", 154, 27, "?", "r", 30], ["t", 79, 73, "26", "n", 28], ["t", 229, 73, "48", "n", 28]]}],
-    ["Put the parts together: 48 + 26. First add 20. 48 + 20 = ?", [{"k": "own", "marks": [["t", 154, 27, "?", "r", 30], ["t", 79, 73, "26", "n", 28], ["t", 229, 73, "48", "n", 28]], "h": 150}, {"k": "open", "stops": ["40", "48", "?", "80"], "at": [40, 48, 68, 80], "jumps": [[1, 2, "+20"]]}]],
-    ["48 + 20 = 68. We need to add 6 more.", [{"k": "own", "marks": [["t", 154, 27, "?", "r", 30], ["t", 79, 73, "26", "n", 28], ["t", 229, 73, "48", "n", 28]], "h": 150}, {"k": "open", "stops": ["40", "48", "68", "80"], "at": [40, 48, 68, 80], "jumps": [[1, 2, "+20"]]}]],
-    ["So add 6 more. Write how much Rania had at first.", [{"k": "own", "marks": [["t", 154, 27, "?", "r", 30], ["t", 79, 73, "26", "n", 28], ["t", 229, 73, "48", "n", 28]], "h": 150}, {"k": "open", "stops": ["40", "48", "68", "?"], "at": [40, 48, 68, 74], "jumps": [[1, 2, "+20"], [2, 3, "+6"]]}]]
-   ]
-  },
-  "fill": ["74", "74"]
+  "answer": "38 + 22 = 60 60 − 38 = 22. Check: your 2 parts add to 60.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["38 + ? = 60 60 − 38 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["38 + ? = 60 60 − 38 = ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["t", 213.66666666666666, 124.0, 38, "r", 32], ["t", 503.66666666666663, 124.0, 22, "r", 32]]}, {"k": "eq", "rows": ["38 + 22 = 60 60 − 38 = 22"]}]]}
  },
  "youdo-1": {
   "goal": "We decide: does 56 − 31 = ? match the story?",
@@ -595,5 +578,23 @@
   "answer": "46 boats at first.",
   "ask": "Some boats are at the beach. 14 sail away. 32 are left. How many boats were there at first? // ? − 14 = 32. ? = [46]",
   "pic": {"fp": "1t9t6fb", "first": true, "make": [["Build the 14 boats that sailed away. Build the 32 boats that are left.", {"k": "gk", "p": [["row", ["b10", 0, 1, 4, {"lab": "14 sailed away"}], ["b10", 0, 3, 2, {"lab": "32 left"}], {"gap": 70}]]}], ["Put them together again. How many boats were there at first?", {"k": "gk", "p": [["b10", 0, 4, 6, {"lab": "? boats at first"}]]}]], "see": [["Read the story two times. Circle 14 and 32.", {"k": "story", "nums": ["14", "32"], "q": "How many boats were there at first?"}], ["Look at the bar. 14 sailed away. 32 are left.", {"k": "own", "marks": [["t", 52.7, 116, "sailed away", "r", 21], ["t", 212.7, 116, "left", "b", 21]], "crop": [0, 0, 328, 130]}], ["The top is all the boats at first. Add the parts: 14 + 32 = ?", [{"k": "own", "marks": [["t", 52.7, 116, "sailed away", "r", 21], ["t", 212.7, 116, "left", "b", 21]], "h": 230, "crop": [0, 0, 328, 130]}, {"k": "eq", "rows": ["14 + 32 = ?"]}]], ["So add in columns. Start with the ones. Write the number of boats.", {"k": "col", "op": "+", "rows": ["14", "32"], "ans": "?", "heads": true, "hi": [0]}]], "write": [{"k": "own", "marks": [["t", 52.7, 116, "sailed away", "r", 21], ["t", 212.7, 116, "left", "b", 21]], "crop": [0, 0, 328, 130]}, [{"k": "own", "marks": [["t", 52.7, 116, "sailed away", "r", 21], ["t", 212.7, 116, "left", "b", 21]], "h": 230, "crop": [0, 0, 328, 130]}, {"k": "eq", "rows": ["? − 14 = 32"]}], [{"k": "own", "marks": [["t", 52.7, 116, "sailed away", "r", 21], ["t", 212.7, 116, "left", "b", 21]], "h": 230, "crop": [0, 0, 328, 130]}, {"k": "eq", "rows": ["14 + 32 = ?"]}], {"k": "col", "op": "+", "rows": ["14", "32"], "ans": "_6", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["14", "32"], "ans": "46", "heads": true, "hi": [1]}, [{"k": "own", "marks": [["t", 52.7, 116, "sailed away", "r", 21], ["t", 212.7, 116, "left", "b", 21], ["fill", 140, 8, 48, 38, "w"], ["t", 164, 27, "46", "b", 42]], "h": 230, "crop": [0, 0, 328, 130]}, {"k": "eq", "rows": ["46 − 14 = 32"]}]]}
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick 40 for Omar.",
+   "Draw 2 bars: 25 and 40.",
+   "Subtract to find the difference: 40 − 25.",
+   "So Omar has 15 more."
+  ],
+  "why": "The extra part of the long bar is the difference.",
+  "say": [
+   "Draw 2 bars.",
+   "The bar for Omar is longer.",
+   "Omar 40.",
+   "40 − 25 = 15 more."
+  ],
+  "answer": "Omar 40. 40 − 25 = 15 more · Omar 52. 52 − 25 = 27 more · Omar 30. 30 − 25 = 5 more. Any number more than 25 works. Check: 25 + the difference.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Omar 40. 40 − 25 = ? more."]}]], "write": [{"k": "eq", "rows": ["Omar 40. 40 − 25 = ? more."]}, {"k": "eq", "rows": ["Omar 40. 40 − 25 = ? more."]}, {"k": "eq", "rows": ["Omar 40. 40 − 25 = ? more."]}, {"k": "eq", "rows": ["Omar 40. 40 − 25 = 15 more.", "Omar 52. 52 − 25 = 27 more.", "Omar 30. 30 − 25 = 5 more."]}]}
  }
 }

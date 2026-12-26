@@ -359,35 +359,21 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: how many thousandths go with 1/10 and 2/100 to make 136/1000.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "136/1000 = 1/10 + 3/100 + 6/1000.",
-   "We want 2 hundredths, not 3. Exchange 1 hundredth for 10 thousandths.",
-   "Add these 10 thousandths to the 6 thousandths.",
-   "So 10 + 6 = 16. 136/1000 = 1/10 + 2/100 + 16/1000."
+   "254 thousandths = 2 tenths + 5 hundredths + 4 thousandths.",
+   "Exchange 1 hundredth for 10 thousandths.",
+   "Now there are 4 hundredths and 14 thousandths.",
+   "So 2 tenths + 4 hundredths + 14 thousandths works."
   ],
-  "why": "1 hundredth is the same as 10 thousandths. The total does not change.",
+  "why": "The parts change, but the total stays the same.",
   "say": [
-   "Exchange 1 hundredth.",
-   "It makes 10 thousandths.",
-   "Now there are 16 thousandths."
+   "We can exchange 1",
+   "hundredth for 10 thousandths.",
+   "254/1000 = 2/10 + 5/100 + 4/1000"
   ],
-  "answer": "136/1000 = 1/10 + 2/100 + 16/1000.",
-  "pic": {
-   "fp": "1qjy8i2",
-   "make": [
-    ["Build 136/1000 with counters: 1 tenth, 3 hundredths, 6 thousandths.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 1, "h": 3, "th": 6}]}],
-    ["Take 1 hundredth away. Now there are 2 hundredths.", {"+": 1, "gone": {"h": 1}}],
-    ["Exchange it for 10 thousandths. Put them in the last column. Count all the thousandths.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 1, "h": 2, "th": 16}], "add": {"th": 10}}]
-   ],
-   "see": [
-    ["Write 136/1000 in the chart. The 1 tenth stays the same.", {"k": "pv", "cols": "O . t h th", "rows": ["0.136"], "hl": ["t"]}],
-    ["Look at the other part, 36/1000. It is 3 hundredths and 6 thousandths.", {"k": "bar", "rows": [{"top": "36/1000", "parts": [[10, "1/100", "o"], [10, "1/100", "o"], [10, "1/100", "o"], [6, "6/1000", "g"]]}]}],
-    ["We need only 2 hundredths. Exchange 1 hundredth for 10 thousandths.", {"k": "bar", "rows": [{"top": "36/1000", "parts": [[10, "1/100", "o"], [10, "1/100", "o"], [10, "10/1000", "g"], [6, "6/1000", "g"]]}]}],
-    ["So add the green thousandths. Write the number on top of the fraction.", {"k": "bar", "rows": [{"top": "36/1000", "parts": [[10, "1/100", "o"], [10, "1/100", "o"], [10, "10/1000", "g"], [6, "6/1000", "g"]], "under": [[0, 1, "2/100"], [2, 3, "? thousandths"]]}]}]
-   ]
-  },
-  "fill": ["16"]
+  "answer": "254/1000 = 2/10 + 5/100 + 4/1000 · 254/1000 = 2/10 + 4/100 + 14/1000 · 254/1000 = 1/10 + 15/100 + 4/1000. There are many ways. Check: the parts make 254 thousandths.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["254/1000 = 2/10 + 5/100 + 4/1000"]}]], "write": [{"k": "eq", "rows": ["254/1000 = 2/10 + 5/100 + 4/1000"]}, {"k": "eq", "rows": ["254/1000 = 2/10 + 5/100 + 4/1000"]}, {"k": "eq", "rows": ["254/1000 = 2/10 + 5/100 + 4/1000"]}, {"k": "eq", "rows": ["254/1000 = 2/10 + 5/100 + 4/1000", "254/1000 = 2/10 + 4/100 + 14/1000", "254/1000 = 1/10 + 15/100 + 4/1000"]}]}
  },
  "ido-0": {
   "goal": "We find: the fraction of the grid that is shaded.",
@@ -711,5 +697,21 @@
   "answer": "Disagree. 20/1000 > 16/1000.",
   "pic": {"fp": "1xzintx", "make": [["Take 2 hundredths counters. Take 16 thousandths counters for Ali's number.", {"k": "pv", "cols": "t h th", "cnt": [{"h": 2}, {"th": 16}]}], ["Exchange each hundredths counter for 10 thousandths counters.", {"k": "grp", "n": 2, "each": 10}], ["Now all the counters are thousandths. How many are in the 2 groups of 10? Is it more than 16?", "="]], "see": [["Ali compares 16 and 2. But look at the size of the parts.", {"k": "bar", "rows": [{"lab": "2/100", "parts": [[10, "1 hundredth", "o"], [10, "1 hundredth", "o"]]}, {"lab": "16/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}], ["Cut each hundredth into 10 equal parts. Now all the parts are thousandths.", {"k": "bar", "rows": [{"lab": "2/100", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "16/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}], ["Count the thin parts in each bar. Which bar is longer?", {"k": "bar", "rows": [{"lab": "2/100", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "under": [[0, 19, "?"]]}, {"lab": "16/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}], ["So do you agree with Ali? Circle a word. Then complete the fraction.", [{"k": "bar", "rows": [{"lab": "2/100", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "16/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}, {"k": "eq", "rows": ["2/100 = ?/1000"]}]]], "write": [{"k": "bar", "rows": [{"lab": "2/100", "parts": [[10, "1 hundredth", "o"], [10, "1 hundredth", "o"]]}, {"lab": "16/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}, {"k": "bar", "rows": [{"lab": "2/100", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"lab": "16/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}, {"k": "bar", "rows": [{"lab": "2/100", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "under": [[0, 19, "20"]]}, {"lab": "16/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}, {"k": "bar", "rows": [{"lab": "2/100", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "under": [[0, 19, "20"]]}, {"lab": "16/1000", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}]}]},
   "ask": "Ali says, “16/1000 is greater than 2/100, because 16 is greater than 2.” Do you agree? {Agree|*Disagree} // 2/100 = [20/1000]"
+ },
+ "youdo-10": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "1 hundredth = 10 thousandths.",
+   "2 hundredths = 20 thousandths.",
+   "Pick a number between 10 and 20: 15.",
+   "So 15 thousandths works."
+  ],
+  "why": "Each hundredth is 10 thousandths.",
+  "say": [
+   "1 hundredth is 10 thousandths.",
+   "1/100 < 15/1000 < 2/100"
+  ],
+  "answer": "1/100 < 15/1000 < 2/100 · 1/100 < 11/1000 < 2/100 · 1/100 < 18/1000 < 2/100. Any whole number from 11 to 19.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/100 < ?/1000 < 2/100"]}]], "write": [{"k": "eq", "rows": ["1/100 < ?/1000 < 2/100"]}, {"k": "eq", "rows": ["1/100 < ?/1000 < 2/100"]}, {"k": "eq", "rows": ["1/100 < 15/1000 < 2/100"]}, {"k": "eq", "rows": ["1/100 < 15/1000 < 2/100", "1/100 < 11/1000 < 2/100", "1/100 < 18/1000 < 2/100"]}]}
  }
 }

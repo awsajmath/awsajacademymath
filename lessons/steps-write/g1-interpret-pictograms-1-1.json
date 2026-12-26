@@ -227,37 +227,38 @@
   "answer": "3 more chose purple than blue."
  },
  "youdo-6": {
-  "goal": "We find: how many children are in the class.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Look at every row. The key: 1 circle = 1 child.",
-   "Count the circles in each row.",
-   "Yellow is 6, green is 1, blue is 2 and purple is 5.",
-   "Add 2 numbers at a time.",
-   "So 6 + 1 = 7 and 2 + 5 = 7. 7 + 7 = 14. 6 + 1 + 2 + 5 = 14 children."
+   "Count each row: yellow 6, green 1, blue 2, purple 5.",
+   "Look for 2 numbers that make 7.",
+   "6 + 1 = 7 and 5 + 2 = 7.",
+   "So yellow and green, or purple and blue."
   ],
-  "why": "All the rows added together give the total.",
+  "why": "Each picture is 1 child, so we add the 2 rows.",
   "say": [
-   "Count each row.",
-   "Add 2 numbers at a time.",
-   "There are 14 children."
+   "Count both rows.",
+   "Look for 7.",
+   "yellow and green = 7 children"
   ],
-  "answer": "6 + 1 + 2 + 5 = 14 children."
+  "answer": "Yellow and green = 7 children · purple and blue = 7 children. These are the only 2 ways. The order can change.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["ring", 118, 7, 325, 44, "r"], ["ring", 118, 59, 62, 44, "r"], ["ring", 118, 111, 125, 44, "b"], ["ring", 118, 163, 270, 44, "b"]]}, {"k": "eq", "rows": ["yellow and green = 7 children", "purple and blue = 7 children"]}]]}
  },
  "youdo-7": {
-  "goal": "We find: how many children chose yellow or purple.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Find the yellow and purple rows. The key: 1 circle = 1 child.",
-   "Count the circles in each row.",
-   "Yellow is 6 and purple is 5.",
-   "So 6 + 5 = 11 children."
+   "Draw 3 faces for blue.",
+   "Red is 2 more: 3 + 2 = 5.",
+   "Draw 5 faces for red.",
+   "So red has 5 children and blue has 3."
   ],
-  "why": "All the rows added together give the total.",
+  "why": "Each picture is 1 child, so 2 more children is 2 more pictures.",
   "say": [
-   "Count each row.",
-   "6 + 5 = 11.",
-   "There are 11 children."
+   "Draw blue first.",
+   "Then red is 2 more.",
+   "red 5 children · blue 3 children"
   ],
-  "answer": "6 + 5 = 11 children."
+  "answer": "Red 5 children · blue 3 children. Check: 2 red faces have no blue partner.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["red ? children · blue 3 children"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["red ? children · blue 3 children"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M130 33a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M143.65 27.75h.1M158.35 27.75h.1M140.5 37.62Q151 50.85 161.5 37.62", "k"], ["paint", "M180 33a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M193.65 27.75h.1M208.35 27.75h.1M190.5 37.62Q201 50.85 211.5 37.62", "k"], ["paint", "M230 33a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M243.65 27.75h.1M258.35 27.75h.1M240.5 37.62Q251 50.85 261.5 37.62", "k"], ["paint", "M280 33a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M293.65 27.75h.1M308.35 27.75h.1M290.5 37.62Q301 50.85 311.5 37.62", "k"], ["paint", "M330 33a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M343.65 27.75h.1M358.35 27.75h.1M340.5 37.62Q351 50.85 361.5 37.62", "k"], ["paint", "M130 93a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M143.65 87.75h.1M158.35 87.75h.1M140.5 97.62Q151 110.85 161.5 97.62", "k"], ["paint", "M180 93a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M193.65 87.75h.1M208.35 87.75h.1M190.5 97.62Q201 110.85 211.5 97.62", "k"], ["paint", "M230 93a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M243.65 87.75h.1M258.35 87.75h.1M240.5 97.62Q251 110.85 261.5 97.62", "k"]]}, {"k": "eq", "rows": ["red 5 children · blue 3 children"]}]]}
  },
  "pre-1": {
   "goal": "We decide: which number is bigger, 9 or 6.",

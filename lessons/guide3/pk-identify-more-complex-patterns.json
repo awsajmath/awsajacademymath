@@ -15,8 +15,10 @@
   {"n": 13, "say": "Look for when the fish comes again.", "ask": "What part repeats?", "look_for": {"right": "Fish, star, flower, duck.", "mistake": "Loops only fish, star."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "What part repeats?", "look_for": {"right": "duck, duck, fish (the first 3)", "mistake": "Circles only duck, fish."}},
   {"n": 15, "say": "Say the pattern first.", "ask": "What comes next?", "look_for": {"right": "pear", "mistake": "Circles ball: does not see car, car."}},
-  {"n": 16, "say": "Let's check our answers.", "ask": "What comes after banana?", "look_for": {"right": "1: duck, duck, fish (the first 3) · 2: pear", "mistake": "Circles apple: skips the pear."}},
-  {"n": 17, "say": "Show the same pattern and the part that repeats.", "ask": "What part repeats?", "look_for": {"right": "Clap, clap, stamp; the part that repeats is clap, clap, stamp.", "mistake": "Repeats only clap, stamp."}},
-  {"n": 18, "say": "Now try this one on your own.", "ask": "What part repeats?", "look_for": {"right": "car", "mistake": "Picks the last picture again."}},
-  {"n": 19, "say": "Check each part: star, star, flower.", "ask": "Which one does not fit?", "look_for": {"right": "The flower in place 8: it should be a star.", "mistake": "Circles the last flower, which is right."}}
+  {"n": 16, "say": "Color 3 beads. Then do the same again.", "ask": "Which 3 beads repeat?", "look_for": {"right": "Red, red, blue repeats. Red, blue, blue also works.", "mistake": "Colors red, blue, red, blue. Only 2 repeat."}},
+  {"n": 17, "say": "Let's check our answers.", "ask": "What comes after banana?", "look_for": {"right": "1: duck, duck, fish (the first 3) · 2: pear · 3: Red, red, blue repeats. Red, blue, blue also works.", "mistake": "Circles apple: skips the pear."}},
+  {"n": 18, "say": "Show the same pattern and the part that repeats.", "ask": "What part repeats?", "look_for": {"right": "Clap, clap, stamp; the part that repeats is clap, clap, stamp.", "mistake": "Repeats only clap, stamp."}},
+  {"n": 19, "say": "Now try this one on your own.", "ask": "What part repeats?", "look_for": {"right": "car", "mistake": "Picks the last picture again."}},
+  {"n": 20, "say": "Check each part: star, star, flower.", "ask": "Which one does not fit?", "look_for": {"right": "The flower in place 8: it should be a star.", "mistake": "Circles the last flower, which is right."}},
+  {"n": 21, "say": "Draw the same thing in both empty cards.", "ask": "Which 3 cards repeat?", "look_for": {"right": "Both rows are patterns. A moon works too, if both gaps have a moon.", "mistake": "Draws a star in one gap and a flower in the other."}}
  ]}

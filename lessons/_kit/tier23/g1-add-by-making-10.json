@@ -27,6 +27,8 @@
   "560e4c8161": "Fewer: do 8 + 4 = 10 + 2 only. Then 7 + 8.",
   "1de7e6c35b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "de81e4378b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "7ac74d0d35": "Give the split: 6 is 3 and 3 is written. Student fills the frame, then adds 3."
+  "7ac74d0d35": "Give the split: 6 is 3 and 3 is written. Student fills the frame, then adds 3.",
+  "8a720502ad": "Give the first number. The student finds the rest, then tries a different first number.",
+  "7a822682cb": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

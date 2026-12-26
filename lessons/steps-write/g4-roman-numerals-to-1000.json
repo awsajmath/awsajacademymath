@@ -427,36 +427,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: how many pages are left.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "CDLXV = 400 + 60 + 5 = 465.",
-   "CL = 100 + 50 = 150.",
-   "Take the read pages away from all the pages.",
-   "So 465 − 150 = 315. There are 315 pages left."
+   "Start with D. That is 500.",
+   "Add C. That is 100 more.",
+   "Add L. That is 50 more.",
+   "So DCL = 650."
   ],
-  "why": "All the pages take away the read pages gives the pages left.",
+  "why": "Symbols from big to small are added.",
   "say": [
-   "The book has 465 pages.",
-   "Noor reads 150 pages.",
-   "315 pages are left."
+   "D is 500.",
+   "A smaller symbol after D adds.",
+   "DCL = 650"
   ],
-  "answer": "465 − 150 = 315. There are 315 pages left.",
-  "pic": {
-   "fp": "1lhtnvw",
-   "make": [
-    ["Make CDLXV: 5 hundreds take away 1 hundred, then 6 tens and 5 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 6, "O": 5}], "gone": {"H": 1}}],
-    ["The top row is all the pages. The bottom row is CL, the pages Noor reads.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 6, "O": 5}, {"H": 1, "T": 5}]}],
-    ["Take away 1 hundred and 5 tens. Count the counters that are left.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 6, "O": 5}], "gone": {"H": 1, "T": 5}}]
-   ],
-   "see": [
-    ["Read the story two times. Circle CDLXV and CL.", {"k": "story", "nums": ["CDLXV pages", "CL pages"], "q": "How many pages are left?"}],
-    ["Read CDLXV in parts. C is before D: take it away. Add the other parts.", {"k": "rom", "grp": [["CD", "500 − 100"], ["LX", "50 + 10"], ["V", "5"]]}],
-    ["Read CL in parts. L comes after C: add it.", {"k": "rom", "grp": [["C", "100"], ["L", "50"]]}],
-    ["Draw a bar for the book. Noor reads one part. The other part is left.", {"k": "bar", "rows": [{"lab": "pages", "top": "CDLXV", "parts": [[150, "CL read", "g"], [315, "? left", "o"]]}]}],
-    ["So write both numbers. Take the read pages away from all the pages.", [{"k": "bar", "rows": [{"lab": "pages", "top": "CDLXV", "parts": [[150, "CL read", "g"], [315, "? left", "o"]]}]}, {"k": "eq", "rows": ["CDLXV − CL = ? − ? = ?"], "size": 30}]]
-   ]
-  },
-  "fill": ["315", "465", "150", "315"]
+  "answer": "DCL = 650 · DXC = 590 · DLX = 560. Also DCX = 610 and DXL = 540.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["DCL = 650", "DXC = 590", "DLX = 560"]}]]}
  },
  "youdo-7": {
   "goal": "We find: why 40 is XL, not XXXX.",
@@ -488,5 +473,21 @@
    ]
   },
   "fill": ["10", "40"]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "XC is 10 before 100, so it is 90.",
+   "CX is 100 + 10 = 110.",
+   "I need a number between 90 and 110: 100.",
+   "So C works."
+  ],
+  "why": "A smaller symbol before a bigger one is taken away.",
+  "say": [
+   "Find both numbers first.",
+   "XC < C < CX"
+  ],
+  "answer": "XC < C < CX · XC < XCV < CX · XC < CIV < CX. Any number from 91 to 109.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["XC < ? < CX"]}]], "write": [{"k": "eq", "rows": ["XC < ? < CX"]}, {"k": "eq", "rows": ["XC < ? < CX"]}, {"k": "eq", "rows": ["XC < ? < CX"]}, {"k": "eq", "rows": ["XC < C < CX", "XC < XCV < CX", "XC < CIV < CX"]}]}
  }
 }

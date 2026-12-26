@@ -1,27 +1,230 @@
-{"slug": "pk-explore-simple-patterns",
+{
+ "slug": "pk-explore-simple-patterns",
  "slides": [
-  {"n": 1, "say": "Today we look for patterns.", "ask": "What is a pattern?", "look_for": {"right": "The same thing again and again.", "mistake": "Thinks one star or one dot is a pattern."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many dots?", "look_for": {"right": "1: 2 · 2: the sock · 3: the 2 red buttons · 4: the bucket", "mistake": "Says 1, 2, 3: touches a dot twice."}},
-  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which one holds more?", "look_for": {"right": "1: 2 · 2: the sock · 3: the 2 red buttons · 4: the bucket", "mistake": "Circles only one red button."}},
-  {"n": 4, "say": "Look at our path: today we see a pattern.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find the one that holds more.", "mistake": "Names today’s lesson, not last lesson."}},
-  {"n": 5, "say": "Show me what you know.", "ask": "Which one is the star?", "look_for": {"right": "5: the star (on the right). The other shape is a circle · 6: the child claps, then jumps", "mistake": "Names the color, not the shape."}},
-  {"n": 6, "say": "Let's check our answers.", "ask": "What do we do after clap?", "look_for": {"right": "5: the star (on the right). The other shape is a circle · 6: the child claps, then jumps", "mistake": "Does a different action, not clap, jump."}},
-  {"n": 7, "say": "A pattern shows the same thing again and again.", "ask": "What pattern has groups of spots?", "look_for": {"right": "A spotted pattern.", "mistake": "Says dots or lines, not the pattern word."}},
-  {"n": 8, "say": "Look at this fabric with me.", "ask": "What pattern do you see?", "look_for": {"right": "A spotted pattern.", "mistake": "Says black dots, not spotted."}},
-  {"n": 9, "say": "Look at this fabric with me.", "ask": "What pattern do you see?", "look_for": {"right": "A striped pattern.", "mistake": "Says lines, not striped."}},
-  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "What pattern do you see?", "look_for": {"right": "Reem: A check pattern.", "mistake": "Ali: sees lines going only one way."}},
-  {"n": 11, "say": "Look at this fabric with me.", "ask": "What pattern do you see?", "look_for": {"right": "A star pattern.", "mistake": "Names one star, not stars again and again."}},
-  {"n": 12, "say": "Watch me: clap, jump, clap, jump.", "ask": "What do we do after clap?", "look_for": {"right": "Clap, jump, clap, jump.", "mistake": "Does clap, clap, jump."}},
-  {"n": 13, "say": "Look around our classroom.", "ask": "Where do you see a pattern?", "look_for": {"right": "T-shirts 1, 3, 4 and 5. Then any pattern in the room.", "mistake": "Points to a plain wall with no repeat."}},
-  {"n": 14, "say": "Look for the round spots.", "ask": "Which T-shirt has spots?", "look_for": {"right": "the spotted T-shirt (middle)", "mistake": "Circles the striped one. Spots are round dots."}},
-  {"n": 15, "say": "Look for lines that cross.", "ask": "Which one has a check pattern?", "look_for": {"right": "the check pattern (middle)", "mistake": "Circles the spotted square, not the check."}},
-  {"n": 16, "say": "Let's check our answers.", "ask": "Which T-shirt has spots?", "look_for": {"right": "1: the spotted T-shirt (middle) · 2: the check pattern (middle)", "mistake": "2: circles the spotted square, not the check."}},
-  {"n": 17, "say": "Show me a pattern and say its name.", "ask": "What pattern is on this shirt?", "look_for": {"right": "Any shirt named: striped, spotted or flower pattern.", "mistake": "Points but uses no pattern word."}},
-  {"n": 18, "say": "Match the same patterns with a line.", "ask": "Which one matches the stripes?", "look_for": {"right": "Striped to striped, spotted to spotted, star to star.", "mistake": "Matches by color, not by pattern."}},
-  {"n": 19, "say": "Make the scarf striped.", "ask": "Which parts do you color?", "look_for": {"right": "The dashed stripes colored in red.", "mistake": "Colors the gaps too, so there are no stripes."}},
-  {"n": 20, "say": "Look at the T-shirts.", "ask": "Which one has stripes?", "look_for": {"right": "The striped T-shirt", "mistake": "Circles a T-shirt with a different pattern."}},
-  {"n": 21, "say": "Look for the stars.", "ask": "Which one has stars?", "look_for": {"right": "The star pattern", "mistake": "Circles the pattern with no stars."}},
-  {"n": 22, "say": "Find 2 that look the same.", "ask": "Which one matches this one?", "look_for": {"right": "Check to check, flower to flower, spotted to spotted", "mistake": "Draws a line to a different pattern."}},
-  {"n": 23, "say": "One T-shirt is plain.", "ask": "Which one has no pattern?", "look_for": {"right": "The plain T-shirt", "mistake": "Circles a T-shirt with a pattern."}},
-  {"n": 24, "say": "Finish the stripes.", "ask": "What color comes next?", "look_for": {"right": "The 4 dashed stripes colored in red", "mistake": "Colors the white spaces too."}}
- ]}
+  {
+   "n": 1,
+   "say": "Today we look for patterns.",
+   "ask": "What is a pattern?",
+   "look_for": {
+    "right": "The same thing again and again.",
+    "mistake": "Thinks one star or one dot is a pattern."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 boxes on your page.",
+   "ask": "How many dots?",
+   "look_for": {
+    "right": "1: 2 · 2: the sock · 3: the 2 red buttons · 4: the bucket",
+    "mistake": "Says 1, 2, 3: touches a dot twice."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check the 4 boxes.",
+   "ask": "Which one holds more?",
+   "look_for": {
+    "right": "1: 2 · 2: the sock · 3: the 2 red buttons · 4: the bucket",
+    "mistake": "Circles only one red button."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Look at our path: today we see a pattern.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to find the one that holds more.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Show me what you know.",
+   "ask": "Which one is the star?",
+   "look_for": {
+    "right": "5: the star (on the right). The other shape is a circle · 6: the child claps, then jumps",
+    "mistake": "Names the color, not the shape."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Let's check our answers.",
+   "ask": "What do we do after clap?",
+   "look_for": {
+    "right": "5: the star (on the right). The other shape is a circle · 6: the child claps, then jumps",
+    "mistake": "Does a different action, not clap, jump."
+   }
+  },
+  {
+   "n": 7,
+   "say": "A pattern shows the same thing again and again.",
+   "ask": "What pattern has groups of spots?",
+   "look_for": {
+    "right": "A spotted pattern.",
+    "mistake": "Says dots or lines, not the pattern word."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Look at this fabric with me.",
+   "ask": "What pattern do you see?",
+   "look_for": {
+    "right": "A spotted pattern.",
+    "mistake": "Says black dots, not spotted."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Look at this fabric with me.",
+   "ask": "What pattern do you see?",
+   "look_for": {
+    "right": "A striped pattern.",
+    "mistake": "Says lines, not striped."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Talk to your partner about who is right and why.",
+   "ask": "What pattern do you see?",
+   "look_for": {
+    "right": "Reem: A check pattern.",
+    "mistake": "Ali: sees lines going only one way."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Look at this fabric with me.",
+   "ask": "What pattern do you see?",
+   "look_for": {
+    "right": "A star pattern.",
+    "mistake": "Names one star, not stars again and again."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Watch me: clap, jump, clap, jump.",
+   "ask": "What do we do after clap?",
+   "look_for": {
+    "right": "Clap, jump, clap, jump.",
+    "mistake": "Does clap, clap, jump."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Look around our classroom.",
+   "ask": "Where do you see a pattern?",
+   "look_for": {
+    "right": "T-shirts 1, 3, 4 and 5. Then any pattern in the room.",
+    "mistake": "Points to a plain wall with no repeat."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Look for the round spots.",
+   "ask": "Which T-shirt has spots?",
+   "look_for": {
+    "right": "the spotted T-shirt (middle)",
+    "mistake": "Circles the striped one. Spots are round dots."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Look for lines that cross.",
+   "ask": "Which one has a check pattern?",
+   "look_for": {
+    "right": "the check pattern (middle)",
+    "mistake": "Circles the spotted square, not the check."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Pick a pattern. Pick a new one next.",
+   "ask": "Will it have stripes, spots or stars?",
+   "look_for": {
+    "right": "One is striped and one is spotted. Check, flower and star patterns also work.",
+    "mistake": "Draws the same pattern on both T-shirts."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Let's check our answers.",
+   "ask": "Which T-shirt has spots?",
+   "look_for": {
+    "right": "1: the spotted T-shirt (middle) · 2: the check pattern (middle) · 3: One is striped and one is spotted. Check, flower and star patterns also work.",
+    "mistake": "2: circles the spotted square, not the check."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Show me a pattern and say its name.",
+   "ask": "What pattern is on this shirt?",
+   "look_for": {
+    "right": "Any shirt named: striped, spotted or flower pattern.",
+    "mistake": "Points but uses no pattern word."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Match the same patterns with a line.",
+   "ask": "Which one matches the stripes?",
+   "look_for": {
+    "right": "Striped to striped, spotted to spotted, star to star.",
+    "mistake": "Matches by color, not by pattern."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Pick 2 colors. Take turns with them.",
+   "ask": "Which color comes next?",
+   "look_for": {
+    "right": "Both are striped, but the colors are different. Any colors work if the colors take turns.",
+    "mistake": "Colors the stripes with no pattern."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Look at the T-shirts.",
+   "ask": "Which one has stripes?",
+   "look_for": {
+    "right": "The striped T-shirt",
+    "mistake": "Circles a T-shirt with a different pattern."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Look for the stars.",
+   "ask": "Which one has stars?",
+   "look_for": {
+    "right": "The star pattern",
+    "mistake": "Circles the pattern with no stars."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Find 2 that look the same.",
+   "ask": "Which one matches this one?",
+   "look_for": {
+    "right": "Check to check, flower to flower, spotted to spotted",
+    "mistake": "Draws a line to a different pattern."
+   }
+  },
+  {
+   "n": 24,
+   "say": "One T-shirt is plain.",
+   "ask": "Which one has no pattern?",
+   "look_for": {
+    "right": "The plain T-shirt",
+    "mistake": "Circles a T-shirt with a pattern."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Finish the stripes.",
+   "ask": "What color comes next?",
+   "look_for": {
+    "right": "The 4 dashed stripes colored in red",
+    "mistake": "Colors the white spaces too."
+   }
+  }
+ ]
+}

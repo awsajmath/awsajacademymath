@@ -428,5 +428,23 @@
    ]
   },
   "note": "Any worm that starts at the line and goes past the end of the yellow worm is right."
+ },
+ "youdo-4": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Look at the end of the red ribbon.",
+   "Find a ribbon that goes past it. Color it.",
+   "Look at all the other ribbons.",
+   "So color the 3 ribbons that go past the red one."
+  ],
+  "why": "When the starts line up, the longer one goes past.",
+  "say": [
+   "All the ribbons start together.",
+   "Look at the ends.",
+   "Color the 3 ribbons",
+   "that go past the red one."
+  ],
+  "answer": "Find all 3. One ribbon is the same length.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M24 56h504v34h-504z", "y"], ["paint", "M24 152h432v34h-432z", "y"], ["paint", "M24 248h576v34h-576z", "y"]]}]}
  }
 }

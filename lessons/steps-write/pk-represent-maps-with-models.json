@@ -415,31 +415,35 @@
   "note": "Any drawing of ducks in the pond is right."
  },
  "youdo-3": {
-  "goal": "We find: where the tree goes on the model.",
+  "goal": "We find: our own problem that works.",
   "steps": [
-   "Look at the map and the model.",
-   "Find the tree on the map. What is near?",
-   "The house is near. Find the house here.",
-   "So draw the tree next to the house."
+   "Draw a tree at the top.",
+   "Draw a cow next to the tree.",
+   "Draw a pond at the bottom.",
+   "So my map shows where 3 things are."
   ],
-  "why": "The model has the same places as the map.",
+  "why": "A map shows where things are.",
   "say": [
-   "Look at the map.",
-   "The tree is next to the house.",
-   "Draw it in the same place."
+   "Draw where each thing goes.",
+   "My map shows where 3 things are."
   ],
-  "answer": "The tree is at the top, next to the house, as on the map.",
-  "pic": {
-   "fp": "1k7tvim",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -6, 274, 420], "h": 480},
-    {"k": "own", "crop": [-6, -6, 274, 420], "marks": [["path", "M41 23h115a9 9 0 0 1 9 9v44a9 9 0 0 1 -9 9h-115a9 9 0 0 1 -9 -9v-44a9 9 0 0 1 9 -9Z", "y"]], "h": 480},
-    {"k": "own", "crop": [-6, -6, 274, 420], "marks": [["path", "M48 237h40a9 9 0 0 1 9 9v39a9 9 0 0 1 -9 9h-40a9 9 0 0 1 -9 -9v-39a9 9 0 0 1 9 -9Z", "y"], ["t", 136, 266, "?", "k", 30]], "h": 480},
-    {"k": "own", "crop": [-6, -6, 274, 420], "marks": [["paint", "M133.4 266.8h5.9v23.5h-5.9Z", "o", 1], ["paint", "M119.10000000000001 260.6a17.3 17.3 0 1 0 34.6 0a17.3 17.3 0 1 0 -34.6 0Z", "g", 1], ["path", "M122 237h29a9 9 0 0 1 9 9v41a9 9 0 0 1 -9 9h-29a9 9 0 0 1 -9 -9v-41a9 9 0 0 1 9 -9Z", "b"]], "h": 480}
-   ]
-  },
-  "note": "Any drawing of a tree next to the house is right."
+  "answer": "My map shows where 3 things are. Then build it with toys. Use the same places.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M222.65 122.5L222.65 70L237.35 70L237.35 122.5z", "o"], ["paint", "M193.25 53.2C193.25 33.49 209.71 17.5 230 17.5C250.29 17.5 266.75 33.49 266.75 53.2C266.75 72.91 250.29 88.9 230 88.9C209.71 88.9 193.25 72.91 193.25 53.2z", "g"], ["path", "M318.5 92.6L318.5 124.1M333.2 92.6L333.2 124.1M364.7 92.6L364.7 124.1M378.35 92.6L378.35 124.1M310.1 65.3C295.4 71.6 299.6 88.4 299.6 94.7", "k"], ["paint", "M310.1 59L381.5 59L381.5 98.9L310.1 98.9z", "o"], ["path", "M326.9 71.6L337.4 71.6M326.9 76.85L337.4 76.85M356.3 84.2L364.7 84.2M356.3 89.45L364.7 89.45", "k"], ["path", "M377.3 42.2L373.1 31.7M396.2 42.2L400.4 31.7", "k"], ["paint", "M373.1 42.2L400.4 42.2L398.3 75.8L377.3 75.8z", "o"], ["path", "M381.5 54.8L381.71 54.8M393.05 54.8L393.26 54.8", "k"], ["paint", "M236 192a94 36 0 1 0 188 0a94 36 0 1 0 -188 0z", "b"]]}]}
+ },
+ "youdo-4": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw a tree next to the house on the map.",
+   "Find the house on the model.",
+   "Draw a tree next to the house there too.",
+   "So the model matches the map."
+  ],
+  "why": "A map and its model have things in the same places.",
+  "say": [
+   "Use the same place on both.",
+   "The model matches the map."
+  ],
+  "answer": "The model matches the map. Next to the pond also works.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M161.98 117L161.98 74L174.02 74L174.02 117z", "o"], ["paint", "M137.9 60.24C137.9 44.1 151.38 31 168 31C184.62 31 198.1 44.1 198.1 60.24C198.1 76.38 184.62 89.48 168 89.48C151.38 89.48 137.9 76.38 137.9 60.24z", "g"], ["paint", "M489.98 117L489.98 74L502.02 74L502.02 117z", "o"], ["paint", "M465.9 60.24C465.9 44.1 479.38 31 496 31C512.62 31 526.1 44.1 526.1 60.24C526.1 76.38 512.62 89.48 496 89.48C479.38 89.48 465.9 76.38 465.9 60.24z", "g"]]}]}
  }
 }

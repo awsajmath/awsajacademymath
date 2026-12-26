@@ -27,6 +27,8 @@
   "423c9cbada": "I count the *gaps*, / not the marks. | 100 ÷ 5 = [20]. / It counts in [20s]. / I circle [c].",
   "45f4fa1a3b": "Same place, / but *different scales*. | A counts in 10s: [50]. / B counts in 20s: [100].",
   "0e2d323f15": "I read the *end number*. / I count the gaps. | 200 ÷ 5 = [40]. / [40, 80, 120]. / The arrow is at [120].",
-  "4e7522d501": "I count the *gaps*, / not the marks. | 100 ÷ 4 = [25]. / Each interval is [25]."
+  "4e7522d501": "I count the *gaps*, / not the marks. | 100 ÷ 4 = [25]. / Each interval is [25].",
+  "f354e1d61d": "First find what each *interval* is worth. | 0 to [100]: / the arrow points to [75]",
+  "de6018c87a": "Pick how many *intervals* you want. | 200 ÷ [4] = [50]"
  }
 }

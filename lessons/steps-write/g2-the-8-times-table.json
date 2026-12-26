@@ -380,22 +380,21 @@
   "answer": "9 × 8 = 72 is true, 64 ÷ 8 = 7 is false, and 6 × 8 = 8 × 6 is true."
  },
  "youdo-7": {
-  "goal": "We find: how many people is that altogether?",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "5 big boats hold 8 each. 5 × 8 = 40.",
-   "8 small boats hold 4 each. 8 × 4 = 32.",
-   "Altogether means add: 40 + 32.",
-   "So that is 72 people altogether."
+   "Pick 3 big boats: 3 × 8 = 24.",
+   "40 − 24 = 16 people are waiting.",
+   "16 ÷ 4 = 4 small boats.",
+   "So 3 big boats and 4 small boats work."
   ],
-  "why": "40 people in big boats and 32 in small boats make 72.",
+  "why": "2 small boats hold the same as 1 big boat.",
   "say": [
-   "5 × 8 = 40.",
-   "8 × 4 = 32.",
-   "40 + 32 = 72.",
-   "72 people altogether."
+   "Pick the big boats first.",
+   "3 × 8 + 4 × 4",
+   "= 40"
   ],
-  "answer": "That is 72 people altogether.",
-  "keep": [{"k": "gk", "p": [["bar", [["", [[8, "8", "r"], [8, "8", "r"], [8, "8", "r"], [8, "8", "r"], [8, "8", "r"]]]], {"top": "big boats: 40"}], ["eq", "5 × 8 = [40]", 34]]}, {"k": "gk", "p": [["bar", [["", [[4, "4", "b"], [4, "4", "b"], [4, "4", "b"], [4, "4", "b"], [4, "4", "b"], [4, "4", "b"], [4, "4", "b"], [4, "4", "b"]]]], {"top": "small boats: 32"}], ["eq", "8 × 4 = [32]", 34]]}, {"k": "gk", "p": [["bar", [["", [[40, "big boats 40", "r"], [32, "small boats 32", "b"]]]], {"top": "?"}], ["eq", "40 + 32 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[40, "big boats 40", "r"], [32, "small boats 32", "b"]]]], {"top": "72 people"}], ["eq", "40 + 32 = [72]", 34]]}]
+  "answer": "3 × 8 + 4 × 4 = 40 · 4 × 8 + 2 × 4 = 40 · 2 × 8 + 6 × 4 = 40. 1 big and 8 small, or 5 big boats, work too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 × 8 + ? × 4 = 40"]}]], "write": [{"k": "eq", "rows": ["3 × 8 + ? × 4 = 40"]}, {"k": "eq", "rows": ["3 × 8 + ? × 4 = 40"]}, {"k": "eq", "rows": ["3 × 8 + 4 × 4 = 40"]}, {"k": "eq", "rows": ["3 × 8 + 4 × 4 = 40", "4 × 8 + 2 × 4 = 40", "2 × 8 + 6 × 4 = 40"]}]}
  },
  "exit-0": {
   "goal": "We find: 8 × 6 = ? and 48 ÷ 8 = ?",
@@ -467,5 +466,22 @@
   "answer": "Yes. 40 is in both tables.",
   "ask": "Hamad says: “40 is in the 4 times-table and the 8 times-table.” Is Hamad right? Explain. {*Yes|No}",
   "pic": {"fp": "1mwj94u", "first": true, "make": [["Take 40 counters. Put them in columns of 4. Are any left over?", {"k": "arr", "r": 4, "c": 10, "as": "dot", "cuts": [1, 2, 3, 4, 5, 6, 7, 8, 9]}], ["Now put the 40 counters in columns of 8. Are any left over?", {"k": "arr", "r": 8, "c": 5, "as": "dot", "cuts": [1, 2, 3, 4]}]], "see": [["Find 40 on a line of 4s. Jump in 4s from 0. Do you land on 40?", {"k": "line", "lo": 0, "hi": 40, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40], "jumps": [[0, 4, "+4"], [4, 8, ""], [8, 12, ""]], "ring": [40]}], ["Now a line of 8s. Jump in 8s from 0. Do you land on 40?", [{"k": "line", "lo": 0, "hi": 40, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40], "jumps": [[0, 4, "+4"], [4, 8, ""], [8, 12, ""], [12, 16, ""], [16, 20, ""], [20, 24, ""], [24, 28, ""], [28, 32, ""], [32, 36, ""], [36, 40, ""]], "ring": [40]}, {"k": "line", "lo": 0, "hi": 40, "step": 8, "lab": [0, 8, 16, 24, 32, 40], "jumps": [[0, 8, "+8"]], "ring": [40]}]], ["Look at 40 on both lines. How many jumps are there on each line?", [{"k": "line", "lo": 0, "hi": 40, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40], "jumps": [[0, 4, "+4"], [4, 8, ""], [8, 12, ""], [12, 16, ""], [16, 20, ""], [20, 24, ""], [24, 28, ""], [28, 32, ""], [32, 36, ""], [36, 40, ""]], "ring": [40]}, {"k": "line", "lo": 0, "hi": 40, "step": 8, "lab": [0, 8, 16, 24, 32, 40], "jumps": [[0, 8, "+8"], [8, 16, ""], [16, 24, ""], [24, 32, ""], [32, 40, ""]], "ring": [40]}]], ["So is 40 in both times-tables? Circle Yes or No. Write why.", [{"k": "line", "lo": 0, "hi": 40, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40], "jumps": [[0, 4, "+4"], [4, 8, ""], [8, 12, ""], [12, 16, ""], [16, 20, ""], [20, 24, ""], [24, 28, ""], [28, 32, ""], [32, 36, ""], [36, 40, ""]], "ring": [40]}, {"k": "line", "lo": 0, "hi": 40, "step": 8, "lab": [0, 8, 16, 24, 32, 40], "jumps": [[0, 8, "+8"], [8, 16, ""], [16, 24, ""], [24, 32, ""], [32, 40, ""]], "ring": [40]}]]], "write": [{"k": "line", "lo": 0, "hi": 40, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40], "jumps": [[0, 4, "+4"], [4, 8, ""], [8, 12, ""], [12, 16, ""], [16, 20, ""], [20, 24, ""], [24, 28, ""], [28, 32, ""], [32, 36, ""], [36, 40, ""]], "ring": [40]}, [{"k": "line", "lo": 0, "hi": 40, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40], "jumps": [[0, 4, "+4"], [4, 8, ""], [8, 12, ""], [12, 16, ""], [16, 20, ""], [20, 24, ""], [24, 28, ""], [28, 32, ""], [32, 36, ""], [36, 40, ""]], "ring": [40]}, {"k": "eq", "rows": ["10 × 4 = 40"]}], [{"k": "line", "lo": 0, "hi": 40, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40], "jumps": [[0, 4, "+4"], [4, 8, ""], [8, 12, ""], [12, 16, ""], [16, 20, ""], [20, 24, ""], [24, 28, ""], [28, 32, ""], [32, 36, ""], [36, 40, ""]], "ring": [40]}, {"k": "line", "lo": 0, "hi": 40, "step": 8, "lab": [0, 8, 16, 24, 32, 40], "jumps": [[0, 8, "+8"], [8, 16, ""], [16, 24, ""], [24, 32, ""], [32, 40, ""]], "ring": [40]}], [{"k": "line", "lo": 0, "hi": 40, "step": 8, "lab": [0, 8, 16, 24, 32, 40], "jumps": [[0, 8, "+8"], [8, 16, ""], [16, 24, ""], [24, 32, ""], [32, 40, ""]], "ring": [40]}, {"k": "eq", "rows": ["5 × 8 = 40"]}], [{"k": "line", "lo": 0, "hi": 40, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40], "jumps": [[0, 4, "+4"], [4, 8, ""], [8, 12, ""], [12, 16, ""], [16, 20, ""], [20, 24, ""], [24, 28, ""], [28, 32, ""], [32, 36, ""], [36, 40, ""]], "ring": [40]}, {"k": "line", "lo": 0, "hi": 40, "step": 8, "lab": [0, 8, 16, 24, 32, 40], "jumps": [[0, 8, "+8"], [8, 16, ""], [16, 24, ""], [24, 32, ""], [32, 40, ""]], "ring": [40]}]]}
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick 8 groups of 8.",
+   "8 is 2 groups fewer than 10.",
+   "2 groups of 8 is 16.",
+   "So 8 × 8 = 80 − 16 = 64."
+  ],
+  "why": "Each group we take away is 8.",
+  "say": [
+   "1 group less is 8 less.",
+   "9 × 8",
+   "= 80 − 8 = 72"
+  ],
+  "answer": "9 × 8 = 80 − 8 = 72 · 8 × 8 = 80 − 16 = 64 · 7 × 8 = 80 − 24 = 56. Check: take away 8 for each group.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 8 = 80 − 8 = ?"]}]], "write": [{"k": "eq", "rows": ["? × 8 = 80 − 8 = ?"]}, {"k": "eq", "rows": ["? × 8 = 80 − 8 = ?"]}, {"k": "eq", "rows": ["? × 8 = 80 − 8 = ?"]}, {"k": "eq", "rows": ["9 × 8 = 80 − 8 = 72", "8 × 8 = 80 − 16 = 64", "7 × 8 = 80 − 24 = 56"]}]}
  }
 }

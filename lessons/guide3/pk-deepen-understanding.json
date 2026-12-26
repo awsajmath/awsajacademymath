@@ -15,8 +15,9 @@
   {"n": 13, "say": "Count all the legs; a fish has 0.", "ask": "How many legs in all?", "look_for": {"right": "2. The fish has 0, the hen has 2.", "mistake": "Counts the fins as legs."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "How many marbles did you touch?", "look_for": {"right": "5", "mistake": "Counts one marble 2 times."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "How many legs can you see?", "look_for": {"right": "4 boxes colored", "mistake": "Colors all the boxes."}},
-  {"n": 16, "say": "Let's check our answers.", "ask": "How many legs do 2 hens have?", "look_for": {"right": "1: 5 · 2: 4 boxes colored", "mistake": "Colors 2 boxes: one for each hen."}},
-  {"n": 17, "say": "Color 1 box for each marble.", "ask": "How many marbles in all?", "look_for": {"right": "6. There are 6 in all.", "mistake": "Says 5: misses a marble."}},
-  {"n": 18, "say": "Look at the boats.", "ask": "Which boat has the most marbles?", "look_for": {"right": "The middle boat (7 marbles).", "mistake": "Circles the bottom boat: its row looks the longest."}},
-  {"n": 19, "say": "Count the fish in the 2 bowls.", "ask": "How many fish in all?", "look_for": {"right": "7 (4 here and 3 there).", "mistake": "Circles 4: one bowl only."}}
+  {"n": 16, "say": "This boat holds 4. Your boat holds more.", "ask": "How many marbles are in your boat?", "look_for": {"right": "My boat holds more marbles. 5, 6, 7 or more marbles work.", "mistake": "Draws a bigger boat but only 4 marbles."}},
+  {"n": 17, "say": "Let's check our answers.", "ask": "How many legs do 2 hens have?", "look_for": {"right": "1: 5 · 2: 4 boxes colored · 3: My boat holds more marbles. 5, 6, 7 or more marbles work.", "mistake": "Colors 2 boxes: one for each hen."}},
+  {"n": 18, "say": "Color 1 box for each marble.", "ask": "How many marbles in all?", "look_for": {"right": "6. There are 6 in all.", "mistake": "Says 5: misses a marble."}},
+  {"n": 19, "say": "Look at the boats.", "ask": "Which boat has the most marbles?", "look_for": {"right": "The middle boat (7 marbles).", "mistake": "Circles the bottom boat: its row looks the longest."}},
+  {"n": 20, "say": "You can draw 1 animal or more.", "ask": "How many legs does it have? Do you need more?", "look_for": {"right": "2 children, or 1 child and 1 bird, also work.", "mistake": "Draws 4 animals, not 4 legs."}}
  ]}

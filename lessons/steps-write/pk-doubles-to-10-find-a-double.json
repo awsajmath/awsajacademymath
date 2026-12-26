@@ -452,27 +452,38 @@
   }
  },
  "youdo-5": {
-  "goal": "We find: 2 cards that make a double.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Count the dots on each card.",
-   "Which 2 cards are the same?",
-   "So circle both 5 cards. Double 5 is 10."
+   "Pick 4.",
+   "Show 4 fingers and 4 fingers.",
+   "Count them all: 8.",
+   "So 8 is double 4. Color 4 and 8."
   ],
-  "why": "A double is the same number 2 times.",
+  "why": "Double means the same number 2 times.",
   "say": [
-   "5 and 5: the same.",
-   "Double 5 is 10."
+   "Pick a small number.",
+   "Find its double.",
+   "8 is double 4.",
+   "Color 4 and 8."
   ],
-  "answer": "The two 5 cards make a double. Double 5 is 10.",
-  "pic": {
-   "fp": "15s379h",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -8, 292, 310], "marks": [["t", 59, 133, "?", "k", 21], ["t", 217, 133, "?", "k", 21], ["t", 59, 283, "?", "k", 21], ["t", 217, 283, "?", "k", 21]]},
-    {"k": "own", "crop": [-8, -8, 292, 310], "marks": [["t", 59, 133, "2", "k", 30], ["t", 217, 133, "5", "k", 30], ["t", 59, 283, "3", "k", 30], ["t", 217, 283, "5", "k", 30]]},
-    {"k": "own", "crop": [-8, -8, 292, 310], "marks": [["t", 59, 133, "2", "k", 30], ["t", 217, 133, "5", "b", 30], ["t", 59, 283, "3", "k", 30], ["t", 217, 283, "5", "b", 30], ["path", "M171 -1h92a14 14 0 0 1 14 14v92a14 14 0 0 1 -14 14h-92a14 14 0 0 1 -14 -14v-92a14 14 0 0 1 14 -14Z", "b"], ["path", "M171 147h92a14 14 0 0 1 14 14v92a14 14 0 0 1 -14 14h-92a14 14 0 0 1 -14 -14v-92a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "8 is double 4. Color 4 and 8. 3 and 6, and 5 and 10, also work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M487 3h66v82h-66z", "y"], ["t", 520.0, 44, "4", "k", 36], ["paint", "M167 3h66v82h-66z", "y"], ["t", 200.0, 44, "8", "k", 36]]}]}
+ },
+ "youdo-6": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Color 4 fingers on one hand.",
+   "Color 4 fingers on the other hand.",
+   "Count them all: 8.",
+   "So double 4 is 8."
+  ],
+  "why": "The same number on both hands is a double.",
+  "say": [
+   "Make a double.",
+   "Then count all the colored fingers.",
+   "Double 4 is 8."
+  ],
+  "answer": "Double 4 is 8. 1, 2, 3 or 5 on each hand also works.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M177.08 152.3L185.97 63.75A17 17 0 0 1 219.8 67.14L210.92 155.7z", "r"], ["paint", "M141.01 149.49L144.22 42.54A17 17 0 0 1 178.2 43.56L174.99 150.51z", "r"], ["paint", "M105.01 150.68L101.13 53.76A17 17 0 0 1 135.11 52.4L138.99 149.32z", "r"], ["paint", "M69.17 158.37L59.54 90.05A17 17 0 0 1 93.21 85.3L102.83 153.63z", "r"], ["paint", "M462.92 152.3L454.03 63.75A17 17 0 0 0 420.2 67.14L429.08 155.7z", "r"], ["paint", "M498.99 149.49L495.78 42.54A17 17 0 0 0 461.8 43.56L465.01 150.51z", "r"], ["paint", "M534.99 150.68L538.87 53.76A17 17 0 0 0 504.89 52.4L501.01 149.32z", "r"], ["paint", "M570.83 158.37L580.46 90.05A17 17 0 0 0 546.79 85.3L537.17 153.63z", "r"]]}]}
  }
 }

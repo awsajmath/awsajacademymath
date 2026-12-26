@@ -432,5 +432,37 @@
   "answer": "4 squares left; 2 squares down.",
   "keep": [{"k": "own", "marks": [["ring", 326, 70, 60, 60], ["ring", 70, 198, 60, 60]], "crop": [-20, 0, 412, 264]}, {"k": "own", "marks": [["path", "M352,78 Q324,34 296,78 M296.2,69 L296,78 L304.1,74.1", "o"], ["t", 313, 45, "1", "k", 24], ["path", "M288,78 Q260,34 232,78 M232.2,69 L232,78 L240.1,74.1", "o"], ["t", 249, 45, "2", "k", 24], ["path", "M224,78 Q196,34 168,78 M168.2,69 L168,78 L176.1,74.1", "o"], ["t", 185, 45, "3", "k", 24], ["path", "M160,78 Q132,34 104,78 M104.2,69 L104,78 L112.1,74.1", "o"], ["t", 121, 45, "4", "k", 24]], "crop": [-20, 0, 412, 264]}, {"k": "own", "marks": [["path", "M352,78 Q324,34 296,78 M296.2,69 L296,78 L304.1,74.1", "o"], ["t", 313, 45, "1", "k", 24], ["path", "M288,78 Q260,34 232,78 M232.2,69 L232,78 L240.1,74.1", "o"], ["t", 249, 45, "2", "k", 24], ["path", "M224,78 Q196,34 168,78 M168.2,69 L168,78 L176.1,74.1", "o"], ["t", 185, 45, "3", "k", 24], ["path", "M160,78 Q132,34 104,78 M104.2,69 L104,78 L112.1,74.1", "o"], ["t", 121, 45, "4", "k", 24], ["path", "M78,104 Q34,132 78,160 M74.1,151.9 L78,160 L69,159.8", "o"], ["t", 39, 145, "1", "k", 24], ["path", "M78,168 Q34,196 78,224 M74.1,215.9 L78,224 L69,223.8", "o"], ["t", 39, 209, "2", "k", 24]], "crop": [-20, 0, 412, 264]}, {"k": "own", "marks": [["path", "M352,78 Q324,34 296,78 M296.2,69 L296,78 L304.1,74.1", "o"], ["t", 313, 45, "1", "k", 24], ["path", "M288,78 Q260,34 232,78 M232.2,69 L232,78 L240.1,74.1", "o"], ["t", 249, 45, "2", "k", 24], ["path", "M224,78 Q196,34 168,78 M168.2,69 L168,78 L176.1,74.1", "o"], ["t", 185, 45, "3", "k", 24], ["path", "M160,78 Q132,34 104,78 M104.2,69 L104,78 L112.1,74.1", "o"], ["t", 121, 45, "4", "k", 24], ["path", "M78,104 Q34,132 78,160 M74.1,151.9 L78,160 L69,159.8", "o"], ["t", 39, 145, "1", "k", 24], ["path", "M78,168 Q34,196 78,224 M74.1,215.9 L78,224 L69,223.8", "o"], ["t", 39, 209, "2", "k", 24], ["t", 196.0, 284, "4 squares left, 2 squares down", "b", 26]], "crop": [-20, 0, 412, 302]}],
   "seePics": [{"k": "own", "marks": [["ring", 326, 70, 60, 60], ["ring", 70, 198, 60, 60]], "crop": [-20, 0, 412, 264]}, {"k": "own", "marks": [["path", "M352,78 Q324,34 296,78 M296.2,69 L296,78 L304.1,74.1", "o"], ["t", 313, 45, "1", "k", 24], ["path", "M288,78 Q260,34 232,78 M232.2,69 L232,78 L240.1,74.1", "o"], ["t", 249, 45, "2", "k", 24], ["path", "M224,78 Q196,34 168,78 M168.2,69 L168,78 L176.1,74.1", "o"], ["t", 185, 45, "3", "k", 24], ["path", "M160,78 Q132,34 104,78 M104.2,69 L104,78 L112.1,74.1", "o"], ["t", 121, 45, "?", "r", 24], ["path", "M78,104 Q34,132 78,160 M74.1,151.9 L78,160 L69,159.8", "o"], ["t", 39, 145, "1", "k", 24], ["path", "M78,168 Q34,196 78,224 M74.1,215.9 L78,224 L69,223.8", "o"], ["t", 39, 209, "?", "r", 24]], "crop": [-20, 0, 412, 264]}, {"k": "own", "marks": [["path", "M352,78 Q324,34 296,78 M296.2,69 L296,78 L304.1,74.1", "o"], ["t", 313, 45, "1", "k", 24], ["path", "M288,78 Q260,34 232,78 M232.2,69 L232,78 L240.1,74.1", "o"], ["t", 249, 45, "2", "k", 24], ["path", "M224,78 Q196,34 168,78 M168.2,69 L168,78 L176.1,74.1", "o"], ["t", 185, 45, "3", "k", 24], ["path", "M160,78 Q132,34 104,78 M104.2,69 L104,78 L112.1,74.1", "o"], ["t", 121, 45, "?", "r", 24], ["path", "M78,104 Q34,132 78,160 M74.1,151.9 L78,160 L69,159.8", "o"], ["t", 39, 145, "1", "k", 24], ["path", "M78,168 Q34,196 78,224 M74.1,215.9 L78,224 L69,223.8", "o"], ["t", 39, 209, "?", "r", 24], ["t", 196.0, 284, "? squares left, ? squares down", "r", 26]], "crop": [-20, 0, 412, 302]}]
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Move 2 squares right.",
+   "Move 1 square up.",
+   "The counter is on the star.",
+   "So one way is 2 right, then 1 up."
+  ],
+  "why": "You can do the 2 moves in a different order.",
+  "say": [
+   "Move right first, or move up first.",
+   "2 squares right, then 1 square up"
+  ],
+  "answer": "2 squares right, then 1 square up · 1 square up, then 2 squares right. Longer ways also work. Check each move on the grid.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 squares right, then ? square ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2 squares right, then ? square ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M239 263L357 263L357 219M367 233L357 219L347 233", "r"], ["path", "M209 233L209 189L325 189M311 179L325 189L311 199", "b"]]}, {"k": "eq", "rows": ["2 squares right, then 1 square up", "1 square up, then 2 squares right"]}]]}
+ },
+ "youdo-10": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Move 2 squares left. Draw a dot.",
+   "Go back. Move 2 squares right. Draw a dot.",
+   "Go back. Do the same for up and down.",
+   "So there are 4 dots."
+  ],
+  "why": "There are 4 directions, so there are 4 stops.",
+  "say": [
+   "Start at the counter each time.",
+   "There are 4 dots."
+  ],
+  "answer": "4 dots: 1 left, 1 right, 1 up, 1 down.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M199 193a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "b"], ["paint", "M415 193a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "b"], ["paint", "M307 85a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "b"], ["paint", "M307 301a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "b"]]}]}
  }
 }

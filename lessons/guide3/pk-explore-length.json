@@ -15,8 +15,9 @@
   {"n": 13, "say": "Hold the key.", "ask": "Long or short?", "look_for": {"right": "The key goes in the short box.", "mistake": "Puts the key in long: puts every object in one box."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "Which one goes farther across?", "look_for": {"right": "the snake (the bottom one)", "mistake": "Mixes up long and short."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "Is the train long or short?", "look_for": {"right": "the train to long", "mistake": "Mixes up long and short."}},
-  {"n": 16, "say": "Let's check our answers.", "ask": "Where does the key go?", "look_for": {"right": "1: the snake · 2: the train to long; the key to short", "mistake": "Matches the key to long."}},
-  {"n": 17, "say": "Point to the long one, then the short one.", "ask": "Which one is long?", "look_for": {"right": "The scarf is long. The clip is short.", "mistake": "Swaps long and short."}},
-  {"n": 18, "say": "I look from end to end.", "ask": "Which object is long?", "look_for": {"right": "The stick is long.", "mistake": "Circles the clip: picks the top one, not the long one."}},
-  {"n": 19, "say": "Draw a long worm and a short worm.", "ask": "Which worm is long?", "look_for": {"right": "One long worm and one short worm drawn.", "mistake": "Draws 2 worms the same length."}}
+  {"n": 16, "say": "Look around our classroom. Put the 2 things together.", "ask": "Which one is long? Which one is short?", "look_for": {"right": "The ruler is long and the clip is short. A table and a crayon also work.", "mistake": "Draws 1 big thing and 1 small thing, not long and short."}},
+  {"n": 17, "say": "Let's check our answers.", "ask": "Where does the key go?", "look_for": {"right": "1: the snake · 2: the train to long; the key to short · 3: The ruler is long and the clip is short. A table and a crayon also work.", "mistake": "Matches the key to long."}},
+  {"n": 18, "say": "Point to the long one, then the short one.", "ask": "Which one is long?", "look_for": {"right": "The scarf is long. The clip is short.", "mistake": "Swaps long and short."}},
+  {"n": 19, "say": "I look from end to end.", "ask": "Which object is long?", "look_for": {"right": "The stick is long.", "mistake": "Circles the clip: picks the top one, not the long one."}},
+  {"n": 20, "say": "Draw a long worm and a short worm.", "ask": "Which worm is long?", "look_for": {"right": "One long worm and one short worm drawn.", "mistake": "Draws 2 worms the same length."}}
  ]}

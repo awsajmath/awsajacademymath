@@ -535,5 +535,39 @@
     ["So count the jumps. Circle 10, 100 or 1,000.", [{"k": "line", "lo": 0, "hi": 3, "step": 0.3, "lab": [0, 0.3, 3], "jumps": [[0.0, 0.3, "0.3"], [0.3, 0.6, "0.3"], [0.6, 0.9, "0.3"], [0.9, 1.2, "0.3"], [1.2, 1.5, "0.3"], [1.5, 1.8, "0.3"], [1.8, 2.1, "0.3"], [2.1, 2.4, "0.3"], [2.4, 2.7, "0.3"], [2.7, 3.0, "0.3"]]}, {"k": "cards", "items": ["10", "100", "1,000"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Choose × 100. The digits move 2 places left.",
+   "Pick 2.35.",
+   "2.35 × 100 = 235.",
+   "So 235 works. It is between 100 and 500."
+  ],
+  "why": "Each × 10 moves every digit 1 place left.",
+  "say": [
+   "The digits move left.",
+   "Count the zeros.",
+   "2.35 × 100 = 235"
+  ],
+  "answer": "2.35 × 100 = 235 · 14.62 × 10 = 146.2. Many answers work. Check that the product is between 100 and 500.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 100 = ?"]}]], "write": [{"k": "eq", "rows": ["? × 100 = ?"]}, {"k": "eq", "rows": ["2.35 × 100 = ?"]}, {"k": "eq", "rows": ["2.35 × 100 = 235"]}, {"k": "eq", "rows": ["2.35 × 100 = 235", "14.62 × 10 = 146.2"]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "The 5 must end in the tens place.",
+   "× 100 moves it 2 places left.",
+   "2 places right of tens is tenths. Pick 2.5.",
+   "So 2.5 × 100 = 250."
+  ],
+  "why": "Tenths × 100 become tens.",
+  "say": [
+   "Think where the 5",
+   "was before it moved.",
+   "2.5 × 100 = 250"
+  ],
+  "answer": "2.5 × 100 = 250 · 13.58 × 100 = 1,358. The first number must have a 5 in the tenths place.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 100 = ?"]}]], "write": [{"k": "eq", "rows": ["? × 100 = ?"]}, {"k": "eq", "rows": ["? × 100 = ?"]}, {"k": "eq", "rows": ["2.5 × 100 = ?"]}, {"k": "eq", "rows": ["2.5 × 100 = 250", "13.58 × 100 = 1,358"]}]}
  }
 }

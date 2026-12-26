@@ -346,37 +346,21 @@
   "fill": ["5"]
  },
  "youdo-6": {
-  "goal": "We decide: is it 12 o’clock?",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "The long hand points to 12. It is o’clock.",
-   "The short hand tells the hour.",
-   "The short hand does not point to 12.",
-   "So circle False. The short hand points to 4. It is 4 o’clock."
+   "The minute hand is on 12. It is an o’clock time.",
+   "The hour hand can point to any number.",
+   "Put the hour hand on 2.",
+   "So it could be 2 o’clock."
   ],
-  "why": "Talal read the long hand. The short hand tells the hour.",
+  "why": "Every o’clock time has the minute hand on 12.",
   "say": [
-   "Long hand on 12: o’clock.",
-   "Short hand on 4.",
-   "It is 4 o’clock."
+   "The minute hand is on 12.",
+   "Pick any hour.",
+   "It could be 2 o’clock."
   ],
-  "answer": "False. It is 4 o’clock.",
-  "pic": {
-   "fp": "8gd6tx",
-   "make": [
-    ["Set a clock to 11 o’clock.", {"k": "gk", "p": [["row", ["clk", 11, 0, {"lab": "11 o’clock"}]]]}],
-    ["Turn the long hand all the way around. What time is it?", {"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60], "lab": "?"}]]]}],
-    ["It is 12 o’clock, the time Talal says. Both hands are on 12.", {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "12 o’clock"}]]]}],
-    ["Look at the card clock. Is it the same as your clock?", [{"k": "own", "h": 200}, {"k": "gk", "p": [["row", ["clk", 12, 0, {"r": 70, "lab": "12 o’clock"}]]]}]]
-   ],
-   "see": [
-    ["Look at the clock. Talal says it is 12 o’clock.", {"k": "own"}],
-    ["Look at the long red hand. Where does it point?", {"k": "own", "crop": [-2, -2, 204, 236], "marks": [["path", "M90,48 L90,91 L110,91 L110,48", "g"]]}],
-    ["It points to 12. This tells us it is o’clock.", {"k": "own", "crop": [-2, -2, 204, 236], "marks": [["path", "M87.0,19.0 h26 v26 h-26 Z", "g"]]}],
-    ["The short blue hand tells the hour. Follow it with your finger.", {"k": "own", "crop": [-2, -2, 204, 236], "marks": [["path", "M112.8,95.8 L144.8,114.3 L134.8,131.7 L102.8,113.2 Z", "g"]]}],
-    ["So write the hour. Circle True or False.", [{"k": "own", "h": 210}, {"k": "gk", "p": [["eq", "[?] o’clock", 36], ["opt", ["True", "False"]]]}]]
-   ]
-  },
-  "fill": ["4"]
+  "answer": "It could be 2 o’clock · It could be 6 o’clock · It could be 10 o’clock. All 12 o’clock times are right: 1 to 12.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["It could be ? o’clock."]}]], "write": [{"k": "eq", "rows": ["It could be ? o’clock."]}, {"k": "eq", "rows": ["It could be ? o’clock."]}, {"k": "eq", "rows": ["It could be 2 o’clock."]}, {"k": "eq", "rows": ["It could be 2 o’clock.", "It could be 6 o’clock.", "It could be 10 o’clock."]}]}
  },
  "youdo-4": {
   "goal": "We find: the time that comes next.",
@@ -499,5 +483,22 @@
   "fill": [
    "7"
   ]
+ },
+ "youdo-9": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "I am at school at 9 o’clock.",
+   "Draw the minute hand to 12.",
+   "Draw the hour hand to 9.",
+   "So it is 9 o’clock."
+  ],
+  "why": "At o’clock, the minute hand points to 12.",
+  "say": [
+   "Put the minute hand on 12.",
+   "Pick the hour.",
+   "It is 9 o’clock."
+  ],
+  "answer": "It is 9 o’clock · It is 11 o’clock. Any o’clock time in our school day is right.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["line", 172.0, 134, 107.0, 134.0, "b"], ["line", 172.0, 134, 172.0, 32.599999999999994, "r"], ["line", 468.0, 134, 435.5, 77.7083487540115, "b"], ["line", 468.0, 134, 468.0, 32.599999999999994, "r"]]}, {"k": "eq", "rows": ["It is 9 o’clock.", "It is 11 o’clock."]}]]}
  }
 }

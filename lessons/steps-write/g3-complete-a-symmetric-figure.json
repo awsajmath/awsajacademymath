@@ -406,45 +406,22 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the 4 partner squares on the other side of the diagonal line.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Row 2, first square: 2 across to the line, then 2 down. Shade it.",
-   "Row 1: 2 across, then 2 down.",
-   "Row 2, last square: 4 across, then 4 down.",
-   "Row 4: 1 across, then 1 down.",
-   "So shade 4 squares: column 1 row 3, column 2 row 4, column 2 row 6 and column 4 row 5."
+   "Shade 3 squares on 1 side.",
+   "Count from each square to the mirror line.",
+   "Count the same distance on the other side.",
+   "So 3 more squares are shaded, and both sides match."
   ],
-  "why": "Each square and its partner are the same distance from the mirror line.",
+  "why": "A reflection is the same distance from the mirror line.",
   "say": [
-   "Count across to the line.",
-   "Count the same number down.",
-   "Shade the partner square."
+   "Each square and its reflection",
+   "are the same distance from the line.",
+   "3 more squares are shaded,",
+   "and both sides match."
   ],
-  "answer": "Shade 4 squares: column 1 row 3, column 2 row 4, column 2 row 6 and column 4 row 5.",
-  "pic": {
-   "fp": "qlq6xu",
-   "make": [
-    ["Put a counter on each blue square.", {"k": "own", "marks": [["dot", 162, 74, "o"], ["dot", 118, 30, "o"], ["dot", 250, 74, "o"], ["dot", 206, 162, "o"]]}],
-    ["Fold the paper on the diagonal line. The top part comes down on the bottom part.", {"k": "own", "marks": [["dot", 162, 74, "o"], ["dot", 118, 30, "o"], ["dot", 250, 74, "o"], ["dot", 206, 162, "o"], ["arrow", 206, 74, 74, 206, "r"]]}],
-    ["Push a pencil through the paper at this counter. Open the paper. Find the hole.", {"k": "own", "marks": [["dot", 162, 74, "o"], ["dot", 118, 30, "o"], ["dot", 250, 74, "o"], ["dot", 206, 162, "o"], ["dot", 74, 162, "r"], ["ring", 142, 54, 40, 40]]}],
-    ["Do this for the other 3 counters. Mark each hole.", {"k": "own", "marks": [["dot", 162, 74, "o"], ["dot", 118, 30, "o"], ["dot", 250, 74, "o"], ["dot", 206, 162, "o"], ["dot", 74, 162, "r"]]}]
-   ],
-   "see": [
-    ["Look at the grid. The mirror line goes from corner to corner.", {"k": "own"}],
-    ["Start at this square. Go 2 squares across to the line. Then go 2 squares down.", {"k": "own", "marks": [["ring", 142, 54, 40, 40], ["arrow", 162, 74, 78, 74, "r"], ["arrow", 74, 78, 74, 156, "r"]]}],
-    ["Shade the square where you stop. This is the partner square.", {"k": "own", "marks": [["ring", 142, 54, 40, 40], ["fill", 52, 140, 44, 44, "o"], ["arrow", 162, 74, 78, 74, "r"], ["arrow", 74, 78, 74, 156, "r"]]}],
-    ["Do the top square. Go 2 across to the line. How many squares do you go down?", {"k": "own", "marks": [["fill", 52, 140, 44, 44, "o"], ["ring", 98, 10, 40, 40], ["arrow", 118, 30, 34, 30, "r"], ["t", 30, 82, "?", "r", 24]]}],
-    ["So do the same for each blue square. Shade 4 partner squares in all.", {"k": "own", "marks": [["fill", 52, 140, 44, 44, "o"]]}]
-   ],
-   "write": [
-    {"k": "own", "marks": [["ring", 142, 54, 40, 40], ["arrow", 162, 74, 78, 74, "r"], ["arrow", 74, 78, 74, 148, "r"], ["t", 74, 165, "?", "r", 24]]},
-    {"k": "own", "marks": [["fill", 52, 140, 44, 44, "o"], ["ring", 98, 10, 40, 40], ["arrow", 118, 30, 34, 30, "r"], ["arrow", 30, 34, 30, 104, "r"], ["t", 30, 121, "?", "r", 24]]},
-    {"k": "own", "marks": [["fill", 52, 140, 44, 44, "o"], ["fill", 8, 96, 44, 44, "o"], ["ring", 230, 54, 40, 40], ["arrow", 250, 74, 78, 74, "r"], ["arrow", 74, 78, 74, 236, "r"], ["t", 74, 253, "?", "r", 24]]},
-    {"k": "own", "marks": [["fill", 52, 140, 44, 44, "o"], ["fill", 8, 96, 44, 44, "o"], ["fill", 52, 228, 44, 44, "o"], ["ring", 186, 142, 40, 40], ["arrow", 206, 162, 166, 162, "r"], ["arrow", 162, 166, 162, 186, "r"], ["t", 162, 209, "?", "r", 24]]},
-    {"k": "own", "marks": [["fill", 52, 140, 44, 44, "o"], ["fill", 8, 96, 44, 44, "o"], ["fill", 52, 228, 44, 44, "o"], ["fill", 140, 184, 44, 44, "o"]]}
-   ]
-  },
-  "note": "Count columns from the left and rows from the top, starting at 1."
+  "answer": "3 more squares are shaded, and both sides match. Check: 6 squares in all. Fold on the line: they match.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["fill", 265.0, 3.0, 55.0, 55.0, "b"], ["fill", 320.0, 58.0, 55.0, 55.0, "b"], ["fill", 375.0, 58.0, 55.0, 55.0, "b"], ["fill", 155.0, 113.0, 55.0, 55.0, "r"], ["fill", 210.0, 168.0, 55.0, 55.0, "r"], ["fill", 210.0, 223.0, 55.0, 55.0, "r"]]}]}
  },
  "youdo-4": {
   "goal": "We find: the name of the whole shape.",
@@ -513,5 +490,23 @@
     ["So circle each pattern where the 2 sides match in every row.", [{"k": "own"}, {"k": "cards", "items": ["A", "B", "C"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Put 2 vertices on the left: 2 squares from the line.",
+   "Reflect them: 2 squares on the right.",
+   "Join the 4 vertices. It is a rectangle.",
+   "So the rectangle has 4 sides and is symmetrical."
+  ],
+  "why": "The 2 halves match when we fold on the mirror line.",
+  "say": [
+   "Draw half of the shape first.",
+   "Then reflect it.",
+   "The rectangle has 4 sides",
+   "and is symmetrical."
+  ],
+  "answer": "The rectangle has 4 sides and is symmetrical. Example: a rectangle and a rhombus. A square works too.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M53 55L249 55L249 153L53 153z", "b"], ["path", "M489 30.5L538 128.5L489 226.5L440 128.5z", "b"]]}]}
  }
 }

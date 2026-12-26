@@ -298,21 +298,21 @@
   "answer": "False: the lines are always the same distance apart, so they are parallel."
  },
  "youdo-7": {
-  "goal": "We find: the shape with 2 pairs of parallel sides.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Look at the opposite sides of each shape.",
-   "Mark sides that keep the same gap with arrows.",
-   "C: only 1 pair of parallel sides.",
-   "B: top and bottom, left and right. 2 pairs.",
-   "So circle B, the rectangle."
+   "Draw 2 parallel lines the same length. Join the ends. It is a rectangle.",
+   "Draw a long line and a short line that are parallel.",
+   "Join the ends.",
+   "So both shapes have parallel sides."
   ],
-  "why": "In the rectangle, top and bottom keep the same gap, and so do left and right: 2 pairs.",
+  "why": "Parallel sides are always the same distance apart.",
   "say": [
-   "Parallel sides keep the same gap.",
-   "Top and bottom, left and right.",
-   "B has 2 pairs."
+   "Draw 2 parallel lines first.",
+   "Then join the ends.",
+   "Both shapes have parallel sides."
   ],
-  "answer": "B, the rectangle, has 2 pairs of parallel sides."
+  "answer": "Both shapes have parallel sides. Squares, rectangles and other shapes with parallel sides are right.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M66.15 60.15L250.77 60.15L250.77 198.62L66.15 198.62z", "r"], ["path", "M343.08 198.62L573.85 198.62L527.69 60.15L389.23 60.15z", "b"]]}]}
  },
  "warm-3": {
   "goal": "We find: the seconds in 1 minute.",
@@ -420,5 +420,21 @@
     ["So does the line go like the floor or like the flag pole? Circle the word.", [{"k": "own", "h": 110}, {"k": "cards", "items": [["horizontal", "like the floor"], ["vertical", "like a flag pole"]]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 2 lines that go across. Keep them the same distance apart.",
+   "Draw 1 line straight up and down through both.",
+   "Check the corners: they are right angles.",
+   "So the third line is perpendicular to both."
+  ],
+  "why": "Parallel lines go the same way, so 1 line can cross both squarely.",
+  "say": [
+   "Draw the 2 parallel lines first.",
+   "The third line is perpendicular to both."
+  ],
+  "answer": "The third line is perpendicular to both. Check: 2 lines never meet. The third makes square corners.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M133.33 67.33L506.67 67.33", "b"], ["path", "M133.33 227.33L506.67 227.33", "b"], ["path", "M293.33 14L293.33 334", "r"], ["path", "M293.33 86L312 86L312 67.33", "k"], ["path", "M293.33 246L312 246L312 227.33", "k"]]}]}
  }
 }

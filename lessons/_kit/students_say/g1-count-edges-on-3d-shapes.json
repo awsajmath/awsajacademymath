@@ -28,6 +28,8 @@
   "a5936a8d37": "Count the *edges*, / not the faces. | 4 + 4 = [8], [not] 10. / I circle [No].",
   "0619e2d8ff": "9 is [odd]. / A triangular prism / has 9 edges. | It is [false].",
   "b180eae7e3": "I count the *top*, / the bottom, then the sides. | 6 + 6 + 6 = [18]. / The prism has [18] edges.",
-  "30ecd7a235": "An *edge* is where / a flat face meets / the curved surface. | A cone has / [1] curved edge."
+  "30ecd7a235": "An *edge* is where / a flat face meets / the curved surface. | A cone has / [1] curved edge.",
+  "f3c166a476": "Count: top, bottom, then sides. | It could be [A, C or D].",
+  "255f76fba5": "Pick 2 shapes. / Count the *edges* on both. | A [cube] has more edges / than a [sphere]."
  }
 }

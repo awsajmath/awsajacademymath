@@ -165,15 +165,24 @@
   },
   {
    "n": 19,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "Is 3 ÷ 0.5 equal to 1.5?",
+   "say": "There are 6 groups. Pick the size of 1 group.",
+   "ask": "How much are 6 groups of 0.2?",
    "look_for": {
-    "right": "1: 2 · 2: 4 · 3: 27 ÷ 9 = 3 · 4: No. There are 2 halves in each whole, so 6 halves in 3. 3 ÷ 0.5 = 6.",
-    "mistake": "Says yes to Bilal: halves 3 instead of counting the halves in 3."
+    "right": "1.2 ÷ 0.2 = 6 · 1.8 ÷ 0.3 = 6 · 3 ÷ 0.5 = 6. Check: 6 × the divisor = the first number.",
+    "mistake": "Writes 12 ÷ 0.2, but that is 60."
    }
   },
   {
    "n": 20,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Is 3 ÷ 0.5 equal to 1.5?",
+   "look_for": {
+    "right": "1: 2 · 2: 4 · 3: 27 ÷ 9 = 3 · 4: No. There are 2 halves in each whole, so 6 halves in 3. 3 ÷ 0.5 = 6. · 5: 1.2 ÷ 0.2 = 6 · 1.8 ÷ 0.3 = 6 · 3 ÷ 0.5 = 6. Check: 6 × the divisor = the first number.",
+    "mistake": "Says yes to Bilal: halves 3 instead of counting the halves in 3."
+   }
+  },
+  {
+   "n": 21,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 24 ÷ 3?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Count the color groups.",
    "ask": "What is 0.36 ÷ 0.12?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Make whole numbers first.",
    "ask": "Is 1.5 ÷ 0.5 equal to 0.3?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Multiply both by 10.",
    "ask": "What is 60 ÷ 2?",
    "look_for": {
@@ -209,12 +218,12 @@
    }
   },
   {
-   "n": 24,
-   "say": "Find the money left, then divide.",
-   "ask": "How many stickers can Sara buy?",
+   "n": 25,
+   "say": "Make the divisor a whole number first.",
+   "ask": "How many 0.5s are in 3?",
    "look_for": {
-    "right": "5 − 2.20 = QR 2.80. 2.80 ÷ 0.35 = 280 ÷ 35 = 8 stickers",
-    "mistake": "Dividing QR 5 by 0.35 and forgetting the pen."
+    "right": "QR 3 ÷ QR 0.50 = 6 stickers · QR 3 ÷ QR 0.30 = 10 stickers · QR 3 ÷ QR 0.60 = 5 stickers. With QR 0.40 and QR 0.70, some money is left.",
+    "mistake": "Picks QR 0.40, but 30 ÷ 4 is not a whole number."
    }
   }
  ]

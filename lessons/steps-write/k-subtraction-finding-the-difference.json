@@ -192,23 +192,20 @@
   "seePics": [{"k": "gk", "p": ["t", "Find how many marbles Khawla has.", "k", 26]}, {"k": "story", "nums": ["6", "2"], "q": "Find how many marbles Khawla has."}, {"k": "bar", "rows": [{"lab": "Hamad", "parts": [[6, "6", "r"]]}, {"lab": "Khawla", "parts": [[4, "?", "o", "d"], [2, "2", "o", "x"]]}]}, [{"k": "bar", "rows": [{"lab": "Hamad", "parts": [[6, "6", "r"]]}, {"lab": "Khawla", "parts": [[4, "?", "o", "d"], [2, "2", "o", "x"]]}]}, {"k": "eq", "rows": ["6 − 2 = ?"]}], [{"k": "bar", "rows": [{"lab": "Hamad", "parts": [[6, "6", "r"]]}, {"lab": "Khawla", "parts": [[4, "?", "o", "d"], [2, "2", "o", "x"]]}]}, {"k": "eq", "rows": ["6 − 2 = ?"]}]]
  },
  "youdo-6": {
-  "goal": "We find: how many marbles Khawla has.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Read it two times. Teacher reads, class says it back.",
-   "Circle 12 and 4.",
-   "Draw a Compare bar. Hamad’s bar is 12. Khawla’s bar is 4 shorter. Khawla’s bar is the ? box.",
-   "Khawla has 4 fewer: 12 − 4.",
-   "So 12 − 4 = 8. Khawla has 8 marbles."
+   "Sara could have 2 fewer: 8 − 2 = 6.",
+   "Sara could have 2 more: 8 and 2 more is 10.",
+   "So Sara has 6 cars or 10 cars."
   ],
-  "why": "The bar we find is shorter. A part of the long bar is missing. Check: 4 + 8 = 12.",
+  "why": "A difference can go both ways: fewer or more.",
   "say": [
-   "A part is missing.",
-   "12 − 4 = 8.",
-   "Khawla has 8 marbles."
+   "Sara can have fewer",
+   "or more than Ali.",
+   "Sara has 6 cars."
   ],
-  "answer": "8. 12 − 4 = 8.",
-  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"lab": "Hamad", "parts": [[12, "12", "r"]]}, {"lab": "Khawla", "parts": [[8, "8", "b"], [4, "4", "o", "x"]]}]}, {"k": "eq", "rows": ["12 − 4 = 8"]}]],
-  "seePics": [{"k": "gk", "p": ["t", "Find how many marbles Khawla has.", "k", 26]}, {"k": "story", "nums": ["12", "4"], "q": "Find how many marbles Khawla has."}, {"k": "bar", "rows": [{"lab": "Hamad", "parts": [[12, "12", "r"]]}, {"lab": "Khawla", "parts": [[8, "?", "o", "d"], [4, "4", "o", "x"]]}]}, [{"k": "bar", "rows": [{"lab": "Hamad", "parts": [[12, "12", "r"]]}, {"lab": "Khawla", "parts": [[8, "?", "o", "d"], [4, "4", "o", "x"]]}]}, {"k": "eq", "rows": ["12 − 4 = ?"]}], [{"k": "bar", "rows": [{"lab": "Hamad", "parts": [[12, "12", "r"]]}, {"lab": "Khawla", "parts": [[8, "?", "o", "d"], [4, "4", "o", "x"]]}]}, {"k": "eq", "rows": ["12 − 4 = ?"]}]]
+  "answer": "Sara has 6 cars · Sara has 10 cars. 6 and 10 are the only answers.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Sara has 6 cars."]}]], "write": [{"k": "eq", "rows": ["Sara has 6 cars."]}, {"k": "eq", "rows": ["Sara has 6 cars."]}, {"k": "eq", "rows": ["Sara has 6 cars.", "Sara has 10 cars."]}]}
  },
  "pre-2": {
   "goal": "We find: 5, 6, 7, ?",
@@ -503,5 +500,22 @@
   "answer": "6. 9 − 3 = 6.",
   "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"lab": "Aisha", "parts": [[9, "9", "r"]]}, {"lab": "Yousef", "parts": [[6, "6", "b"], [3, "3", "o", "x"]]}]}, {"k": "eq", "rows": ["9 − 3 = 6"]}]],
   "seePics": [{"k": "gk", "p": ["t", "Find how many balls Yousef has.", "k", 26]}, {"k": "story", "nums": ["9", "3"], "q": "Find how many balls Yousef has."}, {"k": "bar", "rows": [{"lab": "Aisha", "parts": [[9, "9", "r"]]}, {"lab": "Yousef", "parts": [[6, "?", "o", "d"], [3, "3", "o", "x"]]}]}, [{"k": "bar", "rows": [{"lab": "Aisha", "parts": [[9, "9", "r"]]}, {"lab": "Yousef", "parts": [[6, "?", "o", "d"], [3, "3", "o", "x"]]}]}, {"k": "eq", "rows": ["9 − 3 = ?"]}], [{"k": "bar", "rows": [{"lab": "Aisha", "parts": [[9, "9", "r"]]}, {"lab": "Yousef", "parts": [[6, "?", "o", "d"], [3, "3", "o", "x"]]}]}, {"k": "eq", "rows": ["9 − 3 = ?"]}]]
+ },
+ "youdo-9": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 2 dots in each row.",
+   "Draw 3 more dots in row A.",
+   "Row A has 5. Row B has 2.",
+   "So the difference is 5 − 2 = 3."
+  ],
+  "why": "The difference is how many more.",
+  "say": [
+   "Draw the same in both rows.",
+   "Draw 3 more in A.",
+   "5 − 2 = 3"
+  ],
+  "answer": "5 − 2 = 3. Row A has 3 more than row B.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? − 2 = 3"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? − 2 = 3"]}], [{"k": "own"}, {"k": "eq", "rows": ["? − 2 = 3"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M438.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M490.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}, {"k": "eq", "rows": ["5 − 2 = 3"]}]]}
  }
 }

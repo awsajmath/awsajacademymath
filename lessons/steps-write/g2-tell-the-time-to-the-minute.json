@@ -437,5 +437,39 @@
   "answer": "The long hand points to 10. The short hand is between 4 and 5.",
   "ask": "Draw the hands. Show the time 4:50.",
   "pic": {"fp": "1udar6e", "first": true, "make": [["Read the card. The time is 4:50. Take a clock with 2 hands.", {"k": "own", "marks": [], "crop": [-4, -8, 544, 280], "h": 300}], ["Start at 4 o'clock. Short hand on 4. Long hand on 12.", {"k": "gk", "p": [["clk", 4, 0, {"r": 120}]]}], ["Turn the long hand round in 5s. The short hand moves too. Stop at 50 minutes.", {"k": "gk", "p": [["clk", 4, 15, {"r": 120, "a": [0, 15]}]]}]], "see": [["Read 4:50. The hour is before the dots. The minutes are after the dots.", {"k": "own", "marks": [], "crop": [-4, -8, 544, 280], "h": 300}], ["Count in 5s from 12. Stop at 50. The long hand points there.", {"k": "own", "marks": [["t", 448.5, 2.8, "5", "r", 24], ["t", 497.2, 51.5, "10", "r", 24], ["t", 515.0, 118.0, "15", "r", 24], ["t", 497.2, 184.5, "20", "r", 24], ["t", 448.5, 233.2, "25", "r", 24], ["t", 382.0, 251.0, "30", "r", 24], ["t", 315.5, 233.2, "35", "r", 24], ["t", 266.8, 184.5, "40", "r", 24], ["t", 249.0, 118.0, "45", "r", 24], ["t", 266.8, 51.5, "50", "r", 24]], "crop": [-4, -8, 544, 280], "h": 300}], ["The short hand has gone past 4. It is not at 5 yet. It goes in the yellow part.", {"k": "own", "marks": [["t", 448.5, 2.8, "5", "r", 24], ["t", 497.2, 51.5, "10", "r", 24], ["t", 515.0, 118.0, "15", "r", 24], ["t", 497.2, 184.5, "20", "r", 24], ["t", 448.5, 233.2, "25", "r", 24], ["t", 382.0, 251.0, "30", "r", 24], ["t", 315.5, 233.2, "35", "r", 24], ["t", 266.8, 184.5, "40", "r", 24], ["t", 249.0, 118.0, "45", "r", 24], ["t", 266.8, 51.5, "50", "r", 24], ["paint", "M382,118 L442.6,153 A70,70 0 0 1 417,178.6 Z", "y"]], "crop": [-4, -8, 544, 280], "h": 300}], ["So draw the long hand and the short hand on the clock.", {"k": "own", "marks": [["t", 448.5, 2.8, "5", "r", 24], ["t", 497.2, 51.5, "10", "r", 24], ["t", 515.0, 118.0, "15", "r", 24], ["t", 497.2, 184.5, "20", "r", 24], ["t", 448.5, 233.2, "25", "r", 24], ["t", 382.0, 251.0, "30", "r", 24], ["t", 315.5, 233.2, "35", "r", 24], ["t", 266.8, 184.5, "40", "r", 24], ["t", 249.0, 118.0, "45", "r", 24], ["t", 266.8, 51.5, "50", "r", 24], ["paint", "M382,118 L442.6,153 A70,70 0 0 1 417,178.6 Z", "y"]], "crop": [-4, -8, 544, 280], "h": 300}]], "write": [{"k": "own", "marks": [], "crop": [-4, -8, 544, 280], "h": 300}, {"k": "own", "marks": [], "crop": [-4, -8, 544, 280], "h": 300}, {"k": "own", "marks": [["t", 448.5, 2.8, "5", "r", 24], ["t", 497.2, 51.5, "10", "r", 24], ["t", 515.0, 118.0, "15", "r", 24], ["t", 497.2, 184.5, "20", "r", 24], ["t", 448.5, 233.2, "25", "r", 24], ["t", 382.0, 251.0, "30", "r", 24], ["t", 315.5, 233.2, "35", "r", 24], ["t", 266.8, 184.5, "40", "r", 24], ["t", 249.0, 118.0, "45", "r", 24], ["t", 266.8, 51.5, "50", "r", 24]], "crop": [-4, -8, 544, 280], "h": 300}, {"k": "own", "marks": [["t", 448.5, 2.8, "5", "r", 24], ["t", 497.2, 51.5, "10", "r", 24], ["t", 515.0, 118.0, "15", "r", 24], ["t", 497.2, 184.5, "20", "r", 24], ["t", 448.5, 233.2, "25", "r", 24], ["t", 382.0, 251.0, "30", "r", 24], ["t", 315.5, 233.2, "35", "r", 24], ["t", 266.8, 184.5, "40", "r", 24], ["t", 249.0, 118.0, "45", "r", 24], ["t", 266.8, 51.5, "50", "r", 24], ["paint", "M382,118 L442.6,153 A70,70 0 0 1 417,178.6 Z", "y"]], "crop": [-4, -8, 544, 280], "h": 300}, {"k": "own", "marks": [["t", 448.5, 2.8, "5", "r", 24], ["t", 497.2, 51.5, "10", "r", 24], ["t", 515.0, 118.0, "15", "r", 24], ["t", 497.2, 184.5, "20", "r", 24], ["t", 448.5, 233.2, "25", "r", 24], ["t", 382.0, 251.0, "30", "r", 24], ["t", 315.5, 233.2, "35", "r", 24], ["t", 266.8, 184.5, "40", "r", 24], ["t", 249.0, 118.0, "45", "r", 24], ["t", 266.8, 51.5, "50", "r", 24], ["line", 382, 118, 305.8, 74.0, "r"], ["line", 382, 118, 414.1, 163.9, "b"]], "crop": [-4, -8, 544, 280], "h": 300}]}
+ },
+ "youdo-9": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick 4:52.",
+   "Count on from 52 to 60. That is 8 minutes.",
+   "The next hour is 5.",
+   "So 4:52 is 8 minutes to 5."
+  ],
+  "why": "There are 60 minutes in 1 hour.",
+  "say": [
+   "Count the minutes to the next hour.",
+   "4:52 is 8 minutes to 5."
+  ],
+  "answer": "4:52 is 8 minutes to 5 · 4:57 is 3 minutes to 5 · 4:59 is 1 minutes to 5. The 2 numbers of minutes add to 60.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4:52 is ? minutes to 5."]}]], "write": [{"k": "eq", "rows": ["4:52 is ? minutes to 5."]}, {"k": "eq", "rows": ["4:52 is 8 minutes to 5."]}, {"k": "eq", "rows": ["4:52 is 8 minutes to 5."]}, {"k": "eq", "rows": ["4:52 is 8 minutes to 5.", "4:57 is 3 minutes to 5.", "4:59 is 1 minutes to 5."]}]}
+ },
+ "youdo-10": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Count in 5s to 3: 5, 10, 15.",
+   "The small marks after 3 are 16, 17, 18 and 19.",
+   "The hour hand is just past 2.",
+   "So the times are 2:16, 2:17, 2:18 and 2:19."
+  ],
+  "why": "Each small mark is 1 minute.",
+  "say": [
+   "Count in 5s to 3.",
+   "Then count in 1s.",
+   "2:16, 2:17,",
+   "2:18, 2:19"
+  ],
+  "answer": "2:16, 2:17, 2:18, 2:19. 3 is 15 minutes. 4 is 20 minutes.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2:?, 2:?, 2:?, 2:?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2:?, 2:?, 2:?, 2:?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M483.56 201.98a7.5 7.5 0 1 0 15 0a7.5 7.5 0 1 0 -15 0z", "r"], ["paint", "M480.74 219.76a7.5 7.5 0 1 0 15 0a7.5 7.5 0 1 0 -15 0z", "r"], ["paint", "M476.08 237.15a7.5 7.5 0 1 0 15 0a7.5 7.5 0 1 0 -15 0z", "r"], ["paint", "M469.63 253.96a7.5 7.5 0 1 0 15 0a7.5 7.5 0 1 0 -15 0z", "r"]]}, {"k": "eq", "rows": ["2:16, 2:17, 2:18, 2:19"]}]]}
  }
 }

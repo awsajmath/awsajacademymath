@@ -230,22 +230,20 @@
   "keep": [{"k": "gk", "p": [["tbl", [["", "Riyals", "Dirhams"], ["a)", "2", "5"], ["b)", "5", "2"], ["c)", "2", "50"], ["d)", "5", "20"]], {"hl": [[1, 1], [2, 1], [3, 1], [4, 1]]}]]}, {"k": "gk", "p": [["tbl", [["", "Riyals", "Dirhams"], ["a)", "2", "5"], ["b)", "5", "2"], ["c)", "2", "50"], ["d)", "5", "20"]], {"hl": [[2, 1], [4, 1]]}]]}, {"k": "gk", "p": [["tbl", [["", "Riyals", "Dirhams"], ["a)", "2", "5"], ["b)", "5", "2"], ["c)", "2", "50"], ["d)", "5", "20"]], {"hl": [[2, 2], [4, 2]]}]]}, {"k": "gk", "p": [["tbl", [["", "Riyals", "Dirhams"], ["a)", "2", "5"], ["b)", "5", "2"], ["c)", "2", "50"], ["d)", "5", "20"]], {"hl": [[4, 2]]}]]}, 3]
  },
  "youdo-6": {
-  "goal": "We find: who has more, and how much more?",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Count Ali's coins: 25, 50, 60. Ali has 60 dh.",
-   "Count Sara's coins: 50, 55. Sara has 55 dh.",
-   "60 is more than 55. Ali has more.",
-   "Count on from 55 to 60. How much more?",
-   "So Ali has 5 dh more than Sara."
+   "Compare the riyals first.",
+   "The riyals must be less than 5.",
+   "QR 5 and 40 dh is too much.",
+   "So 1, 2, 3 and 4 work."
   ],
-  "why": "Count on from 55 to 60: that is 5 more.",
+  "why": "QR 1 is worth more than 40 dh.",
   "say": [
-   "Ali has 60 dh.",
-   "Sara has 55 dh.",
-   "Ali has 5 dh more."
+   "Look at the riyals first.",
+   "1, 2, 3 and 4 work."
   ],
-  "answer": "Ali has 60 dh and Sara has 55 dh. Ali has 5 dh more.",
-  "keep": [{"k": "gk", "p": [["mon", ["c25", "c25", "c10"]], ["nl", 0, 70, 5, {"j": [[0, 25, "+25"], [25, 50, "+25"], [50, 60, "+10"]], "l": [0, 25, 50, 60]}]]}, {"k": "gk", "p": [["mon", ["c50", "c5"]], ["nl", 0, 70, 5, {"j": [[0, 50, "+50"], [50, 55, "+5"]], "l": [0, 50, 55]}]]}, {"k": "bar", "rows": [{"lab": "Ali", "parts": [[60, "60 dh", "r"]]}, {"lab": "Sara", "parts": [[55, "55 dh", "b"], [5, "?", "e", "d"]]}]}, {"k": "gk", "p": [["nl", 50, 62, 1, {"j": [[55, 60, "?", 1]], "m": {"55": "b", "60": "r"}, "l": [50]}]]}, {"k": "bar", "rows": [{"lab": "Ali", "parts": [[60, "60 dh", "r"]]}, {"lab": "Sara", "parts": [[55, "55 dh", "b"], [5, "5", "g"]]}]}]
+  "answer": "1, 2, 3 and 4. Compare the riyals first.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["QR ? and 40 dh < QR 5 and 10 dh"]}]], "write": [{"k": "eq", "rows": ["QR ? and 40 dh < QR 5 and 10 dh"]}, {"k": "eq", "rows": ["QR ? and 40 dh < QR 5 and 10 dh"]}, {"k": "eq", "rows": ["QR ? and 40 dh < QR 5 and 10 dh"]}, {"k": "eq", "rows": ["QR ? and 40 dh < QR 5 and 10 dh"]}]}
  },
  "warm-2": {
   "goal": "We find: the next 2 numbers.",
@@ -505,5 +503,21 @@
   ],
   "answer": "QR 4 and 15 dh < QR 7 and 15 dh. QR 8 and 30 dh > QR 8 and 3 dh.",
   "keep": [{"k": "gk", "p": [["tbl", [["", "riyals", "dirhams"], ["QR 4 and 15 dh", "4", "15"], ["QR 7 and 15 dh", "7", "15"]], {"hl": [[1, 1], [2, 1]]}]]}, {"k": "gk", "p": [["tbl", [["", "riyals", "dirhams"], ["QR 8 and 30 dh", "8", "30"], ["QR 8 and 3 dh", "8", "3"]], {"hl": [[1, 1], [2, 1]]}]]}, {"k": "gk", "p": [["tbl", [["", "riyals", "dirhams"], ["QR 8 and 30 dh", "8", "30"], ["QR 8 and 3 dh", "8", "3"]], {"hl": [[1, 2], [2, 2]]}]]}, {"k": "gk", "p": [["eq", "QR 4 and 15 dh {b:<} QR 7 and 15 dh", 32], ["eq", "QR 8 and 30 dh {b:>} QR 8 and 3 dh", 32]]}]
+ },
+ "youdo-8": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 3 coins of 5 dh for A: 15 dh.",
+   "Draw 1 coin of 25 dh for B: 25 dh.",
+   "A has 3 coins. B has 1 coin.",
+   "So A has more coins and B has more money."
+  ],
+  "why": "Look at what each coin is worth.",
+  "say": [
+   "Give A many small coins.",
+   "A: 15 dh < B: 25 dh"
+  ],
+  "answer": "A: 15 dh < B: 25 dh. Check: count the coins. Then count the dirhams.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A: 15 dh < B: ? dh"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A: 15 dh < B: ? dh"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M23 135a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "y"], ["t", 61.0, 135, "5 dh", "k", 24], ["paint", "M115 135a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "y"], ["t", 153.0, 135, "5 dh", "k", 24], ["paint", "M207 135a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "y"], ["t", 245.0, 135, "5 dh", "k", 24], ["paint", "M439 135a48 48 0 1 0 96 0a48 48 0 1 0 -96 0z", "y"], ["t", 487.0, 135, "25 dh", "k", 24]]}, {"k": "eq", "rows": ["A: 15 dh < B: 25 dh"]}]]}
  }
 }

@@ -418,30 +418,38 @@
   "note": "The student may loop any 2 balls together."
  },
  "youdo-3": {
-  "goal": "We find: groups of 3 and the apple left over.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Here are 7 apples.",
-   "Draw a loop around 3 apples.",
-   "Loop 3 more. Is any apple left?",
-   "So 1 apple is left over. Circle it."
+   "Draw 2 sheep in Field 1.",
+   "Draw 2 sheep in Field 2.",
+   "Draw 2 sheep in Field 3.",
+   "So there are 3 equal groups of 2."
   ],
-  "why": "1 apple is too few to make a group of 3.",
+  "why": "Equal groups have the same number in each.",
   "say": [
-   "2 groups of 3.",
-   "1 apple is left over."
+   "Put the same number",
+   "of sheep in each field.",
+   "There are 3 equal groups of 2."
   ],
-  "answer": "There are 2 groups of 3 apples, and 1 apple is left over.",
-  "pic": {
-   "fp": "1ge6n49",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [0, -4, 392, 196]},
-    {"k": "own", "crop": [0, -4, 392, 196], "marks": [["path", "M23 2h244a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-244a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "g"]]},
-    {"k": "own", "crop": [0, -4, 392, 196], "marks": [["path", "M23 2h244a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-244a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "g"], ["path", "M23 108h244a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-244a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "g"]]},
-    {"k": "own", "crop": [0, -4, 392, 196], "marks": [["path", "M23 2h244a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-244a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "g"], ["path", "M23 108h244a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-244a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "g"], ["path", "M328 2h44a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-44a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  },
-  "note": "The student may loop any 3 apples together. 1 apple is always left over."
+  "answer": "There are 3 equal groups of 2. 1 each or 3 each also works.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M57.95 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M109.95 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M275.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M327.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M492.61 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "b"], ["paint", "M544.61 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "b"]]}]}
+ },
+ "youdo-4": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Draw loops around 2 sheep. That makes 4 groups.",
+   "Go to the next box.",
+   "Draw loops around 4 sheep. That makes 2 groups.",
+   "So 2 in each group works, and 4 in each group works."
+  ],
+  "why": "8 can make equal groups in different ways.",
+  "say": [
+   "Every loop has the same number.",
+   "Use all the sheep.",
+   "2 in each group works,",
+   "and 4 in each group works."
+  ],
+  "answer": "2 in each group works, and 4 in each group works. 8 groups of 1 is also equal.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 12, 20, 68, 176, "r"], ["ring", 86, 20, 68, 176, "r"], ["ring", 160, 20, 68, 176, "r"], ["ring", 234, 20, 68, 176, "r"], ["ring", 337, 24, 292, 76, "b"], ["ring", 337, 116, 292, 76, "b"]]}]}
  }
 }

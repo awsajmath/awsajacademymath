@@ -591,5 +591,23 @@
   "answer": "Sara is right. The arrow is closer to 10.",
   "pic": {"fp": "kpd6v9", "make": [["Make a paper strip from 10 to 20.", {"k": "line", "lo": 10, "hi": 20, "step": 1, "lab": [10, 20]}], ["Fold it in half. The fold is 15.", {"k": "line", "lo": 10, "hi": 20, "step": 1, "lab": [10, 20], "half": 15, "pts": [[15, "15", "r"]]}], ["Put a peg on 12 and a peg on 18.", {"k": "line", "lo": 10, "hi": 20, "step": 1, "lab": [10, 20], "half": 15, "pts": [[12, "Sara 12", "g"], [18, "Ali 18", "b"]]}], ["Look at the card's arrow. Which peg is like it?", [{"k": "own", "crop": [57, 0, 144, 142], "h": 170}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "lab": [10, 20], "half": 15, "pts": [[12, "Sara 12", "g"], [18, "Ali 18", "b"]]}]]], "see": [["Read what Ali and Sara say. Find the arrow.", {"k": "own", "marks": [["ring", 91.8, 8, 36, 74]]}], ["The arrow is between 10 and 20.", {"k": "own", "marks": [["ring", 76.2, 107, 42, 34], ["ring", 139.4, 107, 42, 34]]}], ["Halfway between 10 and 20 is 15. Mark it.", {"k": "own", "marks": [["line", 128.8, 66, 128.8, 104, "r"], ["t", 128.8, 122, "15", "r", 32]], "crop": [57, 0, 144, 142], "h": 300}], ["Is the arrow before 15 or past 15?", "="], ["So circle the name. Write the 10 that is closer.", [{"k": "own", "marks": [["line", 128.8, 66, 128.8, 104, "r"], ["t", 128.8, 122, "15", "r", 26]], "crop": [57, 0, 144, 142], "h": 235}, {"k": "gk", "p": [["opt", ["Ali", "Sara"]], ["eq", "closer to [?]", 34]]}]]], "first": true, "write": [{"k": "own", "marks": [["ring", 76.2, 107, 42, 34], ["ring", 139.4, 107, 42, 34]]}, {"k": "own", "marks": [["line", 128.8, 66, 128.8, 104, "r"], ["t", 128.8, 122, "15", "r", 32]], "crop": [57, 0, 144, 142], "h": 300}, {"k": "own", "marks": [["line", 128.8, 66, 128.8, 104, "r"], ["t", 128.8, 122, "15", "r", 32]], "crop": [57, 0, 144, 142], "h": 300}, [{"k": "own", "marks": [["line", 128.8, 66, 128.8, 104, "r"], ["t", 128.8, 122, "15", "r", 26]], "crop": [57, 0, 144, 142], "h": 235}, {"k": "gk", "p": [["opt", ["Ali", "Sara"]], ["eq", "closer to {b:10}", 34]]}]]},
   "ask": "Ali says: “The arrow is on 18.” Sara says: “The arrow is on 12.” // Who is right? Circle the name. {Ali|*Sara} The arrow is closer to [10]."
+ },
+ "youdo-14": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "65 is halfway between 60 and 70.",
+   "Numbers after 65 are closer to 70.",
+   "Stop before 70.",
+   "So my number could be 66, 67, 68 or 69."
+  ],
+  "why": "Past halfway is closer to the next ten.",
+  "say": [
+   "Find 65.",
+   "Is your number before or after it?",
+   "My number could be 66,",
+   "67, 68 or 69."
+  ],
+  "answer": "66, 67, 68 and 69. 65 is halfway.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["My number could be ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["My number could be ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["My number could be ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["My number could be ?."]}], [{"k": "own", "marks": [["line", 411.52, 30, 428.68, 30, "r"], ["dot", 377.2, 182, "r"], ["t", 377.2, 218, "66", "r", 26], ["dot", 434.4, 182, "r"], ["t", 434.4, 218, "67", "r", 26], ["dot", 491.6, 182, "r"], ["t", 491.6, 218, "68", "r", 26], ["dot", 548.8, 182, "r"], ["t", 548.8, 218, "69", "r", 26]]}, {"k": "eq", "rows": ["My number could be ?."]}]]}
  }
 }

@@ -646,5 +646,39 @@
     ["This pitcher holds 1 L. Does 1 glass fill it?", [{"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0.25, "t": "1 glass of water"}]}, {"k": "cards", "items": ["L", "mL"]}]],
     ["1 L is 1,000 mL. A glass holds about 250 of these small parts.", [{"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 250, "lev": 250, "t": "1 glass of water"}]}, {"k": "cards", "items": ["L", "mL"]}]],
     ["So circle the best unit for a glass.", [{"k": "eq", "rows": ["A glass holds about 250 ?"]}, {"k": "cards", "items": ["cm", "L", "mL", "g"]}]]]}
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Choose a thing: a water bottle.",
+   "It is a little shorter than a ruler: about 20 cm.",
+   "Water in a small bottle is about 500 g.",
+   "So it is about 20 cm long, and its mass is about 500 g."
+  ],
+  "why": "Length and mass need different units.",
+  "say": [
+   "cm is for length.",
+   "g is for mass.",
+   "my thing: water bottle"
+  ],
+  "answer": "My thing: water bottle · length: about 20 cm · mass: about 500 g. Check: a length unit, then a mass unit, and sensible numbers.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["my thing: water bottle"]}]], "write": [{"k": "eq", "rows": ["my thing: water bottle"]}, {"k": "eq", "rows": ["my thing: water bottle"]}, {"k": "eq", "rows": ["my thing: water bottle"]}, {"k": "eq", "rows": ["my thing: water bottle", "length: about 20 cm", "mass: about 500 g"]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "2 m is a little taller than an adult.",
+   "A door is about that tall.",
+   "A big water bottle holds 2 L. A pineapple can be 2 kg.",
+   "So a door, a big bottle and a pineapple work."
+  ],
+  "why": "The unit tells us the kind of measure and the size.",
+  "say": [
+   "The number is always 2,",
+   "but the units are different.",
+   "a door is about 2 m tall."
+  ],
+  "answer": "A door is about 2 m tall · a big bottle holds about 2 L · a pineapple has a mass of about 2 kg. Many answers work. Check that each thing is a sensible size.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? is about 2 m tall."]}]], "write": [{"k": "eq", "rows": ["? is about 2 m tall."]}, {"k": "eq", "rows": ["? is about 2 m tall."]}, {"k": "eq", "rows": ["? is about 2 m tall."]}, {"k": "eq", "rows": ["a door is about 2 m tall.", "a big bottle holds about 2 L.", "a pineapple has a mass of about 2 kg."]}]}
  }
 }

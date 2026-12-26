@@ -413,22 +413,21 @@
   "keep": [{"k": "gk", "p": [["t", "forty", "r"], ["b10", 0, 4, 0]]}, 0, {"k": "gk", "p": [["row", ["col", ["pv", ["Hundreds", "Tens", "Ones"], [["4", "0", "2"]], {}]], ["col", ["pv", ["Tens", "Ones"], [["2", "4"]], {"hl": 0}]]]]}, {"k": "gk", "p": [["b10", 0, 4, 2], ["opt", ["a) 402", ["b) 42", "now"], "c) 24"]]]}]
  },
  "youdo-7": {
-  "goal": "We decide: which words are spelled the right way?",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "forty: check the word bank. Right.",
-   "fourty: no u in forty. Wrong.",
-   "twenty: check the word bank. Right.",
-   "twoty: not a word. Wrong.",
-   "So circle forty and twenty."
+   "Pick 43. It has 4 tens and 3 ones.",
+   "4 tens is forty.",
+   "3 ones is three.",
+   "So 43 is forty-three."
   ],
-  "why": "forty has no u. 2 tens is twenty.",
+  "why": "We write the tens word, a small line, then the ones word.",
   "say": [
-   "forty: no u.",
-   "2 tens is twenty.",
-   "Circle forty and twenty."
+   "Write forty.",
+   "Then write the ones word.",
+   "43 = forty-three"
   ],
-  "answer": "forty and twenty are spelled the right way.",
-  "keep": [0, 1, 2, 3, 4]
+  "answer": "43 = forty-three · 46 = forty-six. Check: forty has no u.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["43 = ?"]}]], "write": [{"k": "eq", "rows": ["43 = ?"]}, {"k": "eq", "rows": ["43 = ?"]}, {"k": "eq", "rows": ["43 = ?"]}, {"k": "eq", "rows": ["43 = forty-three", "46 = forty-six"]}]}
  },
  "youdo-8": {
   "goal": "We decide: is 57 written as five-seven?",
@@ -556,5 +555,22 @@
   "answer": "False. The number is fifty.",
   "ask": "Hamad says: “The number after forty-nine is forty-ten.” {True|*False} // The number is [fifty].",
   "pic": {"fp": "107hnd0", "first": true, "make": [["Build 49: 4 rods and 9 cubes.", {"k": "gk", "p": [["b10", 0, 4, 9, {"lab": "49"}]]}], ["Add 1 more cube. How many cubes now?", {"k": "gk", "p": [["b10", 0, 4, 9, {"a": [0, 0, 1]}]]}], ["Exchange 10 cubes for 1 rod. How many rods now?", {"k": "gk", "p": [["b10", 0, 4, 0, {"a": [0, 1, 0], "lab": "? tens"}]]}]], "see": [["Find 49 on the chart.", {"k": "gk", "p": [["hs", 31, 60, {"m": {"49": "r"}}]]}], ["Go to the next number. Which number is it?", {"k": "gk", "p": [["hs", 31, 60, {"m": {"49": "r", "50": "?"}}]]}], ["Read it in words. Say the tens names.", {"k": "gk", "p": [["trk", ["ten", "twenty", "thirty"], {}], ["trk", ["forty", "?"], {}]]}], ["So circle True or False. Write the number in words.", {"k": "gk", "p": [["hs", 31, 60, {"m": {"49": "r", "50": "?"}}], ["opt", ["True", "False"], {}]]}]], "write": [{"k": "gk", "p": [["hs", 31, 60, {"m": {"49": "r", "50": "b"}}]]}, {"k": "gk", "p": [["b10", 0, 4, 9, {"a": [0, 0, 1]}], ["eq", "9 ones + 1 = 10 ones = 1 ten", 30]]}, {"k": "gk", "p": [["b10", 0, 5, 0, {}], ["pv", ["Tens", "Ones"], [["5", "0"]], {}]]}, {"k": "gk", "p": [["hs", 31, 60, {"m": {"49": "r", "50": "b"}}], ["eq", "50 = {b:fifty}", 36]]}]}
+ },
+ "youdo-11": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick a tens word: twenty.",
+   "Pick a ones word: three.",
+   "Put a small line between them: twenty-three.",
+   "So twenty-three is 23."
+  ],
+  "why": "We say and write the tens first, then the ones.",
+  "say": [
+   "Say the tens word first.",
+   "Then say the ones word.",
+   "twenty-three = 23"
+  ],
+  "answer": "Twenty-three = 23 · sixty-eight = 68 · twenty-eight = 28. sixty-three = 63 also works. There are 4 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["twenty-three = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["twenty-three = 23", "sixty-eight = 68", "twenty-eight = 28"]}]]}
  }
 }

@@ -520,47 +520,21 @@
   }
  },
  "youdo-8": {
-  "goal": "We decide: is it 6 jumps from 8 to 2?",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Start at 8. Do not count 8.",
-   "Jump to 7. Count 1.",
-   "Jump to 6. Count 2.",
-   "Jump to 5. Count 3.",
-   "Jump to 4, then to 3. Count 4, 5.",
-   "So jump to 2 and count 6. It is 6 jumps. Circle True."
+   "Start on 5. Jump right: 6, 7, 8.",
+   "I land on 8.",
+   "Start on 5 again. Jump left: 4, 3, 2.",
+   "So I can land on 8 or on 2."
   ],
-  "why": "We count each landing, not the start.",
+  "why": "We can jump both ways on a number line.",
   "say": [
-   "I count when I land.",
-   "6 jumps.",
-   "Circle True."
+   "Jump one way.",
+   "Then start again and jump back.",
+   "I land on 8."
   ],
-  "answer": "True. From 8 to 2 is 6 jumps.",
-  "pic": {
-   "fp": "13qzt8v",
-   "make": [
-    ["Stand on 8. You will stop at 2.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[8, "start"]], "ring": [2]}],
-    ["Jump back 1. Count 1 when you land.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[8, "start"]], "ring": [2], "jumps": [[8, 7, "1"]]}],
-    ["Keep jumping to 2. How many jumps?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[8, "start"]], "ring": [2], "jumps": [[8, 7, "1"], [7, 6, "2"]]}]
-   ],
-   "see": [
-    ["Point to 8, the start. Point to 2, the end.", {"k": "own", "crop": [-6, -22, 672, 176]}],
-    ["8 is the start. Do not count it. Follow 1 jump. Where do you land?", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M507.6,68 Q478.0,12 448.4,68", "g"]]}],
-    ["You land on 7. Count 1. Follow the next jump.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M507.6,68 Q478.0,12 448.4,68", "g"], ["t", 478.0, 16, "1", "g", 28]]}],
-    ["You land on 6. Count 2. Keep going.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M507.6,68 Q478.0,12 448.4,68", "g"], ["path", "M448.4,68 Q418.79999999999995,12 389.2,68", "g"], ["t", 478.0, 16, "1", "g", 28], ["t", 418.79999999999995, 16, "2", "g", 28]]}],
-    ["You land on 5. Count 3. Keep going.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M507.6,68 Q478.0,12 448.4,68", "g"], ["path", "M448.4,68 Q418.79999999999995,12 389.2,68", "g"], ["path", "M389.2,68 Q359.6,12 330.0,68", "g"], ["t", 478.0, 16, "1", "g", 28], ["t", 418.79999999999995, 16, "2", "g", 28], ["t", 359.6, 16, "3", "g", 28]]}],
-    ["So count all the jumps. Is it 6? Circle True or False.", [{"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M507.6,68 Q478.0,12 448.4,68", "g"], ["path", "M448.4,68 Q418.79999999999995,12 389.2,68", "g"], ["path", "M389.2,68 Q359.6,12 330.0,68", "g"], ["t", 478.0, 16, "1", "g", 28], ["t", 418.79999999999995, 16, "2", "g", 28], ["t", 359.6, 16, "3", "g", 28], ["t", 300.4, 10, "?", "b", 28], ["t", 241.2, 10, "?", "b", 28], ["t", 182.0, 10, "?", "b", 28]], "h": 160}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]
-   ],
-   "w": [
-    0,
-    2,
-    3,
-    4,
-    5,
-    5
-   ]
-  },
-  "fill": ["4", "5", "6"]
+  "answer": "I land on 8 · I land on 2. Jump all 3 right or all 3 left.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M320 99Q405.8 -9 491.6 99M491.6 99L475.94 92.39M491.6 99L488.7 82.25", "r"], ["t", 405.8, 25, "3 jumps", "r", 26], ["path", "M320 99Q234.2 -9 148.4 99M148.4 99L151.3 82.25M148.4 99L164.06 92.39", "b"], ["t", 234.2, 25, "3 jumps", "b", 26]]}, {"k": "eq", "rows": ["I land on 8.", "I land on 2."]}]]}
  },
  "exit-1": {
   "goal": "We find: how many jumps from 3 to 6.",
@@ -662,5 +636,22 @@
   "fill": [
    "7"
   ]
+ },
+ "youdo-11": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Find 4 and 9 on the line.",
+   "The next number after 4 is 5.",
+   "Keep going: 6, 7, 8. Stop before 9.",
+   "So circle 5, 6, 7 and 8."
+  ],
+  "why": "Greater numbers are to the right.",
+  "say": [
+   "Start after 4.",
+   "Stop before 9.",
+   "Circle 5, 6, 7 and 8."
+  ],
+  "answer": "5, 6, 7 and 8.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 297.0, 88, 46, 36, "r"], ["ring", 354.2, 88, 46, 36, "r"], ["ring", 411.4, 88, 46, 36, "r"], ["ring", 468.6, 88, 46, 36, "r"]]}]}
  }
 }

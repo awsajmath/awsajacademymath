@@ -122,22 +122,20 @@
   "answer": "0.47 = 0.4 + 0.07; 0.47 = 0.3 + 0.17."
  },
  "youdo-6": {
-  "goal": "We find: the missing numbers in 1.53 = 1.1 + ? + 0.03 and 2.78 = 1 + 0.08 + ?.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Write 1.53 in a place value chart. Write 1.1 and 0.03 under it.",
-   "Ones: 1 take away 1 leaves 0.",
-   "Tenths: 5 take away 1 leaves 4. Hundredths: 3 take away 3 leaves 0.",
-   "Write what is left as a decimal.",
-   "Do the same for 2.78: take away 1 and 0.08, column by column.",
-   "So 1.53 = 1.1 + 0.4 + 0.03 and 2.78 = 1 + 0.08 + 1.7."
+   "Break apart 1.64: 1 one, 6 tenths and 4 hundredths.",
+   "1.64 = 1 + 0.6 + 0.04.",
+   "Exchange 1 tenth for 10 hundredths.",
+   "So 1.64 = 1 + 0.5 + 0.14 too."
   ],
-  "why": "The parts together make the whole. What is left after we take away the parts we know is the missing part.",
+  "why": "1 tenth is the same as 10 hundredths.",
   "say": [
-   "Take away the parts you know.",
-   "Column by column.",
-   "Write what is left."
+   "Exchange 1 tenth for 10 hundredths.",
+   "1.64 = 1 + 0.6 + 0.04"
   ],
-  "answer": "0.4 and 1.7."
+  "answer": "1.64 = 1 + 0.6 + 0.04 · 1.64 = 1 + 0.5 + 0.14. Check: the 3 parts add to 1.64.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1.64 = 1 + ? + ?"]}]], "write": [{"k": "eq", "rows": ["1.64 = 1 + ? + ?"]}, {"k": "eq", "rows": ["1.64 = 1 + 0.6 + 0.04"]}, {"k": "eq", "rows": ["1.64 = 1 + 0.6 + 0.04"]}, {"k": "eq", "rows": ["1.64 = 1 + 0.6 + 0.04", "1.64 = 1 + 0.5 + 0.14"]}]}
  },
  "exit-1": {
   "goal": "We find: the missing number in 0.91 = 0.7 + ?.",
@@ -527,5 +525,21 @@
   ],
   "answer": "0.62 = 0.6 + 0.02 and 0.62 = 0.5 + 0.12 (other ways are correct too).",
   "keep": [{"k": "sq100", "n": 62, "names": ["0.62"]}, [{"k": "sq100", "n": 60, "n2": 2}, {"k": "gk", "p": [["eq", "6 tenths + 2 hundredths", 36]]}], [{"k": "sq100", "n": 50, "n2": 12}, {"k": "gk", "p": [["eq", "5 tenths + 12 hundredths", 36]]}], [{"k": "own", "marks": [["t", 195, 33, "0.6", "b", 46], ["t", 326, 33, "0.02", "b", 46], ["t", 195, 101, "0.5", "b", 46], ["t", 326, 101, "0.12", "b", 46]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "0.68 is 6 tenths and 8 hundredths: 0.6 + 0.08.",
+   "Take 1 tenth away from 0.6 to make 0.5.",
+   "Give 1 tenth to 0.08 to make 0.18.",
+   "So 0.5 + 0.18 = 0.68 too."
+  ],
+  "why": "When one part is 1 tenth less, the other is 1 tenth more.",
+  "say": [
+   "Look at the tenths and the hundredths.",
+   "0.6 + 0.08 = 0.68"
+  ],
+  "answer": "0.6 + 0.08 = 0.68 · 0.5 + 0.18 = 0.68 · 0.4 + 0.28 = 0.68. 0.8 and 0.06 are not used.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["0.6 + 0.08 = 0.68", "0.5 + 0.18 = 0.68", "0.4 + 0.28 = 0.68"]}]]}
  }
 }

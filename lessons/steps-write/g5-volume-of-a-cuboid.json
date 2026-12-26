@@ -399,35 +399,21 @@
   "fill": ["4 in"]
  },
  "youdo-7": {
-  "goal": "We find: the volume of the water.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "The water is 10 cm long, 6 cm wide and 4 cm deep.",
-   "1 layer: 10 × 6 = 60.",
-   "There are 4 layers of water, not 5.",
-   "So 60 × 4 = 240. The volume of the water is 240 cm³."
+   "The first box is 10 × 6 × 5 = 300 cm³.",
+   "600 is 2 times 300.",
+   "Make 1 length 2 times as long: 10 becomes 20.",
+   "So 20 × 6 × 5 = 600 cm³."
   ],
-  "why": "The water fills only 4 cm of the 5 cm tank. Use the height of the water.",
+  "why": "2 times 1 length gives 2 times the volume.",
   "say": [
-   "Use the water height: 4 cm.",
-   "1 layer is 60 cubes.",
-   "Multiply by the layers."
+   "Find the volume of the first box.",
+   "20 × 6 × 5",
+   "= 600 cm³"
   ],
-  "answer": "The volume of the water is 240 cm³.",
-  "pic": {
-   "fp": "1tser65",
-   "make": [
-    ["Use 1 cm cubes. Build the bottom layer of the water: 10 by 6.", {"k": "box", "l": 10, "w": 6, "h": 1, "cubes": true, "labs": ["10 cm", "6 cm", "1 cm"]}],
-    ["Count the layer: 6 rows of 10. 10 × 6 = 60 cubes.", {"k": "arr", "r": 6, "c": 10, "as": "cube", "top": "10", "side": "6"}],
-    ["Put on more layers until the water is 4 cm deep. The tank is taller: the top stays empty.", {"k": "box", "l": 10, "w": 6, "h": 5, "cubes": true, "fill": 4, "labs": ["10 cm", "6 cm", "5 cm"]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 10 cm, 6 cm, 5 cm and 4 cm.", {"k": "story", "nums": ["10 cm", "6 cm", "5 cm", "4 cm"], "q": "What is the volume of the water?"}],
-    ["Draw the tank: 10 cm long, 6 cm wide, 5 cm tall. It is empty.", {"k": "box", "l": 10, "w": 6, "h": 5, "fill": 0, "labs": ["10 cm", "6 cm", "5 cm"]}],
-    ["Draw the water. It is 4 cm deep. It does not fill the tank.", {"k": "box", "l": 10, "w": 6, "h": 5, "fill": 4, "t": "water: 4 cm deep", "labs": ["10 cm", "6 cm", "5 cm"]}],
-    ["Now look at the water only. Its layers are 1 cm high. 1 layer is 10 × 6 = 60.", {"k": "box", "l": 10, "w": 6, "h": 4, "cubes": true, "fill": 1, "labs": ["10 cm", "6 cm", "4 cm"]}],
-    ["So multiply 60 by the number of water layers. Write the volume in cm³.", {"k": "box", "l": 10, "w": 6, "h": 4, "cubes": true, "labs": ["10 cm", "6 cm", "4 cm"]}]
-   ]
-  }
+  "answer": "20 × 6 × 5 = 600 cm³ · 10 × 12 × 5 = 600 cm³ · 10 × 6 × 10 = 600 cm³. Make any 1 of the 3 lengths double.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 6 × 5 = 600 cm³"]}]], "write": [{"k": "eq", "rows": ["? × 6 × 5 = 600 cm³"]}, {"k": "eq", "rows": ["? × 6 × 5 = 600 cm³"]}, {"k": "eq", "rows": ["20 × 6 × 5 = 600 cm³"]}, {"k": "eq", "rows": ["20 × 6 × 5 = 600 cm³", "10 × 12 × 5 = 600 cm³", "10 × 6 × 10 = 600 cm³"]}]}
  },
  "wedo-1": {
   "goal": "We decide: is Tariq right that the volume is 15 cm³?",
@@ -461,5 +447,22 @@
     ["So is the volume 15 cm³? Circle Yes or No. Then write the right volume.", [{"k": "own", "h": 180}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "1 layer is 4 × 3 = 12 m³.",
+   "3 layers: 36. This is too small.",
+   "4 layers: 48. 5 layers: 60. 6 layers: 72. 7 layers: 84 is too much.",
+   "So the height can be 4, 5 or 6 m."
+  ],
+  "why": "Each meter of height adds 1 more layer.",
+  "say": [
+   "Find the volume of 1 layer first.",
+   "The height can be 4,",
+   "5 or 6 m."
+  ],
+  "answer": "4, 5 and 6 m. The volumes are 48, 60 and 72.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["height = ? m"]}]], "write": [{"k": "eq", "rows": ["height = ? m"]}, {"k": "eq", "rows": ["height = ? m"]}, {"k": "eq", "rows": ["height = ? m"]}, {"k": "eq", "rows": ["height = ? m"]}]}
  }
 }

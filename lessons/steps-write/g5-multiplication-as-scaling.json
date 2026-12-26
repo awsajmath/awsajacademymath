@@ -598,5 +598,21 @@
   ],
   "answer": "3/5 × 40 < 40",
   "keep": [{"k": "eq", "rows": ["[3/5] × 40 ○ 40"]}, [{"k": "line", "lo": 0, "hi": 1, "step": 0.2, "fmt": "f5", "lab": [0, 0.2, 0.4, 0.6, 0.8, 1], "pts": [[0.6, "3/5", "r"]], "ring": [1]}, {"k": "eq", "rows": ["3/5 < 1"]}], {"k": "bar", "rows": [{"lab": "40", "parts": [[40, "40", "b"]]}, {"lab": "3/5 × 40", "parts": [[24, "3/5 × 40", "o"], [16, "", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "40", "parts": [[40, "40", "b"]]}, {"lab": "3/5 × 40", "parts": [[24, "3/5 × 40", "o"], [16, "", "w", "d"]]}]}, {"k": "gk", "p": [["eq", "3/5 × 40 {b:<} 40", 36]]}]]
+ },
+ "youdo-9": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "The product must be greater than 20.",
+   "So the fraction must be greater than 1.",
+   "Put the greater number on top: 5 over 3.",
+   "So 5 thirds × 20 is greater than 20."
+  ],
+  "why": "Multiplying by more than 1 makes a number greater.",
+  "say": [
+   "The fraction must be greater than 1.",
+   "5/3 × 20 > 20"
+  ],
+  "answer": "5/3 × 20 > 20 · 8/3 × 20 > 20 · 8/5 × 20 > 20. The numerator is the greater card each time. There are 3 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/? × 20 > 20"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?/? × 20 > 20"]}], [{"k": "own"}, {"k": "eq", "rows": ["?/? × 20 > 20"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["5/3 × 20 > 20", "8/3 × 20 > 20", "8/5 × 20 > 20"]}]]}
  }
 }

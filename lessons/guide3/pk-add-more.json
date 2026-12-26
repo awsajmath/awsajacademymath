@@ -15,8 +15,9 @@
   {"n": 13, "say": "First 3 ducks, then 2 more.", "ask": "How many ducks now?", "look_for": {"right": "5. 3 and 2 more is 5.", "mistake": "Counts all from 1 and loses track."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "How many are there in all?", "look_for": {"right": "8", "mistake": "Counts only 1 group."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What do you count after 7?", "look_for": {"right": "9", "mistake": "Counts only the 7 balls."}},
-  {"n": 16, "say": "Let's check our answers.", "ask": "What is 7 and 2 more?", "look_for": {"right": "1: 8 · 2: 9", "mistake": "Circles 2: gives only the new part."}},
-  {"n": 17, "say": "Start with 4, and add 3 more.", "ask": "How many now?", "look_for": {"right": "7. Now there are 7 in all.", "mistake": "Circles 3: gives only the new part."}},
-  {"n": 18, "say": "There are 4 apples; draw 2 more.", "ask": "How many apples now?", "look_for": {"right": "2 apples drawn: now there are 6.", "mistake": "Draws 6 apples, not 2 more."}},
-  {"n": 19, "say": "Draw 4 more counters.", "ask": "How many counters now?", "look_for": {"right": "4 counters drawn; 9.", "mistake": "Draws 9 counters, not 4 more."}}
+  {"n": 16, "say": "Draw some first. Then count on to 8.", "ask": "How many more do you need to make 8?", "look_for": {"right": "5 and 3 more is 8. 1 and 7, 2 and 6, 4 and 4 also work.", "mistake": "Draws 8 more, not 8 in all."}},
+  {"n": 17, "say": "Let's check our answers.", "ask": "What is 7 and 2 more?", "look_for": {"right": "1: 8 · 2: 9 · 3: 5 and 3 more is 8. 1 and 7, 2 and 6, 4 and 4 also work.", "mistake": "Circles 2: gives only the new part."}},
+  {"n": 18, "say": "Start with 4, and add 3 more.", "ask": "How many now?", "look_for": {"right": "7. Now there are 7 in all.", "mistake": "Circles 3: gives only the new part."}},
+  {"n": 19, "say": "There are 4 apples; draw 2 more.", "ask": "How many apples now?", "look_for": {"right": "2 apples drawn: now there are 6.", "mistake": "Draws 6 apples, not 2 more."}},
+  {"n": 20, "say": "Pick how many more. Then count all the balls.", "ask": "First there were 6. How many now?", "look_for": {"right": "6 and 2 more is 8. 1 more makes 7. 3 more makes 9.", "mistake": "Counts only the new balls."}}
  ]}

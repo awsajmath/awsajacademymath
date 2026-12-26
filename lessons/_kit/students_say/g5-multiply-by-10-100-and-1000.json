@@ -26,6 +26,8 @@
   "ead9052f0d": "I count how many places / the digits *moved*. | 5.5 × [1,000] = 5,500. / 1.03 × 100 = [103]. / [3.044] × 10 = 30.44.",
   "2c4fd99f3c": "× 10 three times / is the same as *× 1,000*. | [60.58], [605.8], [6,058]. / 6.058 × 1,000 = [6,058].",
   "3267b90203": "I count the *places*, / then check. | [True], [false], [true]. / 0.4 × 100 = [40].",
-  "11e2b6bb11": "× 200 is × 2, / then *× 100*. | 4.2 × 2 = [8.4]. / [8.4] × 100 = [840]."
+  "11e2b6bb11": "× 200 is × 2, / then *× 100*. | 4.2 × 2 = [8.4]. / [8.4] × 100 = [840].",
+  "92eece1752": "The digits move left. / Count the zeros. | [2.35] × [100] = [235]",
+  "de7abaa7c2": "Think where the 5 / was before it moved. | [2.5] × 100 = [250]"
  }
 }

@@ -27,6 +27,8 @@
   "a3c980972e": "Give the first step: double 7 is 14 is written. Student says 1 more, then true or false.",
   "0a8290f0f3": "Choice of 2: show only 5 + 6 and 5 + 2. Ask, which numbers are 1 apart?",
   "f72404d4e5": "Give the first step: double 8 is 16 is written. Student adds 1 more, then says true or false.",
-  "996d9185b1": "Prerequisite first: double 2 is 4 alone. Then 2 + 3 is 1 more."
+  "996d9185b1": "Prerequisite first: double 2 is 4 alone. Then 2 + 3 is 1 more.",
+  "1888f197f0": "Do 1 way together. Then the student makes a different one.",
+  "3c53bc6d1b": "Do 1 way together. Then the student makes a different one."
  }
 }

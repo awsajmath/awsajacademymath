@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "1,000 g is 1 kg, so divide 8,000 by 1,000.",
-   "ask": "How many kg is 8,000 g?",
+   "say": "Every digit moves right when we divide.",
+   "ask": "How many places does ÷ 100 move the digits?",
    "look_for": {
-    "right": "8 kg",
-    "mistake": "Writes 80 kg or 800 kg: divides by 100 or 10."
+    "right": "450 ÷ 10 = 45 · 4,500 ÷ 100 = 45 · 45,000 ÷ 1,000 = 45. These are the only 3 ways.",
+    "mistake": "Uses 450 ÷ 100."
    }
   },
   {
@@ -186,7 +186,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 26 · 2: 500, 50 and 5 · 3: 36 · 4: 32, 32 and 32 · 5: False: 4,000 ÷ 100 = 40 (2 places) · 6: 600 ÷ 10, 6,000 ÷ 100 and 60,000 ÷ 1,000 · 7: 8 kg",
+    "right": "1: 26 · 2: 500, 50 and 5 · 3: 36 · 4: 32, 32 and 32 · 5: False: 4,000 ÷ 100 = 40 (2 places) · 6: 600 ÷ 10, 6,000 ÷ 100 and 60,000 ÷ 1,000 · 7: 450 ÷ 10 = 45 · 4,500 ÷ 100 = 45 · 45,000 ÷ 1,000 = 45. These are the only 3 ways.",
     "mistake": "Writes 320 for 3,200 ÷ 100: moves the digits only 1 place."
    }
   },
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "To change cm to m, divide by 100.",
-   "ask": "How long is the rope in m?",
+   "say": "The digit 3 must move 4 places right.",
+   "ask": "How many places must the 3 move?",
    "look_for": {
-    "right": "9 m (900 ÷ 100)",
-    "mistake": "Writes 90 m: divides by 10."
+    "right": "30,000 ÷ 10 ÷ 1,000 = 3 · 30,000 ÷ 100 ÷ 100 = 3 · 30,000 ÷ 1,000 ÷ 10 = 3. These are the only 3 ways.",
+    "mistake": "Uses 100 and 1,000, which moves 5 places."
    }
   },
   {

@@ -217,22 +217,20 @@
   "keep": [{"k": "rnd", "rd": {"kind": "est", "it": [["1,476", 2], ["2,318", 2]], "op": "+"}, "at": 0}, {"k": "rnd", "rd": {"kind": "est", "it": [["1,476", 2], ["2,318", 2]], "op": "+"}, "at": 1}, {"k": "rnd", "rd": {"kind": "est", "it": [["1,476", 2], ["2,318", 2]], "op": "+"}, "at": 2}, {"k": "rnd", "rd": {"kind": "est", "it": [["1,476", 2], ["2,318", 2]], "op": "+"}, "at": 3}, {"k": "rnd", "rd": {"kind": "est", "it": [["1,476", 2], ["2,318", 2]], "op": "+"}, "at": 4}, {"k": "rnd", "rd": {"kind": "est", "it": [["1,476", 2], ["2,318", 2]], "op": "+"}, "at": 5}, {"k": "rnd", "rd": {"kind": "est", "it": [["1,476", 2], ["2,318", 2]], "op": "+"}, "at": 5, "note": "Exact: 1,476 + 2,318 = 3,794"}, {"k": "rnd", "rd": {"kind": "est", "it": [["1,476", 2], ["2,318", 2]], "op": "+"}, "at": "end", "note": "Exact: 1,476 + 2,318 = 3,794"}]
  },
  "youdo-6": {
-  "goal": "We decide: which have an answer of about 600?",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "a) 289 + 312: 300 + 300 = 600. Yes.",
-   "b) 806 − 198: 800 − 200 = 600. Yes.",
-   "c) 452 + 251: 500 + 300 = 800. No.",
-   "d) 950 − 412: 1,000 − 400 = 600. Yes.",
-   "So circle a), b) and d)."
+   "Pick 2 hundreds that add to 900: 400 and 500.",
+   "389 rounds to 400.",
+   "512 rounds to 500.",
+   "So 389 + 512 is about 400 + 500 = 900."
   ],
-  "why": "Rounded to the nearest 100, a), b) and d) each make 600; c) makes about 800.",
+  "why": "Rounded numbers are near the real numbers.",
   "say": [
-   "Round each number.",
-   "Then add or subtract.",
-   "Circle a, b and d."
+   "Pick the rounded numbers first.",
+   "389 + 512 is about 900."
   ],
-  "answer": "a), b) and d) have an answer of about 600.",
-  "keep": [{"k": "gk", "p": [["opt", [["a) 289 + 312", "now"], "b) 806 − 198", "c) 452 + 251", "d) 950 − 412"], {"per": 2}], ["eq", "300 + 300 = {b:600}", 36]]}, {"k": "gk", "p": [["opt", ["a) 289 + 312", ["b) 806 − 198", "now"], "c) 452 + 251", "d) 950 − 412"], {"per": 2}], ["eq", "800 − 200 = {b:600}", 36]]}, {"k": "gk", "p": [["opt", ["a) 289 + 312", "b) 806 − 198", ["c) 452 + 251", "now"], "d) 950 − 412"], {"per": 2}], ["eq", "500 + 300 = {b:800}", 36]]}, {"k": "gk", "p": [["opt", ["a) 289 + 312", "b) 806 − 198", "c) 452 + 251", ["d) 950 − 412", "now"]], {"per": 2}], ["eq", "1,000 − 400 = {b:600}", 36]]}, {"k": "gk", "p": [["opt", [["a) 289 + 312", "now"], ["b) 806 − 198", "now"], ["c) 452 + 251", "dim"], ["d) 950 − 412", "now"]], {"per": 2}], ["tbl", [["a)", "b)", "c)", "d)"], ["600", "600", "800", "600"]], {"hl": [[1, 0], [1, 1], [1, 3]]}]]}]
+  "answer": "389 + 512 is about 900 · 240 + 675 is about 900. Check: round each number. The hundreds add to 900.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? + ? is about 900."]}]], "write": [{"k": "eq", "rows": ["? + ? is about 900."]}, {"k": "eq", "rows": ["389 + ? is about 900."]}, {"k": "eq", "rows": ["389 + 512 is about 900."]}, {"k": "eq", "rows": ["389 + 512 is about 900.", "240 + 675 is about 900."]}]}
  },
  "exit-0": {
   "goal": "We find: an estimate of 607 + 395.",
@@ -442,5 +440,22 @@
   ],
   "answer": "3 fourths is bigger.",
   "keep": [0, 1, {"k": "gk", "p": [["fr", [[3, 4, "3 fourths"], [2, 4, "2 fourths", "g"]]], ["opt", ["3 fourths", "2 fourths"], {}]]}]
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Round: bike 400, helmet 300, lamp 200, table 600.",
+   "The table and the lamp make 800. That is not less than 800.",
+   "Bike and helmet: 400 + 300 = 700.",
+   "So the bike and the helmet work."
+  ],
+  "why": "Rounding makes the numbers easy to add.",
+  "say": [
+   "Round each price.",
+   "Then add.",
+   "bike and helmet: about QR 700"
+  ],
+  "answer": "Bike and helmet: about QR 700 · bike and lamp: about QR 600 · helmet and lamp: about QR 500. The table and the lamp make exactly QR 800.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["bike and helmet: about QR ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["bike and helmet: about QR ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["bike and helmet: about QR ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["bike and helmet: about QR 700", "bike and lamp: about QR 600", "helmet and lamp: about QR 500"]}]]}
  }
 }

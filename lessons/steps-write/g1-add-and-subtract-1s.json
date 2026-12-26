@@ -430,5 +430,37 @@
    ]
   },
   "box": ["49"]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "38 has 3 tens and 8 ones.",
+   "4 ones and 4 ones make 8 ones.",
+   "So 34 + 4 = 38."
+  ],
+  "why": "Only the ones change. The tens stay 3.",
+  "say": [
+   "Keep 3 tens.",
+   "Make 8 ones.",
+   "34 + 4 = 38"
+  ],
+  "answer": "34 + 4 = 38 · 31 + 7 = 38 · 36 + 2 = 38. The 2 ones numbers add to 8. 30 + 8 also works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? + ? = 38"]}]], "write": [{"k": "eq", "rows": ["? + ? = 38"]}, {"k": "eq", "rows": ["? + 4 = 38"]}, {"k": "eq", "rows": ["34 + 4 = 38", "31 + 7 = 38", "36 + 2 = 38"]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "67 has 6 tens and 7 ones.",
+   "Take away 3 ones. 4 ones are left.",
+   "So 67 − 3 = 64."
+  ],
+  "why": "The tens stay 6 when you take away 7 ones or less.",
+  "say": [
+   "67 has 7 ones.",
+   "Take some away.",
+   "67 − 3 = 64"
+  ],
+  "answer": "67 − 3 = 64 · 67 − 5 = 62 · 67 − 7 = 60. You can take away 1 to 7 ones.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["67 − ? = ?"]}]], "write": [{"k": "eq", "rows": ["67 − ? = ?"]}, {"k": "eq", "rows": ["67 − 3 = ?"]}, {"k": "eq", "rows": ["67 − 3 = 64", "67 − 5 = 62", "67 − 7 = 60"]}]}
  }
 }

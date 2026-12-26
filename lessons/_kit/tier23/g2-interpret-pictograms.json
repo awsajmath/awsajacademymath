@@ -22,6 +22,8 @@
   "e985e079df": "Fewer: check red and yellow only. Write each value at the end of the row first.",
   "8bcb99f2c4": "Fewer: read Class 3 only with its key, 5, 10, 15, 20. Then Class 4 in 10s.",
   "aa9212e61f": "Prerequisite first: 4 + 3 = 7. Then 4 tens + 3 tens, so 45 + 30.",
-  "2955332600": "Choice of 2: show only Tuesday and Wednesday. Ask, which row is longer?"
+  "2955332600": "Choice of 2: show only Tuesday and Wednesday. Ask, which row is longer?",
+  "a5835ad6f8": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "4b95f88463": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

@@ -380,23 +380,22 @@
   "ask": "Read the graph. Fill in the table. Draw the last 2 points. Join them in order."
  },
  "youdo-6": {
-  "goal": "We find: the missing number in the table and the last 2 points on the graph.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Find 10:00 on the graph. Go up to the point, then across. It is 24°C.",
-   "Write 24 in the table.",
-   "14:00 is 32°C. Go up from 14:00 to 32. Draw a point.",
-   "16:00 is 28°C. Go up from 16:00 to 28. Draw a point.",
-   "So join the last 2 points in order with a ruler. The graph shows the whole table."
+   "Start at 0 hours and 0 km.",
+   "Go up to 8 km at 2 hours.",
+   "Stop: stay at 8 km until 3 hours.",
+   "So the line is flat there. Then go up to 20 km at 5 hours."
   ],
-  "why": "Each row of the table is 1 point on the graph.",
+  "why": "A flat line means the distance stays the same.",
   "say": [
-   "10:00 is 24°C.",
-   "Each row is 1 point.",
-   "Join the points in order."
+   "When the bike stops,",
+   "the line is flat.",
+   "The line is flat there.",
+   "Then go up"
   ],
-  "answer": "10:00 is 24°C. Points at 14:00, 32°C and 16:00, 28°C, joined in order.",
-  "pic": {"fp": "fy0kfb", "first": true, "make": [["Put a counter on each point you see on the graph.", {"k": "own", "marks": [["dot", 403.0, 125.1111111111111, "r"], ["dot", 489.0, 97.33333333333334, "r"], ["dot", 575.0, 55.66666666666666, "r"]]}], ["Put your finger on 10:00. Move up to the counter. Then move across. What number do you reach?", {"k": "own", "marks": [["line", 489.0, 264, 489.0, 97.33333333333334, "o"], ["arrow", 489.0, 97.33333333333334, 364, 97.33333333333334], ["dot", 489.0, 97.33333333333334, "r"], ["t", 179.0, 137, "?", "k", 28]]}], ["Put 2 more counters on the graph for 14:00 and 16:00. Where do they go?", {"k": "own", "marks": [["ring", 0, 202, 258, 54], ["ring", 0, 248, 258, 54]]}]], "see": [["Look at the table. One number is missing. Which one?", {"k": "own", "marks": [["ring", 0, 110, 258, 54]]}], ["Find 10:00 on the graph. Go up to the point, then across. What number is it?", {"k": "own", "marks": [["line", 489.0, 264, 489.0, 97.33333333333334, "o"], ["arrow", 489.0, 97.33333333333334, 364, 97.33333333333334], ["dot", 489.0, 97.33333333333334, "r"], ["t", 179.0, 137, "?", "k", 28]]}], ["14:00 is 32°C. Where does the point go?", {"k": "own", "marks": [["t", 179.0, 137, "24", "b", 28], ["ring", 0, 202, 258, 54], ["line", 661.0, 264, 661.0, 41.777777777777786, "o"], ["line", 360, 41.777777777777786, 661.0, 41.777777777777786, "o"], ["t", 683.0, 27.777777777777786, "?", "k", 28]]}], ["16:00 is 28°C. Where does the point go?", {"k": "own", "marks": [["t", 179.0, 137, "24", "b", 28], ["dot", 661.0, 41.777777777777786, "r"], ["ring", 0, 248, 258, 54], ["line", 747.0, 264, 747.0, 69.55555555555554, "o"], ["line", 360, 69.55555555555554, 747.0, 69.55555555555554, "o"], ["t", 769.0, 55.55555555555554, "?", "k", 28]]}]], "write": [{"k": "own", "marks": [["line", 489.0, 264, 489.0, 97.33333333333334, "o"], ["arrow", 489.0, 97.33333333333334, 364, 97.33333333333334], ["dot", 489.0, 97.33333333333334, "r"]]}, {"k": "own", "marks": [["line", 489.0, 264, 489.0, 97.33333333333334, "o"], ["arrow", 489.0, 97.33333333333334, 364, 97.33333333333334], ["dot", 489.0, 97.33333333333334, "r"], ["t", 179.0, 137, "24", "b", 28]]}, {"k": "own", "marks": [["t", 179.0, 137, "24", "b", 28], ["ring", 0, 202, 258, 54], ["line", 661.0, 264, 661.0, 41.777777777777786, "o"], ["line", 360, 41.777777777777786, 661.0, 41.777777777777786, "o"], ["dot", 661.0, 41.777777777777786, "r"]]}, {"k": "own", "marks": [["t", 179.0, 137, "24", "b", 28], ["dot", 661.0, 41.777777777777786, "r"], ["ring", 0, 248, 258, 54], ["line", 747.0, 264, 747.0, 69.55555555555554, "o"], ["line", 360, 69.55555555555554, 747.0, 69.55555555555554, "o"], ["dot", 747.0, 69.55555555555554, "r"]]}, {"k": "own", "marks": [["t", 179.0, 137, "24", "b", 28], ["line", 575.0, 55.66666666666666, 661.0, 41.777777777777786, "r"], ["line", 661.0, 41.777777777777786, 747.0, 69.55555555555554, "r"], ["dot", 661.0, 41.777777777777786, "r"], ["dot", 747.0, 69.55555555555554, "r"]]}]},
-  "ask": "Read the graph. Fill in the table. Draw the last 2 points. Join them in order."
+  "answer": "The line is flat there. Then go up to 20 km at 5 hours. The flat part is the stop. It is 1 hour long.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M90 284L186 236L282 188L378 188L474 92L570 44", "r"], ["dot", 90, 284.0, "r"], ["dot", 186, 236.0, "r"], ["dot", 282, 188.0, "r"], ["dot", 378, 188.0, "r"], ["dot", 474, 92.0, "r"], ["dot", 570, 44.0, "r"]]}]}
  },
  "youdo-4": {
   "goal": "We decide: when does the tank stop losing water?",
@@ -493,5 +492,23 @@
     ["So write what 1 square is worth. Then read across from the point.", {"k": "own", "marks": [["arrow", 438.2, 232, 438.2, 138, "r"], ["arrow", 430.2, 130, 106, 130, "r"], ["ring", 68, 180, 34, 66]]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Read week 0: 2 cm.",
+   "2 + 6 = 8. Look for 8 cm on the graph.",
+   "The plant is 8 cm at week 2.",
+   "So it grew 6 cm from week 0 to week 2."
+  ],
+  "why": "The growth is the difference of 2 heights.",
+  "say": [
+   "Read 2 heights.",
+   "Subtract.",
+   "week 0 to week 2:",
+   "8 − 2 = 6 cm"
+  ],
+  "answer": "Week 0 to week 2: 8 − 2 = 6 cm · week 1 to week 3: 10 − 4 = 6 cm · week 2 to week 5: 14 − 8 = 6 cm. The weeks do not need to be next to each other.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["week 0 to week 2: ? − 2 = 6 cm"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["week 0 to week 2: ? − 2 = 6 cm"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["week 0 to week 2: 8 − 2 = 6 cm", "week 1 to week 3: 10 − 4 = 6 cm", "week 2 to week 5: 14 − 8 = 6 cm"]}]]}
  }
 }

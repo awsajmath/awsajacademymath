@@ -30,6 +30,8 @@
   "cfbe9edd1a": "Ninety is *9 tens*. / One is 1 one. | Ninety-one / is [91].",
   "4f4fe2a0cb": "A row is *1 ten*. / Count tens, then ones. | 10, 20, 30, 40. / Then 7 more. / There are [47] cubes.",
   "9d0101c488": "After 49 / comes *50*. | 50 is [fifty], / not forty-ten. / It is [false].",
-  "10361b14e8": "A *hyphen* / joins the 2 words. | 54 is [fifty-four]."
+  "10361b14e8": "A *hyphen* / joins the 2 words. | 54 is [fifty-four].",
+  "61703c4e55": "Say the tens word first. / Then say the ones word. | [twenty-three] = [23]",
+  "97ef6b254a": "Write forty. / Then write the ones word. | [43] = [forty-three]"
  }
 }

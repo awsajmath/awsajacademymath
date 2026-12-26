@@ -531,5 +531,23 @@
    ]
   },
   "fill": ["6", "6"]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick 3 decimals: 3.2, 3.25 and 3.125.",
+   "Compare the tenths: 1 tenth is less than 2 tenths.",
+   "3.2 is 3.20, so it is less than 3.25.",
+   "So 3.125 < 3.2 < 3.25."
+  ],
+  "why": "The tenths are worth more than the hundredths.",
+  "say": [
+   "Compare the tenths.",
+   "Then compare the hundredths.",
+   "3 < 3.125 < 3.2",
+   "< 3.25 < 4"
+  ],
+  "answer": "3 < 3.125 < 3.2 < 3.25 < 4 · 3 < 3.4 < 3.46 < 3.518 < 4. Do not end a decimal with 0. Check the tenths first.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 < 3.125 < 3.2 < 3.25 < 4"]}]], "write": [{"k": "eq", "rows": ["3 < 3.125 < 3.2 < 3.25 < 4"]}, {"k": "eq", "rows": ["3 < 3.125 < 3.2 < 3.25 < 4"]}, {"k": "eq", "rows": ["3 < 3.125 < 3.2 < 3.25 < 4"]}, {"k": "eq", "rows": ["3 < 3.125 < 3.2 < 3.25 < 4", "3 < 3.4 < 3.46 < 3.518 < 4"]}]}
  }
 }

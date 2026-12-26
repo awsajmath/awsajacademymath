@@ -312,41 +312,20 @@
   "fill": ["no"]
  },
  "youdo-6": {
-  "goal": "We find: the shape with 2 triangle faces and 3 rectangle faces.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "2 faces are triangles. They are the 2 matching ends.",
-   "3 faces are rectangles. They go around the sides.",
-   "2 matching ends and rectangle sides make a prism.",
-   "So it is a triangular prism."
+   "Think of a shape: a triangular prism.",
+   "Count the vertices: 3 at each end.",
+   "3 + 3 = 6, and 6 is less than 7.",
+   "So it could be a triangular prism."
   ],
-  "why": "The shape of the ends gives the prism its name.",
+  "why": "Different shapes can fit the same clue.",
   "say": [
-   "The ends are triangles.",
-   "The sides are rectangles.",
-   "It is a triangular prism."
+   "Count the vertices of each shape.",
+   "I could be a triangular prism."
   ],
-  "answer": "I am a triangular prism.",
-  "pic": {
-   "fp": "1g5abgs",
-   "make": [
-    ["Cut out 5 paper faces: 3 rectangles and 2 triangles that are the same.", {"k": "grid", "x": [0, 11], "y": [0, 5], "noax": true, "polys": [{"p": [[0.4, 0.8], [2.4, 0.8], [2.4, 4.2], [0.4, 4.2]], "c": "b"}, {"p": [[2.8, 0.8], [4.8, 0.8], [4.8, 4.2], [2.8, 4.2]], "c": "b"}, {"p": [[5.2, 0.8], [7.2, 0.8], [7.2, 4.2], [5.2, 4.2]], "c": "b"}, {"p": [[7.7, 0.8], [9.7, 0.8], [8.7, 2.532]], "c": "o"}, {"p": [[8.7, 4.2], [10.7, 4.2], [9.7, 2.468]], "c": "o"}]}],
-    ["Tape the 3 rectangles in a row. Tape a triangle at each end of the middle one.", {"k": "grid", "x": [0, 8], "y": [0, 7], "noax": true, "polys": [{"p": [[1, 1.8], [3, 1.8], [3, 4.6], [1, 4.6]], "c": "b"}, {"p": [[3, 1.8], [5, 1.8], [5, 4.6], [3, 4.6]], "c": "b"}, {"p": [[5, 1.8], [7, 1.8], [7, 4.6], [5, 4.6]], "c": "b"}, {"p": [[3, 4.6], [5, 4.6], [4.0, 6.332]], "c": "o"}, {"p": [[3, 1.8], [5, 1.8], [4.0, 0.06800000000000006]], "c": "o"}]}],
-    ["Fold up the rectangles. Close the 2 ends with the triangles. Look at your solid.", {"k": "grid", "x": [0, 9], "y": [0, 5], "noax": true, "polys": [{"p": [[4.1, 0.6], [7.699999999999999, 1.5], [6.4, 3.7516000000000003], [2.8, 2.8516000000000004]], "c": "b"}, {"p": [[1.5, 0.6], [5.1, 1.5], [6.4, 3.7516000000000003], [2.8, 2.8516000000000004]], "c": "b", "dash": true}, {"p": [[5.1, 1.5], [7.699999999999999, 1.5], [6.4, 3.7516000000000003]], "c": "o", "dash": true}, {"p": [[1.5, 0.6], [4.1, 0.6], [2.8, 2.8516000000000004]], "c": "o"}]}]
-   ],
-   "see": [
-    ["Read the clues: 2 faces are triangles and 3 faces are rectangles.", {"k": "cards", "items": [["2", "triangles"], ["3", "rectangles"]]}],
-    ["Draw the 5 faces joined flat. This is a net.", {"k": "grid", "x": [0, 8], "y": [0, 7], "noax": true, "polys": [{"p": [[1, 1.8], [3, 1.8], [3, 4.6], [1, 4.6]], "c": "b"}, {"p": [[3, 1.8], [5, 1.8], [5, 4.6], [3, 4.6]], "c": "b"}, {"p": [[5, 1.8], [7, 1.8], [7, 4.6], [5, 4.6]], "c": "b"}, {"p": [[3, 4.6], [5, 4.6], [4.0, 6.332]], "c": "o"}, {"p": [[3, 1.8], [5, 1.8], [4.0, 0.06800000000000006]], "c": "o"}]}],
-    ["Fold it. The 2 triangles match. They are the 2 ends.", {"k": "grid", "x": [0, 9], "y": [0, 5], "noax": true, "polys": [{"p": [[4.1, 0.6], [7.699999999999999, 1.5], [6.4, 3.7516000000000003], [2.8, 2.8516000000000004]], "c": "b"}, {"p": [[1.5, 0.6], [5.1, 1.5], [6.4, 3.7516000000000003], [2.8, 2.8516000000000004]], "c": "b", "dash": true}, {"p": [[5.1, 1.5], [7.699999999999999, 1.5], [6.4, 3.7516000000000003]], "c": "o", "dash": true}, {"p": [[1.5, 0.6], [4.1, 0.6], [2.8, 2.8516000000000004]], "c": "o"}]}],
-    ["A solid with 2 matching ends and rectangles around the sides is a prism. What shape is each end?", {"k": "grid", "x": [0, 9], "y": [0, 5], "noax": true, "polys": [{"p": [[4.1, 0.6], [7.699999999999999, 1.5], [6.4, 3.7516000000000003], [2.8, 2.8516000000000004]], "c": "b"}, {"p": [[1.5, 0.6], [5.1, 1.5], [6.4, 3.7516000000000003], [2.8, 2.8516000000000004]], "c": "b", "dash": true}, {"p": [[5.1, 1.5], [7.699999999999999, 1.5], [6.4, 3.7516000000000003]], "c": "o", "dash": true}, {"p": [[1.5, 0.6], [4.1, 0.6], [2.8, 2.8516000000000004]], "c": "o"}]}],
-    ["So write the name. Use the shape of the ends first, then prism.", {"k": "eq", "rows": ["? prism"]}]
-   ],
-   "write": [
-    {"k": "cards", "items": [["2", "triangles"], ["3", "rectangles"]]},
-    {"k": "cards", "items": [["2", "triangles"], ["3", "rectangles"]]},
-    {"k": "grid", "x": [0, 9], "y": [0, 5], "noax": true, "polys": [{"p": [[4.1, 0.6], [7.699999999999999, 1.5], [6.4, 3.7516000000000003], [2.8, 2.8516000000000004]], "c": "b"}, {"p": [[1.5, 0.6], [5.1, 1.5], [6.4, 3.7516000000000003], [2.8, 2.8516000000000004]], "c": "b", "dash": true}, {"p": [[5.1, 1.5], [7.699999999999999, 1.5], [6.4, 3.7516000000000003]], "c": "o", "dash": true}, {"p": [[1.5, 0.6], [4.1, 0.6], [2.8, 2.8516000000000004]], "c": "o"}]},
-    [{"k": "grid", "x": [0, 9], "y": [0, 5], "noax": true, "polys": [{"p": [[4.1, 0.6], [7.699999999999999, 1.5], [6.4, 3.7516000000000003], [2.8, 2.8516000000000004]], "c": "b"}, {"p": [[1.5, 0.6], [5.1, 1.5], [6.4, 3.7516000000000003], [2.8, 2.8516000000000004]], "c": "b", "dash": true}, {"p": [[5.1, 1.5], [7.699999999999999, 1.5], [6.4, 3.7516000000000003]], "c": "o", "dash": true}, {"p": [[1.5, 0.6], [4.1, 0.6], [2.8, 2.8516000000000004]], "c": "o"}]}, {"k": "gk", "p": [["t", "triangular prism", "b", 36]]}]
-   ]
-  }
+  "answer": "I could be a triangular prism · I could be a square-based pyramid · I could be a triangular pyramid. Also a sphere, a cylinder or a cone.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["I could be a triangular prism."]}]], "write": [{"k": "eq", "rows": ["I could be a triangular prism."]}, {"k": "eq", "rows": ["I could be a triangular prism."]}, {"k": "eq", "rows": ["I could be a triangular prism."]}, {"k": "eq", "rows": ["I could be a triangular prism.", "I could be a square-based pyramid.", "I could be a triangular pyramid."]}]}
  },
  "ido-2": {
   "goal": "We find: the name of each shape.",
@@ -548,5 +527,22 @@
   ],
   "answer": "False. A sphere has no vertices.",
   "keep": [{"k": "gk", "p": [["opt", ["True", "False"], {"per": 2}]]}, {"k": "gk", "p": [["row", ["sol", "cube", "8 vertices"]]]}, {"k": "gk", "p": [["row", ["sol", "cube", "8"], ["sol", "cone", "1"], ["sol", "sphere", "?"]]]}, {"k": "gk", "p": [["row", ["sol", "sphere", "0 edges, 0 vertices"]]]}, [{"k": "gk", "p": [["row", ["sol", "sphere", "0 vertices"]]]}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]], {"per": 2}]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "A cube has 8 vertices.",
+   "8 + 4 = 12, so I need 4 more.",
+   "A triangular pyramid has 4 vertices.",
+   "So a cube and a triangular pyramid have 12."
+  ],
+  "why": "The 2 numbers of vertices add to 12.",
+  "say": [
+   "Count the vertices.",
+   "Then add.",
+   "cube + triangular pyramid = 12 vertices"
+  ],
+  "answer": "Cube + triangular pyramid = 12 vertices · triangular prism + triangular prism = 12 vertices. Also a rectangular prism and a triangular pyramid.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["cube + ? = 12 vertices"]}]], "write": [{"k": "eq", "rows": ["cube + ? = 12 vertices"]}, {"k": "eq", "rows": ["cube + ? = 12 vertices"]}, {"k": "eq", "rows": ["cube + triangular pyramid = 12 vertices"]}, {"k": "eq", "rows": ["cube + triangular pyramid = 12 vertices", "triangular prism + triangular prism = 12 vertices"]}]}
  }
 }

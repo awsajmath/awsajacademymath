@@ -283,32 +283,20 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: how to draw the turned triangle.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Look at the rocket and the triangle.",
-   "Look at the points. Are they the same?",
-   "No. Turn the triangle. Point it up.",
-   "So draw it here with its point up."
+   "Draw a square on its corner.",
+   "Draw a line below it for a string.",
+   "Now it is a kite.",
+   "So my kite has a turned square."
   ],
-  "why": "The space on the rocket has its point up.",
+  "why": "A turned square is still a square.",
   "say": [
-   "The space points up.",
-   "Turn the triangle.",
-   "Draw it with its point up."
+   "Turn the square onto its corner.",
+   "My kite has a turned square."
   ],
-  "answer": "The triangle is drawn at the top of the rocket with its point up.",
-  "pic": {
-   "fp": "lgrk6r",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -6, 324, 284]},
-    {"k": "own", "crop": [-6, -6, 324, 284], "marks": [["oval", 75, 7, 26, 26, "y"], ["oval", 251, 181, 26, 26, "y"]]},
-    {"k": "own", "crop": [-6, -6, 324, 284], "marks": [["fill", 218, 120, 92, 92, "w"], ["paint", "M224 206L304 206L264 126Z", "o", 1]]},
-    {"k": "own", "crop": [-6, -6, 324, 284], "marks": [["fill", 216, 0, 122, 278, "w"], ["paint", "M48 88L128 88L88 8Z", "o", 1], ["path", "M48 88L128 88L88 8Z", "b"]]}
-   ]
-  },
-  "note": "Any color is right."
+  "answer": "My kite has a turned square. A road sign or a window also works.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M320 157C290 184 356 196 326 236", "k"], ["paint", "M390.71 86L320 156.71L249.29 86L320 15.29z", "r"], ["line", 320, 16, 320, 156, "k"], ["line", 250, 86, 390, 86, "k"]]}]}
  },
  "wedo-2": {
   "goal": "We find: the same shape when it is turned.",
@@ -441,5 +429,22 @@
     {"k": "own", "crop": [-6, -6, 430, 294], "marks": [["path", "M24 3.4000000000000004h98a14 14 0 0 1 14 14v87.3a14 14 0 0 1 -14 14h-98a14 14 0 0 1 -14 -14v-87.3a14 14 0 0 1 14 -14Z", "b"], ["path", "M306 -2h87.3a14 14 0 0 1 14 14v98a14 14 0 0 1 -14 14h-87.3a14 14 0 0 1 -14 -14v-98a14 14 0 0 1 14 -14Z", "b"], ["path", "M148 156h98a14 14 0 0 1 14 14v87.3a14 14 0 0 1 -14 14h-98a14 14 0 0 1 -14 -14v-87.3a14 14 0 0 1 14 -14Z", "b"]]}
    ]
   }
+ },
+ "youdo-4": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Turn the triangle so its point is down. Draw it.",
+   "Turn it again so its point is at the side.",
+   "Draw it.",
+   "So I drew the triangle turned 2 ways."
+  ],
+  "why": "Turning a shape does not change the shape.",
+  "say": [
+   "The shape is the same.",
+   "It only turns.",
+   "I drew the triangle turned 2 ways."
+  ],
+  "answer": "I drew the triangle turned 2 ways. Point down, left or right all work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M340 150.97L282 50.51L398 50.51z", "b"], ["paint", "M592.97 100L492.51 158L492.51 42z", "b"]]}]}
  }
 }

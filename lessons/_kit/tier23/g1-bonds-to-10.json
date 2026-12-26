@@ -27,6 +27,8 @@
   "e23a21d9c2": "Choice of 2: show only 3 + 7 and 5 + 4. Ask, which makes 10?",
   "38deaf8e2a": "Prerequisite first: point to a full ten frame and say 10. Then 10 and 1 is 11. Then 10 and 2.",
   "66f2dd0318": "Fewer: do 7 + 3 only. Then 10 − 4: 4 and what make 10?",
-  "378fccd532": "Fewer: do 8 + ? = 10 only. Then 10 = 5 + ?."
+  "378fccd532": "Fewer: do 8 + ? = 10 only. Then 10 = 5 + ?.",
+  "3466299ed1": "Give the first number. The student finds the rest, then tries a different first number.",
+  "7805a56c38": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

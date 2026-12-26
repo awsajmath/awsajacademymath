@@ -443,37 +443,21 @@
   "note": "Many answers: 5 + 2 = 7, 2 + 5 = 7, 7 + 6 = 13, 6 + 7 = 13."
  },
  "youdo-7": {
-  "goal": "We find: the fact family for 18, 11 and 7.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "The whole is 18. The parts are 11 and 7.",
-   "Add facts: one part and the other part make 18.",
-   "Subtract facts: start with 18. Take 1 part away.",
-   "So 11 + 7 = 18, 7 + 11 = 18, 18 − 11 = 7, 18 − 7 = 11."
+   "Pick 1 part: 9.",
+   "9 + 6 = 15. The other part is 6.",
+   "Take away 9 from the whole.",
+   "So 9 + 6 = 15 and 15 − 9 = 6."
   ],
-  "why": "11 and 7 make 18. Take one part away to get the other.",
+  "why": "The same 2 parts and whole make both facts.",
   "say": [
-   "3 numbers make 4 facts.",
-   "The whole is 18.",
-   "11 + 7 = 18.",
-   "18 − 11 = 7."
+   "Break 15 into 2 parts first.",
+   "9 + 6 = 15",
+   "and 15 − 9 = 6"
   ],
-  "answer": "The missing numbers are 7, 11, 7 and 11.",
-  "pic": {
-   "fp": "1ysgvmx",
-   "make": [
-    ["Put 11 red counters on ten frames.", {"k": "gk", "p": [["tf", 11, 0, {"f": 2}]]}],
-    ["Put on 7 blue counters. How many now?", {"k": "gk", "p": [["tf", 11, 7, {"f": 2}], ["eq", "11 + 7 = [?]", 40]]}],
-    ["Now there are 18.", {"k": "gk", "p": [["tf", 11, 7, {"f": 2}], ["eq", "11 + 7 = 18", 40]]}],
-    ["Take the 7 blue counters away. Which part is left?", {"k": "gk", "p": [["tf", 11, 7, {"f": 2, "x": 7}]]}]
-   ],
-   "see": [
-    ["Point to 18. It is the whole.", {"k": "own", "marks": [["ring", 9, 9, 174, 42]]}],
-    ["Point to 11 and 7. They are the parts.", {"k": "own", "marks": [["ring", 9, 67, 104, 42], ["ring", 119, 67, 64, 42]]}],
-    ["Point to 11. Which part goes with it to make 18?", [{"k": "own", "marks": [["ring", 9, 67, 104, 42]], "h": 130}, {"k": "eq", "rows": ["11 + ? = 18"]}]],
-    ["Start with 18. Take 11 away. Which part is left?", [{"k": "own", "marks": [["path", "M9 67H113V109H9Z", "r"], ["t", 61.0, 130, "take away", "r", 20]], "crop": [0, 0, 192, 146], "h": 150}, {"k": "eq", "rows": ["18 − 11 = ?"]}]],
-    ["So write all 4 facts.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["11 + ? = 18", "7 + ? = 18", "18 − 11 = ?", "18 − 7 = ?"]}]]
-   ]
-  }
+  "answer": "9 + 6 = 15 and 15 − 9 = 6 · 12 + 3 = 15 and 15 − 12 = 3. Any 2 parts that make 15 work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["9 + ? = 15 and 15 − 9 = ?"]}]], "write": [{"k": "eq", "rows": ["9 + ? = 15 and 15 − 9 = ?"]}, {"k": "eq", "rows": ["9 + 6 = 15 and 15 − 9 = 6"]}, {"k": "eq", "rows": ["9 + 6 = 15 and 15 − 9 = 6"]}, {"k": "eq", "rows": ["9 + 6 = 15 and 15 − 9 = 6", "12 + 3 = 15 and 15 − 12 = 3"]}]}
  },
  "exit-0": {
   "goal": "We find: the fact family for 9, 8 and 17.",

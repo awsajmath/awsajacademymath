@@ -417,37 +417,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: Jassim's score and the total score.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "36,475 fewer means take away 36,475.",
-   "Jassim: 55,890 − 36,475 = 19,415.",
-   "Total means both scores together. Add them.",
-   "So 55,890 + 19,415 = 75,305. Jassim scores 19,415 points. The total is 75,305 points."
+   "Pick ones digits that need an exchange: 2 and 6.",
+   "Pick numbers about 10,000 apart: 45,312 and 34,806.",
+   "Exchange 1 ten for 10 ones: 12 − 6 = 6.",
+   "Exchange 1 thousand for 10 hundreds: 13 − 8 = 5.",
+   "So 45,312 − 34,806 = 10,506."
   ],
-  "why": "Find Jassim's score first. We need it to find the total.",
+  "why": "1 ten is 10 ones.",
   "say": [
-   "Fewer: the bar is shorter.",
-   "Find Jassim's score first.",
-   "Then add both scores."
+   "Choose the ones digits first.",
+   "45,312 − 34,806 = 10,506"
   ],
-  "answer": "Jassim scores 19,415 points. The total is 75,305 points.",
-  "pic": {
-   "fp": "1p3z0yy",
-   "make": [
-    ["Build Talal's score: 55,890.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 5, "Th": 5, "H": 8, "T": 9}]}],
-    ["We take away 36,475. Exchange 1 ten thousand for 10 thousands. Exchange 1 ten for 10 ones.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "Th": 15, "H": 8, "T": 8, "O": 10}]}],
-    ["Take away 36,475. Count what is left. This is Jassim's score.", {"+": 1, "gone": {"TTh": 3, "Th": 6, "H": 4, "T": 7, "O": 5}}],
-    ["Cut a long paper strip for Talal and a short one for Jassim. Put them end to end for the total.", {"k": "bar", "rows": [{"top": "total", "parts": [[55890, "Talal", "o"], [19415, "Jassim", "g"]]}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 55,890 and 36,475 fewer.", {"k": "story", "nums": ["55,890", "36,475 fewer"], "q": "Find Jassim's score. Then find the total."}],
-    ["Draw Talal's bar. Jassim has fewer points. Draw a shorter bar. The gap is 36,475.", {"k": "bar", "rows": [{"lab": "Talal", "parts": [[55890, "55,890", "o"]]}, {"lab": "Jassim", "parts": [[19415, "?", "g"], [36475, "36,475 fewer", "w", "d"]]}]}],
-    ["1. Take the gap away from Talal's score. This is Jassim's score.", {"k": "col", "op": "−", "rows": ["55,890", "36,475"], "ans": "?", "heads": true}],
-    ["2. Total means both scores together. Put the 2 bars end to end.", {"k": "bar", "rows": [{"top": "?", "parts": [[55890, "55,890", "o"], [19415, "Jassim", "g"]]}]}],
-    ["So write Jassim's score first. Then add it to 55,890 and write the total.", [{"k": "bar", "rows": [{"top": "?", "parts": [[55890, "55,890", "o"], [19415, "Jassim", "g"]]}]}, {"k": "eq", "rows": ["Jassim = ?     Total = ?"]}]]
-   ]
-  },
-  "fill": ["75,305", "19,415", "75,305"]
+  "answer": "45,312 − 34,806 = 10,506 · 62,541 − 51,729 = 10,812. Check: the first ones digit is smaller than the second.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? − ? = ?"]}]], "write": [{"k": "eq", "rows": ["? − ? = ?"]}, {"k": "eq", "rows": ["45,312 − 34,806 = ?"]}, {"k": "eq", "rows": ["45,312 − 34,806 = ?"]}, {"k": "eq", "rows": ["45,312 − 34,806 = ?"]}, {"k": "eq", "rows": ["45,312 − 34,806 = 10,506", "62,541 − 51,729 = 10,812"]}]}
  },
  "wedo-2": {
   "goal": "We find: how much money is left from QR 22,658 when they spend QR 3,600.",
@@ -567,5 +551,22 @@
     [{"k": "own", "marks": [["t", 20, 198, "Reem", "p", 18], ["t", 82, 198, "2", "p", 36], ["t", 138, 198, "0", "p", 36], ["t", 194, 198, "3", "p", 36], ["t", 250, 198, "2", "p", 36], ["t", 306, 198, "4", "p", 36], ["x", 291, 54, 30, 34], ["t", 306, 47, "11", "r", 19], ["x", 235, 54, 30, 34], ["t", 250, 47, "13", "r", 19], ["x", 179, 54, 30, 34], ["t", 194, 47, "14", "r", 19], ["x", 123, 54, 30, 34], ["t", 138, 47, "14", "r", 19], ["x", 67, 54, 30, 34], ["t", 82, 47, "3", "r", 19], ["t", 20, 258, "You", "b", 18], ["t", 306, 258, "6", "b", 36], ["t", 250, 258, "7", "b", 36], ["t", 194, 258, "6", "b", 36], ["t", 138, 258, "9", "b", 36], ["t", 82, 258, "1", "b", 36]], "crop": [-12, 0, 356, 292], "h": 300}, {"k": "cards", "items": ["True", "False"]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "50,000 − 12,500 = 37,500. There must be fewer people.",
+   "Try 37,250.",
+   "Exchange across the zeros: 50,000 − 37,250 = 12,750.",
+   "So 37,250 people work."
+  ],
+  "why": "We exchange across the zeros to get tens and hundreds.",
+  "say": [
+   "The people",
+   "and the empty seats make 50,000.",
+   "50,000 − 37,250 = 12,750"
+  ],
+  "answer": "50,000 − 37,250 = 12,750 · 50,000 − 37,400 = 12,600. Any number of people from 37,001 to 37,499.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["50,000 − ? = ?"]}]], "write": [{"k": "eq", "rows": ["50,000 − ? = ?"]}, {"k": "eq", "rows": ["50,000 − 37,250 = ?"]}, {"k": "eq", "rows": ["50,000 − 37,250 = 12,750"]}, {"k": "eq", "rows": ["50,000 − 37,250 = 12,750", "50,000 − 37,400 = 12,600"]}]}
  }
 }

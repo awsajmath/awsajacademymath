@@ -23,6 +23,8 @@
   "d6bddcd738": "Fewer: do 7 ÷ 100 and 45 ÷ 100 only.",
   "db9b0a6914": "Give the first step: 23 + 35 = 58 dh is written. Student finds 58 ÷ 100.",
   "dfb3ad54fc": "Prerequisite first: 4 ÷ 100 = 0.04 and 8 ÷ 100. Ask, did Ahmed move the 4?",
-  "ef8cd9ad96": "First step only: do 32 ÷ 100 on the chart. Then find the missing number together."
+  "ef8cd9ad96": "First step only: do 32 ÷ 100 on the chart. Then find the missing number together.",
+  "7cf8e1c2db": "Give the first number. The student finds the rest, then tries a different first number.",
+  "dcf24081a5": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

@@ -396,39 +396,38 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: 6 + 2, 7 − 4 and 14 − 8.",
+  "goal": "We find: one that works.",
   "steps": [
-   "6 + 2: count on 2 from 6: 7, 8.",
-   "7 − 4: count back 4 from 7: 6, 5, 4, 3.",
-   "14 − 8: 8 + 6 = 14. So 6.",
-   "So 6 + 2 = 8, 7 − 4 = 3, 14 − 8 = 6."
+   "Draw 7 red counters.",
+   "Fill the frame with yellow: 3 counters.",
+   "7 is more than 3.",
+   "So 7 + 3 = 10."
   ],
-  "why": "Check: 8 + 6 = 14, so 14 − 8 = 6.",
+  "why": "The 2 colors fill the ten frame.",
   "say": [
-   "The same fact, up and down.",
-   "6 + 2 = 8.",
-   "7 − 4 = 3.",
-   "14 − 8 = 6."
+   "Fill the ten frame.",
+   "Use 2 colors.",
+   "7 red + 3 yellow = 10"
   ],
-  "answer": "The answers are 8, 3 and 6.",
-  "keep": [0, 1, 2, {"k": "gk", "p": [["eq", "6 + 2 = {b:8}", 40], ["eq", "7 − 4 = {b:3}", 40], ["eq", "14 − 8 = {b:6}", 40]]}]
+  "answer": "7 red + 3 yellow = 10. 6 + 4, 8 + 2 and 9 + 1 also work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["7 red + ? yellow = 10"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["7 red + ? yellow = 10"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M121.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M373.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M457.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M121.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"], ["paint", "M373.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"], ["paint", "M457.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"]]}, {"k": "eq", "rows": ["7 red + 3 yellow = 10"]}]]}
  },
  "youdo-7": {
-  "goal": "We find: how many dates Ali ate.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Ali has 10 dates. That is the whole.",
-   "3 are left. That is one part.",
-   "Count on from 3 to 10: 4, 5, 6, 7, 8, 9, 10. That is 7.",
-   "So Ali ate 7 dates."
+   "Sara eats 4.",
+   "4 and 6 make 10.",
+   "So 6 dates are left."
   ],
-  "why": "7 and 3 make 10.",
+  "why": "The dates Sara ate and the dates left make 10.",
   "say": [
-   "The whole is 10.",
-   "3 are left.",
-   "3 and 7 make 10.",
-   "Ali ate 7."
+   "Pick how many Sara eats.",
+   "Find how many are left.",
+   "Eats 4.",
+   "Left: 6."
   ],
-  "answer": "Ali ate 7 dates."
+  "answer": "Eats 4. Left: 6 · Eats 1. Left: 9 · Eats 8. Left: 2. The 2 numbers always make 10.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Eats 4. Left: ?."]}]], "write": [{"k": "eq", "rows": ["Eats 4. Left: ?."]}, {"k": "eq", "rows": ["Eats 4. Left: 6."]}, {"k": "eq", "rows": ["Eats 4. Left: 6.", "Eats 1. Left: 9.", "Eats 8. Left: 2."]}]}
  },
  "exit-0": {
   "goal": "We find: 3 + ? = 10 and 10 = ? + 4",

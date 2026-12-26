@@ -156,15 +156,24 @@
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "3,000 is 3 thousands. 60 is 6 tens.",
+   "ask": "Which place makes a 6 worth 60?",
    "look_for": {
-    "right": "1: 24,153 · 2: c) 3,000 · 3: 300",
-    "mistake": "Writes 3 for problem 2: gives the digit, not its value."
+    "right": "23,160 · 43,062 · 83,569. Check: 3 is in the thousands. 6 is in the tens.",
+    "mistake": "Writes only 4 digits, like 3,160."
    }
   },
   {
    "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 24,153 · 2: c) 3,000 · 3: 300 · 4: 23,160 · 43,062 · 83,569. Check: 3 is in the thousands. 6 is in the tens.",
+    "mistake": "Writes 3 for problem 2: gives the digit, not its value."
+   }
+  },
+  {
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 58,036 in words?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Each mark is worth 1,000.",
    "ask": "What number does the arrow point to?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Find the value of the 3 in 30,060.",
    "ask": "Is Hamad right?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "There are no tens, so write 0 in the tens place.",
    "ask": "How many tens are there?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Read the part before the comma, say thousand, then read the rest.",
    "ask": "How do we read 42,163?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "There may be more than 1.",
    "ask": "Which numbers have a 7 in the ten thousands?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "After the comma we need 3 digits.",
    "ask": "What is the numeral?",
    "look_for": {
@@ -227,7 +236,7 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "Find what each mark is worth.",
    "ask": "What number does the arrow point to?",
    "look_for": {
@@ -236,16 +245,16 @@
    }
   },
   {
-   "n": 27,
-   "say": "Watch the 9 hundreds.",
-   "ask": "What is 28,950 + 300?",
+   "n": 28,
+   "say": "Say the thousands first.",
+   "ask": "What comes before the word thousand?",
    "look_for": {
-    "right": "29,250",
-    "mistake": "Writes 28,1250: does not exchange."
+    "right": "42,600 · 46,200 · 40,206. Also 40,602. Say each number in words to check.",
+    "mistake": "Writes 4,206 for forty thousand, two hundred six."
    }
   },
   {
-   "n": 28,
+   "n": 29,
    "say": "Look at the place of the 3.",
    "ask": "Why are 30,500 and 3,500 not the same?",
    "look_for": {

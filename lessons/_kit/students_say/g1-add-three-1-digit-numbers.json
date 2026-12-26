@@ -29,6 +29,7 @@
   "66437f816c": "[9] and [1] *make 10*. / 10 + [5] = 15. | [9] + [1] + [5] = 15.",
   "590f916ee9": "6 and 4 *make 10*. / Add them first. | 6 + 4 = 10. / 10 + 8 = [18].",
   "7a8ffe0657": "7 and 3 *make 10*. / Add them first. | 7 + 3 = 10. / 10 + 6 = [16].",
-  "9ad1c5df6a": "7 needs 3 / to make *10*. / 1 more makes 11. | 3 + 1 = [4]. / 7 + [4] = 11."
+  "9ad1c5df6a": "7 needs 3 / to make *10*. / 1 more makes 11. | 3 + 1 = [4]. / 7 + [4] = 11.",
+  "b8764b0991": "Find 2 numbers that make 10 first. | [6] + [4] + [7] = 17"
  }
 }

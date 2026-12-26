@@ -15,8 +15,9 @@
   {"n": 13, "say": "Build a park model from the map.", "ask": "Where do the swings go?", "look_for": {"right": "The swings, the tree and the pond in the same places.", "mistake": "Builds a park without looking at the map."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "Where is the tree on the map?", "look_for": {"right": "the tree on the map and the tree on the model", "mistake": "Finds it in only 1 place."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "Where is the sheep on the map?", "look_for": {"right": "the bottom model (the sheep is next to the tree, as on", "mistake": "Looks at the things but not where they are."}},
-  {"n": 16, "say": "Let's check our answers.", "ask": "Which model matches the map?", "look_for": {"right": "1: the tree on the map and on the model · 2: the bottom model", "mistake": "Picks the first model: same animals, not same places."}},
-  {"n": 17, "say": "Find the house on the map, then the model.", "ask": "Where is the house?", "look_for": {"right": "Points to the house on both: next to the tree.", "mistake": "Points to the tree on the model."}},
-  {"n": 18, "say": "Look at the map, then draw on the model.", "ask": "Where do the ducks go?", "look_for": {"right": "Ducks drawn in the pond on the model.", "mistake": "Draws the ducks next to the house."}},
-  {"n": 19, "say": "Look at the map, then draw on the model.", "ask": "Where does the tree go?", "look_for": {"right": "A tree drawn next to the house, at the top.", "mistake": "Draws the tree by the pond."}}
+  {"n": 16, "say": "Use the same place on both.", "ask": "What is the tree next to?", "look_for": {"right": "The model matches the map. Next to the pond also works.", "mistake": "Draws the 2 trees in different places."}},
+  {"n": 17, "say": "Let's check our answers.", "ask": "Which model matches the map?", "look_for": {"right": "1: the tree on the map and on the model · 2: the bottom model · 3: The model matches the map. Next to the pond also works.", "mistake": "Picks the first model: same animals, not same places."}},
+  {"n": 18, "say": "Find the house on the map, then the model.", "ask": "Where is the house?", "look_for": {"right": "Points to the house on both: next to the tree.", "mistake": "Points to the tree on the model."}},
+  {"n": 19, "say": "Look at the map, then draw on the model.", "ask": "Where do the ducks go?", "look_for": {"right": "Ducks drawn in the pond on the model.", "mistake": "Draws the ducks next to the house."}},
+  {"n": 20, "say": "Draw where each thing goes.", "ask": "What is next to the tree?", "look_for": {"right": "My map shows where 3 things are. Then build it with toys. Use the same places.", "mistake": "Draws one big thing, with no places."}}
  ]}

@@ -28,6 +28,8 @@
   "bdb75e50e0": "Give the first step: 3 jumps of 60 to 180 are written. Student adds 4 × 6.",
   "d3fb5424d2": "Point: student counts the tens in 36, then counts Lulwa's jumps of 80. Ask, the same?",
   "9dc4ef4335": "Give the fact: 8 × 4 = 32 is written. Student does 30 × 4, then adds.",
-  "6d0447bb70": "Fewer: count the tens only (8 tens = 80). Then the ones."
+  "6d0447bb70": "Fewer: count the tens only (8 tens = 80). Then the ones.",
+  "eede6b2e8d": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "fb5b02b41d": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

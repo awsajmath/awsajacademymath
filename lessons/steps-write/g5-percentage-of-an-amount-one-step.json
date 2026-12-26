@@ -247,38 +247,21 @@
   "fill": ["1,500", "750", "250"]
  },
  "youdo-6": {
-  "goal": "We find: how many books are left.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "50% of 2,560: 2,560 ÷ 2 = 1,280.",
-   "10% of 2,560: 2,560 ÷ 10 = 256.",
-   "Labeled: 1,280 + 256 = 1,536.",
-   "Take the labeled books away from all the books.",
-   "So 50% = 1,280 and 10% = 256. Left: 2,560 − 1,536 = 1,024 books."
+   "50% of 400 is 200. 25% of 400 is 100.",
+   "She labels 200 + 100 = 300 books.",
+   "400 − 300 = 100 books are left.",
+   "So 50% and 25% work. 100 is fewer than 150."
   ],
-  "why": "60% of the books are labeled. The other 40% are left.",
+  "why": "Each percent is a part of the same 400 books.",
   "say": [
-   "50% is 1,280.",
-   "10% is 256.",
-   "1,024 books are left."
+   "Find each percent of 400.",
+   "Then subtract both.",
+   "Sunday 50%, Monday 25%: 100 books left"
   ],
-  "answer": "50% of 2,560 = 1,280. 10% of 2,560 = 256. Left: 1,024 books.",
-  "pic": {
-   "fp": "9tl5n0",
-   "make": [
-    ["Put 2,560 books in 10 equal boxes. Each box is 10%: 256 books.", {"k": "grp", "n": 10, "each": 1, "t": "256", "as": "txt", "names": "10%"}],
-    ["Sunday: label 50%. Move 5 boxes away.", {"k": "grp", "n": 10, "each": 1, "t": "256", "as": "txt", "names": ["Sunday", "Sunday", "Sunday", "Sunday", "Sunday", "10%", "10%", "10%", "10%", "10%"]}],
-    ["Monday: label 10%. Move 1 more box away.", {"k": "grp", "n": 10, "each": 1, "t": "256", "as": "txt", "names": ["Sunday", "Sunday", "Sunday", "Sunday", "Sunday", "Monday", "10%", "10%", "10%", "10%"]}],
-    ["Count the books in the boxes that are left.", {"k": "grp", "n": 10, "each": 1, "t": ["done", "done", "done", "done", "done", "done", "256", "256", "256", "256"], "ring": [6, 7, 8, 9], "as": "txt", "names": ["Sunday", "Sunday", "Sunday", "Sunday", "Sunday", "Monday", "left", "left", "left", "left"]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 2,560, 50% and 10%.", {"k": "story", "nums": ["2,560 books", "50%", "10%"], "q": "How many books are left?"}],
-    ["Draw a bar for 2,560 in 10 equal parts. 10% is 2,560 ÷ 10 = 256.", {"k": "bar", "rows": [{"n": [10, 256, "256", "o"], "top": "2,560 books", "shade": 0}]}],
-    ["Sunday: 50% is 5 parts. Cross them out. 2,560 ÷ 2 = 1,280.", {"k": "bar", "rows": [{"parts": [[256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "w"], [256, "256", "w"], [256, "256", "w"], [256, "256", "w"], [256, "256", "w"]], "top": "2,560 books", "under": [[0, 4, "50% = 1,280"]]}]}],
-    ["Monday: 10% is 1 more part. Cross it out.", {"k": "bar", "rows": [{"parts": [[256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "w"], [256, "256", "w"], [256, "256", "w"], [256, "256", "w"]], "top": "2,560 books", "under": [[0, 4, "50% = 1,280"], [5, 5, "10%"]]}]}],
-    ["So write how many books are in the parts that are left.", {"k": "bar", "rows": [{"parts": [[256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "256", "o", "x"], [256, "", "w"], [256, "", "w"], [256, "", "w"], [256, "", "w"]], "top": "2,560 books", "under": [[0, 5, "labeled"], [6, 9, "?"]]}]}]
-   ]
-  },
-  "fill": ["1,024"]
+  "answer": "Sunday 50%, Monday 25%: 100 books left · Sunday 20%, Monday 50%: 120 books left. One card must be 50%. The other is 25% or 20%.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["Sunday 50%, Monday 25%: 100 books left", "Sunday 20%, Monday 50%: 120 books left"]}]]}
  },
  "exit-0": {
   "goal": "We find: 25% and 10% of 240.",
@@ -530,5 +513,22 @@
    ]
   },
   "fill": ["1", "10"]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick 40. 50% of 40 is 20.",
+   "Now 25% of a number must be 20.",
+   "4 × 20 = 80. 25% of 80 is 20.",
+   "So 50% of 40 = 25% of 80."
+  ],
+  "why": "25% is half of 50%, so the number must be double.",
+  "say": [
+   "50% is a half.",
+   "25% is a fourth.",
+   "50% of 40 = 25% of 80"
+  ],
+  "answer": "50% of 40 = 25% of 80 · 50% of 100 = 25% of 200. The second number is double the first number.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["50% of 40 = 25% of ?"]}]], "write": [{"k": "eq", "rows": ["50% of 40 = 25% of ?"]}, {"k": "eq", "rows": ["50% of 40 = 25% of ?"]}, {"k": "eq", "rows": ["50% of 40 = 25% of 80"]}, {"k": "eq", "rows": ["50% of 40 = 25% of 80", "50% of 100 = 25% of 200"]}]}
  }
 }

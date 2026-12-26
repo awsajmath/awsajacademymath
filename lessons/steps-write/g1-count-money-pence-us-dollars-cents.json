@@ -319,36 +319,21 @@
   "keep": [{"k": "own", "marks": [["ring", 220, 1, 107, 107]]}, {"k": "gk", "p": [["row", ["mon", ["c25"], {"lab": "25"}], ["mon", ["c10"], {"lab": "35"}], ["mon", ["c10"], {"lab": "45"}], ["mon", ["c5"], {"lab": "50"}], ["mon", ["c1"], {"lab": "?"}], {"gap": 18}]]}, [{"k": "own", "h": 230}, {"k": "gk", "p": [["row", ["mon", ["c25"], {"lab": "25"}], ["mon", ["c10"], {"lab": "35"}], ["mon", ["c10"], {"lab": "45"}], ["mon", ["c5"], {"lab": "50"}], ["mon", ["c1"], {"lab": "51"}], {"gap": 18}]]}, {"k": "gk", "p": [["eq", "{b:51 dh}", 36]]}]]
  },
  "youdo-7": {
-  "goal": "We find: how much money Noor has now.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "3 coins of 10 dh: 10, 20, 30 dh.",
-   "Add the 25 dh coin: 30 + 25 = 55 dh.",
-   "Noor finds 5 dh more.",
-   "So 55 + 5 = 60. Noor has 60 dh now."
+   "Pick the 25 dh coin.",
+   "Count: 25, 50.",
+   "That is 2 coins.",
+   "So 2 coins of 25 dh make 50 dh."
   ],
-  "why": "Noor finds more money, so we add it.",
+  "why": "Coins worth less need more coins.",
   "say": [
-   "3 tens is 30.",
-   "30 and 25 is 55.",
-   "55 and 5 is 60."
+   "Pick 1 kind of coin.",
+   "Count to 50.",
+   "2 coins of 25 dh"
   ],
-  "answer": "Noor has 60 dh now.",
-  "pic": {
-   "fp": "837s3p",
-   "make": [
-    ["Put down 3 coins of 10 dh. Count: 10, 20, 30.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10"], {"lab": "30 dh"}]]}],
-    ["Put down the 25 dh coin. Count on: 55 dh.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c25"], {"lab": "55 dh"}]]}],
-    ["Noor finds a 5 dh coin. Put it down. How much now?", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c25"], {"lab": "55 dh"}], ["mon", ["c5"], {"lab": "5 more"}]]}]
-   ],
-   "see": [
-    ["Read it two times. Teacher reads, class says it back. Point to Noor's coins.", {"k": "own"}],
-    ["Count the 10 dh coins: 10, 20, 30 dh.", [{"k": "own", "marks": [["ring", 1, 1, 324, 102]], "h": 160, "crop": [-4, -4, 334, 230]}, {"k": "line", "lo": 0, "hi": 60, "step": 5, "jumps": [[0, 10, "10 dh"], [10, 20, "10 dh"], [20, 30, "10 dh"]], "lab": [0, 10, 20, 30], "u": ""}]],
-    ["Now jump 25 more. Noor has 55 dh.", [{"k": "own", "marks": [["ring", 1, 112, 108, 108]], "h": 160, "crop": [-4, -4, 334, 230]}, {"k": "line", "lo": 0, "hi": 60, "step": 5, "jumps": [[0, 10, "10 dh"], [10, 20, "10 dh"], [20, 30, "10 dh"], [30, 55, "25 dh"]], "lab": [0, 10, 20, 30, 55], "u": ""}]],
-    ["Noor finds 5 dh. Jump 5 more from 55.", [{"k": "own", "h": 160}, {"k": "line", "lo": 0, "hi": 60, "step": 5, "jumps": [[0, 10, "10 dh"], [10, 20, "10 dh"], [20, 30, "10 dh"], [30, 55, "25 dh"], [55, 60, "5 dh"]], "lab": [0, 10, 20, 30, 55], "u": "", "ask": [60]}]],
-    ["So count on 5 from 55. Write how much money Noor has now.", "="]
-   ]
-  },
-  "fill": ["60"]
+  "answer": "2 coins of 25 dh · 5 coins of 10 dh · 10 coins of 5 dh. 1 coin of 50 dh and 50 coins of 1 dh work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? coins of 25 dh"]}]], "write": [{"k": "eq", "rows": ["? coins of 25 dh"]}, {"k": "eq", "rows": ["? coins of 25 dh"]}, {"k": "eq", "rows": ["2 coins of 25 dh"]}, {"k": "eq", "rows": ["2 coins of 25 dh", "5 coins of 10 dh", "10 coins of 5 dh"]}]}
  },
  "exit-1": {
   "goal": "We find: the coin worth more.",
@@ -451,5 +436,22 @@
     ["So circle how much this coin is worth.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["1 dh", "10 dh"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Start with 50 dh.",
+   "50 + 25 = 75.",
+   "75 + 10 = 85.",
+   "So the coins make 85 dh. That is more than 60 dh."
+  ],
+  "why": "Start with the coin worth the most and count on.",
+  "say": [
+   "Start with the coin worth the most.",
+   "50 + 25 + 10",
+   "= 85 dh"
+  ],
+  "answer": "50 + 25 + 10 = 85 dh · 50 + 10 + 5 = 65 dh. You need 50 dh. 50 + 5 + 1 is too small.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["50 + ? + ? = ? dh"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["50 + ? + ? = ? dh"]}], [{"k": "own"}, {"k": "eq", "rows": ["50 + 25 + ? = ? dh"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["50 + 25 + 10 = 85 dh", "50 + 10 + 5 = 65 dh"]}]]}
  }
 }

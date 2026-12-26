@@ -17,12 +17,13 @@
   {"n": 15, "say": "Now try this one on your own.", "ask": "Where does the short hand point?", "look_for": {"right": "10", "mistake": "Reads the minute hand as the hour."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "Where does the long hand point?", "look_for": {"right": "half past 6", "mistake": "Picks 6 o’clock: does not look at the long hand."}},
   {"n": 17, "say": "Now try this one on your own.", "ask": "Where does the long hand go?", "look_for": {"right": "minute hand to 6", "mistake": "Points the short hand right at 5."}},
-  {"n": 18, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 4 · 2: 10 · 3: half past 6 · 4: minute hand to 6; hour hand halfway between 5 and 6", "mistake": "Writes 5 for 1: reads the next number."}},
-  {"n": 19, "say": "Show me what you learned today.", "ask": "What time is it?", "look_for": {"right": "8", "mistake": "Writes 9: reads the next number."}},
-  {"n": 20, "say": "Let's find half past 8.", "ask": "Which clock shows half past 8?", "look_for": {"right": "C", "mistake": "Circles A (8 o’clock)."}},
-  {"n": 21, "say": "Let's say where the minute hand points at half past.", "ask": "At half past, where is the minute hand?", "look_for": {"right": "6", "mistake": "Circles 12: mixes up o’clock and half past."}},
-  {"n": 22, "say": "Nouf draws half past 11.", "ask": "Is Nouf right?", "look_for": {"right": "False. The hour hand must be halfway between 11 and 12.", "mistake": "Circles True: does not check the hour hand."}},
-  {"n": 23, "say": "Let's compare wake-up times.", "ask": "Who wakes up first?", "look_for": {"right": "a) Saad", "mistake": "Circles Ali: thinks half past comes first."}},
-  {"n": 24, "say": "Let's draw half past 11.", "ask": "Where do the hands go?", "look_for": {"right": "minute hand to 6; hour hand halfway between 11 and 12", "mistake": "Puts the short hand on 11: forgets it moves halfway."}},
-  {"n": 25, "say": "Sara says half past 11.", "ask": "Is Sara right?", "look_for": {"right": "False. It is half past 10.", "mistake": "Circles True: reads the next number, 11."}}
+  {"n": 18, "say": "Put the minute hand on 6.", "ask": "Is the hour hand between 2 numbers?", "look_for": {"right": "It is half past 3 · It is half past 9. Minute hand on 6. Hour hand halfway to the next number.", "mistake": "Puts the hour hand on 3, not between 3 and 4."}},
+  {"n": 19, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 4 · 2: 10 · 3: half past 6 · 4: minute hand to 6; hour hand halfway between 5 and 6 · 5: It is half past 3 · It is half past 9. Minute hand on 6. Hour hand halfway to the next number.", "mistake": "Writes 5 for 1: reads the next number."}},
+  {"n": 20, "say": "Show me what you learned today.", "ask": "What time is it?", "look_for": {"right": "8", "mistake": "Writes 9: reads the next number."}},
+  {"n": 21, "say": "Let's find half past 8.", "ask": "Which clock shows half past 8?", "look_for": {"right": "C", "mistake": "Circles A (8 o’clock)."}},
+  {"n": 22, "say": "Let's say where the minute hand points at half past.", "ask": "At half past, where is the minute hand?", "look_for": {"right": "6", "mistake": "Circles 12: mixes up o’clock and half past."}},
+  {"n": 23, "say": "Start at 6 o’clock. Say the half past times.", "ask": "Which half past time comes after 6 o’clock?", "look_for": {"right": "Half past 6 · half past 7 · half past 8. Half past 9 is too late. It is after 9 o’clock.", "mistake": "Writes half past 9. That is after 9 o’clock."}},
+  {"n": 24, "say": "Let's compare wake-up times.", "ask": "Who wakes up first?", "look_for": {"right": "a) Saad", "mistake": "Circles Ali: thinks half past comes first."}},
+  {"n": 25, "say": "Let's draw half past 11.", "ask": "Where do the hands go?", "look_for": {"right": "minute hand to 6; hour hand halfway between 11 and 12", "mistake": "Puts the short hand on 11: forgets it moves halfway."}},
+  {"n": 26, "say": "Sara says half past 11.", "ask": "Is Sara right?", "look_for": {"right": "False. It is half past 10.", "mistake": "Circles True: reads the next number, 11."}}
  ]}

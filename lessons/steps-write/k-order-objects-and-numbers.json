@@ -551,5 +551,22 @@
   ],
   "answer": "False. 8 is the greatest, not the smallest. Smallest to greatest is 2, 6, 8.",
   "pic": {"fp": "otxyhl", "make": [["Look at the cards 8, 6, 2. Make a cube train for each.", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"lab": "8", "n": [8, 1, "", "r"]}, {"lab": "6", "n": [6, 1, "", "b"]}, {"lab": "2", "n": [2, 1, "", "g"]}]}]], ["Smallest to greatest: the first train is the shortest. Which one is shortest?", {"k": "bar", "rows": [{"lab": "8", "n": [8, 1, "", "r"]}, {"lab": "6", "n": [6, 1, "", "b"]}, {"lab": "2", "n": [2, 1, "", "g"]}]}], ["The 2 train is the shortest. Is it first on the cards?", [{"k": "own", "h": 120, "crop": [-6, -4, 376, 106], "marks": [["path", "M4,4 h100 v90 h-100 Z", "y"]]}, {"k": "bar", "rows": [{"lab": "8", "n": [8, 1, "", "r"]}, {"lab": "6", "n": [6, 1, "", "b"]}, {"lab": "2", "n": [2, 1, "", "g"]}]}]]], "see": [["Read the 3 cards. Ali starts with 8.", {"k": "own", "crop": [-6, -4, 376, 106], "marks": [["path", "M4,4 h100 v90 h-100 Z", "y"]]}], ["Find 8, 6 and 2 on the line. Which is the smallest?", [{"k": "own", "h": 120}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[8, "", "r"], [6, "", "b"], [2, "", "g"]]}]], ["2 is the smallest.", [{"k": "own", "h": 120, "crop": [-6, -4, 376, 106], "marks": [["path", "M260,4 h100 v90 h-100 Z", "y"]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[8, "", "r"], [6, "", "b"], [2, "", "g"]], "ring": [2]}]], ["Smallest to greatest starts with the smallest. Look at the first card.", [{"k": "own", "h": 120, "crop": [-6, -4, 376, 106], "marks": [["path", "M4,4 h100 v90 h-100 Z", "y"]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[8, "", "r"], [6, "", "b"], [2, "", "g"]], "ring": [2]}]], ["So is Ali right? Circle True or False.", [{"k": "own", "h": 120}, {"k": "cards", "items": ["True", "False"]}]]], "write": [{"k": "own", "crop": [-6, -4, 376, 106], "marks": [["path", "M4,4 h100 v90 h-100 Z", "y"]]}, [{"k": "own", "h": 120, "crop": [-6, -4, 376, 106], "marks": [["path", "M260,4 h100 v90 h-100 Z", "y"]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[8, "", "r"], [6, "", "b"], [2, "", "g"]], "ring": [2]}], [{"k": "own", "h": 120, "crop": [-6, -4, 376, 106], "marks": [["path", "M4,4 h100 v90 h-100 Z", "y"]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[8, "", "r"], [6, "", "b"], [2, "", "g"]], "ring": [8]}], [{"k": "own", "marks": [], "h": 100, "crop": [-6, -4, 376, 106]}, {"k": "gk", "p": [["t", "smallest to greatest", "k", 24]]}, {"k": "gk", "p": [["trk", ["2", "6", "8"]]]}, {"k": "cards", "items": ["True", "False"]}]], "first": true}
+ },
+ "youdo-10": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw trains with 4, 2 and 7 cubes.",
+   "2 is the smallest.",
+   "7 is the greatest. 4 is in the middle.",
+   "So the order is 2, 4, 7."
+  ],
+  "why": "Fewer cubes means a smaller number.",
+  "say": [
+   "Draw 3 trains. Count the cubes.",
+   "Order the numbers.",
+   "2, 4, 7"
+  ],
+  "answer": "2, 4, 7. Any 3 different numbers to 10. The smallest is first.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M76.67 74h26v26h-26z", "r"], ["paint", "M102.67 74h26v26h-26z", "r"], ["t", 102.66666666666667, 142, "2", "k", 36], ["paint", "M268 74h26v26h-26z", "b"], ["paint", "M294 74h26v26h-26z", "b"], ["paint", "M320 74h26v26h-26z", "b"], ["paint", "M346 74h26v26h-26z", "b"], ["t", 320.0, 142, "4", "k", 36], ["paint", "M446.33 74h26v26h-26z", "g"], ["paint", "M472.33 74h26v26h-26z", "g"], ["paint", "M498.33 74h26v26h-26z", "g"], ["paint", "M524.33 74h26v26h-26z", "g"], ["paint", "M550.33 74h26v26h-26z", "g"], ["paint", "M576.33 74h26v26h-26z", "g"], ["paint", "M602.33 74h26v26h-26z", "g"], ["t", 537.3333333333334, 142, "7", "k", 36]]}, {"k": "eq", "rows": ["2, 4, 7"]}]]}
  }
 }

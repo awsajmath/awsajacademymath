@@ -25,6 +25,8 @@
   "7de6d5ffc0": "Boats go up *in 3s*. / Cars go up *in 4s*. | Boats: 3, 6, [9], [12]. / Cars: 4, [8], 12, [16].",
   "4f018ce971": "I multiply *both parts* / by the same number. / The second is double the first. | [2 : 4] and [5 : 10]. / I circle [a] and [c].",
   "bfb9e170b1": "For every 3 red, / there are 5 blue. / I find the *groups*. | 15 ÷ 3 = [5] groups. / [5] × 5 = [25]. / There are [25] blue pens.",
-  "1c7eec3bf6": "*Circles first*, / then triangles. | circles : triangles / = [4 : 5]."
+  "1c7eec3bf6": "*Circles first*, / then triangles. | circles : triangles / = [4 : 5].",
+  "a62e183ece": "The first word goes / with the first number. | red : blue = [5] : / [4] blue : red = [4] : [5]",
+  "0b8d7e2407": "1 group is 3 red / and 5 blue. | [3] red and [5] blue"
  }
 }

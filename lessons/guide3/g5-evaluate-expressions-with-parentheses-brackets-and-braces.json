@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Now try this one on your own.",
-   "ask": "What is your answer?",
+   "say": "Work backward from 10.",
+   "ask": "What must the [ ] make?",
    "look_for": {
-    "right": "( ) = 8; [ ] = 16; { } = 10; Answer 50",
-    "mistake": "Guesses without looking at the picture."
+    "right": "( 3 + 4 ) × 2 − 4 = 10 · ( 5 + 2 ) × 2 − 4 = 10 · ( 6 + 1 ) × 2 − 4 = 10. The 2 numbers add to 7. 0 and 7 also work.",
+    "mistake": "Makes the 2 numbers add to 10."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is the value of each layer?",
    "look_for": {
-    "right": "1: ( ) = 8 · Answer 16 · 2: ( ) = 5 · [ ] = 5 · Answer 20 · 3: ( ) = 9 · [ ] = 3 · Answer 6 · 4: ( ) = 6 · [ ] = 30 · Answer 10 · 5: ( ) = 5 · [ ] = 20 · { } = 30 · Answer 10 · 6: ( ) = 8 · [ ] = 16 · { } = 10 · Answer 50",
+    "right": "1: ( ) = 8 · Answer 16 · 2: ( ) = 5 · [ ] = 5 · Answer 20 · 3: ( ) = 9 · [ ] = 3 · Answer 6 · 4: ( ) = 6 · [ ] = 30 · Answer 10 · 5: ( ) = 5 · [ ] = 20 · { } = 30 · Answer 10 · 6: ( 3 + 4 ) × 2 − 4 = 10 · ( 5 + 2 ) × 2 − 4 = 10 · ( 6 + 1 ) × 2 − 4 = 10. The 2 numbers add to 7. 0 and 7 also work.",
     "mistake": "Skipping a layer."
    }
   },
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "In this problem we draw ( ) and [ ] to make it true.",
-   "ask": "What is your answer?",
+   "say": "Work out the ( ) first.",
+   "ask": "What is 8 − 2?",
    "look_for": {
-    "right": "2 × [(3 + 4) − 1] = 2 × [7 − 1] = 2 × 6 = 12 (2 × (3 + 4 − 1) also works)",
-    "mistake": "Putting ( ) round 2 × 3 (gives 9)."
+    "right": "3 × (8 − 2) + 4 = 22 · 3 × (8 − 2 + 4) = 30 · 3 × 8 − (2 + 4) = 18. (3 × 8) − 2 + 4 = 26 also works.",
+    "mistake": "Works from left to right and does not do the ( ) first."
    }
   }
  ]

@@ -383,5 +383,22 @@
    ]
   },
   "note": "Any night picture is right: sleeping, putting on pajamas, a bedtime story."
+ },
+ "youdo-4": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Think of the day: I go to school. Draw it.",
+   "Think of the night: I sleep. Draw it.",
+   "So I go to school in the day and sleep at night."
+  ],
+  "why": "We do different things in the day and at night.",
+  "say": [
+   "First draw day.",
+   "Then draw night.",
+   "I go to school",
+   "in the day and sleep at night."
+  ],
+  "answer": "I go to school in the day and sleep at night. Day: eat breakfast. Night: put on pajamas.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M28 50a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "y"], ["path", "M52 18L52 10", "o"], ["path", "M74.63 27.37L80.28 21.72", "o"], ["path", "M84 50L92 50", "o"], ["path", "M74.63 72.63L80.28 78.28", "o"], ["path", "M52 82L52 90", "o"], ["path", "M29.37 72.63L23.72 78.28", "o"], ["path", "M20 50L12 50", "o"], ["path", "M29.37 27.37L23.72 21.72", "o"], ["line", 208, 66, 208, 18, "k"], ["paint", "M208 16L246 28L208 40z", "p"], ["paint", "M126 104h164v106h-164z", "o"], ["paint", "M114 104L208 62L302 104z", "r"], ["paint", "M190 154h36v56h-36z", "b"], ["paint", "M140 126h32v30h-32z", "y"], ["paint", "M244 126h32v30h-32z", "y"], ["path", "M62 176.64L49.52 212", "k"], ["path", "M62 176.64L74.48 212", "k"], ["path", "M37.04 160L62 147.52L86.96 160", "k"], ["paint", "M52.64 141.28L71.36 141.28L75.52 176.64L48.48 176.64z", "g"], ["paint", "M45.36 124.64a16.64 16.64 0 1 0 33.28 0a16.64 16.64 0 1 0 -33.28 0z", "y"], ["path", "M56.18 122.98h.1", "k"], ["path", "M67.82 122.98h.1", "k"], ["path", "M55.34 131.3Q62 137.12 68.66 131.3", "k"], ["paint", "M591 22C551 26 551 82 597 82C573 70 573 36 591 22z", "y"], ["paint", "M519 29L522.97 38.54L533.27 39.36L525.42 46.09L527.82 56.14L519 50.75L510.18 56.14L512.58 46.09L504.73 39.36L515.03 38.54z", "y"], ["paint", "M389 25L392.97 34.54L403.27 35.36L395.42 42.09L397.82 52.14L389 46.75L380.18 52.14L382.58 42.09L374.73 35.36L385.03 34.54z", "y"], ["line", 357, 96, 357, 208, "k"], ["line", 613, 150, 613, 208, "k"], ["paint", "M357 164h256v26h-256z", "o"], ["paint", "M370 138a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "y"], ["path", "M383 136q5 6 10 0M399 136q5 6 10 0", "k"], ["paint", "M423 164C425 118 479 122 609 142V164z", "b"]]}]}
  }
 }

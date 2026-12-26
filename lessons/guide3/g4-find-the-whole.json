@@ -183,15 +183,24 @@
   },
   {
    "n": 21,
-   "say": "Find 1 part first in each one.",
-   "ask": "Which sentences are true?",
+   "say": "The whole is 4 parts. 3 fourths is 3 parts.",
+   "ask": "If 1 part is 6, what is the whole?",
    "look_for": {
-    "right": "1: 30 · 2: 15. 45. · 3: 56 (7 × 8) · 4: b) 54 (45 ÷ 5 = 9, 9 × 6 = 54) · 5: True. False (18). True. · 6: 100 ml is 1/4 . Whole: 100 × 4 = 400 ml. · 7: A: 1 part 10, whole 40. B: 1 part 6, whole 36. A is greater.",
-    "mistake": "Says True for 2/3 is 12: multiplies 12 by 3."
+    "right": "3/4 of 24 is 18 · 3/4 of 28 is 21 · 3/4 of 36 is 27. Also 32 and 24.",
+    "mistake": "Multiplies 1 part by 3 to find the whole."
    }
   },
   {
    "n": 22,
+   "say": "Find 1 part first in each one.",
+   "ask": "Which sentences are true?",
+   "look_for": {
+    "right": "1: 30 · 2: 15. 45. · 3: 56 (7 × 8) · 4: b) 54 (45 ÷ 5 = 9, 9 × 6 = 54) · 5: True. False (18). True. · 6: 100 ml is 1/4 . Whole: 100 × 4 = 400 ml. · 7: A: 1 part 10, whole 40. B: 1 part 6, whole 36. A is greater. · 8: 3/4 of 24 is 18 · 3/4 of 28 is 21 · 3/4 of 36 is 27. Also 32 and 24.",
+    "mistake": "Says True for 2/3 is 12: multiplies 12 by 3."
+   }
+  },
+  {
+   "n": 23,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is the whole if 1/5 is 9?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "1 seventh of a number is 6. Find the whole.",
    "ask": "How many equal parts are in the whole?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "3 fifths of a number is 24. Find the whole.",
    "ask": "What do we find first?",
    "look_for": {
@@ -218,12 +227,12 @@
    }
   },
   {
-   "n": 25,
-   "say": "Find the whole, then take away the books.",
-   "ask": "How much is left?",
+   "n": 26,
+   "say": "Find 1 part. Then multiply by 5.",
+   "ask": "If 2 parts are 12, how much is 1 part?",
    "look_for": {
-    "right": "600 ÷ 2 = 300. Whole: 300 × 5 = QR 1,500. Left: 1,500 − 600 = QR 900.",
-    "mistake": "Stops at QR 1,500 and does not find what is left."
+    "right": "1/5 of 60 is 12 · 2/5 of 30 is 12 · 3/5 of 20 is 12. Also 4 and 15.",
+    "mistake": "Multiplies 12 by 5 each time."
    }
   }
  ]

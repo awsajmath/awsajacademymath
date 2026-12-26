@@ -482,28 +482,37 @@
   }
  },
  "youdo-5": {
-  "goal": "We find: how to draw the same amount of balls.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Count the balls. How many?",
-   "There are 3. Draw 1 for each.",
-   "So draw 3 balls. The same amount."
+   "Ali has 4 dates.",
+   "Match the plate of 2. Ali has some left over.",
+   "The plates of 3 and 1 also have fewer.",
+   "So color the plates of 2, 3 and 1."
   ],
-  "why": "1 ball for each ball. None are left over.",
+  "why": "Fewer means Ali has some left over.",
   "say": [
-   "3 balls here.",
-   "Draw 3 balls.",
-   "The same amount."
+   "Match each plate to Ali's plate.",
+   "Color the plates of 2,",
+   "3 and 1."
   ],
-  "answer": "3 balls are drawn. 3 and 3 are the same amount.",
-  "pic": {
-   "fp": "1hboerf",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, -4, 356, 286], "marks": [["t", 74, 102, "1", "k", 22], ["t", 174, 102, "2", "k", 22], ["t", 274, 102, "?", "k", 16]]},
-    {"k": "own", "crop": [-4, -4, 356, 286], "marks": [["line", 74, 90, 74, 176, "b"], ["paint", "M43.6 210a30.4 30.4 0 1 0 60.8 0a30.4 30.4 0 1 0 -60.8 0Z", "y", 1], ["paint", "M44 210Q74 190 104 210Q74 190 44 210Z", "k", 1]]},
-    {"k": "own", "crop": [-4, -4, 356, 286], "marks": [["line", 74, 90, 74, 176, "b"], ["line", 174, 90, 174, 176, "b"], ["line", 274, 90, 274, 176, "b"], ["paint", "M43.6 210a30.4 30.4 0 1 0 60.8 0a30.4 30.4 0 1 0 -60.8 0Z", "y", 1], ["paint", "M44 210Q74 190 104 210Q74 190 44 210Z", "k", 1], ["paint", "M143.6 210a30.4 30.4 0 1 0 60.8 0a30.4 30.4 0 1 0 -60.8 0Z", "y", 1], ["paint", "M144 210Q174 190 204 210Q174 190 144 210Z", "k", 1], ["paint", "M243.6 210a30.4 30.4 0 1 0 60.8 0a30.4 30.4 0 1 0 -60.8 0Z", "y", 1], ["paint", "M244 210Q274 190 304 210Q274 190 244 210Z", "k", 1], ["t", 74, 257, "1", "k", 22], ["t", 174, 257, "2", "k", 22], ["t", 274, 257, "3", "b", 30]]}
-   ]
-  }
+  "answer": "Color the plates of 2, 3 and 1. Find all 3. The plate of 4 is the same.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M7 204a59 59 0 1 1 118 0a59 59 0 1 1 -118 0zM33 181a10 15.5 0 1 0 20 0a10 15.5 0 1 0 -20 0zM79 227a10 15.5 0 1 0 20 0a10 15.5 0 1 0 -20 0z", "y"], ["paint", "M261 204a59 59 0 1 1 118 0a59 59 0 1 1 -118 0zM287 181a10 15.5 0 1 0 20 0a10 15.5 0 1 0 -20 0zM310 204a10 15.5 0 1 0 20 0a10 15.5 0 1 0 -20 0zM333 227a10 15.5 0 1 0 20 0a10 15.5 0 1 0 -20 0z", "y"], ["paint", "M515 204a59 59 0 1 1 118 0a59 59 0 1 1 -118 0zM564 204a10 15.5 0 1 0 20 0a10 15.5 0 1 0 -20 0z", "y"]]}]}
+ },
+ "youdo-6": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 3 yellow dots.",
+   "Draw 3 red dots to match.",
+   "Draw 2 more red dots.",
+   "So red has more and yellow has fewer."
+  ],
+  "why": "The set with some left over has more.",
+  "say": [
+   "Line them up.",
+   "Red must have some left over.",
+   "Red has more and yellow has fewer."
+  ],
+  "answer": "Red has more and yellow has fewer. Match the dots. Some red dots are left over.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}]}
  }
 }

@@ -156,15 +156,24 @@
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Only 1 digit changes.",
+   "ask": "What is 1 counter worth in your column?",
    "look_for": {
-    "right": "1: 215,403 · 2: 132,051 · 3: c) 4,000",
-    "mistake": "Circles 4 or 400 in problem 3: does not count the places from the right."
+    "right": "540,310 · 270,310 · 240,340. Also 243,310, 240,610 and 240,313.",
+    "mistake": "Puts the 3 counters in different columns."
    }
   },
   {
    "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 215,403 · 2: 132,051 · 3: c) 4,000 · 4: 540,310 · 270,310 · 240,340. Also 243,310, 240,610 and 240,313.",
+    "mistake": "Circles 4 or 400 in problem 3: does not count the places from the right."
+   }
+  },
+  {
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is the value of the 4 in 245,812?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "There are no ones, so the last digit is 0.",
    "ask": "How many ones are there?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "6 boxes, 6 digits.",
    "ask": "What goes in each box?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "There may be more than 1.",
    "ask": "Which numbers have a 5 in the hundred thousands?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Look at the biggest place.",
    "ask": "Which sign goes between 99,999 and 100,000?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Only 1 place changes.",
    "ask": "What is the number now?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Compare values, not digits.",
    "ask": "Is the 8 worth more than the 7?",
    "look_for": {
@@ -227,12 +236,21 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "Use a place word.",
    "ask": "Why is every 6-digit number greater than 99,999?",
    "look_for": {
     "right": "100,000. It is 1 more than 99,999, so every 6-digit number is greater than 99,999.",
     "mistake": "Says more digits is bigger, with no place word."
+   }
+  },
+  {
+   "n": 28,
+   "say": "A digit to the left is worth more.",
+   "ask": "What is the 4 worth in your number?",
+   "look_for": {
+    "right": "724,900 · 407,290. Check: the 4 is to the left of the 9.",
+    "mistake": "Thinks 9 is always worth more than 4."
    }
   }
  ]

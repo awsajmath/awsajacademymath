@@ -26,6 +26,8 @@
   "125fa2fd26": "I multiply by the *ones*, / then by the *tens*. | [1,234] + [24,680] / = [25,914].",
   "1a9e09fb3f": "The 2 in 24 / is *2 tens*. / So it is × 20. | 5,402 × 20 = [108,040]. / Khadija [forgot] the 0. / I circle [False].",
   "d01fb356d9": "The 3 in 34 / is *3 tens*. | It should be × [30]. / The answer is [a].",
-  "3d29a8a351": "I multiply by the *ones*, / then by the *tens*. | [3,142] + [62,840] / = [65,982]."
+  "3d29a8a351": "I multiply by the *ones*, / then by the *tens*. | [3,142] + [62,840] / = [65,982].",
+  "18e4ba194b": "Find the distance for one plane. / Then match it. | 1,250 × [24] days / = 2,500 × [12] days / = [30,000] km",
+  "b44a9575f4": "Estimate first: 2,500 × 20 = 50,000. | [2,500] × [21] = [52,500]"
  }
 }

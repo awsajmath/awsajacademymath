@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What are the coordinates of A, B and C?",
+   "say": "C is straight up or down from B.",
+   "ask": "Which number is the same for B and C?",
    "look_for": {
-    "right": "(2, 6)",
-    "mistake": "1: writes A (7, 1): goes up first, then across."
+    "right": "C (7, 8) D (3, 8) · C (7, 1) D (3, 1). C is (7, any number but 4). D has the same y.",
+    "mistake": "Mixes up x and y and writes (8, 7)."
    }
   },
   {
@@ -195,7 +195,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What are the coordinates of A, B and C?",
    "look_for": {
-    "right": "1: A (1, 7), B (6, 9), C (8, 2) · 2: D (3, 8), E (6, 2), F (0, 4) on the y-axis. · 3: Q · 4: Any (x, 5), for example (6, 5) and (9, 5). · 5: A straight line. Next: (7, 8). · 6: D (1, 5) · 7: (2, 6)",
+    "right": "1: A (1, 7), B (6, 9), C (8, 2) · 2: D (3, 8), E (6, 2), F (0, 4) on the y-axis. · 3: Q · 4: Any (x, 5), for example (6, 5) and (9, 5). · 5: A straight line. Next: (7, 8). · 6: D (1, 5) · 7: C (7, 8) D (3, 8) · C (7, 1) D (3, 1). C is (7, any number but 4). D has the same y.",
     "mistake": "1: writes A (7, 1): goes up first, then across."
    }
   },

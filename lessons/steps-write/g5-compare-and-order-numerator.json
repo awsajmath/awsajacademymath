@@ -459,33 +459,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the greater fraction, 5/7 or 3/8.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Half of 7 is 3.5. 5 is more than 3.5. 5/7 is more than half.",
-   "Half of 8 is 4. 3 is less than 4. 3/8 is less than half.",
-   "So 5/7 > 3/8. Circle 5/7."
+   "All the numerators are 4.",
+   "A greater denominator makes smaller parts.",
+   "The denominator must be between 5 and 9.",
+   "So the denominators are 6, 7 and 8."
   ],
-  "why": "One fraction is more than half and the other is less than half.",
+  "why": "More parts in the whole means smaller parts.",
   "say": [
-   "5/7 is more than half.",
-   "3/8 is less than half.",
-   "5/7 is greater."
+   "The numerators are the same.",
+   "Look at the size of the parts.",
+   "The denominators are 6, 7 and 8."
   ],
-  "answer": "5/7 is greater: 5/7 > 1/2 and 3/8 < 1/2.",
-  "pic": {
-   "fp": "yroyl1",
-   "make": [
-    ["Take a strip with 7 equal parts. Color 5 parts. Take a strip with 8 parts. Color 3.", {"k": "frac", "items": [[5, 7, "5/7"], [3, 8, "3/8"]]}],
-    ["Fold a strip of the same length in 2 halves. Put it over the 5/7 strip.", {"k": "frac", "items": [[1, 2, "1/2", "p"], [5, 7, "5/7"]]}],
-    ["Put the half strip over the 3/8 strip too. Is the color longer or shorter than half?", {"k": "frac", "items": [[1, 2, "1/2", "p"], [3, 8, "3/8", "g"]]}]
-   ],
-   "see": [
-    ["Look at the 2 fractions. Compare each one with 1/2.", [{"k": "own", "marks": [], "h": 160}, {"k": "frac", "items": [[1, 2, "1/2", "p"]]}]],
-    ["5/7: 7 parts. Half of 7 is 3.5. 5 parts are colored. More or less than half?", [{"k": "own", "marks": [["ring", 10, 6, 55, 112]], "h": 130}, {"k": "bar", "rows": [{"lab": "halves", "parts": [[3.5, "1/2", "w"], [3.5, "1/2", "w"]]}, {"lab": "5/7", "n": [7, 1, ""], "shade": 5}], "fit": true}]],
-    ["3/8: 8 parts. Half of 8 is 4. 3 parts are colored. More or less than half?", [{"k": "own", "marks": [["ring", 172, 6, 55, 112]], "h": 130}, {"k": "bar", "rows": [{"lab": "halves", "parts": [[4.0, "1/2", "w"], [4.0, "1/2", "w"]]}, {"lab": "3/8", "n": [8, 1, ""], "shade": 3}], "fit": true}]],
-    ["So circle the greater fraction.", {"k": "own", "marks": []}]
-   ]
-  }
+  "answer": "6, 7 and 8. The numerators are all 4.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4/9 < 4/? < 4/5"]}]], "write": [{"k": "eq", "rows": ["4/9 < 4/? < 4/5"]}, {"k": "eq", "rows": ["4/9 < 4/? < 4/5"]}, {"k": "eq", "rows": ["4/9 < 4/? < 4/5"]}, {"k": "eq", "rows": ["4/9 < 4/? < 4/5"]}]}
  },
  "youdo-7": {
   "goal": "We find: <, > or = for 2 3/8 and 2 1/5.",
@@ -525,41 +513,20 @@
   }
  },
  "youdo-12": {
-  "goal": "We find: who drinks more, Maryam or Khalid.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Make the top numbers the same: 3/5 = 6/10.",
-   "Compare 6/10 and 6/11. Both have 6 parts.",
-   "Tenths are bigger than elevenths.",
-   "So 6/10 > 6/11 and 3/5 > 6/11. Circle Maryam."
+   "Pick a numerator: 3.",
+   "Pick 3 denominators: 10, 7 and 4.",
+   "Tenths are the smallest parts. Fourths are the biggest.",
+   "So 3 tenths < 3 sevenths < 3 fourths."
   ],
-  "why": "With the same number of parts, the bigger parts make more.",
+  "why": "The same number of smaller parts is a smaller amount.",
   "say": [
-   "3 fifths is 6 tenths.",
-   "Tenths are bigger than elevenths.",
-   "Maryam drinks more."
+   "Same numerator:",
+   "the greatest denominator is the smallest fraction.",
+   "3/10 < 3/7 < 3/4"
   ],
-  "answer": "Maryam drinks more: 3/5 = 6/10 and 6/10 > 6/11.",
-  "pic": {
-   "fp": "9usvts",
-   "make": [
-    ["Take 2 bottles of the same size. Pour water to 3/5 in one and to 6/11 in the other.", {"k": "jug", "jugs": [{"max": 5, "step": 1, "lab": 5, "lev": 3, "t": "Maryam 3/5"}, {"max": 11, "step": 1, "lab": 11, "lev": 6, "t": "Khalid 6/11"}]}],
-    ["Take a strip for each bottle. Color 3/5 on one and 6/11 on the other.", {"k": "frac", "items": [[3, 5, "3/5"], [6, 11, "6/11"]]}],
-    ["Cut each fifth into 2 parts. Count the colored parts on each strip: 6 and 6.", {"k": "frac", "items": [[3, 5, "3/5", "o", 2], [6, 11, "6/11"]]}],
-    ["Look at 1 part on each strip. Which part is bigger?", {"k": "frac", "items": [[1, 10, "1/10"], [1, 11, "1/11"]]}]
-   ],
-   "see": [
-    ["Read the story two times. The blue part is the water they drink. Point to 3/5 and 6/11.", [{"k": "jug", "jugs": [{"max": 5, "step": 1, "lab": 5, "lev": 3, "t": "Maryam 3/5"}, {"max": 11, "step": 1, "lab": 11, "lev": 6, "t": "Khalid 6/11"}]}, {"k": "own", "marks": [], "crop": [0, 112, 222, 119], "h": 110}]],
-    ["Look at the top numbers, 3 and 6. The top line tells us to make 6 parts.", [{"k": "own", "marks": [["ring", 140, 12, 41, 35]], "crop": [0, 0, 222, 106], "h": 130}, {"k": "frac", "items": [[3, 5, "3/5"], [6, 11, "6/11"]]}]],
-    ["Maryam: cut each fifth into 2 parts. 3/5 = 6/10. Write 10 in the box.", [{"k": "own", "marks": [["t", 160.4, 75, "10", "b", 28]], "crop": [0, 0, 222, 106], "h": 130}, {"k": "frac", "items": [[3, 5, "6/10", "o", 2], [6, 11, "6/11"]]}]],
-    ["Both have 6 parts now. Look at the size: is 1 tenth or 1 eleventh bigger?", [{"k": "own", "marks": [], "crop": [0, 112, 222, 119], "h": 130}, {"k": "frac", "items": [[1, 10, "1/10"], [1, 11, "1/11"]]}]],
-    ["So write <, > or = in the circle. Then circle Maryam or Khalid.", [{"k": "own", "marks": [], "crop": [0, 112, 222, 119], "h": 130}, {"k": "cards", "items": ["Maryam", "Khalid"]}]]
-   ],
-   "write": [
-    [{"k": "own", "marks": [["t", 160.4, 75, "10", "b", 28]], "crop": [0, 0, 222, 106], "h": 130}, {"k": "frac", "items": [[3, 5, "6/10", "o", 2], [6, 11, "6/11"]]}],
-    [{"k": "own", "marks": [], "crop": [0, 112, 222, 119], "h": 130}, {"k": "frac", "items": [[6, 10, "6/10"], [6, 11, "6/11"]]}],
-    [{"k": "own", "marks": [], "crop": [0, 112, 222, 119], "h": 130}, {"k": "frac", "items": [[1, 10, "1/10"], [1, 11, "1/11"]]}],
-    [{"k": "own", "marks": [["t", 110, 171, ">", "b", 42]], "crop": [0, 112, 222, 119], "h": 130}, {"k": "cards", "items": ["Maryam", "Khalid"]}]
-   ]
-  }
+  "answer": "3/10 < 3/7 < 3/4 · 5/12 < 5/9 < 5/6. Check: the denominators go from greatest to smallest.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3/? < 3/? < 3/?"]}]], "write": [{"k": "eq", "rows": ["3/? < 3/? < 3/?"]}, {"k": "eq", "rows": ["3/10 < 3/7 < 3/4"]}, {"k": "eq", "rows": ["3/10 < 3/7 < 3/4"]}, {"k": "eq", "rows": ["3/10 < 3/7 < 3/4", "5/12 < 5/9 < 5/6"]}]}
  }
 }

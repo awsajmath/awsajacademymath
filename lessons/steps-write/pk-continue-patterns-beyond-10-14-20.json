@@ -474,29 +474,37 @@
   }
  },
  "youdo-5": {
-  "goal": "We find: how to color the missing tower.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Point and say: 15, 16. Then a gap.",
-   "Step 1 more. What comes after 16?",
-   "It is 17. Color 10 cubes yellow.",
-   "So color 7 blue. 10 and 7 is 17."
+   "Start at 16. Count on.",
+   "17, 18, 19. Then comes 20. Stop.",
+   "Find the cards 17, 18 and 19.",
+   "So color 17, 18 and 19."
   ],
-  "why": "17 is 1 more than 16. 17 is 10 and 7.",
+  "why": "17, 18 and 19 come between 16 and 20.",
   "say": [
-   "15, 16, 17.",
-   "10 yellow and 7 blue."
+   "Count on from 16.",
+   "Stop before 20.",
+   "Color 17, 18 and 19."
   ],
-  "answer": "The missing tower is 17. It has 10 yellow cubes and 7 blue cubes.",
-  "pic": {
-   "fp": "k65hco",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, -4, 400, 474]},
-    {"k": "own", "crop": [-4, -4, 400, 474], "marks": [["path", "M114 446Q155.0 478 196 446M187.1 447.0L196 446L192.8 454.4", "o"], ["ring", 84, 390, 60, 54.4]]},
-    {"k": "own", "crop": [-4, -4, 400, 474], "marks": [["fill", 171, 395, 50, 44.4, "w"], ["t", 196, 420, "17", "b", 25.7], ["paint", "M172 364h48v20h-48Z", "y", 1], ["paint", "M172 344h48v20h-48Z", "y", 1], ["paint", "M172 324h48v20h-48Z", "y", 1], ["paint", "M172 304h48v20h-48Z", "y", 1], ["paint", "M172 284h48v20h-48Z", "y", 1], ["paint", "M172 264h48v20h-48Z", "y", 1], ["paint", "M172 244h48v20h-48Z", "y", 1], ["paint", "M172 224h48v20h-48Z", "y", 1], ["paint", "M172 204h48v20h-48Z", "y", 1], ["paint", "M172 184h48v20h-48Z", "y", 1]]},
-    {"k": "own", "crop": [-4, -4, 400, 474], "marks": [["fill", 171, 395, 50, 44.4, "w"], ["t", 196, 420, "17", "b", 25.7], ["paint", "M172 364h48v20h-48Z", "y", 1], ["paint", "M172 344h48v20h-48Z", "y", 1], ["paint", "M172 324h48v20h-48Z", "y", 1], ["paint", "M172 304h48v20h-48Z", "y", 1], ["paint", "M172 284h48v20h-48Z", "y", 1], ["paint", "M172 264h48v20h-48Z", "y", 1], ["paint", "M172 244h48v20h-48Z", "y", 1], ["paint", "M172 224h48v20h-48Z", "y", 1], ["paint", "M172 204h48v20h-48Z", "y", 1], ["paint", "M172 184h48v20h-48Z", "y", 1], ["paint", "M172 164h48v20h-48Z", "b", 1], ["paint", "M172 144h48v20h-48Z", "b", 1], ["paint", "M172 124h48v20h-48Z", "b", 1], ["paint", "M172 104h48v20h-48Z", "b", 1], ["paint", "M172 84h48v20h-48Z", "b", 1], ["paint", "M172 64h48v20h-48Z", "b", 1], ["paint", "M172 44h48v20h-48Z", "b", 1]]}
-   ]
-  }
+  "answer": "Color 17, 18 and 19. Find all 3. Do not color 16 or 20.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M327 3h66v82h-66z", "y"], ["t", 360.0, 44, "17", "k", 36], ["paint", "M87 3h66v82h-66z", "y"], ["t", 120.0, 44, "18", "k", 36], ["paint", "M487 3h66v82h-66z", "y"], ["t", 520.0, 44, "19", "k", 36]]}]}
+ },
+ "youdo-6": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Circle tower 16.",
+   "Just before 16 is 15.",
+   "Just after 16 is 17.",
+   "So color 15 and 17."
+  ],
+  "why": "The towers go up by 1 each time.",
+  "say": [
+   "Circle your tower first.",
+   "Then color 2 towers.",
+   "Color 15 and 17."
+  ],
+  "answer": "Color 15 and 17. If you circle 18, color 17 and 19.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M128.5 338.4h17.6v17.6h-17.6z", "b"], ["paint", "M128.5 320.8h17.6v17.6h-17.6z", "b"], ["paint", "M128.5 303.2h17.6v17.6h-17.6z", "b"], ["paint", "M128.5 285.6h17.6v17.6h-17.6z", "b"], ["paint", "M128.5 268h17.6v17.6h-17.6z", "b"], ["paint", "M128.5 250.4h17.6v17.6h-17.6z", "b"], ["paint", "M128.5 232.8h17.6v17.6h-17.6z", "b"], ["paint", "M128.5 215.2h17.6v17.6h-17.6z", "b"], ["paint", "M128.5 197.6h17.6v17.6h-17.6z", "b"], ["paint", "M128.5 180h17.6v17.6h-17.6z", "b"], ["paint", "M128.5 162.4h17.6v17.6h-17.6z", "b"], ["paint", "M128.5 144.8h17.6v17.6h-17.6z", "b"], ["paint", "M128.5 127.2h17.6v17.6h-17.6z", "b"], ["paint", "M128.5 109.6h17.6v17.6h-17.6z", "b"], ["paint", "M128.5 92h17.6v17.6h-17.6z", "b"], ["paint", "M311.1 338.4h17.6v17.6h-17.6z", "b"], ["paint", "M311.1 320.8h17.6v17.6h-17.6z", "b"], ["paint", "M311.1 303.2h17.6v17.6h-17.6z", "b"], ["paint", "M311.1 285.6h17.6v17.6h-17.6z", "b"], ["paint", "M311.1 268h17.6v17.6h-17.6z", "b"], ["paint", "M311.1 250.4h17.6v17.6h-17.6z", "b"], ["paint", "M311.1 232.8h17.6v17.6h-17.6z", "b"], ["paint", "M311.1 215.2h17.6v17.6h-17.6z", "b"], ["paint", "M311.1 197.6h17.6v17.6h-17.6z", "b"], ["paint", "M311.1 180h17.6v17.6h-17.6z", "b"], ["paint", "M311.1 162.4h17.6v17.6h-17.6z", "b"], ["paint", "M311.1 144.8h17.6v17.6h-17.6z", "b"], ["paint", "M311.1 127.2h17.6v17.6h-17.6z", "b"], ["paint", "M311.1 109.6h17.6v17.6h-17.6z", "b"], ["paint", "M311.1 92h17.6v17.6h-17.6z", "b"], ["paint", "M311.1 74.4h17.6v17.6h-17.6z", "b"], ["paint", "M311.1 56.8h17.6v17.6h-17.6z", "b"], ["ring", 198.6, 64.39999999999998, 60, 329.6, "r"]]}]}
  }
 }

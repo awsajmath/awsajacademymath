@@ -4633,5 +4633,22 @@
     }
    ]
   ]
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "The whole is 14. Pick a part: 9.",
+   "9 + 5 = 14, so the other part is 5.",
+   "Take away 9. The part 5 is left.",
+   "So 14 − 9 = 5."
+  ],
+  "why": "The same 2 parts work for add and subtract.",
+  "say": [
+   "The 2 parts make 14.",
+   "9 + 5 = 14,",
+   "so 14 − 9 = 5"
+  ],
+  "answer": "9 + 5 = 14, so 14 − 9 = 5 · 8 + 6 = 14, so 14 − 8 = 6. Check: the 2 parts add to 14.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["9 + ? = 14, so 14 − 9 = ?"]}]], "write": [{"k": "eq", "rows": ["9 + ? = 14, so 14 − 9 = ?"]}, {"k": "eq", "rows": ["9 + 5 = 14, so 14 − 9 = 5"]}, {"k": "eq", "rows": ["9 + 5 = 14, so 14 − 9 = 5"]}, {"k": "eq", "rows": ["9 + 5 = 14, so 14 − 9 = 5", "8 + 6 = 14, so 14 − 8 = 6"]}]}
  }
 }

@@ -30,6 +30,8 @@
   "531567af51": "60 + 3 is 63, / not 73. / *Check* the ones. | It is [false]. / 73 = 60 + [13].",
   "a47250fae8": "85 has 8 tens. / I use 7 tens. / 1 ten joins *the ones*. | 10 + 5 = 15. / 85 = 70 + [15].",
   "bc542de3cf": "4 tens and 14 ones. / *Tens and ones* together. | 54 = 40 + [14].",
-  "d4f0735a92": "I exchange 1 ten / for 10 ones. / The number *stays the same*. | 3 tens and [17] ones. / 47 = 30 + [17]."
+  "d4f0735a92": "I exchange 1 ten / for 10 ones. / The number *stays the same*. | 3 tens and [17] ones. / 47 = 30 + [17].",
+  "3e4ee0803d": "Start with 4 *tens* and 2 ones. / Break 1 ten. | 42 = [3] tens and [12] ones",
+  "939fa0e33b": "Pick a *tens* card. / Find the rest of 75. | 75 = [60] + [15]"
  }
 }

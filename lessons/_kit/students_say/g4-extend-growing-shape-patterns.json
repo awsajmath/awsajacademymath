@@ -27,6 +27,8 @@
   "5565e8d12e": "It adds / *1 more* each time: / 2, 3, 4, then 5. | 10 + 5 = [15]. / Step 5 has [15] squares.",
   "d840e17546": "Each step / *adds 2* squares. | 3, 5, 7, 9, [11]. / Step 5 has [11] squares.",
   "949a0de910": "I *count on* / 25 minutes / in 5s. | 30 + 25 = [55]. / The time is [6:55].",
-  "27c4e5ab26": "The plus pattern / *adds 4* each step. | 13 + 4 = [17]. / [17] + 4 = [21]."
+  "27c4e5ab26": "The plus pattern / *adds 4* each step. | 13 + 4 = [17]. / [17] + 4 = [21].",
+  "da478a711d": "Every *step* adds the same number. | Steps 1 to 4: / [2], [6], [10], 14",
+  "c565076a56": "Draw the old shape. / Then add 3 squares. | Step 1: [4] Step 2: / [7] Step 3: [10]"
  }
 }

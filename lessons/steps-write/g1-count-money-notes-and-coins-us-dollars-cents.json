@@ -382,36 +382,22 @@
   "keep": [{"k": "col", "op": "+", "rows": ["36", "27"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["36", "27"], "ans": "?3", "heads": true, "hi": [0], "carry": {"1": "1"}}, {"k": "col", "op": "+", "rows": ["36", "27"], "ans": "?3", "heads": true, "hi": [1], "carry": {"1": "1"}}, {"k": "col", "op": "+", "rows": ["36", "27"], "ans": "63", "heads": true, "carry": {"1": "1"}}]
  },
  "youdo-7": {
-  "goal": "We find: how much money Huda has now.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "2 coins of 50 dh: 50 + 50 = 100 dh.",
-   "100 dh is QR 1. QR 10 + QR 1 = QR 11.",
-   "Mom gives QR 5 more.",
-   "So 11 + 5 = 16. Huda has QR 16 now."
+   "Pick QR 10 and QR 5: QR 15.",
+   "50 dh + 50 dh = QR 1.",
+   "15 + 1 = 16.",
+   "So the total is QR 16."
   ],
-  "why": "Huda gets more money, so we add it.",
+  "why": "2 coins of 50 dh are QR 1.",
   "say": [
-   "50 and 50 dh is QR 1.",
-   "11 and 5 is 16.",
-   "Huda has QR 16."
+   "Add the 2 notes.",
+   "The coins make QR 1.",
+   "QR 10 + QR 5 + 50",
+   "dh + 50 dh = QR 16"
   ],
-  "answer": "Huda has QR 16 now.",
-  "pic": {
-   "fp": "wjdzex",
-   "make": [
-    ["Put down Huda's money: a QR 10 note and 2 coins of 50 dh.", {"k": "gk", "p": [["mon", ["n10", "c50", "c50"]]]}],
-    ["50 and 50 is 100 dh. Exchange the 2 coins for a QR 1 note.", {"k": "gk", "p": [["mon", ["n10", "n1"], {"lab": "QR 11"}]]}],
-    ["Mom gives Huda QR 5. Put it with the money. Count on from 11.", {"k": "gk", "p": [["mon", ["n10", "n1"], {"lab": "QR 11"}], ["mon", ["n5"], {"lab": "5 more"}]]}]
-   ],
-   "see": [
-    ["Read it two times. Teacher reads, class says it back. Point to Huda's money.", {"k": "own"}],
-    ["Count the coins: 50, 100 dh. That is QR 1.", [{"k": "own", "marks": [["ring", 168, 2, 238, 113]], "h": 130, "crop": [-4, -4, 418, 126]}, {"k": "bar", "rows": [{"lab": "", "parts": [[50, "50 dh"], [50, "50 dh"]], "top": "QR 1 = 100 dh"}]}]],
-    ["Start with QR 10. Jump QR 1 more. Huda has QR 11.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "jumps": [[0, 10, "QR 10"], [10, 11, "QR 1"]], "lab": [0, 10, 11, 20]}]],
-    ["Now Huda gets QR 5. Jump 5 more from 11.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "jumps": [[0, 10, "QR 10"], [10, 11, "QR 1"], [11, 16, "QR 5"]], "lab": [0, 10, 11, 20], "pts": [[16, "?", "b"]]}]],
-    ["So count on 5 from 11. Write how much money Huda has now.", "="]
-   ]
-  },
-  "fill": ["QR 16"]
+  "answer": "QR 10 + QR 5 + 50 dh + 50 dh = QR 16 · QR 10 + QR 1 + 50 dh + 50 dh = QR 12 · QR 50 + QR 5 + 50 dh + 50 dh = QR 56. The totals can be QR 7, 12, 16, 52, 56 or 61.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["QR 10 + QR 5 + 50 dh + 50 dh = QR ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["QR 10 + QR 5 + 50 dh + 50 dh = QR ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["QR 10 + QR 5 + 50 dh + 50 dh = QR ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["QR 10 + QR 5 + 50 dh + 50 dh = QR 16", "QR 10 + QR 1 + 50 dh + 50 dh = QR 12", "QR 50 + QR 5 + 50 dh + 50 dh = QR 56"]}]]}
  },
  "pre-1": {
   "goal": "We find: QR 1 = ? dh",
@@ -495,5 +481,22 @@
   "answer": "False. The total is QR 6, because 4 coins of 25 dh make 100 dh, QR 1.",
   "pic": {"fp": "1cnn0hu", "make": [["Put down the QR 5 note and 4 coins of 25 dh.", {"k": "gk", "p": [["mon", ["n5"]], ["mon", ["c25", "c25", "c25", "c25"]]]}], ["Count the coins: 25, 50, 75, 100 dh.", {"k": "gk", "p": [["mon", ["c25", "c25", "c25", "c25"], {"lab": "25, 50, 75, 100 dh"}]]}], ["100 dh is the same as QR 1. Exchange the 4 coins for 1 note.", {"k": "gk", "p": [["mon", ["c25", "c25", "c25", "c25"], {"lab": "100 dh"}], ["mon", ["n1"], {"lab": "the same as QR 1"}]]}]], "see": [["Read what Dana says. Point to the note. Point to the coins.", {"k": "own"}], ["Count the 4 coins: 25, 50, 75, 100 dh.", [{"k": "own", "marks": [["ring", 166, 2, 462, 106]], "h": 120, "crop": [-4, -4, 640, 118]}, {"k": "line", "lo": 0, "hi": 100, "step": 25, "lab": 1, "u": " dh", "jumps": [[0, 25, "25 dh"], [25, 50, "25 dh"], [50, 75, "25 dh"], [75, 100, "25 dh"]]}]], ["100 dh is QR 1. Are 4 coins the same as QR 4?", [{"k": "own", "marks": [["ring", 166, 2, 462, 106]], "h": 120, "crop": [-4, -4, 640, 118]}, {"k": "bar", "rows": [{"lab": "", "parts": [[25, "25 dh"], [25, "25 dh"], [25, "25 dh"], [25, "25 dh"]], "top": "QR 1 = 100 dh"}]}]], ["Put QR 5 and QR 1 together. Is it as long as QR 9?", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"lab": "Money", "parts": [[5, "QR 5"], [1, "QR 1"]], "top": "QR ?"}, {"lab": "Dana", "parts": [[9, "QR 9", "b"]]}]}]], ["So write the total. Circle True if Dana is right. Circle False if not.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["eq", "Total: QR [?]", 34], ["opt", ["True", "False"]]]}]]], "first": true, "write": [[{"k": "own", "marks": [["ring", 166, 2, 462, 106]], "h": 120, "crop": [-4, -4, 640, 118]}, {"k": "line", "lo": 0, "hi": 100, "step": 25, "lab": 1, "u": " dh", "jumps": [[0, 25, "25 dh"], [25, 50, "25 dh"], [50, 75, "25 dh"], [75, 100, "25 dh"]]}], [{"k": "own", "marks": [["ring", 166, 2, 462, 106]], "h": 120, "crop": [-4, -4, 640, 118]}, {"k": "bar", "rows": [{"lab": "", "parts": [[25, "25 dh"], [25, "25 dh"], [25, "25 dh"], [25, "25 dh"]], "top": "QR 1 = 100 dh"}]}], [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"lab": "Money", "parts": [[5, "QR 5"], [1, "QR 1"]], "top": "QR ?"}, {"lab": "Dana", "parts": [[9, "QR 9", "b"]]}]}], [{"k": "own", "h": 120}, {"k": "gk", "p": [["eq", "Total: QR {b:6}", 34], ["opt", ["True", "False"]]]}]]},
   "ask": "Dana says: “QR 5 and 4 coins of 25 dh is QR 9.” True or false? Explain. {True|*False} // The total is QR [6]. I know because [4 coins of 25 dh make QR 1]."
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Use a QR 5 note and a QR 1 note: QR 6.",
+   "I need QR 1 more.",
+   "50 dh + 50 dh = 100 dh. That is QR 1.",
+   "So QR 5, QR 1, 50 dh and 50 dh make QR 7."
+  ],
+  "why": "100 dh is the same as QR 1.",
+  "say": [
+   "Make QR 1 with coins: 100 dh.",
+   "QR 5, QR 1, 50 dh,",
+   "50 dh = QR 7"
+  ],
+  "answer": "QR 5, QR 1, 50 dh, 50 dh = QR 7 · QR 5, 4 coins of 50 dh = QR 7. Use 1 note or more and 1 coin or more.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = QR 7"]}]], "write": [{"k": "eq", "rows": ["? = QR 7"]}, {"k": "eq", "rows": ["? = QR 7"]}, {"k": "eq", "rows": ["? = QR 7"]}, {"k": "eq", "rows": ["QR 5, QR 1, 50 dh, 50 dh = QR 7", "QR 5, 4 coins of 50 dh = QR 7"]}]}
  }
 }

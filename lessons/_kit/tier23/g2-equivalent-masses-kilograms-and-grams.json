@@ -30,6 +30,8 @@
   "20e58ee988": "Prerequisite first: 1,000 is 10 hundreds. Then share 10 hundreds into 5 parts: 2 hundreds each.",
   "59490a288e": "Choice of 2: 1 kg = 1,000 g or 1 kg = 100 g? Ask, which is heavier, 1 kg or 100 g?",
   "d2a9d27798": "Give the first step: 650 to 700 is 50 is written. Student jumps 700 to 1,000.",
-  "4868e2dfa1": "Smaller: 7 + ? = 10 first. Then 700 + ? = 1,000."
+  "4868e2dfa1": "Smaller: 7 + ? = 10 first. Then 700 + ? = 1,000.",
+  "b2fc29e83a": "Give the first number. The student finds the rest, then tries a different first number.",
+  "4556f4b394": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

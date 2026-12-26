@@ -578,36 +578,20 @@
   }
  },
  "youdo-7": {
-  "goal": "We decide: which bag is the heaviest?",
+  "goal": "We find: one that works.",
   "steps": [
-   "Bag A is 1/4 kg.",
-   "Bag B is 3/4 kg.",
-   "Bag C is 2/4 kg.",
-   "So 3 fourths is the most. Circle b) B."
+   "The scale has 4 equal parts. Each part is 1 fourth.",
+   "Draw A at the first mark: 1 fourth kg.",
+   "Draw B at the third mark: 3 fourths kg.",
+   "So B is heavier than A."
   ],
-  "why": "All the scales have 4 equal parts, so more parts means heavier.",
+  "why": "Farther along the scale is a heavier mass.",
   "say": [
-   "1 fourth, 3 fourths, 2 fourths.",
-   "3 fourths is the most.",
-   "B is the heaviest."
+   "Each scale has 4 equal parts.",
+   "A: 1/4 kg B: 3/4 kg"
   ],
-  "answer": "Bag B is the heaviest. It is 3/4 kg.",
-  "pic": {
-   "fp": "1vvx4yo",
-   "make": [
-    ["Take 3 paper strips, A, B and C. Each strip is 1 kg. Fold each one into 4 equal parts.", {"k": "frac", "items": [[0, 4, "A"], [0, 4, "B"], [0, 4, "C"]]}],
-    ["Look at scale A. The needle is 1 part from 0. Color 1 part of strip A.", [{"k": "own", "marks": [["path", "M8,3 H280 V202 H8 Z", "r"]], "h": 150}, {"k": "frac", "items": [[1, 4, "A"], [0, 4, "B"], [0, 4, "C"]]}]],
-    ["Scale C: the needle is 2 parts from 0. Color 2 parts of strip C.", [{"k": "own", "marks": [["path", "M628,3 H900 V202 H628 Z", "r"]], "h": 150}, {"k": "frac", "items": [[1, 4, "A"], [0, 4, "B"], [2, 4, "C"]]}]],
-    ["Now look at scale B. How many parts do you color? Which strip has the most?", [{"k": "own", "marks": [["path", "M318,3 H590 V202 H318 Z", "r"]], "h": 150}, {"k": "frac", "items": [[1, 4, "A"], [0, 4, "B"], [2, 4, "C"]]}]]
-   ],
-   "see": [
-    ["Look at the 3 scales. Each one goes from 0 to 1 kg, in 4 equal parts.", {"k": "own"}],
-    ["Scale A: count from 0 to the needle. It is 1 part. Bag A is 1/4 kg.", [{"k": "own", "marks": [["path", "M8,3 H280 V202 H8 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "A", "parts": [[1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "B", "parts": [[1, "?", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "C", "parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}]],
-    ["Scale C: count from 0 to the needle. It is 2 parts. Bag C is 2/4 kg.", [{"k": "own", "marks": [["path", "M628,3 H900 V202 H628 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "A", "parts": [[1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "B", "parts": [[1, "?", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}, {"lab": "C", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"]]}]}]],
-    ["So count the parts on scale B. Then circle the heaviest bag.", [{"k": "own", "marks": [["path", "M318,3 H590 V202 H318 Z", "r"]], "h": 150}, {"k": "cards", "items": [["a) A", "1/4 kg"], ["b) B", "?/4 kg"], ["c) C", "2/4 kg"]]}]]
-   ]
-  },
-  "fill": ["3"]
+  "answer": "A: 1/4 kg B: 3/4 kg. Check: the arrow for B is closer to 1 kg.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A: 1/4 kg B: ?/4 kg"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A: 1/4 kg B: ?/4 kg"]}], [{"k": "own"}, {"k": "eq", "rows": ["A: 1/4 kg B: ?/4 kg"]}], {"k": "own"}, [{"k": "own", "marks": [["arrow", 220.0, 8, 220.0, 56, "r"], ["t", 220.0, 100.16, 1, "r", 22], ["path", "M208.96 116h22.08", "r"], ["t", 220.0, 133.16, 4, "r", 22], ["arrow", 460.0, 158, 460.0, 206, "b"], ["t", 460.0, 250.16, 3, "b", 22], ["path", "M448.96 266h22.08", "b"], ["t", 460.0, 283.16, 4, "b", 22]]}, {"k": "eq", "rows": ["A: 1/4 kg B: 3/4 kg"]}]]}
  },
  "exit-0": {
   "boxes": ["2/3"],
@@ -626,5 +610,22 @@
   ],
   "answer": "2/3 kg.",
   "keep": [{"k": "gk", "p": [["fr", [[0, 3, "3 parts"]]]]}, {"k": "gk", "p": [["fr", [[1, 3, "1/3"]]]]}, {"k": "gk", "p": [["fr", [[1, 3, "1/3"], [2, 3, "2/3"]]]]}, {"k": "gk", "p": [["fr", [[2, 3, "2/3 kg"]]]]}]
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Each mark is 1 fifth kg more.",
+   "Start after 1 fifth: 2 fifths.",
+   "Go on: 3 fifths, 4 fifths. 5 fifths is 1 kg.",
+   "So the numerators are 2, 3 and 4."
+  ],
+  "why": "5 equal parts make 1 whole kilogram.",
+  "say": [
+   "Each part is 1 fifth",
+   "of a kilogram.",
+   "The numerators are 2, 3 and 4."
+  ],
+  "answer": "2, 3 and 4.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1/5 kg < ?/5 kg < 1 kg"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1/5 kg < ?/5 kg < 1 kg"]}], [{"k": "own"}, {"k": "eq", "rows": ["1/5 kg < ?/5 kg < 1 kg"]}], [{"k": "own"}, {"k": "eq", "rows": ["1/5 kg < ?/5 kg < 1 kg"]}], [{"k": "own", "marks": [["oval", 251.0, 24, 34, 52, "r"], ["t", 268.0, 94.72, 2, "r", 24], ["path", "M256.32 112h23.36", "r"], ["t", 268.0, 130.72, 5, "r", 24], ["oval", 355.0, 24, 34, 52, "r"], ["t", 372.0, 94.72, 3, "r", 24], ["path", "M360.32 112h23.36", "r"], ["t", 372.0, 130.72, 5, "r", 24], ["oval", 459.0, 24, 34, 52, "r"], ["t", 476.0, 94.72, 4, "r", 24], ["path", "M464.32 112h23.36", "r"], ["t", 476.0, 130.72, 5, "r", 24]]}, {"k": "eq", "rows": ["1/5 kg < ?/5 kg < 1 kg"]}]]}
  }
 }

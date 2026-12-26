@@ -243,35 +243,20 @@
   "answer": "1 + 2 = 3, 5 − 1 = 4, 0 + 2 = 2, 3 − 2 = 1."
  },
  "youdo-6": {
-  "goal": "We find: Jaber's number.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "1 less than Jaber's number is 6.",
-   "Then Jaber's number is 1 more than 6.",
-   "Jump forward 1 from 6.",
-   "So Jaber's number is 7. 7 − 1 = 6."
+   "Pick 3 apples for Sara.",
+   "Ali has 2 more. Jump 2: 4, 5.",
+   "So Ali has 5 apples."
   ],
-  "why": "1 less than 7 is 6.",
+  "why": "2 more means add 2.",
   "say": [
-   "6 is 1 less.",
-   "I jump forward 1.",
-   "Jaber's number is 7."
+   "Pick a number for Sara.",
+   "Add 2 for Ali.",
+   "Sara 3 · Ali 5"
   ],
-  "answer": "Jaber's number is 7.",
-  "pic": {
-   "fp": "1akobn4",
-   "make": [
-    ["Put 6 counters on a ten frame.", {"k": "gk", "p": [["tf", 6, 0]]}],
-    ["6 is 1 less. Put 1 more for Jaber's number.", {"k": "gk", "p": [["tf", 6, 1]]}],
-    ["Check: take 1 away. Is it 6?", {"k": "gk", "p": [["tf", 6, 1, {"x": 1}]]}]
-   ],
-   "see": [
-    ["Read it two times. Teacher reads, class says it back. Look at the number line.", {"k": "own", "crop": [0, 40, 384, 92]}],
-    ["Point to 6. It is 1 less than Jaber's number.", {"k": "own", "crop": [0, 40, 384, 92]}],
-    ["Jump forward 1.", {"k": "own", "crop": [0, 0, 384, 132], "marks": [["fill", 249, 84, 23, 36, "w"], ["t", 266, 104, "?", "b", 20], ["path", "M230 54 Q243.0 14 256 54 M245 49 L256 54 L255 42", "r"], ["t", 243.0, 20, "1 more", "r", 18]]}],
-    ["Check: jump back 1. You land on 6.", {"k": "own", "crop": [0, 0, 384, 132], "marks": [["fill", 249, 84, 23, 36, "w"], ["t", 266, 104, "?", "b", 20], ["path", "M256 54 Q243.0 14 230 54 M241 49 L230 54 L231 42", "r"], ["t", 243.0, 20, "1 less", "r", 18]]}],
-    ["So write Jaber's number in the box.", {"k": "gk", "p": [["eq", "[?] − 1 = 6", 48]]}]
-   ]
-  }
+  "answer": "Sara 3 · Ali 5 · Sara 6 · Ali 8. Check: jump 2 forward from Sara to Ali.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Sara 3 · Ali ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Sara 3 · Ali ?"]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M205.6 91Q262.8 11 320 91M320 91L304.69 83.6M320 91L317.95 74.12", "r"], ["t", 262.8, 31, "+2", "r", 26], ["path", "M377.2 91Q434.4 11 491.6 91M491.6 91L476.29 83.6M491.6 91L489.55 74.12", "b"], ["t", 434.4, 31, "+2", "b", 26]]}, {"k": "eq", "rows": ["Sara 3 · Ali 5", "Sara 6 · Ali 8"]}]]}
  },
  "exit-1": {
   "goal": "We find: how many candies Bilal has.",
@@ -447,5 +432,22 @@
    "8"
   ],
   "ask": "Maryam says 10 − 2 = 9. True or false? {True|*False} // 10 − 2 = [8]"
+ },
+ "youdo-9": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick 1 to add. 1 before 5 is 4. 4 + 1 = 5.",
+   "Pick 2 to take away.",
+   "Start on 7. Jump back 2: 6, 5.",
+   "So 7 − 2 = 5."
+  ],
+  "why": "We can land on 5 from both sides.",
+  "say": [
+   "Jump 1 or 2.",
+   "Land on 5.",
+   "4 + 1 = 5"
+  ],
+  "answer": "4 + 1 = 5 · 7 − 2 = 5. 3 + 2 and 6 − 1 also work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M262.8 91Q291.4 11 320 91M320 91L304.88 83.24M320 91L318.36 74.08", "r"], ["t", 291.4, 31, "+1", "r", 26], ["path", "M434.4 91Q377.2 11 320 91M320 91L322.05 74.12M320 91L335.31 83.6", "b"], ["t", 377.2, 31, "−2", "b", 26]]}, {"k": "eq", "rows": ["4 + 1 = 5", "7 − 2 = 5"]}]]}
  }
 }

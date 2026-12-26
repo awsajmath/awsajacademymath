@@ -32,6 +32,8 @@
   "7e09f8cd61": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "e8acd59824": "Give the first step: 3 × 10 = 30 is written. Student takes away 3.",
   "ffb44cff17": "Smaller: 18 pens in boxes of 9 first (2 boxes). Then 54.",
-  "1d2a9b1f1d": "Smaller: share 18 into 9 tanks first (2 each). Then 27."
+  "1d2a9b1f1d": "Smaller: share 18 into 9 tanks first (2 each). Then 27.",
+  "0e4b9d9281": "Do 1 way together. Then the student makes a different one.",
+  "06c3c40e40": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

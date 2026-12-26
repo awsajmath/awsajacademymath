@@ -476,38 +476,22 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the smallest number of forks and spoons to have the same number.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The same number is the first common multiple of 10 and 8.",
-   "Count in 10s: 10, 20, 30, 40.",
-   "Count in 8s: 8, 16, 24, 32, 40.",
-   "Find the first number in both lists. Divide it by 10 and by 8 for the packs.",
-   "So the same number is 40. 40 ÷ 10 = 4 packs of forks and 40 ÷ 8 = 5 packs of spoons."
+   "Count by 3: 3, 6, 9, 12, 15, 18, 21, 24.",
+   "Count by 8: 8, 16, 24.",
+   "24 is in both lists.",
+   "So 24 is a common multiple of 3 and 8."
   ],
-  "why": "40 is the first common multiple of 10 and 8.",
+  "why": "A common multiple is in both lists.",
   "say": [
-   "I find the first common multiple.",
-   "It is 40.",
-   "4 fork packs, 5 spoon packs."
+   "Count by your number.",
+   "Do you say 24?",
+   "24 is a common multiple",
+   "of 3 and 8."
   ],
-  "answer": "The same number is 40: 4 packs of forks and 5 packs of spoons.",
-  "pic": {
-   "fp": "102yzzx",
-   "make": [
-    ["Lay a pack of 10 forks. Lay a pack of 8 spoons under it.", {"k": "bar", "rows": [{"lab": "Forks", "n": [1, 10, "10", "o"]}, {"lab": "Spoons", "n": [1, 8, "8", "g"]}]}],
-    ["There are fewer spoons. Add 1 pack of spoons. Now there are fewer forks.", {"k": "bar", "rows": [{"lab": "Forks", "n": [1, 10, "10", "o"]}, {"lab": "Spoons", "n": [2, 8, "8", "g"]}]}],
-    ["Add packs to the shorter row. 3 packs make 30 forks. 4 packs make 32 spoons.", {"k": "bar", "rows": [{"lab": "Forks", "n": [3, 10, "10", "o"]}, {"lab": "Spoons", "n": [4, 8, "8", "g"]}]}],
-    ["Keep adding a pack to the shorter row. Stop when the rows are the same length.", {"+": 1}]
-   ],
-   "see": [
-    ["Read the story two times. Circle packs of 10 and packs of 8.", {"k": "story", "nums": ["packs of 10", "packs of 8"], "q": "What is the smallest same number?"}],
-    ["Each pack of forks is a jump of 10. Jump above the line.", {"k": "line", "lo": 0, "hi": 44, "step": 2, "lab": [0, 10, 20, 30], "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"]]}],
-    ["Each pack of spoons is a jump of 8. Jump under the line.", {"+": 1, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [0, 8, "8", "b"], [8, 16, "8", "b"], [16, 24, "8", "b"], [24, 32, "8", "b"], [32, 40, "8", "b"]]}],
-    ["Find the first place where both jumps land. That is the same number.", {"+": 1, "ask": [40]}],
-    ["So write that number. Count the jumps above and the jumps under for the packs.", {"+": 1}]
-   ]
-  },
-  "fill": ["40"]
+  "answer": "24 is a common multiple of 3 and 8 · 24 is a common multiple of 4 and 6 · 24 is a common multiple of 2 and 12. Use any 2 of 2, 3, 4, 6, 8 and 12.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["24 is a common multiple of 3 and ?."]}]], "write": [{"k": "eq", "rows": ["24 is a common multiple of 3 and ?."]}, {"k": "eq", "rows": ["24 is a common multiple of 3 and 8."]}, {"k": "eq", "rows": ["24 is a common multiple of 3 and 8."]}, {"k": "eq", "rows": ["24 is a common multiple of 3 and 8.", "24 is a common multiple of 4 and 6.", "24 is a common multiple of 2 and 12."]}]}
  },
  "warm-0": {
   "goal": "We find: 7 × 9 = ?",

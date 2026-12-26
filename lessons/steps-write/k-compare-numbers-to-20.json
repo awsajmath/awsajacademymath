@@ -632,5 +632,22 @@
   "pic": {"fp": "18cxzu4", "make": [["Make a floor line from 10 to 20.", {"k": "line", "lo": 10, "hi": 20, "step": 1}], ["Put card A on 13. Put card C on 18.", [{"k": "own", "h": 130}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[13, "A", "r"], [18, "C", "r"]]}]], ["Stand between A and C. Say your number.", [{"k": "own", "h": 130}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[13, "A", "r"], [18, "C", "r"]], "jumps": [[13, 18, "B ?"]]}]]], "see": [["Read it two times. Teacher reads, class says it back.", {"k": "own"}], ["Jar B has more than jar A. Point to 13.", {"k": "own", "marks": [["path", "M16,56 h76 v52 h-76 Z", "b"]]}], ["Jar B has fewer than jar C. Point to 18.", {"k": "own", "marks": [["path", "M16,56 h76 v52 h-76 Z", "b"], ["path", "M276,56 h76 v52 h-76 Z", "b"]]}], ["Find 13 and 18 on the line. B is between.", [{"k": "own", "h": 130}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[13, "A", "r"], [18, "C", "r"]], "jumps": [[13, 18, "B ?"]]}]], ["So choose 1 number between. Write it.", [{"k": "own", "h": 150}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[13, "A", "r"], [18, "C", "r"]]}]]], "write": [{"k": "own", "marks": [["path", "M16,56 h76 v52 h-76 Z", "b"]]}, {"k": "own", "marks": [["path", "M16,56 h76 v52 h-76 Z", "b"], ["path", "M276,56 h76 v52 h-76 Z", "b"]]}, [{"k": "own", "h": 130}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[13, "A", "r"], [18, "C", "r"]], "jumps": [[13, 18, "B ?"]]}], [{"k": "own", "marks": [["fill", 152, 61, 64, 42, "w"], ["t", 184, 82, "14", "b", 34]], "h": 170}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "ring": [14, 15, 16, 17], "pts": [[13, "A", "r"], [14, "B", "b"], [18, "C", "r"]]}]], "first": true},
   "note": "Any one of 14, 15, 16 and 17 is right.",
   "ask": "Jar B has more candies than jar A. Jar B has fewer candies than jar C. How many candies are in jar B? Write 1 number. // Jar B has [14] candies."
+ },
+ "youdo-11": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "16 is 1 ten and 6 ones.",
+   "The tens are the same.",
+   "3 ones is less than 6 ones.",
+   "So 1 ten and 3 ones is less than 16."
+  ],
+  "why": "When the tens are the same, compare the ones.",
+  "say": [
+   "Look at the ones in 16.",
+   "1 ten and 3 ones",
+   "is less than 16."
+  ],
+  "answer": "1 ten and 3 ones is less than 16 · 1 ten and 0 ones is less than 16 · 1 ten and 5 ones is less than 16. 0, 1, 2, 3, 4 and 5 are right.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 ten and ? ones is less than 16."]}]], "write": [{"k": "eq", "rows": ["1 ten and ? ones is less than 16."]}, {"k": "eq", "rows": ["1 ten and ? ones is less than 16."]}, {"k": "eq", "rows": ["1 ten and 3 ones is less than 16."]}, {"k": "eq", "rows": ["1 ten and 3 ones is less than 16.", "1 ten and 0 ones is less than 16.", "1 ten and 5 ones is less than 16."]}]}
  }
 }

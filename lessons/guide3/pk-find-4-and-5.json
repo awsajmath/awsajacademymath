@@ -17,10 +17,11 @@
   {"n": 15, "say": "Now try this one on your own.", "ask": "How many apples did you touch?", "look_for": {"right": "4", "mistake": "Counts one apple 2 times."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "How many cars did you touch?", "look_for": {"right": "5", "mistake": "Skips a car."}},
   {"n": 17, "say": "Now try this one on your own.", "ask": "How many flowers did you touch?", "look_for": {"right": "4", "mistake": "Counts one flower 2 times."}},
-  {"n": 18, "say": "Let's check our answers.", "ask": "How many cars?", "look_for": {"right": "1: 4 · 2: 5 · 3: 4", "mistake": "Circles 4 cars: misses one car."}},
-  {"n": 19, "say": "Count the cookies out loud.", "ask": "How many cookies?", "look_for": {"right": "5 cookies.", "mistake": "Touches one cookie twice and says 6."}},
-  {"n": 20, "say": "Touch each duck.", "ask": "How many ducks?", "look_for": {"right": "5 ducks.", "mistake": "Misses a duck and circles 4."}},
-  {"n": 21, "say": "Color 4 balls.", "ask": "When do you stop?", "look_for": {"right": "4 balls colored, 1 ball white.", "mistake": "Colors all 5 balls."}},
-  {"n": 22, "say": "Count the stars in each box.", "ask": "Which box has 5 stars?", "look_for": {"right": "The bottom box (5 small stars).", "mistake": "Circles the big stars because they look like more."}},
-  {"n": 23, "say": "Count the dots, then draw.", "ask": "How many dots will you draw?", "look_for": {"right": "4 dots.", "mistake": "Draws 5 or more dots."}}
+  {"n": 18, "say": "Draw 5. Then draw 5 another way.", "ask": "Is it still 5?", "look_for": {"right": "Count each box. Both boxes must have 5.", "mistake": "Counts wrong and draws 4 or 6."}},
+  {"n": 19, "say": "Let's check our answers.", "ask": "How many cars?", "look_for": {"right": "1: 4 · 2: 5 · 3: 4 · 4: Count each box. Both boxes must have 5.", "mistake": "Circles 4 cars: misses one car."}},
+  {"n": 20, "say": "Count the cookies out loud.", "ask": "How many cookies?", "look_for": {"right": "5 cookies.", "mistake": "Touches one cookie twice and says 6."}},
+  {"n": 21, "say": "Touch each duck.", "ask": "How many ducks?", "look_for": {"right": "5 ducks.", "mistake": "Misses a duck and circles 4."}},
+  {"n": 22, "say": "Color 4 balls.", "ask": "When do you stop?", "look_for": {"right": "4 balls colored, 1 ball white.", "mistake": "Colors all 5 balls."}},
+  {"n": 23, "say": "Count the stars in each box.", "ask": "Which box has 5 stars?", "look_for": {"right": "The bottom box (5 small stars).", "mistake": "Circles the big stars because they look like more."}},
+  {"n": 24, "say": "Count 4. Leave a different star white.", "ask": "Which star will you leave white?", "look_for": {"right": "Both boxes show 4. There are 5 stars, so there are 5 ways.", "mistake": "Colors all 5 stars."}}
  ]}

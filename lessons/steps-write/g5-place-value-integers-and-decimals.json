@@ -423,5 +423,39 @@
    ]
   },
   "fill": ["7", "3"]
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Put 4 in the tens. Put 0 in the tenths. Put 6 in the thousandths.",
+   "The ones and the hundredths are empty.",
+   "Choose 1 one and 2 hundredths.",
+   "So the number could be 41.026."
+  ],
+  "why": "Each digit has its own place.",
+  "say": [
+   "Two places are not in the clues.",
+   "You choose them.",
+   "41.026"
+  ],
+  "answer": "41.026 · 40.006 · 45.096. Check: 4_.0_6. Any digits work in the 2 empty places.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["41.026", "40.006", "45.096"]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "0.45 is 4 tenths and 5 hundredths.",
+   "Exchange 1 tenth for 10 hundredths.",
+   "Now we have 3 tenths and 15 hundredths.",
+   "So 4 and 5 works, and 3 and 15 works too."
+  ],
+  "why": "An exchange does not change the value.",
+  "say": [
+   "1 tenth",
+   "is the same as 10 hundredths.",
+   "0.45 = 4 tenths and 5 hundredths"
+  ],
+  "answer": "0.45 = 4 tenths and 5 hundredths · 0.45 = 3 tenths and 15 hundredths · 0.45 = 2 tenths and 25 hundredths. Also 1 and 35, or 0 and 45.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["0.45 = 4 tenths and 5 hundredths"]}]], "write": [{"k": "eq", "rows": ["0.45 = 4 tenths and 5 hundredths"]}, {"k": "eq", "rows": ["0.45 = 4 tenths and 5 hundredths"]}, {"k": "eq", "rows": ["0.45 = 4 tenths and 5 hundredths"]}, {"k": "eq", "rows": ["0.45 = 4 tenths and 5 hundredths", "0.45 = 3 tenths and 15 hundredths", "0.45 = 2 tenths and 25 hundredths"]}]}
  }
 }

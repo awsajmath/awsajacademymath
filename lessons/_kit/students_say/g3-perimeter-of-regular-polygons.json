@@ -27,6 +27,8 @@
   "bc0866b1e0": "5 equal sides / *share* 35 cm. | 35 ÷ 5 = [7] cm.",
   "d3ccd7f397": "More sides does not / *always* mean more perimeter. | Octagon: 8 × 2 = [16] cm. / Square: 4 × 5 = [20] cm. / Asma is [not right].",
   "d1036ecff8": "*Regular* means equal sides / and equal angles. | The angles are [not equal]. / It is [False].",
-  "1833d0e6c6": "Number of sides / × *1 side*. | [8] sides of 3 cm. / [8] × 3 = [24] cm."
+  "1833d0e6c6": "Number of sides / × *1 side*. | [8] sides of 3 cm. / [8] × 3 = [24] cm.",
+  "59937552fd": "4 equal sides / of 6 cm make 24 cm. | [4] sides. / Each side is [6] cm.",
+  "0de8801d9f": "A hexagon has 6 equal sides. | 1 side is 4, 5, / 6, 7 or [8] cm."
  }
 }

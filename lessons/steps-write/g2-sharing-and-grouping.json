@@ -260,22 +260,20 @@
   "makePics": [-1, {"k": "arr", "r": 7, "c": 5, "hr": [0]}, {"k": "arr", "r": 7, "c": 5, "hr": [0, 1, 2, 3, 4, 5, 6]}]
  },
  "youdo-6": {
-  "goal": "We find: how many stickers each person gets, and the division.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Read the story two times.",
-   "Circle 16 and 1.",
-   "Dana and 1 friend: draw 1 plate for each. Draw 16 dots.",
-   "Deal 1 dot onto each plate. Keep going until all 16 dots are dealt.",
-   "Count the dots on 1 plate.",
-   "So each person gets 8 stickers: 16 ÷ 2 = 8."
+   "Put 3 dates in each of the 4 bags.",
+   "Count all: 3, 6, 9, 12.",
+   "12 dates are shared and none are left.",
+   "So 12 ÷ 4 = 3."
   ],
-  "why": "Dealing 1 at a time keeps every plate the same.",
+  "why": "Equal sharing gives every bag the same number.",
   "say": [
-   "Deal 1 at a time.",
-   "Count 1 plate.",
-   "16 ÷ 2 = 8."
+   "Put the same number in each bag.",
+   "12 ÷ 4 = 3"
   ],
-  "answer": "16 ÷ 2 = 8. Each person gets 8 stickers."
+  "answer": "12 ÷ 4 = 3 · 20 ÷ 4 = 5 · 32 ÷ 4 = 8. The first number must be in the 4s: 4, 8, 12.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 4 = 3"]}]], "write": [{"k": "eq", "rows": ["? ÷ 4 = 3"]}, {"k": "eq", "rows": ["12 ÷ 4 = 3"]}, {"k": "eq", "rows": ["12 ÷ 4 = 3"]}, {"k": "eq", "rows": ["12 ÷ 4 = 3", "20 ÷ 4 = 5", "32 ÷ 4 = 8"]}]}
  },
  "warm-1": {
   "goal": "We find: 15, ?, 25",

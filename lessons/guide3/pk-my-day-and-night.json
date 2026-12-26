@@ -14,8 +14,9 @@
   {"n": 12, "say": "Let's count the sleeps until the party.", "ask": "How many sleeps?", "look_for": {"right": "3 sleeps.", "mistake": "Counts the days already gone."}},
   {"n": 13, "say": "Now try this one on your own.", "ask": "Is it dark or light outside at night?", "look_for": {"right": "the pajamas (on the right)", "mistake": "Picks what we do in the day."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "Is this for the day or the night?", "look_for": {"right": "the bed to night", "mistake": "Mixes up day and night."}},
-  {"n": 15, "say": "Let's check our answers.", "ask": "Is school in the day or at night?", "look_for": {"right": "1: the pajamas (on the right) · 2: the bed to night (moon); the school to day (sun)", "mistake": "Draws both lines to the same sky."}},
-  {"n": 16, "say": "Find the things we do at night.", "ask": "What do we do at night?", "look_for": {"right": "The pajamas and the bed.", "mistake": "Circles only one night picture."}},
-  {"n": 17, "say": "Find what we do in the day.", "ask": "When do we eat breakfast?", "look_for": {"right": "The breakfast bowl (on the right).", "mistake": "Circles the bed: mixes up day and night."}},
-  {"n": 18, "say": "Draw what you do at night.", "ask": "What do you do at night?", "look_for": {"right": "A night picture: sleeping, pajamas or a story.", "mistake": "Draws a day thing, like school."}}
+  {"n": 15, "say": "First draw day. Then draw night.", "ask": "Is the sun out, or the moon?", "look_for": {"right": "I go to school in the day and sleep at night. Day: eat breakfast. Night: put on pajamas.", "mistake": "Draws 2 things we do in the day."}},
+  {"n": 16, "say": "Let's check our answers.", "ask": "Is school in the day or at night?", "look_for": {"right": "1: the pajamas (on the right) · 2: the bed to night (moon); the school to day (sun) · 3: I go to school in the day and sleep at night. Day: eat breakfast. Night: put on pajamas.", "mistake": "Draws both lines to the same sky."}},
+  {"n": 17, "say": "Find the things we do at night.", "ask": "What do we do at night?", "look_for": {"right": "The pajamas and the bed.", "mistake": "Circles only one night picture."}},
+  {"n": 18, "say": "Find what we do in the day.", "ask": "When do we eat breakfast?", "look_for": {"right": "The breakfast bowl (on the right).", "mistake": "Circles the bed: mixes up day and night."}},
+  {"n": 19, "say": "Draw what you do at night.", "ask": "What do you do at night?", "look_for": {"right": "A night picture: sleeping, pajamas or a story.", "mistake": "Draws a day thing, like school."}}
  ]}

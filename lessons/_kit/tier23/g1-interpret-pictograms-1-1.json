@@ -27,6 +27,8 @@
   "cc54ddf4ec": "Give the first step: yellow 6 and green 1 are written. Student finds 6 − 1, then says yes or no.",
   "1a98c6f842": "Give the first step: butterfly 4, bee 0, ant 5 are written. Student adds.",
   "88c73b4f50": "Give the first step: cheese 7 and chicken 3 are written. Student adds 7 + 3.",
-  "571a950c60": "Fewer: show only the cheese and egg rows. Ask, which row is longer?"
+  "571a950c60": "Fewer: show only the cheese and egg rows. Ask, which row is longer?",
+  "7a570c7dfd": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "a7a7de041c": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

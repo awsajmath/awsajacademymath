@@ -27,6 +27,8 @@
   "f8bd287d9f": "I change to / the *same unit*. / 1 day = 24 hours. | 24 + 24 + 24 = [72]. / [72] is [greater] than 70. / It is [true].",
   "6789d96038": "I change to / the *same unit*. / 2 minutes = 120 seconds. | [90, 100, 120] seconds. / The order is [B], [C], [A].",
   "7f3bba7dc9": "I change to / the *same unit*. / 2 minutes = 120 seconds. | 60, 80, 120 seconds. / The order is [B], [A], [C].",
-  "39cb58742b": "Quick or long? / A long time takes *hours*. | A night of sleep / takes [hours]."
+  "39cb58742b": "Quick or long? / A long time takes *hours*. | A night of sleep / takes [hours].",
+  "92f1d89714": "Faster means less time. | 1 minute and [10] seconds / = [70] seconds",
+  "e8d0ea851c": "Think of quick things first, / then long things. | seconds: [clap 5 times] minutes: / [eat lunch] hours: [sleep at night]"
  }
 }

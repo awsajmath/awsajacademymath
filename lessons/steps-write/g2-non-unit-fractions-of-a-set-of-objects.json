@@ -163,22 +163,20 @@
   "answer": "3/4 of 20 = 15."
  },
  "youdo-6": {
-  "goal": "We decide: which ones equal 6.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "2/3 of 9: 9 ÷ 3 = 3. 3 + 3 = 6. Yes.",
-   "3/4 of 8: 8 ÷ 4 = 2. 2 + 2 + 2 = 6. Yes.",
-   "2/5 of 20: 20 ÷ 5 = 4. 4 + 4 = 8. No.",
-   "3/5 of 10: 10 ÷ 5 = 2. 2 + 2 + 2 = 6. Yes.",
-   "So circle 2/3 of 9, 3/4 of 8 and 3/5 of 10."
+   "40 ÷ 5 = 8, so 1 fifth is 8. That is too small.",
+   "2 fifths is 2 × 8 = 16. That works.",
+   "3 fifths is 24. 4 fifths is 32.",
+   "So the numerators are 2, 3 and 4."
   ],
-  "why": "3 of the cards make 6; 2/5 of 20 makes 8.",
+  "why": "Each new fifth adds 8 more.",
   "say": [
-   "Find 1 part, then take parts.",
-   "Three cards make 6.",
-   "2/5 of 20 is 8."
+   "First find 1 fifth of 40.",
+   "The numerators are 2, 3 and 4."
   ],
-  "answer": "2/3 of 9, 3/4 of 8 and 3/5 of 10 equal 6.",
-  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", [["2/3 of 9 = 6", "now"], ["3/4 of 8 = 6", "now"], ["2/5 of 20 = 8", "dim"], ["3/5 of 10 = 6", "now"]], {"per": 2}]]}]
+  "answer": "2, 3 and 4. 1 fifth of 40 is only 8.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/5 of 40 > 10"]}]], "write": [{"k": "eq", "rows": ["?/5 of 40 > 10"]}, {"k": "eq", "rows": ["?/5 of 40 > 10"]}, {"k": "eq", "rows": ["?/5 of 40 > 10"]}, {"k": "eq", "rows": ["?/5 of 40 > 10"]}]}
  },
  "exit-0": {
   "goal": "We find: 3/4 of 16.",
@@ -442,5 +440,22 @@
    "5/6 of 18 is 15."
   ],
   "answer": "5/6 of 18 = 15."
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "2 parts make 6, so 1 part is 3.",
+   "Pick 4 equal parts.",
+   "4 × 3 = 12.",
+   "So 2 fourths of 12 is 6."
+  ],
+  "why": "The denominator tells how many parts of 3 there are.",
+  "say": [
+   "If 2 parts make 6,",
+   "1 part is 3.",
+   "2/3 of 9 = 6"
+  ],
+  "answer": "2/3 of 9 = 6 · 2/4 of 12 = 6 · 2/5 of 15 = 6. The second number is always 3 times the first number.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2/3 of ? = 6"]}]], "write": [{"k": "eq", "rows": ["2/3 of ? = 6"]}, {"k": "eq", "rows": ["2/3 of ? = 6"]}, {"k": "eq", "rows": ["2/3 of ? = 6"]}, {"k": "eq", "rows": ["2/3 of 9 = 6", "2/4 of 12 = 6", "2/5 of 15 = 6"]}]}
  }
 }

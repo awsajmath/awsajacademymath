@@ -27,6 +27,8 @@
   "36cba1f1e9": "*Multiply* is equal groups. / I check with an array. | [True], [true]. / 3 × 3 = [9], / so [false].",
   "41768d6f63": "Each 2 / is one *row* of 2. | I draw [7] rows of 2. / [7] × 2 = [14].",
   "6f890bf112": "6 × 4 is / 6 *rows* of 4. | I draw [6] rows of 4. / 6 × 4 = [24].",
-  "02fa1f6d9c": "Each *row* / is a group of 6. | 6 + 6 = [12]. / 2 × 6 = [12]."
+  "02fa1f6d9c": "Each *row* / is a group of 6. | 6 + 6 = [12]. / 2 × 6 = [12].",
+  "9f26c83226": "Every *row* has the same number. | [3] rows of [4] = 12",
+  "ec75c6d073": "Each *row* has the same number. / There are 4 rows. | 4 × [2] = [8]"
  }
 }

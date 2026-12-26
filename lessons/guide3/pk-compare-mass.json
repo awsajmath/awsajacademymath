@@ -147,15 +147,24 @@
   },
   {
    "n": 17,
-   "say": "Let's check our answers.",
-   "ask": "Why is the key heavier?",
+   "say": "Think: which things are easy to pick up?",
+   "ask": "Which side goes down: the brick or your thing?",
    "look_for": {
-    "right": "1: the melon (its side is down) · 2: the feather (its side is up) · 3: the key (its side is down)",
-    "mistake": "Circles the balloon because it is big."
+    "right": "A feather and a pencil both work. A leaf, a sock or a spoon also works.",
+    "mistake": "Draws a small picture of a heavy thing."
    }
   },
   {
    "n": 18,
+   "say": "Let's check our answers.",
+   "ask": "Why is the key heavier?",
+   "look_for": {
+    "right": "1: the melon (its side is down) · 2: the feather (its side is up) · 3: the key (its side is down) · 4: A feather and a pencil both work. A leaf, a sock or a spoon also works.",
+    "mistake": "Circles the balloon because it is big."
+   }
+  },
+  {
+   "n": 19,
    "say": "Hold a book and a pencil.",
    "ask": "Which is heavier?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Look at the balance. Circle the heavier one.",
    "ask": "Which side is down?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Look at the balance. Circle the lighter one.",
    "ask": "Which side is up?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Draw something heavy on the low side.",
    "ask": "What heavy thing can you draw?",
    "look_for": {

@@ -143,37 +143,21 @@
   "fill": ["3", "3", "8", "8"]
  },
  "youdo-5": {
-  "goal": "We find: how much ribbon is left, as a fraction and a decimal.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "1 m is cut into 10 equal pieces: each is 1/10 m.",
-   "Sara uses 3 pieces. Take them from 10: 10 − 3 = 7.",
-   "7 pieces are 7 tenths of a meter.",
-   "So 7/10 m = 0.7 m is left."
+   "2.5 is 2 and 5 tenths.",
+   "1 tenth more is 2 and 6 tenths.",
+   "2 and 6 tenths is less than 3.",
+   "So 2 and 6 tenths = 2.6 works."
   ],
-  "why": "7 of 10 equal pieces is 7 tenths of 1 m.",
+  "why": "The first place after the point is tenths.",
   "say": [
-   "Each piece is 1/10 m.",
-   "7 pieces are left.",
-   "7/10 m is 0.7 m."
+   "There are 10 tenths between 2",
+   "and 3.",
+   "2 6/10 = 2.6"
   ],
-  "answer": "7/10 m = 0.7 m is left.",
-  "pic": {
-   "fp": "soxig2",
-   "make": [
-    ["Take a paper ribbon. It is 1 meter: 1 whole.", {"k": "frac", "items": [[1, 1, "1 m"]]}],
-    ["Fold it into 10 equal pieces. Cut on the folds.", {"k": "frac", "items": [[10, 10, "1 m"]]}],
-    ["Sara uses 3 pieces. Take 3 pieces away.", {"k": "frac", "items": [[10, 10, "1 m"]], "x": [0, 3]}],
-    ["Count the pieces that are left. Say them in tenths.", {"k": "frac", "items": [[7, 10, "?"]]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 1 meter, 10 pieces and 3 pieces.", {"k": "story", "nums": ["1 meter", "10 equal pieces", "3 pieces"], "q": "How much ribbon is left?"}],
-    ["Draw a bar for 1 meter. Cut it into 10 equal parts. Each part is 1/10 of a meter.", {"k": "bar", "rows": [{"top": "1 m", "n": [10, 1, "1/10", "o"]}]}],
-    ["Sara uses 3 pieces. Cross out 3 parts.", {"k": "bar", "rows": [{"top": "1 m", "n": [10, 1, "1/10", "o"], "gone": 3, "under": [[7, 9, "used"]]}]}],
-    ["Each part is also 0.1 of a meter. Count the parts that are left in tenths.", {"k": "bar", "rows": [{"top": "1 m", "n": [10, 1, "0.1", "o"], "gone": 3, "under": [[7, 9, "used"], [0, 6, "?"]]}]}],
-    ["So write how many tenths of a meter are left, as a fraction and as a decimal.", [{"k": "bar", "rows": [{"top": "1 m", "n": [10, 1, "0.1", "o"], "gone": 3, "under": [[7, 9, "used"], [0, 6, "?"]]}]}, {"k": "eq", "rows": ["?/10 m = 0. ? m"]}]]
-   ]
-  },
-  "fill": ["0.7", "7", "7"]
+  "answer": "2 6/10 = 2.6 · 2 7/10 = 2.7 · 2 9/10 = 2.9. Also 2.8.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 ?/10 = ?"]}]], "write": [{"k": "eq", "rows": ["2 ?/10 = ?"]}, {"k": "eq", "rows": ["2 6/10 = ?"]}, {"k": "eq", "rows": ["2 6/10 = ?"]}, {"k": "eq", "rows": ["2 6/10 = 2.6", "2 7/10 = 2.7", "2 9/10 = 2.9"]}]}
  },
  "exit-0": {
   "goal": "We find: 3/10 as a decimal.",
@@ -421,5 +405,22 @@
    "1 third is greater."
   ],
   "answer": "1 third is greater."
+ },
+ "youdo-7": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Color 3 parts red. That is 3 tenths.",
+   "3 tenths = 0.3.",
+   "7 parts are left for blue.",
+   "So red is 0.3 and blue is 0.7."
+  ],
+  "why": "10 equal parts make 1 whole, so each part is 1 tenth.",
+  "say": [
+   "Each part is 1 tenth.",
+   "red: 3/10 = 0.3 blue:",
+   "7/10 = 0.7"
+  ],
+  "answer": "Red: 3/10 = 0.3 blue: 7/10 = 0.7. Check: red and blue make 10 tenths.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["red: 3/10 = ? blue: ?/10 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["red: 3/10 = ? blue: ?/10 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["red: 3/10 = 0.3 blue: ?/10 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["red: 3/10 = 0.3 blue: 7/10 = ?"]}], [{"k": "own", "marks": [["fill", 6.0, 3.0, 62.8, 62.8, "r"], ["fill", 68.8, 3.0, 62.8, 62.8, "r"], ["fill", 131.6, 3.0, 62.8, 62.8, "r"], ["fill", 194.39999999999998, 3.0, 62.8, 62.8, "b"], ["fill", 257.2, 3.0, 62.8, 62.8, "b"], ["fill", 320.0, 3.0, 62.8, 62.8, "b"], ["fill", 382.79999999999995, 3.0, 62.8, 62.8, "b"], ["fill", 445.59999999999997, 3.0, 62.8, 62.8, "b"], ["fill", 508.4, 3.0, 62.8, 62.8, "b"], ["fill", 571.1999999999999, 3.0, 62.8, 62.8, "b"]]}, {"k": "eq", "rows": ["red: 3/10 = 0.3 blue: 7/10 = 0.7"]}]]}
  }
 }

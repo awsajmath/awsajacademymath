@@ -26,6 +26,8 @@
   "2a29812821": "9.99 is 0.01 / *less than 10*. / So I take 0.01 off. | 10 + 4.5 = [14.5]. / [14.5] − 0.01 = [14.49]. / Amir is [right].",
   "2e38b75b41": "2.99 is close to 3. / I *round and adjust*. | 3 + 1.4 = [4.4]. / [4.4] − 0.01 = [4.39].",
   "b01f60275c": "I line up the points. / 10 hundredths make *1 tenth*. / I exchange. | 27.46 + 15.87 = [43.33].",
-  "349557bfe9": "I start with / the *greater number*. | 8 + 3 = [11]. / [11] + 0.1 = [11.1]."
+  "349557bfe9": "I start with / the *greater number*. | 8 + 3 = [11]. / [11] + 0.1 = [11.1].",
+  "221055c90a": "Subtract the ones, then the tenths. | [8] − [2.6] = 5.4",
+  "7f32fa7999": "4.99 is close to 5. | [4.99] + [3.2] = [8.19]"
  }
 }

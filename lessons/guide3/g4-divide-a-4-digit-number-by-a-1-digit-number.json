@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "First find the boxes, 8,532 ÷ 9, then share them by 4 trucks.",
-   "ask": "How many boxes go on each truck?",
+   "say": "Look at the thousands first.",
+   "ask": "Can you share 4 thousands into 5 groups?",
    "look_for": {
-    "right": "237 boxes on each truck",
-    "mistake": "Writes 948: stops after the first step and does not divide by 4."
+    "right": "1, 2, 3 and 4. With 5, the answer is 1,145.",
+    "mistake": "Writes 5, but 5 thousands ÷ 5 = 1 thousand."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 2 · 3 · 1 · 4 · 2,314 · 2: 1,232 · 3: True: 8 ÷ 4 = 2, 0 ÷ 4 = 0, 4 ÷ 4 = 1, 8 ÷ 4 = 2 · 4: 9 ÷ 5 = 1 r 4, 43 ÷ 5 = 8 r 3, 34 ÷ 5 = 6 r 4, 45 ÷ 5 = 9. 9,345 ÷ 5 = 1,869 · 5: 8,532 ÷ 9 = 948 boxes. 948 ÷ 4 = 237 boxes on each truck",
+    "right": "1: 2 · 3 · 1 · 4 · 2,314 · 2: 1,232 · 3: True: 8 ÷ 4 = 2, 0 ÷ 4 = 0, 4 ÷ 4 = 1, 8 ÷ 4 = 2 · 4: 9 ÷ 5 = 1 r 4, 43 ÷ 5 = 8 r 3, 34 ÷ 5 = 6 r 4, 45 ÷ 5 = 9. 9,345 ÷ 5 = 1,869 · 5: 1, 2, 3 and 4. With 5, the answer is 1,145.",
     "mistake": "Writes 1,001 for problem 4: drops the remainders instead of exchanging them."
    }
   },
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Undo the division with multiplication.",
-   "ask": "What was Amir's number?",
+   "say": "Multiply back to find the first number.",
+   "ask": "What is 1,212 × 2?",
    "look_for": {
-    "right": "1,045 × 6 = 6,270",
-    "mistake": "Divides 1,045 by 6 instead of multiplying."
+    "right": "2,424 ÷ 2 = 1,212 · 3,636 ÷ 3 = 1,212 · 4,848 ÷ 4 = 1,212. Also ÷ 5, ÷ 6, ÷ 7, ÷ 8 or ÷ 1.",
+    "mistake": "Divides 1,212 instead of multiplying."
    }
   },
   {

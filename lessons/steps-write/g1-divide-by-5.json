@@ -338,41 +338,39 @@
   "answer": "a) 7 × 5 = 35 helps."
  },
  "youdo-6": {
-  "goal": "We find: how many stickers each child has now.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "We know: 25 stickers. 5 children share equally.",
-   "Cut 25 into 5 equal parts. How many in each part?",
-   "25 ÷ 5 = 5. 1 child has 5 stickers.",
-   "Each child gives 2 away: 5 − 2.",
-   "So each child has 3 stickers now."
+   "Pick 15. It has 5 ones.",
+   "Count in 5s: 5, 10, 15.",
+   "That is 3 groups of 5.",
+   "So 15 ÷ 5 = 3."
   ],
-  "why": "25 ÷ 5 = 5 each, and 5 − 2 = 3.",
+  "why": "Numbers with 5 ones are in the 5s count.",
   "say": [
-   "Share 25 by 5 children.",
-   "Each child has 5.",
-   "Then 5 − 2 = 3.",
-   "Each child has 3 stickers."
+   "Count in 5s.",
+   "Look for numbers like 15.",
+   "15 ÷ 5 = 3"
   ],
-  "answer": "Each child has 3 stickers now.",
-  "keep": [0, 2, {"k": "bar", "rows": [{"lab": "", "parts": [[5, "5", "r"], [5, "5", "b"], [5, "5", "b"], [5, "5", "b"], [5, "5", "b"]], "top": "25"}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[3, "?", "e", "d"], [2, "2 away", "w"]], "top": "1 child: 5"}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[3, "3", "r"], [2, "2 away", "w"]], "top": "1 child: 5"}]}]
+  "answer": "15 ÷ 5 = 3 · 25 ÷ 5 = 5 · 35 ÷ 5 = 7. 5 and 45 also work. They have 5 ones.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["15 ÷ 5 = ?"]}]], "write": [{"k": "eq", "rows": ["15 ÷ 5 = ?"]}, {"k": "eq", "rows": ["15 ÷ 5 = ?"]}, {"k": "eq", "rows": ["15 ÷ 5 = 3"]}, {"k": "eq", "rows": ["15 ÷ 5 = 3", "25 ÷ 5 = 5", "35 ÷ 5 = 7"]}]}
  },
  "youdo-7": {
-  "goal": "We decide: which facts are true.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Check 20 ÷ 5 = 4. 4 × 5 = 20. True.",
-   "Check 15 ÷ 5 = 5. 5 × 5 = 25, not 15. False.",
-   "Check 50 ÷ 5 = 10. 10 × 5 = 50. True.",
-   "Check 40 ÷ 5 = 9. 9 × 5 = 45, not 40. False.",
-   "So 20 ÷ 5 = 4 is true. 15 ÷ 5 = 5 is false. 50 ÷ 5 = 10 is true. 40 ÷ 5 = 9 is false. Circle the 2 true facts."
+   "Pick B: 20 ÷ 5 = 4.",
+   "A has 1 more group: 5 groups.",
+   "5 groups of 5 are 25.",
+   "So A is 25 ÷ 5 = 5."
   ],
-  "why": "4 × 5 = 20 and 10 × 5 = 50. 15 ÷ 5 is 3, and 40 ÷ 5 is 8.",
+  "why": "1 more group is 5 more.",
   "say": [
-   "Check with a × fact.",
-   "20 ÷ 5 = 4 is true.",
-   "50 ÷ 5 = 10 is true.",
-   "The other 2 are false."
+   "Pick B first.",
+   "Then draw 1 more group.",
+   "A: 25 ÷ 5 = 5 · B:",
+   "20 ÷ 5 = 4"
   ],
-  "answer": "20 ÷ 5 = 4 and 50 ÷ 5 = 10 are true."
+  "answer": "A: 25 ÷ 5 = 5 · B: 20 ÷ 5 = 4 · A: 40 ÷ 5 = 8 · B: 35 ÷ 5 = 7. Check: A's first number is 5 more than B's.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["A: ? ÷ 5 = 5 · B: 20 ÷ 5 = 4"]}]], "write": [{"k": "eq", "rows": ["A: ? ÷ 5 = 5 · B: 20 ÷ 5 = 4"]}, {"k": "eq", "rows": ["A: ? ÷ 5 = 5 · B: 20 ÷ 5 = 4"]}, {"k": "eq", "rows": ["A: 25 ÷ 5 = 5 · B: 20 ÷ 5 = 4"]}, {"k": "eq", "rows": ["A: 25 ÷ 5 = 5 · B: 20 ÷ 5 = 4", "A: 40 ÷ 5 = 8 · B: 35 ÷ 5 = 7"]}]}
  },
  "exit-0": {
   "goal": "We find: how many groups of 5 birds.",

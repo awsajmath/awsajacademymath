@@ -16,9 +16,10 @@
   {"n": 14, "say": "Now try this one on your own.", "ask": "How many fish did you touch?", "look_for": {"right": "3", "mistake": "Counts one fish 2 times."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "How many cars did you touch?", "look_for": {"right": "2", "mistake": "Counts one car 2 times."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "How many apples did you touch?", "look_for": {"right": "1", "mistake": "Says 1, 2, 3 without touching."}},
-  {"n": 17, "say": "Let's check our answers.", "ask": "How many apples?", "look_for": {"right": "1: 3 · 2: 2 · 3: 1", "mistake": "Circles a number but does not touch each one."}},
-  {"n": 18, "say": "Look at each card.", "ask": "Which cards show 2?", "look_for": {"right": "The 2 stars and 2 fingers. There are 2 stars.", "mistake": "Circles the card with 3 dots."}},
-  {"n": 19, "say": "Count every card.", "ask": "Which cards show 3?", "look_for": {"right": "The 3 apples and the 3 ducks.", "mistake": "Circles only one card and stops."}},
-  {"n": 20, "say": "Look at the hand.", "ask": "How many fingers are up?", "look_for": {"right": "2", "mistake": "Counts the folded fingers too."}},
-  {"n": 21, "say": "Count each card, then match.", "ask": "Which number goes with the cookies?", "look_for": {"right": "1 banana to 1, 3 cookies to 3, 2 birds to 2.", "mistake": "Matches straight down, not by how many."}}
+  {"n": 17, "say": "Each card has 2 things.", "ask": "How many are on this card?", "look_for": {"right": "Any 2 things work. Count 2 on each card.", "mistake": "Draws 1 thing on each card."}},
+  {"n": 18, "say": "Let's check our answers.", "ask": "How many apples?", "look_for": {"right": "1: 3 · 2: 2 · 3: 1 · 4: Any 2 things work. Count 2 on each card.", "mistake": "Circles a number but does not touch each one."}},
+  {"n": 19, "say": "Look at each card.", "ask": "Which cards show 2?", "look_for": {"right": "The 2 stars and 2 fingers. There are 2 stars.", "mistake": "Circles the card with 3 dots."}},
+  {"n": 20, "say": "Count every card.", "ask": "Which cards show 3?", "look_for": {"right": "The 3 apples and the 3 ducks.", "mistake": "Circles only one card and stops."}},
+  {"n": 21, "say": "Look at the hand.", "ask": "How many fingers are up?", "look_for": {"right": "2", "mistake": "Counts the folded fingers too."}},
+  {"n": 22, "say": "Count each group first.", "ask": "How many are in this group?", "look_for": {"right": "The ducks also show 2. The cars also show 3.", "mistake": "Mixes up the group of 2 and the group of 3."}}
  ]}

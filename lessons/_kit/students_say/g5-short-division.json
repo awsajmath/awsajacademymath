@@ -28,6 +28,8 @@
   "6bcb032dea": "I start from the *left*. / I exchange what is left. | 7,398 ÷ 6 = [1,233].",
   "4743831c5b": "3 is less than 8, / so I start with [31]. | 3,157 ÷ 8 = [394] r [5]. / The *remainder* is [5].",
   "9ef36cc9e7": "Each digit divides / by 3 *exactly*. | 9,369 ÷ 3 / = [3,123].",
-  "f09b8819ea": "859 ÷ 6 / = [143] r [1]. | 1 guest is *left*. / We need 1 more table: / [144] tables."
+  "f09b8819ea": "859 ÷ 6 / = [143] r [1]. | 1 guest is *left*. / We need 1 more table: / [144] tables.",
+  "a89e10951f": "Find a multiple of 6. / Then add 4. | [160] ÷ 6 = [26] r 4",
+  "b8459c412f": "Look at the ones digit. / Can you divide with nothing left? | [3][5][2] ÷ [4] = [88]"
  }
 }

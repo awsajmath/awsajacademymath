@@ -23,6 +23,8 @@
   "fee37d61d5": "The *whole* is the biggest. | It is [not right]. / [5] = 3 + 2.",
   "8658e13f57": "The parts are the *same*. | 4 + 4 = [8]. / [8] = 4 + 4. / Only [2] facts.",
   "d0acd1efe6": "The parts change places. / The *whole stays* 9. | 5 + 4 = 9. / So 4 + 5 = [9].",
-  "04320feadc": "The *whole* goes first. | [8] = [6] + [2]. | Swap the parts. / [8] = [2] + [6]."
+  "04320feadc": "The *whole* goes first. | [8] = [6] + [2]. | Swap the parts. / [8] = [2] + [6].",
+  "c001da1071": "Pick 2 *parts* that make 9. / Then change the order. | [5] + [4] = 9",
+  "8dc2d43156": "Find 2 parts and their *whole*. | [5] = [2] + [3]"
  }
 }

@@ -1,17 +1,20 @@
 {
  "youdo-8": {
-  "goal": "We find: 1 more than 12.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Start at 12.",
-   "Count on 1.",
-   "So 1 more than 12 is 13."
+   "Start with 1 ten.",
+   "1 more is 11. 2 more is 12.",
+   "3 more is 13. 4 more is 14. Stop.",
+   "So the numbers are 11, 12 and 13."
   ],
-  "why": "13 comes just after 12.",
+  "why": "The ten stays the same. Only the ones change.",
   "say": [
-   "1 more is the next number.",
-   "1 more than 12 is 13."
+   "Start with 1 one.",
+   "Then try 2 ones.",
+   "1 ten and 1 more is 11."
   ],
-  "answer": "1 more than 12 is 13."
+  "answer": "1 ten and 1 more is 11 · 1 ten and 2 more is 12 · 1 ten and 3 more is 13. These are all. 4 ones make 14.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 ten and 1 more is ?."]}]], "write": [{"k": "eq", "rows": ["1 ten and 1 more is ?."]}, {"k": "eq", "rows": ["1 ten and 1 more is 11."]}, {"k": "eq", "rows": ["1 ten and 1 more is 11."]}, {"k": "eq", "rows": ["1 ten and 1 more is 11.", "1 ten and 2 more is 12.", "1 ten and 3 more is 13."]}]}
  },
  "warm-0": {
   "goal": "We find: how many cars?",
@@ -519,5 +522,22 @@
   ],
   "answer": "False. It is 12.",
   "pic": {"fp": "1af38tw", "make": [["Fill 1 ten frame. This is 1 ten.", {"k": "gk", "p": [["tf", 10, 0]]}], ["Put 2 counters in the next frame. These are 2 ones.", {"k": "gk", "p": [["tf", 10, 2]]}], ["The full frame is 10. Count on: 11 ...", {"k": "gk", "p": [["tf", 10, 2], ["trk", ["10", "11", "?"], {"j": "+1"}]]}]], "see": [["Point to 1 ten. Point to 2 ones.", {"k": "own", "crop": [-4, -4, 558, 116], "marks": [["path", "M1,1 h256 v106 h-256 Z", "b"], ["path", "M293,1 h106 v52 h-106 Z", "g"]]}], ["Look at 102 below. Is it the same as the top?", [{"k": "own", "crop": [-4, -4, 558, 116], "h": 130}, {"k": "gk", "p": [["b10", 1, 0, 2, {"lab": "102"}]]}]], ["Now count the top. Start at 10. Count on: 11 ...", {"k": "own", "crop": [-4, -4, 558, 160], "marks": [["path", "M1,1 h256 v106 h-256 Z", "b"], ["t", 129, 130, "10", "b", 36], ["t", 321, 29, "11", "k", 22], ["t", 371, 29, "?", "k", 22]]}], ["Write 1 for the ten. What goes next to it?", [{"k": "own", "crop": [-4, -4, 558, 116], "h": 130}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", "?"]]]]}]], ["So circle True or False. Write the number.", [{"k": "own", "crop": [-4, -4, 558, 116], "h": 130}, {"k": "gk", "p": [["opt", ["True", "False"]], ["eq", "It is [?].", 36]]}]]], "first": true, "write": [{"k": "own", "crop": [-4, -4, 558, 116], "marks": [["path", "M1,1 h256 v106 h-256 Z", "b"], ["path", "M293,1 h106 v52 h-106 Z", "g"]]}, [{"k": "own", "crop": [-4, -4, 558, 116], "h": 130}, {"k": "gk", "p": [["b10", 1, 0, 2, {"lab": "102"}]]}], [{"k": "own", "crop": [-4, -4, 558, 116], "h": 130}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", "?"]]]]}], [{"k": "own", "crop": [-4, -4, 558, 116], "h": 130}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]]], ["eq", "It is {b:12}.", 36]]}]]}
+ },
+ "youdo-11": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "12 is 1 ten and 2 ones.",
+   "Way 1: draw a full ten frame and 2 counters.",
+   "Way 2: draw 1 rod and 2 cubes.",
+   "So both pictures show 12."
+  ],
+  "why": "Different pictures can show the same number.",
+  "say": [
+   "Draw 1 ten first.",
+   "Then draw 2 ones.",
+   "Both pictures show 12."
+  ],
+  "answer": "Both pictures show 12. Ten frames, beads, or a rod and 2 cubes.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M42 26h230v92h-230zM42 72h230M88 26v92M134 26v92M180 26v92M226 26v92", "k"], ["paint", "M51.2 49a13.8 13.8 0 1 0 27.6 0a13.8 13.8 0 1 0 -27.6 0z", "r"], ["paint", "M97.2 49a13.8 13.8 0 1 0 27.6 0a13.8 13.8 0 1 0 -27.6 0z", "r"], ["paint", "M143.2 49a13.8 13.8 0 1 0 27.6 0a13.8 13.8 0 1 0 -27.6 0z", "r"], ["paint", "M189.2 49a13.8 13.8 0 1 0 27.6 0a13.8 13.8 0 1 0 -27.6 0z", "r"], ["paint", "M235.2 49a13.8 13.8 0 1 0 27.6 0a13.8 13.8 0 1 0 -27.6 0z", "r"], ["paint", "M51.2 95a13.8 13.8 0 1 0 27.6 0a13.8 13.8 0 1 0 -27.6 0z", "r"], ["paint", "M97.2 95a13.8 13.8 0 1 0 27.6 0a13.8 13.8 0 1 0 -27.6 0z", "r"], ["paint", "M143.2 95a13.8 13.8 0 1 0 27.6 0a13.8 13.8 0 1 0 -27.6 0z", "r"], ["paint", "M189.2 95a13.8 13.8 0 1 0 27.6 0a13.8 13.8 0 1 0 -27.6 0z", "r"], ["paint", "M235.2 95a13.8 13.8 0 1 0 27.6 0a13.8 13.8 0 1 0 -27.6 0z", "r"], ["paint", "M51.2 168a13.8 13.8 0 1 0 27.6 0a13.8 13.8 0 1 0 -27.6 0z", "r"], ["paint", "M97.2 168a13.8 13.8 0 1 0 27.6 0a13.8 13.8 0 1 0 -27.6 0z", "r"], ["paint", "M433 199h21v21h-21z", "b"], ["paint", "M433 178h21v21h-21z", "b"], ["paint", "M433 157h21v21h-21z", "b"], ["paint", "M433 136h21v21h-21z", "b"], ["paint", "M433 115h21v21h-21z", "b"], ["paint", "M433 94h21v21h-21z", "b"], ["paint", "M433 73h21v21h-21z", "b"], ["paint", "M433 52h21v21h-21z", "b"], ["paint", "M433 31h21v21h-21z", "b"], ["paint", "M433 10h21v21h-21z", "b"], ["paint", "M497 199h21v21h-21z", "y"], ["paint", "M531 199h21v21h-21z", "y"]]}]}
  }
 }

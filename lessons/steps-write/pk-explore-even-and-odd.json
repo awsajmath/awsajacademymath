@@ -481,5 +481,38 @@
   ],
   "answer": "The car at the top right has no partner. 9 is odd.",
   "pic": {"fp": "13i1e5g", "first": true, "see": [], "write": [{"k": "own", "crop": [-4, -4, 398, 194]}, {"k": "own", "crop": [-4, -4, 398, 194], "marks": [["ring", 15.0, 20, 64, 146], ["ring", 89.0, 20, 64, 146], ["ring", 163.0, 20, 64, 146], ["ring", 237.0, 20, 64, 146]]}, {"k": "own", "crop": [-4, -4, 398, 194], "marks": [["ring", 15.0, 20, 64, 146], ["ring", 89.0, 20, 64, 146], ["ring", 163.0, 20, 64, 146], ["ring", 237.0, 20, 64, 146], ["oval", 309, 18, 68, 60, "b"]]}]}
+ },
+ "youdo-6": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw an alien.",
+   "Draw 2 eyes. They are partners.",
+   "Draw 2 more eyes. They are partners.",
+   "So 4 eyes is even."
+  ],
+  "why": "Even means every eye has a partner.",
+  "say": [
+   "Every eye needs a partner.",
+   "Use 10 eyes or fewer.",
+   "4 eyes is even."
+  ],
+  "answer": "4 eyes is even. 2, 4, 6, 8 or 10 eyes work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M214 160L160 120M426 160L480 120M280 215V240M360 215V240", "g"], ["paint", "M212 216V120Q212 14 320 14Q428 14 428 120V216z", "g"], ["paint", "M225 92a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["paint", "M274 92a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["paint", "M324 92a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["paint", "M373 92a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "y"], ["path", "M241 92a5 5 0 1 1 10 0a5 5 0 1 1 -10 0zM246 92h.1", "k"], ["path", "M290 92a5 5 0 1 1 10 0a5 5 0 1 1 -10 0zM295 92h.1", "k"], ["path", "M340 92a5 5 0 1 1 10 0a5 5 0 1 1 -10 0zM345 92h.1", "k"], ["path", "M389 92a5 5 0 1 1 10 0a5 5 0 1 1 -10 0zM394 92h.1", "k"], ["path", "M280 152Q320 184 360 152", "k"]]}]}
+ },
+ "youdo-7": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Look at 4. Everyone has a partner. It is even.",
+   "Look at 3, 7 and 5. One has no partner.",
+   "Color these groups.",
+   "So 3, 7 and 5 are odd."
+  ],
+  "why": "In an odd group, one is left over.",
+  "say": [
+   "Odd means one has no partner.",
+   "3, 7 and 5 are odd."
+  ],
+  "answer": "3, 7 and 5 are odd. Find all 3. 4 and 6 are even.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M144 199a21 20 0 1 1 42 0a21 20 0 1 1 -42 0z", "r"], ["paint", "M165 181L167.5 171", "r"], ["paint", "M198 199a21 20 0 1 1 42 0a21 20 0 1 1 -42 0z", "r"], ["paint", "M219 181L221.5 171", "r"], ["paint", "M144 145a21 20 0 1 1 42 0a21 20 0 1 1 -42 0z", "r"], ["paint", "M165 127L167.5 117", "r"], ["paint", "M272 199a21 20 0 1 1 42 0a21 20 0 1 1 -42 0z", "r"], ["paint", "M293 181L295.5 171", "r"], ["paint", "M326 199a21 20 0 1 1 42 0a21 20 0 1 1 -42 0z", "r"], ["paint", "M347 181L349.5 171", "r"], ["paint", "M272 145a21 20 0 1 1 42 0a21 20 0 1 1 -42 0z", "r"], ["paint", "M293 127L295.5 117", "r"], ["paint", "M326 145a21 20 0 1 1 42 0a21 20 0 1 1 -42 0z", "r"], ["paint", "M347 127L349.5 117", "r"], ["paint", "M272 91a21 20 0 1 1 42 0a21 20 0 1 1 -42 0z", "r"], ["paint", "M293 73L295.5 63", "r"], ["paint", "M326 91a21 20 0 1 1 42 0a21 20 0 1 1 -42 0z", "r"], ["paint", "M347 73L349.5 63", "r"], ["paint", "M272 37a21 20 0 1 1 42 0a21 20 0 1 1 -42 0z", "r"], ["paint", "M293 19L295.5 9", "r"], ["paint", "M528 199a21 20 0 1 1 42 0a21 20 0 1 1 -42 0z", "r"], ["paint", "M549 181L551.5 171", "r"], ["paint", "M582 199a21 20 0 1 1 42 0a21 20 0 1 1 -42 0z", "r"], ["paint", "M603 181L605.5 171", "r"], ["paint", "M528 145a21 20 0 1 1 42 0a21 20 0 1 1 -42 0z", "r"], ["paint", "M549 127L551.5 117", "r"], ["paint", "M582 145a21 20 0 1 1 42 0a21 20 0 1 1 -42 0z", "r"], ["paint", "M603 127L605.5 117", "r"], ["paint", "M528 91a21 20 0 1 1 42 0a21 20 0 1 1 -42 0z", "r"], ["paint", "M549 73L551.5 63", "r"]]}]}
  }
 }

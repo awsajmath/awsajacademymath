@@ -461,39 +461,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the terms of the pattern 4n + 1.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "4n + 1 means 4 × n, then + 1.",
-   "n = 1: 4 + 1 = 5.",
-   "n = 2: 8 + 1 = 9.",
-   "n = 10: 4 × 10 = 40.",
-   "So 40 + 1 = 41. The values are 5, 9 and 41."
+   "Choose p = 7.",
+   "2p = 2 × 7 = 14.",
+   "14 + 6 = 20.",
+   "So p = 7 and q = 6."
   ],
-  "why": "n is the place in the pattern. The same rule works for every n.",
+  "why": "Different numbers can give the same value.",
   "say": [
-   "Put the number in place of n.",
-   "Multiply by 4.",
-   "Then add 1."
+   "2p means 2 × p.",
+   "Choose p first.",
+   "p = 7, q = 6"
   ],
-  "answer": "4n + 1 is 5, 9 and 41.",
-  "pic": {
-   "fp": "1iqmwgr",
-   "make": [
-    ["Take 4 cards with the letter n and 1 card with 1. This is 4n + 1.", {"k": "cards", "items": ["n", "n", "n", "n", "1"], "w": 5}],
-    ["Row 1: n is 1. Put 1 in place of each n. Add all the cards. How much?", {"k": "cards", "items": [["1", "n = 1"], ["1", "n = 1"], ["1", "n = 1"], ["1", "n = 1"], "1"], "w": 5}],
-    ["Row 2: n is 2. Put 2 in place of each n. Add all the cards. How much?", {"k": "cards", "items": [["2", "n = 2"], ["2", "n = 2"], ["2", "n = 2"], ["2", "n = 2"], "1"], "w": 5}],
-    ["Row 3: n is 10. Put 10 in place of each n. Add all the cards. How much?", {"k": "cards", "items": [["10", "n = 10"], ["10", "n = 10"], ["10", "n = 10"], ["10", "n = 10"], "1"], "w": 5}]
-   ],
-   "see": [
-    ["Look at the table. 4n means 4 × n. 4n + 1 means: multiply by 4, then add 1.", {"k": "own", "marks": [["ring", 150, 16, 112, 40]]}],
-    ["Row 1: n is 1. First 4 × 1 = ?", [{"k": "own", "marks": [["path", "M4,68 H274.2 V132 H4 Z", "r"], ["t", 206.1, 100, "4 × 1 = ?", "r", 16]], "h": 170}, {"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "g"]], "top": "?", "under": [[0, 3, "?"]]}]}]],
-    ["4 × 1 = 4. Then add 1. 4 + 1 = ?", [{"k": "own", "marks": [["path", "M4,68 H274.2 V132 H4 Z", "r"], ["t", 206.1, 100, "4 + 1 = ?", "r", 16]], "h": 170}, {"k": "bar", "rows": [{"parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "g"]], "top": "?", "under": [[0, 3, "4"]]}]}]],
-    ["Row 2: n is 2. First 4 × 2 = ?", [{"k": "own", "marks": [["path", "M4,132 H274.2 V196 H4 Z", "r"], ["t", 206.1, 100, "4 + 1 = ?", "r", 16], ["t", 206.1, 164, "4 × 2 = ?", "r", 16]], "h": 170}, {"k": "bar", "rows": [{"parts": [[2, "2", "o"], [2, "2", "o"], [2, "2", "o"], [2, "2", "o"], [1, "1", "g"]], "top": "?", "under": [[0, 3, "?"]]}]}]],
-    ["4 × 2 = 8. Then add 1. 8 + 1 = ?", [{"k": "own", "marks": [["path", "M4,132 H274.2 V196 H4 Z", "r"], ["t", 206.1, 100, "4 + 1 = ?", "r", 16], ["t", 206.1, 164, "8 + 1 = ?", "r", 16]], "h": 170}, {"k": "bar", "rows": [{"parts": [[2, "2", "o"], [2, "2", "o"], [2, "2", "o"], [2, "2", "o"], [1, "1", "g"]], "top": "?", "under": [[0, 3, "8"]]}]}]],
-    ["Row 3: n is 10. First 4 × 10 = ?", [{"k": "own", "marks": [["path", "M4,196 H274.2 V260 H4 Z", "r"], ["t", 206.1, 100, "4 + 1 = ?", "r", 16], ["t", 206.1, 164, "8 + 1 = ?", "r", 16], ["t", 206.1, 228, "4 × 10 = ?", "r", 16]], "h": 170}, {"k": "bar", "rows": [{"parts": [[10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [1, "1", "g"]], "top": "?", "under": [[0, 3, "?"]]}]}]],
-    ["So add 1 to 40. Then write the 3 values in the table.", {"k": "own", "marks": [["t", 206.1, 100, "4 + 1 = ?", "r", 16], ["t", 206.1, 164, "8 + 1 = ?", "r", 16], ["t", 206.1, 228, "40 + 1 = ?", "r", 16]]}]
-   ]
-  }
+  "answer": "P = 7, q = 6 · p = 5, q = 10 · p = 9, q = 2. p can be 1 to 9.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["p = 7, q = ?"]}]], "write": [{"k": "eq", "rows": ["p = 7, q = ?"]}, {"k": "eq", "rows": ["p = 7, q = ?"]}, {"k": "eq", "rows": ["p = 7, q = 6"]}, {"k": "eq", "rows": ["p = 7, q = 6", "p = 5, q = 10", "p = 9, q = 2"]}]}
  },
  "youdo-8": {
   "goal": "We find: the value of 5c − 8 when c = 7.",
@@ -530,21 +512,21 @@
   "answer": "4 × 3 = 12; 2 × 9 = 18; 4x + 2y = 30."
  },
  "youdo-10": {
-  "goal": "We find: the cost of a taxi ride of 12 km.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "k is the number of km, so k = 12.",
-   "3k + 5 becomes 3 × 12 + 5.",
-   "× first: 3 × 12 = 36.",
-   "Then add the QR 5 to start.",
-   "So 36 + 5 = 41. The ride costs QR 41."
+   "k = 5: 3 × 5 + 5 = 20. This is not more than 20.",
+   "k = 6: 3 × 6 + 5 = 23. This works.",
+   "k = 9: 32 works. k = 10: 35 is not less than 35.",
+   "So k can be 6, 7, 8 or 9."
   ],
-  "why": "QR 3 is for each km. QR 5 is only 1 time.",
+  "why": "1 more km adds QR 3 to the cost.",
   "say": [
-   "k is 12.",
-   "3 × 12 = 36.",
-   "36 + 5 = 41."
+   "Put a number in place of k.",
+   "Find the cost.",
+   "K can be 6,",
+   "7, 8 or 9."
   ],
-  "answer": "The ride costs QR 41 (36 + 5).",
-  "pic": {"first": true, "make": [["Make 12 columns. Each column is 1 km. Put 3 cubes in each column: QR 3 for each km.", {"k": "arr", "r": 3, "c": 12, "as": "cube", "top": "12 km"}], ["Add 5 cubes: QR 5 to start. We pay this only 1 time.", [{"k": "arr", "r": 3, "c": 12, "as": "cube", "top": "12 km"}, {"k": "arr", "r": 1, "c": 5, "as": "cube", "c1": "r", "top": "start"}]], ["Count all the cubes.", {"k": "eq", "rows": ["36 + 5 = ?"]}]], "see": [["Read the story two times. Circle QR 5, QR 3 for each km and 12 km.", {"k": "story", "nums": ["QR 5 to start", "QR 3 for each km", "12 km"], "q": "Find the cost for 12 km."}], ["k is the number of km. k is 12. Write 12 in place of k.", {"k": "eq", "rows": ["3k + 5", "3 × 12 + 5"]}], ["Draw a bar with 12 parts of 3. 3 × 12 = 36.", {"k": "bar", "rows": [{"n": [12, 3, "3", "o"], "top": "36", "under": [[0, 11, "12 km"]]}]}], ["So add the QR 5 to start. Write the cost.", [{"k": "bar", "rows": [{"parts": [[36, "36", "o"], [5, "5", "g"]], "top": "QR ?", "under": [[0, 0, "12 km"], [1, 1, "start"]]}]}, {"k": "eq", "rows": ["36 + 5 = ?"]}]]], "write": [{"k": "story", "nums": ["QR 5 to start", "QR 3 for each km", "12 km"], "q": "Find the cost for 12 km."}, {"k": "eq", "rows": ["3k + 5", "3 × 12 + 5"]}, {"k": "bar", "rows": [{"n": [12, 3, "3", "o"], "top": "36", "under": [[0, 11, "12 km"]]}]}, [{"k": "bar", "rows": [{"parts": [[36, "36", "o"], [5, "5", "g"]], "top": "QR ?", "under": [[0, 0, "12 km"], [1, 1, "start"]]}]}, {"k": "eq", "rows": ["36 + 5 = ?"]}], [{"k": "bar", "rows": [{"parts": [[36, "36", "o"], [5, "5", "g"]], "top": "QR ?", "under": [[0, 0, "12 km"], [1, 1, "start"]]}]}, {"k": "eq", "rows": ["36 + 5 = ?"]}]]}
+  "answer": "6, 7, 8 and 9. They cost QR 23, 26, 29, 32.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["k = ?"]}]], "write": [{"k": "eq", "rows": ["k = ?"]}, {"k": "eq", "rows": ["k = ?"]}, {"k": "eq", "rows": ["k = ?"]}, {"k": "eq", "rows": ["k = ?"]}]}
  }
 }
