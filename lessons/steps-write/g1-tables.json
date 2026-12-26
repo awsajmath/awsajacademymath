@@ -242,7 +242,7 @@
    "apple 9 · banana 6 · orange 5"
   ],
   "answer": "Apple 9 · banana 6 · orange 5. Check: the total is 20 and apple is the biggest.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["apple 9 · banana ? · orange ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["apple 9 · banana ? · orange ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["apple 9 · banana ? · orange ?"]}], {"k": "own"}, [{"k": "own", "marks": [["t", 435.0, 81.0, "9", "r", 34], ["t", 435.0, 133.0, "6", "r", 34], ["t", 435.0, 185.0, "5", "r", 34]]}, {"k": "eq", "rows": ["apple 9 · banana 6 · orange 5"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["apple 9 · banana ? · orange ?"]}]]], "write": [[{"k": "own", "marks": [["t", 435.0, 81.0, "9", "r", 34]]}, {"k": "eq", "rows": ["apple 9 · banana ? · orange ?"]}], [{"k": "own", "marks": [["t", 435.0, 81.0, "9", "r", 34]]}, {"k": "eq", "rows": ["apple 9 · banana ? · orange ?"]}], [{"k": "own", "marks": [["t", 435.0, 81.0, "9", "r", 34], ["t", 435.0, 133.0, "6", "r", 34], ["t", 435.0, 185.0, "5", "r", 34]]}, {"k": "eq", "rows": ["apple 9 · banana ? · orange ?"]}], [{"k": "own", "marks": [["t", 435.0, 81.0, "9", "r", 34], ["t", 435.0, 133.0, "6", "r", 34], ["t", 435.0, 185.0, "5", "r", 34]]}, {"k": "eq", "rows": ["apple 9 · banana 6 · orange 5"]}]]}
  },
  "warm-2": {
   "goal": "We decide: is 1 half shaded?",
@@ -528,6 +528,6 @@
    "5 more children chose orange than banana."
   ],
   "answer": "5 more children chose orange than banana · 2 more children chose apple than grapes. Check: subtract the 2 numbers.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? more children chose orange than banana."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? more children chose orange than banana."]}], [{"k": "own"}, {"k": "eq", "rows": ["? more children chose orange than banana."]}], {"k": "own"}, [{"k": "own", "marks": [["ring", 395.0, 164.0, 80, 42, "r"], ["ring", 395.0, 112.0, 80, 42, "r"], ["ring", 395.0, 60.0, 80, 42, "b"], ["ring", 395.0, 216.0, 80, 42, "b"]]}, {"k": "eq", "rows": ["5 more children chose orange than banana.", "2 more children chose apple than grapes."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? more children chose orange than banana."]}]]], "write": [[{"k": "own", "marks": [["ring", 90.5, 106.5, 230.8, 51.5], ["ring", 90.5, 159.8, 230.8, 51.5]]}, {"k": "eq", "rows": ["? more children chose orange than banana."]}], [{"k": "own", "marks": [["ring", 395.0, 164.0, 80, 42, "r"], ["ring", 395.0, 112.0, 80, 42, "r"]]}, {"k": "eq", "rows": ["? more children chose orange than banana."]}], [{"k": "own", "marks": [["ring", 395.0, 164.0, 80, 42, "r"], ["ring", 395.0, 112.0, 80, 42, "r"]]}, {"k": "eq", "rows": ["? more children chose orange than banana."]}], [{"k": "own", "marks": [["ring", 395.0, 164.0, 80, 42, "r"], ["ring", 395.0, 112.0, 80, 42, "r"], ["ring", 395.0, 60.0, 80, 42, "b"], ["ring", 395.0, 216.0, 80, 42, "b"]]}, {"k": "eq", "rows": ["5 more children chose orange than banana.", "2 more children chose apple than grapes."]}]]}
  }
 }
