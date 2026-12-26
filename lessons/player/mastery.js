@@ -44,7 +44,19 @@
   const NAME = '<div class="ms-nd"><div>Name: <span style="width:74mm">&nbsp;</span></div><div>Date: <span style="width:34mm">&nbsp;</span></div></div>';
   // art = the question's own picture (a clock, a shape, an empty grid to draw on); key = the picture of the answer. Class wk: tools do not read their words.
   const art = (p, k) => p.art || k && p.key ? `<div class="wk ms-art${p.big ? ' big' : ''}">${k && p.key || p.art}</div>` : '';
-  const cell = (p, key, h) => `<div class="ms-c${h ? ' h' : ''}" data-q="${p.id}"><span class="ms-n">${p.n}</span><div class="bd"><div class="pr${cls(p)}">${words(p.prompt)}</div>${h ? '' : art(p, key)}` +
+  // a long sum on one line ("6,051,542 + 2,161,375 ="): smaller, so its last digits stay in the box (26 Dec audit). The width of
+  // each sign is Andika bold's, in em; a box has 73 mm (207 pt) for the words. Sizes in pt: mastery.css. Test: mastery_paper_test.js
+  const EM = c => /\d/.test(c) ? .605 : c === ',' ? .325 : c === '.' ? .347 : c === ' ' || c === '\u00a0' ? .269 : c === '_' ? .867 : /[mwMW]/.test(c) ? .9 : /[ilj'’()]/.test(c) ? .4 : .6;
+  const fitted = (p, h) => {
+    if (PK) return words(p.prompt);
+    const size = (M.cls === 'gk' ? [30, 18, 22, 15.5] : M.cls === 'g1' ? [27, 16, 19, 14] : [24, 14, 17, 13])[(h ? 2 : 0) + (p.q ? 1 : 0)];
+    // only words that stay together (a sum's signs and numbers have no-break spaces between them); tags are left as they are
+    return words(String(p.prompt).replace(/<[^>]*>|[^<> ]{10,}/g, t => {
+      const w = t[0] === '<' ? 0 : [...t].reduce((n, c) => n + EM(c), 0) * size;
+      return w > 207 ? `<span style="font-size:${Math.floor(207 / w * 96) / 100}em">${t}</span>` : t;
+    }));
+  };
+  const cell = (p, key, h) => `<div class="ms-c${h ? ' h' : ''}" data-q="${p.id}"><span class="ms-n">${p.n}</span><div class="bd"><div class="pr${cls(p)}">${fitted(p, h)}</div>${h ? '' : art(p, key)}` +
     (h ? steps(p, key) : key ? `<div class="ms-key"><b>${p.ans}</b><ol>${p.ck.map(c => `<li>${c.replace(/\[\[(?:w\|)?(.*?)\]\]/g, '$1')}</li>`).join('')}</ol></div>` : '') +
     '</div></div>';
   // a tall or square picture (a grid, a graph) uses the whole height of the box, so its numbers are easy to read

@@ -550,6 +550,6 @@
    "The missing arrow points right or left."
   ],
   "answer": "The missing arrow points right or left. Right: quarter turns clockwise. Left: quarter turns counterclockwise.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M370.4 74L328.4 109.7L328.4 88.7L269.6 88.7L269.6 59.3L328.4 59.3L328.4 38.3z", "r"], ["paint", "M269.6 220L311.6 184.3L311.6 205.3L370.4 205.3L370.4 234.7L311.6 234.7L311.6 255.7z", "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 119.8, 9, 124.3, 124.3]]}, {"k": "own", "marks": [["paint", "M370.4 74L328.4 109.7L328.4 88.7L269.6 88.7L269.6 59.3L328.4 59.3L328.4 38.3z", "r"]]}, {"k": "own", "marks": [["paint", "M370.4 74L328.4 109.7L328.4 88.7L269.6 88.7L269.6 59.3L328.4 59.3L328.4 38.3z", "r"], ["paint", "M269.6 220L311.6 184.3L311.6 205.3L370.4 205.3L370.4 234.7L311.6 234.7L311.6 255.7z", "r"]]}, {"k": "own", "marks": [["paint", "M370.4 74L328.4 109.7L328.4 88.7L269.6 88.7L269.6 59.3L328.4 59.3L328.4 38.3z", "r"], ["paint", "M269.6 220L311.6 184.3L311.6 205.3L370.4 205.3L370.4 234.7L311.6 234.7L311.6 255.7z", "r"]]}]}
  }
 }

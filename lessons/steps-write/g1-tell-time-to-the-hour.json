@@ -408,7 +408,7 @@
    "20 minutes to 5"
   ],
   "answer": "20 minutes to 5 · 5 minutes to 5. 25, 15 and 10 minutes to 5 also work.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? minutes to 5"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? minutes to 5"]}], [{"k": "own"}, {"k": "eq", "rows": ["? minutes to 5"]}], {"k": "own"}, [{"k": "own", "marks": [["line", 172.0, 134, 213.78119462962505, 183.7928888027336, "b"], ["line", 172.0, 134, 84.18502405625794, 184.70000000000005, "r"], ["line", 468.0, 134, 502.9244745425435, 188.82044397783756, "b"], ["line", 468.0, 134, 417.3, 46.1850240562579, "r"]]}, {"k": "eq", "rows": ["20 minutes to 5", "5 minutes to 5"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? minutes to 5"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? minutes to 5"]}], [{"k": "own", "marks": [["line", 172.0, 134, 213.78119462962505, 183.7928888027336, "b"], ["ring", 200.6, 206, 46.2, 35.5]]}, {"k": "eq", "rows": ["? minutes to 5"]}], [{"k": "own", "marks": [["line", 172.0, 134, 213.78119462962505, 183.7928888027336, "b"], ["line", 172.0, 134, 84.18502405625794, 184.70000000000005, "r"]]}, {"k": "eq", "rows": ["? minutes to 5"]}], [{"k": "own", "marks": [["line", 172.0, 134, 213.78119462962505, 183.7928888027336, "b"], ["line", 172.0, 134, 84.18502405625794, 184.70000000000005, "r"], ["line", 468.0, 134, 502.9244745425435, 188.82044397783756, "b"], ["line", 468.0, 134, 417.3, 46.1850240562579, "r"]]}, {"k": "eq", "rows": ["20 minutes to 5", "5 minutes to 5"]}]]}
  },
  "youdo-7": {
   "goal": "We find: how many minutes to 4.",
@@ -463,6 +463,6 @@
    "10 minutes to 4"
   ],
   "answer": "10 minutes to 4 · 10 minutes to 9 · 10 minutes to 12. Any hour from 1 to 12 works.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["10 minutes to ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["10 minutes to ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["10 minutes to ?"]}], {"k": "own"}, [{"k": "own", "marks": [["line", 320.0, 134, 376.1910827962723, 160.20233222792336, "r"], ["line", 320.0, 134, 258.23592871831175, 139.4036560503548, "b"], ["line", 320.0, 134, 314.5963439496452, 72.23592871831178, "g"]]}, {"k": "eq", "rows": ["10 minutes to 4", "10 minutes to 9", "10 minutes to 12"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["10 minutes to ?"]}]]], "write": [[{"k": "own", "marks": [["ring", 210.4, 64, 46.2, 35.5]]}, {"k": "eq", "rows": ["10 minutes to ?"]}], [{"k": "own", "marks": [["ring", 245.9, 26.7, 46.2, 35.5], ["ring", 297.4, 12.5, 46.2, 35.5]]}, {"k": "eq", "rows": ["10 minutes to ?"]}], [{"k": "own", "marks": [["line", 320.0, 134, 376.1910827962723, 160.20233222792336, "r"]]}, {"k": "eq", "rows": ["10 minutes to ?"]}], [{"k": "own", "marks": [["line", 320.0, 134, 376.1910827962723, 160.20233222792336, "r"], ["line", 320.0, 134, 258.23592871831175, 139.4036560503548, "b"], ["line", 320.0, 134, 314.5963439496452, 72.23592871831178, "g"]]}, {"k": "eq", "rows": ["10 minutes to 4", "10 minutes to 9", "10 minutes to 12"]}]]}
  }
 }
