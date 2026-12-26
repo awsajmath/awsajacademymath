@@ -36,7 +36,7 @@ const cur = p => p.evaluate(() => {
   ok(S.crumbs === 'Home › Intervention › Multiplication and Division', 'strand page breadcrumb ' + S.crumbs);
   ok(['home', 'track', 'assess', 'fluency', 'school'].every(n => S.nav.includes(n)) && S.pills === 8 && S.iv === 'true' && S.ts >= 2, 'strand page bar has every entry ' + JSON.stringify(S));
   ok(S.nf === '../../../number-fluency.html' && S.st === '../geometry/' && S.top === 0, 'strand page links ' + JSON.stringify(S));
-  await p.click('#maTop [data-nav=school]'); ok(await p.isVisible('#maTop [role=menu] [data-page=ccss]'), 'More opens its menu'); await p.keyboard.press('Escape');
+  await p.click('#maTop [data-nav=school]'); ok(await p.isVisible('#maTop [role=menu] [data-page=extra]'), 'More opens its menu'); await p.keyboard.press('Escape');
   await p.click('#maTop [data-nav=track]'); await p.waitForSelector('#maTop [data-nav=track][aria-current=page]', { timeout: 15000 }).then(() => ok(true), () => ok(false, 'My Teaching link opens My Teaching'));
   await p.goto(`${B}/lessons/intervention/${SL}/`); await p.waitForSelector('#maTop[data-strand-bar]');
   await p.click('#maTop [data-top-strand=geometry]'); await p.waitForSelector('#maTop [data-top-strand=geometry][aria-current=page]', { timeout: 15000 }).then(() => ok(true), () => ok(false, 'a strand pill opens that strand page'));
