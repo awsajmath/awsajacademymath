@@ -556,6 +556,6 @@
    "The numerators are 5, 6 and 7."
   ],
   "answer": "5, 6 and 7. With 8, the number is 5.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}], [{"k": "own", "marks": [["dot", 390.0, 80, "b"], ["t", 390.0, 119, "4 5/8", "b", 24], ["dot", 460.0, 80, "b"], ["t", 460.0, 119, "4 6/8", "b", 24], ["dot", 530.0, 80, "b"], ["t", 530.0, 119, "4 7/8", "b", 24]]}, {"k": "eq", "rows": ["4 ?/8"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}], [{"k": "own", "marks": [["dot", 390.0, 80, "b"], ["t", 390.0, 119, "4 5/8", "b", 19], ["dot", 460.0, 80, "b"], ["t", 460.0, 119, "4 6/8", "b", 19], ["dot", 530.0, 80, "b"], ["t", 530.0, 119, "4 7/8", "b", 19]]}, {"k": "eq", "rows": ["4 ?/8"]}]]}
  }
 }

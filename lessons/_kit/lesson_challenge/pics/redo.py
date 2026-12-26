@@ -21,7 +21,7 @@ def bar(x, y, w, h, k, shade=0, fill='#f6b3b3'): return ''.join(rect(x + w * i /
 
 # ---------- pre-k ----------
 def balance():
-    w, y, u = 86, 176, 42; x = 170; b = (356, 128, 272, 116)
+    w, y, u = 86, 176, 42; x = 160; b = (356, 128, 272, 116)
     return S(W, 262, PB.scale(x, y, w, 76), PB.pk('plum', x - w, y - 48, 100), *[rect(a, c, u, u, FILL['y'], sw=2.5) for a, c in PB.cubes(x + w, y, 3, u)], line(322, 10, 322, 252, '#c9ccd1', 2), PB.pk('mug', 492, 62, 112), rect(*b, rx=16)), [PB.box_(b[0] + 25 + 45 * i, b[1] + 37, 42, 42, 'y') for i in range(5)]
 P['pk-find-a-balance.y'] = balance
 
@@ -232,7 +232,7 @@ P['g2-unit-fractions-of-a-set-of-objects.e'] = lambda: pick(['8', '12', '15', '2
 # ---------- grade 3 ----------
 def after_midpoint():
     s, at = G3.nline(4, 5, 8, 80, (4, 5)); x = at(4.5)
-    return S(W, 140, s, line(x, 58, x, 102, RED, 6), text(x, 34, 'midpoint', 26, RED, bold=True)), sum(([['dot', at(4 + q / 8), 80, 'b'], T(at(4 + q / 8), 119, f'4 {q}/8', 'b', 24)] for q in (5, 6, 7)), [])
+    return S(W, 140, s, line(x, 58, x, 102, RED, 6), text(x, 34, 'midpoint', 26, RED, bold=True)), sum(([['dot', at(4 + q / 8), 80, 'b'], T(at(4 + q / 8), 119, f'4 {q}/8', 'b', 19)] for q in (5, 6, 7)), [])
 P['g3-number-lines-with-mixed-numbers.y'] = after_midpoint
 
 

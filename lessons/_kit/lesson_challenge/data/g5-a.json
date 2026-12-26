@@ -756,9 +756,9 @@
    "mode": "add",
    "p": "A triangle is half of a square. Its area is less than 20 square cm. Find 3 ways.",
    "lines": [
-    "Square: {2} × {2} = {4}. Triangle: {2} square cm",
-    "Square: {4} × {4} = {16}. Triangle: {8} square cm",
-    "Square: {6} × {6} = {36}. Triangle: {18} square cm"
+    "Square: {2} × {2} = {4}. Triangle: {2}",
+    "Square: {4} × {4} = {16}. Triangle: {8}",
+    "Square: {6} × {6} = {36}. Triangle: {18}"
    ],
    "test": "v[0]==v[1] and v[0]*v[1]==v[2] and v[3]*2==v[2] and v[3]<20",
    "find": "[s for s in range(1,20) if F(s*s,2)<20]",

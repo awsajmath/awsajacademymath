@@ -240,7 +240,7 @@
    "say": "The triangle is half of the square.",
    "ask": "What is the area of the square?",
    "look_for": {
-    "right": "Square: 2 × 2 = 4. Triangle: 2 square cm · Square: 4 × 4 = 16. Triangle: 8 square cm · Square: 6 × 6 = 36. Triangle: 18 square cm. Sides of 1, 3 and 5 cm work too, with a half square.",
+    "right": "Square: 2 × 2 = 4. Triangle: 2 · Square: 4 × 4 = 16. Triangle: 8 · Square: 6 × 6 = 36. Triangle: 18. Sides of 1, 3 and 5 cm work too, with a half square.",
     "mistake": "Gives the area of the square. Does not halve it."
    }
   }
