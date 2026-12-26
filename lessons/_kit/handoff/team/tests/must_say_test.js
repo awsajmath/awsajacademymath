@@ -1,6 +1,8 @@
 // The Guide's short view (Tim, 25 Dec; lessons/player/guide3.js "Must say | Full guide"). Checks, on a lesson from every grade:
 //   - a new teacher starts on Must say: Say, Ask, Look for and one common mistake; about 60 words at most, no scrolling
-//   - Best tools, Materials and Teach it are out of sight there, and all back in Full guide (nothing taken out)
+//   - on top: Show me, Class echo and Best tools (26 Dec); each does what the real button does; the tools are equal buttons, none
+//     alone in its row; Show me is not also on the slide while the Guide shows it, and is back behind the + on another tab
+//   - Materials and Teach it are out of sight there, and all back in Full guide (nothing taken out)
 //   - the choice is remembered after a reload; the Support tab's count is the same in both views
 //   - with the steps open, the short view follows the step on screen
 //   node lessons/_kit/handoff/team/tests/must_say_test.js [PORT]   (a server on the repo root; 8841)
@@ -12,6 +14,12 @@ const ST = () => { const vis = e => !!e && e.getBoundingClientRect().height > 0,
   return { view: window.AwsajGuide3.view(), must: vis(m), words: m ? +m.dataset.words : 0, say: vis(q('.g3m-say')), ask: vis(q('.g3m-ask')), look: vis(q('.g3m-ok')), scroll: g.scrollHeight - g.clientHeight,
     best: vis(q('#guide .gbest-top')), teach: vis(q('#guide .g3teach')), mats: vis(q('#guide .g3matw')) || !q('#guide .g3matw'), matsSeen: vis(q('#guide .g3matw')), hasBest: !!q('#guide .gbest-top'),
     on: (q('#guide .g3view [aria-pressed=true]') || {}).textContent, sup: (q('.ap-tab[data-id="support"] .tbadge') || {}).textContent, label: (q('#guide .g3must .g3stepl') || {}).textContent || '', sayT: (q('.g3m-say p') || {}).textContent }; };
+const TOP = () => { const v = e => !!e && e.getBoundingClientRect().height > 0, q = s => document.querySelector(s), B = [...document.querySelectorAll('#guide .g3mtb')], R = B.map(e => e.getBoundingClientRect()), rows = {};
+  R.forEach(r => (rows[Math.round(r.top)] = rows[Math.round(r.top)] || []).push(r.width));
+  const real = q('#guide .gbest-top .gbecho'), st = document.querySelector(`.pm[data-q="${AwsajSteps.current()}"] > .pm-g > .pm-steps`);
+  return { show: v(q('#guide .g3show')), echo: v(q('#guide .g3echob')), echoOn: q('#guide .g3echob').getAttribute('aria-pressed') + ' ' + real.getAttribute('aria-pressed'), tools: B.length, real: document.querySelectorAll('#guide .gbest-top .gbb:not(.gbecho):not(.planned)').length,
+    alone: B.length > 1 ? Object.values(rows).filter(r => r.length === 1).length : 0, wide: Math.max(...Object.values(rows).map(r => Math.max(...r) - Math.min(...r))),
+    slide: !!st && getComputedStyle(st).display !== 'none', open: document.querySelectorAll('.ap-tab[data-id^="tool"], #apdeck .tk, #apdeck [data-tool]').length }; };
 (async () => {
   const b = await chromium.launch(); let i = 0;
   await Promise.all([0, 1, 2].map(async () => { while (i < CASES.length) {
@@ -23,6 +31,13 @@ const ST = () => { const vis = e => !!e && e.getBoundingClientRect().height > 0,
       ok(a.view === 'must' && a.must && a.on === 'Must say', `${slug}: starts on Must say`); ok(a.say && a.ask, `${slug}: Say and Ask show`);
       ok(a.words > 0 && a.words <= 60, `${slug}: ${a.words} words`); ok(a.scroll <= 1, `${slug}: scrolls ${a.scroll}px`);
       ok(!a.best && !a.teach && !a.matsSeen, `${slug}: the rest waits in Full guide`);
+      const T = await p.evaluate(TOP); ok(T.show && T.echo && T.tools > 0 && T.tools === T.real, `${slug}: Show me, Class echo and ${T.real} best tools on top (${T.tools})`);
+      ok(T.alone === 0 && T.wide <= 2, `${slug}: equal tool buttons, none alone`); ok(!T.slide, `${slug}: Show me is not on the slide too`);
+      await p.click('#guide .g3echob'); await p.waitForTimeout(300); ok((await p.evaluate(TOP)).echoOn === 'true true', `${slug}: Class echo turns on`); await p.click('#guide .g3echob'); await p.waitForTimeout(300);
+      await p.click('#guide .g3show'); await p.waitForTimeout(1500); ok(await p.evaluate(() => AwsajSteps.state().open), `${slug}: Show me opens the steps`);
+      await p.click('#guide .g3show'); await p.waitForTimeout(500); ok(!(await p.evaluate(() => AwsajSteps.state().open)), `${slug}: Show me closes them`);
+      await p.click('#guide .g3mtb'); await p.waitForTimeout(1200); const t2 = await p.evaluate(TOP); ok(t2.open > 0, `${slug}: the first tool opens`); ok(t2.slide, `${slug}: Show me is behind the + on the Tools tab`);
+      await p.click('.ap-tab[data-id="guide"]'); await p.waitForTimeout(700); ok(!(await p.evaluate(TOP)).slide, `${slug}: back on the Guide tab, Show me is in the Guide only`);
       if (await p.evaluate(() => !!(window.AwsajSteps && AwsajSteps.current && AwsajSteps.current()))) {
         await p.evaluate(() => AwsajSteps.open(AwsajSteps.current())); await p.waitForTimeout(1500); const s1 = await p.evaluate(ST);
         await p.evaluate(() => AwsajSteps.next()); await p.waitForTimeout(900); const s2 = await p.evaluate(ST);

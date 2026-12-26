@@ -386,3 +386,39 @@ html[data-look=dark] #guide .g3must .g3l{background:var(--lk-box)}
 html[data-look=dark] #guide .g3must .g3l p{color:var(--lk-text)}
 html[data-look=dark] #guide .g3m-say{--mc:#8FB8F0}html[data-look=dark] #guide .g3m-ask{--mc:#8FD694}html[data-look=dark] #guide .g3m-ok{--mc:#FFC46B}html[data-look=dark] #guide .g3m-no{--mc:#FF9C93}
 html[data-look=dark] #guide .g3must .g3lab{color:#8FB8F0}
+/* The top of Must say (Tim, 26 Dec): Show me and Class echo, two big buttons; Best tools, small buttons; the boxes sit a little closer so it all still fits */
+#guide .g3mt{margin:0 0 6px;padding:6px 9px 8px;background:#FFF8E6;border:2px solid #1A1614;border-radius:12px}
+#guide .g3mth2{margin:0 0 5px;font:800 13px/1.2 Lexend,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:#1A1614}
+#guide .g3mth2 i{margin-right:5px;font-style:normal;color:#B77900}
+/* equal buttons, never one by itself: 2 = 2, 3 = 3 in a row, 4 = 2 x 2, 5 = 3 over 2, 6 = 3 x 2 */
+#guide .g3mtr{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+#guide .g3mtr>button{grid-column:span 2}
+#guide .g3mtr[data-n="1"]>button{grid-column:span 6}
+#guide .g3mtr:is([data-n="2"],[data-n="4"])>button,#guide .g3mtr[data-n="5"]>button:nth-child(n+4){grid-column:span 3}
+#guide .g3mtb{display:flex;align-items:center;gap:6px;min-width:0;min-height:44px;padding:3px 12px 3px 6px;border:2px solid #1A1614;border-radius:22px;background:#fff;color:#1A1614;font:700 15px/1.1 Lexend,sans-serif;text-align:left;cursor:pointer}
+#guide .g3mti{flex:none}
+#guide .g3mtr:is([data-n="3"],[data-n="6"])>button,#guide .g3mtr[data-n="5"]>button:nth-child(-n+3){gap:4px;padding:3px 6px 3px 4px;font-size:14px}
+#guide .g3mtb:hover{background:#F6EEDC}
+#guide .g3mtb:focus-visible{outline:3px solid #F2B705;outline-offset:1px}
+#guide .g3mtn{flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#F6C96A;color:#1A1614;font-weight:800;font-size:14px}
+#guide .g3must:has(.g3mt) .g3l{margin-bottom:6px;padding:4px 11px 5px}
+#guide .g3must:has(.g3mt) .g3k{margin-bottom:1px}
+#guide .g3must:has(.g3mt) .g3l:last-child{margin-bottom:0}
+html[data-look=dark] #guide .g3mt{background:var(--lk-box);border-color:var(--lk-edge)}
+html[data-look=dark] #guide .g3mth2{color:var(--lk-text)}html[data-look=dark] #guide .g3mth2 i{color:#F6C96A}
+html[data-look=dark] #guide .g3mtb{background:transparent;color:var(--lk-text);border-color:var(--lk-edge)}
+html[data-look=dark] #guide .g3mtb:hover{background:#433A34}
+#guide :is(.g3m2,.g3mt)[hidden]{display:none}
+#guide .g3m2{display:flex;gap:8px;margin:0 0 9px}
+#guide .g3m2 button{flex:1;min-width:0;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:3px 10px;border:2px solid #1A1614;border-radius:10px;font:800 16px/1.1 Lexend,sans-serif;cursor:pointer}
+#guide .g3m2 svg{flex:none;width:20px;height:20px}
+#guide .g3m2 button:focus-visible{outline:3px solid #F2B705;outline-offset:2px}
+#guide .g3show{background:#F6C96A;color:#1A1614;box-shadow:0 3px 0 #1A1614}
+#guide .g3show:hover{background:#FFDB8F}
+#guide .g3show[aria-pressed=true]{background:#1A1614;color:#F6C96A;box-shadow:none}
+#guide .g3m2 .g3echob{border-color:#1F5FA8;border-radius:14px 14px 14px 3px;background:#E3EEFB;color:#174A85}
+#guide .g3echob:hover{background:#CFE1F7}
+#guide .g3echob[aria-pressed=true]{background:#1F5FA8;color:#fff}
+html[data-look=dark] #guide .g3show{border-color:#F6C96A;box-shadow:none}
+html[data-look=dark] #guide .g3m2 .g3echob{background:transparent;color:#8FB8F0;border-color:#8FB8F0}
+html[data-look=dark] #guide .g3echob[aria-pressed=true]{background:#8FB8F0;color:#1A1614}

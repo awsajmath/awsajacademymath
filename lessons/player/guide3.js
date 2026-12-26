@@ -764,7 +764,7 @@
     supBadge(n);
   }
   /* ---------- A+: Must say | Full guide (Tim, 25 Dec; mockup /mnt/project-files/site-audit-25dec/mockups/09-guide-must-say.png)
-     Must say (the first view for every teacher): Say, Ask, Look for and one common mistake, about 60 words at most, so it
+     Must say (the first view for every teacher): Show me, Class echo, Best tools, Say, Ask, Look for and one common mistake, about 60 words at most, so it
      fits with no scrolling. Full guide: everything as before (nothing is taken out). The choice is remembered on this
      device: localStorage awsajPlayer:guideView = "full"; missing = Must say. Slides + PDF (Both) keeps its own small Guide. */
   const VIEW_K = 'awsajPlayer:guideView', MUST_MAX = 60;
@@ -810,6 +810,55 @@
       (M.no ? box('no', 'Common mistake', `<p><span class="g3i" aria-label="mistake">✗</span>${frHtml(M.no)}</p>` + (M.fix ? `<p class="g3mfix"><b>Say:</b> “${frHtml(sayDec(M.fix))}”</p>` : '')) : '');
     return d;
   }
+  /* The top of Must say (Tim, 26 Dec; mockups /mnt/project-files/must-say-tools/ and show-me/, choices A and B): two big buttons,
+     Show me (gold) and Class echo (blue: it is not a tool), then Best tools as small buttons. Each one is a copy: a tap is a
+     tap on the real button (the problem's Show me behind its +, probmenu.js; the full guide's Best tools row, player.js and
+     stems.js). The real ones come and change later, so the copies follow them. Tools not built yet wait in Full guide. */
+  let mustMO = null, mustIO = null, paneMO = null, mustFill = null;
+  const PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>';
+  // the Show me of the problem on screen (none when a slide has several problems and none is picked)
+  function showMe() {
+    const A = stepsApi(); let q = null; try { q = A && A.current && A.current(); } catch (e) { }
+    return q ? document.querySelector(`.pm[data-q="${window.CSS.escape(q)}"] [data-pm="steps"]`) : null;
+  }
+  const stepsOpen = () => { try { return !!stepsApi().state().open; } catch (e) { return false; } };
+  // while this Show me is in sight, the slide's own copy is hidden (probmenu.css); Guide closed: it is behind the + again
+  const showSeen = v => { if (document.documentElement.classList.contains('g3-showme') !== v) document.documentElement.classList.toggle('g3-showme', v); };
+  function mustTop(must, top) {
+    if (mustMO) mustMO.disconnect(); if (mustIO) mustIO.disconnect(); mustMO = null;
+    const two = document.createElement('div'), box = document.createElement('div'), row = document.createElement('div');
+    two.className = 'g3m2'; box.className = 'g3mt'; row.className = 'g3mtr'; box.setAttribute('role', 'group'); box.setAttribute('aria-label', 'Best tools');
+    box.innerHTML = '<div class="g3mth2"><i aria-hidden="true">★</i>Best tools</div>'; box.appendChild(row);
+    must.prepend(two, box);
+    // in sight: on the screen (not folded away) and on the Guide tab (the other tabs hide its pane, class "on")
+    let near = false; const see = () => { const b = two.querySelector('.g3show'); showSeen(!!b && near && getComputedStyle(b).visibility === 'visible'); };
+    mustIO = new IntersectionObserver(E => { near = E[E.length - 1].isIntersecting; see(); });
+    const pane = must.closest('.appane');
+    const put = (el, html, src) => {
+      if (el._was === html) return; el._was = html;
+      const at = [...el.children].indexOf(document.activeElement); el.innerHTML = html;
+      [...el.children].forEach((c, i) => { c.onclick = e => { e.stopPropagation(); src()[i].click(); }; });
+      if (at >= 0 && el.children[at]) el.children[at].focus({ preventScroll: true });
+    };
+    mustFill = () => {
+      if (!must.isConnected) return;
+      const all = top ? [...top.querySelectorAll('.gbb:not(.planned)')] : [], echo = all.find(b => b.classList.contains('gbecho')), tools = all.filter(b => b !== echo), sm = showMe(), open = !!sm && stepsOpen();
+      const big = [sm && { click: () => { const A = stepsApi(); if (stepsOpen()) A.close(); else { const b = showMe(); if (b) b.click(); } } }, echo].filter(Boolean);
+      put(two, (sm ? `<button type="button" class="g3show" aria-pressed="${open}" title="${esc(open ? 'Close Show me' : sm.title)}">${PLAY}<span>Show me</span></button>` : '') +
+        (echo ? `<button type="button" class="g3echob" aria-pressed="${echo.getAttribute('aria-pressed') === 'true'}" title="${esc(echo.title)}">${(echo.querySelector('svg') || {}).outerHTML || ''}<span>Class echo</span></button>` : ''), () => big);
+      put(row, tools.map((b, i) => { const n = (b.querySelector('.gbt') || b).cloneNode(true); n.querySelectorAll('.gbsub').forEach(x => x.remove());
+        const t = txt(n).trim(), ic = (/^[^\p{L}\p{N}]+/u.exec(t) || [''])[0];        // its little picture, then its name
+        return `<button type="button" class="g3mtb" title="${esc(b.title || 'Open it with this problem')}"><span class="g3mtn">${i + 1}</span>${ic ? `<span class="g3mti" aria-hidden="true">${esc(ic)}</span>` : ''}<span>${esc(t.slice(ic.length).trim())}</span></button>`; }).join(''), () => tools);
+      row.dataset.n = tools.length;          // equal buttons that fill their rows (guide3.css; Tim, 26 Dec: "2x2, not one by itself")
+      two.hidden = !big.length; box.hidden = !tools.length;
+      mustIO.disconnect(); const sb = two.querySelector('.g3show'); if (sb) mustIO.observe(sb); else showSeen(false);
+    };
+    mustFill();
+    if (paneMO) paneMO.disconnect(); if (pane) { paneMO = new MutationObserver(() => requestAnimationFrame(see)); paneMO.observe(pane, { attributes: true, attributeFilter: ['class', 'style'] }); }
+    if (top) { mustMO = new MutationObserver(mustFill); mustMO.observe(top, { childList: true, subtree: true, attributes: true, attributeFilter: ['class', 'aria-pressed'] }); }
+    [300, 1200, 3000].forEach(t => { const f = mustFill; setTimeout(() => { if (f === mustFill) f(); }, t); });      // a sheet's Show me is made after its page
+  }
+  ['probsteps:ready', 'probsteps:step', 'probsteps:close'].forEach(n => window.addEventListener(n, () => setTimeout(() => { if (mustFill) mustFill(); }, 0)));
   document.addEventListener('click', e => { if (e.target.closest && e.target.closest('#lyFullG')) LS.set(VIEW_K, 'full'); }, true);   // "Open the full Guide" (Slides + PDF): on Full guide
   function viewBar(fb) {
     const d = document.createElement('div'), m = isMust(); d.className = 'g3own g3view';
@@ -921,7 +970,7 @@
     if (AP) {        // the short view beside the full one: the class on #guide shows one or the other
       gHead.before(viewBar(gHead.querySelector('.g3fb'))); gHead.before(mustCard(L, h, lab)); guide.classList.toggle('g3mustv', isMust());
     }
-    if (AP) { teachFill(card, C, best, top, bestUp, matH, L); supFill(SUP, C, best, label); finish(gb, card, top, guide, SUP, fk); return; }
+    if (AP) { teachFill(card, C, best, top, bestUp, matH, L); mustTop(document.querySelector('#guide .g3must'), top); supFill(SUP, C, best, label); finish(gb, card, top, guide, SUP, fk); return; }
     // the Guide part: Your groups, then each section switched on
     const up = document.createElement('div'); up.className = 'g3own g3up';
     const has = {};
