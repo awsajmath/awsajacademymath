@@ -8,7 +8,7 @@ let pass = 0, fail = 0;
 const ok = (c, m) => { if (c) pass++; else { fail++; console.log('  FAIL ' + m); } };
 const G = o => Object.assign({ since: '2026-12-20', pace: 'Standard' }, o);
 const MT = { v: 1, name: 'Ms Noor', grades: ['G2', 'G3'], groups: [G({ id: 'gT', name: 'Tigers', path: 'grade', grade: 'G3' }), G({ id: 'gE', name: 'Eagles', path: 'grade', grade: 'G2' }),
-  G({ id: 'gF', name: 'Falcons', path: 'iv', strand: 'multiplication-division-operations', start: 'G2', follow: 'G3' })] };
+  G({ id: 'gF', name: 'Falcons', path: 'iv', strand: 'multiplication-division-operations', start: 'G2', follow: 'G3', given: { 'strand:multiplication-division-operations:d:1': 'g' } })] };   // Form A is given, so the next step is a lesson (audit #42)
 async function open(b, w, h, ls, day) {
   const ctx = await b.newContext({ viewport: { width: w, height: h } });
   await ctx.addInitScript(([ls, day]) => { window.AWSAJ_TODAY = day; if (!sessionStorage.getItem('ri')) { localStorage.clear(); for (const k in ls) localStorage.setItem(k, JSON.stringify(ls[k])); sessionStorage.setItem('ri', '1'); } }, [ls, day || '2027-01-05']);
@@ -37,7 +37,7 @@ async function open(b, w, h, ls, day) {
   ok(await p.evaluate(() => { const e = document.querySelector('#maBanner .aw-rule span'); return /Required: the strand assessment/.test(e.innerText) && getComputedStyle(e).color === 'rgb(246, 238, 220)' && getComputedStyle(document.querySelector('#maBanner')).backgroundColor === 'rgba(0, 0, 0, 0)'; }), 'the rule reads light on the black heading');
   // audit #11: Tue 5 Jan is Falcons' strand retest: its name once, Required, the paper on the button, then the next lesson
   const AD = await p.evaluate(() => { const c = document.querySelector('[data-hm2-rc=gF]'); return { t: c.querySelector('.hm2-rl').innerText.replace(/\s+/g, ' '), pap: !!c.querySelector('a[data-hm2-paper][href$=".pdf"]'), les: !!c.querySelector('[data-hm2-lessonbtn]') }; });
-  ok(/^Strand retest \(Form B\) · Multiplication and Division Required · Tue 5 Jan \(today\) Next: .+ · \w{3} \d{1,2} Jan$/.test(AD.t) && (AD.t.match(/retest/g) || []).length === 1 && AD.pap && !AD.les, 'an assessment day: its name once, Required, Paper, next lesson: ' + JSON.stringify(AD));
+  ok(/^Give the strand retest \(Form B\): Multiplication and Division Required · Tue 5 Jan \(today\) Next: .+ · \w{3} \d{1,2} Jan$/.test(AD.t) && (AD.t.match(/retest/g) || []).length === 1 && AD.pap && !AD.les, 'an assessment day: its name once, Required, Paper, next lesson: ' + JSON.stringify(AD));
   await p.click('[data-hm2-lessonbtn=gT]'); await p.waitForSelector('.hm2-lpop');
   const title = await p.textContent('.hm2-lpop .pwl-ph b');
   ok(await p.evaluate(() => { const e = document.querySelector('.hm2-lpop'), r = e.getBoundingClientRect(); return ['[data-sheet-lesson]', '[data-open-lesson]', '[data-print-lesson]', '[data-more-res]', '[data-mt-do=t]', '[data-hm2-golesson]'].every(s => e.querySelector(s)) && r.left >= 0 && r.right <= innerWidth && r.bottom <= innerHeight; }), 'Lesson: the pop-up has the full row, Taught | Skip and the link, on the screen');

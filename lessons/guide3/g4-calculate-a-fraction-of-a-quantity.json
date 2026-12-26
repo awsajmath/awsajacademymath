@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Choose a number we can divide by 4.",
-   "ask": "Can you share your number into 4 equal parts?",
-   "look_for": {
-    "right": "3/4 of 8 = 6 · 3/4 of 16 = 12 · 3/4 of 24 = 18. 4, 8, 12, 16, 20 or 24 all work.",
-    "mistake": "Picks a number that does not divide by 4."
-   }
-  },
-  {
-   "n": 26,
    "say": "Divide by 5, then multiply by 3.",
    "ask": "Is 3/5 of 15 equal to 5?",
    "look_for": {
     "right": "False. 15 ÷ 5 = 3, 3 × 3 = 9. 3/5 is more than half, so it must be more than 7.",
     "mistake": "Circles True: divides 15 by 3."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Choose a number we can divide by 4.",
+   "ask": "Can you share your number into 4 equal parts?",
+   "look_for": {
+    "right": "3/4 of 8 = 6 · 3/4 of 16 = 12 · 3/4 of 24 = 18. 4, 8, 12, 16, 20 or 24 all work.",
+    "mistake": "Picks a number that does not divide by 4."
    }
   }
  ]

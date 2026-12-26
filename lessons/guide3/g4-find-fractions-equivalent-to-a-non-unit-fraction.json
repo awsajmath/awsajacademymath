@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Multiply by 2, then 3, then 4, then 5.",
-   "ask": "What is 2 fifths with a denominator of 10?",
-   "look_for": {
-    "right": "2/5 = 4/10 = 6/15 = 8/20 = 10/25. With × 6, the denominator is 30. That is too big.",
-    "mistake": "Adds 5 to the denominator but not 2 to the numerator."
-   }
-  },
-  {
-   "n": 26,
    "say": "We must multiply or divide, not add.",
    "ask": "Is Tamim right?",
    "look_for": {
     "right": "No. You must multiply or divide, not add. 8/12 = 2/3 but 10/14 = 5/7.",
     "mistake": "Agrees with Tamim: adds 2 to the top and the bottom."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Multiply by 2, then 3, then 4, then 5.",
+   "ask": "What is 2 fifths with a denominator of 10?",
+   "look_for": {
+    "right": "2/5 = 4/10 = 6/15 = 8/20 = 10/25. With × 6, the denominator is 30. That is too big.",
+    "mistake": "Adds 5 to the denominator but not 2 to the numerator."
    }
   }
  ]

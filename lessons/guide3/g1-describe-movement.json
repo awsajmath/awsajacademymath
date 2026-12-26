@@ -228,20 +228,20 @@
   },
   {
    "n": 26,
-   "say": "Start at the counter each time.",
-   "ask": "Did you try all 4 directions?",
-   "look_for": {
-    "right": "4 dots: 1 left, 1 right, 1 up, 1 down.",
-    "mistake": "Starts the next move from a dot, not from the counter."
-   }
-  },
-  {
-   "n": 27,
    "say": "Forward is the way the counter faces.",
    "ask": "Which way does this counter face?",
    "look_for": {
     "right": "b) down",
     "mistake": "Picks up because forward feels like up."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Start at the counter each time.",
+   "ask": "Did you try all 4 directions?",
+   "look_for": {
+    "right": "4 dots: 1 left, 1 right, 1 up, 1 down.",
+    "mistake": "Starts the next move from a dot, not from the counter."
    }
   }
  ]
