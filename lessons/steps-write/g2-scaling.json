@@ -415,6 +415,7 @@
   }
  },
  "wedo-3": {
+  "mid": {"2": ["12"], "3": ["2"]},
   "goal": "We decide: is twice as many as 6 the same as 8?",
   "steps": [
    "Twice means 2 groups.",
@@ -515,6 +516,7 @@
   }
  },
  "youdo-8": {
+  "mid": {"2": ["14"], "3": ["2"]},
   "goal": "We decide: is twice as many as 7 the same as 9?",
   "steps": [
    "Twice means 2 groups.",
