@@ -112,14 +112,15 @@
   // where the pair goes. The whole page shows: beside the page. A problem is magnified, or its Arabic is open: a bar at the bottom,
   // and the page is fitted above the bar (aplus.js asks AwsajAplus.dock how much room to keep), so the problem is never covered
   const AP = () => window.AwsajAplus || {}, bar = whole => pdf && (pdf.classList.contains('open') || !whole);
+  const echo = () => { const e = document.getElementById('stemBanner'); return e && e.offsetHeight ? e.offsetHeight + 8 : 0; };      // the open Class echo sits above the buttons
   function put() {
     if (!pdf) return; const a = area(), d = bar(AP().sheetWhole ? AP().sheetWhole() : true), open = pdf.classList.contains('open');
     pdf.classList.toggle('wp-dock', !!d); pdf.style.width = open ? a.r - a.l - 24 + 'px' : '';
     pdf.style.left = (d ? open ? a.l + 12 : (a.l + a.r - pdf.offsetWidth) / 2 : a.r - pdf.offsetWidth - 12) + 'px';
     pdf.style.top = (d ? a.b - pdf.offsetHeight - 8 : (a.t + a.b - pdf.offsetHeight) / 2) + 'px';
-    const k = pdf._t + d + pdf.offsetHeight; if (k !== put.k) { put.k = k; if (AP().sheetFit) AP().sheetFit(); }
+    const k = pdf._t + d + pdf.offsetHeight + '|' + echo(); if (k !== put.k) { put.k = k; if (AP().sheetFit) AP().sheetFit(); if (window.AwsajStems && window.AwsajStems.banner) window.AwsajStems.banner(); }
   }
-  function dock(whole) { if (!bar(whole)) return 0; const was = pdf.classList.contains('wp-dock'); pdf.classList.add('wp-dock'); const h = pdf.offsetHeight + 8; pdf.classList.toggle('wp-dock', was); return h; }
+  function dock(whole) { if (!bar(whole)) return 0; const was = pdf.classList.contains('wp-dock'); pdf.classList.add('wp-dock'); const h = pdf.offsetHeight + 8 + echo(); pdf.classList.toggle('wp-dock', was); return h; }
   function showBar(t) { pdf.append(words(t), closer()); pdf.classList.add('open'); put(); }
 
   /* ---- the buttons ---- */

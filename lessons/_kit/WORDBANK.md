@@ -149,7 +149,7 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 | Term | Grade | Kid definition | Sentence frame | Arabic | Say it | Students also meet | Do not use |
 |---|---|---|---|---|---|---|---|
 | **added** | PK | Put in, so there are more. | ___ were added. | <span dir="rtl" lang="ar">أُضيف</span> | udifa (check) |  |  |
-| **not a double** | PK | The two sides are different. | It is not a double. | <span dir="rtl" lang="ar">ليس ضعفًا</span> | laysa di'fan (check) |  |  |
+| **not a double** | PK | The two sides are different. | It is not a double. | <span dir="rtl" lang="ar">ليس ضعفا</span> | laysa di'f (check) |  |  |
 | **taken away** | PK | Moved out: gone. | ___ were taken away. | <span dir="rtl" lang="ar">أُخذ</span> | ukhidha (check) |  |  |
 | **total** | PK | The answer when we add. | The total is ___. | <span dir="rtl" lang="ar">المجموع</span> | al-majmu' | altogether, all together, sum, in total, in all |  |
 | **add** | K | Put together to find the total. | ___ + ___ = ___. / I add ___ and ___. | <span dir="rtl" lang="ar">جمع</span> | jam' | put together, plus, +, join |  |
@@ -160,7 +160,7 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 | **subtract** | K | Take a part away. | ___ − ___ = ___. / I subtract ___ from ___. | <span dir="rtl" lang="ar">طرح</span> | tarh | minus, −, take away | less |
 | **whole** | K | All of it, every part together. | The whole is ___. | <span dir="rtl" lang="ar">الكل</span> | al-kull |  |  |
 | **cross a ten** | G1 | Go past a multiple of 10. | I make 10, then add ___. | <span dir="rtl" lang="ar">تجاوز العشرة</span> | tajawuz al-'ashara (check) | across a 10, across a ten, bridge 10 |  |
-| **not enough** | G1 | Too few to take away. | There are not enough ___. | <span dir="rtl" lang="ar">غير كافٍ</span> | ghayr kafin (check) | not enough tens |  |
+| **not enough** | G1 | Too few to take away. | There are not enough ___. | <span dir="rtl" lang="ar">غير كافي</span> | ghayr kafi (check) | not enough tens |  |
 | **bar model** | G2 | Bars that show the whole and its parts. | The whole bar is ___. One part is ___. | <span dir="rtl" lang="ar">نموذج الأشرطة</span> | namudhaj al-ashrita (check) |  |  |
 | **column** | G2 | A line of places going down. | ___ is in the ___ column. | <span dir="rtl" lang="ar">عمود</span> | 'amud |  |  |
 | **column method** | G2 | Line up the places; start with the ones. | Ones first: ___ + ___ = ___. | <span dir="rtl" lang="ar">الطريقة العمودية</span> | at-tariqa al-'amudiyya (check) | line up, ones first, check each column | stack it |
@@ -189,7 +189,7 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 | **multiple** | G2 | A number in a times table, like 3, 6, 9. | ___ is a multiple of ___ because ___ × ___ = ___. | <span dir="rtl" lang="ar">مضاعف</span> | muda'af | multiple of 2, multiple of 3 |  |
 | **multiplication chart** | G2 | All the times tables in a grid. Read down. | Column ___, down to row ___: ___. | <span dir="rtl" lang="ar">لوحة الضرب</span> | lawhat ad-darb (check) | multiplication table, times table square | times grid |
 | **multiply** | G2 | Find the total of equal groups. | ___ × ___ = ___. / ___ groups of ___ is ___. | <span dir="rtl" lang="ar">ضرب</span> | darb | times, ×, multiply by 3 | times-ing |
-| **not equal** | G2 | The groups are not the same. | The groups are not equal. | <span dir="rtl" lang="ar">غير متساوٍ</span> | ghayr mutasawin (check) |  |  |
+| **not equal** | G2 | The groups are not the same. | The groups are not equal. | <span dir="rtl" lang="ar">غير متساوي</span> | ghayr mutasawi (check) |  |  |
 | **repeated addition** | G2 | Add the same number again and again. | ___ + ___ + ___ = ___ × ___. | <span dir="rtl" lang="ar">الجمع المتكرر</span> | al-jam' al-mutakarrir |  |  |
 | **row** | G2 | A line going across. | There are ___ in each row. | <span dir="rtl" lang="ar">صف</span> | saff |  |  |
 | **times table** | G2 | The multiples of a number in order. | ___ is in the ___ times table. | <span dir="rtl" lang="ar">جدول الضرب</span> | jadwal ad-darb | times-table |  |
@@ -276,7 +276,7 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 | **float** | PK | Stay on top of the water. | The ___ floats. | <span dir="rtl" lang="ar">يطفو</span> | yatfu (check) |  |  |
 | **full** | PK | No more can go in. | The ___ is full. | <span dir="rtl" lang="ar">ممتلئ</span> | mumtali' (check) |  |  |
 | **holds more** | PK | More can go inside. | ___ holds more than ___. | <span dir="rtl" lang="ar">يتسع أكثر</span> | yatasi' akthar (check) |  |  |
-| **level** | PK | Flat and straight, not tipped. | The sides are level. | <span dir="rtl" lang="ar">مستوٍ</span> | mustawin (check) |  |  |
+| **level** | PK | Flat and straight, not tipped. | The sides are level. | <span dir="rtl" lang="ar">مستوي</span> | mustawi (check) |  |  |
 | **light** | PK | Easy to lift. | The ___ is light. | <span dir="rtl" lang="ar">خفيف</span> | khafif (check) |  |  |
 | **long** | PK | A lot from end to end. | The ___ is long. | <span dir="rtl" lang="ar">طويل</span> | tawil (check) | tall |  |
 | **longer** | PK | Has more length. | ___ is longer than ___. | <span dir="rtl" lang="ar">أطول</span> | atwal (check) | taller |  |
@@ -330,12 +330,12 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 | Term | Grade | Kid definition | Sentence frame | Arabic | Say it | Students also meet | Do not use |
 |---|---|---|---|---|---|---|---|
 | **day** | PK | It is light; the sun is up. | In the day I ___. | <span dir="rtl" lang="ar">النهار</span> | an-nahar (check) |  |  |
-| **finally** | PK | The last part. | Finally, ___. | <span dir="rtl" lang="ar">أخيرًا</span> | akhiran (check) |  |  |
-| **first (sequence)** | PK | What happens at the start. | First, ___. | <span dir="rtl" lang="ar">أولًا</span> | awwalan (check) |  |  |
+| **finally** | PK | The last part. | Finally, ___. | <span dir="rtl" lang="ar">في النهاية</span> | fi an-nihaya (check) |  |  |
+| **first (sequence)** | PK | What happens at the start. | First, ___. | <span dir="rtl" lang="ar">في البداية</span> | fi al-bidaya (check) |  |  |
 | **night** | PK | It is dark; the moon is up. | At night I ___. | <span dir="rtl" lang="ar">الليل</span> | al-layl (check) |  |  |
 | **then** | PK | What happens after that. | First ___, then ___. | <span dir="rtl" lang="ar">ثم</span> | thumma |  |  |
 | **timer** | PK | It shows how long. | The timer shows ___. | <span dir="rtl" lang="ar">مؤقت</span> | mu'aqqit (check) |  |  |
-| **tomorrow** | PK | The day after today. | Tomorrow I will ___. | <span dir="rtl" lang="ar">غدًا</span> | ghadan (check) |  |  |
+| **tomorrow** | PK | The day after today. | Tomorrow I will ___. | <span dir="rtl" lang="ar">الغد</span> | al-ghad (check) |  |  |
 | **yesterday** | PK | The day before today. | Yesterday I ___. | <span dir="rtl" lang="ar">أمس</span> | ams (check) |  |  |
 | **calendar** | K | It shows the days of a month. | The calendar shows ___. | <span dir="rtl" lang="ar">تقويم</span> | taqwim (check) |  |  |
 | **month** | K | 1 of the 12 parts of a year. | The month is ___. | <span dir="rtl" lang="ar">شهر</span> | shahr (check) | months |  |
@@ -348,14 +348,14 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 | **hour hand** | G1 | The short hand on a clock. | The hour hand points to ___. | <span dir="rtl" lang="ar">عقرب الساعات</span> | 'aqrab as-sa'at |  | little hand |
 | **minute** | G1 | 60 seconds. | It takes ___ minutes. | <span dir="rtl" lang="ar">دقيقة</span> | daqiqa |  |  |
 | **minute hand** | G1 | The long hand on a clock. | The minute hand points to ___. | <span dir="rtl" lang="ar">عقرب الدقائق</span> | 'aqrab ad-daqa'iq |  | big hand |
-| **o'clock** | G1 | The minute hand points to 12. | It is ___ o'clock. | <span dir="rtl" lang="ar">تمامًا</span> | tamaman (check) |  |  |
-| **a.m.** | G2 | Before 12 noon. | ___ a.m. is in the morning. | <span dir="rtl" lang="ar">صباحًا</span> | sabahan |  | morning time |
+| **o'clock** | G1 | The minute hand points to 12. | It is ___ o'clock. | <span dir="rtl" lang="ar">تماما</span> | tamam (check) |  |  |
+| **a.m.** | G2 | Before 12 noon. | ___ a.m. is in the morning. | <span dir="rtl" lang="ar">في الصباح</span> | fi as-sabah |  | morning time |
 | **duration** | G2 | How long it takes. | The duration is ___. | <span dir="rtl" lang="ar">مدة</span> | mudda (check) |  |  |
 | **end time** | G2 | When it finishes. | The end time is ___. | <span dir="rtl" lang="ar">وقت النهاية</span> | waqt an-nihaya (check) |  |  |
 | **leap year** | G2 | A year with 366 days: February has 29 days. | A leap year has ___ days. | <span dir="rtl" lang="ar">سنة كبيسة</span> | sana kabisa (check) |  |  |
-| **p.m.** | G2 | After 12 noon. | ___ p.m. is after noon. | <span dir="rtl" lang="ar">مساءً</span> | masa'an |  |  |
+| **p.m.** | G2 | After 12 noon. | ___ p.m. is after noon. | <span dir="rtl" lang="ar">في المساء</span> | fi al-masa' |  |  |
 | **quarter past** | G2 | 15 minutes after the hour. | It is quarter past ___. | <span dir="rtl" lang="ar">والربع</span> | war-rub' |  |  |
-| **quarter to** | G2 | 15 minutes before the hour. | It is quarter to ___. | <span dir="rtl" lang="ar">إلا ربعًا</span> | illa rub'an |  |  |
+| **quarter to** | G2 | 15 minutes before the hour. | It is quarter to ___. | <span dir="rtl" lang="ar">إلا ربعا</span> | illa rub' |  |  |
 | **start time** | G2 | When it begins. | The start time is ___. | <span dir="rtl" lang="ar">وقت البداية</span> | waqt al-bidaya (check) |  |  |
 | **24-hour clock** | G3 | Counts the hours of the day from 00 to 23. | On the 24-hour clock it is ___. | <span dir="rtl" lang="ar">نظام 24 ساعة</span> | nizam 24 sa'a (check) |  |  |
 | **elapsed time** | G3 | How long from the start to the end. | From ___ to ___ is ___ minutes. | <span dir="rtl" lang="ar">الزمن المنقضي</span> | az-zaman al-munqadi (check) | how long | time taken |
@@ -382,7 +382,7 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 
 | Term | Grade | Kid definition | Sentence frame | Arabic | Say it | Students also meet | Do not use |
 |---|---|---|---|---|---|---|---|
-| **almost** | PK | Nearly, but not quite. | It is almost a ___. | <span dir="rtl" lang="ar">تقريبًا</span> | taqriban (check) |  |  |
+| **almost** | PK | Nearly, but not quite. | It is almost a ___. | <span dir="rtl" lang="ar">قريب من</span> | qarib min (check) |  |  |
 | **circle** | PK | A round 2D shape with no corners. | It is a circle. | <span dir="rtl" lang="ar">دائرة</span> | da'ira |  |  |
 | **copy** | PK | Make it the same. | I copy the ___. | <span dir="rtl" lang="ar">نسخ</span> | naskh (check) |  |  |
 | **corner** | PK | Where 2 sides meet (PK to G1). | It has ___ corners. | <span dir="rtl" lang="ar">ركن</span> | rukn (check) |  |  |
@@ -413,7 +413,7 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 | **3D shape** | G1 | A solid shape. | A ___ is a 3D shape with ___ faces. | <span dir="rtl" lang="ar">شكل ثلاثي الأبعاد</span> | shakl thulathi al-ab'ad | 3d shape, solid shape, solid, 3-D shape |  |
 | **compose** | G1 | Join shapes to make a new shape. | I compose ___ and ___ to make ___. | <span dir="rtl" lang="ar">تركيب</span> | tarkib (check) |  |  |
 | **composite shape** | G1 | A shape made of smaller shapes. | The ___ is made of ___ and ___. | <span dir="rtl" lang="ar">شكل مركب</span> | shakl murakkab (check) | larger shape |  |
-| **curved surface** | G1 | A round surface, not flat. | A ___ has a curved surface. | <span dir="rtl" lang="ar">سطح منحن</span> | sath munhani | curved |  |
+| **curved surface** | G1 | A round surface, not flat. | A ___ has a curved surface. | <span dir="rtl" lang="ar">سطح منحني</span> | sath munhani | curved |  |
 | **edge** | G1 | Where 2 faces meet. | It has ___ edges. | <span dir="rtl" lang="ar">حرف</span> | harf |  |  |
 | **face** | G1 | A flat surface of a 3D shape. | It has ___ faces. | <span dir="rtl" lang="ar">وجه</span> | wajh |  |  |
 | **flat** | G1 | Not curved. | The face is flat. | <span dir="rtl" lang="ar">مسطح</span> | musattah |  |  |
@@ -573,7 +573,7 @@ In code: `from wordbank import ar, translit, entry, frames, standard, unknown_te
 | **efficient** | G2 | Quick and correct, with few steps. | The efficient way is ___ because ___. | <span dir="rtl" lang="ar">فعال</span> | fa''al (check) |  |  |
 | **step** | G2 | One part of the working. | Step 1: ___. Step 2: ___. | <span dir="rtl" lang="ar">خطوة</span> | khutwa |  |  |
 | **two-step** | G2 | Needs two calculations, one after the other. | First ___. Then ___. | <span dir="rtl" lang="ar">من خطوتين</span> | min khutwatayn (check) | two steps, multi-step, one step at a time |  |
-| **always / sometimes / never** | G5 | True every time / some times / no times. | It is ___ true. | <span dir="rtl" lang="ar">دائمًا / أحيانًا / أبدًا</span> | da'iman / ahyanan / abadan (check) |  |  |
+| **always / sometimes / never** | G5 | True every time / some times / no times. | It is ___ true. | <span dir="rtl" lang="ar">كل مرة / بعض المرات / ولا مرة</span> | kull marra / ba'd al-marrat / wala marra (check) |  |  |
 | **example** | G5 | One case that shows an idea. | An example is ___. | <span dir="rtl" lang="ar">مثال</span> | mithal (check) |  |  |
 | **reason** | G5 | Explain why with math. | My reason is ___. | <span dir="rtl" lang="ar">يبرر</span> | yubarrir (check) |  |  |
 | **reason (why)** | G5 | Why it is true. | My reason is ___. | <span dir="rtl" lang="ar">سبب</span> | sabab (check) |  |  |
@@ -593,7 +593,7 @@ The Arabic depends on the meaning. A lesson picks it with the chip text ("left (
 | fifth | fraction * | <span dir="rtl" lang="ar">خُمس</span> | khums |
 | fifth | position | <span dir="rtl" lang="ar">الخامس</span> | al-khamis |
 | first | position * | <span dir="rtl" lang="ar">الأول</span> | al-awwal |
-| first | sequence | <span dir="rtl" lang="ar">أولًا</span> | awwalan |
+| first | sequence | <span dir="rtl" lang="ar">في البداية</span> | fi al-bidaya |
 | fourth | fraction * | <span dir="rtl" lang="ar">ربع</span> | rub' |
 | fourth | position | <span dir="rtl" lang="ar">الرابع</span> | ar-rabi' |
 | half | fraction * | <span dir="rtl" lang="ar">نصف</span> | nisf |
@@ -669,7 +669,7 @@ Forms students meet whose Arabic is not the main term's word. The English is sti
 | share equally | divide | <span dir="rtl" lang="ar">التوزيع بالتساوي</span> | at-tawzi' bit-tasawi (check) |
 | split equally | divide | <span dir="rtl" lang="ar">التوزيع بالتساوي</span> | at-tawzi' bit-tasawi (check) |
 | how many groups | divide | <span dir="rtl" lang="ar">كم مجموعة</span> | kam majmu'a (check) |
-| how many times as many | times as many | <span dir="rtl" lang="ar">كم مثلًا</span> | kam mithlan (check) |
+| how many times as many | times as many | <span dir="rtl" lang="ar">كم مرة</span> | kam marra (check) |
 | equal area | equal parts | <span dir="rtl" lang="ar">مساحات متساوية</span> | masahat mutasawiya (check) |
 | equal intervals | interval | <span dir="rtl" lang="ar">فترات متساوية</span> | fatarat mutasawiya (check) |
 | equal divisions | interval | <span dir="rtl" lang="ar">فترات متساوية</span> | fatarat mutasawiya (check) |
@@ -682,7 +682,7 @@ Forms students meet whose Arabic is not the main term's word. The English is sti
 | lighter | mass | <span dir="rtl" lang="ar">أخف</span> | akhaff |
 | price | cost | <span dir="rtl" lang="ar">السعر</span> | as-si'r |
 | solid | 3D shape | <span dir="rtl" lang="ar">مجسم</span> | mujassam (check) |
-| curved | curved surface | <span dir="rtl" lang="ar">منحنٍ</span> | munhanin (check) |
+| curved | curved surface | <span dir="rtl" lang="ar">منحني</span> | munhani (check) |
 | in | inside | <span dir="rtl" lang="ar">في</span> | fi |
 | left side | to the left | <span dir="rtl" lang="ar">الجهة اليسرى</span> | al-jiha al-yusra |
 | right side | to the right | <span dir="rtl" lang="ar">الجهة اليمنى</span> | al-jiha al-yumna |
@@ -696,9 +696,9 @@ Forms students meet whose Arabic is not the main term's word. The English is sti
 | braces | parentheses | <span dir="rtl" lang="ar">الحاصرتان</span> | al-hasiratan (check) |
 | priority | order of operations | <span dir="rtl" lang="ar">الأولوية</span> | al-awlawiyya (check) |
 | not enough tens | not enough | <span dir="rtl" lang="ar">عشرات غير كافية</span> | 'asharat ghayr kafiya (check) |
-| about | estimate | <span dir="rtl" lang="ar">تقريبًا</span> | taqriban |
+| about | estimate | <span dir="rtl" lang="ar">حوالي</span> | hawali |
 | nearest | round | <span dir="rtl" lang="ar">الأقرب</span> | al-aqrab |
-| equal | equal to | <span dir="rtl" lang="ar">متساوٍ</span> | mutasawin |
+| equal | equal to | <span dir="rtl" lang="ar">متساوي</span> | mutasawi |
 | group of 10 | ten | <span dir="rtl" lang="ar">مجموعة من عشرة</span> | majmu'a min 'ashara (check) |
 | groups of 10 | ten | <span dir="rtl" lang="ar">مجموعات من عشرة</span> | majmu'at min 'ashara (check) |
 | without counting | subitize | <span dir="rtl" lang="ar">بدون عدّ</span> | bidun 'add (check) |
@@ -755,7 +755,7 @@ These are the words I am least sure are the usual Qatari classroom word. Please 
 | power of 10 | <span dir="rtl" lang="ar">قوة العشرة</span> | quwwat al-'ashara |
 | non-unit fraction | <span dir="rtl" lang="ar">كسر غير الوحدة</span> | kasr ghayr al-wahda |
 | liquid volume | <span dir="rtl" lang="ar">حجم السائل</span> | hajm as-sa'il |
-| o'clock | <span dir="rtl" lang="ar">تمامًا</span> | tamaman |
+| o'clock | <span dir="rtl" lang="ar">تماما</span> | tamam |
 | elapsed time | <span dir="rtl" lang="ar">الزمن المنقضي</span> | az-zaman al-munqadi |
 | change | <span dir="rtl" lang="ar">الباقي</span> | al-baqi |
 | change (alter) | <span dir="rtl" lang="ar">تغيير</span> | taghyir |
@@ -803,7 +803,7 @@ These are the words I am least sure are the usual Qatari classroom word. Please 
 | last number | <span dir="rtl" lang="ar">العدد الأخير</span> | al-'adad al-akhir |
 | start and end | <span dir="rtl" lang="ar">البداية والنهاية</span> | al-bidaya wan-nihaya |
 | jump | <span dir="rtl" lang="ar">قفزة</span> | qafza |
-| first (sequence) | <span dir="rtl" lang="ar">أولًا</span> | awwalan |
+| first (sequence) | <span dir="rtl" lang="ar">في البداية</span> | fi al-bidaya |
 | each | <span dir="rtl" lang="ar">كل واحد</span> | kull wahid |
 | ascending | <span dir="rtl" lang="ar">تصاعدي</span> | tasa'udi |
 | descending | <span dir="rtl" lang="ar">تنازلي</span> | tanazuli |
@@ -818,13 +818,13 @@ These are the words I am least sure are the usual Qatari classroom word. Please 
 | one tenth | <span dir="rtl" lang="ar">عُشر</span> | 'ushr |
 | added | <span dir="rtl" lang="ar">أُضيف</span> | udifa |
 | taken away | <span dir="rtl" lang="ar">أُخذ</span> | ukhidha |
-| not a double | <span dir="rtl" lang="ar">ليس ضعفًا</span> | laysa di'fan |
-| not enough | <span dir="rtl" lang="ar">غير كافٍ</span> | ghayr kafin |
+| not a double | <span dir="rtl" lang="ar">ليس ضعفا</span> | laysa di'f |
+| not enough | <span dir="rtl" lang="ar">غير كافي</span> | ghayr kafi |
 | share | <span dir="rtl" lang="ar">توزيع</span> | tawzi' |
 | fair | <span dir="rtl" lang="ar">عادل</span> | 'adil |
 | not fair | <span dir="rtl" lang="ar">غير عادل</span> | ghayr 'adil |
 | both | <span dir="rtl" lang="ar">كلاهما</span> | kilahuma |
-| not equal | <span dir="rtl" lang="ar">غير متساوٍ</span> | ghayr mutasawin |
+| not equal | <span dir="rtl" lang="ar">غير متساوي</span> | ghayr mutasawi |
 | identity | <span dir="rtl" lang="ar">خاصية العنصر المحايد</span> | khassiyyat al-'unsur al-muhayid |
 | distributive | <span dir="rtl" lang="ar">خاصية التوزيع</span> | khassiyyat at-tawzi' |
 | basic fact | <span dir="rtl" lang="ar">حقيقة أساسية</span> | haqiqa asasiyya |
@@ -847,7 +847,7 @@ These are the words I am least sure are the usual Qatari classroom word. Please 
 | light | <span dir="rtl" lang="ar">خفيف</span> | khafif |
 | balance scale | <span dir="rtl" lang="ar">الميزان</span> | al-mizan |
 | balanced | <span dir="rtl" lang="ar">متوازن</span> | mutawazin |
-| level | <span dir="rtl" lang="ar">مستوٍ</span> | mustawin |
+| level | <span dir="rtl" lang="ar">مستوي</span> | mustawi |
 | full | <span dir="rtl" lang="ar">ممتلئ</span> | mumtali' |
 | empty | <span dir="rtl" lang="ar">فارغ</span> | farigh |
 | holds more | <span dir="rtl" lang="ar">يتسع أكثر</span> | yatasi' akthar |
@@ -865,13 +865,13 @@ These are the words I am least sure are the usual Qatari classroom word. Please 
 | day (24 hours) | <span dir="rtl" lang="ar">اليوم</span> | al-yawm |
 | night | <span dir="rtl" lang="ar">الليل</span> | al-layl |
 | yesterday | <span dir="rtl" lang="ar">أمس</span> | ams |
-| tomorrow | <span dir="rtl" lang="ar">غدًا</span> | ghadan |
-| finally | <span dir="rtl" lang="ar">أخيرًا</span> | akhiran |
+| tomorrow | <span dir="rtl" lang="ar">الغد</span> | al-ghad |
+| finally | <span dir="rtl" lang="ar">في النهاية</span> | fi an-nihaya |
 | timer | <span dir="rtl" lang="ar">مؤقت</span> | mu'aqqit |
 | object | <span dir="rtl" lang="ar">جسم</span> | jism |
 | picture | <span dir="rtl" lang="ar">صورة</span> | sura |
 | flat face | <span dir="rtl" lang="ar">وجه مسطح</span> | wajh musattah |
-| almost | <span dir="rtl" lang="ar">تقريبًا</span> | taqriban |
+| almost | <span dir="rtl" lang="ar">حوالي</span> | hawali |
 | make | <span dir="rtl" lang="ar">تكوين</span> | takwin |
 | build | <span dir="rtl" lang="ar">بناء</span> | bina' |
 | copy | <span dir="rtl" lang="ar">نسخ</span> | naskh |
@@ -965,7 +965,7 @@ These are the words I am least sure are the usual Qatari classroom word. Please 
 | reason | <span dir="rtl" lang="ar">يبرر</span> | yubarrir |
 | reason (why) | <span dir="rtl" lang="ar">سبب</span> | sabab |
 | example | <span dir="rtl" lang="ar">مثال</span> | mithal |
-| always / sometimes / never | <span dir="rtl" lang="ar">دائمًا / أحيانًا / أبدًا</span> | da'iman / ahyanan / abadan |
+| always / sometimes / never | <span dir="rtl" lang="ar">كل مرة / بعض المرات / ولا مرة</span> | kull marra / ba'd al-marrat / wala marra |
 | equilateral | <span dir="rtl" lang="ar">متساوي الأضلاع</span> | mutasawi al-adla' |
 | isosceles | <span dir="rtl" lang="ar">متساوي الساقين</span> | mutasawi as-saqayn |
 | scalene | <span dir="rtl" lang="ar">مختلف الأضلاع</span> | mukhtalif al-adla' |
@@ -991,7 +991,7 @@ These are the words I am least sure are the usual Qatari classroom word. Please 
 | share equally | <span dir="rtl" lang="ar">التوزيع بالتساوي</span> | at-tawzi' bit-tasawi |
 | split equally | <span dir="rtl" lang="ar">التوزيع بالتساوي</span> | at-tawzi' bit-tasawi |
 | how many groups | <span dir="rtl" lang="ar">كم مجموعة</span> | kam majmu'a |
-| how many times as many | <span dir="rtl" lang="ar">كم مثلًا</span> | kam mithlan |
+| how many times as many | <span dir="rtl" lang="ar">كم مرة</span> | kam marra |
 | equal area | <span dir="rtl" lang="ar">مساحات متساوية</span> | masahat mutasawiya |
 | equal intervals | <span dir="rtl" lang="ar">فترات متساوية</span> | fatarat mutasawiya |
 | equal divisions | <span dir="rtl" lang="ar">فترات متساوية</span> | fatarat mutasawiya |
@@ -999,7 +999,7 @@ These are the words I am least sure are the usual Qatari classroom word. Please 
 | fraction part | <span dir="rtl" lang="ar">الجزء الكسري</span> | al-juz' al-kasri |
 | fraction family | <span dir="rtl" lang="ar">عائلة الكسور</span> | 'a'ilat al-kusur |
 | solid | <span dir="rtl" lang="ar">مجسم</span> | mujassam |
-| curved | <span dir="rtl" lang="ar">منحنٍ</span> | munhanin |
+| curved | <span dir="rtl" lang="ar">منحني</span> | munhani |
 | x-coordinate | <span dir="rtl" lang="ar">الإحداثي السيني</span> | al-ihdathi as-sini |
 | y-coordinate | <span dir="rtl" lang="ar">الإحداثي الصادي</span> | al-ihdathi as-sadi |
 | growing pattern | <span dir="rtl" lang="ar">نمط متزايد</span> | namat mutazayid |

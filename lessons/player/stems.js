@@ -158,10 +158,13 @@
     const f = document.querySelector('.sfocus'), fr = f && f.getBoundingClientRect();
     const top = !!fr && (fr.top + fr.bottom) / 2 > (a.top + a.bottom) / 2;     // the problem is low: the banner goes up
     banner.className = /<br>/.test(sh) ? 'sb-two' : '';
-    banner.style.cssText = `left:${Math.round(a.left + 16)}px;width:${Math.round(right - a.left - 32)}px;` + (top ? `top:${Math.round(a.top + 12)}px` : `bottom:${Math.round(innerHeight - a.bottom + 12)}px`);
+    // clear of the pens (Full screen is the last one) and above the English and Arabic buttons (wordproblem.js)
+    const left = Math.max(a.left, 76), wp = document.querySelector('.wp-pdf.wp-dock'), end = wp ? wp.getBoundingClientRect().top - 8 : a.bottom - 12;
+    banner.style.cssText = `left:${Math.round(left + 16)}px;width:${Math.round(right - left - 32)}px;` + (top ? `top:${Math.round(a.top + 12)}px` : `bottom:${Math.round(innerHeight - end)}px`);
     banner.innerHTML = `<b>Class echo</b><span class="st-own">${sh}</span>`;
     banner.hidden = false;
   }
+  S.banner = () => drawBanner(P && P.nav ? P.nav.mode() : 'slides');
   // change the class only when it differs: classList.remove always writes the attribute, and the slides' class observer
   // would then call draw again, for ever
   const setHas = (x, v) => { if (x && x.classList.contains('st-has') !== v) x.classList.toggle('st-has', v); };

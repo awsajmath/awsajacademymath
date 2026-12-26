@@ -5,7 +5,7 @@ card('2d-shape', '2D shape;2-D shape', 'A circle is a 2D shape.', 0, null, { m: 
 card('straight', 'straight', 'The red line is straight.', 0, null, { m: 'not curved, not bent', ar: 'مستقيم', tr: 'mustaqim', f: 'straight', pic: 'straight' });
 card('face', 'face', 'This face is a square.', 0, null, { m: 'a flat surface on a 3D shape', ar: 'وجه', tr: 'wajh', f: 'face,faces', pic: 'face' });
 card('flat', 'flat', 'The top is flat.', 0, null, { m: 'not curved', ar: 'مسطح', tr: 'musattah', f: 'flat', pic: 'flat' });
-card('curved-surface', 'curved surface', 'A curved surface can roll.', 0, null, { m: 'a round surface, not flat', ar: 'سطح منحن', tr: 'sath munhani', f: 'curved surface,curved surfaces', pic: 'curved' });
+card('curved-surface', 'curved surface', 'A curved surface can roll.', 0, null, { m: 'a round surface, not flat', ar: 'سطح منحني', tr: 'sath munhani', f: 'curved surface,curved surfaces', pic: 'curved' });
 card('edge', 'edge', 'The red line is an edge.', 0, null, { m: 'where 2 surfaces meet', ar: 'حرف', tr: 'harf', f: 'edge,edges', pic: 'edge' });
 card('3d-shape', '3D shape;3-D shape', 'A cube is a 3D shape.', 0, null, { m: 'a solid shape you can hold', ar: 'شكل ثلاثي الأبعاد', tr: "shakl thulathi al-ab'ad", f: '3D shape,3D shapes', pic: 'shape3d' });
 card('solid', 'solid', 'A cube is a solid.', 0, null, { m: 'it takes up space', ar: 'مجسم', tr: 'mujassam', f: 'solid,solids', pic: 'solid' });
@@ -29,7 +29,7 @@ card('taller', 'taller', 'The yellow flower is taller.', 0, null, { m: 'has more
 card('longest', 'longest', 'The yellow pencil is the longest.', 0, null, { m: 'the most length', ar: 'الأطول', tr: 'al-atwal', f: 'longest', pic: 'longest' });
 card('shortest', 'shortest', 'The yellow pencil is the shortest.', 0, null, { m: 'the least length', ar: 'الأقصر', tr: 'al-aqsar', f: 'shortest', pic: 'shortest' });
 card('tallest', 'tallest', 'The yellow flower is the tallest.', 0, null, { m: 'the most height', ar: 'الأطول', tr: 'al-atwal', f: 'tallest', pic: 'tallest' });
-card('o-clock', 'o’clock', 'It is 3 o’clock.', 0, null, { m: 'the minute hand points to 12', ar: 'تمامًا', tr: 'tamaman', f: "o[’']clock", pic: 'oclock' });
+card('o-clock', 'o’clock', 'It is 3 o’clock.', 0, null, { m: 'the minute hand points to 12', ar: 'تماما', tr: 'tamam', f: "o[’']clock", pic: 'oclock' });
 card('half-past', 'half past', 'It is half past 3.', 0, null, { m: 'the minute hand points to 6', ar: 'والنصف', tr: 'wan-nisf', f: 'half past', pic: 'halfpast' });
 card('hour-hand', 'hour hand', 'The hour hand points to 3.', 0, null, { m: 'the short hand: it tells the hour', ar: 'عقرب الساعات', tr: "'aqrab as-sa'at", f: 'hour hand', pic: 'hourhand' });
 card('hour', 'hour', 'The minute hand goes around in 1 hour.', 0, null, { m: '60 minutes', ar: 'ساعة', tr: "sa'a", f: 'hour(?! hand),hours', pic: 'hour' });

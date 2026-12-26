@@ -94,3 +94,15 @@ def conv(t):
     say=re.sub(r'(\S+) الـ (\S+)',lambda m:m[1]+' ال'+(m[2] if m[1] in MAS else re.sub('ة(?=[.؟]?$)','',m[2])),say)
     say=re.sub(r'([بل])ـ (?=[\u0621-\u064a])',r'\1',say)
     return re.sub(' +',' ',ar).strip(),re.sub(' +',' ',say).strip()
+
+
+def quiet(t):
+    """what the voice says: no endings at all (Tim, 26 Dec 2026: "keep the tanween off"), so ملصقًا is said ملصق, the way people talk. The voice adds no ending by itself when no mark is written"""
+    t=t.replace('شيئًا','شيء').replace('ثوانٍ','ثواني')
+    t=re.sub('\u064b\u0627|\u0627\u064b','',t)
+    return re.sub('[\u064b-\u0650\u0652\u0670]','',t)
+
+
+def clean(t):
+    """what shows: the same spelling, only without the little marks for the endings (ملصقا)"""
+    return re.sub('[\u064b-\u064d]','',t)
