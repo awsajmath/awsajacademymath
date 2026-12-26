@@ -5836,8 +5836,8 @@
       S.byQ[q] = it; S.list.push(it);
     });
     const finish = async () => {
-      // no steps in the lesson itself, but checked ones with pictures in steps-write: they are its source (resolve reads them first)
-      for (const it of S.list) if (!(it.m || it.guide || it.paper)) { const w = await writeOf(it.q); it.write = !!(w && (w.pic || L.paper) && (w.steps || []).length); }
+      // no steps in the lesson itself, but checked ones with pictures (or "show": true) in steps-write: they are its source (resolve reads them first)
+      for (const it of S.list) if (!(it.m || it.guide || it.paper)) { const w = await writeOf(it.q); it.write = !!(w && (w.pic || w.show || L.paper) && (w.steps || []).length); }
       S.list = S.list.filter(it => { if (it.m || it.guide || it.paper || it.write || ownSrc(it)) return true; delete S.byQ[it.q]; return false; });
       S.list.forEach(placeButton);
       window.AwsajSteps.ready = true;
