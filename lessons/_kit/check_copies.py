@@ -11,18 +11,19 @@ One lesson problem has these copies, and each is held against the slide the clas
   boxes          the answers that fill the slide's own boxes are the ones on its answer line
 
 Two things are looked for: a copy that says something else than the slide (copy_rules.py), and a slide whose problem changed
-since the last run while a copy stayed the same. copies.json keeps every problem as it was at the last run, for the second.
+since the last run while a copy stayed the same (or a copy that now is the one another problem had). copies.json keeps every problem as it was at the last run, for the second.
 
   python3 lessons/_kit/check_copies.py                 after you change a problem: lists what differs and keeps the problems that
                                                        match in copies.json. Commit it with your change
   python3 lessons/_kit/check_copies.py --check         the same without writing; ends with 1 when a copy differs
   python3 lessons/_kit/check_copies.py <lesson> ...    only these lessons (and the test questions that use them)
+  python3 lessons/_kit/check_copies.py --pdf           also: does each printed sheet.pdf and extra.pdf say what its page says (needs pdftotext)
   python3 lessons/_kit/check_copies.py --csv FILE      also writes the list as a table
   python3 lessons/_kit/check_copies.py --read LESSON PROBLEM COPY     a person read the two and they do match, for example
                                                        --read g3-tenths youdo-4 steps. Counts until one of the two changes.
                                                        Several at once: LESSON PROBLEM COPY LESSON PROBLEM COPY ...
 """
-import collections, csv, hashlib, html as H, json, os, re, sys
+import collections, csv, hashlib, html as H, json, os, re, subprocess, sys
 from multiprocessing import Pool
 
 B = os.path.dirname(os.path.abspath(__file__))
@@ -238,6 +239,39 @@ def stale(slug, at, seen, played):
     return out
 
 
+def moved(at, seen):
+    """copies that now sit on the wrong problem: k's slide stayed, and its copy is the one another problem had at the last run."""
+    out = []
+    for name, i, now in (('steps', STEPS, 'steps'), ('guide', GUIDE, 'guide'), ('sheet', PAPER, 'paper')):
+        had = collections.defaultdict(list)
+        for o, old in seen.items():
+            if old[i]: had[old[i]].append(o)
+        for k, v in at.items():
+            old = seen.get(k)
+            if not old or not v[now] or v[now] == old[i] or changed(old, v): continue
+            for o in had.get(v[now], []):
+                if o != k and changed(seen[o], v):
+                    out.append((k, name, f'this is the copy of {o}', v['w'] + ' → ' + v['a'], 'made for: ' + seen[o][0] + ' → ' + seen[o][1])); break
+    return out
+
+
+def printed(a):
+    """[(lesson, page, 'pdf', what is wrong, words only on the page, words only in the PDF)]: a page changed and not printed again."""
+    slug, name = a
+    h = re.sub(r'<!--aw-key-->.*?<!--/aw-key-->', '', read(slug, name + '.html'), flags=re.S)
+    h = re.sub(r'(?s)<(script|style|title|head)\b.*?</\1>', ' ', h)
+    pdf = os.path.join(SITE, slug, name + '.pdf')
+    if not os.path.exists(pdf): return [(slug, name, 'pdf', 'this page has no PDF', '', '')]
+    tidy = lambda x: re.sub('[\u00ad\u200b\u2009\u202f]', '', x).lower()
+    words = lambda x: tidy(H.unescape(re.sub(r'</?[a-zA-Z!][^>]*>', '\n', x)))
+    page = words(re.sub(r'(?s)<text\b[^>]*rotate\([^>]*>.*?</text>', ' ', h))                         # turned numbers (protractors) come out of a PDF in pieces
+    paper = tidy(subprocess.run(['pdftotext', '-layout', pdf, '-'], capture_output=True, text=True, check=True).stdout)
+    joined, whole = re.sub(r'\s+', '', paper), re.sub(r'\s+', '', words(h))
+    gone = [w for w in sorted(set(re.findall(r'[a-z]{3,}|\d+', page))) if w not in joined]
+    old = [w for w in sorted(set(re.findall(r'[a-z]{4,}', paper)) - {'cultivating', 'digital'}) if w not in whole]            # the copyright line is only on paper
+    return [(slug, name, 'pdf', 'the PDF is not this page: print it again', ' '.join(gone), ' '.join(old))] if gone or old else []
+
+
 def tool_check():
     p = os.path.join(B, 'tool_check.json')
     with open(p, encoding='utf-8') as f: d = json.load(f)
@@ -259,11 +293,13 @@ def main(argv):
     F, new = [], 0
     for s in todo:
         at, out = R[s]; seen, played = S['seen'].get(s, {}), probs.get(s, {})
-        out = out + [f for f in stale(s, at, seen, played) if not any(o[:2] == f[:2] for o in out)]
+        out = out + [f for f in stale(s, at, seen, played) + moved(at, seen) if not any(o[:2] == f[:2] for o in out)]
         for f in faults.get(s, []):
             if f.get('is') == 'off' and not f.get('off') and f['q'] in at: out.append((f['q'], 'tools', f"{f['name']}: {f['why']}", f.get('words', '') + ' → ' + f.get('key', ''), f.get('end', '')))
         F += [(s, *o) for o in out]
     n, T = tests(R, set(names)); F += T
+    if '--pdf' in argv:
+        with Pool() as pool: F += [f for r in pool.imap(printed, [(s, p) for s in todo for p in ('sheet', 'extra') if os.path.exists(os.path.join(SITE, s, p + '.html'))], 8) for f in r]
     seal = lambda f: mark([f[4], f[5], f[3]])                                                     # what was read: the slide's words, the copy's, and why it was listed
     if reading:
         for f in F:
