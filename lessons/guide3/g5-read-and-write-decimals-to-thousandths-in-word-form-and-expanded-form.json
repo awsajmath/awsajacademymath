@@ -16,7 +16,7 @@
    "ask": "What is 4,325 + 1,248?",
    "look_for": {
     "right": "1: 56 · 2: 3/8 · 3: 5,573 · 4: 24 cm²",
-    "mistake": "Writing 5,563 by forgetting to carry."
+    "mistake": "Writing 5,563 by forgetting to exchange."
    }
   },
   {

@@ -25,7 +25,7 @@
    "ask": "What is 47 × 36?",
    "look_for": {
     "right": "1: 49 · 2: 3,800 · 3: 1,692 · 4: 120 minutes",
-    "mistake": "Forgetting to add the carried digits."
+    "mistake": "Forgetting to add the exchanged digits."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 28 × 3?",
    "look_for": {
     "right": "5: 84 · 6: 1 · 7: 4",
-    "mistake": "Writing 64 by forgetting to carry."
+    "mistake": "Writing 64 by forgetting to exchange."
    }
   },
   {
@@ -205,7 +205,7 @@
    "ask": "What is 2.09 × 6?",
    "look_for": {
     "right": "12.54",
-    "mistake": "Forgetting to carry: 12.04."
+    "mistake": "Forgetting to exchange: 12.04."
    }
   },
   {

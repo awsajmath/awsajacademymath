@@ -19,7 +19,7 @@
   {"n": 17, "say": "Read each number in the table, then draw its bar.", "ask": "How tall is the bar for Blue?", "look_for": {"right": "bars to 3, 6, 4 and 1", "mistake": "Draws the bars in the wrong order: Blue gets Red's 3."}},
   {"n": 18, "say": "Match each color in the table to its bar.", "ask": "How tall is the bar for Yellow?", "look_for": {"right": "bars to 6, 7, 5 and 2", "mistake": "Draws Yellow to 6: copies the Blue number."}},
   {"n": 19, "say": "Let's check your You Do answers.", "ask": "How tall are the bars in problem 3?", "look_for": {"right": "1: a bar up to 4 · 2: a bar up to 2 · 3: bars to 3, 6, 4 and 1 · 4: bars to 6, 7, 5 and 2", "mistake": "Skipping a row of the table."}},
-  {"n": 20, "say": "Work alone, then check how you feel.", "ask": "How tall is the bar for Pear?", "look_for": {"right": "a bar up to 5", "mistake": "Draws the bar to 6: counts 0 as the first line."}},
+  {"n": 20, "say": "Work alone, then check how you feel.", "ask": "How tall is the bar for Pear?", "look_for": {"right": "a bar up to 5", "mistake": "Draws the bar to 4: counts the 0 line as 1."}},
   {"n": 21, "say": "Read across from the top of the bar to the scale.", "ask": "How many chose Dog?", "look_for": {"right": "7", "mistake": "Says 6: reads the line below the top of the bar."}},
   {"n": 22, "say": "The scale goes up in 2s, so find where 5 goes.", "ask": "Where does the Run bar stop?", "look_for": {"right": "a bar halfway between 4 and 6", "mistake": "Draws to 10: counts 5 lines, not 5 on the scale."}},
   {"n": 23, "say": "Check each bar against the table.", "ask": "Which bar is wrong?", "look_for": {"right": "Walk (it shows 5, the table says 3)", "mistake": "Circles Car: picks the tallest bar, not the one that does not match."}},
