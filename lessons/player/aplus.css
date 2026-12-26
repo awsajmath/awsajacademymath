@@ -678,7 +678,7 @@ html.aplus.ap-tw #apBody .appane.on[data-id^="tool:"]{top:var(--twh,54px)}
 html.aplus.ap-tw .panel.wyp .dm-next svg{order:2}
 html.aplus.ap-tw .wyt.wy-dmon .tr-pad:not(.tr-pick){display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
 html.aplus.ap-tw .wyt.wy-dmon .tr-pad:not(.tr-pick) button{min-height:52px}
-@media (max-height:720px){
+@media (max-height:860px){
 html.aplus.ap-tw .wyt.wy-dmon .wy-mrow{padding-top:2px;padding-bottom:0}
 html.aplus.ap-tw .wyt.wy-dmon .wy-mrow :is(.wy-mode button,.wy-mi){min-height:44px;height:44px}
 html.aplus.ap-tw .wyt.wy-dmon .wy-main{padding-top:4px;padding-bottom:6px}
