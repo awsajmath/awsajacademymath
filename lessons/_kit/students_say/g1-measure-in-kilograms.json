@@ -1,7 +1,7 @@
 {
  "slug": "g1-measure-in-kilograms",
  "scripts": {
-  "7d1e691271": "6 is 4 and 2. / Take 4 / to *get to 10*. | 14 − 4 = 10. / 10 − 2 = [8].",
+  "7d1e691271": "6 is 4 and 2. / Take 4 / to *get to 10*. | 14 − 4 = 10. / 10 − 2 = [8]. / 14 − 6 = [8].",
   "58822ce691": "I read / the *pointer*. / Then I say the unit. | The mass is [30] g.",
   "ac56fc6c64": "I count in *10s*. / 1 more ten each time. | 20, 30, 40, / [50].",
   "1bbd945c5d": "I subtract the *ones*, / then the *tens*. | Ones: 7 − 5 = [2]. / Tens: 4 − 2 = [2]. / 47 − 25 = [22].",

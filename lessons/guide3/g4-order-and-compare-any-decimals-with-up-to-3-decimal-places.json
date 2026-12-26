@@ -133,7 +133,7 @@
    "ask": "Which number is greater?",
    "look_for": {
     "right": "0.5 (5 tenths are more than 4 tenths)",
-    "mistake": "Circling 0.48 because 48 &gt; 5."
+    "mistake": "Circling 0.48 because 48 > 5."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is your answer?",
    "look_for": {
     "right": "=. <.",
-    "mistake": "289.68 &gt; 289.7 because 68 &gt; 7."
+    "mistake": "289.68 > 289.7 because 68 > 7."
    }
   },
   {

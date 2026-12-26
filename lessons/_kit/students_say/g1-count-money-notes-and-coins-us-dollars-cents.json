@@ -1,10 +1,10 @@
 {
  "slug": "g1-count-money-notes-and-coins-us-dollars-cents",
  "scripts": {
-  "79de49c767": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "79de49c767": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15]. / 9 + 6 = [15].",
   "4acfbae03f": "2 *equal parts*. / 1 part is shaded. | [1 half] is shaded.",
   "c88482ad51": "Count in *5s*: / add 5 each time. | 5, 10, 15, / [20], [25].",
-  "4dd9fbc025": "Take away *tens* like ones. / 6 − 1 = [5]. | 6 tens − 1 ten / = [5] tens / = [50].",
+  "4dd9fbc025": "Take away *tens* like ones. / 6 − 1 = [5]. | 6 tens − 1 ten / = [5] tens / = [50]. / 60 − 10 = [50].",
   "4718aca0c7": "100 dh make *QR 1*. | 50, 100. / [2] coins make QR 1.",
   "dc6172bf4b": "QR 1 is the *same value* / as [100] dh. | QR 1 = [100] dh.",
   "817debbd1d": "Count in *25s*: / add 25 each time. | 25, 50, 75, / [100].",

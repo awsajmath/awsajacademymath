@@ -1,7 +1,7 @@
 {
  "slug": "g1-compare-amounts-of-money",
  "scripts": {
-  "94d17b0977": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15].",
+  "94d17b0977": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15]. / 8 + 7 = [15].",
   "d0cedafe0c": "I count the *value*. / I start with / the greatest coin. | 25, 35, [36]. / There is [36 dh].",
   "a320c0e9f6": "Each count / is *1 more ten*. | 40, 50, 60, / [70], [80].",
   "07d3a0cdf6": "50 is 5 tens. / I *take away* 2 tens. | 5 − 2 = [3]. / So 50 − 20 = [30].",
