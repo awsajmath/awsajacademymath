@@ -22,6 +22,6 @@
   {"n": 20, "say": "A vertical line goes straight up and down.", "ask": "Which way do you draw it?", "look_for": {"right": "a line straight up and down, 3 squares long", "mistake": "Draws a line across: mixes up vertical and horizontal."}},
   {"n": 21, "say": "Look at which way the line goes, not how long it is.", "ask": "Is a long slanted line horizontal?", "look_for": {"right": "False. It slopes, so it is neither. Length does not matter.", "mistake": "Circling true because the line is long."}},
   {"n": 22, "say": "Look for sides that go across and up and down.", "ask": "Which shape has horizontal and vertical lines?", "look_for": {"right": "B", "mistake": "Circling A because it is a square."}},
-  {"n": 23, "say": "Fold the rectangle in half to find each line of symmetry.", "ask": "What are the two lines of symmetry?", "look_for": {"right": "one horizontal line, one vertical line", "mistake": "Drawing a line from corner to corner."}},
+  {"n": 23, "say": "A triangle can have 1 side across and 1 side down.", "ask": "Which side goes across? Which side goes down?", "look_for": {"right": "The triangle has 1 horizontal and 1 vertical side. All the other sides must be slanted.", "mistake": "Draws a rectangle. It has 2 of each."}},
   {"n": 24, "say": "Draw one line across and one line up and down.", "ask": "Which line is horizontal?", "look_for": {"right": "one line straight across, one straight up and down", "mistake": "Drawing a slanted line."}}
  ]}

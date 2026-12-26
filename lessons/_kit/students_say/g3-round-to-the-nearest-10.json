@@ -31,6 +31,8 @@
   "7eec2a915a": "703 is between / 700 and 710. / It is *closer* to 700. | 703 rounds to [700].",
   "e8bf97ea47": "252 is between / 250 and 260. / 2 ones is *less than 5*. | 252 rounds to [250].",
   "9d42b4b04c": "620 is the *closer* ten / for 615 to 624. | I circle [615], / [617] and [623].",
-  "0704f679e2": "86 is between / 80 and 90. / It is *after halfway*. | 86 rounds to [90]."
+  "0704f679e2": "86 is between / 80 and 90. / It is *after halfway*. | 86 rounds to [90].",
+  "0f85716dcd": "46 is closer / to 50 than to 40. | [4][6] rounds to 50.",
+  "f84abe11dc": "Halfway from 690 to 700 is 695. | The numbers are 695, / 696, 697, 698 and [699]."
  }
 }

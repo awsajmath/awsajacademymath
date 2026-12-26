@@ -200,22 +200,20 @@
   "keep": [[{"k": "rule", "hi": 14, "unit": "cm", "obj": [0, 11, "marker"]}, {"k": "line", "lo": 0, "hi": 14, "step": 1, "lab": 1, "ring": [0], "hide": []}], [{"k": "rule", "hi": 14, "unit": "cm", "obj": [0, 11, "marker"]}, {"k": "line", "lo": 0, "hi": 14, "step": 1, "lab": 1, "jumps": [[0, 1, ""], [1, 2, ""], [2, 3, ""], [3, 4, ""], [4, 5, ""], [5, 6, ""], [6, 7, ""], [7, 8, ""], [8, 9, ""], [9, 10, ""], [10, 11, ""]]}], [{"k": "rule", "hi": 14, "unit": "cm", "obj": [0, 11, "marker"]}, {"k": "line", "lo": 0, "hi": 14, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"], [6, 7, "7"], [7, 8, "8"], [8, 9, "9"], [9, 10, "10"], [10, 11, ""]]}, {"k": "eq", "rows": ["? jumps"]}], [{"k": "rule", "hi": 14, "unit": "cm", "obj": [0, 11, "marker"]}, {"k": "line", "lo": 0, "hi": 14, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"], [6, 7, "7"], [7, 8, "8"], [8, 9, "9"], [9, 10, "10"], [10, 11, "11"]]}]]
  },
  "youdo-7": {
-  "goal": "We find: how long the straw is in cm.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "The straw does not start at 0. It starts at 4.",
-   "Jump 1 cm at a time from 4 to the other end. Count the jumps.",
-   "Check: read the number at the other end. Take 4 away.",
-   "So there are 9 jumps. 13 − 4 = 9. The straw is 9 cm long."
+   "Pick a start: 2 cm.",
+   "Count on 9 cm: 2 + 9 = 11.",
+   "11 is on the ruler.",
+   "So the straw goes from 2 cm to 11 cm."
   ],
-  "why": "The length is the jumps from the start to the end, not the number at the end.",
+  "why": "The length is the end minus the start.",
   "say": [
-   "Start at 4, not 0.",
-   "Count the jumps to the end.",
-   "It is 9 cm long."
+   "From 2 to 11 is 9 cm.",
+   "from 2 cm to 11 cm"
   ],
-  "answer": "The straw is 9 cm long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
-  "keep": [[{"k": "rule", "hi": 15, "unit": "cm", "obj": [4, 13, "straw"]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 1, "ring": [4], "hide": []}], [{"k": "rule", "hi": 15, "unit": "cm", "obj": [4, 13, "straw"]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 1, "jumps": [[4, 5, "1"], [5, 6, "2"], [6, 7, "3"], [7, 8, "4"], [8, 9, "5"], [9, 10, "6"], [10, 11, "7"], [11, 12, "8"], [12, 13, ""]]}, {"k": "eq", "rows": ["? jumps"]}], [{"k": "rule", "hi": 15, "unit": "cm", "obj": [4, 13, "straw"]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 1, "ring": [4, 13], "hide": [12, 14]}, {"k": "eq", "rows": ["13 − 4 = ?"]}], [{"k": "rule", "hi": 15, "unit": "cm", "obj": [4, 13, "straw"]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 1, "jumps": [[4, 5, "1"], [5, 6, "2"], [6, 7, "3"], [7, 8, "4"], [8, 9, "5"], [9, 10, "6"], [10, 11, "7"], [11, 12, "8"], [12, 13, "9"]]}, {"k": "eq", "rows": ["13 − 4 = 9"]}]]
+  "answer": "From 2 cm to 11 cm · from 6 cm to 15 cm. It can start at 1, 2, 3, 4, 5 or 6.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["from 2 cm to ? cm"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["from 2 cm to ? cm"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M110.27 26h343.2v26h-343.2z", "g"], ["t", 281.8666666666667, 8, "from 2 cm to 11 cm", "k", 23], ["paint", "M262.8 88h343.2v26h-343.2z", "b"], ["t", 434.4, 70, "from 6 cm to 15 cm", "k", 23]]}, {"k": "eq", "rows": ["from 2 cm to 11 cm", "from 6 cm to 15 cm"]}]]}
  },
  "warm-3": {
   "goal": "We find: 54 − 27.",
@@ -465,35 +463,20 @@
   }
  },
  "youdo-6": {
-  "goal": "We decide: which is the best estimate for the height of a door?",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "20 cm is about as long as a pencil. It is too short.",
-   "20 m is as tall as a big building. It is too tall.",
-   "A door is a little taller than a person.",
-   "So circle 2 m. A door is about 2 meter sticks tall."
+   "Find a small thing: an eraser.",
+   "Use a ruler: 5 cm. That is less than 10 cm.",
+   "Find a long thing: the board. Use a meter stick.",
+   "So the eraser is 5 cm and the board is 1 m and 80 cm."
   ],
-  "why": "Think of a length you know. Then compare the door with it.",
+  "why": "We pick the tool that fits the size.",
   "say": [
-   "20 cm is too short.",
-   "20 m is too tall.",
-   "A door is about 2 m."
+   "Use a ruler for small things.",
+   "eraser: 5 cm"
   ],
-  "answer": "The best estimate for the height of a classroom door is 2 m.",
-  "pic": {
-   "fp": "cyrgf7",
-   "make": [
-    ["Stand by the classroom door with a meter stick. The stick is 1 m long.", {"k": "own", "marks": [["fill", 80, 50, 5, 46, "y"], ["path", "M80,50 h5 v46 h-5 Z", "n"], ["t", 108, 73, "1 m", "n", 24]], "crop": [-40, -4, 190, 104]}],
-    ["Mark the top of the stick on the door.", {"k": "own", "marks": [["fill", 80, 50, 5, 46, "y"], ["path", "M80,50 h5 v46 h-5 Z", "n"], ["t", 108, 73, "1 m", "n", 24], ["line", 10, 50, 80, 50, "r"]], "crop": [-40, -4, 190, 104]}],
-    ["Put the stick above the mark. How many sticks tall is the door?", {"k": "own", "marks": [["fill", 80, 50, 5, 46, "y"], ["path", "M80,50 h5 v46 h-5 Z", "n"], ["t", 108, 73, "1 m", "n", 24], ["line", 10, 50, 80, 50, "r"], ["arrow", 82.5, 46, 82.5, 20, "r"], ["t", 104, 27, "?", "r", 24]], "crop": [-40, -4, 190, 104]}]
-   ],
-   "see": [
-    ["Look at the door. Think of your classroom door. It is taller than you.", {"k": "own"}],
-    ["Check 20 cm. It is about as long as a pencil. Is a door this short?", [{"k": "own", "marks": [["fill", 80, 86.8, 5, 9.2, "o"], ["path", "M80,86.8 h5 v9.2 h-5 Z", "n"], ["t", 112, 91, "20 cm", "n", 22]], "crop": [-40, -4, 190, 104]}, {"k": "cards", "items": ["20 cm", "2 m", "20 m"], "now": [0]}]],
-    ["Check 2 m. It is 2 meter sticks. 1 stick goes up to here on the door.", [{"k": "own", "marks": [["fill", 80, 50, 5, 46, "y"], ["path", "M80,50 h5 v46 h-5 Z", "n"], ["t", 108, 73, "1 m", "n", 24], ["line", 10, 50, 80, 50, "r"]], "crop": [-40, -4, 190, 104]}, {"k": "cards", "items": ["20 cm", "2 m", "20 m"], "now": [1]}]],
-    ["Check 20 m. It is 20 meter sticks. It is as tall as a big building.", [{"k": "bar", "rows": [{"lab": "1 stick", "parts": [[1, "", "y"]]}, {"lab": "20 m", "n": [20, 1, "", "b"]}]}, {"k": "cards", "items": ["20 cm", "2 m", "20 m"], "now": [2]}]],
-    ["So circle the best estimate for the height of a door.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["20 cm", "2 m", "20 m"]}]]
-   ]
-  }
+  "answer": "Eraser: 5 cm · board: 1 m and 80 cm. Check with a ruler and a meter stick.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["eraser: ? cm"]}]], "write": [{"k": "eq", "rows": ["eraser: ? cm"]}, {"k": "eq", "rows": ["eraser: 5 cm"]}, {"k": "eq", "rows": ["eraser: 5 cm"]}, {"k": "eq", "rows": ["eraser: 5 cm", "board: 1 m and 80 cm"]}]}
  },
  "youdo-2": {
   "goal": "We decide: which tool do we use to measure the door?",

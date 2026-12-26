@@ -28,6 +28,8 @@
   "406c6252f7": "1 fourth is 3. / 4 *equal parts*. | 3, 6, 9, [12]. / The whole is [12].",
   "7489f2bed6": "1 third is 10. / 3 *equal parts*. | 10 + 10 + 10 = [30]. / The whole is [30].",
   "e3f273aaa0": "6 is *one part* / not the whole. | 6 + 6 = [12] / Tariq is [not right] / The whole is [12].",
-  "f9aca5d579": "1 half is 3. / 2 *equal parts*. | 3 + 3 = [6]. / The whole is [6]."
+  "f9aca5d579": "1 half is 3. / 2 *equal parts*. | 3 + 3 = [6]. / The whole is [6].",
+  "1f74a325c9": "Pick 2, 3 or 4 *equal parts*. / Write 4 in each. | [1/2] of [8] = 4",
+  "9a08a5c919": "Start with 1 fourth. / Make 4 *equal parts*. | 1/2 of [8] = [4] / and 1/4 of [8] = [2]"
  }
 }

@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Change 1/3 to twelfths first.",
-   "ask": "What is your answer?",
+   "say": "1 third is 3 ninths.",
+   "ask": "How many ninths are in 1 third?",
    "look_for": {
-    "right": "7 ( 1/3 = 4/12 ; 4/12 + 7/12 = 11/12 )",
-    "mistake": "Writing 10 (11 − 1)."
+    "right": "1/3 + 5/9 = 8/9 · 2/3 + 2/9 = 8/9. These are the only 2 ways.",
+    "mistake": "Makes the numerators add to 8."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 2/4 + 1/4 = 3/4 · 2: 2/10 + 2/10 = 4/10 · 3: 3/8 + 2/8 = 5/8 · 4: 7 ( 1/3 = 4/12 ; 4/12 + 7/12 = 11/12 )",
+    "right": "1: 2/4 + 1/4 = 3/4 · 2: 2/10 + 2/10 = 4/10 · 3: 3/8 + 2/8 = 5/8 · 4: 1/3 + 5/9 = 8/9 · 2/3 + 2/9 = 8/9. These are the only 2 ways.",
     "mistake": "Adds the tops and the bottoms: writes 2/6 for 1/2 + 1/4."
    }
   },
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "Yes. 4/10 + 1/10 = 5/10, and 5/10 = 1/2.",
     "mistake": "Says No because 1/2 is not in tenths."
+   }
+  },
+  {
+   "n": 25,
+   "say": "1 fourth is 2 eighths. Then we add 3 eighths.",
+   "ask": "How can you make the denominators the same?",
+   "look_for": {
+    "right": "1/4 + 3/8 = 5/8 · 1/2 + 1/4 = 3/4. Check: make the denominators the same, then add.",
+    "mistake": "Adds the denominators too."
    }
   }
  ]

@@ -28,6 +28,7 @@
   "91db520d4a": "Cubes in 1 layer / *× the layers*. / 1 layer: 4 × 3 = 12. | 12 × [2] = 24. / 4 × 3 × [2] = 24.",
   "3b18a6858c": "1 *layer* has [8] cubes. / There are [3] layers. | [8] × [3] = [24] cm³.",
   "4ee8456a0b": "Some cubes are *hidden* / under the top layer. | [9] + [6] = [15] cubic units.",
-  "8566df513b": "Cubes in 1 layer / *× the layers*. | 10 × 2 = [20]. / The volume is [20] cubic cm."
+  "8566df513b": "Cubes in 1 layer / *× the layers*. | 10 × 2 = [20]. / The volume is [20] cubic cm.",
+  "7bb5262b24": "Each cube is 1 cm³. / Add the 3 *layers*. | bottom [8] + middle / [4] + top [2] = 14 cm³"
  }
 }

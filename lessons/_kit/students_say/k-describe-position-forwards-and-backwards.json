@@ -27,6 +27,8 @@
   "945bf9d5b4": "The bus faces left, / so *forward* is left. | 1, 2. / The dot is in / the [3rd square].",
   "02b2a7cb6a": "I count the squares / I *move into*. | 1, 2, [3]. / It is [3] squares.",
   "914c5272ff": "*Backward* is the other way / from the way it faces. | The bus faces left. / It is [false].",
-  "57cce9b7db": "The car faces left, / so *backward* is right. | 1, 2. / The dot is in / the [5th square]."
+  "57cce9b7db": "The car faces left, / so *backward* is right. | 1, 2. / The dot is in / the [5th square].",
+  "8113a5ab20": "Look at the *front* of the car. / Move that way. | [3] squares",
+  "5a5687f978": "Go past the dot. / Then come back to it. | Forward [3], backward [1]"
  }
 }

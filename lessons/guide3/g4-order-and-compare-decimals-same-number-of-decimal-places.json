@@ -207,6 +207,15 @@
     "right": "0.565. The tenths are the same. 6 hundredths are more than 5 hundredths.",
     "mistake": "Picks 0.556 for its 6 thousandths."
    }
+  },
+  {
+   "n": 24,
+   "say": "The tenths are the same. Look at the hundredths.",
+   "ask": "Is 0.543 greater than 0.546?",
+   "look_for": {
+    "right": "5, 6 and 7. With 8, the last 2 numbers are equal.",
+    "mistake": "Writes 4, but 0.543 is less than 0.546."
+   }
   }
  ]
 }

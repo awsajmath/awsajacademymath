@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "How much is left to pay?",
+   "say": "Find what percent is left first.",
+   "ask": "What percent of 800 is 200?",
    "look_for": {
-    "right": "QR 720",
-    "mistake": "Guesses without looking at the picture."
+    "right": "March 50%, April 25% · March 60%, April 15%. The 2 percents add to 75%.",
+    "mistake": "Makes the 2 percents add to 100%."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How much is left to pay?",
    "look_for": {
-    "right": "1: 100; 350 · 2: 30; 15; 45 · 3: QR 720; QR 180; QR 300",
+    "right": "1: 100; 350 · 2: 30; 15; 45 · 3: March 50%, April 25% · March 60%, April 15%. The 2 percents add to 75%.",
     "mistake": "Stopping at QR 900, the amount paid."
    }
   },
@@ -224,6 +224,15 @@
    "look_for": {
     "right": "True. Both are 2. 20% of 10 is 2 groups of 1; 10% of 20 is 2.",
     "mistake": "Saying false because the numbers are swapped."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Find 10%, then 5%. Add them.",
+   "ask": "What are 10% and 5% of 20?",
+   "look_for": {
+    "right": "15% of 20 = 3 · 15% of 40 = 6 · 15% of 60 = 9. 15% of 80 = 12 works too.",
+    "mistake": "Finds 10% only."
    }
   }
  ]

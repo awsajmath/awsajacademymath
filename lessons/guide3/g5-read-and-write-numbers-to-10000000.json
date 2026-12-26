@@ -156,15 +156,24 @@
   },
   {
    "n": 18,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is 5,408,190 in words?",
+   "say": "Two words are for the millions. Choose 2 more words.",
+   "ask": "Which word can come after “million”?",
    "look_for": {
-    "right": "1: two million, six hundred fifteen thousand, three hundred seven · 2: five million, four hundred eight thousand, one hundred ninety · 3: 4,200,060",
-    "mistake": "Item 2: writes four hundred eighty thousand: reads 408 as 480."
+    "right": "Three million, two hundred = 3,000,200 · five million, forty thousand = 5,040,000. Check: count the words. Then check the zeros.",
+    "mistake": "Leaves out zeros and writes 3,200."
    }
   },
   {
    "n": 19,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 5,408,190 in words?",
+   "look_for": {
+    "right": "1: two million, six hundred fifteen thousand, three hundred seven · 2: five million, four hundred eight thousand, one hundred ninety · 3: 4,200,060 · 4: Three million, two hundred = 3,000,200 · five million, forty thousand = 5,040,000. Check: count the words. Then check the zeros.",
+    "mistake": "Item 2: writes four hundred eighty thousand: reads 408 as 480."
+   }
+  },
+  {
+   "n": 20,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is two million, eighty-three thousand, twelve in digits?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Write one part for each digit that is not 0.",
    "ask": "What is 3,704,215 in expanded form?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Write 3 digits for each part, then compare.",
    "ask": "Which is six million, thirteen thousand, thirty?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Half a million is 500,000.",
    "ask": "Which numbers are greater than half a million?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Read each group of 3 digits.",
    "ask": "What is 9,080,800 in words?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Read Ali's number one part at a time.",
    "ask": "What is the correct number?",
    "look_for": {
@@ -227,12 +236,21 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "505 is one thousands part.",
    "ask": "Why do we say five hundred five thousand?",
    "look_for": {
     "right": "thousands. The three digits between the commas make one number: five hundred five thousand.",
     "mistake": "Reading 505 as two numbers."
+   }
+  },
+  {
+   "n": 28,
+   "say": "Half a million is 500,000.",
+   "ask": "How do you write “twelve” after the comma?",
+   "look_for": {
+    "right": "600,012 · 540,012 · 903,012. Check: 3 digits that make 500 or more, then 012.",
+    "mistake": "Writes 600,12 without the 0."
    }
   }
  ]

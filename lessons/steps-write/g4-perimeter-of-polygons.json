@@ -408,35 +408,39 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the perimeter of the octagon.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "3 equal sides are 21 cm. Find 1 side: 21 ÷ 3 = 7.",
-   "1 side is 7 cm. An octagon has 8 equal sides.",
-   "So 7 × 8 = 56. The perimeter is 56 cm."
+   "Find a number in the 4s and the 6s: 24.",
+   "Square: 24 ÷ 4 = 6 cm.",
+   "Hexagon: 24 ÷ 6 = 4 cm.",
+   "So the sides are 6 cm and 4 cm."
   ],
-  "why": "In a regular shape all sides are equal. Find 1 side, then multiply.",
+  "why": "Perimeter is 1 side × the number of sides.",
   "say": [
-   "1 side is 7 cm.",
-   "There are 8 sides.",
-   "7 times 8 is 56."
+   "A square has 4 sides.",
+   "A hexagon has 6 sides.",
+   "Square: 4 × 6 cm",
+   "= 24 cm Hexagon:"
   ],
-  "answer": "The perimeter of the octagon is 56 cm.",
-  "pic": {
-   "fp": "18nmrp3",
-   "make": [
-    ["Cut a string of 21 cm. This is 3 sides of the octagon.", {"k": "rule", "hi": 21, "unit": "cm", "obj": [0, 21, "21 cm"]}],
-    ["Fold the string into 3 equal parts. How long is 1 part?", {"k": "bar", "rows": [{"top": "21 cm", "parts": [[7, "?", "o"], [7, "?", "o"], [7, "?", "o"]]}]}],
-    ["1 part is 7 cm. Cut the 3 parts.", {"k": "bar", "rows": [{"top": "21 cm", "parts": [[7, "7 cm", "o"], [7, "7 cm", "o"], [7, "7 cm", "o"]]}]}],
-    ["Put 1 piece on each side of the octagon. Cut more pieces for the other sides.", {"k": "own", "marks": [["path", "M50.5,18 L96.4,18 L128.9,50.5 L128.9,96.4", "r"]]}]
-   ],
-   "see": [
-    ["Look at the octagon. Count its sides.", {"k": "own", "marks": []}],
-    ["It has 8 equal sides. The 3 red sides are 21 cm in all.", {"k": "own", "marks": [["path", "M50.5,18 L96.4,18 L128.9,50.5 L128.9,96.4", "r"], ["t", 146, 24, "21 cm", "r", 15]], "crop": [-22, -14, 200, 170]}],
-    ["Share 21 cm between the 3 sides. 21 ÷ 3 = ?", [{"k": "own", "marks": [["path", "M50.5,18 L96.4,18 L128.9,50.5 L128.9,96.4", "r"], ["t", 146, 24, "21 cm", "r", 15]], "crop": [-22, -14, 200, 170], "h": 170}, {"k": "bar", "rows": [{"lab": "3 sides", "parts": [[7, "?", "o"], [7, "?", "o"], [7, "?", "o"]], "top": "21 cm"}]}]],
-    ["21 ÷ 3 = 7. Each side is 7 cm.", [{"k": "own", "marks": [["path", "M50.5,18 L96.4,18 L128.9,50.5 L128.9,96.4", "r"], ["t", 146, 24, "21 cm", "r", 15]], "crop": [-22, -14, 200, 170], "h": 170}, {"k": "bar", "rows": [{"lab": "3 sides", "parts": [[7, "7 cm", "o"], [7, "7 cm", "o"], [7, "7 cm", "o"]], "top": "21 cm"}]}]],
-    ["So go around all 8 sides. Multiply 7 by the number of sides.", [{"k": "own", "marks": [["path", "M96.4,18 L128.9,50.5 L128.9,96.4 L96.4,128.9 L50.5,128.9 L18,96.4 L18,50.5 L50.5,18 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "3 sides", "parts": [[7, "7", "o"], [7, "7", "o"], [7, "7", "o"]], "top": "21 cm"}, {"lab": "8 sides", "parts": [[7, "7", "g"], [7, "7", "g"], [7, "7", "g"], [7, "7", "g"], [7, "7", "g"], [7, "7", "g"], [7, "7", "g"], [7, "7", "g"]], "under": [[0, 7, "? cm"]]}]}]]
-   ]
-  },
-  "fill": ["56"]
+  "answer": "Square: 4 × 6 cm = 24 cm Hexagon: 6 × 4 cm = 24 cm · Square: 4 × 9 cm = 36 cm Hexagon: 6 × 6 cm = 36 cm. Also square 3 cm and hexagon 2 cm.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Square: 4 × ? cm = 24 cm Hexagon: 6 × ? cm = 24 cm"]}]], "write": [{"k": "eq", "rows": ["Square: 4 × ? cm = 24 cm Hexagon: 6 × ? cm = 24 cm"]}, {"k": "eq", "rows": ["Square: 4 × 6 cm = 24 cm Hexagon: 6 × 4 cm = 24 cm"]}, {"k": "eq", "rows": ["Square: 4 × 6 cm = 24 cm Hexagon: 6 × 4 cm = 24 cm"]}, {"k": "eq", "rows": ["Square: 4 × 6 cm = 24 cm Hexagon: 6 × 4 cm = 24 cm", "Square: 4 × 9 cm = 36 cm Hexagon: 6 × 6 cm = 36 cm"]}]}
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "The number of sides × 1 side = 30.",
+   "5 × 6 = 30.",
+   "A regular pentagon has 5 equal sides.",
+   "So it can have 5 sides of 6 cm."
+  ],
+  "why": "Equal sides mean we can multiply.",
+  "say": [
+   "All the sides",
+   "of a regular polygon are equal.",
+   "5 sides × 6 cm",
+   "= 30 cm"
+  ],
+  "answer": "5 sides × 6 cm = 30 cm · 6 sides × 5 cm = 30 cm · 3 sides × 10 cm = 30 cm. Also 10 sides of 3 cm, or 15 sides of 2 cm.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? sides × ? cm = 30 cm"]}]], "write": [{"k": "eq", "rows": ["? sides × ? cm = 30 cm"]}, {"k": "eq", "rows": ["5 sides × 6 cm = 30 cm"]}, {"k": "eq", "rows": ["5 sides × 6 cm = 30 cm"]}, {"k": "eq", "rows": ["5 sides × 6 cm = 30 cm", "6 sides × 5 cm = 30 cm", "3 sides × 10 cm = 30 cm"]}]}
  }
 }

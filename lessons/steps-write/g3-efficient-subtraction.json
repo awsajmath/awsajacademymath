@@ -230,21 +230,20 @@
   "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", [["2,999 − 1,275", "now"], ["3,001 − 1,277", "now"], ["2,999 − 1,276", "dim"], ["3,010 − 1,286", "now"]], {"per": 2}], ["tbl", [["card", "first", "second"], ["2,999 − 1,275", "1 less", "1 less"], ["3,001 − 1,277", "1 more", "1 more"], ["2,999 − 1,276", "1 less", "same"], ["3,010 − 1,286", "10 more", "10 more"]]]]}]
  },
  "youdo-6": {
-  "goal": "We find: how many lights are not blue.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Take 3 from both: 3,002 − 3 = 2,999.",
-   "1,785 − 3 = 1,782.",
-   "2,999 − 1,782 = 1,217. No exchange.",
-   "So 1,217 lights are not blue."
+   "4,003 has 0 tens and 0 hundreds. I must exchange.",
+   "Subtract 4 from both numbers.",
+   "4,003 − 4 = 3,999 and 1,256 − 4 = 1,252.",
+   "So 3,999 − 1,252 = 2,747, with no exchange."
   ],
-  "why": "Both numbers are 3 less, and the gap stays the same.",
+  "why": "The difference stays the same when both numbers change the same way.",
   "say": [
-   "Take 3 from both.",
-   "2,999 − 1,782 = 1,217.",
-   "1,217 lights are not blue."
+   "Get to 3,999 or a little less.",
+   "4,003 − 1,256 = 3,999 − 1,252"
   ],
-  "answer": "2,999 − 1,782 = 1,217 lights are not blue.",
-  "keep": [2, 2, 3, {"k": "gk", "p": [["bar", [["", [[1785, "1,785 blue", "b"], [1217, "1,217 not blue", "y"]]]], {"top": "3,002 lights"}], ["eq", "2,999 − 1,782 = {b:1,217}", 34]]}]
+  "answer": "4,003 − 1,256 = 3,999 − 1,252 · 4,003 − 1,256 = 3,998 − 1,251. Also 3,997 − 1,250. The difference is 2,747.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4,003 − 1,256 = ? − ?"]}]], "write": [{"k": "eq", "rows": ["4,003 − 1,256 = ? − ?"]}, {"k": "eq", "rows": ["4,003 − 1,256 = ? − ?"]}, {"k": "eq", "rows": ["4,003 − 1,256 = 3,999 − 1,252"]}, {"k": "eq", "rows": ["4,003 − 1,256 = 3,999 − 1,252", "4,003 − 1,256 = 3,998 − 1,251"]}]}
  },
  "ido-0": {
   "goal": "We find: 3,008 − 2,990.",
@@ -535,5 +534,22 @@
   "answer": "True. Both numbers are 1 less, so the difference is the same.",
   "ask": "True or false? Circle one. // 7,300 − 2,646 = 7,299 − 2,645 {*True|False}",
   "pic": {"fp": "14alfoj", "first": true, "make": [["Try small numbers first. Make a row of 8 and a row of 3. How big is the gap?", {"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]], "lab": "8"}, {"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [5, "?", "y"]], "lab": "3"}]}], ["Take 1 cube from each row: 7 and 2. Is the gap still the same?", {"k": "bar", "rows": [{"parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]], "lab": "7"}, {"parts": [[1, "", "b"], [1, "", "b"], [5, "?", "y"]], "lab": "2"}]}]], "see": [["Draw 7,300 and 2,646. The gap is the difference.", {"k": "bar", "rows": [{"parts": [[7300, "7,300", "r"]]}, {"parts": [[2646, "2,646", "b"], [4654, "?", "y"]]}]}], ["Put the 2 sides in a table. How does each number change?", {"k": "tab", "rows": [["7,300", "2,646"], ["7,299", "2,645"]], "side": [[0, 1, "− ?"]]}], ["Draw 7,299 and 2,645 too. Both bars lose 1. Does the gap change?", {"k": "bar", "rows": [{"parts": [[7300, "7,300", "r"]]}, {"parts": [[2646, "2,646", "b"], [4654, "?", "y"]]}, {"parts": [[7299, "7,299", "r"]]}, {"parts": [[2645, "2,645", "b"], [4654, "?", "y"]]}]}], ["So look at the 2 gaps. Circle True or False.", {"k": "bar", "rows": [{"parts": [[7300, "7,300", "r"]]}, {"parts": [[2646, "2,646", "b"], [4654, "?", "y"]]}, {"parts": [[7299, "7,299", "r"]]}, {"parts": [[2645, "2,645", "b"], [4654, "?", "y"]]}]}]], "write": [{"k": "tab", "rows": [["7,300", "2,646"], ["7,299", "2,645"]], "side": [[0, 1, "− 1"]], "ring": [[0, 0], [1, 0]]}, {"k": "tab", "rows": [["7,300", "2,646"], ["7,299", "2,645"]], "side": [[0, 1, "− 1"]], "ring": [[0, 1], [1, 1]]}, {"k": "bar", "rows": [{"parts": [[7300, "7,300", "r"]]}, {"parts": [[2646, "2,646", "b"], [4654, "4,654", "g"]]}, {"parts": [[7299, "7,299", "r"]]}, {"parts": [[2645, "2,645", "b"], [4654, "4,654", "g"]]}]}, {"k": "bar", "rows": [{"parts": [[7300, "7,300", "r"]]}, {"parts": [[2646, "2,646", "b"], [4654, "4,654", "g"]]}, {"parts": [[7299, "7,299", "r"]]}, {"parts": [[2645, "2,645", "b"], [4654, "4,654", "g"]]}]}]}
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Break apart 12 into 7 and 5.",
+   "7 less than 4,000 is 3,993.",
+   "5 more than 4,000 is 4,005.",
+   "So 4,005 − 3,993 = 12."
+  ],
+  "why": "The 2 jumps, to 4,000 and past it, add to 12.",
+  "say": [
+   "Count on to 4,000.",
+   "Then count on some more.",
+   "4,005 − 3,993 = 12"
+  ],
+  "answer": "4,005 − 3,993 = 12 · 4,002 − 3,990 = 12 · 4,010 − 3,998 = 12. The first number can be 4,001 to 4,011.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? − ? = 12"]}]], "write": [{"k": "eq", "rows": ["? − ? = 12"]}, {"k": "eq", "rows": ["? − 3,993 = 12"]}, {"k": "eq", "rows": ["4,005 − 3,993 = 12"]}, {"k": "eq", "rows": ["4,005 − 3,993 = 12", "4,002 − 3,990 = 12", "4,010 − 3,998 = 12"]}]}
  }
 }

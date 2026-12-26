@@ -30,6 +30,8 @@
   "7a095c573d": "Fewer: check 12 ÷ 3 = 4 only. Then 21 ÷ 3 = 6, count in 3s to 21.",
   "dd3519576b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "f275ffd7a5": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "b5d50571df": "Smaller: jumps of 3 to 12 first (4 jumps). Then to 24."
+  "b5d50571df": "Smaller: jumps of 3 to 12 first (4 jumps). Then to 24.",
+  "e1bf8b8090": "Give the first number. The student finds the rest, then tries a different first number.",
+  "949813aa66": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

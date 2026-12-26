@@ -25,6 +25,8 @@
   "1899878000": "Give the first step: the ones, 6 − 4 = 2, are done. Student does the tens and hundreds.",
   "0106ef00f6": "Fewer: do the first step only, 486 − 125. Then the second.",
   "afd210ade3": "Point: point to each pair, 9 and 6, 7 and 3, 5 and 2. Ask, is the top greater?",
-  "caf8af76fe": "Give the first step: the ones, 6 − 3 = 3, are done. Student does the tens and hundreds."
+  "caf8af76fe": "Give the first step: the ones, 6 − 3 = 3, are done. Student does the tens and hundreds.",
+  "0e442f56ff": "Give the first number. The student finds the rest, then tries a different first number.",
+  "0a2b4a38a1": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

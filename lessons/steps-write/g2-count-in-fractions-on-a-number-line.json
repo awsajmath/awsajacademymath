@@ -249,21 +249,20 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-7": {
-  "goal": "We find: the next 2 fractions, counting on in tenths.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Draw a number line from 0 to 1 in tenths. Mark the numbers you know.",
-   "Each jump is 1/10. Every part is a tenth. Only the count changes.",
-   "The last fraction is 5/10. Count on 1 tenth, two times.",
-   "So 6/10, 7/10. The next 2 fractions are 6/10 and 7/10."
+   "Pick a start: 4 ninths.",
+   "Jump 1 ninth: 5 ninths.",
+   "Jump 1 ninth again: 6 ninths.",
+   "So count 4 ninths, 5 ninths, 6 ninths."
   ],
-  "why": "Each jump adds 1 tenth.",
+  "why": "The parts stay ninths. Only the numerator goes up.",
   "say": [
-   "Each jump is 1 tenth.",
-   "Start at 5 tenths.",
-   "Count on two times."
+   "Each jump is 1 ninth.",
+   "4/9, 5/9, 6/9"
   ],
-  "answer": "The next 2 fractions are 6/10 and 7/10.",
-  "keep": [0, 1, 1, {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": [0.0, 0.3, 0.4, 0.5, 0.6, 0.7, 1.0], "fmt": "f10", "jumps": [[0.3, 0.4], [0.4, 0.5], [0.5, 0.6], [0.6, 0.7]], "ring": [0.6, 0.7]}]
+  "answer": "4/9, 5/9, 6/9 · 1/9, 2/9, 3/9. The last fraction can be up to 8 ninths.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4/9, ?/9, ?/9"]}]], "write": [{"k": "eq", "rows": ["4/9, ?/9, ?/9"]}, {"k": "eq", "rows": ["4/9, 5/9, ?/9"]}, {"k": "eq", "rows": ["4/9, 5/9, 6/9"]}, {"k": "eq", "rows": ["4/9, 5/9, 6/9", "1/9, 2/9, 3/9"]}]}
  },
  "pre-0": {
   "goal": "We find: how many fourths make 1 whole.",
@@ -485,5 +484,22 @@
   ],
   "answer": "True. Each jump is 1/6.",
   "pic": {"fp": "7jhsbe", "make": [["Fold a strip into 3 equal parts. Fold it in half. Open it. Each part is 1/6.", {"k": "frac", "items": [[1, 6, "1/6"]]}], ["Cut off 1 part. Lay it under the first jump. Is it the same length?", {"k": "line", "lo": 0, "hi": 1, "step": 0.16666666666666666, "lab": "ends", "jumps": [[0, 0.1667, "1/6"], [0.1667, 0.3333, ""], [0.3333, 0.5, ""], [0.5, 0.6667, ""], [0.6667, 0.8333, ""], [0.8333, 1, ""]], "shade": [[0, 0.1667, "o"]]}], ["Move the part under the next jump, and the next. Is each jump the same length?", {"k": "line", "lo": 0, "hi": 1, "step": 0.16666666666666666, "lab": "ends", "jumps": [[0, 0.1667, "1/6"], [0.1667, 0.3333, "?"], [0.3333, 0.5, "?"], [0.5, 0.6667, "?"], [0.6667, 0.8333, "?"], [0.8333, 1, "?"]], "shade": [[0.1667, 0.3333, "o"]]}]], "see": [["Look at the line from 0 to 1. Look at the jumps.", {"k": "own"}], ["Count the jumps: 1, 2, 3, 4, 5, 6. They are all the same size.", {"k": "own", "marks": [["t", 64, 28, "1", "b", 26], ["t", 124, 28, "2", "b", 26], ["t", 184, 28, "3", "b", 26], ["t", 244, 28, "4", "b", 26], ["t", 304, 28, "5", "b", 26], ["t", 364, 28, "6", "b", 26]], "crop": [0, -2, 428, 150]}], ["Put a bar under the line. 6 equal parts make 1 whole. What is each part?", {"k": "own", "marks": [["path", "M34,146 h60 v34 h-60 Z", "o"], ["path", "M94,146 h60 v34 h-60 Z", "o"], ["path", "M154,146 h60 v34 h-60 Z", "o"], ["path", "M214,146 h60 v34 h-60 Z", "o"], ["path", "M274,146 h60 v34 h-60 Z", "o"], ["path", "M334,146 h60 v34 h-60 Z", "o"], ["t", 214, 196, "1 whole", "o", 22]], "crop": [0, 30, 428, 180]}], ["So check: is each jump 1 of 6 equal parts? Circle True or False.", [{"k": "own"}, {"k": "cards", "items": ["True", "False"]}]]]}
+ },
+ "youdo-9": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Count on: 1 eighth, 2 eighths, 3 eighths.",
+   "4 eighths is halfway.",
+   "Go on: 5, 6, 7 eighths. 8 eighths is 1.",
+   "So the fractions are 5, 6 and 7 eighths."
+  ],
+  "why": "8 equal jumps go from 0 to 1.",
+  "say": [
+   "4 eighths is halfway.",
+   "The fractions are 5,",
+   "6 and 7 eighths."
+  ],
+  "answer": "The fractions are 5, 6 and 7 eighths. 5 eighths, 6 eighths and 7 eighths.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["halfway < ?/8 < 1"]}]], "write": [{"k": "eq", "rows": ["halfway < ?/8 < 1"]}, {"k": "eq", "rows": ["halfway < ?/8 < 1"]}, {"k": "eq", "rows": ["halfway < ?/8 < 1"]}, {"k": "eq", "rows": ["halfway < ?/8 < 1"]}]}
  }
 }

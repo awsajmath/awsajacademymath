@@ -7053,5 +7053,39 @@
    "first": true
   },
   "ask": "Draw 1 more counter to make the groups equal."
+ },
+ "youdo-9": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 4 dots in a row.",
+   "Draw 4 dots in a square.",
+   "Count both groups: 4 and 4.",
+   "So there are 2 equal groups of 4."
+  ],
+  "why": "Equal groups have the same number. The places can be different.",
+  "say": [
+   "Draw the same number.",
+   "Put the dots in new places.",
+   "2 equal groups of 4"
+  ],
+  "answer": "2 equal groups of 4. Check: count both groups. The numbers are the same.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M38 115a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "r"], ["paint", "M102 115a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "r"], ["paint", "M166 115a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "r"], ["paint", "M230 115a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "r"], ["paint", "M424 79a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "b"], ["paint", "M424 151a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "b"], ["paint", "M496 79a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "b"], ["paint", "M496 151a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "b"]]}, {"k": "eq", "rows": ["2 equal groups of 4"]}]]}
+ },
+ "youdo-10": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Count: 4, 2 and 5.",
+   "Draw 2 more on the plate with 2.",
+   "Cross out 1 on the plate with 5.",
+   "So there are 3 equal groups of 4."
+  ],
+  "why": "Equal groups all have the same number.",
+  "say": [
+   "Pick a number.",
+   "Make every plate match it.",
+   "3 equal groups of 4"
+  ],
+  "answer": "3 equal groups of 4. Any number is right when all 3 plates match.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M263.16 137.28a21.56 21.56 0 1 0 43.12 0a21.56 21.56 0 1 0 -43.12 0z", "b"], ["paint", "M333.72 137.28a21.56 21.56 0 1 0 43.12 0a21.56 21.56 0 1 0 -43.12 0z", "b"], ["x", 509.77333333333337, 78.44, 47.12, 47.12]]}, {"k": "eq", "rows": ["3 equal groups of 4"]}]]}
  }
 }

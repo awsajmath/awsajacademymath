@@ -344,35 +344,20 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: how many counters are on the 5 plates altogether.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "There are 5 plates. 5 is the number of groups.",
-   "There are 0 counters on each plate.",
-   "Add all the groups: 0 + 0 + 0 + 0 + 0.",
-   "So 5 × 0 = 0. Circle a) 0."
+   "Draw 3 circles.",
+   "Put 1 counter in each circle. Do it again.",
+   "Stop at 12 counters. Each circle has 4.",
+   "So 12 is 3 equal groups of 4."
   ],
-  "why": "The groups are empty. The number of plates is not the number of counters.",
+  "why": "Equal groups have the same number in each group.",
   "say": [
-   "5 groups of 0.",
-   "All the plates are empty.",
-   "0 altogether."
+   "Every group must have the same number.",
+   "3 equal groups of 4"
   ],
-  "answer": "a) 0. 5 groups of 0 is 0.",
-  "pic": {
-   "fp": "2t7g3c",
-   "make": [
-    ["Put out 5 plates.", {"k": "gk", "p": [["grp", 5, 0, {"k": "ring"}]]}],
-    ["First, put 1 counter on each plate. How many counters altogether?", {"k": "gk", "p": [["grp", 5, 1, {"k": "ring"}], ["t", "altogether: ?", "n", 26]]}],
-    ["5 plates with 1 counter: 5 counters altogether.", {"k": "gk", "p": [["grp", 5, 1, {"k": "ring"}], ["t", "altogether: 5", "n", 26]]}],
-    ["Now take the counters off. 0 on each plate. How many counters altogether?", {"k": "gk", "p": [["grp", 5, 0, {"k": "ring"}], ["t", "altogether: ?", "n", 26]]}]
-   ],
-   "see": [
-    ["Look at the 5 plates. Each plate is 1 group.", {"k": "own"}],
-    ["How many counters are on each plate? Write the number under each plate.", {"k": "own", "marks": [["t", 37, 88, "?", "b", 30], ["t", 119, 88, "?", "b", 30], ["t", 201, 88, "?", "b", 30], ["t", 283, 88, "?", "b", 30], ["t", 365, 88, "?", "b", 30]], "crop": [-3, -2, 408, 108]}],
-    ["There are 0 counters on each plate. This is 5 groups of 0.", {"k": "own", "marks": [["t", 37, 88, "0", "b", 30], ["t", 119, 88, "0", "b", 30], ["t", 201, 88, "0", "b", 30], ["t", 283, 88, "0", "b", 30], ["t", 365, 88, "0", "b", 30]], "crop": [-3, -2, 408, 108]}],
-    ["So count all the counters, not the plates. Circle a, b, c or d.", [{"k": "own", "marks": [["t", 37, 88, "0", "b", 30], ["t", 119, 88, "0", "b", 30], ["t", 201, 88, "0", "b", 30], ["t", 283, 88, "0", "b", 30], ["t", 365, 88, "0", "b", 30]], "crop": [-3, -2, 408, 108], "h": 160}, {"k": "cards", "items": ["a) 0", "b) 1", "c) 5", "d) 50"]}]]
-   ]
-  }
+  "answer": "3 equal groups of 4 · 2 equal groups of 6. 4 groups of 3 and 6 groups of 2 also work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 equal groups of ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 equal groups of ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3 equal groups of ?"]}], {"k": "own"}, [{"k": "own", "marks": [["oval", 30.0, 9.0, 100.0, 100.0, "b"], ["paint", "M51.65 42.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M85.4 42.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M51.65 75.88a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M85.4 75.88a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["oval", 184.0, 9.0, 100.0, 100.0, "b"], ["paint", "M205.65 42.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M239.4 42.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M205.65 75.88a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M239.4 75.88a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["oval", 30.0, 121.0, 100.0, 100.0, "b"], ["paint", "M51.65 154.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M85.4 154.12a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M51.65 187.88a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["paint", "M85.4 187.88a11.48 11.48 0 1 0 22.95 0a11.48 11.48 0 1 0 -22.95 0z", "r"], ["oval", 335.0, 44.0, 142.0, 142.0, "b"], ["paint", "M363.19 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M395.14 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M427.09 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M363.19 130.97a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M395.14 130.97a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M427.09 130.97a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["oval", 489.0, 44.0, 142.0, 142.0, "b"], ["paint", "M517.19 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M549.14 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M581.09 99.03a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M517.19 130.97a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M549.14 130.97a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"], ["paint", "M581.09 130.97a10.86 10.86 0 1 0 21.73 0a10.86 10.86 0 1 0 -21.73 0z", "r"]]}, {"k": "eq", "rows": ["3 equal groups of 4", "2 equal groups of 6"]}]]}
  },
  "youdo-2": {
   "goal": "We decide: are the groups in A and in B equal?",
@@ -491,41 +476,21 @@
   "note": "4 groups of 2 can also be circled along the rows: 2 pairs in each row. The total is the same."
  },
  "youdo-7": {
-  "goal": "We find: how many more counters to draw.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "There are 5 groups of 3. We need 5 groups of 4.",
-   "3 + 1 = 4. Each group needs 1 more.",
-   "There are 5 groups. Draw 1 more in each group.",
-   "So 5 × 1 = 5. Faisal draws 5 more counters."
+   "The groups have 5, 3 and 4 counters.",
+   "Draw 2 more in the second group.",
+   "Draw 1 more in the third group.",
+   "So there are 3 equal groups of 5."
   ],
-  "why": "The number of groups stays the same. Only the number in each group changes.",
+  "why": "Groups are equal when they have the same number.",
   "say": [
-   "Each group needs 1 more.",
-   "5 groups.",
-   "5 more counters."
+   "Look at how many",
+   "are in each group now.",
+   "3 equal groups of 5"
   ],
-  "answer": "Draw 1 more in each row. That is 5 more counters.",
-  "pic": {
-   "fp": "1pk8qcm",
-   "make": [
-    ["Put out 5 rows of 3 counters. Each row is 1 group of 3.", {"k": "gk", "p": [["arr", 5, 3]]}],
-    ["We want 4 in each group. Look at the top row. 3 + ? = 4", {"k": "gk", "p": [["cu", [[3, "r"], [1, "e"]], {"per": 11, "lab": "3 + ? = 4"}]]}],
-    ["3 + 1 = 4. Add 1 counter to the top row.", {"k": "gk", "p": [["cu", [[3, "r"], [1, "b"]], {"per": 11, "lab": "3 + 1 = 4"}]]}],
-    ["Do the same for every row. How many new counters do you put down?", {"k": "gk", "p": [["col", ["cu", [[3, "r"], [1, "b"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}]]]}]
-   ],
-   "see": [
-    ["Look at the picture. There are 5 rows. Each row is a group of 3.", {"k": "own", "marks": [["ring", 3, 4, 98, 30]], "crop": [-45, -2, 230, 170], "h": 320}],
-    ["We need 5 groups of 4. Look at the top row. How many more does it need?", {"k": "own", "marks": [["ring", 3, 4, 130, 30], ["t", 115, 19, "?", "b", 28]], "crop": [-45, -2, 230, 170], "h": 320}],
-    ["1 more. 3 + 1 = 4. Draw 1 blue counter in the top row.", {"k": "own", "marks": [["ring", 3, 4, 130, 30], ["path", "M104,19 A11,11 0 1 1 126,19 A11,11 0 1 1 104,19", "b"], ["dot", 115, 19, "b"]], "crop": [-45, -2, 230, 170], "h": 320}],
-    ["So draw more counters in the other rows. Every row must have 4. Count the new counters.", {"k": "own", "marks": [["path", "M104,19 A11,11 0 1 1 126,19 A11,11 0 1 1 104,19", "b"], ["dot", 115, 19, "b"], ["t", 115, 147, "?", "b", 28]], "crop": [-45, -2, 230, 170], "h": 320}]
-   ],
-   "write": [
-    {"k": "own", "marks": [["ring", 3, 4, 98, 30]], "crop": [-45, -2, 230, 170], "h": 320},
-    {"k": "own", "marks": [["ring", 3, 4, 130, 30], ["path", "M104,19 A11,11 0 1 1 126,19 A11,11 0 1 1 104,19", "b"], ["dot", 115, 19, "b"]], "crop": [-45, -2, 230, 170], "h": 320},
-    {"k": "own", "marks": [["path", "M104,19 A11,11 0 1 1 126,19 A11,11 0 1 1 104,19", "b"], ["dot", 115, 19, "b"], ["t", 115, 147, "?", "b", 28]], "crop": [-45, -2, 230, 170], "h": 320},
-    {"k": "own", "marks": [["path", "M104,19 A11,11 0 1 1 126,19 A11,11 0 1 1 104,19", "b"], ["dot", 115, 19, "b"], ["t", 150, 19, "1", "b", 24], ["path", "M104,51 A11,11 0 1 1 126,51 A11,11 0 1 1 104,51", "b"], ["dot", 115, 51, "b"], ["t", 150, 51, "2", "b", 24], ["path", "M104,83 A11,11 0 1 1 126,83 A11,11 0 1 1 104,83", "b"], ["dot", 115, 83, "b"], ["t", 150, 83, "3", "b", 24], ["path", "M104,115 A11,11 0 1 1 126,115 A11,11 0 1 1 104,115", "b"], ["dot", 115, 115, "b"], ["t", 150, 115, "4", "b", 24], ["path", "M104,147 A11,11 0 1 1 126,147 A11,11 0 1 1 104,147", "b"], ["dot", 115, 147, "b"], ["t", 150, 147, "5", "b", 24]], "crop": [-45, -2, 230, 170], "h": 320}
-   ]
-  }
+  "answer": "3 equal groups of 5 · 3 equal groups of 3. Any 3 groups with the same number are right.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M335 41a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M281 95a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M508 68a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["x", 133, 169, 28, 28], ["x", 79, 223, 28, 28], ["x", 533, 169, 28, 28]]}, {"k": "eq", "rows": ["3 equal groups of 5", "3 equal groups of 3"]}]]}
  },
  "exit-1": {
   "goal": "We decide: are the groups in A and in B equal?",

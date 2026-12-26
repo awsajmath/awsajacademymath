@@ -28,6 +28,8 @@
   "245a7e7c2f": "*Notes first*, / then the coins. / 100 dh make QR 1. | 5, 6, then [7]. / The total is [QR 7].",
   "282268f19e": "*Notes first*. / 50 dh and 50 dh / make QR 1. | 5, then [6]. / The total is [QR 6].",
   "f3cfcc289d": "4 coins of 25 dh / make 100 dh. / That is *QR 1*. | QR 5 and QR 1 / is [QR 6]. / It is [false].",
-  "ea06048663": "*Notes first*. / 50 dh and 50 dh / make QR 1. | 10, 20, then [21]. / The total is [QR 21]."
+  "ea06048663": "*Notes first*. / 50 dh and 50 dh / make QR 1. | 10, 20, then [21]. / The total is [QR 21].",
+  "49dfd47ff9": "Make QR 1 with *coins*: 100 dh. | [QR 5, QR 1, 50 dh, / 50 dh] = QR 7",
+  "7e2677bab2": "Add the 2 *notes*. / The coins make QR 1. | QR [10] + QR [5] + 50 / dh + 50 dh = QR [16]"
  }
 }

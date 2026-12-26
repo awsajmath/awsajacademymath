@@ -29,6 +29,8 @@
   "66ab11294a": "The *midpoint* / is halfway. / The end is double. | 3,500 + 3,500 = [7,000]. / The end is [7,000].",
   "f424d7c7cb": "I use the *midpoint* / and the ends. / 9,800 is nearly 10,000. | A = [1,100]. / B = [3,200]. / C = [9,800].",
   "5176ff056b": "The *midpoint* / is halfway. / 4,500 is less than 5,000. | 4,500 is closer to [5,000] / than 2,500. / Just [left] of the midpoint.",
-  "cf874f8d4d": "The *midpoint* / is halfway. | The midpoint is [1,000]. / 1,500 is halfway / from [1,000] to 2,000."
+  "cf874f8d4d": "The *midpoint* / is halfway. | The midpoint is [1,000]. / 1,500 is halfway / from [1,000] to 2,000.",
+  "4196523f21": "Halfway from 0 to 5,000 is 2,500. | [3,000]",
+  "3aedc7c849": "The 2 halves / of the line are equal. | 0, midpoint [2,500], end [5,000]"
  }
 }

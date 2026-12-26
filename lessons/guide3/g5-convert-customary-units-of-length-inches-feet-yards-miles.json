@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "1 yard is 3 feet. 1 foot is 12 inches.",
+   "ask": "How many feet are in 2 yards?",
    "look_for": {
-    "right": "1",
-    "mistake": "Guesses without looking at the picture."
+    "right": "2 yards = 6 feet = 72 inches · 5 yards = 15 feet = 180 inches · 10 yards = 30 feet = 360 inches. Check: yards × 3 = feet. Feet × 12 = inches.",
+    "mistake": "Multiplies the yards by 12 to get inches."
    }
   },
   {
@@ -186,7 +186,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How many inches is 11 feet?",
    "look_for": {
-    "right": "1: 24 · 2: 9 · 3: 36 · 4: 6 · 5: 5 · 6: 1. 11 feet 2. 11 × 12 = 132 inches",
+    "right": "1: 24 · 2: 9 · 3: 36 · 4: 6 · 5: 5 · 6: 2 yards = 6 feet = 72 inches · 5 yards = 15 feet = 180 inches · 10 yards = 30 feet = 360 inches. Check: yards × 3 = feet. Feet × 12 = inches.",
     "mistake": "Using 10 inches in a foot: 110."
    }
   },
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Change 7 yards to feet first.",
-   "ask": "How many feet are left?",
+   "say": "Change 2 yards and 7 feet to inches.",
+   "ask": "How many inches are in 7 feet?",
    "look_for": {
-    "right": "16 feet (7 × 3 = 21, 21 − 5 = 16)",
-    "mistake": "Taking 5 from 7: 2."
+    "right": "2 yards < 74 inches < 7 feet · 2 yards < 80 inches < 7 feet · 2 yards < 83 inches < 7 feet. Any number between 72 and 84 works.",
+    "mistake": "Uses 24 inches for 2 yards. That is 2 feet."
    }
   },
   {

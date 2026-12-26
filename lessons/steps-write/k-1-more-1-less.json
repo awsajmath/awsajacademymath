@@ -290,35 +290,21 @@
   "box": ["37", "39"]
  },
  "youdo-8": {
-  "goal": "We find: the missing numbers.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "1 more than a number is 24.",
-   "Step back 1 from 24.",
-   "1 less than a number is 27.",
-   "Step forward 1 from 27.",
-   "So 1 more than 23 is 24. 1 less than 28 is 27."
+   "Pick a number with 9 ones: 29.",
+   "1 more than 29 is 30.",
+   "2 tens change to 3 tens.",
+   "So 1 more than 29 is 30."
   ],
-  "why": "23 is just before 24, and 28 is just after 27.",
+  "why": "9 ones and 1 more make a new ten.",
   "say": [
-   "Go back 1 from 24: 23.",
-   "Count on 1 from 27: 28."
+   "Find a number where 1",
+   "more makes a new ten.",
+   "1 more than 29 is 30."
   ],
-  "answer": "The missing numbers are 23 and 28.",
-  "pic": {
-   "fp": "1f7c34p",
-   "make": [
-    ["Lay a row of cards from 22. Turn 2 over.", {"k": "gk", "p": [["trk", ["22", "?", "24", "25", "26", "27", "?"], {"per": 7}]]}],
-    ["Find 24. Which card is just before it?", {"k": "gk", "p": [["trk", ["22", "?", "24", "25", "26", "27", "?"], {"per": 7, "now": 2}]]}],
-    ["Find 27. Which card is just after it?", {"k": "gk", "p": [["trk", ["22", "?", "24", "25", "26", "27", "?"], {"per": 7, "now": 5}]]}]
-   ],
-   "see": [
-    ["Find 24 and 27 on the track.", {"k": "own", "marks": [["fill", 57, 7, 44, 40, "w"], ["t", 79.0, 27.0, "?", "b", 26], ["fill", 307, 7, 44, 40, "w"], ["t", 329.0, 27.0, "?", "b", 26], ["ring", 106, 6, 46, 42], ["ring", 256, 6, 46, 42]]}],
-    ["24 is 1 more than the first number. Go back 1.", {"k": "own", "crop": [0, -50, 358, 106], "marks": [["fill", 57, 7, 44, 40, "w"], ["t", 79.0, 27.0, "?", "b", 26], ["fill", 307, 7, 44, 40, "w"], ["t", 329.0, 27.0, "?", "b", 26], ["ring", 107, 6, 44, 42], ["path", "M125.0 0 Q104.0 -40 83.0 0 M94.0 -5 L83.0 0 L84.0 -12", "r"], ["t", 104.0, -34, "back 1", "r", 18]]}],
-    ["27 is 1 less than the next number. Go on 1.", {"k": "own", "crop": [0, -50, 358, 106], "marks": [["fill", 57, 7, 44, 40, "w"], ["t", 79.0, 27.0, "?", "b", 26], ["fill", 307, 7, 44, 40, "w"], ["t", 329.0, 27.0, "?", "b", 26], ["ring", 257, 6, 44, 42], ["path", "M283.0 0 Q304.0 -40 325.0 0 M314.0 -5 L325.0 0 L324.0 -12", "r"], ["t", 304.0, -34, "on 1", "r", 18]]}],
-    ["So write the 2 missing numbers.", {"k": "gk", "p": [["eq", "1 more than [?] is 24", 38], ["eq", "1 less than [?] is 27", 38]]}]
-   ]
-  },
-  "fill": ["23", "28"]
+  "answer": "1 more than 29 is 30 · 1 more than 39 is 40. 19 and 20, and 49 and 50, also work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 more than 29 is ?."]}]], "write": [{"k": "eq", "rows": ["1 more than 29 is ?."]}, {"k": "eq", "rows": ["1 more than 29 is 30."]}, {"k": "eq", "rows": ["1 more than 29 is 30."]}, {"k": "eq", "rows": ["1 more than 29 is 30.", "1 more than 39 is 40."]}]}
  },
  "exit-1": {
   "goal": "We find: 1 more than 34, and which digit changed.",
@@ -484,5 +470,23 @@
    "1 more than 28 is 29."
   ],
   "answer": "1 more than 28 is 29."
+ },
+ "youdo-11": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Use cards 3 and 4. Make 34.",
+   "Just before 34 is 33.",
+   "Just after 34 is 35.",
+   "So 1 less is 33 and 1 more is 35."
+  ],
+  "why": "1 less is just before. 1 more is just after.",
+  "say": [
+   "Put 2 cards together",
+   "to make your number.",
+   "1 less: 33 · My number:",
+   "34 · 1 more: 35"
+  ],
+  "answer": "1 less: 33 · My number: 34 · 1 more: 35. There are 6 numbers: 23, 24, 32, 34, 42, 43.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1 less: ? · My number: 34 · 1 more: ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1 less: ? · My number: 34 · 1 more: ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["1 less: 33 · My number: 34 · 1 more: ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["1 less: 33 · My number: 34 · 1 more: 35"]}]]}
  }
 }

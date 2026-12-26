@@ -29,6 +29,8 @@
   "84ce5352fe": "Fewer: match 3 fourths = 0.75 only. Then 3 fifths, then 3 tenths.",
   "5ddd03e36e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "9d1fee9dda": "Smaller: 1 fourth = 25 hundredths first. Then count 25, 50, 75 for 3 fourths.",
-  "314bf17e65": "Give the first step: 20 × 5 = 100 is written. Student finds 11 × 5."
+  "314bf17e65": "Give the first step: 20 × 5 = 100 is written. Student finds 11 × 5.",
+  "58293ac088": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "7d480c3495": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

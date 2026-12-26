@@ -29,6 +29,8 @@
   "66985c1f76": "Fewer: compare Noor and Khalid only, 8 and 50. Then place Maryam.",
   "b2dc32821b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "90b332e828": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "fe30b8a67c": "Prerequisite first: 6 tens + 3 tens = 9 tens. Then 60 + 30."
+  "fe30b8a67c": "Prerequisite first: 6 tens + 3 tens = 9 tens. Then 60 + 30.",
+  "90ce21df01": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "f49e3062c6": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

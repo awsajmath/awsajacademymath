@@ -26,6 +26,8 @@
   "5fe98e4a76": "A foot is *smaller* / than a yard. / Smaller unit, more units. | 2 yards = [6] feet. / The number is [bigger].",
   "316379cf1c": "3 feet / is [1 yard]. | 3 feet and 1 yard / are [the same].",
   "505be11fd5": "A *smaller unit* / gives a greater number. | [Centimeters] give / the greater number.",
-  "fe1a03c3d3": "A *bigger unit*: / I need fewer. / 1 big cube is 2 small cubes. | [10] small cubes. / [5] big cubes."
+  "fe1a03c3d3": "A *bigger unit*: / I need fewer. / 1 big cube is 2 small cubes. | [10] small cubes. / [5] big cubes.",
+  "819c230949": "A *foot* is 12 inches, / so a foot is longer. | 1 [foot] > 1 [inch]",
+  "de5832bf6d": "2 inches is about 5 cm. | My line is [6] cm long."
  }
 }

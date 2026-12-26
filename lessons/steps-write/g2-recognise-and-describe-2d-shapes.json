@@ -506,5 +506,22 @@
     ["So circle the shape that is closed.", {"k": "own"}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick a triangle. It has 3 sides.",
+   "3 + 6 = 9, so I need 6 more sides.",
+   "A hexagon has 6 sides.",
+   "So a triangle and a hexagon have 9 sides."
+  ],
+  "why": "The number of straight sides tells the name.",
+  "say": [
+   "Think of 2 numbers",
+   "that add to 9.",
+   "triangle and hexagon"
+  ],
+  "answer": "Triangle and hexagon · square and pentagon. Any shape with 4 straight sides goes with a pentagon.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["triangle and ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["triangle and ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["triangle and ?"]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M20 174L140 174L20 54z", "r"], ["path", "M220 14L260 14L300 94L260 174L220 174L180 94z", "r"], ["path", "M380 94L460 94L460 174L380 174z", "b"], ["path", "M540 174L540 94L580 14L620 94L620 174z", "b"], ["t", 76.0, 242.0, "triangle", "r", 24], ["t", 240.0, 242.0, "hexagon", "r", 24], ["t", 420.0, 242.0, "square", "b", 24], ["t", 576.0, 242.0, "pentagon", "b", 24]]}, {"k": "eq", "rows": ["triangle and hexagon", "square and pentagon"]}]]}
  }
 }

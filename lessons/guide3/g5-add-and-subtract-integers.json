@@ -156,15 +156,24 @@
   },
   {
    "n": 18,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "About how much is 38,621 + 41,507?",
+   "say": "Pick 1 number. Subtract it from 75,000.",
+   "ask": "If one number is 41,382, how do you find the other?",
    "look_for": {
-    "right": "1: 12,039 · 2: 328,107 · 3: False. Estimate 40,000 + 40,000 = 80,000. 80,128.",
-    "mistake": "Accepting 70,128 without estimating."
+    "right": "41,382 + 33,618 = 75,000 · 50,999 + 24,001 = 75,000. Check: add the 2 numbers. The total is 75,000.",
+    "mistake": "Does not add the exchanged 1, so the total is too small."
    }
   },
   {
    "n": 19,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "About how much is 38,621 + 41,507?",
+   "look_for": {
+    "right": "1: 12,039 · 2: 328,107 · 3: False. Estimate 40,000 + 40,000 = 80,000. 80,128. · 4: 41,382 + 33,618 = 75,000 · 50,999 + 24,001 = 75,000. Check: add the 2 numbers. The total is 75,000.",
+    "mistake": "Accepting 70,128 without estimating."
+   }
+  },
+  {
+   "n": 20,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 46,729 + 28,456?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Add the money in, then subtract what is spent.",
    "ask": "How much is left?",
    "look_for": {
@@ -209,12 +218,21 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "9,999 is 1 less than 10,000.",
    "ask": "What is 72,000 + 9,999?",
    "look_for": {
     "right": "81,999 (+ 10,000 − 1)",
     "mistake": "Adding 10,000 and forgetting to take 1 away: 82,000."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Add 2 prices. Is the total QR 45,500 or less?",
+   "ask": "Which 2 things cost the least?",
+   "look_for": {
+    "right": "QR 23,900 + QR 17,680 = QR 41,580 · QR 23,900 + QR 21,300 = QR 45,200 · QR 17,680 + QR 21,300 = QR 38,980. Every pair with the car costs too much.",
+    "mistake": "Buys the car and the motorbike, but QR 46,130 is too much."
    }
   }
  ]

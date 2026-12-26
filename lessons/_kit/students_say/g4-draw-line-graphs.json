@@ -25,6 +25,8 @@
   "01ad7ddbdc": "I go *across* first, / then *up*. | (1, [3]), (2, [5]), / (3, [4]), (4, [8]).",
   "836ef5067e": "A scale has / *equal jumps*. / 20 to 40 skips one. | Ali missed [30]. / The jumps are [10s].",
   "21d1ac5fe3": "I *take away* 10 / each hour. | [40], [30], [20] liters. / 50 ÷ 10 = [5]. / Empty at hour [5].",
-  "abc1df06ed": "Each day is *1 point*. / Day goes across. / Distance goes up. | Day 1 is [8] km. / Titles: [day] / and [distance in km]."
+  "abc1df06ed": "Each day is *1 point*. / Day goes across. / Distance goes up. | Day 1 is [8] km. / Titles: [day] / and [distance in km].",
+  "2927b431e0": "Flat means the number does not change. | The points are 2, / 6, 6 and [3].",
+  "e7ca254844": "The *scale* must fit all the numbers. | [15], [40], [55], [80]"
  }
 }

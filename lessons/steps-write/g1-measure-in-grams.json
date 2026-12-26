@@ -77,20 +77,22 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "youdo-6": {
-  "goal": "We decide: which fruit is the lightest?",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Read A: 58 g. Read B: 85 g.",
-   "Read C: 38 g.",
-   "Compare the tens: 5, 8 and 3. 38 is the least.",
-   "So circle C. It is the lightest."
+   "Pick 10 g and 20 g: 30 g.",
+   "Pick 10 g and 50 g: 60 g.",
+   "Pick 20 g and 50 g: 70 g.",
+   "So the masses are 30 g, 60 g and 70 g."
   ],
-  "why": "Fewer grams means lighter. 38 g is the least mass.",
+  "why": "The mass is the 2 weights added together.",
   "say": [
-   "The lightest has the least mass.",
-   "C is the lightest: 38 g."
+   "Use 10 with 20,",
+   "then 10 with 50.",
+   "10 g + 20 g",
+   "= 30 g"
   ],
-  "answer": "C is the lightest: 38 g.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "answer": "10 g + 20 g = 30 g · 10 g + 50 g = 60 g · 20 g + 50 g = 70 g. There are 3 masses: 30 g, 60 g and 70 g.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["10 g + 20 g = 30 g", "10 g + 50 g = 60 g", "20 g + 50 g = 70 g"]}]]}
  },
  "warm-2": {
   "goal": "We find: < or > for 45 and 54.",
@@ -489,5 +491,22 @@
    ]
   },
   "fill": ["72"]
+ },
+ "youdo-8": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Both are more than 50 g.",
+   "Pick 60 g for A.",
+   "A is lighter, so B is more. Pick 80 g.",
+   "So A is 60 g and B is 80 g."
+  ],
+  "why": "The lighter thing has the smaller number of grams.",
+  "say": [
+   "Lighter means fewer grams.",
+   "A is 60 g.",
+   "B is 80 g."
+  ],
+  "answer": "A is 60 g. B is 80 g. Check: B is the greater number. Both are past 50.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A is ? g. B is ? g."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A is ? g. B is ? g."]}], [{"k": "own"}, {"k": "eq", "rows": ["A is 60 g. B is ? g."]}], {"k": "own"}, [{"k": "own", "marks": [["arrow", 160, 164, 124.73288486245161, 212.54101966249686, "r"], ["arrow", 480, 164, 422.9366090222908, 145.45898033750316, "r"]]}, {"k": "eq", "rows": ["A is 60 g. B is 80 g."]}]]}
  }
 }

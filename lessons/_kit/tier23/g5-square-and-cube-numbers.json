@@ -28,6 +28,8 @@
   "9222f8ca26": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "b7580ea884": "Give the first step: 9² = 9 × 9 is written. Student finds the answer.",
   "9c6a76b9d7": "Give the first step: 25 and 27 are written under the first line. Student writes the signs.",
-  "f5c041ee3e": "Act it out: put 9 counters in 3 rows of 3. Ask, is it a full square?"
+  "f5c041ee3e": "Act it out: put 9 counters in 3 rows of 3. Ask, is it a full square?",
+  "9a21ae4446": "Give the first number. The student finds the rest, then tries a different first number.",
+  "aa98df0f84": "Do 1 way together. Then the student makes a different one."
  }
 }

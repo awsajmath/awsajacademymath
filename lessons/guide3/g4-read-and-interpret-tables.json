@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "How many books on Tuesday?",
+   "say": "Read the price of each food first.",
+   "ask": "How much is left after 1 sandwich?",
    "look_for": {
-    "right": "QR 5 (6 + 6 + 3 = 15; 20 − 15 = 5)",
-    "mistake": "Reads the Monday row: writes 21."
+    "right": "2 sandwiches + 1 juice + 0 fruit cups = QR 15 · 1 sandwich + 3 juices + 0 fruit cups = QR 15 · 0 sandwiches + 1 juice + 3 fruit cups = QR 15. Also 5 juices. Ali can buy 0 of a food.",
+    "mistake": "Adds 1 price and forgets the other sandwich."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "How many books on Tuesday?",
    "look_for": {
-    "right": "1: 17 · 2: 25 (14 + 11) · 3: QR 5 (6 + 6 + 3 = 15; 20 − 15 = 5)",
+    "right": "1: 17 · 2: 25 (14 + 11) · 3: 2 sandwiches + 1 juice + 0 fruit cups = QR 15 · 1 sandwich + 3 juices + 0 fruit cups = QR 15 · 0 sandwiches + 1 juice + 3 fruit cups = QR 15. Also 5 juices. Ali can buy 0 of a food.",
     "mistake": "Reads the Monday row: writes 21."
    }
   },
@@ -219,6 +219,15 @@
   },
   {
    "n": 25,
+   "say": "Read the row across. Boys and girls make 28.",
+   "ask": "How many girls are there if 12 are boys?",
+   "look_for": {
+    "right": "4A: 12 boys, 16 girls 4B: 15 boys, 13 girls. Check: boys + girls = 28 in each class.",
+    "mistake": "Makes each column add to 28, not each row."
+   }
+  },
+  {
+   "n": 26,
    "say": "In a race, the smallest time wins.",
    "ask": "Who won the 50 m run?",
    "look_for": {

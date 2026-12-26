@@ -324,21 +324,20 @@
   "answer": "1/4 = 0.4 is false (1/4 = 0.25); 3/4 = 0.75 is true; 0.5 = 1/2 is true."
  },
  "youdo-7": {
-  "goal": "We find: how much Omar spends and how much is left.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "QR 1 is 100 dirhams.",
-   "1/4 of 100 dirhams: 100 ÷ 4 = 25 dirhams.",
-   "Take the part spent away from QR 1.",
-   "So Omar spends QR 0.25. QR 1 − QR 0.25 = QR 0.75 is left."
+   "Sara gets 1 fourth. That is 25 hundredths: 0.25.",
+   "3 fourths are left for Omar.",
+   "3 fourths are 75 hundredths: 0.75.",
+   "So Sara gets QR 0.25 and Omar gets QR 0.75."
   ],
-  "why": "A fourth of QR 1 is 25 dirhams, and 75 dirhams are left.",
+  "why": "The parts make 4 fourths, or 1 whole.",
   "say": [
-   "QR 1 is 100 dirhams.",
-   "1/4 is QR 0.25.",
-   "QR 0.75 is left."
+   "The 2 parts must make QR 1.",
+   "Sara: QR 0.25 Omar: QR 0.75"
   ],
-  "answer": "Omar spends QR 0.25, and QR 0.75 is left.",
-  "keep": [{"k": "bar", "rows": [{"parts": [[100, "100 dh", "r"]], "top": "QR 1"}]}, {"k": "bar", "rows": [{"parts": [[25, "25 dh", "r"], [25, "25 dh", "w"], [25, "25 dh", "w"], [25, "25 dh", "w"]], "top": "QR 1 = 100 dh"}]}, {"k": "bar", "rows": [{"parts": [[25, "spent", "r"], [75, "left: ?", "y", "d"]], "top": "QR 1 = 100 dh"}]}, {"k": "bar", "rows": [{"parts": [[25, "QR 0.25", "r"], [75, "left: QR 0.75", "g"]], "top": "QR 1"}]}]
+  "answer": "Sara: QR 0.25 Omar: QR 0.75 · Sara: QR 0.5 Omar: QR 0.5 · Sara: QR 0.75 Omar: QR 0.25. QR 0.50 is the same as QR 0.5.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Sara: QR 0.25 Omar: QR ?"]}]], "write": [{"k": "eq", "rows": ["Sara: QR 0.25 Omar: QR ?"]}, {"k": "eq", "rows": ["Sara: QR 0.25 Omar: QR ?"]}, {"k": "eq", "rows": ["Sara: QR 0.25 Omar: QR 0.75"]}, {"k": "eq", "rows": ["Sara: QR 0.25 Omar: QR 0.75", "Sara: QR 0.5 Omar: QR 0.5", "Sara: QR 0.75 Omar: QR 0.25"]}]}
  },
  "warm-0": {
   "goal": "We find: 7 × 6 = ?",
@@ -385,5 +384,21 @@
    "503 − 247 = 256."
   ],
   "answer": "503 − 247 = 256."
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick a fraction: 3 fourths.",
+   "1 fourth is 25 hundredths.",
+   "3 fourths are 75 hundredths.",
+   "So 3 fourths = 0.75."
+  ],
+  "why": "A fraction and a decimal can show the same amount.",
+  "say": [
+   "Think of a hundred square.",
+   "1/2 = 0.5"
+  ],
+  "answer": "1/2 = 0.5 · 3/4 = 0.75 · 39/100 = 0.39. Also 1 fourth = 0.25, or 25 hundredths = 0.25.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/? = ?"]}]], "write": [{"k": "eq", "rows": ["?/? = ?"]}, {"k": "eq", "rows": ["1/? = ?"]}, {"k": "eq", "rows": ["1/? = ?"]}, {"k": "eq", "rows": ["1/2 = 0.5", "3/4 = 0.75", "39/100 = 0.39"]}]}
  }
 }

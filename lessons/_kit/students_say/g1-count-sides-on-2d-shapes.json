@@ -26,6 +26,7 @@
   "3238d46b1d": "*1 stick* is 1 side. / Each shape needs 3 or more. | 5 + 5 + 5 = [15]. / [3 pentagons] use 15 sticks.",
   "f43d13c166": "I *count*, / I do not guess. | It has [6] sides. / It is a [hexagon]. / I circle [No].",
   "50ad8aca5c": "I *count*, / I do not guess. | It has [5] sides. / It is a [pentagon]. / I circle [No].",
-  "42f41c2ff5": "Each time the line turns, / a *new side* starts. | It has [6] sides."
+  "42f41c2ff5": "Each time the line turns, / a *new side* starts. | It has [6] sides.",
+  "9fc1218fd3": "Draw a shape. / Count its *sides*. / Then add 2. | [3] sides and [5] sides"
  }
 }

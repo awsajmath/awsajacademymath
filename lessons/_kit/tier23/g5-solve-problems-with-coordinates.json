@@ -26,6 +26,8 @@
   "4563f6682f": "Choice of 2: (0, 4) or (4, 0). Ask, which has y = 4?",
   "2350d6cc16": "Smaller: 0 to 3 first (3 units). Then start at −2.",
   "08dfff2bee": "Give the first step: x = −5 (same as A) is written. Student finds y from C.",
-  "823d8a461b": "Give the first step: x = 2 is written. Student writes y = 1."
+  "823d8a461b": "Give the first step: x = 2 is written. Student writes y = 1.",
+  "166ee49321": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "f14c0d675d": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

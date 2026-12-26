@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "The 3 angles add to 180°.",
+   "ask": "How much is left after the right angle?",
    "look_for": {
-    "right": "180 − 90 = 90",
-    "mistake": "Guesses without looking at the picture."
+    "right": "90° + 30° + 60° = 180° · 90° + 45° + 45° = 180° · 90° + 20° + 70° = 180°. Check: the other 2 angles add to 90°.",
+    "mistake": "Makes the 2 angles add to 180°, and forgets the 90°."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How do you find two equal angles when one is 90°?",
    "look_for": {
-    "right": "1: a = 180° − 110° = 70° · 2: b = 180° − 140° = 40° · 3: d = 180° − 110° = 70° · 4: 180 − 90 = 90; 90 ÷ 2 = 45°",
+    "right": "1: a = 180° − 110° = 70° · 2: b = 180° − 140° = 40° · 3: d = 180° − 110° = 70° · 4: 90° + 30° + 60° = 180° · 90° + 45° + 45° = 180° · 90° + 20° + 70° = 180°. Check: the other 2 angles add to 90°.",
     "mistake": "Writing 90° for each of the 2 equal angles."
    }
   },
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Find what x and y make together, then share it into parts.",
-   "ask": "What are x and y?",
+   "say": "Pick 2 angles. Then find the third.",
+   "ask": "If 2 angles are 50° and 60°, what is the third?",
    "look_for": {
-    "right": "x + y = 180 − 60 = 120; 3 equal parts: 40. x = 40°, y = 80°",
-    "mistake": "Splitting 120 into 2 equal parts: 60° and 60°."
+    "right": "50° + 60° + 70° = 180° · 30° + 60° + 90° = 180° · 20° + 60° + 100° = 180°. Also 20, 70, 90 and 30, 50, 100. Order does not matter.",
+    "mistake": "Uses 2 cards that add to 180° and forgets the third."
    }
   },
   {

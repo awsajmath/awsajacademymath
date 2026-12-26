@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "What percent come by car?",
+   "say": "All the students are 100%. Take away the car part.",
+   "ask": "What percent do not come by car?",
    "look_for": {
-    "right": "45% + 30% = 75%",
-    "mistake": "Guesses without looking at the picture."
+    "right": "Walk 50%, bus 30% · walk 60%, bus 20% · walk 45%, bus 35%. The 2 percents add to 80%. Walk is more than 40%.",
+    "mistake": "Makes walk and bus add to 100%."
    }
   },
   {
@@ -150,7 +150,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is 100% − 36%?",
    "look_for": {
-    "right": "1: 81 parts. 81%. · 2: 3 columns and 6 squares shaded. 64% not shaded. · 3: 45% + 30% = 75%. 100% − 75% = 25% by car.",
+    "right": "1: 81 parts. 81%. · 2: 3 columns and 6 squares shaded. 64% not shaded. · 3: Walk 50%, bus 30% · walk 60%, bus 20% · walk 45%, bus 35%. The 2 percents add to 80%. Walk is more than 40%.",
     "mistake": "Writes 74% not shaded for 2: does not exchange when taking 36 from 100."
    }
   },

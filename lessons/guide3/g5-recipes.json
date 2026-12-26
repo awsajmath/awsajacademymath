@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Check the sugar. Then check the eggs.",
+   "ask": "How many recipes can 8 eggs make?",
    "look_for": {
-    "right": "16",
-    "mistake": "Guesses without looking at the picture."
+    "right": "4, 8, 12 or 16 cakes. She has only 8 eggs.",
+    "mistake": "Uses only the sugar and says 24 cakes."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How much tea and milk for 12 cups?",
    "look_for": {
-    "right": "1: 200 g · 2: 400 g; 4 eggs · 3: × 3; 24 g tea; 1,200 mL milk · 4: 16 (200 ÷ 50 = 4; 4 × 4 = 16)",
+    "right": "1: 200 g · 2: 400 g; 4 eggs · 3: × 3; 24 g tea; 1,200 mL milk · 4: 4, 8, 12 or 16 cakes. She has only 8 eggs.",
     "mistake": "Multiplying only the tea."
    }
   },
@@ -219,6 +219,15 @@
   },
   {
    "n": 25,
+   "say": "Halve the recipe first. Then multiply.",
+   "ask": "How many cups for 3 people?",
+   "look_for": {
+    "right": "3 people: 2 cups · 12 people: 8 cups · 9 people: 6 cups. The people are 3, 9, 12, 15 and so on.",
+    "mistake": "Takes away 3 from both and gets 1 cup."
+   }
+  },
+  {
+   "n": 26,
    "say": "Find how many groups of 60 g are in 240 g.",
    "ask": "How many cookies can Amir make?",
    "look_for": {

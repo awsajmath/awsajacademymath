@@ -293,20 +293,21 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 6, 3, {"lab": "63"}], ["pv", ["Tens", "Ones"], [["6", "3"]]]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": "ends", "pts": [[63, "63", "r"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[63, "63", "r"]], "half": 50}, {"k": "gk", "p": [["nl", 0, 100, 10, {"l": [0], "m": {"63": "r", "100": "b"}, "j": [[63, 100, "", 1]]}]]}]
  },
  "youdo-6": {
-  "goal": "We find: the smallest and the greatest whole numbers that round to 400.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Halfway between 300 and 400 is 350. 350 rounds up to 400.",
-   "349 rounds down to 300, so 350 is the smallest.",
-   "Halfway between 400 and 500 is 450. 449 rounds to 400.",
-   "So the smallest is 350 and the greatest is 449."
+   "Make 834. It has 3 tens, so it rounds to 800.",
+   "Make 843. It has 4 tens, so it rounds to 800.",
+   "Both are closer to 800 than to 900.",
+   "So 834 and 843 round to 800."
   ],
-  "why": "350 is halfway and rounds up to 400; 450 is halfway and rounds up to 500, so 449 is the last.",
+  "why": "Numbers less than halfway go down to the hundred.",
   "say": [
-   "The smallest is 350.",
-   "The greatest is 449."
+   "Look at the tens.",
+   "5 tens or more goes up.",
+   "834 and 843 round to 800."
   ],
-  "answer": "The smallest is 350. The greatest is 449.",
-  "keep": [0, 1, 3, {"k": "gk", "p": [["nl", 300, 500, 10, {"l": [300, 500], "m": {"350": "b", "400": "r", "449": "b"}}], ["eq", "smallest {b:350}     greatest {b:449}", 32]]}]
+  "answer": "834 and 843 round to 800 · 384 and 438 round to 400. These are the only 2 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["834 and ? round to 800."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["834 and ? round to 800."]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["834 and 843 round to 800.", "384 and 438 round to 400."]}]]}
  },
  "youdo-7": {
   "goal": "We decide: is Omar right that 40 cannot be rounded to the nearest 100?",
@@ -490,5 +491,22 @@
   "answer": "No. 842 rounds to 800.",
   "ask": "Aisha says 842 rounded to the nearest 100 is 840. Is Aisha correct? {Yes|*No} // 842 rounds to [800]",
   "pic": {"fp": "13pjdte", "first": true, "make": [["Make a paper strip from 800 to 900.", {"k": "line", "lo": 800, "hi": 900, "step": 10, "pts": [], "lab": "ends"}], ["Fold it in half. The fold is halfway: 850.", {"k": "line", "lo": 800, "hi": 900, "step": 10, "pts": [], "lab": [800, 850, 900], "half": 850}], ["Put a counter on 842. Is it before or after the fold?", {"k": "line", "lo": 800, "hi": 900, "step": 10, "pts": [[842, "842", "r"]], "lab": [800, 850, 900], "half": 850}]], "see": [["Read what Aisha says. Is 840 a hundred? Hundreds end in 00.", {"k": "cards", "items": [["840", "ends in ?"], ["800", "ends in 00"], ["900", "ends in 00"]]}], ["Draw a line from 800 to 900. These are the 2 hundreds.", {"k": "line", "lo": 800, "hi": 900, "step": 10, "pts": [], "lab": "ends"}], ["Mark halfway: 850. Mark 842.", {"k": "line", "lo": 800, "hi": 900, "step": 10, "pts": [[842, "842", "r"]], "lab": [800, 850, 900], "half": 850}], ["Is 842 before or after halfway? Which hundred is nearer?", "="], ["So write the nearer hundred. Circle Yes or No.", [{"k": "line", "lo": 800, "hi": 900, "step": 10, "pts": [[842, "842", "r"]], "lab": [800, 850, 900], "half": 850}, {"k": "cards", "items": ["Yes", "No"]}]]], "write": [{"k": "cards", "items": [["840", "ends in 40"], ["800", "ends in 00"], ["900", "ends in 00"]], "dim": [0]}, {"k": "line", "lo": 800, "hi": 900, "step": 10, "pts": [[842, "842", "r"]], "lab": "ends"}, {"k": "line", "lo": 800, "hi": 900, "step": 10, "pts": [[842, "842", "r"]], "lab": [800, 850, 900], "half": 850}, {"k": "line", "lo": 800, "hi": 900, "step": 10, "pts": [[842, "842", "r"]], "lab": [800, 850, 900], "half": 850, "jumps": [[842, 800, ""]], "ring": [800]}]}
+ },
+ "youdo-11": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Write 5 in the ones.",
+   "Try 575. It is between 500 and 600.",
+   "Halfway is 550. 575 is past halfway.",
+   "So 575 rounds to 600."
+  ],
+  "why": "Numbers from 550 to 649 round to 600.",
+  "say": [
+   "575 is past 550,",
+   "so it rounds to 600.",
+   "575"
+  ],
+  "answer": "575 · 615 · 645. The smallest is 555. The greatest is 645.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["575"]}, {"k": "eq", "rows": ["575"]}, {"k": "eq", "rows": ["575", "615", "645"]}]}
  }
 }

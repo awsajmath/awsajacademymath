@@ -381,23 +381,21 @@
   "answer": "It is an octagon."
  },
  "youdo-7": {
-  "goal": "We find: where to draw the rectangle, the triangle and the square.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Draw a rectangle in the middle of the space.",
-   "Above means higher up the page.",
-   "Draw a triangle above the rectangle.",
-   "Below means lower down the page.",
-   "Draw a square below the rectangle.",
-   "So: rectangle in the middle, triangle above, square below."
+   "Draw 4 dots.",
+   "Join them with 4 straight lines.",
+   "Check: it is not a square or a rectangle.",
+   "So a kite is one answer."
   ],
-  "why": "The triangle is higher than the rectangle and the square is lower, as the sentences say.",
+  "why": "Any closed shape with 4 straight sides works.",
   "say": [
-   "I read one sentence,",
-   "then I draw.",
-   "Rectangle in the middle.",
-   "Triangle above. Square below."
+   "Put 4 dots.",
+   "Join them with straight lines.",
+   "A kite is one answer."
   ],
-  "answer": "A rectangle is in the middle, a triangle is above it and a square is below it."
+  "answer": "A kite is one answer. Check: 4 straight sides, not all square corners.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M129.09 14L238.18 123.09L129.09 286.73L20 123.09z", "r"], ["path", "M401.82 68.55L510.91 68.55L620 232.18L292.73 232.18z", "b"]]}]}
  },
  "warm-0": {
   "goal": "We find: 10 − 3 = ?",

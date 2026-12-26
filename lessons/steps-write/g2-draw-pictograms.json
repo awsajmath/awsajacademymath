@@ -460,74 +460,39 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: how many children voted, and how many more chose apple than melon.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Count each row: apple 8, banana 4, grapes 6, melon 3.",
-   "For question 1, add: 8 + 4 = 12. 12 + 6 = 18. Then add 3.",
-   "For question 2, take the melon votes away from the apple votes.",
-   "So 18 + 3 = 21 children voted. 8 − 3 = 5 more chose apple."
+   "Pick a key: 1 circle = 5 children.",
+   "Count in 5s to 20: 5, 10, 15, 20.",
+   "That is 4 circles.",
+   "So the key is 5 and I draw 4 circles."
   ],
-  "why": "All the children means add every row. How many more means find the difference.",
+  "why": "The key tells how many each circle shows.",
   "say": [
-   "Add every row.",
-   "How many more means subtract.",
-   "21 children. 5 more for apple."
+   "If 1 circle is 5 children,",
+   "4 circles are 20.",
+   "1 circle = 5 children.",
+   "Draw 4 circles."
   ],
-  "answer": "21 children voted. 5 more children chose apple than melon.",
-  "pic": {
-   "fp": "xpoc1i",
-   "make": [
-    ["Make a tower of cubes for each row: 8, 4, 6 and 3.", {"k": "bar", "rows": [{"lab": "apple", "n": [8, 1, "", "b"]}, {"lab": "banana", "n": [4, 1, "", "y"]}, {"lab": "grapes", "n": [6, 1, "", "p"]}, {"lab": "melon", "n": [3, 1, "", "g"]}]}],
-    ["Join apple and banana: 8 + 4 = ?", {"k": "bar", "rows": [{"top": "?", "parts": [[8, "8", "b"], [4, "4", "y"]]}, {"parts": [[6, "6", "p"]]}, {"parts": [[3, "3", "g"]]}]}],
-    ["Join apple and banana: 8 + 4 = 12. Then join the other towers too. Count all the cubes.", {"k": "bar", "rows": [{"top": "12", "parts": [[8, "8", "b"], [4, "4", "y"]]}, {"parts": [[6, "6", "p"]]}, {"parts": [[3, "3", "g"]]}]}],
-    ["Put apple next to melon. Find the extra apple cubes.", {"k": "bar", "rows": [{"lab": "apple", "n": [8, 1, "", "b"]}, {"lab": "melon", "n": [3, 1, "", "g"]}]}]
-   ],
-   "see": [
-    ["Look at the key. 1 square is 1 vote. Each child has 1 vote.", {"k": "own", "marks": [["path", "M305,2 h243 v56 h-243 Z", "r"]], "crop": [-2, -2, 554, 376]}],
-    ["Count each row. How many votes?", {"k": "own", "marks": [["t", 576, 158, "?", "r", 26], ["t", 576, 218, "?", "r", 26], ["t", 576, 278, "?", "r", 26], ["t", 576, 338, "?", "r", 26]], "crop": [-2, -2, 608, 376]}],
-    ["Apple has 8 votes, banana 4, grapes 6 and melon 3.", {"k": "own", "marks": [["t", 576, 158, "8", "r", 26], ["t", 576, 218, "4", "r", 26], ["t", 576, 278, "6", "r", 26], ["t", 576, 338, "3", "r", 26]], "crop": [-2, -2, 608, 376]}],
-    ["Question 1 asks for all the children. Jump 8, then 4. 8 + 4 = ?", [{"k": "own", "marks": [["t", 576, 158, "8", "r", 26], ["t", 576, 218, "4", "r", 26], ["t", 576, 278, "6", "r", 26], ["t", 576, 338, "3", "r", 26]], "crop": [-2, -2, 608, 376], "h": 170}, {"k": "line", "lo": 0, "hi": 22, "step": 1, "lab": [0, 8], "ask": [12], "jumps": [[0, 8, "apple"], [8, 12, "banana"]]}]],
-    ["8 + 4 = 12. Jump 6 more, then 3 more. Where do you land?", [{"k": "own", "marks": [["t", 576, 158, "8", "r", 26], ["t", 576, 218, "4", "r", 26], ["t", 576, 278, "6", "r", 26], ["t", 576, 338, "3", "r", 26]], "crop": [-2, -2, 608, 376], "h": 170}, {"k": "line", "lo": 0, "hi": 22, "step": 1, "lab": [0, 8, 12], "ask": [21], "jumps": [[0, 8, "apple"], [8, 12, "banana"], [12, 18, "grapes"], [18, 21, "melon"]]}]],
-    ["Question 2 is about apple and melon. Match the 2 rows. The squares after the red line are extra.", {"k": "own", "marks": [["t", 576, 158, "8", "r", 26], ["t", 576, 338, "3", "r", 26], ["line", 288.0, 130, 288.0, 366, "r"], ["path", "M290.0,134 h244.0 v48 h-244.0 Z", "g"]], "crop": [-2, -2, 608, 376]}],
-    ["So write the 2 answers.", [{"k": "own", "marks": [["t", 576, 158, "8", "r", 26], ["t", 576, 218, "4", "r", 26], ["t", 576, 278, "6", "r", 26], ["t", 576, 338, "3", "r", 26]], "crop": [-2, -2, 608, 376], "h": 200}, {"k": "eq", "rows": ["8 + 4 + 6 + 3 = ?", "8 − 3 = ?"]}]]
-   ]
-  }
+  "answer": "1 circle = 5 children. Draw 4 circles · 1 circle = 10 children. Draw 2 circles. Also 1 circle = 1, 2, 4 or 20 children.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1 circle = 5 children. Draw ? circles."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1 circle = 5 children. Draw ? circles."]}], [{"k": "own"}, {"k": "eq", "rows": ["1 circle = 5 children. Draw ? circles."]}], {"k": "own"}, [{"k": "own", "marks": [["t", 157.0, 47, "1 circle = 5 children", "k", 23], ["paint", "M38 141a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M100 141a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M162 141a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M224 141a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["t", 483.0, 47, "1 circle = 10 children", "k", 23], ["paint", "M426 141a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "b"], ["paint", "M488 141a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "b"]]}, {"k": "eq", "rows": ["1 circle = 5 children. Draw 4 circles.", "1 circle = 10 children. Draw 2 circles."]}]]}
  },
  "youdo-7": {
-  "goal": "We find: how many circles to draw for red, blue and green.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Red is 10 people. 10 is 2 groups of 5.",
-   "Blue is twice as many: 10 + 10 = 20. 20 is 4 groups of 5.",
-   "Green is half as many: 10 ÷ 2 = 5. 5 is 1 group of 5.",
-   "So draw red 2 circles, blue 4 circles and green 1 circle."
+   "Pick 4 cats. Draw 2 circles.",
+   "Twice as many dogs: 8 dogs. Draw 4 circles.",
+   "7 fish: 3 circles are 6 fish. Half a circle is 1.",
+   "So draw 2 circles, 4 circles, and 3 and a half circles."
   ],
-  "why": "Twice as many means 2 times. Half as many means 1 of 2 equal parts.",
+  "why": "Each circle is 2 pets, so half a circle is 1 pet.",
   "say": [
-   "Twice as many: double 10.",
-   "Half as many: half of 10.",
-   "Count in 5s for the circles."
+   "Half a circle is 1 pet.",
+   "Draw 2 circles, 4 circles,",
+   "and 3 and a half circles."
   ],
-  "answer": "Red has 2 circles, blue has 4 circles and green has 1 circle.",
-  "pic": {
-   "fp": "nrj3tm",
-   "make": [
-    ["Make red with 10 cubes. Blue is twice as many: make 10 and 10 more.", {"k": "bar", "rows": [{"lab": "red", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]], "under": [[0, 9, "10"]]}, {"lab": "blue", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "under": [[0, 9, "10"], [10, 19, "10 more"]]}]}],
-    ["Green is half as many as red. Share 10 cubes into 2 equal parts. Take 1 part: 5.", {"k": "bar", "rows": [{"lab": "red", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]], "under": [[0, 9, "10"]]}, {"lab": "blue", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "under": [[0, 9, "10"], [10, 19, "10 more"]]}, {"lab": "green", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w", "d"], [1, "", "w", "d"], [1, "", "w", "d"], [1, "", "w", "d"], [1, "", "w", "d"]], "under": [[0, 4, "5"]]}]}],
-    ["1 circle = 5 people. Break red into towers of 5. Put 1 paper circle on each tower. Then do blue and green.", {"k": "own", "crop": [-2, -2, 408, 260], "marks": [["fill", -10, 63, 424, 269, "w"], ["path", "M157.0,224 h26 v26 h-26 Z", "r"], ["path", "M157.0,198 h26 v26 h-26 Z", "r"], ["path", "M157.0,172 h26 v26 h-26 Z", "r"], ["path", "M157.0,146 h26 v26 h-26 Z", "r"], ["path", "M157.0,120 h26 v26 h-26 Z", "r"], ["path", "M152.0,96 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["path", "M221.0,224 h26 v26 h-26 Z", "r"], ["path", "M221.0,198 h26 v26 h-26 Z", "r"], ["path", "M221.0,172 h26 v26 h-26 Z", "r"], ["path", "M221.0,146 h26 v26 h-26 Z", "r"], ["path", "M221.0,120 h26 v26 h-26 Z", "r"], ["path", "M132,2 h270 v56 h-270 Z", "r"]]}]
-   ],
-   "see": [
-    ["Look at the key. 1 circle is 5 people.", {"k": "own", "marks": [["path", "M132,2 h270 v56 h-270 Z", "r"]], "crop": [-2, -2, 408, 333]}],
-    ["Red is 10. Blue is twice as many, 10 and 10. Green is half of red, 5.", [{"k": "own", "h": 150, "crop": [-2, -2, 408, 333]}, {"k": "bar", "rows": [{"lab": "red", "parts": [[10, "10", "r"]]}, {"lab": "blue", "parts": [[10, "10", "b"], [10, "10", "b"]]}, {"lab": "green", "parts": [[5, "5", "g"], [5, "", "w", "d"]]}]}]],
-    ["Do the red row. Draw 1 circle for every 5. Count in 5s to 10.", {"k": "own", "marks": [["path", "M3,129 h398 v58 h-398 Z", "r"], ["path", "M148.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 166.0, 158, "5", "n", 18], ["t", 220.8, 158, "?", "r", 24]], "crop": [-2, -2, 408, 333]}],
-    ["So count in 5s for blue and for green. Finish every row.", {"k": "own", "marks": [["path", "M148.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 166.0, 158, "5", "n", 18], ["t", 220.8, 158, "?", "r", 24], ["t", 166.0, 218, "?", "r", 24], ["t", 166.0, 278, "?", "r", 24]], "crop": [-2, -2, 408, 333]}]
-   ],
-   "write": [
-    [{"k": "own", "h": 150, "crop": [-2, -2, 408, 333]}, {"k": "bar", "rows": [{"lab": "red", "parts": [[10, "10", "r"]]}, {"lab": "blue", "parts": [[10, "10", "b"], [10, "10", "b"]]}, {"lab": "green", "parts": [[5, "5", "g"], [5, "", "w", "d"]]}]}],
-    [{"k": "own", "h": 150, "crop": [-2, -2, 408, 333]}, {"k": "bar", "rows": [{"lab": "red", "parts": [[10, "10", "r"]]}, {"lab": "blue", "parts": [[10, "10", "b"], [10, "10", "b"]]}, {"lab": "green", "parts": [[5, "5", "g"], [5, "", "w", "d"]]}]}],
-    [{"k": "own", "h": 150, "crop": [-2, -2, 408, 333]}, {"k": "bar", "rows": [{"lab": "red", "parts": [[10, "10", "r"]]}, {"lab": "blue", "parts": [[10, "10", "b"], [10, "10", "b"]]}, {"lab": "green", "parts": [[5, "5", "g"], [5, "", "w", "d"]]}]}],
-    {"k": "own", "marks": [["path", "M148,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 166, 158, "5", "n", 18], ["path", "M196.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 214.8, 158, "10", "n", 18], ["path", "M148,218 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 166, 218, "5", "n", 18], ["path", "M196.8,218 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 214.8, 218, "10", "n", 18], ["path", "M245.60000000000002,218 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 263.6, 218, "15", "n", 18], ["path", "M294.4,218 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 312.4, 218, "20", "n", 18], ["path", "M148,278 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 166, 278, "5", "n", 18]], "crop": [-2, -2, 408, 333]}
-   ]
-  }
+  "answer": "Draw 2 circles, 4 circles, and 3 and a half circles. 7 fish is 3 circles and a half circle.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M135 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M199 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M135 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M199 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M263 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M327 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M135 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M199 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M263 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M356.4 127a21 21 0 0 0 0 42z", "g"]]}]}
  },
  "exit-0": {
   "goal": "We find: the circles for each pet.",

@@ -165,21 +165,21 @@
   "answer": "Bars to 3, 6, 4 and 1: Red 3, Blue 6, Yellow 4 and Green 1."
  },
  "youdo-6": {
-  "goal": "We find: how tall to draw each bar.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Read the table: Blue 6, Yellow 7, Green 5 and Red 2.",
-   "The scale goes up in 1s.",
-   "Find each number on the scale.",
-   "Go across from each number to its bar. The top of the bar goes there.",
-   "So draw each bar from 0 up to its number: Blue 6, Yellow 7, Green 5 and Red 2."
+   "Pick Cat: 4 votes. Draw a bar up to 4.",
+   "Dog has 2 more: 4 + 2 = 6.",
+   "Fish has the fewest: 1 vote.",
+   "So draw Cat 4, Dog 6 and Fish 1."
   ],
-  "why": "Each row of the table gives the height of one bar.",
+  "why": "The height of a bar shows the number of votes.",
   "say": [
-   "Each row is one bar.",
-   "Blue 6 and Yellow 7.",
-   "Green 5 and Red 2."
+   "Each line up is 1 vote.",
+   "Draw Cat 4,",
+   "Dog 6 and Fish 1."
   ],
-  "answer": "Bars to 6, 7, 5 and 2: Blue 6, Yellow 7, Green 5 and Red 2."
+  "answer": "Draw Cat 4, Dog 6 and Fish 1. Dog is 2 more than Cat. Fish is the shortest.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M146.67 141h93.33v125h-93.33z", "b"], ["paint", "M313.33 78.5h93.33v187.5h-93.33z", "r"], ["paint", "M480 234.75h93.33v31.25h-93.33z", "g"]]}]}
  },
  "ido-2": {
   "goal": "We find: how tall to draw the Car bar.",
@@ -442,37 +442,21 @@
   "fill": ["5"]
  },
  "youdo-7": {
-  "goal": "We find: how many votes in all, and how many more chose Yellow than Red.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Read the bars: Blue 6, Yellow 7, Green 5, Red 2.",
-   "For question 1, add: 6 + 7 = 13. 13 + 5 = 18. Then add 2.",
-   "For question 2, take the Red votes away from the Yellow votes.",
-   "So 18 + 2 = 20 votes in all. 7 − 2 = 5 more chose Yellow."
+   "Pick 2 bars: Run 4 and Swim 6. That is 10 votes.",
+   "15 − 10 = 5 votes are left.",
+   "Draw Bike halfway between 4 and 6.",
+   "So Run 4, Swim 6 and Bike 5 make 15 votes."
   ],
-  "why": "In all means add every bar. How many more means find the difference.",
+  "why": "On this scale, halfway between 2 lines is 1 more.",
   "say": [
-   "In all means add.",
-   "How many more means subtract.",
-   "20 votes. 5 more for Yellow."
+   "An odd number ends",
+   "halfway between 2 lines.",
+   "Run 4, Swim 6",
+   "and Bike 5 make 15 votes."
   ],
-  "answer": "There are 20 votes in all. 5 more people chose Yellow than Red.",
-  "pic": {
-   "fp": "p6epw5",
-   "make": [
-    ["Make a tower of cubes for each color: 6, 7, 5 and 2.", {"k": "bar", "rows": [{"lab": "Blue", "n": [6, 1, "", "b"]}, {"lab": "Yellow", "n": [7, 1, "", "y"]}, {"lab": "Green", "n": [5, 1, "", "g"]}, {"lab": "Red", "n": [2, 1, "", "r"]}]}],
-    ["Join Blue and Yellow: 6 + 7 = ?", {"k": "bar", "rows": [{"top": "?", "parts": [[6, "6", "b"], [7, "7", "y"]]}, {"parts": [[5, "5", "g"]]}, {"parts": [[2, "2", "r"]]}]}],
-    ["Join Blue and Yellow: 6 + 7 = 13. Then join Green and Red too. Count all the cubes.", {"k": "bar", "rows": [{"top": "13", "parts": [[6, "6", "b"], [7, "7", "y"]]}, {"parts": [[5, "5", "g"]]}, {"parts": [[2, "2", "r"]]}]}],
-    ["Stand Yellow next to Red. Find the extra yellow cubes.", {"k": "bar", "rows": [{"lab": "Yellow", "n": [7, 1, "", "y"]}, {"lab": "Red", "n": [2, 1, "", "r"]}]}]
-   ],
-   "see": [
-    ["Look at the graph. How many votes does each bar show?", {"k": "own", "marks": [["t", 129, 54, "?", "r", 18], ["t", 223, 25, "?", "r", 18], ["t", 317, 83, "?", "r", 18], ["t", 411, 169, "?", "r", 18]]}],
-    ["Blue has 6, Yellow has 7, Green has 5 and Red has 2.", {"k": "own", "marks": [["t", 129, 62, "6", "r", 24], ["t", 223, 33, "7", "r", 24], ["t", 317, 91, "5", "r", 24], ["t", 411, 177, "2", "r", 24]]}],
-    ["Question 1 asks for all the votes. Jump 6, then 7. 6 + 7 = ?", [{"k": "own", "marks": [["t", 129, 62, "6", "r", 24], ["t", 223, 33, "7", "r", 24], ["t", 317, 91, "5", "r", 24], ["t", 411, 177, "2", "r", 24]], "h": 170}, {"k": "line", "lo": 0, "hi": 21, "step": 1, "lab": [0, 6], "ask": [13], "jumps": [[0, 6, "Blue"], [6, 13, "Yellow"]]}]],
-    ["6 + 7 = 13. Jump 5 more, then 2 more. Where do you land?", [{"k": "own", "marks": [["t", 129, 62, "6", "r", 24], ["t", 223, 33, "7", "r", 24], ["t", 317, 91, "5", "r", 24], ["t", 411, 177, "2", "r", 24]], "h": 170}, {"k": "line", "lo": 0, "hi": 21, "step": 1, "lab": [0, 6, 13], "ask": [20], "jumps": [[0, 6, "Blue"], [6, 13, "Yellow"], [13, 18, "Green"], [18, 20, "Red"]]}]],
-    ["Question 2 is about Yellow and Red. Draw a line from the top of Red to Yellow.", {"k": "own", "marks": [["t", 223, 33, "7", "r", 24], ["t", 411, 177, "2", "r", 24], ["line", 188, 190.5, 446, 190.5, "r"]]}],
-    ["The part of Yellow over the line is the extra part.", {"k": "own", "marks": [["t", 223, 33, "7", "r", 24], ["t", 411, 177, "2", "r", 24], ["line", 188, 190.5, 446, 190.5, "r"], ["path", "M188,46.8 h70 v143.7 h-70 Z", "r"], ["t", 223, 118, "?", "r", 28]]}],
-    ["So write the 2 answers.", [{"k": "own", "marks": [["t", 129, 62, "6", "r", 24], ["t", 223, 33, "7", "r", 24], ["t", 317, 91, "5", "r", 24], ["t", 411, 177, "2", "r", 24]], "h": 200}, {"k": "eq", "rows": ["6 + 7 + 5 + 2 = ?", "7 − 2 = ?"]}]]
-   ]
-  }
+  "answer": "Run 4, Swim 6 and Bike 5 make 15 votes. Check: the 3 bars add to 15.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M146.67 166h93.33v100h-93.33z", "b"], ["paint", "M313.33 116h93.33v150h-93.33z", "r"], ["paint", "M480 141h93.33v125h-93.33z", "g"]]}]}
  }
 }

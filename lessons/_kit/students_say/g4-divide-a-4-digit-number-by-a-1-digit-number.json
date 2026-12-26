@@ -28,6 +28,8 @@
   "0db4e985d3": "0 tens has no groups. / I write a *0*. | The tens digit is [0]. / 9,306 ÷ 3 = [3,102].",
   "1083d60372": "I *exchange* 1 thousand / for [10] hundreds. | 1 thousand = [10] hundreds.",
   "2632ac07b2": "0 tens has no groups. / I write a [0]. | The tens digit is [0]. / 9,306 ÷ 3 = [3,102].",
-  "bddfa0db52": "I *divide* each place, / thousands first. | 4,862 ÷ 2 = [2,431]."
+  "bddfa0db52": "I *divide* each place, / thousands first. | 4,862 ÷ 2 = [2,431].",
+  "2e64d58afb": "Look at the *thousands* first. | It can be 1, / 2, 3 or [4].",
+  "da23cffc30": "Multiply back to find the first number. | [2,424] ÷ [2] = 1,212"
  }
 }

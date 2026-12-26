@@ -35,6 +35,7 @@
   "d20e0233a8": "I write the *digits* first. / Then compare the tens. | [16], [67], [76].",
   "71a08bc738": "*Fewer tens* is less. / Same tens? / Compare the ones. | [56], [61], [65].",
   "234721e7e0": "*Fewer tens* is less. / Same tens? / Compare the ones. | [A] is the greatest, [37]. / [B] is the smallest, [14].",
-  "3488064b3b": "Same tens? / The *ones* decide. / 4 is less than 8. | [Aisha] has the fewest. / Noor has the most."
+  "3488064b3b": "Same tens? / The *ones* decide. / 4 is less than 8. | [Aisha] has the fewest. / Noor has the most.",
+  "c1b569a8f4": "The tens are the same, / so look at the ones. | [61] < [64] < [68]"
  }
 }

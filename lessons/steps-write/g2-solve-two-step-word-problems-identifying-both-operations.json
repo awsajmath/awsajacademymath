@@ -186,24 +186,20 @@
   "seePics": [{"k": "gk", "p": ["t", "Find how many shells Joud has now.", "k", 26]}, {"k": "story", "nums": ["36", "17", "20"], "q": "Find how many shells Joud has now."}, {"k": "bar", "rows": [{"parts": [[36, "36", "r"], [17, "17", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[36, "36", "r"], [17, "17", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["36 _ 17"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], {"k": "bar", "rows": [{"parts": [[20, "20", "g"], [33, "?", "o", "d"]], "top": "Step 1"}]}, [{"k": "bar", "rows": [{"parts": [[20, "20", "g"], [33, "?", "o", "d"]], "top": "Step 1"}]}, {"k": "eq", "rows": ["_ _ 20"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], {"k": "col", "op": "", "rows": ["36", "17"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "fit": true, "rows": [{"parts": [[36, "36", "r"], [17, "17", "b"]], "top": "?"}, {"parts": [[20, "20", "g"], [33, "?", "o", "d"]], "top": "Step 1"}]}, {"k": "eq", "rows": ["36 _ 17 = ?", "_ _ 20 = ?"]}]]
  },
  "youdo-4": {
-  "goal": "We find: how many seats are empty.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Read the story two times.",
-   "Circle 90, 38 and 27.",
-   "Draw a Put together bar. The whole is 90. The parts you know are 38 and 27. The other part is the ? box.",
-   "Step 1: the full seats are one part. Add: 38 + 27 = 65.",
-   "Step 2: the whole is 90. One part is 65. A part is missing.",
-   "So 90 − 65 = 25. Add, then subtract. 25 seats are empty."
+   "Pick 10 children who get on.",
+   "Step 1: 28 + 10 = 38.",
+   "Step 2: 38 to 30 is 8 less, so 8 get off.",
+   "So 28 + 10 − 8 = 30."
   ],
-  "why": "The children and adults fill some seats. The empty seats are the part left. Check: 65 + 25 = 90.",
+  "why": "Get on means add. Get off means subtract.",
   "say": [
-   "Step 1: 38 + 27 = 65.",
-   "Step 2: 90 − 65 = 25.",
-   "25 seats are empty."
+   "Pick how many get on first.",
+   "28 + 10 − 8 = 30"
   ],
-  "answer": "+, −. 38 + 27 = 65. 90 − 65 = 25.",
-  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"parts": [[65, "65", "y"], [25, "?", "o", "d"]], "top": "90"}]}, {"k": "eq", "rows": ["38 + 27 = 65"]}], [{"k": "bar", "rows": [{"parts": [[65, "65", "y"], [25, "?", "o", "d"]], "top": "90"}]}, {"k": "eq", "rows": ["90 − 65 = ?"]}], [{"k": "bar", "rows": [{"parts": [[65, "65", "y"], [25, "25", "g"]], "top": "90"}]}, {"k": "eq", "rows": ["90 − 65 = 25"]}]],
-  "seePics": [{"k": "gk", "p": ["t", "Find how many seats are empty.", "k", 26]}, {"k": "story", "nums": ["90", "38", "27"], "q": "Find how many seats are empty."}, {"k": "bar", "rows": [{"parts": [[38, "38", "r"], [27, "27", "b"], [25, "?", "o", "d"]], "top": "90"}]}, [{"k": "bar", "rows": [{"parts": [[38, "38", "r"], [27, "27", "b"], [25, "?", "o", "d"]], "top": "90"}]}, {"k": "eq", "rows": ["38 _ 27"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], [{"k": "bar", "rows": [{"parts": [[65, "Step 1", "y"], [25, "?", "o", "d"]], "top": "90"}]}, {"k": "eq", "rows": ["90 _ _"]}, {"k": "cards", "items": ["+", "−"], "w": 2}], {"k": "col", "op": "", "rows": ["38", "27"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[38, "38", "r"], [27, "27", "b"], [25, "?", "o", "d"]], "top": "90"}]}, {"k": "eq", "rows": ["38 _ 27 = ?", "90 _ _ = ?"]}]]
+  "answer": "28 + 10 − 8 = 30 · 28 + 5 − 3 = 30 · 28 + 12 − 10 = 30. 2 more children get on than get off.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["28 + 10 − ? = 30"]}]], "write": [{"k": "eq", "rows": ["28 + 10 − ? = 30"]}, {"k": "eq", "rows": ["28 + 10 − ? = 30"]}, {"k": "eq", "rows": ["28 + 10 − 8 = 30"]}, {"k": "eq", "rows": ["28 + 10 − 8 = 30", "28 + 5 − 3 = 30", "28 + 12 − 10 = 30"]}]}
  },
  "exit-0": {
   "goal": "We find: how many books are on the shelf now.",
@@ -441,5 +437,23 @@
    ]
   },
   "fill": ["45"]
+ },
+ "youdo-6": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick the prices 12 and 15.",
+   "Step 1: 12 + 15 = 27.",
+   "Step 2: 50 − 27 = 23.",
+   "So 23 dirhams are left. That is more than 10."
+  ],
+  "why": "We add what she spends. Then we subtract it.",
+  "say": [
+   "Step 1: add the 2 prices.",
+   "Step 2: subtract from 50.",
+   "12 + 15",
+   "= 27 50 − 27 = 23"
+  ],
+  "answer": "12 + 15 = 27 50 − 27 = 23 · 12 + 20 = 32 50 − 32 = 18 · 15 + 20 = 35 50 − 35 = 15. These are the only 3 ways. Order does not matter.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["12 + 15 = ? 50 − ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["12 + 15 = ? 50 − ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["12 + 15 = 27 50 − 27 = ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["12 + 15 = 27 50 − 27 = 23", "12 + 20 = 32 50 − 32 = 18", "15 + 20 = 35 50 − 35 = 15"]}]]}
  }
 }

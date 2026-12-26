@@ -28,6 +28,8 @@
   "d445a6e413": "Prerequisite first: 2 + 8 = 10 makes a new ten. So the tens must make 9: 4 and ?.",
   "e194a67111": "Give the first step: 37 and 63 is done. Student finds the pair for 45.",
   "9d156c1a2d": "Smaller: 50 dirhams first, how many more to 100? Then 57 dirhams.",
-  "9ce3c0f782": "Smaller: 30 and ? make 100 first (70). Then 34 and ?."
+  "9ce3c0f782": "Smaller: 30 and ? make 100 first (70). Then 34 and ?.",
+  "0d2cfb740f": "Give the first number. The student finds the rest, then tries a different first number.",
+  "5fcd1b7260": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

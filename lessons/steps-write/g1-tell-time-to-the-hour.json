@@ -394,39 +394,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: all the clocks that show a “to” time.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "A: the long hand is on 2, the right side. Past.",
-   "B: the long hand is on 8, the left side. To.",
-   "C: the long hand is on 11, the left side. To.",
-   "D: the long hand is on 5, the right side. Past.",
-   "So circle B and C."
+   "After half past, we say minutes to the next hour.",
+   "The next hour is 5 o'clock.",
+   "Put the minute hand on 8. Count in 5s to 12: 20.",
+   "So it is 20 minutes to 5."
   ],
-  "why": "When the long hand is on the left side, it is going to the next hour.",
+  "why": "After half past, we count the minutes to the next hour.",
   "say": [
-   "Look at the long hand.",
-   "Left side means “to”.",
-   "B and C."
+   "The minute hand",
+   "is between 6 and 12.",
+   "20 minutes to 5"
   ],
-  "answer": "B and C show a time “to” the hour.",
-  "pic": {
-   "fp": "zz9yc0",
-   "make": [
-    ["Fold a paper clock from 12 to 6. Left is the “to” half.", {"k": "own", "marks": [["fill", -20, -20, 260, 280, "w"], ["path", "M104 8A92 92 0 0 1 104 192A92 92 0 0 1 104 8Z", "n"], ["line", 104, 8, 104, 192, "g"], ["t", 60, 100, "to", "b", 44], ["t", 150, 100, "past", "n", 36], ["t", 104, 26, "12", "n", 28], ["t", 104, 176, "6", "n", 28]], "crop": [-6, -4, 220, 208]}],
-    ["Set clock A on a toy clock. Is the long hand on the “to” half?", {"k": "gk", "p": [["clk", 5, 10, {"lab": "A"}]]}],
-    ["Set clock B. Is the long hand on the “to” half?", {"k": "gk", "p": [["clk", 5, 40, {"lab": "B"}]]}],
-    ["Set clocks C and D. Look at the long hand each time.", {"k": "gk", "p": [["row", ["clk", 8, 55, {"lab": "C"}], ["clk", 8, 25, {"lab": "D"}], {"gap": 40}]]}]
-   ],
-   "see": [
-    ["Look at the 4 clocks: A, B, C and D.", {"k": "own"}],
-    ["Draw a line from 12 to 6. Right side: “past”. Left side: “to”.", {"k": "own", "marks": [["line", 104, 8, 104, 192, "g"], ["line", 328, 8, 328, 192, "g"], ["line", 552, 8, 552, 192, "g"], ["line", 776, 8, 776, 192, "g"]]}],
-    ["Look at A. Which side is the long hand on?", [{"k": "own", "marks": [["line", 104, 8, 104, 192, "g"], ["line", 328, 8, 328, 192, "g"], ["line", 552, 8, 552, 192, "g"], ["line", 776, 8, 776, 192, "g"], ["path", "M5 2H203V238H5Z", "o"]], "h": 130}, {"k": "own", "marks": [["line", 104, 8, 104, 192, "g"], ["path", "M90.1 99.9L146.4 67.4L153.4 79.6L97.1 112.1Z", "o"]], "crop": [-6, -6, 220, 250], "h": 230}]],
-    ["Look at B. Which side is the long hand on?", [{"k": "own", "marks": [["line", 104, 8, 104, 192, "g"], ["line", 328, 8, 328, 192, "g"], ["line", 552, 8, 552, 192, "g"], ["line", 776, 8, 776, 192, "g"], ["path", "M229 2H427V238H229Z", "o"]], "h": 130}, {"k": "own", "marks": [["line", 328, 8, 328, 192, "g"], ["path", "M341.9 100.1L285.6 132.6L278.6 120.4L334.9 87.9Z", "o"]], "crop": [218, -6, 220, 250], "h": 230}]],
-    ["Look at C. Which side is the long hand on?", [{"k": "own", "marks": [["line", 104, 8, 104, 192, "g"], ["line", 328, 8, 328, 192, "g"], ["line", 552, 8, 552, 192, "g"], ["line", 776, 8, 776, 192, "g"], ["path", "M453 2H651V238H453Z", "o"]], "h": 130}, {"k": "own", "marks": [["line", 552, 8, 552, 192, "g"], ["path", "M551.9 113.9L519.4 57.6L531.6 50.6L564.1 106.9Z", "o"]], "crop": [442, -6, 220, 250], "h": 230}]],
-    ["Look at D. Which side is the long hand on?", [{"k": "own", "marks": [["line", 104, 8, 104, 192, "g"], ["line", 328, 8, 328, 192, "g"], ["line", 552, 8, 552, 192, "g"], ["line", 776, 8, 776, 192, "g"], ["path", "M677 2H875V238H677Z", "o"]], "h": 130}, {"k": "own", "marks": [["line", 776, 8, 776, 192, "g"], ["path", "M776.1 86.1L808.6 142.4L796.4 149.4L763.9 93.1Z", "o"]], "crop": [666, -6, 220, 250], "h": 230}]],
-    ["So circle all the clocks with the long hand on the “to” side.", {"k": "own", "marks": [["line", 104, 8, 104, 192, "g"], ["line", 328, 8, 328, 192, "g"], ["line", 552, 8, 552, 192, "g"], ["line", 776, 8, 776, 192, "g"]]}]
-   ]
-  }
+  "answer": "20 minutes to 5 · 5 minutes to 5. 25, 15 and 10 minutes to 5 also work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? minutes to 5"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? minutes to 5"]}], [{"k": "own"}, {"k": "eq", "rows": ["? minutes to 5"]}], {"k": "own"}, [{"k": "own", "marks": [["line", 172.0, 134, 213.78119462962505, 183.7928888027336, "b"], ["line", 172.0, 134, 84.18502405625794, 184.70000000000005, "r"], ["line", 468.0, 134, 502.9244745425435, 188.82044397783756, "b"], ["line", 468.0, 134, 417.3, 46.1850240562579, "r"]]}, {"k": "eq", "rows": ["20 minutes to 5", "5 minutes to 5"]}]]}
  },
  "youdo-7": {
   "goal": "We find: how many minutes to 4.",
@@ -465,5 +447,22 @@
     [{"k": "own", "marks": [["path", "M100.0 -3.0A103 103 0 0 0 48.5 189.2", "g"], ["dot", 100.0, -3.0, "g"], ["dot", 48.5, 10.8, "g"], ["dot", 10.8, 48.5, "g"], ["dot", -3.0, 100.0, "g"], ["dot", 10.8, 151.5, "g"], ["dot", 48.5, 189.2, "g"], ["t", 31.1, -19.4, "5", "g", 26], ["t", -19.4, 31.1, "10", "g", 26], ["t", -37.9, 100.0, "15", "g", 26], ["t", -24, 168.9, "20", "g", 26], ["t", 31.1, 219.4, "25", "b", 26]], "crop": [-80, -52, 360, 304], "h": 250}, {"k": "gk", "p": [["eq", "{b:25} minutes to 4", 36]]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "The minute hand is on 10.",
+   "Count in 5s to 12: 5, 10. That is 10 minutes to.",
+   "We do not know the hour, so pick one: 4.",
+   "So it could be 10 minutes to 4."
+  ],
+  "why": "The minute hand tells the minutes and the hour hand tells the hour.",
+  "say": [
+   "The minute hand tells the minutes.",
+   "Pick any hour.",
+   "10 minutes to 4"
+  ],
+  "answer": "10 minutes to 4 · 10 minutes to 9 · 10 minutes to 12. Any hour from 1 to 12 works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["10 minutes to ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["10 minutes to ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["10 minutes to ?"]}], {"k": "own"}, [{"k": "own", "marks": [["line", 320.0, 134, 376.1910827962723, 160.20233222792336, "r"], ["line", 320.0, 134, 258.23592871831175, 139.4036560503548, "b"], ["line", 320.0, 134, 314.5963439496452, 72.23592871831178, "g"]]}, {"k": "eq", "rows": ["10 minutes to 4", "10 minutes to 9", "10 minutes to 12"]}]]}
  }
 }

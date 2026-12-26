@@ -27,6 +27,8 @@
   "72af6bead7": "Fewer: do 2 jumps only. Say: 3 thirds make 1 whole.",
   "eb9d5a61b0": "Prerequisite first: 1 eighth = 2 sixteenths. Then ask, where is 3 sixteenths?",
   "90a22e4c9e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "9474474971": "Smaller: 1 half = 2 fourths on 2 lines first. Then 3 fourths and eighths."
+  "9474474971": "Smaller: 1 half = 2 fourths on 2 lines first. Then 3 fourths and eighths.",
+  "33c4e748e8": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "0b29629f3c": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

@@ -25,6 +25,8 @@
   "e1fb7fed61": "Prerequisite first: double 2 = 4, half of 6 = 3, double 5 = 10. Then say each in tens.",
   "b21611ce4b": "Choice of 2: double what is 10, 5 or 20? Check with counters, then do the next one.",
   "15ca30d083": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "56d3443126": "Prerequisite first: double 5 is 10. Then double 6 is 2 more."
+  "56d3443126": "Prerequisite first: double 5 is 10. Then double 6 is 2 more.",
+  "6f14ae0935": "Do 1 way together. Then the student makes a different one.",
+  "82c6e479cf": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

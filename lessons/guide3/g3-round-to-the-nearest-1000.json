@@ -23,5 +23,5 @@
   {"n": 21, "say": "This is 3,260; look at the hundreds.", "ask": "How many hundreds are there?", "look_for": {"right": "3,000", "mistake": "Writes 4,000: sees the 6 tens and rounds up."}},
   {"n": 22, "say": "Find the 2 thousands each number is between.", "ask": "Does 938 round to 9,000?", "look_for": {"right": "8,600, 8,590 and 9,105", "mistake": "Circles 938: reads it as 9,380."}},
   {"n": 23, "say": "Round 2,463 three ways.", "ask": "Which digit do we check for the nearest 100?", "look_for": {"right": "2,460 · 2,500 · 2,000", "mistake": "Writes 3,000 to the nearest 1,000: looks at the 6 tens."}},
-  {"n": 24, "say": "Noor gets 3,000 when she rounds.", "ask": "Does 3,500 round to 3,000?", "look_for": {"right": "2,500, 2,950 and 3,499", "mistake": "Circles 3,500: thinks halfway rounds down to 3,000."}}
+  {"n": 24, "say": "7 hundreds goes up. 3 tens goes down.", "ask": "Which digit do you look at for the nearest 100?", "look_for": {"right": "2,730 rounds to 3,000 and to 2,700 · 5,620 rounds to 6,000 and to 5,600. Hundreds digit: 5 or more. Tens digit: 4 or less.", "mistake": "Looks at the hundreds both times."}}
  ]}

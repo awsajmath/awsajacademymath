@@ -165,15 +165,24 @@
   },
   {
    "n": 19,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What fraction chose grapes?",
+   "say": "The pie has 8 equal parts. A half is 4 parts.",
+   "ask": "How many parts are a fourth of the pie?",
    "look_for": {
-    "right": "1: a) banana · 2: 2/8 = 1/4 · 3: less than a fourth ( 1/8 ) · 4: 360 · 5: School A 10, School B 20. No: the totals are different, so 1/4 is a different number.",
-    "mistake": "Writes 2: counts the grape parts but does not write them out of 8 parts."
+    "right": "1 part is left for green. Red is 1, 2 or 3 parts. Blue is 3 or more.",
+    "mistake": "Colors 2 parts blue. That is exactly a fourth."
    }
   },
   {
    "n": 20,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What fraction chose grapes?",
+   "look_for": {
+    "right": "1: a) banana · 2: 2/8 = 1/4 · 3: less than a fourth ( 1/8 ) · 4: 360 · 5: School A 10, School B 20. No: the totals are different, so 1/4 is a different number. · 6: 1 part is left for green. Red is 1, 2 or 3 parts. Blue is 3 or more.",
+    "mistake": "Writes 2: counts the grape parts but does not write them out of 8 parts."
+   }
+  },
+  {
+   "n": 21,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "How many children have 1 TV?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Find each amount out of 40.",
    "ask": "Which sentences are true?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Add the fractions for 1 and 2 TVs.",
    "ask": "What fraction have fewer than 3 TVs?",
    "look_for": {
@@ -200,16 +209,16 @@
    }
   },
   {
-   "n": 23,
-   "say": "30 red counters is 2 parts.",
-   "ask": "How many yellow counters are there?",
+   "n": 24,
+   "say": "Find how many children are in 1 part.",
+   "ask": "What is 48 ÷ 8?",
    "look_for": {
-    "right": "45 (1 part = 15)",
-    "mistake": "Writing 30 by copying red."
+    "right": "12, 18, 24, 30 or 36 children: 2 to 6 parts.",
+    "mistake": "Writes every number from 11 to 39."
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Find 3/8 of each total.",
    "ask": "Where did more children choose football?",
    "look_for": {

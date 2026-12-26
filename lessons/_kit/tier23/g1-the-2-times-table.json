@@ -30,6 +30,8 @@
   "fb293cc08a": "Smaller: cover all but 2 columns, 2 × 2 = 4. Then 9 columns.",
   "3bae79d3c9": "Smaller: how many 2s make 6? Then 16.",
   "43ab648ea9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "f80eaa0355": "Smaller: 3 pairs first, 3 × 2 = 6. Then 7 pairs."
+  "f80eaa0355": "Smaller: 3 pairs first, 3 × 2 = 6. Then 7 pairs.",
+  "0aa179cb19": "Give the first number. The student finds the rest, then tries a different first number.",
+  "4881b2888f": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

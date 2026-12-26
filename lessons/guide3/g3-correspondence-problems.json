@@ -1,32 +1,266 @@
-{"slug": "g3-correspondence-problems",
+{
+ "slug": "g3-correspondence-problems",
  "slides": [
-  {"n": 1, "say": "Today we find all the combinations and multiply to count them.", "ask": "How many combinations do 3 shirts and 2 caps make?", "look_for": {"right": "3 × 2 = 6 combinations.", "mistake": "Says 5: adds 3 + 2."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 6 × 7?", "look_for": {"right": "1: 42 · 2: 2:25 · 3: QR 1 and 75 dh · 4: 30", "mistake": "Circles 5:10 for the clock: swaps the hands."}},
-  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is 2 × 3 × 5?", "look_for": {"right": "1: 42 · 2: 2:25 · 3: QR 1 and 75 dh · 4: 30", "mistake": "Writes 10 for 2 × 3 × 5: adds the numbers."}},
-  {"n": 4, "say": "Look at our path: today we find all the combinations and multiply to count them.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to use factor pairs to multiply.", "mistake": "Names today’s lesson, not last lesson."}},
-  {"n": 5, "say": "Show me what you already know.", "ask": "What is 5 × 4?", "look_for": {"right": "5: 6 · 6: 20 · 7: 3 × 2", "mistake": "Writes 9 for 5 × 4: adds instead of multiplies."}},
-  {"n": 6, "say": "Let's check what we know.", "ask": "Is 3 groups of 2 the same as 3 + 2?", "look_for": {"right": "5: 6 · 6: 20 · 7: 3 × 2", "mistake": "Circles 3 + 2 for problem 7: 3 + 2 is 5, not 3 groups of 2."}},
-  {"n": 7, "say": "For each shirt there are 2 caps, so we multiply.", "ask": "What is 3 × 2?", "look_for": {"right": "6 combinations.", "mistake": "Adds the shirts and caps: 3 + 2 = 5."}},
-  {"n": 8, "say": "I put each shirt with each cap in the table.", "ask": "How many combinations are in the table?", "look_for": {"right": "6", "mistake": "Writes 5: adds 3 + 2."}},
-  {"n": 9, "say": "I add 1 more cap, so each shirt gets 1 more.", "ask": "What is 3 × 3?", "look_for": {"right": "9", "mistake": "Writes 7: adds just 1 to 6."}},
-  {"n": 10, "say": "Each flavor goes with each sauce.", "ask": "What is 4 × 2?", "look_for": {"right": "8", "mistake": "Writes 6: adds 4 + 2."}},
-  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How many lines come from each cup?", "look_for": {"right": "Lulwa: 8", "mistake": "Saad: adds. It does not multiply."}},
-  {"n": 12, "say": "Fill every cell of the pizza table.", "ask": "What goes with thick?", "look_for": {"right": "thick + cheese, thick + olive, thick + corn · 6", "mistake": "Leaves the thick row empty and counts 3."}},
-  {"n": 13, "say": "Mo says 3 rides and 5 games make 8 choices.", "ask": "How many choices go with the first ride?", "look_for": {"right": "False · 15", "mistake": "Circles True: adds 3 + 5."}},
-  {"n": 14, "say": "There are 5 shirts and 2 shorts.", "ask": "How many shorts go with each shirt?", "look_for": {"right": "5 × 2 = 10", "mistake": "Writes 7: adds 5 + 2."}},
-  {"n": 15, "say": "In this problem we pair 2 shirts and 2 caps.", "ask": "How many combinations?", "look_for": {"right": "4", "mistake": "Writes 2."}},
-  {"n": 16, "say": "In this problem we count a full table.", "ask": "What is 2 × 5?", "look_for": {"right": "10", "mistake": "Writes 7."}},
-  {"n": 17, "say": "In this problem there are 4 shirts and 3 caps.", "ask": "How many combinations?", "look_for": {"right": "12", "mistake": "Writes 7."}},
-  {"n": 18, "say": "In this problem we find meals.", "ask": "How many meals?", "look_for": {"right": "6 × 2 = 12", "mistake": "Writes 8."}},
-  {"n": 19, "say": "In this problem we know the total: 12.", "ask": "How many caps?", "look_for": {"right": "3", "mistake": "Writes 8 (12 − 4)."}},
-  {"n": 20, "say": "In this problem we choose add or multiply.", "ask": "How many ice creams?", "look_for": {"right": "3 × 6 = 18", "mistake": "Circles 3 + 6."}},
-  {"n": 21, "say": "In this problem there are 3 sets.", "ask": "How many meals?", "look_for": {"right": "12", "mistake": "Writes 7 (adds)."}},
-  {"n": 22, "say": "In this problem the order changes.", "ask": "Are cheese + white bread and white bread + cheese the same combination?", "look_for": {"right": "same", "mistake": "Circles different."}},
-  {"n": 23, "say": "Let's check your answers.", "ask": "How many meals do 2 breads, 3 fillings and 2 drinks make?", "look_for": {"right": "1: 4 · 2: 10 · 3: 12 · 4: 6 × 2 = 12 · 5: 3 · 6: 3 × 6 = 18 · 7: 12 · 8: same", "mistake": "Writes 7 for box 7: adds 2 + 3 + 2."}},
-  {"n": 24, "say": "Do the exit ticket on your own.", "ask": "What are 3 × 5 and 2 × 6?", "look_for": {"right": "1: 4 × 5 = 20 · 2: Aisha", "mistake": "Says they are the same: adds 3 + 5 and 2 + 6."}},
-  {"n": 25, "say": "Match each cup with each juice.", "ask": "How many juices can go in 1 cup?", "look_for": {"right": "2 × 3 = 6", "mistake": "Writes 5: adds 2 and 3."}},
-  {"n": 26, "say": "Count the pairs in the table.", "ask": "How many pairs are in each row?", "look_for": {"right": "3 × 4 = 12", "mistake": "Writes 7: adds 3 and 4."}},
-  {"n": 27, "say": "Each shirt can go with each cap.", "ask": "How many combinations with 1 shirt?", "look_for": {"right": "5 × 3 = 15", "mistake": "Writes 8: adds 5 and 3."}},
-  {"n": 28, "say": "This time we know the total: 10.", "ask": "5 times what makes 10?", "look_for": {"right": "2", "mistake": "Writes 50: multiplies 5 by 10."}},
-  {"n": 29, "say": "A meal has 1 bread, 1 filling and 1 drink.", "ask": "How many ways to pick bread and filling?", "look_for": {"right": "3 × 2 × 3 = 18", "mistake": "Writes 8: adds 3, 2 and 3."}}
- ]}
+  {
+   "n": 1,
+   "say": "Today we find all the combinations and multiply to count them.",
+   "ask": "How many combinations do 3 shirts and 2 caps make?",
+   "look_for": {
+    "right": "3 × 2 = 6 combinations.",
+    "mistake": "Says 5: adds 3 + 2."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 6 × 7?",
+   "look_for": {
+    "right": "1: 42 · 2: 2:25 · 3: QR 1 and 75 dh · 4: 30",
+    "mistake": "Circles 5:10 for the clock: swaps the hands."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check the warm-up answers.",
+   "ask": "What is 2 × 3 × 5?",
+   "look_for": {
+    "right": "1: 42 · 2: 2:25 · 3: QR 1 and 75 dh · 4: 30",
+    "mistake": "Writes 10 for 2 × 3 × 5: adds the numbers."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Look at our path: today we find all the combinations and multiply to count them.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to use factor pairs to multiply.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Show me what you already know.",
+   "ask": "What is 5 × 4?",
+   "look_for": {
+    "right": "5: 6 · 6: 20 · 7: 3 × 2",
+    "mistake": "Writes 9 for 5 × 4: adds instead of multiplies."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Let's check what we know.",
+   "ask": "Is 3 groups of 2 the same as 3 + 2?",
+   "look_for": {
+    "right": "5: 6 · 6: 20 · 7: 3 × 2",
+    "mistake": "Circles 3 + 2 for problem 7: 3 + 2 is 5, not 3 groups of 2."
+   }
+  },
+  {
+   "n": 7,
+   "say": "For each shirt there are 2 caps, so we multiply.",
+   "ask": "What is 3 × 2?",
+   "look_for": {
+    "right": "6 combinations.",
+    "mistake": "Adds the shirts and caps: 3 + 2 = 5."
+   }
+  },
+  {
+   "n": 8,
+   "say": "I put each shirt with each cap in the table.",
+   "ask": "How many combinations are in the table?",
+   "look_for": {
+    "right": "6",
+    "mistake": "Writes 5: adds 3 + 2."
+   }
+  },
+  {
+   "n": 9,
+   "say": "I add 1 more cap, so each shirt gets 1 more.",
+   "ask": "What is 3 × 3?",
+   "look_for": {
+    "right": "9",
+    "mistake": "Writes 7: adds just 1 to 6."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Each flavor goes with each sauce.",
+   "ask": "What is 4 × 2?",
+   "look_for": {
+    "right": "8",
+    "mistake": "Writes 6: adds 4 + 2."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Talk to your partner about who is right and why.",
+   "ask": "How many lines come from each cup?",
+   "look_for": {
+    "right": "Lulwa: 8",
+    "mistake": "Saad: adds. It does not multiply."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Fill every cell of the pizza table.",
+   "ask": "What goes with thick?",
+   "look_for": {
+    "right": "thick + cheese, thick + olive, thick + corn · 6",
+    "mistake": "Leaves the thick row empty and counts 3."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Mo says 3 rides and 5 games make 8 choices.",
+   "ask": "How many choices go with the first ride?",
+   "look_for": {
+    "right": "False · 15",
+    "mistake": "Circles True: adds 3 + 5."
+   }
+  },
+  {
+   "n": 14,
+   "say": "There are 5 shirts and 2 shorts.",
+   "ask": "How many shorts go with each shirt?",
+   "look_for": {
+    "right": "5 × 2 = 10",
+    "mistake": "Writes 7: adds 5 + 2."
+   }
+  },
+  {
+   "n": 15,
+   "say": "In this problem we pair 2 shirts and 2 caps.",
+   "ask": "How many combinations?",
+   "look_for": {
+    "right": "4",
+    "mistake": "Writes 2."
+   }
+  },
+  {
+   "n": 16,
+   "say": "In this problem we count a full table.",
+   "ask": "What is 2 × 5?",
+   "look_for": {
+    "right": "10",
+    "mistake": "Writes 7."
+   }
+  },
+  {
+   "n": 17,
+   "say": "In this problem there are 4 shirts and 3 caps.",
+   "ask": "How many combinations?",
+   "look_for": {
+    "right": "12",
+    "mistake": "Writes 7."
+   }
+  },
+  {
+   "n": 18,
+   "say": "In this problem we find meals.",
+   "ask": "How many meals?",
+   "look_for": {
+    "right": "6 × 2 = 12",
+    "mistake": "Writes 8."
+   }
+  },
+  {
+   "n": 19,
+   "say": "In this problem we know the total: 12.",
+   "ask": "How many caps?",
+   "look_for": {
+    "right": "3",
+    "mistake": "Writes 8 (12 − 4)."
+   }
+  },
+  {
+   "n": 20,
+   "say": "In this problem we choose add or multiply.",
+   "ask": "How many ice creams?",
+   "look_for": {
+    "right": "3 × 6 = 18",
+    "mistake": "Circles 3 + 6."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Every sandwich can go with every drink.",
+   "ask": "Which 2 numbers multiply to make 18?",
+   "look_for": {
+    "right": "6 sandwiches × 3 drinks = 18 · 9 sandwiches × 2 drinks = 18 · 3 sandwiches × 6 drinks = 18. Also 2 and 9, 18 and 1, or 1 and 18.",
+    "mistake": "Uses 2 numbers that add to 18."
+   }
+  },
+  {
+   "n": 22,
+   "say": "In this problem the order changes.",
+   "ask": "Are cheese + white bread and white bread + cheese the same combination?",
+   "look_for": {
+    "right": "same",
+    "mistake": "Circles different."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Let's check your answers.",
+   "ask": "How many meals do 2 breads, 3 fillings and 2 drinks make?",
+   "look_for": {
+    "right": "1: 4 · 2: 10 · 3: 12 · 4: 6 × 2 = 12 · 5: 3 · 6: 3 × 6 = 18 · 7: 6 sandwiches × 3 drinks = 18 · 9 sandwiches × 2 drinks = 18 · 3 sandwiches × 6 drinks = 18. Also 2 and 9, 18 and 1, or 1 and 18. · 8: same",
+    "mistake": "Writes 7 for box 7: adds 2 + 3 + 2."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Do the exit ticket on your own.",
+   "ask": "What are 3 × 5 and 2 × 6?",
+   "look_for": {
+    "right": "1: 4 × 5 = 20 · 2: Aisha",
+    "mistake": "Says they are the same: adds 3 + 5 and 2 + 6."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Match each cup with each juice.",
+   "ask": "How many juices can go in 1 cup?",
+   "look_for": {
+    "right": "2 × 3 = 6",
+    "mistake": "Writes 5: adds 2 and 3."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Count the pairs in the table.",
+   "ask": "How many pairs are in each row?",
+   "look_for": {
+    "right": "3 × 4 = 12",
+    "mistake": "Writes 7: adds 3 and 4."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Each shirt can go with each cap.",
+   "ask": "How many combinations with 1 shirt?",
+   "look_for": {
+    "right": "5 × 3 = 15",
+    "mistake": "Writes 8: adds 5 and 3."
+   }
+  },
+  {
+   "n": 28,
+   "say": "This time we know the total: 10.",
+   "ask": "5 times what makes 10?",
+   "look_for": {
+    "right": "2",
+    "mistake": "Writes 50: multiplies 5 by 10."
+   }
+  },
+  {
+   "n": 29,
+   "say": "The filling is always egg. Change the bread and the drink.",
+   "ask": "How many breads and drinks can Omar choose?",
+   "look_for": {
+    "right": "Omar has 2 × 2 = 4 meals. white, egg, milk; white, egg, juice; brown, egg, milk; brown, egg, juice.",
+    "mistake": "Lists cheese meals too."
+   }
+  }
+ ]
+}

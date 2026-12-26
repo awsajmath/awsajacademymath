@@ -397,67 +397,39 @@
   "fill": ["2,000"]
  },
  "youdo-6": {
-  "goal": "We find: the mass of the suitcase.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The scale shows Jassim and the suitcase: 47.2 kg.",
-   "Jassim is 34.5 kg.",
-   "Take Jassim away from the whole.",
-   "So 47.2 − 34.5 = 12.7. The suitcase is 12.7 kg."
+   "1 kg is 1,000 g. 2 kg is 2,000 g.",
+   "Try 400 g: 3 × 400 = 1,200 g.",
+   "1,200 ÷ 1,000 = 1.2.",
+   "So 3 packages of 400 g are 1.2 kg."
   ],
-  "why": "The whole is 47.2 kg. One part is Jassim, and the other part is the suitcase.",
+  "why": "1,000 g is the same mass as 1 kg.",
   "say": [
-   "The whole is 47.2 kg.",
-   "Jassim is one part.",
-   "Whole take away part."
+   "Multiply by 3.",
+   "Then change g to kg.",
+   "3 × 400 g",
+   "= 1,200 g = 1.2 kg"
   ],
-  "answer": "The mass of the suitcase is 12.7 kg.",
-  "pic": {
-   "fp": "1mp1ute",
-   "make": [
-    ["Make the scale number, 47.2, with counters. This is Jassim and the suitcase.", {"k": "pv", "cols": "T O . t", "cnt": [{"T": 4, "O": 7, "t": 2}]}],
-    ["Jassim has a mass of 34.5. We need 5 tenths but have only 2. Exchange 1 one for 10 tenths.", {"k": "pv", "cols": "T O . t", "cnt": [{"T": 4, "O": 6, "t": 12}], "add": {"t": 10}}],
-    ["Take away Jassim: 3 tens, 4 ones and 5 tenths. The rest is the suitcase. Count it.", {"k": "pv", "cols": "T O . t", "cnt": [{"T": 4, "O": 6, "t": 12}], "gone": {"T": 3, "O": 4, "t": 5}}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 34.5 kg and 47.2 kg.", {"k": "story", "nums": ["34.5 kg", "47.2 kg"], "q": "What is the mass of the suitcase?"}],
-    ["Draw a bar. The whole is 47.2 kg: Jassim and the suitcase together.", {"k": "bar", "rows": [{"top": "47.2 kg", "parts": [[47.2, "Jassim + suitcase", "n"]]}]}],
-    ["Jassim is one part: 34.5 kg. The suitcase is the other part.", {"k": "bar", "rows": [{"top": "47.2 kg", "parts": [[34.5, "Jassim: 34.5 kg", "o"], [12.7, "?", "g"]]}]}],
-    ["Count on from 34.5 to 47.2: first to 35, then to 47, then to 47.2.", {"k": "open", "stops": ["34.5", "35", "47", "47.2"], "at": [0, 2.5, 9.5, 12], "jumps": [[0, 1, "0.5"], [1, 2, "12"], [2, 3, "0.2"]]}],
-    ["So add the 3 jumps. Write the mass of the suitcase in kg.", "="]
-   ]
-  }
+  "answer": "3 × 400 g = 1,200 g = 1.2 kg · 3 × 500 g = 1,500 g = 1.5 kg · 3 × 620 g = 1,860 g = 1.86 kg. 1 package is from 334 g to 666 g.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 × ? g = ? g = ? kg"]}]], "write": [{"k": "eq", "rows": ["3 × ? g = ? g = ? kg"]}, {"k": "eq", "rows": ["3 × 400 g = 1,200 g = ? kg"]}, {"k": "eq", "rows": ["3 × 400 g = 1,200 g = 1.2 kg"]}, {"k": "eq", "rows": ["3 × 400 g = 1,200 g = 1.2 kg", "3 × 500 g = 1,500 g = 1.5 kg", "3 × 620 g = 1,860 g = 1.86 kg"]}]}
  },
  "youdo-7": {
-  "goal": "We find: how much flour Mona needs, in kg.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "24 cupcakes is 3 groups of 8: 24 ÷ 8 = 3.",
-   "Multiply the flour by 3 too: 3 × 120 = 360 g.",
-   "1 kg = 1,000 g. Small to big: divide by 1,000.",
-   "So 360 ÷ 1,000 = 0.36. Mona needs 0.36 kg of flour."
+   "2.5 m = 250 cm.",
+   "Pick 1.2 m. That is 120 cm.",
+   "250 − 120 = 130.",
+   "So the pieces are 1.2 m and 130 cm."
   ],
-  "why": "3 times the cupcakes needs 3 times the flour.",
+  "why": "100 cm is the same length as 1 m.",
   "say": [
-   "24 is 3 groups of 8.",
-   "3 × 120 g = 360 g.",
-   "360 g = 0.36 kg."
+   "Change 2.5 m to cm first.",
+   "1.2 m + 130 cm",
+   "= 2.5 m"
   ],
-  "answer": "Mona needs 360 g = 0.36 kg of flour.",
-  "pic": {
-   "fp": "1pibde2",
-   "make": [
-    ["Take 8 paper cupcakes. This group needs 120 g of flour.", {"k": "grp", "n": 1, "each": 8, "names": "120 g"}],
-    ["Make groups of 8 until you have 24 cupcakes: 8, 16, 24.", {"k": "grp", "n": 3, "each": 8, "names": ["120 g", "", ""]}],
-    ["Put 120 g of flour beside each group. How much flour is that?", [{"k": "grp", "n": 3, "each": 8, "names": "120 g"}, {"k": "eq", "rows": ["120 + 120 + 120 = ? g"]}]]
-   ],
-   "see": [
-    ["Read the story two times. Circle 8 cupcakes, 120 g and 24 cupcakes.", {"k": "story", "nums": ["8 cupcakes", "120 g", "24 cupcakes"], "q": "How much flour does Mona need, in kg?"}],
-    ["Draw a double number line. 24 cupcakes is 3 groups of 8.", {"k": "dline", "top": ["cupcakes", 0, 8, 16, 24], "bot": ["flour (g)", 0, 120, "", "?"], "jumps": [[1, 3, "× 3"]]}],
-    ["Do the same to the flour: 3 groups of 120 g make 360 g.", {"+": 1, "bot": ["flour (g)", 0, 120, 240, 360], "jumps": [[1, 3, "× 3"], [1, 3, "× 3", "b"]]}],
-    ["1 kg is 1,000 g. 360 g is less than 1 kg.", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": "ends", "pts": [[360, "360 g", "o"], [1000, "1 kg", "g"]], "u": " g"}],
-    ["So write the grams in kg. Divide by 1,000: each digit moves 3 places right.", {"k": "pv", "cols": "H T O . t h th", "rows": [["g", "360"], ["kg", "?.???"]]}]
-   ]
-  },
-  "fill": ["0", "3", "6", "0"]
+  "answer": "1.2 m + 130 cm = 2.5 m · 2 m + 50 cm = 2.5 m · 0.75 m + 175 cm = 2.5 m. Check: change m to cm. The total is 250 cm.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? m + ? cm = 2.5 m"]}]], "write": [{"k": "eq", "rows": ["? m + ? cm = 2.5 m"]}, {"k": "eq", "rows": ["1.2 m + ? cm = 2.5 m"]}, {"k": "eq", "rows": ["1.2 m + 130 cm = 2.5 m"]}, {"k": "eq", "rows": ["1.2 m + 130 cm = 2.5 m", "2 m + 50 cm = 2.5 m", "0.75 m + 175 cm = 2.5 m"]}]}
  },
  "ido-1": {
   "goal": "We find: how much water is left.",

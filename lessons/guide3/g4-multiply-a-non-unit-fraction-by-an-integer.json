@@ -156,15 +156,24 @@
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "1 is 7 sevenths. 2 is 14 sevenths.",
+   "ask": "How many sevenths are in 1? In 2?",
    "look_for": {
-    "right": "1: 6/7 · 2: 15/8 = 1 7/8 · 3: No. Tamim multiplied the denominator too. The parts are still sevenths: 9/7 = 1 2/7 .",
-    "mistake": "Writes 6/21 for 2/7 × 3: multiplies the denominator too."
+    "right": "4, 5 and 6. With 7, the answer is exactly 2.",
+    "mistake": "Multiplies the denominator too."
    }
   },
   {
    "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 6/7 · 2: 15/8 = 1 7/8 · 3: No. Tamim multiplied the denominator too. The parts are still sevenths: 9/7 = 1 2/7 . · 4: 4, 5 and 6. With 7, the answer is exactly 2.",
+    "mistake": "Writes 6/21 for 2/7 × 3: multiplies the denominator too."
+   }
+  },
+  {
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 4/5 × 3 as a mixed number?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Multiply the numerator by 4 and keep the fifths.",
    "ask": "What is 2/5 × 4?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "The number of groups is the integer.",
    "ask": "What are the missing numbers?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Keep the denominator.",
    "ask": "What is 3/10 × 3?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Count the fifths, then make a mixed number.",
    "ask": "What is 3/5 × 3?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Multiply first, then make a mixed number.",
    "ask": "How many cups of rice does Amna use?",
    "look_for": {
@@ -218,12 +227,12 @@
    }
   },
   {
-   "n": 25,
-   "say": "Use a times table fact.",
-   "ask": "What are the missing numbers?",
+   "n": 26,
+   "say": "The 2 numbers multiply to make 12.",
+   "ask": "Which facts make 12?",
    "look_for": {
-    "right": "4. 5.",
-    "mistake": "Writes 9 and 8: subtracts instead of dividing."
+    "right": "4/11 × 3 = 12/11 · 3/11 × 4 = 12/11 · 6/11 × 2 = 12/11. Also 2 and 6, 1 and 12, or 12 and 1.",
+    "mistake": "Uses numbers that add to 12."
    }
   }
  ]

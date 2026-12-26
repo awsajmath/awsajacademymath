@@ -779,210 +779,22 @@
   ]
  },
  "youdo-7": {
-  "boxes": ["6 r 4", "7", "28"],
-  "goal": "We find: how much Sara pays.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "40 ÷ 6 = 6 r 4. 6 boxes give 36 cakes.",
-   "4 more cakes are needed. Buy 1 more box: 7 boxes.",
-   "Each box costs QR 4.",
-   "So 7 × QR 4 = QR 28. Sara pays QR 28."
+   "Try 4 balls: 4 × 8 = 32.",
+   "50 − 32 = 18.",
+   "18 ÷ 6 = 3 books, with no remainder.",
+   "So Omar can buy 4 balls and 3 books."
   ],
-  "why": "The 4 cakes that are left need a box too. Round up.",
+  "why": "The money left must divide by 6.",
   "say": [
-   "6 boxes are not enough.",
-   "Sara needs 7 boxes.",
-   "Each box is QR 4."
+   "Pick the balls.",
+   "Divide what is left by 6.",
+   "4 balls and 3 books:",
+   "32 + 18 = 50"
   ],
-  "answer": "Sara needs 7 boxes and pays 7 × QR 4 = QR 28.",
-  "pic": {
-   "fp": "1fnsq4j",
-   "make": [
-    [
-     "Take 40 counters for 40 cakes. Make boxes of 6. 6 boxes are full. 4 cakes are left.",
-     {
-      "k": "grp",
-      "n": 6,
-      "each": 6,
-      "left": 4,
-      "names": "1 box"
-     }
-    ],
-    [
-     "Sara needs these 4 cakes too. Buy 1 more box.",
-     {
-      "k": "grp",
-      "n": 7,
-      "each": [
-       6,
-       6,
-       6,
-       6,
-       6,
-       6,
-       4
-      ],
-      "names": "1 box",
-      "ring": [
-       6
-      ]
-     }
-    ],
-    [
-     "Each box costs QR 4. Put QR 4 on each box. Count in 4s.",
-     {
-      "k": "grp",
-      "n": 7,
-      "each": [
-       6,
-       6,
-       6,
-       6,
-       6,
-       6,
-       4
-      ],
-      "names": "QR 4"
-     }
-    ]
-   ],
-   "see": [
-    [
-     "Read the story two times. Circle 6 cakes, QR 4 and 40 cakes.",
-     {
-      "k": "story",
-      "nums": [
-       "6 cakes",
-       "QR 4",
-       "40 cakes"
-      ],
-      "q": "How much does Sara pay?"
-     }
-    ],
-    [
-     "The yellow part is 40 cakes. Each jump is 1 box. 6 boxes reach 36. 4 more cakes are needed.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 42,
-      "step": 1,
-      "lab": 6,
-      "jumps": [
-       [
-        0,
-        6,
-        "1 box"
-       ],
-       [
-        6,
-        12,
-        "1 box"
-       ],
-       [
-        12,
-        18,
-        "1 box"
-       ],
-       [
-        18,
-        24,
-        "1 box"
-       ],
-       [
-        24,
-        30,
-        "1 box"
-       ],
-       [
-        30,
-        36,
-        "1 box"
-       ]
-      ],
-      "shade": [
-       [
-        0,
-        40,
-        "y"
-       ]
-      ]
-     }
-    ],
-    [
-     "Sara cannot buy a part of a box. 1 more jump goes past 40: 7 boxes.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        0,
-        6,
-        "1 box"
-       ],
-       [
-        6,
-        12,
-        "1 box"
-       ],
-       [
-        12,
-        18,
-        "1 box"
-       ],
-       [
-        18,
-        24,
-        "1 box"
-       ],
-       [
-        24,
-        30,
-        "1 box"
-       ],
-       [
-        30,
-        36,
-        "1 box"
-       ],
-       [
-        36,
-        42,
-        "1 box"
-       ]
-      ]
-     }
-    ],
-    [
-     "So count QR 4 for each of the 7 boxes and write the cost.",
-     {
-      "k": "dline",
-      "top": [
-       "boxes",
-       0,
-       1,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7
-      ],
-      "bot": [
-       "QR",
-       0,
-       4,
-       8,
-       12,
-       16,
-       20,
-       24,
-       "?"
-      ]
-     }
-    ]
-   ]
-  },
-  "fill": [
-   "28"
-  ]
+  "answer": "4 balls and 3 books: 32 + 18 = 50 · 1 ball and 7 books: 8 + 42 = 50. These are the only 2 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4 balls and ? books: 32 + ? = 50"]}]], "write": [{"k": "eq", "rows": ["4 balls and ? books: 32 + ? = 50"]}, {"k": "eq", "rows": ["4 balls and ? books: 32 + 18 = 50"]}, {"k": "eq", "rows": ["4 balls and 3 books: 32 + 18 = 50"]}, {"k": "eq", "rows": ["4 balls and 3 books: 32 + 18 = 50", "1 ball and 7 books: 8 + 42 = 50"]}]}
  },
  "ido-1": {
   "goal": "We find: the number of vans and the empty seats in the last van.",
@@ -3141,5 +2953,23 @@
    ]
   },
   "ask": "Mrs Amal buys 16 packs of 4 markers. Mrs Amal puts 9 markers in each pot. How many pots does Mrs Amal need? // 16 × 4 = n, n = [64], n ÷ 9 = [7 r 1], [8] pots"
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick 5 tables.",
+   "5 × 8 = 40 seats.",
+   "3 seats are empty: 40 − 3 = 37.",
+   "So there are 37 people."
+  ],
+  "why": "The people and the empty seats make all the seats.",
+  "say": [
+   "Find all the seats.",
+   "Then take away 3.",
+   "5 tables:",
+   "40 seats − 3 = 37 people"
+  ],
+  "answer": "5 tables: 40 seats − 3 = 37 people · 10 tables: 80 seats − 3 = 77 people · 25 tables: 200 seats − 3 = 197 people. Any number of tables works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["5 tables: ? seats − 3 = ? people"]}]], "write": [{"k": "eq", "rows": ["5 tables: ? seats − 3 = ? people"]}, {"k": "eq", "rows": ["5 tables: 40 seats − 3 = ? people"]}, {"k": "eq", "rows": ["5 tables: 40 seats − 3 = 37 people"]}, {"k": "eq", "rows": ["5 tables: 40 seats − 3 = 37 people", "10 tables: 80 seats − 3 = 77 people", "25 tables: 200 seats − 3 = 197 people"]}]}
  }
 }

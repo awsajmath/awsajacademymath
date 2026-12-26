@@ -24,6 +24,8 @@
   "3538e66127": "Fewer: do 148 + ? = 648 only. Ask, the hundreds went from 1 to what?",
   "8e24bfe83f": "Prerequisite first: 7 − 7 = 0. Then 700 − 700 = 0. Then 736 − 700.",
   "a02487271b": "Fewer: do step 1 only, 295 + 400. Then give 695 and do step 2.",
-  "26b90a7e7e": "Smaller: 900 − 500 first. Then 963 − 500. Ask, which digit changed?"
+  "26b90a7e7e": "Smaller: 900 − 500 first. Then 963 − 500. Ask, which digit changed?",
+  "42643e377f": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "fce4a59084": "Do 1 way together. Then the student makes a different one."
  }
 }

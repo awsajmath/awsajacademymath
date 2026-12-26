@@ -263,21 +263,20 @@
   "answer": "6 + 6 = 12. 7 + 6 = 13."
  },
  "youdo-6": {
-  "goal": "We find: 9 + 9 and 9 + 10.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Draw 2 ten frames, one under the other. Draw 9 dots in each.",
-   "9 + 9 = 18. That is double 9.",
-   "9 + 10 is double 9 and 1 more. Draw 1 more dot.",
-   "18 and 1 more is 19.",
-   "So 9 + 9 = 18 and 9 + 10 = 19."
+   "3 and 4 are 1 apart.",
+   "Double 3 is 6.",
+   "1 more is 7.",
+   "So 3 + 4 = 7."
   ],
-  "why": "9 + 10 has just 1 more than double 9, so it is 1 more than 18.",
+  "why": "In a near double, the numbers are 1 apart.",
   "say": [
-   "Double 9 is 18.",
-   "9 + 10 is 1 more.",
-   "9 + 10 = 19."
+   "Find 2 cards that are 1 apart.",
+   "3 + 4 = 7"
   ],
-  "answer": "9 + 9 = 18. 9 + 10 = 19."
+  "answer": "3 + 4 = 7 · 6 + 7 = 13 · 7 + 8 = 15. These are all. 4 + 3 is the same as 3 + 4.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 + 4 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 + 4 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3 + 4 = ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["3 + 4 = 7", "6 + 7 = 13", "7 + 8 = 15"]}]]}
  },
  "wedo-3": {
   "goal": "We find: the near double. 3 + 3, 3 + 4, 3 + 8",
@@ -477,5 +476,23 @@
   "fill": [
    "17"
   ]
+ },
+ "youdo-10": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick 4 + 4 = 8.",
+   "Make 1 number 1 more: 4 + 5.",
+   "The total is 1 more: 9.",
+   "So 4 + 5 = 9."
+  ],
+  "why": "1 more in a part makes the total 1 more.",
+  "say": [
+   "Pick a double.",
+   "Then make 1 number 1 more.",
+   "4 + 4",
+   "= 8 · 4 + 5 = 9"
+  ],
+  "answer": "4 + 4 = 8 · 4 + 5 = 9. The near double is 1 more than the double.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4 + 4 = 8 · 4 + ? = ?"]}]], "write": [{"k": "eq", "rows": ["4 + 4 = 8 · 4 + ? = ?"]}, {"k": "eq", "rows": ["4 + 4 = 8 · 4 + 5 = ?"]}, {"k": "eq", "rows": ["4 + 4 = 8 · 4 + 5 = 9"]}, {"k": "eq", "rows": ["4 + 4 = 8 · 4 + 5 = 9"]}]}
  }
 }

@@ -165,15 +165,24 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "How many eggs are in 7 boxes of 24?",
+   "say": "Find all the seats. Then take away 3.",
+   "ask": "How many seats are there at your tables?",
    "look_for": {
-    "right": "1: 24 × 7 = 168 eggs · 2: 96 ÷ 4 = 24 stickers · 3: 30 ÷ 4 = 7 r 2, so 8 cars · 4: 4 people share (Amir and 3 friends), so 60 ÷ 4 = 15 cards each, not 20.",
-    "mistake": "Writes 31 eggs in problem 1: adds 24 + 7 instead of multiplying."
+    "right": "5 tables: 40 seats − 3 = 37 people · 10 tables: 80 seats − 3 = 77 people · 25 tables: 200 seats − 3 = 197 people. Any number of tables works.",
+    "mistake": "Adds 3, not takes away 3."
    }
   },
   {
    "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "How many eggs are in 7 boxes of 24?",
+   "look_for": {
+    "right": "1: 24 × 7 = 168 eggs · 2: 96 ÷ 4 = 24 stickers · 3: 30 ÷ 4 = 7 r 2, so 8 cars · 4: 4 people share (Amir and 3 friends), so 60 ÷ 4 = 15 cards each, not 20. · 5: 5 tables: 40 seats − 3 = 37 people · 10 tables: 80 seats − 3 = 77 people · 25 tables: 200 seats − 3 = 197 people. Any number of tables works.",
+    "mistake": "Writes 31 eggs in problem 1: adds 24 + 7 instead of multiplying."
+   }
+  },
+  {
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "How many tables are needed?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Find the markers first, then share them into pots.",
    "ask": "How many pots does Mrs Amal need?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Only full bags count.",
    "ask": "How many full bags?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Find the total pens first, then subtract.",
    "ask": "How many pens are left?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "The last 3 notebooks need a pack too.",
    "ask": "How many packs are needed?",
    "look_for": {
@@ -218,16 +227,16 @@
    }
   },
   {
-   "n": 25,
-   "say": "Find the boxes first, then the cost.",
-   "ask": "How much does Sara pay?",
+   "n": 26,
+   "say": "Pick the balls. Divide what is left by 6.",
+   "ask": "How much is left after 1 ball?",
    "look_for": {
-    "right": "QR 28 (7 boxes)",
-    "mistake": "Writes QR 24: buys 6 boxes and forgets the 4 cakes left over."
+    "right": "4 balls and 3 books: 32 + 18 = 50 · 1 ball and 7 books: 8 + 42 = 50. These are the only 2 ways.",
+    "mistake": "Has some money left over."
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "Find the total stickers first, then share.",
    "ask": "How many stickers does each person get?",
    "look_for": {

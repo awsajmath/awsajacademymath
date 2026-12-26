@@ -10,3 +10,12 @@ g3-add-two-4-digit-numbers-more-than-one-exchange/sheet.html
 g3-subtract-two-4-digit-numbers-one-exchange/sheet.html
 g2-solve-shorter-by-problems-using-bar-models/extra.html
 g3-compare-amounts-of-money/extra.html
+g4-use-known-facts-to-add-and-subtract-decimals-within-1/sheet.html
+g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number/sheet.html
+g4-solve-problems-with-multiplication-and-division/extra.html
+g5-imperial-measures/extra.html
+g5-similar-shapes/extra.html
+g5-volume-of-composite-solids/extra.html
+g5-solve-problems-with-multiplication/extra.html
+g5-angles-in-a-triangle-special-cases/extra.html
+g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange/sheet.html

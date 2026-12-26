@@ -4148,371 +4148,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: how many stickers each person has.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Give Amir 100 more: 900 + 100 = 1,000.",
-   "Now there are 4 equal bars: 1 for Wafa, 2 for Jassim, 1 for Amir.",
-   "Wafa: 1,000 ÷ 4 = 250.",
-   "Jassim: 250 × 2 = 500.",
-   "So Amir has 250 − 100 = 150. Wafa has 250, Jassim has 500 and Amir has 150."
+   "Pick a number less than 300 for Hamad: 250.",
+   "600 − 250 = 350. Mona has 350.",
+   "350 − 250 = 100.",
+   "So Mona has 100 more."
   ],
-  "why": "When we fill the gap, all the bars are equal. Then we can divide.",
+  "why": "The 2 parts add to 600.",
   "say": [
-   "Add 100 to make equal bars.",
-   "4 equal bars make 1,000.",
-   "1 bar is 250."
+   "The 2 parts make 600.",
+   "Hamad 250 Mona 350",
+   "Mona has 100 more."
   ],
-  "answer": "Wafa has 250 stickers, Jassim has 500 and Amir has 150.",
-  "pic": {
-   "fp": "m90vsd",
-   "make": [
-    [
-     "Make 4 equal paper strips: 1 for Wafa, 2 for Jassim, 1 for Amir.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "Wafa",
-        "parts": [
-         [
-          250,
-          "?",
-          "b"
-         ]
-        ]
-       },
-       {
-        "lab": "Jassim",
-        "parts": [
-         [
-          250,
-          "?",
-          "g"
-         ],
-         [
-          250,
-          "?",
-          "g"
-         ]
-        ]
-       },
-       {
-        "lab": "Amir",
-        "parts": [
-         [
-          250,
-          "?",
-          "y"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Amir has 100 fewer. Fold back 100 on the strip for Amir. All the strips are now 900.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "Wafa",
-        "parts": [
-         [
-          250,
-          "?",
-          "b"
-         ]
-        ]
-       },
-       {
-        "lab": "Jassim",
-        "parts": [
-         [
-          250,
-          "?",
-          "g"
-         ],
-         [
-          250,
-          "?",
-          "g"
-         ]
-        ]
-       },
-       {
-        "lab": "Amir",
-        "parts": [
-         [
-          150,
-          "?",
-          "y"
-         ],
-         [
-          100,
-          "100",
-          "w",
-          "d"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Open the fold. The 100 comes back. 900 + 100 = ?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "Wafa",
-        "parts": [
-         [
-          250,
-          "?",
-          "b"
-         ]
-        ]
-       },
-       {
-        "lab": "Jassim",
-        "parts": [
-         [
-          250,
-          "?",
-          "g"
-         ],
-         [
-          250,
-          "?",
-          "g"
-         ]
-        ]
-       },
-       {
-        "lab": "Amir",
-        "parts": [
-         [
-          150,
-          "?",
-          "y"
-         ],
-         [
-          100,
-          "+ 100",
-          "o"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "900 + 100 = 1,000. Put the 4 equal strips in 1 line. How long is 1 strip?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         4,
-         250,
-         "?",
-         "y"
-        ],
-        "top": "1,000"
-       }
-      ]
-     }
-    ]
-   ],
-   "see": [
-    [
-     "Read the story two times. Circle 2 times as many, 100 fewer and 900.",
-     {
-      "k": "own",
-      "marks": []
-     }
-    ],
-    [
-     "The bar for Amir is shorter than the bar for Wafa. The gap is 100.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "path",
-        "M245,122 L335,122 L335,166 L245,166 Z",
-        "r"
-       ]
-      ]
-     }
-    ],
-    [
-     "Fill the gap with 100 more stickers. 900 + 100 = ?",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "fill",
-        246,
-        123.5,
-        88,
-        41,
-        "w"
-       ],
-       [
-        "fill",
-        246,
-        123.5,
-        88,
-        41,
-        "y"
-       ],
-       [
-        "t",
-        290,
-        144,
-        "+ 100",
-        "r",
-        24
-       ],
-       [
-        "path",
-        "M245,122 L335,122 L335,166 L245,166 Z",
-        "r"
-       ]
-      ]
-     }
-    ],
-    [
-     "900 + 100 = 1,000. Now all the bars are the same size. How many equal bars are there?",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "fill",
-        246,
-        123.5,
-        88,
-        41,
-        "w"
-       ],
-       [
-        "fill",
-        246,
-        123.5,
-        88,
-        41,
-        "y"
-       ],
-       [
-        "t",
-        290,
-        144,
-        "+ 100",
-        "r",
-        24
-       ]
-      ]
-     }
-    ],
-    [
-     "There are 4 equal bars. Together they are 1,000.",
-     [
-      {
-       "k": "own",
-       "marks": [
-        [
-         "fill",
-         246,
-         123.5,
-         88,
-         41,
-         "w"
-        ],
-        [
-         "fill",
-         246,
-         123.5,
-         88,
-         41,
-         "y"
-        ],
-        [
-         "t",
-         290,
-         144,
-         "+ 100",
-         "r",
-         24
-        ]
-       ],
-       "h": 170
-      },
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "n": [
-          4,
-          250,
-          "?",
-          "y"
-         ],
-         "top": "1,000"
-        }
-       ]
-      }
-     ]
-    ],
-    [
-     "So share 1,000 into 4 equal bars. One bar is Wafa. Then find Jassim and Amir.",
-     [
-      {
-       "k": "own",
-       "marks": [
-        [
-         "fill",
-         246,
-         123.5,
-         88,
-         41,
-         "w"
-        ],
-        [
-         "fill",
-         246,
-         123.5,
-         88,
-         41,
-         "y"
-        ],
-        [
-         "t",
-         290,
-         144,
-         "+ 100",
-         "r",
-         24
-        ]
-       ],
-       "h": 170
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "1,000 ÷ 4 = ?"
-       ]
-      }
-     ]
-    ]
-   ]
-  },
-  "fill": [
-   "250",
-   "250",
-   "250",
-   "150",
-   "250"
-  ]
+  "answer": "Hamad 250 Mona 350 Mona has 100 more · Hamad 200 Mona 400 Mona has 200 more · Hamad 290 Mona 310 Mona has 20 more. Hamad must have fewer than 300.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Hamad 250 Mona ? Mona has ? more."]}]], "write": [{"k": "eq", "rows": ["Hamad 250 Mona ? Mona has ? more."]}, {"k": "eq", "rows": ["Hamad 250 Mona 350 Mona has ? more."]}, {"k": "eq", "rows": ["Hamad 250 Mona 350 Mona has 100 more."]}, {"k": "eq", "rows": ["Hamad 250 Mona 350 Mona has 100 more.", "Hamad 200 Mona 400 Mona has 200 more.", "Hamad 290 Mona 310 Mona has 20 more."]}]}
  },
  "youdo-2": {
   "goal": "We find: the missing part and the difference.",
@@ -6387,5 +6037,21 @@
     ]
    ]
   }
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick the smaller number: 100.",
+   "Add 300. The bigger number is 400.",
+   "100 + 400 = 500. That is less than 1,000.",
+   "So 100 and 400 work."
+  ],
+  "why": "The bigger number is the smaller number and 300 more.",
+  "say": [
+   "The bigger number is 300 more.",
+   "100 and 400 total 500"
+  ],
+  "answer": "100 and 400 total 500 · 200 and 500 total 700 · 150 and 450 total 600. The smaller number must be less than 350.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["100 and ? total ?"]}]], "write": [{"k": "eq", "rows": ["100 and ? total ?"]}, {"k": "eq", "rows": ["100 and 400 total ?"]}, {"k": "eq", "rows": ["100 and 400 total 500"]}, {"k": "eq", "rows": ["100 and 400 total 500", "200 and 500 total 700", "150 and 450 total 600"]}]}
  }
 }

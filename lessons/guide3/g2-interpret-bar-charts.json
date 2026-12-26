@@ -1,26 +1,221 @@
-{"slug": "g2-interpret-bar-charts",
+{
+ "slug": "g2-interpret-bar-charts",
  "slides": [
-  {"n": 1, "say": "Today we read a bar chart, and we check the scale first.", "ask": "What do we read first on a bar chart?", "look_for": {"right": "The scale.", "mistake": "Reading the bar label, not the scale."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "How many tally marks are there?", "look_for": {"right": "1: 15 · 2: 8 · 3: 36 · 4: 83", "mistake": "Writes 9: counts the gate line as one more mark."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 60 − 24?", "look_for": {"right": "1: 15 · 2: 8 · 3: 36 · 4: 83", "mistake": "Writes 44: does 4 − 0 in the ones, not an exchange."}},
-  {"n": 4, "say": "Look at our path: today we read a bar chart.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to subtract amounts of money in riyals and dirhams.", "mistake": "Names today’s lesson, not last lesson."}},
-  {"n": 5, "say": "Show me what you already know.", "ask": "What comes after 30 when we count in 10s?", "look_for": {"right": "5: 40 · 6: 20 · 7: 7", "mistake": "Writing 31: counting in 1s."}},
-  {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "What is 50 − 30?", "look_for": {"right": "5: 40 · 6: 20 · 7: 7", "mistake": "Writing 80: adding."}},
-  {"n": 7, "say": "Go to the top of the bar and look across to the scale.", "ask": "What does the scale tell us?", "look_for": {"right": "What each mark is worth.", "mistake": "Reading the gridline below the bar."}},
-  {"n": 8, "say": "I go to the top of the bar and look across.", "ask": "How many children chose apple?", "look_for": {"right": "8 children", "mistake": "Reading 7: the gridline below."}},
-  {"n": 9, "say": "How many more means find the difference.", "ask": "How many more chose apple than grapes?", "look_for": {"right": "8 − 4 = 4 more", "mistake": "Writes 12: adds 8 + 4, not finds the difference."}},
-  {"n": 10, "say": "Talk to your partner about who is right and why.", "ask": "Which day has the most children?", "look_for": {"right": "Amna: c) Wednesday (50)", "mistake": "Saad: picks the first bar, not the tallest."}},
-  {"n": 11, "say": "How many more is the gap between 2 bars.", "ask": "How many more came on Wednesday than Tuesday?", "look_for": {"right": "50 − 30 = 20 more", "mistake": "Writing 80: adding."}},
-  {"n": 12, "say": "The scale goes up in 2s, so look between the marks.", "ask": "How many children chose running?", "look_for": {"right": "7 (halfway between 6 and 8)", "mistake": "Says 6: reads the mark below the bar, not halfway to 8."}},
-  {"n": 13, "say": "Start at the first star and go as far as you can.", "ask": "How many children have a dog?", "look_for": {"right": "7", "mistake": "Writing 6 for the dog bar."}},
-  {"n": 14, "say": "Find the shortest bar.", "ask": "Which pet has the fewest children?", "look_for": {"right": "c) bird (2)", "mistake": "Circles cat: picks the tallest bar, not the shortest."}},
-  {"n": 15, "say": "The scale goes up in 2s, so find the halfway number.", "ask": "How many books did Omar read?", "look_for": {"right": "9 (halfway between 8 and 10)", "mistake": "Writes 8 or 10: does not see the bar ends halfway."}},
-  {"n": 16, "say": "Check what each mark on the scale is worth.", "ask": "Is Jassim right about Tuesday?", "look_for": {"right": "No. The scale goes up in 10s. The Tuesday bar reaches 30.", "mistake": "Circles Yes: counts each mark as 5, not 10."}},
-  {"n": 17, "say": "Let's check your You Do answers.", "ask": "Is Jassim right that 25 children came on Tuesday?", "look_for": {"right": "1: 7 · 2: c) bird (2) · 3: 9 (halfway between 8 and 10) · 4: No. The scale goes up in 10s. The Tuesday bar reaches 30.", "mistake": "Agreeing with Jassim: counting the marks in 5s, not 10s."}},
-  {"n": 18, "say": "Work alone, then check how you feel.", "ask": "How many points did Ali get?", "look_for": {"right": "6", "mistake": "Writes 8 or 3: reads the bar for Saad or Talal."}},
-  {"n": 19, "say": "How many more is the gap between 2 bars.", "ask": "How many more children have a cat than a fish?", "look_for": {"right": "5 − 3 = 2 more", "mistake": "Writes 8: adds 5 + 3, not subtracts."}},
-  {"n": 20, "say": "Read both bars, then subtract.", "ask": "How many more books did Sara read than Mona?", "look_for": {"right": "10 − 4 = 6 more", "mistake": "Writes 14: adds 10 + 4, not subtracts."}},
-  {"n": 21, "say": "Read each bar, then check each sentence.", "ask": "Did Mona read the most books?", "look_for": {"right": "True. False (Sara read the most). False (10 − 9 = 1 more).", "mistake": "Circles True for sentence 3: reads Omar as 8, not 9."}},
-  {"n": 22, "say": "Add every bar to find the class.", "ask": "How many children are in the class?", "look_for": {"right": "8 + 6 + 4 + 3 = 21 children", "mistake": "Writes 18: misses the orange bar."}},
-  {"n": 23, "say": "How many more is the gap between 2 bars.", "ask": "How many more points did Saad get than Talal?", "look_for": {"right": "70 − 40 = 30 more", "mistake": "Writing 110: adding."}}
- ]}
+  {
+   "n": 1,
+   "say": "Today we read a bar chart, and we check the scale first.",
+   "ask": "What do we read first on a bar chart?",
+   "look_for": {
+    "right": "The scale.",
+    "mistake": "Reading the bar label, not the scale."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "How many tally marks are there?",
+   "look_for": {
+    "right": "1: 15 · 2: 8 · 3: 36 · 4: 83",
+    "mistake": "Writes 9: counts the gate line as one more mark."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is 60 − 24?",
+   "look_for": {
+    "right": "1: 15 · 2: 8 · 3: 36 · 4: 83",
+    "mistake": "Writes 44: does 4 − 0 in the ones, not an exchange."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Look at our path: today we read a bar chart.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to subtract amounts of money in riyals and dirhams.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Show me what you already know.",
+   "ask": "What comes after 30 when we count in 10s?",
+   "look_for": {
+    "right": "5: 40 · 6: 20 · 7: 7",
+    "mistake": "Writing 31: counting in 1s."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Let's check 5, 6 and 7.",
+   "ask": "What is 50 − 30?",
+   "look_for": {
+    "right": "5: 40 · 6: 20 · 7: 7",
+    "mistake": "Writing 80: adding."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Go to the top of the bar and look across to the scale.",
+   "ask": "What does the scale tell us?",
+   "look_for": {
+    "right": "What each mark is worth.",
+    "mistake": "Reading the gridline below the bar."
+   }
+  },
+  {
+   "n": 8,
+   "say": "I go to the top of the bar and look across.",
+   "ask": "How many children chose apple?",
+   "look_for": {
+    "right": "8 children",
+    "mistake": "Reading 7: the gridline below."
+   }
+  },
+  {
+   "n": 9,
+   "say": "How many more means find the difference.",
+   "ask": "How many more chose apple than grapes?",
+   "look_for": {
+    "right": "8 − 4 = 4 more",
+    "mistake": "Writes 12: adds 8 + 4, not finds the difference."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Talk to your partner about who is right and why.",
+   "ask": "Which day has the most children?",
+   "look_for": {
+    "right": "Amna: c) Wednesday (50)",
+    "mistake": "Saad: picks the first bar, not the tallest."
+   }
+  },
+  {
+   "n": 11,
+   "say": "How many more is the gap between 2 bars.",
+   "ask": "How many more came on Wednesday than Tuesday?",
+   "look_for": {
+    "right": "50 − 30 = 20 more",
+    "mistake": "Writing 80: adding."
+   }
+  },
+  {
+   "n": 12,
+   "say": "The scale goes up in 2s, so look between the marks.",
+   "ask": "How many children chose running?",
+   "look_for": {
+    "right": "7 (halfway between 6 and 8)",
+    "mistake": "Says 6: reads the mark below the bar, not halfway to 8."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "How many children have a dog?",
+   "look_for": {
+    "right": "7",
+    "mistake": "Writing 6 for the dog bar."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Find the shortest bar.",
+   "ask": "Which pet has the fewest children?",
+   "look_for": {
+    "right": "c) bird (2)",
+    "mistake": "Circles cat: picks the tallest bar, not the shortest."
+   }
+  },
+  {
+   "n": 15,
+   "say": "The scale goes up in 2s, so find the halfway number.",
+   "ask": "How many books did Omar read?",
+   "look_for": {
+    "right": "9 (halfway between 8 and 10)",
+    "mistake": "Writes 8 or 10: does not see the bar ends halfway."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Check what each mark on the scale is worth.",
+   "ask": "Is Jassim right about Tuesday?",
+   "look_for": {
+    "right": "No. The scale goes up in 10s. The Tuesday bar reaches 30.",
+    "mistake": "Circles Yes: counts each mark as 5, not 10."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Dog is 7 and fish is 3. 7 − 3 = 4.",
+   "ask": "How high is each bar?",
+   "look_for": {
+    "right": "Dog has 4 more than fish · cat has 2 more than bird · fish has 1 more than bird. The heights are cat 4, dog 7, fish 3, bird 2.",
+    "mistake": "Writes the height, not how many more."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Let's check your You Do answers.",
+   "ask": "Is Jassim right that 25 children came on Tuesday?",
+   "look_for": {
+    "right": "1: 7 · 2: c) bird (2) · 3: 9 (halfway between 8 and 10) · 4: No. The scale goes up in 10s. The Tuesday bar reaches 30. · 5: Dog has 4 more than fish · cat has 2 more than bird · fish has 1 more than bird. The heights are cat 4, dog 7, fish 3, bird 2.",
+    "mistake": "Agreeing with Jassim: counting the marks in 5s, not 10s."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Work alone, then check how you feel.",
+   "ask": "How many points did Ali get?",
+   "look_for": {
+    "right": "6",
+    "mistake": "Writes 8 or 3: reads the bar for Saad or Talal."
+   }
+  },
+  {
+   "n": 20,
+   "say": "How many more is the gap between 2 bars.",
+   "ask": "How many more children have a cat than a fish?",
+   "look_for": {
+    "right": "5 − 3 = 2 more",
+    "mistake": "Writes 8: adds 5 + 3, not subtracts."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Read both bars, then subtract.",
+   "ask": "How many more books did Sara read than Mona?",
+   "look_for": {
+    "right": "10 − 4 = 6 more",
+    "mistake": "Writes 14: adds 10 + 4, not subtracts."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Read each bar, then check each sentence.",
+   "ask": "Did Mona read the most books?",
+   "look_for": {
+    "right": "True. False (Sara read the most). False (10 − 9 = 1 more).",
+    "mistake": "Circles True for sentence 3: reads Omar as 8, not 9."
+   }
+  },
+  {
+   "n": 23,
+   "say": "The scale goes up in 2s. Halfway is 1 more.",
+   "ask": "How many points does Sara have?",
+   "look_for": {
+    "right": "Noor 4 + Hamad 8 = 12 · Sara 7 + Ali 5 = 12. These are the only 2 pairs.",
+    "mistake": "Reads Sara as 6 or 8, not 7."
+   }
+  },
+  {
+   "n": 24,
+   "say": "How many more is the gap between 2 bars.",
+   "ask": "How many more points did Saad get than Talal?",
+   "look_for": {
+    "right": "70 − 40 = 30 more",
+    "mistake": "Writing 110: adding."
+   }
+  }
+ ]
+}

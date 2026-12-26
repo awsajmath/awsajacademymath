@@ -207,6 +207,15 @@
     "right": "No. 0.8 = 0.80. 8 tenths are more than 7 tenths, so 0.8 > 0.75.",
     "mistake": "Agrees with Noor: compares 8 and 75."
    }
+  },
+  {
+   "n": 24,
+   "say": "Compare the tenths. Then compare the hundredths.",
+   "ask": "Which digit do you compare first?",
+   "look_for": {
+    "right": "3 < 3.125 < 3.2 < 3.25 < 4 · 3 < 3.4 < 3.46 < 3.518 < 4. Do not end a decimal with 0. Check the tenths first.",
+    "mistake": "Thinks 3.125 is greater than 3.2, because it is longer."
+   }
   }
  ]
 }

@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Now try this one on your own.",
-   "ask": "How many flags can Amir make?",
+   "say": "Write the multiples of your number first.",
+   "ask": "Is 72 a multiple of 12?",
    "look_for": {
-    "right": "29 flags",
-    "mistake": "Guesses without looking at the picture."
+    "right": "720 ÷ 24 = 30 · 720 ÷ 12 = 60 · 720 ÷ 15 = 48. Also 16, 18, 20, 30, 36 and 40.",
+    "mistake": "Divides by 14, but there is a remainder."
    }
   },
   {
@@ -204,7 +204,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "Is 832 ÷ 16 equal to 52?",
    "look_for": {
-    "right": "1: 21 · 2: 34 · 3: 92, 115, 138, 161, 184 · 4: 41 · 5: True: 16 × 52 = 832 · 6: QR 102 (3,264 ÷ 32) · 7: 29 flags (stars: 589 ÷ 19 = 31; hearts: 899 ÷ 31 = 29) · 8: b) 23 (124 × 23 = 2,852)",
+    "right": "1: 21 · 2: 34 · 3: 92, 115, 138, 161, 184 · 4: 41 · 5: True: 16 × 52 = 832 · 6: QR 102 (3,264 ÷ 32) · 7: 720 ÷ 24 = 30 · 720 ÷ 12 = 60 · 720 ÷ 15 = 48. Also 16, 18, 20, 30, 36 and 40. · 8: b) 23 (124 × 23 = 2,852)",
     "mistake": "Item 7: writes 31 flags: uses only the stars and forgets the hearts."
    }
   },
@@ -255,11 +255,11 @@
   },
   {
    "n": 29,
-   "say": "This number has 4 digits.",
-   "ask": "How many 17s in 39?",
+   "say": "With no remainder, the number is a multiple of 12.",
+   "ask": "12 × what number ends in 8?",
    "look_for": {
-    "right": "234 people",
-    "mistake": "Forgets to bring down the last digit and writes 23."
+    "right": "408 ÷ 12 = 34 · 468 ÷ 12 = 39. Only 408 and 468 work.",
+    "mistake": "Writes 2, but 428 ÷ 12 has a remainder."
    }
   }
  ]

@@ -251,20 +251,21 @@
   "answer": "A circle in the box to the right of the car (middle row, right)."
  },
  "youdo-7": {
-  "goal": "We find: the shape right of the circle and left of the star.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Put your finger on the circle. Shapes to its right: C, D, E.",
-   "Now find the star. Shapes to its left: A, B, C.",
-   "Only C fits both clues: the square.",
-   "So circle C, the square."
+   "Pick a thing that is not at the end: the ball.",
+   "Look left of the ball: the cat.",
+   "Look right of the ball: the car.",
+   "So the ball is between the cat and the car."
   ],
-  "why": "The shape must fit both clues, and only C does.",
+  "why": "A thing is between when there is one on its left and one on its right.",
   "say": [
-   "Right of the circle.",
-   "Left of the star.",
-   "C fits both. Circle C."
+   "Between means one thing on each side.",
+   "The ball is between the cat",
+   "and the car."
   ],
-  "answer": "C (the square)."
+  "answer": "The ball is between the cat and the car · The car is between the ball and the apple · The ball is between the cat and the apple. The car is between the cat and the apple too.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The ball is between the ? and the ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The ball is between the ? and the ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The ball is between the cat and the ?."]}], {"k": "own"}, [{"k": "own", "marks": [["ring", 164, 3, 152, 170, "r"], ["ring", 324, 3, 152, 170, "b"]]}, {"k": "eq", "rows": ["The ball is between the cat and the car.", "The car is between the ball and the apple.", "The ball is between the cat and the apple."]}]]}
  },
  "youdo-1": {
   "goal": "We decide: is the cat above or below the dog?",
@@ -302,22 +303,22 @@
   "seePics": [-1, -1, {"k": "gk", "p": [["row", ["sh", "square", {"z": 110, "c": "b"}], ["t", "→", "r", 70], ["sh", "circle", {"z": 110, "c": "y"}]], ["t", "start at the square, point to the circle"]]}, {"k": "gk", "p": [["row", ["sh", "square", {"z": 110, "c": "b"}], ["t", "→", "r", 70], ["sh", "circle", {"z": 110, "c": "y"}]], ["row", ["t", "Tamim: left"], ["t", "←", "b", 50]]]}, -1]
  },
  "youdo-6": {
-  "goal": "We find: the color of each box.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Green is at the bottom.",
-   "Yellow is on top.",
-   "Red is below yellow. Go down from yellow.",
-   "Blue is between green and red. So blue is next to green.",
-   "So from top to bottom: yellow, red, blue, green."
+   "Red is below blue, so blue is higher.",
+   "Green can go at the bottom: blue, red, green.",
+   "Green can go in the middle: blue, green, red.",
+   "So the last way is green on top: green, blue, red."
   ],
-  "why": "Blue must be between green and red, and red must be below yellow.",
+  "why": "Green can go in 3 places, and red is still below blue.",
   "say": [
-   "Green is at the bottom.",
-   "Yellow is on top.",
-   "Blue is between green and red."
+   "Put blue above red.",
+   "Then find a place for green.",
+   "The last way is green on top:",
+   "green, blue, red."
   ],
-  "answer": "From top to bottom: yellow, red, blue, green.",
-  "keep": [0, 1, 2, {"k": "gk", "p": [["row", ["grid", 1, 4, {"f": [[0, 0, "y"], [0, 2, "b"], [0, 3, "g"]]}], ["tbl", [["yellow"], ["?"], ["blue"], ["green"]]], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["grid", 1, 4, {"f": [[0, 0, "y"], [0, 1, "r"], [0, 2, "b"], [0, 3, "g"]]}], ["tbl", [["yellow"], ["red"], ["blue"], ["green"]]], {"gap": 30}]]}]
+  "answer": "The last way is green on top: green, blue, red. Red can be just below blue, or lower down.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M102.0 4h72v72h-72z", "b"], ["paint", "M102.0 76h72v72h-72z", "r"], ["paint", "M102.0 148h72v72h-72z", "g"], ["paint", "M284.0 4h72v72h-72z", "b"], ["paint", "M284.0 76h72v72h-72z", "g"], ["paint", "M284.0 148h72v72h-72z", "r"], ["paint", "M466.0 4h72v72h-72z", "g"], ["paint", "M466.0 76h72v72h-72z", "b"], ["paint", "M466.0 148h72v72h-72z", "r"]]}]}
  },
  "warm-2": {
   "goal": "We find: how many sides a hexagon has.",

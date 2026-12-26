@@ -402,40 +402,38 @@
   "keep": [{"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[0, 2, ""], [2, 4, ""], [4, 6, ""], [6, 8, ""]], "m": {"7": "r"}, "l": 2}]]}, {"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[0, 2, ""], [2, 4, ""], [4, 6, ""], [6, 8, ""], [8, 10, ""], [10, 12, ""]], "m": {"12": "b"}, "l": 2}]]}, {"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[0, 2, ""], [2, 4, ""], [4, 6, ""], [6, 8, ""], [8, 10, ""], [10, 12, ""], [12, 14, ""], [14, 16, ""]], "m": {"15": "r"}, "l": 2}]]}, {"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[0, 2, ""], [2, 4, ""], [4, 6, ""], [6, 8, ""], [8, 10, ""], [10, 12, ""], [12, 14, ""], [14, 16, ""]], "m": {"16": "b"}, "l": 2}]]}, {"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[0, 2, ""], [2, 4, ""], [4, 6, ""], [6, 8, ""], [8, 10, ""], [10, 12, ""], [12, 14, ""], [14, 16, ""], [16, 18, ""], [18, 20, ""]], "m": {"20": "b"}, "l": 2}]]}, {"k": "gk", "p": [["nl", 0, 20, 1, {"j": [[0, 2, ""], [2, 4, ""], [4, 6, ""], [6, 8, ""], [8, 10, ""], [10, 12, ""], [12, 14, ""], [14, 16, ""], [16, 18, ""], [18, 20, ""]], "m": {}, "l": 2}], ["opt", ["7", "12", "15", "16", "20"], {}]]}]
  },
  "youdo-6": {
-  "goal": "We find: how many stickers Sara has.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Read it two times. Teacher reads, class says it back.",
-   "Circle 8 and 2 times.",
-   "Draw a bar for Omar: 8 stickers.",
-   "Draw 2 bars the same size for Sara.",
-   "2 bars of 8 is 2 × 8.",
-   "So 2 × 8 = 16. Sara has 16 stickers."
+   "Pick 3. 3 groups of 2 is 6.",
+   "Pick 4. 4 groups of 2 is 8.",
+   "Pick 6. 6 groups of 2 is 12.",
+   "So the facts are 3 × 2 = 6, 4 × 2 = 8 and 6 × 2 = 12."
   ],
-  "why": "2 times as many means 2 equal bars of 8 stickers.",
+  "why": "The first number tells how many groups of 2.",
   "say": [
-   "2 times as many is 2 bars.",
-   "2 × 8 = 16.",
-   "Sara has 16 stickers."
+   "Pick a card.",
+   "Make that many groups of 2.",
+   "3 × 2 = 6"
   ],
-  "answer": "2 × 8 = 16. Sara has 16 stickers.",
-  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "Omar", "parts": [[8, "8", "r"]]}, {"lab": "Sara", "n": [2, 8, "8", "b"], "under": [[0, 1, "16"]]}]}, {"k": "eq", "rows": ["2 × 8 = 16"]}]]
+  "answer": "3 × 2 = 6 · 4 × 2 = 8 · 6 × 2 = 12. Card 6 is used 2 times. There are only 3 facts.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["3 × 2 = 6", "4 × 2 = 8", "6 × 2 = 12"]}]]}
  },
  "youdo-7": {
-  "goal": "We find: 11 × 2. We decide: is it odd or even?",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "11 × 2 means 11 groups of 2.",
-   "Count in 2s, 11 times: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22.",
-   "Groups of 2 always make pairs.",
-   "So 11 × 2 = 22. 22 is even. Circle even."
+   "Pick 5 dates for Mona.",
+   "2 times as many is 5 × 2.",
+   "5 × 2 = 10.",
+   "So Mona has 5 and Ali has 10."
   ],
-  "why": "11 groups of 2 make 22, and 22 is all pairs.",
+  "why": "2 times as many means 2 equal groups.",
   "say": [
-   "11 groups of 2.",
-   "11 × 2 = 22.",
-   "Groups of 2 make pairs.",
-   "22 is even."
+   "Pick a number for Mona.",
+   "Times it by 2.",
+   "Mona 5 · Ali 10"
   ],
-  "answer": "11 × 2 = 22. 22 is even."
+  "answer": "Mona 5 · Ali 10 · Mona 7 · Ali 14 · Mona 10 · Ali 20. The number for Ali is always even.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Mona 5 · Ali ?"]}]], "write": [{"k": "eq", "rows": ["Mona 5 · Ali ?"]}, {"k": "eq", "rows": ["Mona 5 · Ali ?"]}, {"k": "eq", "rows": ["Mona 5 · Ali 10"]}, {"k": "eq", "rows": ["Mona 5 · Ali 10", "Mona 7 · Ali 14", "Mona 10 · Ali 20"]}]}
  },
  "exit-0": {
   "goal": "We find: 6 × 2 = ?",

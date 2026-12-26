@@ -456,5 +456,22 @@
     ["So write the last number you say.", {"k": "own", "crop": [4, 4, 150, 150]}]
    ]
   }
+ },
+ "youdo-7": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 4 dots for Sara.",
+   "Draw 4 dots for Omar.",
+   "Count: 4 and 4.",
+   "So the groups are equal."
+  ],
+  "why": "Equal groups have the same number.",
+  "say": [
+   "Give Sara",
+   "and Omar the same number of dots.",
+   "4 and 4"
+  ],
+  "answer": "4 and 4. Any number is right if both groups match.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M412.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}, {"k": "eq", "rows": ["4 and 4"]}]]}
  }
 }

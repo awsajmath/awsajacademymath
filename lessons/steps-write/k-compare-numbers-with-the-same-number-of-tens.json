@@ -429,5 +429,22 @@
     ["So circle the number.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["a) 34", "b) 43", "c) 7"]]]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Both numbers have 4 tens.",
+   "Pick 2 ones and 6 ones.",
+   "2 is less than 6.",
+   "So 42 < 46."
+  ],
+  "why": "When the tens are the same, compare the ones.",
+  "say": [
+   "The tens are the same.",
+   "Look at the ones.",
+   "42 < 46"
+  ],
+  "answer": "42 < 46 · 40 < 41 · 45 < 49. Check: the first ones digit is less than the second.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4? < 4?"]}]], "write": [{"k": "eq", "rows": ["4? < 4?"]}, {"k": "eq", "rows": ["42 < 46"]}, {"k": "eq", "rows": ["42 < 46"]}, {"k": "eq", "rows": ["42 < 46", "40 < 41", "45 < 49"]}]}
  }
 }

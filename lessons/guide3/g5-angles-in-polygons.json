@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Triangles = sides − 2. Then multiply by 180°.",
+   "ask": "How many triangles are in a pentagon?",
    "look_for": {
-    "right": "210, 150",
-    "mistake": "Guesses without looking at the picture."
+    "right": "5 sides: 540° · 6 sides: 720° · 7 sides: 900°. 4 sides is 360°. 8 sides is 1,080°.",
+    "mistake": "Multiplies the sides by 180°, not the triangles."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is 1,440 ÷ 10?",
    "look_for": {
-    "right": "1: 4 · 2: 10 − 2 = 8 triangles; 8 × 180 = 1,440; 1,440 ÷ 10 = 144 · 3: 210, 150 (90 + 60 + 60 = 210)",
+    "right": "1: 4 · 2: 10 − 2 = 8 triangles; 8 × 180 = 1,440; 1,440 ÷ 10 = 144 · 3: 5 sides: 540° · 6 sides: 720° · 7 sides: 900°. 4 sides is 360°. 8 sides is 1,080°.",
     "mistake": "Forgetting to divide, and writing 1,440°."
    }
   },
@@ -224,6 +224,15 @@
    "look_for": {
     "right": "8; 8, 1,440",
     "mistake": "Agrees with Dalal: uses 10 triangles, one per side."
+   }
+  },
+  {
+   "n": 26,
+   "say": "The 5 angles sum to 540°.",
+   "ask": "How much is left after the 2 right angles?",
+   "look_for": {
+    "right": "90° + 90° + 120° + 110° + 130° = 540° · 90° + 90° + 100° + 150° + 110° = 540°. Check: the 3 angles add to 360°.",
+    "mistake": "Makes the 3 angles add to 540°, and forgets the right angles."
    }
   }
  ]

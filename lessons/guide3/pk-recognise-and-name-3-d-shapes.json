@@ -147,15 +147,24 @@
   },
   {
    "n": 17,
-   "say": "Let's check our answers.",
-   "ask": "Which shapes roll?",
+   "say": "Say the shape name. Think of a thing.",
+   "ask": "What do you know with this shape?",
    "look_for": {
-    "right": "1: the cylinder (in the middle) · 2: the cube (on the right) · 3: the sphere and the cylinder",
-    "mistake": "Circles only the sphere."
+    "right": "A ball is a sphere. Can: cylinder. Box: rectangular prism. Dice: cube.",
+    "mistake": "Draws a thing with a different shape."
    }
   },
   {
    "n": 18,
+   "say": "Let's check our answers.",
+   "ask": "Which shapes roll?",
+   "look_for": {
+    "right": "1: the cylinder (in the middle) · 2: the cube (on the right) · 3: the sphere and the cylinder · 4: A ball is a sphere. Can: cylinder. Box: rectangular prism. Dice: cube.",
+    "mistake": "Circles only the sphere."
+   }
+  },
+  {
+   "n": 19,
    "say": "Find the sphere and tell me roll or stack.",
    "ask": "Does the sphere roll or stack?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Find the shape like a ball. Circle the sphere.",
    "ask": "Which shape has no flat faces?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Find the shape with a point. Circle the cone.",
    "ask": "Which shape has a point at the top?",
    "look_for": {
@@ -182,12 +191,12 @@
    }
   },
   {
-   "n": 21,
-   "say": "Match each thing to its shape.",
-   "ask": "What shape is the can?",
+   "n": 22,
+   "say": "Curved things roll. Flat things stack.",
+   "ask": "Does it have a curved surface?",
    "look_for": {
-    "right": "Can to cylinder, ball to sphere, box to rectangular prism.",
-    "mistake": "Joins the can to the rectangular prism: both look tall."
+    "right": "The ball rolls and the box stacks. A can works for both.",
+    "mistake": "Draws a ball for the one that stacks."
    }
   }
  ]

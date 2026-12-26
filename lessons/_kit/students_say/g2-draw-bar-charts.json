@@ -26,6 +26,8 @@
   "533c3d3c4a": "Each bar must match / the *table*. | [Walk] is 3, / not 5. / The wrong bar is [Walk].",
   "eaa5b64158": "*In all* means add. / *How many more* / means compare. | 6 + 7 + 5 + 2 / = [20] votes. / 7 − 2 = [5] more.",
   "b26e8effb5": "*How many more* / means find the difference. | 7 − 4 = [3]. / [3] more chose red.",
-  "73fac8f168": "Each row / is *one bar*. / Same width, same gap. | Sun [3], Rain [5], / Wind [1]."
+  "73fac8f168": "Each row / is *one bar*. / Same width, same gap. | Sun [3], Rain [5], / Wind [1].",
+  "799dcccbae": "Each line up is 1 vote. | Draw Cat 4, / Dog 6 and Fish [1].",
+  "c6515f4c05": "An odd number ends / halfway between 2 lines. | Run 4, / Swim 6 / and Bike 5 make [15] votes."
  }
 }

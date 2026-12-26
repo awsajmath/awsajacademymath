@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "An obtuse angle is between 90° and 180°.",
+   "ask": "How many degrees are in a full turn?",
    "look_for": {
-    "right": "360 − 70 = 290°",
-    "mistake": "Guesses without looking at the picture."
+    "right": "Small 120°, reflex 240° · small 150°, reflex 210° · small 95°, reflex 265°. Check: the 2 angles add to 360°.",
+    "mistake": "Makes the 2 angles add to 180°."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is the reflex angle when the small one is 70°?",
    "look_for": {
-    "right": "1: obtuse · 2: 60 · 3: acute (less than 90°) · 4: 150 · 5: 360 − 70 = 290°",
+    "right": "1: obtuse · 2: 60 · 3: acute (less than 90°) · 4: 150 · 5: Small 120°, reflex 240° · small 150°, reflex 210° · small 95°, reflex 265°. Check: the 2 angles add to 360°.",
     "mistake": "Writing 110 by using 180."
    }
   },
@@ -219,6 +219,15 @@
   },
   {
    "n": 25,
+   "say": "Pick the acute angle. Then add 50°.",
+   "ask": "Is your second angle more than 90°?",
+   "look_for": {
+    "right": "Acute 60° obtuse 110°. The acute angle is between 40° and 90°.",
+    "mistake": "Picks 30°. Then 80° is acute, not obtuse."
+   }
+  },
+  {
+   "n": 26,
    "say": "Now try this one on your own.",
    "ask": "What is the angle?",
    "look_for": {

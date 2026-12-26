@@ -28,6 +28,7 @@
   "58c016b689": "2 rectangles / *add* to 20 squares. | 4 × 4 = [16]. / 2 × 2 = [4]. / [16] + [4] = [20].",
   "5a26750330": "Each part is / a *rectangle*. / 10 × 8 counts the empty corner. | 3 × 8 + 7 × 5. / I circle [b].",
   "d57739751a": "I *split* the shape / into 2 rectangles. | 24 + 20 = [44]. / The area is [44] cm².",
-  "f139acf21e": "I *split* the shape / into 2 rectangles. | 6 × 2 = [12]. / 2 × 3 = [6]. / [12] + 6 = [18] cm²."
+  "f139acf21e": "I *split* the shape / into 2 rectangles. | 6 × 2 = [12]. / 2 × 3 = [6]. / [12] + 6 = [18] cm².",
+  "0e7abce03d": "The part cut out is 12 m². | 10 × 6 − [3] × [4] / = 48"
  }
 }

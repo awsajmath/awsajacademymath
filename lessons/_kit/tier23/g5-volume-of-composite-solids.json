@@ -26,6 +26,8 @@
   "0655247b2f": "Give the first step: A is 4 × 3 × 2 is written. Student finds A, then B, then adds.",
   "aade34bf6a": "Give the first step: the split line is drawn. Student finds A, 4 × 3 × 5, then B.",
   "3a6af9749b": "Fewer: count A only first (4 in a layer, 3 layers). Then count B and add.",
-  "71321dc493": "Partly done: the split line is drawn, and A = 72 is written. Student finds B, then adds."
+  "71321dc493": "Partly done: the split line is drawn, and A = 72 is written. Student finds B, then adds.",
+  "a450eb00a5": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "550d170aa2": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

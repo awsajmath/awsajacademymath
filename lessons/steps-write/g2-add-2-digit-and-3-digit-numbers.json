@@ -456,48 +456,21 @@
   "note": "Two answers are right: 83 (324) and 85 (326)."
  },
  "youdo-7": {
-  "goal": "We find: the missing digits.",
+  "goal": "We find: our own problem that works.",
   "steps": [
-   "Ones: a number and 9 end in 6. They make 16.",
-   "Count on from 9 to 16. The jump is 7.",
-   "16 ones is 1 ten and 6 ones. Write a small 1 under T.",
-   "Tens: 5, the missing digit and 1 make 10. 5 + 4 + 1 = 10.",
-   "Hundreds: 3 + 1 = 4.",
-   "So the missing digits are 7 and 4. 357 + 49 = 406."
+   "Pick ones that make 10 or more: 7 + 8 = 15.",
+   "Pick big tens: 6 and 5.",
+   "6 + 5 + 1 = 12 tens. Exchange again.",
+   "So 267 + 58 = 325."
   ],
-  "why": "16 ones make 1 new ten. 10 tens make 1 new hundred.",
+  "why": "10 ones make a ten. 10 tens make a hundred.",
   "say": [
-   "7 + 9 = 16.",
-   "5 + 4 + 1 = 10.",
-   "357 + 49 = 406."
+   "Exchange in the ones.",
+   "Then exchange in the tens.",
+   "267 + 58 = 325"
   ],
-  "answer": "The missing digits are 7 and 4: 357 + 49 = 406.",
-  "pic": {
-   "fp": "15axtk7",
-   "make": [
-    ["Put out 9 cubes for the 9 ones. The total has 6 ones, but 9 is more than 6.", [{"k": "own", "marks": [["ring", 150, 89, 50, 106]]}, {"k": "gk", "p": [["b10", 0, 0, 9, {"lab": "9"}]]}]],
-    ["We need 16 ones: 1 ten and 6 ones. Add cubes to the 9 until you have 16.", {"k": "gk", "p": [["row", ["b10", 0, 0, 9, {"lab": "9"}], ["t", "+ ? =", "n", 30], ["b10", 0, 1, 6, {"lab": "16"}]]]}],
-    ["Exchange 10 ones for 1 ten. Put it with the 5 tens.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 6, "O": 6}], "add": {"T": 1}}],
-    ["We need 10 tens to make a new hundred. How many more tens do you need?", [{"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "6 tens"}]]}, {"k": "eq", "rows": ["10 tens = 1 hundred"]}]]
-   ],
-   "see": [
-    ["Look at the ones. A number and 9 end in 6.", {"k": "own", "marks": [["ring", 150, 35, 50, 160]]}],
-    ["Count on from 9 to 16. How big is the jump?", [{"k": "own", "h": 170, "marks": [["ring", 150, 35, 50, 160]]}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 9, 16, 20], "jumps": [[9, 16, "?"]]}]],
-    ["16 ones is 1 ten and 6 ones. Write a small 1 under T for the new ten.", {"k": "own", "marks": [["t", 121, 212, "1", "r", 20]], "crop": [0, 0, 210, 228]}],
-    ["Tens: 5, the missing number and 1 make 10 tens.", [{"k": "own", "h": 170, "marks": [["ring", 96, 35, 50, 160], ["t", 121, 212, "1", "r", 20]], "crop": [0, 0, 210, 228]}, {"k": "bar", "rows": [{"top": "10 tens", "parts": [[5, "5", "b"], [4, "?", "w"], [1, "1", "g"]]}]}]],
-    ["So write the two missing digits. Check: 3 hundreds and 1 more make 4.", {"k": "own", "marks": [["t", 175, 60, "?", "r", 26], ["t", 121, 114, "?", "r", 26], ["t", 121, 212, "1", "r", 20], ["t", 67, 212, "1", "r", 20]], "crop": [0, 0, 210, 228]}]
-   ],
-   "w": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    4
-   ]
-  },
-  "fill": ["7", "4"],
-  "mid": {"5": ["4", "4"]}
+  "answer": "267 + 58 = 325. Check: the ones make an exchange. The tens do too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? + ? = ?"]}]], "write": [{"k": "eq", "rows": ["? + ? = ?"]}, {"k": "eq", "rows": ["? + ? = ?"]}, {"k": "eq", "rows": ["? + ? = ?"]}, {"k": "eq", "rows": ["267 + 58 = 325"]}]}
  },
  "youdo-8": {
   "goal": "We find: how many books the library has now.",

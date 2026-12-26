@@ -26,6 +26,7 @@
   "79e7e3a673": "Fewer: do step 1 only, add the 2 prices. Then give QR 9 and 50 dh to compare.",
   "1f3ac3ad81": "Fewer: count the note only first (QR 5). Then count the coins.",
   "0c72e019f4": "Smaller: QR 4 + QR 1 first. Then QR 4 + QR 3.",
-  "fbb9931173": "Fewer: add the riyals only, QR 3 + QR 5. Then add the dirhams."
+  "fbb9931173": "Fewer: add the riyals only, QR 3 + QR 5. Then add the dirhams.",
+  "b37eaf5de1": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

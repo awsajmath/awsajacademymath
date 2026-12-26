@@ -115,7 +115,11 @@ def balance(jobs, *more):
 def prints(job):
     s, f = job; import reprint_text as RT, students_say as SS, answer_boxes as AB
     from weasyprint.text.fonts import FontConfiguration
-    p = os.path.join(LES, s, f); fc = FontConfiguration(); rep = RT.measure(p, fc)
+    p = os.path.join(LES, s, f)
+    if f == 'extra.html':                                              # the problems are numbered 1, 2, 3 in the order on the paper
+        x = open(p, encoding='utf-8').read(); n = iter(range(1, 99)); y = re.sub(r'(class="num">)\d+', lambda m: m[1] + str(next(n)), x)
+        if y != x: open(p, 'w', encoding='utf-8').write(y)
+    fc = FontConfiguration(); rep = RT.measure(p, fc)
     if rep['overflow']: return f'{s}/{f}: runs over on page {rep["overflow"]}'
     if f == 'sheet.html':
         ip = os.path.join(LES, s, 'index.html'); t = open(ip, encoding='utf-8').read(); a, e, old = SS.field(t, 'sheetMap')

@@ -353,34 +353,21 @@
   "answer": "A is about 1,000. B is about 7,000. C is about 9,900."
  },
  "youdo-7": {
-  "goal": "We find: the end point of the number line.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The line starts at 0.",
-   "3,000 is the midpoint.",
-   "The end is double the midpoint.",
-   "So the end point is 3,000 + 3,000 = 6,000."
+   "Pick a midpoint between 2,000 and 3,000: 2,500.",
+   "From 0 to the midpoint is 2,500.",
+   "From the midpoint to the end is 2,500 too.",
+   "So the end is 2,500 + 2,500 = 5,000."
   ],
-  "why": "The midpoint is halfway, so the end is twice as far from 0.",
+  "why": "The midpoint is halfway from the start to the end.",
   "say": [
-   "The midpoint is halfway.",
-   "The end is double."
+   "The 2 halves",
+   "of the line are equal.",
+   "0, midpoint 2,500, end 5,000"
   ],
-  "answer": "The end point is 3,000 + 3,000 = 6,000.",
-  "pic": {
-   "fp": "h62765",
-   "make": [
-    ["Make a floor line. Put a card at 0. Put 3,000 in the middle.", {"k": "line", "lo": 0, "hi": 6000, "step": 3000, "lab": [0, 3000]}],
-    ["Walk from 0 to 3,000. This is half of the line.", {"k": "line", "lo": 0, "hi": 6000, "step": 3000, "lab": [0, 3000], "jumps": [[0, 3000, "3,000"]]}],
-    ["Walk the same length again to the end. Where are you now?", {"k": "line", "lo": 0, "hi": 6000, "step": 3000, "lab": [0, 3000], "jumps": [[0, 3000, "3,000"], [3000, 6000, "3,000"]], "ask": [6000]}]
-   ],
-   "see": [
-    ["Look at the line. It starts at 0. 3,000 is in the middle.", {"k": "own", "marks": [["ring", 28, 43, 24, 28], ["ring", 156, 43, 68, 28]]}],
-    ["The first half goes from 0 to 3,000. It is 3,000 long.", {"k": "own", "marks": [["path", "M40,12 Q115,-44 190,12", "o"], ["t", 115, -28, "3,000", "o", 20]], "crop": [0, -44, 380, 124]}],
-    ["The second half has the same length. It is 3,000 too.", {"k": "own", "marks": [["path", "M40,12 Q115,-44 190,12", "o"], ["t", 115, -28, "3,000", "o", 20], ["path", "M190,12 Q265,-44 340,12", "g"], ["t", 265, -28, "3,000", "g", 20]], "crop": [0, -44, 380, 124]}],
-    ["So add the 2 halves. Write the end point.", {"k": "own", "marks": [["path", "M40,12 Q115,-44 190,12", "o"], ["t", 115, -28, "3,000", "o", 20], ["path", "M190,12 Q265,-44 340,12", "g"], ["t", 265, -28, "3,000", "g", 20], ["ring", 312, 42, 56, 30], ["t", 340, 57, "?", "r", 20]], "crop": [0, -44, 380, 124]}]
-   ]
-  },
-  "fill": ["6,000"]
+  "answer": "0, midpoint 2,500, end 5,000 · 0, midpoint 2,200, end 4,400 · 0, midpoint 2,900, end 5,800. The end is double the midpoint.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["0, midpoint 2,500, end ?"]}]], "write": [{"k": "eq", "rows": ["0, midpoint 2,500, end ?"]}, {"k": "eq", "rows": ["0, midpoint 2,500, end ?"]}, {"k": "eq", "rows": ["0, midpoint 2,500, end ?"]}, {"k": "eq", "rows": ["0, midpoint 2,500, end 5,000", "0, midpoint 2,200, end 4,400", "0, midpoint 2,900, end 5,800"]}]}
  },
  "exit-1": {
   "goal": "We decide: is the arrow closer to 5,000 or 10,000?",
@@ -520,5 +507,21 @@
   "answer": "A = 1,100, B = 3,200, C = 9,800.",
   "pic": {"fp": "bguo1t", "first": true, "make": [["Make a floor line from 0 to 10,000. Put a note on the midpoint, 5,000.", {"k": "line", "lo": 0, "hi": 10000, "step": 1000, "lab": [0, 5000, 10000], "ring": [5000]}], ["Take the 3 number cards. Which numbers are less than 5,000? Which is more?", [{"k": "line", "lo": 0, "hi": 10000, "step": 1000, "lab": [0, 5000, 10000], "ring": [5000]}, {"k": "cards", "items": ["3,200", "9,800", "1,100"]}]], ["Each mark is 1,000. Find the 2 marks around 3,200. Then do 1,100 and 9,800.", [{"k": "line", "lo": 0, "hi": 10000, "step": 1000, "lab": [0, 1000, 2000, 3000, 4000, 9000, 10000]}, {"k": "cards", "items": ["3,200", "9,800", "1,100"]}]]], "see": [["Look at the 3 arrows. The middle of the line is 5,000.", {"k": "own", "marks": [["ring", 326, 93, 68, 28]]}], ["Start with 9,800. It is only 200 less than 10,000. Which arrow is close to 10,000?", [{"k": "own", "marks": [["ring", 641, 93, 78, 28]]}, {"k": "cards", "items": ["3,200", "9,800", "1,100"], "now": [1]}]], ["Look at 1,100 and 3,200. Both are less than 5,000. Which one is nearer to 0?", [{"k": "own", "marks": [["ring", 22, 93, 36, 28], ["ring", 326, 93, 68, 28]]}, {"k": "cards", "items": ["3,200", "9,800", "1,100"], "now": [0, 2]}]], ["Halfway from 0 to 5,000 is 2,500. Which number is after 2,500?", [{"k": "own", "marks": [["line", 200, 64, 200, 88, "r"], ["t", 200, 106, "2,500", "r", 20]]}, {"k": "cards", "items": ["3,200", "9,800", "1,100"], "now": [0, 2]}]], ["So write the number for A, for B and for C.", [{"k": "own"}, {"k": "cards", "items": ["3,200", "9,800", "1,100"]}]]], "write": [{"k": "own", "marks": [["ring", 326, 93, 68, 28]]}, [{"k": "own", "marks": [["ring", 641, 93, 78, 28]]}, {"k": "cards", "items": ["3,200", "9,800", "1,100"], "now": [1]}], [{"k": "own", "marks": [["ring", 22, 93, 36, 28]]}, {"k": "cards", "items": ["3,200", "9,800", "1,100"], "now": [2]}], [{"k": "own", "marks": [["ring", 326, 93, 68, 28]]}, {"k": "cards", "items": ["3,200", "9,800", "1,100"], "now": [0]}], [{"k": "own"}, {"k": "cards", "items": [["1,100", "A"], ["3,200", "B"], ["9,800", "C"]]}]]},
   "ask": "Match the numbers to the arrows A, B and C: 3,200, 9,800 and 1,100. // A = [1,100] , B = [3,200] , C = [9,800]"
+ },
+ "youdo-10": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "The midpoint is 5,000. The number is less than 5,000.",
+   "Halfway from 0 to 5,000 is 2,500.",
+   "The number must be more than 2,500.",
+   "So 3,000, 4,000 and 4,800 all work."
+  ],
+  "why": "A number past halfway is closer to the end.",
+  "say": [
+   "Halfway from 0 to 5,000 is 2,500.",
+   "3,000"
+  ],
+  "answer": "3,000 · 4,000 · 4,800. Any number from 2,501 to 4,999 works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["arrow", 212.0, 78, 212.0, 112, "r"], ["t", 212.0, 62, "3,000", "r", 24], ["arrow", 266.0, 42, 266.0, 112, "r"], ["t", 266.0, 26, "4,000", "r", 24], ["arrow", 309.2, 78, 309.2, 112, "r"], ["t", 309.2, 62, "4,800", "r", 24]]}, {"k": "eq", "rows": ["3,000", "4,000", "4,800"]}]]}
  }
 }

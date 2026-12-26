@@ -27,6 +27,8 @@
   "a8b5ad7fb2": "Each object *starts at 0*. / I follow its own line. | A is about [3], / B is about [9], / C is about [7] centimeters.",
   "4fd5abab10": "The *greatest* number / is the longest. | A is [4], B is [4], / C is [5] inches. / [C] is the longest.",
   "cc7d843399": "The end is between 9 and 10, / past the *middle*. | It is closer to [10]. / It is about [10] centimeters.",
-  "8a07a5a3f3": "The end is between 4 and 5, / past the *middle*. | It is closer to [5]. / It is about [5] inches."
+  "8a07a5a3f3": "The end is between 4 and 5, / past the *middle*. | It is closer to [5]. / It is about [5] inches.",
+  "865c4ff389": "The stick does not have / to start at 0. | Start at [0]. / End at [4].",
+  "87044b9286": "The end does not have / to be exactly on 5. | Both lines are about [5] cm long."
  }
 }

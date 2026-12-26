@@ -28,6 +28,7 @@
   "e11bd00cc3": "Any *6 joined squares* / make an area of 6. | For example, / 2 rows of [3] / or a line of [6].",
   "ae34e4b772": "Adding the same number / is *multiplying*. / [Three] 5s: [3] groups of 5. | 5 + 5 + 5 / = [3] × 5.",
   "1e7ffa97c5": "*Equal rows*: / 3 rows of 4. | 4, 8, [12]. / The area is [12] squares.",
-  "d5aeff7aba": "A rectangle has / *equal rows*. | 3 rows of 5. / 5, 10, [15]. / The area is [15] squares."
+  "d5aeff7aba": "A rectangle has / *equal rows*. | 3 rows of 5. / 5, 10, [15]. / The area is [15] squares.",
+  "95c04af0c3": "2 half *squares* make 1 square. | [4] squares and [2] half squares"
  }
 }

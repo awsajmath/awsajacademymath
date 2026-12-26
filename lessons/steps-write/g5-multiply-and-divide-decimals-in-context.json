@@ -376,36 +376,22 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the profit on each key ring.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Cost of 1: 2.32 ÷ 8 = 0.29. It is QR 0.29.",
-   "Price of 1: 3.20 ÷ 5 = 0.64. It is QR 0.64.",
-   "Profit is the price take away the cost.",
-   "So 0.64 − 0.29 = 0.35. The profit is QR 0.35."
+   "Choose a price for 1: QR 0.90.",
+   "Find the money for 8: 0.90 × 8 = 7.20.",
+   "Subtract the cost: 7.20 − 2.40 = 4.80.",
+   "So the profit is QR 4.80. It is more than QR 4."
   ],
-  "why": "The price is more than the cost. The extra money is the profit.",
+  "why": "Profit = money we get − cost.",
   "say": [
-   "Find the cost of 1.",
-   "Find the price of 1.",
-   "Subtract to find the profit."
+   "Profit is the money we get,",
+   "take away the cost.",
+   "price of 1: QR 0.90,",
+   "profit on 8: QR 4.80"
   ],
-  "answer": "The cost is QR 0.29, the price is QR 0.64 and the profit is QR 0.35.",
-  "pic": {
-   "fp": "pufp50",
-   "make": [
-    ["Cost: share QR 2.32 into 8 piles. Each pile gets 29 dirhams.", {"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "29 dh", "names": "1 key ring"}],
-    ["Price: share QR 3.20 into 5 piles. Each pile gets 64 dirhams.", {"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "64 dh", "names": "1 key ring"}],
-    ["Take 64 dirhams, the price of 1. Take away 29 dirhams, the cost of 1. Count what is left.", {"k": "money", "items": ["25 dh", "10 dh", "25 dh", "1 dh", "1 dh", "1 dh", "1 dh"], "x": 5}]
-   ],
-   "see": [
-    ["Read the story two times. Circle the 4 numbers.", {"k": "story", "nums": ["QR 2.32", "8 key rings", "boxes of 5", "QR 3.20"], "q": "How much profit is made on each key ring?"}],
-    ["The cost of 8 key rings is QR 2.32. One part is the cost of 1: 2.32 ÷ 8 = 0.29.", {"k": "bar", "rows": [{"lab": "Cost", "n": [8, 0.29, "0.29", "o"], "top": "QR 2.32"}]}],
-    ["The price of 5 key rings is QR 3.20. One part is the price of 1: 3.20 ÷ 5 = 0.64.", {"k": "bar", "rows": [{"lab": "Cost", "n": [8, 0.29, "0.29", "o"], "top": "QR 2.32"}, {"lab": "Price", "n": [5, 0.64, "0.64", "g"], "top": "QR 3.20"}]}],
-    ["Take 1 part from each bar. The gap is the profit.", {"k": "bar", "rows": [{"lab": "Price", "parts": [[0.64, "QR 0.64", "g"]]}, {"lab": "Cost", "parts": [[0.29, "QR 0.29", "o"], [0.35, "?", "w", "d"]]}]}],
-    ["So take the cost of 1 away from the price of 1.", [{"k": "bar", "rows": [{"lab": "Price", "parts": [[0.64, "QR 0.64", "g"]]}, {"lab": "Cost", "parts": [[0.29, "QR 0.29", "o"], [0.35, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["0.64 − 0.29 = ?"]}]]
-   ]
-  },
-  "fill": ["0.35", "0.35"]
+  "answer": "Price of 1: QR 0.90, profit on 8: QR 4.80. Any price more than QR 0.80 works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["price of 1: QR 0.90, profit on 8: QR ?"]}]], "write": [{"k": "eq", "rows": ["price of 1: QR 0.90, profit on 8: QR ?"]}, {"k": "eq", "rows": ["price of 1: QR 0.90, profit on 8: QR ?"]}, {"k": "eq", "rows": ["price of 1: QR 0.90, profit on 8: QR 4.80"]}, {"k": "eq", "rows": ["price of 1: QR 0.90, profit on 8: QR 4.80"]}]}
  },
  "ido-2": {
   "goal": "We find: how much more the box costs than the bar.",
@@ -508,5 +494,22 @@
    ]
   },
   "fill": ["2.3", "0.3", "0.3", "3"]
+ },
+ "youdo-7": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Choose the number of cans: 2.",
+   "Divide the total by 2.",
+   "14.40 ÷ 2 = 7.20.",
+   "So 2 cans cost QR 7.20 each."
+  ],
+  "why": "Division finds the price of 1 when all cans cost the same.",
+  "say": [
+   "Choose how many cans.",
+   "Then divide.",
+   "2 × QR 7.20 = QR 14.40"
+  ],
+  "answer": "2 × QR 7.20 = QR 14.40 · 4 × QR 3.60 = QR 14.40 · 6 × QR 2.40 = QR 14.40. Also 3 × 4.80, 5 × 2.88, 8 × 1.80 and more.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 × QR ? = QR 14.40"]}]], "write": [{"k": "eq", "rows": ["2 × QR ? = QR 14.40"]}, {"k": "eq", "rows": ["2 × QR ? = QR 14.40"]}, {"k": "eq", "rows": ["2 × QR 7.20 = QR 14.40"]}, {"k": "eq", "rows": ["2 × QR 7.20 = QR 14.40", "4 × QR 3.60 = QR 14.40", "6 × QR 2.40 = QR 14.40"]}]}
  }
 }

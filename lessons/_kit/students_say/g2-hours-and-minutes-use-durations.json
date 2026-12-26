@@ -30,6 +30,8 @@
   "97420832e0": "I stop at / the *o'clock*. | [10] minutes to 11:00. / [25] more is [11:25].",
   "a2437718e0": "60 minutes / make *1 hour*. | 85 = 60 + 25. / 85 minutes is [1] hour / and [25] minutes.",
   "b028cdbd0f": "60 minutes / make *1 hour*. | 80 minutes is 1 hour 20. / It ends at [5:20]. / It is [false].",
-  "84b4f5e644": "I *count on* / from the start time. | 4:10 + 45 minutes / = [4:55]."
+  "84b4f5e644": "I *count on* / from the start time. | 4:10 + 45 minutes / = [4:55].",
+  "5f309a9593": "Count back from 5:30. | Start: [5]:[00]. / It lasts [30] minutes.",
+  "bbc75f0ef5": "4:10 to 5:00 / is 50 minutes. | read [20] minutes, play [30] minutes"
  }
 }

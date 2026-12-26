@@ -240,24 +240,20 @@
   "seePics": [-1, [{"k": "own", "n": 0}, {"k": "eq", "rows": ["35° + 75° = ?"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["35° + 75° = 110°", "180° − 110° = ?"], "size": 32}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["d = ?"], "size": 36}]]
  },
  "youdo-6": {
-  "goal": "We find: angle a in the triangle.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The square mark shows a right angle: 90°.",
-   "90°, a and a are the 3 angles of a triangle.",
-   "The angles in a triangle add to 180°.",
-   "Take 90° from 180°: 180° − 90° = 90°.",
-   "The 2 equal angles share 90°. Divide 90° by 2.",
-   "So 90° ÷ 2 = 45°. a = 45°."
+   "The 3 angles add to 180°.",
+   "180 − 90 = 90, so 90° is left.",
+   "Break 90° into 30° and 60°.",
+   "So the angles are 90°, 30° and 60°."
   ],
-  "why": "The 3 angles of a triangle add to 180°. Check: all the angles add to 180°.",
+  "why": "The angles in every triangle add to 180°.",
   "say": [
-   "Angles in a triangle make 180°.",
-   "180° − 90° = 90°.",
-   "90° ÷ 2 = 45°."
+   "The 3 angles add to 180°.",
+   "90° + 30° + 60° = 180°"
   ],
-  "answer": "a = 45°.",
-  "keep": [0, {"k": "own", "n": 0}, [{"k": "angle", "from": 0, "parts": [[90, "90°", "b"], [45, "a", "y"], [45, "a", "y"]]}, {"k": "eq", "rows": ["90° + a + a = 180°"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["180° − 90° = 90°"], "size": 36}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["180° − 90° = 90°      90° ÷ 2 = ?"], "size": 30}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["90° ÷ 2 = 45°      a = 45°"], "size": 30}]],
-  "seePics": [-1, [{"k": "own", "n": 0}, {"k": "eq", "rows": ["90° + a + a = 180°"], "size": 34}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["180° − 90° = ?"], "size": 36}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["180° − 90° = 90°      90° ÷ 2 = ?"], "size": 30}], [{"k": "own", "n": 0}, {"k": "eq", "rows": ["a = ?"], "size": 36}]]
+  "answer": "90° + 30° + 60° = 180° · 90° + 45° + 45° = 180° · 90° + 20° + 70° = 180°. Check: the other 2 angles add to 90°.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["90° + ?° + ?° = 180°"]}]], "write": [{"k": "eq", "rows": ["90° + ?° + ?° = 180°"]}, {"k": "eq", "rows": ["90° + ?° + ?° = 180°"]}, {"k": "eq", "rows": ["90° + 30° + 60° = 180°"]}, {"k": "eq", "rows": ["90° + 30° + 60° = 180°", "90° + 45° + 45° = 180°", "90° + 20° + 70° = 180°"]}]}
  },
  "pre-0": {
   "goal": "We find: 92 + 47 = .",
@@ -507,35 +503,20 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: x and y.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The 3 angles make 180°. 180 − 60 = 120 for x and y.",
-   "x is 1 part and y is 2 parts. That is 3 equal parts.",
-   "Share 120 into 3 equal parts to find x. Then take 2 parts for y.",
-   "So x = 120 ÷ 3 = 40 and y = 2 × 40 = 80. x = 40° and y = 80°."
+   "Pick 2 cards: 50° and 60°.",
+   "50 + 60 = 110.",
+   "180 − 110 = 70. There is a 70° card.",
+   "So 50°, 60° and 70° work."
   ],
-  "why": "y is 2 times x. Together they are 3 equal parts of the same size.",
+  "why": "The 3 angles of a triangle add to 180°.",
   "say": [
-   "120 is left for 3 parts.",
-   "1 part is 40.",
-   "y is 2 parts: 80."
+   "Pick 2 angles.",
+   "Then find the third.",
+   "50° + 60° + 70° = 180°"
   ],
-  "answer": "x = 40° and y = 80°.",
-  "pic": {
-   "fp": "hovpa0",
-   "make": [
-    ["Take a paper strip for 180°. Mark 60° on it. x and y share the other part.", {"k": "bar", "rows": [{"parts": [[180, "180°", "w"]]}, {"parts": [[60, "60°", "o"], [120, "x and y", "w"]]}]}],
-    ["y is 2 times x. Fold the other part into 3 equal parts: 1 for x, 2 for y.", {"k": "bar", "rows": [{"parts": [[180, "180°", "w"]]}, {"parts": [[60, "60°", "o"], [40, "1 part", "g"], [40, "1 part", "p"], [40, "1 part", "p"]], "under": [[1, 1, "x"], [2, 3, "y"]]}]}]
-   ],
-   "see": [
-    ["Look at the triangle. The 3 angles are 60°, x and y. They make 180°.", {"k": "own", "marks": [["ring", 90, 238, 114, 70], ["ring", 426, 277, 50, 48], ["ring", 201, 110, 50, 50]]}],
-    ["Take away 60 from 180. 180 − 60 = ?", [{"k": "own", "h": 150, "marks": [["ring", 90, 238, 114, 70]]}, {"k": "bar", "rows": [{"parts": [[180, "180°", "w"]]}, {"parts": [[60, "60°", "o"], [120, "?", "w"]]}]}]],
-    ["180 − 60 = 120. x and y share 120°.", [{"k": "own", "h": 150, "marks": [["ring", 90, 238, 114, 70]]}, {"k": "bar", "rows": [{"parts": [[180, "180°", "w"]]}, {"parts": [[60, "60°", "o"], [120, "120°", "w"]]}]}]],
-    ["Draw x as 1 part and y as 2 parts. They make 3 equal parts.", [{"k": "own", "h": 150, "marks": [["ring", 426, 277, 50, 48], ["ring", 201, 110, 50, 50]]}, {"k": "bar", "rows": [{"parts": [[60, "60°", "o"], [120, "120°", "w"]]}, {"parts": [[60, "60°", "o"], [40, "1 part", "g"], [40, "1 part", "p"], [40, "1 part", "p"]], "under": [[1, 1, "x"], [2, 3, "y"]]}]}]],
-    ["Find 1 part: share 120 into 3 equal parts.", [{"k": "own", "h": 150, "marks": [["ring", 426, 277, 50, 48], ["ring", 201, 110, 50, 50]]}, {"k": "bar", "rows": [{"parts": [[60, "60°", "o"], [120, "120°", "w"]]}, {"parts": [[60, "60°", "o"], [40, "?", "g"], [40, "?", "p"], [40, "?", "p"]], "under": [[1, 3, "120 ÷ 3"]]}]}]],
-    ["So write 1 part for x. Write 2 parts together for y.", [{"k": "own", "h": 150, "marks": [["ring", 426, 277, 50, 48], ["ring", 201, 110, 50, 50]]}, {"k": "bar", "rows": [{"parts": [[60, "60°", "o"], [120, "120°", "w"]]}, {"parts": [[60, "60°", "o"], [40, "1 part", "g"], [40, "1 part", "p"], [40, "1 part", "p"]], "under": [[1, 1, "x = ?"], [2, 3, "y = ?"]]}]}]]
-   ]
-  },
-  "fill": ["40°", "80°"]
+  "answer": "50° + 60° + 70° = 180° · 30° + 60° + 90° = 180° · 20° + 60° + 100° = 180°. Also 20, 70, 90 and 30, 50, 100. Order does not matter.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["50° + 60° + ?° = 180°"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["50° + 60° + ?° = 180°"]}], [{"k": "own"}, {"k": "eq", "rows": ["50° + 60° + ?° = 180°"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["50° + 60° + 70° = 180°", "30° + 60° + 90° = 180°", "20° + 60° + 100° = 180°"]}]]}
  }
 }

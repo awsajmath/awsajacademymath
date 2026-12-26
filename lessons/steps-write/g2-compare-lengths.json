@@ -319,23 +319,22 @@
   "keep": [0, 1, 3, {"k": "gk", "p": [["t", "Example:", "k", 24], ["bar", [["length", [[120, "120 cm", "r"]]], ["width", [[60, "60 cm", "b"], [60, "difference", "g"]]]], {}], ["eq", "120 − 60 = {b:60} cm", 32], ["t", "length − width = difference", "k", 24]]}]
  },
  "youdo-7": {
-  "goal": "We find: how many cm longer the red ribbon is.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "The red ribbon is 2 m. The blue ribbon is 145 cm.",
-   "1 m = 100 cm.",
-   "2 m is 2 groups of 100 cm: 200 cm.",
-   "Find the difference: 200 − 145.",
-   "Count on from 145 to 150: 5. Then 150 to 200: 50.",
-   "So the red ribbon is 55 cm longer."
+   "Pick 3 cards: 90 mm, 12 cm and 150 cm.",
+   "90 mm = 9 cm.",
+   "9 is less than 12. 12 is less than 150.",
+   "So 90 mm < 12 cm < 150 cm."
   ],
-  "why": "Use the same unit first: 200 cm − 145 cm = 55 cm.",
+  "why": "We need the same unit to compare.",
   "say": [
-   "Same unit first.",
-   "Then compare the numbers."
+   "90 mm is 9 cm,",
+   "so it is the shortest.",
+   "90 mm < 12",
+   "cm < 150 cm"
   ],
-  "answer": "The red ribbon is 55 cm longer.",
-  "keep": [{"k": "cards", "items": [["2 m", "red ribbon"], ["145 cm", "blue ribbon"]]}, {"k": "bar", "rows": [{"parts": [[1, "1 m", "b"]], "lab": "m"}, {"parts": [[1, "100 cm", "g"]], "lab": "cm"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[1, "1 m", "b"], [1, "1 m", "b"]], "lab": "m"}, {"parts": [[1, "100 cm", "g"], [1, "100 cm", "g"]], "lab": "cm", "under": [[0, 1, "200 cm"]]}], "fit": true}, 1, {"k": "open", "stops": ["145 cm", "150 cm", "200 cm"], "jumps": [[0, 1, "5"], [1, 2, "50"]]}, {"k": "bar", "rows": [{"parts": [[200, "200 cm", "r"]], "lab": "red ribbon"}, {"parts": [[145, "145 cm", "b"], [55, "55 cm", "y"]], "lab": "blue ribbon"}]}],
-  "seePics": [{"k": "bar", "rows": [{"parts": [[1, "1 m", "b"], [1, "1 m", "b"]], "lab": "m"}, {"parts": [[1, "100 cm", "g"], [1, "100 cm", "g"]], "lab": "cm", "under": [[0, 1, "?"]]}], "fit": true}, {"k": "bar", "rows": [{"parts": [[200, "200 cm", "r"]], "lab": "red ribbon"}, {"parts": [[145, "145 cm", "b"], [55, "?", "y", "d"]], "lab": "blue ribbon"}]}, {"k": "open", "stops": ["145 cm", "150 cm", "200 cm"], "jumps": [[0, 1, "?"], [1, 2, "?"]]}, {"k": "eq", "rows": ["200 cm − 145 cm = ? cm"]}]
+  "answer": "90 mm < 12 cm < 150 cm · 12 cm < 130 mm < 2 m. In order: 90 mm, 12 cm, 130 mm, 150 cm, 2 m.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["90 mm < 12 cm < 150 cm", "12 cm < 130 mm < 2 m"]}]]}
  },
  "warm-2": {
   "goal": "We find: < or > for 405 and 450.",
@@ -385,5 +384,23 @@
    "90 − 45 = 45."
   ],
   "answer": "90 − 45 = 45."
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "6 cm = 60 mm.",
+   "7 cm = 70 mm.",
+   "Pick a number between 60 and 70: 64.",
+   "So 6 cm < 64 mm < 7 cm."
+  ],
+  "why": "We can compare when the units are the same.",
+  "say": [
+   "6 cm is 60 mm.",
+   "7 cm is 70 mm.",
+   "6 cm < 61",
+   "mm < 7 cm"
+  ],
+  "answer": "6 cm < 61 mm < 7 cm · 6 cm < 64 mm < 7 cm · 6 cm < 68 mm < 7 cm. Any whole number from 61 to 69.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6 cm < ? mm < 7 cm"]}]], "write": [{"k": "eq", "rows": ["6 cm < ? mm < 7 cm"]}, {"k": "eq", "rows": ["6 cm < ? mm < 7 cm"]}, {"k": "eq", "rows": ["6 cm < ? mm < 7 cm"]}, {"k": "eq", "rows": ["6 cm < 61 mm < 7 cm", "6 cm < 64 mm < 7 cm", "6 cm < 68 mm < 7 cm"]}]}
  }
 }

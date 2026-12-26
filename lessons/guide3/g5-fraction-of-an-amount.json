@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "How many boys play football?",
+   "say": "Pick the first number. Find 3 fourths of it.",
+   "ask": "What is 3 fourths of 8?",
    "look_for": {
-    "right": "540 ÷ 9 = 60, 4 × 60 = 240 girls",
-    "mistake": "Guesses without looking at the picture."
+    "right": "3/4 of 8 = 1/2 of 12 · 3/4 of 16 = 1/2 of 24 · 3/4 of 40 = 1/2 of 60. Check: find both answers. They must be the same.",
+    "mistake": "Writes the same number in both boxes."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How many boys play football?",
    "look_for": {
-    "right": "1: 7 · 2: 60 (96 ÷ 8 = 12, 12 × 5 = 60) · 3: 540 ÷ 9 = 60, 4 × 60 = 240 girls. 540 − 240 = 300 boys. 1/2 of 300 = 150 boys.",
+    "right": "1: 7 · 2: 60 (96 ÷ 8 = 12, 12 × 5 = 60) · 3: 3/4 of 8 = 1/2 of 12 · 3/4 of 16 = 1/2 of 24 · 3/4 of 40 = 1/2 of 60. Check: find both answers. They must be the same.",
     "mistake": "Finding half of the girls."
    }
   },
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "True. False ( 3/4 of 20 = 15).",
     "mistake": "Circles True for 16: does not work out 20 ÷ 4 × 3 = 15."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Divide 60 by the bottom. Multiply by the top.",
+   "ask": "What is 1 third of 60?",
+   "look_for": {
+    "right": "2/3 of 60 = 40 · 3/4 of 60 = 45 · 3/5 of 60 = 36. Also 4 fifths of 60 = 48. There are 4 ways.",
+    "mistake": "Divides by the top and multiplies by the bottom."
    }
   }
  ]

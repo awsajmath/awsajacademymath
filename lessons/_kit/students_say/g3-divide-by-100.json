@@ -27,6 +27,8 @@
   "043e739902": "1 gem is 100 points. / I *divide by 100*, / then add. | 4,300 ÷ 100 = [43]. / 800 ÷ 100 = [8]. / [43] + [8] = [51] gems.",
   "d1d7369644": "Divide *undoes* multiply. | 1,900 ÷ 100 = [19]. / Hamad is [not right].",
   "a5c87524b4": "Boxes of 100: / I count the *hundreds*. | 900 ÷ 100 = [9]. / [9] boxes.",
-  "eaa263e20b": "÷ 10: move *1 place* right. / ÷ 100: move *2 places* right. | 400 ÷ 10 = [40]. / 400 ÷ 100 = [4]."
+  "eaa263e20b": "÷ 10: move *1 place* right. / ÷ 100: move *2 places* right. | 400 ÷ 10 = [40]. / 400 ÷ 100 = [4].",
+  "8fb65863d0": "Find both answers. / They must be the same. | [3,000] ÷ 100 = [300] ÷ 10",
+  "bfd2fe3807": "25 gems are 25 *hundreds*. | Sara: [2,000] points Ali: [500] points"
  }
 }

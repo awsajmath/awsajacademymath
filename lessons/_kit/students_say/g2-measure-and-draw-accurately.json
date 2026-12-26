@@ -27,6 +27,8 @@
   "709d1fe7c1": "I *start at 0* / and stop at 5. | My line is / [5] cm long.",
   "c87af5e6da": "4 *tens* and 6 ones. | 40 + 6 = [46].",
   "7e9e31d6f1": "10 mm is *1 cm*. / 90 mm is 9 cm. | I draw from 0 / to [9] cm.",
-  "584b53e005": "The line *starts at 2*, / not 0. / I count the spaces. | 8 − 2 = [6]. / It is [6] cm, not 8. / Badr is [not right]."
+  "584b53e005": "The line *starts at 2*, / not 0. / I count the spaces. | 8 − 2 = [6]. / It is [6] cm, not 8. / Badr is [not right].",
+  "9490a69046": "If it is 4 cm wide, / it is 6 cm long. | [6] cm long and [4] cm wide",
+  "45caf16e7d": "6 cm / and 4 cm make 10 cm. | [6] cm + [4] cm / = 10 cm"
  }
 }

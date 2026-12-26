@@ -147,15 +147,24 @@
   },
   {
    "n": 17,
-   "say": "Let's check our answers.",
-   "ask": "Which piece needs a flip?",
+   "say": "Slide, turn or flip the shapes.",
+   "ask": "Where can the triangles go?",
    "look_for": {
-    "right": "1: the triangle (turn it to fit) · 2: the square slot (on the right) · 3: the square and the triangle",
-    "mistake": "Circles the triangle slot for the square."
+    "right": "I made a house and a tree. A boat, a fish or a kite also works.",
+    "mistake": "Uses 1 triangle or adds other shapes."
    }
   },
   {
    "n": 18,
+   "say": "Let's check our answers.",
+   "ask": "Which piece needs a flip?",
+   "look_for": {
+    "right": "1: the triangle (turn it to fit) · 2: the square slot (on the right) · 3: the square and the triangle · 4: I made a house and a tree. A boat, a fish or a kite also works.",
+    "mistake": "Circles the triangle slot for the square."
+   }
+  },
+  {
+   "n": 19,
    "say": "Choose a shape and make it fit.",
    "ask": "How did you move it?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Find the slot for the circle.",
    "ask": "Which slot has no corners?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Look at the space in the house. Which shape fits?",
    "ask": "How many sides does the space have?",
    "look_for": {
@@ -182,12 +191,12 @@
    }
   },
   {
-   "n": 21,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "n": 22,
+   "say": "Turn each piece in your head.",
+   "ask": "Can you turn it to fit?",
    "look_for": {
-    "right": "the blue-green piece (flip it over)",
-    "mistake": "Guesses without looking at the picture."
+    "right": "There are 3 pieces: all the triangles.",
+    "mistake": "Circles only the triangle with its point up."
    }
   }
  ]

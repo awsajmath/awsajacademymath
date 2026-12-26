@@ -147,15 +147,24 @@
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The digits 5 and 2 stay. They move places.",
+   "ask": "Which way do the digits move when you multiply?",
    "look_for": {
-    "right": "1: 1 place to the left. × 10. · 2: 100 · 3: b) 3.8 (380 ÷ 100) · 4: True. False (9 ÷ 100 = 0.09). True.",
-    "mistake": "5: Writes 65 for ___ × 10 = 6.5: multiplies again instead of dividing."
+    "right": "5.2 × 10 = 52 · 0.52 × 100 = 52 · 5,200 ÷ 100 = 52. Also 0.052 × 1,000, 520 ÷ 10 and 52,000 ÷ 1,000.",
+    "mistake": "Moves the digits the wrong way."
    }
   },
   {
    "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 1 place to the left. × 10. · 2: 100 · 3: b) 3.8 (380 ÷ 100) · 4: True. False (9 ÷ 100 = 0.09). True. · 5: 5.2 × 10 = 52 · 0.52 × 100 = 52 · 5,200 ÷ 100 = 52. Also 0.052 × 1,000, 520 ÷ 10 and 52,000 ÷ 1,000.",
+    "mistake": "5: Writes 65 for ___ × 10 = 6.5: multiplies again instead of dividing."
+   }
+  },
+  {
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is the missing number in 7.7 × ___ = 770?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "The digits moved 1 place right, so divide by 10.",
    "ask": "How many places did the 7 move?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Use the inverse: find 6.5 ÷ 10 and 0.024 × 1,000.",
    "ask": "What number times 10 makes 6.5?",
    "look_for": {
@@ -182,12 +191,12 @@
    }
   },
   {
-   "n": 21,
-   "say": "Undo the last step first.",
-   "ask": "What is my number?",
+   "n": 22,
+   "say": "46 is 10 times 4.6.",
+   "ask": "What is 4.6 × 100? What do you divide by next?",
    "look_for": {
-    "right": "3.72 (37.2 × 100 = 3,720; 3,720 ÷ 1,000 = 3.72)",
-    "mistake": "Writes 3,720: undoes the ÷ 100 but forgets to undo the × 1,000."
+    "right": "4.6 × 100 ÷ 10 = 46 · 4.6 × 1,000 ÷ 100 = 46. These are the only 2 ways.",
+    "mistake": "Uses the same number in both boxes, so 4.6 stays."
    }
   }
  ]

@@ -82,24 +82,22 @@
   "seePics": [{"k": "gk", "p": ["t", "Find how many books are left.", "k", 26]}, {"k": "story", "nums": ["723", "157"], "q": "Find how many books are left."}, {"k": "bar", "rows": [{"parts": [[157, "157", "r"], [566, "?", "o", "d"]], "top": "723"}]}, [{"k": "bar", "rows": [{"parts": [[157, "157", "r"], [566, "?", "o", "d"]], "top": "723"}]}, {"k": "eq", "rows": ["723 − 157 = ?"]}], {"k": "col", "op": "−", "rows": ["723", "157"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[157, "157", "r"], [566, "?", "o", "d"]], "top": "723"}]}, {"k": "eq", "rows": ["723 − 157 = ?"]}]]
  },
  "youdo-7": {
-  "goal": "We find: how many dates are left.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Read the story two times.",
-   "Circle 852, 167 and 245.",
-   "Draw a Take away bar. The whole is 852. 167 and 245 go away. The part that is left is the ? box.",
-   "Step 1: take away 167: 852 − 167 = 685.",
-   "Step 2: take away 245 from 685.",
-   "So 685 − 245 = 440. 440 dates are left."
+   "Try 250.",
+   "Ones: 5 − 0 = 5.",
+   "Tens: exchange a hundred. 12 − 5 = 7. Hundreds: 3 − 2 = 1.",
+   "175 is between 150 and 200.",
+   "So the shop can sell 250 dates."
   ],
-  "why": "Each part that goes away comes off the whole, one at a time.",
+  "why": "The dates sold and the dates left make 425.",
   "say": [
-   "Step 1: 852 − 167 = 685.",
-   "Step 2: 685 − 245 = 440.",
-   "440 dates are left."
+   "Pick a number. Subtract.",
+   "Then check.",
+   "425 − 250 = 175"
   ],
-  "answer": "852 − 167 = 685. 685 − 245 = 440 dates left.",
-  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"parts": [[167, "167", "r", "x"], [245, "245", "b"], [440, "?", "o", "d"]], "top": "852", "under": [[1, 2, "685"]]}]}, {"k": "eq", "rows": ["852 − 167 = 685"]}], [{"k": "bar", "rows": [{"parts": [[167, "167", "r", "x"], [245, "245", "b"], [440, "?", "o", "d"]], "top": "852", "under": [[1, 2, "685"]]}]}, {"k": "eq", "rows": ["685 − 245 = ?"]}], [{"k": "bar", "rows": [{"parts": [[167, "167", "r", "x"], [245, "245", "b"], [440, "440", "g"]], "top": "852", "under": [[1, 2, "685"]]}]}, {"k": "eq", "rows": ["685 − 245 = 440"]}]],
-  "seePics": [{"k": "gk", "p": ["t", "Find how many dates are left.", "k", 26]}, {"k": "story", "nums": ["852", "167", "245"], "q": "Find how many dates are left."}, {"k": "bar", "rows": [{"parts": [[167, "167", "r"], [245, "245", "b"], [440, "?", "o", "d"]], "top": "852"}]}, {"k": "col", "op": "−", "rows": ["852", "167"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[167, "167", "r"], [245, "245", "b"], [440, "?", "o", "d"]], "top": "852"}]}, {"k": "eq", "rows": ["852 − 167 = ?"]}], [{"k": "bar", "rows": [{"parts": [[167, "167", "r", "x"], [245, "245", "b"], [440, "?", "o", "d"]], "top": "852", "under": [[1, 2, "Step 1"]]}]}, {"k": "eq", "rows": ["_ − 245 = ?"]}], [{"k": "bar", "rows": [{"parts": [[167, "167", "r"], [245, "245", "b"], [440, "?", "o", "d"]], "top": "852"}]}, {"k": "eq", "rows": ["852 − 167 = ?", "_ − 245 = ?"]}]]
+  "answer": "425 − 250 = 175 · 425 − 264 = 161 · 425 − 230 = 195. It sells 226 to 274 dates.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["425 − 250 = ?"]}]], "write": [{"k": "eq", "rows": ["425 − 250 = ?"]}, {"k": "eq", "rows": ["425 − 250 = ?"]}, {"k": "eq", "rows": ["425 − 250 = ?"]}, {"k": "eq", "rows": ["425 − 250 = 175"]}, {"k": "eq", "rows": ["425 − 250 = 175", "425 − 264 = 161", "425 − 230 = 195"]}]}
  },
  "warm-3": {
   "goal": "We find: how many faces a cube has.",
@@ -504,41 +502,20 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the 2 missing digits.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Ones: 6 − 3 = 3. No exchange.",
-   "Tens: 6 + 8 = 14. The top tens digit is 4. 1 hundred was exchanged.",
-   "Hundreds: 5 − 1 = 4.",
-   "4 − 2 = 2. The bottom hundreds digit is 2.",
-   "So the digits are 4 and 2: 546 − 283 = 263."
+   "528 has 2 tens.",
+   "Put 4 in the tens. 2 is not enough, so exchange a hundred.",
+   "8 − 6 = 2, 12 − 4 = 8, 4 − 1 = 3.",
+   "So 528 − 146 = 382."
   ],
-  "why": "14 tens means 1 hundred was exchanged for 10 tens.",
+  "why": "We exchange a hundred when the tens are not enough.",
   "say": [
-   "14 − 8 = 6.",
-   "1 hundred was exchanged.",
-   "4 − 2 = 2.",
-   "The digits are 4 and 2."
+   "Look at the 2 tens in 528.",
+   "528 − 146 = 382"
   ],
-  "answer": "The missing digits are 4 and 2: 546 − 283 = 263.",
-  "pic": {
-   "fp": "39wv4m",
-   "make": [
-    ["Look at the tens. 6 rods are left. Put down 6 rods.", [{"k": "own", "marks": [["ring", 101, 148, 40, 40]], "h": 170}, {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "6 tens left"}]]}]],
-    ["Put back the 8 rods that were taken. How many tens were there?", [{"k": "own", "marks": [["ring", 101, 94, 40, 40]], "h": 170}, {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "left"}], ["b10", 0, 8, 0, {"lab": "put back"}]]]}]],
-    ["14 rods. Exchange 10 of them back for 1 hundred. How many rods are left over?", [{"k": "own", "marks": [["ring", 101, 40, 40, 40]], "h": 170}, {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "left"}], ["b10", 0, 8, 0, {"lab": "put back"}]], ["t", "6 + 8 = 14", "n", 26]]}]],
-    ["Now the hundreds. There were 5 flats. 1 was exchanged. How many are left?", [{"k": "own", "marks": [["ring", 47, 40, 40, 40]], "h": 170}, {"k": "gk", "p": [["b10", 5, 0, 0, {"x": [1, 0, 0], "lab": "5 − 1 = ?"}]]}]],
-    ["4 flats. Take flats until 2 are left. How many did you take?", [{"k": "own", "marks": [["ring", 47, 94, 40, 40], ["ring", 47, 148, 40, 40]], "h": 170}, {"k": "gk", "p": [["b10", 4, 0, 0, {"lab": "4 − ? = 2"}]]}]]
-   ],
-   "see": [
-    ["Look at the chart. The ones are done: 6 − 3 = 3. 2 digits are missing.", {"k": "own", "marks": [["ring", 101, 40, 40, 40], ["ring", 47, 94, 40, 40]], "crop": [0, -4, 380, 207]}],
-    ["Tens: something take away 8 leaves 6. 6 + 8 = ?", {"k": "own", "marks": [["path", "M96,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "? − 8 = 6", "n", 34], ["t", 292, 114, "6 + 8 = ?", "n", 34]], "crop": [0, -4, 380, 207]}],
-    ["6 + 8 = 14. There were 14 tens. 1 hundred was exchanged.", {"k": "own", "marks": [["path", "M96,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "14 − 8 = 6", "n", 34]], "crop": [0, -4, 380, 207]}],
-    ["Hundreds: there were 5. 1 hundred was exchanged. 5 − 1 = ?", {"k": "own", "marks": [["path", "M42,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "14 − 8 = 6", "n", 34], ["t", 292, 114, "5 − 1 = ?", "n", 34]], "crop": [0, -4, 380, 207]}],
-    ["5 − 1 = 4. Think: 4 take away what leaves 2?", {"k": "own", "marks": [["line", 55, 73, 75, 51, "r"], ["t", 85, 42, "4", "r", 18], ["path", "M42,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "14 − 8 = 6", "n", 34], ["t", 292, 114, "4 − ? = 2", "n", 34]], "crop": [0, -4, 380, 207]}],
-    ["So write the 2 missing digits. Add to check.", [{"k": "own", "marks": [["t", 121, 60, "?", "r", 26], ["t", 67, 114, "?", "r", 26], ["line", 55, 73, 75, 51, "r"], ["t", 85, 42, "4", "r", 18]], "h": 180}, {"k": "eq", "rows": ["263 + ?83 = 5?6"]}]]
-   ]
-  },
-  "fill": ["4", "2", "2", "4"]
+  "answer": "528 − 146 = 382 · 528 − 164 = 364 · 528 − 461 = 67. These are the only 3 ways. 641 is greater than 528.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["528 − ??? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["528 − ??? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["528 − ?4? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["528 − 146 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["528 − 146 = 382", "528 − 164 = 364", "528 − 461 = 67"]}]]}
  },
  "youdo-8": {
   "goal": "We find: how many shells Omar has.",

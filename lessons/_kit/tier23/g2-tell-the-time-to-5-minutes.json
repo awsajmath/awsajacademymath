@@ -29,6 +29,8 @@
   "f5f51be623": "Smaller: add 10 minutes first (20 past 9). Then 20 more.",
   "91bae0900c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "1634fcb513": "Give the first step: 2 numbers to the 12 is written. Student says 2 × 5, then the hour.",
-  "993a6262f9": "Give the first step: the long hand on 7 is drawn. Student draws the short hand."
+  "993a6262f9": "Give the first step: the long hand on 7 is drawn. Student draws the short hand.",
+  "4f7693db50": "Give the first number. The student finds the rest, then tries a different first number.",
+  "6061b178a2": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

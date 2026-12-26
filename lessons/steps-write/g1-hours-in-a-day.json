@@ -231,38 +231,21 @@
   "answer": "12 + 12 = 24 hours."
  },
  "youdo-6": {
-  "goal": "We find: how many hours are left in the day.",
+  "goal": "We find: our own problem that works.",
   "steps": [
-   "A day is 24 hours.",
-   "Add sleep and school: 11 + 6 = 17.",
-   "Take the 17 hours away from 24.",
-   "So 24 − 17 = 7. 7 hours are left."
+   "Sleep 10 hours. School 6 hours.",
+   "10 + 6 = 16.",
+   "24 − 16 = 8. 8 hours are left.",
+   "So 10 + 6 + 8 = 24 hours."
   ],
-  "why": "17 hours are used, and 17 + 7 = 24.",
+  "why": "1 day is 24 hours.",
   "say": [
-   "A day is 24 hours.",
-   "11 + 6 = 17.",
-   "24 − 17 = 7.",
-   "7 hours are left."
+   "Pick your sleep and school hours first.",
+   "sleep 10 + school",
+   "6 + other 8 = 24 hours"
   ],
-  "answer": "7 hours are left.",
-  "pic": {
-   "fp": "ud68d7",
-   "make": [
-    ["Take 24 counters. 1 counter is 1 hour of the day.", {"k": "gk", "p": [["cu", [[24, "g"]], {"per": 12}]]}],
-    ["Move 11 counters for sleep.", {"k": "gk", "p": [["cu", [[11, "b"]], {"lab": "sleep", "per": 12}], ["cu", [[13, "g"]], {"lab": "the rest of the day", "per": 14}]]}],
-    ["Move 6 counters for school. Count the green ones left.", {"k": "gk", "p": [["cu", [[11, "b"]], {"lab": "sleep", "per": 12}], ["cu", [[6, "o"]], {"lab": "school", "per": 12}], ["cu", [[2, "g"]], {"lab": "left: 1, 2, ...", "per": 12}], ["eq", "counters left: [?]", 30]]}]
-   ],
-   "see": [
-    ["Read it two times. Teacher reads, class says it back. Point to sleep. Point to school.", {"k": "own"}],
-    ["Put sleep and school together. 11 + 6 = ?", {"k": "own", "marks": [["path", "M6 72H260.7V138H6Z", "r"], ["path", "M264.7 72H396.0V138H264.7Z", "r"], ["path", "M6 146V156H398V146", "r"], ["t", 202, 172, "? hours", "r", 24]], "crop": [0, 0, 568, 190]}],
-    ["11 + 6 = 17 hours.", {"k": "own", "marks": [["path", "M6 72H260.7V138H6Z", "r"], ["path", "M264.7 72H396.0V138H264.7Z", "r"], ["path", "M6 146V156H398V146", "r"], ["t", 202, 172, "17 hours", "r", 24]], "crop": [0, 0, 568, 190]}],
-    ["Now count on from 17 to 24. First jump to 20.", [{"k": "own", "h": 130}, {"k": "line", "lo": 17, "hi": 24, "step": 1, "lab": 1, "jumps": [[17, 20, "?"]]}]],
-    ["That is a jump of 3. Now jump from 20 to 24.", [{"k": "own", "h": 130}, {"k": "line", "lo": 17, "hi": 24, "step": 1, "lab": 1, "jumps": [[17, 20, "3"], [20, 24, "?"]]}]],
-    ["That is a jump of 4. Put the 2 jumps together.", [{"k": "own", "h": 130}, {"k": "line", "lo": 17, "hi": 24, "step": 1, "lab": 1, "jumps": [[17, 20, "3"], [20, 24, "4"]]}]],
-    ["So write how many hours are left.", {"k": "own"}]
-   ]
-  }
+  "answer": "Sleep 10 + school 6 + other 8 = 24 hours. Check: the 3 numbers add to 24.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["sleep 10 + school 6 + other ? = 24 hours"]}]], "write": [{"k": "eq", "rows": ["sleep 10 + school 6 + other ? = 24 hours"]}, {"k": "eq", "rows": ["sleep 10 + school 6 + other ? = 24 hours"]}, {"k": "eq", "rows": ["sleep 10 + school 6 + other 8 = 24 hours"]}, {"k": "eq", "rows": ["sleep 10 + school 6 + other 8 = 24 hours"]}]}
  },
  "exit-0": {
   "goal": "We find: how many hours are in 1 day.",
@@ -496,5 +479,23 @@
   "answer": "False. Midnight to midnight is 24 hours.",
   "ask": "Noor says: “From midnight to the next midnight is 12 hours.” Circle True or False. {True|*False} // [24] hours",
   "pic": {"fp": "2lzvaf", "first": true, "make": [["Set a clock to 12. It is midnight.", {"k": "gk", "p": [["clk", 12, 0, {"lab": "midnight", "r": 80}]]}], ["Turn the hour hand 1 time around. Now it is noon. Count the hours.", {"k": "gk", "p": [["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}]]}], ["Turn it 1 more time. Now it is midnight again.", {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], {"gap": 50}]]}]], "see": [["Draw a clock. Midnight to noon is 1 turn.", {"k": "gk", "p": [["clk", 12, 0, {"lab": "midnight to noon", "r": 80, "a": [0, 59.5]}]]}], ["Draw 1 more clock. Noon to midnight is 1 more turn.", {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "midnight to noon", "r": 80, "a": [0, 59.5]}], ["clk", 12, 0, {"lab": "noon to midnight", "r": 80, "a": [0, 59.5]}], {"gap": 50}]]}], ["Write 12 hours under each clock. Add them.", {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], {"gap": 50}], ["eq", "12 + 12 = [?]", 38]]}], ["So is it 12 hours? Circle True or False. Write the hours.", {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], {"gap": 50}], ["eq", "[?] hours", 44], ["opt", ["True", "False"], {"z": 40}]]}]], "write": [{"k": "gk", "p": [["clk", 12, 0, {"lab": "midnight to noon: 12 hours", "r": 80, "a": [0, 59.5]}]]}, {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], {"gap": 50}], ["eq", "12 + 12 = {b:24}", 38]]}, {"k": "gk", "p": [["bar", [["1 turn", [[12, "12 hours", "b"]]], ["midnight to midnight", [[12, "12 hours", "b"], [12, "12 hours", "g"]]]]]]}, {"k": "gk", "p": [["bar", [["", [[12, "12 hours", "b"], [12, "12 hours", "g"]]]], {"top": "midnight to midnight"}], ["eq", "{b:24} hours", 40], ["opt", ["True", "False"]]]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 8 o'clock.",
+   "The clock shows 8 in the morning.",
+   "The hour hand goes around again.",
+   "So it shows 8 at night too."
+  ],
+  "why": "The hour hand goes around 2 times a day.",
+  "say": [
+   "The hour hand goes around 2 times",
+   "in 1 day.",
+   "8 in the morning",
+   "and 8 at night"
+  ],
+  "answer": "8 in the morning and 8 at night. For 12: noon and midnight.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? and ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? and ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["8 in the morning and ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["8 in the morning and ?"]}], [{"k": "own", "marks": [["line", 320.0, 134, 263.7083487540115, 166.50000000000003, "b"], ["line", 320.0, 134, 320.0, 32.599999999999994, "r"]]}, {"k": "eq", "rows": ["8 in the morning and 8 at night"]}]]}
  }
 }

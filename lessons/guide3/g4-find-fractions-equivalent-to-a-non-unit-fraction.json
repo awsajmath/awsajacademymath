@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Simplify 6/9 to 2/3, then check which cards are equal to 2/3.",
-   "ask": "Which fractions are equivalent to 6/9?",
+   "say": "Multiply the top and the bottom by the same number.",
+   "ask": "What times 3 is 15?",
    "look_for": {
-    "right": "12/18 and 2/3",
-    "mistake": "Circles 9/12 or 8/11: adds the same number to the top and bottom."
+    "right": "2/3 = 10/15 · 2/5 = 6/15. Other pairs that multiply to 30 also work.",
+    "mistake": "Adds the same number to the top and the bottom."
    }
   },
   {
@@ -186,7 +186,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 2/3 = 6/9 · 2: 4/5 = 8/10 · 3: 2/5 = 6/15 · 4: × 3: 4/7 = 12/21 · 5: 4/5 = 12/15 and 7/9 = 21/27 · 6: 12/18 and 2/3",
+    "right": "1: 2/3 = 6/9 · 2: 4/5 = 8/10 · 3: 2/5 = 6/15 · 4: × 3: 4/7 = 12/21 · 5: 4/5 = 12/15 and 7/9 = 21/27 · 6: 2/3 = 10/15 · 2/5 = 6/15. Other pairs that multiply to 30 also work.",
     "mistake": "Writes 2/3 = 8/9 for problem 1: adds 6 to the top and the bottom."
    }
   },
@@ -219,6 +219,15 @@
   },
   {
    "n": 25,
+   "say": "Multiply by 2, then 3, then 4, then 5.",
+   "ask": "What is 2 fifths with a denominator of 10?",
+   "look_for": {
+    "right": "2/5 = 4/10 = 6/15 = 8/20 = 10/25. With × 6, the denominator is 30. That is too big.",
+    "mistake": "Adds 5 to the denominator but not 2 to the numerator."
+   }
+  },
+  {
+   "n": 26,
    "say": "We must multiply or divide, not add.",
    "ask": "Is Tamim right?",
    "look_for": {

@@ -28,6 +28,8 @@
   "6dd048e6a9": "Give the first step: the other half is 6 is written. Student adds 6 + 6.",
   "1e86d6b92d": "Point: student points to each equal part, 1, 2. Then colors 1.",
   "45c0d33eb4": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "2fdb721ad3": "Point: cover one side. Student counts only the other side."
+  "2fdb721ad3": "Point: cover one side. Student counts only the other side.",
+  "08ae8b15ac": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "77b2ca4800": "Do 1 way together. Then the student makes a different one."
  }
 }

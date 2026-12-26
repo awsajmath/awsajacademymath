@@ -27,6 +27,8 @@
   "11ab3ad0a7": "Prerequisite first: check the ones only, 1 − 5. Ask, is it enough?",
   "607df32bc8": "Choice of 2: show 94 and 194. Ask, how many hundreds are left?",
   "1a960e65d8": "Prerequisite first: point to the bars. Ask, who has more? Then 647 − 285.",
-  "982ebc60cb": "Prerequisite first: 14 − 6 = 8. Then 444 − 262, the ones first."
+  "982ebc60cb": "Prerequisite first: 14 − 6 = 8. Then 444 − 262, the ones first.",
+  "05afae564f": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "22ac16e0cc": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

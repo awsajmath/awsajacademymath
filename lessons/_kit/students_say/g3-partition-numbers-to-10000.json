@@ -26,6 +26,8 @@
   "f767ce44f8": "The parts must be / the *column values*, / in any order. | [4,000 + 200 + 80 + 5] / [5 + 80 + 200 + 4,000] / make 4,285.",
   "620218cc68": "I put each part / in its *column*. / 700 is 7 hundreds. | Joud is [not right]. / The number is [7,723].",
   "de509d0e52": "*Zero* tens: / no tens part. | 9,108 = [9,000 + 100 + 8]. / I circle [b].",
-  "0013e6da23": "Each *column* gives a part. | 4,516 = [4,000] + [500] / + [10] + [6]."
+  "0013e6da23": "Each *column* gives a part. | 4,516 = [4,000] + [500] / + [10] + [6].",
+  "b7172ca37e": "6 thousands, 3 hundreds, / 0 tens and 8 ones. | [6,000] + [300] + [8] = [6,308]",
+  "a5fba35ab0": "5 thousands and 3 tens. / The other places have 0. | [5,030] = [5,000] + [30]"
  }
 }

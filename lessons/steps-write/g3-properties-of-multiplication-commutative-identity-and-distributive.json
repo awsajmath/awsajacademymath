@@ -365,40 +365,40 @@
   "answer": "7 × 5 = 35."
  },
  "youdo-8": {
-  "goal": "We find: 7 × 8, using 5 × 8 = 40 and 2 × 8 = 16.",
+  "goal": "We find: one that works.",
   "steps": [
-   "7 rows of 8 is 5 rows and 2 rows.",
-   "7 × 8 = (5 × 8) + (2 × 8).",
-   "5 × 8 = 40 and 2 × 8 = 16.",
-   "Add: 40 + 16 = 56.",
-   "So 7 × 8 = 56."
+   "Draw 3 rows of 4 dots. That is 12.",
+   "Turn the array. Now it has 4 rows of 3.",
+   "It still has 12 dots.",
+   "So 3 × 4 = 12 and 4 × 3 = 12."
   ],
-  "why": "5 rows and 2 rows make 7 rows, so 40 + 16 = 56.",
+  "why": "Turning an array does not change the total.",
   "say": [
-   "Split into 5 rows and 2 rows.",
-   "5 × 8 = 40.",
-   "2 × 8 = 16.",
-   "40 + 16 = 56."
+   "The rows and columns change.",
+   "The total does not.",
+   "3 × 4",
+   "= 12 4 × 3 = 12"
   ],
-  "answer": "7 × 8 = 56."
+  "answer": "3 × 4 = 12 4 × 3 = 12. Also 2 × 6 and 6 × 2, or 1 × 12 and 12 × 1.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M79 57a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M121 57a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M163 57a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M205 57a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M79 99a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M121 99a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M163 99a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M205 99a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M79 141a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M121 141a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M163 141a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["paint", "M205 141a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "r"], ["t", 157.0, 203, "3 × 4 = 12", "k", 27], ["paint", "M426 36a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "b"], ["paint", "M468 36a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "b"], ["paint", "M510 36a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "b"], ["paint", "M426 78a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "b"], ["paint", "M468 78a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "b"], ["paint", "M510 78a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "b"], ["paint", "M426 120a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "b"], ["paint", "M468 120a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "b"], ["paint", "M510 120a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "b"], ["paint", "M426 162a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "b"], ["paint", "M468 162a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "b"], ["paint", "M510 162a15 15 0 1 0 30 0a15 15 0 1 0 -30 0z", "b"], ["t", 483.0, 203, "4 × 3 = 12", "k", 27]]}, {"k": "eq", "rows": ["3 × 4 = 12 4 × 3 = 12"]}]]}
  },
  "youdo-9": {
-  "goal": "We find: 9 × 6 by splitting 9 rows into 5 rows and 4 rows.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Split the 9 rows: 5 rows and 4 rows.",
-   "5 × 6 = 30.",
-   "4 × 6 = 24.",
-   "Add: 30 + 24 = 54.",
-   "So 5 × 6 = 30, 4 × 6 = 24, 9 × 6 = 54."
+   "Split 8 rows into 5 rows and 3 rows.",
+   "5 × 6 = 30. 3 × 6 = 18.",
+   "30 + 18 = 48.",
+   "So 8 × 6 = 48."
   ],
-  "why": "5 rows and 4 rows make 9 rows, so 30 + 24 = 54.",
+  "why": "Splitting the rows does not change the total.",
   "say": [
-   "Split into 5 rows and 4 rows.",
-   "5 × 6 = 30.",
-   "4 × 6 = 24.",
-   "30 + 24 = 54."
+   "5 rows",
+   "and 3 rows make 8 rows.",
+   "8 × 6 = (5 × 6)",
+   "+ (3 × 6) = 48"
   ],
-  "answer": "5 × 6 = 30, 4 × 6 = 24, 9 × 6 = 54."
+  "answer": "8 × 6 = (5 × 6) + (3 × 6) = 48 · 8 × 6 = (4 × 6) + (4 × 6) = 48. The rows add to 8. The answer is always 48.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["8 × 6 = (5 × 6) + (3 × 6) = ?"]}]], "write": [{"k": "eq", "rows": ["8 × 6 = (5 × 6) + (3 × 6) = ?"]}, {"k": "eq", "rows": ["8 × 6 = (5 × 6) + (3 × 6) = ?"]}, {"k": "eq", "rows": ["8 × 6 = (5 × 6) + (3 × 6) = 48"]}, {"k": "eq", "rows": ["8 × 6 = (5 × 6) + (3 × 6) = 48", "8 × 6 = (4 × 6) + (4 × 6) = 48"]}]}
  },
  "exit-0": {
   "goal": "We find: 7 × 4 by splitting the 7 rows.",

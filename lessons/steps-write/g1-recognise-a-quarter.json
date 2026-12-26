@@ -457,5 +457,23 @@
   "answer": "C: one fourth is shaded.",
   "pic": {"fp": "1w7lpc2", "first": true, "make": [["Fold a paper square in half, corner to corner.", {"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 10], [0, 10]], "t": "square", "c": "o"}, {"p": [[0, 0], [10, 0], [10, 10]], "t": "fold 1", "c": "o"}]}], ["Fold it in half again.", {"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 10], [0, 10]], "t": "square", "c": "o"}, {"p": [[0, 0], [10, 0], [10, 10]], "t": "fold 1", "c": "o"}, {"p": [[5, 5], [10, 0], [10, 10]], "t": "fold 2", "c": "o"}]}], ["Open the square. Count the equal parts.", {"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 10], [0, 10]], "c": "w", "cut": [[0, 2], [1, 3]]}]}], ["Color 1 part. How many parts are colored?", [{"k": "own", "h": 230}, {"k": "eq", "rows": ["? of 4 parts"]}]]], "see": [["Look at the square. Count the equal parts.", {"k": "own", "h": 300}], ["There are 4 equal parts.", {"k": "own", "h": 300, "marks": [["t", 70, 30, "1", "n", 44], ["t", 110, 70, "2", "n", 44], ["t", 70, 110, "3", "n", 44], ["t", 30, 70, "4", "n", 44]]}], ["Now count the shaded parts.", {"k": "own", "h": 300, "marks": [["path", "M136 4L136 136L70 70Z", "y"]]}], ["1 part is shaded.", {"k": "own", "h": 300, "marks": [["path", "M136 4L136 136L70 70Z", "y"], ["t", 110, 70, "1", "n", 44]]}], ["So read the choices. Circle the words for 1 of 4 equal parts.", {"k": "own", "h": 300, "marks": [["path", "M136 4L136 136L70 70Z", "y"], ["t", 110, 70, "1", "n", 44]]}]], "write": [[{"k": "own", "h": 240, "marks": [["t", 70, 30, "1", "n", 44], ["t", 110, 70, "2", "n", 44], ["t", 70, 110, "3", "n", 44], ["t", 30, 70, "4", "n", 44]]}, {"k": "eq", "rows": ["4 equal parts"]}], [{"k": "own", "h": 240, "marks": [["path", "M136 4L136 136L70 70Z", "y"], ["t", 110, 70, "1", "n", 44]]}, {"k": "eq", "rows": ["1 part is shaded"]}], [{"k": "own", "h": 240, "marks": [["path", "M136 4L136 136L70 70Z", "y"], ["t", 70, 30, "1", "n", 44], ["t", 110, 70, "2", "n", 44], ["t", 70, 110, "3", "n", 44], ["t", 30, 70, "4", "n", 44]]}, {"k": "eq", "rows": ["1 of 4 equal parts"]}], [{"k": "own", "h": 240, "marks": [["path", "M136 4L136 136L70 70Z", "y"]]}, {"k": "eq", "rows": ["C. one fourth"]}]]},
   "ask": "How much is shaded? // {A. one half|B. one whole|*C. one fourth|D. two fourths}"
+ },
+ "youdo-10": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Flag 1: draw 3 lines down. Make 4 equal strips.",
+   "Color 1 strip red.",
+   "Flag 2: draw 1 line down and 1 line across the middle.",
+   "So color 1 part red. 1 fourth of each flag is red."
+  ],
+  "why": "1 fourth is 1 of 4 equal parts.",
+  "say": [
+   "Make 4 equal parts first.",
+   "Then color 1 red.",
+   "Color 1 part red.",
+   "1 fourth of each flag is red."
+  ],
+  "answer": "Check: 4 equal parts and only 1 red part.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M6 4h74.0v180h-74.0z", "r"], ["paint", "M338 4h148.0v90.0h-148.0z", "r"], ["line", 80.0, 4, 80.0, 184, "k"], ["line", 154.0, 4, 154.0, 184, "k"], ["line", 228.0, 4, 228.0, 184, "k"], ["line", 486.0, 4, 486.0, 184, "k"], ["line", 338, 94.0, 634, 94.0, "k"]]}]}
  }
 }

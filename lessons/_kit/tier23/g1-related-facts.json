@@ -28,6 +28,8 @@
   "6e922dfb07": "Smaller: ? + 3 = 5 and 5 − 3 = ? first. Then 13 and 7.",
   "e72d41bfa4": "Prerequisite first: 5 + 2 = 7, so 5 tens + 2 tens = 7 tens. Then ask, is it 700?",
   "8826ba7650": "Smaller: ? + 3 = 5 and 5 − 3 = ? first. Then 14 and 5.",
-  "53a736a065": "Fewer: do the ones whole only (8). Then say it as tens."
+  "53a736a065": "Fewer: do the ones whole only (8). Then say it as tens.",
+  "369408f131": "Give the first number. The student finds the rest, then tries a different first number.",
+  "f7b1fd94cb": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

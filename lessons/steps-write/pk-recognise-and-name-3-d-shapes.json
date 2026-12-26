@@ -385,31 +385,20 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: the shape that matches each thing.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Look at the can. Which shape matches?",
-   "The can is a cylinder. Look at the ball.",
-   "The ball is a sphere. Look at the box.",
-   "So the box is a rectangular prism. All match."
+   "A ball has a curved surface. It rolls. Draw it.",
+   "A box has flat faces. It stacks. Draw it.",
+   "So the ball rolls and the box stacks."
   ],
-  "why": "Each thing has the same shape as its partner.",
+  "why": "Curved surfaces roll. Flat faces stack.",
   "say": [
-   "The can is a cylinder.",
-   "The ball is a sphere.",
-   "The box is a rectangular prism."
+   "Curved things roll.",
+   "Flat things stack.",
+   "The ball rolls and the box stacks."
   ],
-  "answer": "The can matches the cylinder, the ball the sphere, the box the rectangular prism.",
-  "pic": {
-   "fp": "1ft0pwi",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -6, 430, 394], "marks": [["path", "M44 -1h50a14 14 0 0 1 14 14v92a14 14 0 0 1 -14 14h-50a14 14 0 0 1 -14 -14v-92a14 14 0 0 1 14 -14Z", "y"]]},
-    {"k": "own", "crop": [-6, -6, 430, 394], "marks": [["line", 156, 59, 262, 323, "o"], ["path", "M23 131h92a14 14 0 0 1 14 14v92a14 14 0 0 1 -14 14h-92a14 14 0 0 1 -14 -14v-92a14 14 0 0 1 14 -14Z", "y"]]},
-    {"k": "own", "crop": [-6, -6, 430, 394], "marks": [["line", 156, 59, 262, 323, "o"], ["line", 156, 191, 262, 59, "o"], ["path", "M38 262h64a14 14 0 0 1 14 14v92a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-92a14 14 0 0 1 14 -14Z", "y"]]},
-    {"k": "own", "crop": [-6, -6, 430, 394], "marks": [["line", 156, 59, 262, 323, "b"], ["line", 156, 191, 262, 59, "b"], ["line", 156, 323, 262, 191, "b"]]}
-   ]
-  }
+  "answer": "The ball rolls and the box stacks. A can works for both.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M87 115a70 70 0 1 0 140 0a70 70 0 1 0 -140 0z", "r"], ["path", "M90.5 94Q157 59 223.5 94", "k"], ["paint", "M400 92L440 58L570 58L530 92z", "y"], ["paint", "M530 92L570 58L570 142L530 180z", "o"], ["paint", "M400 92h130v88h-130z", "y"]]}]}
  },
  "youdo-4": {
   "goal": "We find: the sphere.",
@@ -440,5 +429,22 @@
   ],
   "answer": "The cone is on the left.",
   "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-8, -8, 426, 134]}, {"k": "own", "crop": [-8, -8, 426, 134], "marks": [["oval", 46, 1, 26, 26, "r"], ["path", "M174.7 24.2a30.5 10.4 0 1 0 61 0a30.5 10.4 0 1 0 -61 0Z", "r"], ["path", "M308 34L340.7 14.4L393 26.7L360.5 46.3Z", "r"]]}, {"k": "own", "crop": [-8, -8, 426, 134], "marks": [["path", "M25 4h68a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-68a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "b"]]}]}
+ },
+ "youdo-6": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick the sphere.",
+   "A sphere is round all over.",
+   "A ball is round all over. Draw a ball.",
+   "So a ball is a sphere."
+  ],
+  "why": "Things around us have 3-D shapes.",
+  "say": [
+   "Say the shape name.",
+   "Think of a thing.",
+   "A ball is a sphere."
+  ],
+  "answer": "A ball is a sphere. Can: cylinder. Box: rectangular prism. Dice: cube.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 139.0, 7.0, 106.0, 106.0, "r"], ["path", "M246 218a74 74 0 1 0 148 0a74 74 0 1 0 -148 0z", "k"], ["paint", "M320 188.4L348.15 208.85L337.4 241.95L302.6 241.95L291.85 208.85z", "p"], ["path", "M320 188.4L320 146.22", "k"], ["path", "M348.15 208.85L388.27 195.82", "k"], ["path", "M337.4 241.95L362.19 276.07", "k"], ["path", "M302.6 241.95L277.81 276.07", "k"], ["path", "M291.85 208.85L251.73 195.82", "k"]]}]}
  }
 }

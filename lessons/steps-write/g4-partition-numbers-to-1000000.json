@@ -415,36 +415,21 @@
   "answer": "408,056 = 400,000 + 8,000 + 50 + 6."
  },
  "youdo-8": {
-  "goal": "We decide: which is equal to 63,205?",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "a) 60,000 + 3,000 + 200 + 5 = 63,205: yes.",
-   "b) 60,000 + 300 + 20 + 5 = 60,325: no.",
-   "c) 6,000 + 3,000 + 200 + 5 = 9,205: no.",
-   "So circle a) 60,000 + 3,000 + 200 + 5."
+   "Pick 300,000, 5,000 and 9.",
+   "The ten thousands, hundreds and tens have no card.",
+   "Write 0 in those places.",
+   "So the number is 305,009."
   ],
-  "why": "Each digit has its own value. The 0 tens add nothing.",
+  "why": "0 holds the empty places.",
   "say": [
-   "Add each choice.",
-   "Look at every place.",
-   "Find the same number."
+   "Write 0",
+   "when a place has no card.",
+   "300,000 + 5,000 + 9 = 305,009"
   ],
-  "answer": "a) 60,000 + 3,000 + 200 + 5 is equal to 63,205.",
-  "pic": {
-   "fp": "wlrvou",
-   "make": [
-    ["Build 63,205 with counters. The T column is empty.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 6, "Th": 3, "H": 2, "O": 5}]}],
-    ["Under it, build choice a): 60,000 + 3,000 + 200 + 5. Compare the rows.", {"+": 1, "cnt": [{"TTh": 6, "Th": 3, "H": 2, "O": 5}, {"TTh": 6, "Th": 3, "H": 2, "O": 5}]}],
-    ["Now build choice b): 60,000 + 300 + 20 + 5. Compare the rows.", {"+": 1, "cnt": [{"TTh": 6, "Th": 3, "H": 2, "O": 5}, {"TTh": 6, "H": 3, "T": 2, "O": 5}]}],
-    ["Now build choice c): 6,000 + 3,000 + 200 + 5. Compare the rows.", {"+": 1, "cnt": [{"TTh": 6, "Th": 3, "H": 2, "O": 5}, {"Th": 9, "H": 2, "O": 5}]}]
-   ],
-   "see": [
-    ["Write 63,205 in the chart. Read the value of each digit.", {"k": "pv", "cols": "TTh Th H T O", "rows": [["number", "63,205"]]}],
-    ["Add choice a): 60,000 + 3,000 + 200 + 5. Write it under the number.", {"+": 1, "rows": [["number", "63,205"], ["a)", "63,205"]]}],
-    ["Add choice b): 60,000 + 300 + 20 + 5. It has no thousands.", {"+": 1, "rows": [["number", "63,205"], ["a)", "63,205"], ["b)", "60,325"]]}],
-    ["Add choice c): 6,000 + 3,000 + 200 + 5. It has no ten thousands.", {"+": 1, "rows": [["number", "63,205"], ["a)", "63,205"], ["b)", "60,325"], ["c)", "9,205"]]}],
-    ["So circle the choice with the same digits in the same places.", "="]
-   ]
-  }
+  "answer": "300,000 + 5,000 + 9 = 305,009 · 40,000 + 5,000 + 200 = 45,200 · 300,000 + 40,000 + 200 = 340,200. There are 10 ways. Write 0 in the empty places.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["300,000 + 5,000 + 9 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["300,000 + 5,000 + 9 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["300,000 + 5,000 + 9 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["300,000 + 5,000 + 9 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["300,000 + 5,000 + 9 = 305,009", "40,000 + 5,000 + 200 = 45,200", "300,000 + 40,000 + 200 = 340,200"]}]]}
  },
  "youdo-9": {
   "goal": "We find: 26,045 in words.",
@@ -603,5 +588,22 @@
   ],
   "answer": "four hundred twelve thousand, three hundred seventy-five",
   "ask": "Write 412,375 in words. [four hundred twelve] thousand, [three hundred seventy-five]"
+ },
+ "youdo-14": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "5,240 has 5 thousands, 2 hundreds and 4 tens.",
+   "Exchange 1 thousand for 10 hundreds.",
+   "Now there are 4 thousands and 12 hundreds.",
+   "So 5,240 = 4,000 + 1,200 + 40."
+  ],
+  "why": "The parts change, but the total stays the same.",
+  "say": [
+   "We can exchange 1",
+   "thousand for 10 hundreds.",
+   "5,240 = 5,000 + 200 + 40"
+  ],
+  "answer": "5,240 = 5,000 + 200 + 40 · 5,240 = 4,000 + 1,200 + 40 · 5,240 = 5,000 + 100 + 140. There are many ways. Check: the 3 parts add to 5,240.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["5,240 = ? + ? + ?"]}]], "write": [{"k": "eq", "rows": ["5,240 = ? + ? + ?"]}, {"k": "eq", "rows": ["5,240 = ? + ? + ?"]}, {"k": "eq", "rows": ["5,240 = ? + ? + ?"]}, {"k": "eq", "rows": ["5,240 = 5,000 + 200 + 40", "5,240 = 4,000 + 1,200 + 40", "5,240 = 5,000 + 100 + 140"]}]}
  }
 }

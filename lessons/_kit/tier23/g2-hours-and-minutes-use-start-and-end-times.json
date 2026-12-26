@@ -29,6 +29,8 @@
   "3370cb695a": "Fewer: find movie A only (1 hour, then 35). Then movie B.",
   "ffe27c6c0e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "da107a0285": "Smaller: 5:25 to 5:30 first (5 minutes). Then 5:30 to 5:50.",
-  "51fdbcffbc": "Give the first one: A is 30 minutes is written. Student finds B, then compares."
+  "51fdbcffbc": "Give the first one: A is 30 minutes is written. Student finds B, then compares.",
+  "4cc7242c05": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "10177773a7": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

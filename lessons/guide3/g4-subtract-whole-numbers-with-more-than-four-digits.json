@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is 57,315 − 22,104?",
+   "say": "Choose the ones digits first.",
+   "ask": "Which ones digits need an exchange?",
    "look_for": {
-    "right": "Jassim: 19,415; total: 75,305",
-    "mistake": "Circles d) in problem 5: does not work out 52,800 − 31,900 = 20,900."
+    "right": "45,312 − 34,806 = 10,506 · 62,541 − 51,729 = 10,812. Check: the first ones digit is smaller than the second.",
+    "mistake": "Takes 2 from 6, not 6 from 2."
    }
   },
   {
@@ -186,7 +186,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 57,315 − 22,104?",
    "look_for": {
-    "right": "1: 35,211 · 2: 27,808. Yes: exchange in the ones and in the thousands · 3: 33,841 · 4: 117,215 · 5: a) 19,000 and c) 19,500 · 6: Jassim: 19,415; total: 75,305",
+    "right": "1: 35,211 · 2: 27,808. Yes: exchange in the ones and in the thousands · 3: 33,841 · 4: 117,215 · 5: a) 19,000 and c) 19,500 · 6: 45,312 − 34,806 = 10,506 · 62,541 − 51,729 = 10,812. Check: the first ones digit is smaller than the second.",
     "mistake": "Circles d) in problem 5: does not work out 52,800 − 31,900 = 20,900."
    }
   },
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "False. 45,541 − 25,865 = 19,676.",
     "mistake": "Circles True: takes the smaller digit from the larger."
+   }
+  },
+  {
+   "n": 25,
+   "say": "The people and the empty seats make 50,000.",
+   "ask": "How many people if 13,000 seats are empty?",
+   "look_for": {
+    "right": "50,000 − 37,250 = 12,750 · 50,000 − 37,400 = 12,600. Any number of people from 37,001 to 37,499.",
+    "mistake": "Exchanges only once and leaves zeros on top."
    }
   }
  ]

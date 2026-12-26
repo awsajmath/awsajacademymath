@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Now try this one on your own.",
-   "ask": "What is b?",
+   "say": "Find b first. Use the straight line.",
+   "ask": "What do angles on a straight line add to?",
    "look_for": {
-    "right": "b = 65°",
-    "mistake": "Guesses without looking at the picture."
+    "right": "A = 50° b = 60° c = 70° · a = 90° b = 60° c = 30°. b is always 60°. a and c add to 120°.",
+    "mistake": "Writes b = 120°, but 120° is outside the triangle."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What reason goes with a = 75°?",
    "look_for": {
-    "right": "1: b = 60° · 2: b) vertical angles are equal · 3: b = 70°; c = 60° · 4: b = 65°; c = 25°",
+    "right": "1: b = 60° · 2: b) vertical angles are equal · 3: b = 70°; c = 60° · 4: A = 50° b = 60° c = 70° · a = 90° b = 60° c = 30°. b is always 60°. a and c add to 120°.",
     "mistake": "Writing \"triangle\" as the reason for every step."
    }
   },
@@ -219,6 +219,15 @@
   },
   {
    "n": 25,
+   "say": "a and c are vertical angles, so they are equal.",
+   "ask": "Which angle is across from a?",
+   "look_for": {
+    "right": "A = 70° b = 110° c = 70° d = 110° · a = 45° b = 135° c = 45° d = 135°. a = c, b = d. a + b = 180°.",
+    "mistake": "Makes all 4 angles equal to angle a."
+   }
+  },
+  {
+   "n": 26,
    "say": "Find a first, then use the triangle to find b.",
    "ask": "What is b?",
    "look_for": {

@@ -542,5 +542,22 @@
    ]
   },
   "fill": ["20"]
+ },
+ "youdo-8": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Pick a triangle. It has 3 sides.",
+   "9 − 3 = 6 sides are left.",
+   "A hexagon has 6 sides.",
+   "So draw a triangle and a hexagon."
+  ],
+  "why": "A polygon has straight sides that all join.",
+  "say": [
+   "A triangle has 3 sides.",
+   "A hexagon has 6 sides.",
+   "Draw a triangle and a hexagon."
+  ],
+  "answer": "Draw a triangle and a hexagon. 3 and 6 sides, or 4 and 5 sides.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M66.15 244.77L250.77 244.77L158.46 60.15z", "r"], ["path", "M389.23 60.15L481.54 60.15L573.85 152.46L481.54 244.77L389.23 244.77L296.92 152.46z", "b"]]}]}
  }
 }

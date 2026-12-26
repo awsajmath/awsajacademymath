@@ -264,23 +264,22 @@
   "keep": [{"k": "gk", "p": [["opt", ["a) QR 0.25", "b) 25 hundredths of QR 1", "c) QR 25", "d) QR 0.52"], {"per": 2}]]}, 0, 1, 2, 3, {"k": "gk", "p": [["t", "a) and b) are 25 dh. c) is 25 riyals. d) is 52 dh.", "n", 24], ["opt", ["a) QR 0.25", "b) 25 hundredths of QR 1", "c) QR 25", "d) QR 0.52"], {"per": 2, "z": 24}]]}]
  },
  "youdo-6": {
-  "goal": "We find: Ahmed's money first, and after the 0.50 coin.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "3 coins of 25 dh: 25 + 25 + 25 = 75 dh.",
-   "QR 5 and 75 dh = QR 5.75.",
-   "75 dh + 50 dh = 125 dh.",
-   "125 dh = QR 1 and 25 dh. QR 5 + QR 1 = QR 6.",
-   "So he has QR 5.75. Now he has QR 6.25."
+   "Pick 2 coins: 0.50 and 0.25.",
+   "50 + 25 = 75 dh.",
+   "QR 5 and 75 dh is QR 5.75.",
+   "So Sara has QR 5.75."
   ],
-  "why": "5.75 + 0.50 = 6.25.",
+  "why": "100 dh = QR 1, so 75 dh is 0.75.",
   "say": [
-   "3 × 25 = 75.",
-   "75 + 50 = 125.",
-   "125 dh is QR 1.25.",
-   "Now it is QR 6.25."
+   "50 dh",
+   "and 25 dh make 75 dh.",
+   "QR 5 + 0.50 + 0.25",
+   "= QR 5.75"
   ],
-  "answer": "He has QR 5.75. Now he has QR 6.25.",
-  "keep": [[{"k": "money", "items": ["25 dh", "25 dh", "25 dh"]}, {"k": "eq", "rows": ["25 + 25 + 25 = 75 dh"]}], [{"k": "money", "items": ["QR 5", "25 dh", "25 dh", "25 dh"]}, {"k": "eq", "rows": ["QR 5 and 75 dh = QR 5.75"]}], [{"k": "money", "items": ["25 dh", "25 dh", "25 dh", "50 dh"]}, {"k": "eq", "rows": ["75 dh + 50 dh = 125 dh"]}], {"k": "eq", "rows": ["125 dh = QR 1 and 25 dh", "QR 5 + QR 1 = QR 6"]}, [{"k": "tab", "rows": [["first", "QR 5.75"], ["now", "QR 6.25"]], "hc": [1]}]]
+  "answer": "QR 5 + 0.50 + 0.25 = QR 5.75 · QR 5 + 0.10 + 0.05 = QR 5.15 · QR 5 + 0.50 + 0.05 = QR 5.55. Also QR 5.60, QR 5.35 and QR 5.30.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["QR 5 + 0.50 + 0.25 = QR ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["QR 5 + 0.50 + 0.25 = QR ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["QR 5 + 0.50 + 0.25 = QR ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["QR 5 + 0.50 + 0.25 = QR 5.75", "QR 5 + 0.10 + 0.05 = QR 5.15", "QR 5 + 0.50 + 0.05 = QR 5.55"]}]]}
  },
  "youdo-7": {
   "goal": "We decide: can we make QR 1.50 with 3 coins?",
@@ -468,5 +467,23 @@
   ],
   "answer": "QR 9.04",
   "keep": [[{"k": "money", "items": ["QR 5", "QR 1", "QR 1", "QR 1", "QR 1", "1 dh", "1 dh", "1 dh", "1 dh"]}, {"k": "eq", "rows": ["QR 9 and 4 dh"]}], [{"k": "money", "items": ["QR 5", "QR 1", "QR 1", "QR 1", "QR 1", "1 dh", "1 dh", "1 dh", "1 dh"]}, {"k": "eq", "rows": ["QR 1 = 100 dh", "4 dh = 4/100 of QR 1"], "size": 30}], {"k": "pv", "cols": "O . t h", "rows": ["9.0?"]}, [{"k": "pv", "cols": "O . t h", "rows": ["9.04"]}, {"k": "gk", "p": [["eq", "QR 9 and 4 dh = {b:QR 9.04}", 38]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick an amount: QR 3 and 5 dh.",
+   "5 dh is 5 hundredths of QR 1.",
+   "There are 0 tenths. Write 0 first: 0.05.",
+   "So QR 3 and 5 dh = QR 3.05."
+  ],
+  "why": "The 0 keeps the 5 in the hundredths.",
+  "say": [
+   "5 dh is 5 hundredths.",
+   "Write a 0 in the tenths.",
+   "QR 3 and 5 dh",
+   "= QR 3.05"
+  ],
+  "answer": "QR 3 and 5 dh = QR 3.05 · QR 12 and 9 dh = QR 12.09. Check: there is a 0 after the point.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["QR 3 and 5 dh = QR ?"]}]], "write": [{"k": "eq", "rows": ["QR 3 and 5 dh = QR ?"]}, {"k": "eq", "rows": ["QR 3 and 5 dh = QR ?"]}, {"k": "eq", "rows": ["QR 3 and 5 dh = QR ?"]}, {"k": "eq", "rows": ["QR 3 and 5 dh = QR 3.05", "QR 12 and 9 dh = QR 12.09"]}]}
  }
 }

@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Each cube is 1 cm³. Add the 3 layers.",
+   "ask": "If the top has 2 cubes, how many are left?",
    "look_for": {
-    "right": "1 layer: 4 × 5 = 20",
-    "mistake": "Guesses without looking at the picture."
+    "right": "Bottom 8 + middle 4 + top 2 = 14 cm³ · bottom 9 + middle 4 + top 1 = 14 cm³ · bottom 6 + middle 5 + top 3 = 14 cm³. Check: the numbers go down and add to 14.",
+    "mistake": "Counts only the cubes on top."
    }
   },
   {
@@ -186,7 +186,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is 3 × 2 × 2?",
    "look_for": {
-    "right": "1: 8 cm³ · 2: 4 × 3 = 12 cm³ · 3: A (3 × 2 × 2 = 12). B is 8, C is 6. · 4: 10 in each layer × 3 layers = 30 cubic inches · 5: 8 + 4 + 1 = 13 cubic units · 6: True. False (hidden cubes fill space too). True. · 7: 1 layer: 4 × 5 = 20",
+    "right": "1: 8 cm³ · 2: 4 × 3 = 12 cm³ · 3: A (3 × 2 × 2 = 12). B is 8, C is 6. · 4: 10 in each layer × 3 layers = 30 cubic inches · 5: 8 + 4 + 1 = 13 cubic units · 6: True. False (hidden cubes fill space too). True. · 7: Bottom 8 + middle 4 + top 2 = 14 cm³ · bottom 9 + middle 4 + top 1 = 14 cm³ · bottom 6 + middle 5 + top 3 = 14 cm³. Check: the numbers go down and add to 14.",
     "mistake": "Writes less than 13 for 5: counts only the cubes we can see."
    }
   },

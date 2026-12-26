@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Find the first common multiple of 10 and 8.",
-   "ask": "How many packs of each?",
+   "say": "Count by your number. Do you say 24?",
+   "ask": "Do you say 24 when you count by 8?",
    "look_for": {
-    "right": "40: 4 packs of hot dogs and 5 packs of buns.",
-    "mistake": "Says 8 and 10 packs: uses 80 (10 × 8), not the first match, 40."
+    "right": "24 is a common multiple of 3 and 8 · 24 is a common multiple of 4 and 6 · 24 is a common multiple of 2 and 12. Use any 2 of 2, 3, 4, 6, 8 and 12.",
+    "mistake": "Writes 48 and 72, which are multiples of 24."
    }
   }
  ]

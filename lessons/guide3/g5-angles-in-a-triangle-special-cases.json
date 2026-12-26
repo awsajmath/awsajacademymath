@@ -216,6 +216,15 @@
     "right": "190; 180",
     "mistake": "Thinking any 2 equal angles make an isosceles triangle."
    }
+  },
+  {
+   "n": 25,
+   "say": "The big angle is the angle that is not equal.",
+   "ask": "If the big angle is 120°, how much is left?",
+   "look_for": {
+    "right": "120°, 30°, 30° · 110°, 35°, 35° · 140°, 20°, 20°. Check: 2 angles are equal. All 3 add to 180°.",
+    "mistake": "Makes 2 big equal angles, like 110° and 110°."
+   }
   }
  ]
 }

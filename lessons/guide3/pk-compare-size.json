@@ -147,15 +147,24 @@
   },
   {
    "n": 17,
-   "say": "Let's check our answers.",
-   "ask": "Which cup is for the small bear?",
+   "say": "Start with a small ball. Then go bigger.",
+   "ask": "Which ball is the biggest? Which is the smallest?",
    "look_for": {
-    "right": "1: the big ball · 2: the small camel · 3: big bear to big cup; small bear to small cup",
-    "mistake": "Crosses the lines: big bear to small cup."
+    "right": "The last ball is the biggest. Check: small, bigger, biggest.",
+    "mistake": "Draws 2 balls that are the same size."
    }
   },
   {
    "n": 18,
+   "say": "Let's check our answers.",
+   "ask": "Which cup is for the small bear?",
+   "look_for": {
+    "right": "1: the big ball · 2: the small camel · 3: big bear to big cup; small bear to small cup · 4: The last ball is the biggest. Check: small, bigger, biggest.",
+    "mistake": "Crosses the lines: big bear to small cup."
+   }
+  },
+  {
+   "n": 19,
    "say": "Show the bigger one and the smaller one.",
    "ask": "Which apple is bigger?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Find the small star. Circle it.",
    "ask": "Which star takes up less space?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Find the big fish. Circle it.",
    "ask": "Which fish takes up more space?",
    "look_for": {
@@ -182,12 +191,12 @@
    }
   },
   {
-   "n": 21,
-   "say": "Look at the 3 towers.",
-   "ask": "Which tower is the tallest?",
+   "n": 22,
+   "say": "Look at the red star each time.",
+   "ask": "Is this star bigger, smaller or the same?",
    "look_for": {
-    "right": "The yellow tower (middle).",
-    "mistake": "Circles the middle-sized red tower."
+    "right": "Find all 3. One star is the same size.",
+    "mistake": "Colors only the smallest star."
    }
   }
  ]

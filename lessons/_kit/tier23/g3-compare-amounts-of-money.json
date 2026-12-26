@@ -26,6 +26,8 @@
   "5980df022a": "Fewer: order D and B first (QR 55, QR 50). Then C and A by the dirhams.",
   "f30df6cfee": "Prerequisite first: compare 8 and 80 alone. Then ask, is QR 3 and 8 dh greater?",
   "63ce52dbf4": "Smaller: numbers between 55 and 73 first: 50? 60? 70? 80? Then the money amounts.",
-  "51faff2b5f": "Prerequisite first: compare 40 and 4 alone. Ask, which is greater? Then the full amounts."
+  "51faff2b5f": "Prerequisite first: compare 40 and 4 alone. Ask, which is greater? Then the full amounts.",
+  "02534e356b": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "aa51f48983": "Do 1 way together. Then the student makes a different one."
  }
 }

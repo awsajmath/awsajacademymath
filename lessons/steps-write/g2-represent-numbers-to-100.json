@@ -3950,316 +3950,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: how many tens, and how many groups of 100.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Count the rods. Each rod is 1 ten.",
-   "10, 20, 30, 40, 50, 60, 70, 80, 90, 100.",
-   "The count stops at 100. All the rods make 1 hundred square.",
-   "So there are 10 tens. 10 tens = 1 group of 100."
+   "Pick the cards 5 and 2.",
+   "5 is more than 2, so 5 is the tens.",
+   "5 tens and 2 ones is 52.",
+   "Do the same with 8 and 2, then 8 and 5.",
+   "So the numbers are 52, 82 and 85."
   ],
-  "why": "10 ones make 1 ten. In the same way, 10 tens make 1 hundred.",
+  "why": "The place of a digit shows tens or ones.",
   "say": [
-   "Count in 10s to 100.",
-   "10 tens make 100.",
-   "It is 1 group of 100."
+   "The tens digit comes first.",
+   "5 tens and 2 ones: 52"
   ],
-  "answer": "There are 10 tens. 10 tens = 1 group of 100.",
-  "pic": {
-   "fp": "1ukjblh",
-   "make": [
-    [
-     "Take some rods. 1 rod is 1 ten. Put them down one by one: 1 ten, 2 tens, ...",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "row",
-        [
-         "b10",
-         0,
-         1,
-         0,
-         {
-          "lab": "1 ten"
-         }
-        ],
-        [
-         "b10",
-         0,
-         1,
-         0,
-         {
-          "lab": "2 tens"
-         }
-        ],
-        [
-         "b10",
-         0,
-         1,
-         0,
-         {
-          "lab": "?"
-         }
-        ]
-       ]
-      ]
-     }
-    ],
-    [
-     "Take 1 hundred square. Put the rods on it, side by side.",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "row",
-        [
-         "b10",
-         1,
-         0,
-         0,
-         {
-          "lab": "100"
-         }
-        ],
-        [
-         "b10",
-         0,
-         2,
-         0
-        ]
-       ]
-      ]
-     }
-    ],
-    [
-     "Cover all of the square. How many rods do you need?",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "row",
-        [
-         "b10",
-         1,
-         0,
-         0,
-         {
-          "lab": "100"
-         }
-        ],
-        [
-         "b10",
-         0,
-         3,
-         0,
-         {
-          "lab": "... ?"
-         }
-        ]
-       ]
-      ]
-     }
-    ]
-   ],
-   "see": [
-    [
-     "Look at the rods. Each rod is 1 ten.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "ring",
-        0,
-        0,
-        27,
-        198
-       ]
-      ],
-      "crop": [
-       -6,
-       -6,
-       350,
-       210
-      ]
-     }
-    ],
-    [
-     "Count the rods in 10s: 10, ...",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "t",
-        13.5,
-        216,
-        "10",
-        "n",
-        22
-       ],
-       [
-        "t",
-        310.5,
-        216,
-        "?",
-        "r",
-        22
-       ]
-      ],
-      "crop": [
-       -10,
-       0,
-       358,
-       238
-      ],
-      "h": 400
-     }
-    ],
-    [
-     "10, 20, 30, 40, 50, 60, 70, 80, 90. There is 1 more rod.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "t",
-        13.5,
-        216,
-        "10",
-        "n",
-        22
-       ],
-       [
-        "t",
-        46.5,
-        216,
-        "20",
-        "n",
-        22
-       ],
-       [
-        "t",
-        79.5,
-        216,
-        "30",
-        "n",
-        22
-       ],
-       [
-        "t",
-        112.5,
-        216,
-        "40",
-        "n",
-        22
-       ],
-       [
-        "t",
-        145.5,
-        216,
-        "50",
-        "n",
-        22
-       ],
-       [
-        "t",
-        178.5,
-        216,
-        "60",
-        "n",
-        22
-       ],
-       [
-        "t",
-        211.5,
-        216,
-        "70",
-        "n",
-        22
-       ],
-       [
-        "t",
-        244.5,
-        216,
-        "80",
-        "n",
-        22
-       ],
-       [
-        "t",
-        277.5,
-        216,
-        "90",
-        "n",
-        22
-       ],
-       [
-        "t",
-        310.5,
-        216,
-        "?",
-        "r",
-        22
-       ]
-      ],
-      "crop": [
-       -10,
-       0,
-       358,
-       238
-      ],
-      "h": 400
-     }
-    ],
-    [
-     "Put our rods side by side. They make a hundred square. How many hundred squares can we make?",
-     [
-      {
-       "k": "own",
-       "h": 170
-      },
-      {
-       "k": "gk",
-       "p": [
-        [
-         "row",
-         [
-          "b10",
-          1,
-          0,
-          0,
-          {
-           "lab": "100"
-          }
-         ],
-         [
-          "t",
-          "How many?"
-         ]
-        ]
-       ]
-      }
-     ]
-    ],
-    [
-     "So write how many tens. Then write how many groups of 100.",
-     [
-      {
-       "k": "own",
-       "h": 170
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "? tens = ? group of 100"
-       ]
-      }
-     ]
-    ]
-   ]
-  },
-  "fill": [
-   "10",
-   "1"
-  ]
+  "answer": "5 tens and 2 ones: 52 · 8 tens and 2 ones: 82 · 8 tens and 5 ones: 85. These are the only 3: 52, 82 and 85.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["5 tens and 2 ones: ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["5 tens and 2 ones: ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["5 tens and 2 ones: ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["5 tens and 2 ones: 52", "8 tens and 2 ones: 82", "8 tens and 5 ones: 85"]}]]}
  },
  "exit-0": {
   "goal": "We find: how to draw 52 with lines and dots.",
@@ -5593,5 +5298,22 @@
   "answer": "There are 4 tens and 2 ones. The number is 42.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
- "exit-1": {"goal": "We find: the number with 6 tens and 7 ones.", "steps": ["6 tens is 60.", "7 ones is 7.", "So 60 + 7 = 67. The number is 67."], "why": "The tens and the ones make the number.", "say": ["6 tens is 60.", "60 and 7 is 67.", "The number is 67."], "answer": "The number is 67.", "pic": {"fp": "rhc45y", "first": true, "see": [["Show 6 tens. Count in 10s: 10, 20, 30, ...", {"k": "gk", "p": [["b10", 0, 6, 0, {}]]}], ["Put 7 ones next to the tens. What is the number?", {"k": "gk", "p": [["b10", 0, 6, 7, {}]]}]], "write": [{"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "60"}]]}, {"k": "gk", "p": [["b10", 0, 6, 7, {}]]}, {"k": "gk", "p": [["b10", 0, 6, 7, {"lab": "67"}]]}]}}
+ "exit-1": {"goal": "We find: the number with 6 tens and 7 ones.", "steps": ["6 tens is 60.", "7 ones is 7.", "So 60 + 7 = 67. The number is 67."], "why": "The tens and the ones make the number.", "say": ["6 tens is 60.", "60 and 7 is 67.", "The number is 67."], "answer": "The number is 67.", "pic": {"fp": "rhc45y", "first": true, "see": [["Show 6 tens. Count in 10s: 10, 20, 30, ...", {"k": "gk", "p": [["b10", 0, 6, 0, {}]]}], ["Put 7 ones next to the tens. What is the number?", {"k": "gk", "p": [["b10", 0, 6, 7, {}]]}]], "write": [{"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "60"}]]}, {"k": "gk", "p": [["b10", 0, 6, 7, {}]]}, {"k": "gk", "p": [["b10", 0, 6, 7, {"lab": "67"}]]}]}},
+ "youdo-11": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Draw 4 lines.",
+   "Draw 2 dots. Now there are 6 altogether.",
+   "4 tens and 2 ones is 42.",
+   "So the number is 42."
+  ],
+  "why": "A line is worth more than a dot.",
+  "say": [
+   "A line is 1 ten.",
+   "A dot is 1 one.",
+   "4 lines and 2 dots: 42"
+  ],
+  "answer": "4 lines and 2 dots: 42 · 1 lines and 5 dots: 15. 6, 15, 24, 33, 42, 51 or 60.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4 lines and ? dots: ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["4 lines and ? dots: ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 lines and 2 dots: ?"]}], {"k": "own"}, [{"k": "own", "marks": [["line", 81.0, 33, 81.0, 143, "r"], ["line", 109.0, 33, 109.0, 143, "r"], ["line", 137.0, 33, 137.0, 143, "r"], ["line", 165.0, 33, 165.0, 143, "r"], ["paint", "M187 63a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M221 63a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["t", 157.0, 189, 42, "k", 38], ["line", 432.0, 33, 432.0, 143, "b"], ["paint", "M454 63a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "b"], ["paint", "M488 63a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "b"], ["paint", "M522 63a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "b"], ["paint", "M454 103a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "b"], ["paint", "M488 103a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "b"], ["t", 483.0, 189, 15, "k", 38]]}, {"k": "eq", "rows": ["4 lines and 2 dots: 42", "1 lines and 5 dots: 15"]}]]}
+ }
 }

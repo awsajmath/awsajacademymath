@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Find how many squares are in the perimeter.",
+   "ask": "What is 60 ÷ 5?",
    "look_for": {
-    "right": "130 cm",
-    "mistake": "Guesses without looking at the picture."
+    "right": "4 squares by 2 squares · 5 squares by 1 square. 3 squares by 3 squares works too.",
+    "mistake": "Draws a perimeter of 60 squares."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is 8 squares in real centimeters?",
    "look_for": {
-    "right": "1: 5 squares · 2: B, C and E (D is stretched) · 3: 130 cm",
+    "right": "1: 5 squares · 2: B, C and E (D is stretched) · 3: 4 squares by 2 squares · 5 squares by 1 square. 3 squares by 3 squares works too.",
     "mistake": "Writing 20 squares for 1: multiplies 10 × 2."
    }
   },
@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "Each square represents 2 m.",
-   "ask": "What are the real length and width of the room?",
+   "say": "Divide the real length by the meters for 1 square.",
+   "ask": "How many 2s are in 12?",
    "look_for": {
-    "right": "12 m and 8 m",
-    "mistake": "Writing 6 m and 4 m: counts squares only."
+    "right": "1 square is 2 m: draw 6 squares · 1 square is 3 m: draw 4 squares · 1 square is 4 m: draw 3 squares. The 2 numbers multiply to 12.",
+    "mistake": "Multiplies 12 by 2 and draws 24 squares."
    }
   }
  ]

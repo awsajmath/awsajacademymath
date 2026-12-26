@@ -454,36 +454,22 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: how many Grade 5 students play football.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "1/4 are in Grade 5: 240 ÷ 4 = 60.",
-   "1/3 of the 60 play football.",
-   "Divide 60 into 3 equal parts.",
-   "So 60 ÷ 3 = 20. 20 students play football."
+   "1 length and 1 width are half of 24: 12 cm.",
+   "Pick 8 and 4. 8 + 4 = 12.",
+   "Find the area: 8 × 4 = 32.",
+   "So 8 cm by 4 cm works. 32 is more than 30."
   ],
-  "why": "The second fraction is a part of Grade 5, not of the whole school.",
+  "why": "The perimeter is 2 lengths and 2 widths.",
   "say": [
-   "First find Grade 5: 60.",
-   "Then find 1 third of 60."
+   "The length",
+   "and the width add to 12.",
+   "8 cm × 4 cm",
+   "= 32 cm²"
   ],
-  "answer": "20 students play football.",
-  "pic": {
-   "fp": "yabzjz",
-   "make": [
-    ["Take 24 cubes. 1 cube is 10 students. That is 240 students.", {"k": "arr", "r": 2, "c": 12, "as": "cube"}],
-    ["Share the cubes into 4 equal groups. 1 group is Grade 5: 6 tens = 60.", {"k": "grp", "n": 4, "each": 6, "as": "cube", "names": ["Grade 5", "", "", ""], "ring": [0]}],
-    ["Take only the Grade 5 group. Share its 6 cubes into 3 equal groups.", {"k": "grp", "n": 3, "each": 2, "as": "cube", "names": "1/3"}],
-    ["1 group plays football. Each cube is 10 students. Count the students.", {"+": 1, "ring": [0], "names": ["football", "1/3", "1/3"]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 240, 1/4 and 1/3 of Grade 5.", {"k": "story", "nums": ["240 students", "1/4 in Grade 5", "1/3 of Grade 5"], "q": "How many play football?"}],
-    ["Draw a bar for 240. Cut it into 4 equal parts. 1 part is Grade 5.", {"k": "bar", "rows": [{"lab": "school", "top": "240 students", "n": [4, 60, "", "o"], "shade": 1}]}],
-    ["240 ÷ 4 = 60. Grade 5 has 60 students.", {"k": "bar", "rows": [{"lab": "school", "top": "240 students", "n": [4, 60, "60", "o"], "shade": 1}]}],
-    ["Draw a new bar for the 60 in Grade 5. Cut it into 3 equal parts.", {"k": "bar", "fit": true, "rows": [{"lab": "school", "top": "240 students", "n": [4, 60, "60", "o"], "shade": 1}, {"lab": "Grade 5", "top": "60 students", "n": [3, 20, "", "g"], "shade": 0}]}],
-    ["So shade 1 part for football. Write 60 ÷ 3.", {"k": "bar", "fit": true, "rows": [{"lab": "school", "top": "240 students", "n": [4, 60, "60", "o"], "shade": 1}, {"lab": "Grade 5", "top": "60 students", "n": [3, 20, ["?", "", ""], "g"], "shade": 1}]}]
-   ]
-  },
-  "fill": ["20"]
+  "answer": "8 cm × 4 cm = 32 cm² · 7 cm × 5 cm = 35 cm². 6 cm × 6 cm = 36 cm² works too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? cm × ? cm = ? cm²"]}]], "write": [{"k": "eq", "rows": ["? cm × ? cm = ? cm²"]}, {"k": "eq", "rows": ["8 cm × 4 cm = ? cm²"]}, {"k": "eq", "rows": ["8 cm × 4 cm = 32 cm²"]}, {"k": "eq", "rows": ["8 cm × 4 cm = 32 cm²", "7 cm × 5 cm = 35 cm²"]}]}
  },
  "ido-1": {
   "goal": "We find: the area and the perimeter of the garden.",
@@ -568,5 +554,23 @@
   ],
   "answer": "2,300 g of rice are left.",
   "pic": {"make": [["Make 5 kg with counters: 5 thousands. 5 kg = 5,000 g.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5}]}], ["Exchange 1 thousand for 10 hundreds. Now you can take hundreds away.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 10}]}], ["6 days use 2,700 g. Take away 2 thousands and 7 hundreds. Count what is left.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 3}]}]], "see": [["Read the story two times. Circle 5 kg, 450 g and 6 days.", {"k": "story", "nums": ["5 kg", "450 g each day", "6 days"], "q": "How many grams of rice are left?"}], ["The units are different. Change kg to g: 5 kg = 5,000 g.", {"k": "bar", "rows": [{"top": "5,000 g", "n": [5, 1000, "1 kg", "w"]}]}], ["Find the rice used in 6 days: 6 × 450 = 2,700 g.", [{"k": "bar", "rows": [{"top": "2,700 g", "n": [6, 450, "450", "o"]}]}, {"k": "eq", "rows": ["6 × 450 = 2,700"]}]], ["So take 2,700 away from 5,000. Write how many grams are left.", [{"k": "bar", "rows": [{"top": "5,000 g", "parts": [[2700, "2,700 used", "o"], [2300, "?", "g"]]}]}, {"k": "eq", "rows": ["5,000 − 2,700 = ?"]}]]]}
+ },
+ "youdo-11": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "2 books: 2 × 4.75 = 9.50.",
+   "3 pens: 3 × 2.50 = 7.50.",
+   "9.50 + 7.50 = 17, and 20 − 17 = 3.",
+   "So 3 pens and 2 books work. QR 3 is left."
+  ],
+  "why": "The cost and the money left add to QR 20.",
+  "say": [
+   "Find the cost of the books.",
+   "Then add the pens.",
+   "3 pens",
+   "and 2 books cost QR 17"
+  ],
+  "answer": "3 pens and 2 books cost QR 17 · 5 pens and 1 book cost QR 17.25. Check: the cost is more than QR 15, up to QR 20.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? pens and 2 books cost QR ?"]}]], "write": [{"k": "eq", "rows": ["? pens and 2 books cost QR ?"]}, {"k": "eq", "rows": ["3 pens and 2 books cost QR ?"]}, {"k": "eq", "rows": ["3 pens and 2 books cost QR 17"]}, {"k": "eq", "rows": ["3 pens and 2 books cost QR 17", "5 pens and 1 book cost QR 17.25"]}]}
  }
 }

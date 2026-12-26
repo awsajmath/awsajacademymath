@@ -465,37 +465,22 @@
   "fill": ["35"]
  },
  "youdo-7": {
-  "goal": "We find: how many counters in all.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "A full frame is 1 ten.",
-   "Count the full frames in tens: 10, 20 ...",
-   "The last frame has 6. They are ones.",
-   "So count 30, then 31, 32, 33, 34, 35, 36. There are 36 in all."
+   "Pick card 3 for the tens: 10, 20, 30.",
+   "Pick card 5 for the ones.",
+   "30 and 5 more is 35.",
+   "So 3 groups of ten and 5 more is 35."
   ],
-  "why": "3 full frames are 30. 6 more ones make 36.",
+  "why": "The tens and the ones make the number.",
   "say": [
-   "A full frame is 1 ten.",
-   "10, 20, 30.",
-   "3 tens and 6 ones is 36."
+   "One card is the tens.",
+   "One card is the ones.",
+   "3 groups of ten and 5 more.",
+   "35 in all."
   ],
-  "answer": "There are 36 counters in all.",
-  "pic": {
-   "fp": "qjqal2",
-   "make": [
-    ["Fill 1 ten frame. How many counters?", {"k": "gk", "p": [["tf", 10, 0]]}],
-    ["Fill a frame for each full frame on the card.", [{"k": "own", "marks": [["path", "M1,1 h176 v74 h-176 Z", "b"], ["path", "M199,1 h176 v74 h-176 Z", "b"], ["path", "M1,97 h176 v74 h-176 Z", "b"]]}, {"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 10, 0], ["tf", 10, 0]]]}]],
-    ["Make the last frame. Is it full?", [{"k": "own", "marks": [["path", "M199,97 h176 v74 h-176 Z", "b"]]}, {"k": "gk", "p": [["tf", 6, 0]]}]],
-    ["Count the full frames in tens. Count on the rest.", [{"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 10, 0], ["tf", 10, 0]], ["tf", 6, 0]]}, {"k": "gk", "p": [["eq", "[?] in all", 34]]}]]
-   ],
-   "see": [
-    ["Look at 1 full frame. It has 10: 1 ten.", {"k": "own", "crop": [-62, -8, 500, 188], "marks": [["path", "M1,1 h176 v74 h-176 Z", "b"]]}],
-    ["Count the full frames in tens: 10, 20 ...", {"k": "own", "crop": [-62, -8, 500, 188], "marks": [["t", -30, 38, "10", "b", 28], ["t", 408, 38, "20", "b", 28], ["t", -30, 134, "?", "b", 28]]}],
-    ["Look at the last frame. It is not full. These are ones.", {"k": "own", "crop": [-62, -8, 500, 188], "marks": [["t", -30, 38, "10", "b", 28], ["t", 408, 38, "20", "b", 28], ["t", -30, 134, "?", "b", 28], ["path", "M199,97 h176 v74 h-176 Z", "b"]]}],
-    ["Count on the ones in the last frame.", {"k": "own", "crop": [-62, -8, 500, 188], "marks": [["t", -30, 38, "10", "b", 28], ["t", 408, 38, "20", "b", 28], ["t", -30, 134, "?", "b", 28], ["t", 219, 117, "+1", "w", 17], ["t", 253, 117, "+1", "w", 17], ["t", 287, 117, "+1", "w", 17], ["t", 321, 117, "+1", "w", 17], ["t", 355, 117, "+1", "w", 17], ["t", 219, 151, "+1", "w", 17]]}],
-    ["So write how many counters in all.", [{"k": "own", "crop": [-62, -8, 500, 188]}, {"k": "gk", "p": [["eq", "[?] in all", 34]]}]]
-   ]
-  },
-  "fill": ["36"]
+  "answer": "3 groups of ten and 5 more. 35 in all · 2 groups of ten and 3 more. 23 in all. 25, 32, 52 and 53 also work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 groups of ten and ? more. ? in all."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 groups of ten and ? more. ? in all."]}], [{"k": "own"}, {"k": "eq", "rows": ["3 groups of ten and 5 more. ? in all."]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["3 groups of ten and 5 more. 35 in all.", "2 groups of ten and 3 more. 23 in all."]}]]}
  },
  "youdo-8": {
   "goal": "We decide: which number is 4 groups of ten and 5 more?",
@@ -694,5 +679,23 @@
   "fill": [
    "37"
   ]
+ },
+ "youdo-12": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 2 groups of ten: 20.",
+   "Draw 4 more ones.",
+   "Count on: 21, 22, 23, 24.",
+   "So there are 24 in all."
+  ],
+  "why": "2 tens are 20. Then we count the ones.",
+  "say": [
+   "Draw 10 and 10.",
+   "Then draw some more.",
+   "2 tens and 4 ones.",
+   "24 in all."
+  ],
+  "answer": "2 tens and 4 ones. 24 in all. Any number from 21 to 29 is right.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 tens and ? ones. ? in all."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2 tens and ? ones. ? in all."]}], [{"k": "own"}, {"k": "eq", "rows": ["2 tens and 4 ones. ? in all."]}], {"k": "own"}, [{"k": "own", "marks": [["ring", 110, 20, 236, 98, "b"], ["paint", "M128 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M171 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M214 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M257 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M300 48a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M128 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M171 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M214 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M257 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M300 90a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["ring", 110, 128, 236, 98, "b"], ["paint", "M128 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M171 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M214 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M257 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M300 156a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M128 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M171 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M214 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M257 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M300 198a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M396 98a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M452 98a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M396 154a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M452 154a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"]]}, {"k": "eq", "rows": ["2 tens and 4 ones. 24 in all."]}]]}
  }
 }

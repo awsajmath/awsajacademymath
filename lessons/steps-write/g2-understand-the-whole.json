@@ -398,21 +398,20 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: how many thirds have no olives.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The pizza is cut into thirds: 3 thirds make the whole.",
-   "1 third has olives.",
-   "Count the thirds with no olives.",
-   "So 2 thirds have no olives."
+   "The whole pizza is 4 fourths.",
+   "Pick 1 fourth with olives.",
+   "1 and 3 more make 4.",
+   "So 3 fourths have no olives."
   ],
-  "why": "1 third and 2 thirds make 3 thirds, the whole pizza, so 2 thirds have no olives.",
+  "why": "All the parts together make 1 whole.",
   "say": [
-   "The whole is 3 thirds.",
-   "1 third has olives.",
-   "2 thirds have no olives."
+   "4 fourths make 1 whole pizza.",
+   "olives: 1 fourths no olives: 3 fourths"
   ],
-  "answer": "2 thirds of the pizza have no olives.",
-  "keep": [1, 2, {"k": "gk", "p": [["pie", [[1, 3, "olives"]]], ["eq", "[?] thirds with no olives", 30]]}, {"k": "pie", "pies": [{"parts": [[1, "olives", "o"], [1, "no olives", "b"], [1, "no olives", "b"]], "t": "2 thirds have no olives"}]}]
+  "answer": "Olives: 1 fourths no olives: 3 fourths · olives: 2 fourths no olives: 2 fourths · olives: 3 fourths no olives: 1 fourths. If all 4 fourths have olives, 0 have no olives.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["olives: ? fourths no olives: ? fourths"]}]], "write": [{"k": "eq", "rows": ["olives: ? fourths no olives: ? fourths"]}, {"k": "eq", "rows": ["olives: 1 fourths no olives: ? fourths"]}, {"k": "eq", "rows": ["olives: 1 fourths no olives: 3 fourths"]}, {"k": "eq", "rows": ["olives: 1 fourths no olives: 3 fourths", "olives: 2 fourths no olives: 2 fourths", "olives: 3 fourths no olives: 1 fourths"]}]}
  },
  "youdo-7": {
   "goal": "We decide: is 4 fourths less than 1 whole?",
@@ -517,5 +516,22 @@
     ["So are all the parts equal? Circle Yes or No.", [{"k": "own", "marks": [["t", 76, 36, "1", "n", 18], ["t", 66, 82, "2", "n", 18], ["t", 27, 48, "3", "n", 18]], "h": 200}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "1 square is 1 fourth.",
+   "4 fourths make 1 whole, so I need 4 squares.",
+   "Draw 4 squares in a line.",
+   "Draw 4 squares in 2 rows of 2.",
+   "So both shapes are 1 whole."
+  ],
+  "why": "4 equal parts of 1 fourth make 1 whole.",
+  "say": [
+   "4 fourths make 1 whole.",
+   "Both shapes are 1 whole."
+  ],
+  "answer": "Both shapes are 1 whole. Check: each shape has 4 squares.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M50.86 47.86h44.86v44.86h-44.86z", "r"], ["paint", "M95.71 47.86h44.86v44.86h-44.86z", "r"], ["paint", "M140.57 47.86h44.86v44.86h-44.86z", "r"], ["paint", "M185.43 47.86h44.86v44.86h-44.86z", "r"], ["paint", "M364.86 47.86h44.86v44.86h-44.86z", "b"], ["paint", "M409.71 47.86h44.86v44.86h-44.86z", "b"], ["paint", "M364.86 92.71h44.86v44.86h-44.86z", "b"], ["paint", "M409.71 92.71h44.86v44.86h-44.86z", "b"]]}]}
  }
 }

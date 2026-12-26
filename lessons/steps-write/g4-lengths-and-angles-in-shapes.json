@@ -521,35 +521,22 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the perimeter of the shape.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Perimeter is the length around the outside.",
-   "The dashed line is inside. Do not count it.",
-   "The outside has 5 sides. Each side is 6 cm.",
-   "So 5 × 6 = 30. The perimeter is 30 cm."
+   "30 ÷ 5 = 6, so the shape has 6 outside sides.",
+   "Draw 2 squares side by side.",
+   "Count the outside sides: 6.",
+   "So the perimeter is 6 × 5 = 30 cm."
   ],
-  "why": "Count only the outside sides. All of them are equal, so we can multiply.",
+  "why": "The perimeter is only the sides around the outside.",
   "say": [
-   "Trace the outside.",
-   "Count 5 equal sides.",
-   "5 times 6 is 30."
+   "30 ÷ 5 = 6,",
+   "so we need 6 outside sides.",
+   "The perimeter is 6 × 5",
+   "= 30 cm."
   ],
-  "answer": "5 sides of 6 cm: 5 × 6 = 30. The perimeter is 30 cm.",
-  "pic": {
-   "fp": "1285nei",
-   "make": [
-    ["Make a square with 4 sticks and a triangle with 3 sticks. Each stick is 6 cm.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 6], [0, 6]], "sides": ["6 cm", "6 cm", "6 cm", "6 cm"]}, {"p": [[0, 0], [6, 0], [3, 5.196152422706632]], "sides": ["6 cm", "6 cm", "6 cm"]}]}],
-    ["Push them together to make the shape. One side is now inside.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 6], [3, 11.196152422706632], [0, 6]], "cut": [[2, 4]]}]}],
-    ["Walk a finger around the outside. Start at the bottom. Count the outside sticks only.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 6], [3, 11.196152422706632], [0, 6]], "cut": [[2, 4]], "trace": [0]}]}]
-   ],
-   "see": [
-    ["Look at the shape. It is a square and a triangle. All the sides are 6 cm.", {"k": "own", "marks": []}],
-    ["Perimeter is the way around the outside. Trace the outside. The dashed line is inside.", {"k": "own", "marks": [["path", "M21,381.2 L221,381.2 L221,181.2 L121,8 L21,181.2 Z", "r"]]}],
-    ["Write 6 cm on each outside side. Do not write on the dashed line.", {"k": "own", "marks": [["path", "M21,381.2 L221,381.2 L221,181.2 L121,8 L21,181.2 Z", "r"], ["t", 276, 281, "6 cm", "r", 26], ["t", -36, 281, "6 cm", "r", 26], ["t", 230, 84, "6 cm", "r", 26], ["t", 12, 84, "6 cm", "r", 26]], "crop": [-80, -4, 402, 440]}],
-    ["So count the outside sides. Work out the total length. Write the perimeter in cm.", [{"k": "own", "marks": [["path", "M21,381.2 L221,381.2 L221,181.2 L121,8 L21,181.2 Z", "r"], ["t", 276, 281, "6 cm", "r", 26], ["t", -36, 281, "6 cm", "r", 26], ["t", 230, 84, "6 cm", "r", 26], ["t", 12, 84, "6 cm", "r", 26]], "crop": [-80, -4, 402, 440]}, {"k": "eq", "rows": ["? × 6 = ? cm"]}]]
-   ]
-  },
-  "fill": ["5", "30"]
+  "answer": "The perimeter is 6 × 5 = 30 cm. Count only the outside sides. There must be 6.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M57 69h200v100h-200zM157 69v100", "r"], ["t", 107.0, 45, "5 cm", "k", 24], ["t", 207.0, 45, "5 cm", "k", 24], ["t", 107.0, 193, "5 cm", "k", 24], ["t", 207.0, 193, "5 cm", "k", 24], ["path", "M353 167L405 76.93L613 76.93L561 167zM405 76.93L457 167L509 76.93L561 167", "b"], ["t", 457.0, 52.93335800641839, "5 cm", "k", 24], ["t", 561.0, 52.93335800641839, "5 cm", "k", 24], ["t", 405.0, 191, "5 cm", "k", 24], ["t", 509.0, 191, "5 cm", "k", 24]]}]}
  },
  "youdo-5": {
   "goal": "We find: the perimeter of the rectangle.",
@@ -608,5 +595,21 @@
     ["Draw it with bars. 9 cm is the whole. What is a?", [{"k": "own", "marks": [["line", 141.8, 326.2, 537.8, 326.2, "r"], ["line", 141.8, 62.2, 317.8, 62.2, "o"], ["line", 317.8, 150.2, 537.8, 150.2, "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[9, "9 cm", "r"]]}, {"parts": [[4, "4 cm", "o"], [5, "a = ?", "g"]]}]}]],
     ["Look up and down. 6 cm is the whole. What is b?", [{"k": "own", "marks": [["line", 141.8, 62.2, 141.8, 326.2, "r"], ["line", 317.8, 62.2, 317.8, 150.2, "o"], ["line", 537.8, 150.2, 537.8, 326.2, "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[6, "6 cm", "r"]]}, {"parts": [[2, "2 cm", "o"], [4, "b = ?", "g"]]}]}]],
     ["So take the part from the whole. Write a and b.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["a = 9 − 4 = ? cm", "b = 6 − 2 = ? cm"], "size": 32}]]]}
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "The corner is 90°.",
+   "Pick a bigger than 45°: 50°.",
+   "90 − 50 = 40.",
+   "So a = 50° and b = 40°."
+  ],
+  "why": "The 2 angles make the whole corner.",
+  "say": [
+   "The corner of a rectangle is 90°.",
+   "a = 50° b = 40°"
+  ],
+  "answer": "A = 50° b = 40° · a = 65° b = 25° · a = 80° b = 10°. Angle a is more than 45°. Together they make 90°.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["a = ?° b = ?°"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["a = ?° b = ?°"]}], [{"k": "own"}, {"k": "eq", "rows": ["a = 50° b = ?°"]}], {"k": "own"}, [{"k": "own", "marks": [["t", 268.21909118783407, 245.39370212317797, "= 50°", "b", 28], ["t", 169.48635947748784, 138.28117650890385, "40°", "r", 28]]}, {"k": "eq", "rows": ["a = 50° b = 40°", "a = 65° b = 25°", "a = 80° b = 10°"]}]]}
  }
 }

@@ -45,24 +45,20 @@
   "answer": "The time is 3 o’clock."
  },
  "youdo-6": {
-  "goal": "We find: where Sara faces after 2 turns.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Sara starts facing W. Each quarter turn moves 1 letter around the circle.",
-   "Quarter turn clockwise: W to N.",
-   "A half turn is 2 quarter turns.",
-   "Start from the new letter. Move 2 letters from N.",
-   "So N, E, S. Sara faces S."
+   "Turn clockwise from N. The next letter is E.",
+   "That is a quarter turn clockwise.",
+   "Now go the other way from N: W, S, E.",
+   "So it can be a three-quarter turn counterclockwise too."
   ],
-  "why": "N, E, S and W go around the circle, and each quarter turn moves 1 letter.",
+  "why": "You can turn 2 ways to face the same place.",
   "say": [
-   "Start at W.",
-   "Quarter turn clockwise: N.",
-   "Half turn: 2 letters to S.",
-   "Sara faces S."
+   "Try both ways around.",
+   "quarter turn clockwise"
   ],
-  "answer": "Sara faces S.",
-  "keep": [0, {"k": "grid", "x": [-4, 4], "y": [-4, 4], "noax": true, "pts": [[0, 3, "N", "r"], [3, 0, "E", "k"], [0, -3, "S", "k"], [-3, 0, "W", "k"]], "arrows": [[0, 0, 0.0, 2.4000000000000004, ""], [-2.7600000000000002, 0.24, -0.36, 2.64, "1"]]}, {"k": "grid", "x": [-4, 4], "y": [-4, 4], "noax": true, "pts": [[0, 3, "N", "k"], [3, 0, "E", "k"], [0, -3, "S", "k"], [-3, 0, "W", "k"]], "arrows": [[0.24, 2.7600000000000002, 2.64, 0.36, "1"], [2.7600000000000002, -0.24, 0.36, -2.64, "2"]]}, {"k": "grid", "x": [-4, 4], "y": [-4, 4], "noax": true, "pts": [[0, 3, "N", "r"], [3, 0, "E", "k"], [0, -3, "S", "k"], [-3, 0, "W", "k"]], "arrows": [[0, 0, 0.0, 2.4000000000000004, ""], [0.24, 2.7600000000000002, 2.64, 0.36, "1"], [2.7600000000000002, -0.24, 0.36, -2.64, "2"]]}, {"k": "grid", "x": [-4, 4], "y": [-4, 4], "noax": true, "pts": [[0, 3, "N", "k"], [3, 0, "E", "k"], [0, -3, "S", "r"], [-3, 0, "W", "k"]], "arrows": [[0, 0, 0.0, -2.4000000000000004, ""], [-2.7600000000000002, 0.24, -0.36, 2.64, "1"], [0.24, 2.7600000000000002, 2.64, 0.36, "1"], [2.7600000000000002, -0.24, 0.36, -2.64, "2"]]}],
-  "seePics": [-1, {"k": "grid", "x": [-4, 4], "y": [-4, 4], "noax": true, "pts": [[0, 3, "N", "k"], [3, 0, "E", "k"], [0, -3, "S", "k"], [-3, 0, "W", "r"]], "arrows": [[0, 0, -2.4000000000000004, 0.0, ""], [-2.7600000000000002, 0.24, -0.36, 2.64, "1"]]}, {"k": "gk", "p": [["turn", 0, 180, "half turn = 2 quarter turns"]]}, {"k": "grid", "x": [-4, 4], "y": [-4, 4], "noax": true, "pts": [[0, 3, "N", "r"], [3, 0, "E", "k"], [0, -3, "S", "k"], [-3, 0, "W", "k"]], "arrows": [[0, 0, 0.0, 2.4000000000000004, ""], [0.24, 2.7600000000000002, 2.64, 0.36, "1"], [2.7600000000000002, -0.24, 0.36, -2.64, "2"]]}, {"k": "grid", "x": [-4, 4], "y": [-4, 4], "noax": true, "pts": [[0, 3, "N", "k"], [3, 0, "E", "k"], [0, -3, "S", "k"], [-3, 0, "W", "k"]], "arrows": [[-2.7600000000000002, 0.24, -0.36, 2.64, ""], [0.24, 2.7600000000000002, 2.64, 0.36, ""], [2.7600000000000002, -0.24, 0.36, -2.64, "?"]]}]
+  "answer": "Quarter turn clockwise · three-quarter turn counterclockwise. These are the only 2 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? turn clockwise"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? turn clockwise"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M329.06 68.4A104 104 0 0 1 423.6 162.94M407.47 146.92L423.6 162.94L432.47 139.75", "r"], ["path", "M310.94 68.4A104 104 0 1 0 423.6 181.06M407.47 197.08L423.6 181.06L432.47 204.25", "b"]]}, {"k": "eq", "rows": ["quarter turn clockwise", "three-quarter turn counterclockwise"]}]]}
  },
  "warm-3": {
   "goal": "We find: 28 + 46 = .",
@@ -285,22 +281,21 @@
   "seePics": [-1, {"k": "own", "marks": [["path", "M100.0,100.0 L100.0,43.6 A56.4,56.4 0 0 1 156.4,100.0 Z", "o"], ["t", 123.9, 76.1, "1", "k", 30], ["path", "M100.0,100.0 L156.4,100.0 A56.4,56.4 0 0 1 100.0,156.4 Z", "o"], ["t", 123.9, 123.9, "?", "r", 30]], "crop": [-26, -18, 252, 236]}, {"k": "own", "marks": [["path", "M100.0,100.0 L100.0,43.6 A56.4,56.4 0 0 1 156.4,100.0 Z", "o"], ["t", 123.9, 76.1, "1", "k", 30], ["path", "M100.0,100.0 L156.4,100.0 A56.4,56.4 0 0 1 100.0,156.4 Z", "o"], ["t", 123.9, 123.9, "?", "r", 30], ["path", "M103.8,-9.9 A110.0,110.0 0 0 1 111.5,209.4", "b"], ["path", "M124.4,198.0 L111.5,209.4 L128.8,215.5", "b"], ["t", 100.0, 232.9, "clockwise", "b", 28]], "crop": [-26, -18, 252, 265.8]}, {"k": "own", "marks": [["path", "M100.0,100.0 L100.0,43.6 A56.4,56.4 0 0 1 156.4,100.0 Z", "o"], ["t", 123.9, 76.1, "1", "k", 30], ["path", "M100.0,100.0 L156.4,100.0 A56.4,56.4 0 0 1 100.0,156.4 Z", "o"], ["t", 123.9, 123.9, "?", "r", 30], ["path", "M103.8,-9.9 A110.0,110.0 0 0 1 111.5,209.4", "b"], ["path", "M124.4,198.0 L111.5,209.4 L128.8,215.5", "b"], ["t", 100.0, 232.9, "? turn clockwise", "r", 28]], "crop": [-26, -18, 252, 265.8]}]
  },
  "youdo-7": {
-  "goal": "We find: where the arrow points after a three-quarter turn clockwise.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "The arrow starts facing N. Each quarter turn moves 1 letter.",
-   "Clockwise is the way clock hands go.",
-   "A three-quarter turn is 3 quarter turns. Move 3 letters.",
-   "1 to E, 2 to S, 3 to W.",
-   "So draw the arrow pointing to W."
-  ],
-  "why": "Each quarter turn moves 1 letter, so 3 quarter turns move 3 letters.",
-  "say": [
    "Start at N.",
-   "Go the clock way.",
-   "E, S, W.",
-   "It points to W."
+   "Make a quarter turn clockwise. It faces E.",
+   "Make a quarter turn clockwise again. It faces S.",
+   "So 2 quarter turns clockwise work."
   ],
-  "answer": "The arrow points to W."
+  "why": "2 quarter turns the same way make a half turn.",
+  "say": [
+   "Draw where the arrow",
+   "faces after turn 1.",
+   "quarter turn clockwise, then quarter turn clockwise"
+  ],
+  "answer": "Quarter turn clockwise, then quarter turn clockwise · three-quarter turn clockwise, then quarter turn counterclockwise. 2 quarter turns counterclockwise work too.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? turn ?, then ? turn ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? turn ?, then ? turn ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M329.06 68.4A104 104 0 0 1 423.6 162.94M407.47 146.92L423.6 162.94L432.47 139.75", "r"], ["path", "M423.6 181.06A104 104 0 0 1 329.06 275.6M345.08 259.47L329.06 275.6L352.25 284.47", "r"]]}, {"k": "eq", "rows": ["quarter turn clockwise, then quarter turn clockwise", "three-quarter turn clockwise, then quarter turn counterclockwise"]}]]}
  },
  "pre-0": {
   "goal": "We find: 15, 20, 25, ?",

@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is 0.5 + 0.3?",
+   "say": "The digits are the same. Now they are hundredths.",
+   "ask": "How do you write 36 hundredths?",
    "look_for": {
-    "right": "0.4 L",
-    "mistake": "Writes 0.08: makes tenths into hundredths."
+    "right": "42 + 36 = 78 0.42 + 0.36 = 0.78 · 50 + 28 = 78 0.50 + 0.28 = 0.78. Check: 42 hundredths is 0.42.",
+    "mistake": "Writes 4.2 + 3.6."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 0.5 + 0.3?",
    "look_for": {
-    "right": "1: 8; 0.8 · 2: 0.64 · 3: 0.42 · 4: 0.4 L (0.75 take away 0.2 is 0.55; 0.55 take away 0.15 is 0.4)",
+    "right": "1: 8; 0.8 · 2: 0.64 · 3: 0.42 · 4: 42 + 36 = 78 0.42 + 0.36 = 0.78 · 50 + 28 = 78 0.50 + 0.28 = 0.78. Check: 42 hundredths is 0.42.",
     "mistake": "Writes 0.08: makes tenths into hundredths."
    }
   },
@@ -219,6 +219,15 @@
   },
   {
    "n": 25,
+   "say": "Use a fact that makes 35, like 75 − 40.",
+   "ask": "What is 35 + 40?",
+   "look_for": {
+    "right": "0.75 − 0.4 = 0.35 · 0.89 − 0.54 = 0.35 · 0.47 − 0.12 = 0.35. Check: 0.35 + the second decimal = the first decimal.",
+    "mistake": "Uses 0.75 − 0.04, but that is 0.71."
+   }
+  },
+  {
+   "n": 26,
    "say": "Add tenths with tenths.",
    "ask": "What is 0.5 + 0.12?",
    "look_for": {

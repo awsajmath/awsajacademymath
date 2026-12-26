@@ -266,22 +266,20 @@
   "answer": "3/8 liter"
  },
  "youdo-7": {
-  "goal": "We find: the other part of the whole.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Draw a bar for each fraction, all the same length. Shade 9/10 in orange and 2/5 in green.",
-   "The parts are not the same size. Split each fifth into 2.",
-   "2/5 = 4/10. Now both are tenths.",
-   "Cross out 4 tenths in the 9/10 bar.",
-   "Simplify: divide the numerator and the denominator by 5.",
-   "So 9/10 − 4/10 = 5/10 = 1/2."
+   "1 half is 3 sixths.",
+   "5 sixths − 2 sixths = 3 sixths.",
+   "2 sixths is the same as 1 third.",
+   "So 5 sixths − 1 third = 1 half."
   ],
-  "why": "We can only take away parts of the same size. We change to one size first.",
+  "why": "Equal fractions have the same value with different denominators.",
   "say": [
-   "Make the parts the same size.",
-   "Split each fifth into 2.",
-   "Subtract, then simplify."
+   "Make the denominators the same to check.",
+   "5/6 − 1/3 = 1/2"
   ],
-  "answer": "5/10 = 1/2"
+  "answer": "5/6 − 1/3 = 1/2 · 7/10 − 1/5 = 1/2 · 3/4 − 2/8 = 1/2. Also 9 tenths − 2 fifths. Check with the same denominator.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/? − 1/3 = 1/2"]}]], "write": [{"k": "eq", "rows": ["?/? − 1/3 = 1/2"]}, {"k": "eq", "rows": ["5/? − 1/3 = 1/2"]}, {"k": "eq", "rows": ["5/? − 1/3 = 1/2"]}, {"k": "eq", "rows": ["5/6 − 1/3 = 1/2", "7/10 − 1/5 = 1/2", "3/4 − 2/8 = 1/2"]}]}
  },
  "pre-0": {
   "goal": "We find: 7/9 − 4/9.",
@@ -299,21 +297,20 @@
   "answer": "3/9"
  },
  "youdo-6": {
-  "goal": "We find: 1/2 − 3/16 − 1/4.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Draw a bar for each fraction, all the same length. Shade 1/2 in orange, 3/16 in green and 1/4 in purple.",
-   "The parts are not the same size. Split each half into 8 and each fourth into 4.",
-   "1/2 = 8/16 and 1/4 = 4/16. Now all are sixteenths.",
-   "Cross out 3 sixteenths, then 4 more, in the 1/2 bar.",
-   "So 8/16 − 3/16 − 4/16 = 1/16."
+   "1 fourth is 2 eighths.",
+   "The total is 7 eighths.",
+   "7 − 2 = 5, so 5 eighths are left.",
+   "So 1 fourth + 5 eighths = 7 eighths."
   ],
-  "why": "We can only take away parts of the same size. We change to one size first.",
+  "why": "1 fourth is the same size as 2 eighths.",
   "say": [
-   "Make the parts the same size.",
-   "Split each half into 8.",
-   "Then subtract the numerators."
+   "Change the fourths to eighths first.",
+   "1/4 + 5/8 = 7/8"
   ],
-  "answer": "1/16"
+  "answer": "1/4 + 5/8 = 7/8 · 2/4 + 3/8 = 7/8 · 3/4 + 1/8 = 7/8. These are the only 3 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/4 + ?/8 = 7/8"]}]], "write": [{"k": "eq", "rows": ["1/4 + ?/8 = 7/8"]}, {"k": "eq", "rows": ["1/4 + ?/8 = 7/8"]}, {"k": "eq", "rows": ["1/4 + 5/8 = 7/8"]}, {"k": "eq", "rows": ["1/4 + 5/8 = 7/8", "2/4 + 3/8 = 7/8", "3/4 + 1/8 = 7/8"]}]}
  },
  "warm-2": {
   "goal": "We find: the coordinates of C.",

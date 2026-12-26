@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Add A, B and C with the points lined up, then take it from 1.",
-   "ask": "What is the length of piece D?",
+   "say": "The hundredths make 10. The tenths make 9.",
+   "ask": "Which 2 cards add to 10?",
    "look_for": {
-    "right": "0.444 m; D = 0.556 m",
-    "mistake": "Writes 0.12 for A + B + C: adds 4 + 4 + 4 and ignores place value."
+    "right": "0.32 + 0.68 = 1 · 0.38 + 0.62 = 1. You can also turn the 2 decimals around.",
+    "mistake": "Makes the tenths add to 10, so the total passes 1."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 0.3 · 2: 0.12 + 0.88 and 0.21 + 0.79 · 3: 0.444 m; D = 0.556 m",
+    "right": "1: 0.3 · 2: 0.12 + 0.88 and 0.21 + 0.79 · 3: 0.32 + 0.68 = 1 · 0.38 + 0.62 = 1. You can also turn the 2 decimals around.",
     "mistake": "Circles 0.45 + 0.65: makes each digit add to 10."
    }
   },
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "QR 1 is the whole, so find the part that is left.",
-   "ask": "How much money is left?",
+   "say": "1 is 100 hundredths.",
+   "ask": "If you use 0.5, how much is left?",
    "look_for": {
-    "right": "QR 0.35",
-    "mistake": "Writes QR 0.45: makes each digit add to 10."
+    "right": "0.5 + 0.25 + 0.25 = 1 · 0.4 + 0.35 + 0.25 = 1. Check: the 3 decimals add to 1.",
+    "mistake": "Adds 0.5 and 0.25 as 0.30."
    }
   }
  ]

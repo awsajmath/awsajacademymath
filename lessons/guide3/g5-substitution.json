@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "2p means 2 × p. Choose p first.",
+   "ask": "If p is 7, what is 2p?",
    "look_for": {
-    "right": "5",
-    "mistake": "Guesses without looking at the picture."
+    "right": "P = 7, q = 6 · p = 5, q = 10 · p = 9, q = 2. p can be 1 to 9.",
+    "mistake": "Uses p + q = 20."
    }
   },
   {
@@ -204,7 +204,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is y × y when y = 8?",
    "look_for": {
-    "right": "1: 15 · 2: 24 · 3: 14 · 4: 11 · 5: 2y, y + 8 and 24 − y · 6: 17 · 7: 5 · 8: 13",
+    "right": "1: 15 · 2: 24 · 3: 14 · 4: 11 · 5: 2y, y + 8 and 24 − y · 6: 17 · 7: P = 7, q = 6 · p = 5, q = 10 · p = 9, q = 2. p can be 1 to 9. · 8: 13",
     "mistake": "Circling y × y for 5: thinks it is 8 + 8."
    }
   },
@@ -237,11 +237,11 @@
   },
   {
    "n": 27,
-   "say": "The cost for k km is 3k + 5. Find the cost for 12 km.",
-   "ask": "What does k stand for?",
+   "say": "Put a number in place of k. Find the cost.",
+   "ask": "What is the cost when k = 5?",
    "look_for": {
-    "right": "QR 41 (36 + 5)",
-    "mistake": "Writes QR 17: adds 12 and 5 and forgets × 3."
+    "right": "6, 7, 8 and 9. They cost QR 23, 26, 29, 32.",
+    "mistake": "Writes 5 and 10, but these cost exactly 20 and 35."
    }
   }
  ]

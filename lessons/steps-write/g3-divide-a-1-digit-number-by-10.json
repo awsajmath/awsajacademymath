@@ -291,22 +291,22 @@
   "answer": "2 ÷ 10 < 10 ÷ 2 (0.2 is less than 5)."
  },
  "youdo-6": {
-  "goal": "We find: all that equal 0.5.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "5 ÷ 10: the 5 moves 1 place right. 0.5. Yes.",
-   "50 ÷ 10 = 5. No.",
-   "5 tenths = 0.5. Yes.",
-   "0.05 is 5 hundredths. No.",
-   "So circle 5 ÷ 10 and 5 tenths."
+   "0.3 is 3 ÷ 10 and 0.8 is 8 ÷ 10.",
+   "The number is between 3 and 8.",
+   "4 ÷ 10 = 0.4 works.",
+   "So the numbers are 4, 5, 6 and 7."
   ],
-  "why": "0.5 is 5 tenths, and 5 ÷ 10 is 5 tenths too.",
+  "why": "Ones divided by 10 become tenths.",
   "say": [
-   "0.5 is 5 tenths.",
-   "5 ÷ 10 is 0.5.",
-   "Two of them match."
+   "Think in tenths: more than 3 tenths,",
+   "less than 8 tenths.",
+   "The numbers are 4,",
+   "5, 6 and 7."
   ],
-  "answer": "Circle 5 ÷ 10 and 5 tenths.",
-  "keep": [{"k": "gk", "p": [["opt", [["5 ÷ 10", "now"], "50 ÷ 10", "5 tenths", "0.05"], {}], ["pv", ["Tens", "Ones", "Tenths", "Hundredths"], [["", "5", "", ""], ["", "0", "5", ""]], {"pt": 1, "names": ["5", "÷ 10"]}]]}, {"k": "gk", "p": [["opt", ["5 ÷ 10", ["50 ÷ 10", "now"], "5 tenths", "0.05"], {}], ["pv", ["Tens", "Ones", "Tenths", "Hundredths"], [["5", "0", "", ""], ["", "5", "", ""]], {"pt": 1, "names": ["50", "÷ 10"]}]]}, {"k": "gk", "p": [["opt", ["5 ÷ 10", "50 ÷ 10", ["5 tenths", "now"], "0.05"], {}], ["pv", ["Tens", "Ones", "Tenths", "Hundredths"], [["", "0", "5", ""]], {"pt": 1, "names": ["5 tenths"]}]]}, {"k": "gk", "p": [["opt", ["5 ÷ 10", "50 ÷ 10", "5 tenths", ["0.05", "now"]], {}], ["pv", ["Tens", "Ones", "Tenths", "Hundredths"], [["", "0", "0", "5"]], {"pt": 1, "names": ["0.05"]}]]}, {"k": "gk", "p": [["opt", ["5 ÷ 10", "50 ÷ 10", "5 tenths", "0.05"], {}], ["pv", ["Tens", "Ones", "Tenths", "Hundredths"], [["", "0", "5", ""], ["", "0", "5", ""]], {"pt": 1, "names": ["5 ÷ 10", "5 tenths"]}], ["eq", "5 ÷ 10 = 5 tenths = {b:0.5}", 28]]}]
+  "answer": "4, 5, 6 and 7.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["0.3 < ? ÷ 10 < 0.8"]}]], "write": [{"k": "eq", "rows": ["0.3 < ? ÷ 10 < 0.8"]}, {"k": "eq", "rows": ["0.3 < ? ÷ 10 < 0.8"]}, {"k": "eq", "rows": ["0.3 < ? ÷ 10 < 0.8"]}, {"k": "eq", "rows": ["0.3 < ? ÷ 10 < 0.8"]}]}
  },
  "youdo-4": {
   "goal": "We decide: true or false for each one.",
@@ -343,21 +343,21 @@
   "keep": [{"k": "gk", "p": [["fr", [[7, 10, "7 ÷ 10"], [3, 10, "3 ÷ 10", "g"]]], ["row", ["eq", "7 ÷ 10 = 0.7", 28], ["eq", "3 ÷ 10 = 0.3", 28], {"gap": 40}]]}, {"k": "gk", "p": [["fr", [[7, 10, "7 ÷ 10"], [3, 10, "3 ÷ 10", "g"]]], ["eq", "0.7 {b:>} 0.3", 36]]}, {"k": "gk", "p": [["fr", [[4, 10, "4 ÷ 10"], [4, 10, "0.4", "g"]]], ["eq", "0.4 {b:=} 0.4", 36]]}, {"k": "gk", "p": [["eq", "7 ÷ 10  {b:>}  3 ÷ 10", 40], ["t", "0.7 is more than 0.3", "k", 24], ["eq", "4 ÷ 10  {b:=}  0.4", 40], ["t", "0.4 is the same as 0.4", "k", 24]]}]
  },
  "youdo-7": {
-  "goal": "We find: how much rice is in each bag.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Put the rice together: 4 + 3 = 7 kg.",
-   "Share 7 kg into 10 equal bags: 7 ÷ 10.",
-   "To divide by 10, move the 7 one place right.",
-   "So there is 0.7 kg of rice in each bag."
+   "The 10 equal bags have 0.6 kg each.",
+   "6 ÷ 10 = 0.6, so there is 6 kg of rice.",
+   "Break apart 6 into 1 and 5.",
+   "So the bags could be 1 kg and 5 kg."
   ],
-  "why": "10 bags of 0.7 kg make 7 kg: 0.7 × 10 = 7.",
+  "why": "6 ones divided by 10 are 6 tenths.",
   "say": [
-   "4 + 3 = 7 kg.",
-   "7 ÷ 10 = 0.7.",
-   "0.7 kg in each bag."
+   "Find what number divided",
+   "by 10 is 0.6.",
+   "1 kg + 5 kg"
   ],
-  "answer": "There is 0.7 kg of rice in each bag.",
-  "keep": [{"k": "gk", "p": [["bar", [["", [[4, "4 kg", "r"], [3, "3 kg", "b"]]]], {"top": "7 kg"}], ["eq", "4 + 3 = [7]", 34]]}, {"k": "gk", "p": [["bar", [["", [[1, "?", "e"], [1, "?", "e"], [1, "?", "e"], [1, "?", "e"], [1, "?", "e"], [1, "?", "e"], [1, "?", "e"], [1, "?", "e"], [1, "?", "e"], [1, "?", "e"]]]], {"top": "7 kg"}], ["eq", "7 ÷ 10 = [?]", 34]]}, {"k": "gk", "p": [["pv", ["Ones", "Tenths"], [["7", ""], ["?", "?"]], {"pt": 0, "names": ["7 kg", "÷ 10"]}]]}, {"k": "gk", "p": [["pv", ["Ones", "Tenths"], [["7", ""], ["0", "7"]], {"pt": 0, "names": ["7 kg", "÷ 10"]}], ["eq", "7 ÷ 10 = [0.7]", 34]]}]
+  "answer": "1 kg + 5 kg · 2 kg + 4 kg · 3 kg + 3 kg. The 2 bags add to 6 kg.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? kg + ? kg"]}]], "write": [{"k": "eq", "rows": ["? kg + ? kg"]}, {"k": "eq", "rows": ["? kg + ? kg"]}, {"k": "eq", "rows": ["1 kg + 5 kg"]}, {"k": "eq", "rows": ["1 kg + 5 kg", "2 kg + 4 kg", "3 kg + 3 kg"]}]}
  },
  "warm-1": {
   "goal": "We find: 3 tenths as a decimal.",

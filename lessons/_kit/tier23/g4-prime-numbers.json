@@ -27,6 +27,8 @@
   "ed43df73e0": "Give the first step: 12, 23, 34 are 1 more than multiples of 11. Student adds 1 to each and checks: is it a factor of 48?",
   "63b93f5ee9": "Choice of 2: show only 2 and 4. Ask, which has exactly 2 factors?",
   "b28d86a528": "Fewer: give the list 13, 19, 31, 37. Student checks 3 less than a multiple of 10.",
-  "bf639febe3": "Give the first step: 12, 23, 34 are 1 more than multiples of 11. Student adds 1 to each and checks: is it a factor of 48?"
+  "bf639febe3": "Give the first step: 12, 23, 34 are 1 more than multiples of 11. Student adds 1 to each and checks: is it a factor of 48?",
+  "3c373f7981": "Give the first number. The student finds the rest, then tries a different first number.",
+  "35e43effed": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

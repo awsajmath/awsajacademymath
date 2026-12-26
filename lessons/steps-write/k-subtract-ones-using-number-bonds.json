@@ -294,22 +294,22 @@
   "answer": "9 − 5 = 4. 19 − 5 = 14."
  },
  "youdo-6": {
-  "goal": "We find: 7 − 3 and 17 − 3.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "7 − 3: draw 7 dots. Cross out 3.",
-   "Count the dots that are not crossed out.",
-   "17 is 1 ten and 7 ones. The ten stays.",
-   "17 − 3: put the ten with the ones left.",
-   "So 7 − 3 = 4 and 17 − 3 = 14."
+   "Pick a fact: 8 − 5 = 3.",
+   "Put a ten with the 8: 18.",
+   "Take away the same 5 ones.",
+   "So 18 − 5 = 13."
   ],
-  "why": "Both take 3 from the same 7 ones. 17 has a ten that stays.",
+  "why": "We take from the ones. The ten does not change.",
   "say": [
-   "17 is 1 ten, 7 ones.",
-   "7 − 3 = 4.",
-   "The ten stays.",
-   "17 − 3 = 14."
+   "Pick a small fact.",
+   "Put 1 ten with the start.",
+   "8 − 5",
+   "= 3 · 18 − 5 = 13"
   ],
-  "answer": "7 − 3 = 4. 17 − 3 = 14."
+  "answer": "8 − 5 = 3 · 18 − 5 = 13. The same 3 numbers go in both facts.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["8 − 5 = 3 · 18 − 5 = 13"]}]], "write": [{"k": "eq", "rows": ["8 − 5 = 3 · 18 − 5 = 13"]}, {"k": "eq", "rows": ["8 − 5 = 3 · 18 − 5 = 13"]}, {"k": "eq", "rows": ["8 − 5 = 3 · 18 − 5 = 13"]}, {"k": "eq", "rows": ["8 − 5 = 3 · 18 − 5 = 13"]}]}
  },
  "youdo-5": {
   "goal": "We find: 18 − 7 = ?",
@@ -454,5 +454,22 @@
   "answer": "9 − 3 = 6. 19 − 3 = 16.",
   "pic": {"fp": "qwnwb", "first": true, "write": [{"k": "gk", "p": [["tf", 9, 0, {"x": 3}], ["eq", "9 − 3 = [?]", 36]]}, {"k": "gk", "p": [["tf", 9, 0, {"x": 3}], ["eq", "9 − 3 = [?]", 36]]}, {"k": "gk", "p": [["tf", 10, 9], ["eq", "19 = 10 + 9", 36]]}, {"k": "gk", "p": [["tf", 9, 0, {"x": 3}], ["eq", "9 − 3 = [?]", 36], ["tf", 10, 9, {"x": 3}], ["eq", "19 − 3 = [?]", 36]]}, {"k": "gk", "p": [["tf", 9, 0, {"x": 3}], ["eq", "9 − 3 = {b:6}", 36], ["tf", 10, 9, {"x": 3}], ["eq", "19 − 3 = {b:16}", 36]]}], "see": [["9 − 3: cross out 3 of the 9 dots. How many are left?", {"k": "gk", "p": [["tf", 9, 0, {"x": 3}], ["eq", "9 − 3 = [?]", 36]]}], ["19 is 1 ten and 9 ones. The ten stays.", {"k": "gk", "p": [["tf", 10, 9], ["eq", "19 = 10 + 9", 36]]}], ["19 − 3: cross out 3 of the 9 ones. How many are left now?", {"k": "gk", "p": [["tf", 10, 9, {"x": 3}], ["eq", "19 − 3 = [?]", 36]]}], ["So write both answers.", {"k": "gk", "p": [["tf", 9, 0, {"x": 3}], ["eq", "9 − 3 = [?]", 36], ["tf", 10, 9, {"x": 3}], ["eq", "19 − 3 = [?]", 36]]}]], "make": [["Put 9 counters on a ten frame.", {"k": "gk", "p": [["tf", 9, 0]]}], ["Take away 3. How many are left?", {"k": "gk", "p": [["tf", 9, 0, {"x": 3}], ["eq", "9 − 3 = [?]", 36]]}], ["Put a full ten frame next to 9. This is 19.", {"k": "gk", "p": [["tf", 10, 9]]}], ["Take away 3 from the 9. How many now?", {"k": "gk", "p": [["tf", 10, 9, {"x": 3}], ["eq", "19 − 3 = [?]", 36]]}]]},
   "ask": "Complete. // 9 − 3 = [6]  19 − 3 = [16]"
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "13 has 1 ten and 3 ones.",
+   "The ones must leave 3.",
+   "7 − 4 = 3.",
+   "So 17 − 4 = 13."
+  ],
+  "why": "The ten stays the same. Only the ones change.",
+  "say": [
+   "Look at the ones.",
+   "They must leave 3.",
+   "17 − 4 = 13"
+  ],
+  "answer": "17 − 4 = 13 · 15 − 2 = 13 · 19 − 6 = 13. 13 − 0, 14 − 1, 16 − 3 and 18 − 5 also work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1? − ? = 13"]}]], "write": [{"k": "eq", "rows": ["1? − ? = 13"]}, {"k": "eq", "rows": ["1? − ? = 13"]}, {"k": "eq", "rows": ["17 − 4 = 13"]}, {"k": "eq", "rows": ["17 − 4 = 13", "15 − 2 = 13", "19 − 6 = 13"]}]}
  }
 }

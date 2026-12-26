@@ -31,6 +31,8 @@
   "932d35bb6a": "*Halfway* is 500. / Less is left, / more is right. | 200 is to the [left]. / 600 is to the [right].",
   "122b80073d": "Each step is 100. / Each arrow is *halfway* / between two hundreds. | About [250], / about [550], / about [950].",
   "ee26961127": "I use the *marks* / 625, 650, 675. | 629 is just after [625]. / 648 is just before [650]. / 690 is closer to [700].",
-  "d1a5c75dee": "Each step is 100. / *Halfway* between 600 and 700 / ends in 50. | The arrow points / to [650]."
+  "d1a5c75dee": "Each step is 100. / *Halfway* between 600 and 700 / ends in 50. | The arrow points / to [650].",
+  "58a05fa0e9": "*Halfway* is 650. / My number is past 650. | [660]",
+  "69df615f31": "*Halfway* between 500 and 1,000 is 750. | A is about [600]. / B is about [900]."
  }
 }

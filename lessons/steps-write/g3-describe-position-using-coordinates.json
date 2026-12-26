@@ -166,22 +166,21 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-7": {
-  "goal": "We find: the coordinates of the 3 vertices of the triangle.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Start with the ringed vertex. Go across to 1, then up to 6.",
-   "Next vertex: across to 3, up to 9.",
-   "Last vertex: across to 5, up to 6.",
-   "So the vertices are (1, 6), (3, 9) and (5, 6)."
+   "Start with y = 0. Then x is 2: (2, 0).",
+   "Go up 1 each time. Go across 1 more too.",
+   "(3, 1), (4, 2), (5, 3) and (6, 4).",
+   "So there are 5 points on the grid."
   ],
-  "why": "Across first, then up, so every point has its own pair.",
+  "why": "x is across and y is up.",
   "say": [
-   "A vertex is a corner.",
-   "Across first, then up.",
-   "Do each vertex."
+   "The first number tells across.",
+   "The second number tells up.",
+   "There are 5 points on the grid."
   ],
-  "answer": "(1, 6), (3, 9), (5, 6)",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
-  "keep": [{"k": "grid", "x": [0, 10], "y": [0, 10], "polys": [{"p": [[1, 6], [3, 9], [5, 6]], "c": "b"}], "pts": [[1, 6, "(1, 6)", "r"]], "arrows": [[0, 0, 1, 0, "across 1"], [1, 0, 1, 6, "up 6"]]}, {"k": "grid", "x": [0, 10], "y": [0, 10], "polys": [{"p": [[1, 6], [3, 9], [5, 6]], "c": "b"}], "pts": [[1, 6, "(1, 6)", "r"], [3, 9, "(3, 9)", "r"]], "arrows": [[0, 0, 3, 0, "across 3"], [3, 0, 3, 9, "up 9"]]}, {"k": "grid", "x": [0, 10], "y": [0, 10], "polys": [{"p": [[1, 6], [3, 9], [5, 6]], "c": "b"}], "pts": [[1, 6, "(1, 6)", "r"], [3, 9, "(3, 9)", "r"], [5, 6, "(5, 6)", "r"]], "arrows": [[0, 0, 5, 0, "across 5"], [5, 0, 5, 6, "up 6"]]}, {"k": "grid", "x": [0, 10], "y": [0, 10], "polys": [{"p": [[1, 6], [3, 9], [5, 6]], "c": "b"}], "pts": [[1, 6, "(1, 6)", "r"], [3, 9, "(3, 9)", "r"], [5, 6, "(5, 6)", "r"]], "arrows": []}]
+  "answer": "There are 5 points on the grid. (2, 0), (3, 1), (4, 2), (5, 3) and (6, 4).",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["(?, ?)"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["(?, ?)"]}], [{"k": "own"}, {"k": "eq", "rows": ["(?, ?)"]}], [{"k": "own"}, {"k": "eq", "rows": ["(?, ?)"]}], [{"k": "own", "marks": [["dot", 277.3333333333333, 356.0, "r"], ["t", 325.3333333333333, 340.0, "(2, 0)", "r", 23], ["dot", 330.0, 303.3333333333333, "r"], ["t", 378.0, 287.3333333333333, "(3, 1)", "r", 23], ["dot", 382.66666666666663, 250.66666666666666, "r"], ["t", 430.66666666666663, 234.66666666666666, "(4, 2)", "r", 23], ["dot", 435.3333333333333, 198.0, "r"], ["t", 483.3333333333333, 182.0, "(5, 3)", "r", 23], ["dot", 488.0, 145.33333333333331, "r"], ["t", 536.0, 129.33333333333331, "(6, 4)", "r", 23]]}, {"k": "eq", "rows": ["(?, ?)"]}]]}
  },
  "warm-2": {
   "goal": "We decide: <, > or = to compare 1/3 and 1/5.",
@@ -460,5 +459,21 @@
   ],
   "answer": "The point at (2, 4) is B.",
   "keep": [{"k": "own", "marks": [["dot", 46.2, 213.6, "y"], ["ring", 33.2, 200.6, 26, 26]], "crop": [20, -8, 262, 262]}, {"k": "own", "marks": [["arrow", 46.2, 213.6, 76.2, 213.6, "b"], ["arrow", 76.2, 213.6, 106.2, 213.6, "b"]], "crop": [20, -8, 262, 262]}, {"k": "own", "marks": [["arrow", 46.2, 213.6, 76.2, 213.6, "b"], ["arrow", 76.2, 213.6, 106.2, 213.6, "b"], ["arrow", 106.2, 213.6, 106.2, 183.6, "r"], ["arrow", 106.2, 183.6, 106.2, 153.6, "r"], ["arrow", 106.2, 153.6, 106.2, 123.6, "r"], ["arrow", 106.2, 123.6, 106.2, 93.6, "r"]], "crop": [20, -8, 262, 262]}, [{"k": "own", "marks": [["arrow", 46.2, 213.6, 76.2, 213.6, "b"], ["arrow", 76.2, 213.6, 106.2, 213.6, "b"], ["arrow", 106.2, 213.6, 106.2, 183.6, "r"], ["arrow", 106.2, 183.6, 106.2, 153.6, "r"], ["arrow", 106.2, 153.6, 106.2, 123.6, "r"], ["arrow", 106.2, 123.6, 106.2, 93.6, "r"], ["ring", 92.2, 65.6, 44, 42]], "h": 310, "crop": [20, -8, 262, 262]}, {"k": "gk", "p": [["eq", "(2, 4) is point {b:B}", 36]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "The y-coordinate is the second number.",
+   "Pick 4 up for every point.",
+   "Go across 1, 3 and 5.",
+   "So the points are (1, 4), (3, 4) and (5, 4)."
+  ],
+  "why": "Points at the same height have the same y-coordinate.",
+  "say": [
+   "The y-coordinate tells how far up.",
+   "(1, 4) (3, 4) (5, 4)"
+  ],
+  "answer": "(1, 4) (3, 4) (5, 4). Check: the second number is the same 3 times.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["(?, ?) (?, ?) (?, ?)"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["(?, ?) (?, ?) (?, ?)"]}], [{"k": "own"}, {"k": "eq", "rows": ["(?, 4) (?, 4) (?, 4)"]}], {"k": "own"}, [{"k": "own", "marks": [["dot", 224.66666666666666, 145.33333333333331, "r"], ["t", 224.66666666666666, 119.33333333333331, "(1, 4)", "r", 23], ["dot", 330.0, 145.33333333333331, "r"], ["t", 330.0, 119.33333333333331, "(3, 4)", "r", 23], ["dot", 435.3333333333333, 145.33333333333331, "r"], ["t", 435.3333333333333, 119.33333333333331, "(5, 4)", "r", 23]]}, {"k": "eq", "rows": ["(1, 4) (3, 4) (5, 4)"]}]]}
  }
 }

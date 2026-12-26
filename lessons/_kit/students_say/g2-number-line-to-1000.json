@@ -32,6 +32,8 @@
   "1edc77e777": "Each *interval* is 100. | 700 is [7] intervals from 0. / It is the [7th] mark.",
   "5f57dcb868": "300 to 700 is *4 intervals*. / Halfway is 2 intervals. | 300, 400, [500]. / [500] is halfway.",
   "8335ff89d0": "360 to 370 is 10. / Each *interval* is 1. | 361, 362, 363, 364, 365, 366, [367].",
-  "81831cb50f": "10 intervals share 1,000. / Each *interval* is 100. | [300], [600]."
+  "81831cb50f": "10 intervals share 1,000. / Each *interval* is 100. | [300], [600].",
+  "cf5218f62c": "Go the same number back / and forward from 500. | start [400], end [600]",
+  "53d5e13ac9": "Count on in 50s. | start [0], end [500]"
  }
 }

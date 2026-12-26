@@ -26,6 +26,7 @@
   "40ead499b3": "Fewer: look at B only. Ask, can the remainder be 5 when you divide by 3?",
   "fffcb07c74": "Prerequisite first: 6 ÷ 5 and 11 ÷ 5 both leave 1. Then look at the ones digits.",
   "71fd1da7f1": "Give the fact: 7 × 43 = 301 is written. Student adds 2 and checks.",
-  "639ac6f6cc": "Give the first step: 23 ÷ 3 = 7 r 2 is written. Student does the tens and ones."
+  "639ac6f6cc": "Give the first step: 23 ÷ 3 = 7 r 2 is written. Student does the tens and ones.",
+  "844e95d096": "Do 1 way together. Then the student makes a different one."
  }
 }

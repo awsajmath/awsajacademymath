@@ -363,38 +363,20 @@
   "fill": ["0"]
  },
  "youdo-6": {
-  "goal": "We find: the number shown on the Gattegno chart.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Find the shaded thousands: 3,000.",
-   "Hundreds: 600.",
-   "Tens: 40. Ones: 2.",
-   "So 3,000 + 600 + 40 + 2 = 3,642."
+   "700 is 7 hundreds.",
+   "Write 7 in the hundreds.",
+   "Pick the other digits: 2, 4 and 5.",
+   "So in 2,745, the 7 is worth 700."
   ],
-  "why": "Each shaded cell is one part; add the parts.",
+  "why": "The place of a digit tells its value.",
   "say": [
-   "Read each row.",
-   "Add the parts.",
-   "The number is 3,642."
+   "7 hundreds is 700.",
+   "In 2,745, the 7 is worth 700."
   ],
-  "answer": "3,642",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
-  "pic": {
-   "fp": "1izw4e6",
-   "make": [
-    ["Look at the top row. The yellow cell is 3,000. Take the 3,000 card.", [{"k": "own", "marks": [["path", "M1 2 h524 v34 h-524 Z", "r"]], "crop": [-3, -3, 532, 146], "h": 170}, {"k": "cards", "items": ["3,000"]}]],
-    ["Take a card for the yellow cell in each row.", [{"k": "own", "crop": [-3, -3, 532, 146], "h": 170}, {"k": "cards", "items": ["3,000", "600", "40", "2"]}]],
-    ["Make each card with counters. How many of each do you have?", [{"k": "cards", "items": ["3,000", "600", "40", "2"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 6, "T": 4, "O": 2}]}]]
-   ],
-   "see": [
-    ["Look at the chart. One cell in each row is yellow.", {"k": "own", "crop": [-3, -3, 532, 146]}],
-    ["Row 1: the yellow cell is 3,000. Which digit goes in the thousands?", [{"k": "own", "marks": [["path", "M1 2 h524 v34 h-524 Z", "r"]], "crop": [-3, -3, 532, 146], "h": 190}, {"k": "pv", "cols": "Th H T O", "rows": ["????"], "hl": ["Th"]}]],
-    ["3,000 is 3 thousands. Write 3 in the thousands.", [{"k": "own", "marks": [["path", "M1 2 h524 v34 h-524 Z", "r"]], "crop": [-3, -3, 532, 146], "h": 190}, {"k": "pv", "cols": "Th H T O", "rows": ["3???"], "hl": ["Th"]}]],
-    ["Row 2: the yellow cell is 600. Which digit goes in the hundreds?", [{"k": "own", "marks": [["path", "M1 36 h524 v34 h-524 Z", "r"]], "crop": [-3, -3, 532, 146], "h": 190}, {"k": "pv", "cols": "Th H T O", "rows": ["3???"], "hl": ["H"]}]],
-    ["600 is 6 hundreds. Write 6 in the hundreds.", [{"k": "own", "marks": [["path", "M1 36 h524 v34 h-524 Z", "r"]], "crop": [-3, -3, 532, 146], "h": 190}, {"k": "pv", "cols": "Th H T O", "rows": ["36??"], "hl": ["H"]}]],
-    ["So do the same for row 3 and row 4. Write the number.", [{"k": "own", "marks": [["path", "M1 70 h524 v34 h-524 Z", "r"], ["path", "M1 104 h524 v34 h-524 Z", "r"]], "crop": [-3, -3, 532, 146], "h": 190}, {"k": "pv", "cols": "Th H T O", "rows": ["36??"], "hl": ["T", "O"]}]]
-   ]
-  },
-  "fill": ["2", "4"]
+  "answer": "In 2,745, the 7 is worth 700 · In 5,702, the 7 is worth 700 · In 9,730, the 7 is worth 700. The hundreds digit is always 7.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["In ?, the 7 is worth 700."]}]], "write": [{"k": "eq", "rows": ["In ?, the 7 is worth 700."]}, {"k": "eq", "rows": ["In ?, the 7 is worth 700."]}, {"k": "eq", "rows": ["In ?, the 7 is worth 700."]}, {"k": "eq", "rows": ["In 2,745, the 7 is worth 700.", "In 5,702, the 7 is worth 700.", "In 9,730, the 7 is worth 700."]}]}
  },
  "youdo-7": {
   "goal": "We find: two 4-digit numbers from the cards 2, 0, 5 and 3.",

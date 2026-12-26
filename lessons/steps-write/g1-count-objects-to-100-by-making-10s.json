@@ -389,21 +389,21 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 5, 0, {"a": [0, 0, 0], "lab": "10, 20, 30, 40, 50"}]]}, {"k": "gk", "p": [["b10", 0, 5, 3, {"a": [0, 0, 0], "lab": "50 and 3 more is 53"}]]}, {"k": "gk", "p": [["b10", 0, 8, 0, {"a": [0, 0, 0], "lab": "10, 20, 30, 40, 50, 60, 70, 80"}]]}, {"k": "gk", "p": [["row", ["b10", 0, 8, 0, {"a": [0, 0, 0], "lab": "80"}], ["b10", 0, 1, 8, {"a": [0, 0, 0], "lab": "18"}], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["b10", 0, 5, 3, {"a": [0, 0, 0], "lab": "53"}], ["b10", 0, 8, 0, {"a": [0, 0, 0], "lab": "80, not 18"}], {"gap": 60}], ["eq", "5 groups of 10 and 3 more is 53: {b:True}", 26], ["eq", "8 groups of 10 is 18: {b:False}", 26]]}]
  },
  "youdo-7": {
-  "goal": "We find: how many dates in all.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Each bag has 10 dates. 1 bag is a group of 10.",
-   "Draw 6 rods for the 6 bags. Count in tens: 10, 20, 30, 40, 50, 60.",
-   "Draw 4 cubes for the 4 more dates. Count on 4.",
-   "So 6 groups of 10 and 4 more is 64. There are 64 dates."
+   "6 groups of 10 is 60.",
+   "Add 8 more: 68.",
+   "68 is more than 60.",
+   "So 6 groups of 10 and 8 more is 68."
   ],
-  "why": "6 bags of 10 is 60 dates. 60 and 4 more is 64.",
+  "why": "The groups of 10 make the number big.",
   "say": [
-   "1 bag is a group of 10.",
-   "6 groups of 10 and 4 more",
-   "is 64 dates."
+   "Pick the groups of 10 first.",
+   "6 groups of 10",
+   "and 8 more is 68."
   ],
-  "answer": "6 groups of 10 and 4 more. There are 64 dates.",
-  "keep": [0, {"k": "gk", "p": [["b10", 0, 6, 0]]}, 2, {"k": "gk", "p": [["b10", 0, 6, 0, {"a": [0, 0, 4], "lab": "64"}]]}]
+  "answer": "6 groups of 10 and 8 more is 68 · 8 groups of 10 and 4 more is 84. 64 and 86 also work. 46 and 48 are too small.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["6 groups of 10 and ? more is ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["6 groups of 10 and ? more is ?."]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["6 groups of 10 and 8 more is 68.", "8 groups of 10 and 4 more is 84."]}]]}
  },
  "youdo-8": {
   "goal": "We decide: Ali says 9 groups of 10 and 10 more is 910. Is Ali right?",
@@ -620,5 +620,23 @@
   "answer": "5 groups of 10 and 8 more. There are 58 stars in all.",
   "pic": {"fp": "6wb2k", "make": [["Take 10 counters for 1 loop. Fill a ten frame.", [{"k": "own", "h": 150, "marks": [["path", "M-2 -2H242V104H-2Z", "r"]], "crop": [-6, -6, 508, 348]}, {"k": "gk", "p": [["tf", 10, 0]]}]], ["Fill a ten frame for each loop.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 10, 0], {"gap": 60}], ["row", ["tf", 10, 0], ["tf", 10, 0], {"gap": 60}], ["row", ["tf", 10, 0], {"gap": 60}]]}]], ["Put 1 counter for each star with no loop.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 10, 0], {"gap": 60}], ["row", ["tf", 10, 0], ["tf", 10, 0], {"gap": 60}], ["row", ["tf", 10, 0], {"gap": 60}], ["cu", [[8, "b"]]]]}]], ["Count the full frames in tens. Then count the counters left.", "="]], "see": [["Look at the stars. Point to 1 loop. It has 10 stars.", {"k": "own", "marks": [["path", "M-2 -2H242V104H-2Z", "r"]], "crop": [-6, -6, 508, 348]}], ["Count the loops in tens: 10, 20, 30, 40, 50.", {"k": "own", "marks": [["t", -26, 51, "10", "r", 34], ["t", 520, 51, "20", "r", 34], ["t", -26, 167, "30", "r", 34], ["t", 520, 167, "40", "r", 34], ["t", -26, 283, "50", "r", 34]], "crop": [-52, 0, 600, 342]}], ["Point to the stars with no loop. Count on from 50.", [{"k": "own", "marks": [["t", -52, 51, "10", "r", 34], ["t", 546, 51, "20", "r", 34], ["t", -52, 167, "30", "r", 34], ["t", 546, 167, "40", "r", 34], ["t", -52, 283, "50", "r", 34], ["path", "M262 236H448V336H262Z", "b"]], "h": 150, "crop": [-110, 0, 716, 342]}, {"k": "own", "marks": [["t", 286, 262, "51", "k", 27], ["t", 332, 262, "52", "k", 27], ["t", 378, 262, "53", "k", 27], ["t", 424, 262, "54", "k", 27], ["t", 286, 308, "55", "k", 27], ["t", 332, 308, "56", "k", 27], ["t", 378, 308, "57", "k", 27], ["t", 424, 308, "?", "o", 20]], "h": 210, "crop": [258, 232, 194, 102]}]], ["So write the groups of 10 and how many in all.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["? groups of 10", "? in all"]}]]], "first": true, "write": [{"k": "own", "marks": [["path", "M-2 -2H242V104H-2Z", "r"]], "crop": [-6, -6, 508, 348]}, {"k": "own", "marks": [["t", -26, 51, "10", "r", 34], ["t", 520, 51, "20", "r", 34], ["t", -26, 167, "30", "r", 34], ["t", 520, 167, "40", "r", 34], ["t", -26, 283, "50", "r", 34]], "crop": [-52, 0, 600, 342]}, [{"k": "own", "marks": [["t", -52, 51, "10", "r", 34], ["t", 546, 51, "20", "r", 34], ["t", -52, 167, "30", "r", 34], ["t", 546, 167, "40", "r", 34], ["t", -52, 283, "50", "r", 34], ["path", "M262 236H448V336H262Z", "b"]], "h": 150, "crop": [-110, 0, 716, 342]}, {"k": "own", "marks": [["t", 286, 262, "51", "k", 27], ["t", 332, 262, "52", "k", 27], ["t", 378, 262, "53", "k", 27], ["t", 424, 262, "54", "k", 27], ["t", 286, 308, "55", "k", 27], ["t", 332, 308, "56", "k", 27], ["t", 378, 308, "57", "k", 27], ["t", 424, 308, "?", "o", 20]], "h": 210, "crop": [258, 232, 194, 102]}], [{"k": "own", "h": 170}, {"k": "gk", "p": [["eq", "{b:5} groups of 10", 36], ["eq", "{b:58} in all", 36]]}]]},
   "ask": "Count the stars. // [5] groups of 10. [58] in all."
+ },
+ "youdo-12": {
+  "goal": "We find: our own problem that works.",
+  "steps": [
+   "Draw 3 bags of 10.",
+   "Draw 4 dots.",
+   "Count: 10, 20, 30, 31, 32, 33, 34.",
+   "So the number is 34."
+  ],
+  "why": "3 tens and 4 ones make 34.",
+  "say": [
+   "Draw a bag for 10.",
+   "Draw dots for more.",
+   "3 groups of 10 and 4 more.",
+   "The number is 34."
+  ],
+  "answer": "3 groups of 10 and 4 more. The number is 34. Check: fewer than 10 are left. Count the groups first.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 groups of 10 and ? more. The number is ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 groups of 10 and ? more. The number is ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["3 groups of 10 and 4 more. The number is ?."]}], {"k": "own"}, [{"k": "own", "marks": [["oval", 104, 14, 112, 222, "b"], ["paint", "M130 57a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M166 57a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M130 91a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M166 91a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M130 125a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M166 125a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M130 159a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M166 159a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M130 193a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M166 193a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["oval", 226, 14, 112, 222, "b"], ["paint", "M252 57a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M288 57a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M252 91a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M288 91a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M252 125a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M288 125a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M252 159a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M288 159a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M252 193a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M288 193a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["oval", 348, 14, 112, 222, "b"], ["paint", "M374 57a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M410 57a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M374 91a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M410 91a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M374 125a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M410 125a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M374 159a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M410 159a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M374 193a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M410 193a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M488 57a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M488 101a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M488 145a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M488 189a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"]]}, {"k": "eq", "rows": ["3 groups of 10 and 4 more. The number is 34."]}]]}
  }
 }

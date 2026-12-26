@@ -321,21 +321,21 @@
   "answer": "A square is a rectangle because it has 4 right angles, so Sara is not right."
  },
  "youdo-8": {
-  "goal": "We find: my best name, with 4 equal sides and no right angles.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Clue 1: 4 equal sides. Rhombus or square.",
-   "Clue 2: no right angles. Not a square, not a rectangle.",
-   "Parallelogram fits too, but rhombus is lower in the tree.",
-   "So square no, rectangle no, parallelogram not best. Circle rhombus."
+   "Pick a shape: square.",
+   "A square has 4 right angles.",
+   "4 right angles make a rectangle.",
+   "So every square is a rectangle."
   ],
-  "why": "4 equal sides makes it a rhombus, and no right angles means it is not a square.",
+  "why": "A shape has all the properties of the shapes above it.",
   "say": [
-   "4 equal sides:",
-   "rhombus or square.",
-   "No right angles: not a square.",
-   "My best name is rhombus."
+   "Start low in the family tree.",
+   "Then go up.",
+   "Every square is a rectangle."
   ],
-  "answer": "My best name is rhombus."
+  "answer": "Every square is a rectangle · Every rhombus is a parallelogram · Every rectangle is a quadrilateral. The second shape is above the first in the family tree.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Every square is a ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Every square is a ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["Every square is a ?."]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["Every square is a rectangle.", "Every rhombus is a parallelogram.", "Every rectangle is a quadrilateral."]}]]}
  },
  "warm-3": {
   "goal": "We find: 2/5 of 30.",
@@ -465,5 +465,21 @@
   "answer": "All rhombuses have 4 equal sides.",
   "ask": "Circle the property that all rhombuses have. // {*4 equal sides|2 long sides and 2 short sides|4 right angles}",
   "pic": {"fp": "1x70cn3", "first": true, "make": [["Take 4 strips of the same length. Join the ends to make a rhombus.", {"k": "shape", "shapes": [{"p": [[2.2, 0], [4.4, 1.2], [2.2, 2.4], [0, 1.2]], "c": "b", "ticks": [1, 1, 1, 1]}]}], ["Push the corners. You can make other rhombuses. Do the strips change length?", {"k": "shape", "shapes": [{"p": [[2.2, 0], [4.4, 1.2], [2.2, 2.4], [0, 1.2]], "c": "b", "ticks": [1, 1, 1, 1]}, {"p": [[1.77, 0], [3.54, 1.77], [1.77, 3.54], [0, 1.77]], "c": "g", "ticks": [1, 1, 1, 1], "right": [0, 1, 2, 3]}]}], ["Fold a paper corner. This is a right angle. Try it in the corners of the slanted rhombus. Does it fit?", {"k": "shape", "shapes": [{"p": [[2.2, 0], [4.4, 1.2], [2.2, 2.4], [0, 1.2]], "c": "b", "ticks": [1, 1, 1, 1]}, {"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "c": "y", "right": [0], "t": "paper corner"}]}]], "see": [["Look at the rhombus. The red marks show equal sides. How many sides have the mark?", {"k": "own", "marks": [], "crop": [-10, -2, 200, 160]}], ["Trace the 4 sides. Can you find long sides and short sides?", {"k": "own", "marks": [["path", "M90 20 L160 78 L90 136 L20 78 Z", "b"]], "crop": [-10, -2, 200, 160]}], ["Look at the 4 corners. Is each corner a right angle?", {"k": "own", "marks": [["ring", 74, 8, 32, 30], ["ring", 74, 118, 32, 30], ["ring", 8, 63, 32, 30], ["ring", 140, 63, 32, 30]], "crop": [-10, -2, 200, 160]}], ["So circle the property that every rhombus has.", {"k": "own", "marks": [], "crop": [-10, -2, 200, 160]}]], "write": [{"k": "own", "marks": [], "crop": [-10, -2, 200, 160]}, {"k": "own", "marks": [["path", "M90 20 L160 78 L90 136 L20 78 Z", "b"]], "crop": [-10, -2, 200, 160]}, {"k": "own", "marks": [["ring", 74, 8, 32, 30], ["ring", 74, 118, 32, 30], ["ring", 8, 63, 32, 30], ["ring", 140, 63, 32, 30]], "crop": [-10, -2, 200, 160]}, {"k": "own", "marks": [["path", "M90 20 L160 78 L90 136 L20 78 Z", "b"]], "crop": [-10, -2, 200, 160]}]}
+ },
+ "youdo-11": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "A rectangle has 4 right angles.",
+   "A rhombus has 4 equal sides.",
+   "4 right angles and 4 equal sides make a square.",
+   "So draw 1 square and 1 longer rectangle."
+  ],
+  "why": "A square is a rectangle and a rhombus.",
+  "say": [
+   "A rhombus has 4 equal sides.",
+   "Draw 1 square and 1 longer rectangle."
+  ],
+  "answer": "Draw 1 square and 1 longer rectangle. The first one must be a square.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["fill", 47.86666666666667, 44.86666666666667, 167.46666666666667, 167.46666666666667, "y"], ["path", "M47.87 44.87h167.47v167.47h-167.47z", "r"], ["t", 131.6, 128.6, "rhombus", "k", 26], ["fill", 299.06666666666666, 44.86666666666667, 293.06666666666666, 125.6, "y"], ["path", "M299.07 44.87h293.07v125.6h-293.07z", "b"], ["t", 445.6, 107.66666666666666, "not a rhombus", "k", 26]]}]}
  }
 }

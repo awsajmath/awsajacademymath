@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Find a factor pair of 48.",
+   "ask": "Which 2 numbers multiply to 48?",
    "look_for": {
-    "right": "QR 400",
-    "mistake": "Guesses without looking at the picture."
+    "right": "1,440 ÷ 6 ÷ 8 = 30 · 1,440 ÷ 4 ÷ 12 = 30 · 1,440 ÷ 2 ÷ 24 = 30. Also 3 and 16. Turned-around pairs count.",
+    "mistake": "Breaks 48 into 40 + 8 and divides by 40, then by 8."
    }
   },
   {
@@ -195,7 +195,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How much is 1 laptop?",
    "look_for": {
-    "right": "1: 36, 12 · 2: 120, 20 · 3: 24, 4 · 4: 25 · 5: 85 · 6: 3,024 ÷ 6 ÷ 6 and 3,024 ÷ 9 ÷ 4 · 7: QR 400",
+    "right": "1: 36, 12 · 2: 120, 20 · 3: 24, 4 · 4: 25 · 5: 85 · 6: 3,024 ÷ 6 ÷ 6 and 3,024 ÷ 9 ÷ 4 · 7: 1,440 ÷ 6 ÷ 8 = 30 · 1,440 ÷ 4 ÷ 12 = 30 · 1,440 ÷ 2 ÷ 24 = 30. Also 3 and 16. Turned-around pairs count.",
     "mistake": "Divides 7,200 by 10, then by 8: splits 18 into 10 + 8."
    }
   },
@@ -219,6 +219,15 @@
   },
   {
    "n": 25,
+   "say": "5 × 3 gives the 1 step.",
+   "ask": "5 × 3 = ?",
+   "look_for": {
+    "right": "180 ÷ 5 ÷ 3 = 12 180 ÷ 15 = 12 · 450 ÷ 5 ÷ 3 = 30 450 ÷ 15 = 30. The number is a multiple of 15. 1 step: ÷ 15.",
+    "mistake": "Adds and writes ÷ 8."
+   }
+  },
+  {
+   "n": 26,
    "say": "Check if Tamim's numbers multiply to 15.",
    "ask": "Is Tamim correct?",
    "look_for": {

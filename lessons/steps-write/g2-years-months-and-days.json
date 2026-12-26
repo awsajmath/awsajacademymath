@@ -445,5 +445,39 @@
   ],
   "answer": "5 weeks > 1 month.",
   "keep": [{"k": "line", "lo": 0, "hi": 35, "step": 7, "jumps": [[0, 7, "1 week"], [7, 14, "1 week"], [14, 21, "1 week"], [21, 28, "1 week"], [28, 35, "1 week"]], "ask": [35]}, [{"k": "line", "lo": 0, "hi": 35, "step": 7, "jumps": [[0, 7, "1 week"], [7, 14, "1 week"], [14, 21, "1 week"], [21, 28, "1 week"], [28, 35, "1 week"]], "ring": [35], "h": 210}, {"k": "eq", "rows": ["5 × 7 = 35"]}], {"k": "bar", "rows": [{"lab": "5 weeks", "parts": [[35, "35 days", "b"]]}, {"lab": "1 month", "parts": [[31, "31 days at most", "o"]]}]}, [{"k": "bar", "rows": [{"lab": "5 weeks", "parts": [[35, "35 days", "b"]]}, {"lab": "1 month", "parts": [[31, "31 days at most", "o"]]}], "h": 210}, {"k": "eq", "rows": ["5 weeks [>] 1 month"]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "4 weeks is 28 days. That is not enough.",
+   "5 weeks is 28 + 7 = 35 days.",
+   "35 is more than 30 and fewer than 60.",
+   "So 5 weeks works."
+  ],
+  "why": "Each week adds 7 days.",
+  "say": [
+   "1 week is 7 days.",
+   "Count in 7s.",
+   "5 weeks = 35 days"
+  ],
+  "answer": "5 weeks = 35 days · 6 weeks = 42 days · 8 weeks = 56 days. 7 weeks = 49 days works too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? weeks = ? days"]}]], "write": [{"k": "eq", "rows": ["? weeks = ? days"]}, {"k": "eq", "rows": ["5 weeks = 35 days"]}, {"k": "eq", "rows": ["5 weeks = 35 days"]}, {"k": "eq", "rows": ["5 weeks = 35 days", "6 weeks = 42 days", "8 weeks = 56 days"]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Circle the months with 31 days.",
+   "Look for 2 that come one after the other.",
+   "July has 31 days. August is next. It has 31 days too.",
+   "So July and August work."
+  ],
+  "why": "Months can have 28, 29, 30 or 31 days.",
+  "say": [
+   "Circle all the months",
+   "with 31 days first.",
+   "July and August"
+  ],
+  "answer": "July and August · December and January. These are the only 2 ways. January comes after December.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? and ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? and ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? and ?"]}], {"k": "own"}, [{"k": "own", "marks": [["ring", 324, 86, 308, 70, "r"], ["ring", 482, 164, 150, 70, "b"], ["ring", 8, 8, 150, 70, "b"]]}, {"k": "eq", "rows": ["July and August", "December and January"]}]]}
  }
 }

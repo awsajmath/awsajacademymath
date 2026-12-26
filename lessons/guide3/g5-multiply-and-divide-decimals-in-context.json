@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "How much profit is made on each key ring?",
+   "say": "Profit is the money we get, take away the cost.",
+   "ask": "How much money do you get for 8?",
    "look_for": {
-    "right": "Cost QR 0.29",
-    "mistake": "Guesses without looking at the picture."
+    "right": "Price of 1: QR 0.90, profit on 8: QR 4.80. Any price more than QR 0.80 works.",
+    "mistake": "Forgets to subtract the cost, QR 2.40."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "Which calculation finds the cost of 1 can?",
    "look_for": {
-    "right": "1: 1.8 kg · 2: True. True. False (0.7 × 8 = 5.6). · 3: b) 19.80 ÷ 4 (= QR 4.95) · 4: Cost QR 0.29. Price QR 0.64. Profit QR 0.35.",
+    "right": "1: 1.8 kg · 2: True. True. False (0.7 × 8 = 5.6). · 3: b) 19.80 ÷ 4 (= QR 4.95) · 4: Price of 1: QR 0.90, profit on 8: QR 4.80. Any price more than QR 0.80 works.",
     "mistake": "Circles a) for 3: multiplies, but the whole is known."
    }
   },
@@ -197,6 +197,15 @@
    "look_for": {
     "right": "A: QR 4.68. B: QR 4.67. Shop B is cheaper (by 1 dirham).",
     "mistake": "Choosing Shop A because it sells more cans."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Choose how many cans. Then divide.",
+   "ask": "What is 14.40 ÷ 2?",
+   "look_for": {
+    "right": "2 × QR 7.20 = QR 14.40 · 4 × QR 3.60 = QR 14.40 · 6 × QR 2.40 = QR 14.40. Also 3 × 4.80, 5 × 2.88, 8 × 1.80 and more.",
+    "mistake": "Subtracts the number of cans from 14.40."
    }
   }
  ]

@@ -19,6 +19,8 @@
   "ddfa0fdb41": "A *pattern* has / a part that repeats. | [Star, moon, star, moon]. / This is a [star, moon] pattern.",
   "5df4b8855e": "Blue, yellow / *repeats*. | The last is blue. / [Yellow] comes next.",
   "ee73f0d4fa": "Blue, blue, yellow / *repeats*. | Next: [blue], [blue], [yellow].",
-  "de222780cf": "Find the part / that *repeats*. | Blue, yellow, blue, yellow. / Next: [blue], [yellow]."
+  "de222780cf": "Find the part / that *repeats*. | Blue, yellow, blue, yellow. / Next: [blue], [yellow].",
+  "45f484c53b": "Pick your colors. / Say them again and again. | It is a red, white [pattern].",
+  "31adfdfa23": "Look at clothes, bags, / books and the floor. | It is a blue, white [pattern]."
  }
 }

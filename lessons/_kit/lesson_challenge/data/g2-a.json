@@ -150,7 +150,7 @@
    "find": "[h for h in range(100,900,100) if 863-h<500]",
    "count": 5,
    "also": "400, 500, 600, 700 and 800.",
-   "say": "863 minus 400 is 463. That is less than 500.",
+   "say": "863 take away 400 is 463. That is less than 500.",
    "ask": "What is 863 − 300? Is it less than 500?",
    "mistake": "Writes 300, but 563 is more than 500.",
    "steps": [
@@ -196,7 +196,7 @@
    "find": "[t for t in range(10,260,10) if 257-t>210]",
    "count": 4,
    "also": "QR 10, QR 20, QR 30 and QR 40.",
-   "say": "257 minus 4 tens is 217.",
+   "say": "257 take away 4 tens is 217.",
    "ask": "What is left if Mona spends QR 50?",
    "mistake": "Writes 50, but QR 207 is less than QR 210.",
    "steps": [

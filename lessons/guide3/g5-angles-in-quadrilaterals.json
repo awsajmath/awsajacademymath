@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Pick 1 angle. Use it 3 times.",
+   "ask": "If 3 angles are 80°, how much is left?",
    "look_for": {
-    "right": "104 + 68 = 172",
-    "mistake": "Guesses without looking at the picture."
+    "right": "80°, 80°, 80°, 120° · 100°, 100°, 100°, 60°. Check: 3 are equal, and all 4 add to 360°.",
+    "mistake": "Makes the 4 angles add to 180°."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How do you find x in the kite?",
    "look_for": {
-    "right": "1: 117 · 2: 100 · 3: 57 · 4: 45 · 5: 104 + 68 = 172",
+    "right": "1: 117 · 2: 100 · 3: 57 · 4: 45 · 5: 80°, 80°, 80°, 120° · 100°, 100°, 100°, 60°. Check: 3 are equal, and all 4 add to 360°.",
     "mistake": "Forgetting to halve 188."
    }
   },
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "False; rhombus",
     "mistake": "Agreeing because a square has 4 equal sides."
+   }
+  },
+  {
+   "n": 25,
+   "say": "The 4 angles are a, b, a and b.",
+   "ask": "What do 1 angle a and 1 angle b add to?",
+   "look_for": {
+    "right": "A = 20°, b = 160° a = 40°, b = 140° · a = 60°, b = 120° a = 80°, b = 100°. Check: a + a + b + b = 360°.",
+    "mistake": "Makes a + b = 360°, but there are 2 of each."
    }
   }
  ]

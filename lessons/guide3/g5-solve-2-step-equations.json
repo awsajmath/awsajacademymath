@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Choose x first. Then find the missing number.",
+   "ask": "If x is 6, what is 3x?",
    "look_for": {
-    "right": "x = 7",
-    "mistake": "Guesses without looking at the picture."
+    "right": "3x + 2 = 20, so x = 6 · 3x + 5 = 20, so x = 5 · 3x + 8 = 20, so x = 4. Also 11 and x = 3, 14 and 2, 17 and 1.",
+    "mistake": "Chooses 3, but 17 ÷ 3 is not a whole number."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is 10g if 10g − 2 = 46?",
    "look_for": {
-    "right": "1: 12 · 2: 12 · 3: 15 · 4: 48 · 5: x = 7",
+    "right": "1: 12 · 2: 12 · 3: 15 · 4: 48 · 5: 3x + 2 = 20, so x = 6 · 3x + 5 = 20, so x = 5 · 3x + 8 = 20, so x = 4. Also 11 and x = 3, 14 and 2, 17 and 1.",
     "mistake": "Missing 4x − 6 = 10 for 5: does not check each equation."
    }
   },
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Badr is y + 3.",
-   "ask": "What is y + y + 3?",
+   "say": "Do the × first. Then add or subtract to get 17.",
+   "ask": "What is 3 × 5?",
    "look_for": {
-    "right": "y + y + 3 = 25, so 2y = 22: Ahmed 11, Badr 14",
-    "mistake": "Writing 11 and 11: forgets Badr is 3 older."
+    "right": "3n + 2 = 17 · 2n + 7 = 17 · 4n − 3 = 17. Check: put 5 in place of n. You must get 17.",
+    "mistake": "Forgets that 3n means 3 × 5."
    }
   },
   {

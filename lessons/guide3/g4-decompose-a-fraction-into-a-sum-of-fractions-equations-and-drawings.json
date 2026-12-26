@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Each whole bar is 5/5, so 2 wholes are 5/5 + 5/5.",
-   "ask": "How can you write 2 3/5 as a sum of fifths?",
+   "say": "1 whole is 8 eighths.",
+   "ask": "How many eighths are in 1 and 3 eighths?",
    "look_for": {
-    "right": "2 3/5 = 5/5 + 5/5 + 3/5",
-    "mistake": "Writes 2 3/5 = 2/5 + 3/5: treats each whole as 1/5."
+    "right": "1 3/8 = 8/8 + 1/8 + 2/8 · 1 3/8 = 4/8 + 4/8 + 3/8. Check: the 3 numerators add to 11.",
+    "mistake": "Makes the numerators add to 3."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 5/8 = 2/8 + 3/8 · 2: 6/7 = 1/7 + 2/7 + 3/7 · 3: 4/5 = 1/5 + 1/5 + 1/5 + 1/5 · 4: 2 3/5 = 5/5 + 5/5 + 3/5",
+    "right": "1: 5/8 = 2/8 + 3/8 · 2: 6/7 = 1/7 + 2/7 + 3/7 · 3: 4/5 = 1/5 + 1/5 + 1/5 + 1/5 · 4: 1 3/8 = 8/8 + 1/8 + 2/8 · 1 3/8 = 4/8 + 4/8 + 3/8. Check: the 3 numerators add to 11.",
     "mistake": "Writes 4/5 = 2/5 + 2/5 for problem 3: uses parts that are not unit fractions."
    }
   },
@@ -219,6 +219,15 @@
   },
   {
    "n": 25,
+   "say": "The numerators add to 9.",
+   "ask": "If one numerator is 1, what do the others make?",
+   "look_for": {
+    "right": "9/10 = 1/10 + 2/10 + 6/10 · 9/10 = 1/10 + 3/10 + 5/10 · 9/10 = 2/10 + 3/10 + 4/10. These are the only 3 ways. Order does not matter.",
+    "mistake": "Uses the same numerator two times."
+   }
+  },
+  {
+   "n": 26,
    "say": "Count the parts in the whole bar first.",
    "ask": "What is 1 2/5 as a sum?",
    "look_for": {

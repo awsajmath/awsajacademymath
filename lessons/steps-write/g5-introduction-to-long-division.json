@@ -166,37 +166,21 @@
   "fill": ["4"]
  },
  "youdo-12": {
-  "goal": "We find: how many people go on each trip.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "39 hundreds hold two 17s: 2 hundreds. 39 − 34 = 5 left.",
-   "Bring down the 7: 57 tens. 3 × 17 = 51. 57 − 51 = 6 left.",
-   "Bring down the 8: 68 ones. 4 × 17 = 68. 0 left.",
-   "So 3,978 ÷ 17 = 234. 234 people go on each trip."
+   "12 × 30 = 360. What is left ends in 8.",
+   "12 × 4 = 48 and 12 × 9 = 108 end in 8.",
+   "360 + 48 = 408. 360 + 108 = 468.",
+   "So the digit is 0 or 6."
   ],
-  "why": "Share the hundreds, then the tens, then the ones. What is left goes to the next place.",
+  "why": "Every multiple of 12 divides by 12 with nothing left.",
   "say": [
-   "2 hundreds, 3 tens, 4 ones.",
-   "I bring down each digit.",
-   "234 people on each trip."
+   "With no remainder,",
+   "the number is a multiple of 12.",
+   "408 ÷ 12 = 34"
   ],
-  "answer": "234 people go on each trip.",
-  "pic": {
-   "fp": "tm4zun",
-   "make": [
-    ["Show 3,978 people with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 9, "T": 7, "O": 8}]}],
-    ["200 people on each of 17 trips is 3,400. Take 3,400 away.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 9, "T": 7, "O": 8}], "gone": {"Th": 3, "H": 4}}],
-    ["578 is left. 30 more people on each trip is 510. Take 510 away.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 5, "T": 7, "O": 8}], "gone": {"H": 5, "T": 1}}],
-    ["68 people are left. Share them by the 17 trips. How many more on each trip?", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 6, "O": 8}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 3,978 people and 17 trips.", {"k": "story", "nums": ["3,978 people", "17 trips"], "q": "How many people go on each trip?"}],
-    ["Draw a bar for all the people. 17 equal trips make 3,978.", {"k": "bar", "rows": [{"top": "3,978", "parts": [[3978, "17 × ?", "w"]]}]}],
-    ["17 × 200 = 3,400. Cut off 3,400. 578 is left.", {"k": "bar", "rows": [{"top": "3,978", "parts": [[3400, "17 × 200 = 3,400", "o"], [578, "578", "w"]]}]}],
-    ["Zoom in on 578. 17 × 30 = 510. 68 is left.", {"k": "bar", "rows": [{"top": "3,978", "parts": [[3400, "17 × 200", "o"], [578, "578", "w"]]}, {"parts": [[510, "17 × 30 = 510", "g"], [68, "68", "w"]]}], "fit": 1}],
-    ["So find how many 17s make 68. Add the 3 parts. Write the people on each trip.", {"k": "bar", "rows": [{"top": "3,978", "parts": [[3400, "17 × 200", "o"], [578, "578", "w"]]}, {"parts": [[510, "17 × 30", "g"], [68, "17 × ?", "p"]]}], "fit": 1}]
-   ]
-  },
-  "fill": ["4"]
+  "answer": "408 ÷ 12 = 34 · 468 ÷ 12 = 39. Only 408 and 468 work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4?8 ÷ 12 = ?"]}]], "write": [{"k": "eq", "rows": ["4?8 ÷ 12 = ?"]}, {"k": "eq", "rows": ["4?8 ÷ 12 = ?"]}, {"k": "eq", "rows": ["4?8 ÷ 12 = ?"]}, {"k": "eq", "rows": ["408 ÷ 12 = 34", "468 ÷ 12 = 39"]}]}
  },
  "youdo-4": {
   "goal": "We decide: is 832 ÷ 16 = 52?",
@@ -264,38 +248,20 @@
   "mid": {"3": ["2"]}
  },
  "youdo-6": {
-  "goal": "We find: how many flags Amir can make.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Stars: 589 ÷ 19 = 31. Enough for 31 flags.",
-   "Hearts: 899 ÷ 31. 20 × 31 = 620 and 899 − 620 = 279.",
-   "279 = 9 × 31. The hearts make 20 + 9 flags.",
-   "A flag needs both. The hearts run out first.",
-   "So Amir can make 29 flags."
+   "Try 24. Multiples: 24, 48, 72.",
+   "72 tens ÷ 24 = 3 tens.",
+   "0 ones ÷ 24 = 0 ones.",
+   "So 720 ÷ 24 = 30."
   ],
-  "why": "Each flag needs stars and hearts. The part that runs out first decides.",
+  "why": "24 × 30 = 720 checks the division.",
   "say": [
-   "The stars make 31 flags.",
-   "The hearts run out first.",
-   "Amir can make 29 flags."
+   "Write the multiples of your number first.",
+   "720 ÷ 24 = 30"
   ],
-  "answer": "Amir can make 29 flags.",
-  "pic": {
-   "fp": "ztenb8",
-   "make": [
-    ["Make 1 flag. Put down 19 stars and 31 hearts.", [{"k": "arr", "r": 1, "c": 19, "top": "19 stars", "c1": "o"}, {"k": "arr", "r": 1, "c": 31, "top": "31 hearts"}]],
-    ["Make 589 stars. 30 flags use 570 stars. Take them away. 19 stars are left: 1 more flag.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 8, "O": 9}], "gone": {"H": 5, "T": 7}}],
-    ["Make 899 hearts. 20 flags use 620 hearts. Take them away. 279 hearts are left.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 8, "T": 9, "O": 9}], "gone": {"H": 6, "T": 2}}],
-    ["1 flag uses 31 hearts. Can the 279 hearts make 10 more flags?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 7, "O": 9}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 19 stars, 31 hearts, 589 stars and 899 hearts.", {"k": "story", "nums": ["19 stars", "31 hearts", "589 stars", "899 hearts"], "q": "How many flags can Amir make?"}],
-    ["Stars: 30 flags use 570 stars. 1 more flag uses 19. The stars make 31 flags.", {"k": "bar", "rows": [{"lab": "stars", "top": "589", "parts": [[570, "30 flags: 570", "o"], [19, "", "g"]]}]}],
-    ["Hearts: 20 flags use 620 hearts. 279 hearts are left.", {"k": "bar", "rows": [{"lab": "hearts", "top": "899", "parts": [[620, "20 flags: 620", "o"], [279, "279", "w"]]}]}],
-    ["31 flags need 961 hearts. Amir has 899. Which runs out first?", {"k": "bar", "rows": [{"lab": "need", "parts": [[961, "31 flags: 961 hearts", "w"]]}, {"lab": "has", "parts": [[899, "899 hearts", "o"]]}]}],
-    ["So find how many 31s make 279. Add them to 20. Write the number of flags.", {"k": "bar", "rows": [{"lab": "hearts", "top": "899", "parts": [[620, "20 flags: 620", "o"], [279, "? flags", "g"]]}]}]
-   ]
-  },
-  "fill": ["9"]
+  "answer": "720 ÷ 24 = 30 · 720 ÷ 12 = 60 · 720 ÷ 15 = 48. Also 16, 18, 20, 30, 36 and 40.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["720 ÷ 24 = ?"]}]], "write": [{"k": "eq", "rows": ["720 ÷ 24 = ?"]}, {"k": "eq", "rows": ["720 ÷ 24 = ?"]}, {"k": "eq", "rows": ["720 ÷ 24 = ?"]}, {"k": "eq", "rows": ["720 ÷ 24 = 30", "720 ÷ 12 = 60", "720 ÷ 15 = 48"]}]}
  },
  "youdo-7": {
   "goal": "We find: the missing number.",

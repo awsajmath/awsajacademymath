@@ -27,6 +27,8 @@
   "7707da36ef": "A *leap year* has / 1 extra day. | 28 + 1 = [29]. / I circle [b].",
   "ced55994a1": "1 week is *7 days*. / I change weeks to days. | 4 × 7 = [28]. / January has [31] days. / [31] is more than [28].",
   "d04891de38": "A *leap year* has / 1 extra day. | 365 + 1 = [366]. / It is [true].",
-  "e096e1fd11": "1 week is / *7 days*. | 7, 14, [21]. / 3 × 7 = [21]. / 3 weeks is [21] days."
+  "e096e1fd11": "1 week is / *7 days*. | 7, 14, [21]. / 3 × 7 = [21]. / 3 weeks is [21] days.",
+  "157ff8ffee": "1 week is 7 days. / Count in 7s. | [5] weeks = [35] days",
+  "277bca6b63": "Circle all the *months* / with 31 days first. | [July] and [August]"
  }
 }

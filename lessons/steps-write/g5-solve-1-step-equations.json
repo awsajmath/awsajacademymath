@@ -382,44 +382,38 @@
   "makePics": [-1, {"k": "gk", "p": [["grp", 6, 7, {"k": "ring", "lab": "n"}]]}, {"k": "gk", "p": [["grp", 6, 7, {"k": "ring", "lab": ["?", "", "", "", "", ""]}]]}]
  },
  "youdo-7": {
-  "goal": "We find: the equation for 3 bags and 12 kg, then b.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Read the story two times.",
-   "Circle 3 and 12.",
-   "b is the mass of 1 bag in kg.",
-   "The inverse of × 3 is ÷ 3: share 12 into 3 equal groups, 1 for each bag.",
-   "b is 1 group: work out 12 ÷ 3.",
-   "So the equation is 3b = 12, and b = 4."
+   "Put 6 in place of x.",
+   "Choose + 5: 6 + 5 = 11.",
+   "Choose − 2: 6 − 2 = 4. Choose 3 ×: 3 × 6 = 18.",
+   "So x + 5 = 11, x − 2 = 4 and 3x = 18."
   ],
-  "why": "Sharing into equal groups undoes multiplying.",
+  "why": "x = 6 makes both sides equal.",
   "say": [
-   "Share into equal groups.",
-   "1 group is the unknown.",
-   "b = 4."
+   "Start with 6.",
+   "Do the same operation.",
+   "x + 5 = 11"
   ],
-  "answer": "3b = 12, b = 4 kg.",
-  "keep": [{"k": "story", "nums": ["3 bags", "12 kg"], "q": "How many kg is 1 bag?"}, 1, 2, 4, 6, [{"k": "bar", "rows": [{"parts": [[12, "12", "g"]]}, {"parts": [[4, "4", "y"], [4, "4", "y"], [4, "4", "y"]]}]}, {"k": "eq", "rows": ["3b = 12", "b = 4"], "size": 32}]],
-  "seePics": [-1, {"k": "story", "nums": ["3 bags", "12 kg"], "q": "How many kg is 1 bag?"}, -1, -1, -1, {"k": "bar", "rows": [{"parts": [[12, "12", "g"]]}, {"parts": [[4, "b", "w"], [4, "b", "w"], [4, "b", "w"]]}]}, [{"k": "bar", "rows": [{"parts": [[12, "12", "g"]]}, {"parts": [[4, "?", "y"], [4, "b", "w"], [4, "b", "w"]]}]}, {"k": "eq", "rows": ["b = 12 ÷ 3"]}], [{"k": "bar", "rows": [{"parts": [[12, "12", "g"]]}, {"parts": [[4, "?", "y"], [4, "b", "w"], [4, "b", "w"]]}]}, {"k": "eq", "rows": ["? × b = 12", "b = ?"], "size": 32}]]
+  "answer": "X + 5 = 11 · x − 2 = 4 · 3x = 18. Check: put 6 in place of x.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["x + ? = ?"]}]], "write": [{"k": "eq", "rows": ["x + ? = ?"]}, {"k": "eq", "rows": ["x + 5 = 11"]}, {"k": "eq", "rows": ["x + 5 = 11"]}, {"k": "eq", "rows": ["x + 5 = 11", "x − 2 = 4", "3x = 18"]}]}
  },
  "youdo-12": {
-  "goal": "We find: the equation for the dates, then d.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Read the story two times.",
-   "Circle 9 and 23.",
-   "d is the dates Noor had at the start.",
-   "The inverse of − 9 is + 9: put the 9 dates back.",
-   "Work out 23 + 9.",
-   "So the equation is d − 9 = 23, and d = 32."
+   "x can be 6, 7, 8 or 9.",
+   "4x means 4 × x.",
+   "4 × 6 = 24, 4 × 7 = 28, 4 × 8 = 32, 4 × 9 = 36.",
+   "So the numbers are 24, 28, 32 and 36."
   ],
-  "why": "Adding back undoes taking away.",
+  "why": "Each x gives a different number in the box.",
   "say": [
-   "Put back what was taken away.",
-   "Add it to what is left.",
-   "d = 32."
+   "4x means 4 × x.",
+   "The numbers are 24,",
+   "28, 32 and 36."
   ],
-  "answer": "d − 9 = 23, d = 32.",
-  "keep": [{"k": "story", "nums": ["9 eaten", "23 left"], "q": "How many dates were there at the start?"}, 1, 2, 4, 5, [{"k": "bar", "rows": [{"parts": [[32, "32", "b"]]}, {"parts": [[23, "23", "g"], [9, "9", "y"]]}]}, {"k": "eq", "rows": ["d − 9 = 23", "d = 32"], "size": 32}]],
-  "seePics": [-1, {"k": "story", "nums": ["9 eaten", "23 left"], "q": "How many dates were there at the start?"}, {"k": "bar", "rows": [{"parts": [[32, "d: dates at the start", "", "d"]]}]}, {"k": "bar", "rows": [{"parts": [[32, "d", "", "d"]]}, {"parts": [[23, "23", "g"], [9, "9", "", "x"]]}]}, {"k": "bar", "rows": [{"parts": [[32, "d", "", "d"]]}, {"parts": [[23, "23", "g"], [9, "+ 9", "y"]]}]}, [{"k": "bar", "rows": [{"parts": [[32, "d", "", "d"]]}, {"parts": [[23, "23", "g"], [9, "+ 9", "y"]]}]}, {"k": "eq", "rows": ["d = 23 + 9"]}], [{"k": "bar", "rows": [{"parts": [[32, "d", "", "d"]]}, {"parts": [[23, "23", "g"], [9, "9", "y"]]}]}, {"k": "eq", "rows": ["d − 9 = 23", "d = ?"], "size": 32}]]
+  "answer": "24, 28, 32 and 36. x is 6, 7, 8, 9.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4x = ?"]}]], "write": [{"k": "eq", "rows": ["4x = ?"]}, {"k": "eq", "rows": ["4x = ?"]}, {"k": "eq", "rows": ["4x = ?"]}, {"k": "eq", "rows": ["4x = ?"]}]}
  },
  "pre-0": {
   "goal": "We find: what undoes × 3.",

@@ -26,6 +26,8 @@
   "89b337bb02": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "44d0916bb3": "Give the first step: 85 + 95 = 180 is written. Student adds 120, then subtracts from 360.",
   "6d67f827a9": "Choice of 2: show a square and a rhombus. Ask, which one has all 90° angles?",
-  "e821fa5c01": "Give the first step: 87 + 113 = 200 is written. Student adds 91, then subtracts from 360."
+  "e821fa5c01": "Give the first step: 87 + 113 = 200 is written. Student adds 91, then subtracts from 360.",
+  "e33067ba35": "Give the first number. The student finds the rest, then tries a different first number.",
+  "50c3bc3e90": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

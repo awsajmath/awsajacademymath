@@ -282,26 +282,21 @@
   "seePics": [{"k": "own", "h": 290, "marks": [["path", "M116.0 166.0L220.0 166.0L220.0 402.0L116.0 402.0z", "o"], ["path", "M236.0 14.0L340.0 14.0L340.0 402.0L236.0 402.0z", "o"], ["path", "M356.0 280.0L460.0 280.0L460.0 402.0L356.0 402.0z", "o"], ["path", "M476.0 242.0L580.0 242.0L580.0 402.0L476.0 402.0z", "o"]]}, {"k": "own", "h": 290, "marks": [["path", "M116.0 166.0L220.0 166.0L220.0 402.0L116.0 402.0z", "o"], ["path", "M236.0 14.0L340.0 14.0L340.0 402.0L236.0 402.0z", "o"], ["path", "M356.0 280.0L460.0 280.0L460.0 402.0L356.0 402.0z", "o"], ["path", "M476.0 242.0L580.0 242.0L580.0 402.0L476.0 402.0z", "o"], ["arrow", 118.0, 170.0, 99.4, 170.0], ["arrow", 238.0, 18.0, 99.4, 18.0], ["arrow", 358.0, 284.0, 99.4, 284.0], ["arrow", 478.0, 246.0, 99.4, 246.0], ["t", 168.0, 196.5, "12", "k", 25], ["t", 288.0, 44.5, "20", "k", 25], ["t", 408.0, 310.5, "6", "k", 25], ["t", 528.0, 272.5, "8", "k", 25]]}, [{"k": "own", "h": 200, "marks": [["t", 168.0, 208.4, "12", "k", 25], ["t", 288.0, 56.4, "20", "k", 25], ["t", 408.0, 322.4, "6", "k", 25], ["t", 528.0, 284.4, "8", "k", 25]]}, {"k": "bar", "rows": [{"parts": [[12, "12", "b"], [20, "20", "o"], [6, "6", "g"], [8, "8", "y"]], "top": "?"}]}], [{"k": "own", "h": 200, "marks": [["t", 168.0, 208.4, "12", "k", 25], ["t", 288.0, 56.4, "20", "k", 25], ["t", 408.0, 322.4, "6", "k", 25], ["t", 528.0, 284.4, "8", "k", 25]]}, {"k": "bar", "rows": [{"parts": [[12, "12", "b"], [20, "20", "o"], [6, "6", "g"], [8, "8", "y"]], "top": "?"}]}]]
  },
  "youdo-7": {
-  "goal": "We find: how many more children chose apple and grape than orange.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Find the Apple, Grape and Orange bars. The scale goes up in 4s.",
-   "Apple is 12, Grape is 6 and Orange is 8.",
-   "Put Apple and Grape together: 12 + 6 = 18.",
-   "Line up 18 with Orange, 8. Find the extra part.",
-   "Subtract: 18 − 8.",
-   "So 18 − 8 = 10. 10 more children chose apple and grape than orange."
+   "Read the bars: apple 12, banana 20, grape 6, orange 8.",
+   "20 + 6 = 26. That is banana and grape.",
+   "Try with no banana: 12 + 6 + 8 = 26.",
+   "So banana and grape make 26. The other 3 fruits do too."
   ],
-  "why": "We put apple and grape together first. Then we find the extra part next to orange.",
+  "why": "Different numbers can make the same total.",
   "say": [
-   "First add, then subtract.",
-   "12 + 6 = 18.",
-   "18 − 8 = 10.",
-   "10 more children."
+   "Read each bar.",
+   "Then add.",
+   "banana and grape = 26 children"
   ],
-  "answer": "12 + 6 = 18. 18 − 8 = 10 more children.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
-  "keep": [{"k": "own", "h": 290, "marks": [["path", "M116.0 166.0L220.0 166.0L220.0 402.0L116.0 402.0z", "o"], ["path", "M356.0 280.0L460.0 280.0L460.0 402.0L356.0 402.0z", "o"], ["path", "M476.0 242.0L580.0 242.0L580.0 402.0L476.0 402.0z", "o"]]}, {"k": "own", "h": 290, "marks": [["path", "M116.0 166.0L220.0 166.0L220.0 402.0L116.0 402.0z", "o"], ["path", "M356.0 280.0L460.0 280.0L460.0 402.0L356.0 402.0z", "o"], ["path", "M476.0 242.0L580.0 242.0L580.0 402.0L476.0 402.0z", "o"], ["arrow", 118.0, 170.0, 99.4, 170.0], ["arrow", 358.0, 284.0, 99.4, 284.0], ["arrow", 478.0, 246.0, 99.4, 246.0], ["t", 168.0, 196.5, "12", "k", 25], ["t", 408.0, 310.5, "6", "k", 25], ["t", 528.0, 272.5, "8", "k", 25]]}, {"k": "bar", "rows": [{"top": "18", "parts": [[12, "12", "b"], [6, "6", "g"]], "lab": "Apple, Grape"}]}, {"k": "bar", "rows": [{"top": "18", "parts": [[12, "12", "b"], [6, "6", "g"]], "lab": "Apple, Grape"}, {"lab": "Orange", "parts": [[8, "8", "y"], [10, "?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"top": "18", "parts": [[12, "12", "b"], [6, "6", "g"]], "lab": "Apple, Grape"}, {"lab": "Orange", "parts": [[8, "8", "y"], [10, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["18 − 8 = ?"]}], [{"k": "bar", "rows": [{"top": "18", "parts": [[12, "12", "b"], [6, "6", "g"]], "lab": "Apple, Grape"}, {"lab": "Orange", "parts": [[8, "8", "y"], [10, "10", "w", "d"]]}]}, {"k": "eq", "rows": ["18 − 8 = 10"]}]],
-  "seePics": [{"k": "own", "h": 290, "marks": [["path", "M116.0 166.0L220.0 166.0L220.0 402.0L116.0 402.0z", "o"], ["path", "M356.0 280.0L460.0 280.0L460.0 402.0L356.0 402.0z", "o"], ["path", "M476.0 242.0L580.0 242.0L580.0 402.0L476.0 402.0z", "o"]]}, {"k": "own", "h": 290, "marks": [["path", "M116.0 166.0L220.0 166.0L220.0 402.0L116.0 402.0z", "o"], ["path", "M356.0 280.0L460.0 280.0L460.0 402.0L356.0 402.0z", "o"], ["path", "M476.0 242.0L580.0 242.0L580.0 402.0L476.0 402.0z", "o"], ["arrow", 118.0, 170.0, 99.4, 170.0], ["arrow", 358.0, 284.0, 99.4, 284.0], ["arrow", 478.0, 246.0, 99.4, 246.0], ["t", 168.0, 196.5, "12", "k", 25], ["t", 408.0, 310.5, "6", "k", 25], ["t", 528.0, 272.5, "8", "k", 25]]}, {"k": "bar", "rows": [{"top": "?", "parts": [[12, "12", "b"], [6, "6", "g"]], "lab": "Apple, Grape"}, {"lab": "Orange", "parts": [[8, "8", "y"]]}]}, [{"k": "bar", "rows": [{"top": "18", "parts": [[12, "12", "b"], [6, "6", "g"]], "lab": "Apple, Grape"}, {"lab": "Orange", "parts": [[8, "8", "y"], [10, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["18 − 8 = ?"]}], [{"k": "bar", "rows": [{"top": "18", "parts": [[12, "12", "b"], [6, "6", "g"]], "lab": "Apple, Grape"}, {"lab": "Orange", "parts": [[8, "8", "y"], [10, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["18 − 8 = ?"]}]]
+  "answer": "Banana and grape = 26 children · apple, grape and orange = 26 children. 20 + 6 = 26 and 12 + 6 + 8 = 26. Only 2 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? = 26 children"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? = 26 children"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["banana and grape = 26 children", "apple, grape and orange = 26 children"]}]]}
  },
  "wedo-3": {
   "goal": "We find: how many more votes for Green than for Blue.",
@@ -480,5 +475,22 @@
     ["So circle the choice with a total of 20.", [{"k": "own", "marks": [["t", 168, 284, "12", "n", 30], ["t", 288, 206, "20", "n", 30], ["t", 408, 342, "6", "n", 30], ["t", 528, 322, "8", "n", 30]], "crop": [-4, -6, 616, 462], "h": 200}, {"k": "cards", "items": ["a) apple and orange", "b) grape and orange", "c) apple and grape"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Read the bars: Monday 7, Tuesday 4, Wednesday 5, Thursday 0, Friday 3.",
+   "Look for 2 numbers with a difference of 1.",
+   "5 − 4 = 1. That is Wednesday and Tuesday.",
+   "So Wednesday has 1 more hour than Tuesday."
+  ],
+  "why": "The difference is how many more.",
+  "say": [
+   "Read each bar.",
+   "Then subtract.",
+   "Wednesday has 1 more hour than Tuesday."
+  ],
+  "answer": "Wednesday has 1 more hour than Tuesday · Tuesday has 1 more hour than Friday. 5 − 4 = 1 and 4 − 3 = 1. These are the only 2.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["Wednesday has 1 more hour than Tuesday.", "Tuesday has 1 more hour than Friday."]}]]}
  }
 }

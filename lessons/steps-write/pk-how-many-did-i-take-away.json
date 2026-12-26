@@ -357,30 +357,22 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: how many fish were taken away.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "First there were 10 fish. Count them.",
-   "Now 4 are left. Find the 4.",
-   "Count the other fish. How many?",
-   "So 6 were taken away. Circle 6."
+   "Try First 5.",
+   "Take away 3: 2 are left.",
+   "There is a card 2.",
+   "So First 5, Now 2 works."
   ],
-  "why": "The fish that are gone were taken away.",
+  "why": "Taking away 3 leaves 3 fewer.",
   "say": [
-   "First 10. Now 4.",
-   "6 were taken away."
+   "First is more.",
+   "Now is 3 less.",
+   "First 5.",
+   "Now 2."
   ],
-  "answer": "6 fish were taken away.",
-  "pic": {
-   "fp": "bktldc",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-34, -6, 442, 514], "marks": [["t", 62, 45, "1", "k", 20], ["t", 124, 45, "2", "k", 20], ["t", 186, 45, "3", "k", 20], ["t", 248, 45, "4", "k", 20], ["t", 310, 45, "5", "k", 20], ["t", 62, 107, "6", "k", 20], ["t", 124, 107, "7", "k", 20], ["t", 186, 107, "8", "k", 20], ["t", 248, 107, "9", "k", 20], ["t", 310, 107, "10", "k", 20]]},
-    {"k": "own", "crop": [-34, -6, 442, 514], "marks": [["path", "M48 22h216a12 12 0 0 1 12 12v21a12 12 0 0 1 -12 12h-216a12 12 0 0 1 -12 -12v-21a12 12 0 0 1 12 -12Z", "y"], ["t", 93, 270, "1", "k", 20], ["t", 155, 270, "2", "k", 20], ["t", 217, 270, "3", "k", 20], ["t", 279, 270, "4", "k", 20]]},
-    {"k": "own", "crop": [-34, -6, 442, 514], "marks": [["path", "M48 22h216a12 12 0 0 1 12 12v21a12 12 0 0 1 -12 12h-216a12 12 0 0 1 -12 -12v-21a12 12 0 0 1 12 -12Z", "y"], ["t", 312, 73, "1", "k", 20], ["t", 64, 135, "2", "k", 20], ["t", 126, 135, "3", "k", 20], ["t", 188, 135, "4", "k", 20], ["t", 250, 135, "5", "k", 20], ["fill", 301.0, 124.0, 22, 22, "w"], ["t", 312, 135, "? ", "o", 22]]},
-    {"k": "own", "crop": [-34, -6, 442, 514], "marks": [["x", 289, 31, 42, 26], ["x", 41, 93, 42, 26], ["x", 103, 93, 42, 26], ["x", 165, 93, 42, 26], ["x", 227, 93, 42, 26], ["x", 289, 93, 42, 26], ["t", 312, 73, "1", "k", 20], ["t", 64, 135, "2", "k", 20], ["t", 126, 135, "3", "k", 20], ["t", 188, 135, "4", "k", 20], ["t", 250, 135, "5", "k", 20], ["t", 312, 135, "6", "b", 24], ["path", "M150 386h74a14 14 0 0 1 14 14v88a14 14 0 0 1 -14 14h-74a14 14 0 0 1 -14 -14v-88a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "First 5. Now 2 · First 10. Now 7. There are 2 ways: 5 and 2, 10 and 7.",
+  "pic": {"first": true, "see": [], "write": [[{"k": "own"}, {"k": "eq", "rows": ["First 5. Now ?."]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["First 5. Now 2.", "First 10. Now 7."]}]]}
  },
  "youdo-0": {
   "goal": "We find: how many counters were taken away.",
@@ -432,5 +424,23 @@
    ]
   },
   "note": "The student may cross out any 2 counters."
+ },
+ "youdo-4": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "There are 8 counters first.",
+   "Draw an X on 3 counters.",
+   "Count the X marks: 3. Count the rest: 5.",
+   "So 3 were taken away. Now there are 5."
+  ],
+  "why": "Each X is 1 taken away.",
+  "say": [
+   "Draw an X",
+   "on the ones that go.",
+   "3 taken away.",
+   "Now 5."
+  ],
+  "answer": "3 taken away. Now 5. Any number from 1 to 8 works.",
+  "pic": {"first": true, "see": [], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? taken away. Now ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["3 taken away. Now ?."]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M407 12l66 66m0 -66l-66 66", "k"], ["path", "M487 12l66 66m0 -66l-66 66", "k"], ["path", "M567 12l66 66m0 -66l-66 66", "k"]]}, {"k": "eq", "rows": ["3 taken away. Now 5."]}]]}
  }
 }

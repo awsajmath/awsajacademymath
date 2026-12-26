@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "First change 40 km to miles: about 25 miles.",
+   "ask": "How many miles are about 40 km?",
    "look_for": {
-    "right": "56 km",
-    "mistake": "Guesses without looking at the picture."
+    "right": "10 miles + 15 miles ≈ 40 km · 5 miles + 20 miles ≈ 40 km. The 2 numbers add to 25 miles.",
+    "mistake": "Makes the miles add to 40."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How far does Ali cycle in all?",
    "look_for": {
-    "right": "1: 8 · 2: 400 · 3: 56 km (15 miles ≈ 24 km; 24 + 32 = 56)",
+    "right": "1: 8 · 2: 400 · 3: 10 miles + 15 miles ≈ 40 km · 5 miles + 20 miles ≈ 40 km. The 2 numbers add to 25 miles.",
     "mistake": "Adding 15 + 32 = 47."
    }
   },
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "50 miles (≈ 80 km, more than 75 km)",
     "mistake": "Choosing 75 km because 75 > 50."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Multiply 5 miles and 8 km by the same number.",
+   "ask": "What is 8 × 7?",
+   "look_for": {
+    "right": "35 miles ≈ 56 km · 50 miles ≈ 80 km. The km can be 56, 64, 72, 80, 88 or 96.",
+    "mistake": "Adds the same number to 5 and 8."
    }
   }
  ]

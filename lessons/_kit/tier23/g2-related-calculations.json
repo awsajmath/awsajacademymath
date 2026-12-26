@@ -26,6 +26,8 @@
   "ecd63fe41e": "Fewer: do 3 × ? = 210 only. Give the fact: 3 × 7 = 21.",
   "68ede9983c": "Fewer: do step 1 only, 4 × 30 = 120. Then give 120 for 200 − 120.",
   "94db7026a0": "Fewer: do step 1 only, 4 × 30 = 120. Then give 120 for 200 − 120.",
-  "11027208c2": "Give the fact: 4 × 3 = 12 is written. Student says 12 tens, then 120."
+  "11027208c2": "Give the fact: 4 × 3 = 12 is written. Student says 12 tens, then 120.",
+  "36bfbed388": "Give the first number. The student finds the rest, then tries a different first number.",
+  "e44f596916": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

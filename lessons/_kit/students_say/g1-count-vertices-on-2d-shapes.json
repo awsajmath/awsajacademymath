@@ -27,6 +27,7 @@
   "bbd5a3a4ec": "A *vertex* is / where 2 sides meet. | The arrow has [7] vertices.",
   "925f08a15b": "A star has *inside* / and outside vertices. | 6 outside and 6 inside / is [12]. / Sara is [not right].",
   "5ab5c344d0": "*5 vertices* / can look different. | [B], [D] and [F] / have 5 vertices.",
-  "fadedeed47": "A *dent* is a vertex too. / 2 sides meet there. | It has [6] vertices."
+  "fadedeed47": "A *dent* is a vertex too. / 2 sides meet there. | It has [6] vertices.",
+  "47e4c8b3fd": "Draw 1 shape. / Count its *vertices*. / How many more? | [4] + [6] = 10 vertices"
  }
 }

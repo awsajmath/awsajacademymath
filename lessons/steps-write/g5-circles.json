@@ -399,34 +399,22 @@
   "answer": "Yes, Dana is right: the diameter is 2 radii, so it is 2 times as long as the radius."
  },
  "youdo-7": {
-  "goal": "We find: the radius and the diameter of the big circle.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "The big radius is the small radius and the gap: 5 cm and 2 cm.",
-   "The big diameter is 2 big radii.",
-   "So 5 + 2 = 7 and 2 × 7 = 14. Radius 7 cm, diameter 14 cm."
+   "The line is the 2 diameters together: 20 cm.",
+   "Pick 8 cm. 20 − 8 = 12 cm.",
+   "The radii are 8 ÷ 2 = 4 and 12 ÷ 2 = 6.",
+   "So the diameters are 8 cm and 12 cm, and the radii are 4 cm and 6 cm."
   ],
-  "why": "5 cm reaches the small circle. 2 cm more reaches the big circle.",
+  "why": "The radius is half of the diameter.",
   "say": [
-   "The big radius is 5 plus 2.",
-   "That is 7 centimeters.",
-   "2 times 7 is 14."
+   "The line is 1 diameter",
+   "and then 1 more diameter.",
+   "diameters: 8 cm and 12 cm radii:",
+   "4 cm and 6 cm"
   ],
-  "answer": "The big circle has a radius of 7 cm and a diameter of 14 cm.",
-  "pic": {
-   "fp": "ywclry",
-   "make": [
-    ["Cut a paper strip 5 cm long and a strip 2 cm long.", {"k": "bar", "rows": [{"lab": "", "parts": [[5, "5 cm", "o"]]}, {"lab": "", "parts": [[2, "2 cm", "b"]]}]}],
-    ["Lay them end to end. This goes from the center to the big circle.", {"k": "bar", "rows": [{"top": "big radius", "parts": [[5, "5 cm", "o"], [2, "2 cm", "b"]]}]}],
-    ["Make the same again. Lay both end to end. This goes across the big circle.", {"k": "bar", "rows": [{"top": "big diameter", "parts": [[2, "2 cm", "b"], [5, "5 cm", "o"], [5, "5 cm", "o"], [2, "2 cm", "b"]], "under": [[0, 1, "big radius"], [2, 3, "big radius"]]}]}]
-   ],
-   "see": [
-    ["Look at the 2 circles. The 5 cm line goes from the center to the small circle.", {"k": "own", "marks": [["line", 166, 166, 56, 166, "r"], ["dot", 166, 166, "n"]]}],
-    ["Draw a 5 cm line to the right too. It meets the 2 cm line. Now you are at the big circle.", {"k": "own", "marks": [["line", 166, 166, 276, 166, "r"], ["line", 276, 166, 320, 166, "b"], ["dot", 166, 166, "n"], ["t", 221, 148, "5 cm", "r", 22]]}],
-    ["Draw a bar. 5 cm and 2 cm together are the big radius.", [{"k": "own", "marks": [["line", 166, 166, 276, 166, "r"], ["line", 276, 166, 320, 166, "b"]], "h": 165}, {"k": "bar", "rows": [{"top": "big radius: ?", "parts": [[5, "5 cm", "o"], [2, "2 cm", "b"]]}]}]],
-    ["The big diameter goes from edge to edge. It is 2 big radii.", [{"k": "own", "marks": [["line", 12, 166, 320, 166, "b"], ["dot", 166, 166, "n"]], "h": 165}, {"k": "bar", "rows": [{"top": "big diameter: ?", "parts": [[7, "?", "o"], [7, "?", "b"]], "under": [[0, 0, "big radius"], [1, 1, "big radius"]]}]}]],
-    ["So add to find the big radius. Multiply it by 2. Write both.", [{"k": "own", "marks": [["line", 166, 166, 276, 166, "r"], ["line", 276, 166, 320, 166, "b"]], "h": 165}, {"k": "eq", "rows": ["5 + 2 = ?", "2 × ? = ?"]}]]
-   ]
-  }
+  "answer": "Diameters: 8 cm and 12 cm radii: 4 cm and 6 cm · diameters: 14 cm and 6 cm radii: 7 cm and 3 cm. The 2 diameters add to 20. The 2 radii add to 10.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["diameters: ? cm and ? cm radii: ? cm and ? cm"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["diameters: ? cm and ? cm radii: ? cm and ? cm"]}], [{"k": "own"}, {"k": "eq", "rows": ["diameters: 8 cm and 12 cm radii: ? cm and ? cm"]}], {"k": "own"}, [{"k": "own", "marks": [["line", 104.0, 136, 272.0, 136, "r"], ["line", 280.0, 136, 536.0, 136, "g"], ["t", 188.0, 108, "8 cm", "r", 28], ["t", 408.0, 108, "12 cm", "g", 28]]}, {"k": "eq", "rows": ["diameters: 8 cm and 12 cm radii: 4 cm and 6 cm", "diameters: 14 cm and 6 cm radii: 7 cm and 3 cm"]}]]}
  },
  "warm-2": {
   "goal": "We find: 1 fifth of 40.",
@@ -548,5 +536,21 @@
   ],
   "answer": "1",
   "keep": [-1, -1, {"k": "gk", "p": [["trk", ["0.25", "0.5", "0.75", "1"], {"j": ["+0.25", "+0.25", "+0.25"], "now": [3]}], ["eq", "0.75 + 0.25 = {b:1}", 38]]}]
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Start at 7 cm, because 7 is greater than 6.",
+   "2 × 7 = 14. 2 × 8 = 16. 2 × 9 = 18.",
+   "2 × 10 = 20. That is not less than 20.",
+   "So the radius is 7, 8 or 9 cm."
+  ],
+  "why": "A diameter is 2 radii in 1 straight line.",
+  "say": [
+   "The diameter is 2 times the radius.",
+   "radius 7 cm, diameter 14 cm"
+  ],
+  "answer": "Radius 7 cm, diameter 14 cm · radius 8 cm, diameter 16 cm · radius 9 cm, diameter 18 cm. Radius 10 cm is too big: the diameter is 20 cm.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["radius 7 cm, diameter ? cm"]}]], "write": [{"k": "eq", "rows": ["radius 7 cm, diameter ? cm"]}, {"k": "eq", "rows": ["radius 7 cm, diameter 14 cm"]}, {"k": "eq", "rows": ["radius 7 cm, diameter 14 cm"]}, {"k": "eq", "rows": ["radius 7 cm, diameter 14 cm", "radius 8 cm, diameter 16 cm", "radius 9 cm, diameter 18 cm"]}]}
  }
 }

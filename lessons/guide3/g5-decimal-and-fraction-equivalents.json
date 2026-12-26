@@ -165,15 +165,24 @@
   },
   {
    "n": 19,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is 3/8 as a decimal?",
+   "say": "Make the denominator 100. Then write the decimal.",
+   "ask": "20 × what number is 100?",
    "look_for": {
-    "right": "1: 23/100 = 0.23 · 2: 0.3, 0.09, 0.41 · 3: 60/100 = 0.6, 44/100 = 0.44 · 4: 0.375 (× 125)",
-    "mistake": "Writes 0.38 for 4: writes the 3 and the 8 of 3/8 as a decimal."
+    "right": "11/20 = 0.55 · 13/20 = 0.65 · 16/25 = 0.64. 20ths: 11, 12, 13. 25ths: 13, 14, 15, 16, 17.",
+    "mistake": "Writes 11 twentieths as 0.11."
    }
   },
   {
    "n": 20,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 3/8 as a decimal?",
+   "look_for": {
+    "right": "1: 23/100 = 0.23 · 2: 0.3, 0.09, 0.41 · 3: 60/100 = 0.6, 44/100 = 0.44 · 4: 0.375 (× 125) · 5: 11/20 = 0.55 · 13/20 = 0.65 · 16/25 = 0.64. 20ths: 11, 12, 13. 25ths: 13, 14, 15, 16, 17.",
+    "mistake": "Writes 0.38 for 4: writes the 3 and the 8 of 3/8 as a decimal."
+   }
+  },
+  {
+   "n": 21,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 17/20 as a decimal?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Read each decimal by its place.",
    "ask": "What is 0.07 as a fraction?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Make each choice out of 100, then compare.",
    "ask": "Which are equal to 0.75?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Change each fraction to hundredths.",
    "ask": "Is 2/5 equal to 0.25?",
    "look_for": {
@@ -209,12 +218,21 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Change 3/5 into hundredths.",
    "ask": "Which is greater, 3/5 or 0.58?",
    "look_for": {
     "right": "3/5 is greater: 3/5 = 60/100 = 0.6, and 0.6 > 0.58.",
     "mistake": "Choosing 0.58 because 58 > 3."
+   }
+  },
+  {
+   "n": 26,
+   "say": "0.6 is 6 tenths.",
+   "ask": "How do you write 0.6 with hundredths?",
+   "look_for": {
+    "right": "6/10 = 0.6 · 3/5 = 0.6 · 60/100 = 0.6. Also 12 twentieths, 15 twenty-fifths and 30 fiftieths.",
+    "mistake": "Writes 6 hundredths. That is 0.06."
    }
   }
  ]

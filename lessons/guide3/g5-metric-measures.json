@@ -165,15 +165,24 @@
   },
   {
    "n": 19,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "About how long is a soccer field?",
+   "say": "cm is for length. g is for mass.",
+   "ask": "Which units are for mass?",
    "look_for": {
-    "right": "1: cm, km, mm, m · 2: b) cm · 3: L · 4: a) 150 g · 5: No. 100 km is a long drive. A field is about 100 m long.",
-    "mistake": "Says yes for 5: does not picture how far 100 km is."
+    "right": "My thing: water bottle · length: about 20 cm · mass: about 500 g. Check: a length unit, then a mass unit, and sensible numbers.",
+    "mistake": "Uses a length unit for the mass."
    }
   },
   {
    "n": 20,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "About how long is a soccer field?",
+   "look_for": {
+    "right": "1: cm, km, mm, m · 2: b) cm · 3: L · 4: a) 150 g · 5: No. 100 km is a long drive. A field is about 100 m long. · 6: My thing: water bottle · length: about 20 cm · mass: about 500 g. Check: a length unit, then a mass unit, and sensible numbers.",
+    "mistake": "Says yes for 5: does not picture how far 100 km is."
+   }
+  },
+  {
+   "n": 21,
    "say": "Work on your own now.",
    "ask": "What unit is best?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Think about each object.",
    "ask": "Is a door about 2 km tall?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Match each object to a unit.",
    "ask": "What unit is best for a road?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Hamad picks a unit for the mass of a car.",
    "ask": "Is Hamad right?",
    "look_for": {
@@ -209,7 +218,16 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
+   "say": "The number is always 2, but the units are different.",
+   "ask": "What do you know that is about 1 m?",
+   "look_for": {
+    "right": "A door is about 2 m tall · a big bottle holds about 2 L · a pineapple has a mass of about 2 kg. Many answers work. Check that each thing is a sensible size.",
+    "mistake": "Names a very small or very big thing."
+   }
+  },
+  {
+   "n": 26,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {

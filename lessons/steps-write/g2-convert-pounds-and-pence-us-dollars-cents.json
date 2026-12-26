@@ -257,22 +257,21 @@
   "answer": "Circle b) 550 dh."
  },
  "youdo-6": {
-  "goal": "We find: which costs more, and how much more.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Crayons: QR 1 and 65 dh is 100 + 65 = 165 dh.",
-   "The game is 650 dh. 650 is more than 165.",
-   "Find the extra part: 650 − 165.",
-   "So the game costs 485 dh more (QR 4 and 85 dh)."
+   "Pick 3 cards: QR 1, 50 dh and 25 dh.",
+   "50 + 25 = 75 dh. That is QR 1 and 75 dh.",
+   "QR 1 = 100 dh. 100 + 75 = 175.",
+   "So 175 dh = QR 1 and 75 dh."
   ],
-  "why": "165 + 485 = 650.",
+  "why": "100 dh make QR 1.",
   "say": [
-   "Crayons are 165 dh.",
-   "The game is 650 dh.",
-   "485 dh more."
+   "QR 1 is 100 dh.",
+   "175 dh = QR 1",
+   "and 75 dh"
   ],
-  "answer": "The game costs more: 485 dh more (QR 4 and 85 dh).",
-  "keep": [{"k": "gk", "p": [["bar", [["crayons", [[100, "QR 1 = 100 dh", "b"], [65, "65 dh", "y"]]]], {"top": "165 dh"}]]}, {"k": "gk", "p": [["bar", [["game", [[650, "650 dh", "r"]]], ["crayons", [[165, "165 dh", "b"], [485, "", "e"]]]]]]}, {"k": "gk", "p": [["bar", [["game", [[650, "650 dh", "r"]]], ["crayons", [[165, "165 dh", "b"], [485, "?", "e"]]]]], ["eq", "650 − 165 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["game", [[650, "650 dh", "r"]]], ["crayons", [[165, "165 dh", "b"], [485, "485 dh", "e"]]]]], ["eq", "650 − 165 = [485]", 34], ["eq", "485 dh = QR 4 and 85 dh", 28]]}],
-  "seePics": [-1, -1, {"k": "gk", "p": [["bar", [["game", [[650, "650 dh", "r"]]], ["crayons", [[165, "Step 1", "b"]]]]]]}, -1, -1]
+  "answer": "175 dh = QR 1 and 75 dh · 575 dh = QR 5 and 75 dh. Check: each QR 1 is 100 dh.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? dh = QR 1 and ? dh"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? dh = QR 1 and ? dh"]}], [{"k": "own"}, {"k": "eq", "rows": ["? dh = QR 1 and 75 dh"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["175 dh = QR 1 and 75 dh", "575 dh = QR 5 and 75 dh"]}]]}
  },
  "exit-0": {
   "goal": "We find: QR 2 and 24 dh in dirhams.",
@@ -408,5 +407,22 @@
   "answer": "False. QR 6 and 2 dh = 602 dh.",
   "ask": "Yousef says: “QR 6 and 2 dh = 62 dh.” {True|*False} // QR 6 and 2 dh = [602] dh   I know because [QR 6 is 600 dh].",
   "pic": {"fp": "kd9yh2", "first": true, "make": [["Take 6 notes of QR 1 and 2 coins of 1 dh.", {"k": "gk", "p": [["mon", ["n1", "n1", "n1"], {}], ["mon", ["n1", "n1", "n1", "c1", "c1"], {}]]}], ["Exchange each QR 1 for 100 dh. How many dh are there?", {"k": "gk", "p": [["bar", [["QR 6", [[1, "100", "g"], [1, "100", "g"], [1, "100", "g"], [1, "100", "g"], [1, "100", "g"], [1, "100", "g"]]]]], ["eq", "QR 6 = [?] dh", 36]]}], ["Now add the 2 dh. How many dh in all?", {"k": "gk", "p": [["bar", [["QR 6", [[1, "100", "g"], [1, "100", "g"], [1, "100", "g"], [1, "100", "g"], [1, "100", "g"], [1, "100", "g"]]]]], ["mon", ["c1", "c1"], {}]]}]], "see": [["The parts are QR 6 and 2 dh. We want the whole in dh.", {"k": "gk", "p": [["pw", "?", ["QR 6", "2 dh"]]]}], ["QR 1 is 100 dh. Change QR 6 to dh.", {"k": "gk", "p": [["bar", [["QR 6", [[1, "100", "g"], [1, "100", "g"], [1, "100", "g"], [1, "100", "g"], [1, "100", "g"], [1, "100", "g"]]]]], ["eq", "6 × 100 dh", 36]]}], ["QR 6 is 600 dh. Now both parts are in dh.", {"k": "gk", "p": [["pw", "?", ["600", "2"]]]}], ["So add the 2 parts. Is it 62? Circle True or False.", {"k": "gk", "p": [["pw", "?", ["600", "2"]], ["opt", ["True", "False"], {}]]}]], "write": [{"k": "gk", "p": [["bar", [["QR 6", [[1, "100", "g"], [1, "100", "g"], [1, "100", "g"], [1, "100", "g"], [1, "100", "g"], [1, "100", "g"]]]]], ["eq", "QR 6 = 600 dh", 36]]}, {"k": "gk", "p": [["pw", "602", ["600", "2"]], ["eq", "600 + 2 = 602", 36]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["6", "0", "2"], ["", "6", "2"]], {"names": ["602", "62"], "hl": 0}]]}, {"k": "gk", "p": [["pw", "602", ["600", "2"]], ["eq", "QR 6 and 2 dh = 602 dh", 32]]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Make a number: 308.",
+   "300 dh = QR 3.",
+   "8 dh are left.",
+   "So 308 dh = QR 3 and 8 dh."
+  ],
+  "why": "Each 100 dh makes QR 1.",
+  "say": [
+   "308 is 3 hundreds and 8 ones.",
+   "308 dh = QR 3",
+   "and 8 dh"
+  ],
+  "answer": "308 dh = QR 3 and 8 dh · 380 dh = QR 3 and 80 dh · 803 dh = QR 8 and 3 dh. Also 830 dh = QR 8 and 30 dh.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["308 dh = QR ? and ? dh"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["308 dh = QR ? and ? dh"]}], [{"k": "own"}, {"k": "eq", "rows": ["308 dh = QR 3 and ? dh"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["308 dh = QR 3 and 8 dh", "380 dh = QR 3 and 80 dh", "803 dh = QR 8 and 3 dh"]}]]}
  }
 }

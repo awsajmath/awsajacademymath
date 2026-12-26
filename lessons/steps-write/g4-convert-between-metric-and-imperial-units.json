@@ -260,36 +260,20 @@
   "fill": ["8.8"]
  },
  "youdo-6": {
-  "goal": "We find: about how many pounds is 25 kg.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Use the fact: 1 kg ≈ 2.2 lb.",
-   "Split 25 kg: 20 kg and 5 kg.",
-   "20 kg ≈ 44 lb. 5 kg ≈ 11 lb.",
-   "So 25 kg ≈ 44 + 11 = 55 lb."
+   "4 inches is about 10 cm. That is not more than 10.",
+   "5 inches is 2.5 cm more: 12.5 cm.",
+   "12.5 cm is between 10 cm and 20 cm.",
+   "So 5 inches works."
   ],
-  "why": "20 × 2.2 = 44 and 5 × 2.2 = 11. 44 + 11 = 55.",
+  "why": "Each inch is about 2.5 cm more.",
   "say": [
-   "Split 25 kg.",
-   "44 lb and 11 lb.",
-   "About 55 lb."
+   "1 inch is about 2.5 cm.",
+   "5 inches is about 12.5 cm"
   ],
-  "answer": "25 kg ≈ 44 + 11 = 55 lb.",
-  "pic": {
-   "fp": "11zn9ju",
-   "make": [
-    ["Make 25 kg with bags: 10 kg, 10 kg and 5 kg.", {"k": "cards", "items": ["10 kg", "10 kg", "5 kg"]}],
-    ["10 kg is 10 groups of 2.2 lb: about 22 lb. 5 kg is half of that: about 11 lb.", {"k": "cards", "items": [["10 kg", "22 lb"], ["10 kg", "22 lb"], ["5 kg", "11 lb"]]}],
-    ["Add the pounds under the 3 bags.", [{"k": "cards", "items": [["10 kg", "22 lb"], ["10 kg", "22 lb"], ["5 kg", "11 lb"]]}, {"k": "eq", "rows": ["22 + 22 + 11 = ?"]}]]
-   ],
-   "see": [
-    ["Read the story two times. Circle 25 kg and 2.2 lb.", {"k": "story", "nums": ["25 kg", "1 kg is about 2.2 lb"], "q": "About how many pounds is the dog?"}],
-    ["Draw a bar for 25 kg. Split it into 20 kg and 5 kg.", {"k": "bar", "rows": [{"top": "25 kg", "parts": [[20, "20 kg", "o"], [5, "5 kg", "g"]]}]}],
-    ["Use a table. 10 kg is about 22 lb. Double it: 20 kg is about 44 lb.", {"k": "tab", "head": ["kg", "1", "10", "20", "5"], "rows": [["lb", "2.2", "22", "44", ""]], "first": true, "top": [[1, 2, "× 10"], [2, 3, "× 2"]]}],
-    ["5 kg is half of 10 kg. Half of 22 lb is 11 lb.", {"k": "tab", "head": ["kg", "1", "10", "20", "5"], "rows": [["lb", "2.2", "22", "44", "11"]], "first": true, "ring": [[0, 2], [0, 4]]}],
-    ["So add the 2 parts in pounds.", {"k": "bar", "rows": [{"lab": "kg", "top": "25 kg", "parts": [[20, "20 kg", "o"], [5, "5 kg", "g"]]}, {"lab": "lb", "parts": [[20, "44 lb", "o"], [5, "11 lb", "g"]], "under": [[0, 1, "?"]]}]}]
-   ]
-  },
-  "fill": ["55"]
+  "answer": "5 inches is about 12.5 cm · 6 inches is about 15 cm · 7 inches is about 17.5 cm. 4 inches is 10 cm. 8 inches is 20 cm.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? inches is about ? cm"]}]], "write": [{"k": "eq", "rows": ["? inches is about ? cm"]}, {"k": "eq", "rows": ["5 inches is about 12.5 cm"]}, {"k": "eq", "rows": ["5 inches is about 12.5 cm"]}, {"k": "eq", "rows": ["5 inches is about 12.5 cm", "6 inches is about 15 cm", "7 inches is about 17.5 cm"]}]}
  },
  "youdo-5": {
   "goal": "We decide: True or False for each.",
@@ -323,36 +307,20 @@
   "fill": ["✓", "✓", "✗"]
  },
  "youdo-7": {
-  "goal": "We find: Ali's height in inches, then about how many cm.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "1 foot = 12 inches, so 4 feet = 48 inches.",
-   "Add the 6 inches: 48 + 6 = 54 inches.",
-   "1 inch ≈ 2.5 cm. 50 × 2.5 = 125. 4 × 2.5 = 10.",
-   "So Ali is 54 inches, about 125 + 10 = 135 cm."
+   "4 × 12 = 48, so 4 feet is 48 inches.",
+   "48 + 3 = 51.",
+   "51 is between 50 and 60.",
+   "So Ali can be 4 feet 3 inches."
   ],
-  "why": "Feet to inches is exact. Inches to cm is about: 54 × 2.5 = 135.",
+  "why": "Each foot is 12 inches.",
   "say": [
-   "4 feet 6 inches = 54 inches.",
-   "Each inch is about 2.5 cm.",
-   "About 135 cm."
+   "1 foot is 12 inches.",
+   "4 feet 3 inches = 51 inches"
   ],
-  "answer": "Ali is 54 inches tall. That is about 135 cm.",
-  "pic": {
-   "fp": "1qttsv",
-   "make": [
-    ["Take a 1-foot ruler. It is 12 inches.", {"k": "rule", "hi": 12, "unit": "in"}],
-    ["Lay 4 rulers end to end for 4 feet. Add a strip of 6 inches.", {"k": "bar", "rows": [{"parts": [[12, "12 in", "o"], [12, "12 in", "o"], [12, "12 in", "o"], [12, "12 in", "o"], [6, "6 in", "g"]], "under": [[0, 3, "4 feet"]]}]}],
-    ["Lay 1 inch on a cm ruler. It is about 2.5 cm.", {"k": "rule", "hi": 6, "unit": "cm", "obj": [0, 2.5, "1 inch"]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 4 feet, 6 inches and 2.5 cm.", {"k": "story", "nums": ["4 feet", "6 inches", "1 inch is about 2.5 cm"], "q": "How tall is Ali in inches? In cm?"}],
-    ["1 foot is 12 inches. Draw 4 feet and 6 inches. Add: 48 + 6.", {"k": "bar", "rows": [{"top": "? inches", "parts": [[12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [12, "12", "o"], [6, "6", "g"]], "under": [[0, 3, "48"]]}]}],
-    ["Now split the inches into 50 and 4. They are easy to multiply by 2.5.", {"k": "bar", "rows": [{"lab": "inches", "parts": [[50, "50", "o"], [4, "4", "g"]]}]}],
-    ["50 groups of 2.5 cm is 125 cm. 4 groups of 2.5 cm is 10 cm.", {"k": "tab", "head": ["inches", "1", "50", "4"], "rows": [["cm (about)", "2.5", "125", "10"]], "first": true}],
-    ["So add the cm. Write the inches and the cm.", {"k": "bar", "rows": [{"lab": "inches", "parts": [[50, "50", "o"], [4, "4", "g"]]}, {"lab": "cm", "parts": [[50, "125", "o"], [4, "10", "g"]], "under": [[0, 1, "?"]]}]}]
-   ]
-  },
-  "fill": ["135"]
+  "answer": "4 feet 3 inches = 51 inches · 4 feet 8 inches = 56 inches. Any height from 4 feet 3 to 4 feet 11 inches.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4 feet ? inches = ? inches"]}]], "write": [{"k": "eq", "rows": ["4 feet ? inches = ? inches"]}, {"k": "eq", "rows": ["4 feet 3 inches = 51 inches"]}, {"k": "eq", "rows": ["4 feet 3 inches = 51 inches"]}, {"k": "eq", "rows": ["4 feet 3 inches = 51 inches", "4 feet 8 inches = 56 inches"]}]}
  },
  "warm-1": {
   "goal": "We find: the perimeter of the rectangle.",

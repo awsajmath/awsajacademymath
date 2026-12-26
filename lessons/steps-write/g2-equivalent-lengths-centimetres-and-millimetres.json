@@ -244,22 +244,20 @@
   "answer": "Circle No. 72 mm = 7 cm 2 mm."
  },
  "youdo-6": {
-  "goal": "We decide: which equal 5 cm?",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "1 cm = 10 mm, so 5 cm = 50 mm.",
-   "50 mm is as long as 5 cm. Yes. 5 mm is too short. No.",
-   "4 cm 10 mm: 40 + 10 = 50 mm. Yes.",
-   "500 mm is much longer than 5 cm. No.",
-   "So circle 50 mm and 4 cm 10 mm."
+   "Pick the cm: 5.",
+   "Pick the mm: 8.",
+   "5 cm = 50 mm. 50 + 8 = 58.",
+   "So 5 cm 8 mm = 58 mm."
   ],
-  "why": "5 cm is 50 mm, and 4 cm 10 mm is 50 mm too.",
+  "why": "Each centimeter is 10 mm.",
   "say": [
-   "5 cm = 50 mm.",
-   "Check each card in mm.",
-   "Circle 50 mm, 4 cm 10 mm."
+   "5 cm is 50 mm.",
+   "5 cm 3 mm = 53 mm"
   ],
-  "answer": "Circle 50 mm and 4 cm 10 mm.",
-  "keep": [{"k": "gk", "p": [["bar", [["5 cm", [[10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"]]]], {"top": "50 mm"}]]}, 1, {"k": "gk", "p": [["bar", [["5 cm", [[10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"]]], ["4 cm 10 mm", [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "b"], [10, "10", "g"]]]], {"top": "50 mm"}]]}, 3, {"k": "gk", "p": [["opt", [["50 mm", "now"], "5 mm", ["4 cm 10 mm", "now"], "500 mm"], {"per": 2}]]}]
+  "answer": "5 cm 3 mm = 53 mm · 5 cm 8 mm = 58 mm · 8 cm 3 mm = 83 mm. Also 8 cm 5 mm = 85 mm.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["5 cm ? mm = ? mm"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["5 cm ? mm = ? mm"]}], [{"k": "own"}, {"k": "eq", "rows": ["5 cm ? mm = ? mm"]}], [{"k": "own"}, {"k": "eq", "rows": ["5 cm ? mm = ? mm"]}], [{"k": "own"}, {"k": "eq", "rows": ["5 cm 3 mm = 53 mm", "5 cm 8 mm = 58 mm", "8 cm 3 mm = 83 mm"]}]]}
  },
  "youdo-5": {
   "goal": "We decide: is 4 cm 6 mm = 406 mm true?",
@@ -277,23 +275,21 @@
   "answer": "Circle False. 4 cm 6 mm = 46 mm."
  },
  "youdo-7": {
-  "goal": "We find: how many mm longer the pencil is.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Use the same unit first.",
-   "1 cm = 10 mm, so 9 cm = 90 mm.",
-   "Subtract: 90 − 65.",
-   "So the pencil is 25 mm longer."
+   "8 cm = 80 mm.",
+   "The crayon is more than 80 mm.",
+   "It is less than 85 mm.",
+   "So it is 81, 82, 83 or 84 mm."
   ],
-  "why": "90 − 65 = 25. Check: 65 + 25 = 90.",
+  "why": "We can compare when the units are the same.",
   "say": [
-   "Same unit first.",
-   "9 cm = 90 mm.",
-   "25 mm longer."
+   "8 cm is 80 mm.",
+   "It is 81, 82,",
+   "83 or 84 mm."
   ],
-  "answer": "The pencil is 25 mm longer.",
-  "keep": [{"k": "cards", "items": ["9 cm", "65 mm"]}, {"k": "bar", "rows": [{"parts": [[1, "1 cm", "b"], [1, "1 cm", "b"], [1, "1 cm", "b"], [1, "1 cm", "b"], [1, "1 cm", "b"], [1, "1 cm", "b"], [1, "1 cm", "b"], [1, "1 cm", "b"], [1, "1 cm", "b"]], "lab": "cm"}, {"parts": [[1, "10", "g"], [1, "10", "g"], [1, "10", "g"], [1, "10", "g"], [1, "10", "g"], [1, "10", "g"], [1, "10", "g"], [1, "10", "g"], [1, "10", "g"]], "lab": "mm", "under": [[0, 8, "90 mm"]]}], "fit": true}, {"k": "bar", "rows": [{"parts": [[90, "90 mm", "r"]], "lab": "pencil"}, {"parts": [[65, "65 mm", "b"], [25, "?", "y", "d"]], "lab": "crayon"}]}, {"k": "bar", "rows": [{"parts": [[90, "90 mm", "r"]], "lab": "pencil"}, {"parts": [[65, "65 mm", "b"], [25, "25 mm", "y"]], "lab": "crayon"}]}],
-  "seePics": [{"k": "bar", "rows": [{"parts": [[1, "1 cm", "b"], [1, "1 cm", "b"], [1, "1 cm", "b"], [1, "1 cm", "b"], [1, "1 cm", "b"], [1, "1 cm", "b"], [1, "1 cm", "b"], [1, "1 cm", "b"], [1, "1 cm", "b"]], "lab": "cm"}, {"parts": [[1, "10", "g"], [1, "10", "g"], [1, "10", "g"], [1, "10", "g"], [1, "10", "g"], [1, "10", "g"], [1, "10", "g"], [1, "10", "g"], [1, "10", "g"]], "lab": "mm", "under": [[0, 8, "?"]]}], "fit": true}, {"k": "bar", "rows": [{"parts": [[90, "90 mm", "r"]], "lab": "pencil"}, {"parts": [[65, "65 mm", "b"], [25, "?", "y", "d"]], "lab": "crayon"}]}, {"k": "open", "stops": ["65 mm", "70 mm", "90 mm"], "jumps": [[0, 1, "?"], [1, 2, "?"]]}, {"k": "eq", "rows": ["90 mm − 65 mm = ? mm"]}],
-  "makePics": [{"k": "shape", "shapes": [{"p": [[0, 0], [90, 0], [90, 12.857142857142858], [0, 12.857142857142858]], "t": "9 cm", "c": "r"}, {"p": [[0, 0], [65, 0], [65, 12.857142857142858], [0, 12.857142857142858]], "t": "65 mm", "c": "b"}]}, {"k": "bar", "rows": [{"parts": [[90, "9 cm", "r"]]}, {"parts": [[65, "65 mm", "b"]]}]}, {"k": "bar", "rows": [{"parts": [[90, "9 cm", "r"]]}, {"parts": [[65, "65 mm", "b"], [25, "?", "y", "d"]]}]}]
+  "answer": "81, 82, 83 and 84.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? mm"]}]], "write": [{"k": "eq", "rows": ["? mm"]}, {"k": "eq", "rows": ["? mm"]}, {"k": "eq", "rows": ["? mm"]}, {"k": "eq", "rows": ["? mm"]}]}
  },
  "warm-0": {
   "goal": "We find: 7 × 10 = ?",

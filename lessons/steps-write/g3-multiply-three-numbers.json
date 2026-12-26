@@ -231,20 +231,21 @@
   "answer": "True. 4 × 2 = 8."
  },
  "youdo-6": {
-  "goal": "We find: the books. 3 bookcases, 4 shelves each, 5 books on each shelf.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Books in 1 bookcase: 4 × 5 = 20.",
-   "Count the bookcases: 3.",
-   "3 bookcases of 20: 20 × 3 = 60.",
-   "So 3 × 4 × 5 = 60 books."
+   "Pick a pair that makes 10: 2 and 5.",
+   "Pick any other number: 7.",
+   "Multiply the pair first: 2 × 5 = 10.",
+   "So 2 × 7 × 5 = 10 × 7 = 70."
   ],
-  "why": "4 × 5 = 20 books in a bookcase, and 3 bookcases make 60.",
+  "why": "We can multiply the easy pair first.",
   "say": [
-   "4 × 5 = 20.",
-   "20 × 3 = 60.",
-   "There are 60 books."
+   "2 × 5 = 10.",
+   "Then 10 × 7 is easy.",
+   "2 × 7 × 5 = 70"
   ],
-  "answer": "There are 60 books."
+  "answer": "2 × 7 × 5 = 70 · 5 × 2 × 4 = 40. The pair is 2 and 5, or 1 and 10.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 × ? × 5 = ?"]}]], "write": [{"k": "eq", "rows": ["2 × ? × 5 = ?"]}, {"k": "eq", "rows": ["2 × 7 × 5 = ?"]}, {"k": "eq", "rows": ["2 × 7 × 5 = ?"]}, {"k": "eq", "rows": ["2 × 7 × 5 = 70", "5 × 2 × 4 = 40"]}]}
  },
  "warm-3": {
   "goal": "We find: what time the clock shows.",

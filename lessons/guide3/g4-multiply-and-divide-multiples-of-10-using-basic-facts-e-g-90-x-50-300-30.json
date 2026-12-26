@@ -165,15 +165,24 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "1,800 is 18 hundreds.",
+   "ask": "Which facts make 18?",
    "look_for": {
-    "right": "1: 6 tens; 60 · 2: 24; 24 tens; 240 · 3: 28; 28 tens; 280",
-    "mistake": "Forgets the place: writes 6 for 3 × 20."
+    "right": "30 × 60 = 1,800 · 20 × 90 = 1,800. Also 10 × 180.",
+    "mistake": "Uses 3 × 60, which makes only 180."
    }
   },
   {
    "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 6 tens; 60 · 2: 24; 24 tens; 240 · 3: 28; 28 tens; 280 · 4: 30 × 60 = 1,800 · 20 × 90 = 1,800. Also 10 × 180.",
+    "mistake": "Forgets the place: writes 6 for 3 × 20."
+   }
+  },
+  {
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 70 × 60?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "2,800 is 28 hundreds.",
    "ask": "What is 2,800 ÷ 4?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Find 8 × 5 first, then think about the place.",
    "ask": "Is Hamad right?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Divide the tens.",
    "ask": "What is 80 ÷ 4?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Tens times tens makes hundreds.",
    "ask": "What is 40 × 30?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "3,500 is 35 hundreds.",
    "ask": "What is 3,500 ÷ 7?",
    "look_for": {
@@ -227,7 +236,7 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "Find 5 × 6 first, then think about the place.",
    "ask": "What is 50 × 60?",
    "look_for": {
@@ -236,16 +245,16 @@
    }
   },
   {
-   "n": 27,
-   "say": "Make both numbers tens.",
-   "ask": "What is 4,800 ÷ 80?",
+   "n": 28,
+   "say": "240 is 24 tens.",
+   "ask": "Which numbers divide 24?",
    "look_for": {
-    "right": "6; 60; 60",
-    "mistake": "Writes 600: divides 4,800 by 8, not by 80."
+    "right": "240 ÷ 30 = 8 boxes · 240 ÷ 40 = 6 boxes · 240 ÷ 60 = 4 boxes. Also 80 pens in 3 boxes, or 20 pens in 12.",
+    "mistake": "Writes 80 boxes, not 8 boxes."
    }
   },
   {
-   "n": 28,
+   "n": 29,
    "say": "Equal groups means multiply.",
    "ask": "How many pens are there in all?",
    "look_for": {
@@ -254,7 +263,7 @@
    }
   },
   {
-   "n": 29,
+   "n": 30,
    "say": "Make both numbers tens.",
    "ask": "What is 5,400 ÷ 90?",
    "look_for": {

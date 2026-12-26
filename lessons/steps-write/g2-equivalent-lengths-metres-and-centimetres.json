@@ -292,20 +292,20 @@
   "fill": ["200", "400"]
  },
  "youdo-6": {
-  "goal": "We decide: which equal 2 m?",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "1 m = 100 cm, so 2 m = 200 cm.",
-   "200 cm: yes. 20 cm: no. 2 cm: no.",
-   "1 m 100 cm: 100 + 100 = 200 cm. Yes.",
-   "So circle 200 cm and 1 m 100 cm."
+   "4 m is 3 m and 1 m more.",
+   "1 m = 100 cm.",
+   "Write the last meter in cm.",
+   "So 3 m 100 cm = 4 m."
   ],
-  "why": "2 m is 200 cm, and 1 m 100 cm is 200 cm too.",
+  "why": "Each meter is 100 cm.",
   "say": [
-   "2 m = 200 cm.",
-   "Check each card in cm.",
-   "Circle 200 cm, 1 m 100 cm."
+   "1 m is 100 cm.",
+   "3 m 100 cm = 4 m"
   ],
-  "answer": "Circle 200 cm and 1 m 100 cm."
+  "answer": "3 m 100 cm = 4 m · 2 m 200 cm = 4 m · 1 m 300 cm = 4 m. 0 m 400 cm works too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 m ? cm = 4 m"]}]], "write": [{"k": "eq", "rows": ["3 m ? cm = 4 m"]}, {"k": "eq", "rows": ["3 m 100 cm = 4 m"]}, {"k": "eq", "rows": ["3 m 100 cm = 4 m"]}, {"k": "eq", "rows": ["3 m 100 cm = 4 m", "2 m 200 cm = 4 m", "1 m 300 cm = 4 m"]}]}
  },
  "youdo-5": {
   "goal": "We decide: is 1 m 5 cm = 150 cm true?",
@@ -323,22 +323,21 @@
   "answer": "Circle False. 1 m 5 cm = 105 cm."
  },
  "youdo-7": {
-  "goal": "We find: how many cm of rope are left.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Use the same unit first.",
-   "1 m = 100 cm, so 3 m = 300 cm.",
-   "Subtract: 300 − 120.",
-   "So 180 cm are left."
+   "3 m = 300 cm. 2 m = 200 cm.",
+   "Pick a piece longer than 200 cm: 210 cm.",
+   "300 − 210 = 90.",
+   "So the pieces are 210 cm and 90 cm."
   ],
-  "why": "300 − 120 = 180. Check: 180 + 120 = 300.",
+  "why": "The 2 pieces together make the whole rope.",
   "say": [
-   "Same unit first.",
-   "3 m = 300 cm.",
-   "180 cm are left."
+   "3 m is 300 cm.",
+   "210 cm + 90 cm",
+   "= 3 m"
   ],
-  "answer": "180 cm are left.",
-  "keep": [{"k": "cards", "items": ["3 m", "120 cm"]}, {"k": "bar", "rows": [{"parts": [[1, "1 m", "b"], [1, "1 m", "b"], [1, "1 m", "b"]], "lab": "m"}, {"parts": [[1, "100 cm", "g"], [1, "100 cm", "g"], [1, "100 cm", "g"]], "lab": "cm", "under": [[0, 2, "300 cm"]]}], "fit": true}, {"k": "col", "op": "−", "rows": ["300", "120"], "ans": "???", "heads": true, "ex": {"1": "10", "2": "2"}}, {"k": "bar", "rows": [{"parts": [[120, "120 cm", "b"], [180, "180 cm", "y"]], "top": "300 cm"}]}],
-  "seePics": [{"k": "bar", "rows": [{"parts": [[1, "1 m", "b"], [1, "1 m", "b"], [1, "1 m", "b"]], "lab": "m"}, {"parts": [[1, "100 cm", "g"], [1, "100 cm", "g"], [1, "100 cm", "g"]], "lab": "cm", "under": [[0, 2, "?"]]}], "fit": true}, {"k": "bar", "rows": [{"parts": [[120, "120 cm", "b"], [180, "?", "y", "d"]], "top": "300 cm"}]}, {"k": "col", "op": "−", "rows": ["300", "120"], "ans": "???", "heads": true, "ex": {"1": "10", "2": "2"}}, {"k": "eq", "rows": ["300 cm − 120 cm = ? cm"]}]
+  "answer": "210 cm + 90 cm = 3 m · 250 cm + 50 cm = 3 m. Check: they add to 300 cm. One is over 200 cm.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? cm + ? cm = 3 m"]}]], "write": [{"k": "eq", "rows": ["? cm + ? cm = 3 m"]}, {"k": "eq", "rows": ["210 cm + ? cm = 3 m"]}, {"k": "eq", "rows": ["210 cm + 90 cm = 3 m"]}, {"k": "eq", "rows": ["210 cm + 90 cm = 3 m", "250 cm + 50 cm = 3 m"]}]}
  },
  "warm-2": {
   "goal": "We find: 45 + 30 = ?",

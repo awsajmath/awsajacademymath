@@ -423,21 +423,20 @@
   "keep": [1, 2, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["5", "2", "0"], ["2", "5", "0"], ["2", "0", "5"]], {"names": ["most", "", "least"]}], ["eq", "{b:520},  {b:250},  {b:205}", 32]]}]
  },
  "youdo-6": {
-  "goal": "We find: the missing digit in 325, 3?5, 345.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Hundreds: all 3.",
-   "The number is between 325 and 345.",
-   "The tens must be between 2 and 4.",
-   "So the digit is 3: 335."
+   "Pick a number greater than 405: 412.",
+   "Pick a number greater than 412: 420.",
+   "420 is less than 429.",
+   "So the order is 405, 412, 420, 429."
   ],
-  "why": "335 is greater than 325 and less than 345.",
+  "why": "In order, each number is greater than the last.",
   "say": [
-   "Same hundreds.",
-   "Tens between 2 and 4.",
-   "The digit is 3."
+   "Both numbers are between 405 and 429.",
+   "405 , 412 , 420 , 429"
   ],
-  "answer": "The missing digit is 3: 325, 335, 345.",
-  "keep": [{"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["3", "2", "5"], ["3", "?", "5"], ["3", "4", "5"]], {"hl": 0}]]}, 0, 2, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["3", "2", "5"], ["3", "3", "5"], ["3", "4", "5"]], {"hl": 1}], ["eq", "325,  {b:335},  345", 38]]}]
+  "answer": "405 , 412 , 420 , 429 · 405 , 409 , 427 , 429. Check: every number is greater than the one before it.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["405 , 412 , ? , 429"]}]], "write": [{"k": "eq", "rows": ["405 , 412 , ? , 429"]}, {"k": "eq", "rows": ["405 , 412 , 420 , 429"]}, {"k": "eq", "rows": ["405 , 412 , 420 , 429"]}, {"k": "eq", "rows": ["405 , 412 , 420 , 429", "405 , 409 , 427 , 429"]}]}
  },
  "exit-1": {
   "goal": "We find: the prices in order from most to least.",
@@ -471,5 +470,21 @@
    "45 + 30 = 75."
   ],
   "answer": "45 + 30 = 75."
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Make 3 numbers: 852, 258 and 528.",
+   "Look at the hundreds: 8, 2 and 5.",
+   "2 hundreds is smallest. 8 hundreds is greatest.",
+   "So the order is 258, 528, 852."
+  ],
+  "why": "Hundreds are worth the most, so we compare them first.",
+  "say": [
+   "Look at the hundreds first.",
+   "258 , 528 , 852"
+  ],
+  "answer": "258 , 528 , 852. The numbers are 258, 285, 528, 582, 825 and 852.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["258 , 528 , 852"]}]]}
  }
 }

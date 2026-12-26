@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Find the total first: 3 × 8.",
+   "ask": "What do all 3 numbers add to?",
    "look_for": {
-    "right": "Total 8 × 3 = 24",
-    "mistake": "Guesses without looking at the picture."
+    "right": "10, 6, 8 · 10, 4, 10 · 10, 11, 3. The other 2 numbers add to 14.",
+    "mistake": "Makes the 3 numbers add to 8."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is the total if the mean of 3 numbers is 8?",
    "look_for": {
-    "right": "1: 4 · 2: 60 ÷ 3 = 20 · 3: 800 ÷ 4 = 200 mL · 4: Total 8 × 3 = 24. 6 + 10 = 16. 24 − 16 = 8.",
+    "right": "1: 4 · 2: 60 ÷ 3 = 20 · 3: 800 ÷ 4 = 200 mL · 4: 10, 6, 8 · 10, 4, 10 · 10, 11, 3. The other 2 numbers add to 14.",
     "mistake": "Writing 16 for 4: forgets to find the total first."
    }
   },
@@ -206,6 +206,15 @@
    "look_for": {
     "right": "Total 3 × 5 = 15. 2 + 4 + 3 + 1 = 10. 15 − 10 = 5 goals.",
     "mistake": "Writing 3 goals: thinks every game is the mean."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Now there are 4 numbers. Divide the total by 4.",
+   "ask": "What do 2, 5 and 8 add to?",
+   "look_for": {
+    "right": "2, 5, 8, 1: mean = 4 · 2, 5, 8, 5: mean = 5 · 2, 5, 8, 9: mean = 6. Also 13, 17, 21 and more. Go up by 4.",
+    "mistake": "Divides by 3, not by 4."
    }
   }
  ]

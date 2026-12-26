@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "2 parts are 10. Find 1 part.",
+   "ask": "How big is 1 part?",
    "look_for": {
-    "right": "QR 40 is 5/8",
-    "mistake": "Guesses without looking at the picture."
+    "right": "2/3 of 15 = 10 · 2/5 of 25 = 10 · 2/7 of 35 = 10. The whole is 5 times the denominator.",
+    "mistake": "Finds 2 thirds of 10."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How much is the book?",
    "look_for": {
-    "right": "1: 36 · 2: 60 · 3: 56 (32 ÷ 4 = 8, 8 × 7 = 56) · 4: QR 40 is 5/8 . 40 ÷ 5 = 8 in one part. The book is 3 parts: 3 × 8 = QR 24.",
+    "right": "1: 36 · 2: 60 · 3: 56 (32 ÷ 4 = 8, 8 × 7 = 56) · 4: 2/3 of 15 = 10 · 2/5 of 25 = 10 · 2/7 of 35 = 10. The whole is 5 times the denominator.",
     "mistake": "Writing QR 15 by finding 3/8 of 40."
    }
   },
@@ -219,6 +219,15 @@
   },
   {
    "n": 25,
+   "say": "He has 2 fifths left.",
+   "ask": "If he spends 3 fifths, what fraction is left?",
+   "look_for": {
+    "right": "Left: QR 12 start: QR 30 · left: QR 16 start: QR 40 · left: QR 18 start: QR 45. Also QR 14 left from QR 35.",
+    "mistake": "Uses 3 parts for the money that is left."
+   }
+  },
+  {
+   "n": 26,
    "say": "4 parts are 20.",
    "ask": "What is one part?",
    "look_for": {

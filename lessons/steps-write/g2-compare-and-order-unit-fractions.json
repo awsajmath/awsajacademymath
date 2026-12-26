@@ -426,5 +426,21 @@
    "63 − 28 = 35."
   ],
   "answer": "63 − 28 = 35."
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "The first fraction is smaller than 1 fifth.",
+   "Smaller parts have a bigger denominator: 9.",
+   "The last fraction is greater. Use a smaller denominator: 2.",
+   "So 1 ninth < 1 fifth < 1 half."
+  ],
+  "why": "More parts in the whole means smaller parts.",
+  "say": [
+   "Ninths are smaller parts than fifths.",
+   "1/9 < 1/5 < 1/2"
+  ],
+  "answer": "1/9 < 1/5 < 1/2 · 1/6 < 1/5 < 1/4 · 1/10 < 1/5 < 1/3. First use 6 to 10. Then use 2, 3 or 4.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/? < 1/5 < 1/?"]}]], "write": [{"k": "eq", "rows": ["1/? < 1/5 < 1/?"]}, {"k": "eq", "rows": ["1/9 < 1/5 < 1/?"]}, {"k": "eq", "rows": ["1/9 < 1/5 < 1/2"]}, {"k": "eq", "rows": ["1/9 < 1/5 < 1/2", "1/6 < 1/5 < 1/4", "1/10 < 1/5 < 1/3"]}]}
  }
 }

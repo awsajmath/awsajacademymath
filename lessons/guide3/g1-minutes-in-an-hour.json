@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Change Amir's time to minutes, then compare.",
-   "ask": "Is 65 or 70 more?",
+   "say": "1 hour is 60 minutes.",
+   "ask": "How many minutes are in 1 hour?",
    "look_for": {
-    "right": "65; Amal",
-    "mistake": "Says Amir reads longer because he reads 1 hour."
+    "right": "Read 40 minutes + draw 20 minutes = 1 hour. Check: the 2 numbers make 60 minutes.",
+    "mistake": "Makes 100 minutes, not 60 minutes."
    }
   },
   {
@@ -204,7 +204,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 85 − 60?",
    "look_for": {
-    "right": "1: 60 · 2: 30 · 3: b) 15 minutes · 4: 70 · 5: 25 · 6: > · 7: 65; Amal · 8: 60; 30",
+    "right": "1: 60 · 2: 30 · 3: b) 15 minutes · 4: 70 · 5: 25 · 6: > · 7: Read 40 minutes + draw 20 minutes = 1 hour. Check: the 2 numbers make 60 minutes. · 8: 60; 30",
     "mistake": "5: writes 85: does not take away the 60 minutes in 1 hour."
    }
   },
@@ -237,6 +237,15 @@
   },
   {
    "n": 27,
+   "say": "Start at 60. Add the extra minutes.",
+   "ask": "How many minutes is 1 hour?",
+   "look_for": {
+    "right": "1 hour and 10 minutes = 70 minutes · 1 hour and 15 minutes = 75 minutes · 1 hour and 25 minutes = 85 minutes. The first number can be any number from 1 to 29.",
+    "mistake": "Writes 1 hour and 40 minutes. That is 100 minutes."
+   }
+  },
+  {
+   "n": 28,
    "say": "1 hour is 60 minutes.",
    "ask": "What is 60 + 15?",
    "look_for": {

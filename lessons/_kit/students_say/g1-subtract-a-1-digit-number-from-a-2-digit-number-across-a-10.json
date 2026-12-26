@@ -21,6 +21,8 @@
   "c398239fdd": "I jump back / to the *ten* first. / Then take away the rest. | The answers are / [24], [55], / [24] and [65].",
   "f696bd86bc": "I jump back / to the *ten* first. / 9 is 6 and 3. | 46 − 6 = [40]. / [40] − 3 = [37].",
   "72e1241526": "I jump back / to the *ten* first. / 7 is 2 and 5. | 22 − 2 = [20]. / [20] − 5 = [15].",
-  "c1f9810bbb": "43 is 3 more / than 40. / 7 is 3 and 4. | 43 − 3 = [40]. / 40 − 4 = [36]."
+  "c1f9810bbb": "43 is 3 more / than 40. / 7 is 3 and 4. | 43 − 3 = [40]. / 40 − 4 = [36].",
+  "64490a2ee3": "First jump to 40. / Then jump more. | 43 − [6] = [37]",
+  "8a3efbf654": "Pick a small ones digit. / Take away a bigger number. | [42] − [7] = [35]"
  }
 }

@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Add the 3 angles you know, then take them from 360°.",
-   "ask": "What is angle y?",
+   "say": "All the angles around a point make 360°.",
+   "ask": "How much is left after 150°?",
    "look_for": {
-    "right": "57 (190 + 65 + 48 = 303; 360 − 303 = 57)",
-    "mistake": "Writes 303°: adds the 3 angles but does not take them from 360°."
+    "right": "150° + 100° + 110° = 360° · 150° + 90° + 120° = 360° · 150° + 60° + 150° = 360°. Check: the other 2 angles add to 210°.",
+    "mistake": "Makes a total of 180°, not 360°."
    }
   },
   {
@@ -195,7 +195,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 300 · 2: 190 · 3: 90 · 4: 145 (145 + 70 = 215; 360 − 215 = 145) · 5: 70 − 30 = 40 · 6: 90°, 90°, 180° and 200°, 160° and 120°, 120°, 120° (each sum is 360°) · 7: 190 + 65 + 48 = 303; 360 − 303 = 57",
+    "right": "1: 300 · 2: 190 · 3: 90 · 4: 145 (145 + 70 = 215; 360 − 215 = 145) · 5: 70 − 30 = 40 · 6: 90°, 90°, 180° and 200°, 160° and 120°, 120°, 120° (each sum is 360°) · 7: 150° + 100° + 110° = 360° · 150° + 90° + 120° = 360° · 150° + 60° + 150° = 360°. Check: the other 2 angles add to 210°.",
     "mistake": "5: Writes 330: takes 30 from 360°, not from the whole 70°."
    }
   },
@@ -233,6 +233,15 @@
    "look_for": {
     "right": "140 is left, so each c = 70.",
     "mistake": "Writes 140: forgets there are 2 angles marked c."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Divide 360 by the number of angles.",
+   "ask": "What is 360 ÷ 4?",
+   "look_for": {
+    "right": "4 angles of 90° = 360° · 6 angles of 60° = 360° · 10 angles of 36° = 360°. Also 3 of 120°, 5 of 72° or 8 of 45°.",
+    "mistake": "Divides 180, not 360."
    }
   }
  ]

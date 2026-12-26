@@ -165,15 +165,24 @@
   },
   {
    "n": 19,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What fraction is girls?",
+   "say": "The 2 ratio numbers add to 7.",
+   "ask": "How many parts are more than half of 7?",
    "look_for": {
-    "right": "1: 1 : 3; red is 1/4 · 2: 5 parts; 3/5 · 3: 5/9 · 4: True · True · False ( 3/6 )",
-    "mistake": "Writes 5/4: uses the boys as the whole, not 4 + 5 = 9."
+    "right": "Red : blue = 3 : 4, blue is 4/7 · red : blue = 2 : 5, blue is 5/7. 1 : 6 works too. Then blue is 6 sevenths.",
+    "mistake": "Writes 3 over 4, not a part of the whole."
    }
   },
   {
    "n": 20,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What fraction is girls?",
+   "look_for": {
+    "right": "1: 1 : 3; red is 1/4 · 2: 5 parts; 3/5 · 3: 5/9 · 4: True · True · False ( 3/6 ) · 5: Red : blue = 3 : 4, blue is 4/7 · red : blue = 2 : 5, blue is 5/7. 1 : 6 works too. Then blue is 6 sevenths.",
+    "mistake": "Writes 5/4: uses the boys as the whole, not 4 + 5 = 9."
+   }
+  },
+  {
+   "n": 21,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What fraction is blue?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Add the parts.",
    "ask": "How many parts are there altogether?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Find how many cars are white first.",
    "ask": "What is red to white?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Count all the parts in 3 : 5 first.",
    "ask": "Which are true?",
    "look_for": {
@@ -209,16 +218,16 @@
    }
   },
   {
-   "n": 24,
-   "say": "Find the fraction that is juice first.",
-   "ask": "How much juice is there?",
+   "n": 25,
+   "say": "Find how many parts there are altogether.",
+   "ask": "How many parts are in 1 : 2?",
    "look_for": {
-    "right": "1/4 is juice. 400 ÷ 4 = 100 ml of juice.",
-    "mistake": "Writing 133 ml by using 1/3."
+    "right": "Red : blue = 1 : 2, so 8 beads are red · red : blue = 1 : 3, so 6 beads are red · red : blue = 1 : 5, so 4 beads are red. 1, 7, 11 and 23 work too.",
+    "mistake": "Divides 24 by 2, not by 3 parts."
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Count all the parts in 1 : 2.",
    "ask": "Is 1 : 2 the same as 1/2?",
    "look_for": {

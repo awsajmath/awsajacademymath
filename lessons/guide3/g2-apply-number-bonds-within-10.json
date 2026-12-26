@@ -23,6 +23,6 @@
   {"n": 21, "say": "Use 8 − 5 = 3 to help with the tens and the hundreds.", "ask": "What is 800 − 500?", "look_for": {"right": "30 · 300", "mistake": "Writing 3 for 800 − 500."}},
   {"n": 22, "say": "Use a bond to 6 to make 60.", "ask": "What addition makes 60?", "look_for": {"right": "20 + 40 = 60 (or 40 + 20) · 60 − 20 = 40 (or 60 − 40 = 20)", "mistake": "Writes 20 − 60: takes the big number from the small number."}},
   {"n": 23, "say": "Use a bond you know to find each missing number.", "ask": "What is the missing number in ___ + 300 = 700?", "look_for": {"right": "400 · 300", "mistake": "Writing 4 for ___ + 300 = 700."}},
-  {"n": 24, "say": "Find the boys first, then add the girls.", "ask": "How many children are there altogether?", "look_for": {"right": "Boys 500. Altogether 400 + 500 = 900", "mistake": "Answering 500: only the boys."}},
+  {"n": 24, "say": "7 − 3 = 4, so 700 − 300 = 400.", "ask": "Which fact with 1-digit numbers can help?", "look_for": {"right": "700 − 300 = 400 · 700 − 200 = 500 · 500 − 200 = 300. You can turn around the last 2 cards.", "mistake": "Puts the smaller number first."}},
   {"n": 25, "say": "Look at the 5 and think about ones and tens.", "ask": "Is Ahmed right?", "look_for": {"right": "No. 3 + 5 = 8, so 30 + 50 = 80", "mistake": "Circles Yes: does not see that 5 is 5 ones, so 30 + 5 = 35."}}
  ]}

@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What percent is shaded in problem 1?",
+   "say": "1 square is 1%. A full column is 10%.",
+   "ask": "How many squares are not colored yet?",
    "look_for": {
-    "right": "85 seats",
-    "mistake": "Writes 72: counts the unshaded squares."
+    "right": "50% red + 25% blue + 25% green = 100%. Check: the 3 percents add to 100.",
+    "mistake": "Colors 50 squares, but writes 5%."
    }
   },
   {
@@ -150,7 +150,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What percent is shaded in problem 1?",
    "look_for": {
-    "right": "1: 28 parts. 28%. · 2: 4 columns and 5 squares. · 3: 100 − 15 = 85 seats (85%).",
+    "right": "1: 28 parts. 28%. · 2: 4 columns and 5 squares. · 3: 50% red + 25% blue + 25% green = 100%. Check: the 3 percents add to 100.",
     "mistake": "Writes 72: counts the unshaded squares."
    }
   },
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "No. 7 parts are 70%.",
     "mistake": "Agrees with Hamad: writes 7%."
+   }
+  },
+  {
+   "n": 25,
+   "say": "1 part is 10%.",
+   "ask": "What percent is 5 parts?",
+   "look_for": {
+    "right": "6 parts = 60% · 7 parts = 70% · 8 parts = 80% · 9 parts = 90%. 5 parts is exactly 50%. 10 parts is 100%.",
+    "mistake": "Writes 6%, not 60%."
    }
   }
  ]

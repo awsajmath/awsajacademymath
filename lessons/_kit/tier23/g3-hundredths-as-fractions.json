@@ -27,6 +27,8 @@
   "e42ba2834e": "Smaller: count on from 1 tenth to 3 tenths first. Then from 6 tenths.",
   "3e5b548b6e": "Fewer: check 2 cards only, 90/100 and 9/100. Shade 9 columns first.",
   "a9c353d80b": "Fewer: do the left side only. Count the rows in 10s: 10, 20, 30, 40.",
-  "688512579b": "Fewer: count the full columns only: 10, 20. Then count on the extra squares in 1s."
+  "688512579b": "Fewer: count the full columns only: 10, 20. Then count on the extra squares in 1s.",
+  "8f303dfcc8": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "4296a99ba7": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

@@ -26,6 +26,8 @@
   "8a946d61e9": "Fewer: check A and B only. Ask, is it close to a right angle?",
   "cc50c7c49e": "Prerequisite first: is it acute or obtuse? Then fill the word more.",
   "79643bdddb": "Choice of 2: about 30° or about 60°? Hold a 45° benchmark next to the angle first.",
-  "c53a81682c": "Choice of 2: closer to 90° or 180°? Then a bit less: about 165°."
+  "c53a81682c": "Choice of 2: closer to 90° or 180°? Then a bit less: about 165°.",
+  "c64ef32469": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "a28fa0124c": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

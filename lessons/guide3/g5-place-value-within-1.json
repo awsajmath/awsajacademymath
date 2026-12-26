@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "0 goes in the ones. Then choose the tenths.",
+   "ask": "Which cards can go in the tenths?",
    "look_for": {
-    "right": "0.358",
-    "mistake": "Guesses without looking at the picture."
+    "right": "0.538, 0.583, 0.835 and 0.853. There are 4.",
+    "mistake": "Uses 3 tenths, but that is less than 0.4."
    }
   },
   {
@@ -150,7 +150,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is the smallest number you can make?",
    "look_for": {
-    "right": "1: 0.257 · 2: 0.704 · 3: 0.04; 0.4 · 4: 0.358 (0 ones, then 3, 5, 8 from the smallest).",
+    "right": "1: 0.257 · 2: 0.704 · 3: 0.04; 0.4 · 4: 0.538, 0.583, 0.835 and 0.853. There are 4.",
     "mistake": "Writes 0.853: puts the biggest digit first, but the tenths are worth most."
    }
   },
@@ -197,6 +197,15 @@
    "look_for": {
     "right": "10; 7. 0.1 is 10 hundredths, so 0.1 is greater.",
     "mistake": "Agrees with Jassim: compares 7 and 1, not 7 hundredths and 1 tenth."
+   }
+  },
+  {
+   "n": 23,
+   "say": "The tenths digit is 2. Then find a double.",
+   "ask": "What is double 1?",
+   "look_for": {
+    "right": "0.221 · 0.242 · 0.263. 0.284 works too.",
+    "mistake": "Doubles the wrong digit and writes 0.212."
    }
   }
  ]

@@ -174,35 +174,39 @@
   "keep": [0, {"k": "gk", "p": [["nl", 55, 85, 1, {"m": {"58": "r", "78": "b"}, "l": [55, 85], "j": [[58, 78, "+20", 1]]}], ["eq", "58 + 20 = 78", 34]]}, {"k": "gk", "p": [["nl", 55, 85, 1, {"m": {"58": "r", "78": "b"}, "l": [55, 85], "j": [[58, 78, "+20", 0], [78, 77, "−1", 1]]}], ["eq", "78 − 1 = [?]", 34]]}, {"k": "gk", "p": [["eq", "78 − 1 = [77]", 34], ["eq", "58 + 19 = [77]", 34]]}]
  },
  "youdo-6": {
-  "goal": "We find: 24 + 50 = ?, then − 15 = ?",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Step 1: 24 + 50 = 74.",
-   "Step 2: 74 − 10 = 64.",
-   "Then 64 − 5 = 59.",
-   "So Tamim ends with 59."
+   "Pick + and −.",
+   "50 + 20 = 70.",
+   "70 − 15 = 55.",
+   "So 50 + 20 − 15 = 55."
   ],
-  "why": "We do the steps in the order of the story.",
+  "why": "Adding makes more. Subtracting makes less.",
   "say": [
-   "24 + 50 = 74.",
-   "74 − 15 = 59."
+   "50 + 20 = 70.",
+   "Then 70 − 15 = 55.",
+   "50 + 20 − 15 = 55"
   ],
-  "answer": "24 + 50 = 74, then 74 − 15 = 59."
+  "answer": "50 + 20 − 15 = 55 · 50 − 20 + 15 = 45 · 50 + 20 + 15 = 85. Also 50 − 20 − 15 = 15.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["50 + 20 − 15 = ?"]}]], "write": [{"k": "eq", "rows": ["50 + 20 − 15 = ?"]}, {"k": "eq", "rows": ["50 + 20 − 15 = ?"]}, {"k": "eq", "rows": ["50 + 20 − 15 = 55"]}, {"k": "eq", "rows": ["50 + 20 − 15 = 55", "50 − 20 + 15 = 45", "50 + 20 + 15 = 85"]}]}
  },
  "youdo-7": {
-  "goal": "We find: 31 + 46 = ?, then − 20 = ?",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Green and blue: 31 + 46 = 77.",
-   "Yellow is 20 fewer than 77.",
-   "Take 2 tens from 7 tens: 5 tens.",
-   "So 77 − 20 = 57 yellow marbles."
+   "Subtract the green: 60 − 25 = 35.",
+   "Pick 20 blue marbles.",
+   "35 − 20 = 15 red marbles.",
+   "So 25 + 20 + 15 = 60."
   ],
-  "why": "The yellow bar is 20 shorter than green and blue together.",
+  "why": "The 3 parts make the whole.",
   "say": [
-   "31 + 46 = 77.",
-   "77 − 20 = 57.",
-   "57 yellow marbles."
+   "60 − 25",
+   "= 35 marbles are not green.",
+   "25 + 20 blue + 15 red",
+   "= 60"
   ],
-  "answer": "There are 57 yellow marbles."
+  "answer": "25 + 20 blue + 15 red = 60 · 25 + 5 blue + 30 red = 60. The blue and red marbles add to 35.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["25 + ? blue + ? red = 60"]}]], "write": [{"k": "eq", "rows": ["25 + ? blue + ? red = 60"]}, {"k": "eq", "rows": ["25 + 20 blue + ? red = 60"]}, {"k": "eq", "rows": ["25 + 20 blue + 15 red = 60"]}, {"k": "eq", "rows": ["25 + 20 blue + 15 red = 60", "25 + 5 blue + 30 red = 60"]}]}
  },
  "ido-0": {
   "goal": "We find: Rashid's total score.",

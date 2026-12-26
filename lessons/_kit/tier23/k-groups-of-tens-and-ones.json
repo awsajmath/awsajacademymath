@@ -27,6 +27,8 @@
   "48e5bace52": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "dd944d0668": "Smaller: draw 12 first (1 rod, 2 squares). Then 34.",
   "f6ca70598b": "Prerequisite first: count the rod as 10 cubes once, then say 1 ten. Then 1 ten and 7 ones.",
-  "638b321857": "Say it first: 10, 20, 30 is 3 tens. Student counts only the 7 single pencils."
+  "638b321857": "Say it first: 10, 20, 30 is 3 tens. Student counts only the 7 single pencils.",
+  "e21c6093b3": "Do 1 way together. Then the student makes a different one.",
+  "88038225b8": "Do 1 way together. Then the student makes a different one."
  }
 }

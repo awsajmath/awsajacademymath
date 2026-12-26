@@ -1836,309 +1836,20 @@
   ]
  },
  "youdo-7": {
-  "goal": "We find: how many stickers are left.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Read it two times. Teacher reads, class says it back.",
-   "Circle 12, 3 and 5.",
-   "Draw a Take away bar. The whole is 12. 3 and 5 go away. The part that is left is the ? box.",
-   "Step 1: take away 3: 12 − 3 = 9.",
-   "Step 2: take away 5 from 9.",
-   "So 9 − 5 = 4. 4 stickers are left."
+   "13 stickers. 6 are left, so 7 are gone.",
+   "Break apart 7: 3 and 4.",
+   "13 − 3 = 10. 10 − 4 = 6.",
+   "So Ali gets 3 and Mona gets 4."
   ],
-  "why": "Each part that goes away comes off the whole, one at a time.",
+  "why": "Taking away 3 and then 4 is the same as taking away 7.",
   "say": [
-   "Step 1: 12 − 3 = 9.",
-   "Step 2: 9 − 5 = 4.",
-   "4 stickers are left."
+   "Find how many stickers Noor gives away.",
+   "13 − 3 − 4 = 6"
   ],
-  "answer": "4 stickers are left.",
-  "keep": [
-   0,
-   1,
-   2,
-   [
-    {
-     "k": "bar",
-     "rows": [
-      {
-       "parts": [
-        [
-         3,
-         "3",
-         "r",
-         "x"
-        ],
-        [
-         5,
-         "5",
-         "b"
-        ],
-        [
-         4,
-         "?",
-         "o",
-         "d"
-        ]
-       ],
-       "top": "12",
-       "under": [
-        [
-         1,
-         2,
-         "9"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "k": "eq",
-     "rows": [
-      "12 − 3 = 9"
-     ]
-    }
-   ],
-   [
-    {
-     "k": "bar",
-     "rows": [
-      {
-       "parts": [
-        [
-         3,
-         "3",
-         "r",
-         "x"
-        ],
-        [
-         5,
-         "5",
-         "b"
-        ],
-        [
-         4,
-         "?",
-         "o",
-         "d"
-        ]
-       ],
-       "top": "12",
-       "under": [
-        [
-         1,
-         2,
-         "9"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "k": "eq",
-     "rows": [
-      "9 − 5 = ?"
-     ]
-    }
-   ],
-   [
-    {
-     "k": "bar",
-     "rows": [
-      {
-       "parts": [
-        [
-         3,
-         "3",
-         "r",
-         "x"
-        ],
-        [
-         5,
-         "5",
-         "b"
-        ],
-        [
-         4,
-         "4",
-         "g"
-        ]
-       ],
-       "top": "12",
-       "under": [
-        [
-         1,
-         2,
-         "9"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "k": "eq",
-     "rows": [
-      "9 − 5 = 4"
-     ]
-    }
-   ]
-  ],
-  "seePics": [
-   {
-    "k": "gk",
-    "p": [
-     "t",
-     "Find how many stickers are left.",
-     "k",
-     26
-    ]
-   },
-   {
-    "k": "story",
-    "nums": [
-     "12",
-     "3",
-     "5"
-    ],
-    "q": "Find how many stickers are left."
-   },
-   {
-    "k": "bar",
-    "rows": [
-     {
-      "parts": [
-       [
-        3,
-        "3",
-        "r"
-       ],
-       [
-        5,
-        "5",
-        "b"
-       ],
-       [
-        4,
-        "?",
-        "o",
-        "d"
-       ]
-      ],
-      "top": "12"
-     }
-    ]
-   },
-   [
-    {
-     "k": "bar",
-     "rows": [
-      {
-       "parts": [
-        [
-         3,
-         "3",
-         "r"
-        ],
-        [
-         5,
-         "5",
-         "b"
-        ],
-        [
-         4,
-         "?",
-         "o",
-         "d"
-        ]
-       ],
-       "top": "12"
-      }
-     ]
-    },
-    {
-     "k": "eq",
-     "rows": [
-      "12 − 3 = ?"
-     ]
-    }
-   ],
-   [
-    {
-     "k": "bar",
-     "rows": [
-      {
-       "parts": [
-        [
-         3,
-         "3",
-         "r",
-         "x"
-        ],
-        [
-         5,
-         "5",
-         "b"
-        ],
-        [
-         4,
-         "?",
-         "o",
-         "d"
-        ]
-       ],
-       "top": "12",
-       "under": [
-        [
-         1,
-         2,
-         "Step 1"
-        ]
-       ]
-      }
-     ]
-    },
-    {
-     "k": "eq",
-     "rows": [
-      "_ − 5 = ?"
-     ]
-    }
-   ],
-   [
-    {
-     "k": "bar",
-     "rows": [
-      {
-       "parts": [
-        [
-         3,
-         "3",
-         "r"
-        ],
-        [
-         5,
-         "5",
-         "b"
-        ],
-        [
-         4,
-         "?",
-         "o",
-         "d"
-        ]
-       ],
-       "top": "12"
-      }
-     ]
-    },
-    {
-     "k": "eq",
-     "rows": [
-      "12 − 3 = ?",
-      "_ − 5 = ?"
-     ]
-    }
-   ]
-  ]
+  "answer": "13 − 3 − 4 = 6 · 13 − 5 − 2 = 6. Check: Ali and Mona get 7 stickers in all.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["13 − ? − ? = 6"]}]], "write": [{"k": "eq", "rows": ["13 − ? − ? = 6"]}, {"k": "eq", "rows": ["13 − 3 − 4 = 6"]}, {"k": "eq", "rows": ["13 − 3 − 4 = 6"]}, {"k": "eq", "rows": ["13 − 3 − 4 = 6", "13 − 5 − 2 = 6"]}]}
  },
  "exit-0": {
   "goal": "We find: 13 − 5 = ?",
@@ -3136,5 +2847,23 @@
     ]
    }
   ]
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick 15. Take away 5 to get to 10.",
+   "Break apart 8 into 5 and 3.",
+   "Take away 3 more: 10 − 3 = 7.",
+   "So 15 − 8 = 7."
+  ],
+  "why": "We break apart 8 to get to 10 first.",
+  "say": [
+   "Break apart 8.",
+   "Get to 10 first.",
+   "15 − 5",
+   "= 10 · 10 − 3 = 7"
+  ],
+  "answer": "15 − 5 = 10 · 10 − 3 = 7 · 13 − 3 = 10 · 10 − 5 = 5. Check: the 2 numbers you take away make 8.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["15 − 5 = 10 · 10 − ? = ?"]}]], "write": [{"k": "eq", "rows": ["15 − 5 = 10 · 10 − ? = ?"]}, {"k": "eq", "rows": ["15 − 5 = 10 · 10 − 3 = ?"]}, {"k": "eq", "rows": ["15 − 5 = 10 · 10 − 3 = 7"]}, {"k": "eq", "rows": ["15 − 5 = 10 · 10 − 3 = 7", "13 − 3 = 10 · 10 − 5 = 5"]}]}
  }
 }

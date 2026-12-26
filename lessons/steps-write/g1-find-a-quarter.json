@@ -278,20 +278,21 @@
   "answer": "A, one fourth, is shaded."
  },
  "youdo-6": {
-  "goal": "We find: the number when a fourth of it is 2.",
+  "goal": "We find: one that works.",
   "steps": [
-   "A fourth (quarter) is 1 of 4 equal parts. 1 part is 2.",
-   "All 4 parts are equal: 2, 2, 2, 2.",
-   "Count on: 2, 4, 6, 8.",
-   "So the number is 8."
+   "Draw 3 dots in each box.",
+   "Count all: 3, 6, 9, 12.",
+   "There are 4 equal groups. 1 group has 3.",
+   "So a fourth of 12 is 3."
   ],
-  "why": "4 equal parts of 2 make 8, so 2 is a fourth of 8.",
+  "why": "A fourth is 1 of 4 equal groups.",
   "say": [
-   "1 part is 2.",
-   "All 4 parts are equal.",
-   "2, 4, 6, 8."
+   "Draw 1 dot in each box.",
+   "Go around again.",
+   "1/4 of 12 = 3"
   ],
-  "answer": "The number is 8."
+  "answer": "1/4 of 12 = 3. Any number works if all 4 boxes are the same.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1/4 of ? = 3"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1/4 of ? = 3"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M17.02 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M60.02 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M103.02 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M180.02 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "y"], ["paint", "M223.02 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "y"], ["paint", "M266.02 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "y"], ["paint", "M343.02 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "b"], ["paint", "M386.02 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "b"], ["paint", "M429.02 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "b"], ["paint", "M506.02 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M549.02 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"], ["paint", "M592.02 93a15.48 15.48 0 1 0 30.96 0a15.48 15.48 0 1 0 -30.96 0z", "r"]]}, {"k": "eq", "rows": ["1/4 of 12 = 3"]}]]}
  },
  "youdo-7": {
   "goal": "We decide: who is right about a fourth of 20, Ali or Mona?",
@@ -416,5 +417,22 @@
    "2 on each plate."
   ],
   "answer": "2 on each plate."
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "1 group has 3.",
+   "4 groups: 3 + 3 + 3 + 3 = 12.",
+   "4 + 4 + 4 + 4 = 16. 5 + 5 + 5 + 5 = 20.",
+   "So my number could be 12, 16 or 20."
+  ],
+  "why": "4 equal groups make the whole.",
+  "say": [
+   "1 group has 3.",
+   "There are 4 groups.",
+   "1/4 of 12 = 3"
+  ],
+  "answer": "1/4 of 12 = 3 · 1/4 of 16 = 4 · 1/4 of 20 = 5. 3 numbers: 12, 16 and 20.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/4 of ? = 3"]}]], "write": [{"k": "eq", "rows": ["1/4 of ? = 3"]}, {"k": "eq", "rows": ["1/4 of 12 = 3"]}, {"k": "eq", "rows": ["1/4 of 12 = 3"]}, {"k": "eq", "rows": ["1/4 of 12 = 3", "1/4 of 16 = 4", "1/4 of 20 = 5"]}]}
  }
 }

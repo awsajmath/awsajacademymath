@@ -26,6 +26,8 @@
   "592978ad3f": "*More than* 5 / means 6 or more. | [Cat] is 6. [Dog] is 8. / I circle [cat] and [dog].",
   "f7f06a8789": "The *gap* between the tops / is the difference. | 9 − 5 = [4]. / Dawood is [not right].",
   "39c34dd278": "The *gap* between the tops / is the difference. | 10 − 3 = [7]. / [7] more like yellow.",
-  "dedcf01a6c": "No blocks shaded / means *0*. | [Lemon] has 0 blocks. / 0 children chose lemon."
+  "dedcf01a6c": "No blocks shaded / means *0*. | [Lemon] has 0 blocks. / 0 children chose lemon.",
+  "889f22e44e": "Shade the cat blocks first. | cat [3] · dog [5]",
+  "a467be33ff": "Shade 10 blocks in all. / Give red the most. | red [5] · blue [3] · green [2]"
  }
 }

@@ -375,33 +375,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: all the words for the paper clip.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Think of a real paper clip.",
-   "Is it light? Yes.",
-   "Is it small? Yes.",
-   "So circle light and small."
+   "Side A is down.",
+   "The heavier thing goes down.",
+   "A book is heavier than a pencil.",
+   "So draw the book on A and the pencil on B."
   ],
-  "why": "A paper clip is light and small. We can circle 2 words.",
+  "why": "The heavier side of a scale goes down.",
   "say": [
-   "I can circle 2 words.",
-   "The paper clip is light and small."
+   "The heavier thing goes on side A.",
+   "Draw the book on A",
+   "and the pencil on B."
   ],
-  "answer": "The paper clip is light and small.",
-  "pic": {
-   "fp": "jg36wn",
-   "make": [
-    ["Lift a real paper clip with 1 finger. Is it easy?", {"k": "own"}],
-    ["Put a pencil next to the clip.", {"k": "own", "crop": [0, 24, 470, 146], "marks": [["path", "M30,138 H420 L450,150 L420,162 H30 Z M420,138 V162 M50,138 V162", "o"], ["t", 235, 151, "pencil", "k", 30]]}],
-    ["Hold up the word cards that fit.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["heavy", "light", "large", "small"]}]]
-   ],
-   "see": [
-    ["Look at the paper clip. Think of a real one.", {"k": "own"}],
-    ["Think: a paper clip and a pencil on a scale. Which side goes down?", [{"k": "own", "h": 140}, {"k": "gk", "p": [["bal", "paper clip", "pencil", 1], ["opt", ["heavy", "light"]]]}]],
-    ["Look at the clip next to a pencil. Is the clip large or small?", [{"k": "own", "crop": [0, 24, 470, 146], "marks": [["path", "M30,138 H420 L450,150 L420,162 H30 Z M420,138 V162 M50,138 V162", "o"], ["t", 235, 151, "pencil", "k", 30]]}, {"k": "gk", "p": [["opt", ["large", "small"]]]}]],
-    ["So circle all the words for the paper clip.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["heavy", "light", "large", "small"]]]}]]
-   ]
-  }
+  "answer": "Draw the book on A and the pencil on B. The thing on side A must be heavier.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M72 39h116v68h-116z", "b"], ["line", 88.24000000000001, 42.0, 88.24000000000001, 104.0, "k"], ["paint", "M111.44 53.96h53.36v14.96h-53.36z", "y"], ["paint", "M440 34h113.6v24h-113.6z", "y"], ["paint", "M440 34h14.4v24h-14.4z", "r"], ["paint", "M553.6 34L580 46L553.6 58z", "o"]]}]}
  },
  "youdo-7": {
   "goal": "We decide: which picture is right for a book and a pencil?",
@@ -542,5 +530,23 @@
   ],
   "answer": "The camel is heavy and large.",
   "pic": {"fp": "e82ygi", "make": [["Look at a toy camel. Think of a real camel.", {"k": "own"}], ["Stand next to a real camel. Could you lift it?", {"k": "own", "marks": [["path", "M180,98 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "k"], ["line", 188, 106, 188, 128, "k"], ["line", 188, 128, 181, 146, "k"], ["line", 188, 128, 195, 146, "k"], ["line", 188, 112, 177, 121, "k"], ["line", 188, 112, 199, 121, "k"], ["t", 188, 161, "you", "k", 24]], "crop": [0, 22, 222, 154]}], ["Hold up the word cards that fit.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["heavy", "light", "large", "small"]}]]], "see": [["Look at the camel. Think of a real camel.", {"k": "own"}], ["Think: a real camel and you on a big scale. Which side goes down?", [{"k": "own", "h": 140}, {"k": "gk", "p": [["bal", "camel", "you", -1], ["opt", ["heavy", "light"]]]}]], ["Look at you next to a real camel. Is the camel large or small?", [{"k": "own", "marks": [["path", "M180,98 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "k"], ["line", 188, 106, 188, 128, "k"], ["line", 188, 128, 181, 146, "k"], ["line", 188, 128, 195, 146, "k"], ["line", 188, 112, 177, 121, "k"], ["line", 188, 112, 199, 121, "k"], ["t", 188, 161, "you", "k", 24]], "crop": [0, 22, 222, 154]}, {"k": "gk", "p": [["opt", ["large", "small"]]]}]], ["So circle all the words for the camel.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["heavy", "light", "large", "small"]]]}]]]}
+ },
+ "youdo-9": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw a chair.",
+   "Draw a pencil.",
+   "The chair is hard to lift.",
+   "So the chair is heavier. Circle it."
+  ],
+  "why": "The heavier thing is harder to lift.",
+  "say": [
+   "Think of 2 things you",
+   "can pick up.",
+   "The chair is heavier.",
+   "Circle it."
+  ],
+  "answer": "The chair is heavier. Circle it. Check: is the circled thing really heavier?",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M107 24h14v146h-14z", "o"], ["paint", "M107 24h14v80h-14z", "o"], ["paint", "M107 94h100v16h-100z", "o"], ["paint", "M193 110h14v60h-14z", "o"], ["paint", "M393 95h147v30h-147z", "y"], ["paint", "M393 95h18v30h-18z", "r"], ["paint", "M540 95L573 110L540 125z", "o"], ["t", 157.0, 200, "chair", "k", 26], ["t", 483.0, 200, "pencil", "k", 26], ["ring", 11.0, 10, 292.0, 210, "r"]]}]}
  }
 }

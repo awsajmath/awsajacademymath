@@ -27,6 +27,7 @@
   "620e3d1d56": "I start from a *friendly* %: / 50% or 100%. | 65% = 50% + [15%]. / 65% = 100% − [35%].",
   "b11884d021": "I work out *each side*. / Is it 60%? | [True], [false], [true]. / 100 − 30 is [70], not 60.",
   "88ac092d06": "The bar has 10 parts. / Each part is *10%*. | 6 parts is [60%], not 6%. / Dana is [not right].",
-  "3621980029": "The whole bar is *100%*. / 1 part is [25]%. | 3 parts are shaded: [75]%. / Not shaded: / 100% − 75% = [25]%."
+  "3621980029": "The whole bar is *100%*. / 1 part is [25]%. | 3 parts are shaded: [75]%. / Not shaded: / 100% − 75% = [25]%.",
+  "00002f53cd": "All the students are 100%. / Take away the car part. | walk [50]%, bus [30]%"
  }
 }

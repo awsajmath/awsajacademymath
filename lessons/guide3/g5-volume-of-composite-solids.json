@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Find the volume of A. Then find what is left.",
+   "ask": "What is 4 × 3 × 2?",
    "look_for": {
-    "right": "Bottom prism: 4 × 3 × 2 = 24 cm³",
-    "mistake": "Guesses without looking at the picture."
+    "right": "B is 5 cm by 3 cm by 2 cm · B is 6 cm by 5 cm by 1 cm. The volume of B is 30 cm³.",
+    "mistake": "Makes the volume of B 54 cm³."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How tall is the top prism in 6?",
    "look_for": {
-    "right": "1: 8 + 4 = 12 cubes · 2: 12 + 6 = 18 cm³ · 3: 8 + 8 = 16 cm³ · 4: 60 + 40 = 100 cm³ · 5: 40 + 30 = 70 m³ · 6: 24 + 18 = 42 cm³",
+    "right": "1: 8 + 4 = 12 cubes · 2: 12 + 6 = 18 cm³ · 3: 8 + 8 = 16 cm³ · 4: 60 + 40 = 100 cm³ · 5: 40 + 30 = 70 m³ · 6: B is 5 cm by 3 cm by 2 cm · B is 6 cm by 5 cm by 1 cm. The volume of B is 30 cm³.",
     "mistake": "Writing 8 cm³ for 3: finds only one prism."
    }
   },
@@ -206,6 +206,15 @@
    "look_for": {
     "right": "78 cm³ (A: 4 × 3 × 5 = 60, B: 3 × 3 × 2 = 18)",
     "mistake": "Writes 60 cm³: finds only the tall prism A."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Find the volume of each prism first.",
+   "ask": "What is 3 × 3 × 2?",
+   "look_for": {
+    "right": "A and B: 48 cm³ · B and C: 46 cm³. Only these 2 ways work. The volumes are 18, 30, 16, 40.",
+    "mistake": "Adds the lengths, not the volumes."
    }
   }
  ]

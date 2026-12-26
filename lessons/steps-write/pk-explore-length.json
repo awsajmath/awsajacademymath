@@ -406,5 +406,23 @@
    ]
   },
   "note": "Any 2 worms are right when one goes clearly farther from end to end."
+ },
+ "youdo-4": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Look around the room.",
+   "A ruler is long. Draw it.",
+   "A clip is short. Draw it.",
+   "So the ruler is long and the clip is short."
+  ],
+  "why": "We see long and short when we compare 2 things.",
+  "say": [
+   "Look around our classroom.",
+   "Put the 2 things together.",
+   "The ruler is long",
+   "and the clip is short."
+  ],
+  "answer": "The ruler is long and the clip is short. A table and a crayon also work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M19 88h270v56h-270z", "y"], ["paint", "M46 88L46 112", "y"], ["paint", "M73 88L73 112", "y"], ["paint", "M100 88L100 112", "y"], ["paint", "M127 88L127 112", "y"], ["paint", "M154 88L154 122", "y"], ["paint", "M181 88L181 112", "y"], ["paint", "M208 88L208 112", "y"], ["paint", "M235 88L235 112", "y"], ["paint", "M262 88L262 112", "y"], ["path", "M467 104H505a12 12 0 0 1 0 24H457a18 18 0 0 1 0 -36H505", "b"]]}]}
  }
 }

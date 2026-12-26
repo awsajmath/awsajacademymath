@@ -140,20 +140,21 @@
   "note": "The lengths are only in the picture, and the guide's teaching point is cut off at a \"<\" sign. The order B, A, C is from the key."
  },
  "youdo-6": {
-  "goal": "We find: the heights in order, tallest first.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "They stand on the same floor.",
-   "A is 50, B is 70, C is 20.",
-   "70 is the greatest. 20 is the least.",
-   "So the order is B, A, C."
+   "Longer than 8 cm: start at 9.",
+   "Shorter than 12 cm: stop at 11.",
+   "So line B could be 9, 10 or 11 cm."
   ],
-  "why": "On the same floor, the greatest height is the tallest.",
+  "why": "The length must fit both rules.",
   "say": [
-   "I find the tallest first.",
-   "The order is B, A, C."
+   "Look at the ruler between 8",
+   "and 12.",
+   "Line B could be 9,",
+   "10 or 11 cm."
   ],
-  "answer": "The order is B, A, C.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "answer": "9, 10 and 11. Do not count 8 and 12.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Line B could be ? cm."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Line B could be ? cm."]}], [{"k": "own"}, {"k": "eq", "rows": ["Line B could be ? cm."]}], [{"k": "own", "marks": [["dot", 377.2, 70, "r"], ["dot", 415.3333333333333, 70, "r"], ["dot", 453.46666666666664, 70, "r"]]}, {"k": "eq", "rows": ["Line B could be ? cm."]}]]}
  },
  "exit-0": {
   "goal": "We find: <, > or = for 11 cm and 7 cm.",
@@ -296,23 +297,21 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "youdo-7": {
-  "boxes": ["longer", "longer"],
-  "goal": "We find: the words that show why Jaber is wrong.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Jaber compares 8 and 10, but the units are not the same.",
-   "1 m = 100 cm. A meter is longer than a centimeter.",
-   "10 cm is less than 100 cm. It is less than 1 m.",
-   "8 m is more than 1 m.",
-   "So write longer, then longer: 8 m is longer than 10 cm."
+   "Draw line A: 9 cm.",
+   "B is 2 cm shorter: 7 cm.",
+   "Draw line B: 7 cm.",
+   "So 9 cm > 7 cm."
   ],
-  "why": "Look at the units first. A meter is much longer than a centimeter.",
+  "why": "The longer line has the greater number.",
   "say": [
-   "Look at the units first.",
-   "A meter is longer than a centimeter.",
-   "8 m is longer than 10 cm."
+   "Draw A first.",
+   "Measure it.",
+   "A 9 cm > B 7 cm"
   ],
-  "answer": "A meter is longer than a centimeter. So 8 m is longer than 10 cm.",
-  "keep": [0, 1, {"k": "gk", "p": [["bar", [["1 m", [[100, "100 cm", "g"]]], ["10 cm", [[10, "", "r"]]]]]]}, {"k": "gk", "p": [["bar", [["8 m", [[8, "8 m", "g"]]], ["1 m", [[1, "1 m", "b"]]]]]]}, {"k": "gk", "p": [["bar", [["8 m", [[800, "8 m", "g"]]], ["10 cm", [[10, "", "r"]]]]], ["eq", "A meter is {b:longer} than a centimeter.", 26], ["eq", "8 m is {b:longer} than 10 cm.", 26]]}]
+  "answer": "A 9 cm > B 7 cm. Check with a ruler. A is 2 cm longer than B.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A 9 cm > B ? cm"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A 9 cm > B ? cm"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["line", 140, 90, 500, 90, "r"], ["line", 140, 190, 420, 190, "b"], ["t", 116, 90, "A", "r", 30], ["t", 116, 190, "B", "b", 30], ["t", 320, 56, "9 cm", "r", 28], ["t", 280, 156, "7 cm", "b", 28]]}, {"k": "eq", "rows": ["A 9 cm > B 7 cm"]}]]}
  },
  "warm-2": {
   "goal": "We find: < or > for 41 and 19.",

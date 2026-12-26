@@ -223,19 +223,20 @@
   "keep": [0, {"k": "gk", "p": [["bar", [["1 yard", [[3, "1 yard", "r"]]], ["feet", [[1, "1 foot", "b"], [1, "1 foot", "b"], [1, "1 foot", "b"]]]]]]}, {"k": "gk", "p": [["bar", [["yards", [[3, "1 yard", "r"], [3, "1 yard", "r"]]], ["feet", [[1, "1", "b"], [1, "2", "b"], [1, "3", "b"], [1, "4", "b"], [1, "5", "b"], [1, "6", "b"]]]]], ["eq", "3 + 3 = 6", 34]]}, {"k": "gk", "p": [["bar", [["yards", [[3, "1 yard", "r"], [3, "1 yard", "r"]]], ["feet", [[1, "1", "b"], [1, "2", "b"], [1, "3", "b"], [1, "4", "b"], [1, "5", "b"], [1, "6", "b"]]]]], ["opt", [["bigger", "now"], "smaller"]]]}]
  },
  "youdo-7": {
-  "goal": "We find: which is longer, 3 feet or 1 yard.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Change 1 yard to feet: 1 yard = 3 feet.",
-   "Compare 3 feet and 3 feet.",
-   "So circle the same."
+   "Find 2 inches on the ruler. It is about 5 cm.",
+   "The line must be longer than 5 cm.",
+   "It must be shorter than 8 cm.",
+   "So a 6 cm line works."
   ],
-  "why": "1 yard is 3 feet long, and the 2 bars match.",
+  "why": "An inch is longer than a centimeter.",
   "say": [
-   "1 yard is 3 feet.",
-   "3 feet and 3 feet.",
-   "They are the same."
+   "2 inches is about 5 cm.",
+   "My line is 6 cm long."
   ],
-  "answer": "They are the same: 3 feet = 1 yard."
+  "answer": "My line is 6 cm long. 2 inches is about 5 cm. 6 or 7 cm works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["My line is ? cm long."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["My line is ? cm long."]}], [{"k": "own"}, {"k": "eq", "rows": ["My line is ? cm long."]}], [{"k": "own"}, {"k": "eq", "rows": ["My line is ? cm long."]}], [{"k": "own", "marks": [["line", 134.0, 139.0, 506.0, 139.0, "r"], ["line", 134.0, 128.0, 134.0, 150.0, "r"], ["line", 506.0, 128.0, 506.0, 150.0, "r"], ["t", 320.0, 103.0, "6 cm", "k", 28]]}, {"k": "eq", "rows": ["My line is 6 cm long."]}]]}
  },
  "ido-0": {
   "goal": "We find: the length of the ribbon in small cubes and in big cubes.",
@@ -473,33 +474,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the length of the ribbon in feet.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The ribbon is 12 inches long.",
-   "A foot ruler is 12 inches long.",
-   "The ribbon and the ruler are the same length.",
-   "So 12 inches = 1 foot. The ribbon is 1 foot long."
+   "Put the units in order: centimeter, inch, foot, yard.",
+   "Pick 2 units: foot and inch.",
+   "The foot is longer.",
+   "So 1 foot > 1 inch."
   ],
-  "why": "A foot is a bigger unit. 12 inches fit in it.",
+  "why": "Each unit has its own length.",
   "say": [
-   "The ribbon is 12 inches.",
-   "12 inches make 1 foot."
+   "A foot is 12 inches,",
+   "so a foot is longer.",
+   "1 foot > 1 inch"
   ],
-  "answer": "Mariam's ribbon is 1 foot long.",
-  "pic": {
-   "fp": "1tg5ovi",
-   "make": [
-    ["Take a ruler with 12 inches. This ruler is called a foot ruler.", {"k": "rule", "hi": 12, "unit": "in"}],
-    ["Put Mariam's ribbon on the ruler. One end is at 0.", {"k": "rule", "hi": 12, "unit": "in", "obj": [0, 12, "ribbon"]}],
-    ["Look at the other end. How many foot rulers do you need for the ribbon?", {"k": "rule", "hi": 12, "unit": "in", "obj": [0, 12, "ribbon"], "mark": [[12, "end"]]}]
-   ],
-   "see": [
-    ["Look at Mariam's ribbon and the ruler.", {"k": "own"}],
-    ["The ribbon starts at 0 and ends at 12. It is 12 inches long.", {"k": "own", "marks": [["ring", 6, 52, 24, 45], ["ring", 387, 52, 30, 45]]}],
-    ["This ruler is a foot ruler: 12 inches from end to end. Look at both together.", {"k": "own", "marks": [["path", "M18,4 H402 V74 H18 Z", "r"]]}],
-    ["So count the foot rulers under the ribbon. Write the length in feet.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["12 inches = ? foot"]}]]
-   ]
-  }
+  "answer": "1 foot > 1 inch · 1 yard > 1 foot · 1 inch > 1 centimeter. Order: centimeter, inch, foot, yard. There are 6 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["1 foot > 1 inch", "1 yard > 1 foot", "1 inch > 1 centimeter"]}]]}
  },
  "exit-0": {
   "goal": "We find: the length of the brush in inches and in centimeters.",

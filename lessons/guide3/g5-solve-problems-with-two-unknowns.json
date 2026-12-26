@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Choose the ruler. Then find the pen.",
+   "ask": "How much do 2 rulers cost?",
    "look_for": {
-    "right": "2 parts = 240 g, 1 part = 120 g: box 120 g, bag 360 g, total 480 g",
-    "mistake": "Guesses without looking at the picture."
+    "right": "Pen QR 2, ruler QR 5 · pen QR 4, ruler QR 4 · pen QR 8, ruler QR 2. The ruler can be QR 1 to QR 5.",
+    "mistake": "Counts only 1 ruler."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How many parts is 240 g?",
    "look_for": {
-    "right": "1: 12; 6; 11 · 2: 8; 8; 16 · 3: 40 − 12 = 28, 28 ÷ 2 = 14: 14 and 26 · 4: 2 parts = 240 g, 1 part = 120 g: box 120 g, bag 360 g, total 480 g",
+    "right": "1: 12; 6; 11 · 2: 8; 8; 16 · 3: 40 − 12 = 28, 28 ÷ 2 = 14: 14 and 26 · 4: Pen QR 2, ruler QR 5 · pen QR 4, ruler QR 4 · pen QR 8, ruler QR 2. The ruler can be QR 1 to QR 5.",
     "mistake": "Writes 20 and 32 for 3: halves 40 first, then adds the 12."
    }
   },
@@ -228,11 +228,11 @@
   },
   {
    "n": 26,
-   "say": "The difference is 56.",
-   "ask": "What is 184 − 56?",
+   "say": "p is 1 part. How many parts are there in all?",
+   "ask": "If q is 2 times p, how many equal parts?",
    "look_for": {
-    "right": "184 − 56 = 128, 128 ÷ 2 = 64: y = 64, x = 120",
-    "mistake": "Writing x = 64 and y = 120: swaps them."
+    "right": "Q is 2 times p: p = 20, q = 40 · q is 3 times p: p = 15, q = 45 · q is 5 times p: p = 10, q = 50. p and q add to 60. Also 4 times: 12 and 48.",
+    "mistake": "Divides 60 by 2, not by 3 parts."
    }
   },
   {

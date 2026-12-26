@@ -28,6 +28,8 @@
   "01ae2f9183": "Give the fact: 5 × 7 = 35 is written. Student adds 1 more 7 and counts the rows.",
   "debe0598e2": "Prerequisite first: 2 × 8 = 16 alone. Then ask, did Yousef add 2 or 16?",
   "3108108699": "Smaller: 2 weeks first (7, 14). Then 3 weeks.",
-  "6df4ecbe24": "Give the first step: 5 × 11 = 55 is written. Student finds 2 × 11, adds, then divides."
+  "6df4ecbe24": "Give the first step: 5 × 11 = 55 is written. Student finds 2 × 11, adds, then divides.",
+  "e47275e71e": "Give the first number. The student finds the rest, then tries a different first number.",
+  "e10f874d26": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

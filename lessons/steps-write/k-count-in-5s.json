@@ -300,39 +300,21 @@
   "answer": "We say 30, so the answer is b) 30."
  },
  "youdo-6": {
-  "goal": "We find: the 5s on the 1 to 30 square.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Count 5 numbers. Color the last one: 5.",
-   "Count 5 more. Color the last one.",
-   "Keep going. Stop at 30.",
-   "So we color 5, 10, 15, 20, 25 and 30."
+   "Start with 15.",
+   "Count on 5: 20.",
+   "Count on 5: 25.",
+   "So I count 15, 20, 25."
   ],
-  "why": "Each colored number is 5 more than the one before.",
+  "why": "The 5s end in 5 or 0.",
   "say": [
-   "I color every 5th number.",
-   "5, 10, 15, 20, 25, 30."
+   "Find a number we say",
+   "in 5s. Then find the next.",
+   "15, 20, 25"
   ],
-  "answer": "We color 5, 10, 15, 20, 25 and 30.",
-  "pic": {
-   "fp": "193l1ld",
-   "make": [
-    ["Make a stick of 5 cubes. Lay it on 1 to 5.", {"k": "gk", "p": [["hs", 1, 30, {"m": {"1": "r", "2": "r", "3": "r", "4": "r", "5": "r"}}]]}],
-    ["Lay a new stick on the next 5 numbers.", {"k": "gk", "p": [["hs", 1, 30, {"m": {"1": "r", "2": "r", "3": "r", "4": "r", "5": "r", "6": "b", "7": "b", "8": "b", "9": "b", "10": "b"}}]]}],
-    ["Keep laying sticks. Look at the last number under each.", {"k": "gk", "p": [["hs", 1, 30, {"m": {"1": "r", "2": "r", "3": "r", "4": "r", "5": "r", "6": "b", "7": "b", "8": "b", "9": "b", "10": "b", "11": "r", "12": "r", "13": "r", "14": "r", "15": "r"}}]]}]
-   ],
-   "see": [
-    ["Start at 1. Count 5 numbers. Stop.", {"k": "own", "marks": [["path", "M4,4 h230 v46 h-230 Z", "b"]]}],
-    ["Color the last one. Count 5 more. Stop.", {"k": "own", "marks": [["fill", 189, 5, 44, 44, "o"], ["t", 211, 27, "5", "k", 30], ["path", "M4,4 h230 v46 h-230 Z", "b"], ["path", "M234,4 h230 v46 h-230 Z", "b"]]}],
-    ["Count 5 more each time. Color the last one.", {"k": "own", "marks": [["fill", 189, 5, 44, 44, "o"], ["t", 211, 27, "5", "k", 30], ["fill", 419, 5, 44, 44, "o"], ["t", 441, 27, "10", "k", 30], ["fill", 189, 51, 44, 44, "o"], ["t", 211, 73, "15", "k", 30], ["path", "M4,4 h230 v46 h-230 Z", "b"], ["path", "M234,4 h230 v46 h-230 Z", "b"], ["path", "M4,50 h230 v46 h-230 Z", "b"]]}],
-    ["So color every 5th number. Stop at 30.", {"k": "own", "marks": [["fill", 189, 5, 44, 44, "o"], ["t", 211, 27, "5", "k", 30], ["fill", 419, 5, 44, 44, "o"], ["t", 441, 27, "10", "k", 30], ["fill", 189, 51, 44, 44, "o"], ["t", 211, 73, "15", "k", 30]]}]
-   ],
-   "write": [
-    {"k": "own", "marks": [["fill", 189, 5, 44, 44, "o"], ["t", 211, 27, "5", "k", 30], ["path", "M4,4 h230 v46 h-230 Z", "b"]]},
-    {"k": "own", "marks": [["fill", 189, 5, 44, 44, "o"], ["t", 211, 27, "5", "k", 30], ["fill", 419, 5, 44, 44, "o"], ["t", 441, 27, "10", "k", 30], ["path", "M4,4 h230 v46 h-230 Z", "b"], ["path", "M234,4 h230 v46 h-230 Z", "b"]]},
-    {"k": "own", "marks": [["fill", 189, 5, 44, 44, "o"], ["t", 211, 27, "5", "k", 30], ["fill", 419, 5, 44, 44, "o"], ["t", 441, 27, "10", "k", 30], ["fill", 189, 51, 44, 44, "o"], ["t", 211, 73, "15", "k", 30], ["path", "M4,4 h230 v46 h-230 Z", "b"], ["path", "M234,4 h230 v46 h-230 Z", "b"], ["path", "M4,50 h230 v46 h-230 Z", "b"]]},
-    {"k": "own", "marks": [["fill", 189, 5, 44, 44, "o"], ["t", 211, 27, "5", "k", 30], ["fill", 419, 5, 44, 44, "o"], ["t", 441, 27, "10", "k", 30], ["fill", 189, 51, 44, 44, "o"], ["t", 211, 73, "15", "k", 30], ["fill", 419, 51, 44, 44, "o"], ["t", 441, 73, "20", "k", 30], ["fill", 189, 97, 44, 44, "o"], ["t", 211, 119, "25", "k", 30], ["fill", 419, 97, 44, 44, "o"], ["t", 441, 119, "30", "k", 30]]}
-   ]
-  }
+  "answer": "15, 20, 25 · 20, 25, 30. Counting back is right too: 25, 20, 15.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["15, ?, ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["15, ?, ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["15, 20, ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["15, 20, 25", "20, 25, 30"]}]]}
  },
  "youdo-7": {
   "goal": "We find: how many fingers on 5 hands?",
@@ -468,5 +450,22 @@
   "answer": "False. After 20 comes 25.",
   "pic": {"fp": "1fx7nf4", "first": true, "make": [["Make 2 groups of 5 cubes. This is 10.", {"k": "grp", "n": 2, "each": 5, "as": "cube", "names": ["5", "10"]}], ["Put 5 more each time. Count on: 15, 20.", {"k": "grp", "n": 4, "each": 5, "as": "cube", "names": ["5", "10", "15", "20"]}], ["Put 5 more. Is it 24?", {"k": "grp", "n": 5, "each": 5, "as": "cube", "names": ["5", "10", "15", "20", "?"]}]], "see": [["Read Jassim's numbers.", {"k": "gk", "p": [["row", ["t", "Jassim", "k", 26], ["trk", ["10", "15", "20", "24"]], {"gap": 20}]]}], ["Start at 10. Jump 5 each time.", {"k": "gk", "p": [["row", ["t", "Jassim", "k", 26], ["trk", ["10", "15", "20", "24"]], {"gap": 20}], ["row", ["t", "Count", "b", 26], ["trk", ["10", "15", "20", "?"], {"j": "+5"}], {"gap": 28}]]}], ["What is 5 more than 20? Is it 24?", {"k": "gk", "p": [["row", ["t", "Jassim", "k", 26], ["trk", ["10", "15", "20", "24"], {"now": [3]}], {"gap": 20}], ["row", ["t", "Count", "b", 26], ["trk", ["10", "15", "20", "?"], {"j": "+5"}], {"gap": 28}]]}], ["So circle True or False.", {"k": "gk", "p": [["row", ["t", "Jassim", "k", 26], ["trk", ["10", "15", "20", "24"]], {"gap": 20}], ["row", ["t", "Count", "b", 26], ["trk", ["10", "15", "20", "?"], {"j": "+5"}], {"gap": 28}], ["opt", ["True", ["False", ""]]]]}]], "write": [{"k": "gk", "p": [["row", ["t", "Jassim", "k", 26], ["trk", ["10", "15", "20", "24"]], {"gap": 20}], ["row", ["t", "Count", "b", 26], ["trk", ["10", "15", "20", "?"], {"j": "+5"}], {"gap": 28}]]}, {"k": "gk", "p": [["row", ["t", "Jassim", "k", 26], ["trk", ["10", "15", "20", "24"]], {"gap": 20}], ["row", ["t", "Count", "b", 26], ["trk", ["10", "15", "20", "25"], {"j": "+5"}], {"gap": 28}]]}, {"k": "gk", "p": [["row", ["t", "Jassim", "k", 26], ["trk", ["10", "15", "20", "24"], {"now": [3]}], {"gap": 20}], ["row", ["t", "Count", "b", 26], ["trk", ["10", "15", "20", "25"], {"j": "+5", "now": 3}], {"gap": 28}]]}, {"k": "gk", "p": [["row", ["t", "Jassim", "k", 26], ["trk", ["10", "15", "20", "24"], {"now": [3]}], {"gap": 20}], ["row", ["t", "Count", "b", 26], ["trk", ["10", "15", "20", "25"], {"j": "+5", "now": 3}], {"gap": 28}], ["opt", ["True", ["False", "now"]]]]}]},
   "ask": "Jassim counts in 5s: 10, 15, 20, 24. Circle True or False: Jassim is right. // {True|*False}"
+ },
+ "youdo-9": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 3 hands.",
+   "Count in 5s: 5, 10, 15.",
+   "So 3 hands have 15 fingers."
+  ],
+  "why": "Each hand has 5 fingers.",
+  "say": [
+   "Draw or trace your hand.",
+   "Count in 5s.",
+   "3 hands.",
+   "15 fingers."
+  ],
+  "answer": "3 hands. 15 fingers. 2 hands have 10 fingers. 4 hands have 20 fingers.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 hands. ? fingers."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 hands. ? fingers."]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M156.7 175.1L156.7 152L148.3 133.1L123.1 112.1L118.9 101.6L127.3 94.25L137.8 98.45L154.6 114.2L154.6 101.6L154.6 51.2L157.75 45.95L161.95 44.9L166.15 45.95L169.3 51.2L169.3 101.6L170.35 101.6L170.35 36.5L173.5 31.25L177.7 30.2L181.9 31.25L185.05 36.5L185.05 101.6L186.1 101.6L186.1 40.7L189.25 35.45L193.45 34.4L197.65 35.45L200.8 40.7L200.8 101.6L201.85 101.6L201.85 61.7L205 56.45L209.2 55.4L213.4 56.45L216.55 61.7L216.55 101.6L217.6 124.7L211.3 152L211.3 175.1z", "o"], ["t", 185, 208, "5", "b", 32], ["paint", "M298.7 175.1L298.7 152L290.3 133.1L265.1 112.1L260.9 101.6L269.3 94.25L279.8 98.45L296.6 114.2L296.6 101.6L296.6 51.2L299.75 45.95L303.95 44.9L308.15 45.95L311.3 51.2L311.3 101.6L312.35 101.6L312.35 36.5L315.5 31.25L319.7 30.2L323.9 31.25L327.05 36.5L327.05 101.6L328.1 101.6L328.1 40.7L331.25 35.45L335.45 34.4L339.65 35.45L342.8 40.7L342.8 101.6L343.85 101.6L343.85 61.7L347 56.45L351.2 55.4L355.4 56.45L358.55 61.7L358.55 101.6L359.6 124.7L353.3 152L353.3 175.1z", "o"], ["t", 327, 208, "10", "b", 32], ["paint", "M440.7 175.1L440.7 152L432.3 133.1L407.1 112.1L402.9 101.6L411.3 94.25L421.8 98.45L438.6 114.2L438.6 101.6L438.6 51.2L441.75 45.95L445.95 44.9L450.15 45.95L453.3 51.2L453.3 101.6L454.35 101.6L454.35 36.5L457.5 31.25L461.7 30.2L465.9 31.25L469.05 36.5L469.05 101.6L470.1 101.6L470.1 40.7L473.25 35.45L477.45 34.4L481.65 35.45L484.8 40.7L484.8 101.6L485.85 101.6L485.85 61.7L489 56.45L493.2 55.4L497.4 56.45L500.55 61.7L500.55 101.6L501.6 124.7L495.3 152L495.3 175.1z", "o"], ["t", 469, 208, "15", "b", 32]]}, {"k": "eq", "rows": ["3 hands. 15 fingers."]}]]}
  }
 }

@@ -22,6 +22,8 @@
   "24c6b548c4": "Parts change places / in *add* facts, / not in subtract facts. | 13 − 4 = [9]. / The whole comes first. / I circle [No].",
   "9229127c65": "The *whole* is / the parts together. | 4 and 8 / make [12]. / 4 + 8 = [12].",
   "b698c88c6e": "*Same 3 numbers*, 4 facts. / Subtract starts / with the whole. | 9 + 10 = [19]. / 19 − 10 = [9].",
-  "5b2c955993": "The *whole* is on top. / The parts change places. | 11 + 6 = [17]. / [17] − 11 = [6]. / [17] − 6 = [11]."
+  "5b2c955993": "The *whole* is on top. / The parts change places. | 11 + 6 = [17]. / [17] − 11 = [6]. / [17] − 6 = [11].",
+  "cb661c9c02": "Put the *whole* first when you subtract. | 10 + [6] / = [16] · [16] − 10 = [6]",
+  "b4287d782d": "Use the same 3 numbers. | [3] + [5] = [8]"
  }
 }

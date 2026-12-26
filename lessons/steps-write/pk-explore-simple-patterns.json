@@ -497,28 +497,22 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: how the stripes go on.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Point to each stripe. What color is it?",
-   "Red, white, red, white. What comes next?",
-   "So color the 3 gray stripes red."
+   "Color the first T-shirt red, white, red, white.",
+   "Pick new colors: blue and yellow.",
+   "Color the second T-shirt blue, yellow, blue, yellow.",
+   "So both are striped, but the colors are different."
   ],
-  "why": "The pattern is red, white, again and again.",
+  "why": "The colors change, but it is still a striped pattern.",
   "say": [
-   "Red, white, red, white.",
-   "Red comes next."
+   "Pick 2 colors.",
+   "Take turns with them.",
+   "Both are striped,",
+   "but the colors are different."
   ],
-  "answer": "All 3 gray stripes are red now.",
-  "pic": {
-   "fp": "1wqoybs",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, -4, 376, 204]},
-    {"k": "own", "crop": [-4, -4, 376, 204], "marks": [["ring", 159, 1, 50, 176], ["t", 184, 89.0, "?", "k", 36]]},
-    {"k": "own", "crop": [-4, -4, 376, 204], "marks": [["paint", "M164 4h40v170h-40Z", "r", 1], ["paint", "M244 4h40v170h-40Z", "r", 1], ["paint", "M324 4h32a8 8 0 0 1 8 8v154a8 8 0 0 1 -8 8h-32Z", "r", 1]]}
-   ]
-  }
+  "answer": "Both are striped, but the colors are different. Any colors work if the colors take turns.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M68 8H116Q160 48 204 8H252V38H68z", "r"], ["paint", "M68 68h184v30h-184z", "r"], ["paint", "M68 128h184v30h-184z", "r"], ["paint", "M388 8H436Q480 48 524 8H572V38H388z", "b"], ["paint", "M388 38h184v30h-184z", "y"], ["paint", "M388 68h184v30h-184z", "b"], ["paint", "M388 98h184v30h-184z", "y"], ["paint", "M388 128h184v30h-184z", "b"], ["paint", "M388 158h184v30h-184z", "y"]]}]}
  },
  "youdo-8": {
   "goal": "We find: how the stripes go on.",
@@ -543,5 +537,21 @@
     {"k": "own", "crop": [-4, -4, 456, 184], "marks": [["paint", "M164 4h40v150h-40Z", "r", 1], ["paint", "M244 4h40v150h-40Z", "r", 1], ["paint", "M324 4h40v150h-40Z", "r", 1], ["paint", "M404 4h32a8 8 0 0 1 8 8v134a8 8 0 0 1 -8 8h-32Z", "r", 1]]}
    ]
   }
+ },
+ "youdo-9": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Pick stripes. Draw stripes on the first T-shirt.",
+   "Pick spots. Draw spots on the second T-shirt.",
+   "So one is striped and one is spotted."
+  ],
+  "why": "There are many kinds of pattern.",
+  "say": [
+   "Pick a pattern.",
+   "Pick a new one next.",
+   "One is striped and one is spotted."
+  ],
+  "answer": "One is striped and one is spotted. Check, flower and star patterns also work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M68 38h184v30h-184z", "r"], ["paint", "M68 98h184v30h-184z", "r"], ["paint", "M68 158h184v30h-184z", "r"], ["paint", "M406 44a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "b"], ["paint", "M526 44a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "b"], ["paint", "M466 68a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "b"], ["paint", "M406 104a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "b"], ["paint", "M526 104a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "b"], ["paint", "M466 128a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "b"], ["paint", "M406 162a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "b"], ["paint", "M526 162a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "b"]]}]}
  }
 }

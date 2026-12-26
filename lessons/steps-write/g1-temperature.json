@@ -261,22 +261,20 @@
   "keep": [{"k": "gk", "p": [["opt", ["a) 25 °C", "b) 9 °C", "c) 31 °C"]]]}, 0, 1, {"k": "gk", "p": [["nl", 0, 40, 1, {"m": {"9": "b", "25": "r", "31": "g"}, "l": [0, 20, 40]}], ["opt", ["a) 25 °C", "b) 9 °C", "c) 31 °C"]]]}, {"k": "gk", "p": [["nl", 0, 40, 1, {"m": {"9": "b", "25": "r", "31": "g"}, "l": [0, 20, 40]}], ["opt", ["a) 25 °C", ["b) 9 °C", "now"], "c) 31 °C"]]]}]
  },
  "youdo-6": {
-  "goal": "We find: how much warmer Doha is than London.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Doha is 32 °C. London is 14 °C.",
-   "From 14 to 20 is 6.",
-   "From 20 to 32 is 12.",
-   "6 + 12 = 18.",
-   "So Doha is 18 °C warmer."
+   "Pick 20 °C for A.",
+   "B is 10 °C warmer: 20 + 10 = 30.",
+   "Color A up to 20 and B up to 30.",
+   "So A is 20 °C and B is 30 °C."
   ],
-  "why": "The gap from 14 to 32 is 18.",
+  "why": "When it gets warmer, the red line goes up.",
   "say": [
-   "14 to 20 is 6.",
-   "20 to 32 is 12.",
-   "32 − 14 = 18."
+   "Warmer means a bigger number.",
+   "A 20 °C · B 30 °C"
   ],
-  "answer": "Doha is 18 °C warmer than London.",
-  "keep": [2, 3, 3, 3, {"k": "gk", "p": [["bar", [["Doha", [[32, "32", "r"]]], ["London", [[14, "14", "b"], [18, "18", "g"]]]]], ["eq", "32 − 14 = {b:18} °C", 36]]}]
+  "answer": "A 20 °C · B 30 °C. Check: B is 10 more than A.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A 20 °C · B ? °C"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A 20 °C · B ? °C"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M286 49H83.17A23 23 0 1 0 83.17 67H286z", "r"], ["paint", "M374 199H83.17A23 23 0 1 0 83.17 217H374z", "r"]]}, {"k": "eq", "rows": ["A 20 °C · B 30 °C"]}]]}
  },
  "pre-0": {
   "goal": "We find: the missing number in 10, 20, 30, ?, 50.",
@@ -550,5 +548,22 @@
   "answer": "The new temperature is 19 °C.",
   "ask": "It is 13 °C. It gets 6 °C warmer. Find the new temperature. [19] °C",
   "pic": {"fp": "r6612o", "first": true, "make": [["Make a paper thermometer. Color it red up to 13.", {"k": "gk", "p": [["thm", 10, 20, 1, 13, {}]]}], ["It gets 6 °C warmer. Color up 6 more marks.", {"k": "gk", "p": [["thm", 10, 20, 1, 13, {"to": 19}]]}]], "see": [["Find 13 on the number line. Warmer means the number goes up.", {"k": "gk", "p": [["nl", 10, 20, 1, {"l": 1, "j": [], "m": {"13": "r"}}]]}], ["Jump on 6, one at a time. Count 1, 2, 3, 4, 5, 6.", {"k": "gk", "p": [["nl", 10, 20, 1, {"l": 1, "j": [[13, 14, "1", 1], [14, 15, "2", 1], [15, 16, "3", 1], [16, 17, "4", 1], [17, 18, "5", 1], [18, 19, "6", 1]], "m": {"13": "r", "19": "?"}}]]}], ["So write the number where you land.", {"k": "gk", "p": [["nl", 10, 20, 1, {"l": 1, "j": [[13, 19, "+6", 1]], "m": {"13": "r", "19": "?"}}], ["eq", "13 + 6 = [?]", 36]]}]], "write": [{"k": "gk", "p": [["nl", 10, 20, 1, {"l": 1, "j": [], "m": {"13": "r"}}]]}, {"k": "gk", "p": [["nl", 10, 20, 1, {"l": 1, "j": [[13, 14, "1", 1], [14, 15, "2", 1], [15, 16, "3", 1], [16, 17, "4", 1], [17, 18, "5", 1], [18, 19, "6", 1]], "m": {"13": "r"}}]]}, {"k": "gk", "p": [["nl", 10, 20, 1, {"l": 1, "j": [[13, 19, "+6", 0]], "m": {"13": "r", "19": "b"}}], ["eq", "13 + 6 = [19] °C", 36]]}]}
+ },
+ "youdo-10": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "1 mark is 2 °C.",
+   "Start at 10. The next mark is 12.",
+   "Count in 2s: 14, 16, 18.",
+   "So stop there. The next mark is 20."
+  ],
+  "why": "Every mark is worth the same, so we count in 2s.",
+  "say": [
+   "Each mark is 2.",
+   "Start at 10.",
+   "12, 14, 16, 18 °C"
+  ],
+  "answer": "12, 14, 16, 18 °C. There are 4 temperatures. 11 °C is not on a mark.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?, ?, ?, ? °C"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?, ?, ?, ? °C"]}], [{"k": "own"}, {"k": "eq", "rows": ["12, ?, ?, ? °C"]}], {"k": "own"}, [{"k": "own", "marks": [["arrow", 374.0, 40, 374.0, 72, "r"], ["t", 374.0, 20, "12", "r", 28], ["arrow", 418.0, 40, 418.0, 72, "r"], ["t", 418.0, 20, "14", "r", 28], ["arrow", 462.0, 40, 462.0, 72, "r"], ["t", 462.0, 20, "16", "r", 28], ["arrow", 506.0, 40, 506.0, 72, "r"], ["t", 506.0, 20, "18", "r", 28]]}, {"k": "eq", "rows": ["12, 14, 16, 18 °C"]}]]}
  }
 }

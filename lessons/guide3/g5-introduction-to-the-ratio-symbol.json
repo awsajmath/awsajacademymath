@@ -165,15 +165,24 @@
   },
   {
    "n": 19,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is A to B to C?",
+   "say": "The first word goes with the first number.",
+   "ask": "How many are red? How many are blue?",
    "look_for": {
-    "right": "1: 5 : 3 · 2: 2 : 7 · 3: 1 : 4 · 4: 2 : 4 : 1 · 5: True · False (4 : 6) · True",
-    "mistake": "Writing the amounts in the wrong order."
+    "right": "Red : blue = 5 : 4 blue : red = 4 : 5 · red : blue = 7 : 2 blue : red = 2 : 7. Also 6 : 3 and 8 : 1.",
+    "mistake": "Writes the 2 numbers in the wrong order."
    }
   },
   {
    "n": 20,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is A to B to C?",
+   "look_for": {
+    "right": "1: 5 : 3 · 2: 2 : 7 · 3: 1 : 4 · 4: 2 : 4 : 1 · 5: True · False (4 : 6) · True · 6: Red : blue = 5 : 4 blue : red = 4 : 5 · red : blue = 7 : 2 blue : red = 2 : 7. Also 6 : 3 and 8 : 1.",
+    "mistake": "Writing the amounts in the wrong order."
+   }
+  },
+  {
+   "n": 21,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is yellow to red?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Each step adds 3 boats and 4 cars.",
    "ask": "How many cars go with 12 boats?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Multiply both numbers by the same amount.",
    "ask": "Which ratios are the same as 1 : 2?",
    "look_for": {
@@ -200,12 +209,12 @@
    }
   },
   {
-   "n": 23,
-   "say": "The 3 in the ratio stands for the red pens.",
-   "ask": "How many blue pens are there?",
+   "n": 24,
+   "say": "1 group is 3 red and 5 blue.",
+   "ask": "How many pens are in 2 groups?",
    "look_for": {
-    "right": "15 ÷ 3 = 5 groups. 5 × 5 = 25 blue pens.",
-    "mistake": "Writes 17: adds 2 to 15 because 5 is 2 more than 3."
+    "right": "3 red and 5 blue · 6 red and 10 blue · 9 red and 15 blue. 12 red and 20 blue make 32. That is too many.",
+    "mistake": "Adds 1 to both numbers: 4 red and 6 blue."
    }
   }
  ]

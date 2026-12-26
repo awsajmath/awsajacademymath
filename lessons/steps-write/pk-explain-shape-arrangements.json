@@ -224,28 +224,22 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: where to draw the triangle.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Find the square.",
-   "Look up. Where is above?",
-   "So draw a triangle above the square."
+   "Draw a triangle higher up than the square.",
+   "Draw a circle at the side of the square.",
+   "Look at the square to say where they are.",
+   "So the triangle is above and the circle is next to it."
   ],
-  "why": "Above means higher up.",
+  "why": "We use one shape to say where another is.",
   "say": [
-   "Above means higher up.",
-   "Draw 3 sides here."
+   "Put them near the square.",
+   "Say above, below or next to.",
+   "The triangle is above",
+   "and the circle is next to it."
   ],
-  "answer": "The triangle is above the square.",
-  "pic": {
-   "fp": "1fusriw",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-2, -2, 264, 384], "marks": [["ring", 133, 133, 114, 114]], "h": 440},
-    {"k": "own", "crop": [-2, -2, 264, 384], "marks": [["ring", 133, 133, 114, 114], ["arrow", 190, 190, 190, 112, "k"], ["t", 190, 75, "?", "k", 36]], "h": 440},
-    {"k": "own", "crop": [-2, -2, 264, 384], "marks": [["paint", "M145 118L235 118L190 36Z", "r", 1]], "h": 440}
-   ]
-  }
+  "answer": "The triangle is above and the circle is next to it. Any places work. The words must match the drawing.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M265 104L375 104L320 14z", "r"], ["path", "M398 173a52 52 0 1 1 104 0a52 52 0 1 1 -104 0z", "g"]]}]}
  },
  "warm-0": {
   "goal": "We find: how many fingers are up.",
@@ -418,5 +412,23 @@
     {"k": "own", "crop": [-2, -2, 414, 284], "marks": [["path", "M166 22h78a14 14 0 0 1 14 14v78a14 14 0 0 1 -14 14h-78a14 14 0 0 1 -14 -14v-78a14 14 0 0 1 14 -14Z", "b"]]}
    ]
   }
+ },
+ "youdo-4": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw a circle.",
+   "Draw a square next to it.",
+   "Draw a triangle on the other side of the square.",
+   "So the square is between the circle and the triangle."
+  ],
+  "why": "Between means one shape on each side.",
+  "say": [
+   "Draw any other 2 shapes.",
+   "Leave a space for the square.",
+   "The square is between the circle",
+   "and the triangle."
+  ],
+  "answer": "The square is between the circle and the triangle. Any 2 other shapes work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M111 125a54 54 0 1 1 108 0a54 54 0 1 1 -108 0z", "r"], ["path", "M262 68h114v114h-114z", "b"], ["path", "M408 182L532 182L470 68z", "g"]]}]}
  }
 }

@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "How many chose fish?",
+   "say": "360° ÷ 36 = 10° for each child.",
+   "ask": "How many children are more than half of 36?",
    "look_for": {
-    "right": "360 ÷ 60 = 6° each",
-    "mistake": "Guesses without looking at the picture."
+    "right": "Football: 20 children, 200° swimming: 10 children, 100° running: 6 children, 60° · football: 24 children, 240° swimming: 8 children, 80° running: 4 children, 40°. Check: children add to 36. Degrees add to 360.",
+    "mistake": "Writes 20 children as 20°."
    }
   },
   {
@@ -141,7 +141,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How many people chose fish?",
    "look_for": {
-    "right": "1: apple 10/40 = 1/4 , orange 15/40 = 3/8 , pear 10/40 = 1/4 · 2: 360 · 3: swimming 90°, running 80°, basketball 70° · 4: 360 ÷ 60 = 6° each",
+    "right": "1: apple 10/40 = 1/4 , orange 15/40 = 3/8 , pear 10/40 = 1/4 · 2: 360 · 3: swimming 90°, running 80°, basketball 70° · 4: Football: 20 children, 200° swimming: 10 children, 100° running: 6 children, 60° · football: 24 children, 240° swimming: 8 children, 80° running: 4 children, 40°. Check: children add to 36. Degrees add to 360.",
     "mistake": "Writes 96 people for 3: uses the angle as the number of people."
    }
   },
@@ -188,6 +188,15 @@
    "look_for": {
     "right": "350°. The angles must add to 360°.",
     "mistake": "Thinking 350° is close enough."
+   }
+  },
+  {
+   "n": 22,
+   "say": "The full circle is 360°.",
+   "ask": "How much is left after 90°?",
+   "look_for": {
+    "right": "90° + 120° + 100° + 50° = 360°. Check: the 4 angles add to 360°. No 2 are equal.",
+    "mistake": "Makes the 3 angles add to 360° and forgets the 90°."
    }
   }
  ]

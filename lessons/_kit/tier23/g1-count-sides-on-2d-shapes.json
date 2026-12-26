@@ -26,6 +26,7 @@
   "3238d46b1d": "Give the first step: 1 pentagon (5 sticks) is drawn. Student makes 2 more shapes with 10 sticks.",
   "f43d13c166": "Prerequisite first: a square has 4 sides. Count this shape: 6. Ask, is it a square?",
   "50ad8aca5c": "Prerequisite first: a rectangle has 4 sides. Count this shape: 5. Ask, is it a rectangle?",
-  "42f41c2ff5": "Partly done: the 2 short end sides are marked. Student marks the rest and counts."
+  "42f41c2ff5": "Partly done: the 2 short end sides are marked. Student marks the rest and counts.",
+  "9fc1218fd3": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

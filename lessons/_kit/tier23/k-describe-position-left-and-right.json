@@ -27,6 +27,8 @@
   "13f4954238": "Smaller: move the triangle 1 square first. Then 2.",
   "e5d02d88ca": "Smaller: count 1 jump first. Then jump to the dot: 1, 2, 3.",
   "fd0f9dfd42": "Prerequisite first: point to the heart, then the star. Ask, left or right? Then true or false.",
-  "abc4edb396": "Choice of 2: left or right? Point with the right hand on the page. Then circle."
+  "abc4edb396": "Choice of 2: left or right? Point with the right hand on the page. Then circle.",
+  "a1ff6d2d89": "Do 1 way together. Then the student makes a different one.",
+  "fde45b3d73": "Do 1 way together. Then the student makes a different one."
  }
 }

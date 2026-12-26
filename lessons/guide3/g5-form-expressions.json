@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Put the b cubes together. The 3 ones stay.",
+   "ask": "How many b cubes are there in all?",
    "look_for": {
-    "right": "3x + 2",
-    "mistake": "Guesses without looking at the picture."
+    "right": "2b + 3 + 4b = 6b + 3 · 1b + 3 + 5b = 6b + 3 · 3b + 3 + 3b = 6b + 3. The 2 numbers add to 6. 1b is the same as b.",
+    "mistake": "Makes the numbers add to 9, with the 3 ones too."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is double n?",
    "look_for": {
-    "right": "1: 3x + 5 · 2: x + 3 · 3: s + 5 · 4: n + 4 · 2n · 3n · 5: 6b + 1 · 6: 3x + 2",
+    "right": "1: 3x + 5 · 2: x + 3 · 3: s + 5 · 4: n + 4 · 2n · 3n · 5: 6b + 1 · 6: 2b + 3 + 4b = 6b + 3 · 1b + 3 + 5b = 6b + 3 · 3b + 3 + 3b = 6b + 3. The 2 numbers add to 6. 1b is the same as b.",
     "mistake": "Writing n + 2 for double n."
    }
   },
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "Add all 4 sides.",
-   "ask": "What is the perimeter?",
+   "say": "Opposite sides of a rectangle are equal.",
+   "ask": "What do 1 long side and 1 short side make?",
    "look_for": {
-    "right": "a + b + a + b = 2a + 2b",
-    "mistake": "Writes a + b: adds only the 2 labeled sides."
+    "right": "A + 3a + a + 3a = 8a · 2a + 2a + 2a + 2a = 8a. Check: sides across from each other are equal.",
+    "mistake": "Makes 2 sides add to 8a, and forgets the other 2."
    }
   }
  ]

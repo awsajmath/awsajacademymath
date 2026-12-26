@@ -460,28 +460,37 @@
   }
  },
  "youdo-5": {
-  "goal": "We find: how many flowers there are with 1 more.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Here are 4 flowers.",
-   "Draw 1 more here. How many now?",
-   "So draw 1 flower. Now there are 5."
+   "Draw 2 dates for Sara.",
+   "Draw 2 dates for Omar.",
+   "Draw 1 more for Omar: 3.",
+   "So Omar has 1 more than Sara."
   ],
-  "why": "1 more is the next number when we count.",
+  "why": "Omar has the same as Sara and 1 more.",
   "say": [
-   "4 flowers and 1 more.",
-   "1 more than 4 is 5."
+   "Pick 1, 2,",
+   "3 or 4 dates for Sara first.",
+   "Omar has 1 more than Sara."
   ],
-  "answer": "1 flower is drawn. Now there are 5 flowers.",
-  "pic": {
-   "fp": "1vs99w0",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, -4, 320, 308], "marks": [["t", 60, 24, "1", "k", 30], ["t", 114, 49, "2", "k", 30], ["t", 168, 24, "3", "k", 30], ["t", 222, 49, "4", "k", 30]]},
-    {"k": "own", "crop": [-4, -4, 320, 308], "marks": [["t", 60, 24, "1", "k", 30], ["t", 114, 49, "2", "k", 30], ["t", 168, 24, "3", "k", 30], ["t", 222, 49, "4", "k", 30], ["t", 280, 66, "?", "k", 30]]},
-    {"k": "own", "crop": [-4, -4, 320, 308], "marks": [["path", "M164 186Q236 156 280 66", "g"], ["paint", "M269.0 50.5a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M283.7 61.2a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M278.1 78.5a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M259.9 78.5a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M254.3 61.2a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M271 66a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "y"], ["t", 60, 24, "1", "k", 30], ["t", 114, 49, "2", "k", 30], ["t", 168, 24, "3", "k", 30], ["t", 222, 49, "4", "k", 30], ["t", 280, 24, "5", "b", 38]]}
-   ]
-  },
-  "note": "The new flower may be any color."
+  "answer": "Match the dates. Omar has just 1 left over.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M112.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M164.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}]}
+ },
+ "youdo-6": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Color 3 squares red.",
+   "Color 1 more square blue.",
+   "Count all the colored squares: 4.",
+   "So 1 more than 3 is 4."
+  ],
+  "why": "1 more is the next number.",
+  "say": [
+   "Color some red.",
+   "Then 1 more in blue.",
+   "1 more than 3 is 4."
+  ],
+  "answer": "1 more than 3 is 4. 1, 2, 3 or 4 red squares all work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M6 3h125.6v125.6h-125.6z", "r"], ["paint", "M131.6 3h125.6v125.6h-125.6z", "r"], ["paint", "M257.2 3h125.6v125.6h-125.6z", "r"], ["paint", "M382.8 3h125.6v125.6h-125.6z", "b"]]}]}
  }
 }

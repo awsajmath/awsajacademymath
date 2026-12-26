@@ -453,41 +453,20 @@
   }
  },
  "youdo-8": {
-  "goal": "We decide: where 31 goes.",
+  "goal": "We find: one that works.",
   "steps": [
-   "The ends are 20 and 40.",
-   "Halfway is 30.",
-   "31 is 1 more than 30.",
-   "So 31 goes just past 30."
+   "Draw an arrow just after 20. It is about 21.",
+   "Draw an arrow a little before 30.",
+   "It is about 28.",
+   "So the numbers are 21 and 28."
   ],
-  "why": "Saad read the line as 30 to 40, but it starts at 20.",
+  "why": "The start, halfway and the end help us estimate.",
   "say": [
-   "Read both ends.",
-   "Halfway is 30.",
-   "31 is just past."
+   "Use 25, halfway, to help.",
+   "21 and 28"
   ],
-  "answer": "31 goes just past 30.",
-  "pic": {
-   "fp": "u13luo",
-   "make": [
-    ["Lay a 20 to 40 strip. Read both ends.", {"k": "line", "lo": 20, "hi": 40, "step": 10, "lab": "ends"}],
-    ["Fold it in half. The fold is 30.", {"k": "line", "lo": 20, "hi": 40, "step": 10, "lab": [20, 30, 40], "half": 30}],
-    ["Build 30 and 31. 31 is 1 more.", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "30"}], ["b10", 0, 3, 1, {"lab": "31"}], {"gap": 60}]]}]
-   ],
-   "see": [
-    ["Look at the arrow. Saad puts 31 here.", {"k": "own", "marks": [["ring", 39.0, 6, 44, 78]]}],
-    ["Saad thinks the line starts at 30. Compare the 2 lines.", [{"k": "own", "marks": [["ring", 9, 106, 50, 34], ["ring", 39, 6, 44, 78]], "h": 140}, {"k": "line", "lo": 30, "hi": 40, "step": 1, "lab": "ends", "pts": [[31, "31"]]}]],
-    ["Read both ends of the real line: 20 and 40.", {"k": "own", "marks": [["ring", 9.0, 106, 50, 34], ["ring", 541.0, 106, 50, 34]]}],
-    ["Halfway is 30. 31 is 1 more than 30.", {"k": "own", "marks": [["t", 300, 125.8, "30", "b", 24], ["ring", 275, 106, 50, 34]]}],
-    ["So circle where 31 goes.", [{"k": "own", "marks": [["t", 300, 125.8, "30", "b", 24]]}, {"k": "cards", "items": ["near 20", "just past 30", "near 40"]}]]
-   ],
-   "write": [
-    {"k": "own", "marks": [["ring", 9.0, 106, 50, 34], ["ring", 541.0, 106, 50, 34]]},
-    {"k": "own", "marks": [["t", 300, 125.8, "30", "b", 24], ["ring", 275, 106, 50, 34]]},
-    {"k": "own", "marks": [["t", 300, 125.8, "30", "b", 24], ["ring", 275, 106, 50, 34]]},
-    [{"k": "own", "marks": [["fill", 17, 0, 87, 74.5, "w"], ["fill", 40, 70, 40, 16.3, "w"], ["t", 300, 125.8, "30", "k", 24], ["fill", 287.6, 4.0, 78.0, 38.0, "w"], ["path", "M287.6,4 L365.6,4 L365.6,42 L287.6,42 Z", "b"], ["t", 326.6, 23.5, "31", "b", 28], ["arrow", 326.6, 44, 326.6, 80, "b"]]}, {"k": "cards", "items": ["near 20", "just past 30", "near 40"], "now": [1]}]
-   ]
-  }
+  "answer": "21 and 28. Good answers: 21 or 22, and 28 or 29.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["21 and ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["21 and ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["21 and ?"]}], {"k": "own"}, [{"k": "own", "marks": [["arrow", 91.2, 38, 91.2, 84, "r"], ["t", 91.2, 24, "21", "r", 24], ["arrow", 491.6, 38, 491.6, 84, "b"], ["t", 491.6, 24, "28", "b", 24]]}, {"k": "eq", "rows": ["21 and 28"]}]]}
  },
  "youdo-9": {
   "goal": "We find: what number each arrow could show.",
@@ -676,5 +655,22 @@
   ],
   "answer": "It could be about 49 (48 or 49).",
   "pic": {"fp": "18xpdp7", "make": [["Lay a 40 to 50 strip on the table.", {"k": "line", "lo": 40, "hi": 50, "step": 5, "lab": "ends"}], ["Put a counter where the arrow is.", {"k": "line", "lo": 40, "hi": 50, "step": 5, "lab": "ends", "pts": [[49, "?"]]}], ["Jump from the counter to 50. Is it near?", {"k": "line", "lo": 40, "hi": 50, "step": 5, "lab": "ends", "pts": [[49]], "jumps": [[49, 50, ""]]}]], "see": [["Point to the arrow.", {"k": "own", "marks": [["ring", 496, 6, 34, 76]]}], ["Is it near 40 or near 50?", {"k": "own", "marks": [["ring", 9.0, 106, 50, 34], ["ring", 541.0, 106, 50, 34]]}], ["It is near 50. Is it before or after 50?", {"k": "own", "marks": [["ring", 496, 6, 34, 76], ["ring", 541, 106, 50, 34]]}], ["So write a number the arrow could show.", {"k": "own"}]]}
+ },
+ "youdo-12": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "45 is halfway.",
+   "Numbers left of 45 are less than 45.",
+   "43 is less than 45.",
+   "So 43 goes left of 45."
+  ],
+  "why": "Numbers get smaller to the left.",
+  "say": [
+   "45 is halfway.",
+   "Look left of it.",
+   "41 goes left of 45."
+  ],
+  "answer": "41 goes left of 45 · 43 goes left of 45 · 44 goes left of 45. 0 and 2 also work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4? goes left of 45."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["4? goes left of 45."]}], [{"k": "own"}, {"k": "eq", "rows": ["4? goes left of 45."]}], [{"k": "own"}, {"k": "eq", "rows": ["4? goes left of 45."]}], [{"k": "own", "marks": [["dot", 91.2, 70, "r"], ["t", 91.2, 36, "41", "r", 28], ["dot", 205.6, 70, "b"], ["t", 205.6, 36, "43", "b", 28], ["dot", 262.8, 70, "g"], ["t", 262.8, 36, "44", "g", 28]]}, {"k": "eq", "rows": ["41 goes left of 45.", "43 goes left of 45.", "44 goes left of 45."]}]]}
  }
 }

@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Multiply both sides by the same scale factor.",
+   "ask": "What is the perimeter if the scale factor is 2?",
    "look_for": {
-    "right": "40 cm",
-    "mistake": "Guesses without looking at the picture."
+    "right": "B is 6 cm by 4 cm · B is 9 cm by 6 cm · B is 12 cm by 8 cm. Scale factors 2, 3 and 4 work. 5 gives exactly 50 cm.",
+    "mistake": "Adds the same number to both sides."
    }
   },
   {
@@ -186,7 +186,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "Is 3 cm by 4 cm similar to 2 cm by 3 cm?",
    "look_for": {
-    "right": "1: 2 · 2: Similar · 3: Not similar · 4: 12 cm and 6 cm · 5: 4 by 6, 6 by 9 and 10 by 15 · 6: 40 cm (B is 12 cm by 8 cm)",
+    "right": "1: 2 · 2: Similar · 3: Not similar · 4: 12 cm and 6 cm · 5: 4 by 6, 6 by 9 and 10 by 15 · 6: B is 6 cm by 4 cm · B is 9 cm by 6 cm · B is 12 cm by 8 cm. Scale factors 2, 3 and 4 work. 5 gives exactly 50 cm.",
     "mistake": "Circling 3 by 4 for 5: 1 added to each side."
    }
   },
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "Yes. Every side is × the same number, so all squares are similar.",
     "mistake": "Saying No because squares have different sizes."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Start small, so the second one fits.",
+   "ask": "How long is each side after × 2?",
+   "look_for": {
+    "right": "Draw 6 squares by 4 squares. Check: both sides of the second rectangle are 2 times as long.",
+    "mistake": "Makes only 1 side 2 times as long."
    }
   }
  ]

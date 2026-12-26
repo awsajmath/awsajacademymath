@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "Now try this one on your own.",
-   "ask": "How many pencils are left?",
+   "say": "Do the parentheses first.",
+   "ask": "If you multiply by 5, what must the parentheses make?",
    "look_for": {
-    "right": "558",
-    "mistake": "Guesses without looking at the picture."
+    "right": "(6 + 2) × 5 = 40 · (7 + 3) × 4 = 40 · (15 + 5) × 2 = 40. Check: add inside the parentheses first. Then multiply.",
+    "mistake": "Multiplies first, like 6 + 2 × 5 = 16."
    }
   },
   {
@@ -222,7 +222,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "Which expressions make 24?",
    "look_for": {
-    "right": "1: 21 · 2: 2,325 · 3: 2,052 · 4: 216 · 5: 3/5 · 6: (2 + 4) × 4, 48 ÷ (4 − 2) and 30 − 3 × 2 (2 + 4 × 4 = 18) · 7: 9.15 · 8: 216 · 9: 558 (28 × 36 = 1,008; 1,008 − 450 = 558) · 10: (5 + 3) × 4 = 32. Without parentheses it is 17.",
+    "right": "1: 21 · 2: 2,325 · 3: 2,052 · 4: 216 · 5: 3/5 · 6: (2 + 4) × 4, 48 ÷ (4 − 2) and 30 − 3 × 2 (2 + 4 × 4 = 18) · 7: 9.15 · 8: 216 · 9: (6 + 2) × 5 = 40 · (7 + 3) × 4 = 40 · (15 + 5) × 2 = 40. Check: add inside the parentheses first. Then multiply. · 10: (5 + 3) × 4 = 32. Without parentheses it is 17.",
     "mistake": "Circles 2 + 4 × 4: adds first and gets 24."
    }
   },
@@ -255,11 +255,11 @@
   },
   {
    "n": 29,
-   "say": "Find the total cans, then subtract.",
-   "ask": "How many cans are left?",
+   "say": "Small tens digits make a small product.",
+   "ask": "Which card must be in a tens place?",
    "look_for": {
-    "right": "164 (15 × 24 = 360; 360 − 196 = 164)",
-    "mistake": "Says 360: finds the total cans but does not subtract 196."
+    "right": "13 × 24 = 312 · 12 × 34 = 408 · 14 × 32 = 448. Also 14 × 23 = 322. Turned-around pairs do not count.",
+    "mistake": "Uses 21 × 34 = 714, which is too big."
    }
   }
  ]

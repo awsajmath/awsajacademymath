@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Write all the factor pairs of 36 first.",
+   "ask": "What are the factor pairs of 36?",
    "look_for": {
-    "right": "8 and 12",
-    "mistake": "Guesses without looking at the picture."
+    "right": "1 and 36, 3 and 12, 4 and 9. There are 3.",
+    "mistake": "Uses 6 and 6, but the sum 12 is even."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "Is 3/4 greater than 2/3?",
    "look_for": {
-    "right": "1: always · 2: True. 3/4 = 9/12 and 2/3 = 8/12 . · 3: always (each even number has a factor 2, so 2 × 2 = 4 is a factor) · 4: 8 and 12",
+    "right": "1: always · 2: True. 3/4 = 9/12 and 2/3 = 8/12 . · 3: always (each even number has a factor 2, so 2 × 2 = 4 is a factor) · 4: 1 and 36, 3 and 12, 4 and 9. There are 3.",
     "mistake": "Says false for 2: thinks 2/3 is greater because thirds are bigger than fourths."
    }
   },
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "False. 1/2 becomes 2/3 , and 2/3 is not equal to 1/2 .",
     "mistake": "Circles True: thinks doing the same to the top and bottom keeps it equal."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Write 1 number in 3 different ways.",
+   "ask": "What is 3 fourths as a decimal?",
+   "look_for": {
+    "right": "3/4 0.75 6/8 0.34. Check: the first 3 numbers are equal. The last is different.",
+    "mistake": "Writes 0.34 as equal to 3 fourths."
    }
   }
  ]

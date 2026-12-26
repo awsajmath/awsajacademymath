@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Round both numbers up. Then take away 2.",
+   "ask": "What is 50 + 70? How much too big is it?",
    "look_for": {
-    "right": "4 × 5 = 20",
-    "mistake": "Guesses without looking at the picture."
+    "right": "49 + 69 = 118 · 39 + 79 = 118 · 29 + 89 = 118. Also 9 + 109, 19 + 99 and 59 + 59.",
+    "mistake": "Takes away 1, not 2."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is QR 10 − QR 5.99?",
    "look_for": {
-    "right": "1: 60, 13, 73 · 2: QR 130 · 3: QR 0.01 + QR 4 = QR 4.01 · 4: 4 × 5 = 20",
+    "right": "1: 60, 13, 73 · 2: QR 130 · 3: QR 0.01 + QR 4 = QR 4.01 · 4: 49 + 69 = 118 · 39 + 79 = 118 · 29 + 89 = 118. Also 9 + 109, 19 + 99 and 59 + 59.",
     "mistake": "Writes QR 5.01 for 4: counts 5 from QR 6 to QR 10, not 4."
    }
   },
@@ -219,6 +219,15 @@
   },
   {
    "n": 25,
+   "say": "Look at the tens digit to round.",
+   "ask": "Does 750 round to 700 or to 800?",
+   "look_for": {
+    "right": "790 − 310 ≈ 800 − 300 · 812 − 285 ≈ 800 − 300 · 845 − 349 ≈ 800 − 300. First: 750 to 849. Second: 250 to 349.",
+    "mistake": "Uses 860, but 860 rounds to 900."
+   }
+  },
+  {
+   "n": 26,
    "say": "Round each number to the nearest 100.",
    "ask": "What is 800 − 200?",
    "look_for": {

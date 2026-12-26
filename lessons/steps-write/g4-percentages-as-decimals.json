@@ -261,42 +261,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the missing part as a decimal.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Use one form: decimals. 32% = 0.32.",
-   "Add the parts: 0.32 + 0.6 = 0.92.",
-   "The whole is 1: 100 hundredths. Count on from 92 to 100.",
-   "So the missing part is 0.08: 1 − 0.92 = 0.08."
+   "1 whole is 100%.",
+   "Pick 40%.",
+   "100 − 40 = 60, so I need 60%.",
+   "60% = 0.6.",
+   "So 40% + 0.6 = 1."
   ],
-  "why": "0.32 + 0.6 + 0.08 = 1.",
+  "why": "60% is 60 hundredths, or 0.6.",
   "say": [
-   "Use one form.",
-   "0.32 and 0.6 is 0.92.",
-   "0.92 and 0.08 make 1."
+   "1 whole is 100%.",
+   "40% + 0.6 = 1"
   ],
-  "answer": "The missing part is 0.08 (8%).",
-  "pic": {
-   "fp": "1xulhhz",
-   "make": [
-    ["Take a hundred square. It is 1 whole. Color 32 squares. This is 32%.", {"k": "sq100", "n": 32}],
-    ["Now 0.6. How many hundredths is 0.6?", [{"k": "sq100", "n": 32}, {"k": "eq", "rows": ["0.6 = ? hundredths"], "size": 28}]],
-    ["0.6 = 60 hundredths. Color 60 more squares. Start like this.", [{"k": "sq100", "n": 32, "n2": 20}, {"k": "eq", "rows": ["0.6 = 60 hundredths"], "size": 28}]],
-    ["Color all 60. How much of the whole stays white?", [{"k": "sq100", "n": 32, "n2": 20}, {"k": "eq", "rows": ["white part = ?"], "size": 28}]]
-   ],
-   "see": [
-    ["Look at the model. The whole is 1. One part is missing.", {"k": "own", "marks": [["ring", 196, 104, 88, 88]], "crop": [-4, 0, 296, 198]}],
-    ["Look at 32%. Change it to a decimal.", [{"k": "own", "marks": [["ring", 0, 104, 88, 88]], "h": 170, "crop": [-4, 0, 296, 198]}, {"k": "eq", "rows": ["32% = ?"]}]],
-    ["32% = 0.32. Now add the 2 parts you know. 0.32 + 0.6 = ?", [{"k": "own", "marks": [], "h": 170}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[32, "0.32", "o"], [60, "0.6", "g"], [8, "?", "w", "d"]], "under": [[0, 1, "?"]]}]}]],
-    ["0.32 + 0.6 = 0.92. This much of the whole is known.", [{"k": "own", "marks": [], "h": 170}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[32, "0.32", "o"], [60, "0.6", "g"], [8, "?", "w", "d"]], "under": [[0, 1, "0.92"]]}]}]],
-    ["So take 0.92 from 1. Write the missing part as a decimal.", [{"k": "own", "marks": [["ring", 196, 104, 88, 88]], "h": 170, "crop": [-4, 0, 296, 198]}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[32, "0.32", "o"], [60, "0.6", "g"], [8, "?", "w", "d"]], "under": [[0, 1, "0.92"]]}]}]]
-   ],
-   "write": [
-    [{"k": "own", "marks": [["ring", 0, 104, 88, 88]], "h": 170, "crop": [-4, 0, 296, 198]}, {"k": "eq", "rows": ["32% = 0.32"]}],
-    [{"k": "own", "marks": [], "h": 170}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[32, "0.32", "o"], [60, "0.6", "g"], [8, "?", "w", "d"]], "under": [[0, 1, "0.92"]]}]}],
-    [{"k": "own", "marks": [["ring", 196, 104, 88, 88]], "h": 170, "crop": [-4, 0, 296, 198]}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[32, "0.32", "o"], [60, "0.6", "g"], [8, "?", "w", "d"]], "under": [[0, 1, "0.92"]]}]}],
-    [{"k": "own", "marks": [["ring", 196, 104, 88, 88], ["t", 240, 148, "0.08", "b", 26]], "h": 210, "crop": [-4, 0, 296, 198]}, {"k": "bar", "rows": [{"top": "1 whole", "parts": [[32, "0.32", "o"], [60, "0.6", "g"], [8, "", "y"]], "under": [[0, 1, "0.92"], [2, 2, "0.08"]]}]}]
-   ]
-  }
+  "answer": "40% + 0.6 = 1 · 75% + 0.25 = 1 · 32% + 0.68 = 1. Change the decimal to a percent. The total is 100%.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?% + ? = 1"]}]], "write": [{"k": "eq", "rows": ["?% + ? = 1"]}, {"k": "eq", "rows": ["40% + ? = 1"]}, {"k": "eq", "rows": ["40% + ? = 1"]}, {"k": "eq", "rows": ["40% + 0.6 = 1"]}, {"k": "eq", "rows": ["40% + 0.6 = 1", "75% + 0.25 = 1", "32% + 0.68 = 1"]}]}
  },
  "exit-0": {
   "boxes": ["0.3", "0.07"],
@@ -518,5 +497,22 @@
    "<",
    "="
   ]
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "0.4 is 40%.",
+   "I need 2 numbers between 25% and 40%.",
+   "Pick 30% and 34%.",
+   "30% = 0.3.",
+   "So 25% < 0.3 < 34% < 0.4."
+  ],
+  "why": "1% is 1 hundredth, or 0.01.",
+  "say": [
+   "0.4 is 40%.",
+   "25% < 0.3 < 34% < 0.4"
+  ],
+  "answer": "25% < 0.3 < 34% < 0.4 · 25% < 0.28 < 39% < 0.4. Change all 4 to percents. Check the order.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["25% < ? < ?% < 0.4"]}]], "write": [{"k": "eq", "rows": ["25% < ? < ?% < 0.4"]}, {"k": "eq", "rows": ["25% < ? < ?% < 0.4"]}, {"k": "eq", "rows": ["25% < ? < 34% < 0.4"]}, {"k": "eq", "rows": ["25% < 0.3 < 34% < 0.4"]}, {"k": "eq", "rows": ["25% < 0.3 < 34% < 0.4", "25% < 0.28 < 39% < 0.4"]}]}
  }
 }

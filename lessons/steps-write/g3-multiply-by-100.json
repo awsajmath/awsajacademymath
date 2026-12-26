@@ -260,21 +260,21 @@
   "makePics": [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6, "H": 5}, {}]}, {"k": "eq", "rows": ["? × 100 = 6,500", "6,500 ÷ 100 = ?"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6, "H": 5}, {"T": 1, "O": 1}], "gone": {"Th": 1, "H": 1}}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 6, "H": 5}, {"T": 6, "O": 5}], "gone": {"Th": 6, "H": 5}, "hl": ["T", "O"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 6, "O": 5}], "rows": ["??"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3}, {"T": 3}], "gone": {"Th": 3}}]
  },
  "youdo-6": {
-  "goal": "We find: Khadija's number.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The number is even. 35 is odd. No.",
-   "Try 34: 34 × 100 = 3,400. Too small.",
-   "Try 38: 38 × 100 = 3,800. Too big.",
-   "So circle 36. 36 × 100 = 3,600."
+   "Pick a number: 40.",
+   "40 × 100 = 4,000.",
+   "4,000 is 400 tens, so 400 × 10 = 4,000.",
+   "So 40 × 100 = 400 × 10."
   ],
-  "why": "36 is even and 3,600 is between 3,450 and 3,750.",
+  "why": "1 hundred is 10 tens.",
   "say": [
-   "Try each number.",
-   "36 × 100 = 3,600.",
-   "Circle 36."
+   "40 hundreds is 4,000.",
+   "400 tens is 4,000 too.",
+   "40 × 100 = 400 × 10"
   ],
-  "answer": "Circle 36 (36 × 100 = 3,600).",
-  "keep": [{"k": "gk", "p": [["opt", ["34", ["35", "now"], "36", "38"], {}], ["eq", "35 ends in {r:5}", 30]]}, {"k": "gk", "p": [["cmp", "34 × 100", "3,450", 30], ["eq", "{r:3,400} < 3,450", 34]]}, {"k": "gk", "p": [["cmp", "38 × 100", "3,750", 30], ["eq", "{r:3,800} > 3,750", 34]]}, {"k": "gk", "p": [["nl", 3400, 3800, 50, {"m": {"3450": "r", "3750": "r", "3600": "b"}, "l": []}], ["eq", "36 × 100 = {b:3,600}", 32], ["opt", ["34", "35", "36", "38"], {}]]}]
+  "answer": "40 × 100 = 400 × 10 · 25 × 100 = 250 × 10 · 7 × 100 = 70 × 10. The second number is 10 times the first. Not 0.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["40 × 100 = ? × 10"]}]], "write": [{"k": "eq", "rows": ["40 × 100 = ? × 10"]}, {"k": "eq", "rows": ["40 × 100 = ? × 10"]}, {"k": "eq", "rows": ["40 × 100 = 400 × 10"]}, {"k": "eq", "rows": ["40 × 100 = 400 × 10", "25 × 100 = 250 × 10", "7 × 100 = 70 × 10"]}]}
  },
  "exit-1": {
   "goal": "We decide: the sign between 60 × 100 and 600 × 10.",
@@ -329,21 +329,22 @@
   "pic": {"fp": "fgecz5", "make": [["Take 1 hundred flat for 1 box of 100 crayons.", {"k": "gk", "p": [["b10", 1, 0, 0, {"lab": "1 box: 100"}]]}], ["Take 1 flat for each box. Stop at 7.", {"k": "gk", "p": [["b10", 7, 0, 0, {"lab": "7 boxes"}]]}], ["Count in 100s: 100, 200, ... How many crayons in all?", {"k": "gk", "p": [["b10", 7, 0, 0, {"lab": "? crayons"}]]}], ["Now make 100 + 7: 1 flat and 7 small cubes. Is it the same as 7 flats?", {"k": "gk", "p": [["row", ["b10", 1, 0, 7, {"lab": "100 + 7"}], ["b10", 7, 0, 0, {"lab": "7 boxes"}], {"gap": 30}]]}]], "see": [["Read the story two times. Each box has 100 crayons. Count the boxes.", {"k": "own"}], ["There are 7 boxes. That is 7 equal groups of 100.", {"k": "own", "marks": [["t", 34, -14, "1", "r", 22], ["t", 98, -14, "2", "r", 22], ["t", 162, -14, "3", "r", 22], ["t", 226, -14, "4", "r", 22], ["t", 290, -14, "5", "r", 22], ["t", 354, -14, "6", "r", 22], ["t", 418, -14, "7", "r", 22]], "crop": [0, -28, 452, 84]}], ["Look at 100 + 7. It is 1 box and 7 more crayons. Is that all the boxes?", [{"k": "own", "marks": [["t", 34, -14, "1", "r", 22], ["t", 98, -14, "2", "r", 22], ["t", 162, -14, "3", "r", 22], ["t", 226, -14, "4", "r", 22], ["t", 290, -14, "5", "r", 22], ["t", 354, -14, "6", "r", 22], ["t", 418, -14, "7", "r", 22]], "crop": [0, -28, 452, 84], "h": 120}, {"k": "bar", "rows": [{"parts": [[100, "100", "o"], [7, "", "g"]], "under": [[1, 1, "7"]]}]}]], ["Look at 7 + 100. The 2 numbers are turned around. Is it a different total?", [{"k": "own", "marks": [["t", 34, -14, "1", "r", 22], ["t", 98, -14, "2", "r", 22], ["t", 162, -14, "3", "r", 22], ["t", 226, -14, "4", "r", 22], ["t", 290, -14, "5", "r", 22], ["t", 354, -14, "6", "r", 22], ["t", 418, -14, "7", "r", 22]], "crop": [0, -28, 452, 84], "h": 120}, {"k": "bar", "rows": [{"parts": [[7, "", "g"], [100, "100", "o"]], "under": [[0, 0, "7"]]}]}]], ["Look at 7 × 100. It means 7 groups of 100. Does the picture show that?", [{"k": "own", "marks": [["t", 34, -14, "1", "r", 22], ["t", 98, -14, "2", "r", 22], ["t", 162, -14, "3", "r", 22], ["t", 226, -14, "4", "r", 22], ["t", 290, -14, "5", "r", 22], ["t", 354, -14, "6", "r", 22], ["t", 418, -14, "7", "r", 22]], "crop": [0, -28, 452, 84], "h": 120}, {"k": "bar", "rows": [{"n": [7, 100, "100", "o"]}]}]], ["Look at 100 × 7. The factors are turned around. Does the product change?", [{"k": "own", "marks": [["t", 34, -14, "1", "r", 22], ["t", 98, -14, "2", "r", 22], ["t", 162, -14, "3", "r", 22], ["t", 226, -14, "4", "r", 22], ["t", 290, -14, "5", "r", 22], ["t", 354, -14, "6", "r", 22], ["t", 418, -14, "7", "r", 22]], "crop": [0, -28, 452, 84], "h": 120}, {"k": "cards", "items": ["100 + 7", "100 × 7", "7 + 100", "7 × 100"], "w": 4, "now": [1]}]], ["So circle every way that gives the total of all 7 boxes.", [{"k": "own", "marks": [["t", 34, -14, "1", "r", 22], ["t", 98, -14, "2", "r", 22], ["t", 162, -14, "3", "r", 22], ["t", 226, -14, "4", "r", 22], ["t", 290, -14, "5", "r", 22], ["t", 354, -14, "6", "r", 22], ["t", 418, -14, "7", "r", 22]], "crop": [0, -28, 452, 84], "h": 120}, {"k": "cards", "items": ["100 + 7", "100 × 7", "7 + 100", "7 × 100"], "w": 4}]]]}
  },
  "youdo-7": {
-  "goal": "We find: who has the bigger number, and how much bigger.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Eman: 17 hundreds = 17 × 100 = 1,700.",
-   "Rashid: 15 hundreds and 8 tens = 1,500 + 80 = 1,580.",
-   "1,700 is bigger. 1,700 − 1,580 = 120.",
-   "So Eman has the bigger number, by 120."
+   "24 × 100 = 2,400. That is too small.",
+   "25 × 100 = 2,500. That works.",
+   "26, 27 and 28 work too. 29 × 100 = 2,900 is too big.",
+   "So the numbers are 25, 26, 27 and 28."
   ],
-  "why": "1,700 − 1,580 = 120.",
+  "why": "Each new hundred adds 100.",
   "say": [
-   "Eman: 1,700.",
-   "Rashid: 1,580.",
-   "Eman, by 120."
+   "2,450 is between 24 hundreds",
+   "and 25 hundreds.",
+   "The numbers are 25,",
+   "26, 27 and 28."
   ],
-  "answer": "Eman: 1,700. Rashid: 1,580. Eman by 120.",
-  "keep": [0, 1, 3, [{"k": "bar", "rows": [{"lab": "Eman", "parts": [[1700, "1,700", "r"]]}, {"lab": "Rashid", "parts": [[1580, "1,580", "b"], [120, "", "g"]], "under": [[1, 1, "120"]]}]}, {"k": "gk", "p": [["eq", "1,700 − 1,580 = {b:120}", 34], ["t", "Eman: bigger by 120", "b", 28]]}]]
+  "answer": "25, 26, 27 and 28.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 100"]}]], "write": [{"k": "eq", "rows": ["? × 100"]}, {"k": "eq", "rows": ["? × 100"]}, {"k": "eq", "rows": ["? × 100"]}, {"k": "eq", "rows": ["? × 100"]}]}
  },
  "pre-0": {
   "goal": "We find: the number for 4 hundreds.",

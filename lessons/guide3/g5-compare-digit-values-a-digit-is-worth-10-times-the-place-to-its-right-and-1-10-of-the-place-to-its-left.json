@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Now try this one on your own.",
-   "ask": "31?",
+   "say": "1 place to the left is 10 times the value.",
+   "ask": "If the second 6 is worth 6, what is the first 6 worth?",
    "look_for": {
-    "right": "4,613.82",
-    "mistake": "Guesses without looking at the picture."
+    "right": "164 and 316 · 2,650 and 4,063. Check: the first 6 is 1 place more to the left.",
+    "mistake": "Puts the 6 in the same place in both numbers."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "Which 3 is worth 10 times 0.3?",
    "look_for": {
-    "right": "1: 50 · 5 · 2: 400 · 3: b) 851.36 (the 5 is worth 50; 50 is 10 times 5) · 4: 4,613.82 (its 3 is worth 3; 3 is 10 times 0.3)",
+    "right": "1: 50 · 5 · 2: 400 · 3: b) 851.36 (the 5 is worth 50; 50 is 10 times 5) · 4: 164 and 316 · 2,650 and 4,063. Check: the first 6 is 1 place more to the left.",
     "mistake": "Circles 82.03 in 4: its 3 is worth 0.03, 1/10 of 0.3, not 10 times."
    }
   },
@@ -246,6 +246,15 @@
   },
   {
    "n": 28,
+   "say": "The two 4s must be next to each other.",
+   "ask": "Which place is worth 10 times the tens place?",
+   "look_for": {
+    "right": "7,442 · 4,472 · 2,744. Also 4,427, 7,244 and 2,447. The 4s are side by side.",
+    "mistake": "Puts a digit between the two 4s, like 4,742."
+   }
+  },
+  {
+   "n": 29,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {

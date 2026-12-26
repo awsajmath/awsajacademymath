@@ -183,15 +183,24 @@
   },
   {
    "n": 21,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "In 637 ÷ 5, can the remainder be 7?",
+   "say": "Find a multiple of 6. Then add 4.",
+   "ask": "What number is 4 more than 6 × 26?",
    "look_for": {
-    "right": "1: 2,141 · 2: 1,417 · 3: 127 r 2 · 4: 23,609 · 5: c) 758 ÷ 4 = 189 r 2 · 6: 2,306 full boxes · 7: 163 rides",
-    "mistake": "Writing 126 r 7 for 637 ÷ 5."
+    "right": "160 ÷ 6 = 26 r 4 · 724 ÷ 6 = 120 r 4. Check: 6 × the answer, then add 4.",
+    "mistake": "Uses a number that ends in 4, like 114."
    }
   },
   {
    "n": 22,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "In 637 ÷ 5, can the remainder be 7?",
+   "look_for": {
+    "right": "1: 2,141 · 2: 1,417 · 3: 127 r 2 · 4: 23,609 · 5: c) 758 ÷ 4 = 189 r 2 · 6: 2,306 full boxes · 7: 163 rides · 8: 160 ÷ 6 = 26 r 4 · 724 ÷ 6 = 120 r 4. Check: 6 × the answer, then add 4.",
+    "mistake": "Writing 126 r 7 for 637 ÷ 5."
+   }
+  },
+  {
+   "n": 23,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What do we do with the 5 guests left over?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Find 7,398 divided by 6. Start from the left.",
    "ask": "What do we do with the 1 thousand that is left?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Find 3,157 divided by 8. There is a remainder.",
    "ask": "Why do we start with 31?",
    "look_for": {
@@ -218,12 +227,21 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "The remainder must be less than the divisor.",
    "ask": "Can another 3 fit in 5?",
    "look_for": {
     "right": "87 r 2. 5 is more than 3, so 1 more group of 3 fits. The remainder must be less than 3.",
     "mistake": "Agreeing with 86 r 5."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Look at the ones digit. Can you divide with nothing left?",
+   "ask": "Can an odd number be divided by 2 with no remainder?",
+   "look_for": {
+    "right": "352 ÷ 4 = 88 · 534 ÷ 2 = 267. Divide by 2 or by 4. 6 ways work.",
+    "mistake": "Divides by 5 when there is no 0 or 5 in the ones."
    }
   }
  ]

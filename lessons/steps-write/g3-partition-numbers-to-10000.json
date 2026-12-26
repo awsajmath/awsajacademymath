@@ -205,23 +205,21 @@
   "answer": "2,348 is 2 thousands, 3 hundreds, 4 tens and 8 ones."
  },
  "youdo-6": {
-  "goal": "We find: 6,054 in expanded form and in words.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Write 6,054 in a place value chart.",
-   "Thousands: 6. Hundreds: 0. Tens: 5. Ones: 4.",
-   "The hundreds digit is 0. There is no hundreds part.",
-   "Write each value: the digit, then a 0 for each place after it.",
-   "In words: say the thousands, then the last 2 digits.",
-   "So 6,054 = 6,000 + 50 + 4. In words: six thousand, fifty-four."
+   "Choose 6,000, 300 and 8.",
+   "There are no tens. Write 0 in the tens.",
+   "6 thousands, 3 hundreds, 0 tens, 8 ones.",
+   "So the number is 6,308."
   ],
-  "why": "Each part is a digit's value: 6 thousands, 5 tens and 4 ones.",
+  "why": "A 0 keeps the other digits in the right place.",
   "say": [
-   "Each digit has a column.",
-   "The column gives its value.",
-   "A 0 gives no part.",
-   "Parts: 6,000, 50, 4."
+   "6 thousands, 3 hundreds,",
+   "0 tens and 8 ones.",
+   "6,000 + 300 + 8 = 6,308"
   ],
-  "answer": "6,054 = 6,000 + 50 + 4. Six thousand, fifty-four."
+  "answer": "6,000 + 300 + 8 = 6,308 · 6,000 + 40 + 8 = 6,048 · 300 + 40 + 8 = 348. Also 6,340. There are 4 numbers.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["6,000 + 300 + 8 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["6,000 + 300 + 8 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["6,000 + 300 + 8 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["6,000 + 300 + 8 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["6,000 + 300 + 8 = 6,308", "6,000 + 40 + 8 = 6,048", "300 + 40 + 8 = 348"]}]]}
  },
  "exit-0": {
   "goal": "We find: the parts of 8,294.",
@@ -389,5 +387,22 @@
    "A square has 4 right angles."
   ],
   "answer": "4 right angles."
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick a digit for the thousands: 5.",
+   "Pick 1 more digit: 3 tens.",
+   "Write 0 in the other places: 5,030.",
+   "So 5,030 = 5,000 + 30."
+  ],
+  "why": "A 0 adds nothing, so there are only 2 parts.",
+  "say": [
+   "5 thousands and 3 tens.",
+   "The other places have 0.",
+   "5,030 = 5,000 + 30"
+  ],
+  "answer": "5,030 = 5,000 + 30 · 2,007 = 2,000 + 7. The thousands digit cannot be 0.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = ? + ?"]}]], "write": [{"k": "eq", "rows": ["? = ? + ?"]}, {"k": "eq", "rows": ["? = ? + ?"]}, {"k": "eq", "rows": ["5,030 = ? + ?"]}, {"k": "eq", "rows": ["5,030 = 5,000 + 30", "2,007 = 2,000 + 7"]}]}
  }
 }

@@ -528,5 +528,21 @@
   "answer": "376 = 300 + 70 + 6.",
   "ask": "Break apart 376. // 376 = 300 + [70] + [6]",
   "pic": {"fp": "63czxv", "first": true, "make": [["Make 376 with base ten blocks: 3 hundreds, 7 tens and 6 ones.", {"k": "gk", "p": [["b10", 3, 7, 6, {}]]}], ["Count the hundreds in 100s, the tens in 10s and the ones in 1s.", {"k": "gk", "p": [["b10", 3, 7, 6, {}]]}]], "see": [["Look at the blocks. Find the hundreds, the tens and the ones.", {"k": "own", "crop": [-2, -2, 375, 112]}], ["Write 376 in a place value chart.", [{"k": "own", "h": 130}, {"k": "pv", "cols": "H T O", "rows": ["376"]}]], ["What is each part worth? The hundreds are worth 300.", {"k": "own", "crop": [-2, -2, 375, 112], "marks": [["t", 109, 98, "300", "b", 26], ["t", 256, 98, "?", "b", 26], ["t", 352, 98, "?", "b", 26]]}], ["So write the value of the tens and the ones.", [{"k": "own", "crop": [-2, -2, 375, 112], "marks": [["t", 109, 98, "300", "b", 26], ["t", 256, 98, "?", "b", 26], ["t", 352, 98, "?", "b", 26]], "h": 190}, {"k": "eq", "rows": ["376 = 300 + ? + ?"]}]]], "write": [[{"k": "own", "h": 130}, {"k": "pv", "cols": "H T O", "rows": ["376"]}], {"k": "own", "crop": [-2, -2, 375, 112], "marks": [["t", 109, 98, "3", "b", 26], ["t", 256, 98, "7", "b", 26], ["t", 352, 98, "6", "b", 26]]}, {"k": "own", "crop": [-2, -2, 375, 112], "marks": [["t", 109, 98, "300", "b", 26], ["t", 256, 98, "70", "b", 26], ["t", 352, 98, "6", "b", 26]]}, [{"k": "own", "crop": [-2, -2, 375, 112], "marks": [["t", 109, 98, "300", "b", 26], ["t", 256, 98, "70", "b", 26], ["t", 352, 98, "6", "b", 26]], "h": 190}, {"k": "eq", "rows": ["376 = 300 + 70 + 6"]}]]}
+ },
+ "youdo-12": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick 3 digits that add to 8: 4, 3 and 1.",
+   "Make a number: 431.",
+   "It has 4 hundreds, 3 tens and 1 one.",
+   "So 431 = 400 + 30 + 1."
+  ],
+  "why": "Each digit has a value from its place.",
+  "say": [
+   "4 hundreds, 3 tens and 1 one.",
+   "431 = 400 + 30 + 1"
+  ],
+  "answer": "431 = 400 + 30 + 1 · 125 = 100 + 20 + 5. A digit can be 0. Example: 800 or 530.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = ? + ? + 1"]}]], "write": [{"k": "eq", "rows": ["? = ? + ? + 1"]}, {"k": "eq", "rows": ["431 = ? + ? + 1"]}, {"k": "eq", "rows": ["431 = ? + ? + 1"]}, {"k": "eq", "rows": ["431 = 400 + 30 + 1", "125 = 100 + 20 + 5"]}]}
  }
 }

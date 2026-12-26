@@ -338,20 +338,21 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 3, 6, {"a": [0, 0, 0], "lab": "36: 3 tens and 6 ones"}]]}, {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"a": [0, 0, 0], "lab": "30"}], ["b10", 0, 0, 6, {"a": [0, 0, 0], "lab": "6"}], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["b10", 0, 0, 9, {"lab": "3 and 6: 9"}], ["b10", 0, 6, 3, {"a": [0, 0, 0], "lab": "60 and 3: 63"}], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"a": [0, 0, 0], "lab": "30"}], ["b10", 0, 0, 6, {"a": [0, 0, 0], "lab": "6"}], {"gap": 60}], ["eq", "36 = {b:30} + {b:6}", 38], ["opt", ["a) 3 and 6", "b) 30 and 6", "c) 60 and 3"], {"z": 24}]]}]
  },
  "youdo-6": {
-  "goal": "We decide: who is right about 28?",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Build 28: 2 rods and 8 cubes.",
-   "2 rods are 2 tens: 20.",
-   "2 and 8 make only 10.",
-   "So circle b) Rami. 28 is 20 and 8."
+   "One part is 20. That is 2 tens.",
+   "Pick 6 ones.",
+   "2 tens and 6 ones is 26.",
+   "So 20 and 6 make 26."
   ],
-  "why": "The 2 in 28 is 2 tens, so it is worth 20.",
+  "why": "The tens stay the same. Only the ones change.",
   "say": [
-   "28 is 2 tens, 8 ones.",
-   "2 tens is 20.",
-   "Rami is right."
+   "Pick the ones.",
+   "Put them with 2 tens.",
+   "20 and 6 make 26."
   ],
-  "answer": "Circle b) Rami."
+  "answer": "20 and 6 make 26 · 20 and 1 make 21 · 20 and 9 make 29. Any ones from 0 to 9 work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["20 and ? make ?."]}]], "write": [{"k": "eq", "rows": ["20 and ? make ?."]}, {"k": "eq", "rows": ["20 and 6 make ?."]}, {"k": "eq", "rows": ["20 and 6 make 26."]}, {"k": "eq", "rows": ["20 and 6 make 26.", "20 and 1 make 21.", "20 and 9 make 29."]}]}
  },
  "exit-1": {
   "goal": "We find: the whole.",
@@ -473,5 +474,22 @@
    "The ones part is 0."
   ],
   "answer": "The parts are 40 and 0."
+ },
+ "youdo-9": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Use cards 3 and 4. Make 34.",
+   "34 has 3 tens. That is 30.",
+   "34 has 4 ones.",
+   "So 34 is 30 and 4."
+  ],
+  "why": "A number is made of tens and ones.",
+  "say": [
+   "Put 2 cards together. Say the tens.",
+   "Say the ones.",
+   "34 is 30 and 4."
+  ],
+  "answer": "34 is 30 and 4. Other numbers: 23, 24, 32, 42, 43.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["34 is ? and 4."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["34 is ? and 4."]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["34 is 30 and 4."]}]]}
  }
 }

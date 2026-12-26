@@ -330,37 +330,21 @@
   "answer": "12.25 − 3.09 = 9.16. Exchange 1 tenth for 10 hundredths and 1 ten for 10 ones."
  },
  "youdo-6": {
-  "goal": "We find: the length of plank C, then the total length.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "C is shorter than B. Subtract: 1.12 − 0.145.",
-   "1.120 − 0.145 = 0.975. C is 0.975 m.",
-   "Add A and B: 0.56 + 1.12 = 1.68.",
-   "Now add C to 1.68.",
-   "So 1.68 + 0.975 = 2.655. Plank C = 0.975 m and the total = 2.655 m."
+   "Try 3 ones: 3.15.",
+   "8.4 is 8.40.",
+   "8.40 − 3.15 = 5.25.",
+   "So 5.25 is less than 6. 3.15 works."
   ],
-  "why": "Shorter means less than B. Find C first, then add all three.",
+  "why": "Taking away more leaves less.",
   "say": [
-   "C is 0.975 meters.",
-   "A and B are 1.68 meters.",
-   "The total is 2.655 meters."
+   "Write 8.4 as 8.40.",
+   "Line up the points.",
+   "8.4 − 3.15 = 5.25"
   ],
-  "answer": "Plank C = 0.975 m. Total = 2.655 m.",
-  "pic": {
-   "fp": "1g8y4z4",
-   "make": [
-    ["Cut a paper strip 1.12 m long. This is plank B. Cut one more the same.", {"k": "bar", "rows": [{"lab": "B", "parts": [[1.12, "1.12 m", "o"]]}, {"lab": "C", "parts": [[1.12, "1.12 m", "w"]]}]}],
-    ["Plank C is shorter. Measure 0.145 m at the end and cut it off.", {"k": "bar", "rows": [{"lab": "B", "parts": [[1.12, "1.12 m", "o"]]}, {"lab": "C", "parts": [[0.975, "?", "g"], [0.145, "0.145", "w", "d"]]}]}],
-    ["Cut plank A, 0.56 m. Put the 3 planks end to end. Measure them all.", {"k": "bar", "rows": [{"top": "total: ?", "parts": [[0.56, "A 0.56 m", "p"], [1.12, "B 1.12 m", "o"], [0.975, "C", "g"]]}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 0.56 m, 1.12 m and 0.145 m shorter.", {"k": "story", "nums": ["A 0.56 m", "B 1.12 m", "C 0.145 m shorter"], "q": "What is the total length of all three planks?"}],
-    ["Draw B and C. C is shorter than B by 0.145 m.", {"k": "bar", "rows": [{"lab": "B", "parts": [[1.12, "1.12 m", "o"]]}, {"lab": "C", "parts": [[0.975, "?", "g"], [0.145, "0.145", "w", "d"]]}]}],
-    ["Find C: take 0.145 from 1.12. Write 1.12 as 1.120 and line up the points.", {"k": "col", "op": "−", "rows": ["1.120", "0.145"], "ans": "?"}],
-    ["Put the 3 planks end to end. The total is A + B + C.", {"k": "bar", "rows": [{"top": "total: ?", "parts": [[0.56, "A 0.56 m", "p"], [1.12, "B 1.12 m", "o"], [0.975, "C ?", "g"]]}]}],
-    ["So write the length of C. Then add the 3 lengths and write the total.", {"k": "eq", "rows": ["C = 1.12 − 0.145 = ?", "0.56 + 1.12 + C = ?"]}]
-   ]
-  },
-  "fill": ["0.975", "2.655"]
+  "answer": "8.4 − 3.15 = 5.25 · 8.4 − 3.51 = 4.89 · 8.4 − 5.13 = 3.27. Also 5.31, with answer 3.09. There are 4 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["8.4 − 3.?? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["8.4 − 3.?? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["8.4 − 3.?? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["8.4 − 3.?? = 5.25"]}], [{"k": "own"}, {"k": "eq", "rows": ["8.4 − 3.15 = 5.25", "8.4 − 3.51 = 4.89", "8.4 − 5.13 = 3.27"]}]]}
  },
  "youdo-5": {
   "goal": "We decide: is 11.84 − 5.3 = 11.31 correct?",
@@ -396,5 +380,21 @@
    ]
   },
   "fill": ["6.54"]
+ },
+ "youdo-7": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Write 8.5 as 8.50.",
+   "Pick the first number: 5.25.",
+   "8.50 − 5.25 = 3.25.",
+   "So 5.25 + 3.25 = 8.5."
+  ],
+  "why": "A 0 at the end does not change the value.",
+  "say": [
+   "8.5 is the same as 8.50.",
+   "5.25 + 3.25 = 8.5"
+  ],
+  "answer": "5.25 + 3.25 = 8.5 · 4.13 + 4.37 = 8.5 · 6.21 + 2.29 = 8.5. Check: line up the points and add. The total is 8.50.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? + ? = 8.5"]}]], "write": [{"k": "eq", "rows": ["? + ? = 8.5"]}, {"k": "eq", "rows": ["5.25 + ? = 8.5"]}, {"k": "eq", "rows": ["5.25 + 3.25 = 8.5"]}, {"k": "eq", "rows": ["5.25 + 3.25 = 8.5", "4.13 + 4.37 = 8.5", "6.21 + 2.29 = 8.5"]}]}
  }
 }

@@ -261,22 +261,20 @@
   "keep": [{"k": "open", "stops": ["QR 40", "QR 50"], "at": [0, 1]}, {"k": "open", "stops": ["QR 40", "QR 50"], "jumps": [[0, 1, "?"]]}, {"k": "open", "stops": ["QR 40", "QR 50"], "jumps": [[0, 1, "QR 10"]]}]
  },
  "youdo-7": {
-  "goal": "We find: 36 dh + 18 dh, then the change from QR 1.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Draw a bar model. The whole is QR 1, the money paid.",
-   "Add the prices: 36 dh + 18 dh = 54 dh. That is the total cost.",
-   "Jump from 54 dh to 60 dh: 6 dh.",
-   "Jump from 60 dh to QR 1: 40 dh.",
-   "So 6 dh + 40 dh = 46 dh. Total 54 dh, change 46 dh."
+   "QR 1 is 100 dh.",
+   "100 − 40 = 60. The 2 things cost 60 dh.",
+   "35 + 25 = 60.",
+   "So the prices could be 35 dh and 25 dh."
   ],
-  "why": "First we find the total cost. Then we count up to the money paid.",
+  "why": "The price and the change make 100 dh.",
   "say": [
-   "Add the prices first.",
-   "Count up to QR 1.",
-   "The change is 46 dh."
+   "First find how much you spend.",
+   "Prices: 35 dh and 25 dh"
   ],
-  "answer": "Total 54 dh. Change 46 dh.",
-  "keep": [{"k": "bar", "rows": [{"top": "QR 1", "parts": [[36, "36 dh", "r"], [18, "18 dh", "b"], [46, "?", "y", "d"]]}]}, {"k": "bar", "rows": [{"top": "QR 1", "parts": [[36, "36 dh", "r"], [18, "18 dh", "b"], [46, "?", "y", "d"]], "under": [[0, 1, "54 dh"]]}]}, {"k": "open", "stops": ["54 dh", "60 dh", "QR 1"], "jumps": [[0, 1, "6 dh"]]}, {"k": "open", "stops": ["54 dh", "60 dh", "QR 1"], "jumps": [[0, 1, "6 dh"], [1, 2, "40 dh"]]}, {"k": "open", "stops": ["54 dh", "60 dh", "QR 1"], "jumps": [[0, 1, "6 dh"], [1, 2, "40 dh"], [0, 2, "46 dh", "b"]]}]
+  "answer": "Prices: 35 dh and 25 dh · Prices: 50 dh and 10 dh. The 2 prices always make 60 dh.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Prices: ? dh and ? dh"]}]], "write": [{"k": "eq", "rows": ["Prices: ? dh and ? dh"]}, {"k": "eq", "rows": ["Prices: ? dh and ? dh"]}, {"k": "eq", "rows": ["Prices: 35 dh and 25 dh"]}, {"k": "eq", "rows": ["Prices: 35 dh and 25 dh", "Prices: 50 dh and 10 dh"]}]}
  },
  "ido-0": {
   "goal": "We find: 70 dh − 63 dh = ?",
@@ -418,5 +416,23 @@
   "answer": "False. The change is 85 dh, because 15 + 85 = 100.",
   "pic": {"fp": "1r33358", "make": [["Take 10 coins of 10 dh. Together they are QR 1.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10"]]]}], ["Exchange 1 coin of 10 dh for 2 coins of 5 dh.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c5", "c5"]]]}], ["Pay 15 dh. First give 1 ten.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c5", "c5"], {"x": [0]}]]}], ["Find the coin for 5 more. Give it too. Is 95 dh left?", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c5", "c5"], {"x": [0, 9]}]]}]], "see": [["Read it two times. Teacher reads, class says it back. Point to the pencil's price.", {"k": "own", "marks": [["ring", 4, 92, 94, 42]], "h": 300}], ["Dana pays QR 1. That is 100 dh.", [{"k": "own", "h": 140}, {"k": "gk", "p": [["row", ["mon", ["n1"]], ["eq", "= 100 dh", 40], {"gap": 20}]]}]], ["Start at the price, 15 dh. Jump 5 to 20 dh.", [{"k": "own", "h": 140}, {"k": "line", "lo": 10, "hi": 100, "step": 10, "lab": 10, "pts": [[15, "15", "r"]], "jumps": [[15, 20, "+5"]]}]], ["Now jump from 20 dh to 100 dh. How big is this jump?", [{"k": "own", "h": 140}, {"k": "line", "lo": 10, "hi": 100, "step": 10, "lab": 10, "pts": [[15, "15", "r"]], "jumps": [[15, 20, "+5"], [20, 100, "?"]]}]], ["So add the 2 jumps. Is it 95 dh? Circle. Write the change.", [{"k": "own", "h": 110}, {"k": "gk", "p": [["nl", 15, 100, 5, {"j": [[15, 20, "+5"], [20, 100, "?"]], "l": [15, 20, 30, 40, 50, 60, 70, 80, 90, 100]}], ["opt", ["True", "False"], {}]]}]]], "first": true, "write": [[{"k": "own", "h": 140}, {"k": "gk", "p": [["row", ["mon", ["n1"]], ["eq", "= 100 dh", 40], {"gap": 20}]]}], [{"k": "own", "h": 140}, {"k": "line", "lo": 10, "hi": 100, "step": 10, "lab": 10, "pts": [[15, "15", "r"]], "jumps": [[15, 20, "+5"]]}], [{"k": "own", "h": 140}, {"k": "line", "lo": 10, "hi": 100, "step": 10, "lab": 10, "pts": [[15, "15", "r"]], "jumps": [[15, 20, "+5"], [20, 100, "+80"]]}], [{"k": "own", "h": 120}, {"k": "gk", "p": [["nl", 15, 100, 5, {"j": [[15, 20, "+5"], [20, 100, "+80"]], "l": [15, 20, 30, 40, 50, 60, 70, 80, 90, 100]}], ["eq", "5 + 80 = [?]", 36]]}], [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "5 + 80 = {b:85} dh", 38], ["opt", ["True", "False"]]]}]]},
   "ask": "A pencil costs 15 dh. Dana pays QR 1. Lulwa says: “The change is 95 dh.” True or false? Explain. {True|*False} // The change is [85] dh. I know because [15 + 85 = 100]."
+ },
+ "youdo-9": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "QR 1 is 100 dh.",
+   "Pick a price: 30 dh.",
+   "100 − 30 = 70. 70 is more than 50.",
+   "So the price is 30 dh and the change is 70 dh."
+  ],
+  "why": "A low price gives more change.",
+  "say": [
+   "Pick a price.",
+   "Count on to 100.",
+   "100 dh − 30 dh",
+   "= 70 dh"
+  ],
+  "answer": "100 dh − 30 dh = 70 dh · 100 dh − 45 dh = 55 dh. Any price less than 50 dh works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["100 dh − ? dh = ? dh"]}]], "write": [{"k": "eq", "rows": ["100 dh − ? dh = ? dh"]}, {"k": "eq", "rows": ["100 dh − 30 dh = ? dh"]}, {"k": "eq", "rows": ["100 dh − 30 dh = 70 dh"]}, {"k": "eq", "rows": ["100 dh − 30 dh = 70 dh", "100 dh − 45 dh = 55 dh"]}]}
  }
 }

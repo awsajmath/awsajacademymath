@@ -446,34 +446,20 @@
   }
  },
  "youdo-8": {
-  "goal": "We find: how many pencils the school buys.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "30 boxes of 100 pencils: 30 × 100.",
-   "× 100: every digit moves 2 places left.",
-   "3 tens become 3 thousands. Write 0 in each empty place.",
-   "So 30 × 100 = 3,000. The school buys 3,000 pencils."
+   "Pick boxes of 10.",
+   "How many tens are in 4,000? 400 tens.",
+   "400 × 10 = 4,000.",
+   "So the school can buy 400 boxes of 10."
   ],
-  "why": "100 times as many moves every digit 2 places left.",
+  "why": "When the box is 10 times bigger, we need 10 times fewer.",
   "say": [
-   "30 groups of 100.",
-   "Move 2 places left.",
-   "3 tens become 3 thousands."
+   "Bigger boxes mean fewer boxes.",
+   "400 boxes of 10 = 4,000"
   ],
-  "answer": "The school buys 3,000 pencils.",
-  "pic": {
-   "fp": "1elf0kz",
-   "make": [
-    ["Take 1 hundred flat. It is 1 box of 100 pencils.", {"k": "sq100", "n": 100, "names": ["1 box"]}],
-    ["Put 10 flats together: 10 boxes. 10 × 100 = 1,000 pencils.", {"k": "grp", "n": 10, "as": "txt", "t": "100", "names": "1 box"}],
-    ["Make 3 stacks of 10 boxes. That is 30 boxes. Count the thousands.", {"k": "grp", "n": 3, "as": "txt", "t": "1,000", "names": "10 boxes"}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 100 pencils and 30 boxes.", {"k": "story", "nums": ["100 pencils", "30 boxes"], "q": "How many pencils does the school buy?"}],
-    ["Draw 30 equal parts, one for each box. Each part is 100 pencils.", {"k": "bar", "rows": [{"top": "30 boxes", "n": [30, 100, "100", "o"]}]}],
-    ["Make groups of 10 boxes. 10 boxes have 10 × 100 = 1,000 pencils.", {"k": "bar", "rows": [{"top": "30 boxes", "n": [30, 100, "100", "o"], "under": [[0, 9, "1,000"], [10, 19, "1,000"], [20, 29, "1,000"]]}]}],
-    ["So add the 3 groups of 1,000. Write how many pencils.", [{"k": "bar", "rows": [{"top": "30 boxes", "n": [30, 100, "100", "o"], "under": [[0, 9, "1,000"], [10, 19, "1,000"], [20, 29, "1,000"]]}]}, {"k": "eq", "rows": ["3 × 1,000 = ?"]}]]
-   ]
-  }
+  "answer": "400 boxes of 10 = 4,000 · 40 boxes of 100 = 4,000 · 4 boxes of 1,000 = 4,000. These are the only 3 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? boxes of 10 = 4,000"]}]], "write": [{"k": "eq", "rows": ["? boxes of 10 = 4,000"]}, {"k": "eq", "rows": ["400 boxes of 10 = 4,000"]}, {"k": "eq", "rows": ["400 boxes of 10 = 4,000"]}, {"k": "eq", "rows": ["400 boxes of 10 = 4,000", "40 boxes of 100 = 4,000", "4 boxes of 1,000 = 4,000"]}]}
  },
  "warm-2": {
   "goal": "We find: the perimeter of the square.",
@@ -614,5 +600,21 @@
     [{"k": "line", "lo": 435, "hi": 470, "step": 5, "fmt": "t", "jumps": [[435, 465, "30 min"], [465, 470, "5 min"]]}, {"k": "gk", "p": [["eq", "30 + 5 = {b:35} minutes", 34]]}]
    ]
   }
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "3,000 has 30 hundreds.",
+   "I need more than 30. Pick 35.",
+   "35 × 100 = 3,500.",
+   "So there are 35 hundreds in 3,500."
+  ],
+  "why": "× 100 moves every digit 2 places left.",
+  "say": [
+   "10 hundreds make 1 thousand.",
+   "There are 35 hundreds in 3,500."
+  ],
+  "answer": "There are 35 hundreds in 3,500 · There are 31 hundreds in 3,100 · There are 38 hundreds in 3,800. Any number of hundreds from 31 to 39.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["There are ? hundreds in ?."]}]], "write": [{"k": "eq", "rows": ["There are ? hundreds in ?."]}, {"k": "eq", "rows": ["There are 35 hundreds in ?."]}, {"k": "eq", "rows": ["There are 35 hundreds in 3,500."]}, {"k": "eq", "rows": ["There are 35 hundreds in 3,500.", "There are 31 hundreds in 3,100.", "There are 38 hundreds in 3,800."]}]}
  }
 }

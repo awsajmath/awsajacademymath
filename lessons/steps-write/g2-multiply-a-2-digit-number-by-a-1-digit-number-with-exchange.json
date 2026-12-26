@@ -322,18 +322,20 @@
   "answer": "4 × 30 = 120."
  },
  "youdo-6": {
-  "goal": "We find: 22 × ? = 88",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "22 is in every group. How many groups make 88?",
-   "Count in 22s: 22, 44, 66, 88. That is 4 groups.",
-   "So 22 × 4 = 88."
+   "The ones must make 10 or more.",
+   "Try 5: 5 × 3 = 15. Exchange 10 ones for 1 ten.",
+   "20 × 3 = 60, and 60 + 15 = 75.",
+   "So 25 × 3 = 75."
   ],
-  "why": "4 groups of 22 make 88.",
+  "why": "10 ones or more make a new ten.",
   "say": [
-   "The missing number is 4.",
-   "22 × 4 = 88."
+   "The ones must make 10 or more.",
+   "25 × 3 = 75"
   ],
-  "answer": "22 × 4 = 88."
+  "answer": "25 × 3 = 75 · 24 × 3 = 72 · 29 × 3 = 87. The digit can be 4, 5, 6, 7, 8 or 9.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2? × 3 = ?"]}]], "write": [{"k": "eq", "rows": ["2? × 3 = ?"]}, {"k": "eq", "rows": ["25 × 3 = ?"]}, {"k": "eq", "rows": ["25 × 3 = 75"]}, {"k": "eq", "rows": ["25 × 3 = 75", "24 × 3 = 72", "29 × 3 = 87"]}]}
  },
  "wedo-1": {
   "goal": "We find: the multiplication that the chart shows.",

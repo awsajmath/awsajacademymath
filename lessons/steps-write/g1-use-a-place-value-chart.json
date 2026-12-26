@@ -760,5 +760,40 @@
    "8",
    "58"
   ]
+ },
+ "youdo-13": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 2 rods in Tens.",
+   "Draw more than 2 cubes in Ones: 5.",
+   "2 tens and 5 ones.",
+   "So the number is 25."
+  ],
+  "why": "The chart shows how many tens and how many ones.",
+  "say": [
+   "Rods go in Tens.",
+   "Cubes go in Ones.",
+   "2 tens and 5 ones.",
+   "The number is 25."
+  ],
+  "answer": "2 tens and 5 ones. The number is 25. Check: more cubes than rods, and 9 cubes or fewer.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 tens and ? ones. The number is ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2 tens and ? ones. The number is ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["2 tens and 5 ones. The number is ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["2 tens and 5 ones. The number is ?."]}], [{"k": "own", "marks": [["paint", "M163 73h16v16h-16zM163 89h16v16h-16zM163 105h16v16h-16zM163 121h16v16h-16zM163 137h16v16h-16zM163 153h16v16h-16zM163 169h16v16h-16zM163 185h16v16h-16zM163 201h16v16h-16zM163 217h16v16h-16z", "b"], ["paint", "M191 73h16v16h-16zM191 89h16v16h-16zM191 105h16v16h-16zM191 121h16v16h-16zM191 137h16v16h-16zM191 153h16v16h-16zM191 169h16v16h-16zM191 185h16v16h-16zM191 201h16v16h-16zM191 217h16v16h-16z", "b"], ["paint", "M395 110h28v28h-28z", "y"], ["paint", "M441 110h28v28h-28z", "y"], ["paint", "M487 110h28v28h-28z", "y"], ["paint", "M395 156h28v28h-28z", "y"], ["paint", "M441 156h28v28h-28z", "y"]]}, {"k": "eq", "rows": ["2 tens and 5 ones. The number is 25."]}]]}
+ },
+ "youdo-14": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "More than 50 needs 5 or more tens.",
+   "Put 8 in Tens and 3 in Ones: 83.",
+   "Put 5 in Tens and 8 in Ones: 58.",
+   "So 53 works too: 5 tens and 3 ones."
+  ],
+  "why": "The Tens digit tells how many tens, so it matters most.",
+  "say": [
+   "The tens digit",
+   "must be 5 or 8.",
+   "8 tens and 3 ones = 83"
+  ],
+  "answer": "8 tens and 3 ones = 83 · 5 tens and 8 ones = 58 · 5 tens and 3 ones = 53. 85 also works. There are 4 numbers.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? tens and ? ones = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? tens and ? ones = ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["8 tens and 3 ones = 83", "5 tens and 8 ones = 58", "5 tens and 3 ones = 53"]}]]}
  }
 }

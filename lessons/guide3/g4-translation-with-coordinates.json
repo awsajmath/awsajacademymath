@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is (2, 3) moved 3 squares right?",
+   "say": "Go back: left, then down.",
+   "ask": "Which number changes when a point moves right?",
    "look_for": {
-    "right": "(5, 5), (9, 5), (9, 8), (5, 8)",
-    "mistake": "Writes (2, 6): changes y, not x."
+    "right": "(5, 2) moves 3 right and 4 up · (7, 1) moves 1 right and 5 up · (2, 4) moves 6 right and 2 up. x + right = 8 and y + up = 6.",
+    "mistake": "Moves the start point right again, past (8, 6)."
    }
   },
   {
@@ -204,7 +204,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is (2, 3) moved 3 squares right?",
    "look_for": {
-    "right": "1: (5, 3) · 2: (6, 5) · 3: Image vertices (5, 2), (7, 2), (5, 5). · 4: b) (2, 8) · 5: (25, 15) · 6: 4 right and 2 up · 7: (5, 5), (9, 5), (9, 8), (5, 8) · 8: x; (8, 8)",
+    "right": "1: (5, 3) · 2: (6, 5) · 3: Image vertices (5, 2), (7, 2), (5, 5). · 4: b) (2, 8) · 5: (25, 15) · 6: 4 right and 2 up · 7: (5, 2) moves 3 right and 4 up · (7, 1) moves 1 right and 5 up · (2, 4) moves 6 right and 2 up. x + right = 8 and y + up = 6. · 8: x; (8, 8)",
     "mistake": "Writes (2, 6): changes y, not x."
    }
   },
@@ -260,6 +260,15 @@
    "look_for": {
     "right": "y; (6, 6)",
     "mistake": "Agrees with Mona: adds 4 to the x-coordinate."
+   }
+  },
+  {
+   "n": 30,
+   "say": "Move every vertex the same way.",
+   "ask": "How far up can the top vertex go?",
+   "look_for": {
+    "right": "4 right and 2 up: (5, 3), (7, 3), (5, 6). It can move 1 to 5 right and 1 or 2 up.",
+    "mistake": "Moves only 1 vertex."
    }
   }
  ]

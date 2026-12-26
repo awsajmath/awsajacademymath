@@ -330,21 +330,22 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: 2 coins that pay 60 dh.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "The pen costs 60 dh. We pay with 2 coins.",
-   "Start with the biggest coin that fits: 50 dh.",
-   "Count on from 50 to 60. Which coin fills the gap?",
-   "So the 2 coins are 50 dh and 10 dh."
+   "Pick 25 dh and 25 dh.",
+   "25 + 25 = 50. Add 10 more.",
+   "Count the coins: 3 coins.",
+   "So 25 + 25 + 10 = 60 dh."
   ],
-  "why": "50 + 10 = 60, and that is 2 coins.",
+  "why": "Different coins can make the same amount.",
   "say": [
-   "Biggest first: 50.",
-   "10 more makes 60.",
-   "50 dh and 10 dh."
+   "Start with a big coin.",
+   "Count on to 60.",
+   "25 + 25 + 10",
+   "= 60 dh"
   ],
-  "answer": "The 2 coins are 50 dh and 10 dh.",
-  "keep": [1, {"k": "gk", "p": [["mon", ["c50"]], ["bar", [["", [[50, "50 dh", "r"], [10, "?", "e"]]]], {"top": "60 dh"}]]}, {"k": "gk", "p": [["nl", 40, 70, 10, {"j": [[50, 60, "?", 1]], "m": {"50": "r", "60": "b"}, "l": [40, 70]}], ["mon", ["c50", "c25", "c10", "c5"]]]}, {"k": "gk", "p": [["mon", ["c50", "c10"]], ["bar", [["", [[50, "50 dh", "r"], [10, "10", "b"]]]], {"top": "60 dh"}]]}]
+  "answer": "25 + 25 + 10 = 60 dh · 50 + 5 + 5 = 60 dh. You can use 3, 4 or more coins. Check: 60 dh.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["25 + 25 + ? = 60 dh"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["25 + 25 + ? = 60 dh"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["25 + 25 + 10 = 60 dh", "50 + 5 + 5 = 60 dh"]}]]}
  },
  "youdo-5": {
   "goal": "We decide: do the 3 coins make 3 dh?",
@@ -378,35 +379,23 @@
   "fill": ["31"]
  },
  "youdo-7": {
-  "goal": "We find: the note Sara still needs.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Sara has QR 10 and QR 5: 10 + 5 = 15.",
-   "Sara needs QR 20.",
-   "Count on from 15: 16, 17, 18, 19, 20.",
-   "So 20 − 15 = 5. Sara needs a QR 5 note."
+   "QR 10 and QR 5 make QR 15.",
+   "QR 10 and QR 1 make QR 11.",
+   "QR 5 and QR 5 make QR 10.",
+   "QR 5 and QR 1 make QR 6.",
+   "So the total could be 15, 11, 10 or 6."
   ],
-  "why": "15 and 5 more make 20.",
+  "why": "Each pair of notes makes an amount.",
   "say": [
-   "Sara has QR 15.",
-   "Count on to 20.",
-   "Sara needs QR 5."
+   "Try QR 10",
+   "with each other note first.",
+   "The total could be 15,",
+   "11, 10 or 6."
   ],
-  "answer": "Sara needs QR 5 more: a QR 5 note.",
-  "pic": {
-   "fp": "61osav",
-   "make": [
-    ["Put out Sara's notes: QR 10 and QR 5.", {"k": "gk", "p": [["mon", ["n10", "n5"]]]}],
-    ["Leave a place for 1 more note. Sara needs QR 20.", {"k": "gk", "p": [["mon", ["n10", "n5"], {"q": 1}], ["t", "Sara needs QR 20", "n", 24]]}],
-    ["Try each of these notes in the empty place. Which makes 20?", {"k": "gk", "p": [["mon", ["n10", "n5"], {"q": 1}], ["mon", ["n1", "n5", "n10"], {"lab": "Try these"}]]}]
-   ],
-   "see": [
-    ["Read it two times. Teacher reads, class says it back. Point to Sara's notes.", {"k": "own"}],
-    ["Draw 2 bars: what Sara has and what Sara needs.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"lab": "Has", "parts": [[10, "QR 10", "o"], [5, "QR 5", "g"]]}, {"lab": "Needs", "parts": [[20, "QR 20", "p"]]}]}]],
-    ["Look at the gap. Count on from 15 to 20.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"lab": "Has", "parts": [[10, "QR 10", "o"], [5, "QR 5", "g"], [5, "?", "w", "d"]], "under": [[0, 1, "15"]]}, {"lab": "Needs", "parts": [[20, "QR 20", "p"]]}]}]],
-    ["So write how much more Sara needs.", "="]
-   ]
-  },
-  "fill": ["QR 5"]
+  "answer": "QR 15, QR 11, QR 10 and QR 6. 4 totals.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The total could be QR ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The total could be QR ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The total could be QR ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The total could be QR ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The total could be QR ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The total could be QR ?."]}]]}
  },
  "youdo-0": {
   "goal": "We find: coins that make 15 dh.",

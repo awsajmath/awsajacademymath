@@ -46,20 +46,21 @@
   "answer": "1 cm is longer than 1 mm."
  },
  "youdo-7": {
-  "goal": "We decide: is A longer, is B longer, or are they the same?",
+  "goal": "We find: one that works.",
   "steps": [
-   "A is 40 mm. B is 4 cm.",
+   "Pick A: 15 mm.",
    "1 cm = 10 mm.",
-   "4 cm is 4 groups of 10 mm: 40 mm.",
-   "40 mm and 40 mm are the same.",
-   "So circle They are the same."
+   "15 + 10 = 25.",
+   "So A is 15 mm and B is 25 mm."
   ],
-  "why": "Use the same unit first: 4 cm = 40 mm.",
+  "why": "There are 10 mm in 1 cm.",
   "say": [
    "1 cm is 10 mm.",
-   "4 cm is 40 mm."
+   "A = 15 mm B",
+   "= 25 mm"
   ],
-  "answer": "They are the same: 4 cm = 40 mm."
+  "answer": "A = 15 mm B = 25 mm. Check: the 2 numbers are 10 mm apart.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A = 15 mm B = ? mm"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A = 15 mm B = ? mm"]}], [{"k": "own"}, {"k": "eq", "rows": ["A = 15 mm B = ? mm"]}], {"k": "own"}, [{"k": "own", "marks": [["arrow", 177.0, 48, 177.0, 98, "r"], ["t", 177.0, 28, "A", "r", 28], ["arrow", 272.33333333333337, 48, 272.33333333333337, 98, "b"], ["t", 272.33333333333337, 28, "B", "b", 28]]}, {"k": "eq", "rows": ["A = 15 mm B = 25 mm"]}]]}
  },
  "warm-1": {
   "goal": "We find: 4 × 5 = ?",
@@ -496,41 +497,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: how many millimeters are in 9 cm.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "1 cm = 10 mm.",
-   "9 cm is 9 groups of 10 mm.",
-   "Count in 10s, one 10 for each cm.",
-   "So 9 × 10 = 90. The line is 90 mm long."
+   "Pick 2 cards: 2 and 5. Make 25.",
+   "Start at 0. Go to 20 mm.",
+   "Go on 5 small marks.",
+   "So the line is 25 mm long."
   ],
-  "why": "Each cm is 10 mm, so 9 cm is 9 tens of mm.",
+  "why": "Each small mark is 1 mm.",
   "say": [
-   "1 cm is 10 mm.",
-   "9 cm is 9 tens.",
-   "9 tens is 90 mm."
+   "25 mm is 2 cm",
+   "and 5 small marks.",
+   "25 mm"
   ],
-  "answer": "The line is 90 mm long.",
-  "pic": {
-   "fp": "131texk",
-   "make": [
-    ["Cut a paper strip 9 cm long. Lay it on the ruler from 0 to 9.", {"k": "own", "marks": [["fill", 26, 34, 396, 14, "o"]]}],
-    ["Look at 1 cm of the strip. How many small spaces are under it?", {"k": "own", "marks": [["fill", 26, 34, 44, 14, "g"], ["ring", 24, 46, 48, 24]]}],
-    ["There are 10 small spaces. 1 cm is 10 mm. Fold the strip at each cm.", {"k": "own", "marks": [["fill", 24, 8, 402, 39, "w"], ["fill", 26, 34, 396, 14, "o"], ["line", 70, 34, 70, 48, "n"], ["line", 114, 34, 114, 48, "n"], ["line", 158, 34, 158, 48, "n"], ["line", 202, 34, 202, 48, "n"], ["line", 246, 34, 246, 48, "n"], ["line", 290, 34, 290, 48, "n"], ["line", 334, 34, 334, 48, "n"], ["line", 378, 34, 378, 48, "n"], ["t", 48, 16, "10 mm", "r", 20], ["fill", 27, 20, 1, 1, "w"]]}],
-    ["Touch each part. Count in 10s: 10, 20, 30, ...", {"k": "own", "marks": [["fill", 24, 8, 402, 39, "w"], ["fill", 26, 34, 396, 14, "o"], ["line", 70, 34, 70, 48, "n"], ["line", 114, 34, 114, 48, "n"], ["line", 158, 34, 158, 48, "n"], ["line", 202, 34, 202, 48, "n"], ["line", 246, 34, 246, 48, "n"], ["line", 290, 34, 290, 48, "n"], ["line", 334, 34, 334, 48, "n"], ["line", 378, 34, 378, 48, "n"], ["t", 48, 18, "10", "r", 23], ["t", 92, 18, "20", "r", 23], ["t", 136, 18, "30", "r", 23], ["t", 180, 18, "?", "r", 20]]}]
-   ],
-   "see": [
-    ["Look at the line. It goes from 0 to 9 cm.", {"k": "own", "marks": [["dot", 26, 22, "r"], ["dot", 422, 22, "r"]]}],
-    ["Look at 1 cm on the ruler. How many mm is it?", {"k": "own", "marks": [["fill", 24, 8, 402, 39, "w"], ["path", "M26,48 Q48.0,20 70,48", "r"], ["t", 48, 22, "?", "r", 20]]}],
-    ["1 cm is 10 mm. Each jump of 1 cm is 10 mm more.", {"k": "own", "marks": [["fill", 24, 8, 402, 39, "w"], ["path", "M26,48 Q48.0,20 70,48", "r"], ["t", 48.0, 18.6, "10", "r", 22]]}],
-    ["So keep jumping in 10s to 9 cm. Write how many mm.", {"k": "own", "marks": [["fill", 24, 8, 402, 39, "w"], ["path", "M26,48 Q48.0,20 70,48", "r"], ["t", 48.0, 18.6, "10", "r", 22], ["path", "M70,48 Q92.0,20 114,48", "r"], ["t", 92.0, 18.6, "20", "r", 22], ["path", "M114,48 Q136.0,20 158,48", "r"], ["t", 136.0, 18.6, "30", "r", 22], ["t", 180, 24, "?", "r", 20]]}]
-   ],
-   "write": [
-    {"k": "own", "marks": [["fill", 24, 8, 402, 39, "w"], ["path", "M26,48 Q48.0,20 70,48", "r"], ["t", 48.0, 18.6, "10", "r", 22]]},
-    {"k": "own", "marks": [["fill", 24, 8, 402, 39, "w"], ["path", "M26,48 Q48,20 70,48", "r"], ["t", 48.0, 18.6, "10", "r", 22], ["path", "M70,48 Q92,20 114,48", "r"], ["t", 92.0, 18.6, "10", "r", 22], ["path", "M114,48 Q136,20 158,48", "r"], ["t", 136.0, 18.6, "10", "r", 22], ["path", "M158,48 Q180,20 202,48", "r"], ["t", 180.0, 18.6, "10", "r", 22], ["path", "M202,48 Q224,20 246,48", "r"], ["t", 224.0, 18.6, "10", "r", 22], ["path", "M246,48 Q268,20 290,48", "r"], ["t", 268.0, 18.6, "10", "r", 22], ["path", "M290,48 Q312,20 334,48", "r"], ["t", 312.0, 18.6, "10", "r", 22], ["path", "M334,48 Q356,20 378,48", "r"], ["t", 356.0, 18.6, "10", "r", 22], ["path", "M378,48 Q400,20 422,48", "r"], ["t", 400.0, 18.6, "10", "r", 22]]},
-    {"k": "own", "marks": [["fill", 24, 8, 402, 39, "w"], ["path", "M26,48 Q48.0,20 70,48", "r"], ["t", 48.0, 18.6, "10", "r", 22], ["path", "M70,48 Q92.0,20 114,48", "r"], ["t", 92.0, 18.6, "20", "r", 22], ["path", "M114,48 Q136.0,20 158,48", "r"], ["t", 136.0, 18.6, "30", "r", 22], ["t", 180, 24, "?", "r", 20]]},
-    {"k": "own", "marks": [["fill", 24, 8, 402, 39, "w"], ["path", "M26,48 Q48,20 70,48", "r"], ["t", 48.0, 18.6, "10", "r", 22], ["path", "M70,48 Q92,20 114,48", "r"], ["t", 92.0, 18.6, "20", "r", 22], ["path", "M114,48 Q136,20 158,48", "r"], ["t", 136.0, 18.6, "30", "r", 22], ["path", "M158,48 Q180,20 202,48", "r"], ["t", 180.0, 18.6, "40", "r", 22], ["path", "M202,48 Q224,20 246,48", "r"], ["t", 224.0, 18.6, "50", "r", 22], ["path", "M246,48 Q268,20 290,48", "r"], ["t", 268.0, 18.6, "60", "r", 22], ["path", "M290,48 Q312,20 334,48", "r"], ["t", 312.0, 18.6, "70", "r", 22], ["path", "M334,48 Q356,20 378,48", "r"], ["t", 356.0, 18.6, "80", "r", 22], ["path", "M378,48 Q400,20 422,48", "r"], ["t", 400.0, 18.6, "90", "b", 22]]}
-   ]
-  }
+  "answer": "25 mm · 57 mm. Also 27 mm and 52 mm.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["line", 99.5, 180.0, 214.5, 180.0, "r"], ["line", 99.5, 169.0, 99.5, 191.0, "r"], ["line", 214.5, 169.0, 214.5, 191.0, "r"], ["t", 157.0, 144.0, "25 mm", "k", 28], ["line", 351.9, 180.0, 614.0999999999999, 180.0, "r"], ["line", 351.9, 169.0, 351.9, 191.0, "r"], ["line", 614.0999999999999, 169.0, 614.0999999999999, 191.0, "r"], ["t", 483.0, 144.0, "57 mm", "k", 28]]}, {"k": "eq", "rows": ["25 mm", "57 mm"]}]]}
  },
  "youdo-8": {
   "goal": "We decide: is the line 67 mm long?",

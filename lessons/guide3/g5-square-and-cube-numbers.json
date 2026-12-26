@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Find each square first. Then add.",
+   "ask": "What is 6²?",
    "look_for": {
-    "right": "100 and 1,000",
-    "mistake": "Guesses without looking at the picture."
+    "right": "6² + 3² = 45 · 7² + 2² = 53 · 5² + 5² = 50. Also 7² + 1², 7² + 3², 6² + 4² and 5² + 4².",
+    "mistake": "Doubles: 6² = 12."
    }
   },
   {
@@ -195,7 +195,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is 1 × 1 × 1?",
    "look_for": {
-    "right": "1: 36 · 2: 49 and 100 · 3: 64 · 4: 9 > 8 · 5: a) 1 and c) 27 · 6: b) 1 · 7: 100 and 1,000",
+    "right": "1: 36 · 2: 49 and 100 · 3: 64 · 4: 9 > 8 · 5: a) 1 and c) 27 · 6: b) 1 · 7: 6² + 3² = 45 · 7² + 2² = 53 · 5² + 5² = 50. Also 7² + 1², 7² + 3², 6² + 4² and 5² + 4².",
     "mistake": "Choosing c) 3 for 6: does 1 × 3."
    }
   },
@@ -233,6 +233,15 @@
    "look_for": {
     "right": "121",
     "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Find 2³ and 4³ first.",
+   "ask": "What is 4 × 4 × 4?",
+   "look_for": {
+    "right": "3, 4, 5, 6 and 7. There are 5 numbers.",
+    "mistake": "Uses 2³ = 6 and 4³ = 12."
    }
   }
  ]

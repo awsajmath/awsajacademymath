@@ -381,34 +381,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We decide: is the green cube above the red cube?",
+  "goal": "We find: one that works.",
   "steps": [
-   "The red cube is at the top.",
-   "The green cube is lower than the red cube.",
-   "Lower means below, not above.",
-   "So the green cube is below the red cube. Circle False."
+   "Color the top cube red.",
+   "Color the middle cube blue.",
+   "Color the bottom cube green.",
+   "So red is above blue."
   ],
-  "why": "Above means higher up. Below means lower down.",
+  "why": "Above means higher up in the tower.",
   "say": [
-   "Above means higher up.",
-   "Green is lower than red.",
-   "Green is below red."
+   "Pick a place for red.",
+   "Blue is below red.",
+   "Red is above blue."
   ],
-  "answer": "False. The green cube is below the red cube. It is above the yellow cube.",
-  "pic": {
-   "fp": "1hxfnz7",
-   "make": [
-    ["Put down the yellow cube. Put green on it.", {"k": "own", "crop": [-70, -4, 264, 208], "marks": [["fill", 28, 0, 70, 66.7, "w"]]}],
-    ["Put the red cube on the green cube.", {"k": "own", "crop": [-70, -4, 264, 208]}],
-    ["Touch the red cube. Now touch the green cube.", {"k": "own", "crop": [-70, -4, 264, 208], "marks": [["dot", 62, 36, "k"], ["dot", 62, 100, "k"]]}]
-   ],
-   "see": [
-    ["Read what Talal says. Look at the tower.", {"k": "own", "crop": [-70, -4, 264, 208]}],
-    ["Find the green cube. Find the red cube.", {"k": "own", "crop": [-70, -4, 264, 208], "marks": [["t", 134, 36, "red", "r", 30], ["t", 144, 100, "green", "g", 30], ["arrow", 112, 36, 97, 36, "k"], ["arrow", 114, 100, 97, 100, "k"]]}],
-    ["Above means higher up. Go from red to green. Is it up or down?", {"k": "own", "crop": [-70, -4, 264, 208], "marks": [["arrow", 14, 36, 14, 100, "k"], ["t", 134, 36, "red", "r", 30], ["t", 144, 100, "green", "g", 30]]}],
-    ["So circle True or False.", [{"k": "own", "crop": [-70, -4, 264, 208], "h": 190}, {"k": "cards", "items": ["True", "False"]}]]
-   ]
-  }
+  "answer": "Red is above blue. There are 3 ways. Green can be in any place.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M281 6h78v78h-78z", "r"], ["paint", "M281 85h78v78h-78z", "b"], ["paint", "M281 164h78v78h-78z", "g"]]}]}
  },
  "youdo-8": {
   "goal": "We find: where to draw the triangle.",
@@ -424,5 +411,22 @@
    "below the circle."
   ],
   "answer": "A triangle under (below) the circle."
+ },
+ "youdo-9": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw a circle.",
+   "Draw a star over the circle.",
+   "The star is on top.",
+   "So the star is above the circle."
+  ],
+  "why": "Above means higher up.",
+  "say": [
+   "Draw one shape.",
+   "Then draw one above it.",
+   "The star is above the circle."
+  ],
+  "answer": "The star is above the circle. The circle can be above the star. The words match the picture.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The ? is above the circle."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The ? is above the circle."]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M320 14L334.81 49.61L373.26 52.7L343.97 77.79L352.92 115.3L320 95.2L287.08 115.3L296.03 77.79L266.74 52.7L305.19 49.61z", "y"], ["paint", "M274 184a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "b"]]}, {"k": "eq", "rows": ["The star is above the circle."]}]]}
  }
 }

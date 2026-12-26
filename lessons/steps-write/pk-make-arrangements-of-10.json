@@ -520,5 +520,23 @@
    ]
   },
   "note": "Any way of drawing 10 dots is right."
+ },
+ "youdo-6": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 7 dots here.",
+   "Count on: 8, 9, 10. Draw 3 dots here.",
+   "Count them all: 10.",
+   "So 7 here and 3 here is 10 in all."
+  ],
+  "why": "10 can be put in 2 places in many ways.",
+  "say": [
+   "Count all the dots.",
+   "Make 10.",
+   "7 here and 3 here.",
+   "10 in all."
+  ],
+  "answer": "7 here and 3 here. 10 in all. 8 and 2, or 9 and 1, also work.",
+  "pic": {"first": true, "see": [], "write": [[{"k": "own"}, {"k": "eq", "rows": ["7 here and ? here. 10 in all."]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M34.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M242.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M34.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}, {"k": "eq", "rows": ["7 here and 3 here. 10 in all."]}]]}
  }
 }

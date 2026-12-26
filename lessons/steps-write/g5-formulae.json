@@ -376,20 +376,21 @@
   "fill": ["2d+5"]
  },
  "youdo-12": {
-  "goal": "We find: l when s = 5. The formula is l = 8s.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "l is the legs. s is the spiders. 8s means 8 × s.",
-   "s = 5: l = 8 × 5.",
-   "Count in 8s, 5 times: 8, 16, 24, 32, 40.",
-   "So l = 40. 5 spiders have 40 legs."
+   "Pick 3s. When s = 4, 3 × 4 = 12.",
+   "20 − 12 = 8.",
+   "Check: 3 × 4 + 8 = 20.",
+   "So c = 3s + 8 works."
   ],
-  "why": "5 spiders with 8 legs each make 40 legs.",
+  "why": "A formula tells us what to do with s to get c.",
   "say": [
-   "s = 5.",
-   "8 × 5 = 40.",
-   "l = 40."
+   "Put 4 for s.",
+   "The answer must be 20.",
+   "c = 3s + 8"
   ],
-  "answer": "l = 8 × 5 = 40."
+  "answer": "C = 3s + 8 · c = 4s + 4 · c = 2s + 12. Also s + 16, or 5s + 0.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["c = 3s + ?"]}]], "write": [{"k": "eq", "rows": ["c = 3s + ?"]}, {"k": "eq", "rows": ["c = 3s + 8"]}, {"k": "eq", "rows": ["c = 3s + 8"]}, {"k": "eq", "rows": ["c = 3s + 8", "c = 4s + 4", "c = 2s + 12"]}]}
  },
  "youdo-10": {
   "goal": "We find: a formula for the wheels, w.",
@@ -482,36 +483,21 @@
   "fill": ["39"]
  },
  "youdo-7": {
-  "goal": "We decide: which formulas are right for a square with side t?",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "P = 4t: 4 equal sides, t + t + t + t = 4t. Yes.",
-   "A = t × t: area is side × side. Yes.",
-   "P = t + 4: only 1 side and 4 more. No.",
-   "A = 4t: that is the distance around, not the area. No.",
-   "So circle P = 4t and A = t × t."
+   "Try p = 1: 5 × 1 = 5. 5 + 20 = 25.",
+   "p = 2 gives 30. p = 3 gives 35.",
+   "p = 4 gives 40. 40 is not less than 40.",
+   "So p can be 1, 2 or 3."
   ],
-  "why": "P goes around the 4 sides. A fills the inside with rows of squares.",
+  "why": "Each time p goes up by 1, c goes up by 5.",
   "say": [
-   "P is 4 sides: 4t.",
-   "A is side times side."
+   "5p means 5 × p.",
+   "Then add 20.",
+   "p = 1, c = 25"
   ],
-  "answer": "P = 4t and A = t × t are right.",
-  "pic": {
-   "fp": "6w4g1e",
-   "make": [
-    ["Make a square with 4 sticks of 3 cm. Here t = 3.", {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 3], [0, 3]], "sides": ["3 cm", "3 cm", "3 cm", "3 cm"]}]}],
-    ["Walk your finger around it: 3 + 3 + 3 + 3. That is P.", {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 3], [0, 3]], "sides": ["3 cm", "3 cm", "3 cm", "3 cm"], "trace": [0, 1, 2, 3], "in": "P"}]}],
-    ["Fill it with 1 cm squares. Count them. That is A.", {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 3], [0, 3]], "sides": ["3 cm", "3 cm", "3 cm", "3 cm"], "grid": true}]}],
-    ["Put 3 in for t on each card. Does the card give your P or your A?", {"k": "cards", "items": ["P = 4t", "A = t × t", "P = t + 4", "A = 4t"], "w": 2}]
-   ],
-   "see": [
-    ["Draw a square. Every side is t. P is all the way around. A is the space inside.", {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 5], [0, 5]], "sides": ["t", "t", "t", "t"], "right": [0, 1, 2, 3], "in": "A"}]}],
-    ["P: put the 4 sides in one line. Compare them with t + 4.", {"k": "bar", "rows": [{"parts": [[5, "t", "o"], [5, "t", "o"], [5, "t", "o"], [5, "t", "o"]], "lab": "P"}, {"parts": [[5, "t", "o"], [4, "4", "w"]], "lab": "t + 4"}]}],
-    ["A: try t = 5. Fill the square with small squares. There are 5 rows of 5.", {"k": "arr", "r": 5, "c": 5, "as": "sq", "side": "5", "top": "5"}],
-    ["Test each card with t = 5. Around is 20 and inside is 25.", {"k": "tab", "head": ["Card", "with t = 5", "square"], "rows": [["P = 4t", "4 × 5 = 20", "P is 20"], ["A = t × t", "5 × 5 = 25", "A is 25"], ["P = t + 4", "5 + 4 = 9", "P is 20"], ["A = 4t", "4 × 5 = 20", "A is 25"]], "first": true}],
-    ["So circle every card that gives the same number as the square.", {"k": "cards", "items": ["P = 4t", "A = t × t", "P = t + 4", "A = 4t"], "w": 2}]
-   ]
-  }
+  "answer": "P = 1, c = 25 · p = 2, c = 30 · p = 3, c = 35. p = 4 does not work: c is 40.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["p = 1, c = 25"]}]], "write": [{"k": "eq", "rows": ["p = 1, c = 25"]}, {"k": "eq", "rows": ["p = 1, c = 25"]}, {"k": "eq", "rows": ["p = 1, c = 25"]}, {"k": "eq", "rows": ["p = 1, c = 25", "p = 2, c = 30", "p = 3, c = 35"]}]}
  },
  "pre-1": {
   "goal": "We find: the rule from squares to circles.",

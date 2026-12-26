@@ -449,37 +449,20 @@
   "fill": ["9/7"]
  },
  "youdo-7": {
-  "goal": "We find: the 2 missing numbers.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Row 1: look at the top numbers. ? × 3 = 12.",
-   "4 × 3 = 12. The first missing number is 4.",
-   "Row 2: 2 × ? = 10.",
-   "2 × 5 = 10. The second missing number is 5.",
-   "So write 4 and 5."
+   "The parts are elevenths.",
+   "The numerator × the number is 12.",
+   "4 × 3 = 12.",
+   "So 4 elevenths × 3 = 12 elevenths."
   ],
-  "why": "The parts stay the same size. Only the top number is multiplied.",
+  "why": "Only the numerator is multiplied.",
   "say": [
-   "4 times 3 is 12.",
-   "2 times 5 is 10."
+   "The 2 numbers multiply to make 12.",
+   "4/11 × 3 = 12/11"
   ],
-  "answer": "The missing numbers are 4 and 5: 4/7 × 3 = 12/7 and 2/9 × 5 = 10/9.",
-  "pic": {
-   "fp": "cpq2hx",
-   "make": [
-    ["Row 1: take 12 seventh pieces.", {"k": "arr", "r": 1, "c": 12, "as": "cube", "c1": "o", "top": "12 sevenths"}],
-    ["× 3 means 3 equal groups. Share the 12 pieces. Count the sevenths in one group.", {"k": "grp", "n": 3, "each": 4, "as": "cube", "names": "?/7", "c": "o"}],
-    ["Row 2: take 10 ninth pieces.", {"k": "arr", "r": 1, "c": 10, "as": "cube", "c1": "g", "top": "10 ninths"}],
-    ["Put 2 ninths in each group. Count the groups.", {"k": "grp", "n": 5, "each": 2, "as": "cube", "names": "2/9", "c": "g"}]
-   ],
-   "see": [
-    ["Row 1: draw 12 sevenths.", {"k": "bar", "rows": [{"top": "12 sevenths", "parts": [[1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"], [1, "1/7", "w"]]}]}],
-    ["Cut them into 3 equal groups. How many sevenths are in each group?", {"k": "bar", "rows": [{"top": "12 sevenths", "parts": [[1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "o"], [1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "g"], [1, "1/7", "p"], [1, "1/7", "p"], [1, "1/7", "p"], [1, "1/7", "p"]], "under": [[0, 3, "?"], [4, 7, "?"], [8, 11, "?"]]}]}],
-    ["Row 2: draw 10 ninths. Mark the first group of 2/9.", {"k": "bar", "rows": [{"top": "10 ninths", "parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"], [1, "1/9", "w"]], "under": [[0, 1, "2/9"]]}]}],
-    ["Mark groups of 2/9 until you use all 10 ninths. Count the groups.", {"k": "bar", "rows": [{"top": "10 ninths", "parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "g"], [1, "1/9", "g"], [1, "1/9", "p"], [1, "1/9", "p"], [1, "1/9", "y"], [1, "1/9", "y"], [1, "1/9", "r"], [1, "1/9", "r"]], "under": [[0, 1, "2/9"], [2, 3, "2/9"], [4, 5, "2/9"], [6, 7, "2/9"], [8, 9, "2/9"]]}]}],
-    ["So write the number in each group for row 1. Write the number of groups for row 2.", {"k": "eq", "rows": ["?/7 × 3 = 12/7", "2/9 × ? = 10/9"]}]
-   ]
-  },
-  "fill": ["4", "5"]
+  "answer": "4/11 × 3 = 12/11 · 3/11 × 4 = 12/11 · 6/11 × 2 = 12/11. Also 2 and 6, 1 and 12, or 12 and 1.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/11 × ? = 12/11"]}]], "write": [{"k": "eq", "rows": ["?/11 × ? = 12/11"]}, {"k": "eq", "rows": ["?/11 × ? = 12/11"]}, {"k": "eq", "rows": ["4/11 × 3 = 12/11"]}, {"k": "eq", "rows": ["4/11 × 3 = 12/11", "3/11 × 4 = 12/11", "6/11 × 2 = 12/11"]}]}
  },
  "ido-1": {
   "goal": "We find: 2/7 × 4 as a fraction and as a mixed number.",
@@ -571,5 +554,22 @@
    "8/5"
   ],
   "ask": "Which is equal to 2/5 × 4? Circle it. // {a) 8/20|b) 6/5|c) 2/20|*d) 8/5}"
+ },
+ "youdo-9": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "1 is 7 sevenths and 2 is 14 sevenths.",
+   "2 × 3 = 6 is too small. 2 × 4 = 8 works.",
+   "2 × 5 = 10 and 2 × 6 = 12 work. 2 × 7 = 14 is too big.",
+   "So the numbers are 4, 5 and 6."
+  ],
+  "why": "We multiply the numerator. The parts stay sevenths.",
+  "say": [
+   "1 is 7 sevenths.",
+   "2 is 14 sevenths.",
+   "The numbers are 4, 5 and 6."
+  ],
+  "answer": "4, 5 and 6. With 7, the answer is exactly 2.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 < 2/7 × ? < 2"]}]], "write": [{"k": "eq", "rows": ["1 < 2/7 × ? < 2"]}, {"k": "eq", "rows": ["1 < 2/7 × ? < 2"]}, {"k": "eq", "rows": ["1 < 2/7 × ? < 2"]}, {"k": "eq", "rows": ["1 < 2/7 × ? < 2"]}]}
  }
 }

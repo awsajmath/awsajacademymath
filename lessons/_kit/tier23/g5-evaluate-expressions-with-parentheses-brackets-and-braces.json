@@ -24,6 +24,8 @@
   "990ea0c04e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "a045f067e9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "ee14226907": "Fewer: work out the top only, then the bottom. Ask, are 4 and 4 the same?",
-  "40cabad786": "Give the first step: 2 × 6 = 12. Ask, how can 3, 4 and 1 make 6?"
+  "40cabad786": "Give the first step: 2 × 6 = 12. Ask, how can 3, 4 and 1 make 6?",
+  "b0a9841854": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "c03b1b2771": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

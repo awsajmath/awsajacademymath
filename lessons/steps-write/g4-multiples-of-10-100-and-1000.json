@@ -239,35 +239,21 @@
   "fill": ["✗", "✓", "✓"]
  },
  "youdo-6": {
-  "goal": "We find: the 2 missing numbers.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "300 × 10 = 3,000. 9,000 is 3 times as big.",
-   "The first missing number is 3 tens.",
-   "100 × 90 = 9,000. 27,000 is 3 times as big.",
-   "The second missing number is 3 hundreds.",
-   "So 300 × 30 = 9,000 and 300 × 90 = 27,000."
+   "Find a fact that makes 24: 4 × 6.",
+   "Multiply 4 by 10: 40.",
+   "Multiply 6 by 100: 600.",
+   "So 40 × 600 = 24,000."
   ],
-  "why": "Start with an easy × 10 or × 100. Then see how many of them you need.",
+  "why": "24 × 10 × 100 = 24,000.",
   "say": [
-   "300 × 30 = 9,000.",
-   "300 × 90 = 27,000."
+   "4 × 6 = 24.",
+   "Then multiply by 10 and by 100.",
+   "40 × 600 = 24,000"
   ],
-  "answer": "The missing numbers are 30 and 300.",
-  "pic": {
-   "fp": "1vnh4vq",
-   "make": [
-    ["Make 9,000 with thousands. Make 300 with hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 9}, {"H": 3}]}],
-    ["10 groups of 300 is 3 thousands. Put the 9 thousands into groups of 3.", {"k": "grp", "n": 3, "each": 3, "names": "10 × 300"}],
-    ["Now make 27,000: 27 thousands. 100 groups of 90 is 9,000. Make groups of 9 thousands.", {"k": "grp", "n": 3, "each": 9, "names": "100 × 90"}],
-    ["Count each picture: how many groups of 300? How many groups of 90?", [{"k": "grp", "n": 3, "each": 3, "names": "10 × 300"}, {"k": "grp", "n": 3, "each": 9, "names": "100 × 90"}]]
-   ],
-   "see": [
-    ["Draw 9,000. It is 300 × some number.", {"k": "bar", "rows": [{"top": "9,000", "parts": [[9000, "300 × ?", "w"]]}]}],
-    ["300 × 10 = 3,000. Cut 9,000 into parts of 3,000. How many tens?", {"k": "bar", "rows": [{"top": "9,000", "n": [3, 3000, "300 × 10", "o"]}]}],
-    ["Draw 27,000. 100 × 90 = 9,000. Cut 27,000 into parts of 9,000. How many hundreds?", {"k": "bar", "rows": [{"top": "27,000", "n": [3, 9000, "100 × 90", "g"]}]}],
-    ["So write the missing numbers.", {"k": "eq", "rows": ["300 × ? = 9,000", "? × 90 = 27,000"]}]
-   ]
-  }
+  "answer": "40 × 600 = 24,000 · 80 × 300 = 24,000 · 30 × 800 = 24,000. Also 60 × 400. Check: the first digits make 24.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × ? = 24,000"]}]], "write": [{"k": "eq", "rows": ["? × ? = 24,000"]}, {"k": "eq", "rows": ["40 × ? = 24,000"]}, {"k": "eq", "rows": ["40 × 600 = 24,000"]}, {"k": "eq", "rows": ["40 × 600 = 24,000", "80 × 300 = 24,000", "30 × 800 = 24,000"]}]}
  },
  "ido-0": {
   "goal": "We find: 342 × 20 in 2 steps.",
@@ -570,46 +556,21 @@
   "fill": ["48,000", "27,000"]
  },
  "youdo-7": {
-  "goal": "We find: the answer card for each calculation.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "8 × 40: first 8 × 4 = 32. Then × 10.",
-   "3,200 ÷ 80: first 3,200 ÷ 10 = 320. Then ÷ 8.",
-   "4 × 800: first 4 × 8 = 32. Then × 100.",
-   "32,000 ÷ 40: first 32,000 ÷ 10 = 3,200. Then ÷ 4.",
-   "So draw the lines: 8 × 40 to 320, 3,200 ÷ 80 to 40, 4 × 800 to 3,200, 32,000 ÷ 40 to 800."
+   "Pick a number to divide by last: 3.",
+   "180 ÷ 3 = 60, so I need 180 after step 1.",
+   "1,800 ÷ 10 = 180.",
+   "So 1,800 ÷ 10 ÷ 3 = 60."
   ],
-  "why": "Work in 2 steps. Check a ÷ with ×: 40 × 80 = 3,200.",
+  "why": "Dividing by 10 and then by 3 is dividing by 30.",
   "say": [
-   "I use a small fact first.",
-   "Then I multiply or divide by 10.",
-   "I draw a line to the answer."
+   "First divide by 10.",
+   "Then divide again.",
+   "1,800 ÷ 10 ÷ 3 = 60"
   ],
-  "answer": "8 × 40 = 320, 3,200 ÷ 80 = 40, 4 × 800 = 3,200 and 32,000 ÷ 40 = 800.",
-  "pic": {
-   "fp": "vekkou",
-   "make": [
-    ["8 × 40: make 8 rows of 4 tens. 8 × 4 = ?", {"k": "pv", "cols": "T", "cnt": [{"T": 4}, {"T": 4}, {"T": 4}, {"T": 4}, {"T": 4}, {"T": 4}, {"T": 4}, {"T": 4}]}],
-    ["8 × 4 = 32. There are 32 tens. Which answer card is 32 tens?", [{"k": "eq", "rows": ["8 × 40 = 32 tens"]}, {"k": "cards", "items": ["3,200", "320", "40", "800"]}]],
-    ["3,200 ÷ 80: make 3,200. ÷ 10 moves every counter 1 column right. What number is it?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 2}]}, {"k": "eq", "rows": ["3,200 ÷ 10 = ?"]}]],
-    ["3 hundreds and 2 tens. 3,200 ÷ 10 = 320.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 3, "T": 2}]}, {"k": "eq", "rows": ["3,200 ÷ 10 = 320"]}]],
-    ["Then ÷ 8. 320 is 32 tens. Share them into 8 cups. Find the answer card.", [{"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "?"}, {"k": "cards", "items": ["3,200", "320", "40", "800"]}]]
-   ],
-   "see": [
-    ["Look at the 4 calculations and the 4 answers. Each answer has 1 partner.", {"k": "own", "marks": []}],
-    ["Start with 8 × 40. Do 8 × 4 first. Then × 10.", [{"k": "own", "marks": [["ring", 1, 4, 190, 68]], "h": 230}, {"k": "tab", "head": ["Calculation", "Step 1", "Step 2"], "rows": [["8 × 40", "8 × 4 = ?", "× 10"]], "first": true}]],
-    ["8 × 4 = 32. Now find the card for 32 × 10.", [{"k": "own", "marks": [["ring", 1, 4, 190, 68]], "h": 230}, {"k": "tab", "head": ["Calculation", "Step 1", "Step 2"], "rows": [["8 × 40", "8 × 4 = 32", "32 × 10 = ?"]], "first": true}]],
-    ["Next, 3,200 ÷ 80. Do ÷ 10 first. Then ÷ 8.", [{"k": "own", "marks": [["ring", 1, 80, 190, 68]], "h": 230}, {"k": "tab", "head": ["Calculation", "Step 1", "Step 2"], "rows": [["3,200 ÷ 80", "3,200 ÷ 10 = ?", "÷ 8"]], "first": true}]],
-    ["3,200 ÷ 10 = 320. Now find the card for 320 ÷ 8.", [{"k": "own", "marks": [["ring", 1, 80, 190, 68]], "h": 230}, {"k": "tab", "head": ["Calculation", "Step 1", "Step 2"], "rows": [["3,200 ÷ 80", "3,200 ÷ 10 = 320", "320 ÷ 8 = ?"]], "first": true}]],
-    ["So do the last 2 the same way. Draw a line from each one to its answer.", [{"k": "own", "marks": [["ring", 1, 152, 190, 152]], "h": 230}, {"k": "tab", "head": ["Calculation", "Step 1", "Step 2"], "rows": [["4 × 800", "4 × 8 = ?", "? × 100"], ["32,000 ÷ 40", "32,000 ÷ 10 = ?", "? ÷ 4"]], "first": true}]]
-   ],
-   "write": [
-    [{"k": "own", "marks": [["ring", 1, 4, 190, 68]], "h": 230}, {"k": "tab", "head": ["Calculation", "Step 1", "Step 2"], "rows": [["8 × 40", "8 × 4 = 32", "32 × 10 = ?"]], "first": true}],
-    [{"k": "own", "marks": [["ring", 1, 80, 190, 68]], "h": 230}, {"k": "tab", "head": ["Calculation", "Step 1", "Step 2"], "rows": [["3,200 ÷ 80", "3,200 ÷ 10 = 320", "320 ÷ 8 = ?"]], "first": true}],
-    [{"k": "own", "marks": [["ring", 1, 156, 190, 68]], "h": 230}, {"k": "tab", "head": ["Calculation", "Step 1", "Step 2"], "rows": [["4 × 800", "4 × 8 = 32", "32 × 100 = ?"]], "first": true}],
-    [{"k": "own", "marks": [["ring", 1, 232, 190, 68]], "h": 230}, {"k": "tab", "head": ["Calculation", "Step 1", "Step 2"], "rows": [["32,000 ÷ 40", "32,000 ÷ 10 = 3,200", "3,200 ÷ 4 = ?"]], "first": true}],
-    {"k": "own", "marks": [["line", 188, 38, 246, 114, "b"], ["line", 188, 114, 246, 190, "b"], ["line", 188, 190, 246, 38, "b"], ["line", 188, 266, 246, 266, "b"]]}
-   ]
-  }
+  "answer": "1,800 ÷ 10 ÷ 3 = 60 · 2,400 ÷ 10 ÷ 4 = 60 · 4,200 ÷ 10 ÷ 7 = 60. Check: the first number is 600 times the second number.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 10 ÷ 3 = 60"]}]], "write": [{"k": "eq", "rows": ["? ÷ 10 ÷ 3 = 60"]}, {"k": "eq", "rows": ["? ÷ 10 ÷ 3 = 60"]}, {"k": "eq", "rows": ["1,800 ÷ 10 ÷ 3 = 60"]}, {"k": "eq", "rows": ["1,800 ÷ 10 ÷ 3 = 60", "2,400 ÷ 10 ÷ 4 = 60", "4,200 ÷ 10 ÷ 7 = 60"]}]}
  },
  "exit-0": {
   "goal": "We find: 13 × 300 in 2 steps.",

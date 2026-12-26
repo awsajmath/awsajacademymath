@@ -503,42 +503,22 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: 2 lines of symmetry on the rectangle, and their names.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Find the middle of each side.",
-   "Join the middle of the left side to the middle of the right side.",
-   "Join the middle of the top to the middle of the bottom.",
-   "So Line 1 is horizontal. Line 2 is vertical."
+   "Draw a horizontal side: straight across.",
+   "Draw a vertical side: straight down from one end.",
+   "Join the 2 ends with a slanted side.",
+   "So the triangle has 1 horizontal and 1 vertical side."
   ],
-  "why": "The rectangle folds in half 2 ways: across the middle and down the middle.",
+  "why": "Slanted sides are not horizontal and not vertical.",
   "say": [
-   "Fold: the halves match.",
-   "One line goes across.",
-   "One line goes up and down."
+   "A triangle can have 1 side across",
+   "and 1 side down.",
+   "The triangle has 1 horizontal",
+   "and 1 vertical side."
   ],
-  "answer": "One line is horizontal. One line is vertical.",
-  "pic": {
-   "fp": "16lhp7e",
-   "make": [
-    ["Cut out a paper rectangle.", {"k": "own"}],
-    ["Fold the top edge down to the bottom edge. The 2 halves match. Open it.", {"k": "own", "marks": [["fill", 10, 70, 180, 60, "y"], ["arrow", 100, 20, 100, 118, "b"]]}],
-    ["Fold the left edge over to the right edge. The halves match. Which way does this fold go?", {"k": "own", "marks": [["fill", 100, 10, 90, 120, "y"], ["arrow", 20, 70, 178, 70, "b"]]}]
-   ],
-   "see": [
-    ["Look at the rectangle. A line of symmetry cuts it into 2 halves that match.", {"k": "own"}],
-    ["Find the middle of the left side and the right side. Put 2 red dots.", {"k": "own", "marks": [["dot", 10, 70, "r"], ["dot", 190, 70, "r"]]}],
-    ["Find the middle of the top and the bottom. Put 2 blue dots.", {"k": "own", "marks": [["dot", 10, 70, "r"], ["dot", 190, 70, "r"], ["dot", 100, 10, "b"], ["dot", 100, 130, "b"]]}],
-    ["Straight across is horizontal. Straight up and down is vertical.", [{"k": "own", "h": 150, "marks": [["dot", 10, 70, "r"], ["dot", 190, 70, "r"], ["dot", 100, 10, "b"], ["dot", 100, 130, "b"]]}, {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 1], [0, 1]], "c": "r", "t": "horizontal"}, {"p": [[0, 0], [1.2, 0], [1.2, 4], [0, 4]], "c": "b", "t": "vertical"}]}]],
-    ["So join the red dots, then join the blue dots. Write a name for each line.", {"k": "own", "marks": [["dot", 10, 70, "r"], ["dot", 190, 70, "r"], ["dot", 100, 10, "b"], ["dot", 100, 130, "b"]]}]
-   ],
-   "write": [
-    {"k": "own", "marks": [["dot", 10, 70, "r"], ["dot", 190, 70, "r"], ["dot", 100, 10, "b"], ["dot", 100, 130, "b"]]},
-    {"k": "own", "marks": [["dot", 10, 70, "r"], ["dot", 190, 70, "r"], ["dot", 100, 10, "b"], ["dot", 100, 130, "b"], ["line", 10, 70, 190, 70, "r"]]},
-    {"k": "own", "marks": [["dot", 10, 70, "r"], ["dot", 190, 70, "r"], ["dot", 100, 10, "b"], ["dot", 100, 130, "b"], ["line", 10, 70, 190, 70, "r"], ["line", 100, 10, 100, 130, "b"]]},
-    {"k": "own", "marks": [["dot", 10, 70, "r"], ["dot", 190, 70, "r"], ["dot", 100, 10, "b"], ["dot", 100, 130, "b"], ["line", 10, 70, 190, 70, "r"], ["line", 100, 10, 100, 130, "b"], ["t", 54, 51, "Line 1", "r", 30], ["t", 54, 63.5, "horizontal", "r", 30], ["t", 145, 26, "Line 2", "b", 30], ["t", 145, 37.5, "vertical", "b", 30]]}
-   ]
-  },
-  "note": "The order can change: Line 1 can be vertical and Line 2 horizontal."
+  "answer": "The triangle has 1 horizontal and 1 vertical side. All the other sides must be slanted.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M50.86 47.86L50.86 227.29L230.29 227.29z", "r"], ["path", "M320 47.86L320 227.29L544.29 227.29L499.43 92.71z", "b"]]}]}
  },
  "exit-0": {
   "goal": "We decide: horizontal or vertical for each line.",

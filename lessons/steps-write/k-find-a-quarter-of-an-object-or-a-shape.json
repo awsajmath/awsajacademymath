@@ -418,5 +418,22 @@
    ]
   },
   "fill": ["15"]
+ },
+ "youdo-8": {
+  "goal": "We find: our own problem that works.",
+  "steps": [
+   "Draw a rectangle.",
+   "Draw a line down the middle and a line across.",
+   "There are 4 equal parts. Color 1.",
+   "So a fourth is colored."
+  ],
+  "why": "A fourth is 1 of 4 equal parts.",
+  "say": [
+   "Squares, rectangles and circles",
+   "are good shapes to use.",
+   "A fourth is colored."
+  ],
+  "answer": "A fourth is colored. 4 parts the same size. 1 part is colored.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M180 35h140v90h-140z", "r"], ["path", "M180 35h280v180h-280zM320 35v180M180 125h280", "k"]]}]}
  }
 }

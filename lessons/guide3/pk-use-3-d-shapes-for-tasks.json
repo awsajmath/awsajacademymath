@@ -147,15 +147,24 @@
   },
   {
    "n": 17,
-   "say": "Let's check our answers.",
-   "ask": "Which shapes stack?",
+   "say": "Will it roll? Will it stack?",
+   "ask": "What is this shape good for?",
    "look_for": {
-    "right": "1: the cylinder · 2: the sphere · 3: sphere to rolls; cube and rectangular prism to stacks",
-    "mistake": "Matches the sphere to stacks."
+    "right": "The sphere is good for a ball game. Cube: a tower. Cylinder: roll it down a ramp.",
+    "mistake": "Uses a sphere to build a tower."
    }
   },
   {
    "n": 18,
+   "say": "Let's check our answers.",
+   "ask": "Which shapes stack?",
+   "look_for": {
+    "right": "1: the cylinder · 2: the sphere · 3: sphere to rolls; cube and rectangular prism to stacks · 4: The sphere is good for a ball game. Cube: a tower. Cylinder: roll it down a ramp.",
+    "mistake": "Matches the sphere to stacks."
+   }
+  },
+  {
+   "n": 19,
    "say": "Find a shape for a tower and say why.",
    "ask": "Why did you choose it?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "I try to roll each shape.",
    "ask": "Do these shapes roll?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Which shape does not stack?",
    "ask": "Which shape has no flat faces?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Put flat shapes at the bottom.",
    "ask": "Which shapes stack in your tower?",
    "look_for": {

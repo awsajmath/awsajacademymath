@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Now try this one on your own.",
-   "ask": "How much do the 5 footballs cost?",
+   "say": "Use facts for 7, like 7 × 100 and 7 × 90.",
+   "ask": "What is 7 × 100?",
    "look_for": {
-    "right": "QR 120",
-    "mistake": "Guesses without looking at the picture."
+    "right": "756 = 700 + 56, 756 ÷ 7 = 108 · 756 = 630 + 126, 756 ÷ 7 = 108. Many ways work. The answer is always 108.",
+    "mistake": "Breaks 756 into 750 and 6. 7 does not divide them."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What does 1 football cost?",
    "look_for": {
-    "right": "1: 200 · 2: 100 · 3: 240 · 4: 700 ÷ 7 = 100 · 5: QR 120",
+    "right": "1: 200 · 2: 100 · 3: 240 · 4: 700 ÷ 7 = 100 · 5: 756 = 700 + 56, 756 ÷ 7 = 108 · 756 = 630 + 126, 756 ÷ 7 = 108. Many ways work. The answer is always 108.",
     "mistake": "Writing 1,036 for 2: writes 100 and 36 side by side."
    }
   },
@@ -210,6 +210,15 @@
   },
   {
    "n": 24,
+   "say": "3 buses are full. The remainder goes on the last bus.",
+   "ask": "How many people are on 3 full buses?",
+   "look_for": {
+    "right": "95 people: 95 ÷ 30 = 3 r 5 · 91 people: 91 ÷ 30 = 3 r 1 · 98 people: 98 ÷ 30 = 3 r 8. All the numbers from 91 to 99 work.",
+    "mistake": "Uses 4 full buses: 120 people."
+   }
+  },
+  {
+   "n": 25,
    "say": "Divide 768 by 24.",
    "ask": "What is 24 × 30?",
    "look_for": {

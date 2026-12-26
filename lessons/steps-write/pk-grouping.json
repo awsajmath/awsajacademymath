@@ -408,29 +408,37 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: how many teams of 4 there are.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Look at the children.",
-   "Circle a team of 4.",
-   "Circle 4 each time. How many teams?",
-   "So there are 3 teams. Circle 3."
+   "Pick 3.",
+   "Circle 3 apples. Do it again and again.",
+   "No apples are left.",
+   "So there are 4 groups of 3."
   ],
-  "why": "Each team has 4 children. Then we count the teams.",
+  "why": "The same apples can make different groups.",
   "say": [
-   "4 children in each team.",
-   "3 teams of 4."
+   "Pick your number.",
+   "Every group has that many.",
+   "There are 4 groups of 3."
   ],
-  "answer": "There are 3 teams of 4.",
-  "pic": {
-   "fp": "1iciprl",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -6, 704, 616]},
-    {"k": "own", "crop": [-6, -6, 704, 616], "marks": [["path", "M20 3h560a14 14 0 0 1 14 14v112a14 14 0 0 1 -14 14h-560a14 14 0 0 1 -14 -14v-112a14 14 0 0 1 14 -14Z", "y"], ["t", 69, 108, "1", "k", 26], ["t", 223, 108, "2", "k", 26], ["t", 377, 108, "3", "k", 26], ["t", 531, 108, "4", "k", 26]]},
-    {"k": "own", "crop": [-6, -6, 704, 616], "marks": [["path", "M20 3h560a14 14 0 0 1 14 14v112a14 14 0 0 1 -14 14h-560a14 14 0 0 1 -14 -14v-112a14 14 0 0 1 14 -14Z", "y"], ["path", "M20 157h560a14 14 0 0 1 14 14v112a14 14 0 0 1 -14 14h-560a14 14 0 0 1 -14 -14v-112a14 14 0 0 1 14 -14Z", "y"], ["path", "M20 311h560a14 14 0 0 1 14 14v112a14 14 0 0 1 -14 14h-560a14 14 0 0 1 -14 -14v-112a14 14 0 0 1 14 -14Z", "y"], ["t", 642, 73, "1", "k", 30], ["t", 642, 227, "2", "k", 30], ["t", 642, 381, "?", "k", 30]]},
-    {"k": "own", "crop": [-6, -6, 704, 616], "marks": [["path", "M20 3h560a14 14 0 0 1 14 14v112a14 14 0 0 1 -14 14h-560a14 14 0 0 1 -14 -14v-112a14 14 0 0 1 14 -14Z", "y"], ["path", "M20 157h560a14 14 0 0 1 14 14v112a14 14 0 0 1 -14 14h-560a14 14 0 0 1 -14 -14v-112a14 14 0 0 1 14 -14Z", "y"], ["path", "M20 311h560a14 14 0 0 1 14 14v112a14 14 0 0 1 -14 14h-560a14 14 0 0 1 -14 -14v-112a14 14 0 0 1 14 -14Z", "y"], ["t", 642, 73, "1", "k", 30], ["t", 642, 227, "2", "k", 30], ["t", 642, 381, "3", "b", 38], ["path", "M269 490h62a14 14 0 0 1 14 14v82a14 14 0 0 1 -14 14h-62a14 14 0 0 1 -14 -14v-82a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "6 groups of 2, or 3 groups of 4.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 75, 4, 100, 298, "b"], ["ring", 205, 4, 100, 298, "b"], ["ring", 335, 4, 100, 298, "b"], ["ring", 465, 4, 100, 298, "b"]]}]}
+ },
+ "youdo-4": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw a group of 3 raisins.",
+   "Draw another group of 3. That is 6 raisins.",
+   "Each group has 3.",
+   "So there are 2 groups of 3."
+  ],
+  "why": "6 can be put into the same size groups in many ways.",
+  "say": [
+   "Use 6 raisins.",
+   "Same number in each group.",
+   "There are 2 groups of 3."
+  ],
+  "answer": "There are 2 groups of 3. 3 groups of 2, or 6 groups of 1.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["oval", 133, 51, 164, 148, "b"], ["paint", "M196 93a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "p"], ["paint", "M162 149a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "p"], ["paint", "M230 149a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "p"], ["oval", 343, 51, 164, 148, "b"], ["paint", "M406 93a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "p"], ["paint", "M372 149a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "p"], ["paint", "M440 149a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "p"]]}]}
  }
 }

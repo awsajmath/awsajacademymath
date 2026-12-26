@@ -428,5 +428,40 @@
     {"k": "own", "crop": [-6, -4, 156, 380], "marks": [["path", "M28 14h88a14 14 0 0 1 14 14v76a14 14 0 0 1 -14 14h-88a14 14 0 0 1 -14 -14v-76a14 14 0 0 1 14 -14Z", "b"]]}
    ]
   }
+ },
+ "youdo-4": {
+  "goal": "We find: our own problem that works.",
+  "steps": [
+   "Draw a square and a triangle on top of it.",
+   "Draw a circle in the square.",
+   "Look, then draw the same shapes again.",
+   "So both houses have the same shapes and places."
+  ],
+  "why": "A copy has the same shapes in the same places.",
+  "say": [
+   "Draw your picture first.",
+   "Then draw it again.",
+   "Both houses have the same shapes",
+   "and places."
+  ],
+  "answer": "Both houses have the same shapes and places. Check: 3 shapes, the same places in both.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M89 100h130v118h-130z", "b"], ["path", "M89 100L154 18L219 100z", "r"], ["path", "M122 159a32 32 0 1 1 64 0a32 32 0 1 1 -64 0z", "g"], ["path", "M415 100h130v118h-130z", "b"], ["path", "M415 100L480 18L545 100z", "r"], ["path", "M448 159a32 32 0 1 1 64 0a32 32 0 1 1 -64 0z", "g"]]}]}
+ },
+ "youdo-5": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Color the first house. Make the roof red.",
+   "Look at the copy. Make its roof red.",
+   "Do each shape the same way.",
+   "So the 2 houses match."
+  ],
+  "why": "In a copy, each shape matches.",
+  "say": [
+   "Pick your colors.",
+   "Then make the next one the same.",
+   "The 2 houses match."
+  ],
+  "answer": "The 2 houses match. Any colors work. Each shape must match.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M55 116h200v164h-200z", "y"], ["paint", "M25 116L155 8L285 116z", "r"], ["paint", "M83 180h62v100h-62z", "b"], ["paint", "M173 192a30 30 0 1 1 60 0a30 30 0 1 1 -60 0z", "g"], ["paint", "M385 116h200v164h-200z", "y"], ["paint", "M355 116L485 8L615 116z", "r"], ["paint", "M413 180h62v100h-62z", "b"], ["paint", "M503 192a30 30 0 1 1 60 0a30 30 0 1 1 -60 0z", "g"]]}]}
  }
 }

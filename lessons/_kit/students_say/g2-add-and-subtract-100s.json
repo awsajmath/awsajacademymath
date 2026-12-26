@@ -24,6 +24,8 @@
   "3538e66127": "I compare the *hundreds digits*. / The tens and ones stay. | 148 + [500] = 648. / 397 − [200] = 197.",
   "8e24bfe83f": "0 hundreds: / no *0 in front*. | 736 − 700 = [36], / [not 036]. / Amal is [not right].",
   "a02487271b": "I add 100s, / then *subtract 100s*. / Only the hundreds change. | 295 + 400 = [695]. / [695] − 100 = [595]. / There are [595] cakes.",
-  "26b90a7e7e": "I know 9 − 5 = 4. / Only the [hundreds] change. | 963 − 500 = [463]. / I circle [hundreds]."
+  "26b90a7e7e": "I know 9 − 5 = 4. / Only the [hundreds] change. | 963 − 500 = [463]. / I circle [hundreds].",
+  "42643e377f": "Look at the *hundreds* digits: / 4 and 6. | 434 + [300] − [100] = 634",
+  "fce4a59084": "863 take away 400 is 463. / That is less than 500. | There are 5 answers: / 400, 500, 600, 700, [800]."
  }
 }

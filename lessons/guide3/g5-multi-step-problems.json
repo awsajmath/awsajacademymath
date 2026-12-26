@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Now try this one on your own.",
-   "ask": "How much rope is left?",
+   "say": "First find how much rope Ali cuts in all.",
+   "ask": "How much rope is cut in all?",
    "look_for": {
-    "right": "28/8 − 6/8 − 9/8 = 13/8 = 1 5/8 m",
-    "mistake": "Guesses without looking at the picture."
+    "right": "2 − 1/2 − 3/4 = 3/4 · 2 − 5/8 − 5/8 = 3/4. The 2 pieces add to 5 fourths.",
+    "mistake": "Makes the 2 pieces add to 3 fourths."
    }
   },
   {
@@ -204,7 +204,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How much taller is the sunflower?",
    "look_for": {
-    "right": "1: 8/12 + 2/12 + 1/12 = 11/12 · 2: 2 1/4 · 3: 7/4 − 2/4 + 1/4 = 6/4 = 1 1/2 · 4: True. Both sides have 5 wholes and 1/3 + 1/4 . · 5: 7/10 · 6: 21/4 − 10/4 = 11/4 = 2 3/4 feet · 7: 3/6 + 2/6 + 1/6 = 6/6 = 1 · 8: 1 2/4 + 3/4 = 1 5/4 = 2 1/4 km · 9: 28/8 − 6/8 − 9/8 = 13/8 = 1 5/8 m",
+    "right": "1: 8/12 + 2/12 + 1/12 = 11/12 · 2: 2 1/4 · 3: 7/4 − 2/4 + 1/4 = 6/4 = 1 1/2 · 4: True. Both sides have 5 wholes and 1/3 + 1/4 . · 5: 7/10 · 6: 21/4 − 10/4 = 11/4 = 2 3/4 feet · 7: 3/6 + 2/6 + 1/6 = 6/6 = 1 · 8: 1 2/4 + 3/4 = 1 5/4 = 2 1/4 km · 9: 2 − 1/2 − 3/4 = 3/4 · 2 − 5/8 − 5/8 = 3/4. The 2 pieces add to 5 fourths.",
     "mistake": "Leaving 11/4 as the answer."
    }
   },
@@ -228,11 +228,11 @@
   },
   {
    "n": 26,
-   "say": "Add what Lina uses, then subtract from 5.",
-   "ask": "How much ribbon is left?",
+   "say": "Change all the fractions to eighths first.",
+   "ask": "How many eighths are in 1 half?",
    "look_for": {
-    "right": "1 2/4 + 2 1/4 = 3 3/4 ; 5 − 3 3/4 = 1 1/4 m",
-    "mistake": "Writes 3 1/2 m: takes away only the 1 1/2 m."
+    "right": "7/8 − 1/2 + 1/4 · 7/8 − 1/2 − 1/4. The first sign is −. The answers are 5 eighths and 1 eighth.",
+    "mistake": "Uses + first, so the answer is more than 1."
    }
   }
  ]

@@ -353,23 +353,22 @@
   "answer": "6 × 5 = 4 × 5 + 2 × 5. Both are 30."
  },
  "youdo-6": {
-  "goal": "We find: 4 × 5 dh, then the change from 50 dh.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Draw a bar model. The whole is 50 dh, the money paid.",
-   "Find the cost: 4 × 5 dh. Count in 5s: 5, 10, 15, 20.",
-   "The cost is 20 dh.",
-   "Count up from 20 dh to 50 dh in jumps of 10 dh. Count the jumps.",
-   "So 3 jumps of 10 dh make 30 dh. Jassim gets 30 dh change."
+   "Pick 6 sandwiches.",
+   "6 × 5 = 30 dh.",
+   "50 − 30 = 20 dh.",
+   "So Ali buys 6 sandwiches and gets 20 dh change."
   ],
-  "why": "First we find the total cost. Then we count up to the money paid.",
+  "why": "Each sandwich is 5 dh more, so we count in 5s.",
   "say": [
-   "4 sandwiches cost 20 dh.",
-   "Count up to 50 dh.",
-   "The change is 30 dh."
+   "Count in 5s.",
+   "Then take away from 50.",
+   "6 sandwiches cost 30 dh.",
+   "Change: 20 dh"
   ],
-  "answer": "30 dh",
-  "keep": [0, {"k": "open", "stops": ["0", "5", "10", "15", "?"], "jumps": [[0, 1, "5 dh"], [1, 2, "5 dh"], [2, 3, "5 dh"], [3, 4, "5 dh"]]}, {"k": "bar", "rows": [{"parts": [[20, "20 dh", "r"], [30, "?", "y", "d"]], "top": "50 dh"}]}, {"k": "open", "stops": ["20 dh", "30 dh", "40 dh", "50 dh"], "jumps": [[0, 1, "10 dh"], [1, 2, "10 dh"], [2, 3, "10 dh"]]}, {"k": "open", "stops": ["20 dh", "30 dh", "40 dh", "50 dh"], "jumps": [[0, 1, "10 dh"], [1, 2, "10 dh"], [2, 3, "10 dh"], [0, 3, "30 dh", "b"]]}],
-  "makePics": [-1, -1, {"k": "open", "stops": ["20 dh", "50 dh"], "jumps": []}, {"k": "gk", "p": [["mon", ["c10", "c10", "c10"], {}], ["t", "20 dh → 50 dh", "b", 30]]}, {"k": "gk", "p": [["mon", ["c10", "c10", "c10"], {}], ["t", "?", "r", 40]]}]
+  "answer": "6 sandwiches cost 30 dh. Change: 20 dh · 9 sandwiches cost 45 dh. Change: 5 dh. Ali can buy 1 to 9 sandwiches.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6 sandwiches cost ? dh. Change: ? dh"]}]], "write": [{"k": "eq", "rows": ["6 sandwiches cost ? dh. Change: ? dh"]}, {"k": "eq", "rows": ["6 sandwiches cost 30 dh. Change: ? dh"]}, {"k": "eq", "rows": ["6 sandwiches cost 30 dh. Change: 20 dh"]}, {"k": "eq", "rows": ["6 sandwiches cost 30 dh. Change: 20 dh", "9 sandwiches cost 45 dh. Change: 5 dh"]}]}
  },
  "youdo-7": {
   "goal": "We decide: is Asma right that 5 × 7 = 30?",
@@ -459,5 +458,23 @@
    "45 = 5 × 9."
   ],
   "answer": "60 = 12 × 5 and 45 = 5 × 9."
+ },
+ "youdo-10": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "1 × 5 = 5 and 2 × 5 = 10.",
+   "3 × 5 = 15 and 4 × 5 = 20.",
+   "5 × 5 = 25. That is the same, not less.",
+   "So the numbers are 1, 2, 3 and 4."
+  ],
+  "why": "Fewer fives make a smaller answer.",
+  "say": [
+   "Count in 5s.",
+   "Stop before 25.",
+   "The numbers are 1,",
+   "2, 3 and 4."
+  ],
+  "answer": "1, 2, 3 and 4. 5 × 5 is 25.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 5 < 25"]}]], "write": [{"k": "eq", "rows": ["? × 5 < 25"]}, {"k": "eq", "rows": ["? × 5 < 25"]}, {"k": "eq", "rows": ["? × 5 < 25"]}, {"k": "eq", "rows": ["? × 5 < 25"]}]}
  }
 }

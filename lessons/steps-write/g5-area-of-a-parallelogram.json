@@ -166,37 +166,21 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: which flag has the greater area, and how much greater.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Parallelogram: 8 × 5 = 40 cm².",
-   "Square: 6 × 6 = 36 cm².",
-   "40 is greater than 36. Take away to find the difference.",
-   "So 40 − 36 = 4. The parallelogram flag is 4 cm² greater."
+   "Try height 4 cm. The base is 4 + 2 = 6 cm.",
+   "6 × 4 = 24.",
+   "24 is between 20 and 50.",
+   "So base 6 cm and height 4 cm works."
   ],
-  "why": "A parallelogram has the same area as a rectangle with the same base and height.",
+  "why": "The area of a parallelogram is base × perpendicular height.",
   "say": [
-   "Base times height is 40.",
-   "6 times 6 is 36.",
-   "I find the difference."
+   "Base × height gives the area.",
+   "6 cm × 4 cm",
+   "= 24 cm²"
   ],
-  "answer": "The parallelogram flag has the greater area. It is 4 cm² greater.",
-  "pic": {
-   "fp": "1f1mpcd",
-   "make": [
-    ["Cut the parallelogram flag from squared paper. Base 8, height 5.", {"k": "grid", "noax": true, "x": [0, 12], "y": [0, 6], "polys": [{"p": [[0, 0], [8, 0], [11, 5], [3, 5]], "c": "o"}]}],
-    ["Cut the end triangle and move it. Now it is a rectangle: 5 rows of 8 squares, 40.", {"k": "grid", "noax": true, "x": [0, 12], "y": [0, 6], "polys": [{"p": [[3, 0], [8, 0], [11, 5], [3, 5]], "c": "o"}, {"p": [[8, 0], [11, 0], [11, 5]], "c": "y"}, {"p": [[0, 0], [3, 0], [3, 5]], "c": "r", "dash": true}]}],
-    ["Make the square flag with tiles: 6 rows of 6, 36 tiles.", {"k": "arr", "r": 6, "c": 6, "as": "sq", "top": "6", "side": "6"}],
-    ["Put the 36 tiles on the 40 squares. Count the squares that are still empty.", {"k": "arr", "r": 5, "c": 8, "as": "sq", "on": 36}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 8 cm, 5 cm and 6 cm by 6 cm.", {"k": "story", "nums": ["8 cm", "5 cm", "6 cm by 6 cm"], "q": "Which flag has the greater area? How much greater?"}],
-    ["Draw the parallelogram flag. Base times height: 8 × 5 = 40 cm².", {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [11, 5], [3, 5]], "c": "o", "sides": ["8 cm", "", "", ""], "cut": [[3, 0, 3, 5, "5 cm"]]}]}],
-    ["Draw the square flag. 6 × 6 = 36 cm².", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 6], [0, 6]], "c": "g", "sides": ["6 cm", "6 cm", "", ""]}]}],
-    ["Draw a bar for each area. Start them at the same place.", {"k": "bar", "rows": [{"lab": "parallelogram", "parts": [[40, "40 cm²", "o"]]}, {"lab": "square", "parts": [[36, "36 cm²", "g"]]}]}],
-    ["So write which flag is greater, and how much is in the gap.", {"k": "bar", "rows": [{"lab": "parallelogram", "parts": [[40, "40 cm²", "o"]]}, {"lab": "square", "parts": [[36, "36 cm²", "g"], [4, "?", "y", "d"]]}]}]
-   ]
-  },
-  "fill": ["4"]
+  "answer": "6 cm × 4 cm = 24 cm² · 7 cm × 5 cm = 35 cm² · 8 cm × 6 cm = 48 cm². Base 5 is too small: 15. Base 9 is too big: 63.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6 cm × 4 cm = ? cm²"]}]], "write": [{"k": "eq", "rows": ["6 cm × 4 cm = ? cm²"]}, {"k": "eq", "rows": ["6 cm × 4 cm = 24 cm²"]}, {"k": "eq", "rows": ["6 cm × 4 cm = 24 cm²"]}, {"k": "eq", "rows": ["6 cm × 4 cm = 24 cm²", "7 cm × 5 cm = 35 cm²", "8 cm × 6 cm = 48 cm²"]}]}
  },
  "pre-0": {
   "goal": "We find: the area of the rectangle.",

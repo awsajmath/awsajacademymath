@@ -268,21 +268,20 @@
   "answer": "2 tenths = 20 hundredths."
  },
  "youdo-6": {
-  "goal": "We find: 26 hundredths as tenths and hundredths.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Put the 26 hundredths in groups of 10.",
-   "Ring each group of 10. Exchange each ring for 1 tenth.",
-   "Count the rings. That is the tenths.",
-   "Count the hundredths not in a ring.",
-   "So 26 hundredths = 2 tenths and 6 hundredths."
+   "Draw 4 counters in the ones.",
+   "Leave the tenths empty.",
+   "Draw 2 counters in the hundredths. That is 6 counters.",
+   "So the number is 4.02."
   ],
-  "why": "10 hundredths make 1 tenth. 26 hundredths is 2 groups of 10 and 6 more.",
+  "why": "The 0 shows that there are no tenths.",
   "say": [
-   "Ring each 10 hundredths.",
-   "Each ring is 1 tenth.",
-   "2 tenths and 6 hundredths."
+   "Write 0 in the tenths place.",
+   "4.02"
   ],
-  "answer": "26 hundredths = 2 tenths and 6 hundredths (or 1 tenth and 16 hundredths)."
+  "answer": "4.02 · 3.03 · 1.05. Also 5.01, 2.04, 6 and 0.06.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["paint", "M44 92a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 74.0, 92.0, "1", "k", 22], ["paint", "M112 92a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 142.0, 92.0, "1", "k", 22], ["paint", "M44 160a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 74.0, 160.0, "1", "k", 22], ["paint", "M112 160a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 142.0, 160.0, "1", "k", 22], ["paint", "M468 126a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 498.0, 126.0, "0.01", "k", 22], ["paint", "M536 126a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 566.0, 126.0, "0.01", "k", 22]]}, {"k": "eq", "rows": ["4.02", "3.03", "1.05"]}]]}
  },
  "exit-0": {
   "goal": "We find: the number shown.",
@@ -400,37 +399,20 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the greatest number with the cards 0, 3 and 6.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "The ones place has the greatest value.",
-   "6 is the greatest digit. Put 6 in the ones.",
-   "3 is greater than 0. Put 3 in the tenths.",
-   "So 0 goes in the hundredths. The greatest number is 6.30."
+   "The ones can be 0 or 2, not 7.",
+   "With 0 ones: 0.27 and 0.72.",
+   "With 2 ones: 2.07 and 2.70.",
+   "So there are 4 numbers."
   ],
-  "why": "The greatest digit goes in the place with the greatest value.",
+  "why": "The ones digit is worth the most here.",
   "say": [
-   "6 goes in the ones.",
-   "3 goes in the tenths.",
-   "0 goes in the hundredths."
+   "Look at the ones first.",
+   "There are 4 numbers."
   ],
-  "answer": "The greatest number is 6.30.",
-  "pic": {
-   "fp": "a0lb65",
-   "make": [
-    ["Make number cards 0, 3 and 6. Put them on the table.", {"k": "cards", "items": ["0", "3", "6"]}],
-    ["Make a number. Try 0 in the ones: 0.36. This is less than 1.", {"k": "pv", "cols": "O . t h", "rows": ["0.36"], "hl": ["O"]}],
-    ["Try 3 in the ones: 3.06. This is greater. Can you make a greater number?", {"k": "pv", "cols": "O . t h", "rows": ["0.36", "3.06"], "hl": ["O"]}]
-   ],
-   "see": [
-    ["Look at the 3 cards: 0, 3 and 6. Each card goes in one column.", {"k": "own"}],
-    ["Look at the 3 columns. Which place has the greatest value?", {"k": "own", "marks": [["t", 54, 170, "1", "b", 32], ["t", 154, 170, "0.1", "b", 32], ["t", 254, 170, "0.01", "b", 32]]}],
-    ["The ones place has the greatest value. 1 is greater than 0.1 and 0.01.", {"k": "own", "marks": [["path", "M4 90H104V208H4Z", "r"], ["t", 54, 170, "1", "b", 32], ["t", 154, 170, "0.1", "b", 32], ["t", 254, 170, "0.01", "b", 32]]}],
-    ["Look at the cards. Find the greatest digit. Put it in the ones.", {"k": "own", "marks": [["path", "M4 90H104V208H4Z", "r"], ["path", "M-1 -1H199V77H-1Z", "o"], ["t", 54, 170, "?", "r", 40]], "crop": [-6, -6, 320, 220]}],
-    ["Look at the 2 cards that are left. Put the greater digit in the tenths.", {"k": "own", "marks": [["path", "M104 90H204V208H104Z", "r"], ["t", 54, 170, "?", "r", 40], ["t", 154, 170, "?", "r", 40]], "crop": [-6, -6, 320, 220]}],
-    ["So put the last card in the hundredths. Write your number.", {"k": "own", "marks": [["path", "M204 90H304V208H204Z", "r"], ["t", 54, 170, "?", "r", 40], ["t", 154, 170, "?", "r", 40], ["t", 254, 170, "?", "r", 40]], "crop": [-6, -6, 320, 220]}]
-   ]
-  },
-  "fill": ["6", "3", "0"]
+  "answer": "There are 4 numbers. 0.27, 0.72, 2.07 and 2.70.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?.??"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?.??"]}], [{"k": "own"}, {"k": "eq", "rows": ["?.??"]}], [{"k": "own"}, {"k": "eq", "rows": ["?.??"]}], [{"k": "own"}, {"k": "eq", "rows": ["?.??"]}]]}
  },
  "youdo-8": {
   "goal": "We find: the number shown.",

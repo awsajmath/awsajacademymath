@@ -147,15 +147,24 @@
   },
   {
    "n": 17,
-   "say": "Let's check our answers.",
-   "ask": "Which shape is the rectangle?",
+   "say": "All of these shapes have 4 sides.",
+   "ask": "Are all 4 sides the same length?",
    "look_for": {
-    "right": "1: the square (in the middle) · 2: the rectangle and the square · 3: the tall rectangle (on the right)",
-    "mistake": "Circles the triangle: it has 3 sides, not 4."
+    "right": "I have 3 shapes. Each one has 4 sides. Any size works. Count 4 sides on each shape.",
+    "mistake": "Draws 2 rectangles that are the same."
    }
   },
   {
    "n": 18,
+   "say": "Let's check our answers.",
+   "ask": "Which shape is the rectangle?",
+   "look_for": {
+    "right": "1: the square (in the middle) · 2: the rectangle and the square · 3: the tall rectangle (on the right) · 4: I have 3 shapes. Each one has 4 sides. Any size works. Count 4 sides on each shape.",
+    "mistake": "Circles the triangle: it has 3 sides, not 4."
+   }
+  },
+  {
+   "n": 19,
    "say": "Find the shapes with 4 sides.",
    "ask": "Which shapes have 4 sides?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Count the sides. Circle the rectangle.",
    "ask": "Which shape has 2 long sides and 2 short sides?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Count the sides. Color each shape with 4 sides.",
    "ask": "How many sides does the tall shape have?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Draw a shape with 4 sides.",
    "ask": "What shape did you draw?",
    "look_for": {

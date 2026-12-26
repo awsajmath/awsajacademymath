@@ -34,6 +34,8 @@
   "8fd28a781f": "I *count on* / 1 for each mark. | [13], [16], [19].",
   "8ea3afc5dc": "I *count back* / from 20. | 19, 18, 17, 16. / The arrow / points to [16].",
   "74c26faf05": "Each mark is 1. / I *count* from 0. | 1, 2, 3, 4, 5, 6, [7]. / The arrow / points to [7].",
-  "77bae904e6": "Each mark is 1. / I *count on* from 4. | 5, 6. / The arrow / points to [6]."
+  "77bae904e6": "Each mark is 1. / I *count on* from 4. | 5, 6. / The arrow / points to [6].",
+  "dd5735ba91": "Cover 3 numbers. / Look before and after. | [15], [16], [17]",
+  "19e4eb942a": "Count the marks from 0. / Go past 5. | [6] and [9]"
  }
 }

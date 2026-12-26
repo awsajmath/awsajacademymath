@@ -165,15 +165,24 @@
   },
   {
    "n": 19,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "Is 3.4 × 4 equal to 1,360?",
+   "say": "Look at the ones first. Will the product be greater than 10?",
+   "ask": "What is 4 × 5?",
    "look_for": {
-    "right": "1: 1.4 · 2: 9.6 · 3: 19.44 · 4: No. 3.4 is 34 ÷ 10, so the answer is 136 ÷ 10 = 13.6. Estimate: 3 × 4 = 12, so 1,360 is far too big.",
-    "mistake": "Agreeing with Amir."
+    "right": "4.2 × 5 = 21 · 5.2 × 4 = 20.8. Also 2.4 × 5 and 5.4 × 2. 2.5 × 4 is exactly 10.",
+    "mistake": "Puts the small cards first and gets 9."
    }
   },
   {
    "n": 20,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Is 3.4 × 4 equal to 1,360?",
+   "look_for": {
+    "right": "1: 1.4 · 2: 9.6 · 3: 19.44 · 4: No. 3.4 is 34 ÷ 10, so the answer is 136 ÷ 10 = 13.6. Estimate: 3 × 4 = 12, so 1,360 is far too big. · 5: 4.2 × 5 = 21 · 5.2 × 4 = 20.8. Also 2.4 × 5 and 5.4 × 2. 2.5 × 4 is exactly 10.",
+    "mistake": "Agreeing with Amir."
+   }
+  },
+  {
+   "n": 21,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 4.3 × 4?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Multiply the ones and the tenths.",
    "ask": "What is 2.4 × 3?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Check each one.",
    "ask": "Is 0.6 × 7 equal to 42?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "There is a 0 in the tenths.",
    "ask": "What is 2.09 × 6?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "52 × 4 = 208.",
    "ask": "What is 5.2 × 4?",
    "look_for": {
@@ -218,12 +227,12 @@
    }
   },
   {
-   "n": 25,
-   "say": "Find the mass of 4 jars, then add the rice.",
-   "ask": "What is the total mass?",
+   "n": 26,
+   "say": "Try a number of jars. Then multiply.",
+   "ask": "What is 3.25 × 4?",
    "look_for": {
-    "right": "3.25 × 4 = 13 kg. 13 + 2.5 = 15.5 kg",
-    "mistake": "Stopping at 13 kg."
+    "right": "4, 5 or 6 jars: 13, 16.25 or 19.5 kg.",
+    "mistake": "Stops after 1 answer."
    }
   }
  ]

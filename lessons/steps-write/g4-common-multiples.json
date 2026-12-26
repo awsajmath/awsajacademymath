@@ -308,38 +308,22 @@
   "makePics": [-1, {"k": "bar", "rows": [{"lab": "7s", "parts": [[7, "7", "r"], [7, "7", "r"]]}, {"lab": "2s", "parts": [[2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"]]}]}, {"k": "bar", "rows": [{"lab": "7s", "parts": [[7, "7", "r"], [7, "7", "r"], [7, "7", "r"], [7, "7", "r"], [7, "7", "r"], [7, "7", "r"]]}, {"lab": "2s", "parts": [[2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"], [2, "2", "b"]]}]}]
  },
  "youdo-6": {
-  "goal": "We find: when Noor and Ali next swim on the same day.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Same day means a common multiple of 3 and 10.",
-   "Count in 10s: 10, 20, 30.",
-   "Check each in the 3s: 30 = 3 × 10.",
-   "They swim together again 30 days after March 1.",
-   "So 1 + 30 = 31. They next swim on the same day on March 31."
+   "Count in 3s: 3, 6, 9, 12, 15, 18, 21, 24.",
+   "Count in 4s: 4, 8, 12, 16, 20, 24.",
+   "24 is in both lists.",
+   "So 24 is a common multiple of 3 and 4."
   ],
-  "why": "30 is the first common multiple of 3 and 10, and 1 + 30 = 31.",
+  "why": "A common multiple is in both lists.",
   "say": [
-   "Same day means a common multiple.",
-   "30 is the first.",
-   "They swim on March 31."
+   "24 must be",
+   "in both lists of multiples.",
+   "24 is a common multiple",
+   "of 3 and 4."
   ],
-  "answer": "They next swim on the same day on March 31.",
-  "pic": {
-   "fp": "qix9en",
-   "make": [
-    ["Take a chart of the days in March. Both swim on day 1. Color it for Noor. Ring it for Ali.", {"k": "sq100", "nums": true, "upto": 31, "shade": [1], "ring": [1]}],
-    ["Noor swims every 3 days. Color 4, 7, 10 and go on to 22.", {"+": 1, "shade": [1, 4, 7, 10, 13, 16, 19, 22]}],
-    ["Ali swims every 10 days. Ring 11 and 21. Noor does not swim on those days.", {"+": 1, "shade": [1, 4, 7, 10, 13, 16, 19, 22], "ring": [1, 11, 21]}],
-    ["Keep going for Noor and for Ali. Stop at the first day with both.", {"+": 1}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 3 days, 10 days and March 1.", {"k": "story", "nums": ["3 days", "10 days", "March 1"], "q": "When do they next swim on the same day?"}],
-    ["Count the days after March 1. Noor swims every 3 days. Jump in 3s above the line.", {"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": [0, 10, 20], "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"], [12, 15, "3"], [15, 18, "3"], [18, 21, "3"], [21, 24, "3"], [24, 27, "3"], [27, 30, "3"]]}],
-    ["Ali swims every 10 days. Jump in 10s under the line.", {"+": 1, "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"], [12, 15, "3"], [15, 18, "3"], [18, 21, "3"], [21, 24, "3"], [24, 27, "3"], [27, 30, "3"], [0, 10, "10", "b"], [10, 20, "10", "b"], [20, 30, "10", "b"]]}],
-    ["The jumps first land together at 30. That is 30 days after March 1.", {"+": 1, "ring": [30]}],
-    ["So count on 30 days from March 1 and write the date.", {"k": "open", "stops": ["March 1", "?"], "jumps": [[0, 1, "+ 30 days"]]}]
-   ]
-  },
-  "fill": ["March 31"]
+  "answer": "24 is a common multiple of 3 and 4 · 24 is a common multiple of 6 and 8 · 24 is a common multiple of 2 and 12. Use any 2 of 1, 2, 3, 4, 6, 8, 12, 24.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["24 is a common multiple of 3 and ?."]}]], "write": [{"k": "eq", "rows": ["24 is a common multiple of 3 and ?."]}, {"k": "eq", "rows": ["24 is a common multiple of 3 and 4."]}, {"k": "eq", "rows": ["24 is a common multiple of 3 and 4."]}, {"k": "eq", "rows": ["24 is a common multiple of 3 and 4.", "24 is a common multiple of 6 and 8.", "24 is a common multiple of 2 and 12."]}]}
  },
  "exit-0": {
   "goal": "We find: the first 3 common multiples of 3 and 6.",
@@ -510,37 +494,21 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: a common multiple of 5 and 9 between 60 and 100.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "9 × 7 = 63. Count on in 9s: 72, 81, 90, 99.",
-   "Multiples of 5 end in 0 or 5.",
-   "Look for one that ends in 0 or 5.",
-   "So the common multiple is 90."
+   "Count in 4s: 4, 8, 12.",
+   "Count in 3s: 3, 6, 9, 12.",
+   "12 is in both lists. The cards 1 and 2 make 12.",
+   "So 12 is a common multiple of 3 and 4."
   ],
-  "why": "90 = 9 × 10 = 5 × 18, and it is between 60 and 100.",
+  "why": "The common multiples of 3 and 4 go up in 12s.",
   "say": [
-   "Start at 9 × 7 = 63.",
-   "Multiples of 5 end in 0, 5.",
-   "The answer is 90."
+   "The number must be",
+   "in the 3s",
+   "12"
   ],
-  "answer": "90 is a common multiple of 5 and 9 between 60 and 100.",
-  "note": "The card asks for one number. There is only one: 45 is too small and 135 is too big.",
-  "pic": {
-   "fp": "1enkgfa",
-   "make": [
-    ["Make 7 rows of 9 cubes. That is 63. It is the first 9s number after 60.", {"k": "arr", "r": 7, "c": 9, "as": "cube", "side": "7", "top": "9"}],
-    ["Add one row of 9 at a time. Write a card for each total. Stop before 100.", [{"k": "arr", "r": 8, "c": 9, "as": "cube", "side": "8", "top": "9", "rcuts": [7]}, {"k": "cards", "items": ["63", "72", "81", "90", "99"]}]],
-    ["Count in 5s: 5, 10, 15, 20. Look at the ones digits: 5, 0, 5, 0.", {"k": "cards", "items": ["5", "10", "15", "20"]}],
-    ["Look at the ones digit on each 9s card. Is one of them a 5s number?", {"k": "cards", "items": ["63", "72", "81", "90", "99"]}]
-   ],
-   "see": [
-    ["Draw a number line from 60 to 100. The answer is between them.", {"k": "line", "lo": 60, "hi": 100, "step": 1, "lab": 10}],
-    ["Mark 63, because 9 × 7 = 63. Jump on in 9s above the line.", {"+": 1, "pts": [[63, null]], "jumps": [[63, 72, "9"], [72, 81, "9"], [81, 90, "9"], [90, 99, "9"]], "lab": [60, 63, 70, 80, 90]}],
-    ["60 is a multiple of 5. Jump on in 5s under the line.", {"+": 1, "jumps": [[63, 72, "9"], [72, 81, "9"], [81, 90, "9"], [90, 99, "9"], [60, 65, "5", "b"], [65, 70, "5", "b"], [70, 75, "5", "b"], [75, 80, "5", "b"], [80, 85, "5", "b"], [85, 90, "5", "b"], [90, 95, "5", "b"], [95, 100, "5", "b"]]}],
-    ["So write the number where a 9 jump and a 5 jump land together.", {"+": 1, "ask": [90]}]
-   ]
-  },
-  "fill": ["90"]
+  "answer": "12 · 48 · 84. 12, 24, 48 or 84.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["??"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["??"]}], [{"k": "own"}, {"k": "eq", "rows": ["??"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["12", "48", "84"]}]]}
  },
  "warm-0": {
   "goal": "We find: 7 × 9 = ?",

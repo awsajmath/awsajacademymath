@@ -161,20 +161,21 @@
   "answer": "300 g < 3 kg."
  },
  "youdo-6": {
-  "goal": "We find: the masses in order, lightest first.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "1 kg = 1,000 g.",
-   "3 kg is 3 groups of 1,000 g: 3,000 g.",
-   "In g: 1,000, 400, 3,000.",
-   "Order the numbers, lightest first: 400, 1,000, 3,000.",
-   "So the order is 400 g, 1 kg, 3 kg."
+   "Use the same unit: 500 g > 3 g is true.",
+   "500 kg > 3 kg is true too.",
+   "500 kg > 3 g is true. Kilograms are heavier.",
+   "500 g > 3 kg is not true.",
+   "So there are 3 ways."
   ],
-  "why": "Use the same unit. Then order the numbers.",
+  "why": "1 kg is 1,000 g, so kilograms are much heavier.",
   "say": [
-   "Look at the unit first.",
-   "1 kg is 1,000 g."
+   "500 g is lighter than 3 kg.",
+   "500 g > 3 g"
   ],
-  "answer": "The order is 400 g, 1 kg, 3 kg."
+  "answer": "500 g > 3 g · 500 kg > 3 kg · 500 kg > 3 g. Not 500 g > 3 kg. 3 kg is 3,000 g.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["500 g > 3 g"]}]], "write": [{"k": "eq", "rows": ["500 g > 3 g"]}, {"k": "eq", "rows": ["500 g > 3 g"]}, {"k": "eq", "rows": ["500 g > 3 g"]}, {"k": "eq", "rows": ["500 g > 3 g"]}, {"k": "eq", "rows": ["500 g > 3 g", "500 kg > 3 kg", "500 kg > 3 g"]}]}
  },
  "exit-0": {
   "goal": "We find: <, > or = for 900 g and 1 kg.",
@@ -392,5 +393,22 @@
   "answer": "False. 1 kg is heavier.",
   "ask": "Hamad says: “800 g is heavier than 1 kg.” {True|*False} // 1 kg = [1,000] g",
   "pic": {"fp": "1ecrdgk", "first": true, "make": [["Take 100 g bags. Put 8 bags in a line. This is 800 g.", {"k": "gk", "p": [["bar", [["800 g", [[100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"]]]]]]}], ["Now make 1 kg. It takes 10 bags of 100 g.", {"k": "gk", "p": [["bar", [["800 g", [[100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"]]], ["1 kg", [[100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"]]]]]]}], ["Which line has more bags?", {"k": "gk", "p": [["bar", [["800 g", [[100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"]]], ["1 kg", [[100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"]]]]]]}]], "see": [["Look at the units. One is g, one is kg.", {"k": "gk", "p": [["cmp", "800 g", "1 kg", 38]]}], ["1 kg is 1,000 g. Find 800 and 1,000 on the line.", {"k": "gk", "p": [["nl", 0, 1000, 100, {"l": [0, 200, 400, 600, 1000], "m": {"800": "r", "1000": "b"}}]]}], ["Farther right means heavier. Which one is farther right?", {"k": "gk", "p": [["nl", 0, 1000, 100, {"l": [0, 200, 400, 600, 1000], "m": {"800": "r", "1000": "b"}}], ["eq", "{r:800 g}   {b:1 kg}", 36]]}], ["So decide: is 800 g heavier? Circle True or False.", {"k": "gk", "p": [["cmp", "800 g", "1,000 g", 38], ["opt", ["True", "False"], {}]]}]], "write": [{"k": "gk", "p": [["bar", [["1 kg", [[100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"]]]]], ["eq", "1 kg = 1,000 g", 36]]}, {"k": "gk", "p": [["bar", [["800 g", [[100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"]]], ["1 kg", [[100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"]]]]]]}, {"k": "gk", "p": [["bar", [["800 g", [[100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"]]], ["1 kg", [[100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"]]]]], ["eq", "{r:800 g} is less than {b:1,000 g}", 30]]}, {"k": "gk", "p": [["bar", [["800 g", [[100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"]]], ["1 kg", [[100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"]]]]], ["eq", "{r:800 g} < {b:1,000 g}", 36]]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "It is lighter than 3 kg, so it has 2 kg.",
+   "The grams must be more than 400.",
+   "Pick 500 g.",
+   "So the bag could be 2 kg 500 g."
+  ],
+  "why": "If the kilograms are the same, compare the grams.",
+  "say": [
+   "The bag has 2 kg",
+   "and more than 400 g.",
+   "2 kg 500 g"
+  ],
+  "answer": "2 kg 500 g · 2 kg 650 g · 2 kg 900 g. Any mass from 2 kg 401 g to 2 kg 999 g.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 kg ? g"]}]], "write": [{"k": "eq", "rows": ["2 kg ? g"]}, {"k": "eq", "rows": ["2 kg ? g"]}, {"k": "eq", "rows": ["2 kg 500 g"]}, {"k": "eq", "rows": ["2 kg 500 g", "2 kg 650 g", "2 kg 900 g"]}]}
  }
 }

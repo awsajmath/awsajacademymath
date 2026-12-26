@@ -27,6 +27,8 @@
   "91ecdb1fbe": "*Across* first, / then up. | The square is at [(7, 9)]. / The triangle is at [(3, 4)].",
   "5e03f41c88": "A *vertex* is a corner. / Across first, then up. | The vertices are [(1, 6)], / [(3, 9)] and [(5, 6)].",
   "56f02b37e7": "*Across* first, / then up. | 2 across, 3 up / is [(2, 3)]. / [Sara] is right.",
-  "222911edac": "*Across* first, / then up. | 1 across, 3 up / is point [A]."
+  "222911edac": "*Across* first, / then up. | 1 across, 3 up / is point [A].",
+  "86415e41b0": "The y-coordinate tells how far up. | ([1], [4]) ([3], [4]) ([5], [4])",
+  "9b5a0f986e": "The first number tells across. / The second number tells up. | There are [5] points on the grid."
  }
 }

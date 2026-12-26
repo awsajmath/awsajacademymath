@@ -333,39 +333,20 @@
   "answer": "Each interval is 20. The number is 60."
  },
  "youdo-7": {
-  "goal": "We decide: does this line count in 100s?",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The line starts at 0. It ends at 1,000.",
-   "Count the spaces. There are 20.",
-   "10 spaces of 100 make 1,000. This line has more spaces.",
-   "So circle No. 1,000 ÷ 20 = 50. Each interval is 50."
+   "There are 10 intervals of 50.",
+   "10 intervals of 50 make 500.",
+   "Pick a start: 200. Count on 500.",
+   "So the line goes from 200 to 700."
   ],
-  "why": "20 equal spaces share 1,000. Each space is less than 100.",
+  "why": "The intervals add to the length of the line.",
   "say": [
-   "Count the intervals.",
-   "1,000 in 20 intervals.",
-   "Each interval is 50, not 100."
+   "Count on in 50s.",
+   "start 0, end 500"
   ],
-  "answer": "Circle No. Each interval is 50.",
-  "pic": {
-   "fp": "1lrlb47",
-   "make": [
-    ["Take a paper strip. Write 0 at the start and 1,000 at the end.", {"k": "line", "lo": 0, "hi": 1000, "step": 1000, "lab": [0, 1000]}],
-    ["Jump 100 each time, as Eman says. How many jumps of 100 go to 1,000?", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 1000], "jumps": [[0, 100, "100"], [100, 200, "100"]]}],
-    ["10 jumps of 100 go to 1,000. A line in 100s has 10 spaces.", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 1000], "jumps": [[0, 100, "100"], [100, 200, "100"], [200, 300, "100"], [300, 400, "100"], [400, 500, "100"], [500, 600, "100"], [600, 700, "100"], [700, 800, "100"], [800, 900, "100"], [900, 1000, "100"]]}],
-    ["Put your strip under the card's line. Are there 10 spaces on the card too?", [{"k": "own"}, {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 1000], "jumps": [[0, 100, "100"], [100, 200, "100"], [200, 300, "100"], [300, 400, "100"], [400, 500, "100"], [500, 600, "100"], [600, 700, "100"], [700, 800, "100"], [800, 900, "100"], [900, 1000, "100"]]}]]
-   ],
-   "see": [
-    ["Look at the line. It starts at 0. It ends at 1,000. Find 1 space.", {"k": "own", "marks": [["path", "M46.3,4 H79.7 V40 H46.3 Z", "r"]]}],
-    ["Count all the spaces from 0 to 1,000.", {"k": "own", "marks": [["t", 63.0, -14, "1", "b", 20], ["t", 96.3, -14, "2", "b", 20], ["t", 129.70000000000002, -14, "3", "b", 20], ["t", 446.7, -14, "?", "r", 24]], "crop": [0, -40, 760, 120]}],
-    ["There are 20 spaces.", {"k": "own", "marks": [["t", 63.0, -14, "1", "b", 20], ["t", 196.4, -14, "5", "b", 20], ["t", 363.3, -14, "10", "b", 20], ["t", 530.1, -14, "15", "b", 20], ["t", 697.0, -14, "20", "b", 20]], "crop": [0, -40, 760, 120]}],
-    ["Try Eman's way. Say 100, 200, ... for the spaces. Where do you get to 1,000?", {"k": "own", "marks": [["t", 113.0, -16, "200", "r", 20], ["t", 446.7, -22, "?", "r", 24]], "crop": [0, -40, 760, 120]}],
-    ["You get to 1,000 after 10 spaces. This is only halfway.", {"k": "own", "marks": [["t", 113.0, -16, "200", "r", 20], ["t", 179.8, -16, "400", "r", 20], ["t", 246.5, -16, "600", "r", 20], ["t", 313.3, -16, "800", "r", 20], ["t", 380.0, -16, "1,000", "r", 20], ["dot", 380.0, 22, "r"]], "crop": [0, -40, 760, 120]}],
-    ["Halfway to 1,000 is 500. Count in 100s to 500. How many spaces make 100?", {"k": "own", "marks": [["t", 113, -16, "100", "g", 20], ["t", 179.8, -16, "200", "g", 20], ["t", 246.5, -16, "300", "g", 20], ["t", 313.3, -16, "400", "g", 20], ["t", 380, -16, "500", "g", 20], ["path", "M46.3,4 H113 V40 H46.3 Z", "r"]], "crop": [0, -40, 760, 120]}],
-    ["So circle Yes or No. 2 spaces make 100. Write how much 1 space is.", [{"k": "own", "marks": [["path", "M46.3,4 H79.7 V40 H46.3 Z", "r"], ["t", 63.0, -24, "?", "r", 24]], "crop": [0, -46, 760, 126]}, {"k": "cards", "items": ["Yes", "No"]}]]
-   ]
-  },
-  "fill": ["50"]
+  "answer": "Start 0, end 500 · start 200, end 700 · start 500, end 1,000. The end is always 500 more than the start.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["start ?, end ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["start ?, end ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["start ?, end 500"]}], [{"k": "own"}, {"k": "eq", "rows": ["start ?, end 500"]}], [{"k": "own", "marks": [["t", 60.0, 78, 200, "r", 28], ["t", 580.0, 78, 700, "r", 28]]}, {"k": "eq", "rows": ["start 0, end 500", "start 200, end 700", "start 500, end 1,000"]}]]}
  },
  "youdo-8": {
   "goal": "We find: the number at B.",
@@ -511,5 +492,22 @@
   "answer": "The number is 367.",
   "ask": "Write the number.",
   "pic": {"fp": "364pir", "first": true, "make": [["Hold a counting stick with 10 equal parts. One end is 360. The other end is 370.", {"k": "line", "lo": 360, "hi": 370, "step": 1, "lab": "ends"}], ["Put a counter on the mark at the arrow.", {"k": "line", "lo": 360, "hi": 370, "step": 1, "lab": "ends", "pts": [[367, "?"]]}], ["Start at 360. Count each jump to the counter. Where do you land?", {"k": "line", "lo": 360, "hi": 370, "step": 1, "lab": "ends", "pts": [[367, "?"]], "jumps": [[360, 361, ""], [361, 362, ""], [362, 363, ""], [363, 364, ""], [364, 365, ""], [365, 366, ""], [366, 367, ""]]}]], "see": [["Look at the ends of the line: 360 and 370.", {"k": "own", "marks": [["ring", 13, 108, 44, 34], ["ring", 364, 108, 44, 34]]}], ["Count the intervals. How much is each one? 10 ÷ 10 = ?", {"k": "own", "marks": [["t", 51.6, 62, "1", "p", 24], ["t", 86.80000000000001, 62, "2", "p", 24], ["t", 122.0, 62, "3", "p", 24], ["t", 157.2, 62, "4", "p", 24], ["t", 192.4, 62, "5", "p", 24], ["t", 227.6, 62, "6", "p", 24], ["t", 262.8, 62, "7", "p", 24], ["t", 298.0, 62, "8", "p", 24], ["t", 333.20000000000005, 62, "9", "p", 24], ["t", 368.40000000000003, 62, "10", "p", 24]]}], ["Each interval is 1. Count on from 360: 361, 362, 363 ...", {"k": "own", "marks": [["fill", 4, 100, 60, 42, "w"], ["fill", 356, 100, 60, 42, "w"], ["t", 34, 118, "360", "k", 19], ["t", 386, 118, "370", "k", 19], ["t", 69.2, 118, "361", "b", 19], ["t", 104.4, 118, "362", "b", 19], ["t", 139.6, 118, "363", "b", 19]]}], ["So count on to the arrow. Write the number in the box.", {"k": "own", "marks": [["fill", 4, 100, 60, 42, "w"], ["fill", 356, 100, 60, 42, "w"], ["t", 34, 118, "360", "k", 19], ["t", 386, 118, "370", "k", 19], ["t", 69.2, 118, "361", "b", 19], ["t", 104.4, 118, "362", "b", 19], ["t", 139.6, 118, "363", "b", 19], ["t", 280.4, 23, "?", "b", 26]]}]], "write": [{"k": "own", "marks": [["t", 51.6, 62, "1", "p", 24], ["t", 86.80000000000001, 62, "2", "p", 24], ["t", 122.0, 62, "3", "p", 24], ["t", 157.2, 62, "4", "p", 24], ["t", 192.4, 62, "5", "p", 24], ["t", 227.6, 62, "6", "p", 24], ["t", 262.8, 62, "7", "p", 24], ["t", 298.0, 62, "8", "p", 24], ["t", 333.20000000000005, 62, "9", "p", 24], ["t", 368.40000000000003, 62, "10", "p", 24]]}, {"k": "own", "marks": [["t", 51.6, 62, "+1", "p", 17], ["t", 86.80000000000001, 62, "+1", "p", 17], ["t", 122.0, 62, "+1", "p", 17], ["t", 157.2, 62, "+1", "p", 17], ["t", 192.4, 62, "+1", "p", 17], ["t", 227.6, 62, "+1", "p", 17], ["t", 262.8, 62, "+1", "p", 17], ["t", 298.0, 62, "+1", "p", 17], ["t", 333.20000000000005, 62, "+1", "p", 17], ["t", 368.40000000000003, 62, "+1", "p", 17]]}, {"k": "own", "marks": [["fill", 4, 100, 60, 42, "w"], ["fill", 356, 100, 60, 42, "w"], ["t", 34, 118, "360", "k", 19], ["t", 386, 118, "370", "k", 19], ["t", 69.2, 118, "361", "b", 19], ["t", 104.4, 118, "362", "b", 19], ["t", 139.6, 118, "363", "b", 19], ["t", 174.8, 118, "364", "b", 19], ["t", 210.0, 118, "365", "b", 19], ["t", 245.2, 118, "366", "b", 19], ["t", 280.4, 118, "367", "b", 19]]}, {"k": "own", "marks": [["fill", 4, 100, 60, 42, "w"], ["fill", 356, 100, 60, 42, "w"], ["t", 34, 118, "360", "k", 19], ["t", 386, 118, "370", "k", 19], ["t", 69.2, 118, "361", "b", 19], ["t", 104.4, 118, "362", "b", 19], ["t", 139.6, 118, "363", "b", 19], ["t", 174.8, 118, "364", "b", 19], ["t", 210.0, 118, "365", "b", 19], ["t", 245.2, 118, "366", "b", 19], ["t", 280.4, 118, "367", "b", 19], ["t", 280.4, 23, "367", "b", 32]]}]}
+ },
+ "youdo-12": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Start at 500.",
+   "Go back 100: 400.",
+   "Go forward 100: 600.",
+   "So 500 is halfway from 400 to 600."
+  ],
+  "why": "Halfway is the same distance from both ends.",
+  "say": [
+   "Go the same number back",
+   "and forward from 500.",
+   "start 400, end 600"
+  ],
+  "answer": "Start 400, end 600 · start 200, end 800 · start 0, end 1,000. 300 and 700 works too. Both jumps to 500 are equal.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["start ?, end ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["start ?, end ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["start 400, end ?"]}], {"k": "own"}, [{"k": "own", "marks": [["t", 60.0, 78, 400, "r", 28], ["t", 580.0, 78, 600, "r", 28]]}, {"k": "eq", "rows": ["start 400, end 600", "start 200, end 800", "start 0, end 1,000"]}]]}
  }
 }

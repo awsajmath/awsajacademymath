@@ -28,6 +28,8 @@
   "0902da6581": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "87b66c8326": "Smaller first: 9 tenths, 10 tenths on a bar. Ask, is the bar full? Then 20 tenths: how many full bars?",
   "79e0a20ced": "Fewer: draw the arrow to 0.3 only, counting from 0. Then 0.8.",
-  "1495672739": "Smaller: 2 counters first (0.2). Then 4 counters."
+  "1495672739": "Smaller: 2 counters first (0.2). Then 4 counters.",
+  "43c7d1d069": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "91f476d473": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

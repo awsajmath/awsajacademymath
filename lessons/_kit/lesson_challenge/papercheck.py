@@ -2,11 +2,13 @@
 """The printed papers with a challenge problem, looked at in the PDF itself:
   WIDE    something runs off the right side of the page
   OVER    a picture or box lies on the words of a problem (and does not on the live page)
+  CUT     words that the end of their row cuts off (also in the problems next to the new one)
+  GRID    squared paper behind words
   WRAP    a line of the challenge problem that breaks onto a second line in print
     python3 papercheck.py [slug ...]              --fix: WRAP and WIDE lines are made smaller until they fit, and printed again"""
 import json, os, re, subprocess, sys
 from concurrent.futures import ProcessPoolExecutor
-import pymupdf as F
+import numpy as np, pymupdf as F
 
 HERE = os.path.dirname(os.path.abspath(__file__)); LES = os.path.dirname(os.path.dirname(HERE)); ROOT = os.path.dirname(LES)
 sys.path[:0] = [HERE, os.path.dirname(HERE)]
@@ -42,6 +44,34 @@ def covered(doc):
     return n
 
 
+def cut(doc):
+    """words whose bottom part is not on the paper (the row ends in the middle of them), and words with squared paper behind them"""
+    n = set()
+    for pg in doc:
+        px = pg.get_pixmap(matrix=F.Matrix(2, 2), colorspace=F.csRGB); W, H = px.width, px.height; A = np.frombuffer(px.samples, np.uint8).reshape(H, W, 3).astype(np.int16); Z = pg.get_drawings()
+        G = [d['rect'] for d in Z if d.get('fill') and d['rect'].width > 60 and d['rect'].height > 30 and all(abs(a - b) < .02 for a, b in zip(d['fill'], (.624, .714, .812)))]
+        for d in Z:                                                 # answer boxes without their bottom line
+            r = d['rect']; f = d.get('fill')
+            if d['type'] == 'f' and f and max(f) < .2 and 12 < r.height < 60 and 12 < r.width < 260 and r.y1 * 2 < H:
+                q = A[int(r.y1 * 2) - 5:int(r.y1 * 2) + 3, int(r.x0 * 2) + 8:int(r.x1 * 2) - 8].sum(2)
+                if q.size and (q.min(0) < 360).mean() < .5: n.add('CUT a box')
+        for b in pg.get_text('rawdict')['blocks']:
+            for l in b.get('lines', ()):
+                if abs(l['dir'][0]) < .99: continue
+                for v in l['spans']:
+                    c = v['color']; c = (c >> 16, c >> 8 & 255, c & 255); t = ''.join(h['c'] for h in v['chars']); k = v['size']
+                    if k < 7 or min(c) > 200: continue
+                    miss = seen = 0
+                    for h in v['chars']:
+                        if not re.match('[A-Za-z0-9]', h['c']): continue
+                        y = h['origin'][1]; x0, x1 = int(h['bbox'][0] * 2), min(W, int(h['bbox'][2] * 2) + 1); seen += 1
+                        miss += not (np.abs(A[max(0, int((y - k * .12) * 2)):int(y * 2) + 1, x0:x1] - c).sum(2) < 150).any()
+                    if seen and miss * 2 > seen: n.add('CUT ' + t.strip()[:40])
+                    x = v['bbox']; r = F.Rect(x[0] + 2, x[3] - k * .9, x[2] - 2, x[3] - k * .35)
+                    if seen and any((r & g).get_area() > .5 * r.get_area() > 0 for g in G): n.add('GRID ' + t.strip()[:40])
+    return n
+
+
 def look(job):
     s, f, q = job[:3]; p = os.path.join(LES, s, f); x = open(p, encoding='utf-8').read(); out = []; doc = F.open(p[:-4] + 'pdf'); a, z = cell(x, q)
     if doc.page_count != x.count('<div class="page"'): return ['NOT PRINTED AGAIN']
@@ -51,6 +81,9 @@ def look(job):
     if c:
         o = subprocess.run(['git', 'show', f'origin/main:lessons/{s}/{f[:-4]}pdf'], capture_output=True, cwd=ROOT).stdout; c0 = {t for _, t in covered(F.open(stream=o, filetype='pdf'))} if o else set(); c = [t for _, t in c if t not in c0]
         if c: out.append('OVER ' + ' | '.join(c))
+    c = cut(doc)
+    if c:
+        o = subprocess.run(['git', 'show', f'origin/main:lessons/{s}/{f[:-4]}pdf'], capture_output=True, cwd=ROOT).stdout; c -= cut(F.open(stream=o, filetype='pdf')) if o else set(); out += sorted(c)
     for b in pg.get_text('dict')['blocks']:                          # the words are there, but something white or squared paper lies on them
         for l in b.get('lines', ()):
             for v in l['spans']:
@@ -86,6 +119,8 @@ def smaller(job):
 
 def main():
     only = [a for a in sys.argv[1:] if a[0] != '-']; J = [j for j in json.load(open('/mnt/project-files/lesson-challenge/lc_fit.json')) if not only or j[0] in only]
+    part = next((a[7:].split('/') for a in sys.argv if a.startswith('--part=')), None)
+    if part: J = J[int(part[0])::int(part[1])]
     with ProcessPoolExecutor(3) as ex:
         bad = [(j, r) for j, r in zip(J, ex.map(look, J, chunksize=8)) if r]
         for j, r in bad: print(j[0] + '/' + j[1], j[2], ' ; '.join(r))

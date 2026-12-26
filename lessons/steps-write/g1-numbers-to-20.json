@@ -506,37 +506,21 @@
   "fill": ["17"]
  },
  "youdo-8": {
-  "goal": "We decide: is Jaber's number 2?",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Each rod is 1 ten.",
-   "1 ten is 10 ones. 2 rods are not 2 ones.",
-   "Count the rods in 10s.",
-   "So 10 + 10 = 20. The number is 20. Circle False."
+   "1 ten is 10.",
+   "More than 6 ones is 7, 8 or 9 ones.",
+   "10 + 7 = 17, 10 + 8 = 18, 10 + 9 = 19.",
+   "So the numbers are 17, 18 and 19."
   ],
-  "why": "A rod is 10, not 1. We count rods in 10s.",
+  "why": "The numbers from 11 to 19 are 1 ten and some ones.",
   "say": [
-   "Each rod is 10.",
-   "10, 20.",
-   "2 tens is 20."
+   "More than 6 ones:",
+   "start with 7 ones.",
+   "17, 18, 19"
   ],
-  "answer": "False. Each rod is 1 ten. 2 tens is 20.",
-  "pic": {
-   "fp": "10z9xq8",
-   "make": [
-    ["Take 2 cubes. This is 2.", {"k": "gk", "p": [["b10", 0, 0, 2, {"lab": "2"}]]}],
-    ["Now take 2 ten rods. Is it the same as 2 cubes?", {"k": "gk", "p": [["row", ["b10", 0, 0, 2, {"lab": "2"}], ["b10", 0, 2, 0, {"lab": "2 rods"}], {"gap": 70}]]}],
-    ["Lay 10 cubes next to 1 rod. Is it the same?", {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "1 rod"}], ["b10", 0, 0, 10, {"lab": "10 cubes"}], {"gap": 70}]]}],
-    ["1 rod is 10. Count the 2 rods in 10s: 10, ...", {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "?"}], {"gap": 70}]]}]
-   ],
-   "see": [
-    ["Look at Jaber's 2 rods. Point to 1 rod.", {"k": "own", "marks": [["path", "M1 1H54V487H1Z", "r"]], "crop": [-60, -4, 242, 500]}],
-    ["Count the small squares in 1 rod. How many?", {"k": "own", "marks": [["path", "M1 1H54V487H1Z", "r"], ["t", 28, 28, "1", "n", 24], ["t", 28, 76, "2", "n", 24], ["t", 28, 124, "3", "n", 24]], "crop": [-60, -4, 242, 500]}],
-    ["10 squares: 1 rod is 10. Is 2 rods the same as 2 cubes?", [{"k": "own", "marks": [["path", "M1 1H54V487H1Z", "r"]], "h": 170}, {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "1 rod = 10"}], ["b10", 0, 2, 0, {"lab": "2 rods"}], ["b10", 0, 0, 2, {"lab": "2 cubes"}], {"gap": 70}]]}]],
-    ["Count the rods in 10s. The first is 10. What comes next?", {"k": "own", "marks": [["t", -32, 244, "10", "n", 38], ["t", 142, 244, "?", "n", 38]], "crop": [-60, -4, 242, 500]}],
-    ["So circle True or False. Then write the number.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["True", "False"], {}], ["eq", "The number is [?]", 34]]}]]
-   ]
-  },
-  "fill": ["20"]
+  "answer": "17, 18, 19. 3 numbers. 16 has only 6 ones.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, ?, ?"]}]], "write": [{"k": "eq", "rows": ["?, ?, ?"]}, {"k": "eq", "rows": ["?, ?, ?"]}, {"k": "eq", "rows": ["17, 18, 19"]}, {"k": "eq", "rows": ["17, 18, 19"]}]}
  },
  "youdo-10": {
   "goal": "We find: 10 + 6.",
@@ -610,5 +594,22 @@
   ],
   "answer": "10 + 9 = 19.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-14": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "The first ten frame is full: 10.",
+   "Draw 4 counters in the second ten frame.",
+   "10 and 4 more is 14.",
+   "So the number is 14."
+  ],
+  "why": "The full ten frame is 1 ten. The other counters are ones.",
+  "say": [
+   "The first frame is full.",
+   "That is 10.",
+   "10 + 4 = 14"
+  ],
+  "answer": "10 + 4 = 14. You can draw 1 to 10 counters.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["10 + ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["10 + ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["10 + 4 = ?"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M340.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M400.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M460.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M520.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"]]}, {"k": "eq", "rows": ["10 + 4 = 14"]}]]}
  }
 }

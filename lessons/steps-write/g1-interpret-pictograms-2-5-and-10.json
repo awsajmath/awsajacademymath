@@ -318,22 +318,21 @@
   "answer": "4 + 8 + 10 = 22 goals."
  },
  "youdo-6": {
-  "goal": "We find: how many children voted in total.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Look at every row. The key: 1 circle = 10.",
-   "Half a circle is half of 10. That is 5.",
-   "Count each row in 10s, 1 count for each whole circle. Then add 5 for a half.",
-   "Football is 30, tennis is 20, golf is 15 and rugby is 25.",
-   "Add 2 numbers at a time.",
-   "So 30 + 20 = 50 and 15 + 25 = 40. 50 + 40 = 90. 30 + 20 + 15 + 25 = 90 children."
+   "1 face is 10 children. Half a face is 5.",
+   "Football 30, tennis 20, golf 15, rugby 25.",
+   "Look for 2 numbers that are 10 apart.",
+   "So football and tennis, or rugby and golf."
   ],
-  "why": "All the rows added together give the total.",
+  "why": "1 face is 10 children, so 1 more face is 10 more children.",
   "say": [
-   "Count each row.",
-   "Add 2 numbers at a time.",
-   "There are 90 children."
+   "10 more children",
+   "is 1 more whole face.",
+   "football has 10 more than tennis."
   ],
-  "answer": "30 + 20 + 15 + 25 = 90 children."
+  "answer": "Football has 10 more than tennis · rugby has 10 more than golf. These are the only 2 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? has 10 more than ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? has 10 more than ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["? has 10 more than tennis."]}], [{"k": "own"}, {"k": "eq", "rows": ["? has 10 more than tennis."]}], [{"k": "own", "marks": [["ring", 67, 8, 156, 48, "r"], ["ring", 67, 66, 156, 48, "r"], ["ring", 67, 182, 156, 48, "b"], ["ring", 67, 124, 156, 48, "b"]]}, {"k": "eq", "rows": ["football has 10 more than tennis.", "rugby has 10 more than golf."]}]]}
  },
  "wedo-1": {
   "goal": "We find: the most popular filling.",
@@ -433,5 +432,23 @@
    ]
   },
   "fill": ["6", "8"]
+ },
+ "youdo-8": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "1 ball is 2 goals.",
+   "Count in 2s to 12: 2, 4, 6, 8, 10, 12. That is 6 balls.",
+   "Give 4 balls to Ali and 2 balls to Sara.",
+   "So Ali has 8 goals and Sara has 4 goals."
+  ],
+  "why": "6 balls of 2 goals make 12 goals.",
+  "say": [
+   "Each ball is 2 goals.",
+   "Count in 2s.",
+   "Ali 8 goals + Sara 4 goals",
+   "= 12 goals"
+  ],
+  "answer": "Ali 8 goals + Sara 4 goals = 12 goals. Any 6 balls in all is right.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Ali ? goals + Sara ? goals = 12 goals"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Ali ? goals + Sara ? goals = 12 goals"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M132 39a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "o"], ["path", "M158 34L162.76 37.45L160.94 43.05L155.06 43.05L153.24 37.45z", "k"], ["paint", "M196 39a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "o"], ["path", "M222 34L226.76 37.45L224.94 43.05L219.06 43.05L217.24 37.45z", "k"], ["paint", "M260 39a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "o"], ["path", "M286 34L290.76 37.45L288.94 43.05L283.06 43.05L281.24 37.45z", "k"], ["paint", "M324 39a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "o"], ["path", "M350 34L354.76 37.45L352.94 43.05L347.06 43.05L345.24 37.45z", "k"], ["paint", "M132 111a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "o"], ["path", "M158 106L162.76 109.45L160.94 115.05L155.06 115.05L153.24 109.45z", "k"], ["paint", "M196 111a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "o"], ["path", "M222 106L226.76 109.45L224.94 115.05L219.06 115.05L217.24 109.45z", "k"]]}, {"k": "eq", "rows": ["Ali 8 goals + Sara 4 goals = 12 goals"]}]]}
  }
 }

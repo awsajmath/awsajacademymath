@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "5p means 5 × p. Then add 20.",
+   "ask": "What is c when p = 4?",
    "look_for": {
-    "right": "P = 4t and A = t × t",
-    "mistake": "Guesses without looking at the picture."
+    "right": "P = 1, c = 25 · p = 2, c = 30 · p = 3, c = 35. p = 4 does not work: c is 40.",
+    "mistake": "Adds 5 + p + 20."
    }
   },
   {
@@ -204,7 +204,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is c when h = 2?",
    "look_for": {
-    "right": "1: 24 · 2: 21 cm² · 3: 8 · 20 · 50 · 4: 6a · 5: 18; 21 · 6: 50; QR 70 · 7: 39 · False: 9 times 4 is 36, then add 3 · 8: P = 4t and A = t × t",
+    "right": "1: 24 · 2: 21 cm² · 3: 8 · 20 · 50 · 4: 6a · 5: 18; 21 · 6: 50; QR 70 · 7: 39 · False: 9 times 4 is 36, then add 3 · 8: P = 1, c = 25 · p = 2, c = 30 · p = 3, c = 35. p = 4 does not work: c is 40.",
     "mistake": "Writes 45 for 5: adds 2 + 3 first, then multiplies by 9."
    }
   },
@@ -255,11 +255,11 @@
   },
   {
    "n": 29,
-   "say": "Put 5 in place of s.",
-   "ask": "What is 8 × 5?",
+   "say": "Put 4 for s. The answer must be 20.",
+   "ask": "What is 3 × 4? How many more to 20?",
    "look_for": {
-    "right": "40",
-    "mistake": "Writes 85: puts the 8 and the 5 side by side, not 8 × 5."
+    "right": "C = 3s + 8 · c = 4s + 4 · c = 2s + 12. Also s + 16, or 5s + 0.",
+    "mistake": "Writes 4s + 20 and does not check."
    }
   }
  ]

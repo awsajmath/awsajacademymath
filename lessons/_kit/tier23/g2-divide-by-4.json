@@ -27,6 +27,8 @@
   "ae110dfe8e": "Give the first step: 20 + 12 = 32 is written. Student shares 32 into 4 rows.",
   "a16e0859b1": "Give the first step: 32 ÷ 2 = 16 is written. Student halves 16.",
   "05631023be": "Prerequisite first: 12 makes 3 groups of 4. Then try 14: what is left?",
-  "30277c82c3": "Smaller: share 12 into 4 bags first (3). Then 24."
+  "30277c82c3": "Smaller: share 12 into 4 bags first (3). Then 24.",
+  "3d14984526": "Give the first number. The student finds the rest, then tries a different first number.",
+  "78f06e9aca": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

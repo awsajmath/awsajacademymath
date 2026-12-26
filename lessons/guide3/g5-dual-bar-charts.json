@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Now try this one on your own.",
-   "ask": "How many more students chose football than swimming?",
+   "say": "The 2 bars together show 20 students.",
+   "ask": "If Grade 4 is 8, how many are in Grade 5?",
    "look_for": {
-    "right": "Football 14 + 10 = 24",
-    "mistake": "Guesses without looking at the picture."
+    "right": "Grade 4: 8 Grade 5: 12. Check: the bars add to 20. Grade 5 is taller.",
+    "mistake": "Draws both bars at 20."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How many chose football in all?",
    "look_for": {
-    "right": "1: 14 · 2: 12 · 3: 4 · 4: Football 14 + 10 = 24",
+    "right": "1: 14 · 2: 12 · 3: 4 · 4: Grade 4: 8 Grade 5: 12. Check: the bars add to 20. Grade 5 is taller.",
     "mistake": "Says 14 for football: uses only the Grade 4 bar, not both grades."
    }
   },
@@ -219,6 +219,15 @@
   },
   {
    "n": 25,
+   "say": "Read the 2 bars. Subtract the smaller number.",
+   "ask": "Which months have 2 bars that are 1 line apart?",
+   "look_for": {
+    "right": "Jan: 500 − 300 = 200 · Mar: 600 − 400 = 200 · May: 1,000 − 800 = 200. In March there are more children than adults.",
+    "mistake": "Misses March, because the children bar is taller."
+   }
+  },
+  {
+   "n": 26,
    "say": "Read both bars for April and subtract.",
    "ask": "What is the difference?",
    "look_for": {

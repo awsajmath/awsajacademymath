@@ -582,5 +582,38 @@
     ["So write every number that makes full rows of 12 with none left over.", {"k": "cards", "items": ["1", "2", "5", "6", "8", "12"], "w": 6}]
    ]
   }
+ },
+ "youdo-10": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Use 2 words for the millions: three million.",
+   "Use 2 more words: two hundred.",
+   "Write 3 in the millions and 2 in the hundreds. Put 0 in all the other columns.",
+   "So three million, two hundred is 3,000,200."
+  ],
+  "why": "We do not say the columns that have 0.",
+  "say": [
+   "Two words are for the millions.",
+   "Choose 2 more words.",
+   "three million, two hundred = 3,000,200"
+  ],
+  "answer": "Three million, two hundred = 3,000,200 · five million, forty thousand = 5,040,000. Check: count the words. Then check the zeros.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = ?"]}]], "write": [{"k": "eq", "rows": ["? = ?"]}, {"k": "eq", "rows": ["? = ?"]}, {"k": "eq", "rows": ["? = ?"]}, {"k": "eq", "rows": ["three million, two hundred = 3,000,200", "five million, forty thousand = 5,040,000"]}]}
+ },
+ "youdo-11": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Half a million is 500,000.",
+   "Choose 600 thousands. It is more than 500 thousands.",
+   "Twelve needs 3 digits after the comma: 012.",
+   "So six hundred thousand, twelve is 600,012."
+  ],
+  "why": "The ones part has 3 places, so we need a 0.",
+  "say": [
+   "Half a million is 500,000.",
+   "600,012"
+  ],
+  "answer": "600,012 · 540,012 · 903,012. Check: 3 digits that make 500 or more, then 012.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["600,012", "540,012", "903,012"]}]}
  }
 }

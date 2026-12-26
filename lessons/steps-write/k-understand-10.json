@@ -453,35 +453,21 @@
   }
  },
  "youdo-8": {
-  "goal": "We find: all the sets that show 10.",
+  "goal": "We find: one that works.",
   "steps": [
-   "A: every box is full. It shows 10. Yes.",
-   "B: count the loose counters. There are 10. Yes.",
-   "C: 1 box is empty. It shows 9. No.",
-   "So circle A and B."
+   "Draw 6 dots.",
+   "Draw 3 more dots: 9.",
+   "Draw 1 more dot: 10.",
+   "So 6 and 3 and 1 make 10."
   ],
-  "why": "A set shows 10 in a frame or loose. We check by counting.",
+  "why": "10 can be made in different ways.",
   "say": [
-   "A is a full frame.",
-   "B has 10 too.",
-   "C has only 9."
+   "Draw 1 to 6 dots on each.",
+   "Count all.",
+   "6 and 3 and 1 make 10."
   ],
-  "answer": "A and B show 10.",
-  "pic": {
-   "fp": "1nrtpgi",
-   "make": [
-    ["Fill a frame like A. Is a box empty?", {"k": "gk", "p": [["tf", 10, 0]]}],
-    ["Take counters like B. Put them in a frame, one by one.", {"k": "gk", "p": [["tf", 0, 3], ["cu", [[7, "b"]], {"per": 11}]]}],
-    ["Make C. Is the frame full?", {"k": "gk", "p": [["tf", 9, 0]]}]
-   ],
-   "see": [
-    ["Look at sets A, B and C.", {"k": "own", "crop": [-6, -6, 620, 176]}],
-    ["Look at A. Is a box empty?", {"k": "own", "crop": [-6, -6, 620, 176], "marks": [["path", "M2,38 h192 v84 h-192 Z", "b"]]}],
-    ["Look at B. Touch and count: 1, 2, 3 ...", {"k": "own", "crop": [-6, -6, 620, 176], "marks": [["path", "M206,0 h200 v122 h-200 Z", "b"], ["t", 231.1, 56.9, "1", "w", 22], ["t", 258.8, 27.7, "2", "w", 22], ["t", 265.8, 78.5, "3", "w", 22]]}],
-    ["Look at C. Is a box empty?", {"k": "own", "crop": [-6, -6, 620, 176], "marks": [["path", "M414,38 h192 v84 h-192 Z", "b"]]}],
-    ["So circle all the sets that show 10.", {"k": "own", "crop": [-6, -6, 620, 176]}]
-   ]
-  }
+  "answer": "6 and 3 and 1 make 10. Each dice has 1 to 6 dots. Count all: 10.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["6 and ? and ? make 10."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["6 and ? and ? make 10."]}], [{"k": "own"}, {"k": "eq", "rows": ["6 and 3 and ? make 10."]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M31.95 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M83.95 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M135.95 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M31.95 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M83.95 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M135.95 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M249.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M301.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M353.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M518.61 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "b"]]}, {"k": "eq", "rows": ["6 and 3 and 1 make 10."]}]]}
  },
  "youdo-9": {
   "goal": "We decide: do the 3 dice make 10?",
@@ -568,5 +554,22 @@
   "answer": "8 and 2 make 10.",
   "pic": {"fp": "1tumul8", "first": true, "write": [{"k": "own", "marks": [["t", 36, 36, "1", "w", 28], ["t", 100, 36, "2", "w", 28], ["t", 164, 36, "3", "w", 28], ["t", 228, 36, "4", "w", 28], ["t", 292, 36, "5", "w", 28], ["t", 36, 100, "6", "w", 28], ["t", 100, 100, "7", "w", 28], ["t", 164, 100, "8", "w", 28]]}, {"k": "own", "marks": [["t", 36, 36, "1", "w", 28], ["t", 100, 36, "2", "w", 28], ["t", 164, 36, "3", "w", 28], ["t", 228, 36, "4", "w", 28], ["t", 292, 36, "5", "w", 28], ["t", 36, 100, "6", "w", 28], ["t", 100, 100, "7", "w", 28], ["t", 164, 100, "8", "w", 28], ["t", 228, 100, "9", "k", 28], ["t", 292, 100, "10", "k", 28]]}, {"k": "own", "marks": [["t", 36, 36, "1", "w", 28], ["t", 100, 36, "2", "w", 28], ["t", 164, 36, "3", "w", 28], ["t", 228, 36, "4", "w", 28], ["t", 292, 36, "5", "w", 28], ["t", 36, 100, "6", "w", 28], ["t", 100, 100, "7", "w", 28], ["t", 164, 100, "8", "w", 28], ["t", 228, 100, "9", "k", 28], ["t", 292, 100, "10", "k", 28]]}, [{"k": "own", "h": 260, "marks": [["t", 36, 36, "1", "w", 28], ["t", 100, 36, "2", "w", 28], ["t", 164, 36, "3", "w", 28], ["t", 228, 36, "4", "w", 28], ["t", 292, 36, "5", "w", 28], ["t", 36, 100, "6", "w", 28], ["t", 100, 100, "7", "w", 28], ["t", 164, 100, "8", "w", 28], ["t", 228, 100, "9", "k", 28], ["t", 292, 100, "10", "k", 28]]}, {"k": "gk", "p": [["eq", "8 and 2 make {b:10}.", 36]]}]], "see": [["Look at the frame. 8 are blue. 2 are yellow.", {"k": "own"}], ["Count the blue counters: 1, 2, 3 ... 8.", {"k": "own", "marks": [["t", 36, 36, "1", "w", 28], ["t", 100, 36, "2", "w", 28], ["t", 164, 36, "3", "w", 28], ["t", 228, 36, "4", "w", 28], ["t", 292, 36, "5", "w", 28], ["t", 36, 100, "6", "w", 28], ["t", 100, 100, "7", "w", 28], ["t", 164, 100, "8", "w", 28]]}], ["Count on the yellow counters: 9 ...", {"k": "own", "marks": [["t", 36, 36, "1", "w", 28], ["t", 100, 36, "2", "w", 28], ["t", 164, 36, "3", "w", 28], ["t", 228, 36, "4", "w", 28], ["t", 292, 36, "5", "w", 28], ["t", 36, 100, "6", "w", 28], ["t", 100, 100, "7", "w", 28], ["t", 164, 100, "8", "w", 28], ["t", 228, 100, "9", "k", 28], ["t", 292, 100, "?", "b", 28]]}], ["So write how many 8 and 2 make.", [{"k": "own", "h": 260}, {"k": "gk", "p": [["eq", "8 and 2 make [?].", 36]]}]]], "make": [["Put 8 blue counters on a ten frame.", {"k": "own", "marks": [["fill", 199, 71, 58, 58, "w"], ["fill", 263, 71, 58, 58, "w"]]}], ["Put 2 yellow counters in the empty spaces.", {"k": "own"}], ["Is any space empty?", {"k": "own"}]]},
   "ask": "Count the counters. 8 and 2 make [10]."
+ },
+ "youdo-13": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Color 6 counters red.",
+   "Color the other spaces yellow.",
+   "Count yellow: 4.",
+   "So 6 and 4 make 10."
+  ],
+  "why": "A full ten frame always shows 10.",
+  "say": [
+   "Fill every space.",
+   "Count each color.",
+   "6 and 4 make 10."
+  ],
+  "answer": "6 and 4 make 10. Any 2 numbers that fill the frame are right.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["6 and ? make 10."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["6 and ? make 10."]}], [{"k": "own"}, {"k": "eq", "rows": ["6 and ? make 10."]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M121.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M373.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M457.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M121.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"], ["paint", "M289.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"], ["paint", "M373.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"], ["paint", "M457.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"]]}, {"k": "eq", "rows": ["6 and 4 make 10."]}]]}
  }
 }

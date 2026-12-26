@@ -40,6 +40,8 @@
   "da986524bf": "Give the first step: 1 m = 100 cm is written. Student does 100 − 38.",
   "be2f4815ff": "Smaller: 10 − 4 first (6). Then 20 − 14.",
   "7b53c5f327": "Smaller: 8 cm in 2 equal blocks first (4 cm each). Then 20 cm in 5 blocks.",
-  "9c02316b83": "Prerequisite first: 6 + 4 = 10. Then ask, 10 − 6 is?"
+  "9c02316b83": "Prerequisite first: 6 + 4 = 10. Then ask, 10 − 6 is?",
+  "e18b958526": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "39e9022717": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

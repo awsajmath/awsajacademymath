@@ -424,39 +424,22 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the name of the shape.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Plot A, B, C and D. Go across first, then up or down.",
-   "Join the points in order: A, B, C, D, A.",
-   "The long sides are 6 and the short sides are 4.",
-   "All 4 corners are square corners.",
-   "So the shape is a rectangle."
+   "Start in the 1st quadrant: (4, 2).",
+   "Go left past the y-axis: (−3, 2).",
+   "Go down past the x-axis: (−3, −1). Then go right: (4, −1).",
+   "So the rectangle has 1 vertex in each quadrant."
   ],
-  "why": "A rectangle has 4 square corners, and its opposite sides are equal.",
+  "why": "The rectangle goes around the point (0, 0).",
   "say": [
-   "2 sides are 6 long.",
-   "2 sides are 4 long.",
-   "4 square corners make a rectangle."
+   "Go across first.",
+   "Then go up or down.",
+   "(4, 2), (−3, 2),",
+   "(−3, −1), (4, −1)"
   ],
-  "answer": "It is a rectangle.",
-  "pic": {
-   "fp": "14aoxzg",
-   "make": [
-    ["Use a big grid. A is (−3, 2). Start at 0. Go 3 left, then 2 up. Put a counter there.", {"k": "grid", "x": [-5, 5], "y": [-5, 5], "pts": [[-3, 2, "A", "r"]], "arrows": [[0, 0, -3, 0, ""], [-3, 0, -3, 2, ""]]}],
-    ["Put a counter at B: 3 right, 2 up. Put one at C: 3 right, 2 down.", {"k": "grid", "x": [-5, 5], "y": [-5, 5], "pts": [[-3, 2, "A", "r"], [3, 2, "B", "r"], [3, -2, "C", "r"]]}],
-    ["Put a counter at D: 3 left, 2 down. Now all 4 points are on the grid.", {"k": "grid", "x": [-5, 5], "y": [-5, 5], "pts": [[-3, 2, "A", "r"], [3, 2, "B", "r"], [3, -2, "C", "r"], [-3, -2, "D", "r"]]}],
-    ["Put string around the counters: A, B, C, D, A. What shape does the string make?", {"k": "grid", "x": [-5, 5], "y": [-5, 5], "pts": [[-3, 2, "A", "r"], [3, 2, "B", "r"], [3, -2, "C", "r"], [-3, -2, "D", "r"]], "arrows": [[-3, 2, 3, 2, ""], [3, 2, 3, -2, ""]]}]
-   ],
-   "see": [
-    ["Look at the grid. A is (−3, 2). Start at 0. Which way do you go first?", {"k": "own", "marks": [["dot", 308, 308, "r"]], "crop": [40, 30, 560, 560]}],
-    ["Go 3 left, then 2 up. Mark A. Now find B (3, 2).", {"k": "own", "marks": [["arrow", 308, 308, 164, 308, "r"], ["arrow", 164, 308, 164, 212, "r"], ["dot", 164, 212, "r"], ["t", 135.2, 180.8, "A", "r", 30]], "crop": [40, 30, 560, 560]}],
-    ["B is 3 right and 2 up. Mark B. Now find C (3, −2) and D (−3, −2).", {"k": "own", "marks": [["arrow", 308, 308, 452, 308, "r"], ["arrow", 452, 308, 452, 212, "r"], ["dot", 164, 212, "r"], ["t", 135.2, 180.8, "A", "r", 30], ["dot", 452, 212, "r"], ["t", 480.8, 180.8, "B", "r", 30]], "crop": [40, 30, 560, 560]}],
-    ["C is 3 right, 2 down. D is 3 left, 2 down. Mark them. Join A, B, C, D, A.", {"k": "own", "marks": [["dot", 164, 212, "r"], ["t", 135.2, 180.8, "A", "r", 30], ["dot", 452, 212, "r"], ["t", 480.8, 180.8, "B", "r", 30], ["dot", 452, 404, "r"], ["t", 480.8, 437.6, "C", "r", 30], ["dot", 164, 404, "r"], ["t", 135.2, 437.6, "D", "r", 30], ["path", "M164,212 H452 V404 H164 Z", "r"]], "crop": [40, 30, 560, 560]}],
-    ["Count the squares along the top side and along the right side. How long are they?", {"k": "own", "marks": [["dot", 164, 212, "r"], ["t", 135.2, 180.8, "A", "r", 30], ["dot", 452, 212, "r"], ["t", 480.8, 180.8, "B", "r", 30], ["dot", 452, 404, "r"], ["t", 480.8, 437.6, "C", "r", 30], ["dot", 164, 404, "r"], ["t", 135.2, 437.6, "D", "r", 30], ["path", "M164,212 H452 V404 H164 Z", "r"], ["t", 380, 176, "?", "r", 20], ["t", 496, 270, "?", "r", 20]], "crop": [40, 30, 560, 560]}],
-    ["The top is 6 long and the right side is 4 long. Check the corners. Are they square?", {"k": "own", "marks": [["dot", 164, 212, "r"], ["t", 135.2, 180.8, "A", "r", 30], ["dot", 452, 212, "r"], ["t", 480.8, 180.8, "B", "r", 30], ["dot", 452, 404, "r"], ["t", 480.8, 437.6, "C", "r", 30], ["dot", 164, 404, "r"], ["t", 135.2, 437.6, "D", "r", 30], ["path", "M164,212 H452 V404 H164 Z", "r"], ["t", 380.0, 190.39999999999998, "6", "r", 30], ["t", 476.0, 260, "4", "r", 30], ["path", "M164,236.0 H188.0 V212", "n"], ["path", "M452,236.0 H428.0 V212", "n"], ["path", "M452,380.0 H428.0 V404", "n"], ["path", "M164,380.0 H188.0 V404", "n"]], "crop": [40, 30, 560, 560]}],
-    ["So look at the sides and the 4 corners. Write the name of the shape.", {"k": "own", "marks": [["dot", 164, 212, "r"], ["t", 135.2, 180.8, "A", "r", 30], ["dot", 452, 212, "r"], ["t", 480.8, 180.8, "B", "r", 30], ["dot", 452, 404, "r"], ["t", 480.8, 437.6, "C", "r", 30], ["dot", 164, 404, "r"], ["t", 135.2, 437.6, "D", "r", 30], ["path", "M164,212 H452 V404 H164 Z", "r"], ["t", 380.0, 190.39999999999998, "6", "r", 30], ["t", 476.0, 260, "4", "r", 30], ["path", "M164,236.0 H188.0 V212", "n"], ["path", "M452,236.0 H428.0 V212", "n"], ["path", "M452,380.0 H428.0 V404", "n"], ["path", "M164,380.0 H188.0 V404", "n"]], "crop": [40, 30, 560, 560]}]
-   ]
-  }
+  "answer": "(4, 2), (−3, 2), (−3, −1), (4, −1). Check: the 4 points have different signs.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["(4, 2), (?, 2), (?, ?), (4, ?)"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["(4, 2), (?, 2), (?, ?), (4, ?)"]}], [{"k": "own"}, {"k": "eq", "rows": ["(4, 2), (−3, 2), (−3, ?), (4, ?)"]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M464 138L212 138L212 246L464 246z", "r"], ["t", 209.0, 228, "−3", "k", 21], ["t", 464.0, 228, "4", "k", 21], ["t", 302.0, 246, "−1", "k", 21], ["t", 307.0, 138, "2", "k", 21], ["dot", 464.0, 138, "r"], ["dot", 212.0, 138, "r"], ["dot", 212.0, 246, "r"], ["dot", 464.0, 246, "r"]]}, {"k": "eq", "rows": ["(4, 2), (−3, 2), (−3, −1), (4, −1)"]}]]}
  },
  "youdo-7": {
   "boxes": ["first", "−2", "4"],
@@ -508,5 +491,23 @@
   ],
   "answer": "d) 4th",
   "keep": [[{"k": "eq", "rows": ["(2, −6): x = 2,  y = −6"]}], [{"k": "grid", "x": [-7, 7], "y": [-7, 7], "step": 1, "pts": [], "arrows": [[0, 0, 2, 0, "right 2"]]}], [{"k": "grid", "x": [-7, 7], "y": [-7, 7], "step": 1, "pts": [[2, -6, "(2, −6)", "r"]], "arrows": [[0, 0, 2, 0, ""], [2, 0, 2, -6, "down 6"]]}], [{"k": "cards", "items": ["1st", "2nd", "3rd", "4th"], "now": [3], "dim": [0, 1, 2]}, {"k": "gk", "p": [["eq", "(+, −) is the {b:4th} quadrant", 36]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "The 4th quadrant is right and down.",
+   "x is positive: 1 or 2.",
+   "y is negative: −1 or −2.",
+   "So the points are (1, −1), (1, −2), (2, −1) and (2, −2)."
+  ],
+  "why": "The signs of x and y give the quadrant.",
+  "say": [
+   "In the 4th quadrant,",
+   "go right and then down.",
+   "The points are (1, −1), (1,",
+   "−2), (2,"
+  ],
+  "answer": "(1, −1), (1, −2), (2, −1) and (2, −2). There are 4.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}]]}
  }
 }

@@ -320,38 +320,39 @@
   "keep": [{"k": "gk", "p": [["ruler", 10, {"o": [0, 1, "10 mm"], "u": "cm", "mm": 1}]]}, 0, {"k": "gk", "p": [["bar", [["", [[10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"]]]], {"top": "80 mm", "under": "8 cm"}]]}, 3, {"k": "gk", "p": [["ruler", 10, {"o": [0, 8, "80 mm"], "u": "cm", "mm": 1}]]}]
  },
  "youdo-6": {
-  "goal": "We find: how to draw a rectangle 6 cm long and 3 cm wide.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Draw a 6 cm line.",
-   "Go up 3 cm from each end. Keep the corners square.",
-   "Join the top. It is 6 cm too.",
-   "So the rectangle has sides 6 cm, 3 cm, 6 cm and 3 cm."
+   "Pick the width: 4 cm.",
+   "The length is 2 cm more: 4 + 2 = 6.",
+   "Start each line at 0 on the ruler.",
+   "So draw a rectangle 6 cm long and 4 cm wide."
   ],
-  "why": "Opposite sides of a rectangle are the same length.",
+  "why": "The length depends on the width we pick.",
   "say": [
-   "2 long sides: 6 cm.",
-   "2 short sides: 3 cm.",
-   "4 square corners."
+   "If it is 4 cm wide,",
+   "it is 6 cm long.",
+   "6 cm long and 4 cm wide"
   ],
-  "answer": "The rectangle is 6 cm long and 3 cm wide.",
-  "keep": [0, 2, {"k": "gk", "p": [["grid", 8, 5, {"p": [[[[1, 1], [1, 4], [7, 4], [7, 1], [1, 1]], "b"]], "d": [[1, 4, "b"], [7, 4, "b"], [1, 1, "b"], [7, 1, "b"]]}], ["t", "top: 6 cm", "k", 26]]}, {"k": "gk", "p": [["rect", ["6 cm", "3 cm", "6 cm", "3 cm"], {"g": [6, 3]}]]}]
+  "answer": "6 cm long and 4 cm wide. Check with a ruler: length − width = 2 cm.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? cm long and 4 cm wide"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? cm long and 4 cm wide"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M186 65h228v152h-228z", "r"], ["t", 300.0, 41.0, "6 cm", "k", 28], ["t", 462.0, 141.0, "4 cm", "k", 28]]}, {"k": "eq", "rows": ["6 cm long and 4 cm wide"]}]]}
  },
  "youdo-7": {
-  "goal": "We find: which line is longer, and how much longer.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "1 cm = 10 mm, and 4 cm = 40 mm.",
-   "Line A is 40 mm. Line B is 30 mm.",
-   "40 is more than 30. The ? is the extra part: 40 − 30.",
-   "So 40 − 30 = 10: line A is 10 mm longer."
+   "Pick line A: 6 cm.",
+   "10 − 6 = 4.",
+   "Start each line at 0 on the ruler.",
+   "So draw a 6 cm line and a 4 cm line."
   ],
-  "why": "We can compare only when both lengths use the same unit.",
+  "why": "The 2 lengths add to 10 cm.",
   "say": [
-   "4 cm is 40 mm.",
-   "40 − 30 = 10.",
-   "Line A is 10 mm longer."
+   "6 cm",
+   "and 4 cm make 10 cm.",
+   "6 cm + 4 cm",
+   "= 10 cm"
   ],
-  "answer": "Line A is longer by 10 mm (1 cm).",
-  "keep": [{"k": "gk", "p": [["bar", [["A", [[10, "10 mm", "r"], [10, "10 mm", "r"], [10, "10 mm", "r"], [10, "10 mm", "r"]]]], {"top": "4 cm", "under": "40 mm"}]]}, {"k": "gk", "p": [["bar", [["A", [[40, "40 mm", "r"]]], ["B", [[30, "30 mm", "b"]]]]]]}, {"k": "gk", "p": [["bar", [["A", [[40, "40 mm", "r"]]], ["B", [[30, "30 mm", "b"], [10, "?", "e"]]]]], ["eq", "40 − 30 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["A", [[40, "40 mm", "r"]]], ["B", [[30, "30 mm", "b"], [10, "10", "e"]]]]], ["eq", "40 − 30 = [10]", 34]]}]
+  "answer": "6 cm + 4 cm = 10 cm. Not 5 cm and 5 cm. The lengths are different.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["6 cm + ? cm = 10 cm"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["6 cm + ? cm = 10 cm"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["line", 25.0, 129.0, 289.0, 129.0, "r"], ["line", 25.0, 118.0, 25.0, 140.0, "r"], ["line", 289.0, 118.0, 289.0, 140.0, "r"], ["t", 157.0, 93.0, "6 cm", "k", 28], ["line", 395.0, 129.0, 571.0, 129.0, "r"], ["line", 395.0, 118.0, 395.0, 140.0, "r"], ["line", 571.0, 118.0, 571.0, 140.0, "r"], ["t", 483.0, 93.0, "4 cm", "k", 28]]}, {"k": "eq", "rows": ["6 cm + 4 cm = 10 cm"]}]]}
  },
  "warm-1": {
   "goal": "We find: how many the 4 circles show.",

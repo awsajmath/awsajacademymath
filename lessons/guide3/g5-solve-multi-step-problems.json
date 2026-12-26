@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "How many more stickers does B hold?",
+   "say": "Multiply first. Then subtract 26.",
+   "ask": "How many pencils are in 6 packs?",
    "look_for": {
-    "right": "5 × 12 × 6 = 360",
-    "mistake": "Guesses without looking at the picture."
+    "right": "6, 7 or 8 packs. She has 22, 30 or 38 left.",
+    "mistake": "Forgets to subtract the 26 pencils."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How many people share the marbles?",
    "look_for": {
-    "right": "1: 5 × 8 = 40 · 2: 9 × 12 = 108 · 3: 6 × 2 = 12 · 4: 3 × 123 = 369 · 5: 13 × 4 = 52 miles in 1 hour · 6: 5 × 12 × 6 = 360",
+    "right": "1: 5 × 8 = 40 · 2: 9 × 12 = 108 · 3: 6 × 2 = 12 · 4: 3 × 123 = 369 · 5: 13 × 4 = 52 miles in 1 hour · 6: 6, 7 or 8 packs. She has 22, 30 or 38 left.",
     "mistake": "Writing 108 for 2: stops after the first step."
    }
   },
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "Every child needs a bottle, so round the packs up.",
-   "ask": "How many packs of 9 do we need?",
+   "say": "Choose packs of 6 first. How many bottles are left?",
+   "ask": "Can you make the bottles left with packs of 9?",
    "look_for": {
-    "right": "Packs of 9: 268 ÷ 9 = 29 r 7, so 30 packs × QR 5 = QR 150. Packs of 9 are QR 30 cheaper.",
-    "mistake": "Using 29 packs of 9: leaves 7 children out."
+    "right": "3 packs of 6 and 6 packs of 9 cost QR 42 · 6 packs of 6 and 4 packs of 9 cost QR 44. 9 packs of 6 and 2 packs of 9 cost QR 46.",
+    "mistake": "Counts 72 packs, not 72 bottles."
    }
   }
  ]

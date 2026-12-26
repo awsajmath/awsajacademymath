@@ -407,37 +407,21 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-8": {
-  "goal": "We decide: which pictures show 20?",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "A: 2 full frames. That is 20. Yes.",
-   "B: 2 tens. That is 20. Yes.",
-   "C has 1 empty space. That is 19. No.",
-   "So circle A and B."
+   "20 is 2 tens and 0 ones.",
+   "Open 1 ten. It makes 10 ones.",
+   "Now there is 1 ten and 10 ones.",
+   "So 20 is 1 ten and 10 ones too."
   ],
-  "why": "20 is 2 full tens. C is 1 short.",
+  "why": "1 ten is equal to 10 ones.",
   "say": [
-   "20 is 2 full tens.",
-   "Check each picture.",
-   "Circle A and B."
+   "1 ten",
+   "is the same as 10 ones.",
+   "20 is 2 tens and 0 ones."
   ],
-  "answer": "A and B show 20.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
-  "pic": {
-   "fp": "dg3cq3",
-   "make": [
-    ["Fill 2 ten frames. This is 20.", {"k": "gk", "p": [["tf", 20, 0], ["t", "20", "k", 26]]}],
-    ["Look at A. Is it the same as yours?", [{"k": "own", "crop": [-4, 66, 194, 232], "h": 180}, {"k": "gk", "p": [["tf", 20, 0], ["t", "20", "k", 26]]}]],
-    ["Look at B. Each rod is 10. Is it the same number?", [{"k": "own", "crop": [190, -6, 176, 304], "h": 200}, {"k": "gk", "p": [["tf", 20, 0], ["t", "20", "k", 26]]}]],
-    ["Look at C. Is it the same as yours?", [{"k": "own", "crop": [378, 66, 194, 232], "h": 180}, {"k": "gk", "p": [["tf", 20, 0], ["t", "20", "k", 26]]}]]
-   ],
-   "see": [
-    ["Look at A, B and C. We want 20: 2 full tens.", {"k": "own", "crop": [-6, -42, 580, 336]}],
-    ["Look at A. Any empty spaces?", {"k": "own", "crop": [-6, -42, 580, 336], "marks": [["path", "M3,73 h180 v176 h-180 Z", "b"]]}],
-    ["Look at B. Count in tens: 10 ...", {"k": "own", "crop": [-6, -48, 580, 342], "marks": [["path", "M241,-1 h72 v250 h-72 Z", "b"], ["t", 244, -26, "10", "b", 22], ["t", 312, -26, "?", "b", 22]]}],
-    ["Look at C. Any empty spaces?", {"k": "own", "crop": [-6, -42, 580, 336], "marks": [["path", "M385,73 h180 v176 h-180 Z", "b"]]}],
-    ["So circle all the pictures with 2 full tens.", {"k": "own", "crop": [-6, -42, 580, 336]}]
-   ]
-  }
+  "answer": "20 is 2 tens and 0 ones · 20 is 1 ten and 10 ones. 0 tens and 20 ones also works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["20 is 2 tens and 0 ones."]}]], "write": [{"k": "eq", "rows": ["20 is 2 tens and 0 ones."]}, {"k": "eq", "rows": ["20 is 2 tens and 0 ones."]}, {"k": "eq", "rows": ["20 is 2 tens and 0 ones."]}, {"k": "eq", "rows": ["20 is 2 tens and 0 ones.", "20 is 1 ten and 10 ones."]}]}
  },
  "youdo-9": {
   "goal": "We decide: who has 20?",
@@ -582,5 +566,22 @@
   "answer": "Circle b) 20.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
   "pic": {"fp": "1d0zvfu", "make": [["Take 1 ten rod for each pack.", {"k": "gk", "p": [["b10", 0, 2, 0]]}], ["Count in tens: 10 ... What comes next?", {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "?"}], {"gap": 50}]]}], ["Look for single cubes. How many ones?", {"k": "gk", "p": [["b10", 0, 2, 0], ["pv", ["Tens", "Ones"], [["2", "?"]]]]}]], "see": [["Look at the packs. Each pack is 1 ten.", {"k": "own", "h": 220}], ["Count the packs. How many tens?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["?", ""]]]]}]], ["There are 2 tens. Write 2 under Tens.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", ""]]]]}]], ["Look for loose pencils. How many ones?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", "?"]]]]}]], ["So write the ones. Then circle the number.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", "?"]]], ["opt", ["a) 200", "b) 20", "c) 2"]]]}]]], "first": true, "write": [[{"k": "own", "h": 170}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", ""]]]]}], [{"k": "own", "h": 170}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", "0"]]]]}], [{"k": "own", "h": 170}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", "0"]]]]}], [{"k": "own", "h": 150}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", "0"]]], ["opt", ["a) 200", ["b) 20", "now"], "c) 2"]]]}]]}
+ },
+ "youdo-11": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Color 13 counters red.",
+   "Color the other spaces yellow.",
+   "Count yellow: 7.",
+   "So 13 and 7 make 20."
+  ],
+  "why": "2 full ten frames always show 20.",
+  "say": [
+   "Fill both ten frames.",
+   "Count each color.",
+   "13 and 7 make 20."
+  ],
+  "answer": "13 and 7 make 20. Any 2 numbers that fill both frames are right.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["13 and ? make 20."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["13 and ? make 20."]}], [{"k": "own"}, {"k": "eq", "rows": ["13 and ? make 20."]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M16.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M16.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M340.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M400.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M460.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M520.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M580.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M340.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M400.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M460.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M520.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M580.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"]]}, {"k": "eq", "rows": ["13 and 7 make 20."]}]]}
  }
 }

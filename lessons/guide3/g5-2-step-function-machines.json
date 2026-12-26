@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Do one times, then the other. Together it is × 12.",
+   "ask": "If the first step is × 2, what comes next?",
    "look_for": {
-    "right": "× 10",
-    "mistake": "Guesses without looking at the picture."
+    "right": "× 2 then × 6 · × 3 then × 4 · × 12 then × 1. Turned-around pairs count, like × 6 then × 2.",
+    "mistake": "Uses 2 numbers that add to 12, like × 5 then × 7."
    }
   },
   {
@@ -150,7 +150,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How do you undo × 3 and + 4?",
    "look_for": {
-    "right": "1: 10, then 12 · 2: 19 − 4 = 15, 15 ÷ 3 = 5. The input is 5. · 3: × 10 · + 10 · × 4",
+    "right": "1: 10, then 12 · 2: 19 − 4 = 15, 15 ÷ 3 = 5. The input is 5. · 3: × 2 then × 6 · × 3 then × 4 · × 12 then × 1. Turned-around pairs count, like × 6 then × 2.",
     "mistake": "Undoing ÷ 3 before − 4."
    }
   },
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "Each ticket is QR 3 and delivery is QR 2.",
-   "ask": "How much does Ali pay for 4 tickets?",
+   "say": "Multiply first. Then add what is missing.",
+   "ask": "After × 5 you have 20. How many more to 22?",
    "look_for": {
-    "right": "4 × 3 = 12, 12 + 2 = 14. Ali pays QR 14.",
-    "mistake": "Adding delivery to each ticket: 4 × 5 = 20."
+    "right": "4 → × 5 → + 2 → 22 · 4 → × 3 → + 10 → 22 · 4 → × 4 → + 6 → 22. Also × 1 then + 18, and × 2 then + 14.",
+    "mistake": "Adds first, then multiplies."
    }
   },
   {

@@ -30,6 +30,7 @@
   "c002f0a7c4": "Fewer: round to the nearest 100 and 1,000 only. Circle the next digit each time.",
   "446d3f5e30": "Fewer: test 63,500 and 63,499 only. Ask, past the midpoint?",
   "3c9c843f60": "Prerequisite first: 45 to the nearest 10 is 50. Then 45,000.",
-  "47800a9fb0": "Choice of 2: 560,000 or 570,000? Ask, is 563,180 before or past 565,000?"
+  "47800a9fb0": "Choice of 2: 560,000 or 570,000? Ask, is 563,180 before or past 565,000?",
+  "6428a58cea": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

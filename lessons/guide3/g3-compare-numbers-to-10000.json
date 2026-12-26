@@ -23,5 +23,5 @@
   {"n": 21, "say": "Find the first place that is different.", "ask": "Which has more tens?", "look_for": {"right": "6,235", "mistake": "Says they are equal: sees 6 thousands and 2 hundreds in both and stops."}},
   {"n": 22, "say": "Check if 4,512 > 4,521 is true.", "ask": "Which has more tens?", "look_for": {"right": "False: 4,512 < 4,521", "mistake": "Circles True because 2 ones is more than 1 one."}},
   {"n": 23, "say": "Compare 2,500 m and 2,060 m, hundreds after thousands.", "ask": "Which has more hundreds?", "look_for": {"right": "> (5 hundreds > 0 hundreds)", "mistake": "Writes < because 6 is more than 5."}},
-  {"n": 24, "say": "Use each card once to make the greatest number.", "ask": "Which digit goes in the thousands?", "look_for": {"right": "7,541", "mistake": "Writes 1,457: makes the smallest number."}}
+  {"n": 24, "say": "Look at the thousands first, then the hundreds.", "ask": "What can the thousands digit be?", "look_for": {"right": "4,500 < 5,147 < 7,200 · 4,500 < 4,751 < 7,200 · 4,500 < 7,154 < 7,200. There are 12. Any number that starts with 5 works.", "mistake": "Makes 7,415. It is greater than 7,200."}}
  ]}

@@ -31,6 +31,8 @@
   "e721591618": "The *column* says tens. / So I write 8, / not 80. | Aisha is [not correct]. / The number is [84].",
   "231150a06d": "54 is / 5 *tens* and 4 *ones*. | I draw [5] rods in Tens / and [4] cubes in Ones.",
   "e9a86fe764": "The digit's *place* / gives its value. | 5 tens and 8 ones / is [58].",
-  "88db3789ff": "Rods go in *Tens*. / Cubes go in Ones. | [3] tens and [8] ones. / The number is [38]."
+  "88db3789ff": "Rods go in *Tens*. / Cubes go in Ones. | [3] tens and [8] ones. / The number is [38].",
+  "e71444f75b": "Rods go in Tens. / Cubes go in Ones. | [2] tens and [5] ones. / The number is [25].",
+  "74f3234b22": "The tens *digit* / must be 5 or 8. | [8] tens and [3] ones = [83]"
  }
 }

@@ -36,6 +36,8 @@
   "2646ad0bac": "Prerequisite first: 9 − 7 = 2. Then 694 − 70. Ask, which digits did not change?",
   "c0901e8adb": "Choice of 2: show only 252 and 182. Ask, which has the same hundreds and ones?",
   "f3c472ee2a": "Fewer: do 863 + 30 only. Give the fact: 6 + 3 = 9.",
-  "303cf6b67b": "Prerequisite first: 5 − 5 = 0, so 50 − 50 = 0. Then 153 − 50. Ask, what goes in the tens?"
+  "303cf6b67b": "Prerequisite first: 5 − 5 = 0, so 50 − 50 = 0. Then 153 − 50. Ask, what goes in the tens?",
+  "a22574a679": "Give the first number. The student finds the rest, then tries a different first number.",
+  "1d5d5107d9": "Do 1 way together. Then the student makes a different one."
  }
 }

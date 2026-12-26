@@ -400,30 +400,36 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: what is different on the 2 farms.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Look at the 2 farms.",
-   "Look at the cow and sheep. Same place?",
-   "Yes. Look at the hen. Same place?",
-   "So the hen is different. Circle it."
+   "Find the hay.",
+   "Draw a cow at one side of the hay.",
+   "In the next picture, draw a cow at the other side.",
+   "So both cows are next to the hay."
   ],
-  "why": "One hen is on top of the hay. The other hen is in front of the hay.",
+  "why": "There can be more than 1 place next to a thing.",
   "say": [
-   "The cow is the same.",
-   "The sheep is the same.",
-   "The hen is different."
+   "Next to means at the side.",
+   "Both cows are next to the hay."
   ],
-  "answer": "The hen is different. It is on top of the hay, then in front of the hay.",
-  "pic": {
-   "fp": "hebhfx",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, -4, 410, 670]},
-    {"k": "own", "crop": [-4, -4, 410, 670], "marks": [["path", "M91 222h36a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-36a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "y"], ["path", "M291 216h76a14 14 0 0 1 14 14v44a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-44a14 14 0 0 1 14 -14Z", "y"], ["path", "M91 562h36a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-36a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "y"], ["path", "M291 556h76a14 14 0 0 1 14 14v44a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-44a14 14 0 0 1 14 -14Z", "y"]]},
-    {"k": "own", "crop": [-4, -4, 410, 670], "marks": [["path", "M200 175h44a14 14 0 0 1 14 14v30a14 14 0 0 1 -14 14h-44a14 14 0 0 1 -14 -14v-30a14 14 0 0 1 14 -14Z", "y"], ["path", "M194 570h44a14 14 0 0 1 14 14v30a14 14 0 0 1 -14 14h-44a14 14 0 0 1 -14 -14v-30a14 14 0 0 1 14 -14Z", "y"]]},
-    {"k": "own", "crop": [-4, -4, 410, 670], "marks": [["path", "M200 175h44a14 14 0 0 1 14 14v30a14 14 0 0 1 -14 14h-44a14 14 0 0 1 -14 -14v-30a14 14 0 0 1 14 -14Z", "b"], ["path", "M194 570h44a14 14 0 0 1 14 14v30a14 14 0 0 1 -14 14h-44a14 14 0 0 1 -14 -14v-30a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "Both cows are next to the hay. Check: the cow is at the side, close to it.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M35.2 161.12L35.2 183.92M45.84 161.12L45.84 183.92M68.64 161.12L68.64 183.92M78.52 161.12L78.52 183.92M29.12 141.36C18.48 145.92 21.52 158.08 21.52 162.64", "k"], ["paint", "M29.12 136.8L80.8 136.8L80.8 165.68L29.12 165.68z", "o"], ["path", "M41.28 145.92L48.88 145.92M41.28 149.72L48.88 149.72M62.56 155.04L68.64 155.04M62.56 158.84L68.64 158.84", "k"], ["path", "M77.76 124.64L74.72 117.04M91.44 124.64L94.48 117.04", "k"], ["paint", "M74.72 124.64L94.48 124.64L92.96 148.96L77.76 148.96z", "o"], ["path", "M80.8 133.76L80.95 133.76M89.16 133.76L89.31 133.76", "k"], ["path", "M604.8 161.12L604.8 183.92M594.16 161.12L594.16 183.92M571.36 161.12L571.36 183.92M561.48 161.12L561.48 183.92M610.88 141.36C621.52 145.92 618.48 158.08 618.48 162.64", "k"], ["paint", "M610.88 136.8L559.2 136.8L559.2 165.68L610.88 165.68z", "o"], ["path", "M598.72 145.92L591.12 145.92M598.72 149.72L591.12 149.72M577.44 155.04L571.36 155.04M577.44 158.84L571.36 158.84", "k"], ["path", "M562.24 124.64L565.28 117.04M548.56 124.64L545.52 117.04", "k"], ["paint", "M565.28 124.64L545.52 124.64L547.04 148.96L562.24 148.96z", "o"], ["path", "M559.2 133.76L559.05 133.76M550.84 133.76L550.69 133.76", "k"]]}]}
+ },
+ "youdo-4": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Pick a place: the hay.",
+   "Draw the hen on top of the hay.",
+   "Say it: 'The hen is on top of the hay.'",
+   "So everyone knows where the hen is."
+  ],
+  "why": "Place words tell a builder where to put things.",
+  "say": [
+   "Say next to,",
+   "under or on top of.",
+   "Everyone knows where the hen is."
+  ],
+  "answer": "Everyone knows where the hen is. Under the tree or next to the fence also works.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M322 128L322 152M338 128L338 152", "o"], ["paint", "M306 106L280 80L286 122z", "o"], ["paint", "M295 114C295 101.3 309.34 91 327 91C344.66 91 359 101.3 359 114C359 126.7 344.66 137 327 137C309.34 137 295 126.7 295 114z", "o"], ["paint", "M348 72L352 58L358 68L364 58L366 74z", "r"], ["paint", "M340 86C340 77.17 347.17 70 356 70C364.83 70 372 77.17 372 86C372 94.83 364.83 102 356 102C347.17 102 340 94.83 340 86z", "o"], ["paint", "M370 82L384 89L370 94z", "y"], ["path", "M358 84L358.2 84", "k"]]}]}
  }
 }

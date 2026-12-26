@@ -165,15 +165,24 @@
   },
   {
    "n": 19,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "Is 87 prime?",
+   "say": "Check both numbers. Can you divide by 2, 3, 5 or 7?",
+   "ask": "Which ones digits are never in a big prime?",
    "look_for": {
-    "right": "1: 2, 3, 5, 7 · 2: 17, 23 · 3: Prime: any 5 of 2, 3, 5, 7, 11, 13 ... Composite: any 5 of 4, 6, 8, 9, 10, 12 ... · 4: No. 8 + 7 = 15, so 87 ÷ 3. 87 = 3 × 29.",
-    "mistake": "Item 4: circles Yes: thinks every odd number is prime."
+    "right": "13 and 31 · 17 and 71. Also 37 and 73, and 79 and 97.",
+    "mistake": "Uses 23, but 32 is even."
    }
   },
   {
    "n": 20,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Is 87 prime?",
+   "look_for": {
+    "right": "1: 2, 3, 5, 7 · 2: 17, 23 · 3: Prime: any 5 of 2, 3, 5, 7, 11, 13 ... Composite: any 5 of 4, 6, 8, 9, 10, 12 ... · 4: No. 8 + 7 = 15, so 87 ÷ 3. 87 = 3 × 29. · 5: 13 and 31 · 17 and 71. Also 37 and 73, and 79 and 97.",
+    "mistake": "Item 4: circles Yes: thinks every odd number is prime."
+   }
+  },
+  {
+   "n": 21,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "Is 31 prime?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Use the divisibility rule for 3.",
    "ask": "Is 69 prime?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Now try this one on your own.",
    "ask": "Is 13 prime?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Cross out the multiples of 2, 3, 5 and 7.",
    "ask": "What are the primes from 31 to 50?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Keep splitting until every number is prime.",
    "ask": "What is 45 as a product of primes?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Try pairs of primes.",
    "ask": "Which pairs of primes add to 30?",
    "look_for": {
@@ -227,7 +236,7 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "Split 30, then keep splitting.",
    "ask": "What are the prime factors of 30?",
    "look_for": {

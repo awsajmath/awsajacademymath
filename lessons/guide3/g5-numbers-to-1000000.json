@@ -156,15 +156,24 @@
   },
   {
    "n": 18,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is the 9 worth in 591,036?",
+   "say": "Put 7 and 3 in their places first.",
+   "ask": "Which column is 70,000?",
    "look_for": {
-    "right": "1: 430,562 · 2: 90,000 · 3: 300,000 + 50,000 + 2,000 + 100 + 40",
-    "mistake": "Writes 9 or 9,000 for 2: does not count the places."
+    "right": "270,318 · 871,320 · 172,308. Check: _7_,3_ _. The first digit cannot be 0.",
+    "mistake": "Puts the 7 in the thousands column."
    }
   },
   {
    "n": 19,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is the 9 worth in 591,036?",
+   "look_for": {
+    "right": "1: 430,562 · 2: 90,000 · 3: 300,000 + 50,000 + 2,000 + 100 + 40 · 4: 270,318 · 871,320 · 172,308. Check: _7_,3_ _. The first digit cannot be 0.",
+    "mistake": "Writes 9 or 9,000 for 2: does not count the places."
+   }
+  },
+  {
+   "n": 20,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is the value of the 4 in 472,692?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Now try this one on your own.",
    "ask": "What is the number?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Now try this one on your own.",
    "ask": "What is the number?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Find the 4 in the ten thousands place.",
    "ask": "Which numbers have a 4 worth 40,000?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Compare the hundred thousands first.",
    "ask": "Which sign goes in the box?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Count on from 900,000 to 1,000,000 in hundred thousands.",
    "ask": "What is the missing part?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Put the parts in place value order.",
    "ask": "Is the total 305,047?",
    "look_for": {
@@ -227,12 +236,21 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "Find the place of the 7 in each number.",
    "ask": "What is the 7 worth in each number?",
    "look_for": {
     "right": "70,000 and 7,000. The 7 is in a different place: ten thousands, then thousands.",
     "mistake": "Saying 7 in both."
+   }
+  },
+  {
+   "n": 28,
+   "say": "A zero gives no part.",
+   "ask": "How many digits are not 0?",
+   "look_for": {
+    "right": "503,900 = 500,000 + 3,000 + 900 · 420,006 = 400,000 + 20,000 + 6. Check: 1 part for each digit that is not 0.",
+    "mistake": "Forgets the zeros and writes 539."
    }
   }
  ]

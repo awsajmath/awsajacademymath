@@ -294,23 +294,22 @@
   "seePics": [[{"k": "pie", "pies": [{"parts": [[1, "20%", "b"], [1, "20%", "w"], [1, "20%", "w"], [1, "20%", "w"], [1, "20%", "w"]]}]}, {"k": "eq", "rows": ["5 × 20% = 100%"]}], -1, [{"k": "pie", "pies": [{"parts": [[1, "16", "b"], [1, "16", "w"], [1, "16", "w"], [1, "16", "w"], [1, "16", "w"]]}]}, {"k": "eq", "rows": ["5 × 16 = ?"]}], [{"k": "pie", "pies": [{"parts": [[1, "16", "b"], [1, "16", "w"], [1, "16", "w"], [1, "16", "w"], [1, "16", "w"]]}]}, {"k": "eq", "rows": ["5 × 16 = ?"]}]]
  },
  "youdo-6": {
-  "goal": "We find: the number in the 40% part.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "The 5% part is worth 4.",
-   "40% is 8 times 5%.",
-   "Each of those 8 parts is worth 4.",
-   "Multiply: 8 × 4.",
-   "So 8 × 4 = 32. The number in the 40% part is 32."
+   "Football is 50%, so 50% is left.",
+   "Break 50% into 25% and 25%.",
+   "25% of 80 is 20.",
+   "So tennis and swimming have 20 people each."
   ],
-  "why": "40% is made of 8 parts of 5%, and each 5% part is 4.",
+  "why": "All the parts of a pie chart make 100%.",
   "say": [
-   "5% is worth 4.",
-   "40% is 8 times 5%.",
-   "8 × 4 = 32."
+   "The whole pie is 100%.",
+   "What percent is left?",
+   "tennis 25% = 20 people,",
+   "swimming 25% = 20 people"
   ],
-  "answer": "40% = 32 (8 × 4)",
-  "keep": [{"k": "pie", "pies": [{"parts": [[1, "4", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "ring": [0], "t": "5% is worth 4"}]}, [{"k": "pie", "pies": [{"parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "ring": [0, 1, 2, 3, 4, 5, 6, 7]}]}, {"k": "eq", "rows": ["8 × 5% = 40%"]}], {"k": "pie", "pies": [{"parts": [[1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "ring": [0, 1, 2, 3, 4, 5, 6, 7]}]}, [{"k": "pie", "pies": [{"parts": [[1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "ring": [0, 1, 2, 3, 4, 5, 6, 7]}]}, {"k": "eq", "rows": ["8 × 4 = ?"]}], [{"k": "pie", "pies": [{"parts": [[1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "ring": [0, 1, 2, 3, 4, 5, 6, 7]}]}, {"k": "eq", "rows": ["8 × 4 = 32"]}]],
-  "seePics": [-1, -1, [{"k": "pie", "pies": [{"parts": [[1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "ring": [0, 1, 2, 3, 4, 5, 6, 7]}]}, {"k": "eq", "rows": ["8 × 4 = ?"]}], [{"k": "pie", "pies": [{"parts": [[1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "4", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "ring": [0, 1, 2, 3, 4, 5, 6, 7]}]}, {"k": "eq", "rows": ["8 × 4 = ?"]}]]
+  "answer": "Tennis 25% = 20 people, swimming 25% = 20 people · tennis 10% = 8 people, swimming 40% = 32 people. The 2 percents add to 50%. The people add to 40.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["tennis ?% = ? people, swimming ?% = ? people"]}]], "write": [{"k": "eq", "rows": ["tennis ?% = ? people, swimming ?% = ? people"]}, {"k": "eq", "rows": ["tennis 25% = ? people, swimming 25% = ? people"]}, {"k": "eq", "rows": ["tennis 25% = 20 people, swimming 25% = 20 people"]}, {"k": "eq", "rows": ["tennis 25% = 20 people, swimming 25% = 20 people", "tennis 10% = 8 people, swimming 40% = 32 people"]}]}
  },
  "warm-3": {
   "goal": "We decide: the type of a 120° angle.",
@@ -486,5 +485,23 @@
     [{"k": "own", "marks": [], "h": 130}, {"k": "tab", "first": true, "rows": [["Snack", "A: 30%", "B: 20%", "C: 35%", "D: 15%"], ["Children", "60", "40", "70", "30"], ["More than 50?", "yes", "no", "yes", "no"]]}, {"k": "gk", "p": [["opt", ["A", "B", "C", "D"], {}]]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "The 25% part can be 11, 12, 13 or 14 children.",
+   "4 parts of 25% make 100%.",
+   "4 × 11 = 44, 4 × 12 = 48, 4 × 13 = 52, 4 × 14 = 56.",
+   "So the total can be 44, 48, 52 or 56."
+  ],
+  "why": "The whole is 4 times the 25% part.",
+  "say": [
+   "How many 25% parts",
+   "make the whole pie?",
+   "The total can be 44,",
+   "48, 52 or 56."
+  ],
+  "answer": "44, 48, 52 and 56. There are 4 totals.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Total = ? children"]}]], "write": [{"k": "eq", "rows": ["Total = ? children"]}, {"k": "eq", "rows": ["Total = ? children"]}, {"k": "eq", "rows": ["Total = ? children"]}, {"k": "eq", "rows": ["Total = ? children"]}]}
  }
 }

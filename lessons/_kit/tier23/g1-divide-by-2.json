@@ -31,6 +31,8 @@
   "7744834e92": "Choice of 2: grouping or sharing? Ask, do we know the number of groups (2)?",
   "ea900cd325": "Smaller: jumps of 2 to 8 first (4 jumps). Then to 18.",
   "1c458dd18b": "Give the fact: 2 × 10 = 20 is written. Student says 20 ÷ 2.",
-  "111c642ec2": "Smaller: jumps of 2 to 6 first (3 jumps). Then to 12."
+  "111c642ec2": "Smaller: jumps of 2 to 6 first (3 jumps). Then to 12.",
+  "12c2ca8dbe": "Give the first number. The student finds the rest, then tries a different first number.",
+  "d5d44139ae": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

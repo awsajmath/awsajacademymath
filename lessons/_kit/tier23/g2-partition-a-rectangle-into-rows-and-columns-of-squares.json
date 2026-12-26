@@ -25,6 +25,8 @@
   "8a9806775d": "Partly done: 1 line down is drawn. Student draws the second, then counts 3 + 3 + 3 + 3.",
   "85c3b28ce9": "Smaller: count 2 rows of 4 first (8). Ask, how many rows are there? Then add all 4.",
   "606a1a5137": "Smaller: 2 rows of 3 first (6). Then add 2 more rows.",
-  "77b0e6ec7a": "Smaller: 2 rows of 5 first (10). Then add the third row."
+  "77b0e6ec7a": "Smaller: 2 rows of 5 first (10). Then add the third row.",
+  "d9cc46f3ce": "Give the first number. The student finds the rest, then tries a different first number.",
+  "9e1036bfbd": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

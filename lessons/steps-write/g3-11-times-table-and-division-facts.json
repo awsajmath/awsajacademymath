@@ -366,21 +366,21 @@
   "answer": "11 × 8 = 88 is true, 11 × 10 = 1,010 is false, and 99 ÷ 11 = 9 is true."
  },
  "youdo-6": {
-  "goal": "We find: how many players can still play?",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "We know: 4 teams, 11 players in each. 2 are hurt.",
-   "Find all the players: 4 × 11.",
-   "Count in 11s, 4 times: 11, 22, 33, 44.",
-   "Take away the hurt players: 44 − 2 = 42.",
-   "So 42 players can still play."
+   "Count in 11s: 11, 22, 33, 44, 55, 66, 77, 88.",
+   "40 is less than 44, so start at 44.",
+   "88 is too many.",
+   "So the totals are 44, 55, 66 and 77."
   ],
-  "why": "4 teams of 11 is 44 players, and 44 − 2 = 42.",
+  "why": "Full teams of 11 always make a multiple of 11.",
   "say": [
-   "4 teams of 11.",
-   "4 × 11 = 44.",
-   "44 − 2 = 42."
+   "The total is a multiple of 11.",
+   "The totals are 44,",
+   "55, 66 and 77."
   ],
-  "answer": "42 players can still play."
+  "answer": "44, 55, 66 and 77.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Players: ?"]}]], "write": [{"k": "eq", "rows": ["Players: ?"]}, {"k": "eq", "rows": ["Players: ?"]}, {"k": "eq", "rows": ["Players: ?"]}, {"k": "eq", "rows": ["Players: ?"]}]}
  },
  "youdo-7": {
   "goal": "We decide: how does 10 × 11 help us find 11 × 11?",
@@ -431,5 +431,22 @@
   ],
   "answer": "55 ÷ 11 = 5 and 44 ÷ 11 = 4.",
   "keep": [{"k": "line", "lo": 0, "hi": 55, "step": 11, "lab": [0, 11, 22, 33, 44, 55], "jumps": [[0, 11, "+11"], [11, 22, "+11"], [22, 33, "+11"], [33, 44, "+11"], [44, 55, "+11"]]}, {"k": "line", "lo": 0, "hi": 55, "step": 11, "lab": [0, 11, 22, 33, 44, 55], "jumps": [[0, 11, "+11"], [11, 22, "+11"], [22, 33, "+11"], [33, 44, "+11"], [44, 55, "+11"], [0, 11, "1", "b"], [11, 22, "2", "b"], [22, 33, "3", "b"], [33, 44, "4", "b"], [44, 55, "5", "b"]]}, {"k": "line", "lo": 0, "hi": 44, "step": 11, "lab": [0, 11, 22, 33, 44], "jumps": [[0, 11, "+11"], [11, 22, "+11"], [22, 33, "+11"], [33, 44, "+11"], [0, 11, "1", "b"]]}, [{"k": "line", "lo": 0, "hi": 55, "step": 11, "lab": [0, 11, 22, 33, 44, 55], "jumps": [[0, 11, "+11"], [11, 22, "+11"], [22, 33, "+11"], [33, 44, "+11"], [44, 55, "+11"], [0, 11, "1", "b"], [11, 22, "2", "b"], [22, 33, "3", "b"], [33, 44, "4", "b"], [44, 55, "5", "b"]], "h": 120}, {"k": "eq", "rows": ["55 ÷ 11 = 5", "44 ÷ 11 = 4"], "h": 90}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "22 is 2 groups of 11.",
+   "Take 3 groups away from 5 groups. 2 groups are left.",
+   "55 − 33 = 22.",
+   "So 5 and 3 work."
+  ],
+  "why": "The difference is always 2 groups of 11.",
+  "say": [
+   "22 is 2 groups of 11.",
+   "11 × 5 − 11 × 3",
+   "= 22"
+  ],
+  "answer": "11 × 5 − 11 × 3 = 22 · 11 × 6 − 11 × 4 = 22 · 11 × 9 − 11 × 7 = 22. The first number is 2 more than the second number.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["11 × ? − 11 × ? = 22"]}]], "write": [{"k": "eq", "rows": ["11 × ? − 11 × ? = 22"]}, {"k": "eq", "rows": ["11 × 5 − 11 × 3 = 22"]}, {"k": "eq", "rows": ["11 × 5 − 11 × 3 = 22"]}, {"k": "eq", "rows": ["11 × 5 − 11 × 3 = 22", "11 × 6 − 11 × 4 = 22", "11 × 9 − 11 × 7 = 22"]}]}
  }
 }

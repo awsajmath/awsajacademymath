@@ -332,37 +332,22 @@
   "fill": ["2", "1", "2"]
  },
  "youdo-6": {
-  "goal": "We find: the route to the house.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "The arrow faces right. Count 2 squares forward.",
-   "At the corner, turn left. Now face up.",
-   "Count the squares from the corner to the house.",
-   "So move 2 squares, turn left, then move 2 squares."
-  ],
-  "why": "Forward is the way you face. A turn changes the way you face.",
-  "say": [
+   "The token faces up. Move 2 squares forward.",
+   "Turn right. Now it faces right.",
    "Move 2 squares forward.",
-   "Turn left.",
-   "Move 2 squares forward."
+   "So the token stops at the house."
   ],
-  "answer": "Move 2 squares forward, turn left, move 2 squares forward.",
-  "pic": {
-   "fp": "g1eeba",
-   "make": [
-    ["Make this grid on the floor. Stand at the start. Face the way the arrow shows.", {"k": "own", "marks": [["path", "M9.0 149.0H73.0V213.0H9.0Z", "g"]]}],
-    ["Walk to the corner. Count each square you step on.", {"k": "own", "marks": [["fill", 8.0, 148.0, 66.0, 66.0, "w"], ["fill", 163.388, 163.388, 35.224000000000004, 35.224000000000004, "w"], ["path", "M155.1 181.0A25.9 25.9 0 1 1 206.9 181.0A25.9 25.9 0 1 1 155.1 181.0Z", "b"], ["arrow", 164.2, 181.0, 197.8, 181.0, "b"], ["t", 90.0, 160.0, "1", "b", 25]]}],
-    ["Turn to face the house. Do you turn left or right?", [{"k": "own", "marks": [["fill", 8.0, 148.0, 66.0, 66.0, "w"], ["fill", 163.388, 163.388, 35.224000000000004, 35.224000000000004, "w"], ["path", "M155.1 181.0A25.9 25.9 0 1 1 206.9 181.0A25.9 25.9 0 1 1 155.1 181.0Z", "b"], ["arrow", 181.0, 197.8, 181.0, 164.2, "b"]], "h": 270}, {"k": "cards", "items": ["turn left", "turn right"]}]],
-    ["Walk to the house. Count the squares again from 1.", {"k": "own", "marks": [["fill", 8.0, 148.0, 66.0, 66.0, "w"], ["fill", 163.388, 93.388, 35.224000000000004, 35.224000000000004, "w"], ["path", "M155.1 111.0A25.9 25.9 0 1 1 206.9 111.0A25.9 25.9 0 1 1 155.1 111.0Z", "b"], ["arrow", 181.0, 127.8, 181.0, 94.2, "b"], ["t", 154.4, 85.8, "1", "b", 19], ["t", 181.0, -9.4, "?", "o", 25]], "crop": [-4, -34, 300, 260]}]
-   ],
-   "see": [
-    ["Point to the start. Point to the house.", {"k": "own", "marks": [["path", "M9.0 149.0H73.0V213.0H9.0Z", "g"], ["path", "M149.0 9.0H213.0V73.0H149.0Z", "g"]]}],
-    ["The arrow at the start shows forward. Trace the route to the corner.", {"k": "own", "marks": [["arrow", 69.0, 181.0, 181.0, 181.0, "r"]]}],
-    ["Count the squares to the corner. Do not count the start.", {"k": "own", "marks": [["arrow", 69.0, 181.0, 181.0, 181.0, "r"], ["t", 90.0, 160.0, "1", "b", 25], ["t", 160.0, 157.2, "?", "o", 25]]}],
-    ["Now the route turns to the house. Is it left or right?", [{"k": "own", "marks": [["arrow", 69.0, 181.0, 181.0, 181.0, "r"], ["arrow", 181.0, 181.0, 181.0, 111.0, "b"]], "h": 270}, {"k": "cards", "items": ["turn left", "turn right"]}]],
-    ["So count from the corner to the house. Write the numbers. Circle left or right.", [{"k": "own", "marks": [["t", 160.0, 90.0, "1", "b", 25], ["t", 181.0, -9.4, "?", "o", 25]], "crop": [-4, -34, 300, 260], "h": 280}, {"k": "eq", "rows": ["Move ? squares.", "Turn left or right.", "Move ? squares."], "size": 26}]]
-   ]
-  },
-  "fill": ["2", "2", "2"]
+  "why": "There is more than 1 way to go.",
+  "say": [
+   "Go up first.",
+   "Then try to turn first.",
+   "Move 2 squares. Turn right.",
+   "Move 2 squares."
+  ],
+  "answer": "Move 2 squares. Turn right. Move 2 squares · Turn right. Move 2 squares. Turn left. Move 2 squares. Follow the route with your finger. Stop on the house.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Move 2 squares. Turn ?. Move 2 squares."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Move 2 squares. Turn ?. Move 2 squares."]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M168 238L168 118L286 118M272 108L286 118L272 128", "r"], ["path", "M200 270L320 270L320 152M330 166L320 152L310 166", "b"]]}, {"k": "eq", "rows": ["Move 2 squares. Turn right. Move 2 squares.", "Turn right. Move 2 squares. Turn left. Move 2 squares."]}]]}
  },
  "exit-1": {
   "goal": "We find: the route to the star.",
@@ -576,5 +561,23 @@
   "answer": "Move 3 squares forward, turn left, move 2 squares forward.",
   "pic": {"fp": "uzemnn", "make": [["Make this grid on the floor. Stand at the start. Face the way the arrow shows.", {"k": "own", "marks": [["path", "M9.0 141.0H69.0V201.0H9.0Z", "g"]]}], ["Walk to the corner. Count each square you step on.", {"k": "own", "marks": [["fill", 8.0, 140.0, 62.0, 62.0, "w"], ["fill", 220.4, 154.4, 33.2, 33.2, "w"], ["path", "M212.6 171A24.4 24.4 0 1 1 261.4 171A24.4 24.4 0 1 1 212.6 171Z", "b"], ["arrow", 221.2, 171, 252.8, 171, "b"], ["t", 85.2, 151.2, "1", "b", 24]]}], ["Turn to face the school. Do you turn left or right?", [{"k": "own", "marks": [["fill", 8.0, 140.0, 62.0, 62.0, "w"], ["fill", 220.4, 154.4, 33.2, 33.2, "w"], ["path", "M212.6 171A24.4 24.4 0 1 1 261.4 171A24.4 24.4 0 1 1 212.6 171Z", "b"], ["arrow", 237, 186.8, 237, 155.2, "b"]], "h": 270}, {"k": "cards", "items": ["turn left", "turn right"]}]], ["Walk to the school. Count the squares again from 1.", {"k": "own", "marks": [["fill", 8.0, 140.0, 62.0, 62.0, "w"], ["fill", 220.4, 88.4, 33.2, 33.2, "w"], ["path", "M212.6 105A24.4 24.4 0 1 1 261.4 105A24.4 24.4 0 1 1 212.6 105Z", "b"], ["arrow", 237, 120.8, 237, 89.2, "b"], ["t", 211.9, 81.2, "1", "b", 18], ["t", 237, -8.5, "?", "o", 24]], "crop": [-4, -34, 284, 248]}]], "see": [["Point to the start. Point to the school.", {"k": "own", "marks": [["path", "M9.0 141.0H69.0V201.0H9.0Z", "g"], ["path", "M207.0 9.0H267.0V69.0H207.0Z", "g"]]}], ["The arrow at the start shows forward. Trace the route to the corner.", {"k": "own", "marks": [["arrow", 65.4, 171, 237, 171, "r"]]}], ["Count the squares to the corner. Do not count the start.", {"k": "own", "marks": [["arrow", 65.4, 171, 237, 171, "r"], ["t", 85.2, 151.2, "1", "r", 24], ["t", 217.2, 151.2, "?", "o", 24]]}], ["Now the route turns to the school. Is it left or right?", [{"k": "own", "marks": [["arrow", 65.4, 171, 237, 171, "r"], ["arrow", 237, 171, 237, 105, "b"]], "h": 270}, {"k": "cards", "items": ["turn left", "turn right"]}]], ["So count from the corner to the school. Write the numbers. Circle left or right.", [{"k": "own", "marks": [["t", 217.2, 85.2, "1", "b", 24], ["t", 237, -8.5, "?", "o", 24]], "crop": [-4, -34, 284, 248], "h": 280}, {"k": "eq", "rows": ["Move ? squares.", "Turn left or right.", "Move ? squares."], "size": 26}]]], "write": [{"k": "own", "marks": [["arrow", 65.4, 171, 237, 171, "r"], ["t", 85.2, 151.2, "1", "r", 24], ["t", 151.2, 151.2, "2", "r", 24], ["t", 217.2, 151.2, "3", "r", 24]]}, {"k": "own", "marks": [["arrow", 65.4, 171, 237, 171, "r"], ["arrow", 237, 171, 237, 105, "b"]]}, {"k": "own", "marks": [["t", 217.2, 85.2, "1", "b", 24], ["t", 237, -8.5, "?", "o", 24]], "crop": [-4, -34, 284, 248]}, [{"k": "own", "marks": [["t", 85.2, 151.2, "1", "r", 24], ["t", 151.2, 151.2, "2", "r", 24], ["t", 217.2, 151.2, "3", "r", 24], ["t", 217.2, 85.2, "1", "b", 24], ["t", 237, -11, "2", "b", 24]], "crop": [-4, -34, 284, 248], "h": 360}, {"k": "gk", "p": [["eq", "Move  {b:3} , turn  {b:left} , move   {b:2}", 30]]}]], "first": true},
   "ask": "Trace the route to the school. Then complete the sentences. // Move [3] squares. {*left|right} turn. Move [2] squares."
+ },
+ "youdo-10": {
+  "goal": "We find: our own problem that works.",
+  "steps": [
+   "The token faces up. Move 2 squares up.",
+   "Turn right. Now it faces right.",
+   "Move 3 squares to the right.",
+   "So the drawing matches the route."
+  ],
+  "why": "The token always moves the way it faces.",
+  "say": [
+   "Write your route first.",
+   "Then draw it.",
+   "Move 2 squares. Turn right.",
+   "Move 3 squares."
+  ],
+  "answer": "Move 2 squares. Turn right. Move 3 squares. Check: the drawing matches the words.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Move 2 squares. Turn ?. Move ? squares."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Move 2 squares. Turn ?. Move ? squares."]}], [{"k": "own"}, {"k": "eq", "rows": ["Move 2 squares. Turn right. Move ? squares."]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M320 271L320 169L518 169M504 159L518 169L504 179", "r"]]}, {"k": "eq", "rows": ["Move 2 squares. Turn right. Move 3 squares."]}]]}
  }
 }

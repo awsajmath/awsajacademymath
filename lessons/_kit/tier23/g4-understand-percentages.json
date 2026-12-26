@@ -26,6 +26,8 @@
   "16db5960f3": "Fewer: check the top picture only, 1 of 4 parts. Then the middle.",
   "0677b7bb54": "Prerequisite first: each part is 100 ÷ 10 = 10%. Then count 7 parts in tens.",
   "5f8ce7531f": "Choice of 2: show the top bar and the middle bar. Ask, is half shaded?",
-  "7e0435c9a7": "Fewer: shade 70% only (7 columns). Then 4 squares."
+  "7e0435c9a7": "Fewer: shade 70% only (7 columns). Then 4 squares.",
+  "08bd343668": "Give the first number. The student finds the rest, then tries a different first number.",
+  "01371cc947": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

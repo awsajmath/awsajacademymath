@@ -500,42 +500,20 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the last digit of an even product in the 5 column.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "The 5 column is 5, 10, 15, 20.",
-   "The even products are 10 and 20.",
-   "Look at the last digits of 10 and 20. They are the same.",
-   "So an even product in the 5 column ends in 0."
+   "Look down the 2 column: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20.",
+   "Look down the 3 column: 3, 6, 9, 12, 15, 18, 21.",
+   "Find the numbers in both.",
+   "So the numbers are 6, 12 and 18."
   ],
-  "why": "An even number of fives makes tens with no ones left over.",
+  "why": "These numbers are groups of 2 and groups of 3.",
   "say": [
-   "10 and 20 are even.",
-   "2 fives make 1 ten.",
-   "Even products end in 0."
+   "6 is in both columns.",
+   "The numbers are 6, 12 and 18."
   ],
-  "answer": "It ends in 0.",
-  "pic": {
-   "fp": "14v3o00",
-   "make": [
-    ["Put down 2 groups of 5 cubes. 5 + 5 = ?", {"k": "grp", "n": 2, "each": 5, "as": "cube"}],
-    ["5 + 5 = 10. 2 groups of 5 make 1 ten. Exchange them for a rod.", {"k": "gk", "p": [["b10", 0, 1, 0]]}],
-    ["Put down 4 groups of 5. How many rods can you exchange for? Are any ones left?", {"k": "grp", "n": 4, "each": 5, "as": "cube"}]
-   ],
-   "see": [
-    ["Find the yellow 5 column. Read down: 5, 10, 15, 20.", {"k": "own", "marks": [["path", "M224.0,48.0 L268.0,48.0 L268.0,224.0 L224.0,224.0 Z", "r"]]}],
-    ["Which of these numbers are even? An even number makes pairs with none left over.", [{"k": "own", "marks": [["path", "M224.0,48.0 L268.0,48.0 L268.0,224.0 L224.0,224.0 Z", "r"]], "h": 170}, {"k": "cards", "items": ["5", "10", "15", "20"]}]],
-    ["10 and 20 are even. Find them in the column.", {"k": "own", "marks": [["ring", 226, 94, 40, 40], ["ring", 226, 182, 40, 40]]}],
-    ["Look at the last digit of 10 and of 20. Are they the same?", {"k": "own", "marks": [["line", 246, 129, 261, 129, "r"], ["line", 246, 217, 261, 217, "r"]]}],
-    ["So write the digit that an even product ends in.", [{"k": "own", "marks": [["ring", 226, 94, 40, 40], ["ring", 226, 182, 40, 40]], "h": 170}, {"k": "eq", "rows": ["It ends in ?."]}]]
-   ],
-   "w": [
-    0,
-    2,
-    3,
-    4
-   ]
-  },
-  "fill": ["0"]
+  "answer": "6, 12 and 18.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["oval", 182, 75, 47, 31, "r"], ["oval", 125, 110, 47, 31, "r"], ["oval", 182, 145, 47, 31, "r"], ["oval", 125, 215, 47, 31, "r"], ["oval", 182, 215, 47, 31, "r"], ["oval", 125, 320, 47, 31, "r"]]}, {"k": "eq", "rows": ["?"]}]]}
  },
  "exit-0": {
   "goal": "We find: the 2 missing numbers in the 4 column.",
@@ -562,5 +540,22 @@
     ["Each row adds 4. Jump 4 from 12. Where do you land?", [{"k": "own", "marks": [["ring", 136, 92, 44, 44], ["t", 158, 158, "?", "r", 34]], "h": 230}, {"k": "line", "lo": 4, "hi": 24, "step": 4, "ask": [16], "hide": [20], "jumps": [[8, 12, "+ 4"], [12, 16, "+ 4"]]}]],
     ["Jump 4 more for the next row. Where do you land?", [{"k": "own", "marks": [["ring", 136, 136, 44, 44], ["t", 158, 158, "?", "r", 34], ["t", 158, 202, "?", "r", 34]], "h": 230}, {"k": "line", "lo": 4, "hi": 24, "step": 4, "ask": [16, 20], "jumps": [[8, 12, "+ 4"], [12, 16, "+ 4"], [16, 20, "+ 4"]]}]],
     ["So write the 2 numbers you land on.", {"k": "own", "marks": [["t", 158, 158, "?", "r", 34], ["t", 158, 202, "?", "r", 34]]}]]}
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick 2 odd numbers: 3 and 5.",
+   "3 × 5 = 15.",
+   "15 ends in 5, so it is odd.",
+   "So 3 × 5 has an odd product."
+  ],
+  "why": "Odd × odd is odd. An even number makes the product even.",
+  "say": [
+   "Both numbers are odd,",
+   "so the product is odd.",
+   "3 × 5 = 15"
+  ],
+  "answer": "3 × 5 = 15 · 7 × 9 = 63 · 5 × 5 = 25. Use only 3, 5, 7 and 9.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 × 5 = ?"]}]], "write": [{"k": "eq", "rows": ["3 × 5 = ?"]}, {"k": "eq", "rows": ["3 × 5 = 15"]}, {"k": "eq", "rows": ["3 × 5 = 15"]}, {"k": "eq", "rows": ["3 × 5 = 15", "7 × 9 = 63", "5 × 5 = 25"]}]}
  }
 }

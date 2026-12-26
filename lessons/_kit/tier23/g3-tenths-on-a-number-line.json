@@ -28,6 +28,8 @@
   "d26257e675": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "8722d31bb7": "Give the first step: 0.5 is marked. Student counts on 2 jumps.",
   "1a20cbcc16": "Prerequisite first: 15 ÷ 5 = 3. Then say it as 3 tenths: 0.3.",
-  "872432164c": "Smaller: a 0 to 1 line first: 4 jumps is 0.4. Then from 2: 2.4."
+  "872432164c": "Smaller: a 0 to 1 line first: 4 jumps is 0.4. Then from 2: 2.4.",
+  "44867056c9": "Give the first number. The student finds the rest, then tries a different first number.",
+  "402e03b9bc": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

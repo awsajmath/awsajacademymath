@@ -26,6 +26,8 @@
   "cbd26a87c3": "The triangle is / *half* the rectangle. / The rectangle must be 24. | [6 × 4], [8 × 3] / and [12 × 2] make 24. / I circle [a], [b] and [c].",
   "5e7f733955": "The triangle is half, / so the *rectangle* is double. | 20 × 2 = [40]. / 8 × [5] = 40. / The height is [5] cm.",
   "3f95801aec": "The triangle is / *half* the rectangle. | 5 × 4 = [20]. / [20] ÷ 2 = [10] square cm.",
-  "dc28b43d82": "The triangle is / *half* the rectangle. | 6 × 3 = [18]. / [18] ÷ 2 = [9] square cm."
+  "dc28b43d82": "The triangle is / *half* the rectangle. | 6 × 3 = [18]. / [18] ÷ 2 = [9] square cm.",
+  "36bde5f146": "The triangle is half of the rectangle. | [4] × [3] ÷ 2 = 6",
+  "b072973eaa": "Multiply the 2 cards. / Then divide by 2. | [8] × [3] ÷ 2 = [12]"
  }
 }

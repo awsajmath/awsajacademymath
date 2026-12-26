@@ -497,5 +497,39 @@
   ],
   "answer": "The 25 dh coin has the greatest value.",
   "pic": {"fp": "k066gd", "make": [["Lay out these coins.", {"k": "own", "crop": [-6, -8, 234, 86]}], ["Put a number card under each coin.", {"k": "own", "crop": [-6, -8, 234, 120], "marks": [["path", "M16,76 h40 v30 h-40 Z", "k"], ["t", 36, 91, "25", "k", 34], ["path", "M91,76 h40 v30 h-40 Z", "k"], ["t", 111, 91, "5", "k", 34], ["path", "M164,76 h40 v30 h-40 Z", "k"], ["t", 184, 91, "10", "k", 34]]}], ["Put the cards in order. Which number is the smallest?", [{"k": "own", "crop": [-6, -8, 234, 120], "h": 170, "marks": [["path", "M16,76 h40 v30 h-40 Z", "k"], ["t", 36, 91, "25", "k", 26], ["path", "M91,76 h40 v30 h-40 Z", "k"], ["t", 111, 91, "5", "k", 26], ["path", "M164,76 h40 v30 h-40 Z", "k"], ["t", 184, 91, "10", "k", 26]]}, {"k": "gk", "p": [["trk", ["?", "?", "?"]]]}]], ["5 is the smallest. Put it first. Now put the others in order.", [{"k": "own", "crop": [-6, -8, 234, 120], "h": 170, "marks": [["path", "M16,76 h40 v30 h-40 Z", "k"], ["t", 36, 91, "25", "k", 26], ["path", "M164,76 h40 v30 h-40 Z", "k"], ["t", 184, 91, "10", "k", 26]]}, {"k": "gk", "p": [["trk", ["5", "?", "?"]]]}]]], "see": [["Point to each coin. Read its number.", {"k": "own", "crop": [-6, -8, 234, 86]}], ["The value is the number on the coin. Find 25 on the line.", [{"k": "own", "crop": [-6, -8, 234, 86], "h": 130, "marks": [["path", "M1,35 a35,35 0 1,0 70,0 a35,35 0 1,0 -70,0", "r"]]}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30]}]], ["25 is here. Now find 5 on the line.", [{"k": "own", "crop": [-6, -8, 234, 86], "h": 130, "marks": [["path", "M79,35 a32,32 0 1,0 64,0 a32,32 0 1,0 -64,0", "r"]]}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30], "pts": [[25, "25 dh", "r"]]}]], ["5 is here. Now find 10 on the line.", [{"k": "own", "crop": [-6, -8, 234, 86], "h": 130, "marks": [["path", "M151,35 a33,33 0 1,0 66,0 a33,33 0 1,0 -66,0", "r"]]}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30], "pts": [[25, "25 dh", "r"], [5, "5 dh", "r"]]}]], ["10 is here. Numbers to the right are greater. Which is the greatest?", [{"k": "own", "crop": [-6, -8, 234, 86], "h": 130}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30], "pts": [[25, "25 dh", "r"], [5, "5 dh", "r"], [10, "10 dh", "r"]]}]], ["So circle the coin with the greatest value.", {"k": "own", "crop": [-6, -8, 234, 86]}]], "first": true, "write": [{"k": "own", "crop": [-6, -8, 234, 86]}, [{"k": "own", "crop": [-6, -8, 234, 86], "h": 130}, {"k": "line", "lo": 0, "hi": 30, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30], "pts": [[25, "25 dh", "r"], [5, "5 dh", "r"], [10, "10 dh", "r"]]}], {"k": "own", "crop": [-6, -8, 234, 86], "marks": [["path", "M1,35 a35,35 0 1,0 70,0 a35,35 0 1,0 -70,0", "b"]]}]}
+ },
+ "youdo-6": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Read the first coin: 10 dh. 10 is more than 5.",
+   "1 dh is less than 5 dh.",
+   "50 dh, 25 dh and 10 dh are more than 5 dh.",
+   "So circle 4 coins."
+  ],
+  "why": "A greater number on a coin means a greater value.",
+  "say": [
+   "Read the number on each coin.",
+   "Circle 4 coins."
+  ],
+  "answer": "4 coins: 10 dh, 50 dh, 25 dh and 10 dh.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 2.3333333333333357, 4, 102, 102, "r"], ["ring", 215.66666666666669, 4, 102, 102, "r"], ["ring", 429.0, 4, 102, 102, "r"], ["ring", 535.6666666666666, 4, 102, 102, "r"]]}]}
+ },
+ "youdo-7": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Pick 10 dh and 5 dh.",
+   "Draw 3 coins of 10 dh.",
+   "Draw 2 coins of 5 dh. Now there are 5 coins.",
+   "So there are 3 coins of 10 dh and 2 coins of 5 dh."
+  ],
+  "why": "The number on the coin tells its kind.",
+  "say": [
+   "Pick 2 kinds of coins.",
+   "Draw 5 in all.",
+   "3 coins of 10 dh · 2 coins",
+   "of 5 dh"
+  ],
+  "answer": "3 coins of 10 dh · 2 coins of 5 dh. Any 2 kinds are right. There are 5 coins in all.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? coins of 10 dh · ? coins of 5 dh"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? coins of 10 dh · ? coins of 5 dh"]}], [{"k": "own"}, {"k": "eq", "rows": ["3 coins of 10 dh · ? coins of 5 dh"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M164 72a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 210, 72, "10 dh", "k", 28], ["paint", "M274 72a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 320, 72, "10 dh", "k", 28], ["paint", "M384 72a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 430, 72, "10 dh", "k", 28], ["paint", "M223 178a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "o"], ["t", 265, 178, "5 dh", "k", 28], ["paint", "M333 178a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "o"], ["t", 375, 178, "5 dh", "k", 28]]}, {"k": "eq", "rows": ["3 coins of 10 dh · 2 coins of 5 dh"]}]]}
  }
 }

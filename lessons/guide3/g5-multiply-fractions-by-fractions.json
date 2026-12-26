@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Area means multiply the sides.",
-   "ask": "What is your answer?",
+   "say": "Look at the numerators first. Then look at the denominators.",
+   "ask": "Which 2 numbers multiply to 35?",
    "look_for": {
-    "right": "4/5 × 2/3 = 8/15 m²",
-    "mistake": "Adding the sides."
+    "right": "2/5 m × 3/7 m = 6/35 m² · 1/5 m × 6/7 m = 6/35 m². Numerators multiply to 6. Denominators multiply to 35.",
+    "mistake": "Uses numerators that add to 6."
    }
   },
   {
@@ -150,7 +150,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is 4/5 × 2/3?",
    "look_for": {
-    "right": "1: 1/8 · 2: 2/6 · 3: 4/5 × 2/3 = 8/15 m²",
+    "right": "1: 1/8 · 2: 2/6 · 3: 2/5 m × 3/7 m = 6/35 m² · 1/5 m × 6/7 m = 6/35 m². Numerators multiply to 6. Denominators multiply to 35.",
     "mistake": "Writing 6/8 by adding."
    }
   },
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "Find the area of the garden, then 2/3 of it.",
-   "ask": "What area do the flowers cover?",
+   "say": "Use small numbers on top and big numbers at the bottom.",
+   "ask": "Which cards make a small fraction?",
    "look_for": {
-    "right": "3/4 × 1/2 = 3/8 m²; 2/3 × 3/8 = 6/24 = 1/4 m²",
-    "mistake": "Stops at 3/8 m²: finds the garden area but not the flowers' part."
+    "right": "1/3 × 2/5 < 1/2 · 1/2 × 3/5 < 1/2. Check: 2 times the top product is less than the bottom product.",
+    "mistake": "Puts 3 and 5 on top."
    }
   }
  ]

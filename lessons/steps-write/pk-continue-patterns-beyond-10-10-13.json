@@ -438,27 +438,37 @@
   }
  },
  "youdo-4": {
-  "goal": "We find: how to draw 13.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Look: 10 and 1, 10 and 2.",
-   "13 is 10 and how many?",
-   "So draw 3 counters. 10 and 3 is 13."
+   "Draw 1 more counter in the first box: 11.",
+   "After 11 comes 12.",
+   "Draw 2 more counters in the next box.",
+   "So 12 comes after 11."
   ],
-  "why": "Each row has 1 more blue counter.",
+  "why": "The number after is 1 more.",
   "say": [
-   "10 and 1. 10 and 2.",
-   "10 and 3 is 13."
+   "10 are here.",
+   "Draw 1 or 2 more first.",
+   "12 comes after 11."
   ],
-  "answer": "Draw 3 counters. 10 and 3 is 13.",
-  "pic": {
-   "fp": "bkri7r",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, -4, 540, 308], "marks": [["t", 246, 64, "1", "k", 27.7], ["t", 246, 170, "1", "k", 27.7], ["t", 286, 170, "2", "k", 27.7]]},
-    {"k": "own", "crop": [-4, -4, 540, 308], "marks": [["ring", 222, 212, 208, 88], ["t", 326, 256, "?", "k", 34.7]]},
-    {"k": "own", "crop": [-4, -4, 540, 308], "marks": [["paint", "M231.6 236a14.4 14.4 0 1 0 28.8 0a14.4 14.4 0 1 0 -28.8 0Z", "b", 1], ["paint", "M271.6 236a14.4 14.4 0 1 0 28.8 0a14.4 14.4 0 1 0 -28.8 0Z", "b", 1], ["paint", "M311.6 236a14.4 14.4 0 1 0 28.8 0a14.4 14.4 0 1 0 -28.8 0Z", "b", 1], ["t", 246, 277, "1", "k", 27.7], ["t", 286, 277, "2", "k", 27.7], ["t", 326, 277, "3", "b", 37.0]]}
-   ]
-  }
+  "answer": "12 comes after 11. 10 then 11, or 12 then 13, also work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M28.6 199a19.4 19.4 0 1 0 38.8 0a19.4 19.4 0 1 0 -38.8 0z", "y"], ["paint", "M356.6 199a19.4 19.4 0 1 0 38.8 0a19.4 19.4 0 1 0 -38.8 0z", "y"], ["paint", "M410.6 199a19.4 19.4 0 1 0 38.8 0a19.4 19.4 0 1 0 -38.8 0z", "y"]]}]}
+ },
+ "youdo-5": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Start with 10.",
+   "After 10 comes 11.",
+   "After 11 comes 12.",
+   "So 10, 11, 12 are in order."
+  ],
+  "why": "Each number is 1 more than the last.",
+  "say": [
+   "Find a number.",
+   "Then find what comes next.",
+   "10, 11, 12 are in order."
+  ],
+  "answer": "10, 11, 12 are in order. 9, 10, 11 and 11, 12, 13 also work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M447 3h66v82h-66z", "y"], ["t", 480.0, 44, "10", "k", 36], ["paint", "M367 3h66v82h-66z", "y"], ["t", 400.0, 44, "11", "k", 36], ["paint", "M127 3h66v82h-66z", "y"], ["t", 160.0, 44, "12", "k", 36]]}]}
  }
 }

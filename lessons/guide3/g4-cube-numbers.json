@@ -183,15 +183,24 @@
   },
   {
    "n": 21,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Multiply the number by itself, then again.",
+   "ask": "What is 3 × 3? Then × 3?",
    "look_for": {
-    "right": "1: 9 cubes; 27 cubes · 2: 1 (1 is a cube number) · 3: 25; 125 · 4: 36; 216 · 5: a) 8 and c) 27 · 6: False. 1³ = 1 is right, but 3³ = 3 × 3 × 3 = 27.",
-    "mistake": "Multiplies by 3: thinks 5³ = 15."
+    "right": "3³ = 27 · 4³ = 64 · 5³ = 125. 6³ = 216 also works. 2³ = 8 is too small.",
+    "mistake": "Multiplies by 3, so 4³ = 12."
    }
   },
   {
    "n": 22,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 9 cubes; 27 cubes · 2: 1 (1 is a cube number) · 3: 25; 125 · 4: 36; 216 · 5: a) 8 and c) 27 · 6: False. 1³ = 1 is right, but 3³ = 3 × 3 × 3 = 27. · 7: 3³ = 27 · 4³ = 64 · 5³ = 125. 6³ = 216 also works. 2³ = 8 is too small.",
+    "mistake": "Multiplies by 3: thinks 5³ = 15."
+   }
+  },
+  {
+   "n": 23,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 7³?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Count 1 layer, then all the layers.",
    "ask": "How many small cubes are in the box?",
    "look_for": {
@@ -209,12 +218,12 @@
    }
   },
   {
-   "n": 24,
-   "say": "Guess a number, then check it.",
-   "ask": "What number cubed is 1,000?",
+   "n": 25,
+   "say": "Find each cube number. Then add.",
+   "ask": "How many small cubes are in 3³?",
    "look_for": {
-    "right": "10 (10 × 10 × 10 = 1,000)",
-    "mistake": "Writes 333: divides 1,000 by 3."
+    "right": "2³ + 3³ = 35 · 1³ + 4³ = 65. Use any 2 of 1³, 2³, 3³ and 4³.",
+    "mistake": "Finds 2 × 3 and 3 × 3, not the cubes."
    }
   }
  ]

@@ -32,6 +32,8 @@
   "f7738c6453": "Prerequisite first: 1 less than 100 is 99, 1 less than 200 is 199. Then 400.",
   "c71bb44519": "Prerequisite first: 1 less than 100 is 99, 1 less than 200 is 199. Then 600.",
   "30a3736f1a": "Partly done: 4 tens become 5 tens is written. Student writes the hundreds and ones: 255.",
-  "2a687f8989": "Smaller: 10 less than 105 first (95). Then 305."
+  "2a687f8989": "Smaller: 10 less than 105 first (95). Then 305.",
+  "9fab379160": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "267374304d": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

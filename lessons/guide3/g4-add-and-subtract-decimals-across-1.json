@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Take away 0.6 first, then take away 0.5.",
-   "ask": "How long is the ribbon after the 2 cuts?",
+   "say": "1.3 is 13 tenths.",
+   "ask": "How many tenths are in 1.3?",
    "look_for": {
-    "right": "0.3 m (1.4 take away 0.6 is 0.8; 0.8 take away 0.5 is 0.3)",
-    "mistake": "Writes 1.2 for 1.4 − 0.6: takes 4 from 6 in the tenths."
+    "right": "0.4 + 0.9 = 1.3 · 0.5 + 0.8 = 1.3 · 0.6 + 0.7 = 1.3. The 2 digits add to 13. There are 6 ways.",
+    "mistake": "Uses digits that add to 3."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 1.2 · 2: 0.3; 1.3 · 3: 0.7 · 4: 0.3 m (1.4 take away 0.6 is 0.8; 0.8 take away 0.5 is 0.3)",
+    "right": "1: 1.2 · 2: 0.3; 1.3 · 3: 0.7 · 4: 0.4 + 0.9 = 1.3 · 0.5 + 0.8 = 1.3 · 0.6 + 0.7 = 1.3. The 2 digits add to 13. There are 6 ways.",
     "mistake": "Writes 0.12 for 0.9 + 0.3: does not exchange 10 tenths for 1."
    }
   },
@@ -224,6 +224,15 @@
    "look_for": {
     "right": "False. 0.8 is more than 0.78, so the answer is less than 1: 0.98.",
     "mistake": "Circles True: thinks 0.78 is bigger than 0.8."
+   }
+  },
+  {
+   "n": 26,
+   "say": "We take away more than 4 tenths, so we pass 1.",
+   "ask": "How much do you take away to get to 1?",
+   "look_for": {
+    "right": "1.4 − 0.6 = 0.8. Check: the second digit is bigger than the first.",
+    "mistake": "Takes away too little and stays above 1."
    }
   }
  ]

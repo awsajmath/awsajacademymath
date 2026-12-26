@@ -207,6 +207,15 @@
     "right": "Obtuse. 90° + 3° = 93°, which is greater than 90°.",
     "mistake": "Says acute: takes 3 from 90."
    }
+  },
+  {
+   "n": 24,
+   "say": "Acute is less than 90°. Reflex is more than 180°.",
+   "ask": "Which angle needs only 2 cards?",
+   "look_for": {
+    "right": "Acute 25° obtuse 125° reflex 215°. Obtuse: 125 or 152. Reflex: 215 or 251.",
+    "mistake": "Makes an obtuse angle bigger than 180°."
+   }
   }
  ]
 }

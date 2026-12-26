@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Choose the base angles first. Then draw.",
+   "ask": "How much is left for the 2 base angles?",
    "look_for": {
-    "right": "50",
-    "mistake": "Guesses without looking at the picture."
+    "right": "40° + 60° + 80° = 180° · 50° + 50° + 80° = 180°. The 2 base angles add to 100°.",
+    "mistake": "Draws an 80° angle at the base."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is 180 − 40 − 60?",
    "look_for": {
-    "right": "1: A 5 by 5 square on the squares. · 2: A right triangle with sides 4 and 6 squares. · 3: 80 · 4: 50",
+    "right": "1: A 5 by 5 square on the squares. · 2: A right triangle with sides 4 and 6 squares. · 3: 80 · 4: 40° + 60° + 80° = 180° · 50° + 50° + 80° = 180°. The 2 base angles add to 100°.",
     "mistake": "Writes 100: adds 40 + 60 and forgets to take it from 180."
    }
   },
@@ -224,6 +224,15 @@
    "look_for": {
     "right": "70; 70",
     "mistake": "Thinking 80° is fine because it looks close."
+   }
+  },
+  {
+   "n": 26,
+   "say": "The 4 sides add to 16.",
+   "ask": "What do 1 long side and 1 short side add to?",
+   "look_for": {
+    "right": "6 + 2 + 6 + 2 = 16 · 5 + 3 + 5 + 3 = 16. Also 7 by 1 and 4 by 4. A square works.",
+    "mistake": "Makes length + width = 16."
    }
   }
  ]

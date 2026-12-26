@@ -1,24 +1,203 @@
-{"slug": "g3-two-step-word-problems-with-the-four-operations",
+{
+ "slug": "g3-two-step-word-problems-with-the-four-operations",
  "slides": [
-  {"n": 1, "say": "Today we solve two-step word problems and check the answer makes sense.", "ask": "How many calculations does a two-step problem need?", "look_for": {"right": "2 calculations: find the first number, then use it.", "mistake": "Stops after step 1 and gives that number as the answer."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 6 × 7?", "look_for": {"right": "1: add 3: 6 · 2: 42 · 3: 1/2 · 4: 94", "mistake": "Writes 84 for 58 + 36: forgets the new ten."}},
-  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is the rule for the In and Out table?", "look_for": {"right": "1: add 3: 6 · 2: 42 · 3: 1/2 · 4: 94", "mistake": "Writes add 1 for the rule: reads along the Out row, not In to Out."}},
-  {"n": 4, "say": "Look at our path: today we solve a two-step word problem and check that our answer makes sense.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to use the commutative, identity and distributive properties to multiply.", "mistake": "Names today’s lesson, not last lesson."}},
-  {"n": 5, "say": "Show me what you already know.", "ask": "What is 6 × 4?", "look_for": {"right": "5: 24 · 6: 23 · 7: 8", "mistake": "Writes 32 for problem 7: adds 20 + 12."}},
-  {"n": 6, "say": "Let's check what we know.", "ask": "What is 20 − 12?", "look_for": {"right": "5: 24 · 6: 23 · 7: 8", "mistake": "Writes 47 for problem 6: adds instead of subtracts."}},
-  {"n": 7, "say": "Step 1 finds the number you need; step 2 answers the question.", "ask": "What do we do after step 2?", "look_for": {"right": "Check that the answer makes sense.", "mistake": "Uses the numbers in the order they appear, without a plan."}},
-  {"n": 8, "say": "First I multiply. Then I subtract. The money starts at QR 20.", "ask": "What do all 3 bags cost?", "look_for": {"right": "QR 12. 13 dates and QR 8 are left.", "mistake": "Writes 20 − 4 = 16: pays for only 1 bag."}},
-  {"n": 9, "say": "Talk to your partner about who is right and why.", "ask": "What is 4 × 6?", "look_for": {"right": "Omar: 24 − 5 = 19 chairs", "mistake": "Reem: adds the empty chairs."}},
-  {"n": 10, "say": "First let's find all the students.", "ask": "What is 21 ÷ 3?", "look_for": {"right": "21 ÷ 3 = 7 cars", "mistake": "Writes 6 cars: forgets the 3 more students."}},
-  {"n": 11, "say": "First let's find the cost of 2 books.", "ask": "What is 50 − 30?", "look_for": {"right": "n = 50 − 30 = QR 20", "mistake": "Writes QR 35: takes away only 1 book."}},
-  {"n": 12, "say": "Ali says 39 crayons are left.", "ask": "How many crayons are there in all?", "look_for": {"right": "Does not make sense: 4 × 8 = 32, so fewer than 32 are left (25).", "mistake": "Says it makes sense: adds 32 + 7."}},
-  {"n": 13, "say": "5 bags of 4 oranges.", "ask": "What is 5 × 4?", "look_for": {"right": "5 × 4 = 20. 20 − 6 = 14 oranges.", "mistake": "Writes 3 (5 + 4 − 6)."}},
-  {"n": 14, "say": "Noor has QR 40.", "ask": "What is 3 × 8?", "look_for": {"right": "3 × 8 = 24. 40 − 24 = 16. n = QR 16.", "mistake": "Writes 40 − 8 = 32 (one toy)."}},
-  {"n": 15, "say": "Work on your own, then check with a partner.", "ask": "What do you do first?", "look_for": {"right": "A. 3 × 6 = 18. 18 + 5 = 23 stickers.", "mistake": "Chooses B (one 6)."}},
-  {"n": 16, "say": "Let's check your answers.", "ask": "Why does bar model A match?", "look_for": {"right": "1: 14 oranges · 2: QR 16 · 3: A, 23 stickers", "mistake": "Writes 20 for 1: stops after step 1."}},
-  {"n": 17, "say": "Do the exit ticket on your own.", "ask": "How many dates are there in all?", "look_for": {"right": "1: 17 dates · 2: QR 16", "mistake": "Writes QR 23 for 2: takes away only 1 pen."}},
-  {"n": 18, "say": "First let's find the cost of 2 caps.", "ask": "What is 80 − 50?", "look_for": {"right": "n = 80 − 50 = QR 30", "mistake": "Writes QR 55: takes away only 1 cap."}},
-  {"n": 19, "say": "Huda says 38 eggs are left.", "ask": "How many eggs are there in all?", "look_for": {"right": "Does not make sense: 6 × 5 = 30, so fewer than 30 are left (22).", "mistake": "Says it makes sense: adds 30 + 8."}},
-  {"n": 20, "say": "First find all the children.", "ask": "What is 28 ÷ 4?", "look_for": {"right": "28 ÷ 4 = 7 teams", "mistake": "Writes 4 teams: uses only the boys."}},
-  {"n": 21, "say": "First find the books on each shelf.", "ask": "What is 27 ÷ 3?", "look_for": {"right": "9 + 2 = 11 books", "mistake": "Writes 9: stops after step 1."}}
- ]}
+  {
+   "n": 1,
+   "say": "Today we solve two-step word problems and check the answer makes sense.",
+   "ask": "How many calculations does a two-step problem need?",
+   "look_for": {
+    "right": "2 calculations: find the first number, then use it.",
+    "mistake": "Stops after step 1 and gives that number as the answer."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 6 × 7?",
+   "look_for": {
+    "right": "1: add 3: 6 · 2: 42 · 3: 1/2 · 4: 94",
+    "mistake": "Writes 84 for 58 + 36: forgets the new ten."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check the warm-up answers.",
+   "ask": "What is the rule for the In and Out table?",
+   "look_for": {
+    "right": "1: add 3: 6 · 2: 42 · 3: 1/2 · 4: 94",
+    "mistake": "Writes add 1 for the rule: reads along the Out row, not In to Out."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Look at our path: today we solve a two-step word problem and check that our answer makes sense.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to use the commutative, identity and distributive properties to multiply.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Show me what you already know.",
+   "ask": "What is 6 × 4?",
+   "look_for": {
+    "right": "5: 24 · 6: 23 · 7: 8",
+    "mistake": "Writes 32 for problem 7: adds 20 + 12."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Let's check what we know.",
+   "ask": "What is 20 − 12?",
+   "look_for": {
+    "right": "5: 24 · 6: 23 · 7: 8",
+    "mistake": "Writes 47 for problem 6: adds instead of subtracts."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Step 1 finds the number you need; step 2 answers the question.",
+   "ask": "What do we do after step 2?",
+   "look_for": {
+    "right": "Check that the answer makes sense.",
+    "mistake": "Uses the numbers in the order they appear, without a plan."
+   }
+  },
+  {
+   "n": 8,
+   "say": "First I multiply. Then I subtract. The money starts at QR 20.",
+   "ask": "What do all 3 bags cost?",
+   "look_for": {
+    "right": "QR 12. 13 dates and QR 8 are left.",
+    "mistake": "Writes 20 − 4 = 16: pays for only 1 bag."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Talk to your partner about who is right and why.",
+   "ask": "What is 4 × 6?",
+   "look_for": {
+    "right": "Omar: 24 − 5 = 19 chairs",
+    "mistake": "Reem: adds the empty chairs."
+   }
+  },
+  {
+   "n": 10,
+   "say": "First let's find all the students.",
+   "ask": "What is 21 ÷ 3?",
+   "look_for": {
+    "right": "21 ÷ 3 = 7 cars",
+    "mistake": "Writes 6 cars: forgets the 3 more students."
+   }
+  },
+  {
+   "n": 11,
+   "say": "First let's find the cost of 2 books.",
+   "ask": "What is 50 − 30?",
+   "look_for": {
+    "right": "n = 50 − 30 = QR 20",
+    "mistake": "Writes QR 35: takes away only 1 book."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Ali says 39 crayons are left.",
+   "ask": "How many crayons are there in all?",
+   "look_for": {
+    "right": "Does not make sense: 4 × 8 = 32, so fewer than 32 are left (25).",
+    "mistake": "Says it makes sense: adds 32 + 7."
+   }
+  },
+  {
+   "n": 13,
+   "say": "5 bags of 4 oranges.",
+   "ask": "What is 5 × 4?",
+   "look_for": {
+    "right": "5 × 4 = 20. 20 − 6 = 14 oranges.",
+    "mistake": "Writes 3 (5 + 4 − 6)."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Noor has QR 40.",
+   "ask": "What is 3 × 8?",
+   "look_for": {
+    "right": "3 × 8 = 24. 40 − 24 = 16. n = QR 16.",
+    "mistake": "Writes 40 − 8 = 32 (one toy)."
+   }
+  },
+  {
+   "n": 15,
+   "say": "She can spend less than QR 30.",
+   "ask": "How much are 4 toys?",
+   "look_for": {
+    "right": "1, 2, 3 or 4 toys.",
+    "mistake": "Writes 5, but then exactly QR 10 is left."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Let's check your answers.",
+   "ask": "Why does bar model A match?",
+   "look_for": {
+    "right": "1: 14 oranges · 2: QR 16 · 3: 1, 2, 3 or 4 toys.",
+    "mistake": "Writes 20 for 1: stops after step 1."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Do the exit ticket on your own.",
+   "ask": "How many dates are there in all?",
+   "look_for": {
+    "right": "1: 17 dates · 2: QR 16",
+    "mistake": "Writes QR 23 for 2: takes away only 1 pen."
+   }
+  },
+  {
+   "n": 18,
+   "say": "First let's find the cost of 2 caps.",
+   "ask": "What is 80 − 50?",
+   "look_for": {
+    "right": "n = 80 − 50 = QR 30",
+    "mistake": "Writes QR 55: takes away only 1 cap."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Huda says 38 eggs are left.",
+   "ask": "How many eggs are there in all?",
+   "look_for": {
+    "right": "Does not make sense: 6 × 5 = 30, so fewer than 30 are left (22).",
+    "mistake": "Says it makes sense: adds 30 + 8."
+   }
+  },
+  {
+   "n": 20,
+   "say": "First find all the children.",
+   "ask": "What is 28 ÷ 4?",
+   "look_for": {
+    "right": "28 ÷ 4 = 7 teams",
+    "mistake": "Writes 4 teams: uses only the boys."
+   }
+  },
+  {
+   "n": 21,
+   "say": "First find the books on each shelf.",
+   "ask": "What is 27 ÷ 3?",
+   "look_for": {
+    "right": "9 + 2 = 11 books",
+    "mistake": "Writes 9: stops after step 1."
+   }
+  },
+  {
+   "n": 22,
+   "say": "4 × 5 = 20. 20 − 3 = 17.",
+   "ask": "How many dates are there before Ali eats?",
+   "look_for": {
+    "right": "4 bags of 5 dates. Ali eats 3 dates · 3 bags of 7 dates. Ali eats 4 dates. Check: multiply, then subtract. The answer is 17.",
+    "mistake": "Makes the bags hold 17 dates and forgets the dates Ali eats."
+   }
+  }
+ ]
+}

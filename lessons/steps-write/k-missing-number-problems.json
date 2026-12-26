@@ -303,21 +303,21 @@
   }
  },
  "youdo-4": {
-  "goal": "We find: Khadija's number. 8 more than it is 10.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Khadija says: 8 more than my number is 10.",
-   "The whole is 10. One part is 8.",
-   "Count on from 8 to 10: 9, 10.",
-   "That is 2.",
-   "So Khadija's number is 2. 2 + 8 = 10."
+   "Use 3 and 5.",
+   "3 + 5 = 8. It has a 3.",
+   "Cover the 3. A friend counts from 5 to 8: 3 jumps.",
+   "So the missing number is 3."
   ],
-  "why": "2 and 8 make 10, so 8 more than 2 is 10.",
+  "why": "The other 2 numbers help us find the missing number.",
   "say": [
-   "10 is the whole.",
-   "8 is a part.",
-   "Khadija's number is 2."
+   "Write it. Cover the 3.",
+   "A friend finds it.",
+   "3 + 5 = 8"
   ],
-  "answer": "Khadija's number is 2."
+  "answer": "3 + 5 = 8 · 7 − 3 = 4. A friend finds the 3. Any true sentence with 3 works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 + 5 = ?"]}]], "write": [{"k": "eq", "rows": ["3 + 5 = ?"]}, {"k": "eq", "rows": ["3 + 5 = 8"]}, {"k": "eq", "rows": ["3 + 5 = 8"]}, {"k": "eq", "rows": ["3 + 5 = 8", "7 − 3 = 4"]}]}
  },
  "exit-0": {
   "goal": "We find: 2 + ? = 9 on the number line",
@@ -370,5 +370,22 @@
    "Dana's number is 3."
   ],
   "answer": "Dana's number is 3."
+ },
+ "youdo-6": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Start with 8 birds.",
+   "Jump back to 5: 7, 6, 5.",
+   "That is 3 jumps.",
+   "So 8 − 3 = 5."
+  ],
+  "why": "Different starts can leave the same number.",
+  "say": [
+   "Start with more than 5.",
+   "Jump back to 5.",
+   "8 − 3 = 5"
+  ],
+  "answer": "8 − 3 = 5 · 6 − 1 = 5. 7 − 2, 9 − 4 and 10 − 5 also work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["8 − ? = 5"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["8 − ? = 5"]}], [{"k": "own"}, {"k": "eq", "rows": ["8 − ? = 5"]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M491.6 127Q405.8 -53 320 127M320 127L319.06 110.03M320 127L333.78 117.04", "r"], ["t", 421.8, 17, "−3", "r", 26], ["path", "M377.2 127Q348.6 67 320 127M320 127L323.97 110.47M320 127L336.06 121.41", "b"], ["t", 300.6, 77, "−1", "b", 26]]}, {"k": "eq", "rows": ["8 − 3 = 5", "6 − 1 = 5"]}]]}
  }
 }

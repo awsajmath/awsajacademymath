@@ -412,5 +412,21 @@
    "29 is less than 73."
   ],
   "answer": "29 < 73 is true."
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "65 has 6 tens.",
+   "Try 7 tens: 73.",
+   "7 tens is more than 6 tens.",
+   "So 73 > 65."
+  ],
+  "why": "More tens make a greater number.",
+  "say": [
+   "Look at the tens first.",
+   "73 > 65"
+  ],
+  "answer": "73 > 65 · 93 > 65. 8 also works: 83 > 65. 6 does not: 63 < 65.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?3 > 65"]}]], "write": [{"k": "eq", "rows": ["?3 > 65"]}, {"k": "eq", "rows": ["73 > 65"]}, {"k": "eq", "rows": ["73 > 65"]}, {"k": "eq", "rows": ["73 > 65", "93 > 65"]}]}
  }
 }

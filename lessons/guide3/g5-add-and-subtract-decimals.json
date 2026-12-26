@@ -165,15 +165,24 @@
   },
   {
    "n": 19,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is 4.5 + 2.35?",
+   "say": "8.5 is the same as 8.50.",
+   "ask": "If one number is 5.25, how much is left?",
    "look_for": {
-    "right": "1: 16.47 · 2: 14.31 · 3: 8.83 · 4: a) 6.85 (4.50 + 2.35) · 5: 22.36 · 6: No. Nouf lined up the last digits, not the decimal points. 11.84 − 5.30 = 6.54.",
-    "mistake": "Writing 2.80 by lining up the right digits."
+    "right": "5.25 + 3.25 = 8.5 · 4.13 + 4.37 = 8.5 · 6.21 + 2.29 = 8.5. Check: line up the points and add. The total is 8.50.",
+    "mistake": "Makes the total 8.05 because the digits are in the wrong place."
    }
   },
   {
    "n": 20,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 4.5 + 2.35?",
+   "look_for": {
+    "right": "1: 16.47 · 2: 14.31 · 3: 8.83 · 4: a) 6.85 (4.50 + 2.35) · 5: 22.36 · 6: No. Nouf lined up the last digits, not the decimal points. 11.84 − 5.30 = 6.54. · 7: 5.25 + 3.25 = 8.5 · 4.13 + 4.37 = 8.5 · 6.21 + 2.29 = 8.5. Check: line up the points and add. The total is 8.50.",
+    "mistake": "Writing 2.80 by lining up the right digits."
+   }
+  },
+  {
+   "n": 21,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 12.25 + 3.09?",
    "look_for": {
@@ -182,16 +191,16 @@
    }
   },
   {
-   "n": 21,
-   "say": "Find plank C first, then add all three.",
-   "ask": "How long is plank C?",
+   "n": 22,
+   "say": "Write 8.4 as 8.40. Line up the points.",
+   "ask": "Must you take away more than 2.4, or less?",
    "look_for": {
-    "right": "Plank C = 0.975 m. Total = 2.655 m.",
-    "mistake": "Adding 0.145 to plank B instead of taking it away."
+    "right": "8.4 − 3.15 = 5.25 · 8.4 − 3.51 = 4.89 · 8.4 − 5.13 = 3.27. Also 5.31, with answer 3.09. There are 4 ways.",
+    "mistake": "Lines up the last digits, not the decimal points."
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Exchange where the top digit is too small.",
    "ask": "What is 12.25 − 3.09?",
    "look_for": {

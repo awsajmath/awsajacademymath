@@ -291,37 +291,21 @@
   "answer": "The missing numbers are 2, 5 and 9."
  },
  "youdo-6": {
-  "goal": "We decide: which arrow shows each number.",
+  "goal": "We find: one that works.",
   "steps": [
-   "28 is less than 50. It is left: C.",
-   "65 is a bit more than 50: A.",
-   "92 is close to 100: B.",
-   "So 28 is at C, 65 at A, 92 at B."
+   "Draw an arrow at a mark.",
+   "Count from 80: 81, 82, 83.",
+   "Draw 1 more arrow. Count on: 84, 85, 86, 87.",
+   "So the numbers are 83 and 87."
   ],
-  "why": "50 is the middle, so less goes left and more goes right.",
+  "why": "Each mark is 1 more.",
   "say": [
-   "50 is the middle.",
-   "Less left, more right."
+   "Point to a mark.",
+   "Count on from 80.",
+   "83 and 87"
   ],
-  "answer": "28 is at C, 65 at A, 92 at B.",
-  "pic": {
-   "fp": "13nr2gb",
-   "make": [
-    ["Make a floor line. Stand on 50, the middle.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[50, "middle"]]}],
-    ["Build 28, 65 and 92. Which ones are more than 50?", {"k": "gk", "p": [["row", ["b10", 0, 2, 8, {"lab": "28"}], ["b10", 0, 6, 5, {"lab": "65"}], ["b10", 0, 9, 2, {"lab": "92"}]]]}],
-    ["65 and 92 are more. 28 is less. Step to each side.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[50]], "jumps": [[50, 20, "less"], [50, 80, "more"]]}],
-    ["Which is closer to 100: 65 or 92? Step in tens.", [{"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[50]], "jumps": [[50, 60, "10"], [60, 70, "10"]]}, {"k": "cards", "items": ["65", "92"]}]]
-   ],
-   "see": [
-    ["Look at the line. Point to arrows C, A and B.", {"k": "own"}],
-    ["50 is the middle. Is 28 less or more than 50?", [{"k": "own", "h": 150, "marks": [["path", "M276,70 h48 v66 h-48 Z", "b"]]}, {"k": "cards", "items": ["28", "65", "92"], "now": [0]}]],
-    ["28 is less than 50. Look on the left side.", [{"k": "own", "h": 150, "marks": [["fill", 34, 74, 266, 28, "o"]]}, {"k": "cards", "items": ["28", "65", "92"], "now": [0]}]],
-    ["65 and 92 are more than 50. Look on the right side.", [{"k": "own", "h": 150, "marks": [["fill", 300, 74, 266, 28, "o"]]}, {"k": "cards", "items": ["28", "65", "92"], "now": [1, 2]}]],
-    ["Count in tens after 50: 60, 70, 80, 90.", [{"k": "own", "h": 150, "marks": [["t", 353.2, 117, "60", "o", 20], ["t", 406.4, 117, "70", "o", 20], ["t", 459.6, 117, "80", "o", 20], ["t", 512.8, 117, "90", "o", 20]]}, {"k": "cards", "items": ["28", "65", "92"], "now": [1, 2]}]],
-    ["So write the letter for each number.", [{"k": "own", "h": 150, "marks": [["t", 353.2, 117, "60", "o", 20], ["t", 406.4, 117, "70", "o", 20], ["t", 459.6, 117, "80", "o", 20], ["t", 512.8, 117, "90", "o", 20]]}, {"k": "tab", "head": ["28", "65", "92"], "rows": [["?", "?", "?"]]}]]
-   ]
-  },
-  "fill": ["C", "A", "B"]
+  "answer": "83 and 87. Count the marks from 80 to check each arrow.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? and ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? and ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["83 and ?"]}], {"k": "own"}, [{"k": "own", "marks": [["arrow", 205.6, 38, 205.6, 84, "r"], ["t", 205.6, 24, "83", "r", 24], ["arrow", 434.4, 38, 434.4, 84, "b"], ["t", 434.4, 24, "87", "b", 24]]}, {"k": "eq", "rows": ["83 and 87"]}]]}
  },
  "youdo-7": {
   "goal": "We decide: is 59 left of 50?",
@@ -575,5 +559,21 @@
    "10, 30, 60, 80."
   ],
   "answer": "The missing numbers are 10, 30, 60 and 80."
+ },
+ "youdo-11": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Right of 50 means more than 50.",
+   "50 has 5 tens.",
+   "Try 6 tens: 64.",
+   "So 64 is to the right of 50."
+  ],
+  "why": "Greater numbers are to the right.",
+  "say": [
+   "Right of 50 means more than 50.",
+   "64 is to the right of 50."
+  ],
+  "answer": "64 is to the right of 50 · 84 is to the right of 50 · 94 is to the right of 50. 5 and 7 also work: 54 and 74.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?4 is to the right of 50."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?4 is to the right of 50."]}], [{"k": "own"}, {"k": "eq", "rows": ["?4 is to the right of 50."]}], {"k": "own"}, [{"k": "own", "marks": [["dot", 400.08, 70, "r"], ["t", 400.08, 36, "64", "r", 28], ["dot", 514.48, 70, "b"], ["t", 514.48, 36, "84", "b", 28], ["dot", 571.68, 70, "g"], ["t", 571.68, 36, "94", "g", 28]]}, {"k": "eq", "rows": ["64 is to the right of 50.", "84 is to the right of 50.", "94 is to the right of 50."]}]]}
  }
 }

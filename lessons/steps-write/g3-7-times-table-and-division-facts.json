@@ -2073,21 +2073,21 @@
   "answer": "7 × 7 = 49 is true, 56 ÷ 7 = 7 is false, and 8 × 7 = 7 × 8 is true."
  },
  "youdo-6": {
-  "goal": "We find: how many pencils are left?",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "We know: 9 packs, 7 pencils in each. 6 break.",
-   "Find all the pencils: 9 × 7.",
-   "Count in 7s, 9 times: 63 pencils.",
-   "Take away the broken ones: 63 − 6 = 57.",
-   "So there are 57 pencils left."
+   "Count in 7s: 28 is too small.",
+   "7 × 5 = 35 works.",
+   "7 × 8 = 56 works. 7 × 9 = 63 is too big.",
+   "So the numbers are 5, 6, 7 and 8."
   ],
-  "why": "9 packs of 7 is 63 pencils, and 63 − 6 = 57.",
+  "why": "35, 42, 49 and 56 are between 30 and 60.",
   "say": [
-   "9 packs of 7.",
-   "9 × 7 = 63.",
-   "63 − 6 = 57."
+   "The product is between 30 and 60.",
+   "The numbers are 5,",
+   "6, 7 and 8."
   ],
-  "answer": "There are 57 pencils left."
+  "answer": "5, 6, 7 and 8.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["30 < 7 × ? < 60"]}]], "write": [{"k": "eq", "rows": ["30 < 7 × ? < 60"]}, {"k": "eq", "rows": ["30 < 7 × ? < 60"]}, {"k": "eq", "rows": ["30 < 7 × ? < 60"]}, {"k": "eq", "rows": ["30 < 7 × ? < 60"]}]}
  },
  "youdo-7": {
   "goal": "We decide: why is Dhiyab wrong about 35 ÷ 7?",
@@ -4398,5 +4398,23 @@
     ]
    ]
   }
+ },
+ "youdo-9": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Pick a multiple of 7 greater than 50: 63.",
+   "9 × 7 = 63 and 7 × 9 = 63.",
+   "63 ÷ 7 = 9 and 63 ÷ 9 = 7.",
+   "So my 3 numbers are 7, 9 and 63."
+  ],
+  "why": "Multiplication and division use the same 3 numbers.",
+  "say": [
+   "A fact family uses",
+   "the same 3 numbers.",
+   "9 × 7",
+   "= 63 7 × 9 = 63"
+  ],
+  "answer": "9 × 7 = 63 7 × 9 = 63 · 63 ÷ 7 = 9 63 ÷ 9 = 7. Also 56 and 8, 70 and 10, 77 and 11.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 7 = 63 7 × ? = 63"]}]], "write": [{"k": "eq", "rows": ["? × 7 = 63 7 × ? = 63"]}, {"k": "eq", "rows": ["9 × 7 = 63 7 × 9 = 63"]}, {"k": "eq", "rows": ["9 × 7 = 63 7 × 9 = 63"]}, {"k": "eq", "rows": ["9 × 7 = 63 7 × 9 = 63", "63 ÷ 7 = 9 63 ÷ 9 = 7"]}]}
  }
 }

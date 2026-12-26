@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Now try this one on your own.",
-   "ask": "What is the greatest (biggest) common factor of 24 and 36?",
+   "say": "6 must divide both numbers with none left.",
+   "ask": "What is 6 × 2? What is 6 × 3?",
    "look_for": {
-    "right": "24: 1, 2, 3, 4, 6, 8, 12, 24",
-    "mistake": "Guesses without looking at the picture."
+    "right": "12 and 18 · 24 and 30 · 12 and 36. Use any 2 of 12, 18, 24, 30 and 36.",
+    "mistake": "Writes 2 and 3, the factors of 6."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is the greatest common factor of 24 and 36?",
    "look_for": {
-    "right": "1: 1 and 3 · 2: 8 only: 4, 8. Both: 1, 2. 10 only: 5, 10. · 3: Common: 1, 2, 5, 10. · 4: Greatest common factor: 12.",
+    "right": "1: 1 and 3 · 2: 8 only: 4, 8. Both: 1, 2. 10 only: 5, 10. · 3: Common: 1, 2, 5, 10. · 4: 12 and 18 · 24 and 30 · 12 and 36. Use any 2 of 12, 18, 24, 30 and 36.",
     "mistake": "Says 6 for 4: stops at a common factor, not the greatest one, 12."
    }
   },
@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "The number of bags must divide 24 and 18.",
-   "ask": "What is the greatest number of bags?",
+   "say": "My number has the factor 4, but not 3.",
+   "ask": "Is 3 a factor of your number?",
    "look_for": {
-    "right": "6 bags (the greatest common factor of 24 and 18). Each has 4 pencils and 3 erasers.",
-    "mistake": "Says 3 bags: finds a common factor, not the greatest one."
+    "right": "8, 16 and 20. 4 and 28 also work. 12 and 24 do not.",
+    "mistake": "Writes 24, but 3, 6 and 12 are common factors too."
    }
   }
  ]

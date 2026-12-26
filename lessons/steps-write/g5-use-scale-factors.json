@@ -581,5 +581,40 @@
   ],
   "answer": "3 cm",
   "keep": [{"k": "bar", "rows": [{"parts": [[3, "", "b"]], "lab": "original"}, {"parts": [[3, "", "g"], [3, "", "g"], [3, "", "g"]], "lab": "new J", "top": "9 cm"}]}, [{"k": "bar", "rows": [{"parts": [[3, "?", "b"]], "lab": "original"}, {"parts": [[3, "?", "g"], [3, "?", "g"], [3, "?", "g"]], "lab": "new J", "top": "9 cm"}]}, {"k": "eq", "rows": ["? × 3 = 9"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[3, "?", "b"]], "lab": "original"}, {"parts": [[3, "?", "g"], [3, "?", "g"], [3, "?", "g"]], "lab": "new J", "top": "9 cm"}]}, {"k": "eq", "rows": ["9 ÷ 3 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[3, "3 cm", "b"]], "lab": "original"}, {"parts": [[3, "3 cm", "g"], [3, "3 cm", "g"], [3, "3 cm", "g"]], "lab": "new J", "top": "9 cm"}]}, {"k": "gk", "p": [["eq", "9 ÷ 3 = {b:3} cm", 36]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Choose scale factor 2.",
+   "24 ÷ 2 = 12.",
+   "12 ÷ 2 = 6.",
+   "So the original could be 12 cm by 6 cm."
+  ],
+  "why": "Enlarging multiplies, so we divide to go back.",
+  "say": [
+   "Divide both sides by the scale factor.",
+   "scale factor 2:",
+   "12 cm by 6 cm"
+  ],
+  "answer": "Scale factor 2: 12 cm by 6 cm · scale factor 3: 8 cm by 4 cm · scale factor 4: 6 cm by 3 cm. Scale factors 6 and 12 work too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["scale factor 2: ? cm by ? cm"]}]], "write": [{"k": "eq", "rows": ["scale factor 2: ? cm by ? cm"]}, {"k": "eq", "rows": ["scale factor 2: 12 cm by ? cm"]}, {"k": "eq", "rows": ["scale factor 2: 12 cm by 6 cm"]}, {"k": "eq", "rows": ["scale factor 2: 12 cm by 6 cm", "scale factor 3: 8 cm by 4 cm", "scale factor 4: 6 cm by 3 cm"]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Half of 36 is 18. The new length and width add to 18.",
+   "Choose 12 and 6.",
+   "12 ÷ 3 = 4 and 6 ÷ 3 = 2.",
+   "So the original is 4 cm by 2 cm."
+  ],
+  "why": "Every side is 3 times as long.",
+  "say": [
+   "The new length and width add",
+   "to half of 36.",
+   "original 4 cm by 2 cm,",
+   "new 12 cm by 6 cm"
+  ],
+  "answer": "Original 4 cm by 2 cm, new 12 cm by 6 cm · original 5 cm by 1 cm, new 15 cm by 3 cm. The original length and width add to 6 cm.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["original ? cm by ? cm, new ? cm by ? cm"]}]], "write": [{"k": "eq", "rows": ["original ? cm by ? cm, new ? cm by ? cm"]}, {"k": "eq", "rows": ["original ? cm by ? cm, new 12 cm by 6 cm"]}, {"k": "eq", "rows": ["original 4 cm by 2 cm, new 12 cm by 6 cm"]}, {"k": "eq", "rows": ["original 4 cm by 2 cm, new 12 cm by 6 cm", "original 5 cm by 1 cm, new 15 cm by 3 cm"]}]}
  }
 }

@@ -25,6 +25,8 @@
   "3cff39b2f8": "Prerequisite first: a triangle has 3 sides. Count the new shape's sides, then say true or false.",
   "a4f6322e0d": "Smaller: count the triangles in 1 square (2) first, then both squares.",
   "29f5a89f39": "Smaller: cover half and count those squares first, then all 4.",
-  "58b5c20bf1": "Choice of 2: square or rectangle only. Ask, are all 4 sides the same?"
+  "58b5c20bf1": "Choice of 2: square or rectangle only. Ask, are all 4 sides the same?",
+  "ce1afe5b74": "Do 1 way together. Then the student makes a different one.",
+  "2813ffc27e": "Do 1 way together. Then the student makes a different one."
  }
 }

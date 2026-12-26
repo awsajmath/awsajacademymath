@@ -407,36 +407,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the cost of 3 laptops.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "QR 1,999 is QR 1 less than QR 2,000.",
-   "QR 2,000 × 3 = QR 6,000.",
-   "That is QR 1 too much for each laptop: QR 3 too much.",
-   "So QR 6,000 − QR 3 = QR 5,997. The total cost is QR 5,997."
+   "Choose 12.",
+   "12 × 100 = 1,200.",
+   "1,200 − 12 = 1,188.",
+   "So 12 × 99 = 1,188. It is between 1,000 and 2,000."
   ],
-  "why": "Use an easy number close to the price. Then take away the extra.",
+  "why": "99 groups are 1 group fewer than 100 groups.",
   "say": [
-   "1,999 is close to 2,000.",
-   "3 laptops: QR 3 too much.",
-   "Take away QR 3."
+   "Multiply by 100.",
+   "Then adjust.",
+   "12 × 99 = 1,188"
   ],
-  "answer": "QR 6,000 − QR 3 = QR 5,997. The total cost is QR 5,997.",
-  "pic": {
-   "fp": "1hst03u",
-   "make": [
-    ["QR 1,999 is nearly QR 2,000. Put down 4 notes of QR 500 for 1 laptop.", {"k": "money", "items": ["QR 500", "QR 500", "QR 500", "QR 500"]}],
-    ["Do this for 3 laptops. That is QR 6,000.", {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "QR 2,000", "names": "1 laptop"}],
-    ["Each laptop costs QR 1 less than QR 2,000. Get QR 1 back for each laptop.", {"k": "money", "items": ["QR 1", "QR 1", "QR 1"]}],
-    ["Each pile is now QR 1 less. How much are the 3 piles together?", {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "QR 2,000", "names": "less QR 1"}]
-   ],
-   "see": [
-    ["Read the story two times. Circle QR 1,999 and 3 laptops.", {"k": "story", "nums": ["QR 1,999", "3 laptops"], "q": "What is the total cost?"}],
-    ["1,999 is 1 less than 2,000. Use 2,000. It is easy.", {"k": "line", "lo": 1990, "hi": 2000, "step": 1, "lab": [1990, 1995, 2000], "pts": [[1999, "1,999", "r"]]}],
-    ["3 laptops at QR 2,000 are QR 6,000. That is QR 1 too much for each laptop.", {"k": "area", "w": [1999, 1], "h": [3], "cells": [["3 × 1,999", "3 × 1"]], "hi": [[0, 1]]}],
-    ["So jump back 3 from 6,000 and write the total cost.", {"k": "line", "lo": 5990, "hi": 6000, "step": 1, "lab": [5990, 5995, 6000], "ask": [5997], "jumps": [[6000, 5999, "− 1"], [5999, 5998, "− 1"], [5998, 5997, "− 1"]]}]
-   ]
-  },
-  "fill": ["5,997"]
+  "answer": "12 × 99 = 1,188 · 18 × 99 = 1,782. The numbers 11 to 20 work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["12 × 99 = ?"]}]], "write": [{"k": "eq", "rows": ["12 × 99 = ?"]}, {"k": "eq", "rows": ["12 × 99 = ?"]}, {"k": "eq", "rows": ["12 × 99 = 1,188"]}, {"k": "eq", "rows": ["12 × 99 = 1,188", "18 × 99 = 1,782"]}]}
  },
  "youdo-7": {
   "goal": "We find: why 32 × 25 = 8 × 100.",
@@ -578,5 +563,22 @@
   "answer": "True, False, True.",
   "ask": "Circle True or False. // 48 × 5 = 480 ÷ 2 {*True|False}, 72 × 99 = 7,200 − 99 {True|*False} // 4 × 32 = 8 × 16 {*True|False}",
   "pic": {"fp": "14noez4", "first": true, "make": [["Make 10 strips of 48. Color 5 strips. Is this half of the strips?", {"k": "bar", "rows": [{"top": "48 × 10 = 480", "n": [10, 48, "48", "o"], "shade": 5, "under": [[0, 4, "5 strips"]]}]}], ["Think of 100 groups of 72. Take 1 group away. How many groups are left?", {"k": "area", "w": [99, 1], "h": [72], "cells": [["? groups", "1 group"]], "wl": ["99", "1"]}], ["Take 4 rows of 32 squares. Cut them in half.", {"k": "arr", "r": 4, "c": 32, "as": "sq", "cuts": [16]}], ["Put one half under the other half. How many rows? How many in each row?", {"k": "arr", "r": 8, "c": 16, "as": "sq", "rcuts": [4]}]], "see": [["48 × 10 = 480. 48 × 5 is 5 of the 10 parts. Is this 480 ÷ 2?", {"k": "bar", "rows": [{"top": "48 × 10 = 480", "n": [10, 48, "48", "o"], "shade": 5, "under": [[0, 4, "48 × 5 = ?"]]}]}], ["72 × 100 = 7,200. 72 × 99 has 1 group less. Do we take away 72 or 99?", {"k": "area", "w": [99, 1], "h": [72], "cells": [["72 × 99", "72 × 1"]], "wl": ["99", "1"]}], ["4 rows of 32: cut in half. Move one half under the other.", {"k": "arr", "r": 4, "c": 32, "as": "sq", "cuts": [16]}], ["Now there are 8 rows of 16. Did the number of squares change?", {"k": "arr", "r": 8, "c": 16, "as": "sq", "rcuts": [4]}], ["So use the pictures. Circle True or False for each sentence.", {"k": "tab", "head": ["sentence", "True or False?"], "rows": [["48 × 5 = 480 ÷ 2", "?"], ["72 × 99 = 7,200 − 99", "?"], ["4 × 32 = 8 × 16", "?"]], "first": true}]], "write": [{"k": "bar", "rows": [{"top": "48 × 10 = 480", "n": [10, 48, "48", "o"], "shade": 5, "under": [[0, 4, "240"]]}]}, [{"k": "area", "w": [99, 1], "h": [72], "cells": [["72 × 99", "72 × 1"]], "wl": ["99", "1"]}, {"k": "eq", "rows": ["72 × 99 = 7,200 − 72"], "size": 32}], {"k": "arr", "r": 8, "c": 16, "as": "sq", "rcuts": [4]}, {"k": "tab", "head": ["sentence", "True or False?"], "rows": [["48 × 5 = 480 ÷ 2", "True"], ["72 × 99 = 7,200 − 99", "False"], ["4 × 32 = 8 × 16", "True"]], "first": true}]}
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "24 = 12 × 2.",
+   "Move the 2 to the other number.",
+   "2 × 15 = 30.",
+   "So 24 × 15 = 12 × 30."
+  ],
+  "why": "We only change the order of the factors.",
+  "say": [
+   "Make 1 number smaller",
+   "and the other number bigger.",
+   "24 × 15 = 12 × 30"
+  ],
+  "answer": "24 × 15 = 12 × 30 · 24 × 15 = 6 × 60 · 24 × 15 = 8 × 45. The product is 360. Many other ways work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["24 × 15 = 12 × ?"]}]], "write": [{"k": "eq", "rows": ["24 × 15 = 12 × ?"]}, {"k": "eq", "rows": ["24 × 15 = 12 × ?"]}, {"k": "eq", "rows": ["24 × 15 = 12 × 30"]}, {"k": "eq", "rows": ["24 × 15 = 12 × 30", "24 × 15 = 6 × 60", "24 × 15 = 8 × 45"]}]}
  }
 }

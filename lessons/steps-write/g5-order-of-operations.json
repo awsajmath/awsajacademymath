@@ -366,77 +366,38 @@
   "makePics": [{"k": "gk", "p": [["grid", 7, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"]]}]]}, {"k": "gk", "p": [["grid", 7, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"]]}], ["grid", 7, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"]]}], ["grid", 7, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"]]}], ["grid", 7, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"]]}], ["grid", 7, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"]]}]]}, [{"k": "gk", "p": [["grid", 7, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"]]}], ["grid", 7, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"]]}], ["grid", 7, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"]]}], ["grid", 7, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"]]}], ["grid", 7, 1, {"f": [[0, 0, "r"], [1, 0, "r"], [2, 0, "r"], [3, 0, "r"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"]]}]]}, {"k": "eq", "rows": ["? cubes"]}]]
  },
  "youdo-6": {
-  "goal": "We find: how many stickers are left, with one calculation.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Start with 35. 3 friends get 7 each: 3 × 7.",
-   "One calculation: 35 − 3 × 7.",
-   "Multiply first: 3 × 7 = 21.",
-   "So 35 − 21 = 14. Amna has 14 stickers left."
+   "Put 2 first. Multiply the other cards: 3 × 5 = 15.",
+   "Then add: 2 + 15 = 17.",
+   "Now put 3 first. Then put 5 first.",
+   "So the answers are 17, 13 and 11."
   ],
-  "why": "We multiply before we subtract. No parentheses are needed.",
+  "why": "× comes before +, so the first card is added last.",
   "say": [
-   "3 groups of 7 is 21.",
-   "Multiply first, then subtract."
+   "Do × first.",
+   "Then do +.",
+   "2 + 3 × 5 = 17"
   ],
-  "answer": "35 − 3 × 7 = 14. Amna has 14 stickers left.",
-  "pic": {
-   "fp": "cn0bob",
-   "make": [
-    ["Take 35 counters for the stickers. Put them in rows of 7.", {"k": "arr", "r": 5, "c": 7, "as": "dot"}],
-    ["Each friend gets 7. Give away 3 rows, one for each friend.", {"k": "arr", "r": 5, "c": 7, "as": "dot", "xo": 21}],
-    ["Count the counters that are left.", {"k": "arr", "r": 5, "c": 7, "xo": 21}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 35, 3 and 7.", {"k": "story", "nums": ["35 stickers", "3 friends", "7 each"], "q": "How many stickers are left?"}],
-    ["Draw a bar for 35 stickers. Cut off 7 for each of the 3 friends.", {"k": "bar", "rows": [{"top": "35", "parts": [[7, "7", "o"], [7, "7", "o"], [7, "7", "o"], [14, "?", "w"]], "under": [[0, 2, "3 friends"]]}]}],
-    ["The friends get 3 groups of 7. Write 3 × 7. It is worked out first: 21.", {"k": "bar", "rows": [{"top": "35", "parts": [[21, "3 × 7 = 21", "o"], [14, "?", "w"]]}]}],
-    ["So write one calculation: the start, take away the groups. Then find how many are left.", [{"k": "bar", "rows": [{"top": "35", "parts": [[21, "21", "o", "x"], [14, "?", "w"]]}]}, {"k": "eq", "rows": ["_ − _ × _ = ?"]}]]
-   ],
-   "write": [
-    {"k": "story", "nums": ["35 stickers", "3 friends", "7 each"], "q": "How many stickers are left?"},
-    {"k": "story", "nums": ["35 stickers", "3 friends", "7 each"], "q": "How many stickers are left?"},
-    {"k": "bar", "rows": [{"top": "35", "parts": [[21, "3 × 7 = 21", "o"], [14, "?", "w"]]}]},
-    [{"k": "bar", "rows": [{"top": "35", "parts": [[21, "3 × 7 = 21", "o", "x"], [14, "14 left", "w"]]}]}, {"k": "eq", "rows": ["35 − 3 × 7 = [14]"]}]
-   ]
-  }
+  "answer": "2 + 3 × 5 = 17 · 3 + 2 × 5 = 13 · 5 + 2 × 3 = 11. The answers are 11, 13 and 17.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 + 3 × 5 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2 + 3 × 5 = ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["2 + 3 × 5 = 17", "3 + 2 × 5 = 13", "5 + 2 × 3 = 11"]}]]}
  },
  "youdo-7": {
-  "goal": "We find: how much money is left, with one calculation.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Start with 100. Add 25. Take away 7 books at QR 5 each.",
-   "One calculation: 100 + 25 − 7 × 5.",
-   "Multiply first: 7 × 5 = 35.",
-   "Then go left to right: 100 + 25 = 125.",
-   "So 125 − 35 = 90. Dana has QR 90 left."
+   "Choose a fact for 18: 6 × 3.",
+   "The parentheses must make 6.",
+   "8 − 2 = 6.",
+   "So (8 − 2) × 3 = 18."
   ],
-  "why": "We multiply first. Then we add and subtract from left to right.",
+  "why": "We do the parentheses first, then ×.",
   "say": [
-   "7 books cost 35 riyals.",
-   "Multiply first.",
-   "Then add and subtract."
+   "First choose 2 numbers",
+   "that multiply to 18.",
+   "(8 − 2) × 3 = 18"
   ],
-  "answer": "100 + 25 − 7 × 5 = 90. Dana has QR 90 left.",
-  "pic": {
-   "fp": "97c7sl",
-   "make": [
-    ["Make QR 100 with notes. Put QR 25 more next to it.", {"k": "money", "items": ["QR 50", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 5", "QR 5", "QR 5", "QR 5", "QR 5"]}],
-    ["Exchange one QR 10 note for two QR 5 notes. The total is the same.", {"k": "money", "items": ["QR 50", "QR 10", "QR 10", "QR 10", "QR 10", "QR 5", "QR 5", "QR 5", "QR 5", "QR 5", "QR 5", "QR 5"]}],
-    ["Pay QR 5 for each of the 7 books. Count what is left.", {"+": 1, "x": 7}]
-   ],
-   "see": [
-    ["Read the story two times. Circle QR 100, QR 25, 7 and QR 5.", {"k": "story", "nums": ["QR 100", "QR 25 more", "7 books", "QR 5 each"], "q": "How much money is left?"}],
-    ["Draw a bar for all the money: 100 + 25 = 125.", {"k": "bar", "rows": [{"top": "125", "parts": [[100, "100", "o"], [25, "25", "g"]]}]}],
-    ["Draw the 7 books under it. Each book costs QR 5: 7 × 5 = 35.", {"k": "bar", "rows": [{"lab": "money", "parts": [[100, "100", "o"], [25, "25", "g"]]}, {"lab": "books", "parts": [[35, "7 × 5", "p"], [90, "?", "w", "d"]]}]}],
-    ["So write one calculation: the start, the money added, take away the books. Then find what is left.", [{"k": "bar", "rows": [{"top": "125", "parts": [[35, "35", "p", "x"], [90, "?", "w"]]}]}, {"k": "eq", "rows": ["_ + _ − _ × _ = ?"]}]]
-   ],
-   "write": [
-    {"k": "story", "nums": ["QR 100", "QR 25 more", "7 books", "QR 5 each"], "q": "How much money is left?"},
-    {"k": "story", "nums": ["QR 100", "QR 25 more", "7 books", "QR 5 each"], "q": "How much money is left?"},
-    {"k": "story", "nums": ["QR 100", "QR 25 more", "7 books", "QR 5 each"], "q": "How much money is left?"},
-    {"k": "bar", "rows": [{"top": "125", "parts": [[100, "100", "o"], [25, "25", "g"]]}]},
-    [{"k": "bar", "rows": [{"top": "125", "parts": [[35, "35", "p", "x"], [90, "90 left", "w"]]}]}, {"k": "eq", "rows": ["100 + 25 − 7 × 5 = [90]"]}]
-   ]
-  }
+  "answer": "(8 − 2) × 3 = 18 · (11 − 2) × 2 = 18. Check: the parentheses × the last number is 18.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["(? − ?) × 3 = 18"]}]], "write": [{"k": "eq", "rows": ["(? − ?) × 3 = 18"]}, {"k": "eq", "rows": ["(? − ?) × 3 = 18"]}, {"k": "eq", "rows": ["(8 − 2) × 3 = 18"]}, {"k": "eq", "rows": ["(8 − 2) × 3 = 18", "(11 − 2) × 2 = 18"]}]}
  },
  "ido-2": {
   "goal": "We decide: is Lulwa right that 10 + 6 × 2 = 32? We add parentheses to make 32.",

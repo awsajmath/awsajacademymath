@@ -410,19 +410,20 @@
   "keep": [0, 1, 2, 3, {"k": "gk", "p": [["b10", 4, 7, 0, {"lab": "470"}], ["opt", ["400 + 70", "four hundred seven", "four hundred seventy", "4 + 7 + 0"], {}]]}]
  },
  "youdo-9": {
-  "goal": "We decide: is three hundred four written 3004?",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "three hundred: 3 in the hundreds.",
-   "No tens: 0. Four: 4 ones.",
-   "So Khawla is not right: circle No. Three hundred four is 304."
+   "Use a 0 so 1 part is gone.",
+   "Put 0 in the tens: 306.",
+   "306 is 3 hundreds and 6 ones.",
+   "So 306 = 300 + 6."
   ],
-  "why": "Three hundred four has 3 places; 3004 has 4.",
+  "why": "0 tens or 0 ones adds nothing.",
   "say": [
-   "Three hundred is 3.",
-   "No tens: 0.",
-   "304, not 3004."
+   "A 0 gives no part.",
+   "306 = 300 + 6"
   ],
-  "answer": "No. Three hundred four is 304."
+  "answer": "306 = 300 + 6 · 470 = 400 + 70 · 902 = 900 + 2. The number has one 0: in the tens or the ones.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = ? + ?"]}]], "write": [{"k": "eq", "rows": ["? = ? + ?"]}, {"k": "eq", "rows": ["306 = ? + ?"]}, {"k": "eq", "rows": ["306 = ? + 6"]}, {"k": "eq", "rows": ["306 = 300 + 6", "470 = 400 + 70", "902 = 900 + 2"]}]}
  },
  "warm-3": {
   "goal": "We find: 56 − 23 = .",
@@ -532,5 +533,22 @@
    "700 + 3 = 703."
   ],
   "answer": "The numeral is 703."
+ },
+ "youdo-15": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick two hundred, thirty and four.",
+   "2 hundreds, 3 tens and 4 ones.",
+   "Write the digits: 2, 3, 4.",
+   "So two hundred thirty-four is 234."
+  ],
+  "why": "Each word tells the value of 1 digit.",
+  "say": [
+   "Say the hundreds first,",
+   "then the tens, then the ones.",
+   "two hundred thirty four = 234"
+  ],
+  "answer": "Two hundred thirty four = 234 · six hundred seventy four = 674. 274 and 634 work too.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["two hundred thirty four = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["two hundred thirty four = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["two hundred thirty four = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["two hundred thirty four = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["two hundred thirty four = 234", "six hundred seventy four = 674"]}]]}
  }
 }

@@ -156,15 +156,24 @@
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is 41 × 99?",
+   "say": "Break 24 into 2 factors.",
+   "ask": "Which 2 numbers multiply to make 24?",
    "look_for": {
-    "right": "1: 4,100 and 4,100 − 41 = 4,059 · 2: 21,000 − 21 = 20,979 · 3: False. × 99 is × 100, then take away 1 group of 45: 4,500 − 45 = 4,455.",
-    "mistake": "Takes away 1: writes 4,099."
+    "right": "125 × 4 × 6 = 3,000 · 125 × 8 × 3 = 3,000. Also 2 × 12. Both ways must give the same answer.",
+    "mistake": "Uses 20 and 4, but 20 × 4 is not 24."
    }
   },
   {
    "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 41 × 99?",
+   "look_for": {
+    "right": "1: 4,100 and 4,100 − 41 = 4,059 · 2: 21,000 − 21 = 20,979 · 3: False. × 99 is × 100, then take away 1 group of 45: 4,500 − 45 = 4,455. · 4: 125 × 4 × 6 = 3,000 · 125 × 8 × 3 = 3,000. Also 2 × 12. Both ways must give the same answer.",
+    "mistake": "Takes away 1: writes 4,099."
+   }
+  },
+  {
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 51 × 99?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Multiply by 3 first, then multiply that answer by 5.",
    "ask": "What is 132 × 3, and then × 5?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Find each group's total first, then add the 2 totals.",
    "ask": "How much do they raise altogether?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 41 × 99?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "5 days of 134 dinners means ×.",
    "ask": "How many dinners in 5 days?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "2 × 4 = 8, so we multiply by 2, then by 4.",
    "ask": "What is 235 × 8?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "26 × 16 is one more group of 26.",
    "ask": "What is 26 × 16?",
    "look_for": {
@@ -227,12 +236,12 @@
    }
   },
   {
-   "n": 26,
-   "say": "Work out both, then subtract.",
-   "ask": "Which goes further, and how much further?",
+   "n": 27,
+   "say": "21 groups is 1 group more than 20.",
+   "ask": "What is 1 group of 35?",
    "look_for": {
-    "right": "The truck goes 801 km further.",
-    "mistake": "Guesses they are the same because the digits are the same."
+    "right": "35 × 21 = 735 · 35 × 19 = 665 · 35 × 22 = 770. Check: 1 group more is 35 more.",
+    "mistake": "Adds 1, not 1 group of 35."
    }
   }
  ]

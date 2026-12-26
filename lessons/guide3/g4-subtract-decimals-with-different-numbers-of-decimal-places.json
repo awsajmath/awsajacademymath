@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is 5.36 − 3.5?",
+   "say": "Write a placeholder 0 first: 5.40.",
+   "ask": "What do you add to 3.25 to get your first number?",
    "look_for": {
-    "right": "32.56 g",
-    "mistake": "Writes 2.26: takes the top digit from the bottom."
+    "right": "5.4 − 2.15 = 3.25 · 7.8 − 4.55 = 3.25. The number we take away must have 5 hundredths.",
+    "mistake": "Takes away only the tenths."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 5.36 − 3.5?",
    "look_for": {
-    "right": "1: 5.36 − 3.50 = 1.86 · 2: b) 4.35 (8.00 − 3.65) · 3: 47.1 g; 47.10 − 14.54 = 32.56 g",
+    "right": "1: 5.36 − 3.50 = 1.86 · 2: b) 4.35 (8.00 − 3.65) · 3: 5.4 − 2.15 = 3.25 · 7.8 − 4.55 = 3.25. The number we take away must have 5 hundredths.",
     "mistake": "Writes 2.26: takes the top digit from the bottom."
    }
   },
@@ -219,6 +219,15 @@
   },
   {
    "n": 25,
+   "say": "Write 4.5 as 4.50. Then subtract.",
+   "ask": "How much is left if you cut 1.5 m?",
+   "look_for": {
+    "right": "4.5 − 1.85 = 2.65 · 4.5 − 2.32 = 2.18. The piece is between 1.5 m and 2.5 m.",
+    "mistake": "Lines up the last digits, not the decimal points."
+   }
+  },
+  {
+   "n": 26,
    "say": "Write 9.5 as 9.50 and exchange.",
    "ask": "What is 9.5 − 3.82?",
    "look_for": {

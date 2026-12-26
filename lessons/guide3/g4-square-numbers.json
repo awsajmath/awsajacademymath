@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is 5 × 5?",
+   "say": "Find each square number first.",
+   "ask": "What is 6²?",
    "look_for": {
-    "right": "81; 31 tiles",
-    "mistake": "Writes 10 for 5²: multiplies 5 × 2."
+    "right": "4² + 6² = 52 · 1² + 8² = 65 · 3² + 7² = 58. There are many ways. 1² + 7² is exactly 50.",
+    "mistake": "Writes 6² as 12."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 5 × 5?",
    "look_for": {
-    "right": "1: 25; 25 · 2: 4; 49 · 3: 16, 25 · 4: b) 64 · 5: True, False (100), True · 6: No. 25 and 36: 30 is between them. · 7: 81; 31 tiles",
+    "right": "1: 25; 25 · 2: 4; 49 · 3: 16, 25 · 4: b) 64 · 5: True, False (100), True · 6: No. 25 and 36: 30 is between them. · 7: 4² + 6² = 52 · 1² + 8² = 65 · 3² + 7² = 58. There are many ways. 1² + 7² is exactly 50.",
     "mistake": "Writes 10 for 5²: multiplies 5 × 2."
    }
   },
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "4 × 4 = 16: 4 rows of 4 make a square.",
     "mistake": "Writes 2 × 8: that array is a rectangle."
+   }
+  },
+  {
+   "n": 25,
+   "say": "The length and the width are the same.",
+   "ask": "How many tiles are in 4 rows of 4?",
+   "look_for": {
+    "right": "1 side: 5, 6, 7, 8 or 9 tiles. 10 × 10 = 100 is too many.",
+    "mistake": "Uses 5 rows of 6. That is not a square."
    }
   }
  ]

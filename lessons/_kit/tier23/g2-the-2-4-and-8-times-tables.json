@@ -24,6 +24,8 @@
   "4fdc21635a": "Fewer: do ? × 8 = 40 only. Count in 8s on fingers.",
   "4e9729ff4e": "Fewer: check 7 × 4 = 24 only. Give the fact: 7 × 2 = 14.",
   "749412269b": "Give the first step: 4 × 6 = 24 is written. Student doubles 24.",
-  "2d7ef95fcc": "Fewer: do 5 × 4 only (double 10). Then 5 × 8."
+  "2d7ef95fcc": "Fewer: do 5 × 4 only (double 10). Then 5 × 8.",
+  "93aea0c119": "Give the first number. The student finds the rest, then tries a different first number.",
+  "b7f5554c70": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

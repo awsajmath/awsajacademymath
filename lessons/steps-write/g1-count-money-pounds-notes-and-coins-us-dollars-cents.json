@@ -311,21 +311,22 @@
   "keep": [{"k": "own", "crop": [-80, 0, 484, 280], "marks": [["t", -39, 44, "10", "b", 30], ["t", -39, 140, "20", "b", 30], ["t", 363, 44, "25", "b", 30], ["t", -39, 236, "30", "b", 30], ["t", 363, 140, "?", "b", 30]]}, [{"k": "own", "crop": [-80, 0, 484, 280], "marks": [["t", -39, 44, "10", "b", 30], ["t", -39, 140, "20", "b", 30], ["t", 363, 44, "25", "b", 30], ["t", -39, 236, "30", "b", 30], ["t", 363, 140, "31", "b", 30]]}, {"k": "gk", "p": [["eq", "{b:QR 31}", 36]]}]]
  },
  "youdo-7": {
-  "goal": "We find: how much money Mona has now.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "2 notes of QR 10: QR 20.",
-   "3 notes of QR 5: QR 15. 20 + 15 = 35.",
-   "Her dad gives QR 50. Add 35 and 50.",
-   "So Mona has QR 85 now."
+   "3 notes of QR 10 are QR 30.",
+   "Count on in 5s: 35, 40.",
+   "That is 2 notes of QR 5.",
+   "So 3 notes of QR 10 and 2 notes of QR 5 make QR 40."
   ],
-  "why": "QR 20 + QR 15 + QR 50 = QR 85.",
+  "why": "2 notes of QR 5 are worth 1 note of QR 10.",
   "say": [
-   "QR 20 and QR 15.",
-   "That is QR 35.",
-   "Add 50: QR 85."
+   "Count the 10s first.",
+   "Then count on in 5s.",
+   "3 notes of QR 10",
+   "and 2 notes of QR 5"
   ],
-  "answer": "Mona has QR 85 now.",
-  "keep": [{"k": "gk", "p": [["mon", ["n10", "n10"]], ["t", "QR 20", "k"]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n5", "n5", "n5"]], ["eq", "20 + 15 = 35"]]}, {"k": "bar", "rows": [{"lab": "", "parts": [[35, "QR 35", "r"], [50, "QR 50", "b"]], "top": "?"}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[35, "QR 35", "r"], [50, "QR 50", "b"]], "top": "QR 85"}]}]
+  "answer": "3 notes of QR 10 and 2 notes of QR 5 · 2 notes of QR 10 and 4 notes of QR 5 · 1 note of QR 10 and 6 notes of QR 5. 4 and 0, or 0 and 8, also work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 notes of QR 10 and ? notes of QR 5"]}]], "write": [{"k": "eq", "rows": ["3 notes of QR 10 and ? notes of QR 5"]}, {"k": "eq", "rows": ["3 notes of QR 10 and ? notes of QR 5"]}, {"k": "eq", "rows": ["3 notes of QR 10 and 2 notes of QR 5"]}, {"k": "eq", "rows": ["3 notes of QR 10 and 2 notes of QR 5", "2 notes of QR 10 and 4 notes of QR 5", "1 note of QR 10 and 6 notes of QR 5"]}]}
  },
  "exit-1": {
   "goal": "We find: who has more money.",
@@ -429,5 +430,23 @@
     ["So circle the choice with the same number.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["QR 5", "QR 1"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "10 + 10 = 20.",
+   "20 + 5 = 25.",
+   "25 + 1 = 26.",
+   "So 10 + 10 + 5 + 1 = QR 26."
+  ],
+  "why": "2 notes of QR 5 are worth QR 10.",
+  "say": [
+   "Start with QR 10.",
+   "Count on to 26.",
+   "10 + 10 + 5 + 1",
+   "= QR 26"
+  ],
+  "answer": "10 + 10 + 5 + 1 = QR 26 · 10 + 5 + 5 + 5 + 1 = QR 26. Notes: QR 10, QR 5 and QR 1. Check: QR 26.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["10 + 10 + ? + ? = QR 26"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["10 + 10 + ? + ? = QR 26"]}], [{"k": "own"}, {"k": "eq", "rows": ["10 + 10 + 5 + ? = QR 26"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["10 + 10 + 5 + 1 = QR 26", "10 + 5 + 5 + 5 + 1 = QR 26"]}]]}
  }
 }

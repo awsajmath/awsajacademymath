@@ -24,6 +24,8 @@
   "a966e9f6c7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "8d3cbb3564": "Fewer: read 2 points only, (0, 0) and (2, 3). Say across, then up.",
   "5dca18e955": "Fewer: do weeks 0, 1 and 2 only. Say: each week adds QR 5.",
-  "af12d96b9a": "Give the first step: the pairs (2, 4) and (4, 8) are plotted. Student plots the rest."
+  "af12d96b9a": "Give the first step: the pairs (2, 4) and (4, 8) are plotted. Student plots the rest.",
+  "bdf35b058c": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "83ba7968a2": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

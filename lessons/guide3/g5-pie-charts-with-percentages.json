@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "The whole pie is 100%. What percent is left?",
+   "ask": "What percent is not football?",
    "look_for": {
-    "right": "32",
-    "mistake": "Guesses without looking at the picture."
+    "right": "Tennis 25% = 20 people, swimming 25% = 20 people · tennis 10% = 8 people, swimming 40% = 32 people. The 2 percents add to 50%. The people add to 40.",
+    "mistake": "Makes the 2 parts add to 100%."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is the 40% part worth?",
    "look_for": {
-    "right": "1: 40 · 2: 20; 32 (tennis is 28) · 3: 32 (40% is 8 × 5%: 8 × 4)",
+    "right": "1: 40 · 2: 20; 32 (tennis is 28) · 3: Tennis 25% = 20 people, swimming 25% = 20 people · tennis 10% = 8 people, swimming 40% = 32 people. The 2 percents add to 50%. The people add to 40.",
     "mistake": "Writing 40 by reading the percent."
    }
   },
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "False. 25% is a fourth of the total: 120 ÷ 4 = 30 people.",
     "mistake": "Agreeing that 25% means 25 people."
+   }
+  },
+  {
+   "n": 25,
+   "say": "How many 25% parts make the whole pie?",
+   "ask": "What numbers are between 10 and 15?",
+   "look_for": {
+    "right": "44, 48, 52 and 56. There are 4 totals.",
+    "mistake": "Divides by 4 and gets a smaller number."
    }
   }
  ]

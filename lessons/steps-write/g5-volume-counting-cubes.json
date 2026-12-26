@@ -290,23 +290,22 @@
   "keep": [0, 1, 0, 0, 2, 2]
  },
  "youdo-6": {
-  "goal": "We find: how many cubes fill the box.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Read the story two times.",
-   "Circle 3, 4 and 5.",
-   "1 layer has 4 rows of 5 cubes: 4 × 5 = 20.",
-   "There are 3 layers. Multiply the cubes in 1 layer by 3: 20 × 3.",
-   "So 20 × 3 = 60. 60 cubes fill the box."
+   "Put 2 cubes on top. 14 − 2 = 12 are left.",
+   "Put 4 in the middle. 12 − 4 = 8 are left.",
+   "Put 8 at the bottom.",
+   "So 8 + 4 + 2 = 14 cm³. The layers go 8, 4, 2."
   ],
-  "why": "Every layer has the same cubes. Cubes in 1 layer times the layers counts every cube.",
+  "why": "The volume is all the cubes in all the layers.",
   "say": [
-   "1 layer is 4 rows of 5.",
-   "4 × 5 = 20.",
-   "20 × 3 = 60 cubes."
+   "Each cube is 1 cm³.",
+   "Add the 3 layers.",
+   "bottom 8 + middle",
+   "4 + top 2 = 14 cm³"
   ],
-  "answer": "1 layer: 4 × 5 = 20. 3 layers: 20 × 3 = 60 cubes.",
-  "keep": [{"k": "eq", "rows": ["3 layers", "4 rows in each layer", "5 cubes in each row"], "size": 32}, {"k": "story", "nums": ["3", "4", "5"], "q": "How many cubes fill the box?"}, [{"k": "box", "l": 5, "w": 4, "h": 1, "labs": ["5", "4"], "cubes": true}, {"k": "eq", "rows": ["4 × 5 = 20"]}], [{"k": "box", "l": 5, "w": 4, "h": 3, "labs": ["5", "4", "3"], "cubes": true}, {"k": "eq", "rows": ["20 × 3 = ?"]}], [{"k": "box", "l": 5, "w": 4, "h": 3, "labs": ["5", "4", "3"], "cubes": true}, {"k": "eq", "rows": ["20 × 3 = 60"]}]],
-  "seePics": [{"k": "eq", "rows": ["3 layers", "4 rows in each layer", "5 cubes in each row"], "size": 32}, {"k": "story", "nums": ["3", "4", "5"], "q": "How many cubes fill the box?"}, -1, -1, [{"k": "box", "l": 5, "w": 4, "h": 3, "labs": ["5", "4", "3"], "cubes": true}, {"k": "eq", "rows": ["4 × 5 × 3 = ?"]}]]
+  "answer": "Bottom 8 + middle 4 + top 2 = 14 cm³ · bottom 9 + middle 4 + top 1 = 14 cm³ · bottom 6 + middle 5 + top 3 = 14 cm³. Check: the numbers go down and add to 14.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["bottom ? + middle ? + top 2 = 14 cm³"]}]], "write": [{"k": "eq", "rows": ["bottom ? + middle ? + top 2 = 14 cm³"]}, {"k": "eq", "rows": ["bottom 8 + middle 4 + top 2 = 14 cm³"]}, {"k": "eq", "rows": ["bottom 8 + middle 4 + top 2 = 14 cm³"]}, {"k": "eq", "rows": ["bottom 8 + middle 4 + top 2 = 14 cm³", "bottom 9 + middle 4 + top 1 = 14 cm³", "bottom 6 + middle 5 + top 3 = 14 cm³"]}]}
  },
  "warm-2": {
   "goal": "We find: 3/4 of 12.",

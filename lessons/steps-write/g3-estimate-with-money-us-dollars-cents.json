@@ -362,20 +362,21 @@
   "keep": [{"k": "rnd", "rd": {"kind": "est", "it": [["QR 5.85", 0], ["QR 2.10", 0], ["QR 3.90", 0]], "op": "+"}, "at": 0}, {"k": "rnd", "rd": {"kind": "est", "it": [["QR 5.85", 0], ["QR 2.10", 0], ["QR 3.90", 0]], "op": "+"}, "at": 1}, {"k": "rnd", "rd": {"kind": "est", "it": [["QR 5.85", 0], ["QR 2.10", 0], ["QR 3.90", 0]], "op": "+"}, "at": 2}, {"k": "rnd", "rd": {"kind": "est", "it": [["QR 5.85", 0], ["QR 2.10", 0], ["QR 3.90", 0]], "op": "+"}, "at": 3}, {"k": "rnd", "rd": {"kind": "est", "it": [["QR 5.85", 0], ["QR 2.10", 0], ["QR 3.90", 0]], "op": "+"}, "at": 4}, {"k": "rnd", "rd": {"kind": "est", "it": [["QR 5.85", 0], ["QR 2.10", 0], ["QR 3.90", 0]], "op": "+"}, "at": 5}, {"k": "rnd", "rd": {"kind": "est", "it": [["QR 5.85", 0], ["QR 2.10", 0], ["QR 3.90", 0]], "op": "+"}, "at": 6}, {"k": "rnd", "rd": {"kind": "est", "it": [["QR 5.85", 0], ["QR 2.10", 0], ["QR 3.90", 0]], "op": "+"}, "at": 7}, {"k": "rnd", "rd": {"kind": "est", "it": [["QR 5.85", 0], ["QR 2.10", 0], ["QR 3.90", 0]], "op": "+"}, "at": 7}, {"k": "rnd", "rd": {"kind": "est", "it": [["QR 5.85", 0], ["QR 2.10", 0], ["QR 3.90", 0]], "op": "+"}, "at": "end"}]
  },
  "youdo-7": {
-  "goal": "We find: about how much change does Huda get?",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "QR 8 and 95 dh is about QR 9.",
-   "Change is the part that is left: 20 − 9.",
-   "So 20 − 9 = 11. Huda gets about QR 11."
+   "20 − 8 = 12, so the price is about QR 12.",
+   "QR 11 and 70 dh has more than 50 dh.",
+   "It rounds up to QR 12.",
+   "So QR 11 and 70 dh works."
   ],
-  "why": "The bag is about QR 9, and 9 + 11 = 20.",
+  "why": "Round the price first. Then subtract it from QR 20.",
   "say": [
-   "The bag is about QR 9.",
-   "20 − 9 = 11.",
-   "About QR 11 change."
+   "QR 20 − QR 12",
+   "= QR 8.",
+   "QR 11 and 70 dh"
   ],
-  "answer": "Huda gets about QR 11 change.",
-  "keep": [2, {"k": "bar", "rows": [{"parts": [[9, "bag: QR 9", "r"], [11, "change: ?", "y", "d"]], "top": "QR 20"}]}, {"k": "bar", "rows": [{"parts": [[9, "bag: QR 9", "r"], [11, "change: QR 11", "g"]], "top": "QR 20"}]}]
+  "answer": "QR 11 and 70 dh · QR 12 and 20 dh · QR 11 and 95 dh. Prices that round to QR 12 work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["QR ? and ? dh"]}]], "write": [{"k": "eq", "rows": ["QR ? and ? dh"]}, {"k": "eq", "rows": ["QR 11 and 70 dh"]}, {"k": "eq", "rows": ["QR 11 and 70 dh"]}, {"k": "eq", "rows": ["QR 11 and 70 dh", "QR 12 and 20 dh", "QR 11 and 95 dh"]}]}
  },
  "ido-2": {
   "goal": "We find: about how much the 2 things cost in all.",
@@ -464,5 +465,23 @@
   ],
   "answer": "The total is about QR 8.",
   "keep": [[{"k": "line", "lo": 4, "hi": 5, "step": 0.1, "lab": "ends", "half": 4.5, "pts": [[4.85, "85 dh", "r"]], "ring": [5]}, {"k": "gk", "p": [["eq", "QR 4 and 85 dh is about QR 5", 32]]}], [{"k": "line", "lo": 2, "hi": 3, "step": 0.1, "lab": "ends", "half": 2.5, "pts": [[2.7, "70 dh", "r"]], "ring": [3]}, {"k": "gk", "p": [["eq", "QR 2 and 70 dh is about QR 3", 32]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[5, "QR 5", "b"], [3, "QR 3", "g"]], "top": "?"}]}, {"k": "gk", "p": [["eq", "5 + 3 = [?]", 36]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[5, "QR 5", "b"], [3, "QR 3", "g"]], "top": "QR 8"}]}, {"k": "gk", "p": [["eq", "5 + 3 = {b:8}", 36], ["eq", "about {b:QR 8}", 36]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick 2 whole riyals that make 9: QR 5 and QR 4.",
+   "QR 4 and 80 dh rounds to QR 5.",
+   "QR 3 and 90 dh rounds to QR 4.",
+   "So the estimate is QR 5 + QR 4 = QR 9."
+  ],
+  "why": "50 dh or more rounds up to the next riyal.",
+  "say": [
+   "Pick 2 whole riyals",
+   "that make QR 9 first.",
+   "QR 4",
+   "and 80 dh + QR 3"
+  ],
+  "answer": "QR 4 and 80 dh + QR 3 and 90 dh · QR 6 and 20 dh + QR 2 and 75 dh. 50 dh or more rounds up. Check: the riyals make 9.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["QR 4 and ? dh + QR ? and ? dh"]}]], "write": [{"k": "eq", "rows": ["QR 4 and ? dh + QR ? and ? dh"]}, {"k": "eq", "rows": ["QR 4 and 80 dh + QR ? and ? dh"]}, {"k": "eq", "rows": ["QR 4 and 80 dh + QR 3 and 90 dh"]}, {"k": "eq", "rows": ["QR 4 and 80 dh + QR 3 and 90 dh", "QR 6 and 20 dh + QR 2 and 75 dh"]}]}
  }
 }

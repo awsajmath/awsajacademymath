@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Find each percent of 400. Then subtract both.",
+   "ask": "What is 50% of 400?",
    "look_for": {
-    "right": "1,280",
-    "mistake": "Guesses without looking at the picture."
+    "right": "Sunday 50%, Monday 25%: 100 books left · Sunday 20%, Monday 50%: 120 books left. One card must be 50%. The other is 25% or 20%.",
+    "mistake": "Finds the books she labels, not the books left."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How many books are left?",
    "look_for": {
-    "right": "1: 312 · 2: 156 · 3: 342 · 4: 1,500; 750; 250 · 5: 1,280; 256; 1,024 books",
+    "right": "1: 312 · 2: 156 · 3: 342 · 4: 1,500; 750; 250 · 5: Sunday 50%, Monday 25%: 100 books left · Sunday 20%, Monday 50%: 120 books left. One card must be 50%. The other is 25% or 20%.",
     "mistake": "Writes 1,280 for 5: finds the books labeled on Sunday and stops."
    }
   },
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "15; 30. 20% is 2 groups of 10%, so 15 × 2 = 30. 150 ÷ 20 = 7.5 is only 5%.",
     "mistake": "Writing 7.5 by dividing by 20."
+   }
+  },
+  {
+   "n": 25,
+   "say": "50% is a half. 25% is a fourth.",
+   "ask": "What is 50% of 40?",
+   "look_for": {
+    "right": "50% of 40 = 25% of 80 · 50% of 100 = 25% of 200. The second number is double the first number.",
+    "mistake": "Writes the same number on both sides."
    }
   }
  ]

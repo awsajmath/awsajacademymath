@@ -254,20 +254,20 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the heavier one, and how many more cubes.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "The bag balances 7 cubes.",
-   "The book balances 4 cubes.",
-   "7 is more than 4.",
-   "Find the difference: 7 − 4 = 3.",
-   "So 1: circle the bag. 2: it is 3 more cubes."
+   "Heavier than 3 cubes: 4 or more.",
+   "Lighter than 7 cubes: 6 or less.",
+   "So the can could balance 4, 5 or 6 cubes."
   ],
-  "why": "More cubes means heavier. The difference is 7 − 4 = 3.",
+  "why": "More cubes means a greater mass.",
   "say": [
-   "More cubes means heavier.",
-   "The bag is heavier, by 3 cubes."
+   "Heavier needs more cubes.",
+   "The can could balance 4,",
+   "5 or 6 cubes."
   ],
-  "answer": "The bag is heavier, by 3 cubes."
+  "answer": "4, 5 and 6 cubes. Do not count 3 and 7.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["The can could balance ? cubes."]}]], "write": [{"k": "eq", "rows": ["The can could balance ? cubes."]}, {"k": "eq", "rows": ["The can could balance ? cubes."]}, {"k": "eq", "rows": ["The can could balance ? cubes."]}]}
  },
  "exit-0": {
   "goal": "We decide: which is heavier, and why?",
@@ -460,5 +460,21 @@
    ]
   },
   "fill": ["45", "50"]
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "The left side is down. It is heavier.",
+   "Draw a heavy object on the left: a melon.",
+   "Draw a light object on the right: a spoon.",
+   "So the melon is heavier than the spoon."
+  ],
+  "why": "The heavier side of a balance goes down.",
+  "say": [
+   "The heavier side goes down.",
+   "The melon is heavier than the spoon."
+  ],
+  "answer": "The melon is heavier than the spoon. Check: the heavier object is on the left side.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The ? is heavier than the ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The ? is heavier than the ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The melon is heavier than the ?."]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M46 122a74 54 0 1 0 148 0a74 54 0 1 0 -148 0z", "g"], ["path", "M120 72V172M86 79Q70 122 86 165M154 79Q170 122 154 165", "k"], ["path", "M516 100H594", "k"], ["paint", "M446 98a36 13 0 1 0 72 0a36 13 0 1 0 -72 0z", "y"], ["t", 120, 256, "melon", "k", 28], ["t", 520, 200, "spoon", "k", 28]]}, {"k": "eq", "rows": ["The melon is heavier than the spoon."]}]]}
  }
 }

@@ -156,15 +156,24 @@
   },
   {
    "n": 18,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is 149.3 ÷ 10¹?",
+   "say": "The exponent tells how many places the digits move.",
+   "ask": "How many places must the digits move?",
    "look_for": {
-    "right": "1: c) 1,000 (10 × 10 × 10) · 2: 750, 0.091, 20.6 · 3: True. False (149.3 ÷ 10¹ = 14.93). True.",
-    "mistake": "Writing 1.493 by moving 2 places."
+    "right": "3.6 × 10¹ = 36 · 0.36 × 10² = 36 · 3,600 ÷ 10² = 36. Also 0.036 × 10³, 360 ÷ 10¹ and 36,000 ÷ 10³.",
+    "mistake": "Moves the digits the wrong way."
    }
   },
   {
    "n": 19,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 149.3 ÷ 10¹?",
+   "look_for": {
+    "right": "1: c) 1,000 (10 × 10 × 10) · 2: 750, 0.091, 20.6 · 3: True. False (149.3 ÷ 10¹ = 14.93). True. · 4: 3.6 × 10¹ = 36 · 0.36 × 10² = 36 · 3,600 ÷ 10² = 36. Also 0.036 × 10³, 360 ÷ 10¹ and 36,000 ÷ 10³.",
+    "mistake": "Writing 1.493 by moving 2 places."
+   }
+  },
+  {
+   "n": 20,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 6.3 × 10²?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Exponent 2: the digits move 2 places right.",
    "ask": "What is 920 ÷ 10²?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Look at the exponent. It tells how many places the digits move.",
    "ask": "What are the 3 answers? What is the pattern?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "10² is 100.",
    "ask": "What is 3.4 × 10²?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Exponent 1: just 1 place.",
    "ask": "What is 68 ÷ 10¹?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Count the places the digits move.",
    "ask": "What exponent turns 2.5 into 2,500?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Work out each one, then order them.",
    "ask": "Which is the smallest?",
    "look_for": {
@@ -227,12 +236,12 @@
    }
   },
   {
-   "n": 26,
-   "say": "10³ is 1,000.",
-   "ask": "What is 640 ÷ 10³?",
+   "n": 27,
+   "say": "The digits move left, then right.",
+   "ask": "How many places do the digits move in the end?",
    "look_for": {
-    "right": "640 ÷ 1,000 = 0.64 g",
-    "mistake": "Writing 6.4 by moving only 2 places."
+    "right": "2.5 × 10² ÷ 10¹ = 25 · 2.5 × 10³ ÷ 10² = 25. The first exponent is 1 more than the second.",
+    "mistake": "Uses the same power 2 times and gets 2.5."
    }
   }
  ]

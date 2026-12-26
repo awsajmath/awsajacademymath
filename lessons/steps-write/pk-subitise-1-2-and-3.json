@@ -466,28 +466,37 @@
   }
  },
  "youdo-5": {
-  "goal": "We find: how to draw the same number of dots.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Look at this plate.",
-   "The dots make a triangle. How many?",
-   "So draw 3 dots. It is still 3."
+   "Look at each plate: 2, 3, 1, 2, 3.",
+   "2 and 2 are the same.",
+   "Circle the 2 plates with 2 dots.",
+   "So these plates have the same number."
   ],
-  "why": "The dots can move. It is still 3.",
+  "why": "The same number can look different.",
   "say": [
-   "3 dots here.",
-   "3 dots here too."
+   "Look fast.",
+   "Which plates have the same number?",
+   "These plates have the same number."
   ],
-  "answer": "3 dots are drawn on the empty plate.",
-  "pic": {
-   "fp": "u5yf89",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, -4, 444, 196], "marks": [["oval", 28, 28, 92, 92]]},
-    {"k": "own", "crop": [-4, -4, 444, 196], "marks": [["path", "M74 14L22 111L126 111Z", "o"], ["t", 74, 170, "?", "k", 30]]},
-    {"k": "own", "crop": [-4, -4, 444, 196], "marks": [["paint", "M325 74a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "b", 1], ["paint", "M353 74a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "b", 1], ["paint", "M381 74a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "b", 1], ["t", 74, 170, "3", "b", 40], ["t", 362, 170, "3", "b", 40]]}
-   ]
-  },
-  "note": "The 3 dots can be in any place on the plate."
+  "answer": "These plates have the same number. The 2 plates with 3 dots also work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["oval", 3, 10, 126, 126, "b"], ["oval", 384, 10, 126, 126, "b"]]}]}
+ },
+ "youdo-6": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 3 dots in a line.",
+   "In the next box, draw 1 dot on top and 2 below.",
+   "Look: 3 and 3.",
+   "So both boxes show 3."
+  ],
+  "why": "3 dots are 3 in any place.",
+  "say": [
+   "3 dots each time.",
+   "Move them.",
+   "Both boxes show 3."
+  ],
+  "answer": "Both boxes show 3. A line going up also works.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M45 115a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M129 115a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M213 115a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M455 69a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M399 157a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M511 157a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"]]}]}
  }
 }

@@ -293,21 +293,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: who wins, and how many seconds faster.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Change Joud’s time to seconds: 60 + 10 = 70.",
-   "Omar takes 92 seconds. Joud takes 70 seconds. The shorter time wins.",
-   "The ? is the gap. Find the difference: 92 − 70.",
-   "So Joud wins. Joud is 22 seconds faster."
+   "1 minute is 60 seconds.",
+   "Pick 10 more seconds: 60 + 10 = 70.",
+   "70 is less than 92, so it is faster.",
+   "So Sara can run in 1 minute and 10 seconds."
   ],
-  "why": "Joud takes 70 seconds, less than 92, and 92 − 70 = 22.",
+  "why": "1 minute is 60 seconds.",
   "say": [
-   "Change to the same unit.",
-   "Joud is 70 seconds.",
-   "Joud wins by 22 seconds."
+   "Faster means less time.",
+   "1 minute and 10 seconds",
+   "= 70 seconds"
   ],
-  "answer": "Joud wins. Joud is 22 seconds faster.",
-  "keep": [{"k": "gk", "p": [["bar", [["Omar", [[92, "92", "r"]]], ["Joud", [[60, "60", "b"], [10, "10", "b"]]]], {}], ["eq", "60 + 10 = [70]", 34]]}, {"k": "gk", "p": [["bar", [["Omar", [[92, "92", "r"]]], ["Joud", [[70, "70", "b"]]]], {}]]}, {"k": "gk", "p": [["bar", [["Omar", [[92, "92", "r"]]], ["Joud", [[70, "70", "b"], [22, "?", "e"]]]], {}], ["eq", "92 − 70 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["Omar", [[92, "92", "r"]]], ["Joud", [[70, "70", "b"], [22, "22", "y"]]]], {}], ["eq", "92 − 70 = [22]", 34]]}]
+  "answer": "1 minute and 10 seconds = 70 seconds · 1 minute and 20 seconds = 80 seconds · 1 minute and 30 seconds = 90 seconds. Any time from 61 to 91 seconds is right.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 minute and ? seconds = ? seconds"]}]], "write": [{"k": "eq", "rows": ["1 minute and ? seconds = ? seconds"]}, {"k": "eq", "rows": ["1 minute and 10 seconds = 70 seconds"]}, {"k": "eq", "rows": ["1 minute and 10 seconds = 70 seconds"]}, {"k": "eq", "rows": ["1 minute and 10 seconds = 70 seconds", "1 minute and 20 seconds = 80 seconds", "1 minute and 30 seconds = 90 seconds"]}]}
  },
  "exit-0": {
   "boxes": ["seconds"],
@@ -589,5 +589,23 @@
    "A",
    "C"
   ]
+ },
+ "youdo-9": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Seconds are very short: clap 5 times.",
+   "Minutes are longer: eat lunch.",
+   "Hours are very long: sleep at night.",
+   "So each thing has a unit that fits."
+  ],
+  "why": "Short things use small units. Long things use big units.",
+  "say": [
+   "Think of quick things first,",
+   "then long things.",
+   "seconds: clap 5 times minutes:",
+   "eat lunch hours: sleep at night"
+  ],
+  "answer": "Seconds: clap 5 times minutes: eat lunch hours: sleep at night. Many answers. Each thing must fit its unit.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["seconds: clap 5 times minutes: ? hours: ?"]}]], "write": [{"k": "eq", "rows": ["seconds: clap 5 times minutes: ? hours: ?"]}, {"k": "eq", "rows": ["seconds: clap 5 times minutes: eat lunch hours: ?"]}, {"k": "eq", "rows": ["seconds: clap 5 times minutes: eat lunch hours: sleep at night"]}, {"k": "eq", "rows": ["seconds: clap 5 times minutes: eat lunch hours: sleep at night"]}]}
  }
 }

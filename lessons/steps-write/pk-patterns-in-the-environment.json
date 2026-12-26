@@ -388,27 +388,37 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: the colors that come next.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Say: blue, blue, yellow. Again!",
-   "Go around the plate. What is next?",
-   "So color blue, blue, yellow."
+   "Look at my friend's shirt.",
+   "It goes blue, white, blue, white.",
+   "Draw blue, white, blue, white.",
+   "So it is a blue, white pattern."
   ],
-  "why": "The beads go blue, blue, yellow all around.",
+  "why": "Patterns are on many things around us.",
   "say": [
-   "Blue, blue, yellow.",
-   "Blue, blue, yellow again."
+   "Look at clothes, bags,",
+   "books and the floor.",
+   "It is a blue, white pattern."
   ],
-  "answer": "The next beads are blue, blue, yellow.",
-  "pic": {
-   "fp": "13fsd",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-2, -2, 308, 308]},
-    {"k": "own", "crop": [-2, -2, 308, 308], "marks": [["arrow", 126, 234, 78, 200], ["t", 48.1, 212, "?", "k", 30]]},
-    {"k": "own", "crop": [-2, -2, 308, 308], "marks": [["paint", "M24.1 212a24 24 0 1 0 48 0a24 24 0 1 0 -48 0Z", "b", 1], ["paint", "M9.799999999999997 131.2a24 24 0 1 0 48 0a24 24 0 1 0 -48 0Z", "b", 1], ["paint", "M50.900000000000006 60.1a24 24 0 1 0 48 0a24 24 0 1 0 -48 0Z", "y", 1]]}
-   ]
-  }
+  "answer": "It is a blue, white pattern. Tiles, stripes and dots can be patterns too.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M218.8 26H271.6Q320 70 368.4 26H421.2V59H218.8z", "b"], ["paint", "M218.8 92h202.4v33h-202.4z", "b"], ["paint", "M218.8 158h202.4v33h-202.4z", "b"], ["path", "M218.8 26L161.6 94.2L203.4 122.8L218.8 98.6", "k"], ["path", "M421.2 26L478.4 94.2L436.6 122.8L421.2 98.6", "k"], ["path", "M218.8 26H271.6Q320 70 368.4 26H421.2V224H218.8z", "k"]]}]}
+ },
+ "youdo-4": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Pick red and white.",
+   "Color red, white.",
+   "Do it again to the end.",
+   "So it is a red, white pattern."
+  ],
+  "why": "A pattern repeats the same part.",
+  "say": [
+   "Pick your colors.",
+   "Say them again and again.",
+   "It is a red, white pattern."
+  ],
+  "answer": "It is a red, white pattern. Blue, blue, yellow also repeats.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M32 5h72v136h-72z", "r"], ["paint", "M176 5h72v136h-72z", "r"], ["paint", "M320 5h72v136h-72z", "r"], ["paint", "M464 5h72v136h-72z", "r"]]}]}
  }
 }

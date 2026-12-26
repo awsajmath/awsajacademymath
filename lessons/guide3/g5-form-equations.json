@@ -234,6 +234,15 @@
     "right": "True; the box is 3. 2n + 3 = 3 + 2n: adding works in any order.",
     "mistake": "Saying false because 3 is written first."
    }
+  },
+  {
+   "n": 27,
+   "say": "All the parts together make 25.",
+   "ask": "How many x parts are in your bar?",
+   "look_for": {
+    "right": "2x + 5 = 25 · 3x + 4 = 25. Check: count the x parts in the bar.",
+    "mistake": "Writes 2 + x for 2 x parts."
+   }
   }
  ]
 }

@@ -26,6 +26,8 @@
   "f1a27b1a9d": "A *turn* changes / which way is forward. | Up 2, then right 2 / [reaches] the house: [Yes].",
   "fced2ffb0c": "*Forward* is / the way it faces. / A turn changes it. | [1] square forward, / turn [right], / [3] squares forward.",
   "b5923402ee": "A *half turn* / faces the opposite way. | Right, then left / goes back to the start: / [never].",
-  "5066051857": "*Forward* is / the way it faces. / A turn changes it. | [3] squares forward, / turn [left], / [2] squares forward."
+  "5066051857": "*Forward* is / the way it faces. / A turn changes it. | [3] squares forward, / turn [left], / [2] squares forward.",
+  "ef38c8d024": "Go up first. / Then try to turn first. | Move [2] squares. / Turn [right]. / Move [2] squares.",
+  "fdb12dbdb2": "Write your *route* first. / Then draw it. | Move [2] squares. / Turn [right]. / Move [3] squares."
  }
 }

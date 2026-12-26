@@ -501,5 +501,39 @@
    "144 rounds to 140."
   ],
   "answer": "144 rounds to 140."
+ },
+ "youdo-11": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Make a number: 46.",
+   "46 is between 40 and 50. Halfway is 45.",
+   "46 is past halfway, so it is closer to 50.",
+   "So 46 rounds to 50."
+  ],
+  "why": "Numbers from 45 to 54 round to 50.",
+  "say": [
+   "46 is closer",
+   "to 50 than to 40.",
+   "46 rounds to 50."
+  ],
+  "answer": "46 rounds to 50 · 48 rounds to 50 · 54 rounds to 50. Also 45. There are 4 numbers.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?? rounds to 50."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?? rounds to 50."]}], [{"k": "own"}, {"k": "eq", "rows": ["?? rounds to 50."]}], [{"k": "own"}, {"k": "eq", "rows": ["?? rounds to 50."]}], [{"k": "own"}, {"k": "eq", "rows": ["46 rounds to 50.", "48 rounds to 50.", "54 rounds to 50."]}]]}
+ },
+ "youdo-12": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "The number is between 690 and 700.",
+   "Halfway is 695. It rounds to 700.",
+   "696, 697, 698 and 699 are closer to 700.",
+   "So the numbers are 695, 696, 697, 698 and 699."
+  ],
+  "why": "Halfway goes to the next ten.",
+  "say": [
+   "Halfway from 690 to 700 is 695.",
+   "The numbers are 695,",
+   "696, 697, 698 and 699."
+  ],
+  "answer": "695, 696, 697, 698 and 699.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}]}
  }
 }

@@ -165,15 +165,24 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is 74 to the nearest 10?",
+   "say": "Halfway or more rounds up.",
+   "ask": "What is halfway between 600 and 700?",
    "look_for": {
-    "right": "1: 70 · 2: 1,600 · 3: 5,000",
-    "mistake": "Writes 80 in problem 1: always rounds up."
+    "right": "652 · 650 · 654. Also 651 and 653. 649 rounds to 600 (nearest 100).",
+    "mistake": "Writes 648, but it rounds to 600 (nearest 100)."
    }
   },
   {
    "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 74 to the nearest 10?",
+   "look_for": {
+    "right": "1: 70 · 2: 1,600 · 3: 5,000 · 4: 652 · 650 · 654. Also 651 and 653. 649 rounds to 600 (nearest 100).",
+    "mistake": "Writes 80 in problem 1: always rounds up."
+   }
+  },
+  {
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 4,368 to the nearest 10, 100 and 1,000?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Halfway goes to the next multiple.",
    "ask": "Which numbers round to 830?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Find the 2 multiples of 1,000 that 7,638 is between.",
    "ask": "Is Khalid right?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Only the rounding place changes; the rest become zeros.",
    "ask": "What is 326,482 to the nearest 10, 100 and 1,000?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Round to each place, one at a time.",
    "ask": "What is 9,867 to the nearest 10, 100 and 1,000?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Halfway goes to the next multiple.",
    "ask": "Which numbers round to 5,400?",
    "look_for": {
@@ -227,7 +236,7 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "The answer must be a multiple of 1,000.",
    "ask": "What is 21,075 to the nearest 1,000?",
    "look_for": {
@@ -236,7 +245,7 @@
    }
   },
   {
-   "n": 27,
+   "n": 28,
    "say": "Find the 2 multiples of 1,000 and the halfway point.",
    "ask": "About how many people come?",
    "look_for": {
@@ -245,16 +254,16 @@
    }
   },
   {
-   "n": 28,
-   "say": "37 is between 0 and 100.",
-   "ask": "Is Omar right?",
+   "n": 29,
+   "say": "Look near the hundreds numbers.",
+   "ask": "What is 298 to the nearest 10?",
    "look_for": {
-    "right": "True. 37 is closer to 0.",
-    "mistake": "Circles False: thinks a number cannot round to 0."
+    "right": "298 → 300 and 300 · 603 → 600 and 600 · 1,199 → 1,200 and 1,200. Pick a number less than 5 away from a hundred.",
+    "mistake": "Picks 350, but the 2 answers are different."
    }
   },
   {
-   "n": 29,
+   "n": 30,
    "say": "375 is halfway to 380.",
    "ask": "What are the smallest and greatest numbers?",
    "look_for": {
@@ -263,7 +272,7 @@
    }
   },
   {
-   "n": 30,
+   "n": 31,
    "say": "8,500 is exactly halfway, so it rounds up to 9,000.",
    "ask": "Which 2 thousands is 8,500 between?",
    "look_for": {

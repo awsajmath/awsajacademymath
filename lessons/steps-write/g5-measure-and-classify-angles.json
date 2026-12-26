@@ -99,20 +99,21 @@
   "answer": "A straight line is 180°."
  },
  "youdo-6": {
-  "goal": "We find: the reflex angle when the small angle is 70°.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The small angle and the reflex angle go all the way around.",
+   "Pick an obtuse angle: 120°.",
    "A full turn is 360°.",
-   "Take 70° from 360°.",
-   "So 360° − 70° = 290°. The reflex angle is 290°."
+   "360 − 120 = 240.",
+   "So the reflex angle is 240°."
   ],
-  "why": "The 2 angles go all the way around, so the reflex angle is the rest of 360°.",
+  "why": "The 2 angles together make a full turn.",
   "say": [
-   "A full turn is 360°.",
-   "Use 360, not 180.",
-   "360 − 70 = 290."
+   "An obtuse angle",
+   "is between 90° and 180°.",
+   "small 120°, reflex 240°"
   ],
-  "answer": "360° − 70° = 290°."
+  "answer": "Small 120°, reflex 240° · small 150°, reflex 210° · small 95°, reflex 265°. Check: the 2 angles add to 360°.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["small 120°, reflex ?°"]}]], "write": [{"k": "eq", "rows": ["small 120°, reflex ?°"]}, {"k": "eq", "rows": ["small 120°, reflex ?°"]}, {"k": "eq", "rows": ["small 120°, reflex 240°"]}, {"k": "eq", "rows": ["small 120°, reflex 240°", "small 150°, reflex 210°", "small 95°, reflex 265°"]}]}
  },
  "pre-2": {
   "goal": "We find: 180 − 146 = .",
@@ -482,5 +483,22 @@
     ["So read the blue number at the red line. Is it 140? Circle True or False.", [{"k": "own", "marks": [["path", "M397.8,261.0 A134,134 0 0 0 371.0,187.4 M372.0,203.1 L371.0,187.4 L385.3,192.2", "b"]], "h": 250}, {"k": "cards", "items": ["True", "False"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Pick an acute angle: 60°.",
+   "60 + 50 = 110.",
+   "110° is more than 90° and less than 180°.",
+   "So draw 60° and 110° with a protractor."
+  ],
+  "why": "Acute is less than 90°. Obtuse is more than 90°.",
+  "say": [
+   "Pick the acute angle.",
+   "Then add 50°.",
+   "acute 60° obtuse 110°"
+  ],
+  "answer": "Acute 60° obtuse 110°. The acute angle is between 40° and 90°.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["acute 60° obtuse ?°"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["acute 60° obtuse ?°"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M247.24 187L89.24 187L168.24 50.17", "k"], ["path", "M125.24 187A36 36 0 0 0 107.24 155.82", "b"], ["t", 153.3258798800485, 150.0, "60°", "r", 28], ["path", "M604.98 187L470.68 187L416.64 38.53", "k"], ["path", "M506.68 187A36 36 0 0 0 458.37 153.17", "b"], ["t", 513.1246562899775, 126.38274872261461, "110°", "r", 28]]}, {"k": "eq", "rows": ["acute 60° obtuse 110°"]}]]}
  }
 }

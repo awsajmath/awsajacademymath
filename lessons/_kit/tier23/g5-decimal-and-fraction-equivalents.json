@@ -31,6 +31,8 @@
   "f33499e161": "Give the fact: 8 × 125 = 1,000. Student does 3 × 125.",
   "5a3b7a5c1f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "4174285125": "Give the fact: 20 × 5 = 100. Student does 7 × 5, then reads the decimal.",
-  "be5d1a0081": "Give the facts: 5 × 20 = 100 and 500 × 2 = 1,000. Student does the tops, then reads the decimals."
+  "be5d1a0081": "Give the facts: 5 × 20 = 100 and 500 × 2 = 1,000. Student does the tops, then reads the decimals.",
+  "96136cdd18": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "2bc73c9af4": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

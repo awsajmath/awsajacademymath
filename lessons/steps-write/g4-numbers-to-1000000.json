@@ -539,5 +539,39 @@
    ]
   },
   "fill": ["HTh"]
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick a column: hundred thousands.",
+   "There are 2 counters. Draw 3 more.",
+   "2 + 3 = 5. That is 500,000.",
+   "So the number is 540,310."
+  ],
+  "why": "3 more counters make that digit 3 more.",
+  "say": [
+   "Only 1 digit changes.",
+   "540,310"
+  ],
+  "answer": "540,310 · 270,310 · 240,340. Also 243,310, 240,610 and 240,313.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["paint", "M17 194a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M59 194a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M38 236a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"]]}, {"k": "eq", "rows": ["540,310", "270,310", "240,340"]}]]}
+ },
+ "youdo-11": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "The 4 must be to the left of the 9.",
+   "Put 4 in the thousands. It is worth 4,000.",
+   "Put 9 in the hundreds. It is worth 900.",
+   "Use 7, 2, 0 and 0 in the other places.",
+   "So 724,900 works."
+  ],
+  "why": "The place of a digit tells its value.",
+  "say": [
+   "A digit to the left",
+   "is worth more.",
+   "724,900"
+  ],
+  "answer": "724,900 · 407,290. Check: the 4 is to the left of the 9.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["724,900", "407,290"]}]]}
  }
 }

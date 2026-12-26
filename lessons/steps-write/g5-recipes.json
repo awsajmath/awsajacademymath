@@ -260,20 +260,22 @@
   "keep": [0, 1, 2, 3, [{"k": "tab", "head": ["people", "butter (g)"], "rows": [["4", "120"], ["2", "60"], ["6", "180"]], "side": []}, {"k": "eq", "rows": ["120 + 60 = 180"]}]]
  },
  "youdo-6": {
-  "goal": "We find: the greatest number of cakes.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Ratio table: 4 cakes, 50 g sugar.",
-   "200 g sugar: 200 ÷ 50 = 4. Write × 4.",
-   "Do the same to the cakes: × 4.",
-   "So Sara can make 4 × 4 = 16 cakes."
+   "Sugar: 300 ÷ 50 = 6 recipes.",
+   "Eggs: 8 ÷ 2 = 4 recipes. So she can make 4 recipes at most.",
+   "1, 2, 3 or 4 recipes make 4, 8, 12 or 16 cakes.",
+   "So Sara could make 4, 8, 12 or 16 cakes."
   ],
-  "why": "4 times the sugar makes 4 times the cakes.",
+  "why": "She needs enough of both things.",
   "say": [
-   "50 to 200 is × 4.",
-   "Do × 4 to the cakes.",
-   "16 cakes."
+   "Check the sugar.",
+   "Then check the eggs.",
+   "Sara could make 4,",
+   "8, 12 or 16 cakes."
   ],
-  "answer": "16 cakes"
+  "answer": "4, 8, 12 or 16 cakes. She has only 8 eggs.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Sara could make ? cakes."]}]], "write": [{"k": "eq", "rows": ["Sara could make ? cakes."]}, {"k": "eq", "rows": ["Sara could make ? cakes."]}, {"k": "eq", "rows": ["Sara could make ? cakes."]}, {"k": "eq", "rows": ["Sara could make ? cakes."]}]}
  },
  "pre-2": {
   "goal": "We find: double 150 g.",
@@ -489,5 +491,22 @@
    ]
   },
   "fill": ["100", "1", "150"]
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Start with 6 people and 4 cups.",
+   "Divide both by 2.",
+   "6 ÷ 2 = 3 and 4 ÷ 2 = 2.",
+   "So 3 people need 2 cups."
+  ],
+  "why": "Both amounts change by the same × or ÷.",
+  "say": [
+   "Halve the recipe first.",
+   "Then multiply.",
+   "3 people: 2 cups"
+  ],
+  "answer": "3 people: 2 cups · 12 people: 8 cups · 9 people: 6 cups. The people are 3, 9, 12, 15 and so on.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? people: ? cups"]}]], "write": [{"k": "eq", "rows": ["? people: ? cups"]}, {"k": "eq", "rows": ["? people: 2 cups"]}, {"k": "eq", "rows": ["3 people: 2 cups"]}, {"k": "eq", "rows": ["3 people: 2 cups", "12 people: 8 cups", "9 people: 6 cups"]}]}
  }
 }

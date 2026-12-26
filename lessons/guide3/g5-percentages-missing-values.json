@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "How many girls are there?",
+   "say": "Choose a percent first. Then find 100%.",
+   "ask": "If 25% is 36, how do you find 100%?",
    "look_for": {
-    "right": "47",
-    "mistake": "Guesses without looking at the picture."
+    "right": "50% of 72 = 36 · 25% of 144 = 36 · 10% of 360 = 36. Also 20% of 180, 75% of 48 and more.",
+    "mistake": "Finds 50% of 36, not the whole."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How many girls are there?",
    "look_for": {
-    "right": "1: 240 · 2: 300; 400 · 3: 47; 470; 282 girls",
+    "right": "1: 240 · 2: 300; 400 · 3: 50% of 72 = 36 · 25% of 144 = 36 · 10% of 360 = 36. Also 20% of 180, 75% of 48 and more.",
     "mistake": "Giving 470, the whole school."
    }
   },
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "The number is 50. 10% = 30 ÷ 6 = 5, so 100% = 50. The whole must be bigger than 30.",
     "mistake": "Says 18: finds 60% of 30 instead of the whole."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Find 100% for each clue.",
+   "ask": "If 10% is 20, what is the number?",
+   "look_for": {
+    "right": "120 · 140 · 160. 180 works too. There are 4 numbers.",
+    "mistake": "Uses only 1 clue."
    }
   }
  ]

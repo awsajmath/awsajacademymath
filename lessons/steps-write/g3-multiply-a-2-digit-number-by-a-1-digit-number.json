@@ -344,21 +344,21 @@
   "answer": "29 × 8 = 232. Circle a)."
  },
  "youdo-6": {
-  "goal": "We find: how many flowers Reem has now.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "8 bunches of 17: 8 × 17.",
-   "8 × 10 = 80 and 8 × 7 = 56. 80 + 56 = 136.",
-   "Reem gives 20 to Noor: 136 − 20.",
-   "So Reem has 116 flowers now."
+   "Try 23 × 4.",
+   "3 × 4 = 12. 20 × 4 = 80.",
+   "12 + 80 = 92, and 92 is less than 100.",
+   "So 23 × 4 = 92 works."
   ],
-  "why": "All the flowers less the 20 for Noor are left.",
+  "why": "Small tens make a small product.",
   "say": [
-   "8 × 17 = 136.",
-   "136 − 20 = 116.",
-   "Reem has 116 flowers."
+   "Multiply the ones.",
+   "Then multiply the tens.",
+   "23 × 4 = 92"
   ],
-  "answer": "Reem has 116 flowers now.",
-  "keep": [{"k": "bar", "rows": [{"n": [8, 17, "17", "r"], "top": "8 × 17"}]}, {"k": "gk", "p": [["tbl", [["×", "10", "7"], ["8", "80", "56"]]], ["eq", "80 + 56 = {r:136}"]]}, {"k": "bar", "rows": [{"parts": [[20, "20", "b"], [116, "?", "y", "d"]], "top": "136"}]}, {"k": "bar", "rows": [{"parts": [[20, "20", "b"], [116, "116", "g"]], "top": "136"}]}]
+  "answer": "23 × 4 = 92 · 34 × 2 = 68. Also 24 × 3 = 72 and 43 × 2 = 86.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?? × 4 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?? × 4 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?3 × 4 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?3 × 4 = 92"]}], [{"k": "own"}, {"k": "eq", "rows": ["23 × 4 = 92", "34 × 2 = 68"]}]]}
  },
  "youdo-7": {
   "goal": "We decide: true or false, for each one.",
@@ -460,5 +460,22 @@
    "Add the parts: 268."
   ],
   "answer": "67 × 4 = 268. The money is QR 268."
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Find 2 digits that make 12: 4 and 3.",
+   "Put 4 in the ones: 14.",
+   "Multiply: 4 × 3 = 12 and 10 × 3 = 30.",
+   "So 14 × 3 = 42. It ends in 2."
+  ],
+  "why": "The ones digits decide the last digit.",
+  "say": [
+   "4 × 3 = 12.",
+   "The 2 stays in the ones.",
+   "14 × 3 = 42"
+  ],
+  "answer": "14 × 3 = 42 · 36 × 7 = 252. The ones can make 2, 12, 32, 42 or 72.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 3 = ?"]}]], "write": [{"k": "eq", "rows": ["? × 3 = ?"]}, {"k": "eq", "rows": ["14 × 3 = ?"]}, {"k": "eq", "rows": ["14 × 3 = ?"]}, {"k": "eq", "rows": ["14 × 3 = 42", "36 × 7 = 252"]}]}
  }
 }

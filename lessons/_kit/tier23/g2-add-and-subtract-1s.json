@@ -30,6 +30,8 @@
   "407accd249": "Smaller: start at 475, count on 2 first (477). Then count on 4.",
   "adaca2ecd3": "Smaller: start at 486, count back 2 first (484). Then count back 5.",
   "42efe91dc7": "Fewer: do 231 + ? = 238 only. Give the fact: 1 + 7 = 8.",
-  "244bda0a93": "Prerequisite first: 2 − 2 = 0. Then 32 − 2 = 30. Then 532 − 2."
+  "244bda0a93": "Prerequisite first: 2 − 2 = 0. Then 32 − 2 = 30. Then 532 − 2.",
+  "c6571d8030": "Do 1 way together. Then the student makes a different one.",
+  "3d0cf6c732": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

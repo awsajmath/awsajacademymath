@@ -26,6 +26,8 @@
   "9098b29b10": "*2 exchanges*: / in the ones / and in the tens. | 10 − 6 = [4]. / 10 − 5 = [5]. / 910 − 456 = [454].",
   "581b87e757": "*No tens*? / I exchange 1 hundred, / then 1 ten. | Ones [6], tens [5], hundreds [3]. / 803 − 447 = [356]. / I circle [b].",
   "2793018685": "I work out each one, / or *check by adding*. | 803 − 456 = 347: [true]. / 401 − 276 = [125]: [false]. / 600 − 358 = 242: [true].",
-  "d8fd665a7a": "*2 exchanges*: / in the ones / and in the tens. | 11 − 8 = [3]. / 15 − 7 = [8]. / 461 − 278 = [183]."
+  "d8fd665a7a": "*2 exchanges*: / in the ones / and in the tens. | 11 − 8 = [3]. / 15 − 7 = [8]. / 461 − 278 = [183].",
+  "d3a8e3fb83": "We *exchange* 1 ten. / Then we exchange 1 hundred. | [523] − [268] = [255]",
+  "12a634f0e0": "600 has no tens and no ones. / *Exchange* a hundred first. | 600 − [365] = [235]"
  }
 }
