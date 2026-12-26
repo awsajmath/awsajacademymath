@@ -487,6 +487,6 @@
    "Both rectangles have half colored."
   ],
   "answer": "Both rectangles have half colored. Any 4 of the 8 squares is half.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M14 4h72v72h-72zM86 4h72v72h-72zM158 4h72v72h-72zM230 4h72v72h-72z", "r"], ["paint", "M338 4h72v72h-72zM338 76h72v72h-72zM410 4h72v72h-72zM410 76h72v72h-72z", "b"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["t", 50.6, 39.1, "1", "k", 30], ["t", 121.6, 39.1, "2", "k", 30], ["t", 194.4, 39.1, "3", "k", 30], ["t", 267.2, 39.1, "4", "k", 30], ["t", 50.6, 110.1, "5", "k", 30], ["t", 121.6, 110.1, "6", "k", 30], ["t", 194.4, 110.1, "7", "k", 30], ["t", 267.2, 110.1, "8", "k", 30]]}, {"k": "own"}, {"k": "own", "marks": [["paint", "M14 4h72v72h-72zM86 4h72v72h-72zM158 4h72v72h-72zM230 4h72v72h-72z", "r"]]}, {"k": "own", "marks": [["paint", "M14 4h72v72h-72zM86 4h72v72h-72zM158 4h72v72h-72zM230 4h72v72h-72z", "r"], ["paint", "M338 4h72v72h-72zM338 76h72v72h-72zM410 4h72v72h-72zM410 76h72v72h-72z", "b"]]}, {"k": "own", "marks": [["paint", "M14 4h72v72h-72zM86 4h72v72h-72zM158 4h72v72h-72zM230 4h72v72h-72z", "r"], ["paint", "M338 4h72v72h-72zM338 76h72v72h-72zM410 4h72v72h-72zM410 76h72v72h-72z", "b"]]}]}
  }
 }

@@ -484,6 +484,6 @@
    "It is half past 3."
   ],
   "answer": "It is half past 3 · It is half past 9. Minute hand on 6. Hour hand halfway to the next number.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["line", 172.0, 134, 234.78517870878943, 150.82323793166384, "b"], ["line", 172.0, 134, 172.00000000000006, 235.4, "r"], ["line", 468.0, 134, 405.21482129121057, 117.17676206833619, "b"], ["line", 468.0, 134, 468.00000000000006, 235.4, "r"]]}, {"k": "eq", "rows": ["It is half past 3.", "It is half past 9."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own", "marks": [["line", 172.0, 134, 172.00000000000006, 235.4, "r"]]}, {"k": "own", "marks": [["line", 172.0, 134, 234.78517870878943, 150.82323793166384, "b"], ["line", 172.0, 134, 172.00000000000006, 235.4, "r"]]}, [{"k": "own", "marks": [["line", 172.0, 134, 234.78517870878943, 150.82323793166384, "b"], ["line", 172.0, 134, 172.00000000000006, 235.4, "r"], ["line", 468.0, 134, 405.21482129121057, 117.17676206833619, "b"], ["line", 468.0, 134, 468.00000000000006, 235.4, "r"]]}, {"k": "eq", "rows": ["It is half past 3.", "It is half past 9."]}]]}
  }
 }
