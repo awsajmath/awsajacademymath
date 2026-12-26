@@ -791,7 +791,7 @@
       if (t.f) g += txt(x + w / 2, y + h - ft / 2, t.f, w - 10 * z, 20 * z, t.c === 'a' ? 'b10-anst' : 't-ink');
       const y0 = y + hd, h0 = h - hd - ft, Q = trayLay(m.mx[i].n, m.off, 1e9, h0, u); if (!Q) return; let bx = x + (w - Q.W) / 2;
       // blocks far from the middle (the rest of the room is for another step): in the middle
-      { let X = 0, a0 = null, a1 = 0; Q.L.forEach(q => { const n = Math.min((t.n || {})[q.e] || 0, q.p); if (n) { if (a0 == null) a0 = X; a1 = X + n * q.bw * u + (n - 1) * q.gp + (q.k < 2 ? Math.floor((n - 1) / 5) * q.gp : 0); } X += q.w + Q.sp; }); const d = Q.W / 2 - ((a0 || 0) + a1) / 2; if (a0 != null && Math.abs(d) > w * 0.12) bx += d; }
+      { let X = 0, a0 = null, a1 = 0; Q.L.forEach(q => { const n = Math.min((t.n || {})[q.e] || 0, q.p); if (n) { if (a0 == null) a0 = X; a1 = X + n * q.bw * u + (n - 1) * q.gp + (q.k < 2 ? Math.floor((n - 1) / 5) * q.gp : 0); } X += q.w + Q.sp; }); const d = Q.W / 2 - ((a0 || 0) + a1) / 2; if (a0 != null && Math.abs(d) > w * 0.07) bx += d; }
       Q.L.forEach(q => { const n = (t.n || {})[q.e] || 0, out = (t.x || {})[q.e] || 0;
         for (let j = 0; j < n; j++) { const c = j % q.p, r = Math.floor(j / q.p), px = bx + c * (q.bw * u + q.gp) + (q.k < 2 ? Math.floor(c / 5) * q.gp : 0), py = y0 + (h0 - q.h) / 2 + r * (q.bh * u + q.gp) + (q.k === 0 ? Math.floor(r / 2) * q.gp : 0); g += sumItem({ q: 'b', k: q.k, x: px, y: py, u, o: 1, left: t.xf ? j < out : j >= n - out }).replace('<g ', `<g data-tb="${i}_${q.e}_${j}" `); }
         bx += q.w + Q.sp; });
