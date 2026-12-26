@@ -32,6 +32,7 @@
   "answer": "15 − 7 = 8."
  },
  "warm-2": {
+  "asks": {"n": 8, "6": "Count on from 42. How many ones are there?"},
   "goal": "We find: 4 tens and 7 ones = ?",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40.",
@@ -85,6 +86,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 5, "4": "What is the word for 3 tens and 9 ones?"},
   "goal": "We find: 39 in words.",
   "steps": [
    "39 is 3 tens and 9 ones.",
@@ -102,6 +104,7 @@
   "answer": "39 in words is thirty-nine."
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "What is the word for 7 tens?"},
   "goal": "We find: 70 in words.",
   "steps": [
    "70 is 7 tens and 0 ones.",
@@ -118,6 +121,7 @@
   "note": "Card fault: the key text starts with the card text (for example \"1★Write 70 in words.seventy\")."
  },
  "youdo-1": {
+  "asks": {"n": 5, "4": "What is the word for 2 tens and 1 one?"},
   "goal": "We find: 21 in words.",
   "steps": [
    "21 is 2 tens and 1 one.",
@@ -136,6 +140,7 @@
   "note": "Card fault: the key text starts with the card text (for example \"1★Write 70 in words.seventy\")."
  },
  "youdo-2": {
+  "asks": {"n": 5, "3": "What do we write between the 2 words?"},
   "goal": "We find: 62 in words.",
   "steps": [
    "62 is 6 tens and 2 ones.",
@@ -154,6 +159,7 @@
   "note": "Card fault: the key text starts with the card text (for example \"1★Write 70 in words.seventy\")."
  },
  "youdo-5": {
+  "asks": {"n": 5, "4": "What is the word for 8 tens and 7 ones?"},
   "goal": "We find: 87 in words.",
   "steps": [
    "87 is 8 tens and 7 ones.",
@@ -171,6 +177,7 @@
   "answer": "87 in words is eighty-seven."
  },
  "ido-0": {
+  "asks": {"n": 5, "3": "What goes between the tens word and the ones word?"},
   "goal": "We find: 76 in words.",
   "steps": [
    "76 is 7 tens and 6 ones.",
@@ -221,6 +228,7 @@
   "answer": "fifty-eight = 58."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "How do we join fifty and four?"},
   "goal": "We find: 54 in words.",
   "steps": [
    "5 tens is fifty.",
@@ -259,6 +267,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 5, "4": "What is the word for 8 tens and 3 ones?"},
   "goal": "We find: 83 in words.",
   "steps": [
    "83 is 8 tens and 3 ones.",
@@ -328,6 +337,7 @@
   "keep": [0, {"k": "gk", "p": [["b10", 0, 2, 9, {"a": [0, 0, 1]}], ["eq", "29 + 1", 34]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {}], ["pv", ["Tens", "Ones"], [["3", "0"]], {}]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {}], ["eq", "30 = {b:thirty}", 38], ["opt", ["True", "False"], {}]]}]
  },
  "exit-0": {
+  "asks": {"n": 9, "8": "How do we write 53 in words?"},
   "goal": "We find: how many cubes, in numerals and in words.",
   "steps": [
    "Each full row is 10 cubes. Count the full rows in 10s.",
@@ -396,6 +406,7 @@
   "fill": ["36", "36"]
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "How many tens does 24 have?"},
   "goal": "We decide: which is forty-two?",
   "steps": [
    "forty is 4 tens.",
@@ -413,6 +424,7 @@
   "keep": [{"k": "gk", "p": [["t", "forty", "r"], ["b10", 0, 4, 0]]}, 0, {"k": "gk", "p": [["row", ["col", ["pv", ["Hundreds", "Tens", "Ones"], [["4", "0", "2"]], {}]], ["col", ["pv", ["Tens", "Ones"], [["2", "4"]], {"hl": 0}]]]]}, {"k": "gk", "p": [["b10", 0, 4, 2], ["opt", ["a) 402", ["b) 42", "now"], "c) 24"]]]}]
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "What is the word for 4 tens?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick 43. It has 4 tens and 3 ones.",
@@ -430,6 +442,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["43 = ?"]}]], "write": [{"k": "eq", "rows": ["43 = ?"]}, {"k": "eq", "rows": ["43 = ?"]}, {"k": "eq", "rows": ["43 = ?"]}, {"k": "eq", "rows": ["43 = forty-three", "46 = forty-six"]}]}
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Is five the right word for 5 tens?"},
   "goal": "We decide: is 57 written as five-seven?",
   "steps": [
    "57 is 5 tens and 7 ones.",
@@ -463,6 +476,7 @@
   "answer": "ninety-one = 91."
  },
  "pre-0": {
+  "asks": {"n": 3, "0": "Count to 9. What is the last word we say?"},
   "goal": "We find: 9 in words.",
   "steps": [
    "Count to 9: ... seven, eight, nine.",
@@ -477,6 +491,7 @@
   "answer": "9 in words is nine."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "How does the word for 17 start and end?"},
   "goal": "We find: 17 in words.",
   "steps": [
    "17 is 1 ten and 7 ones.",
@@ -557,6 +572,7 @@
   "pic": {"fp": "107hnd0", "first": true, "make": [["Build 49: 4 rods and 9 cubes.", {"k": "gk", "p": [["b10", 0, 4, 9, {"lab": "49"}]]}], ["Add 1 more cube. How many cubes now?", {"k": "gk", "p": [["b10", 0, 4, 9, {"a": [0, 0, 1]}]]}], ["Exchange 10 cubes for 1 rod. How many rods now?", {"k": "gk", "p": [["b10", 0, 4, 0, {"a": [0, 1, 0], "lab": "? tens"}]]}]], "see": [["Find 49 on the chart.", {"k": "gk", "p": [["hs", 31, 60, {"m": {"49": "r"}}]]}], ["Go to the next number. Which number is it?", {"k": "gk", "p": [["hs", 31, 60, {"m": {"49": "r", "50": "?"}}]]}], ["Read it in words. Say the tens names.", {"k": "gk", "p": [["trk", ["ten", "twenty", "thirty"], {}], ["trk", ["forty", "?"], {}]]}], ["So circle True or False. Write the number in words.", {"k": "gk", "p": [["hs", 31, 60, {"m": {"49": "r", "50": "?"}}], ["opt", ["True", "False"], {}]]}]], "write": [{"k": "gk", "p": [["hs", 31, 60, {"m": {"49": "r", "50": "b"}}]]}, {"k": "gk", "p": [["b10", 0, 4, 9, {"a": [0, 0, 1]}], ["eq", "9 ones + 1 = 10 ones = 1 ten", 30]]}, {"k": "gk", "p": [["b10", 0, 5, 0, {}], ["pv", ["Tens", "Ones"], [["5", "0"]], {}]]}, {"k": "gk", "p": [["hs", 31, 60, {"m": {"49": "r", "50": "b"}}], ["eq", "50 = {b:fifty}", 36]]}]}
  },
  "youdo-11": {
+  "asks": {"n": 4, "3": "How do we write twenty-three in digits?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Pick a tens word: twenty.",

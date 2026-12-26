@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 3, "1": "Count on from 50 dh. What numbers do you say?"},
   "goal": "We find: the total of 50 dh, 25 dh, 10 dh and 10 dh.",
   "steps": [
    "Start with the biggest coin: 50 dh.",
@@ -15,6 +16,7 @@
   "answer": "The total is 95 dh."
  },
  "pre-0": {
+  "asks": {"n": 4, "3": "80 is the tens part. How many ones does 84 have?"},
   "goal": "We find: 84 = 80 + ?",
   "steps": [
    "The whole is 84. One part is 80.",
@@ -31,6 +33,7 @@
   "answer": "84 = 80 + 4."
  },
  "pre-2": {
+  "asks": {"n": 2, "1": "1 ten is the same as how many ones?"},
   "goal": "We find: 1 ten = ? ones.",
   "steps": [
    "Look at 1 ten rod.",
@@ -46,6 +49,7 @@
   "answer": "1 ten = 10 ones."
  },
  "warm-1": {
+  "asks": {"n": 10, "3": "We have 300. What number is one ten more?"},
   "goal": "We find: the number for 3 hundreds, 4 tens, 2 ones.",
   "steps": [
    "Hundreds: 3. Tens: 4. Ones: 2.",

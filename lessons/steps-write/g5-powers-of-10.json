@@ -359,6 +359,7 @@
   "fill": ["4", "0", "0", "0", "314,000"]
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "How many places did the 9 move? Which way?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "63 × ? = 6,300: the digits moved 2 places left. × 100.",
@@ -461,6 +462,7 @@
   "makePics": [-1, [{"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 5, "Th": 2}]}, {"k": "eq", "rows": ["? × 100 = 52,000", "52,000 ÷ 100 = ?"]}], {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 5, "Th": 2}, {"H": 1, "T": 1}], "gone": {"TTh": 1, "Th": 1}}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 5, "Th": 2}, {"H": 5, "T": 2}], "gone": {"TTh": 5, "Th": 2}}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"H": 5, "T": 2}], "rows": ["???"]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["????", ["÷ 10", "306"]]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["306", ["× 10", "???_"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["306", ["× 10", "306?"]]}]
  },
  "youdo-7": {
+  "asks": {"n": 5, "2": "What do we do to 6 × 100 to get 6 × 1,000?"},
   "goal": "We find: why the 6 moves left in the pattern.",
   "steps": [
    "6 × 10 = 60. The 6 ones become 6 tens.",
@@ -580,6 +582,7 @@
   "fill": ["30"]
  },
  "youdo-9": {
+  "asks": {"n": 3, "1": "How many places did the digits move? Which way?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "7 × ? = 7,000: the 7 moved 3 places left. × 1,000.",
@@ -635,6 +638,7 @@
   "ask": "Hamad says: “× 10, then × 10 is × 20.” Circle True or False. {True|*False} // 26 × 10 × 10 = [2,600]"
  },
  "youdo-12": {
+  "asks": {"n": 4, "2": "What is 3,600 × 10? Is it less than 100,000?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Pick a number more than 1,000: 3,600.",

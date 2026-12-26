@@ -1,5 +1,6 @@
 {
  "wedo-3": {
+  "asks": {"n": 4, "2": "How can we write 100 dh in riyals?"},
   "goal": "We find: how much money in all.",
   "steps": [
    "Start with the biggest coin: 50 dh.",
@@ -16,6 +17,7 @@
   "answer": "The total is 160 dh, or QR 1 and 60 dh."
  },
  "ido-0": {
+  "asks": {"n": 3, "1": "How many dirhams are 4 notes of QR 1?"},
   "goal": "We find: QR 4 in dirhams.",
   "steps": [
    "QR 1 is 100 dh.",
@@ -46,6 +48,7 @@
   "answer": "QR 2 and 15 dh = 215 dh."
  },
  "ido-2": {
+  "asks": {"n": 3, "1": "How many riyals is 300 dh?"},
   "goal": "We find: 387 dh in riyals and dirhams.",
   "steps": [
    "Split 387: 300 dh + 87 dh.",
@@ -76,6 +79,7 @@
   "answer": "QR 3 and 65 dh = 365 dh."
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "How many riyals does 400 dh make?"},
   "goal": "We find: 405 dh in riyals and dirhams.",
   "steps": [
    "Split 405: 400 + 5.",
@@ -91,6 +95,7 @@
   "answer": "405 dh = QR 4 and 5 dh."
  },
  "wedo-2": {
+  "asks": {"n": 5, "2": "200 dh is how many riyals?"},
   "goal": "We find: the amount equal to 250 dh.",
   "steps": [
    "Split 250: 200 + 50.",
@@ -195,6 +200,7 @@
   "keep": [{"k": "bar", "rows": [{"parts": [[100, "QR 1", "b"], [100, "QR 1", "b"], [100, "QR 1", "b"], [100, "QR 1", "b"], [100, "QR 1", "b"], [100, "QR 1", "b"], [100, "QR 1", "b"], [45, "45 dh", "g"]], "under": [[0, 6, "7 × 100 = 700 dh"]]}]}, [{"k": "bar", "rows": [{"parts": [[700, "700 dh", "b"], [45, "45 dh", "g"]], "top": "?"}], "h": 210}, {"k": "eq", "rows": ["700 + 45 = 745"]}], [{"k": "bar", "rows": [{"parts": [[700, "700 dh", "b"], [45, "45 dh", "g"]], "top": "745 dh"}], "h": 210}, {"k": "eq", "rows": ["QR 7 and 45 dh = 745 dh"], "size": 32}]]
  },
  "exit-1": {
+  "asks": {"n": 3, "1": "We change 400 dh to riyals. What stays?"},
   "goal": "We find: 458 dh in riyals and dirhams.",
   "steps": [
    "Split 458: 400 + 58.",
@@ -227,6 +233,7 @@
   "answer": "QR 5 and 40 dh = 540 dh."
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "How many riyals is 700 dh?"},
   "goal": "We find: 724 dh in riyals and dirhams.",
   "steps": [
    "Split 724: 700 + 24.",
@@ -277,6 +284,7 @@
   "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", ["QR 12", ["100 dh + 20 dh", "now"], ["QR 1 and 20 dh", "now"], "QR 1 and 2 dh"], {"per": 2}], ["eq", "100 dh + 20 dh = {b:120 dh}", 28], ["eq", "QR 1 and 20 dh = {b:120 dh}", 28]]}]
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "How can we split 308 dh to find the riyals?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Make a number: 308.",
@@ -294,6 +302,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["308 dh = QR ? and ? dh"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["308 dh = QR ? and ? dh"]}], [{"k": "own"}, {"k": "eq", "rows": ["308 dh = QR ? and 8 dh"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["308 dh = QR 3 and 8 dh", "380 dh = QR 3 and 80 dh", "830 dh = QR 8 and 30 dh"]}]]}
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "How much do 2 coins of 50 dh make?"},
   "goal": "We find: how many dirhams make QR 1.",
   "steps": [
    "QR 1 is worth the same as 2 coins of 50 dh.",
@@ -323,6 +332,7 @@
   "answer": "9 × 6 = 54."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 68 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 6.",
@@ -341,6 +351,7 @@
   "answer": "68 rounds to 70."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "Has the short hand gone past 8 yet?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
@@ -357,6 +368,7 @@
   "answer": "The time is 7:45."
  },
  "pre-0": {
+  "asks": {"n": 3, "0": "522 is 500 and how many more?"},
   "goal": "We find: the missing part of 522.",
   "steps": [
    "522 is 500 and 22 more.",

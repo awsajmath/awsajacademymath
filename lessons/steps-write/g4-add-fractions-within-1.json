@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 6, "3": "Does 17 have any factors other than 1 and itself?"},
   "goal": "We decide: which number is prime?",
   "steps": [
    "A prime has exactly 2 factors: 1 and itself.",
@@ -346,6 +347,7 @@
   "answer": "524 − 187 = 337."
  },
  "warm-2": {
+  "asks": {"n": 4, "3": "Which fraction has more shaded parts?"},
   "goal": "We find: the sign between 5/8 and 3/8.",
   "steps": [
    "Draw 2 bars the same length, each in 8 equal parts.",

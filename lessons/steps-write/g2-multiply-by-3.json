@@ -16,6 +16,7 @@
   "answer": "50 − 20 = 30."
  },
  "warm-1": {
+  "asks": {"n": 9, "1": "We have 100. What do we count on next: tens or ones?"},
   "goal": "We find: the number for 1 hundred, 4 tens, 9 ones.",
   "steps": [
    "Hundreds: 1. Tens: 4. Ones: 9.",
@@ -30,6 +31,7 @@
   "answer": "The number is 149."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Start at 25. What do we say when we count on in 10s?"},
   "goal": "We find: the money: 25 dh, 10 dh, 10 dh, 10 dh.",
   "steps": [
    "Start with the coin worth the most: 25 dh.",
@@ -45,6 +47,7 @@
   "answer": "The money is 55 dirhams."
  },
  "warm-3": {
+  "asks": {"n": 5, "1": "Look at the short hand. Which hour has it gone past?"},
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way around: half past.",
@@ -77,6 +80,7 @@
   "answer": "The numbers are 6, 9, 12."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Do we count the groups or the counters?"},
   "goal": "We find: how many groups of 3?",
   "steps": [
    "Each group has 3 counters.",
@@ -135,6 +139,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "How can we write 8 boxes of 3 counters with ×?"},
   "goal": "We find: 8 boxes, 3 counters in each box. How many counters?",
   "steps": [
    "8 boxes. 3 counters in each box.",

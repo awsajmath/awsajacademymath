@@ -48,6 +48,7 @@
   "answer": "8 − 3 = 5."
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "Which is greater: 200 cm or 150 cm?"},
   "goal": "We decide: which is longer: 2 m or 150 cm?",
   "steps": [
    "1 m = 100 cm.",
@@ -63,6 +64,7 @@
   "answer": "2 m is longer than 150 cm."
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "How many strips did we count?"},
   "goal": "We find: how many tens make 100.",
   "steps": [
    "Split 1 hundred into tens. Each strip is 1 ten.",
@@ -77,6 +79,7 @@
   "answer": "10 tens make 100."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which part is missing: the hundreds or the tens?"},
   "goal": "We find: the missing part in 120 = 100 + ?.",
   "steps": [
    "Write 120 in a place value chart. Hundreds: 1. Tens: 2. Ones: 0.",
@@ -418,6 +421,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Can we make 1 hundred with 13 tens?"},
   "goal": "We find: 8 tens + 5 tens = ?",
   "steps": [
    "8 + 5 = 13.",
@@ -1356,6 +1360,7 @@
   ]
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "How much is 2 tens?"},
   "goal": "We find: why 325 = 300 + 20 + 5.",
   "steps": [
    "3 hundreds is 300.",

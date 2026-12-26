@@ -25,6 +25,7 @@
   }
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which way does the heavy side go?"},
   "goal": "We find: the heavier one.",
   "steps": [
    "Look at the balance.",
@@ -275,6 +276,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "Where does the line stop?"},
   "goal": "We find: the way from the school to the garden.",
   "steps": [
    "Look at the map.",
@@ -378,6 +380,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Where can we go next?"},
   "goal": "We find: one that works.",
   "steps": [
    "Put your finger on the school.",
@@ -423,6 +426,7 @@
   "note": "Any place on the map is a right answer for part 1."
  },
  "youdo-4": {
+  "asks": {"n": 3, "1": "What does the school building have?"},
   "goal": "We find: the school on the map.",
   "steps": [
    "Look at the map.",
@@ -525,6 +529,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "What is next to the shop?"},
   "goal": "We find: one that works.",
   "steps": [
    "Find an empty place on the map.",

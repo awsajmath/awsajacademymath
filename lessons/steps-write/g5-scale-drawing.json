@@ -44,6 +44,7 @@
   "answer": "30 ÷ 5 = 6."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "How many 2s in 12?"},
   "goal": "We find: how many squares for each side of a 12 cm square. 1 square = 2 cm.",
   "steps": [
    "Read the key: 1 square represents 2 cm.",
@@ -75,6 +76,7 @@
   "answer": "30 ÷ 3 = 10. 6 ÷ 3 = 2. 10 squares by 2 squares."
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "How many 5s in 15?"},
   "goal": "We find: how many squares for each side of a 15 cm square. 1 square = 5 cm.",
   "steps": [
    "Read the key: 1 square represents 5 cm.",
@@ -90,6 +92,7 @@
   "answer": "15 ÷ 5 = 3. 3 squares on each side."
  },
  "youdo-3": {
+  "asks": {"n": 5, "2": "A is 2 by 1. D is 4 by 1. Did both sides change?"},
   "goal": "We decide: which shapes are scale drawings of A?",
   "steps": [
    "A is 2 by 1. B is 4 by 2: both sides × 2. Yes.",
@@ -249,6 +252,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "1 square is 2 m. How much of a square is 1 m?"},
   "goal": "We decide: is it true that a 3 m wall cannot be drawn?",
   "steps": [
    "1 square is 2 m.",
@@ -281,6 +285,7 @@
   "fill": ["1 1/2"]
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Count along the red line. How many squares?"},
   "goal": "We find: how many squares long the rectangle is.",
   "steps": [
    "Look at the red line. It is the long side.",
@@ -510,6 +515,7 @@
   "answer": "20 ÷ 4 = 5. 8 ÷ 4 = 2. 5 squares by 2 squares."
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "From A to B, did the width and the height both change?"},
   "goal": "We decide: is B a scale drawing of A?",
   "steps": [
    "Count the squares. A is 2 wide and 2 tall. B is 2 wide and 4 tall.",

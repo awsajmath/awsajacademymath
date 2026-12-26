@@ -14,6 +14,7 @@
   "answer": "8 + 2 = 10."
  },
  "warm-1": {
+  "asks": {"n": 8, "6": "How many ones are there after the 4 tens?"},
   "goal": "We find: the number the tens and ones show.",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40.",
@@ -30,6 +31,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Which is less: 6 tens or 7 tens?"},
   "goal": "We find: <, > or = for 67 and 76.",
   "steps": [
    "Compare the tens first: 6 and 7.",
@@ -182,6 +184,7 @@
     ["So add 1 and 3. Write how many faces.", [{"k": "grid", "noax": true, "x": [-1, 15], "y": [0, 7], "polys": [{"p": [[0.0, 1.67], [4.01, 0.8], [4.41, 2.3]], "c": "n", "dash": 1}, {"p": [[0.0, 1.67], [4.41, 2.3], [2.81, 5.8]], "c": "n", "dash": 1}, {"p": [[4.01, 0.8], [4.41, 2.3], [2.81, 5.8]], "c": "o"}, {"p": [[0.0, 1.67], [4.01, 0.8], [2.81, 5.8]], "c": "o"}, {"p": [[8, 3.46], [12, 3.46], [10, 0]], "c": "r"}, {"p": [[6, 0], [10, 0], [8, 3.46]], "c": "g"}, {"p": [[10, 0], [14, 0], [12, 3.46]], "c": "g"}, {"p": [[8, 3.46], [12, 3.46], [10, 6.92]], "c": "g"}]}, {"k": "eq", "rows": ["1 + 3 = ?"]}]]]}
  },
  "youdo-3": {
+  "asks": {"n": 5, "2": "How many faces does a rectangular prism have?"},
   "goal": "We decide: is a cube the only shape with 6 faces?",
   "steps": [
    "A cube has 6 faces.",
@@ -200,6 +203,7 @@
   "keep": [{"k": "gk", "p": [["row", ["sol", "cube", "cube"], ["sol", "cuboid", "this box"], {"gap": 70}], ["opt", ["Yes", "No"], {}]]}, {"k": "gk", "p": [["sol", "cube", "cube: 6 faces"]]}, {"k": "gk", "p": [["sol", "cuboid", "rectangular prism"]]}, {"k": "gk", "p": [["row", ["sol", "cuboid", null], ["tbl", [["Faces", "How many"], ["front and back", "2"], ["top and bottom", "2"], ["left and right", "2"]]]]]}, {"k": "gk", "p": [["row", ["sol", "cube", "6 faces"], ["sol", "cuboid", "6 faces"], {"gap": 70}]]}, {"k": "gk", "p": [["row", ["sol", "cube", "cube: 6"], ["sol", "cuboid", "prism: 6"], {"gap": 70}], ["opt", ["Yes", "No"], {}]]}]
  },
  "youdo-6": {
+  "asks": {"n": 5, "3": "Which shape are all the faces of E? How many?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "A has only squares. C has circles.",
@@ -219,6 +223,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["B: ? faces · D: ? faces · E: ? faces"]}]]], "write": [[{"k": "own", "marks": [["ring", 8.9, 6.7, 110.1, 163.3], ["ring", 264.5, 6.7, 110.1, 163.3]]}, {"k": "eq", "rows": ["B: ? faces · D: ? faces · E: ? faces"]}], [{"k": "own", "marks": [["ring", 130, 4, 124, 168, "r"], ["t", 192, 214, "5", "r", 36]]}, {"k": "eq", "rows": ["B: ? faces · D: ? faces · E: ? faces"]}], [{"k": "own", "marks": [["ring", 130, 4, 124, 168, "r"], ["t", 192, 214, "5", "r", 36], ["ring", 386, 4, 124, 168, "r"], ["t", 448, 214, "5", "r", 36]]}, {"k": "eq", "rows": ["B: ? faces · D: ? faces · E: ? faces"]}], [{"k": "own", "marks": [["ring", 130, 4, 124, 168, "r"], ["t", 192, 214, "5", "r", 36], ["ring", 386, 4, 124, 168, "r"], ["t", 448, 214, "5", "r", 36], ["ring", 514, 4, 124, 168, "r"], ["t", 576, 214, "4", "r", 36]]}, {"k": "eq", "rows": ["B: ? faces · D: ? faces · E: ? faces"]}], [{"k": "own", "marks": [["ring", 130, 4, 124, 168, "r"], ["t", 192, 214, "5", "r", 36], ["ring", 386, 4, 124, 168, "r"], ["t", 448, 214, "5", "r", 36], ["ring", 514, 4, 124, 168, "r"], ["t", 576, 214, "4", "r", 36]]}, {"k": "eq", "rows": ["B: 5 faces · D: 5 faces · E: 4 faces"]}]]}
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Are all the faces of B squares?"},
   "goal": "We find: the cube.",
   "steps": [
    "All the faces of a cube are squares.",
@@ -241,6 +246,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "How many sides does B have?"},
   "goal": "We find: the hexagon.",
   "steps": [
    "A hexagon has 6 sides.",
@@ -264,6 +270,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 2, "1": "Count each side once. How many sides are there?"},
   "goal": "We find: how many sides a pentagon has.",
   "steps": [
    "Touch each side once.",
@@ -315,6 +322,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "What shape are the faces between the 2 ends?"},
   "goal": "We find: the 2D shapes on the prism.",
   "steps": [
    "The 2 ends are triangles.",
@@ -380,6 +388,7 @@
   "fill": ["2", "1"]
  },
  "wedo-3": {
+  "asks": {"n": 3, "2": "Which shape has just 1 circle face?"},
   "goal": "We find: the shape with 1 curved surface and 1 circle face.",
   "steps": [
    "A is a ball. It has 0 circle faces.",
@@ -442,6 +451,7 @@
   "fill": ["6", "5", "6", "5"]
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Which shape has 1 circle face and a point?"},
   "boxes": ["C", "A", "B"],
   "goal": "We find: the letter for each card.",
   "steps": [
@@ -474,6 +484,7 @@
   "fill": ["C", "A", "B"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Which shape has 5 faces?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "A cube has 6 faces.",
@@ -491,6 +502,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["cube + ? = 11 faces"]}]], "write": [{"k": "eq", "rows": ["cube + ? = 11 faces"]}, {"k": "eq", "rows": ["cube + ? = 11 faces"]}, {"k": "eq", "rows": ["cube + square-based pyramid = 11 faces"]}, {"k": "eq", "rows": ["cube + square-based pyramid = 11 faces", "rectangular prism + triangular prism = 11 faces"]}]}
  },
  "exit-1": {
+  "asks": {"n": 3, "2": "How many faces are 1 square and 4 triangles?"},
   "goal": "We decide: does a square-based pyramid have 4 faces?",
   "steps": [
    "The bottom is 1 square. It is a face too.",
@@ -525,6 +537,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "Is the curved surface of the cylinder a face?"},
   "boxes": ["6", "2"],
   "goal": "We find: how many faces each shape has.",
   "steps": [
@@ -542,6 +555,7 @@
   "keep": [{"k": "own", "marks": [["ring", 392, 45, 140, 58], ["t", 462, 71, "flat", "k", 26]]}, [{"k": "own", "h": 250, "marks": [["t", 132, 199, "1", "k", 36], ["t", 227, 199, "2", "k", 36], ["t", 154, 148, "3", "k", 36], ["ring", 42, 100, 226, 172]]}, {"k": "gk", "p": [["t", "top and bottom: 2", "k", 24], ["t", "front and back: 2", "k", 24], ["t", "the 2 sides: 2", "k", 24]]}], {"k": "own", "marks": [["ring", 375, 36, 175, 238], ["t", 462, 71, "1", "k", 36], ["t", 462, 243, "2", "k", 36], ["t", 462, 165, "curved", "k", 28]]}, [{"k": "own", "marks": [["t", 154, 75, "6 faces", "b", 34], ["t", 462, 165, "2 faces", "b", 34]]}]]
  },
  "youdo-8": {
+  "asks": {"n": 3, "1": "Are all the faces of B squares?"},
   "goal": "We find: the shape with 6 faces that are all squares.",
   "steps": [
    "A is a pyramid. It has 1 square face and 4 triangle faces.",
@@ -559,6 +573,7 @@
   "ask": "6 faces. All the faces are squares. Which shape? {A|B|*C}"
  },
  "youdo-9": {
+  "asks": {"n": 3, "1": "Is the side flat or curved?"},
   "goal": "We find: how many flat faces and curved surfaces.",
   "steps": [
    "The bottom is flat. The top is a point.",

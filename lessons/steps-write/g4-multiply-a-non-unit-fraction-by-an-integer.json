@@ -30,6 +30,7 @@
   "answer": "8 × 7 = 56."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 2. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4,628 rounded to the nearest hundred.",
   "steps": [
    "Circle the hundreds digit: 6.",
@@ -321,6 +322,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "How much is 5 groups of 2⁄11?"},
   "goal": "We decide: is each sentence true or false?",
   "steps": [
    "3/5 × 2: multiply the top number. 3 × 2 = 6. It is 6/5, not 6/10. False.",

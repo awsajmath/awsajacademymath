@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 3, "1": "Which is greater: 2 tens or 1 ten?"},
   "goal": "We find: <, > or = for 24 and 18.",
   "steps": [
    "Compare the tens: 2 and 1.",
@@ -47,6 +48,7 @@
   "answer": "Shape B has the greater area (10)."
  },
  "wedo-0": {
+  "asks": {"n": 3, "1": "Shape B has 2 rows of 4. What is its area?"},
   "boxes": ["9", "8", ">"],
   "goal": "We find: each area, then <, > or =.",
   "steps": [
@@ -63,6 +65,7 @@
   "answer": "A > B (9 > 8)."
  },
  "wedo-1": {
+  "asks": {"n": 3, "2": "A and B look different. Are their areas equal?"},
   "boxes": ["12", "12", "="],
   "goal": "We find: each area, then <, > or =.",
   "steps": [
@@ -95,6 +98,7 @@
   "answer": "The order is C, A, B."
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "Which is more: 6 squares or 8 squares?"},
   "goal": "We find: the shape with the greater area.",
   "steps": [
    "Shape A: 2 rows of 3. Count in 3s: 3, 6. A is 6.",
@@ -159,6 +163,7 @@
   "keep": [{"k": "own", "marks": [["t", 49, 19, "3", "k", 30], ["t", 49, 49, "6", "k", 30], ["t", 49, 79, "9", "k", 30]]}, {"k": "own", "marks": [["t", 49, 19, "3", "k", 30], ["t", 49, 49, "6", "k", 30], ["t", 49, 79, "9", "k", 30], ["t", 157, 19, "4", "k", 30], ["t", 157, 49, "3", "k", 30]]}, [{"k": "own", "h": 250}, {"k": "eq", "rows": ["9 [>] 7", "A [>] B"]}]]
  },
  "exit-1": {
+  "asks": {"n": 3, "1": "Shape B has 3 rows of 3. How many squares?"},
   "goal": "We find: the shape with the greater area.",
   "steps": [
    "Shape A: count the squares: 8.",
@@ -176,6 +181,7 @@
   "keep": [{"k": "own", "marks": [["t", 15, 15, "1", "k", 20], ["t", 37, 15, "2", "k", 20], ["t", 59, 15, "3", "k", 20], ["t", 81, 15, "4", "k", 20], ["t", 103, 15, "5", "k", 20], ["t", 125, 15, "6", "k", 20], ["t", 147, 15, "7", "k", 20], ["t", 169, 15, "8", "k", 20]]}, {"k": "own", "marks": [["t", 15, 15, "1", "k", 20], ["t", 37, 15, "2", "k", 20], ["t", 59, 15, "3", "k", 20], ["t", 81, 15, "4", "k", 20], ["t", 103, 15, "5", "k", 20], ["t", 125, 15, "6", "k", 20], ["t", 147, 15, "7", "k", 20], ["t", 169, 15, "8", "k", 20], ["t", 261, 15, "3", "k", 22], ["t", 261, 37, "6", "k", 22], ["t", 261, 59, "9", "k", 22]]}, [{"k": "own", "h": 220, "marks": [["ring", 240, 80, 42, 36]]}, {"k": "eq", "rows": ["9 [>] 8"]}]]
  },
  "youdo-2": {
+  "asks": {"n": 3, "2": "Which area is less: 10 or 12?"},
   "boxes": ["10", "12", "<"],
   "goal": "We find: each area, then <, > or =.",
   "steps": [
@@ -285,6 +291,7 @@
   "answer": "40 × 2 = 80."
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Which bar is the shortest: 15, 9 or 12?"},
   "goal": "We find: the order of 15, 9 and 12, smallest first.",
   "steps": [
    "Draw a bar for each number. The shortest bar is the smallest number.",
@@ -300,6 +307,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["bar", [["9", [[9, "9", "b"]]], ["12", [[12, "12", "g"]]], ["15", [[15, "15", "r"]]]], {}]]}]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "A covers 7 squares. How many does B cover?"},
   "goal": "We decide: is Rashid right that the longer shape has the greater area?",
   "steps": [
    "A is 1 row of 7. A covers 7 squares.",
@@ -330,6 +338,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "How many squares can go in each row of A?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw B with 3 rows of 3. The area is 9.",
@@ -347,6 +356,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A = ? squares B = 9 squares"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A = ? squares B = 9 squares"]}], [{"k": "own"}, {"k": "eq", "rows": ["A = ? squares B = 9 squares"]}], {"k": "own"}, [{"k": "own", "marks": [["fill", 93.125, 44.25, 247.5, 82.5, "y"], ["path", "M93.12 44.25h247.5v82.5h-247.5z", "r"], ["t", 216.875, 85.5, "A = 12", "k", 26], ["fill", 93.125, 168.0, 123.75, 123.75, "y"], ["path", "M93.12 168h123.75v123.75h-123.75z", "r"], ["t", 155.0, 229.875, "B = 9", "k", 26]]}, {"k": "eq", "rows": ["A = 12 squares B = 9 squares"]}]]}
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Which shape has more squares: A or B?"},
   "goal": "We decide: is each sentence about A and B true or false?",
   "steps": [
    "A has 6 squares. The first sentence is true.",

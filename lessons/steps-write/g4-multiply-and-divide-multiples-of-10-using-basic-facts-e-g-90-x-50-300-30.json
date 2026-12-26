@@ -18,6 +18,7 @@
   "answer": "10 × 45 = 450."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which is less: 0 hundreds or 9 hundreds?"},
   "goal": "We find: <, > or = for 45,099 and 45,909.",
   "steps": [
    "The ten thousands and thousands are the same. Compare the hundreds: 0 and 9.",

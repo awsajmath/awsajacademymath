@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 7, "6": "How many sides did we count?"},
   "goal": "We find: how many sides a pentagon has.",
   "steps": [
    "Put a dot on the side you start on.",
@@ -265,6 +266,7 @@
   "answer": "3 3/8 pies"
  },
  "pre-2": {
+  "asks": {"n": 4, "3": "How many bars do 8 fourths fill?"},
   "goal": "We find: how many wholes are in 8 fourths.",
   "steps": [
    "There are 8 fourths. 4 fourths make 1 whole.",
@@ -281,6 +283,7 @@
   "answer": "8 fourths = 2 wholes."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Is the coin riyals or dirhams?"},
   "goal": "We find: how much money there is.",
   "steps": [
    "The note is riyals. Read it first.",

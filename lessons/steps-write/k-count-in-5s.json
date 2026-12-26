@@ -75,6 +75,7 @@
   "box": ["10", "15"]
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "How many rows are there?"},
   "goal": "We find: how many counters?",
   "steps": [
    "Each row has 5 counters.",
@@ -156,6 +157,7 @@
   "answer": "False. After 15 comes 20."
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "What is 5 more than 5?"},
   "goal": "We find: the fingers, counting in 5s.",
   "steps": [
    "Each hand has 5 fingers.",
@@ -202,6 +204,7 @@
   "answer": "The missing numbers are 20 and 25."
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "Count 5 rows in 5s. How many?"},
   "goal": "We find: how many counters?",
   "steps": [
    "Each row has 5 counters.",
@@ -235,6 +238,7 @@
   "answer": "The missing numbers are 20 and 30."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "3 rings of 5. How many apples?"},
   "goal": "We find: how many apples?",
   "steps": [
    "Each ring has 5 apples.",
@@ -284,6 +288,7 @@
   "fill": ["40", "35"]
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "Do we say 23 or 34?"},
   "goal": "We decide: which number do we say when we count in 5s?",
   "steps": [
    "Count in 5s: 5, 10, 15, 20, 25, 30, 35.",
@@ -300,6 +305,7 @@
   "answer": "We say 30, so the answer is b) 30."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "What is 5 more than 15?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Start with 15.",
@@ -317,6 +323,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["15, ?, ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["15, ?, ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["15, 20, ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["15, 20, 25", "20, 25, 30"]}]]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "What is 5 more than 20?"},
   "goal": "We find: how many fingers on 5 hands?",
   "steps": [
    "Each hand has 5 fingers.",
@@ -347,6 +354,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "How many rings are there?"},
   "goal": "We find: how many stars?",
   "steps": [
    "Each ring has 5 stars.",
@@ -363,6 +371,7 @@
   "answer": "There are 20 stars in all."
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Which shape has 3 straight sides?"},
   "goal": "We find: which shape is the triangle.",
   "steps": [
    "Look at each shape.",
@@ -379,6 +388,7 @@
   "answer": "The triangle is in the middle."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Count on from 5. Where do we stop?"},
   "goal": "We find: how many dots?",
   "steps": [
    "The top row is full: 5.",
@@ -394,6 +404,7 @@
   "answer": "There are 10 dots. The frame is full."
  },
  "warm-2": {
+  "asks": {"n": 5, "2": "How many dots have no partner?"},
   "goal": "We decide: which number is greater, 17 or 13.",
   "steps": [
    "Line up 17 dots and 13 dots, one under the other.",
@@ -411,6 +422,7 @@
   "answer": "17 is greater than 13. Circle 17."
  },
  "pre-0": {
+  "asks": {"n": 4, "3": "How many fingers with the thumb?"},
   "goal": "We find: how many fingers are on 1 hand.",
   "steps": [
    "Hold up 1 hand.",
@@ -434,6 +446,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "What is 5 more than 20?"},
   "goal": "We decide: is Jassim right?",
   "steps": [
    "Count in 5s: 10, 15, 20.",
@@ -452,6 +465,7 @@
   "ask": "Jassim counts in 5s: 10, 15, 20, 24. Circle True or False: Jassim is right. // {True|*False}"
  },
  "youdo-9": {
+  "asks": {"n": 3, "1": "How many fingers are on 3 hands?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 3 hands.",

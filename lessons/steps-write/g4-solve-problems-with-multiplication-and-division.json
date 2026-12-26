@@ -187,6 +187,7 @@
   "answer": "6 × 3 = 18, 18 × 24 = 432 bottles."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 3,482 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 4.",
@@ -237,6 +238,7 @@
   "answer": "24 × 7 = 168. There are 168 eggs."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "50 is 3 more than 47. How must 38 change?"},
   "goal": "We find: the missing number in 47 + 38 = 50 + ?.",
   "steps": [
    "50 is 3 more than 47.",

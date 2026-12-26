@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 4, "2": "Which parts are smaller: tenths or eighths?"},
   "goal": "We decide: < or > for each pair of fractions.",
   "steps": [
    "Same whole: more equal parts means smaller parts.",
@@ -19,6 +20,7 @@
   "keep": [{"k": "frac", "items": [[1, 7, "1/7", "r"], [1, 8, "1/8", "b"], [1, 10, "1/10", "g"]]}, [{"k": "frac", "items": [[1, 7, "1/7", "r"], [1, 8, "1/8", "b"]]}, {"k": "eq", "rows": ["1/7 > 1/8"]}], [{"k": "frac", "items": [[1, 10, "1/10", "r"], [1, 8, "1/8", "b"]]}, {"k": "eq", "rows": ["1/10 < 1/8"]}], {"k": "own", "marks": [["t", 113, 61, ">", "b", 44], ["t", 117, 199, "<", "b", 44]]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Which part is smallest: with the most or fewest equal parts?"},
   "goal": "We find: the order of the fractions from smallest to greatest.",
   "steps": [
    "All the numerators (top numbers) are 1.",
@@ -34,6 +36,7 @@
   "answer": "From smallest to greatest, the order is 1/9, 1/7, 1/3, 1/2."
  },
  "ido-0": {
+  "asks": {"n": 5, "3": "Does a bar with more equal parts have bigger or smaller parts?"},
   "goal": "We decide: < or > to compare 1/6 and 1/5.",
   "steps": [
    "Check: the 2 bars are the same length.",
@@ -51,6 +54,7 @@
   "answer": "1/6 < 1/5 (1/6 is less than 1/5)."
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "Which parts are smaller: fourths or thirds?"},
   "goal": "We decide: < or > to compare 1/4 and 1/3.",
   "steps": [
    "Check: same whole, the bars are the same length.",
@@ -68,6 +72,7 @@
   "answer": "1/4 < 1/3 (1/4 is less than 1/3)."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "How many parts are shaded? Where do we write that number?"},
   "goal": "We find: what fraction is shaded.",
   "steps": [
    "Count all the equal parts: 4.",
@@ -84,6 +89,7 @@
   "answer": "1/4 (one fourth) is shaded."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Count the spaces. How many are there?"},
   "goal": "We find: how many equal parts the bar is split into.",
   "steps": [
    "Touch each part. Count the spaces, not the lines.",
@@ -99,6 +105,7 @@
   "answer": "The bar is split into 6 equal parts."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Which parts are smaller: sevenths or fifths?"},
   "goal": "We decide: < or > to compare the bars.",
   "steps": [
    "Check: the 2 bars are the same length.",
@@ -115,6 +122,7 @@
   "answer": "1/7 < 1/5 (1/7 is less than 1/5)."
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "Which shaded part is longer: 1⁄2 or 1⁄4?"},
   "goal": "We decide: < or > between 1/2 and 1/4.",
   "steps": [
    "Shade 1 part of the halves bar: 1/2.",
@@ -145,6 +153,7 @@
   "fill": [">"]
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Which parts are bigger: eighths or thirds?"},
   "goal": "We decide: is it true that 1/8 is greater than 1/3?",
   "steps": [
    "The denominator (bottom number) tells how many equal parts the whole has.",
@@ -190,6 +199,7 @@
   "answer": "From greatest to smallest, the order is 1/2, 1/4, 1/6, 1/10."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Which parts are bigger: thirds or sixths?"},
   "goal": "We decide: < or > to compare the bars.",
   "steps": [
    "Look at the shaded parts, not the numbers.",
@@ -205,6 +215,7 @@
   "answer": "1/3 > 1/6 (1/3 is greater than 1/6)."
  },
  "youdo-1": {
+  "asks": {"n": 5, "2": "Which parts are smaller: ninths or fourths?"},
   "goal": "We decide: < or > to compare the bars.",
   "steps": [
    "Look at the shaded parts.",
@@ -221,6 +232,7 @@
   "answer": "1/9 < 1/4 (1/9 is less than 1/4)."
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "Which parts are smaller: fifths or eighths?"},
   "goal": "We decide: < or > for each pair.",
   "steps": [
    "The greater the denominator (bottom number), the smaller the fraction.",
@@ -238,6 +250,7 @@
   "answer": "1/5 > 1/8 and 1/10 < 1/7."
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "Which parts are smaller: twelfths or elevenths?"},
   "goal": "We decide: which fraction is greater, 1/12 or 1/11.",
   "steps": [
    "Compare the denominators (bottom numbers): 12 and 11.",
@@ -267,6 +280,7 @@
   "answer": "From smallest to greatest, the order is 1/9, 1/7, 1/5, 1/2."
  },
  "youdo-5": {
+  "asks": {"n": 6, "2": "Are sixths smaller or bigger parts than fourths?"},
   "goal": "We find: all the fractions that are less than 1/4.",
   "steps": [
    "Less than 1/4 means more than 4 equal parts.",
@@ -323,6 +337,7 @@
   "note": "Two answers are right: 6 or 7."
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Which bar has smaller parts: 10 parts or 6 parts? Why?"},
   "goal": "We find: why Mo is wrong that 1/10 is greater than 1/6.",
   "steps": [
    "Look at the 2 bars. They are the same length.",
@@ -369,6 +384,7 @@
   "answer": "9 + 7 = 16."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Start at 50. What do we say as we add each coin?"},
   "goal": "We find: the total of 50 dh, 10 dh, 10 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 50 dh.",
@@ -384,6 +400,7 @@
   "answer": "The total is 75 dirhams."
  },
  "pre-1": {
+  "asks": {"n": 2, "1": "Which sign shows that 5 kg is more than 2 kg?"},
   "goal": "We find: <, > or = for 5 kg and 2 kg.",
   "steps": [
    "5 is greater than 2.",
@@ -397,6 +414,7 @@
   "answer": "5 kg > 2 kg."
  },
  "warm-2": {
+  "asks": {"n": 11, "3": "We have 300. What do we say when we add a ten?"},
   "goal": "We find: the number for 3 hundreds, 5 tens, 2 ones.",
   "steps": [
    "Hundreds: 3. Tens: 5. Ones: 2.",
@@ -428,6 +446,7 @@
   "answer": "63 − 28 = 35."
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Do smaller parts have a bigger or smaller denominator?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "The first fraction is smaller than 1 fifth.",

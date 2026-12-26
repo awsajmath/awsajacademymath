@@ -15,6 +15,7 @@
   "answer": "Half of 70 is 35."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Count on from 25 dh. What numbers do you say?"},
   "goal": "We find: the total of 25 dh, 25 dh, 10 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
@@ -45,6 +46,7 @@
   "answer": "2 × 8 = 16."
  },
  "warm-2": {
+  "asks": {"n": 4, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
@@ -61,6 +63,7 @@
   "answer": "The time is 7:45."
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "How many equal gaps are there?"},
   "goal": "We find: the fraction for each interval.",
   "steps": [
    "Count the intervals: the gaps from one mark to the next. Touch each one.",
@@ -78,6 +81,7 @@
   "keep": [{"k": "own", "marks": [["path", "M37,30 Q74,-6 111,30", "r"], ["path", "M117,30 Q154,-6 191,30", "b"], ["path", "M197,30 Q234,-6 271,30", "g"], ["path", "M277,30 Q314,-6 351,30", "o"], ["t", 74, 62, "1", "b", 26], ["t", 154, 62, "2", "b", 26], ["t", 234, 62, "3", "b", 26], ["t", 314, 62, "4", "b", 26]], "crop": [0, -6, 388, 112]}, [{"k": "own", "marks": [["path", "M37,30 Q74,-6 111,30", "r"], ["path", "M117,30 Q154,-6 191,30", "b"], ["path", "M197,30 Q234,-6 271,30", "g"], ["path", "M277,30 Q314,-6 351,30", "o"], ["t", 74, 62, "1", "b", 26], ["t", 154, 62, "2", "b", 26], ["t", 234, 62, "3", "b", 26], ["t", 314, 62, "4", "b", 26]], "crop": [0, -6, 388, 112]}, {"k": "bar", "rows": [{"n": [4, 1, "", "y"], "top": "1 whole"}]}], {"k": "own", "marks": [["path", "M37,30 Q74,-6 111,30", "r"], ["path", "M117,30 Q154,-6 191,30", "b"], ["path", "M197,30 Q234,-6 271,30", "g"], ["path", "M277,30 Q314,-6 351,30", "o"], ["t", 74, 62, "1/4", "b", 26], ["t", 154, 62, "1/4", "b", 26], ["t", 234, 62, "1/4", "b", 26], ["t", 314, 62, "1/4", "b", 26]], "crop": [0, -6, 388, 112]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Are the lines at 0 and 1 inside lines?"},
   "goal": "We find: how many lines go inside 0 and 1.",
   "steps": [
    "Draw a line from 0 to 1 with 5 equal intervals.",
@@ -289,6 +293,7 @@
   }
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "Which lines are there already?"},
   "goal": "We find: how many lines Jaber draws inside 0 and 1 for 4 equal parts.",
   "steps": [
    "Draw 4 equal parts from 0 to 1.",
@@ -320,6 +325,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "How many gaps from 0 is 1⁄6?"},
   "goal": "We find: the letter at 1/6.",
   "steps": [
    "The line has 6 equal gaps. Each gap is 1/6.",
@@ -350,6 +356,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "How many gaps from 0 is 1⁄5?"},
   "goal": "We find: the letter at 1/5.",
   "steps": [
    "The line has 5 equal gaps. Each gap is 1/5.",
@@ -380,6 +387,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Are the 4 gaps equal?"},
   "goal": "We decide: is each interval 1/4?",
   "steps": [
    "The line has 4 gaps.",
@@ -410,6 +418,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "3": "There are 4 equal gaps. What fraction is each interval?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick 4 equal parts.",
@@ -427,6 +436,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? lines inside make 4 equal parts. Each interval is 1/4."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? lines inside make 4 equal parts. Each interval is 1/4."]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["line", 180.0, 53, 180.0, 87, "r"], ["line", 320.0, 53, 320.0, 87, "r"], ["line", 460.0, 53, 460.0, 87, "r"], ["t", 110.0, 18.16, 1, "r", 22], ["path", "M98.96 34h22.08", "r"], ["t", 110.0, 51.16, 4, "r", 22], ["t", 250.0, 18.16, 1, "r", 22], ["path", "M238.96 34h22.08", "r"], ["t", 250.0, 51.16, 4, "r", 22], ["t", 390.0, 18.16, 1, "r", 22], ["path", "M378.96 34h22.08", "r"], ["t", 390.0, 51.16, 4, "r", 22], ["t", 530.0, 18.16, 1, "r", 22], ["path", "M518.96 34h22.08", "r"], ["t", 530.0, 51.16, 4, "r", 22], ["line", 152.0, 193, 152.0, 227, "b"], ["line", 264.0, 193, 264.0, 227, "b"], ["line", 376.0, 193, 376.0, 227, "b"], ["line", 488.0, 193, 488.0, 227, "b"], ["t", 96.0, 158.16, 1, "b", 22], ["path", "M84.96 174h22.08", "b"], ["t", 96.0, 191.16, 5, "b", 22], ["t", 208.0, 158.16, 1, "b", 22], ["path", "M196.96 174h22.08", "b"], ["t", 208.0, 191.16, 5, "b", 22], ["t", 320.0, 158.16, 1, "b", 22], ["path", "M308.96 174h22.08", "b"], ["t", 320.0, 191.16, 5, "b", 22], ["t", 432.0, 158.16, 1, "b", 22], ["path", "M420.96 174h22.08", "b"], ["t", 432.0, 191.16, 5, "b", 22], ["t", 544.0, 158.16, 1, "b", 22], ["path", "M532.96 174h22.08", "b"], ["t", 544.0, 191.16, 5, "b", 22]]}, {"k": "eq", "rows": ["3 lines inside make 4 equal parts. Each interval is 1/4.", "4 lines inside make 5 equal parts. Each interval is 1/5."]}]]}
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "How many lines do we draw to make 4 parts?"},
   "goal": "We find: where to draw the lines for 4 equal parts.",
   "steps": [
    "The dots cut the line into 4 equal gaps.",
@@ -494,6 +504,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Are the 5 gaps equal?"},
   "goal": "We decide: is each interval 1/5?",
   "steps": [
    "The line has 5 gaps.",
@@ -511,6 +522,7 @@
   "pic": {"fp": "5ydlov", "make": [["Fold a paper strip into 5 equal parts. Each part is 1/5.", {"k": "bar", "rows": [{"n": [5, 64, "1/5", "y"]}]}], ["Lay the strip over the line, from 0 to 1.", {"k": "own", "marks": [["fill", 34.0, 1, 64.0, 14, "y"], ["fill", 98.0, 1, 64.0, 14, "y"], ["fill", 162.0, 1, 64.0, 14, "y"], ["fill", 226.0, 1, 64.0, 14, "y"], ["fill", 290.0, 1, 64.0, 14, "y"], ["line", 34.0, 1, 34.0, 15, "n"], ["line", 98.0, 1, 98.0, 15, "n"], ["line", 162.0, 1, 162.0, 15, "n"], ["line", 226.0, 1, 226.0, 15, "n"], ["line", 290.0, 1, 290.0, 15, "n"], ["line", 354.0, 1, 354.0, 15, "n"]]}], ["Look at each fold. Is there a mark under it?", {"k": "own", "marks": [["fill", 34.0, 1, 64.0, 14, "y"], ["fill", 98.0, 1, 64.0, 14, "y"], ["fill", 162.0, 1, 64.0, 14, "y"], ["fill", 226.0, 1, 64.0, 14, "y"], ["fill", 290.0, 1, 64.0, 14, "y"], ["line", 34.0, 1, 34.0, 15, "n"], ["line", 98.0, 1, 98.0, 15, "n"], ["line", 162.0, 1, 162.0, 15, "n"], ["line", 226.0, 1, 226.0, 15, "n"], ["line", 290.0, 1, 290.0, 15, "n"], ["line", 354.0, 1, 354.0, 15, "n"], ["line", 98.0, 1, 98.0, 58, "r"], ["line", 162.0, 1, 162.0, 58, "r"], ["line", 226.0, 1, 226.0, 58, "r"], ["line", 290.0, 1, 290.0, 58, "r"]]}]], "see": [["Look at the line from 0 to 1. Number the gaps. There are 5 gaps.", {"k": "own", "marks": [["t", 61.2, 78, "1", "o", 30], ["t", 136.4, 78, "2", "o", 30], ["t", 200.4, 78, "3", "o", 30], ["t", 242.0, 78, "4", "o", 30], ["t", 310.8, 78, "5", "o", 30]], "crop": [0, -54, 388, 152]}], ["1/5 means 1 of 5 equal parts. Draw a bar with 5 equal parts above the line.", {"k": "own", "marks": [["t", 61.2, 78, "1", "o", 30], ["t", 136.4, 78, "2", "o", 30], ["t", 200.4, 78, "3", "o", 30], ["t", 242.0, 78, "4", "o", 30], ["t", 310.8, 78, "5", "o", 30], ["fill", 34, -44, 64, 40, "o"], ["path", "M34,-44 H98 V-4 H34 Z", "o"], ["t", 66, -24, "1/5", "n", 22], ["fill", 98, -44, 64, 40, "o"], ["path", "M98,-44 H162 V-4 H98 Z", "o"], ["t", 130, -24, "1/5", "n", 22], ["fill", 162, -44, 64, 40, "o"], ["path", "M162,-44 H226 V-4 H162 Z", "o"], ["t", 194, -24, "1/5", "n", 22], ["fill", 226, -44, 64, 40, "o"], ["path", "M226,-44 H290 V-4 H226 Z", "o"], ["t", 258, -24, "1/5", "n", 22], ["fill", 290, -44, 64, 40, "o"], ["path", "M290,-44 H354 V-4 H290 Z", "o"], ["t", 322, -24, "1/5", "n", 22]], "crop": [0, -54, 388, 152]}], ["Draw red lines down from the bar. Do the marks on the line match them?", {"k": "own", "marks": [["t", 61.2, 78, "1", "o", 30], ["t", 136.4, 78, "2", "o", 30], ["t", 200.4, 78, "3", "o", 30], ["t", 242.0, 78, "4", "o", 30], ["t", 310.8, 78, "5", "o", 30], ["fill", 34, -44, 64, 40, "o"], ["path", "M34,-44 H98 V-4 H34 Z", "o"], ["t", 66, -24, "1/5", "n", 22], ["fill", 98, -44, 64, 40, "o"], ["path", "M98,-44 H162 V-4 H98 Z", "o"], ["t", 130, -24, "1/5", "n", 22], ["fill", 162, -44, 64, 40, "o"], ["path", "M162,-44 H226 V-4 H162 Z", "o"], ["t", 194, -24, "1/5", "n", 22], ["fill", 226, -44, 64, 40, "o"], ["path", "M226,-44 H290 V-4 H226 Z", "o"], ["t", 258, -24, "1/5", "n", 22], ["fill", 290, -44, 64, 40, "o"], ["path", "M290,-44 H354 V-4 H290 Z", "o"], ["t", 322, -24, "1/5", "n", 22], ["line", 98, -4, 98, 50, "r"], ["line", 162, -4, 162, 50, "r"], ["line", 226, -4, 226, 50, "r"], ["line", 290, -4, 290, 50, "r"]], "crop": [0, -54, 388, 152]}], ["So circle Yes if every gap is as long as 1/5. Circle No if not.", [{"k": "own", "h": 170, "marks": [["t", 61.2, 78, "1", "o", 30], ["t", 136.4, 78, "2", "o", 30], ["t", 200.4, 78, "3", "o", 30], ["t", 242.0, 78, "4", "o", 30], ["t", 310.8, 78, "5", "o", 30], ["fill", 34, -44, 64, 40, "o"], ["path", "M34,-44 H98 V-4 H34 Z", "o"], ["t", 66, -24, "1/5", "n", 22], ["fill", 98, -44, 64, 40, "o"], ["path", "M98,-44 H162 V-4 H98 Z", "o"], ["t", 130, -24, "1/5", "n", 22], ["fill", 162, -44, 64, 40, "o"], ["path", "M162,-44 H226 V-4 H162 Z", "o"], ["t", 194, -24, "1/5", "n", 22], ["fill", 226, -44, 64, 40, "o"], ["path", "M226,-44 H290 V-4 H226 Z", "o"], ["t", 258, -24, "1/5", "n", 22], ["fill", 290, -44, 64, 40, "o"], ["path", "M290,-44 H354 V-4 H290 Z", "o"], ["t", 322, -24, "1/5", "n", 22], ["line", 98, -4, 98, 50, "r"], ["line", 162, -4, 162, 50, "r"], ["line", 226, -4, 226, 50, "r"], ["line", 290, -4, 290, 50, "r"]], "crop": [0, -54, 388, 152]}, {"k": "cards", "items": ["Yes", "No"]}]]]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Each interval is 1 fifth. What fraction is the second line?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick how many equal parts: 5.",

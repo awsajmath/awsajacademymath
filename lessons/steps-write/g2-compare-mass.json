@@ -14,6 +14,7 @@
   "answer": "1 yard = 3 feet."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Down is heavier. Which side is down?"},
   "goal": "We decide: which is heavier?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -28,6 +29,7 @@
   "answer": "The melon is heavier."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Which is greater: 1,000 or 100? How do you know?"},
   "goal": "We decide: which is heavier: 1 kg or 100 g?",
   "steps": [
    "1 kg = 1,000 g.",
@@ -42,6 +44,7 @@
   "answer": "1 kg is heavier than 100 g."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "Is the book side up or down?"},
   "goal": "We decide: is the book heavier or lighter than the can?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -57,6 +60,7 @@
   "answer": "The book is heavier than the can."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "What are the 2 masses in grams only?"},
   "goal": "We find: <, > or = for 2 kg 400 g and 2 kg 900 g.",
   "steps": [
    "The kg are the same: 2 kg.",
@@ -72,6 +76,7 @@
   "answer": "2 kg 400 g < 2 kg 900 g."
  },
  "ido-2": {
+  "asks": {"n": 4, "3": "Which is lighter: 100 g or 100,000 g?"},
   "goal": "We find: <, > or = for 100 g and 100 kg.",
   "steps": [
    "The numbers are the same: 100 and 100.",
@@ -88,6 +93,7 @@
   "answer": "100 g < 100 kg."
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "Which is less: 750 g or 50,000 g?"},
   "goal": "We find: <, > or = for 750 g and 50 kg.",
   "steps": [
    "1 kg = 1,000 g.",
@@ -103,6 +109,7 @@
   "answer": "750 g < 50 kg."
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "Which is more: 12,750 g or 12,600 g?"},
   "goal": "We find: <, > or = for 12 kg 750 g and 12 kg 600 g.",
   "steps": [
    "The kg are the same: 12 kg.",
@@ -118,6 +125,7 @@
   "answer": "12 kg 750 g > 12 kg 600 g."
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "Up is lighter. Which side is up?"},
   "goal": "We decide: which is lighter?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -133,6 +141,7 @@
   "answer": "The apple is lighter."
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "The unit is the same. Which is more: 5 or 2?"},
   "goal": "We find: <, > or = for 5 kg and 2 kg.",
   "steps": [
    "5 is greater than 2.",
@@ -146,6 +155,7 @@
   "answer": "5 kg > 2 kg."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "How many grams is 3 kg?"},
   "goal": "We find: <, > or = for 300 g and 3 kg.",
   "steps": [
    "1 kg = 1,000 g.",
@@ -161,6 +171,7 @@
   "answer": "300 g < 3 kg."
  },
  "youdo-6": {
+  "asks": {"n": 5, "3": "Is 500 g more than 3 kg?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Use the same unit: 500 g > 3 g is true.",
@@ -178,6 +189,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["500 g > 3 g"]}]], "write": [{"k": "eq", "rows": ["500 g > 3 g"]}, {"k": "eq", "rows": ["500 g > 3 g"]}, {"k": "eq", "rows": ["500 g > 3 g"]}, {"k": "eq", "rows": ["500 g > 3 g"]}, {"k": "eq", "rows": ["500 g > 3 g", "500 kg > 3 kg", "500 kg > 3 g"]}]}
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "How many grams is 1 kg?"},
   "goal": "We find: <, > or = for 900 g and 1 kg.",
   "steps": [
    "1 kg = 1,000 g.",
@@ -193,6 +205,7 @@
   "note": "Empty Exit key; the answer is from the guide."
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "Which is less: 1,300 g or 3,300 g?"},
   "goal": "We find: <, > or = for 1 kg 300 g and 3 kg 300 g.",
   "steps": [
    "The g are the same: 300 g.",
@@ -209,6 +222,7 @@
   "keep": [-1, -1, -1]
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Which is greater: 300 g or 700 g?"},
   "goal": "We decide: which package is heavier?",
   "steps": [
    "Read the scale for A: 300 g.",
@@ -225,6 +239,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "Which is lighter: 3 kg or 6 kg?"},
   "goal": "We find: <, > or = for 3 kg and 6 kg.",
   "steps": [
    "3 is less than 6.",
@@ -285,6 +300,7 @@
   "answer": "600 g"
  },
  "youdo-7": {
+  "asks": {"n": 5, "2": "Is 750 g more or less than 1 kg?"},
   "boxes": ["heavier", "heavier"],
   "goal": "We find: the words that show why Eman is wrong.",
   "steps": [
@@ -335,6 +351,7 @@
   "answer": "75 − 32 = 43."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which is more: 3 hundreds or 1 hundred?"},
   "goal": "We decide: which is more, 300 or 100?",
   "steps": [
    "Start with the greatest place.",
@@ -378,6 +395,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Which bar is longer: 800 g or 1 kg?"},
   "goal": "We decide: is Hamad right that 800 g is heavier than 1 kg?",
   "steps": [
    "1 kg = 1,000 g. That is 10 bags of 100 g.",
@@ -395,6 +413,7 @@
   "pic": {"fp": "1ecrdgk", "first": true, "make": [["Take 100 g bags. Put 8 bags in a line. This is 800 g.", {"k": "gk", "p": [["bar", [["800 g", [[100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"]]]]]]}], ["Now make 1 kg. It takes 10 bags of 100 g.", {"k": "gk", "p": [["bar", [["800 g", [[100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"]]], ["1 kg", [[100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"]]]]]]}], ["Which line has more bags?", {"k": "gk", "p": [["bar", [["800 g", [[100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"]]], ["1 kg", [[100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"]]]]]]}]], "see": [["Look at the units. One is g, one is kg.", {"k": "gk", "p": [["cmp", "800 g", "1 kg", 38]]}], ["1 kg is 1,000 g. Find 800 and 1,000 on the line.", {"k": "gk", "p": [["nl", 0, 1000, 100, {"l": [0, 200, 400, 600, 1000], "m": {"800": "r", "1000": "b"}}]]}], ["Farther right means heavier. Which one is farther right?", {"k": "gk", "p": [["nl", 0, 1000, 100, {"l": [0, 200, 400, 600, 1000], "m": {"800": "r", "1000": "b"}}], ["eq", "{r:800 g}   {b:1 kg}", 36]]}], ["So decide: is 800 g heavier? Circle True or False.", {"k": "gk", "p": [["cmp", "800 g", "1,000 g", 38], ["opt", ["True", "False"], {}]]}]], "write": [{"k": "gk", "p": [["bar", [["1 kg", [[100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"]]]]], ["eq", "1 kg = 1,000 g", 36]]}, {"k": "gk", "p": [["bar", [["800 g", [[100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"]]], ["1 kg", [[100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"]]]]]]}, {"k": "gk", "p": [["bar", [["800 g", [[100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"]]], ["1 kg", [[100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"]]]]], ["eq", "{r:800 g} is less than {b:1,000 g}", 30]]}, {"k": "gk", "p": [["bar", [["800 g", [[100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"]]], ["1 kg", [[100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"]]]]], ["eq", "{r:800 g} < {b:1,000 g}", 36]]}]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "1": "The bag has 2 kg. How many grams more must it have?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "It is lighter than 3 kg, so it has 2 kg.",

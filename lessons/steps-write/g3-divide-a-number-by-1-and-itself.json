@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 3, "1": "How many dirhams do the coins make?"},
   "goal": "We find: the total of QR 1, 25 dh and 10 dh.",
   "steps": [
    "Start with the note: QR 1.",
@@ -16,6 +17,7 @@
   "answer": "The total is QR 1 and 35 dh."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "How many jumps of 1 did we make?"},
   "goal": "We find: 8 × 1 = ?",
   "steps": [
    "Count in 1s, 8 times: 1, 2, 3, 4, 5, 6, 7, 8.",
@@ -46,6 +48,7 @@
   "keep": [[{"k": "grp", "n": 1, "each": 20, "as": "dot", "names": ["1 group"]}, {"k": "gk", "p": [["eq", "20 ÷ 1 = [?]", 36]]}], [{"k": "grp", "n": 1, "each": 9, "as": "dot", "names": ["1 group of 9"]}, {"k": "gk", "p": [["eq", "9 ÷ 9 = [?]", 36]]}], {"k": "gk", "p": [["eq", "20 ÷ 1 = {b:20}", 48], ["eq", "9 ÷ 9 = {b:1}", 48]]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Share 1 thing between 5. Does each one get a whole?"},
   "goal": "We decide: is 1 ÷ 5 the same as 5 ÷ 1? We explain.",
   "steps": [
    "5 ÷ 1: share 5 into 1 group. The group has 5.",
@@ -64,6 +67,7 @@
   "keep": [[{"k": "grp", "n": 1, "each": 5, "as": "dot", "names": ["1 group"]}, {"k": "gk", "p": [["eq", "5 ÷ 1 = 5", 36]]}], [{"k": "frac", "items": [[1, 5, "1/5", "r"]]}, {"k": "gk", "p": [["t", "1 thing cut into 5 parts", "k", 26]]}, {"k": "eq", "rows": ["1 ÷ 5 = 1/5"], "size": 36}], [{"k": "eq", "rows": ["5 ÷ 1 = 5", "1 ÷ 5 = 1/5"], "size": 36}, {"k": "gk", "p": [["t", "5 and 1/5 are not the same", "k", 28]]}], [{"k": "eq", "rows": ["5 ÷ 1 = 5", "1 ÷ 5 = 1/5"], "size": 36}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4}]]}]]
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "Now put 1 in each group. How many groups are there?"},
   "goal": "We find: 6 ÷ 1 two ways.",
   "steps": [
    "Share 6 into 1 group: all 6 go in. The group has 6.",
@@ -95,6 +99,7 @@
   "answer": "3 ÷ 3 = 1. Each child gets 1 apple."
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "Share 1 cookie onto 2 plates. How much does each plate get?"},
   "goal": "We decide: is 1 ÷ 2 the same as 2 ÷ 1?",
   "steps": [
    "2 ÷ 1: share 2 cookies onto 1 plate. The plate gets 2.",
@@ -129,6 +134,7 @@
   "answer": "6 ÷ 2 = 3."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "We found 12 and 4. What is the other number?"},
   "goal": "We find: 12 ÷ 4. We know 3 × 4 = 12.",
   "steps": [
    "× and ÷ undo each other.",
@@ -158,6 +164,7 @@
   "answer": "8 ÷ 1 = 8. There are 8 ones in 8."
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "What happens to 9 when we divide it by 1?"},
   "goal": "We decide: is 9 ÷ 1 ÷ 3 = 3 true or false?",
   "steps": [
    "Do one step at a time.",
@@ -174,6 +181,7 @@
   "answer": "True. 9 ÷ 1 = 9, then 9 ÷ 3 = 3."
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "What do we get when 4 is divided by itself?"},
   "goal": "We decide: <, > or = for 4 ÷ 1 and 4 ÷ 4.",
   "steps": [
    "4 ÷ 1 = 4. Dividing by 1 keeps it the same.",
@@ -206,6 +214,7 @@
   "answer": "5 plates. 5 ÷ 1 = 5."
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "How many groups of 11 are in 11?"},
   "goal": "We find: 11 ÷ 11 = ? We circle the answer.",
   "steps": [
    "11 is divided by itself.",
@@ -237,6 +246,7 @@
   "answer": "8 ÷ 8 = 9 ÷ 9."
  },
  "warm-2": {
+  "asks": {"n": 4, "1": "The short hand is between which 2 numbers?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30.",
@@ -285,6 +295,7 @@
   "answer": "6 × 5 = 30."
  },
  "wedo-1": {
+  "asks": {"n": 5, "2": "How many groups of 12 are in 12?"},
   "goal": "We find: all the divisions with an answer of 1.",
   "steps": [
    "5 ÷ 5: 1 group of 5. The answer is 1. Yes.",
@@ -303,6 +314,7 @@
   "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", ["5 ÷ 5", "9 ÷ 1", "12 ÷ 12", "6 ÷ 2"], {}], ["row", ["col", ["grp", 1, 5, {"lab": "1 group of 5"}], ["eq", "5 ÷ 5 = {b:1}", 30]], ["col", ["grp", 1, 12, {"lab": "1 group of 12"}], ["eq", "12 ÷ 12 = {b:1}", 30]], {"gap": 70}]]}]
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Noor wrote 1 first. What does 1 ÷ 14 mean?"},
   "goal": "We find: Noor's mistake.",
   "steps": [
    "The whole is 14 cards. The whole comes first.",
@@ -325,6 +337,7 @@
   ]
  },
  "youdo-4": {
+  "asks": {"n": 3, "1": "15 divided by which number makes 1?"},
   "goal": "We find: the 2 missing numbers.",
   "steps": [
    "Divide by 1: the number stays the same. 18 ÷ 1 = 18.",
@@ -340,6 +353,7 @@
   "keep": [{"k": "gk", "p": [["eq", "{b:18} ÷ 1 = 18", 36], ["bar", [["", [[18, "18", "r"]]]], {"top": "18"}]]}, {"k": "gk", "p": [["eq", "15 ÷ {b:15} = 1", 36], ["bar", [["", [[15, "15", "b"]]]], {"top": "15"}]]}, {"k": "gk", "p": [["eq", "{b:18} ÷ 1 = 18", 36], ["bar", [["", [[18, "1 group of 18", "r"]]]]], ["eq", "15 ÷ {b:15} = 1", 36], ["bar", [["", [[15, "1 group of 15", "b"]]]]]]}]
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "How many groups of 1 are in 16?"},
   "goal": "We find: how many children get a card.",
   "steps": [
    "There are 16 cards.",
@@ -387,6 +401,7 @@
   "answer": "13 ÷ 1 = 13."
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "What is 8 divided by itself?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Divide by 1: 8 ÷ 1 = 8.",

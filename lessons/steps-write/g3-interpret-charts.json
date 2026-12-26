@@ -60,6 +60,7 @@
   "answer": "7 × 8 = 56."
  },
  "pre-2": {
+  "asks": {"n": 6, "1": "One gate is 5. How many are two gates?"},
   "goal": "We find: how many tally marks there are.",
   "steps": [
    "Each gate is 5 marks: 4 marks and 1 across.",
@@ -144,6 +145,7 @@
   "answer": "Team B scored 9 goals."
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "Which number is level with the top of the bar?"},
   "goal": "We find: how many children walk to school.",
   "steps": [
    "Find the Walk bar.",
@@ -160,6 +162,7 @@
   "answer": "15 children walk to school."
  },
  "youdo-9": {
+  "asks": {"n": 4, "3": "Which number is level with the top of the Water bar?"},
   "goal": "We find: how many children chose water.",
   "steps": [
    "Find the Water bar.",
@@ -196,6 +199,7 @@
   "seePics": [{"k": "own", "h": 290, "marks": [["path", "M362.0 42.8L460.0 42.8L460.0 252.0L362.0 252.0z", "o"], ["path", "M242.0 157.8L340.0 157.8L340.0 252.0L242.0 252.0z", "o"]]}, {"k": "own", "h": 290, "marks": [["path", "M362.0 42.8L460.0 42.8L460.0 252.0L362.0 252.0z", "o"], ["path", "M242.0 157.8L340.0 157.8L340.0 252.0L242.0 252.0z", "o"], ["arrow", 364.0, 46.8, 96.2, 46.8], ["arrow", 244.0, 161.8, 96.2, 161.8], ["t", 411.0, 64.5, "35", "k", 25], ["t", 291.0, 179.5, "15", "k", 25]]}, [{"k": "own", "h": 290, "marks": [["t", 411.0, 64.5, "35", "k", 25], ["t", 291.0, 179.5, "15", "k", 25], ["line", 246.0, 161.8, 456.0, 161.8, "b"], ["path", "M363.0 43.8L459.0 43.8L459.0 164.8L363.0 164.8z", "o"], ["t", 334.8, 104.3, "?", "r", 30]]}, {"k": "eq", "rows": ["35 − 15 = ?"]}], [{"k": "own", "h": 290, "marks": [["t", 411.0, 64.5, "35", "k", 25], ["t", 291.0, 179.5, "15", "k", 25], ["line", 246.0, 161.8, 456.0, 161.8, "b"], ["path", "M363.0 43.8L459.0 43.8L459.0 164.8L363.0 164.8z", "o"], ["t", 334.8, 104.3, "?", "r", 30]]}, {"k": "eq", "rows": ["35 − 15 = ?"]}]]
  },
  "wedo-1": {
+  "asks": {"n": 6, "3": "13 is not on the scale. Which 2 numbers is it between?"},
   "goal": "We find: how tall to draw each bar.",
   "steps": [
    "Read the numbers: Blue 8, Yellow 5, Green 13 and Red 12.",
@@ -215,6 +219,7 @@
   "keep": [{"k": "own", "h": 340, "marks": [["t", 171.0, 228.3, "8", "r", 30], ["t", 291.0, 228.3, "5", "r", 30], ["t", 411.0, 228.3, "13", "r", 30], ["t", 531.0, 228.3, "12", "r", 30]]}, {"k": "own", "h": 340, "marks": [["t", 171.0, 228.3, "8", "r", 30], ["t", 291.0, 228.3, "5", "r", 30], ["t", 411.0, 228.3, "13", "r", 30], ["t", 531.0, 228.3, "12", "r", 30], ["ring", 60.6, 114.3, 30.4, 37.4], ["ring", 40.2, 56.8, 50.8, 37.4]]}, {"k": "own", "h": 340, "marks": [["t", 171.0, 228.3, "8", "r", 30], ["t", 291.0, 228.3, "5", "r", 30], ["t", 411.0, 228.3, "13", "r", 30], ["t", 531.0, 228.3, "12", "r", 30], ["ring", 60.6, 171.8, 30.4, 37.4], ["ring", 60.6, 143.0, 30.4, 37.4], ["dot", 96.0, 176.1, "r"], ["t", 121.6, 176.1, "5", "r", 28]]}, {"k": "own", "h": 340, "marks": [["t", 171.0, 228.3, "8", "r", 30], ["t", 291.0, 228.3, "5", "r", 30], ["t", 411.0, 228.3, "13", "r", 30], ["t", 531.0, 228.3, "12", "r", 30], ["ring", 40.2, 56.8, 50.8, 37.4], ["ring", 40.2, 28.0, 50.8, 37.4], ["dot", 96.0, 61.1, "r"], ["t", 121.6, 61.1, "13", "r", 28]]}, {"k": "own", "h": 340, "marks": [["t", 171.0, 228.3, "8", "r", 30], ["t", 291.0, 228.3, "5", "r", 30], ["t", 411.0, 228.3, "13", "r", 30], ["t", 531.0, 228.3, "12", "r", 30], ["arrow", 96.0, 133.0, 135.0, 133.0], ["arrow", 96.0, 176.1, 255.0, 176.1], ["arrow", 96.0, 61.1, 375.0, 61.1], ["arrow", 96.0, 75.5, 495.0, 75.5], ["line", 137.0, 133.0, 205.0, 133.0, "r"], ["line", 257.0, 176.1, 325.0, 176.1, "r"], ["line", 377.0, 61.1, 445.0, 61.1, "r"], ["line", 497.0, 75.5, 565.0, 75.5, "r"]]}, {"k": "own", "h": 340, "marks": [["fill", 137.0, 133.0, 68, 115.0, "b"], ["path", "M137.0 247.95999999999998L137.0 133.0L205.0 133.0L205.0 247.95999999999998z", "k"], ["t", 171.0, 150.7, "8", "k", 25], ["fill", 257.0, 176.1, 68, 71.9, "y"], ["path", "M257.0 247.95999999999998L257.0 176.1L325.0 176.1L325.0 247.95999999999998z", "k"], ["t", 291.0, 193.8, "5", "k", 25], ["fill", 377.0, 61.1, 68, 186.9, "g"], ["path", "M377.0 247.95999999999998L377.0 61.1L445.0 61.1L445.0 247.95999999999998z", "k"], ["t", 411.0, 78.8, "13", "k", 25], ["fill", 497.0, 75.5, 68, 172.5, "r"], ["path", "M497.0 247.95999999999998L497.0 75.5L565.0 75.5L565.0 247.95999999999998z", "k"], ["t", 531.0, 93.2, "12", "k", 25]]}]
  },
  "youdo-6": {
+  "asks": {"n": 6, "2": "11 is not on the scale. Which 2 numbers is it between?"},
   "goal": "We find: how tall to draw each bar.",
   "steps": [
    "Read the numbers: Cats 6, Dogs 11, Fish 3 and Birds 9.",
@@ -254,6 +259,7 @@
   "seePics": [{"k": "own", "h": 290, "marks": [["ring", 6.0, 140.0, 470.0, 76.0], ["ring", 78.0, 304.0, 401.0, 68]]}, [{"k": "own", "h": 290, "marks": [["ring", 6.0, 140.0, 470.0, 76.0], ["ring", 355.0, 145.0, 36.0, 66.0]]}, {"k": "eq", "rows": ["half of 4 = 2"]}], {"k": "own", "h": 290, "marks": [["ring", 6.0, 140.0, 470.0, 76.0], ["ring", 181.0, 145.0, 66.0, 66.0], ["ring", 253.0, 145.0, 66.0, 66.0], ["ring", 355.0, 145.0, 36.0, 66.0]]}, [{"k": "own", "h": 230, "marks": [["ring", 6.0, 140.0, 470.0, 76.0]]}, {"k": "own", "h": 110, "marks": [["t", 214.0, 178.0, "4", "k", 27], ["t", 286.0, 178.0, "8", "k", 27], ["t", 373.0, 178.0, "+2", "k", 27]], "crop": [1.0, 135.0, 480.0, 86.0]}, {"k": "eq", "rows": ["8 + 2 = ?"]}], [{"k": "own", "h": 230, "marks": [["ring", 6.0, 140.0, 470.0, 76.0]]}, {"k": "own", "h": 110, "marks": [["t", 214.0, 178.0, "4", "k", 27], ["t", 286.0, 178.0, "8", "k", 27], ["t", 373.0, 178.0, "+2", "k", 27]], "crop": [1.0, 135.0, 480.0, 86.0]}, {"k": "eq", "rows": ["8 + 2 = ?"]}]]
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "There are 4 circles. Count in 2s. Where do you stop?"},
   "goal": "We find: how many children chose apples.",
   "steps": [
    "Find the Apples row. The key: 1 circle = 2.",
@@ -292,6 +298,7 @@
   "seePics": [{"k": "own", "h": 290, "marks": [["path", "M6.0 8.0L620.0 8.0L620.0 84.0L6.0 84.0z", "o"], ["ring", 78.0, 252.0, 361.4, 68]]}, [{"k": "own", "h": 290, "marks": [["path", "M6.0 8.0L620.0 8.0L620.0 84.0L6.0 84.0z", "o"], ["ring", 427.0, 13.0, 36.0, 66.0]]}, {"k": "eq", "rows": ["half of 2 = 1"]}], {"k": "own", "h": 290, "marks": [["path", "M6.0 8.0L620.0 8.0L620.0 84.0L6.0 84.0z", "o"], ["ring", 181.0, 13.0, 66.0, 66.0], ["ring", 253.0, 13.0, 66.0, 66.0], ["ring", 325.0, 13.0, 66.0, 66.0], ["ring", 427.0, 13.0, 36.0, 66.0]]}, [{"k": "own", "h": 230, "marks": [["ring", 6.0, 8.0, 614.0, 76.0]]}, {"k": "own", "h": 110, "marks": [["t", 214.0, 46.0, "2", "k", 27], ["t", 286.0, 46.0, "4", "k", 27], ["t", 358.0, 46.0, "6", "k", 27], ["t", 445.0, 46.0, "+1", "k", 27]], "crop": [1.0, 3.0, 624.0, 86.0]}, {"k": "eq", "rows": ["6 + 1 = ?"]}], [{"k": "own", "h": 230, "marks": [["ring", 6.0, 8.0, 614.0, 76.0]]}, {"k": "own", "h": 110, "marks": [["t", 214.0, 46.0, "2", "k", 27], ["t", 286.0, 46.0, "4", "k", 27], ["t", 358.0, 46.0, "6", "k", 27], ["t", 445.0, 46.0, "+1", "k", 27]], "crop": [1.0, 3.0, 624.0, 86.0]}, {"k": "eq", "rows": ["6 + 1 = ?"]}]]
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "How do we find how many more 6 is than 4?"},
   "goal": "We find: how many more children chose dates than pears.",
   "steps": [
    "Find the Dates row and the Pears row. The key: 1 circle = 2.",
@@ -310,6 +317,7 @@
   "answer": "2 more children chose dates than pears."
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "1 circle is 2 children. What do we count in?"},
   "goal": "We find: how many children the Swim row shows.",
   "steps": [
    "Find the Swim row. The key: 1 circle = 2.",
@@ -328,6 +336,7 @@
   "keep": [{"k": "own", "marks": [["ring", 5, 8, 543, 76], ["ring", 180, 92, 290, 68]]}, {"k": "own", "marks": [["ring", 176, 8, 292, 76]]}, {"k": "own", "marks": [["t", 214, 46, "2", "k", 32], ["t", 286, 46, "4", "k", 32], ["t", 358, 46, "6", "k", 32], ["t", 430, 46, "?", "k", 32]]}, [{"k": "own", "marks": [["t", 214, 46, "2", "k", 32], ["t", 286, 46, "4", "k", 32], ["t", 358, 46, "6", "k", 32], ["t", 430, 46, "8", "b", 32]]}, {"k": "gk", "p": [["eq", "There are {b:8} children.", 36]]}]]
  },
  "youdo-8": {
+  "asks": {"n": 4, "3": "There are 5 circles. Count in 2s. Where do you stop?"},
   "goal": "We find: how many children chose music.",
   "steps": [
    "Find the Music row. The key: 1 circle = 2.",
@@ -382,6 +391,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Red ? circles Blue 2 circles"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Red ? circles Blue 2 circles"]}], [{"k": "own"}, {"k": "eq", "rows": ["Red ? circles Blue 2 circles"]}], {"k": "own"}, [{"k": "own", "marks": [["t", 43.0, 73, "Red", "r", 27], ["paint", "M83 73a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "r"], ["paint", "M128 73a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "r"], ["paint", "M173 73a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "r"], ["paint", "M218 73a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "r"], ["paint", "M263 73a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "r"], ["t", 43.0, 157, "Blue", "b", 27], ["paint", "M83 157a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "b"], ["paint", "M128 157a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "b"], ["t", 369.0, 73, "Red", "r", 27], ["paint", "M409 73a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "r"], ["paint", "M454 73a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "r"], ["paint", "M499 73a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "r"], ["paint", "M544 73a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "r"], ["t", 369.0, 157, "Blue", "b", 27], ["paint", "M409 157a18 18 0 1 0 36 0a18 18 0 1 0 -36 0z", "b"]]}, {"k": "eq", "rows": ["Red 5 circles Blue 2 circles", "Red 4 circles Blue 1 circle"]}]]}
  },
  "warm-1": {
+  "asks": {"n": 3, "2": "What number is 3 more than 12?"},
   "goal": "We find: 3:00 p.m. in 24-hour time.",
   "steps": [
    "p.m. is after 12 noon.",
@@ -398,6 +408,7 @@
   "keep": [{"k": "gk", "p": [["row", ["clk", 3, 0, {}], ["t", "3:00 p.m.", "k", 34], {"gap": 40}]]}, {"k": "gk", "p": [["nl", 11, 17, 1, {"j": [[12, 13, "+1", 1], [13, 14, "+1", 1], [14, 15, "+1", 1]], "m": {"15": "?"}, "l": [12, 13, 14], "n": {"12": "12 noon"}}], ["eq", "12 + 3 = [?]", 36]]}, {"k": "gk", "p": [["row", ["clk", 3, 0, {"lab": "3:00 p.m.", "r": 70}], ["dig", "15:00"], {"gap": 70}], ["nl", 11, 17, 1, {"j": [[12, 13, "+1", 0], [13, 14, "+1", 0], [14, 15, "+1", 0]], "m": {"15": "b"}, "l": [12, 13, 14], "n": {"12": "12 noon"}}]]}]
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "How many children does the key show for 1 circle?"},
   "goal": "We decide: does 1 circle stand for 1 child?",
   "steps": [
    "Find the key under the graph.",
@@ -462,6 +473,7 @@
   "fill": ["10", "10", "10"]
  },
  "exit-1": {
+  "asks": {"n": 3, "2": "Does 4 children match the key?"},
   "goal": "We decide: is what Eman says true or false?",
   "steps": [
    "Read the key: 1 circle = 2 children.",

@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 3, "1": "How many dirhams do the coins make?"},
   "goal": "We find: the total of QR 1, 50 dh and 10 dh.",
   "steps": [
    "Start with the note: QR 1.",
@@ -30,6 +31,7 @@
   "answer": "9 × 3 = 27."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 462 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 4.",
@@ -226,6 +228,7 @@
   "answer": "4 1/3 = 4 2/6 and 5 4/6 = 5 2/3."
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "How many tenths line up with 2 fifths?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "There are 5 fifths and 10 tenths from 2 to 3.",
@@ -279,6 +282,7 @@
   "answer": "648 + 275 = 923."
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Count on in fourths from 1. What numbers do you say?"},
   "goal": "We find: the missing numbers from 1 to 2 in fourths.",
   "steps": [
    "1 to 2 has 4 equal intervals. Each interval is 1 fourth.",
@@ -294,6 +298,7 @@
   "answer": "1 1/4 and 1 3/4"
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "1⁄2 and 2⁄4 look different. What is the same about them?"},
   "goal": "We find: what equivalent means.",
   "steps": [
    "1/2 and 2/4 look different.",
@@ -365,6 +370,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "How many eighths are there from 0 to this point?"},
   "goal": "We find: the fraction equal to 1/4.",
   "steps": [
    "Find 1/4 on the top line. Go straight down.",
@@ -396,6 +402,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "One line is longer. Do 0 and 1 line up?"},
   "goal": "We decide: is Amna right that 2/3 is equivalent to 3/4?",
   "steps": [
    "Look at the 2 lines. One line is longer.",
@@ -464,6 +471,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "On equal lines, are 3⁄4 and 5⁄6 at the same point?"},
   "goal": "We decide: is Noor right that 3/4 is equivalent to 5/6?",
   "steps": [
    "Look at the 2 lines. One line is longer.",
@@ -482,6 +490,7 @@
   "ask": "Noor says, “3/4 is equivalent to 5/6 because they line up.” Is Noor right? {Yes|*No} // The lines are not the [same] length."
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "How many ninths are there from 0 to this point?"},
   "goal": "We find: the fraction equal to 1/3.",
   "steps": [
    "Find 1/3 on the top line. Go straight down.",
