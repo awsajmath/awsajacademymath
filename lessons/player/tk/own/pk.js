@@ -46,10 +46,10 @@
     'pk-subitise-0-to-5|exit-0': { ask: 'Circle how many dots.', tools: { dotcards: [slide('Circle how many dots.', 'This plate has *5* dots. The other plate is empty. It has *0* dots.')] } },
     'pk-subitise-1-2-and-3|wedo-2': { key: '2, then 1', tools: { dotcards: [read('How many dots?', '2', [2], 'Show *2* fingers.', { n: 2, layout: 'dice' }), read('How many dots?', '1', [1], 'Show *1* finger.', { n: 1, layout: 'dice' })] } },
     'pk-subitise-4-and-5|exit-0': { ask: 'Look at the dots. Circle how many.', tools: { dotcards: [read('How many dots?', '4', [4], 'Circle *4*.', { n: 4, flash: 2, layout: 'scatter' }), read('How many dots?', '5', [5], 'Circle *5*.', { n: 5, flash: 2, layout: 'scatter' })] } },
-    'pk-verbal-counting-beyond-20|ido-0': { key: '27.', tools: { numbertrack: [slide('Count the fish.', 'After 20 we say 21, 22, 23, 24, 25, 26, *27*.')] } },
+    'pk-verbal-counting-beyond-20|ido-0': { key: '27.', tools: { numbertrack: [read('Count the fish. How many?', '27', [27], 'After 20 we say 21, 22, 23, 24, 25, 26, *27*.', { from: 1, to: 30, marker: 27 })] } },
     'pk-verbal-counting-beyond-20|wedo-0': { key: '23.', tools: { '*': [sum('20 + 3', 'Count on: 20, 21, 22, *23*. There are *23* crabs.', [{ count: 20, count2: 3, frames: 3 }, { from: 15, to: 30, marker: 20 }])] } },
-    'pk-verbal-counting-beyond-20|wedo-1': { key: '21.', tools: { numbertrack: [slide('Count the starfish.', '*21* comes after 20.')] } },
-    'pk-verbal-counting-patterns|youdo-5': { key: '24 (on the right)', tools: { '*': [slide('Count on. Circle what comes next.', '21, 22, 23, *24* is the same pattern as 1, 2, 3, *4*.')] } },
+    'pk-verbal-counting-beyond-20|wedo-1': { key: '21.', tools: { numbertrack: [read('Count the starfish. How many?', '21', [21], '*21* comes after 20.', { from: 1, to: 30, marker: 21 })] } },
+    'pk-verbal-counting-patterns|youdo-5': { key: '24 (on the right)', tools: { hundred: [slide('Count on. Circle what comes next.', '21, 22, 23, *24* is the same pattern as 1, 2, 3, *4*.')], numbertrack: [read('What number comes after 23?', '24', [23, 24], '21, 22, 23, *24* is the same pattern as 1, 2, 3, *4*.', { from: 20, to: 30, marker: 23, hide: [24] })] } },
     'pk-visualise-from-different-positions|warm-2': { key: 'the tower of 3', tools: { matchline: [read('Circle the shorter tower.', '', [], 'It has *3* cubes. Circle the tower of *3*.', { a: 6, b: 3, kind_a: 'cube', kind_b: 'cube', mode: 'towers' })] } },
   });
 }());
