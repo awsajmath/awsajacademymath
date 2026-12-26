@@ -36,12 +36,22 @@ for (const g of GRADES) {
     }
   }
 }
-// 23 Dec: a packet of 5 days (opt.fresh) never prints a fact twice side by side after day 1, when the facts allow it
+// 23 Dec Across, 27 Dec every page type (opt.even): no sheet of a packet of 5 prints a fact twice in a row. Four-box cards and
+// chains are cut or read card by card, so only the problems of one card or chain count.
 let side = 0;
-for (const g of GRADES) for (const lv of JSON.parse(fs.readFileSync(path.join(DIR, g + '.json'), 'utf8')).levels) {
-  if (new Set(lv.facts.map(keyOf)).size < 12) continue;
-  const doc = NP.doc('across', [{ name: 'Level ' + lv.l, level: lv.l, grade: g, facts: lv.facts }], { code: 4242 + lv.l, sets: 5, fresh: true, small: /K/.test(g) });
-  if (doc) doc.items.slice(1).forEach((it, d) => it.list.forEach((f, i) => { if (i && keyOf(f) === keyOf(it.list[i - 1])) { side++; bad.push([g, 'packet day ' + (d + 2), 'Level ' + lv.l, f.t + ' twice side by side']); } }));
+for (const g of GRADES) {
+  const D = JSON.parse(fs.readFileSync(path.join(DIR, g + '.json'), 'utf8')), one = s => ({ name: s.name, level: 0, grade: g, facts: s.facts });
+  const sets = D.levels.map(l => [{ name: 'Level ' + l.l, level: l.l, grade: g, facts: l.facts }]).concat(D.levels.map(l => l.skills.slice(0, 4).map(id => one(D.skills.find(s => s.id === id)))), D.skills.map(s => [one(s)]));
+  for (const P of sets) for (const t of NP.TYPES) {
+    const opt = { code: 4242, sets: 5, fresh: true, mix: true, even: true, small: /K/.test(g) };
+    if (!NP.fitFor(t.id, g).ok || !NP.plan(t.id, P, opt).ok) continue;
+    const doc = NP.doc(t.id, P, opt); if (!doc) { bad.push([g, t.id, P.map(p => p.name).join('+'), 'packet: plan said yes but no sheet was made']); continue; }
+    docs++;
+    doc.items.forEach((it, d) => { const cut = new Set(/cards|chains/.test(t.id) ? (it.secs || []).map(x => x.from) : []);
+      it.list.forEach((f, i) => { if (i && !cut.has(i) && keyOf(f) === keyOf(it.list[i - 1])) { side++; bad.push([g, t.id, 'packet sheet ' + (d + 1), P.map(p => p.name).join('+'), f.t + ' twice in a row']); } });
+      const c = new Map(); it.list.forEach(f => c.set(keyOf(f), (c.get(keyOf(f)) || 0) + 1));
+      if (t.id !== 'steppr' && Math.max(0, ...c.values()) > 2) bad.push([g, t.id, 'packet sheet ' + (d + 1), P.map(p => p.name).join('+'), 'a fact more than twice']); });
+  }
 }
 // 22 Dec audit: things the printed page must keep true (read from the HTML, not from the plan)
 let auditBad = 0;

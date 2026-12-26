@@ -332,7 +332,7 @@
    "15 − 7 = 8 birds"
   ],
   "answer": "15 − 7 = 8 birds · 12 − 4 = 8 birds. Check: 8 and the birds that fly away make the whole.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? − ? = 8 birds"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? − ? = 8 birds"]}], [{"k": "own"}, {"k": "eq", "rows": ["? − 7 = 8 birds"]}], {"k": "own"}, [{"k": "own", "marks": [["t", 154, 42, "15", "r", 40], ["t", 80, 118, "7", "r", 40], ["t", 486, 42, "12", "b", 40], ["t", 412, 118, "4", "b", 40]]}, {"k": "eq", "rows": ["15 − 7 = 8 birds", "12 − 4 = 8 birds"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? − ? = 8 birds"]}]]], "write": [[{"k": "own", "marks": [["ring", 154.5, 79.2, 149.1, 76.3]]}, {"k": "eq", "rows": ["? − ? = 8 birds"]}], [{"k": "own", "marks": [["t", 80, 118, "7", "r", 40]]}, {"k": "eq", "rows": ["? − 7 = 8 birds"]}], [{"k": "own", "marks": [["t", 154, 42, "15", "r", 40], ["t", 80, 118, "7", "r", 40]]}, {"k": "eq", "rows": ["? − 7 = 8 birds"]}], [{"k": "own", "marks": [["t", 154, 42, "15", "r", 40], ["t", 80, 118, "7", "r", 40], ["t", 486, 42, "12", "b", 40], ["t", 412, 118, "4", "b", 40]]}, {"k": "eq", "rows": ["15 − 7 = 8 birds", "12 − 4 = 8 birds"]}]]}
  },
  "warm-1": {
   "goal": "We find: how many dots.",
@@ -473,6 +473,6 @@
    "Mona 4 · Omar 10"
   ],
   "answer": "Mona 4 · Omar 10 · Mona 7 · Omar 13 · Mona 9 · Omar 15. Check: Omar minus Mona is 6.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Mona ? · Omar ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Mona ? · Omar ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["Mona ? · Omar ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["Mona ? · Omar ?"]}], [{"k": "own", "marks": [["t", 239.0, 39, "7", "r", 40], ["t", 341.0, 218, "13", "r", 40]]}, {"k": "eq", "rows": ["Mona 4 · Omar 10", "Mona 7 · Omar 13", "Mona 9 · Omar 15"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Mona ? · Omar ?"]}]]], "write": [[{"k": "own", "marks": [["t", 239.0, 39, "7", "r", 40]]}, {"k": "eq", "rows": ["Mona ? · Omar ?"]}], [{"k": "own", "marks": [["t", 239.0, 39, "7", "r", 40], ["t", 341.0, 218, "13", "r", 40]]}, {"k": "eq", "rows": ["Mona ? · Omar ?"]}], [{"k": "own", "marks": [["t", 239.0, 39, "7", "r", 40], ["t", 341.0, 218, "13", "r", 40]]}, {"k": "eq", "rows": ["Mona ? · Omar ?"]}], [{"k": "own", "marks": [["t", 239.0, 39, "7", "r", 40], ["t", 341.0, 218, "13", "r", 40]]}, {"k": "eq", "rows": ["Mona 4 · Omar 10", "Mona 7 · Omar 13", "Mona 9 · Omar 15"]}]]}
  }
 }

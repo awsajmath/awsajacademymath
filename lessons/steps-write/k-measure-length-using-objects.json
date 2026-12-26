@@ -511,6 +511,6 @@
    "The straw is 6 cubes long."
   ],
   "answer": "The straw is 6 cubes long. The crayon is 4 cubes. 5 to 10 cubes are right.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The straw is ? cubes long."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The straw is ? cubes long."]}], [{"k": "own"}, {"k": "eq", "rows": ["The straw is ? cubes long."]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M40 178h336v26h-336z", "r"]]}, {"k": "eq", "rows": ["The straw is 6 cubes long."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The straw is ? cubes long."]}]]], "write": [[{"k": "own", "marks": [["t", 67.4, 103, "1", "k", 30], ["t", 124.3, 103, "2", "k", 30], ["t", 179.3, 103, "3", "k", 30], ["t", 236.1, 103, "4", "k", 30]]}, {"k": "eq", "rows": ["The straw is ? cubes long."]}], [{"k": "own", "marks": [["ring", 31.9, 174, 21.3, 32]]}, {"k": "eq", "rows": ["The straw is ? cubes long."]}], [{"k": "own", "marks": [["paint", "M40 178h336v26h-336z", "r"], ["t", 67.4, 252.1, "1", "k", 30], ["t", 124.3, 252.1, "2", "k", 30], ["t", 179.3, 252.1, "3", "k", 30], ["t", 236.1, 252.1, "4", "k", 30], ["t", 291.1, 252.1, "5", "k", 30], ["t", 348, 252.1, "6", "k", 30]]}, {"k": "eq", "rows": ["The straw is ? cubes long."]}], [{"k": "own", "marks": [["paint", "M40 178h336v26h-336z", "r"]]}, {"k": "eq", "rows": ["The straw is 6 cubes long."]}]]}
  }
 }

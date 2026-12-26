@@ -414,7 +414,7 @@
    "My pattern is green, yellow, green, yellow."
   ],
   "answer": "My pattern is green, yellow, green, yellow. Any 2 colors work. They take turns.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M98 38h60v60h-60z", "g"], ["paint", "M166 38h60v60h-60z", "y"], ["paint", "M234 38h60v60h-60z", "g"], ["paint", "M302 38h60v60h-60z", "y"], ["paint", "M370 38h60v60h-60z", "g"], ["paint", "M438 38h60v60h-60z", "y"], ["paint", "M506 38h60v60h-60z", "g"], ["paint", "M574 38h60v60h-60z", "y"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own", "marks": [["paint", "M98 38h60v60h-60z", "g"], ["paint", "M166 38h60v60h-60z", "y"]]}, {"k": "own", "marks": [["paint", "M98 38h60v60h-60z", "g"], ["paint", "M166 38h60v60h-60z", "y"], ["paint", "M234 38h60v60h-60z", "g"], ["paint", "M302 38h60v60h-60z", "y"], ["paint", "M370 38h60v60h-60z", "g"], ["paint", "M438 38h60v60h-60z", "y"], ["paint", "M506 38h60v60h-60z", "g"], ["paint", "M574 38h60v60h-60z", "y"]]}, {"k": "own", "marks": [["paint", "M98 38h60v60h-60z", "g"], ["paint", "M166 38h60v60h-60z", "y"], ["paint", "M234 38h60v60h-60z", "g"], ["paint", "M302 38h60v60h-60z", "y"], ["paint", "M370 38h60v60h-60z", "g"], ["paint", "M438 38h60v60h-60z", "y"], ["paint", "M506 38h60v60h-60z", "g"], ["paint", "M574 38h60v60h-60z", "y"]]}]}
  },
  "youdo-4": {
   "goal": "We find: one that works.",
@@ -432,6 +432,6 @@
    "stomp, clap, stomp, clap, stomp."
   ],
   "answer": "My pattern is clap, stomp, clap, stomp, clap, stomp. Any 2 cards work. Keep the same order.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["fill", 7, 7, 146, 172, "y"], ["fill", 327, 7, 146, 172, "y"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["fill", 7, 7, 146, 172, "y"], ["fill", 327, 7, 146, 172, "y"]]}, {"k": "own", "marks": [["fill", 7, 7, 146, 172, "y"], ["fill", 327, 7, 146, 172, "y"], ["t", 20.4, 149.1, "1", "k", 30], ["t", 348.8, 149.1, "2", "k", 30]]}, {"k": "own", "marks": [["fill", 7, 7, 146, 172, "y"], ["fill", 327, 7, 146, 172, "y"]]}, {"k": "own", "marks": [["fill", 7, 7, 146, 172, "y"], ["fill", 327, 7, 146, 172, "y"]]}]}
  }
 }
