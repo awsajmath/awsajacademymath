@@ -1,6 +1,6 @@
 /* Word problems in English and Arabic (Tim, 26 Dec 2026, "Hear it and see the Arabic"): two buttons on a word problem.
    English: the computer's own voice reads the problem. Arabic: a saved recording (most computers have no Arabic voice), and the
-   Arabic words show under the problem; a second tap stops the sound and takes them away.
+   Arabic words show under the problem; the X beside them, or a second tap, stops the sound and takes them away.
    On slides the buttons are in the title bar, after the part's name: the corners of a slide often hold the answer line. In the PDF view they are beside the page, for the picked problem; when the
    problem is magnified, or its Arabic is open, they are in a bar under it and the page is fitted above the bar. Nothing of this prints.
    Data: lessons/papers/<slug>/arabic.json { "<English>": [Arabic, start, length] } and wordproblems/<slug>.bin (the lesson's
@@ -37,6 +37,10 @@
 .wp-dock.open{background:#fff;border:4px solid #1E8C80;border-radius:16px;padding:8px 18px 8px 10px;box-sizing:border-box;box-shadow:0 4px 16px rgba(0,0,0,.2)}
 .wp-dock.open .wp-b{box-shadow:none}
 .wp-pdf>.wp-ar{flex:1;margin:0;font-size:30px;line-height:1.4;text-align:center}
+.wp-x{display:inline-flex;align-items:center;justify-content:center;width:max(1.75em,56px);height:max(1.75em,56px);margin-inline-start:.5em;padding:0;box-sizing:border-box;vertical-align:middle;border:3px solid #1A1614;border-radius:.4em;background:#fff;color:#1A1614;font:inherit;line-height:1;cursor:pointer;touch-action:manipulation}
+.wp-x svg{width:.85em;height:.85em;fill:none;stroke:currentColor;stroke-width:3.5;stroke-linecap:round}
+.wp-x:focus-visible{outline:4px solid #1E8C80;outline-offset:2px}
+.wp-pdf>.wp-x{flex:none;width:52px;height:52px;margin:0;border-radius:14px;font-size:32px}
 @media print{.wp-bs,.wp-ar{display:none!important}}`;
   document.head.appendChild(css);
 
@@ -81,9 +85,13 @@
   /* ---- the Arabic words ---- */
   let pdf = null, shown = null;                      // shown: the slide's Arabic line now, { el, b }
   function words(t) { const d = document.createElement('div'); d.className = 'wp-ar'; d.lang = 'ar'; d.dir = 'rtl'; d.textContent = t; return d; }
+  function closer() {
+    const x = document.createElement('button'); x.type = 'button'; x.className = 'wp-x'; x.title = 'Close the Arabic'; x.setAttribute('aria-label', x.title);
+    x.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>'; return x;
+  }
   function hide() {
     if (shown) { const s = shown; shown = null; s.el.remove(); s.b.setAttribute('aria-pressed', 'false'); refit(s.sec); }
-    if (pdf && pdf.classList.contains('open')) { pdf.classList.remove('open'); pdf.querySelector('.wp-ar').remove(); pdf.querySelector('[data-wp="ar"]').setAttribute('aria-pressed', 'false'); put(); }
+    if (pdf && pdf.classList.contains('open')) { pdf.classList.remove('open'); pdf.querySelectorAll('.wp-ar,.wp-x').forEach(x => x.remove()); pdf.querySelector('[data-wp="ar"]').setAttribute('aria-pressed', 'false'); put(); }
   }
   const refit = sec => { if (sec.classList.contains('on')) P.refit(); };
   // the PDF view's free area: between the pens and the Guide, above the bottom bar
@@ -102,7 +110,7 @@
     const k = pdf._t + d + pdf.offsetHeight; if (k !== put.k) { put.k = k; if (AP().sheetFit) AP().sheetFit(); }
   }
   function dock(whole) { if (!bar(whole)) return 0; const was = pdf.classList.contains('wp-dock'); pdf.classList.add('wp-dock'); const h = pdf.offsetHeight + 8; pdf.classList.toggle('wp-dock', was); return h; }
-  function showBar(t) { pdf.appendChild(words(t)); pdf.classList.add('open'); put(); }
+  function showBar(t) { pdf.append(words(t), closer()); pdf.classList.add('open'); put(); }
 
   /* ---- the buttons ---- */
   function tap(b) {
@@ -111,7 +119,7 @@
     const open = b.getAttribute('aria-pressed') === 'true'; stop(); hide(); if (open) return;
     b.setAttribute('aria-pressed', 'true');
     const sec = b.closest('section');
-    if (sec) { const el = words(r[0]); sec.querySelector('.prompt').appendChild(el); shown = { el, b, sec }; refit(sec); } else showBar(r[0]);
+    if (sec) { const el = words(r[0]); el.append(closer()); sec.querySelector('.prompt').appendChild(el); shown = { el, b, sec }; refit(sec); } else showBar(r[0]);
     arabic(r, b);
   }
   function pair(t) {
@@ -152,9 +160,9 @@
     put();
   }
   // a tap is only for the button: the slide does not move on and no problem is picked
-  const mine = e => e.target && e.target.closest && e.target.closest('.wp-b');
+  const mine = e => e.target && e.target.closest && e.target.closest('.wp-b,.wp-x');
   ['pointerdown', 'pointerup', 'mousedown', 'mouseup', 'touchstart', 'touchend', 'dblclick'].forEach(t => window.addEventListener(t, e => { if (mine(e)) e.stopPropagation(); }, { capture: true, passive: true }));
-  window.addEventListener('click', e => { const b = mine(e); if (!b) return; e.stopPropagation(); e.preventDefault(); tap(b); }, true);
+  window.addEventListener('click', e => { const b = mine(e); if (!b) return; e.stopPropagation(); e.preventDefault(); if (b.classList.contains('wp-x')) { stop(); hide(); } else tap(b); }, true);
   window.addEventListener('keydown', e => { if (mine(e) && (e.key === ' ' || e.key === 'Enter')) e.stopPropagation(); }, true);
   const enOn = () => { const no = !voice(); document.querySelectorAll('.wp-b[data-wp="en"]').forEach(b => { b.hidden = no; }); };
   if (synth && synth.addEventListener) synth.addEventListener('voiceschanged', enOn);

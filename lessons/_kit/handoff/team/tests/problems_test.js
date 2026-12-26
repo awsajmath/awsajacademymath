@@ -34,11 +34,11 @@ async function lesson(p, slug) {
       en.click(); await w(250); o.said = said.slice(); ar.click(); await w(700); o.b = cut(); o.ar = (s.querySelector('.wp-ar') || {}).textContent; o.px = s.querySelector('.wp-ar') ? parseFloat(getComputedStyle(s.querySelector('.wp-ar')).fontSize) * s.getBoundingClientRect().width / s.offsetWidth : 0; o.played = played.length; o.on = P.slides.indexOf(s) === P.slides.findIndex(x => x.classList.contains('on')); return o;
     }, [i, t]);
     if (SHOTS) await p.screenshot({ path: `${SHOTS}/${slug}-${i}.png` });
-    const again = await p.evaluate(async i => { const s = [...document.querySelectorAll('#stage section[data-sec]')][i]; s.querySelectorAll('.wp-b')[1].click(); await new Promise(r => setTimeout(r, 300)); return !s.querySelector('.wp-ar') && !s.querySelector('.wp-b.on'); }, i);
+    const again = await p.evaluate(async i => { const s = [...document.querySelectorAll('#stage section[data-sec]')][i]; const b = s.querySelectorAll('.wp-b')[1], w = () => new Promise(r => setTimeout(r, 300)), gone = () => !s.querySelector('.wp-ar') && !s.querySelector('.wp-b.on'), x = s.querySelector('.wp-x'), q = x.getBoundingClientRect(); x.click(); await w(); const one = gone() && Math.min(q.width, q.height) >= 28; b.click(); await w(); const back = !!s.querySelector('.wp-ar'); b.click(); await w(); return one && back && gone(); }, i);
     const n = `${slug} slide ${i + 1}`;
     ok(!r.a.length, `${n}: before, ${r.a.slice(0, 3).join('; ')}`); ok(!r.b.length, `${n}: with Arabic, ${r.b.slice(0, 3).join('; ')}`);
     ok(r.ar === D[t][0] && r.played === 1 && r.on, `${n}: Arabic words and sound (${r.played})`); ok(r.px >= 20, `${n}: Arabic is ${Math.round(r.px)} px`);
-    ok(r.said.length >= 2 && r.said.every(x => x.startsWith('0.75 ') && !/★|QR|\d (cm|m)\b/.test(x)), `${n}: English sentence by sentence: ${JSON.stringify(r.said)}`); ok(again, `${n}: a second tap closes the Arabic`);
+    ok(r.said.length >= 2 && r.said.every(x => x.startsWith('0.75 ') && !/★|QR|\d (cm|m)\b/.test(x)), `${n}: English sentence by sentence: ${JSON.stringify(r.said)}`); ok(again, `${n}: the X and a second tap close the Arabic`);
   }
   // the PDF view: go to each problem on the sheet; its pair of buttons is there, and the Arabic is its own
   await p.evaluate(() => AwsajPlayer.setMode('sheet')); await p.waitForFunction(() => document.querySelector('.hpage iframe.hframe'), null, { timeout: 15000 }).catch(() => { }); await p.waitForTimeout(1200);
@@ -50,7 +50,7 @@ async function lesson(p, slug) {
       if (!s || s.textContent !== D[t][0] || played.length !== 1) bad.push(m.q + ' Arabic');
       // magnified, with the Arabic open and closed: the bar is on the screen and covers no part of the problem
       if (!Object.keys(got).length || h.dataset.q === 'youdo-2') { const F = document.querySelector('[data-pa="focus"]'); F.click(); await w(1200);
-        for (const k of ['open', 'closed']) { const q = document.querySelector('.wp-pdf').getBoundingClientRect(), y = document.querySelector('.sfocus').getBoundingClientRect(); if (q.top < y.bottom - 2 || q.bottom > innerHeight || q.left < 0) bad.push(`${m.q} magnified, ${k}: bar ${Math.round(q.top)} problem to ${Math.round(y.bottom)}`); if (y.width < 480 && y.height < 400) bad.push(m.q + ' not magnified'); if (k === 'open') { document.querySelector('.wp-pdf .wp-b[data-wp="ar"]').click(); await w(1000); } }
+        for (const k of ['open', 'closed']) { const q = document.querySelector('.wp-pdf').getBoundingClientRect(), y = document.querySelector('.sfocus').getBoundingClientRect(); if (q.top < y.bottom - 2 || q.bottom > innerHeight || q.left < 0) bad.push(`${m.q} magnified, ${k}: bar ${Math.round(q.top)} problem to ${Math.round(y.bottom)}`); if (y.width < 480 && y.height < 400) bad.push(m.q + ' not magnified'); if (k === 'open') { document.querySelector('.wp-pdf .wp-x').click(); if (document.querySelector('.wp-pdf .wp-ar, .wp-pdf .wp-x')) bad.push(m.q + ' X does not close'); await w(1000); } }
         F.isConnected ? F.click() : document.querySelector('[data-pa="focus"]').click(); await w(700); }
       got[t] = 1; }
     if (none) { P.nav.sheet(none); await w(900); if (document.querySelector('.wp-pdf')) bad.push('buttons on a problem with no Arabic'); }
