@@ -239,7 +239,7 @@
    "and the circle is next to it."
   ],
   "answer": "The triangle is above and the circle is next to it. Any places work. The words must match the drawing.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M265 104L375 104L320 14z", "r"], ["path", "M398 173a52 52 0 1 1 104 0a52 52 0 1 1 -104 0z", "g"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["path", "M265 104L375 104L320 14z", "r"]]}, {"k": "own", "marks": [["path", "M265 104L375 104L320 14z", "r"], ["path", "M398 173a52 52 0 1 1 104 0a52 52 0 1 1 -104 0z", "g"]]}, {"k": "own", "marks": [["path", "M265 104L375 104L320 14z", "r"], ["path", "M398 173a52 52 0 1 1 104 0a52 52 0 1 1 -104 0z", "g"], ["ring", 264.5, 117.5, 110.1, 110.1]]}, {"k": "own", "marks": [["path", "M265 104L375 104L320 14z", "r"], ["path", "M398 173a52 52 0 1 1 104 0a52 52 0 1 1 -104 0z", "g"]]}]}
  },
  "warm-0": {
   "goal": "We find: how many fingers are up.",
@@ -429,6 +429,6 @@
    "and the triangle."
   ],
   "answer": "The square is between the circle and the triangle. Any 2 other shapes work.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M111 125a54 54 0 1 1 108 0a54 54 0 1 1 -108 0z", "r"], ["path", "M262 68h114v114h-114z", "b"], ["path", "M408 182L532 182L470 68z", "g"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["path", "M111 125a54 54 0 1 1 108 0a54 54 0 1 1 -108 0z", "r"]]}, {"k": "own", "marks": [["path", "M111 125a54 54 0 1 1 108 0a54 54 0 1 1 -108 0z", "r"], ["path", "M262 68h114v114h-114z", "b"]]}, {"k": "own", "marks": [["path", "M111 125a54 54 0 1 1 108 0a54 54 0 1 1 -108 0z", "r"], ["path", "M262 68h114v114h-114z", "b"], ["path", "M408 182L532 182L470 68z", "g"]]}, {"k": "own", "marks": [["path", "M111 125a54 54 0 1 1 108 0a54 54 0 1 1 -108 0z", "r"], ["path", "M262 68h114v114h-114z", "b"], ["path", "M408 182L532 182L470 68z", "g"]]}]}
  }
 }

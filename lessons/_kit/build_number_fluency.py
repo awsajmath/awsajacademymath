@@ -147,6 +147,7 @@ def main():
             for f in facts:
                 if f['s'] not in lsk: lsk.append(f['s'])
             levels.append({'l': L['level'], 'name': nice(L['name'].split(';')[0]), 'skills': lsk, 'facts': facts})
+            if L.get('new'): levels[-1]['new'] = L['new'][0]     # its new skill (a skill can be in an earlier level's mix first)
         for s in skills.values(): s.pop('_seen')
         sk_all = [skills[s] for s in order] + d.get('topic_skills', []) + nf_extra.extra(g)
         extras, wr_map = wr_extras(g, sk_all)

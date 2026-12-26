@@ -4870,7 +4870,7 @@
       b.el.classList.toggle('ps-fill-now', want && at === k);
     });
     if (st.cs && st.cs.rights.length) { (st.box || document).querySelectorAll('.ps-q .ps-ch').forEach(c => c.classList.toggle('ps-ch-on', st.cs.rights.includes(+c.dataset.i) && k >= M - 1)); }
-    st.box.querySelectorAll('.ps-ask .ps-ch[data-on]').forEach(c => c.classList.toggle('ps-ch-on', k >= M - 1));
+    st.box.querySelectorAll('.ps-ask .ps-ch[data-on]').forEach(c => { const at = steps.findIndex(x => x.text === `Circle ${c.textContent}.`); c.classList.toggle('ps-ch-on', k >= (at < 0 ? M - 1 : at)); });   // "Circle 4." as a step of its own: ringed right there
     // the given numbers the step uses light up in the problem line too
     const s = steps[k] || {}, lit = s.lit ? s.lit : nums(s.text + ' ' + (s.change || ''));
     st.box.querySelectorAll('.ps-q .ps-r-given').forEach(e => { const v = +e.textContent.replace(/,/g, ''); e.classList.toggle('ps-lit', lit.some(x => near(x, v))); });
