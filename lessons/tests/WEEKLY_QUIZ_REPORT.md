@@ -4,22 +4,22 @@ Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence
 
 ## Totals
 
-- **819 quizzes, 3945 questions** (2733 on the week's lessons, 1212 review).
-- Numbers changed: 927; the lesson problem as printed (no number to change): 3018.
-- Problem source: 3130 use a lesson problem no other assessment uses; 135 the same lesson problem as a unit/domain/rung item (mostly with new numbers); 680 the same question as another assessment (the lesson had nothing else).
-- Gate: 0 FAIL, 4646 WARN. Layout (check_test_layout.py): 1 FAIL, 1335 WARN.
+- **821 quizzes, 3968 questions** (2751 on the week's lessons, 1217 review).
+- Numbers changed: 934; the lesson problem as printed (no number to change): 3034.
+- Problem source: 3153 use a lesson problem no other assessment uses; 136 the same lesson problem as a unit/domain/rung item (mostly with new numbers); 679 the same question as another assessment (the lesson had nothing else).
+- Gate: 0 FAIL, 4651 WARN. Layout (check_test_layout.py): 1 FAIL, 1351 WARN.
 
 ## Grade level (one folder per grade and pacing)
 
 | Grade | Standard | Priority | Essential |
 |---|---|---|---|
 | PK | 33 quizzes, 146 q | 32 quizzes, 131 q | 28 quizzes, 106 q |
-| K | 29 quizzes, 142 q | 27 quizzes, 126 q | 29 quizzes, 118 q |
-| G1 | 20 quizzes, 105 q | 24 quizzes, 110 q | 23 quizzes, 94 q |
-| G2 | 30 quizzes, 149 q | 33 quizzes, 141 q | 29 quizzes, 120 q |
-| G3 | 30 quizzes, 156 q | 32 quizzes, 134 q | 31 quizzes, 125 q |
-| G4 | 36 quizzes, 192 q | 38 quizzes, 168 q | 35 quizzes, 144 q |
-| G5 | 30 quizzes, 147 q | 32 quizzes, 136 q | 27 quizzes, 111 q |
+| K | 29 quizzes, 142 q | 27 quizzes, 128 q | 29 quizzes, 118 q |
+| G1 | 20 quizzes, 105 q | 24 quizzes, 110 q | 24 quizzes, 97 q |
+| G2 | 30 quizzes, 149 q | 33 quizzes, 144 q | 29 quizzes, 120 q |
+| G3 | 30 quizzes, 156 q | 33 quizzes, 142 q | 31 quizzes, 125 q |
+| G4 | 36 quizzes, 192 q | 38 quizzes, 173 q | 35 quizzes, 144 q |
+| G5 | 30 quizzes, 147 q | 32 quizzes, 138 q | 27 quizzes, 111 q |
 
 ## Pathway review-day quizzes (one folder per strand and grade step)
 

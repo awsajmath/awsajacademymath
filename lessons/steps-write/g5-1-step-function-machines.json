@@ -326,6 +326,7 @@
   }
  },
  "warm-1": {
+  "asks": {"n": 5, "1": "What are all the factors of 13?"},
   "goal": "We decide: which of 9, 13, 21 and 29 are prime?",
   "steps": [
    "9 = 3 × 3. It has more than 2 factors. Not prime.",
@@ -351,6 +352,7 @@
   }
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "Which choices are in only one list?"},
   "goal": "We decide: which of 2, 4, 6 and 9 are common factors of 12 and 18?",
   "steps": [
    "Factors of 12: 1, 2, 3, 4, 6, 12.",
@@ -409,6 +411,7 @@
   "mid": {"4": [null, "40", "40", "40"]}
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "How many jumps of 5 make 15?"},
   "goal": "We find: another rule that turns 5 into 15.",
   "steps": [
    "Lulwa's rule works: 5 + 10 = 15.",

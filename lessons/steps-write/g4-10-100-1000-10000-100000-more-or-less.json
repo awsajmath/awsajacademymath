@@ -124,6 +124,7 @@
   "answer": "10 more than 245,163 is 245,173."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "What are the next two hundreds digits?"},
   "goal": "We find: the next 2 numbers going up by 100.",
   "steps": [
    "Look at the hundreds: 45,320 has 3, 45,420 has 4.",
@@ -383,6 +384,7 @@
   "answer": "100 less than 83,950 is 83,850."
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "What is 1 more ten than 6 tens?"},
   "goal": "We decide: is 10 more than 312,368 equal to 3,123,680?",
   "steps": [
    "10 more is 1 more ten, not a 0 on the end.",
@@ -414,6 +416,7 @@
   "answer": "6 × 7 = 42."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 46 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 4.",
@@ -491,6 +494,7 @@
   "answer": "1,000 more than 69,300 is 70,300. Circle c."
  },
  "youdo-10": {
+  "asks": {"n": 4, "1": "Which digit changes when we add 1,000?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Pick the first jump: 1,000 more.",

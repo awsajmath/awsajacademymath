@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 8, "6": "Which number do we say for the last side?"},
   "goal": "We find: how many sides a hexagon has.",
   "steps": [
    "Put a finger on one side of the hexagon. Mark it.",
@@ -14,6 +15,7 @@
   "answer": "A hexagon has 6 sides."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "How can we count the minutes around the clock?"},
   "goal": "We find: the minutes in 1 hour.",
   "steps": [
    "The long hand goes around once in 1 hour.",
@@ -29,6 +31,7 @@
   "answer": "1 hour = 60 minutes."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Does 99,999 have any hundred thousands?"},
   "goal": "We find: < or > for 99,999 and 100,000.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -76,6 +79,7 @@
   "answer": "56 ÷ 7 = 8."
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "Which place is the 4 in?"},
   "goal": "We find: the value of the 4 in 245,812.",
   "steps": [
    "Write 245,812 in a place value chart.",
@@ -127,6 +131,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
+  "asks": {"n": 5, "1": "Thirty-six has no hundreds. What do we write there?"},
   "goal": "We find: the numeral, then the value of the 2.",
   "steps": [
    "Four hundred twenty thousand: write 420 before the comma.",
@@ -192,6 +197,7 @@
   "answer": "325,140"
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "Which place is empty in the chart?"},
   "goal": "We decide: is the number 43,210?",
   "steps": [
    "Count each place in the chart.",
@@ -226,6 +232,7 @@
   "fill": ["0"]
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "How much is the 7 worth in 47,964?"},
   "goal": "We find: the value of the 7 in 472,692, 47,964 and 23,671.",
   "steps": [
    "472,692: the 7 is in the ten thousands: 70,000.",
@@ -243,6 +250,7 @@
   "seePics": [-1, -1, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["472,692", "47,964", "23,671"], "ring": [[0, "TTh"], [1, "Th"], [2, "T"]]}, {"k": "tab", "head": ["number", "the 7 is worth"], "rows": [["472,692", "?"], ["47,964", "?"], ["23,671", "?"]]}]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Which digit of 328,704 is in the thousands place?"},
   "goal": "We decide: which number has an 8 in the thousands place?",
   "steps": [
    "834,492: 4th from the right is 4.",
@@ -322,6 +330,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "Which place is the 4 in: hundreds or thousands?"},
   "goal": "We find: the value of the 4 in 124,306.",
   "steps": [
    "Write 124,306 in a place value chart.",
@@ -354,6 +363,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Which digits go in the thousands and the hundreds?"},
   "goal": "We find: the digit for each place of 690,018 in the chart.",
   "steps": [
    "Hundred thousands: 6. Ten thousands: 9.",
@@ -370,6 +380,7 @@
   "answer": "6 9 0 0 1 8"
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "How many digits does 50,300 have?"},
   "goal": "We decide: which numbers have a 5 in the hundred thousands place?",
   "steps": [
    "512,064: 6th from the right is 5: yes.",
@@ -433,6 +444,7 @@
   "fill": ["5"]
  },
  "youdo-8": {
+  "asks": {"n": 3, "2": "Which is more: 8,000 or 70,000?"},
   "goal": "We decide: is the 8 worth more than the 7 in 578,620?",
   "steps": [
    "The 8 is in the thousands place. It is worth 8,000.",
@@ -557,6 +569,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["paint", "M17 194a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M59 194a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M38 236a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"]]}, {"k": "eq", "rows": ["540,310", "270,310", "240,340"]}]]}
  },
  "youdo-11": {
+  "asks": {"n": 5, "2": "How much is a 9 in the hundreds worth?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "The 4 must be to the left of the 9.",

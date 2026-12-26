@@ -2,9 +2,9 @@
  "slug": "g1-measure-in-metres",
  "scripts": {
   "81f6bb807f": "A side is / a *straight* line. / I count each side once. | A hexagon has / [6] sides.",
-  "9318c6190c": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "9318c6190c": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15]. / 9 + 6 = [15].",
   "ad21692c73": "I count on / from the *greatest* coin. | 10, 20, [25]. / The total is [25] dh.",
-  "76b69c19ee": "Add *tens* like ones. / 6 + 1 = [7]. | 6 tens + 1 ten / = [7] tens / = [70].",
+  "76b69c19ee": "Add *tens* like ones. / 6 + 1 = [7]. | 6 tens + 1 ten / = [7] tens / = [70]. / 60 + 10 = [70].",
   "23fc35614d": "I start at *0*. / I read the end. | The crayon is [7] cm long.",
   "d6b82d0d61": "I start / measuring at [0]. | We start at [0].",
   "e2d06c1d91": "Line up / the *starts*. / Then look at the ends. | [A] is longer.",

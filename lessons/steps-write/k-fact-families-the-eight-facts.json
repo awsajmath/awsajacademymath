@@ -1,5 +1,6 @@
 {
  "warm-0": {
+  "asks": {"n": 4, "2": "What is the last number we say?"},
   "goal": "We find: how many birds?",
   "steps": [
    "Touch each bird once.",
@@ -16,6 +17,7 @@
   "answer": "There are 6 birds."
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Which shape has 4 sides the same?"},
   "goal": "We find: the square.",
   "steps": [
    "Look at the 3 shapes.",
@@ -66,6 +68,7 @@
   "answer": "The next number is 80."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "What is 1 more than 7?"},
   "goal": "We find: 7 red and 1 yellow. How many in all?",
   "steps": [
    "Count the red: 7.",
@@ -81,6 +84,7 @@
   "answer": "There are 8 in all."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "How many did we count on?"},
   "goal": "We find: 10 = 8 + ?",
   "steps": [
    "The whole is 10. One part is 8.",
@@ -148,6 +152,7 @@
   "fill": ["5", "3", "5", "2"]
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "What is 9 take away 5?"},
   "goal": "We find: all 8 facts. The whole is 9. The parts are 5 and 4.",
   "steps": [
    "Add: 5 + 4 = 9 and 4 + 5 = 9.",
@@ -318,6 +323,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "What is 9 take away 2?"},
   "goal": "We find: ? = 2 + 7 and ? = 9 − 2.",
   "steps": [
    "The parts are 2 and 7.",
@@ -347,6 +353,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "What is 9 take away 3?"},
   "goal": "We find: 4 subtract facts for 9, 6 and 3.",
   "steps": [
    "The whole is 9. The parts are 6 and 3.",
@@ -381,6 +388,7 @@
   "box": ["3", "3", "6", "6"]
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Is 1 a part or the whole?"},
   "goal": "We decide: Jassim wrote 1 − 6 = 5. Is Jassim right?",
   "steps": [
    "The whole is 6. The parts are 1 and 5.",
@@ -430,6 +438,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["8 − 3 = ? · 8 − ? = 3"]}]], "write": [{"k": "eq", "rows": ["8 − 3 = ? · 8 − ? = 3"]}, {"k": "eq", "rows": ["8 − 3 = 5 · 8 − 5 = 3"]}, {"k": "eq", "rows": ["8 − 3 = 5 · 8 − 5 = 3"]}, {"k": "eq", "rows": ["8 − 3 = 5 · 8 − 5 = 3"]}]}
  },
  "youdo-7": {
+  "asks": {"n": 5, "2": "What is 4 take away 1?"},
   "mid": {"2": ["4", "4"]},
   "goal": "We find: all 8 facts for 1, 3 and 4.",
   "steps": [
@@ -482,6 +491,7 @@
   "keep": [[{"k": "own", "marks": [["ring", 47, 1, 74, 74]], "h": 250}, {"k": "gk", "p": [["eq", "7 − [?] = [?]", 38]]}], [{"k": "own", "marks": [["ring", 1, 89, 74, 74]], "h": 190}, {"k": "gk", "p": [["cu", [[7, "r"]], {"x": 2, "per": 11}], ["eq", "7 − 2 = {b:5}", 38]]}], [{"k": "own", "marks": [["ring", 93, 89, 74, 74]], "h": 190}, {"k": "gk", "p": [["cu", [[7, "r"]], {"x": 5, "per": 11}], ["eq", "7 − 5 = {b:2}", 38]]}], [{"k": "own", "marks": [], "h": 240}, {"k": "gk", "p": [["eq", "7 − 2 = {b:5}", 38], ["eq", "7 − 5 = {b:2}", 38]]}]]
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "1 and what number make 5?"},
   "goal": "We find: the right fact. 5 = 1 + ?",
   "steps": [
    "Khawla put 4 first. But 4 is not the whole.",
@@ -515,6 +525,7 @@
   "box": ["4"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "How many new facts did we make?"},
   "goal": "We decide: are there 4 more facts for 1, 8 and 9?",
   "steps": [
    "Joud has 1 + 8 = 9, 8 + 1 = 9, 9 − 1 = 8 and 9 − 8 = 1.",
@@ -546,6 +557,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Can we take 8 from 3 counters?"},
   "goal": "We decide: is 3 − 8 = 5 true or false?",
   "steps": [
    "8 − 3 = 5 starts with the whole, 8.",

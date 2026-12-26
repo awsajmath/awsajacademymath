@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 4, "3": "Which number is in both lists?"},
   "goal": "We find: a common multiple of 4 and 6.",
   "steps": [
    "Count in 4s: 4, 8, 12.",
@@ -45,6 +46,7 @@
   "answer": "8 × 7 = 56."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4,672 rounded to the nearest hundred.",
   "steps": [
    "Circle the hundreds digit: 6.",

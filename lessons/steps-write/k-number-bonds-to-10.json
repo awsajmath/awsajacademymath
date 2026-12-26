@@ -1,5 +1,6 @@
 {
  "warm-0": {
+  "asks": {"n": 3, "1": "How many dots are in 2 rows?"},
   "goal": "We find: how many dots?",
   "steps": [
    "Look at the 2 rows of 3.",
@@ -15,6 +16,7 @@
   "answer": "There are 6 dots."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which comes later: 12 or 17?"},
   "goal": "We find: which is greater, 12 or 17?",
   "steps": [
    "Find 12 and 17 on a number track.",
@@ -43,6 +45,7 @@
   "answer": "1 more than 46 is 47."
  },
  "warm-3": {
+  "asks": {"n": 4, "2": "Which shape has 3 sides?"},
   "goal": "We find: which shape is the triangle?",
   "steps": [
    "Look at each shape.",
@@ -59,6 +62,7 @@
   "answer": "The triangle is the 2nd shape."
  },
  "pre-0": {
+  "asks": {"n": 2, "1": "What number is 1 ten?"},
   "goal": "We find: how many on the ten frame?",
   "steps": [
    "Touch each counter once.",
@@ -75,6 +79,7 @@
   "answer": "There are 10."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "What is 2 more than 3?"},
   "goal": "We find: 3 red and 2 yellow. How many in all?",
   "steps": [
    "Count the red: 3.",
@@ -89,6 +94,7 @@
   "answer": "There are 5 in all."
  },
  "pre-2": {
+  "asks": {"n": 5, "3": "How many more from 6 to 8?"},
   "goal": "We find: the whole is 8. One part is 6. What is the other part?",
   "steps": [
    "The whole is 8.",
@@ -138,6 +144,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 5, "1": "How many cubes make a ten rod?"},
   "goal": "We find: how many more cubes make 10?",
   "steps": [
    "Count the cubes: 6.",
@@ -186,6 +193,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "How many squares are empty?"},
   "goal": "We find: 2 are red. How many more to make 10?",
   "steps": [
    "The whole is 10. 2 are red.",
@@ -200,6 +208,7 @@
   "answer": "8 more make 10."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Is the frame full?"},
   "goal": "We decide: 10 red, 0 yellow. Is it a bond to 10?",
   "steps": [
    "Count the red: 10.",
@@ -324,6 +333,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "How many squares are still empty?"},
   "goal": "We find: the whole is 10. One part is 5. What is the missing part?",
   "steps": [
    "The whole is 10. One part is 5.",
@@ -339,6 +349,7 @@
   "answer": "The missing part is 5."
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "How many squares are empty?"},
   "goal": "We find: 7 + ? = 10 on the bar",
   "steps": [
    "The whole is 10. 7 squares are filled.",
@@ -489,6 +500,7 @@
   "note": "Many answers. Any 2 different bonds to 10 are right. 3 red is only a start; students can choose another number."
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "How many boxes are empty?"},
   "goal": "We find: the whole is 10. One part is 3. What is the other part?",
   "steps": [
    "The whole is 10. One part is 3.",
@@ -505,6 +517,7 @@
   "keep": [{"k": "gk", "p": [["pw", "10", ["3", "?"]]]}, {"k": "gk", "p": [["tf", 3, 0, {"e": 1}], ["eq", "3 + [?] = 10", 38]]}, {"k": "gk", "p": [["row", ["pw", "10", ["3", "7"]], ["tf", 3, 7], {"gap": 40}], ["eq", "3 + {b:7} = 10", 38]]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Are there any empty squares?"},
   "goal": "We decide: 8 and 2 are a bond to 10. True or false?",
   "steps": [
    "Count the red: 8.",

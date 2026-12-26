@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 4, "1": "Which has more sixths: 5⁄6 or 2⁄6?"},
   "goal": "We decide: <, > or = for each pair.",
   "steps": [
    "5/6 and 2/6: both sixths, same-size parts.",
@@ -18,6 +19,7 @@
   "keep": [{"k": "frac", "items": [[5, 6, "5/6", "o"], [2, 6, "2/6", "g"]], "h": 210}, [{"k": "frac", "items": [[5, 6, "5/6", "o"], [2, 6, "2/6", "g"]], "h": 210}, {"k": "eq", "rows": ["5/6 [>] 2/6"]}], [{"k": "frac", "items": [[3, 7, "3/7", "o"], [3, 7, "3/7", "g"]], "h": 210}, {"k": "eq", "rows": ["3/7 [=] 3/7"]}], [{"k": "frac", "items": [[5, 6, "5/6", "o"], [2, 6, "2/6", "g"]], "h": 130}, {"k": "eq", "rows": ["5/6 [>] 2/6"], "size": 30, "h": 210}, {"k": "frac", "items": [[3, 7, "3/7", "o"], [3, 7, "3/7", "g"]], "h": 130}, {"k": "eq", "rows": ["3/7 [=] 3/7"], "size": 30}]]
  },
  "exit-1": {
+  "asks": {"n": 5, "2": "Do fewer equal parts mean bigger or smaller parts?"},
   "goal": "We find: which is greater, 4/5 or 4/7, and why.",
   "steps": [
    "Both have numerator 4: 4 parts each.",
@@ -37,6 +39,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["fr", [[1, 5, "1/5"], [1, 7, "1/7", "g"]]], ["eq", "1/5 > 1/7", 36]]}, 2, {"k": "gk", "p": [["fr", [[4, 5, "4/5"], [4, 7, "4/7", "g"]]], ["eq", "4/5 {b:>} 4/7", 36], ["opt", [["4/5", "now"], "4/7"], {}]]}]
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "Which has more sevenths: 5⁄7 or 2⁄7?"},
   "goal": "We decide: < or > for 5/7 and 2/7.",
   "steps": [
    "Check: the bars are the same length.",
@@ -54,6 +57,7 @@
   "answer": "5/7 > 2/7."
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "Which are smaller parts: eighths or sevenths?"},
   "goal": "We decide: < or > for 5/8 and 5/7.",
   "steps": [
    "Both have numerator 5: 5 parts each.",
@@ -88,6 +92,7 @@
   "answer": "From smallest to greatest: 1/9, 3/9, 5/9, 8/9."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "How many of the 7 parts are shaded?"},
   "goal": "We find: what fraction is shaded.",
   "steps": [
    "Count all the equal parts: 7. That is the denominator.",
@@ -103,6 +108,7 @@
   "answer": "2/7 is shaded."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "How many parts are not shaded?"},
   "goal": "We find: what fraction is not shaded.",
   "steps": [
    "Count all the equal parts: 7. That is the denominator.",
@@ -119,6 +125,7 @@
   "answer": "5/7 is not shaded."
  },
  "wedo-0": {
+  "asks": {"n": 3, "1": "Which is less: 3 tenths or 7 tenths?"},
   "goal": "We decide: < or > for 3/10 and 7/10.",
   "steps": [
    "Both are tenths: same-size parts.",
@@ -135,6 +142,7 @@
   "answer": "3/10 < 7/10."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Which are bigger parts: fifths or sixths?"},
   "goal": "We decide: < or > for 4/5 and 4/6.",
   "steps": [
    "Shade 4 parts of each bar.",
@@ -167,6 +175,7 @@
   "fill": [">"]
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Which are smaller: 8 equal parts or 6 equal parts?"},
   "goal": "We decide: is Dhiyab right that 5/8 is greater than 5/6?",
   "steps": [
    "Both fractions have 5 parts.",
@@ -213,6 +222,7 @@
   "answer": "From smallest to greatest: 2/9, 2/7, 2/5, 2/3."
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "Which has more eighths: 5⁄8 or 3⁄8?"},
   "goal": "We decide: < or > for 5/8 and 3/8.",
   "steps": [
    "Both are eighths: same-size parts.",
@@ -229,6 +239,7 @@
   "answer": "5/8 > 3/8."
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "The parts are the same size. What do we compare?"},
   "goal": "We decide: < or > for 2/6 and 5/6.",
   "steps": [
    "Both are sixths: same-size parts.",
@@ -245,6 +256,7 @@
   "answer": "2/6 < 5/6."
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "Which is less: 3 sixths or 4 sixths?"},
   "goal": "We decide: <, > or = for each pair.",
   "steps": [
    "3/6 and 4/6: both sixths, same-size parts.",
@@ -261,6 +273,7 @@
   "answer": "3/6 < 4/6, and 5/8 = 5/8."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Which are bigger parts: fourths or fifths?"},
   "goal": "We decide: < or > for 3/4 and 3/5.",
   "steps": [
    "Shade 3 parts of each bar.",
@@ -293,6 +306,7 @@
   "fill": [">"]
  },
  "youdo-4": {
+  "asks": {"n": 5, "3": "Which are smaller parts: twelfths or ninths?"},
   "goal": "We decide: < or > for each pair with the same numerator.",
   "steps": [
    "4/6 and 4/10: same numerator, 4 parts each.",
@@ -341,6 +355,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3/8 < 3/? < 3/4"]}]], "write": [{"k": "eq", "rows": ["3/8 < 3/? < 3/4"]}, {"k": "eq", "rows": ["3/8 < 3/? < 3/4"]}, {"k": "eq", "rows": ["3/8 < 3/? < 3/4"]}, {"k": "eq", "rows": ["3/8 < 3/? < 3/4"]}]}
  },
  "youdo-7": {
+  "asks": {"n": 6, "1": "The missing numerator is between which 2 numbers?"},
   "goal": "We find: a digit card that could be the missing numerator.",
   "steps": [
    "All are ninths, so compare the numerators.",
@@ -376,6 +391,7 @@
   }
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Count on from 25. Where do we stop?"},
   "goal": "We find: the total of 25 dh, 25 dh, 10 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
@@ -391,6 +407,7 @@
   "answer": "The total is 65 dirhams."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which column is the 4 in?"},
   "goal": "We find: the value of the 4 in 247.",
   "steps": [
    "Find the 4 in 247.",
@@ -438,6 +455,7 @@
   "answer": "83 − 47 = 36."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "What does the numerator count?"},
   "goal": "We find: the numerator in 3/8.",
   "steps": [
    "The bottom number counts all the equal parts. It is the denominator.",

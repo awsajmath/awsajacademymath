@@ -15,6 +15,7 @@
   "answer": "The next number is 60."
  },
  "warm-0": {
+  "asks": {"n": 5, "3": "How many sides does the middle shape have?"},
   "goal": "We find: the shape with 3 sides.",
   "steps": [
    "Put a finger on one side. Count each side once.",
@@ -47,6 +48,7 @@
   "answer": "8 + 5 = 13."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "How many jumps is it from 50 to the arrow?"},
   "goal": "We find: the number the arrow points to.",
   "steps": [
    "There are 10 intervals from 0 to 100. Each interval is 10.",
@@ -63,6 +65,7 @@
   "answer": "The arrow points to 70."
  },
  "ido-0": {
+  "asks": {"n": 3, "1": "Start at 22. Which numbers come next?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Each mark is 1 more.",
@@ -94,6 +97,7 @@
   "answer": "It is between 40 and 50. It is 47."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "How many jumps of 1 is it from 60 to the arrow?"},
   "goal": "We find: the number the arrow points to.",
   "steps": [
    "There are 10 intervals from 60 to 70. Each interval is 1.",
@@ -110,6 +114,7 @@
   "answer": "The arrow points to 64."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "How many jumps is it from 72 to the second arrow?"},
   "goal": "We find: the numbers the arrows point to.",
   "steps": [
    "There are 10 intervals from 70 to 80. Each interval is 1.",
@@ -126,6 +131,7 @@
   "answer": "The arrows point to 72 and 78."
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "How much is each interval from 28 to 38?"},
   "goal": "We decide: is the arrow on 58?",
   "steps": [
    "The line starts at 28. It ends at 38.",
@@ -158,6 +164,7 @@
   "fill": ["31"]
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "Count on in 1s from 47. What do you say?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Each mark is 1 more.",
@@ -173,6 +180,7 @@
   "answer": "The missing numbers are 48, 49, 51, 52, 53 and 54."
  },
  "wedo-4": {
+  "asks": {"n": 4, "2": "How many intervals is it from 60 to 68?"},
   "goal": "We decide: where 61 and 68 go on the number line.",
   "steps": [
    "There are 10 intervals from 60 to 70. Each interval is 1.",
@@ -189,6 +197,7 @@
   "answer": "Draw arrows on the 1st and 8th marks after 60."
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "What numbers do you say after 32?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Each mark is 1 more.",
@@ -204,6 +213,7 @@
   "answer": "The missing numbers are 33, 34, 36, 37, 38 and 39."
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "Start at 52. What are the next numbers?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Each mark is 1 more.",
@@ -235,6 +245,7 @@
   "answer": "It is between 80 and 90. It is 83."
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "How many jumps is the arrow after 50?"},
   "goal": "We find: the number the arrow points to.",
   "steps": [
    "There are 10 intervals from 50 to 60. Each interval is 1.",
@@ -253,6 +264,7 @@
   "keep": [{"k": "own"}, {"k": "line", "lo": 50, "hi": 60, "step": 1, "lab": [50, 60], "pts": [[50, "start", "r"], [53, "?"]], "jumps": [[50, 51, "+1"], [51, 52, "+1"]]}, {"k": "line", "lo": 50, "hi": 60, "step": 1, "lab": [50, 60], "ask": [53], "jumps": [[50, 51, "1"], [51, 52, "2"], [52, 53, "3"]]}, {"k": "line", "lo": 50, "hi": 60, "step": 1, "lab": [50, 51, 52, 53, 60], "ring": [53], "jumps": [[50, 51, "+1"], [51, 52, "+1"], [52, 53, "+1"]]}]
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "Count on in 1s from 72. What do you say?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Each mark is 1 more.",
@@ -284,6 +296,7 @@
   "answer": "It is between 10 and 20. It is 16."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Which numbers come after 39?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Each mark is 1 more.",
@@ -299,6 +312,7 @@
   "answer": "The missing numbers are 36, 37, 38, 40, 41, 42 and 43."
  },
  "youdo-6": {
+  "asks": {"n": 5, "2": "How many intervals is it from 24 to 29?"},
   "goal": "We decide: where 25, 29 and 30 go on the number line.",
   "steps": [
    "There are 10 intervals from 24 to 34. Each interval is 1.",
@@ -316,6 +330,7 @@
   "answer": "Draw arrows on the 1st, 5th and 6th marks after 24."
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Start at 91. Where is the second arrow?"},
   "goal": "We find: the numbers the arrows point to.",
   "steps": [
    "There are 10 intervals from 90 to 100. Each interval is 1.",
@@ -332,6 +347,7 @@
   "answer": "The arrows point to 91 and 96."
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Start at 30. Where do 10 intervals of 1 stop?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Pick a start before 38: 30.",
@@ -350,6 +366,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["It starts at 30. It ends at ?."]}]], "write": [{"k": "eq", "rows": ["It starts at 30. It ends at ?."]}, {"k": "eq", "rows": ["It starts at 30. It ends at 40."]}, {"k": "eq", "rows": ["It starts at 30. It ends at 40."]}, {"k": "eq", "rows": ["It starts at 30. It ends at 40.", "It starts at 35. It ends at 45."]}]}
  },
  "youdo-9": {
+  "asks": {"n": 5, "2": "How many intervals is it from 78 to 83?"},
   "goal": "We decide: where 80, 83 and 87 go on the number line.",
   "steps": [
    "There are 10 intervals from 78 to 88. Each interval is 1.",
@@ -367,6 +384,7 @@
   "answer": "Draw arrows on the 2nd, 5th and 9th marks after 78."
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "How many tens does 59 have?"},
   "goal": "We decide: where 59 goes on the number line, and which two 10s it is between.",
   "steps": [
    "There are 10 intervals from 55 to 65. Each interval is 1.",
@@ -383,6 +401,7 @@
   "answer": "Draw the arrow on the 4th mark after 55. 59 is between the tens 50 and 60."
  },
  "warm-3": {
+  "asks": {"n": 5, "3": "Keep counting to 7 ones. Where do you stop?"},
   "goal": "We find: 1 ten and 7 ones = ?",
   "steps": [
    "1 ten is 10.",
@@ -439,6 +458,7 @@
   "box": ["60"]
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "How many intervals is it from 30 to 39?"},
   "goal": "We decide: where 32 and 39 go on the number line.",
   "steps": [
    "There are 10 intervals from 30 to 40. Each interval is 1.",
@@ -456,6 +476,7 @@
   "pic": {"fp": "1bd728e", "first": true, "write": [{"k": "line", "lo": 30, "hi": 40, "step": 1, "lab": [30, 40], "jumps": [[30, 31, "1"], [31, 32, "1"], [32, 33, "1"], [33, 34, "1"], [34, 35, "1"], [35, 36, "1"], [36, 37, "1"], [37, 38, "1"], [38, 39, "1"], [39, 40, "1"]]}, {"k": "line", "lo": 30, "hi": 40, "step": 1, "lab": [30, 40, 32], "jumps": [[30, 31, "1"], [31, 32, "2"]]}, {"k": "line", "lo": 30, "hi": 40, "step": 1, "lab": [30, 40, 32, 39], "jumps": [[30, 31, "1"], [31, 32, "2"], [32, 33, "3"], [33, 34, "4"], [34, 35, "5"], [35, 36, "6"], [36, 37, "7"], [37, 38, "8"], [38, 39, "9"]]}, {"k": "own", "crop": [0, -22, 700, 150], "marks": [["arrow", 160.4, 14, 160.4, 56, "b"], ["t", 160.4, 0, "32", "b", 26], ["arrow", 602.8000000000001, 14, 602.8000000000001, 56, "b"], ["t", 602.8000000000001, 0, "39", "b", 26]]}], "see": [["Look at the line. It goes from 30 to 40.", {"k": "own", "crop": [0, -22, 700, 150]}], ["Each jump is 1. Count on from 30 to 32.", {"k": "line", "lo": 30, "hi": 40, "step": 1, "lab": [30, 40], "jumps": [[30, 31, "1"], [31, 32, "2"]], "ask": [32]}], ["Now count on from 30 to 39.", {"k": "line", "lo": 30, "hi": 40, "step": 1, "lab": [30, 40], "jumps": [[30, 31, "1"], [31, 32, "2"], [32, 33, "3"], [33, 34, "4"], [34, 35, "5"], [35, 36, "6"], [36, 37, "7"], [37, 38, "8"], [38, 39, "9"]], "ask": [39]}], ["So draw 2 arrows, 1 on each mark.", {"k": "own", "crop": [0, -22, 700, 150]}]], "make": [["Hold a counting stick. One end is 30. The other end is 40.", {"k": "line", "lo": 30, "hi": 40, "step": 1, "lab": [30, 40]}], ["Start at 30. Count on in 1s to 32.", {"k": "line", "lo": 30, "hi": 40, "step": 1, "lab": [30, 40], "jumps": [[30, 31, "1"], [31, 32, "2"]]}], ["Put a counter there.", {"k": "line", "lo": 30, "hi": 40, "step": 1, "lab": [30, 40], "jumps": [[30, 31, "1"], [31, 32, "2"]], "pts": [[32]]}], ["Now start at 30 again. Count on in 1s to 39.", {"k": "line", "lo": 30, "hi": 40, "step": 1, "lab": [30, 40], "jumps": [[30, 31, "1"], [31, 32, "2"], [32, 33, "3"], [33, 34, "4"], [34, 35, "5"], [35, 36, "6"], [36, 37, "7"], [37, 38, "8"], [38, 39, "9"]]}]]}
  },
  "youdo-11": {
+  "asks": {"n": 3, "1": "Start at 66. Which numbers come next?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "Each mark is 1 more.",
@@ -471,6 +492,7 @@
   "answer": "The missing numbers are 67, 68, 69, 71, 72 and 73."
  },
  "youdo-12": {
+  "asks": {"n": 4, "1": "How much is each interval from 47 to 57?"},
   "goal": "We decide: is the arrow on 87?",
   "steps": [
    "The line starts at 47. It ends at 57.",
@@ -491,6 +513,7 @@
   ]
  },
  "youdo-13": {
+  "asks": {"n": 4, "2": "How many jumps is it from 23 to the second arrow?"},
   "goal": "We find: the numbers the arrows point to.",
   "steps": [
    "There are 10 intervals from 20 to 30. Each interval is 1.",
@@ -507,6 +530,7 @@
   "answer": "The arrows point to 23 and 28."
  },
  "youdo-14": {
+  "asks": {"n": 4, "2": "Which 3 numbers come just before 70?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Each interval is 1.",

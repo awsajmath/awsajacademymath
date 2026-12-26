@@ -240,6 +240,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 6, "3": "Which choice has 3 twos multiplied?"},
   "goal": "We decide: which is the same as 2³?",
   "steps": [
    "The small 3 means 3 twos multiplied.",
@@ -343,6 +344,7 @@
   "fill": ["9", "9", "9"]
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "We multiply by 1 again and again. What do we get?"},
   "goal": "We find: 1³.",
   "steps": [
    "1³ means 1 × 1 × 1. We multiply, we do not add.",
@@ -464,6 +466,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 5, "3": "Is 27 a number × itself × itself?"},
   "goal": "We decide: which are cube numbers?",
   "steps": [
    "A cube number is a number × itself × itself.",
@@ -496,6 +499,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "What does 3³ mean: 3 × 3 or 3 × 3 × 3?"},
   "goal": "We decide: is Khadija right that 1³ is 1 and 3³ is 9?",
   "steps": [
    "1³ = 1 × 1 × 1 = 1. That part is right.",
@@ -692,6 +696,7 @@
   "answer": "6 × 6 = 36."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "How many are in 3 rows of 3?"},
   "goal": "We find: 3 squared. 3 squared means 3 × 3.",
   "steps": [
    "The small 2 means 2 threes multiplied.",

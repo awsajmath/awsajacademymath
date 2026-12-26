@@ -28,6 +28,7 @@
   "answer": "1 foot = 12 inches."
  },
  "ido-0": {
+  "asks": {"n": 3, "1": "How many cm does each new inch add?"},
   "goal": "We find: the missing numbers on the double number line, and 4 inches ≈ ? cm.",
   "steps": [
    "Use the fact: 1 inch ≈ 2.5 cm.",
@@ -260,6 +261,7 @@
   "fill": ["8.8"]
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "4 inches is about 10 cm. How long is 5 inches?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "4 inches is about 10 cm. That is not more than 10.",
@@ -276,6 +278,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? inches is about ? cm"]}]], "write": [{"k": "eq", "rows": ["? inches is about ? cm"]}, {"k": "eq", "rows": ["5 inches is about 12.5 cm"]}, {"k": "eq", "rows": ["5 inches is about 12.5 cm"]}, {"k": "eq", "rows": ["5 inches is about 12.5 cm", "6 inches is about 15 cm", "7 inches is about 17.5 cm"]}]}
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Which is heavier: 1 kg or 1 lb?"},
   "goal": "We decide: True or False for each.",
   "steps": [
    "10 miles: 10 × 1.6 = 16 km. True.",
@@ -395,6 +398,7 @@
   "fill": ["5 cm"]
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "A whole has fewer parts. Is each part bigger or smaller?"},
   "goal": "We decide: which is bigger, 1/4 or 1/6?",
   "steps": [
    "1/4 is 1 of 4 equal parts. 1/6 is 1 of 6.",

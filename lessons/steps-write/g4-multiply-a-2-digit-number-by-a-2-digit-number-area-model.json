@@ -1,5 +1,6 @@
 {
  "pre-2": {
+  "asks": {"n": 4, "2": "20 is the tens part. Which digit is the other part?"},
   "goal": "We find: 26 = 20 + ?",
   "steps": [
    "The whole is 26. One part is 20.",
@@ -70,6 +71,7 @@
   }
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4,368 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 3.",
@@ -469,6 +471,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × ? = ?"]}]], "write": [{"k": "eq", "rows": ["? × ? = ?"]}, {"k": "eq", "rows": ["23 × 34 = ?"]}, {"k": "eq", "rows": ["23 × 34 = ?"]}, {"k": "eq", "rows": ["23 × 34 = 782", "12 × 61 = 732"]}]}
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "How many boxes are still empty?"},
   "goal": "We decide: what is missing in Fatima's work.",
   "steps": [
    "Split 34 into 30 and 4. Split 26 into 20 and 6. Draw the area model: 4 boxes.",

@@ -443,6 +443,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 3, "1": "Which things make a group of 3?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Count the balls: 1, 2. Circle them.",
@@ -458,6 +459,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["ring", 49, 18, 232, 120, "b"], ["t", 110.9, 78.1, "1", "k", 30], ["t", 221, 78.1, "2", "k", 30]]}, {"k": "own", "marks": [["ring", 49, 18, 232, 120, "b"], ["paint", "M342 240a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "r"], ["paint", "M437 240a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "r"], ["paint", "M532 240a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "r"], ["t", 380, 240, "1", "k", 34], ["t", 475, 240, "2", "k", 34], ["t", 570, 240, "3", "k", 34]]}, {"k": "own", "marks": [["ring", 49, 18, 232, 120, "b"], ["paint", "M342 240a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "r"], ["paint", "M437 240a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "r"], ["paint", "M532 240a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "r"]]}]}
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "How else can we show 2?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 2 dots on the first card.",

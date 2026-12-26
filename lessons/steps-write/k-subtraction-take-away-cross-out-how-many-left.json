@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 4, "3": "Which shape has 3 straight sides?"},
   "goal": "We find: the triangle.",
   "steps": [
    "Look at each shape.",
@@ -17,6 +18,7 @@
   "answer": "The triangle is on the right."
  },
  "warm-0": {
+  "asks": {"n": 3, "2": "What number did you say last?"},
   "goal": "We find: how many stars?",
   "steps": [
    "Touch each star once.",
@@ -32,6 +34,7 @@
   "answer": "There are 7 stars."
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "What number did you say last?"},
   "goal": "We find: how many apples?",
   "steps": [
    "Touch each apple once.",
@@ -47,6 +50,7 @@
   "answer": "There are 6 apples."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "What are the 2 numbers after 3?"},
   "goal": "We find: the whole. The parts are 3 and 2.",
   "steps": [
    "The parts are 3 and 2.",
@@ -61,6 +65,7 @@
   "answer": "The whole is 5."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "How many more from 3 to 4?"},
   "goal": "We find: the whole is 4, one part is 3. What is the other part?",
   "steps": [
    "The whole is 4.",
@@ -315,6 +320,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Can 9 be right? Why?"},
   "goal": "We decide: Laith says now there are 9 cars. True or False?",
   "steps": [
    "First there were 7 cars.",
@@ -347,6 +353,7 @@
   "fill": ["5"]
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How many dots are there in all?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Draw 4 dots. They are left.",
@@ -413,6 +420,7 @@
   "pic": {"fp": "3vgkg", "first": true, "write": [{"k": "gk", "p": [["tf", 10, 0]]}, {"k": "gk", "p": [["tf", 10, 0, {"x": 7}]]}, {"k": "gk", "p": [["tf", 10, 0, {"x": 7}], ["eq", "10 − 7 = [?]", 40]]}, {"k": "gk", "p": [["tf", 10, 0, {"x": 7}], ["eq", "10 − 7 = {b:3}", 40]]}], "see": [["Look at the 10 counters.", {"k": "own"}], ["7 have a cross. They are taken away.", {"k": "own", "marks": [["path", "M160,4 H264 V108 H4 V56 H160 Z", "y"]]}], ["Count the counters with no cross.", {"k": "own", "marks": [["path", "M4,4 H160 V56 H4 Z", "b"]]}], ["So write how many there are now.", [{"k": "own", "h": 230, "marks": [["path", "M4,4 H160 V56 H4 Z", "b"]]}, {"k": "gk", "p": [["eq", "Now there are [?].", 36]]}]]], "make": [["Put 10 red counters on the ten frame.", {"k": "gk", "p": [["tf", 10, 0]]}], ["7 are taken away. Cross out 7.", {"k": "gk", "p": [["tf", 10, 0, {"x": 7}]]}], ["Count the counters left. How many?", {"k": "gk", "p": [["tf", 10, 0, {"x": 7}], ["eq", "10 − 7 = [?]", 40]]}]]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "How many have no cross?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "First there are 8 apples.",

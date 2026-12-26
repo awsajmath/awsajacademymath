@@ -516,6 +516,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Which cards have no match?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Look at the ball. Find the other ball.",
@@ -533,6 +534,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["ring", 3, 3, 200, 132, "r"], ["ring", 437, 151, 200, 132, "r"]]}, {"k": "own", "marks": [["ring", 3, 3, 200, 132, "r"], ["ring", 220, 3, 200, 132, "b"], ["ring", 3, 151, 200, 132, "b"], ["ring", 437, 151, 200, 132, "r"]]}, {"k": "own", "marks": [["ring", 3, 3, 200, 132, "r"], ["ring", 220, 3, 200, 132, "b"], ["ring", 3, 151, 200, 132, "b"], ["ring", 437, 151, 200, 132, "r"], ["ring", 438.5, 3.6, 200.6, 131.4], ["ring", 220.1, 150.9, 200.6, 131.4]]}, {"k": "own", "marks": [["ring", 3, 3, 200, 132, "r"], ["ring", 220, 3, 200, 132, "b"], ["ring", 3, 151, 200, 132, "b"], ["ring", 437, 151, 200, 132, "r"]]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "What do we look at to draw it?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick my cup.",

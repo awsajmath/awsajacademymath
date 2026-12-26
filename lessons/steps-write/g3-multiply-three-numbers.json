@@ -248,6 +248,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 × ? × 5 = ?"]}]], "write": [{"k": "eq", "rows": ["2 × ? × 5 = ?"]}, {"k": "eq", "rows": ["2 × 7 × 5 = ?"]}, {"k": "eq", "rows": ["2 × 7 × 5 = ?"]}, {"k": "eq", "rows": ["2 × 7 × 5 = 70", "5 × 2 × 4 = 40"]}]}
  },
  "warm-3": {
+  "asks": {"n": 4, "3": "Put the hour and minutes together. What time is it?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35.",

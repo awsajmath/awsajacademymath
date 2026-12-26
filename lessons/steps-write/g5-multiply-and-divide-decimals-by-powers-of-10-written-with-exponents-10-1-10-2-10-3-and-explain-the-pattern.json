@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 4, "1": "Which is the first column that is different?"},
   "goal": "We find: < or > for 2.47 and 2.5.",
   "steps": [
    "Write 0 in the empty places: 2.50. Now both have 2 decimal places.",
@@ -115,6 +116,7 @@
   "fill": ["6", "0"]
  },
  "pre-0": {
+  "asks": {"n": 4, "1": "What is 100 × 10?"},
   "goal": "We find: 10 × 10 × 10. Is it 30, 100 or 1,000?",
   "steps": [
    "Multiply 2 tens first: 10 × 10 = 100.",
@@ -263,6 +265,7 @@
   "fill": ["1,000"]
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Does ÷ 10¹ make 149.3 bigger or smaller?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "5.82 × 10²: 2 places left. It is 582. True.",
@@ -296,6 +299,7 @@
   "fill": ["✓", "✗", "✓"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "How do we get from 250 to 25?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "2.5 to 25 is 1 place left in all.",
@@ -346,6 +350,7 @@
   "fill": ["0", "0", "2"]
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "How many 10s do we multiply to make 1,000?"},
   "goal": "We find: each number as a power of 10.",
   "steps": [
    "100 = 10 × 10. That is two 10s: 10².",
@@ -556,6 +561,7 @@
   "fill": ["8"]
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "From 47 to 0.47, how many places does the 4 move?"},
   "goal": "We find: the 3 missing exponents.",
   "steps": [
    "2.5 to 2,500: the 2 moves from ones to thousands, 3 places. 2.5 × 10³ = 2,500.",
@@ -681,6 +687,7 @@
   "ask": "Complete. // 620 ÷ 10¹ = [62], 620 ÷ 10² = [6.2], 620 ÷ 10³ = [0.62] // The exponent goes up by 1. The digits move 1 more place: {left|*right}"
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "Move the digits of 36 one place right. What is it?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Choose 10¹. The digits move 1 place left.",

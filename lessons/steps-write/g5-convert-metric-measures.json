@@ -16,6 +16,7 @@
   "answer": "4 km = 4,000 m, 4,000 m = 4 km and 3 m = 300 cm."
  },
  "wedo-0": {
+  "asks": {"n": 5, "2": "How many cm make 1 m?"},
   "goal": "We find: 1 kg = ? g and 1 L = ? mL and 1 m = ? cm and 1 cm = ? mm.",
   "steps": [
    "1 kg = 1,000 g.",
@@ -152,6 +153,7 @@
   "answer": "5 kg = 5,000 g and 3 L = 3,000 mL."
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "What do we divide by to change mm to cm?"},
   "goal": "We find: 6,000 g = ? kg and 80 mm = ? cm.",
   "steps": [
    "6,000 g: ÷ 1,000, digits move 3 places right. 6,000 ÷ 1,000 = 6.",
@@ -166,6 +168,7 @@
   "answer": "6,000 g = 6 kg and 80 mm = 8 cm."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "How many cm is 4.2 m?"},
   "goal": "We decide which is greater: 45 cm or 4.2 m.",
   "steps": [
    "The units are different. Change m to cm. 1 m = 100 cm.",
@@ -184,6 +187,7 @@
   "pic": {"make": [["Lay 4 meter sticks end to end. Add 20 cm more. How many cm is this?", {"k": "bar", "rows": [{"lab": "4.2 m", "parts": [[100, "1 m", "o"], [100, "1 m", "o"], [100, "1 m", "o"], [100, "1 m", "o"], [20, "20", "o"]]}]}], ["Lay a 45 cm strip under the sticks. Does it reach the end of 1 stick?", {"k": "bar", "rows": [{"lab": "4.2 m", "parts": [[100, "1 m", "o"], [100, "1 m", "o"], [100, "1 m", "o"], [100, "1 m", "o"], [20, "20", "o"]]}, {"lab": "45 cm", "parts": [[45, "45", "g"]]}]}]], "see": [["Look at the units. They are not the same. Change m to cm.", {"k": "cards", "items": [["1 m", "100 cm"], ["4.2 m", "? cm"]]}], ["Big to small: × 100. How many places do the digits move?", {"k": "pv", "cols": "H T O . t", "rows": [["m", "4.2"], ["cm", "???"]], "move": [0, 1]}], ["Now both are in cm. Which bar is longer?", {"k": "bar", "rows": [{"lab": "4.2 m", "parts": [[100, "100", "o"], [100, "100", "o"], [100, "100", "o"], [100, "100", "o"], [20, "20", "o"]]}, {"lab": "45 cm", "parts": [[45, "45", "g"]]}]}]], "write": [{"k": "cards", "items": [["1 m", "100 cm"], ["4.2 m", "? cm"]]}, {"k": "pv", "cols": "H T O . t", "rows": [["m", "4.2"], ["cm", "???"]], "move": [0, 1]}, {"k": "bar", "rows": [{"lab": "4.2 m", "parts": [[100, "100", "o"], [100, "100", "o"], [100, "100", "o"], [100, "100", "o"], [20, "20", "o"]]}, {"lab": "45 cm", "parts": [[45, "45", "g"]]}]}, {"k": "eq", "rows": ["4.2 m = 420 cm", "420 cm > 45 cm"]}]}
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "How many mL are in 5.1 L?"},
   "boxes": ["<", "=", ">"],
   "goal": "We decide: <, > or = for each pair.",
   "steps": [
@@ -216,6 +220,7 @@
   "fill": ["<", "=", ">"]
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "From m to km, does the number get bigger or smaller?"},
   "goal": "We decide: m to km, multiply by 1,000?",
   "steps": [
    "1,000 m = 1 km. A km is the bigger unit.",
@@ -275,6 +280,7 @@
   ]
  },
  "exit-1": {
+  "asks": {"n": 3, "2": "What is 1.5 × 100?"},
   "goal": "We decide: which is greater, 15 cm or 1.5 m.",
   "steps": [
    "1 m = 100 cm. Big to small: × 100.",
@@ -371,6 +377,7 @@
   "fill": ["1,050", "1,050"]
  },
  "pre-2": {
+  "asks": {"n": 5, "2": "How many mm are in 1 m?"},
   "goal": "We decide: which is longest: 1 cm, 1 m or 1 mm?",
   "steps": [
    "Use mm for all 3. 1 cm = 10 mm.",
@@ -492,6 +499,7 @@
   }
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Is 1 t too light or too heavy for rice?"},
   "goal": "We decide: the best unit for a bag of rice.",
   "steps": [
    "1 g is about 1 paper clip. That is too light.",
@@ -515,6 +523,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 3, "1": "From L to mL, does the number get bigger or smaller?"},
   "goal": "We decide: L to mL, divide by 1,000?",
   "steps": [
    "1 L = 1,000 mL. A mL is the smaller unit.",

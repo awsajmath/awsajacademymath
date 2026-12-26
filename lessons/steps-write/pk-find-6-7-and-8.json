@@ -298,6 +298,7 @@
   }
  },
  "wedo-4": {
+  "asks": {"n": 4, "3": "5 and how many more make 6?"},
   "goal": "We find: how to take 6 buttons.",
   "steps": [
    "Look at the buttons. We need 6.",
@@ -472,6 +473,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "6 and how many more make 7?"},
   "goal": "We find: how to color 7 circles.",
   "steps": [
    "Look at the circles. We color 7.",
@@ -499,6 +501,7 @@
   "note": "Any 7 of the 10 circles are right."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Which other cards show 7?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Count the first ten frame: 7.",
@@ -516,6 +519,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["ring", 3, 3, 200, 140, "r"]]}, {"k": "own", "marks": [["ring", 3, 3, 200, 140, "r"], ["ring", 220, 3, 200, 140, "r"], ["ring", 437, 3, 200, 140, "r"]]}, {"k": "own", "marks": [["ring", 3, 3, 200, 140, "r"], ["ring", 220, 3, 200, 140, "r"], ["ring", 437, 3, 200, 140, "r"], ["ring", 2.7, 160.1, 200.6, 138.5], ["ring", 221, 160.1, 200.6, 138.5], ["ring", 437.6, 160.1, 200.6, 138.5]]}, {"k": "own", "marks": [["ring", 3, 3, 200, 140, "r"], ["ring", 220, 3, 200, 140, "r"], ["ring", 437, 3, 200, 140, "r"]]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "5 on top. How many below?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Circle 7.",

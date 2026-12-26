@@ -65,6 +65,7 @@
   "answer": "504 − 238 = 266."
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "Start at 1.2 and count on. What is in each box?"},
   "goal": "We find: the numbers in the boxes, counting in tenths.",
   "steps": [
    "1 to 2 has 10 equal intervals. Each interval is 0.1 (1 tenth).",
@@ -82,6 +83,7 @@
   "keep": [{"k": "line", "lo": 1, "hi": 2, "step": 0.1, "ask": [1.3, 1.4, 1.5], "jumps": [[1, 1.1, "0.1"]]}, {"k": "line", "lo": 1, "hi": 2, "step": 0.1, "ask": [1.3, 1.4, 1.5], "ring": [1.2], "jumps": [[1.2, 1.3, "+0.1"], [1.3, 1.4, "+0.1"], [1.4, 1.5, "+0.1"]]}, {"k": "line", "lo": 1, "hi": 2, "step": 0.1, "ring": [1.3, 1.4, 1.5], "jumps": [[1.2, 1.3, "+0.1"], [1.3, 1.4, "+0.1"], [1.4, 1.5, "+0.1"]]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "Share 10 tenths into 5 equal parts. How much is each interval?"},
   "goal": "We find: what each interval is worth, and the number in the box.",
   "steps": [
    "4 to 5 has 5 equal intervals. They make 1 whole.",
@@ -98,6 +100,7 @@
   "answer": "Each interval is 0.2. The box is 4.4."
  },
  "ido-0": {
+  "asks": {"n": 3, "2": "Start at 0.2 and count on. What is in each box?"},
   "goal": "We find: the numbers in the boxes, counting in tenths.",
   "steps": [
    "0 to 1 has 10 equal intervals. Each interval is 0.1 (1 tenth).",
@@ -113,6 +116,7 @@
   "answer": "The boxes are 0.3, 0.6 and 0.8."
  },
  "ido-1": {
+  "asks": {"n": 3, "2": "Start at 4.2 and count on. What is in each box?"},
   "goal": "We find: the numbers in the boxes, counting in tenths.",
   "steps": [
    "4 to 5 has 10 equal intervals. Each interval is 0.1 (1 tenth).",
@@ -128,6 +132,7 @@
   "answer": "The boxes are 4.3 and 4.7."
  },
  "ido-2": {
+  "asks": {"n": 4, "3": "Share 10 tenths into 5 equal parts. How much is each interval?"},
   "goal": "We find: what each interval is worth, and the number at the arrow.",
   "steps": [
    "0 to 1 has 5 equal intervals. They make 1 whole.",
@@ -145,6 +150,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-0": {
+  "asks": {"n": 3, "2": "Count on from 2 in tenths. Where is the arrow?"},
   "goal": "We find: the number at the arrow.",
   "steps": [
    "2 to 3 has 10 equal intervals. Each interval is 0.1 (1 tenth).",
@@ -161,6 +167,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "What number comes after 1.9? Then what comes next?"},
   "goal": "We find: the numbers in the boxes, counting in tenths.",
   "steps": [
    "Each interval is 0.1 (1 tenth). 10 tenths make 1 whole.",
@@ -177,6 +184,7 @@
   "answer": "The boxes are 1.9, 2 and 2.1."
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "Start at 0.1 and count on. What is in each box?"},
   "goal": "We find: the numbers in the boxes, counting in tenths.",
   "steps": [
    "0 to 1 has 10 equal intervals. Each interval is 0.1 (1 tenth).",
@@ -192,6 +200,7 @@
   "answer": "The boxes are 0.2, 0.5 and 0.9."
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "Count on from 0.5 in tenths. Where is the arrow?"},
   "goal": "We find: the number at the arrow.",
   "steps": [
    "0 to 1 has 10 equal intervals. Each interval is 0.1 (1 tenth).",
@@ -208,6 +217,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-2": {
+  "asks": {"n": 3, "2": "Start at 6.3 and count on. What is in each box?"},
   "goal": "We find: the numbers in the boxes, counting in tenths.",
   "steps": [
    "6 to 7 has 10 equal intervals. Each interval is 0.1 (1 tenth).",
@@ -223,6 +233,7 @@
   "answer": "The boxes are 6.4 and 6.8."
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Start at 4.2. Where are we after 3 intervals?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Each interval is 1 tenth.",
@@ -255,6 +266,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["nl", 0, 1, 0.1, {"m": {"0.6": "r", "0.7": "r", "0.8": "r", "0.9": "b"}, "j": [[0.6, 0.7, "", 0], [0.7, 0.8, "", 0], [0.8, 0.9, "+0.1"]], "l": [0, 1]}], ["eq", "0.6,  0.7,  0.8,  {b:0.9}", 38]]}]
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "We have 9 tenths. How many tenths with 1 more?"},
   "goal": "We find: what comes after 0.9 when we count in tenths.",
   "steps": [
    "0.9 is 9 tenths.",
@@ -287,6 +299,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["clk", 12, 0, {"a": [0, 60], "lab": "1 hour"}], ["trk", ["5", "10", "15", "20", "25", "30", "35", "40", "45", "50", "55", "60"], {"now": 11, "per": 12}], ["eq", "1 hour = {b:60} minutes", 34]]}]
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "Is 1.10 more or less than 1.9?"},
   "goal": "We decide: does 1.10 come after 1.9?",
   "steps": [
    "1.9 is 1 whole and 9 tenths.",
@@ -322,6 +335,7 @@
   "keep": [-1, {"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": "ends"}, [{"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": "ends", "jumps": [[0.0, 0.2, "?"], [0.2, 0.4, "?"], [0.4, 0.6, "?"], [0.6, 0.8, "?"], [0.8, 1.0, "?"]]}, {"k": "eq", "rows": ["10 tenths ÷ 5 = ? tenths"]}], [{"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": "ends", "jumps": [[0.0, 0.2, "2 tenths"], [0.2, 0.4, "2 tenths"], [0.4, 0.6, "2 tenths"], [0.6, 0.8, "2 tenths"], [0.8, 1.0, "2 tenths"]]}, {"k": "eq", "rows": ["2 tenths = 0.?"]}], [{"k": "line", "lo": 0, "hi": 1, "step": 0.1, "lab": "ends", "jumps": [[0.0, 0.2, "0.2"], [0.2, 0.4, "0.2"], [0.4, 0.6, "0.2"], [0.6, 0.8, "0.2"], [0.8, 1.0, "0.2"]]}, {"k": "cards", "items": ["a) 0.1", "b) 0.2", "c) 0.5", "d) 5"], "now": [1], "w": 4}]]
  },
  "youdo-4": {
+  "asks": {"n": 5, "1": "Is 3.2 before or after 3?"},
   "goal": "We find: the numbers between 2 and 3.",
   "steps": [
    "2.5 is 2 ones and 5 tenths. Yes.",
@@ -376,6 +390,7 @@
   "fill": ["0.3", "0.9"]
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "How many jumps after 1 is 1.6?"},
   "goal": "We find: the mark for 1.6.",
   "steps": [
    "There are 10 equal jumps from 1 to 2. Each jump is 0.1.",

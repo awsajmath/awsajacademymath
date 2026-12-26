@@ -46,6 +46,7 @@
   "answer": "7 × 8 = 56."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 5. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 12.5 rounded to the nearest whole number.",
   "steps": [
    "Circle the ones digit: 2.",
@@ -358,6 +359,7 @@
   "keep": [{"k": "col", "op": "+", "rows": ["2.5", "3.16"], "ans": "?.??", "heads": true}, {"k": "col", "op": "+", "rows": ["2.50", "3.16"], "ans": "?.??", "heads": true, "hi": [-2]}, {"k": "col", "op": "+", "rows": ["2.50", "3.16"], "ans": "?.?6", "heads": true, "hi": [-2]}, {"k": "col", "op": "+", "rows": ["2.50", "3.16"], "ans": "?.66", "heads": true, "hi": [-1]}, {"k": "col", "op": "+", "rows": ["2.50", "3.16"], "ans": "?.66", "heads": true, "hi": [0]}, [{"k": "col", "op": "+", "rows": ["2.50", "3.16"], "ans": "5.66", "heads": true}, {"k": "gk", "p": [["opt", [["a) 5.66", "now"], "b) 3.41", "c) 5.21", "d) 2.816"], {"per": 4}]]}]]
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "How much do 0 hundredths add to a number?"},
   "goal": "We decide: is 2.5 the same as 2.50?",
   "steps": [
    "2.5 is 2 ones and 5 tenths.",
@@ -414,6 +416,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3.? + 4.?? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3.? + 4.?? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3.1 + 4.25 = ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["3.1 + 4.25 = 7.35", "2.4 + 5.13 = 7.53"]}]]}
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "How should Rania line up the numbers?"},
   "goal": "We decide: is Rania's addition right?",
   "steps": [
    "Rania lined up the last digits. The points are not in 1 column.",

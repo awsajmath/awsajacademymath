@@ -61,6 +61,7 @@
   "answer": "Half of 4 = 2."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which side of the scale is up?"},
   "goal": "We decide: which is lighter?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -75,6 +76,7 @@
   "answer": "The cup is lighter."
  },
  "warm-3": {
+  "asks": {"n": 8, "7": "How many are 4 tens and 3 ones?"},
   "goal": "We find: 4 tens and 3 ones = ?",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40.",
@@ -90,6 +92,7 @@
   "answer": "4 tens and 3 ones is 43."
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "How many 2s do we count to get to 12?"},
   "goal": "We find: how many circles show 12.",
   "steps": [
    "The key says 1 circle = 2.",
@@ -156,6 +159,7 @@
   "answer": "3 circles."
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "How many 2s do we count to get to 8?"},
   "goal": "We find: how many circles show 8.",
   "steps": [
    "The key says 1 circle = 2.",
@@ -188,6 +192,7 @@
   "keep": [{"k": "gk", "p": [["clk", 2, 0, {"lab": "2 o’clock"}]]}, {"k": "gk", "p": [["clk", 2, 0, {"lab": "1 hour on", "a": [10, 15]}]]}, {"k": "gk", "p": [["clk", 2, 0, {"lab": "minute hand: stays at 12"}]]}, {"k": "gk", "p": [["row", ["clk", 2, 0, {"lab": "2 o’clock"}], ["clk", 3, 0, {"lab": "3 o’clock"}], {"gap": 40}], ["eq", "1 hour after: {b:3 o’clock}", 28]]}]
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "1 circle = 5 votes. How many circles for 40 votes?"},
   "goal": "We decide: which key is better for 20, 35 and 40 votes.",
   "steps": [
    "1 circle = 1 vote: 40 votes need 40 circles.",
@@ -205,6 +210,7 @@
   "keep": [-1, 0, 1, 2, {"k": "gk", "p": [["grp", 8, 1, {"k": "ring", "t": "5"}], ["opt", [["1 circle = 1 vote", "dim"], ["1 circle = 5 votes", "now"]]]]}]
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "1 circle = 10 votes. How many circles for 40 votes?"},
   "goal": "We decide: is 1 circle = 1 vote a good key for 40 votes?",
   "steps": [
    "1 circle = 1 vote needs 40 circles. That is too many.",
@@ -222,6 +228,7 @@
   "keep": [-1, 0, {"k": "line", "lo": 0, "hi": 40, "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"]]}, {"k": "gk", "p": [["grp", 4, 1, {"k": "ring", "t": "10"}], ["t", "4 circles", "k"]]}, {"k": "gk", "p": [["grp", 4, 1, {"k": "ring", "t": "10"}], ["t", "1 circle = 10 votes", "k"], ["opt", [["Yes", "dim"], ["No", "now"]]]]}]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "1 circle = 10 votes. How many votes are 4 circles?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Count 4 circles in 2s: 2, 4, 6, 8.",
@@ -240,6 +247,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Red could have ? votes."]}]], "write": [{"k": "eq", "rows": ["Red could have ? votes."]}, {"k": "eq", "rows": ["Red could have ? votes."]}, {"k": "eq", "rows": ["Red could have ? votes."]}, {"k": "eq", "rows": ["Red could have ? votes."]}]}
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "Count in 5s for rugby. How many circles is that?"},
   "goal": "We find: how many circles to draw for each sport.",
   "steps": [
    "Tennis: 5. That is 1 circle.",
@@ -278,6 +286,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "1 circle is 2 children. How do we show 1 more?"},
   "goal": "We find: how many circles to draw for each fruit.",
   "steps": [
    "Apple: count 2, 4, 6. That is 3 circles.",
@@ -315,6 +324,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "1 circle is 10 votes. How do we show 5?"},
   "goal": "We find: how many circles to draw for each color.",
   "steps": [
    "Red: count 10, 20. That is 2 circles.",
@@ -352,6 +362,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "3 circles show 6 cats. How do we show 1 more?"},
   "goal": "We find: how many circles to draw for each pet.",
   "steps": [
    "Dog: count 2, 4. That is 2 circles.",
@@ -422,6 +433,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "1 circle is 10. How much of 10 is 5?"},
   "goal": "We find: how many circles show 25 books.",
   "steps": [
    "Count in 10s: 10, 20. That is 2 circles.",
@@ -458,6 +470,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "We counted in 5s to 20. How many circles is that?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Pick the key: 1 circle = 5 votes.",
@@ -476,6 +489,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 circle = 5 votes. Draw ? circles."]}]], "write": [[{"k": "pad", "h": 190, "marks": [["paint", "M180 34a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["t", 320, 34, "= 5 votes", "k", 30]]}, {"k": "eq", "rows": ["1 circle = 5 votes. Draw ? circles."]}], [{"k": "pad", "h": 190, "marks": [["paint", "M180 34a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["t", 320, 34, "= 5 votes", "k", 30], ["paint", "M72 130a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "o"], ["paint", "M212 130a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "o"], ["paint", "M352 130a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "o"], ["paint", "M492 130a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "o"], ["t", 110, 130, "5", "k", 34], ["t", 250, 130, "10", "k", 34], ["t", 390, 130, "15", "k", 34], ["t", 530, 130, "20", "k", 34]]}, {"k": "eq", "rows": ["1 circle = 5 votes. Draw ? circles."]}], [{"k": "pad", "h": 190, "marks": [["paint", "M180 34a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["t", 320, 34, "= 5 votes", "k", 30], ["paint", "M72 130a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "o"], ["paint", "M212 130a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "o"], ["paint", "M352 130a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "o"], ["paint", "M492 130a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "o"], ["t", 110, 130, "1", "k", 34], ["t", 250, 130, "2", "k", 34], ["t", 390, 130, "3", "k", 34], ["t", 530, 130, "4", "k", 34]]}, {"k": "eq", "rows": ["1 circle = 5 votes. Draw 4 circles."]}], [{"k": "pad", "h": 190, "marks": [["paint", "M180 34a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z", "o"], ["t", 320, 34, "= 5 votes", "k", 30], ["paint", "M72 130a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "o"], ["paint", "M212 130a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "o"], ["paint", "M352 130a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "o"], ["paint", "M492 130a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "o"]]}, {"k": "eq", "rows": ["1 circle = 5 votes. Draw 4 circles.", "1 circle = 10 votes. Draw 2 circles."]}]]}
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "How many circles does each sport need?"},
   "goal": "We find: how many circles to draw in each row.",
   "steps": [
    "Look at the key: 1 circle = 5 votes.",

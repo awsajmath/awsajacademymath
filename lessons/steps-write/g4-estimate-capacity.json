@@ -30,6 +30,7 @@
   "answer": "2 km = 2,000 m. Circle c) 2,000."
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "How many mL are 10 parts of 100 mL?"},
   "goal": "We find: 1 L = ? mL.",
   "steps": [
    "Think of 1 L as 10 equal parts of 100 mL.",
@@ -124,6 +125,7 @@
   "answer": "250 × 4 = 1,000."
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Is 50 mL too much for one spoon?"},
   "goal": "We decide: the best estimate for a spoon.",
   "steps": [
    "500 mL is a small water bottle. Too much.",
@@ -154,6 +156,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Is 1 L enough to fill a bucket?"},
   "goal": "We decide: the best estimate for a bucket.",
   "steps": [
    "10 mL is 2 spoons. Too little.",
@@ -184,6 +187,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "When a pitcher is full, are volume and capacity the same?"},
   "goal": "We decide: True or False for each statement.",
   "steps": [
    "The water inside now is the volume. Capacity is how much it holds when full. False.",
@@ -215,6 +219,7 @@
   "fill": ["✗", "✓", "✓"]
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "Which holds the least? Which holds the most?"},
   "goal": "We decide: the order of bucket, spoon and cup, smallest to largest.",
   "steps": [
    "A spoon holds about 5 mL.",
@@ -384,6 +389,7 @@
   "fill": ["1,000", "1,000", "1"]
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Does a little or a lot more water fit in B?"},
   "goal": "We decide: is it true that B has the greater capacity?",
   "steps": [
    "A and B have the same water inside.",
@@ -475,6 +481,7 @@
   "fill": ["600", "1,000"]
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "How many halves make the whole glass?"},
   "goal": "We find: about how much the glass holds.",
   "steps": [
    "The carton fills half of the glass: half is 500 mL.",
@@ -491,6 +498,7 @@
   "keep": [{"k": "bar", "rows": [{"lab": "glass", "parts": [[500, "500 mL", "b"], [500, "", "w", "d"]], "top": "?"}]}, {"k": "bar", "rows": [{"lab": "glass", "parts": [[500, "500 mL", "b"], [500, "500 mL", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"lab": "glass", "parts": [[500, "500 mL", "b"], [500, "500 mL", "b"]], "top": "1,000 mL"}]}, {"k": "gk", "p": [["eq", "500 + 500 = {b:1,000}", 34]]}]]
  },
  "exit-1": {
+  "asks": {"n": 3, "1": "How many quarters make the whole bottle?"},
   "goal": "We find: about how much the bottle holds.",
   "steps": [
    "A quarter of the bottle is 150 mL.",

@@ -29,6 +29,7 @@
   "answer": "9 × 6 = 54."
  },
  "warm-2": {
+  "asks": {"n": 6, "4": "Which are smaller parts: thirds or ninths?"},
   "goal": "We decide: which is smaller, 2/3 or 2/9.",
   "steps": [
    "Draw 2 bars the same length, in 3 and 9 equal parts.",
@@ -153,6 +154,7 @@
   "keep": [{"k": "own", "marks": []}, 1, 2, [{"k": "open", "stops": ["5", "9", "13", "17"], "jumps": [[0, 1, "+ 4"], [1, 2, "+ 4"], [2, 3, "+ 4"]]}, {"k": "eq", "rows": ["13 + 4 = 17"]}]]
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Which shape comes after a triangle?"},
   "goal": "We find: the next shape in the pattern.",
   "steps": [
    "The part that repeats is circle, triangle.",
@@ -204,6 +206,7 @@
   "keep": [{"k": "own", "marks": []}, 1, 2, [{"k": "open", "stops": ["4", "7", "10", "13"], "jumps": [[0, 1, "+ 3"], [1, 2, "+ 3"], [2, 3, "+ 3"]]}, {"k": "eq", "rows": ["10 + 3 = 13"]}]]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "7 squares and 3 more: how many squares?"},
   "goal": "We find: our own problem that works.",
   "steps": [
    "Draw step 1 with 4 squares.",
@@ -238,6 +241,7 @@
   "answer": "b) 13 (4, 7, 10, 13)."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "How many jumps of 5 minutes make 25 minutes?"},
   "goal": "We find: the time 25 minutes after 6:30.",
   "steps": [
    "Start at 6:30.",
@@ -424,6 +428,7 @@
   "fill": ["20"]
  },
  "youdo-1": {
+  "asks": {"n": 5, "3": "Can a step with 2 equal rows be an odd number?"},
   "goal": "We decide: which sentences are true.",
   "steps": [
    "Steps 1, 2, 3 have 2, 4, 6 squares.",
