@@ -888,7 +888,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 2
      },
      "items": [
       {
@@ -1099,23 +1099,23 @@
         "lesson": "G5_Numbers_to_1000000"
        },
        "ccss": [
-        "4.NBT.A.2"
+        "5.NBT.A.1"
        ],
-       "prompt": "Write the value of the 4 in 472,692.",
-       "form_prompt": "Write the value of the 4 in 472,692.",
+       "prompt": "Write the value of the 9 in 591,036.",
+       "form_prompt": "Write the value of the 9 in 591,036.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "400,000",
+       "answer": "90,000",
        "accept": [
-        "400,000",
-        "400000"
+        "90,000",
+        "90000"
        ],
-       "paper_answer": "400,000",
-       "answer_full": "400,000",
+       "paper_answer": "90,000",
+       "answer_full": "90,000",
        "points": 1,
-       "help": "Write the value of the 4 in 472,692. What number is missing in box?",
-       "read_aloud": "Write the value of the 4 in 472,692. What number is missing in box?",
+       "help": "Write the value of the 9 in 591,036. What number is missing in box?",
+       "read_aloud": "Write the value of the 9 in 591,036. What number is missing in box?",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1128,7 +1128,7 @@
         "url": "/lessons/g5-numbers-to-1000000/",
         "slug": "g5-numbers-to-1000000",
         "week": "W01",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 2",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1432,7 +1432,7 @@
      "key": "quiz-g5-essential/w06-key.pdf",
      "html": "quiz-g5-essential/w06.html",
      "key_html": "quiz-g5-essential/w06-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
@@ -1491,7 +1491,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 0
      },
      "items": [
       {
@@ -1603,39 +1603,43 @@
        "review_of": {
         "week": 4,
         "gap": 2,
-        "lesson": "G5_Introduction_to_long_division"
+        "lesson": "G5_Short_division"
        },
        "ccss": [
         "5.NBT.B.6"
        ],
-       "prompt": "Khawla says 832 ÷ 16 = 52. Circle True or False. Explain.",
-       "form_prompt": "Khawla says 832 ÷ 16 = 52. Circle True or False. Explain. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Find 70,827 ÷ 3. Use short division.",
+       "form_prompt": "Find 70,827 ÷ 3. Use short division.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "23,609",
        "accept": [
-        "1"
+        "23,609",
+        "23609"
        ],
-       "paper_answer": "True: 16 × 52 = 832",
-       "answer_full": "True: 16 × 52 = 832",
+       "paper_answer": "23,609",
+       "answer_full": "23,609",
        "points": 1,
-       "help": "Khawla says 832 ÷ 16 = 52. Circle True or False. Explain. What is 16 times 52?",
-       "read_aloud": "Khawla says 832 ÷ 16 = 52. Circle True or False. Explain. What is 16 times 52?",
+       "help": "Find 70,827 ÷ 3. Use short division.",
+       "read_aloud": "Find 70,827 ÷ 3. Use short division.",
        "model_boxes": false,
-       "answer_line": "True False 16 × 52 = ___",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g5-essential/w06.html",
+        "cell": "youdo-2"
+       },
        "source_lesson": {
-        "id": "G5_Introduction_to_long_division",
-        "title": "Introduction to long division",
-        "url": "/lessons/g5-introduction-to-long-division/",
-        "slug": "g5-introduction-to-long-division",
+        "id": "G5_Short_division",
+        "title": "Short division",
+        "url": "/lessons/g5-short-division/",
+        "slug": "g5-short-division",
         "week": "W04",
-        "problem": "You Do 5",
-        "helper": ""
+        "problem": "You Do 4",
+        "helper": "B"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -2415,7 +2419,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 5
      },
      "items": [
       {
@@ -2627,27 +2631,33 @@
        "review_of": {
         "week": 5,
         "gap": 4,
-        "lesson": "G5_Solve_problems_with_division"
+        "lesson": "G5_Long_division_with_remainders"
        },
        "ccss": [
-        "4.NBT.B.6"
+        "5.NBT.B.6"
        ],
-       "prompt": "Use a part-whole model: 952 ÷ 7.",
-       "form_prompt": "Use a part-whole model on paper: 952 ÷ 7. 952 ÷ 7 = ___",
-       "form": "rephrased",
-       "kind": "number",
+       "prompt": "Divide 2,924 ÷ 68. Use long division. Multiples of 68: 68, 136, 204, 272, 340.",
+       "form_prompt": "Divide 2,924 ÷ 68. Use long division. Multiples of 68: 68, 136, 204, 272, 340. 2,924 ÷ 68 = ___",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "136",
+       "answer": "43",
        "accept": [
-        "136"
+        "43",
+        "43 r 0",
+        "43 r0",
+        "43r0",
+        "43 R 0",
+        "43 R0",
+        "43 remainder 0"
        ],
-       "paper_answer": "700 ÷ 7 = 100; 252 ÷ 7 = 36; 952 ÷ 7 = 136. Other right splits also count, such as 770 and 182.",
-       "answer_full": "700 ÷ 7 = 100; 252 ÷ 7 = 36; 952 ÷ 7 = 136. Other right splits also count, such as 770 and 182.",
+       "paper_answer": "43 r 0",
+       "answer_full": "43 r 0 (it divides exactly)",
        "points": 1,
-       "help": "Use a part-whole model: 952 ÷ 7. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
-       "read_aloud": "Use a part-whole model: 952 ÷ 7. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
+       "help": "Divide 2,924 ÷ 68. Use long division. Multiples of 68: 68, 136, 204, 272, 340.",
+       "read_aloud": "Divide 2,924 ÷ 68. Use long division. Multiples of 68: 68, 136, 204, 272, 340.",
        "model_boxes": false,
-       "answer_line": "___ ÷ 7 = ___ ___ ÷ 7 = ___ 952 ÷ 7 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -2656,16 +2666,16 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "G5_Solve_problems_with_division",
-        "title": "Solve problems with division",
-        "url": "/lessons/g5-solve-problems-with-division/",
-        "slug": "g5-solve-problems-with-division",
+        "id": "G5_Long_division_with_remainders",
+        "title": "Long division with remainders",
+        "url": "/lessons/g5-long-division-with-remainders/",
+        "slug": "g5-long-division-with-remainders",
         "week": "W05",
         "problem": "You Do 4",
-        "helper": "pw"
+        "helper": "ldiv"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3635,7 +3645,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 1
      },
      "items": [
       {
@@ -3852,40 +3862,43 @@
        "review_of": {
         "week": 9,
         "gap": 4,
-        "lesson": "G5_Multiply_decimals_by_decimals"
+        "lesson": "G5_Powers_of_10_with_exponents"
        },
        "ccss": [
-        "5.NBT.B.7"
+        "5.NBT.A.2"
        ],
-       "prompt": "Work out 1.3 × 0.2.",
-       "form_prompt": "Work out 1.3 × 0.2. 13 × 2 = (a) ___ 1.3 × 0.2 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "prompt": "Write the missing exponents.",
+       "form_prompt": "Write the missing exponents. 2.5 × 10^(a) ___ = 2,500. 47 ÷ 10^(b) ___ = 0.47. 0.08 × 10^(c) ___ = 0.8. The small raised number is the exponent. Type the answers in order, with a ; between them.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "26; 0.26",
+       "answer": "3; 2; 1",
        "accept": [
-        "26; 0.26",
-        "26, 0.26"
+        "3; 2; 1",
+        "3, 2, 1"
        ],
-       "paper_answer": "0.26",
-       "answer_full": "26. 0.26.",
+       "paper_answer": "3, 2, 1",
+       "answer_full": "3, 2, 1",
        "points": 1,
-       "help": "Work out 1.3 × 0.2. What is 13 times 2? What is 1.3 times 0.2?",
-       "read_aloud": "Work out 1.3 × 0.2. What is 13 times 2? What is 1.3 times 0.2?",
+       "help": "Write the missing exponents.",
+       "read_aloud": "Write the missing exponents.",
        "model_boxes": false,
-       "answer_line": "13 × 2 = ___ 1.3 × 0.2 = ___",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g5-essential/w13.html",
+        "cell": "youdo-4"
+       },
        "source_lesson": {
-        "id": "G5_Multiply_decimals_by_decimals",
-        "title": "Multiply decimals by decimals",
-        "url": "/lessons/g5-multiply-decimals-by-decimals/",
-        "slug": "g5-multiply-decimals-by-decimals",
+        "id": "G5_Powers_of_10_with_exponents",
+        "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
+        "url": "/lessons/g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern/",
+        "slug": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern",
         "week": "W09",
-        "problem": "You Do 3",
-        "helper": ""
+        "problem": "You Do 5",
+        "helper": "ex_lines"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -3966,7 +3979,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
@@ -4115,31 +4128,27 @@
        "review_of": {
         "week": 12,
         "gap": 2,
-        "lesson": "G5_Subtract_mixed_numbers"
+        "lesson": "G5_Multi_step_problems"
        },
        "ccss": [
-        "5.NF.A.1"
+        "5.NF.A.2"
        ],
-       "prompt": "Find 5 1/2 − 2 1/4. Circle the answer.",
-       "form_prompt": "Find 5 1/2 − 2 1/4. Circle the answer.",
+       "prompt": "Find the answer.",
+       "form_prompt": "Find the answer.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "3 1/2",
-        "3 1/4",
-        "7 3/4"
-       ],
-       "answer": "3 1/4",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "2 1/4",
        "accept": [
-        "3 1/4"
+        "2 1/4"
        ],
-       "paper_answer": "3 1/4",
-       "answer_full": "3 1/4",
+       "paper_answer": "2 1/4",
+       "answer_full": "2 1/4",
        "points": 1,
-       "help": "Find 5 1/2 − 2 1/4. Circle the answer. Is it 3 1/2, 3 1/4 or 7 3/4?",
-       "read_aloud": "Find 5 1/2 − 2 1/4. Circle the answer. Is it 3 1/2, 3 1/4 or 7 3/4?",
+       "help": "Find the answer.",
+       "read_aloud": "Find the answer.",
        "model_boxes": false,
-       "answer_line": "3 1/2 3 1/4 7 3/4",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4148,16 +4157,16 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G5_Subtract_mixed_numbers",
-        "title": "Subtract mixed numbers",
-        "url": "/lessons/g5-subtract-mixed-numbers/",
-        "slug": "g5-subtract-mixed-numbers",
+        "id": "G5_Multi_step_problems",
+        "title": "Multi-step problems",
+        "url": "/lessons/g5-multi-step-problems/",
+        "slug": "g5-multi-step-problems",
         "week": "W12",
-        "problem": "You Do 3",
-        "helper": "E"
+        "problem": "You Do 2",
+        "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4297,7 +4306,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 5
      },
      "items": [
       {
@@ -4495,51 +4504,45 @@
        "n": 5,
        "section": "review",
        "review_of": {
-        "week": 11,
-        "gap": 4,
-        "lesson": "G5_Add_and_subtract_any_two_fractions"
+        "week": 10,
+        "gap": 5,
+        "lesson": "G5_Divide_by_a_decimal"
        },
        "ccss": [
-        "5.NF.A.1"
+        "5.NBT.B.7"
        ],
-       "prompt": "Find 1/5 + 1/2. Circle the answer.",
-       "form_prompt": "Find 1/5 + 1/2. Circle the answer.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "7/10",
-        "2/7",
-        "2/10"
-       ],
-       "answer": "7/10",
+       "prompt": "Work out 2.4 ÷ 0.3.",
+       "form_prompt": "Work out 2.4 ÷ 0.3. (a) ___ ÷ (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "24; 3; 8",
        "accept": [
-        "7/10"
+        "24; 3; 8",
+        "24, 3, 8"
        ],
-       "paper_answer": "7/10",
-       "answer_full": "7/10",
+       "paper_answer": "24 ÷ 3 = 8",
+       "answer_full": "24 ÷ 3 = 8",
        "points": 1,
-       "help": "Find 1/5 + 1/2. Circle the answer. Is it 7/10, 2/7 or 2/10?",
-       "read_aloud": "Find 1/5 + 1/2. Circle the answer. Is it 7/10, 2/7 or 2/10?",
+       "help": "Work out 2.4 ÷ 0.3. What numbers are missing in the number sentence?",
+       "read_aloud": "Work out 2.4 ÷ 0.3. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "7/10 2/7 2/10",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g5-essential/w15.html",
-        "cell": "youdo-4"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G5_Add_and_subtract_any_two_fractions",
-        "title": "Add and subtract any two fractions",
-        "url": "/lessons/g5-add-and-subtract-any-two-fractions/",
-        "slug": "g5-add-and-subtract-any-two-fractions",
-        "week": "W11",
-        "problem": "You Do 3",
-        "helper": "E"
+        "id": "G5_Divide_by_a_decimal",
+        "title": "Divide by a decimal",
+        "url": "/lessons/g5-divide-by-a-decimal/",
+        "slug": "g5-divide-by-a-decimal",
+        "week": "W10",
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4723,31 +4726,27 @@
        "review_of": {
         "week": 12,
         "gap": 4,
-        "lesson": "G5_Subtract_mixed_numbers"
+        "lesson": "G5_Multi_step_problems"
        },
        "ccss": [
-        "5.NF.A.1"
+        "5.NF.A.2"
        ],
-       "prompt": "Find 5 1/2 − 2 1/4. Circle the answer.",
-       "form_prompt": "Find 5 1/2 − 2 1/4. Circle the answer.",
+       "prompt": "Find the missing number.",
+       "form_prompt": "Find the missing number.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "7 3/4",
-        "3 1/4",
-        "3 1/2"
-       ],
-       "answer": "3 1/4",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "7/10",
        "accept": [
-        "3 1/4"
+        "7/10"
        ],
-       "paper_answer": "3 1/4",
-       "answer_full": "3 1/4",
+       "paper_answer": "7/10",
+       "answer_full": "7/10",
        "points": 1,
-       "help": "Find 5 1/2 − 2 1/4. Circle the answer. Is it 7 3/4, 3 1/4 or 3 1/2?",
-       "read_aloud": "Find 5 1/2 − 2 1/4. Circle the answer. Is it 7 3/4, 3 1/4 or 3 1/2?",
+       "help": "Find the missing number.",
+       "read_aloud": "Find the missing number.",
        "model_boxes": false,
-       "answer_line": "7 3/4 3 1/4 3 1/2",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4756,16 +4755,16 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G5_Subtract_mixed_numbers",
-        "title": "Subtract mixed numbers",
-        "url": "/lessons/g5-subtract-mixed-numbers/",
-        "slug": "g5-subtract-mixed-numbers",
+        "id": "G5_Multi_step_problems",
+        "title": "Multi-step problems",
+        "url": "/lessons/g5-multi-step-problems/",
+        "slug": "g5-multi-step-problems",
         "week": "W12",
-        "problem": "You Do 3",
-        "helper": "E"
+        "problem": "You Do 5",
+        "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5299,26 +5298,26 @@
         "lesson": "G5_Convert_metric_measures"
        },
        "ccss": [
-        "4.MD.A.1"
+        "5.MD.A.1"
        ],
        "prompt": "Convert.",
-       "form_prompt": "Convert. 5 kg = (a) ___ g 3 L = (b) ___ mL Type the answers in order, with a ; between them.",
+       "form_prompt": "Convert. 2 km = (a) ___ m 600 cm = (b) ___ m Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5,000; 3,000",
+       "answer": "2,000; 6",
        "accept": [
-        "5,000; 3,000",
-        "5000; 3000",
-        "5,000, 3,000"
+        "2,000; 6",
+        "2000; 6",
+        "2,000, 6"
        ],
-       "paper_answer": "3,000 mL",
-       "answer_full": "5,000 g. 3,000 mL.",
+       "paper_answer": "6 m",
+       "answer_full": "2,000 m. 6 m.",
        "points": 1,
        "help": "Convert.",
        "read_aloud": "Convert.",
        "model_boxes": false,
-       "answer_line": "5 kg = ___ g 3 L = ___ mL",
+       "answer_line": "2 km = ___ m 600 cm = ___ m",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -5329,11 +5328,11 @@
         "url": "/lessons/g5-convert-metric-measures/",
         "slug": "g5-convert-metric-measures",
         "week": "W16",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5733,7 +5732,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 1
      },
      "items": [
       {
@@ -5847,26 +5846,30 @@
         "lesson": "G5_Convert_metric_measures"
        },
        "ccss": [
-        "4.MD.A.1"
+        "5.MD.A.1"
        ],
-       "prompt": "Convert.",
-       "form_prompt": "Convert. 4 km = (a) ___ m 900 cm = (b) ___ m Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "4,000; 9",
+       "prompt": "Circle all the measures that are equal to 1.5 m.",
+       "form_prompt": "Circle all the measures that are equal to 1.5 m.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "0.15 km",
+        "15 cm",
+        "150 cm",
+        "1,500 mm"
+       ],
+       "answer": "150 cm; 1,500 mm",
        "accept": [
-        "4,000; 9",
-        "4000; 9",
-        "4,000, 9"
+        "150 cm",
+        "1,500 mm"
        ],
-       "paper_answer": "9 m",
-       "answer_full": "4,000 m. 9 m.",
+       "paper_answer": "150 cm and 1,500 mm",
+       "answer_full": "150 cm and 1,500 mm (0.15 km = 150 m).",
        "points": 1,
-       "help": "Convert.",
-       "read_aloud": "Convert.",
+       "help": "Circle all the measures that are equal to 1.5 m. Is it 0.15 km, 15 cm, 150 cm or 1,500 mm?",
+       "read_aloud": "Circle all the measures that are equal to 1.5 m. Is it 0.15 km, 15 cm, 150 cm or 1,500 mm?",
        "model_boxes": false,
-       "answer_line": "4 km = ___ m 900 cm = ___ m",
+       "answer_line": "0.15 km 15 cm 150 cm 1,500 mm",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -5877,16 +5880,17 @@
         "url": "/lessons/g5-convert-metric-measures/",
         "slug": "g5-convert-metric-measures",
         "week": "W16",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 6",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       }
      ],
      "topic": "Fraction line plots"
@@ -6073,44 +6077,40 @@
        "review_of": {
         "week": 18,
         "gap": 4,
-        "lesson": "G5_Volume_counting_cubes"
+        "lesson": "G4_Cubic_centimetres"
        },
        "ccss": [
         "5.MD.C.3",
         "5.MD.C.4"
        ],
-       "prompt": "Find the volume. Some cubes are hidden.",
-       "form_prompt": "Find the volume. Some cubes are hidden. ___ cubic units",
-       "form": "as on paper",
+       "prompt": "Circle True or False for each one.",
+       "form_prompt": "Circle True or False for each one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "13",
+       "answer": "1",
        "accept": [
-        "13",
-        "8 + 4 + 1 = 13"
+        "1"
        ],
-       "paper_answer": "8 + 4 + 1 = 13 cubic units",
-       "answer_full": "8 + 4 + 1 = 13 cubic units",
+       "paper_answer": "True",
+       "answer_full": "True. False (volume is cm³). True.",
        "points": 1,
-       "help": "Find the volume. Some cubes are hidden. How many cubic units?",
-       "read_aloud": "Find the volume. Some cubes are hidden. How many cubic units?",
+       "help": "Circle True or False for each one.",
+       "read_aloud": "Circle True or False for each one.",
        "model_boxes": false,
-       "answer_line": "___ cubic units",
+       "answer_line": "A cube 1 cm on each edge is 1 cm³. True False We measure volume in cm². True False 2 shapes made of 6 cubes have the same volume. True False",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g5-essential/w22.html",
-        "cell": "youdo-2"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G5_Volume_counting_cubes",
-        "title": "Volume - counting cubes",
-        "url": "/lessons/g5-volume-counting-cubes/",
-        "slug": "g5-volume-counting-cubes",
+        "id": "G4_Cubic_centimetres",
+        "title": "Cubic centimeters",
+        "url": "/lessons/g4-cubic-centimetres/",
+        "slug": "g4-cubic-centimetres",
         "week": "W18",
-        "problem": "You Do 5",
-        "helper": "Name"
+        "problem": "You Do 6",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -7256,34 +7256,38 @@
        "n": 4,
        "section": "review",
        "review_of": {
-        "week": 24,
-        "gap": 4,
-        "lesson": "G5_Classify_two_dimensional_figures_in_a_hierarchy"
+        "week": 23,
+        "gap": 5,
+        "lesson": "G4_Problem_solving_with_coordinates"
        },
        "ccss": [
-        "5.G.B.3",
-        "5.G.B.4"
+        "5.G.A.1",
+        "5.G.A.2"
        ],
-       "prompt": "Circle True or False. All rhombuses are parallelograms.",
-       "form_prompt": "Circle True or False. All rhombuses are parallelograms.",
+       "prompt": "A rectangle is drawn. Find P and Q.",
+       "form_prompt": "A rectangle is drawn. Find P and Q. P (a) ___ Q (b) ___ Type a point like this: (1, 8). Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "True",
-        "False"
-       ],
-       "answer": "True",
+       "kind": "text",
+       "choices": [],
+       "answer": "(12, 3); (5, 5)",
        "accept": [
-        "True",
-        "true"
+        "(12, 3); (5, 5)",
+        "(12, 3), (5, 5)",
+        "(12,3); (5,5)",
+        "(12,3), (5,5)",
+        "12, 3; 5, 5",
+        "12,3; 5,5",
+        "P (12, 3); Q (5, 5)",
+        "P (12, 3), Q (5, 5)",
+        "P(12,3); Q(5,5)"
        ],
-       "paper_answer": "True: a rhombus has 2 pairs of parallel sides",
-       "answer_full": "True: a rhombus has 2 pairs of parallel sides.",
+       "paper_answer": "(12, 3); (5, 5)",
+       "answer_full": "P (12, 3), Q (5, 5)",
        "points": 1,
-       "help": "Circle True or False. All rhombuses are parallelograms. Is it True or False?",
-       "read_aloud": "Circle True or False. All rhombuses are parallelograms. Is it True or False?",
+       "help": "A rectangle is drawn. Find P and Q.",
+       "read_aloud": "A rectangle is drawn. Find P and Q.",
        "model_boxes": false,
-       "answer_line": "True False",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7292,16 +7296,16 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
-        "title": "Classify two-dimensional figures in a hierarchy",
-        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
-        "week": "W24",
-        "problem": "You Do 2",
-        "helper": "quads_row"
+        "id": "G4_Problem_solving_with_coordinates",
+        "title": "Problem solving with coordinates",
+        "url": "/lessons/g4-problem-solving-with-coordinates/",
+        "slug": "g4-problem-solving-with-coordinates",
+        "week": "W23",
+        "problem": "You Do 3",
+        "helper": "hstack"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7313,86 +7317,29 @@
        "n": 5,
        "section": "review",
        "review_of": {
-        "week": 23,
-        "gap": 5,
-        "lesson": "G5_The_first_quadrant"
+        "week": 22,
+        "gap": 6,
+        "lesson": "G4_Read_and_plot_coordinates"
        },
        "ccss": [
-        "5.G.A.1",
-        "5.G.A.2"
+        "5.G.A.1"
        ],
-       "prompt": "J is (4, 2). K is (4, 7). Write a new point on the same line.",
-       "form_prompt": "J is (4, 2). K is (4, 7). Write a new point on the same line. Use whole numbers. New ( (a) ___ , (b) ___ ). Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Plot the 3 points. Join them. Write the next point.",
+       "form_prompt": "Plot the 3 points. Join them. Write the next point. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "4; 9",
+       "answer": "1",
        "accept": [
-        "4; 9",
-        "4; 0",
-        "4; 1",
-        "4; 3",
-        "4; 4",
-        "4; 5",
-        "4; 6",
-        "4; 8",
-        "4; 10",
-        "4; 11",
-        "4; 12",
-        "4; 13",
-        "4; 14",
-        "4; 15",
-        "4; 16",
-        "4; 17",
-        "4; 18",
-        "4; 19",
-        "4; 20",
-        "(4, 0)",
-        "(4, 1)",
-        "(4, 3)",
-        "(4, 4)",
-        "(4, 5)",
-        "(4, 6)",
-        "(4, 8)",
-        "(4, 9)",
-        "(4, 10)",
-        "(4, 11)",
-        "(4, 12)",
-        "(4, 13)",
-        "(4, 14)",
-        "(4, 15)",
-        "(4, 16)",
-        "(4, 17)",
-        "(4, 18)",
-        "(4, 19)",
-        "(4, 20)",
-        "4, 9",
-        "4, 0",
-        "4, 1",
-        "4, 3",
-        "4, 4",
-        "4, 5",
-        "4, 6",
-        "4, 8",
-        "4, 10",
-        "4, 11",
-        "4, 12",
-        "4, 13",
-        "4, 14",
-        "4, 15",
-        "4, 16",
-        "4, 17",
-        "4, 18",
-        "4, 19",
-        "4, 20"
+        "1"
        ],
-       "paper_answer": "Example: (4, 9). Any point (4, y) is right, but not J (4, 2) or K (4, 7).",
-       "answer_full": "Example: (4, 9). Any point (4, y) is right, but not J (4, 2) or K (4, 7).",
+       "paper_answer": "A straight line",
+       "answer_full": "A straight line. Next: (7, 8).",
        "points": 1,
-       "help": "J is (4, 2). K is (4, 7). Write a new point on the same line.",
-       "read_aloud": "J is (4, 2). K is (4, 7). Write a new point on the same line.",
+       "help": "Plot the 3 points. Join them. Write the next point.",
+       "read_aloud": "Plot the 3 points. Join them. Write the next point.",
        "model_boxes": false,
-       "answer_line": "New ( ___ , ___ )",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7401,13 +7348,13 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "G5_The_first_quadrant",
-        "title": "The first quadrant",
-        "url": "/lessons/g5-the-first-quadrant/",
-        "slug": "g5-the-first-quadrant",
-        "week": "W23",
-        "problem": "You Do 7",
-        "helper": "RG"
+        "id": "G4_Read_and_plot_coordinates",
+        "title": "Read and plot coordinates",
+        "url": "/lessons/g4-read-and-plot-coordinates/",
+        "slug": "g4-read-and-plot-coordinates",
+        "week": "W22",
+        "problem": "You Do 5",
+        "helper": "hstack"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -7430,7 +7377,7 @@
      "key": "quiz-g5-essential/w29-key.pdf",
      "html": "quiz-g5-essential/w29.html",
      "key_html": "quiz-g5-essential/w29-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
@@ -7489,7 +7436,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 0
      },
      "items": [
       {
@@ -7655,34 +7602,38 @@
        "n": 4,
        "section": "review",
        "review_of": {
-        "week": 24,
-        "gap": 5,
-        "lesson": "G5_Classify_two_dimensional_figures_in_a_hierarchy"
+        "week": 23,
+        "gap": 6,
+        "lesson": "G4_Problem_solving_with_coordinates"
        },
        "ccss": [
-        "5.G.B.3",
-        "5.G.B.4"
+        "5.G.A.1",
+        "5.G.A.2"
        ],
-       "prompt": "Circle True or False. All rhombuses are parallelograms.",
-       "form_prompt": "Circle True or False. All rhombuses are parallelograms.",
+       "prompt": "Find the coordinates of A, B and C.",
+       "form_prompt": "Find the coordinates of A, B and C. A (a) ___ B (b) ___ C (c) ___ Type a point like this: (1, 8). Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "True",
-        "False"
-       ],
-       "answer": "True",
+       "kind": "text",
+       "choices": [],
+       "answer": "(2, 14); (12, 2); (7, 5)",
        "accept": [
-        "True",
-        "true"
+        "(2, 14); (12, 2); (7, 5)",
+        "(2, 14), (12, 2), (7, 5)",
+        "(2,14); (12,2); (7,5)",
+        "(2,14), (12,2), (7,5)",
+        "2, 14; 12, 2; 7, 5",
+        "2,14; 12,2; 7,5",
+        "A (2, 14); B (12, 2); C (7, 5)",
+        "A (2, 14), B (12, 2), C (7, 5)",
+        "A(2,14); B(12,2); C(7,5)"
        ],
-       "paper_answer": "True: a rhombus has 2 pairs of parallel sides",
-       "answer_full": "True: a rhombus has 2 pairs of parallel sides.",
+       "paper_answer": "(2, 14); (12, 2); (7, 5)",
+       "answer_full": "A (2, 14), B (12, 2), C (7, 5)",
        "points": 1,
-       "help": "Circle True or False. All rhombuses are parallelograms. Is it True or False?",
-       "read_aloud": "Circle True or False. All rhombuses are parallelograms. Is it True or False?",
+       "help": "Find the coordinates of A, B and C.",
+       "read_aloud": "Find the coordinates of A, B and C.",
        "model_boxes": false,
-       "answer_line": "True False",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7691,16 +7642,16 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
-        "title": "Classify two-dimensional figures in a hierarchy",
-        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
-        "week": "W24",
-        "problem": "You Do 2",
-        "helper": "quads_row"
+        "id": "G4_Problem_solving_with_coordinates",
+        "title": "Problem solving with coordinates",
+        "url": "/lessons/g4-problem-solving-with-coordinates/",
+        "slug": "g4-problem-solving-with-coordinates",
+        "week": "W23",
+        "problem": "You Do 4",
+        "helper": "hstack"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7796,7 +7747,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 1
      },
      "items": [
       {
@@ -7915,34 +7866,31 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 24,
-        "gap": 6,
-        "lesson": "G5_Classify_two_dimensional_figures_in_a_hierarchy"
+        "week": 23,
+        "gap": 7,
+        "lesson": "G4_Problem_solving_with_coordinates"
        },
        "ccss": [
-        "5.G.B.3",
-        "5.G.B.4"
+        "5.G.A.1",
+        "5.G.A.2"
        ],
-       "prompt": "Circle True or False. All rhombuses are parallelograms.",
-       "form_prompt": "Circle True or False. All rhombuses are parallelograms.",
+       "prompt": "The triangle has 2 equal sides. Find M.",
+       "form_prompt": "The triangle has 2 equal sides. Find M.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "True",
-        "False"
-       ],
-       "answer": "True",
+       "kind": "text",
+       "choices": [],
+       "answer": "M",
        "accept": [
-        "True",
-        "true"
+        "M",
+        "m"
        ],
-       "paper_answer": "True: a rhombus has 2 pairs of parallel sides",
-       "answer_full": "True: a rhombus has 2 pairs of parallel sides.",
+       "paper_answer": "M",
+       "answer_full": "M (6, 4): the vertical side is 16 − 4 = 12, so M is 12 to the left of 18.",
        "points": 1,
-       "help": "Circle True or False. All rhombuses are parallelograms. Is it True or False?",
-       "read_aloud": "Circle True or False. All rhombuses are parallelograms. Is it True or False?",
+       "help": "The triangle has 2 equal sides. Find M.",
+       "read_aloud": "The triangle has 2 equal sides. Find M.",
        "model_boxes": false,
-       "answer_line": "True False",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7951,16 +7899,16 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
-        "title": "Classify two-dimensional figures in a hierarchy",
-        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
-        "week": "W24",
-        "problem": "You Do 2",
-        "helper": "quads_row"
+        "id": "G4_Problem_solving_with_coordinates",
+        "title": "Problem solving with coordinates",
+        "url": "/lessons/g4-problem-solving-with-coordinates/",
+        "slug": "g4-problem-solving-with-coordinates",
+        "week": "W23",
+        "problem": "You Do 5",
+        "helper": "hstack"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

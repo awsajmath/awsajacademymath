@@ -9564,15 +9564,15 @@
 "dir": "quiz-g1-priority",
 "form": "w20",
 "n": "3",
-"was": "351166eea3b3",
+"was": "c919fd01c471",
 "q": "08-002",
 "fit": [
 1,
-1
+0.85
 ],
 "kfit": [
 1,
-1
+0.85
 ],
 "week": "W20",
 "pacings": [
@@ -10394,7 +10394,7 @@
 "dir": "quiz-g2-standard",
 "form": "w22",
 "n": "3",
-"was": "e27556e784e3",
+"was": "67e80cbbf2d7",
 "q": "12-056",
 "fit": [
 1.25,
@@ -10697,7 +10697,7 @@
 "dir": "quiz-g3-standard",
 "form": "w21",
 "n": "5",
-"was": "81b7f074057e",
+"was": "62d76c9cdf1e",
 "q": "NW-W3",
 "fit": [
 0.6,
@@ -11236,7 +11236,7 @@
 "dir": "quiz-k-priority",
 "form": "w29",
 "n": "2",
-"was": "259ca32f63e7",
+"was": "18cf58fe563d",
 "q": "06-097",
 "fit": [
 0.9,
@@ -11343,7 +11343,7 @@
 "dir": "quiz-k-standard",
 "form": "w08",
 "n": "3",
-"was": "1fae25b937d1",
+"was": "6032ffbb5b34",
 "q": "05-056",
 "fit": [
 0.9,
@@ -11407,7 +11407,7 @@
 "dir": "quiz-k-standard",
 "form": "w12",
 "n": "1",
-"was": "a8619cda75aa",
+"was": "fa77f5296835",
 "q": "07-030",
 "fit": [
 1,
@@ -11495,7 +11495,7 @@
 "dir": "quiz-k-standard",
 "form": "w28",
 "n": "2",
-"was": "259ca32f63e7",
+"was": "18cf58fe563d",
 "q": "06-097",
 "fit": [
 0.9,
