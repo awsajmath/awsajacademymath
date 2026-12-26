@@ -18,7 +18,7 @@
   "answer": "The shape has 5 vertices."
  },
  "youdo-6": {
-  "asks": {"n": 5, "3": "Is the sun in the house?"},
+  "asks": {"n": 4, "2": "Is the sun in the house?"},
   "goal": "We decide: is the sun a part of the house?",
   "steps": [
    "The house is the whole.",

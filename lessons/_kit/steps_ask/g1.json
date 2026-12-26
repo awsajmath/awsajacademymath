@@ -1087,7 +1087,7 @@
   "exit-1": {"k": 1, "ask": "How many groups of 2 are there?", "n": 3, "step": "Count the jumps: 5. That is 5 groups of 2.", "w": "dcf8106b"}
  },
  "g1-introduction-to-parts-and-whole": {
-  "youdo-6": {"k": 3, "ask": "Is the sun in the house?", "n": 5, "step": "Is the sun in the house? No, it is in the sky.", "w": "c895dda9"},
+  "youdo-6": {"k": 2, "ask": "Is the sun in the house?", "n": 4, "step": "Is the sun in the house? No, it is in the sky.", "w": "c895dda9"},
   "warm-3": {"k": 3, "ask": "Where do we stop counting?", "n": 5, "step": "Stop at your start dot.", "w": "107499c7"},
   "pre-2": {"k": 1, "ask": "Is 1 slice all of the pizza, or a piece?", "n": 3, "step": "1 slice is only a piece of the pizza.", "w": "aaa9d284"},
   "ido-0": {"k": 4, "ask": "Are the tree and the car in the house?", "n": 6, "step": "Tree and car: they are not in the house. No.", "w": "d8e41537"},

@@ -9,7 +9,7 @@ const { chromium } = require('playwright'), fs = require('fs'), path = require('
 const PORT = +(process.argv[2] || 8977), N = +(process.argv[3] || 2); let seed = +(process.argv[4] || 1);
 const KIT = path.join(__dirname, '../../..'), rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; console.log('  FAIL ' + m); } };
-const flat = t => String(t || '').replace(/\u2044/g, '/').replace(/[\s\u00a0]+/g, '').toLowerCase();
+const flat = t => String(t || '').replace(/[\s\u00a0/\u2044]+/g, '').toLowerCase();   // a fraction in a card is drawn: 5 over 6 reads "56"
 (async () => {
   const jobs = [];
   for (const f of fs.readdirSync(path.join(KIT, 'steps_ask'))) { const D = JSON.parse(fs.readFileSync(path.join(KIT, 'steps_ask', f))), S = Object.keys(D);
