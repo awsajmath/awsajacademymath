@@ -341,9 +341,10 @@
     }
     const curBox = () => { const k = stageW(); return k ? stageBox(k, edgeOf(W[k].k)) : null; };
     // free area in screen coordinates (the problem goes here), avoiding floating tool windows
+    let dockH = 0;      // the PDF view: room kept at the bottom for the English and Arabic bar (wordproblem.js)
     function freeRect(aspect) {
       const m = mainR(), b = curBox(), g = 14;
-      const I = { top: b && b.e === 'top' ? b.h : 0, bottom: penOff + (b && b.e === 'bottom' ? b.h : 0), left: leftW() + (b && b.e === 'left' ? b.w : 0), right: rightW() + LY.extraR + (b && b.e === 'right' ? b.w : 0) };
+      const I = { top: b && b.e === 'top' ? b.h : 0, bottom: penOff + (b && b.e === 'bottom' ? b.h : 0) + (view === 'slides' ? 0 : dockH), left: leftW() + (b && b.e === 'left' ? b.w : 0), right: rightW() + LY.extraR + (b && b.e === 'right' ? b.w : 0) };
       const F = { x: m.x + I.left + g, y: m.y + I.top + g, w: m.w - I.left - I.right - 2 * g, h: m.h - I.top - I.bottom - 2 * g };
       const O = Object.values(W).filter(w => w.where === 'float' && w.el.isConnected).map(w => w.el.getBoundingClientRect())
         .map(r => ({ x: r.left, y: r.top, w: r.width, h: r.height })).filter(o => o.w > 0 && inter(o, F));
@@ -463,7 +464,7 @@
         if (C.free) return;
         const r = C.target(); if (!r) return;
         const o = origin(), wholePg = C.overview || !!LS.get('wholePage', false);
-        const rr = wholePg ? pageRect(C, r) : r;
+        const rr = wholePg ? pageRect(C, r) : r; dockH = A.dock ? A.dock(wholePg) : 0;
         const T = fitT(rr, 2.4, o.x, o.y), z = C.uz || 1;
         if (z !== 1) { const cx = T.F.x + T.F.w / 2 - o.x, cy = T.F.y + T.F.h / 2 - o.y; T.x = cx - (cx - T.x) * z; T.y = cy - (cy - T.y) * z; T.s *= z; }   // the rail's + −: about the middle
         place(T, anim);
@@ -567,6 +568,8 @@
       setTimeout(() => { camHTML(); renderBits(); }, 30);
     }
 
+    A.sheetWhole = () => { const C = camFor('sheet'); return !!(C.overview || LS.get('wholePage', false)); };      // the whole page shows
+    A.sheetFit = () => { if (view !== 'slides') camFor(view).fit(true); };
     A.refocus = () => { sheetAct = Date.now(); onSheetFocus(); };     // a tap on the problem already focused: zoom in to it again
     function sheetGo(m) {
       if (!m) return;

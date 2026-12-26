@@ -46,9 +46,14 @@ async function lesson(p, slug) {
     const none = P.sheetMap.find(m => /^mastery-|^pre-/.test(m.q));
     for (const h of hosts) { const c = h.cloneNode(true); c.querySelectorAll('svg,style,script').forEach(x => x.remove()); const t = ks.find(k => c.textContent.replace(/★/g, '').replace(/\s+/g, ' ').includes(k)), m = P.sheetMap.find(x => x.q === h.dataset.q); if (!t || !m) continue;
       P.nav.sheet(m); await w(900); const b = document.querySelector('.wp-pdf .wp-b[data-wp="ar"]'); if (!b || b.dataset.t !== t) { bad.push(m.q + ' no buttons'); continue; }
-      played.length = 0; b.click(); await w(300); const s = document.querySelector('.wp-strip'), q = s && s.getBoundingClientRect(), z = document.querySelector('.wp-pdf').getBoundingClientRect();
-      if (!s || s.querySelector('.wp-ar').textContent !== D[t][0] || played.length !== 1) bad.push(m.q + ' Arabic'); else if (q.left < 0 || q.top < 0 || q.bottom > innerHeight || q.right > z.left) bad.push(m.q + ' strip'); got[t] = 1; }
-    if (none) { P.nav.sheet(none); await w(900); if (document.querySelector('.wp-pdf,.wp-strip')) bad.push('buttons on a problem with no Arabic'); }
+      played.length = 0; b.click(); await w(300); const z = document.querySelector('.wp-pdf'), s = z.querySelector('.wp-ar');
+      if (!s || s.textContent !== D[t][0] || played.length !== 1) bad.push(m.q + ' Arabic');
+      // magnified, with the Arabic open and closed: the bar is on the screen and covers no part of the problem
+      if (!Object.keys(got).length || h.dataset.q === 'youdo-2') { const F = document.querySelector('[data-pa="focus"]'); F.click(); await w(1200);
+        for (const k of ['open', 'closed']) { const q = document.querySelector('.wp-pdf').getBoundingClientRect(), y = document.querySelector('.sfocus').getBoundingClientRect(); if (q.top < y.bottom - 2 || q.bottom > innerHeight || q.left < 0) bad.push(`${m.q} magnified, ${k}: bar ${Math.round(q.top)} problem to ${Math.round(y.bottom)}`); if (y.width < 480 && y.height < 400) bad.push(m.q + ' not magnified'); if (k === 'open') { document.querySelector('.wp-pdf .wp-b[data-wp="ar"]').click(); await w(1000); } }
+        F.isConnected ? F.click() : document.querySelector('[data-pa="focus"]').click(); await w(700); }
+      got[t] = 1; }
+    if (none) { P.nav.sheet(none); await w(900); if (document.querySelector('.wp-pdf')) bad.push('buttons on a problem with no Arabic'); }
     return { n: Object.keys(got).length, bad }; }, D);
   if (SHOTS) await p.screenshot({ path: `${SHOTS}/${slug}-pdf.png` });
   ok(pdf.n > 0 && !pdf.bad.length, `${slug}: PDF view ${JSON.stringify(pdf)}`); console.log(`${slug}: ${S.length} slides, ${pdf.n} of ${Object.keys(D).length} problems in the PDF view`);

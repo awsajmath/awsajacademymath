@@ -1,8 +1,8 @@
 /* Word problems in English and Arabic (Tim, 26 Dec 2026, "Hear it and see the Arabic"): two buttons on a word problem.
    English: the computer's own voice reads the problem. Arabic: a saved recording (most computers have no Arabic voice), and the
    Arabic words show under the problem; a second tap stops the sound and takes them away.
-   On slides the buttons are in the title bar, after the part's name: the corners of a slide often hold the answer line. In the PDF view they are beside the page, for the picked problem, and the
-   Arabic words show in a strip at the top or bottom of the screen. Nothing of this prints.
+   On slides the buttons are in the title bar, after the part's name: the corners of a slide often hold the answer line. In the PDF view they are beside the page, for the picked problem; when the
+   problem is magnified, or its Arabic is open, they are in a bar under it and the page is fitted above the bar. Nothing of this prints.
    Data: lessons/papers/<slug>/arabic.json { "<English>": [Arabic, start, length] } and wordproblems/<slug>.bin (the lesson's
    sounds in one file, loaded on the first tap), both made by lessons/_kit/hearit/problems.py. A problem gets its buttons only
    while its English is exactly the English in the data, so a changed problem never shows old Arabic.
@@ -33,10 +33,11 @@
 .wp-short .wp-s{display:inline}
 .bar.wp-short>.wp-bs{margin-left:14px;gap:8px}.bar.wp-short .wp-b{padding:0 11px;gap:6px}
 .wp-ar{direction:rtl;font:700 .86em/1.5 "Noto Naskh Arabic","Segoe UI",Tahoma,Arial,sans-serif;color:#1E6F66;margin-top:.12em;text-wrap:balance}
-.wp-strip{position:fixed;z-index:60;box-sizing:border-box;display:flex;align-items:center;gap:16px;background:#fff;border:4px solid #1E8C80;border-radius:16px;padding:10px 14px 10px 24px;box-shadow:0 6px 22px rgba(0,0,0,.25)}
-.wp-strip .wp-ar{flex:1;margin:0;font-size:30px;text-align:center}
-.wp-strip button{flex:none;width:48px;height:48px;border:2px solid #1A1614;border-radius:12px;background:#fff;color:#1A1614;font:700 24px/1 Lexend,Arial,sans-serif;cursor:pointer}
-@media print{.wp-bs,.wp-ar,.wp-strip{display:none!important}}`;
+.wp-dock{flex-direction:row;align-items:center;gap:10px}
+.wp-dock.open{background:#fff;border:4px solid #1E8C80;border-radius:16px;padding:8px 18px 8px 10px;box-sizing:border-box;box-shadow:0 4px 16px rgba(0,0,0,.2)}
+.wp-dock.open .wp-b{box-shadow:none}
+.wp-pdf>.wp-ar{flex:1;margin:0;font-size:30px;line-height:1.4;text-align:center}
+@media print{.wp-bs,.wp-ar{display:none!important}}`;
   document.head.appendChild(css);
 
   /* ---- the sounds ---- */
@@ -78,12 +79,11 @@
   function begin(b) { stop(); if (window.AwsajHear) window.AwsajHear.stop(); onB = b; b.classList.add('on'); }
 
   /* ---- the Arabic words ---- */
-  let strip = null, pdf = null, shown = null;                      // shown: the slide's Arabic line now, { el, b }
+  let pdf = null, shown = null;                      // shown: the slide's Arabic line now, { el, b }
   function words(t) { const d = document.createElement('div'); d.className = 'wp-ar'; d.lang = 'ar'; d.dir = 'rtl'; d.textContent = t; return d; }
   function hide() {
-    if (strip) { strip.remove(); strip = null; }
     if (shown) { const s = shown; shown = null; s.el.remove(); s.b.setAttribute('aria-pressed', 'false'); refit(s.sec); }
-    if (pdf) pdf.querySelectorAll('.wp-b').forEach(x => { if (x.dataset.wp === 'ar') x.setAttribute('aria-pressed', 'false'); });
+    if (pdf && pdf.classList.contains('open')) { pdf.classList.remove('open'); pdf.querySelector('.wp-ar').remove(); pdf.querySelector('[data-wp="ar"]').setAttribute('aria-pressed', 'false'); put(); }
   }
   const refit = sec => { if (sec.classList.contains('on')) P.refit(); };
   // the PDF view's free area: between the pens and the Guide, above the bottom bar
@@ -91,14 +91,18 @@
     const r = document.getElementById('sheet').getBoundingClientRect(), g = document.getElementById('guide'), q = g && g.classList.contains('open') ? g.getBoundingClientRect() : null;
     return { l: Math.max(r.left, 76), t: r.top, r: q && q.width && q.left > innerWidth / 2 ? Math.min(r.right, q.left) : r.right, b: Math.min(innerHeight, r.bottom) };
   }
-  function showStrip(t) {
-    const a = area(), h = pdf && pdf._host && pdf._host(), low = h && (h.top + h.bottom) / 2 > (a.t + a.b) / 2;
-    strip = document.createElement('div'); strip.className = 'wp-strip';
-    const x = document.createElement('button'); x.type = 'button'; x.textContent = '✕'; x.setAttribute('aria-label', 'Close the Arabic'); x.onclick = () => { stop(); hide(); };
-    strip.append(x, words(t)); document.body.appendChild(strip);
-    strip.style.left = a.l + 12 + 'px'; strip.style.width = Math.max(320, a.r - a.l - 36 - (pdf ? pdf.offsetWidth : 0)) + 'px';
-    if (low) strip.style.top = a.t + 12 + 'px'; else strip.style.bottom = innerHeight - a.b + 12 + 'px';      // away from the problem
+  // where the pair goes. The whole page shows: beside the page. A problem is magnified, or its Arabic is open: a bar at the bottom,
+  // and the page is fitted above the bar (aplus.js asks AwsajAplus.dock how much room to keep), so the problem is never covered
+  const AP = () => window.AwsajAplus || {}, bar = whole => pdf && (pdf.classList.contains('open') || !whole);
+  function put() {
+    if (!pdf) return; const a = area(), d = bar(AP().sheetWhole ? AP().sheetWhole() : true), open = pdf.classList.contains('open');
+    pdf.classList.toggle('wp-dock', !!d); pdf.style.width = open ? a.r - a.l - 24 + 'px' : '';
+    pdf.style.left = (d ? open ? a.l + 12 : (a.l + a.r - pdf.offsetWidth) / 2 : a.r - pdf.offsetWidth - 12) + 'px';
+    pdf.style.top = (d ? a.b - pdf.offsetHeight - 8 : (a.t + a.b - pdf.offsetHeight) / 2) + 'px';
+    const k = pdf._t + d + pdf.offsetHeight; if (k !== put.k) { put.k = k; if (AP().sheetFit) AP().sheetFit(); }
   }
+  function dock(whole) { if (!bar(whole)) return 0; const was = pdf.classList.contains('wp-dock'); pdf.classList.add('wp-dock'); const h = pdf.offsetHeight + 8; pdf.classList.toggle('wp-dock', was); return h; }
+  function showBar(t) { pdf.appendChild(words(t)); pdf.classList.add('open'); put(); }
 
   /* ---- the buttons ---- */
   function tap(b) {
@@ -107,7 +111,7 @@
     const open = b.getAttribute('aria-pressed') === 'true'; stop(); hide(); if (open) return;
     b.setAttribute('aria-pressed', 'true');
     const sec = b.closest('section');
-    if (sec) { const el = words(r[0]); sec.querySelector('.prompt').appendChild(el); shown = { el, b, sec }; refit(sec); } else showStrip(r[0]);
+    if (sec) { const el = words(r[0]); sec.querySelector('.prompt').appendChild(el); shown = { el, b, sec }; refit(sec); } else showBar(r[0]);
     arabic(r, b);
   }
   function pair(t) {
@@ -136,17 +140,16 @@
   // the PDF view: one pair of buttons for the problem that is picked (the yellow ring), beside the page, the same size at any zoom
   const longest = () => Object.keys(D).sort((a, b) => b.length - a.length);
   function page() {
-    const c = P.nav && P.nav.mode && P.nav.mode() === 'sheet' && P.currentProblem ? P.currentProblem() : null; let t = '', host = null, f = null;
+    const c = P.nav && P.nav.mode && P.nav.mode() === 'sheet' && P.currentProblem ? P.currentProblem() : null; let t = '';
     if (c) for (const x of document.querySelectorAll('.hpage iframe.hframe')) {
       const d = x.contentDocument, h = d && [...d.querySelectorAll('[data-q]')].find(y => y.dataset.q === c.key); if (!h) continue;
       const k = h.cloneNode(true); k.querySelectorAll('svg,style,script').forEach(y => y.remove()); const w = norm(k.textContent);
-      t = longest().find(y => w.includes(y)) || ''; host = h; f = x; break;
+      t = longest().find(y => w.includes(y)) || ''; break;
     }
-    if (pdf && pdf._t !== t) { pdf.remove(); pdf = null; }
-    if (!t) return;
-    if (!pdf) { pdf = pair(t); pdf.classList.add('wp-pdf'); pdf._t = t; document.body.appendChild(pdf);
-      pdf._host = () => { const fr = f.getBoundingClientRect(), k = fr.height / (f.offsetHeight || 1), q = host.getBoundingClientRect(); return { top: fr.top + q.top * k, bottom: fr.top + q.bottom * k }; }; }
-    const a = area(); pdf.style.left = a.r - pdf.offsetWidth - 12 + 'px'; pdf.style.top = (a.t + a.b - pdf.offsetHeight) / 2 + 'px';
+    if (pdf && pdf._t !== t) { pdf.remove(); pdf = null; if (!t) { put.k = ''; if (AP().sheetFit) AP().sheetFit(); } }
+    if (!t) return; if (window.AwsajAplus) window.AwsajAplus.dock = dock;
+    if (!pdf) { pdf = pair(t); pdf.classList.add('wp-pdf'); pdf._t = t; document.body.appendChild(pdf); }
+    put();
   }
   // a tap is only for the button: the slide does not move on and no problem is picked
   const mine = e => e.target && e.target.closest && e.target.closest('.wp-b');

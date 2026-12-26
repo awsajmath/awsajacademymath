@@ -22,7 +22,7 @@ Test: `node lessons/_kit/handoff/team/tests/hearit_test.js` (every key word on e
 
 ## Word problems
 Two buttons on a word problem, English and Arabic (Tim, 26 Dec 2026). English is the computer's own voice. Arabic is a saved recording, and the words show under the problem.
-- `lessons/player/wordproblem.js` draws the buttons (title bar of the slide; beside the page in the PDF view).
+- `lessons/player/wordproblem.js` draws the buttons (title bar of the slide; PDF view: beside the whole page, or in a bar under a magnified problem; `dock()` keeps that room free so nothing is covered).
 - `problems_ar.json` holds the Arabic, by the exact English. Change the English of a problem and its Arabic is gone until you write the new words here.
 - `problems.py` makes the sounds and the lessons' files. Then `publish.py --write` and `problems_test.js`.
 - No Arabic reader checks it (Tim). So: keep the Arabic simple, then have it translated back to English by someone who has not seen the English, and compare every number and the question.
