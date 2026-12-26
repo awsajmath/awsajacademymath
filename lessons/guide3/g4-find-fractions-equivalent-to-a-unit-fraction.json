@@ -196,7 +196,7 @@
    "ask": "What is the missing number?",
    "look_for": {
     "right": "× 3: 1/4 = 3/12",
-    "mistake": "Writes 3/7: adds 2 to the top and the bottom."
+    "mistake": "Writes 9/12: adds 8 to the top and the bottom."
    }
   },
   {
