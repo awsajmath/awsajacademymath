@@ -1,7 +1,7 @@
 {
  "slug": "g1-doubling-and-halving",
  "scripts": {
-  "54fb15c097": "9 needs 1 / to *make 10*. / 5 is 1 and 4. | 9 + 1 = 10. / 10 + 4 = [14].",
+  "54fb15c097": "9 needs 1 / to *make 10*. / 5 is 1 and 4. | 9 + 1 = 10. / 10 + 4 = [14]. / 9 + 5 = [14].",
   "56d7cbea74": "Count *tens*, then ones. | 4 tens and 3 ones / is [43].",
   "7a0a6ab45a": "A rod is *1 ten*. / Count the ten first. | 1 ten and 7 ones / is [17].",
   "4c5eeb124c": "Minute hand on 12 / means *o'clock*. | It is [4] o'clock.",

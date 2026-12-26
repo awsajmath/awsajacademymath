@@ -622,6 +622,8 @@
     if (k === 'np') return items.length > 0;
     return items.some(it => it.els.some(e => txt(e) || (e.querySelector && e.querySelector('button, img, svg, ol, ul'))));
   }
+  // a line of the Guide as plain words: its tags out and its codes read, so "65 &gt; 25" is "65 > 25" (sayHtml writes the codes again)
+  const plain = x => { const t = document.createElement('textarea'); t.innerHTML = String(x || '').replace(/<[^>]+>/g, ''); return t.value; };
   function supLines(h, k) {             // the problem's ELL or Tier 2-3 line (nav.js .gsi items, or plain .gblk.k-acc)
     const sel = k === 'ell' ? '.gsi-ell .gsit' : '.gsi-tier2 .gsit';
     let items = h ? [...h.host.querySelectorAll(sel)].map(e => e.innerHTML) : [];
@@ -820,7 +822,7 @@
   // Class echo in the short view (Tim, 26 Dec: its words always show, with the answer, right after Look for): the script the
   // button puts on the board (stems.js), key idea line then answer line
   function mustEcho(h) {
-    const SS = window.AwsajStems, q = SS && SS.sayOf && SS.sayHtml ? SS.sayOf((supLines(h, 'ell')[0] || '').replace(/<[^>]+>/g, '')) : '';
+    const SS = window.AwsajStems, q = SS && SS.sayOf && SS.sayHtml ? SS.sayOf(plain(supLines(h, 'ell')[0])) : '';
     return q ? SS.sayHtml(q, true).split('<br>').filter(Boolean) : [];
   }
   // Look for beside the echo: the sentences the echo already says are left out ("4 bags of 5. ... Sara has 20 dates." is
@@ -972,7 +974,7 @@
     // Class echo (Tim, 11 Dec): it is on the slide (strip) or over the PDF (banner) by default; turned off in Settings,
     // it comes here instead, with a little switch to put it back on the slides
     if (SS && SS.sayOf && SS.say && !SS.say()) {
-      const q = SS.sayOf((supLines(h, 'ell')[0] || '').replace(/<[^>]+>/g, '')), shown = SS.ansShown(), sh = SS.sayHtml(q, shown);
+      const q = SS.sayOf(plain(supLines(h, 'ell')[0])), shown = SS.ansShown(), sh = SS.sayHtml(q, shown);
       if (q) { ssShown = q;
         html += `<div class="g3l g3-ss">${tag('Class echo')}` + (sh ? `<p>${sh}</p>` : '') +
           `<button type="button" class="g3-ss-sw" role="switch" aria-checked="false" onclick="window.AwsajStems.toggleSay()"><i></i>Show on the slides</button></div>`; }
