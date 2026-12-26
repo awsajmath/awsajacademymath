@@ -56,7 +56,7 @@ const jobs = [
   }),
   async () => { // #26: the title slide
     const p = await open('2027-02-21'), S = 'g4-3d-shapes', T = async q => { await p.goto(B + 'lessons/' + S + '/?layout=aplus&bar=simple' + q + '#slides'); await p.waitForSelector('.meta', { state: 'attached' }); await p.waitForTimeout(1200); return p.evaluate(() => ({ m: document.querySelector('.meta').innerText, e: [...document.querySelectorAll('.enrbadge')].some(x => x.offsetWidth) })); };
-    const a = await T('&cg=G5'), n = await T(''), o = await T('&cg=G4'); 
+    const a = await T('&cg=G5'); ok(/Grade 5/i.test(await p.evaluate(() => (document.querySelector('#aphdr .ly-k') || {}).textContent || '')), '#26 the top bar shows the same grade'); const n = await T(''), o = await T('&cg=G4'); 
     ok(/Grade 5/.test(a.m) && !/Grade 4/.test(a.m), '#26 opened from Grade 5: ' + JSON.stringify(a)); ok(!/Grade \d/.test(n.m) && !n.e, '#26 opened from search: no grade: ' + JSON.stringify(n)); ok(/Grade 4/.test(o.m), '#26 opened from Grade 4: ' + JSON.stringify(o)); await done(p, '#26');
   }
 ];
