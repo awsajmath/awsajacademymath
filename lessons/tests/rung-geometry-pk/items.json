@@ -568,8 +568,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
-       "answer_full": "the middle shape: “It has 3 straight sides and 3 corners.”",
+       "paper_answer": "the yellow shape on the left: “It has 3 straight sides and 3 corners.”",
+       "answer_full": "the yellow shape on the left: “It has 3 straight sides and 3 corners.”",
        "points": 1,
        "help": "Say: \"Find the triangle. Say how you know.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Find the triangle. Say how you know.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -586,7 +586,7 @@
         "problem": "Exit ticket 1",
         "helper": "side"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "skill": 1,
        "step": "pk-identify-and-name-circles-and-triangles"
@@ -650,7 +650,7 @@
         "1"
        ],
        "paper_answer": "the cylinder",
-       "answer_full": "the cylinder (in the middle)",
+       "answer_full": "the orange cylinder (on the left)",
        "points": 1,
        "help": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -667,7 +667,7 @@
         "problem": "You Do 1",
         "helper": "row_fit"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "skill": 2,
        "step": "pk-recognise-and-name-3-d-shapes"
@@ -726,12 +726,13 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "4",
        "accept": [
-        "3"
+        "4",
+        "four"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
        "help": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -748,7 +749,7 @@
         "problem": "You Do 1",
         "helper": "stack"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "skill": 3,
        "step": "pk-compose-shapes"
@@ -801,20 +802,20 @@
        ],
        "review": false,
        "ccss_label": "K.G.A.1",
-       "prompt": "Circle the dog under the bench.",
-       "form_prompt": "Circle the dog under the bench. Which one? Type left, middle or right.",
+       "prompt": "Circle the dog on the bench.",
+       "form_prompt": "Circle the dog on the bench. Which one? Type left or right.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "right",
+       "answer": "left",
        "accept": [
-        "right"
+        "left"
        ],
-       "paper_answer": "the picture on the right",
-       "answer_full": "the picture on the right",
+       "paper_answer": "the picture on the left",
+       "answer_full": "the picture on the left",
        "points": 1,
-       "help": "Say: \"Circle the dog under the bench.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the dog under the bench.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the dog on the bench.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the dog on the bench.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -828,7 +829,7 @@
         "problem": "You Do 1",
         "helper": "_w"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "skill": 4,
        "step": "pk-describe-positions"
@@ -841,26 +842,26 @@
        ],
        "review": false,
        "ccss_label": "K.G.A.1",
-       "prompt": "Circle the fruit just under the bananas.",
-       "form_prompt": "Circle the fruit just under the bananas. Which fruit is it? Type the name.",
+       "prompt": "Circle the fruit just under the strawberries.",
+       "form_prompt": "Circle the fruit just under the strawberries. Which fruit is it? Type the name.",
        "form": "paper",
        "kind": "text",
        "choices": [],
-       "answer": "strawberries",
+       "answer": "pears",
        "accept": [
-        "strawberries",
-        "strawberry",
-        "the strawberries",
-        "the strawberry",
-        "a strawberry",
-        "4 strawberries",
-        "red strawberries"
+        "pears",
+        "pear",
+        "the pears",
+        "the pear",
+        "a pear",
+        "4 pears",
+        "green pears"
        ],
-       "paper_answer": "the strawberries",
-       "answer_full": "the strawberries (the middle shelf)",
+       "paper_answer": "the pears (the bottom shelf)",
+       "answer_full": "the pears (the bottom shelf)",
        "points": 1,
-       "help": "Say: \"Circle the fruit just under the bananas.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the fruit just under the bananas.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the fruit just under the strawberries.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the fruit just under the strawberries.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -874,7 +875,7 @@
         "problem": "You Do 2",
         "helper": "_w"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "skill": 4,
        "step": "pk-describe-positions"

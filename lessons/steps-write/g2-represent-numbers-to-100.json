@@ -1526,6 +1526,7 @@
   }
  },
  "wedo-1": {
+  "mid": {"4": ["3", "2"]},
   "goal": "We find: all the pictures that show 32.",
   "steps": [
    "32 is 3 tens and 2 ones.",

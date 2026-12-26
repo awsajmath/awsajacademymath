@@ -329,6 +329,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 notes of QR 10 and ? notes of QR 5"]}]], "write": [{"k": "eq", "rows": ["3 notes of QR 10 and ? notes of QR 5"]}, {"k": "eq", "rows": ["3 notes of QR 10 and ? notes of QR 5"]}, {"k": "eq", "rows": ["3 notes of QR 10 and 2 notes of QR 5"]}, {"k": "eq", "rows": ["3 notes of QR 10 and 2 notes of QR 5", "2 notes of QR 10 and 4 notes of QR 5", "1 note of QR 10 and 6 notes of QR 5"]}]}
  },
  "exit-1": {
+  "mid": {"1": ["12"], "2": ["11"]},
   "goal": "We find: who has more money.",
   "steps": [
    "Count A, the biggest note first: QR 12.",

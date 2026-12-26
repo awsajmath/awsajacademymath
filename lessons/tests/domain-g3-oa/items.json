@@ -910,8 +910,8 @@
      "name": "Version A",
      "paper": "domain-g3-oa/domain-pre.pdf",
      "key": "domain-g3-oa/domain-pre-key.pdf",
-     "pages": 5,
-     "minutes": 30,
+     "pages": 6,
+     "minutes": 32,
      "items": [
       {
        "id": "DOMAIN_G3_OA-domain-pre-1",
@@ -1761,6 +1761,57 @@
          "weeks": "W05-W16"
         }
        ]
+      },
+      {
+       "id": "DOMAIN_G3_OA-domain-pre-17",
+       "n": 17,
+       "ccss": [
+        "3.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.A.3",
+       "prompt": "6 children share 24 dates equally. How many dates does each child get?",
+       "form_prompt": "6 children share 24 dates equally. How many dates does each child get? 24 ÷ 6 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"6 children share 24 dates equally. How many dates does each child get?\" Read the answer line: \"24 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"6 children share 24 dates equally. How many dates does each child get?\" Read the answer line: \"24 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "24 ÷ 6 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_One_step_multiplication_and_division_word_problems",
+        "title": "One-step multiplication and division word problems",
+        "url": "/lessons/g3-one-step-multiplication-and-division-word-problems/",
+        "week": "W11",
+        "problem": "New question",
+        "helper": "draw_box",
+        "slug": "g3-one-step-multiplication-and-division-word-problems"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W05-W16"
+        }
+       ]
       }
      ],
      "week": "W16"
@@ -1769,8 +1820,8 @@
      "name": "Version B",
      "paper": "domain-g3-oa/domain-post.pdf",
      "key": "domain-g3-oa/domain-post-key.pdf",
-     "pages": 5,
-     "minutes": 30,
+     "pages": 6,
+     "minutes": 32,
      "items": [
       {
        "id": "DOMAIN_G3_OA-domain-post-1",
@@ -2198,21 +2249,21 @@
        "review": false,
        "ccss_label": "3.OA.A.4",
        "prompt": "Find the missing number.",
-       "form_prompt": "Find the missing number. 3 × ___ = 18",
+       "form_prompt": "Find the missing number. 4 × ___ = 28",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "7",
        "accept": [
-        "6"
+        "7"
        ],
-       "paper_answer": "6",
-       "answer_full": "6",
+       "paper_answer": "7",
+       "answer_full": "7",
        "points": 1,
-       "help": "Say: \"Find the missing number.\" Read the answer line: \"3 × blank = 18\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"3 × blank = 18\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing number.\" Read the answer line: \"4 × blank = 28\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"4 × blank = 28\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3 × ___ = 18",
+       "answer_line": "4 × ___ = 28",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -2221,11 +2272,11 @@
         "title": "Factor pairs",
         "url": "/lessons/g3-factor-pairs/",
         "week": "W11",
-        "problem": "You Do 3",
+        "problem": "You Do 1",
         "helper": "",
         "slug": "g3-factor-pairs"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "pacings": [
         "S",
@@ -2610,6 +2661,57 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W05-W16"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_OA-domain-post-17",
+       "n": 17,
+       "ccss": [
+        "3.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "3.OA.A.3",
+       "prompt": "Omar puts 32 pencils equally into 4 boxes. How many pencils are in each box?",
+       "form_prompt": "Omar puts 32 pencils equally into 4 boxes. How many pencils are in each box? 32 ÷ 4 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"Omar puts 32 pencils equally into 4 boxes. How many pencils are in each box?\" Read the answer line: \"32 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Omar puts 32 pencils equally into 4 boxes. How many pencils are in each box?\" Read the answer line: \"32 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "32 ÷ 4 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_One_step_multiplication_and_division_word_problems",
+        "title": "One-step multiplication and division word problems",
+        "url": "/lessons/g3-one-step-multiplication-and-division-word-problems/",
+        "week": "W11",
+        "problem": "New question",
+        "helper": "draw_box",
+        "slug": "g3-one-step-multiplication-and-division-word-problems"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
        "pacings": [
         "S",
         "P",

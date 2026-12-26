@@ -432,6 +432,7 @@
   }
  },
  "youdo-5": {
+  "mid": {"3": ["6"]},
   "goal": "We find: 4 groups of 2 in the array.",
   "steps": [
    "1 counter and the one under it make a group of 2.",

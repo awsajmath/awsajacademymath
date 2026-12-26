@@ -300,6 +300,7 @@
   }
  },
  "ido-0": {
+  "mid": {"1": ["12", "12"]},
   "goal": "We find: how many boxes altogether.",
   "steps": [
    "300 ÷ 25 = 12. There are 12 boxes of apples.",
@@ -352,6 +353,7 @@
   "pic": {"make": [["Try it with small numbers. Take 14 counters. Put 4 in each cup.", {"k": "gk", "p": [["cu", [[14, "b"]], {"per": 7}]]}], ["3 cups are full. 2 counters are left over. How many FULL cups?", {"k": "grp", "n": 3, "each": 4, "left": 2, "as": "dot"}], ["The last 2 counters do not fill a cup. Now do the same with 375 pencils and boxes of 24.", {"k": "tab", "head": ["", "full", "left over"], "rows": [["14 in cups of 4", "3 cups", "2"], ["375 in boxes of 24", "? boxes", "?"]], "first": true}]], "see": [["Read the story 2 times. Circle the 4 numbers. What do we find?", {"k": "story", "nums": ["18 pencils", "25 packs", "75 given out", "boxes of 24"], "q": "How many FULL boxes?"}], ["Step 1: find all the pencils. 18 × 25 = ?", {"k": "area", "w": [20, 5], "h": [18], "wl": ["20", "5"], "hl": ["18"], "cells": [["360", "90"]]}], ["360 + 90 = 450 pencils. Step 2: 75 are given out. How many are left?", {"k": "bar", "rows": [{"top": "450 pencils", "parts": [[75, "75", "y"], [375, "? left", "b"]]}]}], ["375 are left. Step 3: put them in boxes of 24. 10 boxes hold 240.", {"k": "tab", "head": ["boxes", "pencils", "pencils left"], "rows": [["10", "240", "135"], ["? more", "?", "?"]]}], ["135 are left. 5 boxes hold 120. Do the last pencils fill a box?", {"k": "tab", "head": ["boxes", "pencils", "pencils left"], "rows": [["10", "240", "135"], ["5 more", "120", "?"]]}]]}
  },
  "wedo-0": {
+  "mid": {"1": ["8", null, "8"]},
   "goal": "We find: how many tiles make a strip 4 m long.",
   "steps": [
    "40 ÷ 5 = 8. 1 tile is 8 cm long.",
@@ -423,6 +425,7 @@
   "fill": ["156", "156"]
  },
  "youdo-5": {
+  "mid": {"1": ["21", "21"], "2": ["6", "6"]},
   "goal": "We decide: is QR 20 enough money?",
   "steps": [
    "7 × 3 = 21. The pens cost QR 21.",

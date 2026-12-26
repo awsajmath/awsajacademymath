@@ -359,7 +359,7 @@
     ["So decide: did more children choose football at School A? Circle True or False.", [{"k": "bar", "rows": [{"lab": "School A", "n": [8, 8, "8", "b"], "shade": 3, "top": "64 children", "under": [[0, 2, "football: 24"]]}, {"lab": "School B", "n": [8, 12, "12", "b"], "shade": 3, "top": "96 children", "under": [[0, 2, "football: 36"]]}]}, {"k": "cards", "items": ["True", "False"]}]]
    ]
   },
-  "mid": {"4": ["12", "12", "12", "12", "12", "12", "12", "12"]}
+  "mid": {"4": ["12", "12", "12", "12", "12", "12", "12", "12"], "2": ["8", "8", "8", "8", "8", "8", "8", "8"]}
  },
  "exit-1": {
   "goal": "We find: the school where more children chose football.",

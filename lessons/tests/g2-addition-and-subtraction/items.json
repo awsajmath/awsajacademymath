@@ -1051,16 +1051,16 @@
        "review": false,
        "ccss_label": "2.NBT.B.7",
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. 261 + 446 = ___ Type the total.",
+       "form_prompt": "Complete the column addition. 352 + 463 = ___ Type the total.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "707",
+       "answer": "815",
        "accept": [
-        "707"
+        "815"
        ],
-       "paper_answer": "707",
-       "answer_full": "707",
+       "paper_answer": "815",
+       "answer_full": "815",
        "points": 1,
        "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -1068,7 +1068,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-addition-and-subtraction/paper/G2_NBT_2-standard-post-7.png",
+       "image": "/lessons/tests/g2-addition-and-subtraction/img/G2_NBT_2-standard-post-7.png",
        "source_lesson": {
         "id": "G2_Add_two_numbers_across_a_100",
         "title": "Add two numbers (across a 100)",
@@ -1077,12 +1077,8 @@
         "problem": "You Do 1",
         "helper": "colm"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "281": "261",
-        "436": "446",
-        "717": "707"
-       }
+       "how": "written for this assessment",
+       "numbers_changed": {}
       },
       {
        "id": "G2_NBT_2-standard-post-8",

@@ -80,19 +80,13 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 10,
+    "warn": 8,
     "findings": [
      {
       "level": "WARN",
       "where": "G5.NBT.1 Standard pre 1",
-      "rule": "ccss",
-      "msg": "4.NBT.A.2 is below G5 (the lesson has no G5 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.NBT.1 Standard pre 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Numbers_to_1000000 as the lesson has it"
+      "msg": "no number to change: You Do 3 of G5_Numbers_to_1000000 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -115,14 +109,8 @@
      {
       "level": "WARN",
       "where": "G5.NBT.1 Standard post 1",
-      "rule": "ccss",
-      "msg": "4.NBT.A.2 is below G5 (the lesson has no G5 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.NBT.1 Standard post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G5_Numbers_to_1000000 as the lesson has it"
+      "msg": "no number to change: You Do 2 of G5_Numbers_to_1000000 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -156,25 +144,25 @@
        "id": "G5_NBT_1-standard-pre-1",
        "n": 1,
        "ccss": [
-        "4.NBT.A.2"
+        "5.NBT.A.1"
        ],
-       "review": true,
-       "ccss_label": "Review · 4.NBT.A.2",
-       "prompt": "Write the number shown.",
-       "form_prompt": "Write the number shown.",
+       "review": false,
+       "ccss_label": "5.NBT.A.1",
+       "prompt": "Break apart 352,140.",
+       "form_prompt": "Break apart 352,140.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "430,562",
+       "answer": "300,000 + 50,000 + 2,000 + 100 + 40",
        "accept": [
-        "430,562",
-        "430562"
+        "300,000 + 50,000 + 2,000 + 100 + 40",
+        "300000 + 50000 + 2000 + 100 + 40"
        ],
-       "paper_answer": "430,562",
-       "answer_full": "430,562",
+       "paper_answer": "300,000 + 50,000 + 2,000 + 100 + 40",
+       "answer_full": "300,000 + 50,000 + 2,000 + 100 + 40",
        "points": 1,
-       "help": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Break apart 352,140.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Break apart 352,140.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -185,8 +173,8 @@
         "title": "Numbers to 1,000,000",
         "url": "/lessons/g5-numbers-to-1000000/",
         "week": "W01",
-        "problem": "You Do 1",
-        "helper": "pvc"
+        "problem": "You Do 3",
+        "helper": "Subscript"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -366,37 +354,37 @@
        "id": "G5_NBT_1-standard-post-1",
        "n": 1,
        "ccss": [
-        "4.NBT.A.2"
+        "5.NBT.A.1"
        ],
-       "review": true,
-       "ccss_label": "Review · 4.NBT.A.2",
-       "prompt": "Break apart 352,140.",
-       "form_prompt": "Break apart 352,140.",
+       "review": false,
+       "ccss_label": "5.NBT.A.1",
+       "prompt": "Write the value of the 9 in 591,036.",
+       "form_prompt": "Write the value of the 9 in 591,036.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "300,000 + 50,000 + 2,000 + 100 + 40",
+       "answer": "90,000",
        "accept": [
-        "300,000 + 50,000 + 2,000 + 100 + 40",
-        "300000 + 50000 + 2000 + 100 + 40"
+        "90,000",
+        "90000"
        ],
-       "paper_answer": "300,000 + 50,000 + 2,000 + 100 + 40",
-       "answer_full": "300,000 + 50,000 + 2,000 + 100 + 40",
+       "paper_answer": "90,000",
+       "answer_full": "90,000",
        "points": 1,
-       "help": "Say: \"Break apart 352,140.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Break apart 352,140.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the value of the 9 in 591,036.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the value of the 9 in 591,036.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-standard-post-1.png",
+       "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Numbers_to_1000000",
         "title": "Numbers to 1,000,000",
         "url": "/lessons/g5-numbers-to-1000000/",
         "week": "W01",
-        "problem": "You Do 5",
-        "helper": "Subscript"
+        "problem": "You Do 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -623,19 +611,13 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 10,
+    "warn": 8,
     "findings": [
      {
       "level": "WARN",
       "where": "G5.NBT.1 Priority pre 1",
-      "rule": "ccss",
-      "msg": "4.NBT.A.2 is below G5 (the lesson has no G5 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.NBT.1 Priority pre 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Numbers_to_1000000 as the lesson has it"
+      "msg": "no number to change: You Do 3 of G5_Numbers_to_1000000 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -658,14 +640,8 @@
      {
       "level": "WARN",
       "where": "G5.NBT.1 Priority post 1",
-      "rule": "ccss",
-      "msg": "4.NBT.A.2 is below G5 (the lesson has no G5 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.NBT.1 Priority post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G5_Numbers_to_1000000 as the lesson has it"
+      "msg": "no number to change: You Do 2 of G5_Numbers_to_1000000 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -699,25 +675,25 @@
        "id": "G5_NBT_1-priority-pre-1",
        "n": 1,
        "ccss": [
-        "4.NBT.A.2"
+        "5.NBT.A.1"
        ],
-       "review": true,
-       "ccss_label": "Review · 4.NBT.A.2",
-       "prompt": "Write the number shown.",
-       "form_prompt": "Write the number shown.",
+       "review": false,
+       "ccss_label": "5.NBT.A.1",
+       "prompt": "Break apart 352,140.",
+       "form_prompt": "Break apart 352,140.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "430,562",
+       "answer": "300,000 + 50,000 + 2,000 + 100 + 40",
        "accept": [
-        "430,562",
-        "430562"
+        "300,000 + 50,000 + 2,000 + 100 + 40",
+        "300000 + 50000 + 2000 + 100 + 40"
        ],
-       "paper_answer": "430,562",
-       "answer_full": "430,562",
+       "paper_answer": "300,000 + 50,000 + 2,000 + 100 + 40",
+       "answer_full": "300,000 + 50,000 + 2,000 + 100 + 40",
        "points": 1,
-       "help": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Break apart 352,140.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Break apart 352,140.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -728,8 +704,8 @@
         "title": "Numbers to 1,000,000",
         "url": "/lessons/g5-numbers-to-1000000/",
         "week": "W01",
-        "problem": "You Do 1",
-        "helper": "pvc"
+        "problem": "You Do 3",
+        "helper": "Subscript"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -909,37 +885,37 @@
        "id": "G5_NBT_1-priority-post-1",
        "n": 1,
        "ccss": [
-        "4.NBT.A.2"
+        "5.NBT.A.1"
        ],
-       "review": true,
-       "ccss_label": "Review · 4.NBT.A.2",
-       "prompt": "Break apart 352,140.",
-       "form_prompt": "Break apart 352,140.",
+       "review": false,
+       "ccss_label": "5.NBT.A.1",
+       "prompt": "Write the value of the 9 in 591,036.",
+       "form_prompt": "Write the value of the 9 in 591,036.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "300,000 + 50,000 + 2,000 + 100 + 40",
+       "answer": "90,000",
        "accept": [
-        "300,000 + 50,000 + 2,000 + 100 + 40",
-        "300000 + 50000 + 2000 + 100 + 40"
+        "90,000",
+        "90000"
        ],
-       "paper_answer": "300,000 + 50,000 + 2,000 + 100 + 40",
-       "answer_full": "300,000 + 50,000 + 2,000 + 100 + 40",
+       "paper_answer": "90,000",
+       "answer_full": "90,000",
        "points": 1,
-       "help": "Say: \"Break apart 352,140.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Break apart 352,140.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the value of the 9 in 591,036.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the value of the 9 in 591,036.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-priority-post-1.png",
+       "picture": false,
+       "image": null,
        "source_lesson": {
         "id": "G5_Numbers_to_1000000",
         "title": "Numbers to 1,000,000",
         "url": "/lessons/g5-numbers-to-1000000/",
         "week": "W01",
-        "problem": "You Do 5",
-        "helper": "Subscript"
+        "problem": "You Do 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1153,80 +1129,95 @@
       "5.NBT.A.2"
      ],
      "tested": true
-    },
-    {
-     "id": "G5_Number_line_to_10000000",
-     "title": "Number line to 10,000,000",
-     "week": "W02",
-     "codes": [
-      "5.NBT.A.1"
-     ],
-     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 10,
+    "warn": 14,
     "findings": [
      {
       "level": "WARN",
       "where": "G5.NBT.1 Essential pre 1",
-      "rule": "ccss",
-      "msg": "4.NBT.A.2 is below G5 (the lesson has no G5 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.NBT.1 Essential pre 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Numbers_to_1000000 as the lesson has it"
+      "msg": "no number to change: You Do 3 of G5_Numbers_to_1000000 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.1 Essential pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G5_Numbers_to_10000000 as the lesson has it"
+      "msg": "no number to change: You Do 2 of G5_Numbers_to_1000000 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.NBT.1 Essential pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Read_and_write_numbers_to_10000000 as the lesson has it"
+      "msg": "no number to change: You Do 6 of G5_Numbers_to_10000000 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G5.NBT.1 Essential pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G5_Number_line_to_10000000 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.NBT.1 Essential post 1",
-      "rule": "ccss",
-      "msg": "4.NBT.A.2 is below G5 (the lesson has no G5 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.NBT.1 Essential post 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G5_Numbers_to_1000000 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.NBT.1 Essential post 2",
+      "where": "G5.NBT.1 Essential pre 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 8 of G5_Numbers_to_10000000 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G5.NBT.1 Essential post 3",
+      "where": "G5.NBT.1 Essential pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Read_and_write_numbers_to_10000000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.1 Essential pre 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G5_Read_and_write_numbers_to_10000000 as the lesson has it"
      },
      {
       "level": "WARN",
+      "where": "G5.NBT.1 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 7 of G5_Numbers_to_1000000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.1 Essential post 2",
+      "rule": "ccss",
+      "msg": "4.NBT.A.2 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.1 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Numbers_to_1000000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.1 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Numbers_to_10000000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.1 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 7 of G5_Numbers_to_10000000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G5.NBT.1 Essential post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G5_Number_line_to_10000000 as the lesson has it"
+      "msg": "no number to change: You Do 3 of G5_Read_and_write_numbers_to_10000000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.1 Essential post 6",
+      "rule": "ccss",
+      "msg": "4.NBT.A.2 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.NBT.1 Essential post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G5_Read_and_write_numbers_to_10000000 as the lesson has it"
      }
     ]
    },
@@ -1236,31 +1227,31 @@
      "paper": "g5-place-value/essential-pre.pdf",
      "key": "g5-place-value/essential-pre-key.pdf",
      "pages": 4,
-     "minutes": 5,
+     "minutes": 8,
      "items": [
       {
        "id": "G5_NBT_1-essential-pre-1",
        "n": 1,
        "ccss": [
-        "4.NBT.A.2"
+        "5.NBT.A.1"
        ],
-       "review": true,
-       "ccss_label": "Review · 4.NBT.A.2",
-       "prompt": "Write the number shown.",
-       "form_prompt": "Write the number shown.",
+       "review": false,
+       "ccss_label": "5.NBT.A.1",
+       "prompt": "Break apart 352,140.",
+       "form_prompt": "Break apart 352,140.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "430,562",
+       "answer": "300,000 + 50,000 + 2,000 + 100 + 40",
        "accept": [
-        "430,562",
-        "430562"
+        "300,000 + 50,000 + 2,000 + 100 + 40",
+        "300000 + 50000 + 2000 + 100 + 40"
        ],
-       "paper_answer": "430,562",
-       "answer_full": "430,562",
+       "paper_answer": "300,000 + 50,000 + 2,000 + 100 + 40",
+       "answer_full": "300,000 + 50,000 + 2,000 + 100 + 40",
        "points": 1,
-       "help": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Break apart 352,140.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Break apart 352,140.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1271,8 +1262,8 @@
         "title": "Numbers to 1,000,000",
         "url": "/lessons/g5-numbers-to-1000000/",
         "week": "W01",
-        "problem": "You Do 1",
-        "helper": "pvc"
+        "problem": "You Do 3",
+        "helper": "Subscript"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1280,6 +1271,45 @@
       {
        "id": "G5_NBT_1-essential-pre-2",
        "n": 2,
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.1",
+       "prompt": "Write the value of the 9 in 591,036.",
+       "form_prompt": "Write the value of the 9 in 591,036.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "90,000",
+       "accept": [
+        "90,000",
+        "90000"
+       ],
+       "paper_answer": "90,000",
+       "answer_full": "90,000",
+       "points": 1,
+       "help": "Say: \"Write the value of the 9 in 591,036.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the value of the 9 in 591,036.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Numbers_to_1000000",
+        "title": "Numbers to 1,000,000",
+        "url": "/lessons/g5-numbers-to-1000000/",
+        "week": "W01",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_NBT_1-essential-pre-3",
+       "n": 3,
        "ccss": [
         "5.NBT.A.1"
        ],
@@ -1307,7 +1337,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-pre-2.png",
+       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G5_Numbers_to_10000000",
         "title": "Numbers to 10,000,000",
@@ -1320,176 +1350,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G5_NBT_1-essential-pre-3",
-       "n": 3,
-       "ccss": [
-        "5.NBT.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1",
-       "prompt": "Write 2,615,307 in words.",
-       "form_prompt": "Write 2,615,307 in words.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "two million, six hundred fifteen thousand, three hundred seven",
-       "accept": [
-        "two million, six hundred fifteen thousand, three hundred seven"
-       ],
-       "paper_answer": "two million, six hundred fifteen thousand, three hundred seven",
-       "answer_full": "two million, six hundred fifteen thousand, three hundred seven",
-       "points": 1,
-       "help": "Say: \"Write 2,615,307 in words.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write 2,615,307 in words.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-pre-3.png",
-       "source_lesson": {
-        "id": "G5_Read_and_write_numbers_to_10000000",
-        "title": "Read and write numbers to 10,000,000",
-        "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
-        "week": "W02",
-        "problem": "You Do 1",
-        "helper": "pwl"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
        "id": "G5_NBT_1-essential-pre-4",
        "n": 4,
-       "ccss": [
-        "5.NBT.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.A.2",
-       "prompt": "Find 37 × 1,000.",
-       "form_prompt": "Find 37 × 1,000.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "37,000",
-       "accept": [
-        "37,000",
-        "37000"
-       ],
-       "paper_answer": "37,000",
-       "answer_full": "37,000",
-       "points": 1,
-       "help": "Say: \"Find 37 × 1,000.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 37 × 1,000.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-pre-4.png",
-       "source_lesson": {
-        "id": "G5_Powers_of_10",
-        "title": "Powers of 10",
-        "url": "/lessons/g5-powers-of-10/",
-        "week": "W02",
-        "problem": "You Do 1",
-        "helper": "shift"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "47": "37",
-        "47000": "37000"
-       }
-      },
-      {
-       "id": "G5_NBT_1-essential-pre-5",
-       "n": 5,
-       "ccss": [
-        "5.NBT.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.A.1",
-       "prompt": "Label the marks.",
-       "form_prompt": "Label the marks. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "2,200,000 and 2,600,000",
-       "answer_full": "2,200,000 and 2,600,000",
-       "points": 1,
-       "help": "Say: \"Label the marks.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Label the marks.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-pre-5.png",
-       "source_lesson": {
-        "id": "G5_Number_line_to_10000000",
-        "title": "Number line to 10,000,000",
-        "url": "/lessons/g5-number-line-to-10000000/",
-        "week": "W02",
-        "problem": "You Do 4",
-        "helper": "nl"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      }
-     ],
-     "part1_items": 6,
-     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 11"
-    },
-    "post": {
-     "name": "Version B",
-     "paper": "g5-place-value/essential-post.pdf",
-     "key": "g5-place-value/essential-post-key.pdf",
-     "pages": 2,
-     "minutes": 5,
-     "items": [
-      {
-       "id": "G5_NBT_1-essential-post-1",
-       "n": 1,
-       "ccss": [
-        "4.NBT.A.2"
-       ],
-       "review": true,
-       "ccss_label": "Review · 4.NBT.A.2",
-       "prompt": "Break apart 352,140.",
-       "form_prompt": "Break apart 352,140.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "300,000 + 50,000 + 2,000 + 100 + 40",
-       "accept": [
-        "300,000 + 50,000 + 2,000 + 100 + 40",
-        "300000 + 50000 + 2000 + 100 + 40"
-       ],
-       "paper_answer": "300,000 + 50,000 + 2,000 + 100 + 40",
-       "answer_full": "300,000 + 50,000 + 2,000 + 100 + 40",
-       "points": 1,
-       "help": "Say: \"Break apart 352,140.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Break apart 352,140.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-post-1.png",
-       "source_lesson": {
-        "id": "G5_Numbers_to_1000000",
-        "title": "Numbers to 1,000,000",
-        "url": "/lessons/g5-numbers-to-1000000/",
-        "week": "W01",
-        "problem": "You Do 5",
-        "helper": "Subscript"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G5_NBT_1-essential-post-2",
-       "n": 2,
        "ccss": [
         "5.NBT.A.1"
        ],
@@ -1515,7 +1377,7 @@
        "answer_line": "6,040,300 = ___ + 40,000 + ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-post-2.png",
+       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G5_Numbers_to_10000000",
         "title": "Numbers to 10,000,000",
@@ -1528,8 +1390,46 @@
        "numbers_changed": {}
       },
       {
-       "id": "G5_NBT_1-essential-post-3",
-       "n": 3,
+       "id": "G5_NBT_1-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.1",
+       "prompt": "Write 2,615,307 in words.",
+       "form_prompt": "Write 2,615,307 in words.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "two million, six hundred fifteen thousand, three hundred seven",
+       "accept": [
+        "two million, six hundred fifteen thousand, three hundred seven"
+       ],
+       "paper_answer": "two million, six hundred fifteen thousand, three hundred seven",
+       "answer_full": "two million, six hundred fifteen thousand, three hundred seven",
+       "points": 1,
+       "help": "Say: \"Write 2,615,307 in words.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 2,615,307 in words.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-pre-5.png",
+       "source_lesson": {
+        "id": "G5_Read_and_write_numbers_to_10000000",
+        "title": "Read and write numbers to 10,000,000",
+        "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
+        "week": "W02",
+        "problem": "You Do 1",
+        "helper": "pwl"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_NBT_1-essential-pre-6",
+       "n": 6,
        "ccss": [
         "5.NBT.A.1"
        ],
@@ -1555,7 +1455,7 @@
        "answer_line": "Digits: ___ Half a million: ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-post-3.png",
+       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-pre-6.png",
        "source_lesson": {
         "id": "G5_Read_and_write_numbers_to_10000000",
         "title": "Read and write numbers to 10,000,000",
@@ -1568,8 +1468,352 @@
        "numbers_changed": {}
       },
       {
+       "id": "G5_NBT_1-essential-pre-7",
+       "n": 7,
+       "ccss": [
+        "5.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.2",
+       "prompt": "Find 37 × 1,000.",
+       "form_prompt": "Find 37 × 1,000.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "37,000",
+       "accept": [
+        "37,000",
+        "37000"
+       ],
+       "paper_answer": "37,000",
+       "answer_full": "37,000",
+       "points": 1,
+       "help": "Say: \"Find 37 × 1,000.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 37 × 1,000.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-pre-7.png",
+       "source_lesson": {
+        "id": "G5_Powers_of_10",
+        "title": "Powers of 10",
+        "url": "/lessons/g5-powers-of-10/",
+        "week": "W02",
+        "problem": "You Do 1",
+        "helper": "shift"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "47": "37",
+        "47000": "37000"
+       }
+      },
+      {
+       "id": "G5_NBT_1-essential-pre-8",
+       "n": 8,
+       "ccss": [
+        "5.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.2",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 512 × 10 = (a) ___ 512 × 100 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5,120; 51,200",
+       "accept": [
+        "5,120; 51,200",
+        "5120; 51200",
+        "5,120, 51,200"
+       ],
+       "paper_answer": "51,200",
+       "answer_full": "5,120; 51,200",
+       "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"512 × 10 = blank 512 × 100 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"512 × 10 = blank 512 × 100 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "512 × 10 = ___ 512 × 100 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-pre-8.png",
+       "source_lesson": {
+        "id": "G5_Powers_of_10",
+        "title": "Powers of 10",
+        "url": "/lessons/g5-powers-of-10/",
+        "week": "W02",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "612": "512",
+        "6120": "5120",
+        "61200": "51200"
+       }
+      }
+     ],
+     "part1_items": 6,
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 14"
+    },
+    "post": {
+     "name": "Version B",
+     "paper": "g5-place-value/essential-post.pdf",
+     "key": "g5-place-value/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G5_NBT_1-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.1",
+       "prompt": "Write < or >.",
+       "form_prompt": "Write < or >. 409,999 ___ 410,000",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "<",
+       "answer_full": "<",
+       "points": 1,
+       "help": "Say: \"Write < or >.\" Read the answer line: \"409,999 blank 410,000\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write < or >.\" Read the answer line: \"409,999 blank 410,000\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "409,999 ___ 410,000",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-post-1.png",
+       "source_lesson": {
+        "id": "G5_Numbers_to_1000000",
+        "title": "Numbers to 1,000,000",
+        "url": "/lessons/g5-numbers-to-1000000/",
+        "week": "W01",
+        "problem": "You Do 7",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_NBT_1-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": true,
+       "ccss_label": "Review · 4.NBT.A.2",
+       "prompt": "Write the number shown.",
+       "form_prompt": "Write the number shown.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "430,562",
+       "accept": [
+        "430,562",
+        "430562"
+       ],
+       "paper_answer": "430,562",
+       "answer_full": "430,562",
+       "points": 1,
+       "help": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number shown.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-post-2.png",
+       "source_lesson": {
+        "id": "G5_Numbers_to_1000000",
+        "title": "Numbers to 1,000,000",
+        "url": "/lessons/g5-numbers-to-1000000/",
+        "week": "W01",
+        "problem": "You Do 1",
+        "helper": "pvc"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_NBT_1-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.1",
+       "prompt": "Circle the value of the 6 in 6,051,327.",
+       "form_prompt": "Circle the value of the 6 in 6,051,327.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 6",
+        "b) 6,000",
+        "c) 600,000",
+        "d) 6,000,000"
+       ],
+       "answer": "d) 6,000,000",
+       "accept": [
+        "d) 6,000,000",
+        "d) 6000000",
+        "d",
+        "6,000,000"
+       ],
+       "paper_answer": "d) 6,000,000",
+       "answer_full": "d) 6,000,000",
+       "points": 1,
+       "help": "Say: \"Circle the value of the 6 in 6,051,327.\" Read the choices: \"a) 6\", \"b) 6,000\", \"c) 600,000\", \"d) 6,000,000\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the value of the 6 in 6,051,327.\" Read the choices: \"a) 6\", \"b) 6,000\", \"c) 600,000\", \"d) 6,000,000\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 6 b) 6,000 c) 600,000 d) 6,000,000",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-post-3.png",
+       "source_lesson": {
+        "id": "G5_Numbers_to_10000000",
+        "title": "Numbers to 10,000,000",
+        "url": "/lessons/g5-numbers-to-10000000/",
+        "week": "W01",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
        "id": "G5_NBT_1-essential-post-4",
        "n": 4,
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.1",
+       "prompt": "Circle all the numbers with a 3 worth 30,000.",
+       "form_prompt": "Circle all the numbers with a 3 worth 30,000.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "3,300,000",
+        "2,437,105",
+        "5,031,284",
+        "8,130,562"
+       ],
+       "answer": "2,437,105; 5,031,284; 8,130,562",
+       "accept": [
+        "2,437,105",
+        "5,031,284",
+        "8,130,562"
+       ],
+       "paper_answer": "2,437,105, 5,031,284 and 8,130,562",
+       "answer_full": "2,437,105, 5,031,284 and 8,130,562",
+       "points": 1,
+       "help": "Say: \"Circle all the numbers with a 3 worth 30,000.\" Read the choices: \"3,300,000\", \"2,437,105\", \"5,031,284\", \"8,130,562\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the numbers with a 3 worth 30,000.\" Read the choices: \"3,300,000\", \"2,437,105\", \"5,031,284\", \"8,130,562\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3,300,000 2,437,105 5,031,284 8,130,562",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-post-4.png",
+       "source_lesson": {
+        "id": "G5_Numbers_to_10000000",
+        "title": "Numbers to 10,000,000",
+        "url": "/lessons/g5-numbers-to-10000000/",
+        "week": "W01",
+        "problem": "You Do 7",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "multi": true
+      },
+      {
+       "id": "G5_NBT_1-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.1",
+       "prompt": "Write in digits.",
+       "form_prompt": "Write in digits. four million, two hundred thousand, sixty ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4,200,060",
+       "accept": [
+        "4,200,060",
+        "4200060"
+       ],
+       "paper_answer": "4,200,060",
+       "answer_full": "4,200,060",
+       "points": 1,
+       "help": "Say: \"Write in digits.\" Read the answer line: \"four million, two hundred thousand, sixty blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write in digits.\" Read the answer line: \"four million, two hundred thousand, sixty blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "four million, two hundred thousand, sixty ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-post-5.png",
+       "source_lesson": {
+        "id": "G5_Read_and_write_numbers_to_10000000",
+        "title": "Read and write numbers to 10,000,000",
+        "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
+        "week": "W02",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_NBT_1-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": true,
+       "ccss_label": "Review · 4.NBT.A.2",
+       "prompt": "Write 3,704,215 in expanded form.",
+       "form_prompt": "Write 3,704,215 in expanded form.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3,000,000 + 700,000 + 4,000 + 200 + 10 + 5",
+       "accept": [
+        "3,000,000 + 700,000 + 4,000 + 200 + 10 + 5",
+        "3000000 + 700000 + 4000 + 200 + 10 + 5"
+       ],
+       "paper_answer": "3,000,000 + 700,000 + 4,000 + 200 + 10 + 5",
+       "answer_full": "3,000,000 + 700,000 + 4,000 + 200 + 10 + 5",
+       "points": 1,
+       "help": "Say: \"Write 3,704,215 in expanded form.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 3,704,215 in expanded form.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-post-6.png",
+       "source_lesson": {
+        "id": "G5_Read_and_write_numbers_to_10000000",
+        "title": "Read and write numbers to 10,000,000",
+        "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
+        "week": "W02",
+        "problem": "You Do 5",
+        "helper": "Subscript"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_NBT_1-essential-post-7",
+       "n": 7,
        "ccss": [
         "5.NBT.A.2"
        ],
@@ -1594,7 +1838,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-post-4.png",
+       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-post-7.png",
        "source_lesson": {
         "id": "G5_Powers_of_10",
         "title": "Powers of 10",
@@ -1610,44 +1854,48 @@
        }
       },
       {
-       "id": "G5_NBT_1-essential-post-5",
-       "n": 5,
+       "id": "G5_NBT_1-essential-post-8",
+       "n": 8,
        "ccss": [
-        "5.NBT.A.1"
+        "5.NBT.A.2"
        ],
        "review": false,
-       "ccss_label": "5.NBT.A.1",
-       "prompt": "Write the number at the arrow.",
-       "form_prompt": "Write the number at the arrow. Each interval is worth (a) ___ . The arrow points to (b) ___ . Type the answers in order, with a ; between them.",
+       "ccss_label": "5.NBT.A.2",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 712 × 10 = (a) ___ 712 × 100 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2,500,000; 7,500,000",
+       "answer": "7,120; 71,200",
        "accept": [
-        "2,500,000; 7,500,000",
-        "2500000; 7500000",
-        "2,500,000, 7,500,000"
+        "7,120; 71,200",
+        "7120; 71200",
+        "7,120, 71,200"
        ],
-       "paper_answer": "7,500,000",
-       "answer_full": "2,500,000; 7,500,000",
+       "paper_answer": "71,200",
+       "answer_full": "7,120; 71,200",
        "points": 1,
-       "help": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"Each interval is worth blank . The arrow points to blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"Each interval is worth blank . The arrow points to blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete.\" Read the answer line: \"712 × 10 = blank 712 × 100 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"712 × 10 = blank 712 × 100 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Each interval is worth ___ . The arrow points to ___ .",
+       "answer_line": "712 × 10 = ___ 712 × 100 = ___",
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-post-5.png",
+       "picture": false,
+       "image": "/lessons/tests/g5-place-value/img/G5_NBT_1-essential-post-8.png",
        "source_lesson": {
-        "id": "G5_Number_line_to_10000000",
-        "title": "Number line to 10,000,000",
-        "url": "/lessons/g5-number-line-to-10000000/",
+        "id": "G5_Powers_of_10",
+        "title": "Powers of 10",
+        "url": "/lessons/g5-powers-of-10/",
         "week": "W02",
-        "problem": "You Do 5",
-        "helper": "nl"
+        "problem": "You Do 2",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "612": "712",
+        "6120": "7120",
+        "61200": "71200"
+       }
       }
      ]
     }

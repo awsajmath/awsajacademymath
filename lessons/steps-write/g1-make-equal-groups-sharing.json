@@ -371,6 +371,7 @@
   }
  },
  "youdo-4": {
+  "mid": {"3": ["5", "4", "3"]},
   "goal": "We decide: which pictures show 12 shared equally into 3 groups?",
   "steps": [
    "A: 4, 4, 4. The groups are equal. Yes.",

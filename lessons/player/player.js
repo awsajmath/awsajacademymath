@@ -2506,7 +2506,9 @@
   // every tool remembers what opened it (its key and set-up values), so its window's 💬 can say which tool and problem
   Object.keys(TOOLS).forEach(k => {
     const f = TOOLS[k][1]; if (typeof f !== 'function' || f._ctx) return;
-    const w = function (cfg) { const prev = toolCtx; toolCtx = LAST_TOOL[k] = { k, cfg: cfgOf(cfg), q: currentProblem() }; try { return f.apply(this, arguments); } finally { toolCtx = prev; } };
+    const w = function (cfg) {
+      if (window.AwsajToolWait && window.AwsajToolWait(() => w.apply(this, arguments))) return;      // the tool kit is still on its way (tk/later.js): it opens when it is here
+      const prev = toolCtx; toolCtx = LAST_TOOL[k] = { k, cfg: cfgOf(cfg), q: currentProblem() }; try { return f.apply(this, arguments); } finally { toolCtx = prev; } };
     w._ctx = true; TOOLS[k][1] = w;
   });
   const lt = $('lessonTools');
@@ -2956,18 +2958,28 @@
     if (c.k === 'fractionbar' && !c.models && !(c.bars > 1) && TOOLS.fractioncircles) return Object.assign({ k: 'fractioncircles', den: c.den, shaded: c.shaded != null ? c.shaded : 0 }, c.label ? { label: c.label } : {}, { swapped: 'fractionbar' });
     if (c.k === 'partition' && (!c.shape || c.shape === 'rectangle')) return Object.assign({}, c, { shape: 'circle' });
     return c; };
-  const bestParse = el => { let list = [], meta = {}, rd = null; try { list = JSON.parse(el.dataset.best || '[]'); } catch (e) { }
+  /* Tools taken off by the tool check (Tim, 25 Dec: a tool whose Show me does not end on the problem's answer comes off the
+     lesson until it does). The list is toolsoff.js, written by lessons/_kit/tool_check.js: {lesson: {mark of the row: [places in
+     the row, or "r" for the Rounding tool the player adds]}}. The mark is made from the row's own set-ups, so a row that is
+     changed is no longer on the list. */
+  const SLUG = (location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1] || '';
+  const rowMark = t => { let h = 5381; for (let i = 0; i < t.length; i++) h = ((h * 33) ^ t.charCodeAt(i)) >>> 0; return h.toString(36); };
+  const bestOff = el => { const o = (window.AwsajToolsOff || {})[SLUG]; return (o && o[rowMark(el.dataset.best || '')]) || []; };
+  // all: also the tools that are off, and at = each tool's place in the row (for the check)
+  const bestParse = (el, all) => { let list = [], meta = {}, rd = null; const at = new Map(), as = (n, c) => at.set(n, at.get(c)) && n; try { list = JSON.parse(el.dataset.best || '[]'); } catch (e) { }
     try { meta = JSON.parse(el.dataset.meta || '{}') || {}; } catch (e) { }
-    list = Array.isArray(list) ? list.filter(c => c && typeof c.k === 'string').map(toolSwap) : [];
+    list = Array.isArray(list) ? list.filter((c, i) => c && typeof c.k === 'string' && at.set(c, i)).map(c => as(toolSwap(c), c)) : [];
     if (!guideWhole && el.closest('#guideBody, #guide') && list.some(c => c.k === 'fractionbar' || c.k === 'partition')) {
-      const cp = currentProblem(); if (cp && picIsPie(cp.key)) list = list.map(pieSwap); }
+      const cp = currentProblem(); if (cp && picIsPie(cp.key)) list = list.map(c => as(pieSwap(c), c)); }
     // a rounding or an estimating problem: the Rounding tool first (Tim 22 Dec), when it can work through this very problem
     // (tk/rounding.js reads the numbers on screen and its answer is the lesson's). It reads the screen, so nothing is saved
     // in the lessons; a number line stays in the row, the last of more than three tools goes
     if (!guideWhole && !el.closest('.gsupport') && !el.classList.contains('gstool') && TOOLS.rounding && !list.some(c => c.k === 'rounding') && window.AwsajRounding && (rd = window.AwsajRounding.setup(el))) {
-      list = [rd].concat(list); if (list.length > 3) { let i = list.length - 1; if (list[i].k === 'numberline' && list.filter(c => c.k === 'numberline').length === 1) i--; list.splice(i, 1); } list = list.slice(0, 3); meta = Object.assign({ rounding: { name: 'Rounding' } }, meta); }
+      at.set(rd, 'r'); list = [rd].concat(list); if (list.length > 3) { let i = list.length - 1; if (list[i].k === 'numberline' && list.filter(c => c.k === 'numberline').length === 1) i--; list.splice(i, 1); } list = list.slice(0, 3); meta = Object.assign({ rounding: { name: 'Rounding' } }, meta); }
     // a swapped chip that repeats a tool already in the row adds nothing
     list = list.filter((c, i) => !c.swapped || !list.some((d, j) => j !== i && d.k === c.k && (!d.swapped || j < i)));
+    if (all) return { list, meta, src: el.dataset.src || 'best', at: list.map(c => at.get(c)) };
+    const off = bestOff(el); if (off.length) list = list.slice(0, 3).filter(c => !off.includes(at.get(c)));   // (the first 3 are the ones shown and checked)
     return { list, meta, src: el.dataset.src || 'best' }; };
   // the button names the TOOL (its catalogue name); a set-up label (cfg.label, e.g. "Lunch things: apple, drink") is only
   // the small line under it (Tim, 27 Nov: a label shown as the tool's name)
@@ -2986,7 +2998,7 @@
   // the same row inside the Visual / concrete support card: <div class="gstool" data-role="concrete"|"visual" ...>, the
   // tool that matches the hands-on way or the picture way (lessons._gd(support=dict(concrete_tool=..., visual_tool=...)))
   function bestFill(el, label) {          // (re)build one row's buttons from its data
-    const { list, meta, src } = bestParse(el), sup = el.classList.contains('gstool');
+    const { list, meta, src } = bestParse(el), sup = el.classList.contains('gstool'); el._lbl = label;
     el.textContent = ''; if (!sup) el.dataset.src = src;
     const h = document.createElement('div'); h.className = 'gbh2';
     h.textContent = sup ? (el.dataset.role === 'visual' ? '👁 Visual tool' : '✋ Concrete tool') : (src === 'best' ? '★ Best tools for this problem' : 'Tools for this problem') + (label ? ' · ' + label : '');   // M18: the row says what it is
@@ -3051,7 +3063,20 @@
     b.onclick = e => { e.stopPropagation(); const N = window.AwsajNav; if (N && N.openSupport) N.openSupport(host, 'np'); };
     (el.querySelector('.gbrow') || el).appendChild(b);
   }
-  Object.assign(window.AwsajPlayer, { bestFill, bestParse, toolSwap });
+  // the tools that are off for the problem on screen: [{ k, was, name }]. Their old set-ups are not used from anywhere else either
+  // (the extra tools after Class echo: guide3.js; the tools menu: tk.js setupFor)
+  const offNow = () => { const el = document.querySelector('#guide > .gbest-top, #guideBody > .gbest-top'), off = el ? bestOff(el) : []; if (!off.length) return [];
+    let raw = []; try { raw = JSON.parse(el.dataset.best); } catch (e) { } const B = bestParse(el, true);
+    return B.list.map((c, i) => ({ c, at: B.at[i] })).filter(x => off.includes(x.at)).map(x => ({ k: x.c.k, was: (raw[x.at] || x.c).k, name: bestName(x.c, B.meta) })); };
+  Object.assign(window.AwsajPlayer, { bestFill, bestParse, bestOff, offNow, rowMark, toolSwap });
+  // the list can arrive after the guide is drawn: the rows it names are drawn again
+  if (PLAYER_DIR && !window.AwsajToolsOff) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'toolsoff.js'; document.head.appendChild(sc);
+    sc.onload = () => { let n = 0; document.querySelectorAll('.gbest').forEach(el => { if (el.querySelector('.gbrow') && bestOff(el).length) { bestFill(el, el._lbl); n++; } }); if (n) try { window.AwsajStems.chip(); } catch (e) { } }; }
+  // the tool kit came after the lesson (tk/later.js): the Rounding tool can now join the best tools row of a rounding problem
+  window.addEventListener('awsaj:tools', () => { try {
+    const R = window.AwsajRounding; if (!R || !TOOLS.rounding || ![...document.querySelectorAll('#guide .gbest')].some(el => bestParse(el).list.some(c => c.k === 'rounding') && !el.querySelector('.gbb[data-k="rounding"]'))) return;
+    const gb = $('guideBody'), at = gb ? gb.scrollTop : 0; renderGuide(); if (gb) gb.scrollTop = at;
+  } catch (e) { console.error(e); } });
   function renderGuide() {
     if (!$('guide').classList.contains('open')) return;
     const link = L.guideUrl ? ` <a href="${L.guideUrl}" target="_blank" rel="noopener">Open the Guide D PDF ↗</a>` : '';
@@ -3621,6 +3646,8 @@
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'cpa.js'; document.body.appendChild(sc); }
   // the standard on the opening slide and on every slide's title bar (standard.js, Tim 25 Dec)
   if (PLAYER_DIR && !window.AwsajStandard) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'standard.js'; document.body.appendChild(sc); }
+  // Hear it: a sound button beside each key word, English and Arabic (hearit.js, Tim 25 Dec)
+  if (PLAYER_DIR && !window.AwsajHear) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'hearit.js'; document.body.appendChild(sc); }
   // the key words on a slide are highlighted and open their word card (wordcards.js, Tim 25 Dec)
   if (PLAYER_DIR && !window.AwsajWords) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'wordcards.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'wordcards.js'; document.body.appendChild(sc); }

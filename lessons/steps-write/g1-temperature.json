@@ -448,6 +448,7 @@
   }
  },
  "wedo-2": {
+  "mid": {"3": ["24"]},
   "goal": "We decide: which is warmer, A or B?",
   "steps": [
    "Each small mark is 2.",

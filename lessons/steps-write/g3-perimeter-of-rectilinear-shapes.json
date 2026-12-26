@@ -178,7 +178,84 @@
   ],
   "answer": "The perimeter is 24 cm.",
   "note": "The answer key is empty. The answer (24 cm) is worked out from the card's numbers. The card's 3 cm and 2 cm labels overlap; the sides are read from the drawing: 7, 3, 3, 2, 4 and 5 cm.",
-  "keep": [{"k": "own", "marks": []}, {"k": "own", "marks": [["path", "M144.9,68.7 L382.9,68.7 L382.9,170.7 L280.9,170.7", "r"], ["dot", 144.9, 68.7, "r"], ["t", 250, 120, "7 + 3 + 3 = 13", "b", 26]]}, {"k": "own", "marks": [["path", "M144.9,68.7 L382.9,68.7 L382.9,170.7 L280.9,170.7 L280.9,238.7 L144.9,238.7", "r"], ["dot", 144.9, 68.7, "r"], ["t", 250, 120, "13 + 2 + 4 = 19", "b", 26]]}, {"k": "own", "marks": [["path", "M144.9,68.7 L382.9,68.7 L382.9,170.7 L280.9,170.7 L280.9,238.7 L144.9,238.7 L144.9,68.7", "r"], ["dot", 144.9, 68.7, "r"], ["t", 250, 120, "19 + 5 = 24", "b", 26]]}]
+  "keep": [
+   {
+    "k": "own",
+    "marks": []
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "path",
+      "M144.9,68.7 L382.9,68.7 L382.9,170.7 L280.9,170.7",
+      "r"
+     ],
+     [
+      "dot",
+      144.9,
+      68.7,
+      "r"
+     ],
+     [
+      "t",
+      250,
+      120,
+      "7 + 3 + 3 = 13",
+      "b",
+      26
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "path",
+      "M144.9,68.7 L382.9,68.7 L382.9,170.7 L280.9,170.7 L280.9,238.7 L144.9,238.7",
+      "r"
+     ],
+     [
+      "dot",
+      144.9,
+      68.7,
+      "r"
+     ],
+     [
+      "t",
+      250,
+      120,
+      "13 + 2 + 4 = 19",
+      "b",
+      26
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "path",
+      "M144.9,68.7 L382.9,68.7 L382.9,170.7 L280.9,170.7 L280.9,238.7 L144.9,238.7 L144.9,68.7",
+      "r"
+     ],
+     [
+      "dot",
+      144.9,
+      68.7,
+      "r"
+     ],
+     [
+      "t",
+      250,
+      120,
+      "19 + 5 = 24",
+      "b",
+      26
+     ]
+    ]
+   }
+  ]
  },
  "youdo-1": {
   "goal": "We find: the perimeter of the shape.",
@@ -291,13 +368,203 @@
   "pic": {
    "fp": "1mr3o9w",
    "see": [
-    ["Look at the shape. Put your finger on the red dot. Start here.", {"k": "own", "marks": [["dot", 12, 12, "r"]], "crop": [-14, -14, 302, 252]}],
-    ["Go along the first side to the next corner. This is side 1.", {"k": "own", "marks": [["dot", 12, 12, "r"], ["line", 12, 12, 162, 12, "r"], ["t", 87, 32, "1", "r"]], "crop": [-14, -14, 302, 252]}],
-    ["Turn at each corner and count: 1, 2, 3. Keep going.", {"k": "own", "marks": [["dot", 12, 12, "r"], ["line", 12, 12, 162, 12, "r"], ["line", 162, 12, 162, 112, "r"], ["line", 162, 112, 262, 112, "r"], ["t", 87, 32, "1", "r"], ["t", 142, 68, "2", "r"], ["t", 212, 132, "3", "r"]], "crop": [-14, -14, 302, 252]}],
-    ["So count each side until you are back at the red dot. Write the last number.", {"k": "own", "marks": [["dot", 12, 12, "r"], ["line", 12, 12, 162, 12, "r"], ["line", 162, 12, 162, 112, "r"], ["line", 162, 112, 262, 112, "r"], ["t", 87, 32, "1", "r"], ["t", 142, 68, "2", "r"], ["t", 212, 132, "3", "r"], ["t", 36, 112, "?", "r"]], "crop": [-14, -14, 302, 252]}]
+    [
+     "Look at the shape. Put your finger on the red dot. Start here.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        12,
+        12,
+        "r"
+       ]
+      ],
+      "crop": [
+       -14,
+       -14,
+       302,
+       252
+      ]
+     }
+    ],
+    [
+     "Go along the first side to the next corner. This is side 1.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        12,
+        12,
+        "r"
+       ],
+       [
+        "line",
+        12,
+        12,
+        162,
+        12,
+        "r"
+       ],
+       [
+        "t",
+        87,
+        32,
+        "1",
+        "r"
+       ]
+      ],
+      "crop": [
+       -14,
+       -14,
+       302,
+       252
+      ]
+     }
+    ],
+    [
+     "Turn at each corner and count: 1, 2, 3. Keep going.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        12,
+        12,
+        "r"
+       ],
+       [
+        "line",
+        12,
+        12,
+        162,
+        12,
+        "r"
+       ],
+       [
+        "line",
+        162,
+        12,
+        162,
+        112,
+        "r"
+       ],
+       [
+        "line",
+        162,
+        112,
+        262,
+        112,
+        "r"
+       ],
+       [
+        "t",
+        87,
+        32,
+        "1",
+        "r"
+       ],
+       [
+        "t",
+        142,
+        68,
+        "2",
+        "r"
+       ],
+       [
+        "t",
+        212,
+        132,
+        "3",
+        "r"
+       ]
+      ],
+      "crop": [
+       -14,
+       -14,
+       302,
+       252
+      ]
+     }
+    ],
+    [
+     "So count each side until you are back at the red dot. Write the last number.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        12,
+        12,
+        "r"
+       ],
+       [
+        "line",
+        12,
+        12,
+        162,
+        12,
+        "r"
+       ],
+       [
+        "line",
+        162,
+        12,
+        162,
+        112,
+        "r"
+       ],
+       [
+        "line",
+        162,
+        112,
+        262,
+        112,
+        "r"
+       ],
+       [
+        "t",
+        87,
+        32,
+        "1",
+        "r"
+       ],
+       [
+        "t",
+        142,
+        68,
+        "2",
+        "r"
+       ],
+       [
+        "t",
+        212,
+        132,
+        "3",
+        "r"
+       ],
+       [
+        "t",
+        36,
+        112,
+        "?",
+        "r"
+       ]
+      ],
+      "crop": [
+       -14,
+       -14,
+       302,
+       252
+      ]
+     }
+    ]
    ]
   },
-  "fill": ["6"]
+  "fill": [
+   "6"
+  ]
  },
  "wedo-2": {
   "goal": "We decide: is the perimeter 16 cm?",
@@ -317,20 +584,405 @@
   "pic": {
    "fp": "hq5l4e",
    "make": [
-    ["Cut a straw for each side. Make the shape.", {"k": "shape", "shapes": [{"p": [[0, 5], [4, 5], [4, 3], [2, 3], [2, 0], [0, 0]], "sides": ["4 cm", "2 cm", "2 cm", "3 cm", "2 cm", "5 cm"]}]}],
-    ["Dana used 5 straws: 4, 2, 2, 3 and 5. Put these in a line. How long?", {"k": "bar", "rows": [{"lab": "Dana", "top": "?", "parts": [[4, "4", "o"], [2, "2", "o"], [2, "2", "o"], [3, "3", "o"], [5, "5", "o"]]}]}],
-    ["Dana's line is 16 cm. Take all the straws from the shape. Is a straw missing from Dana's line?", [{"k": "bar", "rows": [{"lab": "Dana", "top": "16 cm", "parts": [[4, "4", "o"], [2, "2", "o"], [2, "2", "o"], [3, "3", "o"], [5, "5", "o"]]}]}, {"k": "shape", "shapes": [{"p": [[0, 5], [4, 5], [4, 3], [2, 3], [2, 0], [0, 0]], "sides": ["4 cm", "2 cm", "2 cm", "3 cm", "2 cm", "5 cm"]}]}]]
+    [
+     "Cut a straw for each side. Make the shape.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          5
+         ],
+         [
+          4,
+          5
+         ],
+         [
+          4,
+          3
+         ],
+         [
+          2,
+          3
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          0,
+          0
+         ]
+        ],
+        "sides": [
+         "4 cm",
+         "2 cm",
+         "2 cm",
+         "3 cm",
+         "2 cm",
+         "5 cm"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Dana used 5 straws: 4, 2, 2, 3 and 5. Put these in a line. How long?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Dana",
+        "top": "?",
+        "parts": [
+         [
+          4,
+          "4",
+          "o"
+         ],
+         [
+          2,
+          "2",
+          "o"
+         ],
+         [
+          2,
+          "2",
+          "o"
+         ],
+         [
+          3,
+          "3",
+          "o"
+         ],
+         [
+          5,
+          "5",
+          "o"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Dana's line is 16 cm. Take all the straws from the shape. Is a straw missing from Dana's line?",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Dana",
+         "top": "16 cm",
+         "parts": [
+          [
+           4,
+           "4",
+           "o"
+          ],
+          [
+           2,
+           "2",
+           "o"
+          ],
+          [
+           2,
+           "2",
+           "o"
+          ],
+          [
+           3,
+           "3",
+           "o"
+          ],
+          [
+           5,
+           "5",
+           "o"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "p": [
+          [
+           0,
+           5
+          ],
+          [
+           4,
+           5
+          ],
+          [
+           4,
+           3
+          ],
+          [
+           2,
+           3
+          ],
+          [
+           2,
+           0
+          ],
+          [
+           0,
+           0
+          ]
+         ],
+         "sides": [
+          "4 cm",
+          "2 cm",
+          "2 cm",
+          "3 cm",
+          "2 cm",
+          "5 cm"
+         ]
+        }
+       ]
+      }
+     ]
+    ]
    ],
    "see": [
-    ["Read Dana's sum. Point to each side of the shape.", {"k": "own"}],
-    ["Count the sides. How many sides? How many numbers did Dana add?", [{"k": "own", "h": 230}, {"k": "eq", "rows": ["4 + 2 + 2 + 3 + 5 = 16"]}]],
-    ["There are 6 sides. Dana added only 5 numbers.", [{"k": "own", "marks": [["t", 264.9, 92, "1", "r"], ["t", 362, 130, "2", "r"], ["t", 324.9, 166, "3", "r"], ["t", 242, 270, "4", "r"], ["t", 204.9, 345, "5", "r"], ["t", 168, 220, "6", "r"]], "h": 230}, {"k": "eq", "rows": ["4 + 2 + 2 + 3 + 5 = 16"]}]],
-    ["Match each number to a side. The red sides are in the sum. Which side is missing?", [{"k": "own", "marks": [["line", 144.9, 68.7, 384.9, 68.7, "r"], ["line", 384.9, 68.7, 384.9, 188.7, "r"], ["line", 384.9, 188.7, 264.9, 188.7, "r"], ["line", 264.9, 188.7, 264.9, 368.7, "r"], ["line", 144.9, 368.7, 144.9, 68.7, "r"]], "h": 230}, {"k": "eq", "rows": ["4 + 2 + 2 + 3 + 5 = 16"]}]],
-    ["Dana missed the bottom side: 2 cm. Add it to 16.", [{"k": "own", "marks": [["ring", 135, 378, 140, 48], ["line", 144.9, 68.7, 384.9, 68.7, "r"], ["line", 384.9, 68.7, 384.9, 188.7, "r"], ["line", 384.9, 188.7, 264.9, 188.7, "r"], ["line", 264.9, 188.7, 264.9, 368.7, "r"], ["line", 144.9, 368.7, 144.9, 68.7, "r"]], "h": 230}, {"k": "eq", "rows": ["16 + 2 = ?"]}]],
-    ["So circle True or False. Write the perimeter.", [{"k": "own", "h": 200}, {"k": "gk", "p": [["opt", ["True", "False"]], ["eq", "The perimeter is [?] cm.", 30]]}]]
+    [
+     "Read Dana's sum. Point to each side of the shape.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Count the sides. How many sides? How many numbers did Dana add?",
+     [
+      {
+       "k": "own",
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 + 2 + 2 + 3 + 5 = 16"
+       ]
+      }
+     ]
+    ],
+    [
+     "There are 6 sides. Dana added only 5 numbers.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         264.9,
+         92,
+         "1",
+         "r"
+        ],
+        [
+         "t",
+         362,
+         130,
+         "2",
+         "r"
+        ],
+        [
+         "t",
+         324.9,
+         166,
+         "3",
+         "r"
+        ],
+        [
+         "t",
+         242,
+         270,
+         "4",
+         "r"
+        ],
+        [
+         "t",
+         204.9,
+         345,
+         "5",
+         "r"
+        ],
+        [
+         "t",
+         168,
+         220,
+         "6",
+         "r"
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 + 2 + 2 + 3 + 5 = 16"
+       ]
+      }
+     ]
+    ],
+    [
+     "Match each number to a side. The red sides are in the sum. Which side is missing?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         144.9,
+         68.7,
+         384.9,
+         68.7,
+         "r"
+        ],
+        [
+         "line",
+         384.9,
+         68.7,
+         384.9,
+         188.7,
+         "r"
+        ],
+        [
+         "line",
+         384.9,
+         188.7,
+         264.9,
+         188.7,
+         "r"
+        ],
+        [
+         "line",
+         264.9,
+         188.7,
+         264.9,
+         368.7,
+         "r"
+        ],
+        [
+         "line",
+         144.9,
+         368.7,
+         144.9,
+         68.7,
+         "r"
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 + 2 + 2 + 3 + 5 = 16"
+       ]
+      }
+     ]
+    ],
+    [
+     "Dana missed the bottom side: 2 cm. Add it to 16.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         135,
+         378,
+         140,
+         48
+        ],
+        [
+         "line",
+         144.9,
+         68.7,
+         384.9,
+         68.7,
+         "r"
+        ],
+        [
+         "line",
+         384.9,
+         68.7,
+         384.9,
+         188.7,
+         "r"
+        ],
+        [
+         "line",
+         384.9,
+         188.7,
+         264.9,
+         188.7,
+         "r"
+        ],
+        [
+         "line",
+         264.9,
+         188.7,
+         264.9,
+         368.7,
+         "r"
+        ],
+        [
+         "line",
+         144.9,
+         368.7,
+         144.9,
+         68.7,
+         "r"
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "16 + 2 = ?"
+       ]
+      }
+     ]
+    ],
+    [
+     "So circle True or False. Write the perimeter.",
+     [
+      {
+       "k": "own",
+       "h": 200
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "True",
+          "False"
+         ]
+        ],
+        [
+         "eq",
+         "The perimeter is [?] cm.",
+         30
+        ]
+       ]
+      }
+     ]
+    ]
    ]
   },
-  "fill": ["18"]
+  "fill": [
+   "18"
+  ]
  },
  "youdo-6": {
   "goal": "We find: the side that Saad missed, and the perimeter.",
@@ -352,20 +1004,380 @@
   "pic": {
    "fp": "1pzmr6k",
    "make": [
-    ["Cut a straw for each side. Make the shape.", {"k": "shape", "shapes": [{"p": [[0, 5], [7, 5], [7, 3], [5, 3], [5, 0], [2, 0], [2, 3], [0, 3]], "sides": ["7 cm", "2 cm", "2 cm", "3 cm", "3 cm", "3 cm", "2 cm", "2 cm"]}]}],
-    ["Put all the straws in a line. How long is the line?", {"k": "bar", "rows": [{"top": "?", "parts": [[7, "7", "o"], [2, "2", "g"], [2, "2", "g"], [3, "3", "p"], [3, "3", "p"], [3, "3", "p"], [2, "2", "g"], [2, "2", "g"]]}]}],
-    ["Cut a paper strip of 21 cm for Saad. Put it under your line. What length is missing?", {"k": "bar", "rows": [{"lab": "All sides", "top": "?", "parts": [[7, "7", "o"], [2, "2", "g"], [2, "2", "g"], [3, "3", "p"], [3, "3", "p"], [3, "3", "p"], [2, "2", "g"], [2, "2", "g"]]}, {"lab": "Saad", "parts": [[21, "21", "w"], [3, "?", "w", "d"]]}]}]
+    [
+     "Cut a straw for each side. Make the shape.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          5
+         ],
+         [
+          7,
+          5
+         ],
+         [
+          7,
+          3
+         ],
+         [
+          5,
+          3
+         ],
+         [
+          5,
+          0
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          2,
+          3
+         ],
+         [
+          0,
+          3
+         ]
+        ],
+        "sides": [
+         "7 cm",
+         "2 cm",
+         "2 cm",
+         "3 cm",
+         "3 cm",
+         "3 cm",
+         "2 cm",
+         "2 cm"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put all the straws in a line. How long is the line?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "?",
+        "parts": [
+         [
+          7,
+          "7",
+          "o"
+         ],
+         [
+          2,
+          "2",
+          "g"
+         ],
+         [
+          2,
+          "2",
+          "g"
+         ],
+         [
+          3,
+          "3",
+          "p"
+         ],
+         [
+          3,
+          "3",
+          "p"
+         ],
+         [
+          3,
+          "3",
+          "p"
+         ],
+         [
+          2,
+          "2",
+          "g"
+         ],
+         [
+          2,
+          "2",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Cut a paper strip of 21 cm for Saad. Put it under your line. What length is missing?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "All sides",
+        "top": "?",
+        "parts": [
+         [
+          7,
+          "7",
+          "o"
+         ],
+         [
+          2,
+          "2",
+          "g"
+         ],
+         [
+          2,
+          "2",
+          "g"
+         ],
+         [
+          3,
+          "3",
+          "p"
+         ],
+         [
+          3,
+          "3",
+          "p"
+         ],
+         [
+          3,
+          "3",
+          "p"
+         ],
+         [
+          2,
+          "2",
+          "g"
+         ],
+         [
+          2,
+          "2",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "Saad",
+        "parts": [
+         [
+          21,
+          "21",
+          "w"
+         ],
+         [
+          3,
+          "?",
+          "w",
+          "d"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
    ],
    "see": [
-    ["Read Saad's words. Point to each side. The shape has 8 sides.", {"k": "own"}],
-    ["Add the 2 red sides first. 7 + 3 = ?", [{"k": "own", "marks": [["line", 144.9, 68.7, 494.9, 68.7, "r"], ["line", 394.9, 318.7, 244.9, 318.7, "r"]], "h": 230}, {"k": "eq", "rows": ["7 + 3 = ?"]}]],
-    ["7 + 3 = 10. Now add the other 3 cm sides. 3 + 3 = ?", [{"k": "own", "marks": [["line", 394.9, 168.7, 394.9, 318.7, "r"], ["line", 244.9, 318.7, 244.9, 168.7, "r"]], "h": 230}, {"k": "eq", "rows": ["3 + 3 = ?"]}]],
-    ["3 + 3 = 6. Now add the four 2 cm sides. 2 + 2 + 2 + 2 = ?", [{"k": "own", "marks": [["line", 494.9, 68.7, 494.9, 168.7, "r"], ["line", 494.9, 168.7, 394.9, 168.7, "r"], ["line", 244.9, 168.7, 144.9, 168.7, "r"], ["line", 144.9, 168.7, 144.9, 68.7, "r"]], "h": 230}, {"k": "eq", "rows": ["2 + 2 + 2 + 2 = ?"]}]],
-    ["2 + 2 + 2 + 2 = 8. Add 10, 6 and 8. Compare with Saad's 21.", [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"lab": "All sides", "top": "?", "parts": [[10, "10", "o"], [6, "6", "p"], [8, "8", "g"]]}, {"lab": "Saad", "parts": [[21, "21", "w"], [3, "?", "w", "d"]]}]}]],
-    ["So write the length of the side that Saad missed. Write the perimeter.", [{"k": "own", "h": 230}, {"k": "eq", "rows": ["Saad missed a side of ? cm.", "The perimeter is ? cm."], "size": 26}]]
+    [
+     "Read Saad's words. Point to each side. The shape has 8 sides.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Add the 2 red sides first. 7 + 3 = ?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         144.9,
+         68.7,
+         494.9,
+         68.7,
+         "r"
+        ],
+        [
+         "line",
+         394.9,
+         318.7,
+         244.9,
+         318.7,
+         "r"
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7 + 3 = ?"
+       ]
+      }
+     ]
+    ],
+    [
+     "7 + 3 = 10. Now add the other 3 cm sides. 3 + 3 = ?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         394.9,
+         168.7,
+         394.9,
+         318.7,
+         "r"
+        ],
+        [
+         "line",
+         244.9,
+         318.7,
+         244.9,
+         168.7,
+         "r"
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 + 3 = ?"
+       ]
+      }
+     ]
+    ],
+    [
+     "3 + 3 = 6. Now add the four 2 cm sides. 2 + 2 + 2 + 2 = ?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         494.9,
+         68.7,
+         494.9,
+         168.7,
+         "r"
+        ],
+        [
+         "line",
+         494.9,
+         168.7,
+         394.9,
+         168.7,
+         "r"
+        ],
+        [
+         "line",
+         244.9,
+         168.7,
+         144.9,
+         168.7,
+         "r"
+        ],
+        [
+         "line",
+         144.9,
+         168.7,
+         144.9,
+         68.7,
+         "r"
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2 + 2 + 2 + 2 = ?"
+       ]
+      }
+     ]
+    ],
+    [
+     "2 + 2 + 2 + 2 = 8. Add 10, 6 and 8. Compare with Saad's 21.",
+     [
+      {
+       "k": "own",
+       "h": 170
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "All sides",
+         "top": "?",
+         "parts": [
+          [
+           10,
+           "10",
+           "o"
+          ],
+          [
+           6,
+           "6",
+           "p"
+          ],
+          [
+           8,
+           "8",
+           "g"
+          ]
+         ]
+        },
+        {
+         "lab": "Saad",
+         "parts": [
+          [
+           21,
+           "21",
+           "w"
+          ],
+          [
+           3,
+           "?",
+           "w",
+           "d"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "So write the length of the side that Saad missed. Write the perimeter.",
+     [
+      {
+       "k": "own",
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "Saad missed a side of ? cm.",
+        "The perimeter is ? cm."
+       ],
+       "size": 26
+      }
+     ]
+    ]
    ]
   },
-  "fill": ["3", "24"]
+  "fill": [
+   "3",
+   "24"
+  ]
  },
  "youdo-2": {
   "goal": "We find: how many sides the shape has.",
@@ -385,18 +1397,303 @@
   "pic": {
    "fp": "gbfc4c",
    "make": [
-    ["Put a counter on the top side of the shape.", {"k": "own", "marks": [["dot", 187.0, 12.0, "b"]], "crop": [-14, -14, 402, 302]}],
-    ["Go around. Put 1 counter on each side. Do not miss the short sides.", {"k": "own", "marks": [["dot", 187.0, 12.0, "b"], ["dot", 362.0, 62.0, "b"], ["dot", 312.0, 112.0, "b"]], "crop": [-14, -14, 402, 302]}],
-    ["Stop when every side has a counter. Take the counters off and count them.", {"k": "own", "marks": [["dot", 187.0, 12.0, "b"], ["dot", 362.0, 62.0, "b"], ["dot", 312.0, 112.0, "b"], ["dot", 262.0, 187.0, "b"], ["t", 187, 60, "How many counters?", "b", 24]], "crop": [-14, -14, 402, 302]}]
+    [
+     "Put a counter on the top side of the shape.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        187.0,
+        12.0,
+        "b"
+       ]
+      ],
+      "crop": [
+       -14,
+       -14,
+       402,
+       302
+      ]
+     }
+    ],
+    [
+     "Go around. Put 1 counter on each side. Do not miss the short sides.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        187.0,
+        12.0,
+        "b"
+       ],
+       [
+        "dot",
+        362.0,
+        62.0,
+        "b"
+       ],
+       [
+        "dot",
+        312.0,
+        112.0,
+        "b"
+       ]
+      ],
+      "crop": [
+       -14,
+       -14,
+       402,
+       302
+      ]
+     }
+    ],
+    [
+     "Stop when every side has a counter. Take the counters off and count them.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        187.0,
+        12.0,
+        "b"
+       ],
+       [
+        "dot",
+        362.0,
+        62.0,
+        "b"
+       ],
+       [
+        "dot",
+        312.0,
+        112.0,
+        "b"
+       ],
+       [
+        "dot",
+        262.0,
+        187.0,
+        "b"
+       ],
+       [
+        "t",
+        187,
+        60,
+        "How many counters?",
+        "b",
+        24
+       ]
+      ],
+      "crop": [
+       -14,
+       -14,
+       402,
+       302
+      ]
+     }
+    ]
    ],
    "see": [
-    ["Look at the shape. Put your finger on the red dot. Start here.", {"k": "own", "marks": [["dot", 12, 12, "r"]], "crop": [-14, -14, 402, 302]}],
-    ["Go along the top to the next corner. This is side 1.", {"k": "own", "marks": [["dot", 12, 12, "r"], ["line", 12, 12, 362, 12, "r"], ["t", 187, 34, "1", "r"]], "crop": [-14, -14, 402, 302]}],
-    ["Turn at each corner and count: 1, 2, 3. Keep going.", {"k": "own", "marks": [["dot", 12, 12, "r"], ["line", 12, 12, 362, 12, "r"], ["line", 362, 12, 362, 112, "r"], ["line", 362, 112, 262, 112, "r"], ["t", 187, 34, "1", "r"], ["t", 340, 66, "2", "r"], ["t", 312, 90, "3", "r"]], "crop": [-14, -14, 402, 302]}],
-    ["So count each side until you are back at the red dot. Write the last number.", {"k": "own", "marks": [["dot", 12, 12, "r"], ["line", 12, 12, 362, 12, "r"], ["line", 362, 12, 362, 112, "r"], ["line", 362, 112, 262, 112, "r"], ["t", 187, 34, "1", "r"], ["t", 340, 66, "2", "r"], ["t", 312, 90, "3", "r"], ["t", 36, 66, "?", "r"]], "crop": [-14, -14, 402, 302]}]
+    [
+     "Look at the shape. Put your finger on the red dot. Start here.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        12,
+        12,
+        "r"
+       ]
+      ],
+      "crop": [
+       -14,
+       -14,
+       402,
+       302
+      ]
+     }
+    ],
+    [
+     "Go along the top to the next corner. This is side 1.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        12,
+        12,
+        "r"
+       ],
+       [
+        "line",
+        12,
+        12,
+        362,
+        12,
+        "r"
+       ],
+       [
+        "t",
+        187,
+        34,
+        "1",
+        "r"
+       ]
+      ],
+      "crop": [
+       -14,
+       -14,
+       402,
+       302
+      ]
+     }
+    ],
+    [
+     "Turn at each corner and count: 1, 2, 3. Keep going.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        12,
+        12,
+        "r"
+       ],
+       [
+        "line",
+        12,
+        12,
+        362,
+        12,
+        "r"
+       ],
+       [
+        "line",
+        362,
+        12,
+        362,
+        112,
+        "r"
+       ],
+       [
+        "line",
+        362,
+        112,
+        262,
+        112,
+        "r"
+       ],
+       [
+        "t",
+        187,
+        34,
+        "1",
+        "r"
+       ],
+       [
+        "t",
+        340,
+        66,
+        "2",
+        "r"
+       ],
+       [
+        "t",
+        312,
+        90,
+        "3",
+        "r"
+       ]
+      ],
+      "crop": [
+       -14,
+       -14,
+       402,
+       302
+      ]
+     }
+    ],
+    [
+     "So count each side until you are back at the red dot. Write the last number.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        12,
+        12,
+        "r"
+       ],
+       [
+        "line",
+        12,
+        12,
+        362,
+        12,
+        "r"
+       ],
+       [
+        "line",
+        362,
+        12,
+        362,
+        112,
+        "r"
+       ],
+       [
+        "line",
+        362,
+        112,
+        262,
+        112,
+        "r"
+       ],
+       [
+        "t",
+        187,
+        34,
+        "1",
+        "r"
+       ],
+       [
+        "t",
+        340,
+        66,
+        "2",
+        "r"
+       ],
+       [
+        "t",
+        312,
+        90,
+        "3",
+        "r"
+       ],
+       [
+        "t",
+        36,
+        66,
+        "?",
+        "r"
+       ]
+      ],
+      "crop": [
+       -14,
+       -14,
+       402,
+       302
+      ]
+     }
+    ]
    ]
   },
-  "fill": ["8"]
+  "fill": [
+   "8"
+  ]
  },
  "youdo-4": {
   "goal": "We find: all the rectilinear shapes.",
@@ -417,18 +1714,219 @@
   "pic": {
    "fp": "9296nh",
    "make": [
-    ["Fold a paper 2 times. Now you have a paper square corner.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "right": [0], "t": "paper square corner"}]}],
-    ["Put the square corner on a corner of A. Does it fit?", {"k": "own", "marks": [["path", "M10.7,10.7 L44.7,10.7 L44.7,44.7 L10.7,44.7 Z", "p"]], "crop": [-6, -6, 176, 166]}],
-    ["Put the square corner on a corner of C. Does it fit?", {"k": "own", "marks": [["path", "M464.5,139.3 L508.5,139.3 L508.5,95.3 L464.5,95.3 Z", "p"]], "crop": [450, -2, 158, 150]}],
-    ["Test every corner of B and D in the same way. Which shapes pass the test?", {"k": "own", "marks": [["path", "M199.6,13.6 L233.6,13.6 L233.6,47.6 L199.6,47.6 Z", "p"], ["path", "M690.0,138.6 L734.0,138.6 L734.0,94.6 L690.0,94.6 Z", "p"]]}]
+    [
+     "Fold a paper 2 times. Now you have a paper square corner.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          4,
+          0
+         ],
+         [
+          4,
+          4
+         ],
+         [
+          0,
+          4
+         ]
+        ],
+        "right": [
+         0
+        ],
+        "t": "paper square corner"
+       }
+      ]
+     }
+    ],
+    [
+     "Put the square corner on a corner of A. Does it fit?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M10.7,10.7 L44.7,10.7 L44.7,44.7 L10.7,44.7 Z",
+        "p"
+       ]
+      ],
+      "crop": [
+       -6,
+       -6,
+       176,
+       166
+      ]
+     }
+    ],
+    [
+     "Put the square corner on a corner of C. Does it fit?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M464.5,139.3 L508.5,139.3 L508.5,95.3 L464.5,95.3 Z",
+        "p"
+       ]
+      ],
+      "crop": [
+       450,
+       -2,
+       158,
+       150
+      ]
+     }
+    ],
+    [
+     "Test every corner of B and D in the same way. Which shapes pass the test?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M199.6,13.6 L233.6,13.6 L233.6,47.6 L199.6,47.6 Z",
+        "p"
+       ],
+       [
+        "path",
+        "M690.0,138.6 L734.0,138.6 L734.0,94.6 L690.0,94.6 Z",
+        "p"
+       ]
+      ]
+     }
+    ]
    ],
    "see": [
-    ["Look at the 4 shapes. Rectilinear means straight sides and only right angles.", {"k": "own"}],
-    ["Look at A. Check each corner. Are they all right angles?", {"k": "own", "marks": [["path", "M10.7,10.7 L37.7,10.7 L37.7,37.7 L10.7,37.7 Z", "p"], ["path", "M139.3,10.7 L112.3,10.7 L112.3,37.7 L139.3,37.7 Z", "p"], ["path", "M139.3,75.0 L112.3,75.0 L112.3,48.0 L139.3,48.0 Z", "p"], ["path", "M75.0,139.3 L48.0,139.3 L48.0,112.3 L75.0,112.3 Z", "p"], ["path", "M10.7,139.3 L37.7,139.3 L37.7,112.3 L10.7,112.3 Z", "p"]], "crop": [-6, -6, 176, 166]}],
-    ["Look at B. Check each corner. Are they all right angles?", {"k": "own", "marks": [["path", "M199.6,13.6 L233.6,13.6 L233.6,47.6 L199.6,47.6 Z", "p"], ["path", "M404.2,13.6 L370.2,13.6 L370.2,47.6 L404.2,47.6 Z", "p"], ["path", "M404.2,136.4 L370.2,136.4 L370.2,102.4 L404.2,102.4 Z", "p"], ["path", "M199.6,136.4 L233.6,136.4 L233.6,102.4 L199.6,102.4 Z", "p"]], "crop": [190, 4, 226, 142]}],
-    ["Look at C. Put a square corner on it. Are its corners right angles?", {"k": "own", "marks": [["path", "M464.5,139.3 L508.5,139.3 L508.5,95.3 L464.5,95.3 Z", "p"]], "crop": [450, -2, 158, 150]}],
-    ["Look at D. Put a square corner on it. Are its corners right angles?", {"k": "own", "marks": [["path", "M687.6,138.6 L731.6,138.6 L731.6,94.6 L687.6,94.6 Z", "p"]], "crop": [632, -2, 184, 160]}],
-    ["So circle every shape that has only right angles.", {"k": "own"}]
+    [
+     "Look at the 4 shapes. Rectilinear means straight sides and only right angles.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Look at A. Check each corner. Are they all right angles?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M10.7,10.7 L37.7,10.7 L37.7,37.7 L10.7,37.7 Z",
+        "p"
+       ],
+       [
+        "path",
+        "M139.3,10.7 L112.3,10.7 L112.3,37.7 L139.3,37.7 Z",
+        "p"
+       ],
+       [
+        "path",
+        "M139.3,75.0 L112.3,75.0 L112.3,48.0 L139.3,48.0 Z",
+        "p"
+       ],
+       [
+        "path",
+        "M75.0,139.3 L48.0,139.3 L48.0,112.3 L75.0,112.3 Z",
+        "p"
+       ],
+       [
+        "path",
+        "M10.7,139.3 L37.7,139.3 L37.7,112.3 L10.7,112.3 Z",
+        "p"
+       ]
+      ],
+      "crop": [
+       -6,
+       -6,
+       176,
+       166
+      ]
+     }
+    ],
+    [
+     "Look at B. Check each corner. Are they all right angles?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M199.6,13.6 L233.6,13.6 L233.6,47.6 L199.6,47.6 Z",
+        "p"
+       ],
+       [
+        "path",
+        "M404.2,13.6 L370.2,13.6 L370.2,47.6 L404.2,47.6 Z",
+        "p"
+       ],
+       [
+        "path",
+        "M404.2,136.4 L370.2,136.4 L370.2,102.4 L404.2,102.4 Z",
+        "p"
+       ],
+       [
+        "path",
+        "M199.6,136.4 L233.6,136.4 L233.6,102.4 L199.6,102.4 Z",
+        "p"
+       ]
+      ],
+      "crop": [
+       190,
+       4,
+       226,
+       142
+      ]
+     }
+    ],
+    [
+     "Look at C. Put a square corner on it. Are its corners right angles?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M464.5,139.3 L508.5,139.3 L508.5,95.3 L464.5,95.3 Z",
+        "p"
+       ]
+      ],
+      "crop": [
+       450,
+       -2,
+       158,
+       150
+      ]
+     }
+    ],
+    [
+     "Look at D. Put a square corner on it. Are its corners right angles?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M687.6,138.6 L731.6,138.6 L731.6,94.6 L687.6,94.6 Z",
+        "p"
+       ]
+      ],
+      "crop": [
+       632,
+       -2,
+       184,
+       160
+      ]
+     }
+    ],
+    [
+     "So circle every shape that has only right angles.",
+     {
+      "k": "own"
+     }
+    ]
    ]
   }
  },
@@ -448,7 +1946,112 @@
    "8 cm and 10 cm"
   ],
   "answer": "8 cm and 10 cm. In the corner: 8 cm. In any other place: 10 cm.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["8 cm and ? cm"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["8 cm and ? cm"]}], [{"k": "own"}, {"k": "eq", "rows": ["8 cm and ? cm"]}], [{"k": "own"}, {"k": "eq", "rows": ["8 cm and ? cm"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M163 55.33L215.33 55.33L215.33 107.67L163 107.67z", "y"], ["paint", "M477 107.67L529.33 107.67L529.33 160L477 160z", "y"], ["t", 163.0, 186.16666666666669, "8 cm", "r", 28], ["t", 450.83333333333337, 186.16666666666669, "10 cm", "r", 28]]}, {"k": "eq", "rows": ["8 cm and 10 cm"]}]]}
+  "pic": {
+   "first": true,
+   "see": [
+    [
+     "Look at the picture. What can we choose?",
+     [
+      {
+       "k": "own"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "8 cm and ? cm"
+       ]
+      }
+     ]
+    ]
+   ],
+   "write": [
+    [
+     {
+      "k": "own"
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "8 cm and ? cm"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "own"
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "8 cm and ? cm"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "own"
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "8 cm and ? cm"
+      ]
+     }
+    ],
+    {
+     "k": "own"
+    },
+    [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "paint",
+        "M163 55.33L215.33 55.33L215.33 107.67L163 107.67z",
+        "y"
+       ],
+       [
+        "paint",
+        "M477 107.67L529.33 107.67L529.33 160L477 160z",
+        "y"
+       ],
+       [
+        "t",
+        163.0,
+        186.16666666666669,
+        "8 cm",
+        "r",
+        28
+       ],
+       [
+        "t",
+        450.83333333333337,
+        186.16666666666669,
+        "10 cm",
+        "r",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "8 cm and 10 cm"
+      ]
+     }
+    ]
+   ]
+  },
+  "mid": {
+   "3": [
+    "16",
+    null
+   ],
+   "4": [
+    "16",
+    "14"
+   ]
+  }
  },
  "exit-1": {
   "goal": "We decide: do 5 of the sides make the perimeter?",
@@ -465,7 +2068,299 @@
    "It is false."
   ],
   "answer": "False. The shape has 6 sides, and all 6 must be added.",
-  "keep": [[{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 2], [7, 2], [7, 5], [0, 5]], "sides": ["4 cm", "2 cm", "3 cm", "3 cm", "7 cm", "5 cm"], "trace": []}]}, {"k": "gk", "p": [["opt", ["True", "False"], {"per": 4}]]}], {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 2], [7, 2], [7, 5], [0, 5]], "sides": ["4 cm", "2 cm", "3 cm", "3 cm", "7 cm", "5 cm"], "trace": []}]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 2], [7, 2], [7, 5], [0, 5]], "sides": ["4 cm", "2 cm", "3 cm", "3 cm", "7 cm", "5 cm"], "trace": [0, 1, 2, 3, 4]}]}, {"k": "gk", "p": [["eq", "5 sides added", 30]]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 2], [7, 2], [7, 5], [0, 5]], "sides": ["4 cm", "2 cm", "3 cm", "3 cm", "7 cm", "5 cm"], "trace": [0, 1, 2, 3, 4, 5]}]}, {"k": "gk", "p": [["eq", "6 sides: 1 side is missing", 28]]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 2], [7, 2], [7, 5], [0, 5]], "sides": ["4 cm", "2 cm", "3 cm", "3 cm", "7 cm", "5 cm"], "trace": [0, 1, 2, 3, 4, 5]}]}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]], {"per": 4}]]}]]
+  "keep": [
+   [
+    {
+     "k": "shape",
+     "shapes": [
+      {
+       "p": [
+        [
+         0,
+         0
+        ],
+        [
+         4,
+         0
+        ],
+        [
+         4,
+         2
+        ],
+        [
+         7,
+         2
+        ],
+        [
+         7,
+         5
+        ],
+        [
+         0,
+         5
+        ]
+       ],
+       "sides": [
+        "4 cm",
+        "2 cm",
+        "3 cm",
+        "3 cm",
+        "7 cm",
+        "5 cm"
+       ],
+       "trace": []
+      }
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "opt",
+       [
+        "True",
+        "False"
+       ],
+       {
+        "per": 4
+       }
+      ]
+     ]
+    }
+   ],
+   {
+    "k": "shape",
+    "shapes": [
+     {
+      "p": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        0
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        7,
+        2
+       ],
+       [
+        7,
+        5
+       ],
+       [
+        0,
+        5
+       ]
+      ],
+      "sides": [
+       "4 cm",
+       "2 cm",
+       "3 cm",
+       "3 cm",
+       "7 cm",
+       "5 cm"
+      ],
+      "trace": []
+     }
+    ]
+   },
+   [
+    {
+     "k": "shape",
+     "shapes": [
+      {
+       "p": [
+        [
+         0,
+         0
+        ],
+        [
+         4,
+         0
+        ],
+        [
+         4,
+         2
+        ],
+        [
+         7,
+         2
+        ],
+        [
+         7,
+         5
+        ],
+        [
+         0,
+         5
+        ]
+       ],
+       "sides": [
+        "4 cm",
+        "2 cm",
+        "3 cm",
+        "3 cm",
+        "7 cm",
+        "5 cm"
+       ],
+       "trace": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "5 sides added",
+       30
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "k": "shape",
+     "shapes": [
+      {
+       "p": [
+        [
+         0,
+         0
+        ],
+        [
+         4,
+         0
+        ],
+        [
+         4,
+         2
+        ],
+        [
+         7,
+         2
+        ],
+        [
+         7,
+         5
+        ],
+        [
+         0,
+         5
+        ]
+       ],
+       "sides": [
+        "4 cm",
+        "2 cm",
+        "3 cm",
+        "3 cm",
+        "7 cm",
+        "5 cm"
+       ],
+       "trace": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "6 sides: 1 side is missing",
+       28
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "k": "shape",
+     "shapes": [
+      {
+       "p": [
+        [
+         0,
+         0
+        ],
+        [
+         4,
+         0
+        ],
+        [
+         4,
+         2
+        ],
+        [
+         7,
+         2
+        ],
+        [
+         7,
+         5
+        ],
+        [
+         0,
+         5
+        ]
+       ],
+       "sides": [
+        "4 cm",
+        "2 cm",
+        "3 cm",
+        "3 cm",
+        "7 cm",
+        "5 cm"
+       ],
+       "trace": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "opt",
+       [
+        "True",
+        [
+         "False",
+         "now"
+        ]
+       ],
+       {
+        "per": 4
+       }
+      ]
+     ]
+    }
+   ]
+  ]
  },
  "youdo-8": {
   "goal": "We find: one that works.",
@@ -484,6 +2379,293 @@
    "and a perimeter of 16 cm."
   ],
   "answer": "Check: 6 sides that add to 16 cm.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["fill", 47.86666666666667, 44.86666666666667, 41.86666666666667, 41.86666666666667, "y"], ["fill", 47.86666666666667, 86.73333333333333, 41.86666666666667, 41.86666666666667, "y"], ["fill", 47.86666666666667, 128.6, 41.86666666666667, 41.86666666666667, "y"], ["fill", 89.73333333333333, 44.86666666666667, 41.86666666666667, 41.86666666666667, "y"], ["fill", 89.73333333333333, 86.73333333333333, 41.86666666666667, 41.86666666666667, "y"], ["fill", 89.73333333333333, 128.6, 41.86666666666667, 41.86666666666667, "y"], ["fill", 131.6, 128.6, 41.86666666666667, 41.86666666666667, "y"], ["fill", 173.46666666666667, 128.6, 41.86666666666667, 41.86666666666667, "y"], ["fill", 215.33333333333334, 128.6, 41.86666666666667, 41.86666666666667, "y"], ["path", "M47.87 44.87L131.6 44.87L131.6 128.6L257.2 128.6L257.2 170.47L47.87 170.47z", "r"], ["t", 89.73333333333333, 24.866666666666667, "2", "k", 22], ["t", 152.88, 86.73333333333333, "2", "k", 22], ["t", 194.39999999999998, 108.6, "3", "k", 22], ["t", 278.48, 149.53333333333333, "1", "k", 22], ["t", 152.53333333333333, 190.46666666666667, "5", "k", 22], ["t", 26.586666666666666, 107.66666666666667, "3", "k", 22], ["fill", 424.6666666666667, 44.86666666666667, 41.86666666666667, 41.86666666666667, "y"], ["fill", 424.6666666666667, 86.73333333333333, 41.86666666666667, 41.86666666666667, "y"], ["fill", 424.6666666666667, 128.6, 41.86666666666667, 41.86666666666667, "y"], ["fill", 424.6666666666667, 170.46666666666667, 41.86666666666667, 41.86666666666667, "y"], ["fill", 466.53333333333336, 128.6, 41.86666666666667, 41.86666666666667, "y"], ["fill", 466.53333333333336, 170.46666666666667, 41.86666666666667, 41.86666666666667, "y"], ["fill", 508.4, 128.6, 41.86666666666667, 41.86666666666667, "y"], ["fill", 508.4, 170.46666666666667, 41.86666666666667, 41.86666666666667, "y"], ["fill", 550.2666666666667, 128.6, 41.86666666666667, 41.86666666666667, "y"], ["fill", 550.2666666666667, 170.46666666666667, 41.86666666666667, 41.86666666666667, "y"], ["path", "M424.67 44.87L466.53 44.87L466.53 128.6L592.13 128.6L592.13 212.33L424.67 212.33z", "r"], ["t", 445.6, 24.866666666666667, "1", "k", 22], ["t", 487.8133333333334, 86.73333333333333, "2", "k", 22], ["t", 529.3333333333334, 108.6, "3", "k", 22], ["t", 613.4133333333333, 170.46666666666667, "2", "k", 22], ["t", 508.4, 232.33333333333334, "4", "k", 22], ["t", 403.38666666666666, 128.6, "4", "k", 22]]}]}
+  "pic": {
+   "first": true,
+   "see": [
+    [
+     "Look at the picture. What can we choose?",
+     {
+      "k": "own"
+     }
+    ]
+   ],
+   "write": [
+    {
+     "k": "own"
+    },
+    {
+     "k": "own"
+    },
+    {
+     "k": "own"
+    },
+    {
+     "k": "own"
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "fill",
+       47.86666666666667,
+       44.86666666666667,
+       41.86666666666667,
+       41.86666666666667,
+       "y"
+      ],
+      [
+       "fill",
+       47.86666666666667,
+       86.73333333333333,
+       41.86666666666667,
+       41.86666666666667,
+       "y"
+      ],
+      [
+       "fill",
+       47.86666666666667,
+       128.6,
+       41.86666666666667,
+       41.86666666666667,
+       "y"
+      ],
+      [
+       "fill",
+       89.73333333333333,
+       44.86666666666667,
+       41.86666666666667,
+       41.86666666666667,
+       "y"
+      ],
+      [
+       "fill",
+       89.73333333333333,
+       86.73333333333333,
+       41.86666666666667,
+       41.86666666666667,
+       "y"
+      ],
+      [
+       "fill",
+       89.73333333333333,
+       128.6,
+       41.86666666666667,
+       41.86666666666667,
+       "y"
+      ],
+      [
+       "fill",
+       131.6,
+       128.6,
+       41.86666666666667,
+       41.86666666666667,
+       "y"
+      ],
+      [
+       "fill",
+       173.46666666666667,
+       128.6,
+       41.86666666666667,
+       41.86666666666667,
+       "y"
+      ],
+      [
+       "fill",
+       215.33333333333334,
+       128.6,
+       41.86666666666667,
+       41.86666666666667,
+       "y"
+      ],
+      [
+       "path",
+       "M47.87 44.87L131.6 44.87L131.6 128.6L257.2 128.6L257.2 170.47L47.87 170.47z",
+       "r"
+      ],
+      [
+       "t",
+       89.73333333333333,
+       24.866666666666667,
+       "2",
+       "k",
+       22
+      ],
+      [
+       "t",
+       152.88,
+       86.73333333333333,
+       "2",
+       "k",
+       22
+      ],
+      [
+       "t",
+       194.39999999999998,
+       108.6,
+       "3",
+       "k",
+       22
+      ],
+      [
+       "t",
+       278.48,
+       149.53333333333333,
+       "1",
+       "k",
+       22
+      ],
+      [
+       "t",
+       152.53333333333333,
+       190.46666666666667,
+       "5",
+       "k",
+       22
+      ],
+      [
+       "t",
+       26.586666666666666,
+       107.66666666666667,
+       "3",
+       "k",
+       22
+      ],
+      [
+       "fill",
+       424.6666666666667,
+       44.86666666666667,
+       41.86666666666667,
+       41.86666666666667,
+       "y"
+      ],
+      [
+       "fill",
+       424.6666666666667,
+       86.73333333333333,
+       41.86666666666667,
+       41.86666666666667,
+       "y"
+      ],
+      [
+       "fill",
+       424.6666666666667,
+       128.6,
+       41.86666666666667,
+       41.86666666666667,
+       "y"
+      ],
+      [
+       "fill",
+       424.6666666666667,
+       170.46666666666667,
+       41.86666666666667,
+       41.86666666666667,
+       "y"
+      ],
+      [
+       "fill",
+       466.53333333333336,
+       128.6,
+       41.86666666666667,
+       41.86666666666667,
+       "y"
+      ],
+      [
+       "fill",
+       466.53333333333336,
+       170.46666666666667,
+       41.86666666666667,
+       41.86666666666667,
+       "y"
+      ],
+      [
+       "fill",
+       508.4,
+       128.6,
+       41.86666666666667,
+       41.86666666666667,
+       "y"
+      ],
+      [
+       "fill",
+       508.4,
+       170.46666666666667,
+       41.86666666666667,
+       41.86666666666667,
+       "y"
+      ],
+      [
+       "fill",
+       550.2666666666667,
+       128.6,
+       41.86666666666667,
+       41.86666666666667,
+       "y"
+      ],
+      [
+       "fill",
+       550.2666666666667,
+       170.46666666666667,
+       41.86666666666667,
+       41.86666666666667,
+       "y"
+      ],
+      [
+       "path",
+       "M424.67 44.87L466.53 44.87L466.53 128.6L592.13 128.6L592.13 212.33L424.67 212.33z",
+       "r"
+      ],
+      [
+       "t",
+       445.6,
+       24.866666666666667,
+       "1",
+       "k",
+       22
+      ],
+      [
+       "t",
+       487.8133333333334,
+       86.73333333333333,
+       "2",
+       "k",
+       22
+      ],
+      [
+       "t",
+       529.3333333333334,
+       108.6,
+       "3",
+       "k",
+       22
+      ],
+      [
+       "t",
+       613.4133333333333,
+       170.46666666666667,
+       "2",
+       "k",
+       22
+      ],
+      [
+       "t",
+       508.4,
+       232.33333333333334,
+       "4",
+       "k",
+       22
+      ],
+      [
+       "t",
+       403.38666666666666,
+       128.6,
+       "4",
+       "k",
+       22
+      ]
+     ]
+    }
+   ]
+  }
  }
 }

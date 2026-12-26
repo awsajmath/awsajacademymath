@@ -2,6 +2,7 @@
 // through 10 when it crosses the ten (split the number, number bond), and the last step lands on the answer.
 //   python3 -m http.server PORT (repo root), then: node lessons/_kit/handoff/team/tests/tenframe_takeaway_test.js PORT
 'use strict';
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8991);

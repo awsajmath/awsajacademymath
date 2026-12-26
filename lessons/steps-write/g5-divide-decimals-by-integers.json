@@ -437,6 +437,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["9.60 ÷ 2 = 4.80"]}]], "write": [{"k": "eq", "rows": ["9.60 ÷ 2 = 4.80"]}, {"k": "eq", "rows": ["9.60 ÷ 2 = 4.80"]}, {"k": "eq", "rows": ["9.60 ÷ 2 = 4.80"]}, {"k": "eq", "rows": ["9.60 ÷ 2 = 4.80", "9.60 ÷ 3 = 3.20", "9.60 ÷ 4 = 2.40"]}]}
  },
  "pre-2": {
+  "mid": {"2": ["2"]},
   "goal": "We find: 96 ÷ 3.",
   "steps": [
    "9 tens ÷ 3 = 3 tens. Write 3 over the 9.",

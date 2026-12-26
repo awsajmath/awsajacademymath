@@ -175,6 +175,7 @@
   "answer": "180 minutes = 3 hours."
  },
  "wedo-3": {
+  "mid": {"2": ["14"], "3": ["48"]},
   "goal": "We decide: true or false for 3 time facts.",
   "steps": [
    "1 hour = 100 minutes: 1 hour is 60 minutes. False.",
