@@ -35,7 +35,7 @@ body.fill .fillin.fillearn.learntop .chip>b:first-child:has(+.hear-b){display:in
 .hear-p>.hear-b.on{color:#1A1614}
 .hear-p>.hear-b::after{content:attr(data-l)}
 .hear-p.hear-s1>.hear-b{padding:0 .6cqw 0 3.1cqw;background-position:.4cqw center}
-.hear-p.hear-s2>.hear-b,.hear-p.hear-s3>.hear-b{padding:0;width:3.8cqw;background-position:center}
+.hear-p.hear-s2>.hear-b,.hear-p.hear-s3>.hear-b{padding:0;width:var(--bh);height:var(--bh);background-position:center;background-size:66%}
 .hear-p.hear-s3{flex-direction:column;gap:.4cqw}
 @media print{.hear-b,.hear-pg{display:none!important}}`;
   document.head.appendChild(css);
@@ -76,23 +76,26 @@ body.fill .fillin.fillearn.learntop .chip>b:first-child:has(+.hear-b){display:in
     document.querySelectorAll('.hpage iframe.hframe').forEach(f => {
       const d = f.contentDocument, pg = f.parentElement, box = d && d.readyState === 'complete' && d.querySelector('[data-q="learn"]'); if (!box || !f.offsetWidth) return;
       let lay = pg.querySelector(':scope > .hear-pg'); if (lay && lay._d === d) return;
+      if (d.fonts.status !== 'loaded') { d.fonts.ready.then(pages); return; }      // the words' own letters first: another font is wider
       if (lay) lay.remove();
       lay = document.createElement('div'); lay.className = 'hear-pg'; lay._d = d;
       const W = f.offsetWidth, H = f.offsetHeight, st = d.createElement('style');
-      st.textContent = '@media screen{.chip.hk{box-sizing:border-box;padding-right:var(--hk)!important;font-size:calc(var(--fs) * var(--hf))!important}}'; d.head.append(st);      // the printed page stays as it was
+      st.textContent = '@media screen{.chip.hk{box-sizing:border-box;padding-right:var(--hear-r)!important;font-size:calc(var(--hear-fs) * var(--hear-k))!important}}'; d.head.append(st);      // the printed page stays as it was
       const words = box.querySelector('.words'), h = words && words.offsetHeight, rows = [];
-      const TRY = [[198, 1, 0], [116, 1, 1], [80, 1, 2], [44, 1, 3], [44, .92, 3], [44, .85, 3], [44, .78, 3]];      // [px of the 794 px wide page, size of the words, look of the buttons]
-      const set = (c, k) => { c.style.setProperty('--hk', TRY[k][0] + 'px'); c.style.setProperty('--hf', TRY[k][1]); };
+      const TRY = [[198, 1, 0], [116, 1, 1], [80, 1, 2], [44, 1, 3], [44, .92, 3], [44, .85, 3], [44, .78, 3], [80, .92, 2], [80, .85, 2], [80, .78, 2]];      // [px of the 794 px wide page, size of the words, look of the buttons]
+      const set = (c, k) => { c.style.setProperty('--hear-r', TRY[k][0] + 'px'); c.style.setProperty('--hear-k', TRY[k][1]); };
       if (words) words.querySelectorAll('.chip').forEach(c => {
         const w = c.querySelector(':scope > b'), ar = c.querySelector('.arw [lang="ar"]'), en = w && A.has('en', w.textContent), a = ar && A.has('ar', ar.textContent);
-        if (en || a) { c.style.setProperty('--fs', getComputedStyle(c).fontSize); rows.push([c, 0, en && w, a && ar]); }
+        if (en || a) { c.style.setProperty('--hear-fs', getComputedStyle(c).fontSize); rows.push([c, 0, en && w, a && ar]); }
       });
       rows.forEach(r => r[0].classList.add('hk'));
-      let k = TRY.findIndex((_, i) => { rows.forEach(r => set(r[0], i)); return words.offsetHeight <= h; });      // the same for the whole box, then each line takes the largest that still fits
+      const fit = low => TRY.findIndex((_, i) => { rows.forEach(r => set(r[0], i)); return words.offsetHeight <= h && (TRY[i][2] !== 3 || rows.every(r => r[0].offsetHeight > low)); });
+      let k = fit(54); if (k < 0) k = fit(0);      // the same for the whole box, then each line takes the largest that still fits
       if (k < 0) rows.splice(0).forEach(r => r[0].classList.remove('hk'));
-      rows.forEach(r => { let i = 0; while (i < k && (set(r[0], i), words.offsetHeight > h)) i++; set(r[0], i); r[1] = TRY[i][2]; });
+      rows.forEach(r => { let i = 0; while (i < k && (set(r[0], i), words.offsetHeight > h || TRY[i][2] === 3)) i++; set(r[0], i); r[1] = TRY[i][2]; });
       rows.forEach(([c, size, w, ar]) => {
         const r = c.getBoundingClientRect(), p = document.createElement('div'); p.className = 'hear-p hear-s' + size;
+        p.style.setProperty('--bh', Math.min(3.8, (size === 3 ? (r.height - 9) / 2 : r.height - 6) / W * 100) + 'cqw');      // inside the line's box, also one above the other
         p.style.right = (W - r.right + 8) / W * 100 + '%'; p.style.top = (r.top + r.height / 2) / H * 100 + '%';
         [['en', w, ['English', 'EN', '', '']], ['ar', ar, ['العربية', 'ع', '', '']]].forEach(([l, x, n]) => { if (x) { const b = button(l, x.textContent); b.dataset.l = n[size]; p.append(b); } });
         lay.append(p);
