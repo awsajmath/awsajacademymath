@@ -1,7 +1,7 @@
 {
  "slug": "g1-compare-mass",
  "scripts": {
-  "16f7d0f49c": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "16f7d0f49c": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15]. / 9 + 6 = [15].",
   "b4fe497238": "A rod is *1 ten*. / Count tens, then ones. | 10, 20, / then on to [25]. / There are [25].",
   "afed52a7f5": "I count in *5s*. / Each count is 5 more. | 30, 35, 40, / [45], [50].",
   "2cae474669": "I compare / the *tens* first. | 4 tens is [less] / than 5 tens. / 45 [<] 54.",

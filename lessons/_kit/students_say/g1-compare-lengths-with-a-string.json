@@ -1,7 +1,7 @@
 {
  "slug": "g1-compare-lengths-with-a-string",
  "scripts": {
-  "b83beaff59": "8 needs 2 / to *make 10*. / 5 is 2 and 3. | 8 + 2 = 10. / 10 + 3 = [13].",
+  "b83beaff59": "8 needs 2 / to *make 10*. / 5 is 2 and 3. | 8 + 2 = 10. / 10 + 3 = [13]. / 8 + 5 = [13].",
   "becee8fa48": "They *start* / at the same place. / Longer goes farther. | The [ribbon] is longer / than the pencil.",
   "dd48770392": "Compare the *tens* first. / 3 tens is less / than 6 tens. | 36 [<] 63.",
   "50d882d2d3": "10 *take away* 3. / Count what is left. | 10 − 3 = [7].",
