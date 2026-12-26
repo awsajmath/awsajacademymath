@@ -2592,12 +2592,17 @@
      "key": "quiz-g5-priority/w09-key.pdf",
      "html": "quiz-g5-priority/w09.html",
      "key_html": "quiz-g5-priority/w09-key.html",
-     "pages": 1,
-     "minutes": 6,
+     "pages": 2,
+     "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
+      {
+       "slug": "g5-multiply-decimals-by-integers",
+       "id": "G5_Multiply_decimals_by_integers",
+       "title": "Multiply decimals by integers"
+      },
       {
        "slug": "g5-multiply-decimals-by-decimals",
        "id": "G5_Multiply_decimals_by_decimals",
@@ -2607,44 +2612,89 @@
        "slug": "g5-add-and-subtract-decimals",
        "id": "G5_Add_and_subtract_decimals",
        "title": "Add and subtract decimals"
+      },
+      {
+       "slug": "g5-divide-decimals-by-integers",
+       "id": "G5_Divide_decimals_by_integers",
+       "title": "Divide decimals by integers"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 2,
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-g5-priority W09",
-        "rule": "balance",
-        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g5-priority W09",
-        "rule": "count",
-        "msg": "4 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g5-priority W09 1",
+        "where": "quiz-g5-priority W09 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-g5-priority W09 4",
+        "where": "quiz-g5-priority W09 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
        "id": "quiz-g5-priority-w09-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "prompt": "Use the column method. Work out 6.86 × 6.",
+       "form_prompt": "Use the column method. Work out 6.86 × 6. 6.86 × 6 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "41.16",
+       "accept": [
+        "41.16"
+       ],
+       "paper_answer": "41.16",
+       "answer_full": "41.16",
+       "points": 1,
+       "help": "Use the column method. Work out 6.86 × 6. What is 6.86 times 6?",
+       "read_aloud": "Use the column method. Work out 6.86 × 6. What is 6.86 times 6?",
+       "model_boxes": false,
+       "answer_line": "6.86 × 6 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g5-priority/w09.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G5_Multiply_decimals_by_integers",
+        "title": "Multiply decimals by integers",
+        "url": "/lessons/g5-multiply-decimals-by-integers/",
+        "slug": "g5-multiply-decimals-by-integers",
+        "week": "W09",
+        "problem": "You Do 4",
+        "helper": "colmul"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "4": "6",
+        "4.86": "6.86",
+        "19.44": "41.16"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g5-priority-w09-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -2689,8 +2739,8 @@
        }
       },
       {
-       "id": "quiz-g5-priority-w09-2",
-       "n": 2,
+       "id": "quiz-g5-priority-w09-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -2717,7 +2767,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g5-priority/w09.html",
-        "cell": "youdo-1"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G5_Add_and_subtract_decimals",
@@ -2741,8 +2791,60 @@
        }
       },
       {
-       "id": "quiz-g5-priority-w09-3",
-       "n": 3,
+       "id": "quiz-g5-priority-w09-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "prompt": "Use short division: 11.2 ÷ 8",
+       "form_prompt": "Use short division: 11.2 ÷ 8 11.2 ÷ 8 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1.4",
+       "accept": [
+        "1.4"
+       ],
+       "paper_answer": "1.4",
+       "answer_full": "1.4",
+       "points": 1,
+       "help": "Use short division: 11.2 ÷ 8 What is 11.2 divided by 8?",
+       "read_aloud": "Use short division: 11.2 ÷ 8 What is 11.2 divided by 8?",
+       "model_boxes": false,
+       "answer_line": "11.2 ÷ 8 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g5-priority/w09.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G5_Divide_decimals_by_integers",
+        "title": "Divide decimals by integers",
+        "url": "/lessons/g5-divide-decimals-by-integers/",
+        "slug": "g5-divide-decimals-by-integers",
+        "week": "W09",
+        "problem": "You Do 4",
+        "helper": "bus"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "6": "8",
+        "13.2": "11.2",
+        "2.2": "1.4"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g5-priority-w09-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 8,
@@ -2773,7 +2875,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g5-priority/w09.html",
-        "cell": "youdo-2"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G4_Subtract_decimals_with_the_same_number_of_decimal_places",
@@ -2797,8 +2899,8 @@
        }
       },
       {
-       "id": "quiz-g5-priority-w09-4",
-       "n": 4,
+       "id": "quiz-g5-priority-w09-6",
+       "n": 6,
        "section": "review",
        "review_of": {
         "week": 5,
@@ -2835,7 +2937,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g5-priority/w09.html",
-        "cell": "youdo-3"
+        "cell": "youdo-5"
        },
        "source_lesson": {
         "id": "G5_Long_division_with_remainders",
@@ -2855,7 +2957,7 @@
        }
       }
      ],
-     "topic": "Add, subtract and multiply decimals"
+     "topic": "Multiply and divide decimals; add and subtract"
     },
     "w10": {
      "name": "Week 10 quiz",
@@ -3089,7 +3191,13 @@
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
-     "left_out": [],
+     "left_out": [
+      {
+       "slug": "g5-add-and-subtract-simple-fractions",
+       "title": "Add and subtract simple fractions",
+       "why": "None of its lesson problems works as a written quiz question."
+      }
+     ],
      "lessons": [
       {
        "slug": "g5-add-and-subtract-simple-fractions",
@@ -3110,23 +3218,22 @@
        "slug": "g5-subtract-mixed-numbers",
        "id": "G5_Subtract_mixed_numbers",
        "title": "Subtract mixed numbers"
+      },
+      {
+       "slug": "g5-multi-step-problems",
+       "id": "G5_Multi_step_problems",
+       "title": "Multi-step problems"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g5-priority W11 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g5-priority W11 1",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -3160,61 +3267,12 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
        "id": "quiz-g5-priority-w11-1",
        "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "5.NF.A.1"
-       ],
-       "prompt": "Find 1/2 − 3/16 − 1/4.",
-       "form_prompt": "Find 1/2 − 3/16 − 1/4. Type the answer as a fraction.",
-       "form": "as on paper",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "1/16",
-       "accept": [
-        "1/16",
-        "8/16 − 3/16 − 4/16 = 1/16"
-       ],
-       "paper_answer": "8/16 − 3/16 − 4/16 = 1/16",
-       "answer_full": "8/16 − 3/16 − 4/16 = 1/16",
-       "points": 1,
-       "help": "Find 1/2 − 3/16 − 1/4.",
-       "read_aloud": "Find 1/2 − 3/16 − 1/4.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g5-priority/w11.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "G5_Add_and_subtract_simple_fractions",
-        "title": "Add and subtract simple fractions",
-        "url": "/lessons/g5-add-and-subtract-simple-fractions/",
-        "slug": "g5-add-and-subtract-simple-fractions",
-        "week": "W11",
-        "problem": "You Do 7",
-        "helper": "col"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g5-priority-w11-2",
-       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -3245,7 +3303,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g5-priority/w11.html",
-        "cell": "youdo-1"
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "G5_Add_and_subtract_any_two_fractions",
@@ -3265,8 +3323,8 @@
        }
       },
       {
-       "id": "quiz-g5-priority-w11-3",
-       "n": 3,
+       "id": "quiz-g5-priority-w11-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -3297,7 +3355,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g5-priority/w11.html",
-        "cell": "youdo-2"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G5_Add_mixed_numbers",
@@ -3317,8 +3375,8 @@
        }
       },
       {
-       "id": "quiz-g5-priority-w11-4",
-       "n": 4,
+       "id": "quiz-g5-priority-w11-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -3349,7 +3407,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g5-priority/w11.html",
-        "cell": "youdo-3"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G5_Subtract_mixed_numbers",
@@ -3362,6 +3420,54 @@
        },
        "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g5-priority-w11-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NF.A.2"
+       ],
+       "prompt": "Find the answer.",
+       "form_prompt": "Find the answer.",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "2 1/4",
+       "accept": [
+        "2 1/4"
+       ],
+       "paper_answer": "2 1/4",
+       "answer_full": "2 1/4",
+       "points": 1,
+       "help": "Find the answer.",
+       "read_aloud": "Find the answer.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g5-priority/w11.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G5_Multi_step_problems",
+        "title": "Multi-step problems",
+        "url": "/lessons/g5-multi-step-problems/",
+        "slug": "g5-multi-step-problems",
+        "week": "W11",
+        "problem": "You Do 2",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3474,7 +3580,7 @@
        }
       }
      ],
-     "topic": "Add and subtract fractions and mixed numbers"
+     "topic": "Add and subtract fractions; multi-step problems"
     },
     "w12": {
      "name": "Week 2 quiz",

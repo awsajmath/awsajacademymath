@@ -4186,6 +4186,14 @@
 ],
 "priority": [
 {
+"slug": "k-full-and-empty",
+"name": "Full and empty",
+"ccss": [
+"K.MD.A.1"
+],
+"review": false
+},
+{
 "slug": "k-measure-capacity",
 "name": "Measure capacity",
 "ccss": [
@@ -5235,6 +5243,15 @@
 "ccss": [
 "K.OA.A.1",
 "1.OA.C.5"
+],
+"review": false
+},
+{
+"slug": "k-missing-number-problems",
+"name": "Missing number problems",
+"ccss": [
+"K.OA.A.1",
+"1.OA.D.8"
 ],
 "review": false
 },
@@ -7708,6 +7725,14 @@
 "K.OA.A.4"
 ],
 "review": true
+},
+{
+"slug": "g1-add-three-1-digit-numbers",
+"name": "Add three 1-digit numbers",
+"ccss": [
+"1.OA.A.2"
+],
+"review": false
 }
 ]
 },
@@ -9724,8 +9749,8 @@
 "review": false
 },
 {
-"slug": "g2-add-2-digit-and-3-digit-numbers",
-"name": "Add 2-digit and 3-digit numbers",
+"slug": "g2-add-two-numbers-across-a-100",
+"name": "Add two numbers (across a 100)",
 "ccss": [
 "2.NBT.B.7"
 ],
@@ -9825,6 +9850,22 @@
 ],
 "priority": [
 {
+"slug": "g2-subtract-two-numbers-across-a-100",
+"name": "Subtract two numbers (across a 100)",
+"ccss": [
+"2.NBT.B.7"
+],
+"review": false
+},
+{
+"slug": "g2-add-2-digit-and-3-digit-numbers",
+"name": "Add 2-digit and 3-digit numbers",
+"ccss": [
+"2.NBT.B.7"
+],
+"review": false
+},
+{
 "slug": "g2-subtract-a-2-digit-number-from-a-3-digit-number",
 "name": "Subtract a 2-digit number from a 3-digit number",
 "ccss": [
@@ -9842,24 +9883,12 @@
 "review": false
 },
 {
-"slug": "g2-inverse-operations",
-"name": "Inverse operations",
-"ccss": [
-"2.NBT.B.7",
-"3.NBT.A.2"
-],
-"review": false
-},
-{
 "slug": "g2-add-up-to-four-two-digit-numbers",
 "name": "Add up to four two-digit numbers",
 "ccss": [
 "2.NBT.B.6"
 ],
 "review": false
-},
-{
-"event": "Domain exam \u00b7 Number & Operations in Base Ten"
 }
 ],
 "essential": [
@@ -9929,13 +9958,19 @@
 ],
 "priority": [
 {
-"slug": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
-"name": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+"slug": "g2-inverse-operations",
+"name": "Inverse operations",
 "ccss": [
-"2.MD.B.6",
-"2.NBT.B.5"
+"2.NBT.B.7",
+"3.NBT.A.2"
 ],
 "review": false
+},
+{
+"event": "Unit post-assessment \u00b7 Addition and Subtraction"
+},
+{
+"event": "Domain exam \u00b7 Number & Operations in Base Ten"
 },
 {
 "event": "Strand placement assessment \u00b7 Measurement"
@@ -9986,6 +10021,15 @@
 }
 ],
 "priority": [
+{
+"slug": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
+"name": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+"ccss": [
+"2.MD.B.6",
+"2.NBT.B.5"
+],
+"review": false
+},
 {
 "slug": "g2-measure-in-metres-and-centimetres",
 "name": "Measure in meters and centimeters",
@@ -12395,6 +12439,15 @@
 "3.NBT.A.1"
 ],
 "review": false
+},
+{
+"slug": "g3-round-to-the-nearest-10-100-or-1000",
+"name": "Round to the nearest 10, 100 or 1,000",
+"ccss": [
+"3.NBT.A.1",
+"4.NBT.A.3"
+],
+"review": false
 }
 ],
 "essential": [
@@ -12450,20 +12503,26 @@
 ],
 "priority": [
 {
-"slug": "g3-round-to-the-nearest-10-100-or-1000",
-"name": "Round to the nearest 10, 100 or 1,000",
-"ccss": [
-"3.NBT.A.1",
-"4.NBT.A.3"
-],
-"review": false
+"event": "Unit post-assessment \u00b7 Place Value"
 },
 {
-"event": "Unit post-assessment \u00b7 Place Value"
+"event": "Strand placement assessment \u00b7 Addition and Subtraction"
+},
+{
+"event": "Unit pre-assessment \u00b7 Addition and Subtraction"
 },
 {
 "slug": "g3-add-two-4-digit-numbers-one-exchange",
 "name": "Add two 3-digit numbers - one exchange",
+"ccss": [
+"3.NBT.A.2",
+"4.NBT.B.4"
+],
+"review": false
+},
+{
+"slug": "g3-add-two-4-digit-numbers-more-than-one-exchange",
+"name": "Add two 3-digit numbers - more than one exchange",
 "ccss": [
 "3.NBT.A.2",
 "4.NBT.B.4"
@@ -12548,6 +12607,24 @@
 ],
 "priority": [
 {
+"slug": "g3-subtract-two-4-digit-numbers-one-exchange",
+"name": "Subtract two 3-digit numbers - one exchange",
+"ccss": [
+"3.NBT.A.2",
+"4.NBT.B.4"
+],
+"review": false
+},
+{
+"slug": "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
+"name": "Subtract two 3-digit numbers - more than one exchange",
+"ccss": [
+"3.NBT.A.2",
+"4.NBT.B.4"
+],
+"review": false
+},
+{
 "slug": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
 "name": "Solve addition and subtraction word problems within 1,000 using bar models",
 "ccss": [
@@ -12555,6 +12632,9 @@
 "3.OA.D.8"
 ],
 "review": false
+},
+{
+"event": "Unit post-assessment \u00b7 Addition and Subtraction"
 },
 {
 "event": "Strand placement assessment \u00b7 Multiplication and Division"
@@ -12703,6 +12783,14 @@
 "name": "Make equal groups \u2013 sharing",
 "ccss": [
 "3.OA.A.2"
+],
+"review": false
+},
+{
+"slug": "g2-link-multiplication-and-division",
+"name": "Link multiplication and division",
+"ccss": [
+"3.OA.B.6"
 ],
 "review": false
 }
@@ -13660,6 +13748,14 @@
 },
 {
 "event": "Domain exam \u00b7 Number & Operations in Base Ten"
+},
+{
+"slug": "g2-understand-the-denominators-of-unit-fractions",
+"name": "Understand the denominators of unit fractions",
+"ccss": [
+"3.NF.A.1"
+],
+"review": false
 }
 ],
 "essential": [
@@ -13731,14 +13827,6 @@
 ],
 "priority": [
 {
-"slug": "g2-understand-the-denominators-of-unit-fractions",
-"name": "Understand the denominators of unit fractions",
-"ccss": [
-"3.NF.A.1"
-],
-"review": false
-},
-{
 "slug": "g3-understand-the-numerators-of-non-unit-fractions",
 "name": "Understand the numerators of non-unit fractions",
 "ccss": [
@@ -13748,20 +13836,27 @@
 "review": false
 },
 {
-"slug": "g3-compare-and-order-non-unit-fractions",
-"name": "Compare and order non-unit fractions",
+"slug": "g3-understand-the-whole",
+"name": "Understand the whole",
 "ccss": [
-"3.NF.A.1",
+"3.NF.A.1"
+],
+"review": false
+},
+{
+"slug": "g2-compare-and-order-unit-fractions",
+"name": "Compare and order unit fractions",
+"ccss": [
 "3.NF.A.3.D"
 ],
 "review": false
 },
 {
-"slug": "g3-understand-improper-fractions",
-"name": "Understand improper fractions",
+"slug": "g3-compare-and-order-non-unit-fractions",
+"name": "Compare and order non-unit fractions",
 "ccss": [
 "3.NF.A.1",
-"3.NF.A.3.C"
+"3.NF.A.3.D"
 ],
 "review": false
 }
@@ -13844,6 +13939,15 @@
 }
 ],
 "priority": [
+{
+"slug": "g3-understand-improper-fractions",
+"name": "Understand improper fractions",
+"ccss": [
+"3.NF.A.1",
+"3.NF.A.3.C"
+],
+"review": false
+},
 {
 "slug": "g2-equivalent-fractions-as-bar-models",
 "name": "Equivalent fractions as bar models",
@@ -16070,6 +16174,15 @@
 ],
 "priority": [
 {
+"slug": "g4-multiply-by-10-100-and-1000",
+"name": "Multiply by 10, 100 and 1,000",
+"ccss": [
+"4.NBT.A.1",
+"5.NBT.A.2"
+],
+"review": false
+},
+{
 "slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
 "name": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 \u00f7 30)",
 "ccss": [
@@ -16356,16 +16469,24 @@
 "event": "Unit pre-assessment \u00b7 Multiplication and Division B"
 },
 {
-"slug": "g4-divide-with-an-area-model",
-"name": "Divide with an area model",
+"slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+"name": "Multiply a 2-digit number by a 1-digit number",
 "ccss": [
-"4.NBT.B.6"
+"4.NBT.B.5"
 ],
 "review": false
 },
 {
-"slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
-"name": "Multiply a 2-digit number by a 1-digit number",
+"slug": "g3-multiply-a-3-digit-number-by-a-1-digit-number",
+"name": "Multiply a 3-digit number by a 1-digit number",
+"ccss": [
+"4.NBT.B.5"
+],
+"review": false
+},
+{
+"slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+"name": "Multiply a 2-digit number by a 2-digit number (area model)",
 "ccss": [
 "4.NBT.B.5"
 ],
@@ -16448,15 +16569,23 @@
 "review": false
 },
 {
-"event": "Unit post-assessment \u00b7 Multiplication and Division B"
+"slug": "g4-divide-with-an-area-model",
+"name": "Divide with an area model",
+"ccss": [
+"4.NBT.B.6"
+],
+"review": false
 },
 {
-"slug": "g4-numbers-to-1000000",
-"name": "Numbers to 1,000,000",
+"slug": "g3-divide-a-3-digit-number-by-a-1-digit-number",
+"name": "Divide a 3-digit number by a 1-digit number",
 "ccss": [
-"4.NBT.A.2"
+"4.NBT.B.6"
 ],
-"review": true
+"review": false
+},
+{
+"event": "Unit post-assessment \u00b7 Multiplication and Division B"
 },
 {
 "event": "Strand placement assessment \u00b7 Fractions, Decimals and Percentages"
@@ -17155,6 +17284,14 @@
 {
 "slug": "g4-multiply-a-unit-fraction-by-an-integer",
 "name": "Multiply a unit fraction by an integer",
+"ccss": [
+"4.NF.B.4"
+],
+"review": false
+},
+{
+"slug": "g4-multiply-a-non-unit-fraction-by-an-integer",
+"name": "Multiply a non-unit fraction by an integer",
 "ccss": [
 "4.NF.B.4"
 ],
@@ -19917,6 +20054,14 @@
 ],
 "priority": [
 {
+"slug": "g5-multiply-decimals-by-integers",
+"name": "Multiply decimals by integers",
+"ccss": [
+"5.NBT.B.7"
+],
+"review": false
+},
+{
 "slug": "g5-multiply-decimals-by-decimals",
 "name": "Multiply decimals by decimals",
 "ccss": [
@@ -19933,13 +20078,12 @@
 "review": false
 },
 {
-"slug": "g5-numbers-to-1000000",
-"name": "Numbers to 1,000,000",
+"slug": "g5-divide-decimals-by-integers",
+"name": "Divide decimals by integers",
 "ccss": [
-"5.NBT.A.1",
-"4.NBT.A.2"
+"5.NBT.B.7"
 ],
-"review": true
+"review": false
 },
 {
 "slug": "g5-solve-problems-with-multiplication",
@@ -20135,6 +20279,14 @@
 "name": "Subtract mixed numbers",
 "ccss": [
 "5.NF.A.1"
+],
+"review": false
+},
+{
+"slug": "g5-multi-step-problems",
+"name": "Multi-step problems",
+"ccss": [
+"5.NF.A.2"
 ],
 "review": false
 }
