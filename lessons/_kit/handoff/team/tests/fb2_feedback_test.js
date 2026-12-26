@@ -6,6 +6,7 @@
      the offline queue (tracker route missing -> saved, badge count, one request per flush, sent on flush and on load);
      the home page's 💬 Feedback (general); lessons/feedback.html with mock data and with the route missing (404).
    Fails on any page error or console error (except the expected 404s of the "route missing" checks). Exit 1 on failure. */
+require('./tools_ready.js');
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path'), os = require('os');
 const ROOT = path.resolve(__dirname, '../../../../..');

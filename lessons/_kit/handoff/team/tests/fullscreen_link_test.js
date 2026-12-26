@@ -6,6 +6,7 @@
 // pop-ups), the Intervention pathway, a PD guide, the feedback page, a lesson's Group page, a tool page (the Regenerate
 // demo) and PD mode; and the player's open tool. Each new tab opens in a fresh browser context, so only the URL carries it.
 //   node lessons/_kit/handoff/team/tests/fullscreen_link_test.js PORT      (SHOT=<folder> also saves screenshots)
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const PORT = +(process.argv[2] || 8977), B = `http://localhost:${PORT}`;

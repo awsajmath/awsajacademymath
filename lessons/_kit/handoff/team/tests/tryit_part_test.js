@@ -2,6 +2,7 @@
 // first ("Not yet", the hint does not hold the answer), then the right one ("Right!"), to the last step; no page errors.
 //   python3 -m http.server PORT (repo root), then: node lessons/_kit/handoff/team/tests/tryit_part_test.js PORT [tool]
 'use strict';
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const arg = process.argv.slice(2), PORT = +(arg.find(a => /^\d+$/.test(a)) || 8991), ONLY = arg.find(a => !/^\d+$/.test(a));

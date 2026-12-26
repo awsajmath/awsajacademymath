@@ -12,6 +12,7 @@
    P. The A+ layout (awsajPlayer:layout = aplus) at 1366 dark and 1920 light: the problem's tool row opens each real tool.
    ONLY=A,K,B,P picks parts; BV=1366-dark one size of part B; BF=arrowB,... some tools.
    Screenshots (jpg) with --shots: lessons/_kit/handoff/team/qa/planned_b/. Exit 1 on any failure. */
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const path = require('path'), fs = require('fs');

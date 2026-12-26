@@ -11,6 +11,7 @@
       tangent (10°), inside the viewBox, at 1920 / 1366 and A+ / A−; coach marks; mount() in a box; New tools off = old tools;
       before / after screenshots of every tool (with --shots) in lessons/_kit/handoff/team/qa/tools-w1/.
    ONLY=A,B,C picks parts; BV=1366-dark one size and theme of part B; BF=pvB,tfB one tool. Exit 1 on any failure. */
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const path = require('path'), fs = require('fs');

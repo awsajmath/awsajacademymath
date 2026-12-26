@@ -4,6 +4,7 @@
 // 2. The same tap again takes the color off
 // 3. A closed loop drawn with the pen on a tool fills; the same tap again clears it
 // 4. A PDF-only sheet page: a tap inside a shape printed on the page fills it; a tap on the open page does not
+require('./tools_ready.js');
 const { chromium } = require('playwright');
 const PORT = process.argv[2] || '8000', BASE = `http://127.0.0.1:${PORT}/`;
 let passes = 0, fails = 0; const failList = [];

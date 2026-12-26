@@ -1,4 +1,5 @@
 'use strict';
+require('./tools_ready.js');
 /* The pen bar at the left (Tim, 23 Dec): a second tap turns a pen off, its options open from the tab beside it, and the
    buttons can be put in the teacher's own order, kept in the browser.
    Run: node pen_bar_test.js [port] (a static server of the repo root on 127.0.0.1:port; default 8982) */
