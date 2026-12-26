@@ -1,0 +1,14 @@
+{
+ "Ali eats 2 5 of a bar. Sara eats 4 5 of a bar. Find how much they eat in all.": [
+  "يأكل علي 2/5 لوح الشوكولاتة. تأكل سارة 4/5 لوح آخر من النوع نفسه. كم يأكلان في المجموع؟",
+  0,
+  33724,
+  "2c30ac5448"
+ ],
+ "Mona has 2 3 8 liters of juice. Mona pours out 9 8 liters. Find how much juice is left.": [
+  "لدى منى لتران و3/8 لتر من العصير. تصب منى منه 9/8 لتر. كم بقي من العصير؟",
+  33724,
+  31153,
+  "336327cc9c"
+ ]
+}

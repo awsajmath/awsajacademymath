@@ -1,0 +1,80 @@
+{
+ "For every 1 teacher, there are 5 students. How many students for 3 teachers?": [
+  "لكل معلم واحد هناك 5 طلاب. كم طالبا لـ 3 معلمين؟",
+  0,
+  18057,
+  "365442c5d2"
+ ],
+ "For every 3 red beads, there are 2 blue beads. How many blue beads for 12 red beads?": [
+  "لكل 3 خرزات حمراء هناك خرزتان زرقاوان. كم خرزة زرقاء لـ 12 خرزة حمراء؟",
+  18057,
+  32581,
+  "3af2be307c"
+ ],
+ "For every 2 eggs, there are 5 cups of flour. How many eggs for 10 cups of flour?": [
+  "لكل بيضتين هناك 5 أكواب من الطحين. كم بيضة لـ 10 أكواب من الطحين؟",
+  50638,
+  24891,
+  "be635d8656"
+ ],
+ "For every 4 pencils, there are 3 erasers. How many erasers for 12 pencils?": [
+  "لكل 4 أقلام رصاص هناك 3 ممحيات. كم ممحاة لـ 12 قلم رصاص؟",
+  75529,
+  26411,
+  "1b21dd5e6d"
+ ],
+ "For every 5 boys, there are 4 girls. How many girls for 20 boys?": [
+  "لكل 5 أولاد هناك 4 بنات. كم بنتا لـ 20 ولدا؟",
+  101940,
+  16495,
+  "1a2a964263"
+ ],
+ "For every 2 laps, there are 7 minutes. How many minutes for 6 laps?": [
+  "لكل دورتين هناك 7 دقائق. كم دقيقة لـ 6 دورات؟",
+  118435,
+  14914,
+  "cdb97a0c25"
+ ],
+ "For every 3 cups of rice, there are 2 cups of water. How many cups of rice for 8 cups of water?": [
+  "لكل 3 أكواب من الأرز هناك كوبان من الماء. كم كوبا من الأرز لـ 8 أكواب من الماء؟",
+  133349,
+  35809,
+  "3c604d3683"
+ ],
+ "For every 1 car, there are 4 wheels. How many wheels for 5 cars?": [
+  "لكل سيارة واحدة هناك 4 عجلات. كم عجلة لـ 5 سيارات؟",
+  169158,
+  16590,
+  "23b473a378"
+ ],
+ "For every 6 boys, there are 5 girls. How many boys for 30 girls?": [
+  "لكل 6 أولاد هناك 5 بنات. كم ولدا لـ 30 بنتا؟",
+  185748,
+  15868,
+  "d5c5dfc959"
+ ],
+ "For every 4 cups of oats, there are 3 cups of milk. How many cups of oats for 15 cups of milk?": [
+  "لكل 4 أكواب من الشوفان هناك 3 أكواب من الحليب. كم كوبا من الشوفان لـ 15 كوبا من الحليب؟",
+  201616,
+  36360,
+  "f27f44def8"
+ ],
+ "For every 3 apples, there are 5 oranges. How many oranges for 9 apples?": [
+  "لكل 3 تفاحات هناك 5 برتقالات. كم برتقالة لـ 9 تفاحات؟",
+  237976,
+  20596,
+  "6ca3fdb730"
+ ],
+ "For every 3 cats, there are 8 dogs. How many dogs for 21 cats?": [
+  "لكل 3 قطط هناك 8 كلاب. كم كلبا لـ 21 قطة؟",
+  258572,
+  18477,
+  "e1a2d150d8"
+ ],
+ "For every 2 boys there are 3 girls. The class has between 10 and 35 children. How many could there be? Find 3 ways.": [
+  "لكل ولدين هناك 3 بنات. في الصف بين 10 و35 طفلا. كم طفلا يمكن أن يكون في الصف؟ أوجد 3 طرق.",
+  277049,
+  33927,
+  "14a646ee1b"
+ ]
+}

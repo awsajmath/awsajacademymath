@@ -2,7 +2,7 @@
 
 Each key word on a lesson's "Let's learn" slide and in the Support tab has a sound button for English and one for Arabic (Tim, 25 Dec 2026).
 
-- `lessons/player/hearit.js` draws the buttons and plays the sound.
+- `lessons/player/hearit.js` draws the buttons and plays the sound (slide, Support tab, and the Learn box in the PDF view, where the names get shorter in a small word box).
 - `lessons/player/wordcards/audio/*.mp3` are the sounds (24 kHz, one channel, 48 kbps).
 - `lessons/player/wordcards/audio.json` says which file goes with which word. A word that is not in it gets no button.
 
@@ -24,5 +24,8 @@ Test: `node lessons/_kit/handoff/team/tests/hearit_test.js` (every key word on e
 Two buttons on a word problem, English and Arabic (Tim, 26 Dec 2026). English is the computer's own voice. Arabic is a saved recording, and the words show under the problem.
 - `lessons/player/wordproblem.js` draws the buttons (title bar of the slide; PDF view: beside the whole page, or in a bar under a magnified problem; `dock()` keeps that room free so nothing is covered).
 - `problems_ar.json` holds the Arabic, by the exact English. Change the English of a problem and its Arabic is gone until you write the new words here.
+- Every line in `problems_ar.json` has `ar` (what shows, numbers as digits) and `say` (what the voice says, numbers as words). `arabic_numbers.py` makes both from one line: `conv("لدى علي 5f سيارات.")`. After a number write `m` or `f`, the gender of the thing counted; a capital letter when the word follows a verb or a small word such as من, في, إلى (`يشتري 12M قلمًا`). `$5.75` = riyals, `3/4`, `0.8`, `4:10`, `20%`, `3 × 30` and `{shown|spoken}` work too. Write 1 and 2 as words. No vowel marks: tested, the voice is as clear without them.
+- No grammar endings, -an, -un or -in (Tim, 26 Dec, after he heard the first unit). `clean()` takes the marks off what shows and `quiet()` takes the ending off what the voice says; do the same for a key word: its Arabic, its English letters and its sound. Where the ending carried the meaning, use other words: معًا → في المجموع, تقريبًا → حوالي, أولًا → السؤال الأول or في البداية, صباحًا → في الصباح, مساءً → في المساء, كافٍ → هل يكفي.
+- Words to avoid (the check found children could read them wrong): "لدى علي 4 أقلام أكثر من سارة" (looks like Ali has 4), write "لدى علي أكثر من سارة بـ 4 أقلام"; "تسع" for "holds" (looks like nine), write "تتسع لـ"; "كم ... أكثر", write "بكم ... يزيد".
 - `problems.py` makes the sounds and the lessons' files. Then `publish.py --write` and `problems_test.js`.
 - No Arabic reader checks it (Tim). So: keep the Arabic simple, then have it translated back to English by someone who has not seen the English, and compare every number and the question.

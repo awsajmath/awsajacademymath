@@ -1,0 +1,14 @@
+{
+ "A class has 24 students. 5 6 of them walk to school. How many walk?": [
+  "في الصف 24 طالبا. 5/6 الطلاب يمشون إلى المدرسة. كم طالبا يمشي؟",
+  0,
+  24642,
+  "d5ea743926"
+ ],
+ "165 people go on a school trip. 2 3 of the people are students. The rest are adults. How many adults go on the trip?": [
+  "يذهب 165 شخصا في رحلة مدرسية. 2/3 الأشخاص طلاب. الباقي من الكبار. كم عدد الكبار في الرحلة؟",
+  24642,
+  43053,
+  "006f3b7a96"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "1 box holds 12 eggs. How many boxes for 24 eggs?": [
+  "تتسع العلبة الواحدة لـ 12 بيضة. كم علبة نحتاج لـ 24 بيضة؟",
+  0,
+  22872,
+  "6f27a86f36"
+ ],
+ "1 box holds 12 eggs. How many boxes for 36 eggs?": [
+  "تتسع العلبة الواحدة لـ 12 بيضة. كم علبة نحتاج لـ 36 بيضة؟",
+  22872,
+  22152,
+  "217609f5e3"
+ ],
+ "Sara and Omar have 72 eggs in full boxes of 12. How many eggs could each have? Find 3 ways.": [
+  "لدى سارة وعمر في المجموع 72 بيضة. البيض في علب ممتلئة. في كل علبة 12 بيضة. كم بيضة يمكن أن تكون لدى كل منهما؟ أوجد 3 طرق.",
+  45024,
+  48249,
+  "f6f2e0ec9a"
+ ],
+ "1 pack has 12 pens. The teacher buys 6 packs. The teacher gives 20 pens to Class A. How many pens are left?": [
+  "في العلبة الواحدة 12 قلما. يشتري المعلم 6 علب. يعطي المعلم 20 قلما للصف A. كم قلما بقي؟",
+  93273,
+  31579,
+  "fad68b5582"
+ ],
+ "1 notebook costs QR 12. Ali has QR 50. He buys some notebooks. Find all the amounts he could have left.": [
+  "ثمن الدفتر الواحد 12 ريالا. لدى علي 50 ريالا. يشتري علي بعض الدفاتر. أوجد كل المبالغ التي يمكن أن تبقى لديه.",
+  124852,
+  36214,
+  "44501188a7"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "Rice: 1 1 2 cups. Omar makes 1 2 of the recipe. How much rice does he need?": [
+  "تحتاج الوصفة إلى كوب واحد ونصف كوب من الأرز. يصنع عمر 1/2 الوصفة. كم كوبا من الأرز يحتاج؟",
+  0,
+  33818,
+  "1a208cd287"
+ ],
+ "A recipe needs 2 1 4 cups of flour. Mona makes 1 2 of the recipe. How much flour does she need?": [
+  "تحتاج الوصفة إلى كوبين و1/4 كوب من الطحين. تصنع منى 1/2 الوصفة. كم كوبا من الطحين تحتاج؟",
+  33818,
+  31406,
+  "31a4a9e0e1"
+ ],
+ "Omar reads for 5 6 of an hour. He reads a comic for 3 4 of that time. What fraction of an hour is the comic?": [
+  "يقرأ عمر لمدة 5/6 ساعة. يقرأ قصة مصورة لمدة 3/4 هذا الوقت. ما الكسر من الساعة الذي يقرأ فيه القصة المصورة؟",
+  65224,
+  48210,
+  "a0cd2d77e0"
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "Mo has 3 apples. Fatima has 5 apples. How many more does Fatima have?": [
+  "لدى محمد 3 تفاحات. لدى فاطمة 5 تفاحات. بكم تفاحة يزيد ما لدى فاطمة على ما لدى محمد؟",
+  0,
+  30499,
+  "dd2dc13903"
+ ],
+ "Bilal has 4 cookies. Joud has 8 cookies. How many fewer does Bilal have?": [
+  "لدى بلال 4 قطع بسكويت. لدى جود 8 قطع بسكويت. بكم قطعة يقل ما لدى بلال عما لدى جود؟",
+  30499,
+  29393,
+  "dc84549c5e"
+ ],
+ "Hamad has 6 marbles. Hamad has 2 more than Khawla. How many marbles does Khawla have?": [
+  "لدى حمد 6 كرات زجاجية. لدى حمد أكثر من خولة بكرتين. كم كرة لدى خولة؟",
+  59892,
+  23131,
+  "baa28a20e0"
+ ],
+ "Tariq has 12 crayons. Majid has 15 crayons. Find the difference.": [
+  "لدى طارق 12 قلم تلوين. لدى ماجد 15 قلم تلوين. ما الفرق بينهما؟",
+  83023,
+  25026,
+  "30c49402b8"
+ ],
+ "Ali has 8 cars. The difference is 2. What could Sara have?": [
+  "لدى علي 8 سيارات. الفرق بين عدد سيارات علي وعدد سيارات سارة سيارتان. كم سيارة يمكن أن تكون لدى سارة؟",
+  108049,
+  35170,
+  "52ba36f85d"
+ ],
+ "Aisha has 9 balls. Aisha has 3 more than Yousef. How many balls does Yousef have?": [
+  "لدى عائشة 9 كرات. لدى عائشة أكثر من يوسف بـ 3 كرات. كم كرة لدى يوسف؟",
+  143219,
+  21898,
+  "157eca7122"
+ ]
+}

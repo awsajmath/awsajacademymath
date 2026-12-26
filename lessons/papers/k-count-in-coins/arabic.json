@@ -1,0 +1,14 @@
+{
+ "A ticket costs 20 dirhams. How many 10 dh coins do you need?": [
+  "ثمن التذكرة 20 درهما. كم قطعة نقود من فئة 10 دراهم تحتاج؟",
+  0,
+  24456,
+  "e6b4f692d0"
+ ],
+ "A book costs 30 dirhams. How many 10 dh coins do you need?": [
+  "ثمن الكتاب 30 درهما. كم قطعة نقود من فئة 10 دراهم تحتاج؟",
+  24456,
+  24603,
+  "b8cc2a4970"
+ ]
+}

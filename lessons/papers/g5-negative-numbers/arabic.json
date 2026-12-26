@@ -1,0 +1,20 @@
+{
+ "The temperature is 9 °C. At night it is −4 °C. Find the difference.": [
+  "درجة الحرارة 9 درجات مئوية. في الليل درجة الحرارة ‎−4 درجات مئوية. أوجد الفرق.",
+  0,
+  29381,
+  "e1f23a0514"
+ ],
+ "A ship sits in the sea. Its base is 5 m below sea level. Its top is 11 m above sea level. How tall is the ship?": [
+  "هناك سفينة في البحر. أسفل السفينة تحت مستوى سطح البحر بـ 5 أمتار. أعلى السفينة فوق مستوى سطح البحر بـ 11 مترا. كم مترا ارتفاع السفينة كلها؟",
+  29381,
+  48443,
+  "b153395b3d"
+ ],
+ "The day is above 0 °C. The night is below 0 °C. The difference is 12 degrees. Find 3 ways.": [
+  "درجة الحرارة في النهار فوق 0 درجة مئوية. درجة الحرارة في الليل تحت 0 درجة مئوية. الفرق 12 درجة. أوجد 3 طرق.",
+  77824,
+  43615,
+  "2cdcdfb13d"
+ ]
+}

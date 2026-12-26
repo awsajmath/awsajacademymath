@@ -1,0 +1,32 @@
+{
+ "What is the mass of the box? Find 1 interval first.": [
+  "أوجد قيمة قسم واحد. ما كتلة الصندوق؟",
+  0,
+  11723,
+  "b0af73d482"
+ ],
+ "The apples have a mass of 650 g. Draw an arrow on the scale.": [
+  "كتلة التفاحات 650 غراما. ارسم سهما على الميزان.",
+  11723,
+  19615,
+  "f31b92fc66"
+ ],
+ "What is the mass of the eraser? Find 1 interval first.": [
+  "أوجد قيمة قسم واحد. ما كتلة الممحاة؟",
+  31338,
+  11321,
+  "849ad41721"
+ ],
+ "Noor has 164 g of dates. She eats 96 g. How many grams are left?": [
+  "لدى نور 164 غراما من التمر. تأكل 96 غراما. كم غراما بقي؟",
+  42659,
+  27049,
+  "e3ecd85ef6"
+ ],
+ "Choose 2 bags of rice. The total is between 200 g and 350 g. Find 3 ways.": [
+  "اختر كيسين من الأرز. الكتلة كلها بين 200 غرام و350 غراما. أوجد 3 طرق.",
+  69708,
+  30571,
+  "31e34cfcfc"
+ ]
+}

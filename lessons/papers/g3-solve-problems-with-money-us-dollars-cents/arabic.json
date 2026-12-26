@@ -1,0 +1,68 @@
+{
+ "A pen costs QR 2 and 40 dh. A book costs QR 3 more than the pen. How much is the book?": [
+  "ثمن القلم ريالان و40 درهما. ثمن الكتاب أكثر من ثمن القلم بـ 3 ريالات. كم ثمن الكتاب؟",
+  0,
+  35460,
+  "051a9eb6b3"
+ ],
+ "Ali buys 2 pens and 1 ruler. How much does he spend?": [
+  "يشتري علي قلمين ومسطرة واحدة. كم يصرف علي؟",
+  35460,
+  13643,
+  "f5309a15a4"
+ ],
+ "Reem buys 2 drinks for QR 1 and 50 dh each and a sandwich for QR 4 and 25 dh. How much does she spend?": [
+  "تشتري ريم مشروبين. ثمن كل مشروب ريال واحد و50 درهما. تشتري ريم شطيرة بـ 4 ريالات و25 درهما. كم تصرف ريم؟",
+  49103,
+  41369,
+  "181762a9fd"
+ ],
+ "5 friends share QR 15 and 50 dh equally. How much does each friend get?": [
+  "يتقاسم 5 أصدقاء 15 ريالا و50 درهما بالتساوي. كم يأخذ كل صديق؟",
+  90472,
+  28911,
+  "6431b310ed"
+ ],
+ "Huda has QR 10. She buys a bag for QR 6 and 75 dh. Which calculation finds her change? Circle it.": [
+  "لدى هدى 10 ريالات. تشتري هدى حقيبة بـ 6 ريالات و75 درهما. أي عملية حسابية تعطي الباقي لها؟ ضع دائرة حولها.",
+  119383,
+  38997,
+  "ab43595aac"
+ ],
+ "A juice costs QR 2 and 25 dh. A bag costs QR 3 and 50 dh. Find the total.": [
+  "ثمن العصير ريالان و25 درهما. ثمن الحقيبة 3 ريالات و50 درهما. أوجد المجموع.",
+  158380,
+  33225,
+  "1a838e1a5d"
+ ],
+ "You have QR 10. Buy 3 things. You can buy the same thing again. Find 2 ways.": [
+  "لديك 10 ريالات. اشترِ 3 أشياء. يمكن أن تشتري الشيء نفسه مرة أخرى. أوجد طريقتين.",
+  191605,
+  26496,
+  "028fa55120"
+ ],
+ "Lulwa has QR 10. She buys a ball for QR 3 and 85 dh. Which calculation finds her change? Circle it.": [
+  "لدى لولوة 10 ريالات. تشتري لولوة كرة بـ 3 ريالات و85 درهما. أي عملية حسابية تعطي الباقي لها؟ ضع دائرة حولها.",
+  218101,
+  40882,
+  "8ae4550ade"
+ ],
+ "Omar has QR 10. He spends QR 6 and 40 dh. How much is left?": [
+  "لدى عمر 10 ريالات. يصرف عمر 6 ريالات و40 درهما. كم بقي؟",
+  258983,
+  22710,
+  "c5a6de7d35"
+ ],
+ "Pencils cost QR 1 and 25 dh each. Find the cost of 4 pencils.": [
+  "ثمن كل قلم رصاص ريال واحد و25 درهما. أوجد ثمن 4 أقلام.",
+  281693,
+  26280,
+  "c47290abfe"
+ ],
+ "A book costs QR 1 and 50 dh more than a pen. The total is less than QR 10. Find 2 ways.": [
+  "ثمن الكتاب أكثر من ثمن القلم بريال واحد و50 درهما. مجموع ثمن الاثنين أقل من 10 ريالات. أوجد طريقتين.",
+  307973,
+  38002,
+  "5ccbc2276d"
+ ]
+}

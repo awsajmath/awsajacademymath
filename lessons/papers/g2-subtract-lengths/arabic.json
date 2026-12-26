@@ -1,0 +1,38 @@
+{
+ "The ribbon does not start at 0. Find its length.": [
+  "لا يبدأ الشريط من 0. أوجد طول الشريط.",
+  0,
+  10966,
+  "9ab630b073"
+ ],
+ "A red car is 4 m 50 cm long. A blue car is 145 cm long. Find the difference.": [
+  "طول السيارة الحمراء 4 أمتار و50 سنتيمترا. طول السيارة الزرقاء 145 سنتيمترا. أوجد الفرق.",
+  10966,
+  40380,
+  "eaad0ed171"
+ ],
+ "A rope is 74 cm. A string is 38 cm. How much longer is the rope?": [
+  "طول الحبل 74 سنتيمترا. طول الخيط 38 سنتيمترا. بكم سنتيمترا يزيد طول الحبل على الخيط؟",
+  51346,
+  35176,
+  "0b44184202"
+ ],
+ "The pencil does not start at 0. Find its length.": [
+  "لا يبدأ قلم الرصاص من 0. أوجد طول القلم.",
+  86522,
+  14506,
+  "16e59fd5ea"
+ ],
+ "A rope is 2 m long. Saad cuts off 65 cm. Then he cuts off 40 cm. How much rope is left?": [
+  "طول الحبل متران. يقطع سعد منه 65 سنتيمترا. ثم يقطع منه 40 سنتيمترا. كم بقي من الحبل؟",
+  101028,
+  32320,
+  "2838f63e28"
+ ],
+ "A ribbon is 1 m long. 25 cm is cut off. How long is it now? Circle it.": [
+  "طول الشريط متر واحد. نقطع منه 25 سنتيمترا. كم طول الشريط الآن؟ ضع دائرة حول الإجابة.",
+  133348,
+  28716,
+  "7ce9c8919e"
+ ]
+}

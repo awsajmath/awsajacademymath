@@ -1,0 +1,20 @@
+{
+ "Which 2 days have a difference of 1 hour? Find 2 ways.": [
+  "أي يومين الفرق بينهما ساعة واحدة؟ أوجد طريقتين.",
+  0,
+  16170,
+  "41d072046a"
+ ],
+ "Which 2 fruits make 20 together? Circle.": [
+  "أي نوعين من الفاكهة مجموعهما 20؟ ضع دائرة حولهما.",
+  16170,
+  18161,
+  "44926528fd"
+ ],
+ "Choose 2 or more fruits. They must make 26 children in all. Find 2 ways.": [
+  "اختر نوعين من الفاكهة أو أكثر. يجب أن يكون مجموع الأطفال 26 طفلا. أوجد طريقتين.",
+  34331,
+  30936,
+  "2086a4d63c"
+ ]
+}

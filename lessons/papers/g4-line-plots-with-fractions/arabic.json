@@ -1,0 +1,14 @@
+{
+ "3 bugs are 3 8 inch long. Find their total length.": [
+  "هناك 3 حشرات. طول كل حشرة 3/8 بوصة. أوجد الطول كله.",
+  0,
+  18393,
+  "c51f6ac76d"
+ ],
+ "4 erasers are 2 8 inch thick. Find their total.": [
+  "هناك 4 ممحيات. سُمك كل ممحاة 2/8 بوصة. أوجد السُمك كله.",
+  18393,
+  19076,
+  "dab5fa01da"
+ ]
+}

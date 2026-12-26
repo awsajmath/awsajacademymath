@@ -1,0 +1,20 @@
+{
+ "There are 100 pencils in each box. How many pencils?": [
+  "في كل علبة 100 قلم رصاص. كم عدد الأقلام كلها؟",
+  0,
+  14696,
+  "f912dc8e64"
+ ],
+ "There are 100 balloons in each bag. How many balloons?": [
+  "في كل كيس 100 بالون. كم عدد البالونات كلها؟",
+  14696,
+  12818,
+  "c336cd97d2"
+ ],
+ "There are 100 crayons in each box. How many crayons?": [
+  "في كل علبة 100 قلم تلوين. كم عدد الأقلام كلها؟",
+  27514,
+  15083,
+  "ebfe2cc49c"
+ ]
+}

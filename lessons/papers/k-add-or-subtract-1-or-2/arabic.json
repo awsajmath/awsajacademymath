@@ -1,0 +1,38 @@
+{
+ "Mo has 4 apples. Khadija has 1 more than Mo. Find how many Khadija has.": [
+  "لدى محمد 4 تفاحات. لدى خديجة أكثر من محمد بتفاحة واحدة. كم تفاحة لدى خديجة؟",
+  0,
+  28035,
+  "a98d5ffc4d"
+ ],
+ "Rashid has 7 candies. Mo has 2 fewer than Rashid. Find how many Mo has.": [
+  "لدى راشد 7 قطع حلوى. لدى محمد أقل من راشد بقطعتين. كم قطعة لدى محمد؟",
+  28035,
+  24350,
+  "ba5f758349"
+ ],
+ "Saad has 5 apples. Joud has 2 more. Find how many Joud has.": [
+  "لدى سعد 5 تفاحات. لدى جود أكثر من سعد بتفاحتين. كم تفاحة لدى جود؟",
+  52385,
+  21255,
+  "ed49ed22d3"
+ ],
+ "Sara has apples. Ali has 2 more. Find 2 ways.": [
+  "لدى سارة تفاحات. لدى علي أكثر من سارة بتفاحتين. أوجد طريقتين.",
+  73640,
+  20427,
+  "2e8db72aa8"
+ ],
+ "Joud has 9 candies. Bilal has 2 fewer than Joud. Find how many Bilal has.": [
+  "لدى جود 9 قطع حلوى. لدى بلال أقل من جود بقطعتين. كم قطعة لدى بلال؟",
+  94067,
+  21910,
+  "a199a0cf68"
+ ],
+ "Nasser has 8 carrots. Nasser eats 1. Then Nasser eats 1 more. Find how many are left.": [
+  "لدى ناصر 8 جزرات. يأكل ناصر جزرة واحدة. ثم يأكل جزرة أخرى. كم جزرة بقيت؟",
+  115977,
+  24755,
+  "be9d713289"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "Share 27 fish into 9 tanks. How many fish in each tank?": [
+  "وزع 27 سمكة بالتساوي على 9 أحواض. كم سمكة في كل حوض؟",
+  0,
+  20944,
+  "53c38e06cd"
+ ],
+ "There are 9 players in a team. How many players are in 7 teams?": [
+  "في كل فريق 9 لاعبين. كم لاعبا في 7 فرق؟",
+  20944,
+  12902,
+  "7d25ce43b9"
+ ],
+ "There are 81 players. 9 players are in each team. How many teams?": [
+  "هناك 81 لاعبا. في كل فريق 9 لاعبين. كم فريقا هناك؟",
+  33846,
+  17540,
+  "2bc9203a3a"
+ ],
+ "There are 9 chairs in a row. How many chairs are in 3 rows?": [
+  "في كل صف 9 كراسي. كم كرسيا في 3 صفوف؟",
+  51386,
+  12916,
+  "dc1d760cf1"
+ ],
+ "There are 54 pens. 9 pens are in each box. How many boxes?": [
+  "هناك 54 قلما. في كل علبة 9 أقلام. كم علبة هناك؟",
+  64302,
+  18650,
+  "ce8ec7decf"
+ ]
+}

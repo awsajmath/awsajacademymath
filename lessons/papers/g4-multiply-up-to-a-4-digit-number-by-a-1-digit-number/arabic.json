@@ -1,0 +1,14 @@
+{
+ "3 laptops cost the same. The school pays with QR 5,000. The change is less than QR 500. Find 2 prices.": [
+  "هناك 3 حواسيب محمولة لها الثمن نفسه. تدفع المدرسة 5,000 ريال. الباقي للمدرسة أقل من 500 ريال. أوجد سعرين ممكنين للحاسوب.",
+  0,
+  48612,
+  "805b3ab0bc"
+ ],
+ "A stadium holds 2,214 people. It is full for 4 matches. Find how many people come in all.": [
+  "يسع الملعب 2,214 شخصا. الملعب ممتلئ في 4 مباريات. كم شخصا يأتي في المجموع؟",
+  48612,
+  33253,
+  "10a3230edb"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "1 km is split into 4 equal parts. Find 1 part.": [
+  "قسمنا كيلومترا واحدا إلى 4 أجزاء متساوية. أوجد طول جزء واحد.",
+  0,
+  23500,
+  "1818e1e74a"
+ ],
+ "Noor runs 400 m farther than Hamad. Noor runs more than 1 km. Hamad runs less than 1 km. Find 3 ways.": [
+  "تجري نور مسافة أطول من حمد بـ 400 متر. تجري نور أكثر من كيلومتر واحد. يجري حمد أقل من كيلومتر واحد. أوجد 3 طرق.",
+  23500,
+  46436,
+  "35ca64c9ae"
+ ],
+ "2 km is split into 5 equal parts. Find 1 part.": [
+  "قسمنا كيلومترين إلى 5 أجزاء متساوية. أوجد طول جزء واحد.",
+  69936,
+  21855,
+  "4fd3707bc2"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "5 boxes hold 75 crayons. Each box holds the same. How many crayons are in each box?": [
+  "في 5 علب 75 قلم تلوين. في كل علبة العدد نفسه. كم قلما في كل علبة؟",
+  0,
+  25782,
+  "65f8d42613"
+ ],
+ "4 boxes hold the same number of pencils. There are 50 to 70 pencils. Find 3 ways.": [
+  "هناك 4 علب. في كل علبة العدد نفسه من أقلام الرصاص. عدد الأقلام كلها من 50 إلى 70 قلما. أوجد 3 طرق.",
+  25782,
+  40798,
+  "b1c3c9d30f"
+ ]
+}

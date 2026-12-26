@@ -1,0 +1,92 @@
+{
+ "Omar walks 650 m to school. Then Omar walks 650 m home. Find the total distance.": [
+  "يمشي عمر 650 مترا إلى المدرسة. ثم يمشي 650 مترا إلى البيت. أوجد المسافة كلها.",
+  0,
+  35416,
+  "0e71c95d0c"
+ ],
+ "A movie starts at 4:15 p.m. It is 1 hour 30 minutes long. Find the end time.": [
+  "يبدأ الفيلم الساعة 4:15 مساء. مدته ساعة واحدة و30 دقيقة. أوجد وقت النهاية.",
+  35416,
+  29048,
+  "f505337597"
+ ],
+ "A bottle holds 1 L of water. Hana drinks 400 mL. Find the water left.": [
+  "في الزجاجة لتر واحد من الماء. تشرب هناء 400 مليلتر. كم مليلترا من الماء بقي؟",
+  64464,
+  26958,
+  "6236525ba3"
+ ],
+ "A bag of flour has a mass of 2 kg. Sara uses 750 g. Find the mass left.": [
+  "كتلة كيس الطحين كيلوغرامان. تستعمل سارة 750 غراما. أوجد الكتلة التي بقيت.",
+  91422,
+  26912,
+  "60b1bf41a8"
+ ],
+ "A pitcher holds 2 L of water. Each cup holds 250 mL. Find the number of cups you can fill.": [
+  "في الإبريق لتران من الماء. يسع كل كوب 250 مليلترا. كم كوبا يمكن أن تملأ؟",
+  118334,
+  27021,
+  "7b0297021a"
+ ],
+ "Ali has QR 10. Ali buys juice for QR 3 . 75. Find the change.": [
+  "لدى علي 10 ريالات. يشتري علي عصيرا ثمنه 3.75 ريال. أوجد الباقي له.",
+  145355,
+  31839,
+  "e6f9c94f7d"
+ ],
+ "Football practice is 45 minutes each day. Find the total minutes in 4 days.": [
+  "مدة تدريب كرة القدم 45 دقيقة كل يوم. كم دقيقة مدة التدريب كله في 4 أيام؟",
+  177194,
+  34994,
+  "25ee07a058"
+ ],
+ "A bus goes 25 km to the museum. Then it goes 25 km back. Find the total distance.": [
+  "تسير الحافلة 25 كيلومترا إلى المتحف. ثم ترجع 25 كيلومترا. أوجد المسافة كلها.",
+  212188,
+  33104,
+  "f36a72df3e"
+ ],
+ "1 apple has a mass of 150 g. Find the mass of 4 apples.": [
+  "كتلة التفاحة الواحدة 150 غراما. أوجد كتلة 4 تفاحات.",
+  245292,
+  21645,
+  "4abfdfdbb5"
+ ],
+ "Lunch starts at 11:40 a.m. It ends at 12:15 p.m. Find how long lunch is.": [
+  "يبدأ الغداء الساعة 11:40 في الصباح. ينتهي الغداء الساعة 12:15 في الظهر. كم دقيقة مدة الغداء؟",
+  266937,
+  45077,
+  "590b8fea6e"
+ ],
+ "A pitcher has 1 L of juice. Ali pours 3 equal cups. Some juice is left. Find 3 ways.": [
+  "في الإبريق لتر واحد من العصير. يصب علي 3 أكواب متساوية. يبقى بعض العصير. أوجد 3 طرق.",
+  312014,
+  30343,
+  "561b8aacd1"
+ ],
+ "A notebook costs QR 4 . 50. A pen costs QR 2 . 25. Find the total cost.": [
+  "ثمن الدفتر 4.50 ريال. ثمن القلم 2.25 ريال. أوجد الثمن كله.",
+  342357,
+  33931,
+  "e2eda67946"
+ ],
+ "1 notebook costs QR 2 . 50. Find the cost of 3 notebooks.": [
+  "ثمن الدفتر الواحد 2.50 ريال. أوجد ثمن 3 دفاتر.",
+  376288,
+  22400,
+  "19e21042d9"
+ ],
+ "A path is 3 4 km long. Kareem runs the path 2 times. Find the total distance.": [
+  "طول الممر 3/4 كيلومتر. يجري كريم الممر مرتين. أوجد المسافة كلها.",
+  398688,
+  23899,
+  "e405e20cdc"
+ ],
+ "Omar has QR 20. Choose 2 different things. The change must be less than QR 5. Find all 3 ways.": [
+  "لدى عمر 20 ريالا. اختر شيئين مختلفين. يجب أن يكون الباقي أقل من 5 ريالات. أوجد كل الطرق الـ 3.",
+  422587,
+  32331,
+  "1e48739922"
+ ]
+}

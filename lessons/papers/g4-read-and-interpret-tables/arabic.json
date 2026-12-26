@@ -1,0 +1,20 @@
+{
+ "103 people swim on the weekend (Fri and Sat). Find how many swim on Friday.": [
+  "يسبح 103 أشخاص في عطلة نهاية الأسبوع، يوم الجمعة ويوم السبت. كم شخصا يسبح يوم الجمعة؟",
+  0,
+  34012,
+  "6645181b8a"
+ ],
+ "Ali spends exactly QR 15. What could Ali buy? Find 3 ways.": [
+  "يصرف علي 15 ريالا بالضبط. ماذا يمكن أن يشتري علي؟ أوجد 3 طرق.",
+  34012,
+  20451,
+  "0e57acbf75"
+ ],
+ "Make a table. Each class has 28 children. 4A has more girls than boys. 4B has more boys than girls.": [
+  "اصنع جدولا. في كل صف 28 طفلا. في الصف 4A بنات أكثر من الأولاد. في الصف 4B أولاد أكثر من البنات.",
+  54463,
+  42401,
+  "dbbba0ec90"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "Yousef is at School at 08:20. 1. Find the next bus. 2. Find when it gets to the Library.": [
+  "يوسف عند موقف المدرسة الساعة 8:20 في الصباح. السؤال الأول: أوجد الحافلة التالية. السؤال الثاني: متى تصل إلى المكتبة؟",
+  0,
+  46550,
+  "2f9d907067"
+ ],
+ "Laila is at School at 08:00. 1. Find the next bus. 2. Find when it gets to the Library.": [
+  "ليلى عند موقف المدرسة الساعة 8:00 في الصباح. السؤال الأول: أوجد الحافلة التالية. السؤال الثاني: متى تصل إلى المكتبة؟",
+  46550,
+  39892,
+  "84c1e16037"
+ ],
+ "A trip takes 35 minutes. It starts before 10:00 and ends after 10:00. Find 3 ways.": [
+  "مدة الرحلة 35 دقيقة. تبدأ قبل الساعة 10:00 وتنتهي بعد الساعة 10:00. أوجد 3 طرق.",
+  86442,
+  32958,
+  "801dd930f7"
+ ],
+ "Use the bus schedule. Bus B leaves School at 08:10. Find when it gets to the Park.": [
+  "استخدم جدول الحافلات. تغادر الحافلة B المدرسة الساعة 8:10 في الصباح. متى تصل إلى الحديقة؟",
+  119400,
+  35846,
+  "6fec58e473"
+ ],
+ "Make a bus schedule. The trip from School to the Library takes 1 h 15 min.": [
+  "اصنع جدولا للحافلات. مدة الرحلة من المدرسة إلى المكتبة ساعة واحدة و15 دقيقة.",
+  155246,
+  29593,
+  "8d0e37ea1f"
+ ]
+}

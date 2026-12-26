@@ -1,0 +1,14 @@
+{
+ "A train leaves at 16:45. It arrives 30 minutes later. Write the arrival time as a 12-hour time.": [
+  "يغادر القطار الساعة 16:45. يصل بعد 30 دقيقة. اكتب وقت الوصول بنظام 12 ساعة.",
+  0,
+  41136,
+  "dc3bab9750"
+ ],
+ "A shop is open from 15:00 to 19:00. When could Sara go? Write 3 times in both ways.": [
+  "يفتح المتجر من الساعة 15:00 إلى الساعة 19:00. متى يمكن أن تذهب سارة؟ اكتب 3 أوقات. اكتب كل وقت بنظام 12 ساعة وبنظام 24 ساعة.",
+  41136,
+  57398,
+  "8b98027fa5"
+ ]
+}

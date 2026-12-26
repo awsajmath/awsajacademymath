@@ -1,0 +1,14 @@
+{
+ "Rashid has QR 900. A bike costs QR 437. A helmet costs QR 266. Estimate: can Rashid buy both?": [
+  "لدى راشد 900 ريال. ثمن الدراجة 437 ريالا. ثمن الخوذة 266 ريالا. قدّر: هل يمكن أن يشتري راشد الاثنين؟",
+  0,
+  47304,
+  "1d2c0f75c1"
+ ],
+ "A school has 1,476 books. It buys 2,318 more books. Estimate to the nearest 100. Then find the exact number of books.": [
+  "في المدرسة 1,476 كتابا. تشتري المدرسة 2,318 كتابا آخر. قدّر إلى أقرب 100. ثم أوجد العدد الدقيق للكتب.",
+  47304,
+  52204,
+  "76cb7de613"
+ ]
+}

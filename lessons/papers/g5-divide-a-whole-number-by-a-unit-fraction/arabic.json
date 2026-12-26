@@ -1,0 +1,20 @@
+{
+ "There are 2 cups of rice. Each person eats 1 4 cup. Find the number of people.": [
+  "هناك كوبان من الأرز. يأكل كل شخص 1/4 كوب. كم شخصا يكفيهم الأرز؟",
+  0,
+  19235,
+  "c2d965a948"
+ ],
+ "There are 4 cups of rice. Each person eats 1 4 cup. Find the number of people.": [
+  "هناك 4 أكواب من الأرز. يأكل كل شخص 1/4 كوب. كم شخصا يكفيهم الأرز؟",
+  19235,
+  22848,
+  "675df6c5e6"
+ ],
+ "A ribbon is 3 m long. Each piece is 1 5 m long. Find the number of pieces.": [
+  "طول الشريط 3 أمتار. طول كل قطعة 1/5 متر. كم عدد القطع؟",
+  42083,
+  17911,
+  "1d09d9db50"
+ ]
+}

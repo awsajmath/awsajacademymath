@@ -1,0 +1,20 @@
+{
+ "8 apples. 2 apples go in each bag. How many bags?": [
+  "هناك 8 تفاحات. نضع تفاحتين في كل كيس. كم كيسا نحتاج؟",
+  0,
+  16341,
+  "1fe5d8cb6a"
+ ],
+ "6 children. They make 2 equal teams. How many in each team?": [
+  "هناك 6 أطفال. يكوّن الأطفال فريقين متساويين. كم طفلا في كل فريق؟",
+  16341,
+  21651,
+  "97918b2530"
+ ],
+ "Ali and Sara put their grapes together. They make 6 pairs. Find 2 ways.": [
+  "يضع علي وسارة حبات العنب في طبق واحد. يكوّنان 6 أزواج. أوجد طريقتين.",
+  37992,
+  23059,
+  "aabd23edfc"
+ ]
+}

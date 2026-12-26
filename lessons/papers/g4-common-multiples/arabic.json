@@ -1,0 +1,14 @@
+{
+ "Bus A leaves school every 10 minutes. Bus B leaves every 15 minutes. Both leave at 8:00. When do they next leave together?": [
+  "تغادر الحافلة A المدرسة كل 10 دقائق. تغادر الحافلة B كل 15 دقيقة. تغادر الحافلتان في الوقت نفسه الساعة 8:00. متى تغادران في الوقت نفسه مرة أخرى؟",
+  0,
+  57946,
+  "bb951c262e"
+ ],
+ "Bus A leaves school every 15 minutes. Bus B leaves every 20 minutes. Both leave at 9:00. When do they next leave together?": [
+  "تغادر الحافلة A المدرسة كل 15 دقيقة. تغادر الحافلة B كل 20 دقيقة. تغادر الحافلتان في الوقت نفسه الساعة 9:00. متى تغادران في الوقت نفسه مرة أخرى؟",
+  57946,
+  56288,
+  "faac8122c6"
+ ]
+}

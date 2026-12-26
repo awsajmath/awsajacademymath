@@ -1,0 +1,26 @@
+{
+ "Omar has QR 4 and 80 dh. He buys a cap. How much money is left?": [
+  "لدى عمر 4 ريالات و80 درهما. يشتري عمر قبعة. كم بقي لديه من المال؟",
+  0,
+  24410,
+  "72b735eee9"
+ ],
+ "Sara has this money. She puts QR 2 and 50 dh in her money box. How much is left?": [
+  "لدى سارة هذا المبلغ من المال. تضع سارة ريالين و50 درهما في حصالتها. كم بقي؟",
+  24410,
+  27531,
+  "f41aa35126"
+ ],
+ "Omar has QR 5. He spends more than QR 3 and less than QR 4. Find 3 ways.": [
+  "لدى عمر 5 ريالات. يصرف عمر أكثر من 3 ريالات وأقل من 4 ريالات. أوجد 3 طرق.",
+  51941,
+  33258,
+  "a59ac9f9d0"
+ ],
+ "Ali has QR 4 and 80 dh. He spends QR 1 and 90 dh. How much is left?": [
+  "لدى علي 4 ريالات و80 درهما. يصرف علي ريالا واحدا و90 درهما. كم بقي؟",
+  85199,
+  25183,
+  "3c32c8a7b3"
+ ]
+}

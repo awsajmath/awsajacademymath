@@ -1,0 +1,20 @@
+{
+ "Omar is 3 years old. Omar's aunt is 10 times as old. How old is Omar's aunt?": [
+  "عمر الطفل عمر 3 سنوات. عمر عمته يساوي 10 أمثال عمره. كم سنة عمر عمته؟",
+  0,
+  25966,
+  "447627ce9b"
+ ],
+ "Khadija is 7 years old. Grandma is 10 times as old. How old is Grandma?": [
+  "عمر خديجة 7 سنوات. عمر الجدة يساوي 10 أمثال عمر خديجة. كم سنة عمر الجدة؟",
+  25966,
+  25339,
+  "91edbb2fac"
+ ],
+ "Ali and Sara have 60 pens. The pens are in bags of 10. How many bags each? Find 2 ways.": [
+  "لدى علي وسارة في المجموع 60 قلما. الأقلام في أكياس. في كل كيس 10 أقلام. كم كيسا لدى كل منهما؟ أوجد طريقتين.",
+  51305,
+  35849,
+  "12fa512f70"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "Each box has 6 cakes. Complete the sentences.": [
+  "في كل علبة 6 كعكات. أكمل الجمل.",
+  0,
+  9733,
+  "e411feccc5"
+ ],
+ "Majid has 5 coins. Each coin is 10 dh. Find how many dirhams.": [
+  "لدى ماجد 5 قطع نقود. كل قطعة 10 دراهم. كم درهما لديه؟",
+  9733,
+  17546,
+  "280cd5cbac"
+ ],
+ "Noor has 6 coins. Each coin is 10 dh. Find how many dirhams.": [
+  "لدى نور 6 قطع نقود. كل قطعة 10 دراهم. كم درهما لديها؟",
+  27279,
+  17527,
+  "335f6f2a99"
+ ],
+ "Khadija has 20 dirhams in coins. 1. Find how many 10 dh coins make 20 dh. 2. Find how many 5 dh coins make 20 dh.": [
+  "لدى خديجة قطع نقود. قيمتها 20 درهما. السؤال الأول: كم قطعة من فئة 10 دراهم تساوي 20 درهما؟ السؤال الثاني: كم قطعة من فئة 5 دراهم تساوي 20 درهما؟",
+  44806,
+  62481,
+  "e7a69ab4f9"
+ ]
+}

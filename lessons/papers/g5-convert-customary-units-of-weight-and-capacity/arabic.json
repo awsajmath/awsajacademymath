@@ -1,0 +1,14 @@
+{
+ "A water cooler holds 12 quarts. How many gallons is that?": [
+  "يسع مبرد الماء 12 كوارتا. كم غالونا يساوي هذا؟",
+  0,
+  15553,
+  "23c9f7f6ce"
+ ],
+ "Mona has 2 gallons of juice. How many pints is that? 1. Gallons to quarts. 2. Quarts to pints.": [
+  "لدى منى غالونان من العصير. كم باينتا يساوي هذا؟ السؤال الأول: حوّل من الغالون إلى الكوارت. السؤال الثاني: حوّل من الكوارت إلى الباينت.",
+  15553,
+  46700,
+  "901be51ddc"
+ ]
+}

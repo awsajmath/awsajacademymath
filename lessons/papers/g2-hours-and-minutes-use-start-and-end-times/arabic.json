@@ -1,0 +1,14 @@
+{
+ "A movie lasts 1 hour and 20 minutes. Write the start and end times. Find 2 ways.": [
+  "مدة الفيلم ساعة واحدة و20 دقيقة. اكتب وقت البداية ووقت النهاية. أوجد طريقتين.",
+  0,
+  27582,
+  "f8062029ed"
+ ],
+ "Omar gets to the park at 2:50 p.m. He leaves at 4:35 p.m. Find how long he is at the park.": [
+  "يصل عمر إلى الحديقة الساعة 2:50 مساء. يغادر عمر الساعة 4:35 مساء. كم من الوقت يبقى عمر في الحديقة؟",
+  27582,
+  54980,
+  "7e59866d3f"
+ ]
+}

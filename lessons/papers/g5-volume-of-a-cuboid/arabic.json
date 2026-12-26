@@ -1,0 +1,26 @@
+{
+ "A box is 6 cm long, 5 cm wide and 2 cm tall. Find the volume.": [
+  "طول الصندوق 6 سنتيمترات. عرضه 5 سنتيمترات. ارتفاعه سنتيمتران. أوجد الحجم.",
+  0,
+  25419,
+  "b8031786c5"
+ ],
+ "A box has a volume of 48 cubic inches. Write one set of lengths for the box.": [
+  "حجم الصندوق 48 بوصة مكعبة. اكتب طولا وعرضا وارتفاعا ممكنة للصندوق.",
+  25419,
+  30645,
+  "1ba01a9ef7"
+ ],
+ "The base of a box is 4 m by 3 m. The volume is between 40 m³ and 80 m³. Find all the whole-number heights.": [
+  "طول قاعدة الصندوق 4 أمتار وعرضها 3 أمتار. الحجم بين 40 مترا مكعبا و80 مترا مكعبا. أوجد كل الارتفاعات الممكنة بأعداد كاملة.",
+  56064,
+  51348,
+  "8c112e9b62"
+ ],
+ "A box is 10 cm by 6 cm by 5 cm. Change only 1 length. The new volume must be 600 cm³. Find all 3 ways.": [
+  "أبعاد الصندوق بالسنتيمترات: 10 و6 و5. غيّر طولا واحدا فقط. يجب أن يكون الحجم الجديد 600 سنتيمتر مكعب. أوجد كل الطرق الـ 3.",
+  107412,
+  46187,
+  "ee2bd08209"
+ ]
+}

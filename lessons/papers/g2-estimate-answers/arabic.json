@@ -1,0 +1,32 @@
+{
+ "Class 2A has 32 children. Class 2B has 31 children. A bus has 60 seats. Can both classes go on the bus?": [
+  "في الصف 2A يوجد 32 طفلا. في الصف 2B يوجد 31 طفلا. في الحافلة 60 مقعدا. هل تتسع الحافلة للصفين؟",
+  0,
+  43372,
+  "dd65f323ab"
+ ],
+ "A pitcher holds 813 ml of juice. Aisha pours out 495 ml. Is there enough juice left to fill a 300 ml cup?": [
+  "في الإبريق 813 مليلترا من العصير. تصب عائشة منه 495 مليلترا. هل يكفي العصير الباقي لملء كوب يسع 300 مليلتر؟",
+  43372,
+  55822,
+  "28d73c78b3"
+ ],
+ "Class 3A has 22 children. Class 3B has 21 children. A bus has 40 seats. Can both classes go on the bus?": [
+  "في الصف 3A يوجد 22 طفلا. في الصف 3B يوجد 21 طفلا. في الحافلة 40 مقعدا. هل تتسع الحافلة للصفين؟",
+  99194,
+  41867,
+  "1ccdf2314c"
+ ],
+ "Sara has 200 dirhams. A toy costs 135 dirhams. A book costs 78 dirhams. Does Sara have enough for both?": [
+  "لدى سارة 200 درهم. ثمن اللعبة 135 درهما. ثمن الكتاب 78 درهما. هل يكفي مال سارة لشراء الاثنين؟",
+  141061,
+  40259,
+  "c04ebd3bc6"
+ ],
+ "Sara has QR 650. Which 2 things can she buy? Estimate with hundreds. Find 3 pairs.": [
+  "لدى سارة 650 ريالا. أي شيئين يمكن أن تشتريهما؟ قدّر باستخدام المئات. أوجد 3 أزواج.",
+  181320,
+  29279,
+  "17efe2f4d1"
+ ]
+}

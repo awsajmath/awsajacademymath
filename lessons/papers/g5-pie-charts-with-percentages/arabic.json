@@ -1,0 +1,20 @@
+{
+ "300 people chose a color. Red is 20%. Circle how many chose red.": [
+  "اختار 300 شخص لونا. اختار 20% من الأشخاص اللون الأحمر. كم شخصا اختار اللون الأحمر؟ ضع دائرة حول الإجابة.",
+  0,
+  37814,
+  "dcb049c6eb"
+ ],
+ "60 children chose a club. The games club is 50%. Find how many chose games.": [
+  "اختار 60 طفلا ناديا. اختار 50% من الأطفال نادي الألعاب. كم طفلا اختار نادي الألعاب؟",
+  37814,
+  31309,
+  "0c6dd12513"
+ ],
+ "The 25% part is worth more than 10 children and fewer than 15 children. Find all the possible totals.": [
+  "الجزء 25% يساوي أكثر من 10 أطفال وأقل من 15 طفلا. أوجد كل المجاميع الممكنة.",
+  69123,
+  37370,
+  "f15ef1689d"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "Aisha has 4 pies. Aisha gives 5 8 of a pie to Mo. Find the pie Aisha has left.": [
+  "لدى عائشة 4 فطائر. تعطي عائشة محمدا 5/8 فطيرة. كم بقي لدى عائشة من الفطائر؟",
+  0,
+  30145,
+  "c68b8feefa"
+ ],
+ "Ali has 2 liters of juice. Sara drinks some. Noor drinks some. 1 liter is left. Find 3 ways.": [
+  "لدى علي لتران من العصير. تشرب سارة بعض العصير. تشرب نور بعض العصير. يبقى لتر واحد. أوجد 3 طرق.",
+  30145,
+  29879,
+  "d2051faf55"
+ ]
+}

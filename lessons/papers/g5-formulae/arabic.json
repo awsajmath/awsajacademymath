@@ -1,0 +1,26 @@
+{
+ "A gym costs QR 10 to join. Then it costs QR 3 for each visit (v). Write a formula for the cost (c). Then find c when v = 8.": [
+  "يدفع الشخص 10 ريالات للاشتراك في النادي الرياضي. ثم يدفع 3 ريالات عن كل زيارة. عدد الزيارات v. اكتب صيغة للثمن c. ثم أوجد c عندما يكون v يساوي 8.",
+  0,
+  52056,
+  "5477ef77f3"
+ ],
+ "A phone card costs QR 5. Then it costs QR 2 for each day (d). Write a formula for the cost (c).": [
+  "ثمن بطاقة الهاتف 5 ريالات. ثم ندفع ريالين عن كل يوم. عدد الأيام d. اكتب صيغة للثمن c.",
+  52056,
+  29115,
+  "9de7a6f478"
+ ],
+ "An ant has 6 legs. a represents ants. Write a formula for the legs (l).": [
+  "للنملة 6 أرجل. الحرف a يمثل عدد النمل. اكتب صيغة لعدد الأرجل l.",
+  81171,
+  21048,
+  "74aac5fed1"
+ ],
+ "A bicycle has 2 wheels. b represents bicycles. Write a formula for the wheels (w).": [
+  "للدراجة عجلتان. الحرف b يمثل عدد الدراجات. اكتب صيغة لعدد العجلات w.",
+  102219,
+  22345,
+  "476f361079"
+ ]
+}

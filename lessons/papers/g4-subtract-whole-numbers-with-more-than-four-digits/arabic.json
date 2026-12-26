@@ -1,0 +1,20 @@
+{
+ "A family has QR 22,658. They spend QR 3,600 on a trip. How much money is left?": [
+  "لدى العائلة 22,658 ريالا. تصرف العائلة 3,600 ريال على رحلة. كم ريالا بقي؟",
+  0,
+  42612,
+  "243308d652"
+ ],
+ "Plane A flies 14,825 km. Plane B flies 9,968 km. How much farther does plane A fly?": [
+  "تطير الطائرة A مسافة 14,825 كيلومترا. تطير الطائرة B مسافة 9,968 كيلومترا. بكم كيلومترا تزيد مسافة الطائرة A على مسافة الطائرة B؟",
+  42612,
+  76850,
+  "76f0be4ecd"
+ ],
+ "A stadium has 50,000 seats. The empty seats are more than 12,500 but fewer than 13,000. How many people? Find 2 ways.": [
+  "في الملعب 50,000 مقعد. عدد المقاعد الفارغة أكثر من 12,500 وأقل من 13,000. كم شخصا في الملعب؟ أوجد طريقتين.",
+  119462,
+  48122,
+  "6625660919"
+ ]
+}

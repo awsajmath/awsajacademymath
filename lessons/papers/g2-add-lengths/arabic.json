@@ -1,0 +1,32 @@
+{
+ "A box is 53 cm tall. A box on top is 18 cm tall. Find the total height.": [
+  "ارتفاع الصندوق 53 سنتيمترا. فوقه صندوق ارتفاعه 18 سنتيمترا. أوجد الارتفاع كله.",
+  0,
+  35910,
+  "12cd63f2e3"
+ ],
+ "A mat is 45 cm long. A rug is 63 cm long. Find the total length.": [
+  "طول الحصيرة 45 سنتيمترا. طول السجادة 63 سنتيمترا. أوجد مجموع الطولين.",
+  35910,
+  27781,
+  "ff723489e5"
+ ],
+ "A table is 85 cm long. A desk is 47 cm long. They are end to end. Find the total length in m and cm.": [
+  "طول الطاولة 85 سنتيمترا. طول المكتب 47 سنتيمترا. نضعهما واحدا بعد الآخر. أوجد الطول كله بالأمتار والسنتيمترات.",
+  63691,
+  43479,
+  "55b2b1b41d"
+ ],
+ "Choose 2 ribbons. The total length is more than 1 m. Find 3 pairs.": [
+  "اختر شريطين. الطول كله أكثر من متر واحد. أوجد 3 أزواج.",
+  107170,
+  18498,
+  "9be605fc9d"
+ ],
+ "A red ribbon is 26 cm. A blue ribbon is 14 cm. Find the total length.": [
+  "طول الشريط الأحمر 26 سنتيمترا. طول الشريط الأزرق 14 سنتيمترا. أوجد مجموع الطولين.",
+  125668,
+  32574,
+  "2838f0b0f8"
+ ]
+}

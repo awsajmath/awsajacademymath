@@ -1,0 +1,14 @@
+{
+ "Plot the cyclist's distance for each hour. Join the points. 3 points are done.": [
+  "ارسم نقطة تبين المسافة التي يقطعها راكب الدراجة في كل ساعة. صل النقاط. هناك 3 نقاط جاهزة.",
+  0,
+  32895,
+  "4d94305f00"
+ ],
+ "The cyclist's line is flat from hour 3 to hour 4. What did the cyclist do? Circle it.": [
+  "خط راكب الدراجة أفقي من الساعة الثالثة إلى الساعة الرابعة. ماذا فعل راكب الدراجة؟ ضع دائرة حول الإجابة.",
+  32895,
+  33683,
+  "0afa0d64e5"
+ ]
+}

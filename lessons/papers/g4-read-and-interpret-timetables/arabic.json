@@ -1,0 +1,62 @@
+{
+ "The 12:30 bus leaves the bus station. Write the time it arrives at the Pool.": [
+  "تغادر حافلة الساعة 12:30 محطة الحافلات. اكتب وقت وصولها إلى المسبح.",
+  0,
+  28843,
+  "d92483594a"
+ ],
+ "Omar is at Souq Road. He gets on the 10:01 train. Write the time it arrives at the Museum.": [
+  "عمر في محطة طريق السوق. يركب قطار الساعة 10:01. اكتب وقت وصول القطار إلى المتحف.",
+  28843,
+  32966,
+  "16a9c3dfea"
+ ],
+ "The 08:10 train leaves Al Bahar. Find how long the trip to the Museum takes.": [
+  "يغادر قطار الساعة 8:10 محطة البحر. كم مدة الرحلة إلى المتحف؟",
+  61809,
+  27900,
+  "d610b38e41"
+ ],
+ "The 07:00 bus leaves Palm Street. Write the time it arrives at School.": [
+  "تغادر حافلة الساعة 7:00 شارع النخيل. اكتب وقت وصولها إلى المدرسة.",
+  89709,
+  21764,
+  "0c62adc1f7"
+ ],
+ "The 06:40 bus leaves Palm Street. Circle the time it is at the Market.": [
+  "تغادر حافلة الساعة 6:40 شارع النخيل. ضع دائرة حول الوقت الذي تكون فيه عند السوق.",
+  111473,
+  35272,
+  "779d8f3d94"
+ ],
+ "Choose 2 stops on the 07:00 bus. The trip takes more than 20 minutes. Find all 3 ways.": [
+  "اختر موقفين على خط حافلة الساعة 7:00. مدة الرحلة بينهما أكثر من 20 دقيقة. أوجد كل الطرق الـ 3.",
+  146745,
+  34538,
+  "3b802bc8f4"
+ ],
+ "The 09:30 train is at the Park at 10:22. Find how long the trip from the Park to City Center takes.": [
+  "قطار الساعة 9:30 يكون عند الحديقة الساعة 10:22. كم مدة الرحلة من الحديقة إلى وسط المدينة؟",
+  181283,
+  41710,
+  "6e5da62f33"
+ ],
+ "The 08:30 train is faster than the 08:10 train. Explain why.": [
+  "قطار الساعة 8:30 أسرع من قطار الساعة 8:10. اشرح السبب.",
+  222993,
+  29834,
+  "868e7f6c9d"
+ ],
+ "Every bus takes 35 minutes from School to the Library. Write the times for 3 buses.": [
+  "تحتاج كل حافلة إلى 35 دقيقة من المدرسة إلى المكتبة. اكتب الأوقات لـ 3 حافلات.",
+  252827,
+  32925,
+  "cf8e2f7b10"
+ ],
+ "A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.": [
+  "يغادر القطار الساعة 12:15. يصل القطار الساعة 14:31. كم مدة الرحلة؟",
+  285752,
+  37334,
+  "e2dcaf5268"
+ ]
+}

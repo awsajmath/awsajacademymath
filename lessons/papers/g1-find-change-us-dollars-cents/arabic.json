@@ -1,0 +1,86 @@
+{
+ "Ali has this money. He buys a ball for 63 dh. How much money is left?": [
+  "لدى علي هذا المبلغ من النقود. يشتري كرة بـ 63 درهما. كم درهما بقي لديه؟",
+  0,
+  24122,
+  "2fc68edb01"
+ ],
+ "A pear costs 28 dh. Tariq pays with QR 1. How much change does he get?": [
+  "ثمن الكمثرى 28 درهما. يدفع طارق ريالا واحدا. كم درهما يبقى له؟",
+  24122,
+  22776,
+  "67148eb2df"
+ ],
+ "An apple costs 30 dh. Joud pays with QR 1. How much change?": [
+  "ثمن التفاحة 30 درهما. تدفع جود ريالا واحدا. كم درهما يبقى لها؟",
+  46898,
+  19166,
+  "aeca6adfb7"
+ ],
+ "A cap costs QR 6. Rami pays with a QR 10 note. How much change?": [
+  "ثمن القبعة 6 ريالات. يدفع رامي ورقة نقدية من فئة 10 ريالات. كم ريالا يبقى له؟",
+  66064,
+  26607,
+  "e0914ed6e0"
+ ],
+ "A juice costs 45 dh. You pay QR 1. Subtract in columns.": [
+  "ثمن العصير 45 درهما. تدفع ريالا واحدا. اطرح في أعمدة.",
+  92671,
+  20502,
+  "d1686ce34f"
+ ],
+ "A pencil costs 40 dh. You pay QR 1. How much change?": [
+  "ثمن قلم الرصاص 40 درهما. تدفع ريالا واحدا. كم درهما يبقى لك؟",
+  113173,
+  20971,
+  "eab0fe4b01"
+ ],
+ "A bag costs 72 dh. You pay QR 1. Circle the change.": [
+  "ثمن الحقيبة 72 درهما. تدفع ريالا واحدا. ضع دائرة حول الباقي لك.",
+  134144,
+  23107,
+  "542a8fb775"
+ ],
+ "You pay QR 1. Your change is more than 50 dh. Find 2 prices.": [
+  "تشتري شيئا وتدفع ريالا واحدا. الباقي لك أكثر من 50 درهما. أوجد سعرين ممكنين لهذا الشيء.",
+  157251,
+  26730,
+  "e2a060718e"
+ ],
+ "A kite costs QR 8. You pay with a QR 10 note. How much change?": [
+  "ثمن الطائرة الورقية 8 ريالات. تدفع ورقة نقدية من فئة 10 ريالات. كم ريالا يبقى لك؟",
+  183981,
+  29147,
+  "b7da9c3221"
+ ],
+ "A ruler costs 56 dh. You pay QR 1. Count on to find the change.": [
+  "ثمن المسطرة 56 درهما. تدفع ريالا واحدا. عدّ إلى الأمام لتجد الباقي لك.",
+  213128,
+  25914,
+  "ded0235099"
+ ],
+ "A drink costs 64 dh. You pay QR 1. Subtract in columns.": [
+  "ثمن المشروب 64 درهما. تدفع ريالا واحدا. اطرح في أعمدة.",
+  239042,
+  20627,
+  "d849f3d0b0"
+ ],
+ "You buy 2 things. You pay QR 1. You get 40 dh change. Find 2 ways.": [
+  "تشتري شيئين. تدفع ريالا واحدا. الباقي لك 40 درهما. أوجد طريقتين.",
+  259669,
+  20101,
+  "d2c9d77006"
+ ],
+ "A toy costs 65 dh. Amal pays with QR 1. Count on to find the change.": [
+  "ثمن اللعبة 65 درهما. تدفع أمل ريالا واحدا. عدّ إلى الأمام لتجد الباقي لها.",
+  279770,
+  26866,
+  "0d9bcc6aad"
+ ],
+ "A book costs QR 40. Saad pays with a QR 50 note. How much change?": [
+  "ثمن الكتاب 40 ريالا. يدفع سعد ورقة نقدية من فئة 50 ريالا. كم ريالا يبقى له؟",
+  306636,
+  25737,
+  "599b7004ec"
+ ]
+}

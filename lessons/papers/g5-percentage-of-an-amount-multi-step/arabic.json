@@ -1,0 +1,14 @@
+{
+ "A school bag costs QR 500. Find 45% of QR 500.": [
+  "ثمن الحقيبة المدرسية 500 ريال. أوجد 45% من 500 ريال.",
+  0,
+  29483,
+  "de68dd7b48"
+ ],
+ "A tablet costs QR 800. Ali pays part in March and part in April. QR 200 is left. What percents could he pay?": [
+  "ثمن الجهاز اللوحي 800 ريال. يدفع علي جزءا في شهر مارس وجزءا في شهر أبريل. يبقى 200 ريال. ما النسب المئوية التي يمكن أن يدفعها؟",
+  29483,
+  46237,
+  "706ba2c6da"
+ ]
+}

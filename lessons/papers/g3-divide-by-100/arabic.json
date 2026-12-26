@@ -1,0 +1,20 @@
+{
+ "Dates come in boxes of 100. There are 900 dates. How many boxes?": [
+  "في كل علبة 100 تمرة. هناك 900 تمرة. كم علبة هناك؟",
+  0,
+  16141,
+  "07839d5f83"
+ ],
+ "100 dirhams make QR 1. Noor has 600 dirhams. How many riyals?": [
+  "كل 100 درهم تساوي ريالا واحدا. لدى نور 600 درهم. كم ريالا لديها؟",
+  16141,
+  20101,
+  "21609d91fa"
+ ],
+ "Each gem is worth 100 points. Sara and Ali have 25 gems in total. How many points could each have? Find 3 ways.": [
+  "كل جوهرة تساوي 100 نقطة. لدى سارة وعلي في المجموع 25 جوهرة. كم نقطة يمكن أن تكون لدى كل منهما؟ أوجد 3 طرق.",
+  36242,
+  42359,
+  "2d78fa1710"
+ ]
+}

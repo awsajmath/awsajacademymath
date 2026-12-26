@@ -1,0 +1,56 @@
+{
+ "A cartoon starts at 4:10 p.m. It lasts 25 minutes. Find the end time.": [
+  "يبدأ برنامج الرسوم المتحركة الساعة 4:10 مساء. مدته 25 دقيقة. أوجد وقت النهاية.",
+  0,
+  36029,
+  "344d084fb9"
+ ],
+ "A movie starts at 6:45 p.m. It lasts 1 hour and 23 minutes. Find the end time.": [
+  "يبدأ الفيلم الساعة 6:45 مساء. مدته ساعة واحدة و23 دقيقة. أوجد وقت النهاية.",
+  36029,
+  38238,
+  "507dc3517e"
+ ],
+ "A show lasts 1 hour and 30 minutes. It ends at 8:45 p.m. Find the start time.": [
+  "مدة العرض ساعة واحدة و30 دقيقة. ينتهي العرض الساعة 8:45 مساء. أوجد وقت البداية.",
+  74267,
+  38866,
+  "c879dde1e6"
+ ],
+ "Football starts at 4:10 p.m. It lasts 45 minutes. Find the end time.": [
+  "تبدأ مباراة كرة القدم الساعة 4:10 مساء. مدتها 45 دقيقة. أوجد وقت النهاية.",
+  113133,
+  35695,
+  "1976d58b36"
+ ],
+ "Class starts at 9:15 a.m. It lasts 30 minutes. Find the end time.": [
+  "تبدأ الحصة الساعة 9:15 في الصباح. مدتها 30 دقيقة. أوجد وقت النهاية.",
+  148828,
+  26235,
+  "6a53362a1c"
+ ],
+ "Science starts at 1:30 p.m. It lasts 45 minutes. Find the end time.": [
+  "تبدأ حصة العلوم الساعة 1:30 مساء. مدتها 45 دقيقة. أوجد وقت النهاية.",
+  175063,
+  30997,
+  "cb20c1023d"
+ ],
+ "A show ends at 5:30 p.m. It lasts less than 1 hour. Find 3 start times.": [
+  "ينتهي العرض الساعة 5:30 مساء. مدته أقل من ساعة واحدة. أوجد 3 أوقات للبداية.",
+  206060,
+  29789,
+  "3d677ab477"
+ ],
+ "Lunch starts at 12:00. It lasts 40 minutes. Circle the end time.": [
+  "يبدأ الغداء الساعة 12:00. مدته 40 دقيقة. ضع دائرة حول وقت النهاية.",
+  235849,
+  22878,
+  "3d18bb41e5"
+ ],
+ "Math ends at 10:50 a.m. It lasts 30 minutes. Find the start time.": [
+  "تنتهي حصة الرياضيات الساعة 10:50 في الصباح. مدتها 30 دقيقة. أوجد وقت البداية.",
+  258727,
+  33612,
+  "ccec13d6dc"
+ ]
+}

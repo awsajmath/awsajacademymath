@@ -1,0 +1,20 @@
+{
+ "1 apple and 2 bananas cost QR 5. 1 apple and 4 bananas cost QR 9. Find the cost of each.": [
+  "ثمن تفاحة واحدة وموزتين 5 ريالات. ثمن تفاحة واحدة و4 موزات 9 ريالات. أوجد ثمن التفاحة وثمن الموزة.",
+  0,
+  40798,
+  "546011a634"
+ ],
+ "1 pen and 2 rulers cost QR 12. Each price is whole riyals. What could the prices be? Find 3 ways.": [
+  "ثمن قلم واحد ومسطرتين 12 ريالا. كل ثمن ريالات كاملة. كم يمكن أن يكون ثمن القلم وثمن المسطرة؟ أوجد 3 طرق.",
+  40798,
+  44726,
+  "bde3134f3a"
+ ],
+ "1 pen and 1 ruler cost QR 9. 1 pen and 3 rulers cost QR 15. Find the cost of 1 ruler and 1 pen.": [
+  "ثمن قلم واحد ومسطرة واحدة 9 ريالات. ثمن قلم واحد و3 مساطر 15 ريالا. أوجد ثمن المسطرة وثمن القلم.",
+  85524,
+  43367,
+  "988dabb68e"
+ ]
+}

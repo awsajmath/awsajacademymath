@@ -1,0 +1,68 @@
+{
+ "A ribbon is cut into 2 pieces: 50 cm and 30 cm. How long was the ribbon?": [
+  "قطعنا شريطا إلى قطعتين. طول القطعة الأولى 50 سنتيمترا. طول القطعة الثانية 30 سنتيمترا. كم كان طول الشريط؟",
+  0,
+  33078,
+  "3e97734794"
+ ],
+ "Tower A is 7 cm tall. Tower B is 3 cm tall. How much taller is A?": [
+  "ارتفاع البرج A يساوي 7 سنتيمترات. ارتفاع البرج B يساوي 3 سنتيمترات. بكم سنتيمترا يزيد ارتفاع البرج A على البرج B؟",
+  33078,
+  46946,
+  "1281f57f56"
+ ],
+ "Brick A is 10 cm long. Brick B is 6 cm long. How much longer is A?": [
+  "طول المكعب A يساوي 10 سنتيمترات. طول المكعب B يساوي 6 سنتيمترات. بكم سنتيمترا يزيد طول المكعب A على المكعب B؟",
+  80024,
+  41823,
+  "effad80999"
+ ],
+ "Dawood's card is 12 cm tall. Majid's card is half as tall. How tall is Majid's card?": [
+  "ارتفاع بطاقة داوود 12 سنتيمترا. ارتفاع بطاقة ماجد نصف ارتفاع بطاقة داوود. كم ارتفاع بطاقة ماجد؟",
+  121847,
+  35130,
+  "c8b41d9678"
+ ],
+ "A plant is 8 cm tall. It grows to double the height. How tall is it now?": [
+  "طول النبتة 8 سنتيمترات. تنمو النبتة حتى يصبح طولها ضعف الطول الأول. كم طولها الآن؟",
+  156977,
+  29203,
+  "53134680d6"
+ ],
+ "A wall is 12 cm tall. It has 6 equal blocks. How tall is each block?": [
+  "ارتفاع الجدار 12 سنتيمترا. في الجدار 6 مكعبات متساوية. كم ارتفاع كل مكعب؟",
+  186180,
+  23859,
+  "e8e9f85783"
+ ],
+ "A rope is 20 cm and 40 cm. Find the length altogether.": [
+  "طول الحبل الأول 20 سنتيمترا، وطول الحبل الثاني 40 سنتيمترا. أوجد الطول كله.",
+  210039,
+  28627,
+  "0d0bcee6f8"
+ ],
+ "Rope A is double rope B. Find the total length. Find 2 ways.": [
+  "طول الحبل A ضعف طول الحبل B. أوجد مجموع طول الحبلين. أوجد طريقتين.",
+  238666,
+  21060,
+  "d8e77c6b6c"
+ ],
+ "A wall is 20 cm tall. It has 5 equal blocks. How tall is each block?": [
+  "ارتفاع الجدار 20 سنتيمترا. في الجدار 5 مكعبات متساوية. كم ارتفاع كل مكعب؟",
+  259726,
+  24674,
+  "22983271dd"
+ ],
+ "Pencil A is 15 cm. Pencil B is 9 cm. Find the difference.": [
+  "طول القلم A يساوي 15 سنتيمترا. طول القلم B يساوي 9 سنتيمترات. أوجد الفرق بينهما.",
+  284400,
+  30523,
+  "caaef4194a"
+ ],
+ "Ali's stick is 12 cm. Sara's stick is 20 cm. How much longer is Sara's stick? Circle what you do.": [
+  "طول عصا علي 12 سنتيمترا. طول عصا سارة 20 سنتيمترا. بكم سنتيمترا يزيد طول عصا سارة على طول عصا علي؟ ضع دائرة حول ما ستفعله.",
+  314923,
+  40716,
+  "1ada47d679"
+ ]
+}

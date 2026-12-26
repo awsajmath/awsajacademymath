@@ -1,0 +1,38 @@
+{
+ "The glass is half full. 200 mL is inside. Estimate the capacity.": [
+  "نصف الكوب ممتلئ. في الكوب 200 مليلتر. قدّر كم يسع الكوب كله.",
+  0,
+  19239,
+  "23297caccd"
+ ],
+ "The tank is a quarter full. 2,000 mL is inside. Estimate the capacity.": [
+  "1/4 الخزان ممتلئ. في الخزان 2,000 مليلتر. قدّر كم يسع الخزان كله.",
+  19239,
+  20146,
+  "893529a43a"
+ ],
+ "The bottle is half full. 300 mL is inside. Estimate the capacity.": [
+  "نصف الزجاجة ممتلئ. في الزجاجة 300 مليلتر. قدّر كم مليلترا في الزجاجة وهي ممتلئة.",
+  39385,
+  29876,
+  "e8e6f92808"
+ ],
+ "The tank is a quarter full. 250 mL is inside. Estimate the capacity.": [
+  "1/4 الخزان ممتلئ. في الخزان 250 مليلترا. قدّر كم يسع الخزان كله.",
+  69261,
+  24427,
+  "3b90c92bd8"
+ ],
+ "Fill a 1 L bottle exactly. All the cups are the same. Find 3 ways.": [
+  "املأ زجاجة تتسع للتر واحد بالضبط. كل الأكواب متساوية. أوجد 3 طرق.",
+  93688,
+  21030,
+  "c594411dd2"
+ ],
+ "A bottle is half full. Its capacity is between 400 mL and 1 L. Find 3 ways.": [
+  "نصف الزجاجة ممتلئ. الزجاجة كلها تتسع لأكثر من 400 مليلتر وأقل من لتر واحد. أوجد 3 طرق.",
+  114718,
+  36148,
+  "730389941b"
+ ]
+}

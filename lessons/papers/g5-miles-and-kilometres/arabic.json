@@ -1,0 +1,20 @@
+{
+ "Road A has a 30 miles per hour limit. Road B has a 50 km per hour limit. Circle the higher speed.": [
+  "السرعة القصوى في الطريق A هي 30 ميلا في الساعة. السرعة القصوى في الطريق B هي 50 كيلومترا في الساعة. ضع دائرة حول السرعة الأعلى.",
+  0,
+  48260,
+  "84dfe9addc"
+ ],
+ "Ali cycles 40 km in 2 days. How many whole miles could he cycle each day? Find 2 ways.": [
+  "يركب علي الدراجة مسافة 40 كيلومترا في يومين. كم ميلا كاملا يمكن أن يقطع في كل يوم؟ أوجد طريقتين.",
+  48260,
+  35176,
+  "b89cea110a"
+ ],
+ "Which is farther: 50 miles or 75 km? Explain why.": [
+  "أيهما أبعد: 50 ميلا أم 75 كيلومترا؟ اشرح السبب.",
+  83436,
+  23276,
+  "d773f27b1d"
+ ]
+}

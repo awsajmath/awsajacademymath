@@ -1,0 +1,20 @@
+{
+ "A plane flies 1,497 miles in one flight. It makes 12 flights. How far does it fly?": [
+  "تطير الطائرة 1,497 ميلا في الرحلة الواحدة. تطير الطائرة 12 رحلة. كم ميلا تطير في المجموع؟",
+  0,
+  39843,
+  "b836b29b5c"
+ ],
+ "12 children raise QR 85 each. 8 children raise QR 40 each. How much do they raise altogether?": [
+  "يجمع 12 طفلا المال، كل طفل 85 ريالا. يجمع 8 أطفال آخرون المال، كل طفل 40 ريالا. كم ريالا يجمعون في المجموع؟",
+  39843,
+  48371,
+  "66097e4913"
+ ],
+ "14 children raise QR 65 each. 6 children raise QR 70 each. How much do they raise altogether?": [
+  "يجمع 14 طفلا المال، كل طفل 65 ريالا. يجمع 6 أطفال آخرون المال، كل طفل 70 ريالا. كم ريالا يجمعون في المجموع؟",
+  88214,
+  45646,
+  "5ca0874214"
+ ]
+}

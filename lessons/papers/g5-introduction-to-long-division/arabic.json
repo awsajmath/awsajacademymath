@@ -1,0 +1,14 @@
+{
+ "A bus trip costs QR 3,264. 32 students share the cost equally. How much does each student pay?": [
+  "ثمن رحلة الحافلة 3,264 ريالا. يتقاسم 32 طالبا الثمن بالتساوي. كم ريالا يدفع كل طالب؟",
+  0,
+  45894,
+  "b803150e54"
+ ],
+ "Hamad pays QR 672 for 28 football shirts. Each shirt costs the same. How much is 1 shirt?": [
+  "يدفع حمد 672 ريالا ثمنا لـ 28 قميص كرة قدم. لكل قميص الثمن نفسه. كم ريالا ثمن القميص الواحد؟",
+  45894,
+  47542,
+  "7a7db3c77c"
+ ]
+}

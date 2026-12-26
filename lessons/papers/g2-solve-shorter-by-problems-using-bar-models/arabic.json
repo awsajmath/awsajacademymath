@@ -1,0 +1,62 @@
+{
+ "The pencil is 18 cm. The crayon is 11 cm. Find how much shorter the crayon is.": [
+  "طول قلم الرصاص 18 سنتيمترا. طول قلم التلوين 11 سنتيمترا. بكم سنتيمترا يقل طول قلم التلوين عن قلم الرصاص؟",
+  0,
+  45304,
+  "b3fe46ce1a"
+ ],
+ "The rope is 40 inches. The string is 12 inches shorter. Find the length of the string.": [
+  "طول الحبل 40 بوصة. الخيط أقصر منه بـ 12 بوصة. أوجد طول الخيط.",
+  45304,
+  22865,
+  "b769a31427"
+ ],
+ "Hamad's ribbon is 27 cm. Mariam's ribbon is 43 cm. Find how much shorter Hamad's ribbon is.": [
+  "طول شريط حمد 27 سنتيمترا. طول شريط مريم 43 سنتيمترا. بكم سنتيمترا يقل طول شريط حمد عن طول شريط مريم؟",
+  68169,
+  44381,
+  "dc6eb1d932"
+ ],
+ "The stick is 35 cm. The straw is 14 cm shorter. Find the length of the straw.": [
+  "طول العصا 35 سنتيمترا. القشة أقصر منها بـ 14 سنتيمترا. أوجد طول القشة.",
+  112550,
+  29286,
+  "9469f9154d"
+ ],
+ "The eraser is 5 cm. The ruler is 12 cm. Find how much shorter the eraser is.": [
+  "طول الممحاة 5 سنتيمترات. طول المسطرة 12 سنتيمترا. بكم سنتيمترا يقل طول الممحاة عن المسطرة؟",
+  141836,
+  34042,
+  "28229b622f"
+ ],
+ "The blue ribbon is 40 cm. The green ribbon is 70 cm. Find how much shorter the blue ribbon is.": [
+  "طول الشريط الأزرق 40 سنتيمترا. طول الشريط الأخضر 70 سنتيمترا. بكم سنتيمترا يقل طول الشريط الأزرق عن الشريط الأخضر؟",
+  175878,
+  44248,
+  "ea8da686ee"
+ ],
+ "Sara's rope is 46 inches. Ali's rope is 83 inches. Find how much shorter Sara's rope is.": [
+  "طول حبل سارة 46 بوصة. طول حبل علي 83 بوصة. بكم بوصة يقل طول حبل سارة عن طول حبل علي؟",
+  220126,
+  34570,
+  "8c73b4f6bf"
+ ],
+ "The table is 64 inches. The bench is 25 inches shorter. Find the length of the bench.": [
+  "طول الطاولة 64 بوصة. المقعد أقصر منها بـ 25 بوصة. أوجد طول المقعد.",
+  254696,
+  27777,
+  "78e24b1b23"
+ ],
+ "The string is 12 inches shorter than the rope. Find 3 ways.": [
+  "الخيط أقصر من الحبل بـ 12 بوصة. أوجد 3 طرق.",
+  282473,
+  19627,
+  "ba5aec7684"
+ ],
+ "The pencil is 19 cm. The crayon is between 8 and 14 cm. Find 3 ways.": [
+  "طول قلم الرصاص 19 سنتيمترا. طول قلم التلوين بين 8 و14 سنتيمترا. أوجد 3 طرق.",
+  302100,
+  34644,
+  "ecded1f46a"
+ ]
+}

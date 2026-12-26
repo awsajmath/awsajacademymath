@@ -1,0 +1,20 @@
+{
+ "Sara sleeps for 9 each night. Circle the unit.": [
+  "تنام سارة 9 ____ كل ليلة. ضع دائرة حول الوحدة المناسبة.",
+  0,
+  16038,
+  "6a1f743427"
+ ],
+ "It takes 5 to have a shower. Circle the unit.": [
+  "يستغرق الاستحمام 5 ____. ضع دائرة حول الوحدة المناسبة.",
+  16038,
+  16311,
+  "c9303388d0"
+ ],
+ "Omar runs a race in 92 seconds. Sara is faster. She needs more than 1 minute. Find 3 times.": [
+  "يجري عمر السباق في 92 ثانية. سارة أسرع. تحتاج سارة إلى أكثر من دقيقة واحدة. أوجد 3 أوقات.",
+  32349,
+  38397,
+  "deabf95754"
+ ]
+}

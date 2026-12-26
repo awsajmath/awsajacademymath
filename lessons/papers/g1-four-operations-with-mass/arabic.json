@@ -1,0 +1,38 @@
+{
+ "There are 4 bags of flour. Each bag is 5 kg. Find the total mass.": [
+  "هناك 4 أكياس من الطحين. كتلة كل كيس 5 كيلوغرامات. أوجد الكتلة كلها.",
+  0,
+  22976,
+  "fa852f8d3e"
+ ],
+ "Noor has 64 g of dates. She eats 23 g. How many grams are left? Use the column method.": [
+  "لدى نور 64 غراما من التمر. تأكل 23 غراما. كم غراما بقي؟ استخدم طريقة الأعمدة.",
+  22976,
+  31382,
+  "97b2d6642c"
+ ],
+ "There are 5 bags. Each bag is 2 kg. Find the total mass.": [
+  "هناك 5 أكياس. كتلة كل كيس كيلوغرامان. أوجد الكتلة كلها.",
+  54358,
+  17732,
+  "4f12505d80"
+ ],
+ "A bag is 12 kg. A second bag is 5 kg heavier. What is the mass of the second bag? Circle it.": [
+  "كتلة الكيس الأول 12 كيلوغراما. الكيس الثاني أثقل من الأول بـ 5 كيلوغرامات. ما كتلة الكيس الثاني؟ ضع دائرة حولها.",
+  72090,
+  38967,
+  "e4bfdca113"
+ ],
+ "Noor has 46 g of dates. She eats 14 g. How many grams are left? Use the column method.": [
+  "لدى نور 46 غراما من التمر. تأكل 14 غراما. كم غراما بقي؟ استخدم طريقة الأعمدة.",
+  111057,
+  31117,
+  "5d781168d8"
+ ],
+ "Bag A is 6 kg heavier than B. The total is less than 20 kg. Find 2 ways.": [
+  "الكيس A أثقل من الكيس B بـ 6 كيلوغرامات. مجموع كتلة الكيسين أقل من 20 كيلوغراما. أوجد طريقتين.",
+  142174,
+  36644,
+  "b9fe1c8e24"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "859 guests come to a wedding. 6 guests sit at each table. How many tables do we need?": [
+  "يأتي 859 ضيفا إلى حفل الزفاف. يجلس 6 ضيوف حول كل طاولة. كم طاولة نحتاج؟",
+  0,
+  32023,
+  "f36b31221c"
+ ],
+ "A farm has 18,451 strawberries. A box holds 8. How many full boxes?": [
+  "في المزرعة 18,451 حبة فراولة. تتسع العلبة لـ 8 حبات. كم علبة ممتلئة هناك؟",
+  32023,
+  40149,
+  "d78b6a026b"
+ ],
+ "1,136 visitors go on a ride. 7 people fit on the ride at a time. How many rides so all go once?": [
+  "يركب 1,136 زائرا لعبة في مدينة الألعاب. تتسع اللعبة لـ 7 أشخاص في كل مرة. كم مرة يجب أن تعمل اللعبة ليركب كل زائر مرة واحدة؟",
+  72172,
+  54682,
+  "dcaeb750d1"
+ ]
+}

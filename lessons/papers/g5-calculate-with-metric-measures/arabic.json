@@ -1,0 +1,56 @@
+{
+ "A package has a mass of 426 g. Find the mass of 4 packages in kg.": [
+  "كتلة الطرد الواحد 426 غراما. أوجد كتلة 4 طرود بالكيلوغرامات.",
+  0,
+  28393,
+  "34777e7896"
+ ],
+ "A cat is 76 cm long. A lion is 3 times as long as the cat. How long is the lion? Write the answer in meters.": [
+  "طول القطة 76 سنتيمترا. طول الأسد 3 أمثال طول القطة. كم طول الأسد؟ اكتب الإجابة بالأمتار.",
+  28393,
+  30303,
+  "bf53b042d9"
+ ],
+ "A bag has 3 kg of rice. Ali uses 500 g. How much rice is left? Write the answer in g.": [
+  "في الكيس 3 كيلوغرامات من الأرز. يستعمل علي 500 غرام. كم بقي من الأرز؟ اكتب الإجابة بالغرامات.",
+  58696,
+  32516,
+  "e463876bc8"
+ ],
+ "A bag of apples has a mass of 350 g. A box holds 12 bags. Find the mass of the box of apples in kg.": [
+  "كتلة كيس التفاح 350 غراما. في الصندوق 12 كيسا. أوجد كتلة صندوق التفاح بالكيلوغرامات.",
+  91212,
+  33949,
+  "9fb01edce1"
+ ],
+ "3 packages have the same mass. The total is between 1 kg and 2 kg. Find 3 ways.": [
+  "هناك 3 طرود لها الكتلة نفسها. الكتلة كلها بين كيلوغرام واحد وكيلوغرامين. أوجد 3 طرق.",
+  125161,
+  31406,
+  "e36566dd52"
+ ],
+ "A fish is 58 cm long. A dolphin is 4 times as long as the fish. How long is the dolphin? Write the answer in meters.": [
+  "طول السمكة 58 سنتيمترا. طول الدلفين 4 أمثال طول السمكة. كم طول الدلفين؟ اكتب الإجابة بالأمتار.",
+  156567,
+  33343,
+  "8f58a2fe92"
+ ],
+ "A pitcher holds 1 . 5 L. Hamad fills 3 pitchers with water. How much water is that in mL?": [
+  "يسع الإبريق 1.5 لتر. يملأ حمد 3 أباريق بالماء. كم مليلترا من الماء في الأباريق كلها؟",
+  189910,
+  36786,
+  "36ab2be07c"
+ ],
+ "A pool is 25 m long. Sara swims 8 lengths. How far does Sara swim in m?": [
+  "طول المسبح 25 مترا. تسبح سارة طول المسبح 8 مرات. كم مترا تسبح سارة؟",
+  226696,
+  24632,
+  "b9aac450f1"
+ ],
+ "A ribbon is 2 . 5 m long. Cut it into 2 pieces. Write one in m and one in cm. Find 3 ways.": [
+  "طول الشريط 2.5 متر. اقطع الشريط إلى قطعتين. اكتب طول قطعة بالأمتار وطول القطعة الأخرى بالسنتيمترات. أوجد 3 طرق.",
+  251328,
+  42920,
+  "58b311b218"
+ ]
+}

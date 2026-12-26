@@ -1,0 +1,14 @@
+{
+ "Circle coins that make QR 1. How much money is there?": [
+  "ضع دائرة حول قطع نقود تساوي ريالا واحدا. كم المبلغ كله؟",
+  0,
+  17230,
+  "2e19aeb49f"
+ ],
+ "How many 50 dh coins make QR 3? Explain.": [
+  "كم قطعة نقود من فئة 50 درهما تساوي 3 ريالات؟ اشرح.",
+  17230,
+  24986,
+  "2a850bc5c8"
+ ]
+}

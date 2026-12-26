@@ -1,0 +1,44 @@
+{
+ "40 candies. 10 go in each jar. How many jars?": [
+  "هناك 40 قطعة حلوى. نضع 10 قطع في كل برطمان. كم برطمانا نحتاج؟",
+  0,
+  20638,
+  "e1495675e6"
+ ],
+ "30 cookies. Share them between 10 plates.": [
+  "هناك 30 قطعة بسكويت. وزع القطع بالتساوي على 10 أطباق.",
+  20638,
+  19181,
+  "04f71a4410"
+ ],
+ "Rashid has 70 balls. 10 balls fit in a bag. How many bags?": [
+  "لدى راشد 70 كرة. يسع الكيس 10 كرات. كم كيسا يحتاج؟",
+  39819,
+  15377,
+  "980d776d71"
+ ],
+ "60 crayons. 10 fit in a pack. How many packs?": [
+  "هناك 60 قلم تلوين. تتسع العلبة لـ 10 أقلام. كم علبة نحتاج؟",
+  55196,
+  18530,
+  "acb9c37a34"
+ ],
+ "Dates go in boxes of 10. No dates are left. There are 35 to 65 dates. Find all.": [
+  "نضع التمرات في علب. في كل علبة 10 تمرات. لا تبقى أي تمرة. عدد التمرات من 35 إلى 65. أوجد كل الإجابات.",
+  73726,
+  40344,
+  "5f88165b91"
+ ],
+ "Maryam has 80 dates. 10 dates fit in a box. How many boxes?": [
+  "لدى مريم 80 تمرة. تتسع العلبة لـ 10 تمرات. كم علبة تحتاج؟",
+  114070,
+  18775,
+  "85069b4621"
+ ],
+ "Saad has 80 dirhams. One coin is 50 dh. The rest are 10 dh coins. How many 10 dh coins does Saad have?": [
+  "لدى سعد 80 درهما. قطعة نقود واحدة من فئة 50 درهما. باقي القطع من فئة 10 دراهم. كم قطعة من فئة 10 دراهم لدى سعد؟",
+  132845,
+  44308,
+  "dab72a2cdd"
+ ]
+}

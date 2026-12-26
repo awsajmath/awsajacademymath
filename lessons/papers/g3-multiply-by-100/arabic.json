@@ -1,0 +1,20 @@
+{
+ "Sara has 6 notes. How much money does she have?": [
+  "لدى سارة 6 أوراق نقدية. كم لديها من المال؟",
+  0,
+  13556,
+  "61e18aaffe"
+ ],
+ "A shop has 8 boxes. Each box has 100 pencils. How many pencils?": [
+  "في المتجر 8 علب. في كل علبة 100 قلم رصاص. كم عدد الأقلام كلها؟",
+  13556,
+  20116,
+  "55157397f0"
+ ],
+ "There are 7 boxes of 100 crayons. Circle all the ways to find the total.": [
+  "هناك 7 علب. في كل علبة 100 قلم تلوين. ضع دائرة حول كل الطرق التي تعطي عدد الأقلام كلها.",
+  33672,
+  30327,
+  "230498bc79"
+ ]
+}

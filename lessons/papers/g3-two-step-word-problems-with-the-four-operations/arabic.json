@@ -1,0 +1,68 @@
+{
+ "Sara has QR 20. She buys 3 bags of 5 dates. Each bag costs QR 4. 1. She eats 2 dates. Find how many dates are left. 2. Find how much money is left.": [
+  "لدى سارة 20 ريالا. تشتري 3 أكياس. في كل كيس 5 تمرات. ثمن كل كيس 4 ريالات. السؤال الأول: تأكل سارة تمرتين. كم تمرة بقيت؟ السؤال الثاني: كم ريالا بقي؟",
+  0,
+  50052,
+  "99b367f7b4"
+ ],
+ "There are 4 rows of 6 chairs. 5 chairs are empty. Find how many chairs have a student.": [
+  "هناك 4 صفوف. في كل صف 6 كراسي. 5 كراسي فارغة. كم كرسيا يجلس عليه طالب؟",
+  50052,
+  23081,
+  "345b124933"
+ ],
+ "18 students go on a trip. 3 more come. 3 sit in each car. Find how many cars.": [
+  "يذهب 18 طالبا في رحلة. يأتي 3 طلاب آخرون. يجلس 3 طلاب في كل سيارة. كم سيارة نحتاج؟",
+  73133,
+  30689,
+  "9ef52dd51c"
+ ],
+ "Omar has QR 50. He buys 2 books at QR 15 each. Find the money left.": [
+  "لدى عمر 50 ريالا. يشتري عمر كتابين. ثمن كل كتاب 15 ريالا. كم ريالا بقي؟",
+  103822,
+  23082,
+  "621e427b71"
+ ],
+ "5 bags of 4 oranges. 6 are eaten. Find how many are left.": [
+  "هناك 5 أكياس. في كل كيس 4 برتقالات. أكلنا 6 برتقالات. كم برتقالة بقيت؟",
+  126904,
+  24040,
+  "360ffdf93d"
+ ],
+ "Noor has QR 40. She buys 3 toys at QR 8 each. Find the money left.": [
+  "لدى نور 40 ريالا. تشتري 3 ألعاب. ثمن كل لعبة 8 ريالات. كم ريالا بقي؟",
+  150944,
+  23683,
+  "a4d94dedb4"
+ ],
+ "Noor has QR 40. Toys are QR 6 each. She must keep more than QR 10. How many can she buy? Find all.": [
+  "لدى نور 40 ريالا. ثمن كل لعبة 6 ريالات. يجب أن يبقى لديها أكثر من 10 ريالات. كم لعبة يمكن أن تشتري؟ أوجد كل الإجابات.",
+  174627,
+  39380,
+  "7d294ee48e"
+ ],
+ "Maryam has QR 80. She buys 2 caps at QR 25 each. Find the money left.": [
+  "لدى مريم 80 ريالا. تشتري مريم قبعتين. ثمن كل قبعة 25 ريالا. كم ريالا بقي؟",
+  214007,
+  26353,
+  "7bf07a5008"
+ ],
+ "16 boys and 12 girls make teams of 4. Find how many teams there are.": [
+  "يكوّن 16 ولدا و12 بنتا فرقا. في كل فريق 4 أطفال. كم فريقا هناك؟",
+  240360,
+  25801,
+  "869821ef44"
+ ],
+ "Mona puts 27 books equally on 3 shelves. Then Mona adds 2 books to each shelf. Find the books on each shelf.": [
+  "تضع منى 27 كتابا بالتساوي على 3 رفوف. ثم تضيف منى كتابين إلى كل رف. كم كتابا على كل رف؟",
+  266161,
+  31848,
+  "3bf3aeb05e"
+ ],
+ "All the bags have the same number of dates. Ali eats some dates. 17 dates are left. Find 2 ways.": [
+  "في كل الأكياس العدد نفسه من التمرات. يأكل علي بعض التمرات. تبقى 17 تمرة. أوجد طريقتين.",
+  298009,
+  28256,
+  "34e3adf9a0"
+ ]
+}

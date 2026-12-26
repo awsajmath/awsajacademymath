@@ -1,0 +1,26 @@
+{
+ "Ali has 12 dates. He shares them equally between 3 friends. How many dates does each friend get?": [
+  "لدى علي 12 تمرة. يوزعها بالتساوي على 3 أصدقاء. كم تمرة يأخذ كل صديق؟",
+  0,
+  25812,
+  "4da30802f7"
+ ],
+ "Share 12 dates equally. Pick how many plates. Find 3 ways.": [
+  "وزع 12 تمرة بالتساوي. اختر عدد الأطباق. أوجد 3 طرق.",
+  25812,
+  19382,
+  "8bc8f02745"
+ ],
+ "15 pencils are shared into 5 pots. How many pencils are in each pot?": [
+  "وزعنا 15 قلم رصاص بالتساوي على 5 أوعية. كم قلما في كل وعاء؟",
+  45194,
+  25164,
+  "9de6561cec"
+ ],
+ "30 flowers are shared into 5 vases. Write the division.": [
+  "وزعنا 30 زهرة بالتساوي على 5 مزهريات. اكتب عملية القسمة.",
+  70358,
+  23391,
+  "e4405d300f"
+ ]
+}

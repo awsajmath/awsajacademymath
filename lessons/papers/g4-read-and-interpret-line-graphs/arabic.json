@@ -1,0 +1,14 @@
+{
+ "Estimate the height at week 4 and a half. Explain why it is an estimate.": [
+  "قدّر الارتفاع بعد 4 أسابيع ونصف. اشرح لماذا هذا تقدير.",
+  0,
+  20236,
+  "c28d8783c6"
+ ],
+ "Plot a dot for week 4. From week 3, the plant grows more than 10 cm but less than 30 cm. Find 3 heights.": [
+  "ارسم نقطة للأسبوع الرابع. بعد الأسبوع الثالث، تنمو النبتة أكثر من 10 سنتيمترات وأقل من 30 سنتيمترا. أوجد 3 ارتفاعات.",
+  20236,
+  47130,
+  "e72e5df922"
+ ]
+}
