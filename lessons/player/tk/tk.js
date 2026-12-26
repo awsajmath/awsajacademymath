@@ -1064,6 +1064,17 @@
     if (window.AwsajKeyParts && !(own && Q.K && planHas(own, { n: numsIn(Q.K.replace(/\([^()]*\)/g, ' ')), v: [] }))) for (const R of window.AwsajKeyParts(Q)) { if (own && (R[0].one ? planHas(own, { n: [], v: R[0].v }) : !R[0].line && !R[0].must && planEnds(own, R[R.length - 1]))) continue; const r = fitParts(ctx, R[0].line || R[0].one || R[0].must ? null : own, R, Q.W); if (r) return r; }
     return null;
   }
+  // still no steps for this problem in this tool: the steps of showmore.js. It hands back a set-up with its steps inside (_p), or
+  // parts, each with such a set-up; true when the tool now has one of them
+  function moreOf(ctx) {
+    if (!window.AwsajShowMore || ctx.opts.problem != null || ctx.opts.store || ctx.opts.as || ctx.loaded._p) return false;
+    const el = probEl(); if (!el) return false;
+    let r = null; try { r = window.AwsajShowMore(moreQ(ctx, el)); } catch (e) { r = null; } if (!r) return false;
+    if (Array.isArray(r)) { const L = fitParts(ctx, null, r); if (!L) return false; ctx.parts = L; ctx.part = null; setPart(ctx, 0, true); return false; }
+    const s = fresh(ctx, ctx.def.init(r, ctx) || {}); ctx.loaded = ctx._pl = r; restore(ctx, JSON.parse(snap(s))); ctx.s.ink = []; ctx.start = snap(ctx.s); if (ctx.def.onReset) ctx.def.onReset(ctx); return true;
+  }
+  // the problem as showmore.js reads it: W its words, X its words and the picture's writing, K its answer key, c the set-up
+  const moreQ = (ctx, el) => { const t = x => String(x || '').replace(/★+/g, ' ').replace(/[–-](?=\s*\d)/g, '−').replace(/[□_]+/g, ' □ ').replace(/\s+/g, ' ').trim(); return { g: String(grade() || '').toLowerCase(), k: ctx.def.key, c: ctx.loaded, W: t(textOf(el, false, true)), X: t(picWords(el)), K: t(probWork(el)) }; };
   // the words with each piece of a picture's writing apart; a fraction drawn in the picture (a line with a number over and under it) is
   // read as a/b, with nothing for an empty box ("1/2 = /4")
   function picWords(el) {
@@ -1152,6 +1163,7 @@
     if (ctx.def.demo && ctx.loaded && ctx._pl !== ctx.loaded) {
       ctx._pl = ctx.loaded; let L = null; try { L = partsOf(ctx, ctx.dplan); } catch (e) { L = null; }
       if (L) { ctx.parts = L; return setPart(ctx, 0, keep); }
+      if (!ctx.dplan && moreOf(ctx)) return replan(ctx, keep);
     }
     if (!ctx.dplan) { if (ctx.mode === 'show') { ctx.stp = null; } ctx.mode = 'try'; return; }
     // a press on Load in Try it stays in Try it (the class works on the problem); opening the tool starts on Show me
