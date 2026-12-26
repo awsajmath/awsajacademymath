@@ -268,8 +268,8 @@
     const gt = el('div', 'ly-g ly-tools', '<i class="ly-gh">Tools</i><div class="ly-tb"></div>');
     gv.after(gt); tools = gt.querySelector('.ly-tb');
     const pr = $('#apHdrPrint'); if (pr) tools.appendChild(pr);
-    const how = el('button', 'ap-btn', `${icon('circle-help')}<span class="bl">How this works</span>`); how.type = 'button'; how.id = 'lyHow';
-    how.title = 'How this works: a map of this screen'; how.setAttribute('aria-haspopup', 'dialog'); how.onclick = () => openMap(); tools.appendChild(how);
+    const how = el('button', 'ap-btn', `${icon('circle-help')}<span class="bl">Help</span>`); how.type = 'button'; how.id = 'lyHow'; how.dataset.help = '';
+    how.title = 'Help: see how this screen works, or how to do a job'; how.setAttribute('aria-haspopup', 'dialog'); tools.appendChild(how);   // opens home/help.js (data-help)
     const more = el('button', 'ap-btn', `${icon('ellipsis')}<span class="bl">More</span>`); more.type = 'button'; more.id = 'sbMoreBtn';   // the toolbar's More (simplebar.js), now in the top bar
     more.title = 'More: every other button, Settings and Feedback'; more.setAttribute('aria-haspopup', 'menu'); more.setAttribute('aria-expanded', 'false');
     more.onclick = () => { const B = window.AwsajBar; if (B && B.open) B.open(!(B.isOpen && B.isOpen())); }; tools.appendChild(more);

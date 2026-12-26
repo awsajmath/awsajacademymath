@@ -522,7 +522,7 @@
           h("div", { className: "mt-bname" }, h("h3", null, g.name), h("span", { className: "mt-what" }, sub.join(" · "))),
           h("div", { className: "mt-bh2" }, h("span", { className: "mt-pill " + st[1], "data-mt-status": 1 }, st[1] === "ok" ? "✓ " + st[0] : st[0]),
             h("button", { type: "button", className: "mt-link", onClick: props.onSetup }, "Change"),
-            h("button", { type: "button", className: "mt-link", "data-mt-how": g.id, onClick: props.onGuide }, "How this works"))),
+            h("button", { type: "button", className: "mt-link", "data-mt-how": g.id, onClick: props.onGuide }, "How grouping works"))),
         // re-audit 20 Dec (R05 A): the same 6-step Your path as Home (home/path.js); the old 4-step path is gone
         window.AwsajPath ? h("div", { className: "mt-path", "data-mt-path": 1, title: ps.label }, AwsajPath.Card(h, PI, { dark: true }))
           : h("div", { className: "mt-path", "data-mt-path": 1 }, h("div", { className: "mt-pk mono" }, h("span", null, "Your path"), h("span", { className: "gold" }, "Step " + Math.min(ps.cur + 1, ps.names.length) + " of " + ps.names.length)),
@@ -796,8 +796,7 @@
           h("div", { className: "mt-pacts" },
             h("button", { type: "button", className: "pg-btn", "data-mt-open-setup": 1, onClick: function () { setupS[1](true); } }, Ic("gear"), "My groups"),
             s.groups.length ? h("button", { type: "button", className: "pg-btn", "data-mt-open-share": 1, onClick: function () { shareS[1](true); } }, "Use on another computer") : null,
-            h("span", { className: "pg-saved" }, Ic("check", 16), "Saved on this computer only"),
-            h("button", { type: "button", className: "aw-how", "data-howto": "teaching", title: "How this works: a short guide to this page" }, "How this works")))),
+            h("span", { className: "pg-saved" }, Ic("check", 16), "Saved on this computer only")))),
       inS[0] ? h("div", { className: "mt-in", "data-mt-incoming": 1 }, h("b", null, "This link carries " + (inS[0].name || "a set-up") + " with " + plural(inS[0].groups.length, "group") + "."), " This computer already has groups. ",
         h("button", { type: "button", className: "pg-btn pri", onClick: function () { Store.replace(inS[0]); incoming = null; inS[1](null); } }, "Use the link's groups here"),
         h("button", { type: "button", className: "pg-btn", onClick: function () { incoming = null; inS[1](null); } }, "Keep what is here")) : null,

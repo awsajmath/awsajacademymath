@@ -319,7 +319,6 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     });
     // Escape closes only the pop-up (in the home app it would also leave the page): caught first, then stopped
     window.addEventListener('keydown', e => { if (e.key === 'Escape' && pop) { e.stopPropagation(); const b = closePop(); if (b) b.focus(); } }, true);
-    window.addEventListener('keydown', e => { const P = e.key === 'Escape' && !pop && document.querySelector('[data-pw-how-panel]:not([hidden])'); if (P) { e.stopPropagation(); P.hidden = true; document.querySelectorAll('.pwp-how').forEach(b => b.setAttribute('aria-expanded', 'false')); } }, true);   // wave 4: Esc closes How this works
   }
 
   // ---- Parts on the strand pages (Tim, round 2): a link to the home app's full Parts dialog for the lesson
@@ -573,7 +572,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       return null;
     };
     // the poster header (Look 3): the strand colour block with the huge name, beside the black countdown block (countdown()
-    // fills it: it needs the calendar). "How this works" opens a panel under the poster (When to give the assessments).
+    // fills it: it needs the calendar). The words about this page are in Help (home/help-words.js, area "strand").
     const nm = String(s.name).split(' '), COLP = SC(s.id) || ['#9AA5B4', '#1A1614'];
     // re-audit 20 Dec (R07): the grades this strand's ladder really covers (from its rungs), e.g. "PK4 to Grade 4", "K to Grade 5"
     const spanNm = g => (g === 'PK' ? 'PK4' : g === 'K' ? 'K' : GNAME[g] || g), rg = (s.rungs || []).map(r => r.grade).filter(Boolean);
@@ -582,14 +581,9 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const poster = `<header class="pwp" data-pw-poster="${esc(s.id)}" style="--sc:${COLP[0]};--sc-ink:${COLP[1]}"><div class="pwp-l">` +
       `<div class="pwp-k mono" data-pw-span>Intervention pathway · ${esc(span)}</div><h2 class="pwp-t" data-strand-name="${esc(s.id)}"><b>${esc(nm[0])}</b>${nm.length > 1 ? `<i>${esc(nm.slice(1).join(' ').toLowerCase())}.</i>` : ''}</h2>` +
       (s.about ? `<p class="pwp-ab">${esc(US(s.about))}</p>` : '') +
-      `<div class="pwp-tools">${views}<button type="button" class="pwp-how" data-pw-how aria-expanded="false" aria-controls="pw-when">${ic('info', 20)} How this works</button></div></div>` +
+      `<div class="pwp-tools">${views}</div></div>` +
       `<div class="pwp-r" data-pw-count="${esc(s.id)}" aria-live="polite"><div class="pwp-ck mono"><span>Countdown</span></div><p class="pwp-wait">Counting the school days…</p></div></header>`;
-    const how = `<section class="pwp-howp" id="pw-when" data-pw-how-panel hidden><div class="pwl-hb"><span class="pwl-n">?</span><span class="pwl-hbt"><b>How this works</b></span><button type="button" class="pwp-x" data-pw-how aria-label="Close How this works">×</button></div><div class="pwp-hows">` +
-      `<div><h3>One chart, three rows</h3><p>Give the <b>strand assessment</b> once, Form A or Form B: it shows where to start. Then <b>1</b> tap that grade, <b>2</b> tap a unit, and <b>3</b> teach its lessons. The number of a lesson is its place in the grade; <b>All lessons</b> shows them in that order. The step check Before is for the first day and After A for the last day of each grade.</p><p><b>When to stop:</b> when the grade level group finishes its domain. Then give both tests: the strand retest (Form B) and the grade level domain assessment. If every group is on the Intervention pathway, stop when the pathway's schedule for this strand ends.</p>` +
-      `<p>The Short path has the key lessons only. The Full path has every lesson.${nCU ? ' The Catch-up path has only the most important lessons, about 15 minutes each: if the group does not pass the 2 question check, open the full lesson.' : ''} A weekly quiz on each review day can help you catch gaps early.</p></div>` +
-      `<div><h3>The countdown</h3><p>The black block counts the school days left before the stop. <b>Pacing with</b> chooses what sets the stop: a grade's calendar (it is generally best to follow the grade the group's class follows), the pathway itself (the 8 strands in order through the 38 school weeks, each in its own weeks by its key lessons), or your own dates. It is saved on this device.</p></div>` +
-      (A && A.WHEN ? `<div><h3>When to give the assessments</h3><p><b>Intervention pathway</b> (this page): ${A.WHEN.intervention.map(esc).join(' ')}</p><p><b>Grade level pathway</b>: ${A.WHEN.grade.map(esc).join(' ')}</p></div>` : '') + `</div></section>`;
-    return poster + how + `<div class="pc pw-ladder" style="--sh:${COLP[0]}">${before}<div class="cu" data-cu="${esc(s.id)}"></div><div class="pc-bar"><h2>The strand, in order</h2><span>Tap a grade, then a unit.</span></div><div class="pc-one">${grades}${s.rungs.map(card).join('')}</div>${after}${ruleLine()}</div>` + map;
+    return poster + `<div class="pc pw-ladder" style="--sh:${COLP[0]}">${before}<div class="cu" data-cu="${esc(s.id)}"></div><div class="pc-bar"><h2>The strand, in order</h2><span>Tap a grade, then a unit.</span></div><div class="pc-one">${grades}${s.rungs.map(card).join('')}</div>${after}${ruleLine()}</div>` + map;
   }
 
   // ---- wave 2 (Tim, 20 Dec): one grade per screen, and the countdown in the poster's black block
@@ -806,9 +800,6 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       if (el.__paceOpen && !pm) { el.__paceOpen = false; const m = el.querySelector('[data-pw-pace-menu]'); if (m) m.hidden = true; const b = el.querySelector('[data-pw-pace]'); if (b) b.setAttribute('aria-expanded', 'false'); }
       const ps = e.target.closest('[data-pw-step]');
       if (ps && el.contains(ps)) { setMode(el, ps.dataset.pwStep); store.set(STEPK(s.id), ps.dataset.pwStep); return; }
-      const hw = e.target.closest('[data-pw-how]');
-      if (hw && el.contains(hw)) { const P0 = el.querySelector('[data-pw-how-panel]'); if (!P0) return; P0.hidden = !P0.hidden;
-        el.querySelectorAll('.pwp-how').forEach(b => b.setAttribute('aria-expanded', String(!P0.hidden))); if (!P0.hidden) P0.scrollIntoView({ block: 'nearest' }); return; }
       const v = e.target.closest('[data-view]');
       if (v && el.contains(v) && v.closest('.pw-views')) { const f = v.dataset.view; el.dataset.view = f;
         el.querySelectorAll('.pw-views [data-view]').forEach(x => x.setAttribute('aria-pressed', String(x === v))); store.set('awsajPathway:view', f); setMode(el, el.dataset.grade); return; }
@@ -921,7 +912,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   const twoDays = new Promise(res => { if (window.AwsajTwoDays) return res(); const sc = document.createElement('script'); sc.src = ROOT + 'lessons/player/twodays.js'; sc.onload = sc.onerror = () => res(); document.head.appendChild(sc); });
   Promise.all([fetch(up + 'pathways.json').then(r => r.json()), fetch(ROOT + 'lessons/index.json').then(r => (r.ok ? r.json() : { lessons: [] })).catch(() => ({ lessons: [] })), assess, calLoad(ROOT), twoDays]).then(([pw, ix, AT]) => {   // calLoad: home/when.js + home/calendar.js first (re-audit 20 Dec)
     const by = {}; (ix.lessons || []).forEach(l => { by[l.id] = l; });
-    const banner = `<p class="pw-banner">${ic('info')}<span><b>Give the strand assessment once per strand${slug ? '' : ' (on each strand page)'}.</b> The result tells you where to start each student.${slug ? ' <a href="#pw-when">When to give each assessment</a>' : ''}</span></p>`;
+    const banner = `<p class="pw-banner">${ic('info')}<span><b>Give the strand assessment once per strand${slug ? '' : ' (on each strand page)'}.</b> The result tells you where to start each student.${slug ? ' <button type="button" class="pw-lk" data-help="strand">When to give each assessment</button>' : ''}</span></p>`;
     const s = slug && pw.strands.find(x => x.id === slug);
     if (!s) {
       document.title = 'Intervention pathway';

@@ -3681,6 +3681,8 @@
   if (PLAYER_DIR && !window.AwsajStationTimer) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'stationtimer.js'; document.body.appendChild(sc); }
   // a Feedback button on every panel that has none (panelfb.js, Tim 14 Dec: feedback everywhere)
   if (PLAYER_DIR && !window.AwsajPanelFb) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'panelfb.js'; document.body.appendChild(sc); }
+  // Help on every area (home/help.js, Tim 26 Dec): the panel behind the top bar's Help button, and a "?" in each window
+  if (PLAYER_DIR && !window.AwsajHelp && !/\/student\//.test(location.pathname) && !document.querySelector('script[src*="home/help.js"]')) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + '../../home/help.js'; document.body.appendChild(sc); }
   // the simple toolbar (simplebar.js, Tim 4 Dec, Simplify item 3): 7 big buttons + More, over either layout's bar
   if (PLAYER_DIR && !window.AwsajBar) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'simplebar.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'simplebar.js'; document.body.appendChild(sc); }

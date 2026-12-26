@@ -8,11 +8,13 @@
    Load with <script src="lessons/player/sitefb.js" defer></script>. Teachers can read the notes at lessons/feedback.html. */
 (function () {
   'use strict';
+  const HERE = (document.currentScript && document.currentScript.src) || '';
+  const PRINTED = (document.currentScript && document.currentScript.dataset.page) || '';   // a page made to print (AwsajDocFb)
+  // Help on every page (Tim, 26 Dec): home/help.js puts its button beside this one (the paper page is written again as a lesson: player.js loads it there)
+  if (!window.AwsajHelp && HERE && !PRINTED && !/\/lessons\/paper\//.test(location.pathname) && !document.querySelector('script[src*="home/help.js"]')) { const s = document.createElement('script'); s.src = new URL('../../home/help.js', HERE).href; document.head.appendChild(s); }
   if (window.AwsajSiteFb || window.AwsajPlayer) return;          // a lesson page has the player's own 💬
   const TRACKER = 'https://awsaj-math-tracker-api.tjm-my-worker.workers.dev';
   const QKEY = 'awsaj_feedback_queue', Q_MAX = 500, VER = 'site 2026-11-27';
-  const HERE = (document.currentScript && document.currentScript.src) || '';
-  const PRINTED = (document.currentScript && document.currentScript.dataset.page) || '';   // a page made to print (AwsajDocFb)
   const VIEWER = HERE ? new URL('../feedback.html', HERE).href : 'lessons/feedback.html';
   /* Two groups (Tim, 22 Dec, option B): "Something wrong?" with the problems most likely on THIS page, then
      "What works, or an idea" (the same four as in the lesson player). The page is read when the form opens. */

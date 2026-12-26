@@ -120,7 +120,7 @@ b.onclick = ev => { const w = ev.target.closest('[data-all]'); if (!w) return; c
       document.addEventListener('pointerdown', e => { if (box.classList.contains('open') && !box.contains(e.target) && !e.target.closest('.res-btn')) close(); }, true);
       window.addEventListener('keydown', e => {
         const t = e.target; if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
-        if (e.key === 'Escape' && box.classList.contains('open')) { e.stopImmediatePropagation(); close(); }
+        if (e.key === 'Escape' && box.classList.contains('open') && !document.querySelector('.ah')) { e.stopImmediatePropagation(); close(); }
       }, true);
     }
     const tip = 'Resources: White Rose files, pre-teach, Twinkl, MW4K, IXL, PD videos';
