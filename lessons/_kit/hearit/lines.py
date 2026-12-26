@@ -5,8 +5,9 @@ both from one written line. A line gets its Arabic only where its English is one
 
 Writes lessons/player/lines/:
   index.json      { lesson: number of its pack }
-  <n>.json        the pack's lines: { "<key of the English>": [Arabic, start, length, English for the computer's voice, id of the sound] }
-  <n>.bin         the pack's sounds (webm opus), one after the other
+  <n>.json        the pack's lines: { "<key of the English>": [Arabic, start, length, English for the computer's voice, id of the sound,
+                  the pack that holds the sound, only where that is another one] }
+  <n>.bin         the pack's sounds (webm opus), one after the other; a sound that more lessons use is in one pack only
 About 10 lessons share a pack: one file for each lesson would be too many files for the site (Cloudflare: 19,000).
 
     python3 lessons/_kit/hearit/lines.py --voice DIR --ear DIR2     make new sounds (the same model folders as problems.py)
@@ -23,7 +24,7 @@ ROOT = P.ROOT
 OUT = ROOT / "lessons/player/lines"
 CACHE = Path(tempfile.gettempdir()) / "hearit_problems"
 PACK = 10
-RATE = "12k"
+RATE = "10k"      # the speech checker hears it as well as 12k; 9k is less clear
 BOX = re.compile(r'<span class="(?:sbox|jbox|gapbox|blank)[^>]*></span>')
 
 
@@ -90,7 +91,8 @@ def have():
     for f in OUT.glob("*.json"):
         if f.stem == "index" or not f.with_suffix(".bin").is_file(): continue
         b = f.with_suffix(".bin").read_bytes()
-        for _, a, n, _, i in json.loads(f.read_text(encoding="utf-8")).values(): got[i] = b[a:a + n]
+        for _, a, n, _, i, *other in json.loads(f.read_text(encoding="utf-8")).values():
+            if not other: got[i] = b[a:a + n]
     return got
 
 
@@ -122,19 +124,19 @@ def main(a):
             for _, r, note in pool.imap_unordered(P.takes, [(x, a[a.index("--voice") + 1], ear, str(CACHE)) for x in S]):
                 if r < .8: print("listen to this one:", note, flush=True)
         join(need, got); need = []
-    want, index = {}, {}
+    want, index, at = {}, {}, {}      # at: { id of a sound: (pack, start) }
     for g in dict.fromkeys(s.split("-")[0] for s in slugs):
         Q = [s for s in slugs if s.split("-")[0] == g and any(k in bank for k in L[s])]
         for i in range(0, len(Q), PACK):
-            n = f"{g}-{i // PACK + 1}"; b, m, at = b"", {}, {}
+            n = f"{g}-{i // PACK + 1}"; b, m = b"", {}
             for s in Q[i:i + PACK]:
                 index[s] = n
                 for k, (_, en) in L[s].items():
                     if k in m or k not in bank: continue
                     x = P.sid(bank[k]["say"])
                     if x not in got: continue
-                    if x not in at: at[x] = len(b); b += got[x]
-                    m[k] = [bank[k]["ar"], at[x], len(got[x]), en, x]
+                    if x not in at: at[x] = (n, len(b)); b += got[x]
+                    m[k] = [bank[k]["ar"], at[x][1], len(got[x]), en, x] + ([at[x][0]] if at[x][0] != n else [])
             want[OUT / f"{n}.json"] = (json.dumps(m, ensure_ascii=False, separators=(",", ":")) + "\n").encode(); want[OUT / f"{n}.bin"] = b
     want[OUT / "index.json"] = (json.dumps(index, separators=(",", ":")) + "\n").encode()
     gone = [p for p in OUT.glob("*.*") if p not in want]

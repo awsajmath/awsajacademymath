@@ -55,7 +55,8 @@ body.fill .fillin.fillearn.learntop .chip>b:first-child:has(+.hear-b){display:in
 .hear-bar>button:focus-visible{outline:4px solid #1E8C80;outline-offset:2px}
 @media print{.hear-b,.hear-pg,.hear-bar{display:none!important}}`;
   document.head.appendChild(css);
-  let N = {}, pack = null, url = '', run = 0, bar = null, barB = null;      // N: this lesson's lines
+  let N = {}, url = '', run = 0, bar = null, barB = null;      // N: this lesson's lines
+  const packs = {};
   const VO = () => window.AwsajWordProblem || {}, LDIR = me.replace(/hearit\.js.*$/, '') + 'lines/', slug = (location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1] || L.id;
   function stop() { run++; if (au) { au.pause(); au = null; } if (url) { URL.revokeObjectURL(url); url = ''; } if (VO().hush) VO().hush(); if (onB) onB.classList.remove('on'); onB = null; }
   function play(lang, word, b) {
@@ -70,13 +71,14 @@ body.fill .fillin.fillearn.learntop .chip>b:first-child:has(+.hear-b){display:in
   /* ---- the lines: what a word means, the Rule, the Say it ---- */
   async function line(lang, l, b, me) {
     if (lang === 'en') { if (!VO().read || !VO().read(l[3], () => { if (me === run) stop(); })) stop(); return; }
+    let from = '';
     try {
-      pack = pack || fetch(LDIR + N._pack + '.bin').then(x => { if (!x.ok) throw new Error(x.status); return x.arrayBuffer(); });
-      const buf = await pack; if (me !== run) return;
+      from = l[5] || N._pack; packs[from] = packs[from] || fetch(LDIR + from + '.bin').then(x => { if (!x.ok) throw new Error(x.status); return x.arrayBuffer(); });
+      const buf = await packs[from]; if (me !== run) return;
       url = URL.createObjectURL(new Blob([buf.slice(l[1], l[1] + l[2])], { type: 'audio/webm' }));
       const a = au = new Audio(url); a.onended = a.onerror = () => { if (au === a) stop(); };
       await a.play();
-    } catch (e) { if (me === run) { if (!au) pack = null; stop(); } }
+    } catch (e) { if (me === run) { if (!au) delete packs[from]; stop(); } }
   }
   // the key of a line: its English with no spaces, capitals or last full stop, a blank is one _ (key() in lines.py is the same)
   function lineKey(el) {

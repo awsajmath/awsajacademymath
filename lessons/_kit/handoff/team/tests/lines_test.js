@@ -46,7 +46,7 @@ const HITS = () => {
       const L = [...box.querySelectorAll('.rule,.stem')], ps = [...h.querySelectorAll('.hear-ln')]; out.sh = L.length; out.got = ps.length; out.small = ps.filter(x => !x.classList.contains('hear-s0')).length + box.querySelectorAll('.hkl').length;
       out.pover = hits(ps, box, '.none') + ps.filter(x => rc(x).right > rc(box).right + 1).length; out.pgrow = box.offsetHeight - H;
       const z = rc(d.querySelector('[data-q="learn"]')); out.pover += ps.filter(x => { const a = rc(x); return a.right > z.right - 36 && a.bottom > z.bottom - 36; }).length;      // the feedback button's corner
-      out.bad = [...h.querySelectorAll('.hear-p .hear-b')].filter(x => !Array.isArray(x._line) || x._line.length !== 5).length; return out;
+      out.bad = [...h.querySelectorAll('.hear-p .hear-b')].filter(x => !Array.isArray(x._line) || x._line.length < 5).length; return out;
       }, s));
     }
     T.slides++; T.lines += o.sl + o.ch; if (o.sh !== undefined) { T.sheets++; T.sheetLines += o.got; T.small += o.small; T.none += o.sh - o.got; }
@@ -69,7 +69,7 @@ const HITS = () => {
     const over = await t.evaluate(() => { const a = document.querySelector('.hear-bar').getBoundingClientRect(); return [...document.querySelectorAll('section.on .chip,section.on .rule,section.on .say')].filter(x => x.getBoundingClientRect().top < a.bottom - 6).length; }); ok(!over, 'the bar covers the title only');
     await t.click('.hear-bar button'); ok(!await bar(), 'the X closes the bar');
     await t.click(on + '.say .hear-b[data-line="en"]'); await w(300); r = await log(); ok(!r[0] && r[1] > 0, 'Say it in English');
-    await t.click(on + '.rule .hear-b[data-line="ar"]'); await w(400); r = await log(); ok(r[0] === 'line' && await bar() === 1 && bins.length === 1, 'the Rule in Arabic, the pack is loaded once');
+    await t.click(on + '.rule .hear-b[data-line="ar"]'); await w(400); r = await log(); ok(r[0] === 'line' && await bar() === 1 && bins.length === new Set(bins).size, 'the Rule in Arabic, no pack is loaded twice');
     await t.evaluate(() => AwsajPlayer.setMode('sheet')); await w(1500); ok(!await bar(), 'another view: the bar goes');
     await t.evaluate(() => AwsajPlayer.nav.sheet(AwsajPlayer.sheetMap.find(x => x.q === 'learn'))); await w(1500);
     await t.locator('.hear-ln .hear-b[data-line="ar"]').first().evaluate(x => x.click()); await w(400); r = await log(); ok(r[0] === 'line' && await bar() === 1, 'PDF view: the Rule in Arabic');
