@@ -6,7 +6,7 @@ let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; con
 async function open(b, slug, q = '', init) {
   const p = await b.newPage({ viewport: { width: 1366, height: 768 }, serviceWorkers: 'block' });
   p.on('pageerror', e => ok(false, `${slug} page error ${e.message}`)); if (init) await p.addInitScript(init);
-  await p.goto(`http://localhost:${PORT}/lessons/${slug}/?layout=aplus&bar=simple&tens=1${q}`);
+  await p.goto(`http://localhost:${PORT}/lessons/${slug}/?layout=aplus&bar=simple${q}`);
   await p.waitForFunction(() => window.AwsajPlayer && AwsajPlayer.nav && window.AwsajGuide3 && window.AwsajTensFirst && window.AwsajStems && AwsajStems.ansShown);
   await p.waitForTimeout(700); await p.click('.ap-tab[data-id="support"]'); return p;
 }
