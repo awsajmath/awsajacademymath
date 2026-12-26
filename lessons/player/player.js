@@ -3700,6 +3700,8 @@
   if (PLAYER_DIR && !window.AwsajTensFirst) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'tensfirst.js'; document.body.appendChild(sc); }
   // Hear it: a sound button beside each key word, English and Arabic (hearit.js, Tim 25 Dec)
   if (PLAYER_DIR && !window.AwsajHear) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'hearit.js'; document.body.appendChild(sc); }
+  // Word problems: English and Arabic buttons (wordproblem.js, Tim 26 Dec)
+  if (PLAYER_DIR && !window.AwsajWordProblem) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'wordproblem.js'; document.body.appendChild(sc); }
   // the key words on a slide are highlighted and open their word card (wordcards.js, Tim 25 Dec)
   if (PLAYER_DIR && !window.AwsajWords) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'wordcards.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'wordcards.js'; document.body.appendChild(sc); }

@@ -19,3 +19,10 @@ Each key word on a lesson's "Let's learn" slide and in the Support tab has a sou
 5. Listen to both. An Arabic speaker checks the Arabic.
 
 Test: `node lessons/_kit/handoff/team/tests/hearit_test.js` (every key word on every Let's learn slide has its two sounds, and every sound is used).
+
+## Word problems
+Two buttons on a word problem, English and Arabic (Tim, 26 Dec 2026). English is the computer's own voice. Arabic is a saved recording, and the words show under the problem.
+- `lessons/player/wordproblem.js` draws the buttons (title bar of the slide; beside the page in the PDF view).
+- `problems_ar.json` holds the Arabic, by the exact English. Change the English of a problem and its Arabic is gone until you write the new words here.
+- `problems.py` makes the sounds and the lessons' files. Then `publish.py --write` and `problems_test.js`.
+- No Arabic reader checks it (Tim). So: keep the Arabic simple, then have it translated back to English by someone who has not seen the English, and compare every number and the question.
