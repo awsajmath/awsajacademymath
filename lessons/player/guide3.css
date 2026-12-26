@@ -422,3 +422,23 @@ html[data-look=dark] #guide .g3mtb:hover{background:#433A34}
 html[data-look=dark] #guide .g3show{border-color:#F6C96A;box-shadow:none}
 html[data-look=dark] #guide .g3m2 .g3echob{background:transparent;color:#8FB8F0;border-color:#8FB8F0}
 html[data-look=dark] #guide .g3echob[aria-pressed=true]{background:#8FB8F0;color:#1A1614}
+/* The Class echo words in Must say (Tim, 26 Dec): always there, after Look for; the boxes sit closer and the words are 17 px, so it still fits */
+#guide .g3m-echo{--mc:#1F5FA8}
+#guide .g3must .g3l.g3m-echo{background:#E3EEFB;border-radius:14px 14px 14px 3px}
+#guide .g3must .g3m-echo p + p{margin-top:2px}
+#guide .g3m-echo .st-n{color:#1565C0;font-weight:800}#guide .g3m-echo .st-key{font-weight:800}
+#guide .g3m-echo .st-cut{display:inline-block;width:5px;height:5px;border-radius:50%;background:#7FA9DB;margin:0 7px;vertical-align:.2em}
+#guide.g3mustv .g3view{margin:0 0 6px}
+#guide.g3mustv .g3vseg button{min-height:44px}
+#guide .g3m2{margin-bottom:7px}
+#guide .g3must:has(.g3mt) .g3k{margin-bottom:0}
+#guide .g3must:not(:has(.g3echob)) .g3m-echo{display:none}      /* the words are where the button is: a slide of 4 warm-ups has them once one is picked */
+#guide .g3m2 button{min-height:44px}
+#guide .g3mt{padding:4px 9px 6px;margin-bottom:5px}
+#guide .g3mth2{margin-bottom:3px}
+#guide .g3must:has(.g3mt) .g3l{margin-bottom:5px;padding:3px 11px}
+#guide .g3must .g3l p{font-size:17px;line-height:1.25}
+#guide .g3must .g3l p + p{margin-top:3px}
+html[data-look=dark] #guide .g3m-echo{--mc:#8FB8F0}
+html[data-look=dark] #guide .g3must .g3l.g3m-echo{background:#22344D}
+html[data-look=dark] #guide .g3m-echo .st-n{color:#8FB8F0}
