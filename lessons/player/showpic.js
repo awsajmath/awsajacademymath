@@ -29,7 +29,19 @@
     // lines of one color drawn after each other (a shape colored in with many lines): all their white edges go under all of them
     let edge = '', ink = '', inkCol = ''; const flush = () => { m += edge + ink; edge = ink = inkCol = ''; };
     const seg = (d, stroke, w) => { if (stroke !== inkCol) flush(); inkCol = stroke; const p = (c, o, z) => `<path d="${d}" fill="none" stroke="${c}"${o} stroke-width="${z}" stroke-linecap="round" stroke-linejoin="round"/>`; edge += p('#fff', ' stroke-opacity=".85"', w + 3.5 * u); ink += p(stroke, '', w); return ''; };
-    for (const q of marks) {
+    // a jump with an open arrow at its end: the same filled head as the number line jumps on the slides (lessons/_kit/jump_heads.py),
+    // its tip where the jump lands, pointing the way the curve comes in
+    const N = '(-?[\\d.]+)', S = '[ ,]+', JUMP = new RegExp('^M' + N + S + N + ' ?Q' + N + S + N + S + N + S + N + ' ?M' + N + S + N + ' ?(?:L' + N + S + N + ' ?L|l)[^A-Za-z]+(?:M[^A-Za-z]+l[^A-Za-z]+)?$');
+    const jump = (d, stroke) => { const m = JUMP.exec(d); if (!m) return false; const [x1, y1, cx, cy, x2, y2, , , tx, ty] = m.slice(1).map(Number); if (m[9] && Math.hypot(tx - x2, ty - y2) > 6 * u) return false;
+      const at = k => [(1 - k) ** 2 * x1 + 2 * k * (1 - k) * cx + k * k * x2, (1 - k) ** 2 * y1 + 2 * k * (1 - k) * cy + k * k * y2], H = Math.min(17 * u, Math.hypot(x2 - x1, y2 - y1) * .45);
+      let k = 1; while (k > .3 && Math.hypot(x2 - at(k)[0], y2 - at(k)[1]) < H) k -= .02;
+      const [bx, by] = at(k), l = Math.hypot(x2 - bx, y2 - by) || 1, ux = (x2 - bx) / l, uy = (y2 - by) / l, w = H * .48, f = n => n.toFixed(1);
+      const [ex, ey] = at(Math.min(1, k + .04)); seg(`M${x1} ${y1}Q${f(x1 + (cx - x1) * k)} ${f(y1 + (cy - y1) * k)} ${f(ex)} ${f(ey)}`, stroke, 5 * u);
+      const h = `M${f(x2)} ${f(y2)}L${f(bx - uy * w)} ${f(by + ux * w)}L${f(bx + uy * w)} ${f(by - ux * w)}Z`;
+      edge += `<path d="${h}" fill="#fff" stroke="#fff" stroke-opacity=".85" stroke-width="${3 * u}" stroke-linejoin="round"/>`; ink += `<path d="${h}" fill="${stroke}"/>`; return true; };
+    // the curve and its open arrow can also be 2 marks, one after the other
+    const joined = []; for (const q of marks) { const p = joined[joined.length - 1], j = p && p[0] === 'path' && q[0] === 'path' && col(p[2]) === col(q[2]) && !/M/.test(p[1].slice(1)) && !/[QACZHVhv]/.test(q[1]) && `${p[1]} ${q[1]}`; if (j && JUMP.test(j)) joined[joined.length - 1] = ['path', j, p[2]]; else joined.push(q); }
+    for (const q of joined) {
       const [t, a, b, c, d, e, z] = q; if (!/^(line|arrow|x|path)$/.test(t)) flush();
       if (t === 'ring' || t === 'oval') {
         const el = (s, w, o) => t === 'ring' ? `<rect x="${a}" y="${b}" width="${c}" height="${d}" rx="${Math.min(Math.min(c, d) / 3, 18 * u)}" fill="none" stroke="${s}" stroke-width="${w}"${o}/>` : `<ellipse cx="${a + c / 2}" cy="${b + d / 2}" rx="${c / 2}" ry="${d / 2}" fill="none" stroke="${s}" stroke-width="${w}"${o}/>`;
@@ -45,7 +57,7 @@
       else if (t === 'line') seg(`M${a} ${b}L${c} ${d}`, col(e), 5 * u);
       else if (t === 'arrow') { const A = Math.atan2(d - b, c - a), h = 14 * u; seg(`M${a} ${b}L${c} ${d}M${c - h * Math.cos(A - .5)} ${d - h * Math.sin(A - .5)}L${c} ${d}L${c - h * Math.cos(A + .5)} ${d - h * Math.sin(A + .5)}`, col(e), 5 * u); }
       else if (t === 'x') seg(`M${a} ${b}L${a + c} ${b + d}M${a + c} ${b}L${a} ${b + d}`, RED, 5 * u);
-      else if (t === 'path') seg(a, col(b), 6 * u);
+      else if (t === 'path') jump(a, col(b)) || seg(a, col(b), 6 * u);
     }
     flush(); return m;
   }
@@ -64,8 +76,8 @@
     const w = x1 - x0, h = y1 - y0; if (w < V[2] * 1.03 && h < V[3] * 1.03) return;
     const cs = getComputedStyle(v), W = n(cs.width), H = n(cs.height); if (!W || !H) return;
     const others = [...sec.querySelectorAll('.prompt, .jbox, .sbox, .spick, .sch, .sfrac, svg')].filter(e => !e.closest('.answer, .bar, button, .pm') && !v.contains(e) && !e.contains(v) && !(e.tagName === 'svg' && e.parentElement.closest('svg')));
-    // how much is off the slide or on top of something else
-    const clash = () => { const S = sec.getBoundingClientRect(), R = v.getBoundingClientRect(), off = q => Math.max(0, S.left - q.left) + Math.max(0, S.top - q.top) + Math.max(0, q.right - S.right) + Math.max(0, q.bottom - S.bottom); let t = off(R);
+    // how much is off the slide (or outside the problem's own area, so over the title bar) or on top of something else
+    const own = v.closest('.fillin'), clash = () => { const S = (own ? own.parentElement : sec).getBoundingClientRect(), R = v.getBoundingClientRect(), off = q => Math.max(0, S.left - q.left) + Math.max(0, S.top - q.top) + Math.max(0, q.right - S.right) + Math.max(0, q.bottom - S.bottom); let t = off(R);
       others.forEach(e => { const q = e.getBoundingClientRect(); if (!q.width) return; t += off(q); const i = Math.min(R.right, q.right) - Math.max(R.left, q.left), j = Math.min(R.bottom, q.bottom) - Math.max(R.top, q.top); if (i > 1 && j > 1) t += Math.min(i, j); }); return t; };
     const was = clash(), s = Math.min(W / V[2], H / V[3]), least = Math.min(W / w, H / h);
     v.setAttribute('viewBox', [x0, y0, w, h].map(q => Math.round(q * 100) / 100).join(' ')); v.style.maxWidth = v.style.maxHeight = 'none'; v.style.minWidth = v.style.minHeight = '0'; v.style.flex = 'none';
