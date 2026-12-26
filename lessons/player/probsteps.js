@@ -5274,11 +5274,20 @@
   }
   // the problem's number as the slide shows it
   function shortNum(it) { const e = it.el.querySelector('.num, .qn, .pnum'), m = e && /\d+/.exec(e.textContent) || /^[a-z]+-(\d+)$/.exec(it.q); return !m ? '' : e && m[1] === undefined ? m[0] : String(+m[1] + 1); }
+  // the part of the slide's room in sight: a slide that is zoomed in (Focus) runs on under the pens, the Guide and the bars, and the
+  // window with it, so its buttons were cut off (26 Dec)
+  function shortRoom(w) {
+    const V = { l: w.left + 4, t: w.top + 6, r: w.right - 4, b: w.bottom - 6 }, mid = (w.left + w.right) / 2;
+    ['apPen', 'apdeck'].forEach(id => { const e = document.getElementById(id), g = e && e.getBoundingClientRect(); if (!g || !g.width || g.height < w.height / 2 || g.width > w.width * .7 || getComputedStyle(e).visibility === 'hidden') return;
+      if ((g.left + g.right) / 2 < mid) V.l = Math.max(V.l, g.right + 4); else V.r = Math.min(V.r, g.left - 4); });
+    return V;
+  }
   // over the slide, so the Guide beside it stays in view; the sheet view and a very small slide keep the whole screen
   function shortPlace(st) {
     const sg = document.getElementById('stage'), r = sg && sg.getBoundingClientRect(), on = st.from !== 'sheet' && r && r.width > 560 && r.height > 320, s = st.pop.style;
     st.pop.classList.toggle('ps-short-full', !on);
-    if (on) { const wr = document.getElementById('wrap'), w = wr && wr.contains(sg) ? wr.getBoundingClientRect() : r, x = Math.max(4, r.left - 10), y = Math.max(4, Math.min(r.top - 10, w.top + 6)); [['left', x], ['top', y], ['right', Math.max(4, innerWidth - r.right - 10)], ['bottom', Math.max(4, innerHeight - Math.max(r.bottom + 10, w.bottom - 6))]].forEach(([k, v]) => { const p = Math.round(v) + 'px'; if (s[k] !== p) s.setProperty(k, p, 'important'); }); }
+    if (on) { const wr = document.getElementById('wrap'), w = wr && wr.contains(sg) ? wr.getBoundingClientRect() : r, V = shortRoom(w),
+        x = r.width > V.r - V.l ? V.l : Math.max(V.l, r.left - 10), y = Math.max(V.t, Math.min(r.top - 10, w.top + 6)), R = r.width > V.r - V.l ? V.r : Math.min(V.r, r.right + 10), B = Math.min(V.b, Math.max(r.bottom + 10, w.bottom - 6)); [['left', x], ['top', y], ['right', Math.max(4, innerWidth - R)], ['bottom', Math.max(4, innerHeight - B)]].forEach(([k, v]) => { const p = Math.round(v) + 'px'; if (s[k] !== p) s.setProperty(k, p, 'important'); }); }
     else { s.removeProperty('left'); s.removeProperty('right'); }
     const b = st.pop.getBoundingClientRect(), f = Math.max(15, Math.min(36, b.height / 25, b.width / 38)).toFixed(1) + 'px';
     if (st.box.style.getPropertyValue('--psf') !== f) { st.box.style.setProperty('--psf', f); shortFit(st); }

@@ -357,9 +357,10 @@
     // a tall picture (long division, times a 2-digit number): in a side panel its step card stands beside it, so it keeps the room's height
     // a short window (a tablet, a small laptop: the panel is under 500 px high): smaller words and buttons, or the step card beside the
     // picture when the panel is wide, so the picture keeps its room and never lies over the words (23 Dec)
-    const rh = ctx.root.clientHeight / zr, low = (ctx.mode === 'show' || !!ctx.tr) && !!ctx.dplan && !ctx.allOn && rw > 0 && rw < 860 && rh > 0 && rh < 500; ctx.root.classList.toggle('wy-low', low);
-    ctx.root.classList.toggle('wy-dmside', !!(def.dmBeside && (ctx.mode === 'show' || ctx.tr) && ctx.dplan && rw >= 600 && rw < 860 && def.dmBeside(ctx)) || low && !ctx.tr && rw >= 540 && rh < 440);
-    eqFit(ctx); wordsFit(ctx);
+    const all = !!ctx.allOn && ctx.mode === 'show' && !ctx.tr && !!ctx.dplan; ctx.root.classList.toggle('wy-all', all);
+    const rh = ctx.root.clientHeight / zr, low = (ctx.mode === 'show' || !!ctx.tr) && !!ctx.dplan && !all && rw > 0 && rw < 860 && rh > 0 && rh < 500; ctx.root.classList.toggle('wy-low', low);
+    ctx.root.classList.toggle('wy-dmside', !all && !!(def.dmBeside && (ctx.mode === 'show' || ctx.tr) && ctx.dplan && rw >= 600 && rw < 860 && def.dmBeside(ctx)) || low && !ctx.tr && rw >= 540 && rh < 440);
+    eqFit(ctx); wordsFit(ctx); allFit(ctx, all);
     if (!v.say.hidden || ctx.root.classList.contains('wy-sayon')) sayPlace(ctx);
     if (aw <= 0) return;
     if (ctx.v.bar.clientWidth !== ctx._bw) { ctx._bw = ctx.v.bar.clientWidth; barRow(ctx); }
@@ -375,11 +376,16 @@
     const wMin = ctx.minFs > 0 ? Math.min(aw, ctx.W * txtPx(ctx) / ctx.minFs) : 0;
     // a little under (up to 15%) still fits the room: text a touch smaller beats a scrolling picture. With A+ on, the
     // picture always keeps to its room (no scroll at A+ x2, tool audit item 18): its room grew instead
-    if (w < wMin * (def.fitAt || 0.85) && (ctx.z || 1) <= 1 && !low) w = wMin;
+    if (w < wMin * (def.fitAt || 0.85) && (ctx.z || 1) <= 1 && !low && !all) w = wMin;
     const want = Math.ceil((wMin ? Math.min(aw, wMin * 1.2) : Math.min(aw, w)) * ctx.H / ctx.W + headH);
     v.pic.style.width = Math.floor(w) + 'px'; v.pic.style.height = Math.floor(w * ctx.H / ctx.W + headH) + 'px';
     ctx.root.classList.toggle('wy-tall', w * ctx.H / ctx.W > ah + 2);
     ctx.wantPic = want;
+    // All steps under the picture: the lowest labels of some pictures hang under it (0 and 1 on the fraction lines), so the list starts lower
+    if (all && !ctx.root.classList.contains('wy-allside')) {
+      const end = v.pic.getBoundingClientRect().bottom, low2 = [...v.pic.querySelectorAll('svg text')].reduce((a, t) => Math.max(a, t.getBoundingClientRect().bottom), 0), hang = Math.round(clamp(low2 - end - 12, 0, 40));
+      if (Math.abs(hang - (ctx._hang || 0)) > 3) { ctx._hang = hang; v.host.style.marginBottom = hang ? hang + 'px' : ''; ctx._all = ''; allFit(ctx, true); }
+    } else if (ctx._hang && !all) { ctx._hang = 0; v.host.style.marginBottom = ''; }
     // the A+ band hears it: it takes the height its tool needs to be read without scrolling
     const p = ctx.win || ctx.root, wh = wantH(ctx);
     if (p && p.isConnected && (ctx._wh == null || Math.abs(wh - ctx._wh) > 4)) { ctx._wh = wh; p.dispatchEvent(new CustomEvent('wy-want', { bubbles: true })); }
@@ -1303,7 +1309,8 @@
     }
     if (ctx.allOn) {
       v.dm.innerHTML = `<ol class="dm-all">${st.list.map((x, k) => `<li><button type="button" data-dm="go" data-i="${k + 1}" class="${k + 1 === i ? 'on' : ''}${k + 1 === n ? ' ans' : ''}"><span class="dm-n">${k + 1}</span><span class="dm-t">${x.say}</span></button></li>`).join('')}</ol>` +
-        `<div class="dm-nav"><button type="button" class="dm-back" data-dm="allx" aria-label="Back to the step">${icon('back')}</button><span></span><button type="button" class="dm-next" data-dm="replay" aria-label="Show me again">${icon('reset')}</button></div>`;
+        `<div class="dm-nav"><button type="button" class="dm-back" data-dm="allx" aria-label="Back to one step at a time">${icon('back')}<span>One step</span></button><button type="button" class="dm-next" data-dm="replay" aria-label="Show me again">${icon('reset')}<span>Again</span></button></div>`;
+      fit(ctx);
       return;
     }
     const step = st.list[i - 1] || { say: '' }, [say, end] = endOf(step.say), asks = !!askH, last = i >= n && !st.wait && (st.why || !end), num = st.ask ? i + 1 : i;
@@ -1323,14 +1330,49 @@
   const WORDS = 30;
   function wordsFit(ctx) {
     const { dm, host } = ctx.v, c = dm.querySelector(':scope > .dm-card'), t = c && c.querySelector(':scope > .dm-t'); if (!t) return;
-    t.style.fontSize = ''; if (dm.hidden || !c.offsetHeight) return;
+    t.style.fontSize = c.style.maxHeight = c.style.overflowY = ''; if (dm.hidden || !c.offsetHeight) return;
     const over = e => Math.max(0, e.scrollHeight - e.clientHeight), wide = e => Math.max(0, e.scrollWidth - e.clientWidth);
     const at = () => [dm.offsetHeight, host.clientHeight], was = at(), base = Math.round(parseFloat(getComputedStyle(t).fontSize)), top = Math.round(WORDS * Math.max(1, ctx.z || 1));
+    // a long step in a short window: it scrolls inside its card, so the buttons stay in sight (26 Dec)
+    if (over(dm) > 1 && !ctx.tr) { c.style.maxHeight = Math.max(72, c.offsetHeight - over(dm)) + 'px'; c.style.overflowY = 'auto'; }
     if (over(dm) > 1 || over(c) > 1 || wide(c) > 1) return;
     const fits = px => { t.style.fontSize = px + 'px'; const now = at(); return Math.abs(now[0] - was[0]) < 1 && Math.abs(now[1] - was[1]) < 1 && over(dm) <= 1 && over(c) <= 1 && wide(c) <= 1 && wide(t) <= 1; };
     let lo = base, hi = top;
     while (lo < hi) { const m = Math.ceil((lo + hi) / 2); if (fits(m)) lo = m; else hi = m - 1; }
     t.style.fontSize = lo > base ? lo + 'px' : '';
+  }
+  /* All steps (Tim, 26 Dec: the picture lay over the steps and the buttons fell off the bottom): the picture, the list and the two
+     buttons share the room. The words start big and get smaller until every step shows; the list goes under the picture or beside it,
+     whichever leaves the bigger picture. When even small words do not fit, only the list scrolls. */
+  const ALL_PX = [22, 20, 18, 16, 15.9];      // the last one: the same words with less room around them (wy-alltight)
+  function allFit(ctx, all) {
+    const { dm, host } = ctx.v, r = ctx.root, main = host.parentNode, z = ctx.z || 1;
+    const set = (beside, px, pic) => { r.classList.toggle('wy-allside', beside); r.classList.toggle('wy-alltight', px < 16); r.style.setProperty('--allpx', Math.round(px * Math.max(1, z)) + 'px'); r.style.setProperty('--allpic', Math.round(pic) + 'px'); };
+    if (!all) { ctx._all = ''; r.classList.remove('wy-allside', 'wy-alltight'); return; }
+    const ol = dm.querySelector('.dm-all'), nav = dm.querySelector('.dm-nav'), cs = getComputedStyle(main);
+    const W = main.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight), H = main.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+    if (!ol || !nav || W <= 0 || H <= 0) return;
+    // chosen once for each room: a picture drawn to fit its room would change the choice again and again
+    const key = [Math.round(W), Math.round(H), z, ol.textContent.length].join('|'); if (ctx._all === key) return;
+    ctx._all = key;
+    const head = HH(ctx), ar = ctx.W > 0 && ctx.H > 0 ? ctx.W / ctx.H : 1.6, wOf = (w, h) => Math.max(0, Math.min(w, (h - head) * ar));
+    const stack = r.classList.contains('dmstack'), sides = !stack ? [true] : r.classList.contains('narrow') ? [false] : [false, true], best = wOf(W, H);
+    let pick = null;
+    for (const px of ALL_PX) {
+      for (const beside of sides) {
+        set(beside, px, 0);
+        const need = [...ol.children].reduce((a, li) => a + li.offsetHeight + 6, 0) + nav.offsetHeight + 16;
+        const pic = beside ? wOf(W - dm.offsetWidth - 14, H) : wOf(W, H - need - 16 - (ctx._hang || 0));
+        if (need <= H && pic >= best * 0.45 && (!pick || pic > pick.pic)) pick = { beside, px, pic };
+      }
+      if (pick) break;
+    }
+    if (!pick) {
+      const px = ALL_PX[ALL_PX.length - 1], under = wOf(W, H * 0.42);
+      set(true, px, 0); const by = sides.includes(true) ? wOf(W - dm.offsetWidth - 14, H) : 0;
+      pick = { beside: !sides.includes(false) || by >= under, px, pic: under };
+    }
+    set(pick.beside, pick.px, pick.beside ? 0 : H * 0.42 < pick.pic / ar + head ? H * 0.42 : pick.pic / ar + head);
   }
   // side panel, Show me: a long equation is written smaller so it stays on one line beside the switch
   function eqFit(ctx) {
@@ -1373,7 +1415,7 @@
     if (t === 'back') { if (st.why || st.ask) { clearPh(st); stopAnim(ctx); return ctx.draw(); } return goDemo(ctx, st.i - 1); }
     if (t === 'replay') { ctx.allOn = false; restore(ctx, JSON.parse(st.base)); st.i = 0; return goDemo(ctx, 1); }
     if (t === 'all') { ctx.allOn = true; return paintDemo(ctx); }
-    if (t === 'allx') { ctx.allOn = false; return paintDemo(ctx); }
+    if (t === 'allx') { ctx.allOn = false; paintDemo(ctx); return fit(ctx); }
     if (t === 'go') { ctx.allOn = false; return goDemo(ctx, +b.dataset.i); }
     if (t === 'opt' && ctx.dplan.opt) { const p = ctx.dplan; p.opt.set(!p.opt.on); const k = st.i; ctx.stp = null; replan(ctx); if (ctx.stp) goDemo(ctx, Math.min(k, ctx.stp.list.length)); else ctx.draw(); }
   }

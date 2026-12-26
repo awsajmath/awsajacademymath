@@ -730,7 +730,7 @@ html.dark .dm-card.ans, .wyt.dark .dm-card.ans { background: #17301f; }
 /* side panel, Show me: the equation, the switch, Feedback and More share one row (More used to drop to a row of its own, and
    the picture lost that height); a long equation is written smaller instead of on two lines (tk.js eqFit) */
 .wyt.dmstack.wy-dmon:not(.narrow) .wy-mrow { flex-wrap: nowrap; gap: 8px; padding: 6px 10px 2px 12px; }
-.wyt.dmstack.wy-dmon:not(.narrow) .wy-eqn { font-size: calc(32px * var(--z, 1) * var(--eqs, 1)); gap: 8px; flex-wrap: nowrap; white-space: nowrap; }
+.wyt.dmstack.wy-dmon:not(.narrow) .wy-eqn { font-size: calc(32px * var(--z, 1) * var(--eqs, 1)); gap: 8px; min-width: 0; flex-wrap: nowrap; white-space: nowrap; }
 .wyt.dmstack.wy-dmon:not(.narrow) .wy-eqn > * { flex: none; }
 .wyt.dmstack.wy-dmon:not(.narrow) .wy-mode button { padding: 6px 12px; }
 /* with the sister tool's button (Counters / Blocks) in the row too: the equation has the first row, the buttons the second */
@@ -916,3 +916,46 @@ html.dark .dm-card.ask, .wyt.dark .dm-card.ask, html[data-tk-theme="dark"] .dm-c
   html .wyt.wy-thin:not(.wy-dmon) .wy-bar :is(.wy-b, .wy-eye) { min-height: 46px; height: 46px; min-width: 46px; padding: 0 9px; border-radius: 14px; font-size: calc(16px * min(var(--z, 1), 1.15)); }
   html .wyt.wy-thin:not(.wy-dmon) .wy-bar > .wyfb { margin-left: 0; }
 }
+
+/* All steps (tk.js allFit): the picture, the list and the buttons share the room; only the list may scroll */
+.wyt.wy-all.wy-dmon > .wy-main { overflow: hidden; gap: 10px; }
+.wyt.wy-all.wy-dmon > .wy-main > .wy-host { flex: 1 1 0; min-height: var(--allpic, 0); }
+.wyt.wy-all.wy-dmon .wy-dm { display: flex; flex-direction: column; flex-wrap: nowrap; align-items: stretch; gap: 8px; min-height: 0; overflow: hidden; padding: 0 2px 2px; }
+.wyt.wy-all.wy-dmon .wy-dm .dm-all { order: 0; flex: 0 1 auto; min-height: 0; max-height: none; overflow: hidden auto; }
+.wyt.wy-all.wy-dmon .wy-dm .dm-all > li { flex: none; }
+.wyt.wy-all.wy-dmon .wy-dm .dm-all button { padding: 6px 10px; line-height: 1.25; }
+.wyt.wy-all.wy-dmon .wy-dm .dm-all .dm-t { min-width: 0; font-size: var(--allpx, 18px); overflow-wrap: anywhere; }
+.wyt.wy-all.wy-dmon .wy-dm .dm-nav { order: 1; flex: none; display: flex; flex-direction: row; justify-content: space-between; gap: 8px; margin: 0; }
+.wyt.wy-all.wy-dmon .wy-dm .dm-nav :is(.dm-back, .dm-next) { display: inline-flex; align-items: center; justify-content: center; gap: 6px; width: auto; height: 48px; min-height: 48px; padding: 0 18px 0 12px; border-radius: 24px; font: 700 18px var(--ui); white-space: nowrap; }
+.wyt.wy-all.wy-dmon .wy-dm .dm-nav :is(.dm-back, .dm-next) .ic { display: block; width: 22px; height: 22px; }
+.wyt.wy-all.wy-dmon .wy-dm .dm-nav .dm-back { color: var(--ink); }
+/* the list under the picture */
+.wyt.dmstack.wy-all:not(.wy-allside).wy-dmon > .wy-main { flex-direction: column; gap: 16px; }      /* a picture's lowest labels hang a little under it */
+.wyt.dmstack.wy-all:not(.wy-allside).wy-dmon .wy-dm { flex: 0 1 auto; width: auto !important; max-width: none; }
+/* the list beside the picture */
+.wyt.wy-all.wy-allside > .wy-main > .wy-host { margin-bottom: 0 !important; }
+.wyt.wy-all.wy-allside.wy-dmon > .wy-main { flex-direction: row; }
+.wyt.wy-all.wy-allside.wy-dmon .wy-dm { flex: none; width: 50% !important; max-width: 50%; }      /* !important: the Ten frame gives its card a width of its own */
+.wyt.wy-all.wy-allside:not(.dmstack).wy-dmon .wy-dm { width: 46% !important; max-width: 620px; }
+/* the sum and the switch share one row when they fit, so the steps keep the height */
+.wyt.dmstack.wy-all.wy-dmon .wy-mrow { gap: 6px 8px; padding: 4px 10px 2px 12px; min-height: 0; }
+.wyt.dmstack.wy-all.wy-dmon .wy-mrow:not(:has(.wy-parts, .wy-swap)) .wy-eqn { flex: 1 1 auto; min-width: 0; font-size: calc(28px * var(--z, 1) * var(--eqs, 1)); }
+.wyt.dmstack.wy-all.wy-dmon .wy-mrow .wy-eqn:empty { display: none; }
+.wyt.wy-all.wy-alltight.wy-dmon .wy-dm { gap: 5px; }
+.wyt.wy-all.wy-alltight.wy-dmon .wy-dm .dm-all { gap: 4px; }
+.wyt.wy-all.wy-alltight.wy-dmon .wy-dm .dm-all button { padding: 2px 8px; gap: 8px; line-height: 1.2; }
+.wyt.wy-all.wy-alltight.wy-dmon .wy-dm .dm-all .dm-n { width: 26px; height: 26px; font-size: 15px; }
+.wyt.wy-all.wy-alltight.wy-dmon .wy-dm .dm-all :is(.dm-whyl, .dm-echo) { margin-top: 3px; padding-top: 3px; }
+.wyt.wy-all.wy-alltight.wy-dmon .wy-dm .dm-nav :is(.dm-back, .dm-next) { height: 44px; min-height: 44px; }
+.wyt.dmstack.narrow.wy-all.wy-dmon .wy-mode button { padding: 6px 10px; font-size: 16px; min-height: 44px; }
+.wyt.dmstack.narrow.wy-all.wy-dmon .wy-mi { width: 44px; height: 44px; }
+.wyt.dmstack.wy-thin.wy-all.wy-dmon .wy-mrow { gap: 4px 5px; padding: 4px 6px 0; }
+.wyt.dmstack.wy-thin.wy-all.wy-dmon .wy-mrow:not(:has(.wy-parts, .wy-swap)) .wy-eqn { font-size: calc(22px * var(--z, 1)); gap: 3px 5px; max-width: 100%; }
+.wyt.dmstack.wy-thin.wy-all.wy-dmon .wy-mrow .wy-eqn :is(.eq-g, .eq-a, .eq-o) { padding: 0 7px; }
+.wyt.dmstack.wy-thin.wy-all.wy-dmon .wy-mode { padding: 2px; }
+.wyt.dmstack.wy-thin.wy-all.wy-dmon .wy-mode button { padding: 4px 8px; font-size: 15px; gap: 4px; }
+.wyt.dmstack.wy-thin.wy-all.wy-dmon .wy-mi { width: 40px; height: 40px; }
+/* the step card beside a tall picture: a long step scrolls inside its card, so Next step and All steps stay in sight */
+.wyt.dmstack.wy-dmside.wy-dmon:not(.wy-tr) .wy-dm { overflow: hidden; }
+.wyt.dmstack.wy-dmside.wy-dmon:not(.wy-tr) .wy-dm .dm-card { min-height: 0; overflow-y: auto; align-items: safe center; }
+.wyt.dmstack.wy-dmside.wy-dmon:not(.wy-tr) .wy-dm > :not(.dm-card) { flex: none; }
