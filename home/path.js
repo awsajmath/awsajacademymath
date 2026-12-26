@@ -42,6 +42,9 @@
     var next = step === 0 ? "Next: where we are in the year, then the strand assessment"
       : step === 5 ? "Next: a new domain. Back to step 2."
       : up ? "Next: " + up.name + " \u00b7 " + nice(up.date) : v.iv ? "Next: the strand retest and the domain assessment" : "Next: the unit and domain assessments";
+    // audit #42: a group with the one next step (home/nextstep.js) takes its step from there, so Your path cannot say something else
+    var one = window.AwsajNext && window.AwsajNext.pathOf(g);
+    if (one) return { step: one.step, next: one.title ? "Next: " + one.title : "", due: !!(one.r && one.r.date && one.r.date <= td && one.r.key), ended: false, ckey: ckey, left: left, later: false, todo: [], name: stepName(one.step, false, true), one: one.r };
     var todo = laterOf(g, A, s);
     return { step: step, next: next, due: due, ended: ended, ckey: ckey, left: left, later: todo.length > 0, todo: todo, name: stepName(step, ended, v.iv) };
   }

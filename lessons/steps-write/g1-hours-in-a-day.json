@@ -496,6 +496,6 @@
    "and 8 at night"
   ],
   "answer": "8 in the morning and 8 at night. For 12: noon and midnight.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? and ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? and ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["8 in the morning and ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["8 in the morning and ?"]}], [{"k": "own", "marks": [["line", 320.0, 134, 263.7083487540115, 166.50000000000003, "b"], ["line", 320.0, 134, 320.0, 32.599999999999994, "r"]]}, {"k": "eq", "rows": ["8 in the morning and 8 at night"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? and ?"]}]]], "write": [[{"k": "own", "marks": [["line", 320.0, 134, 263.7083487540115, 166.50000000000003, "b"], ["line", 320.0, 134, 320.0, 32.599999999999994, "r"]]}, {"k": "eq", "rows": ["? and ?"]}], [{"k": "own", "marks": [["line", 320.0, 134, 263.7083487540115, 166.50000000000003, "b"], ["line", 320.0, 134, 320.0, 32.599999999999994, "r"]]}, {"k": "eq", "rows": ["8 in the morning and ?"]}], [{"k": "own", "marks": [["line", 320.0, 134, 263.7083487540115, 166.50000000000003, "b"], ["line", 320.0, 134, 320.0, 32.599999999999994, "r"]]}, {"k": "eq", "rows": ["8 in the morning and ?"]}], [{"k": "own", "marks": [["line", 320.0, 134, 263.7083487540115, 166.50000000000003, "b"], ["line", 320.0, 134, 320.0, 32.599999999999994, "r"]]}, {"k": "eq", "rows": ["8 in the morning and 8 at night"]}]]}
  }
 }

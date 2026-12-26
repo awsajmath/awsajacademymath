@@ -515,7 +515,7 @@
    "4 + 3 = 7"
   ],
   "answer": "4 + 3 = 7 · 7 = 4 + 3. Check: both sentences use the same 3 numbers.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4 + 3 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["4 + 3 = ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["t", 320, 56, "7", "r", 48], ["t", 180, 196, "4", "r", 48], ["t", 460, 196, "3", "r", 48]]}, {"k": "eq", "rows": ["4 + 3 = 7", "7 = 4 + 3"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4 + 3 = ?"]}]]], "write": [[{"k": "own", "marks": [["t", 180, 196, "4", "r", 48], ["t", 460, 196, "3", "r", 48]]}, {"k": "eq", "rows": ["4 + 3 = ?"]}], [{"k": "own", "marks": [["t", 320, 56, "7", "r", 48], ["t", 180, 196, "4", "r", 48], ["t", 460, 196, "3", "r", 48]]}, {"k": "eq", "rows": ["4 + 3 = ?"]}], [{"k": "own", "marks": [["t", 320, 56, "7", "r", 48], ["t", 180, 196, "4", "r", 48], ["t", 460, 196, "3", "r", 48]]}, {"k": "eq", "rows": ["4 + 3 = ?"]}], [{"k": "own", "marks": [["t", 320, 56, "7", "r", 48], ["t", 180, 196, "4", "r", 48], ["t", 460, 196, "3", "r", 48]]}, {"k": "eq", "rows": ["4 + 3 = 7", "7 = 4 + 3"]}]]}
  },
  "youdo-7": {
   "goal": "We find: an answer that works.",

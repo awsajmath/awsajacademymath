@@ -210,7 +210,7 @@
    "Circle 4, 10 and 14."
   ],
   "answer": "Circle 4, 10 and 14. 4 is double 2. 10 is double 5. 14 is double 7.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 125.0, 1, 70, 86, "r"], ["ring", 365.0, 1, 70, 86, "r"], ["ring", 445.0, 1, 70, 86, "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 125.0, 1, 70, 86, "r"]]}, {"k": "own", "marks": [["ring", 125.0, 1, 70, 86, "r"], ["ring", 206.8, 1.8, 67.5, 85.2], ["ring", 286.7, 1.8, 67.5, 85.2]]}, {"k": "own", "marks": [["ring", 125.0, 1, 70, 86, "r"], ["ring", 365.0, 1, 70, 86, "r"], ["ring", 445.0, 1, 70, 86, "r"]]}, {"k": "own", "marks": [["ring", 125.0, 1, 70, 86, "r"], ["ring", 365.0, 1, 70, 86, "r"], ["ring", 445.0, 1, 70, 86, "r"]]}]}
  },
  "youdo-7": {
   "goal": "We find: how many cookies there were first.",

@@ -254,8 +254,8 @@
   function outside(d) {
     const c = P.nav.cur(); if (KEEP.has(c)) { left = c; return null; }
     const pt = partIdx(c), j = pt[pt.indexOf(c) + d]; if (j != null && !KEEP.has(j)) return j;
-    if (left < 0 || pt.some(i => KEEP.has(i))) return null;
-    return left;
+    if (pt.some(i => KEEP.has(i))) return null;
+    return KEEP.has(left) ? left : Math.min(...KEEP);   // no slide of this plan yet (3 groups picked on the exit ticket): its first one
   }
   function apply(jump) {
     compute();
@@ -782,6 +782,25 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
     const was = S.on, c = P.nav.cur(); if (n) setGroups(n); close(); S.on = true; save(); whoClose(); apply(false); if (P.nav.mode() !== 'slides') P.setMode('slides');
     if (KEEP.has(c)) left = c; else if (!was && KEEP.size) P.nav.go(Math.min(...KEEP));
   }
+  /* The end of a group's turn (second audit, 26 Dec: Next did nothing there, and the next group opened on the exit ticket).
+     endlesson.js shows the card; here: which group it is, its last slide, and the next group from slide 1. The number of turns
+     done is kept for this tab and lesson, so a lesson opened again for the next group knows its name. */
+  const TURNK = 'awsajShortTurn:' + SLUG, GN = i => 'Group ' + (G() === 3 ? 'ABC'[i] : i + 1);
+  const turnsDone = () => { try { const t = JSON.parse(sessionStorage.getItem(TURNK) || 'null'); return t && t.g === G() && t.d < G() ? t.d : 0; } catch (e) { return 0; } };
+  const setTurns = d => { try { sessionStorage.setItem(TURNK, JSON.stringify({ g: G(), d })); } catch (e) { } };
+  let turn = 0;
+  const atEnd = () => !!(S.on && KEEP.size > 1) && P.nav.cur() === Math.max(...KEEP);
+  function turnInfo() {
+    const last = turn >= G() - 1, more = LIVE.xp.length ? 'More practice' : 'the practice sheet', me = GN(turn);
+    return { name: me, next: last ? '' : GN(turn + 1), n: G(),
+      say: last ? (G() === 2 ? 'Both groups are done.' : 'All 3 groups are done.') : (S.opt === 'D' || S.opt === 'M' ? '' : me + ' now works alone: ' + (G() === 3 ? 'You Do 1, the exit ticket, then ' + more : more) + '.\n') + GN(turn + 1) + ' comes to you.' };
+  }
+  // the turn is over: remembered now, so that opening the lesson again starts the next group
+  const turnOver = () => setTurns(turn + 1);
+  function nextTurn(again) {
+    turn = again ? 0 : Math.min(turn + 1, G() - 1); setTurns(turn); if (P.nav.mode() !== 'slides') P.setMode('slides'); P.nav.go(Math.min(...KEEP));
+    const C = window.AwsajCoach; if (C && C.restartClock) C.restartClock();
+  }
   function setOpt(k) {
     if (!OPTS[k]) return;
     if (k === 'M' && !S.my) S.my = { name: '', grid: preset(S.opt === 'M' ? 'A' : S.opt, G(), liveRows()) };
@@ -791,7 +810,7 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
   const liveRows = () => rowsOf({ slug: SLUG, L, list: live(), C: classify(live()), lines: {} }, { slug: '', L: {}, C: { youdo: [] }, title: '' });
   // 2 or 3 groups; the Stations timer follows when it is not running (its groups and minutes)
   function setGroups(n) {
-    n = n === 3 ? 3 : 2; S.groups = n; save(); apply(false);
+    n = n === 3 ? 3 : 2; if (n !== S.groups) turn = 0; S.groups = n; save(); apply(false);
     const T = window.AwsajStationTimer;
     try { if (T && !T.state().run) { const o = T.opts(), want = n === 3 ? 13 : 20; if (o.groups !== n) T.setOpt('groups', n); if (T.opts().min !== want) T.setOpt('min', want); } } catch (e) { }
   }
@@ -917,7 +936,7 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
   }
 
   /* ------------------------------------------------------------------ start */
-  window.AwsajShort = { flat, on: () => !!(S.on && KEEP.size > 1), open, close, setOn, start, who, alone, groupMin: GMIN, min: MIN, setOpt, setGroups, groups: G, opt: () => S.opt, pos, plan: () => getPlan(),
+  window.AwsajShort = { flat, on: () => !!(S.on && KEEP.size > 1), open, close, setOn, start, who, alone, atEnd, turnInfo, turnOver, nextTurn, groupMin: GMIN, min: MIN, setOpt, setGroups, groups: G, opt: () => S.opt, pos, plan: () => getPlan(),
     grid: () => getPlan().then(p => p && p.grid), setCell, saveSetup, useSetup, setups: () => Object.keys(S.setups), setReached,
     homework: () => getPlan().then(p => p && homework(p)), printRows, setPrint, print, menu, keep: () => [...KEEP].sort((a, b) => a - b), segs: () => SEGS,
     // the Extra practice sheet (xpsheet.js): loads it and finds out if this lesson has one
@@ -928,5 +947,7 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
   (function wait() { if ($('#apNav') || $('#navPrint') || ++tries > 40) { apply(false); } else setTimeout(wait, 150); })();
   const mo = new MutationObserver(() => { if (S.on) { const c = P.nav.cur(); if (KEEP.has(c)) left = c; chip(); } });
   P.slides.forEach(s => mo.observe(s, { attributes: true, attributeFilter: ['class'] }));
-  if (askGroup && startOn) { save(); setTimeout(() => { if (P.nav.mode() !== 'slides') P.setMode('slides'); if (askN) setGroups(askN); }, 0); }   // #slides&group=3; an old group.html link comes in as #short
+  if (askGroup && startOn) { save(); setTimeout(() => { if (P.nav.mode() !== 'slides') P.setMode('slides'); if (askN) setGroups(askN);
+    // a Group link always starts on slide 1 (the lesson remembers its last slide: where the group before ended); a reload stays
+    if (!reloaded && KEEP.size > 1) { turn = turnsDone(); P.nav.go(Math.min(...KEEP)); } }, 0); }   // #slides&group=3; an old group.html link comes in as #short
 })();

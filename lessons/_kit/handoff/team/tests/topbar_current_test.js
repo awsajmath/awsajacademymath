@@ -13,7 +13,7 @@ const cur = p => p.evaluate(() => {
 });
 (async () => {
   const br = await chromium.launch(), ctx = await br.newContext({ viewport: { width: 1440, height: 900 } }), p = await ctx.newPage();
-  const app = async (route, pw) => { await p.goto(B + '/index.html'); await p.evaluate(([r, w]) => { localStorage.setItem('awsaj_route', r); localStorage.setItem('awsaj_pathway', w); }, [route, pw]); await p.reload(); await p.waitForSelector('#maTop'); await p.waitForTimeout(1500); return cur(p); };
+  const app = async (route, pw) => { await p.goto(B + '/index.html'); await p.waitForSelector('#maTop'); await p.waitForTimeout(500); await p.evaluate(([r, w]) => { localStorage.setItem('awsaj_route', r); localStorage.setItem('awsaj_pathway', w); }, [route, pw]); await p.reload(); await p.waitForSelector('#maTop'); await p.waitForTimeout(1500); return cur(p); };
   let r = await app('null', 'grade'); ok(r.current.length === 0 && r.black.length === 0, 'Home: nothing current, nothing black ' + JSON.stringify(r));
   r = await app('null', 'intervention'); ok(r.current.length === 0 && r.black.length === 0, 'Home (Intervention): nothing current ' + JSON.stringify(r));
   r = await app('{"p":"track"}', 'grade'); ok(r.current.join() === 'track' && r.black.length === 1 && /My Teaching/.test(r.black[0]), 'My Teaching: only My Teaching is black ' + JSON.stringify(r));

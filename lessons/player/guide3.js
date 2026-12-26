@@ -71,6 +71,7 @@
     return heads.length ? heads[Math.max(0, k)] || '' : (sl.dataset.sec || 'lesson') + ' (slide ' + (i + 1) + ')';
   }
   function matOf(h, label) {
+    const NN = window.AwsajNewNums; if (NN && NN.changedHere && slideMode() && (NN.changedHere() || label && NN.changed().some(q => ((window.LESSON.guideProblems || {})[q] || {}).label === label))) return '';   // new numbers: the lesson's counts do not fit
     if (label && MATS[label]) return MATS[label];
     if (slideMode()) return N().cur ? MATS[matKey(N().cur(), -1)] || '' : '';
     // the PDF view (coordinator for Tim, 11 Dec): the focused problem's slide from the lesson's problem map (nav.js toc),
@@ -195,6 +196,19 @@
     L.hand = true;
   }
 
+  // a problem with new numbers in the slide (newnums.js): its own lines; a slide with several problems and none picked: the
+  // list of answers with the new ones in place ("5: 40 · 6: 54 · 7: 3")
+  function newNums(L, h) {
+    const NN = window.AwsajNewNums; if (!NN || !NN.line || !slideMode() || !N().cur || !NN.changed().length) return;
+    const x = NN.line(h.multi && h.picked ? h.k : -1, h.multi); if (!x) return;
+    if (!x.parts) { Object.assign(L, x, { ok2: '', askFrom: 'hand', okFrom: 'hand', hand: true }); return; }
+    L.ask = x.ask; L.no = x.no; L.ok2 = '';
+    const bits = String(L.ok || '').split(/\s+·\s+/), cells = P.probs ? P.probs() : [];
+    x.parts.forEach(y => { const j = bits.findIndex(b => new RegExp('^(?:Box |Problem )?' + y.n + ':\\s').test(b)), c = cells.findIndex(e => txt(e.querySelector('.badge')) === y.n);
+      if (j >= 0) bits[j] = bits[j].replace(/:\s.*$/, ': ' + y.ok); else if (bits.length === cells.length && c >= 0) bits[c] = y.ok; });
+    L.ok = bits.join(' · ');
+  }
+
   /* ---------- the three lines ---------- */
   const CHECKING = /^(mark your (own )?work|check your answers|check each box|let.s check (our|your|each)|(?:tick|check(?: off)?) each answer you got)/i;
   const NO_FILL = /^(guesses without looking at the picture|answers without counting or checking|skips a step: read, circle, draw, write, solve)\.?$/i, ASK_FILL = /^what (is (the|your) answer( to problem \d+)?|do (you|we) do first)\?$/i;
@@ -245,6 +259,7 @@
     else if (H) { const lf = H.look_for || {};
       if (H.say) L.say = H.say; if (H.ask) { L.ask = H.ask; L.askFrom = 'hand'; }
       if (lf.right) { L.ok = lf.right; L.ok2 = ''; L.okFrom = 'hand'; } if (lf.mistake) L.no = lf.mistake; L.hand = true; }
+    newNums(L, h);
     ['say', 'ask', 'ok', 'ok2', 'no'].forEach(k => { L[k] = tidy(L[k]); });
     const bare = x => x.replace(/[“”"]/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
     if (L.ok2 && bare(L.ok2).includes(bare(L.ok))) { L.ok = L.ok2; L.ok2 = ''; }      // one ✓ when one line holds the other
@@ -606,6 +621,8 @@
     if (k === 'np') return items.length > 0;
     return items.some(it => it.els.some(e => txt(e) || (e.querySelector && e.querySelector('button, img, svg, ol, ul'))));
   }
+  // a line of the Guide as plain words: its tags out and its codes read, so "65 &gt; 25" is "65 > 25" (sayHtml writes the codes again)
+  const plain = x => { const t = document.createElement('textarea'); t.innerHTML = String(x || '').replace(/<[^>]+>/g, ''); return t.value; };
   function supLines(h, k) {             // the problem's ELL or Tier 2-3 line (nav.js .gsi items, or plain .gblk.k-acc)
     const sel = k === 'ell' ? '.gsi-ell .gsit' : '.gsi-tier2 .gsit';
     let items = h ? [...h.host.querySelectorAll(sel)].map(e => e.innerHTML) : [];
@@ -804,7 +821,7 @@
   // Class echo in the short view (Tim, 26 Dec: its words always show, with the answer, right after Look for): the script the
   // button puts on the board (stems.js), key idea line then answer line
   function mustEcho(h) {
-    const SS = window.AwsajStems, q = SS && SS.sayOf && SS.sayHtml ? SS.sayOf((supLines(h, 'ell')[0] || '').replace(/<[^>]+>/g, '')) : '';
+    const SS = window.AwsajStems, q = SS && SS.sayOf && SS.sayHtml ? SS.sayOf(plain(supLines(h, 'ell')[0])) : '';
     return q ? SS.sayHtml(q, true).split('<br>').filter(Boolean) : [];
   }
   // Look for beside the echo: the sentences the echo already says are left out ("4 bags of 5. ... Sara has 20 dates." is
@@ -956,7 +973,7 @@
     // Class echo (Tim, 11 Dec): it is on the slide (strip) or over the PDF (banner) by default; turned off in Settings,
     // it comes here instead, with a little switch to put it back on the slides
     if (SS && SS.sayOf && SS.say && !SS.say()) {
-      const q = SS.sayOf((supLines(h, 'ell')[0] || '').replace(/<[^>]+>/g, '')), shown = SS.ansShown(), sh = SS.sayHtml(q, shown);
+      const q = SS.sayOf(plain(supLines(h, 'ell')[0])), shown = SS.ansShown(), sh = SS.sayHtml(q, shown);
       if (q) { ssShown = q;
         html += `<div class="g3l g3-ss">${tag('Class echo')}` + (sh ? `<p>${sh}</p>` : '') +
           `<button type="button" class="g3-ss-sw" role="switch" aria-checked="false" onclick="window.AwsajStems.toggleSay()"><i></i>Show on the slides</button></div>`; }
@@ -1071,7 +1088,7 @@
   }); mo.observe($('guide'), { childList: true, subtree: true }); }
   document.addEventListener('click', e => {
     if (groupPick && !e.target.closest('.g3gpick, .g3chg')) { groupPick = false; sched(); } });
-  window.AwsajGuide3 = { sched, render, lines: made => { const gb = $('guideBody'), h = gb && target(gb); return h ? lines(h, made) : null; }, handReady: () => handDone,
+  window.AwsajGuide3 = { forget: q => { delete SG.cache[q]; if (SG.q === q) { SG.q = null; SG.info = null; SG.k = -1; } }, sched, render, lines: made => { const gb = $('guideBody'), h = gb && target(gb); return h ? lines(h, made) : null; }, handReady: () => handDone,
     SECS: SECS.map(s => s.slice()), SHOW_K, VIEW_K, view: () => isMust() ? 'must' : 'full', setView, show: showOn, setShow, up: isUp, pins: () => SECS.map(s => s[0]).filter(showOn),
     groups, setGroups, npOn, setNp, cvOn, setCv, hand: () => HAND,
     more: () => { render(); },                    // More help is always open (kept for older callers)
