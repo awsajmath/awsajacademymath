@@ -7,7 +7,7 @@ Each key word on a lesson's "Let's learn" slide and in the Support tab has a sou
 - `lessons/player/wordcards/audio.json` says which file goes with which word. A word that is not in it gets no button.
 
 ## The voices
-- English: Kokoro 82M, voice `af_heart` (woman), speed 0.9 to 0.95. Free, Apache 2.0.
+- English: Kokoro 82M, voice `af_heart` (woman), speed 0.9 to 0.95, played at 0.75 (hearit.js). Free, Apache 2.0.
 - Arabic: Supertonic 3, voice number 5 (man), made at speed 0.9 and then slowed to 0.75 with ffmpeg `rubberband=tempo=0.75:formant=preserved`, so the pitch stays the same (Tim, 25 Dec). Making it slow in the voice itself (speed 0.675) was clearly worse. Free, OpenRAIL-M.
 - Both run on the computer that makes the files. No text goes to a voice service.
 
