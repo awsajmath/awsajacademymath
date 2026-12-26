@@ -44,11 +44,13 @@ const HITS = () => {
       const redo = () => { const q = h.querySelector('.hear-pg'); if (q) q.remove(); d.querySelectorAll('.hk,.hkl').forEach(c => c.classList.remove('hk', 'hkl')); }, box = d.querySelector('[data-q="learn"] .words'); if (!box) return out;
       redo(); const H = box.offsetHeight; h.append(document.createElement('i')); for (let t = 0; t < 60 && !h.querySelector('.hear-pg'); t++) await wait(30);
       const L = [...box.querySelectorAll('.rule,.stem')], ps = [...h.querySelectorAll('.hear-ln')]; out.sh = L.length; out.got = ps.length; out.small = ps.filter(x => !x.classList.contains('hear-s0')).length + box.querySelectorAll('.hkl').length;
-      out.pover = hits(ps, box, '.none') + ps.filter(x => rc(x).right > rc(box).right + 1).length; out.pgrow = box.offsetHeight - H; return out;
+      out.pover = hits(ps, box, '.none') + ps.filter(x => rc(x).right > rc(box).right + 1).length; out.pgrow = box.offsetHeight - H;
+      const z = rc(d.querySelector('[data-q="learn"]')); out.pover += ps.filter(x => { const a = rc(x); return a.right > z.right - 36 && a.bottom > z.bottom - 36; }).length;      // the feedback button's corner
+      out.bad = [...h.querySelectorAll('.hear-p .hear-b')].filter(x => !Array.isArray(x._line) || x._line.length !== 5).length; return out;
       }, s));
     }
     T.slides++; T.lines += o.sl + o.ch; if (o.sh !== undefined) { T.sheets++; T.sheetLines += o.got; T.small += o.small; T.none += o.sh - o.got; }
-    const w = []; if (o.no.length) w.push('no button: ' + o.no.join(' | ')); if (o.grow) w.push(o.grow + ' off the slide'); if (o.over) w.push('buttons on words, slide ' + o.over); if (o.sh > o.got) w.push(`PDF view ${o.got} of ${o.sh} lines`); if (o.pover) w.push('buttons on words, PDF view ' + o.pover); if (o.pgrow > 0) w.push('box taller ' + o.pgrow);
+    const w = []; if (o.no.length) w.push('no button: ' + o.no.join(' | ')); if (o.grow) w.push(o.grow + ' off the slide'); if (o.over) w.push('buttons on words, slide ' + o.over); if (o.sh > o.got) w.push(`PDF view ${o.got} of ${o.sh} lines`); if (o.bad) w.push('PDF view buttons with no line ' + o.bad); if (o.pover) w.push('buttons on words, PDF view ' + o.pover); if (o.pgrow > 0) w.push('box taller ' + o.pgrow);
     if (w.length) ok(false, s + ': ' + w.join('; '));
   }
   console.log(JSON.stringify(T)); ok(T.lines > 0, `${S.length} lessons looked at`);

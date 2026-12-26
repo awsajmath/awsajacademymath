@@ -34,13 +34,24 @@ def key(s):
 
 def text(h, gap=""):
     h = re.sub(r"<(svg|style|script)\b.*?</\1>", "", BOX.sub("___", h), flags=re.S)
-    return re.sub(r"\s+", " ", html.unescape(re.sub("<[^>]+>", gap, h))).strip()
+    return re.sub(r"\s+", " ", html.unescape(re.sub("</?[a-zA-Z][^>]*>", gap, h))).strip()
+
+
+# signs the English voice skips or reads badly
+SIGNS = [(r"\(([<>≈+−×÷=])\)", ""), (r"\( ?\)", " the parentheses "), (r"\[ \]", " the square brackets "), (r"\{ \}", " the curly brackets "),
+         (r"([a-z]) ([←→↑↓↔↕])(?= *(?:[.,:]|$))", r"\1"), (r"[←↑↓] | → (?=right|up|down|left)", " "), (r"(?<=[\da-z)]) → (?=[\d(a-z])", " to "), (r"[←→↑↓↔↕]", " "),
+         (r"^< (?=means)", "The less than sign "), (r"^> (?=means)", "The greater than sign "), (r"^< (?=fewer|more)|^<:", "The less than sign: "), (r"^> (?=fewer|more)|^>:", "The greater than sign: "), (r"[:,]? <$", ": the less than sign"), (r"[:,]? >$", ": the greater than sign"),
+         (r"<, > or =", "the less than, greater than or equal sign"), (r" < ", " is less than "), (r"≈ means", "The wavy sign means"), (r"\bblank /(\d+)", r"blank over \1"), (r"\b1/ blank", "1 over blank"), (r"\bblank (10|100)(?= as | = )", r"blank over \1"), (r"Then …", "Then blank"),
+         (r"\. / ", ". Or: "), (r" / ", " or "), (r" ?…(?=\d)", " "), (r" … (?=\d)", ", and so on to "), (r" … (?=or)", " "), (r" … (?=[A-Z])", ", and so on. "), (r" …", ", and so on"), (r" · ", ", "), (r"\bcm²", "square centimeters"), (r"\bcm³", "cubic centimeters"), (r"\bm²", "square meters"), (r"\bm³", "cubic meters"),
+         (r"\b1 cubic centimeters", "1 cubic centimeter"), (r"  +", " "), (r"\bthe (?:the )+", "the "), (r" ([,.:])(?! ?\d)", r"\1"), (r"::", ":")]
 
 
 def speak(h):
     """for the computer's English voice: a fraction as 1 4 (wordproblem.js says 1 fourth), a blank as the word blank"""
-    t = re.sub(r"^(Rule|Say it): *", "", text(h, " ")).replace("“", "").replace("”", "").lstrip("= ")
-    return re.sub(r" +([.,?!:;)])(?! ?\d)", r"\1", re.sub(r" +", " ", re.sub(r"_+", " blank ", t))).strip()
+    t = re.sub(r"^(Rule|Say it): *", "", re.sub(r"\b0\.___|(?:^|(?<=is )|(?<=[+=] ))0\. ___", "0 point ___", text(h, " "))).replace("“", "").replace("”", "").replace("< or >", "the sign").lstrip("= ")
+    t = re.sub(r" +([.,?!:;)])(?! ?\d)", r"\1", re.sub(r" +", " ", re.sub(r"_+", " blank ", t))).strip()
+    for x, y in SIGNS: t = re.sub(x, y, t)
+    return t.strip()
 
 
 def lines(slug):

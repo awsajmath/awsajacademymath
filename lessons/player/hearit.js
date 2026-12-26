@@ -108,7 +108,9 @@ body.fill .fillin.fillearn.learntop .chip>b:first-child:has(+.hear-b){display:in
       s.top = Math.min(innerHeight, r.bottom) - bar.offsetHeight - 8 + 'px';
     }
   }
-  const voiced = () => !!(VO().voice && VO().voice()), voices = () => { const no = !voiced(); document.querySelectorAll('.hear-b[data-line="en"]').forEach(b => { b.hidden = no; }); };
+  let mute = null;
+  const voiced = () => !!(VO().voice && VO().voice()), voices = () => { const no = !voiced(); document.querySelectorAll('.hear-b[data-line="en"]').forEach(b => { b.hidden = no; });
+    if (no !== mute) { mute = no; document.querySelectorAll('.hear-pg').forEach(x => { x.remove(); }); pages(); } };      // with one button there is room for its whole name
   function tap(b) {
     if (b === onB) { stop(); hide(); return; }
     const lang = b.dataset.hear || b.dataset.line, l = b._line; hide();
@@ -155,7 +157,7 @@ body.fill .fillin.fillearn.learntop .chip>b:first-child:has(+.hear-b){display:in
       const d = f.contentDocument, pg = f.parentElement, box = d && d.readyState === 'complete' && d.querySelector('[data-q="learn"]'); if (!box || !f.offsetWidth) return;
       let lay = pg.querySelector(':scope > .hear-pg'); if (lay && lay._d === d) return;
       if (d.fonts.status !== 'loaded') { d.fonts.ready.then(pages); return; }      // the words' own letters first: another font is wider
-      if (lay) lay.remove();
+      if (lay) lay.remove(); d.querySelectorAll('.hk,.hkl').forEach(c => c.classList.remove('hk', 'hkl'));
       lay = document.createElement('div'); lay.className = 'hear-pg'; lay._d = d;
       const W = f.offsetWidth, H = f.offsetHeight, st = d.createElement('style');
       st.textContent = '@media screen{.chip.hk{box-sizing:border-box;padding-right:var(--hear-r)!important;font-size:calc(var(--hear-fs) * var(--hear-k))!important}.hkl{font-size:calc(var(--hear-fs) * var(--hear-k))!important}}'; d.head.append(st);      // the printed page stays as it was
@@ -175,17 +177,18 @@ body.fill .fillin.fillearn.learntop .chip>b:first-child:has(+.hear-b){display:in
         const r = c.getBoundingClientRect(), p = document.createElement('div'); p.className = 'hear-p hear-s' + size;
         p.style.setProperty('--bh', Math.min(3.8, (size === 3 ? (r.height - 9) / 2 : r.height - 6) / W * 100) + 'cqw');      // inside the line's box, also one above the other
         p.style.right = (W - r.right + 8) / W * 100 + '%'; p.style.top = (r.top + r.height / 2) / H * 100 + '%';
-        [['en', w, ['English', 'EN', '', '']], ['ar', ar, ['العربية', 'ع', '', '']]].forEach(([l, x, n]) => { if (x) { const b = button(l, x.textContent); b.dataset.l = n[size]; b._line = l; p.append(b); } });
+        [['en', w, ['English', 'EN', '', '']], ['ar', ar, ['العربية', 'ع', '', '']]].forEach(([g, x, n]) => { if (x) { const b = button(g, x.textContent); b.dataset.l = n[size]; b._line = l; p.append(b); } });
         lay.append(p);
       });
       // the Rule and the Say it: the pair goes after the last word; shorter names, then smaller words, where the last line has no room
       if (words) words.querySelectorAll('.rule,.stem').forEach(c => {
-        const l = lineOf(c); if (!l) return; const fs = parseFloat(getComputedStyle(c).fontSize), end = c.getBoundingClientRect().right;
+        const l = lineOf(c); if (!l) return; const fs = parseFloat(getComputedStyle(c).fontSize), right = c.getBoundingClientRect().right, q = box.getBoundingClientRect(), wide = voiced() ? [196, 122, 74] : [104, 66, 44];
+        const end = at => (at.m > q.bottom - 44 ? Math.min(right, q.right - 38) : right);      // the page's feedback button sits in the corner of the box
         const last = () => { const g = d.createRange(); g.selectNodeContents(c); const q = [...g.getClientRects()].filter(r => r.width > 1), z = q[q.length - 1]; return z && { r: Math.max(...q.filter(r => r.bottom > z.top + 3).map(r => r.right)), m: (z.top + z.bottom) / 2, h: z.height }; };
         let at = null, size = 0;
         find: for (const k of [1, .96, .92, .88, .84, .8]) {
           if (k < 1) { c.style.setProperty('--hear-fs', fs + 'px'); c.style.setProperty('--hear-k', k); c.classList.add('hkl'); if (words.offsetHeight > h) continue; }
-          for (size = 0; size < 3; size++) { at = last(); if (at && at.r + [196, 122, 74][size] < end) break find; } at = null;
+          for (size = 0; size < 3; size++) { at = last(); if (at && at.r + wide[size] < end(at)) break find; } at = null;
         }
         if (!at) { c.classList.remove('hkl'); return; }
         const p = document.createElement('div'), what = c.classList.contains('rule') ? 'Rule' : 'Say it'; p.className = 'hear-p hear-ln hear-s' + size;
@@ -205,7 +208,7 @@ body.fill .fillin.fillearn.learntop .chip>b:first-child:has(+.hear-b){display:in
   window.addEventListener('keydown', e => { if (mine(e) && (e.key === ' ' || e.key === 'Enter')) e.stopPropagation(); }, true);
   const get = f => fetch(f).then(r => (r.ok ? r.json() : {})).catch(() => ({}));
   A.ready = Promise.all([fetch(DIR + 'audio.json').then(r => (r.ok ? r.json() : D)), get(LDIR + 'index.json').then(x => (x[slug] ? get(LDIR + x[slug] + '.json').then(q => Object.assign(q, { _pack: x[slug] })) : {}))]).then(([d, q]) => {
-    D = d; N = q; slides(); lists(); pages();
+    D = d; N = q; mute = !voiced(); slides(); lists(); pages();
     document.addEventListener('load', e => { if (e.target.classList && e.target.classList.contains('hframe')) pages(); }, true);
     // a Learn slide that is already open is laid out again, so its picture keeps clear of the wider lines
     const on = stage.querySelector('section.on[data-sec="Learn"]'), nav = window.AwsajPlayer && window.AwsajPlayer.nav;

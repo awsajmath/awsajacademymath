@@ -7031,7 +7031,7 @@
   "ar": "الجهة الأثقل تنزل. الجهة الأخف ترتفع. إذا كانت الجهتان مستويتين فالكتلة نفسها.",
   "say": "الجهة الأثقل تنزل. الجهة الأخف ترتفع. إذا كانت الجهتان مستويتين فالكتلة نفسها."
  },
- "Rule: Compare the whole side, not one number. The open side of faces the greater side.": {
+ "Rule: Compare the whole side, not one number. The open side of < or > faces the greater side.": {
   "ar": "نقارن الجهة كلها، وليس عددا واحدا. الجهة المفتوحة من العلامة تكون نحو الأكبر.",
   "say": "نقارن الجهة كلها، وليس عددا واحدا. الجهة المفتوحة من العلامة تكون نحو الأكبر."
  },
