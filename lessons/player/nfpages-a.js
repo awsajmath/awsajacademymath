@@ -95,7 +95,7 @@
     build(ctx, K) {
       const pl = ctx.pl, pools = pl.pools.map(p => p.facts);
       let list = take(K, ctx, pools, pl.n);
-      if (!ctx.opt.order && pools.length > 1) list = K.shuffle(list, ctx.r);
+      if (!ctx.opt.order && pools.length > 1) list = K.parted(K.shuffle(list, ctx.r));
       // a long skill name stays in its pill: three title lines would push the grid off the page
       const t = title1(ctx), rh = Math.min((pl.unit + .5) * 1.25, (K.BODY - 17) / pl.rows);
       const bar = '<div class="sprintbar"><span>I got to number <i class="ln"></i></span><span>Right: <i class="ln"></i></span><span>My best so far: <i class="ln"></i></span></div>';
@@ -160,8 +160,8 @@
         const by = new Map(); pools[0].facts.forEach(f => { const k = f.s || word(f); if (!by.has(k)) by.set(k, []); by.get(k).push(f); });
         if (by.size > 1) pools = [...by.values()].map(fs => ({ i: 0, name: pools[0].name, level: pools[0].level, facts: fs }));
       }
-      const n = Math.min(20, K.capOf(pools.flatMap(p => p.facts))), hn = Math.ceil(n / 2);
-      return { ok: true, n, half: hn, pools, short: n < 20, note: n < 20 ? short(n / K.REP, n) : '' };
+      const n = Math.min(20, K.capOf(pools.flatMap(p => p.facts)) / (opt.even ? K.REP : 1)), hn = Math.ceil(n / 2);
+      return { ok: true, n, half: hn, pools, short: n < 20, note: n < 20 ? opt.even ? 'Short ladder: these picks have ' + n + ' different facts, one for each step.' : short(n / K.REP, n) : '' };
     },
     build(ctx, K) {
       const pl = ctx.pl, pools = pl.pools.map(p => p.facts);
@@ -212,9 +212,9 @@
     build(ctx, K) {
       const pl = ctx.pl, pools = pl.pools.map(p => p.facts);
       let list = take(K, ctx, pools, pl.n);
-      if (!ctx.opt.order && pools.length > 1) list = K.shuffle(list, ctx.r);
+      if (!ctx.opt.order && pools.length > 1) list = K.parted(K.shuffle(list, ctx.r));
       const t = title1(ctx), rows = Math.ceil(pl.n / pl.cols);
-      const o = { title: 'Homework mix', instr: 'Try all ' + pl.n + '. No timer. ' + K.writeWhat(list).replace('Solve. ', ''), foot: 'Homework mix', time: '', tags: shortTags(ctx, 2), npages: 1 };
+      const o = { title: 'Homework mix', instr: 'Try all ' + list.length + '. No timer. ' + K.writeWhat(list).replace('Solve. ', ''), foot: 'Homework mix', time: '', tags: shortTags(ctx, 2), npages: 1 };
       if (t) o.title = 'Homework: ' + t;
       const half = key => `<div class="half">${K.head(o, key)}${K.grid(pl.cols, list.map((f, i) => K.cell(i + 1, inn(f, key, K))), Array(rows).fill('1fr'), 'hw', true)}${ctx.opt.fold && !key ? `<div class="fold"><span class="fl">Fold this strip under, then check your answers</span><div class="fa">${list.map((f, i) => `<span><b>${i + 1}</b> ${K.esc(f.a)}</span>`).join('')}</div></div>` : ''}<div class="adult"><div>${key ? '' : 'An adult at home saw this: <i class="ln"></i>'}</div><span>Number Fluency · code ${K.esc(o.code)}${key ? ' · answer key' : ''}</span></div></div>`;
       return {

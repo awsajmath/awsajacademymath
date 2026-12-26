@@ -70,7 +70,6 @@ window.AwsajToolsOff = {
 "g4-multiply-a-2-digit-number-by-a-2-digit-number": {"1b34u0f":[0]},
 "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places": {"1lgejzs":[0]},
 "g4-percentages-as-fractions": {"w0qmk6":[0],"w0v8n0":[0]},
-"g4-thousandths-as-decimals": {"qx8jio":[1]},
 "g4-understand-negative-numbers": {"1jzhdnb":[0]},
 "g4-understand-percentages": {"196ji8f":[0,2]},
 "g5-compare-and-order-numerator": {"1w2lvo1":[0,1,2]},

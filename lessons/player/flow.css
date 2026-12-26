@@ -46,6 +46,7 @@ html.ly44 .fl-end .fe-ck svg{width:28px;height:28px}
 html.ly44 .fl-end .fe-meta{font:600 14px/1.3 Lexend,sans-serif;color:#E9DFC9}
 html.ly44 .fl-end .fe-x{position:absolute;top:12px;right:14px;z-index:1;display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 12px;border:2px solid #F6EEDC;border-radius:8px;background:transparent;color:#fff;font:700 14px Archivo,Lexend,sans-serif;cursor:pointer}
 html.ly44 .fl-end .fe-x svg{width:18px;height:18px}
+html.ly44 .fl-end .fe-grp{max-width:760px}html.ly44 .fl-end .fe-gsay{margin:6px 0;font:600 22px/1.4 Lexend,sans-serif}html.ly44 .fl-end .fe-grp .fe-not{padding:0 22px}
 html.ly44 .fl-end .fe-mark{display:flex;gap:10px;margin-top:4px}
 html.ly44 .fl-end .fe-gold{flex:1;display:flex;align-items:center;justify-content:center;gap:10px;min-height:64px;padding:6px 18px;border:3px solid #1A1614;border-radius:10px;background:#F6C96A;color:#1A1614;
   font:800 24px/1.1 Archivo,Lexend,sans-serif;box-shadow:5px 5px 0 #1A1614;cursor:pointer}

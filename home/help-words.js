@@ -7,7 +7,7 @@
      player                 true: only in the lesson player; false: only on the website pages; left out: both
      on                     selectors (the area is on the screen when one is), or (find, page) => true/false; page: the last words of the "You are here" line
      see                    Show me this page: [title, words, selectors]
-     jobs                   How do I...: [question, [[words, selectors, 'press' | 'go']]]
+     jobs                   How do I...: [question, [[words, selectors, 'press' | 'go']]]; the steps can be (find) => steps when they depend on the page
                             press: the teacher presses the lit button; go: that press opens another page and Help goes on there
    Selectors: a string or a list (the first one on the screen is lit); "css :: words" also needs those words in it.
    *word* is bold. TOOLS: what each lesson tool is for. CURR: the curriculum story (6 steps) and its map.
@@ -72,6 +72,8 @@ window.AwsajHelpWords = (() => {
       see: [['The unit', 'Show it to the class. Say what you learned and what comes next.', ['.wwb', '.wwb-n']], ['Close', 'Go back to the slide.', '.wwb-x']] },
     { id: 'board', kind: 'window', name: 'Board', player: true, on: '.bd-top', about: 'A blank whiteboard. Your slide stays as you left it.',
       see: [['The board', 'Write with the pens. Add pages when you need more room.', ['.bd-top']]] },
+    { id: 'groupend', kind: 'window', name: 'End of a group', player: true, on: '.fe-grp', about: 'One group has finished its slides. Start the next group from slide 1.',
+      see: [['The next group', 'Goes back to slide 1. The lesson clock starts again at 0.', ['.fe-grp .fe-gold']], ['The other button', '*Finish the lesson* shows homework and the next lesson.', '.fe-grp .fe-not'], ['Close', 'Go back to the slide.', '.fe-grp .fe-x']] },
     { id: 'finish', kind: 'window', name: 'End of the lesson', player: true, on: ['.fe-x[data-fe=close]', '#flEnd'], about: 'What to do after the lesson: corrections, homework and the next lesson.',
       see: [['Exit ticket corrections', 'Common wrong answers, and a 5 minute reteach for tomorrow.', ['#flEnd .fe-t.tm button', '#flEnd']], ['Homework', 'Print the homework sheet, or show Extra Practice.', ['#flEnd [data-fe=hw]', '#flEnd']], ['Go back', 'Press *Back* to go to your page. Then mark the lesson *Taught* in My Teaching.', ['#flEnd [data-fe=back]', '#flEnd']]],
       jobs: [['Go back to the slides', [['Press *Close*.', '#flEnd [data-fe=close]', 'press']]]] },
@@ -196,7 +198,10 @@ window.AwsajHelpWords = (() => {
     { id: 'home', name: 'Home', player: false, on: '#hm2Row', about: 'Start here. Your groups for today, the grades and the strands.',
       see: [['Your groups today', 'Today’s lesson and the next assessment for each group.', ['#hm2Row', '#hm2Groups']], ['Grade level', 'Most groups. Tap your grade to see its lessons.', ['#maTiles', '#maTop [data-top-pathway=grade]']], ['Intervention', IVRULE, ['#maStrands', '#hm2Iv', '#maTop [data-top-pathway=intervention]']], ['My Teaching', 'Your groups, week by week.', top.track], ['Assessments', 'Every assessment, by grade or by strand.', top.assess], ['Number Fluency', 'Fast facts, 2 minutes a day.', top.fluency]],
       jobs: [
-        ['Set up my groups', [['Press here. It takes 4 short steps.', ['[data-act=setup2]', '[data-act=mygroups]', '#hm2Row button'], 'press'], ['Type your name and tap your grade. Then follow the steps.', '[data-hm2-setup]']]],
+        ['Set up my groups', find => find(['[data-act=opengroups]', '[data-act=mygroups]']) && !find(['[data-act=makegroups]', '[data-act=makegroups2]'])
+          // groups are there: open them, then change them
+          ? (find('[data-act=mygroups]') ? [] : [['You have groups. Press *Open Your groups* to see them.', '[data-act=opengroups]', 'press']]).concat([['Press *Change my groups*.', '[data-act=mygroups]', 'press'], ['Change a name, a pathway or a starting place. You can add a group here too.', '[data-hm2-setup]']])
+          : [['Press here. It takes 4 short steps.', ['[data-act=setup2]', '[data-act=makegroups]', '[data-act=makegroups2]'], 'press'], ['Follow the steps in this window. You can change everything later.', '[data-hm2-setup]']]],
         ['Find a lesson', [['Tap your grade.', ['#maTiles [data-tile]', '#maTop [data-grade]'], 'press'], ['Pick a domain and a unit.', ['.pc-rw.do', '.pc-poster']], ['Press *Slides* on a lesson’s row.', '.ll-b.pri']]],
         ['Find an assessment', [['Press *Assessments*.', top.assess, 'press'], ['Tap your grade.', '[data-al-grade]', 'press'], ['Look for *Required* first. Press *Paper* to print.', ['.ab3', '.al-row']]]],
         ['Run Number Fluency', [['Press *Number Fluency*.', top.fluency, 'press']]]] },
