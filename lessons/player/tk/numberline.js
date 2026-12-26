@@ -773,6 +773,7 @@
     if (!(v >= a && v <= z)) return null;
     const near = lo ? a : z, d = +Math.abs(v - (m === 'near' ? near : h)).toFixed(6), nm = (S, x) => { S.names = Object.assign({}, S.names, { [key(x)]: F(x) }); if (S.hide) delete S.hide[key(x)]; };
     const quarter = Math.abs(v - near) < (z - a) / 8 ? `very close to ${F(near)}` : Math.abs(v - h) < (z - a) / 8 ? `just ${lo ? 'before' : 'after'} halfway` : `${lo ? 'before' : 'after'} halfway, between ${F(Math.min(h, near))} and ${F(Math.max(h, near))}`;
+    if (m === 'near' && !d) return null;      // the number stands on a mark: nothing is closer
     const steps = [
       { say: `The line goes from ${SP('o', F(a))} to ${SP('o', F(z))}.`, run: S => { S.marks = []; [a, z].forEach(x => { nm(S, x); S.col['v' + key(x)] = C_P[0]; }); } },
       { say: `Halfway is ${SP('g', F(h))}.`, run: S => { nm(S, h); S.col['v' + key(h)] = C_P[1]; S.marker = h; } },

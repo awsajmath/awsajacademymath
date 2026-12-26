@@ -136,6 +136,7 @@
   function demo(ctx) {
     const T = ctx.loaded && ctx.loaded._p, esc = TK.util.esc; if (!T) return null; const S0 = JSON.parse(ctx.start), y = x => `<span class="dm-y">${esc(fmt(x))}</span>`, a_ = x => `<span class="dm-a">${esc(typeof x === 'number' ? fmt(x) : x)}</span>`, o = x => `<span class="dm-o">${esc(typeof x === 'number' ? fmt(x) : x)}</span>`, b = x => `<b>${esc(typeof x === 'number' ? fmt(x) : x)}</b>`;
     const rows = [], add = (say, V) => rows.push({ say, V }), fin = (say, why, echo, V) => rows.push({ say: say + TK.EQ.end(why, echo), V }); let eq = null, hint = '';
+    if (T.E) T.E = T.E.map((x, i) => i !== 3 && typeof x === 'number' && x < 0 ? fmt(x) : x);      // −3, not -3
     if (T.E) { const [p, op, q, miss, r] = T.E, k = miss >= 0 ? T.d : r; eq = done => (miss === 0 ? TK.EQ.a(k, done) : TK.EQ.g(p)) + TK.EQ.op(op) + (miss === 1 ? TK.EQ.a(k, done) : TK.EQ.g(q)) + '<span class="eq-op">=</span>' + (miss >= 0 ? TK.EQ.g(r) : TK.EQ.a(r, done)); }
     const ones = (a, c, lab) => { const l = [], d = Math.sign(c - a); for (let i = 0; i < Math.abs(c - a); i++) l.push([a + d * i, a + d * (i + 1), lab ? String(i + 1) : '', O]); return l; };
     if (T.kind === 'hop') {

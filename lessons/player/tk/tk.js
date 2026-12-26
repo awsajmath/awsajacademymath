@@ -958,7 +958,7 @@
     if (P.length > 1 && P.length <= 8 && P.every(Boolean) && P.every(p => W.replace(/\s/g, '').includes((p[1] + p[3]).replace(/\s/g, '')))) return P.map(p => ({ x: p[1] + ' ' + p[3], t: p[1] + ' ' + p[3], n: [parseNum(p[1]), parseNum(p[3])], v: [], sg: p[2], a: p[1] + ' ' + p[2] + ' ' + p[3], lead: 'Write <, > or =.' }));
     return null;
   }
-  const planText = p => { const d = document.createElement('div'); let e = ''; try { e = p.eq ? p.eq(true) || '' : ''; } catch (x) { /* */ } d.innerHTML = p.steps.map(x => '<p>' + x.say + ' </p>').join('') + '<p>' + e + '</p>'; d.querySelectorAll('.fr, .frac, .sfrac').forEach(f => { const c = [...f.children].map(x => x.textContent.trim()).filter(Boolean); if (c.length >= 2) f.textContent = ' ' + c[0] + '/' + c[c.length - 1] + ' '; }); d.querySelectorAll('span, b').forEach(x => x.after(' ')); return d.textContent.replace(/\s+/g, ' '); };
+  const planText = p => { const d = document.createElement('div'); let e = ''; try { e = p.eq ? p.eq(true) || '' : ''; } catch (x) { /* */ } d.innerHTML = p.steps.map(x => '<p>' + x.say + ' </p>').join('') + '<p>' + e + '</p>'; d.querySelectorAll('br').forEach(x => x.replaceWith(' ')); d.querySelectorAll('.fr, .frac, .sfrac').forEach(f => { const c = [...f.children].map(x => x.textContent.trim()).filter(Boolean); if (c.length >= 2) f.textContent = ' ' + c[0] + '/' + c[c.length - 1] + ' '; }); d.querySelectorAll('span, b').forEach(x => x.after(' ')); return d.textContent.replace(/\s+/g, ' '); };
   // the plan shows the part's own sum ("8 + 5", or the same numbers the other way round), not another sum with the same answer
   const planShows = (p, o) => {
     if (/[/?]/.test(o.x) || !new RegExp('^' + PX + '$').test(o.x)) return true;
@@ -1040,7 +1040,7 @@
     const el = probEl(); if (!el) return null;
     const words = textOf(el, false, true), work = probWork(el), L = partList(words, work);
     // the parts written by hand for this problem (ownparts.js)
-    const mine = window.AwsajOwnParts && window.AwsajOwnParts.of(probKey(), ctx.def.key, work, words); if (mine) { const r = fitParts(ctx, null, mine); if (r) return r; }
+    const mine = window.AwsajOwnParts && window.AwsajOwnParts.of(probKey(), ctx.key, work, words, ctx.def.key); if (mine) { const r = fitParts(ctx, null, mine); if (r) return r; }
     // (the counting tools read the whole slide, so they are asked once more with each part's own words only)
     if (L) { const r = fitParts(ctx, own, L) || fitParts(ctx, own, L.map(o => Object.assign({}, o, { pw: 1 }))); if (r) return r; }
     // a Mastery Practice story this tool cannot read ("Hamad walks 2/5 km each day for 3 days"): it works through the problem's

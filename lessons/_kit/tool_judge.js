@@ -60,6 +60,8 @@ function judge(p, tool) {
   core = core.replace(/(?:the )?\d+(?:st|nd|rd|th) mark(?: (?:after|before) \d+)?|\b\d+ marks? (?:after|before) \d+/gi, ' ').replace(/\b(next|last|first|missing) \d (numbers|times|terms)\b/gi, '$1 $2').replace(/(\d tens?(?: and)?) 0 ones/g, '$1').replace(/\s+/g, ' ').trim();
   // "How many?  2 tens and 8 ones is 28": the 28 is asked for, unless the problem talks about tens
   if (!/\btens?\b/i.test(p.words || p.text || '')) core = core.replace(/^\d+ tens?(?: and \d+ ones?)? (?:is|are|make) (?=\d+\.?$)/i, '');
+  // "the 3rd coin (1 dh)": which one it is, not a number to say
+  core = core.replace(/\b(the )\d+(?:st|nd|rd|th) (?=[a-z])/gi, '$1');
   // half past 10 is 10:30
   { const h = core.match(/^half past (\d+); \1:30\.?$/i); if (h) core = 'half past ' + h[1]; }
   // the jumps on the way ("−20 to 508 · −40 to 468 · 468"): the answer is the last number
@@ -94,7 +96,8 @@ function judge(p, tool) {
     const L = asked(key0); return !L.length || L.some(x => has(E, x) && !has(given, x)) || content(key0).some(w => content(ends).includes(w) && !/^\d/.test(w)) && !L.length ? { is: 'fits', why: '' } : { is: 'read', why: 'the answer is open: any right answer' };
   }
   if (/\bor\b/.test(core) && /\d/.test(core)) {
-    const ways = core.split(/\bor\b/).map(x => asked(x).filter(n => !has(given, n))).filter(x => x.length); if (ways.some(w => w.every(x => has(N, x)))) return { is: 'fits', why: '' };
+    // "8 × 2, 2 × 8, 4 × 4, 16 × 1 or 1 × 16": one of them is enough
+    const each = core.split(/\bor\b|,/).map(x => x.trim()).filter(Boolean), ways = (each.length > 2 && each.every(x => /\d [+−×÷] \d/.test(x)) ? each : core.split(/\bor\b/)).map(x => asked(x).filter(n => !has(given, n))).filter(x => x.length); if (ways.some(w => w.every(x => has(N, x)))) return { is: 'fits', why: '' };
   }
   const range = key0.match(/accept(?:s|ed)?[^\d]*([\d,.]*\d) ?(?:to|−|-) ?([\d,.]*\d)/i);
   if (range && E.some(x => x >= asked(range[1])[0] && x <= asked(range[2])[0])) return { is: 'fits', why: '' };

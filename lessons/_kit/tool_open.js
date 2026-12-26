@@ -31,7 +31,7 @@ async function readProblem(q) {
   o.mark = P.rowMark(row.dataset.best || '');
   if (window.awsajSame && await window.awsajSame(q, o.words, o.key, o.mark, o.label)) return Object.assign(o, { same: 1 });
   const words = h => {
-    const d = document.createElement('div'); d.innerHTML = String(h || ''); d.querySelectorAll('svg, style').forEach(x => x.remove());
+    const d = document.createElement('div'); d.innerHTML = String(h || ''); d.querySelectorAll('svg, style').forEach(x => x.remove()); d.querySelectorAll('br').forEach(x => x.replaceWith(' '));
     d.querySelectorAll('.fr, .frac, .sfrac').forEach(f => { const c = [...f.children].map(x => x.textContent.trim()).filter(Boolean); if (c.length >= 2) f.textContent = ' ' + c[0] + '/' + c[c.length - 1] + ' '; });
     d.querySelectorAll('span, b, p, div').forEach(x => x.after(' '));
     return d.textContent.replace(/\s+/g, ' ').trim();
