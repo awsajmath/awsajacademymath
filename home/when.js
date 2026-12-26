@@ -144,6 +144,15 @@
     }
     return items;
   }
+  // the Intervention pathway's own calendar: a strand's fixed block in the year (Tim, 21 Dec): strands in the pathway's order,
+  // each gets its share of the school days S by its key lessons (Short path steps). a: first day (strand assessment), z: last day
+  // (retest), next: the next strand and its first day. Used by the strand page (pathway.js), My Teaching and Home (teaching.js).
+  function keyLessons(x) { return x.rungs.reduce(function (a, r) { return a + r.steps.filter(function (q) { return q.short; }).length; }, 0); }
+  function slotOf(s, strands, S) {
+    var sum = function (l) { return l.reduce(function (a, x) { return a + keyLessons(x); }, 0); }, all = sum(strands) || 1, i = Math.max(0, strands.findIndex(function (x) { return x.id === s.id; }));
+    var pre = sum(strands.slice(0, i)), n = S.length, ia = Math.min(n - 1, Math.round(pre / all * n)), iz = Math.max(ia, Math.min(n - 1, Math.round((pre + keyLessons(s)) / all * n) - 1));
+    return { a: S[ia], z: S[iz], next: strands[i + 1] || null, nextDay: S[Math.min(n - 1, iz + 1)] };
+  }
   // a weekly quiz in a school week with a unit or domain assessment, or a required strand retest (not skipped) is skipped there: x.wkSkip
   function quizWeeks(all) {
     var busy = {};
@@ -227,6 +236,6 @@
   window.AwsajWhen = { RULE: RULE, WHEN_STRAND: WHEN_STRAND, strandDay: strandDay, today: today, nice: nice, wn: wn, okDay: okDay, schoolDays: schoolDays, isSchool: isSchool, daysOf: daysOf, weekOf: weekOf, weekWord: weekWord,
     daysBefore: daysBefore, nextSchoolDay: nextSchoolDay, prevSchoolDay: prevSchoolDay, whenTxt: whenTxt, countdownTxt: countdownTxt,
     distinct: distinct, placeIn: placeIn, lessonLine: lessonLine, lessonAt: lessonAt, paceFor: paceFor, groupFor: groupFor,
-    isReq: isReq, arrange: arrange, calTests: calTests, quizWeeks: quizWeeks, upcoming: upcoming, whereLine: whereLine,
+    slotOf: slotOf, keyLessons: keyLessons, isReq: isReq, arrange: arrange, calTests: calTests, quizWeeks: quizWeeks, upcoming: upcoming, whereLine: whereLine,
     tagHtml: tagHtml, ruleHtml: ruleHtml, whereHtml: whereHtml, Tag: Tag, Rule: Rule, Where: Where, GN: GN };
 })();

@@ -261,7 +261,9 @@
   }
   function kicker() {
     const w = window.AwsajSeq && window.AwsajSeq.where ? window.AwsajSeq.where() : null;
-    const g = (w && w.grade) || L.gradeName || (L.grade ? 'Grade ' + String(L.grade).replace(/^G/i, '') : '');
+    // opened from a class's calendar (?cg=G5): that class's grade, as on the title slide (seqbar.js)
+    const cg = (/[?&]cg=(PK|K|G[1-5])(?:&|$)/i.exec(location.search) || [])[1], cgn = cg ? ({ PK: 'PK4', K: 'Kindergarten' }[cg.toUpperCase()] || 'Grade ' + cg.slice(1)) : '';
+    const g = (w && w.grade) || cgn || L.gradeName || (L.grade ? 'Grade ' + String(L.grade).replace(/^G/i, '') : '');
     // re-audit 20 Dec (R01): "Week 15 · lesson 38 of 40" from the school calendar (seqbar.js where().cal, home/when.js);
     // a lesson that is not on the calendar: its place in its unit
     if (w && w.cal && w.di) return [w.week || g, 'lesson ' + w.di + ' of ' + w.dn].filter(Boolean).join(' · ');

@@ -29,6 +29,16 @@
   const GN = { PK: 'PK4', K: 'Kindergarten' };
   const gname = g => GN[g] || (/^G\d$/.test(g || '') ? 'Grade ' + g.slice(1) : g || '');
   const gshort = g => g === 'PK' ? 'PK4' : g === 'K' ? 'K' : gname(g);
+  /* The title slide's grade line and "ENRICHMENT · BEYOND CCSS" tag were made from the lesson's own folder: a Grade 4 class could
+     read "Grade 3 · …", or see a tag that is only true for Grade 3. They follow the calendar that opened the lesson: ?cg=<grade> on
+     its address (home/home.js, and this file's own marks). Opened any other way (search, a strand): no calendar grade, so none is shown. */
+  const CALG = (Q.get('cg') || '').toUpperCase(), calGrade = /^(PK|K|G[1-5])$/.test(CALG) ? CALG : '';
+  (function titleLine() {
+    if (!L.grade && !document.querySelector('#stage > section[data-sec="Title"] .meta')) { if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', titleLine, { once: true }); return; }
+    const m = document.querySelector('#stage > section[data-sec="Title"] .meta'), own = String(L.grade || '').toUpperCase();
+    if (m) { const a = m.textContent.split(' \u00b7 '); if (/^(PK4?|Kindergarten|Grade \d)$/.test(a[0])) m.textContent = (calGrade ? [gname(calGrade)] : []).concat(a.slice(1)).join(' \u00b7 '); }
+    if (!calGrade || calGrade !== own) document.querySelectorAll('#stage .enrbadge').forEach(e => { e.hidden = true; e.style.display = 'none'; });
+  })();
   const wkName = w => (w ? 'Week ' + parseInt(String(w).slice(1), 10) : '');
   const isOn = () => LS.get('awsajPlayer:seqbar', 'on') !== 'off';
 
@@ -54,14 +64,14 @@
     if (sq != null) { const j = list.findIndex(x => x.i === sq); if (j >= 0 && ok(list[j])) return j; }
     const all = list.map((x, j) => (ok(x) ? j : -1)).filter(j => j >= 0);
     if (!all.length) return -1;
-    const g = String(L.grade || '').toUpperCase();
+    const g = calGrade || String(L.grade || '').toUpperCase();
     return all.find(j => !list[j].it.o && list[j].it.g === g) ?? all.find(j => list[j].it.g === g) ?? all.find(j => !list[j].it.o) ?? all[0];
   }
   async function load() {
     const me = here(); if (!me) return null;
     const hpw = (location.hash.match(/(?:^#|&)pw=([^&]+)/) || [])[1];
     const qpw = Q.get('pw') || (hpw ? decodeURIComponent(hpw) : null), sq = Q.get('sq') != null ? parseInt(Q.get('sq'), 10) : null;
-    const wantI = qpw ? qpw !== 'grade' : LS.get('awsaj_pathway', 'grade') === 'intervention';
+    const wantI = qpw ? qpw !== 'grade' : !calGrade && LS.get('awsaj_pathway', 'grade') === 'intervention';
     if (wantI) {
       const d = await getJson('home/sequence-intervention.json');
       if (d && d.strands) {
@@ -126,7 +136,7 @@
 
   /* ---------------------------------------------------------------- where a mark goes */
   function href(j) {
-    const x = SEQ.items[j].it, i = SEQ.items[j].i, q = SEQ.q + '&sq=' + i;
+    const x = SEQ.items[j].it, i = SEQ.items[j].i, q = SEQ.q + '&sq=' + i + (SEQ.kind === 'grade' && x.g ? '&cg=' + x.g : '');
     if (x.k === 'l') { const p = lessonOf(x)[0]; return p ? new URL(p + '?' + q, SITE).href : ''; }
     if (!x.h) return '';
     if (/^https?:/.test(x.h)) return x.h;
@@ -304,8 +314,6 @@
     build(); frame();
     S.ready = true;
     if (SEQ.kind === 'intervention') {
-      // "ENRICHMENT · BEYOND CCSS" is about the grade level calendar: a strand's own lesson does not show it
-      document.querySelectorAll('#stage .enrbadge').forEach(e => { e.hidden = true; e.style.display = 'none'; });
       whereWeAre().catch(() => { });
     }
   })();
