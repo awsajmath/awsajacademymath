@@ -344,25 +344,23 @@
        "id": "CPV-G3-A1",
        "n": 1,
        "ccss": [
-        "2.NBT.A.1",
-        "2.NBT.A.3"
+        "3.NBT.A.1"
        ],
-       "prompt": "Write the number shown.",
-       "form_prompt": "Write the number shown.",
-       "help": "Look at the counters. Write the number shown.",
+       "prompt": "Round 364 to the nearest 10.",
+       "form_prompt": "Round 364 to the nearest 10.",
+       "help": "Round 364 to the nearest 10. Is it closer to 360 or 370?",
        "kind": "number",
        "choices": [],
-       "answer": "352",
+       "answer": "360",
        "accept": [
-        "352",
-        "three hundred fifty-two",
-        "three hundred fifty two",
-        "three hundred and fifty-two"
+        "360",
+        "three hundred sixty",
+        "three hundred and sixty"
        ],
-       "read_aloud": "Look at the counters. Write the number shown.",
-       "picture": "Place value counters grouped by value: 3 counters labeled 100, 5 labeled 10, 2 labeled 1",
+       "read_aloud": "Round 364 to the nearest 10. Is it closer to 360 or 370?",
+       "picture": "A number line from 360 to 370 with 10 equal jumps, 360 and 370 labeled",
        "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G3-A1.png",
-       "source_lesson": "g3-represent-numbers-to-1000"
+       "source_lesson": "g3-round-to-the-nearest-10"
       },
       {
        "id": "CPV-G3-A2",
@@ -892,25 +890,23 @@
        "id": "CPV-G3-B1",
        "n": 1,
        "ccss": [
-        "2.NBT.A.1",
-        "2.NBT.A.3"
+        "3.NBT.A.1"
        ],
-       "prompt": "Write the number shown.",
-       "form_prompt": "Write the number shown.",
-       "help": "Look at the counters. Write the number shown.",
+       "prompt": "Round 487 to the nearest 10.",
+       "form_prompt": "Round 487 to the nearest 10.",
+       "help": "Round 487 to the nearest 10. Is it closer to 480 or 490?",
        "kind": "number",
        "choices": [],
-       "answer": "628",
+       "answer": "490",
        "accept": [
-        "628",
-        "six hundred twenty-eight",
-        "six hundred twenty eight",
-        "six hundred and twenty-eight"
+        "490",
+        "four hundred ninety",
+        "four hundred and ninety"
        ],
-       "read_aloud": "Look at the counters. Write the number shown.",
-       "picture": "Place value counters grouped by value: 6 counters labeled 100, 2 labeled 10, 8 labeled 1",
+       "read_aloud": "Round 487 to the nearest 10. Is it closer to 480 or 490?",
+       "picture": "A number line from 480 to 490 with 10 equal jumps, 480 and 490 labeled",
        "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G3-B1.png",
-       "source_lesson": "g3-represent-numbers-to-1000"
+       "source_lesson": "g3-round-to-the-nearest-10"
       },
       {
        "id": "CPV-G3-B2",
