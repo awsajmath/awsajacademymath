@@ -77,7 +77,7 @@ function pageCode() {
       if (v.closest('.pm, .bar, .ps-layer, button') || v.parentElement.closest('svg') || !shown(v)) return;
       const T = [...v.querySelectorAll('text')].filter(shown).map(t => { const r = t.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2, mg: !!t.closest('[data-mg]') }; }), like = {};
       v.querySelectorAll(RECT).forEach(b => { if (b.closest('[data-mg]')) return; const r = b.getBoundingClientRect(), c = getComputedStyle(b); if (r.width < 9 || r.height < 9 || c.stroke === 'none') return;
-        const k = [c.fill, c.stroke, c.strokeDasharray, Math.round(parseFloat(c.strokeWidth) * 4)].join('|'), inn = T.filter(t => t.x > r.left && t.x < r.right && t.y > r.top && t.y < r.bottom), o = like[k] = like[k] || []; o.push({ r, n: inn.length, mg: inn.some(t => t.mg) }); });
+        const k = [b.getAttribute('rx') || 0, c.fill, c.stroke, c.strokeDasharray, Math.round(parseFloat(c.strokeWidth) * 4)].join('|'), inn = T.filter(t => t.x > r.left && t.x < r.right && t.y > r.top && t.y < r.bottom), o = like[k] = like[k] || []; o.push({ r, n: inn.length, mg: inn.some(t => t.mg) }); });
       for (const k in like) { const F = like[k].filter(b => b.mg), E = like[k].filter(b => !b.n && F.some(f => f.r.width / b.r.width < 2.6 && b.r.width / f.r.width < 2.6 && f.r.height / b.r.height < 2 && b.r.height / f.r.height < 2)); if (F.length) { full += F.length; empty += E.length; } }
     });
     return full && empty ? [full, empty] : null;
@@ -87,7 +87,7 @@ function pageCode() {
     const out = []; if (!root.querySelector('[data-mg]')) return out;
     const T = [], w = document.createTreeWalker(root, 4); let n;
     while ((n = w.nextNode())) { const e = n.parentElement; if (!/[\p{L}\d]/u.test(n.nodeValue) || e.closest('.pm, .bar, .ps-layer, style, script, button, [data-mg], .answer') || !shown(e)) continue; const g = document.createRange(); g.selectNodeContents(n); T.push([n.nodeValue.trim(), g.getBoundingClientRect(), e]); }
-    for (const [t, r, e] of T) { let hit = 0; const X = Math.min(24, Math.max(6, Math.round(r.width / 4))), Y = 6; for (let i = 0; i < X; i++) for (let j = 0; j < Y; j++) { const q = document.elementFromPoint(r.left + r.width * (.06 + .88 * i / (X - 1)), r.top + r.height * (.26 + .48 * j / (Y - 1))); const m = q && q.closest('[data-mg]'); if (!m || q.tagName === 'text' || q.tagName === 'tspan' || q.contains(e)) continue; const c = getComputedStyle(q); if (c.stroke !== 'none' && (c.fill === 'none' || +c.fillOpacity * c.opacity > .85)) hit++; } if (hit >= Math.max(4, X * Y * .06)) out.push(t.slice(0, 40)); }
+    for (const [t, r, e] of T) { let hit = 0; const X = Math.min(24, Math.max(6, Math.round(r.width / 4))), Y = 6; for (let i = 0; i < X; i++) for (let j = 0; j < Y; j++) { const q = document.elementFromPoint(r.left + r.width * (.06 + .88 * i / (X - 1)), r.top + r.height * (.26 + .48 * j / (Y - 1))); const m = q && q.closest('[data-mg]'); if (!m || q.tagName === 'text' || q.tagName === 'tspan' || q.contains(e)) continue; const c = getComputedStyle(q); if (c.stroke !== 'none' && (c.fill === 'none' || +c.fillOpacity * c.opacity > .85)) hit++; } if (hit >= Math.max(5, X * Y * .1)) out.push(t.slice(0, 40)); }
     return out;
   }
   function covered(S) {
