@@ -488,6 +488,8 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
   const loadIndex = () => INDEX ? Promise.resolve(INDEX) : fetch(DIR + 'fluency/index.json').then(r => r.ok ? r.json() : null).catch(() => null).then(d => (INDEX = d));
   const skillOf = (D, id) => (D.skills || []).find(s => s.id === id);
   const levelOf = (D, l) => (D.levels || []).find(x => x.l === l);
+  // the level's new skill: its own, or the first one that no lower level has
+  const newOf = (D, lv) => lv.new || lv.skills.find(x => !(D.levels || []).some(L => L.l < lv.l && L.skills.includes(x)));
   let lessonLevel = 0;
   // picks: [{g, k: 'L' (a ladder level) | 'S' (one skill), id}]
   let picks = [];
@@ -825,7 +827,7 @@ ${picks.length ? `<div class="prw"><div class="rdside prs">${shHTML('paper', I('
        ${SET.answer === 'say' ? `<div class="lab">Seats</div>${seg('seats', [[6, '6'], [8, '8'], [10, '10'], [12, '12']])}` : ''}` : who === 'class' ? `<div class="sub" style="margin-top:8px">Print the answer sheet: Print, Recording paper, More answer sheets (${rd === 'four' ? 'four boxes' : 'chains'}).</div>` : `<div class="sub" style="margin-top:12px">The student says the answer out loud. You tap Right or Wrong (or press R, W, S to skip). When time runs out the problem counts as not yet.</div>`}</div>
       <div style="flex:1;min-width:380px"><div class="lab">Sounds</div>${seg('sound', [['loud', 'Loud'], ['soft', 'Soft'], ['off', 'Off']])}
        ${sw('beeps3', '3 beeps before it starts', 'Beep 3, beep 2, beep 1, then problem 1.')}${sw('beepEach', 'Beep on each new problem', 'A loud beep when the next problem comes.')}${sw('rw', 'Right and Wrong sounds', 'A happy sound for thumbs up, a low sound for thumbs down.')}
-       ${who === 'class' ? sw('cgoal', 'Class goal', 'After a round, count the hands and try to beat the class’s best. Kept only while this page is open.') : ''}${who === 'class' && rd === 'one' ? sw('scard', 'Strategy card before the round', 'Three steps with pictures: how to do this level’s new skill.') + sw('echoEnd', 'Class echo at the end', 'Say the strategy and a fact together, then the answers.') : ''}
+       ${who === 'class' ? sw('cgoal', 'Class goal', 'After a round, count the hands and try to beat the class’s best. Kept only while this page is open.') : ''}${who === 'class' && rd === 'one' ? sw('scard', 'Strategy card before the round', 'Three steps with pictures: how to do this level’s new skill.') + sw('echoEnd', 'Class echo at the end', 'Say the strategy and a fact together. On paper, the class marks first.') : ''}
        ${who === 'class' && rd === 'one' && SET.answer === 'paper' ? `<div class="lab">At the end</div>${seg('end', [['boxes', 'Problems as boxes'], ['all', 'Show every answer']])}` : ''}</div></div>
       </div><div style="display:flex;gap:12px;margin-top:12px"><button class="b" style="min-height:76px" data-tab="mix">${I('left')} Back</button><button class="go" style="flex:1;min-height:76px" data-act="play" data-who="${who}"><span>${I('play')} ${goT}</span><small>${goS}</small></button></div></div>`;
   }
@@ -1250,8 +1252,8 @@ ${picks.length ? `<div class="prw"><div class="rdside prs">${shHTML('paper', I('
   // Sections = the level's NEW skill first, then 3 review skills (Tim 20 Dec: before, the first 4 skills often left the new one out)
   function qmSkills(D, lv) {
     if (!lv) return [];
-    const prev = (D.levels || []).find(x => x.l === lv.l - 1), fresh = lv.skills.filter(id => !prev || !prev.skills.includes(id));
-    return fresh.slice(0, 1).concat(lv.skills.filter(id => id !== fresh[0])).slice(0, 4);
+    const nw = newOf(D, lv);
+    return (nw ? [nw] : []).concat(lv.skills.filter(id => id !== nw)).slice(0, 4);
   }
   const qmPicks = (D, lv, kind) => kind === 'sections' ? qmSkills(D, lv).map(id => ({ g: QM.g, k: 'S', id })) : [{ g: QM.g, k: 'L', id: lv.l }];
   function qmPreview() {
@@ -1564,7 +1566,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     const C = window.AwsajNFCards, p = picks[0], D = p && cache[p.g] && cache[p.g].v; if (!C || !D) return null;
     const n = {}; list.forEach(f => { n[f.s] = (n[f.s] || 0) + 1; });
     let id = Object.keys(n).sort((a, b) => n[b] - n[a]).find(k => C.ids.includes(k));
-    if (picks.length === 1) { const lv = p.k === 'L' && levelOf(D, p.id), nw = p.k === 'S' ? p.id : lv && lv.skills.find(x => !D.levels.some(L => L.l < lv.l && L.skills.includes(x))); if (nw && C.ids.includes(nw)) id = nw; }
+    if (picks.length === 1) { const lv = p.k === 'L' && levelOf(D, p.id), nw = p.k === 'S' ? p.id : lv && newOf(D, lv); if (nw && C.ids.includes(nw)) id = nw; }
     const c = id && C.get(id, list), nt = t => String(t).replace(/[\s□]|=\s*□?$/g, '');
     // every example is already a problem of the round: that problem changes, so the answer is never shown before it is asked
     if (c && c.t && !/^How m|^What /.test(c.t)) list.forEach((f, i) => { for (let k = 0; k < 30 && nt(list[i].t) === nt(c.t); k++) { const n = facts(picks, 1)[0]; if (n && !list.some(x => x.t === n.t)) list[i] = n; } });
@@ -1670,18 +1672,19 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   }
   function finish() {
     G.end = true; cancelAnimationFrame(G.raf); SND.done();
-    // idea 4: Class echo at the end of a class round: the strategy, one fact (a missed one first) and its partner fact
+    // idea 4: Class echo at the end of a class round (on paper: after marking): the strategy, one fact (a missed one first) and its partner fact
     if (G.who === 'class' && SET.echoEnd) { const st = G.st, ok = x => sayOf(x).replace(/<[^>]+>/g, '').split(' ').length <= 10, miss = G.list.find((x, i) => (G.marks[i] === 'w' || G.marks[i] === 't') && ok(x)),
         f = miss || (G.cd && G.list.find(x => x.s === G.cd.id && ok(x))) || (st && (G.list.find(x => stratOf(x) === st.k && x !== st.f && ok(x)) || st.f)) || G.list.find(ok) || G.list[0];
       G.echo = { k: 0, why: miss ? 'a fact we missed' : 'say it back', lines: [G.cd ? esc(G.cd.echo.replace(' / ', ' ')) : st && esc(ST[st.k].echo), sayOf(f), partner(f)].filter(Boolean) }; }
     endView();
   }
-  const endView = () => { if (G.mode === 'paper') boxes(SET.end === 'all'); else result(); if (G.echo) echoView(); };
+  // on paper the class marks first: the echo says one answer, so it waits for its button on the marking page (26 Dec audit)
+  const endView = () => { if (G.mode === 'paper') boxes(SET.end === 'all'); else result(); if (G.echo && (G.mode !== 'paper' || G.echo.go)) echoView(); };
   function echoView() {
     const E = G.echo, n = E.lines.length, last = E.k >= n - 1;
     root.insertAdjacentHTML('beforeend', `<div class="escrim"><div class="echo" role="dialog" aria-label="Class echo"><div class="kick">Class echo · say it together</div><div class="esub">I say it, you say it back.</div>
       ${E.lines.map((x, j) => `<div class="el${j === E.k ? ' on' : ''}">${x}</div>`).join('')}
-      <div class="ebt"><button class="b" data-act="eback" ${E.k ? '' : 'disabled'}>Back</button><button class="go" data-act="enext"><span>${last ? (G.mode === 'paper' ? 'Mark your paper' : 'See the results') : 'Next'}</span><small>${E.k + 1} of ${n} · ${last ? (G.mode === 'paper' ? 'then the answer boxes' : 'then the score') : E.why}</small></button></div></div></div>`);
+      <div class="ebt"><button class="b" data-act="eback" ${E.k ? '' : 'disabled'}>Back</button><button class="go" data-act="enext"><span>${last ? (G.mode === 'paper' ? 'Back to the answers' : 'See the results') : 'Next'}</span><small>${E.k + 1} of ${n} · ${last ? (G.mode === 'paper' ? 'then Done' : 'then the score') : E.why}</small></button></div></div></div>`);
     root.querySelectorAll('.echo .el').forEach(e => { let fs = parseFloat(getComputedStyle(e).fontSize); while (e.scrollWidth > e.parentNode.clientWidth - 40 && fs > 20) e.style.fontSize = (fs -= 3) + 'px'; });
     keyFn = e => { const k = e.key; if (k === 'Escape') { G.echo = null; return endView(); } if (k === 'Enter' || k === ' ' || k === 'ArrowRight') echoStep(1); else if (k === 'ArrowLeft') echoStep(-1); };
   }
@@ -1689,12 +1692,12 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   function boxes(all) {
     const n = G.list.length, cols = 5, rows = Math.ceil(n / cols);
     G.shown = G.shown || G.list.map(() => all);
-    if (!G.opened && !G.echo) { G.opened = 1; if (bigOn() && !all) G.last = 0; }      // start with problem 1, big on the screen
+    if (!G.opened) { G.opened = 1; if (bigOn() && !all) G.last = 0; }      // start with problem 1, big on the screen
     const cells = G.list.map((f, i) => `<button class="box${G.shown[i] ? ' on' : ''}${G.last === i ? ' sel' : ''}" data-act="flip" data-i="${i}"><span class="n">${i + 1}</span><span class="bf fact">${factHTML(f, G.shown[i])}</span>${G.shown[i] && G.last === i && !bigOn() ? bpic(f) : ''}<small>${G.shown[i] ? '' : 'Tap to show the answer'}</small></button>`).join('');
     root.innerHTML = top('Time is up · mark your paper') + `<div class="stage"><div style="display:flex;align-items:center;gap:14px;flex:none"><span class="h1">Mark your recording paper</span><span class="sub">Check it off if right, cross it if not.</span><span class="sp"></span>${revBtn()}<button class="b pri" data-act="shownext" ${G.shown.every(x => x) ? 'disabled' : ''}>${I('eye')} Show next answer</button><button class="b" data-act="showall">${I('eye')} Show all</button><button class="b" data-act="hideall" ${G.shown.some(x => x) ? '' : 'disabled'}>Hide all</button></div>
       <div class="grid" style="grid-template-columns:repeat(${cols},1fr);grid-template-rows:repeat(${rows},1fr)">${cells}</div>
       ${G.last != null && G.shown[G.last] && !bigOn() && supHTML(G.list[G.last], 1) ? `<div class="supbar"><span class="n">${G.last + 1}</span>${supHTML(G.list[G.last], 1)}</div>` : ''}
-      <div style="display:flex;gap:12px;flex:none"><button class="b" style="flex:1;min-height:68px" data-act="again">${I('redo')} Same skills, new problems</button><button class="b" style="flex:1;min-height:68px" data-act="score">Score: count hands for ${n}, ${n - 1}, ${n - 2}…</button><button class="go" style="flex:1" data-act="done">Done</button></div></div>`;
+      <div style="display:flex;gap:12px;flex:none"><button class="b" style="flex:1;min-height:68px" data-act="again">${I('redo')} Same skills, new problems</button><button class="b" style="flex:1;min-height:68px" data-act="score">Score: count hands for ${n}, ${n - 1}, ${n - 2}…</button>${G.echo ? `<button class="go" style="flex:1" data-act="esay"><span>Class echo</span><small>after you mark</small></button><button class="b" style="flex:.5;min-height:68px" data-act="done">Done</button>` : '<button class="go" style="flex:1" data-act="done">Done</button>'}</div></div>`;
     // shrink a long fact to fit its box; words ("Round 629 to the nearest 100") wrap onto two lines before they get small
     const fs = rows > 3 ? 34 : rows > 2 ? 40 : 46; root.querySelectorAll('.bf').forEach(e => { e.style.fontSize = fs + 'px'; let s = fs; const w = () => e.scrollWidth > e.parentNode.clientWidth - 16;
       const hasBox = !!e.querySelector('.ab');   // a long counting list (with its box) wraps after a comma instead of getting tiny
@@ -2400,6 +2403,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (a === 'snd') { SET.sound = SET.sound === 'off' ? 'loud' : 'off'; save(); const t = root.querySelector('.top'); if (t) t.outerHTML = top(G.end ? (G.mode === 'paper' ? 'Time is up · mark your paper' : 'Finished') : subOf()); return; }
     if (a === 'mark') return mark(d.m);
     if (a === 'cardgo') return cardGo();
+    if (a === 'esay') { if (G && G.echo) { G.echo.go = 1; G.echo.k = 0; G.last = null; } return endView(); }
     if (a === 'enext' || a === 'eback') return echoStep(a === 'enext' ? 1 : -1);
     if (a === 'next') return next();
     if (a === 'hideans') { G.showAns = !G.showAns; const f = G.list[G.i]; b.innerHTML = `Answer <b>${G.showAns ? esc(f.a) : '•••'}</b> · tap to ${G.showAns ? 'hide' : 'show'}`; return; }
