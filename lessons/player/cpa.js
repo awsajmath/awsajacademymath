@@ -311,6 +311,8 @@
   function caughtUp(h, own, steps, k, answer) {
     const n = sumsIn(steps[k]).pop(); if (!n) return h; const d = document.createElement('div'), A = picNums(d, h); if (!A.includes('?') || A.includes(n)) return h;
     let h2 = ''; try { h2 = own.write(steps.slice(0, k + 2).join(' '), steps[k + 1], { k: k + 1, last: k + 1 === steps.length - 1, all: steps }); } catch (e) { return h; } if (!h2) return h;
+    // the next picture asks something new with a name ("ones: ?"): this step's number would land there ("ones: 70"), so this step keeps its own
+    const named = x => { d.innerHTML = x; return [...d.querySelectorAll('text')].map(t => t.textContent.trim()).filter(t => /[a-z]:?\s*\?$/i.test(t)); }, was = named(h); if (named(h2).some(t => !was.includes(t))) return h;
     const B = picNums(d, h2), of = (L, x) => L.filter(y => y === x).length, said = numsIn(steps.slice(0, k + 1).join(' ')), known = A.filter(x => x !== '?'); if (!B.includes(n) || known.filter(x => B.includes(x)).length < known.length * .75) return h;
     const later = steps.slice(k + 1).flatMap(sumsIn).flatMap(x => [x, ...x.split('/')]).concat(numsIn(answer)); return later.some(x => x !== '?' && x !== n && !said.includes(x) && of(B, x) > of(A, x)) ? h : h2;
   }
