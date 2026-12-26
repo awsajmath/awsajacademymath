@@ -2,25 +2,25 @@
  "There are 4 plates. There is 1 strawberry on each plate.": [
   "هناك 4 أطباق. في كل طبق حبة فراولة واحدة. كم عدد حبات الفراولة كلها؟",
   0,
-  22668,
+  17544,
   "1fec09e6c9"
  ],
  "There are 4 plates. There are 0 strawberries on each plate.": [
   "هناك 4 أطباق. في كل طبق 0 حبة فراولة. كم عدد حبات الفراولة كلها؟",
-  22668,
-  22853,
+  17544,
+  17690,
   "5cd2f49749"
  ],
  "There are 8 vases. There are 0 flowers in each vase. Write a multiplication.": [
   "هناك 8 مزهريات. في كل مزهرية 0 زهرة. اكتب عملية ضرب.",
-  45521,
-  19093,
+  35234,
+  14761,
   "50822938e0"
  ],
  "There are 6 vases. There are 0 flowers in each vase. Write a multiplication.": [
   "هناك 6 مزهريات. في كل مزهرية 0 زهرة. اكتب عملية ضرب.",
-  64614,
-  19034,
+  49995,
+  14706,
   "6f8021711a"
  ]
 }
