@@ -53,8 +53,8 @@
     if (p.hw) { const g = i => S[i].dataset.part || '', at = p.idx.filter((i, k) => !k || g(i) !== g(p.idx[k - 1]));
       return at.map((i, k) => ({ i, to: k + 1 < at.length ? at[k + 1] - 1 : p.idx[p.idx.length - 1], name: g(i) || 'questions' })); }
     if (!p.ms) return p.idx.map((i, k) => ({ i, to: i, name: 'slide ' + (k + 1) }));
-    const at = p.idx.filter((i, k) => S[i].dataset.ms === 'chart' || (S[i].dataset.ms === 'exit' && S[p.idx[k - 1]].dataset.ms !== 'exit'));
-    return at.map((i, k) => ({ i, to: k + 1 < at.length ? at[k + 1] - 1 : p.idx[p.idx.length - 1], name: S[i].dataset.ms === 'exit' ? 'exit ticket' : 'type ' + (k + 1) }));
+    const kind = i => S[i].dataset.ms, at = p.idx.filter((i, k) => kind(i) === 'chart' || (/^(exit|skill)$/.test(kind(i)) && (!k || kind(p.idx[k - 1]) !== kind(i))));      // the skill page and the exit ticket: 1 dot each
+    return at.map((i, k) => ({ i, to: k + 1 < at.length ? at[k + 1] - 1 : p.idx[p.idx.length - 1], name: kind(i) === 'exit' ? 'exit ticket' : kind(i) === 'skill' ? 'skill page' : 'type ' + at.slice(0, k + 1).filter(x => kind(x) === 'chart').length }));
   }
   // the PDF (sheet) view follows too (Tim, 6 Dec): a sheet problem's dot is the dot of its slide (the lesson's problem map,
   // AwsajNav.toc: each problem's slide and its place on the sheet; else its data-q key)
@@ -158,7 +158,8 @@
       const core = ['I Do', 'We Do', 'You Do', 'Exit'];
       if (!short) {
         const g = f => parts.filter(f).map(p => partHtml(p, c, minutesOf(p))).join('');
-        h += group('g-time', 'If you', 'have time', g(p => p.name === 'Warm-up')) + group('g-core', 'Core', 'everyone', g(p => core.includes(p.name))) +
+        const T = window.AwsajTwoDays, you = parts.find(p => p.name === 'You Do'), stop = T && T.has() && you ? T.flag(you.idx[0]) : '';   // a long lesson: "Day 2 starts" (twodays.js)
+        h += group('g-time', 'If you', 'have time', g(p => p.name === 'Warm-up')) + group('g-core', 'Core', 'everyone', g(p => core.includes(p.name) && p.name !== 'You Do' && p.name !== 'Exit') + stop + g(p => p.name === 'You Do' || p.name === 'Exit')) +
           group('g-pick', 'Then', 'pick one', g(p => p.xp || p.ms)) + group('g-home', '', '', g(p => p.hw));
       } else {
         // every part stays: the ones outside the plan are gray, with a dashed frame, and open with a tap (Tim, 25 Dec)
@@ -192,7 +193,8 @@
     const S = window.AwsajShort, gb = e.target.closest('[data-groups]');
     if (gb && S) return void (gb.dataset.groups === '1' ? S.setOn(false) : S.start(+gb.dataset.groups));
     if (e.target.closest('[data-who]') && S) return void S.who(e.target.closest('[data-who]'));
-    const g = e.target.closest('.pb-dot'), pt = e.target.closest('.pb-part'); if (!g && !pt) return;
+    const two = e.target.closest('[data-two-go]'), pt = two ? el.querySelector('.pb-part[data-name="You Do"]') : e.target.closest('.pb-part');   // "Day 2 starts" = You Do
+    const g = e.target.closest('.pb-dot'); if (!g && !pt) return;
     let i = g ? +g.dataset.go : +pt.dataset.part.split(' ')[0];
     if (!g && sheetMode()) { const k = pt.dataset.part.split(' ').map(Number).find(x => sheetOfSlide(x)); if (k != null) i = k; }
     // the PDF view: the problem is focused on the sheet and zoomed in to, like a tap on the problem; a slide with no

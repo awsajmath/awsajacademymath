@@ -309,8 +309,8 @@
      "name": "Version A",
      "paper": "domain-g1-oa/domain-pre.pdf",
      "key": "domain-g1-oa/domain-pre-key.pdf",
-     "pages": 4,
-     "minutes": 20,
+     "pages": 5,
+     "minutes": 22,
      "items": [
       {
        "id": "DOMAIN_G1_OA-domain-pre-1",
@@ -643,8 +643,8 @@
        ],
        "review": false,
        "ccss_label": "1.OA.A.2",
-       "prompt": "Find the total.",
-       "form_prompt": "Find the total. 2 + 5 + 8 = ___",
+       "prompt": "Sam has 2 red marbles, 5 blue marbles and 8 yellow marbles. How many in all?",
+       "form_prompt": "Sam has 2 red marbles, 5 blue marbles and 8 yellow marbles. How many in all? 2 + 5 + 8 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -655,8 +655,8 @@
        "paper_answer": "15",
        "answer_full": "15",
        "points": 1,
-       "help": "Say: \"Find the total.\" Point to the picture. Read the answer line: \"2 + 5 + 8 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the total.\" Point to the picture. Read the answer line: \"2 + 5 + 8 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Sam has 2 red marbles, 5 blue marbles and 8 yellow marbles. How many in all?\" Point to the picture. Read the answer line: \"2 + 5 + 8 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Sam has 2 red marbles, 5 blue marbles and 8 yellow marbles. How many in all?\" Point to the picture. Read the answer line: \"2 + 5 + 8 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "2 + 5 + 8 = ___",
        "scoring": "auto",
@@ -667,11 +667,11 @@
         "title": "Add three 1-digit numbers",
         "url": "/lessons/g1-add-three-1-digit-numbers/",
         "week": "W22",
-        "problem": "You Do 1",
+        "problem": "New question",
         "helper": "dots3",
         "slug": "g1-add-three-1-digit-numbers"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "pacings": [
         "S",
@@ -945,6 +945,57 @@
          "weeks": "W19-W25"
         }
        ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-pre-13",
+       "n": 13,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.A.1",
+       "prompt": "There are 12 birds. 5 birds fly away. How many birds are left?",
+       "form_prompt": "There are 12 birds. 5 birds fly away. How many birds are left? 12 − 5 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7",
+       "points": 1,
+       "help": "Say: \"There are 12 birds. 5 birds fly away. How many birds are left?\" Read the answer line: \"12 − 5 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 12 birds. 5 birds fly away. How many birds are left?\" Read the answer line: \"12 − 5 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "12 − 5 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Word_problems_within_20_bar_models",
+        "title": "Solve one-step word problems within 20 using bar models",
+        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "week": "W23",
+        "problem": "New question",
+        "helper": "bm",
+        "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
       }
      ],
      "week": "W25"
@@ -953,8 +1004,8 @@
      "name": "Version B",
      "paper": "domain-g1-oa/domain-post.pdf",
      "key": "domain-g1-oa/domain-post-key.pdf",
-     "pages": 4,
-     "minutes": 20,
+     "pages": 5,
+     "minutes": 22,
      "items": [
       {
        "id": "DOMAIN_G1_OA-domain-post-1",
@@ -1127,27 +1178,26 @@
        "id": "DOMAIN_G1_OA-domain-post-4",
        "n": 4,
        "ccss": [
-        "1.OA.C.5",
         "1.OA.C.6"
        ],
        "review": false,
-       "ccss_label": "1.OA.C.5 · 1.OA.C.6",
-       "prompt": "Add 3 ones.",
-       "form_prompt": "Add 3 ones. 42 + 3 = ___",
+       "ccss_label": "1.OA.C.6",
+       "prompt": "Add 4 ones.",
+       "form_prompt": "Add 4 ones. 53 + 4 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "45",
+       "answer": "57",
        "accept": [
-        "45"
+        "57"
        ],
-       "paper_answer": "45",
-       "answer_full": "45",
+       "paper_answer": "57",
+       "answer_full": "57",
        "points": 1,
-       "help": "Say: \"Add 3 ones.\" Point to the picture. Read the answer line: \"42 + 3 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Add 3 ones.\" Point to the picture. Read the answer line: \"42 + 3 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Add 4 ones.\" Point to the picture. Read the answer line: \"53 + 4 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add 4 ones.\" Point to the picture. Read the answer line: \"53 + 4 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "42 + 3 = ___",
+       "answer_line": "53 + 4 = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-post-4.png",
@@ -1160,7 +1210,7 @@
         "helper": "b10t",
         "slug": "g1-add-and-subtract-1s"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "pacings": [
         "S",
@@ -1288,35 +1338,35 @@
        ],
        "review": false,
        "ccss_label": "1.OA.A.2",
-       "prompt": "Work it out.",
-       "form_prompt": "Work it out.",
+       "prompt": "Huda has 4 red marbles, 7 blue marbles and 3 yellow marbles. How many in all?",
+       "form_prompt": "Huda has 4 red marbles, 7 blue marbles and 3 yellow marbles. How many in all? 4 + 7 + 3 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "15",
+       "answer": "14",
        "accept": [
-        "15"
+        "14"
        ],
-       "paper_answer": "15",
-       "answer_full": "15 (8 + 2 = 10, 10 + 5 = 15)",
+       "paper_answer": "14",
+       "answer_full": "14",
        "points": 1,
-       "help": "Say: \"Work it out.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work it out.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Huda has 4 red marbles, 7 blue marbles and 3 yellow marbles. How many in all?\" Point to the picture. Read the answer line: \"4 + 7 + 3 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Huda has 4 red marbles, 7 blue marbles and 3 yellow marbles. How many in all?\" Point to the picture. Read the answer line: \"4 + 7 + 3 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "8 + 5 + 2 =",
+       "answer_line": "4 + 7 + 3 = ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-post-7.png",
        "source_lesson": {
         "id": "G1_Add_three_1digit_numbers",
         "title": "Add three 1-digit numbers",
         "url": "/lessons/g1-add-three-1-digit-numbers/",
         "week": "W22",
-        "problem": "Exit ticket 1",
-        "helper": "",
+        "problem": "New question",
+        "helper": "dots3",
         "slug": "g1-add-three-1-digit-numbers"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "pacings": [
         "S",
@@ -1579,6 +1629,57 @@
         "7": "8",
         "13": "12"
        },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-post-13",
+       "n": 13,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.A.1",
+       "prompt": "Huda has 14 dates. Huda eats 6 dates. How many dates are left?",
+       "form_prompt": "Huda has 14 dates. Huda eats 6 dates. How many dates are left? 14 − 6 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"Huda has 14 dates. Huda eats 6 dates. How many dates are left?\" Read the answer line: \"14 − 6 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Huda has 14 dates. Huda eats 6 dates. How many dates are left?\" Read the answer line: \"14 − 6 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "14 − 6 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Word_problems_within_20_bar_models",
+        "title": "Solve one-step word problems within 20 using bar models",
+        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "week": "W23",
+        "problem": "New question",
+        "helper": "bm",
+        "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
        "pacings": [
         "S",
         "P",

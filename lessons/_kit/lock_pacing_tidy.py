@@ -58,12 +58,15 @@ UNIT = {
     },
     'G1': {
         'G1.NBT.1': ['Break apart numbers to 100'],
-        'G1.OA.1': ['Add by counting on within 10', 'Subtraction - counting back'],
+        'G1.OA.1': ['Add by counting on within 10', 'Subtraction - counting back', 'Find the missing number within 20',
+                    'Word problems: join and take away', 'Word problems: put together and take apart',
+                    'Word problems: how many more, how many fewer'],
         'G1.MD.2': ['Measure length using objects'],
     },
     'G2': {
         'G2.NBT.1': ['Count in 2s, 5s and 10s', 'Break apart numbers to 100', 'Break apart numbers to 1,000'],
-        'G2.NBT.2': ['Subtract two 2-digit numbers (across a 10)'],
+        'G2.NBT.2': ['Subtract two 2-digit numbers (across a 10)', 'Find and make number bonds to 20', 'Near doubles',
+                     'Add within 20: pick a fast way', 'Subtract within 20: think of the add fact'],
         'G2.OA.1': ['Make equal groups', 'Add equal groups', 'Make arrays'],
         'G2.MD.3': ['Count money - dirhams'],
         'G2.MD.5': ['Interpret picture graphs (1-1)', 'Draw picture graphs (1-1)'],

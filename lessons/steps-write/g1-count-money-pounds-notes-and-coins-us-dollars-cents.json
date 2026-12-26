@@ -328,6 +328,7 @@
   "keep": [{"k": "gk", "p": [["mon", ["n10", "n10"]], ["t", "QR 20", "k"]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n5", "n5", "n5"]], ["eq", "20 + 15 = 35"]]}, {"k": "bar", "rows": [{"lab": "", "parts": [[35, "QR 35", "r"], [50, "QR 50", "b"]], "top": "?"}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[35, "QR 35", "r"], [50, "QR 50", "b"]], "top": "QR 85"}]}]
  },
  "exit-1": {
+  "mid": {"1": ["12"], "2": ["11"]},
   "goal": "We find: who has more money.",
   "steps": [
    "Count A, the biggest note first: QR 12.",

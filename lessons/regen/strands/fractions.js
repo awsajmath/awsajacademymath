@@ -1714,6 +1714,14 @@
   // boxes in a row with a hop between each; the last hop (to the next term) carries the rule box ("+ []" or "− []"), and
   // the next term's box is where that hop lands. Both boxes are in the picture (<foreignObject data-slot="i">, meta.slots).
   var RULE_ADD = '#2E7D32', RULE_SUB = '#C62828';
+  // the arrowhead of a jump drawn M x1 y1 Q cx cy x2 y2, sw wide: its tip `over` past the end of the curve, pointing the way the
+  // curve comes in (the same head as lessons/_kit/jump_heads.py)
+  function jumpHead(x1, y1, cx, cy, x2, y2, sw, over) {
+    var L = Math.min(Math.max(Math.min(4.2 * sw, 9 + 2.2 * sw), 9), Math.max(Math.abs(x2 - x1) * .45, 5)), t = 1, dx = 0, dy = 0, d = 0;
+    while (t > .02 && d < L) { t -= .02; var u = 1 - t; dx = x2 - (u * u * x1 + 2 * t * u * cx + t * t * x2); dy = y2 - (u * u * y1 + 2 * t * u * cy + t * t * y2); d = Math.sqrt(dx * dx + dy * dy); }
+    dx /= d || 1; dy /= d || 1; var x = x2 + dx * over, y = y2 + dy * over, p = function (k) { return (x - dx * L + dy * L * k).toFixed(1) + ',' + (y - dy * L - dx * L * k).toFixed(1); };
+    return x.toFixed(1) + ',' + y.toFixed(1) + ' ' + p(.5) + ' ' + p(-.5);
+  }
   function ruleLine(terms, sub) {
     var n = terms.length + 1, long = Math.max.apply(null, terms.map(function (s) { return String(s).length; }));
     // long terms (5 characters) close the gaps a little, so the picture stays under about 660 wide (a practice page prints it)
@@ -1722,7 +1730,7 @@
     var hop = function (i, c, w, name) {
       var a = cx(i) + 14, b = cx(i + 1) - 14, y = top - 2;
       return '<g data-part="' + name + '" data-from="' + f2(cx(i)) + '" data-to="' + f2(cx(i + 1)) + '"><path d="M' + f2(a) + ',' + y + ' Q' + f2((a + b) / 2) + ',' + (y - 62) + ' ' + f2(b) + ',' + (y - 4) + '" fill="none" stroke="' + c + '" stroke-width="' + w + '"/>' +
-        '<polygon points="' + f2(b) + ',' + y + ' ' + f2(b - 12) + ',' + (y - 16) + ' ' + f2(b + 2) + ',' + (y - 20) + '" fill="' + c + '"/></g>';
+        '<polygon points="' + jumpHead(a, y, (a + b) / 2, y - 62, b, y - 4, w, 4) + '" fill="' + c + '"/></g>';
     };
     terms.forEach(function (t, i) {
       s += '<g data-part="term' + i + '"><rect x="' + f2(cx(i) - cw / 2) + '" y="' + top + '" width="' + cw + '" height="' + ch + '" rx="8" fill="#fff" stroke="' + INK + '" stroke-width="3"/>' +

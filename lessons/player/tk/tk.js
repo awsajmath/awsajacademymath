@@ -22,6 +22,12 @@
   const RM = () => !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+  // the arrowhead of a jump drawn M x1 y1 Q cx cy x2 y2, sw wide: its tip on the end of the curve (or `over` past it), pointing
+  // the way the curve comes in (the same head as lessons/_kit/jump_heads.py). open: two lines in place of a triangle
+  const jumpHead = (x1, y1, cx, cy, x2, y2, sw, over, open) => { const L = Math.min(Math.max(Math.min(4.2 * sw, 9 + 2.2 * sw), 9), Math.max(Math.abs(x2 - x1) * .45, 5)); let t = 1, dx = 0, dy = 0, d = 0;
+    while (t > .02 && d < L) { t -= .02; const u = 1 - t; dx = x2 - (u * u * x1 + 2 * t * u * cx + t * t * x2); dy = y2 - (u * u * y1 + 2 * t * u * cy + t * t * y2); d = Math.hypot(dx, dy); }
+    dx /= d || 1; dy /= d || 1; const x = x2 + dx * (over || 0), y = y2 + dy * (over || 0), p = k => `${(x - dx * L + dy * L * k).toFixed(1)},${(y - dy * L - dx * L * k).toFixed(1)}`, tip = `${x.toFixed(1)},${y.toFixed(1)}`;
+    return open ? `M${p(.5)} L${tip} L${p(-.5)}` : `M${tip} L${p(.5)} L${p(-.5)} Z`; };
   const fmt = (n, dp) => { if (typeof n !== 'number' || !isFinite(n)) return String(n == null ? '' : n); if (Math.abs(n) < 1e-9) n = 0;
     return n.toLocaleString('en-US', dp != null ? { minimumFractionDigits: dp, maximumFractionDigits: dp } : { maximumFractionDigits: 6 }).replace('-', '−'); };
   const fracHTML = (n, d) => `<span class="fr"><span>${esc(n)}</span><span>${esc(d)}</span></span>`;
@@ -2205,6 +2211,7 @@
   function setupFor(key) {
     const def = DEFS[key]; if (!def) return null;
     const keys = [key].concat(key === def.key ? (def.aliases || []).filter(a => !PIECES.includes(a)) : []);
+    try { if (window.AwsajPlayer.offNow().some(o => keys.includes(o.k) || keys.includes(o.was))) return null; } catch (e) { /* no player */ }      // taken off by the tool check: not with that set-up
     const list = [], add = (el, a) => { let l = []; try { l = JSON.parse(el.dataset[a] || '[]'); } catch (e) { l = []; } if (Array.isArray(l)) list.push(...l.filter(c => c && typeof c === 'object')); };
     try {
       document.querySelectorAll('#guide > .gbest-top, #guideBody > .gbest-top').forEach(el => add(el, 'best'));
@@ -2322,6 +2329,6 @@
     setupFor, loadProblem, setLoadProblem, problemChanged,
     // the shared frame (TOOLS_PLAN, 4 Dec): load config resolution, models, touch, steps timing (tests shorten it)
     resolve, prepare, models, touch, guideSteps, probEl, partEl, textOf, numsIn, timing: TKX, probExpr, EQ, FJ, FS,
-    util: { esc, clamp, fmt, num, int, parseNum, norm, grade, fracHTML, fracText, T, icon, NS, COLORS, P2S, R2S, elC, elR, ellipse, HELPBTN, svgPt, hitAt, pt, rectAt, size: ctxSize, LS },
+    util: { esc, clamp, fmt, num, int, parseNum, norm, grade, fracHTML, fracText, T, icon, NS, COLORS, P2S, R2S, elC, elR, ellipse, HELPBTN, svgPt, hitAt, pt, rectAt, size: ctxSize, LS, jumpHead },
   };
 })();

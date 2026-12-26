@@ -6,7 +6,7 @@ The lesson's player (lessons/player/mastery.js) makes the slides from it, lesson
 import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from content import LESSONS
-import glob, importlib
+import glob, importlib, skill
 from draw import T, keep, plain
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..'))
@@ -33,9 +33,11 @@ def own_std(slug):      # a lesson whose generator has no standard: the one on t
 
 
 def data(slug, l):
-    return dict(slug=slug, grade=l['grade'], cls=l['cls'], std=l['std'] or own_std(slug), title=l['title'],
+    d = dict(slug=slug, grade=l['grade'], cls=l['cls'], std=l['std'] or own_std(slug), title=l['title'],
                 types=[dict(name=t['name'], chart=t['chart'], finish=[prob(p) for p in t['finish']], own=[prob(p) for p in t['own']]) for t in l['types']],
                 exit=[prob(p) for p in l['exit']])
+    if l.get('skill'): d['skill'] = [dict({k: t[k] for k in ('name', 'kind', 'cols', 'h')}, own=[prob(p) for p in t['own']]) for t in l['skill']]      # skill.py
+    return d
 
 
 TAG = '<script src="mastery.js"></script>\n<script src="../player/mastery.js"></script>\n'
@@ -52,14 +54,17 @@ def page(h):
 
 
 def main():
-    stale = []
+    stale, names = [], []
     # every file here with a lessons() of its own: a new family of problems is a new file, nothing to add here
     for f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), '*.py'))):
         n = os.path.basename(f)[:-3]
-        if n in ('build', 'check_steps', 'content', 'draw', 'order'): continue
+        if n in ('build', 'check_steps', 'content', 'draw', 'order', 'skill'): continue
+        names.append(n)
         for slug, l in importlib.import_module(n).lessons().items():
             assert slug not in LESSONS, f'{slug} is in two files'
             LESSONS[slug] = l
+    miss = skill.add(LESSONS, names + ['content'])
+    if miss: print(f'no new problems for the skill page of {len(set(s for s, _ in miss))} lessons:', *sorted(set(s for s, _ in miss)))
     for slug, l in LESSONS.items():
         d = os.path.join(ROOT, 'lessons', slug)
         js = '/* made by lessons/_kit/mastery/build.py: edit content.py there, not here */\nwindow.MASTERY = ' + json.dumps(data(slug, l), ensure_ascii=False, separators=(',', ':')) + ';\n'

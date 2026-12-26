@@ -38,11 +38,32 @@
       "5.G.A.2"
      ],
      "tested": true
+    },
+    {
+     "id": "G4_Read_and_plot_coordinates",
+     "title": "Read and plot coordinates",
+     "week": "W23",
+     "codes": [
+      "5.G.A.1",
+      "4.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Problem_solving_with_coordinates",
+     "title": "Problem solving with coordinates",
+     "week": "W24",
+     "codes": [
+      "5.G.A.2",
+      "4.G.A.1",
+      "5.G.A.1"
+     ],
+     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 6,
     "findings": [
      {
       "level": "WARN",
@@ -58,6 +79,12 @@
      },
      {
       "level": "WARN",
+      "where": "G5.G.2 Standard pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Problem_solving_with_coordinates as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G5.G.2 Standard post 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G5_The_first_quadrant as the lesson has it"
@@ -67,6 +94,12 @@
       "where": "G5.G.2 Standard post 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 6 of G5_The_first_quadrant as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.2 Standard post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Problem_solving_with_coordinates as the lesson has it"
      }
     ]
    },
@@ -75,8 +108,8 @@
      "name": "Version A",
      "paper": "g5-position-and-direction/standard-pre.pdf",
      "key": "g5-position-and-direction/standard-pre-key.pdf",
-     "pages": 2,
-     "minutes": 3,
+     "pages": 3,
+     "minutes": 5,
      "items": [
       {
        "id": "G5_G_2-standard-pre-1",
@@ -202,17 +235,96 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G5_G_2-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "5.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.1",
+       "prompt": "Plot (0, 8). Label it B.",
+       "form_prompt": "Plot (0, 8). Label it B. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "B on the y-axis at 8",
+       "answer_full": "B on the y-axis at 8.",
+       "points": 1,
+       "help": "Say: \"Plot (0, 8). Label it B.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Plot (0, 8). Label it B.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-standard-pre-4.png",
+       "source_lesson": {
+        "id": "G4_Read_and_plot_coordinates",
+        "title": "Read and plot coordinates",
+        "url": "/lessons/g4-read-and-plot-coordinates/",
+        "week": "W23",
+        "problem": "Exit ticket 2",
+        "helper": "hstack"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "8"
+       }
+      },
+      {
+       "id": "G5_G_2-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "5.G.A.2",
+        "5.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2 · 5.G.A.1",
+       "prompt": "A rectangle has vertices (1, 2), (6, 2) and (6, 5). Find the 4th vertex.",
+       "form_prompt": "A rectangle has vertices (1, 2), (6, 2) and (6, 5). Find the 4th vertex.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "(1, 5)",
+       "accept": [
+        "(1, 5)"
+       ],
+       "paper_answer": "(1, 5)",
+       "answer_full": "(1, 5)",
+       "points": 1,
+       "help": "Say: \"A rectangle has vertices (1, 2), (6, 2) and (6, 5). Find the 4th vertex.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A rectangle has vertices (1, 2), (6, 2) and (6, 5). Find the 4th vertex.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-standard-pre-5.png",
+       "source_lesson": {
+        "id": "G4_Problem_solving_with_coordinates",
+        "title": "Problem solving with coordinates",
+        "url": "/lessons/g4-problem-solving-with-coordinates/",
+        "week": "W24",
+        "problem": "Exit ticket 1",
+        "helper": "hstack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ],
      "part1_items": 3,
-     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 6"
+     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 8"
     },
     "post": {
      "name": "Version B",
      "paper": "g5-position-and-direction/standard-post.pdf",
      "key": "g5-position-and-direction/standard-post-key.pdf",
      "pages": 2,
-     "minutes": 3,
+     "minutes": 5,
      "items": [
       {
        "id": "G5_G_2-standard-post-1",
@@ -335,6 +447,85 @@
         "week": "W23",
         "problem": "You Do 6",
         "helper": "RG"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_G_2-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "5.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.1",
+       "prompt": "Plot (0, 9). Label it B.",
+       "form_prompt": "Plot (0, 9). Label it B. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "B on the y-axis at 9",
+       "answer_full": "B on the y-axis at 9.",
+       "points": 1,
+       "help": "Say: \"Plot (0, 9). Label it B.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Plot (0, 9). Label it B.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-standard-post-4.png",
+       "source_lesson": {
+        "id": "G4_Read_and_plot_coordinates",
+        "title": "Read and plot coordinates",
+        "url": "/lessons/g4-read-and-plot-coordinates/",
+        "week": "W23",
+        "problem": "Exit ticket 2",
+        "helper": "hstack"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "9"
+       }
+      },
+      {
+       "id": "G5_G_2-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "5.G.A.2",
+        "5.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2 · 5.G.A.1",
+       "prompt": "A square has sides of 4. Its bottom left vertex is (2, 2). Find the top right vertex.",
+       "form_prompt": "A square has sides of 4. Its bottom left vertex is (2, 2). Find the top right vertex.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "(6, 6)",
+       "accept": [
+        "(6, 6)"
+       ],
+       "paper_answer": "(6, 6)",
+       "answer_full": "(6, 6)",
+       "points": 1,
+       "help": "Say: \"A square has sides of 4. Its bottom left vertex is (2, 2). Find the top right vertex.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A square has sides of 4. Its bottom left vertex is (2, 2). Find the top right vertex.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-standard-post-5.png",
+       "source_lesson": {
+        "id": "G4_Problem_solving_with_coordinates",
+        "title": "Problem solving with coordinates",
+        "url": "/lessons/g4-problem-solving-with-coordinates/",
+        "week": "W24",
+        "problem": "Exit ticket 2",
+        "helper": "hstack"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -530,7 +721,7 @@
      "name": "Version B",
      "paper": "g5-position-and-direction/priority-post.pdf",
      "key": "g5-position-and-direction/priority-post-key.pdf",
-     "pages": 2,
+     "pages": 1,
      "minutes": 3,
      "items": [
       {
@@ -849,7 +1040,7 @@
      "name": "Version B",
      "paper": "g5-position-and-direction/essential-post.pdf",
      "key": "g5-position-and-direction/essential-post-key.pdf",
-     "pages": 2,
+     "pages": 1,
      "minutes": 3,
      "items": [
       {

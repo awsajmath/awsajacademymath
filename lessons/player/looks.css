@@ -435,11 +435,30 @@ html[data-look=lavender][data-nf=home] .op .oi{background:#F6F4FF}
 :host([data-look=dark]) .nf .rdgo small{color:#F6EEDC}
 :host([data-look=dark]) .nf .rdstep{border:3px solid #A39887;background:#36302B;color:#F6EEDC}
 :host([data-look=dark]) .nf .rdstep small{color:#D2C7B4}
+:host([data-look=dark]) .nf .wm{color:#F6EEDC}
+:host([data-look=dark]) .nf .wmr:not(.hd) .wmc:not(.sg){border:1px solid #5A5048;background:#36302B}
+:host([data-look=dark]) .nf .wmh{color:#D2C7B4}
+:host([data-look=dark]) .nf .wmp{color:#8FB8F0}
+:host([data-look=dark]) .nf .wmd.wmw{color:#8FB8F0}
+:host([data-look=dark]) .nf .wmcard{background:#36302B;border:2px solid #8FB8F0;color:#F6EEDC}
+:host([data-look=dark]) .nf .wmcard:hover{background:#242A35}
+:host([data-look=dark]) .nf .wml{border-bottom:1px solid #5A5048}
+:host([data-look=dark]) .nf .wml small{color:#D2C7B4}
+:host([data-look=dark]) .nf .wml.no .dot{background:#36302B;color:#D2C7B4}
+:host([data-look=dark]) .nf .wmcap{background:#36302B;border:2px solid #5A5048}
+:host([data-look=dark]) .nf .wmcap p{color:#F6EEDC}
+:host([data-look=dark]) .nf .wmbd .wmr:not(.hd) .wmc.hc{background:#3A2F14}
+:host([data-look=dark]) .nf .wmbd .wmr.hd .wmc.hc{color:#1A1614}
+:host([data-look=dark]) .nf .wmbd .wmc.hc .wmh{color:#F6EEDC}
+:host([data-look=dark]) .nf .wmbd .wmr.hr:not(.hd) .wmc:not(.sg){background:#18301E}
+:host([data-look=dark]) .nf .wmbar .b.nx{border-color:#A39887}
 /* hand-made, after the generated rules */
 :host([data-look=dark]) .nf .fnav,:host([data-look=dark]) .nf .top{background:#0E0C0B;border-bottom-color:#0E0C0B;color:#F6EEDC}
 :host([data-look=dark]) .nf .top .ttl small{color:#D2C7B4}
 :host([data-look=dark]) .nf .pc,:host([data-look=dark]) .nf .echo,:host([data-look=dark]) .nf .bigc{background:#211D1A}
 :host([data-look=dark]) .nf .pc{border-color:#8FB8F0}
+:host([data-look=dark]) .nf .wmbar .b.nx{background:#F6C96A;color:#1A1614}
+:host([data-look=dark]) .nf .wmbd .wmc.hc .wmh{color:#1A1614}
 :host([data-look=dark]) .nf .pc .bigf,:host([data-look=dark]) .nf .fb .bf,:host([data-look=dark]) .nf .snm,:host([data-look=dark]) .nf .srow,:host([data-look=dark]) .nf .el,:host([data-look=dark]) .nf .sst{color:#F6EEDC}
 :host([data-look=dark]) .nf .n:not(.todo):not(.off):not(.miss):not(.done):not(.back){background:#8FB8F0;color:#0E0C0B}
 :host([data-look=dark]) .nf .tbar{background:#3A332E}
@@ -495,6 +514,7 @@ html[data-look=dark][data-nf=home] .pb2{border:3px solid #A39887;box-shadow:4px 
 html[data-look=dark][data-nf=home] .pb2.gold svg{fill:#F6EEDC}
 html[data-look=dark][data-nf=home] .links button{color:#F6EEDC}
 html[data-look=dark][data-nf=home] .row{background:#36302B;border:2px solid #A39887;color:#F6EEDC}
+html[data-look=dark][data-nf=home] .row.wmrow{background:#3A2F14}
 html[data-look=dark][data-nf=home] .row small{color:#D2C7B4}
 html[data-look=dark][data-nf=home] .mark{background:#36302B;border:2px solid #A39887}
 html[data-look=dark][data-nf=home] .mark input{border:2px solid #A39887}

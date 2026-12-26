@@ -276,6 +276,7 @@
   "answer": "4 minutes < 250 seconds."
  },
  "youdo-5": {
+  "mid": {"2": ["120"]},
   "goal": "We decide: which is the same as 2 hours.",
   "steps": [
    "1 hour is 60 minutes.",

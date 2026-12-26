@@ -1055,7 +1055,8 @@
               links: [{ label: "Form A", href: sf.A }, { label: "Form B", href: sf.B }, { label: "Key A", href: sf.AKey }, { label: "Key B", href: sf.BKey }] }); }); }); }
         if (!inc.ccss) return;
         add({ wk: p1.wk, day: p1.day, path: "grade", kind: "exam", type: "Domain assessment · end of the domain · Version A for everyone, Version B to retake", name: nm, order: 5, key: "exam:" + c.grade + ":" + bE, ccss: ex ? ex.ccss : [],
-          links: ex ? [{ label: "Version A", href: ex.pre }, { label: "Key A", href: ex.preKey }, { label: "Version B", href: ex.post }, { label: "Key B", href: ex.postKey }] : [] });
+          links: ex ? [{ label: "Version A", href: ex.pre }, { label: "Key A", href: ex.preKey }, { label: "Version B", href: ex.post }, { label: "Key B", href: ex.postKey }] : [],
+          min: ex && ex.min ? [{ label: "Version A", href: ex.min.A }, { label: "Key A", href: ex.min.AKey }, { label: "Version B", href: ex.min.B }, { label: "Key B", href: ex.min.BKey }] : null });
       });
       Object.keys(plan.unitInfo).sort(function (x, y) { var X = plan.unitInfo[x].first, Y = plan.unitInfo[y].first; return X.wk < Y.wk ? -1 : X.wk > Y.wk ? 1 : plan.order.indexOf(X.b) - plan.order.indexOf(Y.b) || X.j - Y.j; }).forEach(function (id) {
         var I = plan.unitInfo[id], u = UN[id] || {}, nm = u.name || id, f = A.pick(((A.unitTests(T, id, pace)[0]) || {}).links || []);
@@ -1162,7 +1163,9 @@
       h("span", { className: "hm-aname" }, h("small", null, quiz ? h(QBadge) : null, (props.noPath ? "" : e.path === "intervention" ? "Pathway · " : "") + e.type), h("span", null, e.name),
         cc.length ? h("code", { className: "hm-accss", "data-ccss": 1 }, cc.join(" · ")) : null),
       h("span", { className: "hm-alinks" }, e.links.length ? e.links.map(function (l) { return h("a", { key: l.label, href: l.href, target: "_blank", rel: "noreferrer", "data-alink": l.label }, l.label); })
-        : h("small", null, "not built yet")),
+        : h("small", null, "not built yet"),
+        // a domain assessment's second choice (Tim, 25 Dec): the minimal help paper, on its own line
+        e.min ? h("span", { className: "hm-amin" }, h("small", null, "Minimal help"), e.min.map(function (l) { return h("a", { key: l.label, href: l.href, target: "_blank", rel: "noreferrer", "data-amin": l.label }, l.label); })) : null),
       h("span", { className: "hm-agive" }, h(GiveBox, { e: e, group: props.group })));
   }
   function useYear(c) {
@@ -1546,6 +1549,15 @@
   // S07 A: an Intervention group's strand in a short name for the small name box on Home ("× ÷ from Grade 2")
   var STRAND_SHORT = { "counting-place-value": "Place value", "addition-subtraction": "+ \u2212", "multiplication-division-operations": "\u00d7 \u00f7",
     "fractions-decimals-percentages": "Fractions", "measurement": "Measure", "geometry": "Shapes", "statistics-data": "Data", "operations-algebra": "Algebra" };
+  // "Get this week ready": the window is a file of its own, read on the first tap
+  function weekReady(at, D, g) {
+    if (window.AwsajWeekReady) return window.AwsajWeekReady.open(at, D, g);
+    if (at.disabled) return; at.disabled = true;
+    var sc = document.createElement("script"); sc.src = "home/weekready.js";
+    sc.onload = function () { at.disabled = false; window.AwsajWeekReady.open(at, D, g); };
+    sc.onerror = function () { at.disabled = false; sc.remove(); at.lastChild.textContent = "Not loaded. Tap again"; };
+    document.head.appendChild(sc);
+  }
   function GroupsRow(props) {
     var cls = props.cls, Is = cls ? [cls] : props.Is, td = tday(), more = props.total - Is.length, ps = React.useState(null), pop = ps[0];
     var days = Is.map(function (I) { return I.qday; }).filter(Boolean).sort(), today = days.indexOf(td) >= 0, day = today ? td : days[0] || td;
@@ -1554,6 +1566,8 @@
       // S06 A: one name, "Your groups", on the strip, its button and the full view (the date says today or the next day)
       h("div", { className: "hm2-rh" }, h("b", null, cls ? "Your class" : "Your groups"),
         h("span", null, niceD(day) + (window.AwsajWhen ? " \u00b7 " + AwsajWhen.weekWord(day) : "")),
+        Is.some(function (I) { return I.v.C; }) ? h("button", { type: "button", className: "hm2-wkr", "data-act": "weekready", "aria-haspopup": "dialog", title: "Pick what to print for each group, and print it as one package for the week",
+          onClick: function (e) { weekReady(e.currentTarget, props.D, cls ? cls.g : null); } }, h("svg", { viewBox: "0 0 24 24", width: 18, height: 18, "aria-hidden": "true", fill: "none", stroke: "currentColor", strokeWidth: 2.8, strokeLinecap: "round", strokeLinejoin: "round" }, h("path", { d: "M12 3v12M7 10.5l5 5 5-5M4 20.5h16" })), h("span", null, "Get this week ready")) : null,
         h("button", { type: "button", className: "hm2-lk", "data-act": "opengroups", title: "Each group\u2019s full card: today\u2019s lesson, the next assessment and Your path", onClick: openGroupsView }, cls ? "Open my class \u203a" : "Open Your groups" + (more > 0 ? " (" + props.total + ")" : "") + " \u203a")),
       h("div", { className: "hm2-rcs n" + Is.length }, Is.map(function (I) {
         var g = I.g, q = I.q, x = I.A.up, due = x && x.date <= td, sub = cls ? gradeOf(g.grade).name : I.v.iv ? "Intervention" : gradeOf(g.grade).name;

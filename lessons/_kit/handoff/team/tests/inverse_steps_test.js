@@ -14,7 +14,7 @@
 // Serve the repo root first: python3 -m http.server PORT
 const fs = require('fs'), path = require('path');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
-const { chromium } = require(PW);
+const { chromium } = require('./long_steps');
 const PORT = +(process.argv[2] || 8977), ARGS = process.argv.slice(3);
 const ALL = ARGS.includes('--all'), RECORD = ARGS.includes('--record'), SH = (ARGS.find(a => /^\d+\/\d+$/.test(a)) || '1/1').split('/').map(Number);
 const ROOT = path.resolve(__dirname, '../../../../..');

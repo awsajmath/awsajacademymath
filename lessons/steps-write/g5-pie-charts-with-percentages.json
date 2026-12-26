@@ -414,6 +414,7 @@
   "fill": ["100%"]
  },
  "wedo-2": {
+  "mid": {"1": ["10", "10"], "2": ["20", "20"], "3": ["20", "20"]},
   "goal": "We decide: did the same number choose football?",
   "steps": [
    "Class A: 50% of 20 is 20 ÷ 2 = 10.",

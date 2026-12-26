@@ -10,6 +10,11 @@ smallest print height in mm at which its objects are still about 5 mm across and
 """
 import math
 import re
+import os
+import sys
+
+sys.path.append(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+import jump_heads  # noqa: E402
 
 from . import fdp_draw as FD
 from . import muldiv_pics as MP
@@ -158,7 +163,7 @@ def numline(lo=0, hi=10, start=None, jumps=0, back=False, unit=30, fs=24):
         xa, xc = X(a), X(c)
         mid = (xa + xc) / 2
         b += (f'<path d="M{xa:.1f},{y - 5} Q{mid:.1f},{y - 52:.1f} {xc:.1f},{y - 5}" fill="none" stroke="{ORANGE}" stroke-width="3.2" data-jump="{a},{c}"/>'
-              f'<polygon points="{xc:.1f},{y - 3} {xc - sg * 11:.1f},{y - 13} {xc - sg * 1:.1f},{y - 16}" fill="{ORANGE}"/>')
+              f'<polygon points="{jump_heads.points(xa, y - 5, mid, y - 52, xc, y - 5, 3.2)}" fill="{ORANGE}"/>')
     H = y + 22 + fs
     return svg(W, H, b, max(16, 3.5 * H / fs))
 

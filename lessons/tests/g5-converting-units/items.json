@@ -531,32 +531,29 @@
        ],
        "review": false,
        "ccss_label": "5.MD.A.1",
-       "prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
-       "form_prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
+       "prompt": "Find the total of 2.4 kg and 600 g. Circle it.",
+       "form_prompt": "Find the total of 2.4 kg and 600 g. Circle it.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "a) 2 kg",
-        "b) 1,208 g",
-        "c) 9.2 kg",
-        "d) 2,000 kg"
+        "8.4 kg",
+        "3 kg",
+        "2.46 kg"
        ],
-       "answer": "a) 2 kg",
+       "answer": "3 kg",
        "accept": [
-        "a) 2 kg",
-        "a",
-        "2 kg"
+        "3 kg"
        ],
-       "paper_answer": "a) 2 kg",
-       "answer_full": "a) 2 kg (1,200 g + 800 g = 2,000 g)",
+       "paper_answer": "3 kg",
+       "answer_full": "3 kg",
        "points": 1,
-       "help": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the total of 2.4 kg and 600 g. Circle it.\" Read the choices: \"8.4 kg\", \"3 kg\", \"2.46 kg\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the total of 2.4 kg and 600 g. Circle it.\" Read the choices: \"8.4 kg\", \"3 kg\", \"2.46 kg\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
+       "answer_line": "8.4 kg 3 kg 2.46 kg",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-post-5.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
@@ -565,7 +562,7 @@
         "problem": "You Do 6",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       }
      ]
@@ -1064,32 +1061,29 @@
        ],
        "review": false,
        "ccss_label": "5.MD.A.1",
-       "prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
-       "form_prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
+       "prompt": "Find the total of 2.4 kg and 600 g. Circle it.",
+       "form_prompt": "Find the total of 2.4 kg and 600 g. Circle it.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "a) 2 kg",
-        "b) 1,208 g",
-        "c) 9.2 kg",
-        "d) 2,000 kg"
+        "8.4 kg",
+        "3 kg",
+        "2.46 kg"
        ],
-       "answer": "a) 2 kg",
+       "answer": "3 kg",
        "accept": [
-        "a) 2 kg",
-        "a",
-        "2 kg"
+        "3 kg"
        ],
-       "paper_answer": "a) 2 kg",
-       "answer_full": "a) 2 kg (1,200 g + 800 g = 2,000 g)",
+       "paper_answer": "3 kg",
+       "answer_full": "3 kg",
        "points": 1,
-       "help": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the total of 2.4 kg and 600 g. Circle it.\" Read the choices: \"8.4 kg\", \"3 kg\", \"2.46 kg\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the total of 2.4 kg and 600 g. Circle it.\" Read the choices: \"8.4 kg\", \"3 kg\", \"2.46 kg\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
+       "answer_line": "8.4 kg 3 kg 2.46 kg",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-post-5.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
@@ -1098,7 +1092,7 @@
         "problem": "You Do 6",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       }
      ]
@@ -1402,32 +1396,29 @@
        ],
        "review": false,
        "ccss_label": "5.MD.A.1",
-       "prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
-       "form_prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
+       "prompt": "Find the total of 2.4 kg and 600 g. Circle it.",
+       "form_prompt": "Find the total of 2.4 kg and 600 g. Circle it.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "a) 2 kg",
-        "b) 1,208 g",
-        "c) 9.2 kg",
-        "d) 2,000 kg"
+        "8.4 kg",
+        "3 kg",
+        "2.46 kg"
        ],
-       "answer": "a) 2 kg",
+       "answer": "3 kg",
        "accept": [
-        "a) 2 kg",
-        "a",
-        "2 kg"
+        "3 kg"
        ],
-       "paper_answer": "a) 2 kg",
-       "answer_full": "a) 2 kg (1,200 g + 800 g = 2,000 g)",
+       "paper_answer": "3 kg",
+       "answer_full": "3 kg",
        "points": 1,
-       "help": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the total of 2.4 kg and 600 g. Circle it.\" Read the choices: \"8.4 kg\", \"3 kg\", \"2.46 kg\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the total of 2.4 kg and 600 g. Circle it.\" Read the choices: \"8.4 kg\", \"3 kg\", \"2.46 kg\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
+       "answer_line": "8.4 kg 3 kg 2.46 kg",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-essential-post-3.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
@@ -1436,7 +1427,7 @@
         "problem": "You Do 6",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {}
       }
      ]
