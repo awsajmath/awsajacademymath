@@ -744,6 +744,7 @@
     function toolWide() {
       const w = isTool(S.active) ? W[kOf(S.active)] : null, on = isWide(w) && !folded();
       if (!on) twId = null;
+      root.classList.toggle('ap-toolon', isTool(S.active) && !folded());     // Both view gives the panel more room (coach.js bothSizes)
       if (on !== twOn) { twOn = on; root.classList.toggle('ap-tw', on); if (!on) twQ = null; setTimeout(fitHosted, 30); }
       if (on) toolLine();
     }
