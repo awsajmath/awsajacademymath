@@ -297,3 +297,10 @@ button.mt-mb{cursor:pointer}button.mt-mb:hover,button.mt-mb[aria-expanded="true"
 .aw-sugl .aw-sugp.ll-b{min-height:32px;padding:0 10px;font-size:13px;border-radius:8px}
 .aw-sugl .aw-skip{min-height:32px}
 .aw-sugl .aw-sugd{white-space:nowrap}
+
+/* audit #42: the one next step card (home/nextstep.js) in a group's band */
+.mt-ns{border:3px solid var(--ink);border-radius:12px;background:#fff;box-shadow:0 0 0 3px var(--gold);overflow:hidden}
+.mt-ns>.mt-pastb{margin:0 0 12px 16px}
+.mt-band.folded .mt-fns{grid-column:span 2}
+.mt-fns small{font-size:14px;color:var(--ink-2)}
+@media (max-width:900px){.mt-band.folded .mt-fns{grid-column:1/-1}}

@@ -1589,11 +1589,17 @@
           window.AwsajWhen ? AwsajWhen.Tag(h, !!x.req) : null, h("span", { className: "hm2-rnxt" }, h("b", null, x.name), h("span", { className: "hm2-rnxs" }, "\u00b7"), h("span", { className: "hm2-rnxd" }, xd)),
           x.files && x.files.paper ? h("a", { className: "hm2-rnxp", href: x.files.paper, target: "_blank", rel: "noreferrer", title: "The paper (PDF) to print" }, Ic("play", 13), "Paper") : null) : null;
         var ns = !cls && NX && NX.on(g), st = ns && nX ? NX.now(NX.groupNow(g.id) || g, nX) : null;
-        if (ns) return h("article", { key: g.id, className: "hm2-rc", "data-hm2-rc": g.id, "data-ns-row": st ? st.kind : "", style: { "--pc": I.col } },
+        // the row says the same step as the card; its button opens the paper, the lesson, or (start grade, step check) the card
+        if (ns) { var sx = st && I.v.nst && I.v.nst.key === st.key ? I.v.nst : null, sp = sx && st.req && sx.files && sx.files.paper, sq = st && st.lesson && NX.wayOf(g) !== "catch" ? I.v.seq.find(function (y) { return y.key === st.key; }) : null;
+          var say = !st ? "" : st.date && st.kind !== "wait" ? (st.req ? "Required \u00b7 " : "") + niceD(st.date) + (st.date === td ? " (today)" : st.late ? " (not marked given yet)" : "") : st.why;
+          return h("article", { key: g.id, className: "hm2-rc", "data-hm2-rc": g.id, "data-ns-row": st ? st.kind : "", style: { "--pc": I.col } },
           h("button", { type: "button", className: "hm2-rn", title: tip, "aria-label": tip + ". Open the full card", onClick: openGroupsView }, h("b", null, g.name),
             h("small", { className: "hm2-rstr", "data-hm2-rstr": g.strand }, h("i", null, STRAND_SHORT[st ? st.strand : g.strand] || sfull), from && (!st || st.strand === g.strand) ? " from " + from : "")),
-          h("div", { className: "hm2-rl" }, h("b", { "data-ns-title": 1 }, st ? st.title : "\u2026"), st ? h("small", null, "Next step" + (st.date ? " \u00b7 " + niceD(st.date) + (st.late ? " (not marked given yet)" : "") : st.lesson ? " \u00b7 " + st.why : "")) : null),
-          h("button", { type: "button", className: "hm2-black", "data-ns-open": g.id, title: "Open this step: the papers and lessons, and its place in the order", onClick: openGroupsView }, "Open"));
+          h("div", { className: "hm2-rl" }, h("b", { "data-ns-title": 1 }, st ? st.title : "\u2026"), say ? h("small", { className: st.date && st.date <= td ? "" : "calm" }, say) : null, st && (st.lesson || (ad && I.v.ns && I.v.ns.set)) ? nx : null),
+          sp ? h("a", { className: "hm2-black", "data-hm2-paper": g.id, href: sp, target: "_blank", rel: "noreferrer", title: "The paper (PDF) to print: " + sx.name }, "Paper")
+            : sq ? h("button", { type: "button", className: "hm2-black", "data-hm2-lessonbtn": g.id, "data-glance-pop": 1, "aria-haspopup": "dialog", "aria-expanded": !!(pop && pop.I.g.id === g.id), title: "This lesson's PDF, Slides, practice and help",
+              onClick: function (e) { var at = e.currentTarget; ps[1](pop && pop.I.g.id === g.id ? null : { at: at, I: I, q: sq, day: q && q.key === sq.key ? I.qday : I.nl ? I.nl.d : I.qday }); } }, "Lesson")
+            : h("button", { type: "button", className: "hm2-black", "data-ns-open": g.id, title: "Open this step, and its place in the order", onClick: openGroupsView }, "Open")); }
         return h("article", { key: g.id, className: "hm2-rc", "data-hm2-rc": g.id, style: { "--pc": I.col } },
           h("button", { type: "button", className: "hm2-rn", title: tip, "aria-label": ivs ? tip + ". Open the full card" : null, onClick: openGroupsView }, h("b", null, cls ? "My class" : g.name),
             ivs ? h("small", { className: "hm2-rstr", "data-hm2-rstr": g.strand }, h("i", null, STRAND_SHORT[g.strand] || sfull), from ? " from " + from : "") : h("small", null, sub)),
