@@ -1,0 +1,79 @@
+{
+ "side": [
+  "A triangle has"
+ ],
+ "vertex": [
+  "A triangle has"
+ ],
+ "face": [
+  "All the faces are squares"
+ ],
+ "edge": [
+  "Which cube shows its edges?"
+ ],
+ "flat": [
+  "Flat or curved? Count."
+ ],
+ "curved-surface": [
+  "Flat or curved? Count.",
+  "Circle the shapes with a curved surface.",
+  "How have the shapes been sorted?"
+ ],
+ "rule": [
+  "Write the sorting rule."
+ ],
+ "3d-shape": [
+  "Circle the 3D shape."
+ ],
+ "half-circle": [
+  "Circle the shape the 2 half circles make.",
+  "Circle the shape the 2 quarter circles make.",
+  "Show 1 half circle",
+  "Show 2 half circles"
+ ],
+ "clockwise": [
+  "the same as a quarter turn counterclockwise"
+ ],
+ "counterclockwise": [
+  "the same as a three-quarter turn clockwise"
+ ],
+ "shorter": [
+  "Jaber says"
+ ],
+ "longer": [
+  "Jaber says"
+ ],
+ "half-past": [
+  "the clock that shows",
+  "all the clocks that show",
+  "Circle the time.",
+  "Hamad draws"
+ ],
+ "o-clock": [
+  "Draw the hands.",
+  "Circle the time."
+ ],
+ "hour": [
+  "minutes in",
+  "How many minutes",
+  "and how many minutes",
+  "Circle the unit.",
+  "half an hour",
+  "a quarter of an hour",
+  "for 1 hour and",
+  "1 hour is",
+  "1 hour 50"
+ ],
+ "minute": [
+  "Circle the unit.",
+  "Circle the time for"
+ ],
+ "day": [
+  "How many hours",
+  "A day is 12 hours",
+  "in 1 day",
+  "24 hours in a day",
+  "in the day",
+  "Circle the unit."
+ ]
+}
