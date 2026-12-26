@@ -2,43 +2,43 @@
  "First there were 10 buns. Then 2 were taken away. Find how many are left.": [
   "في البداية كانت هناك 10 كعكات صغيرة. ثم أخذنا كعكتين. كم كعكة بقيت؟",
   0,
-  21492,
+  16568,
   "002ef38bad"
  ],
  "First there were 8 buns. Then 3 were taken away. Find how many are left.": [
   "في البداية كانت هناك 8 كعكات صغيرة. ثم أخذنا 3 كعكات. كم كعكة بقيت؟",
-  21492,
-  24498,
+  16568,
+  18962,
   "70106cf4b4"
  ],
  "First there were 5 buns. Then 2 were taken away. Find how many are left.": [
   "في البداية كانت هناك 5 كعكات صغيرة. ثم أخذنا كعكتين. كم كعكة بقيت؟",
-  45990,
-  22167,
+  35530,
+  17155,
   "665d47ab46"
  ],
  "First there were 3 buns. Then 1 was taken away. Find how many are left.": [
   "في البداية كانت هناك 3 كعكات صغيرة. ثم أخذنا كعكة واحدة. كم كعكة بقيت؟",
-  68157,
-  23082,
+  52685,
+  17858,
   "13d7325ce8"
  ],
  "The treasure game: 6 shells. 2 are taken. Find how many are left.": [
   "لعبة الكنز: هناك 6 أصداف. نأخذ صدفتين. كم صدفة بقيت؟",
-  91239,
-  18665,
+  70543,
+  14535,
   "890acba53e"
  ],
  "First 10 buns. Take some away. How many are left?": [
   "في البداية هناك 10 كعكات صغيرة. خذ بعض الكعكات. كم كعكة بقيت؟",
-  109904,
-  19540,
+  85078,
+  15067,
   "8064147ce0"
  ],
  "3 ducks swim away. Circle how many are left.": [
   "3 بطات تسبح بعيدا. كم بطة بقيت؟ ضع دائرة حول العدد.",
-  129444,
-  15340,
+  100145,
+  11855,
   "aa1e35a355"
  ]
 }
