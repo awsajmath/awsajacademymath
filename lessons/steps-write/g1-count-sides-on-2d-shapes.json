@@ -359,7 +359,7 @@
    "3 sides and 5 sides"
   ],
   "answer": "3 sides and 5 sides. 4 and 6, or 5 and 7, also work. Use straight sides.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 sides and ? sides"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 sides and ? sides"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M157 35L221.09 146L92.91 146z", "y"], ["t", 157.0, 203, "3 sides", "k", 28], ["paint", "M483 21L553.38 72.13L526.5 154.87L439.5 154.87L412.62 72.13z", "b"], ["t", 483.0, 203, "5 sides", "k", 28]]}, {"k": "eq", "rows": ["3 sides and 5 sides"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 sides and ? sides"]}]]], "write": [[{"k": "own", "marks": [["paint", "M157 35L221.09 146L92.91 146z", "y"], ["t", 157.0, 203, "3 sides", "k", 28]]}, {"k": "eq", "rows": ["3 sides and ? sides"]}], [{"k": "own", "marks": [["paint", "M157 35L221.09 146L92.91 146z", "y"], ["t", 157.0, 203, "3 sides", "k", 28]]}, {"k": "eq", "rows": ["3 sides and ? sides"]}], [{"k": "own", "marks": [["paint", "M157 35L221.09 146L92.91 146z", "y"], ["t", 157.0, 203, "3 sides", "k", 28], ["paint", "M483 21L553.38 72.13L526.5 154.87L439.5 154.87L412.62 72.13z", "b"], ["t", 483.0, 203, "5 sides", "k", 28]]}, {"k": "eq", "rows": ["3 sides and ? sides"]}], [{"k": "own", "marks": [["paint", "M157 35L221.09 146L92.91 146z", "y"], ["t", 157.0, 203, "3 sides", "k", 28], ["paint", "M483 21L553.38 72.13L526.5 154.87L439.5 154.87L412.62 72.13z", "b"], ["t", 483.0, 203, "5 sides", "k", 28]]}, {"k": "eq", "rows": ["3 sides and 5 sides"]}]]}
  },
  "youdo-7": {
   "boxes": ["5", "5", "5"],

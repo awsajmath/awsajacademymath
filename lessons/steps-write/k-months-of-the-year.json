@@ -337,7 +337,7 @@
    "Circle 3, 10, 17 and 24."
   ],
   "answer": "April 3, 10, 17 and 24.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 471, 82, 58, 38, "r"], ["ring", 471, 128, 58, 38, "r"], ["ring", 471, 174, 58, 38, "r"], ["ring", 471, 220, 58, 38, "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 456.3, 43.6, 88.8, 33.7]]}, {"k": "own", "marks": [["ring", 471, 82, 58, 38, "r"]]}, {"k": "own", "marks": [["ring", 471, 82, 58, 38, "r"], ["ring", 471, 128, 58, 38, "r"], ["ring", 471, 174, 58, 38, "r"], ["ring", 471, 220, 58, 38, "r"]]}, {"k": "own", "marks": [["ring", 471, 82, 58, 38, "r"], ["ring", 471, 128, 58, 38, "r"], ["ring", 471, 174, 58, 38, "r"], ["ring", 471, 220, 58, 38, "r"]]}]}
  },
  "warm-1": {
   "goal": "We find: the number after 11.",
@@ -4877,6 +4877,6 @@
    "Circle May."
   ],
   "answer": "Circle May. Colored April, circled May. After December comes January.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M320 8h106v72h-106z", "y"], ["t", 373, 44, "April", "k", 21], ["ring", 432, 14, 94, 60, "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["paint", "M320 8h106v72h-106z", "y"], ["t", 373, 44, "April", "k", 21]]}, {"k": "own", "marks": [["paint", "M320 8h106v72h-106z", "y"], ["t", 373, 44, "April", "k", 21], ["ring", 213.9, 7.1, 319.6, 72.8]]}, {"k": "own", "marks": [["paint", "M320 8h106v72h-106z", "y"], ["t", 373, 44, "April", "k", 21], ["ring", 428.7, 7.1, 104.8, 72.8]]}, {"k": "own", "marks": [["paint", "M320 8h106v72h-106z", "y"], ["t", 373, 44, "April", "k", 21], ["ring", 432, 14, 94, 60, "r"]]}]}
  }
 }
