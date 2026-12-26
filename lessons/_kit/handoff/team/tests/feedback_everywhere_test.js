@@ -26,7 +26,6 @@ const CASES = [
   ['Print window', 'index.html', g3(p => tap(p, 'a[href$="#print"]')), '.prp .sfb2', 'Pages cut off'],
   ['More resources', 'index.html', g3(p => tap(p, 'button:has-text("More resources")')), '.mr-h .sfb2', 'Link is broken'],
   ['Standard window', 'index.html', g3(async p => { await tap(p, 'button:has-text("More resources")'); await W(p, 1200); await tap(p, '[data-std]'); }), '.sp-pop .sfb2', 'Wrong standard'],
-  ['How this works', 'index.html', g3(p => p.evaluate(() => AwsajHowto.open('grade'))), '.aw-hw .sfb2', 'A step is wrong'],
   ['Guide window', 'guides.html', js(() => window.AwsajGuides, () => AwsajGuides.open('groups', 0)), '.awg .sfb2'],
   ['Search results', 'index.html', async p => { await p.fill('.ss input', 'perimeter'); await p.waitForSelector('.ss-p .sfb2'); await W(p, 800); }, '.ss-p .sfb2', "Can't find a lesson"],
   ['This week ready', 'index.html', async p => { await W(p, 1500); await p.evaluate(async () => { const s = document.createElement('script'); s.src = 'home/weekready.js'; document.head.append(s); await new Promise(r => { s.onload = r; }); AwsajWeekReady.open(document.body, await AwsajProgressPage.loadAll(), { id: 'x', name: '5T', g: 'G3', path: 'standard' }); }); }, '.wkr .sfb2', 'Wrong lessons'],

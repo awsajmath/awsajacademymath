@@ -665,9 +665,9 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
     return penRounds.get(r) + '/' + (G ? [G.mode, G.ask ? 'ask' : G.card ? 'card' : G.end ? 'end' : G.intv ? 'ready' : '', G.v || 0, G.rev ? 'rev' : G.k || 0, G.i || 0, G.set || 0, G.c || 0] : [M.mode, M.mode === 'one' ? M.i : '', M.sec]).join('.') + big + one;
   }
   function headerBottom() { const h = $('aphdr') || $('navbar') || $('nfTop'); return h ? Math.round(h.getBoundingClientRect().bottom) : 64; }
-  // the lesson's top bar stays in use over Number Fluency: what its buttons open (Resources, Print, How this works, More)
+  // the lesson's top bar stays in use over Number Fluency: what its buttons open (Resources, Print, Help, More)
   // stands in front of the panel and its pens, and a running round waits (Tim 23 Dec)
-  const TOPS = ['navResBox', 'navPrintBox', 'lyMap', 'sbMore'], topUp = () => TOPS.some(id => { const e = $(id); return e && e.getClientRects().length && getComputedStyle(e).visibility !== 'hidden'; });
+  const TOPS = ['navResBox', 'navPrintBox', 'lyMap', 'sbMore'], topUp = () => TOPS.some(id => { const e = $(id); return e && e.getClientRects().length && getComputedStyle(e).visibility !== 'hidden'; }) || !!document.querySelector('.ah');   // .ah: Help (home/help.js)
   // More > a button for the lesson itself (Guide, Tools, Highlight ...): the lesson comes to the front first, or nothing would show
   const ANYWHERE = ['print', 'settings', 'fb', 'stimer', 'tour'];
   const over = on => document.documentElement.classList.toggle('nf-over', on);
@@ -680,6 +680,7 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
     const m = e.target.closest('#sbMore [data-sb]'); if (m && !m.disabled && !e.target.closest('[data-pin]') && !ANYWHERE.includes(m.dataset.sb)) return away(true);
     if (e.target.closest('#aphdr, #navbar')) setTimeout(holdRound, 0);
   }, true);
+  document.addEventListener('awsaj-help', () => { if (isOpen() && !AWAY) setTimeout(holdRound, 0); });   // Help opened over a round
   function setBtns(on) { over(on); document.querySelectorAll('.nf-btn').forEach(b => b.classList.toggle('on', on)); try { document.dispatchEvent(new CustomEvent('awsaj-nf', { detail: { on } })); } catch (e) { } }
   // the Lesson | Number Fluency switch (nfswitch.js, wave 3): a round sits under the lesson top bar so the switch stays in view
   const fullTop = () => (window.AwsajNFSwitch ? headerBottom() : 0) + 'px';
@@ -2404,7 +2405,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (a === 'done') return stopToPanel();
   }
   window.addEventListener('keydown', e => {
-    if (!isOpen() || AWAY || (e.key === 'Escape' && topUp())) return;
+    if (!isOpen() || AWAY || (e.key === 'Escape' && topUp()) || document.querySelector('.ah')) return;
     const t = e.target; if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
     // while Number Fluency is open the lesson player must not move slides under it
     if (keyFn && root.classList.contains('full')) { e.preventDefault(); e.stopImmediatePropagation(); keyFn(e); return; }
