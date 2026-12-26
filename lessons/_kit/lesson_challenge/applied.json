@@ -161,8 +161,8 @@
 "mode": "swap"
 },
 "e": {
-"q": "youdo-7",
-"mode": "swap"
+"q": "youdo-10",
+"mode": "add"
 }
 },
 "g1-compare-lengths-with-a-string": {
@@ -207,8 +207,8 @@
 "mode": "add"
 },
 "e": {
-"q": "youdo-6",
-"mode": "swap"
+"q": "youdo-13",
+"mode": "add"
 }
 },
 "g1-compare-volume-and-capacity": {
@@ -803,8 +803,8 @@
 "mode": "add"
 },
 "e": {
-"q": "youdo-8",
-"mode": "swap"
+"q": "youdo-15",
+"mode": "add"
 }
 },
 "g1-o-clock-and-half-past": {
@@ -1161,8 +1161,8 @@
 "mode": "add"
 },
 "e": {
-"q": "youdo-7",
-"mode": "swap"
+"q": "youdo-13",
+"mode": "add"
 }
 },
 "g1-write-numbers-to-100-in-words": {
@@ -4789,8 +4789,8 @@
 "mode": "add"
 },
 "e": {
-"q": "youdo-7",
-"mode": "swap"
+"q": "youdo-13",
+"mode": "add"
 }
 },
 "g4-numbers-to-10000": {
@@ -5033,8 +5033,8 @@
 "mode": "add"
 },
 "e": {
-"q": "youdo-7",
-"mode": "swap"
+"q": "youdo-13",
+"mode": "add"
 }
 },
 "g4-round-to-the-nearest-whole-number": {
@@ -5053,8 +5053,8 @@
 "mode": "add"
 },
 "e": {
-"q": "youdo-6",
-"mode": "swap"
+"q": "youdo-11",
+"mode": "add"
 }
 },
 "g4-round-within-1000000": {
@@ -6199,8 +6199,8 @@
 "mode": "add"
 },
 "e": {
-"q": "youdo-2",
-"mode": "swap"
+"q": "youdo-9",
+"mode": "add"
 }
 },
 "g5-place-value-within-1": {
@@ -6219,8 +6219,8 @@
 "mode": "add"
 },
 "e": {
-"q": "youdo-7",
-"mode": "swap"
+"q": "youdo-13",
+"mode": "add"
 }
 },
 "g5-primes-to-100": {

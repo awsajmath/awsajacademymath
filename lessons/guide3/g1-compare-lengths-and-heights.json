@@ -228,6 +228,15 @@
   },
   {
    "n": 26,
+   "say": "Look at the units.",
+   "ask": "Which is longer, 1 m or 1 cm?",
+   "look_for": {
+    "right": "longer; longer",
+    "mistake": "Agrees with Jaber because 8 is less than 10."
+   }
+  },
+  {
+   "n": 27,
    "say": "Draw A first. Measure it.",
    "ask": "How long will line B be?",
    "look_for": {
@@ -236,7 +245,7 @@
    }
   },
   {
-   "n": 27,
+   "n": 28,
    "say": "Find the shortest first.",
    "ask": "Which one is the shortest?",
    "look_for": {

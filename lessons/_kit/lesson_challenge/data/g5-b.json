@@ -1159,8 +1159,7 @@
    "why": "Each digit has its own place."
   },
   "e": {
-   "mode": "swap",
-   "slide": 22,
+   "mode": "add",
    "p": "Write whole numbers in the boxes. Find 3 ways.",
    "lines": [
     "0.45 = {4} tenths and {5} hundredths",
@@ -1260,8 +1259,7 @@
    "one_line": true
   },
   "e": {
-   "mode": "swap",
-   "slide": 28,
+   "mode": "add",
    "p": "A bus drives the same whole number of km each week. In 100 weeks it drives between 4,000 and 4,500 km. Find all the answers.",
    "lines": [
     "It could drive { } km in 1 week."

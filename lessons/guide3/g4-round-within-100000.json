@@ -220,10 +220,10 @@
   {
    "n": 25,
    "say": "Look at the thousands digit.",
-   "ask": "Can the number start with 2?",
+   "ask": "What does 24,555 round to?",
    "look_for": {
-    "right": "26,347 · 32,476 · 27,634. It starts with 26, 27, 32 or 34.",
-    "mistake": "Uses only numbers that start with 3."
+    "right": "4; 20,000",
+    "mistake": "Agrees with Esraa: looks at the 5s."
    }
   },
   {
@@ -237,6 +237,15 @@
   },
   {
    "n": 27,
+   "say": "Look at the thousands digit.",
+   "ask": "Can the number start with 2?",
+   "look_for": {
+    "right": "26,347 · 32,476 · 27,634. It starts with 26, 27, 32 or 34.",
+    "mistake": "Uses only numbers that start with 3."
+   }
+  },
+  {
+   "n": 28,
    "say": "Look at a different digit for each place.",
    "ask": "What is 38,472 to the nearest 100 and 1,000?",
    "look_for": {

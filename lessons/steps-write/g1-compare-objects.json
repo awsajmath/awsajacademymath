@@ -188,20 +188,21 @@
   "answer": "7 + 8 = 15."
  },
  "youdo-6": {
-  "goal": "We find: all the answers that work.",
+  "goal": "We decide: does Omar have more marbles?",
   "steps": [
-   "3 tens 2 ones is 32.",
-   "2 tens 8 ones is 28. It works.",
-   "3 tens 8 ones is 38. It is too big.",
-   "So 0, 1 and 2 work."
+   "Omar has 29: 2 tens and 9 ones.",
+   "Khalid has 30: 3 tens and 0 ones.",
+   "Compare tens first. 3 tens is more than 2 tens.",
+   "So circle No. 30 > 29. Khalid has more."
   ],
-  "why": "Fewer tens makes a smaller number.",
+  "why": "Tens come first. 3 tens is more than 2 tens and 9 ones.",
   "say": [
-   "Compare the tens first.",
-   "0, 1 and 2 work."
+   "Look at the tens first.",
+   "3 tens is more.",
+   "Khalid has more marbles."
   ],
-  "answer": "0, 1 and 2. 3 tens 8 ones is 38.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 tens 2 ones > ? tens 8 ones"]}]], "write": [{"k": "eq", "rows": ["3 tens 2 ones > ? tens 8 ones"]}, {"k": "eq", "rows": ["3 tens 2 ones > ? tens 8 ones"]}, {"k": "eq", "rows": ["3 tens 2 ones > ? tens 8 ones"]}, {"k": "eq", "rows": ["3 tens 2 ones > ? tens 8 ones"]}]}
+  "answer": "No. Khalid has more, because 3 tens is more than 2 tens: 30 > 29.",
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", "9"], ["", ""]], {"names": ["Omar", "Khalid"]}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", "9"], ["3", "0"]], {"names": ["Omar", "Khalid"]}]]}, 2, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", "9"], ["3", "0"]], {"names": ["Omar", "Khalid"], "hl": 0}], ["eq", "{b:30} > {r:29}"], ["opt", [["Yes", "dim"], ["No", "now"]]]]}]
  },
  "youdo-7": {
   "goal": "We find: <, > or = for each pair.",
@@ -639,5 +640,21 @@
   ],
   "answer": "A 31 > B 17. Check: A has more tens and fewer ones.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A 31 > B ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A 31 > B ?"]}], {"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M93 55h16v16h-16zM93 71h16v16h-16zM93 87h16v16h-16zM93 103h16v16h-16zM93 119h16v16h-16zM93 135h16v16h-16zM93 151h16v16h-16zM93 167h16v16h-16zM93 183h16v16h-16zM93 199h16v16h-16z", "b"], ["paint", "M121 55h16v16h-16zM121 71h16v16h-16zM121 87h16v16h-16zM121 103h16v16h-16zM121 119h16v16h-16zM121 135h16v16h-16zM121 151h16v16h-16zM121 167h16v16h-16zM121 183h16v16h-16zM121 199h16v16h-16z", "b"], ["paint", "M149 55h16v16h-16zM149 71h16v16h-16zM149 87h16v16h-16zM149 103h16v16h-16zM149 119h16v16h-16zM149 135h16v16h-16zM149 151h16v16h-16zM149 167h16v16h-16zM149 183h16v16h-16zM149 199h16v16h-16z", "b"], ["paint", "M195 199h16v16h-16z", "y"], ["paint", "M433 55h16v16h-16zM433 71h16v16h-16zM433 87h16v16h-16zM433 103h16v16h-16zM433 119h16v16h-16zM433 135h16v16h-16zM433 151h16v16h-16zM433 167h16v16h-16zM433 183h16v16h-16zM433 199h16v16h-16z", "b"], ["paint", "M479 199h16v16h-16z", "y"], ["paint", "M505 199h16v16h-16z", "y"], ["paint", "M531 199h16v16h-16z", "y"], ["paint", "M479 173h16v16h-16z", "y"], ["paint", "M505 173h16v16h-16z", "y"], ["paint", "M531 173h16v16h-16z", "y"], ["paint", "M479 147h16v16h-16z", "y"]]}, {"k": "eq", "rows": ["A 31 > B 17"]}]]}
+ },
+ "youdo-13": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "3 tens 2 ones is 32.",
+   "2 tens 8 ones is 28. It works.",
+   "3 tens 8 ones is 38. It is too big.",
+   "So 0, 1 and 2 work."
+  ],
+  "why": "Fewer tens makes a smaller number.",
+  "say": [
+   "Compare the tens first.",
+   "0, 1 and 2 work."
+  ],
+  "answer": "0, 1 and 2. 3 tens 8 ones is 38.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 tens 2 ones > ? tens 8 ones"]}]], "write": [{"k": "eq", "rows": ["3 tens 2 ones > ? tens 8 ones"]}, {"k": "eq", "rows": ["3 tens 2 ones > ? tens 8 ones"]}, {"k": "eq", "rows": ["3 tens 2 ones > ? tens 8 ones"]}, {"k": "eq", "rows": ["3 tens 2 ones > ? tens 8 ones"]}]}
  }
 }

@@ -237,11 +237,11 @@
   },
   {
    "n": 27,
-   "say": "More than 6 ones: start with 7 ones.",
-   "ask": "Which ones digits are more than 6?",
+   "say": "A rod is worth 10.",
+   "ask": "What is 10 + 10?",
    "look_for": {
-    "right": "17, 18, 19. 3 numbers. 16 has only 6 ones.",
-    "mistake": "Writes 16. 6 is not more than 6."
+    "right": "False. Each rod is 1 ten. 2 tens is 20.",
+    "mistake": "Agrees with Lulwa that it is 2."
    }
   },
   {
@@ -296,6 +296,15 @@
    "look_for": {
     "right": "18 riyals (10 + 5 = 15; 15 + 3 = 18)",
     "mistake": "Writes 15, forgetting the last 3 riyals."
+   }
+  },
+  {
+   "n": 34,
+   "say": "More than 6 ones: start with 7 ones.",
+   "ask": "Which ones digits are more than 6?",
+   "look_for": {
+    "right": "17, 18, 19. 3 numbers. 16 has only 6 ones.",
+    "mistake": "Writes 16. 6 is not more than 6."
    }
   }
  ]

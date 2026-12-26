@@ -1084,8 +1084,7 @@
    "why": "The full ten frame is 1 ten. The other counters are ones."
   },
   "e": {
-   "mode": "swap",
-   "slide": 32,
+   "mode": "add",
    "p": "My number has 1 ten and more than 6 ones. Find all the numbers.",
    "lines": [
     "{17}, {18}, {19}"
@@ -2861,8 +2860,7 @@
    "why": "All the numbers from 81 to 89 have 8 tens."
   },
   "e": {
-   "mode": "swap",
-   "slide": 25,
+   "mode": "add",
    "p": "Use 1 blue card and 1 red card. Make 3 numbers.",
    "lines": [
     "{30} + {4} = {34}",

@@ -487,21 +487,22 @@
   "keep": [0, 1, 2, 3, 4]
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: why 45 = 40 + 5.",
   "steps": [
-   "Pick 30. It is 3 tens.",
-   "Pick 4. It is 4 ones.",
-   "3 tens and 4 ones is 34.",
-   "So 30 + 4 = 34."
+   "Say 45. The first digit tells the tens.",
+   "The last digit tells the ones.",
+   "45 has 4 tens and 5 ones.",
+   "Each ten is 10. Count the tens in 10s.",
+   "So 4 tens is 40, and 45 = 40 + 5."
   ],
-  "why": "The tens part and the ones part make the number.",
+  "why": "The 4 in 45 is in the tens place, so it is worth 40.",
   "say": [
-   "Blue is the tens part.",
-   "Red is the ones part.",
-   "30 + 4 = 34"
+   "45 is 4 tens, 5 ones.",
+   "4 tens is 40.",
+   "45 = 40 + 5."
   ],
-  "answer": "30 + 4 = 34 · 50 + 8 = 58 · 30 + 8 = 38. 50 + 4 = 54 also works. There are 4 numbers.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["30 + ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["30 + ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["30 + 4 = ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["30 + 4 = 34", "50 + 8 = 58", "30 + 8 = 38"]}]]}
+  "answer": "45 has 4 tens and 5 ones. 4 tens is 40, so 45 = 40 + 5.",
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["4", "5"]], {"hl": 0}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["4", "5"]], {"hl": 1}]]}, {"k": "gk", "p": [["b10", 0, 4, 5], ["t", "4 tens and 5 ones"]]}, {"k": "gk", "p": [["b10", 0, 4, 0], ["trk", ["10", "20", "30", "?"]]]}, {"k": "gk", "p": [["b10", 0, 4, 5], ["eq", "45 = {r:40} + 5", 34]]}]
  },
  "youdo-8": {
   "goal": "We decide: which is equal to 93?",
@@ -607,5 +608,22 @@
   ],
   "answer": "83 = 80 + 3 · 87 = 80 + 7 · 81 = 80 + 1. Only the ones part changes.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["83 = ? + ?"]}]], "write": [{"k": "eq", "rows": ["83 = ? + ?"]}, {"k": "eq", "rows": ["83 = ? + 3"]}, {"k": "eq", "rows": ["83 = 80 + 3"]}, {"k": "eq", "rows": ["83 = 80 + 3", "87 = 80 + 7", "81 = 80 + 1"]}]}
+ },
+ "youdo-13": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick 30. It is 3 tens.",
+   "Pick 4. It is 4 ones.",
+   "3 tens and 4 ones is 34.",
+   "So 30 + 4 = 34."
+  ],
+  "why": "The tens part and the ones part make the number.",
+  "say": [
+   "Blue is the tens part.",
+   "Red is the ones part.",
+   "30 + 4 = 34"
+  ],
+  "answer": "30 + 4 = 34 · 50 + 8 = 58 · 30 + 8 = 38. 50 + 4 = 54 also works. There are 4 numbers.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["30 + ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["30 + ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["30 + 4 = ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["30 + 4 = 34", "50 + 8 = 58", "30 + 8 = 38"]}]]}
  }
 }

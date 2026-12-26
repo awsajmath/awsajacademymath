@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "1 tenth is the same as 10 hundredths.",
-   "ask": "How many hundredths make 1 tenth?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "0.45 = 4 tenths and 5 hundredths · 0.45 = 3 tenths and 15 hundredths · 0.45 = 2 tenths and 25 hundredths. Also 1 and 35, or 0 and 45.",
-    "mistake": "Takes 1 tenth away and adds only 1 hundredth."
+    "right": "5",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -206,6 +206,15 @@
    "look_for": {
     "right": "1; 3. 20.73.",
     "mistake": "Writes 20.613: puts 13 in one place instead of exchanging 10 hundredths for 1 tenth."
+   }
+  },
+  {
+   "n": 24,
+   "say": "1 tenth is the same as 10 hundredths.",
+   "ask": "How many hundredths make 1 tenth?",
+   "look_for": {
+    "right": "0.45 = 4 tenths and 5 hundredths · 0.45 = 3 tenths and 15 hundredths · 0.45 = 2 tenths and 25 hundredths. Also 1 and 35, or 0 and 45.",
+    "mistake": "Takes 1 tenth away and adds only 1 hundredth."
    }
   }
  ]

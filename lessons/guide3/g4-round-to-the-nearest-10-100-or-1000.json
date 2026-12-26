@@ -255,11 +255,11 @@
   },
   {
    "n": 29,
-   "say": "Look near the hundreds numbers.",
-   "ask": "What is 298 to the nearest 10?",
+   "say": "37 is between 0 and 100.",
+   "ask": "Is Omar right?",
    "look_for": {
-    "right": "298 → 300 and 300 · 603 → 600 and 600 · 1,199 → 1,200 and 1,200. Pick a number less than 5 away from a hundred.",
-    "mistake": "Picks 350, but the 2 answers are different."
+    "right": "True. 37 is closer to 0.",
+    "mistake": "Circles False: thinks a number cannot round to 0."
    }
   },
   {
@@ -273,6 +273,15 @@
   },
   {
    "n": 31,
+   "say": "Look near the hundreds numbers.",
+   "ask": "What is 298 to the nearest 10?",
+   "look_for": {
+    "right": "298 → 300 and 300 · 603 → 600 and 600 · 1,199 → 1,200 and 1,200. Pick a number less than 5 away from a hundred.",
+    "mistake": "Picks 350, but the 2 answers are different."
+   }
+  },
+  {
+   "n": 32,
    "say": "8,500 is exactly halfway, so it rounds up to 9,000.",
    "ask": "Which 2 thousands is 8,500 between?",
    "look_for": {

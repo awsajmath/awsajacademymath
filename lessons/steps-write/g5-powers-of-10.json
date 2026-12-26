@@ -461,22 +461,36 @@
   "makePics": [-1, [{"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 5, "Th": 2}]}, {"k": "eq", "rows": ["? × 100 = 52,000", "52,000 ÷ 100 = ?"]}], {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 5, "Th": 2}, {"H": 1, "T": 1}], "gone": {"TTh": 1, "Th": 1}}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 5, "Th": 2}, {"H": 5, "T": 2}], "gone": {"TTh": 5, "Th": 2}}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"H": 5, "T": 2}], "rows": ["???"]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["????", ["÷ 10", "306"]]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["306", ["× 10", "???_"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["306", ["× 10", "306?"]]}]
  },
  "youdo-7": {
-  "goal": "We find: all the answers that work.",
+  "goal": "We find: why the 6 moves left in the pattern.",
   "steps": [
-   "4,000 ÷ 100 = 40 and 4,500 ÷ 100 = 45.",
-   "The km in 1 week are between 40 and 45.",
-   "Check: 41 × 100 = 4,100.",
-   "So it could be 41, 42, 43 or 44 km."
+   "6 × 10 = 60. The 6 ones become 6 tens.",
+   "6 × 100 = 600. This is × 10 again: 6 hundreds.",
+   "6 × 1,000 = 6,000. This is × 10 again: 6 thousands.",
+   "A 0 holds each empty place.",
+   "So each time we do × 10 again, and the 6 moves 1 more place left."
   ],
-  "why": "× 100 moves every digit 2 places left.",
+  "why": "Each extra × 10 makes the number 10 times the size.",
   "say": [
-   "1 week is one-hundredth",
-   "of 100 weeks.",
-   "It could be 41,",
-   "42, 43 or 44 km."
+   "Each time, × 10 again.",
+   "60, 600, 6,000.",
+   "0 holds the empty places."
   ],
-  "answer": "41, 42, 43 or 44 km. There are 4 answers.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["It could drive ? km in 1 week."]}]], "write": [{"k": "eq", "rows": ["It could drive ? km in 1 week."]}, {"k": "eq", "rows": ["It could drive ? km in 1 week."]}, {"k": "eq", "rows": ["It could drive ? km in 1 week."]}, {"k": "eq", "rows": ["It could drive ? km in 1 week."]}]}
+  "answer": "Each time the 6 moves 1 more place left, because × 10 again makes it 10 times the size.",
+  "pic": {
+   "fp": "6sunjz",
+   "make": [
+    ["Put 6 counters in the ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 6}]}],
+    ["Under it, build 6 × 10. How many places did the counters move?", {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 6}, {"T": 6}]}],
+    ["Under it, build 6 × 100. Count the places from the first row.", {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 6}, {"T": 6}, {"H": 6}]}],
+    ["Now build 6 × 1,000. Count the places again.", {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 6}, {"T": 6}, {"H": 6}, {"Th": 6}]}]
+   ],
+   "see": [
+    ["Start with 6 ones. 6 × 10 = 60. Follow the arrow from the 6.", {"k": "pv", "cols": "Th H T O", "rows": [["6", "6"], ["6 × 10", "60"]], "move": [0, 1]}],
+    ["6 × 100 is 6 × 10 × 10. Follow the next arrow. The empty places get 0.", {"k": "pv", "cols": "Th H T O", "rows": [["6", "6"], ["6 × 10", "60"], ["6 × 100", "600"]], "move": [1, 2]}],
+    ["6 × 1,000 is × 10 one more time. Follow the next arrow.", {"k": "pv", "cols": "Th H T O", "rows": [["6", "6"], ["6 × 10", "60"], ["6 × 100", "600"], ["6 × 1,000", "6,000"]], "move": [2, 3]}],
+    ["So look at the 6s. Write how many more places left the 6 moves each time.", {"k": "pv", "cols": "Th H T O", "rows": [["6", "6"], ["6 × 10", "60"], ["6 × 100", "600"], ["6 × 1,000", "6,000"]], "ring": [[0, "O"], [1, "T"], [2, "H"], [3, "Th"]]}]
+   ]
+  }
  },
  "youdo-8": {
   "goal": "We find: how far the bus drives in 1 week and in 100 weeks.",
@@ -637,5 +651,23 @@
   ],
   "answer": "3,600 is one-tenth the size of 36,000 · 1,250 is one-tenth the size of 12,500. The second number is 10 times the first number.",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3,600 is one-tenth the size of ?."]}]], "write": [{"k": "eq", "rows": ["3,600 is one-tenth the size of ?."]}, {"k": "eq", "rows": ["3,600 is one-tenth the size of ?."]}, {"k": "eq", "rows": ["3,600 is one-tenth the size of 36,000."]}, {"k": "eq", "rows": ["3,600 is one-tenth the size of 36,000.", "1,250 is one-tenth the size of 12,500."]}]}
+ },
+ "youdo-13": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "4,000 ÷ 100 = 40 and 4,500 ÷ 100 = 45.",
+   "The km in 1 week are between 40 and 45.",
+   "Check: 41 × 100 = 4,100.",
+   "So it could be 41, 42, 43 or 44 km."
+  ],
+  "why": "× 100 moves every digit 2 places left.",
+  "say": [
+   "1 week is one-hundredth",
+   "of 100 weeks.",
+   "It could be 41,",
+   "42, 43 or 44 km."
+  ],
+  "answer": "41, 42, 43 or 44 km. There are 4 answers.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["It could drive ? km in 1 week."]}]], "write": [{"k": "eq", "rows": ["It could drive ? km in 1 week."]}, {"k": "eq", "rows": ["It could drive ? km in 1 week."]}, {"k": "eq", "rows": ["It could drive ? km in 1 week."]}, {"k": "eq", "rows": ["It could drive ? km in 1 week."]}]}
  }
 }

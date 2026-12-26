@@ -826,8 +826,7 @@
    "why": "The length must fit both rules."
   },
   "e": {
-   "mode": "swap",
-   "slide": 26,
+   "mode": "add",
    "p": "Draw line A. Draw line B 2 cm shorter. Measure both.",
    "lines": [
     "A {9} cm > B {7} cm"
@@ -1040,8 +1039,7 @@
    "why": "Tens are worth more than ones. Compare tens first."
   },
   "e": {
-   "mode": "swap",
-   "slide": 30,
+   "mode": "add",
    "p": "Find all the numbers that make it true.",
    "lines": [
     "3 tens 2 ones > { } tens 8 ones"

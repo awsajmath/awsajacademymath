@@ -281,20 +281,24 @@
   "answer": "About 36,000 people come to the match."
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We decide: is Omar right that 37 rounds to 0 to the nearest 100?",
   "steps": [
-   "Pick a number close to 300: 298.",
-   "Nearest 10: 298 is closer to 300 than to 290.",
-   "Nearest 100: 298 is closer to 300 than to 200.",
-   "So both answers are 300."
+   "There are no hundreds. Write 0 there and circle it.",
+   "Underline its neighbor: 3. The neighbor decides.",
+   "Look at 3. Is it 4 or less, or 5 or more? || 3 is 4 or less. Let it rest.",
+   "The hundreds digit stays the same: 0.",
+   "Every digit to the right of the hundreds becomes 0.",
+   "37 to 0 is 37. 37 to 100 is 63.",
+   "So circle True. 37 is closer to 0."
   ],
-  "why": "Every hundred is also a ten.",
+  "why": "37 is before 50, so it is closer to 0 than 100.",
   "say": [
-   "Look near the hundreds numbers.",
-   "298 → 300 and 300"
+   "3 is 4 or less.",
+   "Let it rest.",
+   "37 rounds to 0."
   ],
-  "answer": "298 → 300 and 300 · 603 → 600 and 600 · 1,199 → 1,200 and 1,200. Pick a number less than 5 away from a hundred.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["298 → 300 and 300"]}]], "write": [{"k": "eq", "rows": ["298 → 300 and 300"]}, {"k": "eq", "rows": ["298 → 300 and 300"]}, {"k": "eq", "rows": ["298 → 300 and 300"]}, {"k": "eq", "rows": ["298 → 300 and 300", "603 → 600 and 600", "1,199 → 1,200 and 1,200"]}]}
+  "answer": "True. 37 is closer to 0, so it rounds to 0.",
+  "pic": {"fp": "1rkggxe", "make": [["Make 37 with counters: 3 tens and 7 ones. There are no hundreds.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 3, "O": 7}]}], ["Lay a paper strip from 0 to 100. Fold it in half: 50.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "half": 50}], ["Put a counter on 37. Which end is closer?", {"+": 1, "pts": [[37, "37"]]}]], "see": [["37 is less than 100. It is between 0 and 100. Both are multiples of 100.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[37, "37"]]}], ["Mark halfway: 50. Is 37 before or after halfway?", {"+": 1, "half": 50}], ["Measure the jump to each end. It is 37 to 0 and 63 to 100.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[37, null]], "jumps": [[37, 0, "37"], [37, 100, "63"]]}], ["So circle True or False. Write the closer hundred.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "half": 50, "pts": [[37, "37"]]}]], "write": [{"k": "rnd", "rd": {"kind": "one", "it": [["37", 2]]}, "at": 0}, {"k": "rnd", "rd": {"kind": "one", "it": [["37", 2]]}, "at": 1}, {"k": "rnd", "rd": {"kind": "one", "it": [["37", 2]]}, "at": 2}, {"k": "rnd", "rd": {"kind": "one", "it": [["37", 2]]}, "at": 3}, {"k": "rnd", "rd": {"kind": "one", "it": [["37", 2]]}, "at": 4}, {"k": "rnd", "rd": {"kind": "one", "it": [["37", 2]]}, "at": 4}, {"k": "rnd", "rd": {"kind": "one", "it": [["37", 2]]}, "at": "end"}]}
  },
  "youdo-8": {
   "goal": "We find: the smallest and greatest whole numbers that round to 370.",
@@ -561,5 +565,21 @@
   ],
   "answer": "652 · 650 · 654. Also 651 and 653. 649 rounds to 600 (nearest 100).",
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["652"]}, {"k": "eq", "rows": ["652", "650", "654"]}]}
+ },
+ "youdo-13": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick a number close to 300: 298.",
+   "Nearest 10: 298 is closer to 300 than to 290.",
+   "Nearest 100: 298 is closer to 300 than to 200.",
+   "So both answers are 300."
+  ],
+  "why": "Every hundred is also a ten.",
+  "say": [
+   "Look near the hundreds numbers.",
+   "298 → 300 and 300"
+  ],
+  "answer": "298 → 300 and 300 · 603 → 600 and 600 · 1,199 → 1,200 and 1,200. Pick a number less than 5 away from a hundred.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["298 → 300 and 300"]}]], "write": [{"k": "eq", "rows": ["298 → 300 and 300"]}, {"k": "eq", "rows": ["298 → 300 and 300"]}, {"k": "eq", "rows": ["298 → 300 and 300"]}, {"k": "eq", "rows": ["298 → 300 and 300", "603 → 600 and 600", "1,199 → 1,200 and 1,200"]}]}
  }
 }

@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "Compare the tens first.",
-   "ask": "What if both have 3 tens?",
+   "say": "Compare the tens before the ones.",
+   "ask": "How many tens does Khalid have?",
    "look_for": {
-    "right": "0, 1 and 2. 3 tens 8 ones is 38.",
-    "mistake": "Says 3 works, but 38 is greater than 32."
+    "right": "No. Khalid has 3 tens, Omar has 2 tens. 30 > 29, so Khalid has more.",
+    "mistake": "Agrees with Omar because 9 is more than 0."
    }
   },
   {
@@ -278,6 +278,15 @@
    "look_for": {
     "right": "25 < 52 · 40 = 40, so =",
     "mistake": "Writes 4 tens < 40 ones because 4 is less than 40."
+   }
+  },
+  {
+   "n": 32,
+   "say": "Compare the tens first.",
+   "ask": "What if both have 3 tens?",
+   "look_for": {
+    "right": "0, 1 and 2. 3 tens 8 ones is 38.",
+    "mistake": "Says 3 works, but 38 is greater than 32."
    }
   }
  ]

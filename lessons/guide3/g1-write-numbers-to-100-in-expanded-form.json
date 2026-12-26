@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "Blue is the tens part. Red is the ones part.",
-   "ask": "Which number has 3 tens and 4 ones?",
+   "say": "Use tens and ones to explain.",
+   "ask": "What are 4 tens worth?",
    "look_for": {
-    "right": "30 + 4 = 34 · 50 + 8 = 58 · 30 + 8 = 38. 50 + 4 = 54 also works. There are 4 numbers.",
-    "mistake": "Writes 30 + 4 = 304."
+    "right": "4 tens and 5 ones; 4 tens is 40, so 45 = 40 + 5",
+    "mistake": "Says 4 tens is 4."
    }
   },
   {
@@ -251,6 +251,15 @@
    "look_for": {
     "right": "60 + 6",
     "mistake": "Writes 6 + 6, missing that the first 6 is 60."
+   }
+  },
+  {
+   "n": 29,
+   "say": "Blue is the tens part. Red is the ones part.",
+   "ask": "Which number has 3 tens and 4 ones?",
+   "look_for": {
+    "right": "30 + 4 = 34 · 50 + 8 = 58 · 30 + 8 = 38. 50 + 4 = 54 also works. There are 4 numbers.",
+    "mistake": "Writes 30 + 4 = 304."
    }
   }
  ]

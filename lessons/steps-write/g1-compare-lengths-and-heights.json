@@ -297,21 +297,23 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "youdo-7": {
-  "goal": "We find: one that works.",
+  "boxes": ["longer", "longer"],
+  "goal": "We find: the words that show why Jaber is wrong.",
   "steps": [
-   "Draw line A: 9 cm.",
-   "B is 2 cm shorter: 7 cm.",
-   "Draw line B: 7 cm.",
-   "So 9 cm > 7 cm."
+   "Jaber compares 8 and 10, but the units are not the same.",
+   "1 m = 100 cm. A meter is longer than a centimeter.",
+   "10 cm is less than 100 cm. It is less than 1 m.",
+   "8 m is more than 1 m.",
+   "So write longer, then longer: 8 m is longer than 10 cm."
   ],
-  "why": "The longer line has the greater number.",
+  "why": "Look at the units first. A meter is much longer than a centimeter.",
   "say": [
-   "Draw A first.",
-   "Measure it.",
-   "A 9 cm > B 7 cm"
+   "Look at the units first.",
+   "A meter is longer than a centimeter.",
+   "8 m is longer than 10 cm."
   ],
-  "answer": "A 9 cm > B 7 cm. Check with a ruler. A is 2 cm longer than B.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A 9 cm > B ? cm"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A 9 cm > B ? cm"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["line", 140, 90, 500, 90, "r"], ["line", 140, 190, 420, 190, "b"], ["t", 116, 90, "A", "r", 30], ["t", 116, 190, "B", "b", 30], ["t", 320, 56, "9 cm", "r", 28], ["t", 280, 156, "7 cm", "b", 28]]}, {"k": "eq", "rows": ["A 9 cm > B 7 cm"]}]]}
+  "answer": "A meter is longer than a centimeter. So 8 m is longer than 10 cm.",
+  "keep": [0, 1, {"k": "gk", "p": [["bar", [["1 m", [[100, "100 cm", "g"]]], ["10 cm", [[10, "", "r"]]]]]]}, {"k": "gk", "p": [["bar", [["8 m", [[8, "8 m", "g"]]], ["1 m", [[1, "1 m", "b"]]]]]]}, {"k": "gk", "p": [["bar", [["8 m", [[800, "8 m", "g"]]], ["10 cm", [[10, "", "r"]]]]], ["eq", "A meter is {b:longer} than a centimeter.", 26], ["eq", "8 m is {b:longer} than 10 cm.", 26]]}]
  },
  "warm-2": {
   "goal": "We find: < or > for 41 and 19.",
@@ -411,5 +413,22 @@
    "The crayon is 5 cm long."
   ],
   "answer": "The crayon is 5 cm long."
+ },
+ "youdo-10": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw line A: 9 cm.",
+   "B is 2 cm shorter: 7 cm.",
+   "Draw line B: 7 cm.",
+   "So 9 cm > 7 cm."
+  ],
+  "why": "The longer line has the greater number.",
+  "say": [
+   "Draw A first.",
+   "Measure it.",
+   "A 9 cm > B 7 cm"
+  ],
+  "answer": "A 9 cm > B 7 cm. Check with a ruler. A is 2 cm longer than B.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A 9 cm > B ? cm"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A 9 cm > B ? cm"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["line", 140, 90, 500, 90, "r"], ["line", 140, 190, 420, 190, "b"], ["t", 116, 90, "A", "r", 30], ["t", 116, 190, "B", "b", 30], ["t", 320, 56, "9 cm", "r", 28], ["t", 280, 156, "7 cm", "b", 28]]}, {"k": "eq", "rows": ["A 9 cm > B 7 cm"]}]]}
  }
 }

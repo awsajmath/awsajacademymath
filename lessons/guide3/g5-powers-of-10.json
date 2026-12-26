@@ -246,11 +246,11 @@
   },
   {
    "n": 28,
-   "say": "1 week is one-hundredth of 100 weeks.",
-   "ask": "What is 4,000 ÷ 100?",
+   "say": "Look at where the 6 is in each answer.",
+   "ask": "How many more places does the 6 move each time?",
    "look_for": {
-    "right": "41, 42, 43 or 44 km. There are 4 answers.",
-    "mistake": "Writes 40 and 45, but these give 4,000 and 4,500."
+    "right": "1. × 10 again makes it 10 times the size: the digit moves 1 more place, and a 0 holds each empty place.",
+    "mistake": "Says 10: mixes up × 10 with the number of places the 6 moves."
    }
   },
   {
@@ -260,6 +260,15 @@
    "look_for": {
     "right": "120 km; 12,000 km",
     "mistake": "Writes 12 km: divides by 100, not 10."
+   }
+  },
+  {
+   "n": 30,
+   "say": "1 week is one-hundredth of 100 weeks.",
+   "ask": "What is 4,000 ÷ 100?",
+   "look_for": {
+    "right": "41, 42, 43 or 44 km. There are 4 answers.",
+    "mistake": "Writes 40 and 45, but these give 4,000 and 4,500."
    }
   }
  ]

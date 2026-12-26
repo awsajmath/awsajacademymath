@@ -19,3 +19,13 @@ g5-volume-of-composite-solids/extra.html
 g5-solve-problems-with-multiplication/extra.html
 g5-angles-in-a-triangle-special-cases/extra.html
 g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange/sheet.html
+g1-recognise-a-half/extra.html
+g2-the-2-4-and-8-times-tables/extra.html
+g2-multiples-of-5-and-10/sheet.html
+g2-scaling/extra.html
+g2-understand-the-numerators-of-non-unit-fractions/extra.html
+g4-10-100-1000-10000-100000-more-or-less/extra.html
+g4-subtract-whole-numbers-with-more-than-four-digits/extra.html
+g4-understand-negative-numbers/sheet.html
+g5-scale-drawing/sheet.html
+g5-similar-shapes/sheet.html

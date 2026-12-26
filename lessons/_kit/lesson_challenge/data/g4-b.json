@@ -1023,8 +1023,7 @@
    "one_line": true
   },
   "e": {
-   "mode": "swap",
-   "slide": 27,
+   "mode": "add",
    "p": "The midpoint of a number line is 500,000. What could the 2 ends be? Find 3 ways.",
    "lines": [
     "{400,000} and {600,000}",
@@ -2282,8 +2281,7 @@
    "why": "650 is halfway between 600 and 700."
   },
   "e": {
-   "mode": "swap",
-   "slide": 29,
+   "mode": "add",
    "p": "Find 3 numbers. Rounding to the nearest 10 and the nearest 100 gives the same answer. No number ends in 0.",
    "lines": [
     "{298} → {300} and {300}",
@@ -2385,8 +2383,7 @@
    "why": "Halfway or more rounds up."
   },
   "e": {
-   "mode": "swap",
-   "slide": 25,
+   "mode": "add",
    "p": "Use each card once. Make a 5-digit number that rounds to 30,000 (nearest 10,000). Find 3 ways.",
    "lines": [
     "{26,347}",
