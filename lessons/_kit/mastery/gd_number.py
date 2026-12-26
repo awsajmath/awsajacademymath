@@ -85,10 +85,10 @@ def nline(a, b, k, lab, mark=None, y=70):
     X = lambda j: 22 + j * 176 / k; o = f'<path d="M12 {y}H208" stroke="#222" stroke-width="2.4"/>' + ''.join(f'<path d="M{X(j):.1f} {y - 8}v16" stroke="#222" stroke-width="2.2"/>' for j in range(k + 1))
     for j, t in lab.items(): z = 14 if len(t) > 6 else 15; w = len(t) * z * .56; x = min(max(X(j), w / 2 + 2), 218 - w / 2); o += tx(round(x, 1), y + 28, t, z, BL)
     return o + (arr(X(mark), y - 42, X(mark), y - 12, OR) if mark is not None else '')
+NLV = [(0, 10000000, 10), (0, 10000000, 5), (0, 1000000, 10), (0, 10000000, 4), (0, 1000000, 5), (2000000, 3000000, 10), (4000000, 6000000, 5), (0, 5000000, 10)]
 def nlv(l):
-    Z = [(0, 10000000, 10), (0, 10000000, 5), (0, 1000000, 10), (0, 10000000, 4), (0, 1000000, 5), (2000000, 3000000, 10), (4000000, 6000000, 5), (0, 5000000, 10)]
     def mk(i):
-        a, b, k = Z[i]; t = b - a; v = t // k; A = n(v); w = f'{n(b)} {M} {n(a)}' if a else ''
+        a, b, k = NLV[i]; t = b - a; v = t // k; A = n(v); w = f'{n(b)} {M} {n(a)}' if a else ''
         ss = ([st('Find the length', '', w, n(t), nline(a, b, k, {0: n(a), k: n(b)}))] if a else []) + [st('Divide', f'There are {k} equal parts.', f'{n(t)} ÷ {k}', A, None if a else nline(a, b, k, {0: n(a), k: n(b)}))]
         s = G('The value of each part', f'A line goes from {n(a)} to {n(b)}. It has {k} equal parts. Find the value of each part.', ss, A, [f'{n(t)} ÷ {k} = ?', A, f'Each part is {A}.'], [bdiv(t, k), ex(f'{n(t)} ÷ {k}'), dict(k='pvslide', n=n(t), op='÷', by=10) if k == 10 else fm(t, [f'÷ {k}'], '?')], ('I find how long the line is. / I divide by the number of parts.', f'{n(t)} ÷ {k} = [{A}].'), (['Fold a paper strip into equal parts.', f'Write {n(a)} and {n(b)} at the ends.', 'Find 1 part.'], [f'Draw a line with {k} equal parts.', 'Write the 2 ends.', 'Divide to find 1 part.']), [nline(a, b, k, {0: n(a), k: n(b)}), nline(a, b, k, {0: n(a), 1 if k < 6 else 2: ('+ ' if a else '') + (A if k < 6 else n(2 * v))} if 0 else {0: n(a), k: n(b)}) + tx(110, 26, f'1 part = {A}', 20, OR)], f'Count the <b>parts</b>, not the marks. {k + 1} marks make {k} parts.', f'“{n(t)} divided by {k} is {A}.”', unit='Each part is')
         s.how = [f'Find the length: [[{n(t)}]]', f'Divide by {k}: [[{A}]]', f'Write: 1 part is [[{A}]]']
@@ -384,3 +384,10 @@ def lessons():
         for p in [p for t in x['types'] for p in t['finish'] + t['own']] + x['exit']:
             if p['how'][0].startswith('Solve: '): p['how'][0] = p['how'][0].replace('Solve: ', 'Solve it yourself: ') if len(p['how'][0]) < 40 else 'Solve it yourself: ' + re.search(r'\[\[.*?\]\]', p['how'][0])[0]
     return out
+
+
+# ------------------------------------------------------------------ the skill pages (skill.py): new problems for each type
+def skill_more():
+    k = len(NLV); NLV.extend([(0, 1000000, 4), (0, 2000000, 10), (0, 4000000, 5), (5000000, 6000000, 4), (0, 6000000, 10), (0, 8000000, 4), (1000000, 3000000, 10), (0, 3000000, 5), (7000000, 8000000, 5), (6000000, 10000000, 4)])
+    f = nlv(None); T = [prob(f(i)) for i in range(k, len(NLV))]; del NLV[k:]
+    return {'g5-number-line-to-10000000': [T, [], []]}

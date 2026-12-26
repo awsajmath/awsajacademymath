@@ -1,20 +1,20 @@
 {
  "about": "Weekly quizzes: grade level (per grade, pacing and week) and pathway review-day quizzes (per strand, grade step and week). Built by lessons/_kit/render_weekly_quiz.py. Not read by assess.js yet. The site serves one student PDF and one key PDF per week (files); the HTML sources and items.json stay on GitHub (git_only).",
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "counts": {
   "quizzes": 819,
-  "questions": 3944,
+  "questions": 3945,
   "week": 2733,
-  "as_is": 3034,
-  "same_question": 683,
-  "new_problem": 3172,
+  "as_is": 3018,
+  "same_question": 680,
+  "new_problem": 3130,
   "gate_fail": 0,
-  "gate_warn": 4624,
+  "gate_warn": 4646,
   "layout_fail": 1,
-  "layout_warn": 1365,
-  "review": 1211,
-  "numbers": 910,
-  "same_problem": 89
+  "layout_warn": 1335,
+  "review": 1212,
+  "same_problem": 135,
+  "numbers": 927
  },
  "quizzes": [
   {
@@ -204,11 +204,10 @@
     "pk-compare-circles-and-triangles"
    ],
    "ccss": [
-    "K.CC.B.4",
+    "K.CC.A.3",
     "K.CC.B.5",
     "K.G.A.2",
     "K.G.B.4",
-    "K.MD.B.3",
     "K.OA.A.3"
    ],
    "merged_weeks": [],
@@ -324,7 +323,7 @@
     "pk-combine-shapes-with-4-sides"
    ],
    "ccss": [
-    "K.CC.B.4",
+    "K.CC.A.3",
     "K.CC.B.5",
     "K.G.A.2",
     "K.G.B.6",
@@ -441,7 +440,6 @@
     "pk-find-a-balance"
    ],
    "ccss": [
-    "K.CC.A.3",
     "K.CC.B.4",
     "K.CC.B.5",
     "K.MD.A.2",
@@ -450,7 +448,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -521,12 +519,12 @@
     "K.CC.A.3",
     "K.CC.B.5",
     "K.MD.A.1",
-    "K.MD.A.2"
+    "K.OA.A.3"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -599,7 +597,6 @@
     "pk-compare-length"
    ],
    "ccss": [
-    "K.CC.A.3",
     "K.CC.B.5",
     "K.MD.A.1",
     "K.MD.A.2",
@@ -610,7 +607,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -689,7 +686,7 @@
     "K.CC.B.5",
     "K.CC.C.6",
     "K.CC.C.7",
-    "K.MD.A.1",
+    "K.OA.A.1",
     "K.OA.A.3"
    ],
    "merged_weeks": [],
@@ -805,7 +802,7 @@
     "pk-find-2-d-shapes-within-3-d-shapes"
    ],
    "ccss": [
-    "K.CC.B.4",
+    "K.CC.A.3",
     "K.CC.B.5",
     "K.G.A.2",
     "K.G.A.3",
@@ -887,7 +884,8 @@
     "K.G.A.1",
     "K.G.A.2",
     "K.G.A.3",
-    "K.OA.A.3"
+    "K.OA.A.3",
+    "K.OA.A.4"
    ],
    "merged_weeks": [],
    "gate": {
@@ -975,7 +973,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -1049,10 +1047,11 @@
    "ccss": [
     "K.CC.A.1",
     "K.CC.A.2",
-    "K.G.A.1",
+    "K.CC.B.5",
     "K.G.A.2",
     "K.G.B.4",
-    "K.G.B.6"
+    "K.G.B.6",
+    "K.NBT.A.1"
    ],
    "merged_weeks": [],
    "gate": {
@@ -1171,7 +1170,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -1203,13 +1202,14 @@
    ],
    "ccss": [
     "K.G.B.6",
+    "K.MD.B.3",
     "K.OA.A.1",
     "K.OA.A.3"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -1242,12 +1242,13 @@
    "ccss": [
     "K.G.B.5",
     "K.G.B.6",
-    "K.OA.A.3"
+    "K.OA.A.1",
+    "K.OA.A.2"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -1285,7 +1286,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -1320,14 +1321,14 @@
    ],
    "ccss": [
     "K.G.A.1",
-    "K.OA.A.1"
+    "K.G.B.5"
    ],
    "merged_weeks": [
     39
    ],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -1515,10 +1516,10 @@
     "pk-identify-and-name-circles-and-triangles"
    ],
    "ccss": [
+    "K.CC.A.3",
     "K.CC.B.4",
     "K.CC.B.5",
     "K.G.A.2",
-    "K.MD.B.3",
     "K.OA.A.3"
    ],
    "merged_weeks": [],
@@ -1633,7 +1634,7 @@
     "pk-identify-and-name-shapes-with-4-sides"
    ],
    "ccss": [
-    "K.CC.B.4",
+    "K.CC.A.3",
     "K.CC.B.5",
     "K.G.A.2",
     "K.OA.A.3"
@@ -1675,7 +1676,8 @@
     "K.CC.A.3",
     "K.CC.B.4",
     "K.CC.B.5",
-    "K.G.A.2"
+    "K.G.A.2",
+    "K.OA.A.3"
    ],
    "merged_weeks": [],
    "gate": {
@@ -1748,7 +1750,6 @@
     "pk-conceptual-subitising-to-5"
    ],
    "ccss": [
-    "K.CC.A.3",
     "K.CC.B.4",
     "K.CC.B.5",
     "K.OA.A.3"
@@ -1756,7 +1757,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -1863,9 +1864,10 @@
     "pk-double-to-8-make-a-double"
    ],
    "ccss": [
+    "K.CC.A.3",
+    "K.CC.B.5",
     "K.MD.A.1",
-    "K.OA.A.1",
-    "K.OA.A.3"
+    "K.OA.A.1"
    ],
    "merged_weeks": [],
    "gate": {
@@ -1915,7 +1917,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -1952,7 +1954,7 @@
     "K.CC.C.6",
     "K.CC.C.7",
     "K.MD.A.2",
-    "K.OA.A.3"
+    "K.OA.A.1"
    ],
    "merged_weeks": [],
    "gate": {
@@ -2105,12 +2107,13 @@
     "pk-recognise-and-name-3-d-shapes"
    ],
    "ccss": [
-    "K.CC.C.6",
-    "K.CC.C.7",
+    "K.CC.A.3",
+    "K.CC.B.5",
     "K.G.A.2",
     "K.G.A.3",
     "K.OA.A.1",
-    "K.OA.A.3"
+    "K.OA.A.3",
+    "K.OA.A.4"
    ],
    "merged_weeks": [],
    "gate": {
@@ -2182,6 +2185,7 @@
     "pk-3-d-shapes-in-the-environment"
    ],
    "ccss": [
+    "K.CC.B.5",
     "K.G.A.1",
     "K.OA.A.1",
     "K.OA.A.3"
@@ -2272,7 +2276,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -2346,9 +2350,10 @@
    "ccss": [
     "K.CC.A.1",
     "K.CC.A.2",
-    "K.G.A.1",
+    "K.CC.B.5",
     "K.G.A.2",
-    "K.G.B.4"
+    "K.G.B.4",
+    "K.NBT.A.1"
    ],
    "merged_weeks": [],
    "gate": {
@@ -2425,15 +2430,15 @@
    "ccss": [
     "K.CC.A.2",
     "K.CC.B.4",
-    "K.G.B.6",
-    "K.MD.B.3"
+    "K.G.A.2",
+    "K.G.B.6"
    ],
    "merged_weeks": [
     33
    ],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -2464,9 +2469,9 @@
     "pk-create-own-pattern-rules"
    ],
    "ccss": [
-    "K.G.B.4",
     "K.G.B.6",
-    "K.OA.A.1"
+    "K.OA.A.1",
+    "K.OA.A.2"
    ],
    "merged_weeks": [
     35
@@ -2760,13 +2765,12 @@
    "ccss": [
     "K.CC.A.3",
     "K.CC.B.4",
-    "K.CC.B.5",
-    "K.MD.B.3"
+    "K.CC.B.5"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -2797,16 +2801,16 @@
     "pk-identify-and-name-circles-and-triangles"
    ],
    "ccss": [
+    "K.CC.A.3",
     "K.CC.B.4",
     "K.CC.B.5",
-    "K.CC.C.6",
     "K.G.A.2",
     "K.OA.A.3"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -2876,7 +2880,6 @@
    ],
    "ccss": [
     "K.CC.A.3",
-    "K.CC.B.4",
     "K.CC.B.5",
     "K.OA.A.3"
    ],
@@ -2957,7 +2960,8 @@
     "K.CC.A.3",
     "K.CC.B.4",
     "K.CC.B.5",
-    "K.G.A.2"
+    "K.G.A.2",
+    "K.OA.A.3"
    ],
    "merged_weeks": [],
    "gate": {
@@ -3030,7 +3034,6 @@
     "pk-conceptual-subitising-to-5"
    ],
    "ccss": [
-    "K.CC.A.3",
     "K.CC.B.4",
     "K.CC.B.5",
     "K.OA.A.3"
@@ -3038,7 +3041,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -3185,7 +3188,7 @@
     "pk-compare-length"
    ],
    "ccss": [
-    "K.CC.A.3",
+    "K.CC.B.4",
     "K.CC.B.5",
     "K.MD.A.1",
     "K.MD.A.2",
@@ -3195,7 +3198,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -3261,7 +3264,6 @@
     "pk-compare-numbers-to-10"
    ],
    "ccss": [
-    "K.CC.A.3",
     "K.CC.B.4",
     "K.CC.B.5",
     "K.CC.C.6",
@@ -3305,6 +3307,7 @@
     "K.CC.A.3",
     "K.CC.B.4",
     "K.CC.B.5",
+    "K.OA.A.1",
     "K.OA.A.3"
    ],
    "merged_weeks": [],
@@ -3380,9 +3383,9 @@
     "pk-copy-and-continue-patterns"
    ],
    "ccss": [
-    "K.CC.A.3",
-    "K.CC.B.4",
     "K.CC.B.5",
+    "K.CC.C.6",
+    "K.CC.C.7",
     "K.G.A.2",
     "K.G.A.3",
     "K.OA.A.3"
@@ -3467,7 +3470,6 @@
     "K.CC.A.1",
     "K.CC.A.2",
     "K.CC.B.4",
-    "K.CC.B.5",
     "K.G.A.2",
     "K.G.A.3",
     "K.OA.A.3"
@@ -3475,7 +3477,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -3549,7 +3551,7 @@
     "K.CC.A.2",
     "K.CC.B.5",
     "K.G.B.6",
-    "K.OA.A.3"
+    "K.NBT.A.1"
    ],
    "merged_weeks": [],
    "gate": {
@@ -3623,16 +3625,17 @@
     "pk-identify-units-of-repeating-patterns"
    ],
    "ccss": [
+    "K.CC.A.2",
+    "K.CC.B.4",
     "K.G.B.6",
-    "K.OA.A.1",
-    "K.OA.A.2"
+    "K.OA.A.1"
    ],
    "merged_weeks": [
     34
    ],
    "gate": {
     "fail": 0,
-    "warn": 9,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -4069,7 +4072,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -4144,7 +4147,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 9,
     "layout_fail": 0
    }
   },
@@ -4180,7 +4183,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -4221,7 +4224,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -4309,7 +4312,7 @@
    "pacing": "standard",
    "strand": null,
    "week": 17,
-   "title": "Week 4 quiz",
+   "title": "Week 1 quiz",
    "subtitle": "Geometry",
    "topic": "Left and right",
    "files": {
@@ -4336,7 +4339,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -4346,7 +4349,7 @@
    "pacing": "standard",
    "strand": null,
    "week": 18,
-   "title": "Week 1 quiz",
+   "title": "Week 2 quiz",
    "subtitle": "Geometry",
    "topic": "Position words; 3D shapes",
    "files": {
@@ -4378,7 +4381,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -4388,7 +4391,7 @@
    "pacing": "standard",
    "strand": null,
    "week": 19,
-   "title": "Week 2 quiz",
+   "title": "Week 3 quiz",
    "subtitle": "Geometry",
    "topic": "2D shapes: name, sides, vertices and sort",
    "files": {
@@ -4419,7 +4422,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -4429,7 +4432,7 @@
    "pacing": "standard",
    "strand": null,
    "week": 20,
-   "title": "Week 3 quiz",
+   "title": "Week 4 quiz",
    "subtitle": "Geometry",
    "topic": "Shape patterns; build shapes",
    "files": {
@@ -4459,7 +4462,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -4469,7 +4472,7 @@
    "pacing": "standard",
    "strand": null,
    "week": 21,
-   "title": "Week 4 quiz",
+   "title": "Week 1 quiz",
    "subtitle": "Addition and subtraction",
    "topic": "Parts and wholes",
    "files": {
@@ -4507,7 +4510,7 @@
    "pacing": "standard",
    "strand": null,
    "week": 22,
-   "title": "Week 1 quiz",
+   "title": "Week 2 quiz",
    "subtitle": "Addition and subtraction",
    "topic": "Number sentences; number bonds to 10",
    "files": {
@@ -4539,7 +4542,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -4549,7 +4552,7 @@
    "pacing": "standard",
    "strand": null,
    "week": 23,
-   "title": "Week 2 quiz",
+   "title": "Week 3 quiz",
    "subtitle": "Addition and subtraction",
    "topic": "Add together and add more",
    "files": {
@@ -4589,7 +4592,7 @@
    "pacing": "standard",
    "strand": null,
    "week": 24,
-   "title": "Week 3 quiz",
+   "title": "Week 4 quiz",
    "subtitle": "Addition and subtraction",
    "topic": "Find a part",
    "files": {
@@ -4608,7 +4611,7 @@
     "k-find-a-part"
    ],
    "ccss": [
-    "K.G.B.5",
+    "K.G.A.2",
     "K.OA.A.1",
     "K.OA.A.3"
    ],
@@ -4625,7 +4628,7 @@
    "pacing": "standard",
    "strand": null,
    "week": 25,
-   "title": "Week 4 quiz",
+   "title": "Week 5 quiz",
    "subtitle": "Addition and subtraction",
    "topic": "Fact families; take away",
    "files": {
@@ -4662,7 +4665,7 @@
    "pacing": "standard",
    "strand": null,
    "week": 26,
-   "title": "Week 5 quiz",
+   "title": "Week 6 quiz",
    "subtitle": "Addition and subtraction",
    "topic": "Take away; subtract on a number line",
    "files": {
@@ -4691,7 +4694,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 2,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -4701,7 +4704,7 @@
    "pacing": "standard",
    "strand": null,
    "week": 27,
-   "title": "Week 6 quiz",
+   "title": "Week 7 quiz",
    "subtitle": "Addition and subtraction",
    "topic": "Add and subtract within 5; count on; doubles",
    "files": {
@@ -4729,7 +4732,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -4739,7 +4742,7 @@
    "pacing": "standard",
    "strand": null,
    "week": 28,
-   "title": "Week 7 quiz",
+   "title": "Week 8 quiz",
    "subtitle": "Addition and subtraction",
    "topic": "Subtract by counting back",
    "files": {
@@ -4760,8 +4763,7 @@
    ],
    "ccss": [
     "K.OA.A.1",
-    "K.OA.A.2",
-    "K.OA.A.3"
+    "K.OA.A.2"
    ],
    "merged_weeks": [],
    "gate": {
@@ -4776,7 +4778,7 @@
    "pacing": "standard",
    "strand": null,
    "week": 29,
-   "title": "Week 8 quiz",
+   "title": "Week 9 quiz",
    "subtitle": "Measurement",
    "topic": "Missing numbers; doubles",
    "files": {
@@ -4800,8 +4802,7 @@
     "k-months-of-the-year"
    ],
    "ccss": [
-    "K.OA.A.1",
-    "K.OA.A.2"
+    "K.OA.A.1"
    ],
    "merged_weeks": [
     30,
@@ -5115,8 +5116,8 @@
    ],
    "ccss": [
     "K.CC.A.1",
-    "K.CC.A.2",
     "K.CC.A.3",
+    "K.CC.B.4",
     "K.CC.C.6",
     "K.NBT.A.1"
    ],
@@ -5192,10 +5193,10 @@
     "k-1-more-1-less"
    ],
    "ccss": [
-    "K.CC.A.1",
-    "K.CC.A.2",
     "K.CC.A.3",
     "K.CC.B.4",
+    "K.CC.C.6",
+    "K.CC.C.7",
     "K.NBT.A.1"
    ],
    "merged_weeks": [],
@@ -5235,7 +5236,6 @@
    "ccss": [
     "K.CC.B.4",
     "K.CC.C.6",
-    "K.CC.C.7",
     "K.NBT.A.1"
    ],
    "merged_weeks": [],
@@ -5317,7 +5317,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -5349,7 +5349,7 @@
     "K.CC.B.4",
     "K.MD.A.1",
     "K.MD.A.2",
-    "K.NBT.A.1"
+    "K.MD.B.3"
    ],
    "merged_weeks": [],
    "gate": {
@@ -5430,7 +5430,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -5440,7 +5440,7 @@
    "pacing": "priority",
    "strand": null,
    "week": 17,
-   "title": "Week 4 quiz",
+   "title": "Week 1 quiz",
    "subtitle": "Geometry",
    "topic": "Left and right",
    "files": {
@@ -5463,12 +5463,12 @@
     "K.G.A.1",
     "K.MD.A.1",
     "K.MD.A.2",
-    "K.NBT.A.1"
+    "K.MD.B.3"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -5478,7 +5478,7 @@
    "pacing": "priority",
    "strand": null,
    "week": 18,
-   "title": "Week 1 quiz",
+   "title": "Week 2 quiz",
    "subtitle": "Geometry",
    "topic": "Position words",
    "files": {
@@ -5505,7 +5505,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -5515,7 +5515,7 @@
    "pacing": "priority",
    "strand": null,
    "week": 19,
-   "title": "Week 2 quiz",
+   "title": "Week 3 quiz",
    "subtitle": "Geometry",
    "topic": "2D and 3D shapes; parts and wholes",
    "files": {
@@ -5548,7 +5548,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -5558,8 +5558,8 @@
    "pacing": "priority",
    "strand": null,
    "week": 20,
-   "title": "Week 3 quiz",
-   "subtitle": "Geometry",
+   "title": "Week 4 quiz",
+   "subtitle": "Addition and subtraction · Geometry",
    "topic": "Part-whole; build and put together shapes",
    "files": {
     "paper": "lessons/tests/quiz-k-priority/w20.pdf",
@@ -5589,7 +5589,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -5599,7 +5599,7 @@
    "pacing": "priority",
    "strand": null,
    "week": 21,
-   "title": "Week 4 quiz",
+   "title": "Week 1 quiz",
    "subtitle": "Addition and subtraction",
    "topic": "Write number sentences",
    "files": {
@@ -5635,7 +5635,7 @@
    "pacing": "priority",
    "strand": null,
    "week": 22,
-   "title": "Week 1 quiz",
+   "title": "Week 2 quiz",
    "subtitle": "Addition and subtraction",
    "topic": "Number bonds to 10",
    "files": {
@@ -5662,7 +5662,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -5672,7 +5672,7 @@
    "pacing": "priority",
    "strand": null,
    "week": 23,
-   "title": "Week 2 quiz",
+   "title": "Week 3 quiz",
    "subtitle": "Addition and subtraction",
    "topic": "Number bonds to 10; addition",
    "files": {
@@ -5695,7 +5695,7 @@
    ],
    "ccss": [
     "K.G.A.2",
-    "K.G.A.3",
+    "K.G.B.4",
     "K.OA.A.1",
     "K.OA.A.2",
     "K.OA.A.3",
@@ -5714,7 +5714,7 @@
    "pacing": "priority",
    "strand": null,
    "week": 25,
-   "title": "Week 3 quiz",
+   "title": "Week 4 quiz",
    "subtitle": "Addition and subtraction",
    "topic": "Find a part; fact families",
    "files": {
@@ -5752,7 +5752,7 @@
    "pacing": "priority",
    "strand": null,
    "week": 26,
-   "title": "Week 4 quiz",
+   "title": "Week 5 quiz",
    "subtitle": "Addition and subtraction",
    "topic": "Take away; subtract on a number line",
    "files": {
@@ -5783,7 +5783,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 1,
+    "warn": 3,
     "layout_fail": 0
    }
   },
@@ -5793,7 +5793,7 @@
    "pacing": "priority",
    "strand": null,
    "week": 28,
-   "title": "Week 5 quiz",
+   "title": "Week 6 quiz",
    "subtitle": "Addition and subtraction",
    "topic": "Add and subtract within 5; count on; doubles",
    "files": {
@@ -5816,13 +5816,12 @@
    "ccss": [
     "K.OA.A.1",
     "K.OA.A.2",
-    "K.OA.A.4",
     "K.OA.A.5"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -5832,7 +5831,7 @@
    "pacing": "priority",
    "strand": null,
    "week": 29,
-   "title": "Week 6 quiz",
+   "title": "Week 7 quiz",
    "subtitle": "Measurement",
    "topic": "Subtract by counting back",
    "files": {
@@ -5857,8 +5856,7 @@
    "ccss": [
     "K.OA.A.1",
     "K.OA.A.2",
-    "K.OA.A.3",
-    "K.OA.A.5"
+    "K.OA.A.3"
    ],
    "merged_weeks": [
     37,
@@ -6162,9 +6160,8 @@
     "k-understand-20"
    ],
    "ccss": [
-    "K.CC.A.1",
-    "K.CC.A.2",
     "K.CC.A.3",
+    "K.CC.B.4",
     "K.CC.C.6",
     "K.NBT.A.1"
    ],
@@ -6241,15 +6238,15 @@
    ],
    "ccss": [
     "K.CC.A.1",
-    "K.CC.A.2",
     "K.CC.A.3",
     "K.CC.B.4",
+    "K.CC.C.7",
     "K.NBT.A.1"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -6282,13 +6279,13 @@
    ],
    "ccss": [
     "K.CC.A.1",
-    "K.CC.C.7",
+    "K.CC.C.6",
     "K.NBT.A.1"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -6393,8 +6390,8 @@
     "k-heavier-and-lighter"
    ],
    "ccss": [
-    "K.CC.A.1",
     "K.CC.A.3",
+    "K.CC.B.4",
     "K.MD.A.1",
     "K.MD.A.2",
     "K.NBT.A.1"
@@ -6477,7 +6474,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -6508,12 +6505,12 @@
    "ccss": [
     "K.G.A.1",
     "K.MD.A.1",
-    "K.NBT.A.1"
+    "K.MD.B.3"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -6550,7 +6547,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 9,
     "layout_fail": 0
    }
   },
@@ -6698,7 +6695,7 @@
    ],
    "ccss": [
     "K.G.A.1",
-    "K.G.B.5",
+    "K.G.B.6",
     "K.OA.A.1",
     "K.OA.A.3"
    ],
@@ -6735,8 +6732,7 @@
     "k-addition-add-together"
    ],
    "ccss": [
-    "K.G.A.2",
-    "K.G.A.3",
+    "K.G.B.4",
     "K.OA.A.1",
     "K.OA.A.4"
    ],
@@ -7275,7 +7271,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -7349,7 +7345,7 @@
     "1.G.A.1",
     "1.G.A.2",
     "1.NBT.C.4",
-    "1.NBT.C.6"
+    "1.OA.C.6"
    ],
    "merged_weeks": [],
    "gate": {
@@ -7387,7 +7383,7 @@
     "1.G.A.1",
     "1.G.A.3",
     "1.NBT.C.4",
-    "1.NBT.C.6"
+    "1.OA.C.6"
    ],
    "merged_weeks": [],
    "gate": {
@@ -7499,7 +7495,7 @@
     "g1-measure-in-centimetres"
    ],
    "ccss": [
-    "1.G.A.1",
+    "1.G.A.2",
     "1.G.A.3",
     "1.MD.A.1",
     "1.MD.A.2"
@@ -7507,7 +7503,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -7623,18 +7619,17 @@
     "g1-add-and-subtract-1s"
    ],
    "ccss": [
+    "1.MD.A.1",
     "1.MD.C.4",
-    "1.NBT.B.3",
     "1.NBT.C.4",
     "1.OA.B.3",
     "1.OA.B.4",
-    "1.OA.C.5",
-    "1.OA.C.6"
+    "1.OA.C.5"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -7646,6 +7641,7 @@
    "week": 21,
    "title": "Week 2 quiz",
    "subtitle": "Addition and subtraction",
+   "topic": "Count on and back; subtract across 10",
    "files": {
     "paper": "lessons/tests/quiz-g1-standard/w21.pdf",
     "key": "lessons/tests/quiz-g1-standard/w21-key.pdf"
@@ -7678,8 +7674,7 @@
     "fail": 0,
     "warn": 8,
     "layout_fail": 0
-   },
-   "topic": "Count on and back; subtract across 10"
+   }
   },
   {
    "kind": "grade",
@@ -7689,6 +7684,7 @@
    "week": 22,
    "title": "Week 3 quiz",
    "subtitle": "Addition and subtraction",
+   "topic": "Missing numbers; word problems to 20",
    "files": {
     "paper": "lessons/tests/quiz-g1-standard/w22.pdf",
     "key": "lessons/tests/quiz-g1-standard/w22-key.pdf"
@@ -7721,8 +7717,7 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   },
-   "topic": "Missing numbers; word problems to 20"
+   }
   },
   {
    "kind": "grade",
@@ -7732,6 +7727,7 @@
    "week": 23,
    "title": "Week 4 quiz",
    "subtitle": "Addition and subtraction · Multiplication and division",
+   "topic": "“How many more” and “how many fewer” problems",
    "files": {
     "paper": "lessons/tests/quiz-g1-standard/w23.pdf",
     "key": "lessons/tests/quiz-g1-standard/w23-key.pdf"
@@ -7762,8 +7758,7 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   },
-   "topic": "“How many more” and “how many fewer” problems"
+   }
   },
   {
    "kind": "grade",
@@ -8098,7 +8093,8 @@
    ],
    "ccss": [
     "1.G.A.1",
-    "1.NBT.A.1"
+    "1.NBT.C.4",
+    "1.OA.C.6"
    ],
    "merged_weeks": [],
    "gate": {
@@ -8181,7 +8177,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -8220,7 +8216,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -8364,13 +8360,13 @@
    ],
    "ccss": [
     "1.G.A.3",
-    "1.MD.C.4",
-    "1.NBT.B.3"
+    "1.MD.A.1",
+    "1.MD.C.4"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -8440,8 +8436,8 @@
     "g1-add-and-subtract-1s"
    ],
    "ccss": [
+    "1.MD.A.1",
     "1.MD.C.4",
-    "1.NBT.B.3",
     "1.NBT.C.4",
     "1.OA.B.3",
     "1.OA.B.4",
@@ -8463,6 +8459,7 @@
    "week": 21,
    "title": "Week 2 quiz",
    "subtitle": "Addition and subtraction",
+   "topic": "Count on and back; add three numbers",
    "files": {
     "paper": "lessons/tests/quiz-g1-priority/w21.pdf",
     "key": "lessons/tests/quiz-g1-priority/w21-key.pdf"
@@ -8494,8 +8491,7 @@
     "fail": 0,
     "warn": 7,
     "layout_fail": 0
-   },
-   "topic": "Count on and back; add three numbers"
+   }
   },
   {
    "kind": "grade",
@@ -8505,6 +8501,7 @@
    "week": 22,
    "title": "Week 3 quiz",
    "subtitle": "Addition and subtraction",
+   "topic": "Subtract across 10; missing numbers to 20",
    "files": {
     "paper": "lessons/tests/quiz-g1-priority/w22.pdf",
     "key": "lessons/tests/quiz-g1-priority/w22-key.pdf"
@@ -8536,8 +8533,7 @@
     "fail": 0,
     "warn": 2,
     "layout_fail": 0
-   },
-   "topic": "Subtract across 10; missing numbers to 20"
+   }
   },
   {
    "kind": "grade",
@@ -8547,6 +8543,7 @@
    "week": 23,
    "title": "Week 4 quiz",
    "subtitle": "Addition and subtraction",
+   "topic": "One-step word problems to 20",
    "files": {
     "paper": "lessons/tests/quiz-g1-priority/w23.pdf",
     "key": "lessons/tests/quiz-g1-priority/w23-key.pdf"
@@ -8568,15 +8565,14 @@
    "ccss": [
     "1.MD.C.4",
     "1.OA.A.1",
-    "1.OA.C.6"
+    "1.OA.D.8"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 2,
+    "warn": 1,
     "layout_fail": 0
-   },
-   "topic": "One-step word problems to 20"
+   }
   },
   {
    "kind": "grade",
@@ -8893,8 +8889,8 @@
     "items": "lessons/tests/quiz-g1-essential/items.json"
    },
    "path": "versions.essential.forms.w06.items",
-   "questions": 5,
-   "review": 1,
+   "questions": 6,
+   "review": 2,
    "lessons": [
     "g1-bonds-to-100-tens",
     "g1-add-across-a-10",
@@ -8912,7 +8908,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 9,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -8979,7 +8975,7 @@
    ],
    "ccss": [
     "1.G.A.1",
-    "1.NBT.A.1",
+    "1.NBT.B.3",
     "1.NBT.C.5"
    ],
    "merged_weeks": [],
@@ -9126,13 +9122,12 @@
    ],
    "ccss": [
     "1.G.A.1",
-    "1.G.A.2",
     "1.G.A.3"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -9199,13 +9194,13 @@
     "g1-unit-fractions"
    ],
    "ccss": [
-    "1.G.A.2",
+    "1.G.A.1",
     "1.G.A.3"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -9216,7 +9211,7 @@
    "strand": null,
    "week": 15,
    "title": "Week 1 quiz",
-   "subtitle": "Measurement and data",
+   "subtitle": "Measurement",
    "topic": "Measure length with objects",
    "files": {
     "paper": "lessons/tests/quiz-g1-essential/w15.pdf",
@@ -9403,6 +9398,7 @@
    "week": 21,
    "title": "Week 1 quiz",
    "subtitle": "Addition and subtraction",
+   "topic": "Count on; fact families; add and subtract 1s",
    "files": {
     "paper": "lessons/tests/quiz-g1-essential/w21.pdf",
     "key": "lessons/tests/quiz-g1-essential/w21-key.pdf"
@@ -9434,8 +9430,7 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   },
-   "topic": "Count on; fact families; add and subtract 1s"
+   }
   },
   {
    "kind": "grade",
@@ -9445,6 +9440,7 @@
    "week": 22,
    "title": "Week 2 quiz",
    "subtitle": "Addition and subtraction",
+   "topic": "Subtract across 10; missing numbers to 20",
    "files": {
     "paper": "lessons/tests/quiz-g1-essential/w22.pdf",
     "key": "lessons/tests/quiz-g1-essential/w22-key.pdf"
@@ -9473,8 +9469,7 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   },
-   "topic": "Subtract across 10; missing numbers to 20"
+   }
   },
   {
    "kind": "grade",
@@ -9484,6 +9479,7 @@
    "week": 23,
    "title": "Week 3 quiz",
    "subtitle": "Addition and subtraction",
+   "topic": "Missing numbers; word problems to 20",
    "files": {
     "paper": "lessons/tests/quiz-g1-essential/w23.pdf",
     "key": "lessons/tests/quiz-g1-essential/w23-key.pdf"
@@ -9505,16 +9501,14 @@
    "ccss": [
     "1.MD.C.4",
     "1.OA.A.1",
-    "1.OA.C.6",
     "1.OA.D.8"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 3,
+    "warn": 2,
     "layout_fail": 0
-   },
-   "topic": "Missing numbers; word problems to 20"
+   }
   },
   {
    "kind": "grade",
@@ -9524,6 +9518,7 @@
    "week": 24,
    "title": "Week 4 quiz",
    "subtitle": "Addition and subtraction · Multiplication and division",
+   "topic": "One-step word problems to 20",
    "files": {
     "paper": "lessons/tests/quiz-g1-essential/w24.pdf",
     "key": "lessons/tests/quiz-g1-essential/w24-key.pdf"
@@ -9552,8 +9547,7 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   },
-   "topic": "One-step word problems to 20"
+   }
   },
   {
    "kind": "grade",
@@ -10065,12 +10059,13 @@
     "2.MD.A.1",
     "2.MD.A.4",
     "2.MD.B.5",
-    "2.NBT.B.7"
+    "2.MD.B.6",
+    "2.NBT.B.5"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -10150,7 +10145,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 3,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -10182,13 +10177,14 @@
    ],
    "ccss": [
     "2.MD.A.1",
+    "2.MD.A.2",
     "2.MD.B.5",
     "2.MD.D.9"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -10333,14 +10329,14 @@
     "g2-units-of-time"
    ],
    "ccss": [
+    "2.MD.B.5",
     "2.MD.C.7",
-    "2.MD.C.8",
-    "2.MD.D.9"
+    "2.MD.C.8"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -10415,7 +10411,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -10567,7 +10563,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -10599,13 +10595,13 @@
    "ccss": [
     "1.NBT.C.4",
     "2.G.A.1",
-    "2.G.A.3",
+    "2.MD.D.10",
     "2.OA.C.4"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -10920,6 +10916,7 @@
    "week": 6,
    "title": "Week 6 quiz",
    "subtitle": "Addition and subtraction",
+   "topic": "Add and subtract within 20; 1s, 10s and 100s",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w06.pdf",
     "key": "lessons/tests/quiz-g2-priority/w06-key.pdf"
@@ -10952,8 +10949,7 @@
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   },
-   "topic": "Add and subtract within 20; 1s, 10s and 100s"
+   }
   },
   {
    "kind": "grade",
@@ -10963,6 +10959,7 @@
    "week": 7,
    "title": "Week 7 quiz",
    "subtitle": "Addition and subtraction",
+   "topic": "Add and subtract across a 10; use a fact you know",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w07.pdf",
     "key": "lessons/tests/quiz-g2-priority/w07-key.pdf"
@@ -10995,8 +10992,7 @@
     "fail": 0,
     "warn": 5,
     "layout_fail": 0
-   },
-   "topic": "Add and subtract across a 10; use a fact you know"
+   }
   },
   {
    "kind": "grade",
@@ -11006,6 +11002,7 @@
    "week": 8,
    "title": "Week 8 quiz",
    "subtitle": "Addition and subtraction",
+   "topic": "Add and subtract 2-digit and 3-digit numbers",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w08.pdf",
     "key": "lessons/tests/quiz-g2-priority/w08-key.pdf"
@@ -11037,8 +11034,7 @@
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   },
-   "topic": "Add and subtract 2-digit and 3-digit numbers"
+   }
   },
   {
    "kind": "grade",
@@ -11048,6 +11044,7 @@
    "week": 9,
    "title": "Week 9 quiz",
    "subtitle": "Addition and subtraction",
+   "topic": "Estimate, check, and add up to four numbers",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w09.pdf",
     "key": "lessons/tests/quiz-g2-priority/w09-key.pdf"
@@ -11075,8 +11072,7 @@
     "fail": 0,
     "warn": 6,
     "layout_fail": 0
-   },
-   "topic": "Estimate, check, and add up to four numbers"
+   }
   },
   {
    "kind": "grade",
@@ -11181,10 +11177,10 @@
     "g2-add-lengths"
    ],
    "ccss": [
+    "2.MD.A.1",
+    "2.MD.A.2",
     "2.MD.A.4",
     "2.MD.B.5",
-    "2.MD.B.6",
-    "2.NBT.B.5",
     "2.NBT.B.7"
    ],
    "merged_weeks": [],
@@ -11220,15 +11216,16 @@
     "g2-measure-and-estimate-in-inches-and-feet"
    ],
    "ccss": [
+    "2.MD.A.1",
+    "2.MD.A.2",
     "2.MD.A.3",
-    "2.MD.A.4",
     "2.MD.B.5",
-    "2.NBT.B.7"
+    "2.NBT.B.6"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -11263,11 +11260,8 @@
     "2.MD.A.1",
     "2.MD.A.2",
     "2.MD.A.3",
-    "2.MD.A.4",
     "2.MD.B.5",
-    "2.MD.B.6",
-    "2.MD.D.9",
-    "2.NBT.B.5"
+    "2.MD.D.9"
    ],
    "merged_weeks": [],
    "gate": {
@@ -11310,7 +11304,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -11341,13 +11335,13 @@
    ],
    "ccss": [
     "1.MD.C.4",
-    "2.MD.A.4",
+    "2.MD.A.3",
     "2.MD.C.8"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -11493,7 +11487,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -11529,7 +11523,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -11566,7 +11560,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -11710,9 +11704,9 @@
    ],
    "ccss": [
     "1.NBT.C.4",
+    "2.G.A.1",
     "2.G.A.3",
-    "2.OA.C.4",
-    "K.G.B.4"
+    "2.OA.C.4"
    ],
    "merged_weeks": [],
    "gate": {
@@ -11728,7 +11722,7 @@
    "strand": null,
    "week": 29,
    "title": "Week 1 quiz",
-   "subtitle": "Operations and algebraic thinking",
+   "subtitle": "Multiplication and division",
    "topic": "Equal groups and arrays",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w29.pdf",
@@ -11749,7 +11743,7 @@
    ],
    "ccss": [
     "1.NBT.C.4",
-    "2.G.A.3",
+    "2.G.A.2",
     "2.OA.C.4"
    ],
    "merged_weeks": [],
@@ -11788,12 +11782,12 @@
     "2.NBT.B.7",
     "2.OA.A.1",
     "2.OA.C.3",
-    "K.G.B.4"
+    "2.OA.C.4"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -11823,13 +11817,12 @@
    ],
    "ccss": [
     "2.OA.A.1",
-    "2.OA.C.3",
     "K.G.A.2"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -11860,7 +11853,7 @@
    "ccss": [
     "2.NBT.B.7",
     "2.NBT.B.8",
-    "2.OA.C.3"
+    "2.OA.C.4"
    ],
    "merged_weeks": [],
    "gate": {
@@ -11896,7 +11889,7 @@
    "ccss": [
     "2.G.A.1",
     "2.NBT.B.8",
-    "2.OA.C.3"
+    "2.OA.C.4"
    ],
    "merged_weeks": [],
    "gate": {
@@ -12134,6 +12127,7 @@
    "week": 5,
    "title": "Week 5 quiz",
    "subtitle": "Addition and subtraction",
+   "topic": "Number bonds to 10 and to 20",
    "files": {
     "paper": "lessons/tests/quiz-g2-essential/w05.pdf",
     "key": "lessons/tests/quiz-g2-essential/w05-key.pdf"
@@ -12152,18 +12146,17 @@
    ],
    "ccss": [
     "1.NBT.C.4",
+    "2.MD.B.6",
     "2.NBT.A.1",
     "2.NBT.A.3",
-    "2.OA.B.2",
-    "2.OA.C.3"
+    "2.OA.B.2"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
     "warn": 4,
     "layout_fail": 0
-   },
-   "topic": "Number bonds to 10 and to 20"
+   }
   },
   {
    "kind": "grade",
@@ -12173,6 +12166,7 @@
    "week": 6,
    "title": "Week 6 quiz",
    "subtitle": "Addition and subtraction",
+   "topic": "Add and subtract within 20; add and subtract 1s",
    "files": {
     "paper": "lessons/tests/quiz-g2-essential/w06.pdf",
     "key": "lessons/tests/quiz-g2-essential/w06-key.pdf"
@@ -12192,19 +12186,18 @@
     "g2-add-and-subtract-1s"
    ],
    "ccss": [
+    "2.MD.B.6",
     "2.NBT.A.1",
     "2.NBT.A.3",
     "2.NBT.B.7",
-    "2.OA.B.2",
-    "2.OA.C.3"
+    "2.OA.B.2"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   },
-   "topic": "Add and subtract within 20; add and subtract 1s"
+   }
   },
   {
    "kind": "grade",
@@ -12214,6 +12207,7 @@
    "week": 7,
    "title": "Week 7 quiz",
    "subtitle": "Addition and subtraction",
+   "topic": "Add and subtract 10s and 100s; across a 10",
    "files": {
     "paper": "lessons/tests/quiz-g2-essential/w07.pdf",
     "key": "lessons/tests/quiz-g2-essential/w07-key.pdf"
@@ -12242,10 +12236,9 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 3,
     "layout_fail": 0
-   },
-   "topic": "Add and subtract 10s and 100s; across a 10"
+   }
   },
   {
    "kind": "grade",
@@ -12255,6 +12248,7 @@
    "week": 8,
    "title": "Week 8 quiz",
    "subtitle": "Addition and subtraction",
+   "topic": "Add and subtract with and without an exchange",
    "files": {
     "paper": "lessons/tests/quiz-g2-essential/w08.pdf",
     "key": "lessons/tests/quiz-g2-essential/w08-key.pdf"
@@ -12275,18 +12269,18 @@
     "g2-subtract-two-numbers-across-a-10"
    ],
    "ccss": [
+    "2.MD.B.6",
+    "2.NBT.A.1",
     "2.NBT.B.5",
     "2.NBT.B.7",
-    "2.OA.B.2",
-    "2.OA.C.3"
+    "2.OA.B.2"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
     "warn": 3,
     "layout_fail": 0
-   },
-   "topic": "Add and subtract with and without an exchange"
+   }
   },
   {
    "kind": "grade",
@@ -12428,14 +12422,12 @@
    "ccss": [
     "2.MD.A.4",
     "2.MD.B.5",
-    "2.MD.B.6",
-    "2.NBT.B.5",
     "2.NBT.B.7"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -12466,16 +12458,16 @@
     "g2-compare-units-inches-feet-yards-and-centimetres"
    ],
    "ccss": [
+    "2.MD.A.1",
     "2.MD.A.2",
     "2.MD.A.3",
-    "2.MD.A.4",
     "2.MD.B.5",
-    "2.NBT.B.6"
+    "2.NBT.B.7"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -12506,10 +12498,10 @@
    ],
    "ccss": [
     "2.MD.A.1",
-    "2.MD.A.4",
+    "2.MD.A.2",
+    "2.MD.A.3",
     "2.MD.B.5",
-    "2.MD.B.6",
-    "2.NBT.B.5"
+    "2.NBT.B.7"
    ],
    "merged_weeks": [],
    "gate": {
@@ -12582,13 +12574,14 @@
    ],
    "ccss": [
     "2.MD.A.1",
-    "2.MD.A.4",
+    "2.MD.A.2",
+    "2.MD.A.3",
     "2.MD.B.5"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -12692,13 +12685,13 @@
     "g2-find-change-us-dollars-cents"
    ],
    "ccss": [
-    "2.MD.B.5",
-    "2.MD.C.8"
+    "2.MD.C.8",
+    "2.MD.D.9"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 3,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -12948,9 +12941,9 @@
     "g2-multiplication-equal-groups"
    ],
    "ccss": [
+    "2.G.A.1",
     "2.G.A.2",
-    "2.OA.C.4",
-    "K.G.B.4"
+    "2.OA.C.4"
    ],
    "merged_weeks": [],
    "gate": {
@@ -13021,9 +13014,9 @@
     "g2-odd-and-even-numbers"
    ],
    "ccss": [
+    "2.G.A.3",
     "2.OA.C.3",
-    "2.OA.C.4",
-    "K.G.B.4"
+    "2.OA.C.4"
    ],
    "merged_weeks": [],
    "gate": {
@@ -13059,7 +13052,7 @@
    ],
    "ccss": [
     "2.OA.A.1",
-    "2.OA.C.3",
+    "2.OA.C.4",
     "K.G.A.2"
    ],
    "merged_weeks": [],
@@ -13288,7 +13281,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -13665,8 +13658,8 @@
    "pacing": "standard",
    "strand": null,
    "week": 16,
-   "title": "Week 12 quiz",
-   "subtitle": "Operations and algebraic thinking",
+   "title": "Week 1 quiz",
+   "subtitle": "Fractions",
    "topic": "Unit fractions and denominators",
    "files": {
     "paper": "lessons/tests/quiz-g3-standard/w16.pdf",
@@ -13701,7 +13694,7 @@
    "pacing": "standard",
    "strand": null,
    "week": 17,
-   "title": "Week 1 quiz",
+   "title": "Week 2 quiz",
    "subtitle": "Fractions",
    "topic": "Fractions on a number line; compare unit fractions",
    "files": {
@@ -13731,7 +13724,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -13741,7 +13734,7 @@
    "pacing": "standard",
    "strand": null,
    "week": 18,
-   "title": "Week 2 quiz",
+   "title": "Week 3 quiz",
    "subtitle": "Fractions",
    "topic": "Compare fractions; improper and equivalent fractions",
    "files": {
@@ -13846,7 +13839,6 @@
     "g2-what-is-perimeter"
    ],
    "ccss": [
-    "3.MD.C.5",
     "3.MD.C.6",
     "3.MD.C.7",
     "3.MD.C.7.A",
@@ -13968,7 +13960,7 @@
    ],
    "ccss": [
     "3.MD.A.2",
-    "3.MD.C.5",
+    "3.MD.C.6",
     "3.MD.D.8"
    ],
    "merged_weeks": [],
@@ -14178,7 +14170,7 @@
    "pacing": "standard",
    "strand": null,
    "week": 31,
-   "title": "Week 11 quiz",
+   "title": "Week 1 quiz",
    "subtitle": "Measurement · Geometry",
    "topic": "Equal areas in shapes; polygons",
    "files": {
@@ -14216,7 +14208,7 @@
    "pacing": "standard",
    "strand": null,
    "week": 32,
-   "title": "Week 1 quiz",
+   "title": "Week 2 quiz",
    "subtitle": "Geometry",
    "topic": "Triangles and quadrilaterals",
    "files": {
@@ -14464,7 +14456,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -14773,7 +14765,7 @@
    ],
    "ccss": [
     "3.OA.A.3",
-    "3.OA.B.6",
+    "3.OA.B.5",
     "3.OA.C.7",
     "3.OA.D.8",
     "3.OA.D.9"
@@ -14813,14 +14805,13 @@
    "ccss": [
     "3.OA.A.3",
     "3.OA.B.5",
-    "3.OA.C.7",
     "3.OA.D.8",
     "3.OA.D.9"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -14896,7 +14887,6 @@
     "3.NF.A.3.A",
     "3.NF.A.3.B",
     "3.OA.B.5",
-    "3.OA.C.7",
     "3.OA.D.9"
    ],
    "merged_weeks": [],
@@ -14935,14 +14925,13 @@
    "ccss": [
     "3.MD.C.5",
     "3.MD.C.6",
-    "3.NF.A.2",
-    "3.NF.A.3.A",
+    "3.NF.A.3.B",
     "3.OA.B.5"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -15332,7 +15321,7 @@
    "pacing": "priority",
    "strand": null,
    "week": 31,
-   "title": "Week 12 quiz",
+   "title": "Week 1 quiz",
    "subtitle": "Measurement",
    "topic": "Split shapes into equal areas",
    "files": {
@@ -15351,9 +15340,9 @@
     "g3-partition-shapes-into-equal-areas"
    ],
    "ccss": [
-    "3.G.A.1",
     "3.G.A.2",
-    "3.MD.A.1"
+    "3.MD.A.1",
+    "3.MD.D.8"
    ],
    "merged_weeks": [],
    "gate": {
@@ -15368,7 +15357,7 @@
    "pacing": "priority",
    "strand": null,
    "week": 32,
-   "title": "Week 1 quiz",
+   "title": "Week 2 quiz",
    "subtitle": "Geometry",
    "topic": "Quadrilaterals",
    "files": {
@@ -15388,6 +15377,7 @@
    ],
    "ccss": [
     "3.G.A.1",
+    "3.MD.A.1",
     "3.MD.B.3"
    ],
    "merged_weeks": [],
@@ -15689,7 +15679,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -15891,7 +15881,7 @@
    "pacing": "essential",
    "strand": null,
    "week": 12,
-   "title": "Week 7 quiz",
+   "title": "Week 8 quiz",
    "subtitle": "Multiplication and division",
    "topic": "Multiply and divide word problems",
    "files": {
@@ -15917,7 +15907,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -16059,7 +16049,7 @@
    ],
    "ccss": [
     "3.NF.A.1",
-    "3.OA.A.3",
+    "3.OA.B.5",
     "3.OA.D.8"
    ],
    "merged_weeks": [],
@@ -16174,8 +16164,6 @@
     "g3-equivalent-fraction-families"
    ],
    "ccss": [
-    "3.NF.A.2",
-    "3.NF.A.3.A",
     "3.NF.A.3.B",
     "3.OA.C.7",
     "3.OA.D.9"
@@ -16183,7 +16171,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -16291,18 +16279,17 @@
     "g3-perimeter-on-a-grid"
    ],
    "ccss": [
-    "3.MD.C.5",
+    "3.MD.C.6",
     "3.MD.C.7",
     "3.MD.C.7.A",
     "3.MD.C.7.C",
     "3.MD.D.8",
-    "3.NF.A.2",
-    "3.NF.A.3.A"
+    "3.NF.A.3.B"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -16335,15 +16322,15 @@
    ],
    "ccss": [
     "3.MD.A.2",
+    "3.MD.C.6",
     "3.MD.C.7",
     "3.MD.C.7.A",
-    "3.MD.D.8",
-    "3.NF.A.3.B"
+    "3.MD.D.8"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -16373,7 +16360,7 @@
    ],
    "ccss": [
     "3.MD.B.4",
-    "3.MD.C.5",
+    "3.MD.C.6",
     "3.MD.D.8"
    ],
    "merged_weeks": [],
@@ -16593,9 +16580,9 @@
     "g3-partition-shapes-into-equal-areas"
    ],
    "ccss": [
-    "3.G.A.1",
     "3.G.A.2",
-    "3.MD.A.1"
+    "3.MD.A.1",
+    "3.MD.D.8"
    ],
    "merged_weeks": [],
    "gate": {
@@ -16610,7 +16597,7 @@
    "pacing": "essential",
    "strand": null,
    "week": 32,
-   "title": "Week 1 quiz",
+   "title": "Week 2 quiz",
    "subtitle": "Geometry",
    "topic": "Triangles and quadrilaterals",
    "files": {
@@ -16631,7 +16618,8 @@
    ],
    "ccss": [
     "3.G.A.1",
-    "3.MD.A.1"
+    "3.MD.A.1",
+    "3.MD.B.3"
    ],
    "merged_weeks": [],
    "gate": {
@@ -17227,7 +17215,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -17423,7 +17411,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -17745,7 +17733,7 @@
    "pacing": "standard",
    "strand": null,
    "week": 30,
-   "title": "Week 5 quiz",
+   "title": "Week 4 quiz",
    "subtitle": "Measurement",
    "topic": "Convert metric and time units",
    "files": {
@@ -17774,7 +17762,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -17814,7 +17802,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 9,
     "layout_fail": 0
    }
   },
@@ -17824,7 +17812,7 @@
    "pacing": "standard",
    "strand": null,
    "week": 32,
-   "title": "Week 7 quiz",
+   "title": "Week 6 quiz",
    "subtitle": "Measurement",
    "topic": "Metric measures",
    "files": {
@@ -17843,8 +17831,8 @@
     "g5-metric-measures"
    ],
    "ccss": [
-    "4.MD.A.1",
-    "4.MD.A.3"
+    "3.MD.C.6",
+    "4.MD.A.1"
    ],
    "merged_weeks": [],
    "gate": {
@@ -18421,13 +18409,13 @@
    ],
    "ccss": [
     "4.NBT.B.4",
-    "4.NBT.B.6",
+    "4.NBT.B.5",
     "4.NF.A.1"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -18495,14 +18483,14 @@
     "g4-compare-and-order-fractions-greater-than-1"
    ],
    "ccss": [
-    "4.NBT.B.6",
+    "4.NBT.B.5",
     "4.NF.A.1",
     "4.NF.A.2"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -18761,12 +18749,13 @@
    ],
    "ccss": [
     "4.NF.B.3",
+    "4.NF.B.3.A",
     "4.NF.C.6"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -18796,14 +18785,14 @@
     "g3-compare-decimals"
    ],
    "ccss": [
-    "4.NF.B.3",
+    "4.NF.B.4",
     "4.NF.C.6",
     "4.NF.C.7"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -19028,7 +19017,7 @@
     "g4-perimeter-of-rectangles"
    ],
    "ccss": [
-    "4.G.A.3",
+    "4.G.A.1",
     "4.MD.A.3",
     "4.MD.C.5",
     "4.MD.C.6",
@@ -19037,7 +19026,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -19102,7 +19091,7 @@
     "g4-read-and-interpret-timetables"
    ],
    "ccss": [
-    "4.G.A.3",
+    "4.G.A.1",
     "4.MD.A.2",
     "4.MD.C.7"
    ],
@@ -19179,7 +19168,7 @@
    ],
    "ccss": [
     "4.MD.A.1",
-    "4.MD.A.2",
+    "4.MD.A.3",
     "4.MD.C.7"
    ],
    "merged_weeks": [],
@@ -19224,7 +19213,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -19255,7 +19244,8 @@
    ],
    "ccss": [
     "4.MD.A.1",
-    "4.MD.A.2"
+    "4.MD.A.2",
+    "4.MD.A.3"
    ],
    "merged_weeks": [],
    "gate": {
@@ -19485,7 +19475,7 @@
    "ccss": [
     "4.NBT.B.5",
     "4.NBT.B.6",
-    "4.OA.A.1",
+    "4.OA.B.4",
     "4.OA.C.5"
    ],
    "merged_weeks": [],
@@ -19974,7 +19964,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -20048,7 +20038,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -20079,7 +20069,9 @@
     "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths"
    ],
    "ccss": [
+    "4.NF.A.1",
     "4.NF.B.3",
+    "4.NF.B.3.A",
     "4.NF.B.4",
     "4.NF.C.5"
    ],
@@ -20153,6 +20145,7 @@
    ],
    "ccss": [
     "4.NF.B.3",
+    "4.NF.B.3.A",
     "4.NF.C.5",
     "4.NF.C.6"
    ],
@@ -20226,7 +20219,6 @@
     "g3-compare-decimals"
    ],
    "ccss": [
-    "4.NF.B.4",
     "4.NF.C.5",
     "4.NF.C.6",
     "4.NF.C.7"
@@ -20268,13 +20260,12 @@
    "ccss": [
     "4.G.A.1",
     "4.MD.C.5",
-    "4.NF.C.5",
     "4.NF.C.6"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 7,
     "layout_fail": 0
    }
   },
@@ -20415,9 +20406,9 @@
     "g3-write-money-using-decimals"
    ],
    "ccss": [
-    "4.G.A.3",
     "4.MD.A.2",
     "4.MD.C.5",
+    "4.MD.C.6",
     "4.NF.C.6"
    ],
    "merged_weeks": [],
@@ -20490,16 +20481,16 @@
     "g4-kilograms-and-kilometres"
    ],
    "ccss": [
-    "4.G.A.3",
     "4.MD.A.1",
     "4.MD.A.2",
     "4.MD.B.4",
+    "4.MD.C.6",
     "4.NF.C.6"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -20572,7 +20563,6 @@
    "ccss": [
     "4.MD.A.1",
     "4.MD.A.2",
-    "4.MD.B.4",
     "4.NF.C.6"
    ],
    "merged_weeks": [],
@@ -20589,7 +20579,7 @@
    "strand": null,
    "week": 31,
    "title": "Week 6 quiz",
-   "subtitle": "Geometry",
+   "subtitle": "Geometry · Multiplication and division",
    "topic": "Add angles to find a missing angle",
    "files": {
     "paper": "lessons/tests/quiz-g4-essential/w31.pdf",
@@ -20604,17 +20594,20 @@
    "questions": 3,
    "review": 2,
    "lessons": [
-    "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle"
+    "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
+    "g4-multiples"
    ],
    "ccss": [
     "4.MD.A.2",
-    "4.MD.A.3",
-    "4.MD.C.7"
+    "4.MD.C.7",
+    "4.NF.C.6"
    ],
-   "merged_weeks": [],
+   "merged_weeks": [
+    32
+   ],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -21309,8 +21302,8 @@
     "g5-fraction-of-an-amount-find-the-whole"
    ],
    "ccss": [
-    "4.NF.B.4",
     "5.NBT.B.7",
+    "5.NF.A.2",
     "5.NF.B.4",
     "5.NF.B.6",
     "5.NF.B.7"
@@ -21318,7 +21311,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 9,
     "layout_fail": 0
    }
   },
@@ -21352,6 +21345,7 @@
     "4.NF.C.6",
     "5.NF.A.2",
     "5.NF.B.3",
+    "5.NF.B.4",
     "5.NF.B.7",
     "5.NF.B.7.B"
    ],
@@ -21369,7 +21363,7 @@
    "strand": null,
    "week": 16,
    "title": "Week 6 quiz",
-   "subtitle": "Operations and algebra",
+   "subtitle": "Multiplication and division",
    "topic": "Add or multiply?",
    "files": {
     "paper": "lessons/tests/quiz-g5-standard/w16.pdf",
@@ -21387,14 +21381,15 @@
     "g5-add-or-multiply"
    ],
    "ccss": [
-    "4.NF.B.4",
     "4.OA.A.1",
-    "5.NF.B.4"
+    "5.NF.B.4",
+    "5.NF.B.5",
+    "5.NF.B.5.A"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 4,
     "layout_fail": 0
    }
   },
@@ -21504,16 +21499,16 @@
    ],
    "ccss": [
     "4.MD.A.1",
+    "4.NF.C.6",
     "5.MD.C.3",
     "5.MD.C.4",
     "5.MD.C.5",
-    "5.MD.C.5.A",
-    "5.NF.B.3"
+    "5.MD.C.5.A"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -21546,9 +21541,9 @@
    "ccss": [
     "2.MD.D.9",
     "4.MD.A.1",
-    "4.OA.C.5",
     "5.MD.C.5",
-    "5.MD.C.5.C"
+    "5.MD.C.5.C",
+    "5.NF.B.5"
    ],
    "merged_weeks": [],
    "gate": {
@@ -21698,12 +21693,11 @@
     "g5-mental-calculations-and-estimation"
    ],
    "ccss": [
+    "2.MD.D.9",
     "5.G.A.1",
     "5.G.A.2",
     "5.G.B.3",
     "5.G.B.4",
-    "5.MD.C.5",
-    "5.MD.C.5.C",
     "5.NBT.B.7"
    ],
    "merged_weeks": [],
@@ -21803,7 +21797,7 @@
    "strand": null,
    "week": 30,
    "title": "Week 1 quiz",
-   "subtitle": "Counting and place value",
+   "subtitle": "Counting and place value · Fractions and decimals",
    "topic": "Round integers",
    "files": {
     "paper": "lessons/tests/quiz-g5-standard/w30.pdf",
@@ -21824,9 +21818,8 @@
     "g5-solve-one-step-equations-with-a-bar-model"
    ],
    "ccss": [
+    "2.NBT.B.5",
     "4.NBT.A.3",
-    "5.G.B.3",
-    "5.G.B.4",
     "5.OA.A.2"
    ],
    "merged_weeks": [
@@ -22290,15 +22283,15 @@
    ],
    "ccss": [
     "4.NBT.B.5",
+    "4.NBT.B.6",
     "5.NBT.A.2",
     "5.NBT.A.4",
-    "5.NBT.B.6",
     "5.NBT.B.7"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -22440,7 +22433,7 @@
    ],
    "ccss": [
     "4.NF.B.4",
-    "5.NBT.A.4",
+    "5.NBT.A.2",
     "5.NBT.B.7",
     "5.NF.B.5",
     "5.NF.B.5.A"
@@ -22522,18 +22515,19 @@
     "g5-divide-a-whole-number-by-a-unit-fraction"
    ],
    "ccss": [
-    "4.NF.B.4",
     "4.NF.C.6",
     "5.NBT.B.7",
     "5.NF.B.3",
     "5.NF.B.4",
+    "5.NF.B.5",
+    "5.NF.B.5.A",
     "5.NF.B.7",
     "5.NF.B.7.B"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 3,
     "layout_fail": 0
    }
   },
@@ -22565,14 +22559,15 @@
    ],
    "ccss": [
     "4.MD.A.1",
-    "4.NF.B.4",
     "5.MD.A.1",
-    "5.NF.B.3"
+    "5.NF.B.4",
+    "5.NF.B.5",
+    "5.NF.B.5.A"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -22639,14 +22634,15 @@
     "g5-convert-customary-units-of-weight-and-capacity"
    ],
    "ccss": [
+    "2.MD.A.1",
     "4.MD.A.1",
-    "5.MD.A.1",
-    "5.NF.B.3"
+    "4.NF.C.6",
+    "5.MD.A.1"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -23044,7 +23040,7 @@
    "pacing": "priority",
    "strand": null,
    "week": 34,
-   "title": "Week 1 quiz",
+   "title": "Week 2 quiz",
    "subtitle": "Fractions and decimals",
    "topic": "Add and subtract decimals within 1",
    "files": {
@@ -23080,7 +23076,7 @@
    "pacing": "priority",
    "strand": null,
    "week": 35,
-   "title": "Week 2 quiz",
+   "title": "Week 3 quiz",
    "subtitle": "Fractions and decimals",
    "topic": "Decimals that make 1",
    "files": {
@@ -23099,8 +23095,8 @@
     "g4-complements-to-1"
    ],
    "ccss": [
-    "5.NBT.B.7",
-    "5.OA.B.3"
+    "5.NBT.A.1",
+    "5.NBT.B.7"
    ],
    "merged_weeks": [],
    "gate": {
@@ -23115,7 +23111,7 @@
    "pacing": "priority",
    "strand": null,
    "week": 36,
-   "title": "Week 3 quiz",
+   "title": "Week 4 quiz",
    "subtitle": "Fractions and decimals",
    "topic": "Add and subtract decimals across 1",
    "files": {
@@ -23151,7 +23147,7 @@
    "pacing": "priority",
    "strand": null,
    "week": 37,
-   "title": "Week 4 quiz",
+   "title": "Week 5 quiz",
    "subtitle": "Fractions and decimals",
    "topic": "Subtract decimals; quick ways to add and subtract",
    "files": {
@@ -23187,7 +23183,7 @@
    "pacing": "priority",
    "strand": null,
    "week": 38,
-   "title": "Week 5 quiz",
+   "title": "Week 6 quiz",
    "subtitle": "Fractions and decimals",
    "topic": "Decimal patterns",
    "files": {
@@ -23355,6 +23351,7 @@
    "ccss": [
     "4.NBT.A.2",
     "4.NBT.B.6",
+    "5.NBT.A.1",
     "5.NBT.B.6"
    ],
    "merged_weeks": [],
@@ -23545,8 +23542,8 @@
     "g5-multiply-decimals-by-decimals"
    ],
    "ccss": [
-    "4.NBT.B.6",
     "5.NBT.A.2",
+    "5.NBT.B.6",
     "5.NBT.B.7"
    ],
    "merged_weeks": [],
@@ -23697,7 +23694,7 @@
    ],
    "ccss": [
     "4.NF.B.4",
-    "5.NBT.B.7",
+    "5.NBT.A.2",
     "5.NF.A.1",
     "5.NF.B.4",
     "5.NF.B.5",
@@ -23738,7 +23735,7 @@
    ],
    "ccss": [
     "5.NBT.B.7",
-    "5.NF.A.1",
+    "5.NF.A.2",
     "5.NF.B.3",
     "5.NF.B.4",
     "5.NF.B.4.B"
@@ -23777,7 +23774,7 @@
     "g5-mixed-questions-with-fractions"
    ],
    "ccss": [
-    "5.NF.A.1",
+    "5.NBT.B.7",
     "5.NF.B.4",
     "5.NF.B.6",
     "5.NF.B.7",
@@ -23816,7 +23813,7 @@
    ],
    "ccss": [
     "4.MD.A.1",
-    "5.NF.A.1",
+    "5.NF.A.2",
     "5.NF.B.4.B"
    ],
    "merged_weeks": [],
@@ -23890,7 +23887,6 @@
     "g5-volume-counting-cubes"
    ],
    "ccss": [
-    "4.MD.A.1",
     "5.MD.A.1",
     "5.MD.C.3",
     "5.MD.C.4",
@@ -23968,8 +23964,8 @@
     "g5-fraction-line-plots"
    ],
    "ccss": [
-    "4.MD.A.1",
     "4.MD.B.4",
+    "5.MD.A.1",
     "5.MD.C.3",
     "5.MD.C.4"
    ],
@@ -24160,8 +24156,6 @@
     "2.OA.A.1",
     "5.G.A.1",
     "5.G.A.2",
-    "5.G.B.3",
-    "5.G.B.4",
     "5.OA.A.1",
     "5.OA.A.2"
    ],
@@ -24198,8 +24192,8 @@
     "g5-generate-two-sequences-using-two-different-rules"
    ],
    "ccss": [
-    "5.G.B.3",
-    "5.G.B.4",
+    "5.G.A.1",
+    "5.G.A.2",
     "5.OA.A.1",
     "5.OA.B.3"
    ],
@@ -24240,8 +24234,8 @@
    "ccss": [
     "1.OA.D.8",
     "4.NBT.A.2",
-    "5.G.B.3",
-    "5.G.B.4"
+    "5.G.A.1",
+    "5.G.A.2"
    ],
    "merged_weeks": [
     33,

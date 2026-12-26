@@ -4,6 +4,7 @@
    Each row: lesson, problem, kind, a number of the lesson's answer. Checked on each: a plan of 3 to 5 steps (2 to 6 allowed), every sum in the
    words right, the answer (blue) not shown before the last working step, the lesson's answer shown at the end, nothing cut
    off or on top of something else, no page errors. MOTION rows: Back / Next in the middle of a move leaves the still picture. */
+require('./tools_ready.js');
 const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/playwright');
 const port = process.argv[2] || 8998, only = process.env.ONLY;
 const PART = (([i, n]) => (x, j) => !n || j % n === +i)((process.env.SHARD || '').split('/'));   // SHARD=0/4 runs the first of 4 parts

@@ -83,6 +83,7 @@ async function openLessons(slugs, each, opt = {}) {
               if (i % 40 === 20 && !same) { const g = document.querySelector('.gbest-top[data-best] .gbb'); if (g) g.click(); }
               await new Promise(r => setTimeout(r, 100));
             }
+            if (window.AwsajToolsLoad) await window.AwsajToolsLoad();      // a lesson's tools come after the lesson (player/tk/later.js)
             try { AwsajPlayer.closeTools(); } catch (e) { /* none open */ }
           });
           const keys = await p.evaluate(() => [...new Set((typeof AwsajNav.toc === 'function' ? AwsajNav.toc() : AwsajNav.toc).flatMap(t => t.items).filter(i => i.key && i.slide != null).map(i => i.key))]);

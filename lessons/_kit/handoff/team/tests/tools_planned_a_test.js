@@ -12,6 +12,7 @@
    C. The A+ layout (awsajPlayer:layout = 'aplus'): the bottom bar's best tool opens the real tool in the deck; mount() in a box;
       free mode (no set-up); 1160 dark screenshots.
    ONLY=A,K,B,C picks parts; BF=dnlB,... some part B tools. Screenshots (jpg) with --shots: lessons/_kit/handoff/team/qa/planned_a/. */
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const path = require('path'), fs = require('fs');

@@ -1,6 +1,7 @@
 // The tool check (lessons/_kit/tool_check.js): what counts as "ends on the answer", and that a tool on the off list leaves the
 // lesson everywhere it was offered, and comes back when its row is changed.
 //   node tool_check_test.js        (starts its own small server)
+require('./tools_ready.js');
 const { chromium } = require('playwright'), http = require('http'), fs = require('fs'), path = require('path');
 const KIT = path.resolve(__dirname, '..', '..', '..'), ROOT = path.resolve(KIT, '..', '..'), { judge, judgeRow } = require(path.join(KIT, 'tool_judge.js'));
 let ok = 0, bad = 0; const is = (c, w, x) => { if (c) ok++; else { bad++; console.log('FAIL', w, x === undefined ? '' : JSON.stringify(x)); } };
@@ -38,6 +39,9 @@ const J = [   // [what it should be, problem words, answer key, the last words o
   ['off', '16 + 4 = 16 + 5 = 16 + 6 =', '20 · 21 · 22', ['So 16 + 4 = 20.']], ['off', '10 more than 132? 100 more than 132?', '142 · 232', ['132 + 10 = 142.']], ['off', '40 + 30 + 20 =', '40 + 30 + 20 = 90.', ['40 + 30 = 70.']],
   ['off', 'Reem has 1 third of 24. Amir has 1 fourth of 24. How many in total?', '24 ÷ 3 = 8. 24 ÷ 4 = 6. 8 + 6 = 14 counters.', ['24 ÷ 3 = 8.']],
   ['read', 'What do you see?', 'the big glass on the right', ['3 is more than 2.']],
+  ['fits', 'Sara has this money. Reem has 10 dh more. Draw the money of Reem.', '90 dh: 50 dh + 25 dh + 10 dh + 5 dh.', ['The total is 90 dh.']], ['off', 'Reem has 10 dh more. Draw the money of Reem.', '90 dh: 50 dh + 25 dh + 10 dh + 5 dh.', ['The total is 80 dh.']],
+  ['fits', 'It is 1:41. Draw the time 5 minutes later.', '1:46. Short hand nearly at 2. Long hand 1 small mark past 9.', ['The time is 1:46.']], ['fits', 'Draw counters to show 9.04.', '9 ones, 0 tenths and 4 hundredths.', ['9 ones and 4 hundredths. The whole is 9.04.']],
+  ['fits', 'Who has more money?', 'Nasser. QR 11 > QR 5 and 75 dh', ['So 1,100 > 575. The answer is Nasser.']], ['off', 'There are 27 stickers in all. Draw the circles for Omar.', 'Omar: 3 circles.', ['So 27 − 21 = 6. Omar has 6 stickers.']],
 ];
 for (const [w, words, key, ends] of J) { const r = judge({ words, key }, { parts: ends.map(e => ({ steps: ['Look.', e + ' Why? We checked. Class echo Good.'], eq: '' })) }); is(r.is === w, `judge: ${words} -> ${key} | ${ends.join(' / ')}`, r); }
 const row = (key, ...ends) => judgeRow({ words: '5 × 8 = 40 7 × 8 = 4 × 8 =', key, tools: ends.map(e => ({ parts: [{ steps: [e], eq: '' }] })) }).map(r => r.is).join();

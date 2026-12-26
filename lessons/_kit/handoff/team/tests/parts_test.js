@@ -3,6 +3,7 @@
 // every sum said is right, the closing line is there, the step card is not cut, the last step's button goes to the next part,
 // and Try it opens for each part. No page errors.
 'use strict';
+require('./tools_ready.js');
 const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/playwright');
 const PORT = process.argv[2] || 8000;
 // [lesson, problem, tool, parts, what the last part's last step says]

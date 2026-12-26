@@ -137,3 +137,20 @@ def lessons():
         ty('Cut the shape', chCut('2re'), [cut('2tr', 1), cut('2hf')], [cut('2tl'), cut('2sq'), cut('2re', draws=True), cut('2hf', draws=True)])],
         [join('6tr'), cut('2tr', draws=True)])
     return O
+
+# ---------------------------------------------------------------- the skill pages (skill.py): new problems for each type
+def skill_more():
+    T, Q, R, C = (lambda v=0, a=0: S('triangle', v, a)), (lambda a=0: S('square', 0, a)), (lambda v=0, a=0: S('rectangle', v, a)), (lambda: S('circle')); P5, P6, K4, TZ, RH = (lambda v=0: S('pentagon', v)), (lambda v=0: S('hexagon', v)), S('kite'), S('trapezoid'), S('rhombus')
+    return {
+        'k-sort-2d-shapes': [[sort([C(), T(1), T(2), C()], ['triangles', 'circles']), sort([Q(), T(), Q(30), T(3)], ['squares', 'triangles']), sort([R(1), Q(), T(), Q(45)], ['3 sides', '4 sides']), drawin(['circles', 'squares'])],
+                             [wrong([Q(20), T(), Q()], [T(1), T(3)], ['squares', 'triangles']), wrong([T(1), T(2)], [C(), T(), C()], ['triangles', 'circles']), redraw([Q(), T(2), Q(30), T()], ['squares', 'triangles']), wrong([R(), T(3), Q(45)], [T(), T(1)], ['4 sides', '3 sides'])],
+                             [named([T(), T(3)], [C(), C()], ['triangles', 'circles']), named([Q(), Q(20)], [T(1), T(2)], ['squares', 'triangles']), fits('circles', [C(), C()]), fits('3 sides', [T(1), T(0, 90)])]],
+        'g1-sort-2d-shapes': [[sort([P6(1), T(2), P6(), T()], ['6 sides', '3 sides']), sort([Q(), P5(), TZ, P5(2)], ['4 sides', '5 sides']), sort([P5(3), T(1), T(4), P5(1)], ['triangles', 'pentagons']), drawin(['4 sides', '6 sides'])],
+                              [wrong([P5(), P6(), P5(2)], [P6(1), P6(3)], ['5 sides', '6 sides']), wrong([T(2), T(3)], [Q(), RH, T()], ['3 sides', '4 sides']), redraw([P6(), P5(1), P6(2), P5(3)], ['pentagons', 'hexagons']), wrong([TZ, K4, P5(1)], [P5(), P5(3)], ['4 sides', '5 sides'])],
+                              [named([T(), T(4)], [P6(), P6(3)], ['3 sides', '6 sides']), named([RH, Q()], [T(1), T(2)], ['4 sides', '3 sides']), fits('6 sides', [P6(2), P6(3)]), fits('3 sides', [T(1), T(3)])]],
+        'k-compose-shapes-from-smaller-shapes': [[join('3sq'), join('4row'), join('4tr'), join('2sq', draws='Put 2 squares side by side. Draw the shape they make.'), join('2re', draws='Put 2 rectangles together. Make a square. Draw it.')],
+                                                 [many('4sq'), many('4rt'), many('4row'), cutup('4row', ['Draw 3 lines down.']), cutup('3sq', ['Draw 2 lines down.'])],
+                                                 [cut('2tr'), cut('2tl', draws=True), cut('2hf', draws=True)]],
+        'g1-compose-and-recompose-shapes': [[join('8tr'), join('6sq'), join('2hf'), join('2qt', draws='Put 2 quarter circles together. Draw the shape they make.'), join('2tz', draws='Put 2 trapezoids together. Draw the shape they make.')],
+                                            [many('6tr'), many('6sq'), many('4tt'), many('9sq'), cutup('4rt', ['Draw 1 line down the middle.', 'Draw 1 line from corner to corner in each part.'])],
+                                            [cut('2re'), cut('2sq', draws=True), cut('2tl', draws=True)]]}

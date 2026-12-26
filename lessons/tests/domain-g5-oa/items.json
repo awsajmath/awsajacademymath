@@ -193,8 +193,8 @@
      "name": "Version A",
      "paper": "domain-g5-oa/domain-pre.pdf",
      "key": "domain-g5-oa/domain-pre-key.pdf",
-     "pages": 2,
-     "minutes": 16,
+     "pages": 3,
+     "minutes": 18,
      "items": [
       {
        "id": "DOMAIN_G5_OA-domain-pre-1",
@@ -626,6 +626,57 @@
          "weeks": "W26-W29"
         }
        ]
+      },
+      {
+       "id": "DOMAIN_G5_OA-domain-pre-9",
+       "n": 9,
+       "ccss": [
+        "5.OA.B.3"
+       ],
+       "review": false,
+       "ccss_label": "5.OA.B.3",
+       "prompt": "Draw a dot for each pair: (1, 2), (2, 4), (3, 6).",
+       "form_prompt": "Draw a dot for each pair: (1, 2), (2, 4), (3, 6). (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "(1, 2); (2, 4); (3, 6)",
+       "answer_full": "dots at (1, 2), (2, 4) and (3, 6)",
+       "points": 1,
+       "help": "Say: \"Draw a dot for each pair: (1, 2), (2, 4), (3, 6).\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a dot for each pair: (1, 2), (2, 4), (3, 6).\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-pre-9.png",
+       "source_lesson": {
+        "id": "G5_Form_ordered_pairs",
+        "title": "Form ordered pairs from corresponding terms",
+        "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
+        "week": "W29",
+        "problem": "New question",
+        "helper": "TP",
+        "slug": "g5-form-ordered-pairs-from-corresponding-terms"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W26-W29"
+        }
+       ]
       }
      ],
      "week": "W29"
@@ -634,8 +685,8 @@
      "name": "Version B",
      "paper": "domain-g5-oa/domain-post.pdf",
      "key": "domain-g5-oa/domain-post-key.pdf",
-     "pages": 2,
-     "minutes": 16,
+     "pages": 3,
+     "minutes": 18,
      "items": [
       {
        "id": "DOMAIN_G5_OA-domain-post-1",
@@ -1054,6 +1105,57 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W26-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_OA-domain-post-9",
+       "n": 9,
+       "ccss": [
+        "5.OA.B.3"
+       ],
+       "review": false,
+       "ccss_label": "5.OA.B.3",
+       "prompt": "Draw a dot for each pair: (1, 3), (2, 4), (3, 5).",
+       "form_prompt": "Draw a dot for each pair: (1, 3), (2, 4), (3, 5). (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "(1, 3); (2, 4); (3, 5)",
+       "answer_full": "dots at (1, 3), (2, 4) and (3, 5)",
+       "points": 1,
+       "help": "Say: \"Draw a dot for each pair: (1, 3), (2, 4), (3, 5).\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a dot for each pair: (1, 3), (2, 4), (3, 5).\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-post-9.png",
+       "source_lesson": {
+        "id": "G5_Form_ordered_pairs",
+        "title": "Form ordered pairs from corresponding terms",
+        "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
+        "week": "W29",
+        "problem": "New question",
+        "helper": "TP",
+        "slug": "g5-form-ordered-pairs-from-corresponding-terms"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
        "pacings": [
         "S",
         "P",

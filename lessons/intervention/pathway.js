@@ -452,8 +452,10 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       const lesN = u => `<span class="pwl-nc">${plural(u.nc, 'lesson')}</span><span class="pwl-nf">${plural(u.nf, 'lesson')}</span>`;
       const cells = `<div class="pc-rw un"><div class="pc-rl"><i>2</i>Unit</div><div class="pc-cells">${U.map((u, i) => cell(i, i + 1, u.name, (u.part && C.length > 1 && PARTS[u.part] ? PARTS[u.part] + ' · ' : '') + lesN(u), u.nc ? '' : ' nocrit')).join('')}` +
         (U.length > 1 ? cell('all', '≡', 'All lessons', cnt(r, 'lesson') + ', in order') : '') + `</div></div>`;
-      const heads = U.map((u, i) => `<div class="pc-uh" data-u="${i}"><b>${esc(u.name)}</b><span>${esc(gname)} · ${lesN(u)}</span>${ck ? `<span class="pc-ck">${ck}</span>` : ''}</div>`).join('') +
-        `<div class="pc-uh" data-u="all"><b>${esc(gname)}: all lessons</b><span>${cnt(r, 'lesson')}, in order</span>${ck ? `<span class="pc-ck">${ck}</span>` : ''}</div>`;
+      // the family page of this step: one PDF in English and Arabic (lessons/_kit/family/build.js)
+      const fam = `<a class="pc-fam" data-family="${esc(s.id)}/${r.grade}" href="${root}lessons/family/${esc(s.id)}/${r.grade}.pdf" target="_blank" rel="noreferrer" title="Family page: one page in English and Arabic to send home with this step. Key words, and one easy activity to do together.">Family page</a>`;
+      const heads = U.map((u, i) => `<div class="pc-uh" data-u="${i}"><b>${esc(u.name)}</b><span>${esc(gname)} · ${lesN(u)}</span>${fam}${ck ? `<span class="pc-ck">${ck}</span>` : ''}</div>`).join('') +
+        `<div class="pc-uh" data-u="all"><b>${esc(gname)}: all lessons</b><span>${cnt(r, 'lesson')}, in order</span>${fam}${ck ? `<span class="pc-ck">${ck}</span>` : ''}</div>`;
       const head = `<div class="pc-row pc-lh pc-iv" aria-hidden="true"><span class="pc-w">No.</span><span class="pc-d"></span><span class="pc-t">Lesson</span><div class="pc-b ll-lb"><span class="ll-g ll-g-teach">Teach</span><span class="ll-g ll-g-practice">Practice</span><span class="ll-g ll-g-help">Help</span></div></div>`;
       // the quizzes: after the last lesson each covers, in the Short path's list and in the Full path's (one row when they agree)
       const Lc = lessonsOf(r, true), Lf = lessonsOf(r, false), QC = quizAfter(r, Lc), QF = quizAfter(r, Lf), qAt = (x, crit) => { const L = crit ? Lc : Lf, i = L.findIndex(y => y.id === x.id && y.st === x.st); return i < 0 ? [] : ((crit ? QC : QF)[i] || []).concat(i === 0 ? (crit ? QC : QF)[-1] || [] : []); };
@@ -683,7 +685,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       if (!f || !f.pre || !A.block3) return;
       bx.querySelector('b').textContent = 'End of the domain, test 2: ' + (GNAME[G] || G) + ' domain assessment';
       bx.querySelector('[data-end-what]').textContent = C.name + '. Intervention groups take the same test as their grade.';
-      bx.querySelector('.pc-f').innerHTML = A.block3([['Version A', f.pre, f.preKey], ['Version B', f.post, f.postKey]]); };
+      bx.querySelector('.pc-f').innerHTML = A.block3(A.examForms(f)); };
     const draw = R => { if (el.__cdKey !== key) return;
       const open = !!el.__paceOpen, lab = mode === 'grade' ? (GNAME[G] || G) + ' calendar' : mode === 'path' ? 'The pathway itself' : 'My own dates';
       const head = `<div class="pwp-ck mono"><span>${g ? esc(g.name) + ' · ' : ''}Countdown</span><button type="button" class="pwp-pace" data-pw-pace aria-expanded="${open}" aria-haspopup="true">Pacing with: <b>${esc(lab)}</b>${ic('chevron-down', 16)}</button></div>`;
@@ -911,6 +913,8 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   // the site top bar + breadcrumb (R06 A, Tim, 20 Dec: replaces the old big pathway switch and the Elementary Math / All strands buttons): strandbar.js
   const top = '';
   { const sb = document.createElement('script'); sb.src = up + 'strandbar.js'; sb.onload = () => window.AwsajStrandBar && window.AwsajStrandBar.mount({ root: ROOT, up, slug }); document.head.appendChild(sb); }
+  // the black tips of the home app (lessons/player/tips.js) and the words for buttons with none of their own (home/howto.js)
+  ['lessons/player/tips.js', 'home/howto.js'].forEach(f => { const sc = document.createElement('script'); sc.src = ROOT + f; document.head.appendChild(sc); });
   // lessons/tests/assess.js: which assessment when, and the test files that exist (lessons/tests/index.json)
   const assess = new Promise(res => { const sc = document.createElement('script'); sc.src = ROOT + 'lessons/tests/assess.js'; sc.onload = () => res(window.AwsajAssess.load(ROOT)); sc.onerror = () => res({ T: {}, IU: {} }); document.head.appendChild(sc); });
   // lessons/player/twodays.js: the "1 or 2 days" chip on the longest lessons

@@ -879,7 +879,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 2
      },
      "items": [
       {
@@ -937,42 +937,38 @@
        "review_of": {
         "week": 2,
         "gap": 2,
-        "lesson": "G3_Add_two_4digit_numbers_one_exchange"
+        "lesson": "G3_Add_two_4digit_numbers_more_than_one_exchange"
        },
        "ccss": [
         "3.NBT.A.2"
        ],
-       "prompt": "True or false? Circle one.",
-       "form_prompt": "True or false? 509 + 416 = 925",
+       "prompt": "Work out.",
+       "form_prompt": "Work out. 658 + 247 = ___",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "True",
-        "False"
-       ],
-       "answer": "True",
+       "kind": "number",
+       "choices": [],
+       "answer": "905",
        "accept": [
-        "True",
-        "true"
+        "905"
        ],
-       "paper_answer": "True",
-       "answer_full": "True (ones 15: exchange)",
+       "paper_answer": "905",
+       "answer_full": "905",
        "points": 1,
-       "help": "True or false? Circle one.",
-       "read_aloud": "True or false? Circle one.",
+       "help": "Work out.",
+       "read_aloud": "Work out.",
        "model_boxes": false,
-       "answer_line": "509 + 416 = 925 True False",
+       "answer_line": "658 + 247 =",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G3_Add_two_4digit_numbers_one_exchange",
-        "title": "Add two 3-digit numbers - one exchange",
-        "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
-        "slug": "g3-add-two-4-digit-numbers-one-exchange",
+        "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+        "title": "Add two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
+        "slug": "g3-add-two-4-digit-numbers-more-than-one-exchange",
         "week": "W02",
-        "problem": "You Do 6",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1265,39 +1261,39 @@
        "review_of": {
         "week": 1,
         "gap": 4,
-        "lesson": "G3_Round_to_the_nearest_100"
+        "lesson": "G3_Round_to_the_nearest_10"
        },
        "ccss": [
         "3.NBT.A.1"
        ],
-       "prompt": "Round each number to the nearest 100.",
-       "form_prompt": "Round each number to the nearest 100. 95 → (a) ___ 450 → (b) ___ 909 → (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Round each number to the nearest 10. Write it in the box.",
+       "form_prompt": "Round each number to the nearest 10. Write it in the box. 34 → (a) ___ 145 → (b) ___ 898 → (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "100; 500; 900",
+       "answer": "30; 150; 900",
        "accept": [
-        "100; 500; 900",
-        "100, 500, 900"
+        "30; 150; 900",
+        "30, 150, 900"
        ],
-       "paper_answer": "100",
-       "answer_full": "100 · 500 · 900",
+       "paper_answer": "34 → 30",
+       "answer_full": "34 → 30 · 145 → 150 · 898 → 900",
        "points": 1,
-       "help": "Round each number to the nearest 100.",
-       "read_aloud": "Round each number to the nearest 100.",
+       "help": "Round each number to the nearest 10. Write it in the box.",
+       "read_aloud": "Round each number to the nearest 10. Write it in the box.",
        "model_boxes": false,
-       "answer_line": "95 → ___ 450 → ___ 909 → ___",
+       "answer_line": "34 → ___ 145 → ___ 898 → ___",
        "scoring": "teacher",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G3_Round_to_the_nearest_100",
-        "title": "Round to the nearest 100",
-        "url": "/lessons/g3-round-to-the-nearest-100/",
-        "slug": "g3-round-to-the-nearest-100",
+        "id": "G3_Round_to_the_nearest_10",
+        "title": "Round to the nearest 10",
+        "url": "/lessons/g3-round-to-the-nearest-10/",
+        "slug": "g3-round-to-the-nearest-10",
         "week": "W01",
-        "problem": "You Do 5",
+        "problem": "Exit ticket 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1355,13 +1351,19 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g3-standard W06 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-standard W06 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -1377,6 +1379,12 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g3-standard W06 5",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g3-standard W06 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -1389,7 +1397,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 1
      },
      "items": [
       {
@@ -1530,7 +1538,7 @@
         "helper": "cubes"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
         "4": "5",
         "20": "30",
@@ -1630,7 +1638,7 @@
         "helper": "coins_row"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1693,42 +1701,46 @@
        "review_of": {
         "week": 2,
         "gap": 4,
-        "lesson": "G3_Add_two_4digit_numbers_one_exchange"
+        "lesson": "G3_Add_two_4digit_numbers_more_than_one_exchange"
        },
        "ccss": [
         "3.NBT.A.2"
        ],
-       "prompt": "A school has 346 books. It buys 528 more books. How many books does it have now?",
-       "form_prompt": "A school has 346 books. It buys 528 more books. How many books does it have now? 346 + 528 = ___ books",
+       "prompt": "How many exchanges are in 294 + 528? Circle one.",
+       "form_prompt": "How many exchanges are in 294 + 528? Circle one.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "874",
-       "accept": [
-        "874"
+       "kind": "choice",
+       "choices": [
+        "1",
+        "0",
+        "2"
        ],
-       "paper_answer": "874 books",
-       "answer_full": "874 books",
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2 (ones 12, tens 12). 822",
        "points": 1,
-       "help": "A school has 346 books. It buys 528 more books. How many books does it have now?",
-       "read_aloud": "A school has 346 books. It buys 528 more books. How many books does it have now?",
+       "help": "How many exchanges are in 294 + 528? Circle one. Is it 1, 0 or 2?",
+       "read_aloud": "How many exchanges are in 294 + 528? Circle one. Is it 1, 0 or 2?",
        "model_boxes": false,
-       "answer_line": "346 + 528 = ___ books",
+       "answer_line": "1 0 2",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G3_Add_two_4digit_numbers_one_exchange",
-        "title": "Add two 3-digit numbers - one exchange",
-        "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
-        "slug": "g3-add-two-4-digit-numbers-one-exchange",
+        "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+        "title": "Add two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
+        "slug": "g3-add-two-4-digit-numbers-more-than-one-exchange",
         "week": "W02",
-        "problem": "You Do 4",
+        "problem": "Exit ticket 2",
         "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5050,11 +5062,11 @@
      "topic": "Input-output rules; multiply rules; two-step problems"
     },
     "w16": {
-     "name": "Week 12 quiz",
+     "name": "Week 1 quiz",
      "week": 16,
-     "unit_week": 12,
-     "block": "Operations & Algebraic Thinking",
-     "subtitle": "Operations and algebraic thinking",
+     "unit_week": 1,
+     "block": "Number & Operations: Fractions",
+     "subtitle": "Fractions",
      "paper": "quiz-g3-standard/w16.pdf",
      "key": "quiz-g3-standard/w16-key.pdf",
      "html": "quiz-g3-standard/w16.html",
@@ -5157,7 +5169,7 @@
         "helper": "BIG"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, new numbers",
        "numbers_changed": {
         "5": "4"
        },
@@ -5276,9 +5288,9 @@
      "topic": "Unit fractions and denominators"
     },
     "w17": {
-     "name": "Week 1 quiz",
+     "name": "Week 2 quiz",
      "week": 17,
-     "unit_week": 1,
+     "unit_week": 2,
      "block": "Number & Operations: Fractions",
      "subtitle": "Fractions",
      "paper": "quiz-g3-standard/w17.pdf",
@@ -5314,7 +5326,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -5339,6 +5351,12 @@
         "where": "quiz-g3-standard W17 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-standard W17 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -5589,7 +5607,7 @@
         "helper": "BIG"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, new numbers",
        "numbers_changed": {
         "5": "3"
        },
@@ -5643,7 +5661,7 @@
         "helper": "share"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5654,9 +5672,9 @@
      "topic": "Fractions on a number line; compare unit fractions"
     },
     "w18": {
-     "name": "Week 2 quiz",
+     "name": "Week 3 quiz",
      "week": 18,
-     "unit_week": 2,
+     "unit_week": 3,
      "block": "Number & Operations: Fractions",
      "subtitle": "Fractions",
      "paper": "quiz-g3-standard/w18.pdf",
@@ -6562,6 +6580,12 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g3-standard W21 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g3-standard W21 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -6571,12 +6595,6 @@
         "where": "quiz-g3-standard W21 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-standard W21 5",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -6726,7 +6744,7 @@
         "helper": "rect_lab"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6740,28 +6758,27 @@
        "review_of": {
         "week": 20,
         "gap": 1,
-        "lesson": "G3_Make_shapes"
+        "lesson": "G3_Count_squares"
        },
        "ccss": [
-        "3.MD.C.5",
         "3.MD.C.6"
        ],
-       "prompt": "Which shape does NOT have an area of 8 square units? Circle.",
-       "form_prompt": "Which shape does NOT have an area of 8 square units? Circle.",
+       "prompt": "This is 1 square unit. Find the area of the shaded shape.",
+       "form_prompt": "This is 1 square unit. Find the area of the shaded shape. The area is ___ square units.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "c",
+       "answer": "18",
        "accept": [
-        "c"
+        "18"
        ],
-       "paper_answer": "c",
-       "answer_full": "c (it has 7 squares)",
+       "paper_answer": "18 square units",
+       "answer_full": "18 square units",
        "points": 1,
-       "help": "Which shape does NOT have an area of 8 square units? Circle.",
-       "read_aloud": "Which shape does NOT have an area of 8 square units? Circle.",
+       "help": "This is 1 square unit. Find the area of the shaded shape.",
+       "read_aloud": "This is 1 square unit. Find the area of the shaded shape.",
        "model_boxes": false,
-       "answer_line": "a b c d",
+       "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -6770,13 +6787,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G3_Make_shapes",
-        "title": "Make shapes",
-        "url": "/lessons/g3-make-shapes/",
-        "slug": "g3-make-shapes",
+        "id": "G3_Count_squares",
+        "title": "Count squares",
+        "url": "/lessons/g3-count-squares/",
+        "slug": "g3-count-squares",
         "week": "W20",
         "problem": "You Do 4",
-        "helper": "shapes"
+        "helper": "row_of"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -6818,10 +6835,7 @@
        "scoring": "auto",
        "picture": true,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-standard/w21.html",
-        "cell": "youdo-4"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
@@ -7926,33 +7940,27 @@
        "review_of": {
         "week": 20,
         "gap": 4,
-        "lesson": "G3_What_is_area"
+        "lesson": "G3_Compare_areas"
        },
        "ccss": [
-        "3.MD.C.5"
+        "3.MD.C.6"
        ],
-       "prompt": "Circle all the shapes with an area of 6 square units.",
-       "form_prompt": "Circle all the shapes with an area of 6 square units.",
-       "form": "paper",
-       "kind": "choice",
-       "choices": [
-        "a",
-        "b",
-        "c",
-        "d"
-       ],
-       "answer": "a; c",
+       "prompt": "This is 1 square unit. Find the area of the shaded shape.",
+       "form_prompt": "This is 1 square unit. Find the area of the shaded shape. The area is ___ square units.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "30",
        "accept": [
-        "a",
-        "c"
+        "30"
        ],
-       "paper_answer": "a and c",
-       "answer_full": "a and c (b is 5, d is 7)",
+       "paper_answer": "30 square units",
+       "answer_full": "30 square units",
        "points": 1,
-       "help": "Circle all the shapes with an area of 6 square units.",
-       "read_aloud": "Circle all the shapes with an area of 6 square units.",
+       "help": "This is 1 square unit. Find the area of the shaded shape.",
+       "read_aloud": "This is 1 square unit. Find the area of the shaded shape.",
        "model_boxes": false,
-       "answer_line": "a b c d",
+       "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7961,13 +7969,13 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G3_What_is_area",
-        "title": "What is area?",
-        "url": "/lessons/g3-what-is-area/",
-        "slug": "g3-what-is-area",
+        "id": "G3_Compare_areas",
+        "title": "Compare areas",
+        "url": "/lessons/g3-compare-areas/",
+        "slug": "g3-compare-areas",
         "week": "W20",
-        "problem": "You Do 5",
-        "helper": "shapes"
+        "problem": "You Do 4",
+        "helper": "gmap"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -7975,8 +7983,7 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       },
-       "multi": true
+       }
       }
      ],
      "topic": "Measure and estimate mass and liquid volume"
@@ -9800,10 +9807,10 @@
      "topic": "Picture graphs and scaled bar graphs"
     },
     "w31": {
-     "name": "Week 11 quiz",
+     "name": "Week 1 quiz",
      "week": 31,
-     "unit_week": 11,
-     "block": "Measurement & Data",
+     "unit_week": 1,
+     "block": "Geometry",
      "subtitle": "Measurement · Geometry",
      "paper": "quiz-g3-standard/w31.pdf",
      "key": "quiz-g3-standard/w31-key.pdf",
@@ -10078,9 +10085,9 @@
      "topic": "Equal areas in shapes; polygons"
     },
     "w32": {
-     "name": "Week 1 quiz",
+     "name": "Week 2 quiz",
      "week": 32,
-     "unit_week": 1,
+     "unit_week": 2,
      "block": "Geometry",
      "subtitle": "Geometry",
      "paper": "quiz-g3-standard/w32.pdf",
@@ -10152,7 +10159,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
@@ -10251,7 +10258,7 @@
         "helper": "qshape"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -10265,33 +10272,27 @@
        "review_of": {
         "week": 29,
         "gap": 3,
-        "lesson": "G3_Comparison_sum_and_difference"
+        "lesson": "G2_Draw_pictograms"
        },
        "ccss": [
         "3.MD.B.3"
        ],
-       "prompt": "Which 2 fruits make 20 together? Circle.",
-       "form_prompt": "Which 2 fruits make 20 together? Circle.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) apple and orange",
-        "b) grape and orange",
-        "c) apple and grape"
-       ],
-       "answer": "a) apple and orange",
+       "prompt": "Complete the picture graph. 1 circle = 2 pets.",
+       "form_prompt": "Complete the picture graph. 1 circle = 2 pets. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "a) apple and orange",
-        "a",
-        "apple and orange"
+        "1"
        ],
-       "paper_answer": "a) apple and orange",
-       "answer_full": "a) apple and orange (12 + 8 = 20)",
+       "paper_answer": "cats 2, dogs 5, fish 3 and a half circles",
+       "answer_full": "cats 2, dogs 5, fish 3 and a half circles",
        "points": 1,
-       "help": "Which 2 fruits make 20 together? Circle.",
-       "read_aloud": "Which 2 fruits make 20 together? Circle.",
+       "help": "Complete the picture graph. 1 circle = 2 pets.",
+       "read_aloud": "Complete the picture graph. 1 circle = 2 pets.",
        "model_boxes": false,
-       "answer_line": "a) apple and orange b) grape and orange c) apple and grape",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -10300,13 +10301,13 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G3_Comparison_sum_and_difference",
-        "title": "Comparison, sum and difference",
-        "url": "/lessons/g3-comparison-sum-and-difference/",
-        "slug": "g3-comparison-sum-and-difference",
+        "id": "G2_Draw_pictograms",
+        "title": "Draw picture graphs",
+        "url": "/lessons/g2-draw-pictograms/",
+        "slug": "g2-draw-pictograms",
         "week": "W29",
-        "problem": "You Do 6",
-        "helper": "FRUIT"
+        "problem": "Exit ticket 1",
+        "helper": "blank"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",

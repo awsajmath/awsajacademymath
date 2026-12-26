@@ -4,6 +4,7 @@
    On each problem: press Try it; every step wrong first ("Not yet", the hint does not say the answer), then right ("Right!"),
    to the last step. In a move (window.AwsajTap, tk/shapes2d.js) every place is on top and 48 px or more, and Check does not pass
    with nothing touched, nor with a wrong place. No page errors, the card is not cut off. Rows: lesson, problem, kind. */
+require('./tools_ready.js');
 const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/playwright');
 const port = process.argv[2] || 8998, only = process.env.ONLY, [w, h] = (process.env.SIZE || '1366x768').split('x').map(Number), SHOTS = process.env.SHOTS;
 const S = process.env.ROWS ? JSON.parse(require('fs').readFileSync(process.env.ROWS)) : {

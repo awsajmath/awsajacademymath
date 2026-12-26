@@ -631,13 +631,15 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1; 2; 3",
+       "answer": "3; 2; 5",
        "accept": [
-        "1; 2; 3",
-        "1, 2, 3"
+        "3; 2; 5",
+        "3, 2, 5",
+        "2; 3; 5",
+        "2, 3, 5"
        ],
-       "paper_answer": "1 is a part",
-       "answer_full": "1 is a part. 2 is a part. The whole is 3.",
+       "paper_answer": "3; 2; 5",
+       "answer_full": "3 is a part. 2 is a part. The whole is 5.",
        "points": 1,
        "help": "Say: \"Draw counters in the whole.\" Point to the picture. Read the answer line: \"blank is a part. blank is a part. The whole is blank .\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw counters in the whole.\" Point to the picture. Read the answer line: \"blank is a part. blank is a part. The whole is blank .\". The child may point, say or write the answer. Record what they show.",
@@ -654,7 +656,7 @@
         "problem": "You Do 2",
         "helper": "pwm"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "written for this assessment",
        "numbers_changed": {},
        "skill": 1,
        "step": "k-part-whole-model"

@@ -2,6 +2,7 @@
    ONLY=tools: only the problems with no steps in ownsteps.js, each one once (these need a tool that can show them)
    In the browser: samples of every kind of problem on the MW4K sheets have steps, from one of the problem's tools (its Show me) or
    from ownsteps.js, as the Steps tab picks them. Needs a server on the repo (python3 -m http.server 8811). */
+require('./handoff/team/tests/tools_ready.js');
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path'), { T, words, parts } = require('../sheet/types.js'), { own, first } = require('../sheet/ownsteps.js');
 const [port = 8811, pt = '0/1', each = 12] = process.argv.slice(2), [a, b] = pt.split('/').map(Number), by = {}, seen = new Set();
 fs.readFileSync(path.join(__dirname, 'mw4k_p1.jsonl'), 'utf8').split('\n').filter(Boolean).forEach(l => { const o = JSON.parse(l); [o.p || []].concat((o.more || []).map(m => m.p || [])).forEach((pg, q) => pg.forEach((x, j) => {

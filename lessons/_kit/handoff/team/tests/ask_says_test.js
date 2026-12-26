@@ -3,6 +3,7 @@
      and a fair question keeps its numbers (6 − 0 = ?, "The last number is 3. There are ?")
    2 a short screen (1280 x 640): with the step card beside the picture, Next step and Play steps stay in sight on every step.
    Real lessons and their own Best tools. Needs a server on the repo (python3 -m http.server 8977). */
+require('./tools_ready.js');
 const { chromium } = require('playwright'), B = `http://127.0.0.1:${process.argv[2] || 8977}`;
 let good = 0, bad = 0; const ok = (c, m) => { c ? good++ : (bad++, console.log('  FAIL ' + m)); };
 // [lesson, problem, tool, words a question must have, words no question may have]

@@ -3776,8 +3776,8 @@
        {
         "level": "WARN",
         "where": "quiz-g2-priority W12 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -3844,7 +3844,7 @@
         "2.MD.B.5"
        ],
        "prompt": "Complete the column addition. The lengths are in cm.",
-       "form_prompt": "Complete the column addition. The lengths are in cm. 78 + 15 = ___ Type the total.",
+       "form_prompt": "Complete the column addition. The lengths are in cm. 68 + 25 = ___ Type the total.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -3862,7 +3862,10 @@
        "scoring": "auto",
        "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g2-priority/w12.html",
+        "cell": "youdo-1"
+       },
        "source_lesson": {
         "id": "G2_Add_lengths",
         "title": "Add lengths",
@@ -3873,10 +3876,10 @@
         "helper": "colc"
        },
        "how": "numbers changed",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
-        "35": "15",
-        "48": "78",
+        "35": "25",
+        "48": "68",
         "83": "93"
        },
        "next": {
@@ -3889,31 +3892,33 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 10,
-        "gap": 2,
-        "lesson": "G2_Add_and_subtract_on_a_number_line"
+        "week": 11,
+        "gap": 1,
+        "lesson": "G2_Measure_in_metres_and_centimetres"
        },
        "ccss": [
-        "2.MD.B.6",
-        "2.NBT.B.5"
+        "2.MD.A.1",
+        "2.MD.A.2"
        ],
-       "prompt": "Find 49 − 21. Draw the jumps back.",
-       "form_prompt": "Find 49 − 21. Draw the jumps back. Jump (a) ___ tens and (b) ___ ones. 49 − 21 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "2; 1; 28",
+       "prompt": "Circle the tool to measure the door.",
+       "form_prompt": "Circle the tool to measure the door.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "meter stick",
+        "ruler"
+       ],
+       "answer": "meter stick",
        "accept": [
-        "2; 1; 28",
-        "2, 1, 28"
+        "meter stick"
        ],
-       "paper_answer": "28",
-       "answer_full": "2 tens and 1 one · 39, 29, 28 · 49 − 21 = 28",
+       "paper_answer": "meter stick",
+       "answer_full": "meter stick",
        "points": 1,
-       "help": "Find 49 − 21. Draw the jumps back. What is 49 minus 21?",
-       "read_aloud": "Find 49 − 21. Draw the jumps back. What is 49 minus 21?",
+       "help": "Circle the tool to measure the door. Is it meter stick or ruler?",
+       "read_aloud": "Circle the tool to measure the door. Is it meter stick or ruler?",
        "model_boxes": false,
-       "answer_line": "Jump ___ tens and ___ ones. 49 − 21 = ___",
+       "answer_line": "meter stick ruler",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -3922,15 +3927,15 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G2_Add_and_subtract_on_a_number_line",
-        "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
-        "url": "/lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
-        "slug": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
-        "week": "W10",
-        "problem": "You Do 6",
-        "helper": "draw_line"
+        "id": "G2_Measure_in_metres_and_centimetres",
+        "title": "Measure in meters and centimeters",
+        "url": "/lessons/g2-measure-in-metres-and-centimetres/",
+        "slug": "g2-measure-in-metres-and-centimetres",
+        "week": "W11",
+        "problem": "You Do 3",
+        "helper": "icon"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -4026,7 +4031,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -4054,19 +4059,13 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-priority W13 3",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-g2-priority W13 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
@@ -4172,44 +4171,48 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 12,
-        "gap": 1,
-        "lesson": "G2_Compare_lengths"
+        "week": 11,
+        "gap": 2,
+        "lesson": "G2_Measure_in_metres_and_centimetres"
        },
        "ccss": [
-        "2.MD.A.4"
+        "2.MD.A.1",
+        "2.MD.A.2"
        ],
-       "prompt": "Measure the length and the width of your desk in cm. Find the difference.",
-       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length ___ cm. Width ___ cm. Difference ___ cm. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Find the length of the marker.",
+       "form_prompt": "Find the length of the marker. ___ cm",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "11",
        "accept": [
-        "1"
+        "11"
        ],
-       "paper_answer": "Answers vary: length − width",
-       "answer_full": "Answers vary: length − width",
+       "paper_answer": "11 cm",
+       "answer_full": "11 cm",
        "points": 1,
-       "help": "Measure the length and the width of your desk in cm. Find the difference.",
-       "read_aloud": "Measure the length and the width of your desk in cm. Find the difference.",
+       "help": "Find the length of the marker. How many cm?",
+       "read_aloud": "Find the length of the marker. How many cm?",
        "model_boxes": false,
-       "answer_line": "Length ___ cm Width ___ cm Difference ___ cm",
+       "answer_line": "___ cm",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g2-priority/w13.html",
+        "cell": "youdo-2"
+       },
        "source_lesson": {
-        "id": "G2_Compare_lengths",
-        "title": "Compare lengths",
-        "url": "/lessons/g2-compare-lengths/",
-        "slug": "g2-compare-lengths",
-        "week": "W12",
-        "problem": "You Do 6",
-        "helper": ""
+        "id": "G2_Measure_in_metres_and_centimetres",
+        "title": "Measure in meters and centimeters",
+        "url": "/lessons/g2-measure-in-metres-and-centimetres/",
+        "slug": "g2-measure-in-metres-and-centimetres",
+        "week": "W11",
+        "problem": "You Do 4",
+        "helper": "on_ruler"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4223,43 +4226,48 @@
        "review_of": {
         "week": 9,
         "gap": 4,
-        "lesson": "G2_Estimate_answers"
+        "lesson": "G2_Add_up_to_four_two_digit_numbers"
        },
        "ccss": [
-        "2.NBT.B.7"
+        "2.NBT.B.6"
        ],
-       "prompt": "Estimate 705 − 194. Then work it out exactly.",
-       "form_prompt": "Estimate 705 − 194. Then work it out exactly. Estimate: (a) ___ − (b) ___ = (c) ___ Exact: 705 − 194 = (d) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Find 17 + 13 + 25. Find a 10 in the ones.",
+       "form_prompt": "Find 17 + 13 + 25. Find a 10 in the ones. (a) ___ + (b) ___ = (c) ___ Then 17 + 13 + 25 = (d) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "700; 200; 500; 511",
+       "answer": "7; 3; 10; 55",
        "accept": [
-        "700; 200; 500; 511",
-        "700, 200, 500, 511"
+        "7; 3; 10; 55",
+        "3; 7; 10; 55",
+        "7, 3, 10, 55",
+        "3, 7, 10, 55"
        ],
-       "paper_answer": "700 − 200 = 500",
-       "answer_full": "700 − 200 = 500 · Exact: 511",
+       "paper_answer": "7 + 3 = 10. 17 + 13 + 25 = 55 (tens 40, ones 15)",
+       "answer_full": "7 + 3 = 10. 17 + 13 + 25 = 55 (tens 40, ones 15)",
        "points": 1,
-       "help": "Estimate 705 − 194. Then work it out exactly.",
-       "read_aloud": "Estimate 705 − 194. Then work it out exactly.",
+       "help": "Find 17 + 13 + 25. Find a 10 in the ones. What numbers are missing in the number sentence?",
+       "read_aloud": "Find 17 + 13 + 25. Find a 10 in the ones. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "Estimate: ___ − ___ = ___ Exact: 705 − 194 = ___",
-       "scoring": "teacher",
-       "picture": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g2-priority/w13.html",
+        "cell": "youdo-3"
+       },
        "source_lesson": {
-        "id": "G2_Estimate_answers",
-        "title": "Estimate answers",
-        "url": "/lessons/g2-estimate-answers/",
-        "slug": "g2-estimate-answers",
+        "id": "G2_Add_up_to_four_two_digit_numbers",
+        "title": "Add up to four two-digit numbers",
+        "url": "/lessons/g2-add-up-to-four-two-digit-numbers/",
+        "slug": "g2-add-up-to-four-two-digit-numbers",
         "week": "W09",
-        "problem": "You Do 3",
-        "helper": ""
+        "problem": "You Do 4",
+        "helper": "plus"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4279,7 +4287,7 @@
      "key": "quiz-g2-priority/w14-key.pdf",
      "html": "quiz-g2-priority/w14.html",
      "key_html": "quiz-g2-priority/w14-key.html",
-     "pages": 3,
+     "pages": 2,
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
@@ -4324,6 +4332,12 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g2-priority W14 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g2-priority W14 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -4336,19 +4350,13 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-priority W14 5",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-g2-priority W14 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 0
      },
      "items": [
       {
@@ -4445,7 +4453,7 @@
         "helper": "measure"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4556,44 +4564,47 @@
        "n": 5,
        "section": "review",
        "review_of": {
-        "week": 12,
-        "gap": 2,
-        "lesson": "G2_Compare_lengths"
+        "week": 13,
+        "gap": 1,
+        "lesson": "G2_Measure_estimate_inches_feet"
        },
        "ccss": [
-        "2.MD.A.4"
+        "2.MD.A.3"
        ],
-       "prompt": "Measure the length and the width of your desk in cm. Find the difference.",
-       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length ___ cm. Width ___ cm. Difference ___ cm. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Find the length of the ribbon.",
+       "form_prompt": "Find the length of the ribbon. ___ inches",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "6",
        "accept": [
-        "1"
+        "6"
        ],
-       "paper_answer": "Answers vary: length − width",
-       "answer_full": "Answers vary: length − width",
+       "paper_answer": "6 inches",
+       "answer_full": "6 inches",
        "points": 1,
-       "help": "Measure the length and the width of your desk in cm. Find the difference.",
-       "read_aloud": "Measure the length and the width of your desk in cm. Find the difference.",
+       "help": "Find the length of the ribbon. How many inches?",
+       "read_aloud": "Find the length of the ribbon. How many inches?",
        "model_boxes": false,
-       "answer_line": "Length ___ cm Width ___ cm Difference ___ cm",
+       "answer_line": "___ inches",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g2-priority/w14.html",
+        "cell": "youdo-4"
+       },
        "source_lesson": {
-        "id": "G2_Compare_lengths",
-        "title": "Compare lengths",
-        "url": "/lessons/g2-compare-lengths/",
-        "slug": "g2-compare-lengths",
-        "week": "W12",
-        "problem": "You Do 6",
-        "helper": ""
+        "id": "G2_Measure_estimate_inches_feet",
+        "title": "Measure and estimate in inches and feet",
+        "url": "/lessons/g2-measure-and-estimate-in-inches-and-feet/",
+        "slug": "g2-measure-and-estimate-in-inches-and-feet",
+        "week": "W13",
+        "problem": "You Do 2",
+        "helper": "ruler"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4605,31 +4616,30 @@
        "n": 6,
        "section": "review",
        "review_of": {
-        "week": 10,
-        "gap": 4,
-        "lesson": "G2_Add_and_subtract_on_a_number_line"
+        "week": 11,
+        "gap": 3,
+        "lesson": "G2_Measure_in_metres_and_centimetres"
        },
        "ccss": [
-        "2.MD.B.6",
-        "2.NBT.B.5"
+        "2.MD.A.1",
+        "2.MD.A.2"
        ],
-       "prompt": "Find 37 + 22. Draw the jumps.",
-       "form_prompt": "Find 37 + 22. Draw the jumps. Jump (a) ___ tens and (b) ___ ones. 37 + 22 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Draw a line 12 cm long. Start at the dot.",
+       "form_prompt": "Draw a line 12 cm long. Start at the dot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2; 2; 59",
+       "answer": "1",
        "accept": [
-        "2; 2; 59",
-        "2, 2, 59"
+        "1"
        ],
-       "paper_answer": "59",
-       "answer_full": "2 tens and 2 ones · 47, 57, 58, 59 · 37 + 22 = 59",
+       "paper_answer": "a line from 0 to 12 cm",
+       "answer_full": "a line from 0 to 12 cm",
        "points": 1,
-       "help": "Find 37 + 22. Draw the jumps. What is 37 plus 22?",
-       "read_aloud": "Find 37 + 22. Draw the jumps. What is 37 plus 22?",
+       "help": "Draw a line 12 cm long. Start at the dot.",
+       "read_aloud": "Draw a line 12 cm long. Start at the dot.",
        "model_boxes": false,
-       "answer_line": "Jump ___ tens and ___ ones. 37 + 22 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4638,13 +4648,13 @@
         "cell": "youdo-5"
        },
        "source_lesson": {
-        "id": "G2_Add_and_subtract_on_a_number_line",
-        "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
-        "url": "/lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
-        "slug": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
-        "week": "W10",
-        "problem": "You Do 5",
-        "helper": "draw_line"
+        "id": "G2_Measure_in_metres_and_centimetres",
+        "title": "Measure in meters and centimeters",
+        "url": "/lessons/g2-measure-in-metres-and-centimetres/",
+        "slug": "g2-measure-in-metres-and-centimetres",
+        "week": "W11",
+        "problem": "You Do 6",
+        "helper": "draw_on"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4686,7 +4696,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -4702,6 +4712,12 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g2-priority W15 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g2-priority W15 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -4714,7 +4730,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 2
      },
      "items": [
       {
@@ -4758,7 +4774,7 @@
         "helper": "cmp"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
         "20": "10",
         "50": "30",
@@ -4877,44 +4893,46 @@
        "review_of": {
         "week": 11,
         "gap": 4,
-        "lesson": "G2_Measure_in_millimetres"
+        "lesson": "G2_Measure_in_metres_and_centimetres"
        },
        "ccss": [
-        "2.MD.A.1"
+        "2.MD.A.1",
+        "2.MD.A.2"
        ],
-       "prompt": "Circle the longer length.",
-       "form_prompt": "Circle the longer length.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "1 cm",
-        "1 mm"
-       ],
-       "answer": "1 cm",
+       "prompt": "Find the height of the door.",
+       "form_prompt": "Find the height of the door. (a) ___ m and (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 90",
        "accept": [
-        "1 cm"
+        "1; 90",
+        "1, 90"
        ],
-       "paper_answer": "1 cm",
-       "answer_full": "1 cm",
+       "paper_answer": "1 m and 90 cm",
+       "answer_full": "1 m and 90 cm",
        "points": 1,
-       "help": "Circle the longer length. Is it 1 cm or 1 mm?",
-       "read_aloud": "Circle the longer length. Is it 1 cm or 1 mm?",
+       "help": "Find the height of the door. How many m and how many cm?",
+       "read_aloud": "Find the height of the door. How many m and how many cm?",
        "model_boxes": false,
-       "answer_line": "1 cm 1 mm",
+       "answer_line": "___ m and ___ cm",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G2_Measure_in_millimetres",
-        "title": "Measure in millimeters",
-        "url": "/lessons/g2-measure-in-millimetres/",
-        "slug": "g2-measure-in-millimetres",
-        "week": "W11",
-        "problem": "You Do 3",
-        "helper": ""
+       "picture_ref": {
+        "html": "quiz-g2-priority/w15.html",
+        "cell": "youdo-3"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "source_lesson": {
+        "id": "G2_Measure_in_metres_and_centimetres",
+        "title": "Measure in meters and centimeters",
+        "url": "/lessons/g2-measure-in-metres-and-centimetres/",
+        "slug": "g2-measure-in-metres-and-centimetres",
+        "week": "W11",
+        "problem": "You Do 5",
+        "helper": "tall"
+       },
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -4954,7 +4972,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -4985,12 +5003,6 @@
         "where": "quiz-g2-priority W16 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-priority W16 4",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -5154,44 +5166,47 @@
        "n": 4,
        "section": "review",
        "review_of": {
-        "week": 12,
-        "gap": 4,
-        "lesson": "G2_Compare_lengths"
+        "week": 13,
+        "gap": 3,
+        "lesson": "G2_Measure_estimate_inches_feet"
        },
        "ccss": [
-        "2.MD.A.4"
+        "2.MD.A.3"
        ],
-       "prompt": "Measure the length and the width of your desk in cm. Find the difference.",
-       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length ___ cm. Width ___ cm. Difference ___ cm. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "The spoon does not start at 0. Count the inches.",
+       "form_prompt": "The spoon does not start at 0. Count the inches. ___ inches",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3"
        ],
-       "paper_answer": "Answers vary: length − width",
-       "answer_full": "Answers vary: length − width",
+       "paper_answer": "3 inches",
+       "answer_full": "3 inches (from 2 to 5)",
        "points": 1,
-       "help": "Measure the length and the width of your desk in cm. Find the difference.",
-       "read_aloud": "Measure the length and the width of your desk in cm. Find the difference.",
+       "help": "The spoon does not start at 0. Count the inches. How many inches?",
+       "read_aloud": "The spoon does not start at 0. Count the inches. How many inches?",
        "model_boxes": false,
-       "answer_line": "Length ___ cm Width ___ cm Difference ___ cm",
+       "answer_line": "___ inches",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g2-priority/w16.html",
+        "cell": "youdo-3"
+       },
        "source_lesson": {
-        "id": "G2_Compare_lengths",
-        "title": "Compare lengths",
-        "url": "/lessons/g2-compare-lengths/",
-        "slug": "g2-compare-lengths",
-        "week": "W12",
-        "problem": "You Do 6",
-        "helper": ""
+        "id": "G2_Measure_estimate_inches_feet",
+        "title": "Measure and estimate in inches and feet",
+        "url": "/lessons/g2-measure-and-estimate-in-inches-and-feet/",
+        "slug": "g2-measure-and-estimate-in-inches-and-feet",
+        "week": "W13",
+        "problem": "You Do 4",
+        "helper": "ruler"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6130,7 +6145,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -6158,13 +6173,19 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g2-priority W20 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g2-priority W20 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 0
      },
      "items": [
       {
@@ -6231,22 +6252,23 @@
        "ccss": [
         "2.MD.C.8"
        ],
-       "prompt": "A pen costs 60 dh. You pay with QR 1. How much change?",
-       "form_prompt": "A pen costs 60 dh. You pay with QR 1. How much change? 100 dh − 60 dh = ___ dh",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "A pencil costs QR 1 and 30 dh. You pay QR 5. How much change?",
+       "form_prompt": "A pencil costs QR 1 and 30 dh. You pay QR 5. How much change? QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "40",
+       "answer": "3; 70",
        "accept": [
-        "40"
+        "3; 70",
+        "3, 70"
        ],
-       "paper_answer": "40 dh",
-       "answer_full": "40 dh",
+       "paper_answer": "QR 3 and 70 dh",
+       "answer_full": "QR 3 and 70 dh",
        "points": 1,
-       "help": "A pen costs 60 dh. You pay with QR 1. How much change?",
-       "read_aloud": "A pen costs 60 dh. You pay with QR 1. How much change?",
+       "help": "A pencil costs QR 1 and 30 dh. You pay QR 5. How much change?",
+       "read_aloud": "A pencil costs QR 1 and 30 dh. You pay QR 5. How much change?",
        "model_boxes": false,
-       "answer_line": "100 dh − 60 dh = ___ dh",
+       "answer_line": "QR ___ and ___ dh",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -6257,15 +6279,12 @@
         "url": "/lessons/g2-find-change-us-dollars-cents/",
         "slug": "g2-find-change-us-dollars-cents",
         "week": "W18",
-        "problem": "You Do 2",
+        "problem": "Exit ticket 2",
         "helper": ""
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "70": "60",
-        "30": "40"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -6355,7 +6374,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -6378,12 +6397,6 @@
        {
         "level": "WARN",
         "where": "quiz-g2-priority W21 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-priority W21 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -6458,9 +6471,9 @@
        "n": 2,
        "section": "review",
        "review_of": {
-        "week": 20,
-        "gap": 1,
-        "lesson": "G2_Minutes_and_seconds"
+        "week": 19,
+        "gap": 2,
+        "lesson": "G2_Read_time_on_a_digital_clock"
        },
        "ccss": [
         "2.MD.C.7"
@@ -6470,13 +6483,13 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 30",
+       "answer": "10; 40",
        "accept": [
-        "4; 30",
-        "4, 30"
+        "10; 40",
+        "10, 40"
        ],
-       "paper_answer": "4:30",
-       "answer_full": "4:30",
+       "paper_answer": "10:40",
+       "answer_full": "10:40",
        "points": 1,
        "help": "Write the time on the digital clock.",
        "read_aloud": "Write the time on the digital clock.",
@@ -6485,20 +6498,23 @@
        "scoring": "auto",
        "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g2-priority/w21.html",
+        "cell": "youdo-1"
+       },
        "source_lesson": {
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",
         "url": "/lessons/g2-read-time-on-a-digital-clock/",
         "slug": "g2-read-time-on-a-digital-clock",
         "week": "W19",
-        "problem": "You Do 2",
+        "problem": "You Do 5",
         "helper": "clock"
        },
        "how": "numbers changed",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "2": "4"
+        "50": "40"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6512,39 +6528,38 @@
        "review_of": {
         "week": 17,
         "gap": 4,
-        "lesson": "G2_Add_money"
+        "lesson": "G2_Convert_pounds_and_pence"
        },
        "ccss": [
         "2.MD.C.8"
        ],
-       "prompt": "True or false? QR 2 and 60 dh + QR 1 and 30 dh = QR 3 and 90 dh",
-       "form_prompt": "True or false? QR 2 and 60 dh + QR 1 and 30 dh = QR 3 and 90 dh",
+       "prompt": "Convert to dirhams.",
+       "form_prompt": "Convert to dirhams. QR 3 and 52 dh = ___ dh",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "True",
+       "answer": "352",
        "accept": [
-        "True",
-        "true"
+        "352"
        ],
-       "paper_answer": "True",
-       "answer_full": "True. QR 3 and 90 dh.",
+       "paper_answer": "352 dh",
+       "answer_full": "352 dh",
        "points": 1,
-       "help": "True or false? QR 2 and 60 dh + QR 1 and 30 dh = QR 3 and 90 dh.",
-       "read_aloud": "True or false? QR 2 and 60 dh + QR 1 and 30 dh = QR 3 and 90 dh.",
+       "help": "Convert to dirhams.",
+       "read_aloud": "Convert to dirhams.",
        "model_boxes": false,
-       "answer_line": "True False",
+       "answer_line": "QR 3 and 52 dh = ___ dh",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G2_Add_money",
-        "title": "Add money (riyals and dirhams)",
-        "url": "/lessons/g2-add-money-us-dollars-cents/",
-        "slug": "g2-add-money-us-dollars-cents",
+        "id": "G2_Convert_pounds_and_pence",
+        "title": "Convert riyals and dirhams",
+        "url": "/lessons/g2-convert-pounds-and-pence-us-dollars-cents/",
+        "slug": "g2-convert-pounds-and-pence-us-dollars-cents",
         "week": "W17",
-        "problem": "You Do 6",
+        "problem": "You Do 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -6568,7 +6583,7 @@
      "key": "quiz-g2-priority/w22-key.pdf",
      "html": "quiz-g2-priority/w22.html",
      "key_html": "quiz-g2-priority/w22-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
@@ -6587,7 +6602,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -6609,13 +6624,19 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g2-priority W22 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g2-priority W22 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 0
      },
      "items": [
       {
@@ -6716,7 +6737,7 @@
         "helper": "C4"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6728,30 +6749,36 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 20,
-        "gap": 2,
-        "lesson": "G2_Minutes_and_seconds"
+        "week": 19,
+        "gap": 3,
+        "lesson": "G2_Years_months_and_days"
        },
        "ccss": [
         "2.MD.C.7"
        ],
-       "prompt": "Write the month after June.",
-       "form_prompt": "Write the month after June.",
+       "prompt": "Circle the days in February in a leap year.",
+       "form_prompt": "Circle the days in February in a leap year.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "July",
-       "accept": [
-        "July",
-        "july"
+       "kind": "choice",
+       "choices": [
+        "a) 28",
+        "b) 29",
+        "c) 30",
+        "d) 31"
        ],
-       "paper_answer": "July",
-       "answer_full": "July",
+       "answer": "b) 29",
+       "accept": [
+        "b) 29",
+        "b",
+        "29"
+       ],
+       "paper_answer": "b) 29",
+       "answer_full": "b) 29",
        "points": 1,
-       "help": "Write the month after June. What number is missing in box?",
-       "read_aloud": "Write the month after June. What number is missing in box?",
+       "help": "Circle the days in February in a leap year. Is it a) 28, b) 29, c) 30 or d) 31?",
+       "read_aloud": "Circle the days in February in a leap year. Is it a) 28, b) 29, c) 30 or d) 31?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "a) 28 b) 29 c) 30 d) 31",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -6762,11 +6789,11 @@
         "url": "/lessons/g2-years-months-and-days/",
         "slug": "g2-years-months-and-days",
         "week": "W19",
-        "problem": "You Do 2",
+        "problem": "You Do 6",
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6896,7 +6923,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 3
      },
      "items": [
       {
@@ -7059,54 +7086,54 @@
        "review_of": {
         "week": 19,
         "gap": 4,
-        "lesson": "G2_Years_months_and_days"
+        "lesson": "G2_Use_am_and_pm"
        },
        "ccss": [
         "2.MD.C.7"
        ],
-       "prompt": "Circle all the months with 30 days.",
-       "form_prompt": "Circle all the months with 30 days.",
+       "prompt": "You eat breakfast at 8:00. Circle a.m. or p.m.",
+       "form_prompt": "You eat breakfast at 8:00. Circle a.m. or p.m.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "April",
-        "July",
-        "June",
-        "May"
+        "a.m.",
+        "p.m."
        ],
-       "answer": "April; June",
+       "answer": "a.m.",
        "accept": [
-        "April",
-        "June"
+        "a.m.",
+        "a.m",
+        "am",
+        "AM",
+        "A.M."
        ],
-       "paper_answer": "April and June",
-       "answer_full": "April and June",
+       "paper_answer": "a.m",
+       "answer_full": "a.m.",
        "points": 1,
-       "help": "Circle all the months with 30 days. Is it April, July, June or May?",
-       "read_aloud": "Circle all the months with 30 days. Is it April, July, June or May?",
+       "help": "You eat breakfast at 8:00. Circle a.m. or p.m. Is it a.m. or p.m.?",
+       "read_aloud": "You eat breakfast at 8:00. Circle a.m. or p.m. Is it a.m. or p.m.?",
        "model_boxes": false,
-       "answer_line": "April July June May",
+       "answer_line": "8:00 a.m. p.m.",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G2_Years_months_and_days",
-        "title": "Years, months and days",
-        "url": "/lessons/g2-years-months-and-days/",
-        "slug": "g2-years-months-and-days",
+        "id": "G2_Use_am_and_pm",
+        "title": "Use am and pm",
+        "url": "/lessons/g2-use-am-and-pm/",
+        "slug": "g2-use-am-and-pm",
         "week": "W19",
-        "problem": "You Do 4",
+        "problem": "Exit ticket 1",
         "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       },
-       "multi": true
+       }
       }
      ],
      "topic": "Draw bar charts; rows and columns"
@@ -7793,28 +7820,28 @@
        "review_of": {
         "week": 26,
         "gap": 2,
-        "lesson": "G2_Recognise_and_describe_2D_shapes"
+        "lesson": "G2_Recognise_and_describe_3D_shapes"
        },
        "ccss": [
-        "K.G.B.4"
+        "2.G.A.1"
        ],
-       "prompt": "Is this shape a triangle? Circle.",
-       "form_prompt": "Is this shape a triangle? Circle.",
-       "form": "as on paper",
+       "prompt": "Complete the table.",
+       "form_prompt": "Complete the table. Rectangular prism: (a) ___ faces, (b) ___ edges, (c) ___ vertices. Square pyramid: (d) ___ faces, (e) ___ edges, (f) ___ vertices. Type the answers in order, with a ; between them.",
+       "form": "paper",
        "kind": "text",
        "choices": [],
-       "answer": "Yes",
+       "answer": "6; 12; 8; 5; 8; 5",
        "accept": [
-        "Yes",
-        "yes"
+        "6; 12; 8; 5; 8; 5",
+        "6, 12, 8, 5, 8, 5"
        ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes. Straight.",
+       "paper_answer": "Rectangular prism 6, 12, 8. Square pyramid 5, 8, 5.",
+       "answer_full": "Rectangular prism 6, 12, 8. Square pyramid 5, 8, 5.",
        "points": 1,
-       "help": "Is this shape a triangle? Circle.",
-       "read_aloud": "Is this shape a triangle? Circle.",
+       "help": "Complete the table.",
+       "read_aloud": "Complete the table.",
        "model_boxes": false,
-       "answer_line": "Yes No A triangle has 3 straight curved sides.",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7823,16 +7850,16 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G2_Recognise_and_describe_2D_shapes",
-        "title": "Recognize and describe 2D shapes",
-        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "slug": "g2-recognise-and-describe-2d-shapes",
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "slug": "g2-recognise-and-describe-3d-shapes",
         "week": "W26",
-        "problem": "Exit ticket 2",
-        "helper": "pshape"
+        "problem": "You Do 5",
+        "helper": "dtable"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7851,37 +7878,39 @@
        "ccss": [
         "2.G.A.3"
        ],
-       "prompt": "Complete to make 1 whole.",
-       "form_prompt": "Complete to make 1 whole. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "All the parts are shaded. Complete.",
+       "form_prompt": "All the parts are shaded. Complete. ___ thirds = 1 whole",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3"
        ],
-       "paper_answer": "1 and 1",
-       "answer_full": "1 and 1 (1 quarter; 1 half)",
+       "paper_answer": "3 thirds = 1 whole",
+       "answer_full": "3 thirds = 1 whole",
        "points": 1,
-       "help": "Complete to make 1 whole.",
-       "read_aloud": "Complete to make 1 whole.",
+       "help": "All the parts are shaded. Complete.",
+       "read_aloud": "All the parts are shaded. Complete.",
        "model_boxes": false,
-       "answer_line": "3 quarters and ___ quarter make 1 whole. 1 half and ___ half make 1 whole.",
-       "scoring": "teacher",
-       "picture": false,
+       "answer_line": "___ thirds = 1 whole",
+       "scoring": "auto",
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g2-priority/w28.html",
+        "cell": "youdo-3"
+       },
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
         "slug": "g2-understand-the-whole",
         "week": "W24",
-        "problem": "You Do 4",
-        "helper": "Constant"
+        "problem": "Exit ticket 1",
+        "helper": "BAR"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7896,7 +7925,7 @@
      "week": 29,
      "unit_week": 1,
      "block": "Operations & Algebraic Thinking",
-     "subtitle": "Operations and algebraic thinking",
+     "subtitle": "Multiplication and division",
      "paper": "quiz-g2-priority/w29.pdf",
      "key": "quiz-g2-priority/w29-key.pdf",
      "html": "quiz-g2-priority/w29.html",
@@ -8166,41 +8195,45 @@
        "n": 5,
        "section": "review",
        "review_of": {
-        "week": 24,
-        "gap": 5,
-        "lesson": "G2_Understand_the_whole"
+        "week": 23,
+        "gap": 6,
+        "lesson": "G2_Partition_rectangle_rows_columns_squares"
        },
        "ccss": [
-        "2.G.A.3"
+        "2.G.A.2"
        ],
-       "prompt": "Complete to make 1 whole.",
-       "form_prompt": "Complete to make 1 whole. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
+       "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "4; 3; 12",
        "accept": [
-        "1"
+        "4; 3; 12",
+        "4, 3, 12"
        ],
-       "paper_answer": "1 and 1",
-       "answer_full": "1 and 1 (1 quarter; 1 half)",
+       "paper_answer": "4 rows of 3",
+       "answer_full": "4 rows of 3 · 12 squares",
        "points": 1,
-       "help": "Complete to make 1 whole.",
-       "read_aloud": "Complete to make 1 whole.",
+       "help": "Count the rows. Count the squares in one row. Count all the squares. How many rows? How many in each row?",
+       "read_aloud": "Count the rows. Count the squares in one row. Count all the squares. How many rows? How many in each row?",
        "model_boxes": false,
-       "answer_line": "3 quarters and ___ quarter make 1 whole. 1 half and ___ half make 1 whole.",
+       "answer_line": "___ rows ___ in each row ___ squares",
        "scoring": "teacher",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g2-priority/w29.html",
+        "cell": "youdo-4"
+       },
        "source_lesson": {
-        "id": "G2_Understand_the_whole",
-        "title": "Understand the whole",
-        "url": "/lessons/g2-understand-the-whole/",
-        "slug": "g2-understand-the-whole",
-        "week": "W24",
-        "problem": "You Do 4",
-        "helper": "Constant"
+        "id": "G2_Partition_rectangle_rows_columns_squares",
+        "title": "Partition a rectangle into rows and columns of squares",
+        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+        "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+        "week": "W23",
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -8242,7 +8275,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -8264,6 +8297,12 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g2-priority W30 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g2-priority W30 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -8276,7 +8315,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 5
+      "layout_warn": 4
      },
      "items": [
       {
@@ -8378,7 +8417,7 @@
         "helper": ""
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
         "25": "15",
         "61": "51"
@@ -8443,30 +8482,30 @@
        "n": 4,
        "section": "review",
        "review_of": {
-        "week": 26,
-        "gap": 4,
-        "lesson": "G2_Recognise_and_describe_2D_shapes"
+        "week": 28,
+        "gap": 2,
+        "lesson": "G2_Multiplication_equal_groups"
        },
        "ccss": [
-        "K.G.B.4"
+        "2.OA.C.4"
        ],
-       "prompt": "Is this shape a triangle? Circle.",
-       "form_prompt": "Is this shape a triangle? Circle.",
-       "form": "as on paper",
+       "prompt": "Match the words to the pictures.",
+       "form_prompt": "Match the words to the pictures. Type top, middle or bottom for each one. 3 equal groups of 4: (a) ___ 3 equal groups of 3: (b) ___ 4 equal groups of 3: (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "Yes",
+       "answer": "middle; bottom; top",
        "accept": [
-        "Yes",
-        "yes"
+        "middle; bottom; top",
+        "middle, bottom, top"
        ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes. Straight.",
+       "paper_answer": "3 groups of 4: middle",
+       "answer_full": "3 groups of 4: middle. 3 groups of 3: bottom. 4 groups of 3: top",
        "points": 1,
-       "help": "Is this shape a triangle? Circle.",
-       "read_aloud": "Is this shape a triangle? Circle.",
+       "help": "Match the words to the pictures.",
+       "read_aloud": "Match the words to the pictures.",
        "model_boxes": false,
-       "answer_line": "Yes No A triangle has 3 straight curved sides.",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -8475,13 +8514,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G2_Recognise_and_describe_2D_shapes",
-        "title": "Recognize and describe 2D shapes",
-        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "slug": "g2-recognise-and-describe-2d-shapes",
-        "week": "W26",
-        "problem": "Exit ticket 2",
-        "helper": "pshape"
+        "id": "G2_Multiplication_equal_groups",
+        "title": "Multiplication - equal groups",
+        "url": "/lessons/g2-multiplication-equal-groups/",
+        "slug": "g2-multiplication-equal-groups",
+        "week": "W28",
+        "problem": "You Do 5",
+        "helper": "match"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -8504,7 +8543,7 @@
      "key": "quiz-g2-priority/w31-key.pdf",
      "html": "quiz-g2-priority/w31.html",
      "key_html": "quiz-g2-priority/w31-key.html",
-     "pages": 1,
+     "pages": 2,
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
@@ -8518,7 +8557,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -8552,19 +8591,13 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-priority W31 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-g2-priority W31 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 2
      },
      "items": [
       {
@@ -8623,60 +8656,55 @@
        "review_of": {
         "week": 30,
         "gap": 1,
-        "lesson": "G2_Odd_and_even_numbers"
+        "lesson": "G2_One_step_word_problems_bar_models"
        },
        "ccss": [
-        "2.OA.C.3"
+        "2.OA.A.1"
        ],
-       "prompt": "Circle the even numbers.",
-       "form_prompt": "Circle the even numbers.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "3",
-        "12",
-        "15",
-        "20",
-        "17",
-        "8",
-        "19",
-        "14"
-       ],
-       "answer": "12; 20; 8; 14",
+       "prompt": "A red ribbon is 65 cm. A blue ribbon is 38 cm. How much longer is the red ribbon?",
+       "form_prompt": "A red ribbon is 65 cm. A blue ribbon is 38 cm. How much longer is the red ribbon? (a) ___ − (b) ___ = ? ? = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "65; 38; 27",
        "accept": [
-        "12",
-        "20",
-        "8",
-        "14"
+        "65; 38; 27",
+        "65, 38, 27"
        ],
-       "paper_answer": "12, 20, 8, 14",
-       "answer_full": "12, 20, 8, 14",
+       "paper_answer": "27 cm",
+       "answer_full": "65 − 38 = ? · ? = 27 cm",
        "points": 1,
-       "help": "Circle the even numbers.",
-       "read_aloud": "Circle the even numbers.",
+       "help": "A red ribbon is 65 cm. A blue ribbon is 38 cm. How much longer is the red ribbon?",
+       "read_aloud": "A red ribbon is 65 cm. A blue ribbon is 38 cm. How much longer is the red ribbon?",
        "model_boxes": false,
-       "answer_line": "3 12 15 20 17 8 19 14",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G2_Odd_and_even_numbers",
-        "title": "Odd and even numbers",
-        "url": "/lessons/g2-odd-and-even-numbers/",
-        "slug": "g2-odd-and-even-numbers",
-        "week": "W30",
-        "problem": "You Do 5",
-        "helper": ""
+       "picture_ref": {
+        "html": "quiz-g2-priority/w31.html",
+        "cell": "youdo-1"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "source_lesson": {
+        "id": "G2_One_step_word_problems_bar_models",
+        "title": "Solve one-step word problems using bar models",
+        "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
+        "slug": "g2-solve-one-step-word-problems-using-bar-models",
+        "week": "W30",
+        "problem": "You Do 6",
+        "helper": "cmp"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as another assessment, new numbers",
+       "numbers_changed": {
+        "28": "38",
+        "45": "65",
+        "17": "27"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       },
-       "multi": true
+       }
       },
       {
        "id": "quiz-g2-priority-w31-3",
@@ -8853,53 +8881,49 @@
        "n": 2,
        "section": "review",
        "review_of": {
-        "week": 30,
-        "gap": 2,
-        "lesson": "G2_Odd_and_even_numbers"
+        "week": 29,
+        "gap": 3,
+        "lesson": "G1_Add_equal_groups"
        },
        "ccss": [
-        "2.OA.C.3"
+        "2.OA.C.4"
        ],
-       "prompt": "Circle the even numbers.",
-       "form_prompt": "Circle the even numbers.",
+       "prompt": "Circle the addition that matches the picture.",
+       "form_prompt": "Circle the addition that matches the picture.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "3",
-        "12",
-        "15",
-        "20",
-        "17",
-        "8",
-        "19",
-        "14"
+        "4 + 4 + 4",
+        "3 + 3 + 3",
+        "3 + 4",
+        "4 + 4"
        ],
-       "answer": "12; 20; 8; 14",
+       "answer": "4 + 4 + 4",
        "accept": [
-        "12",
-        "20",
-        "8",
-        "14"
+        "4 + 4 + 4"
        ],
-       "paper_answer": "12, 20, 8, 14",
-       "answer_full": "12, 20, 8, 14",
+       "paper_answer": "4 + 4 + 4",
+       "answer_full": "4 + 4 + 4",
        "points": 1,
-       "help": "Circle the even numbers.",
-       "read_aloud": "Circle the even numbers.",
+       "help": "Circle the addition that matches the picture. Is it 4 + 4 + 4, 3 + 3 + 3, 3 + 4 or 4 + 4?",
+       "read_aloud": "Circle the addition that matches the picture. Is it 4 + 4 + 4, 3 + 3 + 3, 3 + 4 or 4 + 4?",
        "model_boxes": false,
-       "answer_line": "3 12 15 20 17 8 19 14",
+       "answer_line": "4 + 4 + 4 3 + 3 + 3 3 + 4 4 + 4",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g2-priority/w32.html",
+        "cell": "youdo-1"
+       },
        "source_lesson": {
-        "id": "G2_Odd_and_even_numbers",
-        "title": "Odd and even numbers",
-        "url": "/lessons/g2-odd-and-even-numbers/",
-        "slug": "g2-odd-and-even-numbers",
-        "week": "W30",
-        "problem": "You Do 5",
-        "helper": ""
+        "id": "G1_Add_equal_groups",
+        "title": "Add equal groups",
+        "url": "/lessons/g1-add-equal-groups/",
+        "slug": "g1-add-equal-groups",
+        "week": "W29",
+        "problem": "You Do 4",
+        "helper": "grp"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -8907,8 +8931,7 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       },
-       "multi": true
+       }
       },
       {
        "id": "quiz-g2-priority-w32-3",
@@ -9027,7 +9050,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 2
      },
      "items": [
       {
@@ -9135,52 +9158,40 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 30,
-        "gap": 4,
-        "lesson": "G2_Odd_and_even_numbers"
+        "week": 29,
+        "gap": 5,
+        "lesson": "G1_Add_equal_groups"
        },
        "ccss": [
-        "2.OA.C.3"
+        "2.OA.C.4"
        ],
-       "prompt": "Circle the even numbers.",
-       "form_prompt": "Circle the even numbers.",
+       "prompt": "Work it out.",
+       "form_prompt": "Work it out.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "3",
-        "12",
-        "15",
-        "20",
-        "17",
-        "8",
-        "19",
-        "14"
-       ],
-       "answer": "12; 20; 8; 14",
+       "kind": "number",
+       "choices": [],
+       "answer": "30",
        "accept": [
-        "12",
-        "20",
-        "8",
-        "14"
+        "30"
        ],
-       "paper_answer": "12, 20, 8, 14",
-       "answer_full": "12, 20, 8, 14",
+       "paper_answer": "30",
+       "answer_full": "30",
        "points": 1,
-       "help": "Circle the even numbers.",
-       "read_aloud": "Circle the even numbers.",
+       "help": "Work it out.",
+       "read_aloud": "Work it out.",
        "model_boxes": false,
-       "answer_line": "3 12 15 20 17 8 19 14",
+       "answer_line": "10 + 10 + 10 =",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G2_Odd_and_even_numbers",
-        "title": "Odd and even numbers",
-        "url": "/lessons/g2-odd-and-even-numbers/",
-        "slug": "g2-odd-and-even-numbers",
-        "week": "W30",
-        "problem": "You Do 5",
+        "id": "G1_Add_equal_groups",
+        "title": "Add equal groups",
+        "url": "/lessons/g1-add-equal-groups/",
+        "slug": "g1-add-equal-groups",
+        "week": "W29",
+        "problem": "You Do 3",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -9189,8 +9200,7 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       },
-       "multi": true
+       }
       }
      ],
      "topic": "Draw polygons"

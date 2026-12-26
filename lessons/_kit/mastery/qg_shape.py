@@ -183,3 +183,27 @@ def lessons():
         ty('Find the shapes', chFind([K4, T(), S('trapezoid'), P5()], 'quadrilateral'), [find([P5(), T(1), P5(1), P6()], 'pentagon', 1), find([T(), S('rhombus'), Q(), P5(3)], 'quadrilateral')], [find([P6(), P5(), P6(1), T(2), P6(2), Q()], 'hexagon'), find([S('trapezoid'), P5(1), K4, P6(), R(), T(1)], 'quadrilateral'), other('quadrilateral', 'square'), other('quadrilateral', 'rectangle')])],
         [both(P8()), draw('pentagon', '2')])
     return O
+
+# ---- the skill pages (skill.py): new problems for each type
+def skill_more():
+    T, Q, R, C = (lambda v=0, a=0: S('triangle', v, a)), (lambda a=0: S('square', 0, a)), (lambda v=0, a=0: S('rectangle', v, a)), (lambda: S('circle'))
+    P5, P6, P8 = (lambda v=0, a=0: S('pentagon', v, a)), (lambda v=0, a=0: S('hexagon', v, a)), (lambda v=0, a=0: S('octagon', v, a)); K4, TZ, RH = S('kite'), S('trapezoid'), S('rhombus')
+    return {
+        'k-recognise-and-name-2d-shapes': [[name(T(1), 'K'), name(Q(), 'K'), name(R(2), 'K'), name(T(2, 90), 'K'), draw('square', 'K'), name(Q(20), 'K')],
+                                           [count(T(), 'side', 'K'), count(R(), 'side', 'K'), count(Q(45), 'side', 'K'), count(T(1, 180), 'side', 'K'), count(R(2), 'side', 'K')],
+                                           [find([Q(), C(), T(1), C()], 'circle'), find([T(), R(1), Q(), R()], 'rectangle'), find([T(1), Q(), T(0, 180), C()], 'triangle', paint=True), find([R(), Q(45), C(), Q()], 'square')]],
+        'k-build-and-draw-shapes': [[canbuild('hexagon'), canbuild('rectangle', draws=True), canbuild('pentagon', draws=True), canbuild('hexagon', draws=True)],
+                                    [sticks(T()), sticks(S('pentagon')), sticks(Q(45)), sticks(S('kite')), sticks(Q(), draws=True), sticks(S('hexagon'), draws=True)],
+                                    [finish(T(1), 'K'), finish(R(1), 'K'), finish(S('pentagon'), 'K'), finish(T(2), 'K', draws=True), finish(Q(), 'K', draws=True)]],
+        'g1-count-sides-on-2d-shapes': [[count(P5(1), 'side', '1'), count(P6(), 'side', '1'), count(K4, 'side', '1'), count(T(2), 'side', '1'), count(P8(1), 'side', '1'), count(TZ, 'side', '1', draws=True)],
+                                        [name(P5(3), '1'), name(P6(1), '1'), name(T(1), '1'), name(P5(1), '1'), name(T(2, 90), '1'), draw('hexagon', '1')],
+                                        [claim(P6(1), 'hexagon', 'Sara'), claim(P5(), 'hexagon', 'Omar'), claim(T(2), 'triangle', 'Noor'), claim(K4, 'pentagon', 'Ali'), fix('pentagon', P6(), 'Hana')]],
+        'g1-count-vertices-on-2d-shapes': [[count(P6(2), 'vertex', '1'), count(T(1), 'vertex', '1'), count(P5(), 'vertex', '1'), count(K4, 'vertex', '1'), count(P8(1), 'vertex', '1'), count(T(), 'vertex', '1', draws=True)],
+                                           [name(P5(), '1'), name(T(3), '1'), name(P6(3), '1'), name(P5(2), '1'), name(P8(), '1'), draw('triangle', '1')],
+                                           [claim(P5(), 'pentagon', 'Sara'), claim(P6(2), 'pentagon', 'Omar'), claim(TZ, 'triangle', 'Noor'), claim(P6(), 'hexagon', 'Ali'), fix('hexagon', P5(1), 'Hana')]],
+        'g1-draw-2d-shapes': [[gridshape(5, 2), gridshape(5, 5), gridshape(3, 2), gridshape(3, 3, draws=True), gridshape(4, 3, draws=True), gridshape(5, 1, draws=True), gridshape(4, 4, draws=True)],
+                              [finish(T(2), '1'), finish(P5(), '1'), finish(P8(), '1'), finish(P6(), '1', draws=True), finish(P5(2), '1', draws=True), finish(T(3), '1', draws=True)],
+                              [draw('hexagon', '1'), draw('triangle', '1'), claim(P6(1), 'pentagon', 'Sara'), count(T(), 'vertex', '1', draws=True), draw('rectangle', '1'), claim(P5(), 'pentagon', 'Omar')]],
+        'g2-recognise-and-describe-2d-shapes': [[both(P6()), both(T(1)), both(P5(1)), both(K4), bothdraw(5, 'vertices'), bothdraw(4, 'sides'), bothdraw(8, 'sides')],
+                                                [name(P5(), '2'), name(P8(1), '2'), name(TZ, '2'), name(P6(2), '2'), draw('quadrilateral', '2'), draw('triangle', '2')],
+                                                [find([P6(), P8(), P5(1), P6(2)], 'hexagon'), find([T(1), K4, P5(), R()], 'quadrilateral'), find([P5(2), T(), K4, T(3)], 'triangle'), find([P5(), P6(1), P5(3), Q()], 'pentagon', paint=True)]]}

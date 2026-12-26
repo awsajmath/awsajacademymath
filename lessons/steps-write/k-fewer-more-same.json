@@ -10711,6 +10711,7 @@
   }
  },
  "pre-1": {
+  "mid": {"1": [null, "5"], "2": ["3"]},
   "goal": "We find: the box with 3 balls.",
   "steps": [
    "Count box B: 1, 2, 3, 4, 5. This is too many.",
