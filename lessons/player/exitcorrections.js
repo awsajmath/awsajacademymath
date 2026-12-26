@@ -87,14 +87,14 @@
     return svg(n * W + 6, 40 + p.d.length * 48, s);
   }
   // big number sentences: **blue**, ((circled))
-  const words = p => `<div class="tm-e"><div style="font-size:${Math.min(1, 8.5 / Math.max(1, ...p.l.map(x => x.replace(/\*\*|\(\(|\)\)/g, '').length * .53))).toFixed(2)}em">${p.l.map(x => `<div>${md(x).replace(/\(\((.+?)\)\)/g, '<i>$1</i>')}</div>`).join('')}</div></div>`;
+  const words = p => `<div class="tm-e"><div style="font-size:${Math.min(1, 8.5 / Math.max(1, ...p.l.map(x => (x.replace(/\*\*|\(\(|\)\)/g, '').length + (x.includes('((') ? 1.6 : 0)) * .53))).toFixed(2)}em">${p.l.map(x => `<div>${md(x).replace(/\(\((.+?)\)\)/g, '<i>$1</i>')}</div>`).join('')}</div></div>`;
   const boxed = m => { const v = m.match(/viewBox="0 0 ([\d.]+) ([\d.]+)"[^>]*>([^]*)<\/svg>$/); return v ? [+v[1], +v[2], v[3]] : [10, 10, '']; };
   const pic = p => { const P = window.AwsajExitPics; if (p.k === 'b') { const [w, h, s] = blocks(p); return svg(w, h, s); }
     if (P && P.has(p.k)) { const d = P.draw(p, q => (P.has(q.k) ? P.draw(q, a => P.draw(a)) : boxed(pic(q)))); return d ? svg(Math.round(d[0]), Math.round(d[1]), d[2]) : ''; }
     return ({ b2: two, c: column, l: line, f: frames, r: bar, v: chart, e: words })[p.k](p); };
 
   /* ---------------------------------------------------------------- the styles (screen and printed page) */
-  const E = `.tm-w{color:${ANS};font-weight:800}.tm-e{font:700 34px/1.5 Andika,Lexend,sans-serif;text-align:center;white-space:nowrap}.tm-e i{font-style:normal;display:inline-block;min-width:1.35em;border:4px solid ${RED};border-radius:50%;line-height:1.25;background:#FFF1C9;text-align:center}.tm-f{display:inline-flex;flex-direction:column;vertical-align:middle;font-size:.84em;line-height:1.08;text-align:center;margin:0 .08em}.tm-f>span+span{border-top:.09em solid currentColor}`;
+  const E = `.tm-w{color:${ANS};font-weight:800}.tm-e{font:700 34px/1.5 Andika,Lexend,sans-serif;text-align:center;white-space:nowrap}.tm-e i{font-style:normal;display:inline-block;min-width:1.35em;border:4px solid ${RED};border-radius:1em;padding:0 .18em;line-height:1.25;background:#FFF1C9;text-align:center}.tm-f{display:inline-flex;flex-direction:column;vertical-align:middle;font-size:.84em;line-height:1.08;text-align:center;margin:0 .08em}.tm-f>span+span{border-top:.09em solid currentColor}`;
   const CSS = E + `
 #tmPage{position:fixed;inset:0;z-index:100000;display:grid;place-items:center;background:rgba(20,16,12,.5);padding:14px 20px 20px 14px;box-sizing:border-box;font:500 18px/1.35 Lexend,sans-serif;color:${INK}}
 #tmPage[hidden]{display:none}#tmPage *{box-sizing:border-box}
@@ -107,12 +107,12 @@
 #tmPage .tm-l{padding:12px 14px;border-right:2px solid ${INK};display:flex;flex-direction:column;gap:9px;overflow:auto}
 #tmPage .tm-k{font:700 13px/1.2 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:#3B322A}
 #tmPage .tm-t{display:flex;align-items:center;gap:12px;width:100%;min-height:62px;padding:7px 13px;background:#fff;border:2px solid ${INK};border-radius:13px;font:600 16px/1.25 Lexend,sans-serif;color:${INK};text-align:left;cursor:pointer}
-#tmPage .tm-t b{flex:none;min-width:58px;font:700 36px/1 Andika,sans-serif;color:${RED}}#tmPage .tm-t b.m{font-size:27px}#tmPage .tm-t b.s{font-size:21px}
+#tmPage .tm-t b{flex:none;min-width:58px;font:700 36px/1 Andika,sans-serif;color:${RED}}#tmPage .tm-t b.m{font-size:27px}#tmPage .tm-t b.s{font-size:21px}#tmPage .tm-t b.xs{flex:0 1 auto;font-size:17px;line-height:1.15}
 #tmPage .tm-t.g b{color:#2E7D32}#tmPage .tm-t.o b{color:${INK}}#tmPage .tm-t[aria-pressed=true]{background:${YE};box-shadow:4px 4px 0 ${INK}}
 #tmPage button:focus-visible{outline:4px solid #1565C0;outline-offset:2px}
 #tmPage .tm-n{margin-top:auto;padding-top:6px;font-size:16px}
 #tmPage .tm-m{min-width:0;padding:13px 20px;display:flex;flex-direction:column;gap:10px;background:#fff;overflow:auto}
-#tmPage .tm-mean{display:flex;align-items:center;gap:18px;padding:8px 18px;border:2px solid ${RED};border-radius:14px;font-size:22px}
+#tmPage .tm-mean{min-height:82px;display:flex;align-items:center;gap:18px;padding:8px 18px;border:2px solid ${RED};border-radius:14px;font-size:22px}
 #tmPage .tm-mean>b{flex:none;font:700 46px/1.3 Andika,sans-serif;color:${RED}}#tmPage .tm-mean>b.s{font-size:32px}#tmPage .tm-mean .tm-k{color:${RED}}
 #tmPage .tm-ask{padding:7px 18px;border-radius:12px;background:#FFF1C9;font-size:19px}#tmPage .tm-ask .tm-r{color:${RED};font-weight:800}#tmPage .tm-ask small{margin-left:8px;font-size:16px;color:#3B322A;white-space:nowrap}
 #tmPage .tm-mean.o{border-color:${INK}}#tmPage .tm-mean.o>b,#tmPage .tm-mean.o .tm-k{color:${INK}}
@@ -132,7 +132,7 @@
 @media print{#tmPage{display:none!important}}`;
   const PRINT = E + `@page{size:landscape;margin:9mm}*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}body{width:261mm;margin:0 auto;font:500 12.5pt/1.3 Lexend,sans-serif;color:${INK}}
 h1{margin:0;font:800 19pt Archivo,Lexend,sans-serif}.sub{margin:1mm 0 3mm;font-size:11.5pt}.r{display:grid;grid-template-columns:47mm 1fr 78mm 53mm;gap:4mm;align-items:center;border:1.6px solid ${INK};border-radius:3mm;padding:2mm 4mm;margin-top:2.2mm;break-inside:avoid}
-.r.k{border:0;margin:0;padding:0 4mm;font:700 9pt 'JetBrains Mono',monospace;letter-spacing:.08em;text-transform:uppercase}.w{display:flex;align-items:center;gap:3mm;font:700 27pt/1.15 Andika,sans-serif;color:${RED}}.w.m{font-size:22pt}.w.s{font-size:14pt}
+.r.k{border:0;margin:0;padding:0 4mm;font:700 9pt 'JetBrains Mono',monospace;letter-spacing:.08em;text-transform:uppercase}.w{display:flex;align-items:center;gap:3mm;font:700 27pt/1.15 Andika,sans-serif;color:${RED}}.w.m{font-size:22pt}.w.s{font-size:14pt}.w.xs{font-size:12.5pt}
 .c{flex:none;width:9mm;height:9mm;border-radius:50%;background:#1F4E8C;color:#fff;font:800 13pt/9mm Lexend,sans-serif;text-align:center}.p{height:var(--ph,26mm);display:flex;align-items:center;justify-content:center;margin-top:1mm}.p>svg{width:100%;height:100%;overflow:visible}.p .tm-e{font-size:17pt;line-height:1.35}
 .t{background:#EAF1FB;border-radius:2mm;padding:2mm 3mm;font:700 14pt/1.25 Andika,sans-serif}.t.s{font-size:11.5pt}.t small{display:block;font:500 11pt Lexend,sans-serif}.g{background:#E6F4E7;border-color:#2E7D32;grid-template-columns:47mm 1fr;}.g .w{color:#2E7D32}.g .c{background:#2E7D32}.ft{margin:3mm 0 0}`;
 
@@ -143,7 +143,7 @@ h1{margin:0;font:800 19pt Archivo,Lexend,sans-serif}.sub{margin:1mm 0 3mm;font-s
     return asked || (asked = fetch(SITE + 'exit-corrections/' + g + '.json').then(r => (r.ok ? r.json() : {})).then(j => (D = j[slug] || null)).then(d => d && !window.AwsajExitPics ? new Promise(ok => { const c = document.createElement('script'); c.src = SITE + 'player/exitpics.js'; c.onload = c.onerror = () => ok(d); document.head.appendChild(c); }) : d).catch(() => { asked = null; return null; }));
   }
   const list = () => D.flatMap((q, qi) => q.wrong.map(w => ({ ...w, q, qi })));
-  const size = w => (w.length > 7 ? 's' : w.length > 3 ? 'm' : '');
+  const size = w => (w.length > 12 ? 's xs' : w.length > 7 ? 's' : w.length > 3 ? 'm' : '');
   const said = q => `<b>${et(q.q)}</b>`;
   const right = () => D.map(q => q.a).join(' and ');
   const FEW = '<b>Many students?</b> Whole class first.<br><b>A few?</b> Small group in You Do.';
@@ -153,7 +153,8 @@ h1{margin:0;font:800 19pt Archivo,Lexend,sans-serif}.sub{margin:1mm 0 3mm;font-s
     return `<div class="tm-k">5-minute reteach${w.use ? ' · ' + esc(w.use) : ''}</div><div class="tm-s">${w.steps.map((s, i) => `<div><div class="tm-tt"><span class="tm-c">${i + 1}</span><span>${et(s.h)}</span></div><div class="tm-p">${pic(s.p)}</div><div class="tm-y"><span>${md(s.say)}</span></div></div>`).join('')}</div>`;
   }
   // Tim, 26 Dec: good error analysis even when no student wrote it
-  const ask = w => `<div class="tm-ask"><b>Ask the class:</b> “Someone wrote <b class="tm-r">${et(w.w)}</b>. Why is it wrong?” <small>Good to do even if no student wrote it.</small></div>`;
+  const DID = /^([A-Z][a-z]+ed|Drew|Put|Took|Said|Gave|Went|Made|Left|Wrote|Chose|Cut|Kept|Built|Got|Held|Hid|Did|Swam|Stood|Split|Used) /;   // 'Picked the ball': someone picked the ball
+  const ask = w => `<div class="tm-ask"><b>Ask the class:</b> “Someone ${DID.test(w.w) ? `<b class="tm-r">${et(w.w[0].toLowerCase() + w.w.slice(1))}</b>` : `wrote <b class="tm-r">${et(w.w)}</b>`}. Why is it wrong?” <small>Good to do even if no student did.</small></div>`;
   const check = w => `<div class="tm-ck"><span class="tm-k">Then check</span><b class="${w.check.q.length > 16 ? 's' : ''}">${md(w.check.q)} <span class="tm-w">${md(w.check.a)}</span></b><span><b>${md(w.check.a)}:</b> ready for the next lesson.<br><b>${et(w.check.same)}:</b> same mistake. Do the 3 steps again.</span></div>`;
   function main(all) {
     const w = all[pick];

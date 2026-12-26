@@ -11,7 +11,7 @@ Read `kit.py` (all the names, with how to call them) and `words/g2_add_subtract.
 3. The lesson Guide's own common mistake is given in your batch file: it is always one of them (skip it only if it is mathematically wrong or cannot happen on this question; say so in your report).
 4. Work every wrong answer out by hand: it must come from exactly the wrong step that "what it means" names. If two mistakes give the same answer, say both in "means".
 5. `W(w, name, means, short, steps, check, show=, use=)`
-   - `w`: what is on the paper, at most 22 letters (shorter is better: '56', 'B', '3/9', 'Yes'). For drawings or talk: 'Drew 4 sides', 'Picked the ball'.
+   - `w`: what is on the paper, at most 22 letters (shorter is better: '56', 'B', '3/9', 'Yes'). For drawings, talk or actions start with what they did: 'Drew 4 sides', 'Picked the ball', 'Said 5' (the page then says “Someone picked the ball. Why is it wrong?”; without such a verb it says “Someone wrote ...”).
    - `name`: the mistake in 2 to 5 words ('Forgot the new ten', 'Counted the tick marks').
    - `means`: 1 or 2 short sentences, what the student did, with the wrong working. A false sum may never be written as a sum: write "Added the tops and the bottoms: 1 + 1 = 2 and 4 + 8 = 12", not "1/4 + 1/8 = 2/12".
    - `short`: the reteach in one line for the printed page.
@@ -20,6 +20,9 @@ Read `kit.py` (all the names, with how to call them) and `words/g2_add_subtract.
    - `show`: the step whose picture goes on the printed page (the one that fixes the mistake; default 1 = the second). `use`: what is on the table ('base-ten blocks', 'counters', 'a paper clock', 'fraction strips').
 6. The 3 pictures must be exactly right for the numbers in the step (count them), big and simple, and different from each other. Use a picture, not a number sentence, in at least 2 of the 3 steps whenever the topic allows. A picture never shows the wrong idea without a red cross or red words.
 7. Repeat good reteaches: write small functions at the top of your file (like `sub_exchange` in kit.py) when several lessons fix the same mistake. But each page must read as if it was written for that question.
+
+8. Multiplication: a × b is a groups (rows) of b: 4 × 3 is 4 groups of 3. When another order is easier, say it: "8 × 6 has the same answer as 6 × 8".
+9. The page never prints a wrong picture with a right word: check counts, clock hands (the short hand moves on between hours), scale marks and shaded parts.
 
 ## Words
 US words: math, meters, liters, color, center, zero. "Exchange" (never regroup, borrow, carry). "Assessment", never "test". Qatar: riyals and dirhams unless the slide itself uses dollars. No names of real students. No em dashes or en dashes. Minus is −, times ×, divide ÷. Fractions as 3/4 and 1 3/4 (drawn as real fractions). Grades K and PK: `say` very short, "What do you see?" style; the wrong answer is often something the child says or does.

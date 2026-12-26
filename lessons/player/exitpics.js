@@ -10,7 +10,7 @@
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const r1 = v => Math.round(v * 10) / 10, len = s => [...String(s)].reduce((a, c) => a + (/[ilI.,:'’1 ]/.test(c) ? .36 : /[mwMW%]/.test(c) ? .88 : .58), 0);
   const plain = (x, y, s, z, c, an, e) => `<text x="${r1(x)}" y="${r1(y)}" font-size="${z}" fill="${c || INK}" text-anchor="${an || 'middle'}" font-family="Andika,Lexend,sans-serif" font-weight="700" ${e || ''}>${esc(s)}</text>`;
-  const FR = /^(−?\d+ )?(\d+|\?)\/(\d+|\?)$/;
+  const FR = /^([+−×÷=<>] ?\d* ?|−?\d+ )?(\d+|\?)\/(\d+|\?)$/;
   // text; "3/4" and "2 3/4" are written one number over the other. y = the baseline
   function T(x, y, s, z, c, an) {
     s = String(s == null ? '' : s); const m = s.match(FR); if (!m) return plain(x, y, s, z, c, an);
@@ -95,7 +95,8 @@
     p.g.forEach((k, i) => { const cx = 4 + R + (i % per) * (2 * R + 12), cy = 4 + R + Math.floor(i / per) * (2 * R + 10 + wd); s += `<circle cx="${r1(cx)}" cy="${r1(cy)}" r="${r1(R)}" fill="${LT}" stroke="${BD}" stroke-width="3"/>`;
       const c = Math.ceil(Math.sqrt(k)) || 1, rr = Math.ceil(k / c); for (let q = 0; q < k; q++) { const row = Math.floor(q / c), inrow = Math.min(c, k - row * c); s += thing(p.t || 'c', cx + (q % c - inrow / 2) * (z + 4) + 2, cy + (row - rr / 2) * (z + 4) + 2, z, p.c || 'y'); }
       if (p.w) s += T(cx, cy + R + 24, Array.isArray(p.w) ? p.w[i] : p.w, 21, ANS); });
-    return [8 + per * (2 * R + 12) - 12, Math.ceil(n / per) * (2 * R + 10 + wd), s];
+    const gw = 8 + per * (2 * R + 12) - 12, ex = p.w && per === 1 ? Math.max(0, ...[].concat(p.w).map(w => wide(w, 21) / 2 + 4 - gw / 2)) : 0; if (ex) s = `<g transform="translate(${r1(ex)} 0)">${s}</g>`;
+    return [gw + 2 * ex, Math.ceil(n / per) * (2 * R + 10 + wd), s];
   }
   /* shapes in a row: i = [{t, c, l, rot, z, x, ring, dots, sq, sym}]  t: circle, triangle, right-triangle, isosceles, scalene, square, rectangle, pentagon, hexagon, octagon (or a number of sides),
      rhombus, parallelogram, trapezoid, kite, oval, half, quarter, semicircle, L, cube, prism, tri-prism, cylinder, cone, sphere, pyramid; p = [[x, y] ...] any shape from 0 to 100
@@ -152,7 +153,7 @@
   /* graphs: k2 bar, dots (line plot), pic, tally, line; d = [[name, value]]; step, max; key = [picture is worth]; hi = the one to look at */
   function graph(p) {
     const n = p.d.length, hi = p.hi, T2 = p.g || 'bar'; let s = '';
-    if (T2 === 'pic' || T2 === 'tally') { const lw = Math.max(...p.d.map(r => len(r[0]) * 19)) + 14, H = 36, k = p.key || 1, w = lw + Math.max(...p.d.map(r => (T2 === 'pic' ? Math.ceil(r[1] / k) * 32 : (Math.ceil(r[1] / 5)) * 44))) + 12;
+    if (T2 === 'pic' || T2 === 'tally') { const lw = Math.max(...p.d.map(r => len(r[0]) * 19)) + 22, H = 36, k = p.key || 1, w = lw + Math.max(...p.d.map(r => (T2 === 'pic' ? Math.ceil(r[1] / k) * 32 : (Math.ceil(r[1] / 5)) * 44))) + 12;
       p.d.forEach(([a, v], i) => { const y = 3 + i * H; s += box(3, y, w - 6, H, hi === i ? HI : '#fff', 1.8) + plain(12, y + 25, a, 18, INK, 'start');
         if (T2 === 'tally') for (let q = 0; q < v; q++) { const g = Math.floor(q / 5), x = lw + g * 44 + (q % 5) * 8 + 6; s += q % 5 === 4 ? `<path d="M${lw + g * 44 + 1} ${y + 28}L${lw + g * 44 + 36} ${y + 8}" stroke="${INK}" stroke-width="3"/>` : `<path d="M${x} ${y + 7}v22" stroke="${INK}" stroke-width="3"/>`; }
         else { const m = Math.floor(v / k), rest = v / k - m; for (let q = 0; q < m; q++) s += thing(p.t || 'c', lw + q * 32, y + 5, 26, 'y'); if (rest) { const id = 'xp' + (++uid); s += `<clipPath id="${id}"><rect x="${lw + m * 32}" y="${y}" width="${26 * rest}" height="${H}"/></clipPath><g clip-path="url(#${id})">${thing(p.t || 'c', lw + m * 32, y + 5, 26, 'y')}</g><path d="M${r1(lw + m * 32 + 26 * rest)} ${y + 6}v24" stroke="${INK}" stroke-width="1.6"/>`; } } });
@@ -173,9 +174,11 @@
     const big = p.big || 0; for (let i = 0; i <= n; i++) { const v = p.a + i * p.st, l = !big || Math.abs(v / big - Math.round(v / big)) < 1e-6; s += `<path d="M${r1(at(v))} ${up + (l ? 2 : 6)}V${up + (l ? 22 : 18)}" stroke="${INK}" stroke-width="${l ? 2.6 : 1.6}"/>`; }
     const every = p.t ? 1 : [1, 2, 5, 10, 20, 50].find(k => (n + 1) / k * (wide((Math.max(Math.abs(p.a), Math.abs(p.b))).toLocaleString('en-US'), 15) + 8) <= W + 20) || 100, lab = p.t || Array.from({ length: Math.floor(n / every) + 1 }, (_, i) => { i *= every; const v = +(p.a + i * p.st).toFixed(4); return [v, v < 0 ? '−' + -v : v.toLocaleString('en-US')]; }), z = lab.length > 1 ? Math.max(12, Math.min(20, 20 * Math.min(...lab.slice(1).map((r, i) => (at(r[0]) - at(lab[i][0])) / ((wide(r[1], 20) + wide(lab[i][1], 20)) / 2 + 7))))) : 20;
     lab.forEach(([v, w]) => { s += T(at(v), up + 26 + z * (FR.test(w) ? 1.15 : .8), w, r1(z), INK); });
+    let lo = 0, hi = W + 48; const room = (x, w, z) => { lo = Math.min(lo, x - wide(w, z) / 2 - 4); hi = Math.max(hi, x + wide(w, z) / 2 + 4); }; lab.forEach(([v, w]) => room(at(v), w, z)); (p.m || []).forEach(([v, w]) => room(at(v), w, 21)); (p.j || []).forEach(([a, b, w]) => w && room((at(a) + at(b)) / 2, w, 18));
     (p.m || []).forEach(([v, w, c]) => { const x = at(v), k = c === 'r' ? RED : BD; s += `<path d="M${r1(x)} ${up - 24}V${up - 4}" stroke="${k}" stroke-width="4"/><path d="M${r1(x)} ${up + 2}l-7 -13h14Z" fill="${k}"/>` + T(x, up - 32, w, 21, k); });
-    (p.j || []).forEach(([a, b, w]) => { const x = at(a), y = at(b), m = (x + y) / 2, d = Math.sign(y - x), h = Math.min(54, 20 + Math.abs(y - x) * .5); s += `<path d="M${r1(x)} ${up + 6}Q${r1(m)} ${r1(up + 6 - h * 1.5)} ${r1(y - d * 3)} ${up}" fill="none" stroke="${BD}" stroke-width="3"/><path d="M${r1(y)} ${up + 8}l${-d * 11} -7l${d * 8} -7Z" fill="${BD}"/>` + (w ? T(m, up + 2 - h * .78, w, 18, ANS) : ''); });
-    return [W + 48, up + 34 + z * (lab.some(r => FR.test(r[1])) ? 1.5 : .8), s];
+    (p.j || []).forEach(([a, b, w]) => { const x = at(a), y = at(b), m = (x + y) / 2, d = Math.sign(y - x), h = Math.min(54, 20 + Math.abs(y - x) * .5); s += `<path d="M${r1(x)} ${up + 6}Q${r1(m)} ${r1(up + 6 - h * 1.5)} ${r1(y - d * 3)} ${up}" fill="none" stroke="${BD}" stroke-width="3"/><path d="M${r1(y)} ${up + 8}l${-d * 11} -7l${d * 8} -7Z" fill="${BD}"/>` + (w ? T(m, up + 2 - h * .78 - (FR.test(w) ? 9 : 0), w, 18, ANS) : ''); });
+    const top = (p.m || []).some(r => FR.test(r[1])) || (p.j || []).some(r => FR.test(r[2])) ? 14 : 0; if (lo || top) s = `<g transform="translate(${r1(-lo)} ${top})">${s}</g>`;
+    return [hi - lo, top + up + 34 + z * (lab.some(r => FR.test(r[1])) ? 1.5 : .8), s];
   }
   /* hundred grids: r = [[squares shaded, word, squares in a second color]]; t = 1 cuts it in tenths only */
   function hundred(p) {
@@ -211,12 +214,12 @@
   }
   /* a bar model: r = [[[share, word, color] ...] ...] each row one bar; l = words before the rows; top = word over a bracket on row 1 */
   function model(p) {
-    const lw = p.l ? Math.max(...p.l.map(w => len(w) * 19)) + 12 : 3, tot = Math.max(...p.r.map(r => r.reduce((a, c) => a + c[0], 0))), up = p.top ? 38 : 4; let s = ''; p.r.forEach((r, i) => { let x = lw; const y = up + i * 60; if (p.l) s += plain(lw - 8, y + 33, p.l[i], 19, INK, 'end'); r.forEach(([v, w, c]) => { const W = v / tot * 300, z = Math.max(12, Math.min(26, 26 * (W - 6) / Math.max(1, wide(w || '', 26)))); s += c === 'x' ? '' : box(x, y, W, 50, col(c || 'l'), 2.5, c === 'd' ? 'stroke-dasharray="6 5" style="fill:#fff"' : ''); s += T(x + W / 2, y + 34, w, r1(z), w === '?' ? RED : INK); x += W; }); });
+    const lw = p.l ? Math.max(...p.l.map(w => len(w) * 19)) + 12 : 3, tot = Math.max(...p.r.map(r => r.reduce((a, c) => a + c[0], 0))), up = p.top ? 38 : 4; let s = ''; p.r.forEach((r, i) => { let x = lw; const y = up + i * 60; if (p.l) s += plain(lw - 8, y + 33, p.l[i], 19, INK, 'end'); r.forEach(([v, w, c]) => { const W = v / tot * 300, z = Math.max(8, Math.min(26, 26 * (W - 6) / Math.max(1, wide(w || '', 26)))); s += c === 'x' ? '' : box(x, y, W, 50, col(c || 'l'), 2.5, c === 'd' ? 'stroke-dasharray="6 5" style="fill:#fff"' : ''); s += T(x + W / 2, y + 34, w, r1(z), w === '?' ? RED : INK); x += W; }); });
     if (p.top) { const W = p.r[0].reduce((a, c) => a + c[0], 0) / tot * 300; s += `<path d="M${lw} 35v-8h${r1(W)}v8" fill="none" stroke="${INK}" stroke-width="2.4"/>` + T(lw + W / 2, 21, p.top, 22, p.top === '?' ? RED : ANS); } return [lw + 304, up + p.r.length * 60 - 6, s];
   }
   /* part-whole circles: w whole, p parts, hi = 'w' or a part number */
   function whole(p) {
-    const n = p.p.length, W = n * 82, c = W / 2 + 4; let s = ''; p.p.forEach((v, i) => { s += `<path d="M${c} 40L${45 + i * 82} 134" stroke="${INK}" stroke-width="3.5"/>`; }); const o = (x, y, v, on) => `<circle cx="${x}" cy="${y}" r="36" fill="${on ? HI : '#fff'}" stroke="${INK}" stroke-width="3"/>` + T(x, y + 10, v, String(v).length > 4 ? 19 : 28, v === '?' ? RED : INK); s += o(c, 40, p.w, p.hi === 'w'); p.p.forEach((v, i) => { s += o(45 + i * 82, 134, v, p.hi === i); }); return [W + 8, 174, s];
+    const n = p.p.length, W = n * 82, c = W / 2 + 4; let s = ''; p.p.forEach((v, i) => { s += `<path d="M${c} 40L${45 + i * 82} 134" stroke="${INK}" stroke-width="3.5"/>`; }); const o = (x, y, v, on) => `<circle cx="${x}" cy="${y}" r="36" fill="${on ? HI : '#fff'}" stroke="${INK}" stroke-width="3"/>` + T(x, y + 10, v, Math.min(28, 28 * 62 / Math.max(1, wide(v, 28))), v === '?' ? RED : INK); s += o(c, 40, p.w, p.hi === 'w'); p.p.forEach((v, i) => { s += o(45 + i * 82, 134, v, p.hi === i); }); return [W + 8, 174, s];
   }
   /* the area model: c = [20, 3] over the columns, r = [10, 4] beside the rows, a = [[200, 30], [80, 12]] */
   function area(p) {
