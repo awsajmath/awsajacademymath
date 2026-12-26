@@ -1,0 +1,20 @@
+{
+ "Dana has 6 packs of 10 candies. Dana gives 3 to Jassim and 4 to Khadija. 1. Find how many Dana gives. 2. Find how many are left.": [
+  "لدى دانة 6 علب. في كل علبة 10 قطع حلوى. تعطي دانة جاسما 3 قطع وتعطي خديجة 4 قطع. السؤال الأول: كم قطعة تعطي دانة؟ السؤال الثاني: كم قطعة بقيت؟",
+  0,
+  53880,
+  "30f82dd30a"
+ ],
+ "Maryam has 7 packs of 10 dates. Maryam gives 2 dates to Hamad and 6 dates to Aisha. 1. Find how many dates Maryam gives. 2. Find how many dates are left.": [
+  "لدى مريم 7 علب. في كل علبة 10 تمرات. تعطي مريم حمدا تمرتين وتعطي عائشة 6 تمرات. السؤال الأول: كم تمرة تعطي مريم؟ السؤال الثاني: كم تمرة بقيت؟",
+  53880,
+  52444,
+  "9d2b7bd502"
+ ],
+ "Omar has 5 boxes of 10 pens. Omar gives some away. More than 45 are left.": [
+  "لدى عمر 5 علب. في كل علبة 10 أقلام. يعطي عمر بعض الأقلام لأصدقائه. يبقى أكثر من 45 قلما. كم قلما يمكن أن يعطي عمر؟",
+  106324,
+  46521,
+  "076a930c94"
+ ]
+}

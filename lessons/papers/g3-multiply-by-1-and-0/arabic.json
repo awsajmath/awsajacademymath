@@ -1,14 +1,26 @@
 {
+ "There are 4 plates. There is 1 strawberry on each plate.": [
+  "هناك 4 أطباق. في كل طبق حبة فراولة واحدة. كم عدد حبات الفراولة كلها؟",
+  0,
+  22668,
+  "1fec09e6c9"
+ ],
+ "There are 4 plates. There are 0 strawberries on each plate.": [
+  "هناك 4 أطباق. في كل طبق 0 حبة فراولة. كم عدد حبات الفراولة كلها؟",
+  22668,
+  22853,
+  "5cd2f49749"
+ ],
  "There are 8 vases. There are 0 flowers in each vase. Write a multiplication.": [
   "هناك 8 مزهريات. في كل مزهرية 0 زهرة. اكتب عملية ضرب.",
-  0,
-  21493,
-  "e0a5a693bd"
+  45521,
+  19093,
+  "50822938e0"
  ],
  "There are 6 vases. There are 0 flowers in each vase. Write a multiplication.": [
   "هناك 6 مزهريات. في كل مزهرية 0 زهرة. اكتب عملية ضرب.",
-  21493,
-  21123,
-  "28678e4a30"
+  64614,
+  19034,
+  "6f8021711a"
  ]
 }

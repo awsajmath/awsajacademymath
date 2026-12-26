@@ -1,0 +1,14 @@
+{
+ "Ali measures a book. It is 10 inches. Sara measures the same book in centimeters. Circle: is Sara's number bigger or smaller?": [
+  "يقيس علي كتابا. طول الكتاب 10 بوصات. تقيس سارة الكتاب نفسه بالسنتيمترات. ضع دائرة: هل عدد سارة أكبر أم أصغر؟",
+  0,
+  36506,
+  "cf20c56e8f"
+ ],
+ "The door is 2 yards tall. Circle: in feet, is the number bigger or smaller?": [
+  "ارتفاع الباب ياردتان. ضع دائرة: هل يكون العدد بالأقدام أكبر من 2 أم أصغر من 2؟",
+  36506,
+  30997,
+  "cd6b6b0c9d"
+ ]
+}

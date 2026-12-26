@@ -1,0 +1,14 @@
+{
+ "There are 6 girls and 9 boys in a class. How many children?": [
+  "في الصف 6 بنات و9 أولاد. كم عدد الأطفال كلهم؟",
+  0,
+  15426,
+  "c5f35b169c"
+ ],
+ "There are 7 red cars and 9 blue cars at school. How many cars?": [
+  "في المدرسة 7 سيارات حمراء و9 سيارات زرقاء. كم عدد السيارات كلها؟",
+  15426,
+  23928,
+  "865e6470d5"
+ ]
+}

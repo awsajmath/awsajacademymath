@@ -1,0 +1,32 @@
+{
+ "Dana buys 2 books. How much does she spend?": [
+  "تشتري دانة كتابين. كم ريالا تصرف؟",
+  0,
+  9064,
+  "bbf8249821"
+ ],
+ "Ali has QR 6 and 55 dh. Huda has QR 2 and 25 dh. How much money do they have altogether?": [
+  "لدى علي 6 ريالات و55 درهما. لدى هدى ريالان و25 درهما. كم لديهما من المال في المجموع؟",
+  9064,
+  36187,
+  "6f904a955a"
+ ],
+ "Eman has QR 6. Circle 2 things she can buy.": [
+  "لدى إيمان 6 ريالات. ضع دائرة حول شيئين يمكن أن تشتريهما.",
+  45251,
+  18968,
+  "7bcad93b45"
+ ],
+ "Mariam has QR 10. She buys potato wedges and a vegetable pizza. Does she have enough money? Explain.": [
+  "لدى مريم 10 ريالات. تشتري مريم شرائح بطاطس وبيتزا خضار. هل يكفي مالها؟ اشرح.",
+  64219,
+  26283,
+  "59dead3be0"
+ ],
+ "2 toys cost QR 5 and 80 dh in all. What could each price be? Find 2 ways.": [
+  "مجموع ثمن لعبتين 5 ريالات و80 درهما. كم يمكن أن يكون ثمن كل لعبة؟ أوجد طريقتين.",
+  90502,
+  34103,
+  "1fe6597f5f"
+ ]
+}

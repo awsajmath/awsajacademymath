@@ -1,0 +1,20 @@
+{
+ "Ali has 25 dh. Huda has 36 dh. Add in columns. How much money in all?": [
+  "لدى علي 25 درهما. لدى هدى 36 درهما. اجمع في أعمدة. كم درهما لديهما في المجموع؟",
+  0,
+  30351,
+  "8134c6c494"
+ ],
+ "Pick 3 different coins. Make more than 60 dh. Find 2 ways.": [
+  "اختر 3 قطع نقود مختلفة. كوّن أكثر من 60 درهما. أوجد طريقتين.",
+  30351,
+  21056,
+  "a184aa7ba8"
+ ],
+ "All of Noor's coins are the same. Noor has 50 dh. Find 3 ways.": [
+  "كل قطع النقود لدى نور من الفئة نفسها. لدى نور 50 درهما. أوجد 3 طرق.",
+  51407,
+  24862,
+  "0ae83a7e5e"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "The road is 3 km long. Convert to meters.": [
+  "طول الطريق 3 كيلومترات. حوّل إلى أمتار.",
+  0,
+  13370,
+  "a939927a6f"
+ ],
+ "A walk is 650 m. How many more meters make 1 km? Explain how you know.": [
+  "طول المشي 650 مترا. كم مترا نضيف ليصبح كيلومترا واحدا؟ اشرح كيف عرفت.",
+  13370,
+  25907,
+  "7b5d79b0df"
+ ],
+ "A road is longer than 1 km 900 m. It is shorter than 2,100 m. How long could it be? Find 3 ways.": [
+  "طول الطريق أكثر من كيلومتر واحد و900 متر. طوله أقل من 2,100 متر. كم يمكن أن يكون طوله؟ أوجد 3 طرق.",
+  39277,
+  40032,
+  "cd7a9f75b7"
+ ]
+}

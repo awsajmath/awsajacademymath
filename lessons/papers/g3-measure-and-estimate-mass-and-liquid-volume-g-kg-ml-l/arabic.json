@@ -1,0 +1,26 @@
+{
+ "A bag of rice is 5 kg. Another bag is 3 kg. Find the total mass.": [
+  "كتلة كيس الأرز 5 كيلوغرامات. كتلة كيس آخر 3 كيلوغرامات. أوجد الكتلة كلها.",
+  0,
+  27801,
+  "8bd74a00c9"
+ ],
+ "Flour is in 2 kg bags and 5 kg bags. Buy exactly 20 kg. Find 2 ways.": [
+  "الطحين في أكياس كتلتها كيلوغرامان وأكياس كتلتها 5 كيلوغرامات. اشترِ 20 كيلوغراما بالضبط. أوجد طريقتين.",
+  27801,
+  36611,
+  "10c02070b9"
+ ],
+ "A pitcher has 900 mL of juice. Huda pours out 350 mL. Find how much is left.": [
+  "في الإبريق 900 مليلتر من العصير. تصب هدى منه 350 مليلترا. كم مليلترا بقي؟",
+  64412,
+  32368,
+  "ec1ccfccf4"
+ ],
+ "Pour 1,000 mL of water into 3 jugs. Each jug has a different amount. Color the jugs.": [
+  "صب 1,000 مليلتر من الماء في 3 أباريق. في كل إبريق كمية مختلفة. لوّن الأباريق.",
+  96780,
+  29010,
+  "03d27ed57c"
+ ]
+}

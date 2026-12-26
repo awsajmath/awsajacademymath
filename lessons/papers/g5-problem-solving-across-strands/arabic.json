@@ -1,0 +1,92 @@
+{
+ "Sara buys 3 books. Each book costs QR 12 . 50. She pays with QR 50. Find her change.": [
+  "تشتري سارة 3 كتب. ثمن كل كتاب 12.50 ريال. تدفع سارة 50 ريالا. أوجد الباقي لها.",
+  0,
+  31594,
+  "b8c2d705f2"
+ ],
+ "A garden is 8 m long and 5 m wide. Find the area and the perimeter.": [
+  "طول الحديقة 8 أمتار. عرضها 5 أمتار. أوجد المساحة والمحيط.",
+  31594,
+  19849,
+  "c819f1b757"
+ ],
+ "A pitcher holds 2 liters. A cup holds 250 ml. How many cups can be filled?": [
+  "يسع الإبريق لترين. يسع الكوب 250 مليلترا. كم كوبا يمكن أن نملأ؟",
+  51443,
+  23381,
+  "a38ff9c146"
+ ],
+ "A class has 30 students. 2 5 walk to school. How many do not walk?": [
+  "في الصف 30 طالبا. 2/5 الطلاب يمشون إلى المدرسة. كم طالبا لا يمشي؟",
+  74824,
+  19874,
+  "ccc087382d"
+ ],
+ "A bus leaves at 8:45. The trip takes 1 hour 25 minutes. When does the bus arrive?": [
+  "تغادر الحافلة الساعة 8:45. مدة الرحلة ساعة واحدة و25 دقيقة. متى تصل الحافلة؟",
+  94698,
+  38530,
+  "a3697cd998"
+ ],
+ "A box is 5 cm long, 4 cm wide and 3 cm tall. Circle its volume.": [
+  "طول الصندوق 5 سنتيمترات. عرضه 4 سنتيمترات. ارتفاعه 3 سنتيمترات. ضع دائرة حول حجمه.",
+  133228,
+  30934,
+  "530e21c395"
+ ],
+ "Ali has QR 20. He buys a pen for QR 4 . 75. How much is left?": [
+  "لدى علي 20 ريالا. يشتري علي قلما ثمنه 4.75 ريال. كم بقي لديه؟",
+  164162,
+  30366,
+  "0f5fe249f7"
+ ],
+ "A rope is 3 m long. It is cut into 6 equal pieces. How long is each piece in cm?": [
+  "طول الحبل 3 أمتار. نقطعه إلى 6 قطع متساوية. كم سنتيمترا طول كل قطعة؟",
+  194528,
+  23973,
+  "e1480c5bcc"
+ ],
+ "4 friends share QR 50 equally. How much does each friend get?": [
+  "يتقاسم 4 أصدقاء 50 ريالا بالتساوي. كم يأخذ كل صديق؟",
+  218501,
+  22243,
+  "2e850c75b4"
+ ],
+ "A shop sells 125 juices each day. How many juices does it sell in 2 weeks?": [
+  "يبيع المتجر 125 علبة عصير كل يوم. كم علبة عصير يبيع في أسبوعين؟",
+  240744,
+  28028,
+  "f90a7e792f"
+ ],
+ "A tank has 3 . 5 liters of water. 1 . 75 liters are used. Then 0 . 8 liters are added. How much water is in the tank now?": [
+  "في الخزان 3.5 لتر من الماء. نستعمل 1.75 لتر. ثم نضيف 0.8 لتر. كم لترا من الماء في الخزان الآن؟",
+  268772,
+  48123,
+  "182847aa7c"
+ ],
+ "Noor buys 2 notebooks and 1 bag. Each notebook costs QR 6 . 25. The bag costs QR 34. How much does Noor pay?": [
+  "تشتري نور دفترين وحقيبة واحدة. ثمن كل دفتر 6.25 ريال. ثمن الحقيبة 34 ريالا. كم تدفع نور؟",
+  316895,
+  41927,
+  "03f55a44da"
+ ],
+ "A garden is 12 m long and 7 m wide. 3 4 of the garden is grass. Find the area of the grass.": [
+  "طول الحديقة 12 مترا. عرضها 7 أمتار. 3/4 الحديقة عشب. أوجد مساحة العشب.",
+  358822,
+  24661,
+  "aea7caea8c"
+ ],
+ "A bag has 5 kg of rice. A cook uses 450 g each day for 6 days. How many grams of rice are left?": [
+  "في الكيس 5 كيلوغرامات من الأرز. يستعمل الطباخ 450 غراما كل يوم لمدة 6 أيام. كم غراما من الأرز بقي؟",
+  383483,
+  43748,
+  "47917e4044"
+ ],
+ "Sara has QR 20. Pens cost QR 2 . 50. Books cost QR 4 . 75. She buys some of each. Less than QR 5 is left.": [
+  "لدى سارة 20 ريالا. ثمن القلم 2.50 ريال. ثمن الكتاب 4.75 ريال. تشتري سارة بعض الأقلام وبعض الكتب. يبقى أقل من 5 ريالات. كم قلما وكم كتابا يمكن أن تشتري سارة؟",
+  427231,
+  70286,
+  "87dbddf329"
+ ]
+}

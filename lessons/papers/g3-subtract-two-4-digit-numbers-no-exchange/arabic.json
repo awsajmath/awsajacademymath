@@ -1,0 +1,26 @@
+{
+ "Ali walks 8,850 steps. Huda walks 4,810 steps. How many more steps does Ali walk?": [
+  "يمشي علي 8,850 خطوة. تمشي هدى 4,810 خطوات. بكم يزيد عدد خطوات علي على عدد خطوات هدى؟",
+  0,
+  47812,
+  "088902496e"
+ ],
+ "3,658 tickets are sold. 3,443 tickets are for home fans. How many tickets are for away fans?": [
+  "بعنا 3,658 تذكرة. منها 3,443 تذكرة لمشجعي الفريق المضيف. كم تذكرة لمشجعي الفريق الضيف؟",
+  47812,
+  58603,
+  "ca9d25b840"
+ ],
+ "4,786 people visit a museum. 4,532 people are adults. How many people are children?": [
+  "يزور المتحف 4,786 شخصا. منهم 4,532 شخصا من الكبار. كم عدد الأطفال؟",
+  106415,
+  50547,
+  "7351e48bd8"
+ ],
+ "A school has 3,749 pencils. 1,642 pencils are blue. How many pencils are not blue?": [
+  "في المدرسة 3,749 قلم رصاص. 1,642 قلما لونها أزرق. كم قلما ليس أزرق؟",
+  156962,
+  48268,
+  "54d83e494d"
+ ]
+}

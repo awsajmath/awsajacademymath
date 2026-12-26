@@ -1,0 +1,80 @@
+{
+ "There are 15 balloons. 3 5 are red. The rest are green. How many are green?": [
+  "هناك 15 بالونا. 3/5 البالونات لونها أحمر. باقي البالونات لونها أخضر. كم بالونا لونه أخضر؟",
+  0,
+  31811,
+  "f75c0e6c47"
+ ],
+ "Ahmed runs in a 10 km race. Ahmed has run 4 5 of it. How far is left?": [
+  "يجري أحمد في سباق طوله 10 كيلومترات. جرى أحمد 4/5 السباق. كم كيلومترا بقي؟",
+  31811,
+  30756,
+  "918e89039a"
+ ],
+ "Saad spends 1 3 of his money. He has 40 riyals left. How much did Saad have?": [
+  "يصرف سعد 1/3 نقوده. يبقى لديه 40 ريالا. كم ريالا كان لدى سعد في البداية؟",
+  62567,
+  34130,
+  "dd5aa47179"
+ ],
+ "32 children are in a class. 7 8 have a brother or sister. How many do not?": [
+  "في الصف 32 طفلا. 7/8 الأطفال لديهم أخ أو أخت. كم طفلا ليس لديه أخ أو أخت؟",
+  96697,
+  29685,
+  "fce647fe5f"
+ ],
+ "170 riyals are shared equally between 2 children. How much does each child get?": [
+  "نوزع 170 ريالا بالتساوي على طفلين. كم ريالا يأخذ كل طفل؟",
+  126382,
+  19677,
+  "b628ac7790"
+ ],
+ "There are 12 dates. 1 4 are eaten. How many are left?": [
+  "هناك 12 تمرة. أكلنا 1/4 التمرات. كم تمرة بقيت؟",
+  146059,
+  16458,
+  "f3031d3e3d"
+ ],
+ "There are 18 cakes. 2 3 of the cakes have icing. The rest are plain. How many cakes are plain?": [
+  "هناك 18 كعكة. على 2/3 الكعكات كريمة. باقي الكعكات بلا كريمة. كم كعكة بلا كريمة؟",
+  162517,
+  35310,
+  "5febec6530"
+ ],
+ "There are 20 dates. Ali eats some of them. How many are left? Find 3 ways.": [
+  "هناك 20 تمرة. يأكل علي بعض التمرات. كم تمرة بقيت؟ أوجد 3 طرق.",
+  197827,
+  20157,
+  "293efc6e69"
+ ],
+ "Noor walks 20 km. Noor has walked 3 4 of it. How far is left?": [
+  "تمشي نور مسافة طولها 20 كيلومترا. مشت نور 3/4 المسافة. كم كيلومترا بقي؟",
+  217984,
+  26326,
+  "d7cada4c8c"
+ ],
+ "Saad spends 1 3 of his money. He has 8 riyals left. How much did Saad have?": [
+  "يصرف سعد 1/3 نقوده. يبقى لديه 8 ريالات. كم ريالا كان لدى سعد في البداية؟",
+  244310,
+  35149,
+  "3984490bee"
+ ],
+ "190 riyals are shared equally between 2 children. How much does each child get?": [
+  "نوزع 190 ريالا بالتساوي على طفلين. كم ريالا يأخذ كل طفل؟",
+  279459,
+  19760,
+  "6255131704"
+ ],
+ "Ali spends 1 4 of his money. He has 30 riyals left. How much did Ali have? Circle.": [
+  "يصرف علي 1/4 نقوده. يبقى لديه 30 ريالا. كم ريالا كان لدى علي في البداية؟ ضع دائرة حول الإجابة.",
+  299219,
+  28060,
+  "20cb03a4d2"
+ ],
+ "Omar spends 1 third of his money. Make up the numbers. Find 3 ways.": [
+  "يصرف عمر 1/3 نقوده. اختر أنت الأعداد. أوجد 3 طرق.",
+  327279,
+  16507,
+  "7237e895c2"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "10 swings. 5 children sit on them. How many swings are empty?": [
+  "هناك 10 أرجوحات. يجلس عليها 5 أطفال. كم أرجوحة فارغة؟",
+  0,
+  17455,
+  "037e0a169f"
+ ],
+ "10 candies. Sara has more than Ali. Find 3 ways.": [
+  "تتقاسم سارة وعلي 10 قطع حلوى. لدى سارة قطع أكثر من علي. كم قطعة لدى كل منهما؟ أوجد 3 طرق.",
+  17455,
+  31787,
+  "00c0bb50cc"
+ ],
+ "10 candies. Saad has 4. Mo has the rest. How many candies does Mo have?": [
+  "هناك 10 قطع حلوى. لدى سعد 4 قطع. لدى محمد باقي القطع. كم قطعة لدى محمد؟",
+  49242,
+  24567,
+  "ab38dba023"
+ ],
+ "10 seats. 7 children sit on them. How many seats are empty?": [
+  "هناك 10 مقاعد. يجلس عليها 7 أطفال. كم مقعدا فارغا؟",
+  73809,
+  16128,
+  "df5b6d3eb9"
+ ]
+}

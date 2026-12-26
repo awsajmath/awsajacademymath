@@ -1,0 +1,20 @@
+{
+ "24 apples go into 4 bags equally. Find how many in each bag.": [
+  "نوزع 24 تفاحة بالتساوي على 4 أكياس. كم تفاحة في كل كيس؟",
+  0,
+  23574,
+  "efe4ec3d76"
+ ],
+ "40 pencils go into 4 pots equally. Find how many in each pot.": [
+  "نوزع 40 قلم رصاص بالتساوي على 4 أوعية. كم قلما في كل وعاء؟",
+  23574,
+  23944,
+  "49132816c8"
+ ],
+ "Sara has 20 stickers. She buys 1 to 15 more. She makes 4 equal rows. Find 3 ways.": [
+  "لدى سارة 20 ملصقا. تشتري سارة من 1 إلى 15 ملصقا آخر. تكوّن 4 صفوف متساوية. أوجد 3 طرق.",
+  47518,
+  36564,
+  "1673c99b4e"
+ ]
+}

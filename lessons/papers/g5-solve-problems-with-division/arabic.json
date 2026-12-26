@@ -1,0 +1,26 @@
+{
+ "A bus holds 40 people. 130 people go on a trip. How many buses are needed?": [
+  "تتسع الحافلة لـ 40 شخصا. يذهب 130 شخصا في رحلة. كم حافلة نحتاج؟",
+  0,
+  23210,
+  "42998ab122"
+ ],
+ "Eggs go in boxes of 6. There are 255 eggs. How many boxes can be filled?": [
+  "نضع البيض في علب. في كل علبة 6 بيضات. هناك 255 بيضة. كم علبة يمكن أن نملأ؟",
+  23210,
+  30890,
+  "26ef91e53c"
+ ],
+ "A bus holds 30 people. A trip needs 4 buses. The last bus has fewer than 10 people. How many people? Find 3 ways.": [
+  "تتسع الحافلة لـ 30 شخصا. تحتاج الرحلة إلى 4 حافلات. في الحافلة الأخيرة أقل من 10 أشخاص. الحافلات الأخرى ممتلئة. كم شخصا في الرحلة؟ أوجد 3 طرق.",
+  54100,
+  46501,
+  "46048045c2"
+ ],
+ "A bus seats 24 people. 768 people travel. How many buses are needed?": [
+  "تتسع الحافلة لـ 24 شخصا. يسافر 768 شخصا. كم حافلة نحتاج؟",
+  100601,
+  25458,
+  "1464932f3c"
+ ]
+}

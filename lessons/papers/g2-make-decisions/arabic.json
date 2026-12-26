@@ -1,0 +1,56 @@
+{
+ "A baker has 64 cookies. The baker sells 26. Find how many are left.": [
+  "لدى الخباز 64 قطعة بسكويت. يبيع الخباز 26 قطعة. كم قطعة بقيت؟",
+  0,
+  25143,
+  "524b15b3f3"
+ ],
+ "Faisal has 56 riyals. Faisal has 18 riyals more than Nouf. Find how much Nouf has.": [
+  "لدى فيصل 56 ريالا. لدى فيصل أكثر من نوف بـ 18 ريالا. كم ريالا لدى نوف؟",
+  25143,
+  26667,
+  "09219c2a83"
+ ],
+ "Factory A packs 37 boxes. B packs 28. C packs 16. Find how many altogether.": [
+  "يعبئ المصنع A 37 صندوقا. يعبئ المصنع B 28 صندوقا. يعبئ المصنع C 16 صندوقا. كم عدد الصناديق كلها؟",
+  51810,
+  45065,
+  "32ea7838e1"
+ ],
+ "There are 80 cookies. 35 are eaten. Find how many are left.": [
+  "هناك 80 قطعة بسكويت. أكلنا 35 قطعة. كم قطعة بقيت؟",
+  96875,
+  19761,
+  "d6972ff3cb"
+ ],
+ "Car A goes 45 miles. Car B goes 26 miles further than Car A. Find how far Car B goes.": [
+  "تسير السيارة A مسافة 45 ميلا. تسير السيارة B مسافة أطول من السيارة A بـ 26 ميلا. كم ميلا تسير السيارة B؟",
+  116636,
+  42813,
+  "d9feda36c4"
+ ],
+ "Sara has 52 dirhams. Bilal has 24 dirhams. Circle the number sentence for how much more Sara has.": [
+  "لدى سارة 52 درهما. لدى بلال 24 درهما. بكم درهما يزيد ما لدى سارة على ما لدى بلال؟ ضع دائرة حول الجملة العددية المناسبة.",
+  159449,
+  45920,
+  "76391c9369"
+ ],
+ "Maha has 92 dirhams. Maha spends 39 dirhams. Find how much is left.": [
+  "لدى مها 92 درهما. تصرف مها 39 درهما. كم درهما بقي؟",
+  205369,
+  21803,
+  "08c2370dec"
+ ],
+ "There are 60 marbles. 25 are green. The others are blue or red. Find 2 ways.": [
+  "هناك 60 كرة زجاجية. 25 كرة لونها أخضر. باقي الكرات لونها أزرق أو أحمر. أوجد طريقتين.",
+  227172,
+  31806,
+  "3dfbe0a6db"
+ ],
+ "Factory A packs 45 boxes. B packs 17. C packs 29. Find how many altogether.": [
+  "يعبئ المصنع A 45 صندوقا. يعبئ المصنع B 17 صندوقا. يعبئ المصنع C 29 صندوقا. كم عدد الصناديق كلها؟",
+  258978,
+  44278,
+  "7af24627ef"
+ ]
+}

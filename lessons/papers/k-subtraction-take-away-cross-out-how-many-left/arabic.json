@@ -1,0 +1,32 @@
+{
+ "5 birds. 3 fly away. Complete the sentence.": [
+  "هناك 5 طيور. 3 طيور تطير بعيدا. أكمل الجملة.",
+  0,
+  15122,
+  "cf226d0426"
+ ],
+ "7 apples. 5 are eaten. Cross out 5 apples. Count how many are left.": [
+  "هناك 7 تفاحات. أكلنا 5 تفاحات. اشطب 5 تفاحات. كم تفاحة بقيت؟",
+  15122,
+  20440,
+  "a1dfa856e2"
+ ],
+ "6 children on the bus. 2 get off. Complete the sentence.": [
+  "في الحافلة 6 أطفال. ينزل طفلان. أكمل الجملة.",
+  35562,
+  13962,
+  "8198538ad1"
+ ],
+ "5 frogs. 1 jumps away. Complete the sentence.": [
+  "هناك 5 ضفادع. يقفز ضفدع واحد بعيدا. أكمل الجملة.",
+  49524,
+  14808,
+  "c02289f2e6"
+ ],
+ "9 apples. 4 are eaten. Cross out 4 apples. Count how many are left.": [
+  "هناك 9 تفاحات. أكلنا 4 تفاحات. اشطب 4 تفاحات. كم تفاحة بقيت؟",
+  64332,
+  20818,
+  "c507e88269"
+ ]
+}

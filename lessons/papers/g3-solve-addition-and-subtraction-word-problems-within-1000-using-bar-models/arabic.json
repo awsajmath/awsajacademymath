@@ -1,0 +1,80 @@
+{
+ "A school has 268 boys and 245 girls. Find how many children there are.": [
+  "في المدرسة 268 ولدا و245 بنتا. كم عدد الأطفال كلهم؟",
+  0,
+  32586,
+  "1d25285e97"
+ ],
+ "A shop has 520 bottles of water. It sells 185. Find how many are left.": [
+  "في المتجر 520 زجاجة ماء. يبيع المتجر 185 زجاجة. كم زجاجة بقيت؟",
+  32586,
+  31973,
+  "8a80af7c00"
+ ],
+ "Amal reads 450 pages. Sara reads 280 pages. Find how many more pages Amal reads.": [
+  "تقرأ أمل 450 صفحة. تقرأ سارة 280 صفحة. بكم صفحة يزيد ما تقرؤه أمل على ما تقرؤه سارة؟",
+  64559,
+  45288,
+  "516583013b"
+ ],
+ "The library has 376 books. It gets 158 more. Find how many books it has now.": [
+  "في المكتبة 376 كتابا. تحصل المكتبة على 158 كتابا آخر. كم كتابا فيها الآن؟",
+  109847,
+  35876,
+  "a10857a563"
+ ],
+ "A farm has 800 chickens. 345 are brown. The rest are white. Find how many are white.": [
+  "في المزرعة 800 دجاجة. 345 دجاجة لونها بني. باقي الدجاج لونه أبيض. كم دجاجة لونها أبيض؟",
+  145723,
+  36739,
+  "cba82919f6"
+ ],
+ "A red rope is 625 cm long. A blue rope is 390 cm long. Find the difference.": [
+  "طول الحبل الأحمر 625 سنتيمترا. طول الحبل الأزرق 390 سنتيمترا. أوجد الفرق.",
+  182462,
+  37331,
+  "953eaae5c7"
+ ],
+ "A parking lot has 135 red cars and 242 blue cars. Find how many cars there are.": [
+  "في موقف السيارات 135 سيارة حمراء و242 سيارة زرقاء. كم عدد السيارات كلها؟",
+  219793,
+  42999,
+  "827145567b"
+ ],
+ "A plane has 304 seats. 178 people sit down. Find how many seats are empty.": [
+  "في الطائرة 304 مقاعد. يجلس 178 شخصا. كم مقعدا فارغا؟",
+  262792,
+  25360,
+  "cea274e63f"
+ ],
+ "A shop has 500 pens. It sells some on Monday and some on Tuesday. 150 are left. Find 2 ways.": [
+  "في المتجر 500 قلم. يبيع المتجر بعض الأقلام يوم الاثنين وبعضها يوم الثلاثاء. يبقى 150 قلما. أوجد طريقتين.",
+  288152,
+  42618,
+  "60e71635dd"
+ ],
+ "A hall has 690 seats. 250 seats are full. Find how many are empty.": [
+  "في القاعة 690 مقعدا. 250 مقعدا عليها أشخاص. كم مقعدا فارغا؟",
+  330770,
+  24766,
+  "6650142b34"
+ ],
+ "Huda has 560 stickers. Noor has 340. Find how many more Huda has.": [
+  "لدى هدى 560 ملصقا. لدى نور 340 ملصقا. بكم ملصقا يزيد ما لدى هدى على ما لدى نور؟",
+  355536,
+  37415,
+  "22f6c1ecb5"
+ ],
+ "Ali has 386 marbles. Khalid has 147 more than Ali. Find how many Khalid has.": [
+  "لدى علي 386 كرة زجاجية. لدى خالد أكثر من علي بـ 147 كرة. كم كرة لدى خالد؟",
+  392951,
+  37279,
+  "4dbb0234b2"
+ ],
+ "Huda has 125 more stickers than Noor. Together they have fewer than 600. Find 2 ways.": [
+  "لدى هدى أكثر من نور بـ 125 ملصقا. لديهما في المجموع أقل من 600 ملصق. أوجد طريقتين.",
+  430230,
+  38988,
+  "8bbadf0acf"
+ ]
+}

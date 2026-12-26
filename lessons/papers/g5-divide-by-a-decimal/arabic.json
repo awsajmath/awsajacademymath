@@ -1,0 +1,14 @@
+{
+ "A coin is QR 0 . 25. How many of these coins make QR 3?": [
+  "قيمة قطعة النقود 0.25 ريال. كم قطعة من هذا النوع تساوي 3 ريالات؟",
+  0,
+  29494,
+  "7c7629abe3"
+ ],
+ "Sara spends all QR 3 on 1 kind of sticker. Which prices work? Find all 3.": [
+  "تصرف سارة 3 ريالات كلها على نوع واحد من الملصقات. أي الأثمان مناسبة؟ أوجد كل الأثمان الـ 3.",
+  29494,
+  33080,
+  "65b8db5ae3"
+ ]
+}

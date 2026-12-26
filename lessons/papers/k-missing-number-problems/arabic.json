@@ -1,0 +1,32 @@
+{
+ "8 birds. Some fly away. Now there are 6. Find how many flew away.": [
+  "هناك 8 طيور. يطير بعضها بعيدا. الآن هناك 6 طيور. كم طائرا طار بعيدا؟",
+  0,
+  21088,
+  "db90b50958"
+ ],
+ "3 frogs. Some more jump in. Now there are 8. Find how many jumped in.": [
+  "هناك 3 ضفادع. تقفز ضفادع أخرى إلى الداخل. الآن هناك 8 ضفادع. كم ضفدعا قفز إلى الداخل؟",
+  21088,
+  28729,
+  "b65b6a9164"
+ ],
+ "6 apples. Some are eaten. Now there are 4. Find how many were eaten.": [
+  "هناك 6 تفاحات. أكلنا بعض التفاحات. الآن هناك 4 تفاحات. كم تفاحة أكلنا؟",
+  49817,
+  23168,
+  "6f71cccc98"
+ ],
+ "Some birds fly away. Now there are 5. Find 2 ways.": [
+  "تطير بعض الطيور بعيدا. الآن هناك 5 طيور. كم طائرا كان هناك في البداية؟ وكم طائرا طار بعيدا؟ أوجد طريقتين.",
+  72985,
+  31994,
+  "4e10fd1745"
+ ],
+ "9 birds. Some fly away. Now there are 7. Find how many flew away.": [
+  "هناك 9 طيور. يطير بعضها بعيدا. الآن هناك 7 طيور. كم طائرا طار بعيدا؟",
+  104979,
+  20732,
+  "37be78b671"
+ ]
+}

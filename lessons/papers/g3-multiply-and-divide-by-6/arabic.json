@@ -1,0 +1,26 @@
+{
+ "Share 24 strawberries into 6 equal groups. How many in each group?": [
+  "وزع 24 حبة فراولة على 6 مجموعات متساوية. كم حبة في كل مجموعة؟",
+  0,
+  26069,
+  "148ef7d8ef"
+ ],
+ "30 apples go into bags of 6. How many bags?": [
+  "نضع 30 تفاحة في أكياس. في كل كيس 6 تفاحات. كم كيسا نحتاج؟",
+  26069,
+  18434,
+  "5baa3c42d1"
+ ],
+ "Boxes hold 6 eggs. Every box is full. Sara has between 20 and 50 eggs. Find all the numbers of eggs.": [
+  "تتسع العلبة لـ 6 بيضات. كل العلب ممتلئة. لدى سارة بين 20 و50 بيضة. أوجد كل الأعداد الممكنة للبيض.",
+  44503,
+  32129,
+  "85f8552e54"
+ ],
+ "There are 66 children. 6 children sit in each row. How many rows?": [
+  "هناك 66 طفلا. يجلس 6 أطفال في كل صف. كم صفا هناك؟",
+  76632,
+  17780,
+  "d364e65d87"
+ ]
+}

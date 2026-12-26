@@ -1,0 +1,38 @@
+{
+ "Pitcher A has 300 mL. Pitcher B has 600 mL. Pour A into B. Find the total.": [
+  "في الإبريق A يوجد 300 مليلتر. في الإبريق B يوجد 600 مليلتر. صب ما في الإبريق A في الإبريق B. أوجد المجموع.",
+  0,
+  44769,
+  "10c82f5230"
+ ],
+ "A bottle has 1 L of water. Ali drinks 310 mL. How much water is left?": [
+  "في الزجاجة لتر واحد من الماء. يشرب علي 310 مليلترات. كم مليلترا من الماء بقي؟",
+  44769,
+  28868,
+  "44298f840c"
+ ],
+ "Pitcher A has 450 mL. Pitcher B has 250 mL. Pour A into B. Find the total.": [
+  "في الإبريق A يوجد 450 مليلترا. في الإبريق B يوجد 250 مليلترا. صب ما في الإبريق A في الإبريق B. أوجد المجموع.",
+  73637,
+  53423,
+  "b9e2cf190a"
+ ],
+ "2 tanks hold 5 L 900 mL in all. How much in each tank? Find 2 ways.": [
+  "في حوضين 5 لترات و900 مليلتر من الماء في المجموع. كم في كل حوض؟ أوجد طريقتين.",
+  127060,
+  30976,
+  "afc540e6c3"
+ ],
+ "A tank has 5 L 800 mL of water. Huda uses 2 L 300 mL. How much water is left?": [
+  "في الخزان 5 لترات و800 مليلتر من الماء. تستعمل هدى لترين و300 مليلتر. كم بقي من الماء؟",
+  158036,
+  35732,
+  "fbb43cc0d6"
+ ],
+ "Pour 1 L of water into 3 cups. Use hundreds of mL in each cup. Find 2 ways.": [
+  "صب لترا واحدا من الماء في 3 أكواب. ضع في كل كوب مئات كاملة من المليلترات. أوجد طريقتين.",
+  193768,
+  31967,
+  "dc34f7a147"
+ ]
+}

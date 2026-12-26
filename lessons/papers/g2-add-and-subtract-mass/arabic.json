@@ -1,0 +1,38 @@
+{
+ "The glass is 200 g. The glass and juice are 500 g. Find the mass of the juice.": [
+  "كتلة الكوب الفارغ 200 غرام. كتلة الكوب مع العصير 500 غرام. أوجد كتلة العصير.",
+  0,
+  28410,
+  "18c88c38f9"
+ ],
+ "A melon is 2 kg 900 g. A bag is 1 kg 300 g. Find the difference.": [
+  "كتلة البطيخة كيلوغرامان و900 غرام. كتلة الكيس كيلوغرام واحد و300 غرام. أوجد الفرق.",
+  28410,
+  35147,
+  "b0bb1d4975"
+ ],
+ "One bag is 500 g heavier than the other bag. Find 3 pairs.": [
+  "كيس واحد أثقل من الكيس الآخر بـ 500 غرام. أوجد 3 أزواج.",
+  63557,
+  23590,
+  "30a457cecb"
+ ],
+ "Noor has 164 g of dates. She eats 96 g. How many grams are left? Subtract in columns.": [
+  "لدى نور 164 غراما من التمر. تأكل 96 غراما. كم غراما بقي؟ اطرح في أعمدة.",
+  87147,
+  31545,
+  "d5825a4cfb"
+ ],
+ "Flour is 3 kg 200 g. Sugar is 1 kg 600 g. Circle the total mass.": [
+  "كتلة الطحين 3 كيلوغرامات و200 غرام. كتلة السكر كيلوغرام واحد و600 غرام. ضع دائرة حول مجموع الكتلتين.",
+  118692,
+  39822,
+  "47ed7aba07"
+ ],
+ "Choose 2 bags. The total mass is less than 4 kg. Find all the pairs.": [
+  "اختر كيسين. الكتلة كلها أقل من 4 كيلوغرامات. أوجد كل الأزواج.",
+  158514,
+  21964,
+  "992835ebbe"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "Share 3 pizzas between 4 children. Each child gets 1 slice of each pizza.": [
+  "وزع 3 فطائر بيتزا كاملة بالتساوي على 4 أطفال. يأخذ كل طفل شريحة واحدة من كل بيتزا.",
+  0,
+  32607,
+  "57de24c2a4"
+ ],
+ "Children share cakes equally. Each child gets more than 2 cakes and less than 3 cakes. Find 3 ways.": [
+  "يتقاسم الأطفال كعكات بالتساوي. يأخذ كل طفل أكثر من كعكتين وأقل من 3 كعكات. أوجد 3 طرق.",
+  32607,
+  33687,
+  "42b84cbb94"
+ ],
+ "4 friends share 3 pizzas. 5 friends share 4 pizzas. Who gets more pizza each? Explain.": [
+  "يتقاسم 4 أصدقاء 3 فطائر بيتزا كاملة بالتساوي. يتقاسم 5 أصدقاء آخرون 4 فطائر بيتزا كاملة بالتساوي. في أي مجموعة يأخذ كل صديق بيتزا أكثر؟ اشرح.",
+  66294,
+  62438,
+  "892ded7a0a"
+ ]
+}

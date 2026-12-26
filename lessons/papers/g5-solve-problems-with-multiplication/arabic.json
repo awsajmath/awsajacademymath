@@ -1,0 +1,20 @@
+{
+ "19 children go on a trip. A ticket costs QR 24. Find the total cost. Use 24 × 20, then adjust.": [
+  "يذهب 19 طفلا في رحلة. ثمن التذكرة 24 ريالا. أوجد الثمن كله. استخدم ⁦24 × 20⁩، ثم عدّل الإجابة.",
+  0,
+  42860,
+  "58cf7c1733"
+ ],
+ "A bus has 44 seats. There are 6 buses. How many seats in all?": [
+  "في الحافلة 44 مقعدا. هناك 6 حافلات. كم عدد المقاعد كلها؟",
+  42860,
+  22203,
+  "0909849631"
+ ],
+ "A machine packs 1,010 boxes in 1 day. There are 32 machines. How many boxes in 1 day?": [
+  "تعبئ الآلة الواحدة 1,010 صناديق في اليوم. هناك 32 آلة. كم صندوقا تعبئ الآلات كلها في اليوم؟",
+  65063,
+  40350,
+  "7201ffedcb"
+ ]
+}

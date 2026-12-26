@@ -1,0 +1,104 @@
+{
+ "4 pens cost QR 2 . 68. Find the cost of 12 pens.": [
+  "ثمن 4 أقلام 2.68 ريال. أوجد ثمن 12 قلما.",
+  0,
+  26284,
+  "09fa21085a"
+ ],
+ "3 bread rolls cost QR 0 . 75. Find the cost of 5 rolls.": [
+  "ثمن 3 قطع خبز 0.75 ريال. أوجد ثمن 5 قطع.",
+  26284,
+  21019,
+  "a11674446b"
+ ],
+ "6 cakes need 0 . 3 kg of flour. Find the flour for 2 cakes in grams.": [
+  "تحتاج 6 كعكات إلى 0.3 كيلوغرام من الطحين. أوجد كمية الطحين لكعكتين بالغرامات.",
+  47303,
+  33967,
+  "9787d4648a"
+ ],
+ "2 books cost QR 18. Find the cost of 6 books.": [
+  "ثمن كتابين 18 ريالا. أوجد ثمن 6 كتب.",
+  81270,
+  15154,
+  "65db4b1a05"
+ ],
+ "3 boxes hold 36 pencils. Find the pencils in 7 boxes.": [
+  "في 3 علب 36 قلم رصاص. كم قلما في 7 علب؟",
+  96424,
+  18052,
+  "91ff9e24d0"
+ ],
+ "8 stickers cost QR 4. Find the cost of 2 stickers. Circle it.": [
+  "ثمن 8 ملصقات 4 ريالات. أوجد ثمن ملصقين. ضع دائرة حول الإجابة.",
+  114476,
+  24263,
+  "fd26929a0e"
+ ],
+ "1 notebook costs QR 3. Find the cost of 5 notebooks.": [
+  "ثمن الدفتر الواحد 3 ريالات. أوجد ثمن 5 دفاتر.",
+  138739,
+  17286,
+  "7baa4e7ec1"
+ ],
+ "2 bottles hold 3 liters. Find the liters in 10 bottles.": [
+  "في زجاجتين 3 لترات. كم لترا في 10 زجاجات؟",
+  156025,
+  13633,
+  "b18dbbdac6"
+ ],
+ "3 pizzas cost QR 45. Find the cost of 5 pizzas.": [
+  "ثمن 3 فطائر بيتزا كاملة 45 ريالا. أوجد ثمن 5 فطائر بيتزا كاملة.",
+  169658,
+  30369,
+  "d934896b91"
+ ],
+ "4 pens cost QR 10. Choose other numbers of pens. Each cost must be whole riyals. Find 3 ways.": [
+  "ثمن 4 أقلام 10 ريالات. اختر أعدادا أخرى من الأقلام. يجب أن يكون كل ثمن ريالات كاملة. أوجد 3 طرق.",
+  200027,
+  35527,
+  "ecd4f907a3"
+ ],
+ "4 boxes hold 56 crayons. Find the crayons in 7 boxes.": [
+  "في 4 علب 56 قلم تلوين. كم قلما في 7 علب؟",
+  235554,
+  17948,
+  "dd8d53db9f"
+ ],
+ "12 erasers cost QR 6. Find the cost of 4 erasers. Circle it.": [
+  "ثمن 12 ممحاة 6 ريالات. أوجد ثمن 4 ممحيات. ضع دائرة حول الإجابة.",
+  253502,
+  25206,
+  "0ebb12c5f1"
+ ],
+ "4 tickets cost QR 20. Find the cost of 2 tickets.": [
+  "ثمن 4 تذاكر 20 ريالا. أوجد ثمن تذكرتين.",
+  278708,
+  14139,
+  "fcd13019ea"
+ ],
+ "1 kg of rice costs QR 6. Circle all the true sentences.": [
+  "ثمن الكيلوغرام الواحد من الأرز 6 ريالات. ضع دائرة حول كل الجمل الصحيحة.",
+  292847,
+  27077,
+  "7fd4c6b6be"
+ ],
+ "6 eggs cost QR 4 . 80. Find the cost of 9 eggs.": [
+  "ثمن 6 بيضات 4.80 ريال. أوجد ثمن 9 بيضات.",
+  319924,
+  22836,
+  "cdbeadeb3d"
+ ],
+ "Shop A: 4 pens for QR 6. Shop B: 6 pens for QR 8 . 40. Which shop is cheaper for 1 pen? Explain.": [
+  "المتجر A يبيع 4 أقلام بـ 6 ريالات. المتجر B يبيع 6 أقلام بـ 8.40 ريال. في أي متجر ثمن القلم الواحد أقل؟ اشرح.",
+  342760,
+  53800,
+  "1f13fa74a2"
+ ],
+ "Shop A sells 5 juices for QR 10. At Shop B, 1 juice is cheaper. Write 2 signs for Shop B.": [
+  "المتجر A يبيع 5 علب عصير بـ 10 ريالات. في المتجر B علبة العصير الواحدة أرخص. اكتب لافتتين للمتجر B.",
+  396560,
+  35938,
+  "e533c7e3b6"
+ ]
+}

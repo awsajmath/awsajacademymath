@@ -1,0 +1,14 @@
+{
+ "One temperature is below 0. One is above 0. They are 6 degrees apart. Find 3 ways.": [
+  "درجة حرارة واحدة تحت الصفر. درجة حرارة أخرى فوق الصفر. الفرق بينهما 6 درجات. أوجد 3 طرق.",
+  0,
+  29763,
+  "1100445e1a"
+ ],
+ "It is 4 °C. The temperature falls by 6 degrees. Find the new temperature.": [
+  "درجة الحرارة 4 درجات مئوية. تنخفض الحرارة 6 درجات. أوجد درجة الحرارة الجديدة.",
+  29763,
+  25640,
+  "06f326557e"
+ ]
+}

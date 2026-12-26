@@ -1,0 +1,20 @@
+{
+ "A rope is 212 cm long. 42 cm is cut off. Find how long the rope is now.": [
+  "طول الحبل 212 سنتيمترا. نقطع منه 42 سنتيمترا. كم سنتيمترا طول الحبل الآن؟",
+  0,
+  33595,
+  "576bde260b"
+ ],
+ "Layla has 180 stickers. Saad has 72 stickers. Find how many more stickers Layla has.": [
+  "لدى ليلى 180 ملصقا. لدى سعد 72 ملصقا. بكم ملصقا يزيد ما لدى ليلى على ما لدى سعد؟",
+  33595,
+  32918,
+  "67868dc90e"
+ ],
+ "A school has 300 chairs. 47 chairs are in the hall. Find how many chairs are not in the hall.": [
+  "في المدرسة 300 كرسي. 47 كرسيا في القاعة. كم كرسيا ليس في القاعة؟",
+  66513,
+  23371,
+  "ec27448580"
+ ]
+}

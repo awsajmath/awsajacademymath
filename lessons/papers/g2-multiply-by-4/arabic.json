@@ -1,0 +1,26 @@
+{
+ "Dana sells 9 cards. Each card is 4 dirhams. Find how much money Dana gets.": [
+  "تبيع دانة 9 بطاقات. ثمن كل بطاقة 4 دراهم. كم درهما تأخذ دانة؟",
+  0,
+  21835,
+  "3bd72de7c9"
+ ],
+ "Pencils come in sets of 4. There are 29 children. The teacher has 8 sets. Are there enough pencils?": [
+  "في كل علبة 4 أقلام رصاص. هناك 29 طفلا. لدى المعلم 8 علب. هل يستطيع المعلم أن يعطي كل طفل قلما واحدا؟",
+  21835,
+  37912,
+  "ddc935442c"
+ ],
+ "Markers come in sets of 4. The teacher has 9 sets. There are 34 children. Each child needs 1 marker. Are there enough markers?": [
+  "في كل علبة 4 أقلام. لدى المعلم 9 علب. هناك 34 طفلا. يحتاج كل طفل إلى قلم واحد. هل هناك أقلام كافية؟",
+  59747,
+  36409,
+  "8c2e820d01"
+ ],
+ "A bottle holds 4 liters of juice. Ms Huda needs 30 liters. Ms Huda has 7 bottles. Is that enough?": [
+  "تتسع الزجاجة لـ 4 لترات من العصير. تحتاج السيدة هدى إلى 30 لترا. لديها 7 زجاجات. هل يكفي هذا؟",
+  96156,
+  32079,
+  "5e712bfccc"
+ ]
+}

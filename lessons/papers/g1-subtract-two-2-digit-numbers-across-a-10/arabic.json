@@ -1,0 +1,14 @@
+{
+ "Lulwa has 71 beads. 34 are red. The rest are yellow. How many are yellow?": [
+  "لدى لولوة 71 خرزة. 34 خرزة لونها أحمر. باقي الخرز لونه أصفر. كم خرزة لونها أصفر؟",
+  0,
+  33672,
+  "9013aec82e"
+ ],
+ "Mo has 33 bricks. Khadija has 19 bricks. 1. Find how many altogether. 2. Find how many more Mo has.": [
+  "لدى محمد 33 مكعبا. لدى خديجة 19 مكعبا. السؤال الأول: كم عدد المكعبات كلها؟ السؤال الثاني: بكم مكعبا يزيد ما لدى محمد على ما لدى خديجة؟",
+  33672,
+  52896,
+  "8fa42ef2f7"
+ ]
+}

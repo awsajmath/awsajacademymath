@@ -1,0 +1,38 @@
+{
+ "A ruler is 1 foot long. How many inches is 1 foot?": [
+  "طول المسطرة قدم واحدة. كم بوصة في القدم الواحدة؟",
+  0,
+  15344,
+  "dc1155ee9c"
+ ],
+ "About how long is a classroom door? Circle 1.": [
+  "قدّر طول باب الصف. ضع دائرة حول إجابة واحدة.",
+  15344,
+  13424,
+  "d73c3986f2"
+ ],
+ "The ribbon does not start at 0. Count the inches.": [
+  "لا يبدأ الشريط من 0. عدّ البوصات.",
+  28768,
+  10885,
+  "8939387016"
+ ],
+ "The spoon does not start at 0. Count the inches.": [
+  "لا تبدأ الملعقة من 0. عدّ البوصات.",
+  39653,
+  11890,
+  "fe30fbedd4"
+ ],
+ "Name 2 things. One is 5 to 7 inches long. One is 5 to 7 feet long.": [
+  "اذكر شيئين. طول الشيء الأول من 5 إلى 7 بوصات. طول الشيء الثاني من 5 إلى 7 أقدام.",
+  51543,
+  31068,
+  "d60c0f704d"
+ ],
+ "A rope is longer than 1 foot. It is shorter than 2 feet. Find 3 answers in inches.": [
+  "طول الحبل أكثر من قدم واحدة وأقل من قدمين. أوجد 3 إجابات بالبوصات.",
+  82611,
+  26288,
+  "7c1f03e5bb"
+ ]
+}

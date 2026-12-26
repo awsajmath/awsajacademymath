@@ -1,0 +1,14 @@
+{
+ "1 bus ticket costs QR 30. How much do 7 tickets cost?": [
+  "ثمن تذكرة الحافلة الواحدة 30 ريالا. كم ريالا ثمن 7 تذاكر؟",
+  0,
+  21573,
+  "fe8da90fa4"
+ ],
+ "3 machines make toys. Each machine makes 400 toys. The toys are packed into 6 boxes equally. How many toys are in each box?": [
+  "هناك 3 آلات تصنع ألعابا. تصنع كل آلة 400 لعبة. نوزع الألعاب بالتساوي على 6 صناديق. كم لعبة في كل صندوق؟",
+  21573,
+  36365,
+  "8cf651dc87"
+ ]
+}

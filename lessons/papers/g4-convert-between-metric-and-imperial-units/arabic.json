@@ -1,0 +1,26 @@
+{
+ "Omar is 4 feet 8 inches tall. Find Omar's height in inches. Use the fact: 1 foot = 12 inches.": [
+  "طول الطفل عمر 4 أقدام و8 بوصات. أوجد طول عمر بالبوصات. استخدم هذه الحقيقة: القدم الواحدة تساوي 12 بوصة.",
+  0,
+  45201,
+  "e6f9c5a788"
+ ],
+ "A bag of rice is 4 kg. 1 kg ≈ 2 . 2 lb. About how many pounds is it? Circle one.": [
+  "كتلة كيس الأرز 4 كيلوغرامات. الكيلوغرام الواحد يساوي حوالي 2.2 رطل. حوالي كم رطلا كتلة الكيس؟ ضع دائرة حول إجابة واحدة.",
+  45201,
+  45419,
+  "fdfaf0eaec"
+ ],
+ "A pencil is more than 10 cm and less than 20 cm. How many whole inches? Find all 3 ways.": [
+  "طول قلم الرصاص أكثر من 10 سنتيمترات وأقل من 20 سنتيمترا. كم بوصة كاملة يمكن أن يكون طوله؟ أوجد كل الطرق الـ 3.",
+  90620,
+  42914,
+  "6a821b13f3"
+ ],
+ "Ali is taller than 50 inches and shorter than 60 inches. Find 2 ways.": [
+  "طول علي أكثر من 50 بوصة وأقل من 60 بوصة. أوجد طريقتين.",
+  133534,
+  22691,
+  "5b2e7b2d4f"
+ ]
+}

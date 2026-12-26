@@ -1,0 +1,20 @@
+{
+ "Ali has a QR 10 note. Ali buys a book. The change is QR 5 . 55. How much does the book cost?": [
+  "لدى علي ورقة نقدية من فئة 10 ريالات. يشتري علي كتابا. الباقي له 5.55 ريال. كم ثمن الكتاب؟",
+  0,
+  38730,
+  "9589d512e9"
+ ],
+ "A plank is 2 . 6 m long. A worker cuts off 0 . 52 m. How long is the plank now?": [
+  "طول لوح الخشب 2.6 متر. يقطع العامل منه 0.52 متر. كم مترا طول اللوح الآن؟",
+  38730,
+  36243,
+  "da9e28c1dd"
+ ],
+ "Cut a piece from a 4 . 5 m plank. The piece has 2 decimal places. Between 2 m and 3 m is left. Find 2 ways.": [
+  "اقطع قطعة من لوح طوله 4.5 متر. طول القطعة عدد فيه منزلتان عشريتان. يبقى بين مترين و3 أمتار. أوجد طريقتين.",
+  74973,
+  43686,
+  "15c602e9e6"
+ ]
+}

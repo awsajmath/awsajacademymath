@@ -1,0 +1,38 @@
+{
+ "Each bottle holds 2 L. Find the total.": [
+  "تتسع كل زجاجة للترين. أوجد المجموع.",
+  0,
+  10680,
+  "0a53502825"
+ ],
+ "The bucket is half full. It has 3 L of water. Find the capacity of the bucket.": [
+  "نصف الدلو ممتلئ. فيه 3 لترات من الماء. كم لترا يسع الدلو كله؟",
+  10680,
+  19292,
+  "6164c26d42"
+ ],
+ "Shade some water in both buckets. The total is 10 L.": [
+  "ظلل بعض الماء في الدلوين. المجموع 10 لترات.",
+  29972,
+  13602,
+  "6875a9df92"
+ ],
+ "The pitcher is half full. It has 4 L of water. Find the capacity of the pitcher.": [
+  "نصف الإبريق ممتلئ. فيه 4 لترات من الماء. كم لترا يسع الإبريق كله؟",
+  43574,
+  21602,
+  "fa57c481a8"
+ ],
+ "Each bottle holds 10 L. Find the total.": [
+  "تتسع كل زجاجة لـ 10 لترات. أوجد المجموع.",
+  65176,
+  12774,
+  "73846a189f"
+ ],
+ "The water is halfway between 2 lines. How much could it be? Find 3 answers.": [
+  "مستوى الماء في منتصف المسافة بين خطين. كم يمكن أن تكون كمية الماء؟ أوجد 3 إجابات.",
+  77950,
+  30227,
+  "986936e9cf"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "240 pens go in boxes. Each box has the same number of pens, a multiple of 10. How many boxes? Find 3 ways.": [
+  "نضع 240 قلما في علب. في كل علبة العدد نفسه من الأقلام، وهو من مضاعفات 10. كم علبة هناك؟ أوجد 3 طرق.",
+  0,
+  42238,
+  "d59772d629"
+ ],
+ "There are 30 boxes. Each box has 40 pens. How many pens in all?": [
+  "هناك 30 علبة. في كل علبة 40 قلما. كم عدد الأقلام كلها؟",
+  42238,
+  18668,
+  "506af3adea"
+ ]
+}

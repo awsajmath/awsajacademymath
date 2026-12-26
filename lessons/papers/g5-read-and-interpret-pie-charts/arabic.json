@@ -1,0 +1,14 @@
+{
+ "There are 5 palm trees in the park. How many trees are there altogether?": [
+  "في الحديقة 5 نخلات. كم عدد الأشجار كلها؟",
+  0,
+  12193,
+  "ad4c6ff429"
+ ],
+ "School A has 80 children. School B has 56 children. 3 8 of each school chose football. Circle the school where more children chose football.": [
+  "في المدرسة A يوجد 80 طفلا. في المدرسة B يوجد 56 طفلا. اختار 3/8 الأطفال في كل مدرسة كرة القدم. ضع دائرة حول المدرسة التي اختار فيها أطفال أكثر كرة القدم.",
+  12193,
+  62726,
+  "b914b131cb"
+ ]
+}

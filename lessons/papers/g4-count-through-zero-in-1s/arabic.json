@@ -1,0 +1,20 @@
+{
+ "The temperature is 2 °C. It gets 4 degrees colder. What is the temperature now?": [
+  "درجة الحرارة درجتان مئويتان. تنخفض الحرارة 4 درجات. ما درجة الحرارة الآن؟",
+  0,
+  24561,
+  "2161ff713d"
+ ],
+ "It is 1 °C. It gets 5 degrees colder. What is the temperature now?": [
+  "درجة الحرارة درجة مئوية واحدة. تنخفض الحرارة 5 درجات. ما درجة الحرارة الآن؟",
+  24561,
+  24775,
+  "11ba8fa781"
+ ],
+ "Amira has QR 3. She spends QR 5. 1. Count back 5 from 3. 2. Explain what the answer means.": [
+  "لدى أميرة 3 ريالات. تصرف أميرة 5 ريالات. السؤال الأول: عدّ 5 إلى الوراء من 3. السؤال الثاني: اشرح معنى الإجابة.",
+  49336,
+  42893,
+  "56ce55081e"
+ ]
+}

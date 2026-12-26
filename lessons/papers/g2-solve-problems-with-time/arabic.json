@@ -1,0 +1,56 @@
+{
+ "Eman walks from 3:06 to 3:45. Find the duration.": [
+  "تمشي إيمان من الساعة 3:06 إلى الساعة 3:45. كم دقيقة تمشي؟",
+  0,
+  38420,
+  "a648421f1e"
+ ],
+ "A movie starts at 4:10. It lasts 70 minutes. Draw the hands to show the end time.": [
+  "يبدأ الفيلم الساعة 4:10. مدته 70 دقيقة. ارسم عقربي الساعة ليبينا وقت النهاية.",
+  38420,
+  34240,
+  "08bb4ec046"
+ ],
+ "Khadija's music lesson starts at 12:25 p.m. It lasts 25 minutes. Find the end time.": [
+  "تبدأ حصة الموسيقى لخديجة الساعة 12:25 في الظهر. مدتها 25 دقيقة. أوجد وقت النهاية.",
+  72660,
+  41322,
+  "e205f208b9"
+ ],
+ "Saad starts his homework at 3:45. It takes 50 minutes. Then he watches TV until 5:15. Find how long he watches TV.": [
+  "يبدأ سعد واجبه الساعة 3:45. يحتاج إلى 50 دقيقة. ثم يشاهد التلفاز حتى الساعة 5:15. كم من الوقت يشاهد سعد التلفاز؟",
+  113982,
+  54018,
+  "35d14fc53c"
+ ],
+ "The cake goes in the oven at this time. It bakes for 30 minutes. Draw the hands for the end time.": [
+  "ندخل الكعكة إلى الفرن في هذا الوقت. تبقى في الفرن 30 دقيقة. ارسم عقربي الساعة ليبينا وقت النهاية.",
+  168000,
+  35032,
+  "bb095a26d5"
+ ],
+ "A TV show starts at 7:30 p.m. It lasts three-quarters of an hour. 1. Write the minutes. 2. Write the end time.": [
+  "يبدأ برنامج التلفاز الساعة 7:30 مساء. مدته 3/4 ساعة. السؤال الأول: اكتب المدة بالدقائق. السؤال الثاني: اكتب وقت النهاية.",
+  203032,
+  50000,
+  "4ca6f161ef"
+ ],
+ "A show lasts 45 minutes. It starts before 4:00 and ends after 4:00. Find 3 ways.": [
+  "مدة العرض 45 دقيقة. يبدأ قبل الساعة 4:00 وينتهي بعد الساعة 4:00. أوجد 3 طرق.",
+  253032,
+  33808,
+  "14198dc3dc"
+ ],
+ "A game starts at 2:15. It lasts 30 minutes. Find the end time.": [
+  "تبدأ المباراة الساعة 2:15. مدتها 30 دقيقة. أوجد وقت النهاية.",
+  286840,
+  22711,
+  "a1e7db6023"
+ ],
+ "Use 2 cards. The time between them is 75 minutes. Find 2 ways.": [
+  "استخدم بطاقتين. الوقت بينهما 75 دقيقة. أوجد طريقتين.",
+  309551,
+  22105,
+  "90cbd59fc1"
+ ]
+}

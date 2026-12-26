@@ -1,0 +1,86 @@
+{
+ "A box of apples is 25 kg. A box of oranges is 24 kg. A shop orders 300 kg of apples and 600 kg of oranges. How many boxes altogether?": [
+  "كتلة صندوق التفاح 25 كيلوغراما. كتلة صندوق البرتقال 24 كيلوغراما. يطلب المتجر 300 كيلوغرام من التفاح و600 كيلوغرام من البرتقال. كم عدد الصناديق كلها؟",
+  0,
+  68952,
+  "cea26b9bf2"
+ ],
+ "There are 18 pencils in a pack. A school has 25 packs. 75 pencils are given out. The rest go in boxes of 24. How many FULL boxes?": [
+  "في العلبة 18 قلم رصاص. لدى المدرسة 25 علبة. توزع المدرسة 75 قلما على الطلاب. نضع باقي الأقلام في صناديق. في كل صندوق 24 قلما. كم صندوقا ممتلئا هناك؟",
+  68952,
+  64141,
+  "0c5af5dd0d"
+ ],
+ "A tile is 40 cm². It is 5 cm wide. How many tiles make a strip 4 m long?": [
+  "مساحة البلاطة 40 سنتيمترا مربعا. عرضها 5 سنتيمترات. كم بلاطة نحتاج لنصنع شريطا طوله 4 أمتار؟",
+  133093,
+  37800,
+  "bc79c0c1f1"
+ ],
+ "There are 12 candies in a bag. Friends have 16 bags. They eat 9 bags. How many candies are left?": [
+  "في كل كيس 12 قطعة حلوى. لدى الأصدقاء 16 كيسا. يأكلون الحلوى في 9 أكياس. كم قطعة حلوى بقيت؟",
+  170893,
+  32183,
+  "5b5f889f9c"
+ ],
+ "There are 8 pencils in a pack. Mr. Laith buys 5 packs. Mr. Laith gives out 26 pencils. How many are left?": [
+  "في العلبة 8 أقلام رصاص. يشتري السيد ليث 5 علب. يوزع السيد ليث 26 قلما. كم قلما بقي؟",
+  203076,
+  30798,
+  "fa6fd19046"
+ ],
+ "A movie theater has 9 rows of 12 seats. 85 people come. How many seats are empty?": [
+  "في السينما 9 صفوف. في كل صف 12 مقعدا. يأتي 85 شخصا. كم مقعدا فارغا؟",
+  233874,
+  23995,
+  "699d0dadcd"
+ ],
+ "Apples cost QR 2 each. Bananas cost QR 1 each. Saad buys 6 apples and 5 bananas. How much does Saad pay?": [
+  "ثمن التفاحة الواحدة ريالان. ثمن الموزة الواحدة ريال واحد. يشتري سعد 6 تفاحات و5 موزات. كم ريالا يدفع سعد؟",
+  257869,
+  32784,
+  "c35d5c0edd"
+ ],
+ "Noor plays marbles with 8 friends. They have 3 bags of 123 marbles. They share them equally. How many does each person get?": [
+  "تلعب نور بالكرات الزجاجية مع 8 أصدقاء. لديهم 3 أكياس. في كل كيس 123 كرة. يتقاسمون الكرات كلهم بالتساوي. كم كرة يأخذ كل شخص؟",
+  290653,
+  49467,
+  "3cbaeaf9fc"
+ ],
+ "A car travels 13 miles in 15 minutes. How far does it go in 3 hours at the same speed?": [
+  "تقطع السيارة 13 ميلا في 15 دقيقة. كم ميلا تقطع في 3 ساعات بالسرعة نفسها؟",
+  340120,
+  32067,
+  "edbf9e5161"
+ ],
+ "There are 8 pencils in a pack. Noor buys some packs. She gives out 26 pencils. She has between 20 and 40 left. Find all.": [
+  "في العلبة 8 أقلام رصاص. تشتري نور بعض العلب. توزع نور 26 قلما. يبقى لديها بين 20 و40 قلما. أوجد كل الإجابات.",
+  372187,
+  42616,
+  "02b4cf9965"
+ ],
+ "Pens cost QR 3. Pencils cost QR 1. Jassim buys 7 pens and 6 pencils. Jassim has QR 20. Is that enough money?": [
+  "ثمن قلم الحبر 3 ريالات. ثمن قلم الرصاص ريال واحد. يشتري جاسم 7 أقلام حبر و6 أقلام رصاص. لدى جاسم 20 ريالا. هل يكفي هذا المال؟",
+  414803,
+  48438,
+  "f6180a13cd"
+ ],
+ "Rashid saves QR 3 every week. Mo saves QR 4 every week. How much do they save altogether in 13 weeks?": [
+  "يوفر راشد 3 ريالات كل أسبوع. يوفر محمد 4 ريالات كل أسبوع. كم ريالا يوفران في المجموع في 13 أسبوعا؟",
+  463241,
+  40512,
+  "014edc6d1a"
+ ],
+ "Rashid saves QR 3 a week and Mo saves QR 4 a week. A games console costs QR 343. How many weeks until they have enough?": [
+  "يوفر راشد 3 ريالات في الأسبوع. يوفر محمد 4 ريالات في الأسبوع. ثمن جهاز الألعاب 343 ريالا. كم أسبوعا يحتاجان لشراء الجهاز؟",
+  503753,
+  52181,
+  "dfa27049ba"
+ ],
+ "A pack of 6 bottles is QR 4. A pack of 9 is QR 5. Buy exactly 72 bottles. Use both packs. Find 2 ways.": [
+  "ثمن علبة فيها 6 زجاجات 4 ريالات. ثمن علبة فيها 9 زجاجات 5 ريالات. اشترِ 72 زجاجة بالضبط. استخدم النوعين من العلب. أوجد طريقتين.",
+  555934,
+  50712,
+  "c7cb923956"
+ ]
+}

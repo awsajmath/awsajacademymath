@@ -1,0 +1,14 @@
+{
+ "A book costs QR 12 . 75. Round it to the nearest riyal.": [
+  "ثمن الكتاب 12.75 ريال. قرّب الثمن إلى أقرب ريال.",
+  0,
+  27744,
+  "ed67aa3680"
+ ],
+ "A scarf costs QR 24 . 50. Round it to the nearest riyal.": [
+  "ثمن الوشاح 24.50 ريال. قرّب الثمن إلى أقرب ريال.",
+  27744,
+  26879,
+  "073835bc07"
+ ]
+}

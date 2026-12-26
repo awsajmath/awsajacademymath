@@ -1,0 +1,74 @@
+{
+ "A bag costs QR 6. Amir pays with a QR 10 note. How much change does he get?": [
+  "ثمن الحقيبة 6 ريالات. يدفع أمير ورقة نقدية من فئة 10 ريالات. كم ريالا يبقى له؟",
+  0,
+  27139,
+  "f13af45618"
+ ],
+ "A hot chocolate costs QR 2 and 60 dh. Hamad pays with a QR 5 note. How much change?": [
+  "ثمن الشوكولاتة الساخنة ريالان و60 درهما. يدفع حمد ورقة نقدية من فئة 5 ريالات. كم الباقي له؟",
+  27139,
+  36212,
+  "90c217e43a"
+ ],
+ "An ice cream costs QR 2. You pay with a QR 10 note. How much change?": [
+  "ثمن الآيس كريم ريالان. تدفع ورقة نقدية من فئة 10 ريالات. كم ريالا يبقى لك؟",
+  63351,
+  24412,
+  "944d98102a"
+ ],
+ "A teddy costs QR 8 and 50 dh. You pay with QR 10. How much change?": [
+  "ثمن الدمية 8 ريالات و50 درهما. تدفع 10 ريالات. كم الباقي لك؟",
+  87763,
+  23503,
+  "7a05241fd0"
+ ],
+ "Dana pays with a QR 5 note. She gets QR 3 and 40 dh change. How much does the juice cost?": [
+  "تدفع دانة ورقة نقدية من فئة 5 ريالات. الباقي لها 3 ريالات و40 درهما. كم ثمن العصير؟",
+  111266,
+  34691,
+  "37d6493e98"
+ ],
+ "A ball costs QR 4. You pay with a QR 10 note. How much change?": [
+  "ثمن الكرة 4 ريالات. تدفع ورقة نقدية من فئة 10 ريالات. كم ريالا يبقى لك؟",
+  145957,
+  24469,
+  "ca5b47908b"
+ ],
+ "A pen costs 70 dh. You pay with QR 1. How much change?": [
+  "ثمن القلم 70 درهما. تدفع ريالا واحدا. كم درهما يبقى لك؟",
+  170426,
+  17550,
+  "8266b8d6f3"
+ ],
+ "A drink costs 35 dh. You pay 100 dh. Subtract in columns to find the change.": [
+  "ثمن المشروب 35 درهما. تدفع 100 درهم. اطرح في أعمدة لتجد الباقي لك.",
+  187976,
+  25017,
+  "974033eecd"
+ ],
+ "A teddy costs QR 8 and 75 dh. You pay with QR 10. How much change?": [
+  "ثمن الدمية 8 ريالات و75 درهما. تدفع 10 ريالات. كم الباقي لك؟",
+  212993,
+  26889,
+  "010a20194c"
+ ],
+ "A book costs QR 3 and 60 dh. You pay QR 5. Circle the change.": [
+  "ثمن الكتاب 3 ريالات و60 درهما. تدفع 5 ريالات. ضع دائرة حول الباقي لك.",
+  239882,
+  25339,
+  "5f1a8bafda"
+ ],
+ "You pay with QR 10. The change is between QR 2 and QR 3. Find 2 prices.": [
+  "تدفع 10 ريالات. الباقي لك بين ريالين و3 ريالات. أوجد سعرين ممكنين.",
+  265221,
+  22136,
+  "856e118332"
+ ],
+ "Buy 2 different things. Pay with QR 10. Find the change. Do it 2 ways.": [
+  "اشترِ شيئين مختلفين. ادفع 10 ريالات. أوجد الباقي لك. أوجد طريقتين.",
+  287357,
+  20418,
+  "4fdafd299a"
+ ]
+}

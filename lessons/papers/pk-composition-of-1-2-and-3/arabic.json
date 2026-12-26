@@ -1,0 +1,38 @@
+{
+ "2 sheep. How many could go in each field?": [
+  "هناك خروفان. كم خروفا يمكن أن يكون في كل حقل؟",
+  0,
+  15988,
+  "24b9e4bbdc"
+ ],
+ "3 sheep. How many could go in each field?": [
+  "هناك 3 خراف. كم خروفا يمكن أن يكون في كل حقل؟",
+  15988,
+  16674,
+  "5474a8646d"
+ ],
+ "3 sheep. How many are in each field?": [
+  "هناك 3 خراف. كم خروفا في كل حقل؟",
+  32662,
+  9962,
+  "2ec129bfe9"
+ ],
+ "All 3 sheep go in 1 field. How many in the other field?": [
+  "كل الخراف الـ 3 في حقل واحد. كم خروفا في الحقل الآخر؟",
+  42624,
+  17110,
+  "fc8fc1f0e5"
+ ],
+ "3 beanbags. How many could each hoop have?": [
+  "هناك 3 أكياس صغيرة. كم كيسا يمكن أن يكون في كل طوق؟",
+  59734,
+  18263,
+  "9b03b5ebe2"
+ ],
+ "3 children. Give 1 apple to each child.": [
+  "هناك 3 أطفال. أعطِ كل طفل تفاحة واحدة.",
+  77997,
+  12356,
+  "c91ce76e6c"
+ ]
+}

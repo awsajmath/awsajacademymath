@@ -1,0 +1,56 @@
+{
+ "Eman reads 38 pages on Monday. On Tuesday Eman reads 6 pages more. Find the pages Eman reads altogether.": [
+  "تقرأ إيمان 38 صفحة يوم الاثنين. يوم الثلاثاء تقرأ إيمان أكثر من يوم الاثنين بـ 6 صفحات. كم صفحة تقرأ إيمان في اليومين في المجموع؟",
+  0,
+  58199,
+  "56fd08df72"
+ ],
+ "A school has 1,450 students. 638 are girls. Find how many more boys than girls.": [
+  "في المدرسة 1,450 طالبا. منهم 638 بنتا. بكم يزيد عدد الأولاد على عدد البنات؟",
+  58199,
+  40146,
+  "d2c3a4b4fc"
+ ],
+ "Mo has QR 1,000. Mo buys a TV for QR 349 and a game for QR 199. Can Mo buy a phone for QR 479?": [
+  "لدى محمد 1,000 ريال. يشتري محمد تلفازا بـ 349 ريالا ولعبة بـ 199 ريالا. هل يمكن أن يشتري محمد هاتفا بـ 479 ريالا؟",
+  98345,
+  59684,
+  "b394953a16"
+ ],
+ "There are 15,600 people at a soccer match. 9,050 are adults. The rest are children. Find how many more adults than children.": [
+  "في مباراة كرة القدم 15,600 شخص. منهم 9,050 شخصا من الكبار. الباقي أطفال. بكم يزيد عدد الكبار على عدد الأطفال؟",
+  158029,
+  49516,
+  "d11b42a53e"
+ ],
+ "A book has 123 pages. Sara reads 38 pages on Monday and 44 pages on Tuesday. Find the pages left.": [
+  "في الكتاب 123 صفحة. تقرأ سارة 38 صفحة يوم الاثنين و44 صفحة يوم الثلاثاء. كم صفحة بقيت؟",
+  207545,
+  46899,
+  "a489ea923b"
+ ],
+ "Each family has QR 1,800. Find which family has more money left. Find how much more.": [
+  "لدى كل عائلة 1,800 ريال. أي عائلة بقي لديها مال أكثر؟ أوجد مقدار الزيادة.",
+  254444,
+  25681,
+  "bb24b22547"
+ ],
+ "Hamad and Mona have 600 stickers altogether. Mona has more. How many more? Find 3 ways.": [
+  "لدى حمد ومنى في المجموع 600 ملصق. لدى منى ملصقات أكثر. بكم ملصقا تزيد ملصقات منى على ملصقات حمد؟ أوجد 3 طرق.",
+  280125,
+  42489,
+  "957b287b45"
+ ],
+ "There are 16,700 people at a book fair. 9,080 are adults. The rest are children. Find how many more adults than children.": [
+  "في معرض الكتاب 16,700 شخص. منهم 9,080 شخصا من الكبار. الباقي أطفال. بكم يزيد عدد الكبار على عدد الأطفال؟",
+  322614,
+  47459,
+  "908ca14b2e"
+ ],
+ "Ali has 250 stickers. Bilal has 75 more stickers than Ali. Find the stickers altogether.": [
+  "لدى علي 250 ملصقا. لدى بلال أكثر من علي بـ 75 ملصقا. كم ملصقا لديهما في المجموع؟",
+  370073,
+  35350,
+  "c322a9ef83"
+ ]
+}

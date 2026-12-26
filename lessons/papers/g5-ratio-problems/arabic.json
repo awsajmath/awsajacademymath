@@ -1,0 +1,56 @@
+{
+ "For every 2 red beads there are 3 blue beads. There are 8 red beads. Find the blue beads.": [
+  "لكل خرزتين حمراوين هناك 3 خرزات زرقاء. هناك 8 خرزات حمراء. كم خرزة زرقاء هناك؟",
+  0,
+  30818,
+  "3f0764c1de"
+ ],
+ "For every 2 cows there are 7 sheep. There are 4 cows. Find the sheep.": [
+  "لكل بقرتين هناك 7 خراف. هناك 4 بقرات. كم خروفا هناك؟",
+  30818,
+  17506,
+  "df48f7a630"
+ ],
+ "For every 1 apple there are 3 oranges. Complete the table.": [
+  "لكل تفاحة واحدة هناك 3 برتقالات. أكمل الجدول.",
+  48324,
+  15162,
+  "0e7917f36f"
+ ],
+ "Juice : water = 2 : 5. There are 6 cups of juice. Find the cups of water.": [
+  "نسبة العصير إلى الماء هي 2 إلى 5. هناك 6 أكواب من العصير. كم كوبا من الماء هناك؟",
+  63486,
+  29746,
+  "72019b03a4"
+ ],
+ "For every 1 teacher there are 5 students. There are 4 teachers. Complete the table.": [
+  "لكل معلم واحد هناك 5 طلاب. هناك 4 معلمين. أكمل الجدول.",
+  93232,
+  20266,
+  "f123bfd98d"
+ ],
+ "For every 2 red beads there is 1 blue bead. Count the beads.": [
+  "لكل خرزتين حمراوين هناك خرزة زرقاء واحدة. عدّ الخرز.",
+  113498,
+  20614,
+  "4292a06295"
+ ],
+ "Pens : pencils = 3 : 5. There are 12 pens. Find the pencils.": [
+  "نسبة عدد أقلام الحبر إلى عدد أقلام الرصاص هي 3 إلى 5. هناك 12 قلم حبر. كم قلم رصاص هناك؟",
+  134112,
+  38282,
+  "b9ff2c74f6"
+ ],
+ "Milk : flour = 3 : 4. There are 18 cups of milk. Find the cups of flour.": [
+  "نسبة الحليب إلى الطحين هي 3 إلى 4. هناك 18 كوبا من الحليب. كم كوبا من الطحين هناك؟",
+  172394,
+  33040,
+  "ffaf499b1a"
+ ],
+ "Boys : girls = 3 : 5. There are fewer than 30 girls. How many more girls than boys could there be? Find all.": [
+  "نسبة عدد الأولاد إلى عدد البنات هي 3 إلى 5. عدد البنات أقل من 30. بكم يمكن أن يزيد عدد البنات على عدد الأولاد؟ أوجد كل الإجابات.",
+  205434,
+  49390,
+  "793c741bb6"
+ ]
+}

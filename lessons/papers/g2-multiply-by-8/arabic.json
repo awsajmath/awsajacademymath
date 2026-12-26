@@ -1,0 +1,26 @@
+{
+ "4 bags. 8 apples in each bag. How many apples?": [
+  "هناك 4 أكياس. في كل كيس 8 تفاحات. كم عدد التفاحات كلها؟",
+  0,
+  19063,
+  "6f9ffe854f"
+ ],
+ "Ali has 10 packets of seeds. Each packet has 8 seeds. Rashid has 4 fewer packets. How many seeds does Rashid have?": [
+  "لدى علي 10 أكياس من البذور. في كل كيس 8 بذور. لدى راشد أقل من علي بـ 4 أكياس. كم بذرة لدى راشد؟",
+  19063,
+  32361,
+  "89d570b14b"
+ ],
+ "A spider has 8 legs. How many legs do 3 spiders have?": [
+  "للعنكبوت 8 أرجل. كم رجلا لـ 3 عناكب؟",
+  51424,
+  12067,
+  "86feb2729a"
+ ],
+ "Each bag has 8 dates. There are fewer than 40 dates. Find 3 ways.": [
+  "في كل كيس 8 تمرات. عدد التمرات كلها أقل من 40. أوجد 3 طرق.",
+  63491,
+  22454,
+  "dbab527b67"
+ ]
+}

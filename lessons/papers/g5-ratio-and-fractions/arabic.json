@@ -1,0 +1,20 @@
+{
+ "4 9 of the fruit are apples. The rest are pears. Write apples : pears.": [
+  "4/9 حبات الفاكهة تفاح. الباقي كمثرى. اكتب نسبة عدد التفاح إلى عدد الكمثرى.",
+  0,
+  27371,
+  "9c337dffe9"
+ ],
+ "A bar has 7 equal parts. Color it red and blue. More than 1 half is blue. Find 2 ways.": [
+  "الشريط مقسم إلى 7 أجزاء متساوية. لوّنه بالأحمر والأزرق. أكثر من النصف أزرق. أوجد طريقتين.",
+  27371,
+  33499,
+  "d60972d9f0"
+ ],
+ "2 7 of the cars are red. The rest are white. Write red : white.": [
+  "2/7 السيارات لونها أحمر. باقي السيارات لونها أبيض. اكتب نسبة عدد السيارات الحمراء إلى عدد السيارات البيضاء.",
+  60870,
+  34996,
+  "0c8cef2349"
+ ]
+}

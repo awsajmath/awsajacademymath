@@ -1,0 +1,20 @@
+{
+ "Sara has QR 10. She wants these 2 things. Estimate. Is QR 10 enough?": [
+  "لدى سارة 10 ريالات. تريد سارة هذين الشيئين. قدّر. هل تكفي 10 ريالات؟",
+  0,
+  21210,
+  "d2f26ef33a"
+ ],
+ "Omar has QR 12. He wants a book for QR 5 and 85 dh, a juice for QR 2 and 10 dh and a cap for QR 3 and 90 dh. Estimate. Is QR 12 enough?": [
+  "لدى عمر 12 ريالا. يريد كتابا بـ 5 ريالات و85 درهما، وعصيرا بريالين و10 دراهم، وقبعة بـ 3 ريالات و90 درهما. قدّر. هل يكفي 12 ريالا؟",
+  21210,
+  55407,
+  "2a2216123e"
+ ],
+ "Mona pays with QR 20. The change is about QR 8 to the nearest riyal. Find 3 possible prices.": [
+  "تدفع منى 20 ريالا. الباقي لها حوالي 8 ريالات، إلى أقرب ريال. أوجد 3 أثمان ممكنة.",
+  76617,
+  30291,
+  "dc45364744"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "Omar is 5 feet 8 inches tall. Convert to inches.": [
+  "طول الطفل عمر 5 أقدام و8 بوصات. حوّل الطول إلى بوصات.",
+  0,
+  21340,
+  "5430c3b874"
+ ],
+ "A bag weighs between 50 and 60 ounces. Write it in pounds and ounces. Find 3 ways.": [
+  "وزن الكيس بين 50 أونصة و60 أونصة. اكتب الوزن بالأرطال والأونصات. أوجد 3 طرق.",
+  21340,
+  31423,
+  "4c0775ac1e"
+ ],
+ "Sara is 5 feet 2 inches tall. 1. Convert to inches. 2. Use 1 inch ≈ 2 . 5 cm. About how tall is she in cm?": [
+  "طول سارة 5 أقدام وبوصتان. السؤال الأول: حوّل الطول إلى بوصات. السؤال الثاني: البوصة الواحدة تساوي حوالي 2.5 سنتيمتر. حوالي كم سنتيمترا طول سارة؟",
+  52763,
+  58440,
+  "5dc230cf0d"
+ ]
+}
