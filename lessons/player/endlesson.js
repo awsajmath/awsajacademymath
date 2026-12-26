@@ -8,6 +8,7 @@
    nothing about students. Groups: the ones on this lesson's pathway first (a grade-level group of this lesson's grade, an
    Intervention group on this strand), then the teacher's other groups; with no groups the mark is hidden and the tiles stay.
    This replaces the old "End of the lesson · Taught for which group?" pop-up (progress_store.js); old data stays readable.
+   With 2 or 3 groups, Next on the plan's last slide opens a small card instead: "Group 1 is done", Start Group 2 at slide 1.
    Loaded by coach.js once the one-top-bar layout (ly44) is up. API: window.AwsajEndLesson = { open(early), close(), mark(groupId, on) }. */
 (function () {
   'use strict';
@@ -139,18 +140,34 @@
       w.innerHTML = `<button type="button" class="fe-tm"><span><b>Exit ticket corrections</b><small>Common wrong answers and a 5-minute reteach for tomorrow</small></span><i>Open ${svg('right')}</i></button>`;
       w.firstChild.onclick = () => M.open({ next: les ? les.name : '', go: les ? () => { const S = window.AwsajSeq; if (S && S.go) S.go(les.j); } : null }); });
   }
-  function open(isEarly) {
-    if (window.AwsajCatch && window.AwsajCatch.on && window.AwsajCatch.finish) return window.AwsajCatch.finish();   // the Catch-up lesson has its own card
-    early = !!isEarly;
+  function shell() {
     if (!card) {
       card = document.createElement('div'); card.id = 'flEnd'; card.className = 'fl-end ap-ui';
       card.addEventListener('click', onClick);
       document.body.appendChild(card);
     }
     const B = window.AwsajBar; if (B && B.open) B.open(false);
-    card.hidden = false; root.classList.add('fl-endon'); render();
+    card.hidden = false; root.classList.add('fl-endon');
+  }
+  function open(isEarly) {
+    if (window.AwsajCatch && window.AwsajCatch.on && window.AwsajCatch.finish) return window.AwsajCatch.finish();   // the Catch-up lesson has its own card
+    early = !!isEarly; shell(); render();
     const f = card.querySelector('.fe-gold, .fe-back'); if (f) f.focus({ preventScroll: true });
     syncFin();
+  }
+  /* The end of a group's turn (2 or 3 groups, short.js; second audit, 26 Dec): Next on the plan's last slide opens a small card.
+     It names the group, says what the group does now, and starts the next group at slide 1 with the clock at 0. */
+  const groupEnd = () => { const S = window.AwsajShort; return !!(S && S.atEnd && S.atEnd() && !(window.AwsajCatch && window.AwsajCatch.on)); };
+  function openGroup() {
+    const S = window.AwsajShort, t = S.turnInfo(); shell(); S.turnOver();
+    card.innerHTML = `<div class="fe-in fe-grp" role="dialog" aria-modal="false" aria-labelledby="feH">
+      <button type="button" class="fe-x" data-fe="close" title="Close: back to the slide (Esc)">${svg('x')}<span>Close</span></button>
+      <div class="fe-hd"><div class="fe-k">${t.n} groups · ${esc(title())}</div><h2 id="feH"><span class="fe-ck">${svg('check')}</span>${esc(t.name)} <em>is done.</em></h2></div>
+      <p class="fe-gsay">${esc(t.say).replace('\n', '<br>')}</p>
+      <div class="fe-mark">${t.next ? `<button type="button" class="fe-gold" data-fe="gnext"><span>Start ${esc(t.next)} at slide 1</span>${svg('right')}</button><button type="button" class="fe-not" data-fe="gfin">Finish the lesson</button>`
+        : `<button type="button" class="fe-gold" data-fe="gfin"><span>Finish the lesson</span>${svg('right')}</button><button type="button" class="fe-not" data-fe="gagain">Start again at slide 1</button>`}</div>
+    </div>`;
+    place(); card.querySelector('.fe-gold').focus({ preventScroll: true }); syncFin();
   }
   function close() { if (card) card.hidden = true; root.classList.remove('fl-endon'); syncFin(); }
   const isOpen = () => !!(card && !card.hidden);
@@ -159,6 +176,8 @@
     const b = e.target.closest('[data-fe]'); if (!b) return;
     const a = b.dataset.fe;
     if (a === 'close') return close();
+    if (a === 'gnext' || a === 'gagain') { close(); return window.AwsajShort.nextTurn(a === 'gagain'); }
+    if (a === 'gfin') return open(false);
     if (a === 'mark' || a === 'unmark') { if (pick) mark(pick, a === 'mark'); return render(); }
     if (a === 'go') { const S = window.AwsajSeq; if (S && S.go) S.go(+b.dataset.j); return; }
     if (a === 'hw') { const h = hwBtn(); close(); if (h) h.click(); return; }
@@ -189,7 +208,7 @@
   function syncFin() { if (fin) { fin.classList.toggle('on', isOpen()); fin.setAttribute('aria-expanded', String(isOpen())); } }
   function onLast() { const s = slideInfo(); return s.n > 1 && s.i === s.n - 1; }
   function sig() { const s = slideInfo(); let cp = ''; try { const P = window.AwsajPlayer, c = P && P.currentProblem && P.currentProblem(); cp = c ? c.key || c.label || '' : ''; } catch (e) { } return s.i + '|' + cp; }
-  function watchNext(before) { if (!onLast()) return; setTimeout(() => { if (onLast() && sig() === before && !isOpen()) open(false); }, 260); }
+  function watchNext(before) { const g = groupEnd(); if (!g && !onLast()) return; setTimeout(() => { if ((g ? groupEnd() : onLast()) && sig() === before && !isOpen()) { if (g) openGroup(); else open(false); } }, 260); }
   const busy = () => { const N = window.AwsajNF; return !!(N && N.isOpen && N.isOpen() && !(N.isAway && N.isAway())); };
   document.addEventListener('click', e => {
     const n = e.target.closest && e.target.closest('#lyBot [data-sb="next"], #apNext'); if (!n || busy() || isOpen()) return;

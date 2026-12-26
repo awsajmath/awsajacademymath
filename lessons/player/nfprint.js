@@ -209,7 +209,37 @@
   const anyOrder = f => MIX && /^(odd|even|[<>=])$/.test(f.a);
   // what to write, for a page of one such skill
   const writeWhat = list => list.every(f => /^(odd|even)$/.test(f.a)) ? 'Write odd or even in each box.' : list.every(isCmp) ? 'Write &lt;, &gt; or = in each circle.' : 'Solve. Write one digit in each space.';
+  // even (27 Dec, every sheet style): when a pool has shown all its facts, the next one is the fact least used on this
+  // sheet, then on the sheets before it, and never the one just printed. Before, a pack printed 4 ÷ 1, 4 ÷ 1, 9 ÷ 3, 9 ÷ 3
+  // from its second sheet. The sheet code says it (v3), so sheets printed before are still rebuilt as they were.
+  let EVEN = false;
+  function drawEven(pools, n, r, avoid, order) {
+    const P = pools.map(f => shuffle(f || [], r)), was = new Map(), out = [];
+    (avoid || []).forEach(k => was.set(k, (was.get(k) || 0) + 1));
+    const here = new Map(), on = k => SHEET ? uses(k) : here.get(k) || 0;
+    const low = k => Math.min(...P[k].map(f => on(keyOf(f)))), ks = P.map((_, k) => k).filter(k => P[k].length);
+    for (let i = 0; i < n && ks.length; i++) {
+      const want = order ? order[i] : i % P.length, turn = ks.slice().sort((a, b) => (a - want + P.length) % P.length - (b - want + P.length) % P.length);
+      const least = Math.min(...turn.map(low)); if (SHEET && least >= REP) break;
+      const k = turn.find(q => low(q) === least);   // a pool with nothing new gives its turn to one that has
+      const near = out.slice(-3).map(keyOf), last = out[out.length - 1]; let best = null, cost = Infinity;
+      for (const f of P[k]) {
+        const key = keyOf(f), u = on(key); if (SHEET && u >= REP) continue;
+        const c = (near[near.length - 1] === key ? 1e6 : near.includes(key) ? 4e3 : 0) + u * 1e4 + (last && last.a === f.a && !anyOrder(f) ? 5e3 : 0) + (was.get(key) || 0) * 10;
+        if (c < cost) { cost = c; best = f; }
+      }
+      const key = keyOf(best); if (SHEET) use(key); else here.set(key, on(key) + 1);
+      out.push(Object.assign({ k }, best));
+      if (low(k) > least) P[k] = shuffle(P[k], r);   // a new order each time round the pool
+    }
+    return out;
+  }
+  // after a page has mixed its facts: none beside its own copy. A copy that cannot move away is left out (a skill with one
+  // fact that fits the page: once is enough)
+  const once = list => list.filter((f, i) => !i || keyOf(f) !== keyOf(list[i - 1]));
+  const parted = list => EVEN ? once(apart(list)) : list;
   function draw(pools, n, r, avoid, order) {
+    if (EVEN) return parted(drawEven(pools, n, r, avoid, order));
     const P = pools.map(f => shuffle(f, r)), at = P.map(() => 0), out = [], seen = new Set(avoid || []);
     for (let i = 0; i < n; i++) {
       let k = order ? order[i] : i % P.length;
@@ -430,8 +460,8 @@ ${many ? '' : tags}</div>
 
   /* ---------------------------------------------------------------- build the sheets */
   function build(type, picks, opt, setNo, avoid) {
-    SHEET = new Map(); MIX = !!opt.mix;   // a new sheet: count each fact (no fact more than twice)
-    try { return build1(type, picks, opt, setNo, avoid); } finally { SHEET = null; MIX = false; }
+    SHEET = new Map(); MIX = !!opt.mix; EVEN = !!opt.even;   // a new sheet: count each fact (no fact more than twice)
+    try { return build1(type, picks, opt, setNo, avoid); } finally { SHEET = null; MIX = false; EVEN = false; }
   }
   function build1(type, picks, opt, setNo, avoid) {
     const pl = plan(type, picks, opt); if (!pl.ok) return null;
@@ -461,14 +491,14 @@ ${many ? '' : tags}</div>
       const mixed = !one;
       let rowsA;
       if (pl.big) {   // PK4 and K: big boxes, up to 12, rows share the page
-        let list = draw(pools, pl.n, r, avoid); if (mixed) list = shuffle(list, r); if (opt.fresh) list = apart(list); used.push(...list);
+        let list = draw(pools, pl.n, r, avoid); if (mixed) list = shuffle(list, r); if (opt.fresh || opt.even) list = apart(list); used.push(...list);
         const rows = Math.max(1, Math.ceil(list.length / pl.cols)), rh = rowsH(space, rows, 34);
         o = { title: one ? (/^Level \d+$/.test(names[0]) ? 'Fluency facts' : names[0]) : 'Mixed review', instr: 'Solve. Write one number in each box.' + go, foot: one ? names[0] : 'Mixed review' };
         mk = key => grid(pl.cols, list.map((f, i) => cell(i + 1, inner(f, key))), rh.h, 'big', rh.flex);
-      } else if (opt.shape) rowsA = twinRows(opt.shape, pools, pl.cols, r, avoid, opt.fresh);
+      } else if (opt.shape) rowsA = twinRows(opt.shape, pools, pl.cols, r, avoid, opt.fresh || opt.even);
       else {
         let list = draw(pools, opt.count === 'fit' || !opt.count ? pl.cap + 12 : pl.n, r, avoid);
-        if (mixed) list = shuffle(list, r);
+        if (mixed) list = parted(shuffle(list, r));
         rowsA = pack(list, pl.cols, space);
         if (opt.count === 'fit' || !opt.count) { /* keep whole rows only */ } else { let c = 0; rowsA = rowsA.map(rw => rw.filter(x => c++ < pl.n)).filter(rw => rw.length); }
         if (rowsA.length > 1 && rowsA[rowsA.length - 1].reduce((t, x) => t + x.s, 0) < pl.cols && (opt.count === 'fit' || !opt.count)) rowsA.pop();
@@ -499,7 +529,7 @@ ${many ? '' : tags}</div>
       let n0 = 0;
       shape = [];
       const parts = pl.S.map((s, i) => { let rw;
-        if (opt.shape) rw = twinRows(opt.shape[i], [picks[i].facts], s.cols, r, avoid);
+        if (opt.shape) rw = twinRows(opt.shape[i], [picks[i].facts], s.cols, r, avoid, opt.even);
         else { rw = pack(draw([picks[i].facts], s.rows * s.cols + 6, r, avoid), s.cols, s.rows * s.min); if (rw.length > 1 && rw[rw.length - 1].reduce((t, x) => t + x.s, 0) < s.cols) rw.pop(); }
         shape.push(rw.map(row => { const m = rowH(row); return row.map(x => ({ k: 0, s: x.s, m })); }));
         const cells = rw.flat(), list = cells.map(x => x.f); used.push(...list); const start = n0; n0 += list.length; return { s, rw, list, cells, start }; });
@@ -515,6 +545,7 @@ ${many ? '' : tags}</div>
       // twin sets: the facts the earlier sets did not use come first
       const was = new Set(avoid), old = x => was.has(keyOf({ t: x[0] + ' ÷ ' + x[1], a: x[2] })), d1 = shuffle(pl.div, r);
       const seq = d1.filter(x => !old(x)).concat(d1.filter(old), shuffle(pl.div, r)), per = pl.rows.map(x => x * 5);
+      if (opt.even) for (let i = 1; i < seq.length; i++) if (seq[i].join() === seq[i - 1].join()) seq.push(seq.splice(i, 1)[0]);   // the last of the first round, then the same fact again
       let at = 0; const [A, B, C] = per.map(n => { const s = seq.slice(at, at + n); at += n; return s; });
       [A, B, C].forEach((s, j) => s.forEach(x => used.push(Object.assign({ t: x[0] + ' ÷ ' + x[1], a: x[2] }, j ? { f: j === 1 ? 'bracket' : 'bar', x: [x[0], x[1]] } : {}))));
       const PARTS = [['A', 'With the ÷ sign', 'Divide.'], ['B', 'With the bracket', 'How many times does the small number go in? Write on top.'], ['C', 'With the fraction bar', 'The bar means divide.']];
@@ -690,7 +721,7 @@ h1{font:700 19pt/1.15 Lexend;margin:1mm 0 1.6mm;display:flex;align-items:center;
   }
 
   // the kit the page files build with
-  const K = { esc, rng, shuffle, draw, keyOf, box, cmp, frac, across, inner, promptOf, isCmp, isVert, VERT, vf, divOf, ldiv, gPic, width, rowMin, colsFor, spanOf, pack, heights, rowH, units,
+  const K = { esc, rng, shuffle, draw, parted, once, keyOf, box, cmp, frac, across, inner, promptOf, isCmp, isVert, VERT, vf, divOf, ldiv, gPic, width, rowMin, colsFor, spanOf, pack, heights, rowH, units,
     head, foot, sheet, cell, grid, sec, rowsH, levelTag, GNAME, want, BODY, TIMES, BOLT, WATCH, tf, dotsHTML, picKind, picFact, capOf, writeWhat, REP, SMALL_N };
   window.AwsajNFPrint = { TYPES, plan, doc, open, add, K, fitFor, smallGrade, NOTFOR, _internal: { promptOf, picKind, divOf, isVert, colsFor } };
 })();

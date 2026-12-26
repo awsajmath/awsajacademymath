@@ -30,7 +30,7 @@ C.ids.forEach(id => C.all(id).forEach(c => {
     ok(m[2] === ' = ' ? Math.abs(a - b) < 1e-9 : m[2] === ' < ' ? a < b : a > b, `${id}: "${t}" is right`); })));
 }));
 ok(sums > 300, `sums checked: ${sums}`);
-GR.forEach(g => DATA[g].levels.forEach(L => { const nw = L.skills.find(x => !DATA[g].levels.some(M => M.l < L.l && M.skills.includes(x))); if (nw) ok(C.ids.includes(nw), `${g} level ${L.l}: a card for ${nw}`); }));
+GR.forEach(g => DATA[g].levels.forEach(L => { const nw = L.new || L.skills.find(x => !DATA[g].levels.some(M => M.l < L.l && M.skills.includes(x))); if (nw) ok(C.ids.includes(nw), `${g} level ${L.l}: a card for ${nw}`); }));
 
 (async () => {
   const b = await chromium.launch(), errs = [];
@@ -46,7 +46,7 @@ GR.forEach(g => DATA[g].levels.forEach(L => { const nw = L.skills.find(x => !DAT
   await Promise.all([['board', 1920, 1080], ['cb', 1366, 768], ['ipad', 1180, 820]].filter(x => !process.argv[4] || x[0] === process.argv[4]).map(async ([n, width, height]) => {
     const p = await open({ width, height });
     for (const g of GR) for (const L of DATA[g].levels) {
-      const nw = L.skills.find(x => !DATA[g].levels.some(M => M.l < L.l && M.skills.includes(x)));
+      const nw = L.new || L.skills.find(x => !DATA[g].levels.some(M => M.l < L.l && M.skills.includes(x)));
       await p.evaluate(([g, l]) => __T.go(g, l, 'L'), [g, L.l]); await p.waitForFunction(() => __T.G() && __T.G().list && document.querySelector('#nfRoot').shadowRoot.querySelector('.skd,.scard,.play,.stage'), null, { timeout: 8000 }); await p.waitForTimeout(60);
       const c = await look(p), w = `${n} ${g} level ${L.l}`; ok(c, `${w}: the card is there`); if (!c) continue;
       if (nw) ok(c.id === nw, `${w}: the new skill ${nw}, not ${c.id}`); ok(!c.bad.length, `${w} ${c.id}: ${c.bad.join(', ')}`); ok(!c.inR, `${w}: the example ${c.t} is not in the round`);
@@ -58,6 +58,10 @@ GR.forEach(g => DATA[g].levels.forEach(L => { const nw = L.skills.find(x => !DAT
       await S(() => __T.go('G2', 1, 'L')); await p.waitForTimeout(300); await S(() => document.querySelector('#nfRoot').shadowRoot.querySelector('[data-act=cardgo]').click()); await p.waitForTimeout(400);
       ok(await S(() => !document.querySelector('#nfRoot').shadowRoot.querySelector('.skd') && !__T.G().card), 'Start opens problem 1');
       const e = await S(() => { __T.SET.echoEnd = true; const x = __T.G().cd.echo.replace(' / ', ' '); __T.finish(); return [x, __T.G().echo.lines[0]]; }); ok(e[0] === e[1], `the echo at the end says the card's words: ${e}`);
+      // 26 Dec audit: on paper the class marks first, then the echo (it says one answer)
+      const R = 'document.querySelector("#nfRoot").shadowRoot', has = q => p.evaluate(`!!${R}.querySelector('${q}')`), tap = async q => { await p.evaluate(`${R}.querySelector('${q}').click()`); await p.waitForTimeout(150); };
+      ok(await has('.box') && !(await has('.echo')), 'the marking page comes before the class echo'); await tap('[data-act=showall]'); await tap('[data-act=esay]'); ok(await has('.echo'), 'Class echo opens from the marking page');
+      for (let i = 0; i < 4 && await has('.echo'); i++) await tap('[data-act=enext]'); ok(!(await has('.echo')) && await has('.box.on') && !(await has('[data-act=esay]')), 'after the echo: back to the answers, still open, with Done');
       await S(() => __T.go('G2', 1, 'L')); await p.waitForTimeout(300); await p.keyboard.press('Enter'); await p.waitForTimeout(300); ok(await S(() => !__T.G().card), 'Enter starts too');
       await S(() => { __T.SET.scard = false; return __T.go('G2', 1, 'L'); }); await p.waitForTimeout(300); ok(await S(() => !__T.G().card && !document.querySelector('#nfRoot').shadowRoot.querySelector('.skd')), 'switched off: no card');
     }

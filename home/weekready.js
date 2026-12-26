@@ -56,7 +56,7 @@
   function nextWeek(wk) { var W = (window.PACING || {}).weekDates || {}; return Object.keys(W).filter(function (k) { return W[k] && W[k].start && wn(k) > wn(wk) && daysOf(k).length; }).sort(function (a, b) { return wn(a) - wn(b); })[0] || ''; }
   // [{ q, day, done }]: this week as Home shows it; next week = the lessons after those, by the day plan
   function weekOf(g, D, next) {
-    var t = T(), v = t.view(g, D); if (!v.C) return null;
+    var t = T(), v = t.view(g, D); if (!v.C) return null; g = v.g;
     var w = t.week(v), items = [], out = { v: v, wk: w.wk, items: items };
     if (!next) w.blocks.forEach(function (b) { b.items.forEach(function (q) { if (!items.some(function (y) { return y.q.key === q.key; })) items.push({ q: q, day: b.d, done: !!g.marks[q.key] }); }); });
     else {
