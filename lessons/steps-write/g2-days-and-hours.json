@@ -313,20 +313,20 @@
   "keep": [{"k": "gk", "p": [["bar", [["1 day", [[24, "24 hours", "r"]]]]]]}, 0, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", "4"], ["2", "4"], ["4", "8"]], {"names": ["day 1", "day 2", "total"]}]]}, {"k": "gk", "p": [["bar", [["", [[24, "24 hours", "r"], [24, "24 hours", "b"]]]], {"top": "2 days = 48 hours"}], ["opt", [["Yes", "now"], "No"]]]}]
  },
  "warm-0": {
-  "goal": "We find: 5 × 4 = ?",
+  "goal": "We find: 65 − 21 = .",
   "steps": [
-   "Turn it: 5 × 4 = 4 × 5.",
-   "Count in 5s, 4 times: 5, 10, 15, 20.",
-   "That is 4 jumps.",
-   "So 5 × 4 = 20."
+   "Write 65 and 21 in columns, ones under ones.",
+   "Ones: 5 − 1 = 4.",
+   "Tens: 6 − 2 = 4. That is 40.",
+   "So 65 − 21 = 44."
   ],
-  "why": "4 jumps of 5 land on 20.",
+  "why": "We take away ones from ones and tens from tens.",
   "say": [
-   "Count in 5s, 4 times.",
-   "5, 10, 15, 20.",
-   "5 × 4 = 20."
+   "Ones under ones.",
+   "Ones first, then tens.",
+   "65 − 21 = 44."
   ],
-  "answer": "5 × 4 = 20."
+  "answer": "65 − 21 = 44."
  },
  "warm-1": {
   "goal": "We find: what time the clock shows.",

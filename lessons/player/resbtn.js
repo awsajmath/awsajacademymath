@@ -41,9 +41,9 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apRes .bl{display:none}html.a
 #navResBox .rnote{border:2px dashed #cfd6e3;border-radius:10px;padding:8px 10px;font-size:14px;color:#4a4038;margin-top:8px}
 #navResBox .px-g{grid-template-columns:repeat(3,minmax(0,1fr))}@media (max-width:640px){#navResBox .px-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
 #navResBox .rall{margin-top:8px;min-height:44px;border:2px solid #cfd6e3;background:#fff;color:#1a1614;border-radius:10px;padding:6px 14px;font:700 15px Lexend,'Segoe UI',sans-serif;cursor:pointer}#navResBox .rall:hover{border-color:#1f4e8c}`;
-  const GROUPS = [['teach', 'White Rose: teach the lesson', '#1565C0'], ['practise', 'White Rose: pupil practice', '#00838F'], ['ta', 'Assistant pre-teach', '#6A1B9A'], ['extra', 'White Rose: extra', '#8A7F6D']];
+  const GROUPS = [['teach', 'White Rose: teach the lesson', '#1565C0'], ['practise', 'White Rose: student practice', '#00838F'], ['ta', 'Assistant pre-teach', '#6A1B9A'], ['extra', 'White Rose: extra', '#8A7F6D']];
   // shorter, plain names for the White Rose chips
-  const NICE = { '▶ VIDEO': '▶ Video', GUIDE: '★ Guide', SLIDES: 'Slides', PPT: 'PPT', LESSON: 'Lesson', SHEET: 'Sheet', DISPLAY: 'Display', ANSWERS: 'Answers', 'T/F': 'True or false', 'PRE-TEACH': 'Pre-teach', 'TA SHEET': 'TA sheet', 'TA ANS': 'TA answers' };
+  const NICE = { '▶ VIDEO': '▶ Video', GUIDE: '★ Guide', SLIDES: 'Slides', PPT: 'PPT', LESSON: 'Lesson', SHEET: 'Sheet', DISPLAY: 'Display', ANSWERS: 'Answers', 'T/F': 'True or false', 'PRE-TEACH': 'Pre-teach', 'TA SHEET': 'Assistant sheet', 'TA ANS': 'Assistant answers' };
   const nice = l => NICE[l] || (l.charAt(0) + l.slice(1).toLowerCase());
   const a = (u, label, title, cls) => `<a class="ra${cls ? ' ' + cls : ''}" href="${esc(u)}" target="_blank" rel="noopener noreferrer" title="${esc(title || '')}">${label}</a>`;
 

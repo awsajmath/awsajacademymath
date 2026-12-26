@@ -103,28 +103,28 @@
   {
    "n": 12,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do tenths × tenths make?",
    "look_for": {
     "right": "False (0.09), True, True (20 hundredths = 0.2)",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 0.9 for 0.3 × 0.3: tenths, not hundredths."
    }
   },
   {
    "n": 13,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is 13 × 2?",
    "look_for": {
     "right": "26",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 2.6: tenths, not hundredths."
    }
   },
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "” Is Khadija correct?",
+   "ask": "What do tenths × tenths make?",
    "look_for": {
     "right": "No. 3 tenths × 2 tenths = 6 hundredths = 0.06. The answer must be smaller than 0.2.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Says Yes: thinks tenths × tenths makes tenths."
    }
   },
   {

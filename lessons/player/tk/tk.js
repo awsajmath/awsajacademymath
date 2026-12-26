@@ -610,6 +610,7 @@
       `<button type="button" class="wy-b wyzo" data-t="zo" title="Smaller writing" aria-label="Smaller writing"><span class="wl">A−</span><span class="wy-gs">Smaller</span></button>` +
       `<button type="button" class="wy-b wyzi" data-t="zi" title="Bigger writing" aria-label="Bigger writing"><span class="wl">A+</span><span class="wy-gs">Bigger</span></button>` +
       BB('help', 'help', 'Help', { cls: 'wyhelp', title: 'How to use this tool' }) +
+      (ctx.dplan && !RM() ? BB('playwait', 'play', `Play steps: ${playWait()} s to think`, { title: 'How long Play steps waits after a question: 3, 6 or 10 seconds' }) : '') +
       (ctx.dplan && !ctx.dplan.sheetOwn && !ownTry(ctx.def, ctx.dplan) ? BB('free', ctx.free ? 'list-ordered' : 'hand', ctx.free ? 'Try it step by step' : 'Use the tool freely', { pr: !!ctx.free, title: 'Move and change the picture with no steps' }) : '') +
       `</div></div>` + (opts ? `<div class="wy-gg"><div class="wy-gt">This tool</div><div class="wy-gr">${opts}</div></div>` : '') + `</div>`;
   }
@@ -625,6 +626,7 @@
     const { s, def } = ctx;
     if (t === 'gear') return gear(ctx);
     if (['ink', 'help', 'fb'].includes(t) && ctx.gearOn) gear(ctx, false);
+    if (t === 'playwait') { LS.set(K_PREF + 'playwait', WAITS[(WAITS.indexOf(playWait()) + 1) % WAITS.length]); return paintGear(ctx); }
     if (t === 'free') { ctx.free = !ctx.free; gear(ctx, false); return setMode(ctx, 'try'); }
     if (t === 'undo') return ctx.undo();
     if (t === 'reset') { stopLoop(ctx); ctx.stp = null; ctx.reset(); return ctx.toast(ctx.loaded ? 'Back to the problem as loaded' : 'Back to the start'); }
@@ -883,6 +885,8 @@
     st.t = setTimeout(tick, now ? 60 : TKX.loopPause);
     paintBar(ctx);
   }
+  // Play steps waits this long after a question, so students can think (audit 06-06): More > Play steps, kept on this device
+  const WAITS = [3, 6, 10], playWait = () => { const w = +LS.get(K_PREF + 'playwait', 6); return WAITS.includes(w) ? w : 6; };
   const TKX = { stepMs: 1500, loopPause: 2600, demoMs: 2600, demoHopMs: 3400 };
 
   /* ---------------- Show me | Try it (M18, Tim 11 Dec; mockup /mnt/project-files/m18-tools/mockups/numberline-*.png).
@@ -1203,7 +1207,7 @@
       if (!LIVE.has(ctx) || !ctx.root.isConnected || ctx.stp !== st || !st.play || ctx.mode !== 'show') return;
       advance(ctx); const end = st.i >= st.list.length;
       if (end && (st.why || !endOf(st.list[st.i - 1].say)[1])) { st.play = false; return paintDemo(ctx); }
-      const nx = st.list[st.i], ms = nx && nx.anim && !RM() ? TKX.demoHopMs : TKX.demoMs;
+      const nx = st.list[st.i], ms = st.ask ? playWait() * 1000 : nx && nx.anim && !RM() ? TKX.demoHopMs : TKX.demoMs;
       st.t = setTimeout(tick, Math.max(ms, ctx.hop && ctx.hop.ms ? ctx.hop.ms + 1500 : 0));   // a long motion ends, then time to read
     };
     if (st.i === 0) tick(); else { paintDemo(ctx); st.t = setTimeout(tick, 400); }

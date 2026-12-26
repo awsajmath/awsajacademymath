@@ -130,10 +130,10 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Is it in the 2s and in the 3s?",
    "look_for": {
     "right": "6 and 12",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Rings 4: a multiple of 2 only."
    }
   },
   {
@@ -142,16 +142,16 @@
    "ask": "Is 36 a common multiple of 4 and 9?",
    "look_for": {
     "right": "Yes. 4 × 9 = 36 and 9 × 4 = 36.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Checks only 4, not 9."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which multiples of 3 are also in the 12s?",
    "look_for": {
     "right": "12, 24, 36, 48, 60",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 3, 6, 9: multiples of 3 only."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "How tall?",
    "look_for": {
     "right": "72 cm or 96 cm",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Finds 24 or 48: not between 50 and 100."
    }
   },
   {
@@ -213,7 +213,7 @@
    "say": "Find the first common multiple of 10 and 8.",
    "ask": "How many packs of each?",
    "look_for": {
-    "right": "40: 4 packs of hot dogs and 5 packs of buns.",
+    "right": "40: 4 packs of forks and 5 packs of spoons.",
     "mistake": "Says 8 and 10 packs: uses 80 (10 × 8), not the first match, 40."
    }
   }

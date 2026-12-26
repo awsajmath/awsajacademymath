@@ -1,8 +1,8 @@
 {"slug": "g3-related-facts-multiplication-and-division",
  "slides": [
   {"n": 1, "say": "Today we use a fact we know to find facts with tens and hundreds.", "ask": "If 3 × 5 = 15, what is 3 × 50?", "look_for": {"right": "150, because 3 × 5 tens = 15 tens.", "mistake": "Writes 1,500 for 3 × 50: adds two zeros."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 7 × 6?", "look_for": {"right": "1: 42 · 2: 80 · 3: 24 square units · 4: 773", "mistake": "Writes 13 for 7 × 6: adds instead of multiplies."}},
-  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "How did you estimate 49 + 32?", "look_for": {"right": "1: 42 · 2: 80 · 3: 24 square units · 4: 773", "mistake": "Writes 81, the exact sum, not the estimate 80."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 7 × 6?", "look_for": {"right": "1: 42 · 2: 80 · 3: 20 · 4: 773", "mistake": "Writes 13 for 7 × 6: adds instead of multiplies."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "How did you estimate 49 + 32?", "look_for": {"right": "1: 42 · 2: 80 · 3: 20 · 4: 773", "mistake": "Writes 81, the exact sum, not the estimate 80."}},
   {"n": 4, "say": "Today we use a fact we know to find related facts with tens and hundreds.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to divide by 10 to find how many groups of 10.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is 4 × 10?", "look_for": {"right": "5: 40 · 6: 3 hundreds · 7: 150", "mistake": "Writes 14 for 4 × 10: adds."}},
   {"n": 6, "say": "Let's check what we know.", "ask": "What number is 15 tens?", "look_for": {"right": "5: 40 · 6: 3 hundreds · 7: 150", "mistake": "Picks 1,500 for 15 tens: thinks tens add two zeros."}},

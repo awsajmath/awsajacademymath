@@ -133,7 +133,7 @@
    "ask": "What is the number?",
    "look_for": {
     "right": "3,125,406",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Leaves out the 0 in the tens."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is the number?",
    "look_for": {
     "right": "5,203,617",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Leaves out the 0 in the ten thousands."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "What is the number?",
    "look_for": {
     "right": "8,046,390",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Leaves out a 0 that holds a place."
    }
   },
   {
@@ -229,10 +229,10 @@
   {
    "n": 26,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which 2 places have none?",
    "look_for": {
     "right": "hundred thousands and ten thousands",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Says the zeros mean nothing."
    }
   }
  ]

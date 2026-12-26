@@ -1,9 +1,9 @@
 {
  "slug": "g3-round-to-the-nearest-100",
  "scripts": {
-  "a7d3d958c4": "*Divide undoes multiply*. / [9] × 4 = 36. | 36 ÷ 4 = [9].",
+  "3b5a991e02": "*The digit's place* / gives its value. | 300 + 40 + 2 / = [342].",
+  "d662a2b2eb": "[12] ones is / *1 ten* and 2 ones. | 7 + 5 = [12]. / 40 + 30 = [70]. / [70] + [12] = [82].",
   "362b50d7a2": "How many more / is the *difference*. / I count on from 9. | 9 to 14 is [5]. / [5] more chose juice.",
-  "d0854d8aa3": "The *denominator* / is the parts in the whole. | 7 of 10 equal parts / is [7 tenths].",
   "80261b95ed": "How much longer / is the *difference*. / I count on from 48. | 48 to 50 is 2. / 50 to 76 is 26. / The desk is [28] cm longer.",
   "ca7ded7888": "270 has 2 hundreds. / The *next hundred* is [300]. | 270 is between / 200 and [300].",
   "615242a6bf": "Hundreds, tens, ones. / The *middle digit* is the tens. | The tens digit / in 384 is [8].",

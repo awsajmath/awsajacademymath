@@ -16,19 +16,20 @@
   "answer": "The triangle is in the middle."
  },
  "warm-0": {
-  "goal": "We find: 3 + 2 = ?",
+  "goal": "We find: how many dots?",
   "steps": [
-   "Count the red counters: 3.",
-   "Keep counting the blue: 4, 5.",
-   "So 3 + 2 = 5."
+   "Touch each dot once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8.",
+   "So there are 8 dots."
   ],
-  "why": "3 and 2 more make 5.",
+  "why": "One touch, one number. The last number we said was 8.",
   "say": [
-   "3 and 2 more.",
-   "I count them all.",
-   "3 + 2 = 5."
+   "Touch each dot once.",
+   "Say 1 number for each.",
+   "There are 8 dots."
   ],
-  "answer": "3 + 2 = 5."
+  "answer": "There are 8 dots."
  },
  "pre-2": {
   "goal": "We decide: which is heavier?",
@@ -457,20 +458,19 @@
   "answer": "10 and 6 make 16."
  },
  "warm-3": {
-  "goal": "We find: the difference between 8 and 5.",
+  "goal": "We find: 10, 20, 30, ?",
   "steps": [
-   "Draw a row of 8 cubes. Draw a row of 5 cubes under it.",
-   "Match them 1 to 1.",
-   "How many have no match?",
-   "So the difference is 3."
+   "Each number is 1 more ten.",
+   "Start at 30. Jump +10.",
+   "30 + 10 = 40.",
+   "So 10, 20, 30, 40."
   ],
-  "why": "The cubes with no match show how many more 8 is than 5.",
+  "why": "40 is 1 more ten than 30: 4 tens.",
   "say": [
-   "Match 1 to 1.",
-   "Count the cubes with no match.",
-   "The difference is 3."
+   "Each number is 1 more ten.",
+   "10, 20, 30, 40."
   ],
-  "answer": "The difference is 3."
+  "answer": "The next number is 40."
  },
  "pre-0": {
   "goal": "We find: how many cubes balance the apple.",

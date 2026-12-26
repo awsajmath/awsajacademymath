@@ -121,28 +121,28 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is the bond for the ones?",
    "look_for": {
     "right": "18",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Changes the tens, not only the ones."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many ones are there with the ten?",
    "look_for": {
     "right": "16",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Counts the ten as 1 cube."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What are the 2 parts?",
    "look_for": {
     "right": "17",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Changes the tens, not only the ones."
    }
   },
   {

@@ -130,10 +130,10 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many 2s make 10?",
    "look_for": {
     "right": "5 squares",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 20: multiplies, not divides."
    }
   },
   {
@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many cm is 1 square?",
    "look_for": {
     "right": "130 cm",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Finds 26 squares and stops."
    }
   },
   {
@@ -202,10 +202,10 @@
   {
    "n": 23,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many 4s make 20, and how many make 8?",
    "look_for": {
     "right": "5 squares by 2 squares",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Draws 20 squares by 8 squares."
    }
   },
   {

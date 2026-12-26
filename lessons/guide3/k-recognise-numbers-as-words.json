@@ -14,11 +14,11 @@
   {"n": 12, "say": "Let's count, then circle the word.", "ask": "Is it four, five or six?", "look_for": {"right": "four", "mistake": "Circles five: counts a counter twice."}},
   {"n": 13, "say": "Let's draw nine.", "ask": "Can you draw nine counters?", "look_for": {"right": "9 counters (1 box empty)", "mistake": "Draws 10: fills the whole ten frame."}},
   {"n": 14, "say": "Let's check Maha.", "ask": "Is Maha right?", "look_for": {"right": "False. The word is five.", "mistake": "Circles True: mixes up four and five (both start with f)."}},
-  {"n": 15, "say": "Now try this one on your own.", "ask": "What is the numeral for each word?", "look_for": {"right": "1 · 10", "mistake": "Guesses without looking at the picture."}},
-  {"n": 16, "say": "Now try this one on your own.", "ask": "What is the numeral for each word?", "look_for": {"right": "4 · 6", "mistake": "Guesses without looking at the picture."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "What number does each word say?", "look_for": {"right": "1 · 10", "mistake": "Mixes up two number words."}},
+  {"n": 16, "say": "Now try this one on your own.", "ask": "What number does each word say?", "look_for": {"right": "4 · 6", "mistake": "Mixes up two number words."}},
   {"n": 17, "say": "Let's write the numeral for each word.", "ask": "What is the numeral for each word?", "look_for": {"right": "2 · 9", "mistake": "Writes 6 for nine: turns the 9 upside down."}},
   {"n": 18, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 1 · 10 · 2: 4 · 6 · 3: 2 · 9", "mistake": "Writes 1 for ten: forgets the 0."}},
-  {"n": 19, "say": "Work on your own now.", "ask": "What is the numeral for each word?", "look_for": {"right": "8 · 3", "mistake": "Guesses without looking at the picture."}},
+  {"n": 19, "say": "Work on your own now.", "ask": "What number does each word say?", "look_for": {"right": "8 · 3", "mistake": "Mixes up two number words."}},
   {"n": 20, "say": "Let's draw two.", "ask": "Can you draw two counters?", "look_for": {"right": "2 counters", "mistake": "Draws 3: does not stop at two."}},
   {"n": 21, "say": "Let's circle four cubes.", "ask": "Can you circle four cubes?", "look_for": {"right": "Any 4 cubes circled.", "mistake": "Circles all 7."}},
   {"n": 22, "say": "Let's match numerals to words.", "ask": "Which ones match?", "look_for": {"right": "4: four · 9: nine · 0: zero", "mistake": "Matches zero to 10."}},
@@ -26,6 +26,6 @@
   {"n": 24, "say": "Let's find the word for 7.", "ask": "Is it six, seven or ten?", "look_for": {"right": "seven", "mistake": "Circles six (both start with s)."}},
   {"n": 25, "say": "Let's check Rashid.", "ask": "Is Rashid right?", "look_for": {"right": "False. 7 is less than 10.", "mistake": "Circles True: thinks a long word means a big number."}},
   {"n": 26, "say": "Let's put the number words in order.", "ask": "What are the numerals in order?", "look_for": {"right": "1, 2, 3", "mistake": "Writes 3, 1, 2 (copying the order)."}},
-  {"n": 27, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "five", "mistake": "Guesses without looking at the picture."}},
+  {"n": 27, "say": "Now try this one on your own.", "ask": "What sound do you hear in five?", "look_for": {"right": "five", "mistake": "Picks four: it starts with f too."}},
   {"n": 28, "say": "Let's check Dana.", "ask": "Is Dana right?", "look_for": {"right": "False. The word is seven.", "mistake": "Circles True: mixes up six and seven (both start with s)."}}
  ]}

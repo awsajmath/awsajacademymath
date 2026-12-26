@@ -1,9 +1,9 @@
 {
  "slug": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit",
  "scripts": {
+  "b3ca60d4fb": "8 needs 2 / to *make 10*. / 9 is 2 and 7. | 8 + 2 = 10. / 10 + 7 = [17].",
   "770fb12029": "I count the *10s* first, / then count on the 5s. | 10, 20, 25, [30]. / It is [30] dirhams.",
   "95d1ccd8d1": "I count each side *once*. | A pentagon has [5] sides.",
-  "e7768961be": "5 × 6 is / 6 *groups of 5*. | 5, 10, 15, 20, 25, [30]. / 5 × 6 = [30].",
   "0b5661c7f8": "Not enough ones. / I *exchange* 1 ten / for 10 ones. | 12 − 8 = [4]. / [4] − 2 = [2] tens. / 52 − 28 = [24].",
   "430ea86923": "I start at *0*. / The end number / is the length. | The pencil is [4] inches.",
   "e4a69e8cca": "The arrow is between 3 and 4. / I find the *closer* number. | It is closer to [3].",

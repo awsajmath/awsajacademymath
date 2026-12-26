@@ -112,10 +112,10 @@
   {
    "n": 13,
    "say": "Let's finish this one together.",
-   "ask": "What is the answer?",
+   "ask": "How many are on each plate?",
    "look_for": {
     "right": "False. The groups are not equal. 2 + 3 + 2 +",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles True: looks at the first plate only."
    }
   },
   {
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many are on each plate?",
    "look_for": {
     "right": "False. The groups are not equal. 3 + 2 + 3 = 8.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles True: looks at the first plate only."
    }
   },
   {

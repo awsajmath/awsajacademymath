@@ -346,19 +346,20 @@
   "answer": "40 = 4 tens."
  },
  "warm-3": {
-  "goal": "We find: 4 groups of 3. 4 × 3 = ?",
+  "goal": "We find: 15 − 7 = ?",
   "steps": [
-   "Count in 3s, 4 times: 3, 6, 9, 12.",
-   "That is 4 jumps.",
-   "So 4 × 3 = 12."
+   "Start at 15.",
+   "Jump back 5 to 10. 7 is 5 and 2.",
+   "10 − 2 = 8.",
+   "So 15 − 7 = 8."
   ],
-  "why": "4 jumps of 3 land on 12.",
+  "why": "We jumped back to 10 first. Check: 8 + 7 = 15.",
   "say": [
-   "Count in 3s, 4 times.",
-   "3, 6, 9, 12.",
-   "4 × 3 = 12."
+   "Jump back 5 to 10.",
+   "2 more back is 8.",
+   "15 − 7 = 8."
   ],
-  "answer": "4 × 3 = 12."
+  "answer": "15 − 7 = 8."
  },
  "warm-2": {
   "goal": "We find: what time the clock shows.",

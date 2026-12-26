@@ -130,19 +130,19 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which step do you undo first?",
    "look_for": {
     "right": "19 − 4 = 15, 15 ÷ 3 = 5",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Works forward from the output, not backward."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What does the machine do to 1?",
    "look_for": {
     "right": "× 10",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds the 2 steps, not multiplies them."
    }
   },
   {
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do you do after the first step?",
    "look_for": {
     "right": "9",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Does only the first step."
    }
   },
   {

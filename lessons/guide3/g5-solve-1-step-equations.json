@@ -130,73 +130,73 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is the inverse of + 7?",
    "look_for": {
     "right": "8",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds 7: writes 22."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What does 5b mean?",
    "look_for": {
     "right": "7",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Subtracts 5: writes 30."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is the inverse of − 4?",
    "look_for": {
     "right": "14",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Subtracts 4: writes 6."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What does 6n mean?",
    "look_for": {
     "right": "7",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles − 6."
    }
   },
   {
    "n": 19,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is the inverse of − 6?",
    "look_for": {
     "right": "18",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Subtracts 6: writes 6."
    }
   },
   {
    "n": 20,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is the inverse of ÷ 3?",
    "look_for": {
     "right": "27",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Divides again: writes 3."
    }
   },
   {
    "n": 21,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is the inverse of − 8?",
    "look_for": {
     "right": "False. The inverse of − 8 is + 8: x = 28.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles True: subtracts 8, not adds."
    }
   },
   {
    "n": 22,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many bags make 12 kg?",
    "look_for": {
     "right": "3b = 12",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes b + 3 = 12."
    }
   },
   {
