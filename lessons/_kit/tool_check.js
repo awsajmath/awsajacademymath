@@ -1,5 +1,6 @@
 // The tool check (Tim, 25 Dec 2026, card "What should happen when a tool doesn't end on the problem's answer?": the tool comes off).
-// Opens every Best tool of the lessons that changed, plays its Show me to the end and compares it with the answer key.
+// Opens every tool in the Best tools row (the first three, and since 27 Dec 2026 the ones numbered after them, that come from the teacher
+// notes) of the lessons that changed, plays its Show me to the end and compares it with the answer key.
 // A tool that never says the answer comes off the lesson (lessons/player/toolsoff.js) and goes on the list to fix
 // (handoff/tool-check/to-fix.csv). It comes back by itself when a later check finds that it ends on the answer.
 //
@@ -12,9 +13,11 @@
 //                                                   the faults that were there before the check)
 //   node lessons/_kit/tool_check.js --fine LESSON PROBLEM TOOL    a person read it and it is right: this tool is not taken off
 //                                                   while the problem, its answer and its tools stay as they are
+// A tool numbered after the first three is held to more: it needs a Show me and has to end on the whole answer itself, or it leaves the row
+// (Tim, 26 Dec: hide the ones that fail, mend the ones that suit, then put them back). It stays in the Tools drawer.
 // Commit tool_check.json, toolsoff.js and to-fix.csv together. What counts as "says the answer": tool_judge.js.
 const fs = require('fs'), path = require('path'), crypto = require('crypto');
-const { openLessons, ROOT } = require('./tool_open.js'), { judgeRow } = require('./tool_judge.js');
+const { openLessons, ROOT } = require('./tool_open.js'), { judgeRow, isExtra } = require('./tool_judge.js');
 const FILE = path.join(__dirname, 'tool_check.json'), OFF = path.join(ROOT, 'lessons', 'player', 'toolsoff.js'), LIST = path.join(ROOT, 'handoff', 'tool-check', 'to-fix.csv');
 const MINUTES = 8;
 
@@ -22,7 +25,7 @@ const read = f => { try { return fs.readFileSync(f, 'utf8'); } catch (e) { retur
 const hash = t => crypto.createHash('sha1').update(t).digest('hex').slice(0, 12);
 const lessons = () => fs.readdirSync(path.join(ROOT, 'lessons')).filter(d => /^(?:pk|k|g[1-5])-/.test(d) && fs.existsSync(path.join(ROOT, 'lessons', d, 'index.html'))).sort();
 // the words, answers and Best tools of a page: no styles, tags, teacher words or Talk first (a new look for every page is not a new problem)
-const best = t => (t.match(/data-best=(?:\\"[^"]*\\"|"[^"]*"|'[^']*')/g) || []).join(' ') + ' ';
+const best = t => (t.match(/data-(?:best|tools)=(?:\\"[^"]*\\"|"[^"]*"|'[^']*')/g) || []).join(' ') + ' ';
 const bare = t => t.replace(/<style\b[\s\S]*?<\/style>|<div class="talkf">[\s\S]*?<div class="tfs">[\s\S]*?<\/div><\/div>/g, ' ').replace(/<script\b[\s\S]*?<\/script>/g, best).replace(/<[a-zA-Z/!][^>]*>/g, best).replace(/\s+/g, ' ');
 // what a lesson's problems, answers and tools are made of
 function lessonMark(slug) {
@@ -30,7 +33,7 @@ function lessonMark(slug) {
   return hash([bare(read(path.join(d, 'index.html'))), bare(read(path.join(d, 'mastery.js'))), read(path.join(ROOT, 'lessons', 'steps-write', slug + '.json')),
     ...(fs.existsSync(papers) ? fs.readdirSync(papers).filter(f => /^homework/.test(f)).sort().map(f => read(path.join(papers, f))) : [])].join('\n'));
 }
-const probMark = p => hash([p.words, p.key || p.said, p.mark].join('\n'));
+const probMark = p => hash([p.words, p.key || p.said, p.mark].join('\n')), moreMark = p => hash([p.words, p.key || p.said, p.xmark].join('\n'));
 
 function load() { const s = JSON.parse(read(FILE) || '{}'); return { seen: s.seen || {}, probs: s.probs || {}, faults: s.faults || {}, fine: s.fine || {} }; }
 const sorted = o => Object.fromEntries(Object.entries(o).sort((a, b) => (a[0] < b[0] ? -1 : 1)));
@@ -40,7 +43,7 @@ function save(s) {
   fs.writeFileSync(FILE, `{"seen": ${lines(s.seen)},\n"probs": ${lines(s.probs)},\n"faults": ${lines(s.faults)},\n"fine": ${lines(s.fine)}}\n`);
   writeOff(s);
   const q = v => '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"', rows = [['now', 'fault', 'lesson', 'problem', 'tool', 'what is wrong', 'problem words', 'answer', 'the tool ends on']];
-  const NOW = { off: 'off the lesson', on: 'still on the lesson' }, KIND = { off: 'does not end on the answer', part: 'does one part, the other tools do the rest', word: 'right sum, but no yes / no / true / false', read: 'read it: a script cannot tell' };
+  const NOW = { off: 'off the lesson', on: 'still on the lesson' }, KIND = { off: 'does not end on the answer', part: 'does one part, the other tools do the rest', word: 'right sum, but no yes / no / true / false', read: 'read it: a script cannot tell', none: 'no Show me' };
   for (const [slug, F] of Object.entries(sorted(s.faults))) for (const f of F) rows.push([NOW[f.off ? 'off' : 'on'], KIND[f.is], slug, f.label || f.q, f.name, f.why, f.words, f.key, f.end]);
   rows.splice(1, rows.length, ...rows.slice(1).sort((a, b) => (a[0] === b[0] ? 0 : a[0] === NOW.off ? -1 : 1) || Object.values(KIND).indexOf(a[1]) - Object.values(KIND).indexOf(b[1])));
   fs.mkdirSync(path.dirname(LIST), { recursive: true }); fs.writeFileSync(LIST, '\ufeff' + rows.map(r => r.map(q).join(',')).join('\n') + '\n');
@@ -56,22 +59,23 @@ function writeOff(s) {
 function faultsOf(s, slug, problems, keep) {
   const was = s.faults[slug] || [], fine = s.fine[slug] || {}, out = [], n = { tools: 0, fits: 0, none: 0, off: 0, part: 0, word: 0, read: 0, on: 0, same: 0 };
   for (const p of problems) {
-    if (p.same) { was.filter(f => f.q === p.q).forEach(f => { out.push(f); n.on++; }); n.same++; continue; }
+    const sm = p.same === true ? 3 : p.same || 0;      // 1 the Best tools were not played again, 2 the tools after them, 3 neither
+    was.filter(f => f.q === p.q && sm & (isExtra(f) ? 2 : 1)).forEach(f => { out.push(f); n.on++; }); if (sm === 3) { n.same++; continue; }
     const mark = probMark(p), R = judgeRow(p);
     for (const [i, t] of p.tools.entries()) {
-      n.tools++; const r = R[i]; if (r.is === 'fits' || r.is === 'none') { n[r.is]++; continue; }
+      n.tools++; const r = R[i]; x = isExtra(t); if (r.is === 'fits' || (r.is === 'none' && !x)) { n[r.is]++; continue; }
       if (fine[p.q + '|' + t.k] === mark) { n.fits++; continue; }
-      const old = was.find(f => f.q === p.q && f.k === t.k && f.at === t.at && f.pm === mark), last = t.parts[t.parts.length - 1].steps;
-      const off = r.is === 'off' && !(old ? !old.off : keep);
-      n[r.is === 'off' && !off ? 'on' : r.is]++;
+      const old = was.find(f => f.q === p.q && f.k === t.k && f.at === t.at && f.pm === mark), last = t.parts ? t.parts[t.parts.length - 1].steps : [''];
+      const off = x || (r.is === 'off' && !(old ? !old.off : keep));
+      n[off ? 'off' : r.is === 'off' ? 'on' : r.is]++;
       out.push(Object.assign({ q: p.q, label: p.label, k: t.k, name: t.name, at: t.at, mark: p.mark, pm: mark, is: r.is, why: r.why }, off ? { off: 1 } : {},
         { words: (p.words || '').slice(0, 220), key: (p.key || p.said || '').slice(0, 160), end: last[last.length - 1].split(/Why\?|Class echo/)[0].trim().slice(-160) }));
     }
   }
   return { out, n };
 }
-const probsOf = L => Object.fromEntries(L.filter(p => p.tools.length || p.same).map(p => [p.q, probMark(p).slice(0, 8)]));
-const changed = (s, off) => lessons().filter(l => s.seen[l] !== lessonMark(l) || (off && (s.faults[l] || []).some(f => f.off)));
+const probsOf = L => Object.fromEntries(L.filter(p => p.tools.length || p.same).map(p => [p.q, probMark(p).slice(0, 8) + (p.xmark ? ' ' + moreMark(p).slice(0, 8) : '')]));
+const changed = (s, off) => lessons().filter(l => s.seen[l] !== lessonMark(l) || (off && (s.faults[l] || []).some(f => f.off && !isExtra(f))));      // (a tool after the first three is tried again when its lesson changes or is named: there are thousands)
 
 async function main(a) {
   const s = load(), flag = f => a.includes(f), names = a.filter(x => !x.startsWith('--'));
@@ -95,7 +99,9 @@ async function main(a) {
     if (!flag('--publish') && done % 20 === 0) save(s);
   }, {
     // in a changed lesson only the problems that changed are played, and those with a tool off; a lesson you name is played whole
-    same: names.length ? null : (slug, p) => (s.probs[slug] || {})[p.q] === probMark(p).slice(0, 8) && !(s.faults[slug] || []).some(f => f.q === p.q && f.off),
+    same: names.length ? null : (slug, p) => {
+      const [b, x] = String((s.probs[slug] || {})[p.q] || '').split(' '), gone = e => (s.faults[slug] || []).some(f => f.q === p.q && f.off && isExtra(f) === e);
+      return (b === probMark(p).slice(0, 8) && !gone(false) ? 1 : 0) + (!p.xmark || (x === moreMark(p).slice(0, 8) && !gone(true)) ? 2 : 0); },
     stop: () => flag('--publish') && Date.now() - t0 > MINUTES * 60000 });
   if (flag('--publish')) writeOff(s); else save(s);
   const L = [`Tool check: ${done - fail.length} of ${todo.length} lessons, ${sum.tools || 0} tools.${sum.same ? ` ${sum.same} problems are unchanged and were not played again.` : ''}`, `${sum.fits || 0} end on the answer. ${sum.none || 0} have no Show me.`,

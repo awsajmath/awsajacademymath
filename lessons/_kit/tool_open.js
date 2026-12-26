@@ -29,15 +29,21 @@ async function readProblem(q) {
   const o = { q, label: it.label, at: cp && cp.key, text: TK.textOf(el), words: TK.textOf(el, false, true), key, tools: [] };
   if (!row || row.dataset.src === 'tools') return Object.assign(o, { norow: 1 });
   o.mark = P.rowMark(row.dataset.best || '');
-  if (window.awsajSame && await window.awsajSame(q, o.words, o.key, o.mark, o.label)) return Object.assign(o, { same: 1 });
+  o.xmark = AwsajTKextra(row, q).map(c => P.extraMark(q, c)).join(' ');
+  // unchanged since the last check: 1 its Best tools, 2 its other tools, 3 both
+  const sm = window.awsajSame ? +await window.awsajSame(q, o.words, o.key, o.mark, o.label, o.xmark) : 0;
+  if (sm) { o.same = sm; if (sm === 3) return o; }
   const words = h => {
     const d = document.createElement('div'); d.innerHTML = String(h || ''); d.querySelectorAll('svg, style').forEach(x => x.remove()); d.querySelectorAll('br').forEach(x => x.replaceWith(' '));
     d.querySelectorAll('.fr, .frac, .sfrac').forEach(f => { const c = [...f.children].map(x => x.textContent.trim()).filter(Boolean); if (c.length >= 2) f.textContent = ' ' + c[0] + '/' + c[c.length - 1] + ' '; });
     d.querySelectorAll('span, b, p, div').forEach(x => x.after(' '));
     return d.textContent.replace(/\s+/g, ' ').trim();
   };
-  const B = P.bestParse(row, true);
-  for (let j = 0; j < Math.min(3, B.list.length); j++) {
+  // after the first three: the other tools of the teacher notes, numbered on in the same row (guide3.js joinTools)
+  const B = P.bestParse(row, true), X = AwsajTKextra(row, q); B.list = B.list.slice(0, 3); B.at = B.at.slice(0, 3);
+  X.forEach(c => { B.list.push(c); B.at.push(P.extraMark(q, c)); });
+  for (let j = 0; j < B.list.length; j++) {
+    if (sm & (/^x/.test(B.at[j]) ? 2 : 1)) continue;
     const cfg = B.list[j], z = { at: B.at[j], k: cfg.k, name: P.TOOLS[cfg.k] ? P.TOOLS[cfg.k][0] : cfg.k, cfg };
     o.tools.push(z);
     if (!P.TOOLS[cfg.k] || !TK.defs[cfg.k]) { z.none = P.TOOLS[cfg.k] ? 'another kind of tool' : 'coming soon'; continue; }
@@ -57,9 +63,11 @@ async function readProblem(q) {
   return o;
 }
 
+// only(slug) -> [q]: just these problems (default: all)
 // lessons -> each(slug, { problems, errors } or { fail }) as they are done; stop() true ends early
 // why(slug, text): each part a tool could not work (tool_fix.js --why)
-// same(slug, { q, label, words, key, said, mark }) true: this problem was checked before and is unchanged, its tools are not played again
+// same(slug, { q, label, words, key, said, mark, xmark }): this problem was checked before and is unchanged. 1: its Best tools are not played again,
+// 2: the other tools of its row are not, 3 or true: none is
 async function openLessons(slugs, each, opt = {}) {
   const { chromium } = require('playwright'), srv = await serve(), b = await chromium.launch(), Q = slugs.slice();
   const one = async () => {
@@ -69,14 +77,15 @@ async function openLessons(slugs, each, opt = {}) {
         const x = await b.newContext({ viewport: { width: 1366, height: 768 }, serviceWorkers: 'block', reducedMotion: 'reduce' }), errors = [];
         try {
           const p = await x.newPage(); p.setDefaultTimeout(60000); p.on('pageerror', e => errors.push(String(e).slice(0, 160)));
-          await p.addInitScript(() => { window.AWSAJ_ASK_OFF = true; });
+          await p.addInitScript(() => { window.AWSAJ_ASK_OFF = window.AWSAJ_ALL_TOOLS = true;
+            window.AwsajTKextra = row => { try { AwsajGuide3.render(); } catch (e) { /* no notes */ } return [...row.querySelectorAll('.g3xt')].map(b => b._cfg).filter(Boolean); }; });
           if (opt.why) {
             p.on('console', m => { if (m.text().startsWith('WHY ')) opt.why(slug, m.text().slice(4)); });
             await p.route(/\/tk\/tk\.js/, r => r.fulfill({ contentType: 'text/javascript', body: fs.readFileSync(path.join(ROOT, 'lessons/player/tk/tk.js'), 'utf8').replace("      if (!r) return null;\n      o.c", `      if (!r) { const T = (o.set || []).concat([as, raw, {}]).map(c => { const q = planIn(ctx, o, Object.assign({ k: ctx.key }, c)); return q ? [planHas(q.p, o) ? '' : 'a number is missing', o.own || planTrue(q.p) ? '' : 'a sum is false', planForm(q.p, o) ? '' : 'a decimal in a fraction part', planShows(q.p, o) ? '' : 'another sum'].filter(Boolean).join(', ') + ': ' + planText(q.p).slice(0, 300) : 'no plan'; }); console.log('WHY ' + probKey() + ' ' + ctx.key + ' part "' + o.x + '" needs ' + o.n.concat(o.v) + '\\n      ' + [...new Set(T)].join('\\n      ')); return null; }\n      o.c`) }));
           }
           await p.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.abort());
           // parts of the player that have no say in a tool, and take a third of the time
-          await p.route(/\/player\/(?:guide3|coach|simplebar|panelfb|tips|stationtimer|partbar|seqbar|looks|framefix|fullscreen-link)\.js/, r => r.fulfill({ status: 200, contentType: 'text/javascript', body: '' }));
+          await p.route(/\/player\/(?:coach|simplebar|panelfb|tips|stationtimer|partbar|seqbar|looks|framefix|fullscreen-link)\.js/, r => r.fulfill({ status: 200, contentType: 'text/javascript', body: '' }));
           await p.addInitScript(() => { document.addEventListener('DOMContentLoaded', () => { const s = document.createElement('style'); s.textContent = 'body, body *{visibility:hidden!important}'; document.head.appendChild(s); }); });
           await p.goto(`http://127.0.0.1:${srv.port}/lessons/${slug}/index.html?layout=aplus&bar=simple`, { waitUntil: 'domcontentloaded' });
           await p.waitForFunction(() => window.AwsajAplus && AwsajAplus.ready);
@@ -93,8 +102,8 @@ async function openLessons(slugs, each, opt = {}) {
           });
           const keys = await p.evaluate(() => [...new Set((typeof AwsajNav.toc === 'function' ? AwsajNav.toc() : AwsajNav.toc).flatMap(t => t.items).filter(i => i.key && i.slide != null).map(i => i.key))]);
           const problems = [], says = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons', 'steps-write', slug + '.json'), 'utf8')); } catch (e) { return {}; } })();
-          if (opt.same) await p.exposeFunction('awsajSame', (q, words, key, mark, label) => !!opt.same(slug, { q, label, words, key, said: (says[q] && says[q].answer) || '', mark }));
-          for (const q of keys) { const r = await p.evaluate(readProblem, q); if (!r) continue; r.said = (says[q] && says[q].answer) || ''; problems.push(r); }
+          if (opt.same) await p.exposeFunction('awsajSame', (q, words, key, mark, label, xmark) => { const s = opt.same(slug, { q, label, words, key, said: (says[q] && says[q].answer) || '', mark, xmark }); return s === true ? 3 : +s || 0; });
+          for (const q of opt.only ? keys.filter(k => opt.only(slug).includes(k)) : keys) { const r = await p.evaluate(readProblem, q); if (!r) continue; r.said = (says[q] && says[q].answer) || ''; problems.push(r); }
           res = { problems, errors };
         } catch (e) { res = { fail: String(e).slice(0, 200), errors }; }
         await x.close();
