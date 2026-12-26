@@ -67,7 +67,29 @@ function pageCode() {
   // what is inside each red ring that Show answer drew on a picture
   const rings = S => { const T = [], w = document.createTreeWalker(S, 4); let n; while ((n = w.nextNode())) { const e = n.parentElement; if (!n.nodeValue.trim() || e.closest('.pm, .bar, .ps-layer, style, script, button') || !shown(e)) continue; const g = document.createRange(); g.selectNodeContents(n); const r = g.getBoundingClientRect(); T.push([n.nodeValue.trim(), r.left + r.width / 2, r.top + r.height / 2]); }
     const out = [], sr = S.getBoundingClientRect(); S.querySelectorAll('[data-mg] rect, [data-mg] ellipse, rect[data-mg], ellipse[data-mg]').forEach(m => { const c = getComputedStyle(m); if (c.fill !== 'none' || !/^rgb\((?:19[89]|2\d\d), [2-4]\d, [2-4]\d\)$/.test(c.stroke)) return; const r = m.getBoundingClientRect(); if (r.width < 8 || r.width * r.height > sr.width * sr.height * .4) return; out.push(T.filter(t => t[1] > r.left && t[1] < r.right && t[2] > r.top && t[2] < r.bottom).map(t => t[0]).join(' ')); });
+    S.querySelectorAll('svg .mg-pick').forEach(m => { if (!shown(m)) return; const r = m.getBoundingClientRect(); out.push(T.filter(t => t[1] > r.left && t[1] < r.right && t[2] > r.top && t[2] < r.bottom).map(t => t[0]).join(' ')); });
     return out; };
+  // boxes in a picture that stay empty while others like them were filled by Show answer: [filled, empty]
+  const RECT = 'rect:not([data-mg])';
+  function pictureBoxes(root) {
+    let full = 0, empty = 0;
+    root.querySelectorAll('svg').forEach(v => {
+      if (v.closest('.pm, .bar, .ps-layer, button') || v.parentElement.closest('svg') || !shown(v)) return;
+      const T = [...v.querySelectorAll('text')].filter(shown).map(t => { const r = t.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2, mg: !!t.closest('[data-mg]') }; }), like = {};
+      v.querySelectorAll(RECT).forEach(b => { if (b.closest('[data-mg]')) return; const r = b.getBoundingClientRect(), c = getComputedStyle(b); if (r.width < 9 || r.height < 9 || c.stroke === 'none') return;
+        const k = [c.fill, c.stroke, c.strokeDasharray, Math.round(parseFloat(c.strokeWidth) * 4)].join('|'), inn = T.filter(t => t.x > r.left && t.x < r.right && t.y > r.top && t.y < r.bottom), o = like[k] = like[k] || []; o.push({ r, n: inn.length, mg: inn.some(t => t.mg) }); });
+      for (const k in like) { const F = like[k].filter(b => b.mg), E = like[k].filter(b => !b.n && F.some(f => f.r.width / b.r.width < 2.6 && b.r.width / f.r.width < 2.6 && f.r.height / b.r.height < 2 && b.r.height / f.r.height < 2)); if (F.length) { full += F.length; empty += E.length; } }
+    });
+    return full && empty ? [full, empty] : null;
+  }
+  // a picture that Show answer drew across words that were there before
+  function across(root) {
+    const out = []; if (!root.querySelector('[data-mg]')) return out;
+    const T = [], w = document.createTreeWalker(root, 4); let n;
+    while ((n = w.nextNode())) { const e = n.parentElement; if (!/[\p{L}\d]/u.test(n.nodeValue) || e.closest('.pm, .bar, .ps-layer, style, script, button, [data-mg], .answer') || !shown(e)) continue; const g = document.createRange(); g.selectNodeContents(n); T.push([n.nodeValue.trim(), g.getBoundingClientRect(), e]); }
+    for (const [t, r, e] of T) { let hit = 0; const X = Math.min(24, Math.max(6, Math.round(r.width / 4))), Y = 6; for (let i = 0; i < X; i++) for (let j = 0; j < Y; j++) { const q = document.elementFromPoint(r.left + r.width * (.06 + .88 * i / (X - 1)), r.top + r.height * (.26 + .48 * j / (Y - 1))); const m = q && q.closest('[data-mg]'); if (!m || q.tagName === 'text' || q.tagName === 'tspan' || q.contains(e)) continue; const c = getComputedStyle(q); if (c.stroke !== 'none' && (c.fill === 'none' || +c.fillOpacity * c.opacity > .85)) hit++; } if (hit >= Math.max(4, X * Y * .06)) out.push(t.slice(0, 40)); }
+    return out;
+  }
   function covered(S) {
     const sr = S.getBoundingClientRect(), k = sr.width / 1600, out = [], T = [], w = document.createTreeWalker(S, 4); let n;
     while ((n = w.nextNode())) {
@@ -93,6 +115,7 @@ function pageCode() {
       const hit = document.elementsFromPoint((Math.max(a.b[0], b.b[0]) + Math.min(a.b[2], b.b[2])) / 2, (Math.max(a.b[1], b.b[1]) + Math.min(a.b[3], b.b[3])) / 2);      // both are really there (not cut away)
       if (hit.includes(a.x.e) && hit.includes(b.x.e)) out.push({ why: 'words on words', t: a.x.t + ' | ' + b.x.t });
     }
+    across(S).forEach(t => out.push({ why: 'covered', t, by: 'the answer picture' }));
     st.remove();
     // the Talk first box over the picture
     const tf = S.querySelector(':scope > .talkf'); if (tf) { const r = tf.getBoundingClientRect(); [...S.querySelectorAll('svg')].filter(v => !v.closest('.pm, .bar, .talkf, .ps-layer, button') && !v.parentElement.closest('svg') && shown(v)).forEach(v => { const q = v.getBoundingClientRect(); if (q.bottom > r.top + 6 * k && q.top < r.bottom && q.right > r.left && q.height > 20) out.push({ why: 'covered', t: 'picture', by: 'Talk first box' }); }); }
@@ -113,7 +136,8 @@ function pageCode() {
       const ab = r.querySelector('.answer:not([hidden])') || (r.matches('section') ? null : r.querySelector('.a, .aval, .lp')), z = { q: (q && q.q) || S.dataset.q || '', no: b ? b.textContent.trim() : '', before: before[k], after: words(r, 1), boxes: boxes(r) };
       if (ab) { z.line = words(ab); if (ab.matches('.answer.inbox')) z.inbox = 1; } const wa = r.querySelector('.wansv, .mg-note'); if (wa && !z.line) z.line = words(wa);
       const pw = pictureWords(r); if (pw.length) z.pic = pw.slice(0, 60);
-      const dr = drawn(r); if (dr.length) z.drawn = dr; const marks = r.querySelectorAll('svg [data-mg], svg[data-mg]').length; if (marks) z.marks = marks;
+      const dr = drawn(r); if (dr.length) z.drawn = dr; const marks = r.querySelectorAll('svg [data-mg], svg[data-mg]').length; if (marks) { z.marks = marks; const mt = [...r.querySelectorAll('svg text')].filter(t => t.closest('[data-mg]') && shown(t)).map(t => t.textContent.trim()).filter(Boolean); if (mt.length) z.wrote = mt.slice(0, 40); }
+      const pb = pictureBoxes(r); if (pb) z.picBoxes = pb;
       z.ch = [...r.querySelectorAll('.sch, .spick')].filter(e => shown(e) && !e.closest('.talkf')).map(e => [words(e), e.classList.contains('mg-pick') ? 1 : 0]); if (!z.ch.length) delete z.ch;
       const h2 = hid[k].filter(t => hidden(r).includes(t)); if (h2.length) z.hidden = h2;
       return z;
@@ -121,7 +145,7 @@ function pageCode() {
     const tf = S.querySelector(':scope > .talkf'); if (tf) { o.talk = words(tf.shadowRoot ? { childNodes: tf.shadowRoot.childNodes } : tf); }
     const sm = S.querySelector('.bar small'); if (sm) o.small = sm.textContent.trim();
     const al = cells.length && S.querySelector(':scope > .answer:not([hidden])'); if (al) { o.line = words(al); if (al.matches('.inbox')) o.inbox = 1; }
-    const rg = rings(S); if (rg.length) o.rings = rg;
+    roots.forEach((r, k) => { const rg = rings(r); if (rg.length) o.probs[k].rings = rg; });
     if (tf && tf.shadowRoot) { const on = [...tf.shadowRoot.querySelectorAll('*')].filter(e => shown(e) && /rgb\(198, 40, 40\)/.test(getComputedStyle(e).outlineColor) && parseFloat(getComputedStyle(e).outlineWidth) > 2 && getComputedStyle(e).outlineStyle !== 'none'); if (on[0]) o.right = words(on[0]); }
     const c = covered(S); if (c.length) o.covered = c;
     return o;
