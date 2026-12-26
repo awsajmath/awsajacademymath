@@ -46,7 +46,7 @@
   const cell = (s, r, e) => (s.r[r] && s.r[r][e]) || [];
   const N = (s, r, e) => cell(s, r, e).length;
   // the moves in Try it (TK.hand in pvchart.js): a column's blocks as counts
-  const BA = { keys: S => S.pm || S.hv ? null : (S.bU != null || S.op !== 'show' ? [0, 1] : [0]).flatMap(r => exps(S).map(e => r + ':' + e)), n: (S, k) => N(S, +k[0], +k.slice(2)), row: k => +k[0], p: k => +k.slice(2), key: (r, e) => r + ':' + e,
+  const BA = { keys: S => S.pm || S.hv || S.tl ? null : (S.bU != null || S.op !== 'show' ? [0, 1] : [0]).flatMap(r => exps(S).map(e => r + ':' + e)), n: (S, k) => N(S, +k[0], +k.slice(2)), row: k => +k[0], p: k => +k.slice(2), key: (r, e) => r + ':' + e,
     set: (S, k, v) => { const r = +k[0], e = +k.slice(2), c = (S.r[r][e] || []).slice(0, v); while (c.length < v) c.push(S.nid++); S.r[r][e] = c; } };
   const hand = ctx => TK.hand && TK.hand.on(ctx), NF = (s, r, e) => Math.max(N(s, r, e), (s.tm && s.tm.fit && s.tm.fit[r + ':' + e]) || 0);
   const rowU = (s, r) => exps(s).reduce((a, e) => a + N(s, r, e) * Math.pow(10, e - s.lo), 0);       // in units of 10^lo
@@ -542,6 +542,7 @@
   /* Show me (22 Dec: every place value kind, and every step moves): the sum (its missing part too), 2 numbers to compare,
      one question about one number (PV.placeRead: the same words as the place value chart and the arrow cards), what number? */
   function demo(ctx, P) {
+    if (ctx.start && ctx.loaded && ctx.loaded._p) return toldDemo(ctx, ctx.loaded._p);
     if (!ctx.start || !PV() || /missing digits?/i.test(String((P && P.text) || ''))) return null;      // the set-up has the missing digits filled in
     const pl = plan(ctx, P || {}); if (!pl) return null;
     { const S0 = JSON.parse(ctx.start), sum = pl.sum; TK.hand.counts(pl.steps, S0, BA, { ones: 'blocks', two: pl.cmp ? 'cmp' : sum, given: sum || pl.cmp ? undefined : PV().givenOf(P || {}, pl.v == null ? valOf(S0, S0.aU) : +String(pl.v).replace(/,/g, '')) }); }
@@ -576,8 +577,9 @@
         return { say: i ? st.say : `Make ${SP('y', PV().numTxt(A))} and ${SP('y', PV().numTxt(B))}.<br>${st.say}`, run: S => { S.lit = lit; exps(S).forEach(e => { S.rev['d0_' + e] = S.rev['d1_' + e] = true; }); }, hi: lit.flatMap(p => [`[data-cell="0:${p}"]`, `[data-cell="1:${p}"]`]) }; }) };
     }
     const K = PV().placeRead(P, A); if (K) { const p = placeDemo(S0, K); if (p) return p; }
-    // equal groups (84 ÷ 4, 23 × 4): blocks shared the biggest first, or put together (sharePlan in pvchart.js)
-    const z = K && K.kind === 'mul' ? PV().shareOf(P, A) : PV().groupsFor(P, A), zp = z && PV().sharePlan(z, 'blocks', 60); if (zp) { const an = zp.steps.map(x => x.anim); return { eq: zp.eq, steps: zp.steps.map((x, i) => Object.assign(x, { pmAnim: an[i] })) }; }
+    // equal groups (84 ÷ 4, 23 × 4): blocks shared the biggest first, or put together (sharePlan in pvchart.js); 5.2 × 4 = 20.8 has no
+    // block for its tens there (it stopped with an error, 27 Dec): tk/more/base10.js has it
+    const z = K && K.kind === 'mul' ? PV().shareOf(P, A) : PV().groupsFor(P, A), big = z && !Number.isInteger(z.a) && Math.max(z.a, z.q) >= 10, zp = z && !big && PV().sharePlan(z, 'blocks', 60); if (zp) { const an = zp.steps.map(x => x.anim); return { eq: zp.eq, steps: zp.steps.map((x, i) => Object.assign(x, { pmAnim: an[i] })) }; }
     const one = P.ex ? null : oneDemo(S0, A, ans, txt, inText, sp, P); if (one) return one;      // a sum in the problem, but the mat shows numbers
     const Km = PV().placeMore(P, A); return Km ? placeDemo(S0, Km) : null;
   }
@@ -740,6 +742,68 @@
     document.head.appendChild(e);
   }
 
+  /* ---------------- steps told as a list (27 Dec; the set-ups of tk/more/base10.js): c._p is one of
+       { K: a placeDemo plan }: one number on the mat, its steps' words in say
+       { st: [{ s: words, T: trays }], end: { s, why, echo, T }, g: how many trays in each row }: trays beside each other
+     A tray: { t: its name, n: { place: how many blocks }, c: 'z' (amber: look here) or 'a' (blue: the answer), f: the words
+     under its blocks, x: { place: how many of its last blocks are taken away }, w: its width (1) } or { op: a sign between two }.
+     In the words {y:} {o:} {g:} {p:} are colored numbers, {a:} the answer, {b:} bold, {c: r: f: s:} a cube, rod, flat, big cube word */
+  const tellTk = s => esc(s).replace(/\{([yogpabcrfs]):([^}]*)\}/g, (_, c, t) => c === 'b' ? `<b>${t}</b>` : 'crfs'.includes(c) ? `<span class="dm-p b10-w k${'crfs'.indexOf(c)}">${t}</span>` : `<span class="dm-${c}">${t}</span>`).replace(/\|/g, '<br>');
+  function toldDemo(ctx, T) {
+    const S0 = JSON.parse(ctx.start), E = TK.EQ, fin = o => tellTk(o.s) + E.end(tellTk(o.why), tellTk(o.echo)), eq = T.eq ? d => T.eq.map(([c, x]) => c === 'a' ? E.a(x, d) : c === 'g' ? E.g(x) : c === 'w' ? `<span class="eq-w">${esc(x)}</span>` : `<span class="eq-op">${esc(x)}</span>`).join('') : null;
+    if (T.K) {
+      const K = Object.assign({}, T.K, { eq, steps: T.K.steps.map(d => Object.assign({}, d, { say: d.why ? fin(d) : tellTk(d.s) })) }), pl = placeDemo(S0, K); if (!pl) return null;
+      TK.hand.counts(pl.steps, S0, BA, { ones: 'blocks', given: T.make ? SP('y', T.make) : undefined }); return Object.assign(pl, { steps: pl.steps.map((st, i) => Object.assign(st, { anim: moveBlocks(i) })) });
+    }
+    const L = T.st.concat(T.end), big = L.reduce((a, o) => o.T.length > a.length ? o.T : a, []), all = L.flatMap(o => o.T);
+    const mx = big.map((t, i) => t.op ? { op: 1 } : { w: t.w || 1, n: L.reduce((m, o) => { const n = (o.T[i] || {}).n || {}; Object.keys(n).forEach(e => { m[e] = Math.max(m[e] || 0, n[e]); }); return m; }, {}) });
+    const B = { mx, g: T.g || null, off: T.off || 0, hd: all.some(t => t.t) ? 1 : 0, ft: all.some(t => t.f) ? 1 : 0 };
+    return { eq, steps: L.map((o, i) => ({ say: o.why ? fin(o) : tellTk(o.s), hi: [], run: S => { S.tl = Object.assign({ T: o.T }, B); }, anim: tellAnim(i ? L[i - 1].T : null) })) };
+  }
+  // the blocks of one tray in a room of w by h: the biggest small cube (u), and how many of each block in a line
+  const TG = (k, u) => k < 2 ? Math.max(1.5, u * 0.28) : Math.max(3, u * 0.55), TS2 = k => k === 0 ? [1, 1] : k === 1 ? [1, 10] : k === 2 ? [10, 10] : [10 + BD / U, 10 + BD / U];
+  function trayLay(n, off, w, h, u) {
+    const L = []; let W = 0;
+    for (const e of Object.keys(n).map(Number).filter(e => n[e]).sort((a, b) => b - a)) {
+      const k = clamp(e + off, 0, 3), m = n[e], [bw, bh] = TS2(k), gp = TG(k, u), P = k === 0 ? (m > 25 ? [10] : [5]) : k === 1 ? (m > 10 ? [10, 20] : m > 5 ? [5, 10] : [5]) : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]; let best = null;
+      for (const p of P) { if (k > 1 && p > m) break; const c = Math.min(p, m), r = Math.ceil(m / p), ww = c * bw * u + (c - 1) * gp + (k < 2 && c > 5 ? gp : 0), hh = r * bh * u + (r - 1) * gp + (k === 0 ? Math.floor((r - 1) / 2) * gp : 0); if (hh <= h + 0.01 && (!best || ww < best.w)) best = { e, k, p, w: ww, h: hh, gp, bw, bh }; }
+      if (!best) return null; L.push(best); W += best.w;
+    }
+    W += Math.max(0, L.length - 1) * Math.max(6, u * 1.1); return W <= w + 0.01 ? { L, W, sp: Math.max(6, u * 1.1) } : null;
+  }
+  const trayU = (n, off, w, h, top) => { let a = 0, b = top; if (trayLay(n, off, w, h, b)) return b; for (let i = 0; i < 16; i++) { const m = (a + b) / 2; if (trayLay(n, off, w, h, m)) a = m; else b = m; } return a; };
+  function tellDraw(ctx) {
+    const s = ctx.s, m = s.tl, rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, ok = rm.w > 40 && rm.h > 40, W = ok ? rm.w : 639, H = ok ? rm.h : 300, z = clamp(Math.min(W / 639, H / 260), 0.45, 1.7), gap = 12 * z, pd = 9 * z, hd = m.hd ? 30 * z : 4 * z, ft = m.ft ? 30 * z : 4 * z, ow = 34 * z, N = m.mx.length;
+    // the rows: given, or the ones with the biggest blocks
+    const cut = R => { const o = [], per = Math.ceil(N / R); for (let i = 0; i < N; i += per) o.push(Math.min(per, N - i)); return o; }, tryG = m.g ? [m.g] : m.mx.some(x => x.op) ? [[N]] : [1, 2, 3].filter(r => r <= N).map(cut);
+    let F = null;
+    for (const G of tryG) for (const hr of G.length === 2 && m.g ? [0.28, 0.36, 0.43, 0.5, 0.57] : [0]) {
+      const box = []; let i = 0, y = 2, u = 27 * z; const H0 = H - 4 - (G.length - 1) * gap;
+      G.forEach((c, r) => { const R = m.mx.slice(i, i + c), h = hr ? H0 * (r ? 1 - hr : hr) : H0 / G.length, wt = R.reduce((a, x) => a + (x.op ? 0 : x.w), 0), full = W - 4 - (c - 1) * gap - R.filter(x => x.op).length * ow; let x = 2; const most = Math.min(full / wt, (G.length > 1 && G[0] !== G[1] && c > 1) ? 1e9 : 1e9); R.forEach(t => { const w = t.op ? ow : most * t.w; box.push([x, y, w, h]); if (!t.op) u = Math.min(u, trayU(t.n, m.off, w - 2 * pd, h - hd - ft - pd, u)); x += w + gap; }); y += h + gap; i += c; });
+      if (!F || u > F.u * 1.02) F = { u, box };
+    }
+    const u = F.u; let g = '';
+    const txt = (X, Y, t, w, f, c) => { t = String(t); f = Math.min(f, w / (Math.max(1, t.length) * 0.56)); return T(X, Y, t, f, c); };
+    m.T.forEach((t, i) => {
+      const [x, y, w, h] = F.box[i]; if (t.op) { g += T(x + w / 2, y + h / 2, t.op, 34 * z, t.c === 'a' ? 'b10-anst' : 't-ink'); return; }
+      g += `<rect class="b10-sc${t.c === 'z' ? ' z' : t.c === 'a' ? ' ans' : ''}" data-tr="${i}" x="${x}" y="${y}" width="${w}" height="${h}" rx="${10 * z}"/>`;
+      if (t.t) g += txt(x + w / 2, y + hd / 2 + 2 * z, t.t, w - 10 * z, 21 * z, t.c === 'a' ? 'b10-anst' : 't-ink');
+      if (t.f) g += txt(x + w / 2, y + h - ft / 2, t.f, w - 10 * z, 20 * z, t.c === 'a' ? 'b10-anst' : 't-ink');
+      const y0 = y + hd, h0 = h - hd - ft, Q = trayLay(m.mx[i].n, m.off, 1e9, h0, u); if (!Q) return; let bx = x + (w - Q.W) / 2;
+      Q.L.forEach(q => { const n = (t.n || {})[q.e] || 0, out = (t.x || {})[q.e] || 0;
+        for (let j = 0; j < n; j++) { const c = j % q.p, r = Math.floor(j / q.p), px = bx + c * (q.bw * u + q.gp) + (q.k < 2 && c > 4 ? q.gp : 0), py = y0 + (h0 - q.h) / 2 + r * (q.bh * u + q.gp) + (q.k === 0 ? Math.floor(r / 2) * q.gp : 0); g += sumItem({ q: 'b', k: q.k, x: px, y: py, u, o: 1, left: j >= n - out }).replace('<g ', `<g data-tb="${i}_${q.e}_${j}" `); }
+        bx += q.w + Q.sp; });
+    });
+    ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Base-ten blocks: ${esc(m.T.filter(t => t.t).map(t => t.t).join(', '))}"><g class="b10-sum">${g}</g></svg>`; size(ctx, W, H); s.fresh = [];
+  }
+  // what is new in this step comes in one at a time; nothing new: the tray to look at is ringed
+  const tellAnim = was => ctx => {
+    const Mo = window.AwsajMotion, svg = ctx.v.box.querySelector('svg'), m = ctx.s.tl; if (!Mo || !svg || !m) return null; const q = Mo.seq(svg), had = (i, e) => ((((was || [])[i] || {}).n) || {})[e] || 0;
+    const nw = [...svg.querySelectorAll('[data-tb]')].filter(b => { const [i, e, j] = b.dataset.tb.split('_').map(Number); return j >= had(i, e); });
+    if (nw.length) q.appear(nw, { gap: Math.min(200, 1400 / nw.length) }); else { const L = m.T.map((t, i) => t.c ? svg.querySelector(`[data-tr="${i}"]`) : null).filter(Boolean); if (L.length) q.ring(L, { gap: 450, pad: -3, sw: 6 }); }
+    return q.play();
+  };
+
   /* ---------------- the tool */
   const def = {
     key: 'base10', title: 'Base-ten blocks', icon: '🧱', place: 'split', kit: 'Place value', headH: 0, winId: 'p-base10', fluid: 'both', ctrlAt: 'side',
@@ -748,6 +812,7 @@
     swatches: [['#f2d39b', 'Wood']].concat(TK.util.COLORS),
     // 248 + 376 = with only 248 (or other numbers) loaded: both numbers, the sum's sign
     fromSum(c, ex) {
+      if (c._p) return null;
       if (c.a != null && c.b != null && (c.op === '+' || c.op === '-')) return null;      // the set-up has its own sum ("2 + 5 = 7" is a line of the column work): fromProb decides
       if (ex.a == null || ex.b == null) return null;           // a missing number: fromProb finds it
       if ((ex.op !== '+' && ex.op !== '-') || !(ex.a >= 0 && ex.b >= 0) || ex.a >= 1e4 || ex.b >= 1e4 || (ex.op === '-' && ex.b > ex.a)) return null;
@@ -757,7 +822,7 @@
     },
     // the problem's own numbers: a missing part (60 + ? = 100 is 100 − 60), 3/10 + 4/100 in blocks, both numbers of a comparison
     fromProb(c, P) {
-      if (!c || !P || !PV() || c.start || c.ask || c.words || /missing digits?/i.test(String((P && P.text) || ''))) return null;
+      if (!c || c._p || !P || !PV() || c.start || c.ask || c.words || /missing digits?/i.test(String((P && P.text) || ''))) return null;
       const n = x => { const D = digitsOf(x); return D ? +String(x).replace(/[,\s]/g, '') : null; }, a = n(c.a), t = String(P.text || ''), two0 = c.op === '+' || c.op === '-';
       if (a == null && !isQ(c.a)) return null;
       const fits = L => { const D = L.map(x => digitsOf(String(x))); if (D.some(d => !d || d.dp > 3)) return false; const dp = Math.max(...D.map(d => d.dp)); return Math.max(...D.map(d => d.hi)) <= (dp > 2 ? 0 : dp ? 1 : 3); };
@@ -842,6 +907,7 @@
     summary: ctx => { const s = ctx.s; return { op: s.op, off: s.off, places: exps(s), rows: [0, 1].map(r => Object.fromEntries(exps(s).map(e => [e, N(s, r, e)]))), value: [rowU(s, 0), two(s) ? rowU(s, 1) : null].map(u => u == null ? null : fmtU(s, u)), a: fmtU(s, s.aU), b: s.bU == null ? null : fmtU(s, s.bU), steps: s.log.length, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
       roomStyle(); const { s, v } = ctx; if (s.pm && PV().shareDraw(ctx, flatBlock)) { const w0 = ctx.root.querySelector(':scope > .b10-wside'); if (w0) w0.remove(); return; }
+      if (s.tl) { endTween(ctx); ctx._sv = null; tellDraw(ctx); const w0 = ctx.root.querySelector(':scope > .b10-wside'); if (w0) w0.remove(); return; }
        s.cmpE = s.op === 'show' && two(s) ? exps(s).find(x => N(s, 0, x) !== N(s, 1, x)) : null;
       if (sumOn(ctx)) { sumDraw(ctx); const w0 = ctx.root.querySelector(':scope > .b10-wside'); if (w0) w0.remove(); return; }
       endTween(ctx); ctx._sv = null; fitRoom(ctx);
