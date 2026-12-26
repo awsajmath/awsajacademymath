@@ -72,7 +72,7 @@ function judge(p, tool) {
   if (/\bdraw\b/i.test(p.words || p.text || '')) core = core.replace(/^((?:QR \d+)?(?: and )?(?:\d+ dh)?): .*\+.*$/, '$1').replace(/^(\d+:\d\d)\. (?:Short|Long) hand.*$/i, '$1').replace(/\bbar from 0 to\b/i, 'bar to');
   // "9 ones, 0 tenths and 4 hundredths": an empty place need not be said when the whole number is
   if (/\b0 (?:ones|tens|hundreds|tenths|hundredths)\b/.test(core) && given.length === 1 && has(E, given[0])) core = core.replace(/\b0 (?:ones|tens|hundreds|tenths|hundredths)\b,?/g, ' ');
-  const open = /\b(?:e\.g\.|for example|any |such as|answers? (?:may|can|will)|sample|more than one (?:answer|way)|one way:)/i.test(key0), v = key0.match(VERDICT);
+  const open = /\b(?:e\.g\.|for example|any |such as|answers? (?:may|can|will)|sample|more than one (?:answer|way)|one way:)/i.test(key0) || /\bfind (?:\d|two|three) (?:different |more )?(?:ways|numbers|totals|amounts|answers|pairs)\b/i.test(p.words || p.text || '') || /^check:|\balso works?\b|\bdo(?:es)? not (?:work|fit|count)\b/i.test(key0), v = key0.match(VERDICT);
   // what each sum of the key comes to
   const sums = [...core.replace(/(\d),(?=\d{3}\b)/g, '$1').matchAll(/[+−×÷*x][^=.;·]*?=\s*(?:QR\s*)?((?:\d+ )?\d+\/\d+|\d+(?:\.\d+)?)(?![\d/]|\s*[+−×÷])/g)].map(m => asked(m[1])[0]);
   const say = L => [...new Set(L)].map(x => String(+x.toFixed(4))).join(', ');

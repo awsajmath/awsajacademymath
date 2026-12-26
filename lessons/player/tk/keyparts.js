@@ -49,7 +49,8 @@
       return L.length > 1 && L.length < 6 ? L : null;
     },
     // the one sum of the key ("34 − 17 = 17 green"), for a tool that never says its answer
-    Q => { const L = all(Q.K.replace(/QR\s*/g, ''), NB + '(' + X + ')\\s*=\\s*(' + N + ')(?!\\s*[+−×÷/])').filter(k => near(val(k[1]), num(k[2]))); return L.length === 1 && /[a-z]{3}/i.test(Q.W) ? [sum(L[0][1].trim(), '', { one: 1 })] : null; },
+    Q => { const L = all(Q.K.replace(/QR\s*/g, ''), NB + '(' + X + ')\\s*=\\s*(' + N + ')(?!\\s*[+−×÷/])').filter(k => near(val(k[1]), num(k[2]))); const k0 = L.length && nums(Q.K.replace(/QR\s*/g, ''))[0];      // (not a sum on the way: "33. 7 + 6 = 13: write 3 ones")
+      return L.length === 1 && (Q.K.match(/=/g) || []).length < 2 && (Q.K.replace(/QR\s*/g, '').trim().startsWith(L[0][0]) || near(k0, val(L[0][1]))) && /[a-z]{3}/i.test(Q.W) ? [sum(L[0][1].trim(), '', { one: 1 })] : null; },
     // "Write the numbers the arrows point to.  72 and 78"   "15; 18"   "A = 22, B = 17, C = 26. 17, 22, 26"   "41 > 37"
     Q => {
       if (!READ.test(Q.k) || /[+−×÷]/.test(Q.K)) return null; const K = core(Q.K).trim();
@@ -58,7 +59,7 @@
       const C = K.match(new RegExp('^(' + N + ')\\s*([<>=])\\s*(' + N + ')\\.?$')); if (C) return [show(num(C[1])), show(num(C[3]), `So ${C[1]} ${B(C[2])} ${C[3]}.`)];
       const O = K.match(/^((?:[A-D] = \d+,? ?)+)\. ([\d, ]+)$/); if (O) { const L = nums(O[1]); return L.map((v, i) => show(v, i === L.length - 1 ? `In order: ${B(O[2].trim())}.` : '')); }
       if (!/^[\d,.\s]+(?:(?:and|;|·)[\d,.\s]+)+$/.test(K) || /count|next|missing|before|after/i.test(Q.W) || /[+−×÷]/.test(Q.W)) return null;
-      return K.split(/\s*(?:and|;|·)\s*/).map(t => show(num(t)));
+      return K.replace(/\.$/, '').split(/\s*(?:and|;|·)\s*|,\s+/).filter(Boolean).map(t => show(num(t)));
     },
     // pairs to compare where the key has the numbers worked out: "30 + 8 78 ..." is 38 < 78
     Q => { const P = core(Q.K).replace(/\.\s*$/, '').split(/\s*[·;]\s*|,\s+|\.\s+|\s+and\s+/).map(x => x.trim()).filter(Boolean).map(x => x.match(new RegExp('^(' + N + ')\\s*([<>=])\\s*(' + N + ')$')));
