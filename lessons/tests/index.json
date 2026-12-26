@@ -199,7 +199,7 @@
  },
  "unit_tests": {
   "about": "Lesson-focused unit assessments, every unit PK4-G5, three versions (Standard, Priority, Essential pacing), pre and post. Built by lessons/_kit/render_unit_test.py; items from real lesson problems (tests/lesson_items.py).",
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "units": [
    {
     "unit": "PK.CC.1",
@@ -2194,19 +2194,20 @@
        "K_Add_by_counting_on_within_20",
        "K_Doubles",
        "K_Subtraction_counting_back",
-       "K_Subtraction_finding_the_difference"
+       "K_Subtraction_finding_the_difference",
+       "K_Missing_number_problems"
       ],
       "files": {
        "pre": {
         "paper": "k-addition-and-subtraction-within-20/priority-pre.pdf",
         "key": "k-addition-and-subtraction-within-20/priority-pre-key.pdf",
-        "items": 5,
+        "items": 6,
         "pages": 4
        },
        "post": {
         "paper": "k-addition-and-subtraction-within-20/priority-post.pdf",
         "key": "k-addition-and-subtraction-within-20/priority-post-key.pdf",
-        "items": 5,
+        "items": 6,
         "pages": 3
        }
       }
@@ -2560,6 +2561,7 @@
        "K_Heavier_and_lighter",
        "K_Measure_mass",
        "K_Compare_mass",
+       "K_Full_and_empty",
        "K_Measure_capacity",
        "K_Compare_capacity"
       ],
@@ -2567,13 +2569,13 @@
        "pre": {
         "paper": "k-mass-and-volume/priority-pre.pdf",
         "key": "k-mass-and-volume/priority-pre-key.pdf",
-        "items": 5,
+        "items": 6,
         "pages": 4
        },
        "post": {
         "paper": "k-mass-and-volume/priority-post.pdf",
         "key": "k-mass-and-volume/priority-post-key.pdf",
-        "items": 5,
+        "items": 6,
         "pages": 3
        }
       }
@@ -2893,6 +2895,7 @@
        "G1_Add_across_a_10",
        "G1_10_more_10_less",
        "G1_Add_and_subtract_10s",
+       "G1_Add_three_1digit_numbers",
        "G1_Fact_families_addition_and_subtraction_bonds_within_20",
        "G1_Add_and_subtract_1s",
        "G1_Subtract_across_10",
@@ -2908,14 +2911,14 @@
        "pre": {
         "paper": "g1-addition-and-subtraction/essential-pre.pdf",
         "key": "g1-addition-and-subtraction/essential-pre-key.pdf",
-        "items": 11,
-        "pages": 7
+        "items": 12,
+        "pages": 9
        },
        "post": {
         "paper": "g1-addition-and-subtraction/essential-post.pdf",
         "key": "g1-addition-and-subtraction/essential-post-key.pdf",
-        "items": 11,
-        "pages": 4
+        "items": 12,
+        "pages": 5
        }
       }
      }
@@ -3687,12 +3690,12 @@
         "paper": "g2-addition-and-subtraction/standard-post.pdf",
         "key": "g2-addition-and-subtraction/standard-post-key.pdf",
         "items": 10,
-        "pages": 3
+        "pages": 4
        }
       }
      },
      "priority": {
-      "test_week": "W09",
+      "test_week": "W10",
       "lessons": [
        "G2_Add_within_20_pick_a_fast_way",
        "G2_Subtract_within_20_think_of_the_add_fact",
@@ -3707,10 +3710,12 @@
        "G2_Subtract_two_numbers_no_exchange",
        "G2_Add_two_numbers_across_a_10",
        "G2_Subtract_two_numbers_across_a_10",
+       "G2_Add_two_numbers_across_a_100",
+       "G2_Subtract_two_numbers_across_a_100",
        "G2_Add_2digit_and_3digit_numbers",
        "G2_Subtract_2digit_from_3digit",
-       "G2_Inverse_operations",
-       "G2_Add_up_to_four_two_digit_numbers"
+       "G2_Add_up_to_four_two_digit_numbers",
+       "G2_Inverse_operations"
       ],
       "files": {
        "pre": {
@@ -3723,7 +3728,7 @@
         "paper": "g2-addition-and-subtraction/priority-post.pdf",
         "key": "g2-addition-and-subtraction/priority-post-key.pdf",
         "items": 10,
-        "pages": 3
+        "pages": 4
        }
       }
      },
@@ -3757,7 +3762,7 @@
         "paper": "g2-addition-and-subtraction/essential-post.pdf",
         "key": "g2-addition-and-subtraction/essential-post-key.pdf",
         "items": 10,
-        "pages": 3
+        "pages": 4
        }
       }
      }
@@ -4578,6 +4583,7 @@
        "G1_Introduce_the_multiplication_symbol",
        "G1_Make_equal_groups_grouping",
        "G1_Make_equal_groups_sharing",
+       "G2_Link_multiplication_and_division",
        "G3_Multiply_by_10",
        "G1_The_5_and_10_times_tables",
        "G1_Divide_by_5",
@@ -4794,10 +4800,12 @@
      "priority": {
       "test_week": "W18",
       "lessons": [
-       "G3_Understand_improper_fractions",
        "G2_Understand_the_denominators_of_unit_fractions",
+       "G3_Understand_the_whole",
        "G2_Understand_the_numerators_of_non_unit_fractions",
+       "G2_Compare_and_order_unit_fractions",
        "G2_Compare_and_order_non_unit_fractions",
+       "G3_Understand_improper_fractions",
        "G3_Equivalent_fractions_on_a_number_line",
        "G3_Equivalent_fraction_families",
        "G2_Equivalent_fractions_as_bar_models"
@@ -4806,14 +4814,14 @@
        "pre": {
         "paper": "g3-fractions/priority-pre.pdf",
         "key": "g3-fractions/priority-pre-key.pdf",
-        "items": 9,
-        "pages": 4
+        "items": 12,
+        "pages": 5
        },
        "post": {
         "paper": "g3-fractions/priority-post.pdf",
         "key": "g3-fractions/priority-post-key.pdf",
-        "items": 9,
-        "pages": 3
+        "items": 12,
+        "pages": 4
        }
       }
      },
@@ -4981,20 +4989,23 @@
       "test_week": "W03",
       "lessons": [
        "G3_Add_two_4digit_numbers_one_exchange",
+       "G3_Add_two_4digit_numbers_more_than_one_exchange",
+       "G3_Subtract_two_4digit_numbers_one_exchange",
+       "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
        "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models"
       ],
       "files": {
        "pre": {
         "paper": "g3-addition-and-subtraction/priority-pre.pdf",
         "key": "g3-addition-and-subtraction/priority-pre-key.pdf",
-        "items": 4,
+        "items": 5,
         "pages": 4
        },
        "post": {
         "paper": "g3-addition-and-subtraction/priority-post.pdf",
         "key": "g3-addition-and-subtraction/priority-post-key.pdf",
-        "items": 4,
-        "pages": 2
+        "items": 5,
+        "pages": 1
        }
       }
      },
@@ -5875,22 +5886,25 @@
      "priority": {
       "test_week": "W10",
       "lessons": [
-       "G4_Divide_with_an_area_model",
+       "G4_Multiply_2digit_by_2digit_area_model",
        "G3_Multiply_2digit_by_1digit",
-       "G2_Divide_2digit_by_1digit_with_remainders"
+       "G3_Multiply_a_3_digit_number_by_a_1_digit_number",
+       "G4_Divide_with_an_area_model",
+       "G2_Divide_2digit_by_1digit_with_remainders",
+       "G3_Divide_a_3_digit_number_by_a_1_digit_number"
       ],
       "files": {
        "pre": {
         "paper": "g4-multiplication-and-division-b/priority-pre.pdf",
         "key": "g4-multiplication-and-division-b/priority-pre-key.pdf",
-        "items": 4,
-        "pages": 4
+        "items": 8,
+        "pages": 5
        },
        "post": {
         "paper": "g4-multiplication-and-division-b/priority-post.pdf",
         "key": "g4-multiplication-and-division-b/priority-post-key.pdf",
-        "items": 4,
-        "pages": 2
+        "items": 8,
+        "pages": 3
        }
       }
      },
@@ -5976,6 +5990,7 @@
      "priority": {
       "test_week": "W35",
       "lessons": [
+       "G4_Multiply_by_10_100_and_1000",
        "G4_Multiples",
        "G4_Factors",
        "G4_Prime_numbers",
@@ -5987,13 +6002,13 @@
        "pre": {
         "paper": "g4-multiplication-and-division-a/priority-pre.pdf",
         "key": "g4-multiplication-and-division-a/priority-pre-key.pdf",
-        "items": 5,
-        "pages": 5
+        "items": 6,
+        "pages": 6
        },
        "post": {
         "paper": "g4-multiplication-and-division-a/priority-post.pdf",
         "key": "g4-multiplication-and-division-a/priority-post-key.pdf",
-        "items": 5,
+        "items": 6,
         "pages": 2
        }
       }
@@ -6210,19 +6225,20 @@
      "priority": {
       "test_week": "W17",
       "lessons": [
-       "G4_Multiply_a_unit_fraction_by_an_integer"
+       "G4_Multiply_a_unit_fraction_by_an_integer",
+       "G4_Multiply_a_non_unit_fraction_by_an_integer"
       ],
       "files": {
        "pre": {
         "paper": "g4-fractions-b/priority-pre.pdf",
         "key": "g4-fractions-b/priority-pre-key.pdf",
-        "items": 3,
-        "pages": 3
+        "items": 4,
+        "pages": 4
        },
        "post": {
         "paper": "g4-fractions-b/priority-post.pdf",
         "key": "g4-fractions-b/priority-post-key.pdf",
-        "items": 3,
+        "items": 4,
         "pages": 2
        }
       }
@@ -7162,8 +7178,10 @@
        "G5_Powers_of_10_with_exponents",
        "G4_Add_decimals_with_the_same_number_of_decimal_places",
        "G4_Subtract_decimals_with_the_same_number_of_decimal_places",
+       "G5_Multiply_decimals_by_integers",
        "G5_Multiply_decimals_by_decimals",
        "G5_Add_and_subtract_decimals",
+       "G5_Divide_decimals_by_integers",
        "G5_Divide_by_a_decimal"
       ],
       "files": {
@@ -7367,7 +7385,8 @@
        "G5_Add_and_subtract_simple_fractions",
        "G5_Add_and_subtract_any_two_fractions",
        "G5_Add_mixed_numbers",
-       "G5_Subtract_mixed_numbers"
+       "G5_Subtract_mixed_numbers",
+       "G5_Multi_step_problems"
       ],
       "files": {
        "pre": {

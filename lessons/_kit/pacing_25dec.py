@@ -18,7 +18,7 @@
    copies make room. Grade 3 and 4 Essential change with their must-teach lists.
 4. Must-teach list for Grade 3 Essential (Tim's card, "Yes, use this list"): 11 first steps come back from Standard, 7 later
    ones go, 7 move. Base Ten gets its strand and unit tests, and a unit's tests come before its first lesson.
-Safe to run again. even_pacing.py must not be run after it: it would trim the 4 lessons again.
+Safe to run again until pacing_priority.py has run; after that it stops, and changes go there. even_pacing.py must not be run after it: it would trim the 4 lessons again.
 """
 import base64, copy, gzip, json, os, sys
 
@@ -371,13 +371,9 @@ def not_a_review(P, log):
                     seen.add(s['n'])
 
 
-def main():
-    dry = '--dry' in sys.argv
-    text = open(L.SITE, encoding='utf-8').read(); m, D = L.load_site(text)
-    log = []; P = D['PACING']
-    g1_essential(P, log); first_steps_first(P, log); must_teach(P, log); not_a_review(P, log)
-    print(len(log), 'changes'); print('\n'.join('  ' + x for x in log))
-    if dry or not log: return
+def save(text, m, D):
+    """Write the calendar: index.html, its copy pacing.json, and schedule.json."""
+    P = D['PACING']
     Pj = json.load(open(L.PJ, encoding='utf-8'))
     for g in P['grades']: Pj['grades'][g] = json.loads(json.dumps(P['grades'][g]))      # the copy follows the site
     blob = base64.b64encode(gzip.compress(json.dumps(D, ensure_ascii=False, separators=(',', ':')).encode('utf-8'), 9, mtime=0)).decode()
@@ -385,6 +381,18 @@ def main():
     json.dump(Pj, open(L.PJ, 'w', encoding='utf-8'), ensure_ascii=False)
     import spaced
     json.dump(spaced.build_schedule(L.PJ), open(spaced.SCHEDULE, 'w', encoding='utf-8'), indent=0, ensure_ascii=False)
+
+
+def main():
+    dry = '--dry' in sys.argv
+    text = open(L.SITE, encoding='utf-8').read(); m, D = L.load_site(text)
+    log = []; P = D['PACING']
+    if any(s.get('ad') for G in P['grades'].values() for w in G['weeks'] for t in w['t'].values() for s in t.get('st', [])):
+        sys.exit('The lessons of pacing_priority.py are in the calendar, so this script is finished: change the weeks there.')
+    g1_essential(P, log); first_steps_first(P, log); must_teach(P, log); not_a_review(P, log)
+    print(len(log), 'changes'); print('\n'.join('  ' + x for x in log))
+    if dry or not log: return
+    save(text, m, D)
 
 
 if __name__ == '__main__':
