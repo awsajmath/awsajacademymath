@@ -1,0 +1,115 @@
+{
+ "id": "G5_Primes_to_100",
+ "module": "g5_primes_to_100",
+ "gap": "The Exit asks if a number past 30 is prime. No I Do shows how to test it.",
+ "new": {
+  "ido-2": {
+   "like": "exit-0",
+   "item": "dict(prompt=\"Is 53 prime? Circle. Explain.\", work=yes_no() + AN(S(\"53 has □ factors: □ and □.\"), \"2\", \"1\", \"53\"), a=\"Yes. Its only factors are 1 and 53.\")",
+   "g": {
+    "intro": "In this problem we test if 53 is prime.",
+    "teach": "Test the small primes: 2, 3, 5 and 7. If none is a factor, the number is prime.",
+    "how": [
+     "÷ 2: 53 is odd. No.",
+     "÷ 3: 5 + 3 = 8. No. ÷ 5: it ends in 3. No.",
+     "÷ 7: 7 × 7 = 49, 4 left over. No.",
+     "Stop: 53 has only 1 and 53. Prime."
+    ],
+    "say": "I *test* 2, 3, 5 and 7. / None is a factor. | 53 has [2] factors: / [1] and [53]. It is [prime].",
+    "tier": "Smaller: test 11 with 2 and 3 first.",
+    "watch": "Saying prime because 53 is odd. Response: “51 is odd too: 51 = 3 × 17. Test it.”",
+    "concrete": [
+     "Take 53 counters. Make rows of 2, 3, 5, then 7.",
+     "Each time some are left over.",
+     "Only 1 row of 53 works: prime."
+    ],
+    "visual": [
+     "Write ÷ 2, ÷ 3, ÷ 5, ÷ 7.",
+     "Write an X under each one that does not work.",
+     "No factor: write 1 and 53."
+    ],
+    "words": "Test the small primes. Is there a factor?",
+    "best": [
+     {
+      "k": "factorpairs",
+      "n": 53
+     },
+     {
+      "k": "column",
+      "op": "÷",
+      "a": "53",
+      "b": "3",
+      "mode": "steps"
+     },
+     {
+      "k": "hundred",
+      "shade": [
+       53
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I do not guess. I test 2, 3, 5 and 7.",
+    "ask": "Which numbers do we test?",
+    "right": "2, 3, 5 and 7. None is a factor, so 53 is prime.",
+    "mistake": "Says prime because 53 is odd, with no test."
+   },
+   "steps": {
+    "goal": "We decide: is 53 prime?",
+    "steps": [
+     "Go in order. Start at 1: 1 × 53 = 53.",
+     "2 and 3 do not work. 53 is odd. Its digit sum is 8.",
+     "5 and 7 do not work. 53 ends in 3, and 7 sevens are 49.",
+     "So circle Yes. 53 has 2 factors: 1 and 53."
+    ],
+    "why": "We stop at 7. The next prime is 11, and 11 × 11 is past 53.",
+    "say": [
+     "Test 2, 3, 5 and 7.",
+     "None is a factor.",
+     "53 is prime."
+    ],
+    "answer": "Yes. 53 has 2 factors: 1 and 53.",
+    "pic": {
+     "make": [
+      [
+       "Take 53 counters. Make rows of 5. Are any left over?",
+       {
+        "k": "arr",
+        "r": 11,
+        "c": 5,
+        "on": 53
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Test the small primes in order. Is one of them a factor of 53?",
+       {
+        "k": "tab",
+        "head": [
+         "÷ 2",
+         "÷ 3",
+         "÷ 5",
+         "÷ 7"
+        ],
+        "rows": [
+         [
+          "?",
+          "?",
+          "?",
+          "?"
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "materials": "53 counters, 1 hundred square",
+   "pick": [
+    0
+   ]
+  }
+ }
+}

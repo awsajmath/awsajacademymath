@@ -1,0 +1,469 @@
+{
+ "id": "G5_Common_factors",
+ "module": "g5_common_factors",
+ "gap": "Students already see the factors of 24 in We Do 1 and the factors of 30 in We Do 2.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"List all the factors of 28.\", work=AN(S(\"□ □ □ □ □ □\"), \"1\", \"2\", \"4\", \"7\", \"14\", \"28\"), a=\"1, 2, 4, 7, 14, 28\")",
+   "g": {
+    "intro": "In this problem we list all the factors of 28.",
+    "teach": "Factors come in pairs: 1 × 28, 2 × 14, 4 × 7.",
+    "how": [
+     "Go in order from 1: 1 × 28, 2 × 14.",
+     "3 does not work. 4 × 7 = 28.",
+     "5 and 6 do not work. 7 is in a pair already. Stop.",
+     "Write them in order: 1, 2, 4, 7, 14, 28."
+    ],
+    "say": "*Factors* come in pairs. / [1 × 28], [2 × 14], [4 × 7]. | The factors of 28 are / [1, 2, 4], [7, 14] and [28].",
+    "tier": "Smaller: list the factors of 14 first (1, 2, 7, 14).",
+    "watch": "Missing 4 and 7. Response: “Go in order. Does 4 go into 28?”",
+    "concrete": [
+     "Take 28 counters.",
+     "Make every array: 1 by 28, 2 by 14, 4 by 7."
+    ],
+    "visual": [
+     "Draw a factor rainbow: 1 to 28, 2 to 14, 4 to 7.",
+     "Write the list in order."
+    ],
+    "words": "Go in order. Stop when the pairs meet.",
+    "best": [
+     {
+      "k": "factorpairs",
+      "n": 28
+     },
+     {
+      "k": "array",
+      "rows": 4,
+      "cols": 7,
+      "showTotal": true
+     },
+     {
+      "k": "multchart",
+      "col": 7,
+      "hit": [
+       4,
+       7
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "ask": "What are all the factors of 28?",
+    "right": "1: 1, 2, 4, 7, 14, 28 · 2: 42: 1, 2, 3, 6, 7, 14, 21, 42. Common: 1, 2, 7, 14.",
+    "mistake": "Writes 1, 2, 14, 28 for 1: misses the pair 4 × 7."
+   },
+   "steps": {
+    "goal": "We find: all the factors of 28.",
+    "steps": [
+     "Go in order. Start at 1: 1 × 28 = 28.",
+     "Try 2: 2 × 14 = 28.",
+     "3 does not work. Try 4: 4 × 7 = 28.",
+     "5 and 6 do not work. 7 is in a pair already. Stop.",
+     "So the factors of 28 are 1, 2, 4, 7, 14 and 28."
+    ],
+    "why": "1 × 28, 2 × 14 and 4 × 7 each make 28. Every other number leaves a remainder.",
+    "say": [
+     "Go in order from 1.",
+     "Stop when the pairs repeat.",
+     "28 has 6 factors."
+    ],
+    "answer": "The factors of 28 are 1, 2, 4, 7, 14 and 28.",
+    "keep": [
+     [
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 28,
+       "as": "sq"
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "1 × 28",
+         "b",
+         30
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 2,
+       "c": 14,
+       "as": "sq"
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "1 × 28,   2 × 14",
+         "b",
+         30
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 4,
+       "c": 7,
+       "as": "sq"
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "1 × 28,   2 × 14,   4 × 7",
+         "b",
+         30
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "cards",
+       "items": [
+        "1 × 28",
+        "2 × 14",
+        "4 × 7"
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "5, 6 ✗",
+         30
+        ],
+        [
+         "eq",
+         "7 × 4 = 28: in a pair already",
+         30
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "cards",
+       "items": [
+        "1 × 28",
+        "2 × 14",
+        "4 × 7"
+       ],
+       "h": 200
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "{b:1, 2, 4, 7, 14, 28}",
+         36
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "line": "1, 2, 4, 7, 14, 28: finds all the factor pairs in order.",
+   "materials": "28 counters"
+  },
+  "exit-1": {
+   "item": "dict(OLD, prompt=\"What are the common factors of 28 and 42?\", work=AN(S(\"Common: □ □ □ □\"), \"1\", \"2\", \"7\", \"14\"), a=\"42: 1, 2, 3, 6, 7, 14, 21, 42. Common: 1, 2, 7, 14.\")",
+   "g": {
+    "intro": "In this problem we find the common factors of 28 and 42.",
+    "teach": "A common factor is in both lists. 28 and 42 share 1, 2, 7 and 14.",
+    "how": [
+     "Factors of 28: 1, 2, 4, 7, 14, 28.",
+     "Factors of 42: 1, 2, 3, 6, 7, 14, 21, 42.",
+     "Ring the numbers in both lists: 1, 2, 7, 14."
+    ],
+    "say": "A *common factor* is a factor / of both numbers. | The common factors of 28 and 42 / are [1, 2, 7] and [14].",
+    "tier": "Smaller: the common factors of 14 and 21 first (1 and 7).",
+    "watch": "Writing 4 or 3 as common. Response: “Is it in both lists?”",
+    "concrete": [
+     "Take 28 counters. Make every array.",
+     "Do the same with 42 counters.",
+     "Put a cube on each number in both lists: 1, 2, 7, 14."
+    ],
+    "visual": [
+     "Write the factors of 28 in order.",
+     "Write the factors of 42 under them.",
+     "Ring the numbers in both rows."
+    ],
+    "words": "Which numbers are in both lists?",
+    "best": [
+     {
+      "k": "venn",
+      "rules": [
+       "factor of 28",
+       "factor of 42"
+      ],
+      "items": [
+       1,
+       2,
+       3,
+       4,
+       6,
+       7,
+       14,
+       21,
+       28,
+       42
+      ],
+      "type": "venn"
+     },
+     {
+      "k": "factorpairs",
+      "n": 42
+     },
+     {
+      "k": "array",
+      "rows": 6,
+      "cols": 7,
+      "showTotal": true
+     }
+    ]
+   },
+   "steps": {
+    "goal": "We find: the common factors of 28 and 42.",
+    "steps": [
+     "The factors of 28 are 1, 2, 4, 7, 14, 28.",
+     "The factors of 42 are 1, 2, 3, 6, 7, 14, 21, 42.",
+     "Ring each number that is in both lists.",
+     "So the common factors of 28 and 42 are 1, 2, 7 and 14."
+    ],
+    "why": "1, 2, 7 and 14 divide both 28 and 42 with no remainder.",
+    "say": [
+     "A common factor divides both.",
+     "Ring the ones in both lists.",
+     "Common factors: 1, 2, 7 and 14."
+    ],
+    "answer": "The common factors of 28 and 42 are 1, 2, 7 and 14.",
+    "keep": [
+     {
+      "k": "tab",
+      "rows": [
+       [
+        "28",
+        "1",
+        "2",
+        "",
+        "4",
+        "",
+        "7",
+        "14",
+        "",
+        "28",
+        ""
+       ],
+       [
+        "42",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+       ]
+      ],
+      "first": true,
+      "ring": []
+     },
+     {
+      "k": "tab",
+      "rows": [
+       [
+        "28",
+        "1",
+        "2",
+        "",
+        "4",
+        "",
+        "7",
+        "14",
+        "",
+        "28",
+        ""
+       ],
+       [
+        "42",
+        "1",
+        "2",
+        "3",
+        "",
+        "6",
+        "7",
+        "14",
+        "21",
+        "",
+        "42"
+       ]
+      ],
+      "first": true,
+      "ring": []
+     },
+     {
+      "k": "tab",
+      "rows": [
+       [
+        "28",
+        "1",
+        "2",
+        "",
+        "4",
+        "",
+        "7",
+        "14",
+        "",
+        "28",
+        ""
+       ],
+       [
+        "42",
+        "1",
+        "2",
+        "3",
+        "",
+        "6",
+        "7",
+        "14",
+        "21",
+        "",
+        "42"
+       ]
+      ],
+      "first": true,
+      "ring": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        0,
+        6
+       ],
+       [
+        1,
+        6
+       ],
+       [
+        0,
+        7
+       ],
+       [
+        1,
+        7
+       ]
+      ]
+     },
+     [
+      {
+       "k": "tab",
+       "rows": [
+        [
+         "28",
+         "1",
+         "2",
+         "",
+         "4",
+         "",
+         "7",
+         "14",
+         "",
+         "28",
+         ""
+        ],
+        [
+         "42",
+         "1",
+         "2",
+         "3",
+         "",
+         "6",
+         "7",
+         "14",
+         "21",
+         "",
+         "42"
+        ]
+       ],
+       "first": true,
+       "ring": [
+        [
+         0,
+         1
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         0,
+         6
+        ],
+        [
+         1,
+         6
+        ],
+        [
+         0,
+         7
+        ],
+        [
+         1,
+         7
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "both: {b:1, 2, 7, 14}",
+         38
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "line": "1, 2, 7, 14: lists both numbers and finds the factors in both.",
+   "materials": "42 counters, 4 cubes"
+  }
+ }
+}

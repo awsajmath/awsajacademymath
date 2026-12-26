@@ -1,0 +1,312 @@
+{
+ "id": "K_Addition_problems",
+ "module": "k_addition_problems",
+ "gap": "We Do 4 asked how many more, in 2 steps. That is not the goal and no I Do shows it.",
+ "new": {
+  "wedo-3": {
+   "item": "dict(wide=True, prompt=\"Khadija has 3 shells. Khadija finds 6 more. How many now?\", svg=nline(start=3, circles=(3,)), work=AN(st(\"shells\"), \"3\", \"6\", \"9\"), a=\"3 + 6 = 9. 9 shells now\", notes=\"READ the story twice. Finger on 3. Students draw 6 jumps. Land on 9.\")",
+   "g": {
+    "intro": "In this problem Khadija finds more shells. We add on a number line.",
+    "teach": "6 more come, so we add. Start at 3 and jump 6.",
+    "how": [
+     "Put a finger on 3.",
+     "Jump 6 times. Count each jump.",
+     "Land on 9.",
+     "Write 3 + 6 = 9."
+    ],
+    "say": "*More* come, so I add. | 3 + 6 = [9]. / [9] shells now.",
+    "tier": "3 shells and 1 more first.",
+    "watch": "Writing 8 (counts the 3 as a jump). Response: “3 is the start. The first jump goes to 4.”",
+    "concrete": [
+     "Put 3 cubes for the shells.",
+     "Put 6 more cubes.",
+     "Count all the cubes: 9."
+    ],
+    "visual": [
+     "Circle 3 on the number line.",
+     "Draw 6 jumps to the right.",
+     "Read the number you land on: 9."
+    ],
+    "words": "Start at 3. Jump 6. Where do we land?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 10,
+      "jumps": [
+       [
+        3,
+        4,
+        ""
+       ],
+       [
+        4,
+        5,
+        ""
+       ],
+       [
+        5,
+        6,
+        ""
+       ],
+       [
+        6,
+        7,
+        ""
+       ],
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ]
+      ]
+     },
+     {
+      "k": "tenframe",
+      "count": 3,
+      "count2": 6
+     },
+     {
+      "k": "partwhole",
+      "whole": "?",
+      "parts": [
+       3,
+       6
+      ],
+      "answer": 9
+     }
+    ]
+   },
+   "g3": {
+    "say": "More shells come, so we add.",
+    "ask": "How many shells now?",
+    "right": "3 + 6 = 9. 9 shells now",
+    "mistake": "Writes 8: counts the 3 as a jump."
+   },
+   "steps": {
+    "goal": "We find: how many shells Khadija has now.",
+    "steps": [
+     "Read it two times. Khadija has 3. Then 6 more.",
+     "Draw a bar. The parts are 3 and 6.",
+     "Start at 3. Jump 6 times.",
+     "So 3 + 6 = 9. Khadija has 9 shells now."
+    ],
+    "why": "More shells come, so we add the parts.",
+    "say": [
+     "The parts are 3 and 6.",
+     "3 + 6 = 9.",
+     "Khadija has 9 shells now."
+    ],
+    "answer": "3 + 6 = 9 shells.",
+    "keep": [
+     {
+      "k": "story",
+      "nums": [
+       "3 shells",
+       "6 more"
+      ],
+      "q": "How many now?"
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           3,
+           "3",
+           "r"
+          ],
+          [
+           6,
+           "6",
+           "b"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "3 + 6 = [?]",
+         38
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M163,66 Q183,22 203,66",
+        "r"
+       ],
+       [
+        "path",
+        "M209,66 Q229,22 249,66",
+        "r"
+       ],
+       [
+        "path",
+        "M255,66 Q275,22 295,66",
+        "r"
+       ],
+       [
+        "path",
+        "M301,66 Q321,22 341,66",
+        "r"
+       ],
+       [
+        "path",
+        "M347,66 Q367,22 387,66",
+        "r"
+       ],
+       [
+        "path",
+        "M393,66 Q413,22 433,66",
+        "r"
+       ],
+       [
+        "t",
+        183,
+        28,
+        "1",
+        "r",
+        22
+       ],
+       [
+        "t",
+        229,
+        28,
+        "2",
+        "r",
+        22
+       ],
+       [
+        "t",
+        275,
+        28,
+        "3",
+        "r",
+        22
+       ],
+       [
+        "t",
+        321,
+        28,
+        "4",
+        "r",
+        22
+       ],
+       [
+        "t",
+        367,
+        28,
+        "5",
+        "r",
+        22
+       ],
+       [
+        "t",
+        413,
+        28,
+        "6",
+        "r",
+        22
+       ]
+      ],
+      "crop": [
+       0,
+       -12,
+       504,
+       156
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           3,
+           "3",
+           "r"
+          ],
+          [
+           6,
+           "6",
+           "b"
+          ]
+         ],
+         "top": "9"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "3 + 6 = {b:9}",
+         38
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "materials": "9 cubes, 1 number line",
+   "show": [
+    "3",
+    "6",
+    "9"
+   ],
+   "draw": [
+    [
+     "path",
+     "M163,66 Q183,22 203,66",
+     "r"
+    ],
+    [
+     "path",
+     "M209,66 Q229,22 249,66",
+     "r"
+    ],
+    [
+     "path",
+     "M255,66 Q275,22 295,66",
+     "r"
+    ],
+    [
+     "path",
+     "M301,66 Q321,22 341,66",
+     "r"
+    ],
+    [
+     "path",
+     "M347,66 Q367,22 387,66",
+     "r"
+    ],
+    [
+     "path",
+     "M393,66 Q413,22 433,66",
+     "r"
+    ]
+   ]
+  }
+ }
+}

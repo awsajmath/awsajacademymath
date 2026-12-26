@@ -35,7 +35,7 @@ def data():
 
 
 def idx(q): return int(q.split('-')[1])
-def of(L, q): return L['exit' if q.startswith('exit') else 'youdo'][idx(q)]
+def of(L, q): return L[q.split('-')[0]][idx(q)]
 
 
 def sub(v, d):
@@ -148,7 +148,7 @@ def change(lessons, main=None):
         m = main if d['module'] == 'lessons' else sys.modules.get('defs.' + d['module'])
         if L is None or m is None or L.get('_exit_match'): continue
         L['_exit_match'] = True
-        ns = m if isinstance(m, dict) else vars(m); Y = L['youdo']; was = {'youdo': list(Y), 'exit': list(L['exit'])}
+        ns = m if isinstance(m, dict) else vars(m); Y = L['youdo']; was = {k: list(L[k]) for k in ('ido', 'wedo', 'youdo', 'exit')}
         for a, b in d.get('swap', []):
             i, j = idx(a), idx(b); flags = [{k: Y[x][k] for k in ('extra', 'xp_for') if k in Y[x]} for x in (i, j)]
             star = [Y[x].get('stars') for x in (i, j)]; Y[i], Y[j] = Y[j], Y[i]
@@ -314,6 +314,7 @@ def apply(slug, d, L):
         elif gs[i]: raise ValueError(f'{q}: its Guide is not on the Guide of its slide')
         gp[q] = dict(v, html=g, intro=intro)
         if it.get('like', q) in was_st: st[q] = steps_of(was_st[it.get('like', q)], it, seen)
+        elif it.get('steps'): st[q] = it['steps']
         MISS.extend((slug, q, a) for a, _ in it.get('fix', []) if a not in seen and '&quot;' not in a and H.escape(a) not in seen)
         if i + 1 in g3 and it.get('g3'): g3new[i + 1] = dict(line(g3new.get(i + 1) and {'say': g3new[i + 1]['say'], 'ask': g3new[i + 1]['ask'], 'look_for': g3new[i + 1]} or g3[i + 1]), **it['g3'])
         key = SS.key(g); sec = SS.sections(g); m = re.search(r'Students say: “(.*?)”', sec.get('ELL access', ''))

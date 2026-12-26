@@ -1,0 +1,471 @@
+{
+ "id": "G3_Fractions_on_a_number_line",
+ "module": "g3_fractions_on_a_number_line",
+ "gap": "The Exit shows the line already split and says how many intervals. The goal is to split the line and name each interval. No I Do splits a line.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Draw marks to make 7 equal intervals.\", svg=vstack(NL(7, w=480, blank=True, guides=7), EACH(), gap=0, write=True), work=\"\", a=\"6 marks, one at each dot. Each interval is 1/7.\")",
+   "g": {
+    "intro": "In this problem we split the line, then name each interval.",
+    "teach": "7 equal intervals need 6 marks between 0 and 1. Each interval is 1 seventh.",
+    "how": [
+     "Draw a mark at each dot.",
+     "Count the marks you drew: 6.",
+     "Count the intervals: 7. Each one is 1 seventh."
+    ],
+    "say": "I count the *intervals*, / not the marks. | I drew [6] marks. / Each interval is [1 seventh].",
+    "tier": "Make 2 equal intervals first: 1 mark. Each interval is 1 half.",
+    "watch": "Writing 1/6 (counts the marks). Response: “Jump from 0 to 1. How many jumps?”",
+    "concrete": [
+     "Take the printed sevenths strip. Lay it on the line.",
+     "Draw a mark at each line of the strip.",
+     "Jump a counter from 0 to 1. Count the jumps: 7."
+    ],
+    "visual": [
+     "Draw a mark at each dot.",
+     "Number the intervals 1 to 7.",
+     "Write 1/7 over the first interval."
+    ],
+    "words": "How many spaces? What is 1 space?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 1,
+      "den": 7,
+      "labels": "ends"
+     },
+     {
+      "k": "fractionbar",
+      "den": 7,
+      "shaded": 0,
+      "labelParts": true
+     },
+     {
+      "k": "fractionstrips",
+      "dens": [
+       1,
+       7
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "How many marks did you draw? How many intervals are there?",
+    "right": "6 marks. Each interval is 1/7.",
+    "mistake": "Writes 1/6: counts the marks, not the intervals."
+   },
+   "steps": {
+    "goal": "We find: the marks for 7 equal intervals, and the name of each interval.",
+    "steps": [
+     "0 and 1 have marks already. They are the ends.",
+     "Draw a mark at each dot. Count the marks: 1 to 6.",
+     "Count the intervals: 1 to 7. They are equal.",
+     "So I drew 6 marks. Each interval is 1/7."
+    ],
+    "why": "The whole from 0 to 1 is split into 7 equal parts. Each part is 1 seventh.",
+    "say": [
+     "Count the intervals.",
+     "7 equal intervals.",
+     "Each one is 1/7."
+    ],
+    "answer": "I drew 6 marks. Each interval is 1/7.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        20,
+        10,
+        28,
+        40
+       ],
+       [
+        "ring",
+        500,
+        10,
+        28,
+        40
+       ]
+      ],
+      "crop": [
+       0,
+       -50,
+       548,
+       150
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M102.6 20V48",
+        "r"
+       ],
+       [
+        "path",
+        "M171.1 20V48",
+        "r"
+       ],
+       [
+        "path",
+        "M239.7 20V48",
+        "r"
+       ],
+       [
+        "path",
+        "M308.3 20V48",
+        "r"
+       ],
+       [
+        "path",
+        "M376.9 20V48",
+        "r"
+       ],
+       [
+        "path",
+        "M445.4 20V48",
+        "r"
+       ],
+       [
+        "t",
+        102.6,
+        2,
+        "1",
+        "r",
+        28
+       ],
+       [
+        "t",
+        171.1,
+        2,
+        "2",
+        "r",
+        28
+       ],
+       [
+        "t",
+        239.7,
+        2,
+        "3",
+        "r",
+        28
+       ],
+       [
+        "t",
+        308.3,
+        2,
+        "4",
+        "r",
+        28
+       ],
+       [
+        "t",
+        376.9,
+        2,
+        "5",
+        "r",
+        28
+       ],
+       [
+        "t",
+        445.4,
+        2,
+        "6",
+        "r",
+        28
+       ]
+      ],
+      "crop": [
+       0,
+       -50,
+       548,
+       150
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M102.6 20V48",
+        "r"
+       ],
+       [
+        "path",
+        "M171.1 20V48",
+        "r"
+       ],
+       [
+        "path",
+        "M239.7 20V48",
+        "r"
+       ],
+       [
+        "path",
+        "M308.3 20V48",
+        "r"
+       ],
+       [
+        "path",
+        "M376.9 20V48",
+        "r"
+       ],
+       [
+        "path",
+        "M445.4 20V48",
+        "r"
+       ],
+       [
+        "path",
+        "M34.0 30Q68.3 -14 102.6 30",
+        "o"
+       ],
+       [
+        "path",
+        "M102.6 30Q136.8 -14 171.1 30",
+        "o"
+       ],
+       [
+        "path",
+        "M171.1 30Q205.4 -14 239.7 30",
+        "o"
+       ],
+       [
+        "path",
+        "M239.7 30Q274.0 -14 308.3 30",
+        "o"
+       ],
+       [
+        "path",
+        "M308.3 30Q342.6 -14 376.9 30",
+        "o"
+       ],
+       [
+        "path",
+        "M376.9 30Q411.1 -14 445.4 30",
+        "o"
+       ],
+       [
+        "path",
+        "M445.4 30Q479.7 -14 514.0 30",
+        "o"
+       ],
+       [
+        "t",
+        68.3,
+        -10,
+        "1",
+        "o",
+        24
+       ],
+       [
+        "t",
+        136.8,
+        -10,
+        "2",
+        "o",
+        24
+       ],
+       [
+        "t",
+        205.4,
+        -10,
+        "3",
+        "o",
+        24
+       ],
+       [
+        "t",
+        274.0,
+        -10,
+        "4",
+        "o",
+        24
+       ],
+       [
+        "t",
+        342.6,
+        -10,
+        "5",
+        "o",
+        24
+       ],
+       [
+        "t",
+        411.1,
+        -10,
+        "6",
+        "o",
+        24
+       ],
+       [
+        "t",
+        479.7,
+        -10,
+        "7",
+        "o",
+        24
+       ]
+      ],
+      "crop": [
+       0,
+       -50,
+       548,
+       150
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M102.6 20V48",
+        "r"
+       ],
+       [
+        "path",
+        "M171.1 20V48",
+        "r"
+       ],
+       [
+        "path",
+        "M239.7 20V48",
+        "r"
+       ],
+       [
+        "path",
+        "M308.3 20V48",
+        "r"
+       ],
+       [
+        "path",
+        "M376.9 20V48",
+        "r"
+       ],
+       [
+        "path",
+        "M445.4 20V48",
+        "r"
+       ],
+       [
+        "path",
+        "M34.0 30Q68.3 -14 102.6 30",
+        "o"
+       ],
+       [
+        "t",
+        68.3,
+        -14,
+        "1/7",
+        "o",
+        28
+       ]
+      ],
+      "crop": [
+       0,
+       -50,
+       548,
+       150
+      ]
+     }
+    ]
+   },
+   "line": "Splits the line into 7 equal intervals and names each one.",
+   "materials": "a ruler, a paper strip of 7 equal parts",
+   "draw": [
+    [
+     "path",
+     "M102.6 20V48",
+     "r"
+    ],
+    [
+     "path",
+     "M171.1 20V48",
+     "r"
+    ],
+    [
+     "path",
+     "M239.7 20V48",
+     "r"
+    ],
+    [
+     "path",
+     "M308.3 20V48",
+     "r"
+    ],
+    [
+     "path",
+     "M376.9 20V48",
+     "r"
+    ],
+    [
+     "path",
+     "M445.4 20V48",
+     "r"
+    ],
+    [
+     "t",
+     102.6,
+     2,
+     "1",
+     "r",
+     28
+    ],
+    [
+     "t",
+     171.1,
+     2,
+     "2",
+     "r",
+     28
+    ],
+    [
+     "t",
+     239.7,
+     2,
+     "3",
+     "r",
+     28
+    ],
+    [
+     "t",
+     308.3,
+     2,
+     "4",
+     "r",
+     28
+    ],
+    [
+     "t",
+     376.9,
+     2,
+     "5",
+     "r",
+     28
+    ],
+    [
+     "t",
+     445.4,
+     2,
+     "6",
+     "r",
+     28
+    ]
+   ],
+   "show": [
+    "1",
+    "7"
+   ]
+  }
+ }
+}

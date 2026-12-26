@@ -1,0 +1,330 @@
+{
+ "id": "G3_Thousands",
+ "module": "g3_thousands",
+ "gap": "The Exit goes from thousands to hundreds (hundreds in 7,000). The I Do only goes from hundreds to thousands.",
+ "new": {
+  "ido-2": {
+   "item": "dict(prompt=\"How many hundreds are in 3,000?\", svg=frames100(3, cell=24), work=AN(f'<p class=\"frame\">1,000 = {BOX} hundreds</p><p class=\"frame\">3,000 = {BOX} hundreds</p>', \"10\", \"30\"), a=\"10 · 30\")",
+   "g": {
+    "intro": "In this problem we find how many hundreds are in 3,000.",
+    "teach": "1 thousand is 10 hundreds. So 3 thousands is 30 hundreds.",
+    "how": [
+     "Count the hundreds in 1 frame: 10. That is 1,000.",
+     "3,000 is 3 thousands: 3 frames.",
+     "Count in 10s: 10, 20, 30."
+    ],
+    "say": "1 thousand is *10 hundreds*. | 3 thousands / = [30] hundreds.",
+    "tier": "1 frame only: 1,000 = 10 hundreds. Then 2 frames: 20 hundreds.",
+    "watch": "Writing 3 (counts the thousands). Response: “How many hundreds are in 1 frame? How many frames?”",
+    "concrete": [
+     "Fill 3 ten frames with hundreds counters.",
+     "Count 1 frame: 10 hundreds. Put 1 thousands counter next to it.",
+     "Count all the frames in 10s: 30 hundreds."
+    ],
+    "visual": [
+     "Ring each frame on the slide.",
+     "Write 10, 20, 30 on the frames.",
+     "Read the last number: 30 hundreds."
+    ],
+    "words": "Each thousand is 10 hundreds. Count in 10s.",
+    "best": [
+     {
+      "k": "tenframe",
+      "count": 30,
+      "frames": 3
+     },
+     {
+      "k": "doublenumberline",
+      "top": {
+       "from": 0,
+       "to": 5,
+       "step": 1,
+       "label": "thousands"
+      },
+      "bottom": {
+       "from": 0,
+       "to": 50,
+       "step": 10,
+       "label": "hundreds"
+      },
+      "pairs": [
+       [
+        3,
+        "?"
+       ]
+      ],
+      "answers": [
+       30
+      ]
+     },
+     {
+      "k": "countingstick",
+      "step": 10,
+      "ask": [
+       3
+      ],
+      "answer": 30
+     }
+    ]
+   },
+   "g3": {
+    "say": "1 frame is 10 hundreds. That is 1 thousand.",
+    "ask": "How many frames make 3,000?",
+    "right": "10 · 30",
+    "mistake": "Writes 3: gives the thousands, not the hundreds."
+   },
+   "steps": {
+    "goal": "We find: how many hundreds are in 3,000.",
+    "steps": [
+     "Count the hundreds in 1 frame: 10.",
+     "10 hundreds make 1 thousand. 1,000 = 10 hundreds.",
+     "3,000 is 3 thousands: 3 frames. Count in 10s: 10, 20, 30.",
+     "So there are 30 hundreds in 3,000."
+    ],
+    "why": "Each thousand is 10 hundreds. 3 thousands is 3 groups of 10 hundreds.",
+    "say": [
+     "1 thousand is 10 hundreds.",
+     "I count in 10s.",
+     "3,000 is 30 hundreds."
+    ],
+    "answer": "1,000 = 10 hundreds. 3,000 = 30 hundreds.",
+    "pic": {
+     "first": 1,
+     "make": [
+      [
+       "Fill 3 ten frames with hundreds counters.",
+       {
+        "k": "own",
+        "marks": []
+       }
+      ],
+      [
+       "Count 1 frame: 10 hundreds. Put 1 thousands counter next to it.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          1,
+          1,
+          126,
+          54,
+          "r"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at 1 frame. How many hundreds?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          1,
+          1,
+          126,
+          54,
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the frames in 10s: 10, 20, 30.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          1,
+          1,
+          126,
+          54,
+          "r"
+         ],
+         [
+          "ring",
+          139,
+          1,
+          126,
+          54,
+          "r"
+         ],
+         [
+          "ring",
+          1,
+          65,
+          126,
+          54,
+          "r"
+         ],
+         [
+          "fill",
+          39,
+          14,
+          50,
+          27,
+          "w"
+         ],
+         [
+          "t",
+          64,
+          28,
+          "10",
+          "r",
+          24
+         ],
+         [
+          "fill",
+          177,
+          14,
+          50,
+          27,
+          "w"
+         ],
+         [
+          "t",
+          202,
+          28,
+          "20",
+          "r",
+          24
+         ],
+         [
+          "fill",
+          39,
+          78,
+          50,
+          27,
+          "w"
+         ],
+         [
+          "t",
+          64,
+          92,
+          "30",
+          "r",
+          24
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         1,
+         1,
+         126,
+         54,
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1,000 = [10] hundreds"
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         1,
+         1,
+         126,
+         54,
+         "r"
+        ],
+        [
+         "ring",
+         139,
+         1,
+         126,
+         54,
+         "r"
+        ],
+        [
+         "ring",
+         1,
+         65,
+         126,
+         54,
+         "r"
+        ],
+        [
+         "fill",
+         39,
+         14,
+         50,
+         27,
+         "w"
+        ],
+        [
+         "t",
+         64,
+         28,
+         "10",
+         "r",
+         24
+        ],
+        [
+         "fill",
+         177,
+         14,
+         50,
+         27,
+         "w"
+        ],
+        [
+         "t",
+         202,
+         28,
+         "20",
+         "r",
+         24
+        ],
+        [
+         "fill",
+         39,
+         78,
+         50,
+         27,
+         "w"
+        ],
+        [
+         "t",
+         64,
+         92,
+         "30",
+         "r",
+         24
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3,000 = 3 thousands",
+        "3,000 = [30] hundreds"
+       ]
+      }
+     ]
+    }
+   },
+   "materials": "30 hundreds counters, 3 thousands counters, 3 ten frames",
+   "show": [
+    "10",
+    "30"
+   ]
+  }
+ }
+}

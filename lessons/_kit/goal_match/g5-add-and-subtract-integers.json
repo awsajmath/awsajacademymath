@@ -1,0 +1,155 @@
+{
+ "id": "G5_Add_and_subtract_integers",
+ "module": "g5_add_and_subtract_integers",
+ "gap": "The goal is to add and subtract with the column method. The Exit subtraction asks only for the quick way.",
+ "new": {
+  "exit-1": {
+   "like": "exit-0",
+   "item": "dict(cq(\"\", \"\", \"44,824\"), work=AN(fr(\"81,342 − 36,518 = {B}\"), \"44,824\"))",
+   "g": {
+    "intro": "In this problem we subtract in columns.",
+    "teach": "When a top digit is too small, exchange 1 from the next column. 81,342 − 36,518 = 44,824.",
+    "how": [
+     "Line up ones under ones.",
+     "Ones: 12 − 8 = 4. Tens: 3 − 1 = 2.",
+     "Hundreds: 13 − 5 = 8.",
+     "Thousands: 10 − 6 = 4. Ten thousands: 7 − 3 = 4."
+    ],
+    "say": "Ones under ones. / Not enough? I *exchange*. | 81,342 − 36,518 / = [44,824].",
+    "tier": "Smaller: 42 − 18 first (1 exchange).",
+    "watch": "Writing 55,236 (smaller digit from bigger). Response: “2 − 8: do we have enough ones?”",
+    "concrete": [
+     "Build 81,342 on a place value chart.",
+     "Take away 36,518, ones first.",
+     "Not enough in a column: exchange 1 from the next column."
+    ],
+    "visual": [
+     "Write 81,342 over 36,518, ones under ones.",
+     "Cross out the digit that gives 1. Write the new digit.",
+     "Subtract each column."
+    ],
+    "words": "Do we have enough? If not, exchange 1 from the next column.",
+    "best": [
+     {
+      "k": "column",
+      "op": "−",
+      "a": "81342",
+      "b": "36518"
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "TTh",
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": "81342"
+     },
+     {
+      "k": "numberline",
+      "open": true,
+      "from": 36518,
+      "to": 81342,
+      "jumps": [
+       [
+        36518,
+        81342,
+        "+44824"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "ask": "Which columns need an exchange?",
+    "right": "1: 75,185 · 2: 44,824",
+    "mistake": "Writes 55,236 for 2: takes the smaller digit from the bigger digit."
+   },
+   "steps": {
+    "goal": "We find: 81,342 − 36,518.",
+    "steps": [
+     "Ones: 2 − 8, not enough. Exchange 1 ten: 12 − 8 = 4. Tens: 3 − 1 = 2.",
+     "Hundreds: 3 − 5, not enough. Exchange 1 thousand: 13 − 5 = 8.",
+     "Thousands: 0 − 6, not enough. Exchange 1 ten thousand: 10 − 6 = 4.",
+     "Ten thousands: 7 − 3 = 4.",
+     "So 81,342 − 36,518 = 44,824."
+    ],
+    "why": "1 in a column is 10 in the next column to the right.",
+    "say": [
+     "Start with the ones.",
+     "Not enough? Exchange 1.",
+     "81,342 − 36,518 = 44,824."
+    ],
+    "answer": "81,342 − 36,518 = 44,824.",
+    "keep": [
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "81,342",
+       "36,518"
+      ],
+      "heads": true,
+      "ans": "24"
+     },
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "81,342",
+       "36,518"
+      ],
+      "heads": true,
+      "ans": "824"
+     },
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "81,342",
+       "36,518"
+      ],
+      "heads": true,
+      "ans": "4,824"
+     },
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "81,342",
+       "36,518"
+      ],
+      "heads": true,
+      "ans": "44,824"
+     },
+     [
+      {
+       "k": "col",
+       "op": "−",
+       "rows": [
+        "81,342",
+        "36,518"
+       ],
+       "heads": true,
+       "ans": "44,824"
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "81,342 − 36,518 = {b:44,824}",
+         34
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "line": "44,824: subtracts in columns and exchanges.",
+   "materials": "1 place value chart, counters"
+  }
+ }
+}

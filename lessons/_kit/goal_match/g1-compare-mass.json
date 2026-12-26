@@ -1,0 +1,275 @@
+{
+ "id": "G1_Compare_mass",
+ "module": "g1_compare_mass",
+ "gap": "The Exit asked only for the heavier object, and asked students to explain why. No I Do shows how to explain. The goal is heavier or lighter.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Look at the scale. Circle the words.\", svg=W(__import__(\"defs._yb49\", fromlist=[\"balance\"]).balance(\"cup\", \"book\", \"right\", W=360)), work='<p class=\"frame\">Cup: <span class=\"pick\">heavier</span> <span class=\"pick\">lighter</span></p><p class=\"frame\">Book: <span class=\"pick\">heavier</span> <span class=\"pick\">lighter</span></p>', a=\"The cup is lighter. The book is heavier.\")",
+   "g": {
+    "intro": "In this problem we read a scale.",
+    "teach": "The side that is down is heavier. The side that is up is lighter.",
+    "how": [
+     "Find the side that is up: the cup.",
+     "Up is lighter. Circle lighter.",
+     "Find the side that is down: the book.",
+     "Down is heavier. Circle heavier."
+    ],
+    "say": "The cup side is *up*. / The cup is [lighter]. | The book side is *down*. / The book is [heavier].",
+    "tier": "Point first: which side is down? Then circle for the book.",
+    "watch": "Circling heavier for the cup. Response: “Is the cup side up or down?”",
+    "concrete": [
+     "Hold a cup in one hand and a book in the other.",
+     "Feel which hand goes down.",
+     "Put them on a real scale."
+    ],
+    "visual": [
+     "Draw an arrow up by the cup. Write “lighter”.",
+     "Draw an arrow down by the book. Write “heavier”."
+    ],
+    "words": "Down is heavier. Up is lighter.",
+    "best": [
+     {
+      "k": "scale",
+      "mode": "balance",
+      "left": [
+       "cup"
+      ],
+      "right": [
+       "book"
+      ],
+      "label": "Scale: cup and book"
+     },
+     {
+      "k": "sorter",
+      "items": [
+       "cup",
+       "book"
+      ],
+      "groups": [
+       "heavier",
+       "lighter"
+      ],
+      "answers": [
+       1,
+       0
+      ]
+     },
+     {
+      "k": "matchline",
+      "a": 2,
+      "b": 2,
+      "kind_a": "counter",
+      "kind_b": "counter",
+      "work": {
+       "do": "join",
+       "left": [
+        "cup",
+        "book"
+       ],
+       "right": [
+        "word heavier",
+        "word lighter"
+       ],
+       "to": [
+        1,
+        0
+       ],
+       "ask": "Think of the 2 sides of a scale. Down is heavier. Up is lighter.",
+       "why": [
+        "The cup: this side goes up. That is lighter.",
+        "The book: this side goes down. That is heavier."
+       ],
+       "wh": "The heavier side goes down.",
+       "echo": "The cup is <b>lighter</b>. The book is <b>heavier</b>.",
+       "eq": [
+        "cup, lighter",
+        "book, heavier"
+       ]
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "Which side is up? Which side is down?",
+    "right": "cup: lighter · book: heavier",
+    "mistake": "Circles heavier for the cup because its side is up."
+   },
+   "steps": {
+    "goal": "We decide: which is heavier and which is lighter?",
+    "steps": [
+     "Look at the scale. Down is heavier. Up is lighter.",
+     "The cup side is up. The cup is lighter.",
+     "The book side is down. The book is heavier.",
+     "So circle lighter for the cup and heavier for the book."
+    ],
+    "why": "The heavier side goes down.",
+    "say": [
+     "The cup is up: lighter.",
+     "The book is down: heavier."
+    ],
+    "answer": "The cup is lighter. The book is heavier.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        18,
+        125,
+        18,
+        67,
+        "b"
+       ],
+       [
+        "arrow",
+        342,
+        112,
+        342,
+        170,
+        "b"
+       ],
+       [
+        "t",
+        30,
+        30,
+        "up",
+        "b",
+        26
+       ],
+       [
+        "t",
+        322,
+        80,
+        "down",
+        "b",
+        26
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        18,
+        125,
+        18,
+        67,
+        "b"
+       ],
+       [
+        "ring",
+        26,
+        48,
+        98,
+        100,
+        "r"
+       ],
+       [
+        "t",
+        75,
+        30,
+        "lighter",
+        "r",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        342,
+        112,
+        342,
+        170,
+        "b"
+       ],
+       [
+        "ring",
+        236,
+        92,
+        98,
+        100,
+        "r"
+       ],
+       [
+        "t",
+        285,
+        76,
+        "heavier",
+        "r",
+        28
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         75,
+         30,
+         "lighter",
+         "r",
+         28
+        ],
+        [
+         "t",
+         285,
+         76,
+         "heavier",
+         "r",
+         28
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "cup:",
+          "heavier",
+          [
+           "lighter",
+           "now"
+          ]
+         ],
+         {
+          "per": 3
+         }
+        ],
+        [
+         "opt",
+         [
+          "book:",
+          [
+           "heavier",
+           "now"
+          ],
+          "lighter"
+         ],
+         {
+          "per": 3
+         }
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "line": "Reads the scale: up is lighter, down is heavier.",
+   "materials": "1 cup, 1 book, 1 balance",
+   "pick": [
+    1,
+    2
+   ]
+  }
+ }
+}
