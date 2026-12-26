@@ -49,8 +49,10 @@
       return L.length > 1 && L.length < 6 ? L : null;
     },
     // the one sum of the key ("34 − 17 = 17 green"), for a tool that never says its answer
-    Q => { const L = all(Q.K.replace(/QR\s*/g, ''), NB + '(' + X + ')\\s*=\\s*(' + N + ')(?!\\s*[+−×÷/])').filter(k => near(val(k[1]), num(k[2]))); const k0 = L.length && nums(Q.K.replace(/QR\s*/g, ''))[0];      // (not a sum on the way: "33. 7 + 6 = 13: write 3 ones")
-      return L.length === 1 && (Q.K.match(/=/g) || []).length < 2 && (Q.K.replace(/QR\s*/g, '').trim().startsWith(L[0][0]) || near(k0, val(L[0][1]))) && /[a-z]{3}/i.test(Q.W) ? [sum(L[0][1].trim(), '', { one: 1 })] : null; },
+    Q => { const L = all(Q.K.replace(/QR\s*/g, ''), NB + '(' + X + ')\\s*=\\s*(' + N + ')(?!\\s*[+−×÷/])').filter(k => near(val(k[1]), num(k[2]))); if (L.length !== 1) return null;
+      // (not a sum on the way: "33. 7 + 6 = 13: write 3 ones". Its answer is the key's last number, or its first, or the sum is the whole key.)
+      const K = Q.K.replace(/QR\s*/g, '').replace(/\([^()]*\)|,? not \S+.*$/g, ' ').trim(), kn = nums(K), v = val(L[0][1]);
+      return (near(kn[kn.length - 1], v) || near(kn[0], v) || K.startsWith(L[0][0]) && (K.match(/=/g) || []).length < 2) && /[a-z]{3}/i.test(Q.W) ? [sum(L[0][1].trim(), '', { one: 1 })] : null; },
     // "Write the numbers the arrows point to.  72 and 78"   "15; 18"   "A = 22, B = 17, C = 26. 17, 22, 26"   "41 > 37"
     Q => {
       if (!READ.test(Q.k) || /[+−×÷]/.test(Q.K)) return null; const K = core(Q.K).trim();
