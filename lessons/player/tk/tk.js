@@ -1033,6 +1033,8 @@
     if (ctx.opts.problem != null || ctx.opts.store || ctx.opts.as) return null;
     const el = probEl(); if (!el) return null;
     const words = textOf(el, false, true), work = probWork(el), L = partList(words, work);
+    // the parts written by hand for this problem (ownparts.js)
+    const mine = window.AwsajOwnParts && window.AwsajOwnParts.of(probKey(), ctx.def.key, work, words); if (mine) { const r = fitParts(ctx, null, mine); if (r) return r; }
     if (L) { const r = fitParts(ctx, own, L); if (r) return r; }
     // a Mastery Practice story this tool cannot read ("Hamad walks 2/5 km each day for 3 days"): it works through the problem's
     // own sum (2/5 × 3 =) and ends with the story's answer and unit (mastery.js sum)
@@ -1070,7 +1072,7 @@
     const last = L[L.length - 1].v; if (own && last.length === 1 && !/\bsteps?\b|\bways?\b|method|(?:partition|break (?:it |them )?apart)|then by|halve|split/i.test(W || '') && (String(W || '').match(new RegExp(PX, 'g')) || []).some(x => near(partVal(x), last[0]) && !L.some(o => o.x === x) && planHas(own, { n: numsIn(x), v: last }))) return null;
     // the last sum of the lesson's own working ("12 + 5 = QR 17") has its answer in one of the parts: no problem ends half way
     const E = [...String(probWork(probEl())).replace(/QR\s*/g, '').replace(/\s+/g, ' ').matchAll(new RegExp('(?:' + PX + ')\\s*=\\s*(' + PN + ')(?![\\d/%]| \\d|\\s*[+−×÷=])', 'g'))].map(m => parseNum(m[1])).pop();
-    if (E != null && Number.isFinite(E) && !L[0].whole && !L.some(o => o.n.concat(o.v).some(k => near(k, E)))) return null;
+    if (E != null && Number.isFinite(E) && !L[0].whole && !L[0].own && !L.some(o => o.n.concat(o.v).some(k => near(k, E)))) return null;
     if (own && !endsIn(own, L)) return null;                 // the parts miss the answer the tool's own plan ends with: keep that plan
     // the set-up without _p, the number line's saved plan for the whole problem
     const raw = JSON.parse(JSON.stringify(ctx.loaded, (k, v) => k === '_p' ? undefined : v)), nums = []; JSON.stringify(raw, (k, v) => { if (typeof v === 'number') nums.push(v); return v; });
@@ -1078,10 +1080,10 @@
     const f = L.map(o => o.n.filter(v => nums.some(k => near(k, v))).length), j = f.indexOf(Math.max(...f)), A = L[j].n.concat(L[j].v);
     // (the number line's stops are made for one part: 65, 70, 100. Another part starts without them)
     for (const o of L) {
-      const e = document.createElement('div'); e.innerHTML = `<div class="prompt">${esc(o.lead)}</div><div class="frame">${markFr(o.t)}</div><div class="answer">Answer: ${markFr(o.a)}</div>`; if (o.pw) e.dataset.pw = '1'; o.el = e;
+      const e = document.createElement('div'); e.innerHTML = `<div class="prompt">${esc(o.lead)}</div><div class="frame">${markFr(o.t)}</div><div class="answer">Answer: ${markFr(o.a)}</div>`; if (o.pw) e.dataset.pw = '1'; o.el = o.slide ? probEl() : e;
       const B = o.n.concat(o.v), swap = v => { const i = A.findIndex(a => near(a, v)); return i >= 0 && B[i] != null ? B[i] : v; };
       const as = o.n.length === L[j].n.length ? JSON.parse(JSON.stringify(raw, (k, v) => typeof v === 'number' ? swap(v) : v)) : raw;
-      const r = [...(o.set || []).map(c => Object.assign({ k: ctx.key }, c))].concat(o.only ? [] : ctx.def.key === 'numberline' && o !== L[j] ? [{ k: ctx.key }, as, raw] : [as, raw, { k: ctx.key }]).map(c => () => planIn(ctx, o, c)).reduce((a, g) => { if (a) return a; const x = g(); return x && planHas(x.p, o) && planTrue(x.p) && planForm(x.p, o) && planShows(x.p, o) ? x : null; }, null);
+      const r = [...(o.set || []).map(c => Object.assign({ k: ctx.key }, c))].concat(o.only ? [] : ctx.def.key === 'numberline' && o !== L[j] ? [{ k: ctx.key }, as, raw] : [as, raw, { k: ctx.key }]).map(c => () => planIn(ctx, o, c)).reduce((a, g) => { if (a) return a; const x = g(); return x && planHas(x.p, o) && (o.own || planTrue(x.p)) && planForm(x.p, o) && planShows(x.p, o) ? x : null; }, null);
       if (!r) return null;
       o.c = r.c;
     }
