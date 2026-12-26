@@ -423,6 +423,9 @@
     }
     /* a pattern of turns: the next shape */
     if (/next/.test(Q) && !/each time/.test(Q.replace(/makes a turn (counter)?clockwise each time/, ''))) {
+      // "Draw the next 2 shapes" of one shape that turns: from the last one shown (cfg.next = 2), 2 turns
+      if (s && s.q && s.next === 2) { const S2 = cs, n1 = m4(S2 + (s.cw ? 1 : -1) * s.q), n2 = m4(S2 + (s.cw ? 2 : -2) * s.q);
+        return { kind: 'next 2 in the pattern', eq: eqA('Next', `${W[n1]}, ${W[n2]}`), steps: [{ say: `The rule is ${o(an(QN[s.q]))}${s.q === 2 ? '' : ' ' + way(s.cw)} each time. The last one points ${y(W[S2])}.`, D: D({ st: S2 }), mo: 'start' }, { say: `Turn it 1 time. The next one points ${g(W[n1])}.`, D: D({ st: S2, q: s.q, cw: s.cw }), mo: 'turn' }, { say: `Turn it again. Now it points ${g(W[n2])}.`, D: D({ st: n1, q: s.q, cw: s.cw }), mo: 'turn' }, { say: `The next 2 are ${a(W[n1])}, then ${a(W[n2])}.` + SM.end('We use the same turn each time.', `Next: <b>${W[n1]}</b>, then <b>${W[n2]}</b>.`), D: D({ st: n1, q: s.q, cw: s.cw, from: s.q, lit: n2 }), mo: 'lit' }] }; }
       const e = ['up', 'right', 'down', 'left'].findIndex(w => new RegExp(`(point\\w*|next is) ${w}\\b`).test(src)); const S = s && m4(e - (s.cw ? 1 : -1) * s.q); if (e < 0 || !s || !s.q) { if (!/circle the turn|complete the sentence/.test(Q)) return null; } else
       return { kind: 'next in the pattern', eq: eqA('Next', W[e]), steps: [{ say: `The rule is ${o(an(QN[s.q]))}${s.q === 2 ? '' : ' ' + way(s.cw)} each time. The last arrow points ${y(W[S])}.`, D: D({ st: S }), mo: 'start' }, { say: 'Turn it 1 more time.', D: D({ st: S, q: s.q, cw: s.cw }), mo: 'turn' }, { say: `The next arrow points ${a(W[e])}.` + SM.end('We use the same turn each time.', `Next: <b>${W[e]}</b>.`), D: D({ st: S, q: s.q, cw: s.cw, from: s.q, lit: e }), mo: 'lit' }] };
     }
@@ -499,7 +502,7 @@
     winW: (ctx, AW) => Math.min(AW * 0.55, 640),
     init(cfg) {
       const t = T2(), start = t.dirOf ? t.dirOf(cfg.start, 0) : 0, q = t.quarters ? t.quarters(cfg.turn) : 0, cw = !/counter|anti|ccw|left/i.test(String(cfg.dir || ''));
-      const s = { start, ang: start * 90, last: null, q, cw, ghost: true, hide: !!cfg.hide, char: String(cfg.char || 'arrow'), around: Array.isArray(cfg.around) ? cfg.around.slice(0, 4).map(x => x ? String(x) : '') : [],
+      const s = { start, ang: start * 90, last: null, q, cw, ghost: true, hide: !!cfg.hide, next: +cfg.next || 0, char: String(cfg.char || 'arrow'), around: Array.isArray(cfg.around) ? cfg.around.slice(0, 4).map(x => x ? String(x) : '') : [],
         anti: /anti/i.test(String(cfg.dir || '')) || !!cfg.anti, ccw: cfg.ways !== 'clockwise' && cfg.ways !== false, rev: {} };
       while (s.around.length < 4) s.around.push('');
       // end: the turn already done; with hide the turn is the answer, so only the start shows until the last step or Show

@@ -37,7 +37,8 @@
    },
    "lessons": [
     "pk-find-1-2-and-3",
-    "pk-subitise-1-2-and-3"
+    "pk-subitise-1-2-and-3",
+    "pk-represent-1-2-and-3"
    ]
   },
   "PK-c-ml5": {
@@ -71,7 +72,8 @@
    },
    "lessons": [
     "pk-find-4-and-5",
-    "pk-subitise-4-and-5"
+    "pk-subitise-4-and-5",
+    "pk-represent-4-and-5"
    ]
   },
   "PK-c-parts5": {
@@ -88,7 +90,9 @@
    },
    "lessons": [
     "pk-composition-of-1-2-and-3",
-    "pk-composition-of-4-and-5"
+    "pk-composition-of-4-and-5",
+    "pk-composition-of-1-5",
+    "pk-composition"
    ]
   },
   "PK-c-hm0": {
@@ -107,7 +111,10 @@
    },
    "lessons": [
     "pk-introduce-zero",
-    "pk-subitise-0-to-5"
+    "pk-subitise-0-to-5",
+    "pk-find-0-to-5",
+    "pk-represent-0-to-5",
+    "pk-conceptual-subitising-to-5"
    ]
   },
   "PK-c-hm8": {
@@ -126,7 +133,8 @@
     ]
    },
    "lessons": [
-    "pk-find-6-7-and-8"
+    "pk-find-6-7-and-8",
+    "pk-represent-6-7-and-8"
    ]
   },
   "PK-c-ml10": {
@@ -174,7 +182,9 @@
     ]
    },
    "lessons": [
-    "pk-find-9-and-10"
+    "pk-find-9-and-10",
+    "pk-represent-9-and-10",
+    "pk-conceptual-subitising-to-10"
    ]
   },
   "PK-c-more": {
@@ -201,7 +211,9 @@
    },
    "lessons": [
     "pk-doubles-to-10-find-a-double",
-    "pk-double-to-8-find-a-double"
+    "pk-double-to-8-find-a-double",
+    "pk-double-to-8-make-a-double",
+    "pk-doubles-to-10-make-a-double"
    ]
   },
   "PK-c-parts10": {
@@ -216,7 +228,9 @@
     ]
    },
    "lessons": [
-    "pk-composition-to-10"
+    "pk-composition-to-10",
+    "pk-bonds-to-10-2-parts",
+    "pk-make-arrangements-of-10"
    ]
   },
   "PK-c-cnt20": {
@@ -230,7 +244,9 @@
     "both": true
    },
    "lessons": [
-    "pk-continue-patterns-beyond-10-10-13"
+    "pk-continue-patterns-beyond-10-10-13",
+    "pk-build-numbers-beyond-10-14-20",
+    "pk-continue-patterns-beyond-10-14-20"
    ]
   },
   "PK-c-hm20": {
@@ -334,15 +350,16 @@
    ]
   },
   {
-   "mix": {
-    "PK-c-parts8": 20,
-    "PK-c-ml10": 8,
-    "PK-c-hm8": 6,
-    "PK-c-cnt10": 6
-   },
    "new": [
     "PK-c-parts8"
-   ]
+   ],
+   "mix": {
+    "PK-c-parts8": 20,
+    "PK-c-dbl": 6,
+    "PK-c-ml10": 6,
+    "PK-c-hm8": 4,
+    "PK-c-cnt10": 4
+   }
   },
   {
    "mix": {
