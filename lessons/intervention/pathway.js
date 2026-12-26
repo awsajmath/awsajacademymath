@@ -653,18 +653,14 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   const PATH_WEEKS = 38;
   const paceOf = id => { let o = {}; try { o = JSON.parse(store.get(PACEK(id), '{}')) || {}; } catch (e) { } return o; };
   const keyN = x => x.rungs.reduce((a, r) => a + r.steps.filter(q => q.short).length, 0);
-  // the strand's fixed block in the year (Tim, 21 Dec): strands in the pathway's order, each gets its share of the school days
-  // by key lessons. a: first day (strand assessment), z: last day (retest), next: the next strand and its first day
-  function slotOf(s, strands, S) {
-    const all = strands.reduce((a, x) => a + keyN(x), 0) || 1, i = Math.max(0, strands.findIndex(x => x.id === s.id));
-    const pre = strands.slice(0, i).reduce((a, x) => a + keyN(x), 0), n = S.length;
-    const ia = Math.min(n - 1, Math.round(pre / all * n)), iz = Math.max(ia, Math.min(n - 1, Math.round((pre + keyN(s)) / all * n) - 1));
-    return { a: S[ia], z: S[iz], next: strands[i + 1] || null, nextDay: S[Math.min(n - 1, iz + 1)] };
-  }
+  // no choice made on this page yet: the class's set-up decides (Home, step 2 "Schedule by"). The pathway itself counts only
+  // when every group is on Intervention (home/teaching.js ownPath)
+  const setupMode = my => { let o = {}; try { o = JSON.parse(store.get('awsaj_setup_v2', '{}')) || {}; } catch (e) { }
+    const G = Array.isArray(my.groups) ? my.groups : []; return o.sched === 'pathway' && G.length && G.every(x => x && x.path === 'iv') ? 'path' : o.sched === 'own' ? 'own' : 'grade'; };
   function countdown(el, ctx) {
     const box = el.querySelector('[data-pw-count]'); if (!box || !ctx) return;
     const s = ctx.s, t = todayY(), g = groupOf(s.id), st = paceOf(s.id), my = myTeaching();
-    const mode = ['grade', 'path', 'own'].includes(st.mode) ? st.mode : 'grade';
+    const mode = ['grade', 'path', 'own'].includes(st.mode) ? st.mode : setupMode(my);
     const G = ORDER.includes(st.grade) ? st.grade : g && ORDER.includes(g.follow) ? g.follow : ((Array.isArray(my.grades) ? my.grades : []).find(x => ORDER.includes(x)) || 'G3');
     const strands = (ctx.pw && ctx.pw.strands) || [s], all = strands.reduce((a, x) => a + keyN(x), 0), share = all ? keyN(s) / all * PATH_WEEKS : 0;
     const key = (el.__cdKey = {});
@@ -710,8 +706,8 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     if (mode === 'path') {
       // Tim, 21 Dec: fixed weeks for each strand, in the pathway's order (first to last through the year). Each strand's block
       // is its share of the school days by key lessons; the strand assessment opens the block and the retest closes it.
-      const S = schoolDays(); if (!S) return draw({ na: true });
-      const sl = slotOf(s, strands, S), AW = window.AwsajWhen, wk = d => (AW && AW.weekOf ? 'W' + String(AW.wn(AW.weekOf(d))).padStart(2, '0') : '');
+      const S = schoolDays(); if (!S || !window.AwsajWhen) return draw({ na: true });
+      const slotOf = window.AwsajWhen.slotOf, sl = slotOf(s, strands, S), AW = window.AwsajWhen, wk = d => (AW && AW.weekOf ? 'W' + String(AW.wn(AW.weekOf(d))).padStart(2, '0') : '');
       const before = t < sl.a, stop = sl.z;
       if (t > stop) { const now = strands.find(x => { const o = slotOf(x, strands, S); return t >= o.a && t <= o.z; });
         return draw({ n: 0, stop, stopLab: 'Weeks ended', sub: 'This strand: ' + (wk(sl.a) ? wk(sl.a) + ' to ' + wk(stop) + ', ' : '') + niceD(sl.a) + ' to ' + niceD(stop) + ' · its weeks are over',
