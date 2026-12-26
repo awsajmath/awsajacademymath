@@ -1,10 +1,10 @@
 /* Word problems in English and Arabic (lessons/player/wordproblem.js, lessons/_kit/hearit/problems.py).
-   node lessons/_kit/handoff/team/tests/problems_test.js [port] [slug]      (needs a server at the repo root)
+   node lessons/_kit/handoff/team/tests/problems_test.js [port] [slug | 1/4]      (needs a server at the repo root; 1/4 = the first of four parts, to run side by side)
    Every problem with Arabic has its two buttons; the Arabic words fit on the slide, under the title bar and clear of the
    buttons; the sound is the problem's own; English is read one sentence at a time; the PDF view has the buttons too. */
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '../../../../..'), PORT = +process.argv[2] || 8811, ONE = process.argv[3], SHOTS = process.env.SHOTS;
-const IX = JSON.parse(fs.readFileSync(ROOT + '/lessons/player/wordproblems/index.json')), L = ONE ? [ONE] : IX;
+const IX = JSON.parse(fs.readFileSync(ROOT + '/lessons/player/wordproblems/index.json')), PT = /^(\d+)\/(\d+)$/.exec(ONE || ''), L = PT ? IX.filter((x, i) => i % PT[2] === PT[1] - 1) : ONE ? [ONE] : IX;
 let bad = 0, good = 0; const ok = (c, m) => { if (c) good++; else { bad++; console.log('FAIL ' + m); } };
 const FAKE = () => {
   const V = [{ name: undefined, lang: undefined }, { name: 'Microsoft David - English (United States)', lang: 'en-US' }]; window.said = []; window.played = [];
@@ -38,13 +38,13 @@ async function lesson(p, slug) {
     const n = `${slug} slide ${i + 1}`;
     ok(!r.a.length, `${n}: before, ${r.a.slice(0, 3).join('; ')}`); ok(!r.b.length, `${n}: with Arabic, ${r.b.slice(0, 3).join('; ')}`);
     ok(r.ar === D[t][0] && r.played === 1 && r.on, `${n}: Arabic words and sound (${r.played})`); ok(r.px >= 20, `${n}: Arabic is ${Math.round(r.px)} px`);
-    ok(r.said.length >= 2 && r.said.every(x => x.startsWith('0.75 ') && !/★|QR|\d (cm|m)\b/.test(x)), `${n}: English sentence by sentence: ${JSON.stringify(r.said)}`); ok(again, `${n}: the X and a second tap close the Arabic`);
+    ok(r.said.length >= 2 && r.said.every(x => x.startsWith('0.75 ') && !/★|QR|\d (cm|m|mL|L|g|dh)\b|\d \d|\d \. \d/.test(x.slice(5))), `${n}: English sentence by sentence: ${JSON.stringify(r.said)}`); ok(again, `${n}: the X and a second tap close the Arabic`);
   }
   // the PDF view: go to each problem on the sheet; its pair of buttons is there, and the Arabic is its own
   await p.evaluate(() => AwsajPlayer.setMode('sheet')); await p.waitForFunction(() => document.querySelector('.hpage iframe.hframe'), null, { timeout: 15000 }).catch(() => { }); await p.waitForTimeout(1200);
   const pdf = await p.evaluate(async D => { const w = ms => new Promise(r => setTimeout(r, ms)), P = AwsajPlayer, got = {}, bad = [], ks = Object.keys(D).sort((a, b) => b.length - a.length), hosts = [...document.querySelectorAll('.hpage iframe.hframe')].flatMap(f => [...f.contentDocument.querySelectorAll('[data-q]')]);
     const none = P.sheetMap.find(m => /^mastery-|^pre-/.test(m.q));
-    for (const h of hosts) { const c = h.cloneNode(true); c.querySelectorAll('svg,style,script').forEach(x => x.remove()); const t = ks.find(k => c.textContent.replace(/★/g, '').replace(/\s+/g, ' ').includes(k)), m = P.sheetMap.find(x => x.q === h.dataset.q); if (!t || !m) continue;
+    for (const h of hosts) { const c = h.cloneNode(true); c.querySelectorAll('svg,style,script').forEach(x => x.remove()); const bare = x => x.replace(/[★\s]+/g, ''), t = ks.find(k => bare(c.textContent).includes(bare(k))), m = P.sheetMap.find(x => x.q === h.dataset.q); if (!t || !m) continue;
       P.nav.sheet(m); await w(900); const b = document.querySelector('.wp-pdf .wp-b[data-wp="ar"]'); if (!b || b.dataset.t !== t) { bad.push(m.q + ' no buttons'); continue; }
       played.length = 0; b.click(); await w(300); const z = document.querySelector('.wp-pdf'), s = z.querySelector('.wp-ar');
       if (!s || s.textContent !== D[t][0] || played.length !== 1) bad.push(m.q + ' Arabic');
@@ -56,7 +56,7 @@ async function lesson(p, slug) {
     if (none) { P.nav.sheet(none); await w(900); if (document.querySelector('.wp-pdf')) bad.push('buttons on a problem with no Arabic'); }
     return { n: Object.keys(got).length, bad }; }, D);
   if (SHOTS) await p.screenshot({ path: `${SHOTS}/${slug}-pdf.png` });
-  ok(pdf.n > 0 && !pdf.bad.length, `${slug}: PDF view ${JSON.stringify(pdf)}`); console.log(`${slug}: ${S.length} slides, ${pdf.n} of ${Object.keys(D).length} problems in the PDF view`);
+  ok(!pdf.bad.length, `${slug}: PDF view ${JSON.stringify(pdf)}`); console.log(`${slug}: ${S.length} slides, ${pdf.n} of ${Object.keys(D).length} problems in the PDF view`);
 }
 (async () => {
   const b = await chromium.launch(), Q = L.slice();

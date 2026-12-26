@@ -14,8 +14,9 @@
   const me = [...document.scripts].map(s => s.src).find(s => /\/player\/wordproblem\.js/.test(s)) || '', DIR = me.replace(/wordproblem\.js.*$/, '') + 'wordproblems/';
   const slug = (location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1] || L.id;
   const synth = window.speechSynthesis, RATE = 0.75;
-  const norm = s => String(s || '').replace(/★/g, '').replace(/\s+/g, ' ').trim();
-  let D = {}, pack = null, au = null, url = '', run = 0, onB = null;
+  // the page has a fraction's two numbers in two boxes (56), the data has 5 6: compare without the spaces
+  const bare = s => String(s || '').replace(/[★\s]+/g, '');
+  let D = {}, K = {}, pack = null, au = null, url = '', run = 0, onB = null;
   const spk = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>';
   const css = document.createElement('style'); css.id = 'wpCss';
   css.textContent = `
@@ -37,7 +38,7 @@
 .wp-dock.open{background:#fff;border:4px solid #1E8C80;border-radius:16px;padding:8px 18px 8px 10px;box-sizing:border-box;box-shadow:0 4px 16px rgba(0,0,0,.2)}
 .wp-dock.open .wp-b{box-shadow:none}
 .wp-pdf>.wp-ar{flex:1;margin:0;font-size:30px;line-height:1.4;text-align:center}
-.wp-x{display:inline-flex;align-items:center;justify-content:center;width:max(1.75em,56px);height:max(1.75em,56px);margin-inline-start:.5em;padding:0;box-sizing:border-box;vertical-align:middle;border:3px solid #1A1614;border-radius:.4em;background:#fff;color:#1A1614;font:inherit;line-height:1;cursor:pointer;touch-action:manipulation}
+.wp-x{display:inline-flex;align-items:center;justify-content:center;width:max(1.75em,92px);height:max(1.75em,92px);margin-inline-start:.5em;padding:0;box-sizing:border-box;vertical-align:middle;border:3px solid #1A1614;border-radius:.4em;background:#fff;color:#1A1614;font:inherit;line-height:1;cursor:pointer;touch-action:manipulation}
 .wp-x svg{width:.85em;height:.85em;fill:none;stroke:currentColor;stroke-width:3.5;stroke-linecap:round}
 .wp-x:focus-visible{outline:4px solid #1E8C80;outline-offset:2px}
 .wp-pdf>.wp-x{flex:none;width:52px;height:52px;margin:0;border-radius:14px;font-size:32px}
@@ -57,9 +58,18 @@
     const v = synth.getVoices().filter(x => x && x.name && /^en\b/i.test(x.lang || '')), us = x => /^en[-_]US/i.test(x.lang);
     return v.find(x => us(x) && /natural/i.test(x.name)) || v.find(x => us(x) && /google/i.test(x.name)) || v.find(us) || v[0] || null;
   }
-  // what the voice says: QR 3 is "3 riyals", 60 dh is "60 dirhams"
-  const say = t => t.replace(/QR\s?(\d[\d,.]*\d|\d)/g, (m, n) => n + (n === '1' ? ' riyal' : ' riyals')).replace(/(\d)\s?dh\b/g, '$1 dirhams')
-    .replace(/(\d)\s?cm\b/g, '$1 centimeters').replace(/(\d)\s?km\b/g, '$1 kilometers').replace(/(\d)\s?kg\b/g, '$1 kilograms').replace(/(\d)\s?m\b/g, '$1 meters');
+  // what the voice says: QR 3 is "3 riyals", 60 dh is "60 dirhams", 6 mL is "6 milliliters". A fraction comes from the page as 2 3 8 (2 and 3 eighths) and a decimal as 0 . 8
+  const UNIT = { mL: 'milliliter', ml: 'milliliter', L: 'liter', l: 'liter', mm: 'millimeter', cm: 'centimeter', km: 'kilometer', m: 'meter', kg: 'kilogram', g: 'gram', lb: 'pound', h: 'hour', min: 'minute', dh: 'dirham' }, U = '(' + Object.keys(UNIT).join('|') + ')';
+  const PART = { 2: 'half', 3: 'third', 4: 'fourth', 5: 'fifth', 6: 'sixth', 7: 'seventh', 8: 'eighth', 9: 'ninth', 10: 'tenth', 12: 'twelfth', 100: 'hundredth' };
+  const SAY = [[/(\d) \. (\d)/g, '$1.$2'], [/([ap])\.m\.(?=\s+[A-Z]|\s*$)/g, (m, x) => x.toUpperCase() + 'M.'], [/([ap])\.m\./g, (m, x) => x.toUpperCase() + 'M'], [/\bMr\./g, 'Mister'], [/\bMrs\b\.?/g, 'Missus'], [/\bMs\b\.?/g, 'Miss'],
+    [new RegExp('(?<![\\d.:,])(?:(\\d+) )?(\\d+) (\\d+)(?![\\d:]|[.,]\\d)(?: ' + U + '\\b)?', 'g'), (m, w, n, d, u) => (!PART[d] ? m : (w ? w + ' and ' : '') + n + ' ' + (n === '1' ? PART[d] : d === '2' ? 'halves' : PART[d] + 's') + (u ? w ? ' ' + UNIT[u] + 's' : ' of a ' + UNIT[u] : ''))],
+    [/\bin (?=tall|long|wide)/g, 'inches '], [/QR\s?(\d[\d,.]*\d|\d)(?= (?:note|coin))/g, '$1 riyal'], [/(\d)\s?dh(?= (?:note|coin))/g, '$1 dirham'],
+    [/QR\s?(\d[\d,.]*\d|\d)/g, (m, n) => n + (n === '1' ? ' riyal' : ' riyals')], [/\bQR\b/g, 'riyals'], [/[−-](?=\d)/g, 'negative '],
+    [/(\d) ?cm([²³])/g, (m, n, k) => n + (k === '²' ? ' square' : ' cubic') + ' centimeters'], [/(\d) ?m([²³])/g, (m, n, k) => n + (k === '²' ? ' square' : ' cubic') + ' meters'],
+    [new RegExp('\\b([Aa]|[Tt]he) (\\d[\\d,.]*) ?' + U + '(?= [a-z])(?! (?:of|and|in|is|for)\\b)', 'g'), (m, w, n, u) => w + ' ' + n + ' ' + UNIT[u]],
+    [new RegExp('(\\d[\\d,.]*) ?' + U + '\\b', 'g'), (m, n, u) => n + ' ' + UNIT[u] + (n === '1' ? '' : 's')], [/\b(in|and) (mL|ml|L|cm|km|m|kg|g|dh)\b/g, (m, w, u) => w + ' ' + UNIT[u] + 's'], [/\b([a-z]) cm\b/g, '$1 centimeters'], [/\ba km\b/g, 'a kilometer'], [/\bfewer km\b/g, 'fewer kilometers'],
+    [/ ?°C?/g, m => (/C/.test(m) ? ' degrees Celsius' : ' degrees')], [/%/g, ' percent'], [/ × /g, ' times '], [/ = /g, ' equals '], [/ ≈ /g, ' is about '], [/ \+ /g, ' plus '], [/ > /g, ' is more than '], [/ : (?=[a-z\d])/g, ' to ']];
+  const say = t => SAY.reduce((x, [a, b]) => x.replace(a, b), t);
   // one sentence at a time: Chrome stops a voice that talks for more than about 14 seconds
   function english(t, b) {
     const v = voice(); if (!v) return;
@@ -130,8 +140,8 @@
       d.appendChild(b); });
     return d;
   }
-  // the problem's words, without what this file or the menus added
-  function wordsOf(p) { const c = p.cloneNode(true); c.querySelectorAll('.wp-ar,svg,style,script,.pm').forEach(x => x.remove()); return norm(c.textContent); }
+  // the problem's English in the data; the words this file or the menus added don't count
+  function wordsOf(p) { const c = p.cloneNode(true); c.querySelectorAll('.wp-ar,svg,style,script,.pm').forEach(x => x.remove()); return K[bare(c.textContent)] || ''; }
   function slides() {
     stage.querySelectorAll('section').forEach(s => {
       if (s.querySelector('.wp-bs')) return;
@@ -146,13 +156,12 @@
     for (const c of ['wp-tight', 'wp-short']) if (!b.classList.contains(c) && over()) b.classList.add(c);
   }
   // the PDF view: one pair of buttons for the problem that is picked (the yellow ring), beside the page, the same size at any zoom
-  const longest = () => Object.keys(D).sort((a, b) => b.length - a.length);
   function page() {
     const c = P.nav && P.nav.mode && P.nav.mode() === 'sheet' && P.currentProblem ? P.currentProblem() : null; let t = '';
     if (c) for (const x of document.querySelectorAll('.hpage iframe.hframe')) {
       const d = x.contentDocument, h = d && [...d.querySelectorAll('[data-q]')].find(y => y.dataset.q === c.key); if (!h) continue;
-      const k = h.cloneNode(true); k.querySelectorAll('svg,style,script').forEach(y => y.remove()); const w = norm(k.textContent);
-      t = longest().find(y => w.includes(y)) || ''; break;
+      const k = h.cloneNode(true); k.querySelectorAll('svg,style,script').forEach(y => y.remove()); const w = bare(k.textContent), y = Object.keys(K).sort((a, b) => b.length - a.length).find(z => w.includes(z));
+      t = y ? K[y] : ''; break;
     }
     if (pdf && pdf._t !== t) { pdf.remove(); pdf = null; if (!t) { put.k = ''; if (AP().sheetFit) AP().sheetFit(); } }
     if (!t) return; if (window.AwsajAplus) window.AwsajAplus.dock = dock;
@@ -170,7 +179,7 @@
 
   const A = window.AwsajWordProblem = { stop: () => { stop(); hide(); } };
   A.ready = fetch(DIR + 'index.json').then(r => (r.ok ? r.json() : [])).then(ix => (ix.includes(slug) ? fetch(DIR + '../../papers/' + slug + '/arabic.json').then(r => (r.ok ? r.json() : {})) : {})).then(d => {
-    D = d; if (!Object.keys(D).length) return;
+    D = d; Object.keys(D).forEach(t => { K[bare(t)] = t; }); if (!Object.keys(D).length) return;
     slides();
     let was = null, t = 0;
     const look = () => { t = 0; const on = stage.querySelector('section.on'), k = (P.nav && P.nav.mode ? P.nav.mode() : '') + (on ? [...stage.children].indexOf(on) : '') + ((P.currentProblem && P.currentProblem()) || {}).key;
