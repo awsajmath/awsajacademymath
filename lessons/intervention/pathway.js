@@ -867,6 +867,21 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     showStep(el, st);
     setTimeout(() => st.scrollIntoView({ block: 'center' }), 50);
   }
+  // audit #42: the one next step of each group on this strand, on top of the page. home/nextstep.js works it out, the same
+  // file as Home and My Teaching. A group that must start this strand now (a new domain) shows here too.
+  const nsLoad = root => window.AwsajNext ? Promise.resolve() : new Promise(res => { const sc = document.createElement('script'); sc.src = root + 'home/nextstep.js'; sc.onload = sc.onerror = () => res(); document.head.appendChild(sc); });
+  const VIEW_OF = { short: 'crit', catch: 'catch', full: 'full' };
+  function nextStep(el, ctx) {
+    const gs = myTeaching().groups; (el.__nsStop || []).forEach(f => f()); el.__nsStop = []; el.__nsKey = {};
+    if (!Array.isArray(gs) || !gs.some(g => g && g.path === 'iv')) return;
+    const key = el.__nsKey;
+    nsLoad(ctx.root).then(() => window.AwsajNext && window.AwsajNext.load(ctx.root)).then(X => { const N = window.AwsajNext; if (!N || !X || !X.cal || el.__nsKey !== key) return;
+      const mine = g => { if (g.strand === ctx.s.id) return true; const r = N.now(g, X); return !!r && r.strand === ctx.s.id; };
+      N.groupsOn('').filter(mine).reverse().forEach(g => { const box = document.createElement('div'); el.prepend(box);
+        // the lessons under it open on the group's own path (Catch-up, Short or Full)
+        let way = ''; const onStep = (r, g1) => { const w = r && g1 && g1.strand === ctx.s.id ? N.wayOf(g1) : ''; if (!w || w === way) return; way = w; const b = el.querySelector(`.pw-views [data-view=${VIEW_OF[w]}]`); if (b && el.dataset.view !== VIEW_OF[w]) b.click(); };
+        el.__nsStop.push(N.mount(box, g.id, { root: ctx.root, onStep })); }); });
+  }
   // mount a strand's ladder in el (the home app); returns a promise
   // the Catch-up path: its data, its code and the group's ticks (../player/catchstore.js)
   const cuP = {};
@@ -879,7 +894,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const root = ctx.root || '', key = el.__pwlKey = {};
     const draw = () => { const c = Object.assign({ root, clips: got['c' + root] || {}, hw: got['h' + root] || {}, xp: got['x' + root] || {}, nf: got['n' + root] || {}, ms: got['m' + root] || {}, sup: got['s' + root] || {}, cu: got['u' + root] || null, strandHref: id => root + 'lessons/intervention/' + id + '/',
         startG: (groupOf(ctx.s.id) || {}).start || startOf(ctx.s.id) || '' }, ctx);
-      el.__pwlCtx = c; el.innerHTML = ladder(c); wire(el, c); paint(el); countdown(el, c); };
+      el.__pwlCtx = c; el.innerHTML = ladder(c); wire(el, c); paint(el); countdown(el, c); nextStep(el, c); };
     const had = !!(got['c' + root] && got['h' + root] && got['x' + root] && got['s' + root] && got['n' + root] && got['m' + root] && got['u' + root] !== undefined);
     draw();
     return Promise.all([clipsOf(root), hwOf(root), xpOf(root), supOf(root), nfOf(root), msOf(root), cuOf(root)]).then(([clips, hw, xp, sup, nf, ms, cu]) => {
