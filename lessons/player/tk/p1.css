@@ -36,10 +36,11 @@ html[data-tk-theme="dark"] .wy {
    works on is wide, the others wait */
 .wyt .b10-sc { fill: var(--win); stroke: var(--colEdge); stroke-width: 2; } .wyt .b10-sc.k0 { fill: var(--b10-c0); } .wyt .b10-sc.k1 { fill: var(--b10-c1); } .wyt .b10-sc.k2 { fill: var(--b10-c2); } .wyt .b10-sc.k3 { fill: var(--b10-c3); } .wyt .b10-sc.z, .wyt .b10-sc.z.wy-shi { stroke: #f59e0b; stroke-width: 3; filter: none; }
 .wyt .b10-sc.ans { fill: #eef4fd; stroke: #1857b8; stroke-width: 2.5; } .wyt .b10-line { stroke: var(--ink); stroke-width: 3; stroke-linecap: round; }
-.wyt .b10-sum { pointer-events: none; } .wyt .b10-sum .b10-p.nw .b10-o { stroke: #1857b8; stroke-width: 3; }
+.wyt .b10-sum { pointer-events: none; } .wyt .b10-sum .b10-p.nw .b10-o { stroke: #1857b8; stroke-width: calc(var(--b10-ow, 2.4px) * 1.3); }
 .wyt .b10-sum .b10-p.out .b10-b { fill: transparent; } .wyt .b10-sum .b10-p.left .b10-b { fill-opacity: .16; } .wyt .b10-sum .b10-p.left .b10-gl, .wyt .b10-sum .b10-p.out .b10-gl { display: none; }
 .wyt .b10-sum .b10-p.left .b10-o, .wyt .b10-sum .b10-p.out .b10-o { stroke-dasharray: 4 3; stroke-width: 1.5; stroke-opacity: .7; } .wyt .b10-old { stroke: #c0392b; stroke-width: 2.2; stroke-linecap: round; }
 html[data-tk-theme="dark"] .wyt { --b10-c0: #2c1f22; --b10-c1: #29261a; --b10-c2: #1b2a20; --b10-c3: #1a2636; }
+html[data-tk-theme="dark"] .wyt .b10-sum .b10-p.out .b10-o, html[data-tk-theme="dark"] .wyt .b10-sum .b10-p.left .b10-o { stroke: #c9d4e2; stroke-opacity: .9; } html[data-tk-theme="dark"] .wyt .b10-sum .b10-p.left .b10-b { fill-opacity: .3; }
 html[data-tk-theme="dark"] .wyt .b10-sc.ans { fill: #16243a; stroke: #6fa3ec; } html[data-tk-theme="dark"] .wyt .b10-sum .b10-p.nw .b10-o { stroke: #6fa3ec; }
 /* a block lit in Show me keeps its own look, with an orange glow round it (an orange outline hid the small blocks) */
 .wyt svg g.b10-p.wy-shi { filter: drop-shadow(0 0 2.5px var(--wy-shi)) drop-shadow(0 0 2.5px var(--wy-shi)); }

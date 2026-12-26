@@ -393,13 +393,13 @@
   const tall = (k, o, n, u) => { const l = Math.ceil(n / o.p); return l ? l * dimK(k, o)[1] * u + (l - 1) * gapY(k, u) : 0; };
   // More than 9 cubes in a wide place: 10 in a row, so 12 reads as 1 ten and 2 ones.
   // the biggest small cube with which these places fit side by side (cols: [{ k, n: [3 counts] }])
-  function laySum(cols, w, h, pad, dw, max) {
+  function laySum(cols, w, h, pad, dw, max, r0) {
     let best = null; const ch = [];
     const opts = cols.map(c => { const m = Math.max(1, ...c.n), L = c.k === 0 && m > 9 && cols.length === 1 && w > 330 ? [{ p: 10 }] : LAY[c.k], up = L.filter(o => !o.lie && o.p >= m)[0]; return L.filter(o => o.lie ? o.p <= Math.max(1, m) : o.p < m || o === up); });
-    const room = u => { const cw = cols.map((c, i) => wide(c.k, ch[i], c.n, u) + 2 * pad + dw); if (cw.reduce((a, x) => a + x, 0) > w) return null; const rh = [0, 1, 2].map(r => Math.max(h * 0.17, ...cols.map((c, i) => tall(c.k, ch[i], c.n[r], u) + 2 * pad))); return rh[0] + rh[1] + rh[2] > h ? null : { cw, rh }; };
+    const room = u => { const cw = cols.map((c, i) => wide(c.k, ch[i], c.n, u) + 2 * pad + dw); if (cw.reduce((a, x) => a + x, 0) > w) return null; const rh = [0, 1, 2].map(r => Math.max(h * 0.17, r ? 0 : r0, ...cols.map((c, i) => tall(c.k, ch[i], c.n[r], u) + 2 * pad))); return rh[0] + rh[1] + rh[2] > h ? null : { cw, rh }; };
     (function pick(i) {
       if (i < cols.length) return opts[i].forEach(o => { ch[i] = o; pick(i + 1); });
-      let a = best ? best.u * 1.02 : 0.8, b = max; if (!room(a)) return;
+      let a = best ? best.u * 1.02 : 0.2, b = max; if (!room(a)) return;
       if (room(b)) a = b; else for (let j = 0; j < 9; j++) { const m = (a + b) / 2; if (room(m)) a = m; else b = m; }
       best = Object.assign({ u: a, ch: ch.slice() }, room(a));
     })(0);
@@ -407,7 +407,7 @@
   }
   function sumView(ctx) {
     const s = ctx.s, now = sumNow(ctx), add = s.op === '+', E = exps(s), rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, ok = rm.w > 40 && rm.h > 40;
-    const W = ok ? rm.w : 639, H = ok ? rm.h : 253, z = clamp(Math.min(W / 639, H / 253), 0.72, 2), tm = s.tm && hand(ctx) ? s.tm : null, z0 = now.z ? Math.min(...now.z) : null;
+    const W = ok ? rm.w : 639, H = ok ? rm.h : 253, z = clamp(Math.min(Math.max(W / 639, Math.min(0.66, W / 430)), H / 253), 0.42, 2), tm = s.tm && hand(ctx) ? s.tm : null, z0 = now.z ? Math.min(...now.z) : null;
     /* what each row shows, place by place from the ones */
     const P = {}; let cin = 0;
     exps(s).slice().reverse().forEach(e => {
@@ -440,17 +440,17 @@
     /* the room of each place and row */
     const lab = [fmtU(s, s.aU), fmtU(s, s.bU), now.last ? (now.open ? '?' : fmtU(s, ansU(s))) : ''], LF = 28 * z, wT = (t, f) => String(t).replace(/[.,]/g, '').length * f * 0.64 + (String(t).match(/[.,]/g) || []).length * f * 0.28;
     const LW = Math.min(W * 0.24, Math.max(...lab.concat(fmtU(s, ansU(s))).map(t => wT(t, LF))) + 34 * z), lf = Math.min(LF, LF * (LW - 32 * z) / Math.max(1, ...lab.map(t => wT(t, LF))));
-    const act = now.z ? E.filter(e => now.z.includes(e)) : E, gc = 4 * z, gr = 7 * z, hd = 26 * z, sw = now.z ? (E.some(e => !act.includes(e) && PL[e][0].length > 8) ? 82 : 68) * z : 0, pad = 7 * z, plus = tm && tm.t === 'add', dw = plus ? 60 * z : (Math.max(...act.map(e => Math.max(...P[e].dig.map(d => d.length), P[e].n[2] > 9 ? 2 : 1))) > 1 ? 1.35 : 1) * (now.z ? 40 : act.length > 2 ? 29 : 36) * z;
+    const act = now.z ? E.filter(e => now.z.includes(e)) : E, gc = 4 * z, gr = 7 * z, hd = 26 * z, sw = now.z ? Math.min((E.some(e => !act.includes(e) && PL[e][0].length > 8) ? 82 : 68) * z, W * 0.36 / Math.max(1, E.length - act.length)) : 0, pad = 7 * z, plus = tm && tm.t === 'add', dw = plus ? 60 * z : (Math.max(...act.map(e => Math.max(...P[e].dig.map(d => d.length), P[e].n[2] > 9 ? 2 : 1))) > 1 ? 1.35 : 1) * (now.z ? 40 : act.length > 2 ? 29 : 36) * z;
     const w = W - LW - 3 - gc * (E.length - 1) - sw * (E.length - act.length), h = H - hd - 2 * gr - 3, C = e => ({ k: clamp(si(s, e), 0, 3), n: P[e].n });
-    const F = laySum(act.map(C), w, h, pad, dw, 34 * z) || { u: 1, ch: act.map(e => LAY[C(e).k][0]), cw: act.map(() => w / act.length), rh: [h / 3, h / 3, h / 3] };
+    const F = laySum(act.map(C), w, h, pad, dw, 34 * z, act.some(e => P[e].old) ? 54 * z : 0) || { u: 1, ch: act.map(e => LAY[C(e).k][0]), cw: act.map(() => w / act.length), rh: [h / 3, h / 3, h / 3] };
     const spareW = (w - F.cw.reduce((a, x) => a + x, 0)) / act.length, spareH = (h - F.rh[0] - F.rh[1] - F.rh[2]) / 3, rh = F.rh.map(x => x + spareH), y = [hd, hd + rh[0] + gr / 2, hd + rh[0] + rh[1] + gr * 1.7];
     const it = {}, at = {}, pos = {}; let x = LW;
     const text = (id, X, Y, f, t, cls, o = 1, old) => { if (t !== '') it['t' + id] = { q: 't', x: X, y: Y, f, t: String(t), cls, o, old }; };
     E.forEach(e => {
       const on = act.includes(e), i = act.indexOf(e), k = C(e).k, o = P[e], cw = on ? F.cw[i] + spareW : sw, dim = on ? 1 : 0.34;
       let u, lay; if (on) { u = F.u; lay = F.ch[i]; } else {
-        const best = LAY[k].map(q => { let a = 9 * z; while (a > 0.5 && (wide(k, q, o.n, a) > sw - (o.dig.some(d => d.length > 1) ? 33 : 24) * z || o.n.some((n, r) => tall(k, q, n, a) > rh[r] - 8 * z))) a -= 0.25; return { a, q }; }).sort((p, q) => q.a - p.a)[0]; u = best.a; lay = best.q; }
-      const nm = PL[e][0], hf = Math.min((on ? 18 : 14) * z, (cw - 10 * z) / (nm.length * 0.6)), hw = Math.min(cw, nm.length * hf * 0.6 + 14 * z);
+        const best = LAY[k].map(q => { let a = 9 * z; while (a > 0.3 && (wide(k, q, o.n, a) > sw - (o.dig.some(d => d.length > 1) ? 33 : 24) * z || o.n.some((n, r) => tall(k, q, n, a) > rh[r] - 8 * z))) a -= 0.1; return { a, q }; }).sort((p, q) => q.a - p.a)[0]; u = best.a; lay = best.q; }
+      const hf0 = (on ? 18 : 14) * z, fitH = t => Math.min(hf0, (cw - 10 * z) / (t.length * 0.6)), nm = fitH(PL[e][0]) < Math.min(9, hf0) && SHORT[e] ? SHORT[e] : PL[e][0], hf = fitH(nm), hw = Math.min(cw, nm.length * hf * 0.6 + 14 * z);
       it['1h' + e] = { q: 'r', x: x + (cw - hw) / 2, y: 1, w: hw, h: hd - 5 * z, rx: 7 * z, cls: `b10-hp k${k}`, o: on ? 1 : 0.55 };
       text('h' + e, x + cw / 2, (hd - 5 * z) / 2 + 1, hf, nm, 'b10-ht', on ? 1 : 0.65);
       [o.a, o.b, o.c].forEach((L, r) => {
