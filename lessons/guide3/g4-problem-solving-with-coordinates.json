@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Look at where C is, compared with (2, 8).",
-   "ask": "Which card could be C?",
+   "say": "Go across. The y-coordinate stays the same.",
+   "ask": "What stays the same when you go straight across?",
    "look_for": {
-    "right": "(8, 8)",
-    "mistake": "Picks (2, 10): that point is above, not level."
+    "right": "(6, 1) and (6, 5) · (9, 1) and (9, 5). Both x-coordinates are the same. The y-coordinates stay 1 and 5.",
+    "mistake": "Uses 2 different x-coordinates. The side is not vertical."
    }
   },
   {

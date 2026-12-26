@@ -323,34 +323,20 @@
   "answer": "1 more than 34 is 35, and the ones digit changed."
  },
  "youdo-9": {
-  "goal": "We find: Mariam's number.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Clue 1: 3 tens. 29 has only 2 tens.",
-   "Clue 2: 1 more than it has 1 one.",
-   "Count on 1 from each number. Look for 1 one.",
-   "So 1 more than 30 is 31. Mariam's number is 30. Circle 30."
+   "Look at 35.",
+   "Say the next number: 36.",
+   "Find 36 on a card.",
+   "So 36 is 1 more than 35."
   ],
-  "why": "30 has 3 tens, and 1 more than 30 is 31, which has 1 one.",
+  "why": "The next number is always 1 more.",
   "say": [
-   "My number has 3 tens.",
-   "1 more than 30 is 31.",
-   "Mariam's number is 30."
+   "1 more is the next number.",
+   "36 is 1 more than 35."
   ],
-  "answer": "Mariam's number is 30.",
-  "pic": {
-   "fp": "ivaqyg",
-   "make": [
-    ["Build 29, 30 and 31.", {"k": "gk", "p": [["row", ["b10", 0, 2, 9, {"lab": "29"}], ["b10", 0, 3, 0, {"lab": "30"}], ["b10", 0, 3, 1, {"lab": "31"}], {"gap": 40}]]}],
-    ["Keep the numbers with 3 tens.", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "30"}], ["b10", 0, 3, 1, {"lab": "31"}], {"gap": 60}]]}],
-    ["Add 1 cube to each. Count the ones now.", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"a": [0, 0, 1], "lab": "1 more than 30"}], ["b10", 0, 3, 1, {"a": [0, 0, 1], "lab": "1 more than 31"}], {"gap": 60}]]}]
-   ],
-   "see": [
-    ["Read it two times. Teacher reads, class says it back. Point to 29, 30, 31.", {"k": "own", "marks": [["ring", 68, 6, 58, 52], ["ring", 130, 6, 58, 52], ["ring", 192, 6, 58, 52]]}],
-    ["Clue 1: 3 tens. Look at the tens.", {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", "9"], ["3", "0"], ["3", "1"]], {"hl": 0, "names": ["29", "30", "31"]}]]}],
-    ["Clue 2: look at 1 more than each number.", {"k": "gk", "p": [["tbl", [["Number", "1 more"], ["29", "30"], ["30", "31"], ["31", "32"]], {"hl": [[1, 1], [2, 1], [3, 1]]}]]}],
-    ["So circle the number that fits both clues.", {"k": "gk", "p": [["opt", ["29", "30", "31"]], ["t", "3 tens"], ["t", "1 more has 1 one"]]}]
-   ]
-  }
+  "answer": "36 is 1 more than 35. 35 and 36, or 38 and 39.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 205.0, 1, 70, 86, "r"], ["ring", 285.0, 1, 70, 86, "r"]]}]}
  },
  "youdo-7": {
   "goal": "We find: 1 more than 36 and 1 less than 41.",

@@ -2081,26 +2081,26 @@
   "y": {
    "mode": "swap",
    "slide": 20,
-   "p": "Divide by 10, by 100 and by 1,000. Always make 45. Find 3 ways.",
+   "p": "Write 10, 100 or 1,000 in each box. Make both sides equal. Find 2 ways.",
    "lines": [
-    "{450} ÷ {10} = 45",
-    "{4,500} ÷ {100} = 45",
-    "{45,000} ÷ {1,000} = 45"
+    "4,000 ÷ {10} = 40,000 ÷ {100}",
+    "4,000 ÷ {100} = 40,000 ÷ {1,000}"
    ],
-   "test": "v[0]==45*v[1] and v[1] in (10,100,1000)",
-   "find": "[(45*k,k) for k in (10,100,1000)]",
-   "count": 3,
-   "also": "These are the only 3 ways.",
-   "say": "Every digit moves right when we divide.",
-   "ask": "How many places does ÷ 100 move the digits?",
-   "mistake": "Uses 450 ÷ 100.",
+   "even": true,
+   "test": "F(4000,v[0])==F(40000,v[1])",
+   "find": "[(a,b) for a in (10,100,1000) for b in (10,100,1000) if F(4000,a)==F(40000,b)]",
+   "count": 2,
+   "also": "Both sides are 400, or both sides are 40.",
+   "say": "Find one side first. Then match it.",
+   "ask": "What is 4,000 ÷ 10?",
+   "mistake": "Writes the same number in both boxes.",
    "steps": [
-    "÷ 10 moves the digits 1 place right.",
-    "So the first number is 1 place bigger: 450.",
-    "Check: 450 ÷ 10 = 45.",
-    "So 450 ÷ 10 works."
+    "Try 10 in the first box: 4,000 ÷ 10 = 400.",
+    "The other side must be 400 too.",
+    "40,000 ÷ 100 = 400.",
+    "So 4,000 ÷ 10 = 40,000 ÷ 100."
    ],
-   "why": "The zeros show how many places the digits move."
+   "why": "40,000 is 10 times 4,000, so we divide by 10 times as much."
   },
   "e": {
    "mode": "swap",
@@ -2498,30 +2498,32 @@
   },
   "e": {
    "mode": "add",
-   "p": "The bar is 1 whole. Color some parts red and the rest blue. Complete.",
+   "p": "Use 2 cards. Make a mixed number greater than 2. Write the decimal. Find 3 ways.",
    "lines": [
-    "red: [{3}/10] = {0.3}   blue: [{7}/10] = {0.7}"
+    "{2} [{1}/10] = {2.1}",
+    "{2} [{3}/10] = {2.3}",
+    "{3} [{1}/10] = {3.1}"
    ],
-   "test": "v[0]+v[2]==10 and v[1]==F(v[0],10) and v[3]==F(v[2],10) and v[0]>0 and v[2]>0",
-   "find": "[(a,10-a) for a in range(1,10)]",
    "draw": {
-    "grid": [
-     10,
-     1
+    "cards": [
+     "1",
+     "2",
+     "3"
     ]
    },
-   "count": 9,
-   "also": "Check: red and blue make 10 tenths.",
-   "say": "Each part is 1 tenth.",
-   "ask": "How many parts did you color red?",
-   "mistake": "Writes 3 parts as 0.03.",
+   "test": "v[0]>=2 and v[0]!=v[1] and v[0]*10+v[1]==v[2]*10",
+   "find": "[(a,b) for a in (2,3) for b in (1,2,3) if a!=b]",
+   "also": "3 and 2 tenths = 3.2 works too. There are 4 ways.",
+   "say": "The first digit after the point is the tenths.",
+   "ask": "How many wholes? How many tenths?",
+   "mistake": "Writes 1 and 2 tenths. It is less than 2.",
    "steps": [
-    "Color 3 parts red. That is 3 tenths.",
-    "3 tenths = 0.3.",
-    "7 parts are left for blue.",
-    "So red is 0.3 and blue is 0.7."
+    "Use 2 for the wholes.",
+    "Use 1 for the tenths: 2 and 1 tenth.",
+    "Write 2, the decimal point, then 1.",
+    "So 2 1/10 = 2.1."
    ],
-   "why": "10 equal parts make 1 whole, so each part is 1 tenth."
+   "why": "Tenths go in the first place after the decimal point."
   }
  },
  "g4-equivalent-fractions-decimals-and-percentages": {
@@ -3169,24 +3171,24 @@
   "e": {
    "mode": "swap",
    "slide": 23,
-   "p": "Make both sides equal. Do not use 3 fourths again. Find 2 ways.",
+   "p": "The answer is always 18. What could the missing numbers be? Find 2 ways.",
    "lines": [
-    "[3/4] of 24 = [{1}/{2}] of {36}",
-    "[3/4] of 24 = [{2}/{3}] of {27}"
+    "[1/2] of {36} = 18",
+    "[{2}/{3}] of {27} = 18"
    ],
-   "test": "F(v[0],v[1])*v[2]==18 and F(v[0],v[1])!=F(3,4) and 0<v[0]<v[1]",
-   "find": "[(a,b,18*b//a) for b in range(2,7) for a in range(1,b) if 18*b%a==0 and F(a,b)!=F(3,4)]",
-   "also": "Check: both sides must be 18.",
-   "say": "Find the left side first. It is 18.",
-   "ask": "18 is half of what number?",
-   "mistake": "Uses 24 on both sides with a different fraction.",
+   "test": "v==[36] if len(v)==1 else F(v[0],v[1])*v[2]==18",
+   "find": "[(a,b,18*b//a) for b in range(2,10) for a in range(1,b) if 18*b%a==0]",
+   "also": "3 fourths of 24 and 1 third of 54 work too.",
+   "say": "Divide by the denominator. Multiply by the numerator.",
+   "ask": "Half of which number is 18?",
+   "mistake": "Writes 9 in the first line. That is half of 18.",
    "steps": [
-    "24 ÷ 4 = 6, and 6 × 3 = 18.",
-    "The other side must be 18 too.",
-    "18 is 1 half of 36.",
-    "So 3 fourths of 24 = 1 half of 36."
+    "1 half of the number is 18.",
+    "The other half is 18 too.",
+    "18 + 18 = 36.",
+    "So 1/2 of 36 = 18."
    ],
-   "why": "Different fractions of different amounts can be equal."
+   "why": "Equal parts make the whole."
   }
  },
  "g4-inverse-operations-addition-and-subtraction": {

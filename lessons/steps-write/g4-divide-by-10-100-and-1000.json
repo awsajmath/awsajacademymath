@@ -226,20 +226,21 @@
   "fill": ["0"]
  },
  "youdo-6": {
-  "goal": "We find: 3 ways that work.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "÷ 10 moves the digits 1 place right.",
-   "So the first number is 1 place bigger: 450.",
-   "Check: 450 ÷ 10 = 45.",
-   "So 450 ÷ 10 works."
+   "Try 10 in the first box: 4,000 ÷ 10 = 400.",
+   "The other side must be 400 too.",
+   "40,000 ÷ 100 = 400.",
+   "So 4,000 ÷ 10 = 40,000 ÷ 100."
   ],
-  "why": "The zeros show how many places the digits move.",
+  "why": "40,000 is 10 times 4,000, so we divide by 10 times as much.",
   "say": [
-   "Every digit moves right when we divide.",
-   "450 ÷ 10 = 45"
+   "Find one side first.",
+   "Then match it.",
+   "4,000 ÷ 10 = 40,000 ÷ 100"
   ],
-  "answer": "450 ÷ 10 = 45 · 4,500 ÷ 100 = 45 · 45,000 ÷ 1,000 = 45. These are the only 3 ways.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 10 = 45"]}]], "write": [{"k": "eq", "rows": ["? ÷ 10 = 45"]}, {"k": "eq", "rows": ["450 ÷ 10 = 45"]}, {"k": "eq", "rows": ["450 ÷ 10 = 45"]}, {"k": "eq", "rows": ["450 ÷ 10 = 45", "4,500 ÷ 100 = 45", "45,000 ÷ 1,000 = 45"]}]}
+  "answer": "4,000 ÷ 10 = 40,000 ÷ 100 · 4,000 ÷ 100 = 40,000 ÷ 1,000. Both sides are 400, or both sides are 40.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4,000 ÷ 10 = 40,000 ÷ ?"]}]], "write": [{"k": "eq", "rows": ["4,000 ÷ 10 = 40,000 ÷ ?"]}, {"k": "eq", "rows": ["4,000 ÷ 10 = 40,000 ÷ ?"]}, {"k": "eq", "rows": ["4,000 ÷ 10 = 40,000 ÷ 100"]}, {"k": "eq", "rows": ["4,000 ÷ 10 = 40,000 ÷ 100", "4,000 ÷ 100 = 40,000 ÷ 1,000"]}]}
  },
  "exit-0": {
   "goal": "We find: 4,700 ÷ 100.",

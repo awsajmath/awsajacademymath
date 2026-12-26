@@ -249,31 +249,20 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: a shape with 4 sides we can draw.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Draw 4 dots for corners.",
-   "Join 2 dots with a straight line.",
-   "Join the rest. Count the sides.",
-   "So here is 1 way."
+   "Count the sides of each shape.",
+   "Color each shape with 4 sides.",
+   "Draw one more shape with 4 sides.",
+   "So all these shapes have 4 sides."
   ],
-  "why": "A shape with 4 straight sides can be a square or a rectangle.",
+  "why": "A shape keeps its 4 sides when it is turned.",
   "say": [
-   "4 dots, 4 sides.",
-   "A rectangle."
+   "Count the sides: 1, 2, 3, 4.",
+   "All these shapes have 4 sides."
   ],
-  "answer": "Here is a rectangle. It has 4 straight sides.",
-  "pic": {
-   "fp": "1ikfc20",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -8, 344, 224], "marks": [["dot", 74, 50, "r"], ["dot", 254, 50, "r"], ["dot", 254, 160, "r"], ["dot", 74, 160, "r"]]},
-    {"k": "own", "crop": [-8, -8, 344, 224], "marks": [["line", 74, 50, 254, 50, "r"], ["dot", 74, 50, "r"], ["dot", 254, 50, "r"], ["dot", 254, 160, "r"], ["dot", 74, 160, "r"]]},
-    {"k": "own", "crop": [-8, -8, 344, 224], "marks": [["line", 74, 50, 254, 50, "r"], ["line", 254, 50, 254, 160, "r"], ["line", 254, 160, 74, 160, "r"], ["line", 74, 160, 74, 50, "r"], ["dot", 74, 50, "r"], ["dot", 254, 50, "r"], ["dot", 254, 160, "r"], ["dot", 74, 160, "r"], ["t", 164, 32, "1", "k", 30], ["t", 278, 105, "2", "k", 30], ["t", 164, 186, "3", "k", 30], ["t", 50, 105, "?", "k", 30]]},
-    {"k": "own", "crop": [-8, -8, 344, 224], "marks": [["paint", "M74 50L254 50L254 160L74 160Z", "g", 1], ["dot", 74, 50, "r"], ["dot", 254, 50, "r"], ["dot", 254, 160, "r"], ["dot", 74, 160, "r"], ["t", 164, 32, "1", "k", 30], ["t", 278, 105, "2", "k", 30], ["t", 164, 186, "3", "k", 30], ["t", 50, 105, "4", "b", 38]]}
-   ]
-  },
-  "note": "Any closed shape with 4 straight sides is right, such as a square or a rectangle."
+  "answer": "There are 3 to color. Count 4 sides on the new one.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M12 38L92 38L92 118L12 118z", "y"], ["paint", "M222 20L274 20L274 136L222 136z", "y"], ["paint", "M438 22L494 78L438 134L382 78z", "y"], ["path", "M524 52h96v50h-96z", "r"]]}]}
  },
  "warm-0": {
   "goal": "We find: how many dots there are.",

@@ -31,7 +31,7 @@ def marks_svg(M):
 def main(name, out, only):
     D = json.load(open(f'{B}/data/{name}.json', encoding='utf-8')); P = draw.load(); cells, no, bad = [], [], 0
     for slug, d in D.items():
-        for k in 'ye':
+        for k in d:
             p = d.get(k); key = f'{slug}.{k}'
             if not p or not p.get('draw') or (only and key not in only): continue
             if 'pic' in p['draw'] and key not in P: no.append(key); continue

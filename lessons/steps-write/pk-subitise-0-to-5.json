@@ -417,29 +417,20 @@
   }
  },
  "youdo-4": {
-  "goal": "We find: how to draw 4 dots.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Look at the empty plate.",
-   "Draw 2 dots. How many more?",
-   "So draw 2 more. Now there are 4."
+   "Draw 4 dots in a square.",
+   "Draw 4 dots in a row.",
+   "So both plates have 4 dots."
   ],
-  "why": "2 and 2 make 4.",
+  "why": "4 is still 4 in a new pattern.",
   "say": [
-   "Draw 2 and 2.",
-   "4 dots."
+   "I see 4.",
+   "I see 4 here too.",
+   "Both plates have 4 dots."
   ],
-  "answer": "4 dots are on the plate.",
-  "pic": {
-   "fp": "9a564z",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-40, -4, 326, 254]},
-    {"k": "own", "crop": [-40, -4, 326, 254], "marks": [["paint", "M72 88a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M142 88a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["t", 123, 158, "?", "k", 30]]},
-    {"k": "own", "crop": [-40, -4, 326, 254], "marks": [["paint", "M72 88a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M142 88a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M72 158a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M142 158a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1]]}
-   ]
-  },
-  "note": "The 4 dots can be in any place on the plate."
+  "answer": "Any 2 patterns work. Each plate has 4 dots.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M99 92a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M183 92a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M99 176a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M183 176a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M389 134a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M437 134a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M485 134a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M533 134a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"]]}]}
  },
  "youdo-5": {
   "goal": "We find: one that works.",

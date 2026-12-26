@@ -480,22 +480,21 @@
   "fill": ["5"]
  },
  "youdo-6": {
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Pick 5s.",
-   "Count in 5s: 5, 10, 15, 20.",
-   "That is 4 counters.",
-   "So 4 counters with a value of 5 make 20."
+   "Look at the 5s.",
+   "Count in 5s: 5, 10.",
+   "That is 2 counters.",
+   "So 2 counters of 5 make 10."
   ],
-  "why": "Counters with a greater value need fewer counters.",
+  "why": "1 counter can be worth more than 1.",
   "say": [
-   "Pick a value.",
-   "Count in it until 20.",
-   "4 counters.",
-   "Each value is 5."
+   "Count in 2s,",
+   "or count in 5s.",
+   "2 counters of 5 make 10."
   ],
-  "answer": "4 counters. Each value is 5 · 2 counters. Each value is 10. 10 counters with a value of 2 also works.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? counters. Each value is ?."]}]], "write": [{"k": "eq", "rows": ["? counters. Each value is ?."]}, {"k": "eq", "rows": ["? counters. Each value is 5."]}, {"k": "eq", "rows": ["4 counters. Each value is 5."]}, {"k": "eq", "rows": ["4 counters. Each value is 5.", "2 counters. Each value is 10."]}]}
+  "answer": "2 counters of 5 make 10. 5 counters of 2, and 2 counters of 5.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 23, 5, 494, 94, "r"], ["ring", 23, 107, 194, 94, "r"]]}]}
  },
  "youdo-7": {
   "goal": "We decide: which set has a total value of 10?",

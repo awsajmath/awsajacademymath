@@ -359,37 +359,21 @@
   "box": ["2", "1"]
  },
  "youdo-7": {
-  "goal": "We find: the card that could be C.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "C is level with (2, 8). y stays the same on a horizontal side.",
-   "C must have y = 8.",
-   "The y numbers on 3 cards are 2, 7 and 10. They do not fit.",
-   "So write the card with y = 8. C is (8, 8)."
+   "Start at (2, 1). Go 4 squares right: (6, 1).",
+   "Start at (2, 5). Go 4 squares right: (6, 5).",
+   "Join the 4 vertices.",
+   "So the other vertices are (6, 1) and (6, 5)."
   ],
-  "why": "All points on a horizontal line have the same y.",
+  "why": "Sides across from each other in a rectangle are equal.",
   "say": [
-   "C is level with (2, 8).",
-   "The y stays the same.",
-   "I look at the second number."
+   "Go across.",
+   "The y-coordinate stays the same.",
+   "(6, 1) and (6, 5)"
   ],
-  "answer": "C is (8, 8). C is level with (2, 8), so its y-coordinate is 8.",
-  "pic": {
-   "fp": "31g80v",
-   "make": [
-    ["Put a counter on (2, 8).", {"k": "grid", "x": [0, 11], "y": [0, 11], "pts": [[2, 8, "(2, 8)"]]}],
-    ["C is level with (2, 8). Lay a paper arrow straight across from (2, 8). What stays the same: x or y?", {"k": "grid", "x": [0, 11], "y": [0, 11], "pts": [[2, 8, "(2, 8)"]], "arrows": [[2, 8, 10.6, 8]]}],
-    ["Test the card (7, 2). Go 7 across and 2 up. Is it on the arrow?", {"k": "grid", "x": [0, 11], "y": [0, 11], "pts": [[2, 8, "(2, 8)"], [7, 2, "(7, 2)", "g"]], "arrows": [[2, 8, 10.6, 8]]}],
-    ["Test each card that is left. Which point is on the arrow?", [{"k": "grid", "x": [0, 11], "y": [0, 11], "pts": [[2, 8, "(2, 8)"], [7, 2, "(7, 2)", "g"]], "arrows": [[2, 8, 10.6, 8]]}, {"k": "cards", "items": ["(7, 2)", "(9, 7)", "(8, 8)", "(2, 10)"], "dim": [0]}]]
-   ],
-   "see": [
-    ["Look at the rectangle. Find C. Then look at the 4 cards.", {"k": "own", "marks": [["ring", 394.5, 82.4, 26, 26]]}],
-    ["C is level with (2, 8). Trace that side. What stays the same: x or y?", {"k": "own", "marks": [["line", 293.9, 95.4, 407.5, 95.4, "r"]], "crop": [0, -2, 680, 342]}],
-    ["y stays the same on a horizontal side. y = 8 for C.", {"k": "own", "marks": [["line", 293.9, 95.4, 407.5, 95.4, "r"], ["t", 350.7, 73.4, "y = 8", "r", 25]], "crop": [0, -2, 680, 342]}],
-    ["Look at the card (7, 2). The second number is y. Is it 8?", [{"k": "own", "marks": [["line", 293.9, 95.4, 407.5, 95.4, "r"], ["t", 350.7, 73.4, "y = 8", "r", 25]], "crop": [90, -2, 480, 262], "h": 190}, {"k": "cards", "items": ["(7, 2)", "(9, 7)", "(8, 8)", "(2, 10)"], "now": [0]}]],
-    ["So test the second number on each card. Write the card that fits.", [{"k": "own", "marks": [["line", 293.9, 95.4, 407.5, 95.4, "r"], ["t", 350.7, 73.4, "y = 8", "r", 25]], "crop": [90, -2, 480, 262], "h": 190}, {"k": "cards", "items": ["(7, 2)", "(9, 7)", "(8, 8)", "(2, 10)"], "dim": [0]}]]
-   ]
-  },
-  "box": ["8", "8"]
+  "answer": "(6, 1) and (6, 5) · (9, 1) and (9, 5). Both x-coordinates are the same. The y-coordinates stay 1 and 5.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["(6, 1) and (6, ?)"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["(6, 1) and (6, ?)"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M175.71 340.57L535.71 340.57L535.71 134.86L175.71 134.86z", "g"], ["path", "M175.71 340.57L381.43 340.57L381.43 134.86L175.71 134.86z", "r"], ["dot", 381.4285714285714, 340.57142857142856, "r"], ["t", 381.4285714285714, 364.57142857142856, "(6, 1)", "r", 23], ["dot", 381.4285714285714, 134.85714285714286, "r"], ["t", 381.4285714285714, 110.85714285714286, "(6, 5)", "r", 23], ["dot", 535.7142857142858, 340.57142857142856, "g"], ["t", 535.7142857142858, 364.57142857142856, "(9, 1)", "g", 23], ["dot", 535.7142857142858, 134.85714285714286, "g"], ["t", 535.7142857142858, 110.85714285714286, "(9, 5)", "g", 23]]}, {"k": "eq", "rows": ["(6, 1) and (6, 5)", "(9, 1) and (9, 5)"]}]]}
  },
  "wedo-2": {
   "goal": "We find: the coordinates of M.",

@@ -293,22 +293,20 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["240 ÷ 4 = ?"]}]], "write": [{"k": "eq", "rows": ["240 ÷ 4 = ?"]}, {"k": "eq", "rows": ["240 ÷ 4 = ?"]}, {"k": "eq", "rows": ["240 ÷ 4 = ?"]}, {"k": "eq", "rows": ["240 ÷ 4 = 60", "240 ÷ 6 = 40", "240 ÷ 40 = 6"]}]}
  },
  "youdo-7": {
-  "goal": "We find: 40 × 3 = ? and 40 × 30 = ?",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "4 × 3 = 12.",
-   "40 × 3 is 12 tens: 120.",
-   "40 × 30 is 10 times as big as 40 × 3.",
-   "Amir made both numbers 10 times as big, but gave the total for only one.",
-   "So 40 × 3 = 120 and 40 × 30 = 1,200. Amir is wrong."
+   "Draw 2 rows with 3 tens in each row.",
+   "Each row is 30. Count all the tens: 60.",
+   "Write the multiplication: 2 × 30 = 60.",
+   "So the division is 60 ÷ 2 = 30."
   ],
-  "why": "Two numbers 10 times as big make the total 100 times as big.",
+  "why": "Division takes the same equal rows apart.",
   "say": [
-   "40 × 3 = 120.",
-   "40 × 30 is 10 times 120.",
-   "40 × 30 = 1,200."
+   "Multiplication and division use the same array.",
+   "2 × 30 = 60"
   ],
-  "answer": "40 × 3 = 120. 40 × 30 = 1,200, not 120.",
-  "keep": [{"k": "gk", "p": [["arr", 4, 3, {}], ["eq", "4 × 3 = 12", 38]]}, {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 4, 0, {"lab": "40"}], {"gap": 30}], ["eq", "40 × 3 = 120", 38]]}, 2, 3, {"k": "gk", "p": [["eq", "40 × 3 = {b:120}", 38], ["eq", "40 × 30 = {b:1,200}", 38], ["t", "Amir’s 120 is only 40 × 3.", "k", 26]]}]
+  "answer": "2 × 30 = 60 · 60 ÷ 2 = 30. Any equal rows work. 3 rows of 4 tens: 3 × 40 = 120.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 × ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2 × ? = ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M168 72a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 210, 72, "10", "k", 36], ["paint", "M278 72a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 320, 72, "10", "k", 36], ["paint", "M388 72a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 430, 72, "10", "k", 36], ["paint", "M168 178a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 210, 178, "10", "k", 36], ["paint", "M278 178a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 320, 178, "10", "k", 36], ["paint", "M388 178a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 430, 178, "10", "k", 36]]}, {"k": "eq", "rows": ["2 × 30 = 60", "60 ÷ 2 = 30"]}]]}
  },
  "ido-1": {
   "goal": "We find: 3 × 40 and 120 ÷ 3.",

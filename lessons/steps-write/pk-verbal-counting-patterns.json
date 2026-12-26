@@ -466,21 +466,19 @@
   }
  },
  "youdo-5": {
-  "goal": "We find: 3 ways that work.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Pick 19. After 19 comes 20.",
-   "Pick 29. After 29 comes 30.",
-   "Pick 30. After 30 comes 31.",
-   "So there are 3 ways."
+   "Look at 29.",
+   "Say the next number: 30.",
+   "So 30 comes just after 29."
   ],
-  "why": "After a number with 9 comes a new ten.",
+  "why": "After 9 ones comes a new ten.",
   "say": [
-   "Pick a card.",
-   "Say the next number.",
-   "After 19 comes 20."
+   "After 29 comes 30.",
+   "30 comes just after 29."
   ],
-  "answer": "After 19 comes 20 · After 29 comes 30 · After 30 comes 31. There are only 3 ways with these cards.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["After 19 comes 20.", "After 29 comes 30.", "After 30 comes 31."]}]]}
+  "answer": "19 and 20, 29 and 30, or 30 and 31.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 285.0, 1, 70, 86, "r"], ["ring", 365.0, 1, 70, 86, "r"]]}]}
  },
  "youdo-6": {
   "goal": "We find: an answer that works.",

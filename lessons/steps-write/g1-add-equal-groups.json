@@ -485,20 +485,19 @@
   "pic": {"fp": "1wjc371", "make": [["Make 3 towers of 5 cubes. Lay them in a line.", {"k": "arr", "r": 1, "c": 15, "as": "cube", "cuts": [5, 10], "top": "5 + 5 + 5"}], ["Make 5 towers of 3 cubes. Lay them in a line.", {"k": "arr", "r": 1, "c": 15, "as": "cube", "cuts": [3, 6, 9, 12], "top": "3 + 3 + 3 + 3 + 3"}], ["Put 1 counter for each cube. Is one line longer?", {"k": "gk", "p": [["cu", [[5, "r"], [5, "b"], [5, "r"]], {"per": 16}], ["cu", [[3, "r"], [3, "b"], [3, "r"], [3, "b"], [3, "r"]], {"per": 16}]]}]], "see": [["Look at the 2 pictures: groups of 5 and groups of 3.", {"k": "own"}], ["Draw a bar with 3 parts of 5.", [{"k": "own", "marks": [["ring", 2, 2, 240, 72]], "h": 140}, {"k": "bar", "rows": [{"lab": "5s", "parts": [[5, "5"], [5, "5"], [5, "5"]], "top": "?"}]}]], ["Draw a bar with 5 parts of 3 under it.", [{"k": "own", "marks": [["ring", 0, 80, 372, 76]], "h": 140, "crop": [-4, 0, 380, 160]}, {"k": "bar", "rows": [{"lab": "5s", "parts": [[5, "5"], [5, "5"], [5, "5"]], "top": "?"}, {"lab": "3s", "parts": [[3, "3", "g"], [3, "3", "g"], [3, "3", "g"], [3, "3", "g"], [3, "3", "g"]], "under": [[0, 4, "?"]]}]}]], ["Look at the ends of the bars. Count each bar.", [{"k": "own", "h": 140}, {"k": "bar", "rows": [{"lab": "5s", "parts": [[5, "5"], [5, "5"], [5, "5"]], "top": "?"}, {"lab": "3s", "parts": [[3, "3", "g"], [3, "3", "g"], [3, "3", "g"], [3, "3", "g"], [3, "3", "g"]], "under": [[0, 4, "?"]]}]}]], ["So circle True or False. Write what both make.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["True", "False"]}]]]}
  },
  "youdo-10": {
-  "goal": "We find: our own problem that works.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Pick a number: 4.",
-   "Draw 4 dots in each group.",
-   "4 + 4 = 8. 8 + 4 = 12.",
-   "So 4 + 4 + 4 = 12."
+   "Find the group with the most dots: 5.",
+   "Draw 3 more dots with the 2 dots.",
+   "Draw 2 more dots with the 3 dots.",
+   "So 5 + 5 + 5 = 15."
   ],
-  "why": "Equal groups: add the same number each time.",
+  "why": "Groups are equal when each one has the same number.",
   "say": [
-   "Pick a number.",
-   "Draw it 3 times.",
-   "4 + 4 + 4 = 12"
+   "Equal groups have the same number.",
+   "5 + 5 + 5 = 15"
   ],
-  "answer": "4 + 4 + 4 = 12. Check: the 3 groups have the same number of dots.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4 + 4 + 4 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["4 + 4 + 4 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 + 4 + 4 = ?"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M31.95 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M83.95 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M135.95 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M31.95 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M249.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M301.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M353.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M249.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M466.61 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "b"], ["paint", "M518.61 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "b"], ["paint", "M570.61 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "b"], ["paint", "M466.61 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "b"]]}, {"k": "eq", "rows": ["4 + 4 + 4 = 12"]}]]}
+  "answer": "5 + 5 + 5 = 15. 6 in each group works too: 6 + 6 + 6 = 18.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["5 + 5 + 5 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["5 + 5 + 5 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["5 + 5 + 5 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["5 + 5 + 5 = ?"]}], [{"k": "own", "marks": [["paint", "M137.67 72a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M29.67 130a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M83.67 130a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M464.33 130a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"], ["paint", "M518.33 130a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "r"]]}, {"k": "eq", "rows": ["5 + 5 + 5 = 15"]}]]}
  }
 }

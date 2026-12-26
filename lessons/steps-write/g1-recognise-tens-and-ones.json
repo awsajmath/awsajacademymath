@@ -479,41 +479,20 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, ?, ?, ?"]}]], "write": [{"k": "eq", "rows": ["?, ?, ?, ?"]}, {"k": "eq", "rows": ["14, 24, ?, ?"]}, {"k": "eq", "rows": ["14, 24, 34, 44"]}, {"k": "eq", "rows": ["14, 24, 34, 44"]}]}
  },
  "youdo-8": {
-  "goal": "We find: how many more candles Yousef needs.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "68 is 6 tens and 8 ones.",
-   "4 boxes of 10 is 4 tens.",
-   "6 tens − 4 tens = 2 tens. 2 tens is 20.",
-   "The boxes give no ones. Yousef needs all 8 ones.",
-   "So Yousef needs 2 tens and 8 ones: 28 more candles."
+   "Pick 2 cards: 3 and 2.",
+   "Put the greater one in the tens: 3 tens.",
+   "The other one is the ones: 2 ones.",
+   "So 3 tens and 2 ones make 32."
   ],
-  "why": "Yousef has 40. 40 + 28 = 68.",
+  "why": "The place of a digit tells its value.",
   "say": [
-   "68 is 6 tens, 8 ones.",
-   "Yousef has 4 tens.",
-   "Yousef needs 28 more."
+   "The first digit is the tens.",
+   "3 tens 2 ones = 32"
   ],
-  "answer": "Yousef needs 28 more candles.",
-  "pic": {
-   "fp": "kqakeo",
-   "make": [
-    ["Take 4 rods. These are Yousef's 4 boxes: 40 candles.", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "40"}]]}],
-    ["Yousef needs 68. How many tens and ones is 68?", [{"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "40"}]]}, {"k": "eq", "rows": ["68 = ? tens and ? ones"]}]],
-    ["68 is 6 tens and 8 ones.", [{"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "40"}]]}, {"k": "eq", "rows": ["68 = 6 tens and 8 ones"]}]],
-    ["Add rods, one at a time. Stop at 6 rods.", [{"k": "gk", "p": [["b10", 0, 4, 0, {"a": [0, 1, 0]}]]}, {"k": "eq", "rows": ["68 = 6 tens and 8 ones"]}]],
-    ["Then add 8 cubes, one at a time. How much do you add?", [{"k": "gk", "p": [["b10", 0, 4, 0, {"a": [0, 1, 1]}]]}, {"k": "eq", "rows": ["40 + ? = 68"]}]]
-   ],
-   "see": [
-    ["Read it two times. Teacher reads, class says it back. Point to the 4 boxes.", {"k": "own"}],
-    ["Each box has 10 candles. How many candles in 4 boxes?", {"k": "own", "marks": [["t", 22.400000000000002, -6.0, "?", "b", 18], ["t", 70.4, -6.0, "?", "b", 18], ["t", 118.40000000000002, -6.0, "?", "b", 18], ["t", 166.40000000000003, -6.0, "?", "b", 18]], "crop": [-6, -24, 206, 114]}],
-    ["10, 20, 30, 40. Yousef has 40 candles.", {"k": "own", "marks": [["t", 22.400000000000002, -6.0, "10", "b", 18], ["t", 70.4, -6.0, "20", "b", 18], ["t", 118.40000000000002, -6.0, "30", "b", 18], ["t", 166.40000000000003, -6.0, "40", "b", 18]], "crop": [-6, -24, 206, 114]}],
-    ["Yousef needs 68. Jump in 10s from 40. How much is 2 jumps?", [{"k": "own", "marks": [["t", 22.400000000000002, -6.0, "10", "b", 18], ["t", 70.4, -6.0, "20", "b", 18], ["t", 118.40000000000002, -6.0, "30", "b", 18], ["t", 166.40000000000003, -6.0, "40", "b", 18]], "crop": [-6, -24, 206, 114], "h": 150}, {"k": "line", "lo": 40, "hi": 70, "step": 1, "lab": [40, 50, 60, 68], "jumps": [[40, 50, "10"], [50, 60, "10"]], "pts": [[68, "68", "r"]]}]],
-    ["2 jumps of 10 is 20.", [{"k": "own", "marks": [["t", 22.400000000000002, -6.0, "10", "b", 18], ["t", 70.4, -6.0, "20", "b", 18], ["t", 118.40000000000002, -6.0, "30", "b", 18], ["t", 166.40000000000003, -6.0, "40", "b", 18]], "crop": [-6, -24, 206, 114], "h": 150}, {"k": "line", "lo": 40, "hi": 70, "step": 1, "lab": [40, 50, 60, 68], "jumps": [[40, 60, "20"]], "pts": [[68, "68", "r"]]}]],
-    ["Now jump the ones from 60 to 68. How many ones?", [{"k": "own", "marks": [["t", 22.400000000000002, -6.0, "10", "b", 18], ["t", 70.4, -6.0, "20", "b", 18], ["t", 118.40000000000002, -6.0, "30", "b", 18], ["t", 166.40000000000003, -6.0, "40", "b", 18]], "crop": [-6, -24, 206, 114], "h": 150}, {"k": "line", "lo": 40, "hi": 70, "step": 1, "lab": [40, 50, 60, 68], "jumps": [[40, 60, "20"], [60, 68, "?"]], "pts": [[68, "", "r"]]}]],
-    ["So add the tens and the ones you jumped. Write how many more.", [{"k": "own", "marks": [["t", 22.400000000000002, -6.0, "10", "b", 18], ["t", 70.4, -6.0, "20", "b", 18], ["t", 118.40000000000002, -6.0, "30", "b", 18], ["t", 166.40000000000003, -6.0, "40", "b", 18]], "crop": [-6, -24, 206, 114], "h": 150}, {"k": "line", "lo": 40, "hi": 70, "step": 1, "lab": [40, 50, 60, 68], "jumps": [[40, 60, "20"], [60, 68, "?"]], "pts": [[68, "", "r"]]}]]
-   ]
-  },
-  "fill": ["8"]
+  "answer": "3 tens 2 ones = 32 · 5 tens 2 ones = 52 · 5 tens 3 ones = 53. These are the only 3 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 tens 2 ones = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 tens 2 ones = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3 tens 2 ones = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3 tens 2 ones = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3 tens 2 ones = 32", "5 tens 2 ones = 52", "5 tens 3 ones = 53"]}]]}
  },
  "exit-1": {
   "goal": "We decide: is the number 14?",

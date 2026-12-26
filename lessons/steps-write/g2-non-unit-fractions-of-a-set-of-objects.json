@@ -442,20 +442,19 @@
   "answer": "5/6 of 18 = 15."
  },
  "youdo-10": {
-  "goal": "We find: 3 ways that work.",
+  "goal": "We find: an answer that works.",
   "steps": [
    "2 parts make 6, so 1 part is 3.",
-   "Pick 4 equal parts.",
-   "4 × 3 = 12.",
+   "Make 4 equal parts, with 3 in each part.",
+   "The whole is 4 × 3 = 12.",
    "So 2 fourths of 12 is 6."
   ],
-  "why": "The denominator tells how many parts of 3 there are.",
+  "why": "More equal parts of 3 make a greater whole.",
   "say": [
-   "If 2 parts make 6,",
-   "1 part is 3.",
+   "1 part is always 3.",
    "2/3 of 9 = 6"
   ],
-  "answer": "2/3 of 9 = 6 · 2/4 of 12 = 6 · 2/5 of 15 = 6. The second number is always 3 times the first number.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2/3 of ? = 6"]}]], "write": [{"k": "eq", "rows": ["2/3 of ? = 6"]}, {"k": "eq", "rows": ["2/3 of ? = 6"]}, {"k": "eq", "rows": ["2/3 of ? = 6"]}, {"k": "eq", "rows": ["2/3 of 9 = 6", "2/4 of 12 = 6", "2/5 of 15 = 6"]}]}
+  "answer": "2/3 of 9 = 6 · 2/4 of 12 = 6 · 2/5 of 15 = 6. The whole is always 3 times the number of parts.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M80 102h96v68h-96z", "r"], ["paint", "M176 102h96v68h-96z", "r"], ["path", "M272 102h96v68h-96z", "k"], ["path", "M368 102h96v68h-96z", "k"], ["t", 128.0, 136, "3", "k", 36], ["t", 224.0, 136, "3", "k", 36], ["t", 320.0, 136, "3", "k", 36], ["t", 416.0, 136, "3", "k", 36]]}, {"k": "eq", "rows": ["2/3 of 9 = 6", "2/4 of 12 = 6", "2/5 of 15 = 6"]}]]}
  }
 }

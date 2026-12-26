@@ -513,18 +513,17 @@
  "youdo-9": {
   "goal": "We find: an answer that works.",
   "steps": [
-   "Pick how many equal parts: 5.",
-   "Each interval is 1 fifth.",
-   "The second line is 2 fifths.",
-   "So A could be 2 fifths."
+   "Look at the line. 3 lines are inside 0 and 1.",
+   "Count the equal parts: 4.",
+   "Each part is 1 fourth.",
+   "So 3 lines make intervals of 1 fourth."
   ],
-  "why": "The second line is 2 intervals from 0.",
+  "why": "Each line inside makes 1 more part.",
   "say": [
-   "5 equal parts:",
-   "A is at 2 fifths.",
-   "A = 2/3"
+   "Count the intervals, not the lines.",
+   "3 lines inside: each interval is 1/4"
   ],
-  "answer": "A = 2/3 · A = 2/5 · A = 2/10. Any denominator that is 3 or more.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["A = 2/?"]}]], "write": [{"k": "eq", "rows": ["A = 2/?"]}, {"k": "eq", "rows": ["A = 2/?"]}, {"k": "eq", "rows": ["A = 2/?"]}, {"k": "eq", "rows": ["A = 2/3", "A = 2/5", "A = 2/10"]}]}
+  "answer": "3 lines inside: each interval is 1/4 · 4 lines inside: each interval is 1/5. The number of parts is always 1 more than the lines.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 lines inside: each interval is 1/?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 lines inside: each interval is 1/?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M39 50Q105.5 22 172 50", "r"], ["t", 105.5, 20, "1/4", "r", 24], ["path", "M182 50Q248.5 22 315 50", "r"], ["t", 248.5, 20, "1/4", "r", 24], ["path", "M325 50Q391.5 22 458 50", "r"], ["t", 391.5, 20, "1/4", "r", 24], ["path", "M468 50Q534.5 22 601 50", "r"], ["t", 534.5, 20, "1/4", "r", 24]]}, {"k": "eq", "rows": ["3 lines inside: each interval is 1/4", "4 lines inside: each interval is 1/5"]}]]}
  }
 }

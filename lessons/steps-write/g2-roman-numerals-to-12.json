@@ -142,21 +142,20 @@
   "answer": "The time is half past 11. Circle half past 11."
  },
  "youdo-7": {
-  "goal": "We find: 4 ways that work.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "The hours between 4 and 9 are 5, 6, 7 and 8.",
-   "5 is V.",
-   "Add I after V for 1 more: VI, VII, VIII.",
-   "So the hours are V, VI, VII and VIII."
+   "Write the numbers in Roman numerals from 1 to 12.",
+   "Count the letters in each one.",
+   "III, VII and XII have 3 letters.",
+   "So the numbers are 3, 7 and 12."
   ],
-  "why": "I after V means 1 more.",
+  "why": "Each I after a letter adds 1 more.",
   "say": [
-   "V is 5.",
-   "Add I for each 1 more.",
-   "V, VI, VII, VIII"
+   "Count the letters: I, V and X.",
+   "3 = III"
   ],
-  "answer": "V, VI, VII, VIII. V = 5, VI = 6, VII = 7, VIII = 8.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, ?, ?, ?"]}]], "write": [{"k": "eq", "rows": ["?, ?, ?, ?"]}, {"k": "eq", "rows": ["V, ?, ?, ?"]}, {"k": "eq", "rows": ["V, VI, VII, VIII"]}, {"k": "eq", "rows": ["V, VI, VII, VIII"]}]}
+  "answer": "3 = III · 7 = VII · 12 = XII. VIII has 4 letters. These are the only 3.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = ?"]}]], "write": [{"k": "eq", "rows": ["? = ?"]}, {"k": "eq", "rows": ["? = ?"]}, {"k": "eq", "rows": ["3 = III"]}, {"k": "eq", "rows": ["3 = III", "7 = VII", "12 = XII"]}]}
  },
  "warm-3": {
   "goal": "We find: 56 + 37 = .",

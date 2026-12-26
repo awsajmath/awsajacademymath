@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "There is more than one right answer here.",
-   "ask": "What is one part you could pick?",
+   "say": "The 2 parts make 11.",
+   "ask": "Are there more cars in the box?",
    "look_for": {
-    "right": "Parts that make 11, like 5 and 6",
-    "mistake": "Writes 2 parts that do not make 11."
+    "right": "Box 6 + floor 5 = 11 · box 8 + floor 3 = 11 · box 10 + floor 1 = 11. 7 and 4, and 9 and 2, work too.",
+    "mistake": "Writes 5 in the box and 6 on the floor."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "Was the missing number the whole or a part?",
    "look_for": {
-    "right": "1: 7 + 4 = 11 apples · 2: 9 + ? = 17 · ? = 8 sheep · 3: More than one answer. One way: 5 + 6 = 11.",
+    "right": "1: 7 + 4 = 11 apples · 2: 9 + ? = 17 · ? = 8 sheep · 3: Box 6 + floor 5 = 11 · box 8 + floor 3 = 11 · box 10 + floor 1 = 11. 7 and 4, and 9 and 2, work too.",
     "mistake": "Adds every number in the story."
    }
   },

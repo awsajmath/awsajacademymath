@@ -376,21 +376,21 @@
   "fill": ["2d+5"]
  },
  "youdo-12": {
-  "goal": "We find: 3 ways that work.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Pick 3s. When s = 4, 3 × 4 = 12.",
+   "Put 4 in for s: 3 × 4 = 12.",
+   "c must be 20.",
    "20 − 12 = 8.",
-   "Check: 3 × 4 + 8 = 20.",
-   "So c = 3s + 8 works."
+   "So c = 3s + 8."
   ],
-  "why": "A formula tells us what to do with s to get c.",
+  "why": "3s means 3 times s.",
   "say": [
-   "Put 4 for s.",
-   "The answer must be 20.",
+   "Put 4 in for s.",
+   "Then find the missing number.",
    "c = 3s + 8"
   ],
-  "answer": "C = 3s + 8 · c = 4s + 4 · c = 2s + 12. Also s + 16, or 5s + 0.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["c = 3s + ?"]}]], "write": [{"k": "eq", "rows": ["c = 3s + ?"]}, {"k": "eq", "rows": ["c = 3s + 8"]}, {"k": "eq", "rows": ["c = 3s + 8"]}, {"k": "eq", "rows": ["c = 3s + 8", "c = 4s + 4", "c = 2s + 12"]}]}
+  "answer": "C = 3s + 8 · c = 2s + 12. 4s + 4 and 5s + 0 work too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["c = 3s + ?"]}]], "write": [{"k": "eq", "rows": ["c = 3s + ?"]}, {"k": "eq", "rows": ["c = 3s + ?"]}, {"k": "eq", "rows": ["c = 3s + 8"]}, {"k": "eq", "rows": ["c = 3s + 8", "c = 2s + 12"]}]}
  },
  "youdo-10": {
   "goal": "We find: a formula for the wheels, w.",

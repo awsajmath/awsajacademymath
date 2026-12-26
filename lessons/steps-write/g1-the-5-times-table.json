@@ -355,20 +355,19 @@
  "youdo-6": {
   "goal": "We find: 2 ways that work.",
   "steps": [
-   "Pick 6 sandwiches.",
-   "6 × 5 = 30 dh.",
-   "50 − 30 = 20 dh.",
-   "So Ali buys 6 sandwiches and gets 20 dh change."
+   "Pick a number of sandwiches: 4.",
+   "Count in 5s: 5, 10, 15, 20.",
+   "20 dh is less than 30 dh, so Ali can pay.",
+   "So 4 × 5 dh = 20 dh."
   ],
-  "why": "Each sandwich is 5 dh more, so we count in 5s.",
+  "why": "Each sandwich is 1 more group of 5.",
   "say": [
    "Count in 5s.",
-   "Then take away from 50.",
-   "6 sandwiches cost 30 dh.",
-   "Change: 20 dh"
+   "Stop at 30.",
+   "4 × 5 dh = 20 dh"
   ],
-  "answer": "6 sandwiches cost 30 dh. Change: 20 dh · 9 sandwiches cost 45 dh. Change: 5 dh. Ali can buy 1 to 9 sandwiches.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6 sandwiches cost ? dh. Change: ? dh"]}]], "write": [{"k": "eq", "rows": ["6 sandwiches cost ? dh. Change: ? dh"]}, {"k": "eq", "rows": ["6 sandwiches cost 30 dh. Change: ? dh"]}, {"k": "eq", "rows": ["6 sandwiches cost 30 dh. Change: 20 dh"]}, {"k": "eq", "rows": ["6 sandwiches cost 30 dh. Change: 20 dh", "9 sandwiches cost 45 dh. Change: 5 dh"]}]}
+  "answer": "4 × 5 dh = 20 dh · 6 × 5 dh = 30 dh. Ali can buy 1, 2, 3, 4, 5 or 6 sandwiches.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4 × 5 dh = ? dh"]}]], "write": [{"k": "eq", "rows": ["4 × 5 dh = ? dh"]}, {"k": "eq", "rows": ["4 × 5 dh = 20 dh"]}, {"k": "eq", "rows": ["4 × 5 dh = 20 dh"]}, {"k": "eq", "rows": ["4 × 5 dh = 20 dh", "6 × 5 dh = 30 dh"]}]}
  },
  "youdo-7": {
   "goal": "We decide: is Asma right that 5 × 7 = 30?",

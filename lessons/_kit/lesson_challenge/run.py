@@ -1,4 +1,5 @@
-"""python3 run.py [slug ...]: build.py over the lessons, one process a grade (the Materials files are one a grade)"""
+"""python3 run.py --redo slug.e slug.y2 ...: these problems again, from their changed data.
+python3 run.py [slug ...]: build.py over the lessons, one process a grade (the Materials files are one a grade)"""
 import collections, gzip, json, os, sys
 from concurrent.futures import ProcessPoolExecutor
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [HERE, os.path.dirname(HERE)]
@@ -7,7 +8,7 @@ import build as BU
 LES = BU.LES
 
 
-def grade(g, slugs):
+def grade(g, slugs, redo=None):
     import extra_new as XN, materials_problems as MP
     import lessons as LS
     by = BU.by_folder(LS.LESSONS, slugs); D = BU.data(); f = os.path.join(MP.OUT, g + '.json')
@@ -39,29 +40,34 @@ def grade(g, slugs):
     for s in slugs:
         L = by.get(s)
         if L is None: bad.append((s, 'not in the def files')); continue
-        try: r = BU.apply(s, D[s], L, out)
+        try: r = BU.apply(s, D[s], L, out, redo and redo[s])
         except Exception as e:
             bad.append((s, f'{type(e).__name__}: {e}'))
             if os.environ.get('TRACE'): raise
             continue
         if r: done[s] = r
     if done and os.path.exists(f): open(f, 'w', encoding='utf-8').write(json.dumps(M, ensure_ascii=False, separators=(',', ':')) + '\n')
+    for x in out.get('no_paper', []): print('  only on a slide:', *x)
     return done, bad, out['marks'], out['fit'], out.get('ready', {})
 
 
-def main(only):
+def main(only, redo=()):
     D = BU.data(); by = collections.defaultdict(list)
     for s in sorted(D):
-        if not only or s in only: by[s.split('-')[0]].append(s)
+        if s in {x.rsplit('.', 1)[0] for x in redo} if redo else not only or s in only: by[s.split('-')[0]].append(s)
     A = json.load(open(BU.APPLIED, encoding='utf-8')) if os.path.exists(BU.APPLIED) else {}; marks, fit = {}, []
     ready = json.loads(gzip.decompress(open(BU.READY, 'rb').read())) if os.path.exists(BU.READY) else {}
+    again = {}
+    for x in redo: s, k = x.rsplit('.', 1); again.setdefault(s, {})[k] = A.get(s, {}).get(k, {}).get('q') or D[s][k]['q']
     with ProcessPoolExecutor(min(4, os.cpu_count() or 1)) as ex:
-        for g, (done, bad, m, f, r) in zip(by, ex.map(grade, by, by.values())):
-            A.update(done); ready.update(r); marks.update(m); fit += f; print(g, len(done), 'lessons written')
+        for g, (done, bad, m, f, r) in zip(by, ex.map(grade, by, by.values(), [again or None] * len(by))):
+            for s, v in done.items(): A[s] = dict(A.get(s, {}), **v) if redo else v
+            for s, v in r.items(): ready[s] = sorted([x for x in ready.get(s, []) if x[0] not in {y[0] for y in v}] * bool(redo) + v, key=lambda x: int(x[0][6:]))
+            marks.update(m); fit += f; print(g, len(done), 'lessons written')
             for x in bad: print('  NOT DONE', *x)
     json.dump(dict(sorted(A.items())), open(BU.APPLIED, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     open(BU.READY, 'wb').write(gzip.compress(json.dumps(dict(sorted(ready.items())), ensure_ascii=False).encode(), mtime=0))
     for name, v in (('marks', marks), ('fit', fit)): json.dump(v, open(os.path.join('/tmp', f'lc_{name}.json'), 'w'), ensure_ascii=False)
 
 
-if __name__ == '__main__': main([a for a in sys.argv[1:] if a[0] != '-'])
+if __name__ == '__main__': a = [a for a in sys.argv[1:] if a[0] != '-']; main(*(([], a) if '--redo' in sys.argv else (a,)))

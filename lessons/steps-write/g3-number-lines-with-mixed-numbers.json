@@ -545,17 +545,17 @@
  "youdo-9": {
   "goal": "We find: all the answers that work.",
   "steps": [
-   "8 eighths make 1 whole.",
+   "Count the intervals: there are 8, so each one is 1 eighth.",
    "The midpoint is 4 and 4 eighths.",
-   "To the right, there are more than 4 eighths.",
+   "Go right: 5, 6 and 7 eighths.",
    "So the numerators are 5, 6 and 7."
   ],
-  "why": "Numbers get greater to the right.",
+  "why": "Half of 8 eighths is 4 eighths.",
   "say": [
    "The midpoint is 4 and 4 eighths.",
    "The numerators are 5, 6 and 7."
   ],
   "answer": "5, 6 and 7. With 8, the number is 5.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}], [{"k": "own", "marks": [["dot", 390.0, 80, "b"], ["t", 390.0, 118, "5/8", "b", 24], ["dot", 460.0, 80, "b"], ["t", 460.0, 118, "6/8", "b", 24], ["dot", 530.0, 80, "b"], ["t", 530.0, 118, "7/8", "b", 24]]}, {"k": "eq", "rows": ["4 ?/8"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 ?/8"]}], [{"k": "own", "marks": [["dot", 390.0, 80, "b"], ["t", 390.0, 119, "4 5/8", "b", 24], ["dot", 460.0, 80, "b"], ["t", 460.0, 119, "4 6/8", "b", 24], ["dot", 530.0, 80, "b"], ["t", 530.0, 119, "4 7/8", "b", 24]]}, {"k": "eq", "rows": ["4 ?/8"]}]]}
  }
 }

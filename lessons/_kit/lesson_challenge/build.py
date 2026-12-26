@@ -8,6 +8,8 @@ Show answer's finished pictures.
 
     python3 build.py [slug ...]     write the lessons (all with no name); a page that has its problems is left as it is
     python3 build.py --list         what a run would do, and what stops it
+    run.py --redo slug.e slug.y2    write these problems again where they stand, after their data changed ("e2" and "y2" in
+                                    data/older.json are older ★★★ that got a new problem; "q" is the problem's id)
     change(LESSONS)                 lessons.py calls it, so every later build has the problems
 
 applied.json keeps which problem id each one has. Afterwards: fit.py (rows of the printed pages, PDFs), the README's checks."""
@@ -28,7 +30,8 @@ esc = lambda s: H.escape(s, quote=False)
 
 def data():
     D = {}
-    for f in sorted(glob.glob(os.path.join(HERE, 'data', '*.json'))): D.update(json.load(open(f, encoding='utf-8')))
+    for f in sorted(glob.glob(os.path.join(HERE, 'data', '*.json'))):
+        for s, d in json.load(open(f, encoding='utf-8')).items(): D.setdefault(s, {}).update(d)
     return D
 
 
@@ -93,10 +96,16 @@ def one_line(d, body):
     return ''.join(x if x.startswith('<br') or not x.strip() else f'<span style="white-space:nowrap">{x}</span>' for x in re.split(r'(<br>(?:<span style="display:block;height:[.\d]+em"></span>)?)', body))
 
 
+def even(d):
+    """"even": every box is as long as the longest answer (how many digits it has would give the answer away)"""
+    return max(len(x.strip()) for l in d['lines'] for x in re.findall(r'\{([^{}]*)\}', l))
+
+
 def slide_body(d, svg):
     import render_html as R, fix_box_words as FB
     def box(x):
         if not x: return R.SBOX
+        if d.get('even'): return FB.wide('0' * even(d), R.jbox('1')).replace('0' * even(d), x)
         return R.jbox(x) if NUM.fullmatch(x) else FB.wide(x, R.jbox('1'))
     L = d.get('lines') or []; one = lambda l: re.sub('\1(.*?)\2', r'<span class="sch">\1</span>', boxed(l, box, ''))
     pic = f'<div class="pvis">{svg}</div>' if svg else ''; W = [width(l) for l in L]
@@ -122,6 +131,7 @@ def print_work(d, grade='', half=False):
     """the printed lines, as the def files write them"""
     def box(x):
         if not x: return '<span class="box" data-aw="3"></span>'
+        if d.get('even'): return f'<span class="box" data-aw="{even(d)}"></span>'
         return f'<span class="box" data-an="{x}"></span>' if NUM.fullmatch(x) and ':' not in x else f'<span class="box" data-aw="{min(14, max(1 if x in "<>=+−×÷" else 3, len(x)))}"></span>'
     out = ''
     for l in print_lines(d, grade, half):
@@ -206,6 +216,7 @@ def materials(near, d):
 
 def intro(d):
     p = d['p']
+    if d.get('intro'): return d['intro']
     n = re.search(r'\b(?:Find|Make|Draw|Write) (\d+) (?:different |other )?ways?\b', p)
     if n: return f'In this problem we find {n[1]} ways that work.'
     if re.search(r'\ball the\b|\bfind all\b', p, re.I): return 'In this problem we find all the answers that work.'
@@ -226,13 +237,15 @@ def guide(d, q, grade, mat, tools, words=()):
     a = lambda v: H.escape(json.dumps(v, ensure_ascii=False))
     noun = re.sub(r'^\d+ (?:bag of |set of |sheet of )?', '', mat.split(', ')[0]).replace(' per group', '')
     noun = ('the ' if not noun.startswith('paper') else '') + noun
+    stuck = f'Start with this one: {esc(one)}. Ask, what could you change?'; hands = [f'Use {noun} to make 1 answer.', 'Check it. Does it fit the question?', 'Change it to make a different answer.']
+    if d.get('closed'): stuck, hands = f'Do step 1 together: {esc(d["steps"][0])}', [f'Use {noun} to show the problem.', 'Find the part that is wrong.', 'Fix it. Say the right answer.']      # one right answer: find the mistake
     ask = d['ask']; g = f'<div class="gtools" data-tools="{a(tools[:2])}"></div>' if tools else '<div class="gtools"></div>'
     g += f'<h4>Introduce</h4><p>{intro(d)}</p><h4>Teaching point</h4><p>{star}{esc(d["why"])}</p><h4>How to do it</h4>' + li(d['steps'])
     g += f'<h4>Tell students</h4><p>“{esc(d["say"])}”</p><h4>ELL access</h4><p>Students say: “{esc(script(d, words))}”</p>'
-    g += f'<h4>Tier 2-3 access</h4><p>{TIER[kind]}</p>'
-    g += f'<h4>Watch for</h4><p>{esc(d["mistake"])} Response: “{esc(ask)}”</p><h4>If stuck</h4><p>Start with this one: {esc(one)}. Ask, what could you change?</p>'
+    g += f'<h4>Tier 2-3 access</h4><p>{d.get("tier") or TIER[kind]}</p>'
+    g += f'<h4>Watch for</h4><p>{esc(d["mistake"])} Response: “{esc(ask)}”</p><h4>If stuck</h4><p>{stuck}</p>'
     g += f'<details class="gsupport"><summary>Concrete/visual access</summary><div class="gtools"' + (f' data-tools="{a(tools[:2])}"' if tools else '') + '></div>'
-    g += '<h5>Concrete (hands-on)</h5>' + li([f'Use {noun} to make 1 answer.', 'Check it. Does it fit the question?', 'Change it to make a different answer.'])
+    g += '<h5>Concrete (hands-on)</h5>' + li(hands)
     if tools: g += f'<div class="gstool" data-role="concrete" data-best="{a(tools[:1])}"></div>'
     g += '<h5>Visual</h5>' + li(['Draw a picture of the answer.' if not d.get('draw') else 'Point to each part of the picture.', *d['steps'][:2]])
     if tools: g += f'<div class="gstool" data-role="visual" data-best="{a(tools[1:2] or tools[:1])}"></div>'
@@ -241,7 +254,7 @@ def guide(d, q, grade, mat, tools, words=()):
     if grade in YOUNG:
         l = next((l for l in d.get('lines') or [] if '{' in l), None)
         frame = re.sub(r'\s+', ' ', re.sub(r'\[([^\]]*)\]', r'\1', re.sub(r'\{[^{}]*\}', '___', l))) if l else 'My answer is ___.'
-        np = {'mode': 'say', 'prompt': 'Tell me 1 answer that works.' if l else 'Point and tell me what you made.', 'frame': frame, 'correct_when': f'Says one that works, like {one}. {d["also"]}'}
+        np = {'mode': 'say', 'prompt': 'Tell me the right answer.' if d.get('closed') else 'Tell me 1 answer that works.' if l else 'Point and tell me what you made.', 'frame': frame, 'correct_when': f'Says one that works, like {one}. {d["also"]}'}
         if tools: np['tool'] = tools[0]
         g += f'<div class="gnopencil" data-np="{a(dict(np, key=q))}"></div>'
     return g
@@ -265,7 +278,7 @@ def steps(d, svg, marks, grade):
         write.append(pic[0] if len(pic) == 1 else pic)
     v = {'goal': goal, 'steps': d['steps'], 'why': d['why'], 'say': (chunks(d['say'], 2) + chunks(s[0] if s else re.sub(r'^So (.)', lambda m: m[1].upper(), d['steps'][-1]), 2))[:4],
          'answer': answer(d)}
-    look = [] if grade == 'PK4' else [['Look at the picture. What can we choose?' if svg else 'Look at the question. What can we choose?', write[0]]]   # Pre-K has no See it part
+    look = [] if grade == 'PK4' else [['Look at the picture. What is wrong?' if d.get('closed') else 'Look at the picture. What can we choose?' if svg else 'Look at the question. What can we choose?', write[0]]]   # Pre-K has no See it part
     if all(write): v['pic'] = {'first': True, 'see': look, 'write': write}
     return v
 
@@ -284,35 +297,41 @@ def item(slug, k, d, grade):
     import render_html as R
     was, R.GRADE = R.GRADE, grade
     svg, marks = pictures(f'{slug}.{k}', d); s = samples(d)
-    p = {'stars': 3, 'prompt': esc(d['p']), 'work': print_work(d, grade, k == 'e'), 'a': answer(d), 'guide': d.get('_guide', ''), 'lc': f'{slug}.{k}', 'lc_body': slide_body(d, svg),
+    p = {'stars': 3, 'prompt': esc(d['p']), 'work': print_work(d, grade, k[0] == 'e'), 'a': answer(d), 'guide': d.get('_guide', ''), 'lc': f'{slug}.{k}', 'lc_body': slide_body(d, svg),
          'lc_say': d['also'], 'lc_row': (' · '.join(x.rstrip('.') for x in s) + '. ' if s else '') + ('' if s and len(d['also']) > 45 else d['also'])}
     if svg: p['svg'] = svg
     p['lc_boxes'] = [x.strip() for l in d.get('lines') or [] for x in re.findall(r'\{([^{}]*)\}', l)]
-    word = lambda x: not NUM.fullmatch(x.strip()) and x.strip() not in SIGNS
-    p['lc_words'] = [(n, width(re.sub(r'\{([^{}]*)\}', lambda m: '' if word(m[1]) else m[0], l))) for l in print_lines(d, grade, k == 'e') for n in [sum(map(word, re.findall(r'\{([^{}]*)\}', l)))] if n]
-    if k == 'e': p['extra'] = True
+    word = lambda x: d.get('even') or not NUM.fullmatch(x.strip()) and x.strip() not in SIGNS
+    p['lc_words'] = [(n, width(re.sub(r'\{([^{}]*)\}', lambda m: '' if word(m[1]) else m[0], l))) for l in print_lines(d, grade, k[0] == 'e') for n in [sum(map(word, re.findall(r'\{([^{}]*)\}', l)))] if n]
+    if k[0] == 'e': p['extra'] = True
     R.GRADE = was
     return p, svg, marks
 
 
-def apply(slug, D, L, out):
-    """write a lesson's problems into its built files; {part: id}. out collects materials, show answer marks and pages"""
+def apply(slug, D, L, out, redo=None):
+    """write a lesson's problems into its built files; {part: id}. out collects materials, show answer marks and pages.
+    redo {key: problem id}: only these problems, each in the place it has"""
     import extra_new as XN, exit_match as EM, render_html as R, render_sheet2 as R2, render_sheet_weasy as W, students_say as SS, lc_tools as tools
     page = os.path.join(LES, slug, 'index.html'); t = open(page, encoding='utf-8').read()
-    if '<!--challenge ' in t: return None
+    if not redo and '<!--challenge ' in t: return None
     grade = L['grade']; R.GRADE = R2.GRADE = grade; ids = {}
     names = ('guideProblems', 'guideSlides', 'guideIntros', 'notes'); gp, gs, gi, notes = (SS.field(t, n)[2] for n in names)
     files = {f: open(os.path.join(LES, slug, f), encoding='utf-8').read() for f in ('sheet.html', 'extra.html') if os.path.exists(os.path.join(LES, slug, f))}
     mats = out['near'](slug); words = [w['w'] for w in (SS.field(t, 'keyWords') or [0, 0, []])[2] if isinstance(w, dict) and w.get('w')]
-    st, g3, says, tiers, marks_of = {}, {}, {}, {}, {}; new_mat = {}
-    for k in ('y', 'e'):
+    st, g3, says, tiers, marks_of = {}, {}, {}, {}, {}; new_mat = {}; was = set()
+    for k in redo or ('y', 'e'):
         d = D.get(k)
         if not d: continue
-        part = PARTS[k]; f = 'sheet.html' if k == 'y' else 'extra.html'
+        if redo: d = dict(d, mode='swap')
+        part = PARTS[k[0]]; f = 'sheet.html' if k[0] == 'y' else 'extra.html'
         ss = [m[0] for m in XN.SEC.finditer(t)]; where = EM.places(t, gp); mine = [q for q in where if XN.bar(ss[where[q]]) == part and q.startswith('youdo')]
         if not mine: raise ValueError(f'{k}: no {part} slides')
         top = max(int(q[6:]) for q in gp if re.fullmatch(r'youdo-\d+', q))
-        if d['mode'] == 'swap':
+        if redo:                                                       # its slide is the one with its Guide (2 Extra Practice slides may have the same number)
+            q = redo[k]; at = [n for n, h in enumerate(gs) if h == gp[q]['html'] and n < len(ss) and XN.bar(ss[n]) == part]
+            i = at[0] if len(at) == 1 else where[q]; num = int(re.search(r'badge pb">(\d+)', ss[i])[1]); was.add(SS.key(gp[q]['html']))
+            if '★' not in ss[i]: raise ValueError(f'{k}: {q} is not a ★ slide')
+        elif d['mode'] == 'swap':
             q = next((q for q in mine if where[q] == d['slide'] - 1), None) if not out.get('moved') else None
             if q is None or '★★★' not in gp[q]['label'] + ss[where[q]]: q = next((q for q in mine if '★★★' in gp[q]['label'] + ss[where[q]]), None)
             if q is None: raise ValueError(f'{k}: the ★★★ to swap is gone (slide {d["slide"]})')
@@ -330,7 +349,7 @@ def apply(slug, D, L, out):
         li = f'<li><b class="badge">{num}</b><span class="st">★★★</span><span class="q">{R.stack_fracs(R.plain(p["prompt"]))}</span><span class="a">{R.stack_fracs(esc(p["lc_row"]))}</span></li>'
         old = gp.get(q)
         spans = [m.span() for m in XN.SEC.finditer(t)]
-        if k == 'y' and ans is not None:                              # its line on the answers slide, and its Guide there
+        if k[0] == 'y' and ans is not None:                              # its line on the answers slide, and its Guide there
             a, z = spans[ans]; x = ss[ans]; lis = list(re.finditer(r'<li\b.*?</li>', x, re.S))
             if d['mode'] == 'swap':
                 m = lis[num - 1]; x = x[:m.start()] + li + x[m.end():]
@@ -359,11 +378,12 @@ def apply(slug, D, L, out):
         if marks: marks_of[lab.rsplit(' ', 1)[0]] = marks
         if f in files:
             x = files[f]
-            if d['mode'] == 'swap' and XN.cell_at(x, q): files[f] = swap_cell(x, q, p, grade, EM, XN, R2, W); out['fit'].append((slug, f, q, 'swap'))
+            if redo and not XN.cell_at(x, q): out.setdefault('no_paper', []).append((slug, k, q))      # it stands on a slide only
+            elif d['mode'] == 'swap' and XN.cell_at(x, q): files[f] = swap_cell(x, q, p, grade, EM, XN, R2, W, d.get('wide')); out['fit'].append((slug, f, q, 'swap'))
             else: files[f] = add_cell(x, q, p, grade, EM, XN, R2, W); out['fit'].append((slug, f, q, 'add'))
-        ids[k] = {'q': q, 'mode': d['mode']}; out.setdefault('ready', {}).setdefault(slug, []).append([q, d['mode'], p])
+        mode = D[k]['mode']; ids[k] = {'q': q, 'mode': mode}; out.setdefault('ready', {}).setdefault(slug, []).append([q, mode, p])
     for name, v in zip(names, (gp, gs, gi, notes)): t = XN.put(t, name, v)
-    t = t.rstrip('\n') + f'\n<!--challenge {json.dumps(ids)}-->\n'
+    if not redo: t = t.rstrip('\n') + f'\n<!--challenge {json.dumps(ids)}-->\n'
     open(page, 'w', encoding='utf-8').write(t)
     for f, x in files.items(): open(os.path.join(LES, slug, f), 'w', encoding='utf-8').write(x)
     path = os.path.join(LES, 'steps-write', slug + '.json')
@@ -375,7 +395,8 @@ def apply(slug, D, L, out):
         XN.edit_json(path, lambda j: [fix(e) for e in j['slides'] if e['n'] == n and e.get('look_for', {}).get('right')])
     for folder, name, v in (('students_say', 'scripts', says), ('tier23', 'lines', tiers)):
         f = os.path.join(B, folder, slug + '.json')
-        if os.path.exists(f): XN.edit_json(f, lambda j: j[name].update(v))
+        old = was - {SS.key(x) for x in gs if x} - {SS.key(b) for x in gs if x for _, _, b in SS.blocks(x)}      # words of a problem that is gone
+        if os.path.exists(f): XN.edit_json(f, lambda j: (j[name].update(v), [j[name].pop(x, None) for x in old]))
     out['materials'](slug, new_mat); out['marks'][slug] = marks_of
     return ids
 
@@ -416,6 +437,7 @@ def tall_boxes(c):
     """empty boxes to draw in, in half a row: one under the other and taller, so that there is room to draw"""
     m = re.search(r'<svg\b[^>]*>(.*?)</svg>', c, re.S); R = m and re.findall(r'<rect\b[^>]*fill="white"[^>]*/>', m[1])
     if not R or len(R) > 2 or re.sub(r'<rect\b[^>]*fill="white"[^>]*/>', '', m[1]).strip(): return c
+    if any(re.search(r' width="([\d.]+)" height="\1"', r) for r in R): return c                              # squares stay squares
     h = 500 if len(R) == 1 else 300; size = lambda r, i: re.sub(r' (x|y|width|height)="[^"]*"', '', r).replace('<rect', f'<rect x="3" y="{3 + i * (h + 16)}" width="454" height="{h}"', 1)
     H1 = len(R) * (h + 16) - 10; tag = re.sub(r'viewBox="[^"]*"', f'viewBox="0 0 460 {H1}"', m[0][:m[0].index('>') + 1])
     return c.replace(m[0], tag + ''.join(size(r, i) for i, r in enumerate(R)) + '</svg>', 1)
@@ -426,12 +448,30 @@ def crop_cards(c):
     m = re.search(r'<svg\b[^>]*viewBox="0 0 640 ([\d.]+)"[^>]*>(.*?)</svg>', c, re.S)
     if not m or re.search(r'<(?:circle|path|line|ellipse|poly)', m[2]) or '<rect x=' not in m[2]: return c
     xs = [(float(a), float(w)) for a, w in re.findall(r'<rect x="([\d.]+)" y="[\d.]+" width="([\d.]+)"', m[2])]
+    if any(f != '#fdf3d0' for f in re.findall(r'<rect\b[^>]*fill="([^"]*)"', m[2])): return c             # not only cards: its words may stand beside it
     a = min(x for x, _ in xs) - 6; z = max(x + w for x, w in xs) + 6
     new = re.sub(r'viewBox="[^"]*"', f'viewBox="{a:g} 0 {z - a:g} {m[1]}"', m[0], count=1)
     return c.replace(m[0], new, 1)
 
 
-def swap_cell(x, q, p, grade, EM, XN, R2, W):
+def own_row(x, q, EM, XN):
+    """half of a row: the row becomes 2 rows, one for each problem, so that a picture to draw on is large"""
+    a, z = XN.cell_at(x, q)
+    if EM.full(x[a:z]): return x
+    b = x.rindex('<div style="height:', 0, a); d = 0
+    for m in re.finditer(r'<div\b|</div>', x[b:]):
+        d += 1 if m[0] != '</div>' else -1
+        if d == 0: end = b + m.end(); break
+    blk = x[b:end]; Q = re.findall(r'data-q="([\w-]+)"', blk)
+    if len(Q) != 2: return x
+    C = [blk[slice(*XN.cell_at(blk, y))] for y in Q]; first = XN.cell_at(blk, Q[0])[0]; last = XN.cell_at(blk, Q[1])[1]; h = float(re.match(r'<div style="height:([\d.]+)', blk)[1])
+    C = [re.sub(r'class="((?:hasgrid |chbot |sidel )?)cell\b', r'class="\1cell full', c, count=1) for c in C]; n = max(map(int, re.findall(r'data-bi="(\d+)"', x))) + 1
+    one = lambda t: re.sub(r'^<div style="height:[\d.]+px', f'<div style="height:{h / 2:.3f}px', t)
+    return x[:b] + one(blk[:first] + C[0] + blk[last:]) + f'<div style="height:{h / 2:.3f}px" data-bi="{n}" class="blk  grow"><div class="row ">{C[1]}</div></div>' + x[end:]
+
+
+def swap_cell(x, q, p, grade, EM, XN, R2, W, wide=False):
+    if wide: x = own_row(x, q, EM, XN)
     a, z = XN.cell_at(x, q); c = x[a:z]; num = int(re.search(r'<span class="num">(\d+)', c)[1])
     return x[:a] + EM.pictures(printed(q, p, num, EM.full(c), grade, EM, R2, W), x) + x[z:]
 
@@ -481,4 +521,18 @@ def change(lessons):
                 p.update({x: y for x, y in L['youdo'][i].items() if x in ('extra', 'xp_for')}); L['youdo'][i] = p
             elif len(L['youdo']) == i: L['youdo'].append(p)
             else: print(f'challenge {s}: {len(L["youdo"])} You Do problems, the page has {i}')
+    stars = json.load(open(os.path.join(HERE, 'stars.json'), encoding='utf-8'))
+    for s, L in by_folder(lessons, stars).items():                     # fewer stars for a problem that is too easy (restar.py)
+        if L.get('_stars'): continue
+        L['_stars'] = True; L['youdo'] = list(L['youdo'])
+        for q, n in stars[s].items():
+            i = int(q[6:])
+            if i < len(L['youdo']): L['youdo'][i] = lower(L['youdo'][i], n)
+            else: print(f'stars {s}: no {q}')
+
+
+def lower(p, n):
+    """the problem with n stars, in its Guide too"""
+    fix = lambda v: re.sub(r'^★+ |(?<=<h4>Teaching point</h4><p>)★+ ', '★' * n + ' ', v) if isinstance(v, str) else {k: fix(x) for k, x in v.items()} if isinstance(v, dict) else v
+    return dict({k: fix(v) if k in ('guide', 'point') else v for k, v in p.items()}, stars=n)
 

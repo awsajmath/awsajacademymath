@@ -527,22 +527,21 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M6.0 4h90v90h-90z", "b"], ["paint", "M96.0 4h90v90h-90z", "b"], ["paint", "M230.0 4h90v90h-90z", "b"], ["paint", "M230.0 94h90v90h-90z", "b"], ["paint", "M454.0 4h90v90h-90z", "b"], ["paint", "M544.0 94h90v90h-90z", "b"]]}]}
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Pick 16. Make 2 equal groups: 8 in each. 1 half is 8.",
-   "Make 4 equal groups: 4 in each.",
-   "2 fourths is 2 groups: 4 + 4 = 8.",
-   "So 1 half of 16 and 2 fourths of 16 are both 8."
+   "Draw 3 dots in each part. That is 12 dots.",
+   "1 half of the bar has 6 dots.",
+   "2 fourths of the bar have 6 dots.",
+   "So 1 half of 12 and 2 fourths of 12 are both 6."
   ],
-  "why": "2 fourths is the same amount as 1 half.",
+  "why": "2 of the 4 parts cover half of the bar.",
   "say": [
-   "Make 2 equal groups.",
-   "Then make 4 equal groups.",
-   "1/2 of 4 = 2 · 2/4",
-   "of 4 = 2"
+   "1 half and 2 fourths",
+   "are the same amount.",
+   "1/2 of 12 = 6"
   ],
-  "answer": "1/2 of 4 = 2 · 2/4 of 4 = 2 · 1/2 of 16 = 8 · 2/4 of 16 = 8. Check: both answers are the same.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1/2 of ? = 2 · 2/4 of ? = 2"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1/2 of ? = 2 · 2/4 of ? = 2"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["1/2 of 4 = 2 · 2/4 of 4 = 2", "1/2 of 16 = 8 · 2/4 of 16 = 8"]}]]}
+  "answer": "1/2 of 12 = 6 · 2/4 of 12 = 6. Any number works. The 2 answers are always the same.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1/2 of 12 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1/2 of 12 = ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M34 62a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M78 62a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M122 62a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M184 62a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M228 62a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M272 62a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M334 62a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M378 62a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M422 62a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M484 62a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M528 62a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"], ["paint", "M572 62a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "b"]]}, {"k": "eq", "rows": ["1/2 of 12 = 6", "2/4 of 12 = 6"]}]]}
  },
  "warm-0": {
   "goal": "We find: 8 + 7 = ?",

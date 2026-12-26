@@ -419,19 +419,18 @@
  "youdo-6": {
   "goal": "We find: 2 ways that work.",
   "steps": [
-   "Pick ones digits that need an exchange: 2 and 6.",
-   "Pick numbers about 10,000 apart: 45,312 and 34,806.",
-   "Exchange 1 ten for 10 ones: 12 − 6 = 6.",
-   "Exchange 1 thousand for 10 hundreds: 13 − 8 = 5.",
-   "So 45,312 − 34,806 = 10,506."
+   "Pick ones digits that need an exchange: 1 and 9.",
+   "Write 2 numbers that end in 1 and 9: 62,541 and 21,329.",
+   "Exchange 1 ten: 11 − 9 = 2.",
+   "So 62,541 − 21,329 = 41,212."
   ],
-  "why": "1 ten is 10 ones.",
+  "why": "When there are not enough ones, we use 1 ten.",
   "say": [
-   "Choose the ones digits first.",
+   "Exchange 1 ten for 10 ones.",
    "45,312 − 34,806 = 10,506"
   ],
-  "answer": "45,312 − 34,806 = 10,506 · 62,541 − 51,729 = 10,812. Check: the first ones digit is smaller than the second.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? − ? = ?"]}]], "write": [{"k": "eq", "rows": ["? − ? = ?"]}, {"k": "eq", "rows": ["45,312 − 34,806 = ?"]}, {"k": "eq", "rows": ["45,312 − 34,806 = ?"]}, {"k": "eq", "rows": ["45,312 − 34,806 = ?"]}, {"k": "eq", "rows": ["45,312 − 34,806 = 10,506", "62,541 − 51,729 = 10,812"]}]}
+  "answer": "45,312 − 34,806 = 10,506 · 62,541 − 21,329 = 41,212. Check: the first ones digit is smaller than the second.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? − ? = ?"]}]], "write": [{"k": "eq", "rows": ["? − ? = ?"]}, {"k": "eq", "rows": ["? − ? = ?"]}, {"k": "eq", "rows": ["? − ? = ?"]}, {"k": "eq", "rows": ["45,312 − 34,806 = 10,506", "62,541 − 21,329 = 41,212"]}]}
  },
  "wedo-2": {
   "goal": "We find: how much money is left from QR 22,658 when they spend QR 3,600.",
@@ -555,18 +554,17 @@
  "youdo-8": {
   "goal": "We find: 2 ways that work.",
   "steps": [
-   "50,000 − 12,500 = 37,500. There must be fewer people.",
-   "Try 37,250.",
-   "Exchange across the zeros: 50,000 − 37,250 = 12,750.",
-   "So 37,250 people work."
+   "Pick more than 30,000 people: 35,000.",
+   "Take the people away from the seats.",
+   "50,000 − 35,000 = 15,000.",
+   "So 15,000 seats are empty."
   ],
-  "why": "We exchange across the zeros to get tens and hundreds.",
+  "why": "The people and the empty seats make all the seats.",
   "say": [
-   "The people",
-   "and the empty seats make 50,000.",
-   "50,000 − 37,250 = 12,750"
+   "Seats take away people is empty seats.",
+   "50,000 − 35,000 = 15,000"
   ],
-  "answer": "50,000 − 37,250 = 12,750 · 50,000 − 37,400 = 12,600. Any number of people from 37,001 to 37,499.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["50,000 − ? = ?"]}]], "write": [{"k": "eq", "rows": ["50,000 − ? = ?"]}, {"k": "eq", "rows": ["50,000 − 37,250 = ?"]}, {"k": "eq", "rows": ["50,000 − 37,250 = 12,750"]}, {"k": "eq", "rows": ["50,000 − 37,250 = 12,750", "50,000 − 37,400 = 12,600"]}]}
+  "answer": "50,000 − 35,000 = 15,000 · 50,000 − 42,700 = 7,300. Any number of people from 30,001 to 50,000.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["50,000 − 35,000 = ?"]}]], "write": [{"k": "eq", "rows": ["50,000 − 35,000 = ?"]}, {"k": "eq", "rows": ["50,000 − 35,000 = ?"]}, {"k": "eq", "rows": ["50,000 − 35,000 = 15,000"]}, {"k": "eq", "rows": ["50,000 − 35,000 = 15,000", "50,000 − 42,700 = 7,300"]}]}
  }
 }

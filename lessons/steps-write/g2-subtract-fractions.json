@@ -226,20 +226,21 @@
   "answer": "3/8"
  },
  "youdo-7": {
-  "goal": "We find: 3 ways that work.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "1 whole is 10 tenths.",
-   "2 tenths are left, so 8 tenths go away.",
-   "3 + 5 = 8.",
-   "So 1 − 3 tenths − 5 tenths = 2 tenths."
+   "Start with 9 tenths. Take away 3 tenths: 6 tenths.",
+   "2 tenths must be left.",
+   "Take away 4 tenths more.",
+   "So 9 tenths − 3 tenths − 4 tenths = 2 tenths."
   ],
-  "why": "1 whole can be written as 10 tenths.",
+  "why": "The parts are the same size, so only the numerators change.",
   "say": [
-   "1 whole is 10 tenths.",
-   "1 − 3/10 − 5/10 = 2/10"
+   "Take away tenths.",
+   "The denominator stays 10.",
+   "9/10 − 3/10 − 4/10 = 2/10"
   ],
-  "answer": "1 − 3/10 − 5/10 = 2/10 · 1 − 1/10 − 7/10 = 2/10 · 1 − 4/10 − 4/10 = 2/10. The 2 numerators add to 8.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 − ?/10 − ?/10 = 2/10"]}]], "write": [{"k": "eq", "rows": ["1 − ?/10 − ?/10 = 2/10"]}, {"k": "eq", "rows": ["1 − ?/10 − ?/10 = 2/10"]}, {"k": "eq", "rows": ["1 − 3/10 − 5/10 = 2/10"]}, {"k": "eq", "rows": ["1 − 3/10 − 5/10 = 2/10", "1 − 1/10 − 7/10 = 2/10", "1 − 4/10 − 4/10 = 2/10"]}]}
+  "answer": "9/10 − 3/10 − 4/10 = 2/10 · 9/10 − 1/10 − 6/10 = 2/10. The 2 numerators add to 7.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["9/10 − 3/10 − ?/10 = 2/10"]}]], "write": [{"k": "eq", "rows": ["9/10 − 3/10 − ?/10 = 2/10"]}, {"k": "eq", "rows": ["9/10 − 3/10 − ?/10 = 2/10"]}, {"k": "eq", "rows": ["9/10 − 3/10 − 4/10 = 2/10"]}, {"k": "eq", "rows": ["9/10 − 3/10 − 4/10 = 2/10", "9/10 − 1/10 − 6/10 = 2/10"]}]}
  },
  "pre-0": {
   "goal": "We find: 3/7 + 2/7.",

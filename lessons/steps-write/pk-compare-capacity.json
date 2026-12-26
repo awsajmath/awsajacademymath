@@ -390,29 +390,19 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: a thing that fits in the box.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Look at the big box.",
-   "What is smaller than the box?",
-   "So here is 1 way. Draw a ball."
+   "Color a small cup.",
+   "Look for a bigger cup.",
+   "So the bigger cup holds more."
   ],
-  "why": "A small thing fits inside a big box.",
+  "why": "A bigger cup has more room inside.",
   "say": [
-   "The ball is smaller.",
-   "It fits in the box."
+   "The bigger cup holds more.",
+   "The bigger cup holds more."
   ],
-  "answer": "A ball fits in the box.",
-  "pic": {
-   "fp": "mu4qyy",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -4, 254, 190]},
-    {"k": "own", "crop": [-6, -4, 254, 190], "marks": [["t", 114, 98, "?", "k", 60]]},
-    {"k": "own", "crop": [-6, -4, 254, 190], "marks": [["paint", "M66 112a48 48 0 1 0 96 0a48 48 0 1 0 -96 0Z", "r", 1], ["path", "M68 98Q114 74 160 98", "k"]]}
-   ]
-  },
-  "note": "Any thing that is smaller than the box is right."
+  "answer": "The bigger cup holds more. The circled cup must be bigger than the colored cup.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M148.48 186L195.52 186L187.99 242L156.01 242z", "b"], ["ring", 224, 58, 218, 192, "r"]]}]}
  },
  "youdo-4": {
   "goal": "We find: one that works.",

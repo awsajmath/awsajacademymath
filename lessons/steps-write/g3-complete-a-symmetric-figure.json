@@ -408,20 +408,20 @@
  "youdo-6": {
   "goal": "We find: an answer that works.",
   "steps": [
-   "Shade 3 squares on 1 side.",
+   "Shade 4 squares on the left side.",
    "Count from each square to the mirror line.",
-   "Count the same distance on the other side.",
-   "So 3 more squares are shaded, and both sides match."
+   "Count the same distance on the right side.",
+   "So 4 more squares are shaded, and both sides match."
   ],
   "why": "A reflection is the same distance from the mirror line.",
   "say": [
    "Each square and its reflection",
    "are the same distance from the line.",
-   "3 more squares are shaded,",
+   "4 more squares are shaded,",
    "and both sides match."
   ],
-  "answer": "3 more squares are shaded, and both sides match. Check: 6 squares in all. Fold on the line: they match.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["fill", 265.0, 3.0, 55.0, 55.0, "b"], ["fill", 320.0, 58.0, 55.0, 55.0, "b"], ["fill", 375.0, 58.0, 55.0, 55.0, "b"], ["fill", 155.0, 113.0, 55.0, 55.0, "r"], ["fill", 210.0, 168.0, 55.0, 55.0, "r"], ["fill", 210.0, 223.0, 55.0, 55.0, "r"]]}]}
+  "answer": "4 more squares are shaded, and both sides match. Check: 8 squares in all. Fold on the line: they match.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M254 3h66v66h-66z", "b"], ["paint", "M188 69h66v66h-66z", "b"], ["paint", "M188 135h66v66h-66z", "b"], ["paint", "M56 201h66v66h-66z", "b"], ["paint", "M320 3h66v66h-66z", "r"], ["paint", "M386 69h66v66h-66z", "r"], ["paint", "M386 135h66v66h-66z", "r"], ["paint", "M518 201h66v66h-66z", "r"]]}]}
  },
  "youdo-4": {
   "goal": "We find: the name of the whole shape.",

@@ -1,15 +1,10 @@
 // Best tools taken off by the tool check. Written by lessons/_kit/tool_check.js: do not edit by hand.
 window.AwsajToolsOff = {
-"g1-bonds-to-10": {"npb51v":[0]},
 "g1-compare-amounts-of-money": {"ltrvmb":[0]},
 "g1-compare-numbers": {"buu0eo":[1]},
 "g1-divide-by-10": {"ccg69h":[0,1]},
-"g1-draw-pictograms-1-1": {"1m698so":[0]},
 "g1-find-a-quarter": {"1z0i42u":[1]},
-"g1-four-operations-with-mass": {"11ipqf1":[0]},
 "g1-four-operations-with-volume-and-capacity": {"1yru1vx":[1]},
-"g1-make-equal-groups": {"w8zgyw":[1,2]},
-"g1-make-equal-groups-grouping": {"fltq7n":[0,1,2]},
 "g1-mixed-addition-and-subtraction": {"1p17wmg":[0,2]},
 "g1-recognise-the-equivalence-of-a-half-and-two-quarters": {"1h7rf4n":[0]},
 "g1-tell-the-time-to-5-minutes": {"1dsrt2h":[0]},

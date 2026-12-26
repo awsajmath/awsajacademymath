@@ -24,7 +24,6 @@
   "1813fd6913": "The parts are 5 and 9. / The *whole* is missing, / so I add. | 5 + 9 = [14]. / [14] cubes.",
   "456171d4b8": "The bars start together. / The *gap* is / how many fewer. | 16 − 9 = [7]. / Lulwa has [7] fewer.",
   "3eb3db91c9": "Red and blue cars / are the *parts*. / The ? is the whole. | Parts: [7] and [8]. / 7 + 8 = [15]. / [15] cars.",
-  "17c063c8b4": "18 is the *whole*, / so I [subtract]. | 18 − 9 = [9], [not 27]. / Rania is [not right].",
   "594b3aeee0": "The whole is 16. / A *part* is missing, / so I subtract. | 16 − 7 = [9]. / [9] cups are left.",
   "6c0667c0f4": "The parts are 8 and 5. / The *whole* is missing, / so I add. | 8 + 5 = [13]. / There are [13] pens.",
   "05949a7f84": "The whole is 15. / A *part* is missing, / so I subtract. | 15 − 6 = [9]. / [9] dates are left.",
@@ -48,6 +47,7 @@
   "f756060f05": "The parts are 9 and 7. / The *whole* is missing, / so I add. | 9 + 1 = 10. / 10 + 6 = [16]. / [16] children.",
   "29b1413b43": "The *whole* is [13]. / It goes on top. | The parts are [4] and ?. / 13 − 4 = [9]. / [9] dates are left.",
   "9c878eb08f": "8 is a part. / The first number is the *whole*. | [15] − [7] = 8 birds",
-  "97c24ccc33": "Pick a number for Mona. / Omar has 6 more. | Mona [4] · Omar [10]"
+  "97c24ccc33": "Pick a number for Mona. / Omar has 6 more. | Mona [4] · Omar [10]",
+  "36ba9c3a11": "18 is the *whole*, / so I [subtract]. | 18 − 9 = [9], [not 27]. / Rania is [not right]."
  }
 }

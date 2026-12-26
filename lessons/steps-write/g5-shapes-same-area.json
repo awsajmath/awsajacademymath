@@ -335,37 +335,21 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: all the rectangles with an area of 24 cm².",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "1 × 24 = 24 and 2 × 12 = 24.",
-   "3 × 8 = 24 and 4 × 6 = 24.",
-   "5 is not a factor of 24.",
-   "6 × 4 is the same as 4 × 6. Stop.",
-   "So the pairs are 1 × 24, 2 × 12, 3 × 8 and 4 × 6."
+   "Draw a rectangle with 8 squares: 4 by 2.",
+   "Add 2 squares on one side.",
+   "Count all the squares: 8 + 2 = 10.",
+   "So the shape has an area of 10 cm² and is not a rectangle."
   ],
-  "why": "Each factor pair of 24 makes a rectangle with 24 squares. We go in order to find them all.",
+  "why": "Area counts the squares inside, not the shape.",
   "say": [
-   "Start at 1.",
-   "Try 2, 3, 4, 5.",
-   "Stop when a pair repeats."
+   "Different shapes can have the same area.",
+   "The shape has an area",
+   "of 10 cm²"
   ],
-  "answer": "1 × 24, 2 × 12, 3 × 8 and 4 × 6 (in cm).",
-  "pic": {
-   "fp": "1i8bkfv",
-   "make": [
-    ["Take 24 square tiles. Put them all in 1 long row.", {"k": "arr", "r": 1, "c": 24, "as": "sq"}],
-    ["Push them into 2 equal rows. Count the tiles in 1 row.", {"k": "arr", "r": 2, "c": 12, "as": "sq"}],
-    ["Now try 3 equal rows. Count the tiles in 1 row.", {"k": "arr", "r": 3, "c": 8, "as": "sq"}],
-    ["Now try 4 equal rows. Count the tiles in 1 row.", {"k": "arr", "r": 4, "c": 6, "as": "sq"}]
-   ],
-   "see": [
-    ["Draw 24 squares in 1 row, then in 2 rows. How long is each rectangle?", [{"k": "shape", "shapes": [{"p": [[0, 0], [24, 0], [24, 1], [0, 1]], "grid": true, "sides": ["? cm", "", "", "1 cm"]}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [12, 0], [12, 2], [0, 2]], "grid": true, "sides": ["? cm", "", "", "2 cm"], "c": "o"}]}]],
-    ["Draw 24 squares in 3 rows, then in 4 rows. How long is each rectangle?", {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 3], [0, 3]], "grid": true, "sides": ["? cm", "", "", "3 cm"], "c": "g"}, {"p": [[0, 0], [6, 0], [6, 4], [0, 4]], "grid": true, "sides": ["? cm", "", "", "4 cm"], "c": "p"}]}],
-    ["Try 5 rows. One square is missing. 5 is not a factor of 24.", {"k": "arr", "r": 5, "c": 5, "as": "sq", "on": 24}],
-    ["Try 6 rows. It is the 4-row rectangle turned. You have it already. Stop here.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 4], [0, 4]], "grid": true, "t": "4 rows", "c": "p"}, {"p": [[0, 0], [4, 0], [4, 6], [0, 6]], "grid": true, "t": "6 rows", "c": "n"}]}],
-    ["So write each missing number. Check that each pair makes 24.", {"k": "eq", "rows": ["1 × ? = 24", "2 × ? = 24", "3 × ? = 24", "4 × ? = 24"]}]
-   ]
-  }
+  "answer": "Check: count 10 squares in each shape.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M50.86 92.71h44.86v44.86h-44.86z", "y"], ["paint", "M50.86 137.57h44.86v44.86h-44.86z", "y"], ["paint", "M95.71 92.71h44.86v44.86h-44.86z", "y"], ["paint", "M95.71 137.57h44.86v44.86h-44.86z", "y"], ["paint", "M140.57 92.71h44.86v44.86h-44.86z", "y"], ["paint", "M140.57 137.57h44.86v44.86h-44.86z", "y"], ["paint", "M185.43 92.71h44.86v44.86h-44.86z", "y"], ["paint", "M185.43 137.57h44.86v44.86h-44.86z", "y"], ["paint", "M50.86 182.43h44.86v44.86h-44.86z", "y"], ["paint", "M95.71 182.43h44.86v44.86h-44.86z", "y"], ["paint", "M364.86 47.86h44.86v44.86h-44.86z", "b"], ["paint", "M409.71 47.86h44.86v44.86h-44.86z", "b"], ["paint", "M454.57 47.86h44.86v44.86h-44.86z", "b"], ["paint", "M499.43 47.86h44.86v44.86h-44.86z", "b"], ["paint", "M544.29 47.86h44.86v44.86h-44.86z", "b"], ["paint", "M364.86 92.71h44.86v44.86h-44.86z", "b"], ["paint", "M364.86 137.57h44.86v44.86h-44.86z", "b"], ["paint", "M364.86 182.43h44.86v44.86h-44.86z", "b"], ["paint", "M409.71 182.43h44.86v44.86h-44.86z", "b"], ["paint", "M454.57 182.43h44.86v44.86h-44.86z", "b"]]}]}
  },
  "ido-1": {
   "goal": "We decide: do A and B have the same area?",

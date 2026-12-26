@@ -378,23 +378,21 @@
   "answer": "It has 8 sides. The perimeter is 32 cm."
  },
  "youdo-6": {
-  "goal": "We decide: how to draw an irregular quadrilateral on the grid.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Use a ruler. Draw straight lines on the grid.",
-   "Draw 4 sides of different lengths.",
-   "Close the shape: 4 sides, 4 vertices.",
-   "Check: the sides or angles are not all equal.",
-   "So the shape is an irregular quadrilateral."
+   "Draw a rectangle with a long side and a short side.",
+   "It has 4 right angles, but the sides are not all equal.",
+   "Draw a shape with 5 sides. Make 1 side longer.",
+   "So both polygons are irregular."
   ],
-  "why": "It has 4 straight sides that are not all equal, so it is irregular.",
+  "why": "A regular polygon needs equal sides and equal angles.",
   "say": [
-   "Irregular means",
-   "sides or angles not all equal.",
-   "I draw 4 straight sides,",
-   "not all equal."
+   "Irregular: the sides or the angles",
+   "are not all equal.",
+   "Both polygons are irregular."
   ],
-  "answer": "Any quadrilateral with sides or angles not all equal, for example 4 sides of different lengths.",
-  "note": "Open answer: any irregular quadrilateral is correct."
+  "answer": "Both polygons are irregular. Check: a square is regular, so it does not work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M50.86 92.71L275.14 92.71L275.14 227.29L50.86 227.29z", "r"], ["path", "M364.86 272.14L364.86 137.57L454.57 47.86L544.29 137.57L544.29 272.14z", "b"]]}]}
  },
  "youdo-7": {
   "goal": "We decide: how to draw a shape with 4 equal sides that is not regular.",

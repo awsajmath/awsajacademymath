@@ -475,18 +475,18 @@
  "youdo-9": {
   "goal": "We find: one that works.",
   "steps": [
-   "Draw a rectangle that is 4 squares wide.",
-   "Draw a line down the middle: 2 squares on each side.",
-   "Draw a trapezoid with 2 matching sides.",
-   "So draw its line down the middle too."
+   "Look at the top side. It goes 2 squares out on each side.",
+   "Go down 3 squares from each end.",
+   "Join the 2 ends at the bottom.",
+   "So the rectangle has 4 sides, and both sides match."
   ],
-  "why": "A line of symmetry makes 2 sides that match.",
+  "why": "Each corner has a partner the same distance from the line.",
   "say": [
-   "Draw the line first.",
-   "Then draw 2 matching sides.",
-   "Draw its line down the middle too."
+   "Both sides of the line must match.",
+   "The rectangle has 4 sides,",
+   "and both sides match."
   ],
-  "answer": "Draw its line down the middle too. Check: fold on the line. Both sides match.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M58 62L258 62L258 212L58 212z", "b"], ["path", "M432 62L532 62L582 212L382 212z", "b"], ["line", 158, 32.0, 158, 241.99999999999997, "r"], ["line", 482, 32.0, 482, 241.99999999999997, "r"]]}]}
+  "answer": "The rectangle has 4 sides, and both sides match. Check: fold on the red line. Both sides match.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M58 64L58 214L258 214L258 64", "b"], ["path", "M432 64L532 64L582 214L382 214z", "b"]]}]}
  }
 }

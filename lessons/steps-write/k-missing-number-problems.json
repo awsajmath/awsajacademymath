@@ -303,21 +303,21 @@
   }
  },
  "youdo-4": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Use 3 and 5.",
-   "3 + 5 = 8. It has a 3.",
-   "Cover the 3. A friend counts from 5 to 8: 3 jumps.",
-   "So the missing number is 3."
+   "3 balls are out.",
+   "Say 2 balls are in the box.",
+   "Count on from 3: 4, 5.",
+   "So 3 + 2 = 5."
   ],
-  "why": "The other 2 numbers help us find the missing number.",
+  "why": "The 2 parts make the whole.",
   "say": [
-   "Write it. Cover the 3.",
-   "A friend finds it.",
-   "3 + 5 = 8"
+   "Start at 3.",
+   "Count on.",
+   "3 + 2 = 5"
   ],
-  "answer": "3 + 5 = 8 · 7 − 3 = 4. A friend finds the 3. Any true sentence with 3 works.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 + 5 = ?"]}]], "write": [{"k": "eq", "rows": ["3 + 5 = ?"]}, {"k": "eq", "rows": ["3 + 5 = 8"]}, {"k": "eq", "rows": ["3 + 5 = 8"]}, {"k": "eq", "rows": ["3 + 5 = 8", "7 − 3 = 4"]}]}
+  "answer": "3 + 2 = 5 · 3 + 4 = 7. Any number in the box works. Count on from 3.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 + ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 + ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3 + 2 = ?"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M433 116a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "r"], ["paint", "M503 116a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "r"]]}, {"k": "eq", "rows": ["3 + 2 = 5", "3 + 4 = 7"]}]]}
  },
  "exit-0": {
   "goal": "We find: 2 + ? = 9 on the number line",

@@ -536,19 +536,19 @@
  "youdo-7": {
   "goal": "We find: 2 ways that work.",
   "steps": [
-   "Half of 8a is 4a.",
-   "1 length and 1 width make 4a.",
-   "Pick a and 3a.",
-   "So the sides are a, 3a, a and 3a."
+   "The 2 long sides are 3a + 3a = 6a.",
+   "8a take away 6a leaves 2a.",
+   "The 2 short sides share 2a.",
+   "So the width is a."
   ],
-  "why": "The perimeter is all 4 sides together.",
+  "why": "Sides across from each other are equal.",
   "say": [
-   "Opposite sides of a rectangle are equal.",
-   "a + 3a",
-   "+ a + 3a"
+   "Two lengths",
+   "and two widths make 8a.",
+   "length 3a and width a"
   ],
-  "answer": "A + 3a + a + 3a = 8a · 2a + 2a + 2a + 2a = 8a. Check: sides across from each other are equal.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? + ? + ? + ? = 8a"]}]], "write": [{"k": "eq", "rows": ["? + ? + ? + ? = 8a"]}, {"k": "eq", "rows": ["? + ? + ? + ? = 8a"]}, {"k": "eq", "rows": ["a + 3a + a + 3a = 8a"]}, {"k": "eq", "rows": ["a + 3a + a + 3a = 8a", "2a + 2a + 2a + 2a = 8a"]}]}
+  "answer": "Length 3a and width a · length 2a and width 2a. 1 length and 1 width always make 4a.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["length 3a and width ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["length 3a and width ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["length 3a and width ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["length 3a and width ?"]}], [{"k": "own", "marks": [["t", 320.0, 72, "3a", "r", 30], ["t", 320.0, 172, "3a", "r", 30], ["t", 176, 121.0, "a", "r", 30], ["t", 464, 121.0, "a", "r", 30]]}, {"k": "eq", "rows": ["length 3a and width a", "length 2a and width 2a"]}]]}
  },
  "exit-0": {
   "boxes": ["y + 5", "2y"],
