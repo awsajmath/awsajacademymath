@@ -36,7 +36,7 @@ function look() {   // runs in the page
     if (!q.live) say('no Show me');
     if (!(q.steps || []).length) say('no steps');
     if (q.new.length !== 2) say(q.new.length + ' new problems');
-    else if (plain(q.new[0](false)) === plain(q.new[1](false))) say('the 2 new problems are the same');
+    else if (plain(q.new[0](true)) === plain(q.new[1](true)) && plain(q.new[0](false)) === plain(q.new[1](false))) say('the 2 new problems are the same');
     const zoom = B.getBoundingClientRect().width / B.offsetWidth;
     for (const x of B.querySelectorAll('.rt-look>div,.rt-c')) {
       const o = x.getBoundingClientRect();

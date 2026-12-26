@@ -137,7 +137,9 @@
     const was = new Set(S.qs.map(x => words(x.prompt))), all = one ? one.own : (M.skill && M.skill.length ? M.skill : M.types).flatMap(t => t.own);
     let own = all.filter(p => !/\d/.test(p.prompt) || !was.has(words(plain(p.prompt)))); if (own.length < 2) own = all; if (own.length < 2) return null;
     const used = usedBy(q), k0 = (S.seed - 1) * 2 % own.length, ring = own.map((_, n) => own[(k0 + n) % own.length]), W = p => words(plain(p.prompt) + (p.art || ''));
-    return ring.filter(p => !used.has(W(p))).concat(ring.filter(p => used.has(W(p)))).slice(0, 2).map(p => Object.assign(written(p), { w: W(p) }));   // not the 2 problems another question on the page has
+    const twice = new Set(), one2 = L => L.filter(p => !twice.has(W(p)) && twice.add(W(p))), pick = one2(ring.filter(p => !used.has(W(p)))).concat(one2(ring));
+    if (pick.length < 2) return one ? mastery(q) : null;                                     // this skill has 1 problem only: the lesson's others too
+    return pick.slice(0, 2).map(p => Object.assign(written(p), { w: W(p) }));   // not the 2 problems another question on the page has
   }
   async function problems(q) {
     const w = q.h.new, tries = [];

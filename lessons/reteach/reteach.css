@@ -83,3 +83,4 @@ html,body{margin:0;height:100%;background:#F6EEDC;color:#1A1614;font-family:Arch
 .rt-pr .ps-ch,.rt-pr .ps-ch-on{display:inline-block;padding:0 8px;margin:0 3px}.rt-pr .ps-ch-on{border:2.5px solid #C62828;border-radius:999px}
 /* a question on its own page: its 2 new problems one under the other, each as wide as the page */
 .rt-b.tall{max-height:none}.rt-b.tall .rt-look{min-height:0;max-height:58%}.rt-b.tall .rt-new{grid-template-columns:1fr;grid-template-rows:1fr 1fr}.rt-b.tall .rt-c+.rt-c{border-left:0;border-top:1.5px solid #1F4E8C}
+.rt-pr .ps-fr{font-size:.8em;line-height:1}
