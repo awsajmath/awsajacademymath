@@ -3387,8 +3387,14 @@
   const FB_PART_TAGS = [
     [/^Steps\b/, ['Picture is missing', 'Picture is wrong', 'A step is wrong', 'Words are confusing', 'Too many steps', 'Class echo is wrong or stuck', 'Answer is wrong']],
     [/^End of lesson/, ['Exit ticket is wrong', 'Homework link is wrong', 'Next lesson is wrong', 'Missing a step']],
-    [/^Guide/, ['Say / Ask line is wrong', 'Wrong best tool', 'Materials are wrong', 'Too long to read']],
-    [/^Support/, ['Support does not fit', 'A support is missing', 'Words too hard for ELL', 'Too long']],
+    [/^Guide/, ['Say / Ask line is wrong', 'Arabic is wrong', 'Wrong best tool', 'Materials are wrong', 'Too long to read']],
+    [/^Support/, ['Arabic is wrong', 'Support does not fit', 'A support is missing', 'Words too hard for ELL', 'Too long']],
+    [/^Word card/, ['Arabic is wrong', 'Picture is wrong', 'English meaning is wrong', 'Sound is wrong']],
+    [/^Exit ticket corrections/, ['Wrong answer is missing', 'Reteach does not help', 'Picture is wrong', 'Check problem is wrong', 'Print problem']],
+    [/^Catch-up/, ['Too long or too short', 'Wrong problems picked', 'Next lesson is wrong']],
+    [/^1 or 2 days/, ['Stops in the wrong place', 'Lesson is too long']],
+    [/^Assign/, ["Link doesn't work", 'Wrong parts', 'Google or Seesaw problem', 'Missing an option']],
+    [/^Standard/, ['Wrong lessons', 'Wrong standard', 'A lesson is missing']],
     [/^Resources/, ['Link is broken', 'Wrong file for this lesson', 'A resource is missing', 'Hard to find what I need']],
     [/^(Print|Contents)/, ['Wrong size', 'Pages cut off', 'Wrong pages', 'Missing a print option', 'Slow']],
     [/^Board/, ['Pen lags', "Can't rub out", 'Pages lost', 'Too small or too big']],
@@ -3399,7 +3405,10 @@
     [/^Number Fluency/, ['Facts too hard or too easy', 'Timer problem', 'Wrong answer', 'Print problem', 'Screen too busy']]];
   function fbBad(s) {
     if (s === 'general' && fb && fb.part) { const m = FB_PART_TAGS.find(x => x[0].test(fb.part)); if (m) return m[1].concat(['Other']); }
-    return FB_TAGS[s] || FB_TAGS.general;
+    const T = FB_TAGS[s] || FB_TAGS.general;
+    // a slide with Arabic on it (the key words): teachers tell us here when a word is wrong (Tim, 26 Dec)
+    const N = window.AwsajPlayer.nav, sec = s === 'slide' && N && N.cur && (window.AwsajPlayer.slides || [])[N.cur()];
+    return sec && /[\u0600-\u06FF]/.test(sec.textContent) ? ['Arabic is wrong'].concat(T) : T;
   }
   const fbAll = s => fbBad(s).concat(FB_GOOD);
   // the words over the tags and in the empty note, per scope

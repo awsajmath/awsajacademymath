@@ -578,7 +578,7 @@ ${many ? '' : tags}</div>
   function open(type, picks, opt) {
     const D = doc(type, picks, opt); if (!D) { if (opt && opt.win) opt.win.close(); return null; }
     const w = (opt && opt.win) || window.open('', '_blank'); if (!w) return D;
-    w.document.write(D.html); w.document.close();
+    w.document.write(D.html); w.document.close(); window.AwsajDocFb && window.AwsajDocFb(w);
     return D;
   }
 
