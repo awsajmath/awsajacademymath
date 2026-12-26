@@ -492,7 +492,7 @@
      "paper": "domain-g1-g/domain-pre.pdf",
      "key": "domain-g1-g/domain-pre-key.pdf",
      "pages": 3,
-     "minutes": 14,
+     "minutes": 15,
      "items": [
       {
        "id": "DOMAIN_G1_G-domain-pre-1",
@@ -918,6 +918,61 @@
          "weeks": "W09-W14"
         }
        ]
+      },
+      {
+       "id": "DOMAIN_G1_G-domain-pre-9",
+       "n": 9,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
+       "prompt": "The circles are the same size. Which shaded part is smaller?",
+       "form_prompt": "The circles are the same size. Which shaded part is smaller?",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
+       "points": 1,
+       "help": "Say: \"The circles are the same size. Which shaded part is smaller?\" Point to the picture. Read the choices: \"A\", \"B\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The circles are the same size. Which shaded part is smaller?\" Point to the picture. Read the choices: \"A\", \"B\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-pre-9.png",
+       "source_lesson": {
+        "id": "G1_Recognise_a_quarter",
+        "title": "Recognize a quarter",
+        "url": "/lessons/g1-recognise-a-quarter/",
+        "week": "W13",
+        "problem": "New question",
+        "helper": "pie",
+        "slug": "g1-recognise-a-quarter"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W14"
+        }
+       ]
       }
      ],
      "week": "W14"
@@ -927,7 +982,7 @@
      "paper": "domain-g1-g/domain-post.pdf",
      "key": "domain-g1-g/domain-post-key.pdf",
      "pages": 3,
-     "minutes": 14,
+     "minutes": 15,
      "items": [
       {
        "id": "DOMAIN_G1_G-domain-post-1",
@@ -1331,6 +1386,61 @@
        },
        "how": "written for this assessment",
        "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W14"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_G-domain-post-9",
+       "n": 9,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.3",
+       "prompt": "The circles are the same size. Which shaded part is bigger?",
+       "form_prompt": "The circles are the same size. Which shaded part is bigger?",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
+       "points": 1,
+       "help": "Say: \"The circles are the same size. Which shaded part is bigger?\" Point to the picture. Read the choices: \"A\", \"B\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The circles are the same size. Which shaded part is bigger?\" Point to the picture. Read the choices: \"A\", \"B\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-post-9.png",
+       "source_lesson": {
+        "id": "G1_Recognise_a_quarter",
+        "title": "Recognize a quarter",
+        "url": "/lessons/g1-recognise-a-quarter/",
+        "week": "W13",
+        "problem": "New question",
+        "helper": "pie",
+        "slug": "g1-recognise-a-quarter"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
        "pacings": [
         "S",
         "P",
