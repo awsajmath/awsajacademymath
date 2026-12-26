@@ -110,7 +110,7 @@ def voice(d, ear, need, got):
         o = cache / (sid(say) + ".webm"); q = sentences(say); a = ["ffmpeg", "-v", "error", "-y"]
         for x in q: a += ["-i", str(cache / (sid(x) + ".wav"))]
         f = "".join(f"[{k}]apad=pad_dur={.45 if k < len(q) - 1 else .05}[a{k}];" for k in range(len(q))) + "".join(f"[a{k}]" for k in range(len(q))) + f"concat=n={len(q)}:v=0:a=1"
-        subprocess.run(a + ["-filter_complex", f, "-ac", "1", "-c:a", "libopus", "-b:a", "20k", "-application", "voip", "-map_metadata", "-1", "-fflags", "+bitexact", str(o)], check=True)
+        subprocess.run(a + ["-filter_complex", f, "-ac", "1", "-c:a", "libopus", "-b:a", "16k", "-application", "voip", "-frame_duration", "60", "-map_metadata", "-1", "-fflags", "+bitexact", str(o)], check=True)
         got[sid(say)] = o.read_bytes()
 
 
