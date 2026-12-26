@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Use a fact that makes 35, like 75 − 40.",
-   "ask": "What is 35 + 40?",
-   "look_for": {
-    "right": "0.75 − 0.4 = 0.35 · 0.89 − 0.54 = 0.35 · 0.47 − 0.12 = 0.35. Check: 0.35 + the second decimal = the first decimal.",
-    "mistake": "Uses 0.75 − 0.04, but that is 0.71."
-   }
-  },
-  {
-   "n": 26,
    "say": "Add tenths with tenths.",
    "ask": "What is 0.5 + 0.12?",
    "look_for": {
     "right": "0.62",
     "mistake": "Writes 0.17: adds the 5 to the hundredths."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Use a fact that makes 35, like 75 − 40.",
+   "ask": "What is 35 + 40?",
+   "look_for": {
+    "right": "0.75 − 0.4 = 0.35 · 0.89 − 0.54 = 0.35 · 0.47 − 0.12 = 0.35. Check: 0.35 + the second decimal = the first decimal.",
+    "mistake": "Uses 0.75 − 0.04, but that is 0.71."
    }
   }
  ]

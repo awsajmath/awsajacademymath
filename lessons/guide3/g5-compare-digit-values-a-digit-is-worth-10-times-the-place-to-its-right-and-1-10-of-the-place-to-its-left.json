@@ -28,6 +28,6 @@
   {"n": 25, "say": "1/10 of a number is 1 place to the right.", "ask": "What is 1/10 of 0.5?", "look_for": {"right": "0.05", "mistake": "Writes 5: multiplies 0.5 by 10 instead of finding 1/10 of it."}},
   {"n": 26, "say": "The 4 in the tenths is worth 0.4.", "ask": "How many times as much is 0.4 as 0.04?", "look_for": {"right": "10 · 0.4 (0.4 is 10 times 0.04; 0.04 is 1/10 of 0.4)", "mistake": "Saying 0.04 is bigger because it has more digits."}},
   {"n": 27, "say": "The tenths place is to the right of the ones.", "ask": "Is Sami right?", "look_for": {"right": "Sami is wrong. 7 is 10 times 0.7 (0.7 is 1/10 of 7).", "mistake": "Circles right: thinks the tenths place is to the left of the ones."}},
-  {"n": 28, "say": "The two 4s must be next to each other.", "ask": "Which place is worth 10 times the tens place?", "look_for": {"right": "7,442 · 4,472 · 2,744. Also 4,427, 7,244 and 2,447. The 4s are side by side.", "mistake": "Puts a digit between the two 4s, like 4,742."}},
-  {"n": 29, "say": "Now try this one on your own.", "ask": "How many times as much is the 4 ones?", "look_for": {"right": "10", "mistake": "Says they are the same because both digits are 4."}}
+  {"n": 28, "say": "Now try this one on your own.", "ask": "How many times as much is the 4 ones?", "look_for": {"right": "10", "mistake": "Says they are the same because both digits are 4."}},
+  {"n": 29, "say": "The two 4s must be next to each other.", "ask": "Which place is worth 10 times the tens place?", "look_for": {"right": "7,442 · 4,472 · 2,744. Also 4,427, 7,244 and 2,447. The 4s are side by side.", "mistake": "Puts a digit between the two 4s, like 4,742."}}
  ]}

@@ -228,20 +228,20 @@
   },
   {
    "n": 26,
-   "say": "Pick a number for Mona. Omar has 6 more.",
-   "ask": "Who has more stickers?",
-   "look_for": {
-    "right": "Mona 4 · Omar 10 · Mona 7 · Omar 13 · Mona 9 · Omar 15. Check: Omar minus Mona is 6.",
-    "mistake": "Gives Mona 6 more than Omar."
-   }
-  },
-  {
-   "n": 27,
    "say": "Cups break, so take away.",
    "ask": "What is 16 − 7?",
    "look_for": {
     "right": "16 − 7 = 9 cups",
     "mistake": "Writes 23, adding."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Pick a number for Mona. Omar has 6 more.",
+   "ask": "Who has more stickers?",
+   "look_for": {
+    "right": "Mona 4 · Omar 10 · Mona 7 · Omar 13 · Mona 9 · Omar 15. Check: Omar minus Mona is 6.",
+    "mistake": "Gives Mona 6 more than Omar."
    }
   }
  ]

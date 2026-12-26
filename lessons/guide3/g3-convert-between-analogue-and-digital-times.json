@@ -24,6 +24,6 @@
   {"n": 22, "say": "In this problem we read an evening time.", "ask": "Where does the minute hand point?", "look_for": {"right": "5:15 p.m.", "mistake": "Writes 5:03: reads the 3 as 3 minutes."}},
   {"n": 23, "say": "In this problem it is just after midnight.", "ask": "What do you do first?", "look_for": {"right": "12:05 a.m.", "mistake": "Writes 1:00."}},
   {"n": 24, "say": "A clock shows 7:00.", "ask": "How many times a day does 7:00 happen?", "look_for": {"right": "2; morning", "mistake": "Writes 1: forgets 7:00 is in the morning and the evening."}},
-  {"n": 25, "say": "Count in 5s to the 10. That is 50 minutes.", "ask": "How many minutes does the 10 show?", "look_for": {"right": "6:50 · 8:50. The hour can be 1 to 12. The minutes are always 50.", "mistake": "Writes 10 minutes, not 50 minutes."}},
-  {"n": 26, "say": "In this problem we change a to time.", "ask": "Is it before or after 8 o’clock?", "look_for": {"right": "7:55", "mistake": "Circles 8:05: reads “5 minutes to 8” as 5 minutes past 8."}}
+  {"n": 25, "say": "In this problem we change a to time.", "ask": "Is it before or after 8 o’clock?", "look_for": {"right": "7:55", "mistake": "Circles 8:05: reads “5 minutes to 8” as 5 minutes past 8."}},
+  {"n": 26, "say": "Count in 5s to the 10. That is 50 minutes.", "ask": "How many minutes does the 10 show?", "look_for": {"right": "6:50 · 8:50. The hour can be 1 to 12. The minutes are always 50.", "mistake": "Writes 10 minutes, not 50 minutes."}}
  ]}

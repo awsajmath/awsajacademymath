@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Look for a square corner in the letter.",
-   "ask": "Does the corner of a book fit in the letter?",
-   "look_for": {
-    "right": "L · T · E. Also F and H.",
-    "mistake": "Writes V or A. They have no right angle."
-   }
-  },
-  {
-   "n": 26,
    "say": "Check this sentence about acute angles.",
    "ask": "Is an acute angle less or more than a quarter turn?",
    "look_for": {
     "right": "False: an acute angle is less than a quarter turn.",
     "mistake": "Circles True: mixes up acute and obtuse."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Look for a square corner in the letter.",
+   "ask": "Does the corner of a book fit in the letter?",
+   "look_for": {
+    "right": "L · T · E. Also F and H.",
+    "mistake": "Writes V or A. They have no right angle."
    }
   }
  ]

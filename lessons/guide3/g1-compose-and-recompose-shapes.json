@@ -246,20 +246,20 @@
   },
   {
    "n": 28,
-   "say": "Your 2 lines must cross.",
-   "ask": "Do your 2 lines cross inside the square?",
-   "look_for": {
-    "right": "There are 2 ways. 4 triangles, or 4 small squares. Other ways also work.",
-    "mistake": "Draws 2 lines that do not cross. That makes 3 shapes."
-   }
-  },
-  {
-   "n": 29,
    "say": "Count the bottom row, then go up.",
    "ask": "How many cubes are there?",
    "look_for": {
     "right": "4 cubes",
     "mistake": "Misses a hidden cube and writes 3."
+   }
+  },
+  {
+   "n": 29,
+   "say": "Your 2 lines must cross.",
+   "ask": "Do your 2 lines cross inside the square?",
+   "look_for": {
+    "right": "There are 2 ways. 4 triangles, or 4 small squares. Other ways also work.",
+    "mistake": "Draws 2 lines that do not cross. That makes 3 shapes."
    }
   }
  ]
