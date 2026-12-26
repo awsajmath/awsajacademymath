@@ -764,7 +764,7 @@
     supBadge(n);
   }
   /* ---------- A+: Must say | Full guide (Tim, 25 Dec; mockup /mnt/project-files/site-audit-25dec/mockups/09-guide-must-say.png)
-     Must say (the first view for every teacher): Show me, Class echo, Best tools, Say, Ask, Look for and one common mistake, about 60 words at most, so it
+     Must say (the first view for every teacher): Show me, Class echo, Best tools, Say, Ask, Look for, the Class echo words and one common mistake, about 60 words at most without the echo, so it
      fits with no scrolling. Full guide: everything as before (nothing is taken out). The choice is remembered on this
      device: localStorage awsajPlayer:guideView = "full"; missing = Must say. Slides + PDF (Both) keeps its own small Guide. */
   const VIEW_K = 'awsajPlayer:guideView', MUST_MAX = 60;
@@ -789,7 +789,8 @@
   const fits = (mis, no) => { if (sameMis(mis, no)) return true; const A = [...stems(mis)], B = stems(no); return A.length > 0 && A.filter(w => B.has(w)).length * 2 >= A.length; };
   // the short view's lines: the same Say, Ask and Look for as the full guide; the mistake with what to say to it
   function mustLines(L, h) {
-    const W = noteParts(h.host).watch.filter(w => w.mis), M = { say: L.say, ask: L.ask, ok: L.ok, no: L.no, fix: '' };
+    const W = noteParts(h.host).watch.filter(w => w.mis), M = { say: L.say, ask: L.ask, ok: L.ok, no: L.no, fix: '', echo: mustEcho(h) };
+    if (M.echo.length) M.ok = lookShort(M.ok, M.echo);
     const w = M.no ? W.find(x => x.say && fits(x.mis, M.no)) : L.step ? null : W[0];
     if (w) { if (!M.no) M.no = tidy(w.mis); M.fix = unq(tidy(w.say)); }
     const sl = slideMode() && N().cur ? (P.slides || [])[N().cur()] : null;
@@ -800,6 +801,23 @@
     if (total() > MUST_MAX && sl && answersSlide(sl)) M.ok = 'The answers are on this slide. Tap Show answer.';
     M.words = total(); return M;
   }
+  // Class echo in the short view (Tim, 26 Dec: its words always show, with the answer, right after Look for): the script the
+  // button puts on the board (stems.js), key idea line then answer line
+  function mustEcho(h) {
+    const SS = window.AwsajStems, q = SS && SS.sayOf && SS.sayHtml ? SS.sayOf((supLines(h, 'ell')[0] || '').replace(/<[^>]+>/g, '')) : '';
+    return q ? SS.sayHtml(q, true).split('<br>').filter(Boolean) : [];
+  }
+  // Look for beside the echo: the sentences the echo already says are left out ("4 bags of 5. ... Sara has 20 dates." is
+  // "Sara has 20 dates."), only from a line of 3 sentences or more whose last one
+  // holds every answer of the echo; else the line stays whole (its parts are answers to check too). Yes and No stay
+  function lookShort(ok, echo) {
+    const S = String(ok || '').replace(/[“”]/g, '').split(/(?<=[.!?])\s+(?=[A-Z0-9])/); if (S.length < 3 || / · /.test(ok)) return ok;
+    const d = document.createElement('div'); d.innerHTML = echo.join(' '); const said = stems(d.textContent.replace(/(\d)([a-z])/gi, '$1 $2')), last = S[S.length - 1], L1 = stems(last);
+    const an = [...d.querySelectorAll('.st-ans')].flatMap(x => [...stems(x.textContent)]);
+    if (!an.length || !an.every(a => L1.has(a))) return ok;
+    const keep = S.filter((t, i) => { const W = [...stems(t)]; return i === S.length - 1 || /^(yes|no|true|false)\b/i.test(t) || W.filter(w => said.has(w)).length < W.length * .6; });
+    return keep.length < S.length ? keep.join(' ') : ok;
+  }
   function mustCard(L, h, lab) {
     const M = mustLines(L, h), d = document.createElement('div'); d.className = 'g3own g3must'; d.dataset.words = M.words;
     let first = true; const box = (c, name, body) => { const t = `<div class="g3l g3m-${c}"><span class="g3k">${name}</span>${first ? lab : ''}${body}</div>`; first = false; return t; };
@@ -807,6 +825,7 @@
       (M.say ? box('say', 'Say', `<p>“${frHtml(sayDec(M.say))}”</p>`) : '') +
       (M.ask ? box('ask', 'Ask', `<p>“${frHtml(M.ask)}”</p>`) : '') +
       (M.ok ? box('ok', 'Look for', `<p><span class="g3i" aria-label="right">✓</span>${frHtml(M.ok)}</p>`) : '') +
+      (M.echo.length ? box('echo', 'Class echo', M.echo.map(x => `<p>${x}</p>`).join('')) : '') +
       (M.no ? box('no', 'Common mistake', `<p><span class="g3i" aria-label="mistake">✗</span>${frHtml(M.no)}</p>` + (M.fix ? `<p class="g3mfix"><b>Say:</b> “${frHtml(sayDec(M.fix))}”</p>` : '')) : '');
     return d;
   }
