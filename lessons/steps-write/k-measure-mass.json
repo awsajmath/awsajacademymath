@@ -672,6 +672,6 @@
    "I drew 4 cubes."
   ],
   "answer": "I drew 4 cubes. 1, 2, 3, 4 or 5 cubes are right.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["I drew ? cubes."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["I drew ? cubes."]}], [{"k": "own"}, {"k": "eq", "rows": ["I drew ? cubes."]}], [{"k": "own"}, {"k": "eq", "rows": ["I drew ? cubes."]}], [{"k": "own", "marks": [["paint", "M442 33h34v34h-34z", "r"], ["paint", "M476 33h34v34h-34z", "r"], ["paint", "M510 33h34v34h-34z", "r"], ["paint", "M544 33h34v34h-34z", "r"]]}, {"k": "eq", "rows": ["I drew 4 cubes."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["I drew ? cubes."]}]]], "write": [[{"k": "own", "marks": [["ring", 16.9, 1.8, 230.8, 124.3]]}, {"k": "eq", "rows": ["I drew ? cubes."]}], [{"k": "own"}, {"k": "eq", "rows": ["I drew ? cubes."]}], [{"k": "own", "marks": [["paint", "M442 33h34v34h-34z", "r"], ["paint", "M476 33h34v34h-34z", "r"], ["paint", "M510 33h34v34h-34z", "r"], ["paint", "M544 33h34v34h-34z", "r"]]}, {"k": "eq", "rows": ["I drew ? cubes."]}], [{"k": "own", "marks": [["paint", "M442 33h34v34h-34z", "r"], ["paint", "M476 33h34v34h-34z", "r"], ["paint", "M510 33h34v34h-34z", "r"], ["paint", "M544 33h34v34h-34z", "r"]]}, {"k": "eq", "rows": ["I drew 4 cubes."]}]]}
  }
 }

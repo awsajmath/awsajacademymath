@@ -531,7 +531,7 @@
    "ball and car, car."
   ],
   "answer": "The pairs are ball, ball and car, car. There are 2 pairs: the balls and the cars.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 3, 3, 200, 132, "r"], ["ring", 220, 3, 200, 132, "b"], ["ring", 3, 151, 200, 132, "b"], ["ring", 437, 151, 200, 132, "r"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["ring", 3, 3, 200, 132, "r"], ["ring", 437, 151, 200, 132, "r"]]}, {"k": "own", "marks": [["ring", 3, 3, 200, 132, "r"], ["ring", 220, 3, 200, 132, "b"], ["ring", 3, 151, 200, 132, "b"], ["ring", 437, 151, 200, 132, "r"]]}, {"k": "own", "marks": [["ring", 3, 3, 200, 132, "r"], ["ring", 220, 3, 200, 132, "b"], ["ring", 3, 151, 200, 132, "b"], ["ring", 437, 151, 200, 132, "r"], ["ring", 438.5, 3.6, 200.6, 131.4], ["ring", 220.1, 150.9, 200.6, 131.4]]}, {"k": "own", "marks": [["ring", 3, 3, 200, 132, "r"], ["ring", 220, 3, 200, 132, "b"], ["ring", 3, 151, 200, 132, "b"], ["ring", 437, 151, 200, 132, "r"]]}]}
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "What do we look at to draw it?"},
@@ -549,6 +549,6 @@
    "The cup matches the picture."
   ],
   "answer": "The cup matches the picture. Anything in the room works. A friend can find it.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M354 87C414.8 79.4 407.2 166.8 346.4 159.2", "b"], ["paint", "M247.6 56.6L361.6 56.6L350.2 197.2L259 197.2z", "b"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M354 87C414.8 79.4 407.2 166.8 346.4 159.2", "b"], ["paint", "M247.6 56.6L361.6 56.6L350.2 197.2L259 197.2z", "b"]]}, {"k": "own", "marks": [["path", "M354 87C414.8 79.4 407.2 166.8 346.4 159.2", "b"], ["paint", "M247.6 56.6L361.6 56.6L350.2 197.2L259 197.2z", "b"]]}]}
  }
 }

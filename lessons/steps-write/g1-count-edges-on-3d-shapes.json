@@ -555,6 +555,6 @@
    "It could be A, C or D."
   ],
   "answer": "It could be A, C or D. A has 12, C has 9, D has 12 edges.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["It could be ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["It could be ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["It could be ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["It could be ?."]}], [{"k": "own", "marks": [["ring", 2, 4, 124, 168, "r"], ["ring", 258, 4, 124, 168, "r"], ["ring", 386, 4, 124, 168, "r"]]}, {"k": "eq", "rows": ["It could be A, C or D."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["It could be ?."]}]]], "write": [[{"k": "own", "marks": [["ring", 2, 4, 124, 168, "r"], ["t", 64.8, 69.3, "12", "k", 30]]}, {"k": "eq", "rows": ["It could be ?."]}], [{"k": "own", "marks": [["ring", 2, 4, 124, 168, "r"], ["t", 192.6, 87, "8", "k", 30], ["t", 576.1, 69.3, "0", "k", 30]]}, {"k": "eq", "rows": ["It could be ?."]}], [{"k": "own", "marks": [["ring", 2, 4, 124, 168, "r"], ["ring", 258, 4, 124, 168, "r"], ["ring", 386, 4, 124, 168, "r"], ["t", 320.4, 87, "9", "k", 30], ["t", 448.3, 87, "12", "k", 30]]}, {"k": "eq", "rows": ["It could be ?."]}], [{"k": "own", "marks": [["ring", 2, 4, 124, 168, "r"], ["ring", 258, 4, 124, 168, "r"], ["ring", 386, 4, 124, 168, "r"]]}, {"k": "eq", "rows": ["It could be A, C or D."]}]]}
  }
 }

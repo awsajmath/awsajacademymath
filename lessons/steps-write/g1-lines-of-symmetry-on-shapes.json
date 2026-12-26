@@ -231,7 +231,7 @@
    "and both sides match."
   ],
   "answer": "There are 4 squares and both sides match. Check: 2 squares on each side, in matching places.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["fill", 14, 10, 72, 72, "b"], ["fill", 86, 10, 72, 72, "b"], ["fill", 158, 10, 72, 72, "b"], ["fill", 230, 10, 72, 72, "b"], ["fill", 410, 10, 72, 72, "b"], ["fill", 410, 82, 72, 72, "b"], ["fill", 482, 10, 72, 72, "b"], ["fill", 482, 82, 72, 72, "b"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["fill", 14, 10, 72, 72, "b"], ["fill", 86, 10, 72, 72, "b"]]}, {"k": "own", "marks": [["fill", 14, 10, 72, 72, "b"], ["fill", 86, 10, 72, 72, "b"], ["ring", 160.7, 10.7, 143.8, 72.8]]}, {"k": "own", "marks": [["fill", 14, 10, 72, 72, "b"], ["fill", 86, 10, 72, 72, "b"], ["fill", 158, 10, 72, 72, "b"], ["fill", 230, 10, 72, 72, "b"]]}, {"k": "own", "marks": [["fill", 14, 10, 72, 72, "b"], ["fill", 86, 10, 72, 72, "b"], ["fill", 158, 10, 72, 72, "b"], ["fill", 230, 10, 72, 72, "b"], ["fill", 410, 10, 72, 72, "b"], ["fill", 410, 82, 72, 72, "b"], ["fill", 482, 10, 72, 72, "b"], ["fill", 482, 82, 72, 72, "b"]]}]}
  },
  "warm-3": {
   "goal": "We find: 43, 53, ?",

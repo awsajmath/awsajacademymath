@@ -732,6 +732,6 @@
    "61 < 64 < 68"
   ],
   "answer": "61 < 64 < 68. Any 3 numbers from 61 to 69 in order.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["dot", 91.2, 70, "r"], ["dot", 262.8, 70, "r"], ["dot", 491.6, 70, "r"]]}, {"k": "eq", "rows": ["61 < 64 < 68"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["dot", 91.2, 70, "r"], ["dot", 262.8, 70, "r"], ["dot", 491.6, 70, "r"]]}, {"k": "own", "marks": [["dot", 91.2, 70, "r"], ["dot", 262.8, 70, "r"], ["dot", 491.6, 70, "r"], ["t", 262.7, 29.8, "4", "k", 30], ["t", 92.3, 29.8, "1", "k", 30], ["t", 491.8, 29.8, "8", "k", 30]]}, {"k": "own", "marks": [["dot", 91.2, 70, "r"], ["dot", 262.8, 70, "r"], ["dot", 491.6, 70, "r"], ["ring", 75.2, 54, 32, 32], ["ring", 475.6, 54, 32, 32]]}, [{"k": "own", "marks": [["dot", 91.2, 70, "r"], ["dot", 262.8, 70, "r"], ["dot", 491.6, 70, "r"]]}, {"k": "eq", "rows": ["61 < 64 < 68"]}]]}
  }
 }

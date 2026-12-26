@@ -420,7 +420,7 @@
    "2 lines make 3 shapes."
   ],
   "answer": "2 lines make 3 shapes. Triangles work too. The lines must not cross.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["line", 240, 8, 240, 248, "r"], ["line", 400, 8, 400, 248, "r"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["line", 240, 8, 240, 248, "r"]]}, {"k": "own", "marks": [["line", 240, 8, 240, 248, "r"], ["line", 400, 8, 400, 248, "r"]]}, {"k": "own", "marks": [["line", 240, 8, 240, 248, "r"], ["line", 400, 8, 400, 248, "r"], ["t", 159.8, 128.2, "1", "k", 30], ["t", 319.6, 128.2, "2", "k", 30], ["t", 479.3, 128.2, "3", "k", 30]]}, {"k": "own", "marks": [["line", 240, 8, 240, 248, "r"], ["line", 400, 8, 400, 248, "r"]]}]}
  },
  "youdo-4": {
   "goal": "We find: the shapes we make when we cut.",
@@ -469,6 +469,6 @@
    "I made 2 triangles, then 2 rectangles."
   ],
   "answer": "I made 2 triangles, then 2 rectangles. Slanted lines can make other shapes. That is right too.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["line", 10, 198, 300, 8, "r"], ["line", 485, 8, 485, 198, "r"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["line", 10, 198, 300, 8, "r"]]}, {"k": "own", "marks": [["line", 10, 198, 300, 8, "r"], ["t", 79, 64.2, "1", "k", 30], ["t", 238.8, 144.1, "2", "k", 30]]}, {"k": "own", "marks": [["line", 10, 198, 300, 8, "r"], ["line", 485, 8, 485, 198, "r"]]}, {"k": "own", "marks": [["line", 10, 198, 300, 8, "r"], ["line", 485, 8, 485, 198, "r"]]}]}
  }
 }

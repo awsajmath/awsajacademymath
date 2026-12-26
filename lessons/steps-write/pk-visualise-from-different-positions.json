@@ -397,7 +397,7 @@
    "of my box is a square."
   ],
   "answer": "The top view of my box is a square. A cup or a ball looks like a circle.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M92 50h130v130h-130z", "y"], ["line", 92.0, 84, 222.0, 84, "k"], ["path", "M418 50h130v130h-130z", "k"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M92 50h130v130h-130z", "y"], ["line", 92.0, 84, 222.0, 84, "k"]]}, {"k": "own", "marks": [["paint", "M92 50h130v130h-130z", "y"], ["line", 92.0, 84, 222.0, 84, "k"]]}, {"k": "own", "marks": [["paint", "M92 50h130v130h-130z", "y"], ["line", 92.0, 84, 222.0, 84, "k"], ["path", "M418 50h130v130h-130z", "k"]]}, {"k": "own", "marks": [["paint", "M92 50h130v130h-130z", "y"], ["line", 92.0, 84, 222.0, 84, "k"], ["path", "M418 50h130v130h-130z", "k"]]}]}
  },
  "youdo-4": {
   "asks": {"n": 4, "2": "Where can only Ali see the ball?"},
@@ -414,6 +414,6 @@
    "Ali sees the ball and Sara cannot."
   ],
   "answer": "Ali sees the ball and Sara cannot. Any place on Ali's side, near the box, works.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M167 226a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "r"], ["path", "M168.15 219.1Q190 207.6 211.85 219.1", "k"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["ring", 30.2, 69.4, 67.5, 184.6]]}, {"k": "own", "marks": [["ring", 259.2, 10.8, 152.7, 241.5]]}, {"k": "own", "marks": [["paint", "M167 226a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "r"], ["path", "M168.15 219.1Q190 207.6 211.85 219.1", "k"]]}, {"k": "own", "marks": [["paint", "M167 226a23 23 0 1 0 46 0a23 23 0 1 0 -46 0z", "r"], ["path", "M168.15 219.1Q190 207.6 211.85 219.1", "k"]]}]}
  }
 }

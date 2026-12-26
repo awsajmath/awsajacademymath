@@ -481,7 +481,7 @@
    "in a row, a rectangle."
   ],
   "answer": "Another way is 4 squares in a row, a rectangle. A big square, a long rectangle and an L all work.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M95.71 47.86h44.86v44.86h-44.86z", "r"], ["paint", "M140.57 47.86h44.86v44.86h-44.86z", "r"], ["paint", "M95.71 92.71h44.86v44.86h-44.86z", "r"], ["paint", "M140.57 92.71h44.86v44.86h-44.86z", "r"], ["paint", "M320 92.71h44.86v44.86h-44.86z", "b"], ["paint", "M364.86 92.71h44.86v44.86h-44.86z", "b"], ["paint", "M409.71 92.71h44.86v44.86h-44.86z", "b"], ["paint", "M454.57 92.71h44.86v44.86h-44.86z", "b"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["paint", "M95.71 47.86h44.86v44.86h-44.86z", "r"], ["paint", "M140.57 47.86h44.86v44.86h-44.86z", "r"]]}, {"k": "own", "marks": [["paint", "M95.71 47.86h44.86v44.86h-44.86z", "r"], ["paint", "M140.57 47.86h44.86v44.86h-44.86z", "r"], ["paint", "M95.71 92.71h44.86v44.86h-44.86z", "r"], ["paint", "M140.57 92.71h44.86v44.86h-44.86z", "r"]]}, {"k": "own", "marks": [["paint", "M95.71 47.86h44.86v44.86h-44.86z", "r"], ["paint", "M140.57 47.86h44.86v44.86h-44.86z", "r"], ["paint", "M95.71 92.71h44.86v44.86h-44.86z", "r"], ["paint", "M140.57 92.71h44.86v44.86h-44.86z", "r"], ["ring", 89.7, 41.9, 101.7, 101.7]]}, {"k": "own", "marks": [["paint", "M95.71 47.86h44.86v44.86h-44.86z", "r"], ["paint", "M140.57 47.86h44.86v44.86h-44.86z", "r"], ["paint", "M95.71 92.71h44.86v44.86h-44.86z", "r"], ["paint", "M140.57 92.71h44.86v44.86h-44.86z", "r"], ["paint", "M320 92.71h44.86v44.86h-44.86z", "b"], ["paint", "M364.86 92.71h44.86v44.86h-44.86z", "b"], ["paint", "M409.71 92.71h44.86v44.86h-44.86z", "b"], ["paint", "M454.57 92.71h44.86v44.86h-44.86z", "b"]]}]}
  },
  "youdo-8": {
   "asks": {"n": 4, "1": "What 2 shapes does the line make?"},
@@ -500,6 +500,6 @@
    "can make 2 rectangles or 2 triangles."
   ],
   "answer": "The same square can make 2 rectangles or 2 triangles. Rectangles in 1 square, triangles in the other, is 1 good answer.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["line", 70, 113, 280, 113, "r"], ["line", 360, 218, 570, 8, "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["line", 70, 113, 280, 113, "r"]]}, {"k": "own", "marks": [["line", 70, 113, 280, 113, "r"], ["t", 174, 62.7, "1", "k", 30], ["t", 174, 169.2, "2", "k", 30]]}, {"k": "own", "marks": [["line", 70, 113, 280, 113, "r"], ["line", 360, 218, 570, 8, "r"]]}, {"k": "own", "marks": [["line", 70, 113, 280, 113, "r"], ["line", 360, 218, 570, 8, "r"]]}]}
  }
 }

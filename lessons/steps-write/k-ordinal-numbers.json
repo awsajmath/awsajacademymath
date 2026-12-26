@@ -740,6 +740,6 @@
    "Draw any other shapes."
   ],
   "answer": "Boxes 2 and 5 are circles. The others can be any shape.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M120.56 26.56h58.88v58.88h-58.88z", "b"], ["paint", "M226 56a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"], ["paint", "M366 27L401.2 86.2H330.8z", "y"], ["paint", "M444.56 26.56h58.88v58.88h-58.88z", "b"], ["paint", "M550 56a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["t", 149.1, 54.2, "1st", "k", 30], ["t", 257.4, 54.2, "2nd", "k", 30]]}, {"k": "own", "marks": [["paint", "M226 56a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"]]}, {"k": "own", "marks": [["paint", "M226 56a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"], ["paint", "M550 56a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"]]}, {"k": "own", "marks": [["paint", "M120.56 26.56h58.88v58.88h-58.88z", "b"], ["paint", "M226 56a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"], ["paint", "M366 27L401.2 86.2H330.8z", "y"], ["paint", "M444.56 26.56h58.88v58.88h-58.88z", "b"], ["paint", "M550 56a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"]]}]}
  }
 }

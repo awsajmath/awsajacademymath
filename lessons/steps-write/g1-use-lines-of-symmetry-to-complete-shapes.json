@@ -316,7 +316,7 @@
    "Join the vertices and both sides match."
   ],
   "answer": "Join the vertices and both sides match. Count from the line to each vertex on both sides.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M320 70L204 186L204 302L320 302", "b"], ["path", "M320 70L436 186L436 302L320 302", "g"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["path", "M320 70L204 186L204 302L320 302", "b"]]}, {"k": "own", "marks": [["path", "M320 70L204 186L204 302L320 302", "b"], ["dot", 205, 186.4, "r"]]}, {"k": "own", "marks": [["path", "M320 70L204 186L204 302L320 302", "b"], ["dot", 205, 186.4, "r"], ["dot", 437.6, 186.4, "r"]]}, {"k": "own", "marks": [["path", "M320 70L204 186L204 302L320 302", "b"], ["path", "M320 70L436 186L436 302L320 302", "g"]]}]}
  },
  "youdo-7": {
   "asks": {"n": 5, "3": "The halves match. How far from the line is the other dot?"},

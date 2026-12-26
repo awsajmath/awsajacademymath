@@ -418,7 +418,7 @@
    "Circle the bucket."
   ],
   "answer": "Circle the bucket. Cup and bucket, spoon and bath are good answers.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M116.8 80.4h79.2l-7.7 79.2h-63.8zM194.9 100.2c26.4 -4.4 24.2 35.2 -4.4 35.2", "k"], ["paint", "M116.8 80.4h79.2l-7.7 79.2h-63.8z", "y"], ["path", "M407 60Q483 -30 559 60", "k"], ["paint", "M403 60H563L541 176H425z", "b"], ["t", 157.0, 200, "cup", "k", 26], ["t", 483.0, 200, "bucket", "k", 26], ["ring", 337.0, 10, 292.0, 210, "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["path", "M116.8 80.4h79.2l-7.7 79.2h-63.8zM194.9 100.2c26.4 -4.4 24.2 35.2 -4.4 35.2", "k"], ["paint", "M116.8 80.4h79.2l-7.7 79.2h-63.8z", "y"], ["t", 157.0, 200, "cup", "k", 26]]}, {"k": "own", "marks": [["path", "M116.8 80.4h79.2l-7.7 79.2h-63.8zM194.9 100.2c26.4 -4.4 24.2 35.2 -4.4 35.2", "k"], ["paint", "M116.8 80.4h79.2l-7.7 79.2h-63.8z", "y"], ["path", "M407 60Q483 -30 559 60", "k"], ["paint", "M403 60H563L541 176H425z", "b"], ["t", 157.0, 200, "cup", "k", 26], ["t", 483.0, 200, "bucket", "k", 26]]}, {"k": "own", "marks": [["path", "M116.8 80.4h79.2l-7.7 79.2h-63.8zM194.9 100.2c26.4 -4.4 24.2 35.2 -4.4 35.2", "k"], ["paint", "M116.8 80.4h79.2l-7.7 79.2h-63.8z", "y"], ["path", "M407 60Q483 -30 559 60", "k"], ["paint", "M403 60H563L541 176H425z", "b"], ["t", 157.0, 200, "cup", "k", 26], ["t", 483.0, 200, "bucket", "k", 26]]}, {"k": "own", "marks": [["path", "M116.8 80.4h79.2l-7.7 79.2h-63.8zM194.9 100.2c26.4 -4.4 24.2 35.2 -4.4 35.2", "k"], ["paint", "M116.8 80.4h79.2l-7.7 79.2h-63.8z", "y"], ["path", "M407 60Q483 -30 559 60", "k"], ["paint", "M403 60H563L541 176H425z", "b"], ["t", 157.0, 200, "cup", "k", 26], ["t", 483.0, 200, "bucket", "k", 26], ["ring", 337.0, 10, 292.0, 210, "r"]]}]}
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "Is A full? Is B full?"},
@@ -620,6 +620,6 @@
    "Each glass matches its word."
   ],
   "answer": "Each glass matches its word. The water in each glass must match its circled word.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M119.62 145.04L121.2 161H198.8L200.38 145.04z", "b"], ["ring", 132, 174, 180, 42, "r"], ["paint", "M429.85 28.12L441.2 161H518.8L530.15 28.12z", "b"], ["ring", 468, 220, 148, 42, "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["paint", "M119.62 145.04L121.2 161H198.8L200.38 145.04z", "b"], ["ring", 132, 174, 180, 42, "r"]]}, {"k": "own", "marks": [["paint", "M119.62 145.04L121.2 161H198.8L200.38 145.04z", "b"], ["ring", 132, 174, 180, 42, "r"], ["paint", "M429.85 28.12L441.2 161H518.8L530.15 28.12z", "b"], ["ring", 468, 220, 148, 42, "r"]]}, {"k": "own", "marks": [["paint", "M119.62 145.04L121.2 161H198.8L200.38 145.04z", "b"], ["ring", 132, 174, 180, 42, "r"], ["paint", "M429.85 28.12L441.2 161H518.8L530.15 28.12z", "b"], ["ring", 468, 220, 148, 42, "r"]]}]}
  }
 }

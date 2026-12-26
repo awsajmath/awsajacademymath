@@ -493,6 +493,6 @@
    "The ball and the cup are lighter."
   ],
   "answer": "The ball and the cup are lighter. There are 2: the ball and the cup.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 340, 10, 118, 110, "r"], ["ring", 344, 184, 118, 110, "r"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["t", 241.4, 74.6, "4", "k", 30]]}, {"k": "own", "marks": [["ring", 340, 10, 118, 110, "r"], ["ring", 344, 184, 118, 110, "r"]]}, {"k": "own", "marks": [["ring", 340, 10, 118, 110, "r"], ["ring", 344, 184, 118, 110, "r"], ["ring", 33.7, 190, 88.8, 103]]}, {"k": "own", "marks": [["ring", 340, 10, 118, 110, "r"], ["ring", 344, 184, 118, 110, "r"]]}]}
  }
 }

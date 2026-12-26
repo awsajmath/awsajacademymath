@@ -435,7 +435,7 @@
    "2/5, then 3/5"
   ],
   "answer": "2/5, then 3/5. Check: both have 5 under the line. The top is 1 more.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/5, then ?/5"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?/5, then ?/5"]}], [{"k": "own"}, {"k": "eq", "rows": ["2/5, then ?/5"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M20 8h120v100h-120z", "r"], ["paint", "M140 8h120v100h-120z", "r"]]}, {"k": "eq", "rows": ["2/5, then 3/5"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/5, then ?/5"]}]]], "write": [[{"k": "own", "marks": [["t", 78.1, 58.2, "1", "k", 30], ["t", 200.6, 58.2, "2", "k", 30], ["t", 319.6, 58.2, "3", "k", 30], ["t", 438.5, 58.2, "4", "k", 30], ["t", 559.3, 58.2, "5", "k", 30]]}, {"k": "eq", "rows": ["?/5, then ?/5"]}], [{"k": "own", "marks": [["paint", "M20 8h120v100h-120z", "r"], ["paint", "M140 8h120v100h-120z", "r"]]}, {"k": "eq", "rows": ["2/5, then ?/5"]}], [{"k": "own", "marks": [["paint", "M20 8h120v100h-120z", "r"], ["paint", "M140 8h120v100h-120z", "r"], ["ring", 261, 8.5, 120.7, 99.4]]}, {"k": "eq", "rows": ["2/5, then ?/5"]}], [{"k": "own", "marks": [["paint", "M20 8h120v100h-120z", "r"], ["paint", "M140 8h120v100h-120z", "r"]]}, {"k": "eq", "rows": ["2/5, then 3/5"]}]]}
  },
  "youdo-4": {
   "asks": {"n": 3, "2": "The top numbers are 1, 2, 3. What is next?"},

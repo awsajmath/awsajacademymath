@@ -609,7 +609,7 @@
    "the odd one out too."
   ],
   "answer": "C can be the odd one out too. C is blue. B is not a sphere. C is not red.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 262, 9, 146, 106, "k"], ["ring", 432, 135, 146, 106, "k"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 117.2, 14.5, 113.6, 95.9], ["ring", 456.3, 14.5, 113.6, 95.9]]}, {"k": "own", "marks": [["ring", 262, 9, 146, 106, "k"]]}, {"k": "own", "marks": [["ring", 262, 9, 146, 106, "k"], ["ring", 117.2, 140.6, 113.6, 95.9], ["ring", 287.6, 140.6, 113.6, 95.9]]}, {"k": "own", "marks": [["ring", 262, 9, 146, 106, "k"], ["ring", 432, 135, 146, 106, "k"]]}]}
  },
  "youdo-7": {
   "asks": {"n": 5, "1": "Is the can round all over?"},
@@ -710,6 +710,6 @@
    "The ball goes in the second hoop."
   ],
   "answer": "The ball goes in the second hoop. Flat faces: box, book. Curved surface: ball, can, party hat.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M98 124h84v76h-84z", "o"], ["paint", "M98 124l34 -34h84l-34 34z", "y"], ["paint", "M182 124l34 -34v76l-34 34z", "o"], ["paint", "M424 142a58 58 0 1 0 116 0a58 58 0 1 0 -116 0z", "b"], ["path", "M428 142Q482 101.4 536 142", "k"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own", "marks": [["paint", "M98 124h84v76h-84z", "o"], ["paint", "M98 124l34 -34h84l-34 34z", "y"], ["paint", "M182 124l34 -34v76l-34 34z", "o"]]}, {"k": "own", "marks": [["paint", "M98 124h84v76h-84z", "o"], ["paint", "M98 124l34 -34h84l-34 34z", "y"], ["paint", "M182 124l34 -34v76l-34 34z", "o"]]}, {"k": "own", "marks": [["paint", "M98 124h84v76h-84z", "o"], ["paint", "M98 124l34 -34h84l-34 34z", "y"], ["paint", "M182 124l34 -34v76l-34 34z", "o"], ["paint", "M424 142a58 58 0 1 0 116 0a58 58 0 1 0 -116 0z", "b"], ["path", "M428 142Q482 101.4 536 142", "k"]]}]}
  }
 }

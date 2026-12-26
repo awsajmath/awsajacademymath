@@ -468,7 +468,7 @@
    "The end arrow points down."
   ],
   "answer": "The end arrow points down. Quarter: right or left. Half: down. Full: up.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M440 176L476 134H452V58H428V134H404z", "r"], ["ring", 254, 208, 152, 48, "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 254, 208, 152, 48, "r"]]}, {"k": "own", "marks": [["ring", 254, 208, 152, 48, "r"], ["ring", 125.2, 40.9, 150.9, 150.9]]}, {"k": "own", "marks": [["paint", "M440 176L476 134H452V58H428V134H404z", "r"], ["ring", 254, 208, 152, 48, "r"]]}, {"k": "own", "marks": [["paint", "M440 176L476 134H452V58H428V134H404z", "r"], ["ring", 254, 208, 152, 48, "r"]]}]}
  },
  "youdo-10": {
   "asks": {"n": 4, "2": "Where do I look now?"},

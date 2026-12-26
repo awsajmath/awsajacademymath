@@ -536,7 +536,7 @@
    "in the next squares."
   ],
   "answer": "Color 2 other parts in the next squares. There are 6 ways. Each way is 1 half too.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M6.0 4h90v90h-90z", "b"], ["paint", "M96.0 4h90v90h-90z", "b"], ["paint", "M230.0 4h90v90h-90z", "b"], ["paint", "M230.0 94h90v90h-90z", "b"], ["paint", "M454.0 4h90v90h-90z", "b"], ["paint", "M544.0 94h90v90h-90z", "b"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["t", 51.5, 48, "1", "k", 30], ["t", 142, 48, "2", "k", 30], ["t", 51.5, 138.6, "3", "k", 30], ["t", 142, 138.6, "4", "k", 30]]}, {"k": "own", "marks": [["ring", 5.3, 3.7, 181.1, 90.5]]}, {"k": "own", "marks": [["paint", "M6.0 4h90v90h-90z", "b"], ["paint", "M96.0 4h90v90h-90z", "b"]]}, {"k": "own", "marks": [["paint", "M6.0 4h90v90h-90z", "b"], ["paint", "M96.0 4h90v90h-90z", "b"], ["paint", "M230.0 4h90v90h-90z", "b"], ["paint", "M230.0 94h90v90h-90z", "b"], ["paint", "M454.0 4h90v90h-90z", "b"], ["paint", "M544.0 94h90v90h-90z", "b"]]}]}
  },
  "youdo-7": {
   "goal": "We find: an answer that works.",

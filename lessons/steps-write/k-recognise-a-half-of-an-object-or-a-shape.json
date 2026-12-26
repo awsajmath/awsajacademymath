@@ -495,7 +495,7 @@
    "Both squares are cut in half."
   ],
   "answer": "Both squares are cut in half. Up and down, across, or corner to corner.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["line", 175, 6, 175, 206, "r"], ["line", 365, 6, 565, 206, "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["line", 175, 6, 175, 206, "r"]]}, {"k": "own", "marks": [["line", 175, 6, 175, 206, "r"], ["t", 125.1, 106.2, "1", "k", 30], ["t", 226.3, 106.2, "2", "k", 30]]}, {"k": "own", "marks": [["line", 175, 6, 175, 206, "r"], ["line", 365, 6, 565, 206, "r"]]}, {"k": "own", "marks": [["line", 175, 6, 175, 206, "r"], ["line", 365, 6, 565, 206, "r"]]}]}
  },
  "youdo-10": {
   "asks": {"n": 4, "2": "Which other 2 parts can we color?"},
@@ -513,6 +513,6 @@
    "Half of each big square is colored."
   ],
   "answer": "Half of each big square is colored. Any 2 of the 4 small squares are right.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M75 6h100v100h-100z", "r"], ["paint", "M175 6h100v100h-100z", "r"], ["paint", "M365 6h100v100h-100z", "b"], ["paint", "M365 106h100v100h-100z", "b"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own", "marks": [["paint", "M75 6h100v100h-100z", "r"], ["paint", "M175 6h100v100h-100z", "r"]]}, {"k": "own", "marks": [["paint", "M75 6h100v100h-100z", "r"], ["paint", "M175 6h100v100h-100z", "r"], ["paint", "M365 6h100v100h-100z", "b"], ["paint", "M365 106h100v100h-100z", "b"]]}, {"k": "own", "marks": [["paint", "M75 6h100v100h-100z", "r"], ["paint", "M175 6h100v100h-100z", "r"], ["paint", "M365 6h100v100h-100z", "b"], ["paint", "M365 106h100v100h-100z", "b"]]}]}
  }
 }

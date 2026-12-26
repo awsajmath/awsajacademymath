@@ -521,6 +521,6 @@
    "It is 9 o’clock."
   ],
   "answer": "It is 9 o’clock · It is 11 o’clock. Any o’clock time in our school day is right.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["line", 172.0, 134, 107.0, 134.0, "b"], ["line", 172.0, 134, 172.0, 32.599999999999994, "r"], ["line", 468.0, 134, 435.5, 77.7083487540115, "b"], ["line", 468.0, 134, 468.0, 32.599999999999994, "r"]]}, {"k": "eq", "rows": ["It is 9 o’clock.", "It is 11 o’clock."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own", "marks": [["line", 172.0, 134, 172.0, 32.599999999999994, "r"]]}, {"k": "own", "marks": [["line", 172.0, 134, 107.0, 134.0, "b"], ["line", 172.0, 134, 172.0, 32.599999999999994, "r"]]}, [{"k": "own", "marks": [["line", 172.0, 134, 107.0, 134.0, "b"], ["line", 172.0, 134, 172.0, 32.599999999999994, "r"], ["line", 468.0, 134, 435.5, 77.7083487540115, "b"], ["line", 468.0, 134, 468.0, 32.599999999999994, "r"]]}, {"k": "eq", "rows": ["It is 9 o’clock.", "It is 11 o’clock."]}]]}
  }
 }

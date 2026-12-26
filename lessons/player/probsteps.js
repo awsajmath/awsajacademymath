@@ -3747,7 +3747,8 @@
   // L5 (13 Dec): the rewritten Write it steps, goal and Why for a problem, from lessons/steps-write/<slug>.json
   // ({"<q>": {goal, steps[], why}}); a problem listed there uses them first, as its own source
   const WRITE = {};
-  function writeOf(q) { if (L.paper && L.paper.write && L.paper.write[q]) return Promise.resolve(L.paper.write[q]); const slug = (location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1]; if (!slug) return Promise.resolve(null);
+  function writeOf(q) { const nn = window.AwsajNewNums && window.AwsajNewNums.write && window.AwsajNewNums.write(q); if (nn) return Promise.resolve(nn);   // new numbers in the slide
+    if (L.paper && L.paper.write && L.paper.write[q]) return Promise.resolve(L.paper.write[q]); const slug = (location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1]; if (!slug) return Promise.resolve(null);
     if (!WRITE[slug]) WRITE[slug] = fetch(DIR + '../steps-write/' + slug + '.json').then(r => r.ok ? r.json() : {}).catch(() => ({}));
     return WRITE[slug].then(m => (m && m[q]) || null); }
   async function resolve(it) {
@@ -4870,7 +4871,7 @@
       b.el.classList.toggle('ps-fill-now', want && at === k);
     });
     if (st.cs && st.cs.rights.length) { (st.box || document).querySelectorAll('.ps-q .ps-ch').forEach(c => c.classList.toggle('ps-ch-on', st.cs.rights.includes(+c.dataset.i) && k >= M - 1)); }
-    st.box.querySelectorAll('.ps-ask .ps-ch[data-on]').forEach(c => c.classList.toggle('ps-ch-on', k >= M - 1));
+    st.box.querySelectorAll('.ps-ask .ps-ch[data-on]').forEach(c => { const at = steps.findIndex(x => x.text === `Circle ${c.textContent}.`); c.classList.toggle('ps-ch-on', k >= (at < 0 ? M - 1 : at)); });   // "Circle 4." as a step of its own: ringed right there
     // the given numbers the step uses light up in the problem line too
     const s = steps[k] || {}, lit = s.lit ? s.lit : nums(s.text + ' ' + (s.change || ''));
     st.box.querySelectorAll('.ps-q .ps-r-given').forEach(e => { const v = +e.textContent.replace(/,/g, ''); e.classList.toggle('ps-lit', lit.some(x => near(x, v))); });
@@ -5799,6 +5800,7 @@
   function go(k) { if (S.open) { S.open.pi = -1; S.open.kn = false; if (S.open.short) shGroup(S.open, shOf(S.open, (+k || 1) - 1), false); else show(S.open, (+k || 1) - 1); } return state(); }
 
   window.AwsajSteps = {
+    forget: q => { ['words', 'inv', 'skipped', 'rebuilt', 'picBad', 'bars', 'facts', 'unfitWhy'].forEach(k => { if (S[k] && typeof S[k] === 'object') delete S[k][q]; }); },   // the problem has new numbers (newnums.js)
     open: (q, o) => open(q, o), next, back, startOver, close: () => close(), state, go, goAt,
     _ask: askOf, _askMask: askMask, _col: colPic, _picTexts: picTexts, _fitQ: fitQ, _showPre: () => { if (S.open && S.open.pi >= 0) showPre(S.open); },
     _know: () => { const st = S.open; if (st && st.pre && window.AwsajCPA) showKnow(st); },   // cpa.js: the Know it chip   // cpa.js: a stage chip inside the Steps

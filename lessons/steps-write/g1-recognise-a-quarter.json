@@ -498,6 +498,6 @@
    "1 fourth of each flag is red."
   ],
   "answer": "Check: 4 equal parts and only 1 red part.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M6 4h74.0v180h-74.0z", "r"], ["paint", "M338 4h148.0v90.0h-148.0z", "r"], ["line", 80.0, 4, 80.0, 184, "k"], ["line", 154.0, 4, 154.0, 184, "k"], ["line", 228.0, 4, 228.0, 184, "k"], ["line", 486.0, 4, 486.0, 184, "k"], ["line", 338, 94.0, 634, 94.0, "k"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["line", 80.0, 4, 80.0, 184, "k"], ["line", 154.0, 4, 154.0, 184, "k"], ["line", 228.0, 4, 228.0, 184, "k"]]}, {"k": "own", "marks": [["paint", "M6 4h74.0v180h-74.0z", "r"], ["line", 80.0, 4, 80.0, 184, "k"], ["line", 154.0, 4, 154.0, 184, "k"], ["line", 228.0, 4, 228.0, 184, "k"]]}, {"k": "own", "marks": [["paint", "M6 4h74.0v180h-74.0z", "r"], ["line", 80.0, 4, 80.0, 184, "k"], ["line", 154.0, 4, 154.0, 184, "k"], ["line", 228.0, 4, 228.0, 184, "k"], ["line", 486.0, 4, 486.0, 184, "k"], ["line", 338, 94.0, 634, 94.0, "k"]]}, {"k": "own", "marks": [["paint", "M6 4h74.0v180h-74.0z", "r"], ["paint", "M338 4h148.0v90.0h-148.0z", "r"], ["line", 80.0, 4, 80.0, 184, "k"], ["line", 154.0, 4, 154.0, 184, "k"], ["line", 228.0, 4, 228.0, 184, "k"], ["line", 486.0, 4, 486.0, 184, "k"], ["line", 338, 94.0, 634, 94.0, "k"]]}]}
  }
 }

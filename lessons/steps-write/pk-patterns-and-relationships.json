@@ -417,7 +417,7 @@
    "is double the first rod."
   ],
   "answer": "The long rod is double the first rod. 1 and 2, 2 and 4, or 4 and 8.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M58.33 3h157v52.33h-157z", "g"], ["paint", "M58.33 107.67h314v52.33h-314z", "b"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M58.33 3h157v52.33h-157z", "g"]]}, {"k": "own", "marks": [["paint", "M58.33 3h157v52.33h-157z", "g"], ["ring", 59.5, 108.1, 156.2, 49.7], ["ring", 217.5, 108.1, 156.2, 49.7]]}, {"k": "own", "marks": [["paint", "M58.33 3h157v52.33h-157z", "g"], ["paint", "M58.33 107.67h314v52.33h-314z", "b"]]}, {"k": "own", "marks": [["paint", "M58.33 3h157v52.33h-157z", "g"], ["paint", "M58.33 107.67h314v52.33h-314z", "b"]]}]}
  },
  "youdo-4": {
   "asks": {"n": 3, "2": "How many small rods match the red rod?"},
@@ -466,6 +466,6 @@
    "or 2 red rods match."
   ],
   "answer": "4 small rods or 2 red rods match. 1 red rod and 2 small rods also work.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M8 92h50v50h-50z", "k"], ["path", "M62 92h50v50h-50z", "k"], ["path", "M116 92h50v50h-50z", "k"], ["path", "M170 92h50v50h-50z", "k"], ["paint", "M258 90h108v54h-108z", "r"], ["paint", "M366 90h108v54h-108z", "r"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["path", "M8 92h50v50h-50z", "k"], ["path", "M62 92h50v50h-50z", "k"], ["path", "M116 92h50v50h-50z", "k"], ["path", "M170 92h50v50h-50z", "k"]]}, {"k": "own", "marks": [["path", "M8 92h50v50h-50z", "k"], ["path", "M62 92h50v50h-50z", "k"], ["path", "M116 92h50v50h-50z", "k"], ["path", "M170 92h50v50h-50z", "k"], ["ring", 511.3, 99.3, 110.1, 53.3]]}, {"k": "own", "marks": [["path", "M8 92h50v50h-50z", "k"], ["path", "M62 92h50v50h-50z", "k"], ["path", "M116 92h50v50h-50z", "k"], ["path", "M170 92h50v50h-50z", "k"], ["paint", "M258 90h108v54h-108z", "r"], ["paint", "M366 90h108v54h-108z", "r"]]}, {"k": "own", "marks": [["path", "M8 92h50v50h-50z", "k"], ["path", "M62 92h50v50h-50z", "k"], ["path", "M116 92h50v50h-50z", "k"], ["path", "M170 92h50v50h-50z", "k"], ["paint", "M258 90h108v54h-108z", "r"], ["paint", "M366 90h108v54h-108z", "r"]]}]}
  }
 }

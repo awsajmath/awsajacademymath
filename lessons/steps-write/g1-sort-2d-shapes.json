@@ -476,7 +476,7 @@
    "It has 5 sides."
   ],
   "answer": "Draw a pentagon too. It has 5 sides. Check: count the sides of all 4 shapes.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M62 126h84v84h-84z", "b"], ["paint", "M168 136h106v64h-106z", "g"], ["paint", "M422 126L467.03 204L376.97 204z", "r"], ["paint", "M536 120L583.55 154.55L565.39 210.45L506.61 210.45L488.45 154.55z", "y"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["paint", "M62 126h84v84h-84z", "b"]]}, {"k": "own", "marks": [["paint", "M62 126h84v84h-84z", "b"], ["paint", "M168 136h106v64h-106z", "g"]]}, {"k": "own", "marks": [["paint", "M62 126h84v84h-84z", "b"], ["paint", "M168 136h106v64h-106z", "g"], ["paint", "M422 126L467.03 204L376.97 204z", "r"]]}, {"k": "own", "marks": [["paint", "M62 126h84v84h-84z", "b"], ["paint", "M168 136h106v64h-106z", "g"], ["paint", "M422 126L467.03 204L376.97 204z", "r"], ["paint", "M536 120L583.55 154.55L565.39 210.45L506.61 210.45L488.45 154.55z", "y"]]}]}
  },
  "youdo-7": {
   "asks": {"n": 5, "2": "Which shapes have 3 sides?"},

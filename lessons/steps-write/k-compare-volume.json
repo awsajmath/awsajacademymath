@@ -589,6 +589,6 @@
    "and C has the most."
   ],
   "answer": "A has the least and C has the most. The water must go up from A to B to C.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M60.79 161.8L63.6 193H156.4L159.21 161.8z", "b"], ["paint", "M265.8 101L273.6 193H366.4L374.2 101z", "b"], ["paint", "M469.87 28.8L483.6 193H576.4L590.13 28.8z", "b"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["paint", "M60.79 161.8L63.6 193H156.4L159.21 161.8z", "b"]]}, {"k": "own", "marks": [["paint", "M60.79 161.8L63.6 193H156.4L159.21 161.8z", "b"], ["paint", "M265.8 101L273.6 193H366.4L374.2 101z", "b"]]}, {"k": "own", "marks": [["paint", "M60.79 161.8L63.6 193H156.4L159.21 161.8z", "b"], ["paint", "M265.8 101L273.6 193H366.4L374.2 101z", "b"], ["paint", "M469.87 28.8L483.6 193H576.4L590.13 28.8z", "b"]]}, {"k": "own", "marks": [["paint", "M60.79 161.8L63.6 193H156.4L159.21 161.8z", "b"], ["paint", "M265.8 101L273.6 193H366.4L374.2 101z", "b"], ["paint", "M469.87 28.8L483.6 193H576.4L590.13 28.8z", "b"]]}]}
  }
 }

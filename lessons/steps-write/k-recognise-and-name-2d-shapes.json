@@ -449,7 +449,7 @@
    "· rectangles 2 · circles 1"
   ],
   "answer": "Triangles 1 · squares 1 · rectangles 2 · circles 1. The numbers must match the picture. One can be 0.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["triangles ? · squares ? · rectangles ? · circles ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["triangles ? · squares ? · rectangles ? · circles ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["triangles ? · squares ? · rectangles ? · circles ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["triangles ? · squares ? · rectangles ? · circles ?"]}], [{"k": "own", "marks": [["paint", "M230 104h128v128h-128z", "y"], ["paint", "M214 104L294 20L374 104z", "r"], ["paint", "M248 158h38v74h-38z", "b"], ["paint", "M304 134h40v26h-40z", "b"], ["paint", "M446 60a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "o"]]}, {"k": "eq", "rows": ["triangles 1 · squares 1 · rectangles 2 · circles 1"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["triangles ? · squares ? · rectangles ? · circles ?"]}]]], "write": [[{"k": "own", "marks": [["paint", "M230 104h128v128h-128z", "y"], ["paint", "M214 104L294 20L374 104z", "r"]]}, {"k": "eq", "rows": ["triangles ? · squares ? · rectangles ? · circles ?"]}], [{"k": "own", "marks": [["paint", "M230 104h128v128h-128z", "y"], ["paint", "M214 104L294 20L374 104z", "r"], ["paint", "M248 158h38v74h-38z", "b"], ["paint", "M304 134h40v26h-40z", "b"]]}, {"k": "eq", "rows": ["triangles ? · squares ? · rectangles ? · circles ?"]}], [{"k": "own", "marks": [["paint", "M230 104h128v128h-128z", "y"], ["paint", "M214 104L294 20L374 104z", "r"], ["paint", "M248 158h38v74h-38z", "b"], ["paint", "M304 134h40v26h-40z", "b"], ["paint", "M446 60a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "o"]]}, {"k": "eq", "rows": ["triangles ? · squares ? · rectangles ? · circles ?"]}], [{"k": "own", "marks": [["paint", "M230 104h128v128h-128z", "y"], ["paint", "M214 104L294 20L374 104z", "r"], ["paint", "M248 158h38v74h-38z", "b"], ["paint", "M304 134h40v26h-40z", "b"], ["paint", "M446 60a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "o"]]}, {"k": "eq", "rows": ["triangles 1 · squares 1 · rectangles 2 · circles 1"]}]]}
  },
  "youdo-8": {
   "asks": {"n": 4, "3": "Which shape has 4 equal sides?"},
@@ -577,6 +577,6 @@
    "Both are triangles."
   ],
   "answer": "Check: each shape has 3 straight sides.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M66.15 198.62L158.46 198.62L66.15 106.31z", "r"], ["path", "M296.92 244.77L573.85 244.77L435.38 14z", "b"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["dot", 66.15, 198.62, "r"], ["dot", 158.46, 198.62, "r"], ["dot", 66.15, 106.31, "r"]]}, {"k": "own", "marks": [["path", "M66.15 198.62L158.46 198.62L66.15 106.31z", "r"]]}, {"k": "own", "marks": [["path", "M66.15 198.62L158.46 198.62L66.15 106.31z", "r"], ["path", "M296.92 244.77L573.85 244.77L435.38 14z", "b"]]}, {"k": "own", "marks": [["path", "M66.15 198.62L158.46 198.62L66.15 106.31z", "r"], ["path", "M296.92 244.77L573.85 244.77L435.38 14z", "b"]]}]}
  }
 }

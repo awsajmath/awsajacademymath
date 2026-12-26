@@ -803,6 +803,6 @@
    "C and B, D."
   ],
   "answer": "Way 2 is A, C and B, D. By color: AB and CD. By shape: AC and BD.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["t", 256, 150, "A, B", "r", 36], ["t", 508, 150, "C, D", "r", 36], ["t", 256, 246, "A, C", "r", 36], ["t", 508, 246, "B, D", "r", 36]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 49.7, 7.4, 248.6, 78.1]]}, {"k": "own", "marks": [["t", 256, 150, "A, B", "r", 36], ["t", 508, 150, "C, D", "r", 36]]}, {"k": "own", "marks": [["t", 256, 150, "A, B", "r", 36], ["t", 508, 150, "C, D", "r", 36], ["ring", 49.7, 7.4, 113.6, 78.1], ["ring", 330.2, 7.4, 113.6, 78.1]]}, {"k": "own", "marks": [["t", 256, 150, "A, B", "r", 36], ["t", 508, 150, "C, D", "r", 36], ["t", 256, 246, "A, C", "r", 36], ["t", 508, 246, "B, D", "r", 36]]}]}
  }
 }

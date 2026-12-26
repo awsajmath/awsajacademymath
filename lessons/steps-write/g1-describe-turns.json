@@ -417,7 +417,7 @@
    "The arrow can end right or left."
   ],
   "answer": "The arrow can end right or left. It could point right or left. Never down.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M399.2 124L343.2 171.6L343.2 143.6L264.8 143.6L264.8 104.4L343.2 104.4L343.2 76.4z", "r"], ["paint", "M476.8 124L532.8 76.4L532.8 104.4L611.2 104.4L611.2 143.6L532.8 143.6L532.8 171.6z", "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["paint", "M399.2 124L343.2 171.6L343.2 143.6L264.8 143.6L264.8 104.4L343.2 104.4L343.2 76.4z", "r"]]}, {"k": "own", "marks": [["paint", "M399.2 124L343.2 171.6L343.2 143.6L264.8 143.6L264.8 104.4L343.2 104.4L343.2 76.4z", "r"]]}, {"k": "own", "marks": [["paint", "M399.2 124L343.2 171.6L343.2 143.6L264.8 143.6L264.8 104.4L343.2 104.4L343.2 76.4z", "r"], ["paint", "M476.8 124L532.8 76.4L532.8 104.4L611.2 104.4L611.2 143.6L532.8 143.6L532.8 171.6z", "r"]]}, {"k": "own", "marks": [["paint", "M399.2 124L343.2 171.6L343.2 143.6L264.8 143.6L264.8 104.4L343.2 104.4L343.2 76.4z", "r"], ["paint", "M476.8 124L532.8 76.4L532.8 104.4L611.2 104.4L611.2 143.6L532.8 143.6L532.8 171.6z", "r"]]}]}
  },
  "exit-1": {
   "asks": {"n": 4, "2": "How far around does a full turn go?"},

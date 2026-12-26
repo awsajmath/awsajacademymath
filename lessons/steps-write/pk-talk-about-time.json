@@ -439,6 +439,6 @@
    "Yesterday was Monday."
   ],
   "answer": "Yesterday was Monday. If today is Sunday, yesterday is Saturday.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["fill", 189, 12, 80, 88, "y"], ["ring", 91, 5, 94, 102, "r"], ["t", 229, 56, "Tue", "k", 32]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["fill", 189, 12, 80, 88, "y"], ["t", 229, 56, "Tue", "k", 32]]}, {"k": "own", "marks": [["fill", 189, 12, 80, 88, "y"], ["t", 229, 56, "Tue", "k", 32], ["ring", 94.9, 5.4, 88.8, 101.2]]}, {"k": "own", "marks": [["fill", 189, 12, 80, 88, "y"], ["ring", 91, 5, 94, 102, "r"], ["t", 229, 56, "Tue", "k", 32]]}, {"k": "own", "marks": [["fill", 189, 12, 80, 88, "y"], ["ring", 91, 5, 94, 102, "r"], ["t", 229, 56, "Tue", "k", 32]]}]}
  }
 }

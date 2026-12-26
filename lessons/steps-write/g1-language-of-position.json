@@ -279,7 +279,7 @@
    "and the car."
   ],
   "answer": "The ball is between the cat and the car · The car is between the ball and the apple · The ball is between the cat and the apple. The car is between the cat and the apple too.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The ball is between the ? and the ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The ball is between the ? and the ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The ball is between the cat and the ?."]}], {"k": "own"}, [{"k": "own", "marks": [["ring", 164, 3, 152, 170, "r"], ["ring", 324, 3, 152, 170, "b"]]}, {"k": "eq", "rows": ["The ball is between the cat and the car.", "The car is between the ball and the apple.", "The ball is between the cat and the apple."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The ball is between the ? and the ?."]}]]], "write": [[{"k": "own", "marks": [["ring", 164, 3, 152, 170, "r"]]}, {"k": "eq", "rows": ["The ball is between the ? and the ?."]}], [{"k": "own", "marks": [["ring", 164, 3, 152, 170, "r"], ["ring", 35.5, 7.1, 92.3, 163.3]]}, {"k": "eq", "rows": ["The ball is between the cat and the ?."]}], [{"k": "own", "marks": [["ring", 164, 3, 152, 170, "r"], ["ring", 330.2, 7.1, 142, 163.3]]}, {"k": "eq", "rows": ["The ball is between the cat and the ?."]}], [{"k": "own", "marks": [["ring", 164, 3, 152, 170, "r"], ["ring", 324, 3, 152, 170, "b"]]}, {"k": "eq", "rows": ["The ball is between the cat and the car.", "The car is between the ball and the apple.", "The ball is between the cat and the apple."]}]]}
  },
  "youdo-1": {
   "asks": {"n": 4, "2": "From the dog to the cat, do we go up or down?"},
@@ -335,7 +335,7 @@
    "green, blue, red."
   ],
   "answer": "The last way is green on top: green, blue, red. Red can be just below blue, or lower down.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M102.0 4h72v72h-72z", "b"], ["paint", "M102.0 76h72v72h-72z", "r"], ["paint", "M102.0 148h72v72h-72z", "g"], ["paint", "M284.0 4h72v72h-72z", "b"], ["paint", "M284.0 76h72v72h-72z", "g"], ["paint", "M284.0 148h72v72h-72z", "r"], ["paint", "M466.0 4h72v72h-72z", "g"], ["paint", "M466.0 76h72v72h-72z", "b"], ["paint", "M466.0 148h72v72h-72z", "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own", "marks": [["paint", "M102.0 4h72v72h-72z", "b"], ["paint", "M102.0 76h72v72h-72z", "r"], ["paint", "M102.0 148h72v72h-72z", "g"]]}, {"k": "own", "marks": [["paint", "M102.0 4h72v72h-72z", "b"], ["paint", "M102.0 76h72v72h-72z", "r"], ["paint", "M102.0 148h72v72h-72z", "g"], ["paint", "M284.0 4h72v72h-72z", "b"], ["paint", "M284.0 76h72v72h-72z", "g"], ["paint", "M284.0 148h72v72h-72z", "r"]]}, {"k": "own", "marks": [["paint", "M102.0 4h72v72h-72z", "b"], ["paint", "M102.0 76h72v72h-72z", "r"], ["paint", "M102.0 148h72v72h-72z", "g"], ["paint", "M284.0 4h72v72h-72z", "b"], ["paint", "M284.0 76h72v72h-72z", "g"], ["paint", "M284.0 148h72v72h-72z", "r"], ["paint", "M466.0 4h72v72h-72z", "g"], ["paint", "M466.0 76h72v72h-72z", "b"], ["paint", "M466.0 148h72v72h-72z", "r"]]}]}
  },
  "warm-2": {
   "goal": "We find: how many sides a hexagon has.",

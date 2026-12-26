@@ -519,7 +519,7 @@
     window.AwsajTypesLoad = () => { if (!asked) { asked = true; const sc = document.createElement('script'); sc.src = src; sc.onload = sc.onerror = done; document.head.appendChild(sc); } return window.AwsajTypesReady; };
     if (document.readyState === 'complete') window.AwsajTypesLoad(); else window.addEventListener('load', window.AwsajTypesLoad);
   } catch (e) { } }
-  window.AwsajCPA = { get, forProblem, mode: i => mode(i), boxes: i => boxes(i), STAGES, on: ON, pre: el => ON || /^PK/.test(GRADE) && !window.AWSAJ_CPA_OFF ? pre(el) : null /* PK: only a problem with its own keep pictures */, paintPre, paintWrite, paintKnow, sayOf, whyH, pic: null };
+  window.AwsajCPA = { forget: i => { delete cache[i]; }, get, forProblem, mode: i => mode(i), boxes: i => boxes(i), STAGES, on: ON, pre: el => ON || /^PK/.test(GRADE) && !window.AWSAJ_CPA_OFF ? pre(el) : null /* PK: only a problem with its own keep pictures */, paintPre, paintWrite, paintKnow, sayOf, whyH, pic: null };
 
   let tries = 0;
   (function wait() {

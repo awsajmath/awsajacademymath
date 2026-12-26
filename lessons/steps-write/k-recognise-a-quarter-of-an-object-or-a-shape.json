@@ -457,7 +457,7 @@
    "Both squares show fourths."
   ],
   "answer": "Both squares show fourths. 2 lines from corner to corner also work.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["line", 175, 6, 175, 206, "r"], ["line", 75, 106, 275, 106, "r"], ["line", 415, 6, 415, 206, "r"], ["line", 465, 6, 465, 206, "r"], ["line", 515, 6, 515, 206, "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["line", 175, 6, 175, 206, "r"]]}, {"k": "own", "marks": [["line", 175, 6, 175, 206, "r"], ["line", 75, 106, 275, 106, "r"]]}, {"k": "own", "marks": [["line", 175, 6, 175, 206, "r"], ["line", 75, 106, 275, 106, "r"], ["line", 415, 6, 415, 206, "r"], ["line", 465, 6, 465, 206, "r"], ["line", 515, 6, 515, 206, "r"]]}, {"k": "own", "marks": [["line", 175, 6, 175, 206, "r"], ["line", 75, 106, 275, 106, "r"], ["line", 415, 6, 415, 206, "r"], ["line", 465, 6, 465, 206, "r"], ["line", 515, 6, 515, 206, "r"]]}]}
  },
  "youdo-10": {
   "asks": {"n": 4, "2": "How can we make the others different?"},
@@ -475,6 +475,6 @@
    "One fourth of each rectangle is colored."
   ],
   "answer": "One fourth of each rectangle is colored. Any 1 of the 4 parts is one fourth.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M100 6h110v64h-110z", "r"], ["paint", "M210 86h110v64h-110z", "b"], ["paint", "M430 166h110v64h-110z", "g"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own", "marks": [["paint", "M100 6h110v64h-110z", "r"]]}, {"k": "own", "marks": [["paint", "M100 6h110v64h-110z", "r"], ["paint", "M210 86h110v64h-110z", "b"], ["paint", "M430 166h110v64h-110z", "g"]]}, {"k": "own", "marks": [["paint", "M100 6h110v64h-110z", "r"], ["paint", "M210 86h110v64h-110z", "b"], ["paint", "M430 166h110v64h-110z", "g"]]}]}
  }
 }

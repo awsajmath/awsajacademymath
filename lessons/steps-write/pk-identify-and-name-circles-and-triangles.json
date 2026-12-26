@@ -273,7 +273,7 @@
    "I have 2 different triangles."
   ],
   "answer": "I have 2 different triangles. Any size works. Count 3 sides and 3 corners.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M74.55 68.55L74.55 232.18L238.18 232.18z", "r"], ["path", "M456.36 14L347.27 286.73L565.45 286.73z", "b"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["dot", 74.55, 68.55, "r"], ["dot", 74.55, 232.18, "r"], ["dot", 238.18, 232.18, "r"]]}, {"k": "own", "marks": [["path", "M74.55 68.55L74.55 232.18L238.18 232.18z", "r"]]}, {"k": "own", "marks": [["path", "M74.55 68.55L74.55 232.18L238.18 232.18z", "r"], ["path", "M456.36 14L347.27 286.73L565.45 286.73z", "b"]]}, {"k": "own", "marks": [["path", "M74.55 68.55L74.55 232.18L238.18 232.18z", "r"], ["path", "M456.36 14L347.27 286.73L565.45 286.73z", "b"]]}]}
  },
  "warm-0": {
   "goal": "We find: the next number.",
@@ -438,6 +438,6 @@
    "My picture has circles and a triangle."
   ],
   "answer": "My picture has circles and a triangle. Look for at least 1 circle and 1 triangle.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M248 160a72 72 0 1 0 144 0a72 72 0 1 0 -144 0z", "y"], ["paint", "M256 96L320 14L384 96z", "r"], ["paint", "M284 146a10 10 0 1 0 20 0a10 10 0 1 0 -20 0z", "b"], ["paint", "M336 146a10 10 0 1 0 20 0a10 10 0 1 0 -20 0z", "b"], ["path", "M288 184Q320 212 352 184", "k"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M248 160a72 72 0 1 0 144 0a72 72 0 1 0 -144 0z", "y"]]}, {"k": "own", "marks": [["paint", "M248 160a72 72 0 1 0 144 0a72 72 0 1 0 -144 0z", "y"], ["paint", "M256 96L320 14L384 96z", "r"]]}, {"k": "own", "marks": [["paint", "M248 160a72 72 0 1 0 144 0a72 72 0 1 0 -144 0z", "y"], ["paint", "M256 96L320 14L384 96z", "r"], ["paint", "M284 146a10 10 0 1 0 20 0a10 10 0 1 0 -20 0z", "b"], ["paint", "M336 146a10 10 0 1 0 20 0a10 10 0 1 0 -20 0z", "b"]]}, {"k": "own", "marks": [["paint", "M248 160a72 72 0 1 0 144 0a72 72 0 1 0 -144 0z", "y"], ["paint", "M256 96L320 14L384 96z", "r"], ["paint", "M284 146a10 10 0 1 0 20 0a10 10 0 1 0 -20 0z", "b"], ["paint", "M336 146a10 10 0 1 0 20 0a10 10 0 1 0 -20 0z", "b"], ["path", "M288 184Q320 212 352 184", "k"]]}]}
  }
 }

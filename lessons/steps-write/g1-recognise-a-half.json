@@ -345,7 +345,7 @@
    "Each square has 2 equal parts."
   ],
   "answer": "Each square has 2 equal parts. The other corner-to-corner line works too.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["line", 102.0, 4, 102.0, 194, "r"], ["line", 225.0, 99.0, 415.0, 99.0, "r"], ["line", 443.0, 194, 633.0, 4, "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["line", 102.0, 4, 102.0, 194, "r"]]}, {"k": "own", "marks": [["line", 102.0, 4, 102.0, 194, "r"], ["line", 225.0, 99.0, 415.0, 99.0, "r"]]}, {"k": "own", "marks": [["line", 102.0, 4, 102.0, 194, "r"], ["line", 225.0, 99.0, 415.0, 99.0, "r"], ["line", 443.0, 194, 633.0, 4, "r"]]}, {"k": "own", "marks": [["line", 102.0, 4, 102.0, 194, "r"], ["line", 225.0, 99.0, 415.0, 99.0, "r"], ["line", 443.0, 194, 633.0, 4, "r"]]}]}
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "Share 6 cubes onto 2 plates. How many on each?"},
@@ -363,7 +363,7 @@
    "One half of 6 is 3."
   ],
   "answer": "One half of 6 is 3 · One half of 10 is 5 · One half of 12 is 6. Check: the 2 plates have the same number.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["One half of 6 is ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["One half of 6 is ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["One half of 6 is ?."]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M82 96h44v44h-44z", "r"], ["paint", "M140 96h44v44h-44z", "r"], ["paint", "M198 96h44v44h-44z", "r"], ["paint", "M398 96h44v44h-44z", "r"], ["paint", "M456 96h44v44h-44z", "r"], ["paint", "M514 96h44v44h-44z", "r"]]}, {"k": "eq", "rows": ["One half of 6 is 3.", "One half of 10 is 5.", "One half of 12 is 6."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["One half of 6 is ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["One half of 6 is ?."]}], [{"k": "own", "marks": [["paint", "M82 96h44v44h-44z", "r"], ["paint", "M140 96h44v44h-44z", "r"], ["paint", "M198 96h44v44h-44z", "r"], ["paint", "M398 96h44v44h-44z", "r"], ["paint", "M456 96h44v44h-44z", "r"], ["paint", "M514 96h44v44h-44z", "r"]]}, {"k": "eq", "rows": ["One half of 6 is ?."]}], [{"k": "own", "marks": [["paint", "M82 96h44v44h-44z", "r"], ["paint", "M140 96h44v44h-44z", "r"], ["paint", "M198 96h44v44h-44z", "r"], ["paint", "M398 96h44v44h-44z", "r"], ["paint", "M456 96h44v44h-44z", "r"], ["paint", "M514 96h44v44h-44z", "r"], ["t", 104, 118, "1", "k", 33], ["t", 162, 118, "2", "k", 33], ["t", 220, 118, "3", "k", 33], ["t", 420, 118, "1", "k", 33], ["t", 478, 118, "2", "k", 33], ["t", 536, 118, "3", "k", 33]]}, {"k": "eq", "rows": ["One half of 6 is ?."]}], [{"k": "own", "marks": [["paint", "M82 96h44v44h-44z", "r"], ["paint", "M140 96h44v44h-44z", "r"], ["paint", "M198 96h44v44h-44z", "r"], ["paint", "M398 96h44v44h-44z", "r"], ["paint", "M456 96h44v44h-44z", "r"], ["paint", "M514 96h44v44h-44z", "r"]]}, {"k": "eq", "rows": ["One half of 6 is 3.", "One half of 10 is 5.", "One half of 12 is 6."]}]]}
  },
  "warm-0": {
   "goal": "We find: 14 − 6 = ?",

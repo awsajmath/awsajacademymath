@@ -455,6 +455,6 @@
    "A fourth is colored."
   ],
   "answer": "A fourth is colored. 4 parts the same size. 1 part is colored.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M180 35h140v90h-140z", "r"], ["path", "M180 35h280v180h-280zM320 35v180M180 125h280", "k"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["path", "M180.0,35.0H460.0V215.0H180.0Z", "k"]]}, {"k": "own", "marks": [["path", "M180 35h280v180h-280zM320 35v180M180 125h280", "k"]]}, {"k": "own", "marks": [["paint", "M180 35h140v90h-140z", "r"], ["path", "M180 35h280v180h-280zM320 35v180M180 125h280", "k"]]}, {"k": "own", "marks": [["paint", "M180 35h140v90h-140z", "r"], ["path", "M180 35h280v180h-280zM320 35v180M180 125h280", "k"]]}]}
  }
 }

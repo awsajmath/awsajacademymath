@@ -320,7 +320,7 @@
    "The circle is left of the square."
   ],
   "answer": "The circle is left of the square. There are 3 ways. The triangle can be in any place.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M162 64a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "r"], ["paint", "M284 28h72v72h-72z", "b"], ["paint", "M440 26L484 100H396z", "y"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["paint", "M162 64a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "r"]]}, {"k": "own", "marks": [["paint", "M162 64a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "r"], ["paint", "M284 28h72v72h-72z", "b"]]}, {"k": "own", "marks": [["paint", "M162 64a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "r"], ["paint", "M284 28h72v72h-72z", "b"], ["paint", "M440 26L484 100H396z", "y"]]}, {"k": "own", "marks": [["paint", "M162 64a38 38 0 1 0 76 0a38 38 0 1 0 -76 0z", "r"], ["paint", "M284 28h72v72h-72z", "b"], ["paint", "M440 26L484 100H396z", "y"]]}]}
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "Which shapes are on that side?"},
@@ -473,6 +473,6 @@
    "in the 4th square."
   ],
   "answer": "The 3rd, 4th or 5th square is right.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M256 43a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "b"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 86.1, 5.4, 78.1, 76.3]]}, {"k": "own", "marks": [["t", 203.3, 42.7, "1", "k", 30], ["t", 281.4, 42.7, "2", "k", 30]]}, {"k": "own", "marks": [["ring", 398.6, 5.4, 78.1, 76.3]]}, {"k": "own", "marks": [["paint", "M256 43a25 25 0 1 0 50 0a25 25 0 1 0 -50 0z", "b"]]}]}
  }
 }

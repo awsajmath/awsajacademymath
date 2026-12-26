@@ -408,7 +408,7 @@
    "Each part has a good shape."
   ],
   "answer": "Each part has a good shape. A square window also works.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M390 90L390 230L250 230L250 90z", "y"], ["paint", "M232 90L320 14L408 90z", "r"], ["paint", "M268 144h44v86h-44z", "o"], ["paint", "M331 146a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "b"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M390 90L390 230L250 230L250 90z", "y"], ["paint", "M232 90L320 14L408 90z", "r"]]}, {"k": "own", "marks": [["paint", "M390 90L390 230L250 230L250 90z", "y"], ["paint", "M232 90L320 14L408 90z", "r"], ["paint", "M268 144h44v86h-44z", "o"]]}, {"k": "own", "marks": [["paint", "M390 90L390 230L250 230L250 90z", "y"], ["paint", "M232 90L320 14L408 90z", "r"], ["paint", "M268 144h44v86h-44z", "o"], ["paint", "M331 146a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "b"]]}, {"k": "own", "marks": [["paint", "M390 90L390 230L250 230L250 90z", "y"], ["paint", "M232 90L320 14L408 90z", "r"], ["paint", "M268 144h44v86h-44z", "o"], ["paint", "M331 146a22 22 0 1 0 44 0a22 22 0 1 0 -44 0z", "b"]]}]}
  },
  "youdo-4": {
   "asks": {"n": 4, "2": "How is the triangle different?"},
@@ -426,6 +426,6 @@
    "The triangle does not belong."
   ],
   "answer": "The triangle does not belong. A different size or color also works.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M133 125a52 52 0 1 0 104 0a52 52 0 1 0 -104 0z", "b"], ["paint", "M268 125a52 52 0 1 0 104 0a52 52 0 1 0 -104 0z", "b"], ["paint", "M456 77.65L510 171.18L402 171.18z", "b"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M133 125a52 52 0 1 0 104 0a52 52 0 1 0 -104 0z", "b"], ["paint", "M268 125a52 52 0 1 0 104 0a52 52 0 1 0 -104 0z", "b"]]}, {"k": "own", "marks": [["paint", "M133 125a52 52 0 1 0 104 0a52 52 0 1 0 -104 0z", "b"], ["paint", "M268 125a52 52 0 1 0 104 0a52 52 0 1 0 -104 0z", "b"], ["paint", "M456 77.65L510 171.18L402 171.18z", "b"]]}, {"k": "own", "marks": [["paint", "M133 125a52 52 0 1 0 104 0a52 52 0 1 0 -104 0z", "b"], ["paint", "M268 125a52 52 0 1 0 104 0a52 52 0 1 0 -104 0z", "b"], ["paint", "M456 77.65L510 171.18L402 171.18z", "b"], ["ring", 395, 70.7, 122, 107.5]]}, {"k": "own", "marks": [["paint", "M133 125a52 52 0 1 0 104 0a52 52 0 1 0 -104 0z", "b"], ["paint", "M268 125a52 52 0 1 0 104 0a52 52 0 1 0 -104 0z", "b"], ["paint", "M456 77.65L510 171.18L402 171.18z", "b"]]}]}
  }
 }
