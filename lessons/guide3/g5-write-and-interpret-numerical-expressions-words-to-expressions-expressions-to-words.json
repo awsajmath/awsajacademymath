@@ -121,55 +121,55 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which step comes first?",
    "look_for": {
     "right": "3 ×",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Leaves out the parentheses."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which number do you start with?",
    "look_for": {
     "right": "6 ×",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 2 − 9."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which part is in the parentheses?",
    "look_for": {
     "right": "B: 2 ×",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Picks one that doubles only 1 number."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What happens inside the parentheses?",
    "look_for": {
     "right": "Subtract 6 from 15, then multiply by 2.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes the multiplying step first."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many times as big is it?",
    "look_for": {
     "right": "4",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Works out the answer."
    }
   },
   {
    "n": 19,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What happens first in the story?",
    "look_for": {
     "right": "(12 + 8) ÷ 4 = 5",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Leaves out the parentheses: 12 + 8 ÷ 4."
    }
   },
   {

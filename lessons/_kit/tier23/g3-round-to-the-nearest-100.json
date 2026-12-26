@@ -1,9 +1,9 @@
 {
  "slug": "g3-round-to-the-nearest-100",
  "lines": {
-  "a7d3d958c4": "Give the fact: 9 × 4 = 36 is written. Student says 36 ÷ 4.",
+  "3b5a991e02": "Smaller: 40 + 2 first (42). Then 300 + 40 + 2.",
+  "d662a2b2eb": "Give the first step: 40 + 30 = 70 is written. Student adds the ones, then 70 + 12.",
   "362b50d7a2": "Smaller: juice 6, water 4 first: count on from 4 to 6. Then 9 to 14.",
-  "d0854d8aa3": "Smaller: 1 of 4 equal parts first (1 fourth). Then 7 of 10.",
   "80261b95ed": "Give the first step: 48 to 50 is 2 is written. Student counts on from 50 to 76.",
   "ca7ded7888": "Pattern first: count in hundreds: 100, 200, 300. Ask, which hundred comes after 270?",
   "615242a6bf": "Choice of 2: 3 or 8. Write 384 in a place value chart first.",

@@ -130,46 +130,46 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many 13s are in 27 tens?",
    "look_for": {
     "right": "21",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Uses the multiple that is too big."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many 13s are in 44 tens?",
    "look_for": {
     "right": "34",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Uses the multiple that is too big."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is 69 + 23?",
    "look_for": {
     "right": "92, 115, 138, 161, 184",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds 20 each time, not 23."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many 23s are in 94 tens?",
    "look_for": {
     "right": "41",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Uses the multiple that is too big."
    }
   },
   {
    "n": 19,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is 16 × 52?",
    "look_for": {
     "right": "True: 16 × 52 = 832",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Does not check with multiplication."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "How much does each student pay?",
    "look_for": {
     "right": "QR 102",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes QR 12: leaves out the 0 in the tens."
    }
   },
   {
@@ -187,16 +187,16 @@
    "ask": "How many flags can Amir make?",
    "look_for": {
     "right": "29 flags",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Uses only the stars: writes 31."
    }
   },
   {
    "n": 22,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What times 124 makes 2,852?",
    "look_for": {
     "right": "b) 23",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Does not check with multiplication."
    }
   },
   {

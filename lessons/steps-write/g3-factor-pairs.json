@@ -299,19 +299,18 @@
   "keep": [0, 1, {"k": "gk", "p": [["cu", [[7, "b"]]], ["cu", [[6, "r"]]], ["eq", "7 > 6", 36]]}, {"k": "gk", "p": [["tbl", [["Number", "Factor pairs", "How many"], ["6", "1 × 6, 2 × 3", "2"], ["7", "1 × 7", "1"]], {"hl": [[1, 2], [2, 2]]}], ["eq", "7 > 6, but {b:1 pair} < {b:2 pairs}", 30]]}]
  },
  "warm-1": {
-  "goal": "We decide: is 2 fifths, 3 fifths or 2 thirds shaded?",
+  "goal": "We find: 7 × 4 = ?",
   "steps": [
-   "Count all the equal parts: 5. That is the denominator.",
-   "Count the shaded parts: 2. That is the numerator.",
-   "So 2/5 is shaded. Circle 2 fifths."
+   "Count in 4s, 7 times: 4, 8, 12, 16, 20, 24, 28.",
+   "That is 7 jumps.",
+   "So 7 × 4 = 28."
   ],
-  "why": "2 of the 5 equal parts are shaded, so it is 2/5, not thirds.",
+  "why": "7 jumps of 4 land on 28.",
   "say": [
-   "5 equal parts: the denominator.",
-   "2 shaded: the numerator.",
-   "It is 2 fifths."
+   "Count in 4s, 7 times.",
+   "7 × 4 = 28."
   ],
-  "answer": "2/5 (2 fifths) is shaded."
+  "answer": "7 × 4 = 28."
  },
  "warm-3": {
   "goal": "We find: the number for 3 hundreds, 0 tens, 6 ones.",

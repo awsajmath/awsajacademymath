@@ -4270,7 +4270,7 @@
       ],
       "steps": [
        {
-        "say": "The concert ends at [y:8:45]. Go back.",
+        "say": "The show ends at [y:8:45]. Go back.",
         "p": 1,
         "j": 0
        },
@@ -4317,7 +4317,7 @@
       ],
       "steps": [
        {
-        "say": "The concert ends at [y:8:45].",
+        "say": "The show ends at [y:8:45].",
         "at": "8:45",
         "upto": 0,
         "hi": 0

@@ -1,8 +1,8 @@
 {"slug": "g2-record-the-measurement-data-in-a-table",
  "slides": [
   {"n": 1, "say": "Today we measure objects and write the lengths in a table.", "ask": "Where does each length go in the table?", "look_for": {"right": "In the object's own row.", "mistake": "Writing the number in the wrong row."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 65 − 40?", "look_for": {"right": "1: 31 dirhams · 2: 40 · 3: 35 · 4: 25", "mistake": "Writing 61: taking 4 ones."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 5 × 7?", "look_for": {"right": "1: 31 dirhams · 2: 40 · 3: 35 · 4: 25", "mistake": "Writing 12: adding."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 65 − 40?", "look_for": {"right": "1: 31 dirhams · 2: 40 · 3: 16 · 4: 25", "mistake": "Writing 61: taking 4 ones."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 7 + 9?", "look_for": {"right": "1: 31 dirhams · 2: 40 · 3: 16 · 4: 25", "mistake": "Writes 15 for 7 + 9: counts the 7 again."}},
   {"n": 4, "say": "Today we measure objects and write the lengths in a table.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to measure objects to the nearest inch or centimeter.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "How many toys does Noor have?", "look_for": {"right": "5: 6 · 6: 3 inches · 7: about 4 inches", "mistake": "Writing 4: reading Ali's row."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "How long is the marker to the nearest inch?", "look_for": {"right": "5: 6 · 6: 3 inches · 7: about 4 inches", "mistake": "Writing 3: the mark before."}},

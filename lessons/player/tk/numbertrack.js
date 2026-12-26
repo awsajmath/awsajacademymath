@@ -284,14 +284,23 @@
         if (s.ring.includes(x)) g += `<circle cx="${bx + G.SW / 2}" cy="${by + S / 2}" r="${S * 0.46}" fill="none" stroke="var(--mark)" stroke-width="5" pointer-events="none"/>`;
       }
       // the hops from the start to the marker: one arrow per square, under the track (same row only)
-      if (s.J) s.J.forEach(([a, b, t, c], i) => { const [ax, ay, ar] = G.at(a), [bx, , br] = G.at(b); if (ar !== br) return;
+      if (s.J) s.J.forEach(([a, b, t, c], i) => { const [ax, ay, ar] = G.at(a), [bx, by, br] = G.at(b);
+        if (ar !== br) {                       // over the end of a row: the jump goes out at the end and comes in on the next row (audit 07-09)
+          const dn = br > ar, L = X0, Rt = X0 + G.per * G.SW, x1 = ax + G.SW / 2, x2 = bx + G.SW / 2, y1 = ay - 5, y2 = by - 5, out = dn ? Rt + 6 : L - 6, inn = dn ? L - 6 : Rt + 6, h = 38, k = dn ? -1 : 1;
+          g += `<g class="nt-j" data-j="${i}" pointer-events="none"><path class="nt-arc" d="M${x1} ${y1} Q${(x1 + out) / 2} ${y1 - h} ${out} ${y1 - h} M${inn} ${y2 - h} Q${x2 + k * 4} ${y2 - h} ${x2 + k * 2} ${y2 - 13}" fill="none" stroke="${c}" stroke-width="6"/><polygon class="nt-jh" points="${x2},${y2} ${x2 - 10},${y2 - 15} ${x2 + 9},${y2 - 15}" fill="${c}"/>` +
+            (t ? `<text x="${(x1 + out) / 2}" y="${y1 - h - 9}" font-size="34" font-weight="700" text-anchor="middle" fill="${c}">${t}</text>` : '') + '</g>'; return;
+        }
         const x1 = ax + G.SW / 2, x2 = bx + G.SW / 2, y = ay - 5, h = Math.min(58, 34 + 8 * Math.abs(b - a)), xm = (x1 + x2) / 2, q = Math.hypot(x2 - xm, 2 * h), dx = (x2 - xm) / q, dy = 2 * h / q, ex = x2 - dx * 14, ey = y - dy * 14;
         g += `<g class="nt-j" data-j="${i}" pointer-events="none"><path class="nt-arc" d="M${x1} ${y} Q${xm} ${y - 2 * h} ${ex.toFixed(1)} ${ey.toFixed(1)}" fill="none" stroke="${c}" stroke-width="6"/><polygon class="nt-jh" points="${x2},${y} ${(ex - dy * 9).toFixed(1)},${(ey + dx * 9).toFixed(1)} ${(ex + dy * 9).toFixed(1)},${(ey - dx * 9).toFixed(1)}" fill="${c}"/>` +
           (t ? `<text x="${xm}" y="${y - h - 9}" font-size="34" font-weight="700" text-anchor="middle" fill="${c}">${t}</text>` : '') + '</g>'; });
       else if (s.mk != null && s.m0 != null && s.mk !== s.m0 && Math.abs(s.mk - s.m0) <= 40) {
         const st = s.mk > s.m0 ? 1 : -1, neg = st * s.dir < 0;
         for (let x = s.m0; x !== s.mk; x += st) {
-          const [ax, ay, ar] = G.at(x), [cx, , cr] = G.at(x + st); if (ar !== cr) continue;
+          const [ax, ay, ar] = G.at(x), [cx, cy, cr] = G.at(x + st), H = { head: 15, w: 4, cls: 'nt-hop' + (neg ? ' neg' : '') };
+          if (ar !== cr) {                       // over the end of a row: out at the end, in on the next row
+            const d = cr > ar ? 1 : -1, m1 = ax + G.SW / 2, m2 = cx + G.SW / 2, y1 = ay + S + 6, y2 = cy + S + 6;
+            g += W2.arrow(m1 + d * 8, y1, m1 + d * (G.SW / 2 + 4), y1 + 20, { ...H, bend: d * 8 }) + W2.arrow(m2 - d * (G.SW / 2 + 4), y2 + 20, m2 - d * 8, y2, { ...H, bend: d * 8 }); continue;
+          }
           const x1 = ax + G.SW / 2, x2 = cx + G.SW / 2, y = ay + S + 6, bend = (x2 > x1 ? 1 : -1) * 30;
           g += W2.arrow(x1 + (x2 > x1 ? 8 : -8), y, x2 - (x2 > x1 ? 8 : -8), y, { bend, head: 15, w: 4, cls: 'nt-hop' + (neg ? ' neg' : '') });
         }

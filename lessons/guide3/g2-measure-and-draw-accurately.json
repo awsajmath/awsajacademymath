@@ -1,8 +1,8 @@
 {"slug": "g2-measure-and-draw-accurately",
  "slides": [
   {"n": 1, "say": "Today we measure a line with a ruler and draw lines.", "ask": "Where do we start on the ruler?", "look_for": {"right": "At 0.", "mistake": "Starting at the edge of the ruler or at 1."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 10 × 6?", "look_for": {"right": "1: 60 · 2: 8 · 3: 70 · 4: 2:45", "mistake": "Writing 16 for 10 × 6."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What time is 15 minutes after 2:30?", "look_for": {"right": "1: 60 · 2: 8 · 3: 70 · 4: 2:45", "mistake": "Writes 2:15: adds 15 minutes to 2:00, not 2:30."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 36 + 27?", "look_for": {"right": "1: 63 · 2: 8 · 3: 70 · 4: 2:45", "mistake": "Writes 53 for 36 + 27: forgets the new ten."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What time is 15 minutes after 2:30?", "look_for": {"right": "1: 63 · 2: 8 · 3: 70 · 4: 2:45", "mistake": "Writes 2:15: adds 15 minutes to 2:00, not 2:30."}},
   {"n": 4, "say": "Look at our path: today we measure a line with a ruler.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to count riyals and dirhams.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "How long is the line?", "look_for": {"right": "5: 5 cm · 6: 10 · 7: 46", "mistake": "Writing 6 for the 5 cm line."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "How many mm are in 1 cm?", "look_for": {"right": "5: 5 cm · 6: 10 · 7: 46", "mistake": "Writing 100 mm in 1 cm."}},

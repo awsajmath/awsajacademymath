@@ -124,7 +124,7 @@
    "ask": "What is the area?",
    "look_for": {
     "right": "6 × 2 = 12 cm²",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Uses the slanted side, not the height."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is the area?",
    "look_for": {
     "right": "12 × 5 = 60 m²",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Uses the slanted side, not the height."
    }
   },
   {
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which base and height make 12?",
    "look_for": {
     "right": "Any 2, e.g",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Draws sides that multiply to 12 but uses the slanted side."
    }
   },
   {

@@ -220,10 +220,10 @@
   {
    "n": 25,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which side of the y-axis does it go to?",
    "look_for": {
     "right": "(3, 2). Only x changes sign.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Changes the y: writes (−3, −2)."
    }
   }
  ]

@@ -130,37 +130,37 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many wholes do 14 tenths make?",
    "look_for": {
     "right": "1.4",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 0.14."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many wholes and how many tenths?",
    "look_for": {
     "right": "9.6",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Multiplies only the wholes: writes 9.2."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is 4 × 6 hundredths?",
    "look_for": {
     "right": "19.44",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Puts the decimal point in the wrong place."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "” Is Amir correct?",
+   "ask": "Is 3.4 more or less than 34?",
    "look_for": {
     "right": "No. 3.4 is 34 ÷ 10, so the answer is 136 ÷ 10 = 13.6. Estimate: 3 × 4 = 12, so",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Says Yes: multiplies by 10, not divides."
    }
   },
   {

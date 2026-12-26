@@ -1,18 +1,30 @@
 {
  "warm-3": {
-  "goal": "We find: 3 + 4 = ?",
+  "goal": "We find: 1 less than 16.",
   "steps": [
-   "Count the red counters: 3.",
-   "Keep counting the blue: 4, 5, 6, 7.",
-   "So 3 + 4 = 7."
+   "Find 16.",
+   "1 less is the number just before.",
+   "Go back 1 from 16.",
+   "So 1 less than 16 is 15. Write 15."
   ],
-  "why": "3 and 4 more make 7.",
+  "why": "When we count back, each number is 1 less.",
   "say": [
-   "3 and 4 more.",
-   "I count them all.",
-   "3 + 4 = 7."
+   "Start at 16.",
+   "Go back 1.",
+   "1 less than 16 is 15."
   ],
-  "answer": "3 + 4 = 7."
+  "answer": "1 less than 16 is 15.",
+  "pic": {
+   "fp": "1ki8hpt",
+   "see": [
+    ["Point to 16. Say it.", {"k": "own", "crop": [-6, -46, 160, 118], "marks": [["path", "M74,4 h70 v62 h-70 Z", "b"]]}],
+    ["1 less is 1 jump back.", {"k": "own", "crop": [-6, -46, 160, 118], "marks": [["path", "M106,2 Q74,-40 42,0 M42,0 l12,-2 M42,0 l0,-13", "g"], ["t", 74, -34, "1 less", "g", 18], ["t", 39, 35, "?", "b", 34]]}],
+    ["Look at 16: 1 ten and 6 ones.", [{"k": "own", "h": 110}, {"k": "gk", "p": [["b10", 0, 1, 6]]}]],
+    ["Take 1 one away. How many now?", [{"k": "own", "h": 110, "marks": [["t", 39, 35, "?", "b", 34]]}, {"k": "gk", "p": [["b10", 0, 1, 6, {"x": [0, 0, 1]}]]}]],
+    ["So write the number just before 16.", {"k": "own", "crop": [-6, -46, 160, 118], "marks": [["path", "M106,2 Q74,-40 42,0 M42,0 l12,-2 M42,0 l0,-13", "g"], ["t", 74, -34, "1 less", "g", 18], ["t", 39, 35, "?", "b", 34]]}]
+   ]
+  },
+  "fill": ["15"]
  },
  "warm-0": {
   "goal": "We find: how many apples?",

@@ -1,10 +1,10 @@
 {
  "slug": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
  "scripts": {
+  "9dff7011b1": "The digit's *place* / gives its value. | The 4 is in the [tens]. / It is worth [40].",
+  "e499664f27": "I take away 17 / in *parts*: 10, 2, 5. | 52 − 10 = [42]. / [42] − 2 = [40]. / [40] − 5 = [35].",
   "73a4d4fb34": "74 is between / 70 and 80. / It is *closer* to [70]. | 74 rounds to [70].",
-  "7bb7855806": "8 is *double* 4. / 7 × 4 = 28. | Double 28 is [56]. / 7 × 8 = [56].",
   "ed493b7a12": "I *round* to friendly numbers. / 398 is about [400]. / 205 is about [200]. | [400] + [200] = [600]. / 398 + 205 is about [600].",
-  "2772d1b51f": "The *same rule* / works for every input. / 2 makes 8, 3 makes 12. | The rule is [multiply by 4]. / 4 × 4 = [16].",
   "cfe8410a5a": "Only the *hundreds* change. / 3 hundreds + 2 hundreds. | 345 + 200 = [545].",
   "0fa7d9cdbd": "I take away 200, / *then 50*. / 600 − 200 = [400]. | [400] − 50 = [350]. / 600 − 250 = [350].",
   "aabc9f714f": "The 2 *parts* / make the whole. | 30 + 40 = [70]. / The whole is [70].",

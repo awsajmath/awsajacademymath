@@ -130,10 +130,10 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do you do to find area?",
    "look_for": {
     "right": "24 m²",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds the sides: finds the perimeter."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "How many packets do we need for 24 m²?",
    "look_for": {
     "right": "8",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Multiplies: writes 72."
    }
   },
   {
@@ -175,19 +175,19 @@
   {
    "n": 20,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many sides do you add?",
    "look_for": {
     "right": "20 m",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds only 2 sides: writes 10."
    }
   },
   {
    "n": 21,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many meters of fence do we buy?",
    "look_for": {
     "right": "QR 300",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Uses the area, not 20 m."
    }
   },
   {

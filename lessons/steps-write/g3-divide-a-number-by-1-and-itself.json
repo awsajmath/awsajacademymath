@@ -270,20 +270,19 @@
   "answer": "63 + 25 = 88."
  },
  "warm-1": {
-  "goal": "We decide: which is greater, 3 eighths or 5 eighths.",
+  "goal": "We find: 6 × 5 = ?",
   "steps": [
-   "Draw 2 bars the same length, each in 8 equal parts.",
-   "Shade 3 parts and 5 parts.",
-   "The parts are the same size. Compare the shaded parts: 3 and 5.",
-   "So 5 eighths is greater. Circle 5 eighths."
+   "Count in 5s, 6 times: 5, 10, 15, 20, 25, 30.",
+   "That is 6 jumps.",
+   "So 6 × 5 = 30."
   ],
-  "why": "The parts are the same size, so more shaded parts means a greater fraction.",
+  "why": "6 jumps of 5 land on 30.",
   "say": [
-   "Same denominator: same-size parts.",
-   "More parts is more.",
-   "5 eighths is greater."
+   "Count in 5s, 6 times.",
+   "5, 10, 15, 20, 25, 30.",
+   "6 × 5 = 30."
   ],
-  "answer": "5 eighths is greater."
+  "answer": "6 × 5 = 30."
  },
  "wedo-1": {
   "goal": "We find: all the divisions with an answer of 1.",

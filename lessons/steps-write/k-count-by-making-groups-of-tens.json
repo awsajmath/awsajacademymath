@@ -563,20 +563,34 @@
   "answer": "The shape with 3 straight sides is the triangle."
  },
  "warm-3": {
-  "goal": "We find: 5 − 2 = ?",
+  "goal": "We find: the number after 17.",
   "steps": [
-   "Count the counters: 5.",
-   "Take away 2.",
-   "Count the counters left: 1, 2, 3.",
-   "So 5 − 2 = 3."
+   "Say 15, 16, 17.",
+   "Each number is 1 more.",
+   "The next number is 1 more than 17.",
+   "So write 18."
   ],
-  "why": "5 take away 2 leaves 3.",
+  "why": "When we count on, each number is 1 more.",
   "say": [
-   "5 take away 2.",
-   "Count the counters left.",
-   "5 − 2 = 3."
+   "15, 16, 17 ...",
+   "1 more than 17.",
+   "The next number is 18."
   ],
-  "answer": "5 − 2 = 3."
+  "answer": "The next number is 18.",
+  "pic": {
+   "fp": "ypo0nz",
+   "see": [
+    ["Point to 15, 16, 17. Say them.", {"k": "own", "crop": [-6, -50, 276, 124], "marks": [["path", "M4,4 h192 v60 h-192 Z", "b"]]}],
+    ["Each number is 1 more. What comes after 17?", {"k": "own", "crop": [-6, -50, 276, 124], "marks": [["path", "M39,2 Q68.0,-38 97,2 M97,2 l-11,-4 M97,2 l0,-12", "g"], ["t", 68.0, -32, "1 more", "g", 16], ["path", "M103,2 Q132.0,-38 161,2 M161,2 l-11,-4 M161,2 l0,-12", "g"], ["t", 132.0, -32, "1 more", "g", 16], ["path", "M167,2 Q196.0,-38 225,2 M225,2 l-11,-4 M225,2 l0,-12", "g"], ["t", 196.0, -32, "1 more", "g", 16], ["t", 228, 34, "?", "b", 30]]}],
+    ["So write the number after 17.", {"k": "own", "crop": [-6, -50, 276, 124], "marks": [["path", "M196,4 h64 v60 h-64 Z", "b"]]}]
+   ],
+   "write": [
+    {"k": "own", "crop": [-6, -50, 276, 124], "marks": [["path", "M4,4 h192 v60 h-192 Z", "b"]]},
+    {"k": "own", "crop": [-6, -50, 276, 124], "marks": [["path", "M39,2 Q68.0,-38 97,2 M97,2 l-11,-4 M97,2 l0,-12", "g"], ["t", 68.0, -32, "1 more", "g", 28], ["path", "M103,2 Q132.0,-38 161,2 M161,2 l-11,-4 M161,2 l0,-12", "g"], ["t", 132.0, -32, "1 more", "g", 28], ["path", "M167,2 Q196.0,-38 225,2 M225,2 l-11,-4 M225,2 l0,-12", "g"], ["t", 196.0, -32, "1 more", "g", 28], ["t", 228, 34, "?", "b", 30]]},
+    {"k": "own", "crop": [-6, -50, 276, 124], "marks": [["path", "M39,2 Q68.0,-38 97,2 M97,2 l-11,-4 M97,2 l0,-12", "g"], ["t", 68.0, -32, "1 more", "g", 28], ["path", "M103,2 Q132.0,-38 161,2 M161,2 l-11,-4 M161,2 l0,-12", "g"], ["t", 132.0, -32, "1 more", "g", 28], ["path", "M167,2 Q196.0,-38 225,2 M225,2 l-11,-4 M225,2 l0,-12", "g"], ["t", 196.0, -32, "1 more", "g", 28], ["t", 228, 34, "?", "b", 30]]},
+    {"k": "own", "crop": [-6, -50, 276, 124], "marks": [["path", "M39,2 Q68.0,-38 97,2 M97,2 l-11,-4 M97,2 l0,-12", "g"], ["t", 68.0, -32, "1 more", "g", 28], ["path", "M103,2 Q132.0,-38 161,2 M161,2 l-11,-4 M161,2 l0,-12", "g"], ["t", 132.0, -32, "1 more", "g", 28], ["path", "M167,2 Q196.0,-38 225,2 M225,2 l-11,-4 M225,2 l0,-12", "g"], ["t", 196.0, -32, "1 more", "g", 28], ["t", 228, 34, "18", "b", 66]]}
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: how many stars?",

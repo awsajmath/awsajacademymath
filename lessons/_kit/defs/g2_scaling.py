@@ -48,8 +48,8 @@ L = dict(
         stem="There are ___ times as many ___ as ___.",
     ),
     ido=[
-        dict(prompt="Talal has 3 snowballs. Ahmed has twice as many. Find how many Ahmed has.", svg=cmp_bars([("Talal", 1, "3"), ("Ahmed", 2, "3")], whole=(1, "?")),
-             work=fr("2 × 3 = {S}"), a="2 × 3 = 6 snowballs",
+        dict(prompt="Talal has 3 marbles. Ahmed has twice as many. Find how many Ahmed has.", svg=cmp_bars([("Talal", 1, "3"), ("Ahmed", 2, "3")], whole=(1, "?")),
+             work=fr("2 × 3 = {S}"), a="2 × 3 = 6 marbles",
              notes="SAY: “Twice as many: 2 times as many.” Draw 2 parts of 3 for Ahmed. 2 × 3 = 6."),
         dict(prompt="Amna has 10 stickers. Rashid has 3 times as many. Find how many Rashid has.", svg=cmp_bars([("Amna", 1, "10"), ("Rashid", 3, "10")], whole=(1, "?")),
              work=fr("3 × 10 = {S}"), a="3 × 10 = 30 stickers",
@@ -125,7 +125,7 @@ L["guide"] = guide(
 L["learn_guide"] = gd(intro="In this part we learn 3 words: times as many, multiply, bar model.",
                       point="Times as many makes equal copies of the small amount, so we multiply; each copy is one equal part of the long bar.",
                       ell="Pre-teach 3 words with counters: times as many (make copies), multiply, bar model (draw it). Frame: “There are ___ times as many ___ as ___.”",
-                      student="“There are 2 times as many snowballs. 2 × 3 = 6.” Rehearse: choral, partner, on your own.",
+                      student="“There are 2 times as many marbles. 2 × 3 = 6.” Rehearse: choral, partner, on your own.",
                       tier2="Build both amounts with counters, then lay paper strips as bars. Start with twice as many.",
                       watch="Students who add the number of times. Response: “Copies, not more.”")
 
@@ -146,7 +146,7 @@ attach(L, {
         N("In this problem Ahmed has twice as many as Talal.", "Twice as many is 2 equal copies of 3: 2 × 3 = 6.",
           ["Talal: 1 part of 3.", "Ahmed: 2 parts of 3.", "2 × 3 = 6."], "Gesture 2 equal copies. Frame: “Ahmed has 2 times as many.”",
           "Build 3 counters, then 2 groups of 3.", "Writing 5 (3 + 2). Response: “Twice: 2 copies.”", say="“Twice as many means how many groups? Show me.”",
-          student="“There are 2 times as many snowballs. 2 × 3 = 6.”", tools=[BM(3, 2, "Talal", "Ahmed"), EG(2, 3)]),
+          student="“There are 2 times as many marbles. 2 × 3 = 6.”", tools=[BM(3, 2, "Talal", "Ahmed"), EG(2, 3)]),
         N("In this problem Rashid has 3 times as many as Amna.", "3 times as many: 3 equal parts of 10, so 3 × 10 = 30.",
           ["Amna: 1 part of 10.", "Rashid: 3 parts of 10.", "3 × 10 = 30."], "Frame: “Rashid has 3 times as many.”",
           "Build with 3 ten rods.", "Writing 13 (adds 3). Response: “3 copies of 10.”", say="“How many equal parts should the longer bar have?”",
@@ -285,7 +285,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many equal parts on your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 parts (fingers or the 3 card): 3 parts', tool={'k': 'fractionbar', 'den': 3, 'shaded': 0}),
     ],
     "ido": [
-        dict(mode='hold_up', card='fingers', prompt='Show the answer to 2 × 3 on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 2 × 3 = 6 snowballs', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Talal', 'value': 3}, {'label': 'Ahmed', 'value': 6}], 'diff': '?', 'answer': 6}),
+        dict(mode='hold_up', card='fingers', prompt='Show the answer to 2 × 3 on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 2 × 3 = 6 marbles', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Talal', 'value': 3}, {'label': 'Ahmed', 'value': 6}], 'diff': '?', 'answer': 6}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 3 × 10 with your number cards.', choices=[20, 30, 40], answer=30, correct_when='Shows 30 (the number cards): 3 × 10 = 30 stickers', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Amna', 'value': 10}, {'label': 'Rashid', 'value': 30}], 'diff': '?', 'answer': 30}),
         dict(mode='say', prompt='Tell me your answer.', frame='3 yellow, 9 red: ___ times as many red as yellow.', correct_when='Says it (or points while the adult says it): 3 yellow, 9 red: 3 times as many red as yellow.', tool={'k': 'counters', 'n': 12}),
     ],

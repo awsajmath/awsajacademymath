@@ -133,7 +133,7 @@
    "ask": "How many Grade 4 students chose football?",
    "look_for": {
     "right": "14",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Reads the bar for Grade 5."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "How many more Grade 4 than Grade 5 students chose swimming?",
    "look_for": {
     "right": "4",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds the 2 bars, not subtracts."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "How many more students chose football than swimming?",
    "look_for": {
     "right": "Football 14 + 10 = 24",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Uses only 1 grade."
    }
   },
   {

@@ -130,28 +130,28 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which places make an exchange?",
    "look_for": {
     "right": "12,039",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 11,039: forgets the new thousand."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Can you take 8 ones from 5 ones?",
    "look_for": {
     "right": "328,107",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 328,113: takes 5 from 8, not 8 from 15."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "About how much is each number?",
    "look_for": {
     "right": "False. Estimate 40,000 + 40,000 = 80,000. 80,128.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Says True: does not estimate first."
    }
   },
   {
@@ -175,28 +175,28 @@
   {
    "n": 20,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Can you take 9 ones from 4 ones?",
    "look_for": {
     "right": "1,675",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 2,325: takes the smaller digit from the larger one."
    }
   },
   {
    "n": 21,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is 6 thousands add 1 thousand?",
    "look_for": {
     "right": "77,759",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Lines up the digits from the left."
    }
   },
   {
    "n": 22,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Where does the 3 of 368,452 go?",
    "look_for": {
     "right": "1,614,082",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Lines up 368,452 on the left."
    }
   },
   {

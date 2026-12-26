@@ -1,18 +1,28 @@
 {
  "warm-2": {
-  "goal": "We find: 7 + 2 = ?",
+  "goal": "We find: 1 more than 15.",
   "steps": [
-   "Start at 7.",
-   "Count on 2: 8, 9.",
-   "So 7 + 2 = 9."
+   "Start at 15.",
+   "Count on 1.",
+   "So 1 more than 15 is 16."
   ],
-  "why": "7 and 2 more make 9.",
+  "why": "1 more is the next number when we count.",
   "say": [
-   "I start at 7.",
-   "I count on 2.",
-   "7 + 2 = 9."
+   "Start at 15.",
+   "Count on 1.",
+   "1 more than 15 is 16."
   ],
-  "answer": "7 + 2 = 9."
+  "answer": "1 more than 15 is 16.",
+  "pic": {
+   "fp": "zbn5n",
+   "see": [
+    ["Point to 15. Say it.", {"k": "own", "marks": [["ring", 4, 4, 92, 60]]}],
+    ["1 more is 1 jump. Jump from 15.", {"k": "own", "crop": [0, -44, 192, 114], "marks": [["path", "M50,0 Q95.0,-26 140,-2 M132,-3 L140,-1.5 L138.5,-10", "g"], ["t", 95.0, -27, "1 more", "g", 20], ["t", 142, 34, "?", "b", 30]]}],
+    ["15 is 10 and 5. Now put 1 more in a gold box.", [{"k": "own", "h": 110}, {"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 5, 0, {"e": 1}]]]}]],
+    ["So say the next number. Write it.", {"k": "own", "marks": [["ring", 96, 4, 92, 60]]}]
+   ]
+  },
+  "box": ["16"]
  },
  "warm-0": {
   "goal": "We find: how many balls?",

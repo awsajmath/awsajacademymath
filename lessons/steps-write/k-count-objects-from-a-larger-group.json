@@ -35,19 +35,28 @@
   "answer": "The round shape with no corners is the circle."
  },
  "warm-0": {
-  "goal": "We find: 3 + 1 = ?",
+  "goal": "We find: 4, 5, 6, ?",
   "steps": [
-   "Count the red counters: 3.",
-   "Keep counting the blue: 4.",
-   "So 3 + 1 = 4."
+   "Read 4, 5, 6.",
+   "Each number is 1 more.",
+   "The next number is 1 more than 6.",
+   "So the next number is 7."
   ],
-  "why": "3 and 1 more make 4.",
+  "why": "Counting forward, each number is 1 more.",
   "say": [
-   "3 and 1 more.",
-   "I count them all.",
-   "3 + 1 = 4."
+   "Each number is 1 more.",
+   "4, 5, 6, 7."
   ],
-  "answer": "3 + 1 = 4."
+  "answer": "The next number is 7.",
+  "pic": {
+   "fp": "3n32hj",
+   "see": [
+    ["Point to each number. Read 4, 5, 6.", {"k": "own"}],
+    ["Look at the counters. Each line is 1 more.", [{"k": "own", "h": 110}, {"k": "gk", "p": [["col", ["cu", [[4, "b"]], {"lab": "4", "per": 11}], ["cu", [[4, "b"], [1, "y"]], {"lab": "5", "per": 11}], ["cu", [[5, "b"], [1, "y"]], {"lab": "6", "per": 11}]]]}]],
+    ["So say 1 more than 6. Write it.", {"k": "own", "marks": [["path", "M39 2Q66.0 -30 93 2", "g"], ["path", "M84 -5L93 2L93 -9", "g"], ["t", 66.0, -23.9, "+1", "g", 18], ["path", "M101 2Q128.0 -30 155 2", "g"], ["path", "M146 -5L155 2L155 -9", "g"], ["t", 128.0, -23.9, "+1", "g", 18], ["path", "M163 2Q190.0 -30 217 2", "g"], ["path", "M208 -5L217 2L217 -9", "g"], ["t", 190.0, -23.9, "+1", "g", 18], ["t", 221, 33, "?", "g", 34]], "crop": [0, -34, 256, 100]}]
+   ]
+  },
+  "fill": ["7"]
  },
  "pre-0": {
   "goal": "We find: how many balls?",

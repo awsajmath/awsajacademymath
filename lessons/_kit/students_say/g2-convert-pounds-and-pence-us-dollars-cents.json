@@ -1,10 +1,10 @@
 {
  "slug": "g2-convert-pounds-and-pence-us-dollars-cents",
  "scripts": {
+  "96e11e0913": "5 is 3 and 2. / 13 − 3 = 10. / Then I *take away* 2 more. | 10 − 2 = [8]. / 13 − 5 = [8].",
   "851e488bf7": "7 and 3 make 10, / so 7 tens and 3 tens / make [100]. | 70 + 30 = [100].",
   "b3586d41f7": "Each step adds / *1 hundred*. | 300, [400], [500].",
   "7ee257dcc3": "The digit's *place* / gives its value. | 3 hundreds, 4 tens, / 5 ones is [345].",
-  "dbca5e4d3b": "*Multiply* is equal groups. / 4 groups of 5. | 5, 10, 15, [20]. / 4 × 5 = [20].",
   "7ab74f3cd6": "5 and 5 make 10, / so 50 and [50] / make 100. | 50 + [50] = 100.",
   "cecbe292c6": "I count the *greatest* coin first. | 50, 75, [85]. / There are [85] dh.",
   "22376f0dff": "The two parts / make the *whole* 100. | 45 + [55] = 100.",

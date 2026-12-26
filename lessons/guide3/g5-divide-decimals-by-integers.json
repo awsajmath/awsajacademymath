@@ -130,28 +130,28 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "9 ÷ 3 = ?",
+   "ask": "How many tenths go in each group?",
    "look_for": {
     "right": "1.3",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 13: forgets the decimal point."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do you do with the 1 one that is left?",
    "look_for": {
     "right": "2.2",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Leaves out the decimal point: writes 22."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "” Is Joud correct?",
+   "ask": "How many tenths does each group get?",
    "look_for": {
     "right": "No. 4.12 ÷ 2 = 2.06. 1 tenth ÷ 2 = 0 tenths with 1 left, so a 0 holds the tenths",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Says Yes: misses the 0 in the tenths."
    }
   },
   {

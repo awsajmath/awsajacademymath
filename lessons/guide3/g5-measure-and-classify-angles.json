@@ -133,7 +133,7 @@
    "ask": "What type of angle is it?",
    "look_for": {
     "right": "obtuse",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles acute: does not compare with a right angle."
    }
   },
   {
@@ -142,16 +142,16 @@
    "ask": "What is the angle?",
    "look_for": {
     "right": "60",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Reads the wrong scale: writes 120."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Is it more or less than 90°?",
    "look_for": {
     "right": "acute (less than 90°)",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles right: 89° looks like 90°."
    }
   },
   {
@@ -160,16 +160,16 @@
    "ask": "What is the angle?",
    "look_for": {
     "right": "150",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Reads the wrong scale: writes 30."
    }
   },
   {
    "n": 19,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many degrees is a full turn?",
    "look_for": {
     "right": "360 − 70 = 290°",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Subtracts from 180°: writes 110°."
    }
   },
   {
@@ -223,7 +223,7 @@
    "ask": "What is the angle?",
    "look_for": {
     "right": "40",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Reads the wrong scale: writes 140."
    }
   }
  ]
