@@ -85,6 +85,32 @@ jobs:
         with:
           path: _site
 
+  # The answer slide check (Tim, 26 Dec 2026): opens every slide of the lessons that changed, presses Show answer and looks for a
+  # wrong, missing or covered answer. Faults that were there before are listed in lessons/_kit/slide_check.json; it names only new
+  # ones. It only reports, beside the publish, so it never slows or stops it.
+  slides:
+    name: Answer slide check (report only)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    continue-on-error: true
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Read the answer slides that changed
+        env:
+          NODE_PATH: ${{ runner.temp }}/pw/node_modules
+        run: |
+          [ "$(node lessons/_kit/slide_check.js --changed | grep -c .)" != 0 ] || { echo "No lesson changed." | tee -a "$GITHUB_STEP_SUMMARY"; exit 0; }
+          npm install --silent --no-save --prefix "$RUNNER_TEMP/pw" playwright@1
+          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps --only-shell chromium
+          node lessons/_kit/slide_check.js --publish | tee slides.txt
+          { grep '^NEW ' slides.txt | sed 's/^NEW /- /'; tail -1 slides.txt; } >> "$GITHUB_STEP_SUMMARY"
+          n=$(grep -c '^NEW ' slides.txt || true); [ "$n" = 0 ] || echo "::warning::$n new faults on answer slides. The summary of this run names them."
+
   deploy:
     needs: build
     if: needs.build.outputs.source == 'workflow'

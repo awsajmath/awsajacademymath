@@ -6,10 +6,10 @@
 //
 //   node lessons/_kit/slide_check.js                 the lessons that changed since their last check
 //   node lessons/_kit/slide_check.js g3-tenths ...   these lessons (do this after a change in the player's own code)
-//   node lessons/_kit/slide_check.js --all           every lesson (about 1 hour 45 minutes on 4 cores)
+//   node lessons/_kit/slide_check.js --all           every lesson (about 4 hours on 4 cores)
 //   node lessons/_kit/slide_check.js --changed       only say which lessons changed since their last check
 //   ... --check         write nothing; exit 1 when there is a NEW fault (one that is not on the list and that nobody marked as fine)
-//   ... --publish       as --check, but always exit 0 and start no new lesson after 6 minutes
+//   ... --publish       as --check, but always exit 0 and start no new lesson after 12 minutes
 //   ... --csv FILE      the whole list as a table
 //   ... --save DIR      keep what was read, one file for each lesson;  --from DIR  judge what was kept, open nothing (--again: open the
 //                       slides with a finding once more)
@@ -20,7 +20,7 @@
 'use strict';
 const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const { readLessons } = require('./slide_read.js'), { judgeLesson, KINDS } = require('./slide_rules.js');
-const ROOT = path.resolve(__dirname, '..', '..'), LESSONS = path.join(ROOT, 'lessons'), FILE = path.join(__dirname, 'slide_check.json'), MINUTES = 6;
+const ROOT = path.resolve(__dirname, '..', '..'), LESSONS = path.join(ROOT, 'lessons'), FILE = path.join(__dirname, 'slide_check.json'), MINUTES = 12;
 
 const read = f => { try { return fs.readFileSync(f, 'utf8'); } catch (e) { return ''; } };
 const hash = t => crypto.createHash('sha1').update(t).digest('hex').slice(0, 12);
@@ -75,7 +75,7 @@ async function main(A) {
   else if (L.length) {
     // in groups, so that --publish can stop in between with whole lessons
     for (let i = 0; i < L.length && !(publish && Date.now() - t0 > MINUTES * 60000); i += 40) {
-      const G = L.slice(i, i + 40); await readLessons(G, (x, r) => { if (r.fail) one(x, r); else { got[x] = r; if (keep) one0(x, r); } }, { workers, stop: publish ? () => Date.now() - t0 > MINUTES * 60000 : null });
+      const G = L.slice(i, i + 40); await readLessons(G, (x, r) => { if (r.fail) one(x, r); else { got[x] = r; if (keep) one0(x, r); } }, { workers, parts: 'all', stop: publish ? () => Date.now() - t0 > MINUTES * 60000 : null });
       const ok = G.filter(x => got[x]); await again(ok); ok.forEach(x => { one(x, got[x]); delete got[x]; });
     }
   }
