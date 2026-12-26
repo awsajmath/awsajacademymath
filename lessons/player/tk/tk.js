@@ -381,6 +381,11 @@
     v.pic.style.width = Math.floor(w) + 'px'; v.pic.style.height = Math.floor(w * ctx.H / ctx.W + headH) + 'px';
     ctx.root.classList.toggle('wy-tall', w * ctx.H / ctx.W > ah + 2);
     ctx.wantPic = want;
+    // All steps under the picture: the lowest labels of some pictures hang under it (0 and 1 on the fraction lines), so the list starts lower
+    if (all && !ctx.root.classList.contains('wy-allside')) {
+      const end = v.pic.getBoundingClientRect().bottom, low2 = [...v.pic.querySelectorAll('svg text')].reduce((a, t) => Math.max(a, t.getBoundingClientRect().bottom), 0), hang = Math.round(clamp(low2 - end - 12, 0, 40));
+      if (Math.abs(hang - (ctx._hang || 0)) > 3) { ctx._hang = hang; v.host.style.marginBottom = hang ? hang + 'px' : ''; ctx._all = ''; allFit(ctx, true); }
+    } else if (ctx._hang && !all) { ctx._hang = 0; v.host.style.marginBottom = ''; }
     // the A+ band hears it: it takes the height its tool needs to be read without scrolling
     const p = ctx.win || ctx.root, wh = wantH(ctx);
     if (p && p.isConnected && (ctx._wh == null || Math.abs(wh - ctx._wh) > 4)) { ctx._wh = wh; p.dispatchEvent(new CustomEvent('wy-want', { bubbles: true })); }
@@ -1357,7 +1362,7 @@
       for (const beside of sides) {
         set(beside, px, 0);
         const need = [...ol.children].reduce((a, li) => a + li.offsetHeight + 6, 0) + nav.offsetHeight + 16;
-        const pic = beside ? wOf(W - dm.offsetWidth - 14, H) : wOf(W, H - need - 16);
+        const pic = beside ? wOf(W - dm.offsetWidth - 14, H) : wOf(W, H - need - 16 - (ctx._hang || 0));
         if (need <= H && pic >= best * 0.45 && (!pick || pic > pick.pic)) pick = { beside, px, pic };
       }
       if (pick) break;

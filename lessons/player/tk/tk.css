@@ -933,6 +933,7 @@ html.dark .dm-card.ask, .wyt.dark .dm-card.ask, html[data-tk-theme="dark"] .dm-c
 .wyt.dmstack.wy-all:not(.wy-allside).wy-dmon > .wy-main { flex-direction: column; gap: 16px; }      /* a picture's lowest labels hang a little under it */
 .wyt.dmstack.wy-all:not(.wy-allside).wy-dmon .wy-dm { flex: 0 1 auto; width: auto !important; max-width: none; }
 /* the list beside the picture */
+.wyt.wy-all.wy-allside > .wy-main > .wy-host { margin-bottom: 0 !important; }
 .wyt.wy-all.wy-allside.wy-dmon > .wy-main { flex-direction: row; }
 .wyt.wy-all.wy-allside.wy-dmon .wy-dm { flex: none; width: 50% !important; max-width: 50%; }      /* !important: the Ten frame gives its card a width of its own */
 .wyt.wy-all.wy-allside:not(.dmstack).wy-dmon .wy-dm { width: 46% !important; max-width: 620px; }
@@ -949,7 +950,7 @@ html.dark .dm-card.ask, .wyt.dark .dm-card.ask, html[data-tk-theme="dark"] .dm-c
 .wyt.dmstack.narrow.wy-all.wy-dmon .wy-mode button { padding: 6px 10px; font-size: 16px; min-height: 44px; }
 .wyt.dmstack.narrow.wy-all.wy-dmon .wy-mi { width: 44px; height: 44px; }
 .wyt.dmstack.wy-thin.wy-all.wy-dmon .wy-mrow { gap: 4px 5px; padding: 4px 6px 0; }
-.wyt.dmstack.wy-thin.wy-all.wy-dmon .wy-mrow:not(:has(.wy-parts, .wy-swap)) .wy-eqn { font-size: calc(22px * var(--z, 1)); gap: 5px; flex-wrap: nowrap; white-space: nowrap; min-width: max-content; }
+.wyt.dmstack.wy-thin.wy-all.wy-dmon .wy-mrow:not(:has(.wy-parts, .wy-swap)) .wy-eqn { font-size: calc(22px * var(--z, 1)); gap: 3px 5px; max-width: 100%; }
 .wyt.dmstack.wy-thin.wy-all.wy-dmon .wy-mrow .wy-eqn :is(.eq-g, .eq-a, .eq-o) { padding: 0 7px; }
 .wyt.dmstack.wy-thin.wy-all.wy-dmon .wy-mode { padding: 2px; }
 .wyt.dmstack.wy-thin.wy-all.wy-dmon .wy-mode button { padding: 4px 8px; font-size: 15px; gap: 4px; }
