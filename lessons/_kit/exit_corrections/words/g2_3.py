@@ -444,7 +444,7 @@ D['g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange'] = [Q('23 × 2:
         S('Add the parts', B(46), '“40 + 6 = 46. **23 × 2 = 46**”')], ('32 × 2 =', '64', '62'), use=BLOCKS)], short='23 × 2'),
     Q('14 × 2 = 28', '28', [
     W('16', 'Added 2', 'Added: **14 + 2 = 16**.', 'Circle the sign. Make 2 groups of 14.', [
-        S('Circle the sign', times(14, 2), '“Times 2. That means 2 groups of 14.”'), S('Make 2 groups', same(14, 2), '“14 and 14 again.”'),
+        S('Circle the sign', times(14, 2), '“Times. 14 × 2 is the same as 2 × 14: 2 groups of 14.”'), S('Make 2 groups', same(14, 2), '“14 and 14 again.”'),
         S('Count them all', B(28), '“2 tens and 8 ones. **14 × 2 = 28**”')], ('12 × 4 =', '48', '16'), use=BLOCKS),
     W('18', 'Did not double the 10', 'Doubled only the 4: **10 + 8 = 18**. The ten must be doubled too.', 'Double the ten too: 2 × 10 = 20.', [
         S('Make 14 two times', same(14, 2), '“How many tens?” (2) “How many ones?” (8)'), S('Multiply each part', GM([10, 4], [2], [[20, 8]]), '“2 × 10 = **20** and 2 × 4 = 8.”'),
@@ -463,7 +463,7 @@ D['g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange'] = [Q('27 × 
         S('Multiply each part', GM([40, 5], [3], [[120, 15]]), '“40 × 3 = 120 and 5 × 3 = 15.”'), S('Show 120 and 15', {'k': 'b2', 'a': B(120), 'b': B(15, n={'t': 1})}, '“Look: 15 has **1 more ten**.”'),
         S('Add the parts', C('120', ' 15', '+', ans='135'), '“2 tens + 1 ten = 3 tens. **45 × 3 = 135**”')], ('36 × 3 =', '108', '98'), use=BLOCKS),
     W('48', 'Added 3', 'Added: **45 + 3 = 48**.', 'Circle the sign. Make 3 groups of 45.', [
-        S('Circle the sign', times(45, 3), '“Times 3. That means 3 groups of 45.”'), S('Make 3 groups', same(45, 3), '“45 and 45 and 45. The answer is more than 100.”'),
+        S('Circle the sign', times(45, 3), '“Times. 45 × 3 is the same as 3 × 45: 3 groups of 45.”'), S('Make 3 groups', same(45, 3), '“45 and 45 and 45. The answer is more than 100.”'),
         S('Multiply each part', GM([40, 5], [3], [[120, 15]]), '“120 + 15 = 135. **45 × 3 = 135**”')], ('36 × 3 =', '108', '39'), use=BLOCKS)], short='45 × 3')]
 
 # ---------------------------------------------------------------- 30

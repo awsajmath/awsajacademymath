@@ -8,7 +8,7 @@
   const BL = '#7A9AC2', BD = '#1F4E8C', YE = '#F6C96A', PE = '#F2C8A0', INK = '#1A1614', RED = '#C62828', ANS = '#0D47A1', LT = '#EAF1FB', HI = '#FFF1C9', GN = '#8DBB8F', GR = '#D6CDBD';
   const COL = { b: BL, y: YE, r: '#E58A84', g: GN, p: '#B79AD0', o: '#F0A45D', w: '#fff', n: '#A9A29A', k: '#5B534C', l: LT, h: HI }, col = c => COL[c] || c || BL;
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const r1 = v => Math.round(v * 10) / 10, len = s => [...String(s)].reduce((a, c) => a + (/[ilI.,:'’1 ]/.test(c) ? .36 : /[mwMW%]/.test(c) ? .88 : .58), 0);
+  const r1 = v => Math.round(v * 10) / 10, len = s => [...String(s)].reduce((a, c) => a + (/[ilI.,:'’ ]/.test(c) ? .36 : /[mwMW%]/.test(c) ? .88 : .58), 0);
   const plain = (x, y, s, z, c, an, e) => `<text x="${r1(x)}" y="${r1(y)}" font-size="${z}" fill="${c || INK}" text-anchor="${an || 'middle'}" font-family="Andika,Lexend,sans-serif" font-weight="700" ${e || ''}>${esc(s)}</text>`;
   const FR = /^([+−×÷=<>] ?\d* ?|−?\d+ )?(\d+|\?)\/(\d+|\?)$/;
   // text; "3/4" and "2 3/4" are written one number over the other. y = the baseline
@@ -232,7 +232,7 @@
   }
   /* part of a number chart: a to b, c in a row, hi = numbers to look at, by = count by */
   function chart(p) {
-    const c = p.c || 10, by = p.by || 1, N = Math.round((p.b - p.a) / by) + 1, W = Math.max(32, len(p.b) * 17 + 8); let s = ''; for (let i = 0; i < N; i++) { const v = p.a + i * by, on = (p.hi || []).includes(v); s += box(3 + (i % c) * W, 3 + Math.floor(i / c) * 32, W, 32, on ? YE : '#fff', 1.6) + plain(3 + (i % c) * W + W / 2, 3 + Math.floor(i / c) * 32 + 22, (p.q || []).includes(v) ? '?' : v, 17, (p.q || []).includes(v) ? RED : INK); } return [Math.min(N, c) * W + 6, Math.ceil(N / c) * 32 + 6, s];
+    const c = p.c || 10, by = p.by || 1, N = Math.round((p.b - p.a) / by) + 1, W = Math.max(32, len(p.b) * 17 + 10); let s = ''; for (let i = 0; i < N; i++) { const v = p.a + i * by, on = (p.hi || []).includes(v); s += box(3 + (i % c) * W, 3 + Math.floor(i / c) * 32, W, 32, on ? YE : '#fff', 1.6) + plain(3 + (i % c) * W + W / 2, 3 + Math.floor(i / c) * 32 + 22, (p.q || []).includes(v) ? '?' : v, 17, (p.q || []).includes(v) ? RED : INK); } return [Math.min(N, c) * W + 6, Math.ceil(N / c) * 32 + 6, s];
   }
   /* a balance: l and r words, t = 'l' or 'r' the side that goes down, '' level; n = [left cubes, right cubes] */
   function balance(p) {

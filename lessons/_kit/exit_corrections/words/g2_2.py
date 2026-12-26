@@ -243,7 +243,7 @@ D['g2-recognise-and-describe-2d-shapes'] = [Q('It is a hexagon. It has 6 straigh
         ('Draw a house shape with 5 straight sides. Math name?', 'pentagon', 'house'), use='shape cards'),
     W('Rectangle', 'Saw the square corners', 'Saw square corners and said rectangle. A rectangle has only **4** sides.', 'A rectangle has 4 sides. Count them.', [
         S('Count a rectangle', MS([(0, 0), (90, 0), (90, 80), (0, 80)], w=['1', '2', '3', '4'], c='b'), '“A rectangle has square corners and **4** sides.”'), S('Count this shape', l_shape(range(1, 7)), '“This has square corners too. How many sides? **6**.”'),
-        S('Name it', TB(['Sides', 'Name'], ['4', 'rectangle'], ['6', 'hexagon'], h=1, z=20, hi=[(2, None)]), '“It has 6 straight sides. It is a **hexagon**.”')],
+        S('Name it', TB(['Sides', 'Name'], ['4', 'quadrilateral'], ['6', 'hexagon'], h=1, z=19, hi=[(2, None)]), '“It has 6 straight sides. It is a **hexagon**.”')],
         ('A shape has square corners and 8 straight sides. Name it.', 'octagon', 'rectangle'), use='shape cards')])]
 
 D['g2-recognise-and-describe-3d-shapes'] = [Q('6 faces, 12 edges, 8 vertices', '6, 12 and 8', [
@@ -563,14 +563,14 @@ D['g2-fractions-on-a-number-line'] = [Q('4 equal parts, so each interval is 1/4'
 
 D['g2-compare-and-order-unit-fractions'] = [Q('1/7 > 1/8 and 1/10 < 1/8', '>, <', [
     W('<, >', 'Bigger number, bigger part', 'Looked at 7, 8 and 10 only. But **more** parts means each part is **smaller**.', 'More parts, smaller parts.', [
-        S('Share with more people', FC((1, 2, '1/2'), (1, 4, '1/4'), (1, 8, '1/8')), '“More parts. Is each part bigger or smaller?” (smaller)'), S('Compare 1/7 and 1/8', FR((1, 7, '1/7'), (1, 8, '1/8', 'y')), '“7 parts are bigger than 8 parts. **1/7 > 1/8**”'),
+        S('Share with more people', FC((1, 2, '1/2'), (1, 4, '1/4'), (1, 8, '1/8')), '“More parts. Is each part bigger or smaller?” (smaller)'), S('Compare 1/7 and 1/8', FR((1, 7, '1/7'), (1, 8, '1/8', 'y')), '“Sevenths are bigger than eighths. **1/7 > 1/8**”'),
         S('Compare 1/10 and 1/8', FR((1, 10, '1/10'), (1, 8, '1/8', 'y')), '“**1/10 < 1/8**: tenths are smaller. The signs are **>**, **<**.”')],
         ('Write < or >: 1/3 and 1/5, then 1/9 and 1/5.', '>, <', '<, >'), use='fraction strips'),
     W('=, =', 'Looked only at the tops', 'Saw 1 at the top of every fraction and said equal. But the parts are not the **same size**.', '1 part each, but not the same size.', [
         S('Read the bottom numbers', E('1/7  and  1/8'), '“Both have 1 part. Cut into 7 parts. Cut into 8 parts.”'), S('See 1 part of each', FR((1, 7, '1/7'), (1, 8, '1/8', 'y')), '“The same size? No. **1/7 > 1/8**”'),
         S('Do the next one', FR((1, 10, '1/10'), (1, 8, '1/8', 'y')), '“**1/10 < 1/8**: tenths are smaller. The signs are **>**, **<**.”')],
         ('Write < or >: 1/3 and 1/5, then 1/9 and 1/5.', '>, <', '=, ='), use='fraction strips'),
-    W('>, >', 'Same sign 2 times', 'The first one is right. The second pair is new: 10 parts are **smaller** than 8 parts.', 'Look at each pair again.', [
+    W('>, >', 'Same sign 2 times', 'The first one is right. The second pair is new: tenths are **smaller** than eighths.', 'Look at each pair again.', [
         S('Say the rule', FC((1, 2, '1/2'), (1, 4, '1/4'), (1, 8, '1/8')), '“More parts, smaller parts.”'), S('Compare 1/10 and 1/8', FR((1, 10, '1/10'), (1, 8, '1/8', 'y')), '“Which one is longer? **1/8**. So 1/10 is smaller.”'),
         S('Open the sign to the bigger', E('1/7 > 1/8', '1/10 **<** 1/8'), '“The open side looks at the bigger one. The signs are **>**, **<**.”')],
         ('Write < or >: 1/3 and 1/5, then 1/9 and 1/5.', '>, <', '>, >'), use='fraction strips')])]
