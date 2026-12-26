@@ -30,6 +30,7 @@
   "answer": "The next number is 40."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Count in 5s. Where do you stop?"},
   "goal": "We find: the total value. Count in 5s.",
   "steps": [
    "Each counter is worth 5.",
@@ -47,6 +48,7 @@
   "answer": "The total value is 20."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Count in 2s. Where do you stop?"},
   "goal": "We find: the total value. Count in 2s.",
   "steps": [
    "Each counter is worth 2.",
@@ -64,6 +66,7 @@
   "answer": "The total value is 6."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "How many tens are there in all?"},
   "goal": "We find: the total value. Count in 10s.",
   "steps": [
    "Each counter is worth 10.",
@@ -81,6 +84,7 @@
   "answer": "The total value is 30."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "How much are 4 counters of 2 worth?"},
   "goal": "We find: the total value. Count in 2s.",
   "steps": [
    "Each counter is worth 2.",
@@ -98,6 +102,7 @@
   "answer": "The total value is 8."
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "Keep counting in 2s. Where do you stop?"},
   "goal": "We find: the total value. Count in 2s.",
   "steps": [
    "Each counter is worth 2.",
@@ -116,6 +121,7 @@
   "keep": [{"k": "own", "marks": [["t", 48, 114, "2", "b", 30]], "crop": [0, 0, 536, 134]}, {"k": "own", "marks": [["t", 48, 114, "1", "k", 30], ["t", 158, 114, "2", "k", 30], ["t", 268, 114, "3", "k", 30], ["t", 378, 114, "4", "k", 30], ["t", 488, 114, "5", "k", 30]], "crop": [0, 0, 536, 134]}, {"k": "own", "marks": [["t", 48, 114, "2", "b", 30], ["t", 158, 114, "4", "b", 30], ["t", 268, 114, "6", "b", 30], ["t", 378, 114, "8", "b", 30], ["t", 488, 114, "?", "b", 30]], "crop": [0, 0, 536, 134]}, {"k": "own", "marks": [["t", 48, 114, "2", "b", 30], ["t", 158, 114, "4", "b", 30], ["t", 268, 114, "6", "b", 30], ["t", 378, 114, "8", "b", 30], ["t", 488, 114, "10", "b", 30], ["ring", 462, 94, 52, 40]], "crop": [0, 0, 536, 134]}]
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How much are 3 fives?"},
   "goal": "We find: the total value. Count in 5s.",
   "steps": [
    "Each counter is worth 5.",
@@ -133,6 +139,7 @@
   "answer": "The total value is 15."
  },
  "warm-1": {
+  "asks": {"n": 4, "3": "Which shape has 4 sides the same?"},
   "goal": "We find: the square.",
   "steps": [
    "Look at each shape.",
@@ -165,6 +172,7 @@
   "answer": "3 + 2 = 5."
  },
  "warm-0": {
+  "asks": {"n": 3, "2": "What number did you say last?"},
   "goal": "We find: how many apples?",
   "steps": [
    "Touch each apple once.",
@@ -274,6 +282,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "What do the dots tell us?"},
   "goal": "We decide: which coin has the same value as the counter?",
   "steps": [
    "Count the dots on the counter.",
@@ -308,6 +317,7 @@
   "fill": ["10"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "How much is each counter worth?"},
   "goal": "We decide: Amal says the total is 4. True or False?",
   "steps": [
    "Amal counted the counters, not the dots.",
@@ -416,6 +426,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 3, "2": "Count in 1s. Where do you stop?"},
   "goal": "We find: the total value of the counters.",
   "steps": [
    "Each counter has 1 dot. Its value is 1.",
@@ -447,6 +458,7 @@
   "fill": ["3", "3"]
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "How many dots did you count?"},
   "goal": "We decide: which coin has the same value as the counter?",
   "steps": [
    "Count the dots on the counter.",
@@ -480,6 +492,7 @@
   "fill": ["5"]
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "How many 5s make 10?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Look at the 5s.",
@@ -497,6 +510,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 23, 5, 494, 94, "r"], ["ring", 23, 107, 194, 94, "r"]]}]}
  },
  "youdo-7": {
+  "asks": {"n": 3, "1": "How much is set B worth?"},
   "goal": "We decide: which set has a total value of 10?",
   "steps": [
    "A: each counter is worth 5. Count in 5s: 5, 10.",
@@ -531,6 +545,7 @@
   "fill": ["10", "6"]
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "What do the dots tell us?"},
   "goal": "We decide: which coin has the same value as the counter?",
   "steps": [
    "Count the dots on the counter.",
@@ -564,6 +579,7 @@
   "fill": ["1"]
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "How much is each counter worth?"},
   "goal": "We decide: Dana says the total is 6. True or False?",
   "steps": [
    "Dana counted the counters, not the dots.",
@@ -582,6 +598,7 @@
   "ask": "Dana says: “The total is 6.” Circle True or False. {True|*False} // The total is [12]."
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "How much are 3 fives?"},
   "goal": "We find: one that works.",
   "steps": [
    "Write 5 on each counter.",

@@ -29,6 +29,7 @@
   "answer": "15 ÷ 5 = 3."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 2,486 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 8.",
@@ -285,6 +286,7 @@
   "answer": "506 − 245 = 261."
  },
  "warm-2": {
+  "asks": {"n": 4, "3": "Which bar has more shaded?"},
   "goal": "We find: the sign between 3/5 and 4/5.",
   "steps": [
    "Draw 2 bars the same length, each in 5 equal parts.",

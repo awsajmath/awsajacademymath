@@ -188,6 +188,7 @@
   "makePics": [-1, -1, {"k": "gk", "p": [["row", ["clk", 2, 0, {"a": [0, 15]}], ["t", "15 minutes later: ?", "k", 26], {"gap": 40}]]}]
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "What time is 15 minutes before 5:00?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick how long: 45 minutes.",
@@ -205,6 +206,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Start: ?:?. It lasts ? minutes."]}]], "write": [{"k": "eq", "rows": ["Start: ?:?. It lasts ? minutes."]}, {"k": "eq", "rows": ["Start: 5:00. It lasts 30 minutes."]}, {"k": "eq", "rows": ["Start: 5:00. It lasts 30 minutes."]}, {"k": "eq", "rows": ["Start: 5:00. It lasts 30 minutes.", "Start: 5:10. It lasts 20 minutes.", "Start: 4:45. It lasts 45 minutes."]}]}
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "We used 20 minutes. How many more make 45?"},
   "goal": "We find: the end time.",
   "steps": [
    "Start at 3:40 p.m.",
@@ -223,6 +225,7 @@
   "keep": [{"k": "open", "stops": ["3:40", "", "?"], "jumps": [], "at": [0, 20, 45]}, {"k": "open", "stops": ["3:40", "4:00", "?"], "jumps": [[0, 1, "+20 min"]], "at": [0, 20, 45]}, {"k": "open", "stops": ["3:40", "4:00", "?"], "jumps": [[0, 1, "+20 min"], [1, 2, "+25 min"]], "at": [0, 20, 45]}, {"k": "open", "stops": ["3:40", "4:00", "4:25"], "jumps": [[0, 1, "+20 min"], [1, 2, "+25 min"]], "at": [0, 20, 45]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "What time is 1 hour before 5:50 p.m.?"},
   "goal": "We find: the start time.",
   "steps": [
    "Start at 5:50 p.m. Count back.",
@@ -257,6 +260,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["clk", 3, 30, {"lab": "3:30", "r": 100}]]}]
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "How long is it from 12:00 to 1:40?"},
   "goal": "We decide: the end time of lunch.",
   "steps": [
    "Start at 12:00.",
@@ -325,6 +329,7 @@
   "seePics": [-1, -1, -1, {"k": "gk", "p": [["clk", 4, 30, {"r": 80, "lab": "Omar: 4:30"}]]}, -1]
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "How many grams are in 2 kg?"},
   "goal": "We decide: which is heavier: 900 g or 2 kg?",
   "steps": [
    "1 kg = 1,000 g.",
@@ -387,6 +392,7 @@
   "answer": "56 + 37 = 93."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "How many jumps of 5 minutes go all the way around?"},
   "goal": "We find: 1 hour = ? minutes",
   "steps": [
    "The minute hand goes around once in 1 hour.",
@@ -441,6 +447,7 @@
   "pic": {"fp": "2ti9gx", "first": true, "make": [["Set a clock to 4:00.", {"k": "gk", "p": [["clk", 4, 0, {"r": 88, "lab": "4:00"}]]}], ["Turn the minute hand all the way around: 60 minutes. Now it is 5:00.", {"k": "gk", "p": [["row", ["clk", 4, 0, {"r": 88, "lab": "4:00"}], ["clk", 5, 0, {"r": 88, "lab": "5:00"}]]]}], ["The show lasts 80 minutes. How many more minutes must you turn?", {"k": "bar", "rows": [{"top": "80 minutes", "parts": [[60, "60 = 1 hour", "r"], [20, "?", "y"]]}]}], ["Turn the minute hand 20 more minutes. What time is it?", {"k": "gk", "p": [["row", ["clk", 5, 0, {"r": 88, "lab": "5:00"}], ["clk", 5, 0, {"r": 88, "a": [0, 20], "lab": "?"}]]]}]], "see": [["Draw a time line. Start at 4:00.", {"k": "open", "stops": ["4:00", "", ""], "at": [0, 60, 80], "jumps": []}], ["Jump 60 minutes. That is 1 hour. You land on 5:00.", {"k": "open", "stops": ["4:00", "5:00", ""], "at": [0, 60, 80], "jumps": [[0, 1, "60 min"]]}], ["80 is 60 and 20. Jump 20 more minutes.", {"k": "open", "stops": ["4:00", "5:00", "?"], "at": [0, 60, 80], "jumps": [[0, 1, "60 min"], [1, 2, "20 min"]]}], ["So write the time you land on. Is it 4:80? Circle True or False.", [{"k": "open", "stops": ["4:00", "5:00", "?"], "at": [0, 60, 80], "jumps": [[0, 1, "60 min"], [1, 2, "20 min"]]}, {"k": "gk", "p": [["opt", ["True", "False"], {"per": 2}]]}]]], "write": [{"k": "gk", "p": [["row", ["clk", 4, 0, {"r": 88, "lab": "4:00"}], ["t", "1 hour = 60 minutes", "k", 26]]]}, {"k": "bar", "rows": [{"top": "80 minutes", "parts": [[60, "60 = 1 hour", "r"], [20, "20", "y"]]}]}, {"k": "open", "stops": ["4:00", "5:00", ""], "at": [0, 60, 80], "jumps": [[0, 1, "60 min"]]}, {"k": "open", "stops": ["4:00", "5:00", "?"], "at": [0, 60, 80], "jumps": [[0, 1, "60 min"], [1, 2, "20 min"]]}, [{"k": "open", "stops": ["4:00", "5:00", "5:20"], "at": [0, 60, 80], "jumps": [[0, 1, "60 min"], [1, 2, "20 min"]]}, {"k": "gk", "p": [["opt", ["True", "False"], {"per": 2}]]}]]}
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "How long is it from 4:30 to 5:00?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "From 4:10 to 5:00 is 50 minutes.",

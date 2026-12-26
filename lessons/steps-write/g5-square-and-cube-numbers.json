@@ -95,6 +95,7 @@
   "fill": ["25", "125"]
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "We have 3 rows of 3. How many in all?"},
   "goal": "We decide: is Eman right that 3² = 6?",
   "steps": [
    "3² means 3 × 3, not 3 × 2.",
@@ -239,6 +240,7 @@
   "fill": [">", "="]
  },
  "youdo-4": {
+  "asks": {"n": 5, "1": "What are the first cube numbers?"},
   "goal": "We decide: which are cube numbers?",
   "steps": [
    "A cube number is a number × itself × itself.",
@@ -271,6 +273,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "What is 1 × 1? Does it change when we × 1 again?"},
   "goal": "We decide: what is 1³?",
   "steps": [
    "1³ means 1 × 1 × 1.",
@@ -467,6 +470,7 @@
   "answer": "1,250 × 4 = 5,000."
  },
  "warm-2": {
+  "asks": {"n": 5, "3": "Does 13 have any factors besides 1 and 13?"},
   "goal": "We decide: which number is prime?",
   "steps": [
    "A prime number has exactly 2 factors: 1 and itself.",

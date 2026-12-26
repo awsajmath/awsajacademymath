@@ -1,5 +1,6 @@
 {
  "pre-2": {
+  "asks": {"n": 4, "2": "Which is greater: 5 tenths or 4 tenths?"},
   "goal": "We find: the greater number, 0.5 or 0.45.",
   "steps": [
    "Write 0 in the empty places: 0.50. Now both have 2 decimal places.",
@@ -48,6 +49,7 @@
   "answer": "3.1 = 31 tenths."
  },
  "pre-1": {
+  "asks": {"n": 5, "1": "How many hundredths make 1 one?"},
   "goal": "We decide: 10 hundredths = 1 one, 1 tenth or 1 ten?",
   "steps": [
    "Ring the 10 hundredths. The ring goes to the next column to the left, the tenths.",

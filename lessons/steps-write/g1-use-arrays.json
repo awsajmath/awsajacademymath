@@ -15,6 +15,7 @@
   "answer": "7 + 3 = 10."
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "We have 20. What is one more ten?"},
   "goal": "We find: how much money is 3 coins of 10 dh?",
   "steps": [
    "Each coin is 10 dh.",
@@ -30,6 +31,7 @@
   "answer": "The 3 coins make 30 dirhams."
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "Which is less: 6 tens or 8 tens?"},
   "goal": "We find: the smaller number, 68 or 86.",
   "steps": [
    "Look at the tens.",
@@ -104,6 +106,7 @@
   "fill": ["6"]
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "What do we call a line that goes across?"},
   "goal": "We decide: is it a row or a column?",
   "steps": [
    "Look at the line of objects.",
@@ -305,6 +308,7 @@
   "keep": [-1, -1, -1, -1, {"k": "gk", "p": [["arr", 2, 4, {"s": 0}], ["eq", "2 + 2 + 2 + 2 = {b:8}", 38], ["eq", "4 × 2 = {b:8}", 38]]}]
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "How many eggs are in 2 rows of 3?"},
   "goal": "We find: how many eggs?",
   "steps": [
    "Count the rows: 2.",
@@ -342,6 +346,7 @@
   "keep": [0, {"k": "gk", "p": [["arr", 2, 9, {"s": 1}], ["eq", "9 + 9 = 18", 38]]}, 2, {"k": "gk", "p": [["arr", 2, 9, {"v": 1}], ["trk", ["2", "4", "6", "8", "10", "12", "14", "16", "18"], {"j": "+2"}]]}, {"k": "gk", "p": [["arr", 2, 9, {}], ["eq", "{b:2} × {b:9} = {b:18}", 38], ["eq", "{b:9} × {b:2} = {b:18}", 38]]}]
  },
  "youdo-4": {
+  "asks": {"n": 6, "2": "Which choice means 4 rows of 3?"},
   "goal": "We find: which matches the array?",
   "steps": [
    "Count the rows: 4. Each row has 3.",
@@ -398,6 +403,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Put 4 in each row. How many rows make 12?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 4 counters in a row.",
@@ -448,6 +454,7 @@
   "keep": [{"k": "arr", "r": 3, "c": 6, "as": "dot", "top": "3 rows of 6"}, {"k": "arr", "r": 3, "c": 6, "as": "dot", "hr": [0, 1]}, {"k": "arr", "r": 3, "c": 6, "as": "dot", "rcuts": [1, 2]}, [{"k": "arr", "r": 3, "c": 6, "as": "dot", "rcuts": [1, 2], "h": 150}, {"k": "eq", "rows": ["6 + 6 + 6 = 18", "3 × 6 = 18"], "h": 90}]]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "How much is 3 × 3? Is it 6?"},
   "goal": "We decide: true or false, for each one.",
   "steps": [
    "Check 4 × 2 = 2 × 4. Both are 8. True.",

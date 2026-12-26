@@ -222,6 +222,7 @@
   "answer": "The area is 14 cm²."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 4. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 3,462 rounded to the nearest 1,000.",
   "steps": [
    "Circle the thousands digit: 3.",
@@ -461,6 +462,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Which pairs of numbers multiply to 12?"},
   "goal": "We find: 2 different rectangles with an area of 12 cm².",
   "steps": [
    "The area is 12 cm². Each rectangle needs 12 squares.",
@@ -499,6 +501,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Which pairs of numbers multiply to make 12?"},
   "goal": "We find: 2 different rectangles with an area of 12 cm².",
   "steps": [
    "Area = length × width. Find 2 numbers that multiply to make 12.",

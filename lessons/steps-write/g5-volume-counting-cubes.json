@@ -215,6 +215,7 @@
   "keep": [0, 1, 0, 0, 2, 2]
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "How many cubes are there with the back row?"},
   "goal": "We find: the volume of the solid in cm³.",
   "steps": [
    "Touch each cube once as you count it. Count the back row too.",
@@ -331,6 +332,7 @@
   "fill": ["9"]
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Do hidden cubes fill space? Do we count them?"},
   "goal": "We decide: True or False for each sentence.",
   "steps": [
    "Sentence 1: 1 layer is 3 × 2 = 6. 2 layers: 2 × 6 = 12. True.",

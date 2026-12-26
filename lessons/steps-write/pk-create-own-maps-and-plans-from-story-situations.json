@@ -224,6 +224,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "What is missing?"},
   "goal": "We find: where to draw the park.",
   "steps": [
    "Follow the path to the end.",
@@ -302,6 +303,7 @@
   "note": "This is 1 way. With their own toys, children choose the places and the order. Any path they can tell is right."
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "Where should we draw the line?"},
   "goal": "We find: the way to Grandma's house.",
   "steps": [
    "Find Red Riding Hood.",
@@ -417,6 +419,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M108 120C200 30 420 20 498 118", "r"], ["path", "M108 180C200 270 420 280 498 180", "b"]]}]}
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "What do I pass first, next, last?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a tree first.",

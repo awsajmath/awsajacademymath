@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 4, "1": "Count each side once. How many sides?"},
   "goal": "We find: how many sides the shape has.",
   "steps": [
    "Put a finger on one side. Mark the start.",
@@ -30,6 +31,7 @@
   "answer": "7 + 3 = 10."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which is less: 4 tens or 6 tens?"},
   "goal": "We find: the greater number, 46 or 64.",
   "steps": [
    "Compare the tens: 4 and 6.",
@@ -45,6 +47,7 @@
   "answer": "64 is the greater number."
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "What do 2 groups of 6 make altogether?"},
   "goal": "We find: how many altogether in 2 equal groups of 6.",
   "steps": [
    "Draw 2 circles. These are the 2 groups.",
@@ -62,6 +65,7 @@
   "pic": {"make": [["Put 2 paper plates on the table.", {"k": "gk", "p": [["grp", 2, 6, {"k": "ring", "t": " ", "lab": ["1", "2"]}]]}], ["Put 6 cubes on each plate.", {"k": "gk", "p": [["grp", 2, 6, {"k": "ring"}]]}], ["Count all the cubes.", {"k": "gk", "p": [["grp", 2, 6, {"k": "ring", "lab": ["6", "?"]}]]}]], "see": [["Draw 2 big circles.", {"k": "gk", "p": [["grp", 2, 6, {"k": "ring", "t": " ", "lab": ["1", "2"]}]]}], ["Draw 6 dots in each circle.", {"k": "gk", "p": [["grp", 2, 6, {"k": "ring"}]]}], ["How many dots altogether?", {"k": "gk", "p": [["grp", 2, 6, {"k": "ring", "lab": ["6", "?"]}]]}]], "write": [{"k": "gk", "p": [["grp", 2, 6, {"k": "ring", "t": " ", "lab": ["1", "2"]}]]}, {"k": "gk", "p": [["grp", 2, 6, {"k": "ring"}]]}, {"k": "gk", "p": [["grp", 2, 6, {"k": "ring", "lab": ["6", "?"]}]]}, {"k": "gk", "p": [["grp", 2, 6, {"k": "ring", "lab": ["6", "12"]}], ["eq", "{b:2} equal groups of {b:6}", 34], ["eq", "{b:12} altogether", 34]]}]}
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "There are 4 groups. How many are in each group?"},
   "goal": "We find: how many groups, and how many in each.",
   "steps": [
    "Count the plates: 4. There are 4 equal groups.",
@@ -78,6 +82,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "What do 3 groups of 5 make altogether?"},
   "goal": "We find: the groups, how many in each, and how many altogether.",
   "steps": [
    "Count the plates: 3. There are 3 equal groups.",
@@ -162,6 +167,7 @@
   "fill": ["12", "15"]
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "Which number do you say last?"},
   "goal": "We find: how many counters are on the plate.",
   "steps": [
    "Touch each counter 1 time.",
@@ -185,6 +191,7 @@
   "fill": ["5"]
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Are 4 and 4 the same or different?"},
   "goal": "We decide: do the plates have the same number?",
   "steps": [
    "Count the first plate. There are 4.",
@@ -210,6 +217,7 @@
   "fill": ["4"]
  },
  "ido-0": {
+  "asks": {"n": 3, "2": "The groups have 3, 3, 2 and 3. Are they all the same?"},
   "goal": "We decide: are the groups equal or unequal?",
   "steps": [
    "Equal groups all have the same number.",
@@ -242,6 +250,7 @@
   "fill": ["2", "3", "2"]
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "How many are in each group?"},
   "goal": "We decide: are the groups equal or unequal?",
   "steps": [
    "Some groups are joined. Some are apart.",
@@ -352,6 +361,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 3, "2": "A, B and D have 5. How many does C have?"},
   "goal": "We find: the group that is not equal to the others.",
   "steps": [
    "Count every group.",
@@ -384,6 +394,7 @@
   "fill": ["4", "5"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Each plate is 1 group. How many groups are there?"},
   "goal": "We decide: is Jassim right about 5 equal groups of 2?",
   "steps": [
    "Each plate is 1 group. Count the plates.",
@@ -415,6 +426,7 @@
   "fill": ["2", "5"]
  },
  "youdo-3": {
+  "asks": {"n": 5, "2": "Count the groups in B. Are they the same?"},
   "goal": "We find: all the sets of equal groups.",
   "steps": [
    "Equal groups all have the same number.",
@@ -455,6 +467,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 3, "1": "The top has 8. How many are at the bottom?"},
   "goal": "We decide: do they have the same number altogether?",
   "steps": [
    "Count the top in 2s: 2, 4, 6, 8.",
@@ -486,6 +499,7 @@
   "fill": ["8", "8"]
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "C has 2 groups. Does each group have 4?"},
   "goal": "We find: the picture with 2 equal groups of 4.",
   "steps": [
    "We need 2 groups with 4 in each group.",
@@ -524,6 +538,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "2 groups have 5. How many are in the last group?"},
   "goal": "We decide: are the groups equal?",
   "steps": [
    "Equal groups all have the same number.",
@@ -557,6 +572,7 @@
   "fill": ["4", "4"]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "How many are in the group that is spread out?"},
   "goal": "We decide: are the groups equal or unequal?",
   "steps": [
    "The groups look different. Count to check.",
@@ -588,6 +604,7 @@
   "fill": ["3", "3"]
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "2, 4, then 2 more. How many altogether?"},
   "goal": "We find: how many altogether in 3 equal groups of 2.",
   "steps": [
    "Draw 3 circles. These are the 3 groups.",
@@ -605,6 +622,7 @@
   "keep": [{"k": "gk", "p": [["grp", 3, 2, {"k": "ring", "t": " ", "lab": ["1", "2", "3"]}]]}, {"k": "gk", "p": [["grp", 3, 2, {"k": "ring"}]]}, {"k": "gk", "p": [["grp", 3, 2, {"k": "ring", "lab": ["2", "4", "?"]}]]}, {"k": "gk", "p": [["grp", 3, 2, {"k": "ring", "lab": ["2", "4", "6"]}], ["eq", "{b:3} equal groups of {b:2}", 34], ["eq", "{b:6} altogether", 34]]}]
  },
  "youdo-8": {
+  "asks": {"n": 4, "3": "How many counters are on each plate?"},
   "goal": "We decide: is Hamad right about 5 equal groups of 4?",
   "steps": [
    "Each plate is 1 group. Count the plates.",
@@ -626,6 +644,7 @@
   ]
  },
  "youdo-9": {
+  "asks": {"n": 3, "2": "A, B and C have 4. How many does D have?"},
   "goal": "We find: the group that is not equal to the others.",
   "steps": [
    "Count every group.",
@@ -643,6 +662,7 @@
   "ask": "Which group is not equal to the others? Circle the letter."
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "Count in 4s for 3 groups. Where do we stop?"},
   "goal": "We find: one that works.",
   "steps": [
    "Pick 4 for each group.",
@@ -659,6 +679,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 equal groups of 4 · ? altogether"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 equal groups of 4 · ? altogether"]}], [{"k": "own", "marks": [["paint", "M31.95 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M83.95 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M135.95 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M31.95 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M249.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M301.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M353.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M249.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M466.61 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "b"], ["paint", "M518.61 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "b"], ["paint", "M570.61 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "b"], ["paint", "M466.61 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "b"]]}, {"k": "eq", "rows": ["3 equal groups of 4 · ? altogether"]}], [{"k": "own", "marks": [["paint", "M31.95 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M83.95 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M135.95 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M31.95 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M249.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M301.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M353.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M249.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M466.61 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "b"], ["paint", "M518.61 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "b"], ["paint", "M570.61 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "b"], ["paint", "M466.61 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "b"], ["t", 102.9, 152.7, "4", "k", 30], ["t", 319.6, 152.7, "8", "k", 30], ["t", 536.2, 152.7, "12", "k", 30]]}, {"k": "eq", "rows": ["3 equal groups of 4 · ? altogether"]}], [{"k": "own", "marks": [["paint", "M31.95 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M83.95 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M135.95 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M31.95 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M249.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M301.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M353.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M249.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M466.61 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "b"], ["paint", "M518.61 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "b"], ["paint", "M570.61 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "b"], ["paint", "M466.61 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "b"]]}, {"k": "eq", "rows": ["3 equal groups of 4 · 12 altogether"]}]]}
  },
  "youdo-11": {
+  "asks": {"n": 4, "2": "Move 1 dot to another group. What are the groups now?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Share 9 dots into 3 groups: 3, 3, 3.",

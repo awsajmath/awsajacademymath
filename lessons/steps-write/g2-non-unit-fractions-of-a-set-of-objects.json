@@ -297,6 +297,7 @@
   "answer": "2/5 of 25 = 10."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Start at 50. How do we count on with the other coins?"},
   "goal": "We find: the total of 50 dh, 25 dh, 10 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 50 dh.",
@@ -342,6 +343,7 @@
   "answer": "12 ÷ 4 = 3."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "Look at the short hand. Which hour has it gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30.",
@@ -375,6 +377,7 @@
   "answer": "45 + 32 = 77."
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Share 15 into 3 equal parts. How many are in 1 part?"},
   "goal": "We find: 1/3 of 15 = ?",
   "steps": [
    "1/3 means 3 equal parts. Take 1 part.",
@@ -391,6 +394,7 @@
   "keep": [{"k": "gk", "p": [["bar", [["", [[5, "1/3", "o"], [5, "1/3", "k"], [5, "1/3", "k"]]]], {"top": "15"}]]}, {"k": "gk", "p": [["grp", 3, 5, {}], ["eq", "15 ÷ 3 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["", [[5, "5", "o"], [5, "", "k"], [5, "", "k"]]]], {"top": "15"}], ["eq", "1/3 of 15 = {b:5}", 38], ["opt", ["3", ["5", "now"], "12"], {}]]}]
  },
  "pre-2": {
+  "asks": {"n": 4, "1": "Where is the denominator: over or under the line?"},
   "goal": "We find: the denominator of 3/4.",
   "steps": [
    "The denominator is under the line.",

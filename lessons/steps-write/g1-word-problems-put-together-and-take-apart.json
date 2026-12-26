@@ -365,6 +365,7 @@
   ]
  },
  "ido-2": {
+  "asks": {"n": 4, "3": "Pick 3 for the first part. What is the other part?"},
   "goal": "We find: 2 parts that make 10.",
   "steps": [
    "The whole is 10.",
@@ -883,6 +884,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "We picked the first part. How do we find the other part?"},
   "goal": "We find: 2 parts that make 8.",
   "steps": [
    "The whole is 8.",
@@ -1891,6 +1893,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "How many more make 11?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Pick a number for the box: 6.",
@@ -2410,6 +2413,7 @@
   ]
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "14 is the whole. Can the girls be more than 14?"},
   "goal": "We decide: is Hamad right?",
   "steps": [
    "The whole is 14. One part is 5.",
@@ -2656,6 +2660,7 @@
   ]
  },
  "youdo-8": {
+  "asks": {"n": 4, "3": "Put 4 shells in one jar. How many in the other jar?"},
   "goal": "We find: 2 parts that make 13.",
   "steps": [
    "The whole is 13.",

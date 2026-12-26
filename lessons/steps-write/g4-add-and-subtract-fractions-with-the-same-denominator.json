@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 4, "1": "Count the shaded parts. How many fifths are there?"},
   "goal": "We find: how many fifths are shaded.",
   "steps": [
    "Count all the equal parts: 5. Each part is 1 fifth.",
@@ -220,6 +221,7 @@
   "answer": "23 × 4 = 92."
  },
  "warm-1": {
+  "asks": {"n": 5, "3": "Which bar has fewer shaded parts?"},
   "goal": "We decide: <, > or = to compare 7/4 and 9/4.",
   "steps": [
    "Draw 2 bars the same length, 3 wholes long, each whole in 4 parts.",

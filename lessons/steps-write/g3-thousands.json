@@ -93,6 +93,7 @@
   "answer": "The missing numbers are 4,000 and 5,000."
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "How many strips of 1 ten make 1 hundred?"},
   "goal": "We find: how many tens make 100.",
   "steps": [
    "Split 1 hundred into tens. Each strip is 1 ten.",
@@ -151,6 +152,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "How many hundreds are in each thousand?"},
   "goal": "We find: how many hundreds are in 7,000.",
   "steps": [
    "7,000 is 7 thousands.",
@@ -184,6 +186,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "How many hundreds are the same as 1 thousand?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Start with 3 thousands. That is 3,000.",
@@ -215,6 +218,7 @@
   "answer": "6 × 8 = 48."
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40.",
@@ -285,6 +289,7 @@
   "answer": "The missing numbers are 5,000 and 4,000."
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Picture B has 4 thousand cubes. What number does it show?"},
   "goal": "We decide: which pictures show 4,000?",
   "steps": [
    "A: 4 hundreds = 400.",
@@ -389,6 +394,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "How can we make thousands from 50 hundreds?"},
   "goal": "We find: the hundreds in 6,000 and 8,000, and the number for 50 hundreds.",
   "steps": [
    "6,000 is 6 thousands. Each thousand is 10 hundreds. Count in 10s.",
@@ -475,6 +481,7 @@
   "fill": ["3"]
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Picture B has 3 thousand cubes. What number does it show?"},
   "goal": "We decide: which pictures show 3,000?",
   "steps": [
    "A: 3 hundreds = 300.",

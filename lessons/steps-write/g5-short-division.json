@@ -345,6 +345,7 @@
   "mid": {"4": ["9"]}
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 5. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4,562,318 rounded to the nearest million.",
   "steps": [
    "Circle the millions digit: 4.",

@@ -94,6 +94,7 @@
   "answer": "2 × 4 = 8."
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Count in 5s, 3 times. Where do we stop?"},
   "goal": "We find: 3 groups of 5 and 3 × 5.",
   "steps": [
    "3 groups of 5 and 3 × 5 mean the same.",
@@ -109,6 +110,7 @@
   "answer": "3 groups of 5 = 15. 3 × 5 = 15."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Are the 2 totals the same or different?"},
   "goal": "We decide: <, > or = for 2 × 3 and 3 × 2.",
   "steps": [
    "Find 2 × 3: 3, 6. It is 6.",
@@ -162,6 +164,7 @@
   "seePics": [-1, [{"k": "grp", "n": 5, "each": 3, "as": "dot", "c": "b", "names": ["3", "6", "9", "12", " "]}, {"k": "eq", "rows": ["3, 6, 9, 12, ?"]}], [{"k": "grp", "n": 5, "each": 3, "as": "dot", "c": "b", "names": ["3", "6", "9", "12", " "]}, {"k": "eq", "rows": ["5 groups of 3", "5 × 3 = ?"], "size": 32}]]
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "How many rows of 5 make 15?"},
   "boxes": [
    "3",
    "5"
@@ -202,6 +205,7 @@
   "seePics": [-1, [{"k": "grp", "n": 2, "each": 6, "as": "dot", "c": "o", "names": ["6", " "]}, {"k": "eq", "rows": ["6, ?"]}], [{"k": "grp", "n": 2, "each": 6, "as": "dot", "c": "o", "names": ["6", " "]}, {"k": "eq", "rows": ["2 groups of 6", "2 × 6 = ?"], "size": 32}]]
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "How do we write 9 groups of 1 with ×?"},
   "goal": "We find: the multiplication for the groups.",
   "steps": [
    "Count the groups: 9.",
@@ -277,6 +281,7 @@
   "seePics": [-1, [{"k": "grp", "n": 5, "each": 2, "as": "dot", "c": "b", "names": ["2", "4", "6", "8", " "]}, {"k": "eq", "rows": ["2, 4, 6, 8, ?"]}], [{"k": "grp", "n": 5, "each": 2, "as": "dot", "c": "b", "names": ["2", "4", "6", "8", " "]}, {"k": "eq", "rows": ["5 × 2 = ?"]}]]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "How many are in 1 group?"},
   "goal": "We find: how many groups, and how many in each group.",
   "steps": [
    "Count the groups: 3.",
@@ -293,6 +298,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "How many groups? How many in each group?"},
   "goal": "We find: 3 + 3 + 3 + 3 with ×.",
   "steps": [
    "Count the 3s: there are 4 of them.",
@@ -307,6 +313,7 @@
   "answer": "3 + 3 + 3 + 3 = 4 × 3."
  },
  "pre-1": {
+  "asks": {"n": 4, "1": "What does 2 × 3 show?"},
   "goal": "We decide: what × means.",
   "steps": [
    "2 × 3 shows 2 groups with 3 in each.",
@@ -321,6 +328,7 @@
   "answer": "× means groups of."
  },
  "youdo-6": {
+  "asks": {"n": 3, "1": "Turn the 2 rows of 5. What rows do we see?"},
   "boxes": ["2", "5", "5", "2"],
   "goal": "We find: 2 multiplications that make 10.",
   "steps": [
@@ -354,6 +362,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 × 5 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 × 5 = ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["3 × 5 = 15", "4 × 5 = 20"]}]]}
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "10 is more than 5. Which coin is more than 10?"},
   "goal": "We find: the coin worth the most.",
   "steps": [
    "Read each coin: 5 dh, 25 dh, 10 dh.",
@@ -378,6 +387,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "How many groups of 4 make 12?"},
   "boxes": ["3", "4"],
   "goal": "We find: a multiplication that makes 12.",
   "steps": [
@@ -396,6 +406,7 @@
   "keep": [{"k": "gk", "p": [["cu", [[12, "r"]], {"per": 13}], ["eq", "? × ? = 12", 38]]}, {"k": "gk", "p": [["grp", 3, 4, {"k": "ring"}], ["eq", "? × ? = 12", 38]]}, {"k": "gk", "p": [["grp", 3, 4, {"k": "ring", "lab": ["1", "2", "3"]}], ["eq", "? × 4 = 12", 38]]}, {"k": "gk", "p": [["grp", 3, 4, {"k": "ring", "lab": ["1", "2", "3"]}], ["eq", "{b:3} × {b:4} = 12", 38]]}]
  },
  "youdo-8": {
+  "asks": {"n": 4, "3": "How do we write 7 groups of 1 with ×?"},
   "goal": "We find: the multiplication for the groups.",
   "steps": [
    "Count the groups: 7.",

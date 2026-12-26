@@ -44,6 +44,7 @@
   "answer": "3 × 4 = 12."
  },
  "pre-0": {
+  "asks": {"n": 5, "1": "Which number does the short hand point to?"},
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to 12. That means o’clock.",
@@ -61,6 +62,7 @@
   "answer": "The time is 4 o’clock. Circle 4 o’clock."
  },
  "pre-1": {
+  "asks": {"n": 5, "1": "The short hand is between 2 numbers. Which number has it passed?"},
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way around: half past.",
@@ -78,6 +80,7 @@
   "answer": "The time is half past 2. Circle half past 2."
  },
  "ido-2": {
+  "asks": {"n": 3, "1": "Which hand shows the hour? What number is it on?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to XII (12). That means o’clock.",
@@ -93,6 +96,7 @@
   "answer": "The time is 3 o’clock."
  },
  "wedo-3": {
+  "asks": {"n": 5, "1": "Which number has the short hand gone past?"},
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to VI (6). It has gone half way around: half past.",
@@ -110,6 +114,7 @@
   "answer": "The time is half past 7. Circle half past 7."
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "What number does the short hand point to?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to XII (12). That means o’clock.",
@@ -125,6 +130,7 @@
   "answer": "The time is 9 o’clock."
  },
  "youdo-5": {
+  "asks": {"n": 5, "1": "Has the short hand gone past XI or past XII?"},
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to VI (6). It has gone half way around: half past.",
@@ -174,6 +180,7 @@
   "answer": "56 + 37 = 93."
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "In XI, I is after X. Do we add or take away?"},
   "goal": "We find: IX and XI.",
   "steps": [
    "IX: I is before X. Take away: 10 − 1.",
@@ -192,6 +199,7 @@
   "keep": [[{"k": "rom", "s": "IX", "vals": true}, {"k": "eq", "rows": ["10 − 1"]}], [{"k": "rom", "s": "XI", "vals": true}, {"k": "eq", "rows": ["10 + 1"]}], {"k": "eq", "rows": ["IX = 10 − 1 = ?", "XI = 10 + 1 = ?"]}, [{"k": "eq", "rows": ["10 − 1 = 9", "10 + 1 = 11"]}, {"k": "gk", "p": [["eq", "IX = {b:9}     XI = {b:11}", 38]]}]]
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "6 is 5 + 1. Does the smaller letter go first or after?"},
   "goal": "We find: 4 and 6 in Roman numerals.",
   "steps": [
    "4 is 5 − 1. To take away, write the smaller letter first.",
@@ -244,6 +252,7 @@
   "seePics": [-1, {"k": "eq", "rows": ["5 + 1 + 1 + 1 = ?"]}, {"k": "eq", "rows": ["VIII = ?"]}]
  },
  "youdo-3": {
+  "asks": {"n": 5, "1": "6 is 5 + 1. Does the smaller letter go first or after?"},
   "goal": "We find: 4, 6 and 11 in Roman numerals.",
   "steps": [
    "4 is 5 − 1. To take away, write the smaller letter first.",
@@ -306,6 +315,7 @@
   "seePics": [-1, -1, -1, -1, {"k": "tab", "rows": [["VII", "5 + 1 + 1", "?"], ["VIII", "5 + 1 + 1 + 1", "?"], ["IX", "10 − 1", "?"], ["X", "10", "?"], ["XI", "10 + 1", "?"], ["XII", "10 + 1 + 1", "?"]], "head": ["Roman", "values", "number"]}, {"k": "tab", "rows": [["VII", "VIII", "IX", "X", "XI", "XII"], ["?", "?", "?", "?", "?", "?"]]}]
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "I is 1. How do we write 2 and 3 with I?"},
   "goal": "We find: 2, 3 and 10 in Roman numerals.",
   "steps": [
    "2 is 1 + 1.",
@@ -356,6 +366,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["opt", ["IX", "XI"], {}], ["eq", "IX = 10 − 1 = {b:9}", 30]]}]
  },
  "youdo-6": {
+  "asks": {"n": 5, "3": "How can we use I and V to show 4?"},
   "goal": "We decide: is IIII the way to write 4?",
   "steps": [
    "I can repeat only 3 times: I, II, III.",
@@ -400,6 +411,7 @@
   "fill": ["85"]
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Where do we put I to take 1 away from V?"},
   "goal": "We find: the missing Roman numerals.",
   "steps": [
    "Count the boxes in order. The empty boxes are 4 and 6.",
@@ -434,6 +446,7 @@
   "fill": ["IV", "VI"]
  },
  "youdo-8": {
+  "asks": {"n": 5, "2": "Can it be 10 o’clock? How do you know?"},
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to VI (6). It has gone half way round: half past.",
@@ -451,6 +464,7 @@
   "answer": "The time is half past 10. Circle half past 10."
  },
  "youdo-9": {
+  "asks": {"n": 5, "2": "IX is 9. What number do we get with I after X?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Use I and I: II is 2.",

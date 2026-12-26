@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 3,845 rounded to the nearest 1,000.",
   "steps": [
    "Circle the thousands digit: 3.",
@@ -18,6 +19,7 @@
   "answer": "3,845 rounds to 4,000."
  },
  "pre-1": {
+  "asks": {"n": 6, "2": "Look at 4. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 3,845 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 8.",
@@ -88,6 +90,7 @@
   "fill": ["12,000"]
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "How far is each estimate from 12,091?"},
   "goal": "We decide: which estimate is closer to 12,091?",
   "steps": [
    "To the nearest 100: 4,616 → 4,600. 7,475 → 7,500.",
@@ -418,6 +421,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["5,?20 + 2,100"]}]], "write": [{"k": "eq", "rows": ["5,?20 + 2,100"]}, {"k": "eq", "rows": ["5,?20 + 2,100"]}, {"k": "eq", "rows": ["5,?20 + 2,100"]}, {"k": "eq", "rows": ["5,?20 + 2,100"]}]}
  },
  "warm-1": {
+  "asks": {"n": 6, "3": "Do we say 14 when we count in 3s?"},
   "goal": "We decide: which numbers are multiples of 3?",
   "steps": [
    "Count in 3s: 3, 6, 9, 12, 15, 18.",
@@ -499,6 +503,7 @@
   }
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "What time is 10 minutes after 3:50?"},
   "goal": "We find: the time 15 minutes after 3:50.",
   "steps": [
    "Cut 15 minutes into 10 minutes and 5 minutes.",

@@ -18,6 +18,7 @@
   "answer": "14 − 6 = 8."
  },
  "warm-1": {
+  "asks": {"n": 11, "2": "We have 200. What number comes next when we count tens?"},
   "goal": "We find: the number for 2 hundreds, 5 tens, 3 ones.",
   "steps": [
    "Hundreds: 2. Tens: 5. Ones: 3.",
@@ -48,6 +49,7 @@
   "answer": "The money is 28 dirhams."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "What number does the short hand point to?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 12. That means o’clock.",
@@ -338,6 +340,7 @@
   "answer": "3 × 10 = 30 and 10 × 3 = 30."
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "Does 4 × 4 match the array? Why?"},
   "goal": "We decide: which cards match the array? We circle them.",
   "steps": [
    "5 + 5 + 5 + 5 and 4 × 5 show 4 rows of 5. They match.",
@@ -432,6 +435,7 @@
   "keep": [{"k": "arr", "r": 4, "c": 10, "as": "dot", "top": "4 rows of 10"}, {"k": "gk", "p": [["arr", 4, 10, {"lab": 1}]]}, {"k": "arr", "r": 4, "c": 10, "as": "dot", "rcuts": [1, 2, 3], "top": "4 × 10"}, {"k": "arr", "r": 4, "c": 10, "as": "dot", "cuts": [1, 2, 3, 4, 5, 6, 7, 8, 9], "top": "10 columns of 4"}, [{"k": "arr", "r": 4, "c": 10, "as": "dot", "h": 150}, {"k": "eq", "rows": ["4 × 10 = 40", "10 × 4 = 40"], "h": 90}]]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Look at each row. Which row is different?"},
   "goal": "We decide: what mistake did Badr make with 5 × 5 = 24?",
   "steps": [
    "An array needs equal rows.",
@@ -462,6 +466,7 @@
   "answer": "5 + 5 + 5 = 15."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "Which way do the counters go?"},
   "goal": "We decide: is it a row or a column?",
   "steps": [
    "A row goes across.",
@@ -487,6 +492,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "Can we make 4 rows of 4 with 14 counters?"},
   "goal": "We decide: can 14 counters make 4 equal rows?",
   "steps": [
    "4 rows of 3 is 12. 2 counters are left over.",
@@ -524,6 +530,7 @@
   "box": ["2", "7"]
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "5 rows of 2 is too few. What about 5 rows of 3?"},
   "goal": "We decide: can 12 counters make 5 equal rows?",
   "steps": [
    "5 rows of 2 is 10. That is too few.",
@@ -557,6 +564,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Look at each row. Which row is different?"},
   "goal": "We decide: what mistake did Hamad make with 3 × 7 = 20?",
   "steps": [
    "An array needs equal rows.",

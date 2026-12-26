@@ -405,6 +405,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M148.48 186L195.52 186L187.99 242L156.01 242z", "b"], ["ring", 224, 58, 218, 192, "r"]]}]}
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How do we draw a bigger cup?"},
   "goal": "We find: one that works.",
   "steps": [
    "Look at the cup in the middle.",

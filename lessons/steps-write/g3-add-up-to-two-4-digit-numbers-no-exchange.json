@@ -349,6 +349,7 @@
   "answer": "XIV = 14."
  },
  "warm-3": {
+  "asks": {"n": 4, "2": "The minute hand starts at 3. Where does it stop?"},
   "goal": "We find: 30 minutes after 4:15.",
   "steps": [
    "Start at 4:15.",
@@ -364,6 +365,7 @@
   "answer": "30 minutes after 4:15 is 4:45."
  },
  "pre-1": {
+  "asks": {"n": 4, "3": "What place comes after ones and tens?"},
   "goal": "We find: the 5 in 2,532 is in which place?",
   "steps": [
    "Start at the right. 2 is in the ones.",

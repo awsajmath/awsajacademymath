@@ -32,6 +32,7 @@
   "answer": "52 − 17 = 35."
  },
  "warm-0": {
+  "asks": {"n": 6, "2": "Look at 4. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 74 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 7.",
@@ -346,6 +347,7 @@
   "answer": "837 − 659 = 178."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Which column is the 4 in?"},
   "goal": "We find: the value of the 4 in 347.",
   "steps": [
    "Find the 4 in 347.",

@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 4, "2": "At how many vertices does the paper corner fit?"},
   "goal": "We find: how many right angles a rectangle has.",
   "steps": [
    "Find the 4 vertices of the rectangle.",
@@ -31,6 +32,7 @@
   "answer": "3 m = 300 cm."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Which has more hundreds: 96,211 or 96,121?"},
   "goal": "We find: the greatest number.",
   "steps": [
    "The ten thousands are the same. Compare the thousands: 6, 6 and 2.",
@@ -46,6 +48,7 @@
   "answer": "96,211 is the greatest number."
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "Which is the first column that is different?"},
   "goal": "We find: <, > or = for 247,612 and 247,162.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -63,6 +66,7 @@
   "answer": "247,612 > 247,162."
  },
  "wedo-0": {
+  "asks": {"n": 5, "4": "Which number has more ten thousands?"},
   "goal": "We find: <, > or = for 4,682,150 and 4,627,903.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -80,6 +84,7 @@
   "answer": "4,682,150 > 4,627,903."
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "How many millions does 399,875 have?"},
   "goal": "We find: <, > or = for 3,218,000 and 399,875.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -96,6 +101,7 @@
   "answer": "3,218,000 > 399,875."
  },
  "youdo-0": {
+  "asks": {"n": 5, "3": "Which is greater: 6 thousands or 5 thousands?"},
   "goal": "We find: <, > or = for 726,189 and 725,189.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -113,6 +119,7 @@
   "answer": "726,189 > 725,189."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Which has fewer ten thousands: A or C?"},
   "goal": "We find: the letters in order from smallest to greatest.",
   "steps": [
    "Count the digits: B and D have 6. A and C have 7.",
@@ -137,6 +144,7 @@
   ]
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "Is any column different?"},
   "goal": "We find: <, > or = for 4,597,093 and 4,597,093.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -152,6 +160,7 @@
   "answer": "4,597,093 = 4,597,093."
  },
  "exit-0": {
+  "asks": {"n": 5, "2": "Which is the first column that is different?"},
   "goal": "We find: <, > or = for 3,218,000 and 3,281,000.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -171,6 +180,7 @@
   "keep": [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["", "3,218,000"], ["", "3,281,000"]], "same": true}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["", "3,218,000"], ["", "3,281,000"]], "same": true, "hl": [0, 1]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["", "3,218,000"], ["", "3,281,000"]], "same": true, "hl": [2]}, [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["", "3,218,000"], ["", "3,281,000"]], "same": true, "hl": [2]}, {"k": "gk", "p": [["eq", "1 ten thousand < 8 ten thousands", 30]]}], [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["", "3,218,000"], ["", "3,281,000"]], "same": true, "hl": [2], "h": 230}, {"k": "gk", "p": [["eq", "3,218,000 {b:<} 3,281,000", 38]]}]]
  },
  "youdo-4": {
+  "asks": {"n": 6, "2": "In which column is 2,500,001 different from 2,500,000?"},
   "goal": "We find: all the numbers greater than 2,500,000.",
   "steps": [
    "Line up each number under 2,500,000. Start at the left.",
@@ -189,6 +199,7 @@
   "answer": "2,500,001 and 3,000,000."
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "Which has fewer ten thousands: 1,010,101 or 1,001,110?"},
   "goal": "We find: the smallest number.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -219,6 +230,7 @@
   "answer": "7 × 9 = 63."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "How many hundred thousands does each number have?"},
   "goal": "We find: <, > or = for 73,421 and 132,812.",
   "steps": [
    "Laith compared the first digits. Line up the ones instead.",
@@ -250,6 +262,7 @@
   }
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "Which is the first different column in A and D?"},
   "goal": "We find: the letters in order from greatest to smallest.",
   "steps": [
    "B is 987,654. It has 6 digits: the smallest.",
@@ -284,6 +297,7 @@
   "box": ["C", "D", "A", "B"]
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Must the missing digit be more or less than 7?"},
   "goal": "We find: a digit that makes 127,345 > 12?,345 true.",
   "steps": [
    "Hundred thousands and ten thousands: the same.",
@@ -322,6 +336,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Which mountain has more hundreds: A or C?"},
   "goal": "We find: the mountains in order from tallest to shortest.",
   "steps": [
    "Tallest means the greatest number.",
@@ -386,6 +401,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 5, "1": "Which 2 numbers have fewer digits?"},
   "goal": "We find: the letters in order from smallest to greatest.",
   "steps": [
    "Count the digits in each number.",
@@ -405,6 +421,7 @@
   "keep": [{"k": "own"}, {"k": "own", "marks": [["ring", 297, 2, 276, 84], ["ring", 883, 2, 276, 84], ["t", 435, 205, "", "b", 10]]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["B", "342,110"], ["D", "432,110"]], "same": true, "hl": ["HTh"]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["A", "3,402,110"], ["C", "3,420,011"]], "same": true, "hl": ["TTh"]}, [{"k": "own", "marks": [["t", 368.4, 152, "B", "b", 44], ["t", 510.4, 152, "D", "b", 44], ["t", 652.4, 152, "A", "b", 44], ["t", 794.4, 152, "C", "b", 44]]}, {"k": "gk", "p": [["eq", "342,110 < 432,110", 32], ["eq", "3,402,110 < 3,420,011", 32]]}]]
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "Which is less: 1 hundred or 2 hundreds?"},
   "goal": "We find: <, > or = for 96,121 and 96,211.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -422,6 +439,7 @@
   "answer": "96,121 < 96,211."
  },
  "youdo-6": {
+  "asks": {"n": 4, "3": "Do the numbers get greater or smaller?"},
   "goal": "We decide: is Mona right that 45,000, 405,000, 450,000, 4,500,000 is descending?",
   "steps": [
    "45,000 has 5 digits. It is the smallest.",
@@ -454,6 +472,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Must the missing digit be more or less than 6?"},
   "goal": "We find: all the digits that make 5,?48,000 > 5,648,000 true.",
   "steps": [
    "Millions: 5 and 5. The same.",
@@ -510,6 +529,7 @@
   "answer": "8,113 + 3,926 = 12,039."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which is the first column that is different?"},
   "goal": "We find: < or > for 45,312 and 45,321.",
   "steps": [
    "Ten thousands, thousands and hundreds are the same.",
@@ -533,6 +553,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 4, "3": "What is the seventh column from the right?"},
   "goal": "We find: the column of the 7 in 7,021,340.",
   "steps": [
    "Count the digits: there are 7 digits.",
@@ -558,6 +579,7 @@
   "fill": ["M"]
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Which digit can come next to make it more than 4,500,000?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "The millions digit must be 4.",

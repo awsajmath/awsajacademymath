@@ -48,6 +48,7 @@
   "answer": "Half of 12 is 6."
  },
  "pre-1": {
+  "asks": {"n": 2, "1": "12 is less than 24. Which is heavier?"},
   "goal": "We decide: which is heavier: 12 g or 24 g?",
   "steps": [
    "Compare the tens: 1 and 2. 12 is less than 24.",
@@ -342,6 +343,7 @@
   "answer": "5 in each group."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How do we find 5 kg more than 12 kg?"},
   "goal": "We find: 12 + 5 = ?",
   "steps": [
    "The second bag is 5 kg more than 12 kg.",
@@ -429,6 +431,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "20 is not enough. What number can we try next?"},
   "goal": "We find: the mass of 1 part of the bar.",
   "steps": [
    "The whole bar is 40 g.",

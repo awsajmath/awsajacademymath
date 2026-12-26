@@ -466,6 +466,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M58 100C62 32 116 14 166 24C158 80 116 116 58 100z", "g"], ["line", 48, 110, 130, 48, "k"], ["paint", "M478 100C482 32 536 14 586 24C578 80 536 116 478 100z", "g"], ["line", 468, 110, 550, 48, "k"], ["paint", "M268 230C272 162 326 144 376 154C368 210 326 246 268 230z", "g"], ["line", 258, 240, 340, 178, "k"]]}]}
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "What is not a leaf?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a green leaf and a red leaf.",

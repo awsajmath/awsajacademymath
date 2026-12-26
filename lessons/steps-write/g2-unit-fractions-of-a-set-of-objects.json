@@ -401,6 +401,7 @@
   "keep": [{"k": "gk", "p": [["nl", 35, 85, 10, {"j": [[45, 55, "+10", 1], [55, 65, "+10", 1], [65, 75, "+10", 1]], "m": {"45": "r", "75": "?"}, "l": []}], ["eq", "4 tens + 3 tens = 7 tens", 30]]}, {"k": "gk", "p": [["b10", 0, 4, 5, {"a": [0, 3, 0]}], ["eq", "{r:5} ones stay", 30]]}, {"k": "gk", "p": [["nl", 35, 85, 10, {"j": [[45, 55, "+10", 0], [55, 65, "+10", 0], [65, 75, "+10", 0]], "m": {"45": "r", "75": "b"}, "l": []}], ["eq", "45 + 30 = {b:75}", 38]]}]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "What does the word “fourths” tell us?"},
   "goal": "We find: how many equal parts are in the whole.",
   "steps": [
    "1 fourth is 1 of the equal parts.",
