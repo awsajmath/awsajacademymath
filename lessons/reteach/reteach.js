@@ -32,7 +32,7 @@
   }
   async function load() {
     const m = /^lessons\/tests\/([^/]+)\/([^/]+)\.pdf$/.exec(paper); if (!m) throw new Error('No test was named.');
-    const [d, page, H] = await Promise.all([json(`lessons/tests/${m[1]}/items.json`), text(`lessons/tests/${m[1]}/${m[2]}-key.html`).catch(() => ''), json(`lessons/tests/help/${m[1]}.json`)]);
+    const [d, page, H] = await Promise.all([json(`lessons/tests/${m[1]}/items.json`), text(`lessons/tests/${m[1]}/${m[2]}.html`), json(`lessons/tests/help/${m[1]}.json`)]);
     const doc = new DOMParser().parseFromString(page, 'text/html'), cells = [...doc.querySelectorAll('.cell[data-q]')];
     const F = formOf(d), items = F.items;
     S.css = [...doc.querySelectorAll('style')].map(s => s.textContent.replace(/@font-face\s*{[^}]*}/g, '')).join('\n');
@@ -96,7 +96,7 @@
   function ask(el, q) {
     const c = el.cloneNode(true); c.querySelectorAll('button,script,.ps-ink').forEach(x => x.remove());
     // a number that is not in the question (2 lines run together, 15 and 7 as 157): the question's own words instead
-    const nums = t => (String(t).replace(/(\d),(?=\d{3})/g, '$1').match(/\d+/g) || []), own = new Set(nums(plain(q.prompt + ' ' + q.cell.replace(/>/g, '> '))));
+    const nums = t => (String(t).replace(/(\d),(?=\d{3})/g, '$1').match(/\d+/g) || []), own = new Set(nums(plain(q.prompt + ' ' + JSON.stringify(q.it.answer || '') + ' ' + q.cell.replace(/>/g, '> '))));
     if ([...c.querySelectorAll('.ps-r-given')].some(b => nums(b.textContent).some(n => !own.has(n)))) return '';
     // no box and no choice to mark, or a box that holds 2 answers: the question's own words say it better
     const box = [...c.querySelectorAll('.jbox')];

@@ -2,6 +2,7 @@
 /* The reteach page (lessons/reteach/) made for every question of an assessment, Tim 27 Dec 2026.
    node reteach_test.js [port]                     one paper of each kind, and the buttons: tap, key, new problems, on the board
    ALL=1 [PART=1/4] node reteach_test.js [port]    papers that hold every different question once (4 parts side by side)
+   Run it on the packed copy too, the one that is published (publish.py --stage DIR --compress): it leaves some files out.
    PAPERS=quiz-g3-standard/w06.pdf,... SHOTS=dir   only these papers; pictures of their pages
    WORDS=file                                      writes each question's words and steps there, to read
    For each question: its Show me gave the picture and steps, 2 different new problems, everything inside its box, words big enough.
@@ -30,6 +31,7 @@ if (process.env.PART) { const [a, n] = process.env.PART.split('/').map(Number); 
 function look() {   // runs in the page
   const S = window.AwsajReteach, out = { n: S.on.size, bad: [], small: [], ask: S.qs.map(q => q.n + ' | ' + q.prompt + ' | ' + (q.ask || '').replace(/<[^>]*>/g, '') + ' | ' + (q.steps || []).join(' / ')) };
   const plain = h => { const d = document.createElement('div'); d.innerHTML = h; return d.textContent + (d.querySelector('svg') || {}).outerHTML; };
+  if (S.qs.length !== S.on.size) out.bad.push('the page has ' + S.qs.length + ' of ' + S.on.size + ' questions');
   for (const q of S.qs) {
     const say = m => out.bad.push(q.n + ': ' + m), B = document.querySelector(`.rt-b[data-n="${q.n}"]`);
     if (!B) { say('not on the page'); continue; }
