@@ -54,7 +54,9 @@ PATH_PER = 2                       # questions per pathway lesson
 DNAME = {'CC': 'Counting and cardinality', 'OA': 'Operations and algebraic thinking', 'NBT': 'Number and operations in base ten',
          'NF': 'Fractions', 'MD': 'Measurement and data', 'G': 'Geometry', 'E': 'Enrichment'}
 WORD_FIX = [(r'\blots of\b', 'groups of'), (r'\bLots of\b', 'Groups of'), (r'\bhopped\b', 'jumped'), (r'\bhopping\b', 'jumping'),
-            (r'\bhops\b', 'jumps'), (r'\bhop\b', 'jump'), (r'\bHops\b', 'Jumps'), (r'\bHop\b', 'Jump')]
+            (r'\bhops\b', 'jumps'), (r'\bhop\b', 'jump'), (r'\bHops\b', 'Jumps'), (r'\bHop\b', 'Jump'),
+            (r'\bpictogram(s?)\b', r'picture graph\1'), (r'\bPictogram(s?)\b', r'Picture graph\1'),
+            (r'\bcuboid(s?)\b', r'rectangular prism\1'), (r'\bCuboid(s?)\b', r'Rectangular prism\1')]
 NOT_STUDENT = re.compile(r'\b(test|tests|intervention|reteach|TA)\b|\blots of\b|\bhops?\b|—', re.I)
 SALT = 'weekly|'
 
@@ -326,12 +328,14 @@ def take(Q, le, in_quiz):
     return None
 
 
+def us(v):
+    for a, b in WORD_FIX: v = re.sub(a, b, v)
+    return v
+
+
 def fix_words(it):
-    for key in ('prompt', 'work', 'a', 'svg', 'answer', 'answer_full', 'form_prompt', 'form_answer', 'read_aloud'):
-        v = it.get(key)
-        if isinstance(v, str):
-            for a, b in WORD_FIX: v = re.sub(a, b, v)
-            it[key] = v
+    for key in ('prompt', 'work', 'a', 'svg', 'answer', 'answer_full', 'form_prompt', 'form_answer', 'read_aloud', 'lesson_title'):
+        if isinstance(it.get(key), str): it[key] = us(it[key])
     it['accept'] = [re.sub(r'\bhops?\b', 'jumps', a) for a in it.get('accept') or []]
     it['form_accept'] = [re.sub(r'\bhops?\b', 'jumps', a) for a in it.get('form_accept') or []]
     return it
@@ -389,23 +393,62 @@ def why_out(le):
     return 'None of its lesson problems works as a written quiz question.'
 
 
+def printed(folder):
+    """{week: [(section, lesson id, words and answer, problem label)]} of the quizzes on disk (--keep)."""
+    p = os.path.join(OUT, folder, 'items.json')
+    if not os.path.isfile(p): return {}
+    out = {}
+    for v in json.load(open(p, encoding='utf-8'))['versions'].values():
+        for f in v['forms'].values():
+            out[f['week']] = [(it['section'], it['source_lesson']['id'],
+                               sig2(it.get('prompt'), it.get('answer_full') or it.get('answer'), it.get('answer_line')),
+                               it['source_lesson'].get('problem')) for it in f['items']]
+    return out
+
+
+def too_hard(Q, n, it):
+    """a question test_swaps.json takes off a paper (above the grade, or not taught yet): never picked as a new review question."""
+    import swap_questions as S, fix_test_keys as TK
+    if not hasattr(too_hard, 'was'): too_hard.was = {w for (d, _), ps in S.load().items() if not d.startswith('domain-') for w in ps}
+    h = build_html(Q, n, [dict(it, n=1, id='x')])
+    return any(TK.sig(h[a:z]) in too_hard.was for a, z in TK.cells(h))
+
+
 def build_quiz(Q, n):
     """the items of one quiz (week n)."""
     g = Q['grade']
     ls = [x for x in Q['weeks'][n] if usable(x)]
     miss = [(x, why_out(x)) for x in Q['weeks'][n] if not usable(x)]
     its, seen = [], set()
+    kept = Q['printed'].get(n) if Q.get('printed') else None
+
+    def same(le, section):
+        """--keep: the question this quiz already prints for the lesson."""
+        i = len(its)                                      # its own place on the page first
+        for sec, lid, k, lab in sorted(kept, key=lambda q: kept.index(q) != i):
+            if (sec, lid) != (section, le.id) or k in {shown(x)[1] for x in its}: continue
+            near = []
+            for P, d, info in variants(le):
+                it = finish(RU.make_item(le.uid, Q['tr'], f'w{n:02d}', 1, le.l, P, d, info, g, n), le, P, d, info, section, None)
+                if shown(it)[1] == k: return P, d, info
+                if P.label == lab and re.findall(r'\d+', shown(it)[1]) == re.findall(r'\d+', k): near.append((P, d, info))
+            if len(near) == 1: return near[0]             # the same problem with a word corrected after it was printed
 
     def add(le, section, gap=None):
         for _try in range(12):
             got = take(Q, le, seen)
             if not got: return False
+            if kept is not None and not _try: got = same(le, section) or got
             P, d, info = got
             seen.add(sig(d)); seen.add(isig(d))
             it = RU.make_item(le.uid, Q['tr'], f'w{n:02d}', len(its) + 1, le.l, P, d, info, g, n)
             v = 'V|' + sig2(it.get('prompt'), it.get('answer_full') or it.get('answer'), it.get('answer_line'))
             if v not in seen: seen.add(v); break             # the same words and answer as a question already on this quiz: try another
         else: return False
+        its.append(finish(it, le, P, d, info, section, gap))
+        return True
+
+    def finish(it, le, P, d, info, section, gap):
         fix_words(it)
         form_answer_ok(it)
         bare_prompt(it)
@@ -416,8 +459,39 @@ def build_quiz(Q, n):
                  if (le.id, P.label) in ex['src'] else 'a lesson problem no other assessment uses')
         it.update(section=section, slug=le.slug, taught_week=le.week, reuse=reuse,
                   review_of=None if section == 'week' else dict(week=le.week, gap=gap, lesson=le.id))
-        its.append(it)
-        return True
+        return it
+
+    def fresh(old):
+        """another review question in the place of one an earlier quiz of this pacing already asked: the nearest lesson
+        (taught within 4 weeks of the old one's) that still has a question no earlier quiz asked."""
+        x0 = next(x for x in Q['timeline'] if x.id == old['lesson'])
+        here = {it['lesson'] for it in its}
+        used = {shown(it)[1] for it in its}
+        best = []
+        # a question corrected by hand after it was printed has other words in its answer: compare its numbers too
+        near = {loose(k) for k in Q['shown'] | Q['later']}
+        for le in Q['timeline']:
+            off = abs(le.week - x0.week)
+            if le.week >= n or off > 4 or (le.id in here and le.id != x0.id): continue
+            for j, (P, d, info) in enumerate(variants(le)):
+                if isig(d) in existing()['sig']: continue
+                it = RU.make_item(le.uid, Q['tr'], f'w{n:02d}', 1, le.l, P, d, info, g, n)
+                it = finish(it, le, P, d, info, 'review', n - le.week)
+                k = shown(it)
+                if k in Q['shown'] or k in Q['later'] or k[1] in used: continue
+                c = (loose(k) in near, off > 1, (le.id, P.label) in Q['shown_from'], off, (le.id, P.label) in existing()['src'], j)
+                best.append((c, len(best), it))
+        return next((it for *_, it in sorted(best, key=lambda x: x[:2]) if not too_hard(Q, n, it)), None)
+
+    def loose(k):
+        p, a, line = (k[1].split('|') + ['', ''])[:3]
+        a = re.sub(r'\([^)]*\)', '', a)
+        a = re.sub(r'\S+(?: [+−×÷] \S+)+ = ', '', a)       # "31 + 20 = 51" is 51
+        return k[0], re.sub(r'\W', '', p), re.findall(r'\d+', a) and tuple(re.findall(r'\d+', a)) or re.sub(r'\W', '', a), tuple(re.findall(r'\d+', line))
+
+    def shown(it):
+        return it['lesson'], sig2(it.get('prompt'), it.get('answer_full') or it.get('answer'),
+                                  it.get('answer_line') or RU.answer_line(it.get('work')))
 
     if Q['kind'] == 'path':
         per = PATH_PER if len(ls) >= 3 else 3
@@ -428,6 +502,10 @@ def build_quiz(Q, n):
         # decision 3 (Tim): 1 question per new lesson this week, then a 2-question Review from lessons this pacing taught
         # 1, 2 and 4 weeks before. Never more than CAP_Q in all: a week with more new lessons than room is spread out.
         rev = review_pick(Q, n, REVIEW_N, {x.id for x in ls})
+        if kept is not None:                              # --keep: the review lessons this quiz already has
+            by = {x.id: x for x in Q['timeline'] if x.week < n}
+            old = [by[lid] for sec, lid, _, _ in kept if sec == 'review' and lid in by]
+            if len(old) == sum(k[0] == 'review' for k in kept): rev = [(x, n - x.week) for x in old]
         room = CAP_Q - len(rev)
         wl = ls
         if len(ls) > room:                                # more new lessons than room: spread over the week
@@ -444,6 +522,19 @@ def build_quiz(Q, n):
             for le, gap in more:
                 if sum(1 for it in its if it['section'] == 'review') >= REVIEW_N: break
                 add(le, 'review', gap)
+    if Q['kind'] == 'grade':
+        # a review question an earlier quiz already asked is swapped for a new one (25 Dec)
+        Q.setdefault('shown', set()); Q.setdefault('shown_from', set())
+        Q.setdefault('new', []); Q.setdefault('later', set())
+        if kept is not None: Q['later'] = {(k[1], k[2]) for w, ks in Q['printed'].items() if w > n for k in ks}
+        for i, it in enumerate(its):
+            on_paper = kept is not None and len(kept) == len(its) and kept[i][0] == 'review' and kept[i][1:3] in Q['shown']
+            if it['section'] == 'review' and (shown(it) in Q['shown'] or on_paper):
+                its[i] = fresh(it) or it
+                if its[i] is not it: Q['new'].append((n, i))
+        for sec, lid, k, _ in kept or []:                 # a question put in by test_swaps.json is on paper too
+            if not any(w == n for w, _ in Q['new']): Q['shown'].add((lid, k))
+        for it in its: Q['shown'].add(shown(it)); Q['shown_from'].add((it['lesson'], it['source']))
     got = {it['slug'] for it in its if it['section'] == 'week'}
     for x in ls:
         if x.slug in got: continue
@@ -453,7 +544,7 @@ def build_quiz(Q, n):
         mw = set([n] + (Q['merged'].get(n) or []))
         miss += [(None, s, why) for s, w, why in Q['left'] if w in mw]
     Q.setdefault('missing', {})[n] = [dict(slug=m[1], title=m[1], why='The lesson is not on the site yet.') if m[0] is None else
-                                      dict(slug=m[0].slug, title=m[0].l.title, why=m[1]) for m in miss]
+                                      dict(slug=m[0].slug, title=us(m[0].l.title), why=m[1]) for m in miss]
     for i, it in enumerate(its, 1):
         it['n'] = i
         it['id'] = f'{Q["folder"]}-w{n:02d}-{i}'
@@ -896,7 +987,7 @@ def write_items(Q, built):
         v['forms'][fk] = dict(name=qname(Q, n), week=n, unit_week=unit_week(Q, n), block=(Q.get('block', {}).get(n) or {}).get('name'), subtitle=subtitle(Q, n), paper=f'{sl}/{fk}.pdf', key=f'{sl}/{fk}-key.pdf',
                               html=f'{sl}/{fk}.html', key_html=f'{sl}/{fk}-key.html', pages=pages, minutes=round(len(its) * 1.5),
                               merged_weeks=Q['merged'].get(n, []), sampled_out=Q['sampled'].get(n, []), left_out=(Q.get('missing') or {}).get(n, []),
-                              lessons=[dict(slug=x.slug, id=x.id, title=x.l.title) for x in Q['weeks'][n]],
+                              lessons=[dict(slug=x.slug, id=x.id, title=us(x.l.title)) for x in Q['weeks'][n]],
                               gate=dict(fail=sum(f['level'] == 'FAIL' for f in F), warn=sum(f['level'] == 'WARN' for f in F), findings=F,
                                         layout_fail=sum(f['level'] == 'FAIL' for f in L), layout_warn=sum(f['level'] == 'WARN' for f in L)),
                               items=[item_json(Q, n, it) for it in its])
@@ -1028,6 +1119,7 @@ def main(argv):
     for Q in all_q:
         if want and Q['folder'] not in want: continue
         prepare(Q)
+        if '--keep' in argv: Q['printed'] = printed(Q['folder'])     # print a week again without changing the questions it has, but for a repeated review question
         if not Q['weeks']: print(f'NO QUIZ  {Q["folder"]}: no usable lesson ({len(Q["left"])} left out)', flush=True); continue
         res += run_folder(Q, want.get(Q['folder']) if want else None, check_only, fc, report)
     nf = sum(r['fail'] for r in res); lf = sum(r['layout_fail'] for r in res)

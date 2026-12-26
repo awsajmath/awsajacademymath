@@ -580,7 +580,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -791,54 +791,51 @@
        "review_of": {
         "week": 1,
         "gap": 2,
-        "lesson": "G4_Numbers_to_100000"
+        "lesson": "G4_Numbers_to_10000"
        },
        "ccss": [
         "4.NBT.A.2"
        ],
-       "prompt": "Circle all the numbers with a 7 in the ten thousands place.",
-       "form_prompt": "Circle all the numbers with a 7 in the ten thousands place.",
+       "prompt": "What is the value of the 7 in 7,004?",
+       "form_prompt": "What is the value of the 7 in 7,004?",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "70,503",
-        "17,350",
-        "71,035",
-        "7,350"
-       ],
-       "answer": "70,503; 71,035",
+       "kind": "number",
+       "choices": [],
+       "answer": "7,000",
        "accept": [
-        "70,503",
-        "71,035"
+        "7,000",
+        "7000"
        ],
-       "paper_answer": "71,035 and 70,503",
-       "answer_full": "71,035 and 70,503",
+       "paper_answer": "7,000",
+       "answer_full": "7,000",
        "points": 1,
-       "help": "Circle all the numbers with a 7 in the ten thousands place. Is it 70,503, 17,350, 71,035 or 7,350?",
-       "read_aloud": "Circle all the numbers with a 7 in the ten thousands place. Is it 70,503, 17,350, 71,035 or 7,350?",
+       "help": "What is the value of the 7 in 7,004? What number is missing in box?",
+       "read_aloud": "What is the value of the 7 in 7,004? What number is missing in box?",
        "model_boxes": false,
-       "answer_line": "70,503 17,350 71,035 7,350",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G4_Numbers_to_100000",
-        "title": "Numbers to 100,000",
-        "url": "/lessons/g4-numbers-to-100000/",
-        "slug": "g4-numbers-to-100000",
-        "week": "W01",
-        "problem": "You Do 6",
-        "helper": ""
+       "picture_ref": {
+        "html": "quiz-g4-essential/w03.html",
+        "cell": "youdo-4"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "source_lesson": {
+        "id": "G4_Numbers_to_10000",
+        "title": "Numbers to 10,000",
+        "url": "/lessons/g4-numbers-to-10000/",
+        "slug": "g4-numbers-to-10000",
+        "week": "W01",
+        "problem": "Exit ticket 1",
+        "helper": "pvc"
+       },
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       },
-       "multi": true
+       }
       }
      ],
      "topic": "Compare, order and round numbers to 1,000,000"
@@ -1197,7 +1194,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -1411,40 +1408,43 @@
        "review_of": {
         "week": 1,
         "gap": 4,
-        "lesson": "G4_Numbers_to_100000"
+        "lesson": "G4_Numbers_to_10000"
        },
        "ccss": [
         "4.NBT.A.2"
        ],
-       "prompt": "Write the numeral.",
-       "form_prompt": "Write the numeral. forty-one thousand, two hundred six ___",
+       "prompt": "What number is shown?",
+       "form_prompt": "What number is shown?",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "41,206",
+       "answer": "2,416",
        "accept": [
-        "41,206",
-        "41206"
+        "2,416",
+        "2416"
        ],
-       "paper_answer": "41,206",
-       "answer_full": "41,206",
+       "paper_answer": "2,416",
+       "answer_full": "2,416",
        "points": 1,
-       "help": "Write the numeral. What number is missing in box?",
-       "read_aloud": "Write the numeral. What number is missing in box?",
+       "help": "What number is shown? What number is missing in box?",
+       "read_aloud": "What number is shown? What number is missing in box?",
        "model_boxes": false,
-       "answer_line": "forty-one thousand, two hundred six ___",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g4-essential/w05.html",
+        "cell": "youdo-4"
+       },
        "source_lesson": {
-        "id": "G4_Numbers_to_100000",
-        "title": "Numbers to 100,000",
-        "url": "/lessons/g4-numbers-to-100000/",
-        "slug": "g4-numbers-to-100000",
+        "id": "G4_Numbers_to_10000",
+        "title": "Numbers to 10,000",
+        "url": "/lessons/g4-numbers-to-10000/",
+        "slug": "g4-numbers-to-10000",
         "week": "W01",
-        "problem": "You Do 7",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "pvc"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -2806,7 +2806,7 @@
      "key": "quiz-g4-essential/w11-key.pdf",
      "html": "quiz-g4-essential/w11.html",
      "key_html": "quiz-g4-essential/w11-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
@@ -2871,7 +2871,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 0
      },
      "items": [
       {
@@ -2998,39 +2998,41 @@
        "ccss": [
         "4.NBT.B.6"
        ],
-       "prompt": "Work out 4,628 ÷ 2, one place at a time.",
-       "form_prompt": "Work out 4,628 ÷ 2, one place at a time. 4 thousands ÷ 2 = (a) ___ thousands 6 hundreds ÷ 2 = (b) ___ hundreds 2 tens ÷ 2 = (c) ___ ten 8 ones ÷ 2 = (d) ___ ones 4,628 ÷ 2 = (e) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Divide. 3,696 ÷ 3",
+       "form_prompt": "Divide. 3,696 ÷ 3",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2; 3; 1; 4; 2,314",
+       "answer": "1,232",
        "accept": [
-        "2; 3; 1; 4; 2,314",
-        "2; 3; 1; 4; 2314",
-        "2, 3, 1, 4, 2,314"
+        "1,232",
+        "1232"
        ],
-       "paper_answer": "2,314",
-       "answer_full": "2 · 3 · 1 · 4 · 2,314",
+       "paper_answer": "1,232",
+       "answer_full": "1,232",
        "points": 1,
-       "help": "Work out 4,628 ÷ 2, one place at a time. What is 4,628 divided by 2?",
-       "read_aloud": "Work out 4,628 ÷ 2, one place at a time. What is 4,628 divided by 2?",
+       "help": "Divide. 3,696 ÷ 3.",
+       "read_aloud": "Divide. 3,696 ÷ 3.",
        "model_boxes": false,
-       "answer_line": "4 thousands ÷ 2 = ___ thousands 6 hundreds ÷ 2 = ___ hundreds 2 tens ÷ 2 = ___ ten 8 ones ÷ 2 = ___ ones 4,628 ÷ 2 = ___",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g4-essential/w11.html",
+        "cell": "youdo-2"
+       },
        "source_lesson": {
         "id": "G4_Divide_4digit_by_1digit",
         "title": "Divide a 4-digit number by a 1-digit number",
         "url": "/lessons/g4-divide-a-4-digit-number-by-a-1-digit-number/",
         "slug": "g4-divide-a-4-digit-number-by-a-1-digit-number",
         "week": "W10",
-        "problem": "You Do 1",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "bus"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3167,7 +3169,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 0
      },
      "items": [
       {
@@ -3332,39 +3334,41 @@
        "ccss": [
         "4.NBT.B.6"
        ],
-       "prompt": "Work out 4,628 ÷ 2, one place at a time.",
-       "form_prompt": "Work out 4,628 ÷ 2, one place at a time. 4 thousands ÷ 2 = (a) ___ thousands 6 hundreds ÷ 2 = (b) ___ hundreds 2 tens ÷ 2 = (c) ___ ten 8 ones ÷ 2 = (d) ___ ones 4,628 ÷ 2 = (e) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Divide. 9,345 ÷ 5",
+       "form_prompt": "Divide. 9,345 ÷ 5",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2; 3; 1; 4; 2,314",
+       "answer": "1,869",
        "accept": [
-        "2; 3; 1; 4; 2,314",
-        "2; 3; 1; 4; 2314",
-        "2, 3, 1, 4, 2,314"
+        "1,869",
+        "1869"
        ],
-       "paper_answer": "2,314",
-       "answer_full": "2 · 3 · 1 · 4 · 2,314",
+       "paper_answer": "1,869",
+       "answer_full": "9 ÷ 5 = 1 r 4, 43 ÷ 5 = 8 r 3, 34 ÷ 5 = 6 r 4, 45 ÷ 5 = 9. 9,345 ÷ 5 = 1,869",
        "points": 1,
-       "help": "Work out 4,628 ÷ 2, one place at a time. What is 4,628 divided by 2?",
-       "read_aloud": "Work out 4,628 ÷ 2, one place at a time. What is 4,628 divided by 2?",
+       "help": "Divide. 9,345 ÷ 5.",
+       "read_aloud": "Divide. 9,345 ÷ 5.",
        "model_boxes": false,
-       "answer_line": "4 thousands ÷ 2 = ___ thousands 6 hundreds ÷ 2 = ___ hundreds 2 tens ÷ 2 = ___ ten 8 ones ÷ 2 = ___ ones 4,628 ÷ 2 = ___",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g4-essential/w12.html",
+        "cell": "youdo-3"
+       },
        "source_lesson": {
         "id": "G4_Divide_4digit_by_1digit",
         "title": "Divide a 4-digit number by a 1-digit number",
         "url": "/lessons/g4-divide-a-4-digit-number-by-a-1-digit-number/",
         "slug": "g4-divide-a-4-digit-number-by-a-1-digit-number",
         "week": "W10",
-        "problem": "You Do 1",
-        "helper": ""
+        "problem": "You Do 4",
+        "helper": "bus"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3378,27 +3382,28 @@
        "review_of": {
         "week": 8,
         "gap": 4,
-        "lesson": "G4_Multiply_2digit_by_2digit_area_model"
+        "lesson": "G4_Multiply_2digit_by_2digit"
        },
        "ccss": [
         "4.NBT.B.5"
        ],
-       "prompt": "Find 13 × 24. Complete the area model.",
-       "form_prompt": "Find 13 × 24. Complete the area model. Total: ___",
+       "prompt": "Multiply. 24 × 12",
+       "form_prompt": "Multiply. 24 × 12 = ___",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "312",
+       "answer": "288",
        "accept": [
-        "312"
+        "288",
+        "48 + 240 = 288"
        ],
-       "paper_answer": "200 + 60 + 40 + 12 = 312",
-       "answer_full": "200 + 60 + 40 + 12 = 312",
+       "paper_answer": "48 + 240 = 288",
+       "answer_full": "48 + 240 = 288",
        "points": 1,
-       "help": "Find 13 × 24. Complete the area model.",
-       "read_aloud": "Find 13 × 24. Complete the area model.",
+       "help": "Multiply. 24 × 12.",
+       "read_aloud": "Multiply. 24 × 12.",
        "model_boxes": false,
-       "answer_line": "Total: ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -3407,16 +3412,16 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "G4_Multiply_2digit_by_2digit_area_model",
-        "title": "Multiply a 2-digit number by a 2-digit number (area model)",
-        "url": "/lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model/",
-        "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+        "id": "G4_Multiply_2digit_by_2digit",
+        "title": "Multiply a 2-digit number by a 2-digit number",
+        "url": "/lessons/g4-multiply-a-2-digit-number-by-a-2-digit-number/",
+        "slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
         "week": "W08",
-        "problem": "You Do 2",
-        "helper": "agrid"
+        "problem": "You Do 3",
+        "helper": "M"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3460,7 +3465,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -3497,6 +3502,12 @@
         "where": "quiz-g4-essential W13 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W13 5",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -3663,25 +3674,25 @@
        "review_of": {
         "week": 12,
         "gap": 1,
-        "lesson": "G4_Convert_mixed_numbers_to_improper_fractions"
+        "lesson": "G4_Convert_improper_fractions_to_mixed_numbers"
        },
        "ccss": [
         "4.NF.B.3"
        ],
-       "prompt": "Convert 2 3/8 to an improper fraction.",
-       "form_prompt": "Convert 2 3/8 to an improper fraction.",
+       "prompt": "Convert 7/4 to a mixed number.",
+       "form_prompt": "Convert 7/4 to a mixed number.",
        "form": "as on paper",
        "kind": "fraction",
        "choices": [],
-       "answer": "19/8",
+       "answer": "1 3/4",
        "accept": [
-        "19/8"
+        "1 3/4"
        ],
-       "paper_answer": "19/8",
-       "answer_full": "19/8",
+       "paper_answer": "1 3/4",
+       "answer_full": "1 3/4",
        "points": 1,
-       "help": "Convert 2 3/8 to an improper fraction.",
-       "read_aloud": "Convert 2 3/8 to an improper fraction.",
+       "help": "Convert 7/4 to a mixed number.",
+       "read_aloud": "Convert 7/4 to a mixed number.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -3692,12 +3703,12 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G4_Convert_mixed_numbers_to_improper_fractions",
-        "title": "Convert mixed numbers to improper fractions",
-        "url": "/lessons/g4-convert-mixed-numbers-to-improper-fractions/",
-        "slug": "g4-convert-mixed-numbers-to-improper-fractions",
+        "id": "G4_Convert_improper_fractions_to_mixed_numbers",
+        "title": "Convert improper fractions to mixed numbers",
+        "url": "/lessons/g4-convert-improper-fractions-to-mixed-numbers/",
+        "slug": "g4-convert-improper-fractions-to-mixed-numbers",
         "week": "W12",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "col"
        },
        "how": "as in the lesson, no number to change",
@@ -3751,7 +3762,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3771,7 +3782,7 @@
      "key": "quiz-g4-essential/w14-key.pdf",
      "html": "quiz-g4-essential/w14.html",
      "key_html": "quiz-g4-essential/w14-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
@@ -3841,7 +3852,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 1
      },
      "items": [
       {
@@ -4009,39 +4020,40 @@
        "ccss": [
         "4.NBT.B.6"
        ],
-       "prompt": "Work out 4,628 ÷ 2, one place at a time.",
-       "form_prompt": "Work out 4,628 ÷ 2, one place at a time. 4 thousands ÷ 2 = (a) ___ thousands 6 hundreds ÷ 2 = (b) ___ hundreds 2 tens ÷ 2 = (c) ___ ten 8 ones ÷ 2 = (d) ___ ones 4,628 ÷ 2 = (e) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Divide. 4,914 ÷ 7",
+       "form_prompt": "Divide. 4,914 ÷ 7",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2; 3; 1; 4; 2,314",
+       "answer": "702",
        "accept": [
-        "2; 3; 1; 4; 2,314",
-        "2; 3; 1; 4; 2314",
-        "2, 3, 1, 4, 2,314"
+        "702"
        ],
-       "paper_answer": "2,314",
-       "answer_full": "2 · 3 · 1 · 4 · 2,314",
+       "paper_answer": "702",
+       "answer_full": "4 ÷ 7 = 0 r 4, 49 ÷ 7 = 7, 1 ÷ 7 = 0 r 1, 14 ÷ 7 = 2. 4,914 ÷ 7 = 702",
        "points": 1,
-       "help": "Work out 4,628 ÷ 2, one place at a time. What is 4,628 divided by 2?",
-       "read_aloud": "Work out 4,628 ÷ 2, one place at a time. What is 4,628 divided by 2?",
+       "help": "Divide. 4,914 ÷ 7.",
+       "read_aloud": "Divide. 4,914 ÷ 7.",
        "model_boxes": false,
-       "answer_line": "4 thousands ÷ 2 = ___ thousands 6 hundreds ÷ 2 = ___ hundreds 2 tens ÷ 2 = ___ ten 8 ones ÷ 2 = ___ ones 4,628 ÷ 2 = ___",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g4-essential/w14.html",
+        "cell": "youdo-3"
+       },
        "source_lesson": {
         "id": "G4_Divide_4digit_by_1digit",
         "title": "Divide a 4-digit number by a 1-digit number",
         "url": "/lessons/g4-divide-a-4-digit-number-by-a-1-digit-number/",
         "slug": "g4-divide-a-4-digit-number-by-a-1-digit-number",
         "week": "W10",
-        "problem": "You Do 1",
-        "helper": ""
+        "problem": "You Do 5",
+        "helper": "bus"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4080,7 +4092,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 8,
       "findings": [
        {
         "level": "WARN",
@@ -4111,6 +4123,12 @@
         "where": "quiz-g4-essential W15 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W15 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -4226,7 +4244,7 @@
         "helper": "E"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4293,28 +4311,38 @@
        "review_of": {
         "week": 11,
         "gap": 4,
-        "lesson": "G4_Equivalent_to_a_non_unit_fraction"
+        "lesson": "G4_Equivalent_to_a_unit_fraction"
        },
        "ccss": [
         "4.NF.A.1"
        ],
-       "prompt": "Tamim says 8/12 = 10/14 because “I added 2 to the numerator and the denominator.” Is Tamim right? Explain.",
-       "form_prompt": "Tamim says 8/12 = 10/14 because “I added 2 to the numerator and the denominator.” Is Tamim right? Explain.",
+       "prompt": "Use the bars. Write a fraction equivalent to 1/3.",
+       "form_prompt": "Use the bars. Write a fraction equivalent to 1/3. 1/3 = ___ Type the fraction.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "No",
+       "answer": "4/12",
        "accept": [
-        "No",
-        "no"
+        "4/12",
+        "2/6",
+        "3/9",
+        "5/15",
+        "6/18",
+        "7/21",
+        "8/24",
+        "9/27",
+        "10/30",
+        "1/3 = 4/12",
+        "1/3 = 2/6",
+        "1/3 = 3/9"
        ],
-       "paper_answer": "No",
-       "answer_full": "No. You must multiply or divide, not add. 8/12 = 2/3 but 10/14 = 5/7.",
+       "paper_answer": "1/3 = 4/12",
+       "answer_full": "1/3 = 4/12 (accept any equivalent, such as 2/6 or 3/9)",
        "points": 1,
-       "help": "Tamim says 8/12 = 10/14 because “I added 2 to the numerator and the denominator.” Is Tamim right? Explain.",
-       "read_aloud": "Tamim says 8/12 = 10/14 because “I added 2 to the numerator and the denominator.” Is Tamim right? Explain.",
+       "help": "Use the bars. Write a fraction equivalent to 1/3.",
+       "read_aloud": "Use the bars. Write a fraction equivalent to 1/3.",
        "model_boxes": false,
-       "answer_line": "Yes No",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4323,13 +4351,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G4_Equivalent_to_a_non_unit_fraction",
-        "title": "Find fractions equivalent to a non-unit fraction",
-        "url": "/lessons/g4-find-fractions-equivalent-to-a-non-unit-fraction/",
-        "slug": "g4-find-fractions-equivalent-to-a-non-unit-fraction",
+        "id": "G4_Equivalent_to_a_unit_fraction",
+        "title": "Find fractions equivalent to a unit fraction",
+        "url": "/lessons/g4-find-fractions-equivalent-to-a-unit-fraction/",
+        "slug": "g4-find-fractions-equivalent-to-a-unit-fraction",
         "week": "W11",
         "problem": "Exit ticket 2",
-        "helper": "says"
+        "helper": "col"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4416,7 +4444,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 2
      },
      "items": [
       {
@@ -4574,28 +4602,26 @@
        "review_of": {
         "week": 14,
         "gap": 2,
-        "lesson": "G4_Add_subtract_fractions_same_denominator"
+        "lesson": "G3_Subtract_two_fractions"
        },
        "ccss": [
-        "4.NF.B.3"
+        "4.NF.B.3",
+        "4.NF.B.3.A"
        ],
-       "prompt": "Find the missing numerators.",
-       "form_prompt": "Find the missing numerators. 3/8 + (a) ___/8 = 13/8 and 13/8 − (b) ___/8 = 7/8 Type the answers in order, with a ; between them.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Circle True or False for each one.",
+       "form_prompt": "Circle True or False for each one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "10; 6",
+       "answer": "1",
        "accept": [
-        "10; 6",
-        "10/8; 6/8",
-        "10, 6",
-        "10/8, 6/8"
+        "1"
        ],
-       "paper_answer": "10",
-       "answer_full": "10 (3/8 + 10/8 = 13/8) and 6 (13/8 − 6/8 = 7/8)",
+       "paper_answer": "True",
+       "answer_full": "True. False (9 tenths − 4 tenths = 5 tenths). True.",
        "points": 1,
-       "help": "Find the missing numerators.",
-       "read_aloud": "Find the missing numerators.",
+       "help": "Circle True or False for each one.",
+       "read_aloud": "Circle True or False for each one.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -4606,13 +4632,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G4_Add_subtract_fractions_same_denominator",
-        "title": "Add and subtract fractions with the same denominator",
-        "url": "/lessons/g4-add-and-subtract-fractions-with-the-same-denominator/",
-        "slug": "g4-add-and-subtract-fractions-with-the-same-denominator",
+        "id": "G3_Subtract_two_fractions",
+        "title": "Subtract two fractions",
+        "url": "/lessons/g3-subtract-two-fractions/",
+        "slug": "g3-subtract-two-fractions",
         "week": "W14",
-        "problem": "You Do 5",
-        "helper": "col"
+        "problem": "You Do 2",
+        "helper": "TF"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4629,25 +4655,25 @@
        "review_of": {
         "week": 12,
         "gap": 4,
-        "lesson": "G4_Convert_mixed_numbers_to_improper_fractions"
+        "lesson": "G4_Recognise_equivalent_fractions"
        },
        "ccss": [
-        "4.NF.B.3"
+        "4.NF.A.1"
        ],
-       "prompt": "Convert 2 3/8 to an improper fraction.",
-       "form_prompt": "Convert 2 3/8 to an improper fraction.",
-       "form": "as on paper",
-       "kind": "fraction",
+       "prompt": "Circle the fractions equivalent to 5/7.",
+       "form_prompt": "Circle the fractions equivalent to 5/7. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "19/8",
+       "answer": "1",
        "accept": [
-        "19/8"
+        "1"
        ],
-       "paper_answer": "19/8",
-       "answer_full": "19/8",
+       "paper_answer": "10/14 and 50/70",
+       "answer_full": "10/14 and 50/70",
        "points": 1,
-       "help": "Convert 2 3/8 to an improper fraction.",
-       "read_aloud": "Convert 2 3/8 to an improper fraction.",
+       "help": "Circle the fractions equivalent to 5/7.",
+       "read_aloud": "Circle the fractions equivalent to 5/7.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -4658,13 +4684,13 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "G4_Convert_mixed_numbers_to_improper_fractions",
-        "title": "Convert mixed numbers to improper fractions",
-        "url": "/lessons/g4-convert-mixed-numbers-to-improper-fractions/",
-        "slug": "g4-convert-mixed-numbers-to-improper-fractions",
+        "id": "G4_Recognise_equivalent_fractions",
+        "title": "Recognize equivalent fractions",
+        "url": "/lessons/g4-recognise-equivalent-fractions/",
+        "slug": "g4-recognise-equivalent-fractions",
         "week": "W12",
-        "problem": "You Do 2",
-        "helper": "col"
+        "problem": "Exit ticket 2",
+        "helper": "cards"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4779,7 +4805,7 @@
         "helper": "hops"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, new numbers",
        "numbers_changed": {
         "0.7": "0.9"
        },
@@ -4851,25 +4877,27 @@
        "review_of": {
         "week": 13,
         "gap": 4,
-        "lesson": "G4_Compare_fractions_less_than_1"
+        "lesson": "G4_Order_fractions_less_than_1"
        },
        "ccss": [
         "4.NF.A.2"
        ],
-       "prompt": "Make the denominators the same. Write <, > or =.",
-       "form_prompt": "Make the denominators the same. Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Write the fractions in ascending order.",
+       "form_prompt": "Write the fractions in ascending order: 4/9, 1/9, 7/9, 2/9. Type the fractions in order, with a ; between them.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "1/9; 2/9; 4/9; 7/9",
        "accept": [
-        "1"
+        "1/9; 2/9; 4/9; 7/9",
+        "1/9, 2/9, 4/9, 7/9",
+        "1/9 < 2/9 < 4/9 < 7/9"
        ],
-       "paper_answer": "2/3 = 8/12, so 2/3 > 7/12",
-       "answer_full": "2/3 = 8/12, so 2/3 > 7/12. 4/5 = 8/10, so 7/10 < 4/5",
+       "paper_answer": "1/9, 2/9, 4/9, 7/9",
+       "answer_full": "1/9, 2/9, 4/9, 7/9",
        "points": 1,
-       "help": "Make the denominators the same. Write <, > or =.",
-       "read_aloud": "Make the denominators the same. Write <, > or =.",
+       "help": "Write the fractions in ascending order.",
+       "read_aloud": "Write the fractions in ascending order.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -4880,13 +4908,13 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G4_Compare_fractions_less_than_1",
-        "title": "Compare fractions less than 1",
-        "url": "/lessons/g4-compare-fractions-less-than-1/",
-        "slug": "g4-compare-fractions-less-than-1",
+        "id": "G4_Order_fractions_less_than_1",
+        "title": "Order fractions less than 1",
+        "url": "/lessons/g4-order-fractions-less-than-1/",
+        "slug": "g4-order-fractions-less-than-1",
         "week": "W13",
-        "problem": "You Do 6",
-        "helper": "col"
+        "problem": "You Do 3",
+        "helper": "order"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -5125,26 +5153,28 @@
        "review_of": {
         "week": 14,
         "gap": 4,
-        "lesson": "G4_Add_subtract_fractions_same_denominator"
+        "lesson": "G3_Subtract_two_fractions"
        },
        "ccss": [
-        "4.NF.B.3"
+        "4.NF.B.3",
+        "4.NF.B.3.A"
        ],
-       "prompt": "Find the answers. Write them as mixed numbers.",
-       "form_prompt": "Find the answers. Write them as mixed numbers. 7/9 + 2/9 + 8/9 = (a) ___ and 21/5 − 2/5 − 3/5 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Shade 7 parts. Cross out 4 parts. Then subtract.",
+       "form_prompt": "Shade 7 parts. Cross out 4 parts. Then subtract. 7/9 − 4/9 = ___",
+       "form": "rephrased",
+       "kind": "fraction",
        "choices": [],
-       "answer": "1 8/9; 3 1/5",
+       "answer": "3/9",
        "accept": [
-        "1 8/9; 3 1/5",
-        "1 8/9, 3 1/5"
+        "3/9",
+        "1/3",
+        "3 ninths"
        ],
-       "paper_answer": "17/9 = 1 8/9 and 16/5 = 3 1/5",
-       "answer_full": "17/9 = 1 8/9 and 16/5 = 3 1/5",
+       "paper_answer": "3 ninths",
+       "answer_full": "3 ninths",
        "points": 1,
-       "help": "Find the answers. Write them as mixed numbers.",
-       "read_aloud": "Find the answers. Write them as mixed numbers.",
+       "help": "Shade 7 parts. Cross out 4 parts. Then subtract.",
+       "read_aloud": "Shade 7 parts. Cross out 4 parts. Then subtract.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -5155,13 +5185,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G4_Add_subtract_fractions_same_denominator",
-        "title": "Add and subtract fractions with the same denominator",
-        "url": "/lessons/g4-add-and-subtract-fractions-with-the-same-denominator/",
-        "slug": "g4-add-and-subtract-fractions-with-the-same-denominator",
+        "id": "G3_Subtract_two_fractions",
+        "title": "Subtract two fractions",
+        "url": "/lessons/g3-subtract-two-fractions/",
+        "slug": "g3-subtract-two-fractions",
         "week": "W14",
-        "problem": "You Do 6",
-        "helper": "col"
+        "problem": "You Do 3",
+        "helper": "pic"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -5517,6 +5547,12 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g4-essential W20 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g4-essential W20 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -5524,12 +5560,6 @@
        {
         "level": "WARN",
         "where": "quiz-g4-essential W20 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-essential W20 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -5597,7 +5627,7 @@
         "helper": "L5"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5705,27 +5735,27 @@
        "n": 4,
        "section": "review",
        "review_of": {
-        "week": 16,
-        "gap": 4,
-        "lesson": "G4_Multiply_a_unit_fraction_by_an_integer"
+        "week": 17,
+        "gap": 3,
+        "lesson": "G3_Tenths_on_a_number_line"
        },
        "ccss": [
-        "4.NF.B.4"
+        "4.NF.C.6"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 1/9 + 1/9 + 1/9 + 1/9 = ___ × 1/9",
-       "form": "rephrased",
+       "prompt": "Complete the number line.",
+       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4"
+        "1"
        ],
-       "paper_answer": "4",
-       "answer_full": "4",
+       "paper_answer": "5.4; 5.8",
+       "answer_full": "5.4; 5.8",
        "points": 1,
-       "help": "Complete.",
-       "read_aloud": "Complete.",
+       "help": "Complete the number line.",
+       "read_aloud": "Complete the number line.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -5736,17 +5766,22 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G4_Multiply_a_unit_fraction_by_an_integer",
-        "title": "Multiply a unit fraction by an integer",
-        "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "slug": "g4-multiply-a-unit-fraction-by-an-integer",
-        "week": "W16",
+        "id": "G3_Tenths_on_a_number_line",
+        "title": "Tenths on a number line",
+        "url": "/lessons/g3-tenths-on-a-number-line/",
+        "slug": "g3-tenths-on-a-number-line",
+        "week": "W17",
         "problem": "You Do 3",
-        "helper": "Constant"
+        "helper": "hops"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "6": "5",
+        "6.4": "5.4",
+        "6.8": "5.8",
+        "7": "6"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -5794,7 +5829,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -5807,6 +5842,18 @@
         "where": "quiz-g4-essential W22 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W22 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W22 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -5828,7 +5875,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 4
      },
      "items": [
       {
@@ -5923,7 +5970,7 @@
         "helper": "compass4"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5971,7 +6018,7 @@
         "helper": "draw_space"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
         "2": "4"
        },
@@ -6094,44 +6141,39 @@
        "review_of": {
         "week": 18,
         "gap": 4,
-        "lesson": "G3_Hundredths_as_fractions"
+        "lesson": "G4_Decimals_up_to_2_decimal_places"
        },
        "ccss": [
-        "4.NF.C.5",
         "4.NF.C.6"
        ],
-       "prompt": "Break apart 57/100 into tenths and hundredths.",
-       "form_prompt": "Break apart 57/100 into tenths and hundredths. 57/100 = (a) ___ /10 + (b) ___ /100 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle True or False for each one.",
+       "form_prompt": "Circle True or False for each one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "5; 7",
+       "answer": "1",
        "accept": [
-        "5; 7",
-        "5, 7"
+        "1"
        ],
-       "paper_answer": "57/100 = 5/10 + 7/100",
-       "answer_full": "57/100 = 5/10 + 7/100",
+       "paper_answer": "True",
+       "answer_full": "True. False (3 tenths = 0.3). True.",
        "points": 1,
-       "help": "Break apart 57/100 into tenths and hundredths. What numbers are missing in the number sentence?",
-       "read_aloud": "Break apart 57/100 into tenths and hundredths. What numbers are missing in the number sentence?",
+       "help": "Circle True or False for each one.",
+       "read_aloud": "Circle True or False for each one.",
        "model_boxes": false,
-       "answer_line": "57/100 = ___ /10 + ___ /100",
+       "answer_line": "0.5 = 0.50 True False 3 tenths = 0.03 True False 1.07 = 1 one and 7 hundredths True False",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-essential/w22.html",
-        "cell": "youdo-5"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G3_Hundredths_as_fractions",
-        "title": "Hundredths as fractions",
-        "url": "/lessons/g3-hundredths-as-fractions/",
-        "slug": "g3-hundredths-as-fractions",
+        "id": "G4_Decimals_up_to_2_decimal_places",
+        "title": "Decimals up to 2 decimal places",
+        "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
+        "slug": "g4-decimals-up-to-2-decimal-places",
         "week": "W18",
-        "problem": "You Do 5",
-        "helper": "hsq"
+        "problem": "You Do 6",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -6990,7 +7032,7 @@
      "key": "quiz-g4-essential/w26-key.pdf",
      "html": "quiz-g4-essential/w26.html",
      "key_html": "quiz-g4-essential/w26-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
@@ -7044,7 +7086,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 0
      },
      "items": [
       {
@@ -7102,51 +7144,43 @@
        "n": 2,
        "section": "review",
        "review_of": {
-        "week": 24,
-        "gap": 2,
-        "lesson": "G4_Lines_of_symmetry"
+        "week": 23,
+        "gap": 3,
+        "lesson": "G4_Understand_and_use_degrees"
        },
        "ccss": [
-        "4.G.A.3"
+        "4.MD.C.5",
+        "4.MD.C.6"
        ],
-       "prompt": "How many lines of symmetry does this pentagon have? Circle one.",
-       "form_prompt": "How many lines of symmetry does this pentagon have? Circle one.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 1",
-        "b) 2",
-        "c) 4",
-        "d) 5"
-       ],
-       "answer": "d) 5",
+       "prompt": "Write the degrees.",
+       "form_prompt": "Write the degrees. A quarter turn = (a) ___ ° A half turn = (b) ___ ° Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "90; 180",
        "accept": [
-        "d) 5",
-        "d",
-        "5"
+        "90; 180",
+        "90, 180"
        ],
-       "paper_answer": "d) 5",
-       "answer_full": "d) 5",
+       "paper_answer": "180°",
+       "answer_full": "90°; 180°",
        "points": 1,
-       "help": "How many lines of symmetry does this pentagon have? Circle one. Is it a) 1, b) 2, c) 4 or d) 5?",
-       "read_aloud": "How many lines of symmetry does this pentagon have? Circle one. Is it a) 1, b) 2, c) 4 or d) 5?",
+       "help": "Write the degrees.",
+       "read_aloud": "Write the degrees.",
        "model_boxes": false,
-       "answer_line": "a) 1 b) 2 c) 4 d) 5",
+       "answer_line": "A quarter turn = ___ ° A half turn = ___ °",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-essential/w26.html",
-        "cell": "youdo-1"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G4_Lines_of_symmetry",
-        "title": "Lines of symmetry",
-        "url": "/lessons/g4-lines-of-symmetry/",
-        "slug": "g4-lines-of-symmetry",
-        "week": "W24",
-        "problem": "You Do 5",
-        "helper": "sshape"
+        "id": "G4_Understand_and_use_degrees",
+        "title": "Understand and use degrees",
+        "url": "/lessons/g4-understand-and-use-degrees/",
+        "slug": "g4-understand-and-use-degrees",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -7473,7 +7507,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -7502,12 +7536,6 @@
        {
         "level": "WARN",
         "where": "quiz-g4-essential W28 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-essential W28 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -7612,7 +7640,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7674,35 +7702,29 @@
        "n": 4,
        "section": "review",
        "review_of": {
-        "week": 24,
-        "gap": 4,
-        "lesson": "G4_Lines_of_symmetry"
+        "week": 23,
+        "gap": 5,
+        "lesson": "G4_Measure_angles_up_to_180"
        },
        "ccss": [
-        "4.G.A.3"
+        "4.MD.C.6"
        ],
-       "prompt": "Circle all the shapes with more than 1 line of symmetry.",
-       "form_prompt": "Circle all the shapes with more than 1 line of symmetry.",
+       "prompt": "Measure the angle.",
+       "form_prompt": "Measure the angle. The angle is ___ °.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B",
-        "C",
-        "D"
-       ],
-       "answer": "B; D",
+       "kind": "number",
+       "choices": [],
+       "answer": "10",
        "accept": [
-        "B",
-        "D"
+        "10"
        ],
-       "paper_answer": "B and D",
-       "answer_full": "B and D",
+       "paper_answer": "10°",
+       "answer_full": "10°",
        "points": 1,
-       "help": "Circle all the shapes with more than 1 line of symmetry. Is it A, B, C or D?",
-       "read_aloud": "Circle all the shapes with more than 1 line of symmetry. Is it A, B, C or D?",
+       "help": "Measure the angle.",
+       "read_aloud": "Measure the angle.",
        "model_boxes": false,
-       "answer_line": "A B C D",
+       "answer_line": "The angle is ___ °.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7711,22 +7733,23 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G4_Lines_of_symmetry",
-        "title": "Lines of symmetry",
-        "url": "/lessons/g4-lines-of-symmetry/",
-        "slug": "g4-lines-of-symmetry",
-        "week": "W24",
-        "problem": "You Do 6",
-        "helper": "shapes_row"
+        "id": "G4_Measure_angles_up_to_180",
+        "title": "Measure angles up to 180°",
+        "url": "/lessons/g4-measure-angles-up-to-180/",
+        "slug": "g4-measure-angles-up-to-180",
+        "week": "W23",
+        "problem": "You Do 2",
+        "helper": "P"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "30": "10"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       },
-       "multi": true
+       }
       }
      ],
      "topic": "Line plots with fractions; kilograms and kilometers"
@@ -8196,7 +8219,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 3
      },
      "items": [
       {
@@ -8255,22 +8278,29 @@
        "ccss": [
         "4.MD.A.1"
        ],
-       "prompt": "Convert 6 weeks to days.",
-       "form_prompt": "Convert 6 weeks to days. 6 weeks = ___ days",
-       "form": "rephrased",
-       "kind": "number",
-       "choices": [],
-       "answer": "42",
-       "accept": [
-        "42"
+       "prompt": "What is the best estimate for a school day? Circle.",
+       "form_prompt": "What is the best estimate for a school day? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 6 seconds",
+        "b) 6 minutes",
+        "c) 6 hours",
+        "d) 6 weeks"
        ],
-       "paper_answer": "42",
-       "answer_full": "42",
+       "answer": "c) 6 hours",
+       "accept": [
+        "c) 6 hours",
+        "c",
+        "6 hours"
+       ],
+       "paper_answer": "c) 6 hours",
+       "answer_full": "c) 6 hours",
        "points": 1,
-       "help": "Convert 6 weeks to days.",
-       "read_aloud": "Convert 6 weeks to days.",
+       "help": "What is the best estimate for a school day? Circle. Is it a) 6 seconds, b) 6 minutes, c) 6 hours or d) 6 weeks?",
+       "read_aloud": "What is the best estimate for a school day? Circle. Is it a) 6 seconds, b) 6 minutes, c) 6 hours or d) 6 weeks?",
        "model_boxes": false,
-       "answer_line": "6 weeks = ___ days",
+       "answer_line": "a) 6 seconds b) 6 minutes c) 6 hours d) 6 weeks",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -8281,11 +8311,11 @@
         "url": "/lessons/g4-convert-units-of-time/",
         "slug": "g4-convert-units-of-time",
         "week": "W30",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -8345,48 +8375,41 @@
        "n": 4,
        "section": "review",
        "review_of": {
-        "week": 28,
-        "gap": 2,
-        "lesson": "G4_Line_plots_with_fractions"
+        "week": 29,
+        "gap": 1,
+        "lesson": "G4_Millimetres_and_millilitres"
        },
        "ccss": [
-        "4.MD.B.4"
+        "4.MD.A.1"
        ],
-       "prompt": "Find the difference between the longest and the shortest.",
-       "form_prompt": "Find the difference between the longest and the shortest. Difference = ___ inches",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Circle True or False.",
+       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "1 2/4",
+       "answer": "1",
        "accept": [
-        "1 2/4",
-        "1 1/2",
-        "6/4",
-        "3/2",
-        "2 3/4 − 1 1/4 = 1 2/4"
+        "1"
        ],
-       "paper_answer": "2 3/4 − 1 1/4 = 1 2/4 inches",
-       "answer_full": "2 3/4 − 1 1/4 = 1 2/4 inches",
+       "paper_answer": "False, True, True",
+       "answer_full": "False, True, True",
        "points": 1,
-       "help": "Find the difference between the longest and the shortest.",
-       "read_aloud": "Find the difference between the longest and the shortest.",
+       "help": "Circle True or False.",
+       "read_aloud": "Circle True or False.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "5 L = 500 mL True False 2,000 mm = 2 m True False 1 L 250 mL = 1,250 mL True False",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-essential/w30.html",
-        "cell": "youdo-3"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G4_Line_plots_with_fractions",
-        "title": "Line plots with fractions",
-        "url": "/lessons/g4-line-plots-with-fractions/",
-        "slug": "g4-line-plots-with-fractions",
-        "week": "W28",
-        "problem": "You Do 6",
-        "helper": "WR"
+        "id": "G4_Millimetres_and_millilitres",
+        "title": "Millimeters and milliliters",
+        "url": "/lessons/g4-millimetres-and-millilitres/",
+        "slug": "g4-millimetres-and-millilitres",
+        "week": "W29",
+        "problem": "You Do 4",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -8454,26 +8477,39 @@
      "week": 31,
      "unit_week": 6,
      "block": "Measurement & Data",
-     "subtitle": "Geometry",
+     "subtitle": "Geometry · Multiplication and division",
      "paper": "quiz-g4-essential/w31.pdf",
      "key": "quiz-g4-essential/w31-key.pdf",
      "html": "quiz-g4-essential/w31.html",
      "key_html": "quiz-g4-essential/w31-key.html",
      "pages": 1,
      "minutes": 4,
-     "merged_weeks": [],
+     "merged_weeks": [
+      32
+     ],
      "sampled_out": [],
-     "left_out": [],
+     "left_out": [
+      {
+       "slug": "g4-multiples",
+       "title": "Multiples",
+       "why": "None of its lesson problems works as a written quiz question."
+      }
+     ],
      "lessons": [
       {
        "slug": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
        "id": "G4_Angles_are_additive",
        "title": "Angles are additive: find an unknown angle in a decomposed angle"
+      },
+      {
+       "slug": "g4-multiples",
+       "id": "G4_Multiples",
+       "title": "Multiples"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 8,
       "findings": [
        {
         "level": "WARN",
@@ -8501,6 +8537,12 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g4-essential W31 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g4-essential W31 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -8519,7 +8561,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
@@ -8563,7 +8605,7 @@
         "helper": "A"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -8624,47 +8666,42 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 27,
-        "gap": 4,
-        "lesson": "G4_Perimeter_of_rectangles"
+        "week": 26,
+        "gap": 5,
+        "lesson": "G3_Write_money_using_decimals"
        },
        "ccss": [
-        "4.MD.A.3"
+        "4.MD.A.2",
+        "4.NF.C.6"
        ],
-       "prompt": "Which rectangles have a perimeter of 20 cm? Circle all that apply.",
-       "form_prompt": "Which rectangles have a perimeter of 20 cm? Circle all that apply.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 6 cm by 4 cm",
-        "b) 8 cm by 2 cm",
-        "c) 5 cm by 5 cm",
-        "d) 10 cm by 10 cm"
-       ],
-       "answer": "a) 6 cm by 4 cm; b) 8 cm by 2 cm; c) 5 cm by 5 cm",
+       "prompt": "Write each amount as a decimal.",
+       "form_prompt": "Write each amount as a decimal. QR 4 and 38 dh = QR (a) ___ QR 12 and 9 dh = QR (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4.38; 12.09",
        "accept": [
-        "a) 6 cm by 4 cm",
-        "b) 8 cm by 2 cm",
-        "c) 5 cm by 5 cm"
+        "4.38; 12.09",
+        "4.38, 12.09"
        ],
-       "paper_answer": "a), b) and c)",
-       "answer_full": "a), b) and c)",
+       "paper_answer": "QR 4.38",
+       "answer_full": "QR 4.38. QR 12.09",
        "points": 1,
-       "help": "Which rectangles have a perimeter of 20 cm? Circle all that apply.",
-       "read_aloud": "Which rectangles have a perimeter of 20 cm? Circle all that apply.",
+       "help": "Write each amount as a decimal.",
+       "read_aloud": "Write each amount as a decimal.",
        "model_boxes": false,
-       "answer_line": "a) 6 cm by 4 cm b) 8 cm by 2 cm c) 5 cm by 5 cm d) 10 cm by 10 cm",
-       "scoring": "auto",
+       "answer_line": "QR 4 and 38 dh = QR ___ QR 12 and 9 dh = QR ___",
+       "scoring": "teacher",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G4_Perimeter_of_rectangles",
-        "title": "Perimeter of rectangles",
-        "url": "/lessons/g4-perimeter-of-rectangles/",
-        "slug": "g4-perimeter-of-rectangles",
-        "week": "W27",
-        "problem": "You Do 6",
+        "id": "G3_Write_money_using_decimals",
+        "title": "Write money using decimals",
+        "url": "/lessons/g3-write-money-using-decimals/",
+        "slug": "g3-write-money-using-decimals",
+        "week": "W26",
+        "problem": "You Do 2",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -8673,8 +8710,7 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       },
-       "multi": true
+       }
       }
      ],
      "topic": "Add angles to find a missing angle"

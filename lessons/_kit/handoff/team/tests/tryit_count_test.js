@@ -4,6 +4,7 @@
    step wrong first ("Not yet", the hint does not say the answer), then right ("Right!"), to the last step. In a move the
    blue dashed place is on top (a tap reaches it) and big, and Check does not pass before the last tap. No page errors, the
    card is not cut off. Rows: lesson, problem, kind. */
+require('./tools_ready.js');
 const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/playwright');
 const port = process.argv[2] || 8998, only = process.env.ONLY, [w, h] = (process.env.SIZE || '1366x768').split('x').map(Number);
 const PART = (([i, n]) => (x, j) => !n || j % n === +i)((process.env.SHARD || '').split('/'));   // SHARD=0/4 runs the first of 4 parts

@@ -7,7 +7,7 @@ recommended action not requirements").
 
 Domain and unit keys: one row per lesson, read from the key's own answer table. Strand keys: who may go to the Intervention
 pathway, and its first lesson at each grade (home/sequence-intervention.json: run this again when that file changes).
-A domain key's Paced column is refreshed from the pacing calendar: run this after any
+A domain key also names the standards with only 1 question ("Look again"). Its Paced column is refreshed from the pacing calendar: run this after any
 pacing change. Student pages and scores never change. render_unit_test.py and render_domain_exam.py call add() for new keys.
 The table has class nx, never kt: the guided strand assessment reads table.kt.
 """
@@ -90,9 +90,21 @@ def paced(notes, folder):
     return re.sub(r'<tr><td class="n">.*?</tr>', row, notes, flags=re.S)
 
 
+def once(notes):
+    """a domain key names the standards that have only 1 question: one missed question is too little to say Not yet."""
+    notes = re.sub(r'<li class="one">.*?</li>', '', notes, flags=re.S)
+    ccss = [re.findall(r'[A-Z\d]+\.[A-Z]+\.[A-Z]\.\d+', re.findall(r'<td[^>]*>(.*?)</td>', r, re.S)[3])
+            for r in re.findall(r'<tr><td class="n">.*?</tr>', notes, re.S) if 'class="ans"' in r]
+    every = re.findall(r'[A-Z\d]+\.[A-Z]+\.[A-Z]\.\d+', re.search(r'<b>Standards on this assessment:</b>(.*?)</li>', notes, re.S)[1])
+    one = [c for c in every if sum(c in q for q in ccss) == 1]
+    if not one: return notes
+    return notes.replace('else Not yet.</li>', f'else Not yet.</li><li class="one"><b>Only 1 question:</b> {", ".join(one)}. If a student misses '
+                         f'{"it" if len(one) == 1 else "one of these"}, write “Look again” and ask one more like it before you decide.</li>', 1)
+
+
 def add(notes, kind, folder=''):
     """the teacher notes (the inside of div.knotes) with the table after the last answer table; safe to run again."""
-    if kind.startswith('domain-') and folder: notes = paced(notes, folder)
+    if kind.startswith('domain-') and folder: notes = once(paced(notes, folder))
     notes = re.sub(re.escape(AT) + r'.*?</div>', '', notes, flags=re.S)
     new = strand(kind[7:]) if kind.startswith('strand-') else lessons(notes, kind)
     k = [m for m in re.finditer(r'<table class="kt">.*?</table>', notes, re.S) if 'class="ans"' in m[0]][-1].end()

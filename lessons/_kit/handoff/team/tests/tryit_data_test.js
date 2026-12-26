@@ -3,6 +3,7 @@
    LIST=<file> other rows. Needs a server at the repo root. Real problems, the real way in, real taps. Every step wrong first ("Not yet",
    the hint does not say the answer), then right ("Right!"), to the last step. In a tap step nothing passes before the taps, the blue
    dashed places are on top and big enough. No page errors, the card is not cut off. Rows: lesson, problem, tool, moves at least. */
+require('./tools_ready.js');
 const { chromium } = require(process.env.PW || '/opt/node22/lib/node_modules/playwright'), fs = require('fs'), path = require('path');
 const port = process.argv[2] || 8983, only = process.env.ONLY, [w, h] = (process.env.SIZE || '1366x768').split('x').map(Number), SHOT = process.env.SHOT, [pi, pn] = (process.env.PART || '0/1').split('/').map(Number);
 const CASES = process.env.LIST ? JSON.parse(fs.readFileSync(process.env.LIST)) : JSON.parse(fs.readFileSync(path.join(__dirname, 'tryit_data_cases.json')));

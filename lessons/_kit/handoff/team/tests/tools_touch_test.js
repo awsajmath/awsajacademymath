@@ -41,6 +41,7 @@
 //     first peg closes it, gentle hints "That is 3 by 2. Make it 4 by 2.", a colour swatch), the free board with no plan,
 //     the picture fits its room beside the slide, new parts pop in (nothing moves with reduced motion).
 'use strict';
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const path = require('path'), fs = require('fs');

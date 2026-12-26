@@ -14,6 +14,7 @@
 //     halfway plan (4 flats, 5 rods in half the next flat, 400 + 50 = 450; then 850); Try it hides the answers.
 //  7. The board's Hundred flat piece: strong green with a dark grid and a dark outline.
 'use strict';
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8991);

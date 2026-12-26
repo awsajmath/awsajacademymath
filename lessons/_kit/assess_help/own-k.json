@@ -88288,5 +88288,1065 @@
 ],
 "why": "29 comes just before 30."
 }
+},
+"7f3dc682ae21": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Measure mass</small></div><b class=\"badge pb\">3</b><div class=\"prompt\">★ Count the cubes.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 380 250.60000000000002\" width=\"380\" height=\"250.60000000000002\"><polygon points=\"156.0,244.60000000000002 224.0,244.60000000000002 199.0,152.60000000000002 181.0,152.60000000000002\" fill=\"#9aa3ad\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></polygon><line x1=\"75.44\" y1=\"152.60000000000002\" x2=\"304.56\" y2=\"152.60000000000002\" stroke=\"#222\" stroke-width=\"7\" stroke-linecap=\"round\"></line><circle cx=\"190.0\" cy=\"152.60000000000002\" r=\"9\" fill=\"#222\" data-cell=\"0\"></circle><line x1=\"75.44\" y1=\"152.60000000000002\" x2=\"75.44\" y2=\"164.60000000000002\" stroke=\"#222\" stroke-width=\"3\"></line><path d=\"M1.8399999999999892,164.60000000000002 L149.04000000000002,164.60000000000002 Q75.44,188.60000000000002 1.8399999999999892,164.60000000000002 Z\" fill=\"#c9ccd1\" stroke=\"#222\" stroke-width=\"2\"></path><g transform=\"translate(0,-822.7)\"><g transform=\"translate(29.4,915.4) scale(0.92) translate(-0,-0)\"><g transform=\"scale(1.000)\"><ellipse cx=\"50\" cy=\"55\" rx=\"46\" ry=\"34\" fill=\"#4f9a3c\" stroke=\"#222\" stroke-width=\"2.5\"></ellipse><path d=\"M30 24 C22 45 22 66 30 87\" fill=\"none\" stroke=\"#2d6b22\" stroke-width=\"5\"></path><path d=\"M50 24 C42 45 42 66 50 87\" fill=\"none\" stroke=\"#2d6b22\" stroke-width=\"5\"></path><path d=\"M70 24 C62 45 62 66 70 87\" fill=\"none\" stroke=\"#2d6b22\" stroke-width=\"5\"></path></g></g></g><path d=\"M1.8399999999999892,164.60000000000002 Q75.44,188.60000000000002 149.04000000000002,164.60000000000002\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.4\"></path><line x1=\"304.56\" y1=\"152.60000000000002\" x2=\"304.56\" y2=\"164.60000000000002\" stroke=\"#222\" stroke-width=\"3\"></line><path d=\"M230.95999999999998,164.60000000000002 L378.16,164.60000000000002 Q304.56,188.60000000000002 230.95999999999998,164.60000000000002 Z\" fill=\"#c9ccd1\" stroke=\"#222\" stroke-width=\"2\"></path><rect x=\"257.6\" y=\"143.3\" width=\"31.3\" height=\"31.3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"288.9\" y=\"143.3\" width=\"31.3\" height=\"31.3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"320.2\" y=\"143.3\" width=\"31.3\" height=\"31.3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"257.6\" y=\"112.0\" width=\"31.3\" height=\"31.3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"288.9\" y=\"112.0\" width=\"31.3\" height=\"31.3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"320.2\" y=\"112.0\" width=\"31.3\" height=\"31.3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"257.6\" y=\"80.8\" width=\"31.3\" height=\"31.3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><path d=\"M230.95999999999998,164.60000000000002 Q304.56,188.60000000000002 378.16,164.60000000000002\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.4\"></path></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"7\"><span class=\"jd\"><span class=\"kd ans\">7</span></span></span> cubes</div><div class=\"answer\" hidden=\"\">Answer: 7</div></section>",
+"card": "<h4>Teaching point</h4><p>Level: the melon and 7 cubes have the same mass.</p><h4>How to do it</h4><ol><li>Check that the scale is level.</li><li>Touch each cube once and count.</li><li>Write 7.</li></ol><h4>ELL access</h4><p>Students say: “The scale is *level*. / The mass is the same. | [7] cubes.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put a melon (or a small box) on 1 side of a real balance.</li><li>Add cubes on the other side, 1 at a time, until it is level.</li><li>Count the cubes.</li></ol><h5>Visual</h5><ol><li>Point to the 2 sides of the scale on the slide.</li><li>Check that they are level.</li><li>Point to each cube as you count.</li></ol><h5>Teacher words</h5><p>“The scale is level, so the melon has the same mass as 7 cubes.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;scale&quot;, &quot;mode&quot;: &quot;balance&quot;, &quot;left&quot;: [&quot;melon&quot;], &quot;right&quot;: [&quot;cube&quot;, &quot;cube&quot;, &quot;cube&quot;, &quot;cube&quot;, &quot;cube&quot;, &quot;cube&quot;, &quot;cube&quot;], &quot;task&quot;: {&quot;t&quot;: &quot;cubes&quot;, &quot;p&quot;: [[&quot;melon&quot;, 7]], &quot;ask&quot;: &quot;level&quot;}}, {&quot;k&quot;: &quot;numbertrack&quot;}]\"></div>",
+"l": "k-measure-mass",
+"q": "youdo-2",
+"write": {
+"answer": "7 cubes. The melon has the same mass as 7 cubes.",
+"goal": "We find: how many cubes balance the melon.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put the melon on 1 side. That side goes down.",
+{
+"k": "gk",
+"p": [
+[
+"bal",
+"melon",
+" ",
+-1
+]
+]
+}
+],
+[
+"Add 1 cube at a time to the other side.",
+{
+"k": "gk",
+"p": [
+[
+"bal",
+"melon",
+"cubes",
+-1
+]
+]
+}
+],
+[
+"Stop when the scale is level. How many cubes did you use?",
+{
+"k": "gk",
+"p": [
+[
+"bal",
+"melon",
+"? cubes",
+0
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at the scale.",
+{
+"k": "own"
+}
+],
+[
+"Look at the red line. Are the 2 sides level?",
+{
+"k": "own",
+"marks": [
+[
+"line",
+20,
+175,
+360,
+175,
+"r"
+]
+]
+}
+],
+[
+"The scale is level. Touch each cube once and count.",
+{
+"crop": [
+222,
+56,
+158,
+138
+],
+"k": "own",
+"marks": [
+[
+"t",
+273.2,
+159.1,
+"1",
+"w",
+24
+],
+[
+"t",
+304.6,
+159.1,
+"2",
+"w",
+24
+],
+[
+"t",
+335.9,
+159.1,
+"3",
+"w",
+24
+],
+[
+"t",
+273.2,
+127.8,
+"4",
+"w",
+24
+],
+[
+"t",
+304.6,
+127.8,
+"5",
+"w",
+24
+],
+[
+"t",
+335.9,
+127.8,
+"6",
+"w",
+24
+],
+[
+"t",
+273.2,
+96.5,
+"?",
+"w",
+24
+]
+]
+}
+],
+[
+"So write how many cubes.",
+[
+{
+"crop": [
+222,
+56,
+158,
+138
+],
+"h": 190,
+"k": "own",
+"marks": [
+[
+"t",
+273.2,
+159.1,
+"1",
+"w",
+24
+],
+[
+"t",
+304.6,
+159.1,
+"2",
+"w",
+24
+],
+[
+"t",
+335.9,
+159.1,
+"3",
+"w",
+24
+],
+[
+"t",
+273.2,
+127.8,
+"4",
+"w",
+24
+],
+[
+"t",
+304.6,
+127.8,
+"5",
+"w",
+24
+],
+[
+"t",
+335.9,
+127.8,
+"6",
+"w",
+24
+],
+[
+"t",
+273.2,
+96.5,
+"?",
+"w",
+24
+]
+]
+},
+{
+"k": "gk",
+"p": [
+[
+"eq",
+"[?] cubes",
+44
+]
+]
+}
+]
+]
+]
+},
+"say": [
+"The scale is level.",
+"Both sides have the same mass.",
+"7 cubes."
+],
+"steps": [
+"Look at the scale. || It is level.",
+"Touch each cube once. Count.",
+"How many cubes? || There are 7.",
+"So the melon has the same mass as 7 cubes."
+],
+"why": "Level means both sides have the same mass."
+}
+},
+"0c7ddb32a8e8": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Number bonds to 10</small></div><b class=\"badge pb\">4</b><div class=\"prompt\">★★ 10 candies. Saad has 2. Mo has the rest. How many candies does Mo have?</div><div class=\"pvis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 368 114\" width=\"368\" height=\"114\"><polygon points=\"18.0,30.0 6.0,18.0 6.0,42.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><polygon points=\"54.0,30.0 66.0,18.0 66.0,42.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><ellipse cx=\"36.0\" cy=\"30.0\" rx=\"20.0\" ry=\"14.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></ellipse><polygon points=\"92.0,30.0 80.0,18.0 80.0,42.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><polygon points=\"128.0,30.0 140.0,18.0 140.0,42.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><ellipse cx=\"110.0\" cy=\"30.0\" rx=\"20.0\" ry=\"14.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></ellipse><polygon points=\"166.0,30.0 154.0,18.0 154.0,42.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><polygon points=\"202.0,30.0 214.0,18.0 214.0,42.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><ellipse cx=\"184.0\" cy=\"30.0\" rx=\"20.0\" ry=\"14.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></ellipse><polygon points=\"240.0,30.0 228.0,18.0 228.0,42.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><polygon points=\"276.0,30.0 288.0,18.0 288.0,42.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><ellipse cx=\"258.0\" cy=\"30.0\" rx=\"20.0\" ry=\"14.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></ellipse><polygon points=\"314.0,30.0 302.0,18.0 302.0,42.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><polygon points=\"350.0,30.0 362.0,18.0 362.0,42.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><ellipse cx=\"332.0\" cy=\"30.0\" rx=\"20.0\" ry=\"14.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></ellipse><polygon points=\"18.0,84.0 6.0,72.0 6.0,96.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><polygon points=\"54.0,84.0 66.0,72.0 66.0,96.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><ellipse cx=\"36.0\" cy=\"84.0\" rx=\"20.0\" ry=\"14.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></ellipse><polygon points=\"92.0,84.0 80.0,72.0 80.0,96.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><polygon points=\"128.0,84.0 140.0,72.0 140.0,96.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><ellipse cx=\"110.0\" cy=\"84.0\" rx=\"20.0\" ry=\"14.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></ellipse><polygon points=\"166.0,84.0 154.0,72.0 154.0,96.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><polygon points=\"202.0,84.0 214.0,72.0 214.0,96.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><ellipse cx=\"184.0\" cy=\"84.0\" rx=\"20.0\" ry=\"14.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></ellipse><polygon points=\"240.0,84.0 228.0,72.0 228.0,96.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><polygon points=\"276.0,84.0 288.0,72.0 288.0,96.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><ellipse cx=\"258.0\" cy=\"84.0\" rx=\"20.0\" ry=\"14.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></ellipse><polygon points=\"314.0,84.0 302.0,72.0 302.0,96.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><polygon points=\"350.0,84.0 362.0,72.0 362.0,96.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></polygon><ellipse cx=\"332.0\" cy=\"84.0\" rx=\"20.0\" ry=\"14.0\" fill=\"#e85d9a\" stroke=\"#222\" stroke-width=\"1.5\"></ellipse></svg></div><div class=\"frame\">Mo has <span class=\"jbox\" data-an=\"8\"><span class=\"jd\"><span class=\"kd ans\">8</span></span></span> candies.</div><div class=\"answer\" hidden=\"\">Answer: 8 candies. 2 + 8 = 10</div></section>",
+"card": "<h4>Teaching point</h4><p>10 is the whole. Saad has 2. Mo has the rest.</p><h4>How to do it</h4><ol><li>The whole is 10 candies.</li><li>Cross out 2 for Saad.</li><li>Count the rest: 8.</li></ol><h4>ELL access</h4><p>Students say: “10 candies is the *whole*. / Saad has 2. | Mo has the rest: [8]. / 2 + [8] = 10.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put out 10 counters. They are the candies.</li><li>Give 2 to Saad.</li><li>Give the rest to Mo.</li><li>Count Mo's counters.</li></ol><h5>Visual</h5><ol><li>Point to the 10 candies on the slide.</li><li>Cross out 2 candies for Saad.</li><li>Count the candies that are left. They are for Mo.</li></ol><h5>Teacher words</h5><p>“Saad has 2 of the 10 candies. The rest are for Mo: 8.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 10, &quot;parts&quot;: [2, &quot;?&quot;], &quot;answer&quot;: 8}, {&quot;k&quot;: &quot;equationbalance&quot;, &quot;left&quot;: &quot;2 + ?&quot;, &quot;right&quot;: 10, &quot;show&quot;: &quot;cubes&quot;, &quot;answer&quot;: 8}, {&quot;k&quot;: &quot;storymat&quot;, &quot;scene&quot;: &quot;plate&quot;, &quot;item&quot;: &quot;counter&quot;, &quot;start&quot;: 10, &quot;change&quot;: 2, &quot;action&quot;: &quot;leave&quot;, &quot;show&quot;: &quot;sentence&quot;, &quot;answer&quot;: 8}]\"></div>",
+"l": "k-number-bonds-to-10",
+"q": "youdo-5",
+"write": {
+"answer": "Mo has 8 candies. 2 + 8 = 10.",
+"goal": "We find: how many candies Mo has.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put out 10 counters. They are the candies.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+10,
+"r"
+]
+],
+{
+"per": 5
+}
+]
+]
+}
+],
+[
+"Give 2 to Saad. Turn them blue.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+2,
+"b"
+],
+[
+8,
+"r"
+]
+],
+{
+"per": 5
+}
+]
+]
+}
+],
+[
+"Give the rest to Mo. How many does Mo have?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+2,
+"b"
+]
+],
+{
+"lab": "Saad: 2",
+"per": 5
+}
+],
+[
+"cu",
+[
+[
+8,
+"r"
+]
+],
+{
+"lab": "Mo: ?",
+"per": 5
+}
+],
+{
+"gap": 80
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at the candies. There are 10.",
+{
+"crop": [
+-4,
+-6,
+376,
+126
+],
+"k": "own"
+}
+],
+[
+"Saad has 2. Cross out 2 candies.",
+{
+"crop": [
+-4,
+-6,
+376,
+126
+],
+"k": "own",
+"marks": [
+[
+"x",
+12,
+10,
+48,
+40
+],
+[
+"x",
+86,
+10,
+48,
+40
+]
+]
+}
+],
+[
+"The rest are for Mo. Count them.",
+{
+"crop": [
+-4,
+-6,
+376,
+126
+],
+"k": "own",
+"marks": [
+[
+"x",
+12,
+10,
+48,
+40
+],
+[
+"x",
+86,
+10,
+48,
+40
+],
+[
+"t",
+184,
+30,
+"1",
+"w",
+26
+],
+[
+"t",
+258,
+30,
+"2",
+"w",
+26
+],
+[
+"t",
+332,
+30,
+"3",
+"w",
+26
+],
+[
+"t",
+36,
+84,
+"4",
+"w",
+26
+],
+[
+"t",
+110,
+84,
+"5",
+"w",
+26
+],
+[
+"t",
+184,
+84,
+"6",
+"w",
+26
+],
+[
+"t",
+258,
+84,
+"7",
+"w",
+26
+],
+[
+"t",
+332,
+84,
+"?",
+"w",
+26
+]
+]
+}
+],
+[
+"Write the parts and the whole.",
+[
+{
+"crop": [
+-4,
+-6,
+376,
+126
+],
+"h": 150,
+"k": "own",
+"marks": [
+[
+"x",
+12,
+10,
+48,
+40
+],
+[
+"x",
+86,
+10,
+48,
+40
+]
+]
+},
+{
+"k": "gk",
+"p": [
+[
+"pw",
+"10",
+[
+"2",
+"?"
+]
+]
+]
+}
+]
+],
+[
+"So write how many candies Mo has.",
+[
+{
+"crop": [
+-4,
+-6,
+376,
+126
+],
+"h": 190,
+"k": "own",
+"marks": [
+[
+"x",
+12,
+10,
+48,
+40
+],
+[
+"x",
+86,
+10,
+48,
+40
+]
+]
+},
+{
+"k": "gk",
+"p": [
+[
+"eq",
+"Mo has [?] candies.",
+38
+]
+]
+}
+]
+]
+]
+},
+"say": [
+"The whole is 10.",
+"Saad has 2.",
+"Mo has 8.",
+"2 + 8 = 10."
+],
+"steps": [
+"The whole is 10 candies.",
+"Saad has 2. Cross out 2 candies.",
+"Count the rest. || There are 8.",
+"So Mo has 8 candies. 2 + 8 = 10."
+],
+"why": "The 2 parts make 10: 2 for Saad and 8 for Mo."
+}
+},
+"e2988be848fa": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Addition - add together</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ How many bears in all?</div><div class=\"pvis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 238 100\" width=\"238\" height=\"100\"><rect x=\"4\" y=\"4\" width=\"46\" height=\"46\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.5\"></rect><circle cx=\"15.877199999999998\" cy=\"16.235999999999997\" r=\"5.7408\" fill=\"#f4f1ea\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"38.1228\" cy=\"16.235999999999997\" r=\"5.7408\" fill=\"#f4f1ea\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"27.0\" cy=\"28.435200000000002\" r=\"14.7108\" fill=\"#f4f1ea\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"21.618\" cy=\"25.564799999999998\" r=\"1.7940000000000003\" fill=\"#222\"></circle><circle cx=\"32.382\" cy=\"25.564799999999998\" r=\"1.7940000000000003\" fill=\"#222\"></circle><ellipse cx=\"27.0\" cy=\"33.278999999999996\" rx=\"3.9468\" ry=\"2.6910000000000003\" fill=\"#222\"></ellipse><rect x=\"50\" y=\"4\" width=\"46\" height=\"46\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.5\"></rect><circle cx=\"61.8772\" cy=\"16.235999999999997\" r=\"5.7408\" fill=\"#f4f1ea\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"84.1228\" cy=\"16.235999999999997\" r=\"5.7408\" fill=\"#f4f1ea\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"73.0\" cy=\"28.435200000000002\" r=\"14.7108\" fill=\"#f4f1ea\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"67.618\" cy=\"25.564799999999998\" r=\"1.7940000000000003\" fill=\"#222\"></circle><circle cx=\"78.382\" cy=\"25.564799999999998\" r=\"1.7940000000000003\" fill=\"#222\"></circle><ellipse cx=\"73.0\" cy=\"33.278999999999996\" rx=\"3.9468\" ry=\"2.6910000000000003\" fill=\"#222\"></ellipse><rect x=\"96\" y=\"4\" width=\"46\" height=\"46\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.5\"></rect><circle cx=\"107.8772\" cy=\"16.235999999999997\" r=\"5.7408\" fill=\"#f4f1ea\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"130.1228\" cy=\"16.235999999999997\" r=\"5.7408\" fill=\"#f4f1ea\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"119.0\" cy=\"28.435200000000002\" r=\"14.7108\" fill=\"#f4f1ea\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"113.618\" cy=\"25.564799999999998\" r=\"1.7940000000000003\" fill=\"#222\"></circle><circle cx=\"124.382\" cy=\"25.564799999999998\" r=\"1.7940000000000003\" fill=\"#222\"></circle><ellipse cx=\"119.0\" cy=\"33.278999999999996\" rx=\"3.9468\" ry=\"2.6910000000000003\" fill=\"#222\"></ellipse><rect x=\"142\" y=\"4\" width=\"46\" height=\"46\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.5\"></rect><circle cx=\"153.8772\" cy=\"16.235999999999997\" r=\"5.7408\" fill=\"#f4f1ea\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"176.1228\" cy=\"16.235999999999997\" r=\"5.7408\" fill=\"#f4f1ea\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"165.0\" cy=\"28.435200000000002\" r=\"14.7108\" fill=\"#f4f1ea\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"159.618\" cy=\"25.564799999999998\" r=\"1.7940000000000003\" fill=\"#222\"></circle><circle cx=\"170.382\" cy=\"25.564799999999998\" r=\"1.7940000000000003\" fill=\"#222\"></circle><ellipse cx=\"165.0\" cy=\"33.278999999999996\" rx=\"3.9468\" ry=\"2.6910000000000003\" fill=\"#222\"></ellipse><rect x=\"188\" y=\"4\" width=\"46\" height=\"46\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.5\"></rect><circle cx=\"199.8772\" cy=\"16.235999999999997\" r=\"5.7408\" fill=\"#f4f1ea\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"222.1228\" cy=\"16.235999999999997\" r=\"5.7408\" fill=\"#f4f1ea\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"211.0\" cy=\"28.435200000000002\" r=\"14.7108\" fill=\"#f4f1ea\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"205.618\" cy=\"25.564799999999998\" r=\"1.7940000000000003\" fill=\"#222\"></circle><circle cx=\"216.382\" cy=\"25.564799999999998\" r=\"1.7940000000000003\" fill=\"#222\"></circle><ellipse cx=\"211.0\" cy=\"33.278999999999996\" rx=\"3.9468\" ry=\"2.6910000000000003\" fill=\"#222\"></ellipse><rect x=\"4\" y=\"50\" width=\"46\" height=\"46\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.5\"></rect><circle cx=\"15.877199999999998\" cy=\"62.236\" r=\"5.7408\" fill=\"#8a5a2b\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"38.1228\" cy=\"62.236\" r=\"5.7408\" fill=\"#8a5a2b\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"27.0\" cy=\"74.4352\" r=\"14.7108\" fill=\"#8a5a2b\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"21.618\" cy=\"71.5648\" r=\"1.7940000000000003\" fill=\"#222\"></circle><circle cx=\"32.382\" cy=\"71.5648\" r=\"1.7940000000000003\" fill=\"#222\"></circle><ellipse cx=\"27.0\" cy=\"79.279\" rx=\"3.9468\" ry=\"2.6910000000000003\" fill=\"#222\"></ellipse><rect x=\"50\" y=\"50\" width=\"46\" height=\"46\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.5\"></rect><circle cx=\"61.8772\" cy=\"62.236\" r=\"5.7408\" fill=\"#8a5a2b\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"84.1228\" cy=\"62.236\" r=\"5.7408\" fill=\"#8a5a2b\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"73.0\" cy=\"74.4352\" r=\"14.7108\" fill=\"#8a5a2b\" stroke=\"#222\" stroke-width=\"1.8\"></circle><circle cx=\"67.618\" cy=\"71.5648\" r=\"1.7940000000000003\" fill=\"#222\"></circle><circle cx=\"78.382\" cy=\"71.5648\" r=\"1.7940000000000003\" fill=\"#222\"></circle><ellipse cx=\"73.0\" cy=\"79.279\" rx=\"3.9468\" ry=\"2.6910000000000003\" fill=\"#222\"></ellipse><rect x=\"96\" y=\"50\" width=\"46\" height=\"46\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.5\"></rect><rect x=\"142\" y=\"50\" width=\"46\" height=\"46\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.5\"></rect><rect x=\"188\" y=\"50\" width=\"46\" height=\"46\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"2.5\"></rect></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"5\"><span class=\"jd\"><span class=\"kd ans\">5</span></span></span> + <span class=\"jbox\" data-an=\"2\"><span class=\"jd\"><span class=\"kd ans\">2</span></span></span> = <span class=\"jbox\" data-an=\"7\"><span class=\"jd\"><span class=\"kd ans\">7</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 5 white, 2 brown. 7 bears in all. 5 + 2 = 7</div></section>",
+"card": "<h4>Teaching point</h4><p>Count each part, then in all. The white bears and the brown bears are the 2 parts.</p><h4>How to do it</h4><ol><li>Count the white bears: 5.</li><li>Count the brown bears: 2.</li><li>Count on from 5: 6, 7.</li><li>Write 7.</li></ol><h4>ELL access</h4><p>Students say: “I count each part, / then *in all*. | 5 + 2 = [7]. / [7] bears in all.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put counters of 2 colors on a ten frame to match the bears.</li><li>Count one part, then the other part.</li><li>Count them all.</li></ol><h5>Visual</h5><ol><li>Point to the white bears on the slide.</li><li>Point to the brown bears.</li><li>Count all.</li></ol><h5>Teacher words</h5><p>“The parts are 5 and 2. Together they make the whole: 7 bears.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [5, 2], &quot;answer&quot;: 7}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [5, 2]}, {&quot;k&quot;: &quot;storymat&quot;, &quot;scene&quot;: &quot;park&quot;, &quot;item&quot;: &quot;bear&quot;, &quot;start&quot;: 5, &quot;change&quot;: 2, &quot;action&quot;: &quot;together&quot;}]\"></div>",
+"l": "k-addition-add-together",
+"q": "youdo-0",
+"write": {
+"answer": "5 white and 2 brown. 5 + 2 = 7. There are 7 bears in all.",
+"goal": "We find: how many bears in all.",
+"pic": {
+"make": [
+[
+"Put 5 red counters for the white bears.",
+{
+"k": "gk",
+"p": [
+[
+"tf",
+5,
+0
+]
+]
+}
+],
+[
+"Put 2 blue counters for the brown bears.",
+{
+"k": "gk",
+"p": [
+[
+"tf",
+5,
+2
+]
+]
+}
+],
+[
+"Start at 5. Count on the blue counters.",
+{
+"k": "gk",
+"p": [
+[
+"tf",
+5,
+2
+],
+[
+"eq",
+"5 + 2 = [?]",
+44
+]
+]
+}
+]
+],
+"see": [
+[
+"Count the white bears.",
+{
+"crop": [
+-4,
+-4,
+246,
+108
+],
+"k": "own",
+"marks": [
+[
+"t",
+40,
+40,
+"1",
+"k",
+26
+],
+[
+"t",
+86,
+40,
+"2",
+"k",
+26
+],
+[
+"t",
+132,
+40,
+"3",
+"k",
+26
+],
+[
+"t",
+178,
+40,
+"4",
+"k",
+26
+],
+[
+"t",
+224,
+40,
+"5",
+"k",
+26
+]
+]
+}
+],
+[
+"Count the brown bears.",
+{
+"crop": [
+-4,
+-4,
+246,
+108
+],
+"k": "own",
+"marks": [
+[
+"t",
+40,
+86,
+"1",
+"k",
+26
+],
+[
+"t",
+86,
+86,
+"2",
+"k",
+26
+]
+]
+}
+],
+[
+"Start at 5. Count on the brown bears.",
+{
+"crop": [
+-4,
+-4,
+246,
+108
+],
+"k": "own",
+"marks": [
+[
+"t",
+224,
+40,
+"5",
+"k",
+26
+],
+[
+"t",
+40,
+86,
+"6",
+"r",
+26
+],
+[
+"t",
+86,
+86,
+"?",
+"r",
+26
+]
+]
+}
+],
+[
+"So write how many bears in all.",
+[
+{
+"crop": [
+-4,
+-4,
+246,
+108
+],
+"h": 220,
+"k": "own"
+},
+{
+"k": "gk",
+"p": [
+[
+"eq",
+"5 + 2 = [?]",
+44
+]
+]
+}
+]
+]
+],
+"write": [
+{
+"crop": [
+-4,
+-4,
+246,
+108
+],
+"k": "own",
+"marks": [
+[
+"t",
+40,
+40,
+"1",
+"k",
+26
+],
+[
+"t",
+86,
+40,
+"2",
+"k",
+26
+],
+[
+"t",
+132,
+40,
+"3",
+"k",
+26
+],
+[
+"t",
+178,
+40,
+"4",
+"k",
+26
+],
+[
+"t",
+224,
+40,
+"5",
+"k",
+26
+]
+]
+},
+{
+"crop": [
+-4,
+-4,
+246,
+108
+],
+"k": "own",
+"marks": [
+[
+"t",
+40,
+86,
+"1",
+"k",
+26
+],
+[
+"t",
+86,
+86,
+"2",
+"k",
+26
+]
+]
+},
+{
+"crop": [
+-4,
+-4,
+246,
+108
+],
+"k": "own",
+"marks": [
+[
+"t",
+224,
+40,
+"5",
+"k",
+26
+],
+[
+"t",
+40,
+86,
+"6",
+"r",
+26
+],
+[
+"t",
+86,
+86,
+"7",
+"r",
+26
+]
+]
+},
+[
+{
+"crop": [
+-4,
+-4,
+246,
+108
+],
+"h": 220,
+"k": "own"
+},
+{
+"k": "gk",
+"p": [
+[
+"eq",
+"5 + 2 = {b:7}",
+44
+]
+]
+}
+]
+]
+},
+"say": [
+"5 white bears.",
+"2 brown bears.",
+"7 bears in all."
+],
+"steps": [
+"Count the white bears. || There are 5.",
+"Count the brown bears. || There are 2.",
+"Start at 5. Count on 2. || 6, 7.",
+"So 5 + 2 = 7. There are 7 bears in all."
+],
+"why": "In all means both parts together."
+}
+},
+"11bad33fe4d5": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Order objects and numbers</small></div><b class=\"badge pb\">3</b><div class=\"prompt\">★★ Order from smallest to greatest.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 364 98\" width=\"364\" height=\"98\"><rect x=\"4\" y=\"4\" width=\"100\" height=\"90\" rx=\"10\" fill=\"#eef4fb\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"54.0\" y=\"68.44\" font-family=\"Andika, sans-serif\" font-size=\"54\" font-weight=\"700\" text-anchor=\"middle\">1</text><rect x=\"132\" y=\"4\" width=\"100\" height=\"90\" rx=\"10\" fill=\"#eef4fb\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"182.0\" y=\"68.44\" font-family=\"Andika, sans-serif\" font-size=\"54\" font-weight=\"700\" text-anchor=\"middle\">7</text><rect x=\"260\" y=\"4\" width=\"100\" height=\"90\" rx=\"10\" fill=\"#eef4fb\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"310.0\" y=\"68.44\" font-family=\"Andika, sans-serif\" font-size=\"54\" font-weight=\"700\" text-anchor=\"middle\">5</text></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"1\"><span class=\"jd\"><span class=\"kd ans\">1</span></span></span>, <span class=\"jbox\" data-an=\"5\"><span class=\"jd\"><span class=\"kd ans\">5</span></span></span>, <span class=\"jbox\" data-an=\"7\"><span class=\"jd\"><span class=\"kd ans\">7</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 1, 5, 7</div></section>",
+"card": "<h4>Teaching point</h4><p>Order 1, 5, 7: smallest first.</p><h4>How to do it</h4><ol><li>Find the smallest: 1.</li><li>Find the greatest: 7.</li><li>5 goes in the middle.</li></ol><h4>ELL access</h4><p>Students say: “1 is the *smallest*. / 7 is the *greatest*. | [1], [5], [7]”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build a tower of cubes for each number.</li><li>Put the towers in order. Start with the shortest.</li><li>Say the numbers in order.</li></ol><h5>Visual</h5><ol><li>Find each number on a number line.</li><li>Read them from left to right.</li><li>Write the numbers in order.</li></ol><h5>Teacher words</h5><p>“1 is the smallest. 7 is the greatest. 5 is in the middle.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;height&quot;, &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true, &quot;items&quot;: [{&quot;name&quot;: &quot;1 cube&quot;, &quot;len&quot;: 1, &quot;color&quot;: &quot;red&quot;}, {&quot;name&quot;: &quot;7 cubes&quot;, &quot;len&quot;: 7, &quot;color&quot;: &quot;blue&quot;}, {&quot;name&quot;: &quot;5 cubes&quot;, &quot;len&quot;: 5, &quot;color&quot;: &quot;green&quot;}]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;marks&quot;: [1, 7, 5]}]\"></div>",
+"l": "k-order-objects-and-numbers",
+"q": "youdo-2",
+"write": {
+"answer": "1, 5, 7.",
+"goal": "We find: the order from smallest to greatest.",
+"say": [
+"1 is the smallest.",
+"7 is the greatest.",
+"1, 5, 7."
+],
+"steps": [
+"Look at the 3 numbers: 1, 7, 5.",
+"Which is the smallest? || It is 1. Write it first.",
+"Which is the greatest? || It is 7. Write it last.",
+"5 goes in the middle.",
+"So the order is 1, 5, 7."
+],
+"why": "On a number line, numbers to the right are greater.",
+"keep": [
+[
+{
+"k": "own",
+"h": 150
+},
+{
+"k": "cards",
+"items": [
+"?",
+"?",
+"?"
+]
+}
+],
+[
+{
+"k": "own",
+"h": 150,
+"marks": [
+[
+"ring",
+1.0,
+1,
+106.0,
+96.0
+]
+]
+},
+{
+"k": "cards",
+"items": [
+"1",
+"?",
+"?"
+]
+}
+],
+[
+{
+"k": "own",
+"h": 150,
+"marks": [
+[
+"ring",
+129.0,
+1,
+106.0,
+96.0
+]
+]
+},
+{
+"k": "cards",
+"items": [
+"1",
+"?",
+"7"
+]
+}
+],
+[
+{
+"k": "own",
+"h": 150,
+"marks": [
+[
+"ring",
+257.0,
+1,
+106.0,
+96.0
+]
+]
+},
+{
+"k": "cards",
+"items": [
+"1",
+"5",
+"7"
+]
+}
+],
+[
+{
+"k": "own",
+"h": 150
+},
+{
+"k": "cards",
+"items": [
+"1",
+"5",
+"7"
+],
+"now": [
+0,
+1,
+2
+]
+}
+]
+]
+}
 }
 }

@@ -19,6 +19,7 @@
 // drawing text >= 14 / 18 px and bigger with A+, not cut off, a band without scrolling, the problem's own set-up.
 // Screenshots (deviceScaleFactor 1, jpg) -> lessons/_kit/handoff/team/qa/aplus/ with --shots.
 'use strict';
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const path = require('path'), fs = require('fs');

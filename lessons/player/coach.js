@@ -485,7 +485,7 @@
     M.ready = true;
     // wave 3 (Team Flow): the first-visit tour, the End of lesson card, the Lesson | Number Fluency switch
     if (DIR) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = DIR + 'flow.css'; document.head.appendChild(l);
-      ['tour', 'endlesson', 'nfswitch', 'twodays'].forEach(n => { const sc = document.createElement('script'); sc.src = DIR + n + '.js'; document.body.appendChild(sc); }); }
+      ['tour', 'exitcorrections', 'endlesson', 'nfswitch', 'twodays'].forEach(n => { const sc = document.createElement('script'); sc.src = DIR + n + '.js'; document.body.appendChild(sc); }); }
   })();
   Object.assign(M, { items: ITEMS, rect, open: openMap, close: closeMap, setView, view: curView });
 })();
