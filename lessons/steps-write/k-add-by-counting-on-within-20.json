@@ -16,6 +16,7 @@
   "answer": "The next number is 9."
  },
  "warm-3": {
+  "asks": {"n": 4, "2": "Which shape has 3 straight sides?"},
   "goal": "We find: which shape is the triangle.",
   "steps": [
    "Look at each shape.",
@@ -32,6 +33,7 @@
   "answer": "The triangle is in the middle."
  },
  "warm-0": {
+  "asks": {"n": 4, "2": "We counted 6. What numbers come next?"},
   "goal": "We find: how many balls?",
   "steps": [
    "Touch each ball once.",
@@ -48,6 +50,7 @@
   "answer": "There are 8 balls."
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "How many jumps from 5 to 8?"},
   "goal": "We find: 5 + ? = 8",
   "steps": [
    "The whole is 8. One part is 5.",
@@ -271,6 +274,7 @@
   "answer": "3 are left. 5 − 2 = 3."
  },
  "youdo-4": {
+  "asks": {"n": 3, "2": "Make 3 jumps from 6. Where are you?"},
   "goal": "We find: 6 + 3. Then we circle it.",
   "steps": [
    "Start at 6 on the number track.",
@@ -286,6 +290,7 @@
   "answer": "6 + 3 = 9. Circle 9."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "How many jumps from 7 to 10?"},
   "goal": "We find: 7 + ? = 10",
   "steps": [
    "Start at 7. Count up to 10.",
@@ -377,6 +382,7 @@
   "box": ["7"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Where does the first jump land?"},
   "goal": "We decide: who finds 5 + 4 the right way?",
   "steps": [
    "Start at 5. 5 is not a jump.",
@@ -439,6 +445,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Whose first jump is not correct?"},
   "goal": "We decide: who finds 5 + 5 the right way?",
   "steps": [
    "Start at 5. 5 is not a jump.",

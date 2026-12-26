@@ -79,6 +79,7 @@
   "answer": "6 × 4 = 24."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 6,482 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 4.",
@@ -115,6 +116,7 @@
   "answer": "456 + 378 = 834."
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "How many hundreds are in 200?"},
   "goal": "We find: the missing number in each sentence.",
   "steps": [
    "50 is 5 tens. 50 = 5 × 10.",
@@ -207,6 +209,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "How many hundreds is 7 × 300?"},
   "goal": "We decide: is each number sentence true?",
   "steps": [
    "60 × 30 is 18 hundreds: 1,800. The card says 180. False.",
@@ -456,6 +459,7 @@
   "fill": ["32"]
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "Jassim multiplies by 7. Is that sharing?"},
   "goal": "We decide: who is right, Jassim or Badr?",
   "steps": [
    "÷ 70 is ÷ 10 and then ÷ 7.",

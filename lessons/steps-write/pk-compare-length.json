@@ -124,6 +124,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Where are the 2 ends?"},
   "goal": "We find: the 2 ends of the worm.",
   "steps": [
    "Look at the worm.",
@@ -430,6 +431,7 @@
   "note": "Any worm that starts at the line and goes past the end of the yellow worm is right."
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "How do we find a longer ribbon?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Look at the end of the red ribbon.",

@@ -65,6 +65,7 @@
   "answer": "4,826 + 3,597 = 8,423."
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "In yellow : red, which number goes first?"},
   "goal": "We find: red : yellow, then yellow : red.",
   "steps": [
    "For every 4 red, there are 5 yellow. Draw 1 group.",
@@ -131,6 +132,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 red and 5 blue"]}]], "write": [{"k": "eq", "rows": ["3 red and 5 blue"]}, {"k": "eq", "rows": ["3 red and 5 blue"]}, {"k": "eq", "rows": ["3 red and 5 blue"]}, {"k": "eq", "rows": ["3 red and 5 blue", "6 red and 10 blue", "9 red and 15 blue"]}]}
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "With red first, what does 3 : 2 mean?"},
   "goal": "We decide: is 2 : 3 the same as 3 : 2?",
   "steps": [
    "Use the order red : blue.",
@@ -194,6 +196,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "What happens to 4 : 5 when we double both numbers?"},
   "goal": "We decide: is each one true or false?",
   "steps": [
    "3 : 2 is read “3 to 2”. True.",
@@ -249,6 +252,7 @@
   "fill": ["2"]
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "In yellow to red, which color goes first?"},
   "goal": "We find: the ratio of red to yellow, then of yellow to red.",
   "steps": [
    "Count the red circles. There are 3.",
@@ -283,6 +287,7 @@
   "fill": ["2", "2"]
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "In what order do we write the 3 numbers?"},
   "goal": "We find: the ratio of carrots to apples to bananas.",
   "steps": [
    "Count the carrots. There are 3.",
@@ -316,6 +321,7 @@
   "fill": ["2"]
  },
  "wedo-0": {
+  "asks": {"n": 3, "2": "Which number goes first: 4 circles or 5 triangles?"},
   "goal": "We find: the ratio of circles to triangles.",
   "steps": [
    "Count the circles. There are 4.",
@@ -345,6 +351,7 @@
   "fill": ["5"]
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "In red to blue, which color goes first?"},
   "goal": "We find: the ratio of red to blue.",
   "steps": [
    "Count the red circles. There are 5.",
@@ -374,6 +381,7 @@
   "fill": ["3"]
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "Which number goes first: 2 or 7?"},
   "goal": "We find: the ratio of stars to circles.",
   "steps": [
    "Count the stars. There are 2.",
@@ -403,6 +411,7 @@
   "fill": ["7"]
  },
  "youdo-2": {
+  "asks": {"n": 3, "2": "Is orange to green 1 : 4 or 4 : 1?"},
   "goal": "We find: the ratio of orange to green.",
   "steps": [
    "Count the orange circles. There is 1.",
@@ -432,6 +441,7 @@
   "fill": ["4"]
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "Which number goes first, second and third?"},
   "goal": "We find: the ratio of A to B to C.",
   "steps": [
    "Count the parts of A. There are 2.",
@@ -464,6 +474,7 @@
   "fill": ["1"]
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "What does the 8 in c) count?"},
   "goal": "We decide: which ratio is green : purple?",
   "steps": [
    "Count the green parts. There are 2. The first number is 2.",
@@ -563,6 +574,7 @@
   "fill": ["8", "16", "9", "12"]
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "Do 4 : 1 and 1 : 4 have the same picture?"},
   "goal": "We decide: is 4 : 1 the same as 1 : 4?",
   "steps": [
    "4 : 1 means 4 red for every 1 blue.",

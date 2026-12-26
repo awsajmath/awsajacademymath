@@ -24,6 +24,7 @@
   "fill": ["6", "2"]
  },
  "warm-3": {
+  "asks": {"n": 12, "5": "We have 500. What number is one ten more?"},
   "goal": "We find: the number for 5 hundreds, 2 tens, 4 ones.",
   "steps": [
    "Hundreds: 5. Tens: 2. Ones: 4.",
@@ -52,6 +53,7 @@
   "answer": "36 ÷ 4 = 9."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15.",
@@ -330,6 +332,7 @@
   "answer": "604 − 258 = 346."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "Where does the shading end on each bar?"},
   "goal": "We decide: do 1/2 and 2/4 have the same amount shaded?",
   "steps": [
    "The 2 bars are the same length.",
@@ -378,6 +381,7 @@
   "fill": ["5"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Which is smaller: 1 fifth or 1 fourth?"},
   "goal": "We decide: is 2/5 equal to 2/4?",
   "steps": [
    "The bars are the same length.",
@@ -445,6 +449,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Can splitting in halves ever give 9 parts?"},
   "goal": "We decide: can we find all the equivalent fractions with halves only?",
   "steps": [
    "Start with 1/3. Halves give 6 parts, then 12 parts, then 24 parts.",
@@ -478,6 +483,7 @@
   "box": ["3"]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Which is smaller: 1 sixth or 1 fourth?"},
   "goal": "We decide: is 3/6 equal to 3/4?",
   "steps": [
    "The bars are the same length.",
@@ -496,6 +502,7 @@
   "ask": "Yousef says 3/6 is equal to 3/4. Do you agree? {Yes|*No} // The shaded amounts are {the same|*different}"
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Each fourth is now 2 parts. How many parts are shaded?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Split each fourth into 2 equal parts.",
@@ -513,6 +520,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3/4 = ?/?"]}]], "write": [{"k": "eq", "rows": ["3/4 = ?/?"]}, {"k": "eq", "rows": ["3/4 = ?/8"]}, {"k": "eq", "rows": ["3/4 = 6/8"]}, {"k": "eq", "rows": ["3/4 = 6/8", "3/4 = 9/12", "3/4 = 12/16"]}]}
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "How many sixths make 1 half?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "6 must be a denominator. Put 1 on the other fraction.",

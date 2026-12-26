@@ -15,6 +15,7 @@
   "answer": "The perimeter is 26 cm."
  },
  "pre-0": {
+  "asks": {"n": 4, "1": "Which column is the 3 in?"},
   "goal": "We find: the value of the 3 in 0.34.",
   "steps": [
    "Find the 3 in 0.34.",
@@ -61,6 +62,7 @@
   "answer": "8 × 7 = 56."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 346 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 4.",

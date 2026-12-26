@@ -222,6 +222,7 @@
   "answer": "Estimate: 2 × 0.2 = 0.4. 24 × 2 = 48. 2.4 × 0.2 = 0.48."
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Which number has more tenths: 0.80 or 0.75?"},
   "goal": "We decide: how 0.8 and 0.75 compare.",
   "steps": [
    "Write 0.8 as 0.80.",
@@ -278,6 +279,7 @@
   "fill": ["3.00", "3.00"]
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "5 × 4 is 20. How many hundredths is 0.5 × 0.4?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "0.3 × 0.3: 3 × 3 = 9 hundredths = 0.09, not 0.9. False.",

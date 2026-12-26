@@ -17,6 +17,7 @@
   "keep": [{"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60]}], ["t", "1 hour = 60 minutes", "k", 30]]]}, 0, {"k": "gk", "p": [["b10", 0, 6, 0, {"a": [0, 6, 0], "lab": "6 tens + 6 tens = ? tens"}]]}, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [60, "60", "g"]], "top": "120 minutes"}]}]
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "We are at 10:00. Where does the next jump of 10 minutes land?"},
   "goal": "We find: 09:50 + 20 minutes.",
   "steps": [
    "Start at 09:50.",
@@ -33,6 +34,7 @@
   "answer": "09:50 + 20 minutes = 10:10."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "How many jumps of 1 minute did we make?"},
   "goal": "We find: the minutes from 09:54 to 10:00.",
   "steps": [
    "Start at 09:54.",
@@ -106,6 +108,7 @@
   "keep": [{"k": "open", "stops": ["10:48", "11:00", "12:00", "12:05"], "jumps": [], "at": [0, 3, 9, 10.5]}, {"k": "open", "stops": ["10:48", "11:00", "12:00", "12:05"], "jumps": [[0, 1, "12 min"]], "at": [0, 3, 9, 10.5]}, {"k": "open", "stops": ["10:48", "11:00", "12:00", "12:05"], "jumps": [[0, 1, "12 min"], [1, 2, "1 hour"]], "at": [0, 3, 9, 10.5]}, {"k": "open", "stops": ["10:48", "11:00", "12:00", "12:05"], "jumps": [[0, 1, "12 min"], [1, 2, "1 hour"], [2, 3, "5 min"]], "at": [0, 3, 9, 10.5]}, [{"k": "open", "stops": ["10:48", "11:00", "12:00", "12:05"], "jumps": [[0, 1, "12 min"], [1, 2, "1 hour"], [2, 3, "5 min"]], "at": [0, 3, 9, 10.5]}, {"k": "eq", "rows": ["12 + 5 = 17 min", "1 h + 17 min = ?"], "size": 30}], [{"k": "open", "stops": ["10:48", "11:00", "12:00", "12:05"], "jumps": [[0, 1, "12 min"], [1, 2, "1 hour"], [2, 3, "5 min"]], "at": [0, 3, 9, 10.5]}, {"k": "eq", "rows": ["1 h 17 min"]}]]
  },
  "youdo-2": {
+  "asks": {"n": 6, "2": "Which o’clock comes next after 14:00? How long is that jump?"},
   "goal": "We find: the duration from 13:50 to 15:05.",
   "steps": [
    "Start at 13:50. Jump to the o’clock first.",
@@ -215,6 +218,7 @@
   "fill": ["5 pm"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "How many minutes are in an hour? What did Omar use?"},
   "goal": "We decide: is 08:40 to 09:20 80 minutes?",
   "steps": [
    "Count on from 08:40 to 09:00: 20 minutes.",
@@ -247,6 +251,7 @@
   "fill": ["40"]
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "Which train has the gray box at the Airport?"},
   "goal": "We find: the train that does not stop at the Airport.",
   "steps": [
    "Find the Airport row in the schedule.",
@@ -277,6 +282,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "The trip takes 1 h 15 min. When does this bus get to the Library?"},
   "goal": "We find: one that works.",
   "steps": [
    "Pick a start: 08:10.",
@@ -295,6 +301,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["School 08:10 Park ? Library ?"]}]], "write": [{"k": "eq", "rows": ["School 08:10 Park ? Library ?"]}, {"k": "eq", "rows": ["School 08:10 Park ? Library 09:25"]}, {"k": "eq", "rows": ["School 08:10 Park 08:40 Library 09:25"]}, {"k": "eq", "rows": ["School 08:10 Park 08:40 Library 09:25"]}]}
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "How many minutes are there from 11:00 to 11:12?"},
   "goal": "We find: the duration from 09:54 to 11:12.",
   "steps": [
    "09:54 to 10:00 is 6 min.",
@@ -360,6 +367,7 @@
   "fill": ["27 min", "27"]
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "The box has no time. What does that tell us?"},
   "goal": "We decide: why is the Souq box for Bus C gray?",
   "steps": [
    "A time in a box tells us when the bus is at that place.",
@@ -390,6 +398,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Which time comes first after 08:20?"},
   "boxes": [
    "Bus C",
    "09:20"
@@ -412,6 +421,7 @@
   "ask": "Yousef is at School at 08:20. Find the next bus. Find when it gets to the Library. // Next bus: [C]. It gets to the Library at [09:20]."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Which time comes first after 08:00?"},
   "goal": "We find: the next bus, and when it gets to the Library.",
   "steps": [
    "Bus A left at 07:45. This is before 08:00.",
@@ -475,6 +485,7 @@
   "fill": ["45"]
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "Where the row and the column meet, what is the time?"},
   "goal": "We find: the time Train 2 gets to the Museum.",
   "steps": [
    "The rows are places. The columns are trains.",
@@ -522,6 +533,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["09:45 to ?"]}]], "write": [{"k": "eq", "rows": ["09:45 to ?"]}, {"k": "eq", "rows": ["09:45 to ?"]}, {"k": "eq", "rows": ["09:45 to ?"]}, {"k": "eq", "rows": ["09:45 to 10:20", "09:30 to 10:05", "09:50 to 10:25"]}]}
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "Which time in the row comes first after 08:20?"},
   "goal": "We find: the time of the next bus at the Souq.",
   "steps": [
    "Find the Souq row.",
@@ -539,6 +551,7 @@
   "keep": [{"k": "own", "marks": [["ring", 5, 122, 447, 54]]}, {"k": "own", "marks": [["ring", 193, 124, 124, 50], ["ring", 325, 124, 124, 50]]}, [{"k": "own", "h": 230, "marks": [["x", 200, 128, 110, 42]]}, {"k": "open", "stops": ["07:58", "08:20 now", "08:23"], "jumps": []}], [{"k": "own", "h": 230, "marks": [["x", 200, 128, 110, 42], ["ring", 325, 124, 124, 50]]}, {"k": "open", "stops": ["07:58", "08:20 now", "08:23"], "jumps": [[1, 2, "next bus"]]}]]
  },
  "youdo-8": {
+  "asks": {"n": 4, "3": "Where the row and the column meet, what is the time?"},
   "goal": "We find: the time Bus B gets to the Park.",
   "steps": [
    "The rows are places. The columns are buses.",
@@ -556,6 +569,7 @@
   "pic": {"fp": "1a54408", "make": [["Find Park at the side of the table. Put a green paper strip under this row.", {"k": "own", "marks": [["fill", -4, 235, 596, 9, "g"]], "crop": [-8, -2, 605, 308]}], ["Put your finger on Park. Move it to the right.", {"k": "own", "marks": [["fill", -4, 235, 596, 9, "g"], ["arrow", 150, 229, 299, 229, "r"]], "crop": [-8, -2, 605, 308]}], ["Find Bus B at the top. Stop your finger under it. Read the time.", {"k": "own", "marks": [["fill", -4, 235, 596, 9, "g"], ["path", "M324,7 H450 V59 H324 Z", "r"]], "crop": [-8, -2, 605, 308]}]], "see": [["Look at the table. The School row has 08:10 for Bus B. The bus starts here.", {"k": "own", "marks": [["ring", 7, 67, 180, 48], ["path", "M324,7 H450 V59 H324 Z", "r"], ["ring", 331, 69, 112, 44]], "crop": [-8, -2, 605, 308]}], ["Find Bus B at the top. Draw a red box around its column.", {"k": "own", "marks": [["path", "M324,7 H450 V291 H324 Z", "r"]], "crop": [-8, -2, 605, 308]}], ["Find Park at the side. Draw a green box around its row.", {"k": "own", "marks": [["path", "M324,7 H450 V291 H324 Z", "r"], ["path", "M7,182 H582 V232 H7 Z", "g"]], "crop": [-8, -2, 605, 308]}], ["So write the time in the box where the row and the column meet.", {"k": "own", "marks": [["path", "M324,7 H450 V291 H324 Z", "r"], ["path", "M7,182 H582 V232 H7 Z", "g"]], "crop": [-8, -2, 605, 308]}]]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "How many minutes are in an hour? What did Sara use?"},
   "goal": "We decide: is 07:45 to 08:20 75 minutes?",
   "steps": [
    "Count on from 07:45 to 08:00: 15 minutes.",

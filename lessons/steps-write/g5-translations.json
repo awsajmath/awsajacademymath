@@ -29,6 +29,7 @@
   "answer": "48 ÷ 6 = 8."
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "We move 3 right. Which coordinate changes? How?"},
   "goal": "We find: the new coordinates after the move.",
   "steps": [
    "Find (1, 4): 1 right, 4 up. The move starts here.",
@@ -47,6 +48,7 @@
   "keep": [{"k": "grid", "x": [-1, 6], "y": [-3, 5], "pts": [[1, 4, "", "r"]], "polys": [{"p": [[1, 4.6], [1, 4.6], [1, 4.6]], "c": "r", "t": "(1, 4)"}], "arrows": []}, {"k": "grid", "x": [-1, 6], "y": [-3, 5], "pts": [[1, 4, "", "r"]], "polys": [{"p": [[1, 4.6], [1, 4.6], [1, 4.6]], "c": "r", "t": "(1, 4)"}], "arrows": [[1, 4, 4, 4, "3 right"]]}, {"k": "grid", "x": [-1, 6], "y": [-3, 5], "pts": [[1, 4, "", "r"], [4, -2, "?", "b"]], "polys": [{"p": [[1, 4.6], [1, 4.6], [1, 4.6]], "c": "r", "t": "(1, 4)"}], "arrows": [[1, 4, 4, 4, "3 right"], [4, 4, 4, -1.8, "6 down"]]}, [{"k": "grid", "x": [-1, 6], "y": [-3, 5], "pts": [[1, 4, "", "r"], [4, -2, "(4, −2)", "b"]], "polys": [{"p": [[1, 4.6], [1, 4.6], [1, 4.6]], "c": "r", "t": "(1, 4)"}], "arrows": [[1, 4, 4, 4, "3 right"], [4, 4, 4, -1.8, "6 down"]], "h": 300}, {"k": "gk", "p": [["eq", "(1 + 3, 4 − 6) = ({b:4}, {b:−2})", 36]]}]]
  },
  "exit-1": {
+  "asks": {"n": 3, "1": "How many squares is it from x = −1 to x = 3?"},
   "goal": "We find: how many squares right and down from (−1, 2) to (3, −1).",
   "steps": [
    "Right or left: x goes from −1 to 3. Count the squares across.",
@@ -64,6 +66,7 @@
   "keep": [{"k": "grid", "x": [-2, 5], "y": [-3, 4], "pts": [[-1, 2, "", "r"], [3, -1, "(3, −1)", "b"]], "polys": [{"p": [[-1, 2.6], [-1, 2.6], [-1, 2.6]], "c": "r", "t": "(−1, 2)"}], "arrows": [[-1, 2, 3, 2, "?"]]}, {"k": "grid", "x": [-2, 5], "y": [-3, 4], "pts": [[-1, 2, "", "r"], [3, -1, "(3, −1)", "b"]], "polys": [{"p": [[-1, 2.6], [-1, 2.6], [-1, 2.6]], "c": "r", "t": "(−1, 2)"}], "arrows": [[-1, 2, 3, 2, "4 right"], [3, 2, 3, -0.8, "?"]]}, {"k": "grid", "x": [-2, 5], "y": [-3, 4], "pts": [[-1, 2, "", "r"], [3, -1, "(3, −1)", "b"]], "polys": [{"p": [[-1, 2.6], [-1, 2.6], [-1, 2.6]], "c": "r", "t": "(−1, 2)"}], "arrows": [[-1, 2, 3, 2, "4 right"], [3, 2, 3, -0.8, "3 down"]]}]
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "We move 3 down. Which coordinate changes? How?"},
   "goal": "We find: the new vertices of the triangle.",
   "steps": [
    "Each vertex moves 4 right and 3 down.",
@@ -81,6 +84,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "We move 5 down. Does x or y change?"},
   "goal": "We find: the new coordinates after the move.",
   "steps": [
    "Find (2, 3): 2 right, 3 up. The move starts here.",
@@ -97,6 +101,7 @@
   "answer": "(6, −2)"
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "We move 3 left. What do we do to each x-coordinate?"},
   "goal": "We find: the new vertices of the rectangle.",
   "steps": [
    "Each vertex moves 3 left and 2 up.",
@@ -114,6 +119,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "How many squares right is Q from P?"},
   "goal": "We find: how many squares right from P to Q.",
   "steps": [
    "Start at P. Do not count P.",
@@ -146,6 +152,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "We only move left. Do the y-coordinates change?"},
   "goal": "We find: the new vertices of the triangle.",
   "steps": [
    "Each vertex moves 6 left.",
@@ -162,6 +169,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "We are under the vertex of B. How many squares up is it?"},
   "goal": "We find: the move from shape A to shape B.",
   "steps": [
    "Pick the top left vertex of shape A. Find the same vertex of shape B.",
@@ -215,6 +223,7 @@
   "answer": "4,750 + 2,368 = 7,118."
  },
  "ido-0": {
+  "asks": {"n": 3, "1": "We are under Q. How many squares up is it?"},
   "goal": "We find: how P moves to Q.",
   "steps": [
    "Start at P. Count the squares right until you are under Q: 5.",
@@ -231,6 +240,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "Does the shape flip or turn in a translation?"},
   "goal": "We decide: is a translation a slide, a flip or a turn?",
   "steps": [
    "A flip turns the shape over.",
@@ -255,6 +265,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "Now go 3 down. Which number changes: x or y?"},
   "goal": "We find: the new point after the translation.",
   "steps": [
    "Go 4 right: x changes. −1 + 4 = 3.",
@@ -311,6 +322,7 @@
   "fill": ["55"]
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "We move a point up. Does x or y change?"},
   "goal": "We decide: is each sentence True or False?",
   "steps": [
    "A translation only slides. It does not turn. False.",
@@ -343,6 +355,7 @@
   "fill": ["False", "True", "False"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "Where is each vertex after the move?"},
   "goal": "We find: one that works.",
   "steps": [
    "Start on the left side, near the top.",
@@ -361,6 +374,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M176 174L248 174L176 66z", "r"], ["dot", 176.0, 174, "r"], ["dot", 248.0, 174, "r"], ["dot", 176.0, 66, "r"], ["path", "M356 246L428 246L356 138z", "b"], ["t", 356.0, 228, "1", "k", 21], ["t", 428.0, 228, "3", "k", 21], ["dot", 356.0, 246, "b"], ["dot", 428.0, 246, "b"], ["dot", 356.0, 138, "b"]]}]}
  },
  "pre-0": {
+  "asks": {"n": 4, "3": "P is 3 down from 0. What is y?"},
   "goal": "We find: the coordinates of P.",
   "steps": [
    "Start at 0. Go across first: 2 right.",
@@ -388,6 +402,7 @@
   "fill": ["2", "−3"]
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "We are on 0. Where do we go with 1 more jump left?"},
   "goal": "We find: the number 2 left of 1.",
   "steps": [
    "Start at 1.",
@@ -414,6 +429,7 @@
   "fill": ["−1"]
  },
  "wedo-0": {
+  "asks": {"n": 5, "1": "Which corners should we use to count the move?"},
   "goal": "We decide: does A move 2 squares right and 2 squares up?",
   "steps": [
    "Saad counted the gap between the shapes.",
@@ -450,6 +466,7 @@
   "fill": ["4", "4"]
  },
  "wedo-2": {
+  "asks": {"n": 5, "4": "B is (3, 0). Which axis is it on?"},
   "goal": "We find: the places of A (0, 5) and B (3, 0) on a labeled grid.",
   "steps": [
    "Write x at the end of the line across. Write y at the top.",
@@ -491,6 +508,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "Look at the square corner of C. Did C slide or flip?"},
   "goal": "We decide: which shapes are translations of A?",
   "steps": [
    "A has its square corner at the bottom. Its long side goes up.",

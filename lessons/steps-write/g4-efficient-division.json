@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 3, "1": "Which is less: 0 tens or 8 tens?"},
   "goal": "We find: the greater number, 508 or 580.",
   "steps": [
    "The hundreds are the same. Compare the tens: 0 and 8.",
@@ -129,6 +130,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "We share 8 into 2 equal rows. How many are in each?"},
   "goal": "We find: the missing number in 8 = 2 × ?.",
   "steps": [
    "Share 8 into 2 equal rows. Put 1 in each row, then 1 more in each row.",
@@ -236,6 +238,7 @@
   ]
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "6 = 2 × 3. How can we divide by 6 in 2 steps?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Pick a number to divide by: 6.",

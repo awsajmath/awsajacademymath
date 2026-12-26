@@ -250,6 +250,7 @@
   "answer": "345 × 6 = 2,070."
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Area is inside. What do we call the distance around?"},
   "goal": "We decide: area or perimeter.",
   "steps": [
    "Area is the space inside a shape.",
@@ -295,6 +296,7 @@
   "fill": ["0.25"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Do the 2 rectangles have the same perimeter?"},
   "goal": "We decide: is each sentence true or false?",
   "steps": [
    "Sentence 1: a 6 by 2 rectangle and a 4 by 3 rectangle both have an area of 12 square cm.",
@@ -326,6 +328,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "Does the fence cover the space inside the garden?"},
   "goal": "We decide: do we need the area or the perimeter?",
   "steps": [
    "The fence goes around the garden.",
@@ -565,6 +568,7 @@
   "fill": ["39", "28"]
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Do the 2 rectangles have the same area?"},
   "goal": "We decide: is each sentence true or false?",
   "steps": [
    "Sentence 1: a 5 by 1 rectangle and a 4 by 2 rectangle both have a perimeter of 12 cm.",

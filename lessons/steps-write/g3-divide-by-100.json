@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 7, "5": "We counted 4 sides. There is 1 more. What number is next?"},
   "goal": "We find: how many sides a pentagon has.",
   "steps": [
    "Put a dot on the side you start on.",
@@ -134,6 +135,7 @@
   "makePics": [{"k": "pv", "cols": "H T O", "cnt": [{"H": 6}, {}]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 6}, {"O": 1}], "gone": {"H": 1}}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 6}, {"O": 6}], "gone": {"H": 6}, "hl": ["O"]}, {"k": "pv", "cols": "H T O", "cnt": [{"O": 6}], "rows": ["?"]}]
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "What is the inverse of × 100?"},
   "goal": "We decide: do we multiply 1,600 by 100?",
   "steps": [
    "We know 100 × the missing number = 1,600.",
@@ -267,6 +269,7 @@
   "answer": "2,500 ÷ 100 = 25."
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "Move 8 thousands 2 places right. What do they become?"},
   "goal": "We find: the one equal to 8,000 ÷ 100.",
   "steps": [
    "÷ 100: every digit moves 2 places right.",
@@ -283,6 +286,7 @@
   "keep": [1, 1, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["8", "0", "0", "0"], ["", "", "8", "0"]], {"names": ["8,000", "÷ 100"]}], ["opt", [["a) 8", "dim"], ["b) 80", "now"], ["c) 800", "dim"], ["d) 8,000", "dim"]]]]}]
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Move the digits of 3,000 two places right. What is the number?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "600 ÷ 100: digits move 2 places right. 6. True.",
@@ -319,6 +323,7 @@
   "makePics": [{"k": "pv", "cols": "Th H T O", "cnt": [{"T": 5, "O": 2}, {}]}, {"k": "eq", "rows": ["? ÷ 100 = 52", "52 × 100 = ?"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 5, "O": 2}, {"Th": 1, "H": 1}], "gone": {"T": 1, "O": 1}}, {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 5, "O": 2}, {"Th": 5, "H": 2}], "gone": {"T": 5, "O": 2}, "hl": ["Th", "H"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5, "H": 2}], "rows": ["????"]}, {"k": "eq", "rows": ["100 × ? = 1,800"]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "1800"], ["÷ 100", "??"]], "move": [0, 1]}]
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Each gem is 100 points. How many points are 20 gems?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Break apart 25 gems into 20 and 5.",
@@ -413,6 +418,7 @@
   "answer": "3 and 4 is a factor pair of 12."
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Divide by 100. What do 1 thousand and 9 hundreds become?"},
   "goal": "We decide: do we multiply 1,900 by 100?",
   "steps": [
    "We know 100 × the missing number = 1,900.",

@@ -1,5 +1,6 @@
 {
  "pre-2": {
+  "asks": {"n": 3, "2": "How many inch marks do we count to the end?"},
   "goal": "We find: 1 foot = ? inches.",
   "steps": [
    "Look at a foot ruler.",
@@ -61,6 +62,7 @@
   "answer": "2 yards = 6 feet and 5 yards = 15 feet."
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "Which is heavier: an apple or a 1 pound bag?"},
   "goal": "We decide: the best estimate for an apple.",
   "steps": [
    "Hold an apple. It is light.",
@@ -391,6 +393,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4 yards = ? feet + ? feet"]}]], "write": [{"k": "eq", "rows": ["4 yards = ? feet + ? feet"]}, {"k": "eq", "rows": ["4 yards = 5 feet + ? feet"]}, {"k": "eq", "rows": ["4 yards = 5 feet + 7 feet"]}, {"k": "eq", "rows": ["4 yards = 5 feet + 7 feet", "4 yards = 3 feet + 9 feet", "4 yards = 6 feet + 6 feet"]}]}
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "Which mass is not too light and not too heavy?"},
   "goal": "We decide: the best estimate for a laptop.",
   "steps": [
    "1 pound is about a bag of sugar.",
@@ -450,6 +453,7 @@
   "answer": "3 × 12 = 36."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 5. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 7,451 rounded to the nearest hundred.",
   "steps": [
    "Circle the hundreds digit: 4.",
@@ -485,6 +489,7 @@
   "answer": "2 × 16 = 32."
  },
  "warm-3": {
+  "asks": {"n": 5, "3": "Which bar has fewer shaded parts?"},
   "goal": "We decide: <, > or = to compare 3/5 and 4/5.",
   "steps": [
    "Draw 2 bars the same length, each in 5 equal parts.",

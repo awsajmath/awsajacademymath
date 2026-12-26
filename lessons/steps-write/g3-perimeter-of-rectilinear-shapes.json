@@ -290,6 +290,7 @@
   "answer": "The perimeter is 18 m."
  },
  "warm-1": {
+  "asks": {"n": 3, "2": "Row 1 ends on 5. Where does the last row end?"},
   "goal": "We find: how many squares.",
   "steps": [
    "2 rows of 5 squares.",
@@ -333,6 +334,7 @@
   "answer": "28 ÷ 4 = 7."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 5. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 750 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 7.",
@@ -567,6 +569,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "6 sides, but only 5 numbers. Which side did Dana miss?"},
   "goal": "We decide: is the perimeter 16 cm?",
   "steps": [
    "The shape has 6 sides.",
@@ -1696,6 +1699,7 @@
   ]
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "Does C have any right angles?"},
   "goal": "We find: all the rectilinear shapes.",
   "steps": [
    "A has straight sides and only right angles. Yes.",
@@ -2054,6 +2058,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "The shape has 6 sides. How many sides are missing?"},
   "goal": "We decide: do 5 of the sides make the perimeter?",
   "steps": [
    "Look at the shape. Count all its sides: 6.",
