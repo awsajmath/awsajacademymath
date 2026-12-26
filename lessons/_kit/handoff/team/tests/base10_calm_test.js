@@ -1,8 +1,9 @@
-// Base-ten blocks: the new set-up (Tim, 21 Dec; mockup tools-audit-18dec/45-base-ten-family) with the old solid look
-// (Tim, 21 Dec, sheet 46: strong colours, green hundreds, shaded top and side faces):
+// Base-ten blocks: the new set-up (Tim, 21 Dec; mockup tools-audit-18dec/45-base-ten-family) in flat blocks
+// (Tim, 26 Dec, base-ten-look/4-rod-styles, style 1; the strong colours and green hundreds are from 21 Dec, sheet 46):
 //   python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/base10_calm_test.js PORT
-//  1. The old solid look: every block has its lighter top and darker side face (.b10-shade t / s), no gradients or filters
-//     in the picture, no glow on a column of 10 or more; a big cube's grid runs over all three faces.
+//  1. The flat look: cubes, rods and flats are one front face with no top or side, their grid inside it; only the big cube
+//     keeps its lighter top and darker side face (.b10-shade t / s), its grid over all three faces; no gradients or filters
+//     in the picture, no glow on a column of 10 or more.
 //  2. The blocks of a column never overlap (their boxes), whatever the number (3,851, 19 tens, 2.381, a + and a − mat).
 //  3. True scale (front faces): a rod is 10 cubes long and 1 cube wide, a flat 10 x 10 cubes, a big cube's front face one flat; in decimal
 //     mode (a flat is 1 whole) the hundredth cube is one square of the flat; a rod has 9 grid lines, a flat 18.
@@ -13,6 +14,9 @@
 //  6. The Hundred flat problem (G2 Estimate on a number line to 1,000, I Do 1): its ★ chip opens base-ten blocks with the
 //     halfway plan (4 flats, 5 rods in half the next flat, 400 + 50 = 450; then 850); Try it hides the answers.
 //  7. The board's Hundred flat piece: strong green with a dark grid and a dark outline.
+//  8. The sum on 3 rows (Tim, 26 Dec, base-ten-look, layout A), Show me of a real + and a real − problem: both numbers' rows and
+//     the answer row on every step; the place a step works on wider than the others; at the end the right blocks in every
+//     place of every row, no two overlapping, the answer row's digits the answer.
 'use strict';
 require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
@@ -58,12 +62,13 @@ const BLOCKS = C => {
     const k = +(g.getAttribute('class').match(/\bk(\d)\b/) || [0, -1])[1], bs = [...g.querySelectorAll('.b10-b')], front = g.querySelector('rect.b10-b'), gl = g.querySelector('.b10-gl');
     const fb = front.getBBox();
     return { k, box: un(bs), front: { w: fb.width, h: fb.height }, lines: gl ? (gl.getAttribute('d').match(/M/g) || []).length : 0, fill: getComputedStyle(front).fill,
-      sh: [g.querySelectorAll('.b10-shade.t').length, g.querySelectorAll('.b10-shade.s').length], glTop: gl ? /l[\d.]+ -[\d.]+/.test(gl.getAttribute('d')) : false };
+      sh: [g.querySelectorAll('.b10-shade.t').length, g.querySelectorAll('.b10-shade.s').length], glTop: gl ? /l[\d.]+ -[\d.]+/.test(gl.getAttribute('d')) : false,
+      faces: bs.length, glIn: !gl || (b => b.x >= fb.x - 0.1 && b.y >= fb.y - 0.1 && b.x + b.width <= fb.x + fb.width + 0.1 && b.y + b.height <= fb.y + fb.height + 0.1)(gl.getBBox()) };
   });
 };
 
 async function gloss(b) {
-  console.log('1-4. The solid look, no overlap, true scale, the strong colours');
+  console.log('1-4. The flat look, no overlap, true scale, the strong colours');
   const { ctx, p } = await open(b, LESSON);
   const cases = [
     { k: 'base10', a: 3851, op: 'show', cols: ['Th', 'H', 'T', 'O'] }, { k: 'base10', a: 1111, op: 'show' }, { k: 'base10', a: '3.45', op: 'show', whole: 'flat' },
@@ -75,14 +80,14 @@ async function gloss(b) {
       const c = eval(C)('base10'), svg = c.v.box.querySelector('svg'), L = eval(B)(C);
       let ov = 0; for (let i = 0; i < L.length; i++) for (let j = i + 1; j < L.length; j++) { const a = L[i].box, q = L[j].box; if (a.x < q.x + q.w - 0.5 && q.x < a.x + a.w - 0.5 && a.y < q.y + q.h - 0.5 && q.y < a.y + a.h - 0.5) ov++; }
       const by = k => L.find(x => x.k === k);
-      return { n: L.length, ov, shaded: L.every(x => x.sh[0] === 1 && x.sh[1] === 1), fx: svg.querySelectorAll('linearGradient, radialGradient, filter, pattern').length,
+      return { n: L.length, ov, flat: L.every(x => x.k === 3 ? x.faces === 3 && x.sh[0] === 1 && x.sh[1] === 1 : x.faces === 1 && !x.sh[0] && !x.sh[1]), glIn: L.every(x => x.k === 3 || x.glIn), fx: svg.querySelectorAll('linearGradient, radialGradient, filter, pattern').length,
         k0: by(0), k1: by(1), k2: by(2), k3: by(3), value: c.def.summary(c).value };
     }, [C, `(${BLOCKS})`]);
     const tag = `${cfg.a}${cfg.b != null ? ' ' + cfg.op + ' ' + cfg.b : ''}${cfg.whole ? ' (' + cfg.whole + ')' : ''}`;
     ok(r.n > 0, `${tag}: blocks drawn (${r.n})`);
-    ok(r.shaded && !r.fx, `${tag}: every block has its shaded top and side faces, no gradients / filters (${r.shaded}, ${r.fx})`);
+    ok(r.flat && !r.fx, `${tag}: only big cubes have a shaded top and side, the other blocks are flat, no gradients / filters (${r.flat}, ${r.fx})`);
     if (r.k3) ok(r.k3.glTop, `${tag}: a big cube's grid runs over its top and side faces`);
-    if (r.k2) ok(r.k2.glTop, `${tag}: a flat's grid runs on over its top and side`);
+    ok(r.glIn, `${tag}: the grid of flats and rods stays inside the front face`);
     ok(!r.ov, `${tag}: no two blocks overlap (${r.ov} pairs)`);
     const u = r.k0 ? r.k0.front.w : r.k1 ? r.k1.front.w : null, near = (x, y) => Math.abs(x - y) < 0.6;
     if (r.k0) ok(near(r.k0.front.w, r.k0.front.h), `${tag}: a small cube is square (${r.k0.front.w} x ${r.k0.front.h})`);
@@ -192,9 +197,52 @@ async function flat(b) {
   }
 }
 
+// the 3-row picture: its row boxes (r 0-2 from the top, places left to right) with the blocks in each, by their middle
+const ROWS = () => {
+  const svg = window.__c.v.box.querySelector('svg'), bx = e => { const b = e.getBBox(); return { x: b.x, y: b.y, w: b.width, h: b.height }; };
+  const sc = [...svg.querySelectorAll('.b10-sum .b10-sc')].map(e => Object.assign(bx(e), { ans: e.classList.contains('ans'), z: e.classList.contains('z') }));
+  const ys = [...new Set(sc.map(c => Math.round(c.y)))].sort((a, b) => a - b), xs = [...new Set(sc.map(c => Math.round(c.x)))].sort((a, b) => a - b);
+  const n = ys.map(() => xs.map(() => 0)), kinds = xs.map(() => new Set()), L = [...svg.querySelectorAll('.b10-p')].map(g => ({ k: +g.getAttribute('class').match(/k(\d)/)[1], b: bx(g.querySelector('.b10-o')) }));
+  let lost = 0, ov = 0;
+  L.forEach(({ k, b }) => { const c = sc.find(c => b.x >= c.x - 0.5 && b.x + b.w <= c.x + c.w + 0.5 && b.y >= c.y - 0.5 && b.y + b.h <= c.y + c.h + 0.5); if (!c) return lost++; const i = xs.indexOf(Math.round(c.x)); n[ys.indexOf(Math.round(c.y))][i]++; kinds[i].add(k); });
+  L.forEach((p, i) => L.slice(i + 1).forEach(q => { const a = p.b, b = q.b; if (a.x < b.x + b.w - 0.3 && b.x < a.x + a.w - 0.3 && a.y < b.y + b.h - 0.3 && b.y < a.y + a.h - 0.3) ov++; }));
+  const top = sc.filter(c => Math.round(c.y) === ys[0]);
+  return { rows: ys.length, ans: ys.map(y => sc.filter(c => Math.round(c.y) === y).every(c => c.ans)), n, kinds: kinds.map(s => [...s].join()), lost, ov, on: top.filter(c => c.z).map(c => c.w), off: top.filter(c => !c.z).map(c => c.w),
+    dig: [...svg.querySelectorAll('.b10-anst')].map(e => e.textContent), aria: svg.getAttribute('aria-label'), steps: window.__c.dplan.steps.length };
+};
+async function rows(b) {
+  console.log('8. The sum on 3 rows');
+  for (const [lesson, slide, pick, cfg, want, ans] of [
+    ['g3-partition-a-mixed-number', 1, 2, { a: 456, b: 238, op: '+' }, [[4, 5, 6], [2, 3, 8], [6, 9, 4]], '694'],
+    ['g4-decimals-up-to-2-decimal-places', 1, 3, { a: 406, b: 258, op: '-' }, [[3, 9, 16], [2, 5, 8], [1, 4, 8]], '148']]) {
+    const { ctx, p } = await open(b, `lessons/${lesson}/index.html`), tag = `${cfg.a} ${cfg.op} ${cfg.b}`;
+    await p.evaluate(() => { try { window.AwsajPlayer.guide(true); } catch (e) { } });
+    await p.evaluate(([s, q]) => window.AwsajPlayer.nav.go(s, q), [slide, pick]); await sleep(500);
+    const hit = await p.evaluate(cfg => { const row = document.querySelector('.gbest-top[data-best]'); if (!row) return false; const i = window.AwsajPlayer.bestParse(row).list.findIndex(c => c.k === 'base10' && +c.a === cfg.a && +c.b === cfg.b && c.op === cfg.op), bt = [...row.querySelectorAll('.gbb:not(.gbecho)')][i]; if (!bt) return false; bt.click(); return true; }, cfg);
+    ok(hit, `${tag}: its star chip is there`); if (!hit) { await ctx.close(); continue; }
+    await p.waitForFunction(() => (window.__c = window.AwsajTK.live().find(x => x.def === window.AwsajTK.defs.base10 && x.root.isConnected)), null, { timeout: 8000 }); await sleep(600);
+    // a step's move is over (it ends by itself)
+    const rest = async () => { await sleep(150); await p.waitForFunction(() => !window.__c._tw, null, { timeout: 5000 }); return p.evaluate(ROWS); };
+    let s = await rest(), mid = 0; const N = s.steps;
+    for (let i = 1; i <= N; i++) {
+      if (i > 1) { await p.evaluate(() => window.__c.root.querySelector('[data-dm="next"]').click()); s = await rest(); }
+      ok(s.rows === 3 && s.ans.join() === 'false,false,true', `${tag} step ${i}: 2 number rows and the answer row at the bottom (${s.rows}, ${s.ans})`);
+      ok(!s.lost && !s.ov, `${tag} step ${i}: every block is inside its place, none overlap (${s.lost}, ${s.ov})`);
+      if (s.on.length && s.off.length) { mid++; ok(Math.min(...s.on) > 1.3 * Math.max(...s.off), `${tag} step ${i}: the working place is wider than the others (${s.on.map(Math.round)} / ${s.off.map(Math.round)})`); }
+      if (i < N) ok(!s.aria.includes(ans), `${tag} step ${i}: the answer waits (${s.aria})`);
+    }
+    ok(mid >= 3, `${tag}: a step for each place works in a wide place (${mid})`);
+    ok(JSON.stringify(s.n) === JSON.stringify(want), `${tag}: at the end the blocks of each row are ${JSON.stringify(want)} (${JSON.stringify(s.n)})`);
+    ok(s.kinds.join('|') === '2|1|0', `${tag}: flats, rods and cubes in their own places (${s.kinds.join('|')})`);
+    ok(!s.on.length && s.dig.includes(ans) && s.aria.includes(`= ${ans}`), `${tag}: the last step shows it all, the answer ${ans} (${s.dig})`);
+    ok(!p.errs.length, `${tag}: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+    await ctx.close();
+  }
+}
+
 (async () => {
   const t0 = Date.now(), b = await chromium.launch();
-  for (const f of [gloss, swap, flat]) { try { await f(b); } catch (e) { ok(false, `${f.name} crashed: ${String(e).slice(0, 300)}`); } }
+  for (const f of [gloss, swap, flat, rows]) { try { await f(b); } catch (e) { ok(false, `${f.name} crashed: ${String(e).slice(0, 300)}`); } }
   await b.close();
   console.log(`\n${passes} passed, ${fails} failed (${Math.round((Date.now() - t0) / 1000)} s)`);
   process.exit(fails ? 1 : 0);

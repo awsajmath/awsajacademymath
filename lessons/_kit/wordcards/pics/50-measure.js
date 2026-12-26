@@ -6,7 +6,7 @@ card('dirham', 'dirham;dirham (dh);dirhams (dh)', 'This coin is 50 dirhams (50 d
 const TAG = (x, y, l, k = 1) => at(x, y, pa('M-70 -40H60L96 0L60 40H-70Z', C.gold) + circ(66, 0, 8, '#fff', { w: 4 }) + T(-8, 0, l, 38, RED), k);
 card('price', 'price;cost', 'The price is QR 5.', 1, u => ball(190, 200, 100) + q(u(0), TAG(450, 200, 'QR 5', 1.5)), { m: 'what it costs' });
 card('cost', 'cost', 'Total cost: QR 5 + QR 3 = QR 8.', 2, u => ball(120, 140, 62) + T(120, 260, 'QR 5', 40) + T(230, 140, '+', 60, RED) + q(u(0), pa('M280 110L390 90L410 170L300 190Z', C.blue) + T(345, 260, 'QR 3', 40)) + q(u(1), T(450, 140, '=', 60, RED) + T(550, 140, 'QR 8', 56, RED)), { m: 'the price' });
-card('pay', 'pay', 'I pay QR 10.', 1, u => kid(110, 170, 1.5) + kid(530, 170, 1.5, C.green) + note(lerp(230, 330, u(0)), 170, 10, 170) + arr([260, 270], [390, 270], u(0), RED, 9), { m: 'give money', ar: 'يدفع', tr: "yadfa'" });
+card('pay', 'pay', 'I pay QR 10.', 1, u => kid(110, 170, 1.5) + kid(530, 170, 1.5, C.green) + note(lerp(230, 330, u(0)), 170, 10, 170) + arr([260, 270], [390, 270], u(0), RED, 9), { m: 'give money', ar: 'يدفع المال', tr: "yadfa' al-mal" });
 card('change', 'change', 'I pay QR 10. It costs QR 7. My change is QR 3.', 2, u => T(320, 80, 'pay QR 10, price QR 7', 44) + q(u(0), [0, 1, 2].map(i => note(140 + i * 180, 190, 1, 160, C.gold)).join('')) + lbl('change: QR 3', u(1), 320, 50), { m: 'the money we get back' });
 card('budget', 'budget', 'My budget is QR 20: I can spend QR 20 at most.', 2, u => note(170, 130, 10, 220) + note(420, 130, 10, 220) + q(u(0), T(320, 250, 'budget: QR 20', 52, RED)) + q(u(1), T(320, 330, 'spend: QR 18', 40) + tick(490, 328, 1.2)), { m: 'the money we can spend', ar: 'ميزانية', tr: 'mizaniyya' });
 // ==== time

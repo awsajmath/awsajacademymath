@@ -3404,11 +3404,10 @@
     [/^No writing/, ["Doesn't help my students", 'Hard to use', 'Buttons too small', 'Missing an option']],
     [/^Number Fluency/, ['Facts too hard or too easy', 'Timer problem', 'Wrong answer', 'Print problem', 'Screen too busy']]];
   function fbBad(s) {
+    // a slide with Arabic on it: no Arabic reader checks it first, corrections come through this box (Tim, 26 Dec)
+    if (s === 'slide' && fb && fb.where.view !== 'sheet' && document.querySelector('#stage section.on [lang="ar"]')) return ['Arabic is wrong'].concat(FB_TAGS.slide);
     if (s === 'general' && fb && fb.part) { const m = FB_PART_TAGS.find(x => x[0].test(fb.part)); if (m) return m[1].concat(['Other']); }
-    const T = FB_TAGS[s] || FB_TAGS.general;
-    // a slide with Arabic on it (the key words): teachers tell us here when a word is wrong (Tim, 26 Dec)
-    const N = window.AwsajPlayer.nav, sec = s === 'slide' && N && N.cur && (window.AwsajPlayer.slides || [])[N.cur()];
-    return sec && /[\u0600-\u06FF]/.test(sec.textContent) ? ['Arabic is wrong'].concat(T) : T;
+    return FB_TAGS[s] || FB_TAGS.general;
   }
   const fbAll = s => fbBad(s).concat(FB_GOOD);
   // the words over the tags and in the empty note, per scope
