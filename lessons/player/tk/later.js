@@ -1,5 +1,5 @@
-/* The tool kit comes after the lesson is ready (Tim, 25 Dec: a lesson's buttons were ready in 13.7 seconds on slow internet, now about 4.5).
-   tools.js writes this file in place of the kit's 119 files. It gives the player every tool's name (tk/names.js, made by
+/* The tool kit comes after the lesson is ready (Tim, 25 Dec: a lesson's buttons were ready in 13.7 seconds on slow internet, now about 4).
+   tools.js writes this file in place of the kit's 118 files. It gives the player every tool's name (tk/names.js, made by
    lessons/_kit/build_tool_names.js) and a small stand-in for window.AwsajTK. The files load when the page has loaded, or at once when a tool is tapped.
    A tool tapped before they are here opens by itself when they are.
      window.AwsajToolsLoad()   load them now -> a promise, done when every tool can open
@@ -58,6 +58,7 @@
       s.onerror = () => { console.warn('tool file did not load', f); one(); }; document.head.appendChild(s); });
     return window.AwsajToolsReady;
   };
-  const soon = () => setTimeout(window.AwsajToolsLoad, 0);
+  // first the problem types, which the Steps need (cpa.js), then the tools; a tapped tool does not wait for that
+  const soon = () => setTimeout(() => (window.AwsajTypesLoad ? window.AwsajTypesLoad() : Promise.resolve()).then(window.AwsajToolsLoad), 0);
   if (document.readyState === 'complete') soon(); else window.addEventListener('load', soon);
 })();
