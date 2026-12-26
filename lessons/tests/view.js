@@ -34,9 +34,9 @@
   const fileName = p => p.replace(/^lessons\/(tests|family|challenge)\//, '').replace(/\.pdf$/i, '').split('/').map(s => s.replace(/[-_]+/g, ' ')).join(' \u00b7 ').replace(/^./, c => c.toUpperCase());
   const KIND = (/^lessons\/(family|challenge)\//.exec(paper) || [])[1] || '';   // '' = an assessment
   const name = Q.get('name') || (ok ? fileName(paper) : 'Assessment');
-  let mode = /^(paper|board|key|keyboard)$/.test(Q.get('mode') || '') ? Q.get('mode') : 'paper';
+  let mode = /^(paper|board|key|keyboard|reteach)$/.test(Q.get('mode') || '') ? Q.get('mode') : 'paper';
   const noBoard = !!KIND;   // a challenge task's board is its own button in the Challenge pop-up
-  const has = { paper: ok, key: false, board: Q.get('b') === '1', keyboard: Q.get('kb') === '1' };
+  const has = { paper: ok, key: false, board: Q.get('b') === '1', keyboard: Q.get('kb') === '1', reteach: ok && !KIND && !/\/(strand|diagnostic|minimal|guided)/.test(paper) };
   const pass = ['layout', 'bar'].filter(k => Q.get(k)).map(k => '&' + k + '=' + encodeURIComponent(Q.get(k))).join('');
 
   const IC = {
@@ -44,6 +44,7 @@
     paper: '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M6 4l14 8-14 8z"/></svg>',
     board: '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M12 16v4M8 20h8"/></svg>',
     key: '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="12" r="3.5"/><path d="M11 12h10M17 12v3M20 12v2"/></svg>',
+    reteach: '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.5-5.8"/><path d="M4 4v5h5"/></svg>',
     print: '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6M6 18H4v-7h16v7h-2"/><rect x="6" y="14" width="12" height="7"/></svg>'
   };
   const CSS = `
@@ -82,15 +83,15 @@
 
   const st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st);
   document.title = name + ' \u00b7 Elementary Math';
-  const LAB = { paper: 'Paper', board: 'On the board', key: 'Key', keyboard: 'Key on the board' };
+  const LAB = { paper: 'Paper', board: 'On the board', key: 'Key', keyboard: 'Key on the board', reteach: 'Reteach' };
   const TIPS = { paper: 'Paper: the paper to print for each student (PDF)', board: 'On the board: the questions one at a time, with no answers',
-    key: 'Key: the answer key (PDF)', keyboard: 'Key on the board: go over the key one question at a time (Show answer, step by step)' };
-  const KICK = { paper: 'Paper \u00b7 print one for each student', board: 'On the board \u00b7 one question at a time, no answers', key: 'Answer key', keyboard: 'Key on the board' };
+    key: 'Key: the answer key (PDF)', keyboard: 'Key on the board: go over the key one question at a time (Show answer, step by step)', reteach: 'Reteach: tap the questions most students missed and get a short page. You can skip it' };
+  const KICK = { paper: 'Paper \u00b7 print one for each student', board: 'On the board \u00b7 one question at a time, no answers', key: 'Answer key', keyboard: 'Key on the board', reteach: 'Reteach page' };
   if (KIND) { KICK.paper = KIND === 'family' ? 'Family page \u00b7 one for each student to take home' : 'Paper \u00b7 the student page'; TIPS.paper = 'Paper: the student page to print (PDF)'; TIPS.key = 'Key: the answer guide for the teacher (PDF)'; }
   document.body.innerHTML = `<header class="av-bar" data-av-bar>
       <button type="button" class="av-back" data-av-back title="${KIND ? 'Close this page' : 'Back: to ' + esc(from) + ', the same row'}">${IC.back}<span>${KIND ? 'Close' : 'Back to ' + esc(from)}</span></button>
       <div class="av-nm"><small>${KIND === 'family' ? 'Family page' : KIND ? 'Challenge task' : 'Assessment'}</small><b data-av-name>${esc(name)}</b></div>
-      <span class="av-sw" role="group" aria-label="Paper, on the board, or key">${['paper', 'board', 'key', 'keyboard'].map(m => `<button type="button" data-m="${m}" aria-pressed="false" title="${esc(TIPS[m])}"${m === 'keyboard' ? ' hidden' : ''}>${IC[m === 'keyboard' ? 'board' : m]}${LAB[m]}</button>`).join('')}</span>
+      <span class="av-sw" role="group" aria-label="Paper, on the board, or key">${['paper', 'board', 'key', 'keyboard', 'reteach'].map(m => `<button type="button" data-m="${m}" aria-pressed="false" title="${esc(TIPS[m])}"${m === 'keyboard' || m === 'reteach' ? ' hidden' : ''}>${IC[m === 'keyboard' ? 'board' : m]}${LAB[m]}</button>`).join('')}</span>
       <button type="button" class="av-pr" data-av-print title="Print: the paper (or the key, when the key is showing)">${IC.print}Print</button>
     </header><main class="av-main" data-av-main></main>`;
   const main = document.querySelector('[data-av-main]');
@@ -183,16 +184,21 @@
       } catch (e) { }
     });
   }
+  // the reteach page (lessons/reteach/): the questions tapped stay while this page is open, nowhere else
+  function showReteach() {
+    ++job;
+    main.innerHTML = `<iframe class="av-frame" data-av-view="reteach" title="Reteach page" src="${esc(ROOT + 'lessons/reteach/?paper=' + encodeURIComponent(paper).replace(/%2F/g, '/') + (Q.get('rq') ? '&q=' + encodeURIComponent(Q.get('rq')) : ''))}"></iframe>`;
+  }
   function show(m) {
     if (!has[m]) m = 'paper';
     mode = m;
     document.querySelectorAll('.av-sw [data-m]').forEach(b => b.setAttribute('aria-pressed', b.dataset.m === m ? 'true' : 'false'));
     const u = new URL(location.href); u.searchParams.set('mode', m); u.searchParams.delete('print'); u.searchParams.delete('q'); history.replaceState(history.state, '', u.href);
-    if (m === 'paper') showPdf(paper); else if (m === 'key') showPdf(key); else if (m === 'board') showBoard(paper); else showBoard(key);
+    if (m === 'paper') showPdf(paper); else if (m === 'key') showPdf(key); else if (m === 'board') showBoard(paper); else if (m === 'reteach') showReteach(); else showBoard(key);
   }
   document.querySelector('.av-sw').addEventListener('click', e => { const b = e.target.closest('[data-m]'); if (b && !b.disabled && b.dataset.m !== mode) show(b.dataset.m); });
   function marks() {
-    document.querySelectorAll('.av-sw [data-m]').forEach(b => { const m = b.dataset.m; b.disabled = !has[m]; if (m === 'keyboard') b.hidden = !has.keyboard; if (!has[m]) b.title = LAB[m] + ': not ready yet'; if (KIND && !has[m]) b.hidden = true; });
+    document.querySelectorAll('.av-sw [data-m]').forEach(b => { const m = b.dataset.m; b.disabled = !has[m]; if (m === 'keyboard' || m === 'reteach') b.hidden = !has[m]; if (!has[m]) b.title = LAB[m] + ': not ready yet'; if (KIND && !has[m]) b.hidden = true; });
     if (KIND && !has.key) document.querySelector('.av-sw').hidden = true;
   }
 
