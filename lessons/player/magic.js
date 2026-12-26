@@ -35,9 +35,11 @@
   const slides = [...document.querySelectorAll('#stage section')];
 
   /* ---------- marks (the same CSS on the page and inside each sheet page's frame) ---------- */
+  // the answer is showing here: the digits show in their boxes, and a decimal box fills in its one point and puts the spare rings away (0.009 never reads 0 0 0 9)
+  const DOTS = ':is(.wcell.wshow,:is(section,.wcell,.acell,.ccell,.ecell,li,.ypi)[data-mg-rev="1"],.ylist.ans li:not(:has(.stephide)),.acell:not(:has(.stephide)),.ccell:has(.aval):not(:has(.stephide)),section:has(>.answer:not([hidden])))';
   const MARK_CSS = `.mg-host{position:relative!important}
 .mg-a{position:absolute;left:0;top:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;font-family:Andika,'Comic Sans MS',sans-serif;font-weight:700;color:${ANS};white-space:nowrap;pointer-events:none;line-height:1;z-index:3;overflow:visible}
-[data-mg-red] .mg-a{color:#c62828}:is(section,.wcell,.acell,.ccell,.ecell,li)[data-mg-rev="1"] .jbox .kd.ans{visibility:visible}#stage .ansoff .jbox .kd.ans{visibility:hidden}#stage .ansoff .jbox>.jp.ans::after{background:#fff;border-color:#333}#stage .ansoff aw-why{--why:hidden}.answer .lpoff{display:none}[data-mg-red] svg [data-mg="txt"]{fill:#c62828}
+[data-mg-red] .mg-a{color:#c62828}:is(section,.wcell,.acell,.ccell,.ecell,li)[data-mg-rev="1"] .jbox .kd.ans{visibility:visible}#stage .ansoff .jbox .kd.ans{visibility:hidden}${DOTS} .jbox .kd.ans{visibility:visible}${DOTS} .jbox>.jp.ans::after{background:#c62828;border-color:#c62828}${DOTS} .jbox>.jp:not(.ans)::after{visibility:hidden}#stage .ansoff .jbox>.jp.ans::after{background:#fff;border-color:#333}#stage .ansoff .jbox>.jp::after{visibility:visible}#stage .ansoff aw-why{--why:hidden}.answer .lpoff{display:none}[data-mg-red] svg [data-mg="txt"]{fill:#c62828}
 .mg-a.inl{position:static;display:inline-block;margin-left:.25em;font-size:1em}
 .mg-a.blank{background:rgba(255,255,255,.85);border-radius:4px}
 .mg-circ{position:relative!important}
@@ -1621,7 +1623,7 @@
     return S.root.getAttribute('data-mg-rev') === '1';
   }
   // the spaces of one fraction or mixed number ("5 eighths − 2 eighths = [ ]": 3 eighths; "19/15 = [ ] [ ]/15": 1 and 4). True when all are filled
-  const PARTS = ['', '', 'hal(?:f|ves)', 'thirds?', '(?:fourth|quarter)s?', 'fifths?', 'sixths?', 'sevenths?', 'eighths?', 'ninths?', 'tenths?', '', 'twelfths?'];
+  const PARTS = ['', '', 'hal(?:f|ves)', 'thirds?', '(?:fourth|quarter)s?', 'fifths?', 'sixths?', 'sevenths?', 'eighths?', 'ninths?', 'tenths?', '', 'twelfths?']; PARTS[100] = 'hundredths?'; PARTS[1000] = 'thousandths?';
   function wholeFrac(all, main) {
     main = main.replace(/[\u00bc-\u00be\u2150-\u215e]/g, c => ' ' + c.normalize('NFKD').replace('\u2044', '/')).replace(/\s+/g, ' ').trim();      // 1⅞
     const m = main.match(/^((?:(\d+) )?(\d+)\s?\/\s?(\d+))(?: = .*)?$/), w = !m && main.match(/^(\d+) ([a-z]+)(?: = .*)?$/i), wd = w ? PARTS.findIndex(x => x && new RegExp('^' + x + '$', 'i').test(w[2])) : -1;
@@ -1682,7 +1684,7 @@
       const R = solve(p, a, S.kind === 'sheet');
       if (S.kind === 'slide' && !(R.choices.length && R.right.length) && wholeFrac([...slotsIn(p)], flat(noParen(a)))) { n++; return; }
       const slots = [...R.boxes, ...R.cells].filter(s => { const v = R.vals.get(s); return v != null && v !== ''; });
-      slots.forEach(s => { if (!s.hasAttribute('data-mg-on')) showSlot(s, R.vals.get(s)); s.setAttribute('data-mg-rev', '1'); });
+      slots.forEach(s => { const v = R.vals.get(s); if (!s.hasAttribute('data-mg-on')) showSlot(s, v, s instanceof SVGElement && /^\d+\/\d+$/.test(v)); s.setAttribute('data-mg-rev', '1'); });   // a fraction in a drawn box: the top number over the bottom number
       let ringed = false;
       if (R.choices.length && R.right.length) {
         if (S.kind === 'sheet') { R.right.forEach(c => c.classList.add('mg-circ')); ringed = true; }

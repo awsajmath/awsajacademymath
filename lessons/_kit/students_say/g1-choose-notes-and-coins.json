@@ -1,7 +1,7 @@
 {
  "slug": "g1-choose-notes-and-coins",
  "scripts": {
-  "b6b4904eac": "6 needs 4 / to *make 10*. / 7 is 4 and 3. | 6 + 4 = 10. / 10 + 3 = [13].",
+  "b6b4904eac": "6 needs 4 / to *make 10*. / 7 is 4 and 3. | 6 + 4 = 10. / 10 + 3 = [13]. / 6 + 7 = [13].",
   "0a08e08fd2": "I count the *value*. / I start with / the greatest. | 10, 20, [25]. / There is [25 dh].",
   "831872a347": "A gate is *5*. / I count on from 5. | 5, then 6, 7, [8]. / There are [8].",
   "2736898f5c": "*Half* is 1 of / 2 equal groups. | [4] and [4] make 8. / Half of 8 is [4].",

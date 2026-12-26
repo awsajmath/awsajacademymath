@@ -21,7 +21,7 @@
   "b0f3d7a175": "I split 12 / into *10 and 2*. | 13 × 10 = [130]. / 13 × 2 = [26]. / [130] + [26] = [156].",
   "8281015486": "I read the *sign* first. / *Divide undoes multiply*. | The answers are / [35], [3], [120] / and [10].",
   "bafa8f20ef": "I split 12 / into *10 and 2*. | 11 × 10 = [110]. / 11 × 2 = [22]. / [110] + [22] = [132].",
-  "df1d0b6d1c": "Each 12 is 1 *ten* / and 2 *ones*. | 4 tens = [40]. / 4 twos = [8]. / [40] + [8] = [48].",
+  "df1d0b6d1c": "Each 12 is 1 *ten* / and 2 *ones*. | 4 tens = [40]. / 4 twos = [8]. / [40] + [8] = [48]. / 4 × 12 = [48].",
   "b7836ef684": "*Divide* by 12 asks, / how many 12s? | 36 ÷ 12 = [3]. / There are [3] boxes.",
   "3d0892eccf": "I split 12 / into *10 and 2*. | 9 × 10 = [90]. / 9 × 2 = [18]. / [90] + [18] = [108].",
   "951b93121d": "First I *multiply*. / Then I take away 20. | 6 × 12 = [72]. / [72] − 20 = [52]. / [52] pens are left.",

@@ -1,7 +1,7 @@
 {
  "slug": "g1-equal-and-unequal-parts",
  "scripts": {
-  "2615f26cfb": "9 needs 1 / to *make 10*. / 4 is 1 and 3. | 9 + 1 = 10. / 10 + 3 = [13].",
+  "2615f26cfb": "9 needs 1 / to *make 10*. / 4 is 1 and 3. | 9 + 1 = 10. / 10 + 3 = [13]. / 9 + 4 = [13].",
   "2c2090b577": "Line up the starts. / The one that goes further / is *longer*. | The [bottom] pencil / is longer.",
   "249cb9ac6b": "40 is 4 *tens*. / 3 is 3 ones. | 40 + 3 = [43].",
   "d2a472df9f": "Each step / is *10 more*. | 10, 20, 30, [40]. / The arrow is on [40].",

@@ -6,7 +6,7 @@
   "1e09d706d0": "*Equal groups* / have the same number / in each group. | [4] groups, / [3] in each.",
   "26cb69643d": "Counting in 2s / *adds 2* each time. | 4, 6, [8], [10].",
   "4edab30f0f": "*Equal groups* / have the same number / in each group. | [3], [3], [2]. / The groups are [not equal].",
-  "d909eb9e6f": "*Multiply* is equal groups. / 3 groups of 5. | 5, 10, [15]. / 3 × 5 = [15].",
+  "d909eb9e6f": "*Multiply* is equal groups. / 3 groups of 5. | 5, 10, [15]. / 3 × 5 = [15]. / 5 × 3 = [15].",
   "b25a1c45e3": "*Divide* is sharing equally. / Share: I know the groups. / Group: I know the size. | 10 ÷ 2 = 5. / 10 in groups of 5 / is [2] groups.",
   "bf94d2933f": "*Share*: / I know there are 5 groups. / I deal 1 at a time. | [3] in each group. / 15 ÷ 5 = [3].",
   "daf2429f78": "*Group*: / I know each group has 5. / I take 5 at a time. | [3] groups of 5. / 15 ÷ 5 = [3].",
