@@ -582,6 +582,6 @@
    "to make 2 equal parts."
   ],
   "answer": "There are 3 ways to make 2 equal parts. Across, down, or corner to corner.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["line", 102.0, 4, 102.0, 194, "r"], ["line", 225.0, 99.0, 415.0, 99.0, "r"], ["line", 443.0, 194, 633.0, 4, "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["line", 102.0, 4, 102.0, 194, "r"]]}, {"k": "own", "marks": [["line", 102.0, 4, 102.0, 194, "r"], ["line", 225.0, 99.0, 415.0, 99.0, "r"]]}, {"k": "own", "marks": [["line", 102.0, 4, 102.0, 194, "r"], ["line", 225.0, 99.0, 415.0, 99.0, "r"], ["line", 443.0, 194, 633.0, 4, "r"]]}, {"k": "own", "marks": [["line", 102.0, 4, 102.0, 194, "r"], ["line", 225.0, 99.0, 415.0, 99.0, "r"], ["line", 443.0, 194, 633.0, 4, "r"]]}]}
  }
 }

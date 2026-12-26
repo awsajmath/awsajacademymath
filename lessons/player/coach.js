@@ -140,7 +140,7 @@
     if (pm) { const r = pm.closest('.cp-r'), p = plan().find(x => x.name === r.dataset.p); setPart(r.dataset.p, { min: Math.max(1, Math.min(60, p.min + +pm.dataset.d)) }); openPlan(); drawTimer(partNow()); return; }
     const b = e.target.closest('[data-cp]'); if (!b) return;
     if (b.dataset.cp === 'reset') { st = get(); const all = st.plan || {}; delete all[grade]; put({ plan: all }); st = get(); openPlan(); }
-    else if (b.dataset.cp === 'clock') { clock = { day: today(), all: 0, parts: {}, paused: false }; saveClock(); }
+    else if (b.dataset.cp === 'clock') restartClock();
     else if (b.dataset.cp === 'done') planBox.hidden = true;
     drawTimer(partNow());
   }
@@ -196,7 +196,8 @@
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && planBox && !planBox.hidden) { planBox.hidden = true; e.stopPropagation(); } else if (e.key === 'Escape' && pop && !pop.hidden) { openPop(false); e.stopPropagation(); } }, true);
     C.ready = true;
   })();
-  Object.assign(C, { foldBar, setThin, plan, clock: () => clock, openPlan, openPop, frame });
+  const restartClock = () => { clock = { day: today(), all: 0, parts: {}, paused: false }; saveClock(); drawTimer(partNow()); };
+  Object.assign(C, { restartClock, foldBar, setThin, plan, clock: () => clock, openPlan, openPop, frame });
 })();
 
 /* The one-top-bar lesson screen (Tim, 19 Dec: design review 44, "Option A, One strong top bar", picture

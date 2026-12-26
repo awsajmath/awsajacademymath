@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "The heavier side goes down.",
-   "ask": "Which side has the heavier object?",
-   "look_for": {
-    "right": "The melon is heavier than the spoon. Check: the heavier object is on the left side.",
-    "mistake": "Puts the heavier object on the side that is up."
-   }
-  },
-  {
-   "n": 26,
    "say": "More cubes means heavier.",
    "ask": "Which balances more cubes?",
    "look_for": {
     "right": "melon (5 cubes is more than 3)",
     "mistake": "Circles the apple: thinks fewer cubes means heavier."
+   }
+  },
+  {
+   "n": 26,
+   "say": "The heavier side goes down.",
+   "ask": "Which side has the heavier object?",
+   "look_for": {
+    "right": "The melon is heavier than the spoon. Check: the heavier object is on the left side.",
+    "mistake": "Puts the heavier object on the side that is up."
    }
   }
  ]

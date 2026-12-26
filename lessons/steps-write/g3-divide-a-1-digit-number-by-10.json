@@ -135,21 +135,21 @@
   "answer": "2 ÷ 10 = 0.2."
  },
  "youdo-3": {
-  "goal": "We find: 7 ÷ 10.",
+  "goal": "We find: 7 ÷ 10 and ? ÷ 10 = 0.8.",
   "steps": [
    "Write 7 in a place value chart: 7 ones.",
    "÷ 10: every digit moves 1 place to the right.",
    "7 ones become 7 tenths.",
    "Write 0 in the ones.",
-   "So 7 ÷ 10 = 0.7."
+   "So 7 ÷ 10 = 0.7. 8 tenths come from 8 ones: 8 ÷ 10 = 0.8."
   ],
   "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 0.7 × 10 = 7.",
   "say": [
    "÷ 10: 1 place right.",
-   "Write 0 in the ones.",
-   "7 ÷ 10 = 0.7."
+   "7 ÷ 10 = 0.7.",
+   "8 ÷ 10 = 0.8."
   ],
-  "answer": "7 ÷ 10 = 0.7.",
+  "answer": "7 ÷ 10 = 0.7 and 8 ÷ 10 = 0.8.",
   "keep": [{"k": "pv", "cols": "O . t", "rows": [["", "7"], ["÷ 10", ""]]}, {"k": "pv", "cols": "O . t", "rows": [["", "7"], ["÷ 10", "_.?"]], "move": [0, 1]}, {"k": "pv", "cols": "O . t", "rows": [["", "7"], ["÷ 10", "_.7"]]}, {"k": "pv", "cols": "O . t", "rows": [["", "7"], ["÷ 10", "?.7"]]}, {"k": "pv", "cols": "O . t", "rows": [["", "7"], ["÷ 10", "0.7"]], "ring": [[1, "O"], [1, "t"]]}],
   "seePics": [{"k": "pv", "cols": "O . t", "rows": [["", "7"], ["÷ 10", ""]]}, {"k": "pv", "cols": "O . t", "rows": [["", "7"], ["÷ 10", "_.?"]], "move": [0, 1]}, {"k": "pv", "cols": "O . t", "rows": [["", "7"], ["÷ 10", "_.7"]]}, {"k": "pv", "cols": "O . t", "rows": [["", "7"], ["÷ 10", "?.7"]]}, {"k": "eq", "rows": ["? ÷ 10 = 0.8"]}, {"k": "pv", "cols": "O . t", "rows": [["", "0.8"], ["× 10", "?"]], "move": [0, 1]}],
   "makePics": [{"k": "pv", "cols": "O . t", "cnt": [{"O": 7}, {}]}, {"k": "pv", "cols": "O . t", "cnt": [{"O": 7}, {"t": 1}], "gone": {"O": 1}}, {"k": "pv", "cols": "O . t", "cnt": [{"O": 7}, {"t": 7}], "gone": {"O": 7}, "hl": ["t"]}, {"k": "pv", "cols": "O . t", "cnt": [{"t": 7}], "rows": ["?.?"]}, {"k": "eq", "rows": ["? ÷ 10 = 0.8"]}, {"k": "pv", "cols": "O . t", "rows": [["", "0.8"], ["× 10", "?"]], "move": [0, 1]}]

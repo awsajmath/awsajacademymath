@@ -25,6 +25,6 @@
   {"n": 22, "say": "Subtract the two bars for each sport.", "ask": "Which sport has a difference of 3?", "look_for": {"right": "d) Running (9 − 6)", "mistake": "Circles b) Basketball: reads the Grade 5 bar as 11, so 11 − 8 = 3."}},
   {"n": 23, "say": "Add both bars for running.", "ask": "How many chose running in all?", "look_for": {"right": "15 (6 + 9)", "mistake": "Subtracting: 3."}},
   {"n": 24, "say": "Read both swimming bars.", "ask": "Which grade has more?", "look_for": {"right": "10; 6; 4", "mistake": "Agreeing with Mo by mixing up the key."}},
-  {"n": 25, "say": "Read the 2 bars. Subtract the smaller number.", "ask": "Which months have 2 bars that are 1 line apart?", "look_for": {"right": "Jan: 500 − 300 = 200 · Mar: 600 − 400 = 200 · May: 1,000 − 800 = 200. In March there are more children than adults.", "mistake": "Misses March, because the children bar is taller."}},
-  {"n": 26, "say": "Read both bars for April and subtract.", "ask": "What is the difference?", "look_for": {"right": "300 (900 − 600)", "mistake": "Adding: 1,500."}}
+  {"n": 25, "say": "Read both bars for April and subtract.", "ask": "What is the difference?", "look_for": {"right": "300 (900 − 600)", "mistake": "Adding: 1,500."}},
+  {"n": 26, "say": "Read the 2 bars. Subtract the smaller number.", "ask": "Which months have 2 bars that are 1 line apart?", "look_for": {"right": "Jan: 500 − 300 = 200 · Mar: 600 − 400 = 200 · May: 1,000 − 800 = 200. In March there are more children than adults.", "mistake": "Misses March, because the children bar is taller."}}
  ]}

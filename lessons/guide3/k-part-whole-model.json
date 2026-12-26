@@ -174,20 +174,20 @@
   },
   {
    "n": 20,
-   "say": "Find 2 cards that make another card.",
-   "ask": "Which card is the whole?",
-   "look_for": {
-    "right": "3 is a part. 4 is a part. The whole is 7 · 3 is a part. 5 is a part. The whole is 8. You can turn the 2 parts around.",
-    "mistake": "Uses a small card for the whole."
-   }
-  },
-  {
-   "n": 21,
    "say": "Let's find a missing part.",
    "ask": "What is the other part?",
    "look_for": {
     "right": "4",
     "mistake": "Writes 8 (added 6 and 2)."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find 2 cards that make another card.",
+   "ask": "Which card is the whole?",
+   "look_for": {
+    "right": "3 is a part. 4 is a part. The whole is 7 · 3 is a part. 5 is a part. The whole is 8. You can turn the 2 parts around.",
+    "mistake": "Uses a small card for the whole."
    }
   }
  ]

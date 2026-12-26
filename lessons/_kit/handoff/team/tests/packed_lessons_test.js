@@ -29,14 +29,14 @@ function everyLesson() {
   const win = { fetch: () => { } }, box = vm.createContext({ window: win, atob, TextDecoder, Uint8Array, Uint16Array, URL, Promise, JSON, Object, String, Response: function () { }, location: { href: 'http://x/' } });
   vm.runInContext(fs.readFileSync(path.join(PACKED, 'lessons/player/databundles.js'), 'utf8'), box);
   const run = h => { const w = { __awz: win.__awz }; for (const m of h.matchAll(/<script>((?:window\.LESSON = |Object\.assign\(window\.LESSON).*)<\/script>/g)) vm.runInNewContext(m[1], { window: w, __awz: win.__awz }); return JSON.stringify(w.LESSON); };
-  let bad = [], packed = 0;
+  let bad = [], packed = 0, slides = 0;
   for (const s of LESSONS) {
     const a = read(PLAIN, s), b = read(PACKED, s), want = run(a);
-    if (/__awz\("/.test(b)) packed++;
-    const rest = h => h.replace(/<script src="\.\.\/player\/databundles\.js"><\/script>\n/, '').replace(/<script>(window\.LESSON = |Object\.assign\(window\.LESSON).*<\/script>/g, '');
-    if (run(b) !== want || JSON.stringify(win.awsajLessonOf(b)) !== want || JSON.stringify(win.awsajLessonOf(a)) !== want || rest(a) !== rest(b)) bad.push(s);
+    if (/__awz\("/.test(b)) packed++; if (/__awzw\("/.test(b)) slides++;
+    const rest = h => h.replace(/<script src="\.\.\/player\/databundles\.js\?v=2"><\/script>(?:\n(?=<script>window))?/, '').replace(/<script>(window\.LESSON = |Object\.assign\(window\.LESSON).*<\/script>/g, '');
+    if (run(b) !== want || JSON.stringify(win.awsajLessonOf(b)) !== want || JSON.stringify(win.awsajLessonOf(a)) !== want || rest(a) !== rest(win.awsajPageOf(b)) || win.awsajPageOf(a) !== a) bad.push(s);
   }
-  ok(!bad.length, `${bad.length} lessons differ, e.g. ${bad.slice(0, 3)}`); ok(packed === LESSONS.length, `${packed} of ${LESSONS.length} lessons are packed`);
+  ok(!bad.length, `${bad.length} lessons differ, e.g. ${bad.slice(0, 3)}`); ok(packed === LESSONS.length, `${packed} of ${LESSONS.length} lessons are packed`); ok(slides === LESSONS.length, `${slides} of ${LESSONS.length} lessons have packed slides`);
   console.log(`1. ${LESSONS.length} lessons read, ${packed} packed, ${bad.length} different`);
 }
 
@@ -109,7 +109,8 @@ async function readers(b, A, B) {
   console.log('3. readers: ' + out[1].sh + `; Stations ${out[1].st.length} letters, Short lesson ${out[1].short.length} letters`);
   ok(/small group/i.test(out[1].st), 'Stations opened'); ok(out[0].st === out[1].st, 'Stations: same words');
   ok(out[0].sh === out[1].sh, 'lesson read from its page'); ok(/"map":[1-9]/.test(out[1].sh), 'sheet map found');
-  ok(out[0].short === out[1].short, 'Short lesson: same words'); ok(out[0].errs === out[1].errs, 'errors: ' + out[1].errs);
+  let q = 0; while (q < out[0].short.length && out[0].short[q] === out[1].short[q]) q++;
+  ok(out[0].short === out[1].short, `Short lesson: same words: "${out[0].short.slice(q - 60, q + 80)}" / "${out[1].short.slice(q - 60, q + 80)}"`); ok(out[0].errs === out[1].errs, 'errors: ' + out[1].errs);
 }
 
 async function speed(b, A, B) {

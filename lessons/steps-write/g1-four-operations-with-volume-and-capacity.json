@@ -334,7 +334,7 @@
    "= 70 mL"
   ],
   "answer": "A 50 mL + B 20 mL = 70 mL. A is more than 35 mL. Check: the total is 70 mL.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A 50 mL + B ? mL = 70 mL"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A 50 mL + B ? mL = 70 mL"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["fill", 84, 175.0, 190, 109.0, "b"], ["line", 86, 175.0, 272, 175.0, "b"], ["fill", 410, 240.4, 190, 43.599999999999994, "b"], ["line", 412, 240.4, 598, 240.4, "b"]]}, {"k": "eq", "rows": ["A 50 mL + B 20 mL = 70 mL"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A 50 mL + B ? mL = 70 mL"]}]]], "write": [[{"k": "own", "marks": [["fill", 84, 175.0, 190, 109.0, "b"], ["line", 86, 175.0, 272, 175.0, "b"]]}, {"k": "eq", "rows": ["A 50 mL + B ? mL = 70 mL"]}], [{"k": "own", "marks": [["fill", 84, 175.0, 190, 109.0, "b"], ["line", 86, 175.0, 272, 175.0, "b"], ["fill", 410, 240.4, 190, 43.599999999999994, "b"], ["line", 412, 240.4, 598, 240.4, "b"]]}, {"k": "eq", "rows": ["A 50 mL + B ? mL = 70 mL"]}], [{"k": "own", "marks": [["fill", 84, 175.0, 190, 109.0, "b"], ["line", 86, 175.0, 272, 175.0, "b"], ["fill", 410, 240.4, 190, 43.599999999999994, "b"], ["line", 412, 240.4, 598, 240.4, "b"]]}, {"k": "eq", "rows": ["A 50 mL + B ? mL = 70 mL"]}], [{"k": "own", "marks": [["fill", 84, 175.0, 190, 109.0, "b"], ["line", 86, 175.0, 272, 175.0, "b"], ["fill", 410, 240.4, 190, 43.599999999999994, "b"], ["line", 412, 240.4, 598, 240.4, "b"]]}, {"k": "eq", "rows": ["A 50 mL + B 20 mL = 70 mL"]}]]}
  },
  "pre-1": {
   "goal": "We find: 70 + 15 = ?",

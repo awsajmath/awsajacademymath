@@ -25,6 +25,8 @@ let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; con
     ...['fluency', 'boost', 'flashback', 'ccss'].map(async o => { const p = await open({ p: o }); ok(await p.isVisible('#xfPage') && /Extra files/.test(await p.innerText('.ma-crumbs')), 'the old address ' + o + ' opens Extra files');
       if (o === 'ccss') ok(await p.evaluate(() => document.getElementById('xf-cc').getBoundingClientRect().top < innerHeight / 2), 'ccss opens at the Common Core files'); }),
     (async () => { const p = await open({ p: 'howto' }); const t = await p.innerText('#xfHow'); ok(/Three pacings/.test(t) && !/Three strands|Fluency Bee|Flashback|\bYear \d/.test(t), 'How we teach: today’s words'); ok((await hrefs(p)).length > 200, 'its files and videos'); ok(await p.isVisible('[data-xf-companion]'), 'the guide companion'); })(),
+    (async () => { const n = JSON.parse(await (await (await b.newContext()).request.get(BASE + 'lessons/index.json')).text()).lessons.length, t = await (await (await b.newContext()).request.get(BASE + 'about.html')).text(), f = x => '<b>' + x.toLocaleString('en-US') + '</b>';
+      ok(t.includes(f(n) + '<span>lessons') && t.includes(f(n * 2) + '<span>student sheets'), `the About page has today’s count: ${n} lessons, ${n * 2} sheets`); })(),
     (async () => { const p = await open(null); await p.click('.hm2-foot [data-hm2-page=extra]'); await p.waitForSelector('#xfPage'); ok(true, 'the Home link opens it'); })()]);
   ok(!errs.length, 'no page errors: ' + errs.slice(0, 3)); console.log(`extra_files_test: ${pass} passed, ${fail} failed`); await b.close(); process.exit(fail ? 1 : 0);
 })().catch(e => { console.error(e); process.exit(1); });

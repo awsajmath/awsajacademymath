@@ -237,20 +237,20 @@
   },
   {
    "n": 27,
-   "say": "Move 1 vertex at a time.",
-   "ask": "Where does your first vertex go?",
-   "look_for": {
-    "right": "6 squares right and 2 squares down. Check every vertex. Each one moves the same squares.",
-    "mistake": "Counts the space between the shapes, not vertex to vertex."
-   }
-  },
-  {
-   "n": 28,
    "say": "Count from the same vertex on A and B.",
    "ask": "How far, and which way?",
    "look_for": {
     "right": "3 right; 4 down",
     "mistake": "Swaps up and down."
+   }
+  },
+  {
+   "n": 28,
+   "say": "Move 1 vertex at a time.",
+   "ask": "Where does your first vertex go?",
+   "look_for": {
+    "right": "6 squares right and 2 squares down. Check every vertex. Each one moves the same squares.",
+    "mistake": "Counts the space between the shapes, not vertex to vertex."
    }
   }
  ]

@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Each part is 1 third.",
-   "ask": "Which part will stay white?",
-   "look_for": {
-    "right": "Move the colors to find new ways. There are 6 ways. Each bar has 1 white part.",
-    "mistake": "Colors 2 parts red. That is 2 thirds."
-   }
-  },
-  {
-   "n": 26,
    "say": "Look at the size of each part.",
    "ask": "Are the 3 parts the same size?",
    "look_for": {
     "right": "No. The parts are not equal.",
     "mistake": "Says Yes because there are 3 parts."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Each part is 1 third.",
+   "ask": "Which part will stay white?",
+   "look_for": {
+    "right": "Move the colors to find new ways. There are 6 ways. Each bar has 1 white part.",
+    "mistake": "Colors 2 parts red. That is 2 thirds."
    }
   }
  ]
