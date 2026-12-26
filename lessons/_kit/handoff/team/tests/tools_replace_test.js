@@ -7,6 +7,7 @@
 // sheet (PDF) view: click a best tool, Next three times, count the tools left open.
 //   node lessons/_kit/handoff/team/tests/tools_replace_test.js PORT          (all)
 //   SPOT=only node ... PORT                                                   (only the spot-check: counts, no unit checks)
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const fs = require('fs'), path = require('path');

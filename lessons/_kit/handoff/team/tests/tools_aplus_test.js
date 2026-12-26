@@ -16,6 +16,7 @@
 //    Show answer, Start again brings back exactly the start: the model, the picture, the header, the note, no
 //    selection, no open bubble, no lit digit.
 'use strict';
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const path = require('path'), fs = require('fs');
