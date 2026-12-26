@@ -23,6 +23,7 @@ section.ps-playing>.ps-layer.ps-inplace{top:0;left:0;right:0;bottom:0;border-rad
 .ps-scroll{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:calc(8px * var(--psu)) calc(18px * var(--psu)) calc(12px * var(--psu));scroll-behavior:smooth}
 .ps-q{display:flex;align-items:center;gap:1em;font-size:calc(var(--psf) * 1.08);margin:0 0 .3em}
 .ps-q .ps-qt{flex:1}
+.ps-q .ps-eqs{display:inline-block;margin-left:1.4em}
 .ps-q .ps-qpic{flex:none;max-height:calc(var(--psf) * 4);max-width:30%;width:auto;height:auto}
 .ps-r-given{color:var(--given);text-decoration:underline;text-decoration-thickness:.08em;text-underline-offset:.15em}
 .ps-r-res{color:var(--res);border:.08em solid var(--res);border-radius:.25em;padding:0 .2em}

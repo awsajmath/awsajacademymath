@@ -99,7 +99,7 @@ def questions():
 def table():
     T = {}
     for f in sorted(glob.glob(os.path.join(ROOT, 'lessons', '_kit', 'assess_help', '*.json'))):
-        if f.endswith('same.json'): continue          # check_assess_help.py's list
+        if os.path.basename(f).startswith('same'): continue          # check_assess_help.py's list
         with open(f, encoding='utf-8') as h:
             T.update(json.load(h))
     return T
