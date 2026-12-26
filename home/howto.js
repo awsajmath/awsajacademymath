@@ -15,8 +15,8 @@
      pop-up on hover (My Teaching) and the assessment name chips (their own tip) are left alone. */
   const lab = e => (e.innerText || e.textContent || '').trim().split('\n')[0].replace(/\s+/g, ' ').replace(/^[^A-Za-z0-9]+/, '').replace(/[\s\u203a\u25be\u25b4\u25b8>]+$/, '').trim();
   const sib = (e, sel) => { const r = e.parentElement && e.parentElement.querySelector(sel); return r ? lab(r) : ''; };
-  const FOOT = { howto: 'How we teach: the teaching routines behind every lesson.', ccss: 'Common Core coverage: which lessons teach each standard.',
-    fluency: 'Fluency Up!: Fluency Bee and the Fluency Boost decks, with slides, worksheets and answers.', boost: 'Power Up!: Flashback 4 decks, reasoning banks and stretch sheets for every block.',
+  const FOOT = { howto: 'How we teach: pacing, pathways, groups and the shape of every lesson.',
+    extra: 'Extra files: more White Rose files by grade, and the Common Core mapping sheets.',
     assess: 'Assessments: every assessment, by pathway.', track: 'My Teaching: your groups, week by week.' };
   const FORM = { 'Form A': 'Form A: one of two matching forms. Give either one.', 'Form B': 'Form B: the second form. Use it for the strand retest at the end of the domain.',
     Pre: 'Pre: give it on the unit\u2019s first day.', Post: 'Post: give it on the unit\u2019s last day.', 'Version A': 'Version A: for everyone, at the end of the domain.',
