@@ -54,5 +54,26 @@ const HITS = () => {
     if (w.length) ok(false, s + ': ' + w.join('; '));
   }
   console.log(JSON.stringify(T)); ok(T.lines > 0, `${S.length} lessons looked at`);
+  // the taps, in the real player
+  if (!m || +m[1] === 1) {
+    const t = await c.newPage(), s = m ? 'g3-one-step-multiplication-and-division-word-problems' : S[0], w = n => t.waitForTimeout(n), bar = () => t.locator('.hear-bar').count();
+    await t.addInitScript(() => { window._sp = []; window._pl = []; window.SpeechSynthesisUtterance = function (x) { this.text = x; }; speechSynthesis.speak = u => { _sp.push(u.text); setTimeout(() => u.onend && u.onend(), 40); };
+      HTMLMediaElement.prototype.play = function () { _pl.push(/^blob/.test(this.src) ? 'line' : this.src.split('/').pop().slice(0, 2)); setTimeout(() => this.onended && this.onended(), 40); return Promise.resolve(); }; });
+    const bins = []; t.on('request', r => { if (/lines\/.*\.bin/.test(r.url())) bins.push(r.url()); });
+    await t.goto(`http://localhost:${PORT}/lessons/${s}/index.html?layout=aplus&bar=simple`); await t.waitForFunction(() => window.AwsajHear && window.AwsajPlayer && AwsajPlayer.nav); await t.evaluate(() => AwsajHear.ready);
+    await t.evaluate(() => AwsajPlayer.nav.go([...document.querySelectorAll('#stage section')].findIndex(x => x.dataset.sec === 'Learn'))); await w(900);
+    ok(!bins.length, 'no sound is loaded before the first tap');
+    const on = 'section.on ', log = () => t.evaluate(() => { const r = [_pl.join(), _sp.length]; _pl = []; _sp = []; return r; });
+    await t.click(on + '.chip .hear-b[data-hear="en"]'); await w(500); let r = await log(); ok(r[0] === 'en' && r[1] > 0 && !await bar(), 'English word: the word, then what it means, no bar');
+    await t.click(on + '.chip .hear-b[data-hear="ar"]'); await w(600); r = await log(); ok(r[0] === 'ar,line' && !r[1] && await bar() === 1, 'Arabic word: the word, then what it means, the words in the bar');
+    const over = await t.evaluate(() => { const a = document.querySelector('.hear-bar').getBoundingClientRect(); return [...document.querySelectorAll('section.on .chip,section.on .rule,section.on .say')].filter(x => x.getBoundingClientRect().top < a.bottom - 6).length; }); ok(!over, 'the bar covers the title only');
+    await t.click('.hear-bar button'); ok(!await bar(), 'the X closes the bar');
+    await t.click(on + '.say .hear-b[data-line="en"]'); await w(300); r = await log(); ok(!r[0] && r[1] > 0, 'Say it in English');
+    await t.click(on + '.rule .hear-b[data-line="ar"]'); await w(400); r = await log(); ok(r[0] === 'line' && await bar() === 1 && bins.length === 1, 'the Rule in Arabic, the pack is loaded once');
+    await t.evaluate(() => AwsajPlayer.setMode('sheet')); await w(1500); ok(!await bar(), 'another view: the bar goes');
+    await t.evaluate(() => AwsajPlayer.nav.sheet(AwsajPlayer.sheetMap.find(x => x.q === 'learn'))); await w(1500);
+    await t.locator('.hear-ln .hear-b[data-line="ar"]').first().evaluate(x => x.click()); await w(400); r = await log(); ok(r[0] === 'line' && await bar() === 1, 'PDF view: the Rule in Arabic');
+    await t.emulateMedia({ media: 'print' }); ok(!await t.locator('.hear-bar').isVisible() && !await t.locator('.hear-ln').first().isVisible(), 'nothing of it prints');
+  }
   await b.close(); process.exit(bad ? 1 : 0);
 })();
