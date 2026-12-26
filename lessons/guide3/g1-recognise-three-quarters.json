@@ -237,20 +237,20 @@
   },
   {
    "n": 27,
-   "say": "Make the parts equal first. Then color 3.",
-   "ask": "Are your 4 parts equal?",
-   "look_for": {
-    "right": "Both shapes show three fourths. Check: 4 equal parts, 3 colored, 1 not colored.",
-    "mistake": "Makes 3 parts and colors them all."
-   }
-  },
-  {
-   "n": 28,
    "say": "Count the parts that are not shaded.",
    "ask": "What is 4 − 3?",
    "look_for": {
     "right": "a) one fourth",
     "mistake": "Circles three fourths."
+   }
+  },
+  {
+   "n": 28,
+   "say": "Make the parts equal first. Then color 3.",
+   "ask": "Are your 4 parts equal?",
+   "look_for": {
+    "right": "Both shapes show three fourths. Check: 4 equal parts, 3 colored, 1 not colored.",
+    "mistake": "Makes 3 parts and colors them all."
    }
   }
  ]

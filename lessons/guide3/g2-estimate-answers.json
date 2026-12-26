@@ -192,20 +192,20 @@
   },
   {
    "n": 22,
-   "say": "96 is close to 100. 198 is close to 200.",
-   "ask": "Is your estimate more or less than 650?",
-   "look_for": {
-    "right": "96 + 198 Estimate: 100 + 200 = 300 · 198 + 304 Estimate: 200 + 300 = 500 · 96 + 489 Estimate: 100 + 500 = 600. Also 96 + 304. Not 489 with 198 or 304.",
-    "mistake": "Picks 198 + 489. That is about 700."
-   }
-  },
-  {
-   "n": 23,
    "say": "Estimate first, then work it out exactly.",
    "ask": "What is the exact answer to 492 + 39?",
    "look_for": {
     "right": "500 + 40 = 540 (490 + 40 = 530 is also fine) · Exact: 531, close to the estimate",
     "mistake": "Writes 521: forgets to exchange 11 ones for a ten."
+   }
+  },
+  {
+   "n": 23,
+   "say": "96 is close to 100. 198 is close to 200.",
+   "ask": "Is your estimate more or less than 650?",
+   "look_for": {
+    "right": "96 + 198 Estimate: 100 + 200 = 300 · 198 + 304 Estimate: 200 + 300 = 500 · 96 + 489 Estimate: 100 + 500 = 600. Also 96 + 304. Not 489 with 198 or 304.",
+    "mistake": "Picks 198 + 489. That is about 700."
    }
   }
  ]
