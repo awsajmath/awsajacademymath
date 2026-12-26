@@ -9,15 +9,16 @@
   if (window.AwsajExitFix) return;
   const HERE = (document.currentScript && document.currentScript.src) || '', SITE = HERE.replace(/player\/exitcorrections\.js.*$/, '');
   const slug = (location.pathname.match(/\/lessons\/([a-z0-9][a-z0-9-]*)\/(?:index\.html)?$/) || [])[1] || '';
-  const GRADES = ['k', 'g1', 'g2'];   // the grades that have a file in lessons/exit-corrections/
+  const GRADES = ['pk', 'k', 'g1', 'g2', 'g3', 'g4', 'g5'];   // the grades that have a file in lessons/exit-corrections/
   const BL = '#7A9AC2', BD = '#1F4E8C', YE = '#F6C96A', PE = '#F2C8A0', INK = '#1A1614', RED = '#C62828', ANS = '#0D47A1';
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   // a number sentence never breaks over two lines
-  const md = s => esc(s).replace(/(\d) ([+−=]) (?=[\d*])/g, '$1\u00a0$2\u00a0').replace(/(\d) = (?=\*)/g, '$1\u00a0=\u00a0').replace(/\*\*(.+?)\*\*/g, '<b class="tm-w">$1</b>');
+  const fx = h => (window.AwsajExitPics ? window.AwsajExitPics.frac(h) : h), et = s => fx(esc(s));   // 3/4 is written one number over the other
+  const md = s => fx(esc(s).replace(/(\d) ([+−×÷=]) (?=[\d*?(−])/g, '$1\u00a0$2\u00a0').replace(/(\d) (?=\d+\/\d)/g, '$1\u00a0')).replace(/\*\*(.+?)\*\*/g, '<b class="tm-w">$1</b>');
 
   /* ---------------------------------------------------------------- the pictures */
   const svg = (w, h, b) => `<svg viewBox="0 0 ${w} ${h}" style="--w:${w}px" aria-hidden="true">${b}</svg>`;
-  const T = (x, y, s, z, c, extra) => `<text x="${x}" y="${y}" font-size="${z}" fill="${c || INK}" text-anchor="middle" font-family="Andika,Lexend,sans-serif" font-weight="700" ${extra || ''}>${esc(s)}</text>`;
+  const T = (x, y, s, z, c, extra) => (/\/\d/.test(s) && window.AwsajExitPics) ? window.AwsajExitPics.T(x, y, s, z, c) : `<text x="${x}" y="${y}" font-size="${z}" fill="${c || INK}" text-anchor="middle" font-family="Andika,Lexend,sans-serif" font-weight="700" ${extra || ''}>${esc(s)}</text>`;
   const X = (x, y, w, h) => `<path d="M${x - 2} ${y - 2}L${x + w + 2} ${y + h + 2}M${x + w + 2} ${y - 2}L${x - 2} ${y + h + 2}" stroke="${RED}" stroke-width="3.5"/>`;
   // base-ten blocks: h, t, o = how many; n = how many of them are new (yellow); x = crossed out; g = given away (dashed); r = ringed ones
   function blocks(p) {
@@ -86,11 +87,14 @@
     return svg(n * W + 6, 40 + p.d.length * 48, s);
   }
   // big number sentences: **blue**, ((circled))
-  const words = p => `<div class="tm-e">${p.l.map(x => `<div>${md(x).replace(/\(\((.+?)\)\)/g, '<i>$1</i>')}</div>`).join('')}</div>`;
-  const pic = p => { if (p.k === 'b') { const [w, h, s] = blocks(p); return svg(w, h, s); } return ({ b2: two, c: column, l: line, f: frames, r: bar, v: chart, e: words })[p.k](p); };
+  const words = p => `<div class="tm-e"><div style="font-size:${Math.min(1, 8.5 / Math.max(1, ...p.l.map(x => x.replace(/\*\*|\(\(|\)\)/g, '').length * .53))).toFixed(2)}em">${p.l.map(x => `<div>${md(x).replace(/\(\((.+?)\)\)/g, '<i>$1</i>')}</div>`).join('')}</div></div>`;
+  const boxed = m => { const v = m.match(/viewBox="0 0 ([\d.]+) ([\d.]+)"[^>]*>([^]*)<\/svg>$/); return v ? [+v[1], +v[2], v[3]] : [10, 10, '']; };
+  const pic = p => { const P = window.AwsajExitPics; if (p.k === 'b') { const [w, h, s] = blocks(p); return svg(w, h, s); }
+    if (P && P.has(p.k)) { const d = P.draw(p, q => (P.has(q.k) ? P.draw(q, a => P.draw(a)) : boxed(pic(q)))); return d ? svg(Math.round(d[0]), Math.round(d[1]), d[2]) : ''; }
+    return ({ b2: two, c: column, l: line, f: frames, r: bar, v: chart, e: words })[p.k](p); };
 
   /* ---------------------------------------------------------------- the styles (screen and printed page) */
-  const E = `.tm-w{color:${ANS};font-weight:800}.tm-e{font:700 34px/1.5 Andika,Lexend,sans-serif;text-align:center;white-space:nowrap}.tm-e i{font-style:normal;display:inline-block;min-width:1.35em;border:4px solid ${RED};border-radius:50%;line-height:1.25;background:#FFF1C9;text-align:center}`;
+  const E = `.tm-w{color:${ANS};font-weight:800}.tm-e{font:700 34px/1.5 Andika,Lexend,sans-serif;text-align:center;white-space:nowrap}.tm-e i{font-style:normal;display:inline-block;min-width:1.35em;border:4px solid ${RED};border-radius:50%;line-height:1.25;background:#FFF1C9;text-align:center}.tm-f{display:inline-flex;flex-direction:column;vertical-align:middle;font-size:.84em;line-height:1.08;text-align:center;margin:0 .08em}.tm-f>span+span{border-top:.09em solid currentColor}`;
   const CSS = E + `
 #tmPage{position:fixed;inset:0;z-index:100000;display:grid;place-items:center;background:rgba(20,16,12,.5);padding:14px 20px 20px 14px;box-sizing:border-box;font:500 18px/1.35 Lexend,sans-serif;color:${INK}}
 #tmPage[hidden]{display:none}#tmPage *{box-sizing:border-box}
@@ -117,7 +121,7 @@
 #tmPage .tm-tt{display:flex;align-items:center;gap:11px;min-height:46px;font:700 20px/1.15 Lexend,sans-serif}
 #tmPage .tm-c{flex:none;width:44px;height:44px;border-radius:50%;background:#1F4E8C;color:#fff;font:800 23px/44px Lexend,sans-serif;text-align:center}
 #tmPage .tm-c.sm{width:28px;height:28px;font-size:16px;line-height:28px;display:inline-block;margin-right:8px}
-#tmPage .tm-p{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;overflow:hidden}#tmPage .tm-p svg{width:100%;height:100%;max-width:calc(var(--w)*1.75);max-height:300px}
+#tmPage .tm-p{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;overflow:hidden}#tmPage .tm-p>svg{overflow:visible}#tmPage .tm-p>svg{width:100%;height:100%;max-width:calc(var(--w)*1.75);max-height:300px}
 #tmPage .tm-y{display:flex;align-items:center;min-height:66px;padding:7px 12px;border-radius:10px;background:#EAF1FB;font-size:18px}
 #tmPage .tm-ck{display:flex;align-items:center;gap:18px;padding:9px 18px;border:2px solid #2E7D32;border-radius:14px;background:#E6F4E7}
 #tmPage .tm-ck>b{font:700 30px/1.15 Andika,sans-serif;white-space:nowrap}#tmPage .tm-ck>b.s{font-size:22px;white-space:normal}
@@ -129,40 +133,40 @@
   const PRINT = E + `@page{size:landscape;margin:9mm}*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}body{width:261mm;margin:0 auto;font:500 12.5pt/1.3 Lexend,sans-serif;color:${INK}}
 h1{margin:0;font:800 19pt Archivo,Lexend,sans-serif}.sub{margin:1mm 0 3mm;font-size:11.5pt}.r{display:grid;grid-template-columns:47mm 1fr 78mm 53mm;gap:4mm;align-items:center;border:1.6px solid ${INK};border-radius:3mm;padding:2mm 4mm;margin-top:2.2mm;break-inside:avoid}
 .r.k{border:0;margin:0;padding:0 4mm;font:700 9pt 'JetBrains Mono',monospace;letter-spacing:.08em;text-transform:uppercase}.w{display:flex;align-items:center;gap:3mm;font:700 27pt/1.15 Andika,sans-serif;color:${RED}}.w.m{font-size:22pt}.w.s{font-size:14pt}
-.c{flex:none;width:9mm;height:9mm;border-radius:50%;background:#1F4E8C;color:#fff;font:800 13pt/9mm Lexend,sans-serif;text-align:center}.p{height:var(--ph,26mm);display:flex;align-items:center;justify-content:center;margin-top:1mm}.p svg{width:100%;height:100%}.p .tm-e{font-size:17pt;line-height:1.35}
+.c{flex:none;width:9mm;height:9mm;border-radius:50%;background:#1F4E8C;color:#fff;font:800 13pt/9mm Lexend,sans-serif;text-align:center}.p{height:var(--ph,26mm);display:flex;align-items:center;justify-content:center;margin-top:1mm}.p>svg{width:100%;height:100%;overflow:visible}.p .tm-e{font-size:17pt;line-height:1.35}
 .t{background:#EAF1FB;border-radius:2mm;padding:2mm 3mm;font:700 14pt/1.25 Andika,sans-serif}.t.s{font-size:11.5pt}.t small{display:block;font:500 11pt Lexend,sans-serif}.g{background:#E6F4E7;border-color:#2E7D32;grid-template-columns:47mm 1fr;}.g .w{color:#2E7D32}.g .c{background:#2E7D32}.ft{margin:3mm 0 0}`;
 
   /* ---------------------------------------------------------------- the data */
   let D = null, asked = null, next = '', el = null, pick = 0, back = null;
   function load() {
     const g = (slug.match(/^(pk|k|g\d)-/) || [])[1]; if (!GRADES.includes(g)) return Promise.resolve(null);
-    return asked || (asked = fetch(SITE + 'exit-corrections/' + g + '.json').then(r => (r.ok ? r.json() : {})).then(j => (D = j[slug] || null)).catch(() => { asked = null; return null; }));
+    return asked || (asked = fetch(SITE + 'exit-corrections/' + g + '.json').then(r => (r.ok ? r.json() : {})).then(j => (D = j[slug] || null)).then(d => d && !window.AwsajExitPics ? new Promise(ok => { const c = document.createElement('script'); c.src = SITE + 'player/exitpics.js'; c.onload = c.onerror = () => ok(d); document.head.appendChild(c); }) : d).catch(() => { asked = null; return null; }));
   }
   const list = () => D.flatMap((q, qi) => q.wrong.map(w => ({ ...w, q, qi })));
   const size = w => (w.length > 7 ? 's' : w.length > 3 ? 'm' : '');
-  const said = q => `<b>${esc(q.q)}</b>`;
+  const said = q => `<b>${et(q.q)}</b>`;
   const right = () => D.map(q => q.a).join(' and ');
   const FEW = '<b>Many students?</b> Whole class first.<br><b>A few?</b> Small group in You Do.';
 
   /* ---------------------------------------------------------------- the screen (look B) */
   function steps(w) {
-    return `<div class="tm-k">5-minute reteach${w.use ? ' · ' + esc(w.use) : ''}</div><div class="tm-s">${w.steps.map((s, i) => `<div><div class="tm-tt"><span class="tm-c">${i + 1}</span><span>${esc(s.h)}</span></div><div class="tm-p">${pic(s.p)}</div><div class="tm-y"><span>${md(s.say)}</span></div></div>`).join('')}</div>`;
+    return `<div class="tm-k">5-minute reteach${w.use ? ' · ' + esc(w.use) : ''}</div><div class="tm-s">${w.steps.map((s, i) => `<div><div class="tm-tt"><span class="tm-c">${i + 1}</span><span>${et(s.h)}</span></div><div class="tm-p">${pic(s.p)}</div><div class="tm-y"><span>${md(s.say)}</span></div></div>`).join('')}</div>`;
   }
   // Tim, 26 Dec: good error analysis even when no student wrote it
-  const ask = w => `<div class="tm-ask"><b>Ask the class:</b> “Someone wrote <b class="tm-r">${esc(w.w)}</b>. Why is it wrong?” <small>Good to do even if no student wrote it.</small></div>`;
-  const check = w => `<div class="tm-ck"><span class="tm-k">Then check</span><b class="${w.check.q.length > 16 ? 's' : ''}">${md(w.check.q)} <span class="tm-w">${md(w.check.a)}</span></b><span><b>${md(w.check.a)}:</b> ready for the next lesson.<br><b>${esc(w.check.same)}:</b> same mistake. Do the 3 steps again.</span></div>`;
+  const ask = w => `<div class="tm-ask"><b>Ask the class:</b> “Someone wrote <b class="tm-r">${et(w.w)}</b>. Why is it wrong?” <small>Good to do even if no student wrote it.</small></div>`;
+  const check = w => `<div class="tm-ck"><span class="tm-k">Then check</span><b class="${w.check.q.length > 16 ? 's' : ''}">${md(w.check.q)} <span class="tm-w">${md(w.check.a)}</span></b><span><b>${md(w.check.a)}:</b> ready for the next lesson.<br><b>${et(w.check.same)}:</b> same mistake. Do the 3 steps again.</span></div>`;
   function main(all) {
     const w = all[pick];
-    if (w) return `<div class="tm-mean"><b class="${size(w.w) ? 's' : ''}">${esc(w.w)}</b><span><span class="tm-k">What it means</span><br>${md(w.means)}</span></div>${ask(w)}${steps(w)}${check(w)}`;
-    if (pick === all.length) return `<div class="tm-go"><strong class="${right().length > 9 ? 's' : ''}">${esc(right())}</strong>Correct. These students are ready.${next ? `<br>Next lesson: <b>${esc(next)}</b><br><button type="button" data-tm="next">Open the next lesson</button>` : ''}</div>`;
+    if (w) return `<div class="tm-mean"><b class="${size(w.w) ? 's' : ''}">${et(w.w)}</b><span><span class="tm-k">What it means</span><br>${md(w.means)}</span></div>${ask(w)}${steps(w)}${check(w)}`;
+    if (pick === all.length) return `<div class="tm-go"><strong class="${right().length > 9 ? 's' : ''}">${et(right())}</strong>Correct. These students are ready.${next ? `<br>Next lesson: <b>${esc(next)}</b><br><button type="button" data-tm="next">Open the next lesson</button>` : ''}</div>`;
     const f = all[0];
-    return `<div class="tm-mean o"><b>?</b><span><span class="tm-k">First, ask</span><br>“Show me how you did it.” Then do these 3 steps together.</span></div>${steps(f)}<div class="tm-ck"><span class="tm-k">Then check</span><b class="${f.check.q.length > 16 ? 's' : ''}">${md(f.check.q)} <span class="tm-w">${esc(f.check.a)}</span></b><span><b>${esc(f.check.a)}:</b> ready for the next lesson.</span></div>`;
+    return `<div class="tm-mean o"><b>?</b><span><span class="tm-k">First, ask</span><br>“Show me how you did it.” Then do these 3 steps together.</span></div>${steps(f)}<div class="tm-ck"><span class="tm-k">Then check</span><b class="${f.check.q.length > 16 ? 's' : ''}">${md(f.check.q)} <span class="tm-w">${et(f.check.a)}</span></b><span><b>${et(f.check.a)}:</b> ready for the next lesson.</span></div>`;
   }
   function render() {
-    const all = list(), many = D.length > 1, tab = (i, cls, big, small) => `<button type="button" class="tm-t ${cls}" data-tm-i="${i}" aria-pressed="${i === pick}"><b class="${size(big)}">${esc(big)}</b><span>${esc(small)}</span></button>`;
+    const all = list(), many = D.length > 1, tab = (i, cls, big, small) => `<button type="button" class="tm-t ${cls}" data-tm-i="${i}" aria-pressed="${i === pick}"><b class="${size(big)}">${et(big)}</b><span>${et(small)}</span></button>`;
     const old = el.querySelector('.tm-l'), top = old ? old.scrollTop : 0;
     el.innerHTML = `<div class="tm-in" role="dialog" aria-modal="true" aria-labelledby="tmH"><div class="tm-h"><h2 id="tmH">Exit ticket <em>corrections</em></h2><span class="tm-q">${D.map(said).join(' &nbsp;·&nbsp; ')}</span><button type="button" data-tm="print">Print</button><button type="button" data-tm="close">✕ Close</button></div>
-      <div class="tm-b"><div class="tm-l"><span class="tm-k">What did they write?</span>${all.map((w, i) => (many && (!i || all[i - 1].qi !== w.qi) ? `<span><span class="tm-c sm">${w.qi + 1}</span>${esc(w.q.short || w.q.q)}</span>` : '') + tab(i, '', w.w, w.name)).join('')}${tab(all.length, 'g', '✓', 'Correct: go on')}${tab(all.length + 1, 'o', '?', 'Blank or other answer')}<div class="tm-n">${FEW}</div></div><div class="tm-m">${main(all)}</div></div></div>`;
+      <div class="tm-b"><div class="tm-l"><span class="tm-k">What did they write?</span>${all.map((w, i) => (many && (!i || all[i - 1].qi !== w.qi) ? `<span><span class="tm-c sm">${w.qi + 1}</span>${et(w.q.short || w.q.q)}</span>` : '') + tab(i, '', w.w, w.name)).join('')}${tab(all.length, 'g', '✓', 'Correct: go on')}${tab(all.length + 1, 'o', '?', 'Blank or other answer')}<div class="tm-n">${FEW}</div></div><div class="tm-m">${main(all)}</div></div></div>`;
     el.querySelector('.tm-l').scrollTop = top;
   }
 
@@ -170,8 +174,8 @@ h1{margin:0;font:800 19pt Archivo,Lexend,sans-serif}.sub{margin:1mm 0 3mm;font-s
   function paper() {
     const all = list(), many = D.length > 1, h = document.querySelector('#aphdr .ttl b'), t = (h && h.textContent.trim()) || document.title;
     return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Exit ticket corrections ${esc(t)}</title><link rel="stylesheet" href="${esc(SITE)}../home/fonts.css"><style>${['lexend', 'andika'].flatMap(n => [400, 700].map(w => `@font-face{font-family:${n[0].toUpperCase() + n.slice(1)};src:url('${SITE}player/fonts/${n}-${w}.woff') format('woff');font-weight:${w}}`)).join('')}${PRINT}</style></head><body style="--ph:${all.length > 3 ? 20 : 28}mm"><h1>Exit ticket corrections</h1><p class="sub">${esc(t)} · ${D.map(said).join(' · ')}</p>
-      <div class="r k"><span>They wrote</span><span>What it means</span><span>5-minute reteach</span><span>Then check</span></div>${all.map((w, i) => `<div class="r"><div class="w ${size(w.w)}"><span class="c">${i + 1}</span>${esc(w.w)}</div><div>${many ? `<b>${esc(w.q.short || w.q.q)}</b><br>` : ''}${md(w.means)}</div><div><b>${esc(w.short)}</b><div class="p">${pic(w.steps[w.show == null ? 1 : w.show].p)}</div></div><div class="t ${w.check.q.length > 16 ? 's' : ''}">${md(w.check.q)} <span class="tm-w">${md(w.check.a)}</span><small>Same mistake: ${esc(w.check.same)}</small></div></div>`).join('')}
-      <div class="r g"><div class="w ${size(right())}"><span class="c">✓</span>${esc(right())}</div><div><b>Ready.</b> Go on to the next lesson${next ? ': ' + esc(next) : ''}.</div></div><p class="ft"><b>Many students?</b> Reteach the whole class first. &nbsp; <b>A few?</b> Teach them in a small group during You Do.<br><b>No one wrote it?</b> Still ask: “Someone wrote this answer. Why is it wrong?” Finding the mistake is good practice for everyone.</p><script>(document.fonts ? document.fonts.ready : Promise.resolve()).then(function () { var b = document.body, h = parseFloat(b.style.getPropertyValue('--ph')); while (b.offsetHeight > 188 * 96 / 25.4 && h > 10) b.style.setProperty('--ph', (h -= 1) + 'mm'); document.documentElement.dataset.fit = h; });<\/script></body></html>`;
+      <div class="r k"><span>They wrote</span><span>What it means</span><span>5-minute reteach</span><span>Then check</span></div>${all.map((w, i) => `<div class="r"><div class="w ${size(w.w)}"><span class="c">${i + 1}</span>${et(w.w)}</div><div>${many ? `<b>${et(w.q.short || w.q.q)}</b><br>` : ''}${md(w.means)}</div><div><b>${et(w.short)}</b><div class="p">${pic(w.steps[w.show == null ? 1 : w.show].p)}</div></div><div class="t ${w.check.q.length > 16 ? 's' : ''}">${md(w.check.q)} <span class="tm-w">${md(w.check.a)}</span><small>Same mistake: ${et(w.check.same)}</small></div></div>`).join('')}
+      <div class="r g"><div class="w ${size(right())}"><span class="c">✓</span>${et(right())}</div><div><b>Ready.</b> Go on to the next lesson${next ? ': ' + esc(next) : ''}.</div></div><p class="ft"><b>Many students?</b> Reteach the whole class first. &nbsp; <b>A few?</b> Teach them in a small group during You Do.<br><b>No one wrote it?</b> Still ask: “Someone wrote this answer. Why is it wrong?” Finding the mistake is good practice for everyone.</p><script>(document.fonts ? document.fonts.ready : Promise.resolve()).then(function () { var b = document.body, h = parseFloat(b.style.getPropertyValue('--ph')); while (b.offsetHeight > 188 * 96 / 25.4 && h > 10) b.style.setProperty('--ph', (h -= 1) + 'mm'); document.documentElement.dataset.fit = h; });<\/script></body></html>`;
   }
   function print() {
     let f = document.getElementById('tmPrint'); if (f) f.remove();
@@ -183,7 +187,8 @@ h1{margin:0;font:800 19pt Archivo,Lexend,sans-serif}.sub{margin:1mm 0 3mm;font-s
   /* ---------------------------------------------------------------- open and close */
   let goNext = null;
   function open(o) {
-    if (!D) return false; o = o || {}; next = o.next || ''; goNext = o.go || null; back = document.activeElement; pick = 0;
+    o = o || {}; if (o.data) D = o.data; if (!D) return false;   // data: only the check gives it (exit_corrections_test.js)
+     next = o.next || ''; goNext = o.go || null; back = document.activeElement; pick = 0;
     if (!el) {
       const c = document.createElement('style'); c.id = 'tmCss'; c.textContent = CSS; document.head.appendChild(c);
       el = document.createElement('div'); el.id = 'tmPage'; el.className = 'ap-ui'; document.body.appendChild(el);
