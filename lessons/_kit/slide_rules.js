@@ -37,7 +37,7 @@ function lex(t) {
 }
 const RELS = '=<>', OPS = { '+': 1, '−': 1, '–': 1, '-': 1, '×': 2, '÷': 2, '*': 2 };
 // words that may stand just before or after a number sentence; any other word there means the sentence is longer than what was read
-const JOIN = /^(?:so|and|or|because|is|that|then|check|answer|both|since|know|but|not|if|when|step|first|next|last|also|true|false|yes|no|find|solve|work|complete|write|here|in|for|to|say|says|use|as|with|now|we|it|fact|facts|equation|sum|try|example|add|subtract|multiply|divide|count|left|right|by)$/i;
+const JOIN = /^(?:so|and|or|because|is|that|then|check|answer|both|since|know|but|not|if|when|step|first|next|last|also|true|false|yes|no|find|solve|work|complete|write|here|in|for|to|say|says|use|with|now|we|it|fact|facts|equation|sum|try|example|add|subtract|multiply|divide|count|left|right|by)$/i;
 
 // one side: its value, the units in it; null = not something to work out
 function side(T, words) {      // words 0: "4 + 2 = 6 tens" is also right when it counts in tens
@@ -78,7 +78,7 @@ function remainder(L, R) {
 function untrue(line) {
   const out = [];
   const plain = line.replace(/ ¶ (?=[+−×÷] ?[⟦\d])/g, ' # ').replace(/ · /g, ' ¦ ').replace(/\b\d+[a-z]\b/g, '□').replace(/⟦?\d+⟧? : ⟦?\d+⟧?/g, ' □ ').replace(/[^ ]*\d\?\d[^ ]*|\d+\.\s*(?:□|⟦\d*⟧)(?:\s*\d+)?/g, ' □ ').replace(/[\d,]+(?:, [\d,.]+)* or [\d,.]+ ?\?/g, ' ¦ ').replace(/(\d(?: [a-z]+)?) with \d+ left/g, '$1 # ').replace(/(?:\d+, )+\d+(?= [a-z]+ =)/g, ' # ').replace(/[“"][^”"]*[”"]/g, ' ¦ ').replace(/○\([^)]*\)+/g, ' ¦ ').replace(/◉\(((?:[a-e]\) )?)/g, ' ¦ ');
-  for (const seg of plain.replace(/(\d⟧?) ?\. ?⟦(?=\d)/g, (m, a) => a.replace('⟧', '') + '.').replace(/(\d [a-z]+s?), (?=\d+ [a-z]+)/g, '$1 # ').replace(/\?(?= [+−×÷=])/g, '□').replace(/⟧ = \?/g, '⟧ = □').split(/[¶¦;|?!“”"→•]|\.(?=\s|$)|,(?!\d{3})|:(?!\d\d)|(?:^|\s)[a-h]\)/)) {
+  for (const seg of plain.replace(/(\d⟧?) ?\. ?⟦(?=\d)/g, (m, a) => a.replace('⟧', '') + '.').replace(/(\d⟧? [a-z]+s?), (?=⟦?\d)/g, '$1 # ').replace(/\?(?= [+−×÷=])/g, '□').replace(/⟧ = \?/g, '⟧ = □').split(/[¶¦;|?!“”"→•]|\.(?=\s|$)|,(?!\d{3})|:(?!\d\d)|(?:^|\s)[a-h]\)/)) {
     if (!/[=<>]/.test(seg)) continue;
     const mine = seg.replace(/⟦\s*([^⟧]*?)\s*⟧/g, (m, a) => a + '\u0001'), T = lex(mine.replace(/\u0001/g, ' ')), wrote = seg.includes('⟦');
     let a = 0;
@@ -88,9 +88,9 @@ function untrue(line) {
       if (b === a) { a++; continue; }
       const a0 = a, R = T.slice(a, b), before = T[a - 1], after = T[b]; a = b;
       if (!R.some(t => RELS.includes(t.t))) continue;
-      const okB = before && /^[+×÷=,]$/.test(before.t) ? false : before && /^and$/i.test(before.t) && T[T.indexOf(before) - 1] && (T[T.indexOf(before) - 1].k !== 'word' || U[T[T.indexOf(before) - 1].t.toLowerCase()]) ? false : !before || (before.k === 'word' ? JOIN.test(before.t) : /^[)\]&]$/.test(before.t) === false && !/^[xyn_≈≠/#:]$/.test(before.t)), okA = after && /^(?:and|or)$/i.test(after.t) && T[b + 1] && T[b + 1].k !== 'word' && !/[=<>]/.test(T.slice(b + 1).map(t => t.t).join('')) ? false : !after || (after.k === 'word' ? JOIN.test(after.t) : !/^[≈≠/_:·#]$/.test(after.t));
+      const okB = before && /^[+×÷=,]$/.test(before.t) ? false : before && /^and$/i.test(before.t) && T[T.indexOf(before) - 1] && (T[T.indexOf(before) - 1].k !== 'word' || U[T[T.indexOf(before) - 1].t.toLowerCase()]) ? false : !before || (before.k === 'word' ? JOIN.test(before.t) : /^[)\]&]$/.test(before.t) === false && !/^[xyn_≈≠/#:]$/.test(before.t)), okA = after && /^(?:and|or)$/i.test(after.t) && T[b + 1] && T[b + 1].k !== 'word' && !/[=<>]/.test(T.slice(b + 1).map(t => t.t).join('')) ? false : !after || (after.k === 'word' ? JOIN.test(after.t) : !/^[≈≠/_:·#⁰¹⁴-⁹]$/.test(after.t));
       const P = [[]], S = []; for (const t of R) { if (RELS.includes(t.t)) { S.push(t.t); P.push([]); } else P[P.length - 1].push(t); }
-      const two = p => /^(?:num word ){2}$/.test(p.map(t => t.k + ' ').join(''));      // "4 km = 4000 m 900 cm = 9 m" is two number sentences side by side
+      const two = p => /^(?:num word ){2,}$/.test(p.map(t => t.k + ' ').join(''));      // "4 km = 4000 m 900 cm = 9 m" is two number sentences side by side
       for (let k = 0; k < S.length; k++) {
         if ((k > 0 && two(P[k])) || (k + 1 < S.length && two(P[k + 1]))) continue;
         const L = P[k], Q = P[k + 1]; if (!L.length || !Q.length || L.concat(Q).some(t => t.t === '□') || (k === 0 && (!okB || (before && L[0] && /^[−–\-]$/.test(L[0].t)))) || (k + 1 === S.length && !okA)) continue;
@@ -99,6 +99,7 @@ function untrue(line) {
         else {
           let x = side(L), y = side(Q); if (!x || !y) continue;
           const all = new Set([...x.units, ...y.units]);
+          if (all.size === 1 && !x.units.size !== !y.units.size && /^time/.test([...all][0])) continue;      // 3 days = 24 + 24 + 24 (hours)
           if (all.size > 1) { if (!x.u || !y.u || x.u[0] !== y.u[0]) continue; x = mul(x, x.u[1]); y = mul(y, y.u[1]); }
           const wrong = (x, y) => { const c = cmp(x, y); return S[k] === '=' ? c !== 0 : S[k] === '<' ? c >= 0 : c <= 0; };
           bad = wrong(x, y); if (bad && L.concat(Q).some(t => t.k === 'word' && (U[t.t] || U[t.t.toLowerCase()] || [1])[0] === '')) { const a = side(L, 0), b = side(Q, 0); if (a && b && !all.size) bad = wrong(a, b); }
@@ -118,7 +119,7 @@ const letters = t => t.toLowerCase().replace(/^[a-h]\)\s*/, '').replace(/[^\p{L}
 const cut = (t, n = 110) => { t = t.replace(/⟦\s*|\s*⟧/g, '').replace(/ ¶ /g, ' / ').replace(/○\(([^)]*\)?[^)]*)\)/g, '$1').replace(/^[★ ]+/, '').trim(); return t.length > n ? t.slice(0, n) + '…' : t; };
 
 function judgeSlide(s, next) {
-  const out = [], list = /answers$/i.test(s.bar), learn = s.sec === 'Learn';
+  const out = [], list = /answers$/i.test(s.bar), learn = s.sec === 'Learn', beside = /^(?:Mastery|Homework)$/.test(s.part || '') || /^(?:Mastery|Homework)/.test(s.bar);      // beside: the answer is written next to the problem and its blanks stay empty
   const say = (p, is, what) => out.push({ n: s.n, part: s.bar || s.sec, no: p ? p.no : '', q: p ? p.q : '', is, what, words: p ? cut(p.before.replace(s.talk || '\u0002', '')) : '' });
   const parts = s.line ? s.line.replace(/^Answer:\s*/, '').split(' | ') : []; if (parts.length === s.probs.length) s.probs.forEach((p, k) => { if (!p.line) p.line = parts[k]; });      // an exit ticket has one answer line for its problems
   s.probs.forEach((p, k) => {
@@ -128,16 +129,16 @@ function judgeSlide(s, next) {
     // 1 every number sentence is true (one that the problem asks to judge may be false when it was there before)
     const said = new Set(), false0 = judge ? untrue(p.before).concat(...(p.pic || []).concat((p.ch || []).map(c => c[0])).map(untrue)) : [];
     if (/%/.test(p.before) && /\b(?:of|number|cost|price|full|whole)\b/i.test(p.before)) false0.pc = 1;      // "10% = 8" is short for 10% of the amount
-    if (!p.boxes.some(b => b.point)) for (const [t, wrote] of untrue(list ? line : after).concat(...(list ? [] : p.drawn || []).map(d => untrue(d).map(x => [x[0], 0])))) { if (said.has(t) || (false0.pc && t.split(/[=<>]/).filter(x => /%/.test(x)).length === 1) || (!wrote && judge && (false0.some(x => x[0] === t) || !untrue(line).some(x => x[0] === t)))) continue; said.add(t); const half = line.match(/^(?:Answer: )?(\d+)\/(\d+)$/); if (half && t.endsWith('= ' + half[2])) say(p, 'empty', `the box over ${half[2]}. Answer: ${half[1]}/${half[2]}`); else say(p, 'sum', t); }
+    if (!p.boxes.some(b => b.point)) for (const [t, wrote] of untrue(list || beside ? line : after).concat(...(list || beside ? [] : p.drawn || []).map(d => untrue(d).map(x => [x[0], 0])))) { if (said.has(t) || (false0.pc && t.split(/[=<>]/).filter(x => /%/.test(x)).length === 1) || (!wrote && judge && (false0.some(x => x[0] === t) || !untrue(line).some(x => x[0] === t)))) continue; said.add(t); const half = line.match(/^(?:Answer: )?(\d+)\/(\d+)$/); if (half && t.endsWith('= ' + half[2])) say(p, 'empty', `the box over ${half[2]}. Answer: ${half[1]}/${half[2]}`); else say(p, 'sum', t); }
     // 2 the boxes are filled, with the answer
     const spare = /find all|all the|every|\bways?\b/i.test(p.before) || /\bvary\b|\bany\b|e\.g\.|example/i.test(line);
     p.boxes.forEach(b => {
       if (b.point && !list) return say(p, 'point', `${b.an} is written ${b.got.replace(/[\s¶]/g, ' ')}`);
-      if (list && line) return;
+      if ((list || beside) && line) return;
       const got = flat(b.got).replace(/^\.$/, ''); if (!got) return say(p, spare ? 'spare' : 'empty', 'Answer: ' + cut(line.replace(/^Answer:\s*/, '') || (b.an || '?')));
       if (b.an && flat(b.an) !== got && flat(b.an).replace(/:/g, '') !== got) say(p, 'box', `shows ${got}, should be ${b.an}`);
     });
-    const loose = !list && /[=<>] ⟦\d+⟧ (\d+)(?= ¶|$)/.exec(after); if (loose) say(p, 'sum', cut(loose.input.slice(Math.max(0, loose.index - 12), loose.index + loose[0].length)) + ' (a fraction without its line)');
+    const loose = !list && !beside && /[=<>] ⟦\d+⟧ (\d+)(?= ¶|$)/.exec(after); if (loose) say(p, 'sum', cut(loose.input.slice(Math.max(0, loose.index - 12), loose.index + loose[0].length)) + ' (a fraction without its line)');
     // 3 the warm-up and Check boxes agree with their answers slide
     if (next && next.probs[k] && next.probs[k].line && next.probs[k].no === p.no) {
       const key = next.probs[k].line, have = nums(key), html = [...after.matchAll(/(?:\d+ )?(?:⟦[^⟧]*⟧|\d+)\/(?:⟦[^⟧]*⟧|\d+)|⟦[^⟧]*⟧/g)].filter(m => m[0].includes('⟦')).map(m => m[0]).flatMap(nums), mine = html.concat((p.wrote || []).flatMap(nums).filter(x => !have.some(h => h.split(/[ /]/).includes(x))));
@@ -154,20 +155,20 @@ function judgeSlide(s, next) {
       }
     }
     // a red ring on the picture holds the answer, not a number that was given; every answer has its ring
-    if (line && p.rings && !list && !/^(?:Answer:)?\s*(?:for )?(?:example|any|e\.g|if you)|work too|\bor\b/i.test(line) && !/\bpick\b|^[★ ]*(?:circle|ring) \d+\.|how many exchanges|circle groups|or \d+ more|draw some/i.test(p.before)) {
+    if (line && p.rings && !list && !/^(?:Answer:)?\s*(?:for )?(?:example|any|e\.g|if you)|work too|\bor\b|cannot/i.test(line) && !/\bpick\b|^[★ ]*(?:circle|ring) \d+\.|how many exchanges|circle groups|or \d+ more|draw some/i.test(p.before)) {
       const L = nums(line.replace(/\([^)]*\)/g, ' ').replace(/double \d+/g, ' ').replace(/[^.;:,]* (?:have|has|is) [^.;]*(?:left over|not)[^.;]*/g, ' ').replace(/;[^;]* is \d+$/, '')), is = (x, m) => x === m || +x === +m || x.split(/[ /]/).includes(m), R = p.rings.flatMap(nums), ans = cut(line.replace(/^Answer:\s*/, ''), 70);
       p.rings.forEach(t => { const m = nums(t); if (m.length === 1 && t.length < 14 && L.length && !nums(line).some(x => is(x, m[0])) && !new RegExp(`(?:circle|ring)[^.]*\\b${m[0]}\\b`, 'i').test(p.before) && !(R.length > 1 && (R.every(a => a === R[0]) || R.some(a => R.some(b => [+a - b, +a + +b, a * b, a / b].some(v => L.some(x => +x === v))))))) say(p, 'wrongring', `${t} is ringed, the answer is ${ans}`); });
       if (/circle|\bring/i.test(p.before) && !judge && !/ to |\d+s?: \d/.test(line) && !/circle the start/i.test(p.before) && !/shade|color/i.test(p.before) && nums(line.split(/[:“]/)[0]).length > 1 && L.length > 1 && R.length) { const no = L.filter(x => !R.some(m => is(m, x)) && (p.pic || []).includes(x)); if (no.length && L.some(x => R.some(m => is(m, x)))) say(p, 'wrongring', `${no.join(' and ')} has no ring, the answer is ${ans}`); }
     }
     // 5 the answer can be seen
-    if (p.inbox && line && !s.talk) { const seen = after.replace(line, ' ').replace(/^.*?Answer:\s*$/, ''), all = nums(seen).concat((p.pic || []).flatMap(nums), (p.drawn || []).flatMap(nums)); const miss = nums(line.replace(/\([^)]*\)/g, ' ')).filter(x => !all.some(a => a === x || +a === +x || a.split(/[ /]/).includes(x)) && !x.split(/[ /]/).every(y => all.some(a => a.split(/[ /]/).includes(y)))); if (miss.length && miss.length === nums(line.replace(/\([^)]*\)/g, ' ')).length) say(p, 'gone', 'Answer: ' + cut(line.replace(/^Answer:\s*/, ''))); }
+    if (p.inbox && line && !s.talk) { const seen = after.replace(line, ' ').replace(/^.*?Answer:\s*$/, ''), all = nums(seen).concat((p.pic || []).flatMap(nums), (p.drawn || []).flatMap(nums)); const miss = nums(line.replace(/\([^)]*\)/g, ' ')).filter(x => !all.some(a => a === x || +a === +x || a.split(/[ /]/).includes(x)) && !x.split(/[ /:]/).every(y => all.some(a => a.split(/[ /]/).includes(y)))); if (miss.length && miss.length === nums(line.replace(/\([^)]*\)/g, ' ')).length) say(p, 'gone', 'Answer: ' + cut(line.replace(/^Answer:\s*/, ''))); }
     // 6 the numbers of the problem are on the screen
     if (p.hidden) { const all = nums(after).concat((p.pic || []).flatMap(nums), (p.drawn || []).flatMap(nums)), h = p.hidden.filter(t => nums(t).some(x => !all.some(a => a === x || a.split(/[ /]/).includes(x)))); if (h.length) say(p, 'hidden', cut(h.join(' '))); }
   });
   if (CODE.test(s.small || '') || CODE.test(s.bar || '')) say(null, 'code', 'title bar: ' + cut((s.small || s.bar).slice(0, 60)));
   // 7 nothing covered or cut off
   const by = {}, again = new Set(s.probs.flatMap(p => (p.wrote || []).concat(p.drawn || [], p.rings || [])).map(t => t.trim())); (s.covered || []).forEach(c => { if (/^.$/u.test(c.t) || (c.by && /answer picture/.test(c.by) && (again.has(c.t.trim()) || /\?|\bhere\b/.test(c.t) || (/^(?:[1-9]|1[0-2])$/.test(c.t) && /clock|hands?\b|\btimes?\b|turn/i.test(s.probs.map(p => p.before).join(' ')))))) return;      // written again, a prompt that the answer replaces, or a clock hand on its number
-    const is = c.why === 'covered' ? 'covered' : c.why === 'off the slide' ? 'off' : 'words'; if (is === 'words' && (/(?:^|\| )[?□…](?: \||$)|\? \|/.test(c.t) || /^(.+) \| \1$/.test(c.t) || c.t === '= | ≠')) return;      // the answer takes the place of a ?, or the same number is drawn again
+    const is = c.why === 'covered' ? 'covered' : c.why === 'off the slide' ? 'off' : 'words'; if (is === 'words' && (/(?:^|\| )[?□…](?: \||$)|\? \|/.test(c.t) || /^(.+) \| \1(?: = .+)?$/.test(c.t) || c.t === '= | ≠')) return;      // the answer takes the place of a ?, or the same number is drawn again
     (by[is] = by[is] || []).push(c.by ? `${c.by === '.wansv' ? 'the answer' : c.by} covers “${c.t}”` : c.t); });
   for (const is in by) say(s.probs.length === 1 ? s.probs[0] : null, is, [...new Set(by[is])].slice(0, 3).join('; '));
   return out;
