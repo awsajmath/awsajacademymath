@@ -63,7 +63,7 @@ function faultsOf(s, slug, problems, keep) {
     was.filter(f => f.q === p.q && sm & (isExtra(f) ? 2 : 1)).forEach(f => { out.push(f); n.on++; }); if (sm === 3) { n.same++; continue; }
     const mark = probMark(p), R = judgeRow(p);
     for (const [i, t] of p.tools.entries()) {
-      n.tools++; const r = R[i]; x = isExtra(t); if (r.is === 'fits' || (r.is === 'none' && !x)) { n[r.is]++; continue; }
+      n.tools++; const r = R[i], x = isExtra(t); if (r.is === 'fits' || (r.is === 'none' && !x)) { n[r.is]++; continue; }
       if (fine[p.q + '|' + t.k] === mark) { n.fits++; continue; }
       const old = was.find(f => f.q === p.q && f.k === t.k && f.at === t.at && f.pm === mark), last = t.parts ? t.parts[t.parts.length - 1].steps : [''];
       const off = x || (r.is === 'off' && !(old ? !old.off : keep));
