@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Break apart 52 into 40 and 12.",
-   "ask": "Can you break apart your number with 40?",
-   "look_for": {
-    "right": "52 ÷ 4 = 13 · 56 ÷ 4 = 14 · 64 ÷ 4 = 16. Also 60 ÷ 4 = 15 and 68 ÷ 4 = 17.",
-    "mistake": "Uses 50. It does not make 4 equal groups."
-   }
-  },
-  {
-   "n": 26,
    "say": "Read each reason and think about dividing by 3.",
    "ask": "Why split 87 into 60 and 27?",
    "look_for": {
     "right": "a) both are multiples of 3",
     "mistake": "Circles b): but 27 is odd, and even does not help with ÷ 3."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Break apart 52 into 40 and 12.",
+   "ask": "Can you break apart your number with 40?",
+   "look_for": {
+    "right": "52 ÷ 4 = 13 · 56 ÷ 4 = 14 · 64 ÷ 4 = 16. Also 60 ÷ 4 = 15 and 68 ÷ 4 = 17.",
+    "mistake": "Uses 50. It does not make 4 equal groups."
    }
   }
  ]

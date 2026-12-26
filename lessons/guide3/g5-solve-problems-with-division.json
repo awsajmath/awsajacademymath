@@ -24,6 +24,6 @@
   {"n": 21, "say": "Check each one by multiplying back.", "ask": "What is 60 × 80?", "look_for": {"right": "a), b) and d). 4,800 ÷ 60 = 80.", "mistake": "Circling c): loses a 0."}},
   {"n": 22, "say": "Only full boxes count.", "ask": "What is left after 42 boxes?", "look_for": {"right": "42 r 3. 42 full boxes: 3 eggs are left.", "mistake": "Writing 43 boxes: rounds up."}},
   {"n": 23, "say": "Check Amir's division and think about every person.", "ask": "What is 22 × 24?", "look_for": {"right": "528; 4 people are left. They need a bus too: 23 buses.", "mistake": "Agreeing with 22 buses."}},
-  {"n": 24, "say": "3 buses are full. The remainder goes on the last bus.", "ask": "How many people are on 3 full buses?", "look_for": {"right": "95 people: 95 ÷ 30 = 3 r 5 · 91 people: 91 ÷ 30 = 3 r 1 · 98 people: 98 ÷ 30 = 3 r 8. All the numbers from 91 to 99 work.", "mistake": "Uses 4 full buses: 120 people."}},
-  {"n": 25, "say": "Divide 768 by 24.", "ask": "What is 24 × 30?", "look_for": {"right": "32 buses", "mistake": "Writing 31 buses: stops at 744."}}
+  {"n": 24, "say": "Divide 768 by 24.", "ask": "What is 24 × 30?", "look_for": {"right": "32 buses", "mistake": "Writing 31 buses: stops at 744."}},
+  {"n": 25, "say": "3 buses are full. The remainder goes on the last bus.", "ask": "How many people are on 3 full buses?", "look_for": {"right": "95 people: 95 ÷ 30 = 3 r 5 · 91 people: 91 ÷ 30 = 3 r 1 · 98 people: 98 ÷ 30 = 3 r 8. All the numbers from 91 to 99 work.", "mistake": "Uses 4 full buses: 120 people."}}
  ]}
