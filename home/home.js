@@ -1595,7 +1595,7 @@
           return h("article", { key: g.id, className: "hm2-rc", "data-hm2-rc": g.id, "data-ns-row": st ? st.kind : "", style: { "--pc": I.col } },
           h("button", { type: "button", className: "hm2-rn", title: tip, "aria-label": tip + ". Open the full card", onClick: openGroupsView }, h("b", null, g.name),
             h("small", { className: "hm2-rstr", "data-hm2-rstr": g.strand }, h("i", null, STRAND_SHORT[st ? st.strand : g.strand] || sfull), from && (!st || st.strand === g.strand) ? " from " + from : "")),
-          h("div", { className: "hm2-rl" }, h("b", { "data-ns-title": 1 }, st ? st.title : "\u2026"), say ? h("small", { className: st.date && st.date <= td ? "" : "calm" }, say) : null, st && (st.lesson || (ad && I.v.ns && I.v.ns.set)) ? nx : null),
+          h("div", { className: "hm2-rl" }, h("b", { "data-ns-title": 1, title: st ? st.title : "" }, st ? st.title : "\u2026"), say ? h("small", { className: st.date && st.date <= td ? "" : "calm" }, say) : null, st && (st.lesson || (ad && I.v.ns && I.v.ns.set)) ? nx : null),
           sp ? h("a", { className: "hm2-black", "data-hm2-paper": g.id, href: sp, target: "_blank", rel: "noreferrer", title: "The paper (PDF) to print: " + sx.name }, "Paper")
             : sq ? h("button", { type: "button", className: "hm2-black", "data-hm2-lessonbtn": g.id, "data-glance-pop": 1, "aria-haspopup": "dialog", "aria-expanded": !!(pop && pop.I.g.id === g.id), title: "This lesson's PDF, Slides, practice and help",
               onClick: function (e) { var at = e.currentTarget; ps[1](pop && pop.I.g.id === g.id ? null : { at: at, I: I, q: sq, day: q && q.key === sq.key ? I.qday : I.nl ? I.nl.d : I.qday }); } }, "Lesson")
