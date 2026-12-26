@@ -1,5 +1,6 @@
 {
  "ido-0": {
+  "asks": {"n": 6, "4": "How many hundreds are there in all?"},
   "goal": "We find: what number is shown? Count in 100s.",
   "steps": [
    "Each flat is 1 hundred.",
@@ -91,6 +92,7 @@
   "answer": "The missing numbers are 800 and 600."
  },
  "warm-0": {
+  "asks": {"n": 7, "5": "We counted 4 sides. How many sides in all?"},
   "goal": "We find: how many sides the pentagon has.",
   "steps": [
    "Put a dot on one side. It is the start.",
@@ -122,6 +124,7 @@
   "answer": "10 more than 90 is 100."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Count on from 25 dh. What numbers do you say?"},
   "goal": "We find: the total of 25 dh, 10 dh, 5 dh and 1 dh.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
@@ -137,6 +140,7 @@
   "answer": "The total is 41 dirhams."
  },
  "pre-0": {
+  "asks": {"n": 5, "3": "What is one more ten than 30?"},
   "goal": "We find: 4 tens = ?",
   "steps": [
    "Each ten is 10.",
@@ -152,6 +156,7 @@
   "answer": "4 tens is 40."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "What is one more hundred than 200?"},
   "goal": "We find: the number the hundreds show.",
   "steps": [
    "Count the flats in 100s.",
@@ -216,6 +221,7 @@
   "keep": [{"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "100"}], ["t", "=", "k", 40], ["b10", 0, 10, 0, {"lab": "10 tens"}], {"gap": 36}]]}, {"k": "gk", "p": [["b10", 6, 0, 0, {"lab": "600"}]]}, {"k": "gk", "p": [["trk", ["10", "20", "30", "40", "50", "?"], {"j": "+10"}], ["t", "tens", "k", 24]]}, {"k": "eq", "rows": ["100 = 10 tens", "600 = 60 tens"]}]
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "How many hundreds are there in all?"},
   "goal": "We find: the number shown.",
   "steps": [
    "Count the hundred flats. Write each count in its box.",
@@ -235,6 +241,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "What number comes next when we count in 100s?"},
   "goal": "We find: the number shown.",
   "steps": [
    "Count the hundred flats. Write each count in its box.",
@@ -254,6 +261,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "How many tens make a group of 100?"},
   "goal": "We find: how many hundreds and tens the tens make.",
   "steps": [
    "Count the ten rods on the card.",
@@ -299,6 +307,7 @@
   "answer": "10 hundred is 1,000."
  },
  "warm-2": {
+  "asks": {"n": 5, "1": "Is the short hand on 7 or past 7?"},
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way around: half past.",
@@ -332,6 +341,7 @@
   "answer": "26 − 9 = 17. Noor has 17 stickers left."
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "How do the numbers that Mona says end?"},
   "goal": "We decide: which numbers do we say in 100s?",
   "steps": [
    "Count: 100, 200, 300, 400, 500, 600, 700, 800, 900, 1,000.",
@@ -348,6 +358,7 @@
   "keep": [0, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["", "5", "0", "0"], ["", "9", "0", "0"], ["1", "0", "0", "0"]], {"names": ["", "", ""], "hl": [2, 3]}]]}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["", "", "5", "0"], ["", "", "9", "9"], ["", "", "1", "0"]], {"names": ["", "", ""], "hl": [0, 1]}]]}, {"k": "gk", "p": [["t", "ends in 00: we say it", "b", 28], ["opt", ["500", "50", "900", "99", "1,000", "10"], {"per": 3}]]}]
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "How many rods does B have? Does it make 100?"},
   "goal": "We decide: which picture shows 100, A or B?",
   "steps": [
    "100 is 10 tens.",
@@ -524,6 +535,7 @@
   "pic": {"fp": "ptb0el", "make": [["Take 1 hundred flat for 1 box. It is 100 crayons.", {"k": "gk", "p": [["b10", 1, 0, 0]]}], ["Take 1 flat for each box. Put out 9 flats.", {"k": "gk", "p": [["b10", 9, 0, 0]]}], ["Touch each flat. Count in 100s: 100, 200, and go on to the last flat.", {"k": "gk", "p": [["b10", 9, 0, 0]]}]], "see": [["Read the story two times. Look at the boxes. Each box has 100 crayons.", {"k": "own"}], ["Look at the picture. Touch each box. Count the boxes.", {"k": "own", "marks": [["t", 15, 16, "1", "r", 20], ["t", 105, 16, "2", "r", 20], ["t", 195, 16, "3", "r", 20], ["t", 285, 16, "4", "r", 20], ["t", 375, 16, "5", "r", 20], ["t", 15, 88, "6", "r", 20], ["t", 105, 88, "7", "r", 20], ["t", 195, 88, "8", "r", 20], ["t", 285, 88, "9", "r", 20]], "crop": [-4, -2, 454, 146]}], ["Make 1 jump of 100 for each box: 9 jumps.", [{"k": "own", "h": 120}, {"k": "line", "lo": 0, "hi": 1000, "step": 100, "jumps": [[0, 100, "100"], [100, 200, "100"], [200, 300, "100"], [300, 400, "100"], [400, 500, "100"], [500, 600, "100"], [600, 700, "100"], [700, 800, "100"], [800, 900, "100"]], "ask": [900]}]], ["So write the number where the last jump lands.", [{"k": "own", "h": 120}, {"k": "line", "lo": 0, "hi": 1000, "step": 100, "jumps": [[0, 100, "100"], [100, 200, "100"], [200, 300, "100"], [300, 400, "100"], [400, 500, "100"], [500, 600, "100"], [600, 700, "100"], [700, 800, "100"], [800, 900, "100"]], "ask": [900]}]]]}
  },
  "youdo-12": {
+  "asks": {"n": 4, "2": "How many hundreds and tens are there now?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "500 is 5 hundreds.",

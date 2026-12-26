@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 4, "2": "Which shape has 3 straight sides?"},
   "goal": "We find: the triangle.",
   "steps": [
    "A triangle has 3 straight sides and 3 corners.",
@@ -60,6 +61,7 @@
   "answer": "35 + 2 = 37."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "You jumped back 9. How many more make 13?"},
   "goal": "We find: where we end if we start at 19 and count back 13.",
   "steps": [
    "Start at 19.",
@@ -219,6 +221,7 @@
   "box": ["6", "5"]
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "What is 74 − 3?"},
   "goal": "We decide: True or False for 3 number sentences.",
   "steps": [
    "2 + 47: start at 47, count on 2: 49. True.",
@@ -253,6 +256,7 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 3, 4, {"a": [0, 0, 5]}], ["eq", "4 + 5 = {b:9} ones", 34]]}, {"k": "gk", "p": [["b10", 0, 7, 8, {"x": [0, 0, 6]}], ["eq", "8 − 6 = {b:2} ones", 34]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "4"], ["3", "?"]], {"hl": 0, "names": ["34", "34 + 5"]}], ["pv", ["Tens", "Ones"], [["7", "8"], ["7", "?"]], {"hl": 0, "names": ["78", "78 − 6"]}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "4"], ["3", "9"]], {"names": ["34", "34 + 5"]}], ["pv", ["Tens", "Ones"], [["7", "8"], ["7", "2"]], {"names": ["78", "78 − 6"]}], ["eq", "34 + 5 = {b:39}", 32], ["eq", "78 − 6 = {b:72}", 32]]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Count back 5 from 18. What do you say?"},
   "goal": "We find: where we end if we start at 18 and count back 5.",
   "steps": [
    "Start at 18.",
@@ -300,6 +304,7 @@
   "answer": "71 + 1 = 72 and 86 − 1 = 85."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "You jumped on 5. How many more make 7?"},
   "goal": "We find: where we end if we start at 5 and count on 7.",
   "steps": [
    "Start at 5.",
@@ -393,6 +398,7 @@
   "answer": "9 − 4 = 5."
  },
  "pre-0": {
+  "asks": {"n": 8, "6": "Count on 4 ones from 30. Where do you stop?"},
   "goal": "We find: 3 tens and 4 ones = ?",
   "steps": [
    "Count the tens in 10s: 10, 20, 30.",

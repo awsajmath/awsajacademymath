@@ -439,6 +439,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Can we take 3 fourths from 2 fourths? What must we do?"},
   "goal": "We find: our own problem that works.",
   "steps": [
    "Pick 5 and 1 half, and 2 and 3 fourths. 1 half = 2 fourths.",
@@ -508,6 +509,7 @@
   "answer": "3 5/12"
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "The answer must be less than 3. Do we take away more or less?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "4 and 1 third is 4 and 2 sixths.",

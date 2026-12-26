@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 3, "1": "Count on from 10 dh. What numbers do you say?"},
   "goal": "We find: the total of 10 dh, 10 dh, 10 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 10 dh.",
@@ -95,6 +96,7 @@
   "box": ["3"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Which way do the digits move when we divide by 10?"},
   "goal": "We decide: is 37 ÷ 10 = 370?",
   "steps": [
    "370 is greater than 37. Ebtisam moved the digits left: that is × 10.",
@@ -127,6 +129,7 @@
   "box": ["7"]
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "Where does the 8 go when we divide 8 by 10?"},
   "goal": "We find: 80 ÷ 10 and 8 ÷ 10.",
   "steps": [
    "80 ÷ 10: digits move 1 place right. 80 ÷ 10 = 8.",
@@ -161,6 +164,7 @@
   "answer": "24 ÷ 10 = 2.4."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Move the digits of 99 one place right. What is the number?"},
   "goal": "We find: 37 ÷ 10, 48 ÷ 10 and 99 ÷ 10.",
   "steps": [
    "37 ÷ 10: digits move 1 place right. 37 ÷ 10 = 3.7.",
@@ -365,6 +369,7 @@
   "makePics": [{"k": "pv", "cols": "T O . t", "cnt": [{"O": 6, "t": 3}, {}]}, {"k": "eq", "rows": ["? ÷ 10 = 6.3", "6.3 × 10 = ?"]}, {"k": "pv", "cols": "T O . t", "cnt": [{"O": 6, "t": 3}, {"T": 1, "O": 1}], "gone": {"O": 1, "t": 1}}, {"k": "pv", "cols": "T O . t", "cnt": [{"O": 6, "t": 3}, {"T": 6, "O": 3}], "gone": {"O": 6, "t": 3}, "hl": ["T", "O"]}, {"k": "pv", "cols": "T O . t", "cnt": [{"T": 6, "O": 3}], "rows": ["??"]}, {"k": "eq", "rows": ["? = 29 ÷ 10"]}, {"k": "pv", "cols": "T O . t", "rows": [["", "29"], ["÷ 10", "?.?"]], "move": [0, 1]}]
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "What does 1 ten become? What does 1 one become?"},
   "goal": "We decide: is 11 ÷ 10 = 1.1?",
   "steps": [
    "÷ 10: every digit moves 1 place right.",
@@ -382,6 +387,7 @@
   "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones", "Tenths"], [["1", "1", ""], ["", "?", "?"]], {"pt": 1, "names": ["11", "÷ 10"]}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones", "Tenths"], [["1", "1", ""], ["", "1", "1"]], {"pt": 1, "names": ["11", "÷ 10"]}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones", "Tenths"], [["1", "1", ""], ["", "1", "1"]], {"pt": 1, "names": ["11", "÷ 10"]}], ["eq", "11 ÷ 10 = 1.1", 36]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones", "Tenths"], [["1", "1", ""], ["", "1", "1"]], {"pt": 1, "names": ["11", "÷ 10"]}], ["eq", "11 ÷ 10 = {b:1.1}", 36], ["opt", ["True", "False"], {}]]}]
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "30 is the tens part. Which digit shows the other part?"},
   "goal": "We find: 37 = 30 + ?",
   "steps": [
    "The whole is 37. One part is 30.",
@@ -458,6 +464,7 @@
   "answer": "40 ÷ 10 = 4."
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "Look at the tens. Which number has fewer tens?"},
   "goal": "We find: the greater number, 3,405 or 3,450.",
   "steps": [
    "Line up the places. Start at the greatest place.",
@@ -495,6 +502,7 @@
   ]
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Divide by 10. What do 6 tens and 2 ones become?"},
   "goal": "We decide: is 62 ÷ 10 = 620?",
   "steps": [
    "620 is greater than 62. Hamad moved the digits left: that is × 10.",

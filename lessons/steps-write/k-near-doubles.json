@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 5, "3": "Which shape has no corners?"},
   "goal": "We find: which shape is the circle.",
   "steps": [
    "Look at each shape.",
@@ -45,6 +46,7 @@
   "answer": "1 less than 9 is 8."
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "What numbers come after 5?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -60,6 +62,7 @@
   "answer": "There are 8 counters."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Which is less: 1 ten or 5 tens?"},
   "goal": "We find: the bigger number, 15 or 51.",
   "steps": [
    "Count the tens: 1 ten and 5 tens.",
@@ -341,6 +344,7 @@
   "box": ["90"]
  },
  "wedo-2": {
+  "asks": {"n": 5, "4": "What is 1 more than 12?"},
   "mid": {"1": ["12"]},
   "goal": "We decide: is 6 + 7 = 12 true or false?",
   "steps": [
@@ -460,6 +464,7 @@
   "ask": "Circle the near double. // {5 + 5|5 + 2|*5 + 6}"
  },
  "youdo-9": {
+  "asks": {"n": 5, "1": "How many more is 9 than 8?"},
   "mid": {"1": ["16"]},
   "goal": "We decide: is 8 + 9 = 16 true or false?",
   "steps": [

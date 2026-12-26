@@ -30,6 +30,7 @@
   "answer": "42 ÷ 6 = 7."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "Which one takes the 5 away again?"},
   "goal": "We decide: what is the inverse of + 5? We circle it.",
   "steps": [
    "+ 5 adds 5.",

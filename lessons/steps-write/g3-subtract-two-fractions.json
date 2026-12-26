@@ -220,6 +220,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "What does the numerator tell us? Is it top or bottom?"},
   "goal": "We find: the numerator of 3/5.",
   "steps": [
    "The bottom number tells how many equal parts are in the whole.",
@@ -473,6 +474,7 @@
   "box": ["3", "10"]
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Is 8⁄9 more or less than 1 whole?"},
   "goal": "We decide: is Omar right?",
   "steps": [
    "The parts are ninths. They do not change size. The denominator stays 9.",
@@ -506,6 +508,7 @@
   "box": ["5", "9"]
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "What is 9 − 4? Does the denominator change?"},
   "goal": "We decide: is each row true or false?",
   "steps": [
    "Row 1: 6 − 2 = 4. The denominator stays 8. 4/8 is right: True.",

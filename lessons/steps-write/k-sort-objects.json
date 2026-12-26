@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 4, "3": "Which shape has no corners?"},
   "goal": "We find: the circle.",
   "steps": [
    "Look at each shape.",
@@ -17,6 +18,7 @@
   "answer": "The circle is the 3rd shape."
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "Are the colors in a hoop the same?"},
   "goal": "We find: the rule for the hoops.",
   "steps": [
    "Read the hoops: all circles, all triangles.",
@@ -34,6 +36,7 @@
   "answer": "The rule is shape: circles in one hoop, triangles in the other."
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "What numbers do we say?"},
   "goal": "We find: how many stars?",
   "steps": [
    "Touch each star once.",
@@ -49,6 +52,7 @@
   "answer": "There are 4 stars."
  },
  "youdo-8": {
+  "asks": {"n": 3, "1": "How many orange leaves are there?"},
   "goal": "We find: how many in each group.",
   "steps": [
    "Count the green leaves: 1, 2, 3, 4.",
@@ -64,6 +68,7 @@
   "answer": "There are 4 green leaves and 3 orange leaves."
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "What can we draw in group 2?"},
   "goal": "We find: one that works.",
   "steps": [
    "Pick a rule: color.",
@@ -96,6 +101,7 @@
   "answer": "The missing number is 8."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Do all the balls match?"},
   "goal": "We find: the ball in the wrong group.",
   "steps": [
    "The blue hoop has only blue balls. It is right.",
@@ -355,6 +361,7 @@
   }
  },
  "warm-2": {
+  "asks": {"n": 4, "3": "Which is more: 2 or 5?"},
   "goal": "We find: the group with more apples.",
   "steps": [
    "Count the first group: 1, 2.",
@@ -530,6 +537,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "What color is the middle ball?"},
   "goal": "We find: the blue ball.",
   "steps": [
    "Say each color.",
@@ -683,6 +691,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Which picture does not match?"},
   "goal": "We find: the 2 that are the same.",
   "steps": [
    "Say each name.",
@@ -859,6 +868,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Which car is not blue?"},
   "goal": "We find: the car that is a different color.",
   "steps": [
    "Say each color.",
@@ -1051,6 +1061,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "What is the same in both hoops?"},
   "goal": "We find: the rule for the 2 hoops.",
   "steps": [
    "The first hoop has red cubes.",
@@ -1363,6 +1374,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "How many colors do you see?"},
   "goal": "We find: another way to sort the fruit.",
   "steps": [
    "Now the rule is kind: apples and pears.",
@@ -1641,6 +1653,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "How many colors do you see?"},
   "goal": "We find: another way to sort the shapes.",
   "steps": [
    "Now the rule is shape: circles and squares.",
@@ -1901,6 +1914,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "How many sizes do you see?"},
   "goal": "We find: another way to sort the apples.",
   "steps": [
    "Now the rule is color: red and green.",
@@ -2154,6 +2168,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "Which things go in 1 group?"},
   "goal": "We find: the 2 groups.",
   "steps": [
    "Say each name: car or ball.",
@@ -2424,6 +2439,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "Which things go in 1 group?"},
   "goal": "We find: the 2 groups.",
   "steps": [
    "Say each name: apple or pear.",
@@ -2694,6 +2710,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "What is the same in each hoop?"},
   "goal": "We find: the rule for the 3 hoops.",
   "steps": [
    "Look at the colors. Each hoop has 3 colors.",
@@ -2914,6 +2931,7 @@
   }
  },
  "wedo-4": {
+  "asks": {"n": 4, "0": "Is it color?"},
   "goal": "We find: the rule for the 2 hoops.",
   "steps": [
    "Is it color? No. Each hoop has 3 colors.",
@@ -3136,6 +3154,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "0": "Is it color?"},
   "goal": "We find: the rule for the balls.",
   "steps": [
    "Is it color? No. Each hoop has 3 colors.",
@@ -3359,6 +3378,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "0": "Is it color?"},
   "goal": "We find: the rule for the animals.",
   "steps": [
    "Is it color? No. Each hoop has 3 colors.",
@@ -3572,6 +3592,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "0": "Is it kind?"},
   "goal": "We find: the rule for the cars.",
   "steps": [
    "Is it kind? No. All of them are cars.",
@@ -6175,6 +6196,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "Is the rule shape?"},
   "goal": "We find: the rule for the sort.",
   "steps": [
    "Is the rule color? Each group has 3 colors. No.",
@@ -6679,6 +6701,7 @@
   }
  },
  "youdo-9": {
+  "asks": {"n": 4, "0": "Is it color?"},
   "goal": "We find: the rule for the 2 hoops.",
   "steps": [
    "Is it color? No. Each hoop has 3 colors.",
@@ -7036,6 +7059,7 @@
   }
  },
  "youdo-10": {
+  "asks": {"n": 4, "1": "What else is an apple?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "A is an apple.",

@@ -15,6 +15,7 @@
   "answer": "The next number is 40."
  },
  "exit-0": {
+  "asks": {"n": 5, "3": "Are all the sides the same length?"},
   "goal": "We find: how many sides the turned shape has, and its name.",
   "steps": [
    "The shape is turned. Turning does not change it.",
@@ -43,6 +44,7 @@
     ["So write how many sides. Circle the name.", [{"k": "own", "marks": [["t", 119, 37, "1", "k", 30], ["t", 119, 119, "2", "k", 30], ["t", 37, 119, "3", "k", 30], ["t", 37, 37, "?", "k", 30]], "h": 230, "crop": [-14, -8, 184, 172]}, {"k": "gk", "p": [["opt", ["triangle", "square"]]]}]]]}
  },
  "exit-1": {
+  "asks": {"n": 5, "1": "Does A have 3 sides?"},
   "goal": "We find: which shapes are triangles.",
   "steps": [
    "Put a finger on one side. Count each side once.",
@@ -61,6 +63,7 @@
   "note": "Input does not show the shapes; the guide names a house shape as the near-shape but does not give its letter. Any other shapes on the card are not described."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "Does turning a shape change its sides?"},
   "goal": "We find: how many sides the shape has, and its name.",
   "steps": [
    "The shape is upside down. Trace each side once.",
@@ -111,6 +114,7 @@
   "note": "Input does not describe shape D; the key (A and C) shows only that D is not a square."
  },
  "pre-0": {
+  "asks": {"n": 4, "1": "Which shape can you hold?"},
   "goal": "We find: which shape is flat.",
   "steps": [
    "Look at the cube and the square.",
@@ -127,6 +131,7 @@
   "answer": "The square is the flat shape."
  },
  "pre-1": {
+  "asks": {"n": 5, "1": "How many straight sides can you trace?"},
   "goal": "We find: how many sides this shape has.",
   "steps": [
    "Put a finger on the top side. Mark it.",
@@ -144,6 +149,7 @@
   "answer": "This shape has 3 sides."
  },
  "pre-2": {
+  "asks": {"n": 5, "2": "Where do we stop counting?"},
   "goal": "We find: how many sides this shape has.",
   "steps": [
    "Put a finger on the top side. Mark it.",
@@ -161,6 +167,7 @@
   "answer": "This shape has 4 sides."
  },
  "wedo-0": {
+  "asks": {"n": 6, "2": "Is B round all the way?"},
   "goal": "We find: which shapes are circles.",
   "steps": [
    "Run your finger around the edge of each shape.",
@@ -180,6 +187,7 @@
   "note": "Input does not describe shapes B and C; the guide says one shape is a stretched oval."
  },
  "wedo-1": {
+  "asks": {"n": 6, "3": "How many sides does the house have?"},
   "goal": "We find: which shapes are triangles.",
   "steps": [
    "Count the sides of each shape. Count each side once.",
@@ -198,6 +206,7 @@
   "note": "Input does not give the letters of the house and the arrow; side counts (5 and 4) come from the guide."
  },
  "wedo-2": {
+  "asks": {"n": 5, "2": "How many sides does a triangle have?"},
   "goal": "We decide: is Reem right that this is a triangle? Circle True or False.",
   "steps": [
    "Put a finger on one side. Mark it.",
@@ -215,6 +224,7 @@
   "answer": "False: it has 5 sides, so it is not a triangle."
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Does it have corners or straight sides?"},
   "goal": "We find: the flat shape on the end of the can.",
   "steps": [
    "Look at the end of the can.",
@@ -246,6 +256,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 5, "2": "Does it have straight sides or corners?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "Run your finger around the edge.",
@@ -284,6 +295,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 5, "2": "Can a triangle have 4 sides?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "Put a finger on one side. Count each side once.",
@@ -316,6 +328,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 5, "3": "C is turned. Is it a triangle?"},
   "goal": "We find: which shapes are triangles.",
   "steps": [
    "Count the sides of each shape. Count each side once.",
@@ -333,6 +346,7 @@
   "note": "Input does not describe shape B or any other shapes on the card; the key shows they are not triangles."
  },
  "youdo-3": {
+  "asks": {"n": 6, "2": "Which shape has 4 equal sides?"},
   "goal": "We decide: what color each shape gets, using the key.",
   "steps": [
    "Read the key. Count the sides of each shape first.",
@@ -369,6 +383,7 @@
   "note": "Input does not describe shape A or the letter of the long thin rectangle; the key shows they are not squares."
  },
  "youdo-5": {
+  "asks": {"n": 6, "4": "Which shape has no corners?"},
   "goal": "We decide: what color each shape gets.",
   "steps": [
    "Count the sides of each shape first.",
@@ -387,6 +402,7 @@
   "answer": "The 2 triangles are red, the 2 squares blue, the 2 rectangles green and the 2 circles yellow."
  },
  "youdo-6": {
+  "asks": {"n": 3, "1": "Which shape has 3 sides?"},
   "goal": "We find: how many sides the long thin shape has, and its name.",
   "steps": [
    "The shape is long and thin. Trace each side once.",
@@ -417,6 +433,7 @@
   "fill": ["3"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "How many of each shape are there?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a square for a house. Put a triangle on top.",
@@ -435,6 +452,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["triangles ? · squares ? · rectangles ? · circles ?"]}]]], "write": [[{"k": "own", "marks": [["paint", "M230 104h128v128h-128z", "y"], ["paint", "M214 104L294 20L374 104z", "r"]]}, {"k": "eq", "rows": ["triangles ? · squares ? · rectangles ? · circles ?"]}], [{"k": "own", "marks": [["paint", "M230 104h128v128h-128z", "y"], ["paint", "M214 104L294 20L374 104z", "r"], ["paint", "M248 158h38v74h-38z", "b"], ["paint", "M304 134h40v26h-40z", "b"]]}, {"k": "eq", "rows": ["triangles ? · squares ? · rectangles ? · circles ?"]}], [{"k": "own", "marks": [["paint", "M230 104h128v128h-128z", "y"], ["paint", "M214 104L294 20L374 104z", "r"], ["paint", "M248 158h38v74h-38z", "b"], ["paint", "M304 134h40v26h-40z", "b"], ["paint", "M446 60a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "o"]]}, {"k": "eq", "rows": ["triangles ? · squares ? · rectangles ? · circles ?"]}], [{"k": "own", "marks": [["paint", "M230 104h128v128h-128z", "y"], ["paint", "M214 104L294 20L374 104z", "r"], ["paint", "M248 158h38v74h-38z", "b"], ["paint", "M304 134h40v26h-40z", "b"], ["paint", "M446 60a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "o"]]}, {"k": "eq", "rows": ["triangles 1 · squares 1 · rectangles 2 · circles 1"]}]]}
  },
  "youdo-8": {
+  "asks": {"n": 4, "3": "Which shape has 4 equal sides?"},
   "goal": "We find: the flat shape on the cube.",
   "steps": [
    "Look at one flat face of the cube.",
@@ -492,6 +510,7 @@
   "box": ["50"]
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "How do we count on from 5?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -524,6 +543,7 @@
   "keep": [-1, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "6"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "8"}], "cir": [[195, -56, 27, "r"], [295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [595, -56, 27, "r"], [735, -56, 27, "r"], [195, -248, 29, "b"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"], [735, -248, 29, "b"], [835, -248, 29, "b"], [935, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[963, -209], [978, -216], [985, -231], [985, -265], [978, -281], [963, -287], [807, -287], [791, -281], [785, -265], [785, -231], [791, -216], [807, -209]], "c": "y"}, {"p": [[195, -83], [195, -220]], "c": "k"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[495, -83], [495, -220]], "c": "k"}, {"p": [[595, -83], [595, -220]], "c": "k"}, {"p": [[735, -83], [735, -220]], "c": "k"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "6"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "8"}], "cir": [[195, -56, 27, "r"], [295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [595, -56, 27, "r"], [735, -56, 27, "r"], [195, -248, 29, "b"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"], [735, -248, 29, "b"], [835, -248, 29, "b"], [935, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[963, -209], [978, -216], [985, -231], [985, -265], [978, -281], [963, -287], [807, -287], [791, -281], [785, -265], [785, -231], [791, -216], [807, -209]], "c": "y"}, {"p": [[195, -83], [195, -220]], "c": "k"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[495, -83], [495, -220]], "c": "k"}, {"p": [[595, -83], [595, -220]], "c": "k"}, {"p": [[735, -83], [735, -220]], "c": "k"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "6"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "8"}], "cir": [[195, -56, 27, "r"], [295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [595, -56, 27, "r"], [735, -56, 27, "r"], [195, -248, 29, "b"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"], [735, -248, 29, "b"], [835, -248, 29, "b"], [935, -248, 29, "b"]]}, {"k": "grid", "x": [0, 1000], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[-259, 196], [1259, 196], [1259, -1637], [-259, -1637]], "c": "w"}, {"p": [[963, -209], [978, -216], [985, -231], [985, -265], [978, -281], [963, -287], [807, -287], [791, -281], [785, -265], [785, -231], [791, -216], [807, -209]], "c": "y"}, {"p": [[195, -83], [195, -220]], "c": "k"}, {"p": [[295, -83], [295, -220]], "c": "k"}, {"p": [[395, -83], [395, -220]], "c": "k"}, {"p": [[495, -83], [495, -220]], "c": "k"}, {"p": [[595, -83], [595, -220]], "c": "k"}, {"p": [[735, -83], [735, -220]], "c": "k"}, {"p": [[15, -20], [115, -20], [115, -91], [15, -91]], "c": "r", "t": "6"}, {"p": [[104, -200], [120, -207], [126, -222], [126, -274], [120, -290], [104, -296], [26, -296], [11, -290], [4, -274], [4, -222], [11, -207], [26, -200]], "c": "y"}, {"p": [[15, -213], [115, -213], [115, -283], [15, -283]], "c": "b", "t": "8"}], "cir": [[195, -56, 27, "r"], [295, -56, 27, "r"], [395, -56, 27, "r"], [495, -56, 27, "r"], [595, -56, 27, "r"], [735, -56, 27, "r"], [195, -248, 29, "b"], [295, -248, 29, "b"], [395, -248, 29, "b"], [495, -248, 29, "b"], [595, -248, 29, "b"], [735, -248, 29, "b"], [835, -248, 29, "b"], [935, -248, 29, "b"]]}]
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "How many corners and sides are there?"},
   "goal": "We find: the flat shape on the front of the box.",
   "steps": [
    "Look at the front of the box.",
@@ -541,6 +561,7 @@
   "pic": {"fp": "1964pq3", "make": [["Take a box. Touch the flat front.", {"k": "own", "crop": [0, 6, 168, 114], "marks": [["path", "M14,36.6 L121.9,58.1 L121.9,111.4 L14,89.9 Z", "r"]]}], ["Press the front into play dough. Lift the box.", [{"k": "own", "crop": [0, 6, 168, 114], "h": 190, "marks": [["path", "M14,36.6 L121.9,58.1 L121.9,111.4 L14,89.9 Z", "r"]]}, {"k": "shape", "shapes": [{"p": [[-66, -33], [66, -33], [66, 33], [-66, 33]], "c": "y", "t": "print"}]}]], ["Touch the edge of the print. Do you feel corners?", [{"k": "own", "crop": [0, 6, 168, 114], "h": 190}, {"k": "shape", "shapes": [{"p": [[-66, -33], [66, -33], [66, 33], [-66, 33]], "c": "y", "t": "print"}]}]], ["4 corners. Which name fits the print?", [{"k": "shape", "shapes": [{"p": [[-66, -33], [66, -33], [66, 33], [-66, 33]], "c": "y", "t": "print"}]}, {"k": "cards", "items": ["triangle", "rectangle"]}]]], "see": [["Look at the box. Trace the flat front.", {"k": "own", "crop": [0, 6, 168, 114], "marks": [["path", "M14,36.6 L121.9,58.1 L121.9,111.4 L14,89.9 Z", "r"]]}], ["Look at the front. Does it have corners?", [{"k": "own", "crop": [0, 6, 168, 114], "h": 170, "marks": [["path", "M14,36.6 L121.9,58.1 L121.9,111.4 L14,89.9 Z", "r"]]}, {"k": "shape", "shapes": [{"p": [[-66, -33], [66, -33], [66, 33], [-66, 33]], "c": "g", "t": "the front"}]}]], ["It has 4 corners. It has 4 straight sides.", [{"k": "own", "crop": [0, 6, 168, 114], "h": 170, "marks": [["path", "M14,36.6 L121.9,58.1 L121.9,111.4 L14,89.9 Z", "r"]]}, {"k": "shape", "shapes": [{"p": [[-66, -33], [66, -33], [66, 33], [-66, 33]], "c": "g", "t": "4 corners"}]}]], ["So circle the name of the flat shape.", [{"k": "own", "crop": [0, 6, 168, 114], "h": 220, "marks": [["path", "M14,36.6 L121.9,58.1 L121.9,111.4 L14,89.9 Z", "r"]]}, {"k": "cards", "items": ["triangle", "rectangle"]}]]]}
  },
  "youdo-10": {
+  "asks": {"n": 4, "1": "How do we make a triangle?"},
   "goal": "We find: one that works.",
   "steps": [
    "Pick 3 dots that are not in a line.",

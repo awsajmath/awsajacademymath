@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 4, "3": "Which choice is in both counts?"},
   "goal": "We decide: which of 16, 18, 24 is a common multiple of 4 and 6?",
   "steps": [
    "Count in 4s: 4, 8, 12, 16, 20, 24.",
@@ -86,6 +87,7 @@
   "answer": "16 and 4. ≠ (not equal)."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 248,615 rounded to the nearest 10,000.",
   "steps": [
    "Circle the ten thousands digit: 4.",

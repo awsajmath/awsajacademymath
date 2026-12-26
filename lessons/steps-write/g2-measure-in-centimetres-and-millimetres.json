@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 3, "1": "Count in 5s from 12 to 6. What number do you reach?"},
   "goal": "We find: half an hour in minutes.",
   "steps": [
    "Draw a clock. Shade half of it: 12 around to the 6.",
@@ -15,6 +16,7 @@
   "answer": "Half an hour = 30 minutes."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Count on from 25 dh. What numbers do you say?"},
   "goal": "We find: the total of 25 dh, 10 dh, 5 dh, 1 dh and 1 dh.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
@@ -44,6 +46,7 @@
   "answer": "1 cm = 10 mm."
  },
  "youdo-5": {
+  "asks": {"n": 3, "1": "How many cm are in 60 mm?"},
   "goal": "We find: 63 mm = ? cm ? mm.",
   "steps": [
    "Split 63: 60 and 3.",
@@ -59,6 +62,7 @@
   "answer": "63 mm = 6 cm and 3 mm."
  },
  "pre-2": {
+  "asks": {"n": 4, "1": "How many mm are in 5 cm?"},
   "goal": "We decide: which is longer: 5 cm or 5 mm?",
   "steps": [
    "1 cm = 10 mm.",
@@ -91,6 +95,7 @@
   "answer": "15 − 8 = 7."
  },
  "exit-0": {
+  "asks": {"n": 5, "4": "Which cm mark comes last before the end?"},
   "goal": "We find: how long the straw is in cm and mm.",
   "steps": [
    "Each cm has 10 small steps. Each step is 1 mm.",
@@ -342,6 +347,7 @@
   "answer": "4 cm and 5 mm is the same as 45 mm."
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "How many cm are in 90 mm?"},
   "goal": "We find: the right length of the straw.",
   "steps": [
    "The ruler shows mm. The straw ends at 95 mm, not 95 cm.",
@@ -372,6 +378,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 5, "1": "How many small marks does A go past 6 cm?"},
   "goal": "We find: the length of A and the length of B.",
   "steps": [
    "A starts at 0. It goes past 6 cm.",
@@ -490,6 +497,7 @@
   "pic": {"fp": "1vbheqz", "first": true, "make": [["Take 7 rods and 2 cubes. 1 rod is 1 cm. 1 cube is 1 mm.", {"k": "gk", "p": [["row", ["b10", 0, 7, 0, {"lab": "7 cm"}], ["b10", 0, 0, 2, {"lab": "2 mm"}]]]}], ["1 rod is 10 mm. Count the rods in 10s. How many mm?", {"k": "gk", "p": [["row", ["b10", 0, 7, 0, {"lab": "? mm"}], ["b10", 0, 0, 2, {"lab": "2 mm"}]]]}]], "see": [["This line is 7 cm and 2 mm long.", {"k": "gk", "p": [["ruler", 8, {"mm": 1, "o": [[0, 7, "7 cm"], [7, 7.2, "2 mm"]]}]]}], ["1 cm is 10 mm.", {"k": "gk", "p": [["ruler", 8, {"mm": 1, "o": [0, 1, "10 mm"]}]]}], ["7 cm is 7 groups of 10 mm. How many mm?", {"k": "gk", "p": [["ruler", 8, {"mm": 1, "o": [[0, 7, "7 cm = ? mm"], [7, 7.2, "2 mm"]]}]]}], ["So add the 2 mm. Circle the length that is the same.", {"k": "gk", "p": [["ruler", 8, {"mm": 1, "o": [0, 7.2, "? mm"]}], ["opt", ["72 cm", "9 mm", "72 mm"], {"per": 3}]]}]], "write": [{"k": "gk", "p": [["ruler", 8, {"mm": 1, "o": [0, 1, "10 mm"]}]]}, {"k": "gk", "p": [["ruler", 8, {"mm": 1, "o": [[0, 7, "70 mm"], [7, 7.2, "2 mm"]]}]]}, [{"k": "gk", "p": [["ruler", 8, {"mm": 1, "o": [[0, 7, "70 mm"], [7, 7.2, "2 mm"]]}]]}, {"k": "eq", "rows": ["70 + 2 = ?"]}], {"k": "gk", "p": [["ruler", 8, {"mm": 1, "o": [0, 7.2, "72 mm"]}], ["opt", ["72 cm", "9 mm", "72 mm"], {"per": 3}]]}]}
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "How can we make it a little longer than 6 cm?"},
   "goal": "We find: one that works.",
   "steps": [
    "Start the line at 0.",

@@ -212,6 +212,7 @@
   "answer": "No. 2 × 2 × 2 = 8. Divide by 2, then by 3."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4,567 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 5.",
@@ -407,6 +408,7 @@
   "fill": ["80"]
  },
  "youdo-4": {
+  "asks": {"n": 6, "3": "What is 8 × 60? Is it 4,800?"},
   "goal": "We decide: which division facts are true?",
   "steps": [
    "Check each one with multiplication.",

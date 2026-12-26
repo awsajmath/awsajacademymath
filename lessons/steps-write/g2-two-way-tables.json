@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 8, "0": "What is a side of a shape?"},
   "goal": "We find: how many sides a hexagon has.",
   "steps": [
    "Put a finger on one side. Mark it.",
@@ -79,6 +80,7 @@
   "keep": [{"k": "open", "stops": ["40 dh", "100 dh"], "jumps": []}, {"k": "open", "stops": ["40 dh", "50 dh", "60 dh", "70 dh", "80 dh", "90 dh", "100 dh"], "jumps": [[0, 1, "10 dh"], [1, 2, "10 dh"], [2, 3, "10 dh"], [3, 4, "10 dh"], [4, 5, "10 dh"], [5, 6, "10 dh"]]}, {"k": "open", "stops": ["40 dh", "50 dh", "60 dh", "70 dh", "80 dh", "90 dh", "100 dh"], "jumps": [[0, 1, "10 dh"], [1, 2, "10 dh"], [2, 3, "10 dh"], [3, 4, "10 dh"], [4, 5, "10 dh"], [5, 6, "10 dh"], [0, 6, "60 dh", "b"]]}]
  },
  "exit-0": {
+  "asks": {"n": 5, "3": "How do we find how many more 40 is than 20?"},
   "goal": "We find: how many more children chose Football than Rugby.",
   "steps": [
    "Find Football and Rugby in the table.",
@@ -99,6 +101,7 @@
   "keep": [{"k": "own", "marks": [["ring", 4, 58, 146, 50], ["ring", 4, 112, 146, 50]]}, {"k": "own", "marks": [["ring", 4, 58, 146, 50], ["ring", 4, 112, 146, 50], ["ring", 374, 58, 106, 50], ["ring", 374, 112, 106, 50]]}, [{"k": "own", "h": 150, "marks": [["ring", 374, 58, 106, 50], ["ring", 374, 112, 106, 50]]}, {"k": "bar", "rows": [{"lab": "Football", "parts": [[40, "40", "b"]]}, {"lab": "Rugby", "parts": [[20, "20", "g"], [20, "?", "w", "d"]]}]}], [{"k": "bar", "rows": [{"lab": "Football", "parts": [[40, "40", "b"]]}, {"lab": "Rugby", "parts": [[20, "20", "g"], [20, "?", "w", "d"]]}], "h": 210}, {"k": "eq", "rows": ["40 − 20 = ?"]}], [{"k": "bar", "rows": [{"lab": "Football", "parts": [[40, "40", "b"]]}, {"lab": "Rugby", "parts": [[20, "20", "g"], [20, "20 more", "w", "d"]]}], "h": 210}, {"k": "eq", "rows": ["40 − 20 = 20"]}]]
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "Which box is for girls and for Run?"},
   "goal": "We find: how many girls chose Run.",
   "steps": [
    "Find the Run row.",
@@ -156,6 +159,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "We have a row and a column. Which box do we read?"},
   "goal": "We find: how many boys chose Football.",
   "steps": [
    "Find the Football row.",
@@ -214,6 +218,7 @@
   "seePics": [{"k": "own", "h": 320, "marks": [["path", "M5.0 59.0L159.0 59.0L159.0 107.0L5.0 107.0z", "o"], ["path", "M5.0 113.0L159.0 113.0L159.0 161.0L5.0 161.0z", "o"], ["path", "M365.0 59.0L459.0 59.0L459.0 107.0L365.0 107.0z", "o"], ["path", "M365.0 113.0L459.0 113.0L459.0 161.0L365.0 161.0z", "o"]]}, {"k": "bar", "rows": [{"lab": "Football", "parts": [[20, "20", "r"]]}, {"lab": "Tennis", "parts": [[14, "14", "b"], [6, "?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "Football", "parts": [[20, "20", "r"]]}, {"lab": "Tennis", "parts": [[14, "14", "b"], [6, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["20 − 14 = ?"]}], [{"k": "bar", "rows": [{"lab": "Football", "parts": [[20, "20", "r"]]}, {"lab": "Tennis", "parts": [[14, "14", "b"], [6, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["20 − 14 = ?"]}]]
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "What number is where Blue and Girls meet?"},
   "goal": "We find: how many girls chose Blue.",
   "steps": [
    "Find the Blue row.",
@@ -234,6 +239,7 @@
   "seePics": [{"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L386.0 113.0L386.0 161.0L4.0 161.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L386.0 113.0L386.0 161.0L4.0 161.0z", "o"], ["path", "M273.0 4.0L385.0 4.0L385.0 162.0L273.0 162.0z", "b"]]}, {"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M275.0 115.0L383.0 115.0L383.0 159.0L275.0 159.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M275.0 115.0L383.0 115.0L383.0 159.0L275.0 159.0z", "o"]]}]
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "We have the Banana row. Which column do we need?"},
   "goal": "We find: how many children in Class 2 chose Banana.",
   "steps": [
    "Find the Banana row.",
@@ -340,6 +346,7 @@
   "keep": [{"k": "gk", "p": [["nl", 25, 75, 10, {"j": [[65, 55, "−10", 1], [55, 45, "−10", 1], [45, 35, "−10", 1]], "m": {"65": "r", "35": "?"}, "l": []}], ["eq", "6 tens − 3 tens = 3 tens", 30]]}, {"k": "gk", "p": [["b10", 0, 6, 5, {"x": [0, 3, 0]}], ["eq", "{r:5} ones stay", 30]]}, {"k": "gk", "p": [["nl", 25, 75, 10, {"j": [[65, 55, "−10", 0], [55, 45, "−10", 0], [45, 35, "−10", 0]], "m": {"65": "r", "35": "b"}, "l": []}], ["eq", "65 − 30 = {b:35}", 38]]}]
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Who did Rashid count? Who did Rashid not count?"},
   "goal": "We decide: did 42 people come on Saturday?",
   "steps": [
    "Saturday has 42 adults and 13 children.",
@@ -389,6 +396,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "How do we find the total of the Girls column?"},
   "goal": "We decide: is the Girls total 9?",
   "steps": [
    "Find the Girls column.",
@@ -445,6 +453,7 @@
     ["So take the part from the whole. Write what is left.", [{"k": "bar", "rows": [{"parts": [[12, "12", "y"]]}, {"parts": [[7, "7", "b", "x"], [5, "?", "w"]]}]}, {"k": "eq", "rows": ["12 − 7 = ?"]}]]]}
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "What number is in the Apple row?"},
   "goal": "We find: how many children chose apple.",
   "steps": [
    "Find the word Apple in the table.",

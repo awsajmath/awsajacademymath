@@ -271,6 +271,7 @@
   "fill": ["180°"]
  },
  "wedo-1": {
+  "asks": {"n": 5, "3": "How many groups of 516 do the 2 rows make?"},
   "goal": "We decide: is 516 × 42 = (516 × 2) + (516 × 40)?",
   "steps": [
    "42 is 2 and 40.",

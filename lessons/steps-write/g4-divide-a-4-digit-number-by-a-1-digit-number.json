@@ -289,6 +289,7 @@
   }
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 462 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 4.",

@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 5, "2": "Which numbers multiply to make 23?"},
   "goal": "We decide: which number is prime?",
   "steps": [
    "A prime has exactly 2 factors: 1 and itself.",

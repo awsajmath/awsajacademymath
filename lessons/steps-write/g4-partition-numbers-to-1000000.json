@@ -59,6 +59,7 @@
   "answer": "7 × 8 = 56."
  },
  "exit-0": {
+  "asks": {"n": 6, "4": "Why does the ones digit get no part?"},
   "goal": "We find: 438,390 in parts by place.",
   "steps": [
    "Write 438,390 in a place value chart.",
@@ -95,6 +96,7 @@
   "keep": [{"k": "tab", "head": ["TTh", "Th", "H", "T", "O"], "rows": [["7", "", "5", "", "9"]]}, {"k": "tab", "head": ["TTh", "Th", "H", "T", "O"], "rows": [["7", "?", "5", "?", "9"]], "hc": [1, 3]}, [{"k": "tab", "head": ["TTh", "Th", "H", "T", "O"], "rows": [["7", "0", "5", "0", "9"]], "hc": [1, 3]}, {"k": "eq", "rows": ["70,000 + 500 + 9 = 70,509"]}]]
  },
  "ido-0": {
+  "asks": {"n": 5, "3": "The hundreds digit is 0. Does it get a part?"},
   "goal": "We find: 21,067 in parts by place.",
   "steps": [
    "Write 21,067 in a place value chart.",
@@ -129,6 +131,7 @@
   "answer": "600,000 + 40,000 + 5,000 + 200 + 7 = 645,207."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which place is the 3 in?"},
   "goal": "We find: the value of the 3 in 231,465.",
   "steps": [
    "Write 231,465 in a place value chart.",
@@ -144,6 +147,7 @@
   "answer": "The 3 in 231,465 is worth 30,000."
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "How much is the 5 worth?"},
   "goal": "We find: the missing parts of 37,254.",
   "steps": [
    "Write 37,254 in a place value chart.",
@@ -160,6 +164,7 @@
   "answer": "The missing parts are 50 and 4."
  },
  "wedo-1": {
+  "asks": {"n": 5, "2": "How much is the 9 worth?"},
   "goal": "We find: 134,923 in parts by place.",
   "steps": [
    "Write 134,923 in a place value chart.",
@@ -177,6 +182,7 @@
   "answer": "134,923 = 100,000 + 30,000 + 4,000 + 900 + 20 + 3."
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Which word do we say after 134?"},
   "goal": "We find: 134,923 in words.",
   "steps": [
    "Split 134,923 at the comma: 134 and 923.",
@@ -210,6 +216,7 @@
   "seePics": [-1, {"k": "pv", "cols": "TTh Th H T O", "rows": ["8216?"]}, [{"k": "pv", "cols": "TTh Th H T O", "rows": ["8216?"]}, {"k": "eq", "rows": ["the number: ?"]}]]
  },
  "wedo-4": {
+  "asks": {"n": 4, "2": "Which parts did Aisha write wrong?"},
   "goal": "We decide: is 45,627 = 40 + 50,000 + 600 + 2 + 7,000?",
   "steps": [
    "45,627: the 4 is 40,000 and the 5 is 5,000.",
@@ -249,6 +256,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 5, "2": "How much is the 8 worth?"},
   "goal": "We find: 74,182 in parts by place.",
   "steps": [
    "Write 74,182 in a place value chart.",
@@ -266,6 +274,7 @@
   "answer": "74,182 = 70,000 + 4,000 + 100 + 80 + 2."
  },
  "youdo-1": {
+  "asks": {"n": 6, "4": "Which digit gets no part?"},
   "goal": "We find: 351,640 in parts by place.",
   "steps": [
    "Write 351,640 in a place value chart.",
@@ -284,6 +293,7 @@
   "answer": "351,640 = 300,000 + 50,000 + 1,000 + 600 + 40."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "How much is the 1 in 52,318 worth?"},
   "goal": "We find: the missing parts of 52,318.",
   "steps": [
    "Write 52,318 in a place value chart.",
@@ -300,6 +310,7 @@
   "answer": "The missing parts are 2,000 and 10."
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "What is the thousands part? What is the hundreds part?"},
   "goal": "We find: the parts of 204,539.",
   "steps": [
    "Hundred thousands: 200,000. Ten thousands: 0, skip.",
@@ -317,6 +328,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-4": {
+  "asks": {"n": 3, "1": "Is the 4 in the thousands or the ten thousands?"},
   "goal": "We find: the value of the 4 in 45,627.",
   "steps": [
    "Write 45,627 in a place value chart.",
@@ -398,6 +410,7 @@
   "fill": ["1,400", "1,400"]
  },
  "youdo-7": {
+  "asks": {"n": 5, "3": "Which digits get no part?"},
   "goal": "We find: 408,056 in parts by place.",
   "steps": [
    "Write 408,056 in a place value chart.",
@@ -415,6 +428,7 @@
   "answer": "408,056 = 400,000 + 8,000 + 50 + 6."
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "What do we write in the places with no card?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Pick 300,000, 5,000 and 9.",
@@ -432,6 +446,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["300,000 + 5,000 + 9 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["300,000 + 5,000 + 9 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["300,000 + 5,000 + 9 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["300,000 + 5,000 + 9 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["300,000 + 5,000 + 9 = 305,009", "40,000 + 5,000 + 200 = 45,200", "300,000 + 40,000 + 200 = 340,200"]}]]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "How do we say 045 in words?"},
   "goal": "We find: 26,045 in words.",
   "steps": [
    "Split 26,045 at the comma: 26 and 045.",
@@ -522,6 +537,7 @@
   "fill": ["5"]
  },
  "youdo-10": {
+  "asks": {"n": 5, "1": "How much is the 5 worth?"},
   "goal": "We find: 256,718 in parts by place.",
   "steps": [
    "Write 256,718 in a place value chart.",
@@ -539,6 +555,7 @@
   "answer": "256,718 = 200,000 + 50,000 + 6,000 + 700 + 10 + 8."
  },
  "youdo-11": {
+  "asks": {"n": 4, "2": "Which parts did Lulwa write wrong?"},
   "goal": "We decide: is 83,592 = 80 + 30,000 + 500 + 9 + 2,000?",
   "steps": [
    "83,592: the 8 is 80,000 and the 3 is 3,000.",
@@ -573,6 +590,7 @@
   "seePics": [-1, {"k": "pv", "cols": "TTh Th H T O", "rows": ["9473?"]}, [{"k": "pv", "cols": "TTh Th H T O", "rows": ["9473?"]}, {"k": "eq", "rows": ["the number: ?"]}]]
  },
  "youdo-13": {
+  "asks": {"n": 4, "1": "How do we say 412 in words?"},
   "goal": "We find: 412,375 in words.",
   "steps": [
    "Split 412,375 at the comma: 412 and 375.",
@@ -590,6 +608,7 @@
   "ask": "Write 412,375 in words. [four hundred twelve] thousand, [three hundred seventy-five]"
  },
  "youdo-14": {
+  "asks": {"n": 4, "2": "How many hundreds are there after the exchange?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "5,240 has 5 thousands, 2 hundreds and 4 tens.",

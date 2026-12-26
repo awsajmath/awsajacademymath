@@ -14,6 +14,7 @@
   "answer": "100 more than 450 is 550."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Count on from 50 dh. Where do we stop?"},
   "goal": "We find: the total of 50 dh, 10 dh, 10 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 50 dh.",
@@ -29,6 +30,7 @@
   "answer": "The total is 75 dh."
  },
  "pre-2": {
+  "asks": {"n": 2, "0": "Which number has no thousands?"},
   "goal": "We find: the smallest number.",
   "steps": [
    "625 has no thousands. Compare the thousands: 1 and 4.",
@@ -43,6 +45,7 @@
   "answer": "625 is the smallest number."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "2,540 and 2,595 have the same hundreds. What do we compare next?"},
   "goal": "We find: the numbers in order, greatest first.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -60,6 +63,7 @@
   "note": "Some numbers are only in the card picture or choice chips."
  },
  "wedo-0": {
+  "asks": {"n": 3, "2": "The thousands are 1, 3, 7 and 5. Which number is greatest?"},
   "goal": "We find: the greatest number.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -75,6 +79,7 @@
   "answer": "7,500 is the greatest number."
  },
  "wedo-1": {
+  "asks": {"n": 3, "2": "The hundreds are 3, 4, 0 and 1. Which number is smallest?"},
   "goal": "We find: the smallest number.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -90,6 +95,7 @@
   "answer": "2,089 is the smallest number."
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "2,600 and 2,304 have the same thousands. What do we compare next?"},
   "goal": "We find: the numbers in order, smallest first.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -108,6 +114,7 @@
   "note": "Some numbers are only in the card picture or choice chips."
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Which number has no thousands?"},
   "goal": "We find: the numbers in order, greatest first.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -125,6 +132,7 @@
   "note": "Some numbers are only in the card picture or choice chips."
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "Which number is smallest? Which is greatest?"},
   "goal": "We find: the numbers in order, smallest first.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -143,6 +151,7 @@
   "keep": [-1, -1, -1, -1]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "9,909 and 9,990 have the same hundreds. What do we compare next?"},
   "goal": "We find: the greatest number.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -160,6 +169,7 @@
   "note": "Answer key is empty; the answer is worked out from the card numbers."
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "Which number has the most hundreds?"},
   "goal": "We find: the greatest number.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -175,6 +185,7 @@
   "answer": "4,632 is the greatest number."
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "The tens are 8, 7 and 9. Which number is smallest?"},
   "goal": "We find: the smallest number.",
   "steps": [
    "Line up the digits. Start at the left.",
@@ -191,6 +202,7 @@
   "answer": "6,175 is the smallest number."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 46 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 4.",
@@ -209,6 +221,7 @@
   "answer": "46 rounds to 50."
  },
  "ido-0": {
+  "asks": {"n": 3, "2": "Which number comes first? Which comes last?"},
   "goal": "We find: the 3 numbers in order from smallest to greatest.",
   "steps": [
    "Thousands: 3, 2 and 3.",
@@ -242,6 +255,7 @@
   }
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "Which is less: 0 thousands or 2 thousands?"},
   "goal": "We decide: is Jassim right that 982 is greater than 2,340?",
   "steps": [
    "Line up the ones, not the first digits.",
@@ -276,6 +290,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "Who has fewer tens: Ali or Omar?"},
   "goal": "We find: who ran the shortest distance.",
   "steps": [
    "Shortest means the smallest number.",
@@ -310,6 +325,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Which is smallest: 1 thousand, 3 thousands or 2 thousands?"},
   "goal": "We find: the 3 numbers in order from smallest to greatest.",
   "steps": [
    "The numbers are 1,230, 3,020 and 2,130.",
@@ -342,6 +358,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 5, "3": "The last number is the greatest. Which hundreds digits can it have?"},
   "goal": "We find: digits that put 3,?25 < 3,76? < 3,?58 in order.",
   "steps": [
    "All have 3 thousands.",
@@ -361,6 +378,7 @@
   "keep": [0, {"k": "pv", "cols": "Th H T O", "rows": [["first", "3,525"], ["middle", "3,76?"], ["last", "3,?58"]], "hl": ["H"], "ring": [[0, "H"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["first", "3,525"], ["middle", "3,760"], ["last", "3,?58"]], "ring": [[1, "O"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["first", "3,525"], ["middle", "3,760"], ["last", "3,858"]], "hl": ["H"], "ring": [[2, "H"]]}, {"k": "eq", "rows": ["3,525 < 3,760 < 3,858"]}]
  },
  "youdo-4": {
+  "asks": {"n": 5, "3": "Look at the tens. Are 3,190 and 3,109 in order?"},
   "goal": "We decide: are 3,099, 3,190, 3,109 in order from smallest to greatest?",
   "steps": [
    "Compare each pair.",
@@ -395,6 +413,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Which hundreds digit is the lightest? Which is the heaviest?"},
   "goal": "We find: the masses in order from lightest to heaviest.",
   "steps": [
    "Lightest means the smallest number of grams.",
@@ -429,6 +448,7 @@
   "fill": ["1,025", "1,250", "1,520"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Which number can come after 4,090?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "The first number is a little more than 4,085: 4,090.",
@@ -446,6 +466,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4,085 < 4,090 < ? < 4,120"]}]], "write": [{"k": "eq", "rows": ["4,085 < 4,090 < ? < 4,120"]}, {"k": "eq", "rows": ["4,085 < 4,090 < 4,100 < 4,120"]}, {"k": "eq", "rows": ["4,085 < 4,090 < 4,100 < 4,120"]}, {"k": "eq", "rows": ["4,085 < 4,090 < 4,100 < 4,120", "4,085 < 4,086 < 4,119 < 4,120"]}]}
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "The thousands are the same. What do the hundreds tell us?"},
   "goal": "We find: the greater number, 2,540 or 2,600.",
   "steps": [
    "Line up the places. Start at the greatest place.",
@@ -464,6 +485,7 @@
   "keep": [{"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["2", "5", "4", "0"], ["2", "6", "0", "0"]], {}]]}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["2", "5", "4", "0"], ["2", "6", "0", "0"]], {"hl": 0}]]}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["2", "5", "4", "0"], ["2", "6", "0", "0"]], {"hl": 1}]]}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["2", "5", "4", "0"], ["2", "6", "0", "0"]], {"hl": 1}], ["opt", ["2,540", "2,600"], {}]]}]
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "Which is more: 8 ones or 5 ones?"},
   "goal": "We find: the sign for 178 and 175.",
   "steps": [
    "Line up the places. Start at the greatest place.",
@@ -498,6 +520,7 @@
   "answer": "72 − 38 = 34."
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Which 2 children have the fewest thousands?"},
   "goal": "We find: who ran the shortest distance.",
   "steps": [
    "Shortest means the smallest number.",
@@ -517,6 +540,7 @@
   "ask": "The table shows how far 4 children ran. Who ran the shortest distance? {Dana|Maryam|Hamad|*Yousef}"
  },
  "youdo-9": {
+  "asks": {"n": 5, "2": "3,465 and 3,420 have the same hundreds. What do we compare next?"},
   "goal": "We find: the numbers in order, smallest first.",
   "steps": [
    "Line up the digits. Start at the left.",

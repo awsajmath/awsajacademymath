@@ -47,6 +47,7 @@
   "answer": "60 = 6 tens."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which is less: 3 tens or 8 tens?"},
   "goal": "We find: the smaller number, 38 or 83.",
   "steps": [
    "Compare the tens: 3 and 8.",
@@ -146,6 +147,7 @@
   "answer": "4 × 10 = 40."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "We counted to 80. How many rods did we count?"},
   "goal": "We find: how many tens in 80?",
   "steps": [
    "Each rod is 1 ten.",
@@ -178,6 +180,7 @@
   "answer": "9 jumps. 90 ÷ 10 = 9."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "How many rows of 10 does 20 make?"},
   "goal": "We find: 2 × 10 and 20 ÷ 10 from the array.",
   "steps": [
    "The array has 2 rows of 10.",
@@ -258,6 +261,7 @@
   "answer": "50 ÷ 10 = 5."
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "How many jumps of 10 are there to 100?"},
   "goal": "We find: 100 ÷ 10 = ? We circle the answer.",
   "steps": [
    "Count up in 10s to 100: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100.",
@@ -273,6 +277,7 @@
   "answer": "100 ÷ 10 = 10."
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Are the 2 sides the same or different?"},
   "goal": "We decide: is 100 ÷ 10 = 20 ÷ 2 true or false?",
   "steps": [
    "Work out the left side: 100 ÷ 10 = 10.",
@@ -303,6 +308,7 @@
   "answer": "70 + 30 = 100."
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "Count 6 tens. What number do we land on?"},
   "goal": "We find the missing numbers.",
   "steps": [
    "? ÷ 10 = 2: count in 10s, 2 times: 10, 20.",
@@ -318,6 +324,7 @@
   "keep": [{"k": "gk", "p": [["trk", ["10", "20"], {"j": "+10"}], ["eq", "{b:20} ÷ 10 = 2", 38]]}, {"k": "gk", "p": [["trk", ["10", "20", "30", "40", "50", "60"], {"j": "+10"}], ["eq", "{b:60} ÷ 10 = 6", 38]]}, {"k": "gk", "p": [["trk", ["10", "20"], {"j": "+10"}], ["eq", "{b:20} ÷ 10 = 2", 38], ["trk", ["10", "20", "30", "40", "50", "60"], {"j": "+10"}], ["eq", "{b:60} ÷ 10 = 6", 38]]}]
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "How many groups of 10 are in 40?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Count in 10s: 10, 20, 30, 40.",
@@ -396,6 +403,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "How many rows of 10 does 30 make?"},
   "goal": "We find: 3 × 10 and 30 ÷ 10 from the array.",
   "steps": [
    "The array has 3 rows of 10.",
@@ -430,6 +438,7 @@
   "pic": {"fp": "1j4f9ol", "first": true, "make": [["Put 10 counters in a box. They are 10 dates.", {"k": "gk", "p": [["grp", 1, 10, {"k": "box", "lab": ["10"]}]]}], ["Fill 1 more box. Now count the dates: 10, 20.", {"k": "gk", "p": [["grp", 2, 10, {"k": "box", "lab": ["10", "20"]}]]}], ["Keep going until you count 80 dates.", {"k": "gk", "p": [["grp", 8, 10, {"k": "box", "lab": ["10", "20", "30", "40", "50", "60", "70", "80"]}]]}], ["Now count the boxes, not the dates.", {"k": "gk", "p": [["grp", 8, 10, {"k": "box"}]]}]], "see": [["Read it two times. Teacher reads, class says it back. Find 80 on the line.", {"k": "own", "marks": [["ring", 416.0, 84, 44, 36]], "crop": [0, -10, 474, 134]}], ["Start at 0. Jump 10. This is 1 box.", {"k": "own", "marks": [["path", "M23 56Q48 4 73 56", "o"], ["t", 48.0, 12, "1", "b", 30]], "crop": [0, -10, 464, 130]}], ["Keep jumping 10 until you land on 80.", {"k": "own", "marks": [["path", "M23 56Q48 4 73 56", "o"], ["path", "M75 56Q100 4 125 56", "o"], ["path", "M127 56Q152 4 177 56", "o"], ["path", "M179 56Q204 4 229 56", "o"], ["path", "M231 56Q256 4 281 56", "o"], ["path", "M283 56Q308 4 333 56", "o"], ["path", "M335 56Q360 4 385 56", "o"], ["path", "M387 56Q412 4 437 56", "o"]], "crop": [0, -10, 464, 130]}], ["So count the jumps. Write how many boxes.", [{"k": "own", "marks": [["path", "M23 56Q48 4 73 56", "o"], ["path", "M75 56Q100 4 125 56", "o"], ["path", "M127 56Q152 4 177 56", "o"], ["path", "M179 56Q204 4 229 56", "o"], ["path", "M231 56Q256 4 281 56", "o"], ["path", "M283 56Q308 4 333 56", "o"], ["path", "M335 56Q360 4 385 56", "o"], ["path", "M387 56Q412 4 437 56", "o"]], "crop": [0, -10, 464, 130], "h": 150}, {"k": "eq", "rows": ["80 ÷ 10 = ?"]}]]], "write": [{"k": "own", "marks": [["ring", 416.0, 84, 44, 36]], "crop": [0, -10, 474, 134]}, {"k": "own", "marks": [["path", "M23 56Q48 4 73 56", "o"], ["t", 48.0, 12, "1", "b", 30]], "crop": [0, -10, 464, 130]}, {"k": "own", "marks": [["path", "M23 56Q48 4 73 56", "o"], ["path", "M75 56Q100 4 125 56", "o"], ["path", "M127 56Q152 4 177 56", "o"], ["path", "M179 56Q204 4 229 56", "o"], ["path", "M231 56Q256 4 281 56", "o"], ["path", "M283 56Q308 4 333 56", "o"], ["path", "M335 56Q360 4 385 56", "o"], ["path", "M387 56Q412 4 437 56", "o"]], "crop": [0, -10, 464, 130]}, {"k": "own", "marks": [["path", "M23 56Q48 4 73 56", "o"], ["path", "M75 56Q100 4 125 56", "o"], ["path", "M127 56Q152 4 177 56", "o"], ["path", "M179 56Q204 4 229 56", "o"], ["path", "M231 56Q256 4 281 56", "o"], ["path", "M283 56Q308 4 333 56", "o"], ["path", "M335 56Q360 4 385 56", "o"], ["path", "M387 56Q412 4 437 56", "o"], ["t", 48.0, 12, "1", "b", 30], ["t", 100.0, 12, "2", "b", 30], ["t", 152.0, 12, "3", "b", 30], ["t", 204.0, 12, "4", "b", 30], ["t", 256.0, 12, "5", "b", 30], ["t", 308.0, 12, "6", "b", 30], ["t", 360.0, 12, "7", "b", 30], ["t", 412.0, 12, "8", "b", 30]], "crop": [0, -10, 464, 130]}, [{"k": "own", "marks": [["path", "M23 56Q48 4 73 56", "o"], ["path", "M75 56Q100 4 125 56", "o"], ["path", "M127 56Q152 4 177 56", "o"], ["path", "M179 56Q204 4 229 56", "o"], ["path", "M231 56Q256 4 281 56", "o"], ["path", "M283 56Q308 4 333 56", "o"], ["path", "M335 56Q360 4 385 56", "o"], ["path", "M387 56Q412 4 437 56", "o"], ["t", 48.0, 12, "1", "b", 30], ["t", 100.0, 12, "2", "b", 30], ["t", 152.0, 12, "3", "b", 30], ["t", 204.0, 12, "4", "b", 30], ["t", 256.0, 12, "5", "b", 30], ["t", 308.0, 12, "6", "b", 30], ["t", 360.0, 12, "7", "b", 30], ["t", 412.0, 12, "8", "b", 30]], "crop": [0, -10, 464, 130], "h": 150}, {"k": "gk", "p": [["eq", "80 ÷ 10 = {b:8}", 44]]}]]}
  },
  "youdo-10": {
+  "asks": {"n": 3, "1": "How many groups of 10 are in 50?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Pick 50.",

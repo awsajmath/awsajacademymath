@@ -79,6 +79,7 @@
   }
  },
  "warm-3": {
+  "asks": {"n": 4, "3": "2 and how many more make 3?"},
   "goal": "We find: 3 dates on each plate.",
   "steps": [
    "Look at the 2 plates.",
@@ -381,6 +382,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "What shape is the top?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a box from the front.",
@@ -398,6 +400,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M92 50h130v130h-130z", "y"], ["line", 92.0, 84, 222.0, 84, "k"]]}, {"k": "own", "marks": [["paint", "M92 50h130v130h-130z", "y"], ["line", 92.0, 84, 222.0, 84, "k"]]}, {"k": "own", "marks": [["paint", "M92 50h130v130h-130z", "y"], ["line", 92.0, 84, 222.0, 84, "k"], ["path", "M418 50h130v130h-130z", "k"]]}, {"k": "own", "marks": [["paint", "M92 50h130v130h-130z", "y"], ["line", 92.0, 84, 222.0, 84, "k"], ["path", "M418 50h130v130h-130z", "k"]]}]}
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Where can only Ali see the ball?"},
   "goal": "We find: one that works.",
   "steps": [
    "Ali is on this side of the box.",

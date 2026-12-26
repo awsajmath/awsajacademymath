@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 6, "1": "Which choice do we say when we count in 6s?"},
   "goal": "We decide: which number is a multiple of 6?",
   "steps": [
    "Count in 6s: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
@@ -70,6 +71,7 @@
   "answer": "72 ÷ 8 = 9."
  },
  "warm-2": {
+  "asks": {"n": 4, "3": "Which bar has more shaded parts?"},
   "goal": "We find: the sign between 3/8 and 5/8.",
   "steps": [
    "Draw 2 bars the same length, each in 8 equal parts.",

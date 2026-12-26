@@ -154,6 +154,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "How many sides must we trace?"},
   "goal": "We find: how to trace the 2 triangles.",
   "steps": [
    "Put your finger on a corner.",
@@ -180,6 +181,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "What thing is a triangle?"},
   "goal": "We find: one that works.",
   "steps": [
    "Look at the circle. A clock is a circle.",
@@ -347,6 +349,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "How many corners does a triangle have?"},
   "goal": "We find: circles and triangles in the picture.",
   "steps": [
    "Look at the picture.",
@@ -426,6 +429,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "What round thing can you see?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Look around the room.",

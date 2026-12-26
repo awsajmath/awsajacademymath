@@ -45,6 +45,7 @@
   "answer": "8 × 7 = 56."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 9. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 3,749 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 4.",
@@ -63,6 +64,7 @@
   "answer": "3,749 rounds to 3,750."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "Put 6 dots in pairs. Is a dot left over?"},
   "goal": "We decide: is 36 odd or even.",
   "steps": [
    "Look at the ones digit of 36: 6.",
@@ -95,6 +97,7 @@
   "answer": "10"
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Which digit is the units digit: the first or the last?"},
   "goal": "We find: the units digit of 274.",
   "steps": [
    "274 is 2 hundreds, 7 tens and 4 ones.",
@@ -119,6 +122,7 @@
   "fill": ["4"]
  },
  "ido-0": {
+  "asks": {"n": 3, "1": "Are 4, 10 and 16 odd or even?"},
   "goal": "We find: which numbers are odd and which are even.",
   "steps": [
    "1, 7 and 13 end in 1, 7 and 3. They are odd.",
@@ -149,6 +153,7 @@
   "fill": ["E", "O", "E"]
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "At which number do the units digits start again?"},
   "goal": "We find: the units digits when we start at 2 and add 4.",
   "steps": [
    "The numbers are 2, 6, 10, 14, 18, 22, 26.",
@@ -180,6 +185,7 @@
   "fill": ["2", "6"]
  },
  "ido-2": {
+  "asks": {"n": 4, "3": "Can the units digit ever be a different digit?"},
   "goal": "We find: the units digits when we start at 5 and add 5.",
   "steps": [
    "The numbers are 5, 10, 15, 20, 25, 30.",
@@ -428,6 +434,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Are all these units digits odd or even?"},
   "goal": "We decide: will 47 be in the pattern?",
   "steps": [
    "The numbers are 2, 6, 10, 14, 18, 22.",
@@ -597,6 +604,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Does adding 10 change the ones digit?"},
   "goal": "We decide: will we ever get an even number?",
   "steps": [
    "The numbers are 5, 15, 25, 35.",
@@ -663,6 +671,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "What pattern do odd and even make here?"},
   "goal": "We decide: what do we notice about odd and even?",
   "steps": [
    "Start at 2. Add 3 each time.",
@@ -689,6 +698,7 @@
     ["So write O or E under every number. Then circle what you notice.", {"k": "own", "marks": [["t", 332, 84, "11", "b", 34], ["t", 406, 84, "14", "b", 34], ["t", 110, 158, "E", "b", 34], ["t", 184, 158, "O", "b", 34], ["t", 258, 158, "?", "o", 34], ["t", 332, 158, "?", "o", 34], ["t", 406, 158, "?", "o", 34]]}]]}
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "What kind of number can we add to stay even?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Start at an even number: 2.",

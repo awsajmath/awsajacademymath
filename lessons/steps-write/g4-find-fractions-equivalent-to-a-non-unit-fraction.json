@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 4, "2": "Which of the choices are in only one count?"},
   "goal": "We decide: which of 8, 12, 16 is a common multiple of 3 and 4?",
   "steps": [
    "Count in 3s: 3, 6, 9, 12, 15.",
@@ -287,6 +288,7 @@
   "answer": "For example 8/14, 12/21, 16/28"
  },
  "pre-0": {
+  "asks": {"n": 6, "3": "Is 5⁄6 a unit or a non-unit fraction?"},
   "goal": "We find: the non-unit fractions.",
   "steps": [
    "A unit fraction has 1 on top. A non-unit fraction has more than 1.",
@@ -336,6 +338,7 @@
   }
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "Which is less: 0 tens or 3 tens?"},
   "goal": "We decide: how 4,503 and 4,530 compare.",
   "steps": [
    "Thousands: 4 and 4. The same.",
@@ -487,6 +490,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 5, "3": "What is 2⁄5 with both numbers multiplied by 5?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Multiply both numbers by 2: 4 tenths.",

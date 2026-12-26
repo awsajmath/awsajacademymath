@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 6, "4": "We counted 3 corners. What number comes next?"},
   "goal": "We find: how many corners a square has.",
   "steps": [
    "A corner (vertex) is where 2 sides meet.",
@@ -49,6 +50,7 @@
   "answer": "Halfway is 5."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "How many jumps of 10 are there to the arrow?"},
   "goal": "We find: the number the arrow points to.",
   "steps": [
    "There are 10 intervals from 0 to 100. Each interval is 10.",
@@ -80,6 +82,7 @@
   "answer": "Draw the arrow halfway between 40 and 50."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Is the arrow before or after halfway?"},
   "goal": "We find: the 2 marks the arrow is between, and about what number it shows.",
   "steps": [
    "The arrow is between 50 and 60.",
@@ -96,6 +99,7 @@
   "answer": "It is between 50 and 60. It is about 58."
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "What number is halfway between 70 and 80?"},
   "goal": "We find: about what number the arrow points to.",
   "steps": [
    "The arrow is between 70 and 80.",
@@ -112,6 +116,7 @@
   "answer": "It is about 72."
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "The arrow is after halfway. Which fits: 28 or 22?"},
   "goal": "We decide: who is right, Amir or Noor?",
   "steps": [
    "The arrow is between 20 and 30.",
@@ -145,6 +150,7 @@
   "fill": ["30"]
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Is 97 before or after halfway from 90 to 100?"},
   "goal": "We decide: where 43, 97 and 61 go on the number line.",
   "steps": [
    "43 is between 40 and 50, before halfway.",
@@ -177,6 +183,7 @@
   "answer": "It is about 35."
  },
  "wedo-4": {
+  "asks": {"n": 4, "1": "Which tens is the arrow between?"},
   "goal": "We decide: does the arrow show 35?",
   "steps": [
    "35 is between 30 and 40.",
@@ -209,6 +216,7 @@
   "fill": ["25"]
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Is the arrow closer to 0 or to 10?"},
   "goal": "We find: about what number the arrow points to.",
   "steps": [
    "The arrow is between 0 and 10.",
@@ -225,6 +233,7 @@
   "answer": "It is about 8."
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "The arrow is near 50. What number could it be?"},
   "goal": "We find: the 2 marks the arrow is between, and about what number it shows.",
   "steps": [
    "The arrow is between 50 and 60.",
@@ -241,6 +250,7 @@
   "answer": "It is between 50 and 60. It is about 52."
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "What number is halfway between 80 and 90?"},
   "goal": "We find: the 2 marks the arrow is between, and about what number it shows.",
   "steps": [
    "The arrow is between 80 and 90.",
@@ -274,6 +284,7 @@
   "keep": [{"k": "line", "lo": 0, "hi": 100, "step": 10, "ring": [60, 70]}, {"k": "line", "lo": 60, "hi": 70, "step": 1, "lab": "ends", "jumps": [[60, 65, "+5"]], "half": 65}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "pts": [[65, "65 ↓"]]}]
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Which tens is 95 halfway between?"},
   "goal": "We decide: where 15, 55 and 95 go on the number line.",
   "steps": [
    "15 is halfway between 10 and 20.",
@@ -290,6 +301,7 @@
   "answer": "Draw 15, 55 and 95 each halfway between 2 marks."
  },
  "youdo-4": {
+  "asks": {"n": 5, "3": "Is 62 before or after 65?"},
   "goal": "We decide: which 10 each number is closer to.",
   "steps": [
    "38 is between 30 and 40. Halfway is 35.",
@@ -323,6 +335,7 @@
   "fill": ["40", "60"]
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "Is the arrow before or after halfway?"},
   "goal": "We find: the 2 marks the arrow is between, and about what number it shows.",
   "steps": [
    "There are 10 intervals from 0 to 100. Each interval is 10.",
@@ -340,6 +353,7 @@
   "answer": "It is between 30 and 40. It is about 33."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Which tens is 63 between? Which letter is there?"},
   "goal": "We decide: which letter shows each number.",
   "steps": [
    "36 is between 30 and 40: C.",
@@ -371,6 +385,7 @@
   "fill": ["C", "A", "B"]
  },
  "youdo-7": {
+  "asks": {"n": 5, "3": "Is 98 before or after halfway from 90 to 100?"},
   "goal": "We decide: where 23, 31 and 98 go on the number line.",
   "steps": [
    "There are 10 intervals from 0 to 100. Each interval is 10.",
@@ -388,6 +403,7 @@
   "answer": "Draw 23 near 20, 31 near 30, 98 near 100."
  },
  "youdo-8": {
+  "asks": {"n": 4, "3": "Which numbers can be under the paint?"},
   "goal": "We find: numbers the paint could cover.",
   "steps": [
    "The paint starts after 40.",
@@ -420,6 +436,7 @@
   "fill": ["45", "52"]
  },
  "youdo-9": {
+  "asks": {"n": 5, "1": "What number is halfway? Is 57 before or after it?"},
   "goal": "We decide: are both arrows good estimates for 57?",
   "steps": [
    "57 is between 50 and 60.",
@@ -452,6 +469,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Is the arrow closer to 40 or to 50?"},
   "goal": "We find: about what number the arrow points to.",
   "steps": [
    "The arrow is between 40 and 50.",
@@ -468,6 +486,7 @@
   "answer": "It is about 42."
  },
  "warm-3": {
+  "asks": {"n": 6, "4": "We need 6 ones. What numbers come after 22?"},
   "goal": "We find: 2 tens and 6 ones = ?",
   "steps": [
    "Count the tens in 10s: 10, 20.",
@@ -483,6 +502,7 @@
   "answer": "2 tens and 6 ones is 26."
  },
  "warm-2": {
+  "asks": {"n": 5, "1": "Which numbers is the short hand between?"},
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way around: half past.",
@@ -500,6 +520,7 @@
   "answer": "The time is half past 7. Circle half past 7."
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "Which is shorter: 9 jumps or 1 jump?"},
   "goal": "We decide: is 9 closer to 0 or 10?",
   "steps": [
    "From 9 to 0 is 9 jumps.",
@@ -522,6 +543,7 @@
   }
  },
  "youdo-10": {
+  "asks": {"n": 4, "3": "Can the arrow be on 85?"},
   "goal": "We decide: does the arrow show 85?",
   "steps": [
    "85 is between 80 and 90.",
@@ -558,6 +580,7 @@
   "answer": "It is about 85."
  },
  "youdo-12": {
+  "asks": {"n": 4, "1": "Is 59 before or after halfway from 50 to 60?"},
   "goal": "We decide: where 82, 59 and 71 go on the number line.",
   "steps": [
    "82 is between 80 and 90, before halfway.",
@@ -575,6 +598,7 @@
   "pic": {"fp": "1b3k2r5", "first": true, "make": [["Use a number line from 0 to 100. Each jump is 10.", {"k": "own", "crop": [0, -20, 700, 148]}], ["Put a finger on 80 and on 90. 82 is between them.", {"k": "own", "marks": [["ring", 517.6, 90, 44, 32], ["ring", 580.8000000000001, 90, 44, 32]], "crop": [0, -20, 700, 148]}], ["Look close at 80 to 90. Put a counter on 82.", [{"k": "own", "marks": [["fill", 539.6, 60, 63.2, 24, "y"]], "crop": [0, -20, 700, 148]}, {"k": "line", "lo": 80, "hi": 90, "step": 1, "lab": [80, 90], "half": 85, "pts": [[82, "82", "r"]]}]], ["Now find the 2 marks for 59 and the 2 marks for 71.", {"k": "own", "marks": [["ring", 328.0, 90, 44, 32], ["ring", 391.20000000000005, 90, 44, 32], ["ring", 454.40000000000003, 90, 44, 32], ["ring", 517.6, 90, 44, 32]], "crop": [0, -20, 700, 148]}]], "see": [["Read the numbers. Seventy-one is 71.", [{"k": "own", "crop": [0, -20, 700, 148]}, {"k": "cards", "items": ["82", "59", "71"]}]], ["82 is between 80 and 90. Is it before or after halfway?", [{"k": "own", "marks": [["fill", 539.6, 60, 63.2, 24, "y"]], "crop": [0, -20, 700, 148]}, {"k": "line", "lo": 80, "hi": 90, "step": 1, "lab": [80, 90], "half": 85}]], ["59 is between 50 and 60. Is it before or after halfway?", [{"k": "own", "marks": [["fill", 350.0, 60, 63.2, 24, "y"]], "crop": [0, -20, 700, 148]}, {"k": "line", "lo": 50, "hi": 60, "step": 1, "lab": [50, 60], "half": 55}]], ["71 is between 70 and 80. Is it before or after halfway?", [{"k": "own", "marks": [["fill", 476.40000000000003, 60, 63.2, 24, "y"]], "crop": [0, -20, 700, 148]}, {"k": "line", "lo": 70, "hi": 80, "step": 1, "lab": [70, 80], "half": 75}]], ["So draw 1 arrow for each number.", [{"k": "own", "crop": [0, -20, 700, 148]}, {"k": "cards", "items": ["82", "59", "71"]}]]], "write": [[{"k": "own", "marks": [["arrow", 552.24, 12, 552.24, 58, "r"], ["t", 552.24, 0, "82", "r", 28]], "crop": [0, -20, 700, 148]}, {"k": "line", "lo": 80, "hi": 90, "step": 1, "lab": [80, 90], "half": 85, "pts": [[82, "82", "r"]]}], [{"k": "own", "marks": [["arrow", 552.24, 12, 552.24, 58, "r"], ["t", 552.24, 0, "82", "r", 28], ["arrow", 406.88, 12, 406.88, 58, "r"], ["t", 406.88, 0, "59", "r", 28]], "crop": [0, -20, 700, 148]}, {"k": "line", "lo": 50, "hi": 60, "step": 1, "lab": [50, 60], "half": 55, "pts": [[59, "59", "r"]]}], [{"k": "own", "marks": [["arrow", 552.24, 12, 552.24, 58, "r"], ["t", 552.24, 0, "82", "r", 28], ["arrow", 406.88, 12, 406.88, 58, "r"], ["t", 406.88, 0, "59", "r", 28], ["arrow", 482.72, 12, 482.72, 58, "r"], ["t", 482.72, 0, "71", "r", 28]], "crop": [0, -20, 700, 148]}, {"k": "line", "lo": 70, "hi": 80, "step": 1, "lab": [70, 80], "half": 75, "pts": [[71, "71", "r"]]}], {"k": "own", "marks": [["arrow", 552.24, 12, 552.24, 58, "b"], ["t", 552.24, 0, "82", "b", 28], ["arrow", 406.88, 12, 406.88, 58, "b"], ["t", 406.88, 0, "59", "b", 28], ["arrow", 482.72, 12, 482.72, 58, "b"], ["t", 482.72, 0, "71", "b", 28]], "crop": [0, -20, 700, 148]}]}
  },
  "youdo-13": {
+  "asks": {"n": 4, "3": "The arrow is before halfway. Is it closer to 10 or 20?"},
   "goal": "We decide: who is right, Ali or Sara?",
   "steps": [
    "The arrow is between 10 and 20.",
@@ -593,6 +617,7 @@
   "ask": "Ali says: “The arrow is on 18.” Sara says: “The arrow is on 12.” // Who is right? Circle the name. {Ali|*Sara} The arrow is closer to [10]."
  },
  "youdo-14": {
+  "asks": {"n": 4, "1": "Which numbers are closer to 70: before 65 or after 65?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "65 is halfway between 60 and 70.",

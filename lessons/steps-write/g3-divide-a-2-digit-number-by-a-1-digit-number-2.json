@@ -1,5 +1,6 @@
 {
  "pre-1": {
+  "asks": {"n": 2, "1": "How many ones make the same amount as 1 ten?"},
   "goal": "We find: 1 ten = ? ones.",
   "steps": [
    "Look at 1 ten rod.",
@@ -285,6 +286,7 @@
   "answer": "8 × 7 = 56."
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40.",
@@ -320,6 +322,7 @@
   "answer": "2,345 + 1,236 = 3,581."
  },
  "warm-1": {
+  "asks": {"n": 5, "3": "Which fraction is more than 1 whole?"},
   "goal": "We find: the improper fraction.",
   "steps": [
    "1 whole is 4 fourths.",
@@ -336,6 +339,7 @@
   "answer": "5 fourths is the improper fraction."
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "With 3 left, can we make another group of 4?"},
   "goal": "We find: the greatest remainder when we divide by 4.",
   "steps": [
    "5 left: 4 of them make another group.",

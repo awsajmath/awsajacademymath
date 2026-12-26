@@ -43,6 +43,7 @@
   "answer": "7 × 5 = 35."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "The groups are equal. Do we add, multiply or subtract?"},
   "goal": "We decide: which matches 4 groups of 3: 4 + 3, 4 × 3 or 4 − 3?",
   "steps": [
    "There are 4 equal groups of 3.",
@@ -57,6 +58,7 @@
   "answer": "4 × 3."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "We share equally. Do we divide, subtract or multiply?"},
   "goal": "We decide: which matches sharing 12 into 3 equal groups?",
   "steps": [
    "We share 12 into 3 equal groups.",

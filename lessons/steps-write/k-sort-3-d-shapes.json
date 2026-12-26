@@ -30,6 +30,7 @@
   "answer": "1 more than 19 is 20."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Which is less: 1 ten or 5 tens?"},
   "goal": "We find: the greater number, 15 or 51.",
   "steps": [
    "Compare the tens: 1 and 5.",
@@ -45,6 +46,7 @@
   "answer": "51 is the greater number."
  },
  "warm-2": {
+  "asks": {"n": 4, "3": "Which shape has square faces?"},
   "goal": "We find: the cube.",
   "steps": [
    "A cube has flat square faces, like a die.",
@@ -77,6 +79,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 4, "1": "Is A round all over?"},
   "goal": "We find: the sphere.",
   "steps": [
    "A sphere is round all over, like a ball.",
@@ -102,6 +105,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 4, "1": "What shape is the top of B?"},
   "goal": "We find: the cylinder.",
   "steps": [
    "A cylinder has 2 flat circle faces, like a can.",
@@ -127,6 +131,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 4, "1": "Does A have a curved surface?"},
   "goal": "We find: which one rolls.",
   "steps": [
    "A curved surface rolls.",
@@ -152,6 +157,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "Is D flat or curved?"},
   "goal": "We find: the odd one out.",
   "steps": [
    "A, B and C are cylinders. They have a curved surface. Write A, B, C.",
@@ -168,6 +174,7 @@
   "answer": "D is the odd one out. It has no curved surface."
  },
  "youdo-3": {
+  "asks": {"n": 5, "2": "Does A have a curved surface?"},
   "goal": "We find: how to sort the shapes.",
   "steps": [
    "B is a cube. It has only flat faces. Write B.",
@@ -217,6 +224,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 5, "3": "Is C a cube too?"},
   "goal": "We find: the odd one out.",
   "steps": [
    "A has square faces. It is a cube.",
@@ -257,6 +265,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 5, "2": "Can we stack B?"},
   "goal": "We find: which objects stack.",
   "steps": [
    "Flat faces stack.",
@@ -290,6 +299,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 5, "4": "What is the same in each hoop?"},
   "goal": "We decide: what the rule is.",
   "steps": [
    "The colors in each hoop are mixed. Not by color.",
@@ -322,6 +332,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Does turning change a shape?"},
   "goal": "We decide: is Khadija right?",
   "steps": [
    "The can has 2 flat circle faces.",
@@ -354,6 +365,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Does B have a curved surface?"},
   "goal": "We find: the odd one out.",
   "steps": [
    "A has circle faces. It is a cylinder.",
@@ -385,6 +397,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 5, "2": "Can the box roll?"},
   "goal": "We find: which objects roll.",
   "steps": [
    "A curved surface rolls.",
@@ -420,6 +433,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 5, "2": "Can the die roll like a ball?"},
   "goal": "We find: which objects roll.",
   "steps": [
    "A curved surface rolls.",
@@ -453,6 +467,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Is the other shape round or flat?"},
   "goal": "We find: the shape in the wrong group.",
   "steps": [
    "Look at the cones hoop: 2 cones. This is right.",
@@ -491,6 +506,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "A has a point. Is it a cone?"},
   "goal": "We find: the object that is a cone.",
   "steps": [
    "C is a box. Its top is flat. Not a cone.",
@@ -528,6 +544,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 5, "1": "Is B flat or solid?"},
   "goal": "We find: which shapes are flat and which are solid.",
   "steps": [
    "A is a circle. It is flat. Color it blue.",
@@ -576,6 +593,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "3": "Which shape is a different color?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Look at the shapes. A and C are spheres.",
@@ -594,6 +612,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 117.2, 14.5, 113.6, 95.9], ["ring", 456.3, 14.5, 113.6, 95.9]]}, {"k": "own", "marks": [["ring", 262, 9, 146, 106, "k"]]}, {"k": "own", "marks": [["ring", 262, 9, 146, 106, "k"], ["ring", 117.2, 140.6, 113.6, 95.9], ["ring", 287.6, 140.6, 113.6, 95.9]]}, {"k": "own", "marks": [["ring", 262, 9, 146, 106, "k"], ["ring", 432, 135, 146, 106, "k"]]}]}
  },
  "youdo-7": {
+  "asks": {"n": 5, "1": "Is the can round all over?"},
   "goal": "We find: all the spheres.",
   "steps": [
    "A is a ball. It is round all over: a sphere.",
@@ -658,6 +677,7 @@
   "keep": [{"k": "own", "marks": [["t", 64, 160, "cone", "k", 24], ["t", 192, 160, "cone", "k", 24], ["t", 320, 160, "cube", "k", 24]], "crop": [0, 0, 384, 178]}, {"k": "own", "marks": [["ring", 8, 4, 244, 170], ["t", 64, 160, "cone", "k", 24], ["t", 192, 160, "cone", "k", 24], ["t", 320, 160, "cube", "k", 24], ["t", 320, 160, "cube", "k", 24]], "crop": [0, 0, 384, 178]}, {"k": "own", "marks": [["ring", 262, 4, 116, 170], ["t", 64, 160, "cone", "k", 24], ["t", 192, 160, "cone", "k", 24], ["t", 320, 160, "cube", "k", 24]], "crop": [0, 0, 384, 178]}]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Does turning change a shape?"},
   "goal": "We decide: is Khalid right?",
   "steps": [
    "The hat has 1 flat circle face.",
@@ -675,6 +695,7 @@
   "pic": {"fp": "1rgtuvy", "make": [["Stand a cone up. What shape is its bottom?", {"k": "gk", "p": [["sol", "cone"]]}], ["The bottom is a flat circle. The top is a point.", {"k": "gk", "p": [["row", ["sol", "cone"], ["sh", "circle", {"c": "y", "z": 90, "lab": "bottom"}]]]}], ["Lay the cone on its side. Did its face change?", {"k": "own", "h": 260}]], "see": [["Read what Khalid says. Look at the hat.", {"k": "own", "h": 300}], ["Find the flat face. How many are there?", {"k": "own", "h": 300}], ["There is 1: the circle at the end.", {"k": "own", "crop": [-6, -4, 158, 124], "h": 300, "marks": [["path", "M8.6,58 a10.4,52 0 1,0 20.8,0 a10.4,52 0 1,0 -20.8,0", "r"], ["t", 19, 58, "1", "w", 22]]}], ["Run a finger over the side. Flat or curved?", {"k": "own", "h": 300, "marks": [["arrow", 52, 36, 52, 82, "g"]]}], ["It is curved, the same as a cone that stands.", [{"k": "own", "h": 200, "marks": [["path", "M60,28 Q48,58 60,88", "g"]]}, {"k": "gk", "p": [["sol", "cone"]]}]], ["So is Khalid right? Circle True or False.", [{"k": "own", "h": 220}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Is a ball flat or curved?"},
   "goal": "We find: one that works.",
   "steps": [
    "A box has only flat faces.",

@@ -111,6 +111,7 @@
   "answer": "No. 10 more than 33 is 43, and 10 less than 33 is 23."
  },
  "wedo-2": {
+  "asks": {"n": 5, "1": "What happens to the tens when we find 10 less?"},
   "goal": "We find: the missing numbers in 4 sentences.",
   "steps": [
    "10 more than 23: the tens go up 1. That is 33.",
@@ -128,6 +129,7 @@
   "answer": "10 more than 23 is 33. 10 less than 23 is 13. 10 more than 33 is 43. 10 less than 83 is 73."
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "Take 1 ten from 22. What is left?"},
   "goal": "We find: the new prices, each 10 dh less.",
   "steps": [
    "10 dh less: take 1 ten away.",
@@ -160,6 +162,7 @@
   "fill": ["5", "12", "25", "76"]
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Which digit is the same in each row?"},
   "goal": "We find: 10 less and 10 more for each number in the table.",
   "steps": [
    "Read the first number: 24. Take 1 ten: 14. Add 1 ten: 34.",
@@ -296,6 +299,7 @@
   "answer": "10 less than 47 is 37, and 10 more than 47 is 57."
  },
  "youdo-4": {
+  "asks": {"n": 5, "4": "Which digit do you see in the ones every time?"},
   "goal": "We find: the missing numbers in the column.",
   "steps": [
    "The column goes down 10 each time.",
@@ -347,6 +351,7 @@
   "answer": "No. 10 more than 36 is 46."
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which digit is the same in 66 and 46?"},
   "goal": "We decide: for 10 more or 10 less, does the ones digit stay the same?",
   "steps": [
    "Try 56. 10 more is 66: 1 more ten.",
@@ -430,6 +435,7 @@
   "answer": "8 + 7 = 15."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which pencil goes further?"},
   "goal": "We decide: which pencil is longer?",
   "steps": [
    "They start at the same line.",
@@ -460,6 +466,7 @@
   "answer": "56 = 5 tens and 6 ones."
  },
  "youdo-8": {
+  "asks": {"n": 5, "3": "What is 1 ten less than 41?"},
   "goal": "We find: the new prices, each 10 dh less.",
   "steps": [
    "10 dh less: take 1 ten away.",
@@ -483,6 +490,7 @@
   ]
  },
  "youdo-9": {
+  "asks": {"n": 5, "1": "What happens to the tens when we find 10 less?"},
   "goal": "We find: the missing numbers in 4 sentences.",
   "steps": [
    "10 more than 54: the tens go up 1. That is 64.",
