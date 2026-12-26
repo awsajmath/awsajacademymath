@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Estimate first: 2,500 × 20 = 50,000.",
-   "ask": "About what number × 20 makes 50,000?",
-   "look_for": {
-    "right": "2,500 × 21 = 52,500. Another way: 1,830 × 30 = 54,900.",
-    "mistake": "Forgets the 0 placeholder in the tens line."
-   }
-  },
-  {
-   "n": 26,
    "say": "Read Dana's tens line and check it.",
    "ask": "What is the mistake?",
    "look_for": {
     "right": "a) it should be × 30",
     "mistake": "Circles c): thinks there is no mistake."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Estimate first: 2,500 × 20 = 50,000.",
+   "ask": "About what number × 20 makes 50,000?",
+   "look_for": {
+    "right": "2,500 × 21 = 52,500. Another way: 1,830 × 30 = 54,900.",
+    "mistake": "Forgets the 0 placeholder in the tens line."
    }
   }
  ]

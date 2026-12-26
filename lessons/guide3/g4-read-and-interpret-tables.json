@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Read the row across. Boys and girls make 28.",
-   "ask": "How many girls are there if 12 are boys?",
-   "look_for": {
-    "right": "4A: 12 boys, 16 girls 4B: 15 boys, 13 girls. Check: boys + girls = 28 in each class.",
-    "mistake": "Makes each column add to 28, not each row."
-   }
-  },
-  {
-   "n": 26,
    "say": "In a race, the smallest time wins.",
    "ask": "Who won the 50 m run?",
    "look_for": {
     "right": "Rami (8 seconds)",
     "mistake": "Circles Omar: picks the biggest number."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Read the row across. Boys and girls make 28.",
+   "ask": "How many girls are there if 12 are boys?",
+   "look_for": {
+    "right": "4A: 12 boys, 16 girls 4B: 15 boys, 13 girls. Check: boys + girls = 28 in each class.",
+    "mistake": "Makes each column add to 28, not each row."
    }
   }
  ]

@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "The parts are all tenths. Compare the numerators.",
-   "ask": "Can the numerator be 7?",
-   "look_for": {
-    "right": "3, 4, 5 and 6.",
-    "mistake": "Writes 2 or 7. Those fractions are equal, not greater or less."
-   }
-  },
-  {
-   "n": 25,
    "say": "The numerators are the same, so compare the size of the parts.",
    "ask": "Which is greater, 3 fifths or 3 sevenths?",
    "look_for": {
     "right": "3/5 : fifths are bigger parts than sevenths",
     "mistake": "Choosing 3 sevenths because 7 is bigger."
+   }
+  },
+  {
+   "n": 25,
+   "say": "The parts are all tenths. Compare the numerators.",
+   "ask": "Can the numerator be 7?",
+   "look_for": {
+    "right": "3, 4, 5 and 6.",
+    "mistake": "Writes 2 or 7. Those fractions are equal, not greater or less."
    }
   }
  ]
