@@ -178,7 +178,7 @@
    "ask": "What is your answer?",
    "look_for": {
     "right": "> (26 gallons = 208 pints)",
-    "mistake": "Writing &lt; (26 &lt; 200)."
+    "mistake": "Writing < (26 < 200)."
    }
   },
   {
