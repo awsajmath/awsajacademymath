@@ -124,11 +124,20 @@
       <button type="button" class="fe-x" data-fe="close" title="Close: back to the slide (Esc)">${svg('x')}<span>Close</span></button>
       <div class="fe-hd"><div class="fe-k">End of lesson · ${esc(title())}</div><h2 id="feH"><span class="fe-ck">${svg('check')}</span>Lesson <em>done.</em></h2><div class="fe-meta">${esc(meta)}</div></div>
       ${markRow}
+      <div class="fe-tmw" hidden></div>
       <div class="fe-wh">What comes next</div>
       <div class="fe-ts">${tiles}</div>
       <button type="button" class="fe-back" data-fe="back">${svg('left')}<span>${esc(backTo)}</span></button>
     </div>`;
+    corrections(nx.lesson);
     place();
+  }
+  // "Exit ticket corrections" (Tim, 26 Dec; exitcorrections.js): a gold row, only on a lesson whose exit ticket has its reteach page
+  function corrections(les) {
+    const M = window.AwsajExitFix, w = card.querySelector('.fe-tmw'); if (!M || !w) return;
+    M.load().then(d => { if (!d || !w.isConnected) return; w.hidden = false;
+      w.innerHTML = `<button type="button" class="fe-tm"><span><b>Exit ticket corrections</b><small>Common wrong answers and a 5-minute reteach for tomorrow</small></span><i>Open ${svg('right')}</i></button>`;
+      w.firstChild.onclick = () => M.open({ next: les ? les.name : '', go: les ? () => { const S = window.AwsajSeq; if (S && S.go) S.go(les.j); } : null }); });
   }
   function open(isEarly) {
     if (window.AwsajCatch && window.AwsajCatch.on && window.AwsajCatch.finish) return window.AwsajCatch.finish();   // the Catch-up lesson has its own card
@@ -188,6 +197,7 @@
   }, true);
   document.addEventListener('keydown', e => {
     const t = e.target; if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+    if (window.AwsajExitFix && window.AwsajExitFix.isOpen()) return;
     if (isOpen()) { if (e.key === 'Escape') { close(); e.preventDefault(); e.stopPropagation(); } return; }
     if ((e.key === 'ArrowRight' || e.key === 'PageDown') && !e.ctrlKey && !e.metaKey && !e.altKey && !busy()) watchNext(sig());
   }, true);
