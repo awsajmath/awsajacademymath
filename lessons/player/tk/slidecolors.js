@@ -142,8 +142,6 @@
     // the colors the steps name for the slide's own things ("the yellow ball"), not for the tool's ("the red tower")
     const text = ((ctx.dplan && ctx.dplan.steps) || []).map(z => String(z.say)).join(' ').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').replace(ROLE, ''), said = new Set((text.toLowerCase().match(new RegExp(`\\b(${WORDS})\\b`, 'g')) || []));
     said.at = n => text.toLowerCase().lastIndexOf(n);
-    // these tools draw the things the set-up names, in their own colors: they are right, or the set-up is
-    if (said.size && !/^(tenframe|counters|countmat|dotcards|dice|partwhole|partmat|compare)$/.test(ctx.def.key)) return;
     const R = [], take = r => { if (r) R.push(r); };
     // pictures of one kind count like counters of their color: 5 blue birds, 5 blue counters
     const th = things().map(q => ({ c: q.c, n: name(q.c), k: q.n })).filter(q => q.n), P = isN ? [S.disc, S.cube, th].filter(s => s.length) : [];
@@ -164,9 +162,11 @@
     R.forEach(r => r.P.forEach(([g, s], i) => { if (seen.has(g.c)) return; put(g, s.c, s.n); if (r.say) W[g.n] = r.say[i]; }));
     // a color of the tool that is not on the slide must not look like one that is
     R[0].left.forEach(g => { if (!seen.has(g.c) && on.includes(g.n)) { const n = ['green', 'yellow', 'orange', 'purple'].find(x => !on.includes(x)); put(g, PAINT[n], n); } });
+    // a color the steps name and the tool draws is the set-up's own ("the yellow ball"): no change
+    if (!/^(tenframe|counters|countmat|dotcards|dice|partwhole|partmat|compare)$/.test(ctx.def.key) && Object.keys(W).some(n => said.has(n))) { paintVars(ctx); return; }
     if (Object.keys(M).length) ctx.sl = { M, W }; paintVars(ctx);
     // a moving step draws its own pictures between two draws of the tool: they get the colors before they are seen
-    if (ctx.sl && !ctx._slo && window.MutationObserver) { ctx._slo = new MutationObserver(() => { if (ctx.sl) paint(ctx); }); ctx._slo.observe(ctx.v.box, { childList: true, subtree: true }); }
+    if (ctx.sl && !ctx._slo && window.MutationObserver) { ctx._slo = new MutationObserver(() => { if (ctx.sl) paint(ctx); ctx._slo.takeRecords(); }); ctx._slo.observe(ctx.v.box, { childList: true, subtree: true }); }
   }
   // the number boxes in the words (orange and green parts) take the new colors by css (tk.css, .wy-slo and .wy-slg)
   function paintVars(ctx) {
@@ -180,7 +180,7 @@
     // read all the colors first, then write them (they may come from an attribute, a style or a css class)
     const E = [...v.querySelectorAll('rect,circle,ellipse,polygon,polyline,path,line,text,tspan')].filter(e => !e._sl && !e.closest('defs, clipPath, .pw-c.ans, .pw-lab, .pw-arrow, .pw-arrowh')).map(e => { const q = getComputedStyle(e); return [e, hex(q.fill), hex(q.stroke)]; });
     E.forEach(([e, f, k]) => { e._sl = 1; const c = M[f]; if (c) { const w = /^(text|tspan)$/.test(e.tagName); e.style.fill = w && light(c) > .55 ? dark(c) : c; if (light(c) > .55 && !w) lit.push(e); if (k && !M[k] && name(k) && name(k) !== 'blue' && k !== f && light(k) < light(f)) e.style.stroke = dark(c); } if (M[k]) e.style.stroke = M[k]; });
-    v.querySelectorAll('text').forEach(t => { if (/\b(?:red|blue|green|yellow|orange|purple|pink|brown)\b/i.test(t.textContent) && !t.querySelector('tspan')) t.textContent = words(ctx, t.textContent); });
+    v.querySelectorAll('text').forEach(t => { if (t._slw || t.querySelector('tspan')) return; t._slw = 1; const a = t.textContent, b = words(ctx, a); if (a !== b) t.textContent = b; });      // once for each text: a second time would turn red and blue back
     // a white number on a color that is now light is hard to read
     if (lit.length) { const B = E.filter(q => q[1] && !/^(text|tspan)$/.test(q[0].tagName)).map(q => [q[0], q[0].getBoundingClientRect()]); v.querySelectorAll('text').forEach(t => { if (hex(getComputedStyle(t).fill) !== '#ffffff') return; const b = t.getBoundingClientRect(), x = b.left + b.width / 2, y = b.top + b.height / 2; const on = B.filter(([, q]) => x > q.left && x < q.right && y > q.top && y < q.bottom).pop(); if (on && lit.includes(on[0])) { t.style.fill = INK; t.style.stroke = 'none'; } }); }
   }
