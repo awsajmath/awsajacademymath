@@ -2051,7 +2051,7 @@
       D.used.slice(0, n * D.P.length).forEach(o => { h += `<rect class="ps-used" x="${f1(o.x - U * .4)}" y="${f1(o.y - U * .4)}" width="${f1(o.w + U * .8)}" height="${f1(o.h + U * .8)}" fill="#fff" opacity=".72"/>`; });
       const fill = FILL[(D.used[0] || {}).color] || '#D92B2B';
       D.P.forEach((o, j) => { dealSpots(o, D.each).slice(0, n).forEach((c, i) => { h += `<circle class="ps-dealt" cx="${f1(c.x)}" cy="${f1(c.y)}" r="${f1(c.r)}" fill="${fill}" stroke="${DK}" stroke-width="${f1(Math.max(U * .25, c.r * .1))}"/>`;
-        if (cnt && !j) { const f = c.r * 1.3; h += `<text class="ps-cnt" x="${f1(c.x)}" y="${f1(c.y + f * .36)}" text-anchor="middle" font-size="${f1(f)}" font-weight="800" fill="#fff" stroke="${DK}" stroke-width="${f1(f * .16)}" stroke-linejoin="round" paint-order="stroke">${i + 1}</text>`; } }); });
+        if (cnt && !j) { const f = c.r * 1.4; h += `<text class="ps-dn" x="${f1(c.x)}" y="${f1(c.y + f * .36)}" text-anchor="middle" font-size="${f1(f)}" font-weight="800" fill="#fff">${i + 1}</text>`; } }); });
       if (cnt) { const o = D.P[0], g = U * 1.2; h += o.round ? `<ellipse class="ps-ring" cx="${f1(o.x + o.w / 2)}" cy="${f1(o.y + o.h / 2)}" rx="${f1(o.w / 2 + g)}" ry="${f1(o.h / 2 + g)}" fill="none" stroke="${C.now}" stroke-width="${f1(U * 1.1)}"/>`
         : `<rect class="ps-ring" x="${f1(o.x)}" y="${f1(o.y)}" width="${f1(o.w)}" height="${f1(o.h)}" fill="none" stroke="${C.now}" stroke-width="${f1(U * 1.1)}"/>`; }
       return h;
@@ -5397,7 +5397,8 @@
     return cs ? [f(cs.stem), `<span class="ps-chs">${cs.ch.map(t => `<span class="ps-ch">${esc(t)}</span>`).join('')}</span>`, f(cs.after)].filter(Boolean).join(' ') : f(src.prompt);
   }
   // the problem's number as the slide shows it
-  function shortNum(it) { const e = it.el.querySelector('.num, .qn, .pnum'), m = e && /\d+/.exec(e.textContent) || /^[a-z]+-(\d+)$/.exec(it.q); return !m ? '' : e && m[1] === undefined ? m[0] : String(+m[1] + 1); }
+  // the number the class sees on the slide: Extra Practice 6 is key youdo-8, and showed a blue 9 (27 Dec)
+  function shortNum(it) { const lb = /^(?:You Do|Extra Practice|Exit) (\d+)/.exec(((((window.LESSON || {}).guideProblems || {})[it.q]) || {}).label || ''); if (lb) return lb[1]; const e = it.el.querySelector('.num, .qn, .pnum'), m = e && /\d+/.exec(e.textContent) || /^[a-z]+-(\d+)$/.exec(it.q); return !m ? '' : e && m[1] === undefined ? m[0] : String(+m[1] + 1); }
   // the part of the slide's room in sight: a slide that is zoomed in (Focus) runs on under the pens, the Guide and the bars, and the
   // window with it, so its buttons were cut off (26 Dec)
   function shortRoom(w) {
