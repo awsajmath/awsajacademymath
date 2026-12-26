@@ -1,7 +1,7 @@
 {
  "slug": "g4-convert-units-of-length",
  "scripts": {
-  "0448d89cf4": "7 × 9 is 7 less / than 7 × *10*. | 7 × 10 = [70]. / [70] − 7 = [63].",
+  "0448d89cf4": "7 × 9 is 7 less / than 7 × *10*. | 7 × 10 = [70]. / [70] − 7 = [63]. / 7 × 9 = [63].",
   "7c9da42708": "*Tenths* go in the first place / after the point. | 6 tenths = [0.6].",
   "d1f962b707": "I compare the *tenths* first. / 6 tenths is [less] than 7 tenths. | 0.63 is [less] / than 0.7.",
   "43d0bcad00": "I *exchange* 10 ones for 1 ten, / and 10 tens for 1 hundred. | Ones: 8 + 4 = [12]. / 508 + 294 = [802].",

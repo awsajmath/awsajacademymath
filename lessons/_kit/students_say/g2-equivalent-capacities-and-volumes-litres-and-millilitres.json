@@ -1,9 +1,9 @@
 {
  "slug": "g2-equivalent-capacities-and-volumes-litres-and-millilitres",
  "scripts": {
-  "b6a811ffac": "6 needs 4 / to *make 10*. / 7 is 4 and 3. | 6 + 4 = 10. / 10 + 3 = [13].",
+  "b6a811ffac": "6 needs 4 / to *make 10*. / 7 is 4 and 3. | 6 + 4 = 10. / 10 + 3 = [13]. / 6 + 7 = [13].",
   "fc19a51827": "1 kg is 1,000 g. / 10 *equal steps* / of 100 g. | [4] steps past 1 kg / is [1] kg [400] g.",
-  "99ca2a0d8f": "I take away *4 tens*, / then 8 ones. | 93 − 40 = [53]. / [53] − 8 = [45].",
+  "99ca2a0d8f": "I take away *4 tens*, / then 8 ones. | 93 − 40 = [53]. / [53] − 8 = [45]. / 93 − 48 = [45].",
   "2f02e60e11": "The long hand / counts *5s*. / The short hand is the hour. | 5, 10 ... [35]. / It is [1:35].",
   "dba0b642c5": "100 is 10 *tens*. / 10 − 3 = [7]. | 10 tens − 3 tens / = [7] tens. / 100 − 30 = [70].",
   "91e3f5f595": "1 L is *equivalent* / to [1,000 mL]. | 1 liter / = [1,000] milliliters.",

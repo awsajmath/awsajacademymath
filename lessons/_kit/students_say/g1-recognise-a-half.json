@@ -1,7 +1,7 @@
 {
  "slug": "g1-recognise-a-half",
  "scripts": {
-  "7d1e691271": "Take away 4 / to *get to 10*. / 6 is 4 and 2. | 14 − 4 = 10. / 10 − 2 = [8].",
+  "7d1e691271": "Take away 4 / to *get to 10*. / 6 is 4 and 2. | 14 − 4 = 10. / 10 − 2 = [8]. / 14 − 6 = [8].",
   "38ae7f592c": "*Equal parts* / are the same size. | There are [3] / equal parts.",
   "a3b197079b": "I compare the *tens* first. / 4 tens is [greater] / than 3 tens. | [43] is greater than 34.",
   "d36ae02e04": "This line / counts in *10s*. | The arrow is on [70].",

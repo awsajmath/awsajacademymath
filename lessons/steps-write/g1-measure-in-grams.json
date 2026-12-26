@@ -507,6 +507,6 @@
    "B is 80 g."
   ],
   "answer": "A is 60 g. B is 80 g. Check: B is the greater number. Both are past 50.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A is ? g. B is ? g."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A is ? g. B is ? g."]}], [{"k": "own"}, {"k": "eq", "rows": ["A is 60 g. B is ? g."]}], {"k": "own"}, [{"k": "own", "marks": [["arrow", 160, 164, 124.73288486245161, 212.54101966249686, "r"], ["arrow", 480, 164, 422.9366090222908, 145.45898033750316, "r"]]}, {"k": "eq", "rows": ["A is 60 g. B is 80 g."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A is ? g. B is ? g."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A is ? g. B is ? g."]}], [{"k": "own", "marks": [["arrow", 160, 164, 124.73288486245161, 212.54101966249686, "r"]]}, {"k": "eq", "rows": ["A is 60 g. B is ? g."]}], [{"k": "own", "marks": [["arrow", 160, 164, 124.73288486245161, 212.54101966249686, "r"], ["arrow", 480, 164, 422.9366090222908, 145.45898033750316, "r"]]}, {"k": "eq", "rows": ["A is 60 g. B is ? g."]}], [{"k": "own", "marks": [["arrow", 160, 164, 124.73288486245161, 212.54101966249686, "r"], ["arrow", 480, 164, 422.9366090222908, 145.45898033750316, "r"]]}, {"k": "eq", "rows": ["A is 60 g. B is 80 g."]}]]}
  }
 }

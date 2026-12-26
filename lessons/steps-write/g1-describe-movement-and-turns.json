@@ -347,7 +347,7 @@
    "Move 2 squares."
   ],
   "answer": "Move 2 squares. Turn right. Move 2 squares · Turn right. Move 2 squares. Turn left. Move 2 squares. Follow the route with your finger. Stop on the house.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Move 2 squares. Turn ?. Move 2 squares."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Move 2 squares. Turn ?. Move 2 squares."]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M168 238L168 118L286 118M272 108L286 118L272 128", "r"], ["path", "M200 270L320 270L320 152M330 166L320 152L310 166", "b"]]}, {"k": "eq", "rows": ["Move 2 squares. Turn right. Move 2 squares.", "Turn right. Move 2 squares. Turn left. Move 2 squares."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Move 2 squares. Turn ?. Move 2 squares."]}]]], "write": [[{"k": "own", "marks": [["path", "M168 238V125", "r"]]}, {"k": "eq", "rows": ["Move 2 squares. Turn ?. Move 2 squares."]}], [{"k": "own", "marks": [["path", "M168 238V118H192M182 108L192 118L182 128", "r"]]}, {"k": "eq", "rows": ["Move 2 squares. Turn ?. Move 2 squares."]}], [{"k": "own", "marks": [["path", "M168 238L168 118L286 118M272 108L286 118L272 128", "r"]]}, {"k": "eq", "rows": ["Move 2 squares. Turn ?. Move 2 squares."]}], [{"k": "own", "marks": [["path", "M168 238L168 118L286 118M272 108L286 118L272 128", "r"], ["path", "M200 270L320 270L320 152M330 166L320 152L310 166", "b"]]}, {"k": "eq", "rows": ["Move 2 squares. Turn right. Move 2 squares.", "Turn right. Move 2 squares. Turn left. Move 2 squares."]}]]}
  },
  "exit-1": {
   "goal": "We find: the route to the star.",
@@ -578,6 +578,6 @@
    "Move 3 squares."
   ],
   "answer": "Move 2 squares. Turn right. Move 3 squares. Check: the drawing matches the words.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Move 2 squares. Turn ?. Move ? squares."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Move 2 squares. Turn ?. Move ? squares."]}], [{"k": "own"}, {"k": "eq", "rows": ["Move 2 squares. Turn right. Move ? squares."]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M320 271L320 169L518 169M504 159L518 169L504 179", "r"]]}, {"k": "eq", "rows": ["Move 2 squares. Turn right. Move 3 squares."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Move 2 squares. Turn ?. Move ? squares."]}]]], "write": [[{"k": "own", "marks": [["path", "M320 271V176", "r"]]}, {"k": "eq", "rows": ["Move 2 squares. Turn ?. Move ? squares."]}], [{"k": "own", "marks": [["path", "M320 271V169H346M336 159L346 169L336 179", "r"]]}, {"k": "eq", "rows": ["Move 2 squares. Turn right. Move ? squares."]}], [{"k": "own", "marks": [["path", "M320 271L320 169L518 169M504 159L518 169L504 179", "r"]]}, {"k": "eq", "rows": ["Move 2 squares. Turn right. Move ? squares."]}], [{"k": "own", "marks": [["path", "M320 271L320 169L518 169M504 159L518 169L504 179", "r"]]}, {"k": "eq", "rows": ["Move 2 squares. Turn right. Move 3 squares."]}]]}
  }
 }

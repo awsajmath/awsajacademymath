@@ -1,12 +1,12 @@
 {
  "slug": "g1-four-operations-with-volume-and-capacity",
  "scripts": {
-  "d2c21cc8d9": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15].",
+  "d2c21cc8d9": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15]. / 8 + 7 = [15].",
   "5c3ae3fd61": "Each line is / *10 degrees* more. | 10, 20, [30]. / It is [30] °C.",
-  "0eb18ed008": "Take away *tens* / like ones. / 6 − 3 = [3]. | 6 tens − 3 tens / = [3] tens / = [30].",
+  "0eb18ed008": "Take away *tens* / like ones. / 6 − 3 = [3]. | 6 tens − 3 tens / = [3] tens / = [30]. / 60 − 30 = [30].",
   "ddc42183de": "Count in 5s: / *5 more* each time. | 5, 10, 15, [20].",
   "0c925989b9": "I read the scale / at the *water*. | There is [40] mL.",
-  "91adc31a71": "15 is *10 and 5* / I add 10, then 5. | 70 + 10 = [80] / [80] + 5 = [85].",
+  "91adc31a71": "15 is *10 and 5* / I add 10, then 5. | 70 + 10 = [80] / [80] + 5 = [85]. / 70 + 15 = [85].",
   "94a66a77f2": "*Half* means / 2 equal parts. | [15] + [15] = 30. / 30 ÷ 2 = [15].",
   "2b28838fd6": "*Total* means add. / *Difference* means subtract. | 40 + 25 = [65] mL. / 40 − 25 = [15] mL.",
   "7df2dc3039": "*Total* means add. / 4 tens + 2 tens / = 6 tens. | 40 + 25 = [65]. / The total is [65] mL.",

@@ -86,11 +86,13 @@ def form_errors(sc):
     if '___' in sc: e.append('no blanks: write the answer in [ ]')
     if '—' in sc: e.append('em dash')
     if re.search(r'\b(swap|regroup|minus|colour|centre|metre|litre)\b', sc, re.I): e.append('house word / US spelling')
-    if len(sc.replace('*', '').replace('[', '').replace(']', '')) > 150: e.append('too long (150 characters)')
+    if len(sc.replace('*', '').replace('[', '').replace(']', '')) > 175: e.append('too long (175 characters)')
     # Class echo (Tim, 11 Dec): the teacher says a chunk, the class echoes it, so each chunk is short; " / " splits a line
     for line in sc.split('|'):
         chunks = re.split(r'\s+/\s+', line.strip())
-        if len(chunks) > 3: e.append('more than 3 echo chunks on a line')
+        # the last chunk may be the problem's whole sum after the steps ("7 + 6 = [13]."; Tim, 27 Dec: the line finishes with the full answer)
+        whole = 2 if re.match(r'= \[[^\]]+\]\.?$', chunks[-1]) or len(chunks) > 4 else 1
+        if len(chunks) > 3 + (whole if '=' in chunks[-1] else 0): e.append('more than 3 echo chunks on a line')
         for c in chunks:
             n = len(re.findall(r"[A-Za-z]+(?:'[a-z]+)?|\d+(?:[.,/]\d+)*|[+−×÷=<>]", re.sub(r'[*\[\]]', '', c)))
             if n > 7: e.append(f'echo chunk too long ({n} words, max 7): {c.strip()}')

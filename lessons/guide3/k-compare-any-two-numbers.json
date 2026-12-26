@@ -142,7 +142,7 @@
    "ask": "What is your answer?",
    "look_for": {
     "right": "37 < 52",
-    "mistake": "Writing &gt; because 7 &gt; 2."
+    "mistake": "Writing > because 7 > 2."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is your answer?",
    "look_for": {
     "right": "48 < 84 · 90 > 89",
-    "mistake": "Writing 90 &lt; 89 (0 &lt; 9)."
+    "mistake": "Writing 90 < 89 (0 < 9)."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What is your answer?",
    "look_for": {
     "right": "100 > 99 · 43 > 34",
-    "mistake": "Writing 100 &lt; 99."
+    "mistake": "Writing 100 < 99."
    }
   },
   {

@@ -402,7 +402,7 @@
    "It is a blue, white pattern."
   ],
   "answer": "It is a blue, white pattern. Tiles, stripes and dots can be patterns too.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M218.8 26H271.6Q320 70 368.4 26H421.2V59H218.8z", "b"], ["paint", "M218.8 92h202.4v33h-202.4z", "b"], ["paint", "M218.8 158h202.4v33h-202.4z", "b"], ["path", "M218.8 26L161.6 94.2L203.4 122.8L218.8 98.6", "k"], ["path", "M421.2 26L478.4 94.2L436.6 122.8L421.2 98.6", "k"], ["path", "M218.8 26H271.6Q320 70 368.4 26H421.2V224H218.8z", "k"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M218.8 26H271.6Q320 70 368.4 26H421.2V59H218.8z", "b"], ["paint", "M218.8 92h202.4v33h-202.4z", "b"], ["paint", "M218.8 158h202.4v33h-202.4z", "b"], ["path", "M218.8 26L161.6 94.2L203.4 122.8L218.8 98.6", "k"], ["path", "M421.2 26L478.4 94.2L436.6 122.8L421.2 98.6", "k"], ["path", "M218.8 26H271.6Q320 70 368.4 26H421.2V224H218.8z", "k"]]}, {"k": "own", "marks": [["paint", "M218.8 26H271.6Q320 70 368.4 26H421.2V59H218.8z", "b"], ["paint", "M218.8 92h202.4v33h-202.4z", "b"], ["paint", "M218.8 158h202.4v33h-202.4z", "b"], ["path", "M218.8 26L161.6 94.2L203.4 122.8L218.8 98.6", "k"], ["path", "M421.2 26L478.4 94.2L436.6 122.8L421.2 98.6", "k"], ["path", "M218.8 26H271.6Q320 70 368.4 26H421.2V224H218.8z", "k"]]}]}
  },
  "youdo-4": {
   "goal": "We find: one that works.",
@@ -419,6 +419,6 @@
    "It is a red, white pattern."
   ],
   "answer": "It is a red, white pattern. Blue, blue, yellow also repeats.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M32 5h72v136h-72z", "r"], ["paint", "M176 5h72v136h-72z", "r"], ["paint", "M320 5h72v136h-72z", "r"], ["paint", "M464 5h72v136h-72z", "r"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own", "marks": [["paint", "M32 5h72v136h-72z", "r"]]}, {"k": "own", "marks": [["paint", "M32 5h72v136h-72z", "r"], ["paint", "M176 5h72v136h-72z", "r"], ["paint", "M320 5h72v136h-72z", "r"], ["paint", "M464 5h72v136h-72z", "r"]]}, {"k": "own", "marks": [["paint", "M32 5h72v136h-72z", "r"], ["paint", "M176 5h72v136h-72z", "r"], ["paint", "M320 5h72v136h-72z", "r"], ["paint", "M464 5h72v136h-72z", "r"]]}]}
  }
 }

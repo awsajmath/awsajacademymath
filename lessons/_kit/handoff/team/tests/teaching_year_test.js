@@ -11,7 +11,7 @@ async function walk(mode) {
   await c.addInitScript(own => { window.AWSAJ_TODAY = '2026-09-06'; if (own) localStorage.setItem('awsaj_setup_v2', JSON.stringify({ s1: 1, s2: 1, s4: 1, sched: 'pathway' })); }, mode === 'own');
   const p = await c.newPage(); p.setDefaultTimeout(0); p.on('pageerror', e => errs.push(String(e)));
   await p.goto('http://127.0.0.1:' + PORT + '/index.html'); await p.waitForFunction(() => window.AwsajProgressPage && window.AwsajTeaching && window.AwsajWhen && window.AwsajPath);
-  const r=await p.evaluate(async(mode)=>{const D=await AwsajProgressPage.loadAll(),T=AwsajTeaching,W=AwsajWhen,out=[],cnt={};
+  const r=await p.evaluate(async(mode)=>{const D=await AwsajProgressPage.loadAll();if(window.AwsajNext)await AwsajNext.load('');const T=AwsajTeaching,W=AwsajWhen,out=[],cnt={};
  const days=[];for(let w=1;w<=39;w++)days.push(...W.daysOf('W'+String(w).padStart(2,'0')));
  const strandOf=L=>L.strand||((L.start||[]).map(i=>String(i.key)).find(k=>k.startsWith('strand:'))||'').slice(7);
  const run=(g0,label)=>{let g=Object.assign({id:'g',name:'T',color:'#E86A5C',grade:'',pace:'Standard',strand:'',start:'',follow:'',since:'2026-09-01',dom:'',marks:{},given:{},moved:{},keep:{},stop:{},ok:{}},g0);
@@ -21,6 +21,9 @@ async function walk(mode) {
   for(const d of days){window.AWSAJ_TODAY=d;let v=T.view(get(),D);
    if(v.ended){bad(d,'stop: popup '+v.ended.name+' left');T.store.flag(get().id,'stop',v.ended.id,true);v=T.view(get(),D)}
    if(v.next){const s=strandOf(v.next),ok=Object.assign({},get().ok);ok[v.next.id]=1;T.store.patch(get().id,v.iv?{path:'iv',strand:s||get().strand,start:get().start,follow:get().follow,ok,dom:''}:{ok,dom:''});v=T.view(get(),D);if(v.next)bad(d,'next again: '+v.next.name)}
+   const ns=window.AwsajNext&&AwsajNext.stepOf(AwsajNext.groupNow(get().id));   // the one next step asks for the start grade: choose it
+   if(ns&&ns.kind==='place'){T.store.patch(get().id,{strand:ns.strand,start:get().start,dom:'',ok:Object.assign({},get().ok,{[ns.block_id]:1})});v=T.view(get(),D)}
+   if(ns&&ns.kind==='check'){T.store.patch(get().id,{given:Object.assign({},get().given,{[ns.key]:'g'})});v=T.view(get(),D)}   // a step check shares the day
    const A=T.assess(v,D),P=T.plan(v);const q=P.on[d],req=A.all.filter(x=>x.req&&!x.state&&x.date<=d&&x.date>='2026-09-01');
    if(v.behind)bad(d,'behind: '+v.behind+' '+v.C.name);
    if(q&&!(v.share||{})[d]&&req.some(x=>x.date===d))bad(d,'lesson on test day: '+q.x.title);
