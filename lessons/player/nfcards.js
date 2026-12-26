@@ -256,9 +256,15 @@
     return all.find(c => !c.t || (!has.has(norm(c.t)) && !has.has(turn(c)))) || all[all.length - 1];
   }
   // a way with its own examples ([way, [numbers], ...]): the first example whose numbers are in no problem of the round
+  // (a card with words or a picture in place of a sum gives its numbers in c.k)
   function way(spec, round) {
-    const key = t => (String(t).match(/\d+/g) || []).map(Number).sort((a, b) => a - b).join(), has = new Set(round.map(f => key(f.t)));
-    const all = spec.slice(1).map(a => W[spec[0]](...a)); return all.find(c => !has.has(key(c.t)) && !(c.also && has.has(key(c.also)))) || null;
+    const key = t => (String(t).match(/\d+/g) || []).map(Number).sort((a, b) => a - b).join(), has = new Set(round.map(f => key(f.g ? JSON.stringify(f.g) + f.t : f.t)));
+    const all = spec.slice(1).map(a => W[spec[0]](...a)); return all.find(c => { const k = key(c.k ? c.k.join(' ') : c.t); return !(k && has.has(k)) && !(c.also && has.has(key(c.also))); }) || null;
   }
-  window.AwsajNFCards = { get, way, ids: Object.keys(S), all: id => S[id].slice(1).map(a => W[S[id][0]](...a)) };
+  /* pictures for a problem of today's skill: {g: {k: 'pic', n: name, v: [numbers]}} (numfluency.js gPic). A grade adds its own
+     ways and pictures in nftoday-<grade>.js: AwsajNFCards.add(kit => ({ways: {...}, pics: {...}})) */
+  const PIC = { frame, twoFrames, dots, rows2, line, blocks, bar, parts, grid, table };
+  const kit = { BL, OR, INK, DB, DO, N, sum, rnd, fr, fx, E, A, B, O, svg, T, R, C, X, jumpHead, frame, twoFrames, dots, rows2, line, blocks, bar, parts, grid, area, split, table, PL, ONE, lg, cnt, list, W };
+  const add = f => { const x = f(kit); Object.keys(x.ways || {}).concat(Object.keys(x.pics || {})).forEach(k => { if (W[k] || PIC[k]) throw new Error('nfcards: the name ' + k + ' is taken'); }); Object.assign(W, x.ways); Object.assign(PIC, x.pics); };
+  window.AwsajNFCards = { get, way, add, has: k => !!W[k], pic: (n, v) => PIC[n] ? PIC[n](...v) : '', hasPic: n => !!PIC[n], ids: Object.keys(S), all: id => S[id].slice(1).map(a => W[S[id][0]](...a)) };
 })();

@@ -130,7 +130,7 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
 .nf .ldiv{display:inline-flex;align-items:flex-end;vertical-align:middle}.nf .ldiv .dv{padding-right:.12em}.nf .ldiv .dd{border-top:.07em solid currentColor;border-left:.07em solid currentColor;border-top-left-radius:.35em;padding:0 .12em 0 .25em}
 .nf .dots{display:inline-grid;gap:.12em;vertical-align:middle;border:3px solid #222;border-radius:.25em;padding:.14em;background:#fff}.nf .dots i{width:.6em;height:.6em;border-radius:50%;background:#d62828;border:2px solid #222;display:block}
 .nf .tf{display:inline-grid;grid-template-columns:repeat(5,.9em);border:3px solid #222;vertical-align:middle}.nf .tf i{width:.9em;height:.9em;border:1.5px solid #222;display:flex;align-items:center;justify-content:center}.nf .tf i b{width:.6em;height:.6em;border-radius:50%;background:#d62828;border:2px solid #222}
-.nf .pic svg{height:1.6em;width:auto;vertical-align:middle}.nf .fgp{display:inline-flex;vertical-align:middle;margin-right:.35em}.nf .fgp svg.aclock{width:2.6em;height:2.6em}.nf .fgp svg.notes{height:1.7em;width:auto;max-width:9em}.nf .fgp svg.fpic{height:2.4em;width:auto}.nf .fgp svg.fpic.bar{height:auto;width:7em}.nf .frac.fab>span:first-child{padding-bottom:.08em;margin-bottom:.06em}.nf .frac .frac.fab{font-size:1em}.nf .fgq{vertical-align:middle;white-space:nowrap}.nf .ab b.co{display:inline-flex;align-items:center;padding:0 .08em;font-weight:700;border-left:2px dashed #888;border-right:2px dashed #888}
+.nf .pic svg{height:1.6em;width:auto;vertical-align:middle}.nf .fgp{display:inline-flex;vertical-align:middle;margin-right:.35em}.nf .fgp svg.aclock{width:2.6em;height:2.6em}.nf .fgp svg.notes{height:1.7em;width:auto;max-width:9em}.nf .fgp svg.fpic{height:2.4em;width:auto}.nf .fgp svg.fpic.bar{height:auto;width:7em}.nf .frac.fab>span:first-child{padding-bottom:.08em;margin-bottom:.06em}.nf .frac .frac.fab{font-size:1em}.nf .fgq{vertical-align:middle;white-space:nowrap}.nf .fpc{display:inline-flex;flex-direction:column;align-items:center;gap:.12em;vertical-align:middle}.nf .fpt{font-size:.36em;line-height:1.15;white-space:nowrap}.nf .fpr{display:inline-flex;align-items:center}.nf .fpr .fgp:last-child{margin-right:0}.nf .fgp svg.cpic{height:1.75em;width:auto;max-width:5.6em}.nf .ex .fpt,.nf .rdex .fpt,.nf .nftd .fpt{display:none}.nf .ab b.co{display:inline-flex;align-items:center;padding:0 .08em;font-weight:700;border-left:2px dashed #888;border-right:2px dashed #888}
 .nf .seg{display:flex;background:#ECEAE4;border-radius:14px;padding:4px;gap:4px}
 .nf .seg button{flex:1;min-height:52px;border:0;border-radius:11px;background:transparent;font:700 17px Lexend;color:#38424D;padding:0 10px;white-space:nowrap}
 .nf .seg button.on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.18)}
@@ -491,14 +491,19 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
   /* Today's skill first (Tim 27 Dec, "Grade 1 adding first"): in a lesson of fluency/today-<grade>.json (build_nf_today.py) a
      round on a ladder level starts with 4 problems on the lesson's own skill, with no timer. Then the time is asked and the
      ladder goes on. One at a time and One student: 4, then the rest. Four boxes: set 1 is today's skill. Chain: no change. */
-  const TODAY_G = ['G1'], TD_N = 4;
+  const TODAY_G = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'], TD_N = 4;
   let TODAY = null, tdSeen = -1;
-  const loadToday = () => TODAY || !slug || !TODAY_G.includes(GID) ? Promise.resolve() : fetch(DIR + 'fluency/today-' + GID + '.json').then(r => r.ok ? r.json() : null).catch(() => null).then(d => { TODAY = d && Object.prototype.hasOwnProperty.call(d, slug) ? d[slug] : null; });
+  const loadToday = () => TODAY || !slug || !TODAY_G.includes(GID) ? Promise.resolve() : fetch(DIR + 'fluency/today-' + GID + '.json').then(r => r.ok ? r.json() : null).catch(() => null).then(d => { TODAY = d && Object.prototype.hasOwnProperty.call(d, slug) ? d[slug] : null; return TODAY && tdFiles(); });
+  // its card or pictures may be the grade's own: nftoday-<grade>.js, on top of nfcards.js
+  function tdFiles() {
+    const pics = [...new Set(TODAY.sets.flat().map(x => x[2] && x[2].g && x[2].g.k === 'pic' && x[2].g.n).filter(Boolean))], C = () => window.AwsajNFCards;
+    return loadCards().then(() => !C() || (C().has(TODAY.card[0]) && pics.every(C().hasPic)) ? 0 : new Promise(ok => { const sc = document.createElement('script'); sc.src = DIR + 'nftoday-' + GID + '.js'; sc.onload = sc.onerror = ok; document.body.appendChild(sc); }));
+  }
   const tdOn = () => !!(TODAY && SET.tfirst && picks.length === 1 && picks[0].k === 'L' && picks[0].g === GID && drillOf() !== 'chain');
   // one whole set of 4, in its teaching order; not the set of the round before
   function tdFacts() {
     const S = TODAY.sets; let k; do k = Math.floor(Math.random() * S.length); while (k === tdSeen && S.length > 1); tdSeen = k;
-    return S[k].map(([t, a]) => ({ s: 'today', t, a, td: 1, pick: picks[0] }));
+    return S[k].map(([t, a, x]) => Object.assign({ s: 'today', t, a, td: 1, pick: picks[0] }, x));
   }
   function tdCard(list) { const C = window.AwsajNFCards, c = C && C.way && C.way(TODAY.card, list); return c && Object.assign({ id: 'today', name: TODAY.name }, c); }
   const tdPart = () => !!(G && G.td && !G.led);      // the round is still in today's skill
@@ -601,12 +606,15 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
     if (g.k === 'clock') return window.AwsajClock ? window.AwsajClock.clockSVG(g.h, g.m, { size: size || '4.5cm' }) : '<b>' + g.h + ':' + String(g.m).padStart(2, '0') + '</b>';
     if (g.k === 'money') return notesSVG(g.v, g.c);
     if (g.k === 'frac') return fracSVG(g);
+    if (g.k === 'pic') return window.AwsajNFCards ? window.AwsajNFCards.pic(g.n, g.v) : '';
     return '';
   }
   if (!window.AwsajClock && !document.querySelector('script[src$="paper/clock.js"]')) { const sc = document.createElement('script'); sc.src = DIR + '../paper/clock.js'; document.head.appendChild(sc); }
   // show: false = the problem only; true = with its answer (in the box, or "= answer" after it)
   function factHTML(f, show) {
     let core;
+    if (f.g && f.g.k === 'pic') { const m = /^([^?]*\?)\s*(.*)$/.exec(f.t) || ['', '', f.t], r = m[2], bx = r.indexOf('□') >= 0;   // the question, its picture, the answer
+      return `<span class="fpc">${m[1] ? `<span class="fpt">${esc(m[1])}</span>` : ''}<span class="fpr"><span class="fgp">${gPic(f.g)}</span>${r || show ? `<span class="fgq">${bx ? frT(esc(r)).split('□').join(boxHTML(f.a, show)) : frT(esc(r)) + (show ? `<span style="color:#0D47A1">${r ? ' = ' : ''}${frT(esc(f.a))}</span>` : '')}</span>` : ''}</span></span>`; }
     if (f.g) return '<span class="fgp">' + gPic(f.g, '1em') + '</span><span class="fgq">' + frT(esc(f.t.replace(/^[^?]*\?\s*/, ''))).split('□').join(boxHTML(f.a, show)) + '</span>';
     if (f.f === 'bar' && f.x) core = '<span class="frac"><span>' + esc(f.x[0]) + '</span><span>' + esc(f.x[1]) + '</span></span>';
     else if (f.f === 'bracket' && f.x) core = '<span class="ldiv"><span class="dv">' + esc(f.x[1]) + '</span><span class="dd">' + esc(f.x[0]) + '</span></span>';
@@ -898,7 +906,7 @@ ${picks.length ? `<div class="prw"><div class="rdside prs">${shHTML('paper', I('
   function tdHTML() {
     if (!tdOn()) return '';
     const f = TODAY.sets[0][1];
-    return `<div class="nftd" style="display:flex;align-items:center;gap:14px;margin-top:12px;padding:10px 14px;background:#E3F1E4;border:3px solid #1B5E20;border-radius:12px"><div style="flex:1;min-width:0"><div class="kick" style="color:#1B5E20">First · today’s skill · ${TD_N} problems, no timer</div><b style="font:800 20px Archivo,Lexend,sans-serif;display:block">${esc(TODAY.name)}</b></div><span class="ex fact">${factHTML({ t: f[0], a: f[1] }, false)}</span></div>`;
+    return `<div class="nftd" style="display:flex;align-items:center;gap:14px;margin-top:12px;padding:10px 14px;background:#E3F1E4;border:3px solid #1B5E20;border-radius:12px"><div style="flex:1;min-width:0"><div class="kick" style="color:#1B5E20">First · today’s skill · ${TD_N} problems, no timer</div><b style="font:800 20px Archivo,Lexend,sans-serif;display:block">${esc(TODAY.name)}</b></div><span class="ex fact">${factHTML(Object.assign({ t: f[0], a: f[1] }, f[2]), false)}</span></div>`;
   }
   function rdDots() {
     const lab = [['Which facts', factsShort()], ['Which drill', DRILLS[drillOf()]], ['How long', !RD.timed ? 'Pick a time' : SET.sec === 'tap' ? 'Tap · no timer' : SET.sec + ' seconds'], ['How many', rdCount().short]];
@@ -1910,6 +1918,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     let pic = '', cap = '', strat = '';
     if (f.g && f.g.k === 'clock') return { pic: '', cap: '', strat: f.g.m === 0 ? 'The short hand is on ' + f.g.h + '. The long hand is on 12: ' + f.a + '.' : f.g.m === 30 ? 'The short hand is halfway from ' + f.g.h + ' to ' + (f.g.h % 12 + 1) + '. The long hand is on 6: ' + f.a + '.' : 'The short hand is past ' + f.g.h + '. The long hand shows ' + f.g.m + (f.g.m === 1 ? ' minute' : ' minutes') + ': ' + f.a + '.', say };
     if (f.g && f.g.k === 'frac') return { pic: '', cap: '', strat: 'Count all the equal parts: ' + f.g.d + '. That is the bottom number. Count the shaded parts: ' + f.g.n + '. That is the top number.', say };
+    if (f.g && f.g.k === 'pic') return { pic: '', cap: '', strat: f.g.how || '', say };
     if (f.g && f.g.k === 'money') { const m = moneyRun(f), n = m.run.length; return { pic: '', cap: '', strat: n > 1 ? 'Start with the biggest ' + (m.coins ? 'coin' : 'note') + '. Count on: ' + m.run.map(x => m.coins || !(f.g.c || []).length ? cs(x) : (x / 100).toFixed(2)).join(', ') + '.' : '', say }; }   // notes and coins (22 Dec: the coins were left out)
     if (p && /^\d+$/.test(String(f.a).replace(/,/g, ''))) {
       const { a, o, b } = p;
@@ -1951,6 +1960,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     const B = x => '<b>' + esc(x) + '</b>', a = f.a, t = f.t;
     if (f.d || f.p) return (a === '1' ? 'There is / ' : 'There are / ') + B(a) + '.';
     if (f.g && f.g.k === 'frac') return f.g.n + ' of ' + f.g.d + ' equal parts / ' + (f.g.n === 1 ? 'is' : 'are') + ' shaded: ' + B(a) + '.';
+    if (f.g && f.g.k === 'pic') return f.g.say ? esc(f.g.say).replace('□', B(a)) : 'It is / ' + B(a) + '.';
     if (f.g) return f.g.k === 'clock' ? 'It is / ' + B(a) + '.' : 'The money is / ' + (/ dh$/.test(t) ? B(a + ' dirhams') : B('QR ' + a)) + '.';
     const W = { '+': 'plus', '−': 'take away', '×': 'times', '÷': 'divided by' };
     const w = x => /\(/.test(x) ? x : x.replace(/ ([+−×÷]) /g, (q, o) => ' ' + W[o] + ' ');   // brackets stay as they are written
@@ -2033,7 +2043,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   const tenFrame = n => '<span class="spic"><span class="stf">' + Array.from({ length: 10 }, (_, i) => '<i><b class="' + (i < n ? 'r' : 'o') + '"></b></i>').join('') + '</span></span>';
   const rowsPic = (ns, last) => '<span class="spic" style="--d:20px;display:inline-flex;flex-direction:column;gap:7px">' + ns.map((n, j) => '<span style="display:flex;gap:7px">' + Array.from({ length: n }, (_, k) => dot(last && j && k === n - 1 ? '#1F4E8C' : '#D62828')).join('') + '</span>').join('') + '</span>';
   function stratOf(f) {
-    if (f.g) return f.g.k;
+    if (f.g) return f.g.k === 'pic' ? '' : f.g.k;
     if (f.d || f.p) return 'count';
     const t = f.t, p = opOf(f);
     if (/^(Double|Half of) [\d,]+$/.test(t)) return 'doubles';
@@ -2519,6 +2529,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       picks: picks.length, title: title(), lesson: L.title || '', count: SET.count, sec: SET.sec, skillOf: id => skillOf(D, id), topic: topicHTML(D, cur || lessonLevel), first: tdHTML(), then: tdOn() ? tdThen() : '' };
   }
   window.AwsajNF = { open, close, home, act, isOpen, state, away, isAway: () => AWAY, tab: () => tab, inRound: () => !!((G || (window.AwsajNFWritten && window.AwsajNFWritten.on())) && root && root.classList.contains('full')), facts: (ps, n) => facts(ps || picks, n || 10), loadV,
+    today: d => { TODAY = d; tdSeen = -1; return Promise.resolve(tdFiles()); },   // the tests: another lesson's skill without a new page
     code: (type, ps, opt, seed) => { const k = SET.psec; SET.psec = 'skill'; try { return encCode(type, ps, opt, seed); } finally { SET.psec = k; } },   // the sheet code of an assigned sheet (lessons/student/fluency.js), for Mark with the class
     factHTML, plain, notesSVG, fracSVG, gPic, prints, printSet, print: k => shPrint(drillOf(), k) };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
