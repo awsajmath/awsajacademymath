@@ -10,7 +10,7 @@ sys.path[:0] = [HERE, os.path.join(LES, 'guide3')]
 import students_say as SS, tier23 as T23
 from new_lesson_parts import load
 
-ANS = re.compile(r'\d[\d,]*(?:/\d+)?|(?<=[ ])(?:rhombus|hexagon)(?=\.)|\b[A-D]\b')
+ANS = re.compile(r'\d[\d,]*(?:\.\d+)?(?:/\d+)?|(?<=[ ])(?:rhombus|hexagon)(?=\.)|\b[A-D]\b')
 
 
 def dump(o, f): json.dump(o, open(f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
@@ -20,6 +20,8 @@ def echo(say, prompt, a):
     """the 3 lines as a Class echo: 2 short lines | the answer line, with the answer in [ ] (blank until Show answer).
     A number the problem already gives stays in print, unless the line has no other number."""
     given = set(ANS.findall(re.sub(r'<[^>]+>', ' ', html.unescape(prompt))))
+    word = html.unescape(a)                                                       # an answer in words (a name): that word is the blank
+    if not ANS.search(' ' + word + '.') and word in say[2]: s = f"{say[0]} / {say[1]} | {say[2].replace(word, f'[{word}]', 1)}"; assert not SS.form_errors(s), s; return s
     toks = ANS.findall(say[2]); own = set(ANS.findall(' ' + html.unescape(a) + '.'))
     new = [x for x in toks if x in own and (x not in given or not x[0].isdigit() or '/' in x)] or [x for x in toks if x not in given] or toks[-1:]
     assert new, say
