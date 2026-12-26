@@ -123,7 +123,101 @@
    "6 + 20 = 26.",
    "Hamad is not right."
   ],
-  "answer": "False. 4 × 5 = 20, then 6 + 20 = 26."
+  "answer": "False. 4 × 5 = 20, then 6 + 20 = 26.",
+  "pic": {
+   "first": true,
+   "make": [],
+   "see": [
+    [
+     "Find the × first.",
+     {
+      "k": "eq",
+      "rows": [
+       "6 + 4 × 5"
+      ]
+     }
+    ]
+   ],
+   "write": [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "top": "4 × 5 = 20",
+       "parts": [
+        [
+         5,
+         "5",
+         "o"
+        ],
+        [
+         5,
+         "5",
+         "o"
+        ],
+        [
+         5,
+         "5",
+         "o"
+        ],
+        [
+         5,
+         "5",
+         "o"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "top": "6 + 20 = 26",
+       "parts": [
+        [
+         6,
+         "6",
+         "b"
+        ],
+        [
+         20,
+         "4 × 5 = 20",
+         "o"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 + 4 = 10",
+      "10 × 5 = 50"
+     ]
+    },
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "top": "26, not 50",
+       "parts": [
+        [
+         6,
+         "6",
+         "b"
+        ],
+        [
+         20,
+         "4 × 5 = 20",
+         "o"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We decide: which expressions have a value of 24? We circle them.",

@@ -1723,8 +1723,8 @@
   }
   function fillBoxes(S) {
     const d = SHOWN[slideKey(S.root)];
-    // boxes that hold their answer (data-an, written by the lesson)
-    const own = [...S.root.querySelectorAll('.sbox[data-an]')].filter(b => !b.closest('.answer'));
+    // boxes and table cells that hold their answer (data-an, written by the lesson)
+    const own = [...S.root.querySelectorAll('.sbox[data-an], svg [data-cell="1"][data-an]')].filter(b => !b.closest('.answer'));
     own.forEach(b => { if (!b.hasAttribute('data-mg-on')) showSlot(b, b.getAttribute('data-an'), true); b.setAttribute('data-mg-rev', '1'); });
     if (own.length) { S.root.setAttribute('data-mg-red', '1'); S.root.setAttribute('data-mg-rev', '1'); }
     if (!d) return;

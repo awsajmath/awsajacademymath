@@ -181,7 +181,7 @@
    ],
    "see": [
     ["Read the 2 labels: squares and pentagons. Look at the shapes.", {"k": "own"}],
-    ["A square has 4 equal sides. Look at these 2 shapes. Are their 4 sides equal?", {"k": "own", "marks": [["path", "M154.8 61L167.2 61L167.2 121L154.8 121Z", "r"], ["path", "M153 156.1L133.9 197L93 177.9L112.1 137Z", "r"]], "crop": [0, 0, 250, 212]}],
+    ["A square has 4 equal sides. A turned square is still a square. Look at the thin shape. Are its 4 sides equal?", {"k": "own", "marks": [["path", "M154.8 61L167.2 61L167.2 121L154.8 121Z", "r"]], "crop": [0, 0, 250, 212]}],
     ["A pentagon has 5 sides. Count the sides of this one.", {"k": "own", "marks": [["path", "M343 62.5L373 84.3L361.5 119.5L324.5 119.5L313 84.3Z", "b"]], "crop": [254, 0, 250, 212]}],
     ["It has 5 sides. It is in the right group.", {"k": "own", "marks": [["path", "M343 62.5L373 84.3L361.5 119.5L324.5 119.5L313 84.3Z", "b"], ["t", 365.6, 62.9, "1", "b", 20], ["t", 379.6, 105.9, "2", "b", 20], ["t", 343.0, 132.5, "3", "b", 20], ["t", 306.4, 105.9, "4", "b", 20], ["t", 320.4, 62.9, "5", "b", 20]], "crop": [254, 0, 250, 212]}],
     ["Count the sides of the other 2 shapes. Do they both have 5?", {"k": "own", "marks": [["path", "M434 65L449 91L434 117L404 117L389 91L404 65Z", "b"], ["path", "M355.6 141.6L401.8 148.5L411 178.5L374.1 192.4L351 171.6Z", "b"]], "crop": [254, 0, 250, 212]}],

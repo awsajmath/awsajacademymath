@@ -27,5 +27,5 @@
   {"n": 24, "say": "Find 7,398 divided by 6. Start from the left.", "ask": "What do we do with the 1 thousand that is left?", "look_for": {"right": "1,233", "mistake": "Forgets the small exchanged 1s."}},
   {"n": 25, "say": "Find 3,157 divided by 8. There is a remainder.", "ask": "Why do we start with 31?", "look_for": {"right": "394 r 5", "mistake": "Forgets to write the remainder 5."}},
   {"n": 26, "say": "The remainder must be less than the divisor.", "ask": "Can another 3 fit in 5?", "look_for": {"right": "87 r 2. 5 is more than 3, so 1 more group of 3 fits. The remainder must be less than 3.", "mistake": "Agreeing with 86 r 5."}},
-  {"n": 27, "say": "Look at the ones digit. Can you divide with nothing left?", "ask": "Can an odd number be divided by 2 with no remainder?", "look_for": {"right": "352 ÷ 4 = 88 · 534 ÷ 2 = 267. Divide by 2 or by 4. 6 ways work.", "mistake": "Divides by 5 when there is no 0 or 5 in the ones."}}
+  {"n": 27, "say": "Look at the ones digit. Can you divide with nothing left?", "ask": "Can an odd number be divided by 2 with no remainder?", "look_for": {"right": "352 ÷ 4 = 88 · 534 ÷ 2 = 267. Divide by 2 or by 4. 4 ways work: 352 ÷ 4, 532 ÷ 4, 354 ÷ 2, 534 ÷ 2.", "mistake": "Divides by 5 when there is no 0 or 5 in the ones."}}
  ]}

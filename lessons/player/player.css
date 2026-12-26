@@ -573,6 +573,7 @@ body.fill .filllist .fillin.filltight .ylist .jbox{--js:86px!important}
 section:has(.talkf) .bar span::after{content:"\00a0\00b7\00a0 Talk first"}
 .talkf{position:absolute;left:60px;right:60px;bottom:22px;font-family:inherit}
 section:has(.answer:not([hidden])) .talkf{--tfok:9px solid #c62828}
-section.tfone .frame{display:none!important}
+/* the line with the boxes or choices is hidden there, but only when a picture shows the problem: with no picture, or when the line is the problem (.tfinfo), it stays (audit #16, 27 Dec); .tfhide: a tall line that says no more than the directions */
+section.tfone .frame.tfhide,section.tfone:has(.pvis svg,.pvis img,.pvis table,.gside,.vis) .frame:not(.tfinfo){display:none!important}
 /* words beside a grid: choices that do not fit on one line go under each other, never over the grid (audit 26 Dec) */
 #stage .gside .frame:has(.sch, .spick){white-space:normal}

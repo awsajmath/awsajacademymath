@@ -257,7 +257,8 @@
    "and 9 twelfths line up with fourths."
   ],
   "answer": "3, 6 and 9 twelfths. They match 1, 2 and 3 fourths.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/12"]}]], "write": [{"k": "eq", "rows": ["?/12"]}, {"k": "eq", "rows": ["?/12"]}, {"k": "eq", "rows": ["?/12"]}, {"k": "eq", "rows": ["?/12"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/12"]}]], "write": [{"k": "eq", "rows": ["?/12"]}, {"k": "eq", "rows": ["?/12"]}, {"k": "eq", "rows": ["?/12"]}, {"k": "eq", "rows": ["?/12"]}]},
+  "ask": "Some twelfths line up with fourths. Find all of them between 0 and 1. // [3] twelfths , [6] twelfths , [9] twelfths"
  },
  "warm-3": {
   "goal": "We find: 648 + 275.",

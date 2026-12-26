@@ -514,7 +514,7 @@
    "Can you divide with nothing left?",
    "352 ÷ 4 = 88"
   ],
-  "answer": "352 ÷ 4 = 88 · 534 ÷ 2 = 267. Divide by 2 or by 4. 6 ways work.",
+  "answer": "352 ÷ 4 = 88 · 534 ÷ 2 = 267. Divide by 2 or by 4. 4 ways work: 352 ÷ 4, 532 ÷ 4, 354 ÷ 2, 534 ÷ 2.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["??? ÷ 4 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["??? ÷ 4 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["??? ÷ 4 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3?? ÷ 4 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["352 ÷ 4 = 88", "534 ÷ 2 = 267"]}]]}
  }
 }

@@ -516,6 +516,7 @@
    "and 6 eighths line up with fourths."
   ],
   "answer": "2, 4 and 6 eighths line up with fourths. 2 eighths, 4 eighths and 6 eighths.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["0 < ?/8 < 1"]}]], "write": [{"k": "eq", "rows": ["0 < ?/8 < 1"]}, {"k": "eq", "rows": ["0 < ?/8 < 1"]}, {"k": "eq", "rows": ["0 < ?/8 < 1"]}, {"k": "eq", "rows": ["0 < ?/8 < 1"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["0 < ?/8 < 1"]}]], "write": [{"k": "eq", "rows": ["0 < ?/8 < 1"]}, {"k": "eq", "rows": ["0 < ?/8 < 1"]}, {"k": "eq", "rows": ["0 < ?/8 < 1"]}, {"k": "eq", "rows": ["0 < ?/8 < 1"]}]},
+  "ask": "Which eighths are in line with a fourth? Draw 2 lines from 0 to 1. Find all. // [2] eighths , [4] eighths , [6] eighths"
  }
 }
