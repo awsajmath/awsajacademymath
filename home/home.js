@@ -1398,10 +1398,12 @@
   function gInfo(g, D, s) {
     var t = TT(), v = t.view(g, D), A = t.assess(v, D), td = tday();
     var wb = t.week && v.C ? t.week(v) : null, tb = wb ? wb.blocks.find(function (b) { return b.d >= td; }) : null, q = tb ? tb.items[0] || null : null;
+    // no lesson that day: its assessment (test) or a catch-up day (free: the words), and the next lesson with its day (nl)
+    var test = !q && tb ? tb.test || null : null, nl = !q && tb && t.nextLesson ? t.nextLesson(v, tb.d) : null, free = !q && !test ? (tb && t.freeWords ? t.freeWords(v, tb.d) : "No school days this week.") : "";
     // re-audit 20 Dec (R05): the step, the Next line and "step 3 to do" come from home/path.js, the same as My Teaching
     var PI = window.AwsajPath.info(g, v, A, s);
     var ix = q ? v.seq.indexOf(q) : -1, wkItems = tb && wb ? wb.blocks.reduce(function (a, b) { return a.concat(b.items || []); }, []) : [];
-    return { g: g, v: v, A: A, q: q, qday: tb ? tb.d : "", qi: ix, left: PI.left, ended: PI.ended, ckey: PI.ckey, step: PI.step, next: PI.next, due: PI.due, later: PI.later, todo: PI.todo, name: PI.name, wkItems: wkItems, col: t.pathCol ? t.pathCol(v) : g.color };
+    return { g: g, v: v, A: A, q: q, qday: tb ? tb.d : "", test: test, nl: nl, free: free, qi: ix, left: PI.left, ended: PI.ended, ckey: PI.ckey, step: PI.step, next: PI.next, due: PI.due, later: PI.later, todo: PI.todo, name: PI.name, wkItems: wkItems, col: t.pathCol ? t.pathCol(v) : g.color };
   }
 
   // ---------- Your path: 6 joined dots (black done, gold now, pale later)
@@ -1477,7 +1479,7 @@
     var go = function (e) { if (cls || e.target.closest("a,button,input,select,summary,details")) return; openGroup(props.onGo, g.id); };
     var ring = !cls && (I.due || I.ended);
     var mk = cls ? h("button", { type: "button", className: "hm2-black hm2-mkg", "data-act": "makegroups", onClick: function () { openSetup2(3); } }, "Make groups \u203a") : null;
-    return h("article", { className: "hm2-area" + (ring ? " ring" : "") + (cls ? " cls" : ""), "data-hm2-group": cls ? null : g.id, "data-hm2-class": cls ? g.grade : null, onClick: go, style: { "--pc": I.col } },
+    return h("article", { className: "hm2-area" + (ring ? " ring" : "") + (cls ? " cls" : ""), "data-hm2-group": cls ? null : g.id, "data-hm2-class": cls ? g.grade : null, "data-cal-grade": v.iv ? null : g.grade, onClick: go, style: { "--pc": I.col } },
       h("div", { className: "hm2-ah" }, h("b", null, g.name), h("small", null, sub.filter(Boolean).join(" \u00b7 "))),
       h("div", { className: "hm2-ap" }, window.AwsajPath.Card(h, I, { after: mk ? h("div", { className: "hm2-mkw" }, mk) : null })),
       window.AwsajPath.Todo(h, I),
@@ -1485,12 +1487,14 @@
           h("button", { type: "button", className: "hm2-black", "data-act": "checkgroups", onClick: function () { openSetup2(0, "check"); } }, "Check my groups"),
           h("small", null, "Steps 1 to 4 come back."))
         : h("div", { className: "hm2-asec", "data-hm2-today": 1 },
-          h("p", { className: "mono hm2-ak" }, q ? (I.qday === td ? "Today" : "Next") + " \u00b7 " + niceD(I.qday) + (window.AwsajWhen ? " \u00b7 " + AwsajWhen.weekWord(I.qday) : " \u00b7 lesson " + (I.qi + 1) + " of " + v.seq.length) : "Today"),
+          h("p", { className: "mono hm2-ak" }, I.qday ? (I.qday === td ? "Today" : "Next") + " \u00b7 " + niceD(I.qday) + (window.AwsajWhen ? " \u00b7 " + AwsajWhen.weekWord(I.qday) : "") : "Today"),
           q ? h(React.Fragment, null, h("b", { className: "hm2-at", "data-hm2-lesson": 1 }, q.x.title),
               // re-audit 20 Dec (R01): the same numbers as My Teaching, the grade page and the lesson player (home/when.js)
               t.placeOf && window.AwsajWhen ? h("small", { className: "hm2-lline", "data-hm2-lline": 1 }, AwsajWhen.lessonLine(t.placeOf(v, q, I.qday), { noWeek: true, cap: true, inDomain: !v.iv })) : null,
               h("div", { className: "hm2-abtns" }, cl && typeof maRowBtns === "function" ? maRowBtns(cl, ["sheet", "open", "group"]) : null))
-            : h("small", null, v.C ? "No lesson left this week." : "This group's pathway is not set yet.")),
+            : !v.C ? h("small", null, "This group's pathway is not set yet.") : h(React.Fragment, null,
+              I.test ? h("b", { className: "hm2-at", "data-hm2-testday": I.test.key }, I.test.name) : h("small", { "data-hm2-free": 1 }, I.free),
+              I.nl ? h("small", { className: "hm2-lline", "data-hm2-nextl": I.nl.q.key }, "Next lesson " + niceD(I.nl.d) + ": " + I.nl.q.x.title) : null)),
       h("div", { className: "hm2-asec up", "data-hm2-up": 1 },
         h("p", { className: "mono hm2-ak" }, "Upcoming assessment"),
         x ? h("div", { className: "hm2-aup" }, h("span", null, window.AwsajWhen ? AwsajWhen.Tag(h, !!x.req) : null, h("b", null, x.name), " \u00b7 " + niceD(x.date) + (x.date < td ? " (not marked given yet)" : x.date === td ? " (today)" : ""),
@@ -1538,10 +1542,10 @@
   }
   function LessonPop(props) {
     var I = props.I, q = props.q, g = I.g, t = TT(), cls = props.cls, Row = !cls && t.Row;
-    var line = [cls ? "Your class" : g.name, niceD(I.qday), window.AwsajWhen && t.placeOf ? AwsajWhen.lessonLine(t.placeOf(I.v, q, I.qday), { noWeek: true, cap: true, inDomain: !I.v.iv }) : ""].filter(Boolean).join(" \u00b7 ");
+    var day = props.day || I.qday, line = [cls ? "Your class" : g.name, niceD(day), window.AwsajWhen && t.placeOf ? AwsajWhen.lessonLine(t.placeOf(I.v, q, day), { noWeek: true, cap: true, inDomain: !I.v.iv }) : ""].filter(Boolean).join(" \u00b7 ");
     var fresh = !cls && mtGet().groups.find(function (x) { return x.id === g.id; }) || g;   // Taught | Skip shows its new state
     return h(MaGlancePop, { at: props.at, cls: "hm2-lpop", kicker: line, title: q.x.title, onClose: props.onClose },
-      Row ? h(Row, { q: { x: q.x, key: q.key }, g: fresh }) : h(MaLessonRow, { gid: g.grade, st: (q.x.L && q.x.L.st) || { n: q.x.title, g: g.grade }, cl: t.clOf(q.x) }),
+      h("div", { "data-cal-grade": I.v.iv ? null : g.grade }, Row ? h(Row, { q: { x: q.x, key: q.key }, g: fresh }) : h(MaLessonRow, { gid: g.grade, st: (q.x.L && q.x.L.st) || { n: q.x.title, g: g.grade }, cl: t.clOf(q.x) })),
       h("button", { type: "button", className: "hm2-lk", "data-hm2-golesson": q.key, onClick: function () { props.onClose(); goLesson(I, q, props.onGo); } }, "See it in the Lessons list \u203a"));
   }
   // S07 A: an Intervention group's strand in a short name for the small name box on Home ("× ÷ from Grade 2")
@@ -1569,25 +1573,28 @@
         h("button", { type: "button", className: "hm2-lk", "data-act": "opengroups", title: "Each group\u2019s full card: today\u2019s lesson, the next assessment and Your path", onClick: openGroupsView }, cls ? "Open my class \u203a" : "Open Your groups" + (more > 0 ? " (" + props.total + ")" : "") + " \u203a")),
       h("div", { className: "hm2-rcs n" + Is.length }, Is.map(function (I) {
         var g = I.g, q = I.q, x = I.A.up, due = x && x.date <= td, sub = cls ? gradeOf(g.grade).name : I.v.iv ? "Intervention" : gradeOf(g.grade).name;
-        var note = I.ended ? "" : [q && I.qday !== day ? niceD(I.qday) : "", due ? (x.date === td ? "Today: " : "To give: ") + x.name : I.later ? "Strand assessment not given yet" : ""].filter(Boolean).join(" \u00b7 ");
+        // an assessment day: its name on top, once; "Next" is then the next lesson, and the button opens the paper
+        var ad = !cls && !I.ended && I.test && x && I.test.key === x.key, pap = ad && x.files && x.files.paper;
+        var note = I.ended ? "" : [ad ? (x.req ? "Required \u00b7 " : "") + niceD(x.date) + (x.date === td ? " (today)" : "") : (q || I.test) && I.qday !== day ? niceD(I.qday) : "", I.nl && !ad ? "Next lesson " + niceD(I.nl.d) + ": " + I.nl.q.x.title : "", due && !ad ? (x.date === td ? "Today: " : "To give: ") + x.name : I.later ? "Strand assessment not given yet" : ""].filter(Boolean).join(" \u00b7 ");
         // S07 A: Intervention = the strand's short name + the starting grade, on the strand colour; the full words in the hover tip
         var ivs = !cls && I.v.iv && g.strand, from = ivs && g.start ? gradeOf(g.start).name : "", sfull = ivs ? strandNm(props.D, g.strand) : "";
         var tip = ivs ? g.name + " \u00b7 Intervention \u00b7 " + sfull + (from ? ", from " + from : "") : "Open the full card: today's lesson, the next assessment and Your path";
         // S06 A: each row's next assessment (S02: the next REQUIRED one), with its tag, day and Paper
         var xd = niceD(x && x.date) + (x && x.date < td ? " (not marked given yet)" : x && x.date === td ? " (today)" : "");
-        var nx = !cls && !I.ended && x ? h("div", { className: "hm2-rnx", "data-hm2-rnx": g.id, title: "Next assessment: " + (x.req ? "required" : "suggested") + ", " + x.name + " \u00b7 " + xd },
+        var nx = ad ? (I.nl ? h("div", { className: "hm2-rnx one", "data-hm2-rnl": I.nl.q.key, title: "Next lesson " + niceD(I.nl.d) + ": " + I.nl.q.x.title }, "Next: ", h("b", null, I.nl.q.x.title), " \u00b7 " + niceD(I.nl.d)) : null) : !cls && !I.ended && x ? h("div", { className: "hm2-rnx", "data-hm2-rnx": g.id, title: "Next assessment: " + (x.req ? "required" : "suggested") + ", " + x.name + " \u00b7 " + xd },
           h("span", { className: "hm2-rnxk" }, "Next", h("span", { className: "hm2-rnxw" }, " assessment"), ":"),
           window.AwsajWhen ? AwsajWhen.Tag(h, !!x.req) : null, h("span", { className: "hm2-rnxt" }, h("b", null, x.name), h("span", { className: "hm2-rnxs" }, "\u00b7"), h("span", { className: "hm2-rnxd" }, xd)),
           x.files && x.files.paper ? h("a", { className: "hm2-rnxp", href: x.files.paper, target: "_blank", rel: "noreferrer", title: "The paper (PDF) to print" }, Ic("play", 13), "Paper") : null) : null;
         return h("article", { key: g.id, className: "hm2-rc", "data-hm2-rc": g.id, style: { "--pc": I.col } },
           h("button", { type: "button", className: "hm2-rn", title: tip, "aria-label": ivs ? tip + ". Open the full card" : null, onClick: openGroupsView }, h("b", null, cls ? "My class" : g.name),
             ivs ? h("small", { className: "hm2-rstr", "data-hm2-rstr": g.strand }, h("i", null, STRAND_SHORT[g.strand] || sfull), from ? " from " + from : "") : h("small", null, sub)),
-          h("div", { className: "hm2-rl" }, h("b", null, I.ended ? "Unit finished: check my groups" : q ? q.x.title : I.v.C ? "No lesson left this week" : "Pathway not set yet"), note ? h("small", null, note) : null, nx),
+          h("div", { className: "hm2-rl" }, h("b", null, I.ended ? "Unit finished: check my groups" : q ? q.x.title : I.test ? I.test.name : I.v.C ? I.free : "Pathway not set yet"), note ? h("small", null, note) : null, nx),
           I.ended ? h("button", { type: "button", className: "hm2-black", "data-act": "checkgroups", onClick: function () { openSetup2(0, "check"); } }, "Check")
-            : q ? h("button", { type: "button", className: "hm2-black", "data-hm2-lessonbtn": g.id, "data-glance-pop": 1, "aria-haspopup": "dialog", "aria-expanded": !!(pop && pop.I.g.id === g.id), title: "This lesson's PDF, Slides, practice and help",
-              onClick: function (e) { var at = e.currentTarget; ps[1](pop && pop.I.g.id === g.id ? null : { at: at, I: I, q: q }); } }, "Lesson") : null);
+            : pap ? h("a", { className: "hm2-black", "data-hm2-paper": g.id, href: pap, target: "_blank", rel: "noreferrer", title: "The paper (PDF) to print: " + x.name }, "Paper")
+            : q || I.nl ? h("button", { type: "button", className: "hm2-black", "data-hm2-lessonbtn": g.id, "data-glance-pop": 1, "aria-haspopup": "dialog", "aria-expanded": !!(pop && pop.I.g.id === g.id), title: "This lesson's PDF, Slides, practice and help",
+              onClick: function (e) { var at = e.currentTarget; ps[1](pop && pop.I.g.id === g.id ? null : { at: at, I: I, q: q || I.nl.q, day: q ? I.qday : I.nl.d }); } }, q ? "Lesson" : "Next lesson") : null);
       }), cls ? h("button", { type: "button", className: "hm2-rc hm2-radd", "data-act": "makegroups", onClick: function () { openSetup2(props.step); } }, h("b", null, props.step === 3 ? "+ Make groups" : "Continue the set-up \u203a"), h("small", null, "Up to 3 groups, each with its own lessons")) : null),
-      pop ? h(LessonPop, { at: pop.at, I: pop.I, q: pop.q, cls: !!cls, onGo: props.onGo, onClose: close }) : null);
+      pop ? h(LessonPop, { at: pop.at, I: pop.I, q: pop.q, day: pop.day, cls: !!cls, onGo: props.onGo, onClose: close }) : null);
   }
 
   // ---------- both pathways at once, in two cream panels with black heading bars (mockup 03 v4, choice 1)
@@ -1739,7 +1746,7 @@
         h("div", { className: "hm2-card" }, h("div", { className: "hm2-ch" }, "Schedule by", h("span", { className: "hm2-chs" }, "the stop day and test day for each group")),
           h("div", { className: "hm2-cb" }, h("div", { className: "hm2-sched", role: "group", "aria-label": "Schedule by" }, [["grade", "The grade level pathway", "Highly recommended"], ["pathway", "The Intervention pathway itself", ""], ["own", "My own dates", ""]].map(function (o) {
             return h("button", { key: o[0], type: "button", "aria-pressed": f.sched === o[0], "data-hm2-sched": o[0], onClick: function () { set({ sched: o[0] }); } }, h("b", null, o[1]), o[2] ? h("em", { className: "mono" }, o[2]) : null); })),
-            h("p", { className: "hm2-fine" }, "The grade level pathway is highly recommended when any students are on it, because every strand is assessed at each transition. My own dates: set them on the strand page."))));
+            h("p", { className: "hm2-fine" }, "The grade level pathway is highly recommended when any students are on it, because every strand is assessed at each transition. The Intervention pathway itself works when every group is on Intervention: teach each strand until its own weeks end, then give the strand retest. My own dates: set them on the strand page."))));
     } else if (step === 2) {
       var A = window.AwsajAssess, T = D && D.as ? D.as.T || {} : {};
       body = h("div", { className: "hm2-sp two" },
@@ -1907,6 +1914,15 @@
       : CI ? h(GroupsRow, { Is: [], cls: CI, total: 0, D: D, onGo: props.onGo, step: CI.step }) : c && !D ? h("div", { className: "hm2-row wait" }, "Loading your class\u2026") : h(StartRow, { step: s.s2 ? (s.a ? 3 : 2) : 1 });
     return h("section", A, banner, row);
   }
+
+  // a lesson opened from a class's calendar takes that grade with it (?cg=G4), so its title slide shows the class's grade
+  // (lessons/player/seqbar.js titleLine). A support lesson is not on the calendar: it takes none.
+  ["pointerdown", "click"].forEach(function (ev) { document.addEventListener(ev, function (e) {
+    var a = e.target && e.target.closest && e.target.closest("a[href]"), c = a && a.closest("[data-cal-grade]"), m = a && /^(lessons\/[^\/?#]+\/(?:[a-z]+\.html)?)(\?[^#]*)?(#.*)?$/.exec(a.getAttribute("href") || "");
+    if (!c || !m || /^lessons\/(paper|papers|tests|intervention|fluency|player)\//.test(m[1]) || a.closest("[data-support-row]") || /[?&]cg=/.test(m[2] || "")) return;
+    var row = a.closest("[data-std-lesson-row]"); if (row && !row.getAttribute("data-week")) return;   // Standards: a lesson not on this year's calendar
+    a.setAttribute("href", m[1] + (m[2] ? m[2] + "&" : "?") + "cg=" + c.getAttribute("data-cal-grade") + (m[3] || ""));
+  }, true); });
 
   window.AwsajHome = { switchGrade: switchGrade, load: load, save: save, clean: clean, toHash: toHash, fromHash: fromHash, link: link, openSetup: openSetup, useClass: useClass, PaceChip: PaceChip, ClassCard: ClassCard, Today: Today, when: when, gradeWeek: gradeWeek, rungWeek: rungWeek, dayLesson: dayLesson, yearAssessments: yearAssessments, loadQuizzes: loadQuizzes, openCalendar: openCalendar, openParts: openParts, partsLesson: function () { return partsL; }, TeachParts: TeachParts, gradeSeq: gradeSeq, ivSeq: ivSeq, place: place, taughtAt: taughtAt, groupPlan: groupPlan, ownsLessons: true, openSetup2: openSetup2, setupState: sGet, go: function (o) { if (lastGo) lastGo(o); }, STEPS: STEPS, PACES: PACES, ASSESS: ASSESS, GROUPS: GROUPS };
 })();

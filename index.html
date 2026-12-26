@@ -916,9 +916,12 @@ function maBlockTests(pg, grade, track, b, units) {
   const ew = maBlockExam(pg, u);
   if (ew) { const st = ((ew.t || {})[tr] || {}).st || []; let i = st.findIndex(s => s.f === "exam" && s.d === u.dom); if (i < 0) i = st.findIndex(s => s.f === "exam"); if (i >= 0) out.exam = { wk: ew.wk, si: i }; }
   for (const w of pg.weeks || []) {
-    if (!(wn(u.a) <= wn(w.wk) && wn(w.wk) <= wn(u.z) + 1)) continue;
+    // the start assessments can sit on the last days of the week BEFORE the domain's first week (G4 Geometry: W21, lessons from W22)
+    if (!(wn(u.a) - 1 <= wn(w.wk) && wn(w.wk) <= wn(u.z) + 1)) continue;
+    const before = wn(w.wk) < wn(u.a);
     (((w.t || {})[tr] || {}).st || []).forEach((s, si) => {
       if (s.f !== "test" || !s.u || own.indexOf(s.u) < 0) return;
+      if (before && (s.k === "upost" || s.d !== u.dom)) return;
       const key = s.k === "strand" ? "strand:" + (s.sl || "") : s.k === "upre" ? "upre:" + s.u : s.k === "upost" ? "upost:" + s.u : "";
       if (!key) return;
       if (s.k === "upost" || !out[key]) out[key] = { wk: w.wk, si };
@@ -1289,6 +1292,18 @@ function MaSupPop({ at, g, s2, t, onClose }) {
       h("div", { className: "ll-lb ll-lb3" }, ...maRowGroups(cl, maMrBtn(mr, () => setMr(!mr)), null))),
     mr ? h(MaMoreRes, { gid: g, st: { n: t, g }, chain, sl: s2, onClose: () => setMr(false) }) : null);
 }
+// the block a grade is on this week, on one pacing: the block of the next lesson from today, else of the week's last lesson; in a
+// week with no lesson, the domain whose weeks hold it, then the enrichment weeks, then the next block to start. Never back to
+// September because the week is not a domain's (audit 26 Dec: "Go to this week" from 21 March).
+function maNowBlock(grade, pg, units, pace, wk) {
+  if (!units.length) return null;
+  const trk = String(pace || "standard").toLowerCase(), W = (PAC.weekDates || {})[wk] || {}, AWn = window.AwsajWhen, days = AWn ? AWn.daysOf(wk) : [], today = AWn ? AWn.today() : "";
+  const L = []; units.forEach(([c]) => maBlockSteps(pg, c, trk).forEach(r => { if (r.wk === wk) L.push({ c, iso: days[Math.max(0, maStepDay(grade, trk, wk, r.si, W.days || 5))] || "" }); }));
+  L.sort((p, q) => (p.iso < q.iso ? -1 : p.iso > q.iso ? 1 : 0));
+  if (L.length) return (L.find(x => x.iso >= today) || L[L.length - 1]).c;
+  const n = maWn(wk), on = units.filter(([, u]) => maWn(u.a) <= n && n <= maWn(u.z));
+  return (on.find(([, u]) => u.kind !== "enrich") || on[0] || units.find(([, u]) => maWn(u.a) > n) || units[units.length - 1])[0];
+}
 // the grade page: this function works out the data and draws the poster; what is under it (Teach, Quarters, Units, Standards,
 // Assessments: one chart, three rows, Tim 23 Dec) is MaPacing in home/pacing.js
 function MaGradeLessons({ grade, tab, setTab }) {
@@ -1296,9 +1311,9 @@ function MaGradeLessons({ grade, tab, setTab }) {
   const h = React.createElement, pg = PAC.grades[grade.id];
   const units = pg ? maBlocks(pg) : [];
   const wkNow = typeof trkCurrentWeek === "function" ? trkCurrentWeek() : "W01";
-  const cur = (units.find(([b, u]) => u.kind !== "enrich" && maWn(u.a) <= maWn(wkNow) && maWn(wkNow) <= maWn(u.z)) || units[0] || [null])[0];
-  const [sel, setSel] = React.useState(() => { const v = maGet("awsaj_unit_" + grade.id, null); return v && pg && pg.units[v] ? v : cur; });
   const [pace, setPace] = React.useState(() => maGet("awsajAssess:pace", "Standard"));
+  const cur = React.useMemo(() => maNowBlock(grade.id, pg, units, pace, wkNow), [grade.id, pace, wkNow]);
+  const [sel, setSel] = React.useState(() => { const v = maGet("awsaj_unit_" + grade.id, null); return v && pg && pg.units[v] ? v : cur; });
   // the pacing is the class's (home/home.js, My class); the pacing tabs are gone (Tim, 4 Dec, Simplify 10)
   React.useEffect(() => { const f = () => setPace(maGet("awsajAssess:pace", "Standard")); window.addEventListener("awsaj-class", f); return () => window.removeEventListener("awsaj-class", f); }, []);
   const asA = maUseAssess();
@@ -1395,11 +1410,11 @@ function MaGradeLessons({ grade, tab, setTab }) {
   const sNx = nx && nx.u.kind === "domain" ? sAt(bFirst(nxC), bLast(nxC))[0] || null : null;
   const nxD1 = sNx ? sNx.iso : "";
   const cu = plan.blocks[cur], nowU = cu ? (cu.rows.find(r => r.wk === wkNow && !r.other && r.id) || {}).id || (cu.main || []).find(id => { const I = plan.unitInfo[id]; return I && maWn(I.first.wk) <= maWn(wkNow) && maWn(wkNow) <= maWn(I.end.wk); }) : "";
-  const wkD = (maWkDate(wkNow) || "").split(" \u00b7 ")[0];
+  const wkD = (maWkDate(wkNow) || "").split(" \u00b7 ")[0], noNew = !!cu && !plan.order.some(c => plan.blocks[c].rows.some(r => r.wk === wkNow));
   const tabBtn = (k, t) => h("button", { key: k, type: "button", role: "tab", "data-grade-tab": k, "aria-selected": tab === k, onClick: () => setTab && setTab(k) }, t);
   const poster = h("header", { className: "pc-poster", "data-gp-poster": b, style: { "--c": gpCol } },
     h("div", { className: "pc-pl" }, h("h1", null, grade.name, h("span", { className: "serif" }, "pacing guide.")),
-      h("p", { "data-block-summary": b }, h("b", null, "This week, " + wkNow + (wkD ? " (" + wkD + ")" : "") + ":"), " " + (nowU ? UNm(nowU) + " \u00b7 Unit " + (cu.main.indexOf(nowU) + 1) + " of " + cu.main.length + " in " : "") + (cu ? code(cur, cu.u) + " " + cu.u.n : ""))),
+      h("p", { "data-block-summary": b }, h("b", null, "This week, " + wkNow + (wkD ? " (" + wkD + ")" : "") + ":"), " " + (nowU ? UNm(nowU) + " \u00b7 Unit " + (cu.main.indexOf(nowU) + 1) + " of " + cu.main.length + " in " : "") + (cu ? (cu.u.kind === "enrich" ? shortN(cu.u.n) : code(cur, cu.u) + " " + cu.u.n) + (noNew ? ", no new lesson this week" : "") : ""))),
     h("div", { className: "pc-pr aw-dark", "data-gp-countdown": endIso || "" },
       h("b", { className: "big", "data-gp-days": past ? "past" : isToday ? 0 : nLeft }, past ? "\u2713" : isToday ? "0" : nLeft),
       h("div", { className: "tx" }, h("span", { className: "serif" }, past ? (exE ? "Domain assessment given." : "These weeks are done.") : isToday ? (exE ? "Domain assessment today." : "Last lesson day today.") : (nLeft === 1 ? "school day before " : "school days before ") + endWord),
@@ -1407,7 +1422,7 @@ function MaGradeLessons({ grade, tab, setTab }) {
       paceMenu),
     h("div", { className: "pc-tabs" }, h("div", { className: "tl", role: "tablist", "aria-label": "Grade page" }, tabBtn("teach", "Teach"), h("span", { className: "lab", role: "presentation" }, "Plan the year"), [["quarters", "Quarters"], ["units", "Units"], ["std", "Standards"], ["assess", "Assessments"]].map(q => tabBtn(q[0], q[1]))),
       h("div", { className: "r" }, downloads)));
-  return h("div", { id: "maUnits", className: "ll gp pcp", "data-grade-lessons": grade.id, "data-tab": tab }, poster,
+  return h("div", { id: "maUnits", className: "ll gp pcp", "data-grade-lessons": grade.id, "data-cal-grade": grade.id, "data-tab": tab }, poster,
     h(MaPacing, { x: { grade, tab, setTab, sel: b, choose, cur, plan, UN, T, D: asA ? asA.D || {} : {}, WQ: asA ? asA.W || {} : {}, A, asA, pace, YA: gpYA, wkNow, AWn, gpDay, clOf, strandName: sl => strandNm(sl), ckHtml: id => ckOf(id).html,
       daysIn: wk => { const W = (PAC.weekDates || {})[wk]; return (W && W.days) || 5; } } }),
     tab === "teach" ? h(MaGroupPlanner, { key: "gp" + grade.id, grade: grade.id }) : null);
