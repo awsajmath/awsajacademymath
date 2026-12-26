@@ -115,10 +115,11 @@
   /* ---------------- 2. colors */
   // the kit's soft and strong shades of its two part colors, which change together
   const SOFT = { '#e07a1f': ['#fbe3cf', '#ffd8b5', '#ffe3c7'], '#1e8a4c': ['#d8efdf', '#cdeedb', '#d3f1df'] };
-  const WORDS = 'red|blue|green|yellow|orange|purple|pink|brown';
+  const WORDS = 'red|blue|green|yellow|orange|purple|pink|brown', ROLE = new RegExp(`\\b(?:${WORDS})(?= (?:tower|train|cube|block|counter)s?\\b)|(?<=\\bCount the )(?:${WORDS})(?= (?:ones ?)?:)`, 'gi');
   // tool colors [{ c, n, k }] against the slide's: the same numbers -> pairs [from, to]. Two with one number go in order
-  function pair(t, s) {
-    const used = new Set(), P = []; t.forEach(g => { const i = s.findIndex((q, j) => !used.has(j) && q.k === g.k); if (i >= 0) { used.add(i); P.push([g, s[i]]); } });
+  function pair(t, s, said) {
+    // (a color the steps name goes first: "3 are yellow" with 3 blue ones too)
+    const used = new Set(), P = []; t.forEach((g, a) => { const ok = (q, j) => !used.has(j) && q.k === g.k; let i = -1; if (a === t.length - 1) s.forEach((q, j) => { if (ok(q, j) && said.has(q.n) && (i < 0 || said.at(q.n) > said.at(s[i].n))) i = j; }); if (i < 0) i = s.findIndex(ok); if (i >= 0) { used.add(i); P.push([g, s[i]]); } });
     const all = P.length === t.length; if (!P.length || !(all || P.some(([g]) => g.k > 1))) return null;
     return { P, score: P.length * 2 + (all ? 1 : 0) + (P.length === s.length ? 1 : 0), left: t.filter(g => !P.some(p => p[0] === g)) };
   }
@@ -138,6 +139,11 @@
   function learn(ctx, each) {
     ctx.sl = null; paintVars(ctx); const isN = COUNT.test(ctx.def.key), isL = LONG.test(ctx.def.key); if (!isN && !isL) return;
     const S = read(); if (!S) return;
+    // the colors the steps name for the slide's own things ("the yellow ball"), not for the tool's ("the red tower")
+    const text = ((ctx.dplan && ctx.dplan.steps) || []).map(z => String(z.say)).join(' ').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').replace(ROLE, ''), said = new Set((text.toLowerCase().match(new RegExp(`\\b(${WORDS})\\b`, 'g')) || []));
+    said.at = n => text.toLowerCase().lastIndexOf(n);
+    // these tools draw the things the set-up names, in their own colors: they are right, or the set-up is
+    if (said.size && !/^(tenframe|counters|countmat|dotcards|dice|partwhole|partmat|compare)$/.test(ctx.def.key)) return;
     const R = [], take = r => { if (r) R.push(r); };
     // pictures of one kind count like counters of their color: 5 blue birds, 5 blue counters
     const th = things().map(q => ({ c: q.c, n: name(q.c), k: q.n })).filter(q => q.n), P = isN ? [S.disc, S.cube, th].filter(s => s.length) : [];
@@ -146,7 +152,7 @@
     each(() => {
       const v = picOf(ctx), T = v && flat(v); if (!T) return;
       const d = sets(T, 'disc'), q = sets(T, 'cube'), b = bars(T);
-      P.forEach(s => [d, q].forEach(t => { if (!t.length || t.length > 4) return; take(pair(t, s));
+      P.forEach(s => [d, q].forEach(t => { if (!t.length || t.length > 4) return; take(pair(t, s, said));
         // the slide's one color, split into two parts by the tool (5 and 4 of the 9 red dots): both parts are red
         if (t.length === 2 && s.length === 1 && t[0].k + t[1].k === s[0].k) take({ P: t.map(g => [g, s[0]]), score: 4, left: [] }); }));
       if (one) [d, q].forEach(t => { if (t.length === 1) take({ P: [[t[0], one]], score: 1, left: [] }); });
@@ -159,19 +165,21 @@
     // a color of the tool that is not on the slide must not look like one that is
     R[0].left.forEach(g => { if (!seen.has(g.c) && on.includes(g.n)) { const n = ['green', 'yellow', 'orange', 'purple'].find(x => !on.includes(x)); put(g, PAINT[n], n); } });
     if (Object.keys(M).length) ctx.sl = { M, W }; paintVars(ctx);
+    // a moving step draws its own pictures between two draws of the tool: they get the colors before they are seen
+    if (ctx.sl && !ctx._slo && window.MutationObserver) { ctx._slo = new MutationObserver(() => { if (ctx.sl) paint(ctx); }); ctx._slo.observe(ctx.v.box, { childList: true, subtree: true }); }
   }
   // the number boxes in the words (orange and green parts) take the new colors by css (tk.css, .wy-slo and .wy-slg)
   function paintVars(ctx) {
     const M = (ctx.sl || {}).M || {}, r = ctx.root; [['o', '#e07a1f'], ['g', '#1e8a4c']].forEach(([k, h]) => { r.classList.toggle('wy-sl' + k, !!M[h]); if (M[h]) { r.style.setProperty('--sl-' + k, tint(M[h], .68)); r.style.setProperty('--sl-' + k + 'b', M[h]); r.style.setProperty('--sl-' + k + 't', light(M[h]) > .55 ? '#8a6300' : M[h]); } });
   }
   // the tool's words: "the red tower" -> "the pink tower"
-  const words = (ctx, h) => { const W = ctx.sl && ctx.sl.W; return !W || typeof h !== 'string' ? h : h.split(/(<[^>]*>)/).map((x, i) => i % 2 ? x : x.replace(new RegExp(`\\b(${WORDS})\\b`, 'gi'), m => { const w = W[m.toLowerCase()]; return !w ? m : m[0] < 'a' ? w[0].toUpperCase() + w.slice(1) : w; })).join(''); };
+  const words = (ctx, h) => { const W = ctx.sl && ctx.sl.W; return !W || typeof h !== 'string' ? h : h.replace(new RegExp(`(\\bCount the (?:<[^>]*>)*)(${WORDS})\\b(?=(?:<[^>]*>)*(?: ones)?(?:<[^>]*>)* ?:)|\\b(${WORDS})\\b(?=(?:<[^>]*>)* (?:<[^>]*>)*(?:tower|train|cube|block|counter)s?\\b)`, 'gi'), (m, a, b, c) => { const w0 = b || c, w = W[w0.toLowerCase()]; return !w ? m : (a || '') + (w0[0] < 'a' ? w[0].toUpperCase() + w.slice(1) : w); }); };
   // the tool's picture, after each draw
   function paint(ctx) {
     const M = ctx.sl && ctx.sl.M, v = M && picOf(ctx); if (!v) return; const lit = [];
     // read all the colors first, then write them (they may come from an attribute, a style or a css class)
-    const E = [...v.querySelectorAll('rect,circle,ellipse,polygon,polyline,path,line,text,tspan')].filter(e => !e.closest('defs, clipPath, .pw-c.ans, .pw-lab, .pw-arrow, .pw-arrowh')).map(e => { const q = getComputedStyle(e); return [e, hex(q.fill), hex(q.stroke)]; });
-    E.forEach(([e, f, k]) => { const c = M[f]; if (c) { const w = /^(text|tspan)$/.test(e.tagName); e.style.fill = w && light(c) > .55 ? dark(c) : c; if (light(c) > .55 && !w) lit.push(e); if (k && !M[k] && name(k) && name(k) !== 'blue' && k !== f && light(k) < light(f)) e.style.stroke = dark(c); } if (M[k]) e.style.stroke = M[k]; });
+    const E = [...v.querySelectorAll('rect,circle,ellipse,polygon,polyline,path,line,text,tspan')].filter(e => !e._sl && !e.closest('defs, clipPath, .pw-c.ans, .pw-lab, .pw-arrow, .pw-arrowh')).map(e => { const q = getComputedStyle(e); return [e, hex(q.fill), hex(q.stroke)]; });
+    E.forEach(([e, f, k]) => { e._sl = 1; const c = M[f]; if (c) { const w = /^(text|tspan)$/.test(e.tagName); e.style.fill = w && light(c) > .55 ? dark(c) : c; if (light(c) > .55 && !w) lit.push(e); if (k && !M[k] && name(k) && name(k) !== 'blue' && k !== f && light(k) < light(f)) e.style.stroke = dark(c); } if (M[k]) e.style.stroke = M[k]; });
     v.querySelectorAll('text').forEach(t => { if (/\b(?:red|blue|green|yellow|orange|purple|pink|brown)\b/i.test(t.textContent) && !t.querySelector('tspan')) t.textContent = words(ctx, t.textContent); });
     // a white number on a color that is now light is hard to read
     if (lit.length) { const B = E.filter(q => q[1] && !/^(text|tspan)$/.test(q[0].tagName)).map(q => [q[0], q[0].getBoundingClientRect()]); v.querySelectorAll('text').forEach(t => { if (hex(getComputedStyle(t).fill) !== '#ffffff') return; const b = t.getBoundingClientRect(), x = b.left + b.width / 2, y = b.top + b.height / 2; const on = B.filter(([, q]) => x > q.left && x < q.right && y > q.top && y < q.bottom).pop(); if (on && lit.includes(on[0])) { t.style.fill = INK; t.style.stroke = 'none'; } }); }
