@@ -228,20 +228,20 @@
   },
   {
    "n": 26,
-   "say": "You can jump right or left from −3.",
-   "ask": "Where do you land if you jump left?",
-   "look_for": {
-    "right": "The difference between −3 and 3 is 6 · The difference between −3 and −9 is 6. These are the only 2 ways: right 6 or left 6.",
-    "mistake": "Finds only 1 number, to the right."
-   }
-  },
-  {
-   "n": 27,
    "say": "Both numbers are below 0, so count the jumps between them.",
    "ask": "What is the difference between −11 and −7?",
    "look_for": {
     "right": "4",
     "mistake": "Writes 18: adds 11 + 7."
+   }
+  },
+  {
+   "n": 27,
+   "say": "You can jump right or left from −3.",
+   "ask": "Where do you land if you jump left?",
+   "look_for": {
+    "right": "The difference between −3 and 3 is 6 · The difference between −3 and −9 is 6. These are the only 2 ways: right 6 or left 6.",
+    "mistake": "Finds only 1 number, to the right."
    }
   }
  ]

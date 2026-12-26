@@ -228,20 +228,20 @@
   },
   {
    "n": 26,
-   "say": "The shapes look different. The area is the same.",
-   "ask": "Can you move 1 square to make a new shape?",
-   "look_for": {
-    "right": "The 3 shapes are different, and each area is 4. There are 5 different shapes. Squares join side to side.",
-    "mistake": "Turns the same shape and counts it again."
-   }
-  },
-  {
-   "n": 27,
    "say": "Draw 5 squares joined side to side.",
    "ask": "What is the area of your shape?",
    "look_for": {
     "right": "Any 5 whole squares joined side to side.",
     "mistake": "Joins squares at a corner or draws 4 or 6 squares."
+   }
+  },
+  {
+   "n": 27,
+   "say": "The shapes look different. The area is the same.",
+   "ask": "Can you move 1 square to make a new shape?",
+   "look_for": {
+    "right": "The 3 shapes are different, and each area is 4. There are 5 different shapes. Squares join side to side.",
+    "mistake": "Turns the same shape and counts it again."
    }
   }
  ]

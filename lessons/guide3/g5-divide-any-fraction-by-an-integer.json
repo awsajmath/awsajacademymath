@@ -25,6 +25,6 @@
   {"n": 22, "say": "Check each one.", "ask": "Is 1/6 ÷ 2 = 1/3?", "look_for": {"right": "True. True. False ( 1/12 ).", "mistake": "Saying true by halving the denominator."}},
   {"n": 23, "say": "Work backward from the answer.", "ask": "What fraction ÷ 3 makes 1/12?", "look_for": {"right": "1/4 (or 3/12 ). 3.", "mistake": "Writes 1/36: divides 1/12 by 3 again instead of multiplying back."}},
   {"n": 24, "say": "Let's check Eman's reason with the size of the parts.", "ask": "Is Eman right?", "look_for": {"right": "No. 3/7 ÷ 2 = 3/14 . The parts are smaller, so the answer is smaller.", "mistake": "Agreeing because 14 > 7."}},
-  {"n": 25, "say": "Put the smaller number on top. Divide by the last card.", "ask": "If you split every fourth into 5, what are the new parts?", "look_for": {"right": "3/4 ÷ 5 = 3/20 · 3/5 ÷ 4 = 3/20 · 4/5 ÷ 3 = 4/15. 2 of the answers are the same: 3 twentieths.", "mistake": "Multiplies the top number too: 15 twentieths."}},
-  {"n": 26, "say": "Split every third into 3.", "ask": "What fraction does each child get?", "look_for": {"right": "2/9", "mistake": "Writes 2/1: divides the bottom 3 by 3 instead of splitting every part."}}
+  {"n": 25, "say": "Split every third into 3.", "ask": "What fraction does each child get?", "look_for": {"right": "2/9", "mistake": "Writes 2/1: divides the bottom 3 by 3 instead of splitting every part."}},
+  {"n": 26, "say": "Put the smaller number on top. Divide by the last card.", "ask": "If you split every fourth into 5, what are the new parts?", "look_for": {"right": "3/4 ÷ 5 = 3/20 · 3/5 ÷ 4 = 3/20 · 4/5 ÷ 3 = 4/15. 2 of the answers are the same: 3 twentieths.", "mistake": "Multiplies the top number too: 15 twentieths."}}
  ]}

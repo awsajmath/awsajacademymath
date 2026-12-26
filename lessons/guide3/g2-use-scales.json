@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Pick how many intervals you want.",
-   "ask": "How many intervals did you make?",
-   "look_for": {
-    "right": "200 ÷ 4 = 50 · 200 ÷ 10 = 20. 2 intervals of 100 or 5 intervals of 40 work too.",
-    "mistake": "Counts the marks, not the intervals."
-   }
-  },
-  {
-   "n": 26,
    "say": "The end number is 200.",
    "ask": "What number does the arrow point to?",
    "look_for": {
     "right": "120",
     "mistake": "Writes 60: uses 100 as the end."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Pick how many intervals you want.",
+   "ask": "How many intervals did you make?",
+   "look_for": {
+    "right": "200 ÷ 4 = 50 · 200 ÷ 10 = 20. 2 intervals of 100 or 5 intervals of 40 work too.",
+    "mistake": "Counts the marks, not the intervals."
    }
   }
  ]
