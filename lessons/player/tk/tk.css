@@ -605,6 +605,8 @@ html .wyt.dmstack.wy-side .wy-sg .wy-cv { min-width: 0; }
 .dm-n { flex: none; width: 44px; height: 44px; border-radius: 50%; background: var(--dm-blue); color: #fff; display: grid; place-items: center; font: 700 22px var(--ui); }
 .dm-card.ans .dm-n, .dm-all .ans .dm-n { background: var(--dm-gb); }
 .dm-y, .dm-o, .dm-g, .dm-p, .dm-a { border-radius: 8px; padding: 0 6px; white-space: nowrap; }
+/* a fraction in a colored box: the box goes all the way around it */
+.wyt .dm-t :is(.dm-a, .dm-y, .dm-o, .dm-g, .dm-p):has(.fr) { display: inline-block; padding-block: 2px; line-height: 1; vertical-align: middle; }
 .dm-y { background: var(--dm-y); border: 2px solid var(--dm-yb); color: #1d2733; }
 .dm-o { background: var(--dm-o); border: 2px solid var(--dm-ob); color: #1d2733; }
 .dm-g { background: var(--dm-g); border: 2px solid var(--dm-gb); color: #1d2733; }

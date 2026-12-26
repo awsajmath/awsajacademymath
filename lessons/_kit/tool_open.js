@@ -29,9 +29,9 @@ async function readProblem(q) {
   const o = { q, label: it.label, at: cp && cp.key, text: TK.textOf(el), words: TK.textOf(el, false, true), key, tools: [] };
   if (!row || row.dataset.src === 'tools') return Object.assign(o, { norow: 1 });
   o.mark = P.rowMark(row.dataset.best || '');
-  if (window.awsajSame && await window.awsajSame(q, o.words, o.key, o.mark)) return Object.assign(o, { same: 1 });
+  if (window.awsajSame && await window.awsajSame(q, o.words, o.key, o.mark, o.label)) return Object.assign(o, { same: 1 });
   const words = h => {
-    const d = document.createElement('div'); d.innerHTML = String(h || ''); d.querySelectorAll('svg, style').forEach(x => x.remove());
+    const d = document.createElement('div'); d.innerHTML = String(h || ''); d.querySelectorAll('svg, style').forEach(x => x.remove()); d.querySelectorAll('br').forEach(x => x.replaceWith(' '));
     d.querySelectorAll('.fr, .frac, .sfrac').forEach(f => { const c = [...f.children].map(x => x.textContent.trim()).filter(Boolean); if (c.length >= 2) f.textContent = ' ' + c[0] + '/' + c[c.length - 1] + ' '; });
     d.querySelectorAll('span, b, p, div').forEach(x => x.after(' '));
     return d.textContent.replace(/\s+/g, ' ').trim();
@@ -58,7 +58,8 @@ async function readProblem(q) {
 }
 
 // lessons -> each(slug, { problems, errors } or { fail }) as they are done; stop() true ends early
-// same(slug, { q, words, key, said, mark }) true: this problem was checked before and is unchanged, its tools are not played again
+// why(slug, text): each part a tool could not work (tool_fix.js --why)
+// same(slug, { q, label, words, key, said, mark }) true: this problem was checked before and is unchanged, its tools are not played again
 async function openLessons(slugs, each, opt = {}) {
   const { chromium } = require('playwright'), srv = await serve(), b = await chromium.launch(), Q = slugs.slice();
   const one = async () => {
@@ -69,6 +70,10 @@ async function openLessons(slugs, each, opt = {}) {
         try {
           const p = await x.newPage(); p.setDefaultTimeout(60000); p.on('pageerror', e => errors.push(String(e).slice(0, 160)));
           await p.addInitScript(() => { window.AWSAJ_ASK_OFF = true; });
+          if (opt.why) {
+            p.on('console', m => { if (m.text().startsWith('WHY ')) opt.why(slug, m.text().slice(4)); });
+            await p.route(/\/tk\/tk\.js/, r => r.fulfill({ contentType: 'text/javascript', body: fs.readFileSync(path.join(ROOT, 'lessons/player/tk/tk.js'), 'utf8').replace("      if (!r) return null;\n      o.c", `      if (!r) { const T = (o.set || []).concat([as, raw, {}]).map(c => { const q = planIn(ctx, o, Object.assign({ k: ctx.key }, c)); return q ? [planHas(q.p, o) ? '' : 'a number is missing', o.own || planTrue(q.p) ? '' : 'a sum is false', planForm(q.p, o) ? '' : 'a decimal in a fraction part', planShows(q.p, o) ? '' : 'another sum'].filter(Boolean).join(', ') + ': ' + planText(q.p).slice(0, 300) : 'no plan'; }); console.log('WHY ' + probKey() + ' ' + ctx.key + ' part "' + o.x + '" needs ' + o.n.concat(o.v) + '\\n      ' + [...new Set(T)].join('\\n      ')); return null; }\n      o.c`) }));
+          }
           await p.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.abort());
           // parts of the player that have no say in a tool, and take a third of the time
           await p.route(/\/player\/(?:guide3|coach|simplebar|panelfb|tips|stationtimer|partbar|seqbar|looks|framefix|fullscreen-link)\.js/, r => r.fulfill({ status: 200, contentType: 'text/javascript', body: '' }));
@@ -88,7 +93,7 @@ async function openLessons(slugs, each, opt = {}) {
           });
           const keys = await p.evaluate(() => [...new Set((typeof AwsajNav.toc === 'function' ? AwsajNav.toc() : AwsajNav.toc).flatMap(t => t.items).filter(i => i.key && i.slide != null).map(i => i.key))]);
           const problems = [], says = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons', 'steps-write', slug + '.json'), 'utf8')); } catch (e) { return {}; } })();
-          if (opt.same) await p.exposeFunction('awsajSame', (q, words, key, mark) => !!opt.same(slug, { q, words, key, said: (says[q] && says[q].answer) || '', mark }));
+          if (opt.same) await p.exposeFunction('awsajSame', (q, words, key, mark, label) => !!opt.same(slug, { q, label, words, key, said: (says[q] && says[q].answer) || '', mark }));
           for (const q of keys) { const r = await p.evaluate(readProblem, q); if (!r) continue; r.said = (says[q] && says[q].answer) || ''; problems.push(r); }
           res = { problems, errors };
         } catch (e) { res = { fail: String(e).slice(0, 200), errors }; }

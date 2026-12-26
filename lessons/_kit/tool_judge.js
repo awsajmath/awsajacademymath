@@ -56,6 +56,14 @@ function judge(p, tool) {
   // riyals and dirhams: QR 4 and 35 dh may be said as 435 dh, and hours and minutes as minutes
   const pair = (x, y) => has(N, x * 100 + y) || has(N, x + y / 100) || has(N, x * 60 + y) || has(N, x * 12 + y) || has(N, x * 1000 + y);
   let core = key0.replace(/\([^()]*\)/g, ' ').replace(/^\s*[a-e]\)\s*/i, '').replace(/\b(?:e\.g\.|for example,?|any|such as)\b.*$/i, ' ').replace(/\s+/g, ' ').trim();
+  // where a mark stands ("40: the 4th mark after 0", "61: 1 mark after 60") is a tip for the teacher, and "The next 2 numbers are" counts them
+  core = core.replace(/(?:the )?\d+(?:st|nd|rd|th) mark(?: (?:after|before) \d+)?|\b\d+ marks? (?:after|before) \d+/gi, ' ').replace(/\b(next|last|first|missing) \d (numbers|times|terms)\b/gi, '$1 $2').replace(/(\d tens?(?: and)?) 0 ones/g, '$1').replace(/\s+/g, ' ').trim();
+  // "How many?  2 tens and 8 ones is 28": the 28 is asked for, unless the problem talks about tens
+  if (!/\btens?\b/i.test(p.words || p.text || '')) core = core.replace(/^\d+ tens?(?: and \d+ ones?)? (?:is|are|make) (?=\d+\.?$)/i, '');
+  // "the 3rd coin (1 dh)": which one it is, not a number to say
+  core = core.replace(/\b(the )\d+(?:st|nd|rd|th) (?=[a-z])/gi, '$1');
+  // half past 10 is 10:30
+  { const h = core.match(/^half past (\d+); \1:30\.?$/i); if (h) core = 'half past ' + h[1]; }
   // the jumps on the way ("−20 to 508 · −40 to 468 · 468"): the answer is the last number
   if (/^(?:[+−]\d[\d,]* to \d[\d,]* · )+\d[\d,]*$/.test(core)) core = core.split(' · ').pop();
   // "33. 7 + 6 = 13: write 3 ones ...": the answer is said first, the rest explains it
@@ -64,7 +72,7 @@ function judge(p, tool) {
   if (/\bdraw\b/i.test(p.words || p.text || '')) core = core.replace(/^((?:QR \d+)?(?: and )?(?:\d+ dh)?): .*\+.*$/, '$1').replace(/^(\d+:\d\d)\. (?:Short|Long) hand.*$/i, '$1').replace(/\bbar from 0 to\b/i, 'bar to');
   // "9 ones, 0 tenths and 4 hundredths": an empty place need not be said when the whole number is
   if (/\b0 (?:ones|tens|hundreds|tenths|hundredths)\b/.test(core) && given.length === 1 && has(E, given[0])) core = core.replace(/\b0 (?:ones|tens|hundreds|tenths|hundredths)\b,?/g, ' ');
-  const open = /\b(?:e\.g\.|for example|any |such as|answers? (?:may|can|will)|sample|more than one (?:answer|way)|one way:)/i.test(key0), v = key0.match(VERDICT);
+  const open = /\b(?:e\.g\.|for example|any |such as|answers? (?:may|can|will)|sample|more than one (?:answer|way)|one way:)/i.test(key0) || /\bfind (?:\d|two|three) (?:different |more )?(?:ways|numbers|totals|amounts|answers|pairs)\b/i.test(p.words || p.text || '') || /^check:|\balso works?\b|\bdo(?:es)? not (?:work|fit|count)\b/i.test(key0), v = key0.match(VERDICT);
   // what each sum of the key comes to
   const sums = [...core.replace(/(\d),(?=\d{3}\b)/g, '$1').matchAll(/[+−×÷*x][^=.;·]*?=\s*(?:QR\s*)?((?:\d+ )?\d+\/\d+|\d+(?:\.\d+)?)(?![\d/]|\s*[+−×÷])/g)].map(m => asked(m[1])[0]);
   const say = L => [...new Set(L)].map(x => String(+x.toFixed(4))).join(', ');
@@ -88,15 +96,19 @@ function judge(p, tool) {
     const L = asked(key0); return !L.length || L.some(x => has(E, x) && !has(given, x)) || content(key0).some(w => content(ends).includes(w) && !/^\d/.test(w)) && !L.length ? { is: 'fits', why: '' } : { is: 'read', why: 'the answer is open: any right answer' };
   }
   if (/\bor\b/.test(core) && /\d/.test(core)) {
-    const ways = core.split(/\bor\b/).map(x => asked(x).filter(n => !has(given, n))).filter(x => x.length); if (ways.some(w => w.every(x => has(N, x)))) return { is: 'fits', why: '' };
+    // "8 × 2, 2 × 8, 4 × 4, 16 × 1 or 1 × 16": one of them is enough
+    const each = core.split(/\bor\b|,/).map(x => x.trim()).filter(Boolean), ways = (each.length > 2 && each.every(x => /\d [+−×÷] \d/.test(x)) ? each : core.split(/\bor\b/)).map(x => asked(x).filter(n => !has(given, n))).filter(x => x.length); if (ways.some(w => w.every(x => has(N, x)))) return { is: 'fits', why: '' };
   }
   const range = key0.match(/accept(?:s|ed)?[^\d]*([\d,.]*\d) ?(?:to|−|-) ?([\d,.]*\d)/i);
   if (range && E.some(x => x >= asked(range[1])[0] && x <= asked(range[2])[0])) return { is: 'fits', why: '' };
   const units = /\b(?:kg|g|km|m|cm|mm|L|mL)\b/.test(core), hasU = x => has(N, x) || (units && [10, 100, 1000].some(u => has(N, x * u) || has(N, x / u)));
-  const sign = [...core.matchAll(/((?:\d+ )?\d+\/\d+|\d[\d,]*(?:\.\d+)?)\s*(?:kg|g|km|m|cm|mm|L|mL|dh)?\s*([<>])\s*((?:\d+ )?\d+\/\d+|\d[\d,]*(?:\.\d+)?)/g)];
+  const EX = '((?:\\d+ )?\\d+/\\d+|\\d[\\d,]*(?:\\.\\d+)?(?: [+−×÷] \\d[\\d,]*(?:\\.\\d+)?)*)', sign = [...core.matchAll(new RegExp(EX + '\\s*(?:kg|g|km|m|cm|mm|L|mL|dh)?\\s*([<>])\\s*' + EX, 'g'))];
+  // "3 + 6 > 7 + 1" may be compared as 9 > 8
+  const worth = t => { const q = t.replace(/,/g, '').split(/ ([+−×÷]) /), o = [+q[0]]; for (let i = 1; i < q.length; i += 2) { const n = +q[i + 1]; if (q[i] === '×') o[o.length - 1] *= n; else if (q[i] === '÷') o[o.length - 1] /= n; else o.push(q[i] === '+' ? n : -n); } return o.reduce((x, y) => x + y, 0); };
+  const hasX = t => (/ [+−×÷] /.test(t) ? has(N, worth(t)) || asked(t).every(x => has(N, x)) : hasU(asked(t)[0]));
   let need = sums.length ? sums : asked(core), fresh = need.filter(x => !has(given, x)); if (fresh.length) need = fresh;
   if (sign.length && !sums.length) {
-    const w = sign.filter(m => !(hasU(asked(m[1])[0]) && hasU(asked(m[3])[0])));
+    const w = sign.filter(m => !(hasX(m[1]) && hasX(m[3])));
     if (w.length) return { is: 'off', why: 'never compares ' + w.map(m => m[1] + ' and ' + m[3]).join(' · ') };
     return /[<>]|greater|less|more|fewer|smaller|bigger|longer|shorter|heavier|lighter|least|most/i.test(ends) ? { is: 'fits', why: '' } : { is: 'read', why: 'does not compare at the end' };
   }
