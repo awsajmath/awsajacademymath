@@ -3405,6 +3405,7 @@
     [/^Number Fluency/, ['Facts too hard or too easy', 'Timer problem', 'Wrong answer', 'Print problem', 'Screen too busy']]];
   function fbBad(s) {
     // a slide with Arabic on it: no Arabic reader checks it first, corrections come through this box (Tim, 26 Dec)
+    if (s === 'problem' && document.querySelector(fb && fb.where.view === 'sheet' ? '.wp-pdf' : '#stage section.on .wp-bs')) return ['Arabic is wrong'].concat(FB_TAGS.problem);   // a word problem with Arabic (wordproblem.js)
     if (s === 'slide' && fb && fb.where.view !== 'sheet' && document.querySelector('#stage section.on [lang="ar"]')) return ['Arabic is wrong'].concat(FB_TAGS.slide);
     if (s === 'general' && fb && fb.part) { const m = FB_PART_TAGS.find(x => x[0].test(fb.part)); if (m) return m[1].concat(['Other']); }
     return FB_TAGS[s] || FB_TAGS.general;
@@ -3708,6 +3709,8 @@
   if (PLAYER_DIR && !window.AwsajTensFirst) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'tensfirst.js'; document.body.appendChild(sc); }
   // Hear it: a sound button beside each key word, English and Arabic (hearit.js, Tim 25 Dec)
   if (PLAYER_DIR && !window.AwsajHear) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'hearit.js'; document.body.appendChild(sc); }
+  // Word problems: English and Arabic buttons (wordproblem.js, Tim 26 Dec)
+  if (PLAYER_DIR && !window.AwsajWordProblem) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'wordproblem.js'; document.body.appendChild(sc); }
   // the key words on a slide are highlighted and open their word card (wordcards.js, Tim 25 Dec)
   if (PLAYER_DIR && !window.AwsajWords) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'wordcards.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'wordcards.js'; document.body.appendChild(sc); }
