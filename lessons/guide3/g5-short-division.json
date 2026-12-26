@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "Start with the greatest place and carry what is left to the next place.",
+   "say": "Start with the greatest place and exchange what is left for the next place.",
    "ask": "What is the divisor in 5,291 ÷ 4?",
    "look_for": {
     "right": "4",

@@ -21,10 +21,10 @@
   {
    "id": "G1_Find_a_quarter-exit-1",
    "n": 1,
-   "prompt": "Share 24 into 4 equal groups. Find a quarter of 24.",
+   "prompt": "Share 24 into 4 equal groups. Find a fourth of 24.",
    "kind": "number",
    "answer_line": "1/4 of 24 = ___",
-   "read_aloud": "Say: \"Share 24 into 4 equal groups. Find a quarter of 24.\" Point to the picture.",
+   "read_aloud": "Say: \"Share 24 into 4 equal groups. Find a fourth of 24.\" Point to the picture.",
    "ccss": "1.G.A.3",
    "source_lesson": {
     "title": "Find a quarter",

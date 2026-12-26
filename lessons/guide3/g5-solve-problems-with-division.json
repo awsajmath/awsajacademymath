@@ -178,7 +178,7 @@
    "ask": "What is 68 ÷ 4?",
    "look_for": {
     "right": "200; 17; 217",
-    "mistake": "Writing 2,017: writes 200 and 17 side by side."
+    "mistake": "Writes 2,017: does not add 200 + 17."
    }
   },
   {

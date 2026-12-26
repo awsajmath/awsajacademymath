@@ -25,7 +25,7 @@
    "ask": "What is 8,113 + 3,926?",
    "look_for": {
     "right": "1: 63 · 2: 300 · 3: 12,039 · 4: 4",
-    "mistake": "Forgetting to carry: 11,039."
+    "mistake": "Forgetting to exchange: 11,039."
    }
   },
   {

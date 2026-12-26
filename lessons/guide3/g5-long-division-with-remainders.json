@@ -16,7 +16,7 @@
    "ask": "What is 936 ÷ 4?",
    "look_for": {
     "right": "1: 108 · 2: 234 · 3: 40,000 · 4: 38 cm",
-    "mistake": "Writes 231 r 2: forgets to carry the 1 from 13 ÷ 4 into the ones."
+    "mistake": "Writes 231 r 2: forgets to exchange the 1 ten left from 13 ÷ 4."
    }
   },
   {

@@ -25,7 +25,7 @@
    "ask": "What is 2,346 + 5,879?",
    "look_for": {
     "right": "1: 84 · 2: kg · 3: 7 eighths · 4: 8,225",
-    "mistake": "Forgetting to carry: 7,115."
+    "mistake": "Forgetting to exchange: 7,115."
    }
   },
   {

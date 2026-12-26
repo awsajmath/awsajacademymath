@@ -187,7 +187,7 @@
    "ask": "What type of angle is 122°?",
    "look_for": {
     "right": "obtuse",
-    "mistake": "Writes 140 for 2: reads the outer scale, not the one that starts at 0."
+    "mistake": "Circles acute: mixes up acute and obtuse."
    }
   },
   {

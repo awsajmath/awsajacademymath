@@ -18,7 +18,7 @@
   {"n": 16, "say": "Now try this one on your own.", "ask": "What part repeats?", "look_for": {"right": "B (square)", "mistake": "Picks the last shape again."}},
   {"n": 17, "say": "Now try this one on your own.", "ask": "What comes before the gap?", "look_for": {"right": "A (triangle, circle)", "mistake": "Puts the 2 shapes in the wrong order."}},
   {"n": 18, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: blue circle, yellow circle · 2: square · 3: B (square) · 4: A (triangle, circle)", "mistake": "Box 1: draws 2 blue circles, misses the color change."}},
-  {"n": 19, "say": "Show me what you learned today.", "ask": "Can you draw the next 2 shapes?", "look_for": {"right": "circle, circle", "mistake": "Box 1: draws a square, thinks 1 circle comes before each square."}},
+  {"n": 19, "say": "Show me what you learned today.", "ask": "Can you draw the next 2 shapes?", "look_for": {"right": "circle, circle", "mistake": "Draws circle, square: thinks 1 circle comes before each square."}},
   {"n": 20, "say": "Now try this one on your own.", "ask": "What comes after the rectangle?", "look_for": {"right": "triangle, circle, rectangle, triangle, circle, rectangle", "mistake": "Does not start again with the triangle."}},
   {"n": 21, "say": "Now try this one on your own.", "ask": "What part repeats?", "look_for": {"right": "cylinder", "mistake": "Picks the last shape again."}},
   {"n": 22, "say": "Now try this one on your own.", "ask": "What part repeats?", "look_for": {"right": "circle, circle, square, circle, circle, square", "mistake": "Draws only 1 circle before the square."}},

@@ -16,7 +16,7 @@
    "ask": "What is 36 × 4?",
    "look_for": {
     "right": "1: 144 · 2: 3 fifths · 3: 90 · 4: 7",
-    "mistake": "Writing 124 by forgetting to carry."
+    "mistake": "Writing 124 by forgetting to exchange."
    }
   },
   {

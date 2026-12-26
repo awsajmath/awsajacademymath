@@ -25,7 +25,7 @@
    "ask": "What is 3,600 + 2,750?",
    "look_for": {
     "right": "1: 56 · 2: 8 · 3: 50 · 4: 6,350",
-    "mistake": "Writing 5,350 by forgetting to carry."
+    "mistake": "Writing 5,350 by forgetting to exchange."
    }
   },
   {
