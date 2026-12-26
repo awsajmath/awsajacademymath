@@ -201,20 +201,20 @@
   },
   {
    "n": 23,
-   "say": "1 tenth, 3 tenths and 6 tenths make 10 tenths.",
-   "ask": "How many tenths do the 3 numbers make?",
-   "look_for": {
-    "right": "0.1 + 0.3 + 0.6 = 1 · 0.2 + 0.3 + 0.5 = 1. Also 0.1, 0.2, 0.7 and 0.1, 0.4, 0.5.",
-    "mistake": "Uses the same decimal 2 times."
-   }
-  },
-  {
-   "n": 24,
    "say": "Tamim says 0.9 + 0.1 = 0.10.",
    "ask": "Is Tamim correct?",
    "look_for": {
     "right": "No: 10 tenths = 1 whole, so 0.9 + 0.1 = 1.",
     "mistake": "Says yes: writes 10 tenths as 0.10."
+   }
+  },
+  {
+   "n": 24,
+   "say": "1 tenth, 3 tenths and 6 tenths make 10 tenths.",
+   "ask": "How many tenths do the 3 numbers make?",
+   "look_for": {
+    "right": "0.1 + 0.3 + 0.6 = 1 · 0.2 + 0.3 + 0.5 = 1. Also 0.1, 0.2, 0.7 and 0.1, 0.4, 0.5.",
+    "mistake": "Uses the same decimal 2 times."
    }
   }
  ]

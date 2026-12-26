@@ -183,15 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Put the cubes in pairs and look at the end.",
-   "ask": "Is 18 odd or even?",
-   "look_for": {
-    "right": "Even: flat end, every cube has a partner. 18 = 9 + 9",
-    "mistake": "Writes 18 = 10 + 8: splits into tens and ones, not 2 equal parts."
-   }
-  },
-  {
-   "n": 22,
    "say": "Make pairs and look for one left over.",
    "ask": "Is 9 odd or even?",
    "look_for": {
@@ -200,7 +191,25 @@
    }
   },
   {
+   "n": 22,
+   "say": "Split 18 into 2 equal groups.",
+   "ask": "What is the doubles fact for 18?",
+   "look_for": {
+    "right": "18 = 9 + 9",
+    "mistake": "Writes 18 = 10 + 8: splits into tens and ones, not 2 equal parts."
+   }
+  },
+  {
    "n": 23,
+   "say": "Put the cubes in pairs and look at the end.",
+   "ask": "Is 18 odd or even?",
+   "look_for": {
+    "right": "Even: flat end, every cube has a partner. 18 = 9 + 9",
+    "mistake": "Writes 18 = 10 + 8: splits into tens and ones, not 2 equal parts."
+   }
+  },
+  {
+   "n": 24,
    "say": "Even numbers end in 0, 2, 4, 6 or 8.",
    "ask": "Which numbers are even?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Share 10 into 2 equal lines.",
    "ask": "How many children are in each line?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "An even number has 2 equal parts.",
    "ask": "Can you make 2 equal parts?",
    "look_for": {
     "right": "14 = 7 + 7 · 16 = 8 + 8 · 20 = 10 + 10. 18 = 9 + 9 works too.",
     "mistake": "Uses parts that are not equal: 15 = 7 + 8."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Split 18 into 2 equal groups.",
-   "ask": "What is the doubles fact for 18?",
-   "look_for": {
-    "right": "18 = 9 + 9",
-    "mistake": "Writes 18 = 10 + 8: splits into tens and ones, not 2 equal parts."
    }
   }
  ]

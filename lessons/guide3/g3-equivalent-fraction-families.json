@@ -183,15 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Yousef says 3/6 is equal to 3/4.",
-   "ask": "Are sixths and fourths the same size?",
-   "look_for": {
-    "right": "No, the shaded amounts are different: 3/6 is less than 3/4.",
-    "mistake": "Says yes: both have 3 parts shaded."
-   }
-  },
-  {
-   "n": 22,
    "say": "Shade the eighths under the shaded half.",
    "ask": "How many eighths make 1 half?",
    "look_for": {
@@ -200,12 +191,21 @@
    }
   },
   {
-   "n": 23,
+   "n": 22,
    "say": "Shade the eighths under the shaded fourth.",
    "ask": "How many eighths make 1 fourth?",
    "look_for": {
     "right": "2/8",
     "mistake": "Writes 1/8: shades only 1 small part."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Yousef says 3/6 is equal to 3/4.",
+   "ask": "Are sixths and fourths the same size?",
+   "look_for": {
+    "right": "No, the shaded amounts are different: 3/6 is less than 3/4.",
+    "mistake": "Says yes: both have 3 parts shaded."
    }
   },
   {

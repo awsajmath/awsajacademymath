@@ -183,33 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Let's check Khadija.",
-   "ask": "Is Khadija right?",
-   "look_for": {
-    "right": "False. Tuesday comes before Wednesday.",
-    "mistake": "Says True: mixes up before and after."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Let's find all the school days.",
-   "ask": "Which days are school days?",
-   "look_for": {
-    "right": "Sunday, Tuesday, Thursday",
-    "mistake": "Circles Friday too: Friday is a weekend day."
-   }
-  },
-  {
-   "n": 23,
-   "say": "The blue days are school days. Circle 2 together.",
-   "ask": "Which day comes after your day?",
-   "look_for": {
-    "right": "Monday and Tuesday are right. Sun and Mon, Tue and Wed, Wed and Thu also work.",
-    "mistake": "Circles Thursday and Friday. Friday is not a school day."
-   }
-  },
-  {
-   "n": 24,
    "say": "Now try this one on your own.",
    "ask": "On which 2 days is there no school?",
    "look_for": {
@@ -218,7 +191,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 22,
    "say": "Let's count the days. Start on Wednesday.",
    "ask": "How many days are in 1 week?",
    "look_for": {
@@ -227,12 +200,39 @@
    }
   },
   {
-   "n": 26,
+   "n": 23,
+   "say": "Let's check Khadija.",
+   "ask": "Is Khadija right?",
+   "look_for": {
+    "right": "False. Tuesday comes before Wednesday.",
+    "mistake": "Says True: mixes up before and after."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Let's find all the school days.",
+   "ask": "Which days are school days?",
+   "look_for": {
+    "right": "Sunday, Tuesday, Thursday",
+    "mistake": "Circles Friday too: Friday is a weekend day."
+   }
+  },
+  {
+   "n": 25,
    "say": "Let's check Badr.",
    "ask": "Is Badr right?",
    "look_for": {
     "right": "False. Saturday comes before Sunday.",
     "mistake": "Says True: thinks no day comes before the first day of the week."
+   }
+  },
+  {
+   "n": 26,
+   "say": "The blue days are school days. Circle 2 together.",
+   "ask": "Which day comes after your day?",
+   "look_for": {
+    "right": "Monday and Tuesday are right. Sun and Mon, Tue and Wed, Wed and Thu also work.",
+    "mistake": "Circles Thursday and Friday. Friday is not a school day."
    }
   },
   {

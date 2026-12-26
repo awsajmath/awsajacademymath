@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "Try QR 10 with each other note first.",
-   "ask": "Which 2 notes did you not try yet?",
-   "look_for": {
-    "right": "QR 15, QR 11, QR 10 and QR 6. 4 totals.",
-    "mistake": "Misses QR 5 and QR 5. That makes QR 10."
-   }
-  },
-  {
-   "n": 25,
    "say": "There is more than one way to make QR 10.",
    "ask": "What is QR 5 + QR 5?",
    "look_for": {
     "right": "QR 10; QR 5 + QR 5",
     "mistake": "Writes QR 5 + QR 1 + QR 1: makes only QR 7."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Try QR 10 with each other note first.",
+   "ask": "Which 2 notes did you not try yet?",
+   "look_for": {
+    "right": "QR 15, QR 11, QR 10 and QR 6. 4 totals.",
+    "mistake": "Misses QR 5 and QR 5. That makes QR 10."
    }
   }
  ]

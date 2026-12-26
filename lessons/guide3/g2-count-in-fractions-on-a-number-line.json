@@ -213,12 +213,21 @@
    "say": "Count the equal parts from 0.",
    "ask": "What fraction does the arrow point to?",
    "look_for": {
+    "right": "4 sixths",
+    "mistake": "Writing 4 sevenths: counting the marks."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Count the equal parts from 0.",
+   "ask": "What fraction does the arrow point to?",
+   "look_for": {
     "right": "5/9",
     "mistake": "Writing 5 tenths: counting the marks."
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Split the line from 0 to 1 into thirds.",
    "ask": "How many lines do you draw?",
    "look_for": {
@@ -227,21 +236,12 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "Each jump is 1 ninth.",
    "ask": "What comes after 4 ninths?",
    "look_for": {
     "right": "4/9, 5/9, 6/9 · 1/9, 2/9, 3/9. The last fraction can be up to 8 ninths.",
     "mistake": "Counts the denominator up too."
-   }
-  },
-  {
-   "n": 27,
-   "say": "Count the equal parts from 0.",
-   "ask": "What fraction does the arrow point to?",
-   "look_for": {
-    "right": "4 sixths",
-    "mistake": "Writing 4 sevenths: counting the marks."
    }
   }
  ]

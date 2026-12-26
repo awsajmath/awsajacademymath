@@ -174,20 +174,20 @@
   },
   {
    "n": 20,
+   "say": "Check the row name.",
+   "ask": "How many symbols are in the blue row?",
+   "look_for": {
+    "right": "2",
+    "mistake": "Reads the row next to blue."
+   }
+  },
+  {
+   "n": 21,
    "say": "Circle all the colors above 4.",
    "ask": "Is 5 more than 4?",
    "look_for": {
     "right": "yellow and purple",
     "mistake": "Circles only yellow: misses purple, which has 5."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Draw blue first. Then red is 2 more.",
-   "ask": "How many do you want in the blue row?",
-   "look_for": {
-    "right": "Red 5 children · blue 3 children. Check: 2 red faces have no blue partner.",
-    "mistake": "Draws 2 red faces, not 2 more than blue."
    }
   },
   {
@@ -228,11 +228,11 @@
   },
   {
    "n": 26,
-   "say": "Check the row name.",
-   "ask": "How many symbols are in the blue row?",
+   "say": "Draw blue first. Then red is 2 more.",
+   "ask": "How many do you want in the blue row?",
    "look_for": {
-    "right": "2",
-    "mistake": "Reads the row next to blue."
+    "right": "Red 5 children · blue 3 children. Check: 2 red faces have no blue partner.",
+    "mistake": "Draws 2 red faces, not 2 more than blue."
    }
   }
  ]

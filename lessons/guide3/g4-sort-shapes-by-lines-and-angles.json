@@ -183,15 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Omar says a right triangle can have parallel sides, so check each side.",
-   "ask": "Do lines that meet stay the same distance apart?",
-   "look_for": {
-    "right": "False. Each side meets the other 2 sides.",
-    "mistake": "Says True: sees the right angle and mixes up perpendicular and parallel."
-   }
-  },
-  {
-   "n": 22,
    "say": "Use a paper corner on each triangle.",
    "ask": "Which corner looks like a square corner?",
    "look_for": {
@@ -200,7 +191,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 22,
    "say": "Look for the shape where no sides are parallel.",
    "ask": "How many parallel pairs does C have?",
    "look_for": {
@@ -209,7 +200,25 @@
    }
   },
   {
+   "n": 23,
+   "say": "Show me what you know on your own.",
+   "ask": "Does the paper corner fit?",
+   "look_for": {
+    "right": "C",
+    "mistake": "Leaves out C because it is turned."
+   }
+  },
+  {
    "n": 24,
+   "say": "Omar says a right triangle can have parallel sides, so check each side.",
+   "ask": "Do lines that meet stay the same distance apart?",
+   "look_for": {
+    "right": "False. Each side meets the other 2 sides.",
+    "mistake": "Says True: sees the right angle and mixes up perpendicular and parallel."
+   }
+  },
+  {
+   "n": 25,
    "say": "We need 2 things: 1 parallel pair and 2 right angles.",
    "ask": "Which shape has 2 pairs of parallel sides?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Perpendicular sides meet at a right angle.",
    "ask": "Which shapes have a right angle?",
    "look_for": {
@@ -227,21 +236,12 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "Draw 1 side first, and then draw 2 right angles.",
    "ask": "Which 2 sides are parallel in your shape?",
    "look_for": {
     "right": "a trapezoid with 2 right angles",
     "mistake": "Draws a rectangle: that has 2 parallel pairs."
-   }
-  },
-  {
-   "n": 27,
-   "say": "Show me what you know on your own.",
-   "ask": "Does the paper corner fit?",
-   "look_for": {
-    "right": "C",
-    "mistake": "Leaves out C because it is turned."
    }
   }
  ]

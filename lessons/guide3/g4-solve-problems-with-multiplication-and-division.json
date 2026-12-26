@@ -192,20 +192,20 @@
   },
   {
    "n": 22,
-   "say": "Find the markers first, then share them into pots.",
-   "ask": "How many pots does Mrs Amal need?",
-   "look_for": {
-    "right": "8 pots",
-    "mistake": "Writes 7 pots or 7 r 1: the last marker needs a pot."
-   }
-  },
-  {
-   "n": 23,
    "say": "Only full bags count.",
    "ask": "How many full bags?",
    "look_for": {
     "right": "9 full bags",
     "mistake": "Writes 10 bags: the 10th bag is not full."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Find the markers first, then share them into pots.",
+   "ask": "How many pots does Mrs Amal need?",
+   "look_for": {
+    "right": "8 pots",
+    "mistake": "Writes 7 pots or 7 r 1: the last marker needs a pot."
    }
   },
   {
@@ -228,20 +228,20 @@
   },
   {
    "n": 26,
-   "say": "Pick the balls. Divide what is left by 6.",
-   "ask": "How much is left after 1 ball?",
-   "look_for": {
-    "right": "4 balls and 3 books: 32 + 18 = 50 · 1 ball and 7 books: 8 + 42 = 50. These are the only 2 ways.",
-    "mistake": "Has some money left over."
-   }
-  },
-  {
-   "n": 27,
    "say": "Find the total stickers first, then share.",
    "ask": "How many stickers does each person get?",
    "look_for": {
     "right": "48 stickers each",
     "mistake": "Stops at 144, or finds 24 ÷ 3."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Pick the balls. Divide what is left by 6.",
+   "ask": "How much is left after 1 ball?",
+   "look_for": {
+    "right": "4 balls and 3 books: 32 + 18 = 50 · 1 ball and 7 books: 8 + 42 = 50. These are the only 2 ways.",
+    "mistake": "Has some money left over."
    }
   }
  ]

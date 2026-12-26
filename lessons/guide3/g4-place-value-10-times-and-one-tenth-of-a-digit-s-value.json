@@ -264,20 +264,20 @@
   },
   {
    "n": 30,
-   "say": "Look for a number that is 10 times another.",
-   "ask": "What is 10 times 50?",
-   "look_for": {
-    "right": "5,000 ÷ 500 = 10 · 500 ÷ 50 = 10 · 50 ÷ 5 = 10. These are the only 3 ways.",
-    "mistake": "Writes 5,000 ÷ 50, but that is 100."
-   }
-  },
-  {
-   "n": 31,
    "say": "The 5 in 5,280 is worth 5,000, so look for a 5 worth 500.",
    "ask": "What is the 5 worth in each number?",
    "look_for": {
     "right": "3,507 (its 5 is 500, one tenth of 5,000)",
     "mistake": "Circles 1,452: its 5 is 50, one hundredth of 5,000."
+   }
+  },
+  {
+   "n": 31,
+   "say": "Look for a number that is 10 times another.",
+   "ask": "What is 10 times 50?",
+   "look_for": {
+    "right": "5,000 ÷ 500 = 10 · 500 ÷ 50 = 10 · 50 ÷ 5 = 10. These are the only 3 ways.",
+    "mistake": "Writes 5,000 ÷ 50, but that is 100."
    }
   },
   {

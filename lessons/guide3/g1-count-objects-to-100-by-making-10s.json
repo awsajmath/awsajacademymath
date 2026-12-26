@@ -183,29 +183,29 @@
   },
   {
    "n": 21,
-   "say": "Each group has exactly 10.",
-   "ask": "How many are left over?",
-   "look_for": {
-    "right": "3 groups of 10 and 2 more. 32.",
-    "mistake": "Circles groups of 9 or 11."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Pick the groups of 10 first.",
-   "ask": "How many groups of 10 make 60?",
-   "look_for": {
-    "right": "6 groups of 10 and 8 more is 68 · 8 groups of 10 and 4 more is 84. 64 and 86 also work. 46 and 48 are too small.",
-    "mistake": "Puts 4 for the groups of 10. That is only 40."
-   }
-  },
-  {
-   "n": 23,
    "say": "Check if the last row is full.",
    "ask": "How many full rows are there?",
    "look_for": {
     "right": "46",
     "mistake": "Counts the last row as a full 10."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Check if the last row is full.",
+   "ask": "How many full rows of 10 are there?",
+   "look_for": {
+    "right": "56",
+    "mistake": "Counts the last row as 10."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Each group has exactly 10.",
+   "ask": "How many are left over?",
+   "look_for": {
+    "right": "3 groups of 10 and 2 more. 32.",
+    "mistake": "Circles groups of 9 or 11."
    }
   },
   {
@@ -219,15 +219,6 @@
   },
   {
    "n": 25,
-   "say": "Check if the last row is full.",
-   "ask": "How many full rows of 10 are there?",
-   "look_for": {
-    "right": "56",
-    "mistake": "Counts the last row as 10."
-   }
-  },
-  {
-   "n": 26,
    "say": "Count the groups in tens.",
    "ask": "How many groups of 10 are there?",
    "look_for": {
@@ -236,16 +227,7 @@
    }
   },
   {
-   "n": 27,
-   "say": "Let's count Ali's groups of 10.",
-   "ask": "How many groups of 10 does Ali have now?",
-   "look_for": {
-    "right": "No. 10 more is 1 more group of 10. 10 groups of 10 is 100.",
-    "mistake": "Agrees with Ali that it is 910."
-   }
-  },
-  {
-   "n": 28,
+   "n": 26,
    "say": "Count in tens.",
    "ask": "How many is 8 groups of 10?",
    "look_for": {
@@ -254,12 +236,30 @@
    }
   },
   {
-   "n": 29,
+   "n": 27,
    "say": "Count the tens first, then the ones.",
    "ask": "How many tens are there?",
    "look_for": {
     "right": "b) 67",
     "mistake": "Circles 76 or 607, mixing up tens and ones."
+   }
+  },
+  {
+   "n": 28,
+   "say": "Pick the groups of 10 first.",
+   "ask": "How many groups of 10 make 60?",
+   "look_for": {
+    "right": "6 groups of 10 and 8 more is 68 · 8 groups of 10 and 4 more is 84. 64 and 86 also work. 46 and 48 are too small.",
+    "mistake": "Puts 4 for the groups of 10. That is only 40."
+   }
+  },
+  {
+   "n": 29,
+   "say": "Let's count Ali's groups of 10.",
+   "ask": "How many groups of 10 does Ali have now?",
+   "look_for": {
+    "right": "No. 10 more is 1 more group of 10. 10 groups of 10 is 100.",
+    "mistake": "Agrees with Ali that it is 910."
    }
   }
  ]

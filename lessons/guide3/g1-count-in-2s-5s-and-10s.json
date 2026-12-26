@@ -210,33 +210,6 @@
   },
   {
    "n": 24,
-   "say": "The ones digit stays 0.",
-   "ask": "What comes after 50 in 10s?",
-   "look_for": {
-    "right": "50, 60, 80",
-    "mistake": "Writes 51 after 50."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Counting back means the numbers get smaller.",
-   "ask": "What is 5 less than 50?",
-   "look_for": {
-    "right": "45, 40, 30",
-    "mistake": "Counts up and writes 55."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Say the count aloud and listen.",
-   "ask": "Do we say 9 when we count in 2s?",
-   "look_for": {
-    "right": "9 · 26",
-    "mistake": "Circles 10 because it is the biggest."
-   }
-  },
-  {
-   "n": 27,
    "say": "Now the next problem, on your own.",
    "ask": "What is your answer to problem 3?",
    "look_for": {
@@ -245,7 +218,7 @@
    }
   },
   {
-   "n": 28,
+   "n": 25,
    "say": "Color the numbers as we count in 2s.",
    "ask": "What comes after 12 in 2s?",
    "look_for": {
@@ -254,21 +227,48 @@
    }
   },
   {
-   "n": 29,
-   "say": "Take away 2 each time.",
-   "ask": "What is 2 less than 26?",
-   "look_for": {
-    "right": "24, 22, 20, 18, 16, 14",
-    "mistake": "Writes 28 after 26: counts up, not back."
-   }
-  },
-  {
-   "n": 30,
+   "n": 26,
    "say": "The ones go 5, 0, 5, 0.",
    "ask": "What comes after 40 in 5s?",
    "look_for": {
     "right": "45, 50, 55, 60, 65, 70",
     "mistake": "Writes 50 after 40, counting in 10s."
+   }
+  },
+  {
+   "n": 27,
+   "say": "The ones digit stays 0.",
+   "ask": "What comes after 50 in 10s?",
+   "look_for": {
+    "right": "50, 60, 80",
+    "mistake": "Writes 51 after 50."
+   }
+  },
+  {
+   "n": 28,
+   "say": "Counting back means the numbers get smaller.",
+   "ask": "What is 5 less than 50?",
+   "look_for": {
+    "right": "45, 40, 30",
+    "mistake": "Counts up and writes 55."
+   }
+  },
+  {
+   "n": 29,
+   "say": "Say the count aloud and listen.",
+   "ask": "Do we say 9 when we count in 2s?",
+   "look_for": {
+    "right": "9 · 26",
+    "mistake": "Circles 10 because it is the biggest."
+   }
+  },
+  {
+   "n": 30,
+   "say": "Take away 2 each time.",
+   "ask": "What is 2 less than 26?",
+   "look_for": {
+    "right": "24, 22, 20, 18, 16, 14",
+    "mistake": "Writes 28 after 26: counts up, not back."
    }
   },
   {

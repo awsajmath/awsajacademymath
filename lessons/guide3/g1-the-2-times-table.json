@@ -174,15 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Count how many 2s make 16.",
-   "ask": "How many 2s make 16?",
-   "look_for": {
-    "right": "8",
-    "mistake": "Writes 14, taking away 2."
-   }
-  },
-  {
-   "n": 21,
    "say": "Touch every column.",
    "ask": "What is 3 × 2?",
    "look_for": {
@@ -191,12 +182,21 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "Count in 2s eight times.",
    "ask": "What is 8 × 2?",
    "look_for": {
     "right": "16",
     "mistake": "Writes 10, adding 8 and 2."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Count how many 2s make 16.",
+   "ask": "How many 2s make 16?",
+   "look_for": {
+    "right": "8",
+    "mistake": "Writes 14, taking away 2."
    }
   },
   {

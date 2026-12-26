@@ -183,20 +183,20 @@
   },
   {
    "n": 21,
-   "say": "Decide if we know the team size or the number of teams.",
-   "ask": "How many teams are there?",
-   "look_for": {
-    "right": "6 teams. Grouping.",
-    "mistake": "Writes 3 teams: mixes up the team size and the number of teams."
-   }
-  },
-  {
-   "n": 22,
    "say": "Share 18 into 2 equal parts.",
    "ask": "What is 18 ÷ 2?",
    "look_for": {
     "right": "9",
     "mistake": "Writes 16: takes away 2, not sharing."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Decide if we know the team size or the number of teams.",
+   "ask": "How many teams are there?",
+   "look_for": {
+    "right": "6 teams. Grouping.",
+    "mistake": "Writes 3 teams: mixes up the team size and the number of teams."
    }
   },
   {

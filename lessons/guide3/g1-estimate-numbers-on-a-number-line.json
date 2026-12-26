@@ -201,6 +201,24 @@
   },
   {
    "n": 23,
+   "say": "Find halfway first.",
+   "ask": "Is the arrow before or after halfway?",
+   "look_for": {
+    "right": "About 42 (41 to 43).",
+    "mistake": "Says 48, mixing up closer and further."
+   }
+  },
+  {
+   "n": 24,
+   "say": "This line goes from 80 to 90.",
+   "ask": "Where is halfway between 80 and 90?",
+   "look_for": {
+    "right": "About 85 (halfway between 80 and 90).",
+    "mistake": "Says 5, thinking the line starts at 0."
+   }
+  },
+  {
+   "n": 25,
    "say": "Count in 10s along the marks first.",
    "ask": "What two 10s is the arrow between?",
    "look_for": {
@@ -209,30 +227,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 26,
    "say": "36 and 63 use the same digits, so look at the tens.",
    "ask": "How many tens are in 63?",
    "look_for": {
     "right": "36 is C · 63 is A · 84 is B",
     "mistake": "Swaps 36 and 63."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Any number under the paint works.",
-   "ask": "What two 10s does the paint cover?",
-   "look_for": {
-    "right": "Any 2 numbers between 40 and 60, e.g. 45 and 52.",
-    "mistake": "Writes a number that is not under the paint."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Find halfway first.",
-   "ask": "Is the arrow before or after halfway?",
-   "look_for": {
-    "right": "About 42 (41 to 43).",
-    "mistake": "Says 48, mixing up closer and further."
    }
   },
   {
@@ -246,15 +246,6 @@
   },
   {
    "n": 28,
-   "say": "This line goes from 80 to 90.",
-   "ask": "Where is halfway between 80 and 90?",
-   "look_for": {
-    "right": "About 85 (halfway between 80 and 90).",
-    "mistake": "Says 5, thinking the line starts at 0."
-   }
-  },
-  {
-   "n": 29,
    "say": "Find the two 10s, then which is closer.",
    "ask": "Where does 59 go?",
    "look_for": {
@@ -263,7 +254,7 @@
    }
   },
   {
-   "n": 30,
+   "n": 29,
    "say": "Check which 10 the arrow is closer to.",
    "ask": "Is the arrow closer to 10 or 20?",
    "look_for": {
@@ -272,21 +263,30 @@
    }
   },
   {
-   "n": 31,
-   "say": "An estimate does not have to be exact.",
-   "ask": "Is 57 past halfway?",
-   "look_for": {
-    "right": "Yes. Both arrows are just past halfway between 50 and 60. Both are good estimates.",
-    "mistake": "Says No because the arrows are not in the same place."
-   }
-  },
-  {
-   "n": 32,
+   "n": 30,
    "say": "Count the 10s along the line first.",
    "ask": "How do we write thirty-one?",
    "look_for": {
     "right": "23: just past 20. 31: just past 30. 98: very close to 100.",
     "mistake": "Puts 31 near 40."
+   }
+  },
+  {
+   "n": 31,
+   "say": "Any number under the paint works.",
+   "ask": "What two 10s does the paint cover?",
+   "look_for": {
+    "right": "Any 2 numbers between 40 and 60, e.g. 45 and 52.",
+    "mistake": "Writes a number that is not under the paint."
+   }
+  },
+  {
+   "n": 32,
+   "say": "An estimate does not have to be exact.",
+   "ask": "Is 57 past halfway?",
+   "look_for": {
+    "right": "Yes. Both arrows are just past halfway between 50 and 60. Both are good estimates.",
+    "mistake": "Says No because the arrows are not in the same place."
    }
   }
  ]

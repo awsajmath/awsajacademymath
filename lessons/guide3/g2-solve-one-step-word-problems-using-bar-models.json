@@ -174,24 +174,6 @@
   },
   {
    "n": 20,
-   "say": "85 is the whole and 50 is a part.",
-   "ask": "How many more dirhams does Sara need?",
-   "look_for": {
-    "right": "85 − 50 = ? · ? = 35 dirhams",
-    "mistake": "Writes 135: adds 85 + 50 because of the word more."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Draw the bar, then mark the unknown part.",
-   "ask": "How many boats were there at first?",
-   "look_for": {
-    "right": "? − 14 = 32 · ? = 46 boats",
-    "mistake": "Writes 18: takes 14 from 32 because of sail away."
-   }
-  },
-  {
-   "n": 22,
    "say": "Draw the bar, then check if 56 − 31 matches the story.",
    "ask": "Does 56 − 31 match the story?",
    "look_for": {
@@ -200,12 +182,30 @@
    }
   },
   {
-   "n": 23,
+   "n": 21,
    "say": "Both parts are known, so the whole goes on top.",
    "ask": "How many children are there?",
    "look_for": {
     "right": "Bar: ? on top, 23 and 14 below. 23 + 14 = ? · ? = 37",
     "mistake": "Puts 23 on top: thinks the bigger number is the whole."
+   }
+  },
+  {
+   "n": 22,
+   "say": "85 is the whole and 50 is a part.",
+   "ask": "How many more dirhams does Sara need?",
+   "look_for": {
+    "right": "85 − 50 = ? · ? = 35 dirhams",
+    "mistake": "Writes 135: adds 85 + 50 because of the word more."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Draw the bar, then mark the unknown part.",
+   "ask": "How many boats were there at first?",
+   "look_for": {
+    "right": "? − 14 = 32 · ? = 46 boats",
+    "mistake": "Writes 18: takes 14 from 32 because of sail away."
    }
   },
   {
@@ -228,20 +228,20 @@
   },
   {
    "n": 26,
-   "say": "Draw a bar for Khawla and a bar for Tariq.",
-   "ask": "How many books does Tariq have?",
-   "look_for": {
-    "right": "44 + 19 = ? · ? = 63 books",
-    "mistake": "Writes 25: takes 19 from 44 instead of adding 19 more."
-   }
-  },
-  {
-   "n": 27,
    "say": "61 is the whole and 25 is a part.",
    "ask": "How many apples were there at first?",
    "look_for": {
     "right": "? + 25 = 61 · ? = 36",
     "mistake": "Writes 86: adds 61 + 25, but 61 is the whole."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Draw a bar for Khawla and a bar for Tariq.",
+   "ask": "How many books does Tariq have?",
+   "look_for": {
+    "right": "44 + 19 = ? · ? = 63 books",
+    "mistake": "Writes 25: takes 19 from 44 instead of adding 19 more."
    }
   },
   {

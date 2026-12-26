@@ -183,6 +183,15 @@
   },
   {
    "n": 21,
+   "say": "Multiply and divide use the same numbers.",
+   "ask": "What is 20 ÷ 2?",
+   "look_for": {
+    "right": "2 × 10 = 20. 20 ÷ 2 = 10.",
+    "mistake": "Writes 20 ÷ 2 = 18, taking away 2."
+   }
+  },
+  {
+   "n": 22,
    "say": "Let's share the 6 children into 2 teams, one at a time.",
    "ask": "How many are in each team?",
    "look_for": {
@@ -191,21 +200,12 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Check with a 2 times fact.",
    "ask": "What is 7 × 2?",
    "look_for": {
     "right": "True. False (14 ÷ 2 = 7). True.",
     "mistake": "Says True for 14 ÷ 2 = 6."
-   }
-  },
-  {
-   "n": 23,
-   "say": "A pair is 2 grapes. How many in 6 pairs?",
-   "ask": "How many grapes are in 6 pairs?",
-   "look_for": {
-    "right": "Ali 7 + Sara 5 = 12. 12 ÷ 2 = 6 · Ali 4 + Sara 8 = 12. 12 ÷ 2 = 6. Check: Ali's grapes and Sara's grapes make 12.",
-    "mistake": "Makes 6 grapes, not 6 pairs."
    }
   },
   {
@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "Multiply and divide use the same numbers.",
-   "ask": "What is 20 ÷ 2?",
+   "say": "A pair is 2 grapes. How many in 6 pairs?",
+   "ask": "How many grapes are in 6 pairs?",
    "look_for": {
-    "right": "2 × 10 = 20. 20 ÷ 2 = 10.",
-    "mistake": "Writes 20 ÷ 2 = 18, taking away 2."
+    "right": "Ali 7 + Sara 5 = 12. 12 ÷ 2 = 6 · Ali 4 + Sara 8 = 12. 12 ÷ 2 = 6. Check: Ali's grapes and Sara's grapes make 12.",
+    "mistake": "Makes 6 grapes, not 6 pairs."
    }
   }
  ]

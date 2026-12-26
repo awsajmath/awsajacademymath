@@ -165,15 +165,6 @@
   },
   {
    "n": 19,
-   "say": "35 + 28 = 63, so 63 − 28 = 35.",
-   "ask": "Which 2 cards add to a bigger card?",
-   "look_for": {
-    "right": "63 − 28 = 35. Check: 35 + 28 = 63 · 69 − 28 = 41. Check: 41 + 28 = 69 · 76 − 35 = 41. Check: 41 + 35 = 76. You can turn around the 2 parts: 63 − 35 = 28.",
-    "mistake": "Uses 76 − 28. The answer 48 is not a card."
-   }
-  },
-  {
-   "n": 20,
    "say": "Add 22 and 28 to check.",
    "ask": "Is Laith correct?",
    "look_for": {
@@ -182,21 +173,30 @@
    }
   },
   {
-   "n": 21,
-   "say": "Take away both parts, then add back to check.",
-   "ask": "How many pages are left?",
-   "look_for": {
-    "right": "90 − 35 = 55 · 55 − 25 = 30 pages left · Check: 30 + 25 + 35 = 90",
-    "mistake": "Writes 60: adds 35 + 25 and stops, so finds pages read, not left."
-   }
-  },
-  {
-   "n": 22,
+   "n": 20,
    "say": "The biggest number is the whole.",
    "ask": "What are the two additions?",
    "look_for": {
     "right": "24 + 51 = 75 · 51 + 24 = 75 · 75 − 24 = 51 · 75 − 51 = 24",
     "mistake": "Writes 24 + 75: uses the whole, 75, as a part."
+   }
+  },
+  {
+   "n": 21,
+   "say": "35 + 28 = 63, so 63 − 28 = 35.",
+   "ask": "Which 2 cards add to a bigger card?",
+   "look_for": {
+    "right": "63 − 28 = 35. Check: 35 + 28 = 63 · 69 − 28 = 41. Check: 41 + 28 = 69 · 76 − 35 = 41. Check: 41 + 35 = 76. You can turn around the 2 parts: 63 − 35 = 28.",
+    "mistake": "Uses 76 − 28. The answer 48 is not a card."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Take away both parts, then add back to check.",
+   "ask": "How many pages are left?",
+   "look_for": {
+    "right": "90 − 35 = 55 · 55 − 25 = 30 pages left · Check: 30 + 25 + 35 = 90",
+    "mistake": "Writes 60: adds 35 + 25 and stops, so finds pages read, not left."
    }
   }
  ]

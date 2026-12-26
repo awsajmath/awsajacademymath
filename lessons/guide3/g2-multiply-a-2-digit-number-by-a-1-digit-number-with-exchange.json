@@ -183,6 +183,15 @@
   },
   {
    "n": 21,
+   "say": "Multiply each part by 5, then add the parts.",
+   "ask": "What is 13 × 5?",
+   "look_for": {
+    "right": "50 · 15 · 65",
+    "mistake": "Writes 53: does 10 × 5 = 50, then adds 3, not 3 × 5."
+   }
+  },
+  {
+   "n": 22,
    "say": "Multiply the ones, then the tens, then add.",
    "ask": "What is 34 × 4?",
    "look_for": {
@@ -191,21 +200,12 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Multiply the ones, then the tens, then add.",
    "ask": "What is 25 × 5?",
    "look_for": {
     "right": "125",
     "mistake": "Writes 10025: puts 100 next to 25, not adding 100 + 25."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Use each card only once.",
-   "ask": "What multiplication did you make?",
-   "look_for": {
-    "right": "Many answers, e.g. 12 × 5 = 60 or 21 × 5 = 105",
-    "mistake": "Writes 25 × 5: uses the 5 card twice."
    }
   },
   {
@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "Multiply each part by 5, then add the parts.",
-   "ask": "What is 13 × 5?",
+   "say": "Use each card only once.",
+   "ask": "What multiplication did you make?",
    "look_for": {
-    "right": "50 · 15 · 65",
-    "mistake": "Writes 53: does 10 × 5 = 50, then adds 3, not 3 × 5."
+    "right": "Many answers, e.g. 12 × 5 = 60 or 21 × 5 = 105",
+    "mistake": "Writes 25 × 5: uses the 5 card twice."
    }
   }
  ]

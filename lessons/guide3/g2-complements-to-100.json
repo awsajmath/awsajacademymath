@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "1 one and 9 ones make 10 ones.",
-   "ask": "Which 2 cards add to 10?",
-   "look_for": {
-    "right": "21 + 79 = 100 · 29 + 71 = 100. The ones are 1 and 9. The tens are 2 and 7.",
-    "mistake": "Makes the tens add to 10 too. That is 110."
-   }
-  },
-  {
-   "n": 25,
    "say": "Count the coins, then count on to 100.",
    "ask": "How much more does Aisha need?",
    "look_for": {
     "right": "57 dirhams · 57 + 43 = 100 · 43 dirhams more",
     "mistake": "Writes 53: makes the tens add to 10, not 9."
+   }
+  },
+  {
+   "n": 25,
+   "say": "1 one and 9 ones make 10 ones.",
+   "ask": "Which 2 cards add to 10?",
+   "look_for": {
+    "right": "21 + 79 = 100 · 29 + 71 = 100. The ones are 1 and 9. The tens are 2 and 7.",
+    "mistake": "Makes the tens add to 10 too. That is 110."
    }
   }
  ]

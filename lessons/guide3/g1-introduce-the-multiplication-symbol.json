@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Count how many 2s there are.",
+   "ask": "How many 2s are there?",
+   "look_for": {
+    "right": "5 × 2",
+    "mistake": "Writes 2 × 2: uses the 2 twice, not the number of 2s."
+   }
+  },
+  {
+   "n": 23,
    "say": "Put the same number on each plate.",
    "ask": "What times 3 makes 12?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Make groups of 4 until none are left.",
    "ask": "How many groups of 4 make 8?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Groups times how many in each group.",
    "ask": "Does each group have the same number of dots?",
    "look_for": {
     "right": "3 × 4 = 12 · 2 × 6 = 12. 4 × 3, 6 × 2, 1 × 12 and 12 × 1 work too.",
     "mistake": "Draws groups that are not equal."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Count how many 2s there are.",
-   "ask": "How many 2s are there?",
-   "look_for": {
-    "right": "5 × 2",
-    "mistake": "Writes 2 × 2: uses the 2 twice, not the number of 2s."
    }
   }
  ]

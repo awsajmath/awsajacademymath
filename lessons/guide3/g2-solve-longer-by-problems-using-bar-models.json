@@ -201,20 +201,20 @@
   },
   {
    "n": 23,
-   "say": "Look at the ones first.",
-   "ask": "Which card is 17 more than 28?",
-   "look_for": {
-    "right": "45 − 28 = 17 · 73 − 56 = 17. These are the only 2 ways.",
-    "mistake": "Uses 45 and 56. The difference is 11."
-   }
-  },
-  {
-   "n": 24,
    "say": "The rug is 40 and 26 more.",
    "ask": "How long is the rug?",
    "look_for": {
     "right": "40 + 26 = ? · ? = 66 inches",
     "mistake": "Writing 14: subtracting."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Look at the ones first.",
+   "ask": "Which card is 17 more than 28?",
+   "look_for": {
+    "right": "45 − 28 = 17 · 73 − 56 = 17. These are the only 2 ways.",
+    "mistake": "Uses 45 and 56. The difference is 11."
    }
   }
  ]

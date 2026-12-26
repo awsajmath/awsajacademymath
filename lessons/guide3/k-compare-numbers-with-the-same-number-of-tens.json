@@ -210,6 +210,15 @@
   },
   {
    "n": 24,
+   "say": "Let's compare 64 with 4 ones and 6 tens.",
+   "ask": "Which sign: <, > or =?",
+   "look_for": {
+    "right": "64 = 64 (=)",
+    "mistake": "Reads it as 46 and writes >."
+   }
+  },
+  {
+   "n": 25,
    "say": "Let's circle all the numbers that make it true.",
    "ask": "Which numbers make it true?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Let's find a number between 54 and 58.",
    "ask": "What goes in the box?",
    "look_for": {
     "right": "55, 56 or 57",
     "mistake": "Writes 54 or 58: thinks between includes the ends."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Let's compare 64 with 4 ones and 6 tens.",
-   "ask": "Which sign: <, > or =?",
-   "look_for": {
-    "right": "64 = 64 (=)",
-    "mistake": "Reads it as 46 and writes >."
    }
   }
  ]

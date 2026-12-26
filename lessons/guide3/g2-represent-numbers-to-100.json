@@ -183,6 +183,15 @@
   },
   {
    "n": 21,
+   "say": "Let's count the rods, then the cubes.",
+   "ask": "What is the number?",
+   "look_for": {
+    "right": "4 tens and 2 ones. 42.",
+    "mistake": "Writes 24: writes the ones digit first."
+   }
+  },
+  {
+   "n": 22,
    "say": "Break 1 ten into 10 ones and add them to the 3 ones.",
    "ask": "What is 53 = 4 tens and how many ones?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Think how many tens and ones are in 50.",
    "ask": "How do you draw 50?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Break 1 ten into 10 ones and add them to the 7 ones.",
    "ask": "What is 47 = 3 tens and how many ones?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "8 tens and 5 ones.",
    "ask": "Which number is 8 tens and 5 ones?",
    "look_for": {
@@ -218,25 +227,7 @@
    }
   },
   {
-   "n": 25,
-   "say": "The tens digit comes first.",
-   "ask": "Which card is greater?",
-   "look_for": {
-    "right": "5 tens and 2 ones: 52 · 8 tens and 2 ones: 82 · 8 tens and 5 ones: 85. These are the only 3: 52, 82 and 85.",
-    "mistake": "Writes 25. It has more ones than tens."
-   }
-  },
-  {
    "n": 26,
-   "say": "A 2-digit number cannot start with 0.",
-   "ask": "What is the smallest 2-digit number?",
-   "look_for": {
-    "right": "20. 0 tens is not a 2-digit number, so 2 goes in the tens.",
-    "mistake": "Writes 02: puts the smallest digit first, but 02 is just 2."
-   }
-  },
-  {
-   "n": 27,
    "say": "Count the lines and the dots, then check Lulwa.",
    "ask": "Is Lulwa right?",
    "look_for": {
@@ -245,12 +236,21 @@
    }
   },
   {
-   "n": 28,
-   "say": "Let's count the rods, then the cubes.",
-   "ask": "What is the number?",
+   "n": 27,
+   "say": "The tens digit comes first.",
+   "ask": "Which card is greater?",
    "look_for": {
-    "right": "4 tens and 2 ones. 42.",
-    "mistake": "Writes 24: writes the ones digit first."
+    "right": "5 tens and 2 ones: 52 · 8 tens and 2 ones: 82 · 8 tens and 5 ones: 85. These are the only 3: 52, 82 and 85.",
+    "mistake": "Writes 25. It has more ones than tens."
+   }
+  },
+  {
+   "n": 28,
+   "say": "A 2-digit number cannot start with 0.",
+   "ask": "What is the smallest 2-digit number?",
+   "look_for": {
+    "right": "20. 0 tens is not a 2-digit number, so 2 goes in the tens.",
+    "mistake": "Writes 02: puts the smallest digit first, but 02 is just 2."
    }
   }
  ]

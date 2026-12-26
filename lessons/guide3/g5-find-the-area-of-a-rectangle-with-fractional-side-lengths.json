@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Area = length × width.",
+   "ask": "What is 3/5 × 1/2?",
+   "look_for": {
+    "right": "3/10 m²",
+    "mistake": "Writes 4/7 m²: adds the tops and the bottoms of 3/5 and 1/2."
+   }
+  },
+  {
+   "n": 23,
    "say": "Both sides are 3/4 ft.",
    "ask": "What is 3/4 × 3/4?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Multiply the tops and the bottoms.",
    "ask": "What is 4/5 × 2/3?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "The side across is in fourths. The side down is in thirds.",
    "ask": "How many small parts are in the big square?",
    "look_for": {
     "right": "3/4 × 2/3 = 6/12 square units · 2/4 × 1/3 = 2/12 square units. Check: count the shaded parts. There are 12 in all.",
     "mistake": "Adds the 2 sides, or counts the parts out of 6."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Area = length × width.",
-   "ask": "What is 3/5 × 1/2?",
-   "look_for": {
-    "right": "3/10 m²",
-    "mistake": "Writes 4/7 m²: adds the tops and the bottoms of 3/5 and 1/2."
    }
   }
  ]

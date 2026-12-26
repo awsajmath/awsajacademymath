@@ -174,15 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Share 20 into 5 equal blocks.",
-   "ask": "What is 20 ÷ 5?",
-   "look_for": {
-    "right": "4 cm",
-    "mistake": "Writes 5 cm, giving the number of blocks."
-   }
-  },
-  {
-   "n": 21,
    "say": "Write cm on your answer.",
    "ask": "What is 15 − 9?",
    "look_for": {
@@ -191,7 +182,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "Double means 2 of them.",
    "ask": "What is 7 + 7?",
    "look_for": {
@@ -200,7 +191,25 @@
    }
   },
   {
+   "n": 22,
+   "say": "How much taller means subtract.",
+   "ask": "What is 20 − 14?",
+   "look_for": {
+    "right": "6 cm",
+    "mistake": "Writes 34 cm, adding."
+   }
+  },
+  {
    "n": 23,
+   "say": "Share 20 into 5 equal blocks.",
+   "ask": "What is 20 ÷ 5?",
+   "look_for": {
+    "right": "4 cm",
+    "mistake": "Writes 5 cm, giving the number of blocks."
+   }
+  },
+  {
+   "n": 24,
    "say": "Choose the operation first, then work it out.",
    "ask": "What is 20 − 12?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Add 5 cm for each cube.",
    "ask": "What is 5 + 5 + 5 + 5?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Pick a cube. Count on to 20.",
    "ask": "How many cubes to get to 20 cm?",
    "look_for": {
     "right": "4 cubes of 5 cm = 20 cm · 10 cubes of 2 cm = 20 cm. 2 cubes of 10 cm also works.",
     "mistake": "Uses 4 cubes of 16 cm: 4 + 16 = 20."
-   }
-  },
-  {
-   "n": 26,
-   "say": "How much taller means subtract.",
-   "ask": "What is 20 − 14?",
-   "look_for": {
-    "right": "6 cm",
-    "mistake": "Writes 34 cm, adding."
    }
   }
  ]

@@ -219,15 +219,6 @@
   },
   {
    "n": 25,
-   "say": "The ribbon is 10 times as long as 1 piece.",
-   "ask": "How long is the ribbon if 1 piece is 6 cm?",
-   "look_for": {
-    "right": "The ribbon can be 61, 62, 63 or 64 cm. 61 cm, 62 cm, 63 cm and 64 cm.",
-    "mistake": "Writes the length of 1 piece, 6.1 cm."
-   }
-  },
-  {
-   "n": 26,
    "say": "Divide 47 by 10 and tell where the 7 goes.",
    "ask": "What place does the 7 move to?",
    "look_for": {
@@ -236,12 +227,21 @@
    }
   },
   {
-   "n": 27,
+   "n": 26,
    "say": "Hamad says 62 ÷ 10 = 620.",
    "ask": "Does dividing make the number bigger or smaller?",
    "look_for": {
     "right": "No, Hamad moved the digits left; 62 ÷ 10 = 6.2",
     "mistake": "Says yes: thinks dividing by 10 adds a 0."
+   }
+  },
+  {
+   "n": 27,
+   "say": "The ribbon is 10 times as long as 1 piece.",
+   "ask": "How long is the ribbon if 1 piece is 6 cm?",
+   "look_for": {
+    "right": "The ribbon can be 61, 62, 63 or 64 cm. 61 cm, 62 cm, 63 cm and 64 cm.",
+    "mistake": "Writes the length of 1 piece, 6.1 cm."
    }
   }
  ]
