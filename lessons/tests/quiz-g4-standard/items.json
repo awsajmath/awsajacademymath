@@ -4626,25 +4626,25 @@
        "review_of": {
         "week": 12,
         "gap": 1,
-        "lesson": "G4_Compare_fractions_less_than_1"
+        "lesson": "G4_Convert_improper_fractions_to_mixed_numbers"
        },
        "ccss": [
-        "4.NF.A.2"
+        "4.NF.B.3"
        ],
-       "prompt": "Make the denominators the same. Write <, > or =.",
-       "form_prompt": "Make the denominators the same. Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Convert 7/4 to a mixed number.",
+       "form_prompt": "Convert 7/4 to a mixed number.",
+       "form": "as on paper",
+       "kind": "fraction",
        "choices": [],
-       "answer": "1",
+       "answer": "1 3/4",
        "accept": [
-        "1"
+        "1 3/4"
        ],
-       "paper_answer": "2/3 = 8/12, so 2/3 > 7/12",
-       "answer_full": "2/3 = 8/12, so 2/3 > 7/12. 4/5 = 8/10, so 7/10 < 4/5",
+       "paper_answer": "1 3/4",
+       "answer_full": "1 3/4",
        "points": 1,
-       "help": "Make the denominators the same. Write <, > or =.",
-       "read_aloud": "Make the denominators the same. Write <, > or =.",
+       "help": "Convert 7/4 to a mixed number.",
+       "read_aloud": "Convert 7/4 to a mixed number.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -4655,12 +4655,12 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G4_Compare_fractions_less_than_1",
-        "title": "Compare fractions less than 1",
-        "url": "/lessons/g4-compare-fractions-less-than-1/",
-        "slug": "g4-compare-fractions-less-than-1",
+        "id": "G4_Convert_improper_fractions_to_mixed_numbers",
+        "title": "Convert improper fractions to mixed numbers",
+        "url": "/lessons/g4-convert-improper-fractions-to-mixed-numbers/",
+        "slug": "g4-convert-improper-fractions-to-mixed-numbers",
         "week": "W12",
-        "problem": "You Do 6",
+        "problem": "You Do 1",
         "helper": "col"
        },
        "how": "as in the lesson, no number to change",
@@ -5132,13 +5132,19 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g4-standard W15 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-standard W15 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -5172,7 +5178,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 1
      },
      "items": [
       {
@@ -5220,7 +5226,7 @@
         "helper": "E"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5324,7 +5330,7 @@
         "helper": "E"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5442,28 +5448,42 @@
        "review_of": {
         "week": 11,
         "gap": 4,
-        "lesson": "G4_Equivalent_to_a_non_unit_fraction"
+        "lesson": "G4_Equivalent_to_a_unit_fraction"
        },
        "ccss": [
         "4.NF.A.1"
        ],
-       "prompt": "Tamim says 8/12 = 10/14 because “I added 2 to the numerator and the denominator.” Is Tamim right? Explain.",
-       "form_prompt": "Tamim says 8/12 = 10/14 because “I added 2 to the numerator and the denominator.” Is Tamim right? Explain.",
-       "form": "as on paper",
+       "prompt": "Complete. Show the × arrows.",
+       "form_prompt": "Complete. Show the × arrows. Top arrow: × (a) ___ Bottom arrow: × (b) ___ 1/4 = (c) ___ /12 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "No",
+       "answer": "3; 3; 3",
        "accept": [
-        "No",
-        "no"
+        "3; 3; 3",
+        "3, 3, 3",
+        "3; 3; 3/12",
+        "3, 3, 3/12",
+        "3; × 3; 3",
+        "3, × 3, 3",
+        "3; × 3; 3/12",
+        "3, × 3, 3/12",
+        "× 3; 3; 3",
+        "× 3, 3, 3",
+        "× 3; 3; 3/12",
+        "× 3, 3, 3/12",
+        "× 3; × 3; 3",
+        "× 3, × 3, 3",
+        "× 3; × 3; 3/12",
+        "× 3, × 3, 3/12"
        ],
-       "paper_answer": "No",
-       "answer_full": "No. You must multiply or divide, not add. 8/12 = 2/3 but 10/14 = 5/7.",
+       "paper_answer": "× 3: 1/4 = 3/12",
+       "answer_full": "× 3: 1/4 = 3/12",
        "points": 1,
-       "help": "Tamim says 8/12 = 10/14 because “I added 2 to the numerator and the denominator.” Is Tamim right? Explain.",
-       "read_aloud": "Tamim says 8/12 = 10/14 because “I added 2 to the numerator and the denominator.” Is Tamim right? Explain.",
+       "help": "Complete. Show the × arrows.",
+       "read_aloud": "Complete. Show the × arrows.",
        "model_boxes": false,
-       "answer_line": "Yes No",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -5472,13 +5492,13 @@
         "cell": "youdo-5"
        },
        "source_lesson": {
-        "id": "G4_Equivalent_to_a_non_unit_fraction",
-        "title": "Find fractions equivalent to a non-unit fraction",
-        "url": "/lessons/g4-find-fractions-equivalent-to-a-non-unit-fraction/",
-        "slug": "g4-find-fractions-equivalent-to-a-non-unit-fraction",
+        "id": "G4_Equivalent_to_a_unit_fraction",
+        "title": "Find fractions equivalent to a unit fraction",
+        "url": "/lessons/g4-find-fractions-equivalent-to-a-unit-fraction/",
+        "slug": "g4-find-fractions-equivalent-to-a-unit-fraction",
         "week": "W11",
-        "problem": "Exit ticket 2",
-        "helper": "says"
+        "problem": "Exit ticket 1",
+        "helper": "arrows"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -7066,7 +7086,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -7082,6 +7102,12 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g4-standard W20 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g4-standard W20 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -7091,6 +7117,12 @@
         "where": "quiz-g4-standard W20 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-standard W20 5",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -7210,7 +7242,7 @@
         "helper": "L5"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7258,7 +7290,7 @@
         "helper": ""
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, new numbers",
        "numbers_changed": {
         "0.39": "0.29",
         "52": "72",
@@ -7362,7 +7394,7 @@
         "helper": "chart"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7376,42 +7408,39 @@
        "review_of": {
         "week": 16,
         "gap": 4,
-        "lesson": "G4_Multiply_a_unit_fraction_by_an_integer"
+        "lesson": "G4_Multiply_a_mixed_number_by_an_integer"
        },
        "ccss": [
         "4.NF.B.4"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 1/9 + 1/9 + 1/9 + 1/9 = ___ × 1/9",
+       "prompt": "Multiply 3 × 2 2/5. Write a mixed number.",
+       "form_prompt": "Multiply 3 × 2 2/5. Write a mixed number. 3 × 2 2/5 = (a) ___ (b) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "7 1/5",
        "accept": [
-        "4"
+        "7 1/5"
        ],
-       "paper_answer": "4",
-       "answer_full": "4",
+       "paper_answer": "7 1/5",
+       "answer_full": "7 1/5 (6 + 6/5 = 6 + 1 1/5)",
        "points": 1,
-       "help": "Complete.",
-       "read_aloud": "Complete.",
+       "help": "Multiply 3 × 2 2/5. Write a mixed number. What numbers are missing in the number sentence?",
+       "read_aloud": "Multiply 3 × 2 2/5. Write a mixed number. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "3 × 2 2/5 = ___ ___ /",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-standard/w20.html",
-        "cell": "youdo-5"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G4_Multiply_a_unit_fraction_by_an_integer",
-        "title": "Multiply a unit fraction by an integer",
-        "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "slug": "g4-multiply-a-unit-fraction-by-an-integer",
+        "id": "G4_Multiply_a_mixed_number_by_an_integer",
+        "title": "Multiply a mixed number by an integer",
+        "url": "/lessons/g4-multiply-a-mixed-number-by-an-integer/",
+        "slug": "g4-multiply-a-mixed-number-by-an-integer",
         "week": "W16",
-        "problem": "You Do 3",
-        "helper": "Constant"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -9937,46 +9966,43 @@
        "review_of": {
         "week": 28,
         "gap": 1,
-        "lesson": "G4_Perimeter_of_rectangles"
+        "lesson": "G4_Area_of_compound_shapes"
        },
        "ccss": [
         "4.MD.A.3"
        ],
-       "prompt": "Which rectangles have a perimeter of 20 cm? Circle all that apply.",
-       "form_prompt": "Which rectangles have a perimeter of 20 cm? Circle all that apply.",
+       "prompt": "True or false? The area of this shape is 8 × 8 = 64 cm². Explain why.",
+       "form_prompt": "True or false? The area of this shape is 8 × 8 = 64 cm². Explain why.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 6 cm by 4 cm",
-        "b) 8 cm by 2 cm",
-        "c) 5 cm by 5 cm",
-        "d) 10 cm by 10 cm"
-       ],
-       "answer": "a) 6 cm by 4 cm; b) 8 cm by 2 cm; c) 5 cm by 5 cm",
+       "kind": "text",
+       "choices": [],
+       "answer": "False",
        "accept": [
-        "a) 6 cm by 4 cm",
-        "b) 8 cm by 2 cm",
-        "c) 5 cm by 5 cm"
+        "False",
+        "false"
        ],
-       "paper_answer": "a), b) and c)",
-       "answer_full": "a), b) and c)",
+       "paper_answer": "False",
+       "answer_full": "False. A corner is missing. The area is 16 + 30 = 46 cm².",
        "points": 1,
-       "help": "Which rectangles have a perimeter of 20 cm? Circle all that apply.",
-       "read_aloud": "Which rectangles have a perimeter of 20 cm? Circle all that apply.",
+       "help": "True or false? The area of this shape is 8 × 8 = 64 cm². Explain why.",
+       "read_aloud": "True or false? The area of this shape is 8 × 8 = 64 cm². Explain why.",
        "model_boxes": false,
-       "answer_line": "a) 6 cm by 4 cm b) 8 cm by 2 cm c) 5 cm by 5 cm d) 10 cm by 10 cm",
+       "answer_line": "True False because",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g4-standard/w29.html",
+        "cell": "youdo-3"
+       },
        "source_lesson": {
-        "id": "G4_Perimeter_of_rectangles",
-        "title": "Perimeter of rectangles",
-        "url": "/lessons/g4-perimeter-of-rectangles/",
-        "slug": "g4-perimeter-of-rectangles",
+        "id": "G4_Area_of_compound_shapes",
+        "title": "Area of compound shapes",
+        "url": "/lessons/g4-area-of-compound-shapes/",
+        "slug": "g4-area-of-compound-shapes",
         "week": "W28",
-        "problem": "You Do 6",
-        "helper": ""
+        "problem": "You Do 4",
+        "helper": "tri"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -9984,8 +10010,7 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       },
-       "multi": true
+       }
       },
       {
        "id": "quiz-g4-standard-w29-5",
@@ -10045,9 +10070,9 @@
      "topic": "Schedules; missing angles; line plots with fractions"
     },
     "w30": {
-     "name": "Week 5 quiz",
+     "name": "Week 4 quiz",
      "week": 30,
-     "unit_week": 5,
+     "unit_week": 4,
      "block": "Measurement & Data",
      "subtitle": "Measurement",
      "paper": "quiz-g4-standard/w30.pdf",
@@ -10083,7 +10108,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -10120,6 +10145,12 @@
         "where": "quiz-g4-standard W30 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-standard W30 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -10415,7 +10446,7 @@
         "helper": "around"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -10469,7 +10500,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 8,
+      "warn": 9,
       "findings": [
        {
         "level": "WARN",
@@ -10488,6 +10519,12 @@
         "where": "quiz-g4-standard W31 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-standard W31 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -10660,7 +10697,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -10770,49 +10807,50 @@
        "review_of": {
         "week": 30,
         "gap": 1,
-        "lesson": "G4_Kilograms_and_kilometres"
+        "lesson": "G4_Millimetres_and_millilitres"
        },
        "ccss": [
         "4.MD.A.1"
        ],
-       "prompt": "Circle the best estimate for the mass of a bag of rice.",
-       "form_prompt": "Circle the best estimate for the mass of a bag of rice.",
+       "prompt": "Circle the best estimate for the capacity of a cup.",
+       "form_prompt": "Circle the best estimate for the capacity of a cup.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "a) 5 g",
-        "b) 5 kg",
-        "c) 500 kg",
-        "d) 5,000 kg"
+        "a) 25 mL",
+        "b) 250 mL",
+        "c) 25 L",
+        "d) 250 L"
        ],
-       "answer": "b) 5 kg",
+       "answer": "b) 250 mL",
        "accept": [
-        "b) 5 kg",
+        "b) 250 mL",
         "b",
-        "5 kg"
+        "250 mL",
+        "b) 250 ml"
        ],
-       "paper_answer": "b) 5 kg",
-       "answer_full": "b) 5 kg",
+       "paper_answer": "b) 250 mL",
+       "answer_full": "b) 250 mL",
        "points": 1,
-       "help": "Circle the best estimate for the mass of a bag of rice. Is it a) 5 g, b) 5 kg, c) 500 kg or d) 5,000 kg?",
-       "read_aloud": "Circle the best estimate for the mass of a bag of rice. Is it a) 5 g, b) 5 kg, c) 500 kg or d) 5,000 kg?",
+       "help": "Circle the best estimate for the capacity of a cup. Is it a) 25 mL, b) 250 mL, c) 25 L or d) 250 L?",
+       "read_aloud": "Circle the best estimate for the capacity of a cup. Is it a) 25 mL, b) 250 mL, c) 25 L or d) 250 L?",
        "model_boxes": false,
-       "answer_line": "a) 5 g b) 5 kg c) 500 kg d) 5,000 kg",
+       "answer_line": "a) 25 mL b) 250 mL c) 25 L d) 250 L",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G4_Kilograms_and_kilometres",
-        "title": "Kilograms and kilometers",
-        "url": "/lessons/g4-kilograms-and-kilometres/",
-        "slug": "g4-kilograms-and-kilometres",
+        "id": "G4_Millimetres_and_millilitres",
+        "title": "Millimeters and milliliters",
+        "url": "/lessons/g4-millimetres-and-millilitres/",
+        "slug": "g4-millimetres-and-millilitres",
         "week": "W30",
         "problem": "You Do 5",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -10875,9 +10913,9 @@
      "topic": "Customary units; measurement problems; schedules"
     },
     "w32": {
-     "name": "Week 7 quiz",
+     "name": "Week 6 quiz",
      "week": 32,
-     "unit_week": 7,
+     "unit_week": 6,
      "block": "Measurement & Data",
      "subtitle": "Measurement",
      "paper": "quiz-g4-standard/w32.pdf",
@@ -10938,7 +10976,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 1
      },
      "items": [
       {
@@ -11059,46 +11097,42 @@
        "review_of": {
         "week": 28,
         "gap": 4,
-        "lesson": "G4_Perimeter_of_rectangles"
+        "lesson": "G4_Area_of_compound_shapes"
        },
        "ccss": [
-        "4.MD.A.3"
+        "3.MD.C.6"
        ],
-       "prompt": "Which rectangles have a perimeter of 20 cm? Circle all that apply.",
-       "form_prompt": "Which rectangles have a perimeter of 20 cm? Circle all that apply.",
+       "prompt": "Find the area. Each square is 1 cm².",
+       "form_prompt": "Find the area. Each square is 1 cm². ___ cm²",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 6 cm by 4 cm",
-        "b) 8 cm by 2 cm",
-        "c) 5 cm by 5 cm",
-        "d) 10 cm by 10 cm"
-       ],
-       "answer": "a) 6 cm by 4 cm; b) 8 cm by 2 cm; c) 5 cm by 5 cm",
+       "kind": "number",
+       "choices": [],
+       "answer": "16",
        "accept": [
-        "a) 6 cm by 4 cm",
-        "b) 8 cm by 2 cm",
-        "c) 5 cm by 5 cm"
+        "16"
        ],
-       "paper_answer": "a), b) and c)",
-       "answer_full": "a), b) and c)",
+       "paper_answer": "16 cm²",
+       "answer_full": "16 cm²",
        "points": 1,
-       "help": "Which rectangles have a perimeter of 20 cm? Circle all that apply.",
-       "read_aloud": "Which rectangles have a perimeter of 20 cm? Circle all that apply.",
+       "help": "Find the area. Each square is 1 cm².",
+       "read_aloud": "Find the area. Each square is 1 cm².",
        "model_boxes": false,
-       "answer_line": "a) 6 cm by 4 cm b) 8 cm by 2 cm c) 5 cm by 5 cm d) 10 cm by 10 cm",
+       "answer_line": "___ cm²",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g4-standard/w32.html",
+        "cell": "youdo-2"
+       },
        "source_lesson": {
-        "id": "G4_Perimeter_of_rectangles",
-        "title": "Perimeter of rectangles",
-        "url": "/lessons/g4-perimeter-of-rectangles/",
-        "slug": "g4-perimeter-of-rectangles",
+        "id": "G4_Area_of_compound_shapes",
+        "title": "Area of compound shapes",
+        "url": "/lessons/g4-area-of-compound-shapes/",
+        "slug": "g4-area-of-compound-shapes",
         "week": "W28",
-        "problem": "You Do 6",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "poly"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -11106,8 +11140,7 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       },
-       "multi": true
+       }
       }
      ],
      "topic": "Metric measures"
@@ -11540,23 +11573,21 @@
        "ccss": [
         "4.OA.A.1"
        ],
-       "prompt": "Mia has 7 stickers. Leo has 3 times as many. Shade the bars. Write the equation.",
-       "form_prompt": "Mia has 7 stickers. Leo has 3 times as many. Shade the bars. Write the equation. l = (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Maha has 7 stickers. Luay has 3 times as many. Shade the bars. Write the equation.",
+       "form_prompt": "Maha has 7 stickers. Luay has 3 times as many. Shade the bars. Write the equation. l = (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "3; 7; 21",
        "accept": [
         "3; 7; 21",
-        "3, 7, 21",
-        "7; 3; 21",
-        "7, 3, 21"
+        "3, 7, 21"
        ],
        "paper_answer": "21 stickers",
-       "answer_full": "Mia: shade 1 box (7). Leo: shade 3 boxes (7 each). l = 3 × 7 = 21 stickers.",
+       "answer_full": "Maha: shade 1 box (7). Luay: shade 3 boxes (7 each). l = 3 × 7 = 21 stickers.",
        "points": 1,
-       "help": "Mia has 7 stickers. Leo has 3 times as many. Shade the bars. Write the equation.",
-       "read_aloud": "Mia has 7 stickers. Leo has 3 times as many. Shade the bars. Write the equation.",
+       "help": "Maha has 7 stickers. Luay has 3 times as many. Shade the bars. Write the equation.",
+       "read_aloud": "Maha has 7 stickers. Luay has 3 times as many. Shade the bars. Write the equation.",
        "model_boxes": false,
        "answer_line": "l = ___ × ___ = ___",
        "scoring": "auto",
@@ -11745,7 +11776,7 @@
        "review_of": {
         "week": 30,
         "gap": 4,
-        "lesson": "G4_Convert_units_of_length"
+        "lesson": "G4_Millimetres_and_millilitres"
        },
        "ccss": [
         "4.MD.A.1"
@@ -11759,24 +11790,24 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "True, False, True",
-       "answer_full": "True, False, True",
+       "paper_answer": "False, True, True",
+       "answer_full": "False, True, True",
        "points": 1,
        "help": "Circle True or False.",
        "read_aloud": "Circle True or False.",
        "model_boxes": false,
-       "answer_line": "1 m = 1,000 mm True False 50 cm = 5 m True False 2 km = 2,000 m True False",
+       "answer_line": "5 L = 500 mL True False 2,000 mm = 2 m True False 1 L 250 mL = 1,250 mL True False",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G4_Convert_units_of_length",
-        "title": "Convert units of length",
-        "url": "/lessons/g4-convert-units-of-length/",
-        "slug": "g4-convert-units-of-length",
+        "id": "G4_Millimetres_and_millilitres",
+        "title": "Millimeters and milliliters",
+        "url": "/lessons/g4-millimetres-and-millilitres/",
+        "slug": "g4-millimetres-and-millilitres",
         "week": "W30",
-        "problem": "You Do 5",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",

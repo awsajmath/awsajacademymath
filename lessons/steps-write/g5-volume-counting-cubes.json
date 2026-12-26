@@ -455,6 +455,7 @@
   }
  },
  "youdo-2": {
+  "mid": {"1": ["8"]},
   "goal": "We find: the shape with a volume of 12 cm³.",
   "steps": [
    "B: 4 cubes in a layer, 2 layers. 4 × 2 = 8. No.",

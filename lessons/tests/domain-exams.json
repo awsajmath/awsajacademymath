@@ -34,8 +34,8 @@
      ]
     }
    },
-   "items": 10,
-   "minutes": 15,
+   "items": 11,
+   "minutes": 16,
    "pages": {
     "pre": 4,
     "post": 4
@@ -323,11 +323,11 @@
      ]
     }
    },
-   "items": 12,
-   "minutes": 20,
+   "items": 13,
+   "minutes": 22,
    "pages": {
     "pre": 4,
-    "post": 4
+    "post": 5
    },
    "standards_taught": [
     "1.NBT.A.1",
@@ -384,8 +384,8 @@
      ]
     }
    },
-   "items": 8,
-   "minutes": 14,
+   "items": 9,
+   "minutes": 15,
    "pages": {
     "pre": 3,
     "post": 3
@@ -439,10 +439,10 @@
      ]
     }
    },
-   "items": 9,
-   "minutes": 15,
+   "items": 10,
+   "minutes": 17,
    "pages": {
-    "pre": 4,
+    "pre": 5,
     "post": 4
    },
    "standards_taught": [
@@ -496,11 +496,11 @@
      ]
     }
    },
-   "items": 12,
-   "minutes": 20,
+   "items": 13,
+   "minutes": 22,
    "pages": {
-    "pre": 4,
-    "post": 4
+    "pre": 5,
+    "post": 5
    },
    "standards_taught": [
     "1.OA.A.1",
@@ -561,11 +561,11 @@
      ]
     }
    },
-   "items": 14,
-   "minutes": 25,
+   "items": 17,
+   "minutes": 31,
    "pages": {
-    "pre": 4,
-    "post": 4
+    "pre": 5,
+    "post": 5
    },
    "standards_taught": [
     "2.NBT.A.1",
@@ -628,11 +628,11 @@
      ]
     }
    },
-   "items": 14,
-   "minutes": 25,
+   "items": 16,
+   "minutes": 29,
    "pages": {
-    "pre": 5,
-    "post": 5
+    "pre": 6,
+    "post": 6
    },
    "standards_taught": [
     "2.MD.A.1",
@@ -864,11 +864,11 @@
      ]
     }
    },
-   "items": 16,
-   "minutes": 30,
+   "items": 17,
+   "minutes": 32,
    "pages": {
-    "pre": 5,
-    "post": 5
+    "pre": 6,
+    "post": 6
    },
    "standards_taught": [
     "3.OA.A.1",
@@ -931,11 +931,11 @@
      ]
     }
    },
-   "items": 8,
-   "minutes": 15,
+   "items": 9,
+   "minutes": 17,
    "pages": {
-    "pre": 3,
-    "post": 3
+    "pre": 4,
+    "post": 4
    },
    "standards_taught": [
     "3.NF.A.1",
@@ -986,11 +986,11 @@
      ]
     }
    },
-   "items": 16,
-   "minutes": 30,
+   "items": 22,
+   "minutes": 42,
    "pages": {
-    "pre": 5,
-    "post": 5
+    "pre": 7,
+    "post": 7
    },
    "standards_taught": [
     "3.MD.A.1",
@@ -1104,11 +1104,11 @@
      ]
     }
    },
-   "items": 12,
-   "minutes": 24,
+   "items": 15,
+   "minutes": 30,
    "pages": {
-    "pre": 3,
-    "post": 3
+    "pre": 4,
+    "post": 4
    },
    "standards_taught": [
     "4.NBT.A.1",
@@ -1165,11 +1165,11 @@
      ]
     }
    },
-   "items": 14,
-   "minutes": 28,
+   "items": 17,
+   "minutes": 34,
    "pages": {
-    "pre": 4,
-    "post": 4
+    "pre": 5,
+    "post": 5
    },
    "standards_taught": [
     "4.NF.A.1",
@@ -1405,11 +1405,11 @@
      ]
     }
    },
-   "items": 14,
-   "minutes": 28,
+   "items": 17,
+   "minutes": 34,
    "pages": {
-    "pre": 4,
-    "post": 4
+    "pre": 5,
+    "post": 5
    },
    "standards_taught": [
     "5.NBT.A.1",
@@ -1468,11 +1468,11 @@
      ]
     }
    },
-   "items": 14,
-   "minutes": 28,
+   "items": 16,
+   "minutes": 32,
    "pages": {
-    "pre": 5,
-    "post": 5
+    "pre": 6,
+    "post": 6
    },
    "standards_taught": [
     "5.NF.A.1",
@@ -1647,11 +1647,11 @@
      ]
     }
    },
-   "items": 8,
-   "minutes": 16,
+   "items": 9,
+   "minutes": 18,
    "pages": {
-    "pre": 2,
-    "post": 2
+    "pre": 3,
+    "post": 3
    },
    "standards_taught": [
     "5.OA.A.1",

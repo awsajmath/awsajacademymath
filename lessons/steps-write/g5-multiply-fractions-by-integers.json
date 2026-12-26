@@ -377,6 +377,7 @@
   }
  },
  "youdo-3": {
+  "mid": {"4": ["2"]},
   "goal": "We find: 3/4 × 6. Then we circle the answer.",
   "steps": [
    "Multiply the top: 3 × 6 = 18. That is 18/4.",

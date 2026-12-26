@@ -2171,6 +2171,7 @@
   ]
  },
  "wedo-1": {
+  "mid": {"2": ["452"]},
   "goal": "We decide: can Mo buy the phone?",
   "steps": [
    "Add the money spent: 349 + 199 = 548.",

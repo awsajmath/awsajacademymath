@@ -464,6 +464,7 @@
   }
  },
  "pre-2": {
+  "mid": {"2": ["2"]},
   "goal": "We find: 96 ÷ 3.",
   "steps": [
    "9 tens ÷ 3 = 3 tens. Write 3 over the 9.",

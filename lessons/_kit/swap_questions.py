@@ -45,6 +45,7 @@ def scaled(c, fit):
     if t != 1:
         small = lambda m: re.sub(r'var\(--bh\)', f'(var(--bh) * {t:g})', re.sub(r'([\d.]+)mm', lambda n: f'{float(n.group(1)) * t:.2f}mm', m.group(0)))
         c = re.sub(r'<p class="ans\b.*?</p>', small, c, flags=re.S)
+        c = re.sub(r'(--csq:|6\.4 \* )([\d.]+)mm', lambda n: f'{n.group(1)}{float(n.group(2)) * t:g}mm', c)      # the squared paper of the question
         c = re.sub(r'(<span class="ch[^"]*")>', rf'\1 style="font-size:calc(20pt * var(--fs) * var(--k) * {t:g})">', c)
     return c
 

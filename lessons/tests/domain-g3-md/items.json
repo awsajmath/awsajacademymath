@@ -827,8 +827,8 @@
      "name": "Version A",
      "paper": "domain-g3-md/domain-pre.pdf",
      "key": "domain-g3-md/domain-pre-key.pdf",
-     "pages": 5,
-     "minutes": 30,
+     "pages": 7,
+     "minutes": 42,
      "items": [
       {
        "id": "DOMAIN_G3_MD-domain-pre-1",
@@ -1656,6 +1656,320 @@
          "weeks": "W20-W31"
         }
        ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-17",
+       "n": 17,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
+       "prompt": "A game starts at 3:15 and ends at 3:50. How many minutes is the game?",
+       "form_prompt": "A game starts at 3:15 and ends at 3:50. How many minutes is the game? ___ minutes",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "35",
+       "accept": [
+        "35"
+       ],
+       "paper_answer": "35",
+       "answer_full": "35",
+       "points": 1,
+       "help": "Say: \"A game starts at 3:15 and ends at 3:50. How many minutes is the game?\" Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A game starts at 3:15 and ends at 3:50. How many minutes is the game?\" Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ minutes",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Hours_and_minutes_use_start_and_end_times",
+        "title": "Hours and minutes - use start and end times",
+        "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
+        "week": "W26",
+        "problem": "New question",
+        "helper": "se_clocks",
+        "slug": "g2-hours-and-minutes-use-start-and-end-times"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W20-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-18",
+       "n": 18,
+       "ccss": [
+        "3.MD.C.7"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.7",
+       "prompt": "A garden is 6 m long and 4 m wide. Find its area.",
+       "form_prompt": "A garden is 6 m long and 4 m wide. Find its area. (a) ___ × (b) ___ = (c) ___ square m Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 4; 24",
+       "accept": [
+        "6; 4; 24",
+        "6, 4, 24"
+       ],
+       "paper_answer": "24",
+       "answer_full": "6; 4; 24",
+       "points": 1,
+       "help": "Say: \"A garden is 6 m long and 4 m wide. Find its area.\" Read the answer line: \"blank × blank = blank square m\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A garden is 6 m long and 4 m wide. Find its area.\" Read the answer line: \"blank × blank = blank square m\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ × ___ = ___ square m",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Area_as_multiplication",
+        "title": "Area as multiplication",
+        "url": "/lessons/g3-area-as-multiplication/",
+        "week": "W21",
+        "problem": "New question",
+        "helper": "area",
+        "slug": "g3-area-as-multiplication"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W20-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-19",
+       "n": 19,
+       "ccss": [
+        "3.MD.B.4"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
+       "prompt": "Draw an X for each ribbon.",
+       "form_prompt": "Draw an X for each ribbon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2 inches: 1 X",
+       "answer_full": "2 inches: 1 X. 2 1/2 inches: 2 Xs. 3 inches: 3 Xs.",
+       "points": 1,
+       "help": "Say: \"Draw an X for each ribbon.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw an X for each ribbon.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-19.png",
+       "source_lesson": {
+        "id": "G3_Build_a_line_plot_from_inch_measurements",
+        "title": "Build a line plot from inch measurements",
+        "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
+        "week": "W25",
+        "problem": "New question",
+        "helper": "lplot",
+        "slug": "g3-build-a-line-plot-from-inch-measurements"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W20-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-20",
+       "n": 20,
+       "ccss": [
+        "3.MD.C.7"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.7",
+       "prompt": "Add the two areas.",
+       "form_prompt": "Add the two areas. 35 + (a) ___ = (b) ___ square units Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "14; 49",
+       "accept": [
+        "14; 49",
+        "14, 49"
+       ],
+       "paper_answer": "49",
+       "answer_full": "14; 49",
+       "points": 1,
+       "help": "Say: \"Add the two areas.\" Point to the picture. Read the answer line: \"35 + blank = blank square units\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add the two areas.\" Point to the picture. Read the answer line: \"35 + blank = blank square units\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "35 + ___ = ___ square units",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-20.png",
+       "source_lesson": {
+        "id": "G3_Distributive_and_additive_area",
+        "title": "Distributive and additive area",
+        "url": "/lessons/g3-distributive-and-additive-area/",
+        "week": "W21",
+        "problem": "New question",
+        "helper": "SPL",
+        "slug": "g3-distributive-and-additive-area"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W20-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-21",
+       "n": 21,
+       "ccss": [
+        "3.MD.C.7"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.7",
+       "prompt": "Find the area of A and B. Then add.",
+       "form_prompt": "Find the area of A and B. Then add. A = (a) ___ B = (b) ___ Total = (c) ___ square m Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "8; 24; 32",
+       "accept": [
+        "8; 24; 32",
+        "8, 24, 32"
+       ],
+       "paper_answer": "32",
+       "answer_full": "8; 24; 32",
+       "points": 1,
+       "help": "Say: \"Find the area of A and B. Then add.\" Point to the picture. Read the answer line: \"A = blank B = blank Total = blank square m\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area of A and B. Then add.\" Point to the picture. Read the answer line: \"A = blank B = blank Total = blank square m\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A = ___ B = ___ Total = ___ square m",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-21.png",
+       "source_lesson": {
+        "id": "G3_Distributive_and_additive_area",
+        "title": "Distributive and additive area",
+        "url": "/lessons/g3-distributive-and-additive-area/",
+        "week": "W21",
+        "problem": "New question",
+        "helper": "SPL",
+        "slug": "g3-distributive-and-additive-area"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W20-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-22",
+       "n": 22,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.D.8",
+       "prompt": "Both shapes have a perimeter of 14 cm. Which has the greater area?",
+       "form_prompt": "Both shapes have a perimeter of 14 cm. Which has the greater area?",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "They are the same."
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
+       "points": 1,
+       "help": "Say: \"Both shapes have a perimeter of 14 cm. Which has the greater area?\" Point to the picture. Read the choices: \"A\", \"B\", \"They are the same.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Both shapes have a perimeter of 14 cm. Which has the greater area?\" Point to the picture. Read the choices: \"A\", \"B\", \"They are the same.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A B They are the same.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-22.png",
+       "source_lesson": {
+        "id": "G3_Perimeter_of_a_rectangle",
+        "title": "Perimeter of a rectangle",
+        "url": "/lessons/g3-perimeter-of-a-rectangle/",
+        "week": "W22",
+        "problem": "New question",
+        "helper": "rect",
+        "slug": "g3-perimeter-of-a-rectangle"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W20-W31"
+        }
+       ]
       }
      ],
      "week": "W31"
@@ -1664,8 +1978,8 @@
      "name": "Version B",
      "paper": "domain-g3-md/domain-post.pdf",
      "key": "domain-g3-md/domain-post-key.pdf",
-     "pages": 5,
-     "minutes": 30,
+     "pages": 7,
+     "minutes": 42,
      "items": [
       {
        "id": "DOMAIN_G3_MD-domain-post-1",
@@ -2481,6 +2795,320 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W20-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-17",
+       "n": 17,
+       "ccss": [
+        "3.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.A.1",
+       "prompt": "A show starts at 4:20 and ends at 4:45. How many minutes is the show?",
+       "form_prompt": "A show starts at 4:20 and ends at 4:45. How many minutes is the show? ___ minutes",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "25",
+       "accept": [
+        "25"
+       ],
+       "paper_answer": "25",
+       "answer_full": "25",
+       "points": 1,
+       "help": "Say: \"A show starts at 4:20 and ends at 4:45. How many minutes is the show?\" Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A show starts at 4:20 and ends at 4:45. How many minutes is the show?\" Read the answer line: \"blank minutes\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ minutes",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Hours_and_minutes_use_start_and_end_times",
+        "title": "Hours and minutes - use start and end times",
+        "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
+        "week": "W26",
+        "problem": "New question",
+        "helper": "se_clocks",
+        "slug": "g2-hours-and-minutes-use-start-and-end-times"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W20-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-18",
+       "n": 18,
+       "ccss": [
+        "3.MD.C.7"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.7",
+       "prompt": "A room is 7 m long and 5 m wide. Find its area.",
+       "form_prompt": "A room is 7 m long and 5 m wide. Find its area. (a) ___ × (b) ___ = (c) ___ square m Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 5; 35",
+       "accept": [
+        "7; 5; 35",
+        "7, 5, 35"
+       ],
+       "paper_answer": "35",
+       "answer_full": "7; 5; 35",
+       "points": 1,
+       "help": "Say: \"A room is 7 m long and 5 m wide. Find its area.\" Read the answer line: \"blank × blank = blank square m\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A room is 7 m long and 5 m wide. Find its area.\" Read the answer line: \"blank × blank = blank square m\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ × ___ = ___ square m",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Area_as_multiplication",
+        "title": "Area as multiplication",
+        "url": "/lessons/g3-area-as-multiplication/",
+        "week": "W21",
+        "problem": "New question",
+        "helper": "area",
+        "slug": "g3-area-as-multiplication"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W20-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-19",
+       "n": 19,
+       "ccss": [
+        "3.MD.B.4"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.B.4",
+       "prompt": "Draw an X for each pencil.",
+       "form_prompt": "Draw an X for each pencil. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "4 inches: 3 Xs",
+       "answer_full": "4 inches: 3 Xs. 4 1/2 inches: 1 X. 5 inches: 2 Xs.",
+       "points": 1,
+       "help": "Say: \"Draw an X for each pencil.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw an X for each pencil.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-19.png",
+       "source_lesson": {
+        "id": "G3_Build_a_line_plot_from_inch_measurements",
+        "title": "Build a line plot from inch measurements",
+        "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
+        "week": "W25",
+        "problem": "New question",
+        "helper": "lplot",
+        "slug": "g3-build-a-line-plot-from-inch-measurements"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W20-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-20",
+       "n": 20,
+       "ccss": [
+        "3.MD.C.7"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.7",
+       "prompt": "Add the two areas.",
+       "form_prompt": "Add the two areas. 30 + (a) ___ = (b) ___ square units Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "18; 48",
+       "accept": [
+        "18; 48",
+        "18, 48"
+       ],
+       "paper_answer": "48",
+       "answer_full": "18; 48",
+       "points": 1,
+       "help": "Say: \"Add the two areas.\" Point to the picture. Read the answer line: \"30 + blank = blank square units\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add the two areas.\" Point to the picture. Read the answer line: \"30 + blank = blank square units\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "30 + ___ = ___ square units",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-20.png",
+       "source_lesson": {
+        "id": "G3_Distributive_and_additive_area",
+        "title": "Distributive and additive area",
+        "url": "/lessons/g3-distributive-and-additive-area/",
+        "week": "W21",
+        "problem": "New question",
+        "helper": "SPL",
+        "slug": "g3-distributive-and-additive-area"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W20-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-21",
+       "n": 21,
+       "ccss": [
+        "3.MD.C.7"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.C.7",
+       "prompt": "Find the area of A and B. Then add.",
+       "form_prompt": "Find the area of A and B. Then add. A = (a) ___ B = (b) ___ Total = (c) ___ square m Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 28; 34",
+       "accept": [
+        "6; 28; 34",
+        "6, 28, 34"
+       ],
+       "paper_answer": "34",
+       "answer_full": "6; 28; 34",
+       "points": 1,
+       "help": "Say: \"Find the area of A and B. Then add.\" Point to the picture. Read the answer line: \"A = blank B = blank Total = blank square m\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area of A and B. Then add.\" Point to the picture. Read the answer line: \"A = blank B = blank Total = blank square m\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A = ___ B = ___ Total = ___ square m",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-21.png",
+       "source_lesson": {
+        "id": "G3_Distributive_and_additive_area",
+        "title": "Distributive and additive area",
+        "url": "/lessons/g3-distributive-and-additive-area/",
+        "week": "W21",
+        "problem": "New question",
+        "helper": "SPL",
+        "slug": "g3-distributive-and-additive-area"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W20-W31"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-22",
+       "n": 22,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.D.8",
+       "prompt": "Both shapes have a perimeter of 16 cm. Which has the greater area?",
+       "form_prompt": "Both shapes have a perimeter of 16 cm. Which has the greater area?",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "They are the same."
+       ],
+       "answer": "A",
+       "accept": [
+        "A",
+        "a"
+       ],
+       "paper_answer": "A",
+       "answer_full": "A",
+       "points": 1,
+       "help": "Say: \"Both shapes have a perimeter of 16 cm. Which has the greater area?\" Point to the picture. Read the choices: \"A\", \"B\", \"They are the same.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Both shapes have a perimeter of 16 cm. Which has the greater area?\" Point to the picture. Read the choices: \"A\", \"B\", \"They are the same.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A B They are the same.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-22.png",
+       "source_lesson": {
+        "id": "G3_Perimeter_of_a_rectangle",
+        "title": "Perimeter of a rectangle",
+        "url": "/lessons/g3-perimeter-of-a-rectangle/",
+        "week": "W22",
+        "problem": "New question",
+        "helper": "rect",
+        "slug": "g3-perimeter-of-a-rectangle"
+       },
+       "how": "written for this assessment",
+       "numbers_changed": {},
+       "added": true,
        "pacings": [
         "S",
         "P",
