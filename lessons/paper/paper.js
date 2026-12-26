@@ -484,7 +484,11 @@
      rung-pre.html), each question is rebuilt from it in the paper's order: its drawings (.vis, drawn as big as the room
      allows), its answer lines (.ans, with the joined digit box) and its choices to circle. The paper's answers (data-an)
      only give the number of digit spaces in the student view; the key view writes them in red, shown on the last step.
+     26 Dec: its other lines too: words to circle in a line (.frame .pick), a calculation (.cq, .big), lettered choices (.chl5),
+     a line to write on (.wline), a box to draw in, a drawing on its own. 327 questions made only of these had no parts and fell
+     back to the cut-out, which the live site does not have: a blank slide. 839 more showed without their "Yes No" or answer box.
      No twin, or a different number of questions: the cut-out picture. */
+  const LINES = '.vis, .ans, .choices, .chl5, .frame, .cq, .big, .wline, .drawbox, svg, p';
   async function paperCells(F, n, isKey) {
     const h = String(F.paper || '').replace(/\.pdf$/i, '.html');
     if (!/\.html$/.test(h)) return null;
@@ -492,15 +496,27 @@
     const doc = new DOMParser().parseFromString(txt, 'text/html');
     const cells = [...doc.querySelectorAll('.cell[data-q]')];
     if (cells.length !== n) return null;
+    // the paper's next line in this question already has a box or choices for the answer
+    const answerAfter = el => { const l = [...el.closest('.cell').querySelectorAll('.ans, .frame, .choices, .chl5, .drawbox, svg')]; return l.some(x => el.compareDocumentPosition(x) & 4 && (!x.matches('.frame, .ans') || x.querySelector('.box, .pick'))); };
+    // the key: the words to circle that the paper's own key rings in red (_kit/tests/key_rings.py writes rings.json)
+    const PICK = '.pick, span[style*="border:1px solid"]';
+    let rings = null;
+    if (isKey && cells.some(c => c.querySelector(PICK))) try { rings = (await getJSON(site('lessons/paper/rings.json')))[h.replace(/^lessons\/tests\//, '').replace(/\.html$/, '')]; } catch (e) { rings = null; }
     const numOf = c => { const x = c.querySelector('.qh .num, .num'); return x ? x.textContent.trim() : ''; };
-    return cells.map(c => {
-      const parts = [];
-      c.querySelectorAll('.vis, .ans, .choices').forEach(el => {
-        if (el.parentElement.closest('.vis, .ans, .choices')) return;
-        if (el.matches('.vis')) [...el.querySelectorAll('svg')].filter(sv => !sv.parentElement.closest('svg')).forEach(sv => {
+    return cells.map((c, ci) => {
+      const parts = [], mine = [...c.querySelectorAll(PICK)], ring = rings && rings[ci + 1];
+      if (ring && ring[0] === mine.map(x => x.textContent.trim()).join('|')) ring[1].forEach(i => mine[i].setAttribute('data-ring', ''));
+      c.querySelectorAll(LINES).forEach(el => {
+        const up = el.parentElement.closest(LINES);
+        if ((up && c.contains(up)) || el.closest('.qh, .prompt, .cpr')) return;
+        if (el.matches('.vis, svg')) (el.matches('svg') ? [el] : [...el.querySelectorAll('svg')]).filter(sv => !sv.parentElement.closest('svg')).forEach(sv => {
           const f = fitSvg(sv); if (f) parts.push(f);
         });
-        else if (el.matches('.ans')) {
+        else if (el.matches('.wline')) parts.push({ t: 'wl' });
+        else if (el.matches('.drawbox')) parts.push({ t: 'draw' });
+        else if (el.matches('.choices, .chl5')) parts.push({ t: 'chs', list: [...el.querySelectorAll('.ch')].map(chText) });
+        else {
+          if (!el.textContent.trim() && !el.querySelector('.box, .wl')) return;
           const cl = el.cloneNode(true);
           cl.querySelectorAll('.box').forEach(b => {
             const an = (b.getAttribute('data-an') || '').trim(), dg = isDigits(an) ? an.replace(/,/g, '').length : 0;
@@ -508,9 +524,14 @@
             b.replaceWith(...t.childNodes);
           });
           cl.querySelectorAll('svg').forEach(x => x.remove());
+          // words to circle: .pick, or a word or sign with its own border ("50 (+) / (−) 16")
+          cl.querySelectorAll(PICK).forEach(x => { x.className = 'pp-pick' + (x.hasAttribute('data-ring') ? ' pp-right' : ''); x.removeAttribute('data-ring'); });
+          cl.querySelectorAll('.wl').forEach(x => { x.className = 'pp-wl'; });
+          // a calculation the paper leaves room under ("85 cm − 13 cm =") gets its answer box on the slide
+          if (/=\s*$/.test(cl.textContent) && !cl.querySelector('.pp-box') && !answerAfter(el)) cl.insertAdjacentHTML('beforeend', ' ' + wideBox(null));
           cl.querySelectorAll('*').forEach(x => { x.removeAttribute('style'); x.removeAttribute('data-an'); });
           parts.push({ t: 'ans', h: cl.innerHTML });
-        } else parts.push({ t: 'chs', list: [...el.querySelectorAll('.ch')].map(chText) });
+        }
       });
       return { num: numOf(c), parts };
     });
@@ -847,6 +868,23 @@
   const isDigits = s => /^\d[\d,]*$/.test(String(s || '').trim());
   // an answer the digit boxes can hold: a whole number, a decimal, a time, a number below 0, or a sign (<, > or =)
   const fitsBoxes = s => /^(?:[−-]?\d[\d,]*(?:[.:]\d+)?|[<>=])$/.test(String(s || '').trim());
+  // the key: the right words to circle ("True" / "False") that the paper's own key does not ring (paperCells), read from the
+  // answer: one part of the answer for each line of words, or, for "light, small, short", each word that is a whole part
+  function markPicks(o) {
+    const L = o.parts.filter(p => p.t === 'ans' && /class="pp-pick/.test(p.h)); if (!L.length || L.some(p => /pp-pick pp-right/.test(p.h))) return;
+    const lc = x => plain(x).toLowerCase().replace(/[.\s]+$/, '').trim(), all = String(o.paper_answer != null && o.paper_answer !== '' ? o.paper_answer : o.answer), segs = all.split(/\s*(?:[;·|]|,(?!\d))\s*/).map(lc);
+    const has = (a, x) => new RegExp('(^|[^a-z])' + x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[^a-z])').test(a);
+    const words = p => [...p.h.matchAll(/<span class="pp-pick">([^<]*)<\/span>/g)].map(m => lc(m[1])).filter(Boolean);
+    const mark = (p, ok) => { if (words(p).every(ok)) return; p.h = p.h.replace(/<span class="pp-pick">([^<]*)<\/span>/g, (m, w) => lc(w) && ok(lc(w)) ? m.replace('"pp-pick"', '"pp-pick pp-right"') : m); };
+    // one word of a line is named in its part of the answer, and only one: that word
+    const one = (p, a) => { const W = words(p), in1 = W.filter(x => a === x || a.indexOf(x + '.') === 0), in2 = W.filter(x => has(a, x) && !W.some(y => y !== x && y.length > x.length && has(y, x) && has(a, y)));
+      // "30 + / − 10 = ?" with the answer "30 − 10 = ?": the sign that makes the line in the answer
+      const sg = p.h.match(/([\d,.]+)\s*<span class="pp-pick">([+−×÷-])<\/span>\s*\/\s*<span class="pp-pick">([+−×÷-])<\/span>\s*([\d,.]+)/), in3 = sg ? [sg[2], sg[3]].filter(x => a.replace(/\s/g, '').indexOf(sg[1] + x + sg[4]) >= 0) : [];
+      const r = in3.length === 1 ? in3[0] : in1.length === 1 ? in1[0] : in2.length === 1 && /[a-z]/.test(in2[0]) ? in2[0] : null; if (r) mark(p, x => x === r); return !!r; };
+    if (L.length > 1 && segs.length === L.length) { L.forEach((p, i) => one(p, segs[i])); return; }
+    if (segs.length > 1 && L.some(p => words(p).some(x => segs.indexOf(x) >= 0))) { L.forEach(p => mark(p, x => segs.indexOf(x) >= 0)); return; }
+    if (L.length === 1) one(L[0], lc(all));
+  }
   // a question card drawn from the item (items with no cut-out): number, words, the focus picture, the answer room.
   // Key view only (o.answer is there): the right choice and the box digits are written in, shown at the last step.
   function card(o) {
@@ -857,8 +895,9 @@
     const kd = key && fitsBoxes(o.paper_answer || o.answer) ? String(o.paper_answer || o.answer) : null;
     let ans = '', cls = '';
     if (o.parts) {                                      // the paper's own question: drawings, answer lines, choices, in order
+      if (key) markPicks(o);
       const body = o.parts.map(pt => pt.t === 'fig' ? `<div class="pp-fig vis">${pt.h}</div>` : pt.t === 'ans' ? `<div class="pp-aline">${pt.h}</div>`
-        : pt.t === 'wl' ? '<div class="pp-wline"></div>'
+        : pt.t === 'wl' ? '<div class="pp-wline"></div>' : pt.t === 'draw' ? '<div class="pp-draw"></div>'
         : `<div class="pp-circle pp-chs">${pt.list.map(c => `<span${right(c)}>${chLine(c)}</span>`).join('')}</div>`).join('');
       const figs = o.parts.filter(pt => pt.t === 'fig').length, hasAns = o.parts.some(pt => pt.t !== 'fig');
       // the answer is written in the picture (or nowhere on the paper): the key gives it under the picture
@@ -929,7 +968,7 @@
     const raw = String(o.paper_answer != null && o.paper_answer !== '' ? o.paper_answer : o.answer || '');
     const fin = isDigits(raw) ? digitBox(0, raw) : `<b>${esc(raw)}</b>`;
     return `<div class="pp-kp" data-n="${st.length}" data-k="0" data-steps="${esc(JSON.stringify(st))}"><div class="pp-kh"><b>Show steps</b><span class="pp-of">Step 0 of ${st.length}</span></div>` +
-      `<ol class="pp-steps">${st.map((x, i) => `<li class="pp-step" style="--sc:${x.color}"><span class="pp-sn">${i + 1}</span><span class="pp-sw">${esc(x.what)}</span>${x.chg ? `<span class="pp-sc">${esc(x.chg)}</span>` : ''}</li>`).join('')}</ol>` +
+      `<ol class="pp-steps">${st.map((x, i) => `<li class="pp-step" style="--sc:${x.color}"><span class="pp-sn">${i + 1}</span><span class="pp-sw">${esc(x.what)}</span>${x.chg ? `<span class="pp-sc${String(x.chg).length > 22 ? ' pp-long' : ''}">${esc(x.chg)}</span>` : ''}</li>`).join('')}</ol>` +
       `<div class="pp-kb"><button type="button" data-step="back">Back a step</button><button type="button" data-step="next" class="pp-go">Next step</button><button type="button" data-step="start">Start over</button></div>` +
       `<div class="answer pp-ans" hidden><span>Answer</span> ${fin}</div></div>`;
   }
@@ -1749,7 +1788,28 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
     const sizeOn = () => { const S = document.querySelector('#stage section.on'); if (!S) return;
       const st = document.getElementById('stage'), k = st ? st.getBoundingClientRect().width / 1600 : 1, d = S.querySelector('.pp-box i');
       const px = (d ? parseFloat(getComputedStyle(d).fontSize) : 76) * k;
-      S.querySelectorAll('.pp-side .pp-fig svg').forEach(sv => sizeAxisLabels(sv, px)); };
+      S.querySelectorAll('.pp-side .pp-fig svg').forEach(sv => sizeAxisLabels(sv, px));
+      S.querySelectorAll('.pp-card .pp-circle').forEach(spaceOut);
+      S.querySelectorAll('.pp-card.pp-wide').forEach(fitWide); };
+    // words to circle stand apart, so "flat face" and "corner" do not read as one line; long ones go under each other
+    function spaceOut(c) {
+      if (c.dataset.fit || c.querySelector('svg, .pp-chpic')) return; c.dataset.fit = 1;
+      const px = parseFloat(getComputedStyle(c).fontSize), K = [...c.children], rect = e => e.getBoundingClientRect();
+      const bad = () => { const k = rect(c).width / (c.offsetWidth || 1) || 1, fs = parseFloat(getComputedStyle(c).fontSize);
+        return K.some((e, i) => { const a = rect(e), n = K[i + 1] && rect(K[i + 1]); return (!e.querySelector('*') && a.height > 2.4 * fs * k) || (n && (n.top >= a.bottom || n.left - a.right < 60 * k)); }); };
+      let z = 1; while (bad() && z > 0.62) { z -= 0.06; c.style.fontSize = Math.round(px * z) + 'px'; }
+      if (bad()) { c.classList.add('pp-stack'); c.style.fontSize = Math.min(px, 64) + 'px'; }
+    }
+    // a question with many lines: its words, boxes and choices get smaller together until all of it is in its card and its
+    // drawings keep a size the class can read (26 Dec: three "True False" lines ran out of the card)
+    function fitWide(c) {
+      if (c.dataset.fit) return; c.dataset.fit = 1;
+      const kids = [...c.children].filter(e => !e.matches('.pp-fig')), figs = [...c.querySelectorAll(':scope > .pp-fig')];
+      const bad = () => { const r = c.getBoundingClientRect(), k = r.width / (c.offsetWidth || 1);
+        return c.scrollHeight > c.clientHeight + 2 || c.scrollWidth > c.clientWidth + 2 || [...c.children].some(e => { const b = e.getBoundingClientRect(); return b.top < r.top - 1 || b.bottom > r.bottom + 1; })
+          || (figs.length && figs.some(f => f.getBoundingClientRect().height < 230 * k)); };
+      for (let z = 0.94; z > 0.42 && bad(); z -= 0.06) kids.forEach(e => { e.style.zoom = (e.matches('.pp-ch') ? Math.max(z, 0.76) : z).toFixed(2); });
+    }
     new MutationObserver(() => requestAnimationFrame(sizeOn)).observe(document.getElementById('stage') || document.body, { subtree: true, attributes: true, attributeFilter: ['class'] });
     setTimeout(sizeOn, 300);
   }
