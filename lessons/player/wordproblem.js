@@ -6,7 +6,7 @@
    Data: lessons/papers/<slug>/arabic.json { "<English>": [Arabic, start, length] } and wordproblems/<slug>.bin (the lesson's
    sounds in one file, loaded on the first tap), both made by lessons/_kit/hearit/problems.py. A problem gets its buttons only
    while its English is exactly the English in the data, so a changed problem never shows old Arabic.
-   window.AwsajWordProblem: ready (a promise), stop(). */
+   window.AwsajWordProblem: ready (a promise), stop(), voice(), read(text, when done), hush(). */
 (function () {
   'use strict';
   const L = window.LESSON, P = window.AwsajPlayer, stage = document.getElementById('stage');
@@ -71,14 +71,15 @@
     [/ ?°C?/g, m => (/C/.test(m) ? ' degrees Celsius' : ' degrees')], [/%/g, ' percent'], [/ × /g, ' times '], [/ = /g, ' equals '], [/ ≈ /g, ' is about '], [/ \+ /g, ' plus '], [/ > /g, ' is more than '], [/ : (?=[a-z\d])/g, ' to ']];
   const say = t => SAY.reduce((x, [a, b]) => x.replace(a, b), t);
   // one sentence at a time: Chrome stops a voice that talks for more than about 14 seconds
-  function english(t, b) {
-    const v = voice(); if (!v) return;
-    begin(b); const me = run, q = say(t).match(/[^.?!]+(?:[.?!](?=\d)[^.?!]*)*[.?!]*/g) || [t]; let i = 0;
+  function english(t, b) { if (voice()) { begin(b); read(t, stop); } }
+  function read(t, end) {
+    const v = voice(); if (!v) return false; const me = run, q = say(t).match(/[^.?!]+(?:[.?!](?=\d)[^.?!]*)*[.?!]*/g) || [t]; let i = 0;
     (function next() {
-      if (me !== run) return; if (i >= q.length) { stop(); return; }
-      const u = new SpeechSynthesisUtterance(q[i++].trim()); u.voice = v; u.lang = v.lang; u.rate = RATE; u.onend = next; u.onerror = () => { if (me === run) stop(); };
+      if (me !== run) return; if (i >= q.length) { end(); return; }
+      const u = new SpeechSynthesisUtterance(q[i++].trim()); u.voice = v; u.lang = v.lang; u.rate = RATE; u.onend = next; u.onerror = () => { if (me === run) end(); };
       synth.speak(u);
     })();
+    return true;
   }
   async function arabic(r, b) {
     begin(b); const me = run;
@@ -180,7 +181,7 @@
   if (synth && synth.addEventListener) synth.addEventListener('voiceschanged', enOn);
   window.addEventListener('pagehide', stop); window.addEventListener('resize', () => { if (pdf) page(); });
 
-  const A = window.AwsajWordProblem = { stop: () => { stop(); hide(); } };
+  const A = window.AwsajWordProblem = { stop: () => { stop(); hide(); }, voice, read: (t, end) => { stop(); return read(t, end); }, hush: () => { if (synth && (synth.speaking || synth.pending)) stop(); } };      // voice, read, hush: for the key word lines (hearit.js)
   A.ready = fetch(DIR + 'index.json').then(r => (r.ok ? r.json() : [])).then(ix => (ix.includes(slug) ? fetch(DIR + '../../papers/' + slug + '/arabic.json').then(r => (r.ok ? r.json() : {})) : {})).then(d => {
     D = d; Object.keys(D).forEach(t => { K[bare(t)] = t; }); if (!Object.keys(D).length) return;
     slides();
