@@ -124,16 +124,16 @@
    "ask": "What is the mass of 6 cakes?",
    "look_for": {
     "right": "1.8 kg",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 18 kg: forgets the decimal point."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "About how much is each answer?",
    "look_for": {
     "right": "True. True. False (0.7 × 8 = 5.6).",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Puts the decimal point in the wrong place."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "Which calculation finds the cost of 1 can?",
    "look_for": {
     "right": "b) 19.80 ÷ 4",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Picks 19.80 × 4."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "How much profit is made on each key ring?",
    "look_for": {
     "right": "Cost QR 0.29",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Compares QR 2.32 and QR 3.20: 8 rings and 5 rings."
    }
   },
   {

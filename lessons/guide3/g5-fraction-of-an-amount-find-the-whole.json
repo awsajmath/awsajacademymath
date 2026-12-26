@@ -130,37 +130,37 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "If 1 part is 9, how much is 4 parts?",
    "look_for": {
     "right": "36",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 9 ÷ 4: finds a fourth of 9."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "If 1 part is 12, how much is 5 parts?",
    "look_for": {
     "right": "60",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Finds a fifth of 12, not 5 times 12."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "If 4 parts are 32, how much is 1 part?",
    "look_for": {
     "right": "56",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Multiplies 32 by 7 and stops."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many eighths are left?",
    "look_for": {
     "right": "QR 40 is 5/8",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Says QR 40 is 3 parts, not 5 parts."
    }
   },
   {

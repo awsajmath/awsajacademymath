@@ -54,7 +54,7 @@ L = dict(
              svg=tline([(0, "6:45"), (60, "7:45"), (75, "8:00"), (83, None)], ["+ 1 hour", "+ 15", "+ 8"], w=600), multistep=False,
              work=fr("The movie ends at {B} p.m."), a="8:08 p.m.",
              notes="Jump 1 hour: 7:45. 23 minutes is 15 and 8: jump 15 to the o’clock, 8:00, then 8 more: 8:08."),
-        dict(prompt="A concert lasts 1 hour and 30 minutes. It ends at 8:45 p.m. Find the start time.", wide=True,
+        dict(prompt="A show lasts 1 hour and 30 minutes. It ends at 8:45 p.m. Find the start time.", wide=True,
              svg=tline([(0, None), (30, "7:45"), (90, "8:45")], ["30 min", "1 hour"], w=560), multistep=False, work=fr("It starts at {B} p.m."), a="7:15 p.m.",
              notes="Count back: 1 hour back from 8:45 is 7:45. 30 minutes back from 7:45 is 7:15."),
     ],

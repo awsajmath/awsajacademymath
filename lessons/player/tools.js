@@ -1210,7 +1210,7 @@
   const TK_FILES = [
     'tk/tk.js', 'tk/hop.js', 'tk/motion.js', 'tk/fracplan.js', 'tk/chartplan.js', 'tk/chartplan2.js', 'tk/numberline.js', 'tk/bundles.js', 'tk/decimalgrid.js',
     // wave 1, part A (tk/w1a.js: shared helpers and styles for these tools)
-    'tk/probparts.js', 'tk/w1a.js', 'tk/pvchart.js', 'tk/tenframe.js', 'tk/fractionbar.js', 'tk/partwhole.js', 'tk/barmodel_show.js', 'tk/barmodel.js', 'tk/column.js',
+    'tk/probparts.js', 'tk/ownparts.js', 'tk/w1a.js', 'tk/pvchart.js', 'tk/tenframe.js', 'tk/fractionbar.js', 'tk/partwhole.js', 'tk/barmodel_show.js', 'tk/barmodel.js', 'tk/column.js',
     // wave 1 part B: multiplication chart, array, equal groups, 2D shapes
     'tk/multchart.js', 'tk/array.js', 'tk/equalgroups.js', 'tk/smd.js', 'tk/shapes2d.js',
     // wave 2: the early-years, money and time tools (tk/w2.js: shared helpers and styles for these tools)

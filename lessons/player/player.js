@@ -3694,6 +3694,8 @@
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'cpa.js'; document.body.appendChild(sc); }
   // the standard on the opening slide and on every slide's title bar (standard.js, Tim 25 Dec)
   if (PLAYER_DIR && !window.AwsajStandard) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'standard.js'; document.body.appendChild(sc); }
+  // "Say the tens first" for Arabic speakers, in the Support tab (tensfirst.js, Tim 25 Dec)
+  if (PLAYER_DIR && !window.AwsajTensFirst) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'tensfirst.js'; document.body.appendChild(sc); }
   // Hear it: a sound button beside each key word, English and Arabic (hearit.js, Tim 25 Dec)
   if (PLAYER_DIR && !window.AwsajHear) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'hearit.js'; document.body.appendChild(sc); }
   // the key words on a slide are highlighted and open their word card (wordcards.js, Tim 25 Dec)

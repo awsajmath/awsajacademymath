@@ -18,8 +18,8 @@
   {"n": 16, "say": "Draw 2 pom-poms to make 12.", "ask": "How many do you draw?", "look_for": {"right": "2 pom-poms drawn: 12 (10 and 2).", "mistake": "Draws 12 pom-poms."}},
   {"n": 17, "say": "Let's check our answers.", "ask": "How many are in the full box?", "look_for": {"right": "1: 11 · 2: 2 pom-poms drawn: 12 (10 and 2)", "mistake": "Draws 12 pom-poms: does not use the full box of 10."}},
   {"n": 18, "say": "Build 13 and say it.", "ask": "13 has 10 and how many?", "look_for": {"right": "10 and 3: 13 has 10 and 3.", "mistake": "Builds 13 loose counters, not 10 and 3."}},
-  {"n": 19, "say": "Now try this one on your own.", "ask": "How many pom-poms?", "look_for": {"right": "12", "mistake": "Guesses without looking at the picture."}},
-  {"n": 20, "say": "Now try this one on your own.", "ask": "How many pom-poms?", "look_for": {"right": "13", "mistake": "Guesses without looking at the picture."}},
+  {"n": 19, "say": "Now try this one on your own.", "ask": "How many more after the full ten?", "look_for": {"right": "12", "mistake": "Skips a number after 10."}},
+  {"n": 20, "say": "Now try this one on your own.", "ask": "How many more after the full ten?", "look_for": {"right": "13", "mistake": "Skips a number after 10."}},
   {"n": 21, "say": "Match each picture to its number.", "ask": "Which picture shows 13?", "look_for": {"right": "10 and 3 to 13; 10 and 1 to 11.", "mistake": "Matches the top picture to 11: draws straight across."}},
   {"n": 22, "say": "Draw counters to show 11.", "ask": "How many go in the first frame?", "look_for": {"right": "10 counters in the first frame and 1 in the second.", "mistake": "Draws 10 and stops: forgets the 1 more."}}
  ]}

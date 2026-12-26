@@ -121,28 +121,28 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "How did you move it?",
+   "ask": "Can you turn it to fit?",
    "look_for": {
     "right": "the triangle (turn it to fit)",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Says it does not fit: does not turn it."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which slot has 4 sides the same length?",
    "look_for": {
     "right": "the square slot (on the right)",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Picks the circle slot or the triangle slot."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What shape is the roof?",
    "look_for": {
     "right": "the square and the triangle",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Picks 1 shape only."
    }
   },
   {
@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Can you flip it to fit?",
    "look_for": {
     "right": "the blue-green piece (flip it over)",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Says it does not fit: does not flip it."
    }
   }
  ]

@@ -640,7 +640,7 @@
   };
 
   const def = {
-    key: 'mixedfrac', aliases: ['fractioncircles'], title: 'Mixed numbers', icon: '◔', place: 'tab', kit: 'Cells', headH: 0, winId: 'p-mixedfrac', fluid: 'both', fsTool: true,
+    key: 'mixedfrac', aliases: ['fractioncircles'], title: 'Mixed numbers', titleFor: k => k === 'fractioncircles' ? 'Fraction circles' : 'Mixed numbers', icon: '◔', place: 'tab', kit: 'Cells', headH: 0, winId: 'p-mixedfrac', fluid: 'both', fsTool: true,
     // its own steps first (mixed numbers and improper fractions), then the shared fraction steps (TK.FracShow, tk/fracplan.js)
     demo(ctx, P) {
       const own = demo(ctx, P), X = TK.FracShow; if (!X || !ctx.def) return own; const p = X.demo(ctx), v = own && own.tr.ans.c / own.tr.ans.d;

@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "Start with the greatest place and carry what is left to the next place.",
+   "say": "Start with the greatest place and exchange what is left for the next place.",
    "ask": "What is the divisor in 5,291 ÷ 4?",
    "look_for": {
     "right": "4",
@@ -121,37 +121,37 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many 4s are in 5, and what is left?",
    "look_for": {
     "right": "2,141",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 2,41: loses the 1 in the hundreds."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many 5s are in 7, and what is left?",
    "look_for": {
     "right": "1,417",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Forgets to carry the 2 thousands that are left."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is left over at the end?",
    "look_for": {
     "right": "127 r 2",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Leaves out the remainder."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many 3s are in 7, and what is left?",
    "look_for": {
     "right": "23,609",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Forgets to carry the 1 that is left."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "Which division has a remainder of 2?",
    "look_for": {
     "right": "c) 758 ÷ 4 = 189 r 2",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Does not work out what is left over."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "How many rides so all go once?",
    "look_for": {
     "right": "163 rides",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 162: leaves the last people out."
    }
   },
   {

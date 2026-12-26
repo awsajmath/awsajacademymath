@@ -130,28 +130,28 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many X marks are above 1?",
    "look_for": {
     "right": "3 strips",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Counts every strip, not only the 1 inch strips."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Where are the first X and the last X?",
    "look_for": {
     "right": "1 3/4 − 3/4 = 1 inch",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Counts the shells, not their lengths."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many cups are above each number?",
    "look_for": {
     "right": "1/4 + 1/4 + 1/2 + 1/2 + 1/2 + 1 = 3 liters",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds each amount only 1 time."
    }
   },
   {

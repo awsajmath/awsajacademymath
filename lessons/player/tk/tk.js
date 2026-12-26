@@ -610,6 +610,7 @@
       `<button type="button" class="wy-b wyzo" data-t="zo" title="Smaller writing" aria-label="Smaller writing"><span class="wl">A−</span><span class="wy-gs">Smaller</span></button>` +
       `<button type="button" class="wy-b wyzi" data-t="zi" title="Bigger writing" aria-label="Bigger writing"><span class="wl">A+</span><span class="wy-gs">Bigger</span></button>` +
       BB('help', 'help', 'Help', { cls: 'wyhelp', title: 'How to use this tool' }) +
+      (ctx.dplan && !RM() ? BB('playwait', 'play', `Play steps: ${playWait()} s to think`, { title: 'How long Play steps waits after a question: 3, 6 or 10 seconds' }) : '') +
       (ctx.dplan && !ctx.dplan.sheetOwn && !ownTry(ctx.def, ctx.dplan) ? BB('free', ctx.free ? 'list-ordered' : 'hand', ctx.free ? 'Try it step by step' : 'Use the tool freely', { pr: !!ctx.free, title: 'Move and change the picture with no steps' }) : '') +
       `</div></div>` + (opts ? `<div class="wy-gg"><div class="wy-gt">This tool</div><div class="wy-gr">${opts}</div></div>` : '') + `</div>`;
   }
@@ -625,6 +626,7 @@
     const { s, def } = ctx;
     if (t === 'gear') return gear(ctx);
     if (['ink', 'help', 'fb'].includes(t) && ctx.gearOn) gear(ctx, false);
+    if (t === 'playwait') { LS.set(K_PREF + 'playwait', WAITS[(WAITS.indexOf(playWait()) + 1) % WAITS.length]); return paintGear(ctx); }
     if (t === 'free') { ctx.free = !ctx.free; gear(ctx, false); return setMode(ctx, 'try'); }
     if (t === 'undo') return ctx.undo();
     if (t === 'reset') { stopLoop(ctx); ctx.stp = null; ctx.reset(); return ctx.toast(ctx.loaded ? 'Back to the problem as loaded' : 'Back to the start'); }
@@ -883,6 +885,8 @@
     st.t = setTimeout(tick, now ? 60 : TKX.loopPause);
     paintBar(ctx);
   }
+  // Play steps waits this long after a question, so students can think (audit 06-06): More > Play steps, kept on this device
+  const WAITS = [3, 6, 10], playWait = () => { const w = +LS.get(K_PREF + 'playwait', 6); return WAITS.includes(w) ? w : 6; };
   const TKX = { stepMs: 1500, loopPause: 2600, demoMs: 2600, demoHopMs: 3400 };
 
   /* ---------------- Show me | Try it (M18, Tim 11 Dec; mockup /mnt/project-files/m18-tools/mockups/numberline-*.png).
@@ -1033,6 +1037,8 @@
     if (ctx.opts.problem != null || ctx.opts.store || ctx.opts.as) return null;
     const el = probEl(); if (!el) return null;
     const words = textOf(el, false, true), work = probWork(el), L = partList(words, work);
+    // the parts written by hand for this problem (ownparts.js)
+    const mine = window.AwsajOwnParts && window.AwsajOwnParts.of(probKey(), ctx.def.key, work, words); if (mine) { const r = fitParts(ctx, null, mine); if (r) return r; }
     if (L) { const r = fitParts(ctx, own, L); if (r) return r; }
     // a Mastery Practice story this tool cannot read ("Hamad walks 2/5 km each day for 3 days"): it works through the problem's
     // own sum (2/5 × 3 =) and ends with the story's answer and unit (mastery.js sum)
@@ -1070,7 +1076,7 @@
     const last = L[L.length - 1].v; if (own && last.length === 1 && !/\bsteps?\b|\bways?\b|method|(?:partition|break (?:it |them )?apart)|then by|halve|split/i.test(W || '') && (String(W || '').match(new RegExp(PX, 'g')) || []).some(x => near(partVal(x), last[0]) && !L.some(o => o.x === x) && planHas(own, { n: numsIn(x), v: last }))) return null;
     // the last sum of the lesson's own working ("12 + 5 = QR 17") has its answer in one of the parts: no problem ends half way
     const E = [...String(probWork(probEl())).replace(/QR\s*/g, '').replace(/\s+/g, ' ').matchAll(new RegExp('(?:' + PX + ')\\s*=\\s*(' + PN + ')(?![\\d/%]| \\d|\\s*[+−×÷=])', 'g'))].map(m => parseNum(m[1])).pop();
-    if (E != null && Number.isFinite(E) && !L[0].whole && !L.some(o => o.n.concat(o.v).some(k => near(k, E)))) return null;
+    if (E != null && Number.isFinite(E) && !L[0].whole && !L[0].own && !L.some(o => o.n.concat(o.v).some(k => near(k, E)))) return null;
     if (own && !endsIn(own, L)) return null;                 // the parts miss the answer the tool's own plan ends with: keep that plan
     // the set-up without _p, the number line's saved plan for the whole problem
     const raw = JSON.parse(JSON.stringify(ctx.loaded, (k, v) => k === '_p' ? undefined : v)), nums = []; JSON.stringify(raw, (k, v) => { if (typeof v === 'number') nums.push(v); return v; });
@@ -1078,10 +1084,10 @@
     const f = L.map(o => o.n.filter(v => nums.some(k => near(k, v))).length), j = f.indexOf(Math.max(...f)), A = L[j].n.concat(L[j].v);
     // (the number line's stops are made for one part: 65, 70, 100. Another part starts without them)
     for (const o of L) {
-      const e = document.createElement('div'); e.innerHTML = `<div class="prompt">${esc(o.lead)}</div><div class="frame">${markFr(o.t)}</div><div class="answer">Answer: ${markFr(o.a)}</div>`; if (o.pw) e.dataset.pw = '1'; o.el = e;
+      const e = document.createElement('div'); e.innerHTML = `<div class="prompt">${esc(o.lead)}</div><div class="frame">${markFr(o.t)}</div><div class="answer">Answer: ${markFr(o.a)}</div>`; if (o.pw) e.dataset.pw = '1'; o.el = o.slide ? probEl() : e;
       const B = o.n.concat(o.v), swap = v => { const i = A.findIndex(a => near(a, v)); return i >= 0 && B[i] != null ? B[i] : v; };
       const as = o.n.length === L[j].n.length ? JSON.parse(JSON.stringify(raw, (k, v) => typeof v === 'number' ? swap(v) : v)) : raw;
-      const r = [...(o.set || []).map(c => Object.assign({ k: ctx.key }, c))].concat(o.only ? [] : ctx.def.key === 'numberline' && o !== L[j] ? [{ k: ctx.key }, as, raw] : [as, raw, { k: ctx.key }]).map(c => () => planIn(ctx, o, c)).reduce((a, g) => { if (a) return a; const x = g(); return x && planHas(x.p, o) && planTrue(x.p) && planForm(x.p, o) && planShows(x.p, o) ? x : null; }, null);
+      const r = [...(o.set || []).map(c => Object.assign({ k: ctx.key }, c))].concat(o.only ? [] : ctx.def.key === 'numberline' && o !== L[j] ? [{ k: ctx.key }, as, raw] : [as, raw, { k: ctx.key }]).map(c => () => planIn(ctx, o, c)).reduce((a, g) => { if (a) return a; const x = g(); return x && planHas(x.p, o) && (o.own || planTrue(x.p)) && planForm(x.p, o) && planShows(x.p, o) ? x : null; }, null);
       if (!r) return null;
       o.c = r.c;
     }
@@ -1243,7 +1249,7 @@
       if (!LIVE.has(ctx) || !ctx.root.isConnected || ctx.stp !== st || !st.play || ctx.mode !== 'show') return;
       advance(ctx); const end = st.i >= st.list.length;
       if (end && (st.why || !endOf(st.list[st.i - 1].say)[1])) { st.play = false; return paintDemo(ctx); }
-      const nx = st.list[st.i], ms = nx && nx.anim && !RM() ? TKX.demoHopMs : TKX.demoMs;
+      const nx = st.list[st.i], ms = st.ask ? playWait() * 1000 : nx && nx.anim && !RM() ? TKX.demoHopMs : TKX.demoMs;
       st.t = setTimeout(tick, Math.max(ms, ctx.hop && ctx.hop.ms ? ctx.hop.ms + 1500 : 0));   // a long motion ends, then time to read
     };
     if (st.i === 0) tick(); else { paintDemo(ctx); st.t = setTimeout(tick, 400); }

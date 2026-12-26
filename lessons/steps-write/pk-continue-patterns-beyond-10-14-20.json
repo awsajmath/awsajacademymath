@@ -402,7 +402,7 @@
   }
  },
  "wedo-4": {
-  "goal": "We find: the missing birthday card.",
+  "goal": "We find: the missing number card.",
   "steps": [
    "Point and say: 14, 15. Then a gap.",
    "Step 1 more. What comes after 15?",
@@ -415,7 +415,7 @@
   ],
   "answer": "16 is missing. 16 comes after 15.",
   "pic": {
-   "fp": "1ynnlpb",
+   "fp": "1vqzzcx",
    "first": true,
    "see": [],
    "write": [

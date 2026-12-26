@@ -25,7 +25,7 @@
    "ask": "What is 3,600 + 2,750?",
    "look_for": {
     "right": "1: 56 · 2: 8 · 3: 50 · 4: 6,350",
-    "mistake": "Writing 5,350 by forgetting to carry."
+    "mistake": "Writing 5,350 by forgetting to exchange."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "How much is left?",
    "look_for": {
     "right": "QR 15.25",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes QR 16.75: forgets the exchange."
    }
   },
   {
@@ -142,16 +142,16 @@
    "ask": "How long is each piece in cm?",
    "look_for": {
     "right": "50 cm",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 2: divides 6 by 3."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is the total, and how many numbers?",
    "look_for": {
     "right": "8",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 24: does not divide by 3."
    }
   },
   {
@@ -160,16 +160,16 @@
    "ask": "How much does each friend get?",
    "look_for": {
     "right": "QR 12.50",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes QR 12 r 2: does not share the last QR 2."
    }
   },
   {
    "n": 19,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How wide is it?",
    "look_for": {
     "right": "28 cm",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds 48 and 8, or finds only the width."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "How much water is in the tank now?",
    "look_for": {
     "right": "2.55 liters",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds the 1.75 L, not subtracts."
    }
   },
   {

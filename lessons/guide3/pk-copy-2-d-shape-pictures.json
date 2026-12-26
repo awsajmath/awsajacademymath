@@ -13,10 +13,10 @@
   {"n": 11, "say": "Copy the flower on top of the outline.", "ask": "Which shape goes first?", "look_for": {"right": "The circle first, then the triangles, then the stem.", "mistake": "Puts triangles off the outline."}},
   {"n": 12, "say": "Let's copy the boat.", "ask": "Where does the triangle go?", "look_for": {"right": "Above the red shape. The upright side is next to the mast.", "mistake": "Puts the sail under the boat."}},
   {"n": 13, "say": "Look at my copy.", "ask": "Is my copy the same?", "look_for": {"right": "Not the same: the top triangle points down.", "mistake": "Says it is the same: sees the shapes, not the turn."}},
-  {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the house on the right", "mistake": "Guesses without looking at the picture."}},
-  {"n": 15, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the middle rocket", "mistake": "Guesses without looking at the picture."}},
+  {"n": 14, "say": "Now try this one on your own.", "ask": "What is different in each house?", "look_for": {"right": "the house on the right", "mistake": "Picks a house with the wrong window."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "What is different in each rocket?", "look_for": {"right": "the middle rocket", "mistake": "Picks a rocket with a part missing or turned."}},
   {"n": 16, "say": "Let's check our answers.", "ask": "Which rocket is the same?", "look_for": {"right": "1: the house on the right · 2: the middle rocket", "mistake": "Circles the rocket with the turned tip."}},
   {"n": 17, "say": "Copy the house and draw 2 missing shapes.", "ask": "What goes on top of the square?", "look_for": {"right": "A triangle roof on top of the square and a circle window.", "mistake": "Draws the triangle under the square: wrong place."}},
-  {"n": 18, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the copy colored to match: red bottom, brown mast, yellow sail", "mistake": "Guesses without looking at the picture."}},
+  {"n": 18, "say": "Now try this one on your own.", "ask": "What color is each part?", "look_for": {"right": "the copy colored to match: red bottom, brown mast, yellow sail", "mistake": "Uses the wrong color for a part."}},
   {"n": 19, "say": "Draw the missing shape.", "ask": "Where does the head go?", "look_for": {"right": "A circle for the head, at the top next to the body.", "mistake": "Draws the head at the bottom."}}
  ]}

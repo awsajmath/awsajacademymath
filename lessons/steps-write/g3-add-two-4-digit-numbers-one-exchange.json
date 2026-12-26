@@ -45,18 +45,21 @@
   "answer": "10 tens make 1 hundred."
  },
  "warm-0": {
-  "goal": "We find: 8 × 7 = ?",
+  "goal": "We find: 57 + 36 = .",
   "steps": [
-   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
-   "That is 8 jumps.",
-   "So 8 × 7 = 56."
+   "Write 57 over 36, ones under ones.",
+   "Ones: 7 + 6 = 13. Exchange 10 ones for 1 ten. 3 ones left.",
+   "Tens: 5 + 3 + the exchanged 1 = 9.",
+   "So 57 + 36 = 93."
   ],
-  "why": "8 jumps of 7 land on 56.",
+  "why": "10 in one column make 1 in the next column, so we exchange and add it there.",
   "say": [
-   "Count in 7s, 8 times.",
-   "8 × 7 = 56."
+   "7 + 6 = 13 ones.",
+   "Exchange 10 ones for 1 ten.",
+   "5 + 3 + 1 = 9.",
+   "57 + 36 = 93."
   ],
-  "answer": "8 × 7 = 56."
+  "answer": "57 + 36 = 93."
  },
  "youdo-3": {
   "goal": "We find: how many books the school has now.",
@@ -117,21 +120,22 @@
   "makePics": [{"k": "gk", "p": [["b10", 3, 5, 1, {"lab": "351"}], ["b10", 2, 6, 3, {"lab": "263"}]]}, {"k": "gk", "p": [["b10", 3, 5, 1, {"a": [2, 6, 3]}]]}, {"k": "gk", "p": [["b10", 6, 1, 4, {"lab": "?"}], ["t", "10 tens → 1 hundred", "g", 26]]}]
  },
  "warm-2": {
-  "goal": "We decide: which is greater, 3 fifths or 3 eighths.",
+  "goal": "We find: 83 − 46 = ?",
   "steps": [
-   "Draw 2 bars the same length, in 5 and 8 equal parts.",
-   "Shade 3 parts on each bar.",
-   "The more parts in a whole, the smaller each part.",
-   "Fifths are bigger parts than eighths.",
-   "So 3 fifths is greater. Circle 3 fifths."
+   "46 is 40, 3 and 3.",
+   "Take away 40: 83 − 40 = 43.",
+   "Take away 3: 43 − 3 = 40.",
+   "Take away 3 more: 40 − 3 = 37.",
+   "So 83 − 46 = 37."
   ],
-  "why": "With the same number of shaded parts, the fraction with bigger parts is greater.",
+  "why": "Check: 37 + 46 = 83.",
   "say": [
-   "Same numerator: 3 parts.",
-   "More parts, smaller parts.",
-   "3 fifths is greater."
+   "46 is 40, 3 and 3.",
+   "83 − 40 = 43.",
+   "43 − 3 = 40.",
+   "40 − 3 = 37."
   ],
-  "answer": "3 fifths is greater."
+  "answer": "83 − 46 = 37."
  },
  "exit-0": {
   "goal": "We find: 437 + 218.",

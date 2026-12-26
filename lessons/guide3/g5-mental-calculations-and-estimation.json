@@ -130,37 +130,37 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What are the tens and what are the ones?",
    "look_for": {
     "right": "60, 13, 73",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds the tens and forgets the ones."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How much too much did you add?",
    "look_for": {
     "right": "QR 130",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds 2 at the end, not takes it away."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How much from 5.99 to 6?",
    "look_for": {
     "right": "QR 0.01 + QR 4 = QR 4.01",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes QR 5.01: miscounts the riyals."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which 2 numbers make an easy number?",
    "look_for": {
     "right": "4 × 5 = 20",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Goes left to right: 4 × 23 first."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "What is 57 + 35?",
    "look_for": {
     "right": "92 (e.g. 50 + 30 = 80, 7 + 5 = 12, 80 + 12 = 92)",
-    "mistake": "Writing 82 by forgetting to carry."
+    "mistake": "Writes 82: forgets the new ten from 7 + 5 = 12."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "Is each strategy correct?",
    "look_for": {
     "right": "True. False (40 + 13 − 1: we added 1 too many). True.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Does not check how the number was changed."
    }
   },
   {

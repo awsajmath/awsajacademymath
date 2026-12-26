@@ -476,33 +476,33 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the smallest number of hot dogs and buns to have the same number.",
+  "goal": "We find: the smallest number of forks and spoons to have the same number.",
   "steps": [
    "The same number is the first common multiple of 10 and 8.",
    "Count in 10s: 10, 20, 30, 40.",
    "Count in 8s: 8, 16, 24, 32, 40.",
    "Find the first number in both lists. Divide it by 10 and by 8 for the packs.",
-   "So the same number is 40. 40 ÷ 10 = 4 packs of hot dogs and 40 ÷ 8 = 5 packs of buns."
+   "So the same number is 40. 40 ÷ 10 = 4 packs of forks and 40 ÷ 8 = 5 packs of spoons."
   ],
   "why": "40 is the first common multiple of 10 and 8.",
   "say": [
    "I find the first common multiple.",
    "It is 40.",
-   "4 hot dog packs, 5 bun packs."
+   "4 fork packs, 5 spoon packs."
   ],
-  "answer": "The same number is 40: 4 packs of hot dogs and 5 packs of buns.",
+  "answer": "The same number is 40: 4 packs of forks and 5 packs of spoons.",
   "pic": {
-   "fp": "1pdrkkw",
+   "fp": "102yzzx",
    "make": [
-    ["Lay a pack of 10 hot dogs. Lay a pack of 8 buns under it.", {"k": "bar", "rows": [{"lab": "Hot dogs", "n": [1, 10, "10", "o"]}, {"lab": "Buns", "n": [1, 8, "8", "g"]}]}],
-    ["There are fewer buns. Add 1 pack of buns. Now there are fewer hot dogs.", {"k": "bar", "rows": [{"lab": "Hot dogs", "n": [1, 10, "10", "o"]}, {"lab": "Buns", "n": [2, 8, "8", "g"]}]}],
-    ["Add packs to the shorter row. 3 packs make 30 hot dogs. 4 packs make 32 buns.", {"k": "bar", "rows": [{"lab": "Hot dogs", "n": [3, 10, "10", "o"]}, {"lab": "Buns", "n": [4, 8, "8", "g"]}]}],
+    ["Lay a pack of 10 forks. Lay a pack of 8 spoons under it.", {"k": "bar", "rows": [{"lab": "Forks", "n": [1, 10, "10", "o"]}, {"lab": "Spoons", "n": [1, 8, "8", "g"]}]}],
+    ["There are fewer spoons. Add 1 pack of spoons. Now there are fewer forks.", {"k": "bar", "rows": [{"lab": "Forks", "n": [1, 10, "10", "o"]}, {"lab": "Spoons", "n": [2, 8, "8", "g"]}]}],
+    ["Add packs to the shorter row. 3 packs make 30 forks. 4 packs make 32 spoons.", {"k": "bar", "rows": [{"lab": "Forks", "n": [3, 10, "10", "o"]}, {"lab": "Spoons", "n": [4, 8, "8", "g"]}]}],
     ["Keep adding a pack to the shorter row. Stop when the rows are the same length.", {"+": 1}]
    ],
    "see": [
     ["Read the story two times. Circle packs of 10 and packs of 8.", {"k": "story", "nums": ["packs of 10", "packs of 8"], "q": "What is the smallest same number?"}],
-    ["Each pack of hot dogs is a jump of 10. Jump above the line.", {"k": "line", "lo": 0, "hi": 44, "step": 2, "lab": [0, 10, 20, 30], "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"]]}],
-    ["Each pack of buns is a jump of 8. Jump under the line.", {"+": 1, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [0, 8, "8", "b"], [8, 16, "8", "b"], [16, 24, "8", "b"], [24, 32, "8", "b"], [32, 40, "8", "b"]]}],
+    ["Each pack of forks is a jump of 10. Jump above the line.", {"k": "line", "lo": 0, "hi": 44, "step": 2, "lab": [0, 10, 20, 30], "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"]]}],
+    ["Each pack of spoons is a jump of 8. Jump under the line.", {"+": 1, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [0, 8, "8", "b"], [8, 16, "8", "b"], [16, 24, "8", "b"], [24, 32, "8", "b"], [32, 40, "8", "b"]]}],
     ["Find the first place where both jumps land. That is the same number.", {"+": 1, "ask": [40]}],
     ["So write that number. Count the jumps above and the jumps under for the packs.", {"+": 1}]
    ]

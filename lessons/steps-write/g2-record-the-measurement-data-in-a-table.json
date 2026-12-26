@@ -15,19 +15,20 @@
   "answer": "The total is 31 dirhams."
  },
  "warm-2": {
-  "goal": "We find: 5 × 7 = ?",
+  "goal": "We find: 7 + 9 = ?",
   "steps": [
-   "Turn it: 5 × 7 = 7 × 5.",
-   "Count in 5s, 7 times: 5, 10, 15, 20, 25, 30, 35.",
-   "That is 7 jumps.",
-   "So 5 × 7 = 35."
+   "Start at 9, the bigger number.",
+   "9 and 1 make 10. 7 is 1 and 6.",
+   "10 and 6 more is 16.",
+   "So 7 + 9 = 16."
   ],
-  "why": "7 jumps of 5 land on 35.",
+  "why": "We made 10 first. 10 and 6 make 16.",
   "say": [
-   "Count in 5s, 7 times.",
-   "5 × 7 = 35."
+   "9 and 1 make 10.",
+   "7 is 1 and 6.",
+   "10 and 6 is 16."
   ],
-  "answer": "5 × 7 = 35."
+  "answer": "7 + 9 = 16."
  },
  "pre-1": {
   "goal": "We find: how long the crayon is.",

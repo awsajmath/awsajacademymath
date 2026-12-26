@@ -13,10 +13,10 @@
   {"n": 11, "say": "Let's do clap, clap, jump, jump.", "ask": "How many claps and how many jumps?", "look_for": {"right": "Clap, clap, jump, jump.", "mistake": "Says clap, jump: one of each."}},
   {"n": 12, "say": "Listen to the sound pattern.", "ask": "What part repeats?", "look_for": {"right": "Stamp, clap, clap, stamp: it starts and ends the same.", "mistake": "Circles stamp, clap, clap: misses the last stamp."}},
   {"n": 13, "say": "Look for when the fish comes again.", "ask": "What part repeats?", "look_for": {"right": "Fish, star, flower, duck.", "mistake": "Loops only fish, star."}},
-  {"n": 14, "say": "Now try this one on your own.", "ask": "What part repeats?", "look_for": {"right": "duck, duck, fish (the first 3)", "mistake": "Guesses without looking at the picture."}},
+  {"n": 14, "say": "Now try this one on your own.", "ask": "What part repeats?", "look_for": {"right": "duck, duck, fish (the first 3)", "mistake": "Circles only duck, fish."}},
   {"n": 15, "say": "Say the pattern first.", "ask": "What comes next?", "look_for": {"right": "pear", "mistake": "Circles ball: does not see car, car."}},
   {"n": 16, "say": "Let's check our answers.", "ask": "What comes after banana?", "look_for": {"right": "1: duck, duck, fish (the first 3) · 2: pear", "mistake": "Circles apple: skips the pear."}},
   {"n": 17, "say": "Show the same pattern and the part that repeats.", "ask": "What part repeats?", "look_for": {"right": "Clap, clap, stamp; the part that repeats is clap, clap, stamp.", "mistake": "Repeats only clap, stamp."}},
-  {"n": 18, "say": "Now try this one on your own.", "ask": "What comes next?", "look_for": {"right": "car", "mistake": "Guesses without looking at the picture."}},
+  {"n": 18, "say": "Now try this one on your own.", "ask": "What part repeats?", "look_for": {"right": "car", "mistake": "Picks the last picture again."}},
   {"n": 19, "say": "Check each part: star, star, flower.", "ask": "Which one does not fit?", "look_for": {"right": "The flower in place 8: it should be a star.", "mistake": "Circles the last flower, which is right."}}
  ]}

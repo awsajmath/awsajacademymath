@@ -130,28 +130,28 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What denominator can both fractions have?",
    "look_for": {
     "right": "1/4 = 3/12",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds the denominators: writes 3 2/7."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What denominator can both fractions have?",
    "look_for": {
     "right": "3/4 = 9/12",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Leaves the answer as 3 17/12."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is the same denominator for halves, thirds and fourths?",
    "look_for": {
     "right": "2 6/12 + 1 8/12 + 3 3/12 = 6 17/12 = 7 5/12 cm",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds only the wholes, or only 2 sides."
    }
   },
   {

@@ -25,7 +25,7 @@
    "ask": "What is 8,113 + 3,926?",
    "look_for": {
     "right": "1: 63 · 2: 300 · 3: 12,039 · 4: 4",
-    "mistake": "Forgetting to carry: 11,039."
+    "mistake": "Forgetting to exchange: 11,039."
    }
   },
   {
@@ -139,10 +139,10 @@
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which place is different first?",
    "look_for": {
     "right": ">",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Looks at the last digit, not the greatest place."
    }
   },
   {
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Are the 2 values the same?",
    "look_for": {
     "right": "=",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Picks a sign before finding both values."
    }
   },
   {
@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Which place is different first?",
    "look_for": {
     "right": "<",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Looks at the last digit, not the greatest place."
    }
   },
   {

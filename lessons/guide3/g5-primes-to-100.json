@@ -25,7 +25,7 @@
    "ask": "What is 2,675 + 4,836?",
    "look_for": {
     "right": "1: 48 · 2: 10:15 · 3: b) 0.45 · 4: 7,511",
-    "mistake": "Writing 6,401 by forgetting to carry."
+    "mistake": "Writing 6,401 by forgetting to exchange."
    }
   },
   {
@@ -130,37 +130,37 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Does it have exactly 2 factors?",
    "look_for": {
     "right": "2, 3, 5, 7",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles 1: it has only 1 factor."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Does it have exactly 2 factors?",
    "look_for": {
     "right": "17, 23",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles 9, 21 or 35: odd, but not prime."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many factors does it have?",
    "look_for": {
     "right": "Prime: any 5 of 2, 3, 5, 7, 11, 13 ..",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 1 or 9 as a prime number."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "” Is Nouf right?",
+   "ask": "Can you divide 87 by 3?",
    "look_for": {
     "right": "No. 8 + 7 = 15, so 87 ÷ 3. 87 = 3 × 29.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Says Yes: thinks every odd number is prime."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "Is 13 prime?",
    "look_for": {
     "right": "1, 13",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles No: thinks 1 and 13 are too few."
    }
   },
   {

@@ -130,10 +130,10 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many times as long is B?",
    "look_for": {
     "right": "2",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Subtracts the sides, not divides."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "Are A and B similar?",
    "look_for": {
     "right": "Similar",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Checks only 1 pair of sides."
    }
   },
   {
@@ -151,34 +151,34 @@
    "ask": "Are A and B similar?",
    "look_for": {
     "right": "Not similar",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Checks only 1 pair of sides."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What do you multiply each side by?",
    "look_for": {
     "right": "12 cm and 6 cm",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds 3 to each side: 7 cm and 5 cm."
    }
   },
   {
    "n": 19,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Are both sides multiplied by the same number?",
    "look_for": {
     "right": "4 by 6, 6 by 9 and 10 by 15",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Adds the same number to both sides."
    }
   },
   {
    "n": 20,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What are the sides of B?",
    "look_for": {
     "right": "40 cm",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Multiplies only 1 side, or finds the area."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "Are they similar?",
    "look_for": {
     "right": "1: Yes; 2 · 2: 18 cm",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Checks only 1 pair of sides."
    }
   },
   {

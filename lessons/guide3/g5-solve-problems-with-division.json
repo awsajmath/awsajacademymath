@@ -121,10 +121,10 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How do you split 840 into easy parts?",
    "look_for": {
     "right": "200",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Shares only the hundreds."
    }
   },
   {
@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How do you split 952 into easy parts?",
    "look_for": {
     "right": "700 ÷ 7 = 100",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Splits 952 into parts that do not divide by 7."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "How much do the 5 footballs cost?",
    "look_for": {
     "right": "QR 120",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Finds the price of 1 and stops."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "What is 68 ÷ 4?",
    "look_for": {
     "right": "200; 17; 217",
-    "mistake": "Writing 2,017: writes 200 and 17 side by side."
+    "mistake": "Writes 2,017: does not add 200 + 17."
    }
   },
   {

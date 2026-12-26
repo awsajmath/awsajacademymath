@@ -1,8 +1,8 @@
 {"slug": "g2-solve-shorter-by-problems-using-bar-models",
  "slides": [
   {"n": 1, "say": "Today we use a bar model to find how much shorter.", "ask": "How do we find how much shorter?", "look_for": {"right": "Longer − shorter.", "mistake": "Subtracting every time we read \"shorter\"."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 85 − 37?", "look_for": {"right": "1: 75 dirhams · 2: 60 · 3: 600 · 4: 48", "mistake": "Writing 52: taking 5 from 7."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "Which number is the arrow at?", "look_for": {"right": "1: 75 dirhams · 2: 60 · 3: 600 · 4: 48", "mistake": "Writes 6 for box 3: reads the label without the hundreds."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 85 − 37?", "look_for": {"right": "1: 75 dirhams · 2: 78 · 3: 600 · 4: 48", "mistake": "Writing 52: taking 5 from 7."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "Which number is the arrow at?", "look_for": {"right": "1: 75 dirhams · 2: 78 · 3: 600 · 4: 48", "mistake": "Writes 6 for box 3: reads the label without the hundreds."}},
   {"n": 4, "say": "Today we use a bar model to find how much shorter.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to use a bar model to find how much longer.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is 50 − 30?", "look_for": {"right": "5: 20 · 6: 14 cm · 7: 4", "mistake": "Writing 80: adding."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "How big is the gap between 6 and 10?", "look_for": {"right": "5: 20 · 6: 14 cm · 7: 4", "mistake": "Writing 16: adding."}},

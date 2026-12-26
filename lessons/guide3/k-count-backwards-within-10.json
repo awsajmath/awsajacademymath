@@ -14,7 +14,7 @@
   {"n": 12, "say": "Let's count back from 10.", "ask": "What numbers come next?", "look_for": {"right": "7, 6, 5", "mistake": "Writes 7, 8, 9."}},
   {"n": 13, "say": "Let's count the counters.", "ask": "What are the numbers?", "look_for": {"right": "4, 3, 2", "mistake": "Writes 2, 3, 4."}},
   {"n": 14, "say": "Let's check Majid.", "ask": "Is Majid right?", "look_for": {"right": "False. Majid missed 4.", "mistake": "Circles True: does not see that 4 is missing."}},
-  {"n": 15, "say": "Now try this one on your own.", "ask": "What are the numbers?", "look_for": {"right": "2, 1", "mistake": "Guesses without looking at the picture."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "What is 1 less each time?", "look_for": {"right": "2, 1", "mistake": "Counts forward, not back."}},
   {"n": 16, "say": "Let's count the cubes.", "ask": "What are the numbers?", "look_for": {"right": "5, 4", "mistake": "Writes 8, 9: counts up, not back."}},
   {"n": 17, "say": "Let's count the cubes.", "ask": "What are the numbers?", "look_for": {"right": "3, 2", "mistake": "Writes 6, 7: counts up, not back."}},
   {"n": 18, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 2, 1 · 2: 5, 4 · 3: 3, 2", "mistake": "Writes 4, 5: counts up, not back."}},

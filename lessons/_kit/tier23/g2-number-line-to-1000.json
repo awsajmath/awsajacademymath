@@ -1,9 +1,9 @@
 {
  "slug": "g2-number-line-to-1000",
  "lines": {
-  "d0f9ac47e1": "Smaller: 2 × 5 first (10). Then 4 × 5.",
+  "d61875d141": "Say it first: class counts 5, 10, 15 together, clapping. Then the student says the next number.",
+  "7cb22f37cd": "Give the split: 8 is 7 and 1 is written. Student does 17 − 7, then 10 − 1.",
   "1e079a007f": "Prerequisite first: double 5 is 10. Then double 7 is 10 + 4.",
-  "f87bb7be55": "Smaller: 2 rows of 4 first (8). Then one more row.",
   "d1a06ebb8e": "Give the first step: 4 + 5 = 9 is written. Student adds the tens.",
   "12e8d50d0b": "Prerequisite first: count 10, 20, 30 on the line. Then count on to the arrow.",
   "10a4804b81": "Prerequisite first: 2 + 1 = 3, so 2 hundreds + 1 hundred = 3 hundreds. Then 300 + 100.",

@@ -16,7 +16,7 @@
    "ask": "What is 936 ÷ 4?",
    "look_for": {
     "right": "1: 108 · 2: 234 · 3: 40,000 · 4: 38 cm",
-    "mistake": "Writes 231 r 2: forgets to carry the 1 from 13 ÷ 4 into the ones."
+    "mistake": "Writes 231 r 2: forgets to exchange the 1 ten left from 13 ÷ 4."
    }
   },
   {
@@ -130,37 +130,37 @@
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What goes in the ones place?",
    "look_for": {
     "right": "50 r 10",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Leaves out the 0: writes 5 r 10."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Is what is left less than 15?",
    "look_for": {
     "right": "63 r 1",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Leaves a remainder bigger than 15."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "Can the remainder be 12?",
    "look_for": {
     "right": "a) 5 and b) 11",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles 12 or more."
    }
   },
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "How many 68s are in 292 tens?",
    "look_for": {
     "right": "43 r 0",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Uses the multiple that is too big."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "How many tables are needed?",
    "look_for": {
     "right": "34 tables",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 33: forgets the people left over."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "How many full bags can it make?",
    "look_for": {
     "right": "27 full bags",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 28: counts the bag that is not full."
    }
   },
   {
@@ -187,16 +187,16 @@
    "ask": "How much does Mona pay?",
    "look_for": {
     "right": "QR 528",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Buys 43 packs: 5 balloons too few."
    }
   },
   {
    "n": 22,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is 1,571 without the remainder?",
    "look_for": {
     "right": "32",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Forgets to take away the remainder first."
    }
   },
   {
@@ -241,7 +241,7 @@
    "ask": "How many boxes are needed for all the cookies?",
    "look_for": {
     "right": "28 boxes",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 27: leaves some out of the boxes."
    }
   }
  ]

@@ -197,18 +197,21 @@
   "answer": "146 dh is about 150 dh."
  },
  "warm-0": {
-  "goal": "We find: 7 × 8 = ?",
+  "goal": "We find: 65 + 27 = ?",
   "steps": [
-   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
-   "That is 7 jumps.",
-   "So 7 × 8 = 56."
+   "Add the ones: 5 + 7 = 12.",
+   "12 ones is 1 ten and 2 ones. Write 2.",
+   "Add the tens: 6 + 2 + 1 = 9.",
+   "So 65 + 27 = 92."
   ],
-  "why": "7 jumps of 8 land on 56.",
+  "why": "12 ones made 1 more ten: 9 tens and 2 ones.",
   "say": [
-   "Count in 8s, 7 times.",
-   "7 × 8 = 56."
+   "Ones with ones.",
+   "5 + 7 = 12.",
+   "Tens with tens.",
+   "65 + 27 = 92."
   ],
-  "answer": "7 × 8 = 56."
+  "answer": "65 + 27 = 92."
  },
  "warm-2": {
   "goal": "We find: 352 rounded to the nearest 100.",

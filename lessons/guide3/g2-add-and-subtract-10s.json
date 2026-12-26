@@ -1,8 +1,8 @@
 {"slug": "g2-add-and-subtract-10s",
  "slides": [
   {"n": 1, "say": "Today we add and subtract 10s: only the tens digit changes.", "ask": "What is 4 tens plus 2 tens?", "look_for": {"right": "6 tens", "mistake": "Says 6: forgets the answer is 6 tens, not 6 ones."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 8 + 6?", "look_for": {"right": "1: 14 · 2: 26 dirhams · 3: 3:30 (half past 3) · 4: 12", "mistake": "Writing 7 for 4 × 3: adding."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What time is it?", "look_for": {"right": "1: 14 · 2: 26 dirhams · 3: 3:30 (half past 3) · 4: 12", "mistake": "Writing 4:30: reading the next number."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 8 + 6?", "look_for": {"right": "1: 14 · 2: 26 dirhams · 3: 3:30 (half past 3) · 4: 8", "mistake": "Writes 12 for 15 − 7: takes 5 from 7."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What time is it?", "look_for": {"right": "1: 14 · 2: 26 dirhams · 3: 3:30 (half past 3) · 4: 8", "mistake": "Writing 4:30: reading the next number."}},
   {"n": 4, "say": "Look at our path: today we add and subtract 10s.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to add and subtract 1s.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "How many tens are in 40?", "look_for": {"right": "5: 4 · 6: 65 · 7: 4", "mistake": "Writes 47 for 45 + 20: adds 2 ones, not 2 tens."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "How many tens does 342 have?", "look_for": {"right": "5: 4 · 6: 65 · 7: 4", "mistake": "Says 3 for 342: reads the hundreds digit, not the tens."}},

@@ -1,8 +1,8 @@
 {"slug": "g3-add-two-4-digit-numbers-one-exchange",
  "slides": [
   {"n": 1, "say": "Today we add two 3-digit numbers with one exchange.", "ask": "What do we do with 10 ones?", "look_for": {"right": "Exchange 10 ones for 1 ten.", "mistake": "Writes 10 in the ones column."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 8 × 7?", "look_for": {"right": "1: 56 · 2: QR 1 and 80 dh · 3: 3 fifths · 4: 600", "mistake": "Writes 15 for 8 × 7: adds instead of multiplies."}},
-  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is the 6 in 682 worth?", "look_for": {"right": "1: 56 · 2: QR 1 and 80 dh · 3: 3 fifths · 4: 600", "mistake": "Writes 6: gives the digit, not its value."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 57 + 36?", "look_for": {"right": "1: 93 · 2: QR 1 and 80 dh · 3: 37 · 4: 600", "mistake": "Writes 83 for 57 + 36: forgets the new ten."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is the 6 in 682 worth?", "look_for": {"right": "1: 93 · 2: QR 1 and 80 dh · 3: 37 · 4: 600", "mistake": "Writes 6: gives the digit, not its value."}},
   {"n": 4, "say": "Look at our path: today we add two 3-digit numbers with one exchange.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to use a number bond we know to add and subtract tens and hundreds.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is 55 + 37?", "look_for": {"right": "5: 92 · 6: 2 · 7: 10", "mistake": "Writes 812 for 55 + 37: puts 12 in the ones."}},
   {"n": 6, "say": "Let's check what we know.", "ask": "How many tens are in 25 ones?", "look_for": {"right": "5: 92 · 6: 2 · 7: 10", "mistake": "Writes 25 tens: does not make groups of 10."}},
@@ -22,9 +22,9 @@
   {"n": 20, "say": "In this problem we check if a sum is true.", "ask": "True or false?", "look_for": {"right": "True (ones 15: exchange)", "mistake": "Circles False because of the 0."}},
   {"n": 21, "say": "In this problem Mo and Amir have stickers.", "ask": "How many stickers do they have altogether?", "look_for": {"right": "Amir: 215 + 130 = 345. Altogether: 215 + 345 = 560", "mistake": "Writes 345 (stops after step 1)."}},
   {"n": 22, "say": "Let's check your answers.", "ask": "What do you do first?", "look_for": {"right": "1: 782 · 2: 437 · 3: 847 · 4: 874 books · 5: 365 + 273 (6 + 7 = 13 tens) = 638 · 6: True (ones 15: exchange) · 7: Amir: 215 + 130 = 345. Altogether: 215 + 345 = 560", "mistake": "Writes 12 in the ones."}},
-  {"n": 23, "say": "In this problem we add with one exchange.", "ask": "What do you do first?", "look_for": {"right": "655", "mistake": "645 (forgot the small 1). Note it for tomorrow. This shows Exchanges and adds the small 1."}},
+  {"n": 23, "say": "In this problem we add with one exchange.", "ask": "Do we exchange in 7 + 8?", "look_for": {"right": "655", "mistake": "Writes 645: forgets to add the small 1."}},
   {"n": 24, "say": "Khalid runs 381 m and Dana runs 254 m.", "ask": "How far do they run in all?", "look_for": {"right": "635 m", "mistake": "Writes 5,135 m: puts 13 tens in one column."}},
   {"n": 25, "say": "Find the missing hundreds digit.", "ask": "Was there a small 1 under the hundreds?", "look_for": {"right": "5", "mistake": "Writes 9: adds 7 + 2 instead of finding what plus 2 makes 7."}},
   {"n": 26, "say": "Find the missing hundreds digit.", "ask": "What plus 5 makes 7?", "look_for": {"right": "2", "mistake": "Writes 7: copies the hundreds digit of the answer."}},
-  {"n": 27, "say": "In this problem we find the column with an exchange.", "ask": "Which column needs an exchange in 465 + 273?", "look_for": {"right": "tens (6 + 7 = 13). 738", "mistake": "Circles hundreds. Note who for tomorrow. This shows Knows when an exchange is needed."}}
+  {"n": 27, "say": "In this problem we find the column with an exchange.", "ask": "Which column needs an exchange in 465 + 273?", "look_for": {"right": "tens (6 + 7 = 13). 738", "mistake": "Circles hundreds: that is where the new 1 goes, not the column that makes 13."}}
  ]}

@@ -1,18 +1,20 @@
 {
  "warm-0": {
-  "goal": "We find: 4 × 5 = ?",
+  "goal": "We find: 83 − 35.",
   "steps": [
-   "Count in 5s, 4 times: 5, 10, 15, 20.",
-   "That is 4 jumps.",
-   "So 4 × 5 = 20."
+   "Write 83 over 35, ones under ones.",
+   "Ones: 3 is less than 5. Exchange 1 ten: 13 − 5 = 8.",
+   "Tens: 8 is now 7. 7 − 3 = 4.",
+   "So 83 − 35 = 48."
   ],
-  "why": "4 jumps of 5 land on 20.",
+  "why": "There were not enough ones, so we exchanged 1 ten for 10 ones. The number stays the same.",
   "say": [
-   "Count in 5s, 4 times.",
-   "5, 10, 15, 20.",
-   "4 × 5 = 20."
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "13 − 5 = 8.",
+   "83 − 35 = 48."
   ],
-  "answer": "4 × 5 = 20."
+  "answer": "83 − 35 = 48."
  },
  "ido-0": {
   "goal": "We find: how many faces, edges and vertices the cube has.",
@@ -162,29 +164,19 @@
   "seePics": [{"k": "gk", "p": [["opt", [["all faces are squares", "now"]]], ["row", ["sol", "cube", "a) cube"], ["sol", "pyramid", "b) pyramid"], ["sol", "cylinder", "c) cylinder"]]]}, {"k": "gk", "p": [["opt", [["6 faces", "now"]]], ["row", ["sol", "cube", "a) cube"], ["sol", "pyramid", "b) pyramid"], ["sol", "cylinder", "c) cylinder"]]]}, {"k": "gk", "p": [["opt", [["12 edges and 8 vertices", "now"]]], ["row", ["sol", "cube", "a) cube"], ["sol", "pyramid", "b) pyramid"], ["sol", "cylinder", "c) cylinder"]]]}, {"k": "gk", "p": [["opt", ["all faces are squares", "6 faces", "12 edges, 8 vertices"], {"per": 2}], ["row", ["sol", "cube", "a) cube"], ["sol", "pyramid", "b) pyramid"], ["sol", "cylinder", "c) cylinder"]]]}, -1]
  },
  "warm-1": {
-  "goal": "We find: the next number after 12.",
+  "goal": "We find: 10 more than 56.",
   "steps": [
-   "8 is 4 more than 4. 12 is 4 more than 8.",
-   "We count in 4s. Add 4 more to 12.",
-   "So 12 + 4 = 16. The next number is 16."
+   "10 more changes the tens digit.",
+   "5 tens and 1 more is 6 tens.",
+   "The other digits stay the same.",
+   "So 10 more than 56 is 66."
   ],
-  "why": "Each number is 4 more than the one before.",
+  "why": "10 is 1 ten.",
   "say": [
-   "We count in 4s.",
-   "4, 8, 12, 16.",
-   "The next number is 16."
+   "10 more: 56 + 10.",
+   "10 more than 56 is 66."
   ],
-  "answer": "The next number is 16.",
-  "pic": {
-   "fp": "1mvwqvq",
-   "see": [
-    ["Look at 4, 8, 12. How much more is it each time?", {"k": "own", "marks": [["path", "M39,0 Q74.0,-52 109,0", "g"], ["path", "M98.0,-9 L109,0 L111.0,-13", "g"], ["t", 74, -44, "?", "g", 30], ["path", "M109,0 Q144.0,-52 179,0", "g"], ["path", "M168.0,-9 L179,0 L181.0,-13", "g"], ["t", 144, -44, "?", "g", 30]], "crop": [0, -62, 288, 136]}],
-    ["It is 4 more each time.", {"k": "own", "marks": [["path", "M39,0 Q74.0,-52 109,0", "g"], ["path", "M98.0,-9 L109,0 L111.0,-13", "g"], ["t", 74, -44, "+4", "g", 30], ["path", "M109,0 Q144.0,-52 179,0", "g"], ["path", "M168.0,-9 L179,0 L181.0,-13", "g"], ["t", 144, -44, "+4", "g", 30]], "crop": [0, -62, 288, 136]}],
-    ["Do one more jump of 4 from 12. 12 + 4 = ?", {"k": "own", "marks": [["path", "M39,0 Q74.0,-52 109,0", "g"], ["path", "M98.0,-9 L109,0 L111.0,-13", "g"], ["t", 74, -44, "+4", "g", 30], ["path", "M109,0 Q144.0,-52 179,0", "g"], ["path", "M168.0,-9 L179,0 L181.0,-13", "g"], ["t", 144, -44, "+4", "g", 30], ["path", "M179,0 Q214.0,-52 249,0", "r"], ["path", "M238.0,-9 L249,0 L251.0,-13", "r"], ["t", 214, -44, "+4", "r", 30], ["t", 249, 35, "?", "n", 36]], "crop": [0, -62, 288, 136]}],
-    ["So write the next number in the empty box.", "="]
-   ]
-  },
-  "fill": ["16"]
+  "answer": "10 more than 56 is 66."
  },
  "warm-2": {
   "goal": "We find: how many sides a hexagon has.",

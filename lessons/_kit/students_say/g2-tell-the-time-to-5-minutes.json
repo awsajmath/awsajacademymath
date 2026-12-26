@@ -1,9 +1,9 @@
 {
  "slug": "g2-tell-the-time-to-5-minutes",
  "scripts": {
-  "e08b34ab7b": "*Multiply* is equal groups. / 8 groups of 5. | 8 × 5 = [40].",
+  "afa33bcada": "I take away / *tens*, then ones. | 60 − 20 = [40]. / [40] − 4 = [36]. / So 60 − 24 = [36].",
+  "9e9300b582": "I take 9 in 2 parts. / I *stop at 10* first. | 17 − 7 = 10. / 10 − 2 = [8]. / 17 − 9 = [8].",
   "53a9f2ca39": "I start with / the *greatest* coin / and count on. | 50, 75, [85]. / There are [85] dirhams.",
-  "db45e1d4b2": "*Divide* is / sharing equally. / 2 equal groups. | [9] and [9] make 18. / 18 ÷ 2 = [9].",
   "bce11dacac": "The minute hand / goes *once around*. / That is 1 hour. | 1 hour = [60] minutes.",
   "4bfe9189e0": "*Multiply* is equal groups. / 7 groups of 5. | 7 × 5 = [35].",
   "d002cce2d3": "*Quarter past*: / the minute hand / goes a fourth of the way. | The minute hand / points to [3].",

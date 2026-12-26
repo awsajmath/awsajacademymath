@@ -1,8 +1,8 @@
 {"slug": "g2-minutes-and-seconds",
  "slides": [
   {"n": 1, "say": "Today we change minutes and seconds to seconds, and back again.", "ask": "How many seconds are in 1 minute?", "look_for": {"right": "60 seconds", "mistake": "Thinking a minute is 100 seconds."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "How many hours are in 1 day?", "look_for": {"right": "1: 60 · 2: 55 · 3: 77 · 4: 24", "mistake": "Writes 12 for box 4: counts only the hours on a clock face."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 60 + 17?", "look_for": {"right": "1: 60 · 2: 55 · 3: 77 · 4: 24", "mistake": "Writes 67 for box 3: adds 7 to the tens, not the 1 ten."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "How many hours are in 1 day?", "look_for": {"right": "1: 8 · 2: 55 · 3: 77 · 4: 24", "mistake": "Writes 12 for box 4: counts only the hours on a clock face."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 60 + 17?", "look_for": {"right": "1: 8 · 2: 55 · 3: 77 · 4: 24", "mistake": "Writes 67 for box 3: adds 7 to the tens, not the 1 ten."}},
   {"n": 4, "say": "Today we change minutes and seconds to seconds, and seconds to minutes and seconds.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to change days to hours and hours to days.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is 60 + 60?", "look_for": {"right": "5: 60 · 6: 120 · 7: 1 second", "mistake": "Writes 1,200: adds 6 + 6 and puts two zeros."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "Which is shorter, 1 second or 1 minute?", "look_for": {"right": "5: 60 · 6: 120 · 7: 1 second", "mistake": "Circles 1 minute: mixes up shorter and longer."}},

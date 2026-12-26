@@ -121,37 +121,37 @@
   {
    "n": 14,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is the total, and how many numbers?",
    "look_for": {
     "right": "4",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Writes 12: does not divide."
    }
   },
   {
    "n": 15,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is the total, and how many numbers?",
    "look_for": {
     "right": "60 ÷ 3 = 20",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Stops at 60: does not divide."
    }
   },
   {
    "n": 16,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What is the total of the 4 glasses?",
    "look_for": {
     "right": "800 ÷ 4 = 200 mL",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Divides by 2, not 4."
    }
   },
   {
    "n": 17,
    "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "ask": "What must the 3 numbers add to?",
    "look_for": {
     "right": "Total 8 × 3 = 24",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Finds the mean of 6 and 10."
    }
   },
   {
