@@ -237,20 +237,20 @@
   },
   {
    "n": 27,
-   "say": "Draw A first. Measure it.",
-   "ask": "How long will line B be?",
-   "look_for": {
-    "right": "A 9 cm > B 7 cm. Check with a ruler. A is 2 cm longer than B.",
-    "mistake": "Draws a line of 2 cm for B."
-   }
-  },
-  {
-   "n": 28,
    "say": "Find the shortest first.",
    "ask": "Which one is the shortest?",
    "look_for": {
     "right": "C, A, B",
     "mistake": "Starts with the longest."
+   }
+  },
+  {
+   "n": 28,
+   "say": "Draw A first. Measure it.",
+   "ask": "How long will line B be?",
+   "look_for": {
+    "right": "A 9 cm > B 7 cm. Check with a ruler. A is 2 cm longer than B.",
+    "mistake": "Draws a line of 2 cm for B."
    }
   }
  ]

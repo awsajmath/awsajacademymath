@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "The 2 short sides on the right match the left side.",
-   "ask": "How long is the left side?",
-   "look_for": {
-    "right": "A = 3 cm b = 5 cm Perimeter = 28 cm · a = 2 cm b = 6 cm Perimeter = 28 cm · a = 4 cm b = 4 cm Perimeter = 28 cm. a and b add to 8. The perimeter is always 28 cm.",
-    "mistake": "Forgets the 2 sides with no number."
-   }
-  },
-  {
-   "n": 26,
    "say": "The 2 short sides together make 10 cm.",
    "ask": "What is a?",
    "look_for": {
     "right": "a = 10 − 3 = 7 cm",
     "mistake": "Writes 13: adds 10 + 3."
+   }
+  },
+  {
+   "n": 26,
+   "say": "The 2 short sides on the right match the left side.",
+   "ask": "How long is the left side?",
+   "look_for": {
+    "right": "A = 3 cm b = 5 cm Perimeter = 28 cm · a = 2 cm b = 6 cm Perimeter = 28 cm · a = 4 cm b = 4 cm Perimeter = 28 cm. a and b add to 8. The perimeter is always 28 cm.",
+    "mistake": "Forgets the 2 sides with no number."
    }
   }
  ]

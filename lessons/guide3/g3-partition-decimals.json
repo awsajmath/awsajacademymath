@@ -228,20 +228,20 @@
   },
   {
    "n": 26,
-   "say": "The 0 shows there are no tenths.",
-   "ask": "What do you write when there are no tenths?",
-   "look_for": {
-    "right": "3.02 = 3 + 0.02 · 1.04 = 1 + 0.04. Also 2.03, 4.01, 5.00 and 0.05.",
-    "mistake": "Forgets the 0 and writes 3.2."
-   }
-  },
-  {
-   "n": 27,
    "say": "Write 3 ones, 0 tenths and 4 hundredths.",
    "ask": "What goes in the tenths place?",
    "look_for": {
     "right": "3.04",
     "mistake": "Writes 3.4: leaves out the 0."
+   }
+  },
+  {
+   "n": 27,
+   "say": "The 0 shows there are no tenths.",
+   "ask": "What do you write when there are no tenths?",
+   "look_for": {
+    "right": "3.02 = 3 + 0.02 · 1.04 = 1 + 0.04. Also 2.03, 4.01, 5.00 and 0.05.",
+    "mistake": "Forgets the 0 and writes 3.2."
    }
   }
  ]

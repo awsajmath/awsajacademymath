@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "The numerators add to 9.",
-   "ask": "If one numerator is 1, what do the others make?",
-   "look_for": {
-    "right": "9/10 = 1/10 + 2/10 + 6/10 · 9/10 = 1/10 + 3/10 + 5/10 · 9/10 = 2/10 + 3/10 + 4/10. These are the only 3 ways. Order does not matter.",
-    "mistake": "Uses the same numerator two times."
-   }
-  },
-  {
-   "n": 26,
    "say": "Count the parts in the whole bar first.",
    "ask": "What is 1 2/5 as a sum?",
    "look_for": {
     "right": "1 2/5 = 5/5 + 2/5",
     "mistake": "Writes 1/5 + 2/5: thinks 1 whole is 1 fifth."
+   }
+  },
+  {
+   "n": 26,
+   "say": "The numerators add to 9.",
+   "ask": "If one numerator is 1, what do the others make?",
+   "look_for": {
+    "right": "9/10 = 1/10 + 2/10 + 6/10 · 9/10 = 1/10 + 3/10 + 5/10 · 9/10 = 2/10 + 3/10 + 4/10. These are the only 3 ways. Order does not matter.",
+    "mistake": "Uses the same numerator two times."
    }
   }
  ]

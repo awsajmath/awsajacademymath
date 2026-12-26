@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "Add the 3 rows. Then check the total.",
-   "ask": "How many squares are in each row?",
-   "look_for": {
-    "right": "3 rows of 3 is 9 squares · 3 rows of 4 is 12 squares · 3 rows of 5 is 15 squares. These are the only 3 ways.",
-    "mistake": "Uses 3 rows of 2. That is only 6 squares."
-   }
-  },
-  {
-   "n": 25,
    "say": "4 rows with 3 in each: 3 + 3 + 3 + 3.",
    "ask": "How many squares are there?",
    "look_for": {
     "right": "4 rows of 3 · 12 squares",
     "mistake": "Writes 3 rows of 4: counts the columns as rows."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Add the 3 rows. Then check the total.",
+   "ask": "How many squares are in each row?",
+   "look_for": {
+    "right": "3 rows of 3 is 9 squares · 3 rows of 4 is 12 squares · 3 rows of 5 is 15 squares. These are the only 3 ways.",
+    "mistake": "Uses 3 rows of 2. That is only 6 squares."
    }
   }
  ]

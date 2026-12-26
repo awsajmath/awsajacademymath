@@ -25,6 +25,6 @@
   {"n": 23, "say": "Change each time to the same unit first.", "ask": "Which is the longest time?", "look_for": {"right": "1 hour", "mistake": "Circles 100 seconds: the biggest number."}},
   {"n": 24, "say": "Change each time to the same unit first.", "ask": "Which time is the shortest?", "look_for": {"right": "C, A, B", "mistake": "Writes A, C, B: orders the numbers 1, 60, 100 and ignores the units."}},
   {"n": 25, "say": "Change 3 days into hours first.", "ask": "Is 3 days longer than 70 hours?", "look_for": {"right": "True. 3 days = 72 hours. 72 > 70.", "mistake": "Circles False: compares 3 and 70."}},
-  {"n": 26, "say": "Think of quick things first, then long things.", "ask": "Do you count to 60 many times when you do it?", "look_for": {"right": "Seconds: clap 5 times minutes: eat lunch hours: sleep at night. Many answers. Each thing must fit its unit.", "mistake": "Writes sleep at night for minutes."}},
-  {"n": 27, "say": "Change each time to seconds first.", "ask": "Which time is the shortest?", "look_for": {"right": "B, C, A", "mistake": "Writes A, B, C: orders 2, 90, 100 and ignores the units."}}
+  {"n": 26, "say": "Change each time to seconds first.", "ask": "Which time is the shortest?", "look_for": {"right": "B, C, A", "mistake": "Writes A, B, C: orders 2, 90, 100 and ignores the units."}},
+  {"n": 27, "say": "Think of quick things first, then long things.", "ask": "Do you count to 60 many times when you do it?", "look_for": {"right": "Seconds: clap 5 times minutes: eat lunch hours: sleep at night. Many answers. Each thing must fit its unit.", "mistake": "Writes sleep at night for minutes."}}
  ]}
