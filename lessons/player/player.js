@@ -3079,7 +3079,7 @@
       const S = window.AwsajStems, echo = !!(S && S.hasScript && S.hasScript());
       const g = [...host.querySelectorAll('.gtools')].find(out); if (!g && !echo) return;
       let l = []; try { l = JSON.parse((g && g.dataset.tools) || '[]'); } catch (e) { }
-      l = (Array.isArray(l) ? l : []).filter(c => c && TOOLS[c.k]).slice(0, 3); if (!l.length && !echo) return;
+      l = (Array.isArray(l) ? l : []).map(toolSwap).filter(c => c && TOOLS[c.k]).slice(0, 3); if (!l.length && !echo) return;
       el = document.createElement('div'); el.className = 'gbest'; el.dataset.src = 'tools'; el.dataset.best = JSON.stringify(l); el.dataset.copy = '1';
     }
     el.classList.add('gbest-top'); bestFill(el, label); put(el);
@@ -3149,7 +3149,7 @@
     $('guideBody').querySelectorAll('.gtools').forEach(box => {
       let list = []; try { list = JSON.parse(box.dataset.tools || '[]'); } catch (e) { }
       box.innerHTML = '<span class="gtl">Tools:</span>';
-      list.forEach(cfg => {
+      list.map(toolSwap).forEach(cfg => {      // (a set-up of a tool with a new name opens the tool that does it now: percentgrid, venn, perimeter ...)
         const T = (window.AwsajPlayer || {}).TOOLS || {}, t = T[cfg.k], b = document.createElement('button');
         b.className = 'gtb'; b.textContent = t ? t[0] : cfg.k;          // the tool's name; its set-up label as a small line
         if (cfg.label && cfg.label !== b.textContent) { const l = document.createElement('small'); l.className = 'gbsub'; l.textContent = cfg.label; b.appendChild(l); b.title = cfg.label; }

@@ -39,6 +39,21 @@ async function readProblem(q) {
     d.querySelectorAll('span, b, p, div').forEach(x => x.after(' '));
     return d.textContent.replace(/\s+/g, ' ').trim();
   };
+  // a set-up that opens here with no steps can still get them from the player's own way in: tap it and read what opens
+  const tapped = async z => {
+    try {
+      TK.live().forEach(c => { try { c.destroy(); } catch (e) { /* gone already */ } }); P.TOOLS[z.k][1](JSON.parse(JSON.stringify(z.cfg)));
+      let c = null; for (let i = 0; i < 15 && !(c && c.dplan); i++) { await wait(40); c = TK.live()[0]; }
+      if (!c || !c.dplan) return;
+      const n = (c.parts || [0]).length, root = c.root; z.k2 = c.key; z.parts = [];
+      for (let i = 0; i < n; i++) {
+        if (i) { const b = root.querySelector(`[data-dm=part][data-i="${i}"]`); if (!b) break; b.click(); }
+        const d = (TK.live().find(x => root.contains(x.root)) || c).dplan; let eq = ''; try { eq = d && typeof d.eq === 'function' ? words(d.eq(true)) : ''; } catch (e) { eq = ''; }
+        z.parts.push(d ? { steps: d.steps.map(s => words(s.say)), eq } : null);
+      }
+      delete z.none; z.tap = 1;
+    } catch (e) { /* it stays without */ } finally { try { P.closeTools(); } catch (e) { /* none open */ } }
+  };
   // after the first three: the other tools of the teacher notes, numbered on in the same row (guide3.js joinTools)
   const B = P.bestParse(row, true), X = AwsajTKextra(row, q); B.list = B.list.slice(0, 3); B.at = B.at.slice(0, 3);
   X.forEach(c => { B.list.push(c); B.at.push(P.extraMark(q, c)); });
@@ -59,6 +74,7 @@ async function readProblem(q) {
       if (!z.parts[0]) { z.none = 'no Show me'; delete z.parts; }
     } catch (e) { z.err = String(e).slice(0, 200); }
     TK.live().forEach(c => { try { if (h.contains(c.root)) c.destroy(); } catch (e) { /* gone already */ } }); h.remove();
+    if (z.none) await tapped(z);
   }
   return o;
 }

@@ -55,16 +55,16 @@ const SLUG = 'g2-multiply-by-3', Q = 'youdo-7';
   const srv = http.createServer((q, r) => { const f = path.join(ROOT, path.normalize(decodeURIComponent(q.url.split('?')[0]))); fs.readFile(f, (e, b) => { r.writeHead(e ? 404 : 200, { 'Content-Type': types[path.extname(f)] || 'application/octet-stream' }); r.end(e ? '' : b); }); });
   await new Promise(r => srv.listen(0, '127.0.0.1', r)); const b = await chromium.launch(), base = `http://127.0.0.1:${srv.address().port}/lessons/${SLUG}/index.html?layout=aplus&bar=simple`;
   // off: the text of toolsoff.js; late: it arrives after the guide is drawn
-  const open = async (off, late) => {
+  const open = async (off, late, sl = SLUG, q0 = Q) => {
     const x = await b.newContext({ viewport: { width: 1366, height: 768 }, serviceWorkers: 'block' }), p = await x.newPage(), errs = []; p.on('pageerror', e => errs.push(String(e)));
     await p.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.abort());
     await p.route(/toolsoff\.js/, async r => { if (late) await new Promise(z => setTimeout(z, 4000)); await r.fulfill({ status: 200, contentType: 'text/javascript', body: 'window.AwsajToolsOff = ' + JSON.stringify(off) + ';' }); });
-    await p.goto(base, { waitUntil: 'domcontentloaded' }); await p.waitForFunction(() => window.AwsajAplus && AwsajAplus.ready, null, { timeout: 60000 });
+    await p.goto(base.replace(SLUG, sl), { waitUntil: 'domcontentloaded' }); await p.waitForFunction(() => window.AwsajAplus && AwsajAplus.ready, null, { timeout: 60000 });
     const row = () => p.evaluate(async q => {
       try { AwsajPlayer.guide(true); } catch (e) { /* open */ } const T = typeof AwsajNav.toc === 'function' ? AwsajNav.toc() : AwsajNav.toc, it = T.flatMap(t => t.items).find(i => i.key === q && i.slide != null);
       AwsajPlayer.nav.go(it.slide, it.pick != null ? it.pick : -1); await new Promise(r => setTimeout(r, 900)); const el = document.querySelector('.gbest-top[data-best]');
       return { names: [...el.querySelectorAll('.gbb:not(.gbecho):not(.g3xt)')].map(z => z.dataset.k), nums: [...el.querySelectorAll('.gbn')].map(z => z.textContent), echo: !!el.querySelector('.gbecho'), list: AwsajAplus.bestList().map(c => c.k), extra: [...el.querySelectorAll('.g3xt .gbt')].map(z => z.textContent), setup: AwsajTK.setupFor('array'), all: AwsajPlayer.bestParse(el, true).list.map(c => c.k), mark: AwsajPlayer.rowMark(el.dataset.best) };
-    }, Q);
+    }, q0);
     return { p, x, row, errs };
   };
   const a = await open({}), A = await a.row(); await a.x.close();
@@ -77,5 +77,16 @@ const SLUG = 'g2-multiply-by-3', Q = 'youdo-7';
   const e = await open({ 'g2-multiply-by-4': { [A.mark]: [1] } }), E = await e.row(); await e.x.close(); is(E.names.join() === A.names.join(), 'the same row in another lesson stays', E);
   const f = await open(OFF, true); await f.row(); await f.p.waitForTimeout(4500); const F = await f.p.evaluate(() => { const el = document.querySelector('.gbest-top[data-best]'); return { names: [...el.querySelectorAll('.gbb:not(.gbecho):not(.g3xt)')].map(z => z.dataset.k), echo: !!el.querySelector('.gbecho') }; }); await f.x.close();
   is(F.names.join() === left.join() && F.echo === A.echo, 'the list comes late: the row is drawn again', F);
+  // a tool after the first three (from the teacher notes): off the row and out of the numbers, the others stay; another problem's mark does nothing
+  const SX = 'g1-make-equal-groups-grouping', QX = 'pre-0', g = await open({}, false, SX, QX), G = await g.row();
+  is(G.extra.length > 1, 'the row has tools after Class echo', G); if (G.extra.length) {
+    const X = await g.p.evaluate(q => { const el = document.querySelector('.gbest-top[data-best]'), z = [...el.querySelectorAll('.g3xt')].map(b => b._cfg); return { cfg: z, m: z.map(c => AwsajPlayer.extraMark(q, c)), other: z.map(c => AwsajPlayer.extraMark('youdo-99', c)) }; }, QX); await g.x.close();
+    is(X.cfg.every(Boolean), 'each extra button knows its set-up', X); const go = async m => { const h = await open({ [SX]: { [G.mark]: m } }, false, SX, QX), H = await h.row(); await h.x.close(); is(!h.errs.length, 'no script error (extra)', h.errs); return H; };
+    const H = await go(X.m); is(!H.extra.length && H.names.join() === G.names.join() && H.echo === G.echo, 'all extra tools off: the best tools and Class echo stay', H);
+    is(H.nums.length === G.nums.length - G.extra.length, 'their numbers go too', [G.nums, H.nums]); const O = await go(X.other); is(O.extra.join() === G.extra.join(), 'the mark is for one problem', O);
+  }
+  { const { faultsOf } = require(path.join(KIT, 'tool_check.js')), tool = (at, k, end) => ({ at, k, name: k, cfg: { k }, ...(end ? { parts: [{ steps: [end], eq: '' }] } : { none: 'no Show me' }) }), pr = o => Object.assign({ q: 'q', label: 'Q', words: '5 × 8 =', key: '40', mark: 'm', xmark: 'xa xb xc', tools: [tool(0, 'array'), tool('xa', 'cube'), tool('xb', 'hundred', 'So 5 × 6 = 30.'), tool('xc', 'counters', 'So 5 × 8 = 40.')] }, o), S0 = () => ({ faults: {}, fine: {} });
+    const r = faultsOf(S0(), 'l', [pr()], true).out; is(r.map(f => f.k + f.off).join() === 'cube1,hundred1', 'an extra tool with no Show me or a wrong end is off, also with --keep; a Best tool with no Show me stays', r);
+    const s = S0(); s.faults.l = r; is(faultsOf(s, 'l', [pr({ same: 2, tools: [tool(0, 'array')] })]).out.length === 2 && !faultsOf(s, 'l', [pr({ same: 1, tools: [tool('xa', 'cube', 'So 5 × 8 = 40.')] })]).out.length, 'only the Best tools played again: the extra ones stay as they were; played and mended: back'); }
   console.log(ok, 'passed,', bad, 'failed'); await b.close(); srv.close(); process.exit(bad ? 1 : 0);
 })();
