@@ -26,7 +26,7 @@
   }
   // Escape: from the pages back to the menu, from the menu back to the lessons
   function esc(e) {
-    if (!box || e.key !== 'Escape') return;
+    if (!box || e.key !== 'Escape' || document.querySelector('#sfbM.open')) return;   // the Feedback form is over this window
     e.preventDefault(); e.stopImmediatePropagation();
     if (box.classList.contains('doc') && api.back) api.back(); else close();
   }

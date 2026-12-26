@@ -125,7 +125,7 @@ ${o.fields ? '<div class="flds">Skill: <i class="ln" style="width:62mm"></i><spa
   function open(id, opt) {
     const D = doc(id, opt); if (!D) { if (opt && opt.win) opt.win.close(); return null; }
     const w = (opt && opt.win) || window.open('', '_blank'); if (!w) return D;
-    w.document.write(D.html); w.document.close();
+    w.document.write(D.html); w.document.close(); window.AwsajDocFb && window.AwsajDocFb(w);
     return D;
   }
 
