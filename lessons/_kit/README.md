@@ -12,6 +12,9 @@ Rules for what goes in a lesson: project doc `claude/customized-lesson-spec.md` 
 - `render_slides.py`: .pptx deck (Google Slides fallback).
 - `img/`: WRM picture crops used by the two sample lessons. `fonts/`: Andika and Lexend.
 
+- `check_copies.py`: does every copy of a problem (sheet, key, Steps, Guide, test help, tools) still match its slide? Run it after
+  you change a problem and commit `copies.json` with your change. Rules in `copy_rules.py`; `check_copies_test.py` tries 400 swaps.
+
 ## Setup (once)
     pip install weasyprint python-pptx pillow
     # fonts for the pptx/svg rendering on this machine (optional):
