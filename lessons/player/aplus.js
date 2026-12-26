@@ -1844,7 +1844,7 @@
 
     /* ================================================================ camera column */
     // the old camera column is gone: what changed it (the focus, the page) now refreshes the pen rail's Focus button
-    function camHTML() { try { penPopRender(); } catch (e) { } }
+    function camHTML() { try { penPopRender(); } catch (e) { } try { P.answer.sync(); if (window.AwsajBar) window.AwsajBar.sync(); } catch (e) { } }      // Show answer follows the focus
     // a slide with several boxes: a drag, a pinch or the wheel lets go of the box (the whole slide again)
     // Focus on the rail: the first press zooms to the focused problem, the second shows the whole slide or page again
     function focusedNow() { if (view === 'slides') return !!cellRect(); const C = camFor(view); return !C.free && !C.overview; }
@@ -1969,6 +1969,8 @@
     A.state = () => ({ view, tabs: S.tabs.map(t => t.id), active: S.active, collapsed: folded(), autoFold, deckW: deck.getBoundingClientRect().width, stage: S.stage,
       tools: Object.values(W).map(w => ({ id: w.id, k: w.k, where: w.where, tucked: !!w.tucked, upd: !!w.upd })), released, pick: P.pick(), slide: N.cur(),
       free: view !== 'slides' ? camFor(view).free : false, sheetQ: N.sheetQ() ? N.sheetQ().q : null, penOff, slideT: Object.assign({}, slideT) });
+    // is one problem in focus (zoomed in to), not the whole slide or page? Show answer then answers that problem only (magic.js)
+    A.one = sheet => (sheet ? focusedNow() : !released);
     A.view = () => view; A.setView = setView; A.free = () => (view !== 'slides' ? camFor(view).free : false); A.cam = () => camFor(view); A.releaseSlide = releaseSlide;
     A.focusBox = i => { released = false; P.setPick(i); animNext = true; N.fit(); };      // focus box i (the old camera column's box buttons)
     // the one-top-bar layout (coach.js): the rail's width, the Guide's default narrower by shift, a fixed Guide width and

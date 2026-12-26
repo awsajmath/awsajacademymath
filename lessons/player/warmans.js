@@ -1,7 +1,7 @@
 /* Warm-up answers after each problem (Tim, 5 Dec, night, "Warm-ups: answer after each problem"): on a lesson's Warm-up
    slide (the 4 boxes, .w4grid .wcell), each box's corner button (Answer) shows that problem's answer in its own box (its
-   answer digits fill in red, the answer under it). Show answer (the player's Answer button) toggles (Tim, 6 Dec): every
-   box's answer, then Hide hides them. The answers come from the lesson's "Warm-up answers" slide (the next
+   answer digits fill in red, the answer under it). Show answer (the player's Answer button) toggles (Tim, 6 Dec): the
+   answer of the box in focus, or every box's on the whole slide; then Hide hides them. The answers come from the lesson's "Warm-up answers" slide (the next
    slide, .acell .aval, in the same order), which stays for a teacher who wants them all at once.
    window.AwsajWarmAns = {show(cellIndex), hide(), state()} (the problem corner menu's Answer uses show). */
 (function () {
@@ -65,7 +65,7 @@
   const cur = () => P.slides[P.nav.cur()];
   const cellsOf = s => s && s.dataset.wans ? [...s.querySelectorAll('.w4grid .wcell')] : [];
   function label() {
-    const s = cur(), c = cellsOf(s), b = document.getElementById('ansBtn'); if (!b || !c.length) return;
+    const c = scope(), b = document.getElementById('ansBtn'); if (!b || !c.length) return;
     const n = c.filter(x => x.classList.contains('wshow')).length;
     b.style.display = '';
     b.innerHTML = (n ? '<span>Hide</span>' : '<span>Answer</span>');
@@ -73,7 +73,9 @@
   }
   API.show = k => { const c = cellsOf(cur()); if (c[k]) { on(c[k], true); label(); return true; } return false; };
   API.hide = () => { cellsOf(cur()).forEach(x => on(x, false)); label(); };
-  API.state = () => cellsOf(cur()).map(x => x.classList.contains('wshow'));
+  // the boxes Show answer works on: the problem in focus, or every box of the whole slide (Tim, 26 Dec)
+  const scope = () => { if (P.popOpen && P.popOpen()) return []; const c = cellsOf(cur()), M = window.AwsajMagic && window.AwsajMagic.ans, k = M && M.one ? M.one() : -1; return c[k] ? [c[k]] : c; };
+  API.state = () => scope().map(x => x.classList.contains('wshow'));
   (function wait() {
     P = window.AwsajPlayer;
     if (!(P && P.nav && P.slides) && tries++ < 300) return setTimeout(wait, 50);
@@ -82,9 +84,10 @@
     // the Answer button on a Warm-up slide: the next problem's answer, in its box (before the player's own handler)
     const b = document.getElementById('ansBtn');
     if (b) b.addEventListener('click', e => {
-      const c = cellsOf(cur()); if (!c.length) return;
+      const c = scope(); if (!c.length) return;
       e.stopImmediatePropagation(); e.preventDefault();
-      // Show answer toggles (Tim, 6 Dec): every box's answer, then hidden again (one box: its corner button's Answer)
+      // Show answer toggles (Tim, 6 Dec): the answers, then hidden again: every box's on the
+      // whole slide, or only the box in focus (Tim, 26 Dec)
       const any = c.some(x => x.classList.contains('wshow'));
       c.forEach(x => on(x, !any));
       label();

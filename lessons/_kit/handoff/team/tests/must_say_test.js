@@ -2,6 +2,7 @@
 //   - a new teacher starts on Must say: Say, Ask, Look for and one common mistake; about 60 words at most, no scrolling
 //   - on top: Show me, Class echo and Best tools (26 Dec); each does what the real button does; the tools are equal buttons, none
 //     alone in its row; Show me is not also on the slide while the Guide shows it, and is back behind the + on another tab
+//   - the Class echo words always show, with the answer, right after Look for (26 Dec)
 //   - Materials and Teach it are out of sight there, and all back in Full guide (nothing taken out)
 //   - the choice is remembered after a reload; the Support tab's count is the same in both views
 //   - with the steps open, the short view follows the step on screen
@@ -17,7 +18,7 @@ const ST = () => { const vis = e => !!e && e.getBoundingClientRect().height > 0,
 const TOP = () => { const v = e => !!e && e.getBoundingClientRect().height > 0, q = s => document.querySelector(s), B = [...document.querySelectorAll('#guide .g3mtb')], R = B.map(e => e.getBoundingClientRect()), rows = {};
   R.forEach(r => (rows[Math.round(r.top)] = rows[Math.round(r.top)] || []).push(r.width));
   const real = q('#guide .gbest-top .gbecho'), st = document.querySelector(`.pm[data-q="${AwsajSteps.current()}"] > .pm-g > .pm-steps`);
-  return { show: v(q('#guide .g3show')), echo: v(q('#guide .g3echob')), echoOn: q('#guide .g3echob').getAttribute('aria-pressed') + ' ' + real.getAttribute('aria-pressed'), tools: B.length, real: document.querySelectorAll('#guide .gbest-top .gbb:not(.gbecho):not(.planned)').length,
+  return { order: [...document.querySelectorAll('#guide .g3must .g3l')].filter(v).map(e => /g3m-(\w+)/.exec(e.className)[1]).join(), words: !!q('#guide .g3m-echo p'), blanks: document.querySelectorAll('#guide .g3m-echo .st-blank').length, show: v(q('#guide .g3show')), echo: v(q('#guide .g3echob')), echoOn: q('#guide .g3echob').getAttribute('aria-pressed') + ' ' + real.getAttribute('aria-pressed'), tools: B.length, real: document.querySelectorAll('#guide .gbest-top .gbb:not(.gbecho):not(.planned)').length,
     alone: B.length > 1 ? Object.values(rows).filter(r => r.length === 1).length : 0, wide: Math.max(...Object.values(rows).map(r => Math.max(...r) - Math.min(...r))),
     slide: !!st && getComputedStyle(st).display !== 'none', open: document.querySelectorAll('.ap-tab[data-id^="tool"], #apdeck .tk, #apdeck [data-tool]').length }; };
 (async () => {
@@ -32,7 +33,7 @@ const TOP = () => { const v = e => !!e && e.getBoundingClientRect().height > 0, 
       ok(a.words > 0 && a.words <= 60, `${slug}: ${a.words} words`); ok(a.scroll <= 1, `${slug}: scrolls ${a.scroll}px`);
       ok(!a.best && !a.teach && !a.matsSeen, `${slug}: the rest waits in Full guide`);
       const T = await p.evaluate(TOP); ok(T.show && T.echo && T.tools > 0 && T.tools === T.real, `${slug}: Show me, Class echo and ${T.real} best tools on top (${T.tools})`);
-      ok(T.alone === 0 && T.wide <= 2, `${slug}: equal tool buttons, none alone`); ok(!T.slide, `${slug}: Show me is not on the slide too`);
+      ok(/ok,echo(,no)?$/.test(T.order) && T.words && T.blanks === 0, `${slug}: Class echo words after Look for, no blanks (${T.order})`); ok(T.alone === 0 && T.wide <= 2, `${slug}: equal tool buttons, none alone`); ok(!T.slide, `${slug}: Show me is not on the slide too`);
       await p.click('#guide .g3echob'); await p.waitForTimeout(300); ok((await p.evaluate(TOP)).echoOn === 'true true', `${slug}: Class echo turns on`); await p.click('#guide .g3echob'); await p.waitForTimeout(300);
       await p.click('#guide .g3show'); await p.waitForTimeout(1500); ok(await p.evaluate(() => AwsajSteps.state().open), `${slug}: Show me opens the steps`);
       await p.click('#guide .g3show'); await p.waitForTimeout(500); ok(!(await p.evaluate(() => AwsajSteps.state().open)), `${slug}: Show me closes them`);

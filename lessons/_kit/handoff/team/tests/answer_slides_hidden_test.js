@@ -1,5 +1,5 @@
 // Answer slides start hidden (Tim 23 Dec): Warm-up answers, Check answers and You Do answers show no answer (green line, red
-// box digits) on arrival, forward, by a jump or coming back. Next shows one at a time; Show answer shows all, then hides all.
+// box digits) on arrival, forward, by a jump or coming back. Next never shows one (Tim 26 Dec); Show answer shows all, then hides all.
 //   python3 -m http.server PORT (repo root)   then   node lessons/_kit/handoff/team/tests/answer_slides_hidden_test.js PORT [lesson,lesson]
 const { chromium } = require('playwright');
 const PORT = process.argv[2] || '8000', BASE = `http://127.0.0.1:${PORT}/`;
@@ -30,8 +30,9 @@ const ok = (c, m) => { if (c) { passes++; console.log('ok   ' + m); } else { fai
         ok(s.length > 0 && s === none, `${id} ${name}: hidden on arrival (${s})`);
         ok(await has() === 'true,false', `${id} ${name}: Show answer is ready`);
         const B = await btn(); if (B) ok(B.t === 'Show answer' && !B.off, `${id} ${name}: the button reads Show answer (${JSON.stringify(B)})`); else ok(false, `${id} ${name}: no Show answer button`);
-        await p.evaluate(() => document.getElementById('next').click()); await p.waitForTimeout(300);
-        ok(await st() === '1' + none.slice(1), `${id} ${name}: Next shows answer 1`);
+        await p.evaluate(() => window.AwsajPlayer.step(1)); await p.waitForTimeout(300);
+        ok(await st() === none, `${id} ${name}: moving to problem 1 shows no answer`);
+        await go(i);
         await press(); ok(await st() === all, `${id} ${name}: Show answer shows them all`);
         ok(((await btn()) || {}).t === 'Hide answer', `${id} ${name}: the button reads Hide answer`);
         await press(); ok(await st() === none, `${id} ${name}: Hide answer hides them all`);

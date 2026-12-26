@@ -427,7 +427,7 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
         await p.click('#sbar [data-sb=answer]'); await wait(250);
         const shown = await p.evaluate(() => { const sec = document.querySelector('#stage section.on'), a = sec.querySelector('.answer');
           if (sec.dataset.wans) return sec.querySelectorAll('.wcell.wshow').length === sec.querySelectorAll('.wcell').length;   // a Warm-up slide (warmans.js): every box's answer
-          return (a && !a.hidden) || sec.getAttribute('data-mg-rev') === '1'; });
+          return (a && !a.hidden) || !!sec.querySelector('[data-mg-rev="1"]') || sec.getAttribute('data-mg-rev') === '1'; });
         const word = await p.$eval('#sbar [data-sb=answer]', e => e.textContent);
         if (shown && /Hide answer/.test(word)) works++; else bad.push('works:' + (i + 1));
         await p.click('#sbar [data-sb=answer]'); await wait(200);
