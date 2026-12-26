@@ -158,11 +158,19 @@ def shrink(c, w, h, nw, nh):
     return re.sub(r'width:([\d.]+)px;height:([\d.]+)px;', one, c)
 
 
+def other_size(old, c):
+    """the same answer line as the builder drew it at another size this time (a page with other questions beside it), or None."""
+    if not old.startswith('<p class="ans'): return None
+    m = re.search(re.sub(r'\d+(?:\\\.\d+)?mm', lambda _: r'[\d.]+mm', re.escape(old)), c)
+    return m and m.group(0)
+
+
 def student(c, pairs, strict=True):
     for old, new in pairs or []:
         if old in new and new in c: continue                           # already added
         if old in c: c = c.replace(old, new)
         elif SIZE.match(old) and SIZE.match(new): c = shrink(c, *map(float, SIZE.match(old).groups()), *map(float, SIZE.match(new).groups()))
+        elif other_size(old, c): c = c.replace(other_size(old, c), new)
         elif strict and new not in c and not re.match(r'(width|height|font-size)\b', old): raise ValueError(f'not on the page: {old[:80]}')
     return c
 

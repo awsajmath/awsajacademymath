@@ -831,26 +831,26 @@
        "ccss": [
         "3.NBT.A.2"
        ],
-       "prompt": "True or false? Circle one.",
-       "form_prompt": "True or false? 509 + 416 = 925",
+       "prompt": "Which column needs an exchange in 465 + 273? Circle one.",
+       "form_prompt": "Which column needs an exchange in 465 + 273? Circle one.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "True",
-        "False"
+        "hundreds",
+        "tens",
+        "ones"
        ],
-       "answer": "True",
+       "answer": "tens",
        "accept": [
-        "True",
-        "true"
+        "tens"
        ],
-       "paper_answer": "True",
-       "answer_full": "True (ones 15: exchange)",
+       "paper_answer": "tens",
+       "answer_full": "tens (6 + 7 = 13). 738",
        "points": 1,
-       "help": "True or false? Circle one.",
-       "read_aloud": "True or false? Circle one.",
+       "help": "Which column needs an exchange in 465 + 273? Circle one. Is it hundreds, tens or ones?",
+       "read_aloud": "Which column needs an exchange in 465 + 273? Circle one. Is it hundreds, tens or ones?",
        "model_boxes": false,
-       "answer_line": "509 + 416 = 925 True False",
+       "answer_line": "hundreds tens ones",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -861,11 +861,11 @@
         "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
         "slug": "g3-add-two-4-digit-numbers-one-exchange",
         "week": "W02",
-        "problem": "You Do 6",
-        "helper": ""
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1149,39 +1149,39 @@
        "review_of": {
         "week": 1,
         "gap": 4,
-        "lesson": "G3_Round_to_the_nearest_100"
+        "lesson": "G3_Round_to_the_nearest_10"
        },
        "ccss": [
         "3.NBT.A.1"
        ],
-       "prompt": "Round each number to the nearest 100.",
-       "form_prompt": "Round each number to the nearest 100. 95 → (a) ___ 450 → (b) ___ 909 → (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Round each number to the nearest 10. Write it in the box.",
+       "form_prompt": "Round each number to the nearest 10. Write it in the box. 34 → (a) ___ 145 → (b) ___ 898 → (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "100; 500; 900",
+       "answer": "30; 150; 900",
        "accept": [
-        "100; 500; 900",
-        "100, 500, 900"
+        "30; 150; 900",
+        "30, 150, 900"
        ],
-       "paper_answer": "100",
-       "answer_full": "100 · 500 · 900",
+       "paper_answer": "34 → 30",
+       "answer_full": "34 → 30 · 145 → 150 · 898 → 900",
        "points": 1,
-       "help": "Round each number to the nearest 100.",
-       "read_aloud": "Round each number to the nearest 100.",
+       "help": "Round each number to the nearest 10. Write it in the box.",
+       "read_aloud": "Round each number to the nearest 10. Write it in the box.",
        "model_boxes": false,
-       "answer_line": "95 → ___ 450 → ___ 909 → ___",
+       "answer_line": "34 → ___ 145 → ___ 898 → ___",
        "scoring": "teacher",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G3_Round_to_the_nearest_100",
-        "title": "Round to the nearest 100",
-        "url": "/lessons/g3-round-to-the-nearest-100/",
-        "slug": "g3-round-to-the-nearest-100",
+        "id": "G3_Round_to_the_nearest_10",
+        "title": "Round to the nearest 10",
+        "url": "/lessons/g3-round-to-the-nearest-10/",
+        "slug": "g3-round-to-the-nearest-10",
         "week": "W01",
-        "problem": "You Do 5",
+        "problem": "Exit ticket 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1229,7 +1229,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 8,
       "findings": [
        {
         "level": "WARN",
@@ -1245,9 +1245,27 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g3-priority W06 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W06 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g3-priority W06 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-priority W06 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -1263,7 +1281,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 2
      },
      "items": [
       {
@@ -1308,7 +1326,7 @@
         "helper": "coins_row"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1353,7 +1371,7 @@
         "helper": "Constant"
        },
        "how": "numbers changed",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
         "7": "8",
         "40": "60",
@@ -1406,7 +1424,7 @@
         "helper": "G5"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1477,22 +1495,26 @@
        "ccss": [
         "3.NBT.A.2"
        ],
-       "prompt": "A school has 346 books. It buys 528 more books. How many books does it have now?",
-       "form_prompt": "A school has 346 books. It buys 528 more books. How many books does it have now? 346 + 528 = ___ books",
+       "prompt": "Which sum needs an exchange in the tens? Circle one.",
+       "form_prompt": "Which sum needs an exchange in the tens? Circle one.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "874",
-       "accept": [
-        "874"
+       "kind": "choice",
+       "choices": [
+        "365 + 273",
+        "315 + 421",
+        "204 + 152"
        ],
-       "paper_answer": "874 books",
-       "answer_full": "874 books",
+       "answer": "365 + 273",
+       "accept": [
+        "365 + 273"
+       ],
+       "paper_answer": "365 + 273",
+       "answer_full": "365 + 273 (6 + 7 = 13 tens) = 638",
        "points": 1,
-       "help": "A school has 346 books. It buys 528 more books. How many books does it have now?",
-       "read_aloud": "A school has 346 books. It buys 528 more books. How many books does it have now?",
+       "help": "Which sum needs an exchange in the tens? Circle one. Is it 365 + 273, 315 + 421 or 204 + 152?",
+       "read_aloud": "Which sum needs an exchange in the tens? Circle one. Is it 365 + 273, 315 + 421 or 204 + 152?",
        "model_boxes": false,
-       "answer_line": "346 + 528 = ___ books",
+       "answer_line": "365 + 273 315 + 421 204 + 152",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -1503,11 +1525,11 @@
         "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
         "slug": "g3-add-two-4-digit-numbers-one-exchange",
         "week": "W02",
-        "problem": "You Do 4",
+        "problem": "You Do 5",
         "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3755,7 +3777,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 3
      },
      "items": [
       {
@@ -3794,11 +3816,11 @@
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
         "slug": "g3-patterns-on-the-multiplication-table",
         "week": "W14",
-        "problem": "You Do 3",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3927,39 +3949,43 @@
        "review_of": {
         "week": 10,
         "gap": 4,
-        "lesson": "G3_7_times_table_and_division_facts"
+        "lesson": "G3_Multiply_and_divide_by_7"
        },
        "ccss": [
-        "3.OA.B.6",
+        "3.OA.B.5",
         "3.OA.C.7"
        ],
-       "prompt": "Circle True or False.",
-       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Count the groups of 7.",
+       "form_prompt": "Count the groups of 7. 5 × 7 = (a) ___ 7 × 5 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "35; 35",
        "accept": [
-        "1"
+        "35; 35",
+        "35, 35"
        ],
-       "paper_answer": "True; False",
-       "answer_full": "True; False (8); True",
+       "paper_answer": "35",
+       "answer_full": "35; 35",
        "points": 1,
-       "help": "Circle True or False.",
-       "read_aloud": "Circle True or False.",
+       "help": "Count the groups of 7. What numbers are missing in the number sentence?",
+       "read_aloud": "Count the groups of 7. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "7 × 7 = 49 True False 56 ÷ 7 = 7 True False 8 × 7 = 7 × 8 True False",
+       "answer_line": "5 × 7 = ___ 7 × 5 = ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g3-priority/w14.html",
+        "cell": "youdo-3"
+       },
        "source_lesson": {
-        "id": "G3_7_times_table_and_division_facts",
-        "title": "7 times-table and division facts",
-        "url": "/lessons/g3-7-times-table-and-division-facts/",
-        "slug": "g3-7-times-table-and-division-facts",
+        "id": "G3_Multiply_and_divide_by_7",
+        "title": "Multiply and divide by 7",
+        "url": "/lessons/g3-multiply-and-divide-by-7/",
+        "slug": "g3-multiply-and-divide-by-7",
         "week": "W10",
-        "problem": "You Do 6",
+        "problem": "You Do 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -4002,7 +4028,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -4039,16 +4065,10 @@
         "where": "quiz-g3-priority W15 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-priority W15 4",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 1
      },
      "items": [
       {
@@ -4156,43 +4176,59 @@
        "review_of": {
         "week": 14,
         "gap": 1,
-        "lesson": "G3_Patterns_on_the_multiplication_table"
+        "lesson": "G3_Find_the_rule_in_an_input_output_table"
        },
        "ccss": [
-        "3.OA.D.9",
-        "3.OA.C.7"
+        "3.OA.D.9"
        ],
-       "prompt": "Circle even or odd.",
-       "form_prompt": "Is the product of 7 × 9 even or odd?",
+       "prompt": "Find the rule. Write the missing output.",
+       "form_prompt": "Find the rule. Write the missing output. In: 2, 3, 4, 5. Out: 10, 15, 20, ___. (a) ___ is the rule. (b) ___ is the missing output. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "even",
-        "odd"
-       ],
-       "answer": "odd",
+       "kind": "text",
+       "choices": [],
+       "answer": "multiply by 5; 25",
        "accept": [
-        "odd"
+        "multiply by 5; 25",
+        "×5; 25",
+        "× 5; 25",
+        "x5; 25",
+        "x 5; 25",
+        "times 5; 25",
+        "*5; 25",
+        "* 5; 25",
+        "multiply 5; 25",
+        "multiply by 5, 25",
+        "×5, 25",
+        "× 5, 25",
+        "x5, 25",
+        "x 5, 25",
+        "times 5, 25",
+        "*5, 25",
+        "* 5, 25",
+        "multiply 5, 25"
        ],
-       "paper_answer": "odd, odd: so the product is odd",
-       "answer_full": "odd, odd: so the product is odd (63)",
+       "paper_answer": "multiply by 5",
+       "answer_full": "multiply by 5. 25",
        "points": 1,
-       "help": "Circle even or odd. Is it even or odd?",
-       "read_aloud": "Circle even or odd. Is it even or odd?",
+       "help": "Find the rule. Write the missing output.",
+       "read_aloud": "Find the rule. Write the missing output.",
        "model_boxes": false,
-       "answer_line": "7 × 9 7 is ___ . 9 is ___ . So the product is even odd",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g3-priority/w15.html",
+        "cell": "youdo-2"
+       },
        "source_lesson": {
-        "id": "G3_Patterns_on_the_multiplication_table",
-        "title": "Patterns on the multiplication table",
-        "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "slug": "g3-patterns-on-the-multiplication-table",
+        "id": "G3_Find_the_rule_in_an_input_output_table",
+        "title": "Find the rule in an input-output table",
+        "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
+        "slug": "g3-find-the-rule-in-an-input-output-table",
         "week": "W14",
-        "problem": "You Do 6",
-        "helper": ""
+        "problem": "You Do 4",
+        "helper": "IO"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4254,7 +4290,7 @@
         "helper": "side"
        },
        "how": "numbers changed",
-       "reuse": "same question as another assessment",
+       "reuse": "same lesson problem as another assessment, new numbers",
        "numbers_changed": {
         "5": "6",
         "6": "7",
@@ -4727,7 +4763,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 2
      },
      "items": [
       {
@@ -4934,43 +4970,42 @@
        "review_of": {
         "week": 14,
         "gap": 4,
-        "lesson": "G3_Patterns_on_the_multiplication_table"
+        "lesson": "G3_Find_the_rule_in_an_input_output_table"
        },
        "ccss": [
-        "3.OA.D.9",
-        "3.OA.C.7"
+        "3.OA.D.9"
        ],
-       "prompt": "Circle even or odd.",
-       "form_prompt": "Is the product of 7 × 9 even or odd?",
+       "prompt": "Find the rule. Write the missing output.",
+       "form_prompt": "Find the rule. Write the missing output.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "even",
-        "odd"
-       ],
-       "answer": "odd",
+       "kind": "text",
+       "choices": [],
+       "answer": "divide by 2",
        "accept": [
-        "odd"
+        "divide by 2"
        ],
-       "paper_answer": "odd, odd: so the product is odd",
-       "answer_full": "odd, odd: so the product is odd (63)",
+       "paper_answer": "divide by 2",
+       "answer_full": "divide by 2. 6",
        "points": 1,
-       "help": "Circle even or odd. Is it even or odd?",
-       "read_aloud": "Circle even or odd. Is it even or odd?",
+       "help": "Find the rule. Write the missing output.",
+       "read_aloud": "Find the rule. Write the missing output.",
        "model_boxes": false,
-       "answer_line": "7 × 9 7 is ___ . 9 is ___ . So the product is even odd",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g3-priority/w18.html",
+        "cell": "youdo-4"
+       },
        "source_lesson": {
-        "id": "G3_Patterns_on_the_multiplication_table",
-        "title": "Patterns on the multiplication table",
-        "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "slug": "g3-patterns-on-the-multiplication-table",
+        "id": "G3_Find_the_rule_in_an_input_output_table",
+        "title": "Find the rule in an input-output table",
+        "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
+        "slug": "g3-find-the-rule-in-an-input-output-table",
         "week": "W14",
-        "problem": "You Do 6",
-        "helper": ""
+        "problem": "You Do 5",
+        "helper": "IO"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -5017,7 +5052,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -5051,19 +5086,13 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g3-priority W20 4",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-g3-priority W20 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 5
+      "layout_warn": 4
      },
      "items": [
       {
@@ -5222,14 +5251,13 @@
        "review_of": {
         "week": 18,
         "gap": 2,
-        "lesson": "G3_Equivalent_fractions_on_a_number_line"
+        "lesson": "G2_Equivalent_fractions_as_bar_models"
        },
        "ccss": [
-        "3.NF.A.2",
-        "3.NF.A.3.A"
+        "3.NF.A.3.B"
        ],
-       "prompt": "Complete the equivalent fractions.",
-       "form_prompt": "Complete the equivalent fractions. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Shade the bottom bar. Complete.",
+       "form_prompt": "Shade the bottom bar. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -5237,11 +5265,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "1/3 = 2/6 and 2/3 = 4/6",
-       "answer_full": "1/3 = 2/6 and 2/3 = 4/6",
+       "paper_answer": "6/9",
+       "answer_full": "6/9",
        "points": 1,
-       "help": "Complete the equivalent fractions.",
-       "read_aloud": "Complete the equivalent fractions.",
+       "help": "Shade the bottom bar. Complete.",
+       "read_aloud": "Shade the bottom bar. Complete.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -5252,16 +5280,16 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G3_Equivalent_fractions_on_a_number_line",
-        "title": "Equivalent fractions on a number line",
-        "url": "/lessons/g3-equivalent-fractions-on-a-number-line/",
-        "slug": "g3-equivalent-fractions-on-a-number-line",
+        "id": "G2_Equivalent_fractions_as_bar_models",
+        "title": "Equivalent fractions as bar models",
+        "url": "/lessons/g2-equivalent-fractions-as-bar-models/",
+        "slug": "g2-equivalent-fractions-as-bar-models",
         "week": "W18",
-        "problem": "You Do 1",
-        "helper": "nc"
+        "problem": "You Do 4",
+        "helper": "pic"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6011,30 +6039,30 @@
        "review_of": {
         "week": 18,
         "gap": 4,
-        "lesson": "G3_Equivalent_fraction_families"
+        "lesson": "G2_Equivalent_fractions_as_bar_models"
        },
        "ccss": [
         "3.NF.A.3.B"
        ],
-       "prompt": "Use the fraction wall to complete the family.",
-       "form_prompt": "Use the fraction wall to complete the family. 1/5 = (a) ___/10 = (b) ___/15 Type the answers in order, with a ; between them.",
+       "prompt": "Use the fraction wall. Is 1/4 equivalent to 2/10?",
+       "form_prompt": "Use the fraction wall. Is 1/4 equivalent to 2/10?",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "2; 3",
-       "accept": [
-        "2; 3",
-        "2/10; 3/15",
-        "2, 3",
-        "2/10, 3/15"
+       "kind": "choice",
+       "choices": [
+        "is not",
+        "is"
        ],
-       "paper_answer": "1/5 = 2/10 = 3/15",
-       "answer_full": "1/5 = 2/10 = 3/15",
+       "answer": "is not",
+       "accept": [
+        "is not"
+       ],
+       "paper_answer": "is not",
+       "answer_full": "is not (2/10 is less than 1/4)",
        "points": 1,
-       "help": "Use the fraction wall to complete the family.",
-       "read_aloud": "Use the fraction wall to complete the family.",
+       "help": "Use the fraction wall. Is 1/4 equivalent to 2/10? Is it is not or is?",
+       "read_aloud": "Use the fraction wall. Is 1/4 equivalent to 2/10? Is it is not or is?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "is not is",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -6043,15 +6071,15 @@
         "cell": "youdo-5"
        },
        "source_lesson": {
-        "id": "G3_Equivalent_fraction_families",
-        "title": "Equivalent fraction families",
-        "url": "/lessons/g3-equivalent-fraction-families/",
-        "slug": "g3-equivalent-fraction-families",
+        "id": "G2_Equivalent_fractions_as_bar_models",
+        "title": "Equivalent fractions as bar models",
+        "url": "/lessons/g2-equivalent-fractions-as-bar-models/",
+        "slug": "g2-equivalent-fractions-as-bar-models",
         "week": "W18",
         "problem": "You Do 5",
-        "helper": "pic"
+        "helper": "WL"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -7382,7 +7410,7 @@
      "key": "quiz-g3-priority/w27-key.pdf",
      "html": "quiz-g3-priority/w27.html",
      "key_html": "quiz-g3-priority/w27-key.html",
-     "pages": 1,
+     "pages": 2,
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
@@ -7430,7 +7458,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 2
      },
      "items": [
       {
@@ -7488,46 +7516,42 @@
        "review_of": {
         "week": 26,
         "gap": 1,
-        "lesson": "G3_Hours_minutes_and_seconds"
+        "lesson": "G2_Hours_and_minutes_use_start_and_end_times"
        },
        "ccss": [
         "3.MD.A.1"
        ],
-       "prompt": "Circle the time it takes to brush your teeth.",
-       "form_prompt": "Circle the time it takes to brush your teeth.",
+       "prompt": "Find the duration.",
+       "form_prompt": "Find the duration. From 7:35 a.m. to 8:21 a.m. is ___ minutes.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "2 seconds",
-        "2 hours",
-        "2 minutes"
-       ],
-       "answer": "2 minutes",
+       "kind": "number",
+       "choices": [],
+       "answer": "46",
        "accept": [
-        "2 minutes"
+        "46"
        ],
-       "paper_answer": "2 minutes",
-       "answer_full": "2 minutes",
+       "paper_answer": "46",
+       "answer_full": "46 (25 + 21)",
        "points": 1,
-       "help": "Circle the time it takes to brush your teeth. Is it 2 seconds, 2 hours or 2 minutes?",
-       "read_aloud": "Circle the time it takes to brush your teeth. Is it 2 seconds, 2 hours or 2 minutes?",
+       "help": "Find the duration.",
+       "read_aloud": "Find the duration.",
        "model_boxes": false,
-       "answer_line": "2 seconds 2 hours 2 minutes",
+       "answer_line": "From 7:35 a.m. to 8:21 a.m. is ___ minutes.",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G3_Hours_minutes_and_seconds",
-        "title": "Hours, minutes and seconds",
-        "url": "/lessons/g3-hours-minutes-and-seconds/",
-        "slug": "g3-hours-minutes-and-seconds",
+        "id": "G2_Hours_and_minutes_use_start_and_end_times",
+        "title": "Hours and minutes - use start and end times",
+        "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
+        "slug": "g2-hours-and-minutes-use-start-and-end-times",
         "week": "W26",
-        "problem": "You Do 3",
+        "problem": "Exit ticket 1",
         "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -8093,7 +8117,7 @@
      "key": "quiz-g3-priority/w30-key.pdf",
      "html": "quiz-g3-priority/w30.html",
      "key_html": "quiz-g3-priority/w30-key.html",
-     "pages": 1,
+     "pages": 2,
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
@@ -8152,7 +8176,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 3
      },
      "items": [
       {
@@ -8259,27 +8283,27 @@
        "review_of": {
         "week": 28,
         "gap": 2,
-        "lesson": "G3_Interpret_charts"
+        "lesson": "G3_Draw_scaled_picture_and_bar_graphs"
        },
        "ccss": [
         "3.MD.B.3"
        ],
-       "prompt": "How many goals did Team B score?",
-       "form_prompt": "How many goals did Team B score? ___ goals",
+       "prompt": "Draw the bars for Monday and Tuesday. The scale counts in 5s.",
+       "form_prompt": "Draw the bars for Monday and Tuesday. The scale counts in 5s. Tuesday: the bar stops at ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "9",
+       "answer": "35",
        "accept": [
-        "9"
+        "35"
        ],
-       "paper_answer": "9",
-       "answer_full": "9",
+       "paper_answer": "35",
+       "answer_full": "35. Monday stops at 25.",
        "points": 1,
-       "help": "How many goals did Team B score?",
-       "read_aloud": "How many goals did Team B score?",
+       "help": "Draw the bars for Monday and Tuesday. The scale counts in 5s.",
+       "read_aloud": "Draw the bars for Monday and Tuesday. The scale counts in 5s.",
        "model_boxes": false,
-       "answer_line": "___ goals",
+       "answer_line": "Tuesday: the bar stops at ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -8288,13 +8312,13 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G3_Interpret_charts",
-        "title": "Interpret charts",
-        "url": "/lessons/g3-interpret-charts/",
-        "slug": "g3-interpret-charts",
+        "id": "G3_Draw_scaled_picture_and_bar_graphs",
+        "title": "Draw scaled picture and bar graphs",
+        "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
+        "slug": "g3-draw-scaled-picture-and-bar-graphs",
         "week": "W28",
-        "problem": "You Do 5",
-        "helper": "bar_graph"
+        "problem": "You Do 4",
+        "helper": "side"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -8362,10 +8386,10 @@
      "topic": "Polygons and triangles"
     },
     "w31": {
-     "name": "Week 12 quiz",
+     "name": "Week 1 quiz",
      "week": 31,
-     "unit_week": 12,
-     "block": "Measurement & Data",
+     "unit_week": 1,
+     "block": "Geometry",
      "subtitle": "Measurement",
      "paper": "quiz-g3-priority/w31.pdf",
      "key": "quiz-g3-priority/w31-key.pdf",
@@ -8425,7 +8449,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -8489,42 +8513,39 @@
         "lesson": "G3_Polygons"
        },
        "ccss": [
-        "3.G.A.1"
+        "3.MD.D.8"
        ],
-       "prompt": "A polygon has 8 sides. What is it? Circle.",
-       "form_prompt": "A polygon has 8 sides. What is it? Circle.",
+       "prompt": "A regular pentagon has sides of 5 cm. Find the perimeter.",
+       "form_prompt": "A regular pentagon has sides of 5 cm. Find the perimeter. ___ cm",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) hexagon",
-        "b) octagon",
-        "c) pentagon"
-       ],
-       "answer": "b) octagon",
+       "kind": "number",
+       "choices": [],
+       "answer": "25",
        "accept": [
-        "b) octagon",
-        "b",
-        "octagon"
+        "25"
        ],
-       "paper_answer": "b) octagon",
-       "answer_full": "b) octagon",
+       "paper_answer": "25",
+       "answer_full": "25",
        "points": 1,
-       "help": "A polygon has 8 sides. What is it? Circle. Is it a) hexagon, b) octagon or c) pentagon?",
-       "read_aloud": "A polygon has 8 sides. What is it? Circle. Is it a) hexagon, b) octagon or c) pentagon?",
+       "help": "A regular pentagon has sides of 5 cm. Find the perimeter. How many cm?",
+       "read_aloud": "A regular pentagon has sides of 5 cm. Find the perimeter. How many cm?",
        "model_boxes": false,
-       "answer_line": "a) hexagon b) octagon c) pentagon",
+       "answer_line": "___ cm",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g3-priority/w31.html",
+        "cell": "youdo-1"
+       },
        "source_lesson": {
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
         "slug": "g3-polygons",
         "week": "W30",
-        "problem": "You Do 4",
-        "helper": "Constant"
+        "problem": "Exit ticket 2",
+        "helper": "pshape"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -8587,16 +8608,16 @@
      "topic": "Split shapes into equal areas"
     },
     "w32": {
-     "name": "Week 1 quiz",
+     "name": "Week 2 quiz",
      "week": 32,
-     "unit_week": 1,
+     "unit_week": 2,
      "block": "Geometry",
      "subtitle": "Geometry",
      "paper": "quiz-g3-priority/w32.pdf",
      "key": "quiz-g3-priority/w32-key.pdf",
      "html": "quiz-g3-priority/w32.html",
      "key_html": "quiz-g3-priority/w32-key.html",
-     "pages": 1,
+     "pages": 2,
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
@@ -8650,7 +8671,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 5
      },
      "items": [
       {
@@ -8703,7 +8724,7 @@
         "helper": "qshape"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -8715,47 +8736,44 @@
        "n": 2,
        "section": "review",
        "review_of": {
-        "week": 30,
-        "gap": 2,
-        "lesson": "G3_Polygons"
+        "week": 28,
+        "gap": 4,
+        "lesson": "G3_Draw_scaled_picture_and_bar_graphs"
        },
        "ccss": [
-        "3.G.A.1"
+        "3.MD.B.3"
        ],
-       "prompt": "A polygon has 8 sides. What is it? Circle.",
-       "form_prompt": "A polygon has 8 sides. What is it? Circle.",
+       "prompt": "1 circle stands for 5 shells. Huda has 45 shells. How many circles does Huda need?",
+       "form_prompt": "1 circle stands for 5 shells. Huda has 45 shells. How many circles does Huda need? ___ circles",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) hexagon",
-        "b) octagon",
-        "c) pentagon"
-       ],
-       "answer": "b) octagon",
+       "kind": "number",
+       "choices": [],
+       "answer": "9",
        "accept": [
-        "b) octagon",
-        "b",
-        "octagon"
+        "9"
        ],
-       "paper_answer": "b) octagon",
-       "answer_full": "b) octagon",
+       "paper_answer": "9",
+       "answer_full": "9 (45 ÷ 5)",
        "points": 1,
-       "help": "A polygon has 8 sides. What is it? Circle. Is it a) hexagon, b) octagon or c) pentagon?",
-       "read_aloud": "A polygon has 8 sides. What is it? Circle. Is it a) hexagon, b) octagon or c) pentagon?",
+       "help": "1 circle stands for 5 shells. Huda has 45 shells. How many circles does Huda need?",
+       "read_aloud": "1 circle stands for 5 shells. Huda has 45 shells. How many circles does Huda need?",
        "model_boxes": false,
-       "answer_line": "a) hexagon b) octagon c) pentagon",
+       "answer_line": "___ circles",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g3-priority/w32.html",
+        "cell": "youdo-1"
+       },
        "source_lesson": {
-        "id": "G3_Polygons",
-        "title": "Polygons",
-        "url": "/lessons/g3-polygons/",
-        "slug": "g3-polygons",
-        "week": "W30",
-        "problem": "You Do 4",
-        "helper": "Constant"
+        "id": "G3_Draw_scaled_picture_and_bar_graphs",
+        "title": "Draw scaled picture and bar graphs",
+        "url": "/lessons/g3-draw-scaled-picture-and-bar-graphs/",
+        "slug": "g3-draw-scaled-picture-and-bar-graphs",
+        "week": "W28",
+        "problem": "You Do 5",
+        "helper": "picgraph"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -8770,44 +8788,41 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 28,
-        "gap": 4,
-        "lesson": "G3_Interpret_charts"
+        "week": 27,
+        "gap": 5,
+        "lesson": "G3_Convert_to_the_24_hour_clock"
        },
        "ccss": [
-        "3.MD.B.3"
+        "3.MD.A.1"
        ],
-       "prompt": "How many goals did Team B score?",
-       "form_prompt": "How many goals did Team B score? ___ goals",
+       "prompt": "Write 4:00 p.m. on the 24-hour clock.",
+       "form_prompt": "Write 4:00 p.m. on the 24-hour clock.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "time",
        "choices": [],
-       "answer": "9",
+       "answer": "16:00",
        "accept": [
-        "9"
+        "16:00"
        ],
-       "paper_answer": "9",
-       "answer_full": "9",
+       "paper_answer": "16:00",
+       "answer_full": "16:00",
        "points": 1,
-       "help": "How many goals did Team B score?",
-       "read_aloud": "How many goals did Team B score?",
+       "help": "Write 4:00 p.m. on the 24-hour clock. What number is missing in box?",
+       "read_aloud": "Write 4:00 p.m. on the 24-hour clock. What number is missing in box?",
        "model_boxes": false,
-       "answer_line": "___ goals",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-priority/w32.html",
-        "cell": "youdo-2"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G3_Interpret_charts",
-        "title": "Interpret charts",
-        "url": "/lessons/g3-interpret-charts/",
-        "slug": "g3-interpret-charts",
-        "week": "W28",
-        "problem": "You Do 5",
-        "helper": "bar_graph"
+        "id": "G3_Convert_to_the_24_hour_clock",
+        "title": "Convert to the 24 hour clock",
+        "url": "/lessons/g3-convert-to-the-24-hour-clock/",
+        "slug": "g3-convert-to-the-24-hour-clock",
+        "week": "W27",
+        "problem": "You Do 1",
+        "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -8830,7 +8845,7 @@
      "key": "quiz-g3-priority/w36-key.pdf",
      "html": "quiz-g3-priority/w36.html",
      "key_html": "quiz-g3-priority/w36-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
@@ -8884,7 +8899,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 1
      },
      "items": [
       {
@@ -8945,31 +8960,26 @@
        "ccss": [
         "3.G.A.1"
        ],
-       "prompt": "Luay says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.",
-       "form_prompt": "Luay says: “It has 4 equal sides, so it is a square.” True or False? (a) ___ Explain. It is a (b) ___. It has no right angles. Type the answers in order, with a ; between them.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "False; rhombus",
-       "accept": [
-        "False; rhombus",
-        "false; rhombus",
-        "F; rhombus",
-        "False; parallelogram",
-        "false; parallelogram",
-        "False, rhombus",
-        "false, rhombus",
-        "F, rhombus",
-        "False, parallelogram",
-        "false, parallelogram"
+       "prompt": "Circle the best name for the shape.",
+       "form_prompt": "Circle the best name for the shape.",
+       "form": "paper",
+       "kind": "choice",
+       "choices": [
+        "rhombus",
+        "parallelogram",
+        "trapezoid"
        ],
-       "paper_answer": "False",
-       "answer_full": "False. It is a rhombus.",
+       "answer": "parallelogram",
+       "accept": [
+        "parallelogram"
+       ],
+       "paper_answer": "parallelogram",
+       "answer_full": "parallelogram",
        "points": 1,
-       "help": "Luay says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.",
-       "read_aloud": "Luay says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.",
+       "help": "Circle the best name for the shape.",
+       "read_aloud": "Circle the best name for the shape.",
        "model_boxes": false,
-       "answer_line": "True False It is a ___ . It has no right angles.",
+       "answer_line": "rhombus parallelogram trapezoid",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -8983,11 +8993,11 @@
         "url": "/lessons/g3-quadrilaterals/",
         "slug": "g3-quadrilaterals",
         "week": "W32",
-        "problem": "You Do 6",
+        "problem": "You Do 2",
         "helper": "qshape"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -9063,7 +9073,7 @@
      "key": "quiz-g3-priority/w38-key.pdf",
      "html": "quiz-g3-priority/w38.html",
      "key_html": "quiz-g3-priority/w38-key.html",
-     "pages": 1,
+     "pages": 2,
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
@@ -9117,7 +9127,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
@@ -9180,38 +9190,45 @@
        "ccss": [
         "3.NF.A.2"
        ],
-       "prompt": "How many marks do you draw between 0 and 1?",
-       "form_prompt": "How many marks do you draw between 0 and 1? 8 equal intervals: (a) ___ marks 10 equal intervals: (b) ___ marks Type the answers in order, with a ; between them.",
+       "prompt": "Eman says the dot is at 1/6 because there are 6 marks. Is Eman right?",
+       "form_prompt": "Eman says the dot is at 1/6 because there are 6 marks. Is Eman right? Type Yes or No: (a) ___ The dot is at (b) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7; 9",
+       "answer": "No; 1/5",
        "accept": [
-        "7; 9",
-        "7, 9"
+        "No; 1/5",
+        "No;1/5",
+        "No, 1/5",
+        "no; 1/5",
+        "no;1/5",
+        "no, 1/5"
        ],
-       "paper_answer": "7 marks and 9 marks",
-       "answer_full": "7 marks and 9 marks",
+       "paper_answer": "No. The dot is at 1/5.",
+       "answer_full": "No. The dot is at 1/5.",
        "points": 1,
-       "help": "How many marks do you draw between 0 and 1?",
-       "read_aloud": "How many marks do you draw between 0 and 1?",
+       "help": "Eman says the dot is at 1/6 because there are 6 marks. Is Eman right? Is it No or Yes?",
+       "read_aloud": "Eman says the dot is at 1/6 because there are 6 marks. Is Eman right? Is it No or Yes?",
        "model_boxes": false,
-       "answer_line": "8 equal intervals: ___ marks 10 equal intervals: ___ marks",
+       "answer_line": "No Yes",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g3-priority/w38.html",
+        "cell": "youdo-1"
+       },
        "source_lesson": {
         "id": "G3_Fractions_on_a_number_line",
         "title": "Fractions on a number line",
         "url": "/lessons/g3-fractions-on-a-number-line/",
         "slug": "g3-fractions-on-a-number-line",
         "week": "W36",
-        "problem": "You Do 5",
-        "helper": "Constant"
+        "problem": "You Do 6",
+        "helper": "NL"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

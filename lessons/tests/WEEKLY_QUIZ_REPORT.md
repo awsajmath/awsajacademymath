@@ -1,13 +1,13 @@
 # Weekly quizzes: report
 
-Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence.json` (2026-12-25). Review page: `lessons/tests/weekly-quizzes.html`; index: `lessons/tests/weekly-quizzes.json`.
+Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence.json` (2026-12-26). Review page: `lessons/tests/weekly-quizzes.html`; index: `lessons/tests/weekly-quizzes.json`.
 
 ## Totals
 
-- **819 quizzes, 3944 questions** (2733 on the week's lessons, 1211 review).
-- Numbers changed: 910; the lesson problem as printed (no number to change): 3034.
-- Problem source: 3172 use a lesson problem no other assessment uses; 89 the same lesson problem as a unit/domain/rung item (mostly with new numbers); 683 the same question as another assessment (the lesson had nothing else).
-- Gate: 0 FAIL, 4624 WARN. Layout (check_test_layout.py): 1 FAIL, 1365 WARN.
+- **819 quizzes, 3945 questions** (2733 on the week's lessons, 1212 review).
+- Numbers changed: 927; the lesson problem as printed (no number to change): 3018.
+- Problem source: 3130 use a lesson problem no other assessment uses; 135 the same lesson problem as a unit/domain/rung item (mostly with new numbers); 680 the same question as another assessment (the lesson had nothing else).
+- Gate: 0 FAIL, 4646 WARN. Layout (check_test_layout.py): 1 FAIL, 1335 WARN.
 
 ## Grade level (one folder per grade and pacing)
 
@@ -15,7 +15,7 @@ Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence
 |---|---|---|---|
 | PK | 33 quizzes, 146 q | 32 quizzes, 131 q | 28 quizzes, 106 q |
 | K | 29 quizzes, 142 q | 27 quizzes, 126 q | 29 quizzes, 118 q |
-| G1 | 20 quizzes, 105 q | 24 quizzes, 110 q | 23 quizzes, 93 q |
+| G1 | 20 quizzes, 105 q | 24 quizzes, 110 q | 23 quizzes, 94 q |
 | G2 | 30 quizzes, 149 q | 33 quizzes, 141 q | 29 quizzes, 120 q |
 | G3 | 30 quizzes, 156 q | 32 quizzes, 134 q | 31 quizzes, 125 q |
 | G4 | 36 quizzes, 192 q | 38 quizzes, 168 q | 35 quizzes, 144 q |
@@ -53,6 +53,7 @@ Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence
 - `quiz-g1-standard` w23: took in week(s) 32, 35
 - `quiz-g1-priority` w32: took in week(s) 33, 35
 - `quiz-g1-essential` w24: took in week(s) 32
+- `quiz-g4-essential` w31: took in week(s) 32
 - `quiz-g5-standard` w30: took in week(s) 31
 - `quiz-g5-priority` w29: took in week(s) 30, 31
 - `quiz-g5-essential` w30: took in week(s) 33, 36
