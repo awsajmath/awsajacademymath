@@ -82,8 +82,11 @@
     let s = is(); if (!s) throw new Error('no Show me: ' + id);
     A.goAt((s.preTotal || 0) + s.total);                                                     // the last step of Write it: the picture is finished
     const D = w.document, P = () => D.querySelector('.ps-layer .ps-parts'); let was = '', same = 0;
-    for (let i = 0; i < 24 && same < 3; i++) { await wait(80); const h = P() ? P().innerHTML : ''; same = h && h === was ? same + 1 : 0; was = h; }   // its pieces have stopped moving
+    for (let i = 0; i < 24 && same < 3; i++) { await wait(80); const all = D.querySelector('.ps-layer .ps-cu-all'); if (all) { P().querySelectorAll('.ps-ck').forEach(e => { e.style.transition = 'none'; }); all.click(); } const h = P() ? P().innerHTML : ''; same = h && h === was ? same + 1 : 0; was = h; }   // its pieces have stopped moving
     s = is(); if (!s || !P()) throw new Error('no picture: ' + id);
+    // a problem in parts: the part it ends on. The parts before it are closed up, and only their names are left
+    if (P().querySelector(':scope > .ps-cur')) P().querySelectorAll(':scope > .ps-was').forEach(e => { const p = e.querySelector('.ps-vis'); if (p && p.offsetHeight < 20) e.remove(); });
+    if (P().children.length === 1) P().querySelectorAll('.ps-pt').forEach(e => { if (/^Part \d+:\s*$/.test(e.textContent)) e.remove(); });
     const v = P().children.length === 1 && P().querySelector(':scope > .cpa-pic > svg'), qt = D.querySelector('.ps-layer .ps-qt');
     let pic; if (v) { pic = v.cloneNode(true); const [, , vw, vh] = (v.getAttribute('viewBox') || '').split(/[ ,]+/).map(Number); pic.setAttribute('width', vw); pic.setAttribute('height', vh); pic.removeAttribute('style'); }
     else { pic = copy(w, P()); pic.style.cssText += `;position:relative;left:0;top:0;margin:0;width:${P().offsetWidth}px;height:${P().offsetHeight}px;transform:none`; }
