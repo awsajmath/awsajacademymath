@@ -228,20 +228,20 @@
   },
   {
    "n": 26,
-   "say": "First card: groups. Second card: how many in each.",
-   "ask": "Which card tells how many groups?",
-   "look_for": {
-    "right": "There are 3 equal groups of 5. There are 6 answers. 5 groups of 3 also works.",
-    "mistake": "Draws 5 groups of 3 for 3 groups of 5."
-   }
-  },
-  {
-   "n": 27,
    "say": "Each plate gets the same.",
    "ask": "How many on each plate?",
    "look_for": {
     "right": "2 plates with 6 counters on each",
     "mistake": "Draws 6 plates of 2: swaps the groups and the number in each."
+   }
+  },
+  {
+   "n": 27,
+   "say": "First card: groups. Second card: how many in each.",
+   "ask": "Which card tells how many groups?",
+   "look_for": {
+    "right": "There are 3 equal groups of 5. There are 6 answers. 5 groups of 3 also works.",
+    "mistake": "Draws 5 groups of 3 for 3 groups of 5."
    }
   }
  ]

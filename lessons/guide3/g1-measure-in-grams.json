@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Lighter means fewer grams.",
-   "ask": "Which one has fewer grams, A or B?",
-   "look_for": {
-    "right": "A is 60 g. B is 80 g. Check: B is the greater number. Both are past 50.",
-    "mistake": "Makes A more than B."
-   }
-  },
-  {
-   "n": 26,
    "say": "Add the weights.",
    "ask": "What is 50 + 20 + 2?",
    "look_for": {
     "right": "72 g",
     "mistake": "Writes 3 g, counting the weights."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Lighter means fewer grams.",
+   "ask": "Which one has fewer grams, A or B?",
+   "look_for": {
+    "right": "A is 60 g. B is 80 g. Check: B is the greater number. Both are past 50.",
+    "mistake": "Makes A more than B."
    }
   }
  ]

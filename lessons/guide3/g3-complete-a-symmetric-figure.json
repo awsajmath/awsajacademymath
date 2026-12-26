@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Draw half of the shape first. Then reflect it.",
-   "ask": "Are both sides the same distance from the line?",
-   "look_for": {
-    "right": "The rectangle has 4 sides and is symmetrical. Example: a rectangle and a rhombus. A square works too.",
-    "mistake": "The 2 sides of the shape do not match."
-   }
-  },
-  {
-   "n": 26,
    "say": "Complete the shape, then name it.",
    "ask": "Are all 4 sides equal?",
    "look_for": {
     "right": "square",
     "mistake": "Names it a rectangle: does not check the sides."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Draw half of the shape first. Then reflect it.",
+   "ask": "Are both sides the same distance from the line?",
+   "look_for": {
+    "right": "The rectangle has 4 sides and is symmetrical. Example: a rectangle and a rhombus. A square works too.",
+    "mistake": "The 2 sides of the shape do not match."
    }
   }
  ]

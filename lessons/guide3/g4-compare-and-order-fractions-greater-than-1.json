@@ -237,20 +237,20 @@
   },
   {
    "n": 27,
-   "say": "5 halves is 2 and 1 half.",
-   "ask": "How many fourths are the same as 1 half?",
-   "look_for": {
-    "right": "5/2 < 2 3/4 < 3 · 5/2 < 2 5/8 < 3 · 5/2 < 2 4/6 < 3. The whole is 2. The fraction is more than 1 half.",
-    "mistake": "Writes 2 and 1 fourth, which is too small."
-   }
-  },
-  {
-   "n": 28,
    "say": "Change 3/7 to 6/14, then compare.",
    "ask": "Which is greater, 2 3/7 or 2 9/14?",
    "look_for": {
     "right": "3/7 = 6/14, so 2 3/7 < 2 9/14",
     "mistake": "Writes > without changing 3/7 to fourteenths."
+   }
+  },
+  {
+   "n": 28,
+   "say": "5 halves is 2 and 1 half.",
+   "ask": "How many fourths are the same as 1 half?",
+   "look_for": {
+    "right": "5/2 < 2 3/4 < 3 · 5/2 < 2 5/8 < 3 · 5/2 < 2 4/6 < 3. The whole is 2. The fraction is more than 1 half.",
+    "mistake": "Writes 2 and 1 fourth, which is too small."
    }
   }
  ]
