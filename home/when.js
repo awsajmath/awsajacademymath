@@ -88,19 +88,20 @@
   }
   // from home/calendar.js (pages without the home app: the lesson player): the lesson `slug` on the grade's calendar at this pace
   // -> { grade, pace, wk, date, i, n, unit, ui, un, dom, block } or null (not on the calendar)
-  function lessonAt(slug, grade, pace) {
+  // wk: the week it is wanted in (a lesson can come again on a review day): its day nearest to that week; else its first day
+  function lessonAt(slug, grade, pace, wk) {
     var C = CAL(); if (!C || !C.lk || !slug || !grade) return null;
     var ps = [PACES.indexOf(pace) >= 0 ? pace : 'Standard'].concat(PACES.filter(function (p) { return p !== pace; }));
     var keys = C.lk[grade] || [], ki = keys.indexOf(slug), S = schoolDays(); if (ki < 0) return null;
     for (var p = 0; p < ps.length; p++) {
-      var B = C.grades[grade + '|' + ps[p]] || [];
-      for (var b = 0; b < B.length; b++) {
-        var L = B[b].l || [], at = -1;
-        for (var j = 0; j < L.length; j++) if (L[j][0] === ki) { at = j; break; }
-        if (at < 0) continue;
+      var B = C.grades[grade + '|' + ps[p]] || [], best = null;
+      B.forEach(function (X, x) { (X.l || []).forEach(function (r, j) { if (r[0] !== ki) return;
+        var off = wk ? Math.abs(wn(weekOf(S[r[1]] || '')) - wn(wk)) : 0; if (!best || off < best.off) best = { b: x, at: j, off: off }; }); });
+      if (best) {
+        var b = best.b, L = B[b].l, at = best.at;
         var un = (C.un[grade] || [])[L[at][2]] || null, list = L.map(function (r) { return { key: r[0], unit: r[2] }; }), pl = placeIn(list, ki, L[at][2] >= 0 ? L[at][2] : null);
         var date = S[L[at][1]] || '';
-        return { grade: grade, pace: ps[p], wk: date ? weekOf(date) : '', date: date, i: pl.i, n: pl.n, unit: un ? un[1] : '', unitId: un ? un[0] : '', ui: un ? pl.ui : 0, un: un ? pl.un : 0, dom: B[b].name, block: B[b], other: p > 0 };
+        return { grade: grade, pace: ps[p], wk: date ? weekOf(date) : '', date: date, i: pl.i, n: pl.n, unit: un ? un[1] : '', unitId: un ? un[0] : '', ui: un ? pl.ui : 0, un: un ? pl.un : 0, dom: B[b].name, block: B[b], other: p > 0, off: best.off };
       }
     }
     return null;

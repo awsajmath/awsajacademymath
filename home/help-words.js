@@ -82,7 +82,7 @@ window.AwsajHelpWords = (() => {
       see: [['Everything for this lesson', 'Tap a button to open it. The gold star marks the best one to start with.', ['#navResBox', '#navResBox .ra']], ['Close', 'Go back to the slide.', '#navResBox .rx']],
       jobs: [['Go back to the lesson', [['Press *✕*.', '#navResBox .rx', 'press']]]] },
     { id: 'print-lesson', kind: 'window', name: 'Print for this lesson', player: true, on: '#navPrintBox .npx', about: 'Print the sheets for this lesson.',
-      see: [['Who is it for?', '*For students* has the sheets and practice. *For you* has the answer key and the guide.', ['#navPrintBox .pm-dd', '#navPrintBox']], ['Which parts?', 'Choose the parts you want.', ['#navPrintBox [data-ro]', '#navPrintBox']], ['Print', 'See the pages first, then print.', ['#navPrintBox .pp-go', '#navPrintBox']], ['Close', 'Go back to the slide.', '#navPrintBox .npx']],
+      see: [['Who is it for?', '*For students* has the sheets and practice. *For the teacher* has the teacher wording and the materials list.', ['#navPrintBox .pm-dd', '#navPrintBox']], ['Which parts?', 'Choose the parts you want.', ['#navPrintBox [data-ro]', '#navPrintBox']], ['Print', 'See the pages first, then print.', ['#navPrintBox .pp-go', '#navPrintBox']], ['Close', 'Go back to the slide.', '#navPrintBox .npx']],
       jobs: [['Print the student sheet', [['Press *For students*. Choose what you want, then press *Print*.', ['#navPrintBox .pm-dd', '#navPrintBox']]]]] },
     { id: 'stations', kind: 'window', name: 'Stations timer', player: true, on: '#stPanel', about: 'A timer the whole class can see, for work in groups.',
       see: [['The time', 'Set the minutes, and name 1 to 3 groups.', '#stPanel'], ['Start', 'Press *Start*. It plays a sound at the end.', ['#stPanel [data-st-act=start]', '#stPanel']], ['Start again', 'Put the full time back.', ['#stPanel [data-st-act=reset]', '#stPanel']], ['Make it small', 'Keep the timer running and see the slide.', ['#stPanel [data-st-act=hide]', '#stPanel']]],
@@ -94,7 +94,7 @@ window.AwsajHelpWords = (() => {
     { id: 'more', kind: 'panel', name: 'More menu', player: true, on: '#sbMore', about: 'Every other button of the lesson, and Settings.',
       see: [['Everything else', 'Tap a line to use it. *Settings* changes how lessons look.', '#sbMore']] },
     { id: 'clock', kind: 'panel', name: 'Lesson clock', player: true, on: ['#coachPop', '#coachPlan'], about: 'How long each part of the lesson takes. It is a guide, not a rule.',
-      see: [['The time for each part', 'See the minutes for each part, and where you are now.', ['#coachPop', '#coachPlan']]] },
+      see: [['The time for each part', 'The clock counts to the minutes on the lesson bar. *Plan* changes both. With 2 or 3 groups it counts one group: tap *Next group* to start again.', ['#coachPop', '#coachPlan']]] },
 
     /* ================= Number Fluency over a lesson ================= */
     { id: 'nf-lesson', kind: 'screen', name: 'Number Fluency', player: true, on: () => document.documentElement.classList.contains('nf-over'), about: 'Fast facts, 2 minutes a day, with the whole class.',

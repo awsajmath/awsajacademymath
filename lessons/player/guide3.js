@@ -818,10 +818,11 @@
     const keep = S.filter((t, i) => { const W = [...stems(t)]; return i === S.length - 1 || /^(yes|no|true|false)\b/i.test(t) || W.filter(w => said.has(w)).length < W.length * .6; });
     return keep.length < S.length ? keep.join(' ') : ok;
   }
-  function mustCard(L, h, lab) {
+  // mat: the problem's Materials line, first of all, only when it needs something (audit #36, 26 Dec)
+  function mustCard(L, h, lab, mat) {
     const M = mustLines(L, h), d = document.createElement('div'); d.className = 'g3own g3must'; d.dataset.words = M.words;
     let first = true; const box = (c, name, body) => { const t = `<div class="g3l g3m-${c}"><span class="g3k">${name}</span>${first ? lab : ''}${body}</div>`; first = false; return t; };
-    d.innerHTML = (L.stepLab ? `<div class="g3stepl" aria-live="polite">${esc(L.stepLab)}</div>` : '') +
+    d.innerHTML = (mat ? `<p class="g3mmat"><b>Materials</b> <span>${esc(mat)}</span></p>` : '') + (L.stepLab ? `<div class="g3stepl" aria-live="polite">${esc(L.stepLab)}</div>` : '') +
       (M.say ? box('say', 'Say', `<p>“${frHtml(sayDec(M.say))}”</p>`) : '') +
       (M.ask ? box('ask', 'Ask', `<p>“${frHtml(M.ask)}”</p>`) : '') +
       (M.ok ? box('ok', 'Look for', `<p><span class="g3i" aria-label="right">✓</span>${frHtml(M.ok)}</p>`) : '') +
@@ -848,7 +849,7 @@
     const two = document.createElement('div'), box = document.createElement('div'), row = document.createElement('div');
     two.className = 'g3m2'; box.className = 'g3mt'; row.className = 'g3mtr'; box.setAttribute('role', 'group'); box.setAttribute('aria-label', 'Best tools');
     box.innerHTML = '<div class="g3mth2"><i aria-hidden="true">★</i>Best tools</div>'; box.appendChild(row);
-    must.prepend(two, box);
+    const mm = must.querySelector('.g3mmat'); if (mm) mm.after(two, box); else must.prepend(two, box);
     // in sight: on the screen (not folded away) and on the Guide tab (the other tabs hide its pane, class "on")
     let near = false; const see = () => { const b = two.querySelector('.g3show'); showSeen(!!b && near && getComputedStyle(b).visibility === 'visible'); };
     mustIO = new IntersectionObserver(E => { near = E[E.length - 1].isIntersecting; see(); });
@@ -987,7 +988,7 @@
     C.say = C.say.map(it => { const els = it.els.filter(e => { const x = e.querySelector && e.querySelector('.tws-tell'), hide = x && norm2(txt(x)).replace(/^tell students /, '') === norm2(L.say);
       if (hide) mv(e, document.createElement('div')); return !hide; }); return els.length ? Object.assign({}, it, { els }) : null; }).filter(Boolean);
     if (AP) {        // the short view beside the full one: the class on #guide shows one or the other
-      gHead.before(viewBar(gHead.querySelector('.g3fb'))); gHead.before(mustCard(L, h, lab)); guide.classList.toggle('g3mustv', isMust());
+      gHead.before(viewBar(gHead.querySelector('.g3fb'))); gHead.before(mustCard(L, h, lab, mat)); guide.classList.toggle('g3mustv', isMust());
     }
     if (AP) { teachFill(card, C, best, top, bestUp, matH, L); mustTop(document.querySelector('#guide .g3must'), top); supFill(SUP, C, best, label); finish(gb, card, top, guide, SUP, fk); return; }
     // the Guide part: Your groups, then each section switched on
