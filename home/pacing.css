@@ -204,3 +204,5 @@
 .pc-bo{display:none}.pc .pc-row.big .pc-bo{display:block;flex:1 0 100%;font-size:15px;line-height:1.4;margin:-6px 0 4px}.pc-bo small{font-size:inherit}.pc-bo a{color:#0D55A5}.pc .pc-row.big .pc-lk.bo{display:none!important}
 .pc-in:not(:has(.pc-row:not(.big):not(.pc-lh))) .pc-lh{display:none}
 .pc .pc-row.big .pc-w,.pc .pc-row.big .pc-d{align-self:start;line-height:44px}
+/* a week with no new lesson (no calendar lesson this week): one line over the chart */
+.pc-nn{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;margin:0 0 10px;padding:9px 14px;background:#F6C96A;color:#1A1614;border:2px solid #1A1614;border-radius:10px;font-size:17px;line-height:1.3}.pc-nn b{font-weight:800;white-space:nowrap}.pc-nn .pc-now{margin-left:auto}
