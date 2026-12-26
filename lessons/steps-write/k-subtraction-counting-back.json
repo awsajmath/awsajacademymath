@@ -329,21 +329,21 @@
   "keep": [{"k": "line", "lo": 3, "hi": 9, "step": 1, "lab": 1, "ring": [8]}, {"k": "line", "lo": 3, "hi": 9, "step": 1, "lab": 1, "ring": [8, 4], "jumps": [[8, 7, ""], [7, 6, ""], [6, 5, ""], [5, 4, ""]]}, {"k": "line", "lo": 3, "hi": 9, "step": 1, "lab": 1, "ring": [8, 4], "jumps": [[8, 7, "1"], [7, 6, "2"], [6, 5, "3"], [5, 4, "?"]]}, [{"k": "line", "lo": 3, "hi": 9, "step": 1, "lab": 1, "ring": [8, 4], "jumps": [[8, 7, "1"], [7, 6, "2"], [6, 5, "3"], [5, 4, "4"]]}, {"k": "gk", "p": [["eq", "8 − {b:4} = 4", 38]]}]]
  },
  "youdo-6": {
-  "goal": "We find: 8 − 5.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Read it two times. Teacher reads, class says it back.",
-   "Circle 8 and 5.",
-   "Start at 8 on the number line. Circle it.",
-   "Jump back 1, 5 times. Say each number.",
-   "So 8 − 5 = 3. 3 are left."
+   "Pick 2 cookies.",
+   "Start on 9.",
+   "Count back 2: 8, 7.",
+   "So 9 − 2 = 7. 7 cookies are left."
   ],
-  "why": "Each jump back takes away 1. We start at 8 and count back 5.",
+  "why": "Each cookie eaten is 1 step back.",
   "say": [
-   "Start at 8.",
-   "Jump back 5.",
-   "8 − 5 = 3."
+   "Pick how many.",
+   "Count back from 9.",
+   "9 − 2 = 7"
   ],
-  "answer": "8 − 5 = 3. 3 are left."
+  "answer": "9 − 2 = 7 · 9 − 4 = 5. 9 − 1 = 8 and 9 − 3 = 6 also work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["9 − 2 = ?"]}]], "write": [{"k": "eq", "rows": ["9 − 2 = ?"]}, {"k": "eq", "rows": ["9 − 2 = ?"]}, {"k": "eq", "rows": ["9 − 2 = 7"]}, {"k": "eq", "rows": ["9 − 2 = 7", "9 − 4 = 5"]}]}
  },
  "warm-3": {
   "goal": "We find: the number the arrow is on.",
@@ -418,5 +418,22 @@
   "answer": "8 − 6 = 2. 6 jumps back from 8 to 2.",
   "pic": {"fp": "13h1qij", "first": true, "write": [{"k": "own", "crop": [0, -14, 500, 174], "marks": [["oval", 389, 93, 58, 58]]}, {"k": "own", "crop": [0, -14, 500, 174], "marks": [["oval", 53, 93, 58, 58]]}, {"k": "own", "crop": [0, -14, 500, 174], "marks": [["t", 390, 8, "1", "b", 24], ["t", 334, 8, "2", "b", 24], ["t", 278, 8, "3", "b", 24], ["t", 110, 8, "?", "b", 22]]}, [{"k": "own", "crop": [0, -14, 500, 174], "marks": [["t", 390, 8, "1", "b", 24], ["t", 334, 8, "2", "b", 24], ["t", 278, 8, "3", "b", 24], ["t", 222, 8, "4", "b", 24], ["t", 166, 8, "5", "b", 24], ["t", 110, 8, "6", "b", 24]]}, {"k": "gk", "p": [["eq", "8 − {b:6} = 2", 40]]}]], "see": [["Find 8 on the line. Start here.", {"k": "own", "crop": [0, -14, 500, 174], "marks": [["oval", 389, 93, 58, 58]]}], ["Jump back 1 at a time. Stop at 2.", {"k": "own", "crop": [0, -14, 500, 174], "marks": [["oval", 53, 93, 58, 58]]}], ["Count the jumps: 1, 2, 3 ...", {"k": "own", "crop": [0, -14, 500, 174], "marks": [["t", 390, 8, "1", "b", 24], ["t", 334, 8, "2", "b", 24], ["t", 278, 8, "3", "b", 24], ["t", 110, 8, "?", "b", 22]]}], ["So write how many jumps.", [{"k": "own", "crop": [0, -14, 500, 174], "marks": [["t", 390, 8, "1", "b", 24], ["t", 334, 8, "2", "b", 24], ["t", 278, 8, "3", "b", 24], ["t", 110, 8, "?", "b", 22]]}, {"k": "gk", "p": [["eq", "8 − [?] = 2", 40]]}]]], "make": [["Put 8 red counters on the ten frame.", {"k": "gk", "p": [["tf", 8, 0]]}], ["Take away 1 at a time. Stop at 2.", {"k": "gk", "p": [["tf", 8, 0, {"x": 6}]]}], ["Count the counters you took away.", {"k": "gk", "p": [["tf", 8, 0, {"x": 6}], ["eq", "8 − [?] = 2", 40]]}]]},
   "ask": "Count the jumps from 8 to 2. Complete. // 8 − [6] = 2"
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Start on 7.",
+   "Jump back: 6, 5, 4.",
+   "That is 3 jumps.",
+   "So 7 − 3 = 4."
+  ],
+  "why": "More jumps are needed when the start is greater.",
+  "say": [
+   "Circle a start. Jump back to 4.",
+   "Count the jumps.",
+   "7 − 3 = 4"
+  ],
+  "answer": "7 − 3 = 4 · 10 − 6 = 4. 5 − 1, 6 − 2, 8 − 4 and 9 − 5 also work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["7 − ? = 4"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["7 − ? = 4"]}], [{"k": "own"}, {"k": "eq", "rows": ["7 − ? = 4"]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M360.86 161Q238.29 61 115.71 161M115.71 161L122.12 145.25M115.71 161L132.43 157.88", "r"], ["t", 264.2857142857143, 91, "−3", "r", 26], ["path", "M606 161Q360.86 -87 115.71 161M115.71 161L120.41 144.66M115.71 161L132 156.12", "b"], ["t", 360.85714285714283, 17, "−6", "b", 26]]}, {"k": "eq", "rows": ["7 − 3 = 4", "10 − 6 = 4"]}]]}
  }
 }

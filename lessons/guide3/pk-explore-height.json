@@ -15,8 +15,9 @@
   {"n": 13, "say": "My tower has 3 cubes; build a taller one.", "ask": "Does your tower reach up higher?", "look_for": {"right": "Any tower of 4 or more cubes.", "mistake": "Builds 3 cubes, the same height."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "Which tree goes up higher?", "look_for": {"right": "the big tree (left)", "mistake": "Mixes up tall and short."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "Which 2 towers stop at the same place?", "look_for": {"right": "the red tower and the yellow tower", "mistake": "Looks at the color, not the height."}},
-  {"n": 16, "say": "Let's check our answers.", "ask": "Which 2 towers are the same height?", "look_for": {"right": "1: the big tree · 2: the red tower and the yellow tower", "mistake": "Circles 2 towers with tops that are not level."}},
-  {"n": 17, "say": "Show me the tall tower and the short tower.", "ask": "Which tower is tall?", "look_for": {"right": "Tall: the green tower; short: the yellow tower.", "mistake": "Swaps tall and short."}},
-  {"n": 18, "say": "Short does not reach up high.", "ask": "Which bottle is short?", "look_for": {"right": "The blue bottle (left).", "mistake": "Circles the tall bottle."}},
-  {"n": 19, "say": "Start on the ground and go higher.", "ask": "Is your tower taller?", "look_for": {"right": "A tower drawn that reaches higher than the purple tower.", "mistake": "Starts the tower in the air, not on the ground."}}
+  {"n": 16, "say": "Start all the towers on the bottom line.", "ask": "Do these 2 towers stop at the same place?", "look_for": {"right": "2 are the same height and 1 is shorter. Any heights work. Count the squares to check.", "mistake": "Does not start the towers on the same line."}},
+  {"n": 17, "say": "Let's check our answers.", "ask": "Which 2 towers are the same height?", "look_for": {"right": "1: the big tree · 2: the red tower and the yellow tower · 3: 2 are the same height and 1 is shorter. Any heights work. Count the squares to check.", "mistake": "Circles 2 towers with tops that are not level."}},
+  {"n": 18, "say": "Show me the tall tower and the short tower.", "ask": "Which tower is tall?", "look_for": {"right": "Tall: the green tower; short: the yellow tower.", "mistake": "Swaps tall and short."}},
+  {"n": 19, "say": "Short does not reach up high.", "ask": "Which bottle is short?", "look_for": {"right": "The blue bottle (left).", "mistake": "Circles the tall bottle."}},
+  {"n": 20, "say": "Start on the ground and go higher.", "ask": "Is your tower taller?", "look_for": {"right": "A tower drawn that reaches higher than the purple tower.", "mistake": "Starts the tower in the air, not on the ground."}}
  ]}

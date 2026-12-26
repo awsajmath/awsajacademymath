@@ -365,37 +365,21 @@
   "fill": ["80%", "80"]
  },
  "youdo-7": {
-  "goal": "We find: who eats the most, and what percent is left.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "1/4 = 25%. 0.3 = 30%. Cal eats 20%.",
-   "Look for the greatest percent.",
-   "Add the parts: 25 + 30 + 20 = 75.",
-   "The whole cake is 100%. Take away the 75% they eat.",
-   "So Bea eats the most, 30%. 100 − 75 = 25. 25% is left."
+   "0.7 = 70 hundredths = 70%.",
+   "3 fourths = 75 hundredths = 75%.",
+   "Find the whole numbers between 70 and 75.",
+   "So the numbers are 71, 72, 73 and 74."
   ],
-  "why": "The whole cake is 100%. Change every part to a percent first.",
+  "why": "Percents are hundredths, so we can compare them.",
   "say": [
-   "Change each part to percent.",
-   "30 percent is the most.",
-   "The whole cake is 100 percent."
+   "Change 0.7 and 3 fourths to percents.",
+   "The numbers are 71,",
+   "72, 73 and 74."
   ],
-  "answer": "Bea eats the most. 25% is left.",
-  "pic": {
-   "fp": "1mb9y65",
-   "make": [
-    ["The cake is 1 whole: 100 squares. Ali eats 1/4. Cut the square into 4 equal parts and shade 25.", {"k": "sq100", "n": [25], "names": ["Ali"]}],
-    ["Bea eats 0.3: shade 30 squares. Cal eats 20%: shade 20 squares. Who has the most?", {"k": "sq100", "n": [25, 30, 20], "names": ["Ali", "Bea", "Cal"]}],
-    ["Cut out the 3 parts. Lay them on 1 paper cake. Look at the part that is not covered.", {"k": "pie", "pies": [{"parts": [[25, "Ali", "o"], [30, "Bea", "g"], [20, "Cal", "p"], [25, "?", "w"]]}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 1/4, 0.3 and 20%.", {"k": "story", "nums": ["1/4", "0.3", "20%"], "q": "Who eats the most? What percent is left?"}],
-    ["Change each part to a percent. 1/4 = 25%. 0.3 = 30%. Cal eats 20%.", {"k": "bar", "rows": [{"lab": "Ali", "parts": [[25, "25%", "o"], [75, "", "w"]]}, {"lab": "Bea", "parts": [[30, "30%", "g"], [70, "", "w"]]}, {"lab": "Cal", "parts": [[20, "20%", "p"], [80, "", "w"]]}]}],
-    ["Put the 3 parts on one bar for the whole cake: 100%.", {"k": "bar", "rows": [{"top": "100%", "parts": [[25, "25%", "o"], [30, "30%", "g"], [20, "20%", "p"], [25, "?", "w"]]}]}],
-    ["Add the parts they eat: 25 + 30 + 20 = 75.", {"k": "bar", "rows": [{"top": "100%", "parts": [[25, "25%", "o"], [30, "30%", "g"], [20, "20%", "p"], [25, "?", "w"]], "under": [[0, 2, "75%"]]}]}],
-    ["So write the name with the longest part. Then take 75% from 100% and write the percent left.", [{"k": "bar", "rows": [{"lab": "Ali", "parts": [[25, "25%", "o"], [75, "", "w"]]}, {"lab": "Bea", "parts": [[30, "30%", "g"], [70, "", "w"]]}, {"lab": "Cal", "parts": [[20, "20%", "p"], [80, "", "w"]]}]}, {"k": "bar", "rows": [{"top": "100%", "parts": [[25, "25%", "o"], [30, "30%", "g"], [20, "20%", "p"], [25, "", "w"]], "under": [[0, 2, "75%"], [3, 3, "?"]]}]}]]
-   ]
-  },
-  "fill": ["25%"]
+  "answer": "71, 72, 73 and 74. There are 4 numbers.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["0.7 < ?% < 3/4"]}]], "write": [{"k": "eq", "rows": ["0.7 < ?% < 3/4"]}, {"k": "eq", "rows": ["0.7 < ?% < 3/4"]}, {"k": "eq", "rows": ["0.7 < ?% < 3/4"]}, {"k": "eq", "rows": ["0.7 < ?% < 3/4"]}]}
  },
  "ido-0": {
   "goal": "We find: the order from smallest to greatest.",
@@ -618,5 +602,21 @@
   ],
   "answer": "13/100, 21%, 7/10, 0.9",
   "keep": [{"k": "cards", "items": ["21%", "0.9", "7/10", "13/100"]}, {"k": "cards", "items": [["21%", "21/100"], ["0.9", "90/100"], ["7/10", "70/100"], ["13/100", "13/100"]]}, {"k": "cards", "items": [["13/100", "13"], ["21%", "21"], ["7/10", "70"], ["0.9", "90"]]}, [{"k": "cards", "items": ["13/100", "21%", "7/10", "0.9"]}, {"k": "gk", "p": [["eq", "{b:13/100, 21%, 7/10, 0.9}", 32]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: our own problem that works.",
+  "steps": [
+   "Pick a fraction more than 1 half: 3 fifths = 60%.",
+   "Pick a greater decimal: 0.7 = 70%.",
+   "Pick a greater percent: 85%.",
+   "So 3 fifths, 0.7 and 85% are in order."
+  ],
+  "why": "As hundredths, the 3 amounts are easy to compare.",
+  "say": [
+   "Change each amount to hundredths.",
+   "3/5 < 0.7 < 85%"
+  ],
+  "answer": "3/5 < 0.7 < 85%. Change all 3 to percents to check the order.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3/? < ? < ?%"]}]], "write": [{"k": "eq", "rows": ["3/? < ? < ?%"]}, {"k": "eq", "rows": ["3/? < 0.7 < ?%"]}, {"k": "eq", "rows": ["3/? < 0.7 < 85%"]}, {"k": "eq", "rows": ["3/5 < 0.7 < 85%"]}]}
  }
 }

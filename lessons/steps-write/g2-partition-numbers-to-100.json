@@ -460,21 +460,20 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["tbl", [["45 = 30 + 15", "True"], ["45 = 20 + 15", "False"], ["45 = 35 + 10", "True"]]]]}]
  },
  "youdo-8": {
-  "goal": "We find: 45 = 40 + ?, 45 = 30 + ?, 45 = 20 + ?",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "45 = 40 + 5.",
-   "1 less ten means 10 more ones: 45 = 30 + 15.",
-   "1 less ten again: 45 = 20 + 25.",
-   "So the missing parts are 5, 15 and 25."
+   "Pick some tens: 30.",
+   "15 is 10 and 5.",
+   "30 + 10 = 40, and 40 + 5 = 45.",
+   "So 45 = 30 + 15."
   ],
-  "why": "Each time the tens go down 10, the ones go up 10. The whole stays 45.",
+  "why": "15 has 1 ten hiding in it.",
   "say": [
-   "1 less ten means 10 more ones.",
-   "45 = 40 + 5.",
-   "45 = 30 + 15.",
-   "45 = 20 + 25."
+   "15 is 1 ten and 5 ones.",
+   "45 = 30 + 15"
   ],
-  "answer": "The missing parts are 5, 15 and 25."
+  "answer": "45 = 30 + 15 · 65 = 50 + 15 · 25 = 10 + 15. All the wholes have 5 ones: 25, 35, 45 and more.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = 30 + 15"]}]], "write": [{"k": "eq", "rows": ["? = 30 + 15"]}, {"k": "eq", "rows": ["? = 30 + 15"]}, {"k": "eq", "rows": ["45 = 30 + 15"]}, {"k": "eq", "rows": ["45 = 30 + 15", "65 = 50 + 15", "25 = 10 + 15"]}]}
  },
  "youdo-9": {
   "goal": "We find: what 1 ten and the ones make.",
@@ -579,5 +578,21 @@
    "30",
    "9"
   ]
+ },
+ "youdo-12": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "43 is 4 tens and 3 ones.",
+   "Break 1 ten into 10 ones.",
+   "Now there are 3 tens. 10 + 3 = 13 ones.",
+   "So 43 is 3 tens and 13 ones."
+  ],
+  "why": "1 ten is the same as 10 ones.",
+  "say": [
+   "Break 1 ten into 10 ones.",
+   "4 tens and 3 ones"
+  ],
+  "answer": "4 tens and 3 ones · 3 tens and 13 ones · 1 tens and 33 ones. 2 tens and 23 ones works too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4 tens and 3 ones"]}]], "write": [{"k": "eq", "rows": ["4 tens and 3 ones"]}, {"k": "eq", "rows": ["4 tens and 3 ones"]}, {"k": "eq", "rows": ["4 tens and 3 ones"]}, {"k": "eq", "rows": ["4 tens and 3 ones", "3 tens and 13 ones", "1 tens and 33 ones"]}]}
  }
 }

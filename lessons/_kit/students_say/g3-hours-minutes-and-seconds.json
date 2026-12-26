@@ -33,6 +33,8 @@
   "5bd7079401": "I *jump* to 9:00 first. / Then I add the rest. | 13 + 36 = 49. / It is [9:36]. / Long hand just past [7].",
   "8019257de6": "Time is *not* / in 10s. | 1 hour = [60] minutes, / not 100. / It is [false].",
   "d3d7596830": "1 hour is 60 minutes. / Big to small: / I *multiply*. | 60 × 4 = [240]. / 4 hours = [240] minutes.",
-  "abfde903a2": "I change both / to *one unit*. | 420 seconds = [7] minutes. / [7] minutes is [longer] than 6. / I circle [420 seconds]."
+  "abfde903a2": "I change both / to *one unit*. | 420 seconds = [7] minutes. / [7] minutes is [longer] than 6. / I circle [420 seconds].",
+  "c8d9dede1d": "1 minute is 60 *seconds*. | [190] seconds",
+  "586a814fcb": "1 day is 24 hours. / 1 hour is 60 *minutes*. | [2] days = [48] hours"
  }
 }

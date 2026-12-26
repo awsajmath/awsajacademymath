@@ -228,11 +228,11 @@
   },
   {
    "n": 26,
-   "say": "Count the cubes in A and in B.",
-   "ask": "How many more cubes does B need?",
+   "say": "Each cube is 1 cm³. We need 18 cubes.",
+   "ask": "How many cubes are in 1 layer?",
    "look_for": {
-    "right": "A 10 cm³, B 6 cm³. B needs 4 more cubes.",
-    "mistake": "Writes 6: gives the volume of B."
+    "right": "2 layers of 9 cubes = 18 cm³ · 3 layers of 6 cubes = 18 cm³ · 6 layers of 3 cubes = 18 cm³. Also 1 layer of 18, 9 of 2 or 18 of 1.",
+    "mistake": "Makes the 2 numbers add to 18."
    }
   }
  ]

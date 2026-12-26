@@ -165,15 +165,24 @@
   },
   {
    "n": 19,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "Why is Saad wrong?",
+   "say": "Angles around a point add to 360°.",
+   "ask": "If 2 angles are 110° and 120°, how much is left?",
    "look_for": {
-    "right": "1: a = 90° − 62° = 28° · 2: a = 180° − 47° = 133° · 3: 130 + 120 = 250; a = 360° − 250° = 110° · 4: False. The angles are not at the same point (not next to each other), so we cannot use 180°.",
-    "mistake": "Using 180° when the angles are not next to each other."
+    "right": "110° + 120° + 130° = 360° · 120° + 120° + 120° = 360° · 105° + 115° + 140° = 360°. Check: the 3 angles add to 360°. All are over 100°.",
+    "mistake": "Makes the 3 angles add to 180°."
    }
   },
   {
    "n": 20,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Why is Saad wrong?",
+   "look_for": {
+    "right": "1: a = 90° − 62° = 28° · 2: a = 180° − 47° = 133° · 3: 130 + 120 = 250; a = 360° − 250° = 110° · 4: False. The angles are not at the same point (not next to each other), so we cannot use 180°. · 5: 110° + 120° + 130° = 360° · 120° + 120° + 120° = 360° · 105° + 115° + 140° = 360°. Check: the 3 angles add to 360°. All are over 100°.",
+    "mistake": "Using 180° when the angles are not next to each other."
+   }
+  },
+  {
+   "n": 21,
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 180 − 58?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Look at where the 2 angles sit.",
    "ask": "Which fact do you use?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "The 3 angles are on a straight line.",
    "ask": "What is a?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "The whole angle is 70°.",
    "ask": "What is 70 − 30?",
    "look_for": {
@@ -209,16 +218,16 @@
    }
   },
   {
-   "n": 24,
-   "say": "a is 3 parts and b is 1 part, so 4 parts make 180°.",
-   "ask": "What is b?",
+   "n": 25,
+   "say": "A right angle is 90°. A straight line is 180°.",
+   "ask": "What goes with 65° to make 90°? To make 180°?",
    "look_for": {
-    "right": "4 equal parts: 180 ÷ 4 = 45. b = 45°, a = 135°",
-    "mistake": "Dividing 180 by 3: 60°."
+    "right": "25° + 65° = 90° 35° + 55° = 90° · 65° + 115° = 180° 35° + 145° = 180°. You can use a card again in a new way.",
+    "mistake": "Finds only the pairs that make 90°."
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "The angles go around a point.",
    "ask": "What is a?",
    "look_for": {

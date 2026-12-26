@@ -236,37 +236,22 @@
   ]
  },
  "youdo-6": {
-  "goal": "We find: 3,224 ÷ 4 and 567 ÷ 9 in an efficient way.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "4 = 2 × 2. Halve two times: 3,224 ÷ 2 = 1,612.",
-   "1,612 ÷ 2 = 806. This is 3,224 ÷ 4.",
-   "9 = 3 × 3. Divide by 3 two times: 567 ÷ 3 = 189.",
-   "So 189 ÷ 3 = 63. The answers are 806 and 63."
+   "Pick a number to divide by: 6.",
+   "6 = 2 × 3.",
+   "So I divide by 2, then by 3.",
+   "So 240 ÷ 6 = 240 ÷ 2 ÷ 3."
   ],
-  "why": "Two small divisions are easier than one big division.",
+  "why": "We can break the number we divide by into factors.",
   "say": [
-   "÷ 4 is halve, then halve.",
-   "For ÷ 9, use ÷ 3 twice."
+   "The 2 steps multiply",
+   "to make the first number.",
+   "240 ÷ 4",
+   "= 240 ÷ 2 ÷ 2"
   ],
-  "answer": "3,224 ÷ 4 = 806 and 567 ÷ 9 = 63.",
-  "pic": {
-   "fp": "1cabyjj",
-   "make": [
-    ["Make 3,224: 3 thousands, 2 hundreds, 2 tens, 4 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 2, "T": 2, "O": 4}]}],
-    ["4 = 2 × 2. Share into 2 rows. Exchange 1 thousand for 10 hundreds. Each row is 1,612.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 6, "T": 1, "O": 2}, {"Th": 1, "H": 6, "T": 1, "O": 2}]}],
-    ["9 = 3 × 3. Make 567. Share it into 3 rows. Exchange when you need to. Each row is 189.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 1, "T": 8, "O": 9}, {"H": 1, "T": 8, "O": 9}, {"H": 1, "T": 8, "O": 9}]}],
-    ["Take 1 row of each. Share 1,612 into 2 again. Share 189 into 3 again.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 6, "T": 1, "O": 2}]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 1, "T": 8, "O": 9}]}]]
-   ],
-   "see": [
-    ["3,224 ÷ 4: cut the bar in half. Each half is 1,612.", {"k": "bar", "rows": [{"top": "3,224", "n": [2, 1612, "1,612", "o"]}]}],
-    ["4 = 2 × 2. Cut each half in half again. That is 4 equal parts.", {"k": "bar", "rows": [{"top": "3,224", "n": [4, 806, ["", "", "", ""], "o"], "shade": 4, "under": [[0, 1, "1,612"], [2, 3, "1,612"]]}]}],
-    ["567 ÷ 9: cut the bar into 3 parts. Each part is 189.", {"k": "bar", "rows": [{"top": "567", "n": [3, 189, "189", "g"]}]}],
-    ["9 = 3 × 3. Cut each part into 3 again. That is 9 equal parts.", {"k": "bar", "rows": [{"top": "567", "n": [9, 63, ["", "", "", "", "", "", "", "", ""], "g"], "shade": 9, "under": [[0, 2, "189"], [3, 5, "189"], [6, 8, "189"]]}]}],
-    ["So write how much 1 small part is in each bar.", {"k": "bar", "rows": [{"top": "3,224", "n": [4, 806, ["?", "", "", ""], "o"], "shade": 1, "under": [[0, 1, "1,612"], [2, 3, "1,612"]]}, {"top": "567", "n": [9, 63, ["?", "", "", "", "", "", "", "", ""], "g"], "shade": 1, "under": [[0, 2, "189"], [3, 5, "189"], [6, 8, "189"]]}], "fit": true}]
-   ]
-  },
-  "note": "Other efficient ways are fine, for example 3,200 ÷ 4 and 24 ÷ 4, or 540 ÷ 9 and 27 ÷ 9.",
-  "fill": ["806", "63"]
+  "answer": "240 ÷ 4 = 240 ÷ 2 ÷ 2 · 240 ÷ 6 = 240 ÷ 2 ÷ 3 · 240 ÷ 8 = 240 ÷ 2 ÷ 4. These are the only 3 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["240 ÷ ? = 240 ÷ 2 ÷ ?"]}]], "write": [{"k": "eq", "rows": ["240 ÷ ? = 240 ÷ 2 ÷ ?"]}, {"k": "eq", "rows": ["240 ÷ ? = 240 ÷ 2 ÷ 2"]}, {"k": "eq", "rows": ["240 ÷ ? = 240 ÷ 2 ÷ 2"]}, {"k": "eq", "rows": ["240 ÷ 4 = 240 ÷ 2 ÷ 2", "240 ÷ 6 = 240 ÷ 2 ÷ 3", "240 ÷ 8 = 240 ÷ 2 ÷ 4"]}]}
  },
  "youdo-7": {
   "goal": "We find: the digits from 2 to 9 that divide 2,436 with no remainder.",

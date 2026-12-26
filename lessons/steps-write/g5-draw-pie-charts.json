@@ -370,37 +370,22 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the chicken angle and the number of people for fish.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "1 person: 360 ÷ 60 = 6°.",
-   "Chicken: 20 people. 20 × 6 = 120°.",
-   "Fish: 96°. Find how many 6s are in 96.",
-   "So 96 ÷ 6 = 16. Chicken is 120°. 16 people chose fish."
+   "Half of 36 is 18. Pick 20 for football.",
+   "36 − 20 = 16. Pick 10 and 6.",
+   "Each child is 360 ÷ 36 = 10°.",
+   "So the angles are 200°, 100° and 60°."
   ],
-  "why": "Each person is 6°. People to degrees: multiply. Degrees to people: divide.",
+  "why": "All the children together make the full circle, 360°.",
   "say": [
-   "1 person is 6°.",
-   "People to degrees: multiply.",
-   "Degrees to people: divide."
+   "360° ÷ 36",
+   "= 10° for each child.",
+   "football: 20 children, 200° swimming:",
+   "10 children, 100° running: 6 children, 60°"
   ],
-  "answer": "Chicken is 120°. Fish is 16 people.",
-  "pic": {
-   "fp": "1o2luu5",
-   "make": [
-    ["Cut a paper circle into 6 equal slices. 60 people: 10 people in each slice.", {"k": "pie", "pies": [{"parts": [[10, "10", "w"], [10, "10", "w"], [10, "10", "w"], [10, "10", "w"], [10, "10", "w"], [10, "10", "w"]], "t": "60 people"}]}],
-    ["6 slices make 360°. 1 slice is 360 ÷ 6 = 60°.", {"k": "pie", "pies": [{"parts": [[10, "60°", "w"], [10, "60°", "w"], [10, "60°", "w"], [10, "60°", "w"], [10, "60°", "w"], [10, "60°", "w"]], "t": "60 people"}]}],
-    ["Chicken is 20 people. Color 2 slices. Add their degrees.", {"k": "pie", "pies": [{"parts": [[10, "60°", "o"], [10, "60°", "o"], [10, "60°", "w"], [10, "60°", "w"], [10, "60°", "w"], [10, "60°", "w"]], "t": "60 people"}]}],
-    ["Make the fish angle: 96°. 1 slice of 60° fits. 36° is left. Each 6° is 1 person.", {"k": "angle", "parts": [[60, "60°", "o"], [36, "36°", "g"]], "prot": true}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 60 people, 20 and 96°.", {"k": "story", "nums": ["60 people", "20 chose chicken", "fish is 96°"], "q": "What is the chicken angle? How many people chose fish?"}],
-    ["60 people share 360°. 1 person is 360 ÷ 60 = 6°.", {"k": "tab", "head": ["", "People", "Degrees"], "rows": [["All", "60", "360°"], ["1 person", "1", "6°"]], "first": true, "side": [[0, 1, "÷ 60"]]}],
-    ["Chicken: 20 people. We know the people. Multiply 6° by 20.", {"k": "tab", "head": ["", "People", "Degrees"], "rows": [["All", "60", "360°"], ["1 person", "1", "6°"], ["Chicken", "20", "?"]], "first": true, "side": [[0, 1, "÷ 60"], [1, 2, "× 20"]]}],
-    ["Fish: 96°. We know the degrees. How many 6s are in 96? 60 is 10 sixes. Then 36 more.", [{"k": "tab", "head": ["", "People", "Degrees"], "rows": [["All", "60", "360°"], ["1 person", "1", "6°"], ["Chicken", "20", "?"], ["Fish", "?", "96°"]], "first": true, "hr": [3]}, {"k": "bar", "rows": [{"top": "96°", "parts": [[60, "60° = 10 people", "o"], [36, "36° = ? people", "g"]]}]}]],
-    ["So multiply for chicken and divide for fish. Write both answers.", [{"k": "tab", "head": ["", "People", "Degrees"], "rows": [["All", "60", "360°"], ["1 person", "1", "6°"], ["Chicken", "20", "?"], ["Fish", "?", "96°"]], "first": true}, {"k": "eq", "rows": ["20 × 6 = ?", "96 ÷ 6 = ?"]}]]
-   ]
-  },
-  "fill": ["120", "16", "120", "16"]
+  "answer": "Football: 20 children, 200° swimming: 10 children, 100° running: 6 children, 60° · football: 24 children, 240° swimming: 8 children, 80° running: 4 children, 40°. Check: children add to 36. Degrees add to 360.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["football: 20 children, ?° swimming: ? children, ?° running: ? children, ?°"]}]], "write": [{"k": "eq", "rows": ["football: 20 children, ?° swimming: ? children, ?° running: ? children, ?°"]}, {"k": "eq", "rows": ["football: 20 children, ?° swimming: 10 children, ?° running: 6 children, ?°"]}, {"k": "eq", "rows": ["football: 20 children, ?° swimming: 10 children, ?° running: 6 children, ?°"]}, {"k": "eq", "rows": ["football: 20 children, 200° swimming: 10 children, 100° running: 6 children, 60°", "football: 24 children, 240° swimming: 8 children, 80° running: 4 children, 40°"]}]}
  },
  "youdo-7": {
   "goal": "We find: why Omar's pie chart is wrong.",
@@ -464,5 +449,22 @@
    ]
   },
   "fill": ["10", "15", "10"]
+ },
+ "youdo-8": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "360 − 90 = 270° is left.",
+   "Pick 120° and 100°. They add to 220°.",
+   "270 − 220 = 50°.",
+   "So the angles are 90°, 120°, 100° and 50°."
+  ],
+  "why": "The sectors fill the circle, so they add to 360°.",
+  "say": [
+   "The full circle is 360°.",
+   "90° + 120° + 100° + 50°",
+   "= 360°"
+  ],
+  "answer": "90° + 120° + 100° + 50° = 360°. Check: the 4 angles add to 360°. No 2 are equal.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["90° + ?° + ?° + ?° = 360°"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["90° + ?° + ?° + ?° = 360°"]}], [{"k": "own"}, {"k": "eq", "rows": ["90° + 120° + 100° + ?° = 360°"]}], {"k": "own"}, [{"k": "own", "marks": [["line", 320, 158, 320.0, 8.0, "r"], ["t", 385.76093065034894, 92.23906934965109, "90°", "k", 28], ["line", 320, 158, 470.0, 158.0, "r"], ["t", 366.5, 238.5403625519528, "120°", "k", 28], ["line", 320, 158, 245.00000000000003, 287.9038105676658, "r"], ["t", 228.41287896986466, 174.14928052302452, "100°", "k", 28], ["line", 320, 158, 205.09333353215328, 61.58185854701911, "r"], ["t", 280.696501658115, 73.71337580559154, "50°", "k", 28]]}, {"k": "eq", "rows": ["90° + 120° + 100° + 50° = 360°"]}]]}
  }
 }

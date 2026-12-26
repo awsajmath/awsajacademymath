@@ -273,24 +273,22 @@
   "seePics": [-1, -1, -1, [{"k": "bar", "rows": [{"lab": "larger", "parts": [[14, "?", "g"]]}, {"lab": "smaller", "parts": [[14, "?", "g"]]}]}, {"k": "eq", "rows": ["1 part = smaller"]}], [{"k": "bar", "rows": [{"lab": "larger", "parts": [[14, "?", "g"], [12, "12", "y"]], "under": [[0, 1, "?"]]}, {"lab": "smaller", "parts": [[14, "?", "g"]]}]}, {"k": "eq", "rows": ["smaller + 12 = larger"], "size": 32}], [{"k": "bar", "rows": [{"lab": "larger", "parts": [[14, "?", "g"], [12, "12", "y"]]}, {"lab": "smaller", "parts": [[14, "?", "g"]]}]}, {"k": "eq", "rows": ["smaller = ?", "larger = ?"], "size": 30}]]
  },
  "youdo-7": {
-  "goal": "We find: x and y, when x + y = 184 and x − y = 56.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Draw 2 bars. y is the short bar. x is as long as y, and 56 more.",
-   "The 2 bars together make 184.",
-   "Take away the extra 56: work out 184 − 56. What is left is 2 equal bars.",
-   "Share it into 2 equal parts. 1 part is y.",
-   "Add 56 to y to get x.",
-   "So x = 120 and y = 64. Check: 120 + 64 = 184."
+   "Choose 2 times. p is 1 part and q is 2 parts.",
+   "There are 3 equal parts in 60.",
+   "60 ÷ 3 = 20.",
+   "So p = 20 and q = 40."
   ],
-  "why": "Without the extra, the 2 bars are equal.",
+  "why": "The equal parts add to 60.",
   "say": [
-   "Take away the extra 56.",
-   "Share the rest into 2.",
-   "x = 120, y = 64."
+   "p is 1 part.",
+   "How many parts are there in all?",
+   "q is 2 times p:",
+   "p = 20, q = 40"
   ],
-  "answer": "184 − 56 = 128, 128 ÷ 2 = 64: x = 120, y = 64.",
-  "keep": [0, 1, [{"k": "bar", "rows": [{"lab": "x", "parts": [[64, "", "g"], [56, "56", "", "x"]]}, {"lab": "y", "parts": [[64, "", "g"]]}]}, {"k": "eq", "rows": ["184 − 56 = ?"]}], [{"k": "bar", "rows": [{"lab": "x", "parts": [[64, "?", "g"]]}, {"lab": "y", "parts": [[64, "?", "g"]]}]}, {"k": "eq", "rows": ["128 ÷ 2 = ?"]}], [{"k": "bar", "rows": [{"lab": "x", "parts": [[64, "64", "g"], [56, "56", "y"]], "under": [[0, 1, "?"]]}, {"lab": "y", "parts": [[64, "64", "g"]]}]}, {"k": "eq", "rows": ["64 + 56 = ?"]}], [{"k": "bar", "rows": [{"lab": "x", "parts": [[64, "64", "g"], [56, "56", "y"]], "under": [[0, 1, "120"]]}, {"lab": "y", "parts": [[64, "64", "g"]]}]}, {"k": "eq", "rows": ["y = 64", "x = 120", "64 + 120 = 184"], "size": 30}]],
-  "seePics": [-1, -1, -1, [{"k": "bar", "rows": [{"lab": "x", "parts": [[64, "?", "g"]]}, {"lab": "y", "parts": [[64, "?", "g"]]}]}, {"k": "eq", "rows": ["1 part = y"]}], [{"k": "bar", "rows": [{"lab": "x", "parts": [[64, "y", "g"], [56, "56", "y"]], "under": [[0, 1, "?"]]}, {"lab": "y", "parts": [[64, "y", "g"]]}]}, {"k": "eq", "rows": ["y + 56 = x"], "size": 32}], [{"k": "bar", "rows": [{"lab": "x", "parts": [[64, "?", "g"], [56, "56", "y"]]}, {"lab": "y", "parts": [[64, "?", "g"]]}]}, {"k": "eq", "rows": ["y = ?", "x = ?"], "size": 30}]]
+  "answer": "Q is 2 times p: p = 20, q = 40 · q is 3 times p: p = 15, q = 45 · q is 5 times p: p = 10, q = 50. p and q add to 60. Also 4 times: 12 and 48.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["q is 2 times p: p = ?, q = ?"]}]], "write": [{"k": "eq", "rows": ["q is 2 times p: p = ?, q = ?"]}, {"k": "eq", "rows": ["q is 2 times p: p = ?, q = ?"]}, {"k": "eq", "rows": ["q is 2 times p: p = 20, q = ?"]}, {"k": "eq", "rows": ["q is 2 times p: p = 20, q = 40", "q is 3 times p: p = 15, q = 45", "q is 5 times p: p = 10, q = 50"]}]}
  },
  "pre-0": {
   "goal": "We find: how many in each part when we share 12 into 2.",
@@ -405,37 +403,21 @@
   "fill": ["6", "3", "3", "3"]
  },
  "youdo-6": {
-  "goal": "We find: the total mass of the bag and the box.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Box: 1 part. Bag: 3 parts. The bag has 2 more parts.",
-   "2 parts are 240 g. 240 ÷ 2 = 120. 1 part is 120 g.",
-   "The box is 120 g. The bag is 3 × 120 = 360 g.",
-   "So 120 + 360 = 480. The total mass is 480 g."
+   "Choose a ruler for QR 5.",
+   "2 rulers cost QR 10.",
+   "12 − 10 = 2.",
+   "So the pen is QR 2 and the ruler is QR 5."
   ],
-  "why": "The 2 extra parts are the 240 g difference.",
+  "why": "With 1 clue, there is more than 1 answer.",
   "say": [
-   "2 parts are 240 g.",
-   "1 part is 120 g.",
-   "There are 4 parts in all."
+   "Choose the ruler.",
+   "Then find the pen.",
+   "pen QR 2, ruler QR 5"
   ],
-  "answer": "The total mass is 480 g.",
-  "pic": {
-   "fp": "kfysnb",
-   "make": [
-    ["Put the bag and the box on the balance. The bag side goes down. It is heavier.", {"k": "bal", "l": ["bag"], "r": ["box"], "tilt": "l"}],
-    ["Put 240 g next to the box. Now both sides are equal.", {"k": "bal", "l": ["bag"], "r": ["box", "240 g"]}],
-    ["The bag is 3 times the box. Take off the bag. Put 3 boxes there.", {"k": "bal", "l": ["box", "box", "box"], "r": ["box", "240 g"]}],
-    ["Take 1 box off each side. 2 boxes balance 240 g. How heavy is 1 box?", {"k": "bal", "l": ["box", "box"], "r": ["240 g"]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 3 times and 240 g heavier.", {"k": "story", "nums": ["3 times", "240 g heavier"], "q": "What is the total mass?"}],
-    ["Draw 1 part for the box. Draw 3 parts the same size for the bag.", {"k": "bar", "rows": [{"parts": [[120, "", "g"]], "lab": "box"}, {"n": [3, 120, ""], "lab": "bag"}]}],
-    ["The bag has 2 more parts than the box. The 2 extra parts are 240 g.", {"k": "bar", "rows": [{"parts": [[120, "", "g"]], "lab": "box"}, {"n": [3, 120, ""], "lab": "bag", "under": [[1, 2, "240 g"]]}]}],
-    ["Share 240 into 2 parts: 240 ÷ 2 = 120. Every part is 120 g.", {"k": "bar", "rows": [{"parts": [[120, "120 g", "g"]], "lab": "box"}, {"n": [3, 120, "120 g"], "lab": "bag", "under": [[1, 2, "240 g"]]}]}],
-    ["So add all 4 parts to find the total mass.", {"k": "bar", "rows": [{"parts": [[120, "120 g", "g"], [120, "120 g"], [120, "120 g"], [120, "120 g"]], "top": "?", "under": [[0, 0, "box"], [1, 3, "bag"]]}]}]
-   ]
-  },
-  "fill": ["480"]
+  "answer": "Pen QR 2, ruler QR 5 · pen QR 4, ruler QR 4 · pen QR 8, ruler QR 2. The ruler can be QR 1 to QR 5.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["pen QR ?, ruler QR 5"]}]], "write": [{"k": "eq", "rows": ["pen QR ?, ruler QR 5"]}, {"k": "eq", "rows": ["pen QR 2, ruler QR 5"]}, {"k": "eq", "rows": ["pen QR 2, ruler QR 5"]}, {"k": "eq", "rows": ["pen QR 2, ruler QR 5", "pen QR 4, ruler QR 4", "pen QR 8, ruler QR 2"]}]}
  },
  "pre-1": {
   "goal": "We decide: which bar is longer, a or b?",

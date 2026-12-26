@@ -28,6 +28,8 @@
   "5ac034f891": "1,000,000 is / *10 hundred thousands*. / 900,000 is 9 of them. | 9 + [1] = 10. / 1,000,000 = 900,000 + [100,000].",
   "f7bf17ee66": "I put each part / in its *place*. / An empty place gets a 0. | 300,000 + 5,000 + 40 + 7 / = [305,047]. / It is [true].",
   "ef016f56ed": "The digit's place / gives its *value*. / The 7 is in a different place. | In 274,815 it is worth [70,000]. / In 27,481 it is worth [7,000].",
-  "f25f9fb2e5": "I read the *thousands group*, / then the ones group. / A comma goes between. | The number is [326,158]."
+  "f25f9fb2e5": "I read the *thousands group*, / then the ones group. / A comma goes between. | The number is [326,158].",
+  "565fad4624": "Put 7 and 3 / in their places first. | [270,318]",
+  "476644c9f3": "A zero gives no part. | [503,900] = [500,000] + [3,000] + [900]"
  }
 }

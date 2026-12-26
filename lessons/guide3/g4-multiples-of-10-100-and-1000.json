@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Use facts you know: 3 × 3 = 9 and 3 × 9 = 27.",
-   "ask": "What numbers go in the 2 boxes?",
+   "say": "4 × 6 = 24. Then multiply by 10 and by 100.",
+   "ask": "Which 2 numbers multiply to make 24?",
    "look_for": {
-    "right": "30 · 300",
-    "mistake": "Writes 3: but 300 × 3 is only 900."
+    "right": "40 × 600 = 24,000 · 80 × 300 = 24,000 · 30 × 800 = 24,000. Also 60 × 400. Check: the first digits make 24.",
+    "mistake": "Writes too many zeros or too few zeros."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 14, then 140 · 2: 10 · 2 and 100 · 1,000 · 3: b) 7 × 5 × 100 = 3,500 · 4: 6,000 × 8 = 48,000 · 300 × 90: 2,700, then 27,000 · 5: 30 · 300",
+    "right": "1: 14, then 140 · 2: 10 · 2 and 100 · 1,000 · 3: b) 7 × 5 × 100 = 3,500 · 4: 6,000 × 8 = 48,000 · 300 × 90: 2,700, then 27,000 · 5: 40 × 600 = 24,000 · 80 × 300 = 24,000 · 30 × 800 = 24,000. Also 60 × 400. Check: the first digits make 24.",
     "mistake": "Picks a) 7 × 5 × 10 for 7 × 500: makes 7 × 50."
    }
   },
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Do the division ones in two division steps.",
-   "ask": "Which answer goes with each calculation?",
+   "say": "First divide by 10. Then divide again.",
+   "ask": "What number ÷ 3 = 60?",
    "look_for": {
-    "right": "8 × 40 = 320",
-    "mistake": "Matches 3,200 ÷ 80 to 400: divides by 8 and forgets to divide by 10."
+    "right": "1,800 ÷ 10 ÷ 3 = 60 · 2,400 ÷ 10 ÷ 4 = 60 · 4,200 ÷ 10 ÷ 7 = 60. Check: the first number is 600 times the second number.",
+    "mistake": "Forgets to divide by 10."
    }
   }
  ]

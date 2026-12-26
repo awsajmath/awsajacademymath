@@ -417,34 +417,21 @@
   "fill": ["2", "3"]
  },
  "youdo-6": {
-  "goal": "We find: how many fans come in total.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Add match 1 and match 2: 35,480 + 32,490 = 67,970.",
-   "Then add match 3.",
-   "So 67,970 + 42,630 = 110,600. 110,600 fans come in total."
+   "6 tens + 8 tens = 14 tens. Exchange 10 tens for 1 hundred.",
+   "The hundreds must make 11, because the thousands also exchange.",
+   "11 − 1 = 10, so the digits add to 10: 1 and 9.",
+   "So 34,162 + 25,981 = 60,143."
   ],
-  "why": "Add 2 numbers first. Then add the third.",
+  "why": "10 in a column are 1 in the next column.",
   "say": [
-   "Add match 1 and match 2.",
-   "Then add match 3."
+   "The tens give 1 more hundred.",
+   "Do not forget it.",
+   "34,162 + 25,981 = 60,143"
   ],
-  "answer": "110,600 fans come in total.",
-  "pic": {
-   "fp": "18tiqlh",
-   "make": [
-    ["Make match 1 and match 2 with counters: 35,480 and 32,490.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"TTh": 3, "Th": 5, "H": 4, "T": 8}, {"TTh": 3, "Th": 2, "H": 4, "T": 9}]}],
-    ["Push them together. Exchange 10 tens for 1 hundred. You have 67,970.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"TTh": 6, "Th": 7, "H": 9, "T": 7}]}],
-    ["Make match 3 under it: 42,630.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"TTh": 6, "Th": 7, "H": 9, "T": 7}, {"TTh": 4, "Th": 2, "H": 6, "T": 3}]}],
-    ["Push them together. Start with the tens. Exchange every 10 for 1. Read the total.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"TTh": 10, "Th": 9, "H": 15, "T": 10}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 35,480, 32,490 and 42,630.", {"k": "story", "nums": ["35,480", "32,490", "42,630"], "q": "How many fans come in total?"}],
-    ["Draw one bar with 3 parts, one for each match.", {"k": "bar", "rows": [{"parts": [[35480, "35,480"], [32490, "32,490", "g"], [42630, "42,630", "p"]], "top": "?", "under": [[0, 0, "match 1"], [1, 1, "match 2"], [2, 2, "match 3"]]}]}],
-    ["Add match 1 and match 2 first: 35,480 + 32,490 = 67,970.", [{"k": "bar", "rows": [{"parts": [[35480, "35,480"], [32490, "32,490", "g"], [42630, "42,630", "p"]], "top": "?", "under": [[0, 1, "67,970"]]}]}, {"k": "col", "op": "+", "rows": ["35,480", "32,490"], "ans": "67,970", "carry": {"2": "1"}}]],
-    ["So add match 3 to 67,970. Write the total.", [{"k": "bar", "rows": [{"parts": [[35480, "35,480"], [32490, "32,490", "g"], [42630, "42,630", "p"]], "top": "?", "under": [[0, 1, "67,970"]]}]}, {"k": "col", "op": "+", "rows": ["67,970", "42,630"], "ans": "?"}]]
-   ]
-  },
-  "fill": ["110,600", "110,600"]
+  "answer": "34,162 + 25,981 = 60,143 · 34,462 + 25,681 = 60,143 · 34,562 + 25,581 = 60,143. The 2 missing digits add to 10. There are 9 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["34,162 + 25,?81 = 60,143"]}]], "write": [{"k": "eq", "rows": ["34,162 + 25,?81 = 60,143"]}, {"k": "eq", "rows": ["34,162 + 25,?81 = 60,143"]}, {"k": "eq", "rows": ["34,162 + 25,981 = 60,143"]}, {"k": "eq", "rows": ["34,162 + 25,981 = 60,143", "34,462 + 25,681 = 60,143", "34,562 + 25,581 = 60,143"]}]}
  },
  "wedo-1": {
   "goal": "We decide: is it true that 17,654 + 2,935 = 47,004?",
@@ -616,20 +603,20 @@
   "answer": "184,250 + 63,980 = 248,230."
  },
  "youdo-10": {
-  "goal": "We find: how many visitors come in total.",
+  "goal": "We find: our own problem that works.",
   "steps": [
-   "Read the story two times.",
-   "The parts are 47,385 and 38,940. The total is the whole.",
-   "Add the parts: write 47,385 + 38,940 in columns, ones under ones.",
-   "So 47,385 + 38,940 = 86,325. 86,325 visitors come in total."
+   "Ones: 8 + 7 = 15. That is 1 exchange.",
+   "Tens: 3 + 2 + 1 = 6.",
+   "Hundreds: 6 + 5 = 11. That is 2 exchanges.",
+   "Thousands: 4 + 3 + 1 = 8. Ten thousands: 2 + 1 = 3.",
+   "So 24,638 + 13,527 = 38,165."
   ],
-  "why": "We join 2 parts to find the whole, so we add.",
+  "why": "10 or more in a column needs an exchange.",
   "say": [
-   "Total means add the parts.",
-   "Line up the ones.",
-   "86,325 visitors come in total."
+   "2 columns make 10 or more.",
+   "24,638 + 13,527 = 38,165"
   ],
-  "answer": "86,325 visitors come in total.",
-  "pic": {"make": [["Build 47,385 with counters. Build 38,940 under it. Line up the ones.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "Th": 7, "H": 3, "T": 8, "O": 5}, {"TTh": 3, "Th": 8, "H": 9, "T": 4, "O": 0}]}], ["Push each column together. Look for 10 or more: tens, hundreds and thousands.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 7, "Th": 15, "H": 12, "T": 12, "O": 5}]}], ["Exchange 10 tens for 1 hundred.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 7, "Th": 15, "H": 13, "T": 2, "O": 5}], "add": {"H": 1}}], ["Exchange 10 hundreds. Then exchange 10 thousands. Read the total.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 7, "Th": 15, "H": 13, "T": 2, "O": 5}]}]], "see": [["Read the story two times. Circle 47,385 and 38,940.", {"k": "story", "nums": ["47,385 in May", "38,940 in June"], "q": "How many visitors come in total?"}], ["Draw one bar with 2 parts: May and June. The whole is ?.", {"k": "bar", "rows": [{"parts": [[47385, "47,385", "o"], [38940, "38,940", "g"]], "top": "?", "under": [[0, 0, "May"], [1, 1, "June"]]}]}], ["Line up the ones. 5 + 0 = 5. 8 + 4 = 12: write 2 and exchange 10 tens for 1 hundred.", {"k": "col", "op": "+", "rows": ["47,385", "38,940"], "ans": "25", "carry": {"2": "1"}, "heads": true}], ["So add the hundreds, the thousands and the ten thousands. Write the total.", [{"k": "bar", "rows": [{"parts": [[47385, "47,385", "o"], [38940, "38,940", "g"]], "top": "?", "under": [[0, 0, "May"], [1, 1, "June"]]}]}, {"k": "col", "op": "+", "rows": ["47,385", "38,940"], "ans": "?"}]]], "write": [{"k": "story", "nums": ["47,385 in May", "38,940 in June"], "q": "How many visitors come in total?"}, {"k": "bar", "rows": [{"parts": [[47385, "47,385", "o"], [38940, "38,940", "g"]], "top": "?", "under": [[0, 0, "May"], [1, 1, "June"]]}]}, {"k": "col", "op": "+", "rows": ["47,385", "38,940"], "ans": "?", "heads": true}, [{"k": "bar", "rows": [{"parts": [[47385, "47,385", "o"], [38940, "38,940", "g"]], "top": "?", "under": [[0, 0, "May"], [1, 1, "June"]]}]}, {"k": "col", "op": "+", "rows": ["47,385", "38,940"], "ans": "?"}]]}
+  "answer": "24,638 + 13,527 = 38,165. Check: exactly 2 columns make 10 or more.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? + ? = ?"]}]], "write": [{"k": "eq", "rows": ["? + ? = ?"]}, {"k": "eq", "rows": ["? + ? = ?"]}, {"k": "eq", "rows": ["? + ? = ?"]}, {"k": "eq", "rows": ["? + ? = ?"]}, {"k": "eq", "rows": ["24,638 + 13,527 = 38,165"]}]}
  }
 }

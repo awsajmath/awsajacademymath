@@ -17,10 +17,11 @@
   {"n": 15, "say": "Now try this one on your own.", "ask": "Which picture shows the same thing?", "look_for": {"right": "the apple card (left)", "mistake": "Looks at the color only."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "Which picture shows the same thing?", "look_for": {"right": "the teddy card (middle)", "mistake": "Looks at the color only."}},
   {"n": 17, "say": "Now try this one on your own.", "ask": "Which picture shows the same thing?", "look_for": {"right": "the key card (right)", "mistake": "Looks at the color only."}},
-  {"n": 18, "say": "Let's check our answers.", "ask": "Which card matches the key?", "look_for": {"right": "1: the apple card (left) · 2: the teddy card (middle) · 3: the key card (right)", "mistake": "Circles the ball for the key: both are yellow."}},
-  {"n": 19, "say": "Find the card for the ball and say it.", "ask": "Which card matches the ball?", "look_for": {"right": "The ball card (last). The ball matches the picture.", "mistake": "Points to the duck because it is yellow too."}},
-  {"n": 20, "say": "Here is a mug.", "ask": "Which card matches?", "look_for": {"right": "The mug card (middle).", "mistake": "Circles the book: does not look for the handle."}},
-  {"n": 21, "say": "Match each one to its shadow.", "ask": "Which shadow has ears?", "look_for": {"right": "Teddy to teddy shadow, duck to duck shadow, mug to mug shadow.", "mistake": "Draws lines straight across."}},
-  {"n": 22, "say": "Match each object to its card.", "ask": "Where is the car card?", "look_for": {"right": "Apple to apple card, car to car card, fish to fish card.", "mistake": "Draws 2 lines to one card."}},
-  {"n": 23, "say": "Snap! 2 cards are the same.", "ask": "Which 2 cards match?", "look_for": {"right": "The 2 ball cards (second and fourth).", "mistake": "Circles only one ball card."}}
+  {"n": 18, "say": "Look at the thing. Draw what you see.", "ask": "Does your card look like the thing?", "look_for": {"right": "The cup matches the picture. Anything in the room works. A friend can find it.", "mistake": "Draws a thing that is not in the room."}},
+  {"n": 19, "say": "Let's check our answers.", "ask": "Which card matches the key?", "look_for": {"right": "1: the apple card (left) · 2: the teddy card (middle) · 3: the key card (right) · 4: The cup matches the picture. Anything in the room works. A friend can find it.", "mistake": "Circles the ball for the key: both are yellow."}},
+  {"n": 20, "say": "Find the card for the ball and say it.", "ask": "Which card matches the ball?", "look_for": {"right": "The ball card (last). The ball matches the picture.", "mistake": "Points to the duck because it is yellow too."}},
+  {"n": 21, "say": "Here is a mug.", "ask": "Which card matches?", "look_for": {"right": "The mug card (middle).", "mistake": "Circles the book: does not look for the handle."}},
+  {"n": 22, "say": "Match each one to its shadow.", "ask": "Which shadow has ears?", "look_for": {"right": "Teddy to teddy shadow, duck to duck shadow, mug to mug shadow.", "mistake": "Draws lines straight across."}},
+  {"n": 23, "say": "Match each object to its card.", "ask": "Where is the car card?", "look_for": {"right": "Apple to apple card, car to car card, fish to fish card.", "mistake": "Draws 2 lines to one card."}},
+  {"n": 24, "say": "Use 1 color for each pair.", "ask": "Can you see this picture again?", "look_for": {"right": "The pairs are ball, ball and car, car. There are 2 pairs: the balls and the cars.", "mistake": "Finds 1 pair and stops."}}
  ]}

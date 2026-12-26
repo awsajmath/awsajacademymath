@@ -27,6 +27,8 @@
   "56f3c9621e": "Smaller: 12 to 3 first, a quarter turn. Then 12 to 6, then 12 to 9.",
   "e8f8f4e115": "Fewer: try the quarter turn counterclockwise only and say left. Then try 3 quarters clockwise.",
   "35bf098c44": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "a2a7d67b8a": "Smaller: count 1 quarter turn, then 2. Then 3 quarter turns."
+  "a2a7d67b8a": "Smaller: count 1 quarter turn, then 2. Then 3 quarter turns.",
+  "dee77212c4": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "b0d0a06c64": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

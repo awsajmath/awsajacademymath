@@ -305,24 +305,20 @@
   "keep": [0, {"k": "gk", "p": [["nl", 460, 530, 10, {"j": [[462, 502, "+40", 1]], "m": {"462": "r", "502": "b"}, "l": [480]}], ["eq", "462 + 40 = 502", 38]]}, {"k": "gk", "p": [["nl", 460, 530, 10, {"j": [[462, 502, "+40", 0], [502, 522, "+20", 1]], "m": {"462": "r", "522": "?"}, "l": [480, 500]}], ["eq", "502 + 20 = [?]", 38]]}, {"k": "gk", "p": [["nl", 460, 530, 10, {"j": [[462, 502, "+40", 0], [502, 522, "+20", 0]], "m": {"462": "r", "522": "b"}, "l": [480, 500]}], ["eq", "5{b:2}2 − 60 = 462", 38], ["opt", ["0", "1", "2"], {}]]}]
  },
  "youdo-7": {
-  "goal": "We find: how many pens are left.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Read the story two times.",
-   "Circle 325, 40 and 50.",
-   "Draw a Take away bar. The whole is 325. 40 and 50 go away. The part that is left is the ? box.",
-   "Step 1: take away 40: 325 − 40 = 285.",
-   "Step 2: take away 50 from 285.",
-   "So 285 − 50 = 235. 235 pens are left."
+   "Jump 50 back: 250 − 50 = 200.",
+   "80 − 50 = 30, so 30 more to go.",
+   "200 − 30 = 170.",
+   "So 250 − 50 − 30 = 170."
   ],
-  "why": "Each part that goes away comes off the whole, one at a time.",
+  "why": "2 small jumps are the same as 1 big jump.",
   "say": [
-   "Step 1: 325 − 40 = 285.",
-   "Step 2: 285 − 50 = 235.",
-   "235 pens are left."
+   "The 2 jumps make 80.",
+   "250 − 50 − 30 = 170"
   ],
-  "answer": "235 pens are left.",
-  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"parts": [[40, "40", "r", "x"], [50, "50", "b"], [235, "?", "o", "d"]], "top": "325", "under": [[1, 2, "285"]]}]}, {"k": "eq", "rows": ["325 − 40 = 285"]}], [{"k": "bar", "rows": [{"parts": [[40, "40", "r", "x"], [50, "50", "b"], [235, "?", "o", "d"]], "top": "325", "under": [[1, 2, "285"]]}]}, {"k": "eq", "rows": ["285 − 50 = ?"]}], [{"k": "bar", "rows": [{"parts": [[40, "40", "r", "x"], [50, "50", "b"], [235, "235", "g"]], "top": "325", "under": [[1, 2, "285"]]}]}, {"k": "eq", "rows": ["285 − 50 = 235"]}]],
-  "seePics": [{"k": "gk", "p": ["t", "Find how many pens are left.", "k", 26]}, {"k": "story", "nums": ["325", "40", "50"], "q": "Find how many pens are left."}, {"k": "bar", "rows": [{"parts": [[40, "40", "r"], [50, "50", "b"], [235, "?", "o", "d"]], "top": "325"}]}, {"k": "col", "op": "−", "rows": ["325", "40"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[40, "40", "r"], [50, "50", "b"], [235, "?", "o", "d"]], "top": "325"}]}, {"k": "eq", "rows": ["325 − 40 = ?"]}], [{"k": "bar", "rows": [{"parts": [[40, "40", "r", "x"], [50, "50", "b"], [235, "?", "o", "d"]], "top": "325", "under": [[1, 2, "Step 1"]]}]}, {"k": "eq", "rows": ["_ − 50 = ?"]}], [{"k": "bar", "rows": [{"parts": [[40, "40", "r"], [50, "50", "b"], [235, "?", "o", "d"]], "top": "325"}]}, {"k": "eq", "rows": ["325 − 40 = ?", "_ − 50 = ?"]}]]
+  "answer": "250 − 50 − 30 = 170 · 250 − 40 − 40 = 170 · 250 − 60 − 20 = 170. Turned around, like 30 then 50, is right too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["250 − 50 − ? = 170"]}]], "write": [{"k": "eq", "rows": ["250 − 50 − ? = 170"]}, {"k": "eq", "rows": ["250 − 50 − 30 = 170"]}, {"k": "eq", "rows": ["250 − 50 − 30 = 170"]}, {"k": "eq", "rows": ["250 − 50 − 30 = 170", "250 − 40 − 40 = 170", "250 − 60 − 20 = 170"]}]}
  },
  "exit-1": {
   "goal": "We find: 260 − 90, and which digits changed.",
@@ -473,5 +469,21 @@
   ],
   "answer": "No. 648 − 70 = 578.",
   "ask": "Yousef says 648 − 70 = 641. Is Yousef right? {Yes|*No} // 648 − 70 = [578]"
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "430 − 30 = 400.",
+   "Take away more than 3 tens. Pick 6 tens.",
+   "3 more tens after 400 is 370.",
+   "So 430 − 60 = 370."
+  ],
+  "why": "Past the hundred, the hundreds digit changes.",
+  "say": [
+   "Jump back to 400 first.",
+   "430 − 40 = 390"
+  ],
+  "answer": "430 − 40 = 390 · 430 − 60 = 370 · 430 − 90 = 340. 50, 70 and 80 work too. 430 − 30 is exactly 400.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["430 − ? = ?"]}]], "write": [{"k": "eq", "rows": ["430 − ? = ?"]}, {"k": "eq", "rows": ["430 − ? = ?"]}, {"k": "eq", "rows": ["430 − ? = ?"]}, {"k": "eq", "rows": ["430 − 40 = 390", "430 − 60 = 370", "430 − 90 = 340"]}]}
  }
 }

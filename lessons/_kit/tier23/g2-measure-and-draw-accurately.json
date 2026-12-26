@@ -27,6 +27,8 @@
   "709d1fe7c1": "Smaller: draw a 2 cm line first. Then 5 cm.",
   "c87af5e6da": "Smaller: 20 + 6 first, then 40 + 6.",
   "7e9e31d6f1": "Give the first step: 90 mm = 9 cm is written. Student draws 0 to 9.",
-  "584b53e005": "Smaller: a line from 2 to 4 first. Count the spaces: 2. Then 2 to 8."
+  "584b53e005": "Smaller: a line from 2 to 4 first. Count the spaces: 2. Then 2 to 8.",
+  "9490a69046": "Give the first number. The student finds the rest, then tries a different first number.",
+  "45caf16e7d": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

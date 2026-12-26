@@ -31,6 +31,8 @@
   "4e5cd353f2": "825 up to 834 / round to *830*. / 835 rounds up to 840. | I circle [828], [825] / and [831].",
   "90307cab73": "8,038 does not / *end in 000*. | 7,638 is past 7,500. / It rounds to [8,000]. / Khalid is [not right].",
   "d08360b2a0": "I check the digit / *to the right*. / The rest become zeros. | Nearest 10: [326,480]. / Nearest 100: [326,500]. / Nearest 1,000: [326,000].",
-  "c9cb32a46f": "Nearest 100: / *halfway* is 50. / 86 is after 50. | Nearest 10: 90. / Nearest 100: [100]."
+  "c9cb32a46f": "Nearest 100: / *halfway* is 50. / 86 is after 50. | Nearest 10: 90. / Nearest 100: [100].",
+  "f9ea9a4591": "*Halfway* or more rounds up. | [652]",
+  "a746958115": "Look near the hundreds numbers. | [298] → [300] and [300]"
  }
 }

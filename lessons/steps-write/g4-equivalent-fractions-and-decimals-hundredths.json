@@ -328,19 +328,21 @@
   "answer": "b) 0.07 is 7/100."
  },
  "youdo-7": {
-  "goal": "We find: 4.27 in ones, tenths and hundredths.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Put 4.27 in a place value chart.",
-   "The digit before the decimal point is the ones.",
-   "Then tenths, then hundredths.",
-   "So 4.27 is 4 ones, 2 tenths and 7 hundredths."
+   "Shade 4 full columns. That is 40 squares.",
+   "Shade 3 more squares: 43 squares.",
+   "43 out of 100 squares is 43 hundredths.",
+   "So the decimal is 0.43."
   ],
-  "why": "4.27 = 4 + 0.2 + 0.07.",
+  "why": "Each column is 1 tenth. Each small square is 1 hundredth.",
   "say": [
-   "Ones, then the point.",
-   "Then tenths and hundredths."
+   "1 full column is 10 hundredths,",
+   "or 1 tenth.",
+   "43/100 = 0.43"
   ],
-  "answer": "4.27 is 4 ones, 2 tenths and 7 hundredths."
+  "answer": "43/100 = 0.43. 13, 23, 33 and more, up to 93 hundredths.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/100 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?/100 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["43/100 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["43/100 = ?"]}], [{"k": "own", "marks": [["fill", 155.0, 3.0, 33.0, 33.0, "b"], ["fill", 155.0, 36.0, 33.0, 33.0, "b"], ["fill", 155.0, 69.0, 33.0, 33.0, "b"], ["fill", 155.0, 102.0, 33.0, 33.0, "b"], ["fill", 155.0, 135.0, 33.0, 33.0, "b"], ["fill", 155.0, 168.0, 33.0, 33.0, "b"], ["fill", 155.0, 201.0, 33.0, 33.0, "b"], ["fill", 155.0, 234.0, 33.0, 33.0, "b"], ["fill", 155.0, 267.0, 33.0, 33.0, "b"], ["fill", 155.0, 300.0, 33.0, 33.0, "b"], ["fill", 188.0, 3.0, 33.0, 33.0, "b"], ["fill", 188.0, 36.0, 33.0, 33.0, "b"], ["fill", 188.0, 69.0, 33.0, 33.0, "b"], ["fill", 188.0, 102.0, 33.0, 33.0, "b"], ["fill", 188.0, 135.0, 33.0, 33.0, "b"], ["fill", 188.0, 168.0, 33.0, 33.0, "b"], ["fill", 188.0, 201.0, 33.0, 33.0, "b"], ["fill", 188.0, 234.0, 33.0, 33.0, "b"], ["fill", 188.0, 267.0, 33.0, 33.0, "b"], ["fill", 188.0, 300.0, 33.0, 33.0, "b"], ["fill", 221.0, 3.0, 33.0, 33.0, "b"], ["fill", 221.0, 36.0, 33.0, 33.0, "b"], ["fill", 221.0, 69.0, 33.0, 33.0, "b"], ["fill", 221.0, 102.0, 33.0, 33.0, "b"], ["fill", 221.0, 135.0, 33.0, 33.0, "b"], ["fill", 221.0, 168.0, 33.0, 33.0, "b"], ["fill", 221.0, 201.0, 33.0, 33.0, "b"], ["fill", 221.0, 234.0, 33.0, 33.0, "b"], ["fill", 221.0, 267.0, 33.0, 33.0, "b"], ["fill", 221.0, 300.0, 33.0, 33.0, "b"], ["fill", 254.0, 3.0, 33.0, 33.0, "b"], ["fill", 254.0, 36.0, 33.0, 33.0, "b"], ["fill", 254.0, 69.0, 33.0, 33.0, "b"], ["fill", 254.0, 102.0, 33.0, 33.0, "b"], ["fill", 254.0, 135.0, 33.0, 33.0, "b"], ["fill", 254.0, 168.0, 33.0, 33.0, "b"], ["fill", 254.0, 201.0, 33.0, 33.0, "b"], ["fill", 254.0, 234.0, 33.0, 33.0, "b"], ["fill", 254.0, 267.0, 33.0, 33.0, "b"], ["fill", 254.0, 300.0, 33.0, 33.0, "b"], ["fill", 287.0, 3.0, 33.0, 33.0, "b"], ["fill", 287.0, 36.0, 33.0, 33.0, "b"], ["fill", 287.0, 69.0, 33.0, 33.0, "b"]]}, {"k": "eq", "rows": ["43/100 = 0.43"]}]]}
  },
  "exit-1": {
   "goal": "We find: 2 55/100 as a decimal.",
@@ -485,5 +487,22 @@
   ],
   "answer": "True. 70/100 = 0.70 = 0.7.",
   "ask": "True or false? 70/100 = 0.70 = 0.7 {*True|False}"
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick the cards 4 and 7.",
+   "0.47 is 4 tenths and 7 hundredths.",
+   "That is 47 hundredths.",
+   "So 0.47 = 47 hundredths."
+  ],
+  "why": "1 tenth is 10 hundredths.",
+  "say": [
+   "The denominator is 100,",
+   "so we read hundredths.",
+   "0.47 = 47/100"
+  ],
+  "answer": "0.47 = 47/100 · 0.07 = 7/100 · 0.70 = 70/100. Also 0.74, 0.40 and 0.04. There are 6 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["0.47 = ?/100"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["0.47 = ?/100"]}], [{"k": "own"}, {"k": "eq", "rows": ["0.47 = ?/100"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["0.47 = 47/100", "0.07 = 7/100", "0.70 = 70/100"]}]]}
  }
 }

@@ -28,6 +28,8 @@
   "3ed68ba020": "I compare in the *same unit*. / 1 foot is 12 inches. | 4 feet = [48] inches. / [48] is [less] than 50. / 4 feet [<] 50 inches.",
   "f53800f6cf": "I change to the *same unit* / first: feet. | 7 × 3 = [21] feet. / [21] − 5 = [16]. / [16] feet are left.",
   "d9ecdc0053": "1 mile is *1,760 yards*. / How many 440s / are in 1,760? | 440, 880, 1,320, 1,760. / 1,760 ÷ 440 = [4]. / [4] laps make 1 mile.",
-  "39d1ae6571": "1 foot is *12 inches*. / Big to small: multiply. | 5 × 12 = [60]. / 5 feet = [60] inches."
+  "39d1ae6571": "1 foot is *12 inches*. / Big to small: multiply. | 5 × 12 = [60]. / 5 feet = [60] inches.",
+  "87c5a6d266": "1 *yard* is 3 feet. / 1 foot is 12 inches. | [2] yards = [6] feet / = [72] inches",
+  "4c798eb947": "Change 2 *yards* / and 7 feet to inches. | 2 yards < [74] / inches < 7 feet"
  }
 }

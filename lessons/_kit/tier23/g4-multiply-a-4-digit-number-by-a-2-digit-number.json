@@ -26,6 +26,8 @@
   "125fa2fd26": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "1a9e09fb3f": "Pair it: 5,402 × 2 and 5,402 × 20. Ask, which one is the tens line?",
   "d01fb356d9": "Choice of 2: show only a) and c). Ask, is the 3 in 34 worth 3 or 30?",
-  "3d29a8a351": "Partly done: line 1, 3,142, is written. Student writes the 0, does × 2 tens, then adds."
+  "3d29a8a351": "Partly done: line 1, 3,142, is written. Student writes the 0, does × 2 tens, then adds.",
+  "18e4ba194b": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "b44a9575f4": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

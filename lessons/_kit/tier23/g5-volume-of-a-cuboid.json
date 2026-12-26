@@ -25,6 +25,8 @@
   "dc92482b83": "Give the first step: 1 layer of 4 by 3 = 12 is given. Student finds how many 12s make 48.",
   "dca818c983": "Pattern first: count in 18s, 18, 36, 54, 72. Ask, how many 18s make 72?",
   "57b60716e0": "Give the first step: the water is 10 by 6 by 4 is written. Student multiplies.",
-  "ca00e5d6f7": "Give the first step: 5 × 3 = 15 is written. Student does 15 × 4."
+  "ca00e5d6f7": "Give the first step: 5 × 3 = 15 is written. Student does 15 × 4.",
+  "141ce95e62": "Do 1 way together. Then the student makes a different one.",
+  "709f896698": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

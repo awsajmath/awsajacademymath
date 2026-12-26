@@ -216,20 +216,21 @@
   "answer": "9 × 10 = 90."
  },
  "youdo-7": {
-  "goal": "We find: how many pens altogether? Ali has 3 bags of 10. Sara has 2 bags of 10.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Ali: 3 bags of 10. 3 × 10 = 30.",
-   "Sara: 2 bags of 10. 2 × 10 = 20.",
-   "Add: 30 + 20 = 50.",
-   "So there are 50 pens altogether."
+   "Count in 10s to 60: 6 bags.",
+   "Break apart 6: 4 and 2.",
+   "4 × 10 = 40 and 2 × 10 = 20. 40 + 20 = 60.",
+   "So Ali has 4 bags and Sara has 2 bags."
   ],
-  "why": "3 bags and 2 bags are 5 bags of 10: 50.",
+  "why": "6 groups of 10 make 60.",
   "say": [
-   "3 × 10 = 30.",
-   "2 × 10 = 20.",
-   "30 + 20 = 50 pens."
+   "Count in 10s to 60.",
+   "That is all the bags.",
+   "Ali 4 bags · Sara 2 bags"
   ],
-  "answer": "30 + 20 = 50. There are 50 pens altogether."
+  "answer": "Ali 4 bags · Sara 2 bags · Ali 3 bags · Sara 3 bags. Any 2 numbers that make 6 bags are right.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Ali ? bags · Sara ? bags"]}]], "write": [{"k": "eq", "rows": ["Ali ? bags · Sara ? bags"]}, {"k": "eq", "rows": ["Ali 4 bags · Sara 2 bags"]}, {"k": "eq", "rows": ["Ali 4 bags · Sara 2 bags"]}, {"k": "eq", "rows": ["Ali 4 bags · Sara 2 bags", "Ali 3 bags · Sara 3 bags"]}]}
  },
  "warm-1": {
   "goal": "We find: double 7.",
@@ -385,43 +386,20 @@
   "keep": [{"k": "bar", "rows": [{"lab": "Omar", "parts": [[3, "3", "r"]]}, {"lab": "Aunt", "n": [10, 3, "3", "b"], "top": "?"}]}, {"k": "gk", "p": [["grp", 3, 10, {"k": "box", "t": "10"}], ["eq", "3 × 10 = ?", 38]]}, {"k": "gk", "p": [["nl", 0, 30, 10, {"j": [[0, 10, "+10", 0], [10, 20, "+10", 0], [20, 30, "+10", 0]], "m": {}, "l": 10}]]}, [{"k": "gk", "p": [["nl", 0, 30, 10, {"j": [[0, 10, "+10", 0], [10, 20, "+10", 0], [20, 30, "+10", 0]], "m": {"30": "b"}, "l": 10}]]}, {"k": "gk", "p": [["eq", "3 × 10 = {b:30} years old", 36]]}]]
  },
  "youdo-6": {
-  "goal": "We find: the numbers in the 10 times-table.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "10, 20 and 30 end in 0.",
-   "Top row: 35 ends in 5. 40 and 70 end in 0.",
-   "Next row: 15 ends in 5. 100 ends in 0. 64 ends in 4.",
-   "So circle 40, 70 and 100. They end in 0."
+   "4 × 10 = 40. That is too small.",
+   "5 × 10 = 50, 6 × 10 = 60 and 7 × 10 = 70.",
+   "8 × 10 = 80. That is too big.",
+   "So the facts are 5 × 10, 6 × 10 and 7 × 10."
   ],
-  "why": "A number in the 10 times-table is all tens. It has 0 ones.",
+  "why": "Each new group of 10 makes the answer 10 more.",
   "say": [
-   "Look at the ones digit.",
-   "It must be 0.",
-   "I circle 40, 70 and 100."
+   "Count in 10s.",
+   "Start after 40.",
+   "5 × 10 = 50"
   ],
-  "answer": "40, 70 and 100 are in the 10 times-table.",
-  "pic": {
-   "fp": "1y0ci9y",
-   "make": [
-    ["Put a counter on 10, 20 and 30 on a hundred square.", {"k": "sq100", "nums": true, "ring": [10, 20, 30]}],
-    ["Look at the ones digits. What are they?", {"k": "cards", "items": ["10", "20", "30"]}],
-    ["The ones digit is always 0.", {"k": "cards", "items": [["10", "1 ten, 0 ones"], ["20", "2 tens, 0 ones"], ["30", "3 tens, 0 ones"]]}],
-    ["Build 35. Are there ones left over?", {"k": "gk", "p": [["b10", 0, 3, 5, {"lab": "35"}]]}],
-    ["Build 40. Are there ones left over?", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "40"}]]}]
-   ],
-   "see": [
-    ["Read the 6 numbers.", {"k": "own"}],
-    ["Count in 10s: 10, 20, 30. What is the ones digit?", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["10,  20,  30", "ones digit: ?"]}]],
-    ["The ones digit is 0.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["10,  20,  30", "ones digit: 0"]}]],
-    ["Look at the top row. Read each ones digit.", {"k": "own", "marks": [["line", 50.6, 63, 68.6, 63, "r"], ["line", 177.9, 63, 195.9, 63, "r"], ["line", 305.1, 63, 323.1, 63, "r"]]}],
-    ["Look at the next row. Read each ones digit.", {"k": "own", "marks": [["line", 50.6, 125, 68.6, 125, "r"], ["line", 188, 125, 206, 125, "r"], ["line", 305.1, 125, 323.1, 125, "r"]], "crop": [0, 0, 354, 134]}],
-    ["So circle each number that ends in 0.", {"k": "own"}]
-   ],
-   "w": [
-    2,
-    3,
-    4,
-    5
-   ]
-  }
+  "answer": "5 × 10 = 50 · 6 × 10 = 60 · 7 × 10 = 70. There are only 3 facts.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 10 = ?"]}]], "write": [{"k": "eq", "rows": ["? × 10 = ?"]}, {"k": "eq", "rows": ["5 × 10 = 50"]}, {"k": "eq", "rows": ["5 × 10 = 50"]}, {"k": "eq", "rows": ["5 × 10 = 50", "6 × 10 = 60", "7 × 10 = 70"]}]}
  }
 }

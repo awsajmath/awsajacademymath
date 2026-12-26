@@ -531,5 +531,39 @@
     4
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick 5 children.",
+   "2 each is 10 cakes. 3 each is 15 cakes.",
+   "Pick 12 cakes. 12 ÷ 5 is 12 fifths.",
+   "So each child gets 2 and 2 fifths cakes."
+  ],
+  "why": "The cakes that are left are cut into equal parts.",
+  "say": [
+   "Pick the children.",
+   "Then give each child 2 cakes.",
+   "12 ÷ 5 = 2 2/5"
+  ],
+  "answer": "12 ÷ 5 = 2 2/5 · 7 ÷ 3 = 2 1/3 · 11 ÷ 4 = 2 3/4. The boxes are cakes ÷ children = cakes for each child.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 5 = ? ?/5"]}]], "write": [{"k": "eq", "rows": ["? ÷ 5 = ? ?/5"]}, {"k": "eq", "rows": ["? ÷ 5 = 2 2/5"]}, {"k": "eq", "rows": ["12 ÷ 5 = 2 2/5"]}, {"k": "eq", "rows": ["12 ÷ 5 = 2 2/5", "7 ÷ 3 = 2 1/3", "11 ÷ 4 = 2 3/4"]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick 1 ÷ 4. As a fraction it is 1 fourth.",
+   "Exchange 1 one for 10 tenths: 10 ÷ 4 = 2, with 2 left.",
+   "Exchange 2 tenths for 20 hundredths: 20 ÷ 4 = 5.",
+   "So 1 ÷ 4 = 0.25."
+  ],
+  "why": "A fraction is a division.",
+  "say": [
+   "The top number is less",
+   "than half of the bottom.",
+   "1/4 = 1 ÷ 4 = 0.25"
+  ],
+  "answer": "1/4 = 1 ÷ 4 = 0.25 · 2/5 = 2 ÷ 5 = 0.4 · 3/8 = 3 ÷ 8 = 0.375. Also 1 fifth, 1 eighth and 2 eighths.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/4 = 1 ÷ 4 = ?"]}]], "write": [{"k": "eq", "rows": ["1/4 = 1 ÷ 4 = ?"]}, {"k": "eq", "rows": ["1/4 = 1 ÷ 4 = ?"]}, {"k": "eq", "rows": ["1/4 = 1 ÷ 4 = ?"]}, {"k": "eq", "rows": ["1/4 = 1 ÷ 4 = 0.25", "2/5 = 2 ÷ 5 = 0.4", "3/8 = 3 ÷ 8 = 0.375"]}]}
  }
 }

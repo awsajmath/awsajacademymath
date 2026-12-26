@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "Find both areas, then subtract.",
-   "ask": "Which flag is greater, and by how much?",
+   "say": "Base × height gives the area.",
+   "ask": "If the height is 4 cm, what is the base?",
    "look_for": {
-    "right": "Parallelogram: 8 × 5 = 40 cm². Square: 6 × 6 = 36 cm². The parallelogram flag is 4 cm² greater.",
-    "mistake": "Writes 8 × 6 = 48 for the flag: uses the square's 6 cm as the height."
+    "right": "6 cm × 4 cm = 24 cm² · 7 cm × 5 cm = 35 cm² · 8 cm × 6 cm = 48 cm². Base 5 is too small: 15. Base 9 is too big: 63.",
+    "mistake": "Uses 2 numbers with area 20 to 50 that are not 2 apart."
    }
   }
  ]

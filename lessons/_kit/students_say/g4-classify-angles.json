@@ -24,6 +24,7 @@
   "53fa4e1b4d": "I compare each corner / with a *right angle*. | A is [right]. B is [obtuse]. / C is [acute]. D is [right].",
   "c2f77a0a2a": "*Obtuse* is / between 90° and 180°. | 85° is [acute]. 190° is [reflex]. / I circle [105°].",
   "30879f9198": "3° less is 90°, / so it is *3° more* than 90°. | 90° + 3° = [93°]. / It is [obtuse].",
-  "80a4d8ffaf": "Line length does not / change the *angle*. | Both angles are [130°]. / Both are [obtuse]. / It is [false]."
+  "80a4d8ffaf": "Line length does not / change the *angle*. | Both angles are [130°]. / Both are [obtuse]. / It is [false].",
+  "4a1e9dce58": "Acute is less than 90°. / Reflex is more than 180°. | acute [25]° obtuse [125]° reflex [215]°"
  }
 }

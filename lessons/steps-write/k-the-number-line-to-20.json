@@ -331,36 +331,21 @@
   "answer": "The arrow points to 14."
  },
  "youdo-6": {
-  "goal": "We find: the start and the end.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Read 11 and 12. Each mark is 1 more.",
-   "Count back to the start: 10, 9, 8 ...",
-   "Count on to the end: 13, 14, 15, 16 ...",
-   "So the start is 7. The end is 17."
+   "Start at 15.",
+   "Count on: 16, 17, 18, 19.",
+   "The next number is 20. Stop.",
+   "So the number is 16, 17, 18 or 19."
   ],
-  "why": "Each mark is 1 more, so we count back and count on.",
+  "why": "After means more. Before means less.",
   "say": [
-   "Count back to the start.",
-   "Count on to the end."
+   "Count on from 15.",
+   "Stop before 20.",
+   "16, 17, 18, 19"
   ],
-  "answer": "The start is 7. The end is 17.",
-  "pic": {
-   "fp": "mnursi",
-   "make": [
-    ["Put cards 11 and 12 on the floor line.", {"k": "line", "lo": 7, "hi": 17, "step": 1, "lab": [11, 12]}],
-    ["Stand on 11. Step back: 10, 9 ... What is the start?", {"k": "line", "lo": 7, "hi": 17, "step": 1, "lab": [9, 10, 11, 12], "pts": [[11]], "jumps": [[11, 10], [10, 9]], "ask": [7]}],
-    ["Stand on 12. Step on: 13, 14 ... What is the end?", {"k": "line", "lo": 7, "hi": 17, "step": 1, "lab": [11, 12, 13, 14], "pts": [[12]], "jumps": [[12, 13], [13, 14]], "ask": [17]}]
-   ],
-   "see": [
-    ["Look at 11 and 12. Each mark is 1 more.", {"k": "own", "crop": [-4, -44, 608, 136], "marks": [["path", "M249.8,6 Q273.4,-26 297.0,6 M297.0,6 l-11,-4 M297.0,6 l0,-12", "g"], ["t", 273.4, -24, "1 more", "g", 16]]}],
-    ["Go back 1 mark from 11. What number?", {"k": "own", "crop": [-4, -44, 608, 136], "marks": [["path", "M243.8,6 Q220.2,-26 196.6,6 M196.6,6 l11,-4 M196.6,6 l0,-12", "g"], ["t", 220.2, -24, "1 less", "g", 16], ["t", 193.6, 62, "?", "b", 26]]}],
-    ["It is 10. Keep going back to the box.", {"k": "own", "crop": [-4, -44, 608, 136], "marks": [["path", "M243.8,6 Q220.2,-26 196.6,6 M196.6,6 l11,-4 M196.6,6 l0,-12", "g"], ["path", "M190.6,6 Q167.0,-26 143.4,6 M143.4,6 l11,-4 M143.4,6 l0,-12", "g"], ["path", "M137.4,6 Q113.80000000000001,-26 90.2,6 M90.2,6 l11,-4 M90.2,6 l0,-12", "g"], ["path", "M84.2,6 Q60.6,-26 37.0,6 M37.0,6 l11,-4 M37.0,6 l0,-12", "g"], ["t", 193.6, 62, "10", "g", 24], ["t", 34.0, 61, "?", "b", 26]]}],
-    ["Go on 1 mark from 12. What number?", {"k": "own", "crop": [-4, -44, 608, 136], "marks": [["t", 193.6, 62, "10", "g", 24], ["path", "M303.0,6 Q326.6,-26 350.2,6 M350.2,6 l-11,-4 M350.2,6 l0,-12", "g"], ["t", 326.6, -24, "1 more", "g", 16], ["t", 353.2, 62, "?", "b", 26]]}],
-    ["It is 13. Keep going on to the box.", {"k": "own", "crop": [-4, -44, 608, 136], "marks": [["t", 193.6, 62, "10", "g", 24], ["t", 353.2, 62, "13", "g", 24], ["path", "M303.0,6 Q326.6,-26 350.2,6 M350.2,6 l-11,-4 M350.2,6 l0,-12", "g"], ["path", "M356.2,6 Q379.79999999999995,-26 403.4,6 M403.4,6 l-11,-4 M403.4,6 l0,-12", "g"], ["path", "M409.4,6 Q433.0,-26 456.6,6 M456.6,6 l-11,-4 M456.6,6 l0,-12", "g"], ["path", "M462.6,6 Q486.2,-26 509.79999999999995,6 M509.79999999999995,6 l-11,-4 M509.79999999999995,6 l0,-12", "g"], ["path", "M515.8,6 Q539.4,-26 563.0,6 M563.0,6 l-11,-4 M563.0,6 l0,-12", "g"], ["t", 566.0, 61, "?", "b", 26]]}],
-    ["So write the start and the end.", {"k": "own", "crop": [-4, -44, 608, 136], "marks": [["t", 193.6, 62, "10", "g", 24], ["t", 353.2, 62, "13", "g", 24], ["t", 34.0, 61, "?", "b", 26], ["t", 566.0, 61, "?", "b", 26]]}]
-   ]
-  },
-  "fill": ["7", "17"]
+  "answer": "16, 17, 18, 19. 16, 17, 18 and 19. Any order is right.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, ?, ?, ?"]}]], "write": [{"k": "eq", "rows": ["?, ?, ?, ?"]}, {"k": "eq", "rows": ["16, 17, 18, 19"]}, {"k": "eq", "rows": ["16, 17, 18, 19"]}, {"k": "eq", "rows": ["16, 17, 18, 19"]}]}
  },
  "warm-0": {
   "goal": "We find: how many stars?",
@@ -439,5 +424,22 @@
   ],
   "answer": "No. The start is 8.",
   "pic": {"fp": "1yjttwi", "make": [["Put cards 11 and 12 on the floor line.", {"k": "line", "lo": 8, "hi": 18, "step": 1, "lab": [11, 12]}], ["Stand on 11. Step back 1. What number?", {"k": "line", "lo": 8, "hi": 18, "step": 1, "lab": [11, 12], "pts": [[11]], "jumps": [[11, 10, "1 less"]], "ask": [10]}], ["It is 10. Step back to the first mark. What number?", {"k": "line", "lo": 8, "hi": 18, "step": 1, "lab": [10, 11, 12], "pts": [[11]], "jumps": [[11, 10], [10, 9], [9, 8]], "ask": [8]}]], "see": [["Look at 11 and 12. Each mark is 1 more.", {"k": "own", "crop": [-4, -44, 608, 130], "marks": [["path", "M196.6,6 Q220.2,-26 243.8,6 M243.8,6 l-11,-4 M243.8,6 l0,-12", "g"], ["t", 220.2, -24, "1 more", "g", 16]]}], ["Go back 1 mark from 11. What number?", {"k": "own", "crop": [-4, -44, 608, 130], "marks": [["path", "M190.6,6 Q167.0,-26 143.4,6 M143.4,6 l11,-4 M143.4,6 l0,-12", "g"], ["t", 167.0, -24, "1 less", "g", 16], ["t", 140.4, 62, "?", "b", 26]]}], ["It is 10. Go back 1 more mark. What number?", {"k": "own", "crop": [-4, -44, 608, 130], "marks": [["path", "M190.6,6 Q167.0,-26 143.4,6 M143.4,6 l11,-4 M143.4,6 l0,-12", "g"], ["t", 167.0, -24, "1 less", "g", 16], ["t", 140.4, 62, "10", "g", 24], ["path", "M137.4,6 Q113.80000000000001,-26 90.2,6 M90.2,6 l11,-4 M90.2,6 l0,-12", "g"], ["t", 113.80000000000001, -24, "1 less", "g", 16], ["t", 87.2, 62, "?", "b", 26]]}], ["It is 9. Is this the first mark?", {"k": "own", "crop": [-4, -44, 608, 130], "marks": [["t", 140.4, 62, "10", "g", 24], ["t", 87.2, 62, "9", "g", 24], ["path", "M67.2,4 h40 v74 h-40 Z", "b"]]}], ["So find the start. Is it 9? Circle Yes or No.", [{"k": "own", "crop": [-4, -44, 608, 130], "h": 150, "marks": [["t", 140.4, 62, "10", "g", 24], ["t", 87.2, 62, "9", "g", 24], ["path", "M84.2,6 Q60.6,-26 37.0,6 M37.0,6 l11,-4 M37.0,6 l0,-12", "g"], ["t", 60.6, -24, "1 less", "g", 16], ["t", 34.0, 62, "?", "b", 26]]}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]], "first": true, "write": [{"k": "own", "crop": [-4, -44, 608, 130], "marks": [["path", "M196.6,6 Q220.2,-26 243.8,6 M243.8,6 l-11,-4 M243.8,6 l0,-12", "g"], ["t", 220.2, -24, "1 more", "g", 16]]}, {"k": "own", "crop": [-4, -44, 608, 130], "marks": [["path", "M190.6,6 Q167.0,-26 143.4,6 M143.4,6 l11,-4 M143.4,6 l0,-12", "g"], ["t", 167.0, -24, "1 less", "g", 16], ["t", 140.4, 62, "10", "g", 24]]}, {"k": "own", "crop": [-4, -44, 608, 130], "marks": [["path", "M190.6,6 Q167.0,-26 143.4,6 M143.4,6 l11,-4 M143.4,6 l0,-12", "g"], ["t", 167.0, -24, "1 less", "g", 16], ["t", 140.4, 62, "10", "g", 24], ["path", "M137.4,6 Q113.80000000000001,-26 90.2,6 M90.2,6 l11,-4 M90.2,6 l0,-12", "g"], ["t", 113.80000000000001, -24, "1 less", "g", 16], ["t", 87.2, 62, "9", "g", 24], ["path", "M84.2,6 Q60.6,-26 37.0,6 M37.0,6 l11,-4 M37.0,6 l0,-12", "g"], ["t", 60.6, -24, "1 less", "g", 16], ["t", 34, 62, "?", "b", 26]]}, [{"k": "own", "h": 150, "crop": [-4, -44, 608, 130], "marks": [["path", "M190.6,6 Q167.0,-26 143.4,6 M143.4,6 l11,-4 M143.4,6 l0,-12", "g"], ["t", 167.0, -24, "1 less", "g", 16], ["t", 140.4, 62, "10", "g", 24], ["path", "M137.4,6 Q113.80000000000001,-26 90.2,6 M90.2,6 l11,-4 M90.2,6 l0,-12", "g"], ["t", 113.80000000000001, -24, "1 less", "g", 16], ["t", 87.2, 62, "9", "g", 24], ["path", "M84.2,6 Q60.6,-26 37.0,6 M37.0,6 l11,-4 M37.0,6 l0,-12", "g"], ["t", 60.6, -24, "1 less", "g", 16], ["t", 34, 62, "8", "b", 26]]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]]]]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Put 12 in the third box.",
+   "Count back: 11, 10.",
+   "Count on: 13.",
+   "So the line is 10, 11, 12, 13."
+  ],
+  "why": "Each step on the line is 1 more.",
+  "say": [
+   "Put 12 in any box.",
+   "Count on and back.",
+   "10, 11, 12, 13"
+  ],
+  "answer": "10, 11, 12, 13 · 12, 13, 14, 15. It can start at 9, 10, 11 or 12.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, ?, 12, ?"]}]], "write": [{"k": "eq", "rows": ["?, ?, 12, ?"]}, {"k": "eq", "rows": ["10, 11, 12, ?"]}, {"k": "eq", "rows": ["10, 11, 12, 13"]}, {"k": "eq", "rows": ["10, 11, 12, 13", "12, 13, 14, 15"]}]}
  }
 }

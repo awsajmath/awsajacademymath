@@ -194,22 +194,21 @@
   "answer": "There are 11 frogs."
  },
  "youdo-5": {
-  "goal": "We find: the number after 15. Then the number before 20.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "After is the next number. 15, then 16.",
-   "14 is before 15. 51 is not next to 15.",
-   "Before is just behind. Count: 18, 19, 20.",
-   "21 is after 20. 2 is not next to 20.",
-   "So after 15 is 16. Before 20 is 19."
+   "Write 15 in box 3.",
+   "Count back: after 15 comes 14.",
+   "Boxes 1 and 2 are 17 and 16.",
+   "So the track is 17, 16, 15, 14."
   ],
-  "why": "16 comes right after 15. 19 comes right before 20.",
+  "why": "Counting back is 1 less each time.",
   "say": [
-   "After is the next number.",
-   "Before is just behind.",
-   "After 15 is 16.",
-   "Before 20 is 19."
+   "Put 15 in any box.",
+   "Then fill the track.",
+   "17, 16, 15, 14"
   ],
-  "answer": "After 15 is 16. Before 20 is 19."
+  "answer": "17, 16, 15, 14 · 15, 14, 13, 12. 18 to 15, and 16 to 13, also work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, ?, 15, ?"]}]], "write": [{"k": "eq", "rows": ["?, ?, 15, ?"]}, {"k": "eq", "rows": ["?, ?, 15, 14"]}, {"k": "eq", "rows": ["17, 16, 15, 14"]}, {"k": "eq", "rows": ["17, 16, 15, 14", "15, 14, 13, 12"]}]}
  },
  "youdo-6": {
   "goal": "We find: all the numbers Noor says. Noor counts back from 16 to 10.",
@@ -356,5 +355,22 @@
   "answer": "The missing number is 16.",
   "pic": {"fp": "rnhpyu", "first": true, "make": [["Put out Amir's number cards.", {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "17", "18"], {"per": 7}]]}], ["Count from 12. Say each number. Stop when 1 is missing.", "="], ["Make a space where the number is missing.", {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "?", "17", "18"], {"per": 7}]]}]], "see": [["Read Amir's numbers. Amir says 15, then 17.", {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "17", "18"], {"now": [3, 4], "per": 7}]]}], ["Look at the empty box. It is after 15 and before 17.", {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "?", "17", "18"], {"per": 7}]]}], ["Say the numbers in order. Which number goes in the box?", "="], ["So circle the missing number.", {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "?", "17", "18"], {"per": 7}], ["opt", ["19", "11", ["16", ""]], {"per": 3}]]}]], "write": [{"k": "gk", "p": [["trk", ["12", "13", "14", "15", "17", "18"], {"per": 7}]]}, {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "?", "17", "18"], {"per": 7}]]}, {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "?", "17", "18"], {"per": 7}], ["opt", ["19", "11", ["16", ""]], {"per": 3}]]}, {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "16", "17", "18"], {"now": 4, "per": 7}], ["opt", ["19", "11", ["16", "now"]], {"per": 3}]]}]},
   "ask": "Amir counts: 12, 13, 14, 15, 17, 18. What number is missing? Circle it. // {19|11|*16}"
+ },
+ "youdo-8": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Fill 1 ten frame: 10.",
+   "Draw 3 more dots.",
+   "Count on: 11, 12, 13.",
+   "So 10 and 3 more is 13."
+  ],
+  "why": "We know the full frame has 10, so we count on.",
+  "say": [
+   "Fill 1 ten frame.",
+   "Start to count at 10.",
+   "10 and 3 more is 13."
+  ],
+  "answer": "10 and 3 more is 13. Any number from 11 to 20 is right.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["10 and ? more is ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["10 and ? more is ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["10 and 3 more is ?."]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M16.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M16.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M76.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M136.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M196.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M256.4 94a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "r"], ["paint", "M340.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M400.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"], ["paint", "M460.4 34a21.6 21.6 0 1 0 43.2 0a21.6 21.6 0 1 0 -43.2 0z", "y"]]}, {"k": "eq", "rows": ["10 and 3 more is 13."]}]]}
  }
 }

@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Use the percent bar on your own.",
-   "ask": "How many 10% parts make 20%?",
+   "say": "Pick a percent. Draw the bar. Then find 100%.",
+   "ask": "If 10% is 12, what is 100%?",
    "look_for": {
-    "right": "QR 12",
-    "mistake": "Writes 6: stops at one part."
+    "right": "10% of 120 = 12 · 20% of 60 = 12 · 25% of 48 = 12. Also 30% of 40, 40% of 30 or 50% of 24.",
+    "mistake": "Writes 10% of 12."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Let's check your answers.",
    "ask": "What did you find first for 70% of 120?",
    "look_for": {
-    "right": "1: 9 · 2: 45 · 3: QR 12",
+    "right": "1: 9 · 2: 45 · 3: 10% of 120 = 12 · 20% of 60 = 12 · 25% of 48 = 12. Also 30% of 40, 40% of 30 or 50% of 24.",
     "mistake": "Writes 12 for 70% of 120: stops at 10%."
    }
   },
@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "Use the percent bar on your own.",
-   "ask": "What is 40 ÷ 4?",
+   "say": "Find 10% first. Then use it.",
+   "ask": "What is 10% of 80?",
    "look_for": {
-    "right": "30",
-    "mistake": "Writes 4: finds 10%, not 25%."
+    "right": "20% of QR 80 = QR 16 · 25% of QR 80 = QR 20 · 30% of QR 80 = QR 24. 10% is only QR 8. 40% is QR 32.",
+    "mistake": "Thinks 20% off means QR 20 off."
    }
   },
   {

@@ -344,22 +344,22 @@
   "answer": "The missing parts are 6,000,000 and 300."
  },
  "youdo-8": {
-  "goal": "We find: 7,305,062 in parts by place.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Write 7,305,062 in a place value chart.",
-   "7 millions is 7,000,000. 3 hundred thousands is 300,000.",
-   "5 thousands is 5,000. 6 tens is 60.",
-   "2 ones is 2.",
-   "The ten thousands and hundreds digits are 0: they get no part.",
-   "So 7,305,062 = 7,000,000 + 300,000 + 5,000 + 60 + 2."
+   "Pick 70,000, 400 and 6.",
+   "Put 5 in millions, 7 in ten thousands, 4 in hundreds and 6 in ones.",
+   "Put 0 in the 3 empty columns.",
+   "So the number is 5,070,406."
   ],
-  "why": "Each digit is worth its place, so the parts add up to 7,305,062.",
+  "why": "Zeros hold the empty places.",
   "say": [
-   "Find each digit.",
-   "Say what it is worth.",
-   "Add the parts to check."
+   "Each card goes in its own column.",
+   "Empty columns get 0.",
+   "5,000,000 + 70,000 + 400 + 6",
+   "= 5,070,406"
   ],
-  "answer": "7,305,062 = 7,000,000 + 300,000 + 5,000 + 60 + 2."
+  "answer": "5,000,000 + 70,000 + 400 + 6 = 5,070,406 · 5,000,000 + 200,000 + 3,000 + 400 = 5,203,400. There are 10 ways. Every number has 3 zeros.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? + 70,000 + 400 + 6 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? + 70,000 + 400 + 6 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? + 70,000 + 400 + 6 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? + 70,000 + 400 + 6 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["5,000,000 + 70,000 + 400 + 6 = 5,070,406", "5,000,000 + 200,000 + 3,000 + 400 = 5,203,400"]}]]}
  },
  "youdo-9": {
   "boxes": ["hundred thousands", "ten thousands"],
@@ -496,5 +496,22 @@
     ["So circle the fraction with the same shaded length as 1 half.", [{"k": "frac", "items": [[1, 2, "1/2"], [2, 4, "2/4"], [2, 3, "2/3"], [3, 4, "3/4"]]}, {"k": "cards", "items": ["2 fourths", "2 thirds", "3 fourths"]}]]
    ]
   }
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Choose 3 for the millions.",
+   "The digits add to 5, so 2 more is left.",
+   "Put 2 in the ones. Put 0 in all the other columns.",
+   "So 3,000,002 works: 3 + 2 = 5."
+  ],
+  "why": "Zeros keep each digit in its place.",
+  "say": [
+   "The number has 7 digits.",
+   "Many can be 0.",
+   "3,000,002"
+  ],
+  "answer": "3,000,002 · 4,010,000 · 3,100,100. The first digit is 3, 4 or 5. Many digits are 0.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["3,000,002", "4,010,000", "3,100,100"]}]}
  }
 }

@@ -417,5 +417,21 @@
    ]
   },
   "note": "Any true plan is right. The child says \"Tomorrow I will ___.\" while pointing at the drawing."
+ },
+ "youdo-4": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Color Tuesday. That is today.",
+   "Go back 1 day.",
+   "It is Monday. Circle it.",
+   "So yesterday was Monday."
+  ],
+  "why": "Yesterday is always 1 day back.",
+  "say": [
+   "Yesterday is the day before today.",
+   "Yesterday was Monday."
+  ],
+  "answer": "Yesterday was Monday. If today is Sunday, yesterday is Saturday.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["fill", 189, 12, 80, 88, "y"], ["ring", 91, 5, 94, 102, "r"], ["t", 229, 56, "Tue", "k", 32]]}]}
  }
 }

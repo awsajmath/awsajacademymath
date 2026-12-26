@@ -268,23 +268,22 @@
   "keep": [{"k": "open", "stops": ["7:40", "8:00", "8:15"], "at": [0.0, 57.1, 100.0]}, {"k": "open", "stops": ["7:40", "8:00", "8:15"], "at": [0.0, 57.1, 100.0], "jumps": [[0, 1, "20 min"]]}, {"k": "open", "stops": ["7:40", "8:00", "8:15"], "at": [0.0, 57.1, 100.0], "jumps": [[0, 1, "20 min"], [1, 2, "15 min"]]}, {"k": "open", "stops": ["7:40", "8:00", "8:15"], "at": [0.0, 57.1, 100.0], "jumps": [[0, 1, "20 min"], [1, 2, "15 min"], [0, 2, "?", "b"]]}, {"k": "open", "stops": ["7:40", "8:00", "8:15"], "at": [0.0, 57.1, 100.0], "jumps": [[0, 1, "20 min"], [1, 2, "15 min"], [0, 2, "35 min", "b"]]}]
  },
  "youdo-6": {
-  "goal": "We find: how long each movie is, and the longer movie.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Movie A: 5:15 to 6:15 is 1 hour.",
-   "6:15 to 6:50 is 35 minutes. Movie A is 1 hour and 35 minutes.",
-   "Movie B: 4:55 to 5:55 is 1 hour.",
-   "5:55 to 6:40 is 45 minutes. Movie B is 1 hour and 45 minutes.",
-   "Both have 1 hour. 45 minutes is more than 35 minutes.",
-   "So circle Movie B. It is 10 minutes longer."
+   "Pick a start time: 5:45.",
+   "1 hour later is 6:45.",
+   "15 minutes later is 7:00. 5 more is 7:05.",
+   "So the movie is from 5:45 to 7:05."
   ],
-  "why": "The hours are the same, and movie B has more minutes.",
+  "why": "The duration is the time from start to end.",
   "say": [
-   "A: 1 hour 35 minutes.",
-   "B: 1 hour 45 minutes.",
-   "Movie B is longer."
+   "Jump 1 hour.",
+   "Then jump 20 minutes.",
+   "From 3:00 p.m.",
+   "to 4:20 p.m."
   ],
-  "answer": "Movie A is 1 hour and 35 minutes. Movie B is 1 hour and 45 minutes. Movie B is longer.",
-  "keep": [{"k": "line", "lo": 315, "hi": 410, "step": 5, "lab": [315, 375, 410], "fmt": "t", "jumps": [[315, 375, "1 hour"]], "pts": [[315, "", "r"], [410, "", "r"]]}, {"k": "line", "lo": 315, "hi": 410, "step": 5, "lab": [315, 375, 410], "fmt": "t", "jumps": [[315, 375, "1 hour"], [375, 410, "35 min"]], "pts": [[315, "", "r"], [410, "", "r"]]}, {"k": "line", "lo": 295, "hi": 400, "step": 5, "lab": [295, 355, 400], "fmt": "t", "jumps": [[295, 355, "1 hour"]], "pts": [[295, "", "b"], [400, "", "b"]]}, {"k": "line", "lo": 295, "hi": 400, "step": 5, "lab": [295, 355, 400], "fmt": "t", "jumps": [[295, 355, "1 hour"], [355, 400, "45 min"]], "pts": [[295, "", "b"], [400, "", "b"]]}, {"k": "gk", "p": [["bar", [["Movie A", [[60, "1 hour", "r"], [35, "35 min", "y"]]], ["Movie B", [[60, "1 hour", "b"], [45, "45 min", "y"]]]], {}]]}, {"k": "gk", "p": [["bar", [["Movie A", [[60, "1 hour", "r"], [35, "35 min", "y"]]], ["Movie B", [[60, "1 hour", "b"], [45, "45 min", "y"]]]], {}], ["t", "A: 1 hour 35 min     B: 1 hour 45 min", "b", 24], ["opt", ["Movie A", "Movie B"], {}]]}]
+  "answer": "From 3:00 p.m. to 4:20 p.m · From 5:45 p.m. to 7:05 p.m. Check: count on 1 hour, then 20 minutes.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["From ?:? p.m. to ?:? p.m."]}]], "write": [{"k": "eq", "rows": ["From ?:? p.m. to ?:? p.m."]}, {"k": "eq", "rows": ["From ?:? p.m. to ?:? p.m."]}, {"k": "eq", "rows": ["From ?:00 p.m. to ?:? p.m."]}, {"k": "eq", "rows": ["From 3:00 p.m. to 4:20 p.m.", "From 5:45 p.m. to 7:05 p.m."]}]}
  },
  "exit-0": {
   "goal": "We find: the minutes from 7:35 a.m. to 8:21 a.m.",
@@ -478,5 +477,22 @@
   ],
   "answer": "Lunch is at 12:30 p.m.",
   "keep": [{"k": "gk", "p": [["nl", 660, 840, 30, {"j": [], "m": {"720": "k"}, "l": [], "n": {"660": "11:00", "720": "12:00", "780": "1:00", "840": "2:00"}}], ["t", "12:00 is midday", "k", 26]]}, {"k": "gk", "p": [["nl", 660, 840, 30, {"j": [[720, 750, "30 min"]], "m": {"720": "k", "750": "r"}, "l": [], "n": {"660": "11:00", "720": "12:00", "780": "1:00", "840": "2:00", "750": "12:30"}}]]}, {"k": "gk", "p": [["nl", 660, 840, 30, {"j": [[720, 750, "30 min", 0]], "m": {"720": "k", "750": "r"}, "l": [], "n": {"660": "11:00", "720": "12:00", "780": "1:00", "840": "2:00", "750": "12:30"}}], ["bar", [["", [[60, "before midday: a.m.", "b"], [120, "after midday: p.m.", "y"]]]], {}]]}, {"k": "gk", "p": [["nl", 660, 840, 30, {"j": [[720, 750, "30 min", 0]], "m": {"720": "k", "750": "b"}, "l": [], "n": {"660": "11:00", "720": "12:00", "780": "1:00", "840": "2:00", "750": "12:30"}}], ["bar", [["", [[60, "before midday: a.m.", "b"], [120, "after midday: p.m.", "y"]]]], {}], ["t", "Lunch: 12:30 p.m.", "b", 34], ["opt", ["a.m.", ["p.m.", "now"]], {}]]}]
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick a start: 2:10. The long hand is at 2.",
+   "Count on in 5s: 5, 10, 15, 20, 25, 30, 35.",
+   "The long hand is now at 9.",
+   "So the finish is 2:45."
+  ],
+  "why": "Each number on the clock is 5 minutes more.",
+  "say": [
+   "From 2:10",
+   "to 2:45 is 35 minutes.",
+   "From 2:10 to 2:45"
+  ],
+  "answer": "From 2:10 to 2:45. Check: the long hand moves 7 numbers.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["From 2:10 to 2:?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["From 2:10 to 2:?"]}], [{"k": "own"}, {"k": "eq", "rows": ["From 2:10 to 2:?"]}], [{"k": "own"}, {"k": "eq", "rows": ["From 2:10 to 2:?"]}], [{"k": "own", "marks": [["line", 172.0, 134, 259.81497594374207, 83.29999999999998, "r"], ["line", 172.0, 134, 230.91000615738224, 106.52981298685452, "b"], ["line", 468.0, 134, 532.4439159892977, 125.51579750569664, "b"], ["line", 468.0, 134, 366.6, 134.00000000000003, "r"]]}, {"k": "eq", "rows": ["From 2:10 to 2:45"]}]]}
  }
 }

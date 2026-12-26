@@ -330,28 +330,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the star that does not match.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Look at the 4 stars.",
-   "Say each color. Which one is different?",
-   "So the blue star is different. Circle it."
+   "Pick red. Color 2 balls red.",
+   "Color 1 ball blue.",
+   "Color 1 ball green.",
+   "So only the 2 red balls match."
   ],
-  "why": "Different means it is not the same.",
+  "why": "Balls match when the color is the same.",
   "say": [
-   "It is different.",
-   "It is blue."
+   "2 the same.",
+   "The other 2 are different.",
+   "Only the 2 red balls match."
   ],
-  "answer": "The blue star does not match. It is blue and the other stars are yellow.",
-  "pic": {
-   "fp": "1r37073",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-7.2, -7.2, 492.3, 114.3]},
-    {"k": "own", "crop": [-7.2, -7.2, 492.3, 114.3], "marks": [["path", "M10 0h82a10 10 0 0 1 10 10v75a10 10 0 0 1 -10 10h-82a10 10 0 0 1 -10 -10v-75a10 10 0 0 1 10 -10Z", "y"], ["path", "M136 0h82a10 10 0 0 1 10 10v75a10 10 0 0 1 -10 10h-82a10 10 0 0 1 -10 -10v-75a10 10 0 0 1 10 -10Z", "y"], ["path", "M262 0h82a10 10 0 0 1 10 10v75a10 10 0 0 1 -10 10h-82a10 10 0 0 1 -10 -10v-75a10 10 0 0 1 10 -10Z", "y"], ["path", "M388 0h82a10 10 0 0 1 10 10v75a10 10 0 0 1 -10 10h-82a10 10 0 0 1 -10 -10v-75a10 10 0 0 1 10 -10Z", "y"]]},
-    {"k": "own", "crop": [-7.2, -7.2, 492.3, 114.3], "marks": [["path", "M388 0h82a10 10 0 0 1 10 10v75a10 10 0 0 1 -10 10h-82a10 10 0 0 1 -10 -10v-75a10 10 0 0 1 10 -10Z", "b"]]}
-   ]
-  }
+  "answer": "Only the 2 red balls match. You need 3 colors. Any 3 colors work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M15 76a68 68 0 1 0 136 0a68 68 0 1 0 -136 0z", "r"], ["path", "M18.4 55.6Q83 21.6 147.6 55.6", "k"], ["paint", "M173 76a68 68 0 1 0 136 0a68 68 0 1 0 -136 0z", "b"], ["path", "M176.4 55.6Q241 21.6 305.6 55.6", "k"], ["paint", "M331 76a68 68 0 1 0 136 0a68 68 0 1 0 -136 0z", "r"], ["path", "M334.4 55.6Q399 21.6 463.6 55.6", "k"], ["paint", "M489 76a68 68 0 1 0 136 0a68 68 0 1 0 -136 0z", "g"], ["path", "M492.4 55.6Q557 21.6 621.6 55.6", "k"]]}]}
  },
  "youdo-0": {
   "goal": "We find: the match for the car.",
@@ -537,5 +530,22 @@
     {"k": "own", "crop": [-9.1, -9.1, 386.2, 382.2], "marks": [["line", 124, 52, 244, 182, "b"], ["line", 124, 182, 244, 312, "b"], ["line", 124, 312, 244, 52, "b"]]}
    ]
   }
+ },
+ "youdo-7": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw a red ball.",
+   "Draw another red ball.",
+   "Look: same shape and same color.",
+   "So the ball matches the ball."
+  ],
+  "why": "Things match when they are the same.",
+  "say": [
+   "Draw 1 thing.",
+   "Then draw the same thing.",
+   "The ball matches the ball."
+  ],
+  "answer": "The ball matches the ball. Anything works if the 2 pictures are the same.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M87 115a70 70 0 1 0 140 0a70 70 0 1 0 -140 0z", "r"], ["path", "M90.5 94Q157 59 223.5 94", "k"], ["paint", "M413 115a70 70 0 1 0 140 0a70 70 0 1 0 -140 0z", "r"], ["path", "M416.5 94Q483 59 549.5 94", "k"]]}]}
  }
 }

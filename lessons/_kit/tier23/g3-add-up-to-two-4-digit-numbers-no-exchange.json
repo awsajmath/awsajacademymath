@@ -29,6 +29,8 @@
   "f0d263b607": "Smaller: 123 + 75 first. Then 3,123 + 3,075.",
   "29d68d49f7": "Smaller: 550 + 302 first. Then 1,550 + 1,302.",
   "b50623e989": "Fewer: find the tens digit only: 2 + ? = 7.",
-  "6a51eb58dd": "Fewer: add the ones and tens only (36). Then hundreds and thousands."
+  "6a51eb58dd": "Fewer: add the ones and tens only (36). Then hundreds and thousands.",
+  "b7faed680a": "Give the first number. The student finds the rest, then tries a different first number.",
+  "30e8ba50d0": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

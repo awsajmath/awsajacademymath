@@ -28,6 +28,8 @@
   "ec14ab26fa": "× 10: / the digits move [1] place *left*. | 83 × 10 = [830].",
   "9b95e6cc68": "× 100: / the digits move [2] places *left*. | 204 × 100 = [20,400].",
   "2bb2149c1d": "× 10: every digit moves / *1 place* left. / A 0 holds the ones. | 145 × 10 = [1,450].",
-  "4d2f45bf7e": "The 9 moves / *1, 2 or 3 places* left. | 9 × 10 = [90]. / 9 × 100 = [900]. / 9 × 1,000 = [9,000]."
+  "4d2f45bf7e": "The 9 moves / *1, 2 or 3 places* left. | 9 × 10 = [90]. / 9 × 100 = [900]. / 9 × 1,000 = [9,000].",
+  "01aabaf7d9": "Every digit moves to the left. | [800] × [10] = 8,000",
+  "64ec34612f": "Pick a plant. / Then multiply by 100. | plant [16] cm tree [1,600] cm"
  }
 }

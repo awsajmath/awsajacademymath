@@ -521,5 +521,38 @@
   ],
   "answer": "31,043",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-10": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "70,000 is in the ten thousands column. Put 7 there.",
+   "300 is in the hundreds column. Put 3 there.",
+   "Put 2, 0, 1 and 8 in the empty columns.",
+   "So 270,318 is one number."
+  ],
+  "why": "The place of a digit gives its value.",
+  "say": [
+   "Put 7 and 3",
+   "in their places first.",
+   "270,318"
+  ],
+  "answer": "270,318 · 871,320 · 172,308. Check: _7_,3_ _. The first digit cannot be 0.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["270,318", "871,320", "172,308"]}]]}
+ },
+ "youdo-11": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick 3 digits that are not 0: 5, 3 and 9.",
+   "Put 5 in the hundred thousands, 3 in the thousands, 9 in the hundreds.",
+   "Put 0 in the 3 empty columns.",
+   "So 503,900 = 500,000 + 3,000 + 900."
+  ],
+  "why": "0 in a column is worth 0, so it adds nothing.",
+  "say": [
+   "A zero gives no part.",
+   "503,900 = 500,000 + 3,000 + 900"
+  ],
+  "answer": "503,900 = 500,000 + 3,000 + 900 · 420,006 = 400,000 + 20,000 + 6. Check: 1 part for each digit that is not 0.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = ? + ? + ?"]}]], "write": [{"k": "eq", "rows": ["? = ? + ? + ?"]}, {"k": "eq", "rows": ["? = ? + ? + ?"]}, {"k": "eq", "rows": ["? = ? + ? + ?"]}, {"k": "eq", "rows": ["503,900 = 500,000 + 3,000 + 900", "420,006 = 400,000 + 20,000 + 6"]}]}
  }
 }

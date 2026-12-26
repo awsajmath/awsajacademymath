@@ -21,6 +21,6 @@
   {"n": 19, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 6 is a part. 1 is a part. The whole is 7. · 2: 2 is a part. 1 is a part. The whole is 3. · 3: 2 is a part. 6 is a part. The whole is 8. · 4: Any 2 parts that make 5, e.g. 2 and 3. · 5: 1 and 5 make 6. 3 and 3 make 6.", "mistake": "Box 1: writes 6 as the whole: misses the 1."}},
   {"n": 20, "say": "Show me what you learned today.", "ask": "What are the parts and the whole?", "look_for": {"right": "2 in the sky, 4 in the tree", "mistake": "Writes 4 as the whole: counts only the tree."}},
   {"n": 21, "say": "Let's check Jaber.", "ask": "Is Jaber right?", "look_for": {"right": "No. The whole is 9.", "mistake": "Circles Yes: thinks the part 7 is the whole."}},
-  {"n": 22, "say": "All 6 balls go in the hoop.", "ask": "What are the parts and the whole?", "look_for": {"right": "6 is a part. 0 is a part. The whole is 6.", "mistake": "Leaves the second part blank: thinks 0 is not a part."}},
+  {"n": 22, "say": "Draw 2 dots. Pick the other part.", "ask": "How many dots in all?", "look_for": {"right": "2 is a part. 4 is a part. The whole is 6. The other part can be 0 to 8.", "mistake": "Writes the other part for the whole."}},
   {"n": 23, "say": "Let's see if 0 can be a part.", "ask": "Can 0 be a part?", "look_for": {"right": "Yes.", "mistake": "Circles No because the hoop is empty."}}
  ]}

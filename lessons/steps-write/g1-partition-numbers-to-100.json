@@ -585,5 +585,22 @@
   ],
   "answer": "No. 54 = 50 + 4.",
   "pic": {"fp": "qeekm6", "make": [["Build 54 with rods and cubes.", {"k": "gk", "p": [["b10", 0, 5, 4, {"lab": "54"}]]}], ["Show Faisal’s parts: 5 counters and 4 counters. How many counters?", {"k": "gk", "p": [["row", ["b10", 0, 5, 4, {"lab": "54"}], ["cu", [[5, "r"], [4, "b"]], {"lab": "5 + 4 = ?"}], {"gap": 70}]]}], ["5 + 4 = 9. Is it the same as 54?", {"k": "gk", "p": [["row", ["b10", 0, 5, 4, {"lab": "54"}], ["cu", [[5, "r"], [4, "b"]], {"lab": "5 + 4 = 9"}], {"gap": 70}]]}], ["Look at the 5 rods. How much are they?", {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "?"}], ["b10", 0, 0, 4, {"lab": "4"}], {"gap": 80}]]}]], "see": [["Read what Faisal does. Look at the 2 parts.", {"k": "own", "marks": [["ring", 2, 106, 84, 84], ["ring", 116, 106, 84, 84]], "crop": [-6, -6, 214, 204]}], ["Put Faisal’s parts together. 5 + 4 = ?", [{"k": "own", "marks": [["ring", 2, 106, 84, 84], ["ring", 116, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["cu", [[5, "r"], [4, "b"]], {"lab": "5 + 4 = ?"}]]}]], ["5 + 4 = 9. Is 9 the same as the whole, 54?", [{"k": "own", "marks": [["ring", 59, 2, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["cu", [[5, "r"], [4, "b"]], {"lab": "5 + 4 = 9"}]]}]], ["Draw 54. How many rods?", [{"k": "own", "marks": [["ring", 59, 2, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["b10", 0, 5, 4, {"lab": "54"}]]}]], ["5 rods. Count them in tens.", [{"k": "own", "marks": [["ring", 2, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "5 tens = ?"}], ["b10", 0, 0, 4, {"lab": "4 ones"}], {"gap": 80}]]}]], ["So circle Yes or No. Then write the missing part.", [{"k": "own", "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "54 = [?] + 4", 32]]}]]]}
+ },
+ "youdo-12": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick a number: 44.",
+   "It has 4 tens and 4 ones.",
+   "4 tens is 40. 4 ones is 4.",
+   "So 44 = 40 + 4."
+  ],
+  "why": "The tens digit tells how many tens. The ones digit tells how many ones.",
+  "say": [
+   "The same digit",
+   "is not the same amount.",
+   "44 = 40 + 4"
+  ],
+  "answer": "44 = 40 + 4 · 77 = 70 + 7 · 33 = 30 + 3. There are 9 ways, from 11 to 99.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["44 = ? + ?"]}]], "write": [{"k": "eq", "rows": ["44 = ? + ?"]}, {"k": "eq", "rows": ["44 = ? + 4"]}, {"k": "eq", "rows": ["44 = 40 + 4"]}, {"k": "eq", "rows": ["44 = 40 + 4", "77 = 70 + 7", "33 = 30 + 3"]}]}
  }
 }

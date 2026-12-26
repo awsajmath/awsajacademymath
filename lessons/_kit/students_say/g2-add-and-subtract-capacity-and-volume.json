@@ -26,6 +26,8 @@
   "a587452be7": "1 L is *1,000 mL*. / I take away 250. | 1,000 − 250 = [750]. / I circle [a], [750] mL.",
   "1eeb7301b8": "Uses means *subtract*. / Liters from liters. / mL from mL. | 5 − 2 = [3] L. / 800 − 300 = [500] mL. / [3 L 500 mL] is left.",
   "38f5ba0b7b": "1 L is *1,000 mL*. / I add each pair. | [600 + 400] = 1,000. / [750 + 250] = 1,000. / I circle [a] and [c].",
-  "c6008723bb": "1 L is *1,000 mL*. / I take away 800. | 1,000 − 800 = [200]. / 1 L − 800 mL / = [200] mL."
+  "c6008723bb": "1 L is *1,000 mL*. / I take away 800. | 1,000 − 800 = [200]. / 1 L − 800 mL / = [200] mL.",
+  "183828da28": "Add the liters. / Add the *milliliters*. | [3] L [500] mL + [2] L / [400] mL = 5 L 900 mL",
+  "36e44e447a": "1 L is 1,000 mL. | [200] mL + [300] / mL + [500] mL = 1 L"
  }
 }

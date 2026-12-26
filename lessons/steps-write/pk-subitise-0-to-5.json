@@ -440,5 +440,22 @@
    ]
   },
   "note": "The 4 dots can be in any place on the plate."
+ },
+ "youdo-5": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Pick 4.",
+   "Draw 4 dots like a dice.",
+   "Show it to a friend fast.",
+   "So my friend sees 4 without counting."
+  ],
+  "why": "We can see small numbers without counting.",
+  "say": [
+   "Show it fast.",
+   "Your friend says how many.",
+   "My friend sees 4 without counting."
+  ],
+  "answer": "My friend sees 4 without counting. For zero dots, show the empty box.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M242 73a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M346 73a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M242 177a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M346 177a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"]]}]}
  }
 }

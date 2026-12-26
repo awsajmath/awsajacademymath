@@ -147,15 +147,24 @@
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Find 1 eighth of 40 first.",
+   "ask": "What is 1 eighth of 40?",
    "look_for": {
-    "right": "1: 7 · 2: b) 40 (48 ÷ 6 = 8, 8 × 5 = 40) · 3: 2/3 of 30 = 20 and 4/5 of 20 = 16, so 2/3 of 30 is greater.",
-    "mistake": "Picks a) 8 in problem 2: stops after 48 ÷ 6 and does not multiply by 5."
+    "right": "5, 6 and 7. With 4, the answer is exactly 20.",
+    "mistake": "Writes 4, but then the answer equals 20."
    }
   },
   {
    "n": 18,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 7 · 2: b) 40 (48 ÷ 6 = 8, 8 × 5 = 40) · 3: 2/3 of 30 = 20 and 4/5 of 20 = 16, so 2/3 of 30 is greater. · 4: 5, 6 and 7. With 4, the answer is exactly 20.",
+    "mistake": "Picks a) 8 in problem 2: stops after 48 ÷ 6 and does not multiply by 5."
+   }
+  },
+  {
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 4/5 of 40?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Find 1 part first.",
    "ask": "What is 2/3 of 18?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Divide, then multiply.",
    "ask": "What is 3/8 of 40?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Work out each one, then compare.",
    "ask": "Which sentences are true?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "The rest are adults, so take the students away.",
    "ask": "How many adults go on the trip?",
    "look_for": {
@@ -200,12 +209,12 @@
    }
   },
   {
-   "n": 23,
-   "say": "The question asks what is left.",
-   "ask": "How much money does Omar have left?",
+   "n": 24,
+   "say": "Find the left side first. It is 18.",
+   "ask": "18 is half of what number?",
    "look_for": {
-    "right": "240 ÷ 8 = 30. Books: 30 × 3 = QR 90. Left: 240 − 90 = QR 150.",
-    "mistake": "Writes QR 90: gives what he spent."
+    "right": "3/4 of 24 = 1/2 of 36 · 3/4 of 24 = 2/3 of 27. Check: both sides must be 18.",
+    "mistake": "Uses 24 on both sides with a different fraction."
    }
   }
  ]

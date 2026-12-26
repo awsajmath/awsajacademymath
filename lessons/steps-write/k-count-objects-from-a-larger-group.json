@@ -377,36 +377,20 @@
   "fill": ["5"]
  },
  "youdo-6": {
-  "goal": "We find: how many frogs are not circled.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Circle 2 frogs: 1, 2.",
-   "Now look outside the ring.",
-   "Touch each frog outside the ring: 1, 2, 3 ...",
-   "So the last number is 4. 4 frogs are not circled."
+   "Box 1: circle red, blue and green. Count 3.",
+   "Box 2: circle yellow, orange and purple. Count 3.",
+   "So each box has 3 circled balls."
   ],
-  "why": "We count only the frogs outside the ring. The last number was 4.",
+  "why": "We can count out 3 from a group in many ways.",
   "say": [
-   "Circle 2 frogs.",
-   "Count outside the ring.",
-   "4 are not circled."
+   "Count 3 balls.",
+   "Then stop.",
+   "Each box has 3 circled balls."
   ],
-  "answer": "2 frogs are circled. 4 are not circled.",
-  "pic": {
-   "fp": "1ug3dx0",
-   "make": [
-    ["Put 6 counters in a line. Each counter is 1 frog.", {"k": "gk", "p": [["cu", [[6, "r"]], {"per": 11}]]}],
-    ["Count out 2: 1, 2. Stop. Push them into a hoop.", {"k": "gk", "p": [["row", ["grp", 1, 2, {"k": "ring"}], ["cu", [[4, "r"]], {"per": 11}]]]}],
-    ["Now touch each counter outside the hoop. How many?", {"k": "gk", "p": [["row", ["grp", 1, 2, {"k": "ring"}], ["cu", [[4, "r"]], {"per": 11}]], ["eq", "[?] outside", 36]]}]
-   ],
-   "see": [
-    ["Look at all the frogs.", {"k": "own"}],
-    ["Touch and count 2 frogs: 1, 2. Stop.", {"k": "own", "crop": [-8, -8, 530, 148], "marks": [["t", 42, 109, "1", "b", 28], ["t", 128, 109, "2", "b", 28]]}],
-    ["Draw 1 ring around the 2 frogs.", {"k": "own", "crop": [-8, -8, 530, 148], "marks": [["path", "M22,-3 h126 q14,0 14,14 v60 q0,14 -14,14 h-126 q-14,0 -14,-14 v-60 q0,-14 14,-14 Z", "b"], ["t", 42, 109, "1", "b", 28], ["t", 128, 109, "2", "b", 28]]}],
-    ["Count the frogs outside the ring. Start at 1.", {"k": "own", "crop": [-8, -8, 530, 148], "marks": [["path", "M22,-3 h126 q14,0 14,14 v60 q0,14 -14,14 h-126 q-14,0 -14,-14 v-60 q0,-14 14,-14 Z", "b"], ["t", 214, 109, "1", "r", 28], ["t", 300, 109, "2", "r", 28], ["t", 386, 109, "3", "r", 28], ["t", 472, 109, "?", "r", 28]]}],
-    ["So write how many frogs are not circled.", [{"k": "own", "h": 130, "crop": [-8, -8, 530, 100], "marks": [["path", "M22,-3 h126 q14,0 14,14 v60 q0,14 -14,14 h-126 q-14,0 -14,-14 v-60 q0,-14 14,-14 Z", "b"]]}, {"k": "gk", "p": [["eq", "[?] not circled", 36]]}]]
-   ]
-  },
-  "fill": ["4"]
+  "answer": "Any 3 balls, but not the same 3 in both boxes.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 15.0, 11, 284.0, 92, "k"], ["ring", 341.0, 107, 284.0, 92, "k"]]}]}
  },
  "exit-1": {
   "goal": "We find: how many balls are not circled.",
@@ -593,5 +577,22 @@
   ],
   "answer": "False. Ebtisam circled only 1 bear. Circle a group of 6 bears.",
   "pic": {"fp": "syn9it", "make": [["Put 8 counters in a line. Each counter is 1 bear.", {"k": "gk", "p": [["cu", [[8, "g"]], {"per": 11}]]}], ["Do what Ebtisam did. Put 1 counter in a hoop.", {"k": "gk", "p": [["row", ["grp", 1, 1, {"k": "ring", "c": ["g"]}], ["cu", [[7, "g"]], {"per": 11}]]]}], ["Now count out 6: 1, 2, 3, 4, 5, 6. Put them in a hoop. Does it look the same?", {"k": "gk", "p": [["row", ["grp", 1, 6, {"k": "ring", "c": ["g"]}], ["cu", [[2, "g"]], {"per": 11}]]]}]], "see": [["Read it two times. Teacher reads, class says it back. Point to Ebtisam's red ring.", {"k": "own"}], ["Count the bears inside the ring: 1.", {"k": "own", "crop": [-8, -8, 672, 158], "marks": [["t", 451, 119, "1", "r", 28]]}], ["Circle 6 means 6 bears inside. Count 6 bears. Are they all in the ring?", {"k": "own", "crop": [-8, -8, 672, 158], "marks": [["t", 41, 119, "1", "b", 28], ["t", 123, 119, "2", "b", 28], ["t", 205, 119, "3", "b", 28], ["t", 287, 119, "4", "b", 28], ["t", 369, 119, "5", "b", 28], ["t", 451, 119, "6", "b", 28]]}], ["So is Ebtisam done? Circle True or False.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]], "write": [{"k": "own"}, {"k": "own", "crop": [-8, -8, 672, 158], "marks": [["t", 41, 119, "1", "b", 28], ["t", 123, 119, "2", "b", 28], ["t", 205, 119, "3", "b", 28], ["t", 287, 119, "4", "b", 28], ["t", 369, 119, "5", "b", 28], ["t", 451, 119, "6", "b", 28]]}, {"k": "own", "crop": [-8, -8, 672, 158], "marks": [["t", 451, 119, "1", "r", 28]]}, [{"k": "own", "marks": [["path", "M33,-3 H463 Q493,-3 493,27 V67 Q493,97 463,97 H33 Q3,97 3,67 V27 Q3,-3 33,-3 Z", "b"]], "crop": [-8, -12, 672, 120], "h": 150}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]}
+ },
+ "youdo-10": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Circle 5 apples.",
+   "Count the apples outside: 1, 2, 3.",
+   "So 5 are circled and 3 are not circled."
+  ],
+  "why": "We stop when we have the number we want.",
+  "say": [
+   "Circle as many as you want,",
+   "but not all.",
+   "5 circled.",
+   "3 not circled."
+  ],
+  "answer": "5 circled. 3 not circled. Check: the 2 numbers make 8 apples.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["5 circled. ? not circled."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["5 circled. ? not circled."]}], {"k": "own"}, [{"k": "own", "marks": [["ring", 4, 6, 392, 92, "b"]]}, {"k": "eq", "rows": ["5 circled. 3 not circled."]}]]}
  }
 }

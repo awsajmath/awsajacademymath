@@ -462,37 +462,22 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the order of 4 angles from smallest to greatest.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "B and D are inside the checker. They are acute. B opens less than D.",
-   "A is the same as the checker. It is a right angle.",
-   "C is wider than the checker. It is obtuse.",
-   "So the order is B, D, A, C."
+   "Draw the long hand to 12 on both clocks.",
+   "A short hand at 3 makes a right angle.",
+   "Clock 1: draw it to 1. That is smaller.",
+   "Clock 2: draw it to 2.",
+   "So 1 and 2 both make acute angles."
   ],
-  "why": "Acute is smaller than a right angle. Obtuse is bigger than a right angle.",
+  "why": "A smaller turn makes a smaller angle.",
   "say": [
-   "Find the acute angles first.",
-   "B opens less than D.",
-   "Then right, then obtuse."
+   "An acute angle is smaller",
+   "than a right angle.",
+   "1 and 2 both make acute angles."
   ],
-  "answer": "The order is B, D, A, C.",
-  "pic": {
-   "fp": "1uwof4k",
-   "make": [
-    ["Make A and B with straws. Put a paper corner on each one.", {"k": "gk", "p": [["row", ["ang", 90, {"lab": "A", "r": 1}], ["ang", 30, {"lab": "B", "r": 1}]]]}],
-    ["Make C and D. Put the paper corner on each one.", {"k": "gk", "p": [["row", ["ang", 160, {"lab": "C", "r": 1}], ["ang", 60, {"lab": "D", "r": 1}]]]}],
-    ["B and D are both inside the corner. Put them side by side. Which opens less?", {"k": "gk", "p": [["row", ["ang", 30, {"lab": "B"}], ["ang", 60, {"lab": "D"}]]]}],
-    ["Put the 4 angles in a line. Start with the smallest opening.", [{"k": "gk", "p": [["row", ["ang", 90, {"lab": "A"}], ["ang", 30, {"lab": "B"}], ["ang", 160, {"lab": "C"}], ["ang", 60, {"lab": "D"}]]]}, {"k": "cards", "items": ["?", "?", "?", "?"]}]]
-   ],
-   "see": [
-    ["Look at the 4 angles: A, B, C and D.", {"k": "own"}],
-    ["Put the checker on each angle. Turn it to fit the line.", {"k": "own", "marks": [["path", "M24,129 L132.0,129.0 L132.0,21.0 L24.0,21.0 Z", "g"], ["path", "M207,110.3 L313.4,91.5 L294.6,-14.8 L188.2,3.9 Z", "g"], ["path", "M487.1,94.4 L595.1,94.4 L595.1,-13.6 L487.1,-13.6 Z", "g"], ["path", "M670.1,128.2 L771.6,91.3 L734.6,-10.2 L633.2,26.7 Z", "g"]], "crop": [-12, -20, 816, 218]}],
-    ["B and D are both inside the checker. Look at the space inside each angle.", {"k": "own", "marks": [["ring", 190, 28, 136, 98], ["ring", 652, 8, 136, 134]]}],
-    ["One angle is the same as the checker. One angle is wider. Find them.", {"k": "own", "marks": [["path", "M24,129 L132.0,129.0 L132.0,21.0 L24.0,21.0 Z", "g"], ["path", "M487.1,94.4 L595.1,94.4 L595.1,-13.6 L487.1,-13.6 Z", "g"]], "crop": [-12, -20, 816, 218]}],
-    ["So write the letters: 2 acute angles, then right, then obtuse.", [{"k": "own", "marks": [["path", "M24,129 L132.0,129.0 L132.0,21.0 L24.0,21.0 Z", "g"], ["path", "M207,110.3 L313.4,91.5 L294.6,-14.8 L188.2,3.9 Z", "g"], ["path", "M487.1,94.4 L595.1,94.4 L595.1,-13.6 L487.1,-13.6 Z", "g"], ["path", "M670.1,128.2 L771.6,91.3 L734.6,-10.2 L633.2,26.7 Z", "g"]], "crop": [-12, -20, 816, 218], "h": 160}, {"k": "cards", "items": [["?", "acute"], ["?", "acute"], ["?", "right"], ["?", "obtuse"]]}]]
-   ]
-  },
-  "fill": ["B", "D", "A", "C"]
+  "answer": "1 and 2 both make acute angles. The short hand can point to 1, 2, 10 or 11.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["line", 172.0, 134, 204.5, 77.70834875401148, "b"], ["line", 172.0, 134, 172.0, 32.599999999999994, "r"], ["line", 468.0, 134, 524.2916512459885, 101.5, "b"], ["line", 468.0, 134, 468.0, 32.599999999999994, "r"]]}]}
  },
  "youdo-8": {
   "goal": "We decide: the name of the angle between the hands at 11 o'clock.",

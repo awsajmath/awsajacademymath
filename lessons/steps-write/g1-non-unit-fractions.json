@@ -421,22 +421,21 @@
   "keep": [0, {"k": "gk", "p": [["pie", [[3, 3]]], ["eq", "{r:3} of {r:3} parts", 38]]}, {"k": "gk", "p": [["fr", [[3, 3, "3/3"]]], ["t", "the whole", "k", 26]]}, 2, {"k": "gk", "p": [["pie", [[3, 3, "3/3"]]], ["opt", ["True", "False"], {}]]}]
  },
  "youdo-7": {
-  "goal": "We find: the shape that shows 2/4.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Check equal parts first, then count.",
-   "A: 4 equal parts, 2 shaded. That is 2/4.",
-   "B: the parts are not equal. Not fourths.",
-   "C: 4 equal parts, 1 shaded. That is 1/4.",
-   "So circle A. B has unequal parts. C shows 1/4."
+   "Draw a bar with 5 equal parts.",
+   "Shade 3 parts.",
+   "3 is the top number. 5 is the bottom number.",
+   "So 3 fifths is shaded."
   ],
-  "why": "Only A has 4 equal parts with 2 shaded; B's parts are not equal and C has 1 shaded.",
+  "why": "The bottom number is all the equal parts. The top number is the shaded parts.",
   "say": [
-   "Equal parts first.",
-   "Then count all and shaded.",
-   "A is two fourths.",
-   "C is one fourth."
+   "Count the shaded parts.",
+   "Then count all the parts.",
+   "3/5"
   ],
-  "answer": "A shows 2/4."
+  "answer": "3/5. Check: equal parts, and the top number is more than 1.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/5"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?/5"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M120.0 50h80.0v100h-80.0z", "r"], ["paint", "M200.0 50h80.0v100h-80.0z", "r"], ["paint", "M280.0 50h80.0v100h-80.0z", "r"], ["path", "M120 50h80v100h-80zM200 50h80v100h-80zM280 50h80v100h-80zM360 50h80v100h-80zM440 50h80v100h-80z", "k"]]}, {"k": "eq", "rows": ["3/5"]}]]}
  },
  "warm-0": {
   "goal": "We find: 10 − 4 = ?",
@@ -532,5 +531,21 @@
    "Two thirds is shaded."
   ],
   "answer": "Any 2 of the 3 equal parts are shaded."
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "A non-unit fraction has more than 1 on top.",
+   "Try 2 on top. The bottom is bigger: 3 or 4.",
+   "Try 3 on top. The bottom is 4.",
+   "So the fractions are 2 thirds, 2 fourths and 3 fourths."
+  ],
+  "why": "The top number counts the shaded parts. In a non-unit fraction it is more than 1.",
+  "say": [
+   "The top number is more than 1.",
+   "2/3"
+  ],
+  "answer": "2/3 · 3/4 · 2/4. There are 3 ways. Card 1 does not fit on top.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?/?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["2/3", "3/4", "2/4"]}]]}
  }
 }

@@ -21,6 +21,8 @@
   "ee528c2e40": "One is / *left over*. / That is [odd]. | [3] pairs, / [1] left over. / 7 is [odd].",
   "fc2490df4d": "None left over. / That is [even]. | [4] pairs. / 8 is [even].",
   "9de951c966": "Everyone has a partner: / *even*. / One left over: *odd*. | 6 is [even]. / 7 is [odd].",
-  "812569a785": "One is / *left over*. / That is [odd]. | [3] pairs, / [1] left over. / 7 is [odd]."
+  "812569a785": "One is / *left over*. / That is [odd]. | [3] pairs, / [1] left over. / 7 is [odd].",
+  "fa5fd83ae3": "Loop the *pairs*. / Odd has 1 left over. | 5 is odd and [4] is even.",
+  "bf42714a6d": "Loop the *pairs*. / Look for one left over. | The even groups are 4, / 6 and [8]."
  }
 }

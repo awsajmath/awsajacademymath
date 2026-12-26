@@ -18,6 +18,8 @@
   "de212c1549": "A cone has / 1 flat *face*. | I circle [the circle]. / It is a cone. / It has a [circle] face.",
   "3239f38d45": "A can has / [circle] *faces*. | I circle / [the circle].",
   "bea60d7bf8": "A box has / [rectangle] *faces*. | The box prints / a [rectangle].",
-  "d481ae1f0b": "2 circle *faces*. / 1 curved side. | It is a [cylinder], / like a can."
+  "d481ae1f0b": "2 circle *faces*. / 1 curved side. | It is a [cylinder], / like a can.",
+  "ddf6ed26e4": "Pick a flat *face*. / Which shape has it? | The triangle is a face / of the [pyramid].",
+  "39c09925dd": "Look at every shape. / Find circle *faces*. | It could be the can / or the [cone]."
  }
 }

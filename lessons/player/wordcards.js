@@ -82,7 +82,7 @@
   }
   function close() { n++; if (cur) cur.stop(); cur = null; hush(); if (dlg) dlg.remove(); dlg = null; if (from && from.isConnected) from.focus({ preventScroll: true }); from = null; }
   A.current = () => cur;
-  window.addEventListener('keydown', e => { if (!dlg) return; const b = { ArrowLeft: '.pv', ArrowRight: '.nx' }[e.key];
+  window.addEventListener('keydown', e => { if (!dlg || document.querySelector('#fbm.open, #sfbM.open')) return; const b = { ArrowLeft: '.pv', ArrowRight: '.nx' }[e.key];
     if (e.key === 'Tab') { const f = [...dlg.querySelectorAll('button:not([hidden])')], a = f.indexOf(document.activeElement); e.preventDefault(); f[(a + (e.shiftKey ? f.length - 1 : 1)) % f.length].focus(); }
     else if (e.key === 'Escape') { e.preventDefault(); close(); } else if (b) { e.preventDefault(); const x = dlg.querySelector(b); if (x) x.click(); }
     e.stopImmediatePropagation(); }, true);

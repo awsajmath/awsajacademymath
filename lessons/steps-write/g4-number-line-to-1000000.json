@@ -576,5 +576,40 @@
   ],
   "answer": "Circle False. The arrow points to 200,000.",
   "pic": {"fp": "l6nkx3", "make": [["Take a paper strip. It is the line from 0 to 300,000.", {"k": "bar", "rows": [{"top": "300,000", "parts": [[6, "", "w"]]}]}], ["Fold it into 6 equal parts, like the 6 spaces on the line. 300,000 ÷ 6 = ?", {"k": "bar", "rows": [{"top": "300,000", "parts": [[1, "?", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}], ["Each part is 50,000. Write it on part 1.", {"k": "bar", "rows": [{"top": "300,000", "parts": [[1, "50,000", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}], ["The arrow is at the end of part 4. Count in 50,000s to the end of part 4.", [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"top": "300,000", "parts": [[1, "50,000", "o"], [1, "?", "o"], [1, "?", "o"], [1, "?", "o"], [1, "", "w"], [1, "", "w"]]}]}]]], "see": [["Look at the line. It goes from 0 to 300,000. Find the red arrow.", {"k": "own", "marks": [["ring", 423.3, 24, 41, 82]]}], ["Count the spaces, not the marks. How many equal spaces are there?", {"k": "own", "marks": [["fill", 68.7, 78, 93.8, 16, "o"]]}], ["There are 6 equal spaces. 300,000 ÷ 6 = ?", {"k": "own", "marks": [["t", 115.6, 58, "1", "o", 26], ["t", 209.4, 58, "2", "o", 26], ["t", 303.1, 58, "3", "o", 26], ["t", 396.9, 58, "4", "o", 26], ["t", 490.7, 58, "5", "o", 26], ["t", 584.4, 58, "6", "o", 26], ["t", 162.5, 130, "?", "r", 19]]}], ["Each space is 50,000. Write it under the first mark. What comes next?", {"k": "own", "marks": [["t", 162.5, 130, "50,000", "r", 19], ["t", 256.2, 130, "?", "r", 19]]}], ["Next are 100,000 and 150,000. Jump one more space to the arrow.", {"k": "own", "marks": [["t", 162.5, 130, "50,000", "r", 19], ["t", 256.2, 130, "100,000", "r", 19], ["t", 350.0, 130, "150,000", "r", 19], ["t", 443.8, 130, "?", "r", 19]]}], ["So find the number at the arrow. Is it 240,000? Circle True or False.", [{"k": "own", "marks": [["t", 162.5, 130, "50,000", "r", 19], ["t", 256.2, 130, "100,000", "r", 19], ["t", 350.0, 130, "150,000", "r", 19], ["t", 443.8, 130, "?", "r", 19]], "h": 150}, {"k": "cards", "items": ["True", "False"]}]]], "write": [{"k": "own", "marks": [["ring", 423.3, 24, 41, 82]]}, {"k": "own", "marks": [["t", 115.6, 58, "1", "o", 26], ["t", 209.4, 58, "2", "o", 26], ["t", 303.1, 58, "3", "o", 26], ["t", 396.9, 58, "4", "o", 26], ["t", 490.7, 58, "5", "o", 26], ["t", 584.4, 58, "6", "o", 26], ["t", 162.5, 130, "?", "r", 19]]}, {"k": "own", "marks": [["t", 115.6, 58, "1", "o", 26], ["t", 209.4, 58, "2", "o", 26], ["t", 303.1, 58, "3", "o", 26], ["t", 396.9, 58, "4", "o", 26], ["t", 490.7, 58, "5", "o", 26], ["t", 584.4, 58, "6", "o", 26], ["t", 162.5, 130, "?", "r", 19]]}, {"k": "own", "marks": [["t", 162.5, 130, "50,000", "r", 19], ["t", 256.2, 130, "100,000", "r", 19], ["t", 350.0, 130, "150,000", "r", 19], ["t", 443.8, 130, "?", "r", 19]]}, [{"k": "own", "marks": [["t", 162.5, 130, "50,000", "r", 19], ["t", 256.2, 130, "100,000", "r", 19], ["t", 350.0, 130, "150,000", "r", 19], ["t", 443.8, 130, "200,000", "b", 22]]}, {"k": "cards", "items": ["True", "False"]}]]}
+ },
+ "youdo-12": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick an interval: 100,000.",
+   "Count from 0: 100,000, 200,000, 300,000.",
+   "That is 3 jumps.",
+   "So the arrow is at mark 3."
+  ],
+  "why": "All the intervals are worth the same.",
+  "say": [
+   "Equal jumps from 0",
+   "must land on 300,000.",
+   "Each interval is worth 100,000.",
+   "The arrow is at mark 3."
+  ],
+  "answer": "Each interval is worth 100,000. The arrow is at mark 3 · Each interval is worth 50,000. The arrow is at mark 6 · Each interval is worth 150,000. The arrow is at mark 2. Also 30,000 at mark 10. Do not count 0 as a mark.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Each interval is worth 100,000. The arrow is at mark ?."]}]], "write": [{"k": "eq", "rows": ["Each interval is worth 100,000. The arrow is at mark ?."]}, {"k": "eq", "rows": ["Each interval is worth 100,000. The arrow is at mark ?."]}, {"k": "eq", "rows": ["Each interval is worth 100,000. The arrow is at mark 3."]}, {"k": "eq", "rows": ["Each interval is worth 100,000. The arrow is at mark 3.", "Each interval is worth 50,000. The arrow is at mark 6.", "Each interval is worth 150,000. The arrow is at mark 2."]}]}
+ },
+ "youdo-13": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick a distance: 100,000.",
+   "Go left: 500,000 − 100,000 = 400,000.",
+   "Go right: 500,000 + 100,000 = 600,000.",
+   "So the ends can be 400,000 and 600,000."
+  ],
+  "why": "The midpoint is halfway between the ends.",
+  "say": [
+   "Go the same distance",
+   "to the left and to the right.",
+   "400,000 and 600,000"
+  ],
+  "answer": "400,000 and 600,000 · 0 and 1,000,000 · 450,000 and 550,000. Check: both ends are the same distance from 500,000.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? and ?"]}]], "write": [{"k": "eq", "rows": ["? and ?"]}, {"k": "eq", "rows": ["400,000 and ?"]}, {"k": "eq", "rows": ["400,000 and 600,000"]}, {"k": "eq", "rows": ["400,000 and 600,000", "0 and 1,000,000", "450,000 and 550,000"]}]}
  }
 }

@@ -138,15 +138,24 @@
   },
   {
    "n": 16,
-   "say": "Mark your work with a colored pen.",
-   "ask": "Which problems did you get right?",
+   "say": "Write 1, 2, 5 or 10 on all 3 counters.",
+   "ask": "What do you count in?",
    "look_for": {
-    "right": "1: 2 · 2: 8",
-    "mistake": "Writes 1 for the value: counts the counter, not the dots."
+    "right": "Each value is 5. The total is 15. Use 1, 2, 5 or 10. Totals: 3, 6, 15, 30.",
+    "mistake": "Counts the counters: the total is 3."
    }
   },
   {
    "n": 17,
+   "say": "Mark your work with a colored pen.",
+   "ask": "Which problems did you get right?",
+   "look_for": {
+    "right": "1: 2 · 2: 8 · 3: Each value is 5. The total is 15. Use 1, 2, 5 or 10. Totals: 3, 6, 15, 30.",
+    "mistake": "Writes 1 for the value: counts the counter, not the dots."
+   }
+  },
+  {
+   "n": 18,
    "say": "Show me what you learned today.",
    "ask": "What is the total value?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "Dana says the total is 6.",
    "ask": "Is Dana right?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Now try this one on your own.",
    "ask": "How many dots are on the counter?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Now try this one on your own.",
    "ask": "How much is each counter worth?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Now try this one on your own.",
    "ask": "How much is each counter worth?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Now try this one on your own.",
    "ask": "How many dots are on the counter?",
    "look_for": {
@@ -200,16 +209,16 @@
    }
   },
   {
-   "n": 23,
-   "say": "4 coins are worth 10 dirhams each.",
-   "ask": "What is the total value?",
+   "n": 24,
+   "say": "Pick a value. Count in it until 20.",
+   "ask": "How many 5s make 20?",
    "look_for": {
-    "right": "40 dirhams",
-    "mistake": "Writes 4: counts the coins, not in 10s."
+    "right": "4 counters. Each value is 5 · 2 counters. Each value is 10. 10 counters with a value of 2 also works.",
+    "mistake": "Mixes values, like 5 and 10."
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Let's find a total of 10.",
    "ask": "Which set has a total value of 10?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Let's match a counter to a coin.",
    "ask": "Which coin is the same as the counter?",
    "look_for": {

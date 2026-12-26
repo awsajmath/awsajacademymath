@@ -28,6 +28,8 @@
   "403314de54": "Give the first step: 2 × 11 = 22 is written. Student does 30 − 22, then halves.",
   "d8de4c7552": "Choice of 2: show only c) and d). Ask, which goes all the way around?",
   "2a0dacc8aa": "Prerequisite first: label all 4 sides of the square 7 m. Then add or do 4 × 7.",
-  "76d6da89d6": "Partly done: 2 × 7 = 14 is written. Student does 2 × 5, then 14 + 10."
+  "76d6da89d6": "Partly done: 2 × 7 = 14 is written. Student does 2 × 5, then 14 + 10.",
+  "98da7bc365": "Give the first number. The student finds the rest, then tries a different first number.",
+  "b97059496f": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

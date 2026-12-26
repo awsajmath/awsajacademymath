@@ -25,6 +25,8 @@
   "6a94dfbc89": "Give the first step: 7 + 7 = 14 is written. Student does 14 + 14.",
   "1783922287": "Smaller: 3 sides of 6 first (6, 12, 18). Then all 5.",
   "83ac1d9a9f": "Fewer: check 2 shapes only, b and d.",
-  "cd79bb736e": "Give the first step: 20 mm = 2 cm is written. Student adds 5 + 2 + 5 + 2."
+  "cd79bb736e": "Give the first step: 20 mm = 2 cm is written. Student adds 5 + 2 + 5 + 2.",
+  "bcdbaa16c7": "Give the first number. The student finds the rest, then tries a different first number.",
+  "c823638e7c": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

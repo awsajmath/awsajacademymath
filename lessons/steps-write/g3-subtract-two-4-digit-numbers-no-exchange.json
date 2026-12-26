@@ -104,24 +104,21 @@
   "seePics": [{"k": "gk", "p": ["t", "Find how many pencils are not blue.", "k", 26]}, {"k": "story", "nums": ["3,749", "1,642"], "q": "Find how many pencils are not blue."}, {"k": "bar", "rows": [{"parts": [[1642, "1,642", "b"], [2107, "?", "o", "d"]], "top": "3,749"}]}, [{"k": "bar", "rows": [{"parts": [[1642, "1,642", "b"], [2107, "?", "o", "d"]], "top": "3,749"}]}, {"k": "eq", "rows": ["3,749 − 1,642 = ?"]}], {"k": "col", "op": "−", "rows": ["3,749", "1,642"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[1642, "1,642", "b"], [2107, "?", "o", "d"]], "top": "3,749"}]}, {"k": "eq", "rows": ["3,749 − 1,642 = ?"]}]]
  },
  "youdo-6": {
-  "goal": "We find: how many points Huda and Ali score altogether.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Read the story two times.",
-   "Circle 1,353 and 230.",
-   "Draw a Compare bar. Huda’s bar is 1,353. Ali’s bar is 230 shorter. Find Ali’s bar first. Both bars together are the ? box.",
-   "Step 1: Ali scores 230 fewer than Huda: 1,353 − 230 = 1,123.",
-   "Step 2: add Huda’s 1,353 and 1,123.",
-   "So 1,353 + 1,123 = 2,476. They score 2,476 points altogether."
+   "5 thousands − 4 thousands = 1 thousand. Put 4 first.",
+   "Put 1, 2 and 3 in the other places.",
+   "7 − 1 = 6, 8 − 2 = 6 and 6 − 3 = 3.",
+   "So 5,786 − 4,123 = 1,663."
   ],
-  "why": "Step 1 finds the second bar. Both bars together make the whole.",
+  "why": "Taking away more thousands gives a smaller answer.",
   "say": [
-   "Step 1: 1,353 − 230 = 1,123.",
-   "Step 2: 1,353 + 1,123 = 2,476.",
-   "They score 2,476 points altogether."
+   "Take away 4 thousands.",
+   "1 thousand is left.",
+   "5,786 − 4,123 = 1,663"
   ],
-  "answer": "Ali: 1,353 − 230 = 1,123 points. Altogether: 1,353 + 1,123 = 2,476 points.",
-  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Huda", [[1353, "1,353", "r"]]], ["Ali", [[1123, "1,123", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,353 − 230 = 1,123"]}], [{"k": "gk", "p": [["bar", [["Huda", [[1353, "1,353", "r"]]], ["Ali", [[1123, "1,123", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,353 + 1,123 = ?"]}], [{"k": "gk", "p": [["bar", [["Huda", [[1353, "1,353", "r"]]], ["Ali", [[1123, "1,123", "b"]]]], {"right": "2,476"}]]}, {"k": "eq", "rows": ["1,353 + 1,123 = 2,476"]}]],
-  "seePics": [{"k": "gk", "p": ["t", "Find how many points Huda and Ali score altogether.", "k", 26]}, {"k": "story", "nums": ["1,353", "230"], "q": "Find how many points Huda and Ali score altogether."}, {"k": "gk", "p": [["bar", [["Huda", [[1353, "1,353", "r"]]], ["Ali", [[1123, "?", "e"], [230, "−230", "w"]]]], {"right": "?"}]]}, {"k": "col", "op": "−", "rows": ["1,353", "230"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Huda", [[1353, "1,353", "r"]]], ["Ali", [[1123, "?", "e"], [230, "−230", "w"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,353 − 230 = ?"]}], [{"k": "gk", "p": [["bar", [["Huda", [[1353, "1,353", "r"]]], ["Ali", [[1123, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,353 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Huda", [[1353, "1,353", "r"]]], ["Ali", [[1123, "?", "e"], [230, "−230", "w"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,353 − 230 = ?", "1,353 + _ = ?"]}]]
+  "answer": "5,786 − 4,123 = 1,663 · 5,786 − 4,321 = 1,465. The 4 is always first. There are 6 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["5,786 − 4,1?? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["5,786 − 4,1?? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["5,786 − 4,123 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["5,786 − 4,123 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["5,786 − 4,123 = 1,663", "5,786 − 4,321 = 1,465"]}]]}
  },
  "exit-0": {
   "goal": "We find: 5,624 − 2,301 = .",
@@ -490,5 +487,21 @@
   "answer": "254 children.",
   "ask": "4,786 people visit a museum. 4,532 people are adults. // How many people are children? [254] children",
   "pic": {"fp": "1nbg33o", "first": true, "make": [["Make 4,786 with counters. These are all the people.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 7, "T": 8, "O": 6}]}], ["Take away 4,532. These are the adults.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 7, "T": 8, "O": 6}], "gone": {"Th": 4, "H": 5, "T": 3, "O": 2}}], ["Count what is left in each column. How many children?", "="]], "see": [["Look at the model. The whole is 4,786 people. One part is 4,532 adults.", {"k": "own", "marks": []}], ["Draw a bar. The small ? part is the children.", {"k": "bar", "rows": [{"top": "4,786 people", "parts": [[4532, "4,532 adults", "o"], [254, "", "w"]], "under": [[1, 1, "?"]]}]}], ["Write 4,786 − 4,532 in columns. Start with the ones.", {"k": "col", "op": "−", "rows": ["4,786", "4,532"], "ans": "?", "heads": true, "hi": [0]}], ["So take away in each column. Write how many children.", {"k": "col", "op": "−", "rows": ["4,786", "4,532"], "ans": "?", "heads": true, "hi": []}]], "write": [{"k": "own", "marks": []}, {"k": "bar", "rows": [{"top": "4,786 people", "parts": [[4532, "4,532 adults", "o"], [254, "", "w"]], "under": [[1, 1, "?"]]}]}, {"k": "col", "op": "−", "rows": ["4,786", "4,532"], "ans": "__54", "heads": true, "hi": [0, 1]}, {"k": "col", "op": "−", "rows": ["4,786", "4,532"], "ans": "_254", "heads": true, "hi": [2, 3]}, [{"k": "own", "marks": [["t", 160, 170, "254", "b", 24]], "h": 230}, {"k": "eq", "rows": ["4,786 − 4,532 = 254"]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick the number to take away: 2,220.",
+   "Add 3,210 to find the top number: 5,430.",
+   "Check each column: 0 − 0, 3 − 2, 4 − 2, 5 − 2.",
+   "So 5,430 − 2,220 = 3,210."
+  ],
+  "why": "Subtracting undoes adding.",
+  "say": [
+   "Each top digit is big enough.",
+   "5,430 − 2,220 = 3,210"
+  ],
+  "answer": "5,430 − 2,220 = 3,210 · 7,895 − 4,685 = 3,210. Check: no top digit is less than the bottom digit.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? − 2,220 = 3,210"]}]], "write": [{"k": "eq", "rows": ["? − 2,220 = 3,210"]}, {"k": "eq", "rows": ["5,430 − 2,220 = 3,210"]}, {"k": "eq", "rows": ["5,430 − 2,220 = 3,210"]}, {"k": "eq", "rows": ["5,430 − 2,220 = 3,210", "7,895 − 4,685 = 3,210"]}]}
  }
 }

@@ -665,9 +665,9 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
     return penRounds.get(r) + '/' + (G ? [G.mode, G.ask ? 'ask' : G.card ? 'card' : G.end ? 'end' : G.intv ? 'ready' : '', G.v || 0, G.rev ? 'rev' : G.k || 0, G.i || 0, G.set || 0, G.c || 0] : [M.mode, M.mode === 'one' ? M.i : '', M.sec]).join('.') + big + one;
   }
   function headerBottom() { const h = $('aphdr') || $('navbar') || $('nfTop'); return h ? Math.round(h.getBoundingClientRect().bottom) : 64; }
-  // the lesson's top bar stays in use over Number Fluency: what its buttons open (Resources, Print, How this works, More)
+  // the lesson's top bar stays in use over Number Fluency: what its buttons open (Resources, Print, Help, More)
   // stands in front of the panel and its pens, and a running round waits (Tim 23 Dec)
-  const TOPS = ['navResBox', 'navPrintBox', 'lyMap', 'sbMore'], topUp = () => TOPS.some(id => { const e = $(id); return e && e.getClientRects().length && getComputedStyle(e).visibility !== 'hidden'; });
+  const TOPS = ['navResBox', 'navPrintBox', 'lyMap', 'sbMore'], topUp = () => TOPS.some(id => { const e = $(id); return e && e.getClientRects().length && getComputedStyle(e).visibility !== 'hidden'; }) || !!document.querySelector('.ah');   // .ah: Help (home/help.js)
   // More > a button for the lesson itself (Guide, Tools, Highlight ...): the lesson comes to the front first, or nothing would show
   const ANYWHERE = ['print', 'settings', 'fb', 'stimer', 'tour'];
   const over = on => document.documentElement.classList.toggle('nf-over', on);
@@ -680,6 +680,7 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
     const m = e.target.closest('#sbMore [data-sb]'); if (m && !m.disabled && !e.target.closest('[data-pin]') && !ANYWHERE.includes(m.dataset.sb)) return away(true);
     if (e.target.closest('#aphdr, #navbar')) setTimeout(holdRound, 0);
   }, true);
+  document.addEventListener('awsaj-help', () => { if (isOpen() && !AWAY) setTimeout(holdRound, 0); });   // Help opened over a round
   function setBtns(on) { over(on); document.querySelectorAll('.nf-btn').forEach(b => b.classList.toggle('on', on)); try { document.dispatchEvent(new CustomEvent('awsaj-nf', { detail: { on } })); } catch (e) { } }
   // the Lesson | Number Fluency switch (nfswitch.js, wave 3): a round sits under the lesson top bar so the switch stays in view
   const fullTop = () => (window.AwsajNFSwitch ? headerBottom() : 0) + 'px';
@@ -705,7 +706,7 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
     const T = (k, ic, b, s) => `<button class="t${tab === k ? ' on' : ''}" data-tab="${k}"><b>${I(ic)}${b}</b><small>${s}</small></button>`;
     const nsk = INDEX ? Object.values(INDEX.grades).reduce((s, g) => s + g.skills.length, 0) : '';
     return `<div class="fnav"><div class="strip"><div class="tagv">${I('zap')}</div>${window.AwsajNFDoors && !HOME ? T('door', 'play', 'Today', 'Start here') : ''}${T('mix', 'star', mixName(), HOME ? GNAME(GID) + ' · Level ' + lessonLevel : 'Recommended')}${T('run', 'zap', 'Run a drill', 'Step by step')}${T('pick', 'list', 'Practice a skill', 'Print it or run it as a drill')}${T('print', 'printer', 'Print', 'Sheets and recording paper')}</div>
-      <span class="sp"></span>${window.AwsajPlayer && window.AwsajPlayer.feedback ? `<button class="b" data-act="fb" title="Feedback on Number Fluency: tell us what is wrong or what you need">${I('chat')} Feedback</button>` : ''}<button class="b" data-act="close">${I('x')} Close</button></div>`;
+      <span class="sp"></span>${window.AwsajSiteFb || (window.AwsajPlayer && window.AwsajPlayer.feedback) ? `<button class="b" data-act="fb" title="Feedback on Number Fluency: tell us what is wrong or what you need">${I('chat')} Feedback</button>` : ''}<button class="b" data-act="close">${I('x')} Close</button></div>`;
   }
   function render() {
     if (!root || root.classList.contains('full')) return; setTimeout(shFill, 0);
@@ -1444,7 +1445,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       <div class="foot"><span>Number Fluency · recording paper · ${n} answers × ${r} ${r > 1 ? 'rounds' : 'round'} · works with any skill</span></div></div>`;
     return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Number Fluency recording paper</title><style>${css}</style></head><body><div class="tools"><button onclick="print()">Print or save as PDF</button> &nbsp; One A4 page. Print as many copies as you need.</div>${page}</body></html>`;
   }
-  const openDoc = (html, win) => { const w = win || window.open('', '_blank'); if (!w) return; w.document.write(html); w.document.close(); };
+  const openDoc = (html, win) => { const w = win || window.open('', '_blank'); if (!w) return; w.document.write(html); w.document.close(); window.AwsajDocFb && window.AwsajDocFb(w); };
   const printRec = () => openDoc(recDoc(SET.rec));
 
   /* ---------------------------------------------------------------- play */
@@ -2292,10 +2293,10 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (a && a.slice(0, 3) === 'wm-') return window.AwsajNFWritten.act(a, d, wmCtx());
     if (a === 'rtog') return addPick({ g: d.g, k: d.k, id: d.k === 'L' ? +d.id : d.id });
     // Feedback (Tim 18 Dec: feedback on every new panel): the player's own Feedback box, named after the screen open now
-    if (a === 'fb') { const P = window.AwsajPlayer, m = document.getElementById('fbm'); if (!P || !P.feedback) return;
+    if (a === 'fb') { const P = window.AwsajPlayer, m = document.getElementById('fbm'); if (!P && !window.AwsajSiteFb) return;
       if (G && !G.end && !G.paused) togglePause();   // the clock stops while the teacher writes
       const part = 'Number Fluency · ' + (M ? 'Mark a sheet' : G ? 'Playing' : ({ mix: 'This lesson’s mix', run: 'Run a drill', pick: 'Practice a skill', print: psub === 'written' ? 'Written methods' : SET.pnod ? 'Print · Number of the Day' : 'Print' })[tab] || tab);
-      if (m) m.style.zIndex = '100000'; P.feedback({ part }); return; }
+      if (P && P.feedback) { if (m) m.style.zIndex = '100000'; P.feedback({ part }); } else window.AwsajSiteFb.open({ part }); return; }
     if (a === 'lvl') { const D = cache[GID].v, cur = picks.length === 1 && picks[0].k === 'L' && picks[0].g === GID ? picks[0].id : lessonLevel; picks = [{ g: GID, k: 'L', id: Math.max(1, Math.min(D.levels.length, cur + +d.d)) }]; return render(); }
     if (a === 'mix') { picks = [{ g: GID, k: 'L', id: lessonLevel }]; tab = 'mix'; return render(); }
     if (a === 'topic') { picks = d.id.split(' ').map(id => ({ g: GID, k: 'S', id })); return render(); }
@@ -2404,7 +2405,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (a === 'done') return stopToPanel();
   }
   window.addEventListener('keydown', e => {
-    if (!isOpen() || AWAY || (e.key === 'Escape' && topUp())) return;
+    if (!isOpen() || AWAY || (e.key === 'Escape' && topUp()) || document.querySelector('.ah')) return;
     const t = e.target; if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
     // while Number Fluency is open the lesson player must not move slides under it
     if (keyFn && root.classList.contains('full')) { e.preventDefault(); e.stopImmediatePropagation(); keyFn(e); return; }

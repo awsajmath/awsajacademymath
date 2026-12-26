@@ -84,19 +84,21 @@
   "answer": "9 × 7 = 63."
  },
  "youdo-6": {
-  "goal": "We find: 4 × 23 × 5. We choose the best order.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Look for a pair that makes 10, 20 or 100.",
-   "4 × 5 = 20.",
-   "Then 20 × 23: 23 × 2 = 46, and 46 × 10 = 460.",
-   "So 4 × 5 = 20 and 20 × 23 = 460."
+   "Both numbers are 1 less than a ten.",
+   "118 + 2 = 120, so the 2 tens make 120.",
+   "50 + 70 = 120.",
+   "So 49 + 69 = 118."
   ],
-  "why": "We can multiply in any order. 4 × 5 first makes it easy.",
+  "why": "We added 1 two times, so we take away 2.",
   "say": [
-   "4 × 5 = 20.",
-   "20 × 23 = 460."
+   "Round both numbers up.",
+   "Then take away 2.",
+   "49 + 69 = 118"
   ],
-  "answer": "4 × 5 = 20. 20 × 23 = 460."
+  "answer": "49 + 69 = 118 · 39 + 79 = 118 · 29 + 89 = 118. Also 9 + 109, 19 + 99 and 59 + 59.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? + ? = 118"]}]], "write": [{"k": "eq", "rows": ["? + ? = 118"]}, {"k": "eq", "rows": ["? + ? = 118"]}, {"k": "eq", "rows": ["? + ? = 118"]}, {"k": "eq", "rows": ["49 + 69 = 118", "39 + 79 = 118", "29 + 89 = 118"]}]}
  },
  "warm-3": {
   "goal": "We find: 1/5 + 3/5.",
@@ -577,5 +579,21 @@
   ],
   "answer": "57 + 35 = 92. I added the tens, then the ones.",
   "keep": [[{"k": "eq", "rows": ["35 = 30 + 5"]}, {"k": "open", "stops": ["57", "?", "?"], "jumps": []}], {"k": "open", "stops": ["57", "87", "?"], "jumps": [[0, 1, "+ 30"]]}, {"k": "open", "stops": ["57", "87", "92"], "jumps": [[0, 1, "+ 30"], [1, 2, "+ 5"]]}, [{"k": "open", "stops": ["57", "87", "92"], "jumps": [[0, 1, "+ 30"], [1, 2, "+ 5"]]}, {"k": "gk", "p": [["eq", "57 + 35 = {b:92}", 36]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick a number near 800: 790.",
+   "790 rounds to 800.",
+   "310 rounds to 300.",
+   "So 790 − 310 is about 800 − 300."
+  ],
+  "why": "Round numbers are easy to subtract in your head.",
+  "say": [
+   "Look at the tens digit to round.",
+   "790 − 310 ≈ 800 − 300"
+  ],
+  "answer": "790 − 310 ≈ 800 − 300 · 812 − 285 ≈ 800 − 300 · 845 − 349 ≈ 800 − 300. First: 750 to 849. Second: 250 to 349.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["790 − ? ≈ 800 − 300"]}]], "write": [{"k": "eq", "rows": ["790 − ? ≈ 800 − 300"]}, {"k": "eq", "rows": ["790 − ? ≈ 800 − 300"]}, {"k": "eq", "rows": ["790 − 310 ≈ 800 − 300"]}, {"k": "eq", "rows": ["790 − 310 ≈ 800 − 300", "812 − 285 ≈ 800 − 300", "845 − 349 ≈ 800 − 300"]}]}
  }
 }

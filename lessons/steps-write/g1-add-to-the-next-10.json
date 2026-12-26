@@ -454,5 +454,22 @@
   ],
   "answer": "Yes. 1 + 9 = 10, so 51 + 9 = 60.",
   "pic": {"fp": "1dx3rn7", "make": [["Build 51: 5 rods and 1 cube.", {"k": "gk", "p": [["b10", 0, 5, 1, {"lab": "51"}]]}], ["Add 9 cubes.", {"k": "gk", "p": [["b10", 0, 5, 1, {"lab": "51 + 9", "a": [0, 0, 9]}]]}], ["Put the 1 cube and 9 cubes on a ten frame. Is it full?", {"k": "gk", "p": [["tf", 1, 9]]}]], "see": [["Read what Sara says. Then look at the number line.", [{"k": "own"}, {"k": "eq", "rows": ["1 + 9 = 10", "51 + 9 = 60"]}]], ["Find 51 on the number line. It has 1 one.", {"k": "own", "marks": [["ring", 40, 104, 36, 32]]}], ["Look at the jump of 9 from 51.", {"k": "own", "marks": [["ring", 40, 104, 36, 32], ["ring", 216, -12, 44, 34]]}], ["Look where the jump ends. Is it the same as Sara's number?", {"k": "own", "marks": [["ring", 400, 104, 36, 32]], "crop": [0, -18, 444, 160]}], ["So circle Yes if Sara is right. Circle No if not.", [{"k": "own", "h": 150, "marks": [["ring", 40, 104, 36, 32], ["ring", 400, 104, 36, 32]], "crop": [0, -18, 444, 160]}, {"k": "cards", "items": ["Yes", "No"]}]]]}
+ },
+ "youdo-10": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Add 1. The bond to 10 for 1 is 9.",
+   "The number has 9 ones: 69.",
+   "The bonds for 2, 3 and 4 are 8, 7 and 6.",
+   "So the numbers are 69, 68, 67 and 66."
+  ],
+  "why": "The ones make 10, so you get the next ten.",
+  "say": [
+   "Say the bond to 10.",
+   "Then find the number before 70.",
+   "69 + 1 = 70"
+  ],
+  "answer": "69 + 1 = 70 · 68 + 2 = 70 · 67 + 3 = 70. 66 + 4 also works. There are 4 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? + 1 = 70"]}]], "write": [{"k": "eq", "rows": ["? + 1 = 70"]}, {"k": "eq", "rows": ["69 + 1 = 70"]}, {"k": "eq", "rows": ["69 + 1 = 70"]}, {"k": "eq", "rows": ["69 + 1 = 70", "68 + 2 = 70", "67 + 3 = 70"]}]}
  }
 }

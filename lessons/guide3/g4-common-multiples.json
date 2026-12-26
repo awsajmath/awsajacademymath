@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Find the first common multiple of 3 and 10, then count on from March 1.",
-   "ask": "On what date do they next swim on the same day?",
+   "say": "24 must be in both lists of multiples.",
+   "ask": "Do you say 24 when you count in 3s?",
    "look_for": {
-    "right": "March 31 (30 is the first common multiple of 3 and 10)",
-    "mistake": "Writes March 30: lands 1 day early when counting on 30 days."
+    "right": "24 is a common multiple of 3 and 4 · 24 is a common multiple of 6 and 8 · 24 is a common multiple of 2 and 12. Use any 2 of 1, 2, 3, 4, 6, 8, 12, 24.",
+    "mistake": "Picks 5, but 24 is not in the 5s."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 10, 20 and 30 · 2: 14, 28, 42 · 3: March 31 (30 is the first common multiple of 3 and 10)",
+    "right": "1: 10, 20 and 30 · 2: 14, 28, 42 · 3: 24 is a common multiple of 3 and 4 · 24 is a common multiple of 6 and 8 · 24 is a common multiple of 2 and 12. Use any 2 of 1, 2, 3, 4, 6, 8, 12, 24.",
     "mistake": "Multiplies the two numbers and misses smaller common multiples."
    }
   },
@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "Find multiples of 9 that are also multiples of 5.",
-   "ask": "Which common multiple of 5 and 9 is between 60 and 100?",
+   "say": "The number must be in the 3s and the 4s.",
+   "ask": "What is the first common multiple of 3 and 4?",
    "look_for": {
-    "right": "90 (45 is too small, 135 is too big)",
-    "mistake": "Writes 45: stops at the first common multiple and does not check 60 to 100."
+    "right": "12 · 48 · 84. 12, 24, 48 or 84.",
+    "mistake": "Checks only the 4s, and writes 28."
    }
   }
  ]

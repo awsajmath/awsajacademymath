@@ -30,6 +30,8 @@
   "c7624a1796": "452 is 4 hundreds, / 5 tens, 2 ones. / I *compare* each column. | [2] hundreds, [0] tens / and [1] one are missing.",
   "b3f109f38d": "Ones under ones. / 8 + 5 = 13. / I *exchange* 10 ones for 1 ten. | That makes [8] tens. / 48 + 35 = [83].",
   "c3019c4fac": "*One digit* in each place. | 4 hundreds, 2 tens, 5 ones. / The number is [425].",
-  "67c0b416a0": "563 is 5 hundreds, / 6 tens, 3 ones. / I *compare* each column. | [2] hundreds, [3] tens / and [2] ones are missing."
+  "67c0b416a0": "563 is 5 hundreds, / 6 tens, 3 ones. / I *compare* each column. | [2] hundreds, [3] tens / and [2] ones are missing.",
+  "9d203a9589": "Count the counters in each column. | [2] hundreds, [1] tens, / [1] ones = [211]",
+  "e474f38c7d": "3 tens / is 2 more than 1 one. | [431]"
  }
 }

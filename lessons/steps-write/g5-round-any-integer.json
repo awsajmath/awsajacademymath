@@ -550,5 +550,22 @@
    "45,000 rounds to 50,000."
   ],
   "answer": "45,000 rounds to 50,000. Circle c) 50,000."
+ },
+ "youdo-11": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Nearest 1,000 is 65,000: from 64,500 to 65,499.",
+   "Nearest 10,000 is 60,000: it must be less than 65,000.",
+   "Pick a number that fits both: 64,700.",
+   "So the number could be 64,700."
+  ],
+  "why": "Halfway rounds up, so 65,000 rounds to 70,000.",
+  "say": [
+   "Find numbers for the first clue.",
+   "Then check the second.",
+   "64,700"
+  ],
+  "answer": "64,700 · 64,500 · 64,950. All whole numbers from 64,500 to 64,999 work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["64,700"]}, {"k": "eq", "rows": ["64,700", "64,500", "64,950"]}]}
  }
 }

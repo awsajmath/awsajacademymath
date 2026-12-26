@@ -306,35 +306,20 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: how long the ribbon is now.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "1 m = 100 cm, so 2 m = 200 cm.",
-   "Noor cuts off 45 cm: 200 − 45.",
-   "So 2 m = 200 cm. The ribbon is 155 cm."
+   "6 cm is 60 mm.",
+   "Pick some more mm, less than 10: 4 mm.",
+   "60 + 4 = 64.",
+   "So 6 cm 4 mm = 64 mm."
   ],
-  "why": "200 − 45 = 155. Check: 155 + 45 = 200.",
+  "why": "Each cm is 10 mm.",
   "say": [
-   "2 m = 200 cm.",
-   "Take away 45 cm.",
-   "The ribbon is 155 cm."
+   "1 cm is 10 mm.",
+   "6 cm 4 mm = 64 mm"
   ],
-  "answer": "2 m = 200 cm. The ribbon is 155 cm.",
-  "pic": {
-   "fp": "1cdzpdp",
-   "make": [
-    ["Lay 2 meter sticks end to end. The ribbon is 2 m.", {"k": "bar", "rows": [{"top": "2 m", "n": [2, 100, "100 cm", "o"]}]}],
-    ["Measure 45 cm from one end. Cut it off.", {"k": "bar", "rows": [{"top": "2 m", "parts": [[155, "", "o"], [45, "", "o", "x"]], "under": [[1, 1, "45 cm"]]}]}],
-    ["Measure the ribbon that is left.", {"k": "bar", "rows": [{"top": "2 m", "parts": [[155, "?", "o"], [45, "", "o", "x"]], "under": [[1, 1, "45 cm"]]}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 2 m and 45 cm.", {"k": "story", "nums": ["2 m", "45 cm"], "q": "How long is the ribbon now?"}],
-    ["Use the same unit. 1 m is 100 cm, so 2 m is 2 × 100 = 200 cm.", {"k": "bar", "rows": [{"top": "2 m = 200 cm", "n": [2, 100, "100 cm", "o"]}]}],
-    ["Noor cuts off 45 cm. Draw the part that is cut.", {"k": "bar", "rows": [{"top": "200 cm", "parts": [[155, "?", "w"], [45, "", "o", "x"]], "under": [[1, 1, "45 cm"]]}]}],
-    ["Take away 45 on a number line. Jump back 40, then 5.", {"k": "line", "lo": 140, "hi": 200, "step": 5, "lab": [140, 160, 180, 200], "jumps": [[200, 160, "− 40"], [160, 155, "− 5"]], "pts": [[155, "?", "g"]]}],
-    ["So write how many cm are left.", [{"k": "bar", "rows": [{"top": "200 cm", "parts": [[155, "?", "w"], [45, "", "o", "x"]], "under": [[1, 1, "45 cm"]]}]}, {"k": "eq", "rows": ["200 − 45 = ?"]}]]
-   ]
-  },
-  "fill": ["155 cm", "155"]
+  "answer": "6 cm 4 mm = 64 mm · 6 cm 1 mm = 61 mm · 6 cm 8 mm = 68 mm. Any length from 61 mm to 69 mm.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6 cm ? mm = ? mm"]}]], "write": [{"k": "eq", "rows": ["6 cm ? mm = ? mm"]}, {"k": "eq", "rows": ["6 cm 4 mm = ? mm"]}, {"k": "eq", "rows": ["6 cm 4 mm = 64 mm"]}, {"k": "eq", "rows": ["6 cm 4 mm = 64 mm", "6 cm 1 mm = 61 mm", "6 cm 8 mm = 68 mm"]}]}
  },
  "youdo-4": {
   "goal": "We decide: True or False for each.",
@@ -502,5 +487,22 @@
     2
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "4,000 mm is 4 m. That is 400 cm.",
+   "5 m is 500 cm.",
+   "The length is between 400 cm and 500 cm.",
+   "So 450 cm works."
+  ],
+  "why": "We can compare lengths in the same unit.",
+  "say": [
+   "Change all the lengths to cm.",
+   "4,000 mm < 450",
+   "cm < 5 m"
+  ],
+  "answer": "4,000 mm < 450 cm < 5 m · 4,000 mm < 401 cm < 5 m · 4,000 mm < 490 cm < 5 m. Any length between 400 cm and 500 cm.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4,000 mm < ? cm < 5 m"]}]], "write": [{"k": "eq", "rows": ["4,000 mm < ? cm < 5 m"]}, {"k": "eq", "rows": ["4,000 mm < ? cm < 5 m"]}, {"k": "eq", "rows": ["4,000 mm < ? cm < 5 m"]}, {"k": "eq", "rows": ["4,000 mm < 450 cm < 5 m", "4,000 mm < 401 cm < 5 m", "4,000 mm < 490 cm < 5 m"]}]}
  }
 }

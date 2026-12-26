@@ -253,20 +253,21 @@
   "answer": "Circle quarter to. Write 2: quarter to 2."
  },
  "youdo-6": {
-  "goal": "We find: the 3 times in order, earliest first.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Quarter to 4 is 15 minutes before 4 o’clock.",
-   "4 o’clock is next.",
-   "Quarter past 4 is 15 minutes after 4 o’clock.",
-   "So the order is quarter to 4, 4 o’clock, quarter past 4."
+   "After 3 o'clock comes quarter past 3.",
+   "Before 4 o'clock comes quarter to 4.",
+   "Then quarter past 4 and quarter to 5.",
+   "So there are 2 quarter past times and 2 quarter to times."
   ],
-  "why": "“To” is before the hour. “Past” is after the hour.",
+  "why": "Quarter past is after the hour. Quarter to is before the next hour.",
   "say": [
-   "Quarter to is before.",
-   "Quarter past is after."
+   "Start at 3 o'clock.",
+   "Move the minute hand to 3.",
+   "quarter past 3, quarter past 4"
   ],
-  "answer": "The order is quarter to 4, 4 o’clock, quarter past 4.",
-  "keep": [1, {"k": "gk", "p": [["row", ["clk", 3, 45, {"lab": "quarter to 4", "r": 80}], ["clk", 4, 0, {"lab": "4 o’clock", "r": 80}], {"gap": 40}]]}, 2, {"k": "gk", "p": [["row", ["clk", 3, 45, {"lab": "quarter to 4", "r": 80}], ["clk", 4, 0, {"lab": "4 o’clock", "r": 80}], ["clk", 4, 15, {"lab": "quarter past 4", "r": 80}], {"gap": 24}], ["t", "quarter to 4  →  4 o’clock  →  quarter past 4", "b", 22]]}]
+  "answer": "Quarter past 3, quarter past 4 · quarter to 4, quarter to 5. There are 4 times. Quarter to 5 is before 5.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["quarter past 3, quarter past ?"]}]], "write": [{"k": "eq", "rows": ["quarter past 3, quarter past ?"]}, {"k": "eq", "rows": ["quarter past 3, quarter past 4"]}, {"k": "eq", "rows": ["quarter past 3, quarter past 4"]}, {"k": "eq", "rows": ["quarter past 3, quarter past 4", "quarter to 4, quarter to 5"]}]}
  },
  "warm-2": {
   "goal": "We find: how many quarters make a whole.",
@@ -441,5 +442,21 @@
    ]
   },
   "fill": ["4", "9"]
+ },
+ "youdo-8": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick past. Use 2: quarter past 2.",
+   "Pick to. Use 2: quarter to 2.",
+   "Now use 7: quarter to 7.",
+   "So we have 3 times. Show them on a clock to check."
+  ],
+  "why": "Past is after the hour and to is before the hour.",
+  "say": [
+   "Use each word with each number.",
+   "quarter past 2"
+  ],
+  "answer": "Quarter past 2 · quarter to 2 · quarter to 7. Quarter past 7 also works. There are 4 times.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["quarter past 2", "quarter to 2", "quarter to 7"]}]]}
  }
 }

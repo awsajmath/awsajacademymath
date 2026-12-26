@@ -28,6 +28,8 @@
   "f7ed879c52": "Fewer: check the ones only: 4 + 8 = 12. Then the tens.",
   "eff8360f74": "Partly done: the ones column is done (14, exchange 1 ten). Student does tens and hundreds.",
   "ccc2093991": "Partly done: the ones column is done (12, exchange 1 ten). Student does tens and hundreds.",
-  "22d558e36d": "Prerequisite first: 4 + 5 + 1 = 10 tens is 1 hundred. Then 345 + 57."
+  "22d558e36d": "Prerequisite first: 4 + 5 + 1 = 10 tens is 1 hundred. Then 345 + 57.",
+  "e5efc89768": "Give the first number. The student finds the rest, then tries a different first number.",
+  "8a50117dce": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

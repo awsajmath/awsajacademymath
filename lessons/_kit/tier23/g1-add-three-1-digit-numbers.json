@@ -29,6 +29,7 @@
   "66437f816c": "Choice of 2: show only 9 + 1 + 5 and 9 + 1 + 4. Ask, which makes 15?",
   "590f916ee9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "7a8ffe0657": "Point: point to 7 and 3. Say they make 10. Student adds the 6.",
-  "9ad1c5df6a": "Smaller: 7 + ? = 10 first. Then 7 + ? = 11."
+  "9ad1c5df6a": "Smaller: 7 + ? = 10 first. Then 7 + ? = 11.",
+  "b8764b0991": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

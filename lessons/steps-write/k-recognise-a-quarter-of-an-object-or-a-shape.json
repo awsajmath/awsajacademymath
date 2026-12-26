@@ -423,5 +423,39 @@
    "I circle Yes."
   ],
   "answer": "Yes, one fourth is shaded."
+ },
+ "youdo-9": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Draw 1 line down the middle.",
+   "Draw 1 line across the middle. There are 4 equal parts.",
+   "In the next square, draw 3 lines down. Make 4 equal strips.",
+   "So both squares show fourths."
+  ],
+  "why": "Fourths are 4 equal parts.",
+  "say": [
+   "Make 4 parts.",
+   "All the parts must be equal.",
+   "Both squares show fourths."
+  ],
+  "answer": "Both squares show fourths. 2 lines from corner to corner also work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["line", 175, 6, 175, 206, "r"], ["line", 75, 106, 275, 106, "r"], ["line", 415, 6, 415, 206, "r"], ["line", 465, 6, 465, 206, "r"], ["line", 515, 6, 515, 206, "r"]]}]}
+ },
+ "youdo-10": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Each rectangle has 4 equal parts.",
+   "Color the 1st part in the first rectangle.",
+   "Color a different part in the other 2.",
+   "So one fourth of each rectangle is colored."
+  ],
+  "why": "Any 1 of 4 equal parts is one fourth.",
+  "say": [
+   "Color 1 part.",
+   "Leave 3 parts white.",
+   "One fourth of each rectangle is colored."
+  ],
+  "answer": "One fourth of each rectangle is colored. Any 1 of the 4 parts is one fourth.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M100 6h110v64h-110z", "r"], ["paint", "M210 86h110v64h-110z", "b"], ["paint", "M430 166h110v64h-110z", "g"]]}]}
  }
 }

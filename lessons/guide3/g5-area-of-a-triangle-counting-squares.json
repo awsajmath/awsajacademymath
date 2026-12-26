@@ -234,6 +234,15 @@
     "right": "Yes. The triangle is half of a 7 by 4 rectangle (28): about 14 square cm.",
     "mistake": "Saying no because Noor did not count exactly."
    }
+  },
+  {
+   "n": 27,
+   "say": "2 half squares make 1 full square.",
+   "ask": "How many half squares make 2 full squares?",
+   "look_for": {
+    "right": "5 full + 4 half = 7 square cm · 6 full + 2 half = 7 square cm · 4 full + 6 half = 7 square cm. Also 3 and 8, 2 and 10, or 1 and 12.",
+    "mistake": "Counts each half square as 1: 5 full + 2 half."
+   }
   }
  ]
 }

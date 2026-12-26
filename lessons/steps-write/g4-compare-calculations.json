@@ -466,35 +466,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: 16,953 + 23,671. We use the fact.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "The fact is 16,853 + 23,671 = 40,524.",
-   "16,953 is 100 more than 16,853.",
-   "23,671 is the same.",
-   "So the total is 100 more: 40,524 + 100 = 40,624."
+   "520 is 10 less than 530.",
+   "240 + 10 = 250 makes both sides equal.",
+   "The number must be greater than 250.",
+   "So 251 works."
   ],
-  "why": "When one part gets 100 more and the other part stays the same, the total gets 100 more.",
+  "why": "If one part goes down 10, the other goes up 10.",
   "say": [
-   "One part is 100 more.",
-   "The other part is the same.",
-   "The total is 100 more."
+   "520 is 10 less,",
+   "so the other part is 10 more.",
+   "520 + 251 > 530 + 240"
   ],
-  "answer": "16,953 + 23,671 = 40,624.",
-  "pic": {
-   "fp": "1g6uzqv",
-   "make": [
-    ["Build 16,853 with place value counters.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 1, "Th": 6, "H": 8, "T": 5, "O": 3}]}],
-    ["Put 1 more hundred. Now it is 16,953. Only the hundreds changed.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 1, "Th": 6, "H": 9, "T": 5, "O": 3}], "add": {"H": 1}, "hl": ["H"]}],
-    ["Now build the total, 40,524. Take 1 more hundred for it too. Where does it go?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "H": 5, "T": 2, "O": 4}, {"H": 1}]}]
-   ],
-   "see": [
-    ["Draw the fact as a bar. The 2 parts make 40,524.", {"k": "bar", "rows": [{"parts": [[16853, "16,853", "o"], [23671, "23,671", "g"]], "top": "40,524"}]}],
-    ["Compare the first numbers. 16,953 has 1 more hundred.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["16,853", "16,953"], "hl": ["H"]}],
-    ["The second number is the same. Only the first number is 100 more.", {"k": "tab", "head": ["first", "second", "total"], "rows": [["16,853", "23,671", "40,524"], ["16,953", "23,671", "?"]], "top": [], "side": [[0, 1, "+ 100"]]}],
-    ["So jump 100 more from 40,524. Write the new total.", {"k": "line", "lo": 40324, "hi": 40724, "step": 100, "lab": [40524], "ask": [40624], "pts": [[40524]], "jumps": [[40524, 40624, "+ 100"]]}]
-   ]
-  },
-  "fill": ["40,624"]
+  "answer": "520 + 251 > 530 + 240 · 520 + 300 > 530 + 240 · 520 + 275 > 530 + 240. Any number greater than 250 works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["520 + ? > 530 + 240"]}]], "write": [{"k": "eq", "rows": ["520 + ? > 530 + 240"]}, {"k": "eq", "rows": ["520 + ? > 530 + 240"]}, {"k": "eq", "rows": ["520 + ? > 530 + 240"]}, {"k": "eq", "rows": ["520 + 251 > 530 + 240", "520 + 300 > 530 + 240", "520 + 275 > 530 + 240"]}]}
  },
  "youdo-7": {
   "goal": "We decide: is 2,168 − 437 greater than 2,168 − 435?",
@@ -658,5 +644,21 @@
   ],
   "answer": "b) 7,350 − 2,040 has the greatest answer.",
   "pic": {"first": true, "make": [["Cut 3 equal strips. Each strip is 7,350.", {"k": "bar", "rows": [{"lab": "a", "parts": [[7350, "7,350", "g"]]}, {"lab": "b", "parts": [[7350, "7,350", "g"]]}, {"lab": "c", "parts": [[7350, "7,350", "g"]]}]}], ["Fold back the part we take away from each strip.", {"k": "bar", "rows": [{"lab": "a", "parts": [[5210, "left", "g"], [2140, "− 2,140", "w", "x"]]}, {"lab": "b", "parts": [[5310, "left", "g"], [2040, "− 2,040", "w", "x"]]}, {"lab": "c", "parts": [[5110, "left", "g"], [2240, "− 2,240", "w", "x"]]}]}], ["Look at the green parts. Which is the longest?", {"k": "bar", "rows": [{"lab": "a", "parts": [[5210, "left", "g"], [2140, "− 2,140", "w", "x"]]}, {"lab": "b", "parts": [[5310, "left", "g"], [2040, "− 2,040", "w", "x"]]}, {"lab": "c", "parts": [[5110, "left", "g"], [2240, "− 2,240", "w", "x"]]}]}]], "see": [["Look at the first number. It is the same in all 3.", {"k": "bar", "rows": [{"lab": "a", "parts": [[7350, "7,350", "g"]]}, {"lab": "b", "parts": [[7350, "7,350", "g"]]}, {"lab": "c", "parts": [[7350, "7,350", "g"]]}]}], ["Cross out the part we take away.", {"k": "bar", "rows": [{"lab": "a", "parts": [[5210, "left", "g"], [2140, "− 2,140", "w", "x"]]}, {"lab": "b", "parts": [[5310, "left", "g"], [2040, "− 2,040", "w", "x"]]}, {"lab": "c", "parts": [[5110, "left", "g"], [2240, "− 2,240", "w", "x"]]}]}], ["So find the smallest part taken away. Circle a, b or c.", [{"k": "bar", "rows": [{"lab": "a", "parts": [[5210, "left", "g"], [2140, "− 2,140", "w", "x"]]}, {"lab": "b", "parts": [[5310, "left", "g"], [2040, "− 2,040", "w", "x"]]}, {"lab": "c", "parts": [[5110, "left", "g"], [2240, "− 2,240", "w", "x"]]}]}, {"k": "eq", "rows": ["2,040 < 2,140 < 2,240"]}]]], "write": [{"k": "bar", "rows": [{"lab": "a", "parts": [[7350, "7,350", "g"]]}, {"lab": "b", "parts": [[7350, "7,350", "g"]]}, {"lab": "c", "parts": [[7350, "7,350", "g"]]}]}, {"k": "bar", "rows": [{"lab": "a", "parts": [[5210, "left", "g"], [2140, "− 2,140", "w", "x"]]}, {"lab": "b", "parts": [[5310, "left", "g"], [2040, "− 2,040", "w", "x"]]}, {"lab": "c", "parts": [[5110, "left", "g"], [2240, "− 2,240", "w", "x"]]}]}, [{"k": "bar", "rows": [{"lab": "a", "parts": [[5210, "left", "g"], [2140, "− 2,140", "w", "x"]]}, {"lab": "b", "parts": [[5310, "left", "g"], [2040, "− 2,040", "w", "x"]]}, {"lab": "c", "parts": [[5110, "left", "g"], [2240, "− 2,240", "w", "x"]]}]}, {"k": "eq", "rows": ["2,040 < 2,140 < 2,240"]}], [{"k": "bar", "rows": [{"lab": "a", "parts": [[5210, "left", "g"], [2140, "− 2,140", "w", "x"]]}, {"lab": "b", "parts": [[5310, "left", "g"], [2040, "− 2,040", "w", "x"]]}, {"lab": "c", "parts": [[5110, "left", "g"], [2240, "− 2,240", "w", "x"]]}]}, {"k": "eq", "rows": ["2,040 < 2,140 < 2,240"]}]]}
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Both sides start at 900.",
+   "The left side must be smaller.",
+   "Take away more on the left: 350 is more than 250.",
+   "So 900 − 350 < 900 − 250."
+  ],
+  "why": "Taking away more leaves less.",
+  "say": [
+   "Take away more, and less is left.",
+   "900 − 350 < 900 − 250"
+  ],
+  "answer": "900 − 350 < 900 − 250 · 900 − 450 < 900 − 250 · 900 − 450 < 900 − 350. These are the only 3 ways. The first card is greater.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["900 − ? < 900 − ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["900 − ? < 900 − ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["900 − ? < 900 − ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["900 − 350 < 900 − 250", "900 − 450 < 900 − 250", "900 − 450 < 900 − 350"]}]]}
  }
 }

@@ -548,5 +548,39 @@
     ["So write the name of the biggest angle in this triangle.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [0, 3]], "right": [0], "c": "o"}]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Pick ÷ 100. The digits move 2 places right.",
+   "Work backward: move 0.47 2 places left.",
+   "That is 47.",
+   "So 47 ÷ 100 = 0.47."
+  ],
+  "why": "Dividing makes each digit worth less.",
+  "say": [
+   "÷ 100 moves",
+   "the digits 2 places right.",
+   "47 ÷ 100 = 0.47"
+  ],
+  "answer": "47 ÷ 100 = 0.47 · 4.7 ÷ 10 = 0.47 · 470 ÷ 1,000 = 0.47. The digits stay 4 and 7. Only their places change.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 100 = 0.47"]}]], "write": [{"k": "eq", "rows": ["? ÷ 100 = 0.47"]}, {"k": "eq", "rows": ["? ÷ 100 = 0.47"]}, {"k": "eq", "rows": ["47 ÷ 100 = 0.47"]}, {"k": "eq", "rows": ["47 ÷ 100 = 0.47", "4.7 ÷ 10 = 0.47", "470 ÷ 1,000 = 0.47"]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Make 608.",
+   "÷ 100: every digit moves 2 places right.",
+   "6 ones, 0 tenths, 8 hundredths.",
+   "So 608 ÷ 100 = 6.08."
+  ],
+  "why": "A 0 in the middle keeps the other digits in their places.",
+  "say": [
+   "÷ 100 moves every",
+   "digit 2 places right.",
+   "608 ÷ 100 = 6.08"
+  ],
+  "answer": "608 ÷ 100 = 6.08 · 680 ÷ 100 = 6.8 · 806 ÷ 100 = 8.06. Also 860 ÷ 100 = 8.6. There are 4 ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["608 ÷ 100 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["608 ÷ 100 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["608 ÷ 100 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["608 ÷ 100 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["608 ÷ 100 = 6.08", "680 ÷ 100 = 6.8", "806 ÷ 100 = 8.06"]}]]}
  }
 }

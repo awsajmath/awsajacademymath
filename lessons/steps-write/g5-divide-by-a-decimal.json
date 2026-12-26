@@ -469,38 +469,37 @@
   "fill": ["6"]
  },
  "youdo-7": {
-  "boxes": ["2.80", "8"],
-  "goal": "We find: the money left, then how many stickers Sara buys.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Take away the pen: 5.00 − 2.20 = 2.80. QR 2.80 is left.",
-   "Each sticker is QR 0.35. Find how many 0.35s are in 2.80.",
-   "Make both numbers 100 times bigger: 280 ÷ 35.",
-   "Count in 35s: 35, 70, 105, 140, 175, 210, 245, 280.",
-   "So 280 ÷ 35 = 8. QR 2.80 is left and Sara buys 8 stickers."
+   "Try QR 0.50.",
+   "3 ÷ 0.5 = 30 ÷ 5.",
+   "30 ÷ 5 = 6, with none left.",
+   "So she can buy 6 stickers for QR 0.50 each."
   ],
-  "why": "First find the money left. Then find how many groups of 0.35 fit.",
+  "why": "We cannot buy a part of a sticker.",
   "say": [
-   "2.80 riyals are left.",
-   "280 divided by 35 is 8.",
-   "Sara buys 8 stickers."
+   "Make the divisor a whole number first.",
+   "QR 3 ÷ QR 0.50",
+   "= 6 stickers"
   ],
-  "answer": "Money left: QR 2.80. Stickers: 8.",
-  "pic": {
-   "fp": "abhcgj",
-   "make": [
-    ["Take QR 5 in notes and coins.", {"k": "money", "items": ["QR 1", "QR 1", "50 dh", "10 dh", "10 dh", "10 dh", "QR 1", "QR 1", "10 dh", "10 dh"]}],
-    ["The pen is QR 2.20. Take away 2 notes of QR 1 and 2 coins of 10 dh.", {"k": "money", "items": ["QR 1", "QR 1", "50 dh", "10 dh", "10 dh", "10 dh", "QR 1", "QR 1", "10 dh", "10 dh"], "x": 4}],
-    ["A sticker is 35 dh. Exchange the money left for small coins. Make piles of 35 dh.", {"k": "grp", "n": 3, "each": 35, "as": "txt", "t": "35 dh"}],
-    ["Make piles until all the money is used. Count the piles.", {"k": "grp", "n": 8, "each": 35, "as": "txt", "t": "35 dh"}]
-   ],
-   "see": [
-    ["Read the story two times. Circle QR 5, QR 2.20 and QR 0.35.", {"k": "story", "nums": ["QR 5", "pen QR 2.20", "sticker QR 0.35"], "q": "How many stickers does Sara buy?"}],
-    ["Draw a bar for QR 5. The pen is one part. The rest is for stickers.", {"k": "bar", "rows": [{"top": "QR 5", "parts": [[2.2, "pen 2.20", "o"], [2.8, "?", "w"]]}]}],
-    ["Find the money left. Line up the points.", {"k": "col", "op": "−", "rows": ["5.00", "2.20"], "ans": "?"}],
-    ["Count on in 35s, in dirhams. Stop at the money left.", {"k": "line", "lo": 0, "hi": 280, "step": 35, "ask": [280], "jumps": [[0, 35, "35"], [35, 70, "35"], [70, 105, "35"], [105, 140, "35"], [140, 175, "35"], [175, 210, "35"], [210, 245, "35"], [245, 280, "35"]]}],
-    ["So write the money left. Then divide it by 0.35. Write how many stickers.", {"k": "eq", "rows": ["5.00 − 2.20 = ?", "? ÷ 0.35 = ?"]}]
-   ]
-  },
-  "fill": ["2.80", "2.80", "8"]
+  "answer": "QR 3 ÷ QR 0.50 = 6 stickers · QR 3 ÷ QR 0.30 = 10 stickers · QR 3 ÷ QR 0.60 = 5 stickers. With QR 0.40 and QR 0.70, some money is left.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["QR 3 ÷ QR 0.50 = ? stickers"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["QR 3 ÷ QR 0.50 = ? stickers"]}], [{"k": "own"}, {"k": "eq", "rows": ["QR 3 ÷ QR 0.50 = ? stickers"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["QR 3 ÷ QR 0.50 = 6 stickers", "QR 3 ÷ QR 0.30 = 10 stickers", "QR 3 ÷ QR 0.60 = 5 stickers"]}]]}
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick the divisor: 0.2.",
+   "6 groups of 0.2 make 1.2.",
+   "Check: 1.2 ÷ 0.2 = 12 ÷ 2 = 6.",
+   "So 1.2 ÷ 0.2 = 6."
+  ],
+  "why": "Dividing asks how many groups there are.",
+  "say": [
+   "There are 6 groups.",
+   "Pick the size of 1 group.",
+   "1.2 ÷ 0.2 = 6"
+  ],
+  "answer": "1.2 ÷ 0.2 = 6 · 1.8 ÷ 0.3 = 6 · 3 ÷ 0.5 = 6. Check: 6 × the divisor = the first number.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 0.2 = 6"]}]], "write": [{"k": "eq", "rows": ["? ÷ 0.2 = 6"]}, {"k": "eq", "rows": ["1.2 ÷ 0.2 = 6"]}, {"k": "eq", "rows": ["1.2 ÷ 0.2 = 6"]}, {"k": "eq", "rows": ["1.2 ÷ 0.2 = 6", "1.8 ÷ 0.3 = 6", "3 ÷ 0.5 = 6"]}]}
  }
 }

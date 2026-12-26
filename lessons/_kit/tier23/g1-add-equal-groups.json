@@ -30,6 +30,8 @@
   "6015d98158": "Fewer: find 5 + 5 + 5 only. Then ask, is 3 + 3 + 3 + 3 + 3 also 15?",
   "c531c00a53": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "35ba0f626a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "b466b3e192": "Fewer: 2 towers first (5 + 5). Then all 4 towers."
+  "b466b3e192": "Fewer: 2 towers first (5 + 5). Then all 4 towers.",
+  "bc6c451345": "Give the first number. The student finds the rest, then tries a different first number.",
+  "86ebd3e4b5": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

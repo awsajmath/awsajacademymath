@@ -33,7 +33,8 @@ body.fill .fillin.fillearn.learntop .chip>b:first-child:has(+.hear-b){display:in
   function stop() { if (au) { au.pause(); au = null; } if (onB) onB.classList.remove('on'); onB = null; }
   function play(lang, word, b) {
     stop(); const f = (D[lang] || {})[key(word)]; if (!f) return false;
-    const a = au = new Audio(DIR + 'audio/' + f + '.mp3'); if (b) { onB = b; b.classList.add('on'); }
+    const a = au = new Audio(DIR + 'audio/' + f + '.mp3'); if (lang === 'en') a.playbackRate = 0.75;   // Tim, 26 Dec: words at .75; the Arabic files are already that slow
+    if (b) { onB = b; b.classList.add('on'); }
     a.onended = a.onerror = () => { if (au === a) stop(); };
     const p = a.play(); if (p && p.catch) p.catch(() => { if (au === a) stop(); });
     return true;

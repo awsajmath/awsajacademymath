@@ -335,20 +335,22 @@
   "keep": [-1, 0, {"k": "line", "lo": 45, "hi": 49, "step": 1, "ask": [47]}, {"k": "gk", "p": [["hs", 41, 50, {"m": {"46": "r", "47": "g", "48": "b"}}], ["opt", [["45", "dim"], ["47", "now"], ["49", "dim"]]]]}]
  },
  "youdo-6": {
-  "goal": "We find: the × sentence for 2 groups of 5.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "There are 2 groups.",
-   "There are 5 in each group.",
-   "Count in 5s: 5, 10.",
-   "So 2 × 5 = 10."
+   "Pick how many are in each group: 5.",
+   "Write 5 three times: 5 + 5 + 5 = 15.",
+   "There are 3 groups of 5: 3 × 5.",
+   "So 3 × 5 = 15."
   ],
-  "why": "× means groups of, and 2 groups of 5 make 10.",
+  "why": "The first number counts the groups. The second counts how many in each group.",
   "say": [
-   "2 groups of 5.",
-   "5, 10.",
-   "2 × 5 = 10."
+   "3 equal groups means",
+   "the same number 3 times.",
+   "5 + 5 + 5",
+   "= 15 → 3 × 5 = 15"
   ],
-  "answer": "2 groups of 5 is 2 × 5 = 10."
+  "answer": "5 + 5 + 5 = 15 → 3 × 5 = 15 · 2 + 2 + 2 = 6 → 3 × 2 = 6. 3 groups of 10 make 30. That also works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["5 + 5 + 5 = ? → 3 × 5 = ?"]}]], "write": [{"k": "eq", "rows": ["5 + 5 + 5 = ? → 3 × 5 = ?"]}, {"k": "eq", "rows": ["5 + 5 + 5 = 15 → 3 × 5 = 15"]}, {"k": "eq", "rows": ["5 + 5 + 5 = 15 → 3 × 5 = 15"]}, {"k": "eq", "rows": ["5 + 5 + 5 = 15 → 3 × 5 = 15", "2 + 2 + 2 = 6 → 3 × 2 = 6"]}]}
  },
  "youdo-7": {
   "boxes": ["4", "4"],

@@ -456,5 +456,39 @@
    "I circle No."
   ],
   "answer": "No, half of the rectangle is not shaded."
+ },
+ "youdo-9": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Find the middle of the top. Draw a line down.",
+   "The 2 parts are equal.",
+   "In the next square, draw from corner to corner.",
+   "So both squares are cut in half."
+  ],
+  "why": "Half means 1 of 2 equal parts.",
+  "say": [
+   "Draw 1 line.",
+   "The 2 parts must be equal.",
+   "Both squares are cut in half."
+  ],
+  "answer": "Both squares are cut in half. Up and down, across, or corner to corner.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["line", 175, 6, 175, 206, "r"], ["line", 365, 6, 565, 206, "r"]]}]}
+ },
+ "youdo-10": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Each big square has 4 equal parts.",
+   "Color the 2 top parts. 2 parts are white.",
+   "In the next square, color the 2 left parts.",
+   "So half of each big square is colored."
+  ],
+  "why": "Half is colored and half is white. They are equal.",
+  "say": [
+   "Color 2 of the 4 parts.",
+   "Leave 2 white.",
+   "Half of each big square is colored."
+  ],
+  "answer": "Half of each big square is colored. Any 2 of the 4 small squares are right.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M75 6h100v100h-100z", "r"], ["paint", "M175 6h100v100h-100z", "r"], ["paint", "M365 6h100v100h-100z", "b"], ["paint", "M365 106h100v100h-100z", "b"]]}]}
  }
 }

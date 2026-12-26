@@ -184,20 +184,21 @@
   "keep": [{"k": "arr", "r": 2, "c": 7, "as": "sq", "top": "7 cm", "side": "2 cm"}, [{"k": "arr", "r": 2, "c": 7, "as": "sq", "top": "7 cm", "side": "2 cm"}, {"k": "eq", "rows": ["2 × 7 = ?"], "size": 36}], 1, [{"k": "arr", "r": 2, "c": 7, "as": "sq", "top": "7 cm", "side": "2 cm"}, {"k": "eq", "rows": ["2 × 7 = 14", "Area = 14 square cm"], "size": 32}]]
  },
  "youdo-6": {
-  "goal": "We find: the shapes with an area of 12 square units.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Shape A: 3 rows of 4. Count in 4s: 4, 8, 12 square units. Yes.",
-   "Shape B: 2 rows of 6. Count in 6s: 6, 12 square units. Yes.",
-   "Shape C: 3 rows of 5. Count in 5s: 5, 10, 15 square units. No.",
-   "So circle A and B."
+   "Find 2 numbers that multiply to 18: 3 and 6.",
+   "Draw 3 rows of 6 squares.",
+   "2 × 9 = 18 too. Draw 2 rows of 9 squares.",
+   "So 3 × 6 and 2 × 9 both work."
   ],
-  "why": "We count the squares in each shape and check if it is 12.",
+  "why": "Different rows can use the same number of squares.",
   "say": [
-   "Count each shape.",
-   "Is it 12?",
-   "I circle A and B."
+   "Rows times squares",
+   "in each row makes the area.",
+   "3 × 6 = 18 square units"
   ],
-  "answer": "Shape A and Shape B have an area of 12 square units."
+  "answer": "3 × 6 = 18 square units · 2 × 9 = 18 square units. A turned rectangle (6 × 3) is the same rectangle.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["fill", 47.86666666666667, 3.0, 251.2, 125.6, "y"], ["path", "M47.87 3h251.2v125.6h-251.2z", "r"], ["t", 173.46666666666667, 65.8, "3 × 6", "k", 26], ["fill", 47.86666666666667, 170.46666666666667, 376.8, 83.73333333333333, "y"], ["path", "M47.87 170.47h376.8v83.73h-376.8z", "r"], ["t", 236.26666666666668, 212.33333333333334, "2 × 9", "k", 26]]}, {"k": "eq", "rows": ["3 × 6 = 18 square units", "2 × 9 = 18 square units"]}]]}
  },
  "exit-0": {
   "goal": "We find: the area of the rectangle.",
@@ -286,21 +287,22 @@
   "keep": [0, {"k": "line", "lo": 0, "hi": 24, "step": 3, "lab": 3, "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"], [15, 18, "+3"], [18, 21, "+3"], [21, 24, "+3"]]}, [{"k": "arr", "r": 3, "c": 8, "as": "sq", "top": "8 cm", "side": "3 cm"}, {"k": "eq", "rows": ["3 × 8 = 24", "Side = 8 cm"], "size": 32}]]
  },
  "youdo-7": {
-  "goal": "We find: how many tiles cover the floor.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "The sides are 9 m and 6 m. That makes 6 rows of 9 squares.",
-   "6 rows of 9: 6 × 9.",
-   "Count in 9s on the number line, 6 jumps: 9, 18, 27, 36, 45.",
-   "So 6 × 9 = 54. It takes 54 tiles."
+   "Area = 4 × length.",
+   "4 × 5 = 20 is not greater than 20.",
+   "4 × 6 = 24, 4 × 7 = 28 and 4 × 8 = 32 work.",
+   "4 × 9 = 36 is too big.",
+   "So the lengths are 6 m, 7 m and 8 m."
   ],
-  "why": "6 rows of 9 squares is 6 × 9. Area counts every square inside.",
+  "why": "Area is width times length.",
   "say": [
-   "6 rows of 9.",
-   "Count in 9s, 6 jumps.",
-   "It takes 54 tiles."
+   "The area is 4 times the length.",
+   "The lengths are 6 m,",
+   "7 m and 8 m."
   ],
-  "answer": "It takes 54 tiles.",
-  "keep": [{"k": "arr", "r": 6, "c": 9, "as": "sq", "top": "9 m", "side": "6 m"}, [{"k": "arr", "r": 6, "c": 9, "as": "sq", "top": "9 m", "side": "6 m"}, {"k": "eq", "rows": ["6 × 9 = ?"], "size": 36}], 1, [{"k": "arr", "r": 6, "c": 9, "as": "sq", "top": "9 m", "side": "6 m"}, {"k": "eq", "rows": ["6 × 9 = 54", "54 tiles"], "size": 32}]]
+  "answer": "6 m, 7 m and 8 m. 5 m makes exactly 20.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? m"]}]], "write": [{"k": "eq", "rows": ["? m"]}, {"k": "eq", "rows": ["? m"]}, {"k": "eq", "rows": ["? m"]}, {"k": "eq", "rows": ["? m"]}, {"k": "eq", "rows": ["? m"]}]}
  },
  "warm-0": {
   "goal": "We find: 48 ÷ 4 = ?",

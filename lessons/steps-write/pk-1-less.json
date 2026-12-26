@@ -429,28 +429,21 @@
   }
  },
  "youdo-5": {
-  "goal": "We find: how to draw 1 less dot.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Here are 3 dots.",
-   "Draw 1 less. How many dots?",
-   "So draw 2 dots. 2 is 1 less than 3."
+   "Count the cubes: 4, 1, 5 and 2.",
+   "Start with 5. Take 1 away: 4.",
+   "Circle 5 and 4.",
+   "So 4 is 1 less than 5."
   ],
-  "why": "1 less than 3 is the number before 3.",
+  "why": "Taking 1 cube off makes the number just before.",
   "say": [
-   "3 dots. Now 1 less.",
-   "1 less than 3 is 2."
+   "Count each tower.",
+   "Find 2 that are 1 apart.",
+   "4 is 1 less than 5."
   ],
-  "answer": "2 dots are drawn. 1 less than 3 is 2.",
-  "pic": {
-   "fp": "flfnjp",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, -4, 266, 314], "marks": [["t", 43, 72, "1", "k", 17], ["t", 129, 72, "2", "k", 17], ["t", 215, 72, "3", "k", 17]]},
-    {"k": "own", "crop": [-4, -4, 266, 314], "marks": [["t", 127, 207, "?", "k", 30]]},
-    {"k": "own", "crop": [-4, -4, 266, 314], "marks": [["paint", "M66.5 195a17.5 17.5 0 1 0 35.0 0a17.5 17.5 0 1 0 -35.0 0Z", "b"], ["paint", "M152.5 195a17.5 17.5 0 1 0 35.0 0a17.5 17.5 0 1 0 -35.0 0Z", "b"], ["t", 84, 232, "1", "k", 30], ["t", 170, 232, "2", "b", 38]]}
-   ]
-  }
+  "answer": "4 is 1 less than 5. The towers of 2 and 1 also work.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 56, 49, 74, 198, "r"], ["ring", 352, 3, 74, 244, "r"]]}]}
  },
  "exit-0": {
   "goal": "We find: how many fingers are up now.",
@@ -501,5 +494,22 @@
     {"k": "own", "crop": [-6, -46, 380, 136], "marks": [["path", "M180 -2Q148.0 -46 116 -2M123.4 -5.1L116 -2L116.6 -10.0", "o"], ["path", "M95 9h34a14 14 0 0 1 14 14v34a14 14 0 0 1 -14 14h-34a14 14 0 0 1 -14 -14v-34a14 14 0 0 1 14 -14Z", "b"]]}
    ]
   }
+ },
+ "youdo-6": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 5 fish.",
+   "Cross out 1 fish.",
+   "Count the fish that are left: 4.",
+   "So 1 less than 5 is 4."
+  ],
+  "why": "1 less is the number just before.",
+  "say": [
+   "Draw your fish. 1 fish swims away.",
+   "Count again.",
+   "1 less than 5 is 4."
+  ],
+  "answer": "1 less than 5 is 4. 2 leaves 1. 3 leaves 2. 4 leaves 3.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M169.8 70L142.5 44.8L142.5 95.2z", "o"], ["paint", "M161.4 70a42 28.35 0 1 1 84 0a42 28.35 0 1 1 -84 0z", "o"], ["path", "M224.4 63.7h.1", "k"], ["paint", "M294.8 70L267.5 44.8L267.5 95.2z", "o"], ["paint", "M286.4 70a42 28.35 0 1 1 84 0a42 28.35 0 1 1 -84 0z", "o"], ["path", "M349.4 63.7h.1", "k"], ["paint", "M419.8 70L392.5 44.8L392.5 95.2z", "o"], ["paint", "M411.4 70a42 28.35 0 1 1 84 0a42 28.35 0 1 1 -84 0z", "o"], ["path", "M474.4 63.7h.1", "k"], ["paint", "M229.8 180L202.5 154.8L202.5 205.2z", "o"], ["paint", "M221.4 180a42 28.35 0 1 1 84 0a42 28.35 0 1 1 -84 0z", "o"], ["path", "M284.4 173.7h.1", "k"], ["paint", "M359.8 180L332.5 154.8L332.5 205.2z", "o"], ["paint", "M351.4 180a42 28.35 0 1 1 84 0a42 28.35 0 1 1 -84 0z", "o"], ["path", "M414.4 173.7h.1", "k"], ["x", 337, 140, 96, 80]]}]}
  }
 }

@@ -551,5 +551,39 @@
   ],
   "answer": "False. A fourth of 12 is 3.",
   "pic": {"fp": "19zopbq", "make": [["Take a paper strip with 4 equal parts.", {"k": "own", "crop": [0, -6, 376, 140], "marks": [["fill", 138, 0, 100, 26, "w"], ["fill", 11, 49, 84, 76, "w"], ["fill", 101, 49, 84, 76, "w"], ["fill", 191, 49, 84, 76, "w"], ["fill", 281, 49, 84, 76, "w"]]}], ["Take 12 counters. Share them into the 4 parts.", {"k": "own", "crop": [0, -6, 376, 184], "marks": [["fill", 11, 84, 84, 41, "w"], ["fill", 101, 84, 84, 41, "w"], ["fill", 191, 84, 84, 41, "w"], ["fill", 281, 84, 84, 41, "w"], ["path", "M43,158 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M47,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M51,158 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0", "r"], ["path", "M133,158 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M137,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M141,158 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0", "r"], ["path", "M223,158 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M227,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M231,158 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0", "r"], ["path", "M313,158 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M317,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M321,158 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0", "r"], ["arrow", 53, 142, 53, 92], ["arrow", 143, 142, 143, 92], ["arrow", 233, 142, 233, 92], ["arrow", 323, 142, 323, 92]]}], ["All 12 are on the strip. Is every part the same?", {"k": "own", "crop": [0, -6, 376, 140]}], ["Yousef says 1 part has 4. Count 1 part to check.", {"k": "own", "crop": [0, -6, 376, 140], "marks": [["path", "M8,46 L98,46 L98,128 L8,128 Z", "b"]]}]], "see": [["Look at the bar. It has 12 dots in all.", {"k": "own", "crop": [0, -6, 376, 140], "marks": [["ring", 160, 1, 56, 28]]}], ["The bar has 4 equal parts. 1 part is a fourth.", {"k": "own", "crop": [0, -6, 376, 140], "marks": [["path", "M8,46 L98,46 L98,128 L8,128 Z", "b"]]}], ["Yousef says a fourth is 4. Count 1 part: 1, 2 ...", {"k": "own", "crop": [0, -6, 376, 140], "marks": [["path", "M8,46 L98,46 L98,128 L8,128 Z", "b"], ["t", 37, 67, "1", "k", 24], ["t", 69, 67, "2", "k", 24]]}], ["Did you count all of the part? Is it 4?", {"k": "own", "crop": [0, -6, 376, 140], "marks": [["path", "M8,46 L98,46 L98,128 L8,128 Z", "b"], ["t", 37, 67, "1", "k", 24], ["t", 69, 67, "2", "k", 24], ["t", 53, 99, "?", "k", 26]]}], ["So circle True or False. Write how many in 1 part.", [{"k": "own", "crop": [0, -6, 376, 140], "h": 170, "marks": [["path", "M8,46 L98,46 L98,128 L8,128 Z", "b"]]}, {"k": "cards", "items": ["True", "False"]}]]]}
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick card 8. Draw 8 dots.",
+   "Make 4 equal groups.",
+   "Each group has 2.",
+   "So a fourth of 8 is 2."
+  ],
+  "why": "A fourth is 1 of 4 equal groups.",
+  "say": [
+   "Make 4 equal groups.",
+   "Look at 1 group.",
+   "A fourth of 8 is 2."
+  ],
+  "answer": "A fourth of 8 is 2 · A fourth of 12 is 3 · A fourth of 16 is 4. These are all the ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A fourth of 8 is ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A fourth of 8 is ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["A fourth of 8 is ?."]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["A fourth of 8 is 2.", "A fourth of 12 is 3.", "A fourth of 16 is 4."]}]]}
+ },
+ "youdo-10": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Look at the plates: 3, 2, 3 and 1.",
+   "Draw more to make 3 on each plate.",
+   "Count all: 12.",
+   "So a fourth of 12 is 3."
+  ],
+  "why": "Fourths are 4 equal groups.",
+  "say": [
+   "Make all 4 plates equal.",
+   "Count all the counters.",
+   "A fourth of 12 is 3."
+  ],
+  "answer": "A fourth of 12 is 3. 4 on each plate also works: a fourth of 16 is 4.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A fourth of ? is 3."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A fourth of ? is 3."]}], [{"k": "own"}, {"k": "eq", "rows": ["A fourth of ? is 3."]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M197.08 104.64a16.28 16.28 0 1 0 32.56 0a16.28 16.28 0 1 0 -32.56 0z", "b"], ["paint", "M570.36 51.36a16.28 16.28 0 1 0 32.56 0a16.28 16.28 0 1 0 -32.56 0z", "b"], ["paint", "M517.08 104.64a16.28 16.28 0 1 0 32.56 0a16.28 16.28 0 1 0 -32.56 0z", "b"]]}, {"k": "eq", "rows": ["A fourth of 12 is 3."]}]]}
  }
 }

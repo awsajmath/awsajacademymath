@@ -355,39 +355,40 @@
   "keep": [{"k": "open", "stops": ["64 dh", "100 dh"], "at": [0, 2]}, {"k": "open", "stops": ["64 dh", "70 dh", "100 dh"], "jumps": [[0, 1, "6 dh"]]}, {"k": "open", "stops": ["64 dh", "70 dh", "100 dh"], "jumps": [[0, 1, "6 dh"], [1, 2, "30 dh"]]}, {"k": "open", "stops": ["64 dh", "70 dh", "100 dh"], "jumps": [[0, 1, "6 dh"], [1, 2, "30 dh"], [0, 2, "36 dh", "b"]]}]
  },
  "youdo-6": {
-  "goal": "We find: 3 coins that make QR 1.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
    "QR 1 is 100 dh.",
-   "Start with the biggest coin: 50 dh. 50 dh more is needed.",
+   "Start with one 50 dh coin. 50 dh more is needed.",
    "Two 25 dh coins make 50 dh.",
-   "Check: 50, 75, 100. That is 3 coins.",
-   "So draw 50 dh, 25 dh and 25 dh."
+   "So 50 dh, 25 dh and 25 dh make QR 1."
   ],
-  "why": "50 + 25 + 25 = 100 dh, with 3 coins.",
+  "why": "Different coins can make the same 100 dh.",
   "say": [
-   "Start with 50.",
-   "Then 25 and 25.",
-   "That makes 100."
+   "QR 1 is 100 dh.",
+   "Count up to 100.",
+   "2 of 50 dh · 0",
+   "of 25 dh · 0 of 10 dh"
   ],
-  "answer": "Draw 50 dh, 25 dh and 25 dh."
+  "answer": "2 of 50 dh · 0 of 25 dh · 0 of 10 dh · 1 of 50 dh · 2 of 25 dh · 0 of 10 dh · 1 of 50 dh · 0 of 25 dh · 5 of 10 dh. 4 of 25 dh works. 0 means none of that coin.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? of 50 dh · ? of 25 dh · ? of 10 dh"]}]], "write": [{"k": "eq", "rows": ["? of 50 dh · ? of 25 dh · ? of 10 dh"]}, {"k": "eq", "rows": ["? of 50 dh · ? of 25 dh · ? of 10 dh"]}, {"k": "eq", "rows": ["? of 50 dh · ? of 25 dh · ? of 10 dh"]}, {"k": "eq", "rows": ["2 of 50 dh · 0 of 25 dh · 0 of 10 dh", "1 of 50 dh · 2 of 25 dh · 0 of 10 dh", "1 of 50 dh · 0 of 25 dh · 5 of 10 dh"]}]}
  },
  "youdo-7": {
-  "goal": "We find: how much more money Omar needs.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "2 balls cost QR 1 each: QR 2, which is 200 dh.",
-   "From 57 to 60 is 3. From 60 to 100 is 40.",
-   "3 + 40 = 43. From 100 to 200 is 100 more.",
-   "43 + 100 = 143.",
-   "So Omar needs 143 dh more."
+   "QR 1 is 100 dh.",
+   "Ali needs less than 10 dh more. Pick 5 dh.",
+   "5 less than 100 is 95.",
+   "So 95 dh + 5 dh = 100 dh."
   ],
-  "why": "57 + 143 = 200 dh, which is QR 2.",
+  "why": "QR 1 is the same as 100 dh.",
   "say": [
-   "2 balls cost 200 dh.",
-   "57 to 100 is 43.",
-   "He needs 143 dh."
+   "Less than 10 more,",
+   "so start close to 100.",
+   "95 dh + 5 dh",
+   "= 100 dh"
   ],
-  "answer": "Omar needs 143 dh more.",
-  "keep": [{"k": "gk", "p": [["bar", [["ball 1", [[100, "100 dh", "k"]]], ["ball 2", [[100, "100 dh", "k"]]]], {}], ["eq", "100 + 100 = 200 dh", 32]]}, {"k": "open", "stops": ["57", "60", "100"], "jumps": [[0, 1, "+3"], [1, 2, "+40"]]}, {"k": "gk", "p": [["bar", [["ball 1", [[57, "57", "r"], [43, "43", "b"]]], ["ball 2", [[100, "100 more", "b"]]]], {}], ["eq", "3 + 40 = 43", 32]]}, {"k": "gk", "p": [["bar", [["", [[57, "57 dh", "r"], [43, "43", "b"], [100, "100", "b"]]]], {"top": "200 dh"}], ["eq", "43 + 100 = 143", 32]]}, {"k": "gk", "p": [["bar", [["", [[57, "57 dh", "r"], [143, "143 dh", "b"]]]], {"top": "200 dh"}], ["eq", "57 + {b:143} = 200 dh", 32]]}]
+  "answer": "95 dh + 5 dh = 100 dh · 92 dh + 8 dh = 100 dh · 99 dh + 1 dh = 100 dh. Check: the first number is from 91 to 99.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? dh + ? dh = 100 dh"]}]], "write": [{"k": "eq", "rows": ["? dh + ? dh = 100 dh"]}, {"k": "eq", "rows": ["? dh + 5 dh = 100 dh"]}, {"k": "eq", "rows": ["95 dh + 5 dh = 100 dh"]}, {"k": "eq", "rows": ["95 dh + 5 dh = 100 dh", "92 dh + 8 dh = 100 dh", "99 dh + 1 dh = 100 dh"]}]}
  },
  "pre-0": {
   "goal": "We find: 6 + ? = 10",

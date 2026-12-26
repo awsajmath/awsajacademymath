@@ -27,6 +27,8 @@
   "6d6bcc6211": "I find the *total* first, / then compare with 30. | 7 × 4 = [28]. / [28] is [less] than 30. / I circle [No].",
   "98d2d4924c": "I find the *total* first, / then compare with 34. | 9 × 4 = [36]. / 36 is [greater] than 34. / I circle [Yes].",
   "849f3ca4ff": "Each jump is / *one group* of 4. | [12], [16], [20]. / 5 × 4 = [20].",
-  "974f738142": "*Double*, then / double again. | 7, [14], [28]. / 4 rows of 7: [28]. / 7 columns of 4: [28]."
+  "974f738142": "*Double*, then / double again. | 7, [14], [28]. / 4 rows of 7: [28]. / 7 columns of 4: [28].",
+  "6d3ea0b7da": "*Double*. / Then double the answer again. | [6] → [12] → [24]",
+  "63d1109cf5": "First choose how many go / in each row. | 4 × [6] / = [24] [6] × 4 = [24]"
  }
 }

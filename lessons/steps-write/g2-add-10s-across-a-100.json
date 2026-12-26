@@ -187,21 +187,21 @@
   "answer": "384 + 60 = 444."
  },
  "youdo-6": {
-  "goal": "We find: the missing digit in 772 + ?0 = 812.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Mark 772 and 812 on a number line.",
-   "Jump in tens from 772. Stop at 812.",
-   "Count the jumps. How many tens is that?",
-   "So circle 4. 772 + 40 = 812."
+   "Count on in tens: 382, 392, 402.",
+   "402 is past 400. That is 3 tens.",
+   "402 is below 450.",
+   "So 372 + 30 = 402."
   ],
-  "why": "4 jumps of 10 is 40, so the missing digit is 4.",
+  "why": "10 tens make a new hundred.",
   "say": [
-   "Jump in tens.",
-   "4 jumps of 10 is 40.",
-   "The digit is 4."
+   "372 needs 3 tens",
+   "to go past 400.",
+   "372 + 30 = 402"
   ],
-  "answer": "The missing digit is 4. 772 + 40 = 812.",
-  "keep": [0, 1, 2, {"k": "gk", "p": [["nl", 772, 812, 10, {"m": {"772": "r", "812": "b"}, "j": [[772, 782, "+10", 1], [782, 792, "+10", 1], [792, 802, "+10", 1], [802, 812, "+10", 1]]}], ["eq", "772 + [4]0 = 812", 34], ["opt", ["3", ["4", "now"], "5"]]]}]
+  "answer": "372 + 30 = 402 · 372 + 50 = 422 · 372 + 70 = 442. Also 40 and 60. There are 5 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["372 + ? = 402"]}]], "write": [{"k": "eq", "rows": ["372 + ? = 402"]}, {"k": "eq", "rows": ["372 + ? = 402"]}, {"k": "eq", "rows": ["372 + ? = 402"]}, {"k": "eq", "rows": ["372 + 30 = 402", "372 + 50 = 422", "372 + 70 = 442"]}]}
  },
  "exit-0": {
   "goal": "We find: 376 + 50 on the number line.",
@@ -308,20 +308,21 @@
   "keep": [0, 1, 3, {"k": "gk", "p": [["nl", 610, 700, 10, {"m": {"610": "r", "700": "b"}, "j": [[610, 620, "", 1], [620, 630, "", 1], [630, 640, "", 1], [640, 650, "", 1], [650, 660, "", 1], [660, 670, "", 1], [670, 680, "", 1], [680, 690, "", 1], [690, 700, "", 1]]}], ["eq", "610 + [90] = 700", 34], ["opt", ["9", ["90", "now"], "100"]]]}]
  },
  "youdo-7": {
-  "goal": "We find: how many liters are in the tank now.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "The tank has 175 liters.",
-   "Ali pours in 40: 175 + 40 = 215.",
-   "Sara pours in 50: 215 + 50 = 265.",
-   "So there are 265 liters now."
+   "Pick a number with many tens: 583.",
+   "2 tens take 583 to 603.",
+   "Add 3 more tens: 633.",
+   "So 583 + 50 = 633."
   ],
-  "why": "We add 40, then 50, to 175: 175, 215, 265.",
+  "why": "10 tens make a new hundred.",
   "say": [
-   "175 + 40 = 215.",
-   "215 + 50 = 265.",
-   "There are 265 liters."
+   "The tens make 10 or more,",
+   "so the hundreds change.",
+   "583 + 50 = 633"
   ],
-  "answer": "There are 265 liters now."
+  "answer": "583 + 50 = 633 · 260 + 70 = 330. Check: the total goes past the next hundred.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["583 + ? = ?"]}]], "write": [{"k": "eq", "rows": ["583 + ? = ?"]}, {"k": "eq", "rows": ["583 + ? = ?"]}, {"k": "eq", "rows": ["583 + ? = 633"]}, {"k": "eq", "rows": ["583 + 50 = 633", "260 + 70 = 330"]}]}
  },
  "exit-1": {
   "goal": "We find: 568 + 70, and which digits changed.",

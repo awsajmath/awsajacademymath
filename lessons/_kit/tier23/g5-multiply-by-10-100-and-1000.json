@@ -25,6 +25,8 @@
   "961ca37886": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "ead9052f0d": "Fewer: do 1.03 × 100 only. Say the number of places first.",
   "2c4fd99f3c": "Fewer: do the first 2 steps only: 6.058 × 10, then × 10.",
-  "3267b90203": "Fewer: check 2.5 × 10 = 25 only. Say the number of places first."
+  "3267b90203": "Fewer: check 2.5 × 10 = 25 only. Say the number of places first.",
+  "92eece1752": "Give the first number. The student finds the rest, then tries a different first number.",
+  "de7abaa7c2": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

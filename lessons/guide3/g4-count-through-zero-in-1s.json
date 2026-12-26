@@ -156,15 +156,24 @@
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count 5 jumps back. Go past 0.",
+   "ask": "What number comes after 0 when you count back?",
    "look_for": {
-    "right": "1: 0, −1 · 2: −1 and −4 · 3: −10, −11 · 4: True · False (−4) · True",
-    "mistake": "Circles True for \"1 less than −3 is −2\": counts up, not down."
+    "right": "3, count back 5, −2 · 1, count back 5, −4 · 4, count back 5, −1. You can start at 1, 2, 3 or 4.",
+    "mistake": "Counts the start number as jump 1."
    }
   },
   {
    "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 0, −1 · 2: −1 and −4 · 3: −10, −11 · 4: True · False (−4) · True · 5: 3, count back 5, −2 · 1, count back 5, −4 · 4, count back 5, −1. You can start at 1, 2, 3 or 4.",
+    "mistake": "Circles True for \"1 less than −3 is −2\": counts up, not down."
+   }
+  },
+  {
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "What are the missing numbers in problem 1?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Counting on, each number is 1 more than the one before.",
    "ask": "What are the missing numbers?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Colder means count down.",
    "ask": "What is the temperature now?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Count every jump, and 0 is a jump too.",
    "ask": "Where do you land?",
    "look_for": {
@@ -200,12 +209,21 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Show the jumps on the number line.",
    "ask": "Where does Amira land?",
    "look_for": {
     "right": "3, 2, 1, 0, −1, −2: she ends at −2. She owes QR 2.",
     "mistake": "Says 2: does not cross 0."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Count on. −1 comes just before 0.",
+   "ask": "What is 1 more than −1?",
+   "look_for": {
+    "right": "−3, −2, −1, 0, 1 · −1, 0, 1, 2, 3. 0 must be inside. You can start at −3, −2 or −1.",
+    "mistake": "Writes −1, −2, −3 when counting on."
    }
   }
  ]

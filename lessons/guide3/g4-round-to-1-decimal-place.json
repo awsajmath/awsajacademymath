@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is 2.31 to 1 decimal place?",
+   "say": "Look at the hundredths digit.",
+   "ask": "Which hundredths digits round up?",
    "look_for": {
-    "right": "4.25 and 4.34",
-    "mistake": "Writes 2: rounds to a whole number."
+    "right": "3.47 rounds up to 3.5 · 4.37 rounds up to 4.4. These are the only 2 ways. The hundredths digit must be 7.",
+    "mistake": "Looks at the tenths digit, not the hundredths."
    }
   },
   {
@@ -204,7 +204,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 2.31 to 1 decimal place?",
    "look_for": {
-    "right": "1: 2.3 · 2: 8.6 · 3: 4.3; 7.9 · 4: a) 2.45, b) 2.54 and d) 2.49 · 5: 3,086.2 (5 hundredths: round up) · 6: 1.7 L · 7: 4.25 and 4.34 · 8: False. 9.96 is between 9.90 and 10.00, after halfway: 10.0.",
+    "right": "1: 2.3 · 2: 8.6 · 3: 4.3; 7.9 · 4: a) 2.45, b) 2.54 and d) 2.49 · 5: 3,086.2 (5 hundredths: round up) · 6: 1.7 L · 7: 3.47 rounds up to 3.5 · 4.37 rounds up to 4.4. These are the only 2 ways. The hundredths digit must be 7. · 8: False. 9.96 is between 9.90 and 10.00, after halfway: 10.0.",
     "mistake": "Writes 2: rounds to a whole number."
    }
   },
@@ -255,11 +255,11 @@
   },
   {
    "n": 29,
-   "say": "The number rounds to 8.0.",
-   "ask": "What number is halfway between 7.9 and 8.0?",
+   "say": "5.7 is 5.70. Look on both sides of it.",
+   "ask": "Which numbers are a little less than 5.70?",
    "look_for": {
-    "right": "7.95 and 8.04",
-    "mistake": "Writes 8.05: that rounds to 8.1."
+    "right": "5.68 rounds up. 5.72 rounds down · 5.65 rounds up. 5.74 rounds down. Up: 5.65 to 5.69. Down: 5.71 to 5.74.",
+    "mistake": "Uses 5.75, but that rounds to 5.8."
    }
   }
  ]

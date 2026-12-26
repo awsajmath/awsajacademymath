@@ -15,10 +15,11 @@
   {"n": 13, "say": "Find your partner with the same amount.", "ask": "Which ones show 3?", "look_for": {"right": "3 dots and 3 fingers show the same amount.", "mistake": "Says the hand is not 3: it looks different."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "How many balls did you touch?", "look_for": {"right": "2", "mistake": "Counts one ball 2 times."}},
   {"n": 15, "say": "Look at each plate.", "ask": "Which plate has 0 dates?", "look_for": {"right": "The empty plate (in the middle).", "mistake": "Circles the plate with 1 date."}},
-  {"n": 16, "say": "Let's check our answers.", "ask": "Which plate has 0 dates?", "look_for": {"right": "1: 2 · 2: the empty plate (in the middle)", "mistake": "Circles a plate that has dates."}},
-  {"n": 17, "say": "Find the card that shows zero.", "ask": "Which card shows zero?", "look_for": {"right": "The empty card.", "mistake": "Says 1 for the blank card."}},
-  {"n": 18, "say": "Touch each dot and count.", "ask": "How many dots?", "look_for": {"right": "5", "mistake": "Counts a dot twice and circles 6."}},
-  {"n": 19, "say": "Now try this one on your own.", "ask": "How many ducks did you touch?", "look_for": {"right": "4", "mistake": "Counts one duck 2 times."}},
-  {"n": 20, "say": "Match the cards with the same amount.", "ask": "Where does the empty card go?", "look_for": {"right": "2 fingers to 2; the empty card to 0.", "mistake": "Matches the empty card to 2."}},
-  {"n": 21, "say": "Look for the fish.", "ask": "How many fish?", "look_for": {"right": "0", "mistake": "Circles 1 because the bowl is there."}}
+  {"n": 16, "say": "Pick a number. Count as you draw.", "ask": "How many dots will you draw?", "look_for": {"right": "4 dots match the number 4. If you circle 0, draw no dots.", "mistake": "Draws dots and does not stop at the number."}},
+  {"n": 17, "say": "Let's check our answers.", "ask": "Which plate has 0 dates?", "look_for": {"right": "1: 2 · 2: the empty plate (in the middle) · 3: 4 dots match the number 4. If you circle 0, draw no dots.", "mistake": "Circles a plate that has dates."}},
+  {"n": 18, "say": "Find the card that shows zero.", "ask": "Which card shows zero?", "look_for": {"right": "The empty card.", "mistake": "Says 1 for the blank card."}},
+  {"n": 19, "say": "Touch each dot and count.", "ask": "How many dots?", "look_for": {"right": "5", "mistake": "Counts a dot twice and circles 6."}},
+  {"n": 20, "say": "Now try this one on your own.", "ask": "How many ducks did you touch?", "look_for": {"right": "4", "mistake": "Counts one duck 2 times."}},
+  {"n": 21, "say": "Match the cards with the same amount.", "ask": "Where does the empty card go?", "look_for": {"right": "2 fingers to 2; the empty card to 0.", "mistake": "Matches the empty card to 2."}},
+  {"n": 22, "say": "Count each card. Look for 4.", "ask": "How many are on this card?", "look_for": {"right": "3 cards show 4. There are 3 cards: 2 dot cards and the ducks.", "mistake": "Circles 5 dots without counting."}}
  ]}

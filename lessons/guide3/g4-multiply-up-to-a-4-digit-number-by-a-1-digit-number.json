@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "First find the cost of 3 printers, then subtract it from 5,000.",
-   "ask": "How much change does the school get?",
+   "say": "The 3 laptops cost more than QR 4,500.",
+   "ask": "Is 1,400 × 3 close enough to 5,000?",
    "look_for": {
-    "right": "QR 1,205 (1,265 × 3 = 3,795; 5,000 − 3,795 = 1,205)",
-    "mistake": "Writes QR 3,795: stops after multiplying and does not find the change."
+    "right": "QR 1,550 × 3 = QR 4,650 change QR 350 · QR 1,620 × 3 = QR 4,860 change QR 140. 1 laptop costs from QR 1,501 to QR 1,666.",
+    "mistake": "Picks a price that makes more than QR 5,000."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 9,378 · 2: 7,510 · 3: b) 10,000 (5,000 × 2) · 4: 5,232 · 5: QR 1,205 (1,265 × 3 = 3,795; 5,000 − 3,795 = 1,205)",
+    "right": "1: 9,378 · 2: 7,510 · 3: b) 10,000 (5,000 × 2) · 4: 5,232 · 5: QR 1,550 × 3 = QR 4,650 change QR 350 · QR 1,620 × 3 = QR 4,860 change QR 140. 1 laptop costs from QR 1,501 to QR 1,666.",
     "mistake": "Writes 9,368 for problem 1: forgets the exchanged 1 ten."
    }
   },
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "False. 0 groups of 7,423 is 0.",
     "mistake": "Agrees with Rashid: mixes up × 0 and × 1."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Only 1 digit makes 10 or more.",
+   "ask": "Which digits × 3 make 10 or more?",
+   "look_for": {
+    "right": "2,315 × 3 = 6,945. Another way: 1,162 × 3 = 3,486.",
+    "mistake": "Uses 2 big digits, so there are 2 exchanges."
    }
   }
  ]

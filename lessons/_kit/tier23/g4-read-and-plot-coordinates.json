@@ -26,6 +26,7 @@
   "ba0f5bd00a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "0aa91638fe": "Fewer: plot (1, 1) and (2, 2) only. Ask, what do you notice?",
   "35bec7ef85": "Pair it: (0, 3) is on the y-axis at 3. Then (0, 7).",
-  "5b984f57fc": "Give the first step: y = 4 for A and B is written. Student picks one more x."
+  "5b984f57fc": "Give the first step: y = 4 for A and B is written. Student picks one more x.",
+  "4737b92367": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

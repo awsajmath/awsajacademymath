@@ -161,23 +161,20 @@
   "answer": "56 ÷ 4 = 14."
  },
  "youdo-6": {
-  "goal": "We find: how many beads each girl gets.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Huda and 3 friends is 4 people.",
-   "92 has 9 tens. Count in 4s up to 9: 4, 8. One part is 80.",
-   "The last part is 92 − 80 = 12.",
-   "80 is 8 tens. Count in 4s to 8: 4, 8.",
-   "12 ÷ 4: count in 4s to 12: 4, 8, 12.",
-   "So 80 ÷ 4 = 20 and 12 ÷ 4 = 3. 92 ÷ 4 = 20 + 3 = 23. Each girl gets 23 beads."
+   "60 is a multiple of 3: 60 ÷ 3 = 20.",
+   "72 − 60 = 12. 12 ÷ 3 = 4.",
+   "20 + 4 = 24.",
+   "So 72 = 60 + 12 and 72 ÷ 3 = 24."
   ],
-  "why": "We split 92 into parts that 4 divides. We divide each part, then add the answers.",
+  "why": "We can divide each part, then add.",
   "say": [
-   "Split into parts.",
-   "Divide each part by 4.",
-   "Add the answers.",
-   "Each girl gets 23 beads."
+   "60 and 12 are multiples of 3.",
+   "72 = 60 + 12"
   ],
-  "answer": "92 ÷ 4 = 23. Each girl gets 23 beads."
+  "answer": "72 = 60 + 12 · 72 = 30 + 42 · 72 = 45 + 27. 72 ÷ 3 = 24 every time.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["72 = 60 + ?"]}]], "write": [{"k": "eq", "rows": ["72 = 60 + ?"]}, {"k": "eq", "rows": ["72 = 60 + 12"]}, {"k": "eq", "rows": ["72 = 60 + 12"]}, {"k": "eq", "rows": ["72 = 60 + 12", "72 = 30 + 42", "72 = 45 + 27"]}]}
  },
  "exit-0": {
   "goal": "We find: 81 ÷ 3 = ?",
@@ -405,5 +402,21 @@
    "75 ÷ 3 is 25."
   ],
   "answer": "75 = 60 + 15, and 75 ÷ 3 = 25."
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "40 ÷ 4 = 10.",
+   "Add another multiple of 4: 40 + 12 = 52.",
+   "12 ÷ 4 = 3 and 10 + 3 = 13.",
+   "So 52 ÷ 4 = 13."
+  ],
+  "why": "40 and 12 are both multiples of 4.",
+  "say": [
+   "Break apart 52 into 40 and 12.",
+   "52 ÷ 4 = 13"
+  ],
+  "answer": "52 ÷ 4 = 13 · 56 ÷ 4 = 14 · 64 ÷ 4 = 16. Also 60 ÷ 4 = 15 and 68 ÷ 4 = 17.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 4 = ?"]}]], "write": [{"k": "eq", "rows": ["? ÷ 4 = ?"]}, {"k": "eq", "rows": ["52 ÷ 4 = ?"]}, {"k": "eq", "rows": ["52 ÷ 4 = 13"]}, {"k": "eq", "rows": ["52 ÷ 4 = 13", "56 ÷ 4 = 14", "64 ÷ 4 = 16"]}]}
  }
 }

@@ -666,5 +666,22 @@
   "answer": "No. 6 + 9 = 15, and 69 = 3 × 23, so 69 is not prime.",
   "pic": {"fp": "zic08c", "make": [["Make 69 with counters: 6 tens and 9 ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 6, "O": 9}]}], ["3 groups can share 6 tens. Put 2 tens in each of 3 equal rows.", {"k": "pv", "cols": "T O", "cnt": [{"T": 2}, {"T": 2}, {"T": 2}]}], ["Share the 9 ones into the 3 rows too. Is any counter left over?", {"k": "pv", "cols": "T O", "cnt": [{"T": 2, "O": 3}, {"T": 2, "O": 3}, {"T": 2, "O": 3}]}]], "see": [["Each ten is 9 and 1 more. Take out the 9s. 6 + 9 is left to test.", {"k": "bar", "rows": [{"top": "69", "parts": [[9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [15, "6 + 9", "g"]]}]}], ["6 + 9 = 15. 15 makes 3 equal rows, and 15 is in the 3 times table.", {"k": "arr", "r": 3, "c": 5, "side": "3"}], ["69 divides by 3 too. Draw 69 as 3 equal parts.", {"k": "bar", "rows": [{"top": "69", "n": [3, 23, "?"]}]}], ["So find 1 part. Does 69 have more than 2 factors? Decide if it is prime. Circle.", [{"k": "bar", "rows": [{"top": "69", "n": [3, 23, "?"]}]}, {"k": "eq", "rows": ["69 = 3 × ?"]}]]], "write": [{"k": "bar", "rows": [{"top": "69", "parts": [[9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [15, "6 + 9", "g"]]}]}, {"k": "arr", "r": 3, "c": 5, "side": "3"}, {"k": "bar", "rows": [{"top": "69", "n": [3, 23, "?"]}]}, [{"k": "bar", "rows": [{"top": "69", "n": [3, 23, "23", "o"]}]}, {"k": "eq", "rows": ["69 = 3 × 23"]}]]},
   "ask": "Is 69 prime? Use a divisibility rule. Circle Yes or No. {Yes|*No} // 6 + 9 = [15], 69 = 3 × [23]"
+ },
+ "youdo-9": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick a prime: 13.",
+   "Turn the digits around: 31.",
+   "31 has only 2 factors: 1 and 31.",
+   "So 13 and 31 are both prime."
+  ],
+  "why": "A prime number has exactly 2 factors.",
+  "say": [
+   "Check both numbers.",
+   "Can you divide by 2,",
+   "13 and 31"
+  ],
+  "answer": "13 and 31 · 17 and 71. Also 37 and 73, and 79 and 97.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["13 and ?"]}]], "write": [{"k": "eq", "rows": ["13 and ?"]}, {"k": "eq", "rows": ["13 and 31"]}, {"k": "eq", "rows": ["13 and 31"]}, {"k": "eq", "rows": ["13 and 31", "17 and 71"]}]}
  }
 }

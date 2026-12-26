@@ -381,70 +381,37 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: 2 cards that make the greatest total.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "In order: 0.72, 3.8, 4.19, 11.46.",
-   "The 2 greatest numbers are 11.46 and 4.19.",
-   "Line up the points. Hundredths: 6 + 9 = 15. Exchange 10 hundredths for 1 tenth.",
-   "Tenths: 4 + 1 + 1 = 6. Ones: 1 + 4 = 5. Tens: 1.",
-   "So 11.46 + 4.19 = 15.65."
+   "Pick a number with 1 decimal place: 4.3.",
+   "The other number has the 5 hundredths.",
+   "4.30 + 2.45 = 6.75.",
+   "So 4.3 + 2.45 = 6.75."
   ],
-  "why": "The 2 greatest numbers make the greatest total.",
+  "why": "4.3 is the same as 4.30.",
   "say": [
-   "Find the 2 greatest numbers.",
-   "Line up the points.",
-   "The total is 15.65."
+   "Line up the decimal points.",
+   "Only one number has hundredths.",
+   "4.3 + 2.45 = 6.75"
   ],
-  "answer": "11.46 + 4.19 = 15.65.",
-  "pic": {
-   "fp": "1utmo1e",
-   "make": [
-    ["Put the 4 number cards on the table.", {"k": "cards", "items": ["3.8", "4.19", "0.72", "11.46"]}],
-    ["Look at the whole number first. Put the cards in order, least to greatest.", {"k": "cards", "items": ["0.72", "3.8", "4.19", "11.46"]}],
-    ["The greatest total needs the 2 greatest numbers. Move those 2 cards together.", [{"k": "cards", "items": ["4.19", "11.46"], "now": [0, 1]}, {"k": "cards", "items": ["0.72", "3.8"]}]]
-   ],
-   "see": [
-    ["Mark the 4 numbers on a number line.", {"k": "line", "lo": 0, "hi": 12, "step": 1, "pts": [[0.72, "0.72"], [3.8, "3.8", "o"], [4.19, "4.19", "g"], [11.46, "11.46"]]}],
-    ["3.8 and 4.19 are close. Compare the ones: 3 and 4.", {"k": "pv", "cols": "T O . t h", "rows": ["3.8", "4.19", "0.72", "11.46"], "hl": ["T", "O"]}],
-    ["Write the 2 greatest numbers in columns. Line up the decimal points.", {"k": "col", "op": "+", "rows": ["11.46", "4.19"], "ans": "?"}],
-    ["So add each place. Start with the hundredths: 6 + 9. Write the total.", {"+": 1, "hi": [-2]}]
-   ]
-  },
-  "fill": ["15.65"]
+  "answer": "4.3 + 2.45 = 6.75 · 1.6 + 5.15 = 6.75. The second number must have 5 hundredths.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4.3 + ? = 6.75"]}]], "write": [{"k": "eq", "rows": ["4.3 + ? = 6.75"]}, {"k": "eq", "rows": ["4.3 + ? = 6.75"]}, {"k": "eq", "rows": ["4.3 + 2.45 = 6.75"]}, {"k": "eq", "rows": ["4.3 + 2.45 = 6.75", "1.6 + 5.15 = 6.75"]}]}
  },
  "youdo-7": {
-  "boxes": ["2", "5"],
-  "goal": "We find: the 2 missing digits.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Line up the points. Work in one place at a time.",
-   "Hundredths: 7. Tenths: 3 + 3 = 6. Both match 39.67.",
-   "Ones: 4 + ? = 9. Count on from 4 to 9.",
-   "Tens: ? + 1 = 3. Count back 1 from 3.",
-   "So the digits are 2 tens and 5 ones: 24.3 + 15.37 = 39.67."
+   "Choose ones that add to 7: 3 and 4.",
+   "Use 1, 2 and 5 after the points.",
+   "3.10 + 4.25 = 7.35.",
+   "So 3.1 + 4.25 = 7.35."
   ],
-  "why": "Each place adds on its own. Find what is missing in that place.",
+  "why": "The ones make 7, and the other parts make less than 1.",
   "say": [
-   "4 ones and 5 ones make 9.",
-   "2 tens and 1 ten make 3."
+   "The ones add to 7.",
+   "3.1 + 4.25 = 7.35"
   ],
-  "answer": "The missing digits are 2 and 5: 24.3 + 15.37 = 39.67.",
-  "pic": {
-   "fp": "1cnf2sw",
-   "make": [
-    ["Build the total, 39.67, with counters.", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 3, "O": 9, "t": 6, "h": 7}]}],
-    ["In the first number we can see 4 ones and 3 tenths. Take them away.", {"+": 1, "gone": {"O": 4, "t": 3}}],
-    ["In the second number we can see 1 ten, 3 tenths and 7 hundredths. Take them away.", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 3, "O": 5, "t": 3, "h": 7}], "gone": {"T": 1, "t": 3, "h": 7}}],
-    ["Look at what is left. The tens and the ones are the 2 missing digits.", {"k": "pv", "cols": "T O . t h", "cnt": [{"T": 2, "O": 5}]}]
-   ],
-   "see": [
-    ["Write the numbers in the chart. Line up the points. Put ? for each missing digit.", {"k": "pv", "cols": "T O . t h", "rows": [["", "?4.3"], ["+", "1?.37"], ["=", "39.67"]]}],
-    ["Check the hundredths and the tenths. 7 hundredths. 3 + 3 = 6 tenths. They work.", {"+": 1, "hl": ["t", "h"]}],
-    ["Look at the ones. 4 and how many more make 9?", [{"k": "pv", "cols": "T O . t h", "rows": [["", "?4.3"], ["+", "1?.37"], ["=", "39.67"]], "hl": ["O"]}, {"k": "eq", "rows": ["4 + ? = 9"]}]],
-    ["Look at the tens. How many and 1 more make 3?", [{"k": "pv", "cols": "T O . t h", "rows": [["", "?4.3"], ["+", "1?.37"], ["=", "39.67"]], "hl": ["T"]}, {"k": "eq", "rows": ["? + 1 = 3"]}]],
-    ["So write the 2 missing digits. Then add to check: you need 39.67.", {"k": "pv", "cols": "T O . t h", "rows": [["", "?4.3"], ["+", "1?.37"], ["=", "39.67"]]}]
-   ]
-  },
-  "fill": ["2", "5"]
+  "answer": "3.1 + 4.25 = 7.35 · 2.4 + 5.13 = 7.53. The ones must be 3 and 4, or 2 and 5.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3.? + 4.?? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3.? + 4.?? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3.1 + 4.25 = ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["3.1 + 4.25 = 7.35", "2.4 + 5.13 = 7.53"]}]]}
  },
  "wedo-1": {
   "goal": "We decide: is Rania's addition right?",

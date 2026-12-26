@@ -434,41 +434,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: where 5/6 is on the line.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Draw a mark at each dot. There are 5 new marks and 6 equal intervals.",
-   "Each interval is 1/6.",
-   "5/6 means 5 jumps of 1/6 from 0.",
-   "So jump 5 times and write A there. A is on the 5th mark, 1 jump before 1."
+   "Split the first line into 4 equal intervals.",
+   "Each interval is 1 fourth.",
+   "A is 1 interval before 1. It is 3 intervals from 0.",
+   "So A is 3 fourths."
   ],
-  "why": "6/6 is 1 whole. 5/6 is 1 jump less.",
+  "why": "Count the intervals from 0 to find the fraction.",
   "say": [
-   "Each jump is 1 sixth.",
-   "I jump 5 times from 0.",
-   "A is 1 jump before 1."
+   "The denominator is the number",
+   "of equal intervals.",
+   "A = 3/4"
   ],
-  "answer": "There are 5 marks, one at each dot. Point A is on the 5th mark from 0.",
-  "pic": {
-   "fp": "mx2mhf",
-   "make": [
-    ["Cut a paper strip as long as the line from 0 to 1.", {"k": "own", "marks": [["fill", 34, -40, 320, 26, "w"], ["path", "M34 -40H354V-14H34Z", "n"]], "crop": [0, -50, 388, 150]}],
-    ["Fold the strip in half. Then fold it into 3. Open it. Now it has 6 equal parts.", {"k": "own", "marks": [["fill", 34, -40, 320, 26, "w"], ["path", "M34 -40H354V-14H34ZM87.33333333333334 -40v26M140.66666666666669 -40v26M194.0 -40v26M247.33333333333334 -40v26M300.6666666666667 -40v26", "n"]], "crop": [0, -50, 388, 150]}],
-    ["Hold the strip on the line. Draw a mark at each fold. The first 2 are done.", {"k": "own", "marks": [["fill", 34, -40, 320, 26, "w"], ["path", "M34 -40H354V-14H34ZM87.33333333333334 -40v26M140.66666666666669 -40v26M194.0 -40v26M247.33333333333334 -40v26M300.6666666666667 -40v26", "n"], ["line", 87.3, -14, 87.3, 18, "r"], ["line", 140.7, -14, 140.7, 18, "r"], ["path", "M87.3 20V48", "r"], ["path", "M140.7 20V48", "r"]], "crop": [0, -50, 388, 150]}],
-    ["Start at 0. Color 5 of the 6 parts. The first 2 are done. Where does the color end?", {"k": "own", "marks": [["fill", 34, -40, 320, 26, "w"], ["fill", 34, -40, 106.66666666666667, 26, "o"], ["path", "M34 -40H354V-14H34ZM87.33333333333334 -40v26M140.66666666666669 -40v26M194.0 -40v26M247.33333333333334 -40v26M300.6666666666667 -40v26", "n"], ["path", "M87.3 20V48", "r"], ["path", "M140.7 20V48", "r"], ["path", "M194.0 20V48", "r"], ["path", "M247.3 20V48", "r"], ["path", "M300.6 20V48", "r"]], "crop": [0, -50, 388, 150]}]
-   ],
-   "see": [
-    ["Look at the line from 0 to 1. The dots show where the marks go.", {"k": "own"}],
-    ["Draw a mark at each dot. Now there are 6 equal intervals. Each one is 1/6.", {"k": "own", "marks": [["path", "M87.3 20V48", "r"], ["path", "M140.7 20V48", "r"], ["path", "M194.0 20V48", "r"], ["path", "M247.3 20V48", "r"], ["path", "M300.6 20V48", "r"], ["path", "M34.0 30Q60.65 -10 87.3 30", "o"], ["t", 61, -10, "1/6", "o", 22]], "crop": [0, -50, 388, 150]}],
-    ["5/6 is 5 jumps of 1/6. Start at 0. Jump 2 times to get to 2/6.", {"k": "own", "marks": [["path", "M87.3 20V48", "r"], ["path", "M140.7 20V48", "r"], ["path", "M194.0 20V48", "r"], ["path", "M247.3 20V48", "r"], ["path", "M300.6 20V48", "r"], ["path", "M34.0 30Q60.65 -10 87.3 30", "o"], ["path", "M87.3 30Q114.0 -10 140.7 30", "o"], ["t", 61, -10, "1", "o"], ["t", 114, -10, "2", "o"]], "crop": [0, -50, 388, 150]}],
-    ["So keep jumping. Stop after 5 jumps. Write A on that mark.", {"k": "own", "marks": [["path", "M87.3 20V48", "r"], ["path", "M140.7 20V48", "r"], ["path", "M194.0 20V48", "r"], ["path", "M247.3 20V48", "r"], ["path", "M300.6 20V48", "r"], ["path", "M34.0 30Q60.65 -10 87.3 30", "o"], ["path", "M87.3 30Q114.0 -10 140.7 30", "o"], ["t", 61, -10, "1", "o"], ["t", 114, -10, "2", "o"], ["arrow", 146, -10, 196, -10, "o"]], "crop": [0, -50, 388, 150]}]
-   ],
-   "write": [
-    {"k": "own", "marks": [["path", "M87.3 20V48", "r"], ["path", "M140.7 20V48", "r"], ["path", "M194 20V48", "r"], ["path", "M247.3 20V48", "r"], ["path", "M300.6 20V48", "r"]], "crop": [0, -50, 388, 150]},
-    {"k": "own", "marks": [["path", "M87.3 20V48", "r"], ["path", "M140.7 20V48", "r"], ["path", "M194.0 20V48", "r"], ["path", "M247.3 20V48", "r"], ["path", "M300.6 20V48", "r"], ["path", "M34.0 30Q60.65 -10 87.3 30", "o"], ["t", 61, -10, "1/6", "o", 22]], "crop": [0, -50, 388, 150]},
-    {"k": "own", "marks": [["path", "M87.3 20V48", "r"], ["path", "M140.7 20V48", "r"], ["path", "M194.0 20V48", "r"], ["path", "M247.3 20V48", "r"], ["path", "M300.6 20V48", "r"], ["path", "M34.0 30Q60.65 -10 87.3 30", "o"], ["path", "M87.3 30Q114.0 -10 140.7 30", "o"], ["t", 61, -10, "1", "o"], ["t", 114, -10, "2", "o"]], "crop": [0, -50, 388, 150]},
-    {"k": "own", "marks": [["path", "M87.3 20V48", "r"], ["path", "M140.7 20V48", "r"], ["path", "M194 20V48", "r"], ["path", "M247.3 20V48", "r"], ["path", "M300.6 20V48", "r"], ["path", "M34 30Q60.6 -10 87.3 30", "o"], ["path", "M87.3 30Q114.0 -10 140.7 30", "o"], ["path", "M140.7 30Q167.3 -10 194 30", "o"], ["path", "M194 30Q220.7 -10 247.3 30", "o"], ["path", "M247.3 30Q274.0 -10 300.6 30", "o"], ["t", 61, -10, "1", "o", 24], ["t", 114, -10, "2", "o", 24], ["t", 167, -10, "3", "o", 24], ["t", 221, -10, "4", "o", 24], ["t", 274, -10, "5", "o", 24], ["t", 300.6, 72, "A", "b", 32]], "crop": [0, -50, 388, 150]}
-   ]
-  }
+  "answer": "A = 3/4 · A = 4/5. Also 1 half, 2 thirds, 5 sixths or 7 eighths.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A = ?/4"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A = ?/4"]}], [{"k": "own"}, {"k": "eq", "rows": ["A = ?/4"]}], {"k": "own"}, [{"k": "own", "marks": [["line", 180.0, 47, 180.0, 73, "r"], ["line", 320.0, 47, 320.0, 73, "r"], ["line", 460.0, 47, 460.0, 73, "r"], ["t", 460.0, 28, "A", "b", 30], ["t", 460.0, 98, "3/4", "b", 26], ["line", 152.0, 167, 152.0, 193, "r"], ["line", 264.0, 167, 264.0, 193, "r"], ["line", 376.0, 167, 376.0, 193, "r"], ["line", 488.0, 167, 488.0, 193, "r"], ["t", 488.0, 148, "A", "b", 30], ["t", 488.0, 218, "4/5", "b", 26]]}, {"k": "eq", "rows": ["A = 3/4", "A = 4/5"]}]]}
  },
  "youdo-5": {
   "goal": "We decide: is the dot at 1/6?",
@@ -502,35 +482,21 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the line that is the odd one out.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Count the intervals on A: 4. A shows fourths.",
-   "Count the intervals on B: 4. B shows fourths too. B is just longer.",
-   "Count the intervals on C: 5. C shows fifths.",
-   "So C is the odd one out."
+   "Each interval is 1 eighth.",
+   "More than 2 intervals from 0 is 3 eighths or more.",
+   "6 eighths is 2 intervals from 1. That is too close.",
+   "So P can be 3, 4 or 5 eighths."
   ],
-  "why": "The number of equal intervals gives the fraction. The length of the line does not.",
+  "why": "The numerator counts the intervals from 0.",
   "say": [
-   "A and B show fourths.",
-   "C shows fifths.",
-   "C is the odd one out."
+   "Each interval is 1 eighth.",
+   "P can be 3,",
+   "4 or 5 eighths."
   ],
-  "answer": "C is the odd one out. It shows fifths. A and B show fourths.",
-  "pic": {
-   "fp": "16jxkgu",
-   "make": [
-    ["Cut 3 strips as long as lines A, B and C. A is short. B is long.", [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"lab": "A", "parts": [[300, "", "w"]]}, {"lab": "B", "parts": [[460, "", "w"]]}, {"lab": "C", "parts": [[380, "", "w"]]}]}]],
-    ["Put strip A on line A. Fold it at each mark. Do the same with strip B.", [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"lab": "A", "n": [4, 75, "", "o"]}, {"lab": "B", "n": [4, 115, "", "g"]}, {"lab": "C", "parts": [[380, "", "w"]]}]}]],
-    ["Now fold strip C at each mark on line C. Count the parts of each strip.", [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"lab": "A", "n": [4, 75, "", "o"]}, {"lab": "B", "n": [4, 115, "", "g"]}, {"lab": "C", "n": [5, 76, "", "p"]}]}]]
-   ],
-   "see": [
-    ["Look at the 3 lines. They all go from 0 to 1. Their lengths are different.", {"k": "own"}],
-    ["Look at line A. Draw a jump over each interval. Count the jumps.", {"k": "own", "marks": [["path", "M160 30Q197.5 -10 235 30", "o"], ["path", "M235 30Q272.5 -10 310 30", "o"], ["path", "M310 30Q347.5 -10 385 30", "o"], ["path", "M385 30Q422.5 -10 460 30", "o"], ["t", 197.5, 58, "1", "o", 22], ["t", 272.5, 58, "2", "o", 22], ["t", 347.5, 58, "3", "o", 22], ["t", 422.5, 58, "4", "o", 22]], "crop": [0, -6, 574, 390]}],
-    ["Look at line B. It is longer. Draw the jumps and count them.", {"k": "own", "marks": [["path", "M160 30Q197.5 -10 235 30", "o"], ["path", "M235 30Q272.5 -10 310 30", "o"], ["path", "M310 30Q347.5 -10 385 30", "o"], ["path", "M385 30Q422.5 -10 460 30", "o"], ["t", 197.5, 58, "1", "o", 22], ["t", 272.5, 58, "2", "o", 22], ["t", 347.5, 58, "3", "o", 22], ["t", 422.5, 58, "4", "o", 22], ["path", "M80 169Q137.5 129 195 169", "o"], ["path", "M195 169Q252.5 129 310 169", "o"], ["path", "M310 169Q367.5 129 425 169", "o"], ["path", "M425 169Q482.5 129 540 169", "o"], ["t", 137.5, 197, "1", "o", 22], ["t", 252.5, 197, "2", "o", 22], ["t", 367.5, 197, "3", "o", 22], ["t", 482.5, 197, "4", "o", 22]], "crop": [0, -6, 574, 390]}],
-    ["Look at line C. Draw the jumps. Finish the count.", {"k": "own", "marks": [["path", "M160 30Q197.5 -10 235 30", "o"], ["path", "M235 30Q272.5 -10 310 30", "o"], ["path", "M310 30Q347.5 -10 385 30", "o"], ["path", "M385 30Q422.5 -10 460 30", "o"], ["t", 197.5, 58, "1", "o", 22], ["t", 272.5, 58, "2", "o", 22], ["t", 347.5, 58, "3", "o", 22], ["t", 422.5, 58, "4", "o", 22], ["path", "M80 169Q137.5 129 195 169", "o"], ["path", "M195 169Q252.5 129 310 169", "o"], ["path", "M310 169Q367.5 129 425 169", "o"], ["path", "M425 169Q482.5 129 540 169", "o"], ["t", 137.5, 197, "1", "o", 22], ["t", 252.5, 197, "2", "o", 22], ["t", 367.5, 197, "3", "o", 22], ["t", 482.5, 197, "4", "o", 22], ["path", "M120 308Q158.0 268 196 308", "o"], ["path", "M196 308Q234.0 268 272 308", "o"], ["path", "M272 308Q310.0 268 348 308", "o"], ["path", "M348 308Q386.0 268 424 308", "o"], ["path", "M424 308Q462.0 268 500 308", "o"], ["t", 158.0, 336, "1", "o", 22], ["t", 234.0, 336, "2", "o", 22]], "crop": [0, -6, 574, 390]}],
-    ["So compare the number of intervals, not the length. Circle the letter that is different.", {"k": "own"}]
-   ]
-  }
+  "answer": "3, 4 and 5 eighths.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["P = ?/8"]}]], "write": [{"k": "eq", "rows": ["P = ?/8"]}, {"k": "eq", "rows": ["P = ?/8"]}, {"k": "eq", "rows": ["P = ?/8"]}, {"k": "eq", "rows": ["P = ?/8"]}]}
  },
  "youdo-8": {
   "goal": "We find: the letter at 3/8.",

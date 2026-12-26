@@ -31,6 +31,8 @@
   "7f7642f20a": "Fewer: read the ones column only, then add the tenths, then the hundredths.",
   "03c309e5bd": "Prerequisite first: 1 tenth = 10 hundredths. Then 2 tenths, then 5 tenths.",
   "54c2e95ed5": "Choice of 2: show 3.5 and 3.50 with counters. Ask, are the counters the same?",
-  "b2481b5cf4": "Smaller: 2 tenths = 20 hundredths first. Then 6 tenths."
+  "b2481b5cf4": "Smaller: 2 tenths = 20 hundredths first. Then 6 tenths.",
+  "c32ce8edb5": "Give the first number. The student finds the rest, then tries a different first number.",
+  "24befd8ac3": "Do 1 way together. Then the student makes a different one."
  }
 }

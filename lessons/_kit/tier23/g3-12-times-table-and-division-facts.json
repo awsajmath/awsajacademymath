@@ -26,6 +26,8 @@
   "3d0892eccf": "Give the first step: 9 × 10 = 90 is written. Student finds 9 × 2 and adds.",
   "951b93121d": "Fewer: do step 1 only, 6 × 12 = 72. Then give 72 − 20.",
   "617d24157e": "Fewer: do step 1 only, 3 × 12 = 36. Then give 50 − 36.",
-  "caa0fd916b": "Give the fact: 3 × 6 = 18 is written. Student doubles 18."
+  "caa0fd916b": "Give the fact: 3 × 6 = 18 is written. Student doubles 18.",
+  "b0d326ba2c": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "f07a0557a9": "Do 1 way together. Then the student makes a different one."
  }
 }

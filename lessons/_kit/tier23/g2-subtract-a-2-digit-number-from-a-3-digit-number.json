@@ -26,6 +26,8 @@
   "e227017fcc": "Give the first step: the ones digit 5 is written. Student finds the 9.",
   "5d04a7b111": "Give the first step: the exchanges are done, 2 hundreds, 9 tens, 12 ones. Student subtracts.",
   "a387427616": "Give the first step: the ones digit 5 is written. Student finds the 9.",
-  "16dab45bac": "Prerequisite first: 13 − 7 = 6. Then 253 − 27, the ones first."
+  "16dab45bac": "Prerequisite first: 13 − 7 = 6. Then 253 − 27, the ones first.",
+  "d46e8a7ec2": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "5e9ebaa699": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

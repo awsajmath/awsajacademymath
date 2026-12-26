@@ -26,6 +26,8 @@
   "6f53350b42": "Just after *midnight* / is a.m. | [5] minutes past 12 / is [12:05 a.m.]",
   "4bb9d2c385": "The hour hand goes around / [2 times] a day. | 7:00 happens [2] times. / a.m. is the [morning] one.",
   "32c50bc2ee": "5 to 8 / is *before 8*. | 5 to 8 is [7:55], / not 8:05.",
-  "cda1dda6c4": "Night before *midnight* / is p.m. | 40 minutes past 11 / is [11:40 p.m.]"
+  "cda1dda6c4": "Night before *midnight* / is p.m. | 40 minutes past 11 / is [11:40 p.m.]",
+  "c8bf56128e": "Jump to 3:00 first. / Then jump the rest. | [2:50] p.m. / to [3:15] p.m.",
+  "ae8cc1534f": "Count in 5s to the 10. / That is 50 minutes. | [6:50]"
  }
 }

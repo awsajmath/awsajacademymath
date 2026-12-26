@@ -1,0 +1,3133 @@
+{
+ "g3-lines-of-symmetry": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 2 different shapes. Each shape has exactly 1 line of symmetry. Draw the line.",
+   "draw": {
+    "blank": 2
+   },
+   "open": "The 2 shapes are different. Each has exactly 1 line of symmetry, drawn in the right place. Not a square (4 lines), a rectangle (2) or a circle (many).",
+   "also": "Examples: a heart, or a triangle with only 2 equal sides.",
+   "say": "The 2 halves match when we fold on the line.",
+   "ask": "If you fold on the line, do the halves match?",
+   "mistake": "Draws a shape like a square, with more than 1 line.",
+   "steps": [
+    "Draw a shape with 2 matching halves: a heart.",
+    "Draw the line down the middle.",
+    "Think of a fold. The 2 halves match.",
+    "No other fold works.",
+    "So the heart has exactly 1 line of symmetry."
+   ],
+   "why": "A line of symmetry makes 2 matching halves."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "Shade 4 squares. Make a pattern with a line of symmetry. Draw the line. Find 2 ways.",
+   "draw": {
+    "grid": [
+     15,
+     6
+    ]
+   },
+   "open": "Each pattern has exactly 4 shaded squares and a correct line of symmetry. The line can be vertical, horizontal or diagonal. The 2 patterns are different.",
+   "also": "Check: fold on the line. The shaded squares match.",
+   "say": "Each square has a partner on the other side.",
+   "ask": "Where is the partner of this square?",
+   "mistake": "Slides the squares and does not mirror them.",
+   "steps": [
+    "Draw a line on the grid.",
+    "Shade 2 squares on one side of the line.",
+    "Shade the 2 partner squares on the other side.",
+    "So the 4 squares have a line of symmetry."
+   ],
+   "why": "Partner squares are the same distance from the line."
+  }
+ },
+ "g3-make-a-whole-with-hundredths": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "Ali has QR 1. He spends less than QR 0.50. How much is left? Find 3 ways.",
+   "lines": [
+    "Spends QR {0.20}. Has QR {0.80} left.",
+    "Spends QR {0.35}. Has QR {0.65} left.",
+    "Spends QR {0.48}. Has QR {0.52} left."
+   ],
+   "test": "v[0]+v[1]==1 and 0<v[0]<F(1,2)",
+   "find": "[(F(a,100),F(100-a,100)) for a in range(1,50)]",
+   "also": "The 2 amounts make 1. More than 0.50 is left.",
+   "say": "20 hundredths and 80 hundredths make 1 whole.",
+   "ask": "How many hundredths make 1 whole?",
+   "mistake": "Spends more than QR 0.50.",
+   "steps": [
+    "Pick an amount less than 0.50: 0.20.",
+    "QR 1 is 100 hundredths.",
+    "100 − 20 = 80 hundredths.",
+    "So Ali has QR 0.80 left."
+   ],
+   "why": "100 hundredths make 1 whole."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "Use each card once. Make 1 whole. Find 2 ways.",
+   "lines": [
+    "0.{2}{3} + 0.{7}{7} = 1",
+    "0.{2}{7} + 0.{7}{3} = 1"
+   ],
+   "draw": {
+    "cards": [
+     "2",
+     "3",
+     "7",
+     "7"
+    ]
+   },
+   "test": "sorted(v)==[2,3,7,7] and 10*v[0]+v[1]+10*v[2]+v[3]==100",
+   "find": "[t for t in set(tuple(sorted((10*a+b,10*c+d))) for a,b,c,d in it.permutations((2,3,7,7))) if sum(t)==100]",
+   "count": 2,
+   "also": "There are 2 ways. Changing the order is the same way.",
+   "say": "The hundredths make 10. Then the tenths make 9.",
+   "ask": "Which 2 cards add to 10?",
+   "mistake": "Makes the tenths add to 10, so the total passes 1.",
+   "steps": [
+    "The hundredths must add to 10: 3 and 7.",
+    "That makes 1 tenth. Now the tenths must add to 9: 2 and 7.",
+    "23 + 77 = 100 hundredths.",
+    "So 0.23 + 0.77 = 1."
+   ],
+   "why": "100 hundredths make 1 whole."
+  }
+ },
+ "g3-make-a-whole-with-tenths": {
+  "y": {
+   "mode": "swap",
+   "slide": 16,
+   "p": "Each counter is 0.1. Fill the ten frame with red and blue. Find 2 ways.",
+   "lines": [
+    "red {0.6} + blue {0.4} = 1",
+    "red {0.2} + blue {0.8} = 1"
+   ],
+   "draw": {
+    "tenframe": 1,
+    "fill": [
+     6,
+     4
+    ]
+   },
+   "test": "v[0]+v[1]==1 and v[0]>0 and v[1]>0 and (10*v[0])%1==0",
+   "find": "[(F(a,10),F(10-a,10)) for a in range(1,10)]",
+   "also": "There are 9 ways. The tenths always make 10.",
+   "say": "10 tenths fill the frame. That is 1 whole.",
+   "ask": "How many blue counters fill the frame?",
+   "mistake": "Writes 6 and 4, not 0.6 and 0.4.",
+   "steps": [
+    "Draw 6 red counters. That is 0.6.",
+    "4 spaces are empty. Draw 4 blue counters.",
+    "4 counters are 0.4.",
+    "So 0.6 + 0.4 = 1."
+   ],
+   "why": "10 tenths make 1 whole."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 23,
+   "p": "Use 3 different decimals with 1 decimal place. Make 1. Find 2 ways.",
+   "lines": [
+    "{0.1} + {0.3} + {0.6} = 1",
+    "{0.2} + {0.3} + {0.5} = 1"
+   ],
+   "test": "sum(v)==1 and len(set(v))==3 and min(v)>0 and all((10*x)%1==0 for x in v)",
+   "find": "[c for c in it.combinations(range(1,10),3) if sum(c)==10]",
+   "count": 4,
+   "also": "Also 0.1, 0.2, 0.7 and 0.1, 0.4, 0.5.",
+   "say": "1 tenth, 3 tenths and 6 tenths make 10 tenths.",
+   "ask": "How many tenths do the 3 numbers make?",
+   "mistake": "Uses the same decimal 2 times.",
+   "steps": [
+    "1 whole is 10 tenths.",
+    "Pick 1 tenth and 3 tenths. That is 4 tenths.",
+    "10 − 4 = 6 tenths.",
+    "So 0.1 + 0.3 + 0.6 = 1."
+   ],
+   "why": "10 tenths make 1 whole."
+  }
+ },
+ "g3-make-shapes": {
+  "y": {
+   "mode": "add",
+   "p": "Draw shapes A and B. The area of B is 3 square units more than A.",
+   "lines": [
+    "A = {5} square units   B = {8} square units"
+   ],
+   "draw": {
+    "grid": [
+     15,
+     6
+    ]
+   },
+   "test": "v[1]==v[0]+3 and v[0]>0",
+   "find": "[(a,a+3) for a in range(1,30)]",
+   "also": "Count the squares. B has 3 more than A.",
+   "say": "5 squares and 3 more squares is 8 squares.",
+   "ask": "How many squares does shape A have?",
+   "mistake": "Counts the sides, not the squares.",
+   "steps": [
+    "Draw shape A with 5 squares.",
+    "B needs 3 more: 5 + 3 = 8.",
+    "Draw shape B with 8 squares.",
+    "So the areas are 5 and 8 square units."
+   ],
+   "why": "The area is the number of squares."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Draw 3 different shapes. Each area is 4 square units. A turned shape is not a new shape.",
+   "draw": {
+    "grid": [
+     15,
+     6
+    ]
+   },
+   "open": "Each shape has 4 whole squares joined side to side. The 5 shapes: a row of 4, an L, a T, a Z step, and a 2 by 2 square. A turned or flipped shape is the same shape.",
+   "also": "There are 5 different shapes. Squares join side to side.",
+   "say": "The shapes look different. The area is the same.",
+   "ask": "Can you move 1 square to make a new shape?",
+   "mistake": "Turns the same shape and counts it again.",
+   "steps": [
+    "Draw 4 squares in a row.",
+    "Move 1 square to make an L shape.",
+    "Draw 2 rows of 2.",
+    "So the 3 shapes are different, and each area is 4."
+   ],
+   "why": "Moving a square does not change the area."
+  }
+ },
+ "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "Flour is in 2 kg bags and 5 kg bags. Buy exactly 20 kg. Find 2 ways.",
+   "lines": [
+    "{5} bags of 2 kg and {2} bags of 5 kg",
+    "{10} bags of 2 kg and {0} bags of 5 kg"
+   ],
+   "test": "2*v[0]+5*v[1]==20 and min(v)>=0",
+   "find": "[(a,b) for a in range(11) for b in range(5) if 2*a+5*b==20]",
+   "count": 3,
+   "also": "Also 0 small bags and 4 big bags. There are 3 ways.",
+   "say": "10 kg and 10 kg make 20 kg.",
+   "ask": "How many kg are in 2 big bags?",
+   "mistake": "Counts the bags, not the kilograms.",
+   "steps": [
+    "Pick 2 bags of 5 kg. That is 10 kg.",
+    "20 − 10 = 10 kg more.",
+    "10 ÷ 2 = 5 bags of 2 kg.",
+    "So 5 small bags and 2 big bags make 20 kg."
+   ],
+   "why": "Multiply the bags by the kg in each bag."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "Pour 1,000 mL of water into 3 jugs. Each jug has a different amount. Color the jugs.",
+   "lines": [
+    "{200} mL + {300} mL + {500} mL = 1,000 mL"
+   ],
+   "draw": {
+    "pic": "3 jugs that are the same. Each jug has a scale: long marks labeled 200, 400, 600, 800 and 1000 mL, and a short mark halfway between them. The jugs are empty. Finished picture: water up to 200 mL, 300 mL and 500 mL."
+   },
+   "test": "sum(v)==1000 and len(set(v))==3 and min(v)>0",
+   "find": "[c for c in it.combinations(range(100,1000,100),3) if sum(c)==1000]",
+   "also": "Example: 100, 400 and 500. Each jug has some water.",
+   "say": "The 3 amounts make 1,000 mL.",
+   "ask": "How much water is left for the last jug?",
+   "mistake": "Puts the same amount in 2 jugs.",
+   "steps": [
+    "Put 200 mL in the first jug.",
+    "Put 300 mL in the next jug. That is 500 mL.",
+    "1,000 − 500 = 500 mL for the last jug.",
+    "So the jugs have 200, 300 and 500 mL."
+   ],
+   "why": "The total stays 1,000 mL."
+  }
+ },
+ "g3-measure-in-kilometres-and-metres": {
+  "y": {
+   "mode": "swap",
+   "slide": 16,
+   "p": "Use 2 cards. Make a distance longer than 4,000 m. Find 2 ways.",
+   "lines": [
+    "{4} km {3}00 m = {4,300} m",
+    "{5} km {4}00 m = {5,400} m"
+   ],
+   "draw": {
+    "cards": [
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "test": "v[0]!=v[1] and v[0] in (3,4,5) and v[1] in (3,4,5) and v[2]==1000*v[0]+100*v[1] and v[2]>4000",
+   "find": "[(a,b) for a,b in it.permutations((3,4,5),2) if 1000*a+100*b>4000]",
+   "count": 4,
+   "also": "Also 4 km 500 m and 5 km 300 m.",
+   "say": "4 km is 4,000 m. Then add 300 m.",
+   "ask": "How many meters are in 4 km?",
+   "mistake": "Adds 4 and 300 and forgets the thousands.",
+   "steps": [
+    "Pick card 4 for the kilometers. 4 km = 4,000 m.",
+    "Pick card 3 for the hundreds: 300 m.",
+    "4,000 + 300 = 4,300.",
+    "So 4 km 300 m = 4,300 m. It is longer than 4,000 m."
+   ],
+   "why": "1 km is 1,000 m."
+  },
+  "e": {
+   "mode": "add",
+   "p": "A road is longer than 1 km 900 m. It is shorter than 2,100 m. How long could it be? Find 3 ways.",
+   "lines": [
+    "{1,950} m",
+    "{2,000} m",
+    "{2,080} m"
+   ],
+   "note": "Slide 22 asks students to explain, so it stays.",
+   "test": "1900<v[0]<2100",
+   "find": "[m for m in range(1901,2100)]",
+   "also": "Any number between 1,900 and 2,100 works.",
+   "say": "1 km 900 m is 1,900 m.",
+   "ask": "What is 1 km 900 m in meters?",
+   "mistake": "Reads 1 km 900 m as 10,900 m or 190 m.",
+   "steps": [
+    "1 km = 1,000 m, so 1 km 900 m = 1,900 m.",
+    "The road is between 1,900 m and 2,100 m.",
+    "1,950 is between 1,900 and 2,100.",
+    "So the road could be 1,950 m long."
+   ],
+   "why": "Meters are easy to compare when all numbers use meters."
+  }
+ },
+ "g3-measure-to-the-half-and-quarter-inch": {
+  "y": {
+   "mode": "swap",
+   "slide": 20,
+   "p": "The pencil is longer than 2 inches. It is shorter than 3 inches. It ends on a mark. Find all the lengths.",
+   "lines": [
+    "2 [{1}/4] inches",
+    "2 [{2}/4] inches",
+    "2 [{3}/4] inches"
+   ],
+   "draw": {
+    "pic": "A ruler from 0 to 4 inches with a mark at every quarter inch. The numbers 0, 1, 2, 3, 4 are on it. No pencil. Finished picture: 3 small arrows on the 3 marks between 2 and 3."
+   },
+   "test": "v[0] in (1,2,3)",
+   "find": "[a for a in range(1,12) if 2<2+F(a,4)<3]",
+   "count": 3,
+   "also": "2 fourths is the same as 1 half.",
+   "say": "Count the marks after 2: 1, 2, 3 fourths.",
+   "ask": "How many marks are between 2 and 3?",
+   "mistake": "Forgets the halfway mark.",
+   "steps": [
+    "Look between 2 and 3 on the ruler.",
+    "There are 4 equal parts, so each part is 1 fourth.",
+    "The marks are 1, 2 and 3 fourths after 2.",
+    "So there are 3 lengths."
+   ],
+   "why": "4 fourths make 1 inch."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "Draw line A. It is 1, 2, 3 or 4 inches long. Draw line B. It is half an inch longer.",
+   "lines": [
+    "A = {2} inches   B = {2} [{1}/2] inches"
+   ],
+   "draw": {
+    "blank": 1
+   },
+   "test": "v[1]==v[0] and v[2]==1 and v[0] in (1,2,3,4)",
+   "find": "[(a,a,1) for a in (1,2,3,4)]",
+   "count": 4,
+   "also": "Check both lines with a ruler.",
+   "say": "Line B ends halfway between 2 numbers.",
+   "ask": "Where is the half inch mark?",
+   "mistake": "Starts line B at 1, not at 0.",
+   "steps": [
+    "Start at 0. Draw line A to 2 inches.",
+    "Start at 0 again. Go to 2 inches.",
+    "Go half an inch more.",
+    "So line B is 2 and 1 half inches long."
+   ],
+   "why": "Half an inch is halfway between 2 inch marks."
+  }
+ },
+ "g3-multiples-of-3": {
+  "y": {
+   "mode": "add",
+   "p": "Use 2 cards. Make a multiple of 3. Find 3 ways.",
+   "lines": [
+    "{1}{2} = {4} × 3",
+    "{4}{5} = {15} × 3",
+    "{5}{1} = {17} × 3"
+   ],
+   "draw": {
+    "cards": [
+     "1",
+     "2",
+     "4",
+     "5"
+    ]
+   },
+   "test": "v[0]!=v[1] and v[0] in (1,2,4,5) and v[1] in (1,2,4,5) and 10*v[0]+v[1]==3*v[2]",
+   "find": "[10*a+b for a,b in it.permutations((1,2,4,5),2) if (10*a+b)%3==0]",
+   "count": 8,
+   "also": "Also 15, 21, 24, 42 and 54.",
+   "say": "Count in 3s to check: 3, 6, 9, 12.",
+   "ask": "Do you say this number when you count in 3s?",
+   "mistake": "Thinks 14 or 25 is a multiple of 3.",
+   "steps": [
+    "Make a number with 2 cards: 12.",
+    "Count in 3s: 3, 6, 9, 12.",
+    "12 is 4 groups of 3.",
+    "So 12 is a multiple of 3."
+   ],
+   "why": "A multiple of 3 makes equal groups of 3."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 23,
+   "p": "Break apart 8 groups of 3. The missing numbers are more than 0. Find 3 ways.",
+   "lines": [
+    "{5} × 3 + {3} × 3 = 8 × 3",
+    "{6} × 3 + {2} × 3 = 8 × 3",
+    "{4} × 3 + {4} × 3 = 8 × 3"
+   ],
+   "test": "v[0]+v[1]==8 and min(v)>0",
+   "find": "[(a,8-a) for a in range(1,8)]",
+   "also": "The 2 numbers add to 8. Also 7 and 1.",
+   "say": "5 groups and 3 groups make 8 groups.",
+   "ask": "How many groups of 3 are there in all?",
+   "mistake": "Makes the numbers add to 24.",
+   "steps": [
+    "There are 8 groups of 3.",
+    "Put 5 groups on one side.",
+    "8 − 5 = 3 groups are left.",
+    "So 5 × 3 + 3 × 3 = 8 × 3. Both make 24."
+   ],
+   "why": "All the groups have 3, so we can add the groups."
+  }
+ },
+ "g3-multiply-a-2-digit-number-by-a-1-digit-number": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "Use each card once. Make a product less than 100. Find 2 ways.",
+   "lines": [
+    "{2}{3} × {4} = {92}",
+    "{3}{4} × {2} = {68}"
+   ],
+   "draw": {
+    "cards": [
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "test": "sorted(v[:3])==[2,3,4] and (10*v[0]+v[1])*v[2]==v[3]<100",
+   "find": "[(a,b,c) for a,b,c in it.permutations((2,3,4)) if (10*a+b)*c<100]",
+   "count": 4,
+   "also": "Also 24 × 3 = 72 and 43 × 2 = 86.",
+   "say": "Multiply the ones. Then multiply the tens.",
+   "ask": "Which card should be in the tens?",
+   "mistake": "Puts 4 in the tens and multiplies by 3.",
+   "steps": [
+    "Try 23 × 4.",
+    "3 × 4 = 12. 20 × 4 = 80.",
+    "12 + 80 = 92, and 92 is less than 100.",
+    "So 23 × 4 = 92 works."
+   ],
+   "why": "Small tens make a small product."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Multiply a 2-digit number by a 1-digit number. The product must end in 2. Find 2 ways.",
+   "lines": [
+    "{14} × {3} = {42}",
+    "{36} × {7} = {252}"
+   ],
+   "test": "10<=v[0]<=99 and 1<=v[1]<=9 and v[0]*v[1]==v[2] and v[2]%10==2",
+   "find": "[(a,b) for a in range(10,100) for b in range(1,10) if a*b%10==2]",
+   "also": "The ones can make 2, 12, 32, 42 or 72.",
+   "say": "4 × 3 = 12. The 2 stays in the ones.",
+   "ask": "Which 2 digits make 12 when you multiply?",
+   "mistake": "Looks at the tens, not the ones.",
+   "steps": [
+    "Find 2 digits that make 12: 4 and 3.",
+    "Put 4 in the ones: 14.",
+    "Multiply: 4 × 3 = 12 and 10 × 3 = 30.",
+    "So 14 × 3 = 42. It ends in 2."
+   ],
+   "why": "The ones digits decide the last digit."
+  }
+ },
+ "g3-multiply-a-3-digit-number-by-a-1-digit-number": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "Find all the digits that make it true.",
+   "lines": [
+    "1{ }2 × 4 > 600"
+   ],
+   "test": "v[0]=='' or (100+10*v[0]+2)*4>600",
+   "find": "[d for d in range(10) if (102+10*d)*4>600]",
+   "count": 5,
+   "also": "5, 6, 7, 8 and 9. With 4, the product is 568.",
+   "say": "150 × 4 is exactly 600.",
+   "ask": "What is 150 × 4?",
+   "mistake": "Writes only 9 and stops.",
+   "steps": [
+    "Estimate: 150 × 4 = 600.",
+    "1 hundred, 4 tens and 2 ones is 142. That is too small.",
+    "152 × 4 = 608. That is greater than 600.",
+    "So the digits are 5, 6, 7, 8 and 9."
+   ],
+   "why": "More tens make a greater product."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "Multiply a 3-digit number by 5. The product is less than 1,000. It ends in 0. Find 2 ways.",
+   "lines": [
+    "{124} × 5 = {620}",
+    "{160} × 5 = {800}"
+   ],
+   "test": "100<=v[0]<=999 and v[0]*5==v[1]<1000 and v[1]%10==0",
+   "find": "[n for n in range(100,200) if n*5%10==0]",
+   "also": "Any even number from 100 to 198 works.",
+   "say": "4 × 5 = 20, so the product ends in 0.",
+   "ask": "Which ones digits make 0 at the end?",
+   "mistake": "Uses 5 in the ones, so the product ends in 5.",
+   "steps": [
+    "200 × 5 = 1,000, so the number is less than 200.",
+    "Pick an even ones digit: 124.",
+    "4 × 5 = 20, 20 × 5 = 100, 100 × 5 = 500.",
+    "So 124 × 5 = 620."
+   ],
+   "why": "An even number times 5 ends in 0."
+  }
+ },
+ "g3-multiply-and-divide-by-6": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "Boxes hold 6 eggs. Every box is full. Sara has between 20 and 50 eggs. Find all the numbers of eggs.",
+   "lines": [
+    "{ } eggs"
+   ],
+   "test": "v[0]=='' or (v[0]%6==0 and 20<v[0]<50)",
+   "find": "[n for n in range(21,50) if n%6==0]",
+   "count": 5,
+   "also": "24, 30, 36, 42 and 48.",
+   "say": "Count in 6s. Stop before 50.",
+   "ask": "What do you say after 18 when you count in 6s?",
+   "mistake": "Starts at 20 and counts on in 6s.",
+   "steps": [
+    "Count in 6s: 6, 12, 18, 24.",
+    "24 is the first number after 20.",
+    "Keep going: 30, 36, 42, 48.",
+    "So Sara has 24, 30, 36, 42 or 48 eggs."
+   ],
+   "why": "Full boxes make multiples of 6."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Make your own. Use a 3s fact to find a 6s fact. Find 2 ways.",
+   "lines": [
+    "{7} × 3 = {21}, so {7} × 6 = {42}",
+    "{4} × 3 = {12}, so {4} × 6 = {24}"
+   ],
+   "test": "v[0]==v[2] and v[1]==3*v[0] and v[3]==6*v[0] and v[0]>0",
+   "find": "[(a,3*a,a,6*a) for a in range(1,13)]",
+   "also": "Check: the second answer is double the first.",
+   "say": "6 is double 3, so the answer doubles.",
+   "ask": "What is double your 3s answer?",
+   "mistake": "Doubles both numbers: 14 × 6.",
+   "steps": [
+    "Pick a 3s fact: 7 × 3 = 21.",
+    "6 is double 3.",
+    "Double 21 is 42.",
+    "So 7 × 6 = 42."
+   ],
+   "why": "6 is 2 groups of 3."
+  }
+ },
+ "g3-multiply-and-divide-by-7": {
+  "y": {
+   "mode": "swap",
+   "slide": 16,
+   "p": "Use 3 cards each time. Make 2 multiplications and 1 division.",
+   "lines": [
+    "{3} × {7} = {21}",
+    "{7} × {8} = {56}",
+    "{56} ÷ {7} = {8}"
+   ],
+   "draw": {
+    "cards": [
+     "3",
+     "7",
+     "8",
+     "21",
+     "56"
+    ]
+   },
+   "test": "len(set(v))==3 and set(v)<={3,7,8,21,56} and (v[0]*v[1]==v[2] or v[1]*v[2]==v[0])",
+   "find": "[p for p in it.permutations((3,7,8,21,56),3) if p[0]*p[1]==p[2] or p[1]*p[2]==p[0]]",
+   "count": 8,
+   "also": "Also 21 ÷ 3 = 7. Turned-around facts count.",
+   "say": "3 groups of 7 is 21.",
+   "ask": "Which card is in every fact?",
+   "mistake": "Writes 21 ÷ 56, a fact that is not true.",
+   "steps": [
+    "Look for 7s facts. 3 × 7 = 21.",
+    "8 × 7 = 56.",
+    "Turn a multiplication into a division: 56 ÷ 7 = 8.",
+    "So the 3 facts are true."
+   ],
+   "why": "Division undoes multiplication."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Split 7 in a new way. Do not use 5 and 2. Do not use 0. Find 2 ways.",
+   "lines": [
+    "{4} × 6 + {3} × 6 = {42}",
+    "{6} × 6 + {1} × 6 = {42}"
+   ],
+   "test": "v[0]+v[1]==7 and min(v)>0 and set(v[:2])!={5,2} and v[2]==42",
+   "find": "[(a,7-a) for a in (1,3,4,6)]",
+   "count": 4,
+   "also": "Only 4 and 3, or 6 and 1. The order can change.",
+   "say": "4 groups and 3 groups make 7 groups.",
+   "ask": "Which other numbers make 7?",
+   "mistake": "Adds 3, not 3 × 6.",
+   "steps": [
+    "Split 7 into 4 and 3.",
+    "4 × 6 = 24. 3 × 6 = 18.",
+    "24 + 18 = 42.",
+    "So 7 × 6 = 42."
+   ],
+   "why": "7 groups can be split in many ways."
+  }
+ },
+ "g3-multiply-and-divide-by-9": {
+  "y": {
+   "mode": "swap",
+   "slide": 19,
+   "p": "Use numbers from 1 to 10. Find all the numbers that make it true.",
+   "lines": [
+    "{ } × 9 > 60"
+   ],
+   "test": "v[0]=='' or (v[0]*9>60 and 1<=v[0]<=10)",
+   "find": "[n for n in range(1,11) if n*9>60]",
+   "count": 4,
+   "also": "7, 8, 9 and 10.",
+   "say": "Think of 10s first. Then take away.",
+   "ask": "What is 6 × 9?",
+   "mistake": "Writes 6, but 6 × 9 is only 54.",
+   "steps": [
+    "6 × 10 = 60, so 6 × 9 = 54. That is too small.",
+    "7 × 10 = 70, so 7 × 9 = 63. That is greater than 60.",
+    "8, 9 and 10 make even more.",
+    "So the numbers are 7, 8, 9 and 10."
+   ],
+   "why": "Each new group adds 9."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Make your own. Use a 10s fact to find a 9s fact. Find 2 ways.",
+   "lines": [
+    "{5} × 9 = {50} − {5} = {45}",
+    "{8} × 9 = {80} − {8} = {72}"
+   ],
+   "test": "v[1]==10*v[0] and v[2]==v[0] and v[3]==9*v[0] and v[0]>0",
+   "find": "[(n,10*n,n,9*n) for n in range(1,12)]",
+   "also": "Check: take away the number you picked.",
+   "say": "5 tens is 50. Take away 5.",
+   "ask": "How many do you take away from the 10s fact?",
+   "mistake": "Takes away 1 or 9, not 1 for each group.",
+   "steps": [
+    "Pick a number: 5.",
+    "5 × 10 = 50.",
+    "Each group has 1 too many. Take away 5.",
+    "So 5 × 9 = 50 − 5 = 45."
+   ],
+   "why": "9 is 1 less than 10 in every group."
+  }
+ },
+ "g3-multiply-by-1-and-0": {
+  "y": {
+   "mode": "swap",
+   "slide": 21,
+   "p": "Use the same 2 numbers on both sides. Make it true. Find 3 ways.",
+   "lines": [
+    "{7} × {1} < {7} + {1}",
+    "{9} × {0} < {9} + {0}",
+    "{25} × {1} < {25} + {1}"
+   ],
+   "test": "v[0]==v[2] and v[1]==v[3] and v[0]*v[1]<v[0]+v[1]",
+   "find": "[(a,b) for a in range(0,30) for b in (0,1) if a*b<a+b]",
+   "also": "One number must be 1 or 0. Not 0 and 0.",
+   "say": "Multiply by 1: it stays 7. Add 1: it is 8.",
+   "ask": "What happens when you multiply by 1 or 0?",
+   "mistake": "Thinks × always makes a greater number than +.",
+   "steps": [
+    "Try 7 and 1.",
+    "7 × 1 = 7. 7 + 1 = 8.",
+    "7 is less than 8.",
+    "So 7 × 1 < 7 + 1 is true."
+   ],
+   "why": "× 1 changes nothing. × 0 makes 0."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Multiply 3 numbers. One number is 1. The product is 12. Find 2 ways.",
+   "lines": [
+    "{1} × {3} × {4} = 12",
+    "{1} × {2} × {6} = 12"
+   ],
+   "test": "1 in v and v[0]*v[1]*v[2]==12",
+   "find": "[(1,a,12//a) for a in (1,2,3)]",
+   "count": 3,
+   "also": "Also 1 × 1 × 12. A new order is the same way.",
+   "say": "The 1 does not change the product.",
+   "ask": "Which 2 numbers make 12?",
+   "mistake": "Makes the numbers add to 12.",
+   "steps": [
+    "Write the 1 first.",
+    "Find 2 numbers that make 12: 3 and 4.",
+    "1 × 3 = 3. 3 × 4 = 12.",
+    "So 1 × 3 × 4 = 12."
+   ],
+   "why": "Multiplying by 1 keeps the number the same."
+  }
+ },
+ "g3-multiply-by-10": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "Multiply a multiple of 10 by a 1-digit number. Make 240. Find 3 ways.",
+   "lines": [
+    "{30} × {8} = 240",
+    "{40} × {6} = 240",
+    "{80} × {3} = 240"
+   ],
+   "test": "v[0]*v[1]==240 and v[0]%10==0 and 1<=v[1]<=9",
+   "find": "[(240//b,b) for b in range(1,10) if 240%b==0 and 240//b%10==0]",
+   "count": 6,
+   "also": "Also 60 × 4, 120 × 2 and 240 × 1.",
+   "say": "240 is 24 tens. 3 × 8 = 24.",
+   "ask": "Which 2 numbers make 24?",
+   "mistake": "Writes 3 × 8 and forgets the tens.",
+   "steps": [
+    "240 is 24 tens.",
+    "3 × 8 = 24.",
+    "3 tens × 8 = 24 tens.",
+    "So 30 × 8 = 240."
+   ],
+   "why": "3 tens × 8 is 24 tens."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "Use 2 cards. Make a product greater than 400. Find 3 ways.",
+   "lines": [
+    "{4}{7} × 10 = {470}",
+    "{4}{2} × 10 = {420}",
+    "{7}{2} × 10 = {720}"
+   ],
+   "draw": {
+    "cards": [
+     "2",
+     "4",
+     "7"
+    ]
+   },
+   "test": "v[0]!=v[1] and set(v[:2])<={2,4,7} and v[2]==10*(10*v[0]+v[1])>400",
+   "find": "[10*a+b for a,b in it.permutations((2,4,7),2) if 10*a+b>40]",
+   "count": 4,
+   "also": "Also 74 × 10 = 740. There are 4 ways.",
+   "say": "47 tens is 470.",
+   "ask": "Which card should be in the tens?",
+   "mistake": "Puts 2 in the tens: 27 × 10 is only 270.",
+   "steps": [
+    "400 is 40 tens, so I need a number greater than 40.",
+    "Pick 4 and 7: 47.",
+    "47 × 10 = 470.",
+    "So 47 × 10 is greater than 400."
+   ],
+   "why": "Times 10 moves each digit 1 place to the left."
+  }
+ },
+ "g3-multiply-by-100": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "Make both sides equal. Find 3 ways.",
+   "lines": [
+    "{40} × 100 = {400} × 10",
+    "{25} × 100 = {250} × 10",
+    "{7} × 100 = {70} × 10"
+   ],
+   "test": "v[0]*100==v[1]*10 and v[0]>0",
+   "find": "[(n,10*n) for n in range(1,100)]",
+   "also": "The second number is 10 times the first. Not 0.",
+   "say": "40 hundreds is 4,000. 400 tens is 4,000 too.",
+   "ask": "How many tens are in 1 hundred?",
+   "mistake": "Writes the same number on both sides.",
+   "steps": [
+    "Pick a number: 40.",
+    "40 × 100 = 4,000.",
+    "4,000 is 400 tens, so 400 × 10 = 4,000.",
+    "So 40 × 100 = 400 × 10."
+   ],
+   "why": "1 hundred is 10 tens."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "The product is between 2,450 and 2,850. Find all the whole numbers.",
+   "lines": [
+    "{ } × 100"
+   ],
+   "test": "v[0]=='' or 2450<100*v[0]<2850",
+   "find": "[n for n in range(100) if 2450<100*n<2850]",
+   "count": 4,
+   "also": "25, 26, 27 and 28.",
+   "say": "2,450 is between 24 hundreds and 25 hundreds.",
+   "ask": "How many hundreds are in 2,500?",
+   "mistake": "Writes 24, but 2,400 is too small.",
+   "steps": [
+    "24 × 100 = 2,400. That is too small.",
+    "25 × 100 = 2,500. That works.",
+    "26, 27 and 28 work too. 29 × 100 = 2,900 is too big.",
+    "So the numbers are 25, 26, 27 and 28."
+   ],
+   "why": "Each new hundred adds 100."
+  }
+ },
+ "g3-multiply-three-numbers": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "Make your own. Choose 3 numbers. A pair must have a product of 10. Find 2 ways.",
+   "lines": [
+    "{2} × {7} × {5} = {70}",
+    "{5} × {2} × {4} = {40}"
+   ],
+   "test": "v[0]*v[1]*v[2]==v[3] and 10 in (v[0]*v[1],v[0]*v[2],v[1]*v[2])",
+   "find": "[(2,n,5,10*n) for n in range(1,13)]",
+   "also": "The pair is 2 and 5, or 1 and 10.",
+   "say": "2 × 5 = 10. Then 10 × 7 is easy.",
+   "ask": "Which 2 numbers make 10 when you multiply?",
+   "mistake": "Picks 2 numbers that add to 10.",
+   "steps": [
+    "Pick a pair that makes 10: 2 and 5.",
+    "Pick any other number: 7.",
+    "Multiply the pair first: 2 × 5 = 10.",
+    "So 2 × 7 × 5 = 10 × 7 = 70."
+   ],
+   "why": "We can multiply the easy pair first."
+  }
+ },
+ "g3-number-line-to-1000": {
+  "y": {
+   "mode": "add",
+   "p": "What could the 2 end numbers be? Use numbers from 0 to 1,000. Find 3 ways.",
+   "lines": [
+    "750 is halfway between {700} and {800}.",
+    "750 is halfway between {500} and {1,000}.",
+    "750 is halfway between {600} and {900}."
+   ],
+   "draw": {
+    "line": [
+     0,
+     1000,
+     100
+    ]
+   },
+   "test": "v[1]-750==750-v[0]>0 and v[1]<=1000",
+   "find": "[(750-a,750+a) for a in range(10,251,10)]",
+   "also": "Check: both numbers are the same distance from 750.",
+   "say": "700 and 800 are both 50 away from 750.",
+   "ask": "Are both numbers the same distance from 750?",
+   "mistake": "Picks 700 and 1,000, which are not the same distance away.",
+   "steps": [
+    "Start at 750. Go back 50 to 700.",
+    "Go forward the same: 50 to 800.",
+    "750 is in the middle.",
+    "So 750 is halfway between 700 and 800."
+   ],
+   "why": "The midpoint is the same distance from both ends."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 25,
+   "p": "A number line goes from 0 to 1,000. All the intervals are equal. Find 3 ways.",
+   "lines": [
+    "{10} intervals. Each interval is {100}.",
+    "{5} intervals. Each interval is {200}.",
+    "{2} intervals. Each interval is {500}."
+   ],
+   "test": "v[0]*v[1]==1000",
+   "find": "[(n,1000//n) for n in range(1,101) if 1000%n==0]",
+   "also": "Also 4 intervals of 250 and 20 of 50.",
+   "say": "10 intervals of 100 make 1,000.",
+   "ask": "What is 1,000 ÷ the number of intervals?",
+   "mistake": "Counts the marks, not the intervals.",
+   "steps": [
+    "Pick the number of intervals: 10.",
+    "1,000 ÷ 10 = 100.",
+    "Check: 10 × 100 = 1,000.",
+    "So 10 intervals are 100 each."
+   ],
+   "why": "Equal intervals must make 1,000 in all."
+  }
+ },
+ "g3-number-line-to-10000": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 2 arrows on the line. They are 3,000 apart. Write the numbers. Find 2 ways.",
+   "lines": [
+    "{2,000} and {5,000}",
+    "{6,500} and {9,500}"
+   ],
+   "draw": {
+    "line": [
+     0,
+     10000,
+     1000
+    ]
+   },
+   "test": "abs(v[0]-v[1])==3000 and 0<=min(v) and max(v)<=10000",
+   "find": "[(a,a+3000) for a in range(0,7001,500)]",
+   "also": "Check: the greater number is 3,000 more.",
+   "say": "3 intervals of 1,000 make 3,000.",
+   "ask": "How much is each interval?",
+   "mistake": "Counts 3 marks but starts at 1 on the first mark.",
+   "steps": [
+    "Each interval is 1,000.",
+    "Draw an arrow to 2,000.",
+    "Count 3 intervals: 3,000, 4,000, 5,000.",
+    "So the arrows point to 2,000 and 5,000."
+   ],
+   "why": "3 intervals of 1,000 are 3,000."
+  }
+ },
+ "g3-number-lines-with-mixed-numbers": {
+  "y": {
+   "mode": "add",
+   "p": "The number is between 4 and 5. It is to the right of the midpoint. Find all the numerators.",
+   "lines": [
+    "4 [{ }/8]"
+   ],
+   "note": "Slide 17 is the only You Do problem on left or right of the midpoint, like Exit question 2.",
+   "draw": {
+    "pic": "A number line from 4 to 5 with 8 equal intervals. Only 4 and 5 are labeled. The midpoint has a red mark and the word midpoint. Finished picture: 3 dots on the 5th, 6th and 7th marks after 4."
+   },
+   "test": "v[0]=='' or F(1,2)<F(v[0],8)<1",
+   "find": "[a for a in range(0,9) if F(1,2)<F(a,8)<1]",
+   "count": 3,
+   "also": "5, 6 and 7. With 8, the number is 5.",
+   "say": "The midpoint is 4 and 4 eighths.",
+   "ask": "What is half of 8 eighths?",
+   "mistake": "Writes 4, but that is the midpoint.",
+   "steps": [
+    "8 eighths make 1 whole.",
+    "The midpoint is 4 and 4 eighths.",
+    "To the right, there are more than 4 eighths.",
+    "So the numerators are 5, 6 and 7."
+   ],
+   "why": "Numbers get greater to the right."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 25,
+   "p": "Split the line into equal intervals. Draw 1 arrow between 2 and 3. Write the number.",
+   "lines": [
+    "2 [{3}/{5}]"
+   ],
+   "draw": {
+    "line": [
+     2,
+     3,
+     1
+    ]
+   },
+   "test": "0<v[0]<v[1]",
+   "find": "[(a,b) for b in range(2,11) for a in range(1,b)]",
+   "also": "Check: bottom number = intervals. Top number = jumps after 2.",
+   "say": "5 equal intervals, so each interval is 1 fifth.",
+   "ask": "How many equal intervals did you make?",
+   "mistake": "Counts the marks, not the intervals.",
+   "steps": [
+    "Draw 4 marks. They make 5 equal intervals.",
+    "Each interval is 1 fifth.",
+    "Draw the arrow on the 3rd mark after 2.",
+    "So the number is 2 and 3 fifths."
+   ],
+   "why": "The denominator is the number of equal intervals."
+  }
+ },
+ "g3-one-step-multiplication-and-division-word-problems": {
+  "y": {
+   "mode": "swap",
+   "slide": 12,
+   "p": "Sara has 24 dates. She puts the same number in each bag. Find 3 ways.",
+   "lines": [
+    "{4} bags × {6} dates = 24 dates",
+    "{3} bags × {8} dates = 24 dates",
+    "{2} bags × {12} dates = 24 dates"
+   ],
+   "test": "v[0]*v[1]==24",
+   "find": "[(a,24//a) for a in range(1,25) if 24%a==0]",
+   "count": 8,
+   "also": "Also 6 bags of 4 and 8 bags of 3.",
+   "say": "4 groups of 6 make 24.",
+   "ask": "If there are 4 bags, how many dates go in each?",
+   "mistake": "Uses bags with different numbers of dates.",
+   "steps": [
+    "Pick the number of bags: 4.",
+    "Draw a bar with 4 equal parts.",
+    "24 ÷ 4 = 6.",
+    "So 4 bags have 6 dates each."
+   ],
+   "why": "Equal groups can be written with ×."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 18,
+   "p": "Omar has 4 times as many marbles as Ali. Omar has fewer than 30. Find 3 ways.",
+   "lines": [
+    "Ali {5}, Omar {20}",
+    "Ali {7}, Omar {28}",
+    "Ali {2}, Omar {8}"
+   ],
+   "test": "v[1]==4*v[0] and 0<v[1]<30",
+   "find": "[(a,4*a) for a in range(1,20) if 4*a<30]",
+   "count": 7,
+   "also": "Ali can have 1 to 7 marbles.",
+   "say": "Omar has 4 equal bars. Ali has 1.",
+   "ask": "If Ali has 5, how many does Omar have?",
+   "mistake": "Adds 4 more marbles, not 4 times as many.",
+   "steps": [
+    "Pick a number for Ali: 5.",
+    "Draw 1 bar for Ali and 4 equal bars for Omar.",
+    "4 × 5 = 20, and 20 is less than 30.",
+    "So Ali has 5 and Omar has 20."
+   ],
+   "why": "4 times as many means 4 equal groups."
+  }
+ },
+ "g3-order-decimals": {
+  "y": {
+   "mode": "swap",
+   "slide": 18,
+   "p": "Make 3 different decimals. Use all 3 cards in each one. Write them in ascending order.",
+   "lines": [
+    "{2}.{5}{8} < {5}.{8}{2} < {8}.{2}{5}"
+   ],
+   "draw": {
+    "cards": [
+     "2",
+     "5",
+     "8"
+    ]
+   },
+   "test": "all(sorted(v[i:i+3])==[2,5,8] for i in (0,3,6)) and 100*v[0]+10*v[1]+v[2]<100*v[3]+10*v[4]+v[5]<100*v[6]+10*v[7]+v[8]",
+   "find": "list(it.combinations(sorted(100*a+10*b+c for a,b,c in it.permutations((2,5,8))),3))",
+   "count": 20,
+   "also": "Also 2.85, 5.28 and 8.52. Check the order.",
+   "say": "Compare the ones first. 2 is the smallest.",
+   "ask": "Which digit do you compare first?",
+   "mistake": "Looks at the last digit first.",
+   "steps": [
+    "Make 3 decimals: 5.82, 2.58 and 8.25.",
+    "Compare the ones: 2, 5 and 8.",
+    "2.58 is the smallest. 8.25 is the greatest.",
+    "So the order is 2.58, 5.82, 8.25."
+   ],
+   "why": "The ones are worth more than the tenths."
+  }
+ },
+ "g3-order-numbers-to-10000": {
+  "e": {
+   "mode": "swap",
+   "slide": 26,
+   "p": "Write 2 whole numbers. Keep the order from smallest to greatest. Find 2 ways.",
+   "lines": [
+    "4,085 < {4,090} < {4,100} < 4,120",
+    "4,085 < {4,086} < {4,119} < 4,120"
+   ],
+   "test": "4085<v[0]<v[1]<4120",
+   "find": "[(a,b) for a in range(4086,4120) for b in range(a+1,4120)]",
+   "also": "Any numbers from 4,086 to 4,119, in order.",
+   "say": "All the numbers have 4 thousands. Look at the hundreds.",
+   "ask": "Is your number greater than 4,085?",
+   "mistake": "Writes 4,800, which is greater than 4,120.",
+   "steps": [
+    "The first number is a little more than 4,085: 4,090.",
+    "The next number is more than 4,090: 4,100.",
+    "4,100 is less than 4,120.",
+    "So 4,085 < 4,090 < 4,100 < 4,120."
+   ],
+   "why": "Compare the thousands, then the hundreds, then the tens.",
+   "one_line": true
+  }
+ },
+ "g3-partition-a-mixed-number": {
+  "y": {
+   "mode": "add",
+   "p": "Break it into a whole number and a mixed number. Find 3 ways.",
+   "lines": [
+    "5 [2/3] = {1} + {4} [{2}/3]",
+    "5 [2/3] = {2} + {3} [{2}/3]",
+    "5 [2/3] = {4} + {1} [{2}/3]"
+   ],
+   "test": "v[0]+v[1]==5 and v[2]==2 and min(v)>0",
+   "find": "[(a,5-a,2) for a in range(1,5)]",
+   "count": 4,
+   "also": "The whole numbers make 5. There are 4 ways.",
+   "say": "1 and 4 make 5. The 2 thirds stay the same.",
+   "ask": "Which 2 whole numbers make 5?",
+   "mistake": "Writes the 2 thirds in both parts.",
+   "steps": [
+    "Break the 5 wholes into 1 and 4.",
+    "Keep the 2 thirds with the 4.",
+    "1 + 4 and 2 thirds makes 5 and 2 thirds.",
+    "So the parts are 1 and 4 and 2 thirds."
+   ],
+   "why": "The parts change, but the total stays the same."
+  }
+ },
+ "g3-partition-decimals": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "Use each card once. Make a number greater than 5. Break it apart. Find 2 ways.",
+   "lines": [
+    "{5}.{3}{7} = {5} + {0.3} + {0.07}",
+    "{7}.{5}{3} = {7} + {0.5} + {0.03}"
+   ],
+   "draw": {
+    "cards": [
+     "3",
+     "5",
+     "7"
+    ]
+   },
+   "test": "sorted(v[:3])==[3,5,7] and v[0]>=5 and v[3]==v[0] and v[4]==F(v[1],10) and v[5]==F(v[2],100)",
+   "find": "[(a,b,c) for a,b,c in it.permutations((3,5,7)) if a>=5]",
+   "count": 4,
+   "also": "Also 5.73 and 7.35. There are 4 numbers.",
+   "say": "5 ones, 3 tenths and 7 hundredths.",
+   "ask": "What is the 3 worth in your number?",
+   "mistake": "Writes 0.7, not 0.07, for the hundredths.",
+   "steps": [
+    "Pick 5 for the ones. Make 5.37.",
+    "The 3 is in the tenths: 0.3.",
+    "The 7 is in the hundredths: 0.07.",
+    "So 5.37 = 5 + 0.3 + 0.07."
+   ],
+   "why": "The place of a digit tells its value."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Put 5 counters in the ones and hundredths. Put 0 in the tenths. Find 2 numbers.",
+   "lines": [
+    "{3}.0{2} = {3} + {0.02}",
+    "{1}.0{4} = {1} + {0.04}"
+   ],
+   "draw": {
+    "pic": "2 empty place value charts side by side. Each has 3 columns: Ones, Tenths, Hundredths. Finished picture: first chart has 3 ones counters and 2 hundredths counters; second chart has 1 ones counter and 4 hundredths counters."
+   },
+   "test": "v[0]+v[1]==5 and v[2]==v[0] and v[3]==F(v[1],100) and min(v[:2])>=0",
+   "find": "[(a,5-a) for a in range(6)]",
+   "count": 6,
+   "also": "Also 2.03, 4.01, 5.00 and 0.05.",
+   "say": "The 0 shows there are no tenths.",
+   "ask": "What do you write when there are no tenths?",
+   "mistake": "Forgets the 0 and writes 3.2.",
+   "steps": [
+    "Put 3 counters in the ones.",
+    "Put the other 2 counters in the hundredths.",
+    "There are 0 tenths. Write 0 to keep the place.",
+    "So the number is 3.02 = 3 + 0.02."
+   ],
+   "why": "The 0 keeps the hundredths in the right place."
+  }
+ },
+ "g3-partition-numbers-to-1000": {
+  "y": {
+   "mode": "add",
+   "p": "Make a 3-digit number. Its digits add to 8. Break it apart. Find 2 ways.",
+   "lines": [
+    "{431} = {400} + {30} + {1}",
+    "{125} = {100} + {20} + {5}"
+   ],
+   "test": "100<=v[0]<=999 and v[0]//100+v[0]//10%10+v[0]%10==8 and v[1]==v[0]//100*100 and v[2]==v[0]//10%10*10 and v[3]==v[0]%10",
+   "find": "[n for n in range(100,1000) if n//100+n//10%10+n%10==8]",
+   "count": 36,
+   "also": "A digit can be 0. Example: 800 or 530.",
+   "say": "4 hundreds, 3 tens and 1 one.",
+   "ask": "What is each digit worth?",
+   "mistake": "Writes 4 + 3 + 1, not 400 + 30 + 1.",
+   "steps": [
+    "Pick 3 digits that add to 8: 4, 3 and 1.",
+    "Make a number: 431.",
+    "It has 4 hundreds, 3 tens and 1 one.",
+    "So 431 = 400 + 30 + 1."
+   ],
+   "why": "Each digit has a value from its place."
+  }
+ },
+ "g3-partition-numbers-to-10000": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "Choose 3 cards. Add them to make a number. Find 3 ways.",
+   "lines": [
+    "{6,000} + {300} + {8} = {6,308}",
+    "{6,000} + {40} + {8} = {6,048}",
+    "{300} + {40} + {8} = {348}"
+   ],
+   "draw": {
+    "cards": [
+     "6,000",
+     "300",
+     "40",
+     "8"
+    ]
+   },
+   "test": "len(set(v[:3]))==3 and set(v[:3])<={6000,300,40,8} and sum(v[:3])==v[3]",
+   "find": "[sum(c) for c in it.combinations((6000,300,40,8),3)]",
+   "count": 4,
+   "also": "Also 6,340. There are 4 numbers.",
+   "say": "6 thousands, 3 hundreds, 0 tens and 8 ones.",
+   "ask": "Which place has no card?",
+   "mistake": "Forgets the 0 and writes 638.",
+   "steps": [
+    "Choose 6,000, 300 and 8.",
+    "There are no tens. Write 0 in the tens.",
+    "6 thousands, 3 hundreds, 0 tens, 8 ones.",
+    "So the number is 6,308."
+   ],
+   "why": "A 0 keeps the other digits in the right place."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Make a 4-digit number with exactly two 0s. Write it in expanded form. Find 2 ways.",
+   "lines": [
+    "{5,030} = {5,000} + {30}",
+    "{2,007} = {2,000} + {7}"
+   ],
+   "test": "1000<=v[0]<=9999 and str(v[0]).count('0')==2 and v[1]+v[2]==v[0] and v[1]==v[0]//1000*1000",
+   "find": "[n for n in range(1000,10000) if str(n).count('0')==2]",
+   "also": "The thousands digit cannot be 0.",
+   "say": "5 thousands and 3 tens. The other places have 0.",
+   "ask": "Which places have a 0?",
+   "mistake": "Writes 530 and forgets a 0.",
+   "steps": [
+    "Pick a digit for the thousands: 5.",
+    "Pick 1 more digit: 3 tens.",
+    "Write 0 in the other places: 5,030.",
+    "So 5,030 = 5,000 + 30."
+   ],
+   "why": "A 0 adds nothing, so there are only 2 parts."
+  }
+ },
+ "g3-partition-shapes-into-equal-areas": {
+  "y": {
+   "mode": "swap",
+   "slide": 18,
+   "p": "Split each square into 4 equal parts. Use 2 different ways. Shade 1 fourth of each square.",
+   "draw": {
+    "pic": "2 square grids side by side. Each is 4 small squares by 4 small squares. Finished picture: the first is split into 4 rows with 1 row shaded; the second is split into 4 blocks of 2 by 2 with 1 block shaded."
+   },
+   "open": "Each part has exactly 4 small squares. The 2 squares are split in different ways. 1 part is shaded in each.",
+   "also": "Check: every part has 4 small squares.",
+   "say": "Each part has 4 small squares.",
+   "ask": "How many small squares go in each part?",
+   "mistake": "Makes 4 parts, but they are not equal.",
+   "steps": [
+    "Count the small squares: 16.",
+    "16 ÷ 4 = 4, so each part has 4 squares.",
+    "Split the first into 4 rows. Split the second into 4 blocks of 2 by 2.",
+    "So 1 part is 1 fourth of each square."
+   ],
+   "why": "Equal parts have the same area."
+  }
+ },
+ "g3-patterns-on-the-multiplication-table": {
+  "y": {
+   "mode": "add",
+   "p": "Choose 2 numbers from 2 to 9. The product must be odd. Find 3 ways.",
+   "lines": [
+    "{3} × {5} = {15}",
+    "{7} × {9} = {63}",
+    "{5} × {5} = {25}"
+   ],
+   "test": "v[0]*v[1]==v[2] and v[2]%2==1 and 2<=min(v[:2]) and max(v[:2])<=9",
+   "find": "[(a,b) for a in range(2,10) for b in range(2,10) if a*b%2]",
+   "count": 16,
+   "also": "Use only 3, 5, 7 and 9.",
+   "say": "Both numbers are odd, so the product is odd.",
+   "ask": "Is your product odd or even?",
+   "mistake": "Uses 1 even number, so the product is even.",
+   "steps": [
+    "Pick 2 odd numbers: 3 and 5.",
+    "3 × 5 = 15.",
+    "15 ends in 5, so it is odd.",
+    "So 3 × 5 has an odd product."
+   ],
+   "why": "Odd × odd is odd. An even number makes the product even."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "Look at the chart. Which numbers are in the 2 column and in the 3 column? Find all.",
+   "lines": [
+    "{ }"
+   ],
+   "draw": {
+    "pic": "A multiplication chart from 1 to 10 across the top and 1 to 10 down the side, with all products filled in. The 2 column and the 3 column are lightly tinted. Finished picture: 6, 12 and 18 are circled in both columns."
+   },
+   "test": "v[0]=='' or v[0] in (6,12,18)",
+   "find": "[n for n in range(1,101) if n in range(2,21,2) and n in range(3,31,3)]",
+   "count": 3,
+   "also": "6, 12 and 18.",
+   "say": "6 is in both columns.",
+   "ask": "Is the number in both columns?",
+   "mistake": "Writes 12 and 18 but misses 6.",
+   "steps": [
+    "Look down the 2 column: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20.",
+    "Look down the 3 column: 3, 6, 9, 12, 15, 18, 21.",
+    "Find the numbers in both.",
+    "So the numbers are 6, 12 and 18."
+   ],
+   "why": "These numbers are groups of 2 and groups of 3."
+  }
+ },
+ "g3-perimeter-of-a-rectangle": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "Draw 2 different rectangles. Each has a perimeter of 16 cm. 1 square = 1 cm.",
+   "lines": [
+    "{6} cm by {2} cm",
+    "{5} cm by {3} cm"
+   ],
+   "draw": {
+    "grid": [
+     16,
+     7
+    ]
+   },
+   "test": "v[0]+v[1]==8 and min(v)>0",
+   "find": "[(a,8-a) for a in range(4,8)]",
+   "count": 4,
+   "also": "Also 7 by 1 and 4 by 4.",
+   "say": "6 + 2 = 8. Double 8 is 16.",
+   "ask": "What must the length and the width add to?",
+   "mistake": "Makes the length and the width add to 16.",
+   "steps": [
+    "The perimeter is 16 cm. Half of 16 is 8.",
+    "The length and the width add to 8: 6 and 2.",
+    "6 + 2 + 6 + 2 = 16.",
+    "So a 6 cm by 2 cm rectangle works."
+   ],
+   "why": "1 length and 1 width make half of the perimeter."
+  },
+  "e": {
+   "mode": "add",
+   "p": "The length is 2 times the width. Choose the width. Find the perimeter. Find 2 ways.",
+   "lines": [
+    "{3} cm wide, {6} cm long. Perimeter = {18} cm",
+    "{5} cm wide, {10} cm long. Perimeter = {30} cm"
+   ],
+   "test": "v[1]==2*v[0] and v[2]==2*(v[0]+v[1]) and v[0]>0",
+   "find": "[(w,2*w,6*w) for w in range(1,21)]",
+   "also": "Check: the perimeter is 6 times the width.",
+   "say": "The width is 3 cm, so the length is 6 cm.",
+   "ask": "How long are all 4 sides together?",
+   "mistake": "Adds only 1 length and 1 width.",
+   "steps": [
+    "Choose the width: 3 cm.",
+    "The length is 2 × 3 = 6 cm.",
+    "3 + 6 = 9. Double 9 is 18.",
+    "So the perimeter is 18 cm."
+   ],
+   "why": "A rectangle has 2 lengths and 2 widths."
+  }
+ },
+ "g3-perimeter-of-polygons": {
+  "y": {
+   "mode": "add",
+   "p": "The perimeter is 30 cm. What could the 2 missing sides be? Find 3 ways.",
+   "lines": [
+    "{4} cm and {8} cm",
+    "{5} cm and {7} cm",
+    "{6} cm and {6} cm"
+   ],
+   "note": "Slide 16 is the only You Do problem that finds a missing side, like Exit question 2.",
+   "draw": {
+    "pic": "A pentagon with 5 different-looking sides (a sketch, not to scale). 3 sides that are next to each other are labeled 6 cm, 5 cm and 7 cm. The other 2 sides are each labeled ? cm. Finished picture: the 2 sides labeled 4 cm and 8 cm."
+   },
+   "test": "v[0]+v[1]==12 and min(v)>0",
+   "find": "[(a,12-a) for a in range(1,12)]",
+   "also": "The 2 sides add to 12 cm.",
+   "say": "The 3 known sides make 18 cm.",
+   "ask": "How much do the 3 known sides make?",
+   "mistake": "Makes the 2 missing sides add to 30.",
+   "steps": [
+    "Add the known sides: 6 + 5 + 7 = 18.",
+    "30 − 18 = 12, so the missing sides make 12.",
+    "4 + 8 = 12.",
+    "So the sides could be 4 cm and 8 cm."
+   ],
+   "why": "All the sides add to the perimeter."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 23,
+   "p": "Amir has 40 m of fence. He makes a regular polygon. Each side is 6 m. How many sides? Find all.",
+   "lines": [
+    "{ } sides"
+   ],
+   "test": "v[0]=='' or 3<=v[0]<=6",
+   "find": "[n for n in range(3,20) if 6*n<=40]",
+   "count": 4,
+   "also": "3, 4, 5 and 6. He can have fence left.",
+   "say": "6 sides use 36 m. 7 sides need 42 m.",
+   "ask": "How many meters do 4 sides use?",
+   "mistake": "Writes 1 or 2 sides. A polygon needs 3 or more.",
+   "steps": [
+    "A polygon has 3 or more sides. 3 × 6 = 18 m.",
+    "4 × 6 = 24 m and 5 × 6 = 30 m.",
+    "6 × 6 = 36 m. 7 × 6 = 42 m is too long.",
+    "So it can have 3, 4, 5 or 6 sides."
+   ],
+   "why": "All the sides of a regular polygon are equal."
+  }
+ },
+ "g3-perimeter-of-rectilinear-shapes": {
+  "y": {
+   "mode": "add",
+   "p": "Draw 2 different shapes with 6 sides. Use the grid lines. Each perimeter is 16 cm. 1 square = 1 cm.",
+   "draw": {
+    "grid": [
+     15,
+     6
+    ]
+   },
+   "open": "Each shape has 6 sides on the grid lines (an L shape) and the sides add to 16 cm. Quick check: greatest width + greatest height = 8 cm.",
+   "also": "Check: 6 sides that add to 16 cm.",
+   "say": "5 + 1 + 3 + 2 + 2 + 3 = 16.",
+   "ask": "Did you count all 6 sides?",
+   "mistake": "Misses a short side.",
+   "steps": [
+    "Draw a side 5 cm across. Go up 1 cm.",
+    "Go back 3 cm. Go up 2 cm.",
+    "Go back 2 cm. Go down 3 cm to the start.",
+    "Add: 5 + 1 + 3 + 2 + 2 + 3 = 16.",
+    "So the L shape has 6 sides and a perimeter of 16 cm."
+   ],
+   "why": "The perimeter is all the sides added together."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "Draw 1 more square on each shape. Join a full side. Make 2 different perimeters. 1 square = 1 cm.",
+   "lines": [
+    "{8} cm and {10} cm"
+   ],
+   "draw": {
+    "pic": "2 copies of the same L shape on 1 cm grid paper, with empty squares around them. Each L has 3 squares: 2 side by side and 1 on top of the left one. Finished picture: the first L has a new square in its corner, so it is a 2 by 2 square; the second L has a new square on the right end, so the bottom row has 3 squares."
+   },
+   "test": "set(v)=={8,10}",
+   "open": "1 new square fills the corner (perimeter 8 cm). The other new square joins only 1 side (perimeter 10 cm). There are many places for the second square.",
+   "also": "In the corner: 8 cm. In any other place: 10 cm.",
+   "say": "The square in the corner does not change the perimeter.",
+   "ask": "Which sides are now inside the shape?",
+   "mistake": "Adds 4 cm because a square has 4 sides.",
+   "steps": [
+    "Each shape starts with a perimeter of 8 cm.",
+    "Fill the corner of the first shape. It is now 2 by 2.",
+    "Its perimeter is 2 + 2 + 2 + 2 = 8 cm.",
+    "Put the square on an end of the second shape. Count 10 cm.",
+    "So the perimeters are 8 cm and 10 cm."
+   ],
+   "why": "A joined side is inside, so we do not count it."
+  }
+ },
+ "g3-perimeter-of-regular-polygons": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "A regular polygon has a perimeter of 24 cm. Each side is a whole number. Find 3 ways.",
+   "lines": [
+    "{4} sides. Each side is {6} cm.",
+    "{3} sides. Each side is {8} cm.",
+    "{6} sides. Each side is {4} cm."
+   ],
+   "test": "v[0]*v[1]==24 and v[0]>=3",
+   "find": "[(n,24//n) for n in range(3,25) if 24%n==0]",
+   "count": 6,
+   "also": "Also 8 sides of 3 cm and 12 sides of 2 cm.",
+   "say": "4 equal sides of 6 cm make 24 cm.",
+   "ask": "What is 24 ÷ the number of sides?",
+   "mistake": "Uses 2 sides. A polygon needs 3 or more.",
+   "steps": [
+    "Pick a polygon: a square has 4 sides.",
+    "The sides are equal, so divide.",
+    "24 ÷ 4 = 6.",
+    "So a square with 6 cm sides works."
+   ],
+   "why": "Sides × side length = perimeter."
+  },
+  "e": {
+   "mode": "add",
+   "p": "The perimeter of a regular hexagon is between 20 cm and 50 cm. Find all the whole numbers for 1 side.",
+   "lines": [
+    "{ } cm"
+   ],
+   "test": "v[0]=='' or 20<6*v[0]<50",
+   "find": "[n for n in range(1,50) if 20<6*n<50]",
+   "count": 5,
+   "also": "4, 5, 6, 7 and 8.",
+   "say": "A hexagon has 6 equal sides.",
+   "ask": "What is 6 × 3?",
+   "mistake": "Uses 5 sides, not 6.",
+   "steps": [
+    "A regular hexagon has 6 equal sides.",
+    "6 × 3 = 18 is too small. 6 × 4 = 24 works.",
+    "6 × 8 = 48 works. 6 × 9 = 54 is too big.",
+    "So 1 side is 4, 5, 6, 7 or 8 cm."
+   ],
+   "why": "The perimeter is 6 times 1 side."
+  }
+ },
+ "g3-perimeter-on-a-grid": {
+  "y": {
+   "mode": "swap",
+   "slide": 16,
+   "p": "Draw rectangles A and B. The perimeter of B is 4 cm more than A. 1 square = 1 cm.",
+   "lines": [
+    "A = {10} cm   B = {14} cm"
+   ],
+   "draw": {
+    "grid": [
+     16,
+     7
+    ]
+   },
+   "test": "v[1]==v[0]+4 and v[0]>=4 and v[0]%2==0",
+   "find": "[(p,p+4) for p in range(4,40,2)]",
+   "also": "Easy way: make 1 side of A 2 cm longer.",
+   "say": "Add all 4 sides of each rectangle.",
+   "ask": "What is the perimeter of A?",
+   "mistake": "Counts the squares inside, not the sides.",
+   "steps": [
+    "Draw A: 3 cm by 2 cm. 3 + 2 + 3 + 2 = 10 cm.",
+    "B must be 10 + 4 = 14 cm.",
+    "Draw B: 5 cm by 2 cm. 5 + 2 + 5 + 2 = 14 cm.",
+    "So A is 10 cm and B is 14 cm."
+   ],
+   "why": "2 more cm on the length adds 4 cm in all."
+  }
+ },
+ "g3-polygons": {
+  "e": {
+   "mode": "swap",
+   "slide": 25,
+   "p": "Draw 2 polygons. Together they have 9 sides. Write the names. Find 2 ways.",
+   "lines": [
+    "{triangle} and {hexagon}",
+    "{quadrilateral} and {pentagon}"
+   ],
+   "draw": {
+    "blank": 2
+   },
+   "words": true,
+   "open": "3 + 6 sides (triangle and hexagon) or 4 + 5 sides (quadrilateral and pentagon). A square or a rectangle is right for the quadrilateral. The drawings have straight, closed sides.",
+   "also": "These are the only 2 ways: 3 + 6 and 4 + 5.",
+   "say": "3 sides and 6 sides make 9 sides.",
+   "ask": "How many sides does your first shape have?",
+   "mistake": "Draws 1 shape with 9 sides.",
+   "steps": [
+    "Draw a triangle. It has 3 sides.",
+    "9 − 3 = 6, so the other shape has 6 sides.",
+    "A shape with 6 sides is a hexagon.",
+    "So a triangle and a hexagon have 9 sides together."
+   ],
+   "why": "The number of sides gives the name."
+  }
+ },
+ "g3-pounds-tens-ones-and-pence-us-dollars-cents": {
+  "y": {
+   "mode": "swap",
+   "slide": 18,
+   "p": "Draw notes and coins to make QR 6 and 50 dh. Do it 2 different ways.",
+   "draw": {
+    "blank": 2
+   },
+   "open": "Each drawing makes QR 6 and 50 dh with real notes and coins (QR 5, QR 1, 50 dh, 25 dh, 10 dh, 5 dh, 1 dh). The 2 drawings use different notes or coins.",
+   "also": "Also 6 notes of QR 1 and 5 coins of 10 dh.",
+   "say": "QR 5 and QR 1 make QR 6. Then add 50 dh.",
+   "ask": "Which notes make QR 6?",
+   "mistake": "Draws a QR 50 note for 50 dh.",
+   "steps": [
+    "Make QR 6 with a QR 5 note and a QR 1 note.",
+    "Draw a 50 dh coin.",
+    "For a new way, use 2 coins of 25 dh.",
+    "So both ways make QR 6 and 50 dh."
+   ],
+   "why": "25 dh + 25 dh = 50 dh."
+  }
+ },
+ "g3-properties-of-multiplication-commutative-identity-and-distributive": {
+  "y": {
+   "mode": "swap",
+   "slide": 18,
+   "p": "Draw an array with 12 dots. Turn it. Draw it again. Write both facts.",
+   "lines": [
+    "{3} × {4} = 12   {4} × {3} = 12"
+   ],
+   "draw": {
+    "blank": 2
+   },
+   "test": "v[0]*v[1]==12 and v[2]==v[1] and v[3]==v[0]",
+   "find": "[(a,12//a) for a in range(1,13) if 12%a==0]",
+   "count": 6,
+   "also": "Also 2 × 6 and 6 × 2, or 1 × 12 and 12 × 1.",
+   "say": "The rows and columns change. The total does not.",
+   "ask": "How many rows are there after you turn it?",
+   "mistake": "Draws a new array with a different total.",
+   "steps": [
+    "Draw 3 rows of 4 dots. That is 12.",
+    "Turn the array. Now it has 4 rows of 3.",
+    "It still has 12 dots.",
+    "So 3 × 4 = 12 and 4 × 3 = 12."
+   ],
+   "why": "Turning an array does not change the total."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 27,
+   "p": "Split 8 rows into 2 parts. Do not use 0. Find 2 ways.",
+   "lines": [
+    "8 × 6 = ({5} × 6) + ({3} × 6) = {48}",
+    "8 × 6 = ({4} × 6) + ({4} × 6) = {48}"
+   ],
+   "test": "v[0]+v[1]==8 and min(v)>0 and v[2]==48",
+   "find": "[(a,8-a) for a in range(1,8)]",
+   "also": "The rows add to 8. The answer is always 48.",
+   "say": "5 rows and 3 rows make 8 rows.",
+   "ask": "How many rows are in the other part?",
+   "mistake": "Splits the 6, not the 8 rows.",
+   "steps": [
+    "Split 8 rows into 5 rows and 3 rows.",
+    "5 × 6 = 30. 3 × 6 = 18.",
+    "30 + 18 = 48.",
+    "So 8 × 6 = 48."
+   ],
+   "why": "Splitting the rows does not change the total."
+  }
+ },
+ "g3-quadrilaterals": {
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "I have 4 sides. I have 2 pairs of parallel sides. What could I be? Write 3 names.",
+   "lines": [
+    "I could be a {parallelogram}.",
+    "I could be a {rectangle}.",
+    "I could be a {rhombus}."
+   ],
+   "words": true,
+   "open": "Any 3 of: parallelogram, rectangle, rhombus, square.",
+   "also": "Also a square. Not a trapezoid.",
+   "say": "Opposite sides are parallel in all of these shapes.",
+   "ask": "Which shapes have 2 pairs of parallel sides?",
+   "mistake": "Writes trapezoid. It has only 1 pair.",
+   "steps": [
+    "Think of the shapes with 4 sides.",
+    "A rectangle has 2 pairs of parallel sides.",
+    "A rhombus and a parallelogram have 2 pairs too.",
+    "So I could be any of these shapes."
+   ],
+   "why": "Different shapes can fit the same clue."
+  }
+ },
+ "g3-related-facts-multiplication-and-division": {
+  "y": {
+   "mode": "add",
+   "p": "Multiply a 1-digit number by hundreds. Make 2,400. Find 3 ways.",
+   "lines": [
+    "{3} × {800} = 2,400",
+    "{4} × {600} = 2,400",
+    "{6} × {400} = 2,400"
+   ],
+   "test": "v[0]*v[1]==2400 and 1<=v[0]<=9 and v[1]%100==0",
+   "find": "[(a,2400//a) for a in range(1,10) if 2400%a==0 and 2400//a%100==0]",
+   "count": 6,
+   "also": "Also 8 × 300, 2 × 1,200 and 1 × 2,400.",
+   "say": "2,400 is 24 hundreds.",
+   "ask": "Which 2 numbers make 24?",
+   "mistake": "Writes 3 × 80, which is only 240.",
+   "steps": [
+    "2,400 is 24 hundreds.",
+    "I know 3 × 8 = 24.",
+    "3 × 8 hundreds = 24 hundreds.",
+    "So 3 × 800 = 2,400."
+   ],
+   "why": "A known fact works for hundreds too."
+  }
+ },
+ "g3-represent-numbers-to-1000": {
+  "y": {
+   "mode": "add",
+   "p": "Draw exactly 4 counters on the chart. Make a 3-digit number. Find 3 ways.",
+   "lines": [
+    "{2} hundreds, {1} tens, {1} ones = {211}",
+    "{1} hundreds, {0} tens, {3} ones = {103}",
+    "{4} hundreds, {0} tens, {0} ones = {400}"
+   ],
+   "note": "Slide 18 is the only problem on missing counters, like Exit question 2.",
+   "draw": {
+    "pic": "An empty place value chart with 3 columns: Hundreds, Tens, Ones. Finished picture: 2 counters in Hundreds, 1 in Tens and 1 in Ones, which shows 211."
+   },
+   "test": "sum(v[:3])==4 and v[0]>0 and v[3]==100*v[0]+10*v[1]+v[2]",
+   "find": "[100*a+10*b+4-a-b for a in range(1,5) for b in range(0,5-a)]",
+   "count": 10,
+   "also": "The hundreds need 1 or more. There are 10 numbers.",
+   "say": "Count the counters in each column.",
+   "ask": "How many counters are in the hundreds?",
+   "mistake": "Forgets the 0 and writes 13, not 103.",
+   "steps": [
+    "Put 2 counters in the hundreds.",
+    "Put 1 in the tens and 1 in the ones.",
+    "That is 4 counters.",
+    "So the number is 211."
+   ],
+   "why": "The same counters make a new number in a new place."
+  },
+  "e": {
+   "mode": "add",
+   "p": "The number has 4 hundreds. It has 2 more tens than ones. Find 3 numbers.",
+   "lines": [
+    "{431}",
+    "{420}",
+    "{475}"
+   ],
+   "test": "v[0]//100==4 and v[0]//10%10==v[0]%10+2",
+   "find": "[n for n in range(400,500) if n//10%10==n%10+2]",
+   "count": 8,
+   "also": "Also 442, 453, 464, 486 and 497.",
+   "say": "3 tens is 2 more than 1 one.",
+   "ask": "If there is 1 one, how many tens are there?",
+   "mistake": "Makes 2 more ones than tens.",
+   "steps": [
+    "Write 4 in the hundreds.",
+    "Pick the ones: 1.",
+    "2 more than 1 is 3, so write 3 in the tens.",
+    "So one number is 431."
+   ],
+   "why": "Each digit tells how many hundreds, tens and ones."
+  }
+ },
+ "g3-represent-numbers-to-10000": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "Write a 4-digit number. The 7 is worth 700. Find 3 ways.",
+   "lines": [
+    "In {2,745}, the 7 is worth 700.",
+    "In {5,702}, the 7 is worth 700.",
+    "In {9,730}, the 7 is worth 700."
+   ],
+   "test": "1000<=v[0]<=9999 and v[0]//100%10==7",
+   "find": "[n for n in range(1000,10000) if n//100%10==7]",
+   "also": "The hundreds digit is always 7.",
+   "say": "7 hundreds is 700.",
+   "ask": "Which column is worth hundreds?",
+   "mistake": "Puts the 7 in the tens, so it is worth 70.",
+   "steps": [
+    "700 is 7 hundreds.",
+    "Write 7 in the hundreds.",
+    "Pick the other digits: 2, 4 and 5.",
+    "So in 2,745, the 7 is worth 700."
+   ],
+   "why": "The place of a digit tells its value."
+  }
+ },
+ "g3-roman-numerals": {
+  "y": {
+   "mode": "add",
+   "p": "Use 3 cards. Make a Roman numeral. Write the number. Find 3 ways.",
+   "lines": [
+    "{L}{X}{V} = {65}",
+    "{X}{I}{V} = {14}",
+    "{L}{V}{I} = {56}"
+   ],
+   "draw": {
+    "cards": [
+     "L",
+     "X",
+     "V",
+     "I"
+    ]
+   },
+   "test": "(v[0]+v[1]+v[2],v[3]) in [('LXV',65),('XLV',45),('LXI',61),('XLI',41),('LIX',59),('LVI',56),('LIV',54),('XVI',16),('XIV',14)]",
+   "find": "[65,45,61,41,59,56,54,16,14]",
+   "count": 9,
+   "also": "Also LXI, LIX, LIV, XLV, XLI and XVI.",
+   "say": "50 + 10 + 5 = 65.",
+   "ask": "Is the small letter before or after the big letter?",
+   "mistake": "Reads XIV as 16, not 14.",
+   "steps": [
+    "Choose L, X and V.",
+    "L is 50, X is 10 and V is 5.",
+    "The letters go from big to small, so add.",
+    "So LXV = 65."
+   ],
+   "why": "A small letter before a big letter means take away."
+  }
+ },
+ "g3-round-to-the-nearest-10": {
+  "y": {
+   "mode": "add",
+   "p": "Use 2 cards. Make a number that rounds to 50 to the nearest 10. Find 3 ways.",
+   "lines": [
+    "{4}{6} rounds to 50.",
+    "{4}{8} rounds to 50.",
+    "{5}{4} rounds to 50."
+   ],
+   "draw": {
+    "cards": [
+     "4",
+     "5",
+     "6",
+     "8"
+    ]
+   },
+   "test": "v[0]!=v[1] and set(v)<={4,5,6,8} and 45<=10*v[0]+v[1]<=54",
+   "find": "[10*a+b for a,b in it.permutations((4,5,6,8),2) if (10*a+b+5)//10==5]",
+   "count": 4,
+   "also": "Also 45. There are 4 numbers.",
+   "say": "46 is closer to 50 than to 40.",
+   "ask": "Which 2 tens is your number between?",
+   "mistake": "Makes 56, but 56 rounds to 60.",
+   "steps": [
+    "Make a number: 46.",
+    "46 is between 40 and 50. Halfway is 45.",
+    "46 is past halfway, so it is closer to 50.",
+    "So 46 rounds to 50."
+   ],
+   "why": "Numbers from 45 to 54 round to 50."
+  },
+  "e": {
+   "mode": "add",
+   "p": "The number is less than 700. It rounds to 700 to the nearest 10. Find all the whole numbers.",
+   "lines": [
+    "{ }"
+   ],
+   "test": "v[0]=='' or 695<=v[0]<700",
+   "find": "[n for n in range(600,700) if (n+5)//10*10==700]",
+   "count": 5,
+   "also": "695, 696, 697, 698 and 699.",
+   "say": "Halfway from 690 to 700 is 695.",
+   "ask": "What number is halfway from 690 to 700?",
+   "mistake": "Forgets 695, the halfway number.",
+   "steps": [
+    "The number is between 690 and 700.",
+    "Halfway is 695. It rounds to 700.",
+    "696, 697, 698 and 699 are closer to 700.",
+    "So the numbers are 695, 696, 697, 698 and 699."
+   ],
+   "why": "Halfway goes to the next ten."
+  }
+ },
+ "g3-round-to-the-nearest-10-100-or-1000": {
+  "y": {
+   "mode": "add",
+   "p": "Round to the nearest 10, 100 and 1,000. You must get 4,000 each time. Find 3 whole numbers.",
+   "lines": [
+    "{3,997}",
+    "{4,002}",
+    "{3,995}"
+   ],
+   "test": "3995<=v[0]<=4004",
+   "find": "[n for n in range(3000,5000) if (n+5)//10*10==4000 and (n+50)//100*100==4000 and (n+500)//1000*1000==4000]",
+   "count": 10,
+   "also": "The numbers from 3,995 to 4,004 work.",
+   "say": "The number must be very close to 4,000.",
+   "ask": "What does your number round to, to the nearest 10?",
+   "mistake": "Writes 4,020. To the nearest 10, it stays 4,020.",
+   "steps": [
+    "Try 3,997. To the nearest 10, it rounds to 4,000.",
+    "To the nearest 100, it rounds to 4,000.",
+    "To the nearest 1,000, it rounds to 4,000.",
+    "So 3,997 works."
+   ],
+   "why": "A number this close to 4,000 rounds to it each time."
+  }
+ },
+ "g3-round-to-the-nearest-100": {
+  "y": {
+   "mode": "add",
+   "p": "The number has 5 ones. It rounds to 600 to the nearest 100. Find 3 ways.",
+   "lines": [
+    "{575}",
+    "{615}",
+    "{645}"
+   ],
+   "test": "v[0]%10==5 and 550<=v[0]<650",
+   "find": "[n for n in range(400,800) if n%10==5 and (n+50)//100==6]",
+   "count": 10,
+   "also": "The smallest is 555. The greatest is 645.",
+   "say": "575 is past 550, so it rounds to 600.",
+   "ask": "What number is halfway from 500 to 600?",
+   "mistake": "Writes 695, but 695 rounds to 700.",
+   "steps": [
+    "Write 5 in the ones.",
+    "Try 575. It is between 500 and 600.",
+    "Halfway is 550. 575 is past halfway.",
+    "So 575 rounds to 600."
+   ],
+   "why": "Numbers from 550 to 649 round to 600."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 27,
+   "p": "Use all 3 cards each time. Make 2 numbers that round to the same hundred. Find 2 ways.",
+   "lines": [
+    "{834} and {843} round to {800}.",
+    "{384} and {438} round to {400}."
+   ],
+   "draw": {
+    "cards": [
+     "3",
+     "4",
+     "8"
+    ]
+   },
+   "test": "v[0]!=v[1] and all(sorted(str(x))==['3','4','8'] for x in v[:2]) and (v[0]+50)//100*100==v[2]==(v[1]+50)//100*100",
+   "find": "[(a,b) for a,b in it.combinations([348,384,438,483,834,843],2) if (a+50)//100==(b+50)//100]",
+   "count": 2,
+   "also": "These are the only 2 ways.",
+   "say": "Look at the tens. 5 tens or more goes up.",
+   "ask": "Which hundred is each number closer to?",
+   "mistake": "Thinks 384 rounds to 300 because it starts with 3.",
+   "steps": [
+    "Make 834. It has 3 tens, so it rounds to 800.",
+    "Make 843. It has 4 tens, so it rounds to 800.",
+    "Both are closer to 800 than to 900.",
+    "So 834 and 843 round to 800."
+   ],
+   "why": "Numbers less than halfway go down to the hundred."
+  }
+ },
+ "g3-round-to-the-nearest-1000": {
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "To the nearest 1,000, the number gets bigger. To the nearest 100, it gets smaller. Find 2 ways.",
+   "lines": [
+    "{2,730} rounds to {3,000} and to {2,700}.",
+    "{5,620} rounds to {6,000} and to {5,600}."
+   ],
+   "test": "1000<=v[0]<10000 and (v[0]+500)//1000*1000==v[1]>v[0]>v[2]==(v[0]+50)//100*100",
+   "find": "[n for n in range(1000,10000) if (n+500)//1000*1000>n>(n+50)//100*100]",
+   "also": "Hundreds digit: 5 or more. Tens digit: 4 or less.",
+   "say": "7 hundreds goes up. 3 tens goes down.",
+   "ask": "Which digit do you look at for the nearest 100?",
+   "mistake": "Looks at the hundreds both times.",
+   "steps": [
+    "To the nearest 1,000, look at the hundreds. Pick 7 hundreds.",
+    "To the nearest 100, look at the tens. Pick 3 tens.",
+    "2,730 is closer to 3,000 than to 2,000.",
+    "2,730 is closer to 2,700 than to 2,800.",
+    "So 2,730 works."
+   ],
+   "why": "The place next to it tells us how to round."
+  }
+ },
+ "g3-round-to-the-nearest-whole-number": {
+  "e": {
+   "mode": "add",
+   "p": "Use 1 decimal place. One number is less than 10. One is greater than 10. Both round to 10. Find 2 ways.",
+   "lines": [
+    "{9.7} and {10.2}",
+    "{9.5} and {10.4}"
+   ],
+   "test": "F(19,2)<=v[0]<10<v[1]<F(21,2) and all((10*x)%1==0 for x in v)",
+   "find": "[(F(a,10),F(b,10)) for a in range(95,100) for b in range(101,105)]",
+   "count": 20,
+   "also": "First: 9.5 to 9.9. Second: 10.1 to 10.4.",
+   "say": "9.7 and 10.2 are both close to 10.",
+   "ask": "What number is halfway from 9 to 10?",
+   "mistake": "Writes 10.5, but 10.5 rounds to 11.",
+   "steps": [
+    "Look between 9 and 10. Halfway is 9.5.",
+    "9.7 is past halfway, so it rounds to 10.",
+    "10.2 is before 10.5, so it rounds to 10.",
+    "So 9.7 and 10.2 both round to 10."
+   ],
+   "why": "Both numbers are closer to 10 than to 9 or 11."
+  }
+ },
+ "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "A shop has 500 pens. It sells some on Monday and some on Tuesday. 150 are left. Find 2 ways.",
+   "lines": [
+    "Monday {200}, Tuesday {150}",
+    "Monday {125}, Tuesday {225}"
+   ],
+   "draw": {
+    "pic": "A bar model. The whole bar is labeled 500 with a bracket. It has 3 parts: Monday ?, Tuesday ?, and 150 left. Finished picture: the parts show 200, 150 and 150."
+   },
+   "test": "v[0]+v[1]==350 and min(v)>0",
+   "find": "[(a,350-a) for a in range(10,350,10)]",
+   "also": "Check: the 2 days add to 350.",
+   "say": "The shop sells 350 pens in 2 days.",
+   "ask": "How many pens does the shop sell in all?",
+   "mistake": "Makes the 2 days add to 500.",
+   "steps": [
+    "Find how many are sold: 500 − 150 = 350.",
+    "Pick a number for Monday: 200.",
+    "350 − 200 = 150 for Tuesday.",
+    "So it sells 200 on Monday and 150 on Tuesday."
+   ],
+   "why": "The 3 parts of the bar make 500."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Huda has 125 more stickers than Noor. Together they have fewer than 600. Find 2 ways.",
+   "lines": [
+    "Huda {325}, Noor {200}",
+    "Huda {275}, Noor {150}"
+   ],
+   "note": "Slide 25 asks if Huda's answer makes sense, so it stays.",
+   "test": "v[0]==v[1]+125 and v[1]>0 and v[0]+v[1]<600",
+   "find": "[(n+125,n) for n in range(1,400) if 2*n+125<600]",
+   "also": "Noor can have 1 to 237 stickers.",
+   "say": "Huda's bar is 125 longer than Noor's bar.",
+   "ask": "If Noor has 200, how many does Huda have?",
+   "mistake": "Gives Huda 125, not 125 more.",
+   "steps": [
+    "Pick a number for Noor: 200.",
+    "Huda has 125 more: 200 + 125 = 325.",
+    "Check the total: 325 + 200 = 525. That is less than 600.",
+    "So Huda has 325 and Noor has 200."
+   ],
+   "why": "The difference between the 2 bars is 125."
+  }
+ },
+ "g3-solve-problems-with-money-us-dollars-cents": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "You have QR 10. Buy 3 things. You can buy the same thing again. Find 2 ways.",
+   "lines": [
+    "{juice}, {juice} and {cake}: QR {8} and {25} dh",
+    "{juice}, {cake} and {cake}: QR {9} and {0} dh"
+   ],
+   "draw": {
+    "cards": [
+     "juice QR 2 and 50 dh",
+     "cake QR 3 and 25 dh",
+     "sandwich QR 4 and 75 dh"
+    ]
+   },
+   "test": "sum({'juice':250,'cake':325,'sandwich':475}[x] for x in v[:3])==100*v[3]+v[4]<=1000",
+   "find": "[c for c in it.combinations_with_replacement((250,325,475),3) if sum(c)<=1000]",
+   "count": 5,
+   "also": "1 of each costs QR 10 and 50 dh. Too much.",
+   "say": "Add the riyals. Then add the dirhams.",
+   "ask": "How much do the first 2 things cost?",
+   "mistake": "Forgets that 100 dh make QR 1.",
+   "steps": [
+    "Buy 2 juices. 2 and 50 dh + 2 and 50 dh = QR 5.",
+    "Buy 1 cake: QR 3 and 25 dh.",
+    "QR 5 + QR 3 and 25 dh = QR 8 and 25 dh.",
+    "So the total is less than QR 10."
+   ],
+   "why": "100 dh make QR 1."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 26,
+   "p": "A book costs QR 1 and 50 dh more than a pen. The total is less than QR 10. Find 2 ways.",
+   "lines": [
+    "pen: QR {2} and {25} dh   book: QR {3} and {75} dh",
+    "pen: QR {3} and {0} dh   book: QR {4} and {50} dh"
+   ],
+   "test": "100*v[2]+v[3]==100*v[0]+v[1]+150 and 0<=v[1]<100 and 0<=v[3]<100 and 100*v[0]+v[1]>0 and 100*(v[0]+v[2])+v[1]+v[3]<1000",
+   "find": "[(a,a+150) for a in range(25,1000,25) if 2*a+150<1000]",
+   "also": "The pen must cost less than QR 4 and 25 dh.",
+   "say": "Add QR 1 and 50 dh to the pen price.",
+   "ask": "How much is the book if the pen is QR 2?",
+   "mistake": "Makes the 2 prices add to QR 1 and 50 dh.",
+   "steps": [
+    "Pick a price for the pen: QR 2 and 25 dh.",
+    "Add QR 1 and 50 dh: QR 3 and 75 dh.",
+    "The total is QR 6, and that is less than QR 10.",
+    "So the pen and the book can have these prices."
+   ],
+   "why": "The difference between the prices is QR 1 and 50 dh."
+  }
+ },
+ "g3-subtract-from-mixed-numbers": {
+  "y": {
+   "mode": "swap",
+   "slide": 18,
+   "p": "Use numbers from 1 to 6. Find all the numerators that make it true.",
+   "lines": [
+    "3 [2/7] − [{ }/7] < 3"
+   ],
+   "test": "v[0]=='' or 3<=v[0]<=6",
+   "find": "[a for a in range(1,7) if 3+F(2,7)-F(a,7)<3]",
+   "count": 4,
+   "also": "3, 4, 5 and 6. With 2, the answer is 3.",
+   "say": "Take away 2 sevenths to get to 3.",
+   "ask": "How many sevenths do you take away to get to 3?",
+   "mistake": "Writes 2, but then the answer is exactly 3.",
+   "steps": [
+    "3 and 2 sevenths − 2 sevenths = 3.",
+    "The answer must be less than 3.",
+    "Take away more than 2 sevenths.",
+    "So the numerators are 3, 4, 5 and 6."
+   ],
+   "why": "First we reach the whole. Then we go past it."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 25,
+   "p": "The missing numerators are from 1 to 8. Find 3 ways.",
+   "lines": [
+    "2 [{1}/9] − [{6}/9] = 1 [4/9]",
+    "2 [{2}/9] − [{7}/9] = 1 [4/9]",
+    "2 [{3}/9] − [{8}/9] = 1 [4/9]"
+   ],
+   "test": "0<v[0]<9 and 0<v[1]<9 and 2+F(v[0],9)-F(v[1],9)==1+F(4,9)",
+   "find": "[(a,b) for a in range(1,9) for b in range(1,9) if 2+F(a,9)-F(b,9)==F(13,9)]",
+   "count": 3,
+   "also": "These are the only 3 ways.",
+   "say": "Break apart 6 ninths into 1 ninth and 5 ninths.",
+   "ask": "How many ninths from 2 back to 1 and 4 ninths?",
+   "mistake": "Takes 1 from 6 and writes 5 ninths.",
+   "steps": [
+    "Start at 2 and 1 ninth. Take away 1 ninth to get to 2.",
+    "From 2 to 1 and 4 ninths is 5 ninths more.",
+    "1 + 5 = 6 ninths in all.",
+    "So 2 and 1 ninth − 6 ninths = 1 and 4 ninths."
+   ],
+   "why": "9 ninths make 1 whole."
+  }
+ },
+ "g3-subtract-from-whole-amounts": {
+  "y": {
+   "mode": "swap",
+   "slide": 18,
+   "p": "Use 2 cards to make a fraction. The answer must be less than 1. Find 2 ways.",
+   "lines": [
+    "2 − [{5}/{4}] = [{3}/{4}]",
+    "2 − [{4}/{3}] = [{2}/{3}]"
+   ],
+   "draw": {
+    "cards": [
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "test": "v[0]!=v[1] and {v[0],v[1]}<={3,4,5} and 2-F(v[0],v[1])==F(v[2],v[3]) and F(v[2],v[3])<1",
+   "find": "[(a,b) for a,b in it.permutations((3,4,5),2) if 0<=2-F(a,b)<1]",
+   "count": 3,
+   "also": "Also 5 thirds. Then the answer is 1 third.",
+   "say": "5 fourths is more than 1 whole.",
+   "ask": "How many fourths are in 2 wholes?",
+   "mistake": "Puts the smaller card on top, so the answer is more than 1.",
+   "steps": [
+    "Take away more than 1 whole. The top card must be bigger.",
+    "Pick 5 fourths.",
+    "2 wholes are 8 fourths. 8 − 5 = 3.",
+    "So 2 − 5 fourths = 3 fourths."
+   ],
+   "why": "The denominator stays the same."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 26,
+   "p": "Ali has 2 liters of juice. Sara drinks some. Noor drinks some. 1 liter is left. Find 3 ways.",
+   "lines": [
+    "2 − [{1}/6] − [{5}/6] = 1",
+    "2 − [{2}/6] − [{4}/6] = 1",
+    "2 − [{3}/6] − [{3}/6] = 1"
+   ],
+   "test": "v[0]+v[1]==6 and min(v)>0",
+   "find": "[(a,6-a) for a in range(1,6)]",
+   "count": 5,
+   "also": "The numerators add to 6. Each is more than 0.",
+   "say": "Sara and Noor drink 6 sixths in all.",
+   "ask": "How many sixths make 1 liter?",
+   "mistake": "Makes the numerators add to 12, so no juice is left.",
+   "steps": [
+    "2 − 1 = 1, so they drink 1 liter in all.",
+    "1 liter is 6 sixths.",
+    "Sara drinks 1 sixth. 6 − 1 = 5.",
+    "So Noor drinks 5 sixths."
+   ],
+   "why": "6 sixths make 1 whole."
+  }
+ },
+ "g3-subtract-two-4-digit-numbers-more-than-one-exchange": {
+  "y": {
+   "mode": "swap",
+   "slide": 19,
+   "p": "Make your own. Subtract two 3-digit numbers. You must exchange 2 times.",
+   "lines": [
+    "{523} − {268} = {255}"
+   ],
+   "test": "v[0]-v[1]==v[2]>0 and 100<=v[1]<v[0]<1000 and v[0]%10<v[1]%10 and v[0]%100<v[1]%100 and v[0]//10%10-1<v[1]//10%10",
+   "find": "[(a,b) for a in range(500,530) for b in range(260,300) if a%10<b%10 and a//10%10-1<b//10%10]",
+   "also": "Check with adding: 255 + 268 = 523.",
+   "say": "We exchange 1 ten. Then we exchange 1 hundred.",
+   "ask": "Can you take 8 ones from 3 ones?",
+   "mistake": "Exchanges only 1 time.",
+   "steps": [
+    "The ones: 3 is less than 8. Exchange 1 ten. 13 − 8 = 5.",
+    "The tens: 1 is less than 6. Exchange 1 hundred. 11 − 6 = 5.",
+    "The hundreds: 4 − 2 = 2.",
+    "So 523 − 268 = 255."
+   ],
+   "why": "We exchange when the top digit is too small."
+  },
+  "e": {
+   "mode": "add",
+   "p": "The missing number does not end in 0. The answer is between 200 and 250. Find 2 ways.",
+   "lines": [
+    "600 − {365} = {235}",
+    "600 − {381} = {219}"
+   ],
+   "test": "600-v[0]==v[1] and 200<v[1]<250 and v[0]%10!=0",
+   "find": "[n for n in range(300,450) if 200<600-n<250 and n%10]",
+   "also": "Any number from 351 to 399, but not 360, 370...",
+   "say": "600 has no tens and no ones. Exchange a hundred first.",
+   "ask": "What is 600 − 400?",
+   "mistake": "Takes 0 from 6 and 0 from 5, with no exchange.",
+   "steps": [
+    "600 − 400 = 200 and 600 − 350 = 250.",
+    "So pick a number between 350 and 400: 365.",
+    "600 is 5 hundreds, 9 tens and 10 ones.",
+    "So 600 − 365 = 235."
+   ],
+   "why": "Taking away more gives a smaller answer."
+  }
+ },
+ "g3-subtract-two-4-digit-numbers-no-exchange": {
+  "y": {
+   "mode": "swap",
+   "slide": 18,
+   "p": "Use each card once. Make the answer less than 2,000. Find 2 ways.",
+   "lines": [
+    "5,786 − {4},{1}{2}{3} = {1,663}",
+    "5,786 − {4},{3}{2}{1} = {1,465}"
+   ],
+   "draw": {
+    "cards": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "test": "sorted(v[:4])==[1,2,3,4] and 5786-(1000*v[0]+100*v[1]+10*v[2]+v[3])==v[4]<2000",
+   "find": "[p for p in it.permutations((1,2,3,4)) if 5786-(1000*p[0]+100*p[1]+10*p[2]+p[3])<2000]",
+   "count": 6,
+   "also": "The 4 is always first. There are 6 ways.",
+   "say": "Take away 4 thousands. 1 thousand is left.",
+   "ask": "Which card must be in the thousands?",
+   "mistake": "Puts 1 in the thousands, so the answer is too big.",
+   "steps": [
+    "5 thousands − 4 thousands = 1 thousand. Put 4 first.",
+    "Put 1, 2 and 3 in the other places.",
+    "7 − 1 = 6, 8 − 2 = 6 and 6 − 3 = 3.",
+    "So 5,786 − 4,123 = 1,663."
+   ],
+   "why": "Taking away more thousands gives a smaller answer."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Make your own. Do not exchange. Find 2 ways.",
+   "lines": [
+    "{5,430} − {2,220} = 3,210",
+    "{7,895} − {4,685} = 3,210"
+   ],
+   "test": "v[0]-v[1]==3210 and v[1]>=0 and all(v[0]//10**k%10>=v[1]//10**k%10 for k in range(4))",
+   "find": "[(3210+b,b) for b in range(1000,6790,11) if all((3210+b)//10**k%10>=b//10**k%10 for k in range(4))]",
+   "also": "Check: no top digit is less than the bottom digit.",
+   "say": "Each top digit is big enough.",
+   "ask": "Is each top digit bigger than or equal to the one below?",
+   "mistake": "Picks a top digit that is too small.",
+   "steps": [
+    "Pick the number to take away: 2,220.",
+    "Add 3,210 to find the top number: 5,430.",
+    "Check each column: 0 − 0, 3 − 2, 4 − 2, 5 − 2.",
+    "So 5,430 − 2,220 = 3,210."
+   ],
+   "why": "Subtracting undoes adding."
+  }
+ },
+ "g3-subtract-two-4-digit-numbers-one-exchange": {
+  "y": {
+   "mode": "swap",
+   "slide": 19,
+   "p": "Use all 3 cards. Make a number. Subtract 146. Exchange exactly 1 time. Find 2 ways.",
+   "lines": [
+    "{3}{8}{5} − 146 = {239}",
+    "{5}{3}{8} − 146 = {392}"
+   ],
+   "draw": {
+    "cards": [
+     "3",
+     "5",
+     "8"
+    ]
+   },
+   "test": "sorted(v[:3])==[3,5,8] and 100*v[0]+10*v[1]+v[2]-146==v[3] and [v[2]<6, 10*v[1]+v[2]<46].count(True)==1",
+   "find": "[p for p in it.permutations((3,5,8)) if [p[2]<6,10*p[1]+p[2]<46].count(True)==1]",
+   "count": 4,
+   "also": "Also 583 and 853. 358 has 0 exchanges.",
+   "say": "5 is less than 6. Exchange 1 ten for 10 ones.",
+   "ask": "Is the ones digit big enough to take away 6?",
+   "mistake": "Does not take 1 from the 8 tens after the exchange.",
+   "steps": [
+    "Make 385. The ones: 5 is less than 6. Exchange 1 ten.",
+    "15 − 6 = 9 ones.",
+    "7 − 4 = 3 tens. 3 − 1 = 2 hundreds.",
+    "So 385 − 146 = 239, with 1 exchange."
+   ],
+   "why": "1 ten is 10 ones."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "You must exchange 1 hundred for 10 tens. Find all the missing digits.",
+   "lines": [
+    "7{ }8 − 253"
+   ],
+   "test": "v[0]=='' or 0<=v[0]<5",
+   "find": "[d for d in range(10) if d<5]",
+   "count": 5,
+   "also": "0, 1, 2, 3 and 4.",
+   "say": "5 tens need more tens. Exchange 1 hundred.",
+   "ask": "When can you not take away 5 tens?",
+   "mistake": "Writes 5, but 5 − 5 needs no exchange.",
+   "steps": [
+    "Look at the tens. We take away 5 tens.",
+    "With 5 or more tens, there is no exchange.",
+    "With less than 5 tens, we exchange 1 hundred.",
+    "So the digits are 0, 1, 2, 3 and 4."
+   ],
+   "why": "We exchange when the top digit is too small."
+  }
+ },
+ "g3-subtract-two-fractions": {
+  "y": {
+   "mode": "swap",
+   "slide": 18,
+   "p": "Shade some parts. Cross out some shaded parts. Leave 3 eighths. Find 2 ways.",
+   "lines": [
+    "[{7}/8] − [{4}/8] = [3/8]",
+    "[{5}/8] − [{2}/8] = [3/8]"
+   ],
+   "draw": {
+    "pic": "2 bars, one under the other. Each bar has 8 equal parts, all white. Finished picture: first bar has 7 parts shaded and 4 of them crossed out; second bar has 5 parts shaded and 2 of them crossed out."
+   },
+   "test": "v[0]-v[1]==3 and v[0]<=8 and v[1]>0",
+   "find": "[(a+3,a) for a in range(1,6)]",
+   "count": 5,
+   "also": "The top numbers differ by 3. Also 4 and 1.",
+   "say": "7 parts, take away 4 parts, leaves 3 parts.",
+   "ask": "How many shaded parts must be left?",
+   "mistake": "Crosses out white parts.",
+   "steps": [
+    "Shade 7 parts of the first bar.",
+    "3 parts must be left.",
+    "7 − 3 = 4, so cross out 4 parts.",
+    "So 7 eighths − 4 eighths = 3 eighths."
+   ],
+   "why": "The parts are all eighths, so subtract the numerators."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 26,
+   "p": "The answer is a whole number more than 0. Find 3 ways.",
+   "lines": [
+    "[{9}/4] − [{5}/4] = {1}",
+    "[{11}/4] − [{3}/4] = {2}",
+    "[{7}/4] − [{3}/4] = {1}"
+   ],
+   "test": "F(v[0],4)-F(v[1],4)==v[2]>0 and v[1]>0",
+   "find": "[(a,b) for a in range(1,17) for b in range(1,a) if (a-b)%4==0]",
+   "also": "The numerators differ by 4, 8, 12 and so on.",
+   "say": "4 fourths make 1. 8 fourths make 2.",
+   "ask": "How many fourths make 1 whole?",
+   "mistake": "Writes 4 as the answer, not 1 whole.",
+   "steps": [
+    "1 whole is 4 fourths.",
+    "The numerators must differ by 4: 9 and 5.",
+    "9 fourths − 5 fourths = 4 fourths.",
+    "So the answer is 1."
+   ],
+   "why": "4 fourths are 1 whole."
+  }
+ },
+ "g3-tenths-as-decimals": {
+  "y": {
+   "mode": "swap",
+   "slide": 18,
+   "p": "Shade more than 5 tenths of each bar. Leave some white. Write it 2 ways.",
+   "lines": [
+    "[{7}/10] = {0.7}",
+    "[{8}/10] = {0.8}"
+   ],
+   "draw": {
+    "pic": "2 bars, one under the other. Each bar has 10 equal parts, all white. Finished picture: 7 parts shaded in the first bar and 8 parts shaded in the second bar."
+   },
+   "test": "v[1]==F(v[0],10) and 5<v[0]<10",
+   "find": "[(a,F(a,10)) for a in range(6,10)]",
+   "count": 4,
+   "also": "Use 6, 7, 8 or 9 parts.",
+   "say": "7 parts out of 10 is 7 tenths.",
+   "ask": "How many parts are shaded?",
+   "mistake": "Writes 7, not 0.7.",
+   "steps": [
+    "Each bar has 10 equal parts.",
+    "Shade 7 parts. That is more than 5.",
+    "7 out of 10 is 7 tenths.",
+    "So the decimal is 0.7."
+   ],
+   "why": "Each part is 1 tenth, or 0.1."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 26,
+   "p": "Use 1 decimal place. Keep the order from smallest to greatest. Find 2 ways.",
+   "lines": [
+    "0.3 < {0.5} < {0.6} < 0.8",
+    "0.3 < {0.4} < {0.7} < 0.8"
+   ],
+   "test": "F(3,10)<v[0]<v[1]<F(8,10) and all((10*x)%1==0 for x in v)",
+   "find": "list(it.combinations((4,5,6,7),2))",
+   "count": 6,
+   "also": "Use 0.4, 0.5, 0.6 and 0.7. There are 6 ways.",
+   "say": "5 tenths and 6 tenths are between 3 tenths and 8 tenths.",
+   "ask": "How many tenths is 0.3?",
+   "mistake": "Puts the greater decimal first.",
+   "steps": [
+    "0.3 is 3 tenths. 0.8 is 8 tenths.",
+    "4, 5, 6 and 7 tenths are between them.",
+    "Pick 5 tenths and 6 tenths. 5 is less than 6.",
+    "So 0.3 < 0.5 < 0.6 < 0.8."
+   ],
+   "why": "More tenths make a greater number."
+  }
+ },
+ "g3-tenths-as-fractions": {
+  "y": {
+   "mode": "swap",
+   "slide": 19,
+   "p": "Noor has 10 pencils. She gives some to Ali and some to Sara. She has 3 tenths left. Find 2 ways.",
+   "lines": [
+    "Ali [{2}/10]   Sara [{5}/10]",
+    "Ali [{6}/10]   Sara [{1}/10]"
+   ],
+   "test": "v[0]+v[1]==7 and min(v)>0",
+   "find": "[(a,7-a) for a in range(1,7)]",
+   "count": 6,
+   "also": "The numerators add to 7. There are 6 ways.",
+   "say": "Noor gives away 7 of the 10 pencils.",
+   "ask": "How many pencils does Noor give away?",
+   "mistake": "Makes the 2 numbers add to 3.",
+   "steps": [
+    "10 pencils are 10 tenths.",
+    "3 tenths are left, so she gives 7 pencils.",
+    "Give 2 to Ali. 7 − 2 = 5 for Sara.",
+    "So Ali has 2 tenths and Sara has 5 tenths."
+   ],
+   "why": "10 tenths make 1 whole."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "Color all the circles red, blue or green. Use all 3 colors. Write 3 different fractions.",
+   "lines": [
+    "red [{5}/10]   blue [{3}/10]   green [{2}/10]"
+   ],
+   "draw": {
+    "pic": "10 empty circles in one row, all the same size. Finished picture: 5 red, 3 blue and 2 green circles."
+   },
+   "test": "sum(v)==10 and len(set(v))==3 and min(v)>0",
+   "find": "[p for p in it.permutations(range(1,9),3) if sum(p)==10]",
+   "also": "The numerators add to 10. All 3 are different.",
+   "say": "5, 3 and 2 make 10 circles.",
+   "ask": "How many circles are there in all?",
+   "mistake": "Writes the number of 1 color as the denominator.",
+   "steps": [
+    "There are 10 circles, so each circle is 1 tenth.",
+    "Color 5 red and 3 blue. That is 8.",
+    "10 − 8 = 2 circles are left. Color them green.",
+    "So the fractions are 5, 3 and 2 tenths."
+   ],
+   "why": "All the parts make 10 tenths."
+  }
+ },
+ "g3-tenths-on-a-number-line": {
+  "y": {
+   "mode": "swap",
+   "slide": 18,
+   "p": "Draw 2 arrows on marks. They are 3 tenths apart. Write the numbers. Find 2 ways.",
+   "lines": [
+    "{4.2} and {4.5}",
+    "{4.6} and {4.9}"
+   ],
+   "draw": {
+    "pic": "A number line from 4 to 5 with 10 equal intervals. Only 4 and 5 are labeled. Finished picture: 2 arrows, to 4.2 and 4.5."
+   },
+   "test": "abs(v[0]-v[1])==F(3,10) and 4<=min(v) and max(v)<=5 and (10*v[0])%1==0",
+   "find": "[(F(a,10),F(a+3,10)) for a in range(40,48)]",
+   "count": 8,
+   "also": "Check: there are 3 intervals between the arrows.",
+   "say": "Each interval is 0.1. Count 3 intervals.",
+   "ask": "How much is each interval?",
+   "mistake": "Counts 3 marks and starts at the first mark.",
+   "steps": [
+    "Each interval is 1 tenth.",
+    "Draw an arrow to 4.2.",
+    "Count 3 intervals: 4.3, 4.4, 4.5.",
+    "So the arrows point to 4.2 and 4.5."
+   ],
+   "why": "3 intervals of 0.1 make 0.3."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "A line goes from 3 to 4. It has equal intervals of tenths. Find 3 ways.",
+   "lines": [
+    "{10} intervals. Each interval is {0.1}.",
+    "{5} intervals. Each interval is {0.2}.",
+    "{2} intervals. Each interval is {0.5}."
+   ],
+   "test": "v[0]*v[1]==1 and v[0]>=2 and (10*v[1])%1==0",
+   "find": "[(n,F(1,n)) for n in range(2,11) if 10%n==0]",
+   "count": 3,
+   "also": "These are the only 3 ways with 2 or more intervals.",
+   "say": "5 intervals of 2 tenths make 10 tenths.",
+   "ask": "How many tenths are there from 3 to 4?",
+   "mistake": "Writes 0.5 for 5 intervals.",
+   "steps": [
+    "From 3 to 4 is 1, or 10 tenths.",
+    "Pick 5 intervals.",
+    "10 tenths ÷ 5 = 2 tenths.",
+    "So 5 intervals are 0.2 each."
+   ],
+   "why": "All the intervals together make 1."
+  }
+ },
+ "g3-tenths-on-a-place-value-chart": {
+  "y": {
+   "mode": "add",
+   "p": "The tenths digit is 3 more than the ones digit. Find 3 numbers.",
+   "lines": [
+    "{2}.{5} = {2} ones and {5} tenths",
+    "{0}.{3} = {0} ones and {3} tenths",
+    "{4}.{7} = {4} ones and {7} tenths"
+   ],
+   "test": "v[1]==v[0]+3<=9 and v[2]==v[0] and v[3]==v[1] and v[0]>=0",
+   "find": "[(a,a+3) for a in range(7)]",
+   "count": 7,
+   "also": "0.3, 1.4, 2.5, 3.6, 4.7, 5.8 and 6.9.",
+   "say": "5 tenths is 3 more than 2 ones.",
+   "ask": "If there are 2 ones, how many tenths are there?",
+   "mistake": "Puts the greater digit in the ones: 5.2.",
+   "steps": [
+    "Pick 2 ones.",
+    "3 more than 2 is 5, so there are 5 tenths.",
+    "Write the ones, the point, then the tenths.",
+    "So the number is 2.5."
+   ],
+   "why": "The point is between the ones and the tenths."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 25,
+   "p": "Use counters. Make 3.2 in 3 different ways.",
+   "lines": [
+    "3.2 = {3} ones and {2} tenths",
+    "3.2 = {2} ones and {12} tenths",
+    "3.2 = {0} ones and {32} tenths"
+   ],
+   "test": "10*v[0]+v[1]==32 and min(v)>=0",
+   "find": "[(a,32-10*a) for a in range(4)]",
+   "count": 4,
+   "also": "Also 1 one and 22 tenths. There are 4 ways.",
+   "say": "Exchange 1 one for 10 tenths.",
+   "ask": "What can you exchange 1 one for?",
+   "mistake": "Takes away 1 one but adds only 1 tenth.",
+   "steps": [
+    "3.2 is 3 ones and 2 tenths.",
+    "Exchange 1 one for 10 tenths.",
+    "Now there are 2 ones and 12 tenths.",
+    "So 2 ones and 12 tenths is also 3.2."
+   ],
+   "why": "1 one is the same as 10 tenths."
+  }
+ },
+ "g3-the-3-6-and-9-times-tables": {
+  "y": {
+   "mode": "swap",
+   "slide": 20,
+   "p": "Make both sides equal. Use numbers more than 0. Find 3 ways.",
+   "lines": [
+    "{8} × 3 = {4} × 6",
+    "{10} × 3 = {5} × 6",
+    "{6} × 3 = {3} × 6"
+   ],
+   "test": "3*v[0]==6*v[1] and v[0]>0",
+   "find": "[(2*n,n) for n in range(1,13)]",
+   "also": "The first number is double the second number.",
+   "say": "8 groups of 3 is 24. 4 groups of 6 is 24.",
+   "ask": "How many 3s are in 1 group of 6?",
+   "mistake": "Writes the same number on both sides.",
+   "steps": [
+    "Pick a 6s fact: 4 × 6 = 24.",
+    "Find a 3s fact with 24: 8 × 3 = 24.",
+    "24 = 24.",
+    "So 8 × 3 = 4 × 6."
+   ],
+   "why": "1 group of 6 is 2 groups of 3."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Divide by 3, by 6 and by 9. The answer is always 5. Find all 3 ways.",
+   "lines": [
+    "{15} ÷ {3} = 5",
+    "{30} ÷ {6} = 5",
+    "{45} ÷ {9} = 5"
+   ],
+   "test": "v[0]==5*v[1] and v[1] in (3,6,9)",
+   "find": "[(5*b,b) for b in (3,6,9)]",
+   "count": 3,
+   "also": "30 is double 15. 45 is 15 + 30.",
+   "say": "5 groups of 3 is 15, so 15 ÷ 3 = 5.",
+   "ask": "What is 5 × 3?",
+   "mistake": "Uses the same first number 3 times.",
+   "steps": [
+    "Use the 3s table: 5 × 3 = 15, so 15 ÷ 3 = 5.",
+    "Use the 6s table: 5 × 6 = 30, so 30 ÷ 6 = 5.",
+    "Use the 9s table: 5 × 9 = 45.",
+    "So 45 ÷ 9 = 5."
+   ],
+   "why": "Multiplication and division are related facts."
+  }
+ },
+ "g3-thousands": {
+  "y": {
+   "mode": "add",
+   "p": "Count in 1,000s or count back in 1,000s. One number must be 6,000. Find 2 ways.",
+   "lines": [
+    "{4,000}, {5,000}, {6,000}, {7,000}",
+    "{8,000}, {7,000}, {6,000}, {5,000}"
+   ],
+   "test": "6000 in v and v[1]-v[0]==v[2]-v[1]==v[3]-v[2] and abs(v[1]-v[0])==1000 and min(v)>=0",
+   "find": "[(6000-1000*i*d,d) for i in range(4) for d in (1,-1)]",
+   "count": 8,
+   "also": "6,000 can be in any box.",
+   "say": "Each number is 1,000 more or 1,000 less.",
+   "ask": "What comes before 6,000?",
+   "mistake": "Counts in 100s: 6,000, 6,100.",
+   "steps": [
+    "Put 6,000 in the 3rd box.",
+    "1,000 less is 5,000. 1,000 less again is 4,000.",
+    "1,000 more than 6,000 is 7,000.",
+    "So the numbers are 4,000, 5,000, 6,000 and 7,000."
+   ],
+   "why": "Each step changes the thousands by 1."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 23,
+   "p": "Make 4,000 with thousands and hundreds. Use both. Find 3 ways.",
+   "lines": [
+    "{3} thousands and {10} hundreds = 4,000",
+    "{2} thousands and {20} hundreds = 4,000",
+    "{1} thousands and {30} hundreds = 4,000"
+   ],
+   "test": "1000*v[0]+100*v[1]==4000 and min(v)>0",
+   "find": "[(a,40-10*a) for a in (1,2,3)]",
+   "count": 3,
+   "also": "These are the only 3 ways.",
+   "say": "10 hundreds make 1 thousand.",
+   "ask": "How many hundreds make 1 thousand?",
+   "mistake": "Writes 3 thousands and 1 hundred.",
+   "steps": [
+    "Start with 3 thousands. That is 3,000.",
+    "I need 1 more thousand.",
+    "1 thousand is 10 hundreds.",
+    "So 3 thousands and 10 hundreds make 4,000."
+   ],
+   "why": "10 hundreds = 1 thousand."
+  }
+ },
+ "g3-translate-on-a-grid": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "Translate (3, 4) 2 squares right, left, up or down. Find all 4 new points.",
+   "lines": [
+    "({5}, {4})   ({1}, {4})   ({3}, {6})   ({3}, {2})"
+   ],
+   "draw": {
+    "axes": [
+     8,
+     6
+    ]
+   },
+   "test": "{(v[0],v[1]),(v[2],v[3]),(v[4],v[5]),(v[6],v[7])}=={(5,4),(1,4),(3,6),(3,2)}",
+   "find": "[(3+a,4+b) for a,b in ((2,0),(-2,0),(0,2),(0,-2))]",
+   "count": 4,
+   "also": "The 4 points can be in any order.",
+   "say": "Right and left change x. Up and down change y.",
+   "ask": "Which number changes when you move up?",
+   "mistake": "Changes y when the point moves right.",
+   "steps": [
+    "2 right: 3 + 2 = 5, so (5, 4).",
+    "2 left: 3 − 2 = 1, so (1, 4).",
+    "2 up: 4 + 2 = 6, so (3, 6).",
+    "So 2 down is 4 − 2 = 2: (3, 2)."
+   ],
+   "why": "Only 1 number changes for each move."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "A point moves right and up. It ends at (7, 5). Where could it start? Find 3 ways.",
+   "lines": [
+    "Start at ({4}, {3}). Move {3} right and {2} up.",
+    "Start at ({6}, {1}). Move {1} right and {4} up.",
+    "Start at ({2}, {4}). Move {5} right and {1} up."
+   ],
+   "draw": {
+    "axes": [
+     8,
+     6
+    ]
+   },
+   "test": "v[0]+v[2]==7 and v[1]+v[3]==5 and v[0]>=0 and v[1]>=0 and v[2]>0 and v[3]>0",
+   "find": "[(a,b,7-a,5-b) for a in range(7) for b in range(5)]",
+   "count": 35,
+   "also": "Check: start + move makes (7, 5).",
+   "say": "4 + 3 = 7 and 3 + 2 = 5.",
+   "ask": "How can you go back from (7, 5)?",
+   "mistake": "Adds to 7 and 5, not takes away.",
+   "steps": [
+    "Go back from (7, 5).",
+    "3 squares left: 7 − 3 = 4.",
+    "2 squares down: 5 − 2 = 3.",
+    "So it could start at (4, 3)."
+   ],
+   "why": "Going back undoes the translation."
+  }
+ },
+ "g3-two-step-word-problems-with-the-four-operations": {
+  "y": {
+   "mode": "swap",
+   "slide": 15,
+   "p": "Noor has QR 40. Toys are QR 6 each. She must keep more than QR 10. How many can she buy? Find all.",
+   "lines": [
+    "{ } toys"
+   ],
+   "test": "v[0]=='' or 1<=v[0]<=4",
+   "find": "[n for n in range(1,7) if 40-6*n>10]",
+   "count": 4,
+   "also": "1, 2, 3 or 4 toys.",
+   "say": "She can spend less than QR 30.",
+   "ask": "How much are 4 toys?",
+   "mistake": "Writes 5, but then exactly QR 10 is left.",
+   "steps": [
+    "1 toy: 40 − 6 = 34. That works.",
+    "4 toys: 4 × 6 = 24. 40 − 24 = 16. That works.",
+    "5 toys: 5 × 6 = 30. 40 − 30 = 10. That is not more than 10.",
+    "So Noor can buy 1, 2, 3 or 4 toys."
+   ],
+   "why": "First multiply. Then subtract."
+  },
+  "e": {
+   "mode": "add",
+   "p": "All the bags have the same number of dates. Ali eats some dates. 17 dates are left. Find 2 ways.",
+   "lines": [
+    "{4} bags of {5} dates. Ali eats {3} dates.",
+    "{3} bags of {7} dates. Ali eats {4} dates."
+   ],
+   "test": "v[0]*v[1]-v[2]==17 and v[2]>0 and v[0]>1",
+   "find": "[(a,b,a*b-17) for a in range(2,11) for b in range(2,11) if a*b>17]",
+   "also": "Check: multiply, then subtract. The answer is 17.",
+   "say": "4 × 5 = 20. 20 − 3 = 17.",
+   "ask": "How many dates are there before Ali eats?",
+   "mistake": "Makes the bags hold 17 dates and forgets the dates Ali eats.",
+   "steps": [
+    "Pick 4 bags of 5 dates.",
+    "4 × 5 = 20 dates.",
+    "20 − 17 = 3, so Ali eats 3.",
+    "So 4 × 5 − 3 = 17."
+   ],
+   "why": "The dates at the start = dates left + dates eaten."
+  }
+ },
+ "g3-understand-angles-as-turns": {
+  "y": {
+   "mode": "swap",
+   "slide": 17,
+   "p": "Ali faces north. He makes 2 turns. Now he faces south. What could the turns be? Find 2 ways.",
+   "lines": [
+    "{quarter} turn {clockwise}, then {quarter} turn {clockwise}",
+    "{three-quarter} turn {counterclockwise}, then {quarter} turn {clockwise}"
+   ],
+   "draw": {
+    "pic": "A compass with 4 arms labeled N at the top, E on the right, S at the bottom and W on the left. A bold arrow points to N. Finished picture: curved arrows show N to E, then E to S."
+   },
+   "words": true,
+   "open": "Follow the 2 turns on the compass. They must go from N to S. Other ways: 2 three-quarter turns the same way; a three-quarter turn clockwise then a quarter turn counterclockwise.",
+   "also": "Also 2 quarter turns counterclockwise.",
+   "say": "North to east. Then east to south.",
+   "ask": "Which way does Ali face after turn 1?",
+   "mistake": "Mixes up clockwise and counterclockwise.",
+   "steps": [
+    "Ali faces north.",
+    "A quarter turn clockwise. Now he faces east.",
+    "Another quarter turn clockwise. Now he faces south.",
+    "So 2 quarter turns clockwise work."
+   ],
+   "why": "2 quarter turns make a half turn.",
+   "one_line": true
+  },
+  "e": {
+   "mode": "add",
+   "p": "The arrow makes 1 turn. It ends pointing left. How could it start and turn? Find 3 ways.",
+   "lines": [
+    "Start: {up}. {quarter} turn {counterclockwise}",
+    "Start: {down}. {quarter} turn {clockwise}",
+    "Start: {right}. {half} turn {clockwise}"
+   ],
+   "words": true,
+   "open": "Turn a pencil to check. From up: quarter counterclockwise or three-quarter clockwise. From down: quarter clockwise or three-quarter counterclockwise. From right: half, either direction.",
+   "also": "Also up, with a three-quarter turn clockwise.",
+   "say": "Work back from left.",
+   "ask": "Where was the arrow before the turn?",
+   "mistake": "Turns up to left and writes clockwise.",
+   "steps": [
+    "The arrow starts pointing up.",
+    "It turns to the left.",
+    "That is a quarter turn, against the clock.",
+    "So it is a quarter turn counterclockwise."
+   ],
+   "why": "The same end can come from different turns.",
+   "one_line": true
+  }
+ },
+ "g3-understand-improper-fractions": {
+  "y": {
+   "mode": "add",
+   "p": "Make your own fractions. Each fraction equals 4 wholes. Find 3 ways.",
+   "lines": [
+    "[{8}/{2}] = 4",
+    "[{12}/{3}] = 4",
+    "[{20}/{5}] = 4"
+   ],
+   "test": "F(v[0],v[1])==4",
+   "find": "[(4*b,b) for b in range(1,13)]",
+   "also": "The top number is 4 times the bottom number.",
+   "say": "2 halves make 1 whole, so 8 halves make 4.",
+   "ask": "How many thirds make 1 whole?",
+   "mistake": "Writes 4 on the bottom, like 1 fourth.",
+   "steps": [
+    "Pick a denominator: 2.",
+    "1 whole is 2 halves.",
+    "4 wholes are 4 × 2 = 8 halves.",
+    "So 8 halves = 4 wholes."
+   ],
+   "why": "Each whole has the same number of parts."
+  },
+  "e": {
+   "mode": "swap",
+   "slide": 25,
+   "p": "Find all the numerators that make it true.",
+   "lines": [
+    "1 < [{ }/5] < 2"
+   ],
+   "test": "v[0]=='' or 5<v[0]<10",
+   "find": "[a for a in range(0,15) if 1<F(a,5)<2]",
+   "count": 4,
+   "also": "6, 7, 8 and 9.",
+   "say": "5 fifths is 1. 10 fifths is 2.",
+   "ask": "How many fifths make 2 wholes?",
+   "mistake": "Writes 5 or 10, but they equal 1 and 2.",
+   "steps": [
+    "1 whole is 5 fifths.",
+    "2 wholes are 10 fifths.",
+    "The numerator is between 5 and 10.",
+    "So the numerators are 6, 7, 8 and 9."
+   ],
+   "why": "More than 5 fifths is more than 1 whole."
+  }
+ },
+ "g3-understand-the-numerators-of-non-unit-fractions": {
+  "y": {
+   "mode": "add",
+   "p": "Use 2 cards. Make non-unit fractions less than 1. Find all 3.",
+   "lines": [
+    "[{2}/{5}]",
+    "[{2}/{8}]",
+    "[{5}/{8}]"
+   ],
+   "draw": {
+    "cards": [
+     "1",
+     "2",
+     "5",
+     "8"
+    ]
+   },
+   "test": "1<v[0]<v[1] and v[0] in (2,5,8) and v[1] in (2,5,8)",
+   "find": "[(a,b) for a,b in it.permutations((1,2,5,8),2) if 1<a<b]",
+   "count": 3,
+   "also": "These are the only 3.",
+   "say": "2 fifths is 2 groups of 1 fifth.",
+   "ask": "What is the numerator of a unit fraction?",
+   "mistake": "Uses 1 on top. That is a unit fraction.",
+   "steps": [
+    "A unit fraction has 1 on top, so do not use 1.",
+    "The top number is less than the bottom number.",
+    "Pick 2 on top and 5 on the bottom.",
+    "So 2 fifths is a non-unit fraction."
+   ],
+   "why": "A non-unit fraction has more than 1 part."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Draw a bar with equal parts. Shade more than 1 part, but not all. Complete the sentence.",
+   "lines": [
+    "[{4}/{6}] is {4} groups of [{1}/{6}]"
+   ],
+   "note": "Slide 25 asks what is the same and what is different, so it stays.",
+   "draw": {
+    "blank": 1
+   },
+   "test": "1<v[0]<v[1] and v[2]==v[0] and v[3]==1 and v[4]==v[1]",
+   "find": "[(a,b) for b in range(3,13) for a in range(2,b)]",
+   "also": "Check: the bar matches the numbers.",
+   "say": "4 parts are shaded. Each part is 1 sixth.",
+   "ask": "How many equal parts are there in all?",
+   "mistake": "Writes the white parts as the denominator.",
+   "steps": [
+    "Draw a bar with 6 equal parts.",
+    "Shade 4 parts. The fraction is 4 sixths.",
+    "Each part is 1 sixth.",
+    "So 4 sixths is 4 groups of 1 sixth."
+   ],
+   "why": "The numerator counts the shaded parts."
+  }
+ },
+ "g3-understand-the-whole": {
+  "e": {
+   "mode": "add",
+   "p": "Add 2 fractions to make 1 whole. Use a new denominator each time. Find 3 ways.",
+   "lines": [
+    "[{2}/{5}] + [{3}/{5}] = 1",
+    "[{1}/{4}] + [{3}/{4}] = 1",
+    "[{5}/{9}] + [{4}/{9}] = 1"
+   ],
+   "test": "F(v[0],v[1])+F(v[2],v[3])==1 and v[0]>0 and v[2]>0",
+   "find": "[(a,b,b-a,b) for b in range(2,13) for a in range(1,b)]",
+   "also": "The 2 numerators add to the denominator.",
+   "say": "2 fifths and 3 fifths make 5 fifths.",
+   "ask": "How many equal parts make the whole?",
+   "mistake": "Adds the denominators too.",
+   "steps": [
+    "Pick a denominator: 5.",
+    "1 whole is 5 fifths.",
+    "2 + 3 = 5.",
+    "So 2 fifths + 3 fifths = 1."
+   ],
+   "why": "All the parts together make 1 whole."
+  }
+ },
+ "g3-use-factor-pairs": {
+  "e": {
+   "mode": "swap",
+   "slide": 24,
+   "p": "Split 12 into a factor pair. Do not use 1. Find 2 ways.",
+   "lines": [
+    "12 × 5 = {6} × {2} × 5 = {60}",
+    "12 × 5 = {3} × {4} × 5 = {60}"
+   ],
+   "test": "v[0]*v[1]==12 and 1 not in v[:2] and v[2]==60",
+   "find": "[(a,12//a) for a in (2,3,4,6)]",
+   "count": 4,
+   "also": "Only 6 and 2, or 3 and 4. The order can change.",
+   "say": "2 × 5 = 10, so 6 × 10 = 60.",
+   "ask": "Which 2 numbers have a product of 12?",
+   "mistake": "Splits 12 into 10 and 2, a pair that adds to 12.",
+   "steps": [
+    "Find a factor pair of 12: 6 and 2.",
+    "12 × 5 = 6 × 2 × 5.",
+    "2 × 5 = 10, and 6 × 10 = 60.",
+    "So 12 × 5 = 60."
+   ],
+   "why": "A factor pair has the same product as the number."
+  }
+ },
+ "g3-what-is-area": {
+  "e": {
+   "mode": "add",
+   "p": "Draw shapes A and B. A is longer from left to right. B has the greater area.",
+   "lines": [
+    "A = {6} square units   B = {8} square units"
+   ],
+   "draw": {
+    "grid": [
+     15,
+     6
+    ]
+   },
+   "test": "v[1]>v[0]>0",
+   "find": "[(a,b) for a in range(2,16) for b in range(a+1,30)]",
+   "also": "Check: count across, then count all the squares.",
+   "say": "A is longer, but B covers more squares.",
+   "ask": "How many squares does each shape cover?",
+   "mistake": "Thinks the longer shape has the greater area.",
+   "steps": [
+    "Draw A: 1 row of 6 squares.",
+    "B must be shorter, but have more squares.",
+    "Draw B: 2 rows of 4. That is 8 squares.",
+    "So B has the greater area: 8 is more than 6."
+   ],
+   "why": "The area is the squares inside, not the length."
+  }
+ },
+ "g3-write-money-using-decimals": {
+  "y": {
+   "mode": "swap",
+   "slide": 18,
+   "p": "Sara has a QR 5 note. Add 2 of these coins. Find 3 amounts.",
+   "lines": [
+    "QR 5 + {0.50} + {0.25} = QR {5.75}",
+    "QR 5 + {0.10} + {0.05} = QR {5.15}",
+    "QR 5 + {0.50} + {0.05} = QR {5.55}"
+   ],
+   "draw": {
+    "cards": [
+     "0.50",
+     "0.25",
+     "0.10",
+     "0.05"
+    ]
+   },
+   "test": "v[0]!=v[1] and {int(100*v[0]),int(100*v[1])}<={50,25,10,5} and v[2]==5+v[0]+v[1]",
+   "find": "[500+a+b for a,b in it.combinations((50,25,10,5),2)]",
+   "count": 6,
+   "also": "Also QR 5.60, QR 5.35 and QR 5.30.",
+   "say": "50 dh and 25 dh make 75 dh.",
+   "ask": "How many dirhams do the 2 coins make?",
+   "mistake": "Writes QR 5.6 for 10 dh and 5 dh. It is QR 5.15.",
+   "steps": [
+    "Pick 2 coins: 0.50 and 0.25.",
+    "50 + 25 = 75 dh.",
+    "QR 5 and 75 dh is QR 5.75.",
+    "So Sara has QR 5.75."
+   ],
+   "why": "100 dh = QR 1, so 75 dh is 0.75."
+  },
+  "e": {
+   "mode": "add",
+   "p": "Use fewer than 10 dirhams, but more than 0. Find 2 ways.",
+   "lines": [
+    "QR {3} and {5} dh = QR {3.05}",
+    "QR {12} and {9} dh = QR {12.09}"
+   ],
+   "test": "0<v[1]<10 and v[2]==v[0]+F(v[1],100) and v[0]>=0",
+   "find": "[(a,b) for a in range(0,20) for b in range(1,10)]",
+   "also": "Check: there is a 0 after the point.",
+   "say": "5 dh is 5 hundredths. Write a 0 in the tenths.",
+   "ask": "How many tens are in 5 dirhams?",
+   "mistake": "Writes QR 3.5. That is QR 3 and 50 dh.",
+   "steps": [
+    "Pick an amount: QR 3 and 5 dh.",
+    "5 dh is 5 hundredths of QR 1.",
+    "There are 0 tenths. Write 0 first: 0.05.",
+    "So QR 3 and 5 dh = QR 3.05."
+   ],
+   "why": "The 0 keeps the 5 in the hundredths."
+  }
+ },
+ "g3-years-months-weeks-and-days": {
+  "y": {
+   "mode": "add",
+   "p": "Make 24 days. Use weeks and days. Find 3 ways.",
+   "lines": [
+    "{3} weeks and {3} days",
+    "{2} weeks and {10} days",
+    "{1} weeks and {17} days"
+   ],
+   "test": "7*v[0]+v[1]==24 and min(v)>=0",
+   "find": "[(w,24-7*w) for w in range(4)]",
+   "count": 4,
+   "also": "Also 0 weeks and 24 days.",
+   "say": "3 weeks is 21 days. 21 + 3 = 24.",
+   "ask": "How many days are in 2 weeks?",
+   "mistake": "Uses 10 days in 1 week.",
+   "steps": [
+    "1 week is 7 days.",
+    "3 weeks is 3 × 7 = 21 days.",
+    "24 − 21 = 3 more days.",
+    "So 24 days = 3 weeks and 3 days."
+   ],
+   "why": "Each week is 7 days."
+  },
+  "e": {
+   "mode": "add",
+   "p": "2020 was a leap year. Find all the leap years from 2021 to 2039.",
+   "lines": [
+    "{ }"
+   ],
+   "test": "v[0]=='' or v[0] in (2024,2028,2032,2036)",
+   "find": "[y for y in range(2021,2040) if (y-2020)%4==0]",
+   "count": 4,
+   "also": "2024, 2028, 2032 and 2036.",
+   "say": "Count on in 4s from 2020.",
+   "ask": "How many years are there from one leap year to the next?",
+   "mistake": "Writes 2022 because it is an even number.",
+   "steps": [
+    "A leap year comes every 4 years here.",
+    "2020 + 4 = 2024.",
+    "Count on in 4s: 2028, 2032, 2036. 2040 is too late.",
+    "So the leap years are 2024, 2028, 2032 and 2036."
+   ],
+   "why": "Leap years are 4 years apart."
+  }
+ }
+}

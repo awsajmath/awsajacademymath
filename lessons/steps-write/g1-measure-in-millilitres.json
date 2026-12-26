@@ -33,20 +33,21 @@
   "answer": "40 + 30 = 70."
  },
  "youdo-6": {
-  "goal": "We decide: which beaker has more water?",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Read the water line in A: 55 mL.",
-   "Read the water line in B: 75 mL.",
-   "Compare the tens: 5 and 7. 75 is greater.",
-   "So circle B. It has more water."
+   "Find 40 and 60 on the beaker.",
+   "The mark in the middle is 50.",
+   "Halfway between 40 and 50 is 45.",
+   "So 45 mL and 50 mL are both right."
   ],
-  "why": "More mL means more water.",
+  "why": "There are many amounts between 2 marks.",
   "say": [
-   "More mL means more water.",
-   "B has more water: 75 mL."
+   "Find 40 and 60 first.",
+   "Stay between them.",
+   "A 45 mL · B 50 mL"
   ],
-  "answer": "B has more water: 75 mL.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "answer": "A 45 mL · B 50 mL. 55 mL also works. The water is between 40 and 60.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A ? mL · B ? mL"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A ? mL · B ? mL"]}], [{"k": "own"}, {"k": "eq", "rows": ["A ? mL · B 50 mL"]}], {"k": "own"}, [{"k": "own", "marks": [["fill", 84, 191.4, 190, 102.6, "b"], ["line", 86, 191.4, 272, 191.4, "b"], ["fill", 410, 180.0, 190, 114.0, "b"], ["line", 412, 180.0, 598, 180.0, "b"]]}, {"k": "eq", "rows": ["A 45 mL · B 50 mL"]}]]}
  },
  "warm-1": {
   "goal": "We find: 5 tens and 2 ones = ?",
@@ -491,5 +492,23 @@
     [{"k": "own", "marks": [["line", 80, 194.5, 310, 194.5, "r"], ["path", "M106 173.89999999999998Q128 168.75 106 163.6", "r"], ["path", "M106 184.2Q128 179.05 106 173.89999999999998", "r"], ["path", "M106 194.5Q128 189.35 106 184.2", "r"], ["path", "M106 204.8Q128 199.65 106 194.5", "r"], ["t", 144, 199.65, "5", "b", 18], ["t", 270, 184, "25 mL", "b", 24]], "h": 170, "crop": [0, 143, 322, 123]}, {"k": "gk", "p": [["eq", "5 + 5 + 5 + 5 = 20", 34], ["eq", "20 + 5 = {b:25} mL", 34]]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "A has the least. Pick 20 mL.",
+   "C has the most. Pick 80 mL.",
+   "B is between them. Pick 45 mL.",
+   "So A is 20 mL, B is 45 mL and C is 80 mL."
+  ],
+  "why": "Higher water in the same beaker is more mL.",
+  "say": [
+   "Least is the lowest water.",
+   "Most is the highest.",
+   "A 20 mL · B",
+   "45 mL · C 80 mL"
+  ],
+  "answer": "A 20 mL · B 45 mL · C 80 mL. Check: the numbers get bigger from A to C.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A 20 mL · B ? mL · C ? mL"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A 20 mL · B ? mL · C ? mL"]}], [{"k": "own"}, {"k": "eq", "rows": ["A 20 mL · B ? mL · C 80 mL"]}], {"k": "own"}, [{"k": "own", "marks": [["fill", 58, 248.4, 140, 45.599999999999994, "b"], ["line", 60, 248.4, 196, 248.4, "b"], ["fill", 276, 191.4, 140, 102.6, "b"], ["line", 278, 191.4, 414, 191.4, "b"], ["fill", 494, 111.6, 140, 182.4, "b"], ["line", 496, 111.6, 632, 111.6, "b"]]}, {"k": "eq", "rows": ["A 20 mL · B 45 mL · C 80 mL"]}]]}
  }
 }

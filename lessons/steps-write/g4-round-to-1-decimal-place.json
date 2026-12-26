@@ -256,35 +256,20 @@
   "answer": "The bottle holds about 1.7 L."
  },
  "youdo-6": {
-  "goal": "We find: the smallest and largest numbers with 2 decimal places that round to 4.3.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Smallest: halfway from 4.2 to 4.3 rounds up to 4.3.",
-   "Largest: halfway from 4.3 to 4.4 is 4.35. It rounds up to 4.4. That is too far.",
-   "Go back 1 hundredth from 4.35.",
-   "So the smallest is 4.25 and the largest is 4.34."
+   "To round up, the hundredths must be 5 or more.",
+   "Only 7 is 5 or more. Put it last.",
+   "Make 3.47. It is between 3.4 and 3.5.",
+   "So 3.47 rounds up to 3.5."
   ],
-  "why": "4.25 is halfway and rounds up to 4.3; 4.35 rounds up to 4.4, so 4.34 is the largest.",
+  "why": "5 or more hundredths rounds up.",
   "say": [
-   "The smallest is 4.25.",
-   "The largest is 4.34."
+   "Look at the hundredths digit.",
+   "3.47 rounds up to 3.5"
   ],
-  "answer": "The smallest is 4.25. The largest is 4.34.",
-  "pic": {
-   "fp": "qx5utd",
-   "make": [
-    ["Make a paper strip from 4.20 to 4.40. Each small step is 1 hundredth. Find 4.30.", {"k": "line", "lo": 4.2, "hi": 4.4, "step": 0.01, "lab": [4.2, 4.3, 4.4], "fmt": "d2"}],
-    ["Fold the strip halfway between 4.20 and 4.30. Put a counter there.", {"+": 1, "pts": [[4.25, "?"]]}],
-    ["Fold halfway between 4.30 and 4.40. Put a pencil there. Is it too far?", {"+": 1, "pts": [[4.25, "?"], [4.35, "pencil", "o"]]}]
-   ],
-   "see": [
-    ["The number rounds to 4.3. It can be a little below 4.3 or a little above.", {"k": "line", "lo": 4.2, "hi": 4.4, "step": 0.01, "lab": [4.2, 4.3, 4.4], "fmt": "d2", "ring": [4.3]}],
-    ["Smallest: go halfway from 4.2 to 4.3, 5 steps. Halfway rounds up to 4.3.", {"k": "line", "lo": 4.2, "hi": 4.3, "step": 0.01, "lab": "ends", "fmt": "d2", "ask": [4.25], "jumps": [[4.2, 4.25, "5 steps"], [4.25, 4.3, "rounds up"]]}],
-    ["Largest: halfway from 4.3 to 4.4 is 4.35. It rounds up to 4.4. That is too far.", {"k": "line", "lo": 4.3, "hi": 4.4, "step": 0.01, "lab": [4.3, 4.35, 4.4], "fmt": "d2", "jumps": [[4.35, 4.4, "rounds up"]], "pts": [[4.35, null, "o"]]}],
-    ["Go 1 hundredth back from 4.35. That number is before halfway.", {"k": "line", "lo": 4.3, "hi": 4.35, "step": 0.01, "lab": "ends", "fmt": "d2", "ask": [4.34], "jumps": [[4.35, 4.34, "1 back"]], "pts": [[4.35, null, "o"]]}],
-    ["So write the smallest and the largest number.", {"k": "line", "lo": 4.2, "hi": 4.4, "step": 0.01, "lab": [4.2, 4.3, 4.4], "fmt": "d2", "shade": [[4.25, 4.34]], "pts": [[4.25, "?"], [4.34, "?"]]}]
-   ]
-  },
-  "fill": ["4.25", "4.34"]
+  "answer": "3.47 rounds up to 3.5 · 4.37 rounds up to 4.4. These are the only 2 ways. The hundredths digit must be 7.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?.?? rounds up to ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?.?? rounds up to ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?.?7 rounds up to ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?.?7 rounds up to 3.5"]}], [{"k": "own"}, {"k": "eq", "rows": ["3.47 rounds up to 3.5", "4.37 rounds up to 4.4"]}]]}
  },
  "youdo-7": {
   "goal": "We decide: is Majid right that 9.96 rounds to 9.10?",
@@ -417,35 +402,22 @@
   "pic": {"fp": "fqpymg", "make": [["Make a paper strip from 6.10 to 6.30. Each small step is 1 hundredth.", {"k": "line", "lo": 6.1, "hi": 6.3, "step": 0.01, "lab": [6.1, 6.2, 6.3], "fmt": "d2"}], ["Put a pencil on each halfway mark: 6.15 and 6.25.", {"+": 1, "lab": [6.1, 6.15, 6.2, 6.25, 6.3], "pts": [[6.15, "halfway", "o"], [6.25, "halfway", "o"]]}], ["Put a counter on each number, a to d. Move it to the nearest tenth. From halfway, move up.", {"+": 1, "pts": [[6.15, "a"], [6.24, "b"], [6.25, "c"], [6.19, "d"]]}]], "see": [["Draw a line with 3 tenths on it: 6.1, 6.2 and 6.3.", {"k": "line", "lo": 6.1, "hi": 6.3, "step": 0.01, "lab": [6.1, 6.2, 6.3], "fmt": "d2"}], ["6.15 is halfway from 6.1 to 6.2. 6.25 is halfway from 6.2 to 6.3. Halfway rounds up.", {"+": 1, "lab": [6.1, 6.15, 6.2, 6.25, 6.3], "pts": [[6.15, "a) 6.15"], [6.25, "c) 6.25"]], "jumps": [[6.15, 6.2, "up", "b"], [6.25, 6.3, "up", "b"]]}], ["Mark 6.19 and 6.24. Count the steps to the nearest tenth.", {"k": "line", "lo": 6.1, "hi": 6.3, "step": 0.01, "lab": [6.1, 6.15, 6.2, 6.25, 6.3], "fmt": "d2", "pts": [[6.19, "d) 6.19"], [6.24, "b) 6.24"]], "jumps": [[6.19, 6.2, "1", "b"], [6.24, 6.2, "4 steps", "b"]]}], ["So circle every number that rounds to 6.2.", {"k": "cards", "items": ["a) 6.15", "b) 6.24", "c) 6.25", "d) 6.19"], "w": 4}]], "write": [{"k": "rnd", "rd": {"kind": "list", "it": [["6.15", -1], ["6.24", -1], ["6.25", -1], ["6.19", -1]], "target": "6.2"}, "at": "start"}, {"k": "rnd", "rd": {"kind": "list", "it": [["6.15", -1], ["6.24", -1], ["6.25", -1], ["6.19", -1]], "target": "6.2"}, "at": 0}, {"k": "rnd", "rd": {"kind": "list", "it": [["6.15", -1], ["6.24", -1], ["6.25", -1], ["6.19", -1]], "target": "6.2"}, "at": 1}, {"k": "rnd", "rd": {"kind": "list", "it": [["6.15", -1], ["6.24", -1], ["6.25", -1], ["6.19", -1]], "target": "6.2"}, "at": 2}, {"k": "rnd", "rd": {"kind": "list", "it": [["6.15", -1], ["6.24", -1], ["6.25", -1], ["6.19", -1]], "target": "6.2"}, "at": 3}, {"k": "rnd", "rd": {"kind": "list", "it": [["6.15", -1], ["6.24", -1], ["6.25", -1], ["6.19", -1]], "target": "6.2"}, "at": 4}, {"k": "rnd", "rd": {"kind": "list", "it": [["6.15", -1], ["6.24", -1], ["6.25", -1], ["6.19", -1]], "target": "6.2"}, "at": "end"}]}
  },
  "youdo-12": {
-  "goal": "We find: the smallest and largest numbers with 2 decimal places that round to 8.0.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Smallest: halfway from 7.9 to 8.0 rounds up to 8.0.",
-   "Largest: halfway from 8.0 to 8.1 is 8.05. It rounds up to 8.1. That is too far.",
-   "Go back 1 hundredth from 8.05.",
-   "So the smallest is 7.95 and the largest is 8.04."
+   "5.7 is 5.70.",
+   "5.68 is less than 5.70 and past 5.65. It rounds up.",
+   "5.72 is more than 5.70 and before 5.75. It rounds down.",
+   "So 5.68 and 5.72 work."
   ],
-  "why": "7.95 is halfway and rounds up to 8.0; 8.05 rounds up to 8.1, so 8.04 is the largest.",
+  "why": "We round to the closest tenth.",
   "say": [
-   "The smallest is 7.95.",
-   "The largest is 8.04."
+   "5.7 is 5.70.",
+   "Look on both sides of it.",
+   "5.68 rounds up.",
+   "5.72 rounds down."
   ],
-  "answer": "The smallest is 7.95. The largest is 8.04.",
-  "pic": {
-   "fp": "15vsegc",
-   "make": [
-    ["Make a paper strip from 7.90 to 8.10. Each small step is 1 hundredth. Find 8.00.", {"k": "line", "lo": 7.9, "hi": 8.1, "step": 0.01, "lab": [7.9, 8.0, 8.1], "fmt": "d2"}],
-    ["Fold the strip halfway between 7.90 and 8.00. Put a counter there.", {"+": 1, "pts": [[7.95, "?"]]}],
-    ["Fold halfway between 8.00 and 8.10. Put a pencil there. Is it too far?", {"+": 1, "pts": [[7.95, "?"], [8.05, "pencil", "o"]]}]
-   ],
-   "see": [
-    ["The number rounds to 8.0. It can be a little below 8.0 or a little above.", {"k": "line", "lo": 7.9, "hi": 8.1, "step": 0.01, "lab": [7.9, 8.0, 8.1], "fmt": "d2", "ring": [8.0]}],
-    ["Smallest: go halfway from 7.9 to 8.0, 5 steps. Halfway rounds up to 8.0.", {"k": "line", "lo": 7.9, "hi": 8.0, "step": 0.01, "lab": "ends", "fmt": "d2", "ask": [7.95], "jumps": [[7.9, 7.95, "5 steps"], [7.95, 8.0, "rounds up"]]}],
-    ["Largest: halfway from 8.0 to 8.1 is 8.05. It rounds up to 8.1. That is too far.", {"k": "line", "lo": 8.0, "hi": 8.1, "step": 0.01, "lab": [8.0, 8.05, 8.1], "fmt": "d2", "jumps": [[8.05, 8.1, "rounds up"]], "pts": [[8.05, null, "o"]]}],
-    ["Go 1 hundredth back from 8.05. That number is before halfway.", {"k": "line", "lo": 8.0, "hi": 8.05, "step": 0.01, "lab": "ends", "fmt": "d2", "ask": [8.04], "jumps": [[8.05, 8.04, "1 back"]], "pts": [[8.05, null, "o"]]}],
-    ["So write the smallest and the largest number.", {"k": "line", "lo": 7.9, "hi": 8.1, "step": 0.01, "lab": [7.9, 8.0, 8.1], "fmt": "d2", "shade": [[7.95, 8.04]], "pts": [[7.95, "?"], [8.04, "?"]]}]
-   ]
-  },
-  "fill": ["7.95", "8.04"]
+  "answer": "5.68 rounds up. 5.72 rounds down · 5.65 rounds up. 5.74 rounds down. Up: 5.65 to 5.69. Down: 5.71 to 5.74.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? rounds up. ? rounds down."]}]], "write": [{"k": "eq", "rows": ["? rounds up. ? rounds down."]}, {"k": "eq", "rows": ["5.68 rounds up. ? rounds down."]}, {"k": "eq", "rows": ["5.68 rounds up. 5.72 rounds down."]}, {"k": "eq", "rows": ["5.68 rounds up. 5.72 rounds down.", "5.65 rounds up. 5.74 rounds down."]}]}
  },
  "warm-3": {
   "goal": "We find: 7 tenths as a decimal.",

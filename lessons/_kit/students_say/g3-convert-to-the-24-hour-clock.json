@@ -32,6 +32,8 @@
   "82edd646c2": "p.m.: I *add 12* / to the hour. | 9 + 12 = [21]. / 9:10 p.m. is [21:10]. / I circle [c].",
   "b4a1604344": "p.m.: I *add 12* / to the hour. | 3 + 12 = [15]. / 3:45 p.m. is [15:45]. / It is [false].",
   "2d585c5765": "*Add the hours*, / then the minutes. | 10 + 4 = [14]. / 30 + 15 = [45]. / It ends at [14:45].",
-  "91de713478": "p.m.: I *add 12* / to the hour. / The minutes stay. | 3 + 12 = [15]. / 3:15 p.m. is [15:15]."
+  "91de713478": "p.m.: I *add 12* / to the hour. / The minutes stay. | 3 + 12 = [15]. / 3:15 p.m. is [15:15].",
+  "f192b4d5df": "p.m. / means add 12 to the hour here. | The times are 18:45, / 19:45 and 20:[45].",
+  "1f205ed89e": "A 24-hour time / always has 4 digits. | Breakfast: [7:15] a.m. / = [07:15]"
  }
 }

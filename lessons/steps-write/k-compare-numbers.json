@@ -561,5 +561,21 @@
    "5"
   ],
   "ask": "Write a number to make it true. // 6 > [5]"
+ },
+ "youdo-11": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick cards 2 and 5.",
+   "2 is less than 5.",
+   "Write 2 first.",
+   "So 2 < 5."
+  ],
+  "why": "The sign < means is less than.",
+  "say": [
+   "The smaller number goes first.",
+   "2 < 5"
+  ],
+  "answer": "2 < 5 · 2 < 8 · 5 < 8. These are all the ways.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["2 < 5", "2 < 8", "5 < 8"]}]]}
  }
 }

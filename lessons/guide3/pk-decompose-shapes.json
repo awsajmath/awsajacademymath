@@ -147,15 +147,24 @@
   },
   {
    "n": 17,
-   "say": "Let's check our answers.",
-   "ask": "What shape do 2 triangles make?",
+   "say": "Cut in your mind. What shapes do you get?",
+   "ask": "How many sides does each new shape have?",
    "look_for": {
-    "right": "1: the 2 triangles · 2: the 2 rectangles · 3: the big triangle",
-    "mistake": "Circles the hexagon: does not count the sides of the new shape."
+    "right": "I made 2 triangles, then 2 rectangles. Slanted lines can make other shapes. That is right too.",
+    "mistake": "Draws the same line in both rectangles."
    }
   },
   {
    "n": 18,
+   "say": "Let's check our answers.",
+   "ask": "What shape do 2 triangles make?",
+   "look_for": {
+    "right": "1: the 2 triangles · 2: the 2 rectangles · 3: the big triangle · 4: I made 2 triangles, then 2 rectangles. Slanted lines can make other shapes. That is right too.",
+    "mistake": "Circles the hexagon: does not count the sides of the new shape."
+   }
+  },
+  {
+   "n": 19,
    "say": "Cut the rectangle on the line.",
    "ask": "What shapes do you make?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Look at the line. What shapes do we make when we cut?",
    "ask": "How many sides does each piece have?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Push the 2 rectangles together. What shape do they make?",
    "ask": "How many sides does the new shape have?",
    "look_for": {
@@ -182,12 +191,12 @@
    }
   },
   {
-   "n": 21,
-   "say": "Draw 1 line to make 2 triangles.",
-   "ask": "Where does the line go?",
+   "n": 22,
+   "say": "Draw straight lines from side to side.",
+   "ask": "Count the shapes. Are there 3?",
    "look_for": {
-    "right": "A line from corner to corner.",
-    "mistake": "Draws a line down the middle."
+    "right": "2 lines make 3 shapes. Triangles work too. The lines must not cross.",
+    "mistake": "The lines cross and make 4 shapes."
    }
   }
  ]

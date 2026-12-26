@@ -378,21 +378,20 @@
   "answer": "The numbers are 6, 5, 4."
  },
  "youdo-8": {
-  "goal": "We decide: is Joud right? Before 1 is 0.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Count back: 2, 1.",
-   "Step back 1 from 1.",
-   "None left. That is 0.",
-   "So before 1 is 0. Joud is right. Circle True."
+   "Put a finger on 6.",
+   "Noor comes back to 6 from a greater number.",
+   "Try 9: 9, 8, 7, 6.",
+   "So Noor could start on 9."
   ],
-  "why": "0 means none left, and 0 comes just before 1.",
+  "why": "When we count back, the numbers get smaller.",
   "say": [
-   "0 means none left.",
-   "2, 1, 0.",
-   "Before 1 is 0.",
-   "Joud is right."
+   "Noor counts back and stops on 6.",
+   "Start on 9."
   ],
-  "answer": "True. Before 1 is 0."
+  "answer": "Start on 9 · Start on 7. 8 and 10 also work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Start on ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Start on ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["Start on ?."]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M548.8 115Q463 -69 377.2 115M377.2 115L376.12 98.03M377.2 115L390.89 104.92", "r"], ["path", "M434.4 115Q405.8 51 377.2 115M377.2 115L380.64 98.35M377.2 115L393.07 108.9", "b"], ["ring", 525.8, 138, 46, 36, "r"], ["ring", 411.4, 138, 46, 36, "b"]]}, {"k": "eq", "rows": ["Start on 9.", "Start on 7."]}]]}
  },
  "youdo-9": {
   "goal": "We find: the missing numbers from 10 back to 0.",
@@ -582,5 +581,22 @@
    "Hamad is not right."
   ],
   "answer": "No. Hamad missed 7."
+ },
+ "youdo-11": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Start on 8.",
+   "Before 8 is 7.",
+   "Then 6. Then 5.",
+   "So I count 8, 7, 6, 5."
+  ],
+  "why": "Each number back is 1 less.",
+  "say": [
+   "Pick a number.",
+   "Say the number before it.",
+   "8, 7, 6, 5"
+  ],
+  "answer": "8, 7, 6, 5 · 5, 4, 3, 2. Start on any number from 3 to 10.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["8, ?, ?, ?"]}]], "write": [{"k": "eq", "rows": ["8, ?, ?, ?"]}, {"k": "eq", "rows": ["8, 7, ?, ?"]}, {"k": "eq", "rows": ["8, 7, 6, 5"]}, {"k": "eq", "rows": ["8, 7, 6, 5", "5, 4, 3, 2"]}]}
  }
 }

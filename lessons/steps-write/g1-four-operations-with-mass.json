@@ -358,21 +358,21 @@
   "keep": [-1, 2, 3, {"k": "gk", "p": [["nl", 10, 20, 1, {"j": [[12, 17, "+5"]], "m": {"12": "r", "17": "b"}, "l": [10, 20]}], ["opt", [["a) 7 kg", "dim"], ["b) 17 kg", "now"], ["c) 60 kg", "dim"]]]]}]
  },
  "youdo-6": {
-  "goal": "We find: the oranges, then the total.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "The oranges are 3 kg less than 8 kg.",
-   "Step 1: 8 − 3 = 5. The oranges are 5 kg.",
-   "Step 2: Put the 2 bags together: 8 + 5.",
-   "So the total is 13 kg."
+   "Start with 50. 50 + 10 = 60.",
+   "Then 40. 40 + 20 = 60.",
+   "Then 30. 30 + 20 + 10 = 60.",
+   "So there are 3 ways."
   ],
-  "why": "The oranges are 5 kg, and 8 + 5 = 13.",
+  "why": "Different masses can have the same total.",
   "say": [
-   "Lighter means less.",
-   "8 − 3 = 5.",
-   "8 + 5 = 13."
+   "Start with the greatest mass.",
+   "50 g + 10 g",
+   "= 60 g"
   ],
-  "answer": "The oranges are 5 kg. The total is 13 kg.",
-  "keep": [2, {"k": "gk", "p": [["bar", [["apples", [[8, "8 kg", "r"]]], ["oranges", [[5, "5 kg", "b"], [3, "3 less", "k"]]]], {}], ["eq", "8 − 3 = {b:5}", 32]]}, {"k": "gk", "p": [["bar", [["", [[8, "apples 8 kg", "r"], [5, "oranges 5 kg", "b"]]]], {"top": "?"}], ["eq", "8 + 5 = [?]", 32]]}, {"k": "gk", "p": [["bar", [["", [[8, "apples 8 kg", "r"], [5, "oranges 5 kg", "b"]]]], {"top": "13 kg"}], ["eq", "8 + 5 = {b:13} kg", 32]]}]
+  "answer": "50 g + 10 g = 60 g · 40 g + 20 g = 60 g · 30 g + 20 g + 10 g = 60 g. There are 3 ways. A different order is the same way.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["50 g + 10 g = 60 g", "40 g + 20 g = 60 g", "30 g + 20 g + 10 g = 60 g"]}]]}
  },
  "youdo-7": {
   "goal": "We decide: does 1 more 5 kg bag make it balance?",
@@ -503,5 +503,23 @@
   "keep": [{"k": "bar", "rows": [{"parts": [[14, "14 g", "b"], [32, "", "y", "d"]], "top": "46 g"}]}, 0, {"k": "col", "op": "−", "rows": ["46", "14"], "ans": "??", "heads": true}, {"k": "col", "op": "−", "rows": ["46", "14"], "ans": "?2", "heads": true, "hi": [0]}, {"k": "col", "op": "−", "rows": ["46", "14"], "ans": "?2", "heads": true, "hi": [1]}, {"k": "bar", "rows": [{"parts": [[14, "14 g", "b"], [32, "32 g", "y"]], "top": "46 g"}]}],
   "seePics": [{"k": "bar", "rows": [{"parts": [[14, "14 g", "b"], [32, "?", "y", "d"]], "top": "46 g"}]}, {"k": "col", "op": "−", "rows": ["46", "14"], "ans": "??", "heads": true}, {"k": "eq", "rows": ["46 g − 14 g = ? g"]}],
   "makePics": [[{"k": "shape", "shapes": [{"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "y", "in": "1 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "y", "in": "1 g"}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "y", "in": "1 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "y", "in": "1 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "y", "in": "1 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "y", "in": "1 g"}]}, {"k": "eq", "rows": ["40 g + 6 g = 46 g"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "y", "in": "1 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "y", "in": "1 g"}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "10 g off", "cut": [[0, 2], [1, 3]]}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "1 g off", "cut": [[0, 2], [1, 3]]}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "1 g off", "cut": [[0, 2], [1, 3]]}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "1 g off", "cut": [[0, 2], [1, 3]]}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "1 g off", "cut": [[0, 2], [1, 3]]}]}, {"k": "eq", "rows": ["take off 10 g + 4 g = 14 g"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "b", "in": "10 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "y", "in": "1 g"}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "y", "in": "1 g"}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "10 g off", "cut": [[0, 2], [1, 3]]}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "1 g off", "cut": [[0, 2], [1, 3]]}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "1 g off", "cut": [[0, 2], [1, 3]]}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "1 g off", "cut": [[0, 2], [1, 3]]}, {"p": [[0, 0], [2.6, 0], [2.1, 2.0], [0.5, 2.0]], "c": "w", "t": "1 g off", "cut": [[0, 2], [1, 3]]}]}, {"k": "eq", "rows": ["left: ? g"]}]]
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick B: 2 kg.",
+   "A is 6 kg heavier: 2 + 6 = 8 kg.",
+   "8 + 2 = 10. 10 is less than 20.",
+   "So A is 8 kg and B is 2 kg."
+  ],
+  "why": "Heavier by 6 kg means add 6.",
+  "say": [
+   "Pick a small mass for B.",
+   "Add 6.",
+   "A 8 kg + B 2 kg",
+   "= 10 kg"
+  ],
+  "answer": "A 8 kg + B 2 kg = 10 kg · A 10 kg + B 4 kg = 14 kg. B can be 1, 2, 3, 4, 5 or 6 kg.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["A ? kg + B 2 kg = ? kg"]}]], "write": [{"k": "eq", "rows": ["A ? kg + B 2 kg = ? kg"]}, {"k": "eq", "rows": ["A 8 kg + B 2 kg = ? kg"]}, {"k": "eq", "rows": ["A 8 kg + B 2 kg = 10 kg"]}, {"k": "eq", "rows": ["A 8 kg + B 2 kg = 10 kg", "A 10 kg + B 4 kg = 14 kg"]}]}
  }
 }

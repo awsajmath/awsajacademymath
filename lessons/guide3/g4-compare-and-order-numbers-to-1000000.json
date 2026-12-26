@@ -156,15 +156,24 @@
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Compare from the left, one place at a time.",
+   "ask": "Can the second number start with 37?",
    "look_for": {
-    "right": "1: > · 2: >; < · 3: 7,069, 7,096, 7,906, 7,960",
-    "mistake": "1: Writes <: compares the thousands, 5 and 6, not the ten thousands."
+    "right": "360,400 < 365,900 < 370,000 · 363,400 < 365,900 < 370,000 · 365,400 < 365,900 < 370,000. The first digit can be 0 to 5. The second is 6.",
+    "mistake": "Uses 7, but then the second number is too big."
    }
   },
   {
    "n": 19,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: > · 2: >; < · 3: 7,069, 7,096, 7,906, 7,960 · 4: 360,400 < 365,900 < 370,000 · 363,400 < 365,900 < 370,000 · 365,400 < 365,900 < 370,000. The first digit can be 0 to 5. The second is 6.",
+    "mistake": "1: Writes <: compares the thousands, 5 and 6, not the ten thousands."
+   }
+  },
+  {
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "Which sign goes between 538,204 and 538,402?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Compare from the left, and work out 40,000 + 6 first.",
    "ask": "Which is greater, 600,000 or 599,999?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Count the digits first, then compare the columns.",
    "ask": "Which number is greatest?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Check each line and count the digits.",
    "ask": "Is 54,321 greater than 543,210?",
    "look_for": {
@@ -200,16 +209,16 @@
    }
   },
   {
-   "n": 23,
-   "say": "Try a digit, then check.",
-   "ask": "Which digits make it true?",
+   "n": 24,
+   "say": "A 6-digit number is greater than a 5-digit number.",
+   "ask": "What number comes after 99,999?",
    "look_for": {
-    "right": "9; 0",
-    "mistake": "Writes 8: it makes the two numbers equal."
+    "right": "99,000 < 99,500 < 100,200 < 101,000 · 99,000 < 99,999 < 100,001 < 101,000. First: 99,001 to 99,999. Second: 100,000 to 100,999.",
+    "mistake": "Writes 99,000 again, but it must be greater."
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Name the first column that is different.",
    "ask": "Is Mariam right?",
    "look_for": {

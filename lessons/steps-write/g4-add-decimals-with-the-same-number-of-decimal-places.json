@@ -1,18 +1,20 @@
 {
  "youdo-6": {
-  "goal": "We find: the perimeter of the rectangle.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "A rectangle has 2 long sides and 2 short sides: 9.3 cm and 4.5 cm.",
-   "Start at the dot. Add each side once: 9.3 + 4.5 = 13.8. 13.8 + 9.3 = 23.1.",
-   "So 23.1 + 4.5 = 27.6. The perimeter is 27.6 cm."
+   "7 + 6 = 13 hundredths. Exchange 10 for 1 tenth.",
+   "The ones 5 + 2 = 7, but the total has 8.",
+   "So the tenths make 12: 1 + 2 + 9.",
+   "So 5.27 + 2.96 = 8.23."
   ],
-  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "why": "10 hundredths make 1 tenth, and 10 tenths make 1.",
   "say": [
-   "Start at the dot.",
-   "Add each side once.",
-   "The perimeter is 27.6 cm."
+   "The hundredths make 13,",
+   "so 1 tenth is exchanged.",
+   "5.27 + 2.96 = 8.23"
   ],
-  "answer": "The perimeter is 27.6 cm."
+  "answer": "5.27 + 2.96 = 8.23 · 5.37 + 2.86 = 8.23 · 5.47 + 2.76 = 8.23. The 2 tenths digits add to 11. There are 8 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["5.?7 + 2.?6 = 8.23"]}]], "write": [{"k": "eq", "rows": ["5.?7 + 2.?6 = 8.23"]}, {"k": "eq", "rows": ["5.27 + 2.?6 = 8.23"]}, {"k": "eq", "rows": ["5.27 + 2.96 = 8.23"]}, {"k": "eq", "rows": ["5.27 + 2.96 = 8.23", "5.37 + 2.86 = 8.23", "5.47 + 2.76 = 8.23"]}]}
  },
  "warm-3": {
   "goal": "We find: the area of the rectangle.",
@@ -482,5 +484,22 @@
    ]
   },
   "fill": ["2.8"]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick a number: 2.36.",
+   "Find what makes 1 with 0.36: 0.64.",
+   "Pick a whole number to put with it: 1.64.",
+   "So 2.36 + 1.64 = 4."
+  ],
+  "why": "100 hundredths make 1 whole.",
+  "say": [
+   "The hundredths make 10.",
+   "We exchange, and exchange again.",
+   "2.36 + 1.64 = 4"
+  ],
+  "answer": "2.36 + 1.64 = 4 · 5.25 + 3.75 = 9. Check: the parts after the points make 1.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2.36 + ? = ?"]}]], "write": [{"k": "eq", "rows": ["2.36 + ? = ?"]}, {"k": "eq", "rows": ["2.36 + ? = ?"]}, {"k": "eq", "rows": ["2.36 + 1.64 = ?"]}, {"k": "eq", "rows": ["2.36 + 1.64 = 4", "5.25 + 3.75 = 9"]}]}
  }
 }

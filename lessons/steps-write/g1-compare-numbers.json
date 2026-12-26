@@ -551,5 +551,21 @@
   "answer": "62 is greater than 57: 62 > 57.",
   "pic": {"fp": "9ti9qw", "make": [["Build 62: 6 rods and 2 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 6, 2, {"lab": "62"}], {"gap": 60}]]}], ["Build 57: 5 rods and 7 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 6, 2, {"lab": "62"}], ["b10", 0, 5, 7, {"lab": "57"}], {"gap": 60}]]}], ["Count the rods first. Which number has more rods?", "="]], "see": [["Find 57 on the number line.", {"k": "own", "marks": [["ring", 103.4, 42, 42, 34]], "crop": [0, -10, 520, 94]}], ["Find 62 on the number line.", {"k": "own", "marks": [["ring", 103.4, 42, 42, 34], ["ring", 329.4, 42, 42, 34]], "crop": [0, -10, 520, 94]}], ["Go right on the line. The numbers get greater.", {"k": "own", "marks": [["ring", 103.4, 42, 42, 34], ["ring", 329.4, 42, 42, 34], ["arrow", 60, -14, 460, -14, "b"]], "crop": [0, -28, 520, 112]}], ["So look at 62. Circle the right words.", [{"k": "own", "marks": [["ring", 103.4, 42, 42, 34], ["ring", 329.4, 42, 42, 34], ["arrow", 60, -14, 460, -14, "b"]], "crop": [0, -28, 520, 112]}, {"k": "gk", "p": [["opt", ["less than", "greater than", "equal to"]]]}]]], "first": true, "write": [{"k": "own", "marks": [["ring", 103.4, 42, 42, 34]], "crop": [0, -10, 520, 94]}, {"k": "own", "marks": [["ring", 103.4, 42, 42, 34], ["ring", 329.4, 42, 42, 34]], "crop": [0, -10, 520, 94]}, {"k": "own", "marks": [["ring", 103.4, 42, 42, 34], ["ring", 329.4, 42, 42, 34], ["arrow", 60, -14, 460, -14, "b"]], "crop": [0, -28, 520, 112]}, [{"k": "own", "marks": [["ring", 103.4, 42, 42, 34], ["ring", 329.4, 42, 42, 34], ["arrow", 60, -14, 460, -14, "b"]], "crop": [0, -28, 520, 112]}, {"k": "gk", "p": [["opt", ["less than", ["greater than", "now"], "equal to"]]]}]]},
   "ask": "Find 62 and 57 on the number line. Compare them. // 62 is {less than|*greater than|equal to} 57."
+ },
+ "youdo-14": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Try 5 tens: 52 is less than 58.",
+   "Try 6 tens: 62 is greater than 58.",
+   "7, 8 and 9 tens are greater too.",
+   "So 6, 7, 8 and 9 work."
+  ],
+  "why": "More tens makes a greater number.",
+  "say": [
+   "Compare the tens first.",
+   "6, 7, 8 and 9 work."
+  ],
+  "answer": "6, 7, 8 and 9. 52 is less than 58.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?2 > 58"]}]], "write": [{"k": "eq", "rows": ["?2 > 58"]}, {"k": "eq", "rows": ["?2 > 58"]}, {"k": "eq", "rows": ["?2 > 58"]}, {"k": "eq", "rows": ["?2 > 58"]}]}
  }
 }

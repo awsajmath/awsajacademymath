@@ -15,8 +15,9 @@
   {"n": 13, "say": "Say it: ball, ball, block, block.", "ask": "What comes next?", "look_for": {"right": "Ball. The ball comes next.", "mistake": "Says block: thinks each one comes once."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "What part repeats?", "look_for": {"right": "blue", "mistake": "Colors the same color again."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What part repeats?", "look_for": {"right": "banana, banana", "mistake": "Draws only 1, or a different fruit."}},
-  {"n": 16, "say": "Let's check our answers.", "ask": "What are the next 2?", "look_for": {"right": "1: blue · 2: banana, banana", "mistake": "Draws an apple second."}},
-  {"n": 17, "say": "Copy red, blue, blue; then add 2 more.", "ask": "What are the next 2?", "look_for": {"right": "The copy row, then red, blue.", "mistake": "Adds blue, red."}},
-  {"n": 18, "say": "The pattern is blue, blue, yellow.", "ask": "What comes next?", "look_for": {"right": "Blue. Blue comes next.", "mistake": "Says yellow: does not start the pattern again."}},
-  {"n": 19, "say": "Color the next 3 beads.", "ask": "What color comes first?", "look_for": {"right": "Red, blue, blue.", "mistake": "Colors blue first."}}
+  {"n": 16, "say": "Say your pattern as you color.", "ask": "What comes next?", "look_for": {"right": "My pattern is red, blue, blue. Any 2 colors work. Check: 1, 2, 1, 2, 1, 2.", "mistake": "Colors 1 and 1, not 1 and 2."}},
+  {"n": 17, "say": "Let's check our answers.", "ask": "What are the next 2?", "look_for": {"right": "1: blue · 2: banana, banana · 3: My pattern is red, blue, blue. Any 2 colors work. Check: 1, 2, 1, 2, 1, 2.", "mistake": "Draws an apple second."}},
+  {"n": 18, "say": "Copy red, blue, blue; then add 2 more.", "ask": "What are the next 2?", "look_for": {"right": "The copy row, then red, blue.", "mistake": "Adds blue, red."}},
+  {"n": 19, "say": "The pattern is blue, blue, yellow.", "ask": "What comes next?", "look_for": {"right": "Blue. Blue comes next.", "mistake": "Says yellow: does not start the pattern again."}},
+  {"n": 20, "say": "Use 1 color for all the white beads.", "ask": "Does the same part come again and again?", "look_for": {"right": "The new pattern is red, blue, red. Yellow works too: red, blue, yellow.", "mistake": "Colors each white bead a different color."}}
  ]}

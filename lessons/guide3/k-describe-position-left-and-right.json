@@ -16,13 +16,14 @@
   {"n": 14, "say": "Now try this one on your own.", "ask": "Which side is the star on?", "look_for": {"right": "left", "mistake": "Mixes up left and right."}},
   {"n": 15, "say": "Let's say where the square is.", "ask": "Is it left or right?", "look_for": {"right": "right", "mistake": "Circles left: mixes up left and right."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "How many squares do you move?", "look_for": {"right": "a circle in the 5th square", "mistake": "Counts the square where it starts as 1."}},
-  {"n": 17, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: left · 2: right · 3: a circle in the 5th square", "mistake": "Box 1: circles right, mixes up left and right."}},
-  {"n": 18, "say": "Show me what you learned today.", "ask": "Is it left or right?", "look_for": {"right": "left", "mistake": "Circles right: mixes up left and right."}},
-  {"n": 19, "say": "Let's check a sentence.", "ask": "Is it true or false?", "look_for": {"right": "True", "mistake": "Circles False: mixes up left and right."}},
-  {"n": 20, "say": "Let's draw to the right.", "ask": "Which side is the right?", "look_for": {"right": "a square in a square to the right of the star", "mistake": "Draws on the left."}},
-  {"n": 21, "say": "Let's move the triangle 3 squares to the left.", "ask": "Where does the triangle stop?", "look_for": {"right": "a triangle in the 3rd square", "mistake": "Moves it to the right: mixes up left and right."}},
-  {"n": 22, "say": "Let's count how far the heart moves.", "ask": "How many squares does it move?", "look_for": {"right": "3", "mistake": "Writes 4 (counts the start)."}},
-  {"n": 23, "say": "Let's make 2 moves.", "ask": "Where does the star stop?", "look_for": {"right": "A star in the 3rd square, 2 squares from the start.", "mistake": "Draws after the first move only."}},
-  {"n": 24, "say": "Let's find all the shapes to the right.", "ask": "Which shapes are to the right?", "look_for": {"right": "the star and the triangle", "mistake": "Circles only the star."}},
-  {"n": 25, "say": "Let's move the triangle.", "ask": "Where does the triangle stop?", "look_for": {"right": "a triangle in the 4th square", "mistake": "Lands 1 short (counts the start)."}}
+  {"n": 17, "say": "Look right of the heart. Stop before the star.", "ask": "Is your circle between the heart and the star?", "look_for": {"right": "The 3rd, 4th or 5th square is right.", "mistake": "Draws the circle to the left of the heart."}},
+  {"n": 18, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: left · 2: right · 3: a circle in the 5th square · 4: The 3rd, 4th or 5th square is right.", "mistake": "Box 1: circles right, mixes up left and right."}},
+  {"n": 19, "say": "Show me what you learned today.", "ask": "Is it left or right?", "look_for": {"right": "left", "mistake": "Circles right: mixes up left and right."}},
+  {"n": 20, "say": "Let's check a sentence.", "ask": "Is it true or false?", "look_for": {"right": "True", "mistake": "Circles False: mixes up left and right."}},
+  {"n": 21, "say": "Let's draw to the right.", "ask": "Which side is the right?", "look_for": {"right": "a square in a square to the right of the star", "mistake": "Draws on the left."}},
+  {"n": 22, "say": "Let's move the triangle 3 squares to the left.", "ask": "Where does the triangle stop?", "look_for": {"right": "a triangle in the 3rd square", "mistake": "Moves it to the right: mixes up left and right."}},
+  {"n": 23, "say": "Let's count how far the heart moves.", "ask": "How many squares does it move?", "look_for": {"right": "3", "mistake": "Writes 4 (counts the start)."}},
+  {"n": 24, "say": "Draw the circle and the square first.", "ask": "Which shape is on the left?", "look_for": {"right": "The circle is left of the square. There are 3 ways. The triangle can be in any place.", "mistake": "Draws the square to the left of the circle."}},
+  {"n": 25, "say": "Let's find all the shapes to the right.", "ask": "Which shapes are to the right?", "look_for": {"right": "the star and the triangle", "mistake": "Circles only the star."}},
+  {"n": 26, "say": "Let's move the triangle.", "ask": "Where does the triangle stop?", "look_for": {"right": "a triangle in the 4th square", "mistake": "Lands 1 short (counts the start)."}}
  ]}

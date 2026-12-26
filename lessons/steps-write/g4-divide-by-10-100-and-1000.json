@@ -226,23 +226,20 @@
   "fill": ["0"]
  },
  "youdo-6": {
-  "goal": "We find: 8,000 ÷ 1,000.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Write 8,000 in a place value chart: 8 thousands.",
-   "÷ 1,000: every digit moves 3 places to the right.",
-   "8 thousands become 8 ones.",
-   "So 8,000 ÷ 1,000 = 8."
+   "÷ 10 moves the digits 1 place right.",
+   "So the first number is 1 place bigger: 450.",
+   "Check: 450 ÷ 10 = 45.",
+   "So 450 ÷ 10 works."
   ],
-  "why": "Every digit moves 3 places right, so the number is 1,000 times smaller. Check: 8 × 1,000 = 8,000.",
+  "why": "The zeros show how many places the digits move.",
   "say": [
-   "÷ 1,000: 3 places right.",
-   "The digits move.",
-   "8,000 ÷ 1,000 = 8."
+   "Every digit moves right when we divide.",
+   "450 ÷ 10 = 45"
   ],
-  "answer": "8,000 ÷ 1,000 = 8.",
-  "keep": [{"k": "pv", "cols": "Th H T O", "rows": [["", "8000"], ["÷ 1,000", ""]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "8000"], ["÷ 1,000", "?"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "8000"], ["÷ 1,000", "8"]], "hl": ["O"]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "8000"], ["÷ 1,000", "8"]], "ring": [[1, "O"]]}],
-  "seePics": [{"k": "pv", "cols": "Th H T O", "rows": [["", "8000"], ["÷ 1,000", ""]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "8000"], ["÷ 1,000", "?"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "8000"], ["÷ 1,000", "?"]], "hl": ["O"]}],
-  "makePics": [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 8}, {}]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 8}, {"O": 1}], "gone": {"Th": 1}}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 8}, {"O": 8}], "gone": {"Th": 8}, "hl": ["O"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 8}], "rows": ["?"]}]
+  "answer": "450 ÷ 10 = 45 · 4,500 ÷ 100 = 45 · 45,000 ÷ 1,000 = 45. These are the only 3 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 10 = 45"]}]], "write": [{"k": "eq", "rows": ["? ÷ 10 = 45"]}, {"k": "eq", "rows": ["450 ÷ 10 = 45"]}, {"k": "eq", "rows": ["450 ÷ 10 = 45"]}, {"k": "eq", "rows": ["450 ÷ 10 = 45", "4,500 ÷ 100 = 45", "45,000 ÷ 1,000 = 45"]}]}
  },
  "exit-0": {
   "goal": "We find: 4,700 ÷ 100.",
@@ -346,20 +343,21 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the rope's length in meters.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "100 cm = 1 m, so divide by 100.",
-   "900 ÷ 100: the 9 moves 2 places right.",
-   "9 hundreds become 9 ones: 9.",
-   "So the rope is 9 m long."
+   "The 3 must move 4 places right.",
+   "÷ 10 moves it 1 place: 3,000.",
+   "÷ 1,000 moves it 3 more places: 3.",
+   "So 30,000 ÷ 10 ÷ 1,000 = 3."
   ],
-  "why": "Check: 9 × 100 = 900 cm.",
+  "why": "1 place and 3 places make 4 places.",
   "say": [
-   "Divide by 100.",
-   "900 ÷ 100 = 9.",
-   "It is 9 m."
+   "The digit 3",
+   "must move 4 places right.",
+   "30,000 ÷ 10 ÷ 1,000 = 3"
   ],
-  "answer": "The rope is 9 m long (900 ÷ 100)."
+  "answer": "30,000 ÷ 10 ÷ 1,000 = 3 · 30,000 ÷ 100 ÷ 100 = 3 · 30,000 ÷ 1,000 ÷ 10 = 3. These are the only 3 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["30,000 ÷ ? ÷ ? = 3"]}]], "write": [{"k": "eq", "rows": ["30,000 ÷ ? ÷ ? = 3"]}, {"k": "eq", "rows": ["30,000 ÷ 10 ÷ ? = 3"]}, {"k": "eq", "rows": ["30,000 ÷ 10 ÷ 1,000 = 3"]}, {"k": "eq", "rows": ["30,000 ÷ 10 ÷ 1,000 = 3", "30,000 ÷ 100 ÷ 100 = 3", "30,000 ÷ 1,000 ÷ 10 = 3"]}]}
  },
  "pre-1": {
   "goal": "We find: 1 hundred = ? tens.",

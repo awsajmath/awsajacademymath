@@ -415,5 +415,21 @@
     [{"k": "own", "marks": [["path", "M89.0 136.6L149.6 101.6L114.6 41.0L54.0 76.0Z", "n"], ["path", "M102.9 128.6L94.9 114.7L81.0 122.7", "k"]], "crop": [-10, 0, 360, 180], "h": 250}, {"k": "cards", "items": ["Yes", "No"], "now": [0]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "3,500 is 3 thousands and 5 hundreds.",
+   "Exchange 1 thousand for 10 hundreds.",
+   "Now there are 2 thousands and 15 hundreds.",
+   "So 2 thousands and 15 hundreds make 3,500."
+  ],
+  "why": "An exchange does not change the number.",
+  "say": [
+   "1 thousand is 10 hundreds.",
+   "3 thousands and 5 hundreds"
+  ],
+  "answer": "3 thousands and 5 hundreds · 2 thousands and 15 hundreds · 1 thousand and 25 hundreds. Also 0 thousands and 35 hundreds. There are 4 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3 thousands and 5 hundreds"]}]], "write": [{"k": "eq", "rows": ["3 thousands and 5 hundreds"]}, {"k": "eq", "rows": ["3 thousands and 5 hundreds"]}, {"k": "eq", "rows": ["3 thousands and 5 hundreds"]}, {"k": "eq", "rows": ["3 thousands and 5 hundreds", "2 thousands and 15 hundreds", "1 thousand and 25 hundreds"]}]}
  }
 }

@@ -299,34 +299,19 @@
   "answer": "1 more than 9 is 10."
  },
  "youdo-9": {
-  "goal": "We find: the number that 1 more makes 9.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Find 9 on the track.",
-   "Step back 1.",
-   "Check: count on 1 from that number to 9.",
-   "So 1 more than 8 is 9. Write 8."
+   "Circle 6 on the track.",
+   "Go forward 1. Circle 7.",
+   "So 1 more than 6 is 7."
   ],
-  "why": "8 comes just before 9, so 1 more than 8 is 9.",
+  "why": "The next number is always 1 more.",
   "say": [
-   "Go back 1 from 9.",
-   "1 more than 8 is 9."
+   "Circle 2 numbers next to each other.",
+   "1 more than 6 is 7."
   ],
-  "answer": "1 more than 8 is 9.",
-  "pic": {
-   "fp": "45kdy9",
-   "make": [
-    ["Put 9 counters on a ten frame.", {"k": "gk", "p": [["tf", 9], ["t", "9"]]}],
-    ["Take 1 counter off. Count what is left.", {"k": "gk", "p": [["tf", 9, 0, {"x": 1}]]}],
-    ["Put it back. 1 more makes 9 again.", {"k": "gk", "p": [["tf", 8, 1], ["t", "1 more makes 9"]]}]
-   ],
-   "see": [
-    ["Find 9 on the track.", {"k": "own", "marks": [["ring", 216, 6, 66, 62]]}],
-    ["9 is 1 more than our number. Go back 1.", {"k": "own", "crop": [0, -50, 358, 126], "marks": [["fill", 147, 7, 64, 60, "w"], ["t", 179.0, 37.0, "?", "b", 26], ["ring", 217, 6, 64, 62], ["path", "M245.0 0 Q214.0 -40 183.0 0 M194.0 -5 L183.0 0 L184.0 -12", "r"], ["t", 214.0, -34, "back 1", "r", 18]]}],
-    ["Check: go on 1. Do you land on 9?", {"k": "own", "crop": [0, -50, 358, 126], "marks": [["fill", 147, 7, 64, 60, "w"], ["t", 179.0, 37.0, "?", "b", 26], ["ring", 217, 6, 64, 62], ["path", "M183.0 0 Q214.0 -40 245.0 0 M234.0 -5 L245.0 0 L244.0 -12", "r"], ["t", 214.0, -34, "1 more", "r", 18]]}],
-    ["So write the missing number.", {"k": "gk", "p": [["eq", "1 more than [?] is 9", 38]]}]
-   ]
-  },
-  "fill": ["8"]
+  "answer": "1 more than 6 is 7 · 1 more than 2 is 3. Any 2 numbers next to each other work.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1 more than 6 is ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1 more than 6 is ?."]}], {"k": "own"}, [{"k": "own", "marks": [["ring", 354.2, 88, 46, 36, "r"], ["ring", 411.4, 88, 46, 36, "r"], ["ring", 125.4, 88, 46, 36, "b"], ["ring", 182.6, 88, 46, 36, "b"]]}, {"k": "eq", "rows": ["1 more than 6 is 7.", "1 more than 2 is 3."]}]]}
  },
  "exit-1": {
   "goal": "We find: the number that 1 more makes 4.",
@@ -483,5 +468,22 @@
    "7"
   ],
   "ask": "Use the track. Write the missing number in the box. // 1 more than [7] is 8."
+ },
+ "youdo-12": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Draw 4 dots.",
+   "Draw 1 more dot.",
+   "Count all the dots: 5.",
+   "So 1 more than 4 is 5."
+  ],
+  "why": "1 more is the next number.",
+  "say": [
+   "Draw your dots. Draw 1 more.",
+   "Count all.",
+   "1 more than 4 is 5."
+  ],
+  "answer": "1 more than 4 is 5. Any number from 0 to 9 works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1 more than 4 is ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1 more than 4 is ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["1 more than 4 is ?."]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M86.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M138.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M190.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M86.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M464.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}, {"k": "eq", "rows": ["1 more than 4 is 5."]}]]}
  }
 }

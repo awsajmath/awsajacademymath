@@ -30,6 +30,8 @@
   "3c4412e1d0": "*45* is the mark / between 40 and 50. / I color up to it. | I color to [45] °C.",
   "ac0648cdea": "A *longer* red line / is *warmer*. | A is 26 °C. / B is 16 °C. / [A] is warmer.",
   "8f78f37063": "*Warmer* means / the temperature goes up. / I add. | 13 + 6 = [19]. / It is [19] °C.",
-  "e3b61c178c": "I find what / *each mark* is worth. / Each mark is 10. | 10, 20, 30, 40, 50, 60, [70]. / It is [70] °C."
+  "e3b61c178c": "I find what / *each mark* is worth. / Each mark is 10. | 10, 20, 30, 40, 50, 60, [70]. / It is [70] °C.",
+  "52f84592b1": "Warmer means a bigger number. | A [20] °C · B [30] °C",
+  "f750b82199": "Each mark is 2. / Start at 10. | [12], [14], [16], [18] °C"
  }
 }

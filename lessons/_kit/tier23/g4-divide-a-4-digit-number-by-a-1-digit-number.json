@@ -26,6 +26,8 @@
   "915892dec1": "Smaller: 365 ÷ 5 first (73). Then 7,365 ÷ 5.",
   "86b6eddbb6": "Prerequisite first: ? ÷ 2 = 5 is 5 × 2 = 10. Then 1,045 × 6.",
   "0db4e985d3": "Smaller: 306 ÷ 3 first (102). Then 9,306 ÷ 3.",
-  "bddfa0db52": "Smaller: 862 ÷ 2 first. Then 4,862 ÷ 2."
+  "bddfa0db52": "Smaller: 862 ÷ 2 first. Then 4,862 ÷ 2.",
+  "2e64d58afb": "Do 1 way together. Then the student makes a different one.",
+  "da23cffc30": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

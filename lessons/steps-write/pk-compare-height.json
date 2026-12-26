@@ -414,5 +414,23 @@
    ]
   },
   "note": "Any tower lower than the orange one is right (1 to 5 cubes)."
+ },
+ "youdo-4": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw a tower 2 squares tall.",
+   "Draw a tower 4 squares tall.",
+   "Draw a tower 6 squares tall.",
+   "So color the tower of 6. It is the tallest."
+  ],
+  "why": "The tallest tower goes up the highest.",
+  "say": [
+   "All the towers start",
+   "on the bottom line.",
+   "Color the tower of 6.",
+   "It is the tallest."
+  ],
+  "answer": "Color the tower of 6. It is the tallest. Check: 3 different heights, and the highest is colored.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M107.86 333L107.86 238.71L155 238.71L155 333z", "b"], ["path", "M296.43 333L296.43 144.43L343.57 144.43L343.57 333z", "b"], ["paint", "M485 50.14h47.14v47.14h-47.14z", "r"], ["paint", "M485 97.29h47.14v47.14h-47.14z", "r"], ["paint", "M485 144.43h47.14v47.14h-47.14z", "r"], ["paint", "M485 191.57h47.14v47.14h-47.14z", "r"], ["paint", "M485 238.71h47.14v47.14h-47.14z", "r"], ["paint", "M485 285.86h47.14v47.14h-47.14z", "r"]]}]}
  }
 }

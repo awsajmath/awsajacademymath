@@ -25,6 +25,8 @@
   "3dd0338494": "Fewer: do the door only. Choice of 2: about 2 m or 2 km?",
   "f93d73a017": "Fewer: do the road and the bath only. Ask first, length or capacity?",
   "9c2d01321d": "Prerequisite first: 1 g is a paper clip, 1 t is a car. Then ask, which unit fits a car?",
-  "d7b09a1d37": "Choice of 2: a glass or a big bottle. Ask, which holds 1 liter? Then the glass."
+  "d7b09a1d37": "Choice of 2: a glass or a big bottle. Ask, which holds 1 liter? Then the glass.",
+  "df1dfe0c90": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "57d69dd934": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

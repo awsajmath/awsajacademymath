@@ -430,44 +430,21 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: the sixths and the ninths that are equivalent to 2/3.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "The lines are the same length. 0 and 1 line up.",
-   "Find 2/3 on the top line.",
-   "Go straight down to the sixths. The mark is 4/6.",
-   "Go straight down again to the ninths. Read the mark.",
-   "So 2/3 = 4/6 = 6/9."
+   "Halfway is 1 half.",
+   "Split the line into 4 equal parts.",
+   "2 fourths is in line with 1 half.",
+   "So 4 equal parts work."
   ],
-  "why": "Fractions at the same place on the lines are equivalent.",
+  "why": "There must be the same number of parts on each side.",
   "say": [
-   "Find 2 thirds.",
-   "4 sixths is under it.",
-   "6 ninths is under it."
+   "With 4 parts,",
+   "2 fourths is at halfway.",
+   "2 equal parts"
   ],
-  "answer": "2/3 = 4/6 = 6/9.",
-  "pic": {
-   "fp": "1klqy1a",
-   "make": [
-    ["Take 3 strips of the same length. Fold strip 1 into 3 equal parts. Color 2.", {"k": "frac", "items": [[2, 3], [0, 1], [0, 1]]}],
-    ["Fold strip 2 into 6 equal parts. Color sixths until you are under the end of 2/3. How many?", {"k": "frac", "items": [[2, 3], [2, 6, "", "g"], [0, 1]]}],
-    ["Fold strip 3 into 9 equal parts. Color ninths until you are under the end of 2/3. How many?", {"k": "frac", "items": [[2, 3], [2, 6, "", "g"], [2, 9, "", "p"]]}]
-   ],
-   "see": [
-    ["Look at the 3 number lines: thirds, sixths and ninths. 0 and 1 line up.", {"k": "own", "crop": [0, 0, 388, 280]}],
-    ["Find 2/3 on the top line.", {"k": "own", "marks": [["ring", 233, 30, 36, 56], ["dot", 250.7, 18, "r"]], "crop": [0, 0, 388, 280]}],
-    ["Go straight down to the sixths. Read the fraction under this mark.", {"k": "own", "marks": [["dot", 250.7, 18, "r"], ["arrow", 250.7, 85, 250.7, 108, "r"], ["ring", 240, 97, 21, 25]], "crop": [0, 0, 388, 280]}],
-    ["Go straight down again to the ninths. Read the fraction under this mark.", {"k": "own", "marks": [["dot", 250.7, 18, "r"], ["arrow", 250.7, 85, 250.7, 108, "r"], ["arrow", 250.7, 177, 250.7, 199, "r"], ["ring", 240, 188, 21, 25]], "crop": [0, 0, 388, 280]}],
-    ["So write the 2 top numbers. The bottom numbers are 6 and 9.", {"k": "own", "marks": [["dot", 250.7, 18, "r"], ["arrow", 250.7, 85, 250.7, 108, "r"], ["arrow", 250.7, 177, 250.7, 199, "r"]]}]
-   ],
-   "w": [
-    0,
-    1,
-    2,
-    3,
-    4
-   ]
-  },
-  "box": ["4", "6"]
+  "answer": "2 equal parts · 4 equal parts · 6 equal parts. Any even number of parts works: 2, 4, 6, 8, 10.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? equal parts"]}]], "write": [{"k": "eq", "rows": ["? equal parts"]}, {"k": "eq", "rows": ["? equal parts"]}, {"k": "eq", "rows": ["2 equal parts"]}, {"k": "eq", "rows": ["2 equal parts", "4 equal parts", "6 equal parts"]}]}
  },
  "exit-1": {
   "goal": "We decide: why must the number lines be the same length?",
@@ -522,5 +499,23 @@
   ],
   "answer": "1/2 = 2/4 = 3/6 = 4/8.",
   "keep": [{"k": "own", "marks": [["ring", 243, 36, 43, 58]]}, {"k": "own", "marks": [["ring", 243, 36, 43, 58], ["line", 264.5, 18, 264.5, 30, "r"], ["line", 264.5, 98, 264.5, 124, "r"], ["line", 264.5, 195, 264.5, 220, "r"], ["line", 264.5, 291, 264.5, 316, "r"]]}, {"k": "own", "marks": [["ring", 243, 36, 43, 58], ["line", 264.5, 18, 264.5, 30, "r"], ["line", 264.5, 98, 264.5, 124, "r"], ["line", 264.5, 195, 264.5, 220, "r"], ["line", 264.5, 291, 264.5, 316, "r"], ["ring", 243, 133, 43, 58], ["ring", 243, 229.5, 43, 58], ["ring", 243, 325.5, 43, 58]]}, {"k": "own", "marks": [["ring", 243, 36, 43, 58], ["line", 264.5, 18, 264.5, 30, "r"], ["line", 264.5, 98, 264.5, 124, "r"], ["line", 264.5, 195, 264.5, 220, "r"], ["line", 264.5, 291, 264.5, 316, "r"], ["ring", 243, 133, 43, 58], ["ring", 243, 229.5, 43, 58], ["ring", 243, 325.5, 43, 58], ["t", 190.2, 454, "2", "b", 34], ["t", 335.7, 454, "3", "b", 34], ["t", 481.2, 454, "4", "b", 34]]}]
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "Split the top line into fourths.",
+   "Split each fourth into 2 equal parts.",
+   "1 fourth is in line with 2 eighths.",
+   "So 2, 4 and 6 eighths line up with fourths."
+  ],
+  "why": "Fractions at the same place are equivalent.",
+  "say": [
+   "1 fourth is in line",
+   "with 2 eighths.",
+   "2, 4",
+   "and 6 eighths line up with fourths."
+  ],
+  "answer": "2, 4 and 6 eighths line up with fourths. 2 eighths, 4 eighths and 6 eighths.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["0 < ?/8 < 1"]}]], "write": [{"k": "eq", "rows": ["0 < ?/8 < 1"]}, {"k": "eq", "rows": ["0 < ?/8 < 1"]}, {"k": "eq", "rows": ["0 < ?/8 < 1"]}, {"k": "eq", "rows": ["0 < ?/8 < 1"]}]}
  }
 }

@@ -351,23 +351,21 @@
   "answer": "2 × 8 = 16 is true, 8 × 3 = 3 × 8 is true, and 6 × 8 = 42 is false."
  },
  "youdo-7": {
-  "goal": "We find: how many pens are left?",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Sara buys 3 boxes. Each box has 8 pens.",
-   "First find all the pens: 3 × 8.",
-   "Count in 8s, 3 times: 8, 16, 24.",
-   "Sara gives away 5. Take 5 from 24.",
-   "So 24 − 5 = 19. 19 pens are left."
+   "Pick 3 bags.",
+   "Count in 8s: 8, 16, 24.",
+   "24 is less than 40.",
+   "So 3 bags have 24 dates."
   ],
-  "why": "3 × 8 = 24 pens, and 24 − 5 = 19.",
+  "why": "Each new bag adds 8 dates.",
   "say": [
-   "First multiply.",
-   "3 × 8 = 24.",
-   "Then take away.",
-   "24 − 5 = 19."
+   "Count in 8s.",
+   "Stop before 40.",
+   "2 bags have 16 dates."
   ],
-  "answer": "19 pens are left.",
-  "keep": [{"k": "gk", "p": [["bar", [["", [[8, "8", "r"], [8, "8", "r"], [8, "8", "r"]]]], {"top": "? pens"}]]}, {"k": "gk", "p": [["bar", [["", [[8, "8", "r"], [8, "8", "r"], [8, "8", "r"]]]], {"top": "? pens"}], ["eq", "3 × 8 = [?]", 38]]}, {"k": "gk", "p": [["nl", 0, 24, 8, {"j": [[0, 8, "+8"], [8, 16, "+8"], [16, 24, "+8"]], "m": {"24": "b"}, "l": 8}], ["eq", "3 × 8 = {b:24}", 38]]}, {"k": "gk", "p": [["bar", [["", [[19, "?", "e"], [5, "gives 5", "o"]]]], {"top": "24 pens"}], ["eq", "24 − 5 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["", [[19, "19", "b"], [5, "gives 5", "o"]]]], {"top": "24 pens"}], ["eq", "24 − 5 = {b:19}", 38]]}]
+  "answer": "2 bags have 16 dates · 3 bags have 24 dates · 4 bags have 32 dates. 1 bag of 8 dates is right too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? bags have ? dates."]}]], "write": [{"k": "eq", "rows": ["? bags have ? dates."]}, {"k": "eq", "rows": ["? bags have 16 dates."]}, {"k": "eq", "rows": ["? bags have 16 dates."]}, {"k": "eq", "rows": ["2 bags have 16 dates.", "3 bags have 24 dates.", "4 bags have 32 dates."]}]}
  },
  "exit-0": {
   "goal": "We find: 7 bags, 8 dates in each bag. How many dates?",
@@ -402,5 +400,22 @@
    "9 × 8 = 72."
   ],
   "answer": "9 × 8 = 72."
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick a 4s fact: 6 × 4 = 24.",
+   "Double 24 is 48.",
+   "So 6 × 8 = 48."
+  ],
+  "why": "8 is double 4, so the answer doubles.",
+  "say": [
+   "Start with a 4s",
+   "fact you know.",
+   "6 × 4",
+   "= 24 6 × 8 = 48"
+  ],
+  "answer": "6 × 4 = 24 6 × 8 = 48 · 2 × 4 = 8 2 × 8 = 16. The last answer is double the first answer.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6 × 4 = 24 6 × 8 = ?"]}]], "write": [{"k": "eq", "rows": ["6 × 4 = 24 6 × 8 = ?"]}, {"k": "eq", "rows": ["6 × 4 = 24 6 × 8 = 48"]}, {"k": "eq", "rows": ["6 × 4 = 24 6 × 8 = 48", "2 × 4 = 8 2 × 8 = 16"]}]}
  }
 }

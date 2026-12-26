@@ -27,6 +27,8 @@
   "a0256c7c90": "Fewer: check QR 3 and 60 dh and QR 4 and 50 dh only. Find halfway first.",
   "dc3d9b4e94": "Give the first step: QR 8 and 95 dh is about QR 9, written. Student does 20 − 9.",
   "7b836029fa": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "4a2f3bb117": "Choice of 2: QR 8 or QR 9. Point to QR 8 and 49 dh on the line: which end is closer?"
+  "4a2f3bb117": "Choice of 2: QR 8 or QR 9. Point to QR 8 and 49 dh on the line: which end is closer?",
+  "bf9a3e92b9": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "f9fc2d756c": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

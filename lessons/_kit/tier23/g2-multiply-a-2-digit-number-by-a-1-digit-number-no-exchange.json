@@ -24,6 +24,8 @@
   "1c00d6f8db": "Fewer: check 23 × 3 only. Give the first step: 3 × 3 = 9.",
   "50a0441fea": "Choice of 2: try 2 and 3 in the box. Ask, which gives 69?",
   "85e9b2b05f": "Give the first step: 48 to 50 is 2 is written. Student counts on to 70, then to 72.",
-  "8987097b26": "Give the first step: 3 × 1 = 3 is written. Student does 3 × 30, then adds."
+  "8987097b26": "Give the first step: 3 × 1 = 3 is written. Student does 3 × 30, then adds.",
+  "1ebb6b43cd": "Give the first number. The student finds the rest, then tries a different first number.",
+  "0ed314bffc": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

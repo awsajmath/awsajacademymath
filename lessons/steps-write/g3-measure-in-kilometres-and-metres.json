@@ -205,20 +205,21 @@
   "keep": [{"k": "gk", "p": [["bar", [["3 km", [[3000, "3,000 m", "r"]]], ["", [[3100, "3,100 m", "b"]]]], {}], ["eq", "3,000 m {b:<} 3,100 m", 32]]}, {"k": "gk", "p": [["pw", "4,300 m", ["4,000 m", "300 m"]], ["eq", "4,300 m {b:=} 4,300 m", 32]]}, {"k": "gk", "p": [["bar", [["3 km", [[3000, "3,000 m", "r"]]], ["", [[3100, "3,100 m", "b"]]]], {}], ["eq", "3 km {b:<} 3,100 m", 34], ["eq", "4 km 300 m {b:=} 4,300 m", 34]]}]
  },
  "youdo-6": {
-  "goal": "We find: how far Noor runs in total.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "1 km 500 m = 1,500 m. 2 km 800 m = 2,800 m.",
-   "Add: 1,500 + 2,800.",
-   "Split 4,300 m: 4,000 m is 4 km. 300 m are left.",
-   "So 1,500 m + 2,800 m = 4,300 m = 4 km 300 m."
+   "Pick card 4 for the kilometers. 4 km = 4,000 m.",
+   "Pick card 3 for the hundreds: 300 m.",
+   "4,000 + 300 = 4,300.",
+   "So 4 km 300 m = 4,300 m. It is longer than 4,000 m."
   ],
-  "why": "1,500 + 2,800 = 4,300, and 4,300 m is 4 km and 300 m.",
+  "why": "1 km is 1,000 m.",
   "say": [
-   "Change to meters.",
-   "Add the meters.",
-   "4 km 300 m."
+   "4 km is 4,000 m.",
+   "Then add 300 m.",
+   "4 km 300 m = 4,300 m"
   ],
-  "answer": "Noor runs 4,300 m in total. That is 4 km 300 m."
+  "answer": "4 km 300 m = 4,300 m · 5 km 400 m = 5,400 m. Also 4 km 500 m and 5 km 300 m.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4 km ?00 m = ? m"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["4 km ?00 m = ? m"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 km 300 m = ? m"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["4 km 300 m = 4,300 m", "5 km 400 m = 5,400 m"]}]]}
  },
  "exit-1": {
   "goal": "We decide: which is greater.",
@@ -348,5 +349,21 @@
   ],
   "answer": "Use cm for a pencil.",
   "keep": [0, 1, {"k": "gk", "p": [["row", ["em", "✏️", "pencil"], ["opt", ["cm", "m", "km"], {}], {"gap": 50}]]}]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "1 km = 1,000 m, so 1 km 900 m = 1,900 m.",
+   "The road is between 1,900 m and 2,100 m.",
+   "1,950 is between 1,900 and 2,100.",
+   "So the road could be 1,950 m long."
+  ],
+  "why": "Meters are easy to compare when all numbers use meters.",
+  "say": [
+   "1 km 900 m is 1,900 m.",
+   "1,950 m"
+  ],
+  "answer": "1,950 m · 2,000 m · 2,080 m. Any number between 1,900 and 2,100 works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? m"]}]], "write": [{"k": "eq", "rows": ["? m"]}, {"k": "eq", "rows": ["? m"]}, {"k": "eq", "rows": ["1,950 m"]}, {"k": "eq", "rows": ["1,950 m", "2,000 m", "2,080 m"]}]}
  }
 }

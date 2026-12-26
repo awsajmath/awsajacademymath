@@ -16,8 +16,8 @@
   {"n": 14, "say": "Change each time to seconds first.", "ask": "Which time is the shortest?", "look_for": {"right": "C, B, A", "mistake": "Writes C, A, B: orders the numbers 1, 2, 100 and ignores the units."}},
   {"n": 15, "say": "Think how long a shower really takes.", "ask": "Which unit fits a shower?", "look_for": {"right": "minutes", "mistake": "Circles seconds: does not think how long a shower takes."}},
   {"n": 16, "say": "Change 2 minutes into seconds first.", "ask": "Is 2 minutes the same as 120 seconds?", "look_for": {"right": "=", "mistake": "Writes <: compares 2 and 120 and ignores the units."}},
-  {"n": 17, "say": "Change 1 minute and 10 seconds into 70 seconds.", "ask": "Who wins the race?", "look_for": {"right": "Joud wins. 22 seconds faster.", "mistake": "Picks Omar: thinks the bigger number wins the race."}},
-  {"n": 18, "say": "Let's check your You Do answers.", "ask": "Who wins the race?", "look_for": {"right": "1: minutes · 2: = · 3: Joud wins. 22 seconds faster.", "mistake": "Picks Omar for 3: thinks the bigger number wins the race."}},
+  {"n": 17, "say": "Faster means less time.", "ask": "How many seconds are in 1 minute?", "look_for": {"right": "1 minute and 10 seconds = 70 seconds · 1 minute and 20 seconds = 80 seconds · 1 minute and 30 seconds = 90 seconds. Any time from 61 to 91 seconds is right.", "mistake": "Picks a time more than 92 seconds. That is slower."}},
+  {"n": 18, "say": "Let's check your You Do answers.", "ask": "Who wins the race?", "look_for": {"right": "1: minutes · 2: = · 3: 1 minute and 10 seconds = 70 seconds · 1 minute and 20 seconds = 80 seconds · 1 minute and 30 seconds = 90 seconds. Any time from 61 to 91 seconds is right.", "mistake": "Picks Omar for 3: thinks the bigger number wins the race."}},
   {"n": 19, "say": "Work alone, then check how you feel.", "ask": "Which unit fits 5 star jumps?", "look_for": {"right": "seconds", "mistake": "Circles minutes: does not think how fast star jumps are."}},
   {"n": 20, "say": "Change each time to seconds first.", "ask": "Which time is the shortest?", "look_for": {"right": "B, A, C", "mistake": "Writes B, C, A: orders the numbers 1, 2, 80 and ignores the units."}},
   {"n": 21, "say": "Change 1 day into hours first.", "ask": "Is 1 day more or less than 20 hours?", "look_for": {"right": "> (1 day is 24 hours)", "mistake": "Writes <: compares 1 and 20."}},
@@ -25,5 +25,6 @@
   {"n": 23, "say": "Change each time to the same unit first.", "ask": "Which is the longest time?", "look_for": {"right": "1 hour", "mistake": "Circles 100 seconds: the biggest number."}},
   {"n": 24, "say": "Change each time to the same unit first.", "ask": "Which time is the shortest?", "look_for": {"right": "C, A, B", "mistake": "Writes A, C, B: orders the numbers 1, 60, 100 and ignores the units."}},
   {"n": 25, "say": "Change 3 days into hours first.", "ask": "Is 3 days longer than 70 hours?", "look_for": {"right": "True. 3 days = 72 hours. 72 > 70.", "mistake": "Circles False: compares 3 and 70."}},
-  {"n": 26, "say": "Change each time to seconds first.", "ask": "Which time is the shortest?", "look_for": {"right": "B, C, A", "mistake": "Writes A, B, C: orders 2, 90, 100 and ignores the units."}}
+  {"n": 26, "say": "Think of quick things first, then long things.", "ask": "Do you count to 60 many times when you do it?", "look_for": {"right": "Seconds: clap 5 times minutes: eat lunch hours: sleep at night. Many answers. Each thing must fit its unit.", "mistake": "Writes sleep at night for minutes."}},
+  {"n": 27, "say": "Change each time to seconds first.", "ask": "Which time is the shortest?", "look_for": {"right": "B, C, A", "mistake": "Writes A, B, C: orders 2, 90, 100 and ignores the units."}}
  ]}

@@ -27,6 +27,8 @@
   "574168c5c8": "5 eighths is *less than 1*. | 1/2 = 0.5: [true]. / 5/8 = 1.6: [false]. / 2/5 = 0.4: [true].",
   "8c35b08e33": "Each share is a *division*. / I compare the decimals. | 3 ÷ 4 = [0.75]. / 4 ÷ 5 = [0.8]. / The [5 friends] get more.",
   "87f966b121": "I *exchange* 1 one / for [10] tenths. | 1 one = [10] tenths.",
-  "82bc995078": "A fraction is / *numerator ÷ denominator*. | 2 thirds = [2 ÷ 3]. / 4 sevenths = [4 ÷ 7]. / 3 ÷ 5 = [3 fifths]."
+  "82bc995078": "A fraction is / *numerator ÷ denominator*. | 2 thirds = [2 ÷ 3]. / 4 sevenths = [4 ÷ 7]. / 3 ÷ 5 = [3 fifths].",
+  "f0ba4ddd72": "Pick the children. / Then give each child 2 cakes. | [12] ÷ [5] = [2] [2/5]",
+  "40bc55a0b2": "The top number is less / than half of the bottom. | [1/4] = [1] ÷ [4] = [0.25]"
  }
 }

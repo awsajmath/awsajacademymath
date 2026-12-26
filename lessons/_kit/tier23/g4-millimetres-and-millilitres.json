@@ -27,6 +27,8 @@
   "a82c1dd705": "Give the split: 2.5 L is 2 L and 0.5 L. Student changes each part to mL.",
   "3e8e18cb0d": "Give the split: 4,000 mm = 4 m and 500 mm = 0.5 m are written. Student adds them.",
   "3f9e9482ed": "Fewer: do 2 m only (2,000 mm). Then 6 m. Then 9,000 mm.",
-  "3fc2fa4120": "Smaller: 1,500 mm = 1.5 m first. Then 24,500 mm."
+  "3fc2fa4120": "Smaller: 1,500 mm = 1.5 m first. Then 24,500 mm.",
+  "ade17f579e": "Give the first number. The student finds the rest, then tries a different first number.",
+  "4be4aa54c0": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

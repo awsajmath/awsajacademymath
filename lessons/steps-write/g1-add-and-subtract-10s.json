@@ -181,41 +181,21 @@
   "fill": ["5", "6"]
  },
  "youdo-3": {
-  "goal": "We find: how many balloons now, and how many are left.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "4 packs of 10 is 40.",
-   "1. Ahmed buys 2 packs: 40 + 20 = 60 now.",
-   "2. Ahmed uses 3 packs. Take away 30.",
-   "So 60 − 30 = 30. There are 60 balloons, then 30 are left."
+   "55 is 2 tens more than 35.",
+   "Add 3 tens: 65.",
+   "Take away 1 ten: 55.",
+   "So 35 + 30 − 10 = 55."
   ],
-  "why": "We add 2 tens, then take away 3 tens: 4 + 2 − 3 = 3 tens.",
+  "why": "Add 2 tens more than you take away.",
   "say": [
-   "4 packs is 40.",
-   "40 + 20 = 60.",
-   "60 − 30 = 30."
+   "Add too many tens.",
+   "Then take some away.",
+   "35 + 30 − 10 = 55"
   ],
-  "answer": "Ahmed has 60 balloons, then 30 balloons are left.",
-  "pic": {
-   "fp": "629mma",
-   "make": [
-    ["Put down 4 rods for 4 packs. Each rod is 10.", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "4 packs"}]]}],
-    ["Buy 2 more packs. Put down 2 more rods. Count in 10s.", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "4 packs and 2 more", "a": [0, 2, 0]}]]}],
-    ["Use 3 packs. Take 3 rods away.", {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "use 3 packs", "x": [0, 3, 0]}]]}]
-   ],
-   "see": [
-    ["Read it two times. Teacher reads, class says it back. Point to Ahmed's packs.", {"k": "own"}],
-    ["4 packs of 10 is 40. Find 40 on the line.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "ring": [40], "hide": [30, 50, 60, 70]}]],
-    ["Ahmed buys 2 packs. Jump on 2 tens.", [{"k": "own", "marks": [["path", "M124 4h40v46h-40z", "b"], ["t", 144, 28, "10", "b", 22], ["path", "M124 60h40v46h-40z", "b"], ["t", 144, 84, "10", "b", 22]], "h": 130, "crop": [0, -2, 172, 114]}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "ring": [40], "ask": [60], "hide": [30, 50, 70], "jumps": [[40, 50, "+10"], [50, 60, "+10"]]}]],
-    ["Ahmed uses 3 packs. Jump back 3 tens.", [{"k": "own", "marks": [["path", "M124 4h40v46h-40z", "b"], ["t", 144, 28, "10", "b", 22], ["path", "M124 60h40v46h-40z", "b"], ["t", 144, 84, "10", "b", 22], ["x", 4, 60, 40, 46], ["x", 54, 60, 40, 46], ["x", 124, 60, 40, 46]], "h": 130, "crop": [0, -2, 172, 114]}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "ask": [60, 30], "hide": [50, 70], "jumps": [[60, 50, "−10"], [50, 40, "−10"], [40, 30, "−10"]]}]],
-    ["So write how many now. Then write how many are left.", [{"k": "own", "marks": [["path", "M124 4h40v46h-40z", "b"], ["t", 144, 28, "10", "b", 22], ["path", "M124 60h40v46h-40z", "b"], ["t", 144, 84, "10", "b", 22]], "h": 130, "crop": [0, -2, 172, 114]}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "ask": [60, 30], "hide": [50, 70], "pts": [[60, "now", "g"], [30, "left", "o"]]}]]
-   ],
-   "write": [
-    [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "ring": [40], "hide": [30, 50, 60, 70]}],
-    [{"k": "own", "marks": [["path", "M124 4h40v46h-40z", "b"], ["t", 144, 28, "10", "b", 22], ["path", "M124 60h40v46h-40z", "b"], ["t", 144, 84, "10", "b", 22]], "h": 130, "crop": [0, -2, 172, 114]}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "ring": [40], "ask": [60], "hide": [30, 50, 70], "jumps": [[40, 50, "+10"], [50, 60, "+10"]]}],
-    [{"k": "own", "marks": [["path", "M124 4h40v46h-40z", "b"], ["t", 144, 28, "10", "b", 22], ["path", "M124 60h40v46h-40z", "b"], ["t", 144, 84, "10", "b", 22], ["x", 4, 60, 40, 46], ["x", 54, 60, 40, 46], ["x", 124, 60, 40, 46]], "h": 130, "crop": [0, -2, 172, 114]}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "ask": [60, 30], "hide": [50, 70], "jumps": [[60, 50, "−10"], [50, 40, "−10"], [40, 30, "−10"]]}],
-    [{"k": "own", "marks": [["path", "M124 4h40v46h-40z", "b"], ["t", 144, 28, "10", "b", 22], ["path", "M124 60h40v46h-40z", "b"], ["t", 144, 84, "10", "b", 22], ["x", 4, 60, 40, 46], ["x", 54, 60, 40, 46], ["x", 124, 60, 40, 46]], "h": 130, "crop": [0, -2, 172, 114]}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "hide": [50, 70], "pts": [[60, "now", "g"], [30, "left", "b"]]}, {"k": "gk", "p": [["eq", "60 − 30 = {b:30}", 34]]}]
-   ]
-  }
+  "answer": "35 + 30 − 10 = 55 · 35 + 50 − 30 = 55. The first number is always 20 more than the second.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["35 + ? − ? = 55"]}]], "write": [{"k": "eq", "rows": ["35 + ? − ? = 55"]}, {"k": "eq", "rows": ["35 + ? − ? = 55"]}, {"k": "eq", "rows": ["35 + ? − ? = 55"]}, {"k": "eq", "rows": ["35 + 30 − 10 = 55", "35 + 50 − 30 = 55"]}]}
  },
  "exit-0": {
   "goal": "We find: 24 + 20 and 57 − 20.",
@@ -252,40 +232,20 @@
   "answer": "Khadija has 70 marbles."
  },
  "youdo-4": {
-  "goal": "We find: the answers with the shape values.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Write the value under each shape: triangle 30, circle 10, square 40.",
-   "Triangle + square: 3 + 4 = 7, so 30 + 40 = 70.",
-   "Triangle − circle: 3 − 1 = 2, so 30 − 10 = 20.",
-   "Square − triangle: 4 − 3 = 1, so 40 − 30 = 10.",
-   "So the answers are 70, 20 and 10."
+   "Pick 63 and 20.",
+   "6 tens + 2 tens = 8 tens. The ones stay 3.",
+   "So 63 + 20 = 83."
   ],
-  "why": "Tens add and take away like ones: 3 + 4 = 7, so 30 + 40 = 70.",
+  "why": "Only the tens change.",
   "say": [
-   "Tens add like ones.",
-   "30 + 40 = 70.",
-   "30 − 10 = 20.",
-   "40 − 30 = 10."
+   "Pick 2 cards.",
+   "Look at the tens.",
+   "63 + 20 = 83"
   ],
-  "answer": "Triangle + square = 70, triangle − circle = 20, square − triangle = 10.",
-  "note": "The shape values (triangle 30, circle 10, square 40) are not in the card text; they come from the card's Make it and See it.",
-  "pic": {
-   "fp": "ka4vbs",
-   "make": [
-    ["Put rods on each shape: triangle 3, circle 1, square 4.", {"k": "gk", "p": [["row", ["col", ["sh", "triangle", {"c": "y", "z": 80}], ["b10", 0, 3, 0, {}]], ["col", ["sh", "circle", {"c": "b", "z": 80}], ["b10", 0, 1, 0, {}]], ["col", ["sh", "square", {"c": "g", "z": 80}], ["b10", 0, 4, 0, {}]], {"gap": 60}]]}],
-    ["Triangle + square: put 3 rods and 4 rods together.", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "triangle + square", "a": [0, 4, 0]}]]}],
-    ["Triangle − circle: take 1 rod from 3 rods.", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "triangle − circle", "x": [0, 1, 0]}]]}],
-    ["Square − triangle: take 3 rods from 4 rods.", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "square − triangle", "x": [0, 3, 0]}]]}]
-   ],
-   "see": [
-    ["Read the value of each shape: 30, 10 and 40.", {"k": "own", "marks": [["ring", 62, 14, 60, 38], ["ring", 202, 14, 60, 38], ["ring", 344, 14, 60, 38]]}],
-    ["Triangle + square: draw a bar of 30 and a bar of 40.", [{"k": "own", "marks": [["ring", 2, 2, 124, 54], ["ring", 284, 2, 124, 54]], "h": 120}, {"k": "bar", "rows": [{"lab": "", "parts": [[30, "30", "o"], [40, "40", "g"]], "top": "?"}]}]],
-    ["Triangle − circle: draw 30. Cross out 10.", [{"k": "own", "marks": [["ring", 2, 2, 124, 54], ["ring", 148, 2, 116, 54]], "h": 120}, {"k": "bar", "rows": [{"lab": "", "parts": [[20, "?", "o"], [10, "10", "o", "x"]], "top": "30"}]}]],
-    ["Square − triangle: draw 40. Cross out 30.", [{"k": "own", "marks": [["ring", 284, 2, 124, 54], ["ring", 2, 2, 124, 54]], "h": 120}, {"k": "bar", "rows": [{"lab": "", "parts": [[10, "?", "g"], [30, "30", "g", "x"]], "top": "40"}]}]],
-    ["So write the 3 answers.", [{"k": "own", "h": 100}, {"k": "eq", "rows": [["30 + 40 = ?", "triangle + square"], ["30 − 10 = ?", "triangle − circle"], ["40 − 30 = ?", "square − triangle"]]}]]
-   ]
-  },
-  "fill": ["70", "20", "10"]
+  "answer": "63 + 20 = 83 · 63 − 50 = 13. Any 2 cards work. In −, the greater number goes first.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["63 + 20 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["63 + 20 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["63 + 20 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["63 + 20 = 83", "63 − 50 = 13"]}]]}
  },
  "exit-1": {
   "goal": "We decide: is 77 − 20 = 37 + 20 true?",

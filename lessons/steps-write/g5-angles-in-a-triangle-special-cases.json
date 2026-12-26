@@ -567,5 +567,22 @@
     [{"k": "own", "marks": [["path", "M121.4,440.6 L167.4,440.6 A46,46 0 0 0 143.0,400.0 Z", "o"], ["path", "M581.4,440.6 L559.8,400.0 A46,46 0 0 0 535.4,440.6 Z", "g"], ["path", "M351.4,8.0 L329.8,48.6 A46,46 0 0 0 373.0,48.6 Z", "p"], ["t", 480, 350, "72°", "b", 36], ["t", 351, 146, "36°", "b", 36]]}, {"k": "bar", "rows": [{"parts": [[72, "72°", "o"], [72, "a = 72°", "g"], [36, "b = 36°", "p"]], "top": "180° (triangle)", "under": [[0, 1, "144"]]}]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick the big angle: 120°.",
+   "180 − 120 = 60.",
+   "The other 2 angles are equal: 60 ÷ 2 = 30.",
+   "So the angles are 120°, 30° and 30°."
+  ],
+  "why": "An isosceles triangle has 2 equal angles.",
+  "say": [
+   "The big angle is the angle",
+   "that is not equal.",
+   "120°, 30°, 30°"
+  ],
+  "answer": "120°, 30°, 30° · 110°, 35°, 35° · 140°, 20°, 20°. Check: 2 angles are equal. All 3 add to 180°.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["120°, ?°, ?°"]}]], "write": [{"k": "eq", "rows": ["120°, ?°, ?°"]}, {"k": "eq", "rows": ["120°, ?°, ?°"]}, {"k": "eq", "rows": ["120°, 30°, 30°"]}, {"k": "eq", "rows": ["120°, 30°, 30°", "110°, 35°, 35°", "140°, 20°, 20°"]}]}
  }
 }

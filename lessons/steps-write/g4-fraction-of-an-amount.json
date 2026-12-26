@@ -326,36 +326,21 @@
   "fill": ["55"]
  },
  "youdo-7": {
-  "goal": "We find: how much money Omar has left.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Draw a bar for QR 240 in 8 equal parts.",
-   "Find 1 part: 240 ÷ 8 = 30.",
-   "Books are 3 parts. 5 parts are left.",
-   "So 5 × 30 = 150. Omar has QR 150 left."
+   "24 ÷ 4 = 6, and 6 × 3 = 18.",
+   "The other side must be 18 too.",
+   "18 is 1 half of 36.",
+   "So 3 fourths of 24 = 1 half of 36."
   ],
-  "why": "8 parts make all the money, and 8 − 3 = 5 parts are left.",
+  "why": "Different fractions of different amounts can be equal.",
   "say": [
-   "1 part: 240 ÷ 8 = 30.",
-   "5 parts are left.",
-   "Omar has QR 150 left."
+   "Find the left side first.",
+   "It is 18.",
+   "3/4 of 24 = 1/2 of 36"
   ],
-  "answer": "Omar has QR 150 left.",
-  "pic": {
-   "fp": "1dfkefz",
-   "make": [
-    ["Take QR 240: 24 notes of QR 10.", {"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10"]}],
-    ["The bottom number is 8. Share the notes into 8 equal groups: 3 notes in each.", {"k": "grp", "n": 8, "each": 0, "as": "txt", "t": "QR 30", "names": "1/8"}],
-    ["Omar spends 3 groups on books. Move them away. Count the money that is left.", {"+": 1, "names": ["left", "left", "left", "left", "left", "books", "books", "books"], "ring": [0, 1, 2, 3, 4]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle QR 240 and 3/8.", {"k": "story", "nums": ["QR 240", "3/8"], "q": "How much money does Omar have left?"}],
-    ["Draw a bar for QR 240. Cut it into 8 equal parts.", {"k": "bar", "rows": [{"top": "QR 240", "n": [8, 30, "", "o"], "under": []}]}],
-    ["Find 1 part: 240 ÷ 8 = 30.", {"k": "bar", "rows": [{"top": "QR 240", "n": [8, 30, "30", "o"], "under": []}]}],
-    ["Books cost 3 parts. Cross them out.", {"k": "bar", "rows": [{"top": "QR 240", "n": [8, 30, "30", "o"], "gone": 3, "under": [[5, 7, "books"]]}]}],
-    ["So write how much money is in the 5 parts that are left.", {"k": "bar", "rows": [{"top": "QR 240", "n": [8, 30, "30", "o"], "gone": 3, "under": [[5, 7, "books"], [0, 4, "?"]]}]}]
-   ]
-  },
-  "fill": ["150"]
+  "answer": "3/4 of 24 = 1/2 of 36 · 3/4 of 24 = 2/3 of 27. Check: both sides must be 18.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3/4 of 24 = ?/? of ?"]}]], "write": [{"k": "eq", "rows": ["3/4 of 24 = ?/? of ?"]}, {"k": "eq", "rows": ["3/4 of 24 = ?/? of ?"]}, {"k": "eq", "rows": ["3/4 of 24 = 1/? of 36"]}, {"k": "eq", "rows": ["3/4 of 24 = 1/2 of 36", "3/4 of 24 = 2/3 of 27"]}]}
  },
  "warm-1": {
   "goal": "We find: the perimeter of the square.",
@@ -479,5 +464,21 @@
     ["So look for 26, 36 and 46 on the grid. Circle the one that is shaded.", [{"k": "sq100", "nums": true, "upto": 50, "shade": [6, 12, 18, 24, 30, 36, 42, 48]}, {"k": "cards", "items": ["26", "36", "46"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "40 ÷ 8 = 5, so 1 part is 5.",
+   "4 parts are 20. That is not more than 20.",
+   "5 parts are 25.",
+   "So the numerators are 5, 6 and 7."
+  ],
+  "why": "Each eighth of 40 is 5.",
+  "say": [
+   "Find 1 eighth of 40 first.",
+   "The numerators are 5, 6 and 7."
+  ],
+  "answer": "5, 6 and 7. With 4, the answer is exactly 20.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?/8 of 40 > 20"]}]], "write": [{"k": "eq", "rows": ["?/8 of 40 > 20"]}, {"k": "eq", "rows": ["?/8 of 40 > 20"]}, {"k": "eq", "rows": ["?/8 of 40 > 20"]}, {"k": "eq", "rows": ["?/8 of 40 > 20"]}]}
  }
 }

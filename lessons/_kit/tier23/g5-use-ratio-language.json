@@ -28,6 +28,8 @@
   "62c8535bd0": "Give the first step: the common factor 6 is given. Student does 18 ÷ 6 and 12 ÷ 6.",
   "715a37fcb5": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "c5486dcf2c": "Point: cover all rings but 1. Count red, then blue.",
-  "5d2eb8df81": "Partly done: 1 group of 6 orange is ringed. Student rings the next groups and puts 1 blue with each."
+  "5d2eb8df81": "Partly done: 1 group of 6 orange is ringed. Student rings the next groups and puts 1 blue with each.",
+  "a77b9e3c9b": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "0a415d1f1e": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

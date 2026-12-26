@@ -159,21 +159,22 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-6": {
-  "goal": "We find: how many cubes long the stick is.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "The stick does not start at the first cube.",
-   "It starts over cube 4.",
-   "Count only the cubes under the stick. Touch each one once.",
-   "So 7 cubes are under the stick. The stick is 7 cubes long."
+   "Start at cube 2.",
+   "Count 5 cubes: 2, 3, 4, 5, 6.",
+   "Draw the line over these 5 cubes.",
+   "So it starts at cube 2 and ends at cube 6."
   ],
-  "why": "Only the cubes under the stick are its length.",
+  "why": "We count only the cubes under the line.",
   "say": [
-   "It starts over cube 4.",
-   "Count only the cubes under it.",
-   "It is 7 cubes long."
+   "The length is how many cubes",
+   "are under the line.",
+   "My line starts at cube 2",
+   "and ends at cube 6."
   ],
-  "answer": "The stick is 7 cubes long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "My line starts at cube 2 and ends at cube 6 · My line starts at cube 4 and ends at cube 8. Count the cubes under the line: 5.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["My line starts at cube 2 and ends at cube ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["My line starts at cube 2 and ends at cube ?."]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["line", 72, 36, 382, 36, "r"], ["line", 72, 23, 72, 49, "r"], ["line", 382, 23, 382, 49, "r"], ["line", 196, 178, 506, 178, "b"], ["line", 196, 165, 196, 191, "b"], ["line", 506, 165, 506, 191, "b"]]}, {"k": "eq", "rows": ["My line starts at cube 2 and ends at cube 6.", "My line starts at cube 4 and ends at cube 8."]}]]}
  },
  "exit-1": {
   "goal": "We find: how many cubes long the line is.",

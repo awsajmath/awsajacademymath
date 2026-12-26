@@ -413,34 +413,22 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: how much further Dana walks, and how far they walk in total.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "1. How much further: subtract. Exchange 1 tenth for 10 hundredths.",
-   "Hundredths: 12 − 5 = 7. Tenths: 5 − 2 = 3. Ones: 5 − 3 = 2.",
-   "2. In total: add. Hundredths: 2 + 5 = 7. Tenths: 6 + 2 = 8. Ones: 5 + 3 = 8.",
-   "So 5.62 − 3.25 = 2.37 km further. 5.62 + 3.25 = 8.87 km in total."
+   "Put 6 and 3 in the ones.",
+   "Put 2 in the top tenths and 8 in the bottom tenths.",
+   "2 − 8 needs an exchange: 12 − 8 = 4 tenths.",
+   "5 ones − 3 ones = 2 ones.",
+   "So 6.2 − 3.8 = 2.4."
   ],
-  "why": "The gap between 2 amounts is a subtraction. Both amounts together are an addition.",
+  "why": "1 one is 10 tenths.",
   "say": [
-   "Subtract to find the gap.",
-   "Add to find the total."
+   "The top tenths must be fewer",
+   "than the bottom tenths.",
+   "6.2 − 3.8 = 2.4"
   ],
-  "answer": "1. Dana walks 2.37 km further. 2. They walk 8.87 km in total.",
-  "pic": {
-   "fp": "swavmh",
-   "make": [
-    ["Cut a paper strip for each walk. Line them up at the left.", {"k": "bar", "rows": [{"lab": "Dana", "parts": [[5.62, "5.62 km", "o"]]}, {"lab": "Rashid", "parts": [[3.25, "3.25 km", "g"]]}]}],
-    ["Look at the extra part of Dana's strip. That is how much further Dana walks.", {"k": "bar", "rows": [{"lab": "Dana", "parts": [[5.62, "5.62 km", "o"]]}, {"lab": "Rashid", "parts": [[3.25, "3.25 km", "g"], [2.37, "?", "w", "d"]]}]}],
-    ["Put the 2 strips end to end. That is how far they walk in total.", {"k": "bar", "rows": [{"top": "?", "parts": [[5.62, "5.62 km", "o"], [3.25, "3.25 km", "g"]], "under": [[0, 0, "Dana"], [1, 1, "Rashid"]]}]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 5.62 km and 3.25 km.", {"k": "story", "nums": ["Dana 5.62 km", "Rashid 3.25 km"], "q": "How much further does Dana walk? How far do they walk in total?"}],
-    ["Question 1. Draw 2 bars. The gap is how much further.", {"k": "bar", "rows": [{"lab": "Dana", "parts": [[5.62, "5.62 km", "o"]]}, {"lab": "Rashid", "parts": [[3.25, "3.25 km", "g"], [2.37, "?", "w", "d"]]}]}],
-    ["Find the gap: subtract. 2 hundredths is not enough to take 5 away. Exchange 1 tenth for 10 hundredths.", {"k": "col", "op": "−", "rows": ["5.62", "3.25"], "ans": "?", "ex": {"-1": "5", "-2": "12"}, "heads": true}],
-    ["Question 2. Draw the bars end to end. Find the whole: add.", [{"k": "bar", "rows": [{"top": "?", "parts": [[5.62, "5.62 km", "o"], [3.25, "3.25 km", "g"]], "under": [[0, 0, "Dana"], [1, 1, "Rashid"]]}]}, {"k": "col", "op": "+", "rows": ["5.62", "3.25"], "ans": "?"}]],
-    ["So work out both. Write the 2 answers in km.", {"k": "eq", "rows": ["5.62 − 3.25 = ? km", "5.62 + 3.25 = ? km"]}]
-   ]
-  }
+  "answer": "6.2 − 3.8 = 2.4 · 8.3 − 2.6 = 5.7. Also 6.3 − 2.8 = 3.5 and 8.2 − 3.6 = 4.6.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["6.? − 3.? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["6.? − 3.? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["6.2 − 3.8 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["6.2 − 3.8 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["6.2 − 3.8 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["6.2 − 3.8 = 2.4", "8.3 − 2.6 = 5.7"]}]]}
  },
  "wedo-1": {
   "goal": "We decide: is Dalal right?",
@@ -474,5 +462,22 @@
     ["So circle Yes or No. Use the decimal points to explain why.", [{"k": "own", "marks": [["line", 288, 70, 288, 315, "r"]], "h": 230}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "7 − 2 = 5, but the answer has 4 ones.",
+   "So 1 one was exchanged for 10 tenths.",
+   "10 and 1 is 11 tenths. 11 − 4 = 7 tenths.",
+   "So 7.15 − 2.45 = 4.70."
+  ],
+  "why": "1 one is 10 tenths.",
+  "say": [
+   "7 − 2 = 5,",
+   "but the answer has 4 ones.",
+   "7.15 − 2.45 = 4.70"
+  ],
+  "answer": "7.15 − 2.45 = 4.70 · 7.25 − 2.55 = 4.70 · 7.65 − 2.95 = 4.70. The second digit is 3 more. There are 7 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["7.?5 − 2.45 = 4.70"]}]], "write": [{"k": "eq", "rows": ["7.?5 − 2.45 = 4.70"]}, {"k": "eq", "rows": ["7.15 − 2.45 = 4.70"]}, {"k": "eq", "rows": ["7.15 − 2.45 = 4.70"]}, {"k": "eq", "rows": ["7.15 − 2.45 = 4.70", "7.25 − 2.55 = 4.70", "7.65 − 2.95 = 4.70"]}]}
  }
 }

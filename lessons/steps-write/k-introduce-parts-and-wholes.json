@@ -520,36 +520,22 @@
   "fill": ["9"]
  },
  "youdo-6": {
-  "goal": "We find: the 2 parts and the whole.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "6 balls are in the hoop. 6 is a part.",
-   "0 balls are out. 0 is a part.",
-   "Both hoops together make the whole.",
-   "So 6 + 0 = 6. The whole is 6."
+   "Draw 2 dots in one part.",
+   "Draw 4 dots in the other part.",
+   "Count all: 6.",
+   "So the whole is 6."
   ],
-  "why": "0 can be a part. An empty hoop has 0.",
+  "why": "The whole is both parts together.",
   "say": [
-   "One part is 6.",
-   "The other part is 0.",
-   "The whole is 6."
+   "Draw 2 dots.",
+   "Pick the other part.",
+   "2 is a part.",
+   "4 is a part."
   ],
-  "answer": "6 is a part. 0 is a part. The whole is 6.",
-  "pic": {
-   "fp": "2delgb",
-   "make": [
-    ["Put down 2 hoops: in the hoop and out.", {"k": "own", "crop": [0, -4, 318, 130], "marks": [["fill", 38, 18, 92, 60, "w"]]}],
-    ["Throw 6 balls. All 6 go in the hoop.", {"k": "own", "crop": [0, -4, 318, 130]}],
-    ["Look at the balls that are out. How many?", {"k": "own", "crop": [0, -4, 318, 130], "marks": [["path", "M177.2596,48.5424 a56.6328,37.7552 0 1,0 113.2656,0 a56.6328,37.7552 0 1,0 -113.2656,0", "b"], ["t", 233.8924, 48.5424, "?", "b", 34]]}]
-   ],
-   "see": [
-    ["Look at the picture: in the hoop and out.", {"k": "own"}],
-    ["Count the balls in the hoop. This is one part.", {"k": "own", "crop": [0, -4, 318, 130], "marks": [["t", 50.510000000000005, 31.6874, "1", "w", 16], ["t", 84.22, 31.6874, "2", "w", 16], ["t", 117.93, 31.6874, "3", "w", 16], ["t", 50.510000000000005, 65.3974, "4", "w", 16], ["t", 84.22, 65.3974, "5", "w", 16], ["t", 117.93, 65.3974, "6", "w", 16]]}],
-    ["Look at out. It is empty: 0. This is a part too.", {"k": "own", "crop": [0, -4, 318, 130], "marks": [["t", 50.510000000000005, 31.6874, "1", "w", 16], ["t", 84.22, 31.6874, "2", "w", 16], ["t", 117.93, 31.6874, "3", "w", 16], ["t", 50.510000000000005, 65.3974, "4", "w", 16], ["t", 84.22, 65.3974, "5", "w", 16], ["t", 117.93, 65.3974, "6", "w", 16], ["path", "M177.2596,48.5424 a56.6328,37.7552 0 1,0 113.2656,0 a56.6328,37.7552 0 1,0 -113.2656,0", "b"], ["t", 233.8924, 48.5424, "0", "b", 34]]}],
-    ["Count all the balls, in and out.", {"k": "own", "crop": [0, -4, 318, 130], "marks": [["t", 50.510000000000005, 31.6874, "1", "w", 16], ["t", 84.22, 31.6874, "2", "w", 16], ["t", 117.93, 31.6874, "3", "w", 16], ["t", 50.510000000000005, 65.3974, "4", "w", 16], ["t", 84.22, 65.3974, "5", "w", 16], ["t", 117.93, 65.3974, "?", "w", 16], ["t", 233.8924, 48.5424, "0", "b", 34]]}],
-    ["So write the 2 parts and the whole.", {"k": "own", "marks": [["t", 56.5, 181, "?", "b", 36], ["t", 261.5, 181, "?", "b", 36], ["t", 211.5, 277, "?", "b", 36]]}]
-   ]
-  },
-  "fill": ["6", "0", "6"]
+  "answer": "2 is a part. 4 is a part. The whole is 6. The other part can be 0 to 8.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 is a part. ? is a part. The whole is ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2 is a part. ? is a part. The whole is ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["2 is a part. 4 is a part. The whole is ?."]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M112.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M164.28 93a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "r"], ["paint", "M412.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M464.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M516.28 67a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"], ["paint", "M412.28 119a18.72 18.72 0 1 0 37.44 0a18.72 18.72 0 1 0 -37.44 0z", "y"]]}, {"k": "eq", "rows": ["2 is a part. 4 is a part. The whole is 6."]}]]}
  },
  "exit-1": {
   "goal": "We decide: can 0 be a part?",

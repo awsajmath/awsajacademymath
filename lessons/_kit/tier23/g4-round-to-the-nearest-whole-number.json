@@ -26,6 +26,8 @@
   "a7c3d0b30b": "Say it first: halfway rounds up. Then round 95 to the nearest 10 (100), then 9.5.",
   "cd5c6667a3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "8fe07c0084": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "ef91bfd18a": "Choice of 2: 4 or 5. Ask, is 4.6 before or after 4.5?"
+  "ef91bfd18a": "Choice of 2: 4 or 5. Ask, is 4.6 before or after 4.5?",
+  "0ca000119d": "Give the first number. The student finds the rest, then tries a different first number.",
+  "6938aedbd5": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

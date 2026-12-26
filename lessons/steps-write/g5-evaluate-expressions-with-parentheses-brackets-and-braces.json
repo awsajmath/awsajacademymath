@@ -353,24 +353,21 @@
   "makePics": [{"k": "gk", "p": [["grid", 5, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "g"], [3, 0, "g"], [4, 0, "g"]]}], ["t", "2 cubes and 3 cubes", "k", 30]]}, {"k": "grp", "n": 4, "each": 5, "as": "cube"}, {"k": "arr", "r": 5, "c": 10, "as": "cube", "xo": 20}, {"k": "grp", "n": 3, "each": 10, "as": "cube", "ring": [0]}, [{"k": "grp", "n": 1, "each": 10, "as": "cube", "ring": [0]}, {"k": "eq", "rows": ["? cubes"]}]]
  },
  "youdo-6": {
-  "goal": "We find: {[(3 + 5) × 2] − 6} × 5.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Work out 3 + 5 first. It is inside the ( ): 8.",
-   "Then the [ ]: 8 × 2 = 16.",
-   "Then the { }: 16 − 6 = 10.",
-   "Then multiply 10 by 5.",
-   "So 10 × 5 = 50. ( ) = 8, [ ] = 16, { } = 10, and the answer is 50."
+   "14 − 4 = 10, so the [ ] must make 14.",
+   "7 × 2 = 14, so the ( ) must make 7.",
+   "3 + 4 = 7.",
+   "So 3 and 4 work."
   ],
-  "why": "We keep the braces until there is one number inside. Then we multiply.",
+  "why": "We can undo each layer, from the outside in.",
   "say": [
-   "Parentheses, then brackets, then braces.",
-   "8, then 16, then 10.",
-   "10 × 5 = 50."
+   "Work backward from 10.",
+   "( 3 + 4 ) × 2 − 4",
+   "= 10"
   ],
-  "answer": "( ) = 8; [ ] = 16; { } = 10; Answer 50.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
-  "keep": [[{"k": "gk", "p": [["t", "{[(3 + 5) × 2] − 6} × 5", "k", 34], ["t", "3 + 5 = 8", "r", 34]]}, {"k": "tab", "rows": [["8", "?", "?", "?"]], "head": ["( )", "[ ]", "{ }", "Answer"]}], [{"k": "gk", "p": [["t", "{[(3 + 5) × 2] − 6} × 5", "k", 34], ["t", "8 × 2 = 16", "r", 34]]}, {"k": "tab", "rows": [["8", "16", "?", "?"]], "head": ["( )", "[ ]", "{ }", "Answer"]}], [{"k": "gk", "p": [["t", "{[(3 + 5) × 2] − 6} × 5", "k", 34], ["t", "16 − 6 = 10", "r", 34]]}, {"k": "tab", "rows": [["8", "16", "10", "?"]], "head": ["( )", "[ ]", "{ }", "Answer"]}], [{"k": "gk", "p": [["t", "{[(3 + 5) × 2] − 6} × 5", "k", 34], ["t", "10 × 5 = ?", "r", 34]]}, {"k": "tab", "rows": [["8", "16", "10", "?"]], "head": ["( )", "[ ]", "{ }", "Answer"]}], [{"k": "gk", "p": [["t", "{[(3 + 5) × 2] − 6} × 5", "k", 34], ["t", "10 × 5 = 50", "r", 34]]}, {"k": "tab", "rows": [["8", "16", "10", "50"]], "head": ["( )", "[ ]", "{ }", "Answer"]}]],
-  "makePics": [{"k": "gk", "p": [["grid", 8, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "g"], [4, 0, "g"], [5, 0, "g"], [6, 0, "g"], [7, 0, "g"]]}], ["t", "3 cubes and 5 cubes", "k", 30]]}, {"k": "grp", "n": 2, "each": 8, "as": "cube"}, {"k": "arr", "r": 2, "c": 8, "as": "cube", "xo": 6}, {"k": "grp", "n": 5, "each": 10, "as": "cube"}, [{"k": "grp", "n": 5, "each": 10, "as": "cube"}, {"k": "eq", "rows": ["? cubes"]}]]
+  "answer": "( 3 + 4 ) × 2 − 4 = 10 · ( 5 + 2 ) × 2 − 4 = 10 · ( 6 + 1 ) × 2 − 4 = 10. The 2 numbers add to 7. 0 and 7 also work.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": [" ( ? + 4 ) × 2 − 4 = 10"]}]], "write": [{"k": "eq", "rows": [" ( ? + 4 ) × 2 − 4 = 10"]}, {"k": "eq", "rows": [" ( ? + 4 ) × 2 − 4 = 10"]}, {"k": "eq", "rows": [" ( 3 + 4 ) × 2 − 4 = 10"]}, {"k": "eq", "rows": [" ( 3 + 4 ) × 2 − 4 = 10", " ( 5 + 2 ) × 2 − 4 = 10", " ( 6 + 1 ) × 2 − 4 = 10"]}]}
  },
  "wedo-3": {
   "goal": "We decide: is 3 × [2 + (8 − 6)] equal to 8?",
@@ -447,43 +444,20 @@
   "mid": {"1": ["12", null, null, null]}
  },
  "youdo-7": {
-  "goal": "We find: where the ( ) and [ ] go to make 12.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "2 × 6 = 12. The other numbers must make 6.",
-   "3 + 4 = 7 and 7 − 1 = 6. This part must come first.",
-   "Put ( ) round 3 + 4. Put [ ] round all of 3 + 4 − 1.",
-   "So 2 × [(3 + 4) − 1] = 2 × [7 − 1] = 2 × 6 = 12."
+   "Put ( ) around 8 − 2.",
+   "8 − 2 = 6.",
+   "3 × 6 = 18, then 18 + 4 = 22.",
+   "So 3 × (8 − 2) + 4 = 22."
   ],
-  "why": "The parentheses make us do 3 + 4 − 1 before we multiply by 2.",
+  "why": "The ( ) change what we do first.",
   "say": [
-   "2 times 6 is 12.",
-   "3 plus 4 minus 1 is 6.",
-   "Parentheses go around this part."
+   "Work out the ( ) first.",
+   "3 × (8 − 2) + 4",
+   "= 22"
   ],
-  "answer": "2 × [(3 + 4) − 1] = 12.",
-  "pic": {
-   "fp": "tuoofa",
-   "make": [
-    ["Put the cards on the table in this order. We want the answer 12.", {"k": "cards", "items": ["2", "×", "3", "+", "4", "−", "1", "=", "12"], "w": 9}],
-    ["Take 12 counters. Make 2 equal rows. How many counters are in each row?", {"k": "arr", "r": 2, "c": 6, "as": "dot", "on": 0, "side": "2 ×", "top": "?"}],
-    ["Now use the other cards: 3 + 4 − 1. Put 3 counters, then 4 more. Take 1 away.", {"k": "arr", "r": 1, "c": 7, "as": "dot", "cuts": [3], "xo": 1}]
-   ],
-   "see": [
-    ["With no ( ), we multiply first: 2 × 3 = ?", [{"k": "own", "marks": [["path", "M5,10 H113 V62 H5 Z", "r"]], "h": 80}, {"k": "eq", "rows": ["2 × 3 = ?"]}]],
-    ["2 × 3 = 6. Then add 4 and take away 1: 6 + 4 − 1 = ?", [{"k": "own", "marks": [["path", "M5,10 H113 V62 H5 Z", "r"]], "h": 80}, {"k": "eq", "rows": ["2 × 3 = 6", "6 + 4 − 1 = ?"]}]],
-    ["6 + 4 − 1 = 9. We want 12. This is not 12!", [{"k": "own", "marks": [["path", "M5,10 H113 V62 H5 Z", "r"]], "h": 80}, {"k": "eq", "rows": ["2 × 3 = 6", "6 + 4 − 1 = 9"]}]],
-    ["We need 12. 2 times what number makes 12? Cut a bar of 12 into 2 parts.", [{"k": "own", "marks": [], "h": 80}, {"k": "bar", "rows": [{"top": "12", "n": [2, 6, "?"]}]}]],
-    ["Look at the other numbers: 3 + 4 − 1. Where do you land?", [{"k": "own", "marks": [["path", "M77,10 H262 V62 H77 Z", "y"]], "h": 80}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "jumps": [[0, 3, "3"], [3, 7, "+ 4"], [7, 6, "− 1", "b"]], "ask": [6]}]],
-    ["Do this part first, then × 2. ( ) and [ ] tell us what to do first.", [{"k": "own", "marks": [["path", "M77,10 H262 V62 H77 Z", "y"]], "h": 80}, {"k": "cards", "items": ["(  )", "[  ]"]}]],
-    ["So draw [ ] with ( ) inside it. Then work it out to check that you get 12.", [{"k": "own", "marks": [], "h": 80}, {"k": "cards", "items": ["(  )", "[  ]"]}]]
-   ],
-   "write": [
-    [{"k": "own", "marks": [], "h": 80}, {"k": "bar", "rows": [{"top": "12", "n": [2, 6, "6"]}]}],
-    [{"k": "own", "marks": [["path", "M77,10 H262 V62 H77 Z", "y"]], "h": 80}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "jumps": [[0, 3, "3"], [3, 7, "+ 4"], [7, 6, "− 1", "b"]], "pts": [[6, "6", "b"]]}],
-    [{"k": "own", "marks": [], "h": 80}, {"k": "cards", "items": ["2 × [(3 + 4) − 1] = ?"], "w": 1}],
-    [{"k": "cards", "items": ["2 × [(3 + 4) − 1] = 12"], "w": 1, "now": [0]}, {"k": "tab", "rows": [["2 × [7 − 1]"], ["2 × 6"], ["12"]]}]
-   ]
-  },
-  "note": "2 × (3 + 4 − 1) = 12 is also right, but the card asks for ( ) and [ ]."
+  "answer": "3 × (8 − 2) + 4 = 22 · 3 × (8 − 2 + 4) = 30 · 3 × 8 − (2 + 4) = 18. (3 × 8) − 2 + 4 = 26 also works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = ?"]}]], "write": [{"k": "eq", "rows": ["? = ?"]}, {"k": "eq", "rows": ["? = ?"]}, {"k": "eq", "rows": ["? = 22"]}, {"k": "eq", "rows": ["3 × (8 − 2) + 4 = 22", "3 × (8 − 2 + 4) = 30", "3 × 8 − (2 + 4) = 18"]}]}
  }
 }

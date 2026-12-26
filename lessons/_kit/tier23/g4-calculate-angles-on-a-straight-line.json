@@ -27,6 +27,8 @@
   "e2d92ce147": "Pattern first: count in 36s: 36, 72, 108, 144, 180. Count the jumps.",
   "bfa65f2461": "Point: student points to and counts each angle on the line. Then 180 − 90 − 30.",
   "ef5d4e8318": "Give the first step: 75 + 25 = 100 is written. Student counts on from 100 to 180.",
-  "7e2b75c738": "Give the first step: 135 + 5 = 140 is written. Student counts on from 140 to 180."
+  "7e2b75c738": "Give the first step: 135 + 5 = 140 is written. Student counts on from 140 to 180.",
+  "f2e199a86f": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "f3a588d1bf": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

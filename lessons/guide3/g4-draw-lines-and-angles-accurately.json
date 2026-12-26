@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Draw the 6 cm line first, then put the protractor at its right end.",
-   "ask": "Where does the center of the protractor go?",
+   "say": "Mark the number on the scale that starts at 0.",
+   "ask": "What is 30 more than your first angle?",
    "look_for": {
-    "right": "a 6 cm line, a 50° angle, a 4 cm arm",
-    "mistake": "Draws 130°: reads the wrong scale at the right end of the line."
+    "right": "Angle A = 50° Angle B = 80°. Check both angles with a protractor.",
+    "mistake": "Reads the wrong scale, so 50° looks like 130°."
    }
   },
   {
@@ -186,7 +186,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: An acute angle of 60° · 2: A right angle (90°) · 3: acute · 4: An acute angle of 65° (check within 2°) · 5: An obtuse angle of 145° · 6: A 6 cm line, a 50° angle at its right end, a 4 cm arm",
+    "right": "1: An acute angle of 60° · 2: A right angle (90°) · 3: acute · 4: An acute angle of 65° (check within 2°) · 5: An obtuse angle of 145° · 6: Angle A = 50° Angle B = 80°. Check both angles with a protractor.",
     "mistake": "Draws 120° for 60°: reads the wrong scale on the protractor."
    }
   },
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Turn the paper to draw each angle.",
-   "ask": "Is a turned 55° angle still 55°?",
+   "say": "Put the center of the protractor on the end.",
+   "ask": "Which end are you measuring from?",
    "look_for": {
-    "right": "3 acute angles of 55° in different positions (turn the paper to draw each)",
-    "mistake": "Thinks a turned angle is a different size."
+    "right": "50° and 70°. Any 2 acute angles work. Check with a protractor.",
+    "mistake": "Draws an angle bigger than 90°."
    }
   }
  ]

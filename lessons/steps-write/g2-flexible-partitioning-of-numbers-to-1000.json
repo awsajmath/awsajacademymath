@@ -453,5 +453,21 @@
    ]
   },
   "fill": ["27"]
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Start with 2 hundreds, 3 tens, 4 ones. That is 9 counters.",
+   "Exchange 1 hundred for 10 tens.",
+   "Now I have 1 hundred, 13 tens, 4 ones.",
+   "So 1 + 13 + 4 = 18 counters."
+  ],
+  "why": "1 hundred is the same as 10 tens.",
+  "say": [
+   "Exchange 1 counter for 10 counters.",
+   "hundreds: 1 tens: 13 ones: 4"
+  ],
+  "answer": "Hundreds: 1 tens: 13 ones: 4 · hundreds: 2 tens: 2 ones: 14. These are the only 2 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["hundreds: ? tens: ? ones: 4"]}]], "write": [{"k": "eq", "rows": ["hundreds: ? tens: ? ones: 4"]}, {"k": "eq", "rows": ["hundreds: 1 tens: ? ones: 4"]}, {"k": "eq", "rows": ["hundreds: 1 tens: 13 ones: 4"]}, {"k": "eq", "rows": ["hundreds: 1 tens: 13 ones: 4", "hundreds: 2 tens: 2 ones: 14"]}]}
  }
 }

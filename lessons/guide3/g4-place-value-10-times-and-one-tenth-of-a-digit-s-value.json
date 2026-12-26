@@ -165,15 +165,24 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "How many times 60 is 600?",
+   "say": "1 place to the left is worth 10 times as much.",
+   "ask": "What is the 4 worth in each number?",
    "look_for": {
-    "right": "1: 10 (600 = 10 × 60) · 2: 10 (8,000 = 10 × 800) · 3: 10 (70 = 10 × 7)",
-    "mistake": "Writes 100: counts 2 places."
+    "right": "The 4 in 2,418 is worth 10 times the 4 in 3,142 · The 4 in 4,175 is worth 10 times the 4 in 1,436. Check: the first 4 is 1 place to the left.",
+    "mistake": "Puts both 4s in the same place."
    }
   },
   {
    "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "How many times 60 is 600?",
+   "look_for": {
+    "right": "1: 10 (600 = 10 × 60) · 2: 10 (8,000 = 10 × 800) · 3: 10 (70 = 10 × 7) · 4: The 4 in 2,418 is worth 10 times the 4 in 3,142 · The 4 in 4,175 is worth 10 times the 4 in 1,436. Check: the first 4 is 1 place to the left.",
+    "mistake": "Writes 100: counts 2 places."
+   }
+  },
+  {
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "900 is how many times 90?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "10 times moves the 8 one place to the left.",
    "ask": "What is 10 times 80?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "One tenth moves the 9 one place to the right.",
    "ask": "What is one tenth of 900?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Read the column for each 6.",
    "ask": "What is each 6 worth?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "The 6 in 4,365 is worth 60.",
    "ask": "Which number has a 6 worth 600?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "The 4 in 8,240 is worth 40.",
    "ask": "Which number has a 4 worth 400?",
    "look_for": {
@@ -227,7 +236,7 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "Think how many 400s make 4,000.",
    "ask": "What is 4,000 ÷ 400?",
    "look_for": {
@@ -236,7 +245,7 @@
    }
   },
   {
-   "n": 27,
+   "n": 28,
    "say": "Each arrow moves the digit one place to the left.",
    "ask": "What goes in the 2 boxes?",
    "look_for": {
@@ -245,7 +254,7 @@
    }
   },
   {
-   "n": 28,
+   "n": 29,
    "say": "The 2 moves one place to the left.",
    "ask": "How many times 20 is 200?",
    "look_for": {
@@ -254,16 +263,16 @@
    }
   },
   {
-   "n": 29,
-   "say": "Read the column heads for each 7.",
-   "ask": "How many times 700 is 7,000?",
+   "n": 30,
+   "say": "Look for a number that is 10 times another.",
+   "ask": "What is 10 times 50?",
    "look_for": {
-    "right": "10",
-    "mistake": "Mixes up the places and writes 100."
+    "right": "5,000 ÷ 500 = 10 · 500 ÷ 50 = 10 · 50 ÷ 5 = 10. These are the only 3 ways.",
+    "mistake": "Writes 5,000 ÷ 50, but that is 100."
    }
   },
   {
-   "n": 30,
+   "n": 31,
    "say": "The 5 in 5,280 is worth 5,000, so look for a 5 worth 500.",
    "ask": "What is the 5 worth in each number?",
    "look_for": {
@@ -272,7 +281,7 @@
    }
   },
   {
-   "n": 31,
+   "n": 32,
    "say": "Look at the values, not the digits.",
    "ask": "Is Yousef right?",
    "look_for": {

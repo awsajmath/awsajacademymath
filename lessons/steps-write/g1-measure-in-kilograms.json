@@ -475,5 +475,22 @@
    ]
   },
   "fill": ["3"]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "The 2 masses make 12 kg.",
+   "Pick 4 kg for the cat.",
+   "12 is 4 and 8, so the dog is 8 kg.",
+   "So the dog is 8 kg and the cat is 4 kg."
+  ],
+  "why": "We add the 2 masses to find the mass in all.",
+  "say": [
+   "Heavier means more kilograms.",
+   "dog 8 kg + cat 4 kg",
+   "= 12 kg"
+  ],
+  "answer": "Dog 8 kg + cat 4 kg = 12 kg · dog 9 kg + cat 3 kg = 12 kg. The dog can be 7, 8, 9, 10 or 11 kg.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["dog ? kg + cat ? kg = 12 kg"]}]], "write": [{"k": "eq", "rows": ["dog ? kg + cat ? kg = 12 kg"]}, {"k": "eq", "rows": ["dog ? kg + cat 4 kg = 12 kg"]}, {"k": "eq", "rows": ["dog 8 kg + cat 4 kg = 12 kg"]}, {"k": "eq", "rows": ["dog 8 kg + cat 4 kg = 12 kg", "dog 9 kg + cat 3 kg = 12 kg"]}]}
  }
 }

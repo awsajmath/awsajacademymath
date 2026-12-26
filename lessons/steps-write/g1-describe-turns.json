@@ -385,36 +385,20 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: another turn that ends the same way.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "A quarter turn clockwise goes from 12 to 3.",
-   "Go the other way from 12. Stop at 9, then 6, then 3.",
-   "Count each stop as 1 quarter turn.",
-   "So it is a three-quarter turn counterclockwise."
+   "Start up. Turn a quarter turn clockwise.",
+   "The arrow points right.",
+   "Start up. Turn a quarter turn counterclockwise.",
+   "So the arrow can end right or left."
   ],
-  "why": "We can get to the same place both ways round the circle.",
+  "why": "Clockwise and counterclockwise go different ways.",
   "say": [
-   "Go the other way: 9, 6, 3.",
-   "That is 3 quarter turns.",
-   "Both turns end at 3."
+   "A quarter turn can go 2 ways.",
+   "The arrow can end right or left."
   ],
-  "answer": "A three-quarter turn counterclockwise ends the same way.",
-  "pic": {
-   "fp": "1e33m7p",
-   "make": [
-    ["Put a paper lollipop on a clock. Point it to 12.", {"k": "own", "marks": [["path", "M920 0A80 80 0 1 1 1080 0A80 80 0 1 1 920 0Z", "n"], ["line", 1000.0, -80.0, 1000.0, -72.0, "n"], ["t", 1000.0, -94.0, "12", "n", 18], ["line", 1080.0, -0.0, 1072.0, -0.0, "n"], ["t", 1094.0, -0.0, "3", "n", 18], ["line", 1000.0, 80.0, 1000.0, 72.0, "n"], ["t", 1000.0, 94.0, "6", "n", 18], ["line", 920.0, 0.0, 928.0, 0.0, "n"], ["t", 906.0, 0.0, "9", "n", 18], ["line", 1000, 0, 1000.0, -38.0, "r"], ["path", "M988.0 -50.0A12 12 0 1 1 1012.0 -50.0A12 12 0 1 1 988.0 -50.0Z", "r"], ["path", "M995.0 -50.0A5 5 0 1 1 1005.0 -50.0A5 5 0 1 1 995.0 -50.0Z", "r"]], "crop": [850, -108, 300, 216]}],
-    ["Turn it a quarter turn clockwise. It points to 3.", {"k": "own", "marks": [["path", "M920 0A80 80 0 1 1 1080 0A80 80 0 1 1 920 0Z", "n"], ["line", 1000.0, -80.0, 1000.0, -72.0, "n"], ["t", 1000.0, -94.0, "12", "n", 18], ["line", 1080.0, -0.0, 1072.0, -0.0, "n"], ["t", 1094.0, -0.0, "3", "n", 18], ["line", 1000.0, 80.0, 1000.0, 72.0, "n"], ["t", 1000.0, 94.0, "6", "n", 18], ["line", 920.0, 0.0, 928.0, 0.0, "n"], ["t", 906.0, 0.0, "9", "n", 18], ["line", 1000, 0, 1038.0, -0.0, "r"], ["path", "M1038.0 -0.0A12 12 0 1 1 1062.0 -0.0A12 12 0 1 1 1038.0 -0.0Z", "r"], ["path", "M1045.0 -0.0A5 5 0 1 1 1055.0 -0.0A5 5 0 1 1 1045.0 -0.0Z", "r"], ["path", "M1000.0 -66.0A66 66 0 0 1 1065.2 -10.3", "b"], ["arrow", 1063.8, -17.1, 1066.0, -0.0, "b"]], "crop": [850, -108, 300, 216]}],
-    ["Start again at 12. Go counterclockwise. 1 quarter turn stops at 9.", {"k": "own", "marks": [["path", "M920 0A80 80 0 1 1 1080 0A80 80 0 1 1 920 0Z", "n"], ["line", 1000.0, -80.0, 1000.0, -72.0, "n"], ["t", 1000.0, -94.0, "12", "n", 18], ["line", 1080.0, -0.0, 1072.0, -0.0, "n"], ["t", 1094.0, -0.0, "3", "n", 18], ["line", 1000.0, 80.0, 1000.0, 72.0, "n"], ["t", 1000.0, 94.0, "6", "n", 18], ["line", 920.0, 0.0, 928.0, 0.0, "n"], ["t", 906.0, 0.0, "9", "n", 18], ["line", 1000, 0, 962.0, 0.0, "r"], ["path", "M938.0 0.0A12 12 0 1 1 962.0 0.0A12 12 0 1 1 938.0 0.0Z", "r"], ["path", "M945.0 0.0A5 5 0 1 1 955.0 0.0A5 5 0 1 1 945.0 0.0Z", "r"], ["path", "M1000.0 -66.0A66 66 0 0 0 934.8 -10.3", "g"], ["arrow", 936.2, -17.1, 934.0, -0.0, "g"], ["t", 970.3, -29.7, "1", "g", 24]], "crop": [850, -108, 300, 216]}],
-    ["Keep turning the same way. Stop at 3. Count the quarters.", {"k": "own", "marks": [["path", "M920 0A80 80 0 1 1 1080 0A80 80 0 1 1 920 0Z", "n"], ["line", 1000.0, -80.0, 1000.0, -72.0, "n"], ["t", 1000.0, -94.0, "12", "n", 18], ["line", 1080.0, -0.0, 1072.0, -0.0, "n"], ["t", 1094.0, -0.0, "3", "n", 18], ["line", 1000.0, 80.0, 1000.0, 72.0, "n"], ["t", 1000.0, 94.0, "6", "n", 18], ["line", 920.0, 0.0, 928.0, 0.0, "n"], ["t", 906.0, 0.0, "9", "n", 18], ["line", 1000, 0, 1000.0, 38.0, "r"], ["path", "M988.0 50.0A12 12 0 1 1 1012.0 50.0A12 12 0 1 1 988.0 50.0Z", "r"], ["path", "M995.0 50.0A5 5 0 1 1 1005.0 50.0A5 5 0 1 1 995.0 50.0Z", "r"], ["path", "M1000.0 -66.0A66 66 0 0 0 934.8 -10.3", "g"], ["arrow", 936.2, -17.1, 934.0, -0.0, "g"], ["path", "M934.0 -0.0A66 66 0 0 0 989.7 65.2", "g"], ["arrow", 982.9, 63.8, 1000.0, 66.0, "g"], ["t", 970.3, -29.7, "1", "g", 24], ["t", 970.3, 29.7, "2", "g", 24], ["t", 1029.7, 29.7, "?", "o", 24]], "crop": [850, -108, 300, 216]}]
-   ],
-   "see": [
-    ["Look at Before and After. The lollipop points up, then right.", {"k": "own"}],
-    ["Up is 12. Right is 3. This is a quarter turn clockwise.", [{"k": "own", "h": 140}, {"k": "own", "marks": [["path", "M920 0A80 80 0 1 1 1080 0A80 80 0 1 1 920 0Z", "n"], ["line", 1000.0, -80.0, 1000.0, -72.0, "n"], ["t", 1000.0, -94.0, "12", "n", 18], ["line", 1080.0, -0.0, 1072.0, -0.0, "n"], ["t", 1094.0, -0.0, "3", "n", 18], ["line", 1000.0, 80.0, 1000.0, 72.0, "n"], ["t", 1000.0, 94.0, "6", "n", 18], ["line", 920.0, 0.0, 928.0, 0.0, "n"], ["t", 906.0, 0.0, "9", "n", 18], ["line", 1000, 0, 1000.0, -80.0, "n"], ["line", 1000, 0, 1080.0, -0.0, "n"], ["path", "M1000.0 -60.0A60 60 0 0 1 1059.3 -9.4", "r"], ["arrow", 1058.0, -15.5, 1060.0, -0.0, "r"]], "crop": [850, -108, 300, 216], "h": 250}]],
-    ["Start at 12 again. Go counterclockwise. 1 quarter stops at 9, not 3.", [{"k": "own", "marks": [["ring", 174, 28, 120, 80]], "h": 140}, {"k": "own", "marks": [["path", "M920 0A80 80 0 1 1 1080 0A80 80 0 1 1 920 0Z", "n"], ["line", 1000.0, -80.0, 1000.0, -72.0, "n"], ["t", 1000.0, -94.0, "12", "n", 18], ["line", 1080.0, -0.0, 1072.0, -0.0, "n"], ["t", 1094.0, -0.0, "3", "n", 18], ["line", 1000.0, 80.0, 1000.0, 72.0, "n"], ["t", 1000.0, 94.0, "6", "n", 18], ["line", 920.0, 0.0, 928.0, 0.0, "n"], ["t", 906.0, 0.0, "9", "n", 18], ["line", 1000, 0, 1000.0, -80.0, "n"], ["line", 1000, 0, 1080.0, -0.0, "n"], ["path", "M1000.0 -60.0A60 60 0 0 0 940.7 -9.4", "g"], ["arrow", 942.0, -15.5, 940.0, -0.0, "g"], ["t", 974.5, -25.5, "1", "g", 24]], "crop": [850, -108, 300, 216], "h": 250}]],
-    ["Keep going to 3. Count the quarters.", [{"k": "own", "marks": [["ring", 174, 28, 120, 80]], "h": 140}, {"k": "own", "marks": [["path", "M920 0A80 80 0 1 1 1080 0A80 80 0 1 1 920 0Z", "n"], ["line", 1000.0, -80.0, 1000.0, -72.0, "n"], ["t", 1000.0, -94.0, "12", "n", 18], ["line", 1080.0, -0.0, 1072.0, -0.0, "n"], ["t", 1094.0, -0.0, "3", "n", 18], ["line", 1000.0, 80.0, 1000.0, 72.0, "n"], ["t", 1000.0, 94.0, "6", "n", 18], ["line", 920.0, 0.0, 928.0, 0.0, "n"], ["t", 906.0, 0.0, "9", "n", 18], ["line", 1000, 0, 1000.0, -80.0, "n"], ["line", 1000, 0, 1080.0, -0.0, "n"], ["line", 1000, 0, 1000.0, 80.0, "n"], ["line", 1000, 0, 920.0, 0.0, "n"], ["path", "M1000.0 -60.0A60 60 0 0 0 940.7 -9.4", "g"], ["arrow", 942.0, -15.5, 940.0, -0.0, "g"], ["t", 974.5, -25.5, "1", "g", 24], ["t", 967.5, 32.5, "?", "o", 24], ["t", 1032.5, 32.5, "?", "o", 24]], "crop": [850, -108, 300, 216], "h": 250}]],
-    ["So circle the turn that stops at 3.", [{"k": "own", "h": 190}, {"k": "cards", "items": ["three-quarter turn counterclockwise", "quarter turn counterclockwise"]}]]
-   ]
-  }
+  "answer": "The arrow can end right or left. It could point right or left. Never down.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M399.2 124L343.2 171.6L343.2 143.6L264.8 143.6L264.8 104.4L343.2 104.4L343.2 76.4z", "r"], ["paint", "M476.8 124L532.8 76.4L532.8 104.4L611.2 104.4L611.2 143.6L532.8 143.6L532.8 171.6z", "r"]]}]}
  },
  "exit-1": {
   "goal": "We decide: does a full turn end where it started?",
@@ -447,5 +431,22 @@
   "answer": "False. One faces right and one faces left.",
   "pic": {"fp": "z8kbdy", "make": [["Put 2 arrow cards on the table. They both point up.", {"k": "own", "marks": [["path", "M1090 12L1114.8 47.2L1098.8 47.2L1098.8 92L1081.2 92L1081.2 47.2L1065.2 47.2Z", "r"], ["t", 1090, 122, "card 1", "n", 20], ["path", "M1270 12L1294.8 47.2L1278.8 47.2L1278.8 92L1261.2 92L1261.2 47.2L1245.2 47.2Z", "b"], ["t", 1270, 122, "card 2", "n", 20]], "crop": [1000, -6, 360, 144]}], ["Turn card 1 a quarter turn clockwise. It points right.", {"k": "own", "marks": [["path", "M1130 52L1094.8 76.8L1094.8 60.8L1050 60.8L1050 43.2L1094.8 43.2L1094.8 27.2Z", "r"], ["t", 1090, 122, "card 1", "n", 20], ["path", "M1270 12L1294.8 47.2L1278.8 47.2L1278.8 92L1261.2 92L1261.2 47.2L1245.2 47.2Z", "b"], ["t", 1270, 122, "card 2", "n", 20]], "crop": [1000, -6, 360, 144]}], ["Turn card 2 a quarter turn counterclockwise. Where does it point?", {"k": "own", "marks": [["path", "M1130 52L1094.8 76.8L1094.8 60.8L1050 60.8L1050 43.2L1094.8 43.2L1094.8 27.2Z", "r"], ["t", 1090, 122, "card 1", "n", 20], ["t", 1270, 52, "?", "o", 48], ["t", 1270, 122, "card 2", "n", 20]], "crop": [1000, -6, 360, 144]}]], "see": [["Look at the 2 circles. Both turns start at the top.", {"k": "own", "marks": [["ring", 61, 5, 26, 24], ["ring", 251, 5, 26, 24]], "crop": [0, -14, 338, 190]}], ["Clockwise: go round 1 fourth of the circle. Where does it stop?", {"k": "own", "marks": [["path", "M74.0 6.0A64 64 0 0 1 137.2 60", "r"], ["arrow", 135.8, 53.4, 138.0, 70.0, "r"]], "crop": [0, -14, 338, 190]}], ["Counterclockwise: go the other way from the top. Finish the quarter turn.", {"k": "own", "marks": [["path", "M74.0 6.0A64 64 0 0 1 137.2 60", "r"], ["arrow", 135.8, 53.4, 138.0, 70.0, "r"], ["path", "M264.0 6.0A64 64 0 0 0 218.7 24.7", "b"], ["arrow", 222.5, 21.1, 212.5, 32.1, "b"]], "crop": [0, -14, 338, 190]}], ["So do both turns stop at the same place? Circle True or False.", [{"k": "own", "marks": [["path", "M74.0 6.0A64 64 0 0 1 137.2 60", "r"], ["arrow", 135.8, 53.4, 138.0, 70.0, "r"], ["path", "M264.0 6.0A64 64 0 0 0 218.7 24.7", "b"], ["arrow", 222.5, 21.1, 212.5, 32.1, "b"]], "crop": [0, -14, 338, 190], "h": 230}, {"k": "cards", "items": ["True", "False"]}]]], "write": [{"k": "own", "marks": [["path", "M74.0 6.0A64 64 0 0 1 137.2 60", "r"], ["arrow", 135.8, 53.4, 138.0, 70.0, "r"]], "crop": [0, -14, 338, 190]}, {"k": "own", "marks": [["path", "M74.0 6.0A64 64 0 0 1 137.2 60", "r"], ["arrow", 135.8, 53.4, 138.0, 70.0, "r"], ["path", "M264.0 6.0A64 64 0 0 0 218.7 24.7", "b"], ["arrow", 222.5, 21.1, 212.5, 32.1, "b"]], "crop": [0, -14, 338, 190]}, {"k": "own", "marks": [["path", "M74.0 6.0A64 64 0 0 1 137.2 60", "r"], ["arrow", 135.8, 53.4, 138.0, 70.0, "r"], ["path", "M264.0 6.0A64 64 0 0 0 200.8 60", "b"], ["arrow", 202.2, 53.4, 200.0, 70.0, "b"]], "crop": [0, -14, 338, 190]}, [{"k": "own", "marks": [["path", "M74.0 6.0A64 64 0 0 1 137.2 60", "r"], ["arrow", 135.8, 53.4, 138.0, 70.0, "r"], ["path", "M264.0 6.0A64 64 0 0 0 200.8 60", "b"], ["arrow", 202.2, 53.4, 200.0, 70.0, "b"]], "crop": [0, -14, 338, 190], "h": 190}, {"k": "cards", "items": ["True", "False"]}]], "first": true},
   "ask": "True or false? A quarter turn clockwise ends the same as a quarter turn counterclockwise. Explain. {True|*False} // I know because [one faces right and one faces left]."
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Start with the arrow up.",
+   "Do a half turn. It points down.",
+   "Do 1 more half turn. It points up.",
+   "So 2 half turns end where they started."
+  ],
+  "why": "2 half turns make a full turn.",
+  "say": [
+   "Use a pencil.",
+   "Turn it 2 times.",
+   "half turn, then half turn"
+  ],
+  "answer": "Half turn, then half turn · quarter turn clockwise, then quarter turn counterclockwise. 2 full turns also work. Turn a pencil to check.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, then ?"]}]], "write": [{"k": "eq", "rows": ["?, then ?"]}, {"k": "eq", "rows": ["half turn, then half turn"]}, {"k": "eq", "rows": ["half turn, then half turn"]}, {"k": "eq", "rows": ["half turn, then half turn", "quarter turn clockwise, then quarter turn counterclockwise"]}]}
  }
 }

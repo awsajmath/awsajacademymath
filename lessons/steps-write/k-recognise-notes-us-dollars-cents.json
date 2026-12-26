@@ -666,5 +666,39 @@
   "fill": [
    "3"
   ]
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick cards 5 and 10.",
+   "10 is greater than 5.",
+   "Write 10 first.",
+   "So QR 10 is worth more than QR 5."
+  ],
+  "why": "A greater number on a note means it is worth more.",
+  "say": [
+   "Put the greater number first.",
+   "QR 10",
+   "is worth more than QR 5."
+  ],
+  "answer": "QR 10 is worth more than QR 5 · QR 50 is worth more than QR 10 · QR 5 is worth more than QR 1. There are 6 ways. The first number is greater.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["QR 10 is worth more than QR 5.", "QR 50 is worth more than QR 10.", "QR 5 is worth more than QR 1."]}]]}
+ },
+ "youdo-10": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 3 QR 1 notes.",
+   "Count them: 1, 2, 3 riyals.",
+   "3 is less than 5.",
+   "So 3 QR 1 notes are worth less than QR 5."
+  ],
+  "why": "More notes can still be worth less.",
+  "say": [
+   "Count your notes.",
+   "Stop before 5.",
+   "I drew 3 QR 1 notes."
+  ],
+  "answer": "I drew 3 QR 1 notes. 1, 2, 3 or 4 notes are right.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M122 28h176v88h-176z", "g"], ["t", 210, 72, "QR 1", "k", 42], ["path", "M342 28h176v88h-176z", "g"], ["t", 430, 72, "QR 1", "k", 42], ["path", "M232 134h176v88h-176z", "g"], ["t", 320, 178, "QR 1", "k", 42]]}, {"k": "eq", "rows": ["I drew 3 QR 1 notes."]}]]}
  }
 }

@@ -496,7 +496,7 @@
 @media print{#ppbar{display:none}body{background:#fff}}
 </style></head><body class="${esc(bodyClass)}"><div id="ppbar"><button onclick="print()">${LU('printer').replace('class="lu"', 'class="lu" width="20" height="20" style="vertical-align:-4px;margin-right:6px"')}Print / Save as PDF</button><span><b>${esc(head)}</b> · ${esc(parts)}</span>${notes.length ? '<small>' + esc(notes.join(' ')) + '</small>' : ''}</div>
 ${main}${tw}</body></html>`;
-    try { w.document.open(); w.document.write(html); w.document.close(); fitPages(w.document).catch(() => {}); }
+    try { w.document.open(); w.document.write(html); w.document.close(); window.AwsajDocFb && window.AwsajDocFb(w); fitPages(w.document).catch(() => {}); }
     catch (e) { toast('The print document could not open: ' + e.message); }
   }
   // a PDF prints through a hidden frame (Chrome and Edge print the PDF itself); if that is blocked, it opens in a new tab
@@ -948,7 +948,7 @@ ${body || '<p class="none">No teacher wording for this part yet.</p>'}`;
   window.addEventListener('keydown', e => {
     const t = e.target; if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
     if ($('fbm') && $('fbm').classList.contains('open')) return;
-    if (POP) return;                                 // home/printpop.js has the Escape key
+    if (POP || document.querySelector('.ah')) return;   // home/printpop.js has the Escape key; Help (home/help.js) is over the page
     if (e.key === 'Escape' && (tocBox.classList.contains('open') || printBox.classList.contains('open'))) { e.stopImmediatePropagation(); e.preventDefault(); closeAll(); return; }
     if (e.ctrlKey || e.metaKey || e.altKey) return;
     if (e.key === 'c' || e.key === 'C') { e.preventDefault(); e.stopImmediatePropagation(); toggle('toc'); }

@@ -27,6 +27,8 @@
   "2c389c7c7a": "6s are *double* the 3s, / not half. | Double 24 is [48]. / So 6 × 8 = [48].",
   "f0e1469fec": "3 × 3 = 9. / I *double*, then *triple*. | 3 × 6 = [18]. / 3 × 9 = [27].",
   "b39e11f637": "*Divide undoes multiply*. / [4] × 6 = 24. / [5] × 9 = 45. | 24 ÷ 6 = [4]. / 45 ÷ 9 = [5].",
-  "c3d5af7fda": "I *split* 9 into 6 and 3. / 24 and 12 make [36]. / 9 × 4 = [36]. | How many 9s make 36? / 36 *divided by* 9 is [4]."
+  "c3d5af7fda": "I *split* 9 into 6 and 3. / 24 and 12 make [36]. / 9 × 4 = [36]. | How many 9s make 36? / 36 *divided by* 9 is [4].",
+  "0d90a1b936": "8 groups of 3 is 24. / 4 groups of 6 is 24. | [8] × 3 = [4] × 6",
+  "056d64fc31": "5 groups of 3 is 15, / so 15 ÷ 3 = 5. | [15] ÷ [3] = 5"
  }
 }

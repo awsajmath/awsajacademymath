@@ -16,10 +16,11 @@
   {"n": 14, "say": "Joud is 4.", "ask": "Which cake has 4 candles?", "look_for": {"right": "The cake on the right (4 candles).", "mistake": "Picks the cake with 5 candles."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "How many camels did you touch?", "look_for": {"right": "4", "mistake": "Counts one camel 2 times."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "How many dates did you touch?", "look_for": {"right": "4", "mistake": "Counts one date 2 times."}},
-  {"n": 17, "say": "Let's check our answers.", "ask": "How many dates?", "look_for": {"right": "1: 4 · 2: 4", "mistake": "Circles 3: misses the last date."}},
-  {"n": 18, "say": "Count the counters and show it on your fingers.", "ask": "How many counters?", "look_for": {"right": "5: the five frame is full. Then 5 fingers.", "mistake": "Circles 6: counts a counter twice."}},
-  {"n": 19, "say": "Touch and count the shells.", "ask": "How many shells?", "look_for": {"right": "5 (the 5 circled).", "mistake": "Says 4: misses one shell."}},
-  {"n": 20, "say": "Draw 5 candles on the cake.", "ask": "How many candles?", "look_for": {"right": "5 candles drawn on the cake.", "mistake": "Draws 6 candles: does not stop at 5."}},
-  {"n": 21, "say": "Color 4 boxes and leave 1 gap.", "ask": "How many boxes are white?", "look_for": {"right": "4 boxes colored, 1 box left white.", "mistake": "Colors all 5 boxes."}},
-  {"n": 22, "say": "Draw 4 dots a new way.", "ask": "How else can 4 dots look?", "look_for": {"right": "4 dots in a new way, not a line.", "mistake": "Copies the line again."}}
+  {"n": 17, "say": "Use 5 shells in all.", "ask": "How many are in each group?", "look_for": {"right": "5 is 2 and 3. 4 and 1 also works.", "mistake": "Draws 5 shells in each group."}},
+  {"n": 18, "say": "Let's check our answers.", "ask": "How many dates?", "look_for": {"right": "1: 4 · 2: 4 · 3: 5 is 2 and 3. 4 and 1 also works.", "mistake": "Circles 3: misses the last date."}},
+  {"n": 19, "say": "Count the counters and show it on your fingers.", "ask": "How many counters?", "look_for": {"right": "5: the five frame is full. Then 5 fingers.", "mistake": "Circles 6: counts a counter twice."}},
+  {"n": 20, "say": "Touch and count the shells.", "ask": "How many shells?", "look_for": {"right": "5 (the 5 circled).", "mistake": "Says 4: misses one shell."}},
+  {"n": 21, "say": "Draw 5 candles on the cake.", "ask": "How many candles?", "look_for": {"right": "5 candles drawn on the cake.", "mistake": "Draws 6 candles: does not stop at 5."}},
+  {"n": 22, "say": "Color 4 boxes and leave 1 gap.", "ask": "How many boxes are white?", "look_for": {"right": "4 boxes colored, 1 box left white.", "mistake": "Colors all 5 boxes."}},
+  {"n": 23, "say": "Draw 4 dots a new way.", "ask": "How else can 4 dots look?", "look_for": {"right": "4 dots in a new way, not a line.", "mistake": "Copies the line again."}}
  ]}

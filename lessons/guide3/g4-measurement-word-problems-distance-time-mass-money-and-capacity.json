@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Share 12 pounds into 6 equal parts, then change pounds to ounces.",
-   "ask": "How many pounds and ounces does 1 book weigh?",
+   "say": "1 L is 1,000 mL.",
+   "ask": "How many mL are in 1 L?",
    "look_for": {
-    "right": "2 pounds · 32 ounces",
-    "mistake": "Writes 72 pounds: multiplies 12 × 6 instead of sharing 12 into 6."
+    "right": "3 cups of 100 mL. 700 mL is left · 3 cups of 250 mL. 250 mL is left · 3 cups of 300 mL. 100 mL is left. Each cup must be less than 334 mL.",
+    "mistake": "Pours more than 1,000 mL."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 50 km · 2: 600 g · 3: 35 minutes (20 + 15) · 4: 2 pounds · 32 ounces (12 ÷ 6 = 2, 2 × 16 = 32)",
+    "right": "1: 50 km · 2: 600 g · 3: 35 minutes (20 + 15) · 4: 3 cups of 100 mL. 700 mL is left · 3 cups of 250 mL. 250 mL is left · 3 cups of 300 mL. 100 mL is left. Each cup must be less than 334 mL.",
     "mistake": "2: Writes 75 minutes: subtracts 1140 from 1215 as if 1 hour is 100 minutes."
    }
   },
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Find the cost first, then the change.",
-   "ask": "What are the cost and the change?",
+   "say": "Add the 2 prices. Then find the change.",
+   "ask": "How much must Omar spend to get less than QR 5?",
    "look_for": {
-    "right": "cost QR 13",
-    "mistake": "Stops at the cost and forgets the change."
+    "right": "QR 20 − QR 7.50 − QR 8.00 = QR 4.50 · QR 20 − QR 7.50 − QR 9.50 = QR 3 · QR 20 − QR 8.00 − QR 9.50 = QR 2.50. These are the only 3 ways. The pen costs too little.",
+    "mistake": "Finds the total, but not the change."
    }
   }
  ]

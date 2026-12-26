@@ -311,19 +311,21 @@
   "answer": "9 comes after 8."
  },
  "youdo-7": {
-  "goal": "We find: the numbers after three.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "three is the same as 3.",
-   "Start at 3. Count on.",
-   "4, 5, 6.",
-   "So we write 4, 5, 6."
+   "Write 8 in box 3.",
+   "Before 8 is 7. Before 7 is 6.",
+   "After 8 is 9.",
+   "So the track is 6, 7, 8, 9."
   ],
-  "why": "three means 3, and 4, 5, 6 come next.",
+  "why": "Each number is 1 more.",
   "say": [
-   "three is the same as 3.",
-   "3, 4, 5, 6."
+   "Put 8 in any box.",
+   "Then fill the track.",
+   "6, 7, 8, 9"
   ],
-  "answer": "We write 4, 5, 6."
+  "answer": "6, 7, 8, 9 · 5, 6, 7, 8. 7, 8, 9, 10 also works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, ?, 8, ?"]}]], "write": [{"k": "eq", "rows": ["?, ?, 8, ?"]}, {"k": "eq", "rows": ["6, 7, 8, ?"]}, {"k": "eq", "rows": ["6, 7, 8, 9"]}, {"k": "eq", "rows": ["6, 7, 8, 9", "5, 6, 7, 8"]}]}
  },
  "youdo-8": {
   "goal": "We find: where we end. Start at 7. Count on 3.",
@@ -545,5 +547,23 @@
   ],
   "answer": "The missing numbers are 5, 6, 7, 9, 10.",
   "pic": {"fp": "10szyas", "make": [["Lay number cards 3 to 10 in order. Turn 5 cards over.", {"k": "cards", "items": ["3", "4", "?", "?", "?", "8", "?", "?"], "w": 8}], ["Touch each card. Read the first 2: 3, 4.", {"k": "cards", "items": ["3", "4", "?", "?", "?", "8", "?", "?"], "w": 8, "now": [0, 1]}], ["Say 1 more each time. Say the 3 cards after 4.", {"k": "cards", "items": ["3", "4", "?", "?", "?", "8", "?", "?"], "w": 8, "now": [2, 3, 4]}], ["Read 8. Say the last 2 cards. Turn all the cards to check.", {"k": "cards", "items": ["3", "4", "?", "?", "?", "8", "?", "?"], "w": 8, "now": [6, 7]}]], "see": [["Read the numbers you see: 3, 4, 8.", {"k": "own", "marks": [["ring", 6, 6, 136, 62], ["ring", 356, 6, 66, 62]]}], ["Each step is 1 more. Start at 4. Say the 3 missing numbers.", {"k": "own", "crop": [0, -42, 568, 120], "marks": [["path", "M112,0 Q144.0,-26 175,-2 M167,-2.5 L175,-1.5 L173.5,-10", "g"], ["t", 144.0, -26, "1 more", "g", 16], ["path", "M182,0 Q214.0,-26 245,-2 M237,-2.5 L245,-1.5 L243.5,-10", "g"], ["t", 214.0, -26, "1 more", "g", 16], ["path", "M252,0 Q284.0,-26 315,-2 M307,-2.5 L315,-1.5 L313.5,-10", "g"], ["t", 284.0, -26, "1 more", "g", 16], ["path", "M322,0 Q354.0,-26 385,-2 M377,-2.5 L385,-1.5 L383.5,-10", "g"], ["t", 354.0, -26, "1 more", "g", 16], ["t", 179, 37, "?", "b", 28], ["t", 249, 37, "?", "b", 28], ["t", 319, 37, "?", "b", 28]]}], ["Start at 8. Say the 2 missing numbers.", {"k": "own", "crop": [0, -42, 568, 120], "marks": [["path", "M392,0 Q424.0,-26 455,-2 M447,-2.5 L455,-1.5 L453.5,-10", "g"], ["t", 424.0, -26, "1 more", "g", 16], ["path", "M462,0 Q494.0,-26 525,-2 M517,-2.5 L525,-1.5 L523.5,-10", "g"], ["t", 494.0, -26, "1 more", "g", 16], ["t", 459, 37, "?", "b", 28], ["t", 529, 37, "?", "b", 28]]}], ["So write the missing numbers in the boxes. Read the track to check.", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 6, 6, 136, 62], ["ring", 356, 6, 66, 62]]}, {"k": "own", "crop": [0, -42, 568, 120], "marks": [["path", "M112,0 Q144.0,-26 175,-2 M167,-2.5 L175,-1.5 L173.5,-10", "g"], ["t", 144.0, -26, "1 more", "g", 16], ["path", "M182,0 Q214.0,-26 245,-2 M237,-2.5 L245,-1.5 L243.5,-10", "g"], ["t", 214.0, -26, "1 more", "g", 16], ["path", "M252,0 Q284.0,-26 315,-2 M307,-2.5 L315,-1.5 L313.5,-10", "g"], ["t", 284.0, -26, "1 more", "g", 16], ["path", "M322,0 Q354.0,-26 385,-2 M377,-2.5 L385,-1.5 L383.5,-10", "g"], ["t", 354.0, -26, "1 more", "g", 16], ["t", 179, 37, "?", "b", 28], ["t", 249, 37, "?", "b", 28], ["t", 319, 37, "?", "b", 28]]}, {"k": "own", "marks": [["ring", 6, 6, 136, 62], ["ring", 356, 6, 66, 62]]}, {"k": "own", "crop": [0, -42, 568, 120], "marks": [["path", "M392,0 Q424.0,-26 455,-2 M447,-2.5 L455,-1.5 L453.5,-10", "g"], ["t", 424.0, -26, "1 more", "g", 16], ["path", "M462,0 Q494.0,-26 525,-2 M517,-2.5 L525,-1.5 L523.5,-10", "g"], ["t", 494.0, -26, "1 more", "g", 16], ["t", 459, 37, "?", "b", 28], ["t", 529, 37, "?", "b", 28]]}, {"k": "own", "crop": [0, -42, 568, 120], "marks": [["path", "M112,0 Q144.0,-26 175,-2 M167,-2.5 L175,-1.5 L173.5,-10", "g"], ["t", 144.0, -26, "1 more", "g", 16], ["path", "M182,0 Q214.0,-26 245,-2 M237,-2.5 L245,-1.5 L243.5,-10", "g"], ["t", 214.0, -26, "1 more", "g", 16], ["path", "M252,0 Q284.0,-26 315,-2 M307,-2.5 L315,-1.5 L313.5,-10", "g"], ["t", 284.0, -26, "1 more", "g", 16], ["path", "M322,0 Q354.0,-26 385,-2 M377,-2.5 L385,-1.5 L383.5,-10", "g"], ["t", 354.0, -26, "1 more", "g", 16], ["t", 179, 37, "5", "b", 44], ["t", 249, 37, "6", "b", 44], ["t", 319, 37, "7", "b", 44], ["path", "M392,0 Q424.0,-26 455,-2 M447,-2.5 L455,-1.5 L453.5,-10", "g"], ["t", 424.0, -26, "1 more", "g", 16], ["path", "M462,0 Q494.0,-26 525,-2 M517,-2.5 L525,-1.5 L523.5,-10", "g"], ["t", 494.0, -26, "1 more", "g", 16], ["t", 459, 37, "9", "b", 44], ["t", 529, 37, "10", "b", 44]]}]}
+ },
+ "youdo-12": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Start at 6.",
+   "Count on: 7, 8, 9.",
+   "That is 3 jumps.",
+   "So start at 6 and count on 3."
+  ],
+  "why": "A start closer to 9 needs fewer jumps.",
+  "say": [
+   "Pick a start number.",
+   "Count the jumps to 9.",
+   "Start at 6. Count on 3.",
+   "End at 9."
+  ],
+  "answer": "Start at 6. Count on 3. End at 9 · Start at 4. Count on 5. End at 9. Any start from 0 to 8. Check the jumps on the track.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Start at 6. Count on ?. End at 9."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Start at 6. Count on ?. End at 9."]}], [{"k": "own"}, {"k": "eq", "rows": ["Start at 6. Count on ?. End at 9."]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M262.8 157Q405.8 -83 548.8 157M548.8 157L534.16 148.36M548.8 157L548.17 140.01", "b"], ["t", 405.79999999999995, 17, "+5", "b", 26], ["path", "M377.2 157Q463 61 548.8 157M548.8 157L532.78 151.31M548.8 157L544.94 140.45", "r"], ["t", 449.0, 89, "+3", "r", 26]]}, {"k": "eq", "rows": ["Start at 6. Count on 3. End at 9.", "Start at 4. Count on 5. End at 9."]}]]}
  }
 }

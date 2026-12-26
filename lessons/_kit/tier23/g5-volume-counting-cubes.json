@@ -28,6 +28,7 @@
   "91db520d4a": "Give the first step: 1 layer of 4 by 3 = 12 is given. Student finds how many layers make 24.",
   "3b18a6858c": "Give the first step: 1 layer = 8 is written. Student counts the layers and multiplies.",
   "4ee8456a0b": "Give the first step: bottom layer = 9 is written. Student counts the top layer and adds.",
-  "8566df513b": "Fewer: count 1 layer only first (10). Then count the layers."
+  "8566df513b": "Fewer: count 1 layer only first (10). Then count the layers.",
+  "7bb5262b24": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

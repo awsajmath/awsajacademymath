@@ -29,6 +29,8 @@
   "1757262e26": "Give the first step: the 6 in 236.45 is worth 6, so we need 0.6 is written. Student finds a 6 in the tenths.",
   "4149c80dda": "Choice of 2: which is worth more, 7 or 0.7? Then say if Sami is right.",
   "d5d1d264e6": "Fewer: find only the value of the 6 in A first. Then B, then compare.",
-  "fd4b17ca1d": "Smaller: compare the 2 tens and 2 ones first (20 and 2). Then 200 and 20."
+  "fd4b17ca1d": "Smaller: compare the 2 tens and 2 ones first (20 and 2). Then 200 and 20.",
+  "b403cfdf20": "Give the first number. The student finds the rest, then tries a different first number.",
+  "70ca8c524c": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

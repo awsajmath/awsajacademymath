@@ -416,38 +416,38 @@
   "box": ["27", "33"]
  },
  "youdo-7": {
-  "goal": "We find: how much taller Mariam's tower is.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Omar's tower is 7 cm.",
-   "Mariam's tower is 3 times as tall.",
-   "7 × 3 = 21.",
-   "Take Omar's height away from Mariam's height.",
-   "So 21 − 7 = 14. Mariam's tower is 14 cm taller."
+   "There are 8 groups of 3.",
+   "Put 5 groups on one side.",
+   "8 − 5 = 3 groups are left.",
+   "So 5 × 3 + 3 × 3 = 8 × 3. Both make 24."
   ],
-  "why": "First find Mariam's height. Then find the difference.",
+  "why": "All the groups have 3, so we can add the groups.",
   "say": [
-   "3 times as tall as 7.",
-   "That is 21 cm.",
-   "Then find the difference."
+   "5 groups",
+   "and 3 groups make 8 groups.",
+   "5 × 3 + 3 × 3",
+   "= 8 × 3"
   ],
-  "answer": "Mariam's tower is 14 cm taller.",
-  "pic": {
-   "fp": "1lju56p",
-   "make": [
-    ["Make a row of 7 cubes for Omar. Each cube is 1 cm.", {"k": "arr", "r": 1, "c": 7, "as": "cube", "top": "Omar: 7 cm"}],
-    ["Make 3 rows of 7 cubes for Mariam. How many cubes is that?", {"k": "arr", "r": 3, "c": 7, "as": "cube", "top": "Mariam: 3 times 7 cm", "side": "3"}],
-    ["7 × 3 = 21. Join the 3 rows into 1 tower. Mariam's tower is 21 cm.", {"k": "arr", "r": 1, "c": 21, "as": "cube", "top": "Mariam: 21 cm"}],
-    ["Put the towers side by side. How many more cubes does Mariam have?", {"k": "bar", "rows": [{"lab": "Omar", "parts": [[7, "7", "g"]]}, {"lab": "Mariam", "parts": [[7, "7", "y"], [14, "?", "n"]]}]}]
-   ],
-   "see": [
-    ["Read the story two times. Look at the bars. Point to Omar, then Mariam.", {"k": "own"}],
-    ["Mariam's tower is 3 times as tall. How tall is it?", [{"k": "own", "marks": [["path", "M110 70 h294 v50 h-294 Z", "r"]]}, {"k": "eq", "rows": ["7 × 3 = ?"]}]],
-    ["7 × 3 = 21. Mariam's tower is 21 cm.", [{"k": "own", "marks": [["path", "M110 70 h294 v50 h-294 Z", "r"]]}, {"k": "eq", "rows": ["7 × 3 = 21"]}]],
-    ["Omar's tower is as tall as the first part of Mariam's tower.", {"k": "own", "marks": [["path", "M110 6 h98 v114 h-98 Z", "r"]]}],
-    ["The red part shows how much taller Mariam's tower is.", {"k": "own", "marks": [["path", "M208 70 h196 v50 h-196 Z", "r"], ["t", 306, 38, "?", "n", 26]]}],
-    ["So take Omar's 7 cm away from 21 cm. Write how much taller.", [{"k": "own", "marks": [["path", "M208 70 h196 v50 h-196 Z", "r"], ["t", 306, 38, "?", "n", 26]]}, {"k": "eq", "rows": ["21 − 7 = ?"]}]]
-   ]
-  },
-  "fill": ["14", "14"]
+  "answer": "5 × 3 + 3 × 3 = 8 × 3 · 6 × 3 + 2 × 3 = 8 × 3 · 4 × 3 + 4 × 3 = 8 × 3. The 2 numbers add to 8. Also 7 and 1.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 3 + 3 × 3 = 8 × 3"]}]], "write": [{"k": "eq", "rows": ["? × 3 + 3 × 3 = 8 × 3"]}, {"k": "eq", "rows": ["5 × 3 + 3 × 3 = 8 × 3"]}, {"k": "eq", "rows": ["5 × 3 + 3 × 3 = 8 × 3"]}, {"k": "eq", "rows": ["5 × 3 + 3 × 3 = 8 × 3", "6 × 3 + 2 × 3 = 8 × 3", "4 × 3 + 4 × 3 = 8 × 3"]}]}
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Make a number with 2 cards: 12.",
+   "Count in 3s: 3, 6, 9, 12.",
+   "12 is 4 groups of 3.",
+   "So 12 is a multiple of 3."
+  ],
+  "why": "A multiple of 3 makes equal groups of 3.",
+  "say": [
+   "Count in 3s to check:",
+   "3, 6, 9, 12.",
+   "12 = 4 × 3"
+  ],
+  "answer": "12 = 4 × 3 · 45 = 15 × 3 · 51 = 17 × 3. Also 15, 21, 24, 42 and 54.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?2 = ? × 3"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?2 = ? × 3"]}], [{"k": "own"}, {"k": "eq", "rows": ["?2 = ? × 3"]}], [{"k": "own"}, {"k": "eq", "rows": ["?2 = 4 × 3"]}], [{"k": "own"}, {"k": "eq", "rows": ["12 = 4 × 3", "45 = 15 × 3", "51 = 17 × 3"]}]]}
  }
 }

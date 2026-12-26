@@ -30,6 +30,7 @@
   "3d41c526f3": "Prerequisite first: 90 is 9 tens. Then ask, is 9 tens and 3 ones 39 or 93?",
   "e93627daab": "Choice of 2: show only 60 + 8 and 6 + 8. Ask, which makes 68?",
   "d498bffbd3": "Prerequisite first: 5 tens is 50. Then ask, do 5 and 4 make 54?",
-  "0d27816d63": "Give the first step: 50 is written. Student counts only the cubes."
+  "0d27816d63": "Give the first step: 50 is written. Student counts only the cubes.",
+  "97b57d3192": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

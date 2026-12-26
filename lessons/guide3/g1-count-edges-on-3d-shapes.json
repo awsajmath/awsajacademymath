@@ -165,15 +165,24 @@
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "How many edges does a rectangular prism have?",
+   "say": "Count: top, bottom, then sides.",
+   "ask": "How many edges does each shape have?",
    "look_for": {
-    "right": "1: A cube has 12 edges. · 2: A rectangular prism has 12 edges. · 3: A sphere has 0 edges. · 4: Yes. Both have 12 edges. · 5: No. A square-based pyramid has 8 edges.",
-    "mistake": "Says a rectangular prism has more edges because it is longer."
+    "right": "It could be A, C or D. A has 12, C has 9, D has 12 edges.",
+    "mistake": "Circles B too. 8 is not more than 8."
    }
   },
   {
    "n": 20,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "How many edges does a rectangular prism have?",
+   "look_for": {
+    "right": "1: A cube has 12 edges. · 2: A rectangular prism has 12 edges. · 3: A sphere has 0 edges. · 4: Yes. Both have 12 edges. · 5: No. A square-based pyramid has 8 edges. · 6: It could be A, C or D. A has 12, C has 9, D has 12 edges.",
+    "mistake": "Says a rectangular prism has more edges because it is longer."
+   }
+  },
+  {
+   "n": 21,
    "say": "Show me what you learned today on your own.",
    "ask": "How many edges does a triangular prism have?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Count the top edges, the bottom edges, then the sides.",
    "ask": "How many edges are on the top?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "A curved edge is still an edge.",
    "ask": "How many edges does a cone have?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Curved edges count too, but the outline is not an edge.",
    "ask": "How many edges does the cone have?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Count each shape, then compare.",
    "ask": "How many edges does the pyramid have?",
    "look_for": {
@@ -218,16 +227,16 @@
    }
   },
   {
-   "n": 25,
-   "say": "Write each number first, then order.",
-   "ask": "How many edges does the sphere have?",
+   "n": 26,
+   "say": "Pick 2 shapes. Count the edges on both.",
+   "ask": "How many edges does each shape have?",
    "look_for": {
-    "right": "B (0), D (1), C (8), A (12)",
-    "mistake": "Starts with the shape with the most edges."
+    "right": "A cube has more edges than a sphere · A triangular prism has more edges than a square-based pyramid. 12 is more than 0. 9 is more than 8.",
+    "mistake": "Uses a cube and a rectangular prism. Both have 12 edges."
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "A triangular prism has 9 edges.",
    "ask": "Is 9 even or odd?",
    "look_for": {

@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Estimate first: compare the angle with a right angle.",
-   "ask": "What is your estimate, and what do you measure?",
+   "say": "Put the center of the protractor on the vertex.",
+   "ask": "Is your angle smaller or bigger than a right angle?",
    "look_for": {
-    "right": "Estimate about 70° to 80°. Measure: 75°.",
-    "mistake": "Writes 105°: reads the wrong scale, but the angle is acute."
+    "right": "Acute 50° obtuse 125°. Acute: less than 90°. Obtuse: between 90° and 180°.",
+    "mistake": "Reads the wrong scale: 130° for the 50° angle."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 60° · 2: 135° · 3: Estimate about 70° to 80°. Measure: 75°.",
+    "right": "1: 60° · 2: 135° · 3: Acute 50° obtuse 125°. Acute: less than 90°. Obtuse: between 90° and 180°.",
     "mistake": "Reads the wrong scale on the protractor."
    }
   },
@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "There can be more than 1 answer.",
-   "ask": "Which angles are bigger than 90°?",
+   "say": "Start at the 0 on the arm. Read that scale.",
+   "ask": "Which 0 is on your arm?",
    "look_for": {
-    "right": "A (110°) and C (160°)",
-    "mistake": "Circles the 90° angle too."
+    "right": "A and C: 110° · B and D: 140°. Only 2 ways. The other angles are 40° and 70°.",
+    "mistake": "Reads the wrong scale: 70° for A and C."
    }
   },
   {

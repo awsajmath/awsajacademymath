@@ -458,5 +458,22 @@
   ],
   "answer": "The flower is lighter than the melon.",
   "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-4.3, 0, 338.6, 187]}, {"k": "own", "crop": [-4.3, 0, 338.6, 187], "marks": [["oval", 0, 97, 136, 26], ["oval", 194, 137, 136, 26]]}, {"k": "own", "crop": [-4.3, 0, 338.6, 187], "marks": [["path", "M34 26h68a14 14 0 0 1 14 14v62a14 14 0 0 1 -14 14h-68a14 14 0 0 1 -14 -14v-62a14 14 0 0 1 14 -14Z", "b"]]}]}
+ },
+ "youdo-6": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Think of a brick. It is heavy.",
+   "A feather is lighter. Draw it.",
+   "A pencil is lighter. Draw it.",
+   "So a feather and a pencil both work."
+  ],
+  "why": "The brick makes its side of the balance go down.",
+  "say": [
+   "Think: which things",
+   "are easy to pick up?",
+   "A feather and a pencil both work."
+  ],
+  "answer": "A feather and a pencil both work. A leaf, a sock or a spoon also works.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M95.8 166Q106 81 180.8 50.4L184.2 62.3L197.8 43.6Q214.8 36.8 231.8 36.8Q228.4 64 218.2 81L197.8 87.8L209.7 99.7Q180.8 155.8 95.8 166z", "b"], ["paint", "M75.4 189.8L208 67.4", "b"], ["paint", "M123 146.28L126.4 119.08", "b"], ["paint", "M123 146.28L153.6 144.58", "b"], ["paint", "M146.8 124.38L150.2 97.18", "b"], ["paint", "M146.8 124.38L177.4 122.68", "b"], ["paint", "M170.6 102.49L174 75.29", "b"], ["paint", "M170.6 102.49L201.2 100.79", "b"], ["paint", "M191 83.72L194.4 56.52", "b"], ["paint", "M191 83.72L221.6 82.02", "b"], ["paint", "M368 96h192v38h-192z", "y"], ["paint", "M368 96h19v38h-19z", "r"], ["paint", "M560 96L598 115L560 134z", "o"]]}]}
  }
 }

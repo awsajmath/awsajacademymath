@@ -26,6 +26,8 @@
   "bb6e31957e": "I *estimate*: 40 × 20 = 800. / Ones, then tens. | 35 × 3 = [105]. / 35 × 20 = [700]. / [105] + [700] = [805].",
   "95e9295e08": "Each row is / a *partial product*. / 52 × 6, then 52 × 10. | 52 × 6 = [312]. / 52 × 10 = [520]. / [312] + [520] = [832].",
   "c1ab33ade7": "I *estimate*: / 50 × 60 = 3,000. / 423 is far too small. | Khadija forgot the placeholder 0. / [141] + [2,820] = [2,961]. / 47 × 63 = [2,961].",
-  "5f3cddcc82": "I *estimate*: 40 × 20 = 800. / Ones, then tens. | 35 × 3 = [105]. / 35 × 20 = [700]. / [105] + [700] = [805]."
+  "5f3cddcc82": "I *estimate*: 40 × 20 = 800. / Ones, then tens. | 35 × 3 = [105]. / 35 × 20 = [700]. / [105] + [700] = [805].",
+  "f257e96c76": "Estimate first. / Then multiply. | 24 × [26] = [624]",
+  "9d683243e6": "Look at the ones digits: / 5 × 6 = 30. | [35] × [16] = [560]"
  }
 }

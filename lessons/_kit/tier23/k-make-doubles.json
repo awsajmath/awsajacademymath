@@ -26,6 +26,8 @@
   "057559cf46": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "6f352a1310": "Prerequisite first: show 5 and 5 and count all. Then ask, true or false, double 5 is 6?",
   "941f1ef009": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "aa59f50cdd": "Smaller: double 2 first: 2 + 2 = 4. Then double 4."
+  "aa59f50cdd": "Smaller: double 2 first: 2 + 2 = 4. Then double 4.",
+  "b966414974": "Do 1 way together. Then the student makes a different one.",
+  "2a7426d703": "Do 1 way together. Then the student makes a different one."
  }
 }

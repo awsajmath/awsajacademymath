@@ -26,6 +26,8 @@
   "d8742af038": "The *total* is the whole. / Whole take away part. | 7 − 3 = [4].",
   "08aa11af0f": "I add each row. / Then I find / the *difference*. | 8 + 7 = [15]. / 3 + 6 = [9]. / [15] − [9] = [6].",
   "343fd524fe": "A *column* goes down. / I add down the column. | 3 + 6 = [9]. / It is [true].",
-  "b84fa081ef": "Find the *row*. / Find the *column*. / Read where they meet. | Football and Boys / is [12]."
+  "b84fa081ef": "Find the *row*. / Find the *column*. / Read where they meet. | Football and Boys / is [12].",
+  "cb5715cc32": "Pick the first number. / Then use the *totals*. | Cats: boys [5], girls [4]. / Dogs: boys [2], girls [5].",
+  "9f6f6cae90": "Pick the 2 *totals* first. | Apple: [5] + [4] = [9] Banana: / [2] + [4] = [6]"
  }
 }

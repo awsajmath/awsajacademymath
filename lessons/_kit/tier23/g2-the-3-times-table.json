@@ -26,6 +26,8 @@
   "258ec44d30": "Fewer: do 13 × 3 only. 12 × 3 = 36 is written; add 1 more 3.",
   "0ed998f63d": "Prerequisite first: 2 × 3 = 6 alone. Then 36 + 6.",
   "bf7b272e72": "Fewer: do 24 ÷ 3 only. Ask, how many 3s make 24?",
-  "8d048e0dbe": "Partly done: 3, 6, 9, 12 are written. Student adds 3 to fill the rest to 36."
+  "8d048e0dbe": "Partly done: 3, 6, 9, 12 are written. Student adds 3 to fill the rest to 36.",
+  "88a3957c06": "Give the first number. The student finds the rest, then tries a different first number.",
+  "4310ea3df8": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

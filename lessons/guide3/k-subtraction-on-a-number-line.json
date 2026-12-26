@@ -20,10 +20,11 @@
   {"n": 18, "say": "Now try this one on your own.", "ask": "Where do you land after 3 jumps back?", "look_for": {"right": "6 − 3 = 3", "mistake": "Counts 6 as the first jump: lands on 4."}},
   {"n": 19, "say": "Let's draw 8 jumps back from 10.", "ask": "What is 10 − 8?", "look_for": {"right": "10 − 8 = 2", "mistake": "Lands on 3: stops after 7 jumps."}},
   {"n": 20, "say": "Let's jump back 7 from 7.", "ask": "What is 7 − 7?", "look_for": {"right": "7 − 7 = 0", "mistake": "Writes 1: counts 7 as a jump."}},
-  {"n": 21, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 6 − 4 = 2 · 2: 9 − 2 = 7 · 3: 8 − 7 = 1 · 4: 6 − 3 = 3 · 5: 10 − 8 = 2 · 6: 7 − 7 = 0", "mistake": "1: writes 3: counts 6 as a jump."}},
-  {"n": 22, "say": "Show me what you learned today.", "ask": "What is 9 − 3?", "look_for": {"right": "9 − 3 = 6", "mistake": "Lands on 7: counts 9 as a jump."}},
-  {"n": 23, "say": "Noor has 10 shells and gives 7 away.", "ask": "What is 10 − 7?", "look_for": {"right": "10 − 7 = 3. Noor has 3 shells left.", "mistake": "Writes 17 (adding)."}},
-  {"n": 24, "say": "Let's check Dana: 6 − 2 = 5.", "ask": "Is Dana right?", "look_for": {"right": "False. Dana counted the start. 6 − 2 = 4", "mistake": "Circles True: counts 6 as a jump too."}},
-  {"n": 25, "say": "Let's find the start: ___ − 5 = 4.", "ask": "What is the missing number?", "look_for": {"right": "9. 9 − 5 = 4 (start on 4, count on 5 to 9)", "mistake": "Writes 1: takes 4 from 5."}},
-  {"n": 26, "say": "The jumps show 8 − 3.", "ask": "Which one is the answer?", "look_for": {"right": "5", "mistake": "Circles 3: picks the number of jumps."}}
+  {"n": 21, "say": "Circle your start. Draw 3 jumps back.", "ask": "Where do you land?", "look_for": {"right": "8 − 3 = 5 · 5 − 3 = 2. Any start from 3 to 10 works.", "mistake": "Counts the start number as jump 1."}},
+  {"n": 22, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 6 − 4 = 2 · 2: 9 − 2 = 7 · 3: 8 − 7 = 1 · 4: 6 − 3 = 3 · 5: 10 − 8 = 2 · 6: 7 − 7 = 0 · 7: 8 − 3 = 5 · 5 − 3 = 2. Any start from 3 to 10 works.", "mistake": "1: writes 3: counts 6 as a jump."}},
+  {"n": 23, "say": "Show me what you learned today.", "ask": "What is 9 − 3?", "look_for": {"right": "9 − 3 = 6", "mistake": "Lands on 7: counts 9 as a jump."}},
+  {"n": 24, "say": "Noor has 10 shells and gives 7 away.", "ask": "What is 10 − 7?", "look_for": {"right": "10 − 7 = 3. Noor has 3 shells left.", "mistake": "Writes 17 (adding)."}},
+  {"n": 25, "say": "Pick a number less than 4. Jump back to it.", "ask": "How many jumps from 8 to your number?", "look_for": {"right": "8 − 5 = 3 · 8 − 7 = 1. 8 − 6 = 2 and 8 − 8 = 0 also work.", "mistake": "Lands on 4. 4 is not less than 4."}},
+  {"n": 26, "say": "Let's find the start: ___ − 5 = 4.", "ask": "What is the missing number?", "look_for": {"right": "9. 9 − 5 = 4 (start on 4, count on 5 to 9)", "mistake": "Writes 1: takes 4 from 5."}},
+  {"n": 27, "say": "The jumps show 8 − 3.", "ask": "Which one is the answer?", "look_for": {"right": "5", "mistake": "Circles 3: picks the number of jumps."}}
  ]}

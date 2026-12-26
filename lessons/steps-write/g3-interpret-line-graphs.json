@@ -277,23 +277,21 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 3, 5, {"x": [0, 2, 0]}], ["eq", "3 tens − 2 tens = {b:1} ten", 30]]}, {"k": "gk", "p": [["b10", 0, 3, 5, {"x": [0, 2, 0]}], ["eq", "1 ten and {r:5} ones", 30]]}, {"k": "gk", "p": [["nl", 5, 45, 10, {"j": [[35, 25, "−10", 0], [25, 15, "−10", 0]], "m": {"35": "r", "15": "b"}, "l": []}], ["eq", "35 − 20 = {b:15}", 36]]}]
  },
  "youdo-7": {
-  "boxes": ["15", "30"],
-  "goal": "We find: how much warmer, and the temperature now.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Compare 35 °C and 20 °C: 35 − 20 = ?",
-   "It is 15 °C warmer at 12 o'clock.",
-   "Then it gets 5 °C cooler: 35 − 5.",
-   "So it is 15 °C warmer, and now it is 30 °C."
+   "At 8 o'clock it is 20 °C.",
+   "Add 10: look for 30 °C.",
+   "It is 30 °C at 10 o'clock.",
+   "So 8 o'clock and 10 o'clock have a difference of 10 °C."
   ],
-  "why": "The gap from 20 to 35 is 15. 5 less than 35 is 30.",
+  "why": "Go up to the line, then across to read the temperature.",
   "say": [
-   "35 − 20 = 15.",
-   "It is 15 °C warmer.",
-   "35 − 5 = 30.",
-   "Now it is 30 °C."
+   "Read each temperature first.",
+   "Then subtract.",
+   "8 o'clock and 10 o'clock"
   ],
-  "answer": "It is 15 °C warmer at 12 o'clock. Now it is 30 °C.",
-  "keep": [{"k": "gk", "p": [["bar", [["12 o'clock", [[35, "35 °C", "r"]]], ["8 o'clock", [[20, "20 °C", "b"], [15, "?", "e"]]]], {}], ["eq", "35 − 20 = [?]", 36]]}, {"k": "gk", "p": [["bar", [["12 o'clock", [[35, "35 °C", "r"]]], ["8 o'clock", [[20, "20 °C", "b"], [15, "15 °C", "g"]]]], {}], ["eq", "35 − 20 = {b:15}", 36]]}, {"k": "gk", "p": [["nl", 20, 40, 1, {"j": [[35, 30, "−5", 1]], "m": {"35": "r", "30": "?"}, "l": [20, 40]}], ["eq", "35 − 5 = [?]", 36]]}, {"k": "gk", "p": [["bar", [["12 o'clock", [[35, "35 °C", "r"]]], ["8 o'clock", [[20, "20 °C", "b"], [15, "15 °C", "g"]]]], {}], ["eq", "{b:15} °C warmer", 32], ["nl", 20, 40, 1, {"j": [[35, 30, "−5", 0]], "m": {"35": "r", "30": "b"}, "l": [20, 40]}], ["eq", "Now: {b:30} °C", 32]]}]
+  "answer": "8 o'clock and 10 o'clock · 8 o'clock and 11 o'clock · 9 o'clock and 12 o'clock. Also 12 o'clock and 1 o'clock. The order can change.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["8 o'clock and ? o'clock"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["8 o'clock and ? o'clock"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["8 o'clock and 10 o'clock", "8 o'clock and 11 o'clock", "9 o'clock and 12 o'clock"]}]]}
  },
  "wedo-2": {
   "goal": "We decide: is the plant 3 cm on day 2?",

@@ -17,13 +17,14 @@
   {"n": 15, "say": "Now try this one on your own.", "ask": "How many months in a year?", "look_for": {"right": "12", "mistake": "Says 7 or 10: mixes up days and months."}},
   {"n": 16, "say": "Say the months from January. Stop after March.", "ask": "What month comes after March?", "look_for": {"right": "April", "mistake": "Circles February: that is before March."}},
   {"n": 17, "say": "Now try this one on your own.", "ask": "What month comes after May?", "look_for": {"right": "June", "mistake": "Picks August: skips a month."}},
-  {"n": 18, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: January · 2: 12 · 3: April · 4: June", "mistake": "1: circles December, mixes up first and last."}},
-  {"n": 19, "say": "Show me what you learned today.", "ask": "Which month comes after May?", "look_for": {"right": "June", "mistake": "Circles March: mixes up May and March."}},
-  {"n": 20, "say": "Let's find the month before.", "ask": "Which month comes before October?", "look_for": {"right": "September", "mistake": "Circles November: picks the month after, not before."}},
-  {"n": 21, "say": "Let's find the days in a month.", "ask": "How many days in April?", "look_for": {"right": "30", "mistake": "Writes 5: counts the rows, not the days."}},
-  {"n": 22, "say": "Let's circle all the months between.", "ask": "Which months are between April and August?", "look_for": {"right": "May, June, July", "mistake": "Circles September: thinks it comes before August."}},
-  {"n": 23, "say": "Let's read a calendar.", "ask": "What day is March 3?", "look_for": {"right": "Tuesday", "mistake": "Circles Monday: reads the day for 2."}},
-  {"n": 24, "say": "Let's find a missing month.", "ask": "Which month is missing?", "look_for": {"right": "November", "mistake": "Circles September: says the month before October."}},
-  {"n": 25, "say": "Let's check Hamad.", "ask": "Is Hamad right?", "look_for": {"right": "False. 12 months.", "mistake": "Says true: does not count all 12 months."}},
-  {"n": 26, "say": "Let's read a calendar.", "ask": "What day is November 19?", "look_for": {"right": "Thursday", "mistake": "Circles Wednesday: reads the day for 18."}}
+  {"n": 18, "say": "Find your month. Go to the next one.", "ask": "Which month comes next?", "look_for": {"right": "Circle May. Colored April, circled May. After December comes January.", "mistake": "Circles the month before."}},
+  {"n": 19, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: January · 2: 12 · 3: April · 4: June · 5: Circle May. Colored April, circled May. After December comes January.", "mistake": "1: circles December, mixes up first and last."}},
+  {"n": 20, "say": "Show me what you learned today.", "ask": "Which month comes after May?", "look_for": {"right": "June", "mistake": "Circles March: mixes up May and March."}},
+  {"n": 21, "say": "Let's find the month before.", "ask": "Which month comes before October?", "look_for": {"right": "September", "mistake": "Circles November: picks the month after, not before."}},
+  {"n": 22, "say": "Let's find the days in a month.", "ask": "How many days in April?", "look_for": {"right": "30", "mistake": "Writes 5: counts the rows, not the days."}},
+  {"n": 23, "say": "Find Fri at the top. Go down.", "ask": "Where does it say Fri?", "look_for": {"right": "April 3, 10, 17 and 24.", "mistake": "Goes across the row, not down."}},
+  {"n": 24, "say": "Let's read a calendar.", "ask": "What day is March 3?", "look_for": {"right": "Tuesday", "mistake": "Circles Monday: reads the day for 2."}},
+  {"n": 25, "say": "Let's find a missing month.", "ask": "Which month is missing?", "look_for": {"right": "November", "mistake": "Circles September: says the month before October."}},
+  {"n": 26, "say": "Let's check Hamad.", "ask": "Is Hamad right?", "look_for": {"right": "False. 12 months.", "mistake": "Says true: does not count all 12 months."}},
+  {"n": 27, "say": "Let's read a calendar.", "ask": "What day is November 19?", "look_for": {"right": "Thursday", "mistake": "Circles Wednesday: reads the day for 18."}}
  ]}

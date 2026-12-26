@@ -30,6 +30,7 @@
   "ab0d32ffd3": "The first cube / is at the *start*. / Count each cube once. | The glue stick is / [9] cubes long.",
   "a718490bee": "I start / at the *dot*. / I stop after cube 3. | My line is / [3] cubes long.",
   "6e1e438a3b": "Line up / the *first cube*. / Count each cube once. | The crayon is / [6] cubes long.",
-  "23837e1b78": "I count only / the cubes *under* / the brush. | It is [10] cubes long."
+  "23837e1b78": "I count only / the cubes *under* / the brush. | It is [10] cubes long.",
+  "e07b24cd33": "The *length* is how many cubes / are under the line. | My line starts at cube [2] / and ends at cube [6]."
  }
 }

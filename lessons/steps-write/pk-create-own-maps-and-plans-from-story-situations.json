@@ -424,5 +424,22 @@
    ]
   },
   "note": "Any place at the end of the path is right. The child says: It led me to ..."
+ },
+ "youdo-4": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw a tree first.",
+   "Draw a duck next.",
+   "Draw a river last.",
+   "So I pass the tree, the duck and the river."
+  ],
+  "why": "A map shows the things in order.",
+  "say": [
+   "Walk along the path with your finger.",
+   "I pass the tree,",
+   "the duck and the river."
+  ],
+  "answer": "I pass the tree, the duck and the river. Any 3 things work. The story follows the path.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M182.96 172h14.08v44h-14.08z", "o"], ["paint", "M158.32 159.68a31.68 31.68 0 1 1 63.36 0a31.68 31.68 0 1 1 -63.36 0z", "g"], ["paint", "M280.64 103.12a32.8 20.5 0 1 1 65.6 0a32.8 20.5 0 1 1 -65.6 0z", "y"], ["paint", "M347.88 70.32L362.64 79.34L347.88 85.08z", "o"], ["paint", "M320 76.88a16.4 16.4 0 1 1 32.8 0a16.4 16.4 0 1 1 -32.8 0z", "y"], ["paint", "M297.04 99.84q13.12 14.76 26.24 0", "y"], ["path", "M340.5 73.6h.1", "k"], ["paint", "M416 128C460 150 410 180 444 212h36C450 180 498 150 454 128z", "b"]]}]}
  }
 }

@@ -158,21 +158,22 @@
   "answer": "The perimeter is 40 cm."
  },
  "youdo-6": {
-  "goal": "We find: the missing side, then the perimeter.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Both sides of the U are equal: ? = 4 cm.",
-   "Start at the dot. Add each side once: 3 + 4 = 7. 7 + 3 = 10.",
-   "Keep going: 10 + 4 = 14. 14 + 3 = 17.",
-   "Keep going: 17 + 7 = 24. 24 + 9 = 33.",
-   "So 33 + 7 = 40. The perimeter is 40 cm."
+   "Start with a rectangle: 6 long and 4 high. Its perimeter is 20.",
+   "Cut a small rectangle out of 1 corner.",
+   "The sides are 6, 2, 3, 2, 3 and 4.",
+   "6 + 2 + 3 + 2 + 3 + 4 = 20.",
+   "So the perimeter is 20 units."
   ],
-  "why": "Both sides of the U are the same length. That gives the missing side. Then we add every side once.",
+  "why": "Cutting out a corner does not change the perimeter.",
   "say": [
-   "Find the missing side first.",
-   "Add each side once.",
-   "The perimeter is 40 cm."
+   "Count every side,",
+   "also the 2 short sides inside.",
+   "The perimeter is 20 units."
   ],
-  "answer": "The perimeter is 40 cm."
+  "answer": "The perimeter is 20 units. The longest width and the longest height add to 10.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["fill", 173.46666666666667, 44.86666666666667, 41.86666666666667, 41.86666666666667, "y"], ["fill", 173.46666666666667, 86.73333333333333, 41.86666666666667, 41.86666666666667, "y"], ["fill", 173.46666666666667, 128.6, 41.86666666666667, 41.86666666666667, "y"], ["fill", 173.46666666666667, 170.46666666666667, 41.86666666666667, 41.86666666666667, "y"], ["fill", 215.33333333333334, 44.86666666666667, 41.86666666666667, 41.86666666666667, "y"], ["fill", 215.33333333333334, 86.73333333333333, 41.86666666666667, 41.86666666666667, "y"], ["fill", 215.33333333333334, 128.6, 41.86666666666667, 41.86666666666667, "y"], ["fill", 215.33333333333334, 170.46666666666667, 41.86666666666667, 41.86666666666667, "y"], ["fill", 257.2, 44.86666666666667, 41.86666666666667, 41.86666666666667, "y"], ["fill", 257.2, 86.73333333333333, 41.86666666666667, 41.86666666666667, "y"], ["fill", 257.2, 128.6, 41.86666666666667, 41.86666666666667, "y"], ["fill", 257.2, 170.46666666666667, 41.86666666666667, 41.86666666666667, "y"], ["fill", 299.06666666666666, 128.6, 41.86666666666667, 41.86666666666667, "y"], ["fill", 299.06666666666666, 170.46666666666667, 41.86666666666667, 41.86666666666667, "y"], ["fill", 340.93333333333334, 128.6, 41.86666666666667, 41.86666666666667, "y"], ["fill", 340.93333333333334, 170.46666666666667, 41.86666666666667, 41.86666666666667, "y"], ["fill", 382.8, 128.6, 41.86666666666667, 41.86666666666667, "y"], ["fill", 382.8, 170.46666666666667, 41.86666666666667, 41.86666666666667, "y"], ["path", "M173.47 44.87L299.07 44.87L299.07 128.6L424.67 128.6L424.67 212.33L173.47 212.33z", "r"], ["t", 236.26666666666665, 24.866666666666667, "3", "k", 22], ["t", 320.3466666666667, 86.73333333333333, "2", "k", 22], ["t", 361.8666666666667, 108.6, "3", "k", 22], ["t", 445.9466666666667, 170.46666666666667, "2", "k", 22], ["t", 299.06666666666666, 232.33333333333334, "6", "k", 22], ["t", 152.18666666666667, 128.6, "4", "k", 22]]}]}
  },
  "exit-0": {
   "goal": "We find: the missing side, then the perimeter.",
@@ -258,20 +259,21 @@
   "answer": "The perimeter is 28 feet."
  },
  "youdo-7": {
-  "goal": "We find: the perimeter of the octagon.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "All 8 sides are equal. Each side is 4 inches.",
-   "8 sides of 4 inches: 8 × 4.",
-   "Count in 4s, 8 jumps: 4, 8, 12, 16, 20, 24, 28.",
-   "So 8 × 4 = 32. The perimeter is 32 inches."
+   "A rectangle has 2 long sides and 2 short sides.",
+   "1 long side and 1 short side make 12.",
+   "10 + 2 = 12.",
+   "So 10 + 2 + 10 + 2 = 24."
   ],
-  "why": "All 8 sides are the same length. 8 sides of 4 is 8 × 4.",
+  "why": "The 4 sides add to the perimeter.",
   "say": [
-   "All the sides are equal.",
-   "Count in 4s, 8 jumps.",
-   "The perimeter is 32 inches."
+   "1 long side",
+   "and 1 short side make half",
+   "10 cm and 2 cm"
   ],
-  "answer": "The perimeter is 32 inches."
+  "answer": "10 cm and 2 cm · 8 cm and 4 cm · 7 cm and 5 cm. Also 11 and 1, 9 and 3, or 6 and 6.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? cm and 2 cm"]}]], "write": [{"k": "eq", "rows": ["? cm and 2 cm"]}, {"k": "eq", "rows": ["? cm and 2 cm"]}, {"k": "eq", "rows": ["10 cm and 2 cm"]}, {"k": "eq", "rows": ["10 cm and 2 cm", "8 cm and 4 cm", "7 cm and 5 cm"]}]}
  },
  "warm-0": {
   "goal": "We find: 7 × 3 = ?",

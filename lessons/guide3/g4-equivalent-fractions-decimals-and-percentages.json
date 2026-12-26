@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Change 2/5 to a percent, add 50%, then find what is left of 100%.",
-   "ask": "What percent of the class come by car?",
+   "say": "1 tenth is 0.1, and that is 10%.",
+   "ask": "What percentage is 3 tenths?",
    "look_for": {
-    "right": "10% come by car",
-    "mistake": "Writes 90%: gives walk and bus, not the rest by car."
+    "right": "3/10 + 0.5 + 20% = 100% · 1/10 + 0.4 + 50% = 100%. Check: change all 3 to percentages, then add.",
+    "mistake": "Writes 3 tenths = 3%."
    }
   },
   {
@@ -132,7 +132,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 45/100 = 0.45 = 45%. · 2: c) 0.8 · 3: 2/5 = 40%. 40% + 50% = 90%. 100% − 90% = 10%.",
+    "right": "1: 45/100 = 0.45 = 45%. · 2: c) 0.8 · 3: 3/10 + 0.5 + 20% = 100% · 1/10 + 0.4 + 50% = 100%. Check: change all 3 to percentages, then add.",
     "mistake": "Copies the digits: writes 4/5 = 0.45 or 45%."
    }
   },
@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "1 fourth is 25%. 1 half is 50%.",
+   "ask": "What percentage is 1 fourth?",
+   "look_for": {
+    "right": "1/4 < 30% < 1/2 30% = 0.3 · 1/4 < 45% < 1/2 45% = 0.45 · 1/4 < 26% < 1/2 26% = 0.26. Any percentage between 25% and 50%.",
+    "mistake": "Thinks 1 fourth is 4% or 14%."
+   }
+  },
+  {
+   "n": 23,
    "say": "Change both to percentages, then compare.",
    "ask": "Which is larger, 3/10 or 25%?",
    "look_for": {

@@ -28,6 +28,8 @@
   "f26fc5da83": "*One digit* / for each column. | [4] tenths, [2] hundredths / is [0.42].",
   "d52064052b": "The digit's *place* / gives its value. | [4] tenths counters, / [0] hundredths counters, / [9] thousandths counters.",
   "2eb3949ea2": "10 thousandths make / *1 hundredth*. | 10 thousandths = [1] hundredth. / The number is [0.01].",
-  "7fa6dc5afd": "1 hundredth is / *10 thousandths*. | 10 + 4 = [14] thousandths. / 0.164 = 0.1 + 0.05 + [0.014]."
+  "7fa6dc5afd": "1 hundredth is / *10 thousandths*. | 10 + 4 = [14] thousandths. / 0.164 = 0.1 + 0.05 + [0.014].",
+  "28be17632a": "Leave the ones *column* empty. | [0.111]",
+  "9909c7e412": "Put 1 digit in each *column*. | [3.014]"
  }
 }

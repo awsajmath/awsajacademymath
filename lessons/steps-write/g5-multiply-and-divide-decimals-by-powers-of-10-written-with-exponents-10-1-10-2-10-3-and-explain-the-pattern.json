@@ -296,37 +296,20 @@
   "fill": ["✓", "✗", "✓"]
  },
  "youdo-7": {
-  "goal": "We find: the mass of 1 paper clip.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "10³ = 1,000. There are 1,000 clips.",
-   "Share 640 g into 1,000 equal parts: 640 ÷ 1,000.",
-   "Move each digit 3 places right.",
-   "So 640 ÷ 1,000 = 0.64. 1 paper clip is 0.64 g."
+   "2.5 to 25 is 1 place left in all.",
+   "Try × 10²: 2 places left. We get 250.",
+   "Then ÷ 10¹: 1 place right. We get 25.",
+   "So 2.5 × 10² ÷ 10¹ = 25."
   ],
-  "why": "1,000 clips share 640 g. 1 clip is less than 1 g.",
+  "why": "2 places left and 1 place right is 1 place left.",
   "say": [
-   "10³ is 1,000.",
-   "÷ 1,000: 3 places right.",
-   "1 clip is 0.64 g."
+   "The digits move left, then right.",
+   "2.5 × 10² ÷ 10¹ = 25"
   ],
-  "answer": "The mass of 1 paper clip is 0.64 g.",
-  "pic": {
-   "fp": "w7jwta",
-   "make": [
-    ["Make 640 with counters. It is the mass of all the clips.", {"k": "pv", "cols": "H T O . t h", "cnt": [{"H": 6, "T": 4}]}],
-    ["10³ = 10 × 10 × 10. Divide by 10: move all counters 1 place right.", {"k": "pv", "cols": "H T O . t h", "cnt": [{"T": 6, "O": 4}]}],
-    ["Divide by 10 again: 1 more place right.", {"k": "pv", "cols": "H T O . t h", "cnt": [{"O": 6, "t": 4}]}],
-    ["Divide by 10 one last time. Move the counters to the gold columns. Read the number.", {"k": "pv", "cols": "H T O . t h", "cnt": [{"O": 6, "t": 4}], "hl": ["t", "h"]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 10³ paper clips and 640 g.", {"k": "story", "nums": ["10^3 paper clips", "640 g"], "q": "What is the mass of 1 paper clip?"}],
-    ["10³ = 1,000. We know 1,000 clips are 640 g. We want 1 clip.", {"k": "dline", "top": ["clips", "1", "10", "100", "1,000"], "bot": ["grams", "?", "", "", "640"], "jumps": []}],
-    ["Divide by 10. 100 clips are 64 g. Divide by 10 again. 10 clips are 6.4 g.", {"k": "dline", "top": ["clips", "1", "10", "100", "1,000"], "bot": ["grams", "?", "6.4", "64", "640"], "jumps": [[3, 2, "÷ 10"], [2, 1, "÷ 10"]]}],
-    ["Divide by 10 one more time. ÷ 1,000 is 3 places right in all.", {"k": "pv", "cols": "H T O . t h", "rows": ["640", "0.??"], "move": [0, 1]}],
-    ["So write the mass of 1 clip.", {"k": "dline", "top": ["clips", "1", "10", "100", "1,000"], "bot": ["grams", "?", "6.4", "64", "640"], "jumps": [[3, 2, "÷ 10"], [2, 1, "÷ 10"], [1, 0, "÷ 10"]]}]
-   ]
-  },
-  "fill": ["0.64"]
+  "answer": "2.5 × 10² ÷ 10¹ = 25 · 2.5 × 10³ ÷ 10² = 25. The first exponent is 1 more than the second.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2.5 × ? ÷ ? = 25"]}]], "write": [{"k": "eq", "rows": ["2.5 × ? ÷ ? = 25"]}, {"k": "eq", "rows": ["2.5 × 10² ÷ ? = 25"]}, {"k": "eq", "rows": ["2.5 × 10² ÷ 10¹ = 25"]}, {"k": "eq", "rows": ["2.5 × 10² ÷ 10¹ = 25", "2.5 × 10³ ÷ 10² = 25"]}]}
  },
  "ido-2": {
   "goal": "We find: 52 ÷ 10³, and which columns need a 0.",
@@ -696,5 +679,22 @@
   "answer": "62, 6.2 and 0.62; right",
   "pic": {"fp": "kck70u", "make": [["Show 620 with counters: 6 hundreds and 2 tens.", {"k": "pv", "cols": "H T O . t h", "cnt": [{"H": 6, "T": 2}]}], ["÷ 10¹ is ÷ 10 one time. Every counter moves 1 column right. What number is it now?", [{"k": "pv", "cols": "H T O . t h", "cnt": [{"H": 6, "T": 2}]}, {"k": "eq", "rows": ["620 ÷ 10^1 = ?"]}]], ["Start again. ÷ 10²: how many columns do you move the counters? Read the number.", [{"k": "pv", "cols": "H T O . t h", "cnt": [{"H": 6, "T": 2}]}, {"k": "eq", "rows": ["620 ÷ 10^2 = ?"]}]], ["Start again. ÷ 10³: how many columns now? Look at the pattern.", [{"k": "pv", "cols": "H T O . t h", "cnt": [{"H": 6, "T": 2}]}, {"k": "eq", "rows": ["620 ÷ 10^3 = ?"]}]]], "see": [["Look at the 3 lines. The start is 620. The small number goes 1, 2, 3.", {"k": "own", "marks": []}], ["÷ 10¹ is ÷ 10 one time. The 6 moves 1 place. Where does it land?", {"k": "pv", "cols": "H T O . t h", "rows": [["620", "620"], ["÷ 10^1", "?_"]], "ring": [[0, "H"]]}], ["The 6 lands in the tens. ÷ 10² is 2 places. Where does the 6 land?", {"k": "pv", "cols": "H T O . t h", "rows": [["620", "620"], ["÷ 10^1", "6?"], ["÷ 10^2", "?._"]], "ring": [[0, "H"]]}], ["The 6 lands in the ones. ÷ 10³ is 3 places. Where does the 6 land?", {"k": "pv", "cols": "H T O . t h", "rows": [["620", "620"], ["÷ 10^1", "6?"], ["÷ 10^2", "6.?"], ["÷ 10^3", "_.?"]], "ring": [[0, "H"]]}], ["The 6 lands in the tenths. Follow the 6 from row to row. Which way does it move?", {"k": "pv", "cols": "H T O . t h", "rows": [["620", "620"], ["÷ 10^1", "6?"], ["÷ 10^2", "6.?"], ["÷ 10^3", "?.6?"]], "ring": [[0, "H"], [1, "T"], [2, "O"], [3, "t"]]}], ["So move the 2 like the 6. Write the 3 numbers. Circle left or right.", {"k": "pv", "cols": "H T O . t h", "rows": [["620", "620"], ["÷ 10^1", "6?"], ["÷ 10^2", "6.?"], ["÷ 10^3", "?.6?"]]}]], "write": [{"k": "pv", "cols": "H T O . t h", "rows": [["620", "620"], ["÷ 10^1", "62"]]}, {"k": "pv", "cols": "H T O . t h", "rows": [["620", "620"], ["÷ 10^1", "62"], ["÷ 10^2", "6.2"]]}, {"k": "pv", "cols": "H T O . t h", "rows": [["620", "620"], ["÷ 10^1", "62"], ["÷ 10^2", "6.2"], ["÷ 10^3", "0.62"]]}, {"k": "pv", "cols": "H T O . t h", "rows": [["620", "620"], ["÷ 10^1", "62"], ["÷ 10^2", "6.2"], ["÷ 10^3", "0.62"]]}]},
   "ask": "Complete. // 620 ÷ 10¹ = [62], 620 ÷ 10² = [6.2], 620 ÷ 10³ = [0.62] // The exponent goes up by 1. The digits move 1 more place: {left|*right}"
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Choose 10¹. The digits move 1 place left.",
+   "Start 1 place to the right of 36.",
+   "That number is 3.6.",
+   "So 3.6 × 10¹ = 36."
+  ],
+  "why": "The digits stay the same. Only their places change.",
+  "say": [
+   "The exponent tells how",
+   "many places the digits move.",
+   "3.6 × 10¹ = 36"
+  ],
+  "answer": "3.6 × 10¹ = 36 · 0.36 × 10² = 36 · 3,600 ÷ 10² = 36. Also 0.036 × 10³, 360 ÷ 10¹ and 36,000 ÷ 10³.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 10¹ = 36"]}]], "write": [{"k": "eq", "rows": ["? × 10¹ = 36"]}, {"k": "eq", "rows": ["? × 10¹ = 36"]}, {"k": "eq", "rows": ["3.6 × 10¹ = 36"]}, {"k": "eq", "rows": ["3.6 × 10¹ = 36", "0.36 × 10² = 36", "3,600 ÷ 10² = 36"]}]}
  }
 }

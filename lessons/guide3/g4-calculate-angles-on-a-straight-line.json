@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "The big angle is 3 parts and the small angle is 1 part.",
-   "ask": "What are the 2 angles?",
+   "say": "A straight line is 180°. A right angle is 90°.",
+   "ask": "How much is left after the right angle?",
    "look_for": {
-    "right": "4 equal parts make 180°. 180 ÷ 4 = 45. The angles are 45° and 135°.",
-    "mistake": "Divides 180 by 3, not 4: forgets to count the small angle as 1 part."
+    "right": "90° + 50° + 40° = 180° · 90° + 70° + 20° = 180° · 90° + 45° + 45° = 180°. Check: the other 2 angles add to 90°.",
+    "mistake": "Forgets the right angle, so the 2 angles make 180°."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 130 · 2: 105 · 3: 65 · 4: 4 equal parts make 180°. 180 ÷ 4 = 45. The angles are 45° and 135°.",
+    "right": "1: 130 · 2: 105 · 3: 65 · 4: 90° + 50° + 40° = 180° · 90° + 70° + 20° = 180° · 90° + 45° + 45° = 180°. Check: the other 2 angles add to 90°.",
     "mistake": "Uses 360° instead of 180°."
    }
   },
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "90 (the right angle); 60",
     "mistake": "Forgets the right angle and agrees that a is 150°."
+   }
+  },
+  {
+   "n": 25,
+   "say": "The 2 angles make 180°.",
+   "ask": "If one angle is 80°, what is the other?",
+   "look_for": {
+    "right": "80° + 100° = 180° · 75° + 105° = 180° · 89° + 91° = 180°. One angle is less than 90°. The other is more.",
+    "mistake": "Picks 2 angles that do not make 180°."
    }
   }
  ]

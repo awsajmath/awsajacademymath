@@ -219,6 +219,15 @@
   },
   {
    "n": 25,
+   "say": "Each colored square needs a partner across each line.",
+   "ask": "If you fold on this line, do the squares match?",
+   "look_for": {
+    "right": "The pattern has 2 lines of symmetry. Fold on each line. The colored squares must match.",
+    "mistake": "Makes the pattern match on 1 line only."
+   }
+  },
+  {
+   "n": 26,
    "say": "Fold on the slanted line in your mind.",
    "ask": "Is the dashed line a line of symmetry?",
    "look_for": {

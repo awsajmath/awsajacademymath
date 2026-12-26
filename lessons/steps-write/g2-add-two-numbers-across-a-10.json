@@ -458,37 +458,20 @@
   "fill": ["2", "6", "6"]
  },
  "youdo-6": {
-  "goal": "We find: the missing digits.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Ones: 6 + 6 = 12. Exchange 10 ones for 1 ten.",
-   "Tens: 3 + 3 + 1 = 7.",
-   "Hundreds: 4 + 2 = 6. This is right.",
-   "So the missing digits are 3 and 6. 436 + 236 = 672."
+   "The total has 2 ones.",
+   "The tens are 3 and 1. The total has 5 tens, so 1 ten came from the ones.",
+   "The ones add to 12: 3 and 9.",
+   "So 433 + 219 = 652."
   ],
-  "why": "We work back from the total. The new ten counts in the tens.",
+  "why": "12 ones are 1 ten and 2 ones.",
   "say": [
-   "6 and 6 make 12.",
-   "Remember the new ten.",
-   "436 + 236 = 672."
+   "The ones make 12, so we exchange.",
+   "433 + 219 = 652"
   ],
-  "answer": "The missing digits are 3 and 6. 436 + 236 = 672.",
-  "pic": {
-   "fp": "3sgof1",
-   "make": [
-    ["Ones: take 6 cubes. The answer ends in 2, but 6 is more than 2.", {"k": "gk", "p": [["b10", 0, 0, 6, {"lab": "6"}]]}],
-    ["The total must be 12 ones. 12 is 1 ten and 2 ones.", {"k": "gk", "p": [["row", ["b10", 0, 0, 6], ["t", "+  ?  =", "n", 30], ["b10", 0, 1, 2]]]}],
-    ["Add cubes to the 6 until you have 12. Count the cubes you add.", [{"k": "gk", "p": [["row", ["b10", 0, 0, 6], ["t", "+  ?  =", "n", 30], ["b10", 0, 1, 2]]]}, {"k": "eq", "rows": ["10 ones = 1 ten"]}]],
-    ["Tens: take 3 rods and the new ten. Add rods until you have 7. Count what you add.", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"a": [0, 1, 0]}], ["t", "+  ?  =", "n", 30], ["b10", 0, 7, 0]]]}]
-   ],
-   "see": [
-    ["Look at the ones: 6 + ? ends in 2. 2 is less than 6. The total must be 12.", [{"k": "own", "marks": [["path", "M148,33 H202 V195 H148 Z", "r"], ["t", 175, 114, "?", "r", 28]], "crop": [0, 0, 240, 232]}, {"k": "bar", "rows": [{"top": "12", "parts": [[6, "6", "o"], [6, "?", "w"]]}]}]],
-    ["Exchange 10 of the 12 ones for 1 ten. Put a small 1 under the tens.", {"k": "own", "marks": [["t", 175, 114, "?", "r", 28], ["t", 121, 214, "1", "r", 24]], "crop": [0, 0, 240, 232]}],
-    ["Look at the tens: ? + 3 + 1 = 7. Draw a bar for 7. Mark 3 and 1.", [{"k": "own", "marks": [["t", 121, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28], ["t", 121, 214, "1", "r", 24], ["path", "M94,33 H148 V195 H94 Z", "r"]], "crop": [0, 0, 240, 232]}, {"k": "bar", "rows": [{"top": "7", "parts": [[3, "?", "w"], [3, "3", "o"], [1, "1", "g"]]}]}]],
-    ["So write the 2 missing digits. Then write the addition.", [{"k": "own", "marks": [["t", 121, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28], ["t", 121, 214, "1", "r", 24]], "crop": [0, 0, 240, 232]}, {"k": "eq", "rows": ["? + ? = 672"]}]]
-   ]
-  },
-  "fill": ["3", "6", "436", "236"],
-  "mid": {"3": ["6", "6", null, null]}
+  "answer": "433 + 219 = 652 · 434 + 218 = 652 · 435 + 217 = 652. The 2 ones digits add to 12. There are 7 ways.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["43? + 21? = 652"]}]], "write": [{"k": "eq", "rows": ["43? + 21? = 652"]}, {"k": "eq", "rows": ["433 + 21? = 652"]}, {"k": "eq", "rows": ["433 + 219 = 652"]}, {"k": "eq", "rows": ["433 + 219 = 652", "434 + 218 = 652", "435 + 217 = 652"]}]}
  },
  "youdo-3": {
   "goal": "We decide: which additions need an exchange?",
@@ -523,35 +506,19 @@
   }
  },
  "youdo-7": {
-  "goal": "We decide: which totals end in 0?",
+  "goal": "We find: our own problem that works.",
   "steps": [
-   "317 + 203: 7 + 3 = 10 ones. The total ends in 0.",
-   "134 + 754: 4 + 4 = 8 ones. The total ends in 8.",
-   "425 + 165: 5 + 5 = 10 ones. The total ends in 0.",
-   "340 + 147: 0 + 7 = 7 ones. The total ends in 7.",
-   "So circle 317 + 203 and 425 + 165."
+   "Pick ones that make 10 or more: 8 and 4.",
+   "Add the ones: 12. Exchange 10 ones for 1 ten.",
+   "Add the tens, then the hundreds.",
+   "So 128 + 214 = 342."
   ],
-  "why": "Exactly 10 ones make 1 ten and 0 ones.",
+  "why": "10 ones or more make a new ten.",
   "say": [
-   "Add the ones.",
-   "Exactly 10 ones?",
-   "The total ends in 0."
+   "Choose ones that make 10 or more.",
+   "128 + 214 = 342"
   ],
-  "answer": "317 + 203 and 425 + 165 have totals that end in 0.",
-  "pic": {
-   "fp": "wmvkct",
-   "make": [
-    ["317 + 203: the ones are 7 and 3. Put counters in a ten frame. Is it exactly 10?", {"k": "gk", "p": [["tf", 7, 3]]}],
-    ["134 + 754: the ones are 4 and 4. Put counters in a ten frame. Is it exactly 10?", {"k": "gk", "p": [["tf", 4, 4]]}],
-    ["425 + 165: the ones are 5 and 5. Put counters in a ten frame. Is it exactly 10?", {"k": "gk", "p": [["tf", 5, 5]]}],
-    ["340 + 147: the ones are 0 and 7. Put counters in a ten frame. Is it exactly 10?", {"k": "gk", "p": [["tf", 0, 7]]}]
-   ],
-   "see": [
-    ["Look only at the ones. 317 + 203: the ones are 7 and 3.", {"k": "own", "marks": [["t", 260, 33, "7 + 3 = 10", "b", 24]], "crop": [0, -4, 322, 302]}],
-    ["Add the ones in the other 3 additions.", {"k": "own", "marks": [["t", 260, 33, "7 + 3 = 10", "b", 24], ["t", 260, 109, "4 + 4 = 8", "b", 24], ["t", 260, 185, "5 + 5 = 10", "b", 24], ["t", 260, 261, "0 + 7 = 7", "b", 24]], "crop": [0, -4, 322, 302]}],
-    ["10 ones are 1 ten and 0 ones. The rod is 10 ones. No cubes are left.", [{"k": "own", "h": 120, "marks": [["t", 260, 33, "7 + 3 = 10", "b", 24]], "crop": [0, -4, 322, 76]}, {"k": "gk", "p": [["row", ["b10", 0, 0, 10], ["t", "=", "n", 30], ["b10", 0, 1, 0]]]}]],
-    ["So look for exactly 10 ones. Circle those additions.", {"k": "own", "marks": [["t", 260, 33, "7 + 3 = 10", "b", 24], ["t", 260, 109, "4 + 4 = 8", "b", 24], ["t", 260, 185, "5 + 5 = 10", "b", 24], ["t", 260, 261, "0 + 7 = 7", "b", 24]], "crop": [0, -4, 322, 302]}]
-   ]
-  }
+  "answer": "128 + 214 = 342. Check: the ones add to 10 or more.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? + ? = ?"]}]], "write": [{"k": "eq", "rows": ["? + ? = ?"]}, {"k": "eq", "rows": ["? + ? = ?"]}, {"k": "eq", "rows": ["? + ? = ?"]}, {"k": "eq", "rows": ["128 + 214 = 342"]}]}
  }
 }

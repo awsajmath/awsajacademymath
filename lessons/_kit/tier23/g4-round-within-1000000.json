@@ -30,6 +30,8 @@
   "c844907b0e": "Give the fact: 8 × 12 = 96 is written. Ask, is 96 enough for 100? Then try 9 boxes.",
   "243e304132": "Act it out: count 6 tens: 10, 20 ... 60. Ask, is 60 enough for 63?",
   "5a3acc2024": "Choice of 2: show only b) 46,000 and c) 47,000. Point to the hundreds digit, 5.",
-  "73242c9eeb": "Choice of 2: 600,000 or 700,000. Ask, is 620,000 before or after 650,000?"
+  "73242c9eeb": "Choice of 2: 600,000 or 700,000. Ask, is 620,000 before or after 650,000?",
+  "061686d8de": "Give the first number. The student finds the rest, then tries a different first number.",
+  "0917ba1307": "Do 1 way together. Then the student makes a different one."
  }
 }

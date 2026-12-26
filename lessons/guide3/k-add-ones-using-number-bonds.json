@@ -147,15 +147,24 @@
   },
   {
    "n": 17,
-   "say": "Mark your work with a colored pen.",
-   "ask": "Which problems did you get right?",
+   "say": "Use a bond of 9.",
+   "ask": "Which 2 numbers make 9?",
    "look_for": {
-    "right": "1: 18 · 2: 16 · 3: 17",
-    "mistake": "Writes 6 for 12 + 4: drops the ten."
+    "right": "14 + 5 = 19 · 12 + 7 = 19 · 18 + 1 = 19. The 2 missing numbers make 9. There are 10 ways.",
+    "mistake": "Uses ones that do not make 9."
    }
   },
   {
    "n": 18,
+   "say": "Mark your work with a colored pen.",
+   "ask": "Which problems did you get right?",
+   "look_for": {
+    "right": "1: 18 · 2: 16 · 3: 17 · 4: 14 + 5 = 19 · 12 + 7 = 19 · 18 + 1 = 19. The 2 missing numbers make 9. There are 10 ways.",
+    "mistake": "Writes 6 for 12 + 4: drops the ten."
+   }
+  },
+  {
+   "n": 19,
    "say": "Show me what you learned today.",
    "ask": "What is 16 + 3?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "1 bond gives 2 facts.",
    "ask": "What goes in the boxes?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Let's add in a column.",
    "ask": "What is 14 + 3?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Let's choose the answer.",
    "ask": "What is 13 + 6?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Let's check an addition.",
    "ask": "Is it true or false?",
    "look_for": {
@@ -200,16 +209,16 @@
    }
   },
   {
-   "n": 23,
-   "say": "Let's find a missing part.",
-   "ask": "What is the missing number?",
+   "n": 24,
+   "say": "Find 3 cards that make an add fact.",
+   "ask": "Which 2 cards add to another card?",
    "look_for": {
-    "right": "14",
-    "mistake": "Writes 4: thinks 4 + 5 = 9 and drops the ten."
+    "right": "12 + 3 = 15 · 15 + 2 = 17. 13 + 2 and 12 + 5 also work.",
+    "mistake": "Puts the greatest card first."
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Let's use 10.",
    "ask": "What goes in the box?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Let's find a missing part.",
    "ask": "What is the missing number?",
    "look_for": {
@@ -227,7 +236,7 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "Let's circle all the additions that make 18.",
    "ask": "Which additions make 18?",
    "look_for": {

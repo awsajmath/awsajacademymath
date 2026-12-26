@@ -311,20 +311,20 @@
   "answer": "A and C have half shaded."
  },
  "youdo-6": {
-  "goal": "We find: the number when half of it is 5.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Half is 1 of 2 equal parts. 1 part is 5.",
-   "The other part is the same: 5.",
-   "Add both parts: 5 + 5 = 10.",
-   "So the number is 10."
+   "Try 11: 1 is left. It does not work.",
+   "Try 12: 6 and 6.",
+   "The 2 groups are equal.",
+   "So half of 12 is 6."
   ],
-  "why": "5 and 5 make 10, so 5 is half of 10.",
+  "why": "Half means 2 equal groups with none left.",
   "say": [
-   "Half is 5,",
-   "so the other half is 5.",
-   "5 and 5 make 10."
+   "Share the counters: 1 here, 1 there.",
+   "1/2 of 12 = 6"
   ],
-  "answer": "The number is 10."
+  "answer": "1/2 of 12 = 6 · 1/2 of 14 = 7 · 1/2 of 16 = 8. Only 12, 14 and 16 work. Use counters to check.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/2 of ? = ?"]}]], "write": [{"k": "eq", "rows": ["1/2 of ? = ?"]}, {"k": "eq", "rows": ["1/2 of 12 = 6"]}, {"k": "eq", "rows": ["1/2 of 12 = 6"]}, {"k": "eq", "rows": ["1/2 of 12 = 6", "1/2 of 14 = 7", "1/2 of 16 = 8"]}]}
  },
  "youdo-7": {
   "goal": "We decide: is Dana right that half of 9 is 4?",
@@ -470,5 +470,23 @@
    "I color 1 part."
   ],
   "answer": "Color 1 of the 2 equal parts."
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Count: 8 squares.",
+   "Half of 8 is 4.",
+   "Color the 4 squares on top.",
+   "Next, color the 4 squares on the left.",
+   "So both rectangles have half colored."
+  ],
+  "why": "4 colored and 4 white are equal groups.",
+  "say": [
+   "Count all the squares.",
+   "Find half.",
+   "Both rectangles have half colored."
+  ],
+  "answer": "Both rectangles have half colored. Any 4 of the 8 squares is half.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M14 4h72v72h-72zM86 4h72v72h-72zM158 4h72v72h-72zM230 4h72v72h-72z", "r"], ["paint", "M338 4h72v72h-72zM338 76h72v72h-72zM410 4h72v72h-72zM410 76h72v72h-72z", "b"]]}]}
  }
 }

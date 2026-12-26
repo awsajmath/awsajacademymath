@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "What is 8 × QR 1?",
+   "say": "4,800 is 100 times 48.",
+   "ask": "How many times greater than 48 is 4,800?",
    "look_for": {
-    "right": "QR 8; QR 0.08; QR 7.92",
-    "mistake": "Writes QR 7.99: takes away 1 dirham, not 8 dirhams."
+    "right": "60 × 80 = 4,800 · 6 × 800 = 4,800 · 600 × 8 = 4,800. Also 6,000 × 0.8 and more. Turned-around facts work too.",
+    "mistake": "Makes only 1 number 10 times greater and gets 480."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How much does Omar pay for 8 pens?",
    "look_for": {
-    "right": "1: 420; 4,200; 4.2 · 2: 90; 40 · 3: 125 · 4: 48; 432. 48; 528. · 5: QR 8; QR 0.08; QR 7.92",
+    "right": "1: 420; 4,200; 4.2 · 2: 90; 40 · 3: 125 · 4: 48; 432. 48; 528. · 5: 60 × 80 = 4,800 · 6 × 800 = 4,800 · 600 × 8 = 4,800. Also 6,000 × 0.8 and more. Turned-around facts work too.",
     "mistake": "Writes QR 7.99: takes away 1 dirham, not 8 dirhams."
    }
   },
@@ -197,6 +197,15 @@
    "look_for": {
     "right": "825; 825 − 300 = 525. For a difference, take 9 from BOTH numbers. Esraa added 9 to one.",
     "mistake": "Agrees with Esraa: thinks moving the 9 to the other number keeps the difference."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Add 1 more group, or take away 1 group.",
+   "ask": "41 × 15 has 1 more group of what number?",
+   "look_for": {
+    "right": "41 × 15 = 615 · 39 × 15 = 585 · 40 × 16 = 640. 40 × 14 = 560 works too.",
+    "mistake": "Adds 1 to 600 and writes 601."
    }
   }
  ]

@@ -152,9 +152,10 @@
     // pop-up also has the domain's explain pages (Tim, 25 Dec); a domain with no units of its own has a button with only those
     const exOf = q => (q && q.exE && q.DX && q.DX.explain ? { name: q.name, x: q.DX.explain } : null);
     const chal = (u, full, ex) => h('button', { key: u.id, type: 'button', className: 'pc-chal', 'data-challenge': u.id, 'data-challenge-name': u.name, 'data-challenge-explain': ex ? JSON.stringify(ex) : undefined, 'aria-haspopup': 'dialog', 'aria-expanded': 'false', title: 'Challenge: one open task for this unit. For early finishers, or the whole class at the end' }, '\u2605 Challenge' + (full ? ': ' + u.name : ''));
-    // the family page: one PDF in English and Arabic to send home (Tim, 26 Dec; lessons/_kit/family/build.js). Every unit has one, and
+    // the family page: one PDF in English and Arabic to send home (Tim, 26 Dec; lessons/_kit/family/build.js), opened in
+    // our PDF page (lessons/tests/view.js), which has Print and Feedback. Every unit has one, and
     // every domain, shown in the last unit of the last block of that domain. The file name comes from the id: G3.NF.1 = g3/nf-1.pdf
-    const famA = (id, name, what) => { const p = id.toLowerCase().split('.'); return h('a', { key: 'fam' + id, className: 'pc-fam', 'data-family': id, href: 'lessons/family/' + p[0] + '/' + (p[2] ? p[1] + '-' + p[2] : 'domain-' + p[1]) + '.pdf', target: '_blank', rel: 'noreferrer',
+    const famA = (id, name, what) => { const p = id.toLowerCase().split('.'); return h('a', { key: 'fam' + id, className: 'pc-fam', 'data-family': id, href: 'lessons/tests/view.html?paper=lessons/family/' + p[0] + '/' + (p[2] ? p[1] + '-' + p[2] : 'domain-' + p[1]) + '.pdf', target: '_blank', rel: 'noreferrer',
       title: 'Family page: one page in English and Arabic to send home ' + what + '. Key words, and one easy activity to do together.' }, 'Family page' + (name ? ': ' + name : '')); };
     // PK's blocks are topics, not domains, so a domain's page goes with the last block that teaches it
     const domOf = q => (q.u.kind === 'domain' ? q.u.dom : grade.id === 'PK' && q.units.length ? q.units[0].id.split('.')[1] : '');

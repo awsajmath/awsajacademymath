@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Match each digit to its place.",
-   "ask": "What is your answer?",
+   "say": "The word “and” shows the decimal point.",
+   "ask": "Which part comes before “and”?",
    "look_for": {
-    "right": "2, 1, 5 · six and two hundred fifteen thousandths",
-    "mistake": "Writing 215 in one box, or “six point two one five”."
+    "right": "Six and forty-two thousandths = 6.042 · forty-two and six thousandths = 42.006. These are the only 2 ways.",
+    "mistake": "Writes 6.42, but that is 42 hundredths."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is 0.637 in word form?",
    "look_for": {
-    "right": "1: 7 tenths · 2: 0.2 + 0.05 · 3: 637 thousandths · 4: 2, 1, 5",
+    "right": "1: 7 tenths · 2: 0.2 + 0.05 · 3: 637 thousandths · 4: Six and forty-two thousandths = 6.042 · forty-two and six thousandths = 42.006. These are the only 2 ways.",
     "mistake": "Says 637 hundredths for 2: names the wrong last place."
    }
   },
@@ -251,6 +251,15 @@
    "look_for": {
     "right": "9.042",
     "mistake": "Writes 9.42: leaves out the 0 tenths, but thousandths need 3 places."
+   }
+  },
+  {
+   "n": 29,
+   "say": "A digit 0 gives no part.",
+   "ask": "Which digits must be 0?",
+   "look_for": {
+    "right": "4.006 = 4 + 0.006 · 0.305 = 0.3 + 0.005. Check: only 2 digits are not 0. One is the thousandths.",
+    "mistake": "Leaves out the zeros and writes 4.6."
    }
   }
  ]

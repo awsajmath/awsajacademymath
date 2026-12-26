@@ -301,36 +301,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: 10² and 10³, and the difference.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "10² means 10 × 10.",
-   "10³ means 10 × 10 × 10: 100 × 10.",
-   "Difference: 1,000 − 100.",
-   "So 10² = 100, 10³ = 1,000, and the difference is 900."
+   "Choose 6². 6 × 6 = 36.",
+   "We need a little more than 4.",
+   "3² = 3 × 3 = 9.",
+   "So 6² + 3² = 36 + 9 = 45."
   ],
-  "why": "10 × 10 = 100, 100 × 10 = 1,000 and 1,000 − 100 = 900.",
+  "why": "A square number is a number × itself.",
   "say": [
-   "10 squared is 100.",
-   "10 cubed is 1,000.",
-   "1,000 − 100 = 900."
+   "Find each square first.",
+   "Then add.",
+   "6² + 3² = 45"
   ],
-  "answer": "10² = 100 and 10³ = 1,000. The difference is 900.",
-  "pic": {
-   "fp": "2o4ai3",
-   "make": [
-    ["Take a hundred square. It is 10 rows of 10. This is 10².", {"k": "sq100", "n": 100, "names": ["10^2"]}],
-    ["Stack 10 of these layers. It is 10 long, 10 wide and 10 high. This is 10³.", {"k": "box", "l": 10, "w": 10, "h": 10, "cubes": true, "fill": 10}],
-    ["The difference: take 1 layer of 10² away from the top. Count the layers that are left.", {"k": "box", "l": 10, "w": 10, "h": 10, "cubes": true, "fill": 9}]
-   ],
-   "see": [
-    ["10² is 10 × 10. Draw 10 rows of 10.", {"k": "arr", "r": 10, "c": 10, "as": "sq", "side": "10", "top": "10"}],
-    ["10³ is 10 × 10 × 10. The cube has 10 layers. The blue layer is 10².", {"k": "box", "l": 10, "w": 10, "h": 10, "cubes": true, "fill": 1}],
-    ["Draw the 10 layers in a bar. Each part is 10².", {"k": "bar", "rows": [{"top": "10^3", "n": [10, 100, "10^2", "g"]}]}],
-    ["To find the difference, cross out one part for 10².", {"k": "bar", "rows": [{"top": "10^3", "parts": [[100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "", "n", "x"]], "under": [[0, 8, "?"], [9, 9, "10^2"]]}]}],
-    ["So write 10², 10³ and the part that is left.", [{"k": "bar", "rows": [{"top": "10^3", "parts": [[100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "10^2", "g"], [100, "", "n", "x"]], "under": [[0, 8, "?"], [9, 9, "10^2"]]}]}, {"k": "eq", "rows": ["10^2 = ?", "10^3 = ?"], "size": 30}]]
-   ]
-  },
-  "fill": ["900", "100", "1,000"]
+  "answer": "6² + 3² = 45 · 7² + 2² = 53 · 5² + 5² = 50. Also 7² + 1², 7² + 3², 6² + 4² and 5² + 4².",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6² + ?² = ?"]}]], "write": [{"k": "eq", "rows": ["6² + ?² = ?"]}, {"k": "eq", "rows": ["6² + ?² = ?"]}, {"k": "eq", "rows": ["6² + 3² = ?"]}, {"k": "eq", "rows": ["6² + 3² = 45", "7² + 2² = 53", "5² + 5² = 50"]}]}
  },
  "exit-0": {
   "goal": "We find: 8² and 6³.",
@@ -567,5 +552,22 @@
    "<",
    "="
   ]
+ },
+ "youdo-10": {
+  "goal": "We find: all the answers that work.",
+  "steps": [
+   "2³ = 8 and 4³ = 64.",
+   "The square must be between 8 and 64.",
+   "The squares 9, 16, 25, 36 and 49 fit.",
+   "So the numbers are 3, 4, 5, 6 and 7."
+  ],
+  "why": "8² is 64. It is equal to 4³, not less.",
+  "say": [
+   "Find 2³ and 4³ first.",
+   "The numbers are 3,",
+   "4, 5, 6 and 7."
+  ],
+  "answer": "3, 4, 5, 6 and 7. There are 5 numbers.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2³ < ?² < 4³"]}]], "write": [{"k": "eq", "rows": ["2³ < ?² < 4³"]}, {"k": "eq", "rows": ["2³ < ?² < 4³"]}, {"k": "eq", "rows": ["2³ < ?² < 4³"]}, {"k": "eq", "rows": ["2³ < ?² < 4³"]}]}
  }
 }

@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "10 pieces take away 3 pieces leaves 7 tenths of a meter.",
-   "ask": "How much ribbon is left?",
+   "say": "There are 10 tenths between 2 and 3.",
+   "ask": "What number is 1 tenth more than 2.5?",
    "look_for": {
-    "right": "7/10 m = 0.7 m",
-    "mistake": "Writes 3/10: gives the part she used, not the part left."
+    "right": "2 6/10 = 2.6 · 2 7/10 = 2.7 · 2 9/10 = 2.9. Also 2.8.",
+    "mistake": "Writes 2.10 after 2.9."
    }
   },
   {
@@ -132,7 +132,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 5/10 . 0.5. · 2: A = 2.3 = 2 3/10 . B = 2.8 = 2 8/10 . · 3: 10 − 3 = 7 pieces. 7/10 m = 0.7 m.",
+    "right": "1: 5/10 . 0.5. · 2: A = 2.3 = 2 3/10 . B = 2.8 = 2 8/10 . · 3: 2 6/10 = 2.6 · 2 7/10 = 2.7 · 2 9/10 = 2.9. Also 2.8.",
     "mistake": "Mixes up tenths and hundredths: writes 0.05 for 5/10."
    }
   },
@@ -179,6 +179,15 @@
    "look_for": {
     "right": "No. 10 tenths make 1 whole, so after 0.9 comes 1. 0.10 is 1 tenth.",
     "mistake": "Agrees with Laith: says 0.10."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Each part is 1 tenth.",
+   "ask": "How many parts did you color red?",
+   "look_for": {
+    "right": "Red: 3/10 = 0.3 blue: 7/10 = 0.7. Check: red and blue make 10 tenths.",
+    "mistake": "Writes 3 parts as 0.03."
    }
   }
  ]

@@ -27,6 +27,8 @@
   "31db2bf188": "Smaller: 3 × 3 = 9 first. Ask, odd or even? Then 7 × 9.",
   "9c87caedff": "Fewer: show 5, 10, 15, 20 only. Student circles the even ones and says the last digit.",
   "15d54f7c23": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "2cca8c3d6e": "Give the first step: 15 + 3 = 18 is written. Student adds 3 two more times."
+  "2cca8c3d6e": "Give the first step: 15 + 3 = 18 is written. Student adds 3 two more times.",
+  "cac6ca6644": "Give the first number. The student finds the rest, then tries a different first number.",
+  "3e3b3868d4": "Do 1 way together. Then the student makes a different one."
  }
 }

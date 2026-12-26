@@ -451,49 +451,21 @@
   "fill": ["15"]
  },
  "youdo-7": {
-  "goal": "We find: which fractions are equivalent to 1/8.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "2/16: 2 × 8 = 16. Yes.",
-   "3/10: 3 × 8 = 24, not 10. No.",
-   "5/40: 5 × 8 = 40. Yes.",
-   "4/12: 4 × 8 = 32, not 12. No.",
-   "10/80: 10 × 8 = 80. Yes.",
-   "So circle 2/16, 5/40 and 10/80."
+   "Pick 1 half.",
+   "Multiply both numbers by 3.",
+   "1 × 3 = 3, and 2 × 3 = 6.",
+   "So 1 half = 3 sixths."
   ],
-  "why": "In every fraction equivalent to 1/8, the bottom is 8 times the top.",
+  "why": "Multiplying both numbers by the same number keeps the fraction equal.",
   "say": [
-   "Multiply the top by 8.",
-   "Is it the bottom number?",
-   "Then it is 1 eighth."
+   "The denominator is a multiple",
+   "of the first denominator.",
+   "1/2 = 3/6"
   ],
-  "answer": "2/16, 5/40 and 10/80 are equivalent to 1/8.",
-  "pic": {
-   "fp": "y8n7no",
-   "make": [
-    ["Fold a strip into 8 equal parts. Color 1 part. This is 1/8.", {"k": "frac", "items": [[1, 8, "1/8"]]}],
-    ["Fold each part into 2. How many small parts are colored? How many are there in all?", {"k": "frac", "items": [[1, 8, "1/8"], [2, 16, "?/?"]]}],
-    ["2 of the 16 small parts are colored. This is 2/16.", {"k": "frac", "items": [[1, 8, "1/8"], [2, 16, "2/16"]]}],
-    ["Put a strip in 10 parts under it. Color 3 parts. Do the ends line up?", {"k": "frac", "items": [[1, 8, "1/8"], [3, 10, "3/10", "g"]]}]
-   ],
-   "see": [
-    ["Look at the 5 cards. In 1/8, the bottom is 8 times the top.", {"k": "own", "marks": [], "crop": [-6, -6, 552, 124]}],
-    ["Try 2/16: 2 × 8 = ?", [{"k": "own", "marks": [["ring", 2, 2, 96, 108]], "crop": [-6, -6, 552, 124], "h": 120}, {"k": "tab", "head": ["Top", "Top × 8", "Bottom"], "rows": [["2", "?", "16"]]}]],
-    ["2 × 8 = 16. Is it the same as the bottom?", [{"k": "own", "marks": [["ring", 2, 2, 96, 108]], "crop": [-6, -6, 552, 124], "h": 120}, {"k": "tab", "head": ["Top", "Top × 8", "Bottom"], "rows": [["2", "16", "16"]]}]],
-    ["Try 3/10 and 5/40. 3 × 8 = ? and 5 × 8 = ?", [{"k": "own", "marks": [["ring", 112, 2, 96, 108], ["ring", 222, 2, 96, 108]], "crop": [-6, -6, 552, 124], "h": 120}, {"k": "tab", "head": ["Top", "Top × 8", "Bottom"], "rows": [["2", "16", "16"], ["3", "?", "10"], ["5", "?", "40"]]}]],
-    ["3 × 8 = 24 and 5 × 8 = 40. Are they the same as the bottoms?", [{"k": "own", "marks": [["ring", 112, 2, 96, 108], ["ring", 222, 2, 96, 108]], "crop": [-6, -6, 552, 124], "h": 120}, {"k": "tab", "head": ["Top", "Top × 8", "Bottom"], "rows": [["2", "16", "16"], ["3", "24", "10"], ["5", "40", "40"]]}]],
-    ["Try 4/12 and 10/80. 4 × 8 = ? and 10 × 8 = ?", [{"k": "own", "marks": [["ring", 332, 2, 96, 108], ["ring", 442, 2, 96, 108]], "crop": [-6, -6, 552, 124], "h": 120}, {"k": "tab", "head": ["Top", "Top × 8", "Bottom"], "rows": [["2", "16", "16"], ["3", "24", "10"], ["5", "40", "40"], ["4", "?", "12"], ["10", "?", "80"]]}]],
-    ["4 × 8 = 32. Is it the same as the bottom? Now you find 10 × 8.", [{"k": "own", "marks": [["ring", 332, 2, 96, 108], ["ring", 442, 2, 96, 108]], "crop": [-6, -6, 552, 124], "h": 120}, {"k": "tab", "head": ["Top", "Top × 8", "Bottom"], "rows": [["2", "16", "16"], ["3", "24", "10"], ["5", "40", "40"], ["4", "32", "12"], ["10", "?", "80"]]}]],
-    ["So circle every card where the top × 8 makes the bottom.", [{"k": "own", "marks": [], "crop": [-6, -6, 552, 124], "h": 130}, {"k": "tab", "head": ["Top", "Top × 8", "Bottom"], "rows": [["2", "16", "16"], ["3", "24", "10"], ["5", "40", "40"], ["4", "32", "12"], ["10", "?", "80"]]}]]
-   ],
-   "write": [
-    [{"k": "own", "marks": [["ring", 2, 2, 96, 108]], "crop": [-6, -6, 552, 124], "h": 120}, {"k": "tab", "head": ["Top", "Top × 8", "Bottom", "Same?"], "rows": [["2", "16", "16", "yes"]]}],
-    [{"k": "own", "marks": [["ring", 112, 2, 96, 108]], "crop": [-6, -6, 552, 124], "h": 120}, {"k": "tab", "head": ["Top", "Top × 8", "Bottom", "Same?"], "rows": [["2", "16", "16", "yes"], ["3", "24", "10", "no"]]}],
-    [{"k": "own", "marks": [["ring", 222, 2, 96, 108]], "crop": [-6, -6, 552, 124], "h": 120}, {"k": "tab", "head": ["Top", "Top × 8", "Bottom", "Same?"], "rows": [["2", "16", "16", "yes"], ["3", "24", "10", "no"], ["5", "40", "40", "yes"]]}],
-    [{"k": "own", "marks": [["ring", 332, 2, 96, 108]], "crop": [-6, -6, 552, 124], "h": 120}, {"k": "tab", "head": ["Top", "Top × 8", "Bottom", "Same?"], "rows": [["2", "16", "16", "yes"], ["3", "24", "10", "no"], ["5", "40", "40", "yes"], ["4", "32", "12", "no"]]}],
-    [{"k": "own", "marks": [["ring", 442, 2, 96, 108]], "crop": [-6, -6, 552, 124], "h": 120}, {"k": "tab", "head": ["Top", "Top × 8", "Bottom", "Same?"], "rows": [["2", "16", "16", "yes"], ["3", "24", "10", "no"], ["5", "40", "40", "yes"], ["4", "32", "12", "no"], ["10", "80", "80", "yes"]]}],
-    [{"k": "own", "marks": [["ring", 2, 2, 96, 108, "b"], ["ring", 222, 2, 96, 108, "b"], ["ring", 442, 2, 96, 108, "b"]], "crop": [-6, -6, 552, 124], "h": 130}, {"k": "tab", "head": ["Top", "Top × 8", "Bottom", "Same?"], "rows": [["2", "16", "16", "yes"], ["3", "24", "10", "no"], ["5", "40", "40", "yes"], ["4", "32", "12", "no"], ["10", "80", "80", "yes"]]}]
-   ]
-  }
+  "answer": "1/2 = 3/6 · 1/2 = 4/8 · 1/3 = 2/6. Also 1 fourth = 2 eighths.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1/? = ?/?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1/? = ?/?"]}], [{"k": "own"}, {"k": "eq", "rows": ["1/? = 3/?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["1/2 = 3/6", "1/2 = 4/8", "1/3 = 2/6"]}]]}
  },
  "exit-1": {
   "goal": "We find: a fraction equivalent to 1/3.",
@@ -526,5 +498,22 @@
   },
   "note": "Any equivalent fraction is correct, such as 2/6 or 3/9. The bars show 4/12.",
   "fill": ["4", "12"]
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick a denominator that goes into 12: 3.",
+   "3 × 4 = 12, so multiply by 4.",
+   "1 × 4 = 4.",
+   "So 1 third = 4 twelfths."
+  ],
+  "why": "Splitting each part into 4 keeps the amount the same.",
+  "say": [
+   "Multiply the top and the bottom",
+   "by the same number.",
+   "1/2 = 6/12"
+  ],
+  "answer": "1/2 = 6/12 · 1/3 = 4/12 · 1/4 = 3/12. Also 6 and 2, 12 and 1, or 1 and 12.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/? = ?/12"]}]], "write": [{"k": "eq", "rows": ["1/? = ?/12"]}, {"k": "eq", "rows": ["1/? = ?/12"]}, {"k": "eq", "rows": ["1/? = ?/12"]}, {"k": "eq", "rows": ["1/2 = 6/12", "1/3 = 4/12", "1/4 = 3/12"]}]}
  }
 }

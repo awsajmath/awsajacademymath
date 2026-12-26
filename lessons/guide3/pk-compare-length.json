@@ -15,8 +15,9 @@
   {"n": 13, "say": "Put the ribbons in order, longest first.", "ask": "Which ribbon is the longest?", "look_for": {"right": "Pink (longest), green, blue (shortest).", "mistake": "Orders by color or by where they lie."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "Do the worms start at the same place?", "look_for": {"right": "the pink worm (top)", "mistake": "Looks at one end only."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "Which 2 ribbons end at the same place?", "look_for": {"right": "the red ribbon and the green ribbon", "mistake": "Looks at one end only."}},
-  {"n": 16, "say": "Let's check our answers.", "ask": "Which 2 ribbons are the same length?", "look_for": {"right": "1: the pink worm (top) · 2: the red ribbon and the green ribbon", "mistake": "Circles the 2 ribbons next to each other."}},
-  {"n": 17, "say": "Compare the ends.", "ask": "Which one is longer?", "look_for": {"right": "The purple ribbon is longer than the pencil.", "mistake": "Circles the pencil: picks the one on top."}},
-  {"n": 18, "say": "Look at the 2 pencils.", "ask": "Which pencil is shorter?", "look_for": {"right": "The purple pencil (bottom).", "mistake": "Circles the longer pencil."}},
-  {"n": 19, "say": "Draw a worm longer than the yellow worm.", "ask": "Where does your worm start?", "look_for": {"right": "At the start line, and it goes further than the yellow worm.", "mistake": "Starts the worm somewhere else."}}
+  {"n": 16, "say": "All the ribbons start together. Look at the ends.", "ask": "Does this ribbon go past the red one?", "look_for": {"right": "Find all 3. One ribbon is the same length.", "mistake": "Colors the ribbon that is the same length."}},
+  {"n": 17, "say": "Let's check our answers.", "ask": "Which 2 ribbons are the same length?", "look_for": {"right": "1: the pink worm (top) · 2: the red ribbon and the green ribbon · 3: Find all 3. One ribbon is the same length.", "mistake": "Circles the 2 ribbons next to each other."}},
+  {"n": 18, "say": "Compare the ends.", "ask": "Which one is longer?", "look_for": {"right": "The purple ribbon is longer than the pencil.", "mistake": "Circles the pencil: picks the one on top."}},
+  {"n": 19, "say": "Look at the 2 pencils.", "ask": "Which pencil is shorter?", "look_for": {"right": "The purple pencil (bottom).", "mistake": "Circles the longer pencil."}},
+  {"n": 20, "say": "Draw a worm longer than the yellow worm.", "ask": "Where does your worm start?", "look_for": {"right": "At the start line, and it goes further than the yellow worm.", "mistake": "Starts the worm somewhere else."}}
  ]}

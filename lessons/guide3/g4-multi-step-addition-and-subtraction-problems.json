@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Add the 100 to make 1,000, then share it into 4 equal bars.",
-   "ask": "How many stickers does each child have?",
+   "say": "The 2 parts make 600.",
+   "ask": "What is half of 600?",
    "look_for": {
-    "right": "Wafa 250, Jassim 500, Amir 150",
-    "mistake": "Shares 900 into 4 bars to get 225: forgets to add the 100 first."
+    "right": "Hamad 250 Mona 350 Mona has 100 more · Hamad 200 Mona 400 Mona has 200 more · Hamad 290 Mona 310 Mona has 20 more. Hamad must have fewer than 300.",
+    "mistake": "Finds the 2 parts, but not the difference."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 82 pages read. 41 pages left. · 2: A spends 1,005, left 795. B spends 1,065, left 735. Family A has QR 60 more. · 3: 900 + 100 = 1,000 = 4 equal bars of 250. Wafa 250, Jassim 500, Amir 150.",
+    "right": "1: 82 pages read. 41 pages left. · 2: A spends 1,005, left 795. B spends 1,065, left 735. Family A has QR 60 more. · 3: Hamad 250 Mona 350 Mona has 100 more · Hamad 200 Mona 400 Mona has 200 more · Hamad 290 Mona 310 Mona has 20 more. Hamad must have fewer than 300.",
     "mistake": "Writes 82 for problem 1: stops at the pages read, the hidden step."
    }
   },
@@ -233,6 +233,15 @@
    "look_for": {
     "right": "5,284 ÷ 2 = 2,642. The numbers are 2,642 and 3,842.",
     "mistake": "Writes 3,242 and 3,242: halves 6,484 without taking off the difference."
+   }
+  },
+  {
+   "n": 27,
+   "say": "The bigger number is 300 more.",
+   "ask": "What is 300 more than your first number?",
+   "look_for": {
+    "right": "100 and 400 total 500 · 200 and 500 total 700 · 150 and 450 total 600. The smaller number must be less than 350.",
+    "mistake": "Makes 2 numbers with a total of 300."
    }
   }
  ]

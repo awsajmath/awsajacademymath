@@ -15,8 +15,9 @@
   {"n": 13, "say": "Copy the pattern, then keep it going.", "ask": "What comes after the feather?", "look_for": {"right": "Shell, feather, then shell, feather.", "mistake": "Adds a new object, like a leaf."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "What part repeats?", "look_for": {"right": "red", "mistake": "Colors the same color again."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What color comes first?", "look_for": {"right": "red, yellow, red, yellow", "mistake": "Colors all the same color."}},
-  {"n": 16, "say": "Let's check our answers.", "ask": "What comes after blue?", "look_for": {"right": "1: red · 2: red, yellow, red, yellow", "mistake": "Colors 2 yellows together."}},
-  {"n": 17, "say": "Copy the train and add the next cube.", "ask": "What color comes next?", "look_for": {"right": "Blue, yellow, blue, yellow, then blue.", "mistake": "Adds yellow after yellow."}},
-  {"n": 18, "say": "Say the pattern first.", "ask": "What comes next?", "look_for": {"right": "The car.", "mistake": "Circles the ball: repeats the last one, not the next."}},
-  {"n": 19, "say": "Draw the next 2.", "ask": "What comes after the dot?", "look_for": {"right": "A dot, then a ring.", "mistake": "Draws 2 dots."}}
+  {"n": 16, "say": "Make a pattern with your body. Do it 3 times.", "ask": "What comes next in your pattern?", "look_for": {"right": "My pattern is clap, stomp, clap, stomp, clap, stomp. Any 2 cards work. Keep the same order.", "mistake": "Does one action 2 times in a row."}},
+  {"n": 17, "say": "Let's check our answers.", "ask": "What comes after blue?", "look_for": {"right": "1: red · 2: red, yellow, red, yellow · 3: My pattern is clap, stomp, clap, stomp, clap, stomp. Any 2 cards work. Keep the same order.", "mistake": "Colors 2 yellows together."}},
+  {"n": 18, "say": "Copy the train and add the next cube.", "ask": "What color comes next?", "look_for": {"right": "Blue, yellow, blue, yellow, then blue.", "mistake": "Adds yellow after yellow."}},
+  {"n": 19, "say": "Say the pattern first.", "ask": "What comes next?", "look_for": {"right": "The car.", "mistake": "Circles the ball: repeats the last one, not the next."}},
+  {"n": 20, "say": "Color one, then the other. Keep going.", "ask": "Which color comes next?", "look_for": {"right": "My pattern is green, yellow, green, yellow. Any 2 colors work. They take turns.", "mistake": "Puts the same color 2 times in a row."}}
  ]}

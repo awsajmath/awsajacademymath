@@ -79,9 +79,9 @@ ${INSIDE}
     }
     if (!GROW) for (const c of mine) {                                            // a small picture grows, up to its own size
       const P = pics(c); if (P.length !== 1 || bad(c)) continue;
-      const s = P[0], n = parseFloat(s.getAttribute('width')) || s.viewBox.baseVal.width, W0 = R(s).width; let W = W0;
-      while (W * 1.04 <= Math.min(n * 1.05, R(c).width * .92)) { const st = s.style.cssText; size(s, 1.04); if (bad(c)) { s.style.cssText = st; delete out.svg[s.dataset.wp]; if (W > W0) out.svg[s.dataset.wp] = [R(s).width, R(s).height]; break; } W = R(s).width; }
-      if (W < W0 * 1.12 && W > W0) delete out.svg[s.dataset.wp];
+      const s = P[0], n = parseFloat(s.getAttribute('width')) || s.viewBox.baseVal.width, W0 = R(s).width, fit0 = out.svg[s.dataset.wp], back = () => { if (fit0) out.svg[s.dataset.wp] = fit0; else delete out.svg[s.dataset.wp]; }; let W = W0;   // fit0 = the size it was made smaller to, above
+      while (W * 1.04 <= Math.min(n * 1.05, R(c).width * .92)) { const st = s.style.cssText; size(s, 1.04); if (bad(c)) { s.style.cssText = st; back(); if (W > W0) out.svg[s.dataset.wp] = [R(s).width, R(s).height]; break; } W = R(s).width; }
+      if (W < W0 * 1.12 && W > W0) back();
     }
     // the PDF printer does not make a wide picture narrower to fit: every picture says its real size
     if (!GROW) for (const c of mine) for (const s of pics(c)) { const w = R(s); if (!out.svg[s.dataset.wp] && Math.abs((/px$/.test(s.style.width) ? parseFloat(s.style.width) : 0) - w.width) > 2) out.svg[s.dataset.wp] = [w.width, w.height]; }

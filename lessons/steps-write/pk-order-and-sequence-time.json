@@ -392,28 +392,37 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: what happens finally.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Look: an egg, then a crack.",
-   "What comes out of the egg?",
-   "So a chick comes out. Draw it."
+   "Draw a tower of 1 cube.",
+   "Draw a tower of 3 cubes.",
+   "Draw a tower of 6 cubes.",
+   "So 1, 3, 6 goes from short to tall."
   ],
-  "why": "Finally means at the end. The egg cracks and the chick comes out.",
+  "why": "In this order each tower is taller than the last.",
   "say": [
-   "First the egg.",
-   "Then the crack.",
-   "Finally the chick."
+   "Each tower is taller",
+   "than the one before.",
+   "1, 3,",
+   "6 goes from short to tall."
   ],
-  "answer": "Finally, the chick comes out.",
-  "pic": {
-   "fp": "1wg47my",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -8, 442, 146]},
-    {"k": "own", "crop": [-8, -8, 442, 146], "marks": [["t", 361, 65, "?", "k", 30]]},
-    {"k": "own", "crop": [-8, -8, 442, 146], "marks": [["paint", "M331.3 78.4L340.4 71.6L349.4 80.7L360.8 71.6L372.2 80.7L381.2 71.6L390.3 78.4Q390.3 110.2 360.8 110.2Q331.3 110.2 331.3 78.4Z", "y"], ["paint", "M342.8 62.0a18.0 15.0 0 1 0 36.0 0a18.0 15.0 0 1 0 -36.0 0Z", "y", 1], ["paint", "M354.8 45.2a10.5 10.5 0 1 0 21.0 0a10.5 10.5 0 1 0 -21.0 0Z", "y", 1], ["paint", "M374.5 43.2L383.8 46.2L374.5 49.2Z", "o", 1], ["path", "M366.3 42.7h4.0", "k"], ["path", "M349.6 59.5Q358.3 68.2 367.0 60.7", "k"], ["path", "M357.1 76.2L355.8 80.2", "o"], ["path", "M365.8 76.2L367.0 80.2", "o"]]}
-   ]
-  }
+  "answer": "1, 3, 6 goes from short to tall. 2, 3, 4 also works. All 3 are different.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M155 285.86h47.14v47.14h-47.14z", "r"], ["paint", "M296.43 191.57h47.14v47.14h-47.14z", "b"], ["paint", "M296.43 238.71h47.14v47.14h-47.14z", "b"], ["paint", "M296.43 285.86h47.14v47.14h-47.14z", "b"], ["paint", "M437.86 50.14h47.14v47.14h-47.14z", "g"], ["paint", "M437.86 97.29h47.14v47.14h-47.14z", "g"], ["paint", "M437.86 144.43h47.14v47.14h-47.14z", "g"], ["paint", "M437.86 191.57h47.14v47.14h-47.14z", "g"], ["paint", "M437.86 238.71h47.14v47.14h-47.14z", "g"], ["paint", "M437.86 285.86h47.14v47.14h-47.14z", "g"]]}]}
+ },
+ "youdo-4": {
+  "goal": "We find: our own problem that works.",
+  "steps": [
+   "First I get bread. Draw it.",
+   "Then I put cheese on it. Draw it.",
+   "Finally I eat the sandwich. Draw it.",
+   "So my story is in order."
+  ],
+  "why": "Some things must happen before other things.",
+  "say": [
+   "Draw what comes first, then, finally.",
+   "My story is in order."
+  ],
+  "answer": "My story is in order. Try: wash hands, eat, clean the plate.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M42.87 150.6L42.87 90.8C15.27 65.5 42.87 40.2 68.17 44.8L137.17 44.8C162.47 40.2 190.07 65.5 162.47 90.8L162.47 150.6z", "o"], ["paint", "M260.2 150.6L260.2 90.8C232.6 65.5 260.2 40.2 285.5 44.8L354.5 44.8C379.8 40.2 407.4 65.5 379.8 90.8L379.8 150.6z", "o"], ["paint", "M359 67L359 145L281 145L281 67z", "y"], ["paint", "M449.33 100a60 60 0 1 0 120 0a60 60 0 1 0 -120 0z", "y"], ["path", "M489.33 78h.1", "k"], ["path", "M527.33 78h.1", "k"], ["path", "M501.33 122Q527.33 140 553.33 114", "k"], ["paint", "M553.81 146.2L624.85 146.2L624.85 155.08L553.81 155.08z", "o"], ["paint", "M550.85 138.8L627.81 138.8L627.81 146.2L550.85 146.2z", "g"], ["paint", "M553.81 130.66L624.85 130.66L624.85 138.8L553.81 138.8z", "y"], ["paint", "M553.81 130.66L589.33 89.96L624.85 130.66z", "o"]]}]}
  }
 }

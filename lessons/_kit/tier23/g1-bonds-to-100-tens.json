@@ -27,6 +27,7 @@
   "b42fa50ef1": "Give the fact: 1 + 9 = 10 is written. Student makes it tens: 10 + 90. Then one more.",
   "5cb6fc1085": "Give the fact: 8 + 2 = 10 is written. Student says it as tens: 8 tens + 2 tens.",
   "ee7b63e947": "Choice of 2: show 20 + 8 and 20 + 80. Ask, which makes 100?",
-  "2956de89fe": "Prerequisite first: 5 + 5 = 10. Then 5 tens + 5 tens."
+  "2956de89fe": "Prerequisite first: 5 + 5 = 10. Then 5 tens + 5 tens.",
+  "18792c0687": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

@@ -340,43 +340,39 @@
   "keep": [1, 2, {"k": "gk", "p": [["bar", [["", [[12, "12", "r"], [12, "12", "r"], [12, "12", "r"], [12, "12", "r"], [12, "12", "r"], [12, "12", "r"]]]], {"top": "72 pens"}], ["eq", "60 + 12 = {b:72}", 36]]}, {"k": "gk", "p": [["bar", [["", [[20, "20", "b"], [52, "?", "e"]]]], {"top": "72 pens"}], ["eq", "72 − 20 = [?]", 36]]}, {"k": "gk", "p": [["bar", [["", [[20, "20 to Class A", "b"], [52, "52 left", "g"]]]], {"top": "72 pens"}], ["eq", "72 − 20 = {b:52}", 36]]}]
  },
  "youdo-6": {
-  "goal": "We find: 13 × 12 = 13 × 10 + 13 × 2 = ?",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Use Luay's method: split 12 into 10 and 2.",
-   "13 × 10 = 130.",
-   "13 × 2 = 26.",
-   "Add the 2 parts: 130 + 26.",
-   "So 13 × 12 = 130 + 26 = 156."
+   "72 ÷ 12 = 6, so there are 6 boxes.",
+   "Sara has 1 box. Omar has 5 boxes.",
+   "1 × 12 = 12 and 5 × 12 = 60.",
+   "So Sara has 12 eggs and Omar has 60 eggs."
   ],
-  "why": "13 groups of 12 is 13 tens and 13 twos: 130 + 26 = 156.",
+  "why": "6 boxes can be shared in different ways.",
   "say": [
-   "Split 12 into 10 and 2.",
-   "13 × 10 = 130.",
-   "13 × 2 = 26.",
-   "130 + 26 = 156."
+   "Both numbers are multiples of 12.",
+   "Sara: 12 eggs Omar: 60 eggs"
   ],
-  "answer": "13 × 12 = 130 + 26 = 156.",
-  "keep": [0, {"k": "gk", "p": [["row", ["arr", 13, 12, {"v": 10}], ["col", ["eq", "{r:13 × 10} = {r:130}", 34], ["eq", "{b:13 × 2} = [?]", 34]], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["arr", 13, 12, {"v": 10}], ["col", ["eq", "{r:13 × 10} = {r:130}", 34], ["eq", "{b:13 × 2} = {b:26}", 34]], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["arr", 13, 12, {"v": 10}], ["col", ["eq", "{r:13 × 10} = {r:130}", 34], ["eq", "{b:13 × 2} = {b:26}", 34], ["eq", "{r:130} + {b:26} = [?]", 34]], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["arr", 13, 12, {"v": 10}], ["col", ["eq", "{r:13 × 10} = {r:130}", 34], ["eq", "{b:13 × 2} = {b:26}", 34], ["eq", "{r:130} + {b:26} = {b:156}", 34]], {"gap": 30}]]}]
+  "answer": "Sara: 12 eggs Omar: 60 eggs · Sara: 24 eggs Omar: 48 eggs · Sara: 36 eggs Omar: 36 eggs. Also 48 and 24, or 60 and 12.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Sara: 12 eggs Omar: ? eggs"]}]], "write": [{"k": "eq", "rows": ["Sara: 12 eggs Omar: ? eggs"]}, {"k": "eq", "rows": ["Sara: 12 eggs Omar: ? eggs"]}, {"k": "eq", "rows": ["Sara: 12 eggs Omar: 60 eggs"]}, {"k": "eq", "rows": ["Sara: 12 eggs Omar: 60 eggs", "Sara: 24 eggs Omar: 48 eggs", "Sara: 36 eggs Omar: 36 eggs"]}]}
  },
  "youdo-7": {
-  "goal": "We find: 3 × QR 12, then the change from QR 50.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Draw a bar model. The whole is QR 50, the money paid.",
-   "Find the cost: 3 × QR 12. Count in 12s: 12, 24, 36.",
-   "The cost is QR 36.",
-   "Jump from QR 36 to QR 40: QR 4.",
-   "Jump from QR 40 to QR 50: QR 10.",
-   "So QR 4 + QR 10 = QR 14. Ali gets QR 14 change."
+   "1 notebook: 50 − 12 = 38.",
+   "2 notebooks: 50 − 24 = 26.",
+   "3 notebooks: 50 − 36 = 14.",
+   "4 notebooks: 50 − 48 = 2. 5 notebooks cost too much.",
+   "So he could have QR 38, 26, 14 or 2."
   ],
-  "why": "First we find the total cost. Then we count up to the money paid.",
+  "why": "Each new notebook takes away QR 12 more.",
   "say": [
-   "3 notebooks cost QR 36.",
-   "Count up to QR 50.",
-   "The change is QR 14."
+   "He can buy 1,",
+   "2, 3 or 4 notebooks.",
+   "He could have QR 38,",
+   "26, 14 or 2."
   ],
-  "answer": "QR 14",
-  "keep": [0, {"k": "open", "stops": ["0", "QR 12", "QR 24", "?"], "jumps": [[0, 1, "QR 12"], [1, 2, "QR 12"], [2, 3, "QR 12"]]}, {"k": "bar", "rows": [{"parts": [[36, "QR 36", "r"], [14, "?", "y", "d"]], "top": "QR 50"}]}, {"k": "open", "stops": ["QR 36", "QR 40", "QR 50"], "jumps": [[0, 1, "QR 4"]]}, {"k": "open", "stops": ["QR 36", "QR 40", "QR 50"], "jumps": [[0, 1, "QR 4"], [1, 2, "QR 10"]]}, {"k": "open", "stops": ["QR 36", "QR 40", "QR 50"], "jumps": [[0, 1, "QR 4"], [1, 2, "QR 10"], [0, 2, "QR 14", "b"]]}],
-  "makePics": [-1, -1, {"k": "open", "stops": ["QR 36", "QR 50"], "jumps": []}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1"], {}], ["t", "QR 36 → QR 40", "b", 30]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n10"], {}], ["t", "QR 36 → QR 50", "b", 30]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n10"], {}], ["t", "?", "r", 40]]}]
+  "answer": "QR 38, QR 26, QR 14 and QR 2.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["QR ?"]}]], "write": [{"k": "eq", "rows": ["QR ?"]}, {"k": "eq", "rows": ["QR ?"]}, {"k": "eq", "rows": ["QR ?"]}, {"k": "eq", "rows": ["QR ?"]}, {"k": "eq", "rows": ["QR ?"]}]}
  },
  "exit-0": {
   "goal": "We find: 5 × 7, 24 ÷ 8, 12 × 10 and 90 ÷ 9.",

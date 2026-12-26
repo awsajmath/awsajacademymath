@@ -246,22 +246,20 @@
   "makePics": [-1, {"k": "own", "marks": [["path", "M120.0,120.0 L188.2,120.0 A68.2,68.2 0 0 1 120.0,188.2 Z", "o"], ["t", 148.0, 148.0, "1", "k", 28], ["path", "M120.0,120.0 L120.0,188.2 A68.2,68.2 0 0 1 51.8,120.0 Z", "o"], ["t", 92.0, 148.0, "2", "k", 28]], "h": 330}]
  },
  "youdo-6": {
-  "goal": "We find: how many degrees Mo turns in all, and what turn that is.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Mo turns 90°, then 180° more, the same way.",
-   "Add: 90° + 180°.",
-   "A quarter turn is 90°. Count the quarter turns: 1, 2, 3.",
-   "So 90° + 180° = 270°. Mo turns 270°, a three-quarter turn."
+   "A full turn is 12 numbers.",
+   "A quarter turn is 12 ÷ 4 = 3 numbers.",
+   "Start at 2. Count on 3: 3, 4, 5.",
+   "So it can turn from 2 to 5."
   ],
-  "why": "Both turns go the same way, so we add them; 3 quarter turns make a three-quarter turn.",
+  "why": "90° is 1 of 4 equal parts of 360°.",
   "say": [
-   "I add the turns.",
-   "90 + 180 = 270.",
-   "A three-quarter turn."
+   "90° is a quarter turn.",
+   "from 12 to 3"
   ],
-  "answer": "90° + 180° = 270°. That is a three-quarter turn.",
-  "keep": [0, [{"k": "angle", "parts": [[180, "180°", "r"], [90, "90°", "b"]], "from": -180, "turn": 360}, {"k": "eq", "rows": ["90° + 180° = ?"]}], [{"k": "angle", "parts": [[90, "3", "r"], [90, "2", "r"], [90, "1", "b"]], "from": -180, "turn": 360}, {"k": "eq", "rows": ["1, 2, 3 quarter turns"]}], [{"k": "angle", "parts": [[180, "180°", "r"], [90, "90°", "b"]], "from": -180, "turn": 360}, {"k": "eq", "rows": ["90° + 180° = 270°", "a three-quarter turn"]}]],
-  "seePics": [-1, [{"k": "angle", "parts": [[180, "180°", "r"], [90, "90°", "b"]], "from": -180, "turn": 360}, {"k": "eq", "rows": ["90° + 180° = ?"]}], {"k": "angle", "parts": [[90, "3", "r"], [90, "2", "r"], [90, "1", "b"]], "from": -180, "turn": 360}, {"k": "eq", "rows": ["Mo turns ?°", "a ? turn"]}]
+  "answer": "From 12 to 3 · from 2 to 5 · from 10 to 1. It always moves past 3 numbers. Any start works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["from 12 to ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["from 12 to ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["line", 320.0, 134, 320.0, 52, "b"], ["line", 320.0, 134, 402.0, 134, "r"], ["path", "M326.48 72.34A62 62 0 0 1 381.66 127.52M369.85 115.99L381.66 127.52L386.78 109.88", "g"], ["t", 496.0, 46, "90°", "g", 30]]}, {"k": "eq", "rows": ["from 12 to 3", "from 2 to 5", "from 10 to 1"]}]]}
  },
  "warm-3": {
   "goal": "We find: 456 + 375 = .",
@@ -475,5 +473,21 @@
     ["So circle the angle that opens more than the square corner.", {"k": "own", "marks": [["line", 54, 107.2, 54, 15.200000000000003, "r"], ["line", 54, 107.2, 146, 107.2, "r"], ["path", "M70,107.2 V91.2 H54", "r"], ["line", 562.3, 110.1, 562.3, 18.099999999999994, "r"], ["line", 562.3, 110.1, 654.3, 110.1, "r"], ["path", "M578.3,110.1 V94.1 H562.3", "r"]]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "A full turn is 360°.",
+   "Start with a quarter turn: 90°.",
+   "360 − 90 = 270. That is a three-quarter turn.",
+   "So 90° + 270° = 360°."
+  ],
+  "why": "The turns add up to 4 quarter turns.",
+  "say": [
+   "A full turn is 360°.",
+   "90° + 270° = 360°"
+  ],
+  "answer": "90° + 270° = 360° · 180° + 180° = 360° · 90° + 90° + 180° = 360°. Also 90 four times. Order does not matter.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?° + ?° = 360°"]}]], "write": [{"k": "eq", "rows": ["?° + ?° = 360°"]}, {"k": "eq", "rows": ["90° + ?° = 360°"]}, {"k": "eq", "rows": ["90° + 270° = 360°"]}, {"k": "eq", "rows": ["90° + 270° = 360°", "180° + 180° = 360°", "90° + 90° + 180° = 360°"]}]}
  }
 }

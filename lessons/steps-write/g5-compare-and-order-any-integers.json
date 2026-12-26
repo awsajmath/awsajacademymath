@@ -556,5 +556,22 @@
    ]
   },
   "fill": ["M"]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Both numbers start with 3 millions and 4 hundred thousands.",
+   "Look at the ten thousands: pick 5 and 2.",
+   "5 is greater than 2.",
+   "So 3,452,000 > 3,425,000."
+  ],
+  "why": "The first different digit from the left decides.",
+  "say": [
+   "Compare from the left,",
+   "one place at a time.",
+   "3,452,000 > 3,425,000"
+  ],
+  "answer": "3,452,000 > 3,425,000 · 3,490,100 > 3,409,100. Check: find the first place where the digits are different.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? > ?"]}]], "write": [{"k": "eq", "rows": ["? > ?"]}, {"k": "eq", "rows": ["? > ?"]}, {"k": "eq", "rows": ["? > ?"]}, {"k": "eq", "rows": ["3,452,000 > 3,425,000", "3,490,100 > 3,409,100"]}]}
  }
 }

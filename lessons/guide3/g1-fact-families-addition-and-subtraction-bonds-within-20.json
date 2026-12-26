@@ -21,7 +21,7 @@
   {"n": 19, "say": "The top circle is the whole.", "ask": "What is 5 + 6?", "look_for": {"right": "11 · 5", "mistake": "Writes 11 − 6 = 6, copying the part."}},
   {"n": 20, "say": "The biggest number is the whole.", "ask": "What is 17 − 15?", "look_for": {"right": "17 · 2 · 15", "mistake": "Writes 15 − 17, putting the part first."}},
   {"n": 21, "say": "The = sign can come first.", "ask": "Is 10 = 7 + 3 right?", "look_for": {"right": "Cross out 7 − 3 = 10 and 3 − 10 = 7.", "mistake": "Crosses out 10 = 7 + 3 because = comes first."}},
-  {"n": 22, "say": "The top bar is the whole.", "ask": "What goes with 11 to make 18?", "look_for": {"right": "7 · 11 · 7 · 11", "mistake": "Writes 18 − 11 = 11, copying a number."}},
+  {"n": 22, "say": "Break 15 into 2 parts first.", "ask": "What goes with 9 to make 15?", "look_for": {"right": "9 + 6 = 15 and 15 − 9 = 6 · 12 + 3 = 15 and 15 − 12 = 3. Any 2 parts that make 15 work.", "mistake": "Starts the subtract fact with a part: 9 − 6."}},
   {"n": 23, "say": "Use the fact family to help.", "ask": "What goes with 13 to make 15?", "look_for": {"right": "2 · 2", "mistake": "Writes 28, adding 13 and 15."}},
   {"n": 24, "say": "The top bar is the whole.", "ask": "How many cars in all?", "look_for": {"right": "16 · 16 − 9 = 7", "mistake": "Writes 16 − 9 = 9, copying a part."}},
   {"n": 25, "say": "Find the whole first.", "ask": "Which number is the whole?", "look_for": {"right": "4 · 9 · 4 · 9", "mistake": "Writes 13 − 9 = 9, copying a number."}},

@@ -388,42 +388,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: where the arrow for 1 kg 800 g goes.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Each space is 100 g.",
-   "The middle mark is 5 spaces. It is 1 kg 500 g.",
-   "Count on from 500: 600, 700, 800.",
-   "So draw the arrow to the 8th mark after 1 kg."
+   "1 interval is 100 g.",
+   "Draw arrow A on the 2nd mark: 1 kg 200 g.",
+   "300 g is 3 intervals. Count on 3 marks.",
+   "So arrow B shows 1 kg 500 g."
   ],
-  "why": "Each space is 100 g, so 800 g is 8 spaces.",
+  "why": "3 intervals of 100 g are 300 g.",
   "say": [
-   "Each space is 100 g.",
-   "The middle is 500 g.",
-   "Count on to 800 g."
+   "1 interval is 100 g.",
+   "A: 1 kg 200 g B:",
+   "1 kg 500 g"
   ],
-  "answer": "The arrow is on the 8th mark after 1 kg.",
-  "pic": {
-   "fp": "1n1lc9x",
-   "make": [
-    ["Make a paper strip from 1 kg to 2 kg. It has 10 spaces of 100 g. Put a counter on 1 kg.", {"k": "own", "marks": [["dot", 46, 86, "r"]]}],
-    ["Fold the strip in half. How many g is the fold after 1 kg?", {"k": "own", "marks": [["path", "M236,60 V110", "b"], ["t", 236, 38, "?", "b", 22]]}],
-    ["Half of 1,000 g is 500 g. Move the counter to the fold.", {"k": "own", "marks": [["path", "M236,60 V110", "b"], ["t", 236, 38, "500 g", "b", 20], ["dot", 236, 86, "r"]]}],
-    ["Move on in 100s until you have 800 g. Put the arrow there.", {"k": "own", "marks": [["path", "M236,60 V110", "b"], ["t", 236, 38, "500 g", "b", 20], ["dot", 236, 86, "r"], ["arrow", 244, 58, 290, 58, "r"], ["t", 316, 56, "?", "r", 20]]}]
-   ],
-   "see": [
-    ["Look at the line. It starts at 1 kg. Each space is 100 g.", {"k": "own", "marks": [["ring", 2, 118, 88, 40], ["path", "M46,64 Q65.0,32 84,64", "r"], ["t", 65.0, 33.3, "100", "r", 21]], "crop": [-6, 0, 484, 164]}],
-    ["Find the middle mark. It is 5 spaces after 1 kg. How many g is that?", {"k": "own", "marks": [["path", "M236,60 V110", "b"], ["path", "M46,60 V52 H236", "b"], ["t", 140, 30, "?", "b", 22]]}],
-    ["5 spaces of 100 g is 500 g. The middle is 1 kg 500 g.", {"k": "own", "marks": [["path", "M236,60 V110", "b"], ["path", "M46,60 V52 H236", "b"], ["t", 140, 36, "500 g", "b", 20]]}],
-    ["We need 800 g. Go on in 100s: 600, ...", {"k": "own", "marks": [["path", "M236,60 V110", "b"], ["path", "M46,60 V52 H236", "b"], ["t", 140, 36, "500 g", "b", 20], ["path", "M236,64 Q255.0,32 274,64", "r"], ["t", 255.0, 33.3, "600", "r", 21], ["t", 300, 38, "?", "r", 20]]}],
-    ["So count on to 800 g. Draw the arrow to that mark.", {"k": "own", "marks": [["path", "M236,60 V110", "b"], ["path", "M46,60 V52 H236", "b"], ["t", 140, 36, "500 g", "b", 20], ["path", "M236,64 Q255.0,32 274,64", "r"], ["t", 255.0, 33.3, "600", "r", 21], ["t", 300, 38, "?", "r", 20]]}]
-   ],
-   "write": [
-    {"k": "own", "marks": [["ring", 2, 118, 88, 40], ["path", "M46,64 Q65.0,32 84,64", "r"], ["t", 65.0, 33.3, "100", "r", 21]], "crop": [-6, 0, 484, 164]},
-    {"k": "own", "marks": [["path", "M236,60 V110", "b"], ["path", "M46,60 V52 H236", "b"], ["t", 140, 36, "500 g", "b", 20]]},
-    {"k": "own", "marks": [["path", "M236,60 V110", "b"], ["path", "M46,60 V52 H236", "b"], ["t", 140, 36, "500 g", "b", 20], ["path", "M236,64 Q255.0,32 274,64", "r"], ["t", 255.0, 33.3, "600", "r", 21], ["t", 300, 38, "?", "r", 20]]},
-    {"k": "own", "marks": [["path", "M236,60 V110", "b"], ["path", "M46,60 V52 H236", "b"], ["t", 140, 36, "500 g", "b", 20], ["path", "M236,64 Q255,32 274,64", "r"], ["t", 255.0, 33.3, "600", "r", 19], ["path", "M274,64 Q293,32 312,64", "r"], ["t", 293.0, 33.3, "700", "r", 19], ["path", "M312,64 Q331,32 350,64", "r"], ["t", 331.0, 33.3, "800", "b", 19], ["arrow", 350, 156, 350, 106, "b"], ["t", 270, 140, "1 kg 800 g", "b", 22]]}
-   ]
-  }
+  "answer": "A: 1 kg 200 g B: 1 kg 500 g. Check: B is 3 marks after A.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A: 1 kg ? g B: 1 kg ? g"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A: 1 kg ? g B: 1 kg ? g"]}], [{"k": "own"}, {"k": "eq", "rows": ["A: 1 kg 200 g B: 1 kg ? g"]}], [{"k": "own"}, {"k": "eq", "rows": ["A: 1 kg 200 g B: 1 kg ? g"]}], [{"k": "own", "marks": [["arrow", 164.0, 40, 164.0, 82, "r"], ["t", 164.0, 20, "A", "r", 30], ["t", 164.0, 148, "1 kg 200 g", "r", 24], ["arrow", 320.0, 40, 320.0, 82, "b"], ["t", 320.0, 20, "B", "b", 30], ["t", 320.0, 148, "1 kg 500 g", "b", 24]]}, {"k": "eq", "rows": ["A: 1 kg 200 g B: 1 kg 500 g"]}]]}
  },
  "youdo-7": {
   "boxes": ["3", "5", "B"],
@@ -472,5 +451,21 @@
    "1,000 is greater than 750."
   ],
   "answer": "1 kg is heavier than 750 g."
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "1 kg is 1,000 g.",
+   "Choose 5 intervals.",
+   "1,000 ÷ 5 = 200.",
+   "So each interval is worth 200 g."
+  ],
+  "why": "All the intervals together make 1,000 g.",
+  "say": [
+   "1 kg is always 1,000 g.",
+   "1,000 g ÷ 10 = 100 g"
+  ],
+  "answer": "1,000 g ÷ 10 = 100 g · 1,000 g ÷ 5 = 200 g · 1,000 g ÷ 2 = 500 g. 4 intervals of 250 g also works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1,000 g ÷ ? = ? g"]}]], "write": [{"k": "eq", "rows": ["1,000 g ÷ ? = ? g"]}, {"k": "eq", "rows": ["1,000 g ÷ ? = ? g"]}, {"k": "eq", "rows": ["1,000 g ÷ ? = ? g"]}, {"k": "eq", "rows": ["1,000 g ÷ 10 = 100 g", "1,000 g ÷ 5 = 200 g", "1,000 g ÷ 2 = 500 g"]}]}
  }
 }

@@ -308,7 +308,7 @@
     if (d.m) { var N = now(); N.P[d.m] = e.target.value; keep(N.g.id, N.P); S.note = null; draw(); }
   }
   window.addEventListener('keydown', function (e) {
-    if (!box) return;
+    if (!box || document.querySelector('#sfbM.open')) return;   // the Feedback form is over this window
     if (e.key === 'Escape') { e.preventDefault(); e.stopImmediatePropagation(); return close(); }
     if ((e.key === 'ArrowRight' || e.key === 'ArrowLeft') && e.target.getAttribute && e.target.getAttribute('role') === 'tab') {
       e.preventDefault(); S.i = (S.i + (e.key === 'ArrowRight' ? 1 : S.gs.length - 1)) % S.gs.length; S.note = null; return draw('[data-i="' + S.i + '"]'); }

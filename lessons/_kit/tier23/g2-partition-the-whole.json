@@ -26,6 +26,8 @@
   "4fee9ef878": "Fewer: 2 fractions only, 5 fifths and one that is not 1. Ask, are the numbers the same?",
   "5d99d345f1": "Smaller: 2 parts first, 3 sixths + 3 sixths. Then 1 + 2 + ? = 6.",
   "da691a147f": "Prerequisite first: 3 + 3 = 6. Ask, is 6 the same as 8? Then find 3 + ? = 8.",
-  "613fad0cf6": "Give the fact: 2 and 3 make 5. Student says 2 fifths + 3 fifths."
+  "613fad0cf6": "Give the fact: 2 and 3 make 5. Student says 2 fifths + 3 fifths.",
+  "dc8c220e67": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "fcba6f3882": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

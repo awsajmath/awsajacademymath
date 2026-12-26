@@ -26,6 +26,8 @@
   "4e6ebdc7de": "Heavier goes *down*. / Lighter goes *up*. | [The bottle is heavier]. / [The pencil is lighter].",
   "94d136bbe3": "Heavier goes *down*. / Lighter goes *up*. | The [book] side is down. / The ball is [lighter]. / I circle [No].",
   "4270f63fc8": "More cubes / means *heavier*. | 5 is [greater] than 3. / The [melon] is heavier.",
-  "08be531ea3": "The *lighter* side / goes up. | The pencil side / is up. / The pencil is [lighter]."
+  "08be531ea3": "The *lighter* side / goes up. | The pencil side / is up. / The pencil is [lighter].",
+  "e7245aefb6": "*Heavier* needs more cubes. | The can could balance 4, / 5 or [6] cubes.",
+  "2db21ac1f1": "The *heavier* side goes down. | The [melon] is heavier than the [spoon]."
  }
 }

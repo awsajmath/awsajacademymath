@@ -27,6 +27,8 @@
   "36cba1f1e9": "Fewer: do 3 × 3 = 6 only. Build 3 rows of 3 and count.",
   "41768d6f63": "Smaller: 2 + 2 is 2 rows of 2 first. Then 7 rows.",
   "6f890bf112": "Smaller: draw 2 rows of 4 first, 2 × 4 = 8. Then 6 rows.",
-  "02fa1f6d9c": "Smaller: 1 row of 6 first. Then 2 rows: 6 + 6."
+  "02fa1f6d9c": "Smaller: 1 row of 6 first. Then 2 rows: 6 + 6.",
+  "9f26c83226": "Give the first number. The student finds the rest, then tries a different first number.",
+  "ec75c6d073": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

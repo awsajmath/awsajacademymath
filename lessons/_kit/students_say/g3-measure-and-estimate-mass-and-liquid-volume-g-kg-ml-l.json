@@ -28,6 +28,8 @@
   "c46e8ee012": "*Divide* is sharing equally. | 20 ÷ 4 = [5]. / [5] L in each bucket.",
   "c2c6f18d20": "Both are in kg, / so I *add*. | 5 + 3 = [8]. / The total is [8] kg.",
   "46505804aa": "Poured out is / a *part*. / What is left is the other part. | 900 − 350 = [550]. / [550] mL is left.",
-  "7320cf17a6": "I count *kilograms* / to the pointer. | 1, 2, [3]. / It is [3] kg."
+  "7320cf17a6": "I count *kilograms* / to the pointer. | 1, 2, [3]. / It is [3] kg.",
+  "b2fafa0f25": "10 kg / and 10 kg make 20 kg. | [5] bags of 2 kg / and [2] bags of 5 kg",
+  "128b1b2e49": "The 3 amounts make 1,000 mL. | [200] mL + [300] / mL + [500] mL = 1,000 mL"
  }
 }

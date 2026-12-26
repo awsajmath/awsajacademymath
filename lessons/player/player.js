@@ -3387,8 +3387,14 @@
   const FB_PART_TAGS = [
     [/^Steps\b/, ['Picture is missing', 'Picture is wrong', 'A step is wrong', 'Words are confusing', 'Too many steps', 'Class echo is wrong or stuck', 'Answer is wrong']],
     [/^End of lesson/, ['Exit ticket is wrong', 'Homework link is wrong', 'Next lesson is wrong', 'Missing a step']],
-    [/^Guide/, ['Say / Ask line is wrong', 'Wrong best tool', 'Materials are wrong', 'Too long to read']],
-    [/^Support/, ['Support does not fit', 'A support is missing', 'Words too hard for ELL', 'Too long']],
+    [/^Guide/, ['Say / Ask line is wrong', 'Arabic is wrong', 'Wrong best tool', 'Materials are wrong', 'Too long to read']],
+    [/^Support/, ['Arabic is wrong', 'Support does not fit', 'A support is missing', 'Words too hard for ELL', 'Too long']],
+    [/^Word card/, ['Arabic is wrong', 'Picture is wrong', 'English meaning is wrong', 'Sound is wrong']],
+    [/^Exit ticket corrections/, ['Wrong answer is missing', 'Reteach does not help', 'Picture is wrong', 'Check problem is wrong', 'Print problem']],
+    [/^Catch-up/, ['Too long or too short', 'Wrong problems picked', 'Next lesson is wrong']],
+    [/^1 or 2 days/, ['Stops in the wrong place', 'Lesson is too long']],
+    [/^Assign/, ["Link doesn't work", 'Wrong parts', 'Google or Seesaw problem', 'Missing an option']],
+    [/^Standard/, ['Wrong lessons', 'Wrong standard', 'A lesson is missing']],
     [/^Resources/, ['Link is broken', 'Wrong file for this lesson', 'A resource is missing', 'Hard to find what I need']],
     [/^(Print|Contents)/, ['Wrong size', 'Pages cut off', 'Wrong pages', 'Missing a print option', 'Slow']],
     [/^Board/, ['Pen lags', "Can't rub out", 'Pages lost', 'Too small or too big']],
@@ -3398,6 +3404,9 @@
     [/^No writing/, ["Doesn't help my students", 'Hard to use', 'Buttons too small', 'Missing an option']],
     [/^Number Fluency/, ['Facts too hard or too easy', 'Timer problem', 'Wrong answer', 'Print problem', 'Screen too busy']]];
   function fbBad(s) {
+    // a slide with Arabic on it: no Arabic reader checks it first, corrections come through this box (Tim, 26 Dec)
+    if (s === 'problem' && document.querySelector(fb && fb.where.view === 'sheet' ? '.wp-pdf' : '#stage section.on .wp-bs')) return ['Arabic is wrong'].concat(FB_TAGS.problem);   // a word problem with Arabic (wordproblem.js)
+    if (s === 'slide' && fb && fb.where.view !== 'sheet' && document.querySelector('#stage section.on [lang="ar"]')) return ['Arabic is wrong'].concat(FB_TAGS.slide);
     if (s === 'general' && fb && fb.part) { const m = FB_PART_TAGS.find(x => x[0].test(fb.part)); if (m) return m[1].concat(['Other']); }
     return FB_TAGS[s] || FB_TAGS.general;
   }
@@ -3673,6 +3682,8 @@
   if (PLAYER_DIR && !window.AwsajStationTimer) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'stationtimer.js'; document.body.appendChild(sc); }
   // a Feedback button on every panel that has none (panelfb.js, Tim 14 Dec: feedback everywhere)
   if (PLAYER_DIR && !window.AwsajPanelFb) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'panelfb.js'; document.body.appendChild(sc); }
+  // Help on every area (home/help.js, Tim 26 Dec): the panel behind the top bar's Help button, and a "?" in each window
+  if (PLAYER_DIR && !window.AwsajHelp && !/\/student\//.test(location.pathname) && !document.querySelector('script[src*="home/help.js"]')) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + '../../home/help.js'; document.body.appendChild(sc); }
   // the simple toolbar (simplebar.js, Tim 4 Dec, Simplify item 3): 7 big buttons + More, over either layout's bar
   if (PLAYER_DIR && !window.AwsajBar) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'simplebar.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'simplebar.js'; document.body.appendChild(sc); }
@@ -3698,6 +3709,8 @@
   if (PLAYER_DIR && !window.AwsajTensFirst) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'tensfirst.js'; document.body.appendChild(sc); }
   // Hear it: a sound button beside each key word, English and Arabic (hearit.js, Tim 25 Dec)
   if (PLAYER_DIR && !window.AwsajHear) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'hearit.js'; document.body.appendChild(sc); }
+  // Word problems: English and Arabic buttons (wordproblem.js, Tim 26 Dec)
+  if (PLAYER_DIR && !window.AwsajWordProblem) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'wordproblem.js'; document.body.appendChild(sc); }
   // the key words on a slide are highlighted and open their word card (wordcards.js, Tim 25 Dec)
   if (PLAYER_DIR && !window.AwsajWords) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'wordcards.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'wordcards.js'; document.body.appendChild(sc); }

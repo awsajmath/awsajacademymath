@@ -389,5 +389,39 @@
    "I need 3 coins."
   ],
   "answer": "We need 3 coins."
+ },
+ "youdo-6": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick the 5 dh coin.",
+   "Count in 5s: 5, 10.",
+   "That is 2 coins.",
+   "So 2 coins of 5 dh make 10 dirhams."
+  ],
+  "why": "Bigger coins need fewer coins to make 10 dirhams.",
+  "say": [
+   "Pick 1 dh,",
+   "5 dh or 10 dh.",
+   "2 coins of 5 dh"
+  ],
+  "answer": "2 coins of 5 dh · 10 coins of 1 dh. 1 coin of 10 dh also works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? coins of 5 dh"]}]], "write": [{"k": "eq", "rows": ["? coins of 5 dh"]}, {"k": "eq", "rows": ["? coins of 5 dh"]}, {"k": "eq", "rows": ["2 coins of 5 dh"]}, {"k": "eq", "rows": ["2 coins of 5 dh", "10 coins of 1 dh"]}]}
+ },
+ "youdo-7": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick 5 dh. Draw 4 coins.",
+   "Count in 5s: 5, 10, 15, 20.",
+   "So 4 coins of 5 dh make 20 dirhams."
+  ],
+  "why": "We count the money, not the coins.",
+  "say": [
+   "Draw 4 coins, all the same.",
+   "Count the money.",
+   "4 coins of 5 dh.",
+   "20 dirhams."
+  ],
+  "answer": "4 coins of 5 dh. 20 dirhams. 1 dh coins make 4. 10 dh coins make 40.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4 coins of 5 dh. ? dirhams."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["4 coins of 5 dh. ? dirhams."]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M112 125a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 158, 125, "5 dh", "k", 30], ["paint", "M220 125a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 266, 125, "5 dh", "k", 30], ["paint", "M328 125a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 374, 125, "5 dh", "k", 30], ["paint", "M436 125a46 46 0 1 0 92 0a46 46 0 1 0 -92 0z", "y"], ["t", 482, 125, "5 dh", "k", 30]]}, {"k": "eq", "rows": ["4 coins of 5 dh. 20 dirhams."]}]]}
  }
 }

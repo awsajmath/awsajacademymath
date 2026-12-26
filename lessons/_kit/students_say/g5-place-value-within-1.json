@@ -24,6 +24,8 @@
   "aba829cd8e": "I look at / the *hundredths* column. | [0.135] and [0.03] / have 3 hundredths. / I circle [a] and [b].",
   "aeaa842008": "The digit's place / gives its *value*. | 0.07 = 7 tenths: [false]. / 10 thousandths = 1 hundredth: [true]. / 0.4 = 0.400: [true].",
   "b7964f88f2": "I compare / the *same place*. | 0.1 = [10] hundredths. / 0.07 = [7] hundredths. / [0.1] is greater.",
-  "0b3e8ecf9b": "No tenths, / so I write *0* / in the tenths. | 0 ones, 0 tenths, / 6 hundredths, 3 thousandths. / The number is [0.063]."
+  "0b3e8ecf9b": "No tenths, / so I write *0* / in the tenths. | 0 ones, 0 tenths, / 6 hundredths, 3 thousandths. / The number is [0.063].",
+  "748c03d68c": "0 goes in the ones. / Then choose the *tenths*. | There are [4] numbers.",
+  "7a7e43f8ac": "The *tenths* digit is 2. / Then find a double. | [0.221]"
  }
 }

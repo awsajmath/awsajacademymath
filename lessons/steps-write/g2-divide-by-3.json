@@ -340,23 +340,21 @@
   "answer": "No, Khadija is not right, because 15 ÷ 3 = 5."
  },
  "youdo-7": {
-  "goal": "We find: 15 boys and 12 girls make teams of 3. How many teams?",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "There are 15 boys and 12 girls. They make teams of 3.",
-   "First find all the children: 15 + 12 = 27.",
-   "Cut 27 into teams of 3: divide.",
-   "Jump in 3s to 27. Count the jumps.",
-   "So 27 ÷ 3 = 9. There are 9 teams."
+   "Count in 3s: 12, 15, 18, 21, 24, 27.",
+   "Look at the cards. I can make 12.",
+   "12 is 4 groups of 3.",
+   "So 12 ÷ 3 = 4."
   ],
-  "why": "27 children in groups of 3 make 9 teams. 9 × 3 = 27.",
+  "why": "Numbers in the 3s count make equal groups of 3.",
   "say": [
-   "First find all the children.",
-   "15 + 12 = 27.",
-   "27 ÷ 3 = 9.",
-   "There are 9 teams."
+   "We say 12",
+   "when we count in 3s.",
+   "12 ÷ 3 = 4"
   ],
-  "answer": "There are 9 teams.",
-  "keep": [1, {"k": "gk", "p": [["bar", [["", [[15, "15 boys", "r"], [12, "12 girls", "b"]]]], {"top": "27"}]]}, {"k": "gk", "p": [["bar", [["", [[3, "3", "g"], [3, "3", "g"], [3, "3", "g"], [18, "how many 3s?", "e"]]]], {"top": "27"}]]}, {"k": "gk", "p": [["nl", 0, 27, 3, {"m": {"27": "b"}, "l": 1, "j": [[0, 3, "+3", 1], [3, 6, "+3", 1], [6, 9, "+3", 1], [9, 12, "+3", 1], [12, 15, "+3", 1], [15, 18, "+3", 1], [18, 21, "+3", 1], [21, 24, "+3", 1], [24, 27, "+3", 1]]}]]}, {"k": "gk", "p": [["nl", 0, 27, 3, {"m": {"27": "b"}, "l": 1, "j": [[0, 3, "1", 1], [3, 6, "2", 1], [6, 9, "3", 1], [9, 12, "4", 1], [12, 15, "5", 1], [15, 18, "6", 1], [18, 21, "7", 1], [21, 24, "8", 1], [24, 27, "9", 1]]}], ["eq", "27 ÷ 3 = [9]", 34]]}]
+  "answer": "12 ÷ 3 = 4 · 15 ÷ 3 = 5 · 21 ÷ 3 = 7. Also 24 ÷ 3 = 8.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["12 ÷ 3 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["12 ÷ 3 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["12 ÷ 3 = ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["12 ÷ 3 = 4", "15 ÷ 3 = 5", "21 ÷ 3 = 7"]}]]}
  },
  "exit-0": {
   "goal": "We find: Ebtisam shares 12 balloons into 3 bags. How many in each bag?",
@@ -428,5 +426,22 @@
   "answer": "False (21 ÷ 3 = 7). True. True.",
   "ask": "Circle True or False.   21 ÷ 3 = 6 {True|*False} // 12 ÷ 3 = 4 {*True|False}   27 ÷ 3 = 9 {*True|False}",
   "pic": {"fp": "8dra3c", "first": true, "make": [["Take 21 counters. Make groups of 3. How many groups?", {"k": "gk", "p": [["grp", 7, 3, {"k": "ring"}]]}], ["Take 12 counters. Make groups of 3. How many groups?", {"k": "gk", "p": [["grp", 4, 3, {"k": "ring"}]]}], ["Take 27 counters. Make groups of 3. How many groups?", {"k": "gk", "p": [["grp", 9, 3, {"k": "ring"}]]}]], "see": [["Here are 21 counters in groups of 3. Count the groups. Is it 6?", {"k": "gk", "p": [["grp", 7, 3, {"k": "ring"}], ["eq", "21 ÷ 3 = [?]", 36]]}], ["Here are 12 counters in groups of 3. Is it 4 groups?", {"k": "gk", "p": [["grp", 4, 3, {"k": "ring"}], ["eq", "12 ÷ 3 = [?]", 36]]}], ["Here are 27 counters in groups of 3. Is it 9 groups?", {"k": "gk", "p": [["grp", 9, 3, {"k": "ring"}], ["eq", "27 ÷ 3 = [?]", 36]]}], ["So check each row with a 3 times fact. Circle True or False.", {"k": "eq", "rows": ["? × 3 = 21", "? × 3 = 12", "? × 3 = 27"]}]], "write": [{"k": "gk", "p": [["grp", 6, 3, {"k": "ring"}], ["eq", "6 × 3 = 18", 36]]}, {"k": "gk", "p": [["grp", 4, 3, {"k": "ring"}], ["eq", "4 × 3 = 12", 36]]}, {"k": "gk", "p": [["grp", 9, 3, {"k": "ring"}], ["eq", "9 × 3 = 27", 36]]}, {"k": "gk", "p": [["col", ["row", ["eq", "21 ÷ 3 = 6", 32], ["opt", ["True", ["False", "now"]], {"z": 24}], {"gap": 30}], ["row", ["eq", "12 ÷ 3 = 4", 32], ["opt", [["True", "now"], "False"], {"z": 24}], {"gap": 30}], ["row", ["eq", "27 ÷ 3 = 9", 32], ["opt", [["True", "now"], "False"], {"z": 24}], {"gap": 30}]]]}]}
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick how many in each pot: 4.",
+   "3 pots of 4 are 12.",
+   "12 is between 10 and 30.",
+   "So 12 ÷ 3 = 4."
+  ],
+  "why": "3 equal groups make the total.",
+  "say": [
+   "4 pencils",
+   "in each of 3 pots is 12.",
+   "12 ÷ 3 = 4"
+  ],
+  "answer": "12 ÷ 3 = 4 · 18 ÷ 3 = 6 · 27 ÷ 3 = 9. Also 15, 21, 24 and 30 pencils.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? ÷ 3 = 4"]}]], "write": [{"k": "eq", "rows": ["? ÷ 3 = 4"]}, {"k": "eq", "rows": ["12 ÷ 3 = 4"]}, {"k": "eq", "rows": ["12 ÷ 3 = 4"]}, {"k": "eq", "rows": ["12 ÷ 3 = 4", "18 ÷ 3 = 6", "27 ÷ 3 = 9"]}]}
  }
 }

@@ -1,32 +1,266 @@
-{"slug": "g3-find-the-rule-in-an-input-output-table",
+{
+ "slug": "g3-find-the-rule-in-an-input-output-table",
  "slides": [
-  {"n": 1, "say": "Today we find the rule in an input-output table and use it.", "ask": "What is a rule in an input-output table?", "look_for": {"right": "One change that works for every input.", "mistake": "Checks only one pair and stops."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 12 × 2?", "look_for": {"right": "1: 24 · 2: 396 · 3: 3:30 · 4: 45", "mistake": "Writes 387 for 10 more than 386: adds 1."}},
-  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "Which digit changes when we add 10?", "look_for": {"right": "1: 24 · 2: 396 · 3: 3:30 · 4: 45", "mistake": "Writes 14 for 12 × 2: adds 2."}},
-  {"n": 4, "say": "Look at our path: today we find the rule in an input-output table and use it.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find and explain patterns on the multiplication chart.", "mistake": "Names today’s lesson, not last lesson."}},
-  {"n": 5, "say": "Show me what you already know.", "ask": "What do we add to 8 to make 12?", "look_for": {"right": "5: 4 · 6: 12 · 7: 12", "mistake": "Writes 20 for problem 5: adds 8 + 12."}},
-  {"n": 6, "say": "Let's check what we know.", "ask": "What is 4 groups of 3?", "look_for": {"right": "5: 4 · 6: 12 · 7: 12", "mistake": "Writes 7 for 4 × 3: adds instead."}},
-  {"n": 7, "say": "Find what changes each input, then check every pair.", "ask": "Why do we check every pair?", "look_for": {"right": "One pair can fool us; the rule must work for all.", "mistake": "Reads along the output row, not from input to output."}},
-  {"n": 8, "say": "I go from each input to its output.", "ask": "What changes 2 into 6?", "look_for": {"right": "add 4", "mistake": "Says add 1: reads along the output row."}},
-  {"n": 9, "say": "Add 4 works for 1 to 5, so I check the next pair.", "ask": "Does add 4 change 2 into 10?", "look_for": {"right": "multiply by 5 (add 4 works for 1 → 5 only)", "mistake": "Stops at add 4 after one pair."}},
-  {"n": 10, "say": "The rule is subtract 3.", "ask": "What is each input take away 3?", "look_for": {"right": "12, 17", "mistake": "Adds 3 instead of subtracting."}},
-  {"n": 11, "say": "Talk to your partner about who is right and why.", "ask": "How much more is each output than its input?", "look_for": {"right": "Lulwa: add 10; 19", "mistake": "Majid: reads along the row, not In to Out."}},
-  {"n": 12, "say": "Check add, then check multiply.", "ask": "What is 6 × 3?", "look_for": {"right": "multiply by 3; 18", "mistake": "Writes 15: adds 3 along the output row."}},
-  {"n": 13, "say": "Dawood says the rule is add 2.", "ask": "What is 3 + 2?", "look_for": {"right": "No: 3 + 2 = 5, not 6; the rule is multiply by 2.", "mistake": "Circles Yes after checking only 2 → 4."}},
-  {"n": 14, "say": "Each table has 4 chairs.", "ask": "How many chairs do 3 tables have?", "look_for": {"right": "12, 16 (multiply by 4)", "mistake": "Writes 9, 10: adds 1 each time."}},
-  {"n": 15, "say": "We find an add rule.", "ask": "What do you do first?", "look_for": {"right": "add 2. 6", "mistake": "Writes add 1 (reads the Out row)."}},
-  {"n": 16, "say": "We use the rule add 5.", "ask": "What do you do first?", "look_for": {"right": "11, 13", "mistake": "Writes 11, 13 in the wrong cells."}},
-  {"n": 17, "say": "We find a subtract rule.", "ask": "What do you do first?", "look_for": {"right": "subtract 2. 5", "mistake": "Writes add 2."}},
-  {"n": 18, "say": "We find a multiply rule.", "ask": "What do you do first?", "look_for": {"right": "multiply by 5. 25", "mistake": "Writes 25 from counting on 5 in the Out row: right answer, wrong reason."}},
-  {"n": 19, "say": "We find a divide rule.", "ask": "Is it half?", "look_for": {"right": "divide by 2. 6", "mistake": "Writes subtract 3 (works for 6 only)."}},
-  {"n": 20, "say": "We use the rule backward to find inputs.", "ask": "What number + 6 makes 13?", "look_for": {"right": "7, 14", "mistake": "Writes 19 (adds 6 to 13)."}},
-  {"n": 21, "say": "Amal says the rule is add 6.", "ask": "What is 4 + 6?", "look_for": {"right": "No. 4 + 6 = 10, not 16. The rule is multiply by 4.", "mistake": "Circles Yes after one pair."}},
-  {"n": 22, "say": "1 book costs QR 3.", "ask": "What do you do first?", "look_for": {"right": "QR 12, QR 15. The rule is multiply by 3.", "mistake": "Writes QR 9, QR 12 (counts on QR 3 from QR 6 and misses that 3 is skipped)."}},
-  {"n": 23, "say": "Let's check your rules.", "ask": "Why is Amal's add 6 wrong?", "look_for": {"right": "1: add 2; 6 · 2: 11, 13 · 3: subtract 2; 5 · 4: multiply by 5; 25 · 5: divide by 2; 6 · 6: 7, 14 · 7: No, multiply by 4 · 8: QR 12, QR 15", "mistake": "Adds 6 to the outputs in box 6 instead of taking 6 away."}},
-  {"n": 24, "say": "Do the exit ticket on your own.", "ask": "Does add 9 work for every pair?", "look_for": {"right": "1: add 7; 14 · 2: multiply by 10; 40", "mistake": "Writes add 9 for box 2: checks only 1 → 10."}},
-  {"n": 25, "say": "Look at each In and Out number.", "ask": "How do we get from 2 to 5?", "look_for": {"right": "Add 3. 8", "mistake": "Writes 9: does not use the rule."}},
-  {"n": 26, "say": "The rule is subtract 4.", "ask": "What is 12 − 4?", "look_for": {"right": "8, 11", "mistake": "Writes 16: adds 4."}},
-  {"n": 27, "say": "Look at each In and Out number.", "ask": "Does + 3 work for every column?", "look_for": {"right": "Multiply by 2. 14", "mistake": "Says add 3: only checks the first column."}},
-  {"n": 28, "say": "This time we find the In numbers.", "ask": "What plus 8 makes 12?", "look_for": {"right": "4, 11", "mistake": "Writes 20: adds 8 to the Out number."}},
-  {"n": 29, "say": "1 box has 6 eggs.", "ask": "How many eggs in 2 boxes?", "look_for": {"right": "24, 30. The rule is multiply by 6.", "mistake": "Writes 18 for 4 boxes: skips 3 boxes in the table."}}
- ]}
+  {
+   "n": 1,
+   "say": "Today we find the rule in an input-output table and use it.",
+   "ask": "What is a rule in an input-output table?",
+   "look_for": {
+    "right": "One change that works for every input.",
+    "mistake": "Checks only one pair and stops."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 12 × 2?",
+   "look_for": {
+    "right": "1: 24 · 2: 396 · 3: 3:30 · 4: 45",
+    "mistake": "Writes 387 for 10 more than 386: adds 1."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check the warm-up answers.",
+   "ask": "Which digit changes when we add 10?",
+   "look_for": {
+    "right": "1: 24 · 2: 396 · 3: 3:30 · 4: 45",
+    "mistake": "Writes 14 for 12 × 2: adds 2."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Look at our path: today we find the rule in an input-output table and use it.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to find and explain patterns on the multiplication chart.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Show me what you already know.",
+   "ask": "What do we add to 8 to make 12?",
+   "look_for": {
+    "right": "5: 4 · 6: 12 · 7: 12",
+    "mistake": "Writes 20 for problem 5: adds 8 + 12."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Let's check what we know.",
+   "ask": "What is 4 groups of 3?",
+   "look_for": {
+    "right": "5: 4 · 6: 12 · 7: 12",
+    "mistake": "Writes 7 for 4 × 3: adds instead."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Find what changes each input, then check every pair.",
+   "ask": "Why do we check every pair?",
+   "look_for": {
+    "right": "One pair can fool us; the rule must work for all.",
+    "mistake": "Reads along the output row, not from input to output."
+   }
+  },
+  {
+   "n": 8,
+   "say": "I go from each input to its output.",
+   "ask": "What changes 2 into 6?",
+   "look_for": {
+    "right": "add 4",
+    "mistake": "Says add 1: reads along the output row."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Add 4 works for 1 to 5, so I check the next pair.",
+   "ask": "Does add 4 change 2 into 10?",
+   "look_for": {
+    "right": "multiply by 5 (add 4 works for 1 → 5 only)",
+    "mistake": "Stops at add 4 after one pair."
+   }
+  },
+  {
+   "n": 10,
+   "say": "The rule is subtract 3.",
+   "ask": "What is each input take away 3?",
+   "look_for": {
+    "right": "12, 17",
+    "mistake": "Adds 3 instead of subtracting."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Talk to your partner about who is right and why.",
+   "ask": "How much more is each output than its input?",
+   "look_for": {
+    "right": "Lulwa: add 10; 19",
+    "mistake": "Majid: reads along the row, not In to Out."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Check add, then check multiply.",
+   "ask": "What is 6 × 3?",
+   "look_for": {
+    "right": "multiply by 3; 18",
+    "mistake": "Writes 15: adds 3 along the output row."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Dawood says the rule is add 2.",
+   "ask": "What is 3 + 2?",
+   "look_for": {
+    "right": "No: 3 + 2 = 5, not 6; the rule is multiply by 2.",
+    "mistake": "Circles Yes after checking only 2 → 4."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Each table has 4 chairs.",
+   "ask": "How many chairs do 3 tables have?",
+   "look_for": {
+    "right": "12, 16 (multiply by 4)",
+    "mistake": "Writes 9, 10: adds 1 each time."
+   }
+  },
+  {
+   "n": 15,
+   "say": "We find an add rule.",
+   "ask": "What do you do first?",
+   "look_for": {
+    "right": "add 2. 6",
+    "mistake": "Writes add 1 (reads the Out row)."
+   }
+  },
+  {
+   "n": 16,
+   "say": "We use the rule add 5.",
+   "ask": "What do you do first?",
+   "look_for": {
+    "right": "11, 13",
+    "mistake": "Writes 11, 13 in the wrong cells."
+   }
+  },
+  {
+   "n": 17,
+   "say": "We find a subtract rule.",
+   "ask": "What do you do first?",
+   "look_for": {
+    "right": "subtract 2. 5",
+    "mistake": "Writes add 2."
+   }
+  },
+  {
+   "n": 18,
+   "say": "We find a multiply rule.",
+   "ask": "What do you do first?",
+   "look_for": {
+    "right": "multiply by 5. 25",
+    "mistake": "Writes 25 from counting on 5 in the Out row: right answer, wrong reason."
+   }
+  },
+  {
+   "n": 19,
+   "say": "We find a divide rule.",
+   "ask": "Is it half?",
+   "look_for": {
+    "right": "divide by 2. 6",
+    "mistake": "Writes subtract 3 (works for 6 only)."
+   }
+  },
+  {
+   "n": 20,
+   "say": "We use the rule backward to find inputs.",
+   "ask": "What number + 6 makes 13?",
+   "look_for": {
+    "right": "7, 14",
+    "mistake": "Writes 19 (adds 6 to 13)."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Amal says the rule is add 6.",
+   "ask": "What is 4 + 6?",
+   "look_for": {
+    "right": "No. 4 + 6 = 10, not 16. The rule is multiply by 4.",
+    "mistake": "Circles Yes after one pair."
+   }
+  },
+  {
+   "n": 22,
+   "say": "1 pair can fit more than 1 rule.",
+   "ask": "What can you do to 3 to make 12?",
+   "look_for": {
+    "right": "Rule: multiply by 4 In 3 → Out 12 In 5 → Out 20 · Rule: add 9 In 3 → Out 12 In 5 → Out 14. The 2 rules give different outputs for 5.",
+    "mistake": "Finds only 1 rule."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Let's check your rules.",
+   "ask": "Why is Amal's add 6 wrong?",
+   "look_for": {
+    "right": "1: add 2; 6 · 2: 11, 13 · 3: subtract 2; 5 · 4: multiply by 5; 25 · 5: divide by 2; 6 · 6: 7, 14 · 7: No, multiply by 4 · 8: Rule: multiply by 4 In 3 → Out 12 In 5 → Out 20 · Rule: add 9 In 3 → Out 12 In 5 → Out 14. The 2 rules give different outputs for 5.",
+    "mistake": "Adds 6 to the outputs in box 6 instead of taking 6 away."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Do the exit ticket on your own.",
+   "ask": "Does add 9 work for every pair?",
+   "look_for": {
+    "right": "1: add 7; 14 · 2: multiply by 10; 40",
+    "mistake": "Writes add 9 for box 2: checks only 1 → 10."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Look at each In and Out number.",
+   "ask": "How do we get from 2 to 5?",
+   "look_for": {
+    "right": "Add 3. 8",
+    "mistake": "Writes 9: does not use the rule."
+   }
+  },
+  {
+   "n": 26,
+   "say": "The rule is subtract 4.",
+   "ask": "What is 12 − 4?",
+   "look_for": {
+    "right": "8, 11",
+    "mistake": "Writes 16: adds 4."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Look at each In and Out number.",
+   "ask": "Does + 3 work for every column?",
+   "look_for": {
+    "right": "Multiply by 2. 14",
+    "mistake": "Says add 3: only checks the first column."
+   }
+  },
+  {
+   "n": 28,
+   "say": "This time we find the In numbers.",
+   "ask": "What plus 8 makes 12?",
+   "look_for": {
+    "right": "4, 11",
+    "mistake": "Writes 20: adds 8 to the Out number."
+   }
+  },
+  {
+   "n": 29,
+   "say": "A rule can add, subtract, multiply or divide.",
+   "ask": "What can you do to 20 to make 24?",
+   "look_for": {
+    "right": "In 4 → Rule: multiply by 6 → Out 24 · In 20 → Rule: add 4 → Out 24 · In 30 → Rule: subtract 6 → Out 24. Check: use the rule on the input. It must make 24.",
+    "mistake": "Uses the rule on 24, not on the input."
+   }
+  }
+ ]
+}

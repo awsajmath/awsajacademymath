@@ -453,5 +453,22 @@
    "34.7 rounds to 35."
   ],
   "answer": "34.7 rounds to 35. Circle c) 35."
+ },
+ "youdo-9": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Look between 9 and 10. Halfway is 9.5.",
+   "9.7 is past halfway, so it rounds to 10.",
+   "10.2 is before 10.5, so it rounds to 10.",
+   "So 9.7 and 10.2 both round to 10."
+  ],
+  "why": "Both numbers are closer to 10 than to 9 or 11.",
+  "say": [
+   "9.7 and 10.2",
+   "are both close to 10.",
+   "9.7 and 10.2"
+  ],
+  "answer": "9.7 and 10.2 · 9.5 and 10.4. First: 9.5 to 9.9. Second: 10.1 to 10.4.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? and ?"]}]], "write": [{"k": "eq", "rows": ["? and ?"]}, {"k": "eq", "rows": ["9.7 and ?"]}, {"k": "eq", "rows": ["9.7 and 10.2"]}, {"k": "eq", "rows": ["9.7 and 10.2", "9.5 and 10.4"]}]}
  }
 }

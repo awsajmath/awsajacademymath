@@ -290,20 +290,21 @@
   "answer": "1 hour > 50 minutes."
  },
  "youdo-6": {
-  "goal": "We decide: who reads for longer.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "Change Amir’s time to minutes.",
-   "1 hour is 60 minutes: 60 + 5 = 65.",
-   "Amal reads 70 minutes. 70 is more than 65.",
-   "So Amir reads 65 minutes. Circle Amal."
+   "1 hour is 60 minutes.",
+   "Pick 40 minutes to read.",
+   "60 − 40 = 20 minutes are left to draw.",
+   "So Omar reads for 40 minutes and draws for 20 minutes."
   ],
-  "why": "Amir reads 65 minutes and Amal reads 70. 70 > 65.",
+  "why": "60 minutes is the same as 1 hour.",
   "say": [
-   "Change hours to minutes first.",
-   "Amir: 60 + 5 = 65.",
-   "Amal reads for longer."
+   "1 hour is 60 minutes.",
+   "read 40 minutes + draw 20 minutes",
+   "= 1 hour"
   ],
-  "answer": "Amir reads 65 minutes. Amal reads for longer."
+  "answer": "Read 40 minutes + draw 20 minutes = 1 hour. Check: the 2 numbers make 60 minutes.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["read ? minutes + draw ? minutes = 1 hour"]}]], "write": [{"k": "eq", "rows": ["read ? minutes + draw ? minutes = 1 hour"]}, {"k": "eq", "rows": ["read 40 minutes + draw ? minutes = 1 hour"]}, {"k": "eq", "rows": ["read 40 minutes + draw 20 minutes = 1 hour"]}, {"k": "eq", "rows": ["read 40 minutes + draw 20 minutes = 1 hour"]}]}
  },
  "youdo-7": {
   "goal": "We find: why half an hour is 30 minutes.",
@@ -481,5 +482,23 @@
    "35",
    "35"
   ]
+ },
+ "youdo-10": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "1 hour is 60 minutes.",
+   "Add some minutes: 60 + 10 = 70.",
+   "70 is more than 60 and less than 90.",
+   "So 1 hour and 10 minutes works."
+  ],
+  "why": "1 hour is 60 minutes, so we add the extra minutes to 60.",
+  "say": [
+   "Start at 60.",
+   "Add the extra minutes.",
+   "1 hour and 10 minutes",
+   "= 70 minutes"
+  ],
+  "answer": "1 hour and 10 minutes = 70 minutes · 1 hour and 15 minutes = 75 minutes · 1 hour and 25 minutes = 85 minutes. The first number can be any number from 1 to 29.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 hour and ? minutes = ? minutes"]}]], "write": [{"k": "eq", "rows": ["1 hour and ? minutes = ? minutes"]}, {"k": "eq", "rows": ["1 hour and 10 minutes = 70 minutes"]}, {"k": "eq", "rows": ["1 hour and 10 minutes = 70 minutes"]}, {"k": "eq", "rows": ["1 hour and 10 minutes = 70 minutes", "1 hour and 15 minutes = 75 minutes", "1 hour and 25 minutes = 85 minutes"]}]}
  }
 }

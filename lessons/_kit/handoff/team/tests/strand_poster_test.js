@@ -1,6 +1,6 @@
 // The Intervention strand page, wave 2 (Tim, 20 Dec; mockups 33 left, 31 Look 3, 29 A; lessons/intervention/pathway.js):
 //  - the poster header: the strand colour block with the huge strand name and Short path | Full path, beside the black
-//    countdown block; "How this works" opens its panel
+//    countdown block; Help opens for the strand page
 //  - the countdown: "Pacing with" a grade's calendar (default: the grade the My Teaching group follows), the pathway itself
 //    (the strand's share of the 38 school weeks) or my own dates; the choice is saved on the device
 //  - steps across the top: 1 Strand assessment, 2 the grades as joined steps; the picked grade (gold) is the only grade
@@ -56,8 +56,8 @@ const TODAY = '2027-01-04';
   await p.click('[data-pw-step=G3]');
   ok(await p.evaluate(() => [...document.querySelectorAll('.pw-rung')].filter(r => r.offsetParent).map(r => r.dataset.grade).join() === 'G3' && localStorage.getItem('awsajPathway:step:counting-place-value') === 'G3'), 'a step shows that grade, saved on the device');
   ok(await p.evaluate(() => [...document.querySelectorAll('.pw-rung.cur .ab3')].length >= 2), 'the step checks use the three-part button');
-  await p.click('.pwp-how');
-  ok(await p.evaluate(() => { const h = document.querySelector('[data-pw-how-panel]'); return !h.hidden && /When to give the assessments/.test(h.innerText); }), 'How this works opens its panel');
+  await p.click('#awHelpBtn'); await p.waitForSelector('.ah-panel');
+  ok(/You are on: Intervention strand/.test(await p.innerText('.ah-side')), 'Help opens for the strand page'); await p.keyboard.press('Escape');
   ok(await p.evaluate(() => !/\u2014/.test(document.querySelector('#maStrand').innerText) && !/\bmust\b/i.test(document.querySelector('#maStrand').innerText)), 'wording: no em dash, no "must"');
   // the strand page on its own (W3 Fixes, 20 Dec): it loads home/calendar.js (made from index.html by
   // lessons/_kit/build_calendar.js), so its countdown counts the same as in the home app

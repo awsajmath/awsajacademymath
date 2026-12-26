@@ -36,6 +36,8 @@
   "a278410e4a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "4d3e2b0749": "Give the first step: 60 + 18 = 78 is written. Student does 78 − 40.",
   "bcafb84b8d": "Smaller: share 10 mL into 2 cups first (5 each). Then 50 mL.",
-  "341bbb537d": "Prerequisite first: 6 + 3 = 9. Then 6 tens + 3 tens: 60 + 30."
+  "341bbb537d": "Prerequisite first: 6 + 3 = 9. Then 6 tens + 3 tens: 60 + 30.",
+  "30075ea82f": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "3a971d6858": "Give the first number. The student finds the rest, then tries a different first number."
  }
 }

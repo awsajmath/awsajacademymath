@@ -34,6 +34,8 @@
   "7badd8ead0": "*The digit's place* / gives its value. | 6 is worth [600]. / 8 is worth [80]. / 684 = [600] + [80] + [4].",
   "ae0672c041": "Forty is *4 tens*. / The tens digit is 4. | Eight hundred forty / is [840].",
   "8b4d263949": "There are no tens. / *0 holds* the tens place. | 700 + 3 = [703], / not 73.",
-  "954a95bf26": "*The digit's place* / gives its value. / The 1 is worth 1. | 351 = 300 + 50 / + [1]."
+  "954a95bf26": "*The digit's place* / gives its value. / The 1 is worth 1. | 351 = 300 + 50 / + [1].",
+  "2af926a7e0": "Say the hundreds first, / then the tens, then the ones. | [two hundred] [thirty] [four] = [234]",
+  "e5281c8b62": "A 0 gives no part. | [306] = [300] + [6]"
  }
 }

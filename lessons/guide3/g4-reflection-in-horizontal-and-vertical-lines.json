@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What are the coordinates of the image of B?",
+   "say": "The image is the same distance from the line.",
+   "ask": "How far is A from your line?",
    "look_for": {
-    "right": "x = 5 (each vertex and its image are the same distance from x = 5)",
-    "mistake": "3: Picks d) (3, 2): swaps the coordinates instead of reflecting."
+    "right": "Line x = 6 A′ (8, 3) · line x = 3 A′ (2, 3). x can be 2, 3, 5, 6 or 7.",
+    "mistake": "Counts from A, not from the line."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What are the coordinates of the image of B?",
    "look_for": {
-    "right": "1: (7, 3) · 2: Image vertices (9, 3), (7, 3), (7, 7), (9, 7). · 3: a) (8, 3) · 4: x = 5 (each vertex and its image are the same distance from x = 5)",
+    "right": "1: (7, 3) · 2: Image vertices (9, 3), (7, 3), (7, 7), (9, 7). · 3: a) (8, 3) · 4: Line x = 6 A′ (8, 3) · line x = 3 A′ (2, 3). x can be 2, 3, 5, 6 or 7.",
     "mistake": "3: Picks d) (3, 2): swaps the coordinates instead of reflecting."
    }
   },
@@ -215,6 +215,15 @@
    "look_for": {
     "right": "4; 9. Mo slid the shape: it is not flipped.",
     "mistake": "Writes 6: uses Mo's slid vertex, not 4 squares past the line."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Count squares to the line. Count the same past it.",
+   "ask": "How many squares is your vertex below the line?",
+   "look_for": {
+    "right": "(2, 3) → (2, 7). Check all 3 vertices. The x stays the same.",
+    "mistake": "Slides the triangle up and does not flip it."
    }
   }
  ]

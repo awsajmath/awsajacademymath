@@ -15,8 +15,9 @@
   {"n": 13, "say": "We have P.E. on Tuesday.", "ask": "Where does the ball go?", "look_for": {"right": "On Tuesday.", "mistake": "Puts it on Thursday: mixes up Tue and Thu."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "What do we need first?", "look_for": {"right": "the bread (right)", "mistake": "Picks what comes last."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "Which tower is the shortest?", "look_for": {"right": "3, 1, 2", "mistake": "Writes 1, 2, 3 from left to right."}},
-  {"n": 16, "say": "Let's check our answers.", "ask": "Which tower is first?", "look_for": {"right": "1: the bread (right) · 2: 3, 1, 2", "mistake": "Writes 1, 2, 3 from left to right."}},
-  {"n": 17, "say": "Put the pictures in order and say it.", "ask": "What comes first?", "look_for": {"right": "First the bread, then the cheese, finally the sandwich.", "mistake": "Keeps the mixed-up order."}},
-  {"n": 18, "say": "A seed, then a sprout.", "ask": "What happens next?", "look_for": {"right": "The flower (bottom right).", "mistake": "Circles the seed: goes back, not on to what comes next."}},
-  {"n": 19, "say": "An egg, then a crack.", "ask": "What happens finally?", "look_for": {"right": "A chick drawn in the last box.", "mistake": "Draws another egg."}}
+  {"n": 16, "say": "Draw what comes first, then, finally.", "ask": "What happens after that?", "look_for": {"right": "My story is in order. Try: wash hands, eat, clean the plate.", "mistake": "Draws 3 things that are not in order."}},
+  {"n": 17, "say": "Let's check our answers.", "ask": "Which tower is first?", "look_for": {"right": "1: the bread (right) · 2: 3, 1, 2 · 3: My story is in order. Try: wash hands, eat, clean the plate.", "mistake": "Writes 1, 2, 3 from left to right."}},
+  {"n": 18, "say": "Put the pictures in order and say it.", "ask": "What comes first?", "look_for": {"right": "First the bread, then the cheese, finally the sandwich.", "mistake": "Keeps the mixed-up order."}},
+  {"n": 19, "say": "A seed, then a sprout.", "ask": "What happens next?", "look_for": {"right": "The flower (bottom right).", "mistake": "Circles the seed: goes back, not on to what comes next."}},
+  {"n": 20, "say": "Each tower is taller than the one before.", "ask": "Which tower is the shortest?", "look_for": {"right": "1, 3, 6 goes from short to tall. 2, 3, 4 also works. All 3 are different.", "mistake": "Draws the tall tower first."}}
  ]}

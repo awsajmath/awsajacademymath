@@ -349,23 +349,21 @@
   "answer": "The missing note is QR 1."
  },
  "youdo-7": {
-  "goal": "We find: QR 5 and 20 dh + QR 1 and 30 dh = ?",
+  "goal": "We find: one that works.",
   "steps": [
-   "Draw a bar model. One part is QR 5 and 20 dh.",
-   "The other part is QR 1 and 30 dh. The whole is the total.",
-   "Add the riyals: QR 5 + QR 1 = QR 6.",
-   "Add the dirhams: 20 dh + 30 dh = 50 dh.",
-   "So Ahmed has QR 6 and 50 dh now."
+   "Draw QR 5 and QR 1: QR 6.",
+   "Draw a 25 dh coin.",
+   "25 dh is less than QR 1.",
+   "So QR 6 and 25 dh is between QR 6 and QR 7."
   ],
-  "why": "Riyals add to riyals. Dirhams add to dirhams.",
+  "why": "Dirhams make a little more than QR 6.",
   "say": [
-   "Add the riyals.",
-   "Add the dirhams.",
-   "QR 6 and 50 dh."
+   "Make QR 6 with notes.",
+   "Then add coins.",
+   "QR 6 and 25 dh"
   ],
-  "answer": "QR 6 and 50 dh",
-  "keep": [{"k": "bar", "rows": [{"parts": [[520, "QR 5 and 20 dh", "r"], [130, "", "y", "d"]]}]}, 0, 1, 2, {"k": "bar", "rows": [{"parts": [[5, "QR 5", "r"], [1, "QR 1", "b"]], "lab": "riyals", "top": "QR 6"}, {"parts": [[20, "20 dh", "r"], [30, "30 dh", "b"]], "lab": "dirhams", "top": "50 dh"}], "fit": true}],
-  "seePics": [-1, {"k": "bar", "rows": [{"parts": [[5, "QR 5", "r"], [1, "QR 1", "b"]], "lab": "riyals", "top": "?"}, {"parts": [[20, "20 dh", "r"], [30, "30 dh", "b"]], "lab": "dirhams"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[5, "QR 5", "r"], [1, "QR 1", "b"]], "lab": "riyals", "top": "QR 6"}, {"parts": [[20, "20 dh", "r"], [30, "30 dh", "b"]], "lab": "dirhams", "top": "?"}], "fit": true}]
+  "answer": "QR 6 and 25 dh. QR 6 and any coins less than 100 dh works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["QR 6 and ? dh"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["QR 6 and ? dh"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M112 90h130v70h-130z", "g"], ["t", 177, 125, "QR 5", "k", 30], ["paint", "M258 90h130v70h-130z", "g"], ["t", 323, 125, "QR 1", "k", 30], ["paint", "M420 125a44 44 0 1 0 88 0a44 44 0 1 0 -88 0z", "y"], ["t", 464, 125, "25 dh", "k", 24]]}, {"k": "eq", "rows": ["QR 6 and 25 dh"]}]]}
  },
  "exit-1": {
   "goal": "We find: the missing note.",
@@ -454,5 +452,22 @@
   "answer": "False. Riyals and dirhams are not the same. It is QR 10 and 25 dh.",
   "pic": {"fp": "hyqw4y", "make": [["Take a QR 10 note and a 25 dh coin.", {"k": "gk", "p": [["row", ["mon", ["n10"]], ["mon", ["c25"]], {"gap": 60}]]}], ["Put riyals on one side. Put dirhams on the other side.", {"k": "gk", "p": [["row", ["mon", ["n10"], {"lab": "riyals"}], ["mon", ["c25"], {"lab": "dirhams"}], {"gap": 60}]]}], ["Take 4 coins of 25 dh. They make just QR 1.", {"k": "gk", "p": [["mon", ["c25", "c25", "c25", "c25"]], ["mon", ["n1"]]]}]], "see": [["Point to the note. Point to the coin.", {"k": "own"}], ["The note is 10 riyals. The coin is 25 dirhams.", {"k": "own", "marks": [["t", 79, 122, "riyals", "r", 20], ["t", 221, 122, "dirhams", "b", 20]], "crop": [0, 0, 276, 138]}], ["1 riyal is 100 dirhams. Is QR 10 more than 35 dh?", [{"k": "own", "marks": [["path", "M1 12H157V98H1Z", "b"]], "h": 150}, {"k": "eq", "rows": ["QR 1 = 100 dh", "QR 10 = ? dh"]}]], ["So is it 35 dh? Circle True or False. Say why.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["True", "False"]}]]]},
   "ask": "Noor says: “QR 10 and 25 dh is 35 dh.” True or false? Explain. {True|*False} // I know because [riyals and dirhams are not the same]."
+ },
+ "youdo-9": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "Pick QR 5.",
+   "Pick 25 dh and 10 dh.",
+   "25 + 10 = 35.",
+   "So I have QR 5 and 35 dh."
+  ],
+  "why": "Count riyals and dirhams apart.",
+  "say": [
+   "Count the note first.",
+   "Then count the coins.",
+   "QR 5 and 35 dh"
+  ],
+  "answer": "QR 5 and 35 dh · QR 5 and 30 dh · QR 1 and 15 dh. The coins make 35, 30 or 15 dh.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["QR 5 and ? dh"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["QR 5 and ? dh"]}], [{"k": "own"}, {"k": "eq", "rows": ["QR 5 and ? dh"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["QR 5 and 35 dh", "QR 5 and 30 dh", "QR 1 and 15 dh"]}]]}
  }
 }

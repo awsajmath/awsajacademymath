@@ -107,20 +107,21 @@
   "answer": "The perimeter is 12 cm."
  },
  "youdo-6": {
-  "goal": "We find: the perimeter of the octagon.",
+  "goal": "We find: one that works.",
   "steps": [
-   "All 8 sides are equal. Each side is 4 cm.",
-   "8 sides of 4 cm: 8 × 4.",
-   "Count in 4s, 8 jumps: 4, 8, 12, 16, 20, 24, 28.",
-   "So 8 × 4 = 32. The perimeter is 32 cm."
+   "Draw A: 3 cm by 2 cm. 3 + 2 + 3 + 2 = 10 cm.",
+   "B must be 10 + 4 = 14 cm.",
+   "Draw B: 5 cm by 2 cm. 5 + 2 + 5 + 2 = 14 cm.",
+   "So A is 10 cm and B is 14 cm."
   ],
-  "why": "All 8 sides are the same length. 8 sides of 4 is 8 × 4.",
+  "why": "2 more cm on the length adds 4 cm in all.",
   "say": [
-   "All the sides are equal.",
-   "Count in 4s, 8 jumps.",
-   "The perimeter is 32 cm."
+   "Add all 4 sides of each rectangle.",
+   "A = 10 cm B",
+   "= 14 cm"
   ],
-  "answer": "The perimeter is 32 cm."
+  "answer": "A = 10 cm B = 14 cm. Easy way: make 1 side of A 2 cm longer.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A = 10 cm B = ? cm"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A = 10 cm B = ? cm"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["fill", 84.5, 81.5, 39.25, 39.25, "y"], ["fill", 84.5, 120.75, 39.25, 39.25, "y"], ["fill", 123.75, 81.5, 39.25, 39.25, "y"], ["fill", 123.75, 120.75, 39.25, 39.25, "y"], ["fill", 163.0, 81.5, 39.25, 39.25, "y"], ["fill", 163.0, 120.75, 39.25, 39.25, "y"], ["path", "M84.5 81.5L202.25 81.5L202.25 160L84.5 160z", "r"], ["t", 143.375, 61.5, "3", "k", 22], ["t", 223.53, 120.75, "2", "k", 22], ["t", 143.375, 180.0, "3", "k", 22], ["t", 63.22, 120.75, "2", "k", 22], ["fill", 320.0, 81.5, 39.25, 39.25, "y"], ["fill", 320.0, 120.75, 39.25, 39.25, "y"], ["fill", 359.25, 81.5, 39.25, 39.25, "y"], ["fill", 359.25, 120.75, 39.25, 39.25, "y"], ["fill", 398.5, 81.5, 39.25, 39.25, "y"], ["fill", 398.5, 120.75, 39.25, 39.25, "y"], ["fill", 437.75, 81.5, 39.25, 39.25, "y"], ["fill", 437.75, 120.75, 39.25, 39.25, "y"], ["fill", 477.0, 81.5, 39.25, 39.25, "y"], ["fill", 477.0, 120.75, 39.25, 39.25, "y"], ["path", "M320 81.5L516.25 81.5L516.25 160L320 160z", "r"], ["t", 418.125, 61.5, "5", "k", 22], ["t", 537.53, 120.75, "2", "k", 22], ["t", 418.125, 180.0, "5", "k", 22], ["t", 298.72, 120.75, "2", "k", 22], ["t", 143.375, 218.875, "A = 10 cm", "r", 25], ["t", 418.125, 218.875, "B = 14 cm", "r", 25]]}, {"k": "eq", "rows": ["A = 10 cm B = 14 cm"]}]]}
  },
  "exit-0": {
   "goal": "We find: the perimeter of the shape.",

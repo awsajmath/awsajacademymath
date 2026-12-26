@@ -27,6 +27,7 @@
   "97d08fa671": "I count the *vertices*. / 3 at the front, / 3 at the back. | 3 + 3 = [6]. / It goes in / [6 or more].",
   "7525bb0579": "I check each shape / against the *rule*. | [C], the cylinder, / has a curved surface.",
   "47fe497ab7": "I count the *faces*. / A cube and a rectangular prism / both have 6. | 6 faces: [A], [C], [D]. / Fewer than 6: [B], [E].",
-  "2ebc69289c": "A *curved surface* rolls. / Flat faces slide. | Rolls: [B], [D], [F]. / Does not roll: [A], [C], [E]."
+  "2ebc69289c": "A *curved surface* rolls. / Flat faces slide. | Rolls: [B], [D], [F]. / Does not roll: [A], [C], [E].",
+  "e3d28f0ae3": "Look at the faces, / vertices and *curved surfaces*. | [cube] and [rectangular prism]: [6 faces]"
  }
 }

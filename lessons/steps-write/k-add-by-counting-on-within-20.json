@@ -335,20 +335,21 @@
   "answer": "5 is the greater number. 2 + 5 = 7."
  },
  "youdo-6": {
-  "goal": "We decide: is Ali correct? 6 + 3 = ?",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Start at 6. 6 is not a jump.",
-   "Count on 3: 7, 8, 9.",
-   "Ali made only 2 jumps and stopped at 8.",
-   "So Ali is not correct. Circle No. 6 + 3 = 9."
+   "Start on 5.",
+   "Make 2 jumps: 6, 7.",
+   "I land on 7.",
+   "So 5 + 2 = 7."
   ],
-  "why": "The first jump from 6 lands on 7, so 3 jumps land on 9.",
+  "why": "Each jump adds 1 more.",
   "say": [
-   "Start at 6.",
-   "Count on 3: 7, 8, 9.",
-   "Ali is not correct."
+   "Pick how many jumps.",
+   "Count on from 5.",
+   "5 + 2 = 7"
   ],
-  "answer": "No, Ali is not correct. 6 + 3 = 9."
+  "answer": "5 + 2 = 7 · 5 + 3 = 8 · 5 + 5 = 10. Landing on 6 or 9 also works.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["5 + ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["5 + ? = ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M320 191Q377.2 123 434.4 191M434.4 191L418.56 184.83M434.4 191L431.03 174.34", "r"], ["t", 403.2, 137, "+2", "r", 26], ["path", "M320 191Q405.8 11 491.6 191M491.6 191L477.82 181.04M491.6 191L492.54 174.03", "b"], ["t", 431.8, 81, "+3", "b", 26], ["path", "M320 191Q463 -121 606 191M606 191L592.37 180.83M606 191L607.19 174.04", "g"], ["t", 463.0, 15, "+5", "g", 26]]}, {"k": "eq", "rows": ["5 + 2 = 7", "5 + 3 = 8", "5 + 5 = 10"]}]]}
  },
  "pre-0": {
   "goal": "We find: the number after 6.",
@@ -476,5 +477,22 @@
    "10"
   ],
   "ask": "Yousef starts at 2. Lulwa starts at 8. They find 2 + 8. Who makes fewer jumps? // 2 + 8 = [10] {Yousef|*Lulwa}"
+ },
+ "youdo-10": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Try 1 jump. End on 9.",
+   "1 before 9 is 8.",
+   "Count on 1 from 8: 9.",
+   "So 8 + 1 = 9."
+  ],
+  "why": "More jumps means we start further back.",
+  "say": [
+   "Pick 1, 2 or 3 jumps.",
+   "End on 9.",
+   "8 + 1 = 9"
+  ],
+  "answer": "8 + 1 = 9 · 7 + 2 = 9. 6 + 3 = 9 also works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? + 1 = 9"]}]], "write": [{"k": "eq", "rows": ["? + 1 = 9"]}, {"k": "eq", "rows": ["8 + 1 = 9"]}, {"k": "eq", "rows": ["8 + 1 = 9"]}, {"k": "eq", "rows": ["8 + 1 = 9", "7 + 2 = 9"]}]}
  }
 }

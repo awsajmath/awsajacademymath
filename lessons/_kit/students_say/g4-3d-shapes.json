@@ -26,6 +26,8 @@
   "4d43b3ecb0": "A *vertex* is a corner. / A sphere has [no] corners. | It is [false]. / A sphere has [0] vertices.",
   "d045d23a97": "I count the vertices. / I look for *even* numbers. | I circle A [8], / C [6] and D [4].",
   "1e44027bba": "2 triangles have 6 edges. / [3] more edges / *join* the triangles. | 6 + [3] = [9] edges. / Mo missed [3] edges.",
-  "b1839c3e54": "1 *square base* / and 4 triangle faces. | [5] faces, [8] edges / and [5] vertices."
+  "b1839c3e54": "1 *square base* / and 4 triangle faces. | [5] faces, [8] edges / and [5] vertices.",
+  "d909754595": "Count the vertices of each shape. | I could be a [triangular prism].",
+  "7fa54a7c9f": "Count the vertices. / Then add. | [cube] + [triangular pyramid] = 12 vertices"
  }
 }

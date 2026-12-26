@@ -77,24 +77,21 @@
   "answer": "92 − 45 = 47."
  },
  "youdo-6": {
-  "goal": "We find: how many eggs are left.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Read the story two times.",
-   "Circle 852, 226 and 315.",
-   "Draw a Take away bar. The whole is 852. 226 and 315 go away. The part that is left is the ? box.",
-   "Step 1: take away 226: 852 − 226 = 626.",
-   "Step 2: take away 315 from 626.",
-   "So 626 − 315 = 311. 311 eggs are left."
+   "Make 385. The ones: 5 is less than 6. Exchange 1 ten.",
+   "15 − 6 = 9 ones.",
+   "7 − 4 = 3 tens. 3 − 1 = 2 hundreds.",
+   "So 385 − 146 = 239, with 1 exchange."
   ],
-  "why": "Each part that goes away comes off the whole, one at a time.",
+  "why": "1 ten is 10 ones.",
   "say": [
-   "Step 1: 852 − 226 = 626.",
-   "Step 2: 626 − 315 = 311.",
-   "311 eggs are left."
+   "5 is less than 6.",
+   "Exchange 1 ten for 10 ones.",
+   "385 − 146 = 239"
   ],
-  "answer": "852 − 226 = 626. 626 − 315 = 311 eggs.",
-  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"parts": [[226, "226", "r", "x"], [315, "315", "b"], [311, "?", "o", "d"]], "top": "852", "under": [[1, 2, "626"]]}]}, {"k": "eq", "rows": ["852 − 226 = 626"]}], [{"k": "bar", "rows": [{"parts": [[226, "226", "r", "x"], [315, "315", "b"], [311, "?", "o", "d"]], "top": "852", "under": [[1, 2, "626"]]}]}, {"k": "eq", "rows": ["626 − 315 = ?"]}], [{"k": "bar", "rows": [{"parts": [[226, "226", "r", "x"], [315, "315", "b"], [311, "311", "g"]], "top": "852", "under": [[1, 2, "626"]]}]}, {"k": "eq", "rows": ["626 − 315 = 311"]}]],
-  "seePics": [{"k": "gk", "p": ["t", "Find how many eggs are left.", "k", 26]}, {"k": "story", "nums": ["852", "226", "315"], "q": "Find how many eggs are left."}, {"k": "bar", "rows": [{"parts": [[226, "226", "r"], [315, "315", "b"], [311, "?", "o", "d"]], "top": "852"}]}, {"k": "col", "op": "−", "rows": ["852", "226"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[226, "226", "r"], [315, "315", "b"], [311, "?", "o", "d"]], "top": "852"}]}, {"k": "eq", "rows": ["852 − 226 = ?"]}], [{"k": "bar", "rows": [{"parts": [[226, "226", "r", "x"], [315, "315", "b"], [311, "?", "o", "d"]], "top": "852", "under": [[1, 2, "Step 1"]]}]}, {"k": "eq", "rows": ["_ − 315 = ?"]}], [{"k": "bar", "rows": [{"parts": [[226, "226", "r"], [315, "315", "b"], [311, "?", "o", "d"]], "top": "852"}]}, {"k": "eq", "rows": ["852 − 226 = ?", "_ − 315 = ?"]}]]
+  "answer": "385 − 146 = 239 · 538 − 146 = 392. Also 583 and 853. 358 has 0 exchanges.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["??5 − 146 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["??5 − 146 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["??5 − 146 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3?5 − 146 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["385 − 146 = 239", "538 − 146 = 392"]}]]}
  },
  "exit-0": {
   "goal": "We find: 361 − 255 = .",
@@ -442,38 +439,21 @@
   "fill": ["8", "2"]
  },
  "youdo-7": {
-  "goal": "We find: the missing digit.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Ones: exchange 1 ten for 10 ones. 12 − 8 = 4.",
-   "Tens: 5 − 1 = 4.",
-   "Hundreds: ? − 3 = 5. Add 3 to 5 to go back.",
-   "So 5 + 3 = 8. The missing digit is 8: 862 − 318 = 544."
+   "Look at the tens. We take away 5 tens.",
+   "With 5 or more tens, there is no exchange.",
+   "With less than 5 tens, we exchange 1 hundred.",
+   "So the digits are 0, 1, 2, 3 and 4."
   ],
-  "why": "Adding undoes subtracting.",
+  "why": "We exchange when the top digit is too small.",
   "say": [
-   "Work from the ones.",
-   "? take away 3 is 5.",
-   "Add 5 and 3."
+   "5 tens need more tens.",
+   "Exchange 1 hundred.",
+   "The digits are 0,",
+   "1, 2, 3 and 4."
   ],
-  "answer": "The missing digit is 8. 862 − 318 = 544.",
-  "pic": {
-   "fp": "pxfk7b",
-   "make": [
-    ["Build 544 with counters. This is what is left.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 4, "O": 4}]}],
-    ["Build 318 under it. This is what was taken away.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 4, "O": 4}, {"H": 3, "T": 1, "O": 8}]}],
-    ["Put the 2 numbers back together. Start with the ones: 4 + 8 = ?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 4, "O": 4}, {"H": 3, "T": 1, "O": 8}], "hl": ["O"]}],
-    ["4 + 8 = 12. Exchange 10 ones for 1 ten. 2 ones stay.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 5, "O": 2}, {"H": 3, "T": 1}], "hl": ["O"], "add": {"T": 1}}],
-    ["Look at the hundreds. Push them together. Which digit goes in the box?", [{"k": "own", "marks": [["ring", 45, 38, 48, 50]], "h": 150}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 5, "O": 2}, {"H": 3, "T": 1}], "hl": ["H"]}]]
-   ],
-   "see": [
-    ["Look at the box. The hundreds digit of the top number is missing.", {"k": "own", "marks": [["ring", 45, 38, 48, 50]]}],
-    ["Start with the ones. Is 2 enough to take away 8?", {"k": "own", "marks": [["ring", 152, 37, 50, 164]]}],
-    ["2 is not enough. Exchange 1 ten for 10 ones. Now there are 5 tens and 12 ones.", {"k": "own", "marks": [["x", 112, 57, 22, 22], ["x", 166, 57, 22, 22], ["t", 105, 45, "5", "r", 24], ["t", 161, 45, "12", "r", 24]]}],
-    ["Check: 12 − 8 = 4 and 5 − 1 = 4. The ones and the tens are right.", {"k": "own", "marks": [["x", 112, 57, 22, 22], ["x", 166, 57, 22, 22], ["t", 105, 45, "5", "r", 24], ["t", 161, 45, "12", "r", 24], ["ring", 98, 150, 104, 50]]}],
-    ["Now the hundreds: ? − 3 = 5. Start at 5. Jump 3 to go back to the top digit.", [{"k": "own", "marks": [["x", 112, 57, 22, 22], ["x", 166, 57, 22, 22], ["t", 105, 45, "5", "r", 24], ["t", 161, 45, "12", "r", 24], ["ring", 44, 37, 50, 164]], "h": 190}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "ask": [8], "jumps": [[5, 8, "+ 3"]], "hide": [9, 10]}]],
-    ["So write the missing hundreds digit.", {"k": "own", "marks": [["t", 69, 63, "?", "k", 34], ["x", 112, 57, 22, 22], ["x", 166, 57, 22, 22], ["t", 105, 45, "5", "r", 24], ["t", 161, 45, "12", "r", 24]]}]
-   ]
-  },
-  "fill": ["8"]
+  "answer": "0, 1, 2, 3 and 4.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["7?8 − 253"]}]], "write": [{"k": "eq", "rows": ["7?8 − 253"]}, {"k": "eq", "rows": ["7?8 − 253"]}, {"k": "eq", "rows": ["7?8 − 253"]}, {"k": "eq", "rows": ["7?8 − 253"]}]}
  }
 }

@@ -16,10 +16,11 @@
   {"n": 14, "say": "Now try this one on your own.", "ask": "How many did you touch?", "look_for": {"right": "4", "mistake": "Skips one, or counts one 2 times."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "How many did you touch?", "look_for": {"right": "2", "mistake": "Skips one, or counts one 2 times."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "How many did you touch?", "look_for": {"right": "5", "mistake": "Skips one, or counts one 2 times."}},
-  {"n": 17, "say": "Let's check our answers.", "ask": "How many dots?", "look_for": {"right": "1: 4 · 2: 2 · 3: 5", "mistake": "3: Circles 4: misses a dot."}},
-  {"n": 18, "say": "Count the apples and find the number.", "ask": "How many apples?", "look_for": {"right": "3 (circle the 3)", "mistake": "Circles 4: counts one twice."}},
-  {"n": 19, "say": "Draw 3 counters on the five frame.", "ask": "How many counters will you draw?", "look_for": {"right": "3 counters in 3 boxes.", "mistake": "Draws 4 counters."}},
-  {"n": 20, "say": "Count the counters, then match.", "ask": "Which number goes with the five frame?", "look_for": {"right": "The five frame of 2 to 2; 5 fingers to 5.", "mistake": "Counts the boxes, not the counters."}},
-  {"n": 21, "say": "Look at each picture.", "ask": "Which picture shows 0?", "look_for": {"right": "The empty five frame.", "mistake": "Circles the hand: thinks 1 finger is none."}},
-  {"n": 22, "say": "Draw 4 things.", "ask": "How many did you draw?", "look_for": {"right": "4 things drawn.", "mistake": "Draws 5 things."}}
+  {"n": 17, "say": "Try fingers, counters or dots.", "ask": "How else can you show it?", "look_for": {"right": "Both boxes show 3. For 0, draw a closed hand or an empty plate.", "mistake": "Shows 2 different numbers."}},
+  {"n": 18, "say": "Let's check our answers.", "ask": "How many dots?", "look_for": {"right": "1: 4 · 2: 2 · 3: 5 · 4: Both boxes show 3. For 0, draw a closed hand or an empty plate.", "mistake": "3: Circles 4: misses a dot."}},
+  {"n": 19, "say": "Count the apples and find the number.", "ask": "How many apples?", "look_for": {"right": "3 (circle the 3)", "mistake": "Circles 4: counts one twice."}},
+  {"n": 20, "say": "Draw 3 counters on the five frame.", "ask": "How many counters will you draw?", "look_for": {"right": "3 counters in 3 boxes.", "mistake": "Draws 4 counters."}},
+  {"n": 21, "say": "Count the counters, then match.", "ask": "Which number goes with the five frame?", "look_for": {"right": "The five frame of 2 to 2; 5 fingers to 5.", "mistake": "Counts the boxes, not the counters."}},
+  {"n": 22, "say": "Look at each picture.", "ask": "Which picture shows 0?", "look_for": {"right": "The empty five frame.", "mistake": "Circles the hand: thinks 1 finger is none."}},
+  {"n": 23, "say": "3 counters each time. Use different boxes.", "ask": "Which boxes are empty?", "look_for": {"right": "Check: 3 counters and 2 empty boxes.", "mistake": "Changes the number, not the boxes."}}
  ]}

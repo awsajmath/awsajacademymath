@@ -227,19 +227,22 @@
   "answer": "There are 10 combinations."
  },
  "youdo-12": {
-  "goal": "We find: how many meals with 3 breads, 2 fillings and 3 drinks.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "Bread with filling: 3 × 2 = 6 sandwiches.",
-   "Each sandwich goes with 3 drinks.",
-   "6 × 3: count in 6s, 3 times: 6, 12, 18.",
-   "So 3 × 2 × 3 = 18 meals."
+   "The filling is egg every time.",
+   "White bread can go with milk or juice. That is 2 meals.",
+   "Brown bread can go with milk or juice. That is 2 more.",
+   "So Omar has 2 × 2 = 4 meals."
   ],
-  "why": "6 sandwiches with 3 drinks each make 18.",
+  "why": "2 breads × 1 filling × 2 drinks = 4.",
   "say": [
-   "3 × 2 = 6.",
-   "6 × 3 = 18 meals."
+   "The filling is always egg.",
+   "Change the bread and the drink.",
+   "Omar has 2 × 2",
+   "= 4 meals."
   ],
-  "answer": "3 × 2 × 3 = 18 meals."
+  "answer": "Omar has 2 × 2 = 4 meals. white, egg, milk; white, egg, juice; brown, egg, milk; brown, egg, juice.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]}
  },
  "youdo-2": {
   "goal": "We find: how many combinations with 4 shirts and 3 caps.",
@@ -256,19 +259,20 @@
   "answer": "There are 12 combinations."
  },
  "youdo-6": {
-  "goal": "We find: how many meals with 2 breads, 3 fillings and 2 drinks.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Bread with filling: 2 × 3 = 6 sandwiches.",
-   "Each sandwich goes with 2 drinks.",
-   "6 × 2: count in 6s, 2 times: 6, 12.",
-   "So 2 × 3 × 2 = 12 meals."
+   "Multiply to find the combinations.",
+   "Find 2 numbers that multiply to 18.",
+   "6 × 3 = 18.",
+   "So 6 sandwiches and 3 drinks work."
   ],
-  "why": "6 sandwiches with 2 drinks each make 12.",
+  "why": "Each sandwich goes with each drink, so we multiply.",
   "say": [
-   "2 × 3 = 6.",
-   "6 × 2 = 12 meals."
+   "Every sandwich can go with every drink.",
+   "6 sandwiches × 3 drinks = 18"
   ],
-  "answer": "2 × 3 × 2 = 12 meals."
+  "answer": "6 sandwiches × 3 drinks = 18 · 9 sandwiches × 2 drinks = 18 · 3 sandwiches × 6 drinks = 18. Also 2 and 9, 18 and 1, or 1 and 18.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? sandwiches × ? drinks = 18"]}]], "write": [{"k": "eq", "rows": ["? sandwiches × ? drinks = 18"]}, {"k": "eq", "rows": ["? sandwiches × ? drinks = 18"]}, {"k": "eq", "rows": ["6 sandwiches × 3 drinks = 18"]}, {"k": "eq", "rows": ["6 sandwiches × 3 drinks = 18", "9 sandwiches × 2 drinks = 18", "3 sandwiches × 6 drinks = 18"]}]}
  },
  "youdo-8": {
   "goal": "We find: how many drinks with 2 cups and 3 juices.",

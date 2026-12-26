@@ -28,6 +28,8 @@
   "08690366d7": "Prerequisite first: jump the gaps and count 5. Then ask, is it 1 sixth or 1 fifth?",
   "a14cdb4560": "Choice of 2: show only A and B. Start at 0 and jump 1 gap.",
   "2a9ad97a58": "Pair it: show a line in 5 equal parts, then this line. Ask, are the gaps the same size?",
-  "9fe685301b": "Partly done: 1 third is written over the first gap. Student writes the other 2."
+  "9fe685301b": "Partly done: 1 third is written over the first gap. Student writes the other 2.",
+  "97d908f138": "Give the first number. The student finds the rest, then tries a different first number.",
+  "b0d3c987ce": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
  }
 }

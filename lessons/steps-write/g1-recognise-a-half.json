@@ -315,62 +315,37 @@
   "answer": "Draw 1 line through the middle of the rectangle."
  },
  "youdo-6": {
-  "goal": "We find: the other half of the triangle.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Find the red line.",
-   "Count the squares from the line to the corner.",
-   "Draw the same on the right of the line.",
-   "Check: both halves match.",
-   "So the matching half goes on the right of the red line."
+   "Draw a line down the middle.",
+   "Draw a line across the middle.",
+   "Draw a line from corner to corner.",
+   "So each square has 2 equal parts."
   ],
-  "why": "Halves match in size and shape, so the new half is the first half flipped on the red line.",
+  "why": "A half is 1 of 2 equal parts.",
   "say": [
-   "The other half is the same.",
-   "It is flipped on the line.",
-   "I draw a matching half."
+   "The 2 parts must be equal.",
+   "Each square has 2 equal parts."
   ],
-  "answer": "Draw a matching half on the right of the red line.",
-  "pic": {
-   "fp": "1368ei4",
-   "make": [
-    ["Copy the half triangle on squared paper.", {"k": "own"}],
-    ["Fold the paper on the red line.", {"k": "own", "marks": [["path", "M100 236Q148 262 196 236", "b"], ["arrow", 186, 240, 200, 232, "b"]]}],
-    ["Keep it folded. Cut on the black lines.", {"k": "own", "marks": [["fill", 151, 0, 150, 262, "w"], ["path", "M148 46L80 216H148", "g"]]}],
-    ["Open the paper. What do you see on this side?", {"k": "own", "marks": [["path", "M152 14H282V248H152Z", "y"], ["t", 216, 131, "?", "n", 34]]}]
-   ],
-   "see": [
-    ["Look at half of the triangle. Find the red line.", {"k": "own"}],
-    ["Start at the red line. Count the squares to this corner.", {"k": "own", "marks": [["dot", 80, 216, "r"], ["line", 80, 216, 148, 216, "r"]]}],
-    ["It is 2 squares from the line.", {"k": "own", "marks": [["dot", 80, 216, "r"], ["line", 80, 216, 148, 216, "r"], ["t", 131, 199, "1", "r", 26], ["t", 97, 199, "2", "r", 26]]}],
-    ["Count 2 squares on the other side. Where is the new corner?", {"k": "own", "marks": [["dot", 80, 216, "r"], ["line", 80, 216, 148, 216, "r"], ["t", 131, 199, "1", "r", 26], ["t", 97, 199, "2", "r", 26], ["arrow", 148, 216, 184, 216, "b"]]}],
-    ["Put a dot there.", {"k": "own", "marks": [["dot", 80, 216, "r"], ["dot", 216, 216, "b"]]}],
-    ["So use a ruler. Join the dots to draw the other half.", {"k": "own", "marks": [["dot", 216, 216, "b"], ["dot", 148, 46, "b"], ["dot", 148, 216, "b"]]}]
-   ],
-   "write": [
-    {"k": "own"},
-    {"k": "own", "marks": [["dot", 80, 216, "r"], ["line", 80, 216, 148, 216, "r"], ["t", 131, 199, "1", "r", 26], ["t", 97, 199, "2", "r", 26]]},
-    {"k": "own", "marks": [["arrow", 148, 216, 212, 216, "b"], ["t", 165, 199, "1", "b", 26], ["t", 199, 199, "2", "b", 26], ["dot", 148, 46, "b"], ["dot", 216, 216, "b"]]},
-    {"k": "own", "marks": [["path", "M148 46L216 216H148", "b"]]},
-    {"k": "own", "marks": [["fill", 148, 46, 1.0, 5, "b"], ["fill", 148, 51, 3.0, 5, "b"], ["fill", 148, 56, 5.0, 5, "b"], ["fill", 148, 61, 7.0, 5, "b"], ["fill", 148, 66, 9.0, 5, "b"], ["fill", 148, 71, 11.0, 5, "b"], ["fill", 148, 76, 13.0, 5, "b"], ["fill", 148, 81, 15.0, 5, "b"], ["fill", 148, 86, 17.0, 5, "b"], ["fill", 148, 91, 19.0, 5, "b"], ["fill", 148, 96, 21.0, 5, "b"], ["fill", 148, 101, 23.0, 5, "b"], ["fill", 148, 106, 25.0, 5, "b"], ["fill", 148, 111, 27.0, 5, "b"], ["fill", 148, 116, 29.0, 5, "b"], ["fill", 148, 121, 31.0, 5, "b"], ["fill", 148, 126, 33.0, 5, "b"], ["fill", 148, 131, 35.0, 5, "b"], ["fill", 148, 136, 37.0, 5, "b"], ["fill", 148, 141, 39.0, 5, "b"], ["fill", 148, 146, 41.0, 5, "b"], ["fill", 148, 151, 43.0, 5, "b"], ["fill", 148, 156, 45.0, 5, "b"], ["fill", 148, 161, 47.0, 5, "b"], ["fill", 148, 166, 49.0, 5, "b"], ["fill", 148, 171, 51.0, 5, "b"], ["fill", 148, 176, 53.0, 5, "b"], ["fill", 148, 181, 55.0, 5, "b"], ["fill", 148, 186, 57.0, 5, "b"], ["fill", 148, 191, 59.0, 5, "b"], ["fill", 148, 196, 61.0, 5, "b"], ["fill", 148, 201, 63.0, 5, "b"], ["fill", 148, 206, 65.0, 5, "b"], ["fill", 148, 211, 67.0, 5, "b"], ["path", "M148 46L216 216H148", "b"]]}
-   ]
-  }
+  "answer": "Each square has 2 equal parts. The other corner-to-corner line works too.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["line", 102.0, 4, 102.0, 194, "r"], ["line", 225.0, 99.0, 415.0, 99.0, "r"], ["line", 443.0, 194, 633.0, 4, "r"]]}]}
  },
  "youdo-7": {
-  "goal": "We find: how many is one half of 8 cubes.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Count the cubes: 8.",
-   "Share them onto 2 plates, 1 at a time.",
-   "Keep going until all 8 are on the plates.",
-   "Count the cubes on 1 plate: 4.",
-   "So one half of 8 is 4."
+   "Pick 6 cubes.",
+   "Put 1 on each plate until none are left.",
+   "Each plate has 3 cubes.",
+   "So one half of 6 is 3."
   ],
-  "why": "8 cubes shared onto 2 plates makes 4 on each plate, so one half of 8 is 4.",
+  "why": "Two equal shares make two halves.",
   "say": [
-   "Half: share into 2 equal groups.",
-   "8 onto 2 plates is 4 each.",
-   "One half of 8 is 4."
+   "One half is the cubes",
+   "on 1 plate.",
+   "One half of 6 is 3."
   ],
-  "answer": "One half of 8 is 4."
+  "answer": "One half of 6 is 3 · One half of 10 is 5 · One half of 12 is 6. Check: the 2 plates have the same number.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["One half of 6 is ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["One half of 6 is ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["One half of 6 is ?."]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M82 96h44v44h-44z", "r"], ["paint", "M140 96h44v44h-44z", "r"], ["paint", "M198 96h44v44h-44z", "r"], ["paint", "M398 96h44v44h-44z", "r"], ["paint", "M456 96h44v44h-44z", "r"], ["paint", "M514 96h44v44h-44z", "r"]]}, {"k": "eq", "rows": ["One half of 6 is 3.", "One half of 10 is 5.", "One half of 12 is 6."]}]]}
  },
  "warm-0": {
   "goal": "We find: 14 − 6 = ?",

@@ -489,5 +489,38 @@
    "1,000 more is 70,300."
   ],
   "answer": "1,000 more than 69,300 is 70,300. Circle c."
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick the first jump: 1,000 more.",
+   "The thousands digit goes up 1: 53,300.",
+   "Pick the next jump: 100 more.",
+   "So 52,300 goes to 53,300, then 53,400."
+  ],
+  "why": "1,000 more is 1 more in the thousands column.",
+  "say": [
+   "Each jump changes 1 digit here.",
+   "52,300 → 53,300 → 53,400"
+  ],
+  "answer": "52,300 → 53,300 → 53,400 · 52,300 → 52,310 → 52,320 · 52,300 → 62,300 → 62,400. There are 16 ways. The 2 jumps can be the same.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["52,300 → ? → ?"]}]], "write": [{"k": "eq", "rows": ["52,300 → ? → ?"]}, {"k": "eq", "rows": ["52,300 → 53,300 → ?"]}, {"k": "eq", "rows": ["52,300 → 53,300 → ?"]}, {"k": "eq", "rows": ["52,300 → 53,300 → 53,400", "52,300 → 52,310 → 52,320", "52,300 → 62,300 → 62,400"]}]}
+ },
+ "youdo-11": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "100 more changes the hundreds digit.",
+   "Start with 9 hundreds: 4,950.",
+   "9 hundreds and 1 hundred make 1 thousand.",
+   "So 100 more than 4,950 is 5,050."
+  ],
+  "why": "10 hundreds are 1 thousand.",
+  "say": [
+   "The hundreds digit is 9,",
+   "so the thousands digit changes.",
+   "100 more than 4,950 is 5,050."
+  ],
+  "answer": "100 more than 4,950 is 5,050 · 100 more than 26,900 is 27,000. The hundreds digit of the first number must be 9.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["100 more than ? is ?."]}]], "write": [{"k": "eq", "rows": ["100 more than ? is ?."]}, {"k": "eq", "rows": ["100 more than 4,950 is ?."]}, {"k": "eq", "rows": ["100 more than 4,950 is ?."]}, {"k": "eq", "rows": ["100 more than 4,950 is 5,050.", "100 more than 26,900 is 27,000."]}]}
  }
 }

@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Each meter is 100 cm, so find 13 × 100.",
-   "ask": "What is 13 × 100?",
+   "say": "Every digit moves to the left.",
+   "ask": "How many places does × 100 move the digits?",
    "look_for": {
-    "right": "1,300 cm",
-    "mistake": "Writes 130 cm: multiplies by 10, not 100."
+    "right": "800 × 10 = 8,000 · 80 × 100 = 8,000 · 8 × 1,000 = 8,000. These are the only 3 ways.",
+    "mistake": "Writes 80 × 10, but that is only 800."
    }
   },
   {
@@ -186,7 +186,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 250 · 2: 70, 700 and 7,000 · 3: 6,200 · 4: 470, 4,700 and 47,000 · 5: True: every digit moves 2 places to the left · 6: 65 × 100 and 650 × 10 · 7: 1,300 cm",
+    "right": "1: 250 · 2: 70, 700 and 7,000 · 3: 6,200 · 4: 470, 4,700 and 47,000 · 5: True: every digit moves 2 places to the left · 6: 65 × 100 and 650 × 10 · 7: 800 × 10 = 8,000 · 80 × 100 = 8,000 · 8 × 1,000 = 8,000. These are the only 3 ways.",
     "mistake": "Writes 4,700 for 47 × 1,000: moves the digits only 2 places."
    }
   },
@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "Times as tall means multiply.",
-   "ask": "How tall is the tree?",
+   "say": "Pick a plant. Then multiply by 100.",
+   "ask": "What is 15 × 100?",
    "look_for": {
-    "right": "1,500 cm (15 × 100)",
-    "mistake": "Writes 115: adds 100."
+    "right": "Plant 16 cm tree 1,600 cm · plant 17 cm tree 1,700 cm · plant 19 cm tree 1,900 cm. Also 18 cm and 1,800 cm.",
+    "mistake": "Multiplies by 10, not by 100."
    }
   }
  ]

@@ -406,72 +406,39 @@
   "box": ["4", "5"]
  },
  "youdo-6": {
-  "goal": "We find: the perimeter of the triangle.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Wholes: 2 + 1 + 3 = 6.",
-   "Change to twelfths: 1/2 = 6/12, 2/3 = 8/12 and 1/4 = 3/12.",
-   "Parts: 6/12 + 8/12 + 3/12 = 17/12.",
-   "12 twelfths make 1 whole: 17/12 = 1 5/12.",
-   "So 6 + 1 5/12 = 7 5/12. The perimeter is 7 5/12 cm."
+   "Add the wholes: 2 + 1 = 3.",
+   "The fractions must make more than 1.",
+   "1 half + 2 thirds is 3 sixths + 4 sixths = 7 sixths.",
+   "So 7 sixths is more than 1. 2 thirds works."
   ],
-  "why": "The perimeter is the length all the way around. We add the 3 sides.",
+  "why": "When the fractions pass 1, we get 1 more whole.",
   "say": [
-   "The wholes make 6.",
-   "The parts make 17 twelfths.",
-   "The perimeter is 7 5/12 cm."
+   "The wholes make 3.",
+   "The fractions must pass 1.",
+   "2 1/2 + 1 2/3 > 4"
   ],
-  "answer": "The perimeter is 7 5/12 cm.",
-  "pic": {
-   "fp": "1yaimyl",
-   "make": [
-    ["Cut 3 paper strips: 2 1/2 cm, 1 2/3 cm and 3 1/4 cm. They are the 3 sides.", {"k": "bar", "rows": [{"parts": [[30, "2 1/2", "o"]]}, {"parts": [[20, "1 2/3", "g"]]}, {"parts": [[39, "3 1/4", "p"]]}]}],
-    ["Put the 3 strips end to end. The long line is the perimeter.", {"k": "bar", "rows": [{"parts": [[30, "2 1/2", "o"], [20, "1 2/3", "g"], [39, "3 1/4", "p"]], "top": "? cm"}]}],
-    ["Cut off the wholes: 2, 1 and 3. Put the small parts together. How long are they?", {"k": "bar", "rows": [{"parts": [[12, "1", "o"], [12, "1", "o"], [12, "1", "g"], [12, "1", "p"], [12, "1", "p"], [12, "1", "p"]], "lab": "wholes"}, {"parts": [[6, "6/12", "o"], [8, "8/12", "g"], [3, "", "p"]], "lab": "parts", "under": [[2, 2, "3/12"]]}]}]
-   ],
-   "see": [
-    ["Read the problem two times. Look at the 3 sides. The perimeter is all the way around.", [{"k": "shape", "shapes": [{"p": [[0, 0], [3.25, 0], [2.1592, 1.2601]], "sides": ["3 1/4", "1 2/3", "2 1/2    "]}]}, {"k": "own", "h": 90}]],
-    ["Add the wholes of the 3 sides: 2 + 1 + 3 = ?", [{"k": "shape", "shapes": [{"p": [[0, 0], [3.25, 0], [2.1592, 1.2601]], "sides": ["3 1/4", "1 2/3", "2 1/2    "]}]}, {"k": "bar", "rows": [{"parts": [[2, "2", "o"], [1, "1", "g"], [3, "3", "p"]], "top": "?"}]}]],
-    ["2 + 1 + 3 = 6. The wholes make 6.", [{"k": "shape", "shapes": [{"p": [[0, 0], [3.25, 0], [2.1592, 1.2601]], "sides": ["3 1/4", "1 2/3", "2 1/2    "]}]}, {"k": "bar", "rows": [{"parts": [[2, "2", "o"], [1, "1", "g"], [3, "3", "p"]], "top": "6"}]}]],
-    ["Cut the parts 1/2, 2/3 and 1/4 into twelfths. How many twelfths in each?", {"k": "frac", "items": [[1, 2, "1/2", "o", 6], [2, 3, "2/3", "g", 4], [1, 4, "1/4", "p", 3]]}],
-    ["1/2 = 6/12, 2/3 = 8/12 and 1/4 = 3/12.", {"k": "frac", "items": [[1, 2, "6/12", "o", 6], [2, 3, "8/12", "g", 4], [1, 4, "3/12", "p", 3]]}],
-    ["Put the parts together. 6 + 8 + 3 = ? twelfths", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"]], "top": "?"}]}],
-    ["6 + 8 + 3 = 17 twelfths. 12 of them make 1 whole.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"]], "under": [[0, 11, "1 whole"], [12, 16, "?"]], "top": "17/12"}]}],
-    ["So add the new whole to 6. Write the twelfths that are left.", [{"k": "shape", "shapes": [{"p": [[0, 0], [3.25, 0], [2.1592, 1.2601]], "sides": ["3 1/4", "1 2/3", "2 1/2    "]}]}, {"k": "eq", "rows": ["6 + 17/12 = ? cm"]}]]
-   ]
-  },
-  "fill": ["7 5/12"]
+  "answer": "2 1/2 + 1 2/3 > 4 · 2 1/2 + 1 3/4 > 4 · 2 1/2 + 1 4/5 > 4. Any fraction more than 1 half and less than 1 works.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2 1/2 + 1 2/3 > 4"]}]], "write": [{"k": "eq", "rows": ["2 1/2 + 1 2/3 > 4"]}, {"k": "eq", "rows": ["2 1/2 + 1 2/3 > 4"]}, {"k": "eq", "rows": ["2 1/2 + 1 2/3 > 4"]}, {"k": "eq", "rows": ["2 1/2 + 1 2/3 > 4", "2 1/2 + 1 3/4 > 4", "2 1/2 + 1 4/5 > 4"]}]}
  },
  "youdo-7": {
-  "goal": "We find: the missing mixed number.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Change to tenths: 1 2/5 = 1 4/10 and 4 1/2 = 4 5/10.",
-   "Wholes: from 1 to 4 is 3.",
-   "Tenths: from 4/10 to 5/10 is 1/10.",
-   "So the missing number is 3 1/10. Check: 1 4/10 + 3 1/10 = 4 5/10."
+   "Pick wholes that make 4: 1 and 3.",
+   "The fractions must make 1 half.",
+   "1 third + 1 sixth = 2 sixths + 1 sixth = 3 sixths.",
+   "So 3 sixths is 1 half. Both numbers work."
   ],
-  "why": "The missing part is the gap from 1 2/5 to 4 1/2. We can count on.",
+  "why": "We add the wholes and the fractions in 2 steps.",
   "say": [
-   "Change the parts to tenths.",
-   "Jump 3 wholes, then 1 tenth.",
-   "It is 3 and 1 tenth."
+   "Add the wholes.",
+   "Then add the fractions.",
+   "1 1/3 + 3 1/6",
+   "= 4 1/2"
   ],
-  "answer": "The missing number is 3 1/10. 1 2/5 + 3 1/10 = 4 1/2.",
-  "pic": {
-   "fp": "1rqdw4b",
-   "make": [
-    ["Build 1 2/5 with strips. Build 4 1/2 under it.", {"k": "frac", "items": [[7, 5, "1 2/5", "o"], [9, 2, "4 1/2", "p"]]}],
-    ["Put a 4 1/2 strip under a 1 2/5 strip. The gap is the missing number.", {"k": "bar", "rows": [{"parts": [[14, "1 2/5", "o"], [31, "?", "g", "d"]]}, {"parts": [[45, "4 1/2", "p"]]}]}],
-    ["Cut the parts into tenths: 2/5 = 4/10 and 1/2 = 5/10. Now you can compare them.", {"k": "frac", "items": [[2, 5, "4/10", "o", 2], [1, 2, "5/10", "p", 5]]}]
-   ],
-   "see": [
-    ["Look at the problem. 1 2/5 and the missing number make 4 1/2.", {"k": "own", "marks": [["path", "M152,2 H297 V122 H152 Z", "y"]]}],
-    ["Change the parts to tenths: 2/5 = 4/10 and 1/2 = 5/10.", {"k": "frac", "items": [[2, 5, "4/10", "o", 2], [1, 2, "5/10", "p", 5]]}],
-    ["Mark 1 4/10 and 4 5/10 on a number line.", {"k": "line", "lo": 1, "hi": 5, "step": 0.1, "fmt": "f10", "lab": 1, "pts": [[1.4, "1 4/10", "o"], [4.5, "4 5/10", "p"]]}],
-    ["Jump 1 whole at a time from 1 4/10. How many more wholes can you jump?", {"k": "line", "lo": 1, "hi": 5, "step": 0.1, "fmt": "f10", "lab": 1, "pts": [[1.4, "1 4/10", "o"], [4.5, "4 5/10", "p"]], "jumps": [[1.4, 2.4, "1"], [2.4, 3.4, "1"]]}],
-    ["So count all the wholes you jump. Then count the tenths to 4 5/10.", {"k": "line", "lo": 1, "hi": 5, "step": 0.1, "fmt": "f10", "lab": 1, "pts": [[1.4, "1 4/10", "o"], [4.5, "4 5/10", "p"]], "jumps": [[1.4, 4.5, "?", "b"]]}]
-   ]
-  },
-  "fill": ["3 1/10"]
+  "answer": "1 1/3 + 3 1/6 = 4 1/2 · 2 2/5 + 2 1/10 = 4 1/2. Check: write the same denominator. The total is 4 and 1 half.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 1/3 + 3 1/? = 4 1/2"]}]], "write": [{"k": "eq", "rows": ["1 1/3 + 3 1/? = 4 1/2"]}, {"k": "eq", "rows": ["1 1/3 + 3 1/? = 4 1/2"]}, {"k": "eq", "rows": ["1 1/3 + 3 1/? = 4 1/2"]}, {"k": "eq", "rows": ["1 1/3 + 3 1/6 = 4 1/2", "2 2/5 + 2 1/10 = 4 1/2"]}]}
  },
  "youdo-8": {
   "goal": "We find: 1 4/5 + 3 1/2.",

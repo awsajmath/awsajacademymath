@@ -30,6 +30,8 @@
   "c3d9d4a319": "The 3 digits / between the commas / make *one number*. | 505 is one [thousands] part. / It is five hundred / five thousand.",
   "68425df181": "I write *3 digits* / for each part. | Millions [5]. / Thousands [317]. Ones [418]. / The number is [5,317,418].",
   "eda8477e9f": "The *last part* / has no label. | Three million, / one hundred forty thousand, / [two hundred fifty-six].",
-  "7e4a097a4e": "Each part has *3 digits*. / 0 holds the place. | Fifty-two thousand is [052]. / Eighteen is [018]. / *Half a million* is [500,000]. / One and a half million is [1,500,000]."
+  "7e4a097a4e": "Each part has *3 digits*. / 0 holds the place. | Fifty-two thousand is [052]. / Eighteen is [018]. / *Half a million* is [500,000]. / One and a half million is [1,500,000].",
+  "4fca51891f": "Two words are for the millions. / Choose 2 more words. | [three million, two hundred] = [3,000,200]",
+  "7725cce3b3": "Half a million is 500,000. | [600,012]"
  }
 }

@@ -510,5 +510,36 @@
    "0.3"
   ],
   "ask": "Match. Use each decimal once: 0.3, 0.6, 0.75. // 3/4 = [0.75] 3/5 = [0.6] 3/10 = [0.3]"
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "1 fifth is 2 tenths.",
+   "2 tenths is 0.2.",
+   "So 1 fifth = 0.2."
+  ],
+  "why": "Each fifth is 2 tenths.",
+  "say": [
+   "1 fifth is 2 tenths.",
+   "1/5 = 0.2"
+  ],
+  "answer": "1/5 = 0.2 · 2/5 = 0.4 · 4/5 = 0.8. Also 3 and 6. Using 0 and 0 works too.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/5 = 0.2"]}]], "write": [{"k": "eq", "rows": ["1/5 = 0.2"]}, {"k": "eq", "rows": ["1/5 = 0.2"]}, {"k": "eq", "rows": ["1/5 = 0.2", "2/5 = 0.4", "4/5 = 0.8"]}]}
+ },
+ "youdo-10": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "Pick 1 fourth.",
+   "1 fourth = 25 hundredths.",
+   "25 hundredths = 0.25. That has 2 decimal places.",
+   "So 1 fourth = 0.25."
+  ],
+  "why": "100 ÷ 4 = 25, so 1 fourth is 25 hundredths.",
+  "say": [
+   "Change the fraction to hundredths first.",
+   "1/4 = 0.25"
+  ],
+  "answer": "1/4 = 0.25 · 3/4 = 0.75 · 7/20 = 0.35. Fifths do not work. They make tenths.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/? = ?"]}]], "write": [{"k": "eq", "rows": ["1/? = ?"]}, {"k": "eq", "rows": ["1/? = ?"]}, {"k": "eq", "rows": ["1/? = 0.25"]}, {"k": "eq", "rows": ["1/4 = 0.25", "3/4 = 0.75", "7/20 = 0.35"]}]}
  }
 }

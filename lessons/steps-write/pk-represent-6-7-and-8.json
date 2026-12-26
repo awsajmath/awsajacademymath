@@ -494,30 +494,38 @@
   }
  },
  "youdo-5": {
-  "goal": "We find: how many counters to draw to make 8.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Look at the ten frame.",
-   "Count the counters. How many?",
-   "It is 6. Draw 1 more. Count: 7.",
-   "So draw 1 more. 2 new ones make 8."
+   "Draw 8 dates in 2 rows on the first plate.",
+   "Draw 8 dates in a circle on the next plate.",
+   "Count each plate: 8 and 8.",
+   "So both plates show 8."
   ],
-  "why": "6 and 2 more make 8. We count on: 7, 8.",
+  "why": "8 can look different and still be 8.",
   "say": [
-   "There are 6.",
-   "Count on: 7, 8.",
-   "2 more make 8."
+   "8 dates each time.",
+   "Move them around.",
+   "Both plates show 8."
   ],
-  "answer": "We draw 2 more counters. 6 and 2 more make 8.",
-  "pic": {
-   "fp": "d9vlp1",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -34, 340, 212]},
-    {"k": "own", "crop": [-6, -34, 340, 212], "marks": [["t", 164, -16, "5", "k", 30], ["t", 36, 158, "?", "k", 30]]},
-    {"k": "own", "crop": [-6, -34, 340, 212], "marks": [["t", 164, -16, "5", "k", 30], ["t", 36, 158, "6", "k", 30], ["paint", "M80.5 100a19.5 19.5 0 1 0 39.0 0a19.5 19.5 0 1 0 -39.0 0Z", "b", 1], ["t", 100, 158, "7", "k", 30]]},
-    {"k": "own", "crop": [-6, -34, 340, 212], "marks": [["t", 164, -16, "5", "k", 30], ["t", 36, 158, "6", "k", 30], ["paint", "M80.5 100a19.5 19.5 0 1 0 39.0 0a19.5 19.5 0 1 0 -39.0 0Z", "b", 1], ["paint", "M144.5 100a19.5 19.5 0 1 0 39.0 0a19.5 19.5 0 1 0 -39.0 0Z", "b", 1], ["t", 100, 158, "7", "k", 30], ["t", 164, 158, "8", "b", 38]]}
-   ]
-  }
+  "answer": "Count each plate. Both must have 8.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M78.4 110a15.6 26 0 1 0 31.2 0a15.6 26 0 1 0 -31.2 0z", "o"], ["paint", "M122.4 110a15.6 26 0 1 0 31.2 0a15.6 26 0 1 0 -31.2 0z", "o"], ["paint", "M166.4 110a15.6 26 0 1 0 31.2 0a15.6 26 0 1 0 -31.2 0z", "o"], ["paint", "M210.4 110a15.6 26 0 1 0 31.2 0a15.6 26 0 1 0 -31.2 0z", "o"], ["paint", "M78.4 178a15.6 26 0 1 0 31.2 0a15.6 26 0 1 0 -31.2 0z", "o"], ["paint", "M122.4 178a15.6 26 0 1 0 31.2 0a15.6 26 0 1 0 -31.2 0z", "o"], ["paint", "M166.4 178a15.6 26 0 1 0 31.2 0a15.6 26 0 1 0 -31.2 0z", "o"], ["paint", "M210.4 178a15.6 26 0 1 0 31.2 0a15.6 26 0 1 0 -31.2 0z", "o"], ["paint", "M464.4 64a15.6 26 0 1 0 31.2 0a15.6 26 0 1 0 -31.2 0z", "o"], ["paint", "M520.97 87.43a15.6 26 0 1 0 31.2 0a15.6 26 0 1 0 -31.2 0z", "o"], ["paint", "M544.4 144a15.6 26 0 1 0 31.2 0a15.6 26 0 1 0 -31.2 0z", "o"], ["paint", "M520.97 200.57a15.6 26 0 1 0 31.2 0a15.6 26 0 1 0 -31.2 0z", "o"], ["paint", "M464.4 224a15.6 26 0 1 0 31.2 0a15.6 26 0 1 0 -31.2 0z", "o"], ["paint", "M407.83 200.57a15.6 26 0 1 0 31.2 0a15.6 26 0 1 0 -31.2 0z", "o"], ["paint", "M384.4 144a15.6 26 0 1 0 31.2 0a15.6 26 0 1 0 -31.2 0z", "o"], ["paint", "M407.83 87.43a15.6 26 0 1 0 31.2 0a15.6 26 0 1 0 -31.2 0z", "o"]]}]}
+ },
+ "youdo-6": {
+  "goal": "We find: one that works.",
+  "steps": [
+   "Draw 5 counters. The top row is full.",
+   "Draw 2 more in the bottom row.",
+   "Count on from 5: 6, 7.",
+   "So 5 and 2 more is 7."
+  ],
+  "why": "6, 7 and 8 are all 5 and some more.",
+  "say": [
+   "Fill the top row.",
+   "Then draw more below.",
+   "5 and 2 more.",
+   "7 in all."
+  ],
+  "answer": "5 and 2 more. 7 in all. 5 and 1 is 6. 5 and 3 is 8.",
+  "pic": {"first": true, "see": [], "write": [[{"k": "own"}, {"k": "eq", "rows": ["5 and ? more. ? in all."]}], [{"k": "own"}, {"k": "eq", "rows": ["5 and 2 more. ? in all."]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M121.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M205.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M289.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M373.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M457.76 46a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "r"], ["paint", "M121.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"], ["paint", "M205.76 130a30.24 30.24 0 1 0 60.48 0a30.24 30.24 0 1 0 -60.48 0z", "y"]]}, {"k": "eq", "rows": ["5 and 2 more. 7 in all."]}]]}
  }
 }

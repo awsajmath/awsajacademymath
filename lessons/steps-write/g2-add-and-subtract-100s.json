@@ -211,22 +211,21 @@
   }
  },
  "youdo-6": {
-  "boxes": ["431", "200", "431"],
-  "goal": "We find: how many Tamim added.",
+  "goal": "We find: 2 ways that work.",
   "steps": [
-   "Eman starts at 731. Jump back 3 hundreds.",
-   "Eman lands on 431. Tamim must land on 431 too.",
-   "Tamim starts at 231. Jump on in hundreds to 431. Count the jumps.",
-   "So 231 + 200 = 431. Tamim added 200."
+   "From 434 to 634 is 200 more.",
+   "Add too much: 434 + 300 = 734.",
+   "Go back 100: 734 − 100 = 634.",
+   "So add 300, then subtract 100."
   ],
-  "why": "2 jumps of 100 go from 231 to 431.",
+  "why": "Only the hundreds digit changes.",
   "say": [
-   "731 − 300 = 431.",
-   "231 + 200 = 431.",
-   "Tamim added 200."
+   "Look at the hundreds digits:",
+   "4 and 6.",
+   "434 + 300 − 100 = 634"
   ],
-  "answer": "Tamim added 200.",
-  "keep": [2, {"k": "gk", "p": [["nl", 231, 731, 100, {"m": {"231": "b", "431": "g"}, "j": [[731, 631, "", 0], [631, 531, "", 0], [531, 431, "", 0]], "l": []}], ["eq", "731 − 300 = [431]", 34]]}, {"k": "gk", "p": [["nl", 231, 731, 100, {"m": {"231": "b", "431": "g"}, "j": [[231, 331, "+100", 1], [331, 431, "+100", 1]], "l": []}], ["eq", "231 + [?] = 431", 34]]}, {"k": "gk", "p": [["nl", 231, 731, 100, {"m": {"231": "b", "431": "g"}, "j": [[231, 331, "+100", 1], [331, 431, "+100", 1]], "l": []}], ["eq", "231 + [200] = 431", 34]]}]
+  "answer": "434 + 300 − 100 = 634 · 434 + 400 − 200 = 634. Also 500, then 300. Add 200 more than you subtract.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["434 + ? − ? = 634"]}]], "write": [{"k": "eq", "rows": ["434 + ? − ? = 634"]}, {"k": "eq", "rows": ["434 + 300 − ? = 634"]}, {"k": "eq", "rows": ["434 + 300 − 100 = 634"]}, {"k": "eq", "rows": ["434 + 300 − 100 = 634", "434 + 400 − 200 = 634"]}]}
  },
  "exit-0": {
   "goal": "We find: 462 + 300 and 845 − 800.",
@@ -312,20 +311,22 @@
   "answer": "No. 736 − 700 = 36."
  },
  "youdo-7": {
-  "goal": "We find: how many cakes the shop has now.",
+  "goal": "We find: all the answers that work.",
   "steps": [
-   "The shop has 295 cakes.",
-   "It bakes 400 more: 295 + 400 = 695.",
-   "Then it sells 100: 695 − 100 = 595.",
-   "So the shop has 595 cakes now."
+   "863 − 300 = 563. Too big.",
+   "863 − 400 = 463. This works.",
+   "Take away more hundreds: 500, 600, 700, 800.",
+   "So there are 5 answers: 400, 500, 600, 700, 800."
   ],
-  "why": "Add 4 hundreds, then take 1 hundred: only the hundreds digit changes.",
+  "why": "Taking away more leaves less.",
   "say": [
-   "295 + 400 = 695.",
-   "695 − 100 = 595.",
-   "There are 595 cakes."
+   "863 minus 400 is 463.",
+   "That is less than 500.",
+   "There are 5 answers:",
+   "400, 500, 600, 700, 800."
   ],
-  "answer": "The shop has 595 cakes now."
+  "answer": "There are 5 answers: 400, 500, 600, 700, 800. 400, 500, 600, 700 and 800.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["863 − ? < 500"]}]], "write": [{"k": "eq", "rows": ["863 − ? < 500"]}, {"k": "eq", "rows": ["863 − ? < 500"]}, {"k": "eq", "rows": ["863 − ? < 500"]}, {"k": "eq", "rows": ["863 − ? < 500"]}]}
  },
  "exit-1": {
   "goal": "We find: 963 − 500, and the place that changed.",

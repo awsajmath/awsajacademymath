@@ -23,10 +23,10 @@ let fails = 0, passes = 0; const ok = (c, m) => { if (c) passes++; else { fails+
   };
   const four = async (mode, size) => {
     const p = await start(mode, size), w = mode + ' ' + (size ? size.width : '') + ': ';
-    for (const [n, btn, box] of [['Resources', '#apRes', '#navResBox'], ['Print', '#apHdrPrint', '#navPrintBox'], ['How this works', '#lyHow', '#lyMap'], ['More', '#sbMoreBtn', '#sbMore']]) {
+    for (const [n, btn, box] of [['Resources', '#apRes', '#navResBox'], ['Print', '#apHdrPrint', '#navPrintBox'], ['Help', '#lyHow', '.ah-side'], ['More', '#sbMoreBtn', '#sbMore']]) {
       await p.click(btn); await p.waitForTimeout(400); ok(await p.front(box) >= 4, w + n + ' shows in front');
       if (mode === 'drill') ok(await p.waits() === 1, w + n + ' makes the round wait');
-      if (n === 'How this works') ok(/Number Fluency/.test(await p.innerText('#lyMap')) && !/The slide/.test(await p.innerText('#lyMap')), w + 'the map tells of this screen, not of the slide under it');
+      if (n === 'Help') ok(/You are on: Number Fluency/.test(await p.innerText('.ah-side')), w + 'Help tells of this screen, not of the slide under it');
       if (n === 'More') await p.click(btn); else await p.keyboard.press('Escape');
       await p.waitForTimeout(250); ok(!await p.up(box), w + n + ' closes'); ok(await p.evaluate(() => window.AwsajNF.isOpen() && !window.AwsajNF.isAway()), w + n + ': Number Fluency is still there');
       if (mode === 'drill') { ok(await p.waits() === 1, w + n + ' closed: still paused'); await p.locator('#nfRoot .adj .go').click(); }

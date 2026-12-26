@@ -29,6 +29,8 @@
   "e311b46346": "*Half an hour* / is 30 minutes. | 30 is [less] than 40. / Half an hour [<] 40 minutes.",
   "e58ad8394c": "1 *hour* / is 60 minutes. | 95 − 60 = [35]. / 95 minutes is / 1 hour [35] minutes.",
   "6d6a4b52c2": "A *quarter* / of the way around / is to the 3. | A quarter of an hour / is [15] minutes.",
-  "7e89050017": "Half an hour / is [30] minutes. | A *quarter* of an hour / is half of that: / [15] minutes."
+  "7e89050017": "Half an hour / is [30] minutes. | A *quarter* of an hour / is half of that: / [15] minutes.",
+  "538b4ffa08": "1 hour is 60 *minutes*. | read [40] minutes + draw [20] minutes / = 1 hour",
+  "88e9c7ee98": "Start at 60. / Add the extra *minutes*. | 1 hour and [10] minutes / = [70] minutes"
  }
 }

@@ -595,5 +595,38 @@
   ],
   "answer": "70,000 + 30,000 = 100,000.",
   "keep": [[{"k": "bar", "rows": [{"parts": [[7, "7", "o"], [3, "3", "g"]], "top": "10 ones"}]}, {"k": "eq", "rows": ["7 + 3 = 10"]}], {"k": "bar", "rows": [{"parts": [[7, "7 ten thousands", "o"], [3, "3 ten thousands", "g"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[7, "7 ten thousands", "o"], [3, "3 ten thousands", "g"]], "top": "10 ten thousands"}]}, [{"k": "bar", "rows": [{"parts": [[7, "70,000", "o"], [3, "30,000", "g"]], "top": "100,000"}]}, {"k": "eq", "rows": ["70,000 + 30,000 = 100,000"], "size": 34}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 2 ways that work.",
+  "steps": [
+   "Pick a number that ends in 99: 2,999.",
+   "Round it to 3,000. 6,250 − 3,000 = 3,250.",
+   "I took away 1 too many. Add 1: 3,251.",
+   "So 6,250 − 2,999 = 3,251."
+  ],
+  "why": "2,999 is 3,000 − 1, so we add 1 back.",
+  "say": [
+   "2,999 is 1 less than 3,000.",
+   "Round and adjust.",
+   "6,250 − 2,999 = 3,251"
+  ],
+  "answer": "6,250 − 2,999 = 3,251 · 6,250 − 2,499 = 3,751. Any number from 2,299 to 3,199 that ends in 99.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6,250 − 2,999 = ?"]}]], "write": [{"k": "eq", "rows": ["6,250 − 2,999 = ?"]}, {"k": "eq", "rows": ["6,250 − 2,999 = ?"]}, {"k": "eq", "rows": ["6,250 − 2,999 = 3,251"]}, {"k": "eq", "rows": ["6,250 − 2,999 = 3,251", "6,250 − 2,499 = 3,751"]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: 3 ways that work.",
+  "steps": [
+   "13,000 is 13 thousands.",
+   "9 + 4 = 13.",
+   "9 thousands + 4 thousands = 13 thousands.",
+   "So 9,000 + 4,000 = 13,000."
+  ],
+  "why": "The same fact works for ones and for thousands.",
+  "say": [
+   "Find 2 digits that add to 13.",
+   "9,000 + 4,000 = 13,000"
+  ],
+  "answer": "9,000 + 4,000 = 13,000 · 8,000 + 5,000 = 13,000 · 7,000 + 6,000 = 13,000. You can also turn the digits around.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?,000 + ?,000 = 13,000"]}]], "write": [{"k": "eq", "rows": ["?,000 + ?,000 = 13,000"]}, {"k": "eq", "rows": ["9,000 + 4,000 = 13,000"]}, {"k": "eq", "rows": ["9,000 + 4,000 = 13,000"]}, {"k": "eq", "rows": ["9,000 + 4,000 = 13,000", "8,000 + 5,000 = 13,000", "7,000 + 6,000 = 13,000"]}]}
  }
 }

@@ -375,43 +375,20 @@
   "answer": "41,206"
  },
  "youdo-8": {
-  "goal": "We find: 28,950 + 300.",
+  "goal": "We find: 3 ways that work.",
   "steps": [
-   "Cut 300 into 50 and 250.",
-   "28,950 + 50 = 29,000.",
-   "Now jump the 250 that are left.",
-   "So 29,000 + 250 = 29,250. 28,950 + 300 = 29,250."
+   "Make the thousands: forty-two thousand.",
+   "Use the other cards: six hundred.",
+   "Forty-two thousand, six hundred.",
+   "So the number is 42,600."
   ],
-  "why": "300 is 50 and 250. First we go to 29,000. Then we add the rest.",
+  "why": "The word thousand tells where the comma goes.",
   "say": [
-   "Cut 300 into 50 and 250.",
-   "Jump 50 to 29,000.",
-   "Then jump 250 more."
+   "Say the thousands first.",
+   "42,600"
   ],
-  "answer": "28,950 + 300 = 29,250.",
-  "pic": {
-   "fp": "1pkw76a",
-   "make": [
-    ["Build 28,950 with counters.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"T": 5, "H": 9, "Th": 8, "TTh": 2}]}],
-    ["Put 3 more hundreds. Now there are 12 hundreds.", {"+": 1, "cnt": [{"T": 5, "H": 12, "Th": 8, "TTh": 2}], "add": {"H": 3}}],
-    ["Exchange 10 hundreds for 1 thousand. Put it in the thousands column.", {"+": 1, "cnt": [{"T": 5, "H": 12, "Th": 9, "TTh": 2}], "add": {"Th": 1}, "gone": {"H": 10}}],
-    ["Read the chart from the left. Do not count the crossed-out counters.", "="]
-   ],
-   "see": [
-    ["Draw a line from 28,900 to 29,300. Put a dot on 28,950, halfway between 28,900 and 29,000.", {"k": "line", "lo": 28900, "hi": 29300, "step": 50, "lab": 100, "pts": [[28950, "28,950"]]}],
-    ["29,000 is 50 away. Cut 300 into 50 and 250.", {"k": "bar", "rows": [{"top": "300", "parts": [[50, "50", "o"], [250, "250", "g"]]}]}],
-    ["Jump 50 to 29,000.", {"k": "line", "lo": 28900, "hi": 29300, "step": 50, "lab": 100, "jumps": [[28950, 29000, "+ 50"]]}],
-    ["Then jump the 250 that are left.", {"+": 1, "jumps": [[28950, 29000, "+ 50"], [29000, 29250, "+ 250"]], "ask": [29250], "lab": [28900, 29000, 29100]}],
-    ["So write the number where you land.", [{"k": "line", "lo": 28900, "hi": 29300, "step": 50, "lab": [28900, 29000, 29100], "jumps": [[28950, 29000, "+ 50"], [29000, 29250, "+ 250"]], "ask": [29250]}, {"k": "eq", "rows": ["28,950 + 300 = ?"]}]]
-   ],
-   "w": [
-    1,
-    2,
-    3,
-    4
-   ]
-  },
-  "fill": ["29,250", "29,250"]
+  "answer": "42,600 · 46,200 · 40,206. Also 40,602. Say each number in words to check.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["42,600", "46,200", "40,206"]}]]}
  },
  "youdo-9": {
   "goal": "We find: why 30,500 and 3,500 are not the same.",
@@ -557,5 +534,22 @@
   "fill": [
    "30,000"
   ]
+ },
+ "youdo-12": {
+  "goal": "We find: an answer that works.",
+  "steps": [
+   "3,000 means 3 in the thousands place.",
+   "60 means 6 in the tens place.",
+   "Pick the other digits: 2, 1 and 0.",
+   "So 23,160 works."
+  ],
+  "why": "The place of a digit tells its value.",
+  "say": [
+   "3,000 is 3 thousands.",
+   "60 is 6 tens.",
+   "23,160"
+  ],
+  "answer": "23,160 · 43,062 · 83,569. Check: 3 is in the thousands. 6 is in the tens.",
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["23,160", "43,062", "83,569"]}]}
  }
 }
