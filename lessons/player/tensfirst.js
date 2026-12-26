@@ -7,8 +7,8 @@
 (function () {
   'use strict';
   if (window.AwsajTensFirst) return;
-  // OFF until an Arabic reader has checked the words (Tim, 25 Dec). Then set ON = true. ?tens=1 shows it for the check.
-  const ON = false;
+  // On since 26 Dec (Tim). An Arabic reader has not checked the words yet. Set false to hide the box; ?tens=1 still shows it.
+  const ON = true;
   // [Arabic, how to say it, English]
   const ONES = [, ['واحد', 'wahid', 'one'], ['اثنان', 'ithnan', 'two'], ['ثلاثة', 'thalatha', 'three'], ['أربعة', "arba'a", 'four'], ['خمسة', 'khamsa', 'five'],
     ['ستة', 'sitta', 'six'], ['سبعة', "sab'a", 'seven'], ['ثمانية', 'thamaniya', 'eight'], ['تسعة', "tis'a", 'nine']];
