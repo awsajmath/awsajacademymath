@@ -23,6 +23,7 @@ EL = re.compile(r'<(path|polygon)\b([^>]*)>')
 AT = re.compile(r'([\w-]+)="([^"]*)"')
 CURVE = re.compile(r'^\s*M\s*([-\d.]+)[ ,]+([-\d.]+)\s*Q\s*([-\d.]+)[ ,]+([-\d.]+)[ ,]+([-\d.]+)[ ,]+([-\d.]+)\s*$')
 TURN = 20      # degrees a head may turn away from its curve
+THIN = 2.2     # a head less than this many line widths across does not show as an arrow (Tim, 26 Dec)
 
 
 def way_in(q, L):
@@ -107,7 +108,8 @@ def jumps(s):
         else:
             continue
         ang, gap, lop = _turned(p, q)
-        wrong = ang > TURN or gap > .5
+        thin = size > 9 and min(math.dist(p[0], p[1]), math.dist(p[1], p[2]), math.dist(p[0], p[2])) < THIN * sw
+        wrong = ang > TURN or gap > .5 or thin
         if not wrong and lop < .1: continue
         n = head(q, sw)
         k = 'points' if m[1] == 'polygon' else 'd'
