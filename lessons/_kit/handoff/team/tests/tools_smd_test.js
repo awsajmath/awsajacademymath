@@ -2,6 +2,7 @@
 // works it step by step, and its steps move). Each case opens a lesson, goes to the problem, taps the tool in the Guide's
 // Best tools row, and plays every step.
 //   node tools_smd_test.js [PORT] [--list cases.json] [--part i/n] [--shots DIR]     (serve the repo root on PORT, default 8977)
+require('./tools_ready.js');
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path');
 const A = process.argv.slice(2), opt = n => { const i = A.indexOf(n); return i < 0 ? '' : A[i + 1]; };
 const PORT = /^\d+$/.test(A[0]) ? A[0] : 8977, SHOTS = opt('--shots');

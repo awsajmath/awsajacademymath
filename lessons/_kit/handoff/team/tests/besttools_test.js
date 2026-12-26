@@ -6,6 +6,7 @@
 // concrete and a visual tool row, top/bottom guide positions keep one guide with the row, the teacher-wording print lists
 // "Best tools:" as text, no console errors. Other lessons (no best): guide, old Tools row and its buttons still work, and
 // the top row falls back to "Tools". Run at 1920x1080 and 1366x768.
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const http = require('http'), fs = require('fs'), path = require('path');

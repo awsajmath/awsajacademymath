@@ -3,6 +3,7 @@
 // and rows × columns = the answer), "rows of" wording with no "area" / "squares", and no plan for the rest.
 //   python3 -m http.server PORT (repo root), then: node lessons/_kit/handoff/team/tests/grid_round2_test.js PORT
 'use strict';
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8991);
