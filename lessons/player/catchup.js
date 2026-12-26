@@ -1,5 +1,6 @@
 /* The Catch-up lesson (Tim, 25 Dec 2026: "Yes, all strands"): about 15 minutes of a lesson for an Intervention group. One Make it
-   and See it (I Do 1, its Steps opened at Make it), 4 problems, a 2 question check, then "Did the group pass?". Passed: the
+   and See it (an I Do, its Steps opened at Make it), 4 problems, a 2 question check, then "Did the group pass?". When the check
+   asks 2 skills (audit, 26 Dec 2026): 2 short examples, one for each skill, then 3 problems, still about 15 minutes. Passed: the
    next catch-up lesson. Not yet: the full lesson. Opened by the strand page (lessons/intervention/catchup.js) at
    #slides&pw=<strand>&catch=<strand>; without catch= in the address this file is not loaded (player.js) and the lesson is unchanged.
    The slides are the lesson's own; which ones: lessons/intervention/catchup.json. The words "Problem 2 of 4" on the title bar and the
@@ -20,7 +21,7 @@
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const script = f => new Promise(res => { const s = document.createElement('script'); s.src = DIR + f; s.onload = s.onerror = res; document.body.appendChild(s); });
   { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = DIR + 'catchup.css'; document.head.appendChild(l); }
-  const MIN = { see: 5, p: 6, c: 4 };                       // an estimate: 15 minutes in all
+  let MIN = { see: 5, p: 6, c: 4 };                         // an estimate: 15 minutes in all (2 examples: build())
   const barOf = el => ((el.querySelector('.bar span') || {}).textContent || '').trim();
   const again = () => { try { window.AwsajParts && window.AwsajParts.render && window.AwsajParts.render(); } catch (e) { } try { const A = window.AwsajAplus; A && A.renderPos && A.renderPos(); } catch (e) { } };
   const off = () => { C.on = false; root.classList.remove('cu-on'); P.skip(null); again(); };
@@ -38,8 +39,9 @@
   }
   function build() {
     const l = D.lessons[SLUG]; if (!l) return false;
-    const at = slides(), out = [], two = !!l.two;
-    if (at('I1') >= 0) out.push({ part: 'see', i: at('I1'), n: 1, name: 'Make it and See it', q: 'ido-0' });
+    const at = slides(), out = [], two = !!l.two, see = l.s || [['I1', 'ido-0']];
+    if (see.length > 1) MIN = { see: 6, p: 5, c: 4 };
+    see.forEach((x, k) => out.push({ part: 'see', i: at(x[0]), n: k + 1, name: 'Make it and See it' + (see.length > 1 ? ' ' + (k + 1) + ' of ' + see.length : ''), q: x[1] }));
     l.p.forEach((x, k) => out.push({ part: 'p', i: at(x[0]), n: k + 1, name: 'Problem ' + (k + 1) + ' of ' + l.p.length, q: x[1] }));
     l.c.forEach((x, k) => out.push({ part: 'c', i: at(x[0]), n: k + 1, name: two ? 'Check: 2 questions' : 'Check ' + (k + 1) + ' of ' + l.c.length, q: x[1], two }));
     if (out.some(s => s.i < 0)) return false;
@@ -54,6 +56,7 @@
     const k = idx(cur());
     if (k < 0) return C.steps[Math.min(at, C.steps.length - 1)].i;
     if (k + d >= C.steps.length) { setTimeout(finish, 0); return P.slides.length; }   // no such slide: stay here
+    if (d > 0 && C.steps[k + d].part === 'see') setTimeout(() => openSteps(C.steps[k + d]), 0);   // the second example: its Steps too
     return k + d < 0 ? -1 : C.steps[k + d].i;
   }
 
@@ -61,7 +64,7 @@
   function bar() {
     if (!C.steps.length) return '';
     const c = cur(), k = idx(c); if (k >= 0) at = k;
-    const PT = [['see', 'Make it and See it', '#1F5FA8'], ['p', '4 problems', '#2E7D32'], ['c', '2 question check', '#4A4F5A']];
+    const PT = [['see', 'Make it and See it', '#1F5FA8'], ['p', C.steps.filter(s => s.part === 'p').length + ' problems', '#2E7D32'], ['c', '2 question check', '#4A4F5A']];
     const part = ([id, name, col]) => { const S = C.steps.filter(s => s.part === id); if (!S.length) return ''; const last = C.steps.indexOf(S[S.length - 1]), here = k >= 0 && C.steps[k].part === id;
       return `<div class="pb-part${here ? ' here' : ''}${at > last ? ' done' : ''}" data-part="${S.map(s => s.i).join(' ')}" data-name="${esc(name)}" title="Go to ${esc(name)}, about ${MIN[id]} minutes" style="--pc:${col}"><div class="pb-top"><button type="button" class="pb-name" data-go="${S[0].i}">${esc(name)}</button></div>` +
         `<span class="pb-sub">${MIN[id]} min</span><div class="pb-dots">${S.length > 1 ? S.map(s => { const j = C.steps.indexOf(s); return `<button type="button" class="pb-dot${j < at ? ' f' : ''}${j === k ? ' c' : ''}" data-go="${s.i}" aria-label="${esc(s.name)}"${j === k ? ' aria-current="step"' : ''}></button>`; }).join('') : `<span class="pb-cu">${MIN[id]} min</span>`}</div></div>`; };
@@ -101,8 +104,9 @@
   document.addEventListener('keydown', e => { if (!isOpen()) return; if (e.key === 'Escape') { close(); e.preventDefault(); e.stopPropagation(); } else if (/^(Arrow|Page)/.test(e.key) || e.key === ' ' && !e.target.closest('#cuEnd')) e.stopPropagation(); }, true);
 
   /* ---- start: at Make it and See it, with its Steps open at the Make it stage */
-  function openSteps() {
-    const A = window.AwsajSteps, s = C.steps[0]; if (!s || s.part !== 'see') return; let n = 0;
+  const opened = new Set();
+  function openSteps(s) {
+    if (!s || s.part !== 'see' || opened.has(s.i)) return; opened.add(s.i); let n = 0;
     (function wait() { const W = window.AwsajSteps; if ((!W || !W.ready) && n++ < 150) return setTimeout(wait, 100);
       if (W && W.has && W.has(s.q) && cur() === s.i && !isOpen()) try { W.open(s.q); } catch (e) { } })();
   }
@@ -116,7 +120,7 @@
     const keep = new Set(C.steps.map(s => s.i)); root.classList.add('cu-on');
     P.skip(i => !keep.has(i), step);
     const reload = (() => { try { return performance.getEntriesByType('navigation')[0].type === 'reload'; } catch (e) { return false; } })();
-    if (!reload || !keep.has(cur())) { P.nav.go(C.steps[0].i); openSteps(); } else at = idx(cur());
+    if (!reload || !keep.has(cur())) { P.nav.go(C.steps[0].i); openSteps(C.steps[0]); } else at = idx(cur());
     again();
   });
   // another catch-up address in this same tab: load it
