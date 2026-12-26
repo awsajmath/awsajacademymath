@@ -94,17 +94,19 @@
   const DW = 1000;
   const digits = t => String(t).replace(/(\d+)\/(\d+)/g, '00').length;
   function dmLay(D, H) {
-    const vals = D.L.map((x, i) => valText(D, i));
+    const vals = D.L.map((x, i) => D.T && D.T[i] != null ? String(D.T[i]) : valText(D, i));
     const wide = Math.max(...vals.map(digits));
     const x0 = clamp(wide * 13 + 24, 44, 110), x1 = DW - x0, sp = (x1 - x0) / D.N;
     let fs = Math.round(clamp(Math.min(...vals.map(t => W1.fitSize(t, Math.min(sp - 6, 260), 46))), 18, 46)), show = null; const frac = D.frac;
+    // told steps (showmore.js) with only some marks written: the room of a number goes to the next one that is written
+    if (D.T) { const w = vals.map((t, i) => t ? i : -1).filter(i => i >= 0); fs = Math.round(clamp(Math.min(...w.map((i, k) => W1.fitSize('0'.repeat(digits(vals[i])), Math.min(260, sp * Math.min(k ? i - w[k - 1] : 99, k < w.length - 1 ? w[k + 1] - i : 99) - 10), 46))), 18, 46)); }
     // a long stick or wide numbers (18 tens, 1,000 to 2,000): fewer numbers, big enough to read. First the "?", the answers and the
     // number the count is on, then the ends, every fifth mark, and the others where they fit
-    if (fs < 30 && !frac) {
+    if (fs < 30 && !frac && !D.T) {
       fs = 34; show = new Set(); const last = D.H.length ? D.H[D.H.length - 1].b : -1, w = i => digits(vals[i]) * fs * 0.6 + 16, put = i => { if (D.L[i] && ![...show].some(k => k !== i && Math.abs(k - i) * sp < (w(i) + w(k)) / 2)) show.add(i); };
       const all = D.L.map((x, i) => i); all.filter(i => D.L[i] === 'q' || D.L[i] === 'a').forEach(put); if (last >= 0) put(last); put(0); put(D.N); all.filter(i => i % 5 === 0).forEach(put); all.filter(i => i % 2 === 0).forEach(put); all.forEach(put);
     }
-    const hl = D.H.some(h => h.t), ah = clamp(sp * 0.42, 26, 86);
+    const hl = D.H.some(h => h.t), ah = D.big ? 80 : clamp(sp * 0.42, 26, 86);
     const top = 14 + (hl ? 44 : 0) + ah * 1.05, sh0 = clamp(sp * 0.55, 64, 96);
     const rest = 30 + fs * (frac ? 1.1 : 0.62) + fs * (frac ? 1.2 : 0.8) + 22;
     // a taller room: a thicker stick (up to 140), the rest of the room shared above and below
@@ -119,7 +121,7 @@
     for (let i = 0; i <= D.N; i++) g += `<line class="cs-tick" x1="${xs(i).toFixed(1)}" x2="${xs(i).toFixed(1)}" y1="${(G.sy - 9).toFixed(1)}" y2="${(G.sy + G.sh + 10).toFixed(1)}"/>`;
     D.L.forEach((st, i) => {
       if (!st || G.show && !G.show.has(i)) return;
-      const x = xs(i), t = G.vals[i], fs = G.fs, bw = Math.min(G.show ? 999 : G.sp - 4, Math.max(digits(t) * fs * 0.62 + 26, fs * 1.5)), bh = fs * (D.frac ? 2.2 : 1.45);
+      const x = xs(i), t = G.vals[i], fs = G.fs, bw = Math.min(G.show || D.T ? 999 : G.sp - 4, Math.max(digits(t) * fs * 0.62 + 26, fs * 1.5)), bh = fs * (D.frac ? 2.2 : 1.45);
       let inner = '';
       if (st === 'q') inner = `<rect class="cs-qb" x="${(x - bw / 2).toFixed(1)}" y="${(G.ly - bh / 2).toFixed(1)}" width="${bw.toFixed(1)}" height="${bh.toFixed(1)}" rx="10"/><text class="cs-qt" x="${x.toFixed(1)}" y="${(G.ly + 1).toFixed(1)}" font-size="${fs}" font-weight="700" text-anchor="middle" dominant-baseline="middle">?</text>`;
       else if (st === 'a') inner = `<rect class="cs-ab" x="${(x - bw / 2).toFixed(1)}" y="${(G.ly - bh / 2).toFixed(1)}" width="${bw.toFixed(1)}" height="${bh.toFixed(1)}" rx="10"/><g class="cs-bt">${PB.textSVG(x, G.ly, t, fs, 'cs-bt')}</g>`;
@@ -498,9 +500,21 @@
     return { st, G, eq: eqL };
   }
 
+  /* steps told as a list by showmore.js (tk/more/stick.js): _p = { kind 'told', G: { step, from, N, T the writing of a mark by index }, st: [{ s words,
+     L marks by index, H jumps }], end: { s, why, echo, L, H }, eq: [[ 'g' given, 'a' answer, 'o' sign or 'w' word, text ]] }. In the words {y:} {o:} {g:} are colored, {a:} is the answer */
+  function toldPlan(T) {
+    const gOf = g => { const G = geo(g.step, g.from || 0, g.N); if (g.T) G.T = [...Array(G.N + 1)].map((x, i) => g.T[i] == null ? '' : g.T[i]); if (g.big) G.big = 1; return G; }, G = gOf(T.G);      // a step may stand on another stick (o.G): the same length counted in 5s, then in 10s
+    const fx = t => esc(t).replace(/(\d+ )?(\d+)\/(\d+)(?!\d)/g, m => PB.htmlNum(m)), tk = s => fx(s).replace(/\{([yogab]):([^}]*)\}/g, (_, c, t) => c === 'b' ? B(t) : c === 'a' ? A(t) : `<span class="dm-${c}">${t}</span>`);
+    const L = T.st.concat(T.end).map((o, i, l) => { const D = Object.assign(cl(o.G ? gOf(o.G) : G), { L: [], H: o.H || [] }); for (let k = 0; k <= D.N; k++) D.L.push((o.L || {})[k] || ''); return { say: i < l.length - 1 ? tk(o.s) : tk(o.s) + TK.EQ.end(tk(o.why), tk(o.echo)), D }; });
+    // the student jumps only where the new jumps go space by space from where the last one landed
+    L.forEach((x, i) => { const P = i ? L[i - 1].D.H : [], n = x.D.H.slice(P.length), d = n.length ? n[0].b - n[0].a : 0; if (i && (T.noTry || T.st.some(o => o.G) || G.T || Math.abs(d) !== 1 || n.some((h, k) => h.b - h.a !== d || k && h.a !== n[k - 1].b))) x.try = null; });
+    const eq = T.eq && (done => T.eq.map(([c, t]) => c === 'a' ? TK.EQ.a(t, done) : c === 'g' ? TK.EQ.g(t) : c === 'o' ? TK.EQ.op(t) : `<span class="eq-w">${esc(t)}</span>`).join(''));
+    return { eq: eq || null, steps: frameSteps(L), stick: { G: L[0].D, L: L[0].D.L, back: !!T.back, k0: T.k0 || 0 } };
+  }
   function demo(ctx, P) {
     if (!ctx.start) return null;
     const S0 = JSON.parse(ctx.start);
+    if (ctx.loaded && ctx.loaded._p && ctx.loaded._p.kind === 'told') return toldPlan(ctx.loaded._p);
     try { ctx._P = P; } catch (e) { /* the problem as read (tests) */ }
     if (!S0 || !Array.isArray(S0.m) || !(S0.sb > 0) || !(S0.sa > 0)) return null;
     let Q = readProb(P, S0), M = null; if (!Q || Q.kind === 'ask') { try { M = readMore(P, S0); } catch (e) { M = null; } }
