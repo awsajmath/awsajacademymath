@@ -72,6 +72,8 @@ window.AwsajHelpWords = (() => {
       see: [['The unit', 'Show it to the class. Say what you learned and what comes next.', ['.wwb', '.wwb-n']], ['Close', 'Go back to the slide.', '.wwb-x']] },
     { id: 'board', kind: 'window', name: 'Board', player: true, on: '.bd-top', about: 'A blank whiteboard. Your slide stays as you left it.',
       see: [['The board', 'Write with the pens. Add pages when you need more room.', ['.bd-top']]] },
+    { id: 'groupend', kind: 'window', name: 'End of a group', player: true, on: '.fe-grp', about: 'One group has finished its slides. Start the next group from slide 1.',
+      see: [['The next group', 'Goes back to slide 1. The lesson clock starts again at 0.', ['.fe-grp .fe-gold']], ['The other button', '*Finish the lesson* shows homework and the next lesson.', '.fe-grp .fe-not'], ['Close', 'Go back to the slide.', '.fe-grp .fe-x']] },
     { id: 'finish', kind: 'window', name: 'End of the lesson', player: true, on: ['.fe-x[data-fe=close]', '#flEnd'], about: 'What to do after the lesson: corrections, homework and the next lesson.',
       see: [['Exit ticket corrections', 'Common wrong answers, and a 5 minute reteach for tomorrow.', ['#flEnd .fe-tm', '#flEnd']], ['Homework', 'Print the homework sheet, or show Extra Practice.', ['#flEnd [data-fe=hw]', '#flEnd']], ['Go back', 'Press *Back* to go to your page. Then mark the lesson *Taught* in My Teaching.', ['#flEnd [data-fe=back]', '#flEnd']]],
       jobs: [['Go back to the slides', [['Press *Close*.', '#flEnd [data-fe=close]', 'press']]]] },
