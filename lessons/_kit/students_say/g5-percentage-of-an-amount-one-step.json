@@ -1,7 +1,7 @@
 {
  "slug": "g5-percentage-of-an-amount-one-step",
  "scripts": {
-  "59e80c0cb3": "4 = 2 × 2, / so I *halve twice*. | Half of 480 = [240]. / Half of [240] = [120].",
+  "59e80c0cb3": "4 = 2 × 2, / so I *halve twice*. | Half of 480 = [240]. / Half of [240] = [120]. / 480 ÷ 4 = [120].",
   "283b488c2b": "1 L is / *1,000 mL*. | 4 × 1,000 = [4,000]. / 4 L = [4,000] mL.",
   "acd50934a1": "*Subtract undoes add.* | 40 − 15 = [25]. / x = [25].",
   "13f31eaaf9": "A *vertex* is a corner / where edges meet. | 4 on top, 4 on the bottom. / 4 + 4 = [8] vertices.",

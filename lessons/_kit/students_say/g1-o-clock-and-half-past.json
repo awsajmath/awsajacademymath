@@ -1,10 +1,10 @@
 {
  "slug": "g1-o-clock-and-half-past",
  "scripts": {
-  "9d2e8ee50a": "8 needs 2 / to *make 10*. / 5 is 2 and 3. | 8 + 2 = 10. / 10 + 3 = [13].",
+  "9d2e8ee50a": "8 needs 2 / to *make 10*. / 5 is 2 and 3. | 8 + 2 = 10. / 10 + 3 = [13]. / 8 + 5 = [13].",
   "4549ed4580": "A *fourth* is 1 / of 4 equal parts. | [1] of [4] equal parts / is shaded. / I circle [yes].",
   "d5604b7b1e": "*Clockwise* is the way / clock hands move. | This turn / is [counterclockwise].",
-  "7a5131645f": "Add *tens* like ones. / 5 + 3 = [8]. | 5 tens + 3 tens / = [8] tens / = [80].",
+  "7a5131645f": "Add *tens* like ones. / 5 + 3 = [8]. | 5 tens + 3 tens / = [8] tens / = [80]. / 50 + 30 = [80].",
   "f3888bf511": "Minute hand on 12 / is *o’clock*. | It is [8] o’clock.",
   "394c7315e3": "The *hour hand* / is the [short] hand. | The hour hand / is [short].",
   "56fb855a1d": "6 is at the *bottom*, / half way around from 12. | The bottom number / is [6].",

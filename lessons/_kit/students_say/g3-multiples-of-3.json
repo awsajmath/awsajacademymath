@@ -1,7 +1,7 @@
 {
  "slug": "g3-multiples-of-3",
  "scripts": {
-  "2c5a3fef99": "I add the *ones*, / then the tens. / [11] ones is [1] ten, [1] one. | 2 + 9 = [11]. / 60 + 20 = [80]. / [80] + [11] = [91].",
+  "2c5a3fef99": "I add the *ones*, / then the tens. / [11] ones is [1] ten, [1] one. | 2 + 9 = [11]. / 60 + 20 = [80]. / [80] + [11] = [91]. / 62 + 29 = [91].",
   "e1b1ee0320": "Ones under ones, / *tens under tens*. / No exchange here. | Ones [3], tens [4], / hundreds [3]. / 485 − 142 = [343].",
   "f1539e691b": "I compare from / the *greatest place*. / The first different digit decides. | The hundreds are the same. / 8 tens [>] 6 tens. / [486] is greater.",
   "a43cf51bad": "The short hand / shows the *hour*. / Long hand in 5s. | 5, 10, 15, 20, [25]. / It is [4:25].",

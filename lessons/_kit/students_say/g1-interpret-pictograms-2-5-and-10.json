@@ -1,7 +1,7 @@
 {
  "slug": "g1-interpret-pictograms-2-5-and-10",
  "scripts": {
-  "f2b558ad52": "9 needs 1 / to *make 10*. / 8 is 1 and 7. | 9 + 1 = 10. / 10 + 7 = [17].",
+  "f2b558ad52": "9 needs 1 / to *make 10*. / 8 is 1 and 7. | 9 + 1 = 10. / 10 + 7 = [17]. / 9 + 8 = [17].",
   "a5a61dc832": "The *heavier* side / goes down. | The [melon] is heavier.",
   "463905294c": "*Half* means / 2 equal parts. | [5] and [5] make 10. / Half of 10 is [5].",
   "f7bdc5c5ef": "5 tens is 50. / *Tens and ones* together. | 50 and 7 / is [57].",
