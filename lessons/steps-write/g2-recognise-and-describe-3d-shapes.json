@@ -146,6 +146,7 @@
   "keep": [{"k": "own"}, [{"k": "own", "marks": [["path", "M62.1,14 L224,46.2 L175.9,80.1 L14,47.9 Z", "o"], ["path", "M62.1,94 L224,126.2 L175.9,160.1 L14,127.9 Z", "o"], ["t", 119, 47, "top", "k", 23], ["t", 119, 127, "bottom", "k", 23]], "crop": [4, 4, 230, 170], "h": 300}, {"k": "eq", "rows": [["2 + 4", "faces"]]}], [{"k": "own", "marks": [["path", "M62.1,14 L224,46.2 L175.9,80.1 L14,47.9 Z", "r"], ["path", "M62.1,94 L224,126.2 L175.9,160.1 L14,127.9 Z", "g"], ["line", 62.1, 14, 62.1, 94, "o"], ["line", 224, 46.2, 224, 126.2, "o"], ["line", 175.9, 80.1, 175.9, 160.1, "o"], ["line", 14, 47.9, 14, 127.9, "o"]], "crop": [4, 4, 230, 170], "h": 300}, {"k": "eq", "rows": [["4 + 4 + 4", "edges"]]}], [{"k": "own", "marks": [["dot", 62.1, 14, "r"], ["dot", 224, 46.2, "r"], ["dot", 175.9, 80.1, "r"], ["dot", 14, 47.9, "r"], ["dot", 62.1, 94, "g"], ["dot", 224, 126.2, "g"], ["dot", 175.9, 160.1, "g"], ["dot", 14, 127.9, "g"]], "crop": [4, 4, 230, 170], "h": 300}, {"k": "eq", "rows": [["4 + 4", "vertices"]]}], [{"k": "own", "h": 200}, {"k": "tab", "head": ["", "add", "total"], "rows": [["faces", "2 + 4", "?"], ["edges", "4 + 4 + 4", "?"], ["vertices", "4 + 4", "?"]], "first": true}], [{"k": "own", "h": 200}, {"k": "tab", "head": ["", "add", "total"], "rows": [["faces", "2 + 4", "6"], ["edges", "4 + 4 + 4", "12"], ["vertices", "4 + 4", "8"]], "first": true}]]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "A can is curved. What 3D shape is it?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "A cube has only flat faces. It does not fit.",
@@ -202,6 +203,7 @@
   "fill": ["6"]
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "Is B flat, or can we hold it?"},
   "goal": "We decide: which shape is 3D?",
   "steps": [
    "A is a square. It is flat: 2D.",
@@ -234,6 +236,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Are the 4 sides equal? What kind of angles are there?"},
   "goal": "We find: what shape the face is.",
   "steps": [
    "Count the sides. There are 4 straight sides.",
@@ -284,6 +287,7 @@
   "fill": ["4"]
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "What do we call a shape with 2 circle faces?"},
   "goal": "We find: the name of each shape.",
   "steps": [
    "A has 6 square faces. A is a cube.",
@@ -318,6 +322,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 6, "3": "Does the pyramid have a curved surface or only flat faces?"},
   "goal": "We decide: which shapes have a curved surface?",
   "steps": [
    "A, the cube, has only flat faces: no.",
@@ -353,6 +358,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "4 on top, 4 standing up, 4 at the bottom. How many edges?"},
   "goal": "We decide: is Eman right about the cube?",
   "steps": [
    "Faces: 2 + 2 + 2 = 6. This is right.",
@@ -387,6 +393,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "Does this shape have any flat faces?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "It is a solid shape, not a flat circle.",
@@ -417,6 +424,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "A square is flat. Is a cube flat or solid?"},
   "goal": "We decide: is a cube a square?",
   "steps": [
    "A square is flat. It is a 2D shape.",
@@ -448,6 +456,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Look at B. What faces does it have? Is its side curved?"},
   "goal": "We decide: which shape is the cylinder?",
   "steps": [
    "A has 1 circle face and a point. It is a cone.",
@@ -522,6 +531,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 6, "3": "Does the sphere have any flat faces?"},
   "goal": "We decide: which shapes have only flat faces?",
   "steps": [
    "A, the cube, has only flat faces: yes.",
@@ -557,6 +567,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "1 circle face, a curved side and 1 point: what shape is it?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "It has 1 circle face at the bottom.",
@@ -588,6 +599,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "3": "4 vertices on top and 4 at the bottom. Is that 7?"},
   "goal": "We decide: is Khalid right about the rectangular prism?",
   "steps": [
    "Faces: 2 + 2 + 2 = 6. This is right.",
@@ -606,6 +618,7 @@
   "ask": "Khalid says: “A rectangular prism has 6 faces, 12 edges and 7 vertices.” // Circle True or False. {True|*False}"
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Which other shape has the same numbers as a cube?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Think of a cube.",

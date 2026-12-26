@@ -31,6 +31,7 @@
   "answer": "1,000,000 ÷ 10 = 100,000."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4,682 rounded to the nearest thousand.",
   "steps": [
    "Circle the thousands digit: 4.",
@@ -49,6 +50,7 @@
   "answer": "4,682 rounds to 5,000."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which place is the 4 in?"},
   "goal": "We find: the value of the 4 in 3,460,821.",
   "steps": [
    "Write 3,460,821 in a place value chart.",
@@ -271,6 +273,7 @@
   "answer": "1,245,630 + 368,452 = 1,614,082."
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Which column comes after the hundred thousands, to the left?"},
   "goal": "We find: the column of the 3 in 3,460,821.",
   "steps": [
    "Name the columns from the right: O, T, H, Th, TTh, HTh.",

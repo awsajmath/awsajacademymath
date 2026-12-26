@@ -1,7 +1,7 @@
 {
  "slug": "g1-order-lengths-and-heights",
  "scripts": {
-  "bea6319b80": "7 needs 3 / to *make 10*. / 6 is 3 and 3. | 7 + 3 = 10. / 10 + 3 = [13].",
+  "bea6319b80": "7 needs 3 / to *make 10*. / 6 is 3 and 3. | 7 + 3 = 10. / 10 + 3 = [13]. / 6 + 7 = [13].",
   "6b34137650": "I count in *2s*. / 2 more each time. | 2, 4, 6, 8, [10].",
   "922c54a47b": "A *side* is / a straight line. / I count each side once. | It has [6] sides.",
   "f2e7bc6b14": "A *half* is 1 / of 2 equal parts. | [1] of [2] equal parts / is shaded. / I circle [yes].",

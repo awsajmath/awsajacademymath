@@ -14,6 +14,7 @@
   "answer": "10 + 4 = 14."
  },
  "warm-1": {
+  "asks": {"n": 5, "3": "We are at 12. What numbers do we count next?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The first ten frame is full: 10.",
@@ -28,6 +29,7 @@
   "answer": "There are 16 counters."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which is less: 4 tens or 7 tens?"},
   "goal": "We decide: <, > or = for 47 and 74.",
   "steps": [
    "47 has 4 tens. 74 has 7 tens.",
@@ -86,6 +88,7 @@
   "answer": "8 + 6 = 14."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "What is 4 + 5? Are both sides the same?"},
   "goal": "We decide: is 9 = 4 + 5 true or false?",
   "steps": [
    "= means the same as.",
@@ -149,6 +152,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "How many jumps are there from 8 to 11?"},
   "goal": "We find: the missing number in 8 + ? = 11.",
   "steps": [
    "The whole is 11. One part is 8.",
@@ -365,6 +369,7 @@
   ]
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "How many jumps are there from 7 to 12?"},
   "goal": "We find: the missing number in 12 − ? = 7.",
   "steps": [
    "The whole is 12. One part is 7.",
@@ -845,6 +850,7 @@
   ]
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "How many jumps are there from 9 to 14?"},
   "goal": "We find: the missing number in 9 + ? = 14.",
   "steps": [
    "The whole is 14. One part is 9.",
@@ -1071,6 +1077,7 @@
   ]
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "How many jumps are there from 6 to 13?"},
   "goal": "We find: the missing number in ? + 6 = 13.",
   "steps": [
    "The whole is 13. One part is 6.",
@@ -1307,6 +1314,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "How many jumps are there from 8 to 15?"},
   "goal": "We find: the missing number in 15 − ? = 8.",
   "steps": [
    "The whole is 15. One part is 8.",
@@ -1802,6 +1810,7 @@
   ]
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "How many jumps are there from 7 to 10?"},
   "goal": "We find: the missing number in 7 + ? = 10.",
   "steps": [
    "The whole is 10. One part is 7.",
@@ -2018,6 +2027,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "How many jumps are there from 9 to 11?"},
   "goal": "We find: the missing number in 11 − ? = 9.",
   "steps": [
    "The whole is 11. One part is 9.",
@@ -2229,6 +2239,7 @@
   ]
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "We know the 2 parts. How do we find the whole?"},
   "goal": "We find: the missing number in 5 = ? − 3.",
   "steps": [
    "The parts are 3 and 5. The ? is the whole.",
@@ -2478,6 +2489,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "We know one part. How do we find the other part?"},
   "goal": "We find: 2 numbers that make 12.",
   "steps": [
    "The whole is 12.",
@@ -2728,6 +2740,7 @@
   ]
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "How many jumps are there from 10 to 16?"},
   "goal": "We find: the missing number in 10 + ? = 16.",
   "steps": [
    "The whole is 16. One part is 10.",
@@ -2959,6 +2972,7 @@
   ]
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "How many jumps are there from 9 to 17?"},
   "goal": "We find: the missing number in ? + 9 = 17.",
   "steps": [
    "The whole is 17. One part is 9.",
@@ -3469,6 +3483,7 @@
   ]
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Can a part be more than the whole?"},
   "goal": "We decide: is Rami right?",
   "steps": [
    "The whole is 14. One part is 6.",
@@ -3970,6 +3985,7 @@
   ]
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "How many jumps are there from 9 to 12?"},
   "goal": "We find: the missing number in 9 + ? = 12.",
   "steps": [
    "The whole is 12. One part is 9.",

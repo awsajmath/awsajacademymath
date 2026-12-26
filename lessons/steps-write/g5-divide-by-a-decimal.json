@@ -318,6 +318,7 @@
   }
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "How many hundredths is 4 tenths?"},
   "goal": "We decide: how 0.38 and 0.4 compare.",
   "steps": [
    "0.38 is 38 hundredths.",
@@ -374,6 +375,7 @@
   "fill": ["12", "12"]
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "How many groups of 0.5 fit in 1.5?"},
   "goal": "We decide: is each division true or false?",
   "steps": [
    "Make both numbers 10 times bigger. The answer stays the same.",
@@ -438,6 +440,7 @@
   "fill": ["30"]
  },
  "youdo-6": {
+  "asks": {"n": 4, "3": "How many halves are in 3 wholes?"},
   "goal": "We decide: is 3 ÷ 0.5 = 1.5?",
   "steps": [
    "0.5 is 1 half. 2 halves make 1 whole.",

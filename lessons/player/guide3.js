@@ -375,6 +375,7 @@
     const t = String(W.ask || W.text || '').replace(/\u00a0/g, ' ').trim(), sg = STG[W.stage], lab = `${sg[0]} · step ${W.at} of ${W.of}`;
     const R = { ask: '', askFrom: 'step', ok: '', ok2: '', okFrom: 'step', no: '', stepLab: lab, step: true };
     if (W.stage === 'know') return Object.assign(R, { say: 'Say it with me.', ask: 'How do you know?', ok: tidy(W.why || '') });
+    if (W.own) return Object.assign(R, { say: 'Think first. Then tell a partner.', ask: tidy(t) });   // a question written for this step: the class talks before the answer shows
     let a = ''; if (W.ask) a = askEq(t); else for (const [re, q] of ASKS) { const m = /\bnot (it |them )?count\b/i.test(t) && /count/.test(re) ? null : re.exec(t); if (m) { a = typeof q === 'string' ? q : q(t, m); break; } }
     return Object.assign(R, { say: tidy(t), ask: a || (W.stage === 'make' ? 'What does this show in our problem?' : 'How does the picture help us?') });
   }
@@ -621,6 +622,8 @@
     if (k === 'np') return items.length > 0;
     return items.some(it => it.els.some(e => txt(e) || (e.querySelector && e.querySelector('button, img, svg, ol, ul'))));
   }
+  // a line of the Guide as plain words: its tags out and its codes read, so "65 &gt; 25" is "65 > 25" (sayHtml writes the codes again)
+  const plain = x => { const t = document.createElement('textarea'); t.innerHTML = String(x || '').replace(/<[^>]+>/g, ''); return t.value; };
   function supLines(h, k) {             // the problem's ELL or Tier 2-3 line (nav.js .gsi items, or plain .gblk.k-acc)
     const sel = k === 'ell' ? '.gsi-ell .gsit' : '.gsi-tier2 .gsit';
     let items = h ? [...h.host.querySelectorAll(sel)].map(e => e.innerHTML) : [];
@@ -819,7 +822,7 @@
   // Class echo in the short view (Tim, 26 Dec: its words always show, with the answer, right after Look for): the script the
   // button puts on the board (stems.js), key idea line then answer line
   function mustEcho(h) {
-    const SS = window.AwsajStems, q = SS && SS.sayOf && SS.sayHtml ? SS.sayOf((supLines(h, 'ell')[0] || '').replace(/<[^>]+>/g, '')) : '';
+    const SS = window.AwsajStems, q = SS && SS.sayOf && SS.sayHtml ? SS.sayOf(plain(supLines(h, 'ell')[0])) : '';
     return q ? SS.sayHtml(q, true).split('<br>').filter(Boolean) : [];
   }
   // Look for beside the echo: the sentences the echo already says are left out ("4 bags of 5. ... Sara has 20 dates." is
@@ -971,7 +974,7 @@
     // Class echo (Tim, 11 Dec): it is on the slide (strip) or over the PDF (banner) by default; turned off in Settings,
     // it comes here instead, with a little switch to put it back on the slides
     if (SS && SS.sayOf && SS.say && !SS.say()) {
-      const q = SS.sayOf((supLines(h, 'ell')[0] || '').replace(/<[^>]+>/g, '')), shown = SS.ansShown(), sh = SS.sayHtml(q, shown);
+      const q = SS.sayOf(plain(supLines(h, 'ell')[0])), shown = SS.ansShown(), sh = SS.sayHtml(q, shown);
       if (q) { ssShown = q;
         html += `<div class="g3l g3-ss">${tag('Class echo')}` + (sh ? `<p>${sh}</p>` : '') +
           `<button type="button" class="g3-ss-sw" role="switch" aria-checked="false" onclick="window.AwsajStems.toggleSay()"><i></i>Show on the slides</button></div>`; }

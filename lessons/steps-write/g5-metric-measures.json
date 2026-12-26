@@ -62,6 +62,7 @@
   "answer": "204 + 680 = 884. 34 × 26 = 884."
  },
  "exit-1": {
+  "asks": {"n": 3, "1": "Is 1 km too long or too short for a field?"},
   "goal": "We decide: the best unit for the length of a soccer field.",
   "steps": [
    "1 m is about 1 big step. A field is about 100 big steps.",
@@ -92,6 +93,7 @@
   "fill": ["m"]
  },
  "pre-0": {
+  "asks": {"n": 4, "3": "Which unit tells how heavy a thing is?"},
   "goal": "We decide: which unit is a unit of mass.",
   "steps": [
    "Mass is how heavy a thing is.",
@@ -116,6 +118,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "How many meters are in 1 kilometer?"},
   "goal": "We decide: which is longer, 1 meter or 1 kilometer.",
   "steps": [
    "1 meter is about 1 big step.",
@@ -139,6 +142,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 5, "2": "Is 2 km too short or too tall for a door?"},
   "goal": "We decide: the best estimate for the height of a door.",
   "steps": [
    "A door is a bit taller than a grown-up.",
@@ -172,6 +176,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "In kilometers, is the desk's number big or tiny?"},
   "goal": "We decide: is a kilometer a good unit for a desk?",
   "steps": [
    "1 km is 1,000 m. It is a 12-minute walk.",
@@ -204,6 +209,7 @@
   "fill": ["cm"]
  },
  "youdo-0": {
+  "asks": {"n": 5, "2": "Do mL and L tell how long or how much liquid?"},
   "goal": "We find: all the units of length.",
   "steps": [
    "Length is how long a thing is.",
@@ -238,6 +244,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Are m and km shorter or longer than a pencil?"},
   "goal": "We decide: the best unit for the length of a pencil.",
   "steps": [
    "A pencil is short. It fits on a small ruler.",
@@ -269,6 +276,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "How many meters is 2 km?"},
   "goal": "We decide: True or False for each estimate.",
   "steps": [
    "A small spoon holds only a little liquid: about 5 mL. True.",
@@ -300,6 +308,7 @@
   "fill": ["✓", "✗", "✓"]
  },
  "youdo-5": {
+  "asks": {"n": 5, "0": "Road: how long?"},
   "boxes": ["km", "kg", "L", "m"],
   "goal": "We decide: the best unit for each one.",
   "steps": [
@@ -335,6 +344,7 @@
   "fill": [null, "km", null, "kg", null, "L", null, "m"]
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "About how many big steps long is a field?"},
   "goal": "We decide: is a soccer field about 100 km long?",
   "steps": [
    "100 km is about 1 hour in a car.",
@@ -366,6 +376,7 @@
   "fill": ["m"]
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Which number is at the end of the bar?"},
   "goal": "We find: the length of the bar in cm.",
   "steps": [
    "The bar starts at 0.",
@@ -395,6 +406,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 3, "2": "Which units tell how much a thing holds?"},
   "goal": "We decide: does each unit measure length, mass or capacity?",
   "steps": [
    "Length is how long: mm, cm, m, km.",
@@ -431,6 +443,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 3, "2": "Which unit fits a very heavy thing?"},
   "boxes": ["t", "g", "kg"],
   "goal": "We decide: which unit is best for each mass, g, kg or t?",
   "steps": [
@@ -464,6 +477,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 3, "1": "Does a glass hold more or less than 1 L?"},
   "goal": "We decide: which unit is best for a glass, mL or L?",
   "steps": [
    "1 mL is about 20 drops. 1 L is a big bottle.",
@@ -494,6 +508,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "What is the most the glass can hold?"},
   "goal": "We decide: is each line about the capacity true or false?",
   "steps": [
    "Capacity is the most the glass can hold.",
@@ -525,6 +540,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "Is 1 mL too small or too big for a bucket?"},
   "goal": "We decide: which unit is best for a bucket, mL, L or kg?",
   "steps": [
    "kg tells how heavy. It is a unit of mass, not of capacity.",
@@ -560,6 +576,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "Which choices are more than 1 kg?"},
   "goal": "We find: the best estimate for the mass of an apple.",
   "steps": [
    "An apple is lighter than 1 kg.",
@@ -621,6 +638,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 5, "2": "Which units do not tell how much a glass holds?"},
   "fill": ["mL"],
   "goal": "We decide: the best unit for the capacity of a glass.",
   "steps": [
@@ -648,6 +666,7 @@
     ["So circle the best unit for a glass.", [{"k": "eq", "rows": ["A glass holds about 250 ?"]}, {"k": "cards", "items": ["cm", "L", "mL", "g"]}]]]}
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "About how many grams is the water in a small bottle?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Choose a thing: a water bottle.",
@@ -665,6 +684,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["my thing: water bottle"]}]], "write": [{"k": "eq", "rows": ["my thing: water bottle"]}, {"k": "eq", "rows": ["my thing: water bottle"]}, {"k": "eq", "rows": ["my thing: water bottle"]}, {"k": "eq", "rows": ["my thing: water bottle", "length: about 20 cm", "mass: about 500 g"]}]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "1": "What thing is a little taller than an adult?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "2 m is a little taller than an adult.",

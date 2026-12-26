@@ -461,6 +461,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Does the cup need more or fewer cubes?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Count the cubes for the plum: 3.",
@@ -478,6 +479,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M501 112h38v38h-38z", "y"], ["paint", "M539 112h38v38h-38z", "y"], ["paint", "M577 112h38v38h-38z", "y"], ["paint", "M501 74h38v38h-38z", "y"], ["paint", "M539 74h38v38h-38z", "y"]]}]}
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Which things need fewer than 4 cubes?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "The teddy needs 4 cubes.",

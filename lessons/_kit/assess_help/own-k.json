@@ -89348,5 +89348,405 @@
 ]
 ]
 }
+},
+"7bd2d336bd8c": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Missing number problems</small></div><b class=\"badge pb\">3</b><div class=\"prompt\">★★ Use the number line. Find the missing number.</div><div class=\"pvis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 564 138\" width=\"564\" height=\"138\"><line x1=\"12\" y1=\"80\" x2=\"552\" y2=\"80\" stroke=\"#222\" stroke-width=\"3\"></line><line x1=\"22\" y1=\"69\" x2=\"22\" y2=\"91\" stroke=\"#222\" stroke-width=\"2.5\"></line><text x=\"22\" y=\"124\" font-family=\"Andika, sans-serif\" font-size=\"28\" text-anchor=\"middle\">0</text><line x1=\"74\" y1=\"69\" x2=\"74\" y2=\"91\" stroke=\"#222\" stroke-width=\"2.5\"></line><text x=\"74\" y=\"124\" font-family=\"Andika, sans-serif\" font-size=\"28\" text-anchor=\"middle\">1</text><line x1=\"126\" y1=\"69\" x2=\"126\" y2=\"91\" stroke=\"#222\" stroke-width=\"2.5\"></line><text x=\"126\" y=\"124\" font-family=\"Andika, sans-serif\" font-size=\"28\" text-anchor=\"middle\">2</text><circle cx=\"126\" cy=\"113.92\" r=\"20.16\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"></circle><line x1=\"178\" y1=\"69\" x2=\"178\" y2=\"91\" stroke=\"#222\" stroke-width=\"2.5\"></line><text x=\"178\" y=\"124\" font-family=\"Andika, sans-serif\" font-size=\"28\" text-anchor=\"middle\">3</text><line x1=\"230\" y1=\"69\" x2=\"230\" y2=\"91\" stroke=\"#222\" stroke-width=\"2.5\"></line><text x=\"230\" y=\"124\" font-family=\"Andika, sans-serif\" font-size=\"28\" text-anchor=\"middle\">4</text><line x1=\"282\" y1=\"69\" x2=\"282\" y2=\"91\" stroke=\"#222\" stroke-width=\"2.5\"></line><text x=\"282\" y=\"124\" font-family=\"Andika, sans-serif\" font-size=\"28\" text-anchor=\"middle\">5</text><line x1=\"334\" y1=\"69\" x2=\"334\" y2=\"91\" stroke=\"#222\" stroke-width=\"2.5\"></line><text x=\"334\" y=\"124\" font-family=\"Andika, sans-serif\" font-size=\"28\" text-anchor=\"middle\">6</text><line x1=\"386\" y1=\"69\" x2=\"386\" y2=\"91\" stroke=\"#222\" stroke-width=\"2.5\"></line><text x=\"386\" y=\"124\" font-family=\"Andika, sans-serif\" font-size=\"28\" text-anchor=\"middle\">7</text><line x1=\"438\" y1=\"69\" x2=\"438\" y2=\"91\" stroke=\"#222\" stroke-width=\"2.5\"></line><text x=\"438\" y=\"124\" font-family=\"Andika, sans-serif\" font-size=\"28\" text-anchor=\"middle\">8</text><line x1=\"490\" y1=\"69\" x2=\"490\" y2=\"91\" stroke=\"#222\" stroke-width=\"2.5\"></line><text x=\"490\" y=\"124\" font-family=\"Andika, sans-serif\" font-size=\"28\" text-anchor=\"middle\">9</text><line x1=\"542\" y1=\"69\" x2=\"542\" y2=\"91\" stroke=\"#222\" stroke-width=\"2.5\"></line><text x=\"542\" y=\"124\" font-family=\"Andika, sans-serif\" font-size=\"28\" text-anchor=\"middle\">10</text><circle cx=\"542\" cy=\"113.92\" r=\"20.16\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"></circle><path d=\"M129,66 Q152.0,22 175,66\" fill=\"none\" stroke=\"#d62828\" stroke-width=\"3\"></path><polygon points=\"175.0,66.0 162.8,57.7 175.2,51.2\" fill=\"#d62828\" stroke=\"#d62828\" stroke-width=\"1\" stroke-linejoin=\"round\"></polygon><path d=\"M181,66 Q204.0,22 227,66\" fill=\"none\" stroke=\"#d62828\" stroke-width=\"3\"></path><polygon points=\"227.0,66.0 214.8,57.7 227.2,51.2\" fill=\"#d62828\" stroke=\"#d62828\" stroke-width=\"1\" stroke-linejoin=\"round\"></polygon><path d=\"M233,66 Q256.0,22 279,66\" fill=\"none\" stroke=\"#d62828\" stroke-width=\"3\"></path><polygon points=\"279.0,66.0 266.8,57.7 279.2,51.2\" fill=\"#d62828\" stroke=\"#d62828\" stroke-width=\"1\" stroke-linejoin=\"round\"></polygon><path d=\"M285,66 Q308.0,22 331,66\" fill=\"none\" stroke=\"#d62828\" stroke-width=\"3\"></path><polygon points=\"331.0,66.0 318.8,57.7 331.2,51.2\" fill=\"#d62828\" stroke=\"#d62828\" stroke-width=\"1\" stroke-linejoin=\"round\"></polygon><path d=\"M337,66 Q360.0,22 383,66\" fill=\"none\" stroke=\"#d62828\" stroke-width=\"3\"></path><polygon points=\"383.0,66.0 370.8,57.7 383.2,51.2\" fill=\"#d62828\" stroke=\"#d62828\" stroke-width=\"1\" stroke-linejoin=\"round\"></polygon><path d=\"M389,66 Q412.0,22 435,66\" fill=\"none\" stroke=\"#d62828\" stroke-width=\"3\"></path><polygon points=\"435.0,66.0 422.8,57.7 435.2,51.2\" fill=\"#d62828\" stroke=\"#d62828\" stroke-width=\"1\" stroke-linejoin=\"round\"></polygon><path d=\"M441,66 Q464.0,22 487,66\" fill=\"none\" stroke=\"#d62828\" stroke-width=\"3\"></path><polygon points=\"487.0,66.0 474.8,57.7 487.2,51.2\" fill=\"#d62828\" stroke=\"#d62828\" stroke-width=\"1\" stroke-linejoin=\"round\"></polygon><path d=\"M493,66 Q516.0,22 539,66\" fill=\"none\" stroke=\"#d62828\" stroke-width=\"3\"></path><polygon points=\"539.0,66.0 526.8,57.7 539.2,51.2\" fill=\"#d62828\" stroke=\"#d62828\" stroke-width=\"1\" stroke-linejoin=\"round\"></polygon></svg></div><div class=\"frame\">2 + <span class=\"jbox\" data-an=\"8\"><span class=\"jd\"><span class=\"kd ans\">8</span></span></span> = 10</div><div class=\"answer\" hidden=\"\">Answer: 8. 2 + 8 = 10</div></section>",
+"card": "<h4>Teaching point</h4><p>Start at 2. Count the jumps to 10.</p><h4>How to do it</h4><ol><li>Start at 2.</li><li>Jump on 1 at a time to 10.</li><li>Count the jumps: 8.</li></ol><h4>ELL access</h4><p>Students say: “Start at *2*. / Jump on to 10. | 8 jumps. / 2 + [8] = 10.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Draw a number line 0 to 10 on the floor.</li><li>Stand on 2.</li><li>Jump on 1 at a time to 10. Count each jump.</li></ol><h5>Visual</h5><ol><li>Put your finger on 2 on the slide.</li><li>Jump on 1 at a time to 10.</li><li>Count the jumps, not the numbers.</li></ol><h5>Teacher words</h5><p>“From 2 to 10 is 8 jumps. 2 + 8 = 10.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;equationbalance&quot;, &quot;left&quot;: &quot;2 + ?&quot;, &quot;right&quot;: 10, &quot;show&quot;: &quot;cubes&quot;, &quot;answer&quot;: 8}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 2}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 10, &quot;parts&quot;: [2, &quot;?&quot;], &quot;answer&quot;: 8}]\"></div>",
+"l": "k-missing-number-problems",
+"q": "youdo-2",
+"write": {
+"answer": "8. 2 + 8 = 10.",
+"goal": "We find: 2 + ? = 10.",
+"pic": {
+"first": true,
+"make": [
+[
+"Make a number line on the floor. Stand on 2.",
+{
+"hi": 10,
+"k": "line",
+"lo": 0,
+"pts": [
+[
+2,
+"you",
+"r"
+]
+],
+"step": 1
+}
+],
+[
+"Jump on 1.",
+{
+"hi": 10,
+"jumps": [
+[
+2,
+3,
+"1"
+]
+],
+"k": "line",
+"lo": 0,
+"pts": [
+[
+2,
+"you",
+"r"
+]
+],
+"step": 1
+}
+],
+[
+"Jump on until you land on 10. How many jumps?",
+{
+"hi": 10,
+"jumps": [
+[
+2,
+3,
+"1"
+],
+[
+3,
+4,
+"2"
+],
+[
+4,
+5,
+"3"
+],
+[
+5,
+6,
+"4"
+],
+[
+6,
+7,
+"5"
+],
+[
+7,
+8,
+"6"
+],
+[
+8,
+9,
+"7"
+],
+[
+9,
+10,
+"?"
+]
+],
+"k": "line",
+"lo": 0,
+"ring": [
+10
+],
+"step": 1
+}
+]
+],
+"see": [
+[
+"Look at the number line. The jumps are on it.",
+{
+"crop": [
+-2,
+6,
+568,
+136
+],
+"k": "own"
+}
+],
+[
+"Find 2 and 10. We start at 2 and stop at 10.",
+{
+"crop": [
+-2,
+6,
+568,
+136
+],
+"k": "own",
+"marks": [
+[
+"ring",
+104,
+92,
+44,
+44
+],
+[
+"ring",
+520,
+92,
+44,
+44
+]
+]
+}
+],
+[
+"Touch the first jump. Count 1.",
+{
+"crop": [
+-2,
+6,
+568,
+136
+],
+"k": "own",
+"marks": [
+[
+"ring",
+104,
+92,
+44,
+44
+],
+[
+"ring",
+520,
+92,
+44,
+44
+],
+[
+"t",
+152,
+30,
+"1",
+"b",
+22
+]
+]
+}
+],
+[
+"Count every jump to 10.",
+{
+"crop": [
+-2,
+6,
+568,
+136
+],
+"k": "own",
+"marks": [
+[
+"ring",
+104,
+92,
+44,
+44
+],
+[
+"ring",
+520,
+92,
+44,
+44
+],
+[
+"t",
+152,
+30,
+"1",
+"b",
+22
+],
+[
+"t",
+204,
+30,
+"2",
+"b",
+22
+],
+[
+"t",
+256,
+30,
+"3",
+"b",
+22
+],
+[
+"t",
+308,
+30,
+"4",
+"b",
+22
+],
+[
+"t",
+360,
+30,
+"5",
+"b",
+22
+],
+[
+"t",
+412,
+30,
+"6",
+"b",
+22
+],
+[
+"t",
+464,
+30,
+"7",
+"b",
+22
+],
+[
+"t",
+516,
+30,
+"?",
+"b",
+22
+]
+]
+}
+],
+[
+"So write the number of jumps.",
+[
+{
+"crop": [
+-2,
+6,
+568,
+136
+],
+"h": 170,
+"k": "own",
+"marks": [
+[
+"ring",
+104,
+92,
+44,
+44
+],
+[
+"ring",
+520,
+92,
+44,
+44
+],
+[
+"t",
+152,
+30,
+"1",
+"b",
+22
+],
+[
+"t",
+204,
+30,
+"2",
+"b",
+22
+],
+[
+"t",
+256,
+30,
+"3",
+"b",
+22
+],
+[
+"t",
+308,
+30,
+"4",
+"b",
+22
+],
+[
+"t",
+360,
+30,
+"5",
+"b",
+22
+],
+[
+"t",
+412,
+30,
+"6",
+"b",
+22
+],
+[
+"t",
+464,
+30,
+"7",
+"b",
+22
+],
+[
+"t",
+516,
+30,
+"?",
+"b",
+22
+]
+]
+},
+{
+"k": "gk",
+"p": [
+[
+"eq",
+"2 + [?] = 10",
+44
+]
+]
+}
+]
+]
+]
+},
+"say": [
+"Start at 2.",
+"Jump on to 10.",
+"8 jumps.",
+"2 + 8 = 10."
+],
+"steps": [
+"Start at 2.",
+"Jump on 1 at a time to 10.",
+"Count the jumps. || There are 8.",
+"So 2 + 8 = 10. The missing number is 8."
+],
+"why": "The jumps from 2 to 10 are the missing part."
+}
+},
+"657b6c95e0e0": {
+"l": "k-add-by-counting-on-within-20",
+"q": "youdo-3"
 }
 }

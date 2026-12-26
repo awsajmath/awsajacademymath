@@ -146,6 +146,7 @@
   "keep": [[{"k": "arr", "r": 9, "c": 3, "as": "dot", "side": "9", "top": "3"}, {"k": "gk", "p": [["eq", "9 × 3 = 27", 36]]}], [{"k": "bar", "rows": [{"parts": [[27, "27", "r"], [27, "27", "b"]], "top": "?"}]}, {"k": "gk", "p": [["eq", "27 + 27 = [?]", 36]]}], [{"k": "bar", "rows": [{"parts": [[27, "27", "r"], [27, "27", "b"]], "top": "54"}]}, {"k": "gk", "p": [["eq", "9 × 6 = 54", 36]]}], [{"k": "arr", "r": 9, "c": 6, "as": "dot", "side": "?", "top": "6"}, {"k": "gk", "p": [["eq", "54 ÷ 6 = [?]", 36]]}], {"k": "gk", "p": [["eq", "9 × 3 = {b:27}", 44], ["eq", "9 × 6 = {b:54}", 44], ["eq", "54 ÷ 6 = {b:9}", 44]]}]
  },
  "wedo-0": {
+  "asks": {"n": 5, "3": "All 24 are shared. How many are in each group?"},
   "goal": "We find: how many in each group?",
   "steps": [
    "We have 24 strawberries and 6 equal groups.",
@@ -164,6 +165,7 @@
   "answer": "There are 4 in each group, so 24 ÷ 6 = 4."
  },
  "wedo-1": {
+  "asks": {"n": 5, "3": "We know 6 × 7 = 42. Which divide facts go with it?"},
   "goal": "We find: the 4 facts in the fact family for the array.",
   "steps": [
    "Count the rows: 6. Count in each row: 7.",
@@ -182,6 +184,7 @@
   "answer": "6 × 7 = 42, 7 × 6 = 42, 42 ÷ 6 = 7, 42 ÷ 7 = 6."
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "Is 6 shared into 42 also 7?"},
   "goal": "We decide: true or false, for each one.",
   "steps": [
    "Check 3 × 6 = 6 × 3. Turn the array.",
@@ -217,6 +220,7 @@
   "answer": "5 × 6 = 30."
  },
  "youdo-1": {
+  "asks": {"n": 5, "3": "How many rings of 6 make 30?"},
   "goal": "We find: how many bags?",
   "steps": [
    "30 apples. 6 go in each bag.",
@@ -252,6 +256,7 @@
   "answer": "7 × 6 = 42."
  },
  "youdo-3": {
+  "asks": {"n": 5, "2": "We know 4 × 6. What is it when we turn it?"},
   "goal": "We find: the 4 facts for the array.",
   "steps": [
    "Count the rows: 4. In each row: 6.",
@@ -270,6 +275,7 @@
   "answer": "4 × 6 = 24, 6 × 4 = 24, 24 ÷ 4 = 6, 24 ÷ 6 = 4."
  },
  "youdo-4": {
+  "asks": {"n": 5, "1": "How can 8 × 3 help us find 8 × 6?"},
   "goal": "We find: which is 8 × 6? Then we circle it.",
   "steps": [
    "We know 8 × 3 = 24.",
@@ -288,6 +294,7 @@
   "answer": "8 × 6 = 48, so we circle c) 48."
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "10 rows make 60. How many more rows make 66?"},
   "goal": "We find: how many rows?",
   "steps": [
    "66 children. 6 sit in each row.",
@@ -306,6 +313,7 @@
   "answer": "There are 11 rows."
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Which numbers come next, up to 50?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Count in 6s: 6, 12, 18, 24.",

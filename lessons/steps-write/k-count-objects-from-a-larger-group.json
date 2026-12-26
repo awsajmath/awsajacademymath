@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 5, "1": "What number do we say after 2?"},
   "goal": "We find: how many red cubes?",
   "steps": [
    "1 and 2 are counted.",
@@ -18,6 +19,7 @@
   "answer": "There are 5 red cubes."
  },
  "warm-1": {
+  "asks": {"n": 5, "4": "What do we call the round shape?"},
   "goal": "We find: which shape is the circle.",
   "steps": [
    "Look at each shape.",
@@ -59,6 +61,7 @@
   "fill": ["7"]
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "What number do you say last?"},
   "goal": "We find: how many balls?",
   "steps": [
    "Touch each ball once.",
@@ -74,6 +77,7 @@
   "answer": "There are 5 balls."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "What number do you say last?"},
   "goal": "We find: how many cubes?",
   "steps": [
    "Touch each cube once.",
@@ -89,6 +93,7 @@
   "answer": "There are 4 cubes."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "Which cubes do we skip?"},
   "goal": "We find: how many red cubes?",
   "steps": [
    "Find the red cubes.",
@@ -105,6 +110,7 @@
   "answer": "There are 4 red cubes."
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "Which cubes do we skip?"},
   "goal": "We find: how many yellow cubes?",
   "steps": [
    "Find the yellow cubes.",
@@ -121,6 +127,7 @@
   "answer": "There are 5 yellow cubes."
  },
  "wedo-4": {
+  "asks": {"n": 4, "2": "What does the last number tell us?"},
   "goal": "We find: how many bears?",
   "steps": [
    "Touch each bear once.",
@@ -137,6 +144,7 @@
   "answer": "There are 6 bears."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "How many red cubes do you count?"},
   "goal": "We find: how many red cubes?",
   "steps": [
    "Find the red cubes.",
@@ -153,6 +161,7 @@
   "answer": "There are 5 red cubes."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "How many yellow cubes do you count?"},
   "goal": "We find: how many yellow cubes?",
   "steps": [
    "Find the yellow cubes.",
@@ -169,6 +178,7 @@
   "answer": "There are 4 yellow cubes."
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "Which counters do we skip?"},
   "goal": "We find: how many yellow counters?",
   "steps": [
    "Find the yellow counters.",
@@ -185,6 +195,7 @@
   "answer": "There are 3 yellow counters."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "What does the last number tell us?"},
   "goal": "We find: how many apples?",
   "steps": [
    "Touch each apple once.",
@@ -201,6 +212,7 @@
   "answer": "There are 7 apples."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "When do we stop counting?"},
   "goal": "We find: how to circle 3 cars.",
   "steps": [
    "Look at all the cars.",
@@ -243,6 +255,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "What numbers do we say after 1?"},
   "goal": "We find: how to circle 5 apples.",
   "steps": [
    "Touch the first apple: 1.",
@@ -261,6 +274,7 @@
   "keep": [{"k": "own", "marks": [["ring", 10, 3, 54, 62], ["t", 37, 86, "1", "b", 30]], "crop": [-2, -6, 510, 112]}, {"k": "own", "marks": [["t", 37, 86, "1", "b", 30], ["t", 109, 86, "2", "b", 30], ["t", 181, 86, "3", "b", 30], ["t", 253, 86, "4", "b", 30], ["t", 325, 86, "5", "b", 30]], "crop": [-2, -6, 510, 112]}, {"k": "own", "marks": [["ring", 5, 1, 350, 64], ["t", 37, 86, "1", "b", 30], ["t", 109, 86, "2", "b", 30], ["t", 181, 86, "3", "b", 30], ["t", 253, 86, "4", "b", 30], ["t", 325, 86, "5", "b", 30]], "crop": [-2, -6, 510, 112]}, [{"k": "own", "marks": [["ring", 5, 1, 350, 64], ["t", 37, 86, "1", "b", 30], ["t", 109, 86, "2", "b", 30], ["t", 181, 86, "3", "b", 30], ["t", 253, 86, "4", "b", 30], ["t", 325, 86, "5", "b", 30]], "crop": [-2, -6, 510, 112]}, {"k": "gk", "p": [["eq", "The last number is {b:5}", 34]]}]]
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "When do we stop counting?"},
   "goal": "We find: how to circle 4 balls.",
   "steps": [
    "Look at all the balls.",
@@ -303,6 +317,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "When do we stop counting?"},
   "goal": "We find: how to circle 6 cars.",
   "steps": [
    "Look at all the cars.",
@@ -377,6 +392,7 @@
   "fill": ["5"]
  },
  "youdo-6": {
+  "asks": {"n": 3, "1": "Which 3 different balls can we circle?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Box 1: circle red, blue and green. Count 3.",
@@ -425,6 +441,7 @@
   "fill": ["5"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "How many frogs are in Ebtisam's ring?"},
   "goal": "We decide: is Ebtisam done after circling 1 frog?",
   "steps": [
    "Circle 5 means 5 frogs in one ring.",
@@ -461,6 +478,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Did Noor stop at 4?"},
   "goal": "We decide: is Noor right to say \"I have 4 cubes\"?",
   "steps": [
    "Count out 4 means take only 4.",
@@ -493,6 +511,7 @@
   "fill": ["4"]
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which pencil goes further?"},
   "goal": "We decide: which pencil is longer?",
   "steps": [
    "They start at the same line.",
@@ -507,6 +526,7 @@
   "answer": "The top pencil is longer."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Which side of the scale is down?"},
   "goal": "We decide: which is heavier?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
@@ -546,6 +566,7 @@
   "box": ["6"]
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "What number do you say last?"},
   "goal": "We find: how many frogs?",
   "steps": [
    "Touch each frog once.",
@@ -562,6 +583,7 @@
   "answer": "There are 8 frogs."
  },
  "youdo-9": {
+  "asks": {"n": 4, "3": "Is 1 bear the same as 6 bears?"},
   "goal": "We decide: is Ebtisam done after circling 1 bear?",
   "steps": [
    "Circle 6 means 6 bears in one ring.",
@@ -579,6 +601,7 @@
   "pic": {"fp": "syn9it", "make": [["Put 8 counters in a line. Each counter is 1 bear.", {"k": "gk", "p": [["cu", [[8, "g"]], {"per": 11}]]}], ["Do what Ebtisam did. Put 1 counter in a hoop.", {"k": "gk", "p": [["row", ["grp", 1, 1, {"k": "ring", "c": ["g"]}], ["cu", [[7, "g"]], {"per": 11}]]]}], ["Now count out 6: 1, 2, 3, 4, 5, 6. Put them in a hoop. Does it look the same?", {"k": "gk", "p": [["row", ["grp", 1, 6, {"k": "ring", "c": ["g"]}], ["cu", [[2, "g"]], {"per": 11}]]]}]], "see": [["Read it two times. Teacher reads, class says it back. Point to Ebtisam's red ring.", {"k": "own"}], ["Count the bears inside the ring: 1.", {"k": "own", "crop": [-8, -8, 672, 158], "marks": [["t", 451, 119, "1", "r", 28]]}], ["Circle 6 means 6 bears inside. Count 6 bears. Are they all in the ring?", {"k": "own", "crop": [-8, -8, 672, 158], "marks": [["t", 41, 119, "1", "b", 28], ["t", 123, 119, "2", "b", 28], ["t", 205, 119, "3", "b", 28], ["t", 287, 119, "4", "b", 28], ["t", 369, 119, "5", "b", 28], ["t", 451, 119, "6", "b", 28]]}], ["So is Ebtisam done? Circle True or False.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]], "write": [{"k": "own"}, {"k": "own", "crop": [-8, -8, 672, 158], "marks": [["t", 41, 119, "1", "b", 28], ["t", 123, 119, "2", "b", 28], ["t", 205, 119, "3", "b", 28], ["t", 287, 119, "4", "b", 28], ["t", 369, 119, "5", "b", 28], ["t", 451, 119, "6", "b", 28]]}, {"k": "own", "crop": [-8, -8, 672, 158], "marks": [["t", 451, 119, "1", "r", 28]]}, [{"k": "own", "marks": [["path", "M33,-3 H463 Q493,-3 493,27 V67 Q493,97 463,97 H33 Q3,97 3,67 V27 Q3,-3 33,-3 Z", "b"]], "crop": [-8, -12, 672, 120], "h": 150}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]}
  },
  "youdo-10": {
+  "asks": {"n": 3, "1": "How many apples are outside the ring?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Circle 5 apples.",

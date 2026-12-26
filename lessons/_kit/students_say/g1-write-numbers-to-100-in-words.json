@@ -1,8 +1,8 @@
 {
  "slug": "g1-write-numbers-to-100-in-words",
  "scripts": {
-  "bc6a66f940": "9 needs 1 / to *make 10*. / 4 is 1 and 3. | 9 + 1 = 10. / 10 + 3 = [13].",
-  "e898eaf185": "Take away *to 10* first. / 7 is 5 and 2. | 15 − 5 = 10. / 10 − 2 = [8].",
+  "bc6a66f940": "9 needs 1 / to *make 10*. / 4 is 1 and 3. | 9 + 1 = 10. / 10 + 3 = [13]. / 9 + 4 = [13].",
+  "e898eaf185": "Take away *to 10* first. / 7 is 5 and 2. | 15 − 5 = 10. / 10 − 2 = [8]. / 15 − 7 = [8].",
   "4396d8dc69": "A rod is *1 ten*. / Count tens, then ones. | 4 tens and 7 ones / is [47].",
   "86590d5184": "I *count in 10s*. / Each ten is 10 more. | 40, 50, 60, [70].",
   "8c5a15d24b": "I find 9 / in the *word bank*. | 9 is [nine].",

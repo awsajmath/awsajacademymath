@@ -177,6 +177,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? more girls than boys"]}]], "write": [{"k": "eq", "rows": ["? more girls than boys"]}, {"k": "eq", "rows": ["? more girls than boys"]}, {"k": "eq", "rows": ["? more girls than boys"]}, {"k": "eq", "rows": ["? more girls than boys"]}]}
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "We go down 5. How many more after we reach 0?"},
   "goal": "We find: the temperature after it gets 5 °C colder.",
   "steps": [
    "Start at 3 °C. Colder means go down.",
@@ -248,6 +249,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "The apples are × 10. What do we do to the oranges?"},
   "goal": "We decide: do 10 apples mean 13 oranges?",
   "steps": [
    "Every 1 apple goes with 3 oranges.",
@@ -345,6 +347,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Does adding 3 to both keep the ratio the same?"},
   "goal": "We decide: is 2 : 3 the same as 5 : 6?",
   "steps": [
    "2 groups of 2 : 3 are 4 : 6. Both numbers are times 2.",

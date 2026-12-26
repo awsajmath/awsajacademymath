@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 4, "2": "How many riyals and dirhams is 130 dh?"},
   "goal": "We find: the total of 50 dh, 50 dh, 25 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 50 dh.",
@@ -118,6 +119,7 @@
   "pic": {"first": true, "make": [["Take 6 ten rods and 3 small cubes. A rod is 1 tenth. A cube is 1 hundredth.", {"k": "gk", "p": [["b10", 0, 6, 3, {}]]}], ["Lay 10 cubes on 1 rod. 1 tenth is 10 hundredths.", {"k": "gk", "p": [["b10", 0, 1, 0, {}], ["t", "1 tenth = 10 hundredths", "b", 28]]}], ["Count the rods in 10s. Then count the cubes. How many hundredths?", {"k": "gk", "p": [["b10", 0, 6, 3, {}], ["t", "10, 20, 30 ...", "k", 28]]}]], "see": [["Shade 1 tenth of a hundred square. How many small squares is that?", {"k": "sq100", "n": 10}], ["1 tenth is 10 hundredths. Shade 6 tenths. Count in 10s.", [{"k": "sq100", "n": 60}, {"k": "gk", "p": [["eq", "6 tenths = [?] hundredths", 32]]}]], ["6 tenths is 60 hundredths. Shade 3 more small squares.", [{"k": "sq100", "n": 60, "n2": 3}, {"k": "gk", "p": [["eq", "60 + 3 = [?]", 34]]}]], ["So write how many hundredths in all.", [{"k": "sq100", "n": 60, "n2": 3}, {"k": "gk", "p": [["eq", "In all: [?] hundredths", 32]]}]]]}
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "How many counters of 0.1 and of 0.01 do we draw?"},
   "goal": "We find: the counters that show 0.24.",
   "steps": [
    "Write 0.24 in a place value chart.",
@@ -134,6 +136,7 @@
   "answer": "0.24 is 2 tenths and 4 hundredths: 2 counters of 0.1 and 4 counters of 0.01."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Which place is the 6 in? How do we write it?"},
   "goal": "We find: the missing part of 0.96.",
   "steps": [
    "Write 0.96 in a place value chart.",
@@ -220,6 +223,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-3": {
+  "asks": {"n": 5, "4": "How many counters do we draw in each place for 1.72?"},
   "goal": "We find: the counters that show 1.72.",
   "steps": [
    "Write 1.72 in a place value chart.",
@@ -237,6 +241,7 @@
   "answer": "1.72 is 1 one, 7 tenths and 2 hundredths: 1 counter of 1, 7 counters of 0.1 and 2 counters of 0.01."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Which place is the 4 in? How do we write it?"},
   "goal": "We find: the missing part of 0.47.",
   "steps": [
    "Write 0.47 in a place value chart.",
@@ -268,6 +273,7 @@
   "answer": "2 tenths = 20 hundredths."
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "4 counters are in the ones. Where do the other counters go?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 4 counters in the ones.",
@@ -284,6 +290,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["paint", "M44 92a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 74.0, 92.0, "1", "k", 22], ["paint", "M112 92a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 142.0, 92.0, "1", "k", 22], ["paint", "M44 160a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 74.0, 160.0, "1", "k", 22], ["paint", "M112 160a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 142.0, 160.0, "1", "k", 22], ["paint", "M468 126a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 498.0, 126.0, "0.01", "k", 22], ["paint", "M536 126a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 566.0, 126.0, "0.01", "k", 22]]}, {"k": "eq", "rows": ["4.02", "3.03", "1.05"]}]]}
  },
  "exit-0": {
+  "asks": {"n": 5, "2": "There are no tenths. What do we write in that place?"},
   "goal": "We find: the number shown.",
   "steps": [
    "Count the counters in each column.",
@@ -336,6 +343,7 @@
   "answer": "7 × 8 = 56."
  },
  "warm-2": {
+  "asks": {"n": 5, "3": "Which parts are smaller: eighths or fourths?"},
   "goal": "We decide: which is greater, 3 fourths or 3 eighths.",
   "steps": [
    "Draw 2 bars the same length, in 4 and 8 equal parts.",
@@ -367,6 +375,7 @@
   "answer": "450 is halfway between 400 and 500."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "How much do 0 hundredths add to a number?"},
   "goal": "We decide: is Rashid right that 3.50 is not the same as 3.5?",
   "steps": [
    "3.50 has 3 ones, 5 tenths and 0 hundredths.",
@@ -399,6 +408,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Put 0 in the ones. Which 2 numbers can we make?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "The ones can be 0 or 2, not 7.",

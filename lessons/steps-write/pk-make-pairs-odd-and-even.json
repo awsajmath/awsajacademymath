@@ -125,6 +125,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Which socks are the same color?"},
   "goal": "We find: the 2 socks that match.",
   "steps": [
    "Look at the 3 socks.",
@@ -311,6 +312,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "How many pairs are there?"},
   "goal": "We find: the pairs of socks.",
   "steps": [
    "Look at the 4 socks.",
@@ -439,6 +441,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 3, "2": "Which color sock is alone?"},
   "goal": "We find: the sock with no partner.",
   "steps": [
    "Look at the 5 socks.",
@@ -490,6 +493,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Which groups have no ball left over?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Make pairs in each group.",
@@ -508,6 +512,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own", "marks": [["oval", 16, 6, 184, 144, "k"], ["oval", 432, 6, 200, 144, "k"], ["oval", 326, 162, 248, 144, "k"]]}, {"k": "own", "marks": [["oval", 16, 6, 184, 144, "k"], ["oval", 432, 6, 200, 144, "k"], ["oval", 326, 162, 248, 144, "k"], ["ring", 246.8, 20.1, 138.5, 106.5], ["ring", 101.2, 178.1, 181.1, 106.5]]}, {"k": "own", "marks": [["oval", 16, 6, 184, 144, "k"], ["oval", 432, 6, 200, 144, "k"], ["oval", 326, 162, 248, 144, "k"]]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Is 5 even or odd?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 5 dots. Make pairs.",

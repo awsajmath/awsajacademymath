@@ -292,6 +292,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "Does football go past the half line?"},
   "goal": "We decide: more or less than 1/2, and more or less than 1/4.",
   "steps": [
    "1/2 is one side of a line through the center.",
@@ -403,6 +404,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "How many parts does banana have? Is that the most?"},
   "goal": "We find: the fruit that the most children chose.",
   "steps": [
    "The biggest part of the chart shows the most children.",
@@ -536,6 +538,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "The pie has 8 parts. How many parts can be red?"},
   "goal": "We find: one that works.",
   "steps": [
    "The pie has 8 equal parts.",

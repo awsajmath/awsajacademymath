@@ -47,6 +47,7 @@
   "answer": "18 − 6 = 12."
  },
  "pre-1": {
+  "asks": {"n": 2, "0": "How many counters make 1 ten?"},
   "goal": "We find: how many counters?",
   "steps": [
    "Touch each counter once.",
@@ -63,6 +64,7 @@
   "answer": "There are 10 counters."
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "How many are in each group?"},
   "goal": "We find: how many groups, and how many in each.",
   "steps": [
    "Count the groups: 5. There are 5 groups.",
@@ -81,6 +83,7 @@
   "keep": [{"k": "own", "marks": [["t", 60, 138, "1", "b", 30], ["t", 186, 138, "2", "b", 30], ["t", 312, 138, "3", "b", 30], ["t", 438, 138, "4", "b", 30], ["t", 564, 138, "5", "b", 30]], "crop": [0, 0, 624, 160]}, [{"k": "own", "marks": [["ring", 2, 2, 116, 116]]}, {"k": "gk", "p": [["eq", "1 group: {b:4}", 38]]}], [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "{r:5} groups, {b:4} in each", 38]]}], [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "{b:5} equal groups of {b:4}", 38]]}]]
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "3 groups have 5 in each. How do we say it?"},
   "goal": "We find: how many groups, and how many in each.",
   "steps": [
    "Count the plates: 3. There are 3 groups.",
@@ -98,6 +101,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "How many dots are on 1 die?"},
   "goal": "We find: how many groups, and how many in each.",
   "steps": [
    "Count the dice: 2. There are 2 groups.",
@@ -115,6 +119,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Which number is the groups: 3 or 10?"},
   "goal": "We find: how many groups, and how many in each.",
   "steps": [
    "Count the rings: 3. There are 3 groups.",
@@ -132,6 +137,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Which comes first: the groups, or how many in each?"},
   "goal": "We find: how many groups, and how many in each.",
   "steps": [
    "Count the plates: 5. There are 5 groups.",
@@ -149,6 +155,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "What does the first number tell us?"},
   "goal": "We find: how many groups, and how many in each.",
   "steps": [
    "Count the rings: 2. There are 2 groups.",
@@ -196,6 +203,7 @@
   "answer": "The missing numbers are 8 and 10."
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "We have 12 counters. How many rings of 3 can we make?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Count the counters: 12.",
@@ -213,6 +221,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["There are ? equal groups of ?."]}]]], "write": [[{"k": "own", "marks": [["t", 63.9, 44.7, "1", "k", 30], ["t", 126, 44.7, "2", "k", 30], ["t", 188.2, 44.7, "3", "k", 30], ["t", 250.3, 44.7, "4", "k", 30], ["t", 63.9, 99.8, "5", "k", 30], ["t", 126, 99.8, "6", "k", 30], ["t", 188.2, 99.8, "7", "k", 30], ["t", 250.3, 99.8, "8", "k", 30], ["t", 63.9, 156.6, "9", "k", 30], ["t", 126, 156.6, "10", "k", 30], ["t", 188.2, 156.6, "11", "k", 30], ["t", 250.3, 156.6, "12", "k", 30]]}, {"k": "eq", "rows": ["There are ? equal groups of ?."]}], [{"k": "own", "marks": [["ring", 37.0, 16.0, 54, 168, "r"], ["ring", 99.0, 16.0, 54, 168, "r"], ["ring", 161.0, 16.0, 54, 168, "r"], ["ring", 223.0, 16.0, 54, 168, "r"]]}, {"k": "eq", "rows": ["There are ? equal groups of 3."]}], [{"k": "own", "marks": [["ring", 37.0, 16.0, 54, 168, "r"], ["ring", 99.0, 16.0, 54, 168, "r"], ["ring", 161.0, 16.0, 54, 168, "r"], ["ring", 223.0, 16.0, 54, 168, "r"], ["t", 63.9, 71.3, "1", "k", 30], ["t", 126, 71.3, "2", "k", 30], ["t", 188.2, 71.3, "3", "k", 30], ["t", 250.3, 71.3, "4", "k", 30]]}, {"k": "eq", "rows": ["There are ? equal groups of 3."]}], [{"k": "own", "marks": [["ring", 37.0, 16.0, 54, 168, "r"], ["ring", 99.0, 16.0, 54, 168, "r"], ["ring", 161.0, 16.0, 54, 168, "r"], ["ring", 223.0, 16.0, 54, 168, "r"], ["ring", 363.0, 16.0, 116, 168, "b"], ["ring", 487.0, 16.0, 116, 168, "b"]]}, {"k": "eq", "rows": ["There are 4 equal groups of 3.", "There are 2 equal groups of 6."]}]]}
  },
  "pre-0": {
+  "asks": {"n": 4, "3": "Do all the plates have the same number?"},
   "goal": "We decide: are the groups equal?",
   "steps": [
    "The first plate has 3.",
@@ -239,6 +248,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "Does A show 5 groups of 3?"},
   "mid": {"3": ["5", "3"]},
   "goal": "We decide: which picture shows 5 groups of 3?",
   "steps": [
@@ -347,6 +357,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "We need groups of 2. How many counters go on each plate?"},
   "goal": "We find: how to draw 4 equal groups of 2.",
   "steps": [
    "4 groups means 4 plates.",
@@ -385,6 +396,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "We need groups of 4. How many counters go on each plate?"},
   "goal": "We find: how to draw 3 equal groups of 4.",
   "steps": [
    "3 groups means 3 plates.",
@@ -423,6 +435,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "We want 2 groups of 6. What do we draw first?"},
   "goal": "We find: how to draw 2 equal groups of 6.",
   "steps": [
    "2 groups means 2 plates.",
@@ -459,6 +472,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "The last plate has 3. Are the groups equal?"},
   "goal": "We decide: does the picture show 3 equal groups of 4?",
   "steps": [
    "There are 3 plates.",
@@ -491,6 +505,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Does B show 4 groups of 3?"},
   "goal": "We decide: which pictures show 4 equal groups of 3?",
   "steps": [
    "A: 4 groups, 3 in each. Yes.",
@@ -558,6 +573,7 @@
   "fill": ["3", "3", "3", "3", "3"]
  },
  "youdo-7": {
+  "asks": {"n": 3, "2": "Do A and B show the same groups?"},
   "goal": "We find: why Mo is wrong.",
   "steps": [
    "Count the plates. A has 3 plates. B has 5 plates.",
@@ -591,6 +607,7 @@
   "fill": ["5", "3"]
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "How many are in each ring?"},
   "goal": "We find: how many groups, and how many in each.",
   "steps": [
    "Count the rings: 4. There are 4 groups.",
@@ -608,6 +625,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "We pick 5 for each group. What do we draw?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick 3 for the groups. Draw 3 circles.",

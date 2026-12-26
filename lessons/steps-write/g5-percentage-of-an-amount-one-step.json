@@ -331,6 +331,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "What is 80 ÷ 4? Is 25% of 80 equal to 4?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "1% of 600: 600 ÷ 100 = 6. True.",

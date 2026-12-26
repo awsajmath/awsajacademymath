@@ -76,6 +76,7 @@
   "answer": "7 ninths (7/9)"
  },
  "exit-1": {
+  "asks": {"n": 6, "3": "How can 3 children share the 1 date left?"},
   "boxes": ["2", "1", "3"],
   "goal": "We find: how many dates each child gets.",
   "steps": [
@@ -256,6 +257,7 @@
   "answer": "3/8 = 0.375."
  },
  "youdo-6": {
+  "asks": {"n": 6, "2": "We share the whole cakes. How many are left?"},
   "goal": "We find: each child's share of 12 cakes, and the 2 whole numbers around it.",
   "steps": [
    "Read the story two times. Circle 5 and 12.",
@@ -375,6 +377,7 @@
   "fill": ["2", "3", "4", "7", "3", "5"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Is 5 ÷ 3 more or less than 1?"},
   "goal": "We decide: is Amna right?",
   "steps": [
    "In a fraction, the top number is divided by the bottom number.",
@@ -406,6 +409,7 @@
   "fill": ["3", "5"]
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "What does the bottom number tell us?"},
   "goal": "We find: each fraction as a division.",
   "steps": [
    "Write the top number first. It is the number of wholes.",
@@ -467,6 +471,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Is 5⁄8 more or less than 1?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "1/2 = 1 ÷ 2 = 0.5. Same: true.",
@@ -533,6 +538,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "How many cakes give each child exactly 2? Exactly 3?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Pick 5 children.",

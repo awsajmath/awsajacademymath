@@ -65,6 +65,7 @@
   "answer": "The arrows point to 350 and 550."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Count on in 100s from 500. Which numbers do we say?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "From 500 to 1,000 is 500. There are 5 intervals.",
@@ -239,6 +240,7 @@
   "keep": [-1, -1, -1]
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "Which numbers come after 100 when we count in 100s?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "The marks go up in 100s.",
@@ -254,6 +256,7 @@
   "answer": "The missing numbers are 200 and 300."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How many intervals after 0 is B?"},
   "goal": "We find: the number at B.",
   "steps": [
    "Each interval is 250.",
@@ -401,6 +404,7 @@
   "answer": "1,000 ÷ 10 = 100."
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "The short hand is between two numbers. Which hour is it?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40.",
@@ -434,6 +438,7 @@
   "answer": "84 − 37 = 47."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Is the coin more or less than 1 riyal?"},
   "goal": "We find: how much money there is in all.",
   "steps": [
    "The note is 5 riyals.",
@@ -540,6 +545,7 @@
   "answer": "The arrows point to 550, 700 and 950."
  },
  "youdo-12": {
+  "asks": {"n": 4, "1": "We went back 50. How far must we go forward?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Start at 750. Go back 50 to 700.",

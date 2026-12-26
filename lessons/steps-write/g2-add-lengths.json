@@ -58,6 +58,7 @@
   "answer": "1 m = 100 cm."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Which number is greater: 90 or 100? How do you know?"},
   "goal": "We decide: which is longer: 90 cm or 1 m?",
   "steps": [
    "1 m = 100 cm.",
@@ -370,6 +371,7 @@
   "answer": "No. 30 mm = 3 cm, and 3 cm + 6 cm = 9 cm."
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "How many millimeters is 3 cm?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "10 mm = 1 cm.",

@@ -32,6 +32,7 @@
   "answer": "16 − 5 = 11."
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "Which number is at the top of the water?"},
   "goal": "We find: the volume of water.",
   "steps": [
    "Find the top of the water.",
@@ -64,6 +65,7 @@
   "answer": "2 L"
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "How many liters is 1 line worth?"},
   "goal": "We decide: liters or milliliters. Then we find the volume.",
   "steps": [
    "A bucket is big. It holds a lot of water.",
@@ -162,6 +164,7 @@
   "answer": "7 L"
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "Does a bath hold more or less than 1 liter?"},
   "goal": "We decide: which one holds about 1 liter.",
   "steps": [
    "a) A spoon holds much less than 1 liter.",
@@ -240,6 +243,7 @@
   "answer": "The missing number is 8."
  },
  "wedo-2": {
+  "asks": {"n": 5, "2": "Does a can hold more or less than 1 liter?"},
   "goal": "We decide: do we measure a can of juice in liters?",
   "steps": [
    "1 liter is a big bottle of water.",
@@ -256,6 +260,7 @@
   "answer": "False. A can is small. I use milliliters."
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "How much is 1 line? Where is the water?"},
   "goal": "We find: what 1 line is worth, then the volume.",
   "steps": [
    "Find 2 labeled marks: 10 L and 20 L. There are 5 small steps between them.",
@@ -273,6 +278,7 @@
   "answer": "1 line = 2 L. The volume is 14 L."
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "In which glass is the water at the top?"},
   "goal": "We find: the glass that is full.",
   "steps": [
    "Full means the water is at the top.",
@@ -413,6 +419,7 @@
   "fill": ["30"]
  },
  "youdo-7": {
+  "asks": {"n": 5, "2": "How many liters must each line be to reach 10 L?"},
   "goal": "We decide: is Khadija right that each line is worth 1 L?",
   "steps": [
    "There are 5 lines and the top is 10 L.",
@@ -447,6 +454,7 @@
   "fill": ["6"]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which unit measures a lot of water?"},
   "goal": "We decide: liters or milliliters for a bath.",
   "steps": [
    "A bath is big. It holds a lot of water.",

@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 4, "3": "Which shape has 2 long, 2 short sides?"},
   "goal": "We find: the rectangle.",
   "steps": [
    "Look at each shape.",
@@ -17,6 +18,7 @@
   "answer": "The rectangle is in the middle."
  },
  "warm-0": {
+  "asks": {"n": 4, "2": "What numbers come after 6?"},
   "goal": "We find: how many balls?",
   "steps": [
    "Touch each ball once.",
@@ -47,6 +49,7 @@
   "answer": "1 less than 9 is 8."
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "What does the last number tell you?"},
   "goal": "We find: how many apples?",
   "steps": [
    "Touch each apple once.",
@@ -64,6 +67,7 @@
   "answer": "There are 10 apples."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Start at 5. What numbers come next?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -79,6 +83,7 @@
   "answer": "There are 8 counters."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "What numbers come after 6?"},
   "goal": "We find: how many stars?",
   "steps": [
    "Touch each star once.",
@@ -95,6 +100,7 @@
   "answer": "There are 9 stars."
  },
  "ido-2": {
+  "asks": {"n": 2, "0": "How many tens do you see?"},
   "goal": "We find: how many counters?",
   "steps": [
    "Touch each counter and move it.",
@@ -112,6 +118,7 @@
   "answer": "There are 10 counters."
  },
  "wedo-0": {
+  "asks": {"n": 2, "1": "Are there any empty spaces?"},
   "goal": "We find: is the ten frame full? How many?",
   "steps": [
    "Count the red counters: 1, 2, 3, 4, 5, 6, 7.",
@@ -128,6 +135,7 @@
   "answer": "Yes, the ten frame is full. There are 10."
  },
  "wedo-4": {
+  "asks": {"n": 4, "1": "How many spaces are empty?"},
   "goal": "We find: 6 and ? make 10.",
   "steps": [
    "The whole is 10. 6 counters are on the frame.",
@@ -144,6 +152,7 @@
   "answer": "6 and 4 make 10."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "How many spaces are empty?"},
   "goal": "We find: 7 and ? make 10.",
   "steps": [
    "The whole is 10. 7 counters are on the frame.",
@@ -160,6 +169,7 @@
   "answer": "7 and 3 make 10."
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "How many spaces are empty?"},
   "goal": "We find: 1 and ? make 10.",
   "steps": [
    "The whole is 10. 1 counter is on the frame.",
@@ -193,6 +203,7 @@
   "keep": [-1, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "6"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "9"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"], [599, -263, 30, "b"], [739, -263, 30, "b"], [839, -263, 30, "b"], [939, -263, 30, "b"], [1039, -263, 30, "b"]]}, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[1065, -222], [1082, -229], [1089, -246], [1089, -281], [1082, -298], [1065, -304], [812, -304], [796, -298], [789, -281], [789, -246], [796, -229], [812, -222]], "c": "y"}, {"p": [[199, -88], [199, -234]], "c": "k"}, {"p": [[299, -88], [299, -234]], "c": "k"}, {"p": [[399, -88], [399, -234]], "c": "k"}, {"p": [[499, -88], [499, -234]], "c": "k"}, {"p": [[599, -88], [599, -234]], "c": "k"}, {"p": [[739, -88], [739, -234]], "c": "k"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "6"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "9"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"], [599, -263, 30, "b"], [739, -263, 30, "b"], [839, -263, 30, "b"], [939, -263, 30, "b"], [1039, -263, 30, "b"]]}, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[1065, -222], [1082, -229], [1089, -246], [1089, -281], [1082, -298], [1065, -304], [812, -304], [796, -298], [789, -281], [789, -246], [796, -229], [812, -222]], "c": "y"}, {"p": [[199, -88], [199, -234]], "c": "k"}, {"p": [[299, -88], [299, -234]], "c": "k"}, {"p": [[399, -88], [399, -234]], "c": "k"}, {"p": [[499, -88], [499, -234]], "c": "k"}, {"p": [[599, -88], [599, -234]], "c": "k"}, {"p": [[739, -88], [739, -234]], "c": "k"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "6"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "9"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"], [599, -263, 30, "b"], [739, -263, 30, "b"], [839, -263, 30, "b"], [939, -263, 30, "b"], [1039, -263, 30, "b"]]}, {"k": "grid", "x": [0, 1100], "y": [-400, 0], "step": 100, "noax": true, "polys": [{"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[-255, 208], [1355, 208], [1355, -1736], [-255, -1736]], "c": "w"}, {"p": [[1065, -222], [1082, -229], [1089, -246], [1089, -281], [1082, -298], [1065, -304], [812, -304], [796, -298], [789, -281], [789, -246], [796, -229], [812, -222]], "c": "y"}, {"p": [[199, -88], [199, -234]], "c": "k"}, {"p": [[299, -88], [299, -234]], "c": "k"}, {"p": [[399, -88], [399, -234]], "c": "k"}, {"p": [[499, -88], [499, -234]], "c": "k"}, {"p": [[599, -88], [599, -234]], "c": "k"}, {"p": [[739, -88], [739, -234]], "c": "k"}, {"p": [[11, -22], [117, -22], [117, -96], [11, -96]], "c": "r", "t": "6"}, {"p": [[106, -212], [122, -219], [129, -236], [129, -291], [122, -307], [106, -314], [23, -314], [6, -307], [-1, -291], [-1, -236], [6, -219], [23, -212]], "c": "y"}, {"p": [[11, -226], [117, -226], [117, -301], [11, -301]], "c": "b", "t": "9"}], "cir": [[199, -59, 30, "r"], [299, -59, 30, "r"], [399, -59, 30, "r"], [499, -59, 30, "r"], [599, -59, 30, "r"], [739, -59, 30, "r"], [199, -263, 30, "b"], [299, -263, 30, "b"], [399, -263, 30, "b"], [499, -263, 30, "b"], [599, -263, 30, "b"], [739, -263, 30, "b"], [839, -263, 30, "b"], [939, -263, 30, "b"], [1039, -263, 30, "b"]]}]
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "Are there any empty spaces?"},
   "goal": "We decide: does the ten frame show 10.",
   "steps": [
    "Count the red counters: 1, 2.",
@@ -212,6 +223,7 @@
   "keep": [{"k": "own", "marks": [["t", 34, 34, "1", "w", 26], ["t", 94, 34, "2", "w", 26]]}, {"k": "own", "marks": [["t", 34, 34, "1", "w", 26], ["t", 94, 34, "2", "w", 26], ["t", 154, 34, "3", "k", 26], ["t", 214, 34, "4", "k", 26], ["t", 274, 34, "5", "k", 26], ["t", 34, 94, "6", "k", 26], ["t", 94, 94, "7", "k", 26], ["t", 154, 94, "8", "k", 26], ["t", 214, 94, "9", "k", 26], ["t", 274, 94, "10", "k", 26]]}, [{"k": "own", "marks": [["t", 34, 34, "1", "w", 26], ["t", 94, 34, "2", "w", 26], ["t", 154, 34, "3", "k", 26], ["t", 214, 34, "4", "k", 26], ["t", 274, 34, "5", "k", 26], ["t", 34, 94, "6", "k", 26], ["t", 94, 94, "7", "k", 26], ["t", 154, 94, "8", "k", 26], ["t", 214, 94, "9", "k", 26], ["t", 274, 94, "10", "k", 26]], "h": 170}, {"k": "gk", "p": [["t", "0 empty boxes", "k", 28]]}], [{"k": "own", "marks": [["t", 34, 34, "1", "w", 26], ["t", 94, 34, "2", "w", 26], ["t", 154, 34, "3", "k", 26], ["t", 214, 34, "4", "k", 26], ["t", 274, 34, "5", "k", 26], ["t", 34, 94, "6", "k", 26], ["t", 94, 94, "7", "k", 26], ["t", 154, 94, "8", "k", 26], ["t", 214, 94, "9", "k", 26], ["t", 274, 94, "10", "k", 26]], "h": 170}, {"k": "gk", "p": [["opt", [["yes", "now"], ["no", "dim"]]]]}]]
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "Are there any empty spaces?"},
   "goal": "We decide: is the ten frame full? How many.",
   "steps": [
    "Touch each space, 1 at a time.",
@@ -246,6 +258,7 @@
   "answer": "4 and 6 make 10."
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "How many more dots does it need?"},
   "goal": "We decide: is the ten frame full? How many more make 10.",
   "steps": [
    "Touch each space, 1 at a time.",
@@ -280,6 +293,7 @@
   "answer": "5 and 5 make 10."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "How many spaces have no dot?"},
   "goal": "We decide: is the ten frame full.",
   "steps": [
    "Touch each space, 1 at a time.",
@@ -297,6 +311,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Are there any empty spaces?"},
   "goal": "We decide: is the ten frame full.",
   "steps": [
    "Touch each space, 1 at a time.",
@@ -314,6 +329,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "How many spaces have no dot?"},
   "goal": "We decide: is the ten frame full.",
   "steps": [
    "Touch each space, 1 at a time.",
@@ -347,6 +363,7 @@
   "answer": "3 and 7 make 10."
  },
  "youdo-7": {
+  "asks": {"n": 2, "0": "How many tens do you see?"},
   "goal": "We find: how many ones are in 1 ten.",
   "steps": [
    "Draw the rod: a long box split into squares.",
@@ -389,6 +406,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Is 10 tens the same as 1 ten?"},
   "goal": "We decide: is a full ten frame 10 tens?",
   "steps": [
    "Each counter is 1 one.",
@@ -422,6 +440,7 @@
   "fill": ["10"]
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Does B show 10? How do you know?"},
   "goal": "We find: the ten frame that shows 10.",
   "steps": [
    "A ten frame has 10 boxes. 10 fills every box.",
@@ -501,6 +520,7 @@
   }
  },
  "youdo-10": {
+  "asks": {"n": 4, "1": "How many spaces are empty?"},
   "goal": "We find: 3 and ? make 10.",
   "steps": [
    "The whole is 10. 3 counters are on the frame.",
@@ -517,6 +537,7 @@
   "answer": "3 and 7 make 10."
  },
  "youdo-11": {
+  "asks": {"n": 4, "2": "Is 1 ten the same as 1 one?"},
   "goal": "We decide: is a full ten frame 1 one?",
   "steps": [
    "Each counter is 1 one.",
@@ -555,6 +576,7 @@
   "ask": "Count the counters. 8 and 2 make [10]."
  },
  "youdo-13": {
+  "asks": {"n": 4, "2": "How many counters are yellow?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Color 6 counters red.",

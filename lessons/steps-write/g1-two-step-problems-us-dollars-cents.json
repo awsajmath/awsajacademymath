@@ -302,6 +302,7 @@
   "makePics": [-1, -1, -1, {"k": "open", "stops": ["55 dh", "80 dh"], "jumps": []}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1"], {}], ["t", "55 dh → 60 dh", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c10", "c10"], {}], ["t", "55 dh → 80 dh", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c10", "c10"], {}], ["t", "?", "r", 40]]}]
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "How many jumps are there from 13 to 20?"},
   "goal": "We find: 13 + ? = 20",
   "steps": [
    "Start at 13. Count up to 20.",
@@ -316,6 +317,7 @@
   "answer": "13 + 7 = 20."
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "We know the cost. How do we find the change?"},
   "goal": "We find: why Bilal is wrong, and the change.",
   "steps": [
    "Step 1: the cost is 9 + 7 = 16.",
@@ -376,6 +378,7 @@
   "fill": ["QR 4", "4"]
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "Is 75 dh the cost or the change?"},
   "goal": "We decide: is Dhiyab right that the change is 75 dh?",
   "steps": [
    "45 + 30 = 75.",

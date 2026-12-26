@@ -15,6 +15,7 @@
   "answer": "The next number is 2."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "What numbers come after 7?"},
   "goal": "We find: the missing numbers. 0, 1, 2, 3, 4, 5, 6, ?, ?, ?, ?",
   "steps": [
    "The numbers go up 1 each mark.",
@@ -30,6 +31,7 @@
   "answer": "The missing numbers are 7, 8, 9 and 10."
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "What numbers come after 3?"},
   "goal": "We find: the missing numbers. 0, 1, 2, ?, ?, ?, 6",
   "steps": [
    "Each mark is 1 more.",
@@ -46,6 +48,7 @@
   "answer": "The missing numbers are 3, 4 and 5."
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "What are the 3 numbers after 3?"},
   "goal": "We find: the missing numbers. 2, 3, ?, ?, ?, 7, 8",
   "steps": [
    "The line starts at 2, not 0.",
@@ -63,6 +66,7 @@
   "answer": "The missing numbers are 4, 5 and 6."
  },
  "warm-1": {
+  "asks": {"n": 4, "3": "Which shape is round with no corners?"},
   "goal": "We find: the circle.",
   "steps": [
    "Look at each shape.",
@@ -122,6 +126,7 @@
   "answer": "1 more than 6 is 7."
  },
  "wedo-2": {
+  "asks": {"n": 3, "2": "Where do you land?"},
   "goal": "We find: 1 less than 5. Circle it.",
   "steps": [
    "Find 5.",
@@ -136,6 +141,7 @@
   "answer": "1 less than 5 is 4."
  },
  "youdo-9": {
+  "asks": {"n": 4, "3": "Where did the jump land?"},
   "goal": "We find: 1 more than 9. Circle 1 answer.",
   "steps": [
    "Find 9.",
@@ -165,6 +171,7 @@
   "answer": "1 more than 6 is 7."
  },
  "ido-0": {
+  "asks": {"n": 3, "1": "Start at 0. How do you find 6?"},
   "goal": "We find: the number 6 on the line.",
   "steps": [
    "Put your finger on 0.",
@@ -198,6 +205,7 @@
   }
  },
  "ido-2": {
+  "asks": {"n": 4, "3": "Jump to 5. How many jumps now?"},
   "goal": "We find: how many jumps from 8 to 5.",
   "steps": [
    "Start at 8. Do not count 8.",
@@ -235,6 +243,7 @@
   "fill": ["3"]
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "What numbers come after 5?"},
   "goal": "We find: the number 8 on the line.",
   "steps": [
    "0, 1, 2, 3, 4, 5 are counted.",
@@ -270,6 +279,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "What number comes after 4?"},
   "goal": "We decide: does the arrow point to 5?",
   "steps": [
    "Start at 0.",
@@ -306,6 +316,7 @@
   "fill": ["5"]
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "Start at 0. How do you find 2?"},
   "goal": "We find: the number 2 on the line.",
   "steps": [
    "Put your finger on 0.",
@@ -338,6 +349,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "Start at 0. How do you find 7?"},
   "goal": "We find: the number 7 on the line.",
   "steps": [
    "Put your finger on 0.",
@@ -354,6 +366,7 @@
   "keep": [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "pts": [[0, "start", "r"]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"], [6, 7, "7"]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "ring": [7]}]
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "Start at 0. How do you find 4?"},
   "goal": "We find: the number 4 on the line.",
   "steps": [
    "Put your finger on 0.",
@@ -386,6 +399,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "Start at 0. How do you find 9?"},
   "goal": "We find: the number 9 on the line.",
   "steps": [
    "Put your finger on 0.",
@@ -419,6 +433,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Which way do numbers get greater?"},
   "goal": "We find: a number greater than 8.",
   "steps": [
    "Find 8 on the line.",
@@ -450,6 +465,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 5, "4": "Jump to 5. How many jumps now?"},
   "goal": "We find: how many jumps from 1 to 5.",
   "steps": [
    "Start at 1. Do not count 1.",
@@ -489,6 +505,7 @@
   "fill": ["3", "4"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "Which number is most to the right?"},
   "goal": "We find: the greatest number of 4, 9 and 6.",
   "steps": [
    "Find 4, 9 and 6 on the line.",
@@ -520,6 +537,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Jump 3 left from 5. Where now?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Start on 5. Jump right: 6, 7, 8.",
@@ -537,6 +555,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["path", "M320 99Q405.8 -9 491.6 99M491.6 99L475.94 92.39M491.6 99L488.7 82.25", "r"], ["t", 405.8, 25, "3 jumps", "r", 26]]}, {"k": "own", "marks": [["path", "M320 99Q405.8 -9 491.6 99M491.6 99L475.94 92.39M491.6 99L488.7 82.25", "r"], ["t", 405.8, 25, "3 jumps", "r", 26], ["ring", 468.7, 122.7, 46.2, 35.5]]}, {"k": "own", "marks": [["path", "M320 99Q405.8 -9 491.6 99M491.6 99L475.94 92.39M491.6 99L488.7 82.25", "r"], ["t", 405.8, 25, "3 jumps", "r", 26], ["path", "M320 99Q234.2 -9 148.4 99M148.4 99L151.3 82.25M148.4 99L164.06 92.39", "b"], ["t", 234.2, 25, "3 jumps", "b", 26]]}, [{"k": "own", "marks": [["path", "M320 99Q405.8 -9 491.6 99M491.6 99L475.94 92.39M491.6 99L488.7 82.25", "r"], ["t", 405.8, 25, "3 jumps", "r", 26], ["path", "M320 99Q234.2 -9 148.4 99M148.4 99L151.3 82.25M148.4 99L164.06 92.39", "b"], ["t", 234.2, 25, "3 jumps", "b", 26]]}, {"k": "eq", "rows": ["I land on 8.", "I land on 2."]}]]}
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "Jump to 6. How many jumps now?"},
   "goal": "We find: how many jumps from 3 to 6.",
   "steps": [
    "Start at 3. Do not count 3.",
@@ -574,6 +593,7 @@
   "fill": ["3"]
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "Start at 5. What numbers come next?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -589,6 +609,7 @@
   "answer": "There are 9 counters."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "How do you find the missing number?"},
   "goal": "We find: the missing number.",
   "steps": [
    "Say 0, 1, 2.",
@@ -619,6 +640,7 @@
   }
  },
  "youdo-10": {
+  "asks": {"n": 4, "3": "What number comes after 6?"},
   "goal": "We decide: does the arrow point to 7?",
   "steps": [
    "Start at 0.",
@@ -638,6 +660,7 @@
   ]
  },
  "youdo-11": {
+  "asks": {"n": 4, "2": "Which other numbers come before 9?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Find 4 and 9 on the line.",

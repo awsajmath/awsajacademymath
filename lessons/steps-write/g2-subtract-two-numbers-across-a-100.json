@@ -416,6 +416,7 @@
   "fill": ["2"]
  },
  "wedo-1": {
+  "asks": {"n": 5, "2": "Look at 628 − 377. Are there enough ones? Enough tens?"},
   "goal": "We decide: which exchanges does each subtraction need?",
   "steps": [
    "563 − 213: enough ones and enough tens. No exchange.",
@@ -459,6 +460,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 5, "3": "Look at 532 − 247. Are there enough ones? Enough tens?"},
   "goal": "We decide: which exchanges does each subtraction need?",
   "steps": [
    "452 − 124: not enough ones. Exchange a 10. 4 tens are still enough.",

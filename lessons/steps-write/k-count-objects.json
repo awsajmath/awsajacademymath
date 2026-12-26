@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 5, "3": "What number does the last corner get?"},
   "goal": "We find: how many corners a triangle has.",
   "steps": [
    "A corner is where 2 sides meet.",
@@ -16,6 +17,7 @@
   "answer": "A triangle has 3 corners."
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "What number do you say last?"},
   "goal": "We find: how many stars?",
   "steps": [
    "Touch each star once.",
@@ -31,6 +33,7 @@
   "answer": "There are 5 stars."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "What number do you say last?"},
   "goal": "We find: how many dots?",
   "steps": [
    "Touch each dot once.",
@@ -46,6 +49,7 @@
   "answer": "There are 5 dots."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "What number do you say last?"},
   "goal": "We find: how many cubes?",
   "steps": [
    "Touch each cube once.",
@@ -61,6 +65,7 @@
   "answer": "There are 4 cubes."
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "Count on from 5. Where do we stop?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -76,6 +81,7 @@
   "answer": "There are 9 counters."
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "Count on from 6. Where do we stop?"},
   "goal": "We find: how many crayons?",
   "steps": [
    "Touch each crayon once.",
@@ -93,6 +99,7 @@
   "answer": "There are 8 crayons."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "What does the last number tell us?"},
   "goal": "We find: how many balls?",
   "steps": [
    "Touch each ball once.",
@@ -109,6 +116,7 @@
   "answer": "There are 5 balls."
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "What number do you say last?"},
   "goal": "We find: how many bears?",
   "steps": [
    "Touch each bear once.",
@@ -125,6 +133,7 @@
   "answer": "There are 7 bears."
  },
  "youdo-2": {
+  "asks": {"n": 2, "1": "Is the frame full or not full?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -140,6 +149,7 @@
   "answer": "There are 10 counters. The frame is full."
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "What does the last number tell us?"},
   "goal": "We find: how many frogs?",
   "steps": [
    "Touch each frog once.",
@@ -157,6 +167,7 @@
   "answer": "There are 8 frogs."
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Count on from 5. Where do we stop?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -173,6 +184,7 @@
   "answer": "There are 9 counters."
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "What does the last number tell us?"},
   "goal": "We find: how many cubes?",
   "steps": [
    "Start at the first cube. Say 1.",
@@ -189,6 +201,7 @@
   "answer": "The last number I said was 6. There are 6 in total."
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "Count from the right. How many now?"},
   "goal": "We find: how many apples, counted 2 ways?",
   "steps": [
    "Count from the left: 1, 2, 3, 4.",
@@ -205,6 +218,7 @@
   "answer": "There are 4 apples, the same both ways."
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "What number comes after 5?"},
   "goal": "We find: how many cubes?",
   "steps": [
    "1 to 5 are counted.",
@@ -221,6 +235,7 @@
   "answer": "There are 8 cubes."
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "What number comes after 6?"},
   "goal": "We decide: is Dhiyab right that there are 6 apples?",
   "steps": [
    "Dhiyab starts at 0. We start at 1.",
@@ -252,6 +267,7 @@
   "fill": ["7"]
  },
  "wedo-4": {
+  "asks": {"n": 3, "1": "Do we count the cars or the spaces?"},
   "goal": "We decide: is Noor right that there are 10 cars?",
   "steps": [
    "1 space is empty.",
@@ -282,6 +298,7 @@
   "fill": ["9"]
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "What number comes after 6?"},
   "goal": "We find: how many crayons?",
   "steps": [
    "Touch each crayon once.",
@@ -300,6 +317,7 @@
   "keep": [-1, -1, -1, -1]
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "When do we stop drawing counters?"},
   "goal": "We find: how to draw 6 counters.",
   "steps": [
    "Say 1 and draw 1 counter.",
@@ -337,6 +355,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Count group C. Where does it stop?"},
   "mid": {"1": ["6"], "2": ["8"], "3": ["8"]},
   "goal": "We find: the group with 7.",
   "steps": [
@@ -370,6 +389,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Is this frame a ten frame?"},
   "goal": "We decide: is Rami right that there are 10 cars?",
   "steps": [
    "A ten frame has 2 rows of 5. This frame has 2 rows of 4.",
@@ -401,6 +421,7 @@
   "fill": ["8"]
  },
  "warm-3": {
+  "asks": {"n": 6, "1": "What number is 2 tens?"},
   "goal": "We find: 2 tens and 3 ones = ?",
   "steps": [
    "Count the tens in 10s: 10, 20.",
@@ -466,6 +487,7 @@
   "box": ["9"]
  },
  "youdo-7": {
+  "asks": {"n": 3, "1": "Do we count the cars or the spaces?"},
   "goal": "We decide: is Noor right that there are 10 cars?",
   "steps": [
    "3 spaces are empty.",
@@ -485,6 +507,7 @@
   ]
  },
  "youdo-8": {
+  "asks": {"n": 4, "3": "Do both boxes have the same number?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 7 dots in a row.",
@@ -502,6 +525,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["paint", "M23 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M63 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M103 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M143 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M183 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M223 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M263 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"]]}, {"k": "own", "marks": [["paint", "M23 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M63 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M103 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M143 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M183 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M223 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M263 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M469 43a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M525.29 70.11a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M539.19 131.02a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M500.24 179.87a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M437.76 179.87a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M398.81 131.02a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M412.71 70.11a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"]]}, {"k": "own", "marks": [["paint", "M23 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M63 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M103 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M143 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M183 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M223 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M263 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M469 43a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M525.29 70.11a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M539.19 131.02a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M500.24 179.87a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M437.76 179.87a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M398.81 131.02a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M412.71 70.11a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["t", 37, 115, "1", "k", 21], ["t", 77, 115, "2", "k", 21], ["t", 117, 115, "3", "k", 21], ["t", 157, 115, "4", "k", 21], ["t", 197, 115, "5", "k", 21], ["t", 237, 115, "6", "k", 21], ["t", 277, 115, "7", "k", 21], ["t", 483, 43, "1", "k", 21], ["t", 539.3, 70.1, "2", "k", 21], ["t", 553.2, 131, "3", "k", 21], ["t", 514.2, 179.9, "4", "k", 21], ["t", 451.8, 179.9, "5", "k", 21], ["t", 412.8, 131, "6", "k", 21], ["t", 426.7, 70.1, "7", "k", 21]]}, {"k": "own", "marks": [["paint", "M23 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M63 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M103 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M143 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M183 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M223 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M263 115a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M469 43a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M525.29 70.11a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M539.19 131.02a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M500.24 179.87a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M437.76 179.87a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M398.81 131.02a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"], ["paint", "M412.71 70.11a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z", "r"]]}]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "1": "How many spaces are empty?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 8 dots in the frame.",

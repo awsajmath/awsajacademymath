@@ -16,6 +16,7 @@
   "answer": "The missing number is 50."
  },
  "warm-1": {
+  "asks": {"n": 4, "3": "Which shape has no corners?"},
   "goal": "We find: the circle.",
   "steps": [
    "Look at each shape.",
@@ -33,6 +34,7 @@
   "answer": "The circle is the 3rd shape."
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "How do we count on from 5?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -334,6 +336,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Can we start with 7 and subtract 17?"},
   "goal": "We find: all the facts that match.",
   "steps": [
    "10 + 7 = 17 matches. It adds the parts.",
@@ -451,6 +454,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["10 + 6 = ? · ? − 10 = 6"]}]], "write": [{"k": "eq", "rows": ["10 + 6 = ? · ? − 10 = 6"]}, {"k": "eq", "rows": ["10 + 6 = 16 · 16 − 10 = 6"]}, {"k": "eq", "rows": ["10 + 6 = 16 · 16 − 10 = 6"]}, {"k": "eq", "rows": ["10 + 6 = 16 · 16 − 10 = 6"]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "What is 8 take away 5?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Turn the parts around: 3 + 5 = 8.",

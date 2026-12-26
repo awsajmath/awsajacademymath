@@ -178,6 +178,7 @@
   "fill": ["15"]
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "How much of the 24 square cm is the triangle?"},
   "goal": "We decide: is the triangle 24 square cm or 12 square cm?",
   "steps": [
    "The rectangle is 6 × 4 = 24 square cm.",
