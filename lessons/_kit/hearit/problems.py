@@ -21,6 +21,8 @@ Then publish.py --write, and problems_test.js.
 import hashlib, html, json, re, subprocess, sys, tempfile
 from pathlib import Path
 
+from arabic_numbers import num
+
 ROOT = Path(__file__).resolve().parents[3]
 BANK = json.load(open(ROOT / "lessons/_kit/hearit/problems_ar.json", encoding="utf-8"))
 OUT = ROOT / "lessons/player/wordproblems"
@@ -51,13 +53,10 @@ def sentences(say):
     return [x.strip() for x in re.findall(r"[^.؟?!]+[.؟?!]*", say) if x.strip()]
 
 
-ONES = "صفر واحد اثنان ثلاثه اربعه خمسه سته سبعه ثمانيه تسعه عشره".split()
-
-
 def bare(t):
-    """the letters alone, spelled one way, small numbers in words: to compare what was heard with what was meant"""
+    """the letters alone, spelled one way, numbers in words: to compare what was heard with what was meant"""
     t = re.sub("[\u064b-\u0652\u0670\u0640]", "", t)
-    t = re.sub(r"\d+", lambda m: ONES[int(m[0])] if int(m[0]) <= 10 else m[0], t)
+    t = re.sub(r"\d+", lambda m: num(int(m[0])) if len(m[0]) < 6 else m[0], re.sub(r"(\d),(\d)", r"\1\2", t))
     for a, b in (("أإآٱ", "ا"), ("ى", "ي"), ("ة", "ه")):
         t = re.sub(f"[{a}]", b, t)
     return re.sub(r"[^\u0621-\u064a0-9]", "", t)
