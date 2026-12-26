@@ -95,6 +95,10 @@
     // a number that is not in the question (2 lines run together, 15 and 7 as 157): the question's own words instead
     const nums = t => (String(t).replace(/(\d),(?=\d{3})/g, '$1').match(/\d+/g) || []), own = new Set(nums(plain(q.prompt + ' ' + q.cell.replace(/>/g, '> '))));
     if ([...c.querySelectorAll('.ps-r-given')].some(b => nums(b.textContent).some(n => !own.has(n)))) return '';
+    // no box and no choice to mark, or a box that holds 2 answers: the question's own words say it better
+    const box = [...c.querySelectorAll('.jbox')];
+    if (!box.length && !c.querySelector('.ps-ch-on') || box.some(b => / and |[;,] /.test(b.dataset.v || '')) || /(^|\s)\/(\s|$)/.test(c.textContent)) return '';
+    box.forEach(b => { if (b.dataset.v && !b.querySelector('.ps-fr')) b.textContent = b.dataset.v; });   // with its decimal point or comma
     // a box, then a new number sentence: a clear space between them
     c.querySelectorAll('.jbox').forEach(b => { const t = b.nextSibling, n = t && t.nextSibling; if (t && t.nodeType === 3 && !t.data.trim() && n && n.nodeType === 1) t.data = '\u2003 '; });
     c.querySelectorAll('*').forEach(e => { const f = /\b(ps-fr|ps-fn|ps-fd|ps-chs|ps-ch-on|ps-ch)\b/.exec(e.className.baseVal || e.className || ''), box = e.matches('.jbox,.ps-abox'), on = e.matches('.ps-ch-on'); [...e.attributes].forEach(a => { if (!e.closest('svg')) e.removeAttribute(a.name); }); if (f) e.className = f[1] === 'ps-ch' && on ? 'ps-ch-on' : f[1]; else if (box) e.className = 'rt-bx'; });
@@ -106,16 +110,17 @@
   const engine = () => eng || (eng = script('lessons/player/regenbtns.js').then(() => window.AwsajRegen.engine()));
   const words = t => String(t || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').replace(/ circle$/, '').trim();
   const sig = p => plain([p.prompt, p.story, p.frame, p.picture, JSON.stringify(p.answer || p.answerParts || '')].join(' '));
+  const usedBy = q => new Set(S.qs.filter(x => x !== q && S.on.has(x.n) && x.seed === S.seed).flatMap(x => (x.new || []).map(f => f.w)));
   async function made(q, key) {   // "youdo-3": new numbers for that problem of the lesson
     MAT = MAT || await json('lessons/player/regen_matches.json'); if (!q.lid) q.lid = (await lesson(q.slug)).id;
     const [part, n] = String(key || '').split('-'), m = ((MAT.lessons || {})[q.lid] || []).find(x => x[0] === part && +x[1] === +n);
     if (!m) return null;
-    const Rg = await engine(), [, , type, params, , lad] = m, L = lad && Rg.ladder ? Rg.ladder.levels(type, params, lad, MAT.specs || []) : null, out = [], seen = new Set(), was = new Set(S.qs.map(x => words(x.prompt)));
+    const Rg = await engine(), [, , type, params, , lad] = m, L = lad && Rg.ladder ? Rg.ladder.levels(type, params, lad, MAT.specs || []) : null, out = [], seen = new Set(), used = usedBy(q), was = new Set(S.qs.map(x => words(x.prompt)));
     for (let k = 1; k < 30 && out.length < 2; k++) {
       const code = 'v' + (S.seed * 40 + k + q.n), p = L ? Rg.ladder.problem(L.levels[L.at], code) : Rg.generate(type, params, 'same', code), s = sig(p);
-      if (seen.has(s) || /\d/.test(p.prompt) && was.has(words([p.story, p.prompt].join(' ')))) continue; seen.add(s); out.push(p);
+      if (seen.has(s) || k < 20 && used.has(s) || /\d/.test(p.prompt) && was.has(words([p.story, p.prompt].join(' ')))) continue; seen.add(s); out.push(p);
     }
-    return out.length === 2 ? out.map(p => key => window.AwsajRegenView.problemHTML(p, { scale: 1, avail: 300, key, paper: true })) : null;
+    return out.length === 2 ? out.map(p => Object.assign(key => window.AwsajRegenView.problemHTML(p, { scale: 1, avail: 300, key, paper: true }), { w: sig(p) })) : null;
   }
   // a problem in words (and a picture): Mastery Practice, or written for the question. ___ and [[answer]] are its lines
   function written(p) {
@@ -131,8 +136,8 @@
     const [k, i] = String(key || '').split(':'), one = k === 's' ? (M.skill || [])[+i] : k === 't' ? M.types[+i] : null;
     const was = new Set(S.qs.map(x => words(x.prompt))), all = one ? one.own : (M.skill && M.skill.length ? M.skill : M.types).flatMap(t => t.own);
     let own = all.filter(p => !/\d/.test(p.prompt) || !was.has(words(plain(p.prompt)))); if (own.length < 2) own = all; if (own.length < 2) return null;
-    const twin = S.qs.filter(x => S.on.has(x.n) && x.n < q.n && x.slug === q.slug && x.h.new === q.h.new).length;   // 2 questions with the same practice: other problems
-    const at = (S.seed - 1 + twin) * 2 % own.length; return [own[at], own[(at + 1) % own.length]].map(written);
+    const used = usedBy(q), k0 = (S.seed - 1) * 2 % own.length, ring = own.map((_, n) => own[(k0 + n) % own.length]), W = p => words(plain(p.prompt) + (p.art || ''));
+    return ring.filter(p => !used.has(W(p))).concat(ring.filter(p => used.has(W(p)))).slice(0, 2).map(p => Object.assign(written(p), { w: W(p) }));   // not the 2 problems another question on the page has
   }
   async function problems(q) {
     const w = q.h.new, tries = [];
@@ -143,9 +148,10 @@
     for (const f of tries) { try { const r = await f(); if (r) return r; } catch (e) { console.warn(q.n, e); } }
     return [];
   }
+  let order = Promise.resolve();
   async function ready(q) {
     if (!q.asked) q.asked = showMe(q).catch(e => console.warn(q.n, e.message));
-    const news = q.seed === S.seed ? 0 : problems(q).then(r => { q.new = r; q.seed = S.seed; });
+    const news = q.seed === S.seed ? 0 : (order = order.then(() => problems(q)).then(r => { q.new = r; q.seed = S.seed; }));   // one after the other: each one sees what the others have
     await Promise.all([q.asked, news]);
     if (!q.live && !q.steps) q.steps = await stepsOf(q);
   }
@@ -159,7 +165,7 @@
       <div class="rt-t">Let's look again<small>${esc(S.title)}</small>${S.key ? '<em>Answer key</em>' : ''}</div>
       ${Z.map(q => `<section class="rt-b${q.tall ? ' tall' : ''}" data-n="${q.n}"><div class="rt-h"><span>Question ${q.n}: ${esc(q.less)}</span></div>
         <div class="rt-look"><div class="ck"><div class="rt-lab">Look</div><div class="rt-pr${plain(q.ask || q.prompt).length > 120 ? ' sm' : ''}">${q.ask || esc(q.prompt)}</div><div class="rt-fit" data-${q.live ? 'pic' : 'cell'}="${q.n}">${q.live ? '<div class="in">' + q.pic + '</div>' : ''}</div></div><div class="st"><div class="rt-lab">Steps</div><ol class="rt-st">${q.steps.map((s, j) => `<li><i>${j + 1}</i><span>${esc(s)}</span></li>`).join('')}</ol></div></div>
-        <div class="rt-new">${q.new.map(f => `<div class="rt-c rgx"><b>${++n}</b><div class="rt-q"></div><div class="rt-fit" data-fit><div class="in${f.m ? '' : ' rgv'}">${f(S.key)}</div></div></div>`).join('')}</div></section>`).join('')}
+        <div class="rt-new">${q.new.map(f => `<div class="rt-c rgx ms"><b>${++n}</b><div class="rt-q"></div><div class="rt-fit" data-fit><div class="in${f.m ? '' : ' rgv'}">${f(S.key)}</div></div></div>`).join('')}</div></section>`).join('')}
       <div class="rt-ft">Reteach page · © 2027 Cultivating the Digital</div></div></div>`);
     return out.join('');
   }
@@ -219,7 +225,7 @@
     await Promise.all([Promise.all(L.map(ready)), document.fonts.ready]); if (my !== job) return;
     const R = el.querySelector('.rt-r');
     if (L.length) {
-      L.forEach(q => { q.tall = false; }); R.innerHTML = pages(); fit(el);
+      L.forEach(q => { q.tall = false; }); R.innerHTML = pages(); await wait(30); await document.fonts.ready; if (my !== job) return; fit(el);
       L.forEach(q => { q.tall = least(R.querySelector(`.rt-b[data-n="${q.n}"]`)) < 10; }); if (L.some(q => q.tall)) R.innerHTML = pages();
       const np = R.querySelectorAll('.rt-w').length; el.querySelector('[data-np]').textContent = np + (np > 1 ? ' pages' : ' page');
     }
@@ -250,7 +256,7 @@
       B('a').textContent = key ? 'Hide answer' : 'Show answer';
       bd.querySelector('span').textContent = `Question ${t.q.n}: ` + (t.f ? `new problem ${t.i + 1} of ${t.q.new.length}` : 'Show me') + ` · ${k + 1} of ${T.length}`;
       if (!t.f) { if (inn !== t.q.n) { inn = t.q.n; f.src = board(t.q.n); } return; }
-      c.innerHTML = `<div class="rt-c rgx"><b>${t.i + 1}</b><div class="rt-q"></div><div class="rt-fit" data-fit><div class="in${t.f.m ? '' : ' rgv'}">${t.f(key)}</div></div></div>`;
+      c.innerHTML = `<div class="rt-c rgx ms"><b>${t.i + 1}</b><div class="rt-q"></div><div class="rt-fit" data-fit><div class="in${t.f.m ? '' : ' rgv'}">${t.f(key)}</div></div></div>`;
       const z = c.firstElementChild, s = Math.min(M.clientWidth / 440, M.clientHeight / 270); z.style.cssText = `width:${M.clientWidth / s}px;height:${M.clientHeight / s}px;transform:scale(${s})`; fit(c);
     }
     bd.addEventListener('click', e => { const b = e.target.closest('[data-b]'); if (!b) return; const a = b.dataset.b;

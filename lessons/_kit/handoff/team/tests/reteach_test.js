@@ -3,6 +3,7 @@
    node reteach_test.js [port]                     one paper of each kind, and the buttons: tap, key, new problems, on the board
    ALL=1 [PART=1/4] node reteach_test.js [port]    papers that hold every different question once (4 parts side by side)
    PAPERS=quiz-g3-standard/w06.pdf,... SHOTS=dir   only these papers; pictures of their pages
+   WORDS=file                                      writes each question's words and steps there, to read
    For each question: its Show me gave the picture and steps, 2 different new problems, everything inside its box, words big enough.
    Needs a server at the root of the site (python3 -m http.server 8123) and Playwright. */
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path');
@@ -27,7 +28,7 @@ if (process.env.ALL) {
 if (process.env.PART) { const [a, n] = process.env.PART.split('/').map(Number); L = L.filter((_, i) => i % n === a - 1); }
 
 function look() {   // runs in the page
-  const S = window.AwsajReteach, out = { n: S.on.size, bad: [], small: [] };
+  const S = window.AwsajReteach, out = { n: S.on.size, bad: [], small: [], ask: S.qs.map(q => q.n + ' | ' + q.prompt + ' | ' + (q.ask || '').replace(/<[^>]*>/g, '') + ' | ' + (q.steps || []).join(' / ')) };
   const plain = h => { const d = document.createElement('div'); d.innerHTML = h; return d.textContent + (d.querySelector('svg') || {}).outerHTML; };
   for (const q of S.qs) {
     const say = m => out.bad.push(q.n + ': ' + m), B = document.querySelector(`.rt-b[data-n="${q.n}"]`);
@@ -71,6 +72,7 @@ function look() {   // runs in the page
         await p.waitForFunction(() => document.body.dataset.ready, null, { timeout: 60000 });
         const r = await p.evaluate(look);
         qs += r.n; r.bad.forEach(m => bad.push(f + ' ' + m)); r.small.forEach(m => small.push(f + ' ' + m)); errs.forEach(m => bad.push(f + ' error: ' + m));
+        if (process.env.WORDS) fs.appendFileSync(process.env.WORDS, r.ask.map(m => f + ' ' + m + '\n').join(''));
         if (process.env.SHOTS) {
           await p.setViewportSize({ width: 1366, height: 1300 });
           for (const [k, w] of (await p.$$('.rt-w')).entries()) await w.screenshot({ path: path.join(process.env.SHOTS, f.replace(/\W+/g, '-') + '-' + (k + 1) + '.png') });
