@@ -4,6 +4,7 @@
    - the last step's answer is the lesson's own answer,           - nothing is wider or taller than its box,
    - stop() in the middle of a motion leaves the step's end picture.
    Run: node showme_count_test.js [port]    ONLY=tenframe for one tool, or ONLY=tenframe-sumx for one case */
+require('./tools_ready.js');
 const { chromium } = require(process.env.PW || '/opt/node22/lib/node_modules/playwright');
 const PORT = process.argv[2] || '8899', ONLY = process.env.ONLY;
 const PART = (([i, n]) => (x, j) => !n || j % n === +i)((process.env.SHARD || '').split('/'));   // SHARD=0/4 runs the first of 4 parts

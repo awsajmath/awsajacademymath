@@ -3,6 +3,7 @@
 // count the tip bubbles (.wy-coach, .wy-ring) that appeared. The tool's ? help still shows its tips when asked.
 // Spot-check: 2 lessons per grade (PK4-G5) + intervention lessons, on slides and the sheet (PDF) view.
 //   node lessons/_kit/handoff/team/tests/no_tool_tips_test.js PORT
+require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const fs = require('fs'), path = require('path');

@@ -4,6 +4,7 @@
      node lessons/_kit/handoff/team/tests/search_test.js --find           the search alone, no browser
      node lessons/_kit/handoff/team/tests/search_test.js 8741 --tools     writes lessons/_kit/search_tools.json from the player
    The last browser part compares the player's tools with search_tools.json: when it fails, run --tools, then build_search.py. */
+require('./tools_ready.js');
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '../../../../..'), S = require(path.join(ROOT, 'home/search.js'));
 const D = JSON.parse(fs.readFileSync(path.join(ROOT, 'home/search_index.json'), 'utf8'));

@@ -1,6 +1,7 @@
 // The tool check (lessons/_kit/tool_check.js): what counts as "ends on the answer", and that a tool on the off list leaves the
 // lesson everywhere it was offered, and comes back when its row is changed.
 //   node tool_check_test.js        (starts its own small server)
+require('./tools_ready.js');
 const { chromium } = require('playwright'), http = require('http'), fs = require('fs'), path = require('path');
 const KIT = path.resolve(__dirname, '..', '..', '..'), ROOT = path.resolve(KIT, '..', '..'), { judge, judgeRow } = require(path.join(KIT, 'tool_judge.js'));
 let ok = 0, bad = 0; const is = (c, w, x) => { if (c) ok++; else { bad++; console.log('FAIL', w, x === undefined ? '' : JSON.stringify(x)); } };

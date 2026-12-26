@@ -5,6 +5,7 @@
 // 3. Fraction "1 whole" rings: a fully shaded whole has a blue ring; a part-shaded one has none.
 // Run: (cd <repo> && python3 -m http.server 8765 &) ; node lessons/_kit/handoff/team/tests/tools_preload_test.js [--shots]
 // --shots also writes screenshots to lessons/_kit/handoff/team/qa/pl1/.
+require('./tools_ready.js');
 const fs = require('fs'), path = require('path');
 const { chromium } = require('playwright');
 const ROOT = path.resolve(__dirname, '../../../..');              // lessons/

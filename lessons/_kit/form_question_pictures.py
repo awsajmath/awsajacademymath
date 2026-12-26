@@ -3,6 +3,7 @@ Cuts each question out of its page (form_question_pictures.js), closes big empty
 file for pictures that are the same: lessons/tests/form-pictures/img/<hash>.png (in git, not on the site) and pictures.json
 {question id: hash} ({id/0, id/1 ...} when each box has a picture of its own). Run again after papers are built or form-own.json changes.
 Usage: python3 lessons/_kit/form_question_pictures.py PORT   (a server for the repo on that port)
+      python3 lessons/_kit/form_question_pictures.py PORT g3-time domain-g1-md ...   (only these test folders, the others stay)
       python3 lessons/_kit/form_question_pictures.py --from DIR   (screenshots already taken)
 Not form_pictures.py: that one makes the "image" of items.json."""
 import glob, hashlib, io, json, os, subprocess, sys, tempfile
@@ -42,15 +43,35 @@ def tidy(f):
     return os.path.basename(f)[:-4], b.getvalue()
 
 
+def ids(folders=None):
+    """The ids of the questions of these test folders (none = all)."""
+    out, T = set(), os.path.join(K, '..', 'tests')
+
+    def walk(o):
+        if isinstance(o, dict):
+            if o.get('prompt') and o.get('id'): out.add(o['id'])
+            else: [walk(v) for v in o.values()]
+        elif isinstance(o, list): [walk(v) for v in o]
+    for f in glob.glob(os.path.join(T, '*', 'items.json')):
+        if folders is None or os.path.basename(os.path.dirname(f)) in folders:
+            with open(f) as h: walk(json.load(h))
+    return out
+
+
 def main(a):
+    only = a[1:] if a[0] != '--from' else []
     if a[0] == '--from': d = a[1]
     else:
         d = tempfile.mkdtemp()
-        if any([p.wait() for p in [subprocess.Popen(['node', os.path.join(K, 'form_question_pictures.js'), a[0], d, str(i), '4']) for i in range(4)]]): return 1
+        if any([p.wait() for p in [subprocess.Popen(['node', os.path.join(K, 'form_question_pictures.js'), a[0], d, str(i), '4'] + only) for i in range(4)]]): return 1
     with Pool(4) as p: got = p.map(tidy, sorted(glob.glob(os.path.join(d, '*.png'))), chunksize=20)
     os.makedirs(os.path.join(OUT, 'img'), exist_ok=True)
-    for f in glob.glob(os.path.join(OUT, 'img', '*.png')): os.remove(f)
     m, none = {}, 0
+    if only:                                                                # the pictures of the other folders stay
+        now, redo = ids(), ids(only)
+        with open(os.path.join(OUT, 'pictures.json')) as h: m = {k: v for k, v in json.load(h).items() if k.split('/')[0] in now - redo}
+    for f in glob.glob(os.path.join(OUT, 'img', '*.png')):
+        if os.path.basename(f)[:-4] not in m.values(): os.remove(f)
     for i, b in got:
         if b is None: none += 1; continue
         i = i.replace('@', '/'); m[i] = hashlib.sha1(b).hexdigest()[:12]
