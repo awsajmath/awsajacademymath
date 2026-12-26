@@ -115033,5 +115033,215 @@
 ],
 "why": "We need both numbers before we can find the total."
 }
+},
+"d53c86a3eeac": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Count in 2s, 5s and 10s</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Count by 10s. Then count by 100s.</div><div class=\"frame\">340, 350, <span class=\"jbox\" data-an=\"360\"><span class=\"jd\"><span class=\"kd ans\">360</span></span></span> , 370<br>400, 500, <span class=\"jbox\" data-an=\"600\"><span class=\"jd\"><span class=\"kd ans\">600</span></span></span> , 700</div><div class=\"answer\" hidden=\"\">Answer: 360; 600</div></section>",
+"card": "<h4>Teaching point</h4><p>By 10s the tens digit goes up. By 100s the hundreds digit goes up.</p><h4>How to do it</h4><ol><li>Count by 10s: 340, 350, 360, 370.</li><li>Count by 100s: 400, 500, 600, 700.</li><li>Write 360 and 600.</li></ol><h4>ELL access</h4><p>Students say: “10 *more* than 350 / is [360]. | 100 *more* than 500 / is [600].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make 340 with base ten blocks. Put on 1 ten each time.</li><li>Make 400. Put on 1 hundred each time.</li></ol><h5>Visual</h5><ol><li>Look at the tens digit in line 1.</li><li>Look at the hundreds digit in line 2.</li></ol><h5>Teacher words</h5><p>“Which digit changes? Only that digit goes up by 1.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 300, &quot;to&quot;: 400, &quot;step&quot;: 10, &quot;labels&quot;: [300, 340, 370, 400], &quot;jumps&quot;: [[340, 350, &quot;+10&quot;], [350, 360, &quot;+10&quot;], [360, 370, &quot;+10&quot;]]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 100, &quot;labels&quot;: [0, 400, 700, 1000], &quot;jumps&quot;: [[400, 500, &quot;+100&quot;], [500, 600, &quot;+100&quot;], [600, 700, &quot;+100&quot;]]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 360, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div>",
+"l": "g1-count-in-2s-5s-and-10s",
+"q": "youdo-0",
+"write": {
+"answer": "360 and 600.",
+"goal": "We count by 10s and by 100s.",
+"say": [
+"Count by 10s: 340, 350, 360, 370.",
+"Count by 100s: 400, 500, 600, 700.",
+"Write 360 and 600."
+],
+"steps": [
+"Count by 10s: 340, 350, 360, 370.",
+"Count by 100s: 400, 500, 600, 700.",
+"Write 360 and 600."
+],
+"why": "350 + 10 = 360. 500 + 100 = 600."
+}
+},
+"07c96425c3a1": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Count in 2s, 5s and 10s</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Count by 10s. Then count by 100s.</div><div class=\"frame\">620, 630, <span class=\"jbox\" data-an=\"640\"><span class=\"jd\"><span class=\"kd ans\">640</span></span></span> , 650<br>200, 300, <span class=\"jbox\" data-an=\"400\"><span class=\"jd\"><span class=\"kd ans\">400</span></span></span> , 500</div><div class=\"answer\" hidden=\"\">Answer: 640; 400</div></section>",
+"card": "<h4>Teaching point</h4><p>By 10s the tens digit goes up. By 100s the hundreds digit goes up.</p><h4>How to do it</h4><ol><li>Count by 10s: 620, 630, 640, 650.</li><li>Count by 100s: 200, 300, 400, 500.</li><li>Write 640 and 400.</li></ol><h4>ELL access</h4><p>Students say: “10 *more* than 630 / is [640]. | 100 *more* than 300 / is [400].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make 620 with base ten blocks. Put on 1 ten each time.</li><li>Make 200. Put on 1 hundred each time.</li></ol><h5>Visual</h5><ol><li>Look at the tens digit in line 1.</li><li>Look at the hundreds digit in line 2.</li></ol><h5>Teacher words</h5><p>“Which digit changes? Only that digit goes up by 1.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 600, &quot;to&quot;: 700, &quot;step&quot;: 10, &quot;labels&quot;: [600, 620, 650, 700], &quot;jumps&quot;: [[620, 630, &quot;+10&quot;], [630, 640, &quot;+10&quot;], [640, 650, &quot;+10&quot;]]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 100, &quot;labels&quot;: [0, 200, 500, 1000], &quot;jumps&quot;: [[200, 300, &quot;+100&quot;], [300, 400, &quot;+100&quot;], [400, 500, &quot;+100&quot;]]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 640, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div>",
+"l": "g1-count-in-2s-5s-and-10s",
+"q": "youdo-0",
+"write": {
+"answer": "640 and 400.",
+"goal": "We count by 10s and by 100s.",
+"say": [
+"Count by 10s: 620, 630, 640, 650.",
+"Count by 100s: 200, 300, 400, 500.",
+"Write 640 and 400."
+],
+"steps": [
+"Count by 10s: 620, 630, 640, 650.",
+"Count by 100s: 200, 300, 400, 500.",
+"Write 640 and 400."
+],
+"why": "630 + 10 = 640. 300 + 100 = 400."
+}
+},
+"6630039764ab": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Read and write numbers to 1,000 in words, numerals and expanded form</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Write the number: four hundred twenty-six.</div><div class=\"frame\"><span class=\"jbox\" data-an=\"426\"><span class=\"jd\"><span class=\"kd ans\">426</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 426</div></section>",
+"card": "<h4>Teaching point</h4><p>Each word tells one digit: hundreds, tens, ones.</p><h4>How to do it</h4><ol><li>Four hundred: write 4 hundreds.</li><li>Twenty: write 2 tens.</li><li>Six: write 6 ones. The number is 426.</li></ol><h4>ELL access</h4><p>Students say: “4 hundreds, / 2 tens, / 6 ones | is [426].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Take 4 hundreds, 2 tens and 6 ones.</li><li>Put them on a place value mat. Write the digits.</li></ol><h5>Visual</h5><ol><li>Underline each word part.</li><li>Write 400 + 20 + 6.</li></ol><h5>Teacher words</h5><p>“Twenty means 2 tens.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 426, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 426}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 426}]\"></div>",
+"l": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
+"q": "youdo-0",
+"write": {
+"answer": "426.",
+"goal": "We write the number in digits.",
+"say": [
+"Four hundred: write 4 hundreds.",
+"Twenty: write 2 tens.",
+"Six: write 6 ones. The number is 426."
+],
+"steps": [
+"Four hundred: write 4 hundreds.",
+"Twenty: write 2 tens.",
+"Six: write 6 ones. The number is 426."
+],
+"why": "400 + 20 + 6 = 426."
+}
+},
+"2034fc3957be": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Read and write numbers to 1,000 in words, numerals and expanded form</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Write the number: three hundred fifty-eight.</div><div class=\"frame\"><span class=\"jbox\" data-an=\"358\"><span class=\"jd\"><span class=\"kd ans\">358</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 358</div></section>",
+"card": "<h4>Teaching point</h4><p>Each word tells one digit: hundreds, tens, ones.</p><h4>How to do it</h4><ol><li>Three hundred: write 3 hundreds.</li><li>Fifty: write 5 tens.</li><li>Eight: write 8 ones. The number is 358.</li></ol><h4>ELL access</h4><p>Students say: “3 hundreds, / 5 tens, / 8 ones | is [358].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Take 3 hundreds, 5 tens and 8 ones.</li><li>Put them on a place value mat. Write the digits.</li></ol><h5>Visual</h5><ol><li>Underline each word part.</li><li>Write 300 + 50 + 8.</li></ol><h5>Teacher words</h5><p>“Fifty means 5 tens.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 358, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 358}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 358}]\"></div>",
+"l": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
+"q": "youdo-0",
+"write": {
+"answer": "358.",
+"goal": "We write the number in digits.",
+"say": [
+"Three hundred: write 3 hundreds.",
+"Fifty: write 5 tens.",
+"Eight: write 8 ones. The number is 358."
+],
+"steps": [
+"Three hundred: write 3 hundreds.",
+"Fifty: write 5 tens.",
+"Eight: write 8 ones. The number is 358."
+],
+"why": "300 + 50 + 8 = 358."
+}
+},
+"b50a56d95be2": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Subtract two numbers (no exchange)</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Subtract.</div><div class=\"frame\">584 − 260 = <span class=\"jbox\" data-an=\"324\"><span class=\"jd\"><span class=\"kd ans\">324</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 324</div></section>",
+"card": "<h4>Teaching point</h4><p>Subtract hundreds from hundreds, tens from tens, ones from ones.</p><h4>How to do it</h4><ol><li>Ones: 4 − 0 = 4.</li><li>Tens: 8 − 6 = 2.</li><li>Hundreds: 5 − 2 = 3. The answer is 324.</li></ol><h4>ELL access</h4><p>Students say: “584 *subtract* 260 / is [324].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make 584 with base ten blocks.</li><li>Take away 2 hundreds and 6 tens. Count what is left.</li></ol><h5>Visual</h5><ol><li>Write the numbers in columns.</li><li>Start with the ones.</li></ol><h5>Teacher words</h5><p>“Keep the places in line.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 584, &quot;b&quot;: 260, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 584, &quot;b&quot;: 260, &quot;op&quot;: &quot;-&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 584, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div>",
+"l": "g2-subtract-two-numbers-no-exchange",
+"q": "youdo-0",
+"write": {
+"answer": "584 − 260 = 324.",
+"goal": "We find 584 − 260.",
+"say": [
+"Ones: 4 − 0 = 4.",
+"Tens: 8 − 6 = 2.",
+"Hundreds: 5 − 2 = 3. The answer is 324."
+],
+"steps": [
+"Ones: 4 − 0 = 4.",
+"Tens: 8 − 6 = 2.",
+"Hundreds: 5 − 2 = 3. The answer is 324."
+],
+"why": "324 + 260 = 584."
+}
+},
+"2492206eab2f": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Subtract two numbers (no exchange)</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Subtract.</div><div class=\"frame\">675 − 340 = <span class=\"jbox\" data-an=\"335\"><span class=\"jd\"><span class=\"kd ans\">335</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 335</div></section>",
+"card": "<h4>Teaching point</h4><p>Subtract hundreds from hundreds, tens from tens, ones from ones.</p><h4>How to do it</h4><ol><li>Ones: 5 − 0 = 5.</li><li>Tens: 7 − 4 = 3.</li><li>Hundreds: 6 − 3 = 3. The answer is 335.</li></ol><h4>ELL access</h4><p>Students say: “675 *subtract* 340 / is [335].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make 675 with base ten blocks.</li><li>Take away 3 hundreds and 4 tens. Count what is left.</li></ol><h5>Visual</h5><ol><li>Write the numbers in columns.</li><li>Start with the ones.</li></ol><h5>Teacher words</h5><p>“Keep the places in line.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 675, &quot;b&quot;: 340, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 675, &quot;b&quot;: 340, &quot;op&quot;: &quot;-&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 675, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div>",
+"l": "g2-subtract-two-numbers-no-exchange",
+"q": "youdo-0",
+"write": {
+"answer": "675 − 340 = 335.",
+"goal": "We find 675 − 340.",
+"say": [
+"Ones: 5 − 0 = 5.",
+"Tens: 7 − 4 = 3.",
+"Hundreds: 6 − 3 = 3. The answer is 335."
+],
+"steps": [
+"Ones: 5 − 0 = 5.",
+"Tens: 7 − 4 = 3.",
+"Hundreds: 6 − 3 = 3. The answer is 335."
+],
+"why": "335 + 340 = 675."
+}
+},
+"43ad2f983ffd": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Add and subtract within 100 on a number line (jumps of tens and ones)</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Use the number line. Find 30 + 45.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 610 92\" width=\"610\" height=\"92\"><line x1=\"20\" y1=\"40\" x2=\"580\" y2=\"40\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"20.0\" y1=\"28\" x2=\"20.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"20.0\" y=\"82\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">0</text><line x1=\"76.0\" y1=\"28\" x2=\"76.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"132.0\" y1=\"28\" x2=\"132.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"188.0\" y1=\"28\" x2=\"188.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"188.0\" y=\"82\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">30</text><line x1=\"244.0\" y1=\"28\" x2=\"244.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"300.0\" y1=\"28\" x2=\"300.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"300.0\" y=\"82\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">50</text><line x1=\"356.0\" y1=\"28\" x2=\"356.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"412.0\" y1=\"28\" x2=\"412.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"468.0\" y1=\"28\" x2=\"468.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"524.0\" y1=\"28\" x2=\"524.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"580.0\" y1=\"28\" x2=\"580.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"580.0\" y=\"82\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">100</text></svg></div><div class=\"frame\">30 + 45 = <span class=\"jbox\" data-an=\"75\"><span class=\"jd\"><span class=\"kd ans\">75</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 75</div></section>",
+"card": "<h4>Teaching point</h4><p>Start at 30. Jump on by tens, then by ones.</p><h4>How to do it</h4><ol><li>Put a finger on 30.</li><li>Jump 4 tens: 40, 50, 60, 70.</li><li>Jump 5 more: 75.</li></ol><h4>ELL access</h4><p>Students say: “I start at 30. | I jump [40], / then [5]. | I land on [75].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a number line on the floor. Each step is 10.</li><li>Start at 30. Take 4 steps and a half step.</li></ol><h5>Visual</h5><ol><li>Draw the jumps on the line.</li><li>Halfway from 70 to 80 is 75.</li></ol><h5>Teacher words</h5><p>“Each mark is 10. 5 is halfway between two marks.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 30, 50, 100], &quot;jumps&quot;: [[30, 70, &quot;+40&quot;], [70, 75, &quot;+5&quot;]]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 30, &quot;b&quot;: 45, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [30, 45], &quot;answer&quot;: 75}]\"></div>",
+"l": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
+"q": "youdo-0",
+"write": {
+"answer": "30 + 45 = 75.",
+"goal": "We find 30 + 45 on the number line.",
+"say": [
+"Put a finger on 30.",
+"Jump 4 tens: 40, 50, 60, 70.",
+"Jump 5 more: 75."
+],
+"steps": [
+"Put a finger on 30.",
+"Jump 4 tens: 40, 50, 60, 70.",
+"Jump 5 more: 75."
+],
+"why": "30 + 40 = 70, and 5 more is 75."
+}
+},
+"cfe7ac997754": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Add and subtract within 100 on a number line (jumps of tens and ones)</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Use the number line. Find 20 + 45.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 610 92\" width=\"610\" height=\"92\"><line x1=\"20\" y1=\"40\" x2=\"580\" y2=\"40\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"20.0\" y1=\"28\" x2=\"20.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"20.0\" y=\"82\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">0</text><line x1=\"76.0\" y1=\"28\" x2=\"76.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"132.0\" y1=\"28\" x2=\"132.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"132.0\" y=\"82\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">20</text><line x1=\"188.0\" y1=\"28\" x2=\"188.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"244.0\" y1=\"28\" x2=\"244.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"300.0\" y1=\"28\" x2=\"300.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"300.0\" y=\"82\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">50</text><line x1=\"356.0\" y1=\"28\" x2=\"356.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"412.0\" y1=\"28\" x2=\"412.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"468.0\" y1=\"28\" x2=\"468.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"524.0\" y1=\"28\" x2=\"524.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"580.0\" y1=\"28\" x2=\"580.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"580.0\" y=\"82\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">100</text></svg></div><div class=\"frame\">20 + 45 = <span class=\"jbox\" data-an=\"65\"><span class=\"jd\"><span class=\"kd ans\">65</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 65</div></section>",
+"card": "<h4>Teaching point</h4><p>Start at 20. Jump on by tens, then by ones.</p><h4>How to do it</h4><ol><li>Put a finger on 20.</li><li>Jump 4 tens: 30, 40, 50, 60.</li><li>Jump 5 more: 65.</li></ol><h4>ELL access</h4><p>Students say: “I start at 20. | I jump [40], / then [5]. | I land on [65].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a number line on the floor. Each step is 10.</li><li>Start at 20. Take 4 steps and a half step.</li></ol><h5>Visual</h5><ol><li>Draw the jumps on the line.</li><li>Halfway from 60 to 70 is 65.</li></ol><h5>Teacher words</h5><p>“Each mark is 10. 5 is halfway between two marks.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 20, 50, 100], &quot;jumps&quot;: [[20, 60, &quot;+40&quot;], [60, 65, &quot;+5&quot;]]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 20, &quot;b&quot;: 45, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [20, 45], &quot;answer&quot;: 65}]\"></div>",
+"l": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
+"q": "youdo-0",
+"write": {
+"answer": "20 + 45 = 65.",
+"goal": "We find 20 + 45 on the number line.",
+"say": [
+"Put a finger on 20.",
+"Jump 4 tens: 30, 40, 50, 60.",
+"Jump 5 more: 65."
+],
+"steps": [
+"Put a finger on 20.",
+"Jump 4 tens: 30, 40, 50, 60.",
+"Jump 5 more: 65."
+],
+"why": "20 + 40 = 60, and 5 more is 65."
+}
+},
+"3e2936453889": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Draw bar charts</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Draw the bars for Banana and Grape.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 530 222\" width=\"530\" height=\"222\"><line x1=\"60\" y1=\"20\" x2=\"360\" y2=\"20\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"48\" y=\"27\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"end\" fill=\"#222\">6</text><line x1=\"60\" y1=\"48\" x2=\"360\" y2=\"48\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"48\" y=\"55\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"end\" fill=\"#222\">5</text><line x1=\"60\" y1=\"76\" x2=\"360\" y2=\"76\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"48\" y=\"83\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"end\" fill=\"#222\">4</text><line x1=\"60\" y1=\"104\" x2=\"360\" y2=\"104\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"48\" y=\"111\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"end\" fill=\"#222\">3</text><line x1=\"60\" y1=\"132\" x2=\"360\" y2=\"132\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"48\" y=\"139\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"end\" fill=\"#222\">2</text><line x1=\"60\" y1=\"160\" x2=\"360\" y2=\"160\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"48\" y=\"167\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"end\" fill=\"#222\">1</text><line x1=\"60\" y1=\"188\" x2=\"360\" y2=\"188\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"48\" y=\"195\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"end\" fill=\"#222\">0</text><rect x=\"80\" y=\"76\" width=\"50\" height=\"112\" fill=\"#4a90d9\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"60\" y1=\"20\" x2=\"60\" y2=\"188\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"60\" y1=\"188\" x2=\"360\" y2=\"188\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"105\" y=\"214\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">Apple</text><text x=\"395\" y=\"70\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"start\" fill=\"#222\">Apple: 4</text><text x=\"195\" y=\"214\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">Banana</text><text x=\"395\" y=\"106\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"start\" fill=\"#222\">Banana: 3</text><text x=\"285\" y=\"214\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">Grape</text><text x=\"395\" y=\"142\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"start\" fill=\"#222\">Grape: 5</text></svg></div><div class=\"frame\"></div><div class=\"answer\" hidden=\"\">Answer: Banana to 3. Grape to 5.</div></section>",
+"card": "<h4>Teaching point</h4><p>The top of the bar is next to the number.</p><h4>How to do it</h4><ol><li>Read the list. Banana: 3. Grape: 5.</li><li>Draw the bar for Banana up to 3.</li><li>Draw the bar for Grape up to 5.</li></ol><h4>ELL access</h4><p>Students say: “Banana goes up to [3]. | Grape goes up to [5].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 3 cubes and a tower of 5 cubes.</li><li>Stand them on the graph.</li></ol><h5>Visual</h5><ol><li>Find the number on the side. Move your finger across.</li><li>Make each bar as wide as the first bar.</li></ol><h5>Teacher words</h5><p>“Look at the Apple bar. It stops at 4.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barchart&quot;, &quot;cats&quot;: [&quot;Apple&quot;, &quot;Banana&quot;, &quot;Grape&quot;], &quot;vals&quot;: [4, 3, 5], &quot;step&quot;: 1, &quot;max&quot;: 6, &quot;work&quot;: {&quot;do&quot;: &quot;bars&quot;, &quot;bars&quot;: [[&quot;Apple&quot;, [[4, &quot;b&quot;, 0, &quot;4&quot;]]], [&quot;Banana&quot;, [[3, &quot;o&quot;, 1, &quot;3&quot;]]], [&quot;Grape&quot;, [[5, &quot;g&quot;, 2, &quot;5&quot;]]]], &quot;max&quot;: 6, &quot;say&quot;: [&quot;The bar for Apple is there. It stops at {4}.&quot;, &quot;Banana: start at 0. Go up to |3|.&quot;, &quot;Grape: start at 0. Go up to ~5~.&quot;], &quot;eq&quot;: [&quot;Tallest bar:&quot;, &quot;Grape&quot;]}}, {&quot;k&quot;: &quot;tally&quot;, &quot;cats&quot;: [&quot;Apple&quot;, &quot;Banana&quot;, &quot;Grape&quot;], &quot;counts&quot;: [4, 3, 5]}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Number&quot;, &quot;Bar&quot;], &quot;rows&quot;: [&quot;Apple&quot;, &quot;Banana&quot;, &quot;Grape&quot;], &quot;data&quot;: [[&quot;4&quot;, &quot;up to 4&quot;], [&quot;3&quot;, &quot;up to 3&quot;], [&quot;5&quot;, &quot;up to 5&quot;]], &quot;corner&quot;: &quot;Name&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Name&quot;, &quot;Number&quot;, &quot;Bar&quot;], &quot;rows&quot;: [[&quot;Apple&quot;, &quot;4&quot;, &quot;up to 4@0&quot;], [&quot;Banana&quot;, &quot;3&quot;, &quot;up to 3@1&quot;], [&quot;Grape&quot;, &quot;5&quot;, &quot;up to 5@2&quot;]], &quot;hl&quot;: [0, 1, 2], &quot;say&quot;: [&quot;Read the list. Apple is {4}. This bar is there.&quot;, &quot;Banana is |3|. Draw it up to 3.&quot;, &quot;Grape is ~5~. Draw it up to 5.&quot;], &quot;eq&quot;: [&quot;Bars to draw:&quot;, &quot;2&quot;]}}]\"></div>",
+"l": "g2-draw-bar-charts",
+"q": "youdo-0",
+"write": {
+"answer": "Banana: 3. Grape: 5.",
+"goal": "We draw 2 bars.",
+"say": [
+"Read the list. Banana: 3. Grape: 5.",
+"Draw the bar for Banana up to 3.",
+"Draw the bar for Grape up to 5."
+],
+"steps": [
+"Read the list. Banana: 3. Grape: 5.",
+"Draw the bar for Banana up to 3.",
+"Draw the bar for Grape up to 5."
+],
+"why": "Each bar starts at 0 and stops at its number."
+}
+},
+"a97ed71c320a": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Draw bar charts</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Draw the bars for Dog and Bird.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 530 222\" width=\"530\" height=\"222\"><line x1=\"60\" y1=\"20\" x2=\"360\" y2=\"20\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"48\" y=\"27\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"end\" fill=\"#222\">6</text><line x1=\"60\" y1=\"48\" x2=\"360\" y2=\"48\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"48\" y=\"55\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"end\" fill=\"#222\">5</text><line x1=\"60\" y1=\"76\" x2=\"360\" y2=\"76\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"48\" y=\"83\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"end\" fill=\"#222\">4</text><line x1=\"60\" y1=\"104\" x2=\"360\" y2=\"104\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"48\" y=\"111\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"end\" fill=\"#222\">3</text><line x1=\"60\" y1=\"132\" x2=\"360\" y2=\"132\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"48\" y=\"139\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"end\" fill=\"#222\">2</text><line x1=\"60\" y1=\"160\" x2=\"360\" y2=\"160\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"48\" y=\"167\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"end\" fill=\"#222\">1</text><line x1=\"60\" y1=\"188\" x2=\"360\" y2=\"188\" stroke=\"#8a97a8\" stroke-width=\"1.4\"/><text x=\"48\" y=\"195\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"end\" fill=\"#222\">0</text><rect x=\"80\" y=\"48\" width=\"50\" height=\"140\" fill=\"#4a90d9\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"60\" y1=\"20\" x2=\"60\" y2=\"188\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"60\" y1=\"188\" x2=\"360\" y2=\"188\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"105\" y=\"214\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">Cat</text><text x=\"395\" y=\"70\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"start\" fill=\"#222\">Cat: 5</text><text x=\"195\" y=\"214\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">Dog</text><text x=\"395\" y=\"106\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"start\" fill=\"#222\">Dog: 2</text><text x=\"285\" y=\"214\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">Bird</text><text x=\"395\" y=\"142\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"start\" fill=\"#222\">Bird: 6</text></svg></div><div class=\"frame\"></div><div class=\"answer\" hidden=\"\">Answer: Dog to 2. Bird to 6.</div></section>",
+"card": "<h4>Teaching point</h4><p>The top of the bar is next to the number.</p><h4>How to do it</h4><ol><li>Read the list. Dog: 2. Bird: 6.</li><li>Draw the bar for Dog up to 2.</li><li>Draw the bar for Bird up to 6.</li></ol><h4>ELL access</h4><p>Students say: “Dog goes up to [2]. | Bird goes up to [6].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 2 cubes and a tower of 6 cubes.</li><li>Stand them on the graph.</li></ol><h5>Visual</h5><ol><li>Find the number on the side. Move your finger across.</li><li>Make each bar as wide as the first bar.</li></ol><h5>Teacher words</h5><p>“Look at the Cat bar. It stops at 5.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barchart&quot;, &quot;cats&quot;: [&quot;Cat&quot;, &quot;Dog&quot;, &quot;Bird&quot;], &quot;vals&quot;: [5, 2, 6], &quot;step&quot;: 1, &quot;max&quot;: 6, &quot;work&quot;: {&quot;do&quot;: &quot;bars&quot;, &quot;bars&quot;: [[&quot;Cat&quot;, [[5, &quot;b&quot;, 0, &quot;5&quot;]]], [&quot;Dog&quot;, [[2, &quot;o&quot;, 1, &quot;2&quot;]]], [&quot;Bird&quot;, [[6, &quot;g&quot;, 2, &quot;6&quot;]]]], &quot;max&quot;: 6, &quot;say&quot;: [&quot;The bar for Cat is there. It stops at {5}.&quot;, &quot;Dog: start at 0. Go up to |2|.&quot;, &quot;Bird: start at 0. Go up to ~6~.&quot;], &quot;eq&quot;: [&quot;Tallest bar:&quot;, &quot;Bird&quot;]}}, {&quot;k&quot;: &quot;tally&quot;, &quot;cats&quot;: [&quot;Cat&quot;, &quot;Dog&quot;, &quot;Bird&quot;], &quot;counts&quot;: [5, 2, 6]}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Number&quot;, &quot;Bar&quot;], &quot;rows&quot;: [&quot;Cat&quot;, &quot;Dog&quot;, &quot;Bird&quot;], &quot;data&quot;: [[&quot;5&quot;, &quot;up to 5&quot;], [&quot;2&quot;, &quot;up to 2&quot;], [&quot;6&quot;, &quot;up to 6&quot;]], &quot;corner&quot;: &quot;Name&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Name&quot;, &quot;Number&quot;, &quot;Bar&quot;], &quot;rows&quot;: [[&quot;Cat&quot;, &quot;5&quot;, &quot;up to 5@0&quot;], [&quot;Dog&quot;, &quot;2&quot;, &quot;up to 2@1&quot;], [&quot;Bird&quot;, &quot;6&quot;, &quot;up to 6@2&quot;]], &quot;hl&quot;: [0, 1, 2], &quot;say&quot;: [&quot;Read the list. Cat is {5}. This bar is there.&quot;, &quot;Dog is |2|. Draw it up to 2.&quot;, &quot;Bird is ~6~. Draw it up to 6.&quot;], &quot;eq&quot;: [&quot;Bars to draw:&quot;, &quot;2&quot;]}}]\"></div>",
+"l": "g2-draw-bar-charts",
+"q": "youdo-0",
+"write": {
+"answer": "Dog: 2. Bird: 6.",
+"goal": "We draw 2 bars.",
+"say": [
+"Read the list. Dog: 2. Bird: 6.",
+"Draw the bar for Dog up to 2.",
+"Draw the bar for Bird up to 6."
+],
+"steps": [
+"Read the list. Dog: 2. Bird: 6.",
+"Draw the bar for Dog up to 2.",
+"Draw the bar for Bird up to 6."
+],
+"why": "Each bar starts at 0 and stops at its number."
+}
 }
 }

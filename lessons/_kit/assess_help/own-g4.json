@@ -40756,5 +40756,257 @@ null
 ],
 "why": "250 + 15 = 265, so we can divide each part by 5 and add."
 }
+},
+"c9bf1243d29e": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Read and write numbers to 1,000,000</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Write the number: forty-two thousand, three hundred six.</div><div class=\"frame\"><span class=\"jbox\" data-an=\"42,306\"><span class=\"jd\"><span class=\"kd ans\">42,306</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 42,306</div></section>",
+"card": "<h4>Teaching point</h4><p>The word thousand tells you where the comma goes.</p><h4>How to do it</h4><ol><li>Forty-two thousand: write 42, then a comma.</li><li>Three hundred six: write 306.</li><li>There are no tens, so write 0. The number is 42,306.</li></ol><h4>ELL access</h4><p>Students say: “42 *thousand*, / 306 | is [42,306].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put digit cards on a place value mat.</li><li>Put 0 in the tens place.</li></ol><h5>Visual</h5><ol><li>Draw a chart: TTh, Th, H, T, O.</li><li>Write 1 digit in each place.</li></ol><h5>Teacher words</h5><p>“The words do not say any tens. We write 0 there.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 42306, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 42306}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [42000, 300, 6], &quot;answer&quot;: 42306}]\"></div>",
+"l": "g4-read-and-write-numbers-to-1000000",
+"q": "youdo-0",
+"write": {
+"answer": "42,306.",
+"goal": "We write the number in digits.",
+"say": [
+"Forty-two thousand: write 42, then a comma.",
+"Three hundred six: write 306.",
+"There are no tens, so write 0. The number is 42,306."
+],
+"steps": [
+"Forty-two thousand: write 42, then a comma.",
+"Three hundred six: write 306.",
+"There are no tens, so write 0. The number is 42,306."
+],
+"why": "42,000 + 300 + 6 = 42,306."
+}
+},
+"2a84a9ac4ae9": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Read and write numbers to 1,000,000</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Write the number: sixty-one thousand, four hundred five.</div><div class=\"frame\"><span class=\"jbox\" data-an=\"61,405\"><span class=\"jd\"><span class=\"kd ans\">61,405</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 61,405</div></section>",
+"card": "<h4>Teaching point</h4><p>The word thousand tells you where the comma goes.</p><h4>How to do it</h4><ol><li>Sixty-one thousand: write 61, then a comma.</li><li>Four hundred five: write 405.</li><li>There are no tens, so write 0. The number is 61,405.</li></ol><h4>ELL access</h4><p>Students say: “61 *thousand*, / 405 | is [61,405].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put digit cards on a place value mat.</li><li>Put 0 in the tens place.</li></ol><h5>Visual</h5><ol><li>Draw a chart: TTh, Th, H, T, O.</li><li>Write 1 digit in each place.</li></ol><h5>Teacher words</h5><p>“The words do not say any tens. We write 0 there.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 61405, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 61405}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [61000, 400, 5], &quot;answer&quot;: 61405}]\"></div>",
+"l": "g4-read-and-write-numbers-to-1000000",
+"q": "youdo-0",
+"write": {
+"answer": "61,405.",
+"goal": "We write the number in digits.",
+"say": [
+"Sixty-one thousand: write 61, then a comma.",
+"Four hundred five: write 405.",
+"There are no tens, so write 0. The number is 61,405."
+],
+"steps": [
+"Sixty-one thousand: write 61, then a comma.",
+"Four hundred five: write 405.",
+"There are no tens, so write 0. The number is 61,405."
+],
+"why": "61,000 + 400 + 5 = 61,405."
+}
+},
+"16522b0fe8ea": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Subtract whole numbers with more than four digits</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Subtract. Use the columns.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 172\" width=\"270\" height=\"172\"><rect x=\"50\" y=\"6\" width=\"40\" height=\"28\" fill=\"#e3edf8\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"27\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">TTh</text><rect x=\"50\" y=\"34\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"65\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">4</text><rect x=\"50\" y=\"78\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"109\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">1</text><rect x=\"50\" y=\"122\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"90\" y=\"6\" width=\"40\" height=\"28\" fill=\"#e3edf8\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"110.0\" y=\"27\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">Th</text><rect x=\"90\" y=\"34\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"110.0\" y=\"65\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">5</text><rect x=\"90\" y=\"78\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"110.0\" y=\"109\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">2</text><rect x=\"90\" y=\"122\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"130\" y=\"6\" width=\"40\" height=\"28\" fill=\"#e3edf8\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"150.0\" y=\"27\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">H</text><rect x=\"130\" y=\"34\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"150.0\" y=\"65\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">3</text><rect x=\"130\" y=\"78\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"150.0\" y=\"109\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">1</text><rect x=\"130\" y=\"122\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"170\" y=\"6\" width=\"40\" height=\"28\" fill=\"#e3edf8\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"27\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">T</text><rect x=\"170\" y=\"34\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"65\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">8</text><rect x=\"170\" y=\"78\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"109\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">5</text><rect x=\"170\" y=\"122\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"210\" y=\"6\" width=\"40\" height=\"28\" fill=\"#e3edf8\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"230.0\" y=\"27\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">O</text><rect x=\"210\" y=\"34\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"230.0\" y=\"65\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">2</text><rect x=\"210\" y=\"78\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"230.0\" y=\"109\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">7</text><rect x=\"210\" y=\"122\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"28\" y=\"109\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">−</text><line x1=\"44\" y1=\"122\" x2=\"250\" y2=\"122\" stroke=\"#222\" stroke-width=\"3.5\"/></svg></div><div class=\"frame\">45,382 − 12,157 = <span class=\"jbox\" data-an=\"33,225\"><span class=\"jd\"><span class=\"kd ans\">33,225</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 33,225</div></section>",
+"card": "<h4>Teaching point</h4><p>Start with the ones. When there are not enough ones, trade 1 ten for 10 ones.</p><h4>How to do it</h4><ol><li>Ones: 2 − 7. Not enough. Trade 1 ten: 12 − 7 = 5.</li><li>Tens: 7 − 5 = 2. Hundreds: 3 − 1 = 2.</li><li>Thousands: 5 − 2 = 3. Ten thousands: 4 − 1 = 3.</li></ol><h4>ELL access</h4><p>Students say: “Not enough *ones*. / I *trade* 1 ten. | The answer is [33,225].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make 82 with tens and ones.</li><li>Trade 1 ten for 10 ones. Take away 57.</li></ol><h5>Visual</h5><ol><li>Cross out the tens digit. Write 1 less.</li><li>Write the new ones above.</li></ol><h5>Teacher words</h5><p>“Check: 33,225 + 12,157 = 45,382.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 45382, &quot;b&quot;: 12157, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 45382, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 45382, &quot;parts&quot;: [12157, &quot;?&quot;], &quot;answer&quot;: 33225}]\"></div>",
+"l": "g4-subtract-whole-numbers-with-more-than-four-digits",
+"q": "youdo-0",
+"write": {
+"answer": "45,382 − 12,157 = 33,225.",
+"goal": "We find 45,382 − 12,157.",
+"say": [
+"Ones: 2 − 7. Not enough. Trade 1 ten: 12 − 7 = 5.",
+"Tens: 7 − 5 = 2. Hundreds: 3 − 1 = 2.",
+"Thousands: 5 − 2 = 3. Ten thousands: 4 − 1 = 3."
+],
+"steps": [
+"Ones: 2 − 7. Not enough. Trade 1 ten: 12 − 7 = 5.",
+"Tens: 7 − 5 = 2. Hundreds: 3 − 1 = 2.",
+"Thousands: 5 − 2 = 3. Ten thousands: 4 − 1 = 3."
+],
+"why": "33,225 + 12,157 = 45,382."
+}
+},
+"b6e9d6c366dc": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Subtract whole numbers with more than four digits</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Subtract. Use the columns.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 172\" width=\"270\" height=\"172\"><rect x=\"50\" y=\"6\" width=\"40\" height=\"28\" fill=\"#e3edf8\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"27\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">TTh</text><rect x=\"50\" y=\"34\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"65\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">6</text><rect x=\"50\" y=\"78\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"109\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">2</text><rect x=\"50\" y=\"122\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"90\" y=\"6\" width=\"40\" height=\"28\" fill=\"#e3edf8\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"110.0\" y=\"27\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">Th</text><rect x=\"90\" y=\"34\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"110.0\" y=\"65\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">8</text><rect x=\"90\" y=\"78\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"110.0\" y=\"109\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">3</text><rect x=\"90\" y=\"122\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"130\" y=\"6\" width=\"40\" height=\"28\" fill=\"#e3edf8\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"150.0\" y=\"27\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">H</text><rect x=\"130\" y=\"34\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"150.0\" y=\"65\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">4</text><rect x=\"130\" y=\"78\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"150.0\" y=\"109\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">1</text><rect x=\"130\" y=\"122\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"170\" y=\"6\" width=\"40\" height=\"28\" fill=\"#e3edf8\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"27\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">T</text><rect x=\"170\" y=\"34\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"65\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">5</text><rect x=\"170\" y=\"78\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"190.0\" y=\"109\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">2</text><rect x=\"170\" y=\"122\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><rect x=\"210\" y=\"6\" width=\"40\" height=\"28\" fill=\"#e3edf8\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"230.0\" y=\"27\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">O</text><rect x=\"210\" y=\"34\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"230.0\" y=\"65\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">1</text><rect x=\"210\" y=\"78\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"230.0\" y=\"109\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">6</text><rect x=\"210\" y=\"122\" width=\"40\" height=\"44\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"28\" y=\"109\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">−</text><line x1=\"44\" y1=\"122\" x2=\"250\" y2=\"122\" stroke=\"#222\" stroke-width=\"3.5\"/></svg></div><div class=\"frame\">68,451 − 23,126 = <span class=\"jbox\" data-an=\"45,325\"><span class=\"jd\"><span class=\"kd ans\">45,325</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 45,325</div></section>",
+"card": "<h4>Teaching point</h4><p>Start with the ones. When there are not enough ones, trade 1 ten for 10 ones.</p><h4>How to do it</h4><ol><li>Ones: 1 − 6. Not enough. Trade 1 ten: 11 − 6 = 5.</li><li>Tens: 4 − 2 = 2. Hundreds: 4 − 1 = 3.</li><li>Thousands: 8 − 3 = 5. Ten thousands: 6 − 2 = 4.</li></ol><h4>ELL access</h4><p>Students say: “Not enough *ones*. / I *trade* 1 ten. | The answer is [45,325].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make 51 with tens and ones.</li><li>Trade 1 ten for 10 ones. Take away 26.</li></ol><h5>Visual</h5><ol><li>Cross out the tens digit. Write 1 less.</li><li>Write the new ones above.</li></ol><h5>Teacher words</h5><p>“Check: 45,325 + 23,126 = 68,451.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 68451, &quot;b&quot;: 23126, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 68451, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 68451, &quot;parts&quot;: [23126, &quot;?&quot;], &quot;answer&quot;: 45325}]\"></div>",
+"l": "g4-subtract-whole-numbers-with-more-than-four-digits",
+"q": "youdo-0",
+"write": {
+"answer": "68,451 − 23,126 = 45,325.",
+"goal": "We find 68,451 − 23,126.",
+"say": [
+"Ones: 1 − 6. Not enough. Trade 1 ten: 11 − 6 = 5.",
+"Tens: 4 − 2 = 2. Hundreds: 4 − 1 = 3.",
+"Thousands: 8 − 3 = 5. Ten thousands: 6 − 2 = 4."
+],
+"steps": [
+"Ones: 1 − 6. Not enough. Trade 1 ten: 11 − 6 = 5.",
+"Tens: 4 − 2 = 2. Hundreds: 4 − 1 = 3.",
+"Thousands: 8 − 3 = 5. Ten thousands: 6 − 2 = 4."
+],
+"why": "45,325 + 23,126 = 68,451."
+}
+},
+"7de7fdac32b9": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Multiply a 2-digit number by a 2-digit number</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Find 23 × 14.</div><div class=\"frame\">23 × 10 = <span class=\"jbox\" data-an=\"230\"><span class=\"jd\"><span class=\"kd ans\">230</span></span></span> &nbsp; 23 × 4 = <span class=\"jbox\" data-an=\"92\"><span class=\"jd\"><span class=\"kd ans\">92</span></span></span><br>23 × 14 = <span class=\"jbox\" data-an=\"322\"><span class=\"jd\"><span class=\"kd ans\">322</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 230; 92; 322</div></section>",
+"card": "<h4>Teaching point</h4><p>14 is 10 and 4. Multiply by each part. Then add.</p><h4>How to do it</h4><ol><li>23 × 10 = 230.</li><li>23 × 4 = 92.</li><li>Add: 230 + 92 = 322.</li></ol><h4>ELL access</h4><p>Students say: “23 × 10 = [230]. / 23 × 4 = [92]. | *Add* them: [322].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make 1 row of 23 with base ten blocks.</li><li>Make 14 rows: 10 rows, then 4 more. Count the parts.</li></ol><h5>Visual</h5><ol><li>Draw a rectangle. Split it into 2 parts.</li><li>Write the product in each part.</li></ol><h5>Teacher words</h5><p>“We do not stop at the 2 parts. We add them.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;areamodel&quot;, &quot;a&quot;: 23, &quot;b&quot;: 14, &quot;split&quot;: &quot;place&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;x&quot;, &quot;a&quot;: 23, &quot;b&quot;: 14, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [230, 92], &quot;answer&quot;: 322}]\"></div>",
+"l": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
+"q": "youdo-0",
+"write": {
+"answer": "23 × 14 = 322.",
+"goal": "We find 23 × 14.",
+"say": [
+"23 × 10 = 230.",
+"23 × 4 = 92.",
+"Add: 230 + 92 = 322."
+],
+"steps": [
+"23 × 10 = 230.",
+"23 × 4 = 92.",
+"Add: 230 + 92 = 322."
+],
+"why": "230 + 92 = 322."
+}
+},
+"bd16b98ab0ce": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Multiply a 2-digit number by a 2-digit number</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Find 32 × 13.</div><div class=\"frame\">32 × 10 = <span class=\"jbox\" data-an=\"320\"><span class=\"jd\"><span class=\"kd ans\">320</span></span></span> &nbsp; 32 × 3 = <span class=\"jbox\" data-an=\"96\"><span class=\"jd\"><span class=\"kd ans\">96</span></span></span><br>32 × 13 = <span class=\"jbox\" data-an=\"416\"><span class=\"jd\"><span class=\"kd ans\">416</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 320; 96; 416</div></section>",
+"card": "<h4>Teaching point</h4><p>13 is 10 and 3. Multiply by each part. Then add.</p><h4>How to do it</h4><ol><li>32 × 10 = 320.</li><li>32 × 3 = 96.</li><li>Add: 320 + 96 = 416.</li></ol><h4>ELL access</h4><p>Students say: “32 × 10 = [320]. / 32 × 3 = [96]. | *Add* them: [416].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make 1 row of 32 with base ten blocks.</li><li>Make 13 rows: 10 rows, then 3 more. Count the parts.</li></ol><h5>Visual</h5><ol><li>Draw a rectangle. Split it into 2 parts.</li><li>Write the product in each part.</li></ol><h5>Teacher words</h5><p>“We do not stop at the 2 parts. We add them.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;areamodel&quot;, &quot;a&quot;: 32, &quot;b&quot;: 13, &quot;split&quot;: &quot;place&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;x&quot;, &quot;a&quot;: 32, &quot;b&quot;: 13, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [320, 96], &quot;answer&quot;: 416}]\"></div>",
+"l": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
+"q": "youdo-0",
+"write": {
+"answer": "32 × 13 = 416.",
+"goal": "We find 32 × 13.",
+"say": [
+"32 × 10 = 320.",
+"32 × 3 = 96.",
+"Add: 320 + 96 = 416."
+],
+"steps": [
+"32 × 10 = 320.",
+"32 × 3 = 96.",
+"Add: 320 + 96 = 416."
+],
+"why": "320 + 96 = 416."
+}
+},
+"c758017f8d81": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Add two mixed numbers</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Add.</div><div class=\"frame\">2 1/5 + 1 3/5 = <span class=\"jbox\" data-an=\"3 4/5\"><span class=\"jd\"><span class=\"kd ans\">3 4/5</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 3 4/5</div></section>",
+"card": "<h4>Teaching point</h4><p>Add the wholes. Then add the parts.</p><h4>How to do it</h4><ol><li>Wholes: 2 + 1 = 3.</li><li>Parts: <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">5</span></span> + <span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">5</span></span> = <span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">5</span></span>.</li><li>Together: 3 <span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">5</span></span>.</li></ol><h4>ELL access</h4><p>Students say: “[3] *wholes* | and [4] *parts* of 5.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make 2 <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">5</span></span> and 1 <span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">5</span></span> with fraction tiles.</li><li>Put the wholes together. Put the parts together.</li></ol><h5>Visual</h5><ol><li>Circle the whole numbers.</li><li>The bottom number stays the same.</li></ol><h5>Teacher words</h5><p>“The parts are all the same size: <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">5</span></span>.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 3, &quot;num&quot;: 4, &quot;den&quot;: 5}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 2, &quot;to&quot;: 4, &quot;den&quot;: 5, &quot;labels&quot;: &quot;ends&quot;, &quot;jumps&quot;: [[&quot;2 1/5&quot;, &quot;3 1/5&quot;, &quot;+1&quot;], [&quot;3 1/5&quot;, &quot;3 4/5&quot;, &quot;+3/5&quot;]]}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 4}]\"></div>",
+"l": "g4-add-two-mixed-numbers",
+"q": "youdo-0",
+"write": {
+"answer": "2 1/5 + 1 3/5 = 3 4/5.",
+"goal": "We add 2 mixed numbers.",
+"say": [
+"Wholes: 2 + 1 = 3.",
+"Parts: 1/5 + 3/5 = 4/5.",
+"Together: 3 4/5."
+],
+"steps": [
+"Wholes: 2 + 1 = 3.",
+"Parts: 1/5 + 3/5 = 4/5.",
+"Together: 3 4/5."
+],
+"why": "1 parts and 3 parts are 4 parts of 5."
+}
+},
+"cb3504febcb7": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Add two mixed numbers</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Add.</div><div class=\"frame\">3 2/7 + 2 3/7 = <span class=\"jbox\" data-an=\"5 5/7\"><span class=\"jd\"><span class=\"kd ans\">5 5/7</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 5 5/7</div></section>",
+"card": "<h4>Teaching point</h4><p>Add the wholes. Then add the parts.</p><h4>How to do it</h4><ol><li>Wholes: 3 + 2 = 5.</li><li>Parts: <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">7</span></span> + <span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">7</span></span> = <span class=\"sfrac\"><span class=\"fn\">5</span><span class=\"fd\">7</span></span>.</li><li>Together: 5 <span class=\"sfrac\"><span class=\"fn\">5</span><span class=\"fd\">7</span></span>.</li></ol><h4>ELL access</h4><p>Students say: “[5] *wholes* | and [5] *parts* of 7.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make 3 <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">7</span></span> and 2 <span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">7</span></span> with fraction tiles.</li><li>Put the wholes together. Put the parts together.</li></ol><h5>Visual</h5><ol><li>Circle the whole numbers.</li><li>The bottom number stays the same.</li></ol><h5>Teacher words</h5><p>“The parts are all the same size: <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">7</span></span>.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 5, &quot;num&quot;: 5, &quot;den&quot;: 7}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 3, &quot;to&quot;: 6, &quot;den&quot;: 7, &quot;labels&quot;: &quot;ends&quot;, &quot;jumps&quot;: [[&quot;3 2/7&quot;, &quot;5 2/7&quot;, &quot;+2&quot;], [&quot;5 2/7&quot;, &quot;5 5/7&quot;, &quot;+3/7&quot;]]}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 7, &quot;shaded&quot;: 5}]\"></div>",
+"l": "g4-add-two-mixed-numbers",
+"q": "youdo-0",
+"write": {
+"answer": "3 2/7 + 2 3/7 = 5 5/7.",
+"goal": "We add 2 mixed numbers.",
+"say": [
+"Wholes: 3 + 2 = 5.",
+"Parts: 2/7 + 3/7 = 5/7.",
+"Together: 5 5/7."
+],
+"steps": [
+"Wholes: 3 + 2 = 5.",
+"Parts: 2/7 + 3/7 = 5/7.",
+"Together: 5 5/7."
+],
+"why": "2 parts and 3 parts are 5 parts of 7."
+}
+},
+"8733f9630194": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Add fractions within 1</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Sara walks <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">8</span></span> km. Then Sara walks <span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">8</span></span> km. How far does Sara walk in all?</div><div class=\"frame\">2/8 + 3/8 = <span class=\"jbox\" data-an=\"5/8\"><span class=\"jd\"><span class=\"kd ans\">5/8</span></span></span> km</div><div class=\"answer\" hidden=\"\">Answer: 5/8</div></section>",
+"card": "<h4>Teaching point</h4><p>The parts are the same size. Add the top numbers. Keep the bottom number.</p><h4>How to do it</h4><ol><li>In all means add.</li><li>2 parts + 3 parts = 5 parts.</li><li><span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">8</span></span> + <span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">8</span></span> = <span class=\"sfrac\"><span class=\"fn\">5</span><span class=\"fd\">8</span></span>.</li></ol><h4>ELL access</h4><p>Students say: “2 parts and 3 parts / is [5] *parts*. | Each part is 1/8.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 2 tiles of <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">8</span></span> in a row.</li><li>Put on 3 more. Count: 5.</li></ol><h5>Visual</h5><ol><li>Draw a bar with 8 equal parts.</li><li>Color 2. Then color 3 more.</li></ol><h5>Teacher words</h5><p>“We do not add 8 and 8. The size of the parts is the same.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 8, &quot;shaded&quot;: 5}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;den&quot;: 8, &quot;labels&quot;: &quot;ends&quot;, &quot;jumps&quot;: [[0, &quot;2/8&quot;, &quot;+2/8&quot;], [&quot;2/8&quot;, &quot;5/8&quot;, &quot;+3/8&quot;]]}, {&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 8], &quot;shade&quot;: {&quot;8&quot;: 5}}]\"></div>",
+"l": "g4-add-fractions-within-1",
+"q": "youdo-0",
+"write": {
+"answer": "2/8 + 3/8 = 5/8.",
+"goal": "We add 2/8 and 3/8.",
+"say": [
+"In all means add.",
+"2 parts + 3 parts = 5 parts.",
+"2/8 + 3/8 = 5/8."
+],
+"steps": [
+"In all means add.",
+"2 parts + 3 parts = 5 parts.",
+"2/8 + 3/8 = 5/8."
+],
+"why": "2 + 3 = 5 parts of the same size."
+}
+},
+"051b5f659a5d": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Add fractions within 1</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Omar eats <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">6</span></span> of a pizza. Huda eats <span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">6</span></span> of the same pizza. How much do they eat in all?</div><div class=\"frame\">1/6 + 4/6 = <span class=\"jbox\" data-an=\"5/6\"><span class=\"jd\"><span class=\"kd ans\">5/6</span></span></span> of the pizza</div><div class=\"answer\" hidden=\"\">Answer: 5/6</div></section>",
+"card": "<h4>Teaching point</h4><p>The parts are the same size. Add the top numbers. Keep the bottom number.</p><h4>How to do it</h4><ol><li>In all means add.</li><li>1 parts + 4 parts = 5 parts.</li><li><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">6</span></span> + <span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">6</span></span> = <span class=\"sfrac\"><span class=\"fn\">5</span><span class=\"fd\">6</span></span>.</li></ol><h4>ELL access</h4><p>Students say: “1 parts and 4 parts / is [5] *parts*. | Each part is 1/6.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 1 tiles of <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">6</span></span> in a row.</li><li>Put on 4 more. Count: 5.</li></ol><h5>Visual</h5><ol><li>Draw a bar with 6 equal parts.</li><li>Color 1. Then color 4 more.</li></ol><h5>Teacher words</h5><p>“We do not add 6 and 6. The size of the parts is the same.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 6, &quot;shaded&quot;: 5}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;den&quot;: 6, &quot;labels&quot;: &quot;ends&quot;, &quot;jumps&quot;: [[0, &quot;1/6&quot;, &quot;+1/6&quot;], [&quot;1/6&quot;, &quot;5/6&quot;, &quot;+4/6&quot;]]}, {&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 6], &quot;shade&quot;: {&quot;6&quot;: 5}}]\"></div>",
+"l": "g4-add-fractions-within-1",
+"q": "youdo-0",
+"write": {
+"answer": "1/6 + 4/6 = 5/6.",
+"goal": "We add 1/6 and 4/6.",
+"say": [
+"In all means add.",
+"1 parts + 4 parts = 5 parts.",
+"1/6 + 4/6 = 5/6."
+],
+"steps": [
+"In all means add.",
+"1 parts + 4 parts = 5 parts.",
+"1/6 + 4/6 = 5/6."
+],
+"why": "1 + 4 = 5 parts of the same size."
+}
+},
+"3992e3cf0643": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Multiply a non-unit fraction by an integer</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Each child drinks <span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">4</span></span> cup of milk. How much milk do 4 children drink?</div><div class=\"frame\">4 × 3/4 = <span class=\"jbox\" data-an=\"3\"><span class=\"jd\"><span class=\"kd ans\">3</span></span></span> cups</div><div class=\"answer\" hidden=\"\">Answer: 3</div></section>",
+"card": "<h4>Teaching point</h4><p>4 groups of <span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">4</span></span>. Multiply the top number: 4 × 3.</p><h4>How to do it</h4><ol><li>4 children with <span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">4</span></span> each: 4 × <span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">4</span></span>.</li><li>4 × 3 = 12, so it is <span class=\"sfrac\"><span class=\"fn\">12</span><span class=\"fd\">4</span></span>.</li><li><span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">4</span></span> is 1 whole. 12 ÷ 4 = 3.</li></ol><h4>ELL access</h4><p>Students say: “4 *groups* of 3/4 / is 12/4. | 12/4 is [3] *wholes*.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make <span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">4</span></span> with fraction tiles. Do it 4 times.</li><li>Put 4 tiles together for each whole. Count the wholes.</li></ol><h5>Visual</h5><ol><li>Draw 4 bars. Shade <span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">4</span></span> of each.</li><li>Move the shaded parts to fill whole bars.</li></ol><h5>Teacher words</h5><p>“4 parts of <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">4</span></span> make 1 whole.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 4, &quot;den&quot;: 4, &quot;labels&quot;: [0, 1, 2, 3, 4], &quot;jumps&quot;: [[0.0, 0.75, &quot;&quot;], [0.75, 1.5, &quot;&quot;], [1.5, 2.25, &quot;&quot;], [2.25, 3.0, &quot;&quot;]]}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 3, &quot;bars&quot;: 1}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 3, &quot;total&quot;: 12}]\"></div>",
+"l": "g4-multiply-a-non-unit-fraction-by-an-integer",
+"q": "youdo-0",
+"write": {
+"answer": "4 × 3/4 = 12/4 = 3.",
+"goal": "We find 4 × 3/4.",
+"say": [
+"4 children with 3/4 each: 4 × 3/4.",
+"4 × 3 = 12, so it is 12/4.",
+"4/4 is 1 whole. 12 ÷ 4 = 3."
+],
+"steps": [
+"4 children with 3/4 each: 4 × 3/4.",
+"4 × 3 = 12, so it is 12/4.",
+"4/4 is 1 whole. 12 ÷ 4 = 3."
+],
+"why": "12 parts of 1/4 make 3 wholes."
+}
+},
+"18024092f1d0": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Multiply a non-unit fraction by an integer</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">One bag holds <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">3</span></span> kg of rice. How much rice do 6 bags hold?</div><div class=\"frame\">6 × 2/3 = <span class=\"jbox\" data-an=\"4\"><span class=\"jd\"><span class=\"kd ans\">4</span></span></span> kg</div><div class=\"answer\" hidden=\"\">Answer: 4</div></section>",
+"card": "<h4>Teaching point</h4><p>6 groups of <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">3</span></span>. Multiply the top number: 6 × 2.</p><h4>How to do it</h4><ol><li>6 bags with <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">3</span></span> each: 6 × <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">3</span></span>.</li><li>6 × 2 = 12, so it is <span class=\"sfrac\"><span class=\"fn\">12</span><span class=\"fd\">3</span></span>.</li><li><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">3</span></span> is 1 whole. 12 ÷ 3 = 4.</li></ol><h4>ELL access</h4><p>Students say: “6 *groups* of 2/3 / is 12/3. | 12/3 is [4] *wholes*.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">3</span></span> with fraction tiles. Do it 6 times.</li><li>Put 3 tiles together for each whole. Count the wholes.</li></ol><h5>Visual</h5><ol><li>Draw 6 bars. Shade <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">3</span></span> of each.</li><li>Move the shaded parts to fill whole bars.</li></ol><h5>Teacher words</h5><p>“3 parts of <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">3</span></span> make 1 whole.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 5, &quot;den&quot;: 3, &quot;labels&quot;: [0, 1, 2, 3, 4, 5], &quot;jumps&quot;: [[0, &quot;2/3&quot;, &quot;&quot;], [&quot;2/3&quot;, &quot;1 1/3&quot;, &quot;&quot;], [&quot;1 1/3&quot;, 2, &quot;&quot;], [2, &quot;2 2/3&quot;, &quot;&quot;], [&quot;2 2/3&quot;, &quot;3 1/3&quot;, &quot;&quot;], [&quot;3 1/3&quot;, 4, &quot;&quot;]]}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 2, &quot;bars&quot;: 1}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 6, &quot;each&quot;: 2, &quot;total&quot;: 12}]\"></div>",
+"l": "g4-multiply-a-non-unit-fraction-by-an-integer",
+"q": "youdo-0",
+"write": {
+"answer": "6 × 2/3 = 12/3 = 4.",
+"goal": "We find 6 × 2/3.",
+"say": [
+"6 bags with 2/3 each: 6 × 2/3.",
+"6 × 2 = 12, so it is 12/3.",
+"3/3 is 1 whole. 12 ÷ 3 = 4."
+],
+"steps": [
+"6 bags with 2/3 each: 6 × 2/3.",
+"6 × 2 = 12, so it is 12/3.",
+"3/3 is 1 whole. 12 ÷ 3 = 4."
+],
+"why": "12 parts of 1/3 make 4 wholes."
+}
 }
 }
