@@ -391,7 +391,7 @@
    "Start on 9."
   ],
   "answer": "Start on 9 · Start on 7. 8 and 10 also work.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Start on ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Start on ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["Start on ?."]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M548.8 115Q463 -69 377.2 115M377.2 115L376.12 98.03M377.2 115L390.89 104.92", "r"], ["path", "M434.4 115Q405.8 51 377.2 115M377.2 115L380.64 98.35M377.2 115L393.07 108.9", "b"], ["ring", 525.8, 138, 46, 36, "r"], ["ring", 411.4, 138, 46, 36, "b"]]}, {"k": "eq", "rows": ["Start on 9.", "Start on 7."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Start on ?."]}]]], "write": [[{"k": "own", "marks": [["ring", 353.3, 138.5, 46.2, 35.5]]}, {"k": "eq", "rows": ["Start on ?."]}], [{"k": "own", "marks": [["ring", 411.9, 138.5, 46.2, 35.5], ["ring", 468.7, 138.5, 46.2, 35.5], ["ring", 525.5, 138.5, 46.2, 35.5], ["ring", 582.3, 138.5, 46.2, 35.5]]}, {"k": "eq", "rows": ["Start on ?."]}], [{"k": "own", "marks": [["path", "M548.8 115Q463 -69 377.2 115M377.2 115L376.12 98.03M377.2 115L390.89 104.92", "r"], ["ring", 525.8, 138, 46, 36, "r"]]}, {"k": "eq", "rows": ["Start on ?."]}], [{"k": "own", "marks": [["path", "M548.8 115Q463 -69 377.2 115M377.2 115L376.12 98.03M377.2 115L390.89 104.92", "r"], ["path", "M434.4 115Q405.8 51 377.2 115M377.2 115L380.64 98.35M377.2 115L393.07 108.9", "b"], ["ring", 525.8, 138, 46, 36, "r"], ["ring", 411.4, 138, 46, 36, "b"]]}, {"k": "eq", "rows": ["Start on 9.", "Start on 7."]}]]}
  },
  "youdo-9": {
   "goal": "We find: the missing numbers from 10 back to 0.",

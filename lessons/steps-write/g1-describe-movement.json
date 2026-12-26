@@ -447,7 +447,7 @@
    "2 squares right, then 1 square up"
   ],
   "answer": "2 squares right, then 1 square up · 1 square up, then 2 squares right. Longer ways also work. Check each move on the grid.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 squares right, then ? square ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2 squares right, then ? square ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M239 263L357 263L357 219M367 233L357 219L347 233", "r"], ["path", "M209 233L209 189L325 189M311 179L325 189L311 199", "b"]]}, {"k": "eq", "rows": ["2 squares right, then 1 square up", "1 square up, then 2 squares right"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 squares right, then ? square ?"]}]]], "write": [[{"k": "own", "marks": [["path", "M239 263H345", "r"]]}, {"k": "eq", "rows": ["2 squares right, then ? square ?"]}], [{"k": "own", "marks": [["path", "M239 263L357 263L357 219M367 233L357 219L347 233", "r"]]}, {"k": "eq", "rows": ["2 squares right, then ? square ?"]}], [{"k": "own", "marks": [["path", "M239 263L357 263L357 219M367 233L357 219L347 233", "r"], ["ring", 330.2, 159.4, 56.8, 56.8]]}, {"k": "eq", "rows": ["2 squares right, then ? square ?"]}], [{"k": "own", "marks": [["path", "M239 263L357 263L357 219M367 233L357 219L347 233", "r"], ["path", "M209 233L209 189L325 189M311 179L325 189L311 199", "b"]]}, {"k": "eq", "rows": ["2 squares right, then 1 square up", "1 square up, then 2 squares right"]}]]}
  },
  "youdo-10": {
   "goal": "We find: an answer that works.",
@@ -463,6 +463,6 @@
    "There are 4 dots."
   ],
   "answer": "4 dots: 1 left, 1 right, 1 up, 1 down.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M199 193a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "b"], ["paint", "M415 193a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "b"], ["paint", "M307 85a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "b"], ["paint", "M307 301a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "b"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["paint", "M199 193a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "b"]]}, {"k": "own", "marks": [["paint", "M199 193a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "b"], ["paint", "M415 193a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "b"]]}, {"k": "own", "marks": [["paint", "M199 193a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "b"], ["paint", "M415 193a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "b"], ["paint", "M307 85a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "b"], ["paint", "M307 301a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "b"]]}, {"k": "own", "marks": [["paint", "M199 193a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "b"], ["paint", "M415 193a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "b"], ["paint", "M307 85a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "b"], ["paint", "M307 301a13 13 0 1 0 26 0a13 13 0 1 0 -26 0z", "b"]]}]}
  }
 }
