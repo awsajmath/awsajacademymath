@@ -111,9 +111,9 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
   await p.reload(); await p.waitForSelector('[data-mt-group]'); await p.waitForTimeout(600);
   ok(await p.locator(card + '[data-mt-open-band]').count() === 1 && await p.locator(`[data-mt-group="${F}"][data-mt-folded]`).count() === 1, 'fold and pin are saved on this device');
   await p.click('[data-mt-open-all]'); await p.waitForTimeout(200);
-  // How this works: the grouping guidance
+  // How grouping works: the grouping guidance
   await p.click(card + ' [data-mt-how]'); await p.waitForSelector('[data-mt-dialog="guide"]');
-  ok(/Make 1 to 3 groups/.test(await p.locator('[data-mt-dialog="guide"]').innerText()) && /generally best/i.test(await p.locator('[data-mt-dialog="guide"]').innerText()), 'How this works opens the grouping guidance');
+  ok(/Make 1 to 3 groups/.test(await p.locator('[data-mt-dialog="guide"]').innerText()) && /generally best/i.test(await p.locator('[data-mt-dialog="guide"]').innerText()), 'How grouping works opens the grouping guidance');
   await p.keyboard.press('Escape'); await p.waitForTimeout(150);
   ok(await p.locator('[data-mt-dialog]').count() === 0 && await p.locator('[data-mt-page]').count() === 1, 'Escape closes the guidance and stays on the page');
   // the intervention group follows the Grade 3 calendar

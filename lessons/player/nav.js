@@ -948,7 +948,7 @@ ${body || '<p class="none">No teacher wording for this part yet.</p>'}`;
   window.addEventListener('keydown', e => {
     const t = e.target; if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
     if ($('fbm') && $('fbm').classList.contains('open')) return;
-    if (POP) return;                                 // home/printpop.js has the Escape key
+    if (POP || document.querySelector('.ah')) return;   // home/printpop.js has the Escape key; Help (home/help.js) is over the page
     if (e.key === 'Escape' && (tocBox.classList.contains('open') || printBox.classList.contains('open'))) { e.stopImmediatePropagation(); e.preventDefault(); closeAll(); return; }
     if (e.ctrlKey || e.metaKey || e.altKey) return;
     if (e.key === 'c' || e.key === 'C') { e.preventDefault(); e.stopImmediatePropagation(); toggle('toc'); }
