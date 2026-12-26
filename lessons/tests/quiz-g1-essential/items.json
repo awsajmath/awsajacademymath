@@ -786,27 +786,28 @@
        "review_of": {
         "week": 1,
         "gap": 2,
-        "lesson": "G1_Recognise_tens_and_ones"
+        "lesson": "G1_Numbers_to_20"
        },
        "ccss": [
         "1.NBT.B.2"
        ],
-       "prompt": "Count the straws.",
-       "form_prompt": "Count the straws. The number is ___ .",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Count the tens and the ones.",
+       "form_prompt": "Count the tens and the ones. 10 + (a) ___ = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "94",
+       "answer": "5; 15",
        "accept": [
-        "94"
+        "5; 15",
+        "5, 15"
        ],
-       "paper_answer": "9 tens 4 ones",
-       "answer_full": "9 tens 4 ones · 94",
+       "paper_answer": "10 + 5 = 15",
+       "answer_full": "10 + 5 = 15",
        "points": 1,
-       "help": "Count the straws. What is the number?",
-       "read_aloud": "Count the straws. What is the number?",
+       "help": "Count the tens and the ones. What numbers are missing in the number sentence?",
+       "read_aloud": "Count the tens and the ones. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "The number is ___ .",
+       "answer_line": "10 + ___ = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -815,13 +816,13 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "G1_Recognise_tens_and_ones",
-        "title": "Recognize tens and ones",
-        "url": "/lessons/g1-recognise-tens-and-ones/",
-        "slug": "g1-recognise-tens-and-ones",
+        "id": "G1_Numbers_to_20",
+        "title": "Numbers to 20",
+        "url": "/lessons/g1-numbers-to-20/",
+        "slug": "g1-numbers-to-20",
         "week": "W01",
         "problem": "You Do 6",
-        "helper": "bundles"
+        "helper": "nc"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1159,8 +1160,8 @@
        {
         "level": "WARN",
         "where": "quiz-g1-essential W05 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -1170,7 +1171,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 4
      },
      "items": [
       {
@@ -1276,9 +1277,9 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 4,
-        "gap": 1,
-        "lesson": "G1_Count_in_2s_5s_and_10s"
+        "week": 3,
+        "gap": 2,
+        "lesson": "G1_10s_on_the_number_line_to_100"
        },
        "ccss": [
         "1.NBT.A.1"
@@ -1312,13 +1313,13 @@
         "url": "/lessons/g1-10s-on-the-number-line-to-100/",
         "slug": "g1-10s-on-the-number-line-to-100",
         "week": "W03",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 5",
         "helper": "NL"
        },
        "how": "numbers changed",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
-        "70": "60"
+        "90": "60"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1332,50 +1333,55 @@
        "review_of": {
         "week": 1,
         "gap": 4,
-        "lesson": "G1_Recognise_tens_and_ones"
+        "lesson": "G1_Numbers_to_20"
        },
        "ccss": [
         "1.NBT.B.2"
        ],
-       "prompt": "Count the straws.",
-       "form_prompt": "Count the straws. The number is ___ .",
+       "prompt": "Circle all the ways to show 14.",
+       "form_prompt": "Circle all the ways to show 14.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "94",
-       "accept": [
-        "94"
+       "kind": "choice",
+       "choices": [
+        "41",
+        "fourteen",
+        "10 + 4",
+        "1 ten and 4 ones"
        ],
-       "paper_answer": "9 tens 4 ones",
-       "answer_full": "9 tens 4 ones · 94",
+       "answer": "fourteen; 10 + 4; 1 ten and 4 ones",
+       "accept": [
+        "fourteen",
+        "10 + 4",
+        "1 ten and 4 ones"
+       ],
+       "paper_answer": "1 ten and 4 ones, fourteen, 10 + 4",
+       "answer_full": "1 ten and 4 ones, fourteen, 10 + 4",
        "points": 1,
-       "help": "Count the straws. What is the number?",
-       "read_aloud": "Count the straws. What is the number?",
+       "help": "Circle all the ways to show 14. Is it 41, fourteen, 10 + 4 or 1 ten and 4 ones?",
+       "read_aloud": "Circle all the ways to show 14. Is it 41, fourteen, 10 + 4 or 1 ten and 4 ones?",
        "model_boxes": false,
-       "answer_line": "The number is ___ .",
+       "answer_line": "41 fourteen 10 + 4 1 ten and 4 ones",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g1-essential/w05.html",
-        "cell": "youdo-3"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G1_Recognise_tens_and_ones",
-        "title": "Recognize tens and ones",
-        "url": "/lessons/g1-recognise-tens-and-ones/",
-        "slug": "g1-recognise-tens-and-ones",
+        "id": "G1_Numbers_to_20",
+        "title": "Numbers to 20",
+        "url": "/lessons/g1-numbers-to-20/",
+        "slug": "g1-numbers-to-20",
         "week": "W01",
-        "problem": "You Do 6",
-        "helper": "bundles"
+        "problem": "You Do 7",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       }
      ],
      "topic": "Number bonds to 10; make 10 to add"
@@ -1391,7 +1397,7 @@
      "html": "quiz-g1-essential/w06.html",
      "key_html": "quiz-g1-essential/w06-key.html",
      "pages": 3,
-     "minutes": 8,
+     "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -1419,20 +1425,8 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 9,
+      "warn": 6,
       "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g1-essential W06",
-        "rule": "review",
-        "msg": "only 1 review question(s)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g1-essential W06",
-        "rule": "count",
-        "msg": "5 questions (aim 7)"
-       },
        {
         "level": "WARN",
         "where": "quiz-g1-essential W06 1",
@@ -1466,12 +1460,6 @@
        {
         "level": "WARN",
         "where": "quiz-g1-essential W06 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g1-essential W06 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -1641,41 +1629,41 @@
         "1.NBT.C.4",
         "1.NBT.C.6"
        ],
-       "prompt": "Use base 10. Add the tens.",
-       "form_prompt": "Use base 10. Add the tens. 24 + 20 = (a) ___ 57 + 20 = (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Circle True or False. 47 + 10 = 37 + 20",
+       "form_prompt": "True or False? 47 + 10 = 37 + 20. Type True or False. (a) ___ 47 + 10 = (b) ___ 37 + 20 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "44; 77",
+       "answer": "True; 57; 57",
        "accept": [
-        "44; 77",
-        "44;77",
-        "44, 77"
+        "True; 57; 57",
+        "True;57;57",
+        "True, 57, 57",
+        "true; 57; 57",
+        "true;57;57",
+        "true, 57, 57"
        ],
-       "paper_answer": "44 · 77",
-       "answer_full": "44 · 77",
+       "paper_answer": "True: both are 57",
+       "answer_full": "True: both are 57",
        "points": 1,
-       "help": "Use base 10. Add the tens. What is 24 plus 20? What is 57 minus 20?",
-       "read_aloud": "Use base 10. Add the tens. What is 24 plus 20? What is 57 minus 20?",
+       "help": "Circle True or False. 47 + 10 = 37 + 20 Is it False or True?",
+       "read_aloud": "Circle True or False. 47 + 10 = 37 + 20 Is it False or True?",
        "model_boxes": false,
-       "answer_line": "24 + 20 = ___ 57 + 20 = ___",
+       "answer_line": "False True 47 + 10 = ___ 37 + 20 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g1-essential/w06.html",
-        "cell": "youdo-3"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G1_Add_and_subtract_10s",
         "title": "Add and subtract 10s",
         "url": "/lessons/g1-add-and-subtract-10s/",
         "slug": "g1-add-and-subtract-10s",
         "week": "W06",
-        "problem": "Exit ticket 1",
-        "helper": "to_chart"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -1688,9 +1676,9 @@
        "n": 5,
        "section": "review",
        "review_of": {
-        "week": 4,
-        "gap": 2,
-        "lesson": "G1_Count_in_2s_5s_and_10s"
+        "week": 3,
+        "gap": 3,
+        "lesson": "G1_10s_on_the_number_line_to_100"
        },
        "ccss": [
         "1.NBT.A.1"
@@ -1700,12 +1688,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "60",
+       "answer": "40",
        "accept": [
-        "60"
+        "40"
        ],
-       "paper_answer": "60",
-       "answer_full": "60",
+       "paper_answer": "40",
+       "answer_full": "40",
        "points": 1,
        "help": "Write the number the arrow points to.",
        "read_aloud": "Write the number the arrow points to.",
@@ -1724,13 +1712,66 @@
         "url": "/lessons/g1-10s-on-the-number-line-to-100/",
         "slug": "g1-10s-on-the-number-line-to-100",
         "week": "W03",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 7",
         "helper": "NL"
        },
        "how": "numbers changed",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "70": "60"
+        "50": "40"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g1-essential-w06-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 5,
+        "gap": 1,
+        "lesson": "G1_Bonds_to_10"
+       },
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "prompt": "Complete the number bonds.",
+       "form_prompt": "Complete the number bonds. 5 + (a) ___ = 10 4 + (b) ___ = 10 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 6",
+       "accept": [
+        "5; 6",
+        "5, 6"
+       ],
+       "paper_answer": "5, 6",
+       "answer_full": "5, 6",
+       "points": 1,
+       "help": "Complete the number bonds. What number is missing in 5 plus box equals 10? What number is missing in 4 plus box equals 10?",
+       "read_aloud": "Complete the number bonds. What number is missing in 5 plus box equals 10? What number is missing in 4 plus box equals 10?",
+       "model_boxes": false,
+       "answer_line": "5 + ___ = 10 4 + ___ = 10",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G1_Bonds_to_10",
+        "title": "Bonds to 10",
+        "url": "/lessons/g1-bonds-to-10/",
+        "slug": "g1-bonds-to-10",
+        "week": "W05",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "3": "4",
+        "7": "6"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2033,7 +2074,7 @@
      "key": "quiz-g1-essential/w08-key.pdf",
      "html": "quiz-g1-essential/w08.html",
      "key_html": "quiz-g1-essential/w08-key.html",
-     "pages": 1,
+     "pages": 2,
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
@@ -2093,7 +2134,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 4
      },
      "items": [
       {
@@ -2200,45 +2241,42 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 4,
-        "gap": 4,
-        "lesson": "G1_Count_in_2s_5s_and_10s"
+        "week": 3,
+        "gap": 5,
+        "lesson": "G1_Compare_numbers"
        },
        "ccss": [
-        "1.NBT.A.1"
+        "1.NBT.B.3"
        ],
-       "prompt": "Count the counters in 2s.",
-       "form_prompt": "Count the counters in 2s. Type the 5 answers in order, with a ; between them.",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 19 (a) ___ 90 8 tens (b) ___ 9 ones 30 ones (c) ___ 3 tens Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; 8; 10; 12; 14",
+       "answer": "<; >; =",
        "accept": [
-        "6; 8; 10; 12; 14",
-        "6, 8, 10, 12, 14"
+        "<; >; =",
+        "<, >, ="
        ],
-       "paper_answer": "6, 8, 10, 12, 14",
-       "answer_full": "6, 8, 10, 12, 14",
+       "paper_answer": "30",
+       "answer_full": "19 < 90 · 80 > 9 · 30 = 30",
        "points": 1,
-       "help": "Count the counters in 2s.",
-       "read_aloud": "Count the counters in 2s.",
+       "help": "Write <, > or =. Which sign goes between 19 and 90: greater than, less than or equal to?",
+       "read_aloud": "Write <, > or =. Which sign goes between 19 and 90: greater than, less than or equal to?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "19 ___ 90 8 tens ___ 9 ones 30 ones ___ 3 tens",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g1-essential/w08.html",
-        "cell": "youdo-2"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G1_Count_in_2s_5s_and_10s",
-        "title": "Count in 2s, 5s and 10s",
-        "url": "/lessons/g1-count-in-2s-5s-and-10s/",
-        "slug": "g1-count-in-2s-5s-and-10s",
-        "week": "W04",
-        "problem": "You Do 1",
-        "helper": "groups"
+        "id": "G1_Compare_numbers",
+        "title": "Compare numbers",
+        "url": "/lessons/g1-compare-numbers/",
+        "slug": "g1-compare-numbers",
+        "week": "W03",
+        "problem": "You Do 6",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -3036,7 +3074,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 8,
       "findings": [
        {
         "level": "WARN",
@@ -3067,6 +3105,12 @@
         "where": "quiz-g1-essential W12 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-essential W12 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -3178,7 +3222,7 @@
         "helper": "rect_parts"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3190,29 +3234,29 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 10,
-        "gap": 2,
-        "lesson": "G1_Compose_and_recompose_shapes"
+        "week": 9,
+        "gap": 3,
+        "lesson": "G1_Sort_2D_shapes"
        },
        "ccss": [
-        "1.G.A.2"
+        "1.G.A.1"
        ],
-       "prompt": "Draw a line on the dashed lines. Show 2 half circles.",
-       "form_prompt": "Draw a line on the dashed lines. Show 2 half circles. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "prompt": "Draw 2 different shapes with 4 sides.",
+       "form_prompt": "Draw 2 different shapes with 4 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "1",
        "accept": [
         "1"
        ],
-       "paper_answer": "1 line across the middle",
-       "answer_full": "1 line across the middle (or 1 line from top to bottom): 2 half circles.",
+       "paper_answer": "e.g. a square and a rectangle",
+       "answer_full": "e.g. a square and a rectangle (each has 4 vertices)",
        "points": 1,
-       "help": "Draw a line on the dashed lines. Show 2 half circles.",
-       "read_aloud": "Draw a line on the dashed lines. Show 2 half circles.",
+       "help": "Draw 2 different shapes with 4 sides.",
+       "read_aloud": "Draw 2 different shapes with 4 sides.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "They have ___ vertices.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -3221,13 +3265,13 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G1_Compose_and_recompose_shapes",
-        "title": "Compose and recompose shapes",
-        "url": "/lessons/g1-compose-and-recompose-shapes/",
-        "slug": "g1-compose-and-recompose-shapes",
-        "week": "W10",
+        "id": "G1_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/g1-sort-2d-shapes/",
+        "slug": "g1-sort-2d-shapes",
+        "week": "W09",
         "problem": "You Do 6",
-        "helper": "tiles"
+        "helper": "paper"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -3668,7 +3712,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 8,
       "findings": [
        {
         "level": "WARN",
@@ -3696,6 +3740,12 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g1-essential W14 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g1-essential W14 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -3714,7 +3764,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 1
      },
      "items": [
       {
@@ -3758,7 +3808,7 @@
         "helper": "labeled"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3822,29 +3872,29 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 10,
-        "gap": 4,
-        "lesson": "G1_Compose_and_recompose_shapes"
+        "week": 9,
+        "gap": 5,
+        "lesson": "G1_Count_faces_on_3D_shapes"
        },
        "ccss": [
-        "1.G.A.2"
+        "1.G.A.1"
        ],
-       "prompt": "Draw a line on the dashed lines. Show 2 half circles.",
-       "form_prompt": "Draw a line on the dashed lines. Show 2 half circles. How many do you draw? Type the number.",
+       "prompt": "How many faces?",
+       "form_prompt": "How many faces? ___ faces",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "4",
        "accept": [
-        "1"
+        "4"
        ],
-       "paper_answer": "1 line across the middle",
-       "answer_full": "1 line across the middle (or 1 line from top to bottom): 2 half circles.",
+       "paper_answer": "A triangular pyramid has 4 faces",
+       "answer_full": "A triangular pyramid has 4 faces.",
        "points": 1,
-       "help": "Draw a line on the dashed lines. Show 2 half circles.",
-       "read_aloud": "Draw a line on the dashed lines. Show 2 half circles.",
+       "help": "How many faces?",
+       "read_aloud": "How many faces?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ faces",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -3853,13 +3903,13 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G1_Compose_and_recompose_shapes",
-        "title": "Compose and recompose shapes",
-        "url": "/lessons/g1-compose-and-recompose-shapes/",
-        "slug": "g1-compose-and-recompose-shapes",
-        "week": "W10",
-        "problem": "You Do 6",
-        "helper": "tiles"
+        "id": "G1_Count_faces_on_3D_shapes",
+        "title": "Count faces on 3D shapes",
+        "url": "/lessons/g1-count-faces-on-3d-shapes/",
+        "slug": "g1-count-faces-on-3d-shapes",
+        "week": "W09",
+        "problem": "You Do 3",
+        "helper": "mh"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -3877,12 +3927,12 @@
      "week": 15,
      "unit_week": 1,
      "block": "Measurement & Data",
-     "subtitle": "Measurement and data",
+     "subtitle": "Measurement",
      "paper": "quiz-g1-essential/w15.pdf",
      "key": "quiz-g1-essential/w15-key.pdf",
      "html": "quiz-g1-essential/w15.html",
      "key_html": "quiz-g1-essential/w15-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
@@ -3936,7 +3986,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 0
      },
      "items": [
       {
@@ -3999,22 +4049,22 @@
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "Circle the shapes with 1 equal part shaded.",
-       "form_prompt": "Circle the shapes with 1 equal part shaded. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "1 part is shaded. How many equal parts are there?",
+       "form_prompt": "1 part is shaded. How many equal parts are there? ___ parts",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3"
        ],
-       "paper_answer": "A and C",
-       "answer_full": "A and C. B has 1 part shaded, but the parts are not equal.",
+       "paper_answer": "3 equal parts",
+       "answer_full": "3 equal parts",
        "points": 1,
-       "help": "Circle the shapes with 1 equal part shaded.",
-       "read_aloud": "Circle the shapes with 1 equal part shaded.",
+       "help": "1 part is shaded. How many equal parts are there? What number is missing in 1 box?",
+       "read_aloud": "1 part is shaded. How many equal parts are there? What number is missing in 1 box?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ parts",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4028,11 +4078,11 @@
         "url": "/lessons/g1-unit-fractions/",
         "slug": "g1-unit-fractions",
         "week": "W14",
-        "problem": "You Do 4",
-        "helper": "labeled"
+        "problem": "Exit ticket 1",
+        "helper": "circle_parts"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4919,22 +4969,24 @@
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "Circle the shapes with 1 equal part shaded.",
-       "form_prompt": "Circle the shapes with 1 equal part shaded. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Count the equal parts. How many are shaded?",
+       "form_prompt": "Count the equal parts: (a) ___ parts How many are shaded? (b) ___ shaded Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "2; 1",
        "accept": [
-        "1"
+        "2; 1",
+        "2;1",
+        "2, 1"
        ],
-       "paper_answer": "A and C",
-       "answer_full": "A and C. B has 1 part shaded, but the parts are not equal.",
+       "paper_answer": "2 equal parts. 1 part shaded.",
+       "answer_full": "2 equal parts. 1 part shaded.",
        "points": 1,
-       "help": "Circle the shapes with 1 equal part shaded.",
-       "read_aloud": "Circle the shapes with 1 equal part shaded.",
+       "help": "Count the equal parts. How many are shaded? How many parts? How many shaded?",
+       "read_aloud": "Count the equal parts. How many are shaded? How many parts? How many shaded?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ parts ___ shaded",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4948,11 +5000,11 @@
         "url": "/lessons/g1-unit-fractions/",
         "slug": "g1-unit-fractions",
         "week": "W14",
-        "problem": "You Do 4",
-        "helper": "labeled"
+        "problem": "You Do 1",
+        "helper": "kite2"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5990,17 +6042,11 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 3,
+      "warn": 2,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g1-essential W23 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g1-essential W23 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -6012,7 +6058,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -6220,43 +6266,49 @@
        "review_of": {
         "week": 22,
         "gap": 1,
-        "lesson": "G1_Subtract_across_10"
+        "lesson": "G1_Find_the_missing_number_within_20"
        },
        "ccss": [
-        "1.OA.C.6"
+        "1.OA.D.8"
        ],
-       "prompt": "Eman sees 15 birds. Some fly away. Now there are 7. How many fly away?",
-       "form_prompt": "Eman sees 15 birds. Some fly away. Now there are 7. How many fly away? 15 − ___ = 7",
+       "prompt": "Find the missing number.",
+       "form_prompt": "Find the missing number. ___ − 4 = 7",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "11",
        "accept": [
-        "8"
+        "11"
        ],
-       "paper_answer": "8",
-       "answer_full": "8",
+       "paper_answer": "11",
+       "answer_full": "11 (11 − 4 = 7)",
        "points": 1,
-       "help": "Eman sees 15 birds. Some fly away. Now there are 7. How many fly away? What number is missing in 15 minus box equals 7?",
-       "read_aloud": "Eman sees 15 birds. Some fly away. Now there are 7. How many fly away? What number is missing in 15 minus box equals 7?",
+       "help": "Find the missing number. What number is missing in box minus 4 equals 7?",
+       "read_aloud": "Find the missing number. What number is missing in box minus 4 equals 7?",
        "model_boxes": false,
-       "answer_line": "15 − ___ = 7",
+       "answer_line": "___ − 4 = 7",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g1-essential/w23.html",
+        "cell": "youdo-4"
+       },
        "source_lesson": {
-        "id": "G1_Subtract_across_10",
-        "title": "Subtract across 10",
-        "url": "/lessons/g1-subtract-across-10/",
-        "slug": "g1-subtract-across-10",
+        "id": "G1_Find_the_missing_number_within_20",
+        "title": "Find the missing number within 20",
+        "url": "/lessons/g1-find-the-missing-number-within-20/",
+        "slug": "g1-find-the-missing-number-within-20",
         "week": "W22",
-        "problem": "You Do 6",
+        "problem": "Exit ticket 2",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "6": "4",
+        "10": "7"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."

@@ -979,42 +979,38 @@
        "review_of": {
         "week": 2,
         "gap": 2,
-        "lesson": "G3_Add_two_4digit_numbers_one_exchange"
+        "lesson": "G3_Add_two_4digit_numbers_more_than_one_exchange"
        },
        "ccss": [
         "3.NBT.A.2"
        ],
-       "prompt": "True or false? Circle one.",
-       "form_prompt": "True or false? 509 + 416 = 925",
+       "prompt": "Work out.",
+       "form_prompt": "Work out. 658 + 247 = ___",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "True",
-        "False"
-       ],
-       "answer": "True",
+       "kind": "number",
+       "choices": [],
+       "answer": "905",
        "accept": [
-        "True",
-        "true"
+        "905"
        ],
-       "paper_answer": "True",
-       "answer_full": "True (ones 15: exchange)",
+       "paper_answer": "905",
+       "answer_full": "905",
        "points": 1,
-       "help": "True or false? Circle one.",
-       "read_aloud": "True or false? Circle one.",
+       "help": "Work out.",
+       "read_aloud": "Work out.",
        "model_boxes": false,
-       "answer_line": "509 + 416 = 925 True False",
+       "answer_line": "658 + 247 =",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G3_Add_two_4digit_numbers_one_exchange",
-        "title": "Add two 3-digit numbers - one exchange",
-        "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
-        "slug": "g3-add-two-4-digit-numbers-one-exchange",
+        "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+        "title": "Add two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
+        "slug": "g3-add-two-4-digit-numbers-more-than-one-exchange",
         "week": "W02",
-        "problem": "You Do 6",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1354,39 +1350,39 @@
        "review_of": {
         "week": 1,
         "gap": 4,
-        "lesson": "G3_Round_to_the_nearest_100"
+        "lesson": "G3_Round_to_the_nearest_10"
        },
        "ccss": [
         "3.NBT.A.1"
        ],
-       "prompt": "Round each number to the nearest 100.",
-       "form_prompt": "Round each number to the nearest 100. 95 → (a) ___ 450 → (b) ___ 909 → (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Round each number to the nearest 10. Write it in the box.",
+       "form_prompt": "Round each number to the nearest 10. Write it in the box. 34 → (a) ___ 145 → (b) ___ 898 → (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "100; 500; 900",
+       "answer": "30; 150; 900",
        "accept": [
-        "100; 500; 900",
-        "100, 500, 900"
+        "30; 150; 900",
+        "30, 150, 900"
        ],
-       "paper_answer": "100",
-       "answer_full": "100 · 500 · 900",
+       "paper_answer": "34 → 30",
+       "answer_full": "34 → 30 · 145 → 150 · 898 → 900",
        "points": 1,
-       "help": "Round each number to the nearest 100.",
-       "read_aloud": "Round each number to the nearest 100.",
+       "help": "Round each number to the nearest 10. Write it in the box.",
+       "read_aloud": "Round each number to the nearest 10. Write it in the box.",
        "model_boxes": false,
-       "answer_line": "95 → ___ 450 → ___ 909 → ___",
+       "answer_line": "34 → ___ 145 → ___ 898 → ___",
        "scoring": "teacher",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G3_Round_to_the_nearest_100",
-        "title": "Round to the nearest 100",
-        "url": "/lessons/g3-round-to-the-nearest-100/",
-        "slug": "g3-round-to-the-nearest-100",
+        "id": "G3_Round_to_the_nearest_10",
+        "title": "Round to the nearest 10",
+        "url": "/lessons/g3-round-to-the-nearest-10/",
+        "slug": "g3-round-to-the-nearest-10",
         "week": "W01",
-        "problem": "You Do 5",
+        "problem": "Exit ticket 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1429,7 +1425,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -1451,6 +1447,18 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g3-essential W06 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W06 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g3-essential W06 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -1463,7 +1471,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 3
      },
      "items": [
       {
@@ -1508,7 +1516,7 @@
         "helper": "coins_row"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1553,7 +1561,7 @@
         "helper": "Constant"
        },
        "how": "numbers changed",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
         "7": "8",
         "40": "60",
@@ -1623,42 +1631,46 @@
        "review_of": {
         "week": 2,
         "gap": 4,
-        "lesson": "G3_Add_two_4digit_numbers_one_exchange"
+        "lesson": "G3_Add_two_4digit_numbers_more_than_one_exchange"
        },
        "ccss": [
         "3.NBT.A.2"
        ],
-       "prompt": "A school has 346 books. It buys 528 more books. How many books does it have now?",
-       "form_prompt": "A school has 346 books. It buys 528 more books. How many books does it have now? 346 + 528 = ___ books",
+       "prompt": "How many exchanges are in 294 + 528? Circle one.",
+       "form_prompt": "How many exchanges are in 294 + 528? Circle one.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "874",
-       "accept": [
-        "874"
+       "kind": "choice",
+       "choices": [
+        "1",
+        "0",
+        "2"
        ],
-       "paper_answer": "874 books",
-       "answer_full": "874 books",
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2 (ones 12, tens 12). 822",
        "points": 1,
-       "help": "A school has 346 books. It buys 528 more books. How many books does it have now?",
-       "read_aloud": "A school has 346 books. It buys 528 more books. How many books does it have now?",
+       "help": "How many exchanges are in 294 + 528? Circle one. Is it 1, 0 or 2?",
+       "read_aloud": "How many exchanges are in 294 + 528? Circle one. Is it 1, 0 or 2?",
        "model_boxes": false,
-       "answer_line": "346 + 528 = ___ books",
+       "answer_line": "1 0 2",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G3_Add_two_4digit_numbers_one_exchange",
-        "title": "Add two 3-digit numbers - one exchange",
-        "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
-        "slug": "g3-add-two-4-digit-numbers-one-exchange",
+        "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+        "title": "Add two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
+        "slug": "g3-add-two-4-digit-numbers-more-than-one-exchange",
         "week": "W02",
-        "problem": "You Do 4",
+        "problem": "Exit ticket 2",
         "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3226,16 +3238,16 @@
      "topic": "Multiply rules"
     },
     "w12": {
-     "name": "Week 7 quiz",
+     "name": "Week 8 quiz",
      "week": 12,
-     "unit_week": 7,
+     "unit_week": 8,
      "block": "Operations & Algebraic Thinking",
      "subtitle": "Multiplication and division",
      "paper": "quiz-g3-essential/w12.pdf",
      "key": "quiz-g3-essential/w12-key.pdf",
      "html": "quiz-g3-essential/w12.html",
      "key_html": "quiz-g3-essential/w12-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
@@ -3249,7 +3261,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -3271,12 +3283,6 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g3-essential W12 1",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-g3-essential W12 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -3289,7 +3295,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 0
      },
      "items": [
       {
@@ -3340,7 +3346,7 @@
         "helper": "side"
        },
        "how": "numbers changed",
-       "reuse": "same question as another assessment",
+       "reuse": "same lesson problem as another assessment, new numbers",
        "numbers_changed": {
         "5": "3",
         "6": "4",
@@ -3394,7 +3400,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4193,7 +4199,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
@@ -4237,7 +4243,7 @@
         "helper": "BIG"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, new numbers",
        "numbers_changed": {
         "5": "4"
        },
@@ -4359,54 +4365,44 @@
        "n": 4,
        "section": "review",
        "review_of": {
-        "week": 12,
-        "gap": 4,
-        "lesson": "G3_One_step_multiplication_and_division_word_problems"
+        "week": 11,
+        "gap": 5,
+        "lesson": "G3_Properties_of_multiplication"
        },
        "ccss": [
-        "3.OA.A.3"
+        "3.OA.B.5"
        ],
-       "prompt": "There are 3 plates. Each plate has 6 dates. How many dates in all?",
-       "form_prompt": "There are 3 plates. Each plate has 6 dates. How many dates in all? Write: (a) ___ × (b) ___ = (c) ___ Solve: There are (d) ___ dates. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "3 × (4 + 5) = 27. Complete. Do not multiply.",
+       "form_prompt": "3 × (4 + 5) = 27. Complete. Do not multiply. (3 × 4) + (3 × 5) = ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3; 6; 18; 18",
+       "answer": "27",
        "accept": [
-        "3; 6; 18; 18",
-        "6; 3; 18; 18",
-        "3; 6; ?; 18",
-        "6; 3; ?; 18",
-        "3, 6, 18, 18",
-        "6, 3, 18, 18",
-        "3, 6, ?, 18",
-        "6, 3, ?, 18"
+        "27"
        ],
-       "paper_answer": "Bar: 3 equal parts, 6 in each part. 3 × 6 = 18. There are 18 dates.",
-       "answer_full": "Bar: 3 equal parts, 6 in each part. 3 × 6 = 18. There are 18 dates.",
+       "paper_answer": "27",
+       "answer_full": "27 (distributive)",
        "points": 1,
-       "help": "There are 3 plates. Each plate has 6 dates. How many dates in all?",
-       "read_aloud": "There are 3 plates. Each plate has 6 dates. How many dates in all?",
+       "help": "3 × (4 + 5) = 27. Complete. Do not multiply. What is (3 times 4) plus (3 times 5)?",
+       "read_aloud": "3 × (4 + 5) = 27. Complete. Do not multiply. What is (3 times 4) plus (3 times 5)?",
        "model_boxes": false,
-       "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ dates.",
+       "answer_line": "(3 × 4) + (3 × 5) = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-essential/w16.html",
-        "cell": "youdo-3"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G3_One_step_multiplication_and_division_word_problems",
-        "title": "One-step multiplication and division word problems",
-        "url": "/lessons/g3-one-step-multiplication-and-division-word-problems/",
-        "slug": "g3-one-step-multiplication-and-division-word-problems",
-        "week": "W12",
-        "problem": "You Do 1",
-        "helper": "draw_box"
+        "id": "G3_Properties_of_multiplication",
+        "title": "Properties of multiplication: commutative, identity and distributive",
+        "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
+        "slug": "g3-properties-of-multiplication-commutative-identity-and-distributive",
+        "week": "W11",
+        "problem": "You Do 6",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5105,7 +5101,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -5139,19 +5135,13 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g3-essential W19 2",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-g3-essential W19 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -5212,14 +5202,13 @@
        "review_of": {
         "week": 18,
         "gap": 1,
-        "lesson": "G3_Equivalent_fractions_on_a_number_line"
+        "lesson": "G2_Equivalent_fractions_as_bar_models"
        },
        "ccss": [
-        "3.NF.A.2",
-        "3.NF.A.3.A"
+        "3.NF.A.3.B"
        ],
-       "prompt": "Complete the equivalent fractions.",
-       "form_prompt": "Complete the equivalent fractions. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Shade the bottom bar. Complete.",
+       "form_prompt": "Shade the bottom bar. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -5227,11 +5216,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "1/3 = 2/6 and 2/3 = 4/6",
-       "answer_full": "1/3 = 2/6 and 2/3 = 4/6",
+       "paper_answer": "6/9",
+       "answer_full": "6/9",
        "points": 1,
-       "help": "Complete the equivalent fractions.",
-       "read_aloud": "Complete the equivalent fractions.",
+       "help": "Shade the bottom bar. Complete.",
+       "read_aloud": "Shade the bottom bar. Complete.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -5242,16 +5231,16 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "G3_Equivalent_fractions_on_a_number_line",
-        "title": "Equivalent fractions on a number line",
-        "url": "/lessons/g3-equivalent-fractions-on-a-number-line/",
-        "slug": "g3-equivalent-fractions-on-a-number-line",
+        "id": "G2_Equivalent_fractions_as_bar_models",
+        "title": "Equivalent fractions as bar models",
+        "url": "/lessons/g2-equivalent-fractions-as-bar-models/",
+        "slug": "g2-equivalent-fractions-as-bar-models",
         "week": "W18",
-        "problem": "You Do 1",
-        "helper": "nc"
+        "problem": "You Do 4",
+        "helper": "pic"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5272,24 +5261,22 @@
         "3.OA.C.7"
        ],
        "prompt": "Circle even or odd.",
-       "form_prompt": "Is the product of 7 × 9 even or odd?",
+       "form_prompt": "Even or odd? 3 × 7 is (a) ___ 4 × 7 is (b) ___ 2 × 9 is (c) ___ Type even or odd. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "even",
-        "odd"
-       ],
-       "answer": "odd",
+       "kind": "text",
+       "choices": [],
+       "answer": "odd; even; even",
        "accept": [
-        "odd"
+        "odd; even; even",
+        "odd, even, even"
        ],
-       "paper_answer": "odd, odd: so the product is odd",
-       "answer_full": "odd, odd: so the product is odd (63)",
+       "paper_answer": "odd, even, even",
+       "answer_full": "odd, even, even",
        "points": 1,
-       "help": "Circle even or odd. Is it even or odd?",
-       "read_aloud": "Circle even or odd. Is it even or odd?",
+       "help": "Circle even or odd.",
+       "read_aloud": "Circle even or odd.",
        "model_boxes": false,
-       "answer_line": "7 × 9 7 is ___ . 9 is ___ . So the product is even odd",
+       "answer_line": "3 × 7 is even odd 4 × 7 is even odd 2 × 9 is even odd",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -5300,16 +5287,17 @@
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
         "slug": "g3-patterns-on-the-multiplication-table",
         "week": "W15",
-        "problem": "You Do 6",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       }
      ],
      "topic": "Equivalent fraction families"
@@ -5909,7 +5897,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -5946,16 +5934,10 @@
         "where": "quiz-g3-essential W22 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g3-essential W22 5",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -6126,33 +6108,27 @@
        "review_of": {
         "week": 20,
         "gap": 2,
-        "lesson": "G3_What_is_area"
+        "lesson": "G3_Count_squares"
        },
        "ccss": [
-        "3.MD.C.5"
+        "3.MD.C.6"
        ],
-       "prompt": "Circle all the shapes with an area of 6 square units.",
-       "form_prompt": "Circle all the shapes with an area of 6 square units.",
-       "form": "paper",
-       "kind": "choice",
-       "choices": [
-        "a",
-        "b",
-        "c",
-        "d"
-       ],
-       "answer": "a; c",
+       "prompt": "This is 1 square unit. Find the area of the shaded shape.",
+       "form_prompt": "This is 1 square unit. Find the area of the shaded shape. The area is ___ square units.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "18",
        "accept": [
-        "a",
-        "c"
+        "18"
        ],
-       "paper_answer": "a and c",
-       "answer_full": "a and c (b is 5, d is 7)",
+       "paper_answer": "18 square units",
+       "answer_full": "18 square units",
        "points": 1,
-       "help": "Circle all the shapes with an area of 6 square units.",
-       "read_aloud": "Circle all the shapes with an area of 6 square units.",
+       "help": "This is 1 square unit. Find the area of the shaded shape.",
+       "read_aloud": "This is 1 square unit. Find the area of the shaded shape.",
        "model_boxes": false,
-       "answer_line": "a b c d",
+       "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -6161,13 +6137,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G3_What_is_area",
-        "title": "What is area?",
-        "url": "/lessons/g3-what-is-area/",
-        "slug": "g3-what-is-area",
+        "id": "G3_Count_squares",
+        "title": "Count squares",
+        "url": "/lessons/g3-count-squares/",
+        "slug": "g3-count-squares",
         "week": "W20",
-        "problem": "You Do 5",
-        "helper": "shapes"
+        "problem": "You Do 4",
+        "helper": "row_of"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -6175,8 +6151,7 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       },
-       "multi": true
+       }
       },
       {
        "id": "quiz-g3-essential-w22-5",
@@ -6185,28 +6160,30 @@
        "review_of": {
         "week": 18,
         "gap": 4,
-        "lesson": "G3_Equivalent_fractions_on_a_number_line"
+        "lesson": "G2_Equivalent_fractions_as_bar_models"
        },
        "ccss": [
-        "3.NF.A.2",
-        "3.NF.A.3.A"
+        "3.NF.A.3.B"
        ],
-       "prompt": "Complete the equivalent fractions.",
-       "form_prompt": "Complete the equivalent fractions. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
+       "prompt": "Use the fraction wall. Is 1/4 equivalent to 2/10?",
+       "form_prompt": "Use the fraction wall. Is 1/4 equivalent to 2/10?",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "is not",
+        "is"
+       ],
+       "answer": "is not",
        "accept": [
-        "1"
+        "is not"
        ],
-       "paper_answer": "1/3 = 2/6 and 2/3 = 4/6",
-       "answer_full": "1/3 = 2/6 and 2/3 = 4/6",
+       "paper_answer": "is not",
+       "answer_full": "is not (2/10 is less than 1/4)",
        "points": 1,
-       "help": "Complete the equivalent fractions.",
-       "read_aloud": "Complete the equivalent fractions.",
+       "help": "Use the fraction wall. Is 1/4 equivalent to 2/10? Is it is not or is?",
+       "read_aloud": "Use the fraction wall. Is 1/4 equivalent to 2/10? Is it is not or is?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "is not is",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -6215,16 +6192,16 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "G3_Equivalent_fractions_on_a_number_line",
-        "title": "Equivalent fractions on a number line",
-        "url": "/lessons/g3-equivalent-fractions-on-a-number-line/",
-        "slug": "g3-equivalent-fractions-on-a-number-line",
+        "id": "G2_Equivalent_fractions_as_bar_models",
+        "title": "Equivalent fractions as bar models",
+        "url": "/lessons/g2-equivalent-fractions-as-bar-models/",
+        "slug": "g2-equivalent-fractions-as-bar-models",
         "week": "W18",
-        "problem": "You Do 1",
-        "helper": "nc"
+        "problem": "You Do 5",
+        "helper": "WL"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6244,7 +6221,7 @@
      "key": "quiz-g3-essential/w23-key.pdf",
      "html": "quiz-g3-essential/w23.html",
      "key_html": "quiz-g3-essential/w23-key.html",
-     "pages": 2,
+     "pages": 3,
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
@@ -6273,7 +6250,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -6284,6 +6261,12 @@
        {
         "level": "WARN",
         "where": "quiz-g3-essential W23 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g3-essential W23 2",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
        },
@@ -6301,7 +6284,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
@@ -6393,7 +6376,7 @@
         "helper": "kgdial"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
         "2": "3"
        },
@@ -6443,7 +6426,7 @@
         "helper": "J"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, new numbers",
        "numbers_changed": {
         "600": "700"
        },
@@ -6563,33 +6546,31 @@
        "n": 6,
        "section": "review",
        "review_of": {
-        "week": 19,
-        "gap": 4,
-        "lesson": "G3_Equivalent_fraction_families"
+        "week": 20,
+        "gap": 3,
+        "lesson": "G3_Count_squares"
        },
        "ccss": [
-        "3.NF.A.3.B"
+        "3.MD.C.6"
        ],
-       "prompt": "Use the fraction wall to complete the family.",
-       "form_prompt": "Use the fraction wall to complete the family. 1/5 = (a) ___/10 = (b) ___/15 Type the answers in order, with a ; between them.",
-       "form": "as on paper",
+       "prompt": "Count the squares and the half squares. Find the area.",
+       "form_prompt": "Count the squares and the half squares. Find the area. (a) ___ squares and (b) ___ half squares. The area is (c) ___ squares. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 3",
+       "answer": "6; 2; 7",
        "accept": [
-        "2; 3",
-        "2/10; 3/15",
-        "2, 3",
-        "2/10, 3/15"
+        "6; 2; 7",
+        "6, 2, 7"
        ],
-       "paper_answer": "1/5 = 2/10 = 3/15",
-       "answer_full": "1/5 = 2/10 = 3/15",
+       "paper_answer": "6 squares and 2 half squares",
+       "answer_full": "6 squares and 2 half squares. The area is 7 squares.",
        "points": 1,
-       "help": "Use the fraction wall to complete the family.",
-       "read_aloud": "Use the fraction wall to complete the family.",
+       "help": "Count the squares and the half squares. Find the area. How many squares and how many half squares?",
+       "read_aloud": "Count the squares and the half squares. Find the area. How many squares and how many half squares?",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
+       "answer_line": "___ squares and ___ half squares. The area is ___ squares.",
+       "scoring": "teacher",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -6597,13 +6578,13 @@
         "cell": "youdo-5"
        },
        "source_lesson": {
-        "id": "G3_Equivalent_fraction_families",
-        "title": "Equivalent fraction families",
-        "url": "/lessons/g3-equivalent-fraction-families/",
-        "slug": "g3-equivalent-fraction-families",
-        "week": "W19",
+        "id": "G3_Count_squares",
+        "title": "Count squares",
+        "url": "/lessons/g3-count-squares/",
+        "slug": "g3-count-squares",
+        "week": "W20",
         "problem": "You Do 5",
-        "helper": "pic"
+        "helper": "area"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -6790,33 +6771,32 @@
        "review_of": {
         "week": 20,
         "gap": 4,
-        "lesson": "G3_What_is_area"
+        "lesson": "G3_Count_squares"
        },
        "ccss": [
-        "3.MD.C.5"
+        "3.MD.C.6"
        ],
-       "prompt": "Circle all the shapes with an area of 6 square units.",
-       "form_prompt": "Circle all the shapes with an area of 6 square units.",
-       "form": "paper",
+       "prompt": "Circle all the shapes with an area of 8 squares.",
+       "form_prompt": "Circle all the shapes with an area of 8 squares.",
+       "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "a",
-        "b",
-        "c",
-        "d"
+        "A",
+        "B",
+        "C"
        ],
-       "answer": "a; c",
+       "answer": "A; B",
        "accept": [
-        "a",
-        "c"
+        "A",
+        "B"
        ],
-       "paper_answer": "a and c",
-       "answer_full": "a and c (b is 5, d is 7)",
+       "paper_answer": "A and B",
+       "answer_full": "A and B (C is 7)",
        "points": 1,
-       "help": "Circle all the shapes with an area of 6 square units.",
-       "read_aloud": "Circle all the shapes with an area of 6 square units.",
+       "help": "Circle all the shapes with an area of 8 squares. Is it A, B or C?",
+       "read_aloud": "Circle all the shapes with an area of 8 squares. Is it A, B or C?",
        "model_boxes": false,
-       "answer_line": "a b c d",
+       "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -6825,13 +6805,13 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G3_What_is_area",
-        "title": "What is area?",
-        "url": "/lessons/g3-what-is-area/",
-        "slug": "g3-what-is-area",
+        "id": "G3_Count_squares",
+        "title": "Count squares",
+        "url": "/lessons/g3-count-squares/",
+        "slug": "g3-count-squares",
         "week": "W20",
-        "problem": "You Do 5",
-        "helper": "shapes"
+        "problem": "You Do 6",
+        "helper": "labeled"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -8237,7 +8217,7 @@
      "key": "quiz-g3-essential/w31-key.pdf",
      "html": "quiz-g3-essential/w31.html",
      "key_html": "quiz-g3-essential/w31-key.html",
-     "pages": 1,
+     "pages": 2,
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
@@ -8291,7 +8271,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 2
      },
      "items": [
       {
@@ -8355,42 +8335,39 @@
         "lesson": "G3_Polygons"
        },
        "ccss": [
-        "3.G.A.1"
+        "3.MD.D.8"
        ],
-       "prompt": "A polygon has 8 sides. What is it? Circle.",
-       "form_prompt": "A polygon has 8 sides. What is it? Circle.",
+       "prompt": "A regular pentagon has sides of 5 cm. Find the perimeter.",
+       "form_prompt": "A regular pentagon has sides of 5 cm. Find the perimeter. ___ cm",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) hexagon",
-        "b) octagon",
-        "c) pentagon"
-       ],
-       "answer": "b) octagon",
+       "kind": "number",
+       "choices": [],
+       "answer": "25",
        "accept": [
-        "b) octagon",
-        "b",
-        "octagon"
+        "25"
        ],
-       "paper_answer": "b) octagon",
-       "answer_full": "b) octagon",
+       "paper_answer": "25",
+       "answer_full": "25",
        "points": 1,
-       "help": "A polygon has 8 sides. What is it? Circle. Is it a) hexagon, b) octagon or c) pentagon?",
-       "read_aloud": "A polygon has 8 sides. What is it? Circle. Is it a) hexagon, b) octagon or c) pentagon?",
+       "help": "A regular pentagon has sides of 5 cm. Find the perimeter. How many cm?",
+       "read_aloud": "A regular pentagon has sides of 5 cm. Find the perimeter. How many cm?",
        "model_boxes": false,
-       "answer_line": "a) hexagon b) octagon c) pentagon",
+       "answer_line": "___ cm",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w31.html",
+        "cell": "youdo-1"
+       },
        "source_lesson": {
         "id": "G3_Polygons",
         "title": "Polygons",
         "url": "/lessons/g3-polygons/",
         "slug": "g3-polygons",
         "week": "W30",
-        "problem": "You Do 4",
-        "helper": "Constant"
+        "problem": "Exit ticket 2",
+        "helper": "pshape"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -8456,9 +8433,9 @@
      "topic": "Split shapes into equal areas"
     },
     "w32": {
-     "name": "Week 1 quiz",
+     "name": "Week 2 quiz",
      "week": 32,
-     "unit_week": 1,
+     "unit_week": 2,
      "block": "Geometry",
      "subtitle": "Geometry",
      "paper": "quiz-g3-essential/w32.pdf",
@@ -8629,7 +8606,7 @@
         "helper": "qshape"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -8641,47 +8618,44 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 30,
-        "gap": 2,
-        "lesson": "G3_Polygons"
+        "week": 29,
+        "gap": 3,
+        "lesson": "G3_Interpret_charts"
        },
        "ccss": [
-        "3.G.A.1"
+        "3.MD.B.3"
        ],
-       "prompt": "A polygon has 8 sides. What is it? Circle.",
-       "form_prompt": "A polygon has 8 sides. What is it? Circle.",
+       "prompt": "How many more children chose dates than pears?",
+       "form_prompt": "How many more children chose dates than pears? ___ more children",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) hexagon",
-        "b) octagon",
-        "c) pentagon"
-       ],
-       "answer": "b) octagon",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
        "accept": [
-        "b) octagon",
-        "b",
-        "octagon"
+        "2"
        ],
-       "paper_answer": "b) octagon",
-       "answer_full": "b) octagon",
+       "paper_answer": "2",
+       "answer_full": "2",
        "points": 1,
-       "help": "A polygon has 8 sides. What is it? Circle. Is it a) hexagon, b) octagon or c) pentagon?",
-       "read_aloud": "A polygon has 8 sides. What is it? Circle. Is it a) hexagon, b) octagon or c) pentagon?",
+       "help": "How many more children chose dates than pears?",
+       "read_aloud": "How many more children chose dates than pears?",
        "model_boxes": false,
-       "answer_line": "a) hexagon b) octagon c) pentagon",
+       "answer_line": "___ more children",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g3-essential/w32.html",
+        "cell": "youdo-2"
+       },
        "source_lesson": {
-        "id": "G3_Polygons",
-        "title": "Polygons",
-        "url": "/lessons/g3-polygons/",
-        "slug": "g3-polygons",
-        "week": "W30",
-        "problem": "You Do 4",
-        "helper": "Constant"
+        "id": "G3_Interpret_charts",
+        "title": "Interpret charts",
+        "url": "/lessons/g3-interpret-charts/",
+        "slug": "g3-interpret-charts",
+        "week": "W29",
+        "problem": "You Do 6",
+        "helper": "picgraph"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -8703,37 +8677,41 @@
        "ccss": [
         "3.MD.A.1"
        ],
-       "prompt": "Find the duration. Use the time line.",
-       "form_prompt": "Find the duration. Use the time line. From 7:40 to 8:15 is ___ minutes.",
+       "prompt": "Circle the duration from 7:00 to 8:00.",
+       "form_prompt": "Circle the duration from 7:00 to 8:00.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "35",
-       "accept": [
-        "35"
+       "kind": "choice",
+       "choices": [
+        "a) 1 minute",
+        "b) 30 minutes",
+        "c) 1 hour",
+        "d) 100 minutes"
        ],
-       "paper_answer": "35",
-       "answer_full": "35 (20 + 15)",
+       "answer": "c) 1 hour",
+       "accept": [
+        "c) 1 hour",
+        "c",
+        "1 hour"
+       ],
+       "paper_answer": "c) 1 hour",
+       "answer_full": "c) 1 hour",
        "points": 1,
-       "help": "Find the duration. Use the time line.",
-       "read_aloud": "Find the duration. Use the time line.",
+       "help": "Circle the duration from 7:00 to 8:00. Is it a) 1 minute, b) 30 minutes, c) 1 hour or d) 100 minutes?",
+       "read_aloud": "Circle the duration from 7:00 to 8:00. Is it a) 1 minute, b) 30 minutes, c) 1 hour or d) 100 minutes?",
        "model_boxes": false,
-       "answer_line": "From 7:40 to 8:15 is ___ minutes.",
+       "answer_line": "a) 1 minute b) 30 minutes c) 1 hour d) 100 minutes",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g3-essential/w32.html",
-        "cell": "youdo-3"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G2_Hours_and_minutes_use_start_and_end_times",
         "title": "Hours and minutes - use start and end times",
         "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
         "slug": "g2-hours-and-minutes-use-start-and-end-times",
         "week": "W27",
-        "problem": "You Do 4",
-        "helper": "tline"
+        "problem": "You Do 3",
+        "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",

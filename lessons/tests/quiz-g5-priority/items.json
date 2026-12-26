@@ -2102,28 +2102,29 @@
        "review_of": {
         "week": 6,
         "gap": 1,
-        "lesson": "G5_Reason_from_known_facts"
+        "lesson": "G5_Compare_digit_values"
        },
        "ccss": [
-        "4.NBT.B.5"
+        "5.NBT.A.1"
        ],
-       "prompt": "The bar shows 25 × 4 = 100. Work out 25 × 5.",
-       "form_prompt": "The bar shows 25 × 4 = 100. Work out 25 × 5. 25 × 5 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Write the value of each 3.",
+       "form_prompt": "Write the value of each 3. tenths: (a) ___ hundredths: (b) ___ 0.3 is (c) ___ times 0.03. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "125",
+       "answer": "0.3; 0.03; 10",
        "accept": [
-        "125"
+        "0.3; 0.03; 10",
+        "0.3, 0.03, 10"
        ],
-       "paper_answer": "125",
-       "answer_full": "125",
+       "paper_answer": "0.3; 0.03; 10",
+       "answer_full": "0.3; 0.03; 10",
        "points": 1,
-       "help": "The bar shows 25 × 4 = 100. Work out 25 × 5. What is 25 times 5?",
-       "read_aloud": "The bar shows 25 × 4 = 100. Work out 25 × 5. What is 25 times 5?",
+       "help": "Write the value of each 3.",
+       "read_aloud": "Write the value of each 3.",
        "model_boxes": false,
-       "answer_line": "25 × 5 = ___",
-       "scoring": "auto",
+       "answer_line": "tenths: ___ hundredths: ___ 0.3 is ___ times 0.03.",
+       "scoring": "teacher",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -2131,13 +2132,13 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "G5_Reason_from_known_facts",
-        "title": "Reason from known facts",
-        "url": "/lessons/g5-reason-from-known-facts/",
-        "slug": "g5-reason-from-known-facts",
+        "id": "G5_Compare_digit_values",
+        "title": "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left",
+        "url": "/lessons/g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left/",
+        "slug": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
         "week": "W06",
-        "problem": "You Do 3",
-        "helper": "bar_more"
+        "problem": "You Do 5",
+        "helper": "WR"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -2238,7 +2239,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -2269,16 +2270,10 @@
         "where": "quiz-g5-priority W08 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g5-priority W08 6",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
@@ -2535,45 +2530,49 @@
        "review_of": {
         "week": 4,
         "gap": 4,
-        "lesson": "G5_Divide_by_a_2digit_number_with_an_area_model"
+        "lesson": "G5_Short_division"
        },
        "ccss": [
-        "5.NBT.B.6"
+        "4.NBT.B.6"
        ],
-       "prompt": "Find 896 ÷ 28. Use the area model.",
-       "form_prompt": "Find 896 ÷ 28. Use the area model. 896 ÷ 28 = ___",
+       "prompt": "Find the answer.",
+       "form_prompt": "Find the answer. 637 ÷ 5 = ___ If there is a remainder, type it like this: 12 r 3.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "32",
+       "answer": "127 r 2",
        "accept": [
-        "32"
+        "127 r 2",
+        "127 r2",
+        "127r2",
+        "127 R 2",
+        "127 R2",
+        "127 remainder 2",
+        "127 2/5",
+        "127.4"
        ],
-       "paper_answer": "32",
-       "answer_full": "32 (30 + 2)",
+       "paper_answer": "127 r 2",
+       "answer_full": "127 r 2",
        "points": 1,
-       "help": "Find 896 ÷ 28. Use the area model. What is 896 divided by 28?",
-       "read_aloud": "Find 896 ÷ 28. Use the area model. What is 896 divided by 28?",
+       "help": "Find the answer.",
+       "read_aloud": "Find the answer.",
        "model_boxes": false,
-       "answer_line": "896 ÷ 28 = ___",
+       "answer_line": "637 ÷ 5 =",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g5-priority/w08.html",
-        "cell": "youdo-5"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
-        "title": "Divide by a 2-digit number with an area model",
-        "url": "/lessons/g5-divide-by-a-2-digit-number-with-an-area-model/",
-        "slug": "g5-divide-by-a-2-digit-number-with-an-area-model",
+        "id": "G5_Short_division",
+        "title": "Short division",
+        "url": "/lessons/g5-short-division/",
+        "slug": "g5-short-division",
         "week": "W04",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 3",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3702,39 +3701,42 @@
        "review_of": {
         "week": 8,
         "gap": 4,
-        "lesson": "G5_Round_decimals"
+        "lesson": "G5_Powers_of_10_with_exponents"
        },
        "ccss": [
-        "5.NBT.A.4"
+        "5.NBT.A.2"
        ],
-       "prompt": "Round 2.094 to the nearest hundredth.",
-       "form_prompt": "Round 2.094 to the nearest hundredth. 2.094 rounds to ___",
-       "form": "as on paper",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2.09",
+       "answer": "1",
        "accept": [
-        "2.09"
+        "1"
        ],
-       "paper_answer": "2.09",
-       "answer_full": "2.09",
+       "paper_answer": "750, 0.091, 20.6",
+       "answer_full": "750, 0.091, 20.6",
        "points": 1,
-       "help": "Round 2.094 to the nearest hundredth.",
-       "read_aloud": "Round 2.094 to the nearest hundredth.",
+       "help": "Complete.",
+       "read_aloud": "Complete.",
        "model_boxes": false,
-       "answer_line": "2.094 rounds to ___",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g5-priority/w12.html",
+        "cell": "youdo-3"
+       },
        "source_lesson": {
-        "id": "G5_Round_decimals",
-        "title": "Round decimals",
-        "url": "/lessons/g5-round-decimals/",
-        "slug": "g5-round-decimals",
+        "id": "G5_Powers_of_10_with_exponents",
+        "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
+        "url": "/lessons/g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern/",
+        "slug": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern",
         "week": "W08",
-        "problem": "You Do 5",
-        "helper": ""
+        "problem": "You Do 4",
+        "helper": "ex_lines"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4035,12 +4037,12 @@
        "form": "as on paper",
        "kind": "fraction",
        "choices": [],
-       "answer": "8/9",
+       "answer": "6/7",
        "accept": [
-        "8/9"
+        "6/7"
        ],
-       "paper_answer": "8/9",
-       "answer_full": "8/9",
+       "paper_answer": "6/7",
+       "answer_full": "6/7",
        "points": 1,
        "help": "Find the product.",
        "read_aloud": "Find the product.",
@@ -4059,7 +4061,7 @@
         "url": "/lessons/g5-multiply-fractions-by-integers/",
         "slug": "g5-multiply-fractions-by-integers",
         "week": "W12",
-        "problem": "You Do 3",
+        "problem": "You Do 1",
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
@@ -4168,7 +4170,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 3,
       "findings": [
        {
         "level": "WARN",
@@ -4179,12 +4181,6 @@
        {
         "level": "WARN",
         "where": "quiz-g5-priority W14 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g5-priority W14 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -4400,46 +4396,50 @@
        "review_of": {
         "week": 12,
         "gap": 2,
-        "lesson": "G5_Multiply_fractions_by_integers"
+        "lesson": "G5_Multiplication_as_scaling"
        },
        "ccss": [
-        "4.NF.B.4"
+        "5.NF.B.5",
+        "5.NF.B.5.A"
        ],
-       "prompt": "Find the product.",
-       "form_prompt": "Find the product.",
+       "prompt": "Compare. Circle >, < or =.",
+       "form_prompt": "Compare. Circle >, < or =. 1/2 × 7 ○ 7",
        "form": "as on paper",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "8/9",
-       "accept": [
-        "8/9"
+       "kind": "choice",
+       "choices": [
+        "<",
+        ">",
+        "="
        ],
-       "paper_answer": "8/9",
-       "answer_full": "8/9",
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "<",
+       "answer_full": "<",
        "points": 1,
-       "help": "Find the product.",
-       "read_aloud": "Find the product.",
+       "help": "Compare. Circle >, < or =. Is it <, > or =?",
+       "read_aloud": "Compare. Circle >, < or =. Is it <, > or =?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "1/2 × 7 ○ 7 < > =",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g5-priority/w14.html",
-        "cell": "youdo-4"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G5_Multiply_fractions_by_integers",
-        "title": "Multiply fractions by integers",
-        "url": "/lessons/g5-multiply-fractions-by-integers/",
-        "slug": "g5-multiply-fractions-by-integers",
+        "id": "G5_Multiplication_as_scaling",
+        "title": "Multiplication as scaling",
+        "url": "/lessons/g5-multiplication-as-scaling/",
+        "slug": "g5-multiplication-as-scaling",
         "week": "W12",
         "problem": "You Do 3",
-        "helper": "Constant"
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "3": "2"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -4531,7 +4531,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -4568,16 +4568,10 @@
         "where": "quiz-g5-priority W16 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g5-priority W16 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 5
      },
      "items": [
       {
@@ -4640,23 +4634,23 @@
         "4.MD.A.1"
        ],
        "prompt": "Convert.",
-       "form_prompt": "Convert. 4 km = (a) ___ m 9 m = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form_prompt": "Convert. 4 km = (a) ___ m 900 cm = (b) ___ m Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4,000; 900",
+       "answer": "4,000; 9",
        "accept": [
-        "4,000; 900",
-        "4000; 900",
-        "4,000, 900"
+        "4,000; 9",
+        "4000; 9",
+        "4,000, 9"
        ],
-       "paper_answer": "900 cm",
-       "answer_full": "4,000 m. 900 cm.",
+       "paper_answer": "9 m",
+       "answer_full": "4,000 m. 9 m.",
        "points": 1,
        "help": "Convert.",
        "read_aloud": "Convert.",
        "model_boxes": false,
-       "answer_line": "4 km = ___ m 9 m = ___ cm",
+       "answer_line": "4 km = ___ m 900 cm = ___ m",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -4737,38 +4731,38 @@
        "review_of": {
         "week": 14,
         "gap": 2,
-        "lesson": "G5_Fractions_as_division"
+        "lesson": "G5_Fraction_of_an_amount"
        },
        "ccss": [
-        "5.NF.B.3"
+        "5.NF.B.4"
        ],
-       "prompt": "Circle True or False for each one.",
-       "form_prompt": "Circle True or False for each one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Find the answer.",
+       "form_prompt": "Find the answer. 2/5 of 45 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "18",
        "accept": [
-        "1"
+        "18"
        ],
-       "paper_answer": "True",
-       "answer_full": "True. False (5 ÷ 8 = 0.625). True.",
+       "paper_answer": "18",
+       "answer_full": "18 (45 ÷ 5 = 9, 9 × 2 = 18)",
        "points": 1,
-       "help": "Circle True or False for each one.",
-       "read_aloud": "Circle True or False for each one.",
+       "help": "Find the answer.",
+       "read_aloud": "Find the answer.",
        "model_boxes": false,
-       "answer_line": "1/2 = 1 ÷ 2 = 0.5 True False 5/8 = 1.6 True False 2/5 = 0.4 True False",
+       "answer_line": "2/5 of 45 =",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G5_Fractions_as_division",
-        "title": "Fractions as division",
-        "url": "/lessons/g5-fractions-as-division/",
-        "slug": "g5-fractions-as-division",
+        "id": "G5_Fraction_of_an_amount",
+        "title": "Fraction of an amount",
+        "url": "/lessons/g5-fraction-of-an-amount/",
+        "slug": "g5-fraction-of-an-amount",
         "week": "W14",
-        "problem": "You Do 6",
+        "problem": "You Do 3",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -4786,46 +4780,51 @@
        "review_of": {
         "week": 12,
         "gap": 4,
-        "lesson": "G5_Multiply_fractions_by_integers"
+        "lesson": "G5_Multiplication_as_scaling"
        },
        "ccss": [
-        "4.NF.B.4"
+        "5.NF.B.5",
+        "5.NF.B.5.A"
        ],
-       "prompt": "Find the product.",
-       "form_prompt": "Find the product.",
+       "prompt": "Compare. Circle >, < or =.",
+       "form_prompt": "Compare. Circle >, < or =.",
        "form": "as on paper",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "8/9",
-       "accept": [
-        "8/9"
+       "kind": "choice",
+       "choices": [
+        "<",
+        ">",
+        "="
        ],
-       "paper_answer": "8/9",
-       "answer_full": "8/9",
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": ">",
+       "answer_full": ">",
        "points": 1,
-       "help": "Find the product.",
-       "read_aloud": "Find the product.",
+       "help": "Compare. Circle >, < or =. Is it <, > or =?",
+       "read_aloud": "Compare. Circle >, < or =. Is it <, > or =?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "5/4 × 20 ○ 20 < > =",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g5-priority/w16.html",
-        "cell": "youdo-4"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G5_Multiply_fractions_by_integers",
-        "title": "Multiply fractions by integers",
-        "url": "/lessons/g5-multiply-fractions-by-integers/",
-        "slug": "g5-multiply-fractions-by-integers",
+        "id": "G5_Multiplication_as_scaling",
+        "title": "Multiplication as scaling",
+        "url": "/lessons/g5-multiplication-as-scaling/",
+        "slug": "g5-multiplication-as-scaling",
         "week": "W12",
-        "problem": "You Do 3",
-        "helper": "Constant"
+        "problem": "You Do 4",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "5": "4",
+        "6": "5"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -5094,7 +5093,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 8,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -5129,18 +5128,6 @@
        {
         "level": "WARN",
         "where": "quiz-g5-priority W18 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g5-priority W18 3",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g5-priority W18 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -5252,54 +5239,59 @@
        "review_of": {
         "week": 16,
         "gap": 2,
-        "lesson": "G5_Calculate_with_metric_measures"
+        "lesson": "G5_Metric_measures"
        },
        "ccss": [
-        "5.MD.A.1"
+        "2.MD.A.1"
        ],
-       "prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
-       "form_prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
+       "prompt": "Circle all the units of length.",
+       "form_prompt": "Circle all the units of length.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "a) 2 kg",
-        "b) 1,208 g",
-        "c) 9.2 kg",
-        "d) 2,000 kg"
+        "mL",
+        "L",
+        "cm",
+        "mm",
+        "m",
+        "kg",
+        "km"
        ],
-       "answer": "a) 2 kg",
+       "answer": "cm; mm; m; km",
        "accept": [
-        "a) 2 kg",
-        "a",
-        "2 kg"
+        "cm",
+        "mm",
+        "m",
+        "km"
        ],
-       "paper_answer": "a) 2 kg",
-       "answer_full": "a) 2 kg (1,200 g + 800 g = 2,000 g)",
+       "paper_answer": "cm, km, mm, m",
+       "answer_full": "cm, km, mm, m",
        "points": 1,
-       "help": "Find the total of 1.2 kg and 800 g. Circle it. Is it a) 2 kg, b) 1,208 g, c) 9.2 kg or d) 2,000 kg?",
-       "read_aloud": "Find the total of 1.2 kg and 800 g. Circle it. Is it a) 2 kg, b) 1,208 g, c) 9.2 kg or d) 2,000 kg?",
+       "help": "Circle all the units of length.",
+       "read_aloud": "Circle all the units of length.",
        "model_boxes": false,
-       "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
+       "answer_line": "mL L cm mm m kg km",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G5_Calculate_with_metric_measures",
-        "title": "Calculate with metric measures",
-        "url": "/lessons/g5-calculate-with-metric-measures/",
-        "slug": "g5-calculate-with-metric-measures",
+        "id": "G5_Metric_measures",
+        "title": "Metric measures",
+        "url": "/lessons/g5-metric-measures/",
+        "slug": "g5-metric-measures",
         "week": "W16",
-        "problem": "You Do 6",
+        "problem": "You Do 1",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g5-priority-w18-4",
@@ -5308,43 +5300,56 @@
        "review_of": {
         "week": 14,
         "gap": 4,
-        "lesson": "G5_Fractions_as_division"
+        "lesson": "G5_Decimal_and_fraction_equivalents"
        },
        "ccss": [
-        "5.NF.B.3"
+        "4.NF.C.6"
        ],
-       "prompt": "Circle True or False for each one.",
-       "form_prompt": "Circle True or False for each one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal.",
+       "form_prompt": "Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. Fraction: (a) ___ Decimal: (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "33/100; 0.33",
        "accept": [
-        "1"
+        "33/100; 0.33",
+        "33/100, 0.33",
+        "33/100; .33",
+        "33/100, .33",
+        "33/100 and 0.33",
+        "33/100 and .33",
+        "33/100 = 0.33",
+        "33/100 = .33"
        ],
-       "paper_answer": "True",
-       "answer_full": "True. False (5 ÷ 8 = 0.625). True.",
+       "paper_answer": "33/100 = 0.33",
+       "answer_full": "33/100 = 0.33",
        "points": 1,
-       "help": "Circle True or False for each one.",
-       "read_aloud": "Circle True or False for each one.",
+       "help": "Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. What numbers are missing in the number sentence?",
+       "read_aloud": "Each small square is 1 hundredth. Write the shaded part as a fraction and as a decimal. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "1/2 = 1 ÷ 2 = 0.5 True False 5/8 = 1.6 True False 2/5 = 0.4 True False",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G5_Fractions_as_division",
-        "title": "Fractions as division",
-        "url": "/lessons/g5-fractions-as-division/",
-        "slug": "g5-fractions-as-division",
-        "week": "W14",
-        "problem": "You Do 6",
-        "helper": ""
+       "picture_ref": {
+        "html": "quiz-g5-priority/w18.html",
+        "cell": "youdo-3"
        },
-       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G5_Decimal_and_fraction_equivalents",
+        "title": "Decimal and fraction equivalents",
+        "url": "/lessons/g5-decimal-and-fraction-equivalents/",
+        "slug": "g5-decimal-and-fraction-equivalents",
+        "week": "W14",
+        "problem": "You Do 1",
+        "helper": "W"
+       },
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "23": "33",
+        "0.23": "0.33"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -5816,22 +5821,22 @@
        "ccss": [
         "4.MD.A.1"
        ],
-       "prompt": "Convert yards to feet.",
-       "form_prompt": "Convert yards to feet. 3 yards = ___ feet",
+       "prompt": "Convert feet to inches.",
+       "form_prompt": "Convert feet to inches. 2 feet = ___ inches",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "9",
+       "answer": "24",
        "accept": [
-        "9"
+        "24"
        ],
-       "paper_answer": "9",
-       "answer_full": "9",
+       "paper_answer": "24",
+       "answer_full": "24",
        "points": 1,
-       "help": "Convert yards to feet.",
-       "read_aloud": "Convert yards to feet.",
+       "help": "Convert feet to inches.",
+       "read_aloud": "Convert feet to inches.",
        "model_boxes": false,
-       "answer_line": "3 yards = ___ feet",
+       "answer_line": "2 feet = ___ inches",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -5845,7 +5850,7 @@
         "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
         "slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
         "week": "W18",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "conv_table"
        },
        "how": "as in the lesson, no number to change",
@@ -6770,24 +6775,22 @@
        "ccss": [
         "4.MD.B.4"
        ],
-       "prompt": "Find the difference between the longest shell and the shortest shell.",
-       "form_prompt": "Find the difference between the longest shell and the shortest shell. ___ inch",
+       "prompt": "Count the bead strings that are ¾ inch long.",
+       "form_prompt": "Count the bead strings that are ¾ inch long. ___ strings",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1",
-        "1¾ − ¾ = 1",
-        "4/4"
+        "3"
        ],
-       "paper_answer": "1¾ − ¾ = 1 inch",
-       "answer_full": "1¾ − ¾ = 1 inch",
+       "paper_answer": "3 strings",
+       "answer_full": "3 strings",
        "points": 1,
-       "help": "Find the difference between the longest shell and the shortest shell. How many inch?",
-       "read_aloud": "Find the difference between the longest shell and the shortest shell. How many inch?",
+       "help": "Count the bead strings that are ¾ inch long. How many strings?",
+       "read_aloud": "Count the bead strings that are ¾ inch long. How many strings?",
        "model_boxes": false,
-       "answer_line": "___ inch",
+       "answer_line": "___ strings",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -6801,7 +6804,7 @@
         "url": "/lessons/g5-fraction-line-plots/",
         "slug": "g5-fraction-line-plots",
         "week": "W20",
-        "problem": "You Do 4",
+        "problem": "Exit ticket 1",
         "helper": "fplot"
        },
        "how": "as in the lesson, no number to change",
@@ -7737,35 +7740,30 @@
        "n": 6,
        "section": "review",
        "review_of": {
-        "week": 24,
-        "gap": 4,
-        "lesson": "G5_Line_graphs"
+        "week": 25,
+        "gap": 3,
+        "lesson": "G5_Order_of_operations"
        },
        "ccss": [
-        "5.G.A.2"
+        "5.OA.A.1"
        ],
-       "prompt": "Circle when the tank stops losing water.",
-       "form_prompt": "Circle when the tank stops losing water.",
+       "prompt": "Number the steps. Then work it out.",
+       "form_prompt": "Number the steps on paper. Then work it out. (4 + 3) × 5 = ___",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) from 0 to 1 minute",
-        "b) from 2 to 3 minutes",
-        "c) from 4 to 5 minutes"
-       ],
-       "answer": "b) from 2 to 3 minutes",
+       "kind": "text",
+       "choices": [],
+       "answer": "35",
        "accept": [
-        "b) from 2 to 3 minutes",
-        "b",
-        "from 2 to 3 minutes"
+        "35",
+        "4 + 3 = 7, 7 × 5 = 35"
        ],
-       "paper_answer": "b) from 2 to 3 minutes",
-       "answer_full": "b) from 2 to 3 minutes",
+       "paper_answer": "4 + 3 = 7, 7 × 5 = 35",
+       "answer_full": "4 + 3 = 7, 7 × 5 = 35",
        "points": 1,
-       "help": "Circle when the tank stops losing water.",
-       "read_aloud": "Circle when the tank stops losing water.",
+       "help": "Number the steps. Then work it out.",
+       "read_aloud": "Number the steps. Then work it out.",
        "model_boxes": false,
-       "answer_line": "a) from 0 to 1 minute b) from 2 to 3 minutes c) from 4 to 5 minutes",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7774,13 +7772,13 @@
         "cell": "youdo-5"
        },
        "source_lesson": {
-        "id": "G5_Line_graphs",
-        "title": "Line graphs",
-        "url": "/lessons/g5-line-graphs/",
-        "slug": "g5-line-graphs",
-        "week": "W24",
-        "problem": "You Do 5",
-        "helper": "Name"
+        "id": "G5_Order_of_operations",
+        "title": "Order of operations",
+        "url": "/lessons/g5-order-of-operations/",
+        "slug": "g5-order-of-operations",
+        "week": "W25",
+        "problem": "You Do 3",
+        "helper": "Q"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -8379,9 +8377,9 @@
      "topic": "Mental math and estimation"
     },
     "w34": {
-     "name": "Week 1 quiz",
+     "name": "Week 2 quiz",
      "week": 34,
-     "unit_week": 1,
+     "unit_week": 2,
      "block": "Enrichment lessons",
      "subtitle": "Fractions and decimals",
      "paper": "quiz-g5-priority/w34.pdf",
@@ -8500,9 +8498,9 @@
        "ccss": [
         "5.OA.B.3"
        ],
-       "prompt": "Ana saves QR 5 each week. Write the pairs (week, riyals).",
-       "form_prompt": "Ana saves QR 5 each week. Write the pairs (week, riyals). Each y is ___ times x. Type the number for the last blank.",
-       "form": "as on paper",
+       "prompt": "Asma saves QR 5 each week. Write the pairs (week, riyals).",
+       "form_prompt": "Asma saves QR 5 each week. Write the pairs (week, riyals) on paper. Each y is ___ times x.",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "5",
@@ -8512,8 +8510,8 @@
        "paper_answer": "(0, 0); (1, 5); (2, 10); (3, 15); (4, 20)",
        "answer_full": "(0, 0), (1, 5), (2, 10), (3, 15), (4, 20). Each y is 5 times x.",
        "points": 1,
-       "help": "Ana saves QR 5 each week. Write the pairs (week, riyals).",
-       "read_aloud": "Ana saves QR 5 each week. Write the pairs (week, riyals).",
+       "help": "Asma saves QR 5 each week. Write the pairs (week, riyals).",
+       "read_aloud": "Asma saves QR 5 each week. Write the pairs (week, riyals).",
        "model_boxes": false,
        "answer_line": "Each y is ___ times x.",
        "scoring": "auto",
@@ -8552,42 +8550,48 @@
        "ccss": [
         "4.NBT.A.3"
        ],
-       "prompt": "Round 32,682.",
-       "form_prompt": "Round 32,682. To the nearest 1,000: (a) ___ To the nearest 10,000: (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "prompt": "Round 78,547 to the nearest:",
+       "form_prompt": "Round 78,547 to the nearest:",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "33,000; 30,000",
+       "answer": "78,550; 78,500; 79,000; 80,000",
        "accept": [
-        "33,000; 30,000",
-        "33000; 30000",
-        "33,000, 30,000"
+        "78,550; 78,500; 79,000; 80,000",
+        "78550; 78500; 79000; 80000",
+        "78,550, 78,500, 79,000, 80,000"
        ],
-       "paper_answer": "30,000",
-       "answer_full": "33,000; 30,000",
+       "paper_answer": "78,550; 78,500; 79,000; 80,000",
+       "answer_full": "78,550; 78,500; 79,000; 80,000",
        "points": 1,
-       "help": "Round 32,682.",
-       "read_aloud": "Round 32,682.",
+       "help": "Round 78,547 to the nearest:.",
+       "read_aloud": "Round 78,547 to the nearest:.",
        "model_boxes": false,
-       "answer_line": "To the nearest 1,000: ___ To the nearest 10,000: ___",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g5-priority/w34.html",
+        "cell": "youdo-2"
+       },
        "source_lesson": {
         "id": "G5_Round_any_integer",
         "title": "Round any integer",
         "url": "/lessons/g5-round-any-integer/",
         "slug": "g5-round-any-integer",
         "week": "W29",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 4",
+        "helper": "ans_table"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "34682": "32682",
-        "35000": "33000"
+        "68547": "78547",
+        "68500": "78500",
+        "68550": "78550",
+        "69000": "79000",
+        "70000": "80000"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -8598,16 +8602,16 @@
      "topic": "Add and subtract decimals within 1"
     },
     "w35": {
-     "name": "Week 2 quiz",
+     "name": "Week 3 quiz",
      "week": 35,
-     "unit_week": 2,
+     "unit_week": 3,
      "block": "Enrichment lessons",
      "subtitle": "Fractions and decimals",
      "paper": "quiz-g5-priority/w35.pdf",
      "key": "quiz-g5-priority/w35-key.pdf",
      "html": "quiz-g5-priority/w35.html",
      "key_html": "quiz-g5-priority/w35-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
@@ -8649,7 +8653,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 1
      },
      "items": [
       {
@@ -8764,31 +8768,28 @@
        "review_of": {
         "week": 29,
         "gap": 6,
-        "lesson": "G5_Form_ordered_pairs"
+        "lesson": "G5_Round_any_integer"
        },
        "ccss": [
-        "5.OA.B.3"
+        "5.NBT.A.1"
        ],
-       "prompt": "Nouf says the pair from the 3rd column is (6, 3). Circle Yes or No.",
-       "form_prompt": "Nouf says the pair from the 3rd column is (6, 3). Circle Yes or No.",
+       "prompt": "Round 46,372 to the nearest 1,000.",
+       "form_prompt": "Round 46,372 to the nearest 1,000. Rounded to the nearest 1,000: ___",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "No",
-        "Yes"
-       ],
-       "answer": "No",
+       "kind": "number",
+       "choices": [],
+       "answer": "46,000",
        "accept": [
-        "No",
-        "no"
+        "46,000",
+        "46000"
        ],
-       "paper_answer": "No",
-       "answer_full": "No. The 3rd column is x = 6, y = 12: (6, 12). Nouf swapped the terms.",
+       "paper_answer": "46,000",
+       "answer_full": "46,000",
        "points": 1,
-       "help": "Nouf says the pair from the 3rd column is (6, 3). Circle Yes or No. Is it No or Yes?",
-       "read_aloud": "Nouf says the pair from the 3rd column is (6, 3). Circle Yes or No. Is it No or Yes?",
+       "help": "Round 46,372 to the nearest 1,000.",
+       "read_aloud": "Round 46,372 to the nearest 1,000.",
        "model_boxes": false,
-       "answer_line": "No Yes The pair is ( ___ , ___ )",
+       "answer_line": "Rounded to the nearest 1,000: ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -8797,15 +8798,15 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G5_Form_ordered_pairs",
-        "title": "Form ordered pairs from corresponding terms",
-        "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
-        "slug": "g5-form-ordered-pairs-from-corresponding-terms",
+        "id": "G5_Round_any_integer",
+        "title": "Round any integer",
+        "url": "/lessons/g5-round-any-integer/",
+        "slug": "g5-round-any-integer",
         "week": "W29",
-        "problem": "You Do 4",
-        "helper": "big"
+        "problem": "You Do 1",
+        "helper": "nl"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -8817,9 +8818,9 @@
      "topic": "Decimals that make 1"
     },
     "w36": {
-     "name": "Week 3 quiz",
+     "name": "Week 4 quiz",
      "week": 36,
-     "unit_week": 3,
+     "unit_week": 4,
      "block": "Enrichment lessons",
      "subtitle": "Fractions and decimals",
      "paper": "quiz-g5-priority/w36.pdf",
@@ -9087,9 +9088,9 @@
      "topic": "Add and subtract decimals across 1"
     },
     "w37": {
-     "name": "Week 4 quiz",
+     "name": "Week 5 quiz",
      "week": 37,
-     "unit_week": 4,
+     "unit_week": 5,
      "block": "Enrichment lessons",
      "subtitle": "Fractions and decimals",
      "paper": "quiz-g5-priority/w37.pdf",
@@ -9283,7 +9284,7 @@
         "url": "/lessons/g4-add-and-subtract-decimals-across-1/",
         "slug": "g4-add-and-subtract-decimals-across-1",
         "week": "W36",
-        "problem": "You Do 4",
+        "problem": "You Do 3",
         "helper": ""
        },
        "how": "numbers changed",
@@ -9354,9 +9355,9 @@
      "topic": "Subtract decimals; quick ways to add and subtract"
     },
     "w38": {
-     "name": "Week 5 quiz",
+     "name": "Week 6 quiz",
      "week": 38,
-     "unit_week": 5,
+     "unit_week": 6,
      "block": "Enrichment lessons",
      "subtitle": "Fractions and decimals",
      "paper": "quiz-g5-priority/w38.pdf",
@@ -9412,22 +9413,14 @@
         "5.OA.B.3"
        ],
        "prompt": "Find the rule. Find the next term.",
-       "form_prompt": "Find the rule. Find the next term. 2.56, 2.69, 2.82, ... Rule: add (a) ___ Next term: (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Find the rule. Find the next term. Rule: add ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "0.13; 2.95",
+       "answer": "add 0.13; 2.95",
        "accept": [
-        "0.13; 2.95",
-        ".13; 2.95",
         "add 0.13; 2.95",
-        "+ 0.13; 2.95",
-        "+0.13; 2.95",
-        "0.13, 2.95",
-        ".13, 2.95",
-        "add 0.13, 2.95",
-        "+ 0.13, 2.95",
-        "+0.13, 2.95"
+        "add 0.13, 2.95"
        ],
        "paper_answer": "add 0.13; 2.95",
        "answer_full": "add 0.13; 2.95",

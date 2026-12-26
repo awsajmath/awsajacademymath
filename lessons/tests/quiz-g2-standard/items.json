@@ -4460,7 +4460,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -4489,24 +4489,18 @@
        {
         "level": "WARN",
         "where": "quiz-g2-standard W13 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
         "where": "quiz-g2-standard W13 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-standard W13 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -4615,7 +4609,7 @@
         "2.MD.B.5"
        ],
        "prompt": "Complete the column addition. The lengths are in cm.",
-       "form_prompt": "Complete the column addition. The lengths are in cm. 78 + 15 = ___ Type the total.",
+       "form_prompt": "Complete the column addition. The lengths are in cm. 68 + 25 = ___ Type the total.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -4633,7 +4627,10 @@
        "scoring": "auto",
        "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g2-standard/w13.html",
+        "cell": "youdo-2"
+       },
        "source_lesson": {
         "id": "G2_Add_lengths",
         "title": "Add lengths",
@@ -4644,10 +4641,10 @@
         "helper": "colc"
        },
        "how": "numbers changed",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
-        "35": "15",
-        "48": "78",
+        "35": "25",
+        "48": "68",
         "83": "93"
        },
        "next": {
@@ -4662,44 +4659,46 @@
        "review_of": {
         "week": 12,
         "gap": 1,
-        "lesson": "G2_Measure_in_millimetres"
+        "lesson": "G2_Add_and_subtract_on_a_number_line"
        },
        "ccss": [
-        "2.MD.A.1"
+        "2.MD.B.6",
+        "2.NBT.B.5"
        ],
-       "prompt": "Circle the longer length.",
-       "form_prompt": "Circle the longer length.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "1 cm",
-        "1 mm"
-       ],
-       "answer": "1 cm",
+       "prompt": "Find 49 − 21. Draw the jumps back.",
+       "form_prompt": "Find 49 − 21. Draw the jumps back. Jump (a) ___ tens and (b) ___ ones. 49 − 21 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 1; 28",
        "accept": [
-        "1 cm"
+        "2; 1; 28",
+        "2, 1, 28"
        ],
-       "paper_answer": "1 cm",
-       "answer_full": "1 cm",
+       "paper_answer": "28",
+       "answer_full": "2 tens and 1 one · 39, 29, 28 · 49 − 21 = 28",
        "points": 1,
-       "help": "Circle the longer length. Is it 1 cm or 1 mm?",
-       "read_aloud": "Circle the longer length. Is it 1 cm or 1 mm?",
+       "help": "Find 49 − 21. Draw the jumps back. What is 49 minus 21?",
+       "read_aloud": "Find 49 − 21. Draw the jumps back. What is 49 minus 21?",
        "model_boxes": false,
-       "answer_line": "1 cm 1 mm",
+       "answer_line": "Jump ___ tens and ___ ones. 49 − 21 = ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G2_Measure_in_millimetres",
-        "title": "Measure in millimeters",
-        "url": "/lessons/g2-measure-in-millimetres/",
-        "slug": "g2-measure-in-millimetres",
-        "week": "W12",
-        "problem": "You Do 3",
-        "helper": ""
+       "picture_ref": {
+        "html": "quiz-g2-standard/w13.html",
+        "cell": "youdo-3"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "source_lesson": {
+        "id": "G2_Add_and_subtract_on_a_number_line",
+        "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+        "url": "/lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
+        "slug": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
+        "week": "W12",
+        "problem": "You Do 6",
+        "helper": "draw_line"
+       },
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -4714,51 +4713,46 @@
        "review_of": {
         "week": 9,
         "gap": 4,
-        "lesson": "G2_Inverse_operations"
+        "lesson": "G2_Complements_to_100"
        },
        "ccss": [
-        "2.NBT.B.7"
+        "2.NBT.B.5"
        ],
-       "prompt": "Saad says 85 − 32 = 63. Check it. Fix it.",
-       "form_prompt": "Saad says 85 − 32 = 63. Check it. 63 + 32 = (a) ___ Is Saad correct? Type Yes or No: (b) ___ Fix it. 85 − 32 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Find the complement to 100.",
+       "form_prompt": "Find the complement to 100. 26 + ___ = 100",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "95; No; 53",
+       "answer": "74",
        "accept": [
-        "95; No; 53",
-        "95;No;53",
-        "95, No, 53",
-        "95; no; 53",
-        "95;no;53",
-        "95, no, 53"
+        "74"
        ],
-       "paper_answer": "53",
-       "answer_full": "63 + 32 = 95, so No. 85 − 32 = 53",
+       "paper_answer": "74",
+       "answer_full": "74",
        "points": 1,
-       "help": "Saad says 85 − 32 = 63. Check it. Fix it. What is 63 plus 32? What is 85 minus 32?",
-       "read_aloud": "Saad says 85 − 32 = 63. Check it. Fix it. What is 63 plus 32? What is 85 minus 32?",
+       "help": "Find the complement to 100. What number is missing in 26 plus box equals 100?",
+       "read_aloud": "Find the complement to 100. What number is missing in 26 plus box equals 100?",
        "model_boxes": false,
-       "answer_line": "63 + 32 = ___ Correct? Yes / No 85 − 32 = ___",
+       "answer_line": "26 + ___ = 100",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-standard/w13.html",
-        "cell": "youdo-4"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G2_Inverse_operations",
-        "title": "Inverse operations",
-        "url": "/lessons/g2-inverse-operations/",
-        "slug": "g2-inverse-operations",
+        "id": "G2_Complements_to_100",
+        "title": "Complements to 100",
+        "url": "/lessons/g2-complements-to-100/",
+        "slug": "g2-complements-to-100",
         "week": "W09",
-        "problem": "You Do 3",
-        "helper": "PW"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "46": "26",
+        "54": "74"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -5033,7 +5027,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 3,
+      "warn": 4,
       "findings": [
        {
         "level": "WARN",
@@ -5049,13 +5043,19 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g2-standard W15 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g2-standard W15 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
@@ -5202,7 +5202,7 @@
         "helper": "measure"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5265,44 +5265,44 @@
        "n": 5,
        "section": "review",
        "review_of": {
-        "week": 14,
-        "gap": 1,
-        "lesson": "G2_Subtract_lengths"
+        "week": 13,
+        "gap": 2,
+        "lesson": "G2_Metres_centimetres_and_millimetres"
        },
        "ccss": [
-        "2.MD.B.5"
+        "2.MD.A.1"
        ],
-       "prompt": "Complete the column subtraction. The lengths are in cm.",
-       "form_prompt": "Complete the column subtraction. The lengths are in cm. 94 − 57 = ___ cm",
-       "form": "rephrased",
-       "kind": "number",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 50 cm ___ 1 m",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "37",
+       "answer": "<",
        "accept": [
-        "37"
+        "<"
        ],
-       "paper_answer": "37 cm",
-       "answer_full": "37 cm",
+       "paper_answer": "<",
+       "answer_full": "< (1 m = 100 cm)",
        "points": 1,
-       "help": "Complete the column subtraction. The lengths are in cm.",
-       "read_aloud": "Complete the column subtraction. The lengths are in cm.",
+       "help": "Write <, > or =.",
+       "read_aloud": "Write <, > or =.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "50 cm ___ 1 m",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G2_Subtract_lengths",
-        "title": "Subtract lengths",
-        "url": "/lessons/g2-subtract-lengths/",
-        "slug": "g2-subtract-lengths",
-        "week": "W14",
-        "problem": "You Do 3",
-        "helper": "colc"
+        "id": "G2_Metres_centimetres_and_millimetres",
+        "title": "Meters, centimeters and millimeters",
+        "url": "/lessons/g2-metres-centimetres-and-millimetres/",
+        "slug": "g2-metres-centimetres-and-millimetres",
+        "week": "W13",
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5354,7 +5354,7 @@
         "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
         "slug": "g2-estimate-on-a-number-line-to-1000",
         "week": "W11",
-        "problem": "You Do 4",
+        "problem": "You Do 3",
         "helper": "nl"
        },
        "how": "numbers changed",
@@ -5406,7 +5406,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -5422,9 +5422,15 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g2-standard W16 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g2-standard W16 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -5434,7 +5440,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
@@ -5526,7 +5532,7 @@
         "helper": "cmp"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
         "20": "10",
         "50": "30",
@@ -5601,12 +5607,13 @@
         "2.MD.B.5"
        ],
        "prompt": "Subtract.",
-       "form_prompt": "Subtract. 75 cm − 13 cm = ___ cm",
+       "form_prompt": "Subtract.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "measure",
        "choices": [],
-       "answer": "62",
+       "answer": "62 cm",
        "accept": [
+        "62 cm",
         "62"
        ],
        "paper_answer": "62 cm",
@@ -5630,7 +5637,7 @@
         "helper": ""
        },
        "how": "numbers changed",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
         "23": "13",
         "65": "75",
@@ -5648,44 +5655,45 @@
        "review_of": {
         "week": 12,
         "gap": 4,
-        "lesson": "G2_Measure_in_millimetres"
+        "lesson": "G2_Measure_in_metres_and_centimetres"
        },
        "ccss": [
-        "2.MD.A.1"
+        "2.MD.A.1",
+        "2.MD.A.2"
        ],
-       "prompt": "Circle the longer length.",
-       "form_prompt": "Circle the longer length.",
+       "prompt": "Find the length of the marker.",
+       "form_prompt": "Find the length of the marker. ___ cm",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "1 cm",
-        "1 mm"
-       ],
-       "answer": "1 cm",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
        "accept": [
-        "1 cm"
+        "11"
        ],
-       "paper_answer": "1 cm",
-       "answer_full": "1 cm",
+       "paper_answer": "11 cm",
+       "answer_full": "11 cm",
        "points": 1,
-       "help": "Circle the longer length. Is it 1 cm or 1 mm?",
-       "read_aloud": "Circle the longer length. Is it 1 cm or 1 mm?",
+       "help": "Find the length of the marker. How many cm?",
+       "read_aloud": "Find the length of the marker. How many cm?",
        "model_boxes": false,
-       "answer_line": "1 cm 1 mm",
+       "answer_line": "___ cm",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G2_Measure_in_millimetres",
-        "title": "Measure in millimeters",
-        "url": "/lessons/g2-measure-in-millimetres/",
-        "slug": "g2-measure-in-millimetres",
-        "week": "W12",
-        "problem": "You Do 3",
-        "helper": ""
+       "picture_ref": {
+        "html": "quiz-g2-standard/w16.html",
+        "cell": "youdo-4"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "source_lesson": {
+        "id": "G2_Measure_in_metres_and_centimetres",
+        "title": "Measure in meters and centimeters",
+        "url": "/lessons/g2-measure-in-metres-and-centimetres/",
+        "slug": "g2-measure-in-metres-and-centimetres",
+        "week": "W12",
+        "problem": "You Do 4",
+        "helper": "on_ruler"
+       },
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -6751,7 +6759,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -6767,6 +6775,12 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g2-standard W20 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g2-standard W20 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -6779,13 +6793,13 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-standard W20 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+        "where": "quiz-g2-standard W20 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 3
      },
      "items": [
       {
@@ -6833,7 +6847,7 @@
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6912,8 +6926,8 @@
        "paper_answer": "seconds",
        "answer_full": "seconds",
        "points": 1,
-       "help": "It takes 10 ___ to do 5 star jumps. Circle the unit. Is it seconds, minutes or hours?",
-       "read_aloud": "It takes 10 ___ to do 5 star jumps. Circle the unit. Is it seconds, minutes or hours?",
+       "help": "It takes 10 blank to do 5 star jumps. Circle the unit. Is it seconds, minutes or hours?",
+       "read_aloud": "It takes 10 blank to do 5 star jumps. Circle the unit. Is it seconds, minutes or hours?",
        "model_boxes": false,
        "answer_line": "seconds minutes hours",
        "scoring": "auto",
@@ -6930,7 +6944,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7002,27 +7016,27 @@
        "review_of": {
         "week": 16,
         "gap": 4,
-        "lesson": "G2_Show_measurement_data_on_a_line_plot"
+        "lesson": "G2_Solve_longer_by_problems_bar_models"
        },
        "ccss": [
-        "2.MD.D.9"
+        "2.MD.B.5"
        ],
-       "prompt": "Find the length with the most Xs.",
-       "form_prompt": "Find the length with the most Xs. ___ inches",
+       "prompt": "The green ribbon is 19 cm. The black ribbon is 44 cm. Find how much longer the black ribbon is.",
+       "form_prompt": "The green ribbon is 19 cm. The black ribbon is 44 cm. Find how much longer the black ribbon is. 44 + / − 19 = ? ? = ___ cm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "25",
        "accept": [
-        "4"
+        "25"
        ],
-       "paper_answer": "4 inches",
-       "answer_full": "4 inches",
+       "paper_answer": "44 − 19 = ?",
+       "answer_full": "44 − 19 = ? · ? = 25 cm",
        "points": 1,
-       "help": "Find the length with the most Xs. How many inches?",
-       "read_aloud": "Find the length with the most Xs. How many inches?",
+       "help": "The green ribbon is 19 cm. The black ribbon is 44 cm. Find how much longer the black ribbon is.",
+       "read_aloud": "The green ribbon is 19 cm. The black ribbon is 44 cm. Find how much longer the black ribbon is.",
        "model_boxes": false,
-       "answer_line": "___ inches",
+       "answer_line": "44 + / − 19 = ? ? = ___ cm",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7031,17 +7045,21 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "G2_Show_measurement_data_on_a_line_plot",
-        "title": "Show measurement data on a line plot",
-        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
-        "slug": "g2-show-measurement-data-on-a-line-plot",
+        "id": "G2_Solve_longer_by_problems_bar_models",
+        "title": "Solve 'longer by' problems using bar models",
+        "url": "/lessons/g2-solve-longer-by-problems-using-bar-models/",
+        "slug": "g2-solve-longer-by-problems-using-bar-models",
         "week": "W16",
-        "problem": "You Do 5",
-        "helper": "line_plot"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "29": "19",
+        "64": "44",
+        "35": "25"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -7309,7 +7327,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -7334,10 +7352,22 @@
         "where": "quiz-g2-standard W22 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-standard W22 5",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-standard W22 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
@@ -7589,7 +7619,7 @@
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7603,46 +7633,44 @@
        "review_of": {
         "week": 18,
         "gap": 4,
-        "lesson": "G2_Find_change"
+        "lesson": "G2_Subtract_money"
        },
        "ccss": [
         "2.MD.C.8"
        ],
-       "prompt": "A pen costs 60 dh. You pay with QR 1. How much change?",
-       "form_prompt": "A pen costs 60 dh. You pay with QR 1. How much change? 100 dh − 60 dh = ___ dh",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Subtract the money.",
+       "form_prompt": "Subtract the money. QR 6 and 75 dh − QR 2 and 40 dh = QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "40",
+       "answer": "4; 35",
        "accept": [
-        "40"
+        "4; 35",
+        "4, 35"
        ],
-       "paper_answer": "40 dh",
-       "answer_full": "40 dh",
+       "paper_answer": "QR 4 and 35 dh",
+       "answer_full": "QR 4 and 35 dh",
        "points": 1,
-       "help": "A pen costs 60 dh. You pay with QR 1. How much change?",
-       "read_aloud": "A pen costs 60 dh. You pay with QR 1. How much change?",
+       "help": "Subtract the money.",
+       "read_aloud": "Subtract the money.",
        "model_boxes": false,
-       "answer_line": "100 dh − 60 dh = ___ dh",
+       "answer_line": "QR 6 and 75 dh − QR 2 and 40 dh = QR ___ and ___ dh",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G2_Find_change",
-        "title": "Find change (riyals and dirhams)",
-        "url": "/lessons/g2-find-change-us-dollars-cents/",
-        "slug": "g2-find-change-us-dollars-cents",
+        "id": "G2_Subtract_money",
+        "title": "Subtract money (riyals and dirhams)",
+        "url": "/lessons/g2-subtract-money-us-dollars-cents/",
+        "slug": "g2-subtract-money-us-dollars-cents",
         "week": "W18",
-        "problem": "You Do 2",
+        "problem": "Exit ticket 1",
         "helper": ""
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "70": "60",
-        "30": "40"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -7993,7 +8021,7 @@
      "key": "quiz-g2-standard/w24-key.pdf",
      "html": "quiz-g2-standard/w24.html",
      "key_html": "quiz-g2-standard/w24-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
@@ -8041,13 +8069,13 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-standard W24 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+        "where": "quiz-g2-standard W24 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 1
      },
      "items": [
       {
@@ -8120,8 +8148,8 @@
        "paper_answer": "5 − 3 = 2 more",
        "answer_full": "5 − 3 = 2 more",
        "points": 1,
-       "help": "Find how many more children have a cat than a fish.",
-       "read_aloud": "Find how many more children have a cat than a fish.",
+       "help": "Find how many more children have a cat than a fish. What numbers are missing in the number sentence?",
+       "read_aloud": "Find how many more children have a cat than a fish. What numbers are missing in the number sentence?",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -8141,7 +8169,7 @@
         "helper": "C4"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -8153,46 +8181,51 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 20,
-        "gap": 4,
-        "lesson": "G2_Minutes_and_seconds"
+        "week": 19,
+        "gap": 5,
+        "lesson": "G2_Read_time_on_a_digital_clock"
        },
        "ccss": [
         "2.MD.C.7"
        ],
-       "prompt": "Write the month after June.",
-       "form_prompt": "Write the month after June.",
-       "form": "as on paper",
+       "prompt": "Write the time on the digital clock.",
+       "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "July",
+       "answer": "10; 40",
        "accept": [
-        "July",
-        "july"
+        "10; 40",
+        "10, 40"
        ],
-       "paper_answer": "July",
-       "answer_full": "July",
+       "paper_answer": "10:40",
+       "answer_full": "10:40",
        "points": 1,
-       "help": "Write the month after June. What number is missing in box?",
-       "read_aloud": "Write the month after June. What number is missing in box?",
+       "help": "Write the time on the digital clock.",
+       "read_aloud": "Write the time on the digital clock.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G2_Years_months_and_days",
-        "title": "Years, months and days",
-        "url": "/lessons/g2-years-months-and-days/",
-        "slug": "g2-years-months-and-days",
-        "week": "W19",
-        "problem": "You Do 2",
-        "helper": "Constant"
+       "picture_ref": {
+        "html": "quiz-g2-standard/w24.html",
+        "cell": "youdo-2"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
-       "numbers_changed": {},
+       "source_lesson": {
+        "id": "G2_Read_time_on_a_digital_clock",
+        "title": "Read time on a digital clock",
+        "url": "/lessons/g2-read-time-on-a-digital-clock/",
+        "slug": "g2-read-time-on-a-digital-clock",
+        "week": "W19",
+        "problem": "You Do 5",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "50": "40"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -8478,7 +8511,7 @@
      "key": "quiz-g2-standard/w26-key.pdf",
      "html": "quiz-g2-standard/w26.html",
      "key_html": "quiz-g2-standard/w26-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
@@ -8518,7 +8551,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -8555,10 +8588,16 @@
         "where": "quiz-g2-standard W26 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-standard W26 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 5
+      "layout_warn": 0
      },
      "items": [
       {
@@ -8669,37 +8708,39 @@
        "ccss": [
         "2.G.A.3"
        ],
-       "prompt": "Complete to make 1 whole.",
-       "form_prompt": "Complete to make 1 whole. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "All the parts are shaded. Complete.",
+       "form_prompt": "All the parts are shaded. Complete. ___ thirds = 1 whole",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3"
        ],
-       "paper_answer": "1 and 1",
-       "answer_full": "1 and 1 (1 quarter; 1 half)",
+       "paper_answer": "3 thirds = 1 whole",
+       "answer_full": "3 thirds = 1 whole",
        "points": 1,
-       "help": "Complete to make 1 whole.",
-       "read_aloud": "Complete to make 1 whole.",
+       "help": "All the parts are shaded. Complete.",
+       "read_aloud": "All the parts are shaded. Complete.",
        "model_boxes": false,
-       "answer_line": "3 quarters and ___ quarter make 1 whole. 1 half and ___ half make 1 whole.",
-       "scoring": "teacher",
-       "picture": false,
+       "answer_line": "___ thirds = 1 whole",
+       "scoring": "auto",
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g2-standard/w26.html",
+        "cell": "youdo-2"
+       },
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
         "slug": "g2-understand-the-whole",
         "week": "W24",
-        "problem": "You Do 4",
-        "helper": "Constant"
+        "problem": "Exit ticket 1",
+        "helper": "BAR"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -8751,7 +8792,7 @@
         "helper": "C4"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -8790,7 +8831,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 4,
       "findings": [
        {
         "level": "WARN",
@@ -8815,16 +8856,10 @@
         "where": "quiz-g2-standard W28 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-standard W28 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 1
      },
      "items": [
       {
@@ -8993,45 +9028,53 @@
        "n": 4,
        "section": "review",
        "review_of": {
-        "week": 24,
-        "gap": 4,
-        "lesson": "G2_Understand_the_whole"
+        "week": 23,
+        "gap": 5,
+        "lesson": "G2_Collect_and_represent_data"
        },
        "ccss": [
-        "2.G.A.3"
+        "2.MD.D.10"
        ],
-       "prompt": "Complete to make 1 whole.",
-       "form_prompt": "Complete to make 1 whole. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Make a tally chart for the shapes.",
+       "form_prompt": "Make a tally chart for the shapes on paper. How many circles? (a) ___ How many stars? (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "7; 6",
        "accept": [
-        "1"
+        "7; 6",
+        "7;6",
+        "7, 6"
        ],
-       "paper_answer": "1 and 1",
-       "answer_full": "1 and 1 (1 quarter; 1 half)",
+       "paper_answer": "circle 7, star 6",
+       "answer_full": "circle 7, star 6",
        "points": 1,
-       "help": "Complete to make 1 whole.",
-       "read_aloud": "Complete to make 1 whole.",
+       "help": "Make a tally chart for the shapes.",
+       "read_aloud": "Make a tally chart for the shapes.",
        "model_boxes": false,
-       "answer_line": "3 quarters and ___ quarter make 1 whole. 1 half and ___ half make 1 whole.",
-       "scoring": "teacher",
-       "picture": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
        "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G2_Understand_the_whole",
-        "title": "Understand the whole",
-        "url": "/lessons/g2-understand-the-whole/",
-        "slug": "g2-understand-the-whole",
-        "week": "W24",
-        "problem": "You Do 4",
-        "helper": "Constant"
+       "picture_ref": {
+        "html": "quiz-g2-standard/w28.html",
+        "cell": "youdo-3"
        },
-       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G2_Collect_and_represent_data",
+        "title": "Collect and represent data",
+        "url": "/lessons/g2-collect-and-represent-data/",
+        "slug": "g2-collect-and-represent-data",
+        "week": "W23",
+        "problem": "You Do 5",
+        "helper": "mixed"
+       },
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "4": "6",
+        "6": "7"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."

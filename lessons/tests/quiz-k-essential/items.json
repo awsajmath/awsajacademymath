@@ -1689,7 +1689,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 2
      },
      "items": [
       {
@@ -1854,45 +1854,54 @@
        "review_of": {
         "week": 3,
         "gap": 4,
-        "lesson": "K_1_less"
+        "lesson": "K_1_more"
        },
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Find 1 less than 7.",
-       "form_prompt": "Find 1 less than 7. 1 less than 7 is ___ .",
+       "prompt": "Which is 1 more than 6? Circle it.",
+       "form_prompt": "Which is 1 more than 6? Circle it.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "6",
-       "accept": [
-        "6"
+       "kind": "choice",
+       "choices": [
+        "5",
+        "7",
+        "8"
        ],
-       "paper_answer": "6",
-       "answer_full": "6",
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7",
        "points": 1,
-       "help": "Find 1 less than 7. What is 1 less than 7?",
-       "read_aloud": "Find 1 less than 7. What is 1 less than 7?",
+       "help": "Which is 1 more than 6? Circle it. Is it 5, 7 or 8?",
+       "read_aloud": "Which is 1 more than 6? Circle it. Is it 5, 7 or 8?",
        "model_boxes": false,
-       "answer_line": "1 less than 7 is ___ .",
+       "answer_line": "5 7 8",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-k-essential/w07.html",
+        "cell": "youdo-3"
+       },
        "source_lesson": {
-        "id": "K_1_less",
-        "title": "1 less",
-        "url": "/lessons/k-1-less/",
-        "slug": "k-1-less",
+        "id": "K_1_more",
+        "title": "1 more",
+        "url": "/lessons/k-1-more/",
+        "slug": "k-1-more",
         "week": "W03",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 7",
+        "helper": "TEN"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "9": "7",
-        "8": "6"
+        "6": "5",
+        "7": "6",
+        "8": "7",
+        "9": "8"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2025,28 +2034,26 @@
        "review_of": {
         "week": 6,
         "gap": 2,
-        "lesson": "K_Count_within_20"
+        "lesson": "K_1_more_and_1_less"
        },
        "ccss": [
-        "K.CC.A.1",
-        "K.CC.A.2"
+        "K.CC.B.4"
        ],
-       "prompt": "Count on. Then count back. Fill in the tracks.",
-       "form_prompt": "Count on. Then count back. Fill in the tracks. 10, 11, 12, (a) ___, (b) ___. 20, 19, (c) ___, (d) ___, (e) ___. Type the answers in order, with a ; between them.",
-       "form": "as on paper",
+       "prompt": "Write 1 less and 1 more than 15.",
+       "form_prompt": "Write 1 less and 1 more than 15. Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "13; 14; 18; 17; 16",
+       "answer": "14; 16",
        "accept": [
-        "13; 14; 18; 17; 16",
-        "13, 14, 18, 17, 16",
-        "13, 14; 18, 17, 16"
+        "14; 16",
+        "14, 16"
        ],
-       "paper_answer": "13, 14",
-       "answer_full": "13, 14. 18, 17, 16.",
+       "paper_answer": "14 and 16",
+       "answer_full": "14 and 16",
        "points": 1,
-       "help": "Count on. Then count back. Fill in the tracks.",
-       "read_aloud": "Count on. Then count back. Fill in the tracks.",
+       "help": "Write 1 less and 1 more than 15.",
+       "read_aloud": "Write 1 less and 1 more than 15.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2057,13 +2064,13 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "K_Count_within_20",
-        "title": "Count within 20",
-        "url": "/lessons/k-count-within-20/",
-        "slug": "k-count-within-20",
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
+        "slug": "k-1-more-and-1-less",
         "week": "W06",
-        "problem": "You Do 3",
-        "helper": "stack_svgs"
+        "problem": "You Do 8",
+        "helper": "ml3"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -2496,7 +2503,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -2524,13 +2531,19 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-k-essential W10 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-k-essential W10 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 5
      },
      "items": [
       {
@@ -2679,7 +2692,7 @@
         "helper": "pencil_packs"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2691,45 +2704,41 @@
        "n": 4,
        "section": "review",
        "review_of": {
-        "week": 6,
-        "gap": 4,
-        "lesson": "K_Count_within_20"
+        "week": 7,
+        "gap": 3,
+        "lesson": "K_Compare_numbers_to_20"
        },
        "ccss": [
-        "K.CC.A.1",
-        "K.CC.A.2"
+        "K.CC.C.7"
        ],
-       "prompt": "Count the frogs. Write how many.",
-       "form_prompt": "Count the frogs. Write how many. There are ___ frogs.",
-       "form": "as on paper",
+       "prompt": "Circle the words that fit.",
+       "form_prompt": "Circle the words that fit. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "11",
+       "answer": "1",
        "accept": [
-        "11"
+        "1"
        ],
-       "paper_answer": "11",
-       "answer_full": "11",
+       "paper_answer": "1 ten and 3 ones",
+       "answer_full": "1 ten and 3 ones (13) is less than 14.",
        "points": 1,
-       "help": "Count the frogs. Write how many. How many frogs?",
-       "read_aloud": "Count the frogs. Write how many. How many frogs?",
+       "help": "Circle the words that fit.",
+       "read_aloud": "Circle the words that fit.",
        "model_boxes": false,
-       "answer_line": "There are ___ frogs.",
+       "answer_line": "1 ten and 3 ones is greater than less than 14.",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-k-essential/w10.html",
-        "cell": "youdo-3"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "K_Count_within_20",
-        "title": "Count within 20",
-        "url": "/lessons/k-count-within-20/",
-        "slug": "k-count-within-20",
-        "week": "W06",
-        "problem": "You Do 5",
-        "helper": "scat_pics"
+        "id": "K_Compare_numbers_to_20",
+        "title": "Compare numbers to 20",
+        "url": "/lessons/k-compare-numbers-to-20/",
+        "slug": "k-compare-numbers-to-20",
+        "week": "W07",
+        "problem": "You Do 6",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -2781,7 +2790,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -2812,16 +2821,10 @@
         "where": "quiz-k-essential W11 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-essential W11 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -3082,15 +3085,15 @@
        "n": 6,
        "section": "review",
        "review_of": {
-        "week": 7,
-        "gap": 4,
-        "lesson": "K_Order_numbers_to_20"
+        "week": 4,
+        "gap": 7,
+        "lesson": "K_Fewer_more_same"
        },
        "ccss": [
-        "K.CC.C.7"
+        "K.CC.C.6"
        ],
-       "prompt": "Circle the words that fit.",
-       "form_prompt": "Circle the words that fit. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the box with fewer apples.",
+       "form_prompt": "Circle the box with fewer apples. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -3098,13 +3101,13 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "3 is less than 4",
-       "answer_full": "3 is less than 4.",
+       "paper_answer": "B",
+       "answer_full": "B (7)",
        "points": 1,
-       "help": "Circle the words that fit.",
-       "read_aloud": "Circle the words that fit.",
+       "help": "Circle the box with fewer apples.",
+       "read_aloud": "Circle the box with fewer apples.",
        "model_boxes": false,
-       "answer_line": "3 is greater than less than 4.",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -3113,19 +3116,18 @@
         "cell": "youdo-5"
        },
        "source_lesson": {
-        "id": "K_Compare_numbers",
-        "title": "Compare numbers",
-        "url": "/lessons/k-compare-numbers/",
-        "slug": "k-compare-numbers",
-        "week": "W11",
-        "problem": "You Do 4",
-        "helper": "towers"
+        "id": "K_Fewer_more_same",
+        "title": "Fewer, more, same",
+        "url": "/lessons/k-fewer-more-same/",
+        "slug": "k-fewer-more-same",
+        "week": "W04",
+        "problem": "You Do 5",
+        "helper": "kboxes"
        },
        "how": "numbers changed",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "4": "3",
-        "5": "4"
+        "6": "7"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3890,30 +3892,30 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 12,
-        "gap": 2,
-        "lesson": "K_Count_by_making_groups_of_tens"
+        "week": 8,
+        "gap": 6,
+        "lesson": "K_Understand_20"
        },
        "ccss": [
         "K.CC.A.3",
         "K.NBT.A.1"
        ],
-       "prompt": "How many tens?",
-       "form_prompt": "How many tens? ___ tens",
-       "form": "as on paper",
+       "prompt": "Draw 10 more counters. Make 20.",
+       "form_prompt": "Draw 10 more counters. Make 20. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
-       "paper_answer": "2",
-       "answer_full": "2",
+       "paper_answer": "10 counters in the second frame",
+       "answer_full": "10 counters in the second frame",
        "points": 1,
-       "help": "How many tens?",
-       "read_aloud": "How many tens?",
+       "help": "Draw 10 more counters. Make 20.",
+       "read_aloud": "Draw 10 more counters. Make 20.",
        "model_boxes": false,
-       "answer_line": "___ tens",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -3926,12 +3928,12 @@
         "title": "Understand 20",
         "url": "/lessons/k-understand-20/",
         "slug": "k-understand-20",
-        "week": "W14",
-        "problem": "You Do 1",
-        "helper": "pencil_packs"
+        "week": "W08",
+        "problem": "You Do 6",
+        "helper": "teen_v"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3945,28 +3947,27 @@
        "review_of": {
         "week": 10,
         "gap": 4,
-        "lesson": "K_Count_from_50_to_100"
+        "lesson": "K_1_more_1_less"
        },
        "ccss": [
-        "K.CC.A.1"
+        "K.CC.B.4"
        ],
-       "prompt": "Aisha counts backward from 85. Fill the 3 empty boxes.",
-       "form_prompt": "Aisha counts backward from 85. Fill the 3 empty boxes. Type the 3 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "17 counters. Add 1 more. How many now?",
+       "form_prompt": "17 counters. Add 1 more. How many now? 1 more: ___",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "82; 81; 80",
+       "answer": "18",
        "accept": [
-        "82; 81; 80",
-        "82, 81, 80"
+        "18"
        ],
-       "paper_answer": "82, 81, 80",
-       "answer_full": "82, 81, 80",
+       "paper_answer": "1 more than 17 is 18",
+       "answer_full": "1 more than 17 is 18.",
        "points": 1,
-       "help": "Aisha counts backward from 85. Fill the 3 empty boxes.",
-       "read_aloud": "Aisha counts backward from 85. Fill the 3 empty boxes.",
+       "help": "17 counters. Add 1 more. How many now?",
+       "read_aloud": "17 counters. Add 1 more. How many now?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "1 more: ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -3975,13 +3976,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "K_Count_from_50_to_100",
-        "title": "Count from 50 to 100",
-        "url": "/lessons/k-count-from-50-to-100/",
-        "slug": "k-count-from-50-to-100",
+        "id": "K_1_more_1_less",
+        "title": "1 more, 1 less",
+        "url": "/lessons/k-1-more-1-less/",
+        "slug": "k-1-more-1-less",
         "week": "W10",
-        "problem": "You Do 2",
-        "helper": "trk"
+        "problem": "You Do 1",
+        "helper": "tfn"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4280,7 +4281,7 @@
      "key": "quiz-k-essential/w16-key.pdf",
      "html": "quiz-k-essential/w16.html",
      "key_html": "quiz-k-essential/w16-key.html",
-     "pages": 3,
+     "pages": 2,
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
@@ -4304,7 +4305,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -4320,6 +4321,18 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-k-essential W16 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-essential W16 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-k-essential W16 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -4332,7 +4345,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 1
      },
      "items": [
       {
@@ -4484,7 +4497,7 @@
         "helper": "holds_row"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4498,31 +4511,31 @@
        "review_of": {
         "week": 14,
         "gap": 2,
-        "lesson": "K_Compare_lengths_and_heights"
+        "lesson": "K_Heavier_and_lighter"
        },
        "ccss": [
         "K.MD.A.1",
         "K.MD.A.2"
        ],
-       "prompt": "Circle the word.",
-       "form_prompt": "Circle the word. A is ___ than B.",
+       "prompt": "Circle the lighter one.",
+       "form_prompt": "Circle the lighter one.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "longer",
-        "shorter"
+        "spoon",
+        "bucket"
        ],
-       "answer": "shorter",
+       "answer": "spoon",
        "accept": [
-        "shorter"
+        "spoon"
        ],
-       "paper_answer": "A is shorter than B",
-       "answer_full": "A is shorter than B. (B is longer than A.)",
+       "paper_answer": "the spoon",
+       "answer_full": "the spoon",
        "points": 1,
-       "help": "Circle the word. Is it longer or shorter?",
-       "read_aloud": "Circle the word. Is it longer or shorter?",
+       "help": "Circle the lighter one. Is it spoon or bucket?",
+       "read_aloud": "Circle the lighter one. Is it spoon or bucket?",
        "model_boxes": false,
-       "answer_line": "A is ___ than B. longer shorter",
+       "answer_line": "spoon bucket",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4531,15 +4544,15 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "K_Compare_lengths_and_heights",
-        "title": "Compare lengths and heights",
-        "url": "/lessons/k-compare-lengths-and-heights/",
-        "slug": "k-compare-lengths-and-heights",
+        "id": "K_Heavier_and_lighter",
+        "title": "Heavier and lighter",
+        "url": "/lessons/k-heavier-and-lighter/",
+        "slug": "k-heavier-and-lighter",
         "week": "W14",
-        "problem": "You Do 5",
-        "helper": "lens"
+        "problem": "You Do 2",
+        "helper": "balance"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -4552,44 +4565,48 @@
        "n": 5,
        "section": "review",
        "review_of": {
-        "week": 12,
-        "gap": 4,
-        "lesson": "K_Count_by_making_groups_of_tens"
+        "week": 11,
+        "gap": 5,
+        "lesson": "K_Understand_11_12_and_13"
        },
        "ccss": [
         "K.NBT.A.1"
        ],
-       "prompt": "Find the missing number.",
-       "form_prompt": "Find the missing number. 10 + ___ = 15",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "How many tens? How many ones?",
+       "form_prompt": "How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "5",
+       "answer": "1; 3",
        "accept": [
-        "5"
+        "1; 3",
+        "1, 3"
        ],
-       "paper_answer": "5",
-       "answer_full": "5",
+       "paper_answer": "1 ten 3 ones",
+       "answer_full": "1 ten 3 ones",
        "points": 1,
-       "help": "Find the missing number. What number is missing in 10 plus box equals 15?",
-       "read_aloud": "Find the missing number. What number is missing in 10 plus box equals 15?",
+       "help": "How many tens? How many ones?",
+       "read_aloud": "How many tens? How many ones?",
        "model_boxes": false,
-       "answer_line": "10 + ___ = 15",
+       "answer_line": "___ ten ___ ones",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-k-essential/w16.html",
+        "cell": "youdo-4"
+       },
        "source_lesson": {
-        "id": "K_Understand_14_15_and_16",
-        "title": "Understand 14, 15 and 16",
-        "url": "/lessons/k-understand-14-15-and-16/",
-        "slug": "k-understand-14-15-and-16",
-        "week": "W16",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
+        "id": "K_Understand_11_12_and_13",
+        "title": "Understand 11, 12 and 13",
+        "url": "/lessons/k-understand-11-12-and-13/",
+        "slug": "k-understand-11-12-and-13",
+        "week": "W11",
+        "problem": "You Do 5",
+        "helper": "rod_cubes"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4623,7 +4640,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 8,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -4666,12 +4683,6 @@
         "where": "quiz-k-essential W17 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-essential W17 3",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -4788,28 +4799,27 @@
        "review_of": {
         "week": 13,
         "gap": 4,
-        "lesson": "K_Groups_of_tens_and_ones"
+        "lesson": "K_Sort_objects"
        },
        "ccss": [
-        "K.NBT.A.1"
+        "K.MD.B.3"
        ],
-       "prompt": "Count the tens. Count the ones. Complete.",
-       "form_prompt": "Count the tens. Count the ones. Complete. (a) ___ ten and (b) ___ ones Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle the rule.",
+       "form_prompt": "Circle the rule. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "1; 6",
+       "answer": "1",
        "accept": [
-        "1; 6",
-        "1, 6"
+        "1"
        ],
-       "paper_answer": "1 ten and 6 ones",
-       "answer_full": "1 ten and 6 ones (16)",
+       "paper_answer": "size",
+       "answer_full": "size (big balls and small balls)",
        "points": 1,
-       "help": "Count the tens. Count the ones. Complete. How many ten and how many ones?",
-       "read_aloud": "Count the tens. Count the ones. Complete. How many ten and how many ones?",
+       "help": "Circle the rule.",
+       "read_aloud": "Circle the rule.",
        "model_boxes": false,
-       "answer_line": "___ ten and ___ ones",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4818,16 +4828,16 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "K_Groups_of_tens_and_ones",
-        "title": "Groups of tens and ones",
-        "url": "/lessons/k-groups-of-tens-and-ones/",
-        "slug": "k-groups-of-tens-and-ones",
+        "id": "K_Sort_objects",
+        "title": "Sort objects",
+        "url": "/lessons/k-sort-objects/",
+        "slug": "k-sort-objects",
         "week": "W13",
-        "problem": "You Do 3",
-        "helper": "tens_ones"
+        "problem": "You Do 1",
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4866,7 +4876,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 9,
       "findings": [
        {
         "level": "WARN",
@@ -4906,13 +4916,25 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-k-essential W18 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-essential W18 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-k-essential W18 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 4
      },
      "items": [
       {
@@ -5070,7 +5092,7 @@
         "helper": "holds_row"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "swapped in for a question above the grade or not taught yet",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5084,31 +5106,28 @@
        "review_of": {
         "week": 14,
         "gap": 4,
-        "lesson": "K_Compare_lengths_and_heights"
+        "lesson": "K_Heavier_and_lighter"
        },
        "ccss": [
         "K.MD.A.1",
         "K.MD.A.2"
        ],
-       "prompt": "Circle the word.",
-       "form_prompt": "Circle the word. A is ___ than B.",
+       "prompt": "The scale is level. Circle the words.",
+       "form_prompt": "The scale is level. Circle the words.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "longer",
-        "shorter"
-       ],
-       "answer": "shorter",
+       "kind": "text",
+       "choices": [],
+       "answer": "the same",
        "accept": [
-        "shorter"
+        "the same"
        ],
-       "paper_answer": "A is shorter than B",
-       "answer_full": "A is shorter than B. (B is longer than A.)",
+       "paper_answer": "the same",
+       "answer_full": "the same",
        "points": 1,
-       "help": "Circle the word. Is it longer or shorter?",
-       "read_aloud": "Circle the word. Is it longer or shorter?",
+       "help": "The scale is level. Circle the words.",
+       "read_aloud": "The scale is level. Circle the words.",
        "model_boxes": false,
-       "answer_line": "A is ___ than B. longer shorter",
+       "answer_line": "the same not the same",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -5117,13 +5136,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "K_Compare_lengths_and_heights",
-        "title": "Compare lengths and heights",
-        "url": "/lessons/k-compare-lengths-and-heights/",
-        "slug": "k-compare-lengths-and-heights",
+        "id": "K_Heavier_and_lighter",
+        "title": "Heavier and lighter",
+        "url": "/lessons/k-heavier-and-lighter/",
+        "slug": "k-heavier-and-lighter",
         "week": "W14",
-        "problem": "You Do 5",
-        "helper": "lens"
+        "problem": "You Do 3",
+        "helper": "balance"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -6291,25 +6310,25 @@
        "review_of": {
         "week": 20,
         "gap": 2,
-        "lesson": "K_Build_and_draw_shapes"
+        "lesson": "K_Compose_shapes"
        },
        "ccss": [
-        "K.G.B.5"
+        "K.G.B.6"
        ],
-       "prompt": "Draw a triangle. Use the dots.",
-       "form_prompt": "Draw a triangle. Use the dots. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Count the squares.",
+       "form_prompt": "Count the squares.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "4",
        "accept": [
-        "1"
+        "4"
        ],
-       "paper_answer": "any triangle: 3 straight sides, 3 corners",
-       "answer_full": "any triangle: 3 straight sides, 3 corners",
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "Draw a triangle. Use the dots.",
-       "read_aloud": "Draw a triangle. Use the dots.",
+       "help": "Count the squares. What number is missing in box?",
+       "read_aloud": "Count the squares. What number is missing in box?",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -6320,13 +6339,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "K_Build_and_draw_shapes",
-        "title": "Build and draw shapes",
-        "url": "/lessons/k-build-and-draw-shapes/",
-        "slug": "k-build-and-draw-shapes",
+        "id": "K_Compose_shapes",
+        "title": "Compose shapes from smaller shapes",
+        "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
+        "slug": "k-compose-shapes-from-smaller-shapes",
         "week": "W20",
         "problem": "You Do 6",
-        "helper": "dotgrid"
+        "helper": "tiles"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -6452,7 +6471,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 2
      },
      "items": [
       {
@@ -6623,31 +6642,27 @@
        "review_of": {
         "week": 19,
         "gap": 4,
-        "lesson": "K_Recognise_and_name_2D_shapes"
+        "lesson": "G1_Count_sides_on_2D_shapes"
        },
        "ccss": [
-        "K.G.A.2",
-        "K.G.A.3"
+        "K.G.B.4"
        ],
-       "prompt": "1. Count the sides. 2. Circle the name.",
-       "form_prompt": "1. Count the sides. (a) ___ sides 2. Type the name: rectangle or triangle. (b) ___ Type the answers in order, with a ; between them.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Circle the shapes with 6 sides.",
+       "form_prompt": "Circle the shapes with 6 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3; triangle",
+       "answer": "1",
        "accept": [
-        "3; triangle",
-        "3; Triangle",
-        "3, triangle",
-        "3, Triangle"
+        "1"
        ],
-       "paper_answer": "3 sides",
-       "answer_full": "3 sides · triangle",
+       "paper_answer": "A, C and D",
+       "answer_full": "A, C and D",
        "points": 1,
-       "help": "1. Count the sides. 2. Circle the name. Is it rectangle or triangle?",
-       "read_aloud": "1. Count the sides. 2. Circle the name. Is it rectangle or triangle?",
+       "help": "Circle the shapes with 6 sides.",
+       "read_aloud": "Circle the shapes with 6 sides.",
        "model_boxes": false,
-       "answer_line": "___ sides rectangle triangle",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -6656,15 +6671,15 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "K_Recognise_and_name_2D_shapes",
-        "title": "Recognize and name 2D shapes",
-        "url": "/lessons/k-recognise-and-name-2d-shapes/",
-        "slug": "k-recognise-and-name-2d-shapes",
+        "id": "G1_Count_sides_on_2D_shapes",
+        "title": "Count sides on 2D shapes",
+        "url": "/lessons/g1-count-sides-on-2d-shapes/",
+        "slug": "g1-count-sides-on-2d-shapes",
         "week": "W19",
-        "problem": "You Do 7",
-        "helper": "one"
+        "problem": "You Do 6",
+        "helper": "tick_grid"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -6853,25 +6868,24 @@
        "ccss": [
         "K.G.B.5"
        ],
-       "prompt": "Count the sticks and balls. Circle the shape you can build.",
-       "form_prompt": "Count the sticks and balls. Circle the shape you can build.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "square",
-        "triangle"
-       ],
-       "answer": "triangle",
+       "prompt": "1. Count the sides. 2. Circle the shape.",
+       "form_prompt": "Count the sides: (a) ___ sides Is the shape a square or a triangle? (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; square",
        "accept": [
-        "triangle"
+        "4; square",
+        "4;square",
+        "4, square"
        ],
-       "paper_answer": "triangle",
-       "answer_full": "triangle",
+       "paper_answer": "4 sticks",
+       "answer_full": "4 sticks · square",
        "points": 1,
-       "help": "Count the sticks and balls. Circle the shape you can build. Is it square or triangle?",
-       "read_aloud": "Count the sticks and balls. Circle the shape you can build. Is it square or triangle?",
+       "help": "1. Count the sides. 2. Circle the shape. Is it square or triangle?",
+       "read_aloud": "1. Count the sides. 2. Circle the shape. Is it square or triangle?",
        "model_boxes": false,
-       "answer_line": "square triangle",
+       "answer_line": "___ sides square triangle",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -6885,11 +6899,11 @@
         "url": "/lessons/k-build-and-draw-shapes/",
         "slug": "k-build-and-draw-shapes",
         "week": "W20",
-        "problem": "You Do 3",
-        "helper": "kit"
+        "problem": "Exit ticket 1",
+        "helper": "sticks"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
