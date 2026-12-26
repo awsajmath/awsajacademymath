@@ -574,3 +574,5 @@ section:has(.talkf) .bar span::after{content:"\00a0\00b7\00a0 Talk first"}
 .talkf{position:absolute;left:60px;right:60px;bottom:22px;font-family:inherit}
 section:has(.answer:not([hidden])) .talkf{--tfok:9px solid #c62828}
 section.tfone .frame{display:none!important}
+/* words beside a grid: choices that do not fit on one line go under each other, never over the grid (audit 26 Dec) */
+#stage .gside .frame:has(.sch, .spick){white-space:normal}

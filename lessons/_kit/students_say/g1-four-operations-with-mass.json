@@ -1,10 +1,10 @@
 {
  "slug": "g1-four-operations-with-mass",
  "scripts": {
-  "a160e14c31": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "a160e14c31": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15]. / 9 + 6 = [15].",
   "307d2f230d": "*Equal* groups / have the same number. | [5] and [5] make 10. / [5] in each group.",
   "151cedf097": "*Half* means / 2 equal parts. | [6] + [6] = 12. / Half of 12 is [6].",
-  "99bd1f473b": "Add *tens* like ones. / 4 + 3 = [7]. | 4 tens + 3 tens / = [7] tens / = [70].",
+  "99bd1f473b": "Add *tens* like ones. / 4 + 3 = [7]. | 4 tens + 3 tens / = [7] tens / = [70]. / 40 + 30 = [70].",
   "7e8e838d1b": "The scale counts / in *10s*. / I read the arrow. | The apple is [70] g.",
   "358e30a21d": "*Heavier* has / more grams. | 24 is [greater] than 12. / [24 g] is heavier.",
   "57ba90a328": "*Ones* first, then tens. | 4 + 2 = [6] / 20 + 10 = [30] / 24 + 12 = [36].",

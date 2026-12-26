@@ -2,7 +2,7 @@
  "slug": "g5-2-step-function-machines",
  "scripts": {
   "92c6c1ff98": "8 groups of 7 / is *double* 4 groups of 7. | 7 × 4 = 28. / 28 + 28 = [56]. / 7 × 8 = [56].",
-  "d1d216c2ef": "I *multiply first*, / then I add. | 3 × 5 = [15]. / 4 + [15] = [19].",
+  "d1d216c2ef": "I *multiply first*, / then I add. | 3 × 5 = [15]. / 4 + [15] = [19]. / 4 + 3 × 5 = [19].",
   "557fd1ccb9": "3.47 is between 3.4 and 3.5. / 7 hundredths is 5 or more. / A 5 *rounds up*. | 3.47 rounds to [3.5]. / I circle [B].",
   "402f3cc470": "To find the *output*, / I do the rule. | 5 × 3 = [15]. / The output is [15].",
   "75227db1af": "*Divide undoes multiply*. | [÷ 5] undoes × 5. / I circle [B].",

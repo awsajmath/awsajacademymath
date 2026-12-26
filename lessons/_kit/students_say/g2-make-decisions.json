@@ -1,7 +1,7 @@
 {
  "slug": "g2-make-decisions",
  "scripts": {
-  "a52a59146f": "Subtract *tens* like ones. / 7 − 3 = [4]. | 7 tens − 3 tens / = [4] tens / = [40].",
+  "a52a59146f": "Subtract *tens* like ones. / 7 − 3 = [4]. | 7 tens − 3 tens / = [4] tens / = [40]. / 70 − 30 = [40].",
   "e5e64a48ac": "7 needs 3 / to *make 10*. / 8 is 3 and 5. | 7 + 3 = 10. / 10 + 5 = [15]. / 7 + 8 = [15].",
   "7f3bed330b": "*Half* means / 2 equal parts. | [9] + [9] = 18. / Half of 18 is [9].",
   "8358910c3b": "The hundreds are the same. / The *tens* decide. | 9 tens is [greater] / than 0 tens. / [490] is greater.",

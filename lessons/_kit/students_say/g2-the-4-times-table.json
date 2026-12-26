@@ -1,10 +1,10 @@
 {
  "slug": "g2-the-4-times-table",
  "scripts": {
-  "b3ca60d4fb": "8 needs 2 / to *make 10*. / 9 is 2 and 7. | 8 + 2 = 10. / 10 + 7 = [17].",
+  "b3ca60d4fb": "8 needs 2 / to *make 10*. / 9 is 2 and 7. | 8 + 2 = 10. / 10 + 7 = [17]. / 8 + 9 = [17].",
   "8037f5b0dc": "A *side* is a straight line. / I count each side once. | The shape has [5] sides.",
   "071b6ba9e9": "I start with the *greatest* coin. / Then I count on. | 25, 35, 45, [50]. / There are [50] dirhams.",
-  "e315b7e6c9": "I take away *tens*, / then ones. | 92 − 40 = [52]. / [52] − 5 = [47].",
+  "e315b7e6c9": "I take away *tens*, / then ones. | 92 − 40 = [52]. / [52] − 5 = [47]. / 92 − 45 = [47].",
   "91c261f577": "Count in 4s: / *add 4* each time. | 4, 8, 12, [16].",
   "555b975bd5": "6 × 2 is / 6 *groups of 2*. | 6 × 2 = [12].",
   "ad423117c9": "3 *rows* of 4. / Count in 4s. | 4, 8, [12]. / 3 × 4 = [12].",
