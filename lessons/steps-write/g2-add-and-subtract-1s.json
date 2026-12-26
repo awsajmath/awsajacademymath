@@ -15,6 +15,7 @@
   "answer": "400 + 70 + 3 = 473."
  },
  "warm-3": {
+  "asks": {"n": 4, "2": "Which 5 numbers do we land on after 12?"},
   "goal": "We find: where we end if we start at 12 and count on 5.",
   "steps": [
    "Start at 12.",
@@ -129,6 +130,7 @@
   "answer": "False. 532 − 2 = 530."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Look at 475 to 479. Which digits change?"},
   "goal": "We find: where we end if we start at 475 and count on 4.",
   "steps": [
    "Start at 475.",
@@ -310,6 +312,7 @@
   "fill": ["3"]
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Look at 486 to 481. Which digits change?"},
   "goal": "We find: where we end if we start at 486 and count back 5.",
   "steps": [
    "Start at 486.",
@@ -326,6 +329,7 @@
   "answer": "I end on 481."
  },
  "youdo-5": {
+  "asks": {"n": 5, "1": "Look at 253 and 283. Which digit changed?"},
   "goal": "We decide: which number sentences are true.",
   "steps": [
    "a) 253 + 3: 3 + 3 = 6, so 256. True.",
@@ -394,6 +398,7 @@
   "answer": "6 + 3 = 9."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Count on from 25 dh. What do we say?"},
   "goal": "We find: the total of 25 dh, 10 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
@@ -409,6 +414,7 @@
   "answer": "The total is 40 dirhams."
  },
  "pre-2": {
+  "asks": {"n": 11, "7": "We have 520. What do we say when we add a one?"},
   "goal": "We find: the number for 5 hundreds, 2 tens and 6 ones.",
   "steps": [
    "Hundreds: 5. Tens: 2. Ones: 6.",

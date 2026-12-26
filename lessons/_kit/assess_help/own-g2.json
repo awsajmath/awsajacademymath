@@ -119833,5 +119833,544 @@
 ],
 "why": "There are 19 circles, and 1 circle is 1 child."
 }
+},
+"34cf9aee5393": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Add within 20: pick a fast way</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">8 + 4: make 10 first.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 484 76\" width=\"484\" height=\"76\"><rect x=\"59\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"76.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"93\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"110.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"127\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"144.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"161\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"178.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"195\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"212.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"59\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"76.0\" cy=\"55.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"93\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"110.0\" cy=\"55.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"127\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"144.0\" cy=\"55.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"161\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"195\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"255\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"272.0\" cy=\"21.0\" r=\"12.9\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"289\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"306.0\" cy=\"21.0\" r=\"12.9\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"323\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"340.0\" cy=\"21.0\" r=\"12.9\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"357\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"374.0\" cy=\"21.0\" r=\"12.9\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"391\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"255\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"289\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"323\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"357\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"391\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg></div><div class=\"frame\">8 + 2 + <span class=\"jbox\" data-an=\"2\"><span class=\"jd\"><span class=\"kd ans\">2</span></span></span> = <span class=\"jbox\" data-an=\"12\"><span class=\"jd\"><span class=\"kd ans\">1</span></span><span class=\"jd\"><span class=\"kd ans\">2</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 8 + 2 + 2 = 12</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we add 8 and 4.</p><h4>Teaching point</h4><p>8 is close to 10. 8 needs 2 to make 10. 4 is 2 and 2. 10 and 2 is 12.</p><h4>How to do it</h4><ol><li>8 needs 2 to make 10.</li><li>Break 4 into 2 and 2.</li><li>8 + 2 = 10.</li><li>10 + 2 = 12.</li></ol><h4>Teacher words</h4><p>“What does 8 need to make 10?”</p><h4>ELL access</h4><p>Students say: “8 needs 2 / to *make 10*. / 4 is 2 and 2. | 8 + 2 = 10. / 10 + 2 = [12].”</p><h4>Tier 2-3 access</h4><p>Give the split: 4 is 2 and 2 is written. Student does 8 + 2, then 10 + 2.</p><h4>Watch for</h4><p>Writing 14 (adds all of 4 to 10). Response: “2 are used. How many are left?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 8 red counters on a ten frame and 4 yellow on the next.</li><li>Move 2 yellow to fill the first frame.</li><li>Read it: 10 and 2 is 12.</li></ol><h5>Visual</h5><ol><li>Draw a number line. Jump 2 from 8 to 10.</li><li>Jump 2 more to 12.</li></ol><h5>Teacher words</h5><p>“8 and 2 make 10. 10 and 2 is 12.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 8, &quot;frames&quot;: 2, &quot;count2&quot;: 4}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;jumps&quot;: [[8, 10, &quot;+2&quot;], [10, 12, &quot;+2&quot;]]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 4, &quot;parts&quot;: [2, 2]}]\"></div>",
+"l": "g2-add-within-20-pick-a-fast-way",
+"q": "exit-0",
+"write": {
+"goal": "We find: 8 + 4 = ?",
+"answer": "8 + 4 = 12.",
+"steps": [
+"8 is close to 10. 8 needs 2 more.",
+"4 is 2 and 2. 8 + 2 = 10.",
+"10 and 2 more.",
+"So 8 + 4 = 12."
+],
+"why": "We only moved counters, so the total is the same. 10 and 2 is easy to see.",
+"say": [
+"8 and 2 make 10.",
+"4 is 2 and 2.",
+"10 and 2 is 12."
+],
+"pic": {
+"first": true,
+"make": [
+[
+"Put 8 red counters on a ten frame. Put 4 yellow counters on the next frame.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+8,
+0,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+4,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"Fill the first frame. How many yellow counters do you move?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+8,
+0,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+4,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"Now the first frame is full. 10 and how many more?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+8,
+2,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+2,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at 8. How many more to make 10?",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+8,
+0,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+4,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"Break 4 into 2 and the rest.",
+[
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+8,
+2,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+2,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+},
+{
+"k": "gk",
+"p": [
+[
+"pw",
+"4",
+[
+"2",
+"?"
+]
+]
+]
+}
+]
+],
+[
+"Jump to 10. Then jump 2 more. Where do we stop?",
+{
+"k": "line",
+"lo": 7,
+"hi": 13,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+8,
+10,
+"+2"
+],
+[
+10,
+12,
+"+2"
+]
+],
+"ring": [
+8
+],
+"ask": [
+12
+]
+}
+]
+]
+},
+"keep": [
+0,
+1,
+2,
+[
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"tf",
+8,
+2,
+{
+"c2": "y"
+}
+],
+[
+"tf",
+0,
+2,
+{
+"c2": "y"
+}
+],
+{
+"gap": 50
+}
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"10 + 2 = 12"
+]
+}
+]
+]
+}
+},
+"436e3df8d13e": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Subtract within 20: think of the add fact</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Think of the add fact. Then subtract.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 548 96\" width=\"548\" height=\"96\"><rect x=\"4.0\" y=\"4\" width=\"540.0\" height=\"44\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"274.0\" y=\"34.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">14</text><rect x=\"4.0\" y=\"48\" width=\"192.9\" height=\"44\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"100.4\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">5</text><rect x=\"196.9\" y=\"48\" width=\"347.1\" height=\"44\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"370.4\" y=\"78.6\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg>, so 5 + <span class=\"jbox\" data-an=\"9\"><span class=\"jd\"><span class=\"kd ans\">9</span></span></span> = 14, so 14 − 5 = <span class=\"jbox\" data-an=\"9\"><span class=\"jd\"><span class=\"kd ans\">9</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 5 + 9 = 14 · 14 − 5 = 9</div></section>",
+"card": "<h4>Introduce</h4><p>In this problem we subtract 5 from 14.</p><h4>Teaching point</h4><p>14 is the whole and 5 is one part. 5 and 9 make 14, so 14 − 5 = 9.</p><h4>How to do it</h4><ol><li>Think: 5 and what make 14?</li><li>5 + 9 = 14.</li><li>So 14 − 5 = 9.</li></ol><h4>Teacher words</h4><p>“5 and what make 14?”</p><h4>ELL access</h4><p>Students say: “The *add fact* helps. / 5 and what make 14? | 5 + [9] = 14. / So 14 − 5 = [9].”</p><h4>Tier 2-3 access</h4><p>Smaller: 6 − 3 first: 3 and what make 6? Then 14 − 5.</p><h4>Watch for</h4><p>Writing 19 (adds). Response: “14 is the whole. The answer is a part.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 14 cubes: 5 red and the rest yellow.</li><li>Say it: 5 and 9 make 14.</li><li>Take off the 5 red cubes: 9 are left.</li></ol><h5>Visual</h5><ol><li>Draw the bar: 14 on top, 5 and ? below.</li><li>Jump from 5 to 14: 9.</li></ol><h5>Teacher words</h5><p>“5 and 9 make 14, so 14 − 5 = 9.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 14, &quot;parts&quot;: [5, &quot;?&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;marks&quot;: [5, 14], &quot;jumps&quot;: [[5, 14, &quot;+9&quot;]]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 14, &quot;parts&quot;: [5, &quot;?&quot;]}]\"></div>",
+"l": "g2-subtract-within-20-think-of-the-add-fact",
+"q": "exit-0",
+"write": {
+"goal": "We find: 14 − 5 = ?",
+"steps": [
+"The whole is 14. One part is 5.",
+"Think of the add fact: 5 + ? = 14.",
+"5 and what make 14? Count on if you need to.",
+"So 5 + 9 = 14 and 14 − 5 = 9."
+],
+"why": "Adding and subtracting use the same whole and the same parts.",
+"say": [
+"5 and 9 make 14.",
+"So 14 − 5 = 9."
+],
+"answer": "5 + 9 = 14, so 14 − 5 = 9.",
+"pic": {
+"first": true,
+"make": [
+[
+"Put out 14 counters. This is the whole.",
+{
+"k": "gk",
+"p": [
+[
+"cu",
+[
+[
+14,
+"b"
+]
+],
+{
+"lab": "14"
+}
+]
+]
+}
+],
+[
+"Take away 5. Move them to one side.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+5,
+"b"
+]
+],
+{
+"lab": "5"
+}
+],
+[
+"cu",
+[
+[
+9,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+],
+[
+"5 and what make 14? Count the other part.",
+{
+"k": "gk",
+"p": [
+[
+"row",
+[
+"cu",
+[
+[
+5,
+"b"
+]
+],
+{
+"lab": "5"
+}
+],
+[
+"cu",
+[
+[
+9,
+"y"
+]
+],
+{
+"lab": "?"
+}
+],
+{
+"gap": 50
+}
+]
+]
+}
+]
+],
+"see": [
+[
+"Look at the bar. 14 is the whole. 5 is one part.",
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+5,
+"5",
+"b"
+],
+[
+9,
+"?",
+"y"
+]
+],
+"top": "14"
+}
+]
+}
+],
+[
+"Think of the add fact. 5 + ? = 14",
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+5,
+"5",
+"b"
+],
+[
+9,
+"?",
+"y"
+]
+],
+"top": "14"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"5 + ? = 14"
+]
+}
+]
+],
+[
+"Start at 5. Jump to 14. How many jumps?",
+{
+"k": "line",
+"lo": 4,
+"hi": 15,
+"step": 1,
+"lab": 1,
+"jumps": [
+[
+5,
+6,
+""
+],
+[
+6,
+7,
+""
+],
+[
+7,
+8,
+""
+],
+[
+8,
+9,
+""
+],
+[
+9,
+10,
+""
+],
+[
+10,
+11,
+""
+],
+[
+11,
+12,
+""
+],
+[
+12,
+13,
+""
+],
+[
+13,
+14,
+""
+]
+],
+"ring": [
+5,
+14
+]
+}
+]
+]
+},
+"keep": [
+0,
+1,
+2,
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+5,
+"5",
+"b"
+],
+[
+9,
+"9",
+"y"
+]
+],
+"top": "14"
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"5 + 9 = 14",
+"14 − 5 = 9"
+]
+}
+]
+]
+}
+},
+"67697d3b56b9": {
+"l": "g2-measure-in-metres-and-centimetres",
+"q": "exit-1"
 }
 }

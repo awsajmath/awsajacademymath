@@ -16,6 +16,7 @@
   "answer": "9 + 7 = 16."
  },
  "warm-1": {
+  "asks": {"n": 5, "3": "Where is the long hand at half past 9?"},
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to 12. That means o’clock.",
@@ -214,6 +215,7 @@
   "answer": "20 + 3 = 23."
  },
  "warm-2": {
+  "asks": {"n": 4, "3": "How many of the 4 parts make 1 half?"},
   "goal": "We find: how to color 1 half of the bar.",
   "steps": [
    "The bar has 4 equal parts.",

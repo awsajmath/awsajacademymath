@@ -14,6 +14,7 @@
   "answer": "10 hundreds = 1,000."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which column is the 6 in?"},
   "goal": "We find: the value of the 6 in 3,628.",
   "steps": [
    "Find the 6 in 3,628.",
@@ -114,6 +115,7 @@
   "answer": "2,315 = 2,000 + 200 + 110 + 5."
  },
  "youdo-0": {
+  "asks": {"n": 5, "2": "We need 12 ones but have only 2. What can we exchange?"},
   "goal": "We find: the missing part in 3,472 = 3,000 + 400 + ? + 12.",
   "steps": [
    "3,472 is 3 thousands, 4 hundreds, 7 tens and 2 ones.",
@@ -131,6 +133,7 @@
   "answer": "The missing part is 60. 3,472 = 3,000 + 400 + 60 + 12."
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "How much are 32 tens?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "20 hundreds = 2,000: True.",
@@ -215,6 +218,7 @@
   "answer": "9 × 4 = 36."
  },
  "exit-1": {
+  "asks": {"n": 3, "1": "10 tens is 100. How much is 50 tens?"},
   "goal": "We decide: is 50 tens = 5,000 true or false?",
   "steps": [
    "10 tens is 100.",
@@ -232,6 +236,7 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 10, 0, {"lab": "10 tens = 100"}]]}, [{"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "100", "names": ["10 tens", "10 tens", "10 tens", "10 tens", "10 tens"]}, {"k": "gk", "p": [["eq", "50 tens = 5 × 100 = 500", 36]]}], [{"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "100", "names": ["10 tens", "10 tens", "10 tens", "10 tens", "10 tens"]}, {"k": "gk", "p": [["eq", "50 tens = 500, not 5,000", 34], ["opt", ["True", ["False", "now"]], {"per": 4}]]}]]
  },
  "ido-2": {
+  "asks": {"n": 3, "1": "10 hundreds is 1,000. How much are 10 more hundreds?"},
   "goal": "We find: the value of 20 hundreds.",
   "steps": [
    "10 hundreds is 1,000.",
@@ -284,6 +289,7 @@
   "keep": [{"k": "gk", "p": [["opt", [["46 hundreds", "now"], "4,000 + 600", "3 thousands and 16 hundreds", "460 ones"], {"w": 700}], ["bar", [["", [[1000, "1,000", "r"], [1000, "1,000", "r"], [1000, "1,000", "r"], [1000, "1,000", "r"], [600, "600", "b"]]]], {"top": "4,600"}]]}, {"k": "gk", "p": [["opt", ["46 hundreds", ["4,000 + 600", "now"], "3 thousands and 16 hundreds", "460 ones"], {"w": 700}], ["bar", [["", [[4000, "4,000", "r"], [600, "600", "b"]]]], {"top": "4,600"}]]}, {"k": "gk", "p": [["opt", ["46 hundreds", "4,000 + 600", ["3 thousands and 16 hundreds", "now"], "460 ones"], {"w": 700}], ["bar", [["", [[3000, "3,000", "r"], [1600, "1,600", "b"]]]], {"top": "4,600"}]]}, 3, {"k": "gk", "p": [["opt", [["46 hundreds", "now"], ["4,000 + 600", "now"], ["3 thousands and 16 hundreds", "now"], ["460 ones", "dim"]], {"w": 700}], ["eq", "46 hundreds = {b:4,600}", 28], ["eq", "4,000 + 600 = {b:4,600}", 28], ["eq", "3,000 + 1,600 = {b:4,600}", 28]]}]
  },
  "youdo-5": {
+  "asks": {"n": 6, "4": "We had 16 tens and exchanged 1. How many tens are left?"},
   "goal": "We find: the missing part in 5,263 = 5,000 + 100 + ? + 13.",
   "steps": [
    "5,263 is 5 thousands, 2 hundreds, 6 tens and 3 ones.",
@@ -388,6 +394,7 @@
   "keep": [{"k": "gk", "p": [["nl", 0, 24, 1, {"m": {"12": "r"}, "j": [], "l": [0, 6, 12, 18, 24], "n": {"12": "noon"}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]]]]}, {"k": "gk", "p": [["nl", 0, 24, 1, {"m": {"12": "r", "15": "b"}, "j": [[12, 15, "+3", 1]], "l": [0, 6, 12, 18, 24], "n": {}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]]], ["eq", "12 + 3 = {b:15}", 36]]}, 1, {"k": "gk", "p": [["row", ["clk", 3, 45, {"lab": "3:45 pm"}], ["dig", "15:45"], {"gap": 70}], ["eq", "3:45 pm = {b:15:45}", 36]]}]
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Look at the other edge. Is it on the other line?"},
   "goal": "We decide: is this a right angle?",
   "steps": [
    "Fold a paper to make a right-angle checker.",
@@ -417,6 +424,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "After the exchange, how many thousands and hundreds are there?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "3,500 is 3 thousands and 5 hundreds.",

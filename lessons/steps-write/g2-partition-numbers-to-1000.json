@@ -16,6 +16,7 @@
   "answer": "7 + 6 = 13."
  },
  "pre-0": {
+  "asks": {"n": 4, "1": "Is 20 the tens part or the ones part of 24?"},
   "goal": "We find: 24 = 20 + ?",
   "steps": [
    "The whole is 24. One part is 20.",
@@ -32,6 +33,7 @@
   "answer": "24 = 20 + 4."
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Put 1 hundred, 2 tens and 5 ones in order. What number is it?"},
   "goal": "We find: the number for 1 hundred, 2 tens, 5 ones.",
   "steps": [
    "Hundreds: 1. Tens: 2. Ones: 5.",
@@ -46,6 +48,7 @@
   "answer": "Circle 125."
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "What are 3 hundreds, 4 tens and 3 ones each worth?"},
   "goal": "We find: the parts of 343.",
   "steps": [
    "Write 343 in a place value chart.",
@@ -78,6 +81,7 @@
   "answer": "257 = 200 + 50 + 7."
  },
  "ido-2": {
+  "asks": {"n": 5, "2": "There are 0 tens. Do we write a tens part?"},
   "goal": "We find: the parts of 406.",
   "steps": [
    "Write 406 in a place value chart.",
@@ -96,6 +100,7 @@
   "answer": "406 = 400 + 6."
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "400 and 20 are given. Which part of 425 is missing?"},
   "goal": "We find: the parts of 425.",
   "steps": [
    "Write 425 in a place value chart.",
@@ -112,6 +117,7 @@
   "answer": "The missing part is 5. 425 = 400 + 20 + 5."
  },
  "wedo-1": {
+  "asks": {"n": 5, "1": "How many hundreds, tens and ones are in the chart?"},
   "goal": "We find: the number shown.",
   "steps": [
    "Count the counters in each column. Write each count in its box.",
@@ -130,6 +136,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Which column is the 6 in?"},
   "goal": "We find: the value of the 6 in 462.",
   "steps": [
    "Write 462 in a place value chart. Find the 6.",
@@ -146,6 +153,7 @@
   "answer": "Circle 60. The 6 is worth 60."
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "We see 700 and 8. Which part of 738 is missing?"},
   "goal": "We find: the missing part in 738 = 700 + ? + 8.",
   "steps": [
    "Write 738 in a place value chart.",
@@ -178,6 +186,7 @@
   "answer": "The missing parts are 50 and 7. 157 = 100 + 50 + 7."
  },
  "youdo-1": {
+  "asks": {"n": 5, "1": "How many hundreds, tens and ones are in the chart?"},
   "goal": "We find: the number shown.",
   "steps": [
    "Count the counters in each column. Write each count in its box.",
@@ -212,6 +221,7 @@
   "answer": "234 = 200 + 30 + 4."
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "What are 5 hundreds, 1 ten and 8 ones each worth?"},
   "goal": "We find: the parts of 518.",
   "steps": [
    "Write 518 in a place value chart.",
@@ -230,6 +240,7 @@
   "keep": [{"k": "pv", "cols": "H T O", "rows": ["518"]}, [{"k": "gk", "p": [["b10", 5, 1, 8]]}, {"k": "tab", "head": ["Hundreds", "Tens", "Ones"], "rows": [["5", "1", "8"]]}], {"k": "tab", "head": ["Hundreds", "Tens", "Ones"], "rows": [["5", "1", "8"], ["500", "10", "8"]], "hr": [1]}, [{"k": "tab", "head": ["Hundreds", "Tens", "Ones"], "rows": [["5", "1", "8"], ["500", "10", "8"]]}, {"k": "gk", "p": [["eq", "518 = {b:500} + {b:10} + {b:8}", 34]]}]]
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "The tens part is missing. What are 7 tens worth?"},
   "goal": "We find: the missing part in 673 = 600 + ? + 3.",
   "steps": [
    "Write 673 in a place value chart.",
@@ -264,6 +275,7 @@
   "answer": "206 = 200 + 6."
  },
  "youdo-5": {
+  "asks": {"n": 3, "2": "What are 3 tens worth? What are 3 hundreds worth?"},
   "goal": "We find: the value of the 3 in each number.",
   "steps": [
    "137: the 3 is in the tens column.",
@@ -278,6 +290,7 @@
   "answer": "137: 30. 390: 300."
  },
  "youdo-7": {
+  "asks": {"n": 4, "0": "700 + 5 has no tens. What do we write in the tens place?"},
   "goal": "We find: the whole for each set of parts.",
   "steps": [
    "700 + 5: 7 hundreds, no tens, 5 ones. Write 0 for the tens.",
@@ -294,6 +307,7 @@
   "answer": "705 = 700 + 5. 462 = 60 + 2 + 400."
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Which column is the 3 in?"},
   "goal": "We find: the value of the 3 in 390.",
   "steps": [
    "Write 390 in a place value chart. Find the 3.",
@@ -310,6 +324,7 @@
   "answer": "Circle 300. The 3 is worth 300."
  },
  "warm-1": {
+  "asks": {"n": 5, "1": "Look at the short hand. Which hour has it gone past?"},
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way around: half past.",
@@ -327,6 +342,7 @@
   "answer": "The time is half past 3. Circle half past 3."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "The 6 is worth 6 tens. Which place does it go in?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "60 is 6 tens.",
@@ -359,6 +375,7 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 4, 6, {"x": [0, 2, 0]}], ["eq", "4 tens − 2 tens = {b:2} tens", 30]]}, {"k": "gk", "p": [["b10", 0, 4, 6, {"x": [0, 2, 0]}], ["eq", "2 tens and {r:6} ones", 30]]}, {"k": "gk", "p": [["nl", 20, 50, 10, {"j": [[46, 36, "−10"], [36, 26, "−10"]], "m": {"46": "r", "26": "b"}, "l": [20, 40]}], ["eq", "46 − 20 = {b:26}", 38]]}]
  },
  "pre-1": {
+  "asks": {"n": 3, "0": "Which place is the 3 in: tens or ones?"},
   "goal": "We find: what the 3 is worth in 38.",
   "steps": [
    "The 3 is in the tens place.",

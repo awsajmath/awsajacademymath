@@ -80,6 +80,7 @@
   "keep": [[{"k": "tab", "head": ["before the comma", "after the comma"], "rows": [["three hundred six thousand", "fifteen"]]}, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["306,???"], "hl": ["HTh", "TTh", "Th"]}], {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["306,?15"], "hl": ["H", "T", "O"]}, [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["306,015"]}, {"k": "tab", "head": ["three hundred six thousand", "fifteen"], "rows": [["306", "015"]]}]]
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "481 is before the comma. Which word do we say after it?"},
   "goal": "We find: 481,384 in words.",
   "steps": [
    "Split 481,384 at the comma: 481 and 384.",
@@ -113,6 +114,7 @@
   "pic": {"first": 1, "make": [["Put 4 counters in HTh and 2 in Th: four hundred two thousand.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 4, "Th": 2}]}], ["Put 1 in the tens and 8 in the ones: eighteen.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 4, "Th": 2, "T": 1, "O": 8}]}], ["Which 2 places are empty? Write 0 there.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 4, "Th": 2, "T": 1, "O": 8}], "hl": ["TTh", "H"]}]], "see": [["Part 1: write 508,061 in a chart. What is the 8 worth?", {"k": "pv", "rows": ["508,061"], "cols": "HTh TTh Th H T O", "ring": [[0, "Th"]]}], ["Part 2: read the words. “Thousand” is where the comma goes.", {"k": "tab", "head": ["before the comma", "after the comma"], "rows": [["four hundred two thousand", "eighteen"]]}], ["Write 402 before the comma. We need 3 digits after it.", {"k": "pv", "rows": ["402,???"], "cols": "HTh TTh Th H T O"}]], "write": [[{"k": "pv", "rows": ["508,061"], "cols": "HTh TTh Th H T O", "hl": ["Th"], "ring": [[0, "Th"]]}, {"k": "eq", "rows": ["500,000 + 8,000 + 60 + 1"], "size": 30}], {"k": "pv", "rows": ["402,???"], "cols": "HTh TTh Th H T O", "hl": ["HTh", "TTh", "Th"]}, {"k": "pv", "rows": ["402,?18"], "cols": "HTh TTh Th H T O", "hl": ["H", "T", "O"]}, [{"k": "pv", "rows": ["402,018"], "cols": "HTh TTh Th H T O"}, {"k": "tab", "head": ["four hundred two thousand", "eighteen"], "rows": [["402", "018"]]}]]}
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "How do you say 619 in words?"},
   "goal": "We find: 352,619 in words.",
   "steps": [
    "Split 352,619 at the comma: 352 and 619.",
@@ -129,6 +131,7 @@
   "answer": "three hundred fifty-two thousand, six hundred nineteen"
  },
  "wedo-1": {
+  "asks": {"n": 5, "1": "How much are 3 ten thousands worth?"},
   "goal": "We find: 134,923 in parts by place.",
   "steps": [
    "Write 134,923 in a place value chart.",
@@ -214,6 +217,7 @@
   "answer": "317,413"
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "How do you say the part after the comma?"},
   "goal": "We find: 426,281 in words.",
   "steps": [
    "Split 426,281 at the comma: 426 and 281.",
@@ -230,6 +234,7 @@
   "answer": "four hundred twenty-six thousand, two hundred eighty-one"
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "Which part of 735,148 do we say with thousand?"},
   "goal": "We find: 735,148 in words.",
   "steps": [
    "Split 735,148 at the comma: 735 and 148.",
@@ -246,6 +251,7 @@
   "answer": "seven hundred thirty-five thousand, one hundred forty-eight"
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "Which 3 digits do we write for eleven?"},
   "goal": "We decide: which is seven hundred thousand, eleven?",
   "steps": [
    "Seven hundred thousand: 700 before the comma.",
@@ -281,6 +287,7 @@
   "seePics": [-1, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["25347?"]}, [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["25347?"]}, {"k": "eq", "rows": ["the number: ?"]}]]
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "How much are 2 thousands and 5 hundreds worth?"},
   "goal": "We find: 362,519 in parts by place.",
   "steps": [
    "Write 362,519 in a place value chart.",
@@ -298,6 +305,7 @@
   "answer": "362,519 = 300,000 + 60,000 + 2,000 + 500 + 10 + 9."
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "How do we read the part before the comma?"},
   "goal": "We find: 219,563 in words.",
   "steps": [
    "Split 219,563 at the comma: 219 and 563.",
@@ -348,6 +356,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "How do you say 030 in words?"},
   "goal": "We find: 608,030 in words.",
   "steps": [
    "Split 608,030 at the comma: 608 and 030.",
@@ -364,6 +373,7 @@
   "answer": "six hundred eight thousand, thirty"
  },
  "youdo-8": {
+  "asks": {"n": 3, "1": "Which places are empty? What do we write there?"},
   "goal": "We decide: is 900,000 + 4,000 + 6 = 904,600?",
   "steps": [
    "Put each part in its place: 900,000, 4,000, 6.",
@@ -442,6 +452,7 @@
   "keep": [{"k": "open", "stops": ["QR 7", "QR 20"], "jumps": []}, {"k": "open", "stops": ["QR 7", "QR 10", "QR 20"], "jumps": [[0, 1, "QR 3"]]}, {"k": "open", "stops": ["QR 7", "QR 10", "QR 20"], "jumps": [[0, 1, "QR 3"], [1, 2, "QR 10"]]}, {"k": "open", "stops": ["QR 7", "QR 10", "QR 20"], "jumps": [[0, 1, "QR 3"], [1, 2, "QR 10"], [0, 2, "QR 13", "b"]]}]
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "What do we write between eighty and four?"},
   "goal": "We find: 384 in words.",
   "steps": [
    "384 is 3 hundreds, 8 tens and 4 ones.",
@@ -499,6 +510,7 @@
   "fill": ["200,000"]
  },
  "warm-3": {
+  "asks": {"n": 5, "3": "Which fraction has all the parts of the whole?"},
   "goal": "We find: the fraction that is 1 whole.",
   "steps": [
    "The bottom number is 4. The whole has 4 equal parts.",
@@ -541,6 +553,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = 500,000 + ? + ?"]}]], "write": [{"k": "eq", "rows": ["? = 500,000 + ? + ?"]}, {"k": "eq", "rows": ["? = 500,000 + 6,000 + 100"]}, {"k": "eq", "rows": ["? = 500,000 + 6,000 + 100"]}, {"k": "eq", "rows": ["506,100 = 500,000 + 6,000 + 100", "520,030 = 500,000 + 20,000 + 30"]}]}
  },
  "youdo-11": {
+  "asks": {"n": 4, "2": "How do we write forty with 3 digits?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Pick a word: five. That is 305 thousand.",

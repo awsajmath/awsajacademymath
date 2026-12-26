@@ -1,5 +1,6 @@
 {
  "warm-0": {
+  "asks": {"n": 3, "1": "Start at 25. Where do 10 and 5 more take us?"},
   "goal": "We find: the total of 25 dh, 10 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
@@ -32,6 +33,7 @@
   "answer": "75 − 32 = 43."
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "How many Xs are above 7?"},
   "goal": "We find: how many spoons are 7 inches long.",
   "steps": [
    "Each X is 1 spoon.",
@@ -232,6 +234,7 @@
   "answer": "2 sticks are 6 inches long."
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "Which stack shows the most ribbons: the tallest or the shortest?"},
   "goal": "We find: the length with the most Xs.",
   "steps": [
    "Each X is 1 ribbon. Look at the stacks of Xs.",
@@ -248,6 +251,7 @@
   "answer": "8 inches has the most Xs."
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "What number is under the tallest stack?"},
   "goal": "We find: the length with the most Xs.",
   "steps": [
    "Each X is 1 object. Look at the stacks of Xs.",
@@ -372,6 +376,7 @@
   ]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "How many times do you see 4 in the list?"},
   "goal": "We find: how many 4s are in the list.",
   "steps": [
    "Point to each number: 4, 6, 4, 5, 4.",
@@ -387,6 +392,7 @@
   "answer": "There are 3 fours."
  },
  "pre-1": {
+  "asks": {"n": 4, "3": "We count 2, 3, 4. What number is at the next mark?"},
   "goal": "We find: the number under the arrow.",
   "steps": [
    "Start at 2. Count on 1 for each mark.",
@@ -668,6 +674,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "Which length has the most Xs? How many Xs?"},
   "goal": "We find: where to draw the X for each crayon.",
   "steps": [
    "Count the crayons. 5 crayons need 5 Xs.",
@@ -1436,6 +1443,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "0": "How many Xs do we need for all the straws?"},
   "goal": "We find: where to draw the X for each straw.",
   "steps": [
    "Count the straws. 5 straws need 5 Xs.",
@@ -2204,6 +2212,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "2 erasers are the same length. Where do their Xs go?"},
   "goal": "We find: where to draw the X for each eraser.",
   "steps": [
    "Count the erasers. 4 erasers need 4 Xs.",
@@ -2802,6 +2811,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "How many Xs go above 6, 7 and 8?"},
   "goal": "We find: where to draw the X for each marker.",
   "steps": [
    "Count the markers. 6 markers need 6 Xs.",
@@ -3581,6 +3591,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "How many Xs go above 6? How many above 8?"},
   "goal": "We find: where to draw the X for each pencil.",
   "steps": [
    "Count the names. 3 pencils need 3 Xs.",
@@ -4087,6 +4098,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "Which length needs 2 Xs?"},
   "goal": "We find: where to draw the X for each pencil.",
   "steps": [
    "Count the names. 4 pencils need 4 Xs.",
@@ -4624,6 +4636,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "Which length has the most Xs? How many Xs?"},
   "goal": "We find: where each X goes on the line plot.",
   "steps": [
    "Read the first length: 3. Draw an X above 3.",
@@ -5372,6 +5385,7 @@
   "answer": "There are 8 shells."
  },
  "youdo-9": {
+  "asks": {"n": 4, "3": "Which length has more Xs: 5 or 7?"},
   "goal": "We find: where to draw the X for each pencil.",
   "steps": [
    "Count the names. 3 pencils need 3 Xs.",

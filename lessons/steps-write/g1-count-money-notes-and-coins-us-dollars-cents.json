@@ -201,6 +201,7 @@
   "answer": "The total is QR 21 and 25 dh."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "How many jumps of 50 make 100?"},
   "goal": "We find: how many 50 dh coins make QR 1.",
   "steps": [
    "QR 1 is 100 dh.",
@@ -250,6 +251,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "How many riyals is 100 dh?"},
   "goal": "We decide: is QR 10 and 4 coins of 25 dh QR 14?",
   "steps": [
    "Count the coins: 25, 50, 75, 100 dh.",
@@ -314,6 +316,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "3": "Which is more: 6 riyals or 4 riyals?"},
   "goal": "We find: who has more money.",
   "steps": [
    "Sara: QR 5 and 100 dh. 100 dh is QR 1. Sara has QR 6.",
@@ -346,6 +349,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "What can we exchange 100 dh for?"},
   "goal": "We find: how much money in all.",
   "steps": [
    "Count on the notes: QR 10, QR 11, QR 12.",
@@ -400,6 +404,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["QR 10 + QR 5 + 50 dh + 50 dh = QR ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["QR 10 + QR 5 + 50 dh + 50 dh = QR ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["QR 10 + QR 5 + 50 dh + 50 dh = QR ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["QR 10 + QR 5 + 50 dh + 50 dh = QR 16", "QR 10 + QR 1 + 50 dh + 50 dh = QR 12", "QR 50 + QR 5 + 50 dh + 50 dh = QR 56"]}]]}
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "What is 50 and 50 more?"},
   "goal": "We find: QR 1 = ? dh",
   "steps": [
    "QR 1 is worth the same as 2 coins of 50 dh.",
@@ -415,6 +420,7 @@
   "answer": "QR 1 = 100 dh."
  },
  "warm-1": {
+  "asks": {"n": 3, "2": "1 of 2 equal parts is shaded. What is its name?"},
   "goal": "We decide: is 1 half or 1 quarter shaded?",
   "steps": [
    "Count the equal parts: 2.",
@@ -465,6 +471,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Is 100 dh the same as QR 1 or QR 4?"},
   "goal": "We decide: is QR 5 and 4 coins of 25 dh QR 9?",
   "steps": [
    "Count the coins: 25, 50, 75, 100 dh.",

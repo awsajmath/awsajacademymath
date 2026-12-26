@@ -1,5 +1,6 @@
 {
  "ido-0": {
+  "asks": {"n": 3, "2": "We are at 15. Where does the last row end?"},
   "goal": "We find: the area of the rectangle.",
   "steps": [
    "The rectangle has 4 rows of 5 squares.",
@@ -30,6 +31,7 @@
   "answer": "The area is 13 squares."
  },
  "ido-2": {
+  "asks": {"n": 3, "2": "Row 1 ends on 6. Where does row 2 end?"},
   "goal": "We find: the area of the rectangle.",
   "steps": [
    "Count the rows: 2. Count the squares in one row: 6.",
@@ -45,6 +47,7 @@
   "answer": "The area is 12 squares."
  },
  "wedo-0": {
+  "asks": {"n": 3, "2": "We are at 10. Where does the last row end?"},
   "goal": "We find: the area of the rectangle.",
   "steps": [
    "Count the rows: 3. Count the squares in one row: 5.",
@@ -91,6 +94,7 @@
   "answer": "Shape A has an area of 6 squares."
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "We are at 8. What is 4 more?"},
   "goal": "We find: the area of the rectangle.",
   "steps": [
    "The rectangle has 3 rows of 4 squares.",
@@ -138,6 +142,7 @@
   "keep": [{"k": "own", "marks": [["t", 158, 26, "3", "r", 40], ["t", 202, 70, "4", "r", 40], ["t", 246, 114, "3", "r", 40], ["t", 246, 158, "1", "r", 40]]}, [{"k": "own", "marks": [["t", 158, 26, "3", "r", 40], ["t", 202, 70, "4", "r", 40], ["t", 246, 114, "3", "r", 40], ["t", 246, 158, "1", "r", 40], ["ring", 4, 4, 176, 132]], "h": 260}, {"k": "gk", "p": [["eq", "3 + 4 = 7", 36], ["eq", "7 + 3 = 10", 36]]}], [{"k": "own", "marks": [["t", 158, 26, "3", "r", 40], ["t", 202, 70, "4", "r", 40], ["t", 246, 114, "3", "r", 40], ["t", 246, 158, "1", "r", 40]], "h": 260}, {"k": "gk", "p": [["eq", "10 + 1 = {b:11} squares", 36]]}]]
  },
  "exit-1": {
+  "asks": {"n": 3, "2": "We counted 4, 8. Where does the last row end?"},
   "goal": "We find: the area of the rectangle.",
   "steps": [
    "The rectangle has 3 rows of 4 squares.",
@@ -282,6 +287,7 @@
   "answer": "456 − 120 = 336."
  },
  "warm-2": {
+  "asks": {"n": 3, "2": "How do we write 3 groups of 5 with ×?"},
   "goal": "We find: 5 + 5 + 5 = ? × 5",
   "steps": [
    "Count the 5s: 1, 2, 3.",
@@ -321,6 +327,7 @@
   "fill": ["12"]
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Which fit side by side: circles or squares?"},
   "goal": "We find: the shape that fills the rectangle with no gaps.",
   "steps": [
    "Circles are round. A has gaps.",
@@ -368,6 +375,7 @@
   "fill": ["1", "2"]
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Are the squares in A and B the same size?"},
   "goal": "We decide: is Mo right that A and B have the same area?",
   "steps": [
    "A has 6 squares. B has 6 squares.",
@@ -436,6 +444,7 @@
   "note": "Many answers are possible. Check that each shape has 6 squares joined along full sides."
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "We have 1 square. How many more make 5?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "2 half squares make 1 square.",

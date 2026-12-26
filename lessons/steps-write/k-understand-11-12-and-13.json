@@ -1,5 +1,6 @@
 {
  "youdo-8": {
+  "asks": {"n": 4, "2": "Can we use 4 more? Why?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Start with 1 ten.",
@@ -17,6 +18,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 ten and 1 more is ?."]}]], "write": [{"k": "eq", "rows": ["1 ten and 1 more is ?."]}, {"k": "eq", "rows": ["1 ten and 1 more is 11."]}, {"k": "eq", "rows": ["1 ten and 1 more is 11."]}, {"k": "eq", "rows": ["1 ten and 1 more is 11.", "1 ten and 2 more is 12.", "1 ten and 3 more is 13."]}]}
  },
  "warm-0": {
+  "asks": {"n": 4, "2": "What numbers come after 6?"},
   "goal": "We find: how many cars?",
   "steps": [
    "Touch each car once.",
@@ -33,6 +35,7 @@
   "answer": "There are 8 cars."
  },
  "pre-0": {
+  "asks": {"n": 2, "1": "Are there any empty spaces?"},
   "goal": "We decide: is the ten frame full? How many?",
   "steps": [
    "Look for an empty space in the ten frame.",
@@ -48,6 +51,7 @@
   "answer": "Yes, the ten frame is full. There are 10 counters."
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "What number comes after 10?"},
   "goal": "We find: 1 ten and 2 ones = ?",
   "steps": [
    "1 ten is 10.",
@@ -63,6 +67,7 @@
   "answer": "1 ten and 2 ones is 12."
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "How many ones did you count?"},
   "goal": "We find: 13 = ? ten and ? ones.",
   "steps": [
    "Draw 13 counters. Fill a ten frame first.",
@@ -79,6 +84,7 @@
   "answer": "13 has 1 ten and 3 ones."
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "How many counters are in the next frame?"},
   "goal": "We find: 12 = ? ten and ? ones.",
   "steps": [
    "Draw 12 counters. Fill a ten frame first.",
@@ -95,6 +101,7 @@
   "answer": "12 has 1 ten and 2 ones."
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "What number comes after 12?"},
   "goal": "We find: 1 ten and 3 ones = ?",
   "steps": [
    "1 ten is 10.",
@@ -111,6 +118,7 @@
   "note": "Exit answer key is empty; the answer is worked out from the guide."
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "How many full frames? How many ones?"},
   "goal": "We find: 13 = ? ten and ? ones.",
   "steps": [
    "Draw 13 counters. Fill a ten frame first.",
@@ -127,6 +135,7 @@
   "answer": "13 has 1 ten and 3 ones."
  },
  "youdo-4": {
+  "asks": {"n": 3, "2": "How many rods? How many cubes?"},
   "goal": "We find: how many tens? How many ones?",
   "steps": [
    "Each rod is 1 ten. Count the rods.",
@@ -143,6 +152,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-0": {
+  "asks": {"n": 3, "2": "How many counters are in the next frame?"},
   "goal": "We find: 11 = ? ten and ? one.",
   "steps": [
    "Point to the full frame: 1 ten.",
@@ -159,6 +169,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-0": {
+  "asks": {"n": 3, "2": "How many are in the next frame?"},
   "goal": "We find: 12 = 1 ten and ? ones.",
   "steps": [
    "Point to the full frame: 1 ten.",
@@ -192,6 +203,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-3": {
+  "asks": {"n": 5, "1": "How many tens does 21 have?"},
   "goal": "We decide: which number is twelve?",
   "steps": [
    "Twelve is 1 ten and 2 ones.",
@@ -209,6 +221,7 @@
   "answer": "Twelve is 12."
  },
  "wedo-4": {
+  "asks": {"n": 4, "1": "Is 103 too big? Why?"},
   "goal": "We decide: is 1 ten and 3 ones 103?",
   "steps": [
    "Look: 1 ten and 3 ones.",
@@ -241,6 +254,7 @@
   "fill": ["13"]
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "How many white beads did you count?"},
   "goal": "We find: how many beads? 1 ten and ? ones.",
   "steps": [
    "The 10 red beads are 1 ten.",
@@ -259,6 +273,7 @@
   "keep": [{"k": "own", "marks": [["ring", 3, -2, 388, 54], ["t", 196, 70, "1 ten", "b", 26]], "crop": [0, -6, 524, 92]}, {"k": "own", "marks": [["ring", 3, -2, 388, 54], ["t", 196, 70, "1 ten", "b", 26], ["t", 419, 70, "1", "b", 26], ["t", 457, 70, "2", "b", 26], ["t", 495, 70, "?", "b", 26]], "crop": [0, -6, 524, 92]}, [{"k": "own", "marks": [["ring", 3, -2, 388, 54], ["t", 196, 70, "1 ten", "b", 26]], "crop": [0, -6, 524, 92], "h": 110}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", "?"]]]]}], [{"k": "own", "marks": [["ring", 3, -2, 388, 54], ["t", 196, 70, "1 ten", "b", 26], ["t", 457, 70, "3 ones", "b", 26]], "crop": [0, -6, 524, 92], "h": 110}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", "3"]]], ["eq", "10 + 3 = {b:13}", 34]]}]]
  },
  "youdo-2": {
+  "asks": {"n": 3, "2": "How many are in the next frame?"},
   "goal": "We find: 11 = ? ten and ? one.",
   "steps": [
    "Point to the full frame: 1 ten.",
@@ -275,6 +290,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Which do we write first: ten or ones?"},
   "goal": "We find: the number on the ten frames.",
   "steps": [
    "The full frame is 1 ten: say 10.",
@@ -292,6 +308,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-5": {
+  "asks": {"n": 5, "1": "How many tens does 31 have?"},
   "goal": "We decide: which number is thirteen?",
   "steps": [
    "Thirteen is 1 ten and 3 ones.",
@@ -309,6 +326,7 @@
   "answer": "Thirteen is 13."
  },
  "youdo-6": {
+  "asks": {"n": 4, "3": "How many dots did you draw?"},
   "goal": "We find: how to draw 12 on ten frames.",
   "steps": [
    "The first frame is full: say 10.",
@@ -325,6 +343,7 @@
   "answer": "Draw 2 counters in the next frame. 12 has 1 ten and 2 ones."
  },
  "youdo-7": {
+  "asks": {"n": 3, "1": "How many beads come after the ten?"},
   "goal": "We find: how many beads.",
   "steps": [
    "The 10 red beads are 1 ten: say 10.",
@@ -397,6 +416,7 @@
   "answer": "The next number is 7."
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "How many red counters have no partner?"},
   "goal": "We find: the row with fewer counters.",
   "steps": [
    "Match 1 red with 1 blue.",
@@ -420,6 +440,7 @@
   }
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "How do you find the next number?"},
   "goal": "We find: the number after 17.",
   "steps": [
    "Say 15, 16, 17.",
@@ -507,6 +528,7 @@
   "fill": ["0"]
  },
  "youdo-10": {
+  "asks": {"n": 4, "1": "Is 102 too big? Why?"},
   "goal": "We decide: is 1 ten and 2 ones 102?",
   "steps": [
    "Look: 1 ten and 2 ones.",
@@ -524,6 +546,7 @@
   "pic": {"fp": "1af38tw", "make": [["Fill 1 ten frame. This is 1 ten.", {"k": "gk", "p": [["tf", 10, 0]]}], ["Put 2 counters in the next frame. These are 2 ones.", {"k": "gk", "p": [["tf", 10, 2]]}], ["The full frame is 10. Count on: 11 ...", {"k": "gk", "p": [["tf", 10, 2], ["trk", ["10", "11", "?"], {"j": "+1"}]]}]], "see": [["Point to 1 ten. Point to 2 ones.", {"k": "own", "crop": [-4, -4, 558, 116], "marks": [["path", "M1,1 h256 v106 h-256 Z", "b"], ["path", "M293,1 h106 v52 h-106 Z", "g"]]}], ["Look at 102 below. Is it the same as the top?", [{"k": "own", "crop": [-4, -4, 558, 116], "h": 130}, {"k": "gk", "p": [["b10", 1, 0, 2, {"lab": "102"}]]}]], ["Now count the top. Start at 10. Count on: 11 ...", {"k": "own", "crop": [-4, -4, 558, 160], "marks": [["path", "M1,1 h256 v106 h-256 Z", "b"], ["t", 129, 130, "10", "b", 36], ["t", 321, 29, "11", "k", 22], ["t", 371, 29, "?", "k", 22]]}], ["Write 1 for the ten. What goes next to it?", [{"k": "own", "crop": [-4, -4, 558, 116], "h": 130}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", "?"]]]]}]], ["So circle True or False. Write the number.", [{"k": "own", "crop": [-4, -4, 558, 116], "h": 130}, {"k": "gk", "p": [["opt", ["True", "False"]], ["eq", "It is [?].", 36]]}]]], "first": true, "write": [{"k": "own", "crop": [-4, -4, 558, 116], "marks": [["path", "M1,1 h256 v106 h-256 Z", "b"], ["path", "M293,1 h106 v52 h-106 Z", "g"]]}, [{"k": "own", "crop": [-4, -4, 558, 116], "h": 130}, {"k": "gk", "p": [["b10", 1, 0, 2, {"lab": "102"}]]}], [{"k": "own", "crop": [-4, -4, 558, 116], "h": 130}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", "?"]]]]}], [{"k": "own", "crop": [-4, -4, 558, 116], "h": 130}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]]], ["eq", "It is {b:12}.", 36]]}]]}
  },
  "youdo-11": {
+  "asks": {"n": 4, "2": "How can rods and cubes show 12?"},
   "goal": "We find: one that works.",
   "steps": [
    "12 is 1 ten and 2 ones.",

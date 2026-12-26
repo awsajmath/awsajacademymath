@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 6, "2": "Look at 2. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 32 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 3.",
@@ -18,6 +19,7 @@
   "answer": "32 rounds to 30."
  },
  "ido-0": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 6.7 rounded to the nearest whole number.",
   "steps": [
    "Circle the ones digit: 6.",
@@ -36,6 +38,7 @@
   "answer": "6.7 rounds to 7."
  },
  "ido-1": {
+  "asks": {"n": 6, "2": "Look at 2. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 3.2 rounded to the nearest whole number.",
   "steps": [
    "Circle the ones digit: 3.",
@@ -54,6 +57,7 @@
   "answer": "3.2 rounds to 3."
  },
  "ido-2": {
+  "asks": {"n": 6, "2": "Look at 5. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 9.5 rounded to the nearest whole number.",
   "steps": [
    "Circle the ones digit: 9.",
@@ -72,6 +76,7 @@
   "answer": "9.5 rounds to 10."
  },
  "wedo-0": {
+  "asks": {"n": 6, "2": "Look at 3. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4.3 rounded to the nearest whole number.",
   "steps": [
    "Circle the ones digit: 4.",
@@ -122,6 +127,7 @@
   "fill": ["7", "8"]
  },
  "wedo-2": {
+  "asks": {"n": 7, "2": "Look at 2. Is it 4 or less, or 5 or more?"},
   "goal": "We decide: is Nasser right that 8.2 rounds to 7?",
   "steps": [
    "Circle the ones digit: 8.",
@@ -142,6 +148,7 @@
   "keep": [{"k": "rnd", "rd": {"kind": "one", "it": [["8.2", 0]]}, "at": 0}, {"k": "rnd", "rd": {"kind": "one", "it": [["8.2", 0]]}, "at": 1}, {"k": "rnd", "rd": {"kind": "one", "it": [["8.2", 0]]}, "at": 2}, {"k": "rnd", "rd": {"kind": "one", "it": [["8.2", 0]]}, "at": 3}, {"k": "rnd", "rd": {"kind": "one", "it": [["8.2", 0]]}, "at": 4}, {"k": "rnd", "rd": {"kind": "one", "it": [["8.2", 0]]}, "at": 4}, {"k": "rnd", "rd": {"kind": "one", "it": [["8.2", 0]]}, "at": "end"}]
  },
  "wedo-3": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 21.8 rounded to the nearest whole number.",
   "steps": [
    "Circle the ones digit: 1.",
@@ -160,6 +167,7 @@
   "answer": "21.8 rounds to 22. Circle b) 22."
  },
  "youdo-0": {
+  "asks": {"n": 6, "2": "Look at 4. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 2.4 rounded to the nearest whole number.",
   "steps": [
    "Circle the ones digit: 2.",
@@ -178,6 +186,7 @@
   "answer": "2.4 rounds to 2."
  },
  "youdo-3": {
+  "asks": {"n": 7, "1": "4.6: look at the digit next to the ones. Up the score, or let it rest?"},
   "goal": "We find: the numbers that round to 5.",
   "steps": [
    "Round each number to the nearest whole number.",
@@ -215,6 +224,7 @@
   "keep": [{"k": "line", "lo": 31, "hi": 33, "step": 0.1, "lab": [31, 31.5, 32, 33], "pts": [[31.5, "", "r"]], "jumps": [[31.5, 32, "up"]]}, {"k": "line", "lo": 31, "hi": 33, "step": 0.1, "lab": [31, 32, 32.5, 33], "pts": [[32.5, "", "r"]], "jumps": [[32.5, 33, "up"]]}, {"k": "line", "lo": 31, "hi": 33, "step": 0.1, "lab": [31, 31.5, 32, 32.4, 33], "shade": [[31.5, 32.4, "g"]], "pts": [[31.5, "", "g"], [32.4, "", "g"]]}, {"k": "line", "lo": 31, "hi": 33, "step": 0.1, "lab": [31, 32, 33], "shade": [[31.5, 32.4, "g"]], "pts": [[31.8, "31.8", "r"], [32.3, "32.3", "r"]]}]
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "Is 13.7 nearer to 13 or to 14?"},
   "goal": "We find: each number rounded to the nearest whole number.",
   "steps": [
    "4.2 is between 4 and 5, before 4.5. It is nearer 4.",
@@ -232,6 +242,7 @@
   "keep": [[{"k": "line", "lo": 4, "hi": 5, "step": 0.1, "lab": [4, 5], "half": 4.5, "pts": [[4.2, "4.2", "r"]], "jumps": [[4.2, 4, ""]], "ring": [4]}, {"k": "gk", "p": [["eq", "halfway: 4.5", 28]]}], [{"k": "line", "lo": 13, "hi": 14, "step": 0.1, "lab": [13, 14], "half": 13.5, "pts": [[13.7, "13.7", "r"]], "jumps": [[13.7, 14, ""]], "ring": [14]}, {"k": "gk", "p": [["eq", "halfway: 13.5", 28]]}], [{"k": "tab", "head": ["Number", "Between", "Rounds to"], "rows": [["4.2", "4 and 5", "4"], ["13.7", "13 and 14", "14"]], "hc": [2]}, {"k": "gk", "p": [["eq", "4.2 → {b:4}", 34], ["eq", "13.7 → {b:14}", 34]]}]]
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "3.5 is exactly halfway. Does it round up or down?"},
   "boxes": ["4", "up"],
   "goal": "We find: 3.5 rounded to the nearest whole number.",
   "steps": [
@@ -251,6 +262,7 @@
   "keep": [{"k": "line", "lo": 3, "hi": 4, "step": 0.1, "lab": [3, 4]}, {"k": "line", "half": 3.5, "lo": 3, "hi": 4, "step": 0.1, "lab": [3, 4]}, {"k": "line", "half": 3.5, "pts": [[3.5, "3.5", "r"]], "lo": 3, "hi": 4, "step": 0.1, "lab": [3, 4]}, [{"k": "line", "half": 3.5, "pts": [[3.5, "3.5", "r"]], "jumps": [[3.5, 4, "up"]], "ring": [4], "lo": 3, "hi": 4, "step": 0.1, "lab": [3, 4]}, {"k": "gk", "p": [["eq", "3.5 → {b:4}", 36]]}]]
  },
  "youdo-1": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 15.8 rounded to the nearest whole number.",
   "steps": [
    "Circle the ones digit: 5.",
@@ -269,6 +281,7 @@
   "answer": "15.8 rounds to 16."
  },
  "youdo-2": {
+  "asks": {"n": 6, "3": "The neighbor is 2. What does 4.2 round to?"},
   "goal": "We find: each number rounded to the nearest whole number.",
   "steps": [
    "1.8: circle the ones digit, 1. Its neighbor is 8.",
@@ -287,6 +300,7 @@
   "answer": "1.8 rounds to 2, 4.2 rounds to 4."
  },
  "youdo-4": {
+  "asks": {"n": 6, "3": "The neighbor is 8. What does 99.8 round to?"},
   "goal": "We find: each number rounded to the nearest whole number.",
   "steps": [
    "0.9: circle the ones digit, 0. Its neighbor is 9.",
@@ -305,6 +319,7 @@
   "answer": "0.9 rounds to 1, 99.8 rounds to 100."
  },
  "youdo-5": {
+  "asks": {"n": 7, "3": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: QR 3.60 rounded to the nearest riyal.",
   "steps": [
    "The pen costs QR 3.60: 3 riyals and 60 dirhams.",
@@ -324,6 +339,7 @@
   "answer": "The pen costs about QR 4."
  },
  "youdo-7": {
+  "asks": {"n": 6, "2": "Look at 5. Is it 4 or less, or 5 or more?"},
   "goal": "We decide: is Reem right that 3.5 rounds to 3?",
   "steps": [
    "Circle the ones digit: 3.",
@@ -422,6 +438,7 @@
   "answer": "3 × 40 = 120."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "How many tenths is 4.3 from 4? From 5?"},
   "goal": "We decide: is 4.3 closer to 4 or 5?",
   "steps": [
    "4.3 is between 4 and 5. Halfway is 4.5.",
@@ -438,6 +455,7 @@
   "keep": [1, {"k": "gk", "p": [["nl", 4, 5, 0.1, {"m": {"4.3": "r"}, "j": [[4.3, 4, "3 tenths"], [4.3, 5, "7 tenths"]], "l": [4, 5]}]]}, {"k": "gk", "p": [["nl", 4, 5, 0.1, {"m": {"4.3": "r", "4": "b"}, "j": [[4.3, 4, "3 tenths"], [4.3, 5, "7 tenths"]], "l": [4, 5]}], ["eq", "4.3 is closer to {b:4}", 34]]}]
  },
  "youdo-8": {
+  "asks": {"n": 5, "3": "Is 34.7 nearer to 34 or to 35?"},
   "goal": "We find: 34.7 rounded to the nearest whole number.",
   "steps": [
    "34.7 is between 34 and 35.",
@@ -455,6 +473,7 @@
   "answer": "34.7 rounds to 35. Circle c) 35."
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Which number after 10 also rounds to 10?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Look between 9 and 10. Halfway is 9.5.",

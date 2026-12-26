@@ -16,6 +16,7 @@
   "answer": "The next 2 numbers are 25 and 30."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Which numbers come when we add 5 each time?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Try add 5.",
@@ -81,6 +82,7 @@
   "answer": "6 × 8 = 48."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4,682 rounded to the nearest 1,000.",
   "steps": [
    "Circle the thousands digit: 4.",
@@ -131,6 +133,7 @@
   "answer": "60 − 8 = 52."
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "What is 6 more than 9? Then 6 more again?"},
   "goal": "We find: the pattern that starts at 9 and adds 6.",
   "steps": [
    "Start at 9. It is the first number.",
@@ -149,6 +152,7 @@
   "keep": [{"k": "line", "lo": 9, "hi": 33, "step": 6, "ask": [15, 21, 27, 33], "ring": [9]}, {"k": "line", "lo": 9, "hi": 33, "step": 6, "ask": [15, 21, 27, 33], "jumps": [[9, 15, "+ 6"]]}, {"k": "line", "lo": 9, "hi": 33, "step": 6, "jumps": [[9, 15, "+ 6"], [15, 21, "+ 6"], [21, 27, "+ 6"], [27, 33, "+ 6"]], "ask": []}, [{"k": "line", "lo": 9, "hi": 33, "step": 6, "jumps": [[9, 15, "+ 6"], [15, 21, "+ 6"], [21, 27, "+ 6"], [27, 33, "+ 6"]], "ring": [15, 21, 27, 33]}, {"k": "gk", "p": [["eq", "9, {b:15}, {b:21}, {b:27}, {b:33}", 34]]}]]
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "What is 2 more than 6? What comes next?"},
   "goal": "We find: the pattern that starts at 6 and adds 2.",
   "steps": [
    "Start at 6. The pattern has 6 numbers. 3 are missing.",
@@ -182,6 +186,7 @@
   "answer": "Rule: subtract 4. The next 2 terms are 19 and 15.", "show": true
  },
  "ido-2": {
+  "asks": {"n": 4, "3": "What is 2 times 3? What comes next?"},
   "goal": "We find: the pattern that starts at 3 and multiplies by 2.",
   "steps": [
    "Start at 3. The pattern has 5 numbers. 2 are missing.",
@@ -200,6 +205,7 @@
   "makePics": [-1, {"k": "gk", "p": [["pvc", [10, 1], [0, 3], {"a": [0, 3]}], ["t", "3 and 3 more", "k", 30]]}, {"k": "gk", "p": [["pvc", [10, 1], [0, 12], {}], ["t", "6 and 6 more: 10 ones → 1 ten", "k", 30]]}, [{"k": "gk", "p": [["pvc", [10, 1], [1, 2], {}]]}, {"k": "open", "stops": ["3", "6", "12", "?", "?"], "jumps": [[0, 1, "× 2"], [1, 2, "× 2"], [2, 3, "× 2"]]}]]
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "What is 18 + 8? What comes next?"},
   "goal": "We find: the pattern that starts at 18 and adds 8.",
   "steps": [
    "Start at 18. It is the first number.",
@@ -219,6 +225,7 @@
   "makePics": [-1, {"k": "gk", "p": [["pvc", [10, 1], [1, 8], {"a": [0, 8]}], ["t", "18 and 8 more", "k", 30]]}, {"k": "gk", "p": [["pvc", [10, 1], [2, 6], {"a": [1, 0]}], ["t", "10 ones → 1 ten", "k", 30]]}, [{"k": "gk", "p": [["pvc", [10, 1], [2, 6], {}]]}, {"k": "open", "stops": ["18", "?", "?", "?", "?", "?"], "jumps": [[0, 1, "+ 8"], [1, 2, "+ 8"]]}]]
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "What is 10 less than 60? Then 10 less again?"},
   "goal": "We find: the missing numbers in the pattern.",
   "steps": [
    "Start at 60. The pattern has 5 numbers. 2 are missing.",
@@ -252,6 +259,7 @@
   "answer": "Rule: subtract 2. The next 2 terms are 19 and 17."
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "Which numbers do we land on when we add 5?"},
   "goal": "We find: the missing numbers in the pattern.",
   "steps": [
    "Start at 5. The pattern has 5 numbers. 3 are missing.",
@@ -268,6 +276,7 @@
   "answer": "5, 10, 15, 20, 25. The missing numbers are 15, 20 and 25."
  },
  "youdo-10": {
+  "asks": {"n": 4, "3": "What is 4 less than 71? Then 4 less again?"},
   "goal": "We find: the pattern that starts at 71 and subtracts 4.",
   "steps": [
    "Start at 71. The pattern has 5 numbers. 3 are missing.",
@@ -286,6 +295,7 @@
   "makePics": [-1, {"k": "gk", "p": [["pvc", [10, 1], [7, 1], {}], ["t", "71 − 4: 1 one is not enough", "k", 30]]}, {"k": "gk", "p": [["pvc", [10, 1], [6, 11], {"x": [0, 4]}], ["t", "1 ten → 10 ones. Take 4 away.", "k", 30]]}, [{"k": "gk", "p": [["pvc", [10, 1], [6, 7], {}]]}, {"k": "open", "stops": ["71", "67", "?", "?", "?"], "jumps": [[0, 1, "− 4"], [1, 2, "− 4"]]}]]
  },
  "youdo-11": {
+  "asks": {"n": 4, "3": "What is 3 times 3? What comes next?"},
   "goal": "We find: the missing numbers in the pattern.",
   "steps": [
    "Start at 1. The pattern has 5 numbers. 3 are missing.",
@@ -304,6 +314,7 @@
   "makePics": [-1, {"k": "grp", "n": 3, "each": 1, "as": "dot"}, {"k": "gk", "p": [["pvc", [10, 1], [0, 10], {}], ["t", "10 ones → 1 ten", "k", 30]]}, [{"k": "grp", "n": 3, "each": 3, "as": "dot"}, {"k": "open", "stops": ["1", "3", "?", "?", "?"], "jumps": [[0, 1, "× 3"], [1, 2, "× 3"]]}]]
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "Start at 12. Which numbers do we land on when we add 2?"},
   "goal": "We find: the missing numbers in the pattern.",
   "steps": [
    "Start at 12. It is the first number.",
@@ -320,6 +331,7 @@
   "answer": "12, 14, 16, 18, 20. The missing numbers are 14, 16, 18 and 20."
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "What is 7 less than 77? What comes next?"},
   "goal": "We find: the missing numbers in the pattern.",
   "steps": [
    "Start at 77. The pattern has 5 numbers. 3 are missing.",
@@ -355,6 +367,7 @@
   "answer": "Rule: add 3. The next 2 terms are 15 and 18."
  },
  "youdo-8": {
+  "asks": {"n": 4, "3": "What is 4 more than 8? What comes next?"},
   "goal": "We find: the missing numbers in the pattern.",
   "steps": [
    "Start at 8. The pattern has 5 numbers. 3 are missing.",
@@ -371,6 +384,7 @@
   "answer": "8, 12, 16, 20, 24. The missing numbers are 16, 20 and 24."
  },
  "youdo-9": {
+  "asks": {"n": 4, "3": "Which numbers do we land on when we subtract 10?"},
   "goal": "We find: the missing numbers in the pattern.",
   "steps": [
    "Start at 90. The pattern has 5 numbers. 3 are missing.",
@@ -405,6 +419,7 @@
   "keep": [{"k": "gk", "p": [["row", ["b10", 0, 4, 0], ["tf", 7, 0, {"e": 1}]], ["eq", "{r:47} + [3] = 50", 38]]}, {"k": "gk", "p": [["pw", "6", ["3", "3"]]]}, {"k": "gk", "p": [["nl", 46, 54, 1, {"j": [[47, 50, "+3", 1]], "m": {"47": "r", "50": "k"}}]]}, {"k": "gk", "p": [["nl", 46, 54, 1, {"j": [[47, 50, "+3", 0], [50, 53, "+3", 1]], "m": {"47": "r", "50": "k", "53": "?"}}]]}, {"k": "gk", "p": [["nl", 46, 54, 1, {"j": [[47, 50, "+3", 0], [50, 53, "+3", 1]], "m": {"47": "r", "50": "k", "53": "b"}}], ["eq", "{r:47} + {b:6} = [53]", 40]]}]
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "What is 27 − 3? Is it 23?"},
   "goal": "We decide: does each pattern follow its rule?",
   "steps": [
    "Add 5: 5 + 5 = 10, 10 + 5 = 15, 15 + 5 = 20. True.",

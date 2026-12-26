@@ -1,5 +1,6 @@
 {
  "pre-1": {
+  "asks": {"n": 3, "1": "Which is greater: 3 hundreds or 2 hundreds?"},
   "goal": "We find: the greater number, 361 or 261.",
   "steps": [
    "Compare the hundreds: 3 and 2.",
@@ -44,6 +45,7 @@
   "answer": "7 × 8 = 56."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4,372 rounded to the nearest hundred.",
   "steps": [
    "Circle the hundreds digit: 3.",
@@ -62,6 +64,7 @@
   "answer": "4,372 rounds to 4,400."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "What is the same in 64 + 91 and 91 + 64?"},
   "goal": "We decide: how 47 + 28 and 37 + 28 compare, then 64 + 91 and 91 + 64.",
   "steps": [
    "28 is in both. 47 is greater than 37.",
@@ -93,6 +96,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which is less: 4 tens or 7 tens?"},
   "goal": "We decide: how 47 and 74 compare.",
   "steps": [
    "47 has 4 tens. 74 has 7 tens.",
@@ -161,6 +165,7 @@
   "fill": ["100", "100"]
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "When more is taken away, is more or less left?"},
   "goal": "We decide: how 651 − 286 and 651 − 283 compare.",
   "steps": [
    "651 is the same in both.",
@@ -190,6 +195,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Which adds more to a): 200 more or 100 more?"},
   "goal": "We find: which calculation has the greatest answer.",
   "steps": [
    "b) has 4,326. That is 200 more than 4,126 in a).",
@@ -220,6 +226,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "One number is 1 less. One is 1 more. Does the total change?"},
   "goal": "We decide: is 564 + 478 = 563 + 479?",
   "steps": [
    "563 is 1 less than 564.",
@@ -250,6 +257,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "Is 477 more or less than 478?"},
   "goal": "We decide: which calculations are greater than 478 + 217?",
   "steps": [
    "478 + 218: 218 is 1 more than 217. Greater. Yes.",
@@ -283,6 +291,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "345 is in both. Which other part is less?"},
   "goal": "We decide: how 345 + 120 and 345 + 150 compare.",
   "steps": [
    "345 is the same in both.",
@@ -310,6 +319,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "The numbers are the same. Does the order change the total?"},
   "goal": "We decide: how 72 + 19 and 19 + 72 compare.",
   "steps": [
    "Both have the numbers 72 and 19.",
@@ -336,6 +346,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "When less is taken away, is more or less left?"},
   "goal": "We decide: how 800 − 250 and 800 − 350 compare.",
   "steps": [
    "800 is the same in both.",
@@ -365,6 +376,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "Which has the most hundreds: 463, 563 or 483?"},
   "goal": "We find: which calculation has the greatest answer.",
   "steps": [
    "127 is the same in all 3.",
@@ -393,6 +405,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 3, "1": "Take 593 from both bars. Which bar has less left?"},
   "goal": "We decide: how 789 − 593 and 889 − 593 compare.",
   "steps": [
    "789 is less than 889. The first bar is shorter.",
@@ -426,6 +439,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 5, "1": "Does 5,618 − 1,257 take away more or less than 3,257?"},
   "goal": "We find: the cards with an answer greater than 5,618 − 3,257.",
   "steps": [
    "5,618 − 4,257 takes away 1,000 more. Less is left. No.",
@@ -483,6 +497,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["520 + ? > 530 + 240"]}]], "write": [{"k": "eq", "rows": ["520 + ? > 530 + 240"]}, {"k": "eq", "rows": ["520 + ? > 530 + 240"]}, {"k": "eq", "rows": ["520 + ? > 530 + 240"]}, {"k": "eq", "rows": ["520 + 251 > 530 + 240", "520 + 300 > 530 + 240", "520 + 275 > 530 + 240"]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "How much more is 437 than 435?"},
   "goal": "We decide: is 2,168 − 437 greater than 2,168 − 435?",
   "steps": [
    "Both start with 2,168.",
@@ -513,6 +528,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "983 is in both. Which other part is greater?"},
   "goal": "We decide: which is greater, 983 + 410 or 983 + 510?",
   "steps": [
    "983 is in both. This part is the same.",
@@ -542,6 +558,7 @@
   }
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "Take away more. Is more or less left?"},
   "goal": "We decide: which is greater, 983 − 410 or 983 − 510?",
   "steps": [
    "Both start with 983.",
@@ -578,6 +595,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "Take away less. Is more or less left?"},
   "goal": "We find: <, > or = for 4,560 − 917 and 4,560 − 1,380.",
   "steps": [
    "Both start with 4,560.",
@@ -595,6 +613,7 @@
   "keep": [{"k": "gk", "p": [["eq", "[4,560] − 917  ?  [4,560] − 1,380", 34]]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[917, "917", "r"], [3643, "?", "b"]], "top": "4,560"}, {"lab": "", "parts": [[1380, "1,380", "r"], [3180, "?", "b"]], "top": "4,560"}]}, {"k": "gk", "p": [["eq", "917 < 1,380", 34]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[917, "917", "r"], [3643, "more left", "b"]], "top": "4,560"}, {"lab": "", "parts": [[1380, "1,380", "r"], [3180, "less left", "b"]], "top": "4,560"}]}, {"k": "gk", "p": [["eq", "Take away less: more is left.", 34]]}], {"k": "gk", "p": [["eq", "4,560 − 917 {b:>} 4,560 − 1,380", 34]]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Add more. What happens to the total?"},
   "goal": "We decide: which answer is greater, 872 + 316 or 872 + 416?",
   "steps": [
    "Both start with 872.",
@@ -612,6 +631,7 @@
   "keep": [{"k": "gk", "p": [["eq", "[872] + 316      [872] + 416", 34]]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[872, "872", "b"], [316, "316", "g"]], "top": "?"}, {"lab": "", "parts": [[872, "872", "b"], [416, "416", "g"]], "top": "?"}]}, {"k": "gk", "p": [["eq", "316 < 416", 34]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[872, "872", "b"], [316, "316", "g"]], "top": "less"}, {"lab": "", "parts": [[872, "872", "b"], [416, "416", "g"]], "top": "more"}]}, {"k": "gk", "p": [["eq", "Add more: the total is more.", 34]]}], {"k": "gk", "p": [["opt", ["872 + 316", ["872 + 416", "now"]], {"per": 2}]]}]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Add 260 to both. Which side is less?"},
   "goal": "We find: the sign between 524 + 260 and 534 + 260.",
   "steps": [
    "260 is the same on both sides.",
@@ -629,6 +649,7 @@
   "pic": {"first": true, "make": [["Build 524 and 534 with counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 2, "O": 4}, {"H": 5, "T": 3, "O": 4}]}], ["Put 260 with each one. It is the same for both.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 8, "O": 4}, {"H": 7, "T": 9, "O": 4}]}], ["Look at the tens. Which row has fewer counters?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 8, "O": 4}, {"H": 7, "T": 9, "O": 4}], "hl": ["T"]}]], "see": [["Look at the 2 sums. The green part, 260, is the same.", {"k": "bar", "rows": [{"lab": "A", "parts": [[524, "524", "o"], [260, "260", "g"]]}, {"lab": "B", "parts": [[534, "534", "o"], [260, "260", "g"]]}]}], ["Look at the orange parts. 524 is less than 534.", {"k": "bar", "rows": [{"lab": "A", "parts": [[524, "524", "o"], [260, "260", "g"]]}, {"lab": "B", "parts": [[534, "534", "o"], [260, "260", "g"]]}]}], ["So which bar is shorter? Write the sign.", [{"k": "bar", "rows": [{"lab": "A", "parts": [[524, "524", "o"], [260, "260", "g"]]}, {"lab": "B", "parts": [[534, "534", "o"], [260, "260", "g"]]}]}, {"k": "eq", "rows": ["524 + 260 ? 534 + 260"]}]]], "write": [{"k": "bar", "rows": [{"lab": "A", "parts": [[524, "524", "o"], [260, "260", "g"]]}, {"lab": "B", "parts": [[534, "534", "o"], [260, "260", "g"]]}]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[524, "524", "o"], [260, "260", "g"]]}, {"lab": "B", "parts": [[534, "534", "o"], [260, "260", "g"]]}]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[524, "524", "o"], [260, "260", "g"]]}, {"lab": "B", "parts": [[534, "534", "o"], [260, "260", "g"]]}]}, [{"k": "bar", "rows": [{"lab": "A", "parts": [[524, "524", "o"], [260, "260", "g"]]}, {"lab": "B", "parts": [[534, "534", "o"], [260, "260", "g"]]}]}, {"k": "eq", "rows": ["524 + 260 ? 534 + 260"]}]]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Which one takes away the least?"},
   "goal": "We find: the calculation with the greatest answer.",
   "steps": [
    "7,350 is the same in all 3.",
@@ -646,6 +667,7 @@
   "pic": {"first": true, "make": [["Cut 3 equal strips. Each strip is 7,350.", {"k": "bar", "rows": [{"lab": "a", "parts": [[7350, "7,350", "g"]]}, {"lab": "b", "parts": [[7350, "7,350", "g"]]}, {"lab": "c", "parts": [[7350, "7,350", "g"]]}]}], ["Fold back the part we take away from each strip.", {"k": "bar", "rows": [{"lab": "a", "parts": [[5210, "left", "g"], [2140, "− 2,140", "w", "x"]]}, {"lab": "b", "parts": [[5310, "left", "g"], [2040, "− 2,040", "w", "x"]]}, {"lab": "c", "parts": [[5110, "left", "g"], [2240, "− 2,240", "w", "x"]]}]}], ["Look at the green parts. Which is the longest?", {"k": "bar", "rows": [{"lab": "a", "parts": [[5210, "left", "g"], [2140, "− 2,140", "w", "x"]]}, {"lab": "b", "parts": [[5310, "left", "g"], [2040, "− 2,040", "w", "x"]]}, {"lab": "c", "parts": [[5110, "left", "g"], [2240, "− 2,240", "w", "x"]]}]}]], "see": [["Look at the first number. It is the same in all 3.", {"k": "bar", "rows": [{"lab": "a", "parts": [[7350, "7,350", "g"]]}, {"lab": "b", "parts": [[7350, "7,350", "g"]]}, {"lab": "c", "parts": [[7350, "7,350", "g"]]}]}], ["Cross out the part we take away.", {"k": "bar", "rows": [{"lab": "a", "parts": [[5210, "left", "g"], [2140, "− 2,140", "w", "x"]]}, {"lab": "b", "parts": [[5310, "left", "g"], [2040, "− 2,040", "w", "x"]]}, {"lab": "c", "parts": [[5110, "left", "g"], [2240, "− 2,240", "w", "x"]]}]}], ["So find the smallest part taken away. Circle a, b or c.", [{"k": "bar", "rows": [{"lab": "a", "parts": [[5210, "left", "g"], [2140, "− 2,140", "w", "x"]]}, {"lab": "b", "parts": [[5310, "left", "g"], [2040, "− 2,040", "w", "x"]]}, {"lab": "c", "parts": [[5110, "left", "g"], [2240, "− 2,240", "w", "x"]]}]}, {"k": "eq", "rows": ["2,040 < 2,140 < 2,240"]}]]], "write": [{"k": "bar", "rows": [{"lab": "a", "parts": [[7350, "7,350", "g"]]}, {"lab": "b", "parts": [[7350, "7,350", "g"]]}, {"lab": "c", "parts": [[7350, "7,350", "g"]]}]}, {"k": "bar", "rows": [{"lab": "a", "parts": [[5210, "left", "g"], [2140, "− 2,140", "w", "x"]]}, {"lab": "b", "parts": [[5310, "left", "g"], [2040, "− 2,040", "w", "x"]]}, {"lab": "c", "parts": [[5110, "left", "g"], [2240, "− 2,240", "w", "x"]]}]}, [{"k": "bar", "rows": [{"lab": "a", "parts": [[5210, "left", "g"], [2140, "− 2,140", "w", "x"]]}, {"lab": "b", "parts": [[5310, "left", "g"], [2040, "− 2,040", "w", "x"]]}, {"lab": "c", "parts": [[5110, "left", "g"], [2240, "− 2,240", "w", "x"]]}]}, {"k": "eq", "rows": ["2,040 < 2,140 < 2,240"]}], [{"k": "bar", "rows": [{"lab": "a", "parts": [[5210, "left", "g"], [2140, "− 2,140", "w", "x"]]}, {"lab": "b", "parts": [[5310, "left", "g"], [2040, "− 2,040", "w", "x"]]}, {"lab": "c", "parts": [[5110, "left", "g"], [2240, "− 2,240", "w", "x"]]}]}, {"k": "eq", "rows": ["2,040 < 2,140 < 2,240"]}]]}
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "How can we make the left side smaller?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Both sides start at 900.",

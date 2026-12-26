@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 4, "1": "Which is the first column that is different?"},
   "goal": "We find: the greater number, 0.45 or 0.405.",
   "steps": [
    "Write 0 in the empty places: 0.450. Now both have 3 decimal places.",

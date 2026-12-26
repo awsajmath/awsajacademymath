@@ -308,6 +308,7 @@
   "fill": ["15"]
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Which sport has the greatest number of students?"},
   "goal": "We decide: did most students choose swimming?",
   "steps": [
    "\"Most\" means the greatest number.",

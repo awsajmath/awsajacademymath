@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 3, "1": "What is 5 more than 20?"},
   "goal": "We find: what comes after 20 when we count in 5s?",
   "steps": [
    "Count in 5s: 5, 10, 15, 20.",
@@ -14,6 +15,7 @@
   "answer": "25 comes after 20."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "What is 100 more than 400?"},
   "goal": "We find: what comes after 400 when we count in 100s?",
   "steps": [
    "Count in 100s: 100, 200, 300, 400.",
@@ -28,6 +30,7 @@
   "answer": "500 comes after 400."
  },
  "ido-0": {
+  "asks": {"n": 5, "3": "We are at 200. What do we say for the other boxes?"},
   "goal": "We find: how many pencils? Each box has 50 pencils.",
   "steps": [
    "There are 7 boxes. Each box has 50 pencils.",
@@ -46,6 +49,7 @@
   "answer": "There are 350 pencils."
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "Which numbers are under 5 and 10 in the 50s row?"},
   "goal": "We find: what is under 15 and under 25 in the 50s row?",
   "steps": [
    "Read the 5s: 5, 10, 15, 20, 25, 30.",
@@ -95,6 +99,7 @@
   "answer": "The missing numbers are 100, 200, 250 and 350."
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "We are at 150. What do we say for the other coins?"},
   "goal": "We find: how much money?",
   "steps": [
    "Each coin is 50 dh. There are 6 coins.",
@@ -113,6 +118,7 @@
   "answer": "There are 300 dirhams."
  },
  "wedo-3": {
+  "asks": {"n": 6, "1": "What is 50 less than 850?"},
   "goal": "We find: the missing numbers when we count back in 50s.",
   "steps": [
    "Read 900, 850. The numbers get smaller.",
@@ -147,6 +153,7 @@
   "fill": ["800", "700", "650"]
  },
  "wedo-4": {
+  "asks": {"n": 6, "3": "What do we say after 400 when we count in 50s?"},
   "goal": "We find: the numbers the arrows point to.",
   "steps": [
    "Read 200 and 250. Each step is 50.",
@@ -276,6 +283,7 @@
   "answer": "The missing numbers are 100, 250, 300 and 400."
  },
  "youdo-3": {
+  "asks": {"n": 6, "2": "What is 50 more than 350? And 50 more again?"},
   "goal": "We find: the missing numbers when we count in 50s from 200.",
   "steps": [
    "Read 200, 250, 300.",
@@ -328,6 +336,7 @@
   "keep": [{"k": "gk", "p": [["row", ["col", ["t", "50 more"], ["t", "+50 →", "r", 36]], ["col", ["t", "50 less"], ["t", "← −50", "b", 36]]]]}, 0, 1, 2, {"k": "gk", "p": [["eq", "150 + 50 = [200]", 34], ["eq", "350 + 50 = [400]", 34], ["eq", "600 − 50 = [550]", 34]]}]
  },
  "youdo-5": {
+  "asks": {"n": 6, "1": "The numbers go down. What comes just before 600?"},
   "goal": "We find: the missing numbers when we count back in 50s.",
   "steps": [
    "Read 600, 550. The numbers go down by 50.",
@@ -361,6 +370,7 @@
   "fill": ["650", "500", "400", "350"]
  },
  "youdo-6": {
+  "asks": {"n": 6, "1": "Look at 50, 100, 150, 200. How do the numbers end?"},
   "goal": "We find: the numbers we say when we count in 50s from 0.",
   "steps": [
    "Count in 50s: 0, 50, 100, 150, 200.",
@@ -380,6 +390,7 @@
   "keep": [{"k": "gk", "p": [["trk", ["0", "50", "100", "150", "200"], {"j": "+50"}]]}, 0, {"k": "gk", "p": [["opt", [["505", ""], ["75", ""], ["750", "now"], ["350", "now"], ["240", ""], ["800", ""], ["950", ""]], {"per": 4}]]}, {"k": "gk", "p": [["opt", [["505", ""], ["75", ""], ["750", ""], ["350", ""], ["240", ""], ["800", "now"], ["950", "now"]], {"per": 4}]]}, {"k": "gk", "p": [["opt", [["505", "dim"], ["75", "dim"], ["750", ""], ["350", ""], ["240", "dim"], ["800", ""], ["950", ""]], {"per": 4}]]}, {"k": "gk", "p": [["opt", [["505", "dim"], ["75", "dim"], ["750", ""], ["350", ""], ["240", "dim"], ["800", ""], ["950", ""]], {"per": 4}]]}]
  },
  "youdo-7": {
+  "asks": {"n": 6, "3": "What do we say after 700 when we count in 50s?"},
   "goal": "We find: the numbers the arrows point to.",
   "steps": [
    "Read 500 and 550. Each step is 50.",
@@ -398,6 +409,7 @@
   "answer": "The arrows point to 700 and 850."
  },
  "youdo-8": {
+  "asks": {"n": 4, "3": "Which of these numbers have a 5 in the tens place?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Count: 50, 100, 150, 200, 250.",
@@ -495,6 +507,7 @@
   "answer": "50 + 50 = 100."
  },
  "warm-2": {
+  "asks": {"n": 8, "3": "There are 0 tens. What do we write in the tens?"},
   "goal": "We find: the number for 3 hundreds, 0 tens, 7 ones.",
   "steps": [
    "Hundreds: 3. Tens: 0. Ones: 7.",
@@ -511,6 +524,7 @@
   "answer": "The number is 307."
  },
  "warm-1": {
+  "asks": {"n": 5, "2": "Can it be 4 o’clock? Where must the long hand be?"},
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way around: half past.",
@@ -543,6 +557,7 @@
   "keep": [{"k": "gk", "p": [["b10", 2, 9, 5, {"a": [0, 1, 0]}], ["t", "295 and 1 more ten"]]}, {"k": "gk", "p": [["b10", 2, 10, 5, {"x": [0, 10, 0]}], ["t", "10 tens = 1 hundred"]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["2", "9", "5"], ["3", "0", "5"]], {"names": ["295", "10 more"], "hl": [0, 1]}]]}]
  },
  "youdo-10": {
+  "asks": {"n": 6, "1": "Count in 50s from 350. What do we say next?"},
   "goal": "We find: the numbers the arrows point to.",
   "steps": [
    "Read 300 and 350. Each step is 50.",
@@ -563,6 +578,7 @@
   "pic": {"fp": "12jvpll", "first": true, "make": [["Make a number line from 300 to 800. Make 10 equal parts.", {"k": "own"}], ["Put a finger on 350. Jump in 50s to the first arrow.", {"k": "own", "marks": [["path", "M95.2 86Q125.80000000000001 46 156.4 86", "r"], ["path", "M156.4 86Q187.0 46 217.60000000000002 86", "r"]]}], ["Keep jumping in 50s to the second arrow.", {"k": "own", "marks": [["path", "M95.2 86Q125.80000000000001 46 156.4 86", "r"], ["path", "M156.4 86Q187.0 46 217.60000000000002 86", "r"], ["path", "M217.60000000000002 86Q248.20000000000002 46 278.8 86", "r"], ["path", "M278.8 86Q309.40000000000003 46 340.0 86", "r"], ["path", "M340.0 86Q370.6 46 401.2 86", "r"], ["path", "M401.20000000000005 86Q431.80000000000007 46 462.40000000000003 86", "r"]]}]], "see": [["Look at the line. It starts at 300. The next mark is 350.", {"k": "own"}], ["From 300 to 350, how big is 1 step?", {"k": "own", "marks": [["path", "M34.0 86Q64.6 46 95.2 86", "r"], ["t", 64.6, 52, "?", "k", 20]]}], ["Each step is 50. Count on from 350 to the first arrow.", {"k": "own", "marks": [["path", "M95.2 86Q125.80000000000001 46 156.4 86", "r"], ["path", "M156.4 86Q187.0 46 217.60000000000002 86", "r"], ["t", 217.6, 23, "?", "r", 26]]}], ["So count on in 50s to the second arrow. Write both numbers.", {"k": "own", "marks": [["path", "M217.60000000000002 86Q248.20000000000002 46 278.8 86", "r"], ["t", 248.20000000000002, 116, "50", "k", 20], ["path", "M278.8 86Q309.40000000000003 46 340.0 86", "r"], ["t", 309.40000000000003, 116, "50", "k", 20], ["path", "M340.0 86Q370.6 46 401.2 86", "r"], ["t", 370.6, 116, "50", "k", 20], ["path", "M401.20000000000005 86Q431.80000000000007 46 462.40000000000003 86", "r"], ["t", 431.80000000000007, 116, "50", "k", 20], ["t", 217.6, 23, "?", "r", 26], ["t", 462.4, 23, "?", "r", 26]]}]], "write": [{"k": "own", "marks": [["path", "M34.0 86Q64.6 46 95.2 86", "r"], ["t", 64.6, 52, "50", "k", 20]]}, {"k": "own", "marks": [["path", "M95.2 86Q125.80000000000001 46 156.4 86", "r"], ["t", 125.80000000000001, 52, "50", "k", 20], ["path", "M156.4 86Q187.0 46 217.60000000000002 86", "r"], ["t", 187.0, 52, "50", "k", 20], ["t", 156.4, 125, "400", "b", 24], ["t", 217.60000000000002, 125, "450", "b", 24]]}, {"k": "own", "marks": [["t", 156.4, 125, "400", "b", 24], ["t", 217.60000000000002, 125, "450", "b", 24], ["t", 217.6, 23, "450", "b", 26]]}, {"k": "own", "marks": [["path", "M217.60000000000002 86Q248.20000000000002 46 278.8 86", "r"], ["t", 248.20000000000002, 52, "50", "k", 20], ["path", "M278.8 86Q309.40000000000003 46 340.0 86", "r"], ["t", 309.40000000000003, 52, "50", "k", 20], ["path", "M340.0 86Q370.6 46 401.2 86", "r"], ["t", 370.6, 52, "50", "k", 20], ["path", "M401.20000000000005 86Q431.80000000000007 46 462.40000000000003 86", "r"], ["t", 431.80000000000007, 52, "50", "k", 20], ["t", 156.4, 125, "400", "b", 24], ["t", 217.60000000000002, 125, "450", "b", 24], ["t", 278.8, 125, "500", "b", 24], ["t", 340.0, 125, "550", "b", 24], ["t", 401.20000000000005, 125, "600", "b", 24], ["t", 462.40000000000003, 125, "650", "b", 24], ["t", 217.6, 23, "450", "b", 26]]}, {"k": "own", "marks": [["t", 156.4, 125, "400", "b", 24], ["t", 217.60000000000002, 125, "450", "b", 24], ["t", 278.8, 125, "500", "b", 24], ["t", 340.0, 125, "550", "b", 24], ["t", 401.20000000000005, 125, "600", "b", 24], ["t", 462.40000000000003, 125, "650", "b", 24], ["t", 217.6, 23, "450", "b", 26], ["t", 462.4, 23, "650", "b", 26]]}, {"k": "own", "marks": [["t", 217.6, 23, "450", "b", 26], ["t", 462.4, 23, "650", "b", 26]]}]}
  },
  "youdo-11": {
+  "asks": {"n": 6, "1": "What is 50 less than 700?"},
   "goal": "We find: the missing numbers when we count back in 50s.",
   "steps": [
    "Read 750, 700. The numbers get smaller.",

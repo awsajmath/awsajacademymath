@@ -41489,5 +41489,71 @@ null
 ],
 "why": "4,213 × 2 = 8,426."
 }
+},
+"6f09dd151de7": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Multiply by 10, 100 and 1,000</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Find 35 × 100.</div><div class=\"pvis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 310 271\" width=\"310\" height=\"271\"><rect x=\"4\" y=\"2\" width=\"52\" height=\"46\" fill=\"#e8d9f0\" stroke=\"#222\" stroke-width=\"2\"></rect><text x=\"30.0\" y=\"34.0\" font-family=\"Andika, sans-serif\" font-size=\"22.099999999999998\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">TTh</text><rect x=\"56\" y=\"2\" width=\"52\" height=\"46\" fill=\"#d3e3f8\" stroke=\"#222\" stroke-width=\"2\"></rect><text x=\"82.0\" y=\"34.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Th</text><line x1=\"56\" y1=\"48\" x2=\"56\" y2=\"141.0\" stroke=\"#c9d3dc\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"></line><rect x=\"108\" y=\"2\" width=\"52\" height=\"46\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\"></rect><text x=\"134.0\" y=\"34.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">H</text><line x1=\"108\" y1=\"48\" x2=\"108\" y2=\"141.0\" stroke=\"#c9d3dc\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"></line><rect x=\"160\" y=\"2\" width=\"52\" height=\"46\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\"></rect><text x=\"186.0\" y=\"34.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">T</text><line x1=\"160\" y1=\"48\" x2=\"160\" y2=\"141.0\" stroke=\"#c9d3dc\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"></line><rect x=\"212\" y=\"2\" width=\"52\" height=\"46\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\"></rect><text x=\"238.0\" y=\"34.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">O</text><line x1=\"212\" y1=\"48\" x2=\"212\" y2=\"141.0\" stroke=\"#c9d3dc\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"></line><rect x=\"4\" y=\"141.0\" width=\"52\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect x=\"56\" y=\"141.0\" width=\"52\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect x=\"108\" y=\"141.0\" width=\"52\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect x=\"160\" y=\"141.0\" width=\"52\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><text x=\"186.0\" y=\"170.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><rect x=\"212\" y=\"141.0\" width=\"52\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><text x=\"238.0\" y=\"170.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><rect x=\"4\" y=\"195.0\" width=\"52\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect x=\"56\" y=\"195.0\" width=\"52\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect x=\"66\" y=\"203.0\" width=\"32\" height=\"20\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" stroke-dasharray=\"6 4\"></rect><rect x=\"108\" y=\"195.0\" width=\"52\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect x=\"118\" y=\"203.0\" width=\"32\" height=\"20\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" stroke-dasharray=\"6 4\"></rect><rect x=\"160\" y=\"195.0\" width=\"52\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect x=\"170\" y=\"203.0\" width=\"32\" height=\"20\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" stroke-dasharray=\"6 4\"></rect><rect x=\"212\" y=\"195.0\" width=\"52\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"></rect><rect x=\"222\" y=\"203.0\" width=\"32\" height=\"20\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" stroke-dasharray=\"6 4\"></rect><path data-jump=\"1\" d=\"M 179.00 137.00 A 19.00 19.00 0 0 0 143.55 127.50\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"3\" stroke-linecap=\"round\"></path><polygon data-hophead=\"1\" points=\"141.00,137.00 138.40,122.22 152.49,127.35\" fill=\"#E08A1E\"></polygon><text x=\"160.0\" y=\"108.0\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\" stroke=\"white\" stroke-width=\"6\" stroke-linejoin=\"round\">× 10</text><text x=\"160.0\" y=\"108.0\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">× 10</text><path data-jump=\"1\" d=\"M 127.00 137.00 A 19.00 19.00 0 0 0 91.55 127.50\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"3\" stroke-linecap=\"round\"></path><polygon data-hophead=\"1\" points=\"89.00,137.00 86.40,122.22 100.49,127.35\" fill=\"#E08A1E\"></polygon><text x=\"108.0\" y=\"108.0\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\" stroke=\"white\" stroke-width=\"6\" stroke-linejoin=\"round\">× 10</text><text x=\"108.0\" y=\"108.0\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">× 10</text><text x=\"6.0\" y=\"78.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"start\" stroke=\"white\" stroke-width=\"6\" stroke-linejoin=\"round\">× 100: 2 places left</text><text x=\"6.0\" y=\"78.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"start\">× 100: 2 places left</text><circle cx=\"186.0\" cy=\"161.0\" r=\"14.0\" fill=\"none\" stroke=\"#e07b00\" stroke-width=\"2.5\"></circle><text x=\"156.8\" y=\"257.4\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"400\" fill=\"#333\" text-anchor=\"middle\">Every digit moves 2 places left.</text></svg></div><div class=\"frame\">35 × 100 = <span class=\"jbox\" data-an=\"3,500\"><span class=\"jd\"><span class=\"kd ans\">3,500</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 3,500</div></section>",
+"card": "<h4>Teaching point</h4><p>× 100: each digit moves 2 places left. 35 becomes 3,500.</p><h4>How to do it</h4><ol><li>1. Move each digit 2 places left.</li><li>2. Write 0 in the tens and ones.</li><li>3. Read 3,500.</li></ol><h4>ELL access</h4><p>Students say: “× 100: every digit moves / *2 places* left. | 35 × 100 = [3,500].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 35 on a place value chart with counters.</li><li>× 100: slide every counter 2 places to the left. 3 tens become 3 thousands. 5 ones become 5 hundreds.</li><li>Fill each empty place up to the ones with a 0.</li><li>Read the new number: 3,500.</li></ol><h5>Visual</h5><ol><li>Write 35 on a paper chart.</li><li>Draw an arrow from each digit 2 places to the left.</li><li>Write 3,500 on the row below.</li></ol><h5>Teacher words</h5><p>“Each place is 10 times the place on its right. × 100 makes every digit 100 times greater.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvslide&quot;, &quot;n&quot;: 35, &quot;op&quot;: &quot;×&quot;, &quot;by&quot;: 100}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 35}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 35}]\"></div>",
+"l": "g4-multiply-by-10-100-and-1000",
+"q": "exit-0",
+"write": {
+"answer": "35 × 100 = 3,500.",
+"goal": "We find: 35 × 100.",
+"keep": [
+0,
+1,
+2,
+3,
+-1
+],
+"say": [
+"× 100: 2 places left.",
+"Write 0 in the tens and ones.",
+"35 × 100 = 3,500."
+],
+"steps": [
+"Write 35 in a place value chart: 3 tens and 5 ones.",
+"× 100: every digit moves 2 places to the left.",
+"3 tens become 3 thousands. 5 ones become 5 hundreds.",
+"Write 0 in the empty tens and ones.",
+"So 35 × 100 = 3,500."
+],
+"why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 3,500 ÷ 100 = 35."
+}
+},
+"003893d13889": {
+"l": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+"q": "youdo-0"
+},
+"7a97a686c9c0": {
+"l": "g3-divide-a-3-digit-number-by-a-1-digit-number",
+"q": "youdo-0"
+},
+"2af586aaa8b6": {
+"l": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
+"q": "youdo-3"
+},
+"f93db1d1a5a9": {
+"l": "g3-multiply-a-3-digit-number-by-a-1-digit-number",
+"q": "youdo-4"
+},
+"80b8247d0553": {
+"l": "g4-add-whole-numbers-with-more-than-four-digits",
+"q": "youdo-0"
+},
+"eeb6fffeb9ec": {
+"l": "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders",
+"q": "youdo-2"
+},
+"d50bc2d3945d": {
+"l": "g3-divide-a-3-digit-number-by-a-1-digit-number",
+"q": "youdo-1"
+},
+"8569a3bc2c6a": {
+"l": "g3-multiply-a-3-digit-number-by-a-1-digit-number",
+"q": "exit-0"
+},
+"33470b020283": {
+"l": "g4-subtract-two-mixed-numbers",
+"q": "youdo-2"
 }
 }

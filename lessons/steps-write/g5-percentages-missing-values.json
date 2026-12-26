@@ -97,6 +97,7 @@
   "answer": "10% of 3,420 = 342."
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "10% is 200. Is the whole number more or less than 200?"},
   "goal": "We decide: is Maha right that the number is 20?",
   "steps": [
    "10% is 1 of 10 equal parts. 1 part is 200.",
@@ -362,6 +363,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "25% of 40 is 10. What is 75% of 40?"},
   "goal": "We decide: which ones are true.",
   "steps": [
    "50% of 80: half is 40. True.",
@@ -459,6 +461,7 @@
   "answer": "720 ÷ 6 = 120."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4.67 rounded to 1 decimal place.",
   "steps": [
    "Circle the tenths digit: 6.",
