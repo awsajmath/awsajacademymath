@@ -30,7 +30,7 @@ const A = [
   ['assign', 'index.html', route({ g: 'G3' }), p => p.evaluate(() => document.querySelector('.ll-asg').click())],
   ['teaching', 'index.html', route({ p: 'track' })], ['assess', 'index.html', route({ p: 'assess' })],
   ['assess-grade', 'index.html', route({ p: 'assess' }), p => p.click('[data-al-grade=G3]')], ['assess-strand', 'index.html', route({ p: 'assess' }), p => p.click('[data-al-strand=geometry]')],
-  ['standards', 'index.html', route({ p: 'ccss' })], ['fluencyup', 'index.html', route({ p: 'fluency' })], ['powerup', 'index.html', route({ p: 'boost' })],
+  ['extrafiles', 'index.html', route({ p: 'extra' })],
   ['howteach', 'index.html', route({ p: 'howto' })], ['progress', 'index.html', route({ p: 'progress' })],
   ['family', 'lessons/tests/view.html?paper=lessons/family/g3/domain-nf.pdf&mode=paper'], ['challengepaper', 'lessons/tests/view.html?paper=lessons/challenge/g1/addition-subtraction-key.pdf&mode=paper'], ['strands', 'lessons/intervention/index.html'], ['strand', 'lessons/intervention/geometry/index.html'],
   ['nf', 'number-fluency.html'], ['guides', 'guides.html'], ['about', 'about.html'], ['pd', 'lessons/pd/index.html'], ['pd', 'pd-mode.html'], ['feedback', 'lessons/feedback.html'],
