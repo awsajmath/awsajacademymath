@@ -61,6 +61,7 @@
   "answer": "9 × 7 = 63."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 4. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 3.47 rounded to the nearest whole number.",
   "steps": [
    "Circle the ones digit: 3.",
@@ -79,6 +80,7 @@
   "answer": "3.47 rounds to 3."
  },
  "exit-1": {
+  "asks": {"n": 5, "2": "How do we jump from QR 2.00 to QR 4.50?"},
   "goal": "We find: how much money Ali has left.",
   "steps": [
    "The whole is QR 4.50. One part is QR 1.75. The other is left.",
@@ -98,6 +100,7 @@
   "keep": [{"k": "bar", "rows": [{"parts": [[175, "QR 1.75", "r"], [275, "?", "y"]], "top": "QR 4.50"}]}, {"k": "open", "stops": ["QR 1.75", "QR 2.00", "QR 4.00", "QR 4.50"], "jumps": [[0, 1, "25 dh"]], "at": [0, 2, 8, 11]}, {"k": "open", "stops": ["QR 1.75", "QR 2.00", "QR 4.00", "QR 4.50"], "jumps": [[0, 1, "25 dh"], [1, 2, "QR 2"], [2, 3, "50 dh"]], "at": [0, 2, 8, 11]}, [{"k": "open", "stops": ["QR 1.75", "QR 2.00", "QR 4.00", "QR 4.50"], "jumps": [[0, 1, "25 dh"], [1, 2, "QR 2"], [2, 3, "50 dh"]], "at": [0, 2, 8, 11]}, {"k": "eq", "rows": ["25 dh + 50 dh = 75 dh", "QR 2 + 75 dh = ?"], "size": 30}], {"k": "bar", "rows": [{"parts": [[175, "QR 1.75", "r"], [275, "QR 2.75", "g"]], "top": "QR 4.50"}]}]
  },
  "wedo-2": {
+  "asks": {"n": 5, "1": "How big is the jump from QR 2.36 to QR 3.00?"},
   "goal": "We find: how much money Mona has left.",
   "steps": [
    "The whole is QR 5.00. One part is QR 2.36. The other is left.",
@@ -378,6 +381,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "What is 4.6 − 1.9?"},
   "goal": "We decide: is each one true or false?",
   "steps": [
    "1 tenth = 10 hundredths. They are the same size. True.",
@@ -431,6 +435,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["6.? − 3.? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["6.? − 3.? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["6.2 − 3.8 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["6.2 − 3.8 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["6.2 − 3.8 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["6.2 − 3.8 = 2.4", "8.3 − 2.6 = 5.7"]}]]}
  },
  "wedo-1": {
+  "asks": {"n": 5, "1": "Are the decimal points in one line too?"},
   "goal": "We decide: is Dalal right?",
   "steps": [
    "15.76 and 6.49 both have 2 digits after the decimal point.",

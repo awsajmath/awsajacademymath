@@ -34,6 +34,7 @@
   "answer": "100 − 40 = 60."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "How much money are 2 coins of 50 dh?"},
   "goal": "We find: how many dirhams make QR 1.",
   "steps": [
    "QR 1 is worth the same as 2 coins of 50 dh.",
@@ -146,6 +147,7 @@
   "makePics": [-1, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1", "n1", "n1", "c10", "c10"], {"x": [4, 5]}]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10"], {}]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10", "c10"], {"x": [10, 11, 12, 13, 14]}]]}, {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "c10", "c10", "c10", "c10", "c10", "c10", "c10"], {}], ["t", "?", "r", 40]]}]
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "How many dirhams from QR 3 and 65 dh to QR 4?"},
   "goal": "We find: QR 5 − QR 3 and 65 dh = ?",
   "steps": [
    "Draw a number line from QR 3 and 65 dh to QR 5.",
@@ -464,6 +466,7 @@
   "fill": ["25"]
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "How many dirhams from QR 3 and 65 dh to QR 4?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Pick QR 3 and 65 dh.",

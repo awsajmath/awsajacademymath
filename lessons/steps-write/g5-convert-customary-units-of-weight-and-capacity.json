@@ -16,6 +16,7 @@
   "answer": "3/4 of 12 = 9."
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "How many ounce parts are in the pound bar?"},
   "goal": "We find: 1 pound = ? ounces.",
   "steps": [
    "Look at the pound bar. Its parts are ounces.",
@@ -30,6 +31,7 @@
   "answer": "1 pound = 16 ounces. Circle 16."
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "How many quart parts are in the gallon bar?"},
   "goal": "We find: 1 gallon = ? quarts.",
   "steps": [
    "Look at the gallon bar. Its parts are quarts.",

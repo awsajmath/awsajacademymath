@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 4, "1": "How many minutes is it from 8:00 to 8:30?"},
   "goal": "We find: how long from 7:45 to 8:30.",
   "steps": [
    "Jump to 8:00: 15 minutes.",
@@ -216,6 +217,7 @@
   "keep": [{"k": "pv", "cols": "H T O . t h th", "rows": ["0.629"]}, {"k": "pv", "cols": "H T O . t h th", "rows": ["0.629", ["× 1,000", "???"]]}, {"k": "pv", "cols": "H T O . t h th", "rows": ["0.629", ["× 1,000", "629"]], "move": [0, 1]}]
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "Something × 10 is 30.44. How can we go back?"},
   "goal": "We find: the 3 missing numbers.",
   "steps": [
    "5.5 to 5,500: the digits move 3 places left. That is × 1,000.",
@@ -295,6 +297,7 @@
   "fill": ["840", "0", "4"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "Which is less: 720 or 7,200?"},
   "goal": "We decide: <, > or = for 7.2 × 10 × 10 and 7.2 × 1,000.",
   "steps": [
    "7.2 × 10 × 10 is 7.2 × 100: 720.",
@@ -394,6 +397,7 @@
   "fill": ["0", "6", "8"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "What is 0.4 × 100? Is it 4?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "2.5 × 10: 1 place left. 25. True.",
@@ -440,6 +444,7 @@
   "answer": "The perimeter is 26 cm."
  },
  "pre-1": {
+  "asks": {"n": 5, "2": "Which choice is 4 tenths?"},
   "goal": "We decide: what is the 4 in 2.41 worth?",
   "steps": [
    "Find the 4 in 2.41. It is in the tenths column.",
@@ -490,6 +495,7 @@
   "answer": "6,203 − 2,875 = 3,328."
  },
  "pre-0": {
+  "asks": {"n": 4, "1": "What do 3 tens become when we do × 100?"},
   "goal": "We find: 32 × 100.",
   "steps": [
    "× 100: every digit moves 2 places left.",
@@ -514,6 +520,7 @@
   "fill": ["0", "0", "2", "3"]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "How many tenths make 1 one?"},
   "goal": "We find: how many times the size of 0.3 the number 3 is.",
   "steps": [
    "3 is 3 ones. 0.3 is 3 tenths.",

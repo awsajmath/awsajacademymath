@@ -64,6 +64,7 @@
   "answer": "QR 1 = 100 dh."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which numbers is the short hand between?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way around: half past.",
@@ -79,6 +80,7 @@
   "answer": "The time is half past 4."
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "How far is it from 80 dh to 100 dh?"},
   "goal": "We find: 100 dh − 80 dh = ?",
   "steps": [
    "QR 1 is 100 dh. Draw a number line from 80 dh to QR 1.",
@@ -130,6 +132,7 @@
   "keep": [{"k": "open", "stops": ["28 dh", "QR 1"], "at": [0, 2]}, {"k": "open", "stops": ["28 dh", "30 dh", "QR 1"], "jumps": [[0, 1, "2 dh"]]}, {"k": "open", "stops": ["28 dh", "30 dh", "QR 1"], "jumps": [[0, 1, "2 dh"], [1, 2, "70 dh"]]}, {"k": "open", "stops": ["28 dh", "30 dh", "QR 1"], "jumps": [[0, 1, "2 dh"], [1, 2, "70 dh"], [0, 2, "72 dh", "b"]]}]
  },
  "wedo-0": {
+  "asks": {"n": 3, "2": "How many jumps of 10 dh are there from 30 dh to 100 dh?"},
   "goal": "We find: 100 dh − 30 dh = ?",
   "steps": [
    "QR 1 is 100 dh. Draw a number line from 30 dh to QR 1.",
@@ -179,6 +182,7 @@
   "keep": [{"k": "col", "op": "−", "rows": ["100", "45"], "ans": "_??", "heads": true}, {"k": "col", "op": "−", "rows": ["100", "45"], "ans": "_??", "heads": true, "hi": [2, 1], "ex": {"2": "0", "1": "10"}}, {"k": "col", "op": "−", "rows": ["100", "45"], "ans": "_??", "heads": true, "hi": [1, 0], "ex": {"2": "0", "1": "9", "0": "10"}}, {"k": "col", "op": "−", "rows": ["100", "45"], "ans": "_?5", "heads": true, "hi": [1, 0], "ex": {"2": "0", "1": "9", "0": "10"}}, {"k": "col", "op": "−", "rows": ["100", "45"], "ans": "_55", "heads": true, "ex": {"2": "0", "1": "9", "0": "10"}}]
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "We counted the jumps of 10 dh. How much is the change?"},
   "goal": "We find: 100 dh − 40 dh = ?",
   "steps": [
    "QR 1 is 100 dh. Draw a number line from 40 dh to QR 1.",
@@ -366,6 +370,7 @@
   "fill": ["60", "70"]
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "We are at 40. How far is it to 100?"},
   "goal": "We decide: is the change 75 dh?",
   "steps": [
    "QR 1 = 100 dh.",
@@ -400,6 +405,7 @@
   "fill": ["60"]
  },
  "youdo-8": {
+  "asks": {"n": 5, "4": "The jumps are 5 and 80. Is the change 95 dh?"},
   "goal": "We decide: is the change 95 dh?",
   "steps": [
    "QR 1 = 100 dh.",

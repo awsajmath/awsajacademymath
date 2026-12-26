@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 4, "3": "What fraction is 1 of 3 equal parts?"},
   "goal": "We find: what fraction of the area each part is.",
   "steps": [
    "Count the parts of the rectangle: 3.",
@@ -17,6 +18,7 @@
   "keep": [{"k": "bar", "rows": [{"n": [3, 1, ["1", "2", "3"], "b"]}]}, {"k": "bar", "rows": [{"n": [3, 1, "equal", "b"]}]}, [{"k": "frac", "items": [[1, 3, "?"]]}, {"k": "gk", "p": [["eq", "1 of 3 equal parts", 30]]}], [{"k": "frac", "items": [[1, 3, "1/3"]]}, {"k": "own", "marks": [["t", 37, 30, "1", "b", 45], ["t", 37, 82, "3", "b", 45]], "h": 170}]]
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "What is the same about all 3 parts?"},
   "goal": "We decide: are the 3 parts equal?",
   "steps": [
    "Count the squares in the first part: 3.",
@@ -86,6 +88,7 @@
   }
  },
  "ido-2": {
+  "asks": {"n": 4, "3": "The parts have 1, 2, 2 and 3 squares. Are they fourths?"},
   "goal": "We decide: is each part 1/4 of the area?",
   "steps": [
    "There are 4 parts.",
@@ -118,6 +121,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "0": "A: are the 2 parts the same size?"},
   "goal": "We decide: which shape is cut into halves, A or B?",
   "steps": [
    "A: are the 2 parts the same size? Yes.",
@@ -132,6 +136,7 @@
   "answer": "Shape A is cut into halves."
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "What do we call 1 of 4 equal parts?"},
   "goal": "We find: what 1 of 4 equal parts is called.",
   "steps": [
    "Count the equal parts: 4.",
@@ -214,6 +219,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "Are part 1 and part 2 the same size?"},
   "goal": "We decide: is the circle split into fourths?",
   "steps": [
    "Count the parts of the circle: 4.",
@@ -262,6 +268,7 @@
   "answer": "The shaded part is 1/8 of the area."
  },
  "youdo-2": {
+  "asks": {"n": 5, "0": "A: are the parts the same size?"},
   "goal": "We find: which shapes are split into equal parts.",
   "steps": [
    "A: are the parts the same size? Yes.",
@@ -330,6 +337,7 @@
   "answer": "Each part has 4 squares, and 1 part is shaded to show 1/4."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "What kind of parts do thirds need?"},
   "goal": "We decide: is the shape split into thirds because it has 3 parts?",
   "steps": [
    "Count the squares in each part: 2, 2, 4.",
@@ -384,6 +392,7 @@
   "note": "In the 2 by 6 rectangle (guide), the key's two L shapes are the same shape turned; no split of 2 by 6 into parts of 4 squares gives 3 different shapes, so the question asks for at least 2 different shapes."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Count on the coins. How many dirhams is that?"},
   "goal": "We find: the total of QR 1, 50 dh, 25 dh and 10 dh.",
   "steps": [
    "Start with the note: QR 1.",
@@ -415,6 +424,7 @@
   "answer": "4 × 9 = 36."
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40.",

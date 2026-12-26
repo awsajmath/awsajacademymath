@@ -14,6 +14,7 @@
   "answer": "6 + 4 = 10."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Count on 10 and then 5. What numbers do we say?"},
   "goal": "We find: the total of 25 dh, 10 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
@@ -29,6 +30,7 @@
   "answer": "The total is 40 dh."
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "How many jumps from 3 to 8?"},
   "goal": "We find: 8 = 3 + ?",
   "steps": [
    "The whole is 8. One part is 3.",
@@ -277,6 +279,7 @@
   "answer": "40 + 6 = 46."
  },
  "exit-1": {
+  "asks": {"n": 3, "1": "What is 254 + 6? Is it 250?"},
   "goal": "We decide: True or False for each sum.",
   "steps": [
    "367 + 3 = 370. 370 + 2 = 372. That is True.",

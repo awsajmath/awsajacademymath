@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 3, "1": "Which number is the numerator: 7 or 5?"},
   "goal": "We find: the fraction that is shaded.",
   "steps": [
    "The shape has 7 equal parts. The denominator (bottom number) is 7.",
@@ -17,6 +18,7 @@
   "keep": [[{"k": "own", "h": 170}, {"k": "tab", "head": ["fraction", ""], "rows": [["numerator", "?"], ["denominator", "7"]], "first": true}], [{"k": "own", "h": 170}, {"k": "tab", "head": ["fraction", ""], "rows": [["numerator", "5"], ["denominator", "7"]], "first": true}], [{"k": "own", "h": 190}, {"k": "eq", "rows": ["5/7 is shaded"], "size": 40}]]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "What does the numerator 5 tell us?"},
   "goal": "We find: how many groups of 1/6 make 5/6.",
   "steps": [
    "Each sixth part is 1/6.",
@@ -34,6 +36,7 @@
   "keep": [{"k": "bar", "rows": [{"n": [6, 1, "1/6", "b"], "shade": 5}]}, [{"k": "bar", "rows": [{"n": [6, 1, "1/6", "b"], "shade": 5}], "h": 210}, {"k": "eq", "rows": ["5/6 → numerator 5"]}], [{"k": "bar", "rows": [{"n": [6, 1, ["1", "2", "3", "4", "5", ""], "b"], "shade": 5}], "h": 210}, {"k": "eq", "rows": ["5/6 is ? groups of 1/6"]}], [{"k": "bar", "rows": [{"n": [6, 1, "1/6", "b"], "shade": 5, "under": [[0, 4, "5 groups of 1/6"]]}], "h": 210}, {"k": "eq", "rows": ["5/6 is 5 groups of 1/6"]}]]
  },
  "ido-0": {
+  "asks": {"n": 5, "3": "2 parts are shaded. Where do we write the 2?"},
   "goal": "We find: the fraction of the circle that is shaded.",
   "steps": [
    "Count all the equal parts: 3.",
@@ -52,6 +55,7 @@
   "answer": "3 equal parts, 2 are shaded: 2/3 (2 thirds) is shaded."
  },
  "ido-1": {
+  "asks": {"n": 3, "0": "The bar has 4 equal parts. What fraction is each part?"},
   "goal": "We find: how many groups of 1/4 make 3/4.",
   "steps": [
    "The bar has 4 equal parts. Each part is 1/4.",
@@ -71,6 +75,7 @@
   ]
  },
  "ido-2": {
+  "asks": {"n": 5, "2": "Is the numerator of 4⁄6 more than 1?"},
   "goal": "We find: the non-unit fractions.",
   "steps": [
    "Look at the numerator (top number) of each fraction.",
@@ -112,6 +117,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "How many parts are shaded? Where do we write it?"},
   "goal": "We find: the fraction that is shaded.",
   "steps": [
    "Count all the equal parts: 4.",
@@ -128,6 +134,7 @@
   "answer": "1/4 (one fourth) is shaded."
  },
  "pre-1": {
+  "asks": {"n": 3, "0": "Do we count the spaces or the lines?"},
   "goal": "We find: how many equal parts are in the bar.",
   "steps": [
    "Touch each part. Count the spaces, not the lines.",
@@ -143,6 +150,7 @@
   "answer": "The bar has 6 equal parts."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "Are the 3 parts the same size?"},
   "goal": "We decide: are the parts equal?",
   "steps": [
    "Count the parts: 3.",
@@ -159,6 +167,7 @@
   "answer": "No, the parts are not equal."
  },
  "wedo-0": {
+  "asks": {"n": 5, "1": "There are 4 equal parts. Where do we write the 4?"},
   "goal": "We find: the fraction of the square that is shaded.",
   "steps": [
    "Count all the equal parts: 4.",
@@ -177,6 +186,7 @@
   "answer": "4 equal parts, 3 are shaded: 3/4 (3 fourths) is shaded."
  },
  "wedo-1": {
+  "asks": {"n": 5, "1": "Which number in 3⁄8 tells how many parts to shade?"},
   "goal": "We find: how to shade 3/8 of the bar.",
   "steps": [
    "The denominator (bottom number) 8: the bar has 8 equal parts.",
@@ -193,6 +203,7 @@
   "answer": "Any 3 of the 8 parts are shaded."
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "Is the number of shaded parts the numerator or the denominator?"},
   "goal": "We find: the fraction of the bar that is shaded.",
   "steps": [
    "Count all the equal parts: 5.",
@@ -211,6 +222,7 @@
   "answer": "5 equal parts, 2 are shaded: 2/5 (2 fifths) is shaded."
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "2 of 3 equal parts are shaded. What fraction is it?"},
   "goal": "We decide: can a fraction only have 1 part shaded?",
   "steps": [
    "Look at the bar. Count the equal parts: 3.",
@@ -243,6 +255,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "There are 8 equal parts. How many are shaded?"},
   "goal": "We find: how many parts are shaded out of all the parts.",
   "steps": [
    "Count all the equal parts: 8.",
@@ -259,6 +272,7 @@
   "answer": "5 out of 8 parts are shaded."
  },
  "youdo-1": {
+  "asks": {"n": 5, "3": "2 parts are shaded. Is 2 the top or the bottom number?"},
   "goal": "We find: the fraction of the circle that is shaded.",
   "steps": [
    "Dot each part as you count all the parts: 5.",
@@ -277,6 +291,7 @@
   "answer": "2/5 (2 fifths) is shaded."
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "How many groups of 1⁄5 are in 4⁄5?"},
   "goal": "We find: how many groups of the unit fraction make each fraction.",
   "steps": [
    "The numerator (top number) says how many groups.",
@@ -299,6 +314,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 5, "1": "Which number in 2⁄5 tells how many parts to shade?"},
   "goal": "We find: how to shade 2/5 of each shape.",
   "steps": [
    "Count the parts in the first shape: 5.",
@@ -316,6 +332,7 @@
   "answer": "Any 2 of the 5 parts are shaded in each shape."
  },
  "youdo-4": {
+  "asks": {"n": 6, "1": "What do we call a fraction with numerator 1?"},
   "goal": "We find: all the non-unit fractions.",
   "steps": [
    "Look at the numerator (top number) on each card.",
@@ -352,6 +369,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 5, "1": "There are 9 squares. Is 9 the top or the bottom number?"},
   "goal": "We find: the fraction of the grid that is shaded.",
   "steps": [
    "Count all the squares, row by row: 3, 6, 9.",
@@ -370,6 +388,7 @@
   "answer": "4/9 (4 ninths) is shaded."
  },
  "youdo-6": {
+  "asks": {"n": 4, "0": "What does the denominator 6 tell us about each bar?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Each bar has 6 equal parts. The denominator is 6.",
@@ -421,6 +440,7 @@
   }
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Start at 25. Where do 10 and 10 and 5 take us?"},
   "goal": "We find: the total of 25 dh, 10 dh, 10 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
@@ -451,6 +471,7 @@
   "answer": "5 × 4 = 20."
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
@@ -484,6 +505,7 @@
   "keep": [-1, -1, -1, -1, -1]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "How many equal parts are there now? How many are shaded?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Draw 3 parts that are not shaded.",

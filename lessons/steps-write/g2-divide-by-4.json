@@ -121,6 +121,7 @@
   "answer": "12 ÷ 2 = 6, so half of 12 is 6."
  },
  "ido-0": {
+  "asks": {"n": 5, "3": "All 12 are dealt. How many cakes are on 1 plate?"},
   "goal": "We find: share 12 cakes onto 4 plates. How many on each plate?",
   "steps": [
    "12 cakes. 4 plates.",
@@ -138,6 +139,7 @@
   "answer": "Each plate has 3 cakes."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Each ring has 4. How many rings are there?"},
   "goal": "We find: circle groups of 4. How many groups of 4 in 16?",
   "steps": [
    "There are 16. Ring 4.",
@@ -171,6 +173,7 @@
   "answer": "32 ÷ 4 = 8."
  },
  "wedo-0": {
+  "asks": {"n": 5, "1": "How can we deal so each bag gets the same number?"},
   "goal": "We find: 24 apples go into 4 bags equally. How many in each bag?",
   "steps": [
    "24 apples. 4 bags.",
@@ -188,6 +191,7 @@
   "answer": "There are 6 apples in each bag."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "How many jumps of 4 did we make to 20?"},
   "goal": "We find: 20 muffins, 4 fit in 1 box. How many boxes?",
   "steps": [
    "20 muffins. 4 muffins fit in 1 box.",
@@ -205,6 +209,7 @@
   "answer": "There are 5 boxes."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "We halve, then halve again. How many equal parts are there?"},
   "goal": "We find: halve 16, then halve again, to get 16 ÷ 4.",
   "steps": [
    "Halve 16: 8 and 8. 16 ÷ 2 = 8.",
@@ -222,6 +227,7 @@
   "answer": "16 ÷ 2 = 8, 8 ÷ 2 = 4, and 16 ÷ 4 = 4."
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "We made groups of 4 from 10. How many are left over?"},
   "goal": "We decide: Mo says every even number makes groups of 4. Is Mo right? We try 10.",
   "steps": [
    "10 is an even number.",
@@ -238,6 +244,7 @@
   "answer": "No, Mo is not right, because 10 makes 2 groups of 4 and 2 left over."
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "How many rings of 4 do you see?"},
   "goal": "We find: how many groups of 4?",
   "steps": [
    "Each ring has 4.",
@@ -253,6 +260,7 @@
   "answer": "There are 5 groups of 4."
  },
  "youdo-1": {
+  "asks": {"n": 5, "3": "All 8 dots are drawn. How many are on 1 plate?"},
   "goal": "We find: share 8 dots onto 4 plates. How many on each plate?",
   "steps": [
    "8 dots. 4 plates.",
@@ -270,6 +278,7 @@
   "answer": "There are 2 dots on each plate."
  },
  "youdo-2": {
+  "asks": {"n": 5, "3": "All 28 are dealt into 4 parts. How many in 1 part?"},
   "goal": "We find: 28 in 4 equal parts. How much is each part?",
   "steps": [
    "The whole bar is 28.",
@@ -304,6 +313,7 @@
   "answer": "36 ÷ 4 = 9."
  },
  "youdo-4": {
+  "asks": {"n": 5, "4": "How many rings of 4 do 28 dots make?"},
   "goal": "We find: how many groups of 4 in 28, then circle it.",
   "steps": [
    "Draw 28 dots.",
@@ -323,6 +333,7 @@
   "makePics": [-1, {"k": "arr", "r": 7, "c": 4, "hr": [0]}, {"k": "arr", "r": 7, "c": 4, "hr": [0, 1, 2, 3, 4, 5, 6]}]
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "All 40 pencils are dealt. How many are in 1 pot?"},
   "goal": "We find: 40 pencils go into 4 pots equally. How many in each pot?",
   "steps": [
    "40 pencils. 4 pots.",
@@ -340,6 +351,7 @@
   "answer": "There are 10 pencils in each pot."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "What is 4 × 4? Is it 18?"},
   "goal": "We decide: true or false: 24 ÷ 4 = 6, 18 ÷ 4 = 4, 48 ÷ 4 = 12.",
   "steps": [
    "Check 24 ÷ 4. 6 × 4 = 24. True.",
@@ -372,6 +384,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["20 + 4 = ?"]}]], "write": [{"k": "eq", "rows": ["20 + 4 = ?"]}, {"k": "eq", "rows": ["20 + 4 = ?"]}, {"k": "eq", "rows": ["20 + 4 = 24"]}, {"k": "eq", "rows": ["20 + 4 = 24", "20 + 8 = 28", "20 + 12 = 32"]}]}
  },
  "exit-0": {
+  "asks": {"n": 5, "1": "Share 44 into 4 groups. What does each group get?"},
   "goal": "We find: 44 shared into 4 equal groups is ?, and how many groups of 4 are in 44.",
   "steps": [
    "44 is 4 tens and 4 ones.",
@@ -407,6 +420,7 @@
   "answer": "32 ÷ 2 = 16, 16 ÷ 2 = 8, and 32 ÷ 4 = 8."
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "12 of the 14 are in groups. How many are left over?"},
   "goal": "We decide: can we put any even number of counters in equal groups of 4? We try 14.",
   "steps": [
    "14 is an even number.",

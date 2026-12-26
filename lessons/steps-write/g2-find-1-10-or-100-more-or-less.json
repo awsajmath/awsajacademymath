@@ -221,6 +221,7 @@
   "keep": [[{"k": "gk", "p": [["b10", 1, 0, 9]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["1", "0", "9"]], {"hl": 1}]]}], {"k": "gk", "p": [["b10", 0, 10, 9]]}, {"k": "gk", "p": [["b10", 0, 10, 9, {"x": [0, 1, 0]}]]}, [{"k": "gk", "p": [["b10", 0, 9, 9]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["0", "9", "9"]], {"hl": [0, 1, 2]}]]}], [{"k": "gk", "p": [["b10", 0, 9, 9]]}, {"k": "eq", "rows": ["109 − 10 = 99"]}]]
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Which digit changes when we take away 1 one?"},
   "goal": "We find: the number 1 less than 699, and the digit that changes.",
   "steps": [
    "1 less: take away 1 one.",
@@ -352,6 +353,7 @@
   "answer": "6 + 8 = 14."
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Which number has 4 tens: 214, 241 or 412?"},
   "goal": "We find: the number for 2 hundreds, 4 tens and 1 one.",
   "steps": [
    "Hundreds: 2. Tens: 4. Ones: 1.",
@@ -366,6 +368,7 @@
   "answer": "Circle 241."
  },
  "warm-1": {
+  "asks": {"n": 5, "1": "Which hour does the short hand show?"},
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to 12. That means o’clock.",

@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 4, "1": "Are any 2 the same?"},
   "goal": "We decide: the type of triangle with sides of 6 cm, 6 cm and 4 cm.",
   "steps": [
    "Read the 3 lengths: 6 cm, 6 cm, 4 cm.",
@@ -19,6 +20,7 @@
   "keep": [{"k": "gk", "p": [["opt", ["a) equilateral", "b) isosceles", "c) scalene"], {"per": 1}]]}, {"k": "bar", "rows": [{"lab": "6 cm", "parts": [[6, "6", "o"]]}, {"lab": "6 cm", "parts": [[6, "6", "g"]]}, {"lab": "4 cm", "parts": [[4, "4", "b"]]}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [2, 5.657]], "sides": ["4 cm", "6 cm", "6 cm"]}]}, {"k": "gk", "p": [["opt", ["a) equilateral", ["b) isosceles", "now"], "c) scalene"], {"per": 1}]]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Can a triangle have a curved side?"},
   "goal": "We decide: is a shape with 3 sides and one curved side a triangle?",
   "steps": [
    "A triangle has 3 straight sides.",
@@ -42,6 +44,7 @@
   "keep": [{"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [3, 4.6]], "t": "3 straight sides", "c": "g"}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6.059, 0.557], [6.084, 1.078], [6.077, 1.563], [6.037, 2.012], [5.965, 2.426], [5.859, 2.803], [5.721, 3.145], [5.55, 3.45], [5.346, 3.72], [5.109, 3.953], [4.84, 4.151], [4.537, 4.312], [4.202, 4.438], [3.834, 4.528], [3.434, 4.582], [3.0, 4.6]], "t": "one curved side", "c": "o", "trace": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [3, 4.6]], "t": "3 straight sides", "c": "g"}, {"p": [[0, 0], [6, 0], [6.059, 0.557], [6.084, 1.078], [6.077, 1.563], [6.037, 2.012], [5.965, 2.426], [5.859, 2.803], [5.721, 3.145], [5.55, 3.45], [5.346, 3.72], [5.109, 3.953], [4.84, 4.151], [4.537, 4.312], [4.202, 4.438], [3.834, 4.528], [3.434, 4.582], [3.0, 4.6]], "t": "curved: not a triangle", "c": "o", "trace": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]}]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6.059, 0.557], [6.084, 1.078], [6.077, 1.563], [6.037, 2.012], [5.965, 2.426], [5.859, 2.803], [5.721, 3.145], [5.55, 3.45], [5.346, 3.72], [5.109, 3.953], [4.84, 4.151], [4.537, 4.312], [4.202, 4.438], [3.834, 4.528], [3.434, 4.582], [3.0, 4.6]], "t": "curved: not a triangle", "c": "o", "trace": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]}], "h": 230}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]], {"per": 2}]]}]]
  },
  "ido-0": {
+  "asks": {"n": 6, "2": "Look at B. Is it closed?"},
   "goal": "We find: the triangle, and say why the others are not triangles.",
   "steps": [
    "A triangle is closed, with 3 straight sides.",
@@ -61,6 +64,7 @@
   "answer": "The triangle is D."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "What do we call a triangle with 2 equal sides?"},
   "goal": "We decide: the name of the triangle.",
   "steps": [
    "Look at the marks on the sides.",
@@ -77,6 +81,7 @@
   "answer": "It is an isosceles triangle."
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "Are any 2 the same?"},
   "goal": "We decide: the name of the triangle.",
   "steps": [
    "Read the 3 lengths: 7 cm, 5 cm, 4 cm.",
@@ -93,6 +98,7 @@
   "answer": "It is a scalene triangle."
  },
  "pre-0": {
+  "asks": {"n": 5, "4": "How many sides did we count?"},
   "goal": "We find: how many sides a triangle has.",
   "steps": [
    "Put a finger on one side. Mark it.",
@@ -107,6 +113,7 @@
   "answer": "A triangle has 3 sides."
  },
  "pre-2": {
+  "asks": {"n": 6, "5": "How many vertices did we count?"},
   "goal": "We find: how many vertices a square has.",
   "steps": [
    "A vertex is a corner where 2 sides meet.",
@@ -123,6 +130,7 @@
   "answer": "A square has 4 vertices."
  },
  "wedo-0": {
+  "asks": {"n": 5, "2": "Does turning a shape change it?"},
   "goal": "We decide: is Rashid right? We name the shape.",
   "steps": [
    "Count the sides: 3 straight sides, closed. A triangle.",
@@ -141,6 +149,7 @@
   "answer": "No, Rashid is not right: it is an equilateral triangle."
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "How many equal sides are there? What name fits?"},
   "goal": "We find: 2 names for this triangle.",
   "steps": [
    "Look at the square mark: 1 right angle. Right.",
@@ -157,6 +166,7 @@
   "answer": "It is a right isosceles triangle."
  },
  "wedo-2": {
+  "asks": {"n": 6, "3": "A has no marks. What type of triangle is it?"},
   "boxes": ["B", "C", "A, D"],
   "goal": "We decide: where each triangle goes: equilateral, isosceles or scalene.",
   "steps": [
@@ -177,6 +187,7 @@
   "answer": "Equilateral: B; isosceles: C; scalene: A and D."
  },
  "wedo-3": {
+  "asks": {"n": 6, "4": "How can we check the right angle?"},
   "goal": "We find: a way to draw a right triangle on the grid.",
   "steps": [
    "Pick a dot on the grid.",
@@ -195,6 +206,7 @@
   "answer": "I drew a triangle with 1 right angle on the grid."
  },
  "youdo-0": {
+  "asks": {"n": 6, "2": "C is turned. Is it still a triangle?"},
   "goal": "We find: all the triangles.",
   "steps": [
    "A: closed, 3 straight sides. Yes.",
@@ -214,6 +226,7 @@
   "answer": "The triangles are A, C and E."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "What do we call a triangle with 3 equal sides?"},
   "goal": "We decide: the name of the triangle.",
   "steps": [
    "Look at the marks on the sides.",
@@ -230,6 +243,7 @@
   "answer": "It is an equilateral triangle."
  },
  "youdo-2": {
+  "asks": {"n": 5, "3": "How many equal sides are there? What type is it?"},
   "goal": "We decide: the type of triangle with sides of 6 cm, 6 cm and 4 cm.",
   "steps": [
    "Read the 3 lengths: 6 cm, 6 cm, 4 cm.",
@@ -247,6 +261,7 @@
   "answer": "It is an isosceles triangle."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Can a triangle have a curved side?"},
   "goal": "We decide: is this shape a triangle because it has 3 sides?",
   "steps": [
    "Count the sides: 3.",
@@ -263,6 +278,7 @@
   "answer": "False: it is not a triangle, because one side is curved."
  },
  "youdo-4": {
+  "asks": {"n": 6, "2": "How many marks does B have? Is it isosceles?"},
   "boxes": ["A", "C"],
   "goal": "We find: all the isosceles triangles.",
   "steps": [
@@ -282,6 +298,7 @@
   "answer": "The isosceles triangles are A and C."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Do all the sides meet?"},
   "goal": "We find: why this is not a triangle.",
   "steps": [
    "A triangle is closed. Its sides meet.",
@@ -313,6 +330,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 6, "4": "How can we check each right angle?"},
   "goal": "We find: a way to draw 2 different right triangles on the grid.",
   "steps": [
    "Triangle 1: from a dot, draw across 3 and down 2.",
@@ -331,6 +349,7 @@
   "answer": "I drew 2 different right triangles on the grid."
  },
  "youdo-7": {
+  "asks": {"n": 6, "4": "Which 2 sides are equal?"},
   "goal": "We find: a way to draw an isosceles triangle on the grid.",
   "steps": [
    "Use a ruler. Draw a base 4 squares long.",
@@ -412,6 +431,7 @@
   "seePics": [{"k": "col", "op": "−", "rows": ["500", "275"], "ans": "???", "heads": true}, {"k": "col", "op": "−", "rows": ["500", "275"], "ans": "???", "heads": true, "hi": [1, 0], "ex": {"2": "4", "1": "9", "0": "10"}}, {"k": "col", "op": "−", "rows": ["500", "275"], "ans": "???", "heads": true, "hi": [2, 1], "ex": {"2": "4", "1": "9", "0": "10"}}]
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Does the other line fit along the paper corner?"},
   "goal": "We decide: is this a right angle?",
   "steps": [
    "Put a paper corner on the angle, one side on a line.",

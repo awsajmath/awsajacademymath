@@ -18,6 +18,7 @@
   "keep": [-1, -1, -1, -1]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "What is 4 more than 4?"},
   "goal": "We find: the whole that 4 is half of.",
   "steps": [
    "Both halves are 4. The whole is 4 + 4.",
@@ -70,6 +71,7 @@
   "answer": "Circle 3 crayons. Half of 6 is 3."
  },
  "wedo-1": {
+  "asks": {"n": 5, "3": "Are the colored and white counters equal?"},
   "goal": "We find: half of the 4 counters.",
   "steps": [
    "Count the counters: 4.",
@@ -103,6 +105,7 @@
   "answer": "Half of 10 is 5."
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "What is 7 more than 7?"},
   "goal": "We find: the whole that 7 is half of.",
   "steps": [
    "Both halves are 7. The whole is 7 + 7.",
@@ -136,6 +139,7 @@
   "answer": "Half of 4 is 2."
  },
  "youdo-1": {
+  "asks": {"n": 5, "3": "How many are colored? How many are white?"},
   "goal": "We find: half of the 6 counters.",
   "steps": [
    "Count the counters: 6.",
@@ -169,6 +173,7 @@
   "answer": "Half of 10 is 5."
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "How many of the 2 rows is half?"},
   "goal": "We find: half of 12.",
   "steps": [
    "There are 12 dots in 2 equal rows.",
@@ -216,6 +221,7 @@
   "answer": "Half of 16 is 8."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Start at 5. What is 5 more?"},
   "goal": "We find: the whole that 5 is half of.",
   "steps": [
    "Both halves are 5. The whole is 5 + 5.",
@@ -250,6 +256,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["t", 54.1, 46.2, "1", "k", 30], ["t", 121.6, 46.2, "2", "k", 30], ["t", 190.8, 46.2, "3", "k", 30], ["t", 258.3, 46.2, "4", "k", 30], ["t", 54.1, 122.5, "5", "k", 30], ["t", 121.6, 122.5, "6", "k", 30], ["t", 190.8, 122.5, "7", "k", 30], ["t", 258.3, 122.5, "8", "k", 30]]}, {"k": "own"}, {"k": "own", "marks": [["paint", "M27 48a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M95 48a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M163 48a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M231 48a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"]]}, {"k": "own", "marks": [["paint", "M27 48a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M95 48a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M163 48a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M231 48a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M353 48a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M421 48a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M353 122a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M421 122a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"]]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "How many dots are in both frames?"},
   "goal": "We find: the whole that 6 is half of.",
   "steps": [
    "Both halves are 6. The whole is 6 + 6.",
@@ -267,6 +274,7 @@
   "keep": [{"k": "gk", "p": [["pw", "?", ["6", "6"]]]}, 1, 2, {"k": "gk", "p": [["pw", "12", ["6", "6"]]]}]
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "What does the last number tell us?"},
   "goal": "We find: how many stars?",
   "steps": [
    "Touch each star once.",
@@ -354,6 +362,7 @@
   }
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "How many sides does a rectangle have?"},
   "goal": "We find: the rectangle.",
   "steps": [
    "The first shape is round. It has no straight sides.",
@@ -378,6 +387,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Do both plates have the same number?"},
   "goal": "We decide: are the 2 groups equal?",
   "steps": [
    "Count the first plate: 2.",
@@ -416,6 +426,7 @@
   "answer": "Half of 14 is 7."
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "What is 9 more than 9?"},
   "goal": "We find: the whole that 9 is half of.",
   "steps": [
    "Both halves are 9. The whole is 9 + 9.",

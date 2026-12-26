@@ -120,6 +120,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "What color is the next cube?"},
   "goal": "We find: the colors that match.",
   "steps": [
    "Point and say: red, blue.",
@@ -249,6 +250,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "Which 2 colors come first?"},
   "goal": "We find: how to copy the tower.",
   "steps": [
    "Start at the top. Say each color.",
@@ -324,6 +326,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 3, "2": "Which colors come next?"},
   "goal": "We find: how to copy the pattern.",
   "steps": [
    "Point and say each color.",
@@ -400,6 +403,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "What do we do after green, yellow?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick green and yellow.",
@@ -417,6 +421,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own", "marks": [["paint", "M98 38h60v60h-60z", "g"], ["paint", "M166 38h60v60h-60z", "y"]]}, {"k": "own", "marks": [["paint", "M98 38h60v60h-60z", "g"], ["paint", "M166 38h60v60h-60z", "y"], ["paint", "M234 38h60v60h-60z", "g"], ["paint", "M302 38h60v60h-60z", "y"], ["paint", "M370 38h60v60h-60z", "g"], ["paint", "M438 38h60v60h-60z", "y"], ["paint", "M506 38h60v60h-60z", "g"], ["paint", "M574 38h60v60h-60z", "y"]]}, {"k": "own", "marks": [["paint", "M98 38h60v60h-60z", "g"], ["paint", "M166 38h60v60h-60z", "y"], ["paint", "M234 38h60v60h-60z", "g"], ["paint", "M302 38h60v60h-60z", "y"], ["paint", "M370 38h60v60h-60z", "g"], ["paint", "M438 38h60v60h-60z", "y"], ["paint", "M506 38h60v60h-60z", "g"], ["paint", "M574 38h60v60h-60z", "y"]]}]}
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "What comes after clap?"},
   "goal": "We find: one that works.",
   "steps": [
    "Color clap and stomp.",

@@ -18,6 +18,7 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 2, 0, {"lab": "20"}]]}, {"k": "gk", "p": [["b10", 0, 3, 6, {"lab": "36"}]]}, {"k": "gk", "p": [["b10", 0, 3, 6, {"a": [0, 2, 0]}], ["eq", "5 tens and {r:6} ones", 30]]}, {"k": "gk", "p": [["nl", 30, 60, 10, {"j": [[36, 46, "+10"], [46, 56, "+10"]], "m": {"36": "r", "56": "b"}, "l": [30, 50]}], ["eq", "36 + 20 = {b:56}", 38]]}]
  },
  "warm-1": {
+  "asks": {"n": 7, "3": "We have 600. What number do we get with 1 more ten?"},
   "goal": "We find: the number for 6 hundreds, 1 ten, 2 ones.",
   "steps": [
    "Hundreds: 6. Tens: 1. Ones: 2.",
@@ -32,6 +33,7 @@
   "answer": "The number is 612."
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "We have 60. How do we count on the 1 dh coins?"},
   "goal": "We find: the money: 50 dh, 10 dh, 1 dh, 1 dh, 1 dh.",
   "steps": [
    "Start with the coin worth the most: 50 dh.",
@@ -48,6 +50,7 @@
   "answer": "The money is 63 dirhams."
  },
  "warm-3": {
+  "asks": {"n": 4, "2": "How does the dot help us know when to stop?"},
   "goal": "We find: how many sides the shape has.",
   "steps": [
    "Put a dot on one side.",
@@ -95,6 +98,7 @@
   "keep": [{"k": "gk", "p": [["cu", [[6, "r"], [6, "b"]], {"per": 6}], ["eq", "{r:6} + {b:6}", 44]]}, 0, {"k": "gk", "p": [["cu", [[6, "r"], [6, "b"]], {"per": 6}], ["eq", "{r:6} + {b:6} = [12]", 44]]}]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Do we count the groups or the counters?"},
   "goal": "We find: how many groups of 4?",
   "steps": [
    "Each group has 4 counters.",
@@ -254,6 +258,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 5, "3": "How can we write 4 towers of 3 with ×?"},
   "goal": "We find: 4 towers of 3 cubes. How many cubes?",
   "steps": [
    "4 towers. 3 cubes in each tower.",

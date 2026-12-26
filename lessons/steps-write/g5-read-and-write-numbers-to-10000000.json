@@ -15,6 +15,7 @@
   "answer": "2 kilograms = 2,000 grams."
  },
  "youdo-9": {
+  "asks": {"n": 5, "3": "How many times do we say \"thousand\" for this part?"},
   "goal": "We find: why 1,505,000 says “five hundred five thousand”.",
   "steps": [
    "Split 1,505,000 at the commas: 1 | 505 | 000.",
@@ -47,6 +48,7 @@
   "fill": ["thousands"]
  },
  "warm-3": {
+  "asks": {"n": 4, "2": "Which is less: 4 tenths or 5 tenths?"},
   "goal": "We find: the greater number, 0.45 or 0.5.",
   "steps": [
    "Write 0 in the empty places: 0.50. Now both have 2 decimal places.",
@@ -77,6 +79,7 @@
   "answer": "96 ÷ 4 = 24."
  },
  "exit-0": {
+  "asks": {"n": 5, "1": "Eighty-three thousand needs 3 digits. What do we write?"},
   "goal": "We find: two million, eighty-three thousand, twelve in digits, and half a million.",
   "steps": [
    "Two million: write 2 in the millions.",
@@ -106,6 +109,7 @@
     ["So write both numbers in digits.", [{"k": "tab", "head": ["millions", "thousands", "ones"], "rows": [["two", "eighty-three", "twelve"], ["2", "083", "?"]]}, {"k": "line", "lo": 0, "hi": 1000000, "step": 100000, "lab": [0, 1000000], "ask": [500000]}]]]}
  },
  "exit-1": {
+  "asks": {"n": 5, "2": "Which part is 505: millions, thousands or ones?"},
   "goal": "We find: 4,505,604 in words.",
   "steps": [
    "Split 4,505,604 at the commas: 4, 505, 604.",
@@ -125,6 +129,7 @@
   "keep": [[{"k": "gk", "p": [["eq", "4,505,604", 44]]}, {"k": "tab", "head": ["digits", "words"], "rows": [["4", ""], ["505", ""], ["604", ""]]}], [{"k": "gk", "p": [["eq", "4,505,604", 44]]}, {"k": "tab", "head": ["digits", "words"], "rows": [["4", "four million"], ["505", ""], ["604", ""]], "hr": [0]}], [{"k": "gk", "p": [["eq", "4,505,604", 44]]}, {"k": "tab", "head": ["digits", "words"], "rows": [["4", "four million"], ["505", "five hundred five thousand"], ["604", ""]], "hr": [1]}], [{"k": "gk", "p": [["eq", "4,505,604", 44]]}, {"k": "tab", "head": ["digits", "words"], "rows": [["4", "four million"], ["505", "five hundred five thousand"], ["604", "six hundred four"]], "hr": [2]}], [{"k": "gk", "p": [["eq", "4,505,604", 44]]}, {"k": "tab", "head": ["digits", "words"], "rows": [["4", "four million"], ["505", "five hundred five thousand"], ["604", "six hundred four"]]}]]
  },
  "ido-0": {
+  "asks": {"n": 5, "2": "How do we say 250? Which word comes after it?"},
   "goal": "We find: 1,250,341 in words.",
   "steps": [
    "Split 1,250,341 at the commas: 1, 250, 341.",
@@ -161,6 +166,7 @@
   "pic": {"make": [["Three million: put 3 counters in the millions.", {"k": "pv", "cols": "M HTh TTh Th H T O", "cnt": [{"M": 3}]}], ["Fifty-two thousand: put 5 ten thousands and 2 thousands.", {"k": "pv", "cols": "M HTh TTh Th H T O", "cnt": [{"M": 3, "TTh": 5, "Th": 2}]}], ["Eighteen: put 1 ten and 8 ones. Which columns are empty?", {"k": "pv", "cols": "M HTh TTh Th H T O", "cnt": [{"M": 3, "TTh": 5, "Th": 2, "T": 1, "O": 8}]}], ["Half a million: exchange 1 million for 10 hundred thousands. Take half. How many?", [{"k": "pv", "cols": "M HTh TTh Th H T O", "cnt": [{"HTh": 10}]}, {"k": "eq", "rows": ["half of 10 hundred thousands = ?"], "size": 30}]]], "see": [["Read the number in 3 parts: millions, thousands, ones.", {"k": "tab", "head": ["millions", "thousands", "ones"], "rows": [["three", "fifty-two", "eighteen"], ["?", "?", "?"]]}], ["Write 3 for the millions. The next parts need 3 digits each.", {"k": "tab", "head": ["millions", "thousands", "ones"], "rows": [["three", "fifty-two", "eighteen"], ["3", "_ _ _", "_ _ _"]]}], ["Fifty-two has 2 digits. Put a 0 first: 052. Now do eighteen.", {"k": "tab", "head": ["millions", "thousands", "ones"], "rows": [["three", "fifty-two", "eighteen"], ["3", "052", "?"]]}], ["Half a million is halfway from 0 to 1,000,000: 500,000.", {"k": "line", "lo": 0, "hi": 2000000, "step": 500000, "lab": [0, 1000000, 2000000], "pts": [[500000, "half a million"]]}], ["One and a half million is halfway from 1,000,000 to 2,000,000. What number is it?", {"k": "line", "lo": 0, "hi": 2000000, "step": 500000, "lab": [0, 1000000, 2000000], "ask": [1500000]}]]}
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which place is the first 2 in?"},
   "goal": "We find: the value of the 2 in 2,046,143.",
   "steps": [
    "Write 2,046,143 in a place value chart.",
@@ -176,6 +182,7 @@
   "answer": "The 2 in 2,046,143 is worth 2,000,000."
  },
  "wedo-0": {
+  "asks": {"n": 5, "3": "How do we say the last part, 256?"},
   "goal": "We find: 3,140,256 in words.",
   "steps": [
    "Split 3,140,256 at the commas: 3, 140, 256.",
@@ -282,6 +289,7 @@
   }
  },
  "wedo-4": {
+  "asks": {"n": 4, "1": "The thousands part is 010. How do we say it?"},
   "goal": "We decide: is 7,010,005 seven million, ten thousand, five?",
   "steps": [
    "Millions: 7: seven million.",
@@ -313,6 +321,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 5, "3": "The last part is 307. How do we say it?"},
   "goal": "We find: 2,615,307 in words.",
   "steps": [
    "Split 2,615,307 at the commas: 2, 615, 307.",
@@ -330,6 +339,7 @@
   "answer": "two million, six hundred fifteen thousand, three hundred seven"
  },
  "youdo-1": {
+  "asks": {"n": 5, "2": "How do we say 408? Is it millions or thousands?"},
   "goal": "We find: 5,408,190 in words.",
   "steps": [
    "Split 5,408,190 at the commas: 5, 408, 190.",
@@ -363,6 +373,7 @@
   "answer": "4,200,060"
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "The last part is 045. How do we say it?"},
   "goal": "We find: 7,362,045 in words.",
   "steps": [
    "Split 7,362,045 at the commas: 7, 362, 045.",
@@ -380,6 +391,7 @@
   "answer": "seven million, three hundred sixty-two thousand, forty-five"
  },
  "youdo-4": {
+  "asks": {"n": 6, "4": "Which digit gets no part in expanded form?"},
   "goal": "We find: 3,704,215 in parts by place.",
   "steps": [
    "Write 3,704,215 in a place value chart.",
@@ -398,6 +410,7 @@
   "answer": "3,704,215 = 3,000,000 + 700,000 + 4,000 + 200 + 10 + 5."
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "How do we write thirteen thousand with three digits?"},
   "goal": "We decide: which is six million, thirteen thousand, thirty?",
   "steps": [
    "Millions: 6.",
@@ -430,6 +443,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 6, "2": "Is 550,000 greater than 500,000? How do you know?"},
   "goal": "We decide: which numbers are greater than half a million?",
   "steps": [
    "Half a million is 500,000.",
@@ -463,6 +477,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 5, "2": "The thousands part is 080. How do we say it?"},
   "goal": "We find: 9,080,800 in words.",
   "steps": [
    "Split 9,080,800 at the commas: 9, 080, 800.",
@@ -480,6 +495,7 @@
   "answer": "nine million, eighty thousand, eight hundred"
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "Look at 1,700,012. How much is Ali's 7 worth?"},
   "goal": "We decide: is one million, seventy thousand, twelve written 1,700,012?",
   "steps": [
    "The number has 3 parts: one million, seventy thousand, twelve.",
@@ -534,6 +550,7 @@
   "answer": "4,326,509"
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "How do we say 20 and 6 together?"},
   "goal": "We find: 326 in words.",
   "steps": [
    "326 is 3 hundreds, 2 tens and 6 ones.",
@@ -559,6 +576,7 @@
   "fill": ["three hundred", "twenty", "six"]
  },
  "warm-1": {
+  "asks": {"n": 5, "2": "Can we divide 12 by 5 with nothing left over?"},
   "goal": "We find: the factors of 12 in the list.",
   "steps": [
    "1 × 12 = 12: 1 and 12 are factors.",
@@ -584,6 +602,7 @@
   }
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "Where do the 3 and the 2 go? What fills the other columns?"},
   "goal": "We find: one that works.",
   "steps": [
    "Use 2 words for the millions: three million.",
@@ -601,6 +620,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = ?"]}]], "write": [{"k": "eq", "rows": ["? = ?"]}, {"k": "eq", "rows": ["? = ?"]}, {"k": "eq", "rows": ["? = ?"]}, {"k": "eq", "rows": ["three million, two hundred = 3,000,200", "five million, forty thousand = 5,040,000"]}]}
  },
  "youdo-11": {
+  "asks": {"n": 4, "2": "How do we write twelve with 3 digits?"},
   "goal": "We find: one that works.",
   "steps": [
    "Half a million is 500,000.",

@@ -15,6 +15,7 @@
   "answer": "2 feet = 24 inches."
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "How much are 3 hundreds, 4 tens and 6 ones worth?"},
   "goal": "We find: the parts of 346.",
   "steps": [
    "Write 346 in a place value chart. Hundreds: 3. Tens: 4. Ones: 6.",
@@ -62,6 +63,7 @@
   "answer": "605 − 287 = 318."
  },
  "exit-0": {
+  "asks": {"n": 5, "1": "Which key numbers add up to make 80?"},
   "boxes": ["DCLXXXIII"],
   "goal": "We find: 683 in Roman numerals.",
   "steps": [
@@ -82,6 +84,7 @@
   "keep": [{"k": "tab", "head": ["hundreds", "tens", "ones"], "rows": [["600", "80", "3"]]}, {"k": "tab", "head": ["600", "80", "3"], "rows": [["500 + 100", "50 + 10 + 10 + 10", "1 + 1 + 1"]]}, {"k": "rom", "grp": [["DC", "600"], ["LXXX", "80"], ["III", "3"]], "key": true}, [{"k": "tab", "head": ["600", "80", "3"], "rows": [["DC", "LXXX", "III"]]}, {"k": "eq", "rows": ["683 = ?"]}], [{"k": "eq", "rows": ["683 = DCLXXXIII"]}, {"k": "rom", "grp": [["DC", "600"], ["LXXX", "80"], ["III", "3"]]}]]
  },
  "exit-1": {
+  "asks": {"n": 5, "2": "C is before D. Do we add or subtract?"},
   "goal": "We find: DCX and CDX.",
   "steps": [
    "Split DCX: DC and X. DC is 500 + 100. X is 10.",
@@ -119,6 +122,7 @@
   "seePics": [-1, -1, {"k": "tab", "rows": [["DC", "500 + 100", "?"], ["CD", "500 − 100", "?"]], "head": ["Roman", "values", "number"]}, {"k": "tab", "rows": [["DC", "CD"], ["?", "?"]]}]
  },
  "ido-1": {
+  "asks": {"n": 6, "2": "To subtract, which letter do we write first?"},
   "goal": "We find: 974 in Roman numerals.",
   "steps": [
    "Split 974: 900, 70 and 4.",
@@ -158,6 +162,7 @@
   "seePics": [-1, -1, {"k": "tab", "rows": [["CCL", "100 + 100 + 50", "?"], ["XC", "100 − 10", "?"]], "head": ["Roman", "values", "number"]}, {"k": "tab", "rows": [["CCL", "XC"], ["?", "?"]]}]
  },
  "wedo-1": {
+  "asks": {"n": 5, "1": "Which key numbers add up to make 30?"},
   "goal": "We find: 238 in Roman numerals.",
   "steps": [
    "Split 238: 200, 30 and 8.",
@@ -177,6 +182,7 @@
   "seePics": [-1, -1, {"k": "tab", "rows": [["200", "100 + 100", "C", "?"], ["30", "10 + 10 + 10", "X", "?"], ["8", "5 + 1 + 1 + 1", "V and I", "?"]], "head": ["part", "values", "letters", "numeral"]}, [{"k": "cards", "items": [["?", "200"], ["?", "30"], ["?", "8"]]}, {"k": "eq", "rows": ["238 = ?"]}], {"k": "eq", "rows": ["200 = ?", "30 = ?", "8 = ?", "238 = ?"]}]
  },
  "wedo-3": {
+  "asks": {"n": 6, "1": "Which key numbers make 400? Do we add or subtract?"},
   "goal": "We find: 456 in Roman numerals.",
   "steps": [
    "Split 456: 400, 50 and 6.",
@@ -233,6 +239,7 @@
   "seePics": [-1, -1, {"k": "tab", "rows": [["DCC", "500 + 100 + 100", "?"], ["CM", "1,000 − 100", "?"]], "head": ["Roman", "values", "number"]}, {"k": "tab", "rows": [["DCC", "CM"], ["?", "?"]]}]
  },
  "youdo-5": {
+  "asks": {"n": 5, "4": "Which is greater: 50 − 10 or 50 + 10?"},
   "goal": "We decide: CCXL <, > or = CCLX.",
   "steps": [
    "CCXL: CC is 100 + 100. XL is 50 − 10.",
@@ -268,6 +275,7 @@
   "answer": "b) 90°."
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "Which one letter means 500?"},
   "goal": "We find: 300 and 500 in Roman numerals.",
   "steps": [
    "300 is 100 + 100 + 100.",
@@ -326,6 +334,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "Can I go before C?"},
   "goal": "We decide: is Nouf right that IC = 99?",
   "steps": [
    "99 = 90 + 9.",
@@ -359,6 +368,7 @@
   "fill": ["XC", "IX", "XCIX"]
  },
  "youdo-3": {
+  "asks": {"n": 5, "2": "How do we write 40 with X and L?"},
   "goal": "We find: 444 in Roman numerals.",
   "steps": [
    "444 = 400 + 40 + 4.",
@@ -391,6 +401,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "C comes after M. Do we add 100 or subtract 100?"},
   "goal": "We decide: is each fact True or False?",
   "steps": [
    "CDL = 500 − 100 + 50 = 450. True.",
@@ -427,6 +438,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "3": "What is 500 + 100 + 50?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Start with D. That is 500.",
@@ -444,6 +456,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["DCL = 650", "DXC = 590", "DLX = 560"]}]]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "X comes before L. Do we add 10 or take 10 away?"},
   "goal": "We find: why 40 is XL, not XXXX.",
   "steps": [
    "We never write the same symbol 4 times. XXXX is not allowed.",

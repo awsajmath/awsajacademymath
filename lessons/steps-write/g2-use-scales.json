@@ -30,6 +30,7 @@
   "answer": "100 ÷ 10 = 10."
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "10 equal gaps share 100. How much is each gap?"},
   "goal": "We find: what each interval is worth. 100 ÷ 10 = ?",
   "steps": [
    "Read the end of the scale: 100.",
@@ -46,6 +47,7 @@
   "answer": "100 ÷ 10 = 10. Each interval is 10."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
@@ -363,6 +365,7 @@
   "fill": ["30", "80"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "How much do 10 gaps of 10 make?"},
   "goal": "We decide: does this scale count in 10s?",
   "steps": [
    "There are 10 gaps from 0 to 200.",

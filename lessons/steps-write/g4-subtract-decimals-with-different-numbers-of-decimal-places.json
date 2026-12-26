@@ -47,6 +47,7 @@
   "answer": "63 ÷ 7 = 9."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 367 rounded to the nearest 10.",
   "steps": [
    "Circle the tens digit: 6.",
@@ -280,6 +281,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["5.4 − ? = 3.25"]}]], "write": [{"k": "eq", "rows": ["5.4 − ? = 3.25"]}, {"k": "eq", "rows": ["5.4 − ? = 3.25"]}, {"k": "eq", "rows": ["5.4 − 2.15 = 3.25"]}, {"k": "eq", "rows": ["5.4 − 2.15 = 3.25", "7.8 − 4.55 = 3.25"]}]}
  },
  "pre-1": {
+  "asks": {"n": 5, "3": "How many tenths and hundredths does 4.70 have?"},
   "goal": "We find: the number equal to 4.7.",
   "steps": [
    "4.7 has 4 ones and 7 tenths.",
@@ -467,6 +469,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "In which one are the decimal points in one line?"},
   "goal": "We decide: which is set out correctly, A or B?",
   "steps": [
    "In A the 5 ones are under the 2 tenths. The decimal points are not in one line.",

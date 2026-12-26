@@ -223,6 +223,7 @@
   "keep": [{"k": "line", "lo": 370, "hi": 430, "step": 10, "lab": [370, 400, 430], "pts": [[376, "376", "r"]]}, {"k": "gk", "p": [["pw", "50", ["30", "20"]]]}, {"k": "line", "lo": 370, "hi": 430, "step": 10, "lab": [370, 400, 430], "pts": [[376, "376", "r"], [406, "406", "b"]], "jumps": [[376, 406, "+30"]]}, {"k": "line", "lo": 370, "hi": 430, "step": 10, "lab": [370, 400, 430], "pts": [[376, "376", "r"], [406, "406", "b"], [426, "?"]], "jumps": [[376, 406, "+30"], [406, 426, "+20"]]}, {"k": "line", "lo": 370, "hi": 430, "step": 10, "lab": [370, 400, 430], "pts": [[376, "376", "r"], [406, "406", "b"], [426, "426", "g"]], "jumps": [[376, 406, "+30"], [406, 426, "+20"]]}]
  },
  "youdo-1": {
+  "asks": {"n": 5, "2": "What happens when we add 1 ten to 9 tens?"},
   "goal": "We find: the next number after 470, 480, 490.",
   "steps": [
    "The numbers go up 10 each time.",
@@ -358,6 +359,7 @@
   "answer": "7 + 9 = 16."
  },
  "warm-1": {
+  "asks": {"n": 3, "2": "1 of 2 equal parts is shaded. What fraction is it?"},
   "goal": "We decide: is 1 half or 1 fourth (quarter) shaded?",
   "steps": [
    "Count all the equal parts: 2. They are halves.",
@@ -373,6 +375,7 @@
   "answer": "1 half is shaded."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which hand tells the hour? What hour is it?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 12. That means o’clock.",

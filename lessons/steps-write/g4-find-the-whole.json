@@ -224,6 +224,7 @@
   "fill": ["54"]
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "If 2⁄3 is 12, how much is 1 part?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "1/5 is 4. All 5 parts: 5 × 4 = 20. True.",
@@ -329,6 +330,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "How do we find all 5 parts?"},
   "goal": "We find: the whole when 1/5 of a number is 9.",
   "steps": [
    "Draw a bar in 5 equal parts. 1 part is 9.",

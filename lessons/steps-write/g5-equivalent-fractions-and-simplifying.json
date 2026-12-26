@@ -1,5 +1,6 @@
 {
  "exit-1": {
+  "asks": {"n": 5, "2": "Is any number greater than 1 in both lists?"},
   "goal": "We decide: can 7/10 be simplified?",
   "steps": [
    "List the factors of 7: 1, 7.",
@@ -29,6 +30,7 @@
     ["So circle Yes or No: can 7/10 be simplified?", [{"k": "own", "marks": [["ring", 277, 7, 36, 40], ["ring", 234, 68, 36, 40]], "h": 150}, {"k": "gk", "p": [["opt", ["No", "Yes"], {"per": 2}]]}]]]}
  },
  "warm-2": {
+  "asks": {"n": 6, "3": "Which numbers multiply to make 29?"},
   "goal": "We decide: which number is prime?",
   "steps": [
    "A prime has exactly 2 factors: 1 and itself.",
@@ -69,6 +71,7 @@
   "answer": "8 × 7 = 56."
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "How many squares do we go up to reach A?"},
   "goal": "We find: the coordinates of A.",
   "steps": [
    "Start at 0.",
@@ -388,6 +391,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 4, "3": "Which number, not 1, is in both lists?"},
   "goal": "We find: a common factor of 6 and 9.",
   "steps": [
    "The factors of 6 are 1, 2, 3 and 6.",
@@ -412,6 +416,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 5, "3": "Which numbers divide both 5 and 9?"},
   "goal": "We find: the fraction in its simplest form.",
   "steps": [
    "6/8: 2 divides 6 and 8. Not simplest.",
@@ -483,6 +488,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "3": "Which numbers less than 12 are left?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Factors of 12: 1, 2, 3, 4, 6, 12.",

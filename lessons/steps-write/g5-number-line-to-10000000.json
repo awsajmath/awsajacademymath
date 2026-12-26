@@ -342,6 +342,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "The midpoint is in the middle. How far is the end from it?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Pick a start: 4,000,000.",
@@ -492,6 +493,7 @@
   "answer": "4,108 − 1,659 = 2,449."
  },
  "warm-3": {
+  "asks": {"n": 4, "3": "Which angle is between 90° and 180°?"},
   "goal": "We decide: which angle is obtuse.",
   "steps": [
    "Obtuse is between 90° and 180°.",

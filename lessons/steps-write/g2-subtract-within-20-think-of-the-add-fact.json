@@ -14,6 +14,7 @@
   "answer": "6 + 4 = 10."
  },
  "warm-1": {
+  "asks": {"n": 3, "0": "How much do the numbers go up each time?"},
   "goal": "We find: the number after 60.",
   "steps": [
    "The numbers go up by 10.",
@@ -110,6 +111,7 @@
   "answer": "8 tens and 3 ones is 83."
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Which is less: 2 tens or 9 tens?"},
   "goal": "We decide: <, > or = for 29 and 92.",
   "steps": [
    "29 has 2 tens. 92 has 9 tens.",
@@ -154,6 +156,7 @@
   "answer": "8 + 4 = 12."
  },
  "pre-2": {
+  "asks": {"n": 3, "0": "Which bar shows all of it?"},
   "goal": "We find: the whole in the bar model.",
   "steps": [
    "The long bar on top is all of it.",

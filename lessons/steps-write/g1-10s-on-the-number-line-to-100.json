@@ -15,6 +15,7 @@
   "answer": "The next number is 40."
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "How many sides does the hexagon have?"},
   "goal": "We find: the shape with 6 sides.",
   "steps": [
    "Put a finger on one side. Count each side once.",
@@ -74,6 +75,7 @@
   "answer": "15 − 7 = 8."
  },
  "ido-0": {
+  "asks": {"n": 5, "3": "10 equal jumps make 100. How big is each jump?"},
   "goal": "We find: the start, the end and each interval.",
   "steps": [
    "The line starts at 0.",
@@ -91,6 +93,7 @@
   "answer": "The start is 0. The end is 100. There are 10 intervals. Each interval is worth 10."
  },
  "ido-1": {
+  "asks": {"n": 3, "1": "Start at 20. Which tens come next?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "The marks go up in 10s.",
@@ -106,6 +109,7 @@
   "answer": "The missing numbers are 30, 40, 60, 70, 80 and 90."
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "How many jumps of 10 is it from 0 to the arrow?"},
   "goal": "We find: the number the arrow points to.",
   "steps": [
    "There are 10 intervals from 0 to 100. Each interval is 10.",
@@ -122,6 +126,7 @@
   "answer": "The arrow is pointing to 60."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "How many jumps is it from 60 to the arrow?"},
   "goal": "We find: the number the arrow points to.",
   "steps": [
    "The marks go up in 10s.",
@@ -138,6 +143,7 @@
   "answer": "The arrow is pointing to 80."
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "Count on in 10s from 30. What do you say?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "The marks go up in 10s.",
@@ -153,6 +159,7 @@
   "answer": "The missing numbers are 40, 50, 70, 80 and 90."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "Start at 50. Where is the second arrow?"},
   "goal": "We find: the numbers the arrows point to.",
   "steps": [
    "There are 10 intervals from 0 to 100. Each interval is 10.",
@@ -169,6 +176,7 @@
   "answer": "The arrows point to 30 and 80."
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "Start at 40. Where do 3 jumps of 10 land?"},
   "goal": "We decide: is the arrow on 50?",
   "steps": [
    "The line starts at 40. It ends at 100.",
@@ -200,6 +208,7 @@
   "fill": ["70"]
  },
  "wedo-4": {
+  "asks": {"n": 4, "2": "How many intervals of 10 is it from 0 to 70?"},
   "goal": "We decide: where 40 and 70 go on the number line.",
   "steps": [
    "There are 10 intervals from 0 to 100. Each interval is 10.",
@@ -216,6 +225,7 @@
   "answer": "Draw arrows on the 4th and 7th marks after 0."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Which tens are between 50 and 100?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "There are 10 intervals from 0 to 100. Each interval is 10.",
@@ -231,6 +241,7 @@
   "answer": "The missing numbers are 10, 30, 50, 60, 70, 80 and 90."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "How many jumps is the arrow after 0?"},
   "goal": "We find: the number the arrow points to.",
   "steps": [
    "There are 10 intervals from 0 to 100. Each interval is 10.",
@@ -247,6 +258,7 @@
   "answer": "The arrow is pointing to 40."
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "How many jumps of 10 take us to the arrow?"},
   "goal": "We find: the number the arrow points to.",
   "steps": [
    "There are 10 intervals from 0 to 100. Each interval is 10.",
@@ -265,6 +277,7 @@
   "keep": [{"k": "own"}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 100], "pts": [[0, "start", "r"], [70, "?"]], "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 100], "ask": [70], "jumps": [[0, 10, "1"], [10, 20, "2"], [20, 30, "3"], [30, 40, "4"], [40, 50, "5"], [50, 60, "6"], [60, 70, "7"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 10, 20, 30, 40, 50, 60, 70, 100], "ring": [70], "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"], [40, 50, "+10"], [50, 60, "+10"], [60, 70, "+10"]]}]
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Which tens come after 50 and before 100?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "There are 10 intervals from 0 to 100. Each interval is 10.",
@@ -280,6 +293,7 @@
   "answer": "The missing numbers are 10, 20, 40, 50, 70, 80 and 90."
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "Start at 10. Which tens come next?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "The marks go up in 10s.",
@@ -295,6 +309,7 @@
   "answer": "The missing numbers are 20, 30, 40, 60, 70, 80 and 90."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How many jumps of 10 is it from 0 to the arrow?"},
   "goal": "We find: the number the arrow points to.",
   "steps": [
    "There are 10 intervals from 0 to 100. Each interval is 10.",
@@ -311,6 +326,7 @@
   "answer": "The arrow is pointing to 90."
  },
  "youdo-5": {
+  "asks": {"n": 3, "1": "Which tens are between 30 and 90?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "There are 6 intervals from 30 to 90. Each interval is 10.",
@@ -326,6 +342,7 @@
   "answer": "The missing numbers are 40, 50, 60, 70 and 80."
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "How many jumps is it from 10 to the arrow?"},
   "goal": "We find: the number the arrow points to.",
   "steps": [
    "There are 6 intervals from 10 to 70. Each interval is 10.",
@@ -342,6 +359,7 @@
   "answer": "The arrow is pointing to 50."
  },
  "youdo-7": {
+  "asks": {"n": 5, "3": "How many intervals of 10 is it from 0 to 90?"},
   "goal": "We decide: where 20, 50 and 90 go on the number line.",
   "steps": [
    "There are 10 intervals from 0 to 100. Each interval is 10.",
@@ -359,6 +377,7 @@
   "answer": "Draw arrows on the 2nd, 5th and 9th marks after 0."
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "How many jumps after 50 is the last mark?"},
   "goal": "We decide: does this number line end at 100?",
   "steps": [
    "Read the labels: 30, 40, 50.",
@@ -390,6 +409,7 @@
   "fill": ["80"]
  },
  "youdo-9": {
+  "asks": {"n": 4, "3": "Start at 0. Where do 3 jumps of 10 land?"},
   "goal": "We decide: is the arrow on 50?",
   "steps": [
    "The line starts at 0. It ends at 60.",
@@ -421,6 +441,7 @@
   "fill": ["30"]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "How many jumps after 20 is the arrow?"},
   "goal": "We find: the number the arrow is on.",
   "steps": [
    "The line starts at 20. It ends at 100.",
@@ -469,6 +490,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-2": {
+  "asks": {"n": 4, "3": "How many gaps did you touch?"},
   "goal": "We find: how many intervals there are from 0 to 50.",
   "steps": [
    "An interval is the gap between 2 marks.",
@@ -494,6 +516,7 @@
   "fill": ["4", "5"]
  },
  "youdo-10": {
+  "asks": {"n": 4, "1": "How many intervals of 10 is it from 0 to 60?"},
   "goal": "We decide: where 60 and 90 go on the number line.",
   "steps": [
    "There are 10 intervals from 0 to 100. Each interval is 10.",
@@ -511,6 +534,7 @@
   "pic": {"fp": "13etc8a", "first": true, "write": [{"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 100], "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"], [50, 60, "10"], [60, 70, "10"], [70, 80, "10"], [80, 90, "10"], [90, 100, "10"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 100, 60], "jumps": [[0, 10, "1"], [10, 20, "2"], [20, 30, "3"], [30, 40, "4"], [40, 50, "5"], [50, 60, "6"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 100, 60, 90], "jumps": [[0, 10, "1"], [10, 20, "2"], [20, 30, "3"], [30, 40, "4"], [40, 50, "5"], [50, 60, "6"], [60, 70, "7"], [70, 80, "8"], [80, 90, "9"]]}, {"k": "own", "crop": [0, -22, 700, 150], "marks": [["arrow", 413.20000000000005, 14, 413.20000000000005, 56, "b"], ["t", 413.20000000000005, 0, "60", "b", 26], ["arrow", 602.8000000000001, 14, 602.8000000000001, 56, "b"], ["t", 602.8000000000001, 0, "90", "b", 26]]}], "see": [["Look at the line. It goes from 0 to 100.", {"k": "own", "crop": [0, -22, 700, 150]}], ["Each jump is 10. Count on from 0 to 60.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 100], "jumps": [[0, 10, "1"], [10, 20, "2"], [20, 30, "3"], [30, 40, "4"], [40, 50, "5"], [50, 60, "6"]], "ask": [60]}], ["Now count on from 0 to 90.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 100], "jumps": [[0, 10, "1"], [10, 20, "2"], [20, 30, "3"], [30, 40, "4"], [40, 50, "5"], [50, 60, "6"], [60, 70, "7"], [70, 80, "8"], [80, 90, "9"]], "ask": [90]}], ["So draw 2 arrows, 1 on each mark.", {"k": "own", "crop": [0, -22, 700, 150]}]], "make": [["Hold a counting stick. One end is 0. The other end is 100.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 100]}], ["Start at 0. Count on in 10s to 60.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 100], "jumps": [[0, 10, "1"], [10, 20, "2"], [20, 30, "3"], [30, 40, "4"], [40, 50, "5"], [50, 60, "6"]]}], ["Put a counter there.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 100], "jumps": [[0, 10, "1"], [10, 20, "2"], [20, 30, "3"], [30, 40, "4"], [40, 50, "5"], [50, 60, "6"]], "pts": [[60]]}], ["Now start at 0 again. Count on in 10s to 90.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 100], "jumps": [[0, 10, "1"], [10, 20, "2"], [20, 30, "3"], [30, 40, "4"], [40, 50, "5"], [50, 60, "6"], [60, 70, "7"], [70, 80, "8"], [80, 90, "9"]]}]]}
  },
  "youdo-11": {
+  "asks": {"n": 4, "3": "What number is 3 jumps of 10 after 30?"},
   "goal": "We decide: is the arrow on 50?",
   "steps": [
    "The line starts at 30. It ends at 90.",
@@ -531,6 +555,7 @@
   ]
  },
  "youdo-12": {
+  "asks": {"n": 4, "2": "Count on from 50. Where is the second arrow?"},
   "goal": "We find: the numbers the arrows point to.",
   "steps": [
    "There are 10 intervals from 0 to 100. Each interval is 10.",
@@ -547,6 +572,7 @@
   "answer": "The arrows point to 20 and 70."
  },
  "youdo-13": {
+  "asks": {"n": 3, "1": "Count on in 10s from 20. What do you say?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "The marks go up in 10s.",
@@ -562,6 +588,7 @@
   "answer": "The missing numbers are 30, 40, 50, 70, 80 and 90."
  },
  "youdo-14": {
+  "asks": {"n": 4, "1": "Start at 20. Where do 3 intervals stop?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Put an arrow on 20.",
@@ -579,6 +606,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The arrows show 20 and ?."]}]]], "write": [[{"k": "own", "marks": [["arrow", 148.4, 12, 148.4, 58, "r"]]}, {"k": "eq", "rows": ["The arrows show 20 and ?."]}], [{"k": "own", "marks": [["arrow", 148.4, 12, 148.4, 58, "r"], ["t", 178.4, 42.6, "1", "k", 30], ["t", 235.2, 42.6, "2", "k", 30], ["t", 292, 42.6, "3", "k", 30]]}, {"k": "eq", "rows": ["The arrows show 20 and ?."]}], [{"k": "own", "marks": [["arrow", 148.4, 12, 148.4, 58, "r"], ["arrow", 320.0, 12, 320.0, 58, "r"]]}, {"k": "eq", "rows": ["The arrows show 20 and ?."]}], [{"k": "own", "marks": [["arrow", 148.4, 12, 148.4, 58, "r"], ["arrow", 320.0, 12, 320.0, 58, "r"], ["arrow", 377.2, 12, 377.2, 58, "b"], ["arrow", 548.8, 12, 548.8, 58, "b"]]}, {"k": "eq", "rows": ["The arrows show 20 and 50.", "The arrows show 60 and 90."]}]]}
  },
  "youdo-15": {
+  "asks": {"n": 4, "1": "Which tens are between 40 and 90?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Point to 40 and to 90.",

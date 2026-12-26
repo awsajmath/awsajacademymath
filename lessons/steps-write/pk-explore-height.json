@@ -273,6 +273,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "How can we make a taller tower?"},
   "goal": "We find: a tower that is taller than mine.",
   "steps": [
    "Look. My tower has 3 cubes.",
@@ -398,6 +399,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "Must we draw higher or lower?"},
   "goal": "We find: how to draw a taller tower.",
   "steps": [
    "Look at the top of this tower.",
@@ -424,6 +426,7 @@
   "note": "Any tower that starts on the ground and reaches higher than the purple tower is right."
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "Which towers are the same height?"},
   "goal": "We find: one that works.",
   "steps": [
    "Color a tower 5 squares tall.",
