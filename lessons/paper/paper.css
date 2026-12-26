@@ -83,6 +83,8 @@
 .pp-pick{display:inline-block;border:3px solid #8a939d;border-radius:40px;padding:0 24px;margin:0 8px;line-height:1.3}
 .pp-done .pp-pick.pp-right{border-color:#C62828;color:#C62828;outline:4px solid #C62828;outline-offset:3px}
 .pp-wline{flex:none;height:90px;border-bottom:4px solid #333;margin:10px 60px 14px}
+.pp-wl{display:inline-block;width:9em;max-width:70%;height:1em;border-bottom:4px solid #333}
+.pp-draw{flex:1;min-height:320px;margin:10px 40px 20px;border:4px solid #8a939d;border-radius:20px}
 .pp-isvg{display:inline-block;vertical-align:middle}.pp-isvg svg{width:auto;height:120px}
 .pp-aline{flex-wrap:wrap;row-gap:8px}
 /* grids, graphs and charts (Tim, 4 Dec, mockup C, question left): the question and its boxes in a left column, the
