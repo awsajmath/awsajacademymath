@@ -653,18 +653,14 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   const PATH_WEEKS = 38;
   const paceOf = id => { let o = {}; try { o = JSON.parse(store.get(PACEK(id), '{}')) || {}; } catch (e) { } return o; };
   const keyN = x => x.rungs.reduce((a, r) => a + r.steps.filter(q => q.short).length, 0);
-  // the strand's fixed block in the year (Tim, 21 Dec): strands in the pathway's order, each gets its share of the school days
-  // by key lessons. a: first day (strand assessment), z: last day (retest), next: the next strand and its first day
-  function slotOf(s, strands, S) {
-    const all = strands.reduce((a, x) => a + keyN(x), 0) || 1, i = Math.max(0, strands.findIndex(x => x.id === s.id));
-    const pre = strands.slice(0, i).reduce((a, x) => a + keyN(x), 0), n = S.length;
-    const ia = Math.min(n - 1, Math.round(pre / all * n)), iz = Math.max(ia, Math.min(n - 1, Math.round((pre + keyN(s)) / all * n) - 1));
-    return { a: S[ia], z: S[iz], next: strands[i + 1] || null, nextDay: S[Math.min(n - 1, iz + 1)] };
-  }
+  // no choice made on this page yet: the class's set-up decides (Home, step 2 "Schedule by"). The pathway itself counts only
+  // when every group is on Intervention (home/teaching.js ownPath)
+  const setupMode = my => { let o = {}; try { o = JSON.parse(store.get('awsaj_setup_v2', '{}')) || {}; } catch (e) { }
+    const G = Array.isArray(my.groups) ? my.groups : []; return o.sched === 'pathway' && G.length && G.every(x => x && x.path === 'iv') ? 'path' : o.sched === 'own' ? 'own' : 'grade'; };
   function countdown(el, ctx) {
     const box = el.querySelector('[data-pw-count]'); if (!box || !ctx) return;
     const s = ctx.s, t = todayY(), g = groupOf(s.id), st = paceOf(s.id), my = myTeaching();
-    const mode = ['grade', 'path', 'own'].includes(st.mode) ? st.mode : 'grade';
+    const mode = ['grade', 'path', 'own'].includes(st.mode) ? st.mode : setupMode(my);
     const G = ORDER.includes(st.grade) ? st.grade : g && ORDER.includes(g.follow) ? g.follow : ((Array.isArray(my.grades) ? my.grades : []).find(x => ORDER.includes(x)) || 'G3');
     const strands = (ctx.pw && ctx.pw.strands) || [s], all = strands.reduce((a, x) => a + keyN(x), 0), share = all ? keyN(s) / all * PATH_WEEKS : 0;
     const key = (el.__cdKey = {});
@@ -710,8 +706,8 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     if (mode === 'path') {
       // Tim, 21 Dec: fixed weeks for each strand, in the pathway's order (first to last through the year). Each strand's block
       // is its share of the school days by key lessons; the strand assessment opens the block and the retest closes it.
-      const S = schoolDays(); if (!S) return draw({ na: true });
-      const sl = slotOf(s, strands, S), AW = window.AwsajWhen, wk = d => (AW && AW.weekOf ? 'W' + String(AW.wn(AW.weekOf(d))).padStart(2, '0') : '');
+      const S = schoolDays(); if (!S || !window.AwsajWhen) return draw({ na: true });
+      const slotOf = window.AwsajWhen.slotOf, sl = slotOf(s, strands, S), AW = window.AwsajWhen, wk = d => (AW && AW.weekOf ? 'W' + String(AW.wn(AW.weekOf(d))).padStart(2, '0') : '');
       const before = t < sl.a, stop = sl.z;
       if (t > stop) { const now = strands.find(x => { const o = slotOf(x, strands, S); return t >= o.a && t <= o.z; });
         return draw({ n: 0, stop, stopLab: 'Weeks ended', sub: 'This strand: ' + (wk(sl.a) ? wk(sl.a) + ' to ' + wk(stop) + ', ' : '') + niceD(sl.a) + ' to ' + niceD(stop) + ' · its weeks are over',
@@ -867,6 +863,21 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     showStep(el, st);
     setTimeout(() => st.scrollIntoView({ block: 'center' }), 50);
   }
+  // audit #42: the one next step of each group on this strand, on top of the page. home/nextstep.js works it out, the same
+  // file as Home and My Teaching. A group that must start this strand now (a new domain) shows here too.
+  const nsLoad = root => window.AwsajNext ? Promise.resolve() : new Promise(res => { const sc = document.createElement('script'); sc.src = root + 'home/nextstep.js'; sc.onload = sc.onerror = () => res(); document.head.appendChild(sc); });
+  const VIEW_OF = { short: 'crit', catch: 'catch', full: 'full' };
+  function nextStep(el, ctx) {
+    const gs = myTeaching().groups; (el.__nsStop || []).forEach(f => f()); el.__nsStop = []; el.__nsKey = {};
+    if (!Array.isArray(gs) || !gs.some(g => g && g.path === 'iv')) return;
+    const key = el.__nsKey;
+    nsLoad(ctx.root).then(() => window.AwsajNext && window.AwsajNext.load(ctx.root)).then(X => { const N = window.AwsajNext; if (!N || !X || !X.cal || el.__nsKey !== key) return;
+      const mine = g => { if (g.strand === ctx.s.id) return true; const r = N.now(g, X); return !!r && r.strand === ctx.s.id; };
+      N.groupsOn('').filter(mine).reverse().forEach(g => { const box = document.createElement('div'); el.prepend(box);
+        // the lessons under it open on the group's own path (Catch-up, Short or Full)
+        let way = ''; const onStep = (r, g1) => { const w = r && g1 && g1.way && g1.strand === ctx.s.id && !/^#catch/.test(location.hash) ? N.wayOf(g1) : ''; if (!w || w === way) return; way = w; const b = el.querySelector(`.pw-views [data-view=${VIEW_OF[w]}]`); if (b && el.dataset.view !== VIEW_OF[w]) b.click(); };
+        el.__nsStop.push(N.mount(box, g.id, { root: ctx.root, onStep })); }); });
+  }
   // mount a strand's ladder in el (the home app); returns a promise
   // the Catch-up path: its data, its code and the group's ticks (../player/catchstore.js)
   const cuP = {};
@@ -879,7 +890,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const root = ctx.root || '', key = el.__pwlKey = {};
     const draw = () => { const c = Object.assign({ root, clips: got['c' + root] || {}, hw: got['h' + root] || {}, xp: got['x' + root] || {}, nf: got['n' + root] || {}, ms: got['m' + root] || {}, sup: got['s' + root] || {}, cu: got['u' + root] || null, strandHref: id => root + 'lessons/intervention/' + id + '/',
         startG: (groupOf(ctx.s.id) || {}).start || startOf(ctx.s.id) || '' }, ctx);
-      el.__pwlCtx = c; el.innerHTML = ladder(c); wire(el, c); paint(el); countdown(el, c); };
+      el.__pwlCtx = c; el.innerHTML = ladder(c); wire(el, c); paint(el); countdown(el, c); nextStep(el, c); };
     const had = !!(got['c' + root] && got['h' + root] && got['x' + root] && got['s' + root] && got['n' + root] && got['m' + root] && got['u' + root] !== undefined);
     draw();
     return Promise.all([clipsOf(root), hwOf(root), xpOf(root), supOf(root), nfOf(root), msOf(root), cuOf(root)]).then(([clips, hw, xp, sup, nf, ms, cu]) => {

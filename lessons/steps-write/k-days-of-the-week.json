@@ -496,7 +496,7 @@
    "Monday and Tuesday are right."
   ],
   "answer": "Monday and Tuesday are right. Sun and Mon, Tue and Wed, Wed and Thu also work.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 90, 4, 185, 92, "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 94.1, 7.1, 87, 83.4]]}, {"k": "own", "marks": [["ring", 94.1, 7.1, 87, 83.4], ["ring", 186.4, 7.1, 87, 83.4]]}, {"k": "own", "marks": [["ring", 94.1, 7.1, 87, 83.4], ["ring", 186.4, 7.1, 87, 83.4]]}, {"k": "own", "marks": [["ring", 90, 4, 185, 92, "r"]]}]}
  },
  "youdo-7": {
   "goal": "We find: the day tomorrow.",

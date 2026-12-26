@@ -140,7 +140,7 @@
     if (pm) { const r = pm.closest('.cp-r'), p = plan().find(x => x.name === r.dataset.p); setPart(r.dataset.p, { min: Math.max(1, Math.min(60, p.min + +pm.dataset.d)) }); openPlan(); drawTimer(partNow()); return; }
     const b = e.target.closest('[data-cp]'); if (!b) return;
     if (b.dataset.cp === 'reset') { st = get(); const all = st.plan || {}; delete all[grade]; put({ plan: all }); st = get(); openPlan(); }
-    else if (b.dataset.cp === 'clock') { clock = { day: today(), all: 0, parts: {}, paused: false }; saveClock(); }
+    else if (b.dataset.cp === 'clock') restartClock();
     else if (b.dataset.cp === 'done') planBox.hidden = true;
     drawTimer(partNow());
   }
@@ -196,7 +196,8 @@
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && planBox && !planBox.hidden) { planBox.hidden = true; e.stopPropagation(); } else if (e.key === 'Escape' && pop && !pop.hidden) { openPop(false); e.stopPropagation(); } }, true);
     C.ready = true;
   })();
-  Object.assign(C, { foldBar, setThin, plan, clock: () => clock, openPlan, openPop, frame });
+  const restartClock = () => { clock = { day: today(), all: 0, parts: {}, paused: false }; saveClock(); drawTimer(partNow()); };
+  Object.assign(C, { restartClock, foldBar, setThin, plan, clock: () => clock, openPlan, openPop, frame });
 })();
 
 /* The one-top-bar lesson screen (Tim, 19 Dec: design review 44, "Option A, One strong top bar", picture
@@ -241,7 +242,9 @@
   }
   function kicker() {
     const w = window.AwsajSeq && window.AwsajSeq.where ? window.AwsajSeq.where() : null;
-    const g = (w && w.grade) || L.gradeName || (L.grade ? 'Grade ' + String(L.grade).replace(/^G/i, '') : '');
+    // opened from a class's calendar (?cg=G5): that class's grade, as on the title slide (seqbar.js)
+    const cg = (/[?&]cg=(PK|K|G[1-5])(?:&|$)/i.exec(location.search) || [])[1], cgn = cg ? ({ PK: 'PK4', K: 'Kindergarten' }[cg.toUpperCase()] || 'Grade ' + cg.slice(1)) : '';
+    const g = (w && w.grade) || cgn || L.gradeName || (L.grade ? 'Grade ' + String(L.grade).replace(/^G/i, '') : '');
     // re-audit 20 Dec (R01): "Week 15 · lesson 38 of 40" from the school calendar (seqbar.js where().cal, home/when.js);
     // a lesson that is not on the calendar: its place in its unit
     if (w && w.cal && w.di) return [w.week || g, 'lesson ' + w.di + ' of ' + w.dn].filter(Boolean).join(' · ');

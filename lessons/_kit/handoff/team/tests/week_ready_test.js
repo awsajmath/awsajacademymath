@@ -25,7 +25,7 @@ const jobs = {
     const { c, p } = await home([T3, FAL]); const on = () => p.$$eval('.wkr [data-p][aria-checked=true]', a => a.map(x => x.dataset.p).join());
     ok('two tabs, the first open', await p.locator('.wkr [role=tab]').count() === 2 && await p.getAttribute('.wkr [data-i="0"]', 'aria-selected') === 'true');
     ok('week and dates', /Week 17 · Sun 17 to Thu 21 Jan/.test(await p.innerText('.wkr-h')), await p.innerText('.wkr-h'));
-    ok('5 lessons ticked', await p.locator('.wkr [data-l][aria-checked=true]').count() === 5);
+    ok('4 lessons ticked (Mon 18 Jan has none on the calendar)', await p.locator('.wkr [data-l][aria-checked=true]').count() === 4);
     ok('starting ticks', await on() === 'warmup,sheet,exit,homework,fluency,wording,group,keys,materials', await on());
     ok('the name Tim asked for', await p.locator('.wkr >> text=Small group instruction pages').count() === 1);
     await p.click('.wkr [data-p=extra]'); await p.selectOption('.wkr [data-m=nf]', '3'); await p.click('.wkr [data-i="1"]');

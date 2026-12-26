@@ -395,7 +395,7 @@
    "A kite is one answer."
   ],
   "answer": "A kite is one answer. Check: 4 straight sides, not all square corners.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M129.09 14L238.18 123.09L129.09 286.73L20 123.09z", "r"], ["path", "M401.82 68.55L510.91 68.55L620 232.18L292.73 232.18z", "b"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["dot", 129.09, 14.0, "r"], ["dot", 238.18, 123.09, "r"], ["dot", 129.09, 286.73, "r"], ["dot", 20.0, 123.09, "r"]]}, {"k": "own", "marks": [["path", "M129.09 14L238.18 123.09L129.09 286.73L20 123.09z", "r"]]}, {"k": "own", "marks": [["path", "M129.09 14L238.18 123.09L129.09 286.73L20 123.09z", "r"]]}, {"k": "own", "marks": [["path", "M129.09 14L238.18 123.09L129.09 286.73L20 123.09z", "r"], ["path", "M401.82 68.55L510.91 68.55L620 232.18L292.73 232.18z", "b"]]}]}
  },
  "warm-0": {
   "goal": "We find: 10 − 3 = ?",

@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "A triangle has 3 sides. A hexagon has 6 sides.",
-   "ask": "How many sides does your first shape have?",
-   "look_for": {
-    "right": "Draw a triangle and a hexagon. 3 and 6 sides, or 4 and 5 sides.",
-    "mistake": "Draws one shape with 9 sides."
-   }
-  },
-  {
-   "n": 26,
    "say": "Count the sides to name the shape.",
    "ask": "What is the name of the shape?",
    "look_for": {
     "right": "hexagon",
     "mistake": "Writes pentagon: misses one side when counting."
+   }
+  },
+  {
+   "n": 26,
+   "say": "A triangle has 3 sides. A hexagon has 6 sides.",
+   "ask": "How many sides does your first shape have?",
+   "look_for": {
+    "right": "Draw a triangle and a hexagon. 3 and 6 sides, or 4 and 5 sides.",
+    "mistake": "Draws one shape with 9 sides."
    }
   }
  ]

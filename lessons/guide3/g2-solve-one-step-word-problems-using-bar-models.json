@@ -237,20 +237,20 @@
   },
   {
    "n": 27,
-   "say": "Draw 2 bars. The bar for Omar is longer.",
-   "ask": "Which bar is longer?",
-   "look_for": {
-    "right": "Omar 40. 40 − 25 = 15 more · Omar 52. 52 − 25 = 27 more · Omar 30. 30 − 25 = 5 more. Any number more than 25 works. Check: 25 + the difference.",
-    "mistake": "Adds 40 + 25 to find how many more."
-   }
-  },
-  {
-   "n": 28,
    "say": "61 is the whole and 25 is a part.",
    "ask": "How many apples were there at first?",
    "look_for": {
     "right": "? + 25 = 61 · ? = 36",
     "mistake": "Writes 86: adds 61 + 25, but 61 is the whole."
+   }
+  },
+  {
+   "n": 28,
+   "say": "Draw 2 bars. The bar for Omar is longer.",
+   "ask": "Which bar is longer?",
+   "look_for": {
+    "right": "Omar 40. 40 − 25 = 15 more · Omar 52. 52 − 25 = 27 more · Omar 30. 30 − 25 = 5 more. Any number more than 25 works. Check: 25 + the difference.",
+    "mistake": "Adds 40 + 25 to find how many more."
    }
   }
  ]

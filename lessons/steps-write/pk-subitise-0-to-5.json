@@ -447,6 +447,6 @@
    "My friend sees 4 without counting."
   ],
   "answer": "My friend sees 4 without counting. For zero dots, show the empty box.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M242 73a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M346 73a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M242 177a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M346 177a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own", "marks": [["paint", "M242 73a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M346 73a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M242 177a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M346 177a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"]]}, {"k": "own", "marks": [["paint", "M242 73a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M346 73a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M242 177a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M346 177a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"]]}, {"k": "own", "marks": [["paint", "M242 73a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M346 73a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M242 177a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M346 177a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"]]}]}
  }
 }

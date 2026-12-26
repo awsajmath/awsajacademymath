@@ -337,7 +337,8 @@ def apply(slug, D, L, out, redo=None):
             if q is None: raise ValueError(f'{k}: the ★★★ to swap is gone (slide {d["slide"]})')
             i = where[q]; num = int(re.search(r'badge pb">(\d+)', ss[i])[1])
         else:
-            q = f'youdo-{top + 1}'; i = max(where[x] for x in mine) + 1; num = max(int(re.search(r'badge pb">(\d+)', ss[where[x]])[1]) for x in mine) + 1
+            q = f'youdo-{top + 1}'; all_ = [x for x in where if XN.bar(ss[where[x]]) == part]   # an old exit problem (exit-1) can be the last one there
+            i = max(where[x] for x in all_) + 1; num = max(int(re.search(r'badge pb">(\d+)', ss[where[x]])[1]) for x in all_) + 1
         near = [gp[x]['html'] for x in sorted(mine, key=lambda x: where[x], reverse=True)] + [v['html'] for x, v in gp.items() if x.startswith('youdo') and x not in mine]
         tl = tools.best(d, grade, near); mat = materials(mats, d); d = dict(d, _guide=guide(d, q, grade, mat, tl, words)); p, svg, marks = item(slug, k, d, grade)
         small = re.search(r'<small[^>]*>(.*?)</small>', ss[where[mine[0]]]); T = H.unescape(small[1]) if small else L['title']

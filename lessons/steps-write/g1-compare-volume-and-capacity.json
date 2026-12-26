@@ -336,7 +336,7 @@
    "B > A and C < A."
   ],
   "answer": "B > A and C < A. B is more than half full. C is less than half full.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["fill", 260, 38.5, 120, 161.5, "b"], ["line", 262, 38.5, 378, 38.5, "b"], ["fill", 450, 162.0, 120, 38.0, "b"], ["line", 452, 162.0, 568, 162.0, "b"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["line", 70.1, 104.7, 190.8, 104.7, "o"]]}, {"k": "own", "marks": [["fill", 260, 38.5, 120, 161.5, "b"], ["line", 262, 38.5, 378, 38.5, "b"]]}, {"k": "own", "marks": [["fill", 260, 38.5, 120, 161.5, "b"], ["line", 262, 38.5, 378, 38.5, "b"], ["fill", 450, 162.0, 120, 38.0, "b"], ["line", 452, 162.0, 568, 162.0, "b"]]}, {"k": "own", "marks": [["fill", 260, 38.5, 120, 161.5, "b"], ["line", 262, 38.5, 378, 38.5, "b"], ["fill", 450, 162.0, 120, 38.0, "b"], ["line", 452, 162.0, 568, 162.0, "b"]]}]}
  },
  "youdo-7": {
   "goal": "We decide: is each sentence true or false?",
@@ -499,6 +499,6 @@
    "and less than the bucket."
   ],
   "answer": "The bottle holds more than the cup and less than the bucket. A jug, a bowl or a pot also works.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M230 236V144Q230 120 249 114V96h26V114Q294 120 294 144V236z", "b"], ["paint", "M245 82h34v14h-34z", "r"], ["t", 262, 258, "bottle", "k", 26]]}, {"k": "eq", "rows": ["The bottle holds more than the cup and less than the bucket."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["paint", "M230 236V144Q230 120 249 114V96h26V114Q294 120 294 144V236z", "b"], ["paint", "M245 82h34v14h-34z", "r"], ["t", 262, 258, "bottle", "k", 26]]}, {"k": "own", "marks": [["paint", "M230 236V144Q230 120 249 114V96h26V114Q294 120 294 144V236z", "b"], ["paint", "M245 82h34v14h-34z", "r"], ["t", 262, 258, "bottle", "k", 26], ["ring", 401.2, 1.8, 216.6, 234.4]]}, [{"k": "own", "marks": [["paint", "M230 236V144Q230 120 249 114V96h26V114Q294 120 294 144V236z", "b"], ["paint", "M245 82h34v14h-34z", "r"], ["t", 262, 258, "bottle", "k", 26]]}, {"k": "eq", "rows": ["The bottle holds more than the cup and less than the bucket."]}]]}
  }
 }
