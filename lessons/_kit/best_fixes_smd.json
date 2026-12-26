@@ -28215,6 +28215,44 @@
    ],
    "pre": "t;: 8}]\"></div><h5>Teacher words</h5><p>“8 × 8 counts the empty corner too.”</p></details>",
    "post": "</div><div class=\"gq\"><div class=\"gqh\">3 · ★★★</div><div class=\"gtools\" data-tools=\"[{&quo"
+  },
+  {
+   "q": "older-26dec exit-1",
+   "items": [
+    {
+     "old": {
+      "k": "multchart",
+      "col": 8,
+      "hit": [
+       6,
+       8
+      ]
+     },
+     "new": null,
+     "why": "The chart shows 48 and 12, but it cannot show 48 − 12 = 36."
+    }
+   ],
+   "pre": "l\" data-best=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 8, &quot;rows&quot;: 6}]\"></div><h5>Teacher words</h5><p>“The whole rectangle take away the missing part is the shape.”</p></details>",
+   "post": "</div>"
+  },
+  {
+   "q": "older-26dec exit-1",
+   "items": [
+    {
+     "old": {
+      "k": "multchart",
+      "col": 8,
+      "hit": [
+       6,
+       8
+      ]
+     },
+     "new": null,
+     "why": "The chart shows 48 and 12, but it cannot show 48 − 12 = 36."
+    }
+   ],
+   "pre": "l\" data-best=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 8, &quot;rows&quot;: 6}]\"></div><h5>Teacher words</h5><p>“The whole rectangle take away the missing part is the shape.”</p></details>",
+   "post": ""
   }
  ],
  "g4-calculate-with-timetables": [
@@ -34059,6 +34097,38 @@
    ],
    "pre": "5}]\"></div><h5>Teacher words</h5><p>“Smaller than a square corner is acute.”</p></details>",
    "post": ""
+  },
+  {
+   "q": "older-26dec youdo-5",
+   "items": [
+    {
+     "old": {
+      "k": "decimalgrid",
+      "grid": 10,
+      "shaded": 5
+     },
+     "new": null,
+     "why": "3 lines: 3.4 × 100, 9 ÷ 100 and 0.5 × 1,000. The grid shows tenths and hundredths of a whole. It can show 9 ÷ 100 = 0.09, not 340 or 500."
+    }
+   ],
+   "pre": "t;, &quot;digits&quot;: &quot;3.4&quot;, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;, &quot;t&quot;]}]\"></div><h5>Teacher words</h5><p>“Count the places for each one.”</p></details>",
+   "post": ""
+  },
+  {
+   "q": "older-26dec youdo-5",
+   "items": [
+    {
+     "old": {
+      "k": "decimalgrid",
+      "grid": 10,
+      "shaded": 5
+     },
+     "new": null,
+     "why": "3 lines: 3.4 × 100, 9 ÷ 100 and 0.5 × 1,000. The grid shows tenths and hundredths of a whole. It can show 9 ÷ 100 = 0.09, not 340 or 500."
+    }
+   ],
+   "pre": "t;, &quot;digits&quot;: &quot;3.4&quot;, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;, &quot;t&quot;]}]\"></div><h5>Teacher words</h5><p>“Count the places for each one.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">5 · ★★★</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvslide&quot;, &quot;n&quot;: &quot;5.2&quo"
   }
  ],
  "g4-number-line-to-1000000": [
@@ -38593,6 +38663,40 @@
    ],
    "pre": "{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;pentagon&quot;]}]\"></div>",
    "post": "<h4>Introduce</h4><p>In this problem we choose and explain.</p><h4>Teaching point</h4><p>A"
+  },
+  {
+   "q": "older-26dec youdo-3",
+   "items": [
+    {
+     "old": {
+      "k": "pvslide",
+      "n": 1440,
+      "op": "÷",
+      "by": 10
+     },
+     "new": null,
+     "why": "It shows 1,440 ÷ 10 only. It cannot show 10 − 2 = 8 triangles or 8 × 180."
+    }
+   ],
+   "pre": "ls></div><div class=\"gq\"><div class=\"gqh\">2 · ★★</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;x&quot;, &quot;a&quot;: 180, &quot;b&quot;: 8}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem there are 3 steps.</p><h4>Teaching point</h4><p>10 − 2 = 8 triangles; 8 × 180 = 1,440; 1,440 ÷ 10 = 144°.</p><h4>"
+  },
+  {
+   "q": "older-26dec youdo-3",
+   "items": [
+    {
+     "old": {
+      "k": "pvslide",
+      "n": 1440,
+      "op": "÷",
+      "by": 10
+     },
+     "new": null,
+     "why": "It shows 1,440 ÷ 10 only. It cannot show 10 − 2 = 8 triangles or 8 × 180."
+    }
+   ],
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;x&quot;, &quot;a&quot;: 180, &quot;b&quot;: 8}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem there are 3 steps.</p><h4>Teaching point</h4><p>10 − 2 = 8 triangles; 8 × 180 = 1,440; 1,440 ÷ 10 = 144°.</p><h4>"
   }
  ],
  "g5-angles-in-quadrilaterals": [
@@ -40891,6 +40995,23 @@
     }
    ],
    "pre": "&quot;]}]\"></div><h5>Teacher words</h5><p>“Each fold makes matching halves.”</p></details>",
+   "post": ""
+  },
+  {
+   "q": "older-26dec wedo-1",
+   "items": [
+    {
+     "old": {
+      "k": "array",
+      "rows": 2,
+      "cols": 7,
+      "showTotal": true
+     },
+     "new": null,
+     "why": "2,100 is too big for an array, so 2,100 ÷ 2 and 1,050 ÷ 7 cannot be shown. It only shows 10 × 4 = 40."
+    }
+   ],
+   "pre": ";k&quot;: &quot;array&quot;, &quot;rows&quot;: 2, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}]\"></div><h5>Teacher words</h5><p>“A factor pair multiplies to 14. 10 and 4 add to 14.”</p></details>",
    "post": ""
   }
  ],
@@ -43987,6 +44108,52 @@
    ],
    "pre": "h5>Teacher words</h5><p>“Each row has 1 + 2, so the parentheses hold 1 + 2.”</p></details>",
    "post": ""
+  },
+  {
+   "q": "older-26dec youdo-0",
+   "items": [
+    {
+     "old": {
+      "k": "multchart",
+      "col": 5,
+      "hit": [
+       3,
+       5
+      ]
+     },
+     "new": {
+      "k": "expression",
+      "expr": "4 + 3 × 5",
+      "steps": true
+     },
+     "why": "The chart shows 3 × 5 = 15 but cannot show 4 + 15 = 19."
+    }
+   ],
+   "pre": "=\"visual\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 5, &quot;showTotal&quot;: true}]\"></div><h5>Teacher words</h5><p>“Build the × part first.”</p></details>",
+   "post": ""
+  },
+  {
+   "q": "older-26dec youdo-0",
+   "items": [
+    {
+     "old": {
+      "k": "multchart",
+      "col": 5,
+      "hit": [
+       3,
+       5
+      ]
+     },
+     "new": {
+      "k": "expression",
+      "expr": "4 + 3 × 5",
+      "steps": true
+     },
+     "why": "The chart shows 3 × 5 = 15 but cannot show 4 + 15 = 19."
+    }
+   ],
+   "pre": "=\"visual\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 5, &quot;showTotal&quot;: true}]\"></div><h5>Teacher words</h5><p>“Build the × part first.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">2 · ★★</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;part"
   }
  ],
  "g5-percentage-of-an-amount-multi-step": [
@@ -47495,6 +47662,38 @@
    ],
    "pre": "t;whole&quot;: 24, &quot;parts&quot;: [5, &quot;?&quot;], &quot;answer&quot;: 19}]\"></div>",
    "post": "<h4>Introduce</h4><p>In this problem we substitute 2 letters.</p><h4>Teaching point</h4><p"
+  },
+  {
+   "q": "older-26dec ido-2",
+   "items": [
+    {
+     "old": {
+      "k": "multchart",
+      "col": 4,
+      "upTo": 12
+     },
+     "new": null,
+     "why": "The chart can show 3 × 5 and 4 × 6, but not 15 + 24 = 39."
+    }
+   ],
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 4, &quot;upTo&quot;: 12}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we substitute 2 letters.</p><h4>Teaching point</h4><p>Replace t with 5 and g with 6: 3 × 5 + 4 × 6. Multiply both"
+  },
+  {
+   "q": "older-26dec youdo-9",
+   "items": [
+    {
+     "old": {
+      "k": "multchart",
+      "col": 2,
+      "upTo": 12
+     },
+     "new": null,
+     "why": "The chart can show 4 × 3 and 2 × 9, but not 12 + 18 = 30."
+    }
+   ],
+   "pre": "d each red cube for 9 counters.</li><li>12 + 18 = 30.</li></ol><h5>Visual</h5><ol><li>Draw 4 bars of 3 and 2 bars of 9.</li></ol><h5>Teacher words</h5><p>“Each letter has its own value.”</p></details>",
+   "post": ""
   }
  ],
  "g5-the-first-quadrant": [
@@ -73010,6 +73209,27 @@
    ],
    "pre": ": 4}]\"></div><h5>Teacher words</h5><p>“Compare the values, not the numbers.”</p></details>",
    "post": ""
+  },
+  {
+   "q": "older-26dec ido-0",
+   "items": [
+    {
+     "old": {
+      "k": "array",
+      "rows": 2,
+      "cols": 9,
+      "showTotal": true
+     },
+     "new": {
+      "k": "expression",
+      "expr": "2 × [3 + (10 − 4)]",
+      "steps": true
+     },
+     "why": "It shows 2 × 9 only. It cannot show 10 − 4 = 6; every set-up tried gave no plan or only 2 × 9."
+    }
+   ],
+   "pre": "ual\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 2, &quot;cols&quot;: 9, &quot;showTotal&quot;: true}]\"></div><h5>Teacher words</h5><p>“Open the inside layer first.”</p></details>",
+   "post": ""
   }
  ],
  "g5-fraction-of-an-amount": [
@@ -76873,6 +77093,53 @@
    ],
    "pre": "quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 1}]\"></div>",
    "post": "<h4>Introduce</h4><p>In this problem we check Laith.</p><h4>Teaching point</h4><p>1 : 2 ha"
+  },
+  {
+   "q": "older-26dec warm-2",
+   "items": [
+    {
+     "old": {
+      "k": "pvchart",
+      "cols": [
+       "Th",
+       "H",
+       "T",
+       "O"
+      ],
+      "digits": 3605
+     },
+     "new": {
+      "k": "shapes3d",
+      "shape": "cube",
+      "show": [
+       "edges"
+      ]
+     },
+     "why": "The problem asks how many edges a cube has. The place value chart shows 3,605, which belongs to another problem."
+    },
+    {
+     "old": {
+      "k": "column",
+      "op": "+",
+      "a": "3,605",
+      "b": "2,798"
+     },
+     "new": null,
+     "why": "belongs to another problem"
+    },
+    {
+     "old": {
+      "k": "base10",
+      "a": 3605,
+      "b": 2798,
+      "op": "+"
+     },
+     "new": null,
+     "why": "belongs to another problem"
+    }
+   ],
+   "pre": "3,605&quot;, &quot;b&quot;: &quot;2,798&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 3605}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this box we add 3,605 + 2,798.</p><h4>Teaching point</h4><p>10 in a place makes 1 of the next place.</p><h4>How to do it</h4><"
   }
  ],
  "g5-short-division": [
@@ -77194,6 +77461,126 @@
    ],
    "pre": ": [4, 4]}]\"></div><h5>Teacher words</h5><p>“Same on both sides is a double.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
+  }
+ ],
+ "g4-convert-units-of-time": [
+  {
+   "q": "older-26dec wedo-3",
+   "items": [
+    {
+     "old": {
+      "k": "clock",
+      "time": "8:00",
+      "to": "9:00"
+     },
+     "new": null,
+     "why": "A clock face cannot show 2 weeks = 14 days, and it has no plan for 2 days = 48 hours."
+    }
+   ],
+   "pre": "ta-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;d-h&quot;, &quot;rows&quot;: [1, 2]}]\"></div><h5>Teacher words</h5><p>“Check each fact with a clock or a calendar.”</p></details>",
+   "post": ""
+  }
+ ],
+ "g4-count-through-zero-in-multiples": [
+  {
+   "q": "older-26dec youdo-7",
+   "items": [
+    {
+     "old": {
+      "k": "partwhole",
+      "whole": 5,
+      "parts": [
+       2,
+       "?"
+      ],
+      "answer": 3
+     },
+     "new": null,
+     "why": "Counters show 5 = 2 + 3, but not −3 and −8."
+    }
+   ],
+   "pre": "quot;to&quot;: 5, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [], &quot;jumps&quot;: [[2, 0, &quot;2&quot;], [0, -3, &quot;3&quot;], [-3, -8, &quot;5&quot;]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we explain Jassim's split.</p><h4>Teaching point</h4><p>2 is the distance to 0, so 5 = 2 + 3 lands on 0 first, th"
+  }
+ ],
+ "g5-add-or-multiply": [
+  {
+   "q": "older-26dec wedo-3",
+   "items": [
+    {
+     "old": {
+      "k": "pvslide",
+      "n": 10,
+      "op": "×",
+      "by": 10
+     },
+     "new": null,
+     "why": "It shows 10 × 10 only. It cannot show \"90 more\" or \"10 more\", so 2 of the 4 statements are never tested."
+    }
+   ],
+   "pre": "el&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 10, &quot;each&quot;: 10, &quot;total&quot;: 100}]\"></div><h5>Teacher words</h5><p>“Test each card with a calculation.”</p></details>",
+   "post": ""
+  }
+ ],
+ "g5-long-division-with-remainders": [
+  {
+   "q": "older-26dec youdo-4",
+   "items": [
+    {
+     "old": {
+      "k": "pvchart",
+      "digits": "404",
+      "cols": [
+       "H",
+       "T",
+       "O"
+      ]
+     },
+     "new": null,
+     "why": "404 ÷ 12: the chart has no plan for a 2-digit divisor, so it cannot reach 33 r 8 or 34 tables."
+    }
+   ],
+   "pre": "quot;, &quot;a&quot;: 404, &quot;b&quot;: 12, &quot;mode&quot;: &quot;steps&quot;}]\"></div><h5>Teacher words</h5><p>“How many groups of 12 fit in 404? What is left must be less than 12.”</p></details>",
+   "post": ""
+  },
+  {
+   "q": "older-26dec youdo-4",
+   "items": [
+    {
+     "old": {
+      "k": "pvchart",
+      "digits": "404",
+      "cols": [
+       "H",
+       "T",
+       "O"
+      ]
+     },
+     "new": null,
+     "why": "404 ÷ 12: the chart has no plan for a 2-digit divisor, so it cannot reach 33 r 8 or 34 tables."
+    }
+   ],
+   "pre": "quot;, &quot;a&quot;: 404, &quot;b&quot;: 12, &quot;mode&quot;: &quot;steps&quot;}]\"></div><h5>Teacher words</h5><p>“How many groups of 12 fit in 404? What is left must be less than 12.”</p></details>",
+   "post": "</div><div class=\"gq\"><div class=\"gqh\">6 · ★★</div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00f7&q"
+  }
+ ],
+ "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number": [
+  {
+   "q": "older-26dec youdo-5",
+   "items": [
+    {
+     "old": {
+      "k": "areamodel",
+      "a": 230,
+      "b": 17,
+      "split": "place"
+     },
+     "new": null,
+     "why": "Shows 230 × 17 = 3,910 but cannot show 3,910 − 1,250."
+    }
+   ],
+   "pre": "partwhole&quot;, &quot;whole&quot;: 3910, &quot;parts&quot;: [1250, &quot;?&quot;], &quot;answer&quot;: 2660}]\"></div><h5>Teacher words</h5><p>“All spaces, then take away the full ones.”</p></details>",
+   "post": ""
   }
  ]
 }

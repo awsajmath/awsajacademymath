@@ -311,9 +311,10 @@
     A.setView(v === 'pdf' ? 'sheet' : 'slides');
     setTimeout(syncView, 300); syncView();
   }
-  // Both: the slide at the left, the student sheet at the right (its pages scroll), the Guide a narrow Teach it strip
+  // Both: the slide at the left, the student sheet at the right (its pages scroll), the Guide a narrow Teach it strip; an open
+  // tool needs more room than the strip (26 Dec: its picture was 70 px wide and its buttons were cut off)
   function bothSizes() {
-    const deck = Math.max(200, Math.min(260, Math.round(innerWidth * 0.153))), free = innerWidth - RAILW - deck;
+    const tool = root.classList.contains('ap-toolon'), deck = tool ? Math.max(340, Math.min(520, Math.round(innerWidth * 0.29))) : Math.max(200, Math.min(260, Math.round(innerWidth * 0.153))), free = innerWidth - RAILW - deck;
     return { deck, sheet: Math.round(free * 0.42) };
   }
   function setBoth(on) {
@@ -333,6 +334,7 @@
     }
     syncView();
   }
+  { let was = false; new MutationObserver(() => { const now = root.classList.contains('ap-toolon'); if (now !== was) { was = now; if (both) setBoth(true); } }).observe(root, { attributes: true, attributeFilter: ['class'] }); }
   function addFullGuide() {
     const g = $('#guideBody'); if (!g || $('#lyFullG')) return;
     const b = el('button', 'ly-fullg', `${icon('book-open')}<span>Open the full Guide</span>`); b.type = 'button'; b.id = 'lyFullG';

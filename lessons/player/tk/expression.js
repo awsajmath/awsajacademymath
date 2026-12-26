@@ -90,7 +90,7 @@
       if (/^draw (?:brackets|parentheses)/i.test(String((P && P.text) || '').trim())) return null;      // the brackets are the answer: this line has none yet
       const D = s0.sol.did, ans = D.length ? D[D.length - 1].v : s0.sol.lines[0][0].v, hasBr = s0.T.some(x => x.t === '('), mixed = D.some(d => !d.inBr && (d.op === '×' || d.op === '÷')) && D.some(d => d.op === '+' || d.op === '−');
       const addLeft = i => s0.sol.lines[i].some(x => x.t === 'o' && (x.v === '+' || x.v === '−'));
-      const lead = (d, i) => d.inBr ? 'Parentheses first' : (d.op === '×' || d.op === '÷') && addLeft(i) ? (d.op === '×' ? 'Multiply before you add or subtract' : 'Divide before you add or subtract') : d.op === '+' ? 'Now add' : d.op === '−' ? 'Now subtract' : d.op === '×' ? 'Now multiply' : 'Now divide';
+      const sq = /\[/.test(String((ctx.loaded || {}).expr || '')), lead = (d, i) => d.inBr ? (sq && i && D[i - 1].inBr ? 'Brackets next' : 'Parentheses first') : (d.op === '×' || d.op === '÷') && addLeft(i) ? (d.op === '×' ? 'Multiply before you add or subtract' : 'Divide before you add or subtract') : d.op === '+' ? 'Now add' : d.op === '−' ? 'Now subtract' : d.op === '×' ? 'Now multiply' : 'Now divide';
       const steps = [{ say: hasBr ? 'Look for parentheses. Do the inside ones first.' : mixed ? 'No parentheses. Multiply and divide first, left to right.' : 'Work left to right.', run: S => { S.lit = 0; }, anim: c => def.line(c, 0) }];
       D.forEach((d, i) => {
         const last = i === D.length - 1, eqs = `${fmt(d.a)} ${d.op} ${fmt(d.b)} = ${last ? SP('a', fmt(d.v)) : SP('o', fmt(d.v))}`;

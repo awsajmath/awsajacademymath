@@ -99,7 +99,7 @@
     },
     steps(ctx) { const p = def.demo(ctx, {}); return p ? p.steps.map(x => ({ say: x.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(), run: x.run })) : []; },
     demo(ctx, P) {
-      const s0 = JSON.parse(ctx.start || 'null'); if (!s0 || !s0.dg.length) return null;
+      const s0 = JSON.parse(ctx.start || 'null'); if (!s0 || !s0.dg.length || +(ctx.loaded || {}).by === 1) return null;      // (× 1 and ÷ 1: no digit moves)
       // "380 ÷ 10²", "5.82 × 10³": the power of 10 in the words is not the one on this chart
       { const x = String((P && P.text) || '').replace(/,/g, ''), n = String(s0.nTxt).replace(/,/g, ''), E = { '¹': 1, '²': 2, '³': 3, 1: 1, 2: 2, 3: 3 }, m = x.match(new RegExp(`(?<![\\d.])${n.replace('.', '\\.')} [${s0.op}] 10\\^?([¹²³123])(?!\\d)`)); if (m && E[m[1]] !== s0.k && !new RegExp(`${s0.op} ${s0.by}(?!\\d)`).test(x)) return null; }
       const L0 = layout(s0.dg, 0), L1 = layout(s0.dg, s0.tgt), res = L1.txt, k = s0.k, mul = s0.op === '×', dir = mul ? 'left' : 'right';

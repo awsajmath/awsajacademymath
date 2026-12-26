@@ -357,9 +357,10 @@
     // a tall picture (long division, times a 2-digit number): in a side panel its step card stands beside it, so it keeps the room's height
     // a short window (a tablet, a small laptop: the panel is under 500 px high): smaller words and buttons, or the step card beside the
     // picture when the panel is wide, so the picture keeps its room and never lies over the words (23 Dec)
-    const rh = ctx.root.clientHeight / zr, low = (ctx.mode === 'show' || !!ctx.tr) && !!ctx.dplan && !ctx.allOn && rw > 0 && rw < 860 && rh > 0 && rh < 500; ctx.root.classList.toggle('wy-low', low);
-    ctx.root.classList.toggle('wy-dmside', !!(def.dmBeside && (ctx.mode === 'show' || ctx.tr) && ctx.dplan && rw >= 600 && rw < 860 && def.dmBeside(ctx)) || low && !ctx.tr && rw >= 540 && rh < 440);
-    eqFit(ctx); wordsFit(ctx);
+    const all = !!ctx.allOn && ctx.mode === 'show' && !ctx.tr && !!ctx.dplan; ctx.root.classList.toggle('wy-all', all);
+    const rh = ctx.root.clientHeight / zr, low = (ctx.mode === 'show' || !!ctx.tr) && !!ctx.dplan && !all && rw > 0 && rw < 860 && rh > 0 && rh < 500; ctx.root.classList.toggle('wy-low', low);
+    ctx.root.classList.toggle('wy-dmside', !all && !!(def.dmBeside && (ctx.mode === 'show' || ctx.tr) && ctx.dplan && rw >= 600 && rw < 860 && def.dmBeside(ctx)) || low && !ctx.tr && rw >= 540 && rh < 440);
+    eqFit(ctx); wordsFit(ctx); allFit(ctx, all);
     if (!v.say.hidden || ctx.root.classList.contains('wy-sayon')) sayPlace(ctx);
     if (aw <= 0) return;
     if (ctx.v.bar.clientWidth !== ctx._bw) { ctx._bw = ctx.v.bar.clientWidth; barRow(ctx); }
@@ -375,11 +376,16 @@
     const wMin = ctx.minFs > 0 ? Math.min(aw, ctx.W * txtPx(ctx) / ctx.minFs) : 0;
     // a little under (up to 15%) still fits the room: text a touch smaller beats a scrolling picture. With A+ on, the
     // picture always keeps to its room (no scroll at A+ x2, tool audit item 18): its room grew instead
-    if (w < wMin * (def.fitAt || 0.85) && (ctx.z || 1) <= 1 && !low) w = wMin;
+    if (w < wMin * (def.fitAt || 0.85) && (ctx.z || 1) <= 1 && !low && !all) w = wMin;
     const want = Math.ceil((wMin ? Math.min(aw, wMin * 1.2) : Math.min(aw, w)) * ctx.H / ctx.W + headH);
     v.pic.style.width = Math.floor(w) + 'px'; v.pic.style.height = Math.floor(w * ctx.H / ctx.W + headH) + 'px';
     ctx.root.classList.toggle('wy-tall', w * ctx.H / ctx.W > ah + 2);
     ctx.wantPic = want;
+    // All steps under the picture: the lowest labels of some pictures hang under it (0 and 1 on the fraction lines), so the list starts lower
+    if (all && !ctx.root.classList.contains('wy-allside')) {
+      const end = v.pic.getBoundingClientRect().bottom, low2 = [...v.pic.querySelectorAll('svg text')].reduce((a, t) => Math.max(a, t.getBoundingClientRect().bottom), 0), hang = Math.round(clamp(low2 - end - 12, 0, 40));
+      if (Math.abs(hang - (ctx._hang || 0)) > 3) { ctx._hang = hang; v.host.style.marginBottom = hang ? hang + 'px' : ''; ctx._all = ''; allFit(ctx, true); }
+    } else if (ctx._hang && !all) { ctx._hang = 0; v.host.style.marginBottom = ''; }
     // the A+ band hears it: it takes the height its tool needs to be read without scrolling
     const p = ctx.win || ctx.root, wh = wantH(ctx);
     if (p && p.isConnected && (ctx._wh == null || Math.abs(wh - ctx._wh) > 4)) { ctx._wh = wh; p.dispatchEvent(new CustomEvent('wy-want', { bubbles: true })); }
@@ -958,13 +964,15 @@
     if (P.length > 1 && P.length <= 8 && P.every(Boolean) && P.every(p => W.replace(/\s/g, '').includes((p[1] + p[3]).replace(/\s/g, '')))) return P.map(p => ({ x: p[1] + ' ' + p[3], t: p[1] + ' ' + p[3], n: [parseNum(p[1]), parseNum(p[3])], v: [], sg: p[2], a: p[1] + ' ' + p[2] + ' ' + p[3], lead: 'Write <, > or =.' }));
     return null;
   }
-  const planText = p => { const d = document.createElement('div'); let e = ''; try { e = p.eq ? p.eq(true) || '' : ''; } catch (x) { /* */ } d.innerHTML = p.steps.map(x => '<p>' + x.say + ' </p>').join('') + '<p>' + e + '</p>'; d.querySelectorAll('.fr, .frac, .sfrac').forEach(f => { const c = [...f.children].map(x => x.textContent.trim()).filter(Boolean); if (c.length >= 2) f.textContent = ' ' + c[0] + '/' + c[c.length - 1] + ' '; }); d.querySelectorAll('span, b').forEach(x => x.after(' ')); return d.textContent.replace(/\s+/g, ' '); };
+  const planText = p => { const d = document.createElement('div'); let e = ''; try { e = p.eq ? p.eq(true) || '' : ''; } catch (x) { /* */ } d.innerHTML = p.steps.map(x => '<p>' + x.say + ' </p>').join('') + '<p>' + e + '</p>'; d.querySelectorAll('br').forEach(x => x.replaceWith(' ')); d.querySelectorAll('.fr, .frac, .sfrac').forEach(f => { const c = [...f.children].map(x => x.textContent.trim()).filter(Boolean); if (c.length >= 2) f.textContent = ' ' + c[0] + '/' + c[c.length - 1] + ' '; }); d.querySelectorAll('span, b').forEach(x => x.after(' ')); return d.textContent.replace(/\s+/g, ' '); };
   // the plan shows the part's own sum ("8 + 5", or the same numbers the other way round), not another sum with the same answer
   const planShows = (p, o) => {
     if (/[/?]/.test(o.x) || !new RegExp('^' + PX + '$').test(o.x)) return true;
     const t = planText(p).replace(/ (?:shared by|shared between) /g, ' ÷ ').replace(/ groups? of /g, ' × '), key = x => (x.match(/[+−×÷]/g) || []).sort().join('') + numsIn(x).sort((a, b) => a - b).join('|'), tight = x => x.replace(/[\s,]/g, '');
     return tight(t).includes(tight(o.x)) || (t.match(new RegExp(PX, 'g')) || []).some(m => key(m) === key(o.x));
   };
+  // the tool's own plan already ends on the last sum of the parts: they are only steps on its way
+  const planEnds = (p, o) => { const t = planText({ steps: p.steps.slice(-1) }).replace(/[\s,]/g, ''); return o.v.length === 1 && t.includes('=' + String(o.v[0])) && !t.includes(o.x.replace(/[\s,]/g, '')); };
   // a part in fractions ends in a fraction (or a whole number), not in "2.916667"
   const planForm = (p, o) => { if (/Then ÷ 1:|\b1 tens in\b/.test(planText(p))) return false; if (!/\//.test(o.x + o.a) || /\.\d/.test(o.x + o.a) || /÷/.test(o.x)) return true; let e = ''; try { e = p.eq ? p.eq(true) || '' : ''; } catch (x) { return true; } return !/\d\.\d/.test(planText({ steps: [], eq: () => e })); };
   // is the answer the tool's own plan ends with ("13 − 9 = 4": the 4) in one of the parts?
@@ -1038,8 +1046,9 @@
     const el = probEl(); if (!el) return null;
     const words = textOf(el, false, true), work = probWork(el), L = partList(words, work);
     // the parts written by hand for this problem (ownparts.js)
-    const mine = window.AwsajOwnParts && window.AwsajOwnParts.of(probKey(), ctx.def.key, work, words); if (mine) { const r = fitParts(ctx, null, mine); if (r) return r; }
-    if (L) { const r = fitParts(ctx, own, L); if (r) return r; }
+    const mine = window.AwsajOwnParts && window.AwsajOwnParts.of(probKey(), ctx.key, work, words, ctx.def.key); if (mine) { const r = fitParts(ctx, null, mine); if (r) return r; }
+    // (the counting tools read the whole slide, so they are asked once more with each part's own words only)
+    if (L) { const r = fitParts(ctx, own, L) || fitParts(ctx, own, L.map(o => Object.assign({}, o, { pw: 1 }))); if (r) return r; }
     // a Mastery Practice story this tool cannot read ("Hamad walks 2/5 km each day for 3 days"): it works through the problem's
     // own sum (2/5 × 3 =) and ends with the story's answer and unit (mastery.js sum)
     // (also when its own plan never says the answer: "39/10 = 9 3/10 is false", but not what 39/10 is)
@@ -1051,6 +1060,8 @@
     const Q = { g: String(grade() || '').toLowerCase(), k: ctx.def.key, c: ctx.loaded, W: tidy(words), X: tidy(picWords(el)), K: tidy(work) };
     // first the words; then the words with the picture's own writing, when that has a fraction or a decimal
     for (const q of [Q].concat(Q.X !== Q.W && /\d\/|\/\d|\d\.\d/.test(Q.X) ? [Object.assign({}, Q, { W: Q.X })] : [])) for (const R of window.AwsajProbParts.rules(q)) { if (own && R.length < 2 && !(R[0].claim && (q.W.match(/\b(?:True|Yes)\b/g) || []).length === 1 && !planHas(own, R[0]))) continue; const r = fitParts(ctx, own, R, q.W); if (r) return r; }
+    // the parts read from the answer key too (keyparts.js), when the tool's own plan leaves out a number of the answer
+    if (window.AwsajKeyParts && !(own && Q.K && planHas(own, { n: numsIn(Q.K.replace(/\([^()]*\)/g, ' ')), v: [] }))) for (const R of window.AwsajKeyParts(Q)) { if (own && (R[0].one ? planHas(own, { n: [], v: R[0].v }) : !R[0].line && !R[0].must && planEnds(own, R[R.length - 1]))) continue; const r = fitParts(ctx, R[0].line || R[0].one || R[0].must ? null : own, R, Q.W); if (r) return r; }
     return null;
   }
   // the words with each piece of a picture's writing apart; a fraction drawn in the picture (a line with a number over and under it) is
@@ -1087,7 +1098,9 @@
       const e = document.createElement('div'); e.innerHTML = `<div class="prompt">${esc(o.lead)}</div><div class="frame">${markFr(o.t)}</div><div class="answer">Answer: ${markFr(o.a)}</div>`; if (o.pw) e.dataset.pw = '1'; o.el = o.slide ? probEl() : e;
       const B = o.n.concat(o.v), swap = v => { const i = A.findIndex(a => near(a, v)); return i >= 0 && B[i] != null ? B[i] : v; };
       const as = o.n.length === L[j].n.length ? JSON.parse(JSON.stringify(raw, (k, v) => typeof v === 'number' ? swap(v) : v)) : raw;
-      const r = [...(o.set || []).map(c => Object.assign({ k: ctx.key }, c))].concat(o.only ? [] : ctx.def.key === 'numberline' && o !== L[j] ? [{ k: ctx.key }, as, raw] : [as, raw, { k: ctx.key }]).map(c => () => planIn(ctx, o, c)).reduce((a, g) => { if (a) return a; const x = g(); return x && planHas(x.p, o) && (o.own || planTrue(x.p)) && planForm(x.p, o) && planShows(x.p, o) ? x : null; }, null);
+      let r = [...(o.set || []).map(c => Object.assign({ k: ctx.key }, c))].concat(o.only ? [] : ctx.def.key === 'numberline' && o !== L[j] ? [{ k: ctx.key }, as, raw] : [as, raw, { k: ctx.key }]).map(c => () => planIn(ctx, o, c)).reduce((a, g) => { if (a) return a; const x = g(); return x && planHas(x.p, o) && (o.own || planTrue(x.p)) && planForm(x.p, o) && planShows(x.p, o) ? x : null; }, null);
+      // no set-up of the slide fits this part: one made from its own sum (keyparts.js)
+      if (!r && !o.slide && window.AwsajPartSets) for (const c of window.AwsajPartSets(ctx.def.key, o)) { const x = planIn(ctx, o, Object.assign({ k: ctx.key }, c)); if (x && planHas(x.p, o) && planTrue(x.p) && planForm(x.p, o)) { r = x; break; } }
       if (!r) return null;
       o.c = r.c;
     }
@@ -1303,7 +1316,8 @@
     }
     if (ctx.allOn) {
       v.dm.innerHTML = `<ol class="dm-all">${st.list.map((x, k) => `<li><button type="button" data-dm="go" data-i="${k + 1}" class="${k + 1 === i ? 'on' : ''}${k + 1 === n ? ' ans' : ''}"><span class="dm-n">${k + 1}</span><span class="dm-t">${x.say}</span></button></li>`).join('')}</ol>` +
-        `<div class="dm-nav"><button type="button" class="dm-back" data-dm="allx" aria-label="Back to the step">${icon('back')}</button><span></span><button type="button" class="dm-next" data-dm="replay" aria-label="Show me again">${icon('reset')}</button></div>`;
+        `<div class="dm-nav"><button type="button" class="dm-back" data-dm="allx" aria-label="Back to one step at a time">${icon('back')}<span>One step</span></button><button type="button" class="dm-next" data-dm="replay" aria-label="Show me again">${icon('reset')}<span>Again</span></button></div>`;
+      fit(ctx);
       return;
     }
     const step = st.list[i - 1] || { say: '' }, [say, end] = endOf(step.say), asks = !!askH, last = i >= n && !st.wait && (st.why || !end), num = st.ask ? i + 1 : i;
@@ -1323,14 +1337,49 @@
   const WORDS = 30;
   function wordsFit(ctx) {
     const { dm, host } = ctx.v, c = dm.querySelector(':scope > .dm-card'), t = c && c.querySelector(':scope > .dm-t'); if (!t) return;
-    t.style.fontSize = ''; if (dm.hidden || !c.offsetHeight) return;
+    t.style.fontSize = c.style.maxHeight = c.style.overflowY = ''; if (dm.hidden || !c.offsetHeight) return;
     const over = e => Math.max(0, e.scrollHeight - e.clientHeight), wide = e => Math.max(0, e.scrollWidth - e.clientWidth);
     const at = () => [dm.offsetHeight, host.clientHeight], was = at(), base = Math.round(parseFloat(getComputedStyle(t).fontSize)), top = Math.round(WORDS * Math.max(1, ctx.z || 1));
+    // a long step in a short window: it scrolls inside its card, so the buttons stay in sight (26 Dec)
+    if (over(dm) > 1 && !ctx.tr) { c.style.maxHeight = Math.max(72, c.offsetHeight - over(dm)) + 'px'; c.style.overflowY = 'auto'; }
     if (over(dm) > 1 || over(c) > 1 || wide(c) > 1) return;
     const fits = px => { t.style.fontSize = px + 'px'; const now = at(); return Math.abs(now[0] - was[0]) < 1 && Math.abs(now[1] - was[1]) < 1 && over(dm) <= 1 && over(c) <= 1 && wide(c) <= 1 && wide(t) <= 1; };
     let lo = base, hi = top;
     while (lo < hi) { const m = Math.ceil((lo + hi) / 2); if (fits(m)) lo = m; else hi = m - 1; }
     t.style.fontSize = lo > base ? lo + 'px' : '';
+  }
+  /* All steps (Tim, 26 Dec: the picture lay over the steps and the buttons fell off the bottom): the picture, the list and the two
+     buttons share the room. The words start big and get smaller until every step shows; the list goes under the picture or beside it,
+     whichever leaves the bigger picture. When even small words do not fit, only the list scrolls. */
+  const ALL_PX = [22, 20, 18, 16, 15.9];      // the last one: the same words with less room around them (wy-alltight)
+  function allFit(ctx, all) {
+    const { dm, host } = ctx.v, r = ctx.root, main = host.parentNode, z = ctx.z || 1;
+    const set = (beside, px, pic) => { r.classList.toggle('wy-allside', beside); r.classList.toggle('wy-alltight', px < 16); r.style.setProperty('--allpx', Math.round(px * Math.max(1, z)) + 'px'); r.style.setProperty('--allpic', Math.round(pic) + 'px'); };
+    if (!all) { ctx._all = ''; r.classList.remove('wy-allside', 'wy-alltight'); return; }
+    const ol = dm.querySelector('.dm-all'), nav = dm.querySelector('.dm-nav'), cs = getComputedStyle(main);
+    const W = main.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight), H = main.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+    if (!ol || !nav || W <= 0 || H <= 0) return;
+    // chosen once for each room: a picture drawn to fit its room would change the choice again and again
+    const key = [Math.round(W), Math.round(H), z, ol.textContent.length].join('|'); if (ctx._all === key) return;
+    ctx._all = key;
+    const head = HH(ctx), ar = ctx.W > 0 && ctx.H > 0 ? ctx.W / ctx.H : 1.6, wOf = (w, h) => Math.max(0, Math.min(w, (h - head) * ar));
+    const stack = r.classList.contains('dmstack'), sides = !stack ? [true] : r.classList.contains('narrow') ? [false] : [false, true], best = wOf(W, H);
+    let pick = null;
+    for (const px of ALL_PX) {
+      for (const beside of sides) {
+        set(beside, px, 0);
+        const need = [...ol.children].reduce((a, li) => a + li.offsetHeight + 6, 0) + nav.offsetHeight + 16;
+        const pic = beside ? wOf(W - dm.offsetWidth - 14, H) : wOf(W, H - need - 16 - (ctx._hang || 0));
+        if (need <= H && pic >= best * 0.45 && (!pick || pic > pick.pic)) pick = { beside, px, pic };
+      }
+      if (pick) break;
+    }
+    if (!pick) {
+      const px = ALL_PX[ALL_PX.length - 1], under = wOf(W, H * 0.42);
+      set(true, px, 0); const by = sides.includes(true) ? wOf(W - dm.offsetWidth - 14, H) : 0;
+      pick = { beside: !sides.includes(false) || by >= under, px, pic: under };
+    }
+    set(pick.beside, pick.px, pick.beside ? 0 : H * 0.42 < pick.pic / ar + head ? H * 0.42 : pick.pic / ar + head);
   }
   // side panel, Show me: a long equation is written smaller so it stays on one line beside the switch
   function eqFit(ctx) {
@@ -1373,7 +1422,7 @@
     if (t === 'back') { if (st.why || st.ask) { clearPh(st); stopAnim(ctx); return ctx.draw(); } return goDemo(ctx, st.i - 1); }
     if (t === 'replay') { ctx.allOn = false; restore(ctx, JSON.parse(st.base)); st.i = 0; return goDemo(ctx, 1); }
     if (t === 'all') { ctx.allOn = true; return paintDemo(ctx); }
-    if (t === 'allx') { ctx.allOn = false; return paintDemo(ctx); }
+    if (t === 'allx') { ctx.allOn = false; paintDemo(ctx); return fit(ctx); }
     if (t === 'go') { ctx.allOn = false; return goDemo(ctx, +b.dataset.i); }
     if (t === 'opt' && ctx.dplan.opt) { const p = ctx.dplan; p.opt.set(!p.opt.on); const k = st.i; ctx.stp = null; replan(ctx); if (ctx.stp) goDemo(ctx, Math.min(k, ctx.stp.list.length)); else ctx.draw(); }
   }
