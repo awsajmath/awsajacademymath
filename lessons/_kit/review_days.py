@@ -60,6 +60,10 @@ def pick(g, days, k, taught, week=()):
 
 def patch(P, log):
     for g, weeks in PLAN.items():
+        for w in P['grades'][g]['weeks']:                    # a day whose problems changed: its standards follow
+            for s in [s for tr in ('standard', 'priority') for s in (L.T(w, tr) or {}).get('st') or [] if s.get('x') == MARK]:
+                c = codes(g, int(s['n'].split()[-1]))
+                if s['c'] != c: s['c'] = c; log.append(f"{g} {w['wk']} {s['n']}: {', '.join(c)}")
         W = {w['wk']: w for w in P['grades'][g]['weeks']}
         told = {tr: {} for tr in ('standard', 'priority')}   # week: every lesson this pacing has taught by its end
         for tr in told:
@@ -85,6 +89,12 @@ def check(P):
     bad = []
     for g, weeks in PLAN.items():
         W = {w['wk']: w for w in P['grades'][g]['weeks']}; sofar = set()
+        for tr in ('standard', 'priority'):                  # a review day holds only lessons the pacing has taught
+            seen = set()
+            for w in P['grades'][g]['weeks']:
+                st = (L.T(w, tr) or {}).get('st') or []; seen |= {plain(s['n']) for s in st}
+                bad += [f"{g} {w['wk']} {tr}: {s['n']} asks for \"{x}\", not taught yet" for s in st if s.get('x') == MARK
+                        for x in old_lessons(g, int(s['n'].split()[-1])) if plain(x) not in seen]
         for wk, days in weeks.items():
             sofar |= {f'Mixed review {n}' for n in days}
             has = {tr: [s for s in (L.T(W[wk], tr) or {}).get('st') or []] for tr in ('standard', 'priority')}

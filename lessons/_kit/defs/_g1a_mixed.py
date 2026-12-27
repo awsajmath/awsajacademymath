@@ -889,12 +889,12 @@ def draw2():
 DAYS = {1: (tens, make10, sides, oclock), 2: (pvchart, join, partswhole, tallies), 3: (compare, factfam, faces, tables), 4: (count2510, sub10, equalparts, objects_long),
         5: (expanded, put, sort2, blockgraph), 6: (count120, bonds10, half, lengths), 7: (apart, add3, flatsolid, picread), 8: (ordernums, addacross, findhalf, dayhours),
         9: (onesline, morefewer, vertices, cubesmeasure), 10: (to20, tens2, quarter, orderlong), 11: (words, missing, solidsort, picdraw), 12: (by10, nextten, compose, hourmin), 13: (cmpobj, barstory, findfourth, string),
-        14: (threes, tenmore, unitfr, addon), 15: (apart2, back, edges3, bonds100), 16: (tensline, cmpsums, findwhole, verts3), 17: (estimate, related, threefourths, ones1),
+        14: (bonds100, tenmore, unitfr, addon), 15: (apart2, back, edges3, threes), 16: (tensline, cmpsums, findwhole, verts3), 17: (estimate, related, threefourths, ones1),
         18: ((compare,), balance, turns, (sub10,)), 19: ((tens,), (make10,), draw2, (missing,))}
 ORDER = [(2, 3, 0, 1), (1, 0, 3, 2), (3, 2, 1, 0), (2, 0, 3, 1), (1, 3, 0, 2)]
 CC = {1: "1.NBT.B.2, 1.OA.C.6, 1.G.A.1, 1.MD.B.3", 2: "1.NBT.B.2, 1.OA.A.1, 1.G.A.3, 1.MD.C.4", 3: "1.NBT.B.3, 1.OA.B.4, 1.G.A.1, 1.MD.C.4", 4: "1.NBT.A.1, 1.OA.C.6, 1.G.A.3, 1.MD.A.2", 5: "1.NBT.B.2, 1.OA.A.1, 1.G.A.1, 1.MD.C.4", 6: "1.NBT.A.1, 1.OA.C.6, 1.G.A.3, 1.MD.A.1", 7: "1.NBT.B.2, 1.OA.A.2, 1.G.A.1, 1.MD.C.4",
       8: "1.NBT.B.3, 1.NBT.C.4, 1.G.A.3, 1.MD.B.3", 9: "1.NBT.B.2, 1.OA.A.1, 1.G.A.1, 1.MD.A.2", 10: "1.NBT.B.2, 1.NBT.C.4, 1.G.A.3, 1.MD.A.1", 11: "1.NBT.A.1, 1.OA.D.8, 1.G.A.1, 1.MD.C.4", 12: "1.NBT.B.2, 1.NBT.C.4, 1.G.A.2, 1.MD.B.3", 13: "1.NBT.B.3, 1.OA.A.1, 1.G.A.3, 1.MD.A.1",
-      14: "1.NBT.A.1, 1.NBT.C.5, 1.G.A.3, 1.OA.C.5", 15: "1.NBT.B.2, 1.OA.C.5, 1.G.A.1, 1.NBT.C.4", 16: "1.NBT.B.2, 1.OA.D.7, 1.G.A.3, 1.G.A.1", 17: "1.NBT.B.2, 1.NBT.C.4, 1.G.A.3, 1.NBT.C.6",
+      14: "1.NBT.C.4, 1.NBT.C.5, 1.G.A.3, 1.OA.C.5", 15: "1.NBT.B.2, 1.OA.C.5, 1.G.A.1, 1.NBT.A.1", 16: "1.NBT.B.2, 1.OA.D.7, 1.G.A.3, 1.G.A.1", 17: "1.NBT.B.2, 1.NBT.C.4, 1.G.A.3, 1.NBT.C.6",
       18: "1.NBT.B.3, 1.OA.D.8, 1.G.A.1, 1.OA.C.6", 19: "1.NBT.B.2, 1.OA.C.6, 1.G.A.1, 1.OA.D.8"}
 
 

@@ -1633,6 +1633,21 @@
   }
   // the spaces of one fraction or mixed number ("5 eighths − 2 eighths = [ ]": 3 eighths; "19/15 = [ ] [ ]/15": 1 and 4). True when all are filled
   const PARTS = ['', '', 'hal(?:f|ves)', 'thirds?', '(?:fourth|quarter)s?', 'fifths?', 'sixths?', 'sevenths?', 'eighths?', 'ninths?', 'tenths?', '', 'twelfths?']; PARTS[100] = 'hundredths?'; PARTS[1000] = 'thousandths?';
+  // several drawn boxes and an answer such as "1 3/4" or "4/5, 4/7": the value of each box by its PLACE (top over bottom, a whole number
+  // beside its fraction, then left to right and row by row), never by its order in the drawing. null when the places do not fit the answer
+  function byPlace(all, main) {
+    const want = []; main.replace(/(?:(\d+) )?(\d+)\s*\/\s*(\d+)|(\d[\d,]*(?:\.\d+)?)/g, (x, w, n, d, k) => { if (n) { if (w) want.push({ v: [w], by: true }); want.push({ v: [n, d] }); } else want.push({ v: [k.replace(/,$/, '')] }); });
+    const B = all.map(s => { const r = s.getBoundingClientRect(); return { s, r, x: r.left + r.width / 2, y: r.top + r.height / 2 }; }); if (B.some(b => !b.r.width || !b.r.height)) return null;
+    const under = b => B.filter(c => c !== b && Math.abs(c.x - b.x) < Math.min(b.r.width, c.r.width) * .3 && c.r.top > b.r.top + b.r.height * .7 && c.r.top - b.r.bottom < b.r.height * 1.2).sort((c, d) => c.r.top - d.r.top)[0];
+    const units = [], used = new Set(), pairs = want.some(u => u.v.length === 2);
+    B.sort((a, b) => a.r.top - b.r.top).forEach(b => { if (used.has(b)) return; used.add(b); const c = pairs && under(b); if (c && !used.has(c)) { used.add(c); units.push({ b: [b, c], x: b.x, top: b.r.top, end: c.r.bottom, l: Math.min(b.r.left, c.r.left), r: b.r.right }); } else units.push({ b: [b], x: b.x, top: b.r.top, end: b.r.bottom, l: b.r.left, r: b.r.right }); });
+    // rows: units whose heights overlap
+    const rows = []; units.sort((a, b) => a.top - b.top).forEach(u => { const m = (u.top + u.end) / 2, row = rows.find(w => m > w.top && m < w.end || (w.top + w.end) / 2 > u.top && (w.top + w.end) / 2 < u.end); if (row) { row.u.push(u); row.top = Math.min(row.top, u.top); row.end = Math.max(row.end, u.end); } else rows.push({ u: [u], top: u.top, end: u.end }); });
+    const line = rows.flatMap(w => w.u.sort((a, b) => a.x - b.x));
+    if (line.length !== want.length || line.some((u, i) => u.b.length !== want[i].v.length)) return null;
+    if (want.some((w, i) => w.by && (line[i + 1].l - line[i].r > (line[i].r - line[i].l) * 1.5 || line[i + 1].l < line[i].r - 2 || line[i].top > line[i + 1].end || line[i].end < line[i + 1].top))) return null;      // the whole number stands beside its fraction
+    const out = new Map(); line.forEach((u, i) => u.b.forEach((b, k) => out.set(b.s, want[i].v[k]))); return all.map(s => out.get(s));
+  }
   function wholeFrac(all, main) {
     main = main.replace(/[\u00bc-\u00be\u2150-\u215e]/g, c => ' ' + c.normalize('NFKD').replace('\u2044', '/')).replace(/\s+/g, ' ').trim();      // 1⅞
     const m = main.match(/^((?:(\d+) )?(\d+)\s?\/\s?(\d+))(?: = .*)?$/), w = !m && main.match(/^(\d+) ([a-z]+)(?: = .*)?$/i), wd = w ? PARTS.findIndex(x => x && new RegExp('^' + x + '$', 'i').test(w[2])) : -1;
@@ -1709,6 +1724,8 @@
       : inRow && main.replace(/,/g, '').length === all.length ? [...main.replace(/,/g, '')]
       : all.length > 1 && /^\d+(, \d+)+$/.test(main) && main.split(', ').length === all.length ? main.split(', ') : null;
     if (!v || all.some(partOf)) return false;
+    if (all.length > 1 && !rem && !pair && all.some(s => s instanceof SVGElement)) { const q = inRow ? v : byPlace(all, main); if (!q || q.join() !== v.join()) return false; }
+    if (pair && all.length === 2 && all.every(s => s instanceof SVGElement)) { const [x, y] = all.map(s => s.getBoundingClientRect()); if (y.left < x.right - 2 && y.top < x.bottom - 2) return false; }
     all.forEach((s, i) => { showSlot(s, v[i], true); s.setAttribute('data-mg-rev', '1'); });
     return true;
   }
@@ -1756,6 +1773,8 @@
       const line = all.length === 1 && !(all[0] instanceof SVGElement) ? flat(around(all[0]).after) : '';
       if (!(unit || rest === '' || w0 === main || (rest && line && sq(line).startsWith(sq(rest))) || (all.length > 1 && /\d/.test(main) && !/[a-z=]/i.test(main) && fracNums(main).join() === v.join()))) return false;
     }
+    if (all.some(partOf)) return false;      // a white part of a bar is no answer box
+    if (all.length > 1 && all.some(s => s instanceof SVGElement)) { v = byPlace(all, main); if (!v) return false; }
     all.forEach((s, i) => { if (!s.hasAttribute('data-mg-on')) showSlot(s, v[i], unit); s.setAttribute('data-mg-rev', '1'); });
     return true;
   }

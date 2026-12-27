@@ -30,11 +30,11 @@
   },
   {
    "n": 4,
-   "say": "We need to find the number at the arrow.",
-   "ask": "How many equal spaces are there?",
+   "say": "We need to find QR 6 and 85 dh rounded to the nearest riyal.",
+   "ask": "Which 2 riyals is it between?",
    "look_for": {
-    "right": "60",
-    "mistake": "Writes 3: counts the marks in ones."
+    "right": "QR 7",
+    "mistake": "Writes QR 6: does not look at the dirhams."
    }
   },
   {
@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "We need to find the number at the arrow.",
-   "ask": "How many equal spaces are there?",
+   "say": "We need to find about how much the 2 things cost.",
+   "ask": "Do we need the exact price?",
    "look_for": {
-    "right": "800",
-    "mistake": "Writes 4: counts the marks in ones."
+    "right": "QR 9",
+    "mistake": "Adds only the riyals: 3 + 5 = 8."
    }
   },
   {
@@ -87,7 +87,7 @@
    "say": "Check your work and fix 1 problem with a colored pen.",
    "ask": "Which problem was hard for you?",
    "look_for": {
-    "right": "5: 7 dots · 6: 160 ÷ 10 = 16 bags · 7: 5 × 8 = 40 arms · 8: 800",
+    "right": "5: 7 dots · 6: 160 ÷ 10 = 16 bags · 7: 5 × 8 = 40 arms · 8: QR 9",
     "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
    }
   }

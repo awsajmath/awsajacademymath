@@ -30,11 +30,11 @@
   },
   {
    "n": 4,
-   "say": "We need to find the 3 answers.",
-   "ask": "Which answer do you know first?",
+   "say": "We need to find how many oranges in each basket.",
+   "ask": "Do we make more, or do we share?",
    "look_for": {
-    "right": "7 × 2 = 14; 7 × 4 = 28; 7 × 8 = 56",
-    "mistake": "Adds 4 each time, not double."
+    "right": "36 ÷ 4 = 9 oranges",
+    "mistake": "Multiplies or subtracts: 36 − 4 = 32."
    }
   },
   {
@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "We need to find 8 × 9.",
-   "ask": "How does 4 change to 8?",
+   "say": "We need to find 32 ÷ 4.",
+   "ask": "How many equal groups do we need?",
    "look_for": {
-    "right": "72 dots",
-    "mistake": "Adds 4: 36 + 4 = 40."
+    "right": "32 ÷ 2 = 16; 16 ÷ 2 = 8; 32 ÷ 4 = 8",
+    "mistake": "Halves only 1 time: 16."
    }
   },
   {
@@ -87,7 +87,7 @@
    "say": "Check your work and fix 1 problem with a colored pen.",
    "ask": "Which problem was hard for you?",
    "look_for": {
-    "right": "5: 15 ÷ 5 = 3 squares · 6: 2 kg 200 g · 7: 24 ÷ 8 = 3 shelves · 8: 72 dots",
+    "right": "5: 15 ÷ 5 = 3 squares · 6: 2 kg 200 g · 7: 24 ÷ 8 = 3 shelves · 8: 32 ÷ 4 = 8",
     "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
    }
   }

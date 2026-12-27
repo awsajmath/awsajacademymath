@@ -52,8 +52,10 @@ def main(did):
         r = p['_r']
         notes.append({'n': i + 2, 'say': 'We need to find ' + r['steps']['goal'][len('We find: '):], 'ask': r['ask'],
                       'look_for': {'right': html.unescape(p['a']), 'mistake': html.unescape(r['wrong'])}})
+    last = lambda a: a.split('; ')[-1] if '=' in a else a
+    ans = lambda short: ' · '.join(f'{nw + i + 1}: {(last if short else str)(html.unescape(p["a"]))}' for i, p in enumerate(L['youdo']))
     notes.append({'n': len(ps) + 2, 'say': 'Check your work and fix 1 problem in color.' if kg else 'Check your work and fix 1 problem with a colored pen.', 'ask': 'Which problem was hard for you?',
-                  'look_for': {'right': ' · '.join(f'{nw + i + 1}: {html.unescape(p["a"])}' for i, p in enumerate(L['youdo'])),
+                  'look_for': {'right': ans(len(re.findall(r'\w+', ans(False))) > 22),      # 22 words at most: a long working shows its last sum
                                'mistake': 'Misses 2 problems from the same old lesson: teach that lesson again.'}})
     dump({'slug': s, 'slides': notes}, f'{LES}/guide3/{s}.json')
     print(s, len(keys), 'steps,', SS.apply(s), 'echoes,', T23.apply(s), 'Tier 2-3 lines,', len(notes), 'slide notes')
