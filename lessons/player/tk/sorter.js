@@ -156,7 +156,7 @@
     if (c.qr != null) return `<rect x="4" y="22" width="92" height="56" rx="6" fill="#d8efd9" ${st}/><circle cx="50" cy="50" r="19" fill="#fff" stroke="${INK}" stroke-width="2.5"/><text x="50" y="52" font-size="${c.qr > 99 ? 19 : 25}" font-weight="800" fill="${INK}" text-anchor="middle" dominant-baseline="middle">${c.qr}</text>`;
     if (c.dh != null) return `<circle cx="50" cy="50" r="36" fill="${c.dh > 10 ? '#dfe5ea' : '#e9b872'}" ${st}/><circle cx="50" cy="50" r="28" fill="none" stroke="${INK}" stroke-width="2"/><text x="50" y="52" font-size="30" font-weight="800" fill="${INK}" text-anchor="middle" dominant-baseline="middle">${c.dh}</text>`;
     if (/ holes$/.test(c.t)) { const n = parseInt(c.t, 10); return `<circle cx="50" cy="50" r="40" fill="#ffd8a8" ${st}/>` + ng(n, 16, n === 4 ? 45 : 0).map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="6" fill="#fff" stroke="${INK}" stroke-width="3"/>`).join(''); }
-    const b = c.base;
+    const b = c.base, sa = !c.s2 && window.AwsajSlide && window.AwsajSlide.art(b, F); if (sa) return sa;      // the slides' own drawing
     if (/^(full|half|empty)$/.test(c.t) || /^(first|second) cup$/.test(c.t)) { const h = c.t === 'full' || c.t === 'first cup' ? 52 : c.t === 'half' ? 28 : 0; return `${h ? `<rect x="26" y="${84 - h}" width="48" height="${h}" fill="#7cc4f0"/>` : ''}<path d="M24 20 V86 H76 V20" fill="none" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/>`; }
     if (c.s2) {
       if (b === 'circle') return `<circle cx="50" cy="50" r="38" fill="${f}" ${st}/>`; if (b === 'oval') return `<ellipse cx="50" cy="50" rx="44" ry="27" fill="${f}" ${st}/>`; if (b === 'semicircle') return `<path d="M8 68 A42 42 0 0 1 92 68 Z" fill="${f}" ${st}/>`;

@@ -102,7 +102,8 @@ const box = (p, s) => p.evaluate(s => { const e = document.querySelector(s); if 
     await p.click('#coachPop [data-ct=plan]'); await p.waitForTimeout(200);
     ok(await p.$$eval('#coachPlan .cp-r', x => x.length) === 5, `${tag}: Plan lists the 5 parts`);
     const tot0 = await p.$eval('#coachPlan .cp-tot b', e => parseInt(e.textContent));
-    ok(g === 'pk4' ? tot0 < 40 : tot0 >= 40, `${tag}: grade default (${tot0} min)`);
+
+    ok(await p.evaluate(() => { const m = window.AwsajParts.minutes(); return window.AwsajCoach.plan().every(q => q.min === m[q.name]); }) && tot0 > 10, `${tag}: the clock has the minutes of the bar (${tot0} min)`);
     await p.click('#coachPlan .cp-r[data-p="We Do"] .cp-pm[data-d="1"]'); await p.click('#coachPlan .cp-r[data-p="Exit"] input[data-k=on]');
     const tot1 = await p.$eval('#coachPlan .cp-tot b', e => parseInt(e.textContent));
     const exitMin = await p.evaluate(() => window.AwsajCoach.plan().find(x => x.name === 'Exit').min);

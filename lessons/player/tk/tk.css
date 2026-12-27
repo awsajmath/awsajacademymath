@@ -961,3 +961,9 @@ html.dark .dm-card.ask, .wyt.dark .dm-card.ask, html[data-tk-theme="dark"] .dm-c
 .wyt.dmstack.wy-dmside.wy-dmon:not(.wy-tr) .wy-dm { overflow: hidden; }
 .wyt.dmstack.wy-dmside.wy-dmon:not(.wy-tr) .wy-dm .dm-card { min-height: 0; overflow-y: auto; align-items: safe center; }
 .wyt.dmstack.wy-dmside.wy-dmon:not(.wy-tr) .wy-dm > :not(.dm-card) { flex: none; }
+
+/* the slide's colors in the number boxes (tk/slidecolors.js, 26 Dec): a part that is red on the slide is red here */
+.wyt.wy-slo .dm-o { background: var(--sl-o); border-color: var(--sl-ob); } .wyt.wy-slg .dm-g { background: var(--sl-g); border-color: var(--sl-gb); }
+.wyt.wy-slo .tf-to, .wyt.wy-slo .gp-n.o { fill: var(--sl-ot); } .wyt.wy-slg .tf-tg, .wyt.wy-slg .gp-n.g { fill: var(--sl-gt); }
+.wyt.wy-slo .tf-bdo { fill: var(--sl-o); stroke: var(--sl-ob); } .wyt.wy-slg .tf-bdg { fill: var(--sl-g); stroke: var(--sl-gb); }
+.wyt.wy-slo .gp-c.ro { fill: var(--sl-o); } .wyt.wy-slg .gp-c.rg { fill: var(--sl-g); }

@@ -233,7 +233,7 @@
     ctx.act = fn => { if (ctx.tr && !ctx.tr.move) return false; if (ctx.tr) { ctx.tr.msg = ''; ctx.tr.bad = false; } leaveSteps(ctx); ctx.save(); let r; try { r = fn(); } catch (e) { ctx.hist.pop(); throw e; } if (r === false) ctx.hist.pop(); ctx.draw(); return r; };
     ctx.undo = () => { if (ctx.stp && !ctx.tr) { leaveSteps(ctx, true); return ctx.draw(); } const j = ctx.hist.pop(); if (!j) return; const ink = ctx.s.ink; restore(ctx, JSON.parse(j)); ctx.s.ink = ink; ctx.sel = null; ctx.draw(); };
     ctx.reset = () => { leaveSteps(ctx); ctx.save(); restore(ctx, JSON.parse(ctx.start)); ctx.s.ink = []; ctx.sel = null; ctx._sideNo = null; /* the layout is chosen again for the start */ if (def.onReset) def.onReset(ctx); ctx.draw(); };
-    ctx.draw = () => { ctx._rw = v.host.clientWidth; ctx._rh = v.host.clientHeight - HH(ctx); ctx.minFs = 0; ctx._hid = 0; inPart(ctx.part, () => ownPic(ctx) || def.draw(ctx)); stepHi(ctx); paintInk(ctx); focusables(ctx); header(ctx); paintBar(ctx); paintDemo(ctx); persist(ctx); fit(ctx); if (ctx._anim) { const f = ctx._anim; ctx._anim = null; try { f(); } catch (e) { /* an animation that does not fit */ } } };
+    ctx.draw = () => { ctx._rw = v.host.clientWidth; ctx._rh = v.host.clientHeight - HH(ctx); ctx.minFs = 0; learnSlide(ctx); ctx._hid = 0; inPart(ctx.part, () => ownPic(ctx) || def.draw(ctx)); if (ctx.sl) window.AwsajSlide.paint(ctx); stepHi(ctx); paintInk(ctx); focusables(ctx); header(ctx); paintBar(ctx); paintDemo(ctx); persist(ctx); fit(ctx); if (ctx._anim) { const f = ctx._anim; ctx._anim = null; try { f(); } catch (e) { /* an animation that does not fit */ } } };
     // readable drawings (tool_read): the room the picture has (px), the size the smallest number students read should show
     // at (px, grows with A− / A+), and a tool's text scale. A tool sets ctx.minFs (drawing units) in draw: the kit then
     // never draws the picture so small that this text is under txtPx (the panel scrolls instead; a band asks for the height)
@@ -692,6 +692,7 @@
   }
   function probRec() { if (PART) return null; const L = window.LESSON || {}, pk = probKey(); return (L.best && pk && L.best[pk] && typeof L.best[pk] === 'object') ? L.best[pk] : null; }
   // the problem on screen in the lesson (a picked cell, the You Do pop-up, the sheet's problem, else the slide's one problem)
+  const slideEl = () => { const was = PART; PART = null; try { return probEl(); } finally { PART = was; } };      // the whole problem on the slide, with its pictures
   function probEl() {
     if (PART) return PART.el;      // one part of a problem with several parts (partsOf)
     if (window.AwsajSheetProblem) return window.AwsajSheetProblem;   // an MW4K sheet (lessons/sheet/steps.js): the picked problem's words and answer
@@ -1141,7 +1142,7 @@
       if (ex.eq) p.eq = d => `${window.AwsajTK.EQ.op(ex.eq[0])}${window.AwsajTK.EQ.a(ex.eq[1], d)}`;
     }
     // "1 equal groups", "1 groups of 4": one is one (the words may be made when they are read, so they are changed there)
-    if (ctx.dplan) p.steps = Object.assign(p.steps.map(z => Object.create(z, { say: { get: () => one1(z.say), enumerable: true } })), p.steps.D0 ? { D0: p.steps.D0 } : null);
+    if (ctx.dplan) p.steps = Object.assign(p.steps.map(z => Object.create(z, { say: { get: () => slideWords(ctx, one1(z.say)), enumerable: true } })), p.steps.D0 ? { D0: p.steps.D0 } : null);
     // the part's closing line ("Yes. It makes 13.") goes after the answer, before Why; so does a Mastery story's ("The answer is
     // Hamad.", "0.6 = 6/10.") when the tool's own plan does not say the answer, or not who or what
     const fin = ctx.dplan && (ctx.part ? ctx.part.fin || verdictEnd(ctx, ctx.dplan) : storyEnd(ctx, ctx.dplan));
@@ -1157,6 +1158,16 @@
     // a press on Load in Try it stays in Try it (the class works on the problem); opening the tool starts on Show me
     ctx.mode = keep && ctx.mode === 'try' ? 'try' : LS.get(K_PREF + 'mode', 'show') === 'try' ? 'try' : 'show';
     if (ctx.mode === 'show') startDemo(ctx, 1, true); else if (guided(ctx)) startTry(ctx, 0, true);
+  }
+  /* the slide's colors in the tool (tk/slidecolors.js): the first draw of a problem looks at each step's picture without showing it */
+  const slideWords = (ctx, h) => ctx.sl ? window.AwsajSlide.words(ctx, h) : h;
+  function learnSlide(ctx) {
+    const S = window.AwsajSlide, key = ctx.dplan || ctx.loaded; if (!S || !key || ctx._slk === key || !ctx.v.host.clientWidth) return; ctx._slk = key;
+    const was = snap(ctx.s), st = ctx.stp, i = st && st.i, show = ctx.mode === 'show' && st && st.demo && st.list && !ctx.dplan.sheetOwn, an = ctx._anim, rev = ctx._hid;
+    try { S.learn(ctx, look => {
+      const n = show ? st.list.length : 0; for (let k = 0; k <= n; k += Math.max(1, Math.ceil(n / 8))) { if (show) goStepQuiet(ctx, k); inPart(ctx.part, () => ctx.def.draw(ctx)); look(); }
+    }); } catch (e) { ctx.sl = null; }
+    if (show) goStepQuiet(ctx, i); restore(ctx, JSON.parse(was)); ctx._anim = an; ctx._hid = rev; ctx.minFs = 0;
   }
   function startDemo(ctx, i, quiet) {
     const p = ctx.dplan; if (!p) return;
@@ -1296,7 +1307,7 @@
     v.bar.hidden = show; ctx.v.vals.parentNode.hidden = show;
     if (!p) { v.mrow.innerHTML = sw; v.dm.innerHTML = ''; return; }
     const askH = show && !ctx.tr && (st.ask || st.wait) ? askStep(ctx, st.ask ? i : i - 1) : '';
-    let eq = p.eq ? p.eq(show ? i >= n && !(st.wait && !ctx.tr) : !!ctx.s.all) : '';
+    let eq = p.eq ? slideWords(ctx, p.eq(show ? i >= n && !(st.wait && !ctx.tr) : !!ctx.s.all)) : '';
     if (askH && (st.ask ? i + 1 : i) >= n) eq = String(eq).replace(/(<span class="eq-box"[^>]*>)(<\/span>)/, '$1<b class="dm-q">?</b>$2');
     v.mrow.innerHTML = partsHTML(ctx) + `<div class="wy-eqn">${eq || ''}</div>` +
       `<div class="wy-mode" role="group" aria-label="Show me or try it"><button type="button" data-mode="show" aria-pressed="${show && !ctx.tr}">${icon('play')}<span>Show me</span></button>` +
@@ -2425,7 +2436,7 @@
     // for tool defs
     setupFor, loadProblem, setLoadProblem, problemChanged,
     // the shared frame (TOOLS_PLAN, 4 Dec): load config resolution, models, touch, steps timing (tests shorten it)
-    resolve, prepare, models, touch, guideSteps, probEl, partEl, textOf, numsIn, timing: TKX, probExpr, EQ, FJ, FS,
+    resolve, prepare, models, touch, guideSteps, probEl, slideEl, partEl, textOf, numsIn, timing: TKX, probExpr, EQ, FJ, FS,
     util: { esc, clamp, fmt, num, int, parseNum, norm, grade, fracHTML, fracText, T, icon, NS, COLORS, P2S, R2S, elC, elR, ellipse, HELPBTN, svgPt, hitAt, pt, rectAt, size: ctxSize, LS, jumpHead },
   };
 })();
