@@ -478,35 +478,33 @@
        "id": "STRAND_operations-algebra_G1-rung-A-3",
        "n": 9,
        "ccss": [
-        "K.G.A.2"
+        "1.OA.D.8"
        ],
-       "prompt": "What is the next shape? Circle its name.",
-       "form_prompt": "What is the next shape? Circle its name.",
+       "prompt": "Find the missing number.",
+       "form_prompt": "Find the missing number.",
        "form": "as on paper",
-       "help": "Say: \"What is the next shape? Circle its name.\" Point to the picture. Read the choices: \"sphere\", \"cube\". Do not read out numbers that are only in the picture.",
-       "kind": "choice",
-       "choices": [
-        "sphere",
-        "cube"
-       ],
-       "answer": "cube",
+       "help": "Say: \"8 plus what makes 15?\" Point to the picture. Do not say the answer.",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
        "accept": [
-        "cube"
+        "7",
+        "seven"
        ],
-       "paper_answer": "cube",
-       "read_aloud": "Say: \"What is the next shape? Circle its name.\" Point to the picture. Read the choices: \"sphere\", \"cube\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "7",
+       "read_aloud": "Say: \"8 plus what makes 15?\" Point to the picture. Do not say the answer.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G1-rung-A-3.png",
-       "step": "g1-make-patterns-with-2d-and-3d-shapes",
-       "step_title": "Make patterns with 2D and 3D shapes",
+       "step": "g1-find-the-missing-number-within-20",
+       "step_title": "Find the missing number within 20",
        "role": "critical step",
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "new numbers",
        "source_lesson": {
-        "id": "G1_Make_patterns_with_2D_and_3D_shapes",
-        "title": "Make patterns with 2D and 3D shapes",
-        "url": "/lessons/g1-make-patterns-with-2d-and-3d-shapes/",
-        "problem": "You Do 2"
+        "id": "G1_Find_the_missing_number_within_20",
+        "title": "Find the missing number within 20",
+        "url": "/lessons/g1-find-the-missing-number-within-20/",
+        "problem": "You Do 1"
        }
       }
      ]
@@ -1276,36 +1274,33 @@
        "id": "STRAND_operations-algebra_G1-rung-B-3",
        "n": 9,
        "ccss": [
-        "K.G.A.2"
+        "1.OA.D.8"
        ],
-       "prompt": "Find the missing shape. Circle its name.",
-       "form_prompt": "Find the missing shape. Circle its name.",
+       "prompt": "Find the missing number.",
+       "form_prompt": "Find the missing number.",
        "form": "as on paper",
-       "help": "Say: \"Find the missing shape. Circle its name.\" Point to the picture. Read the choices: \"sphere\", \"cylinder\", \"cone\". Do not read out numbers that are only in the picture.",
-       "kind": "choice",
-       "choices": [
-        "sphere",
-        "cylinder",
-        "cone"
-       ],
-       "answer": "sphere",
+       "help": "Say: \"6 plus what makes 13?\" Point to the picture. Do not say the answer.",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
        "accept": [
-        "sphere"
+        "7",
+        "seven"
        ],
-       "paper_answer": "sphere",
-       "read_aloud": "Say: \"Find the missing shape. Circle its name.\" Point to the picture. Read the choices: \"sphere\", \"cylinder\", \"cone\". Do not read out numbers that are only in the picture.",
+       "paper_answer": "7",
+       "read_aloud": "Say: \"6 plus what makes 13?\" Point to the picture. Do not say the answer.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G1-rung-B-3.png",
-       "step": "g1-make-patterns-with-2d-and-3d-shapes",
-       "step_title": "Make patterns with 2D and 3D shapes",
+       "step": "g1-find-the-missing-number-within-20",
+       "step_title": "Find the missing number within 20",
        "role": "critical step",
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "new numbers",
        "source_lesson": {
-        "id": "G1_Make_patterns_with_2D_and_3D_shapes",
-        "title": "Make patterns with 2D and 3D shapes",
-        "url": "/lessons/g1-make-patterns-with-2d-and-3d-shapes/",
-        "problem": "You Do 4"
+        "id": "G1_Find_the_missing_number_within_20",
+        "title": "Find the missing number within 20",
+        "url": "/lessons/g1-find-the-missing-number-within-20/",
+        "problem": "You Do 1"
        }
       }
      ]
