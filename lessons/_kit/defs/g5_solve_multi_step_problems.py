@@ -442,7 +442,7 @@ _add_support(L, {
            [EQ_(5, 8, 40, "pencils"), PW_(40, [26, "?"], 14, "pencils")]),
         _S(["Make 9 rows of 12 counters: 108 seats.", "Cover 85 counters: 23 are empty."], ["Array 9 by 12 = 108.", "Bar: whole 108, parts 85 and ?: 23."], "“All the seats, then take away the people.”",
            [{"k": "array", "rows": 9, "cols": 12, "showTotal": True}, PW_(108, [85, "?"], 23, "seats")]),
-        _S(["Put QR 2 notes for each apple: 6 × 2 = 12.", "QR 1 notes for each banana: 5.", "Count it all: QR 17."], ["Bar: 12 + 5 = 17.", "Total cost QR 17."], "“Find each cost, then add.”",
+        _S(["Put 2 notes of QR 1 for each apple: 6 × 2 = 12.", "QR 1 notes for each banana: 5.", "Count it all: QR 17."], ["Bar: 12 + 5 = 17.", "Total cost QR 17."], "“Find each cost, then add.”",
            [{"k": "coins", "bills": [10, 5, 1, 1], "price": "QR 17", "total": True}, PW_("?", [12, 5], 17, "QR")]),
         _S(["3 bags of 123 counters (use place value counters): 369.", "People: Noor and 8 friends = 9.", "Share 369 into 9 groups: 41."], ["Bar: 3 × 123 = 369.", "Bar of 369 in 9 parts: 41."],
            "“Look out: Noor is a person too, so 9 people.”", [EQ_(3, 123, 369, "marbles"), {"k": "barmodel", "mode": "share", "total": 369, "groups": 9, "each": "?", "answer": 41}]),
