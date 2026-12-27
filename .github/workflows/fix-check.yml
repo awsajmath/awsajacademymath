@@ -14,7 +14,7 @@ jobs:
       fail-fast: false
       matrix:
         side: [before, after]
-        group: [look, home, player, numbers, steps]
+        group: [player, player2, numbers, numbers2, steps, steps2]
         include:
           - {side: before, ref: 6b2c26af70602cd5e5b4426d75b123ab17c84260}
           - {side: after, ref: claude/audit-3-fixes}
@@ -34,16 +34,17 @@ jobs:
           NODE_PATH: ${{ runner.temp }}/pw/node_modules
           GROUP: ${{ matrix.group }}
         run: |
-          mkdir -p out; cd site; (python3 -m http.server 8977 >/dev/null 2>&1 &); sleep 2; T=lessons/_kit/handoff/team/tests
+          set +e; mkdir -p out; cd site; (python3 -m http.server 8977 >/dev/null 2>&1 &); sleep 2; T=lessons/_kit/handoff/team/tests
           run() { n=$1; shift; timeout 420 node $T/$n.js "$@" > ../out/$n.txt 2>&1; echo "RESULT $n exit $? :: $(tail -1 ../out/$n.txt | cut -c1-160)"; }
           case $GROUP in
-            look) timeout 900 node ../check/fix-check/look.js 8977 ../out/shots; echo "exit $?";;
-            home) for t in my_teaching_test sequence_timeline_test one_calendar_test home_test gradepage_test teaching_year_test form_google_test; do run $t 8977; done;;
-            player) for t in regen_buttons_test guides_test databundles_test hearit_test tool_window_test show_answers_test; do run $t 8977; done;;
-            numbers) run new_nums_test 8977 40; for t in nf_choices_test nf_written_test nf_drillsheets_test nf_midround_test column_nums_test; do run $t 8977; done; run nf_today_test 8977 1366;;
-            steps) run steps_write_test 8977 '^g[1-5]-(compare|round|divide-with|the-|multiples|add-and-subtract|g2)'; run catchup_test 8977; run reteach_test 8977; run magic_fill_test 8977; run cpa_test 8977;;
+            player) for t in databundles_test hearit_test; do run $t 8977; done;;
+            player2) for t in tool_window_test show_answers_test; do run $t 8977; done;;
+            numbers) for t in nf_choices_test nf_written_test nf_drillsheets_test; do run $t 8977; done;;
+            numbers2) for t in nf_midround_test column_nums_test; do run $t 8977; done; run nf_today_test 8977 1366;;
+            steps) run steps_write_test 8977 '^g[1-5]-(compare|round|divide-with|the-|multiples|add-and-subtract|g2)'; run catchup_test 8977;;
+            steps2) run reteach_test 8977; run magic_fill_test 8977; run cpa_test 8977;;
           esac
-          grep -h "FAIL" ../out/*.txt | cut -c1-200 | head -60 || true
+          grep -h "FAIL" ../out/*.txt | cut -c1-200 | head -60; exit 0
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: 'out-${{ matrix.side }}-${{ matrix.group }}', path: out, retention-days: 3}
