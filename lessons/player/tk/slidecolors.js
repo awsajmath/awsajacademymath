@@ -109,7 +109,8 @@
       if (C === 'H') v.forEach(a => { x = r ? x + a : a; P.push([x, y]); }); else if (C === 'V') v.forEach(a => { y = r ? y + a : a; P.push([x, y]); }); else for (let i = 0; i + 1 < v.length; i += 2) { x = r ? x + v[i] : v[i]; y = r ? y + v[i + 1] : v[i + 1]; P.push([x, y]); } }
     return P;
   }
-  function shapeName(e) {
+  const NM = new WeakMap(), shapeName = e => { if (!NM.has(e)) NM.set(e, nameOf(e)); return NM.get(e); };
+  function nameOf(e) {
     const t = e.tagName, a = k => parseFloat(e.getAttribute(k)) || 0; if (t === 'circle') return 'circle'; if (t === 'ellipse') { const k = a('rx') / a('ry'); return k > .94 && k < 1.06 ? 'circle' : 'oval'; }
     if (t === 'rect') { const w = a('width'), h = a('height'); return a('rx') > Math.min(w, h) * .3 ? '' : Math.abs(w - h) < Math.max(w, h) * .04 ? 'square' : 'rectangle'; }
     if (t === 'path' && /^M[^A-Za-z]*(?:[CcQqAaSsLl][^A-Za-z]*){2,8}[Zz]?\s*$/.test(e.getAttribute('d') || '') && /[CcQqAa]/.test(e.getAttribute('d'))) return heart(e) ? 'heart' : '';
@@ -120,7 +121,7 @@
     if (p1 && p2) return right ? (eq(S[0], S[1]) ? 'square' : 'rectangle') : eq(S[0], S[1]) ? 'rhombus' : 'parallelogram'; if (p1 || p2) return 'trapezoid'; return eq(S[0], S[1]) && eq(S[2], S[3]) || eq(S[1], S[2]) && eq(S[3], S[0]) ? 'kite' : '';
   }
   // a heart: two round tops with a dip between them, and one point at the bottom
-  function heart(e) { try { const n = e.getTotalLength(), b = e.getBBox(), P = Array.from({ length: 41 }, (_, i) => { const p = e.getPointAtLength(n * i / 40); return [(p.x - b.x) / b.width, (p.y - b.y) / b.height]; }), near2 = (x, y, r) => P.some(p => len(p, [x, y]) < r), k = b.width / b.height; return k > .75 && k < 1.4 && near2(.5, 1, .06) && near2(.25, .02, .1) && near2(.75, .02, .1) && P.some(p => Math.abs(p[0] - .5) < .06 && p[1] > .1 && p[1] < .4) && !P.some(p => p[1] > .9 && Math.abs(p[0] - .5) > .2); } catch (x) { return false; } }
+  function heart(e) { try { const b = e.getBBox(); if (b.width < b.height * .75 || b.width > b.height * 1.4) return false; const n = e.getTotalLength(), P = Array.from({ length: 41 }, (_, i) => { const p = e.getPointAtLength(n * i / 40); return [(p.x - b.x) / b.width, (p.y - b.y) / b.height]; }), near2 = (x, y, r) => P.some(p => len(p, [x, y]) < r); return near2(.5, 1, .06) && near2(.25, .02, .1) && near2(.75, .02, .1) && P.some(p => Math.abs(p[0] - .5) < .06 && p[1] > .1 && p[1] < .4) && !P.some(p => p[1] > .9 && Math.abs(p[0] - .5) > .2); } catch (x) { return false; } }
   const SKIN = /^#(f2c9a0|e9b98f|f1c9a0|e6b98a|c98a5a)$/;      // a round face is no circle, and the body under it no triangle
   function shapes() {
     const R = read(); if (!R) return []; if (R.sh) return R.sh; found(); const V = R.S.reduce((a, s) => { const b = s.getBoundingClientRect(); return a + b.width * b.height; }, 0);
@@ -186,6 +187,12 @@
     const v = l => l.map(num).sort().join(), kn = k => k === 'circle' ? 'counter' : k; if (G.length && G.length < 7 && !G.some(q => q.k === 'cube') && (v(G) === v(L) || sum(G) === n)) return G.map(q => ({ kind: kn(q.k), n: q.n, color: q.c }));
     // beads to color: as many counters as the set-up says, in the slide's red and blue
     const one = [...new Set((h.length ? h : a).map(q => q.k))]; return one.length === 1 && one[0] === 'circle' ? L.map(q => { const c = h.find(z => name(z.c) === name(kit[hex(q.color)] || PAINT[word(q.color)] || q.color)); return Object.assign({}, q, { kind: 'counter', color: c ? c.c : q.color || PAINT.red }); }) : null;
+  }
+  // a story ("5 apples, 2 more"): the slide's one kind of thing, and the colors of the first ones and of the others when the slide has two
+  function story(item, a, b) {
+    const t = things().filter(q => has(q.k)), ks = [...new Set(t.map(q => q.k))]; let k = key(item); if (!ks.includes(k)) { if (ks.length !== 1) return { item }; k = ks[0]; }
+    const c = t.filter(q => q.k === k && q.c), x = c.length === 2 && a !== b ? c.find(q => q.n === a) : null, y = x && c.find(q => q !== x && q.n === b);
+    return { item: k === key(item) ? item : k, cols: y ? [x.c, y.c] : c.length === 2 && a === b ? [c[0].c, c[1].c] : null };
   }
   /* ---------------- 2. colors */
   // the kit's soft and strong shades of its two part colors, which change together
@@ -261,5 +268,5 @@
     // a white number on a color that is now light is hard to read
     if (lit.length) { const B = E.filter(q => q[1] && !/^(text|tspan)$/.test(q[0].tagName)).map(q => [q[0], q[0].getBoundingClientRect()]); v.querySelectorAll('text').forEach(t => { if (hex(getComputedStyle(t).fill) !== '#ffffff') return; const b = t.getBoundingClientRect(), x = b.left + b.width / 2, y = b.top + b.height / 2; const on = B.filter(([, q]) => x > q.left && x < q.right && y > q.top && y < q.bottom).pop(); if (on && lit.includes(on[0])) { t.style.fill = INK; t.style.stroke = 'none'; } }); }
   }
-  window.AwsajSlide = { art, has, solid, things, shapes, shapeCol, oneOf, instead, FLAT, found, oneKind, main, icons, colorOf, name, read, learn, paint, words, PAINT, flat, barsOf: bars };
+  window.AwsajSlide = { art, has, solid, things, shapes, shapeCol, oneOf, instead, story, FLAT, found, oneKind, main, icons, colorOf, name, read, learn, paint, words, PAINT, flat, barsOf: bars };
 })();

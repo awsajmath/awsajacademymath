@@ -11,7 +11,9 @@ KIT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, KIT)
 with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
     import defs                      # noqa: F401  (loads the helpers in the right order)
-    from defs import _cc_b3, _pk_a
+    from defs import _pk_a
+    import lessons                   # noqa: F401
+    from defs import _cc_b3
 
 NAMES = ('ball balloon banana beanbag bear bee bird bone brick bucket button car cat chick cookie cow crayon date dog duck fish flower frog giraffe '
          'hat marble orange pear pencil sheep camel star strawberry sweet apple teddy shell plum bun sandwich feather wolf').split()
