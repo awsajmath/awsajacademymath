@@ -13,7 +13,8 @@ Do not edit a1 to b8.js. Use new file names (c1.js, c2.js, ...).
 2. **Extra Practice** problems, if scan.js finds any it does not count with the slides.
 3. **Mastery pages** (problems whose key starts with `mastery`): estimate 1,500 to 2,500 problems. scan.js skips them; put `_m: { 'mastery-1': 1, ... }` in its `want` to play them.
 4. `sharemat` (Share and group) was left out of the lists on purpose: about 9 of 10 have steps when clicked. Click them with click.js and write the rest.
-5. Old steps that helpers saw to be wrong (list at the end).
+5. lists/tools-to-mend.csv: single tools of the finished 2,727 problems that still have no Show me, or miss part of the answer.
+6. Old steps that helpers saw to be wrong (list at the end).
 
 ## How the steps work
 - `lessons/_kit/gaps/*.js`: hand-written files. They call `put / swap / add / off` (read `dsl.js`, 30 lines).
@@ -38,6 +39,7 @@ Join the newest main; no conflict marks (`git grep -lE '^(<<<<<<< |>>>>>>> )'`);
 - Problems of one lesson with the same words and answer are kept apart by their place ('youdo-3@mark').
 - `cards` steps: keep `<` outside `*...*`. `bx` marks the answer with [ ], the others with *...*.
 - Do not write a problem's picture from a guess: say only what the words, the key and the working tools say.
+- The old `rod` button has no Show me: dsl.js turns put(.., 'rod', ..) into a swap for base10.
 - The guard in extrawork.js drops steps of the older extra files for a first-three tool when the page has no answer; gapsteps.js is not touched by it.
 - A row can hold a tool the check keeps off (3 written, 2 seen): a new tool takes that place (gaprows.py does it).
 - The browser work is the slow part: do not run more than 4 pages at once on 4 cores.
@@ -45,6 +47,7 @@ Join the newest main; no conflict marks (`git grep -lE '^(<<<<<<< |>>>>>>> )'`);
 - A button with no numbers of its own ({ k: 'partwhole' }) used to open empty; gapsteps.js now loads it when its steps exist. If a tool still says none in play.js, look at `resolve()` in tk.js first.
 
 ## Old steps seen to be wrong (not changed yet)
+**Also mend lists/tools-to-mend.csv (168 single tools of the finished problems): 23 have no Show me, 145 miss part of the answer, most of them older steps.** This list and the lines below are part 4 of Tim's prompt.
 - g1-divide-by-5 youdo-7 equalgroups, array: "Now divide by 20"
 - g1-recognise-three-quarters youdo-9 paperfold: says red, the cubes are green
 - g1-tell-time-to-the-hour youdo-8 countingstick: 15 minutes, the slide shows 10

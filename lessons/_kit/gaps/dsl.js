@@ -15,7 +15,7 @@ const kit = { range, ands, cm, sum: L => L.reduce((p, q) => p + q, 0),
   work: (kind, o) => Object.assign({ do: kind }, o) };
 function load(files) {
   const out = [], say = (t, id, a, b, w) => { if (out.some(x => x.id === id && x.old === a && x.k === b)) throw new Error('twice: ' + [id, a || b].join(' ')); out.push({ t, id, old: a, k: b, work: w && JSON.parse(JSON.stringify(w)) || null }); };
-  const env = Object.assign({ console, put: (id, k, w) => say('put', id, k, k, w), swap: (id, k, n, w) => say('swap', id, k, n, w), add: (id, n, w) => say('add', id, null, n, w), off: (id, k, why) => { say('off', id, k, null); out[out.length - 1].why = why; } }, kit);
+  const env = Object.assign({ console, put: (id, k, w) => k === 'rod' ? say('swap', id, k, 'base10', w) : say('put', id, k, k, w), swap: (id, k, n, w) => say('swap', id, k, n, w), add: (id, n, w) => say('add', id, null, n, w), off: (id, k, why) => { say('off', id, k, null); out[out.length - 1].why = why; } }, kit);
   files.forEach(f => vm.runInNewContext(fs.readFileSync(f, 'utf8'), env, { filename: path.resolve(f) })); return out;
 }
 module.exports = { load, kit };
