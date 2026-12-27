@@ -105,3 +105,12 @@ same('g5-metric-measures|exit-1', 'convert', W('Soccer field: about 100 [m]', [[
   same(Y, 'numberline', lines(eY, [['Line 1: 3 jumps of 2/3 first. Then 2/3 more. We land on _2 2/3_, not 4. *False*.', L(N, e(8, '2 2/3'))], ['Line 2: ( ) first is 4/3. 3 jumps of 4/3 land on _4_. *True*.', L(A)], ['Line 3: 1/9 is farther right than 1/12. So 1/9 > 1/12. *True*.', ln(9, { 0: '0', 9: '1' }, [], [[1, '1/9', 'O']]), ln(12, { 0: '0', 12: '1' }, [], [[1, '1/12', 'G']])], [fY, L([], [[8, '2 2/3', 'a'], [12, '4', 'a']])]], 'The number farther right is greater.', '*2 2/3* is not *4*.')); }
 { const t = tk(12, i => i % 4 ? null : i / 4), L = (u, ...p) => ln(12, Object.assign({}, t, { 4: '1 ' + u, 8: '2 ' + u, 12: '3 ' + u }), [], p), a = L('m', [7, 'adult', 'i'], [8, '', 'a']), m = L('m', [8, 'door', 'a']), l = L('L', [8, 'big bottle', 'a']), k = L('kg', [8, 'pineapple', 'a']);
   same('g5-metric-measures|youdo-9', 'numberline', lines('[a door], [a big bottle], [a pineapple]', [['Find ~2 m~ on the line. It is a little taller than an adult.', a], ['A *door* is about 2 m tall.', m], ['Find ~2 L~. A *big water bottle* holds about 2 L.', m, l], ['Find ~2 kg~. A *pineapple* can be about 2 kg. One way: *a door*, *a big bottle* and *a pineapple*. Other things work too.', m, l, k]], 'm is for how tall, L for how much it holds, kg for mass.', 'The number is 2. The *units* change.')); }
+
+/* ---- an old end that said only the estimate */
+{ const T = { 0: '0', 1: '500', 2: '1,000', 3: '1,500', 4: '2,000', 5: '2,500', 6: '3,000' }, J = Array.from({ length: 6 }, (_, i) => [i, i + 1, '500']), K = 'g4-multiply-a-2-digit-number-by-a-2-digit-number|exit-1';
+  swap(K, 'numberline', 'numberline', work('lines', { eq: '50 × 60 = [3,000]', S: [
+    ['47 is close to ~50~. 63 is close to ~60~. So think of 50 × 60.', { n: 6, t: T, nm: '' }],
+    ['50 × 10 = 500. Jump 500 six times: 50 × 60 = _3,000_.', { n: 6, t: T, nm: '', j: J, p: [[6, '', 'O']] }],
+    ['Khadija says 423. It is before 500. 423 is *far too small*.', { n: 6, t: T, nm: '', p: [[0.85, '423', 'O'], [6, '', 'a']] }],
+    ['Khadija did not write the 0 for the 6 tens. 50 × 60 = *3,000*, and 47 × 63 = *2,961*.', { n: 6, t: T, nm: '', p: [[5.92, '2,961', 'a']] }]],
+    why: '2,820 and 141 make 2,961.', echo: '*50* times *60* is *3,000*.' })); }
