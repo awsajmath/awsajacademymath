@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 4, "2": "Are the 2 groups equal?"},
   "goal": "We decide: is each group of 6 grapes half?",
   "steps": [
    "Count the groups: 2.",
@@ -17,6 +18,7 @@
   "keep": [{"k": "own", "marks": [["t", 143, 88, "1", "b", 26], ["t", 437, 88, "2", "b", 26]], "crop": [0, 0, 580, 112]}, {"k": "own", "marks": [["t", 143, 88, "6 grapes", "b", 26], ["t", 437, 88, "6 grapes", "b", 26]], "crop": [0, 0, 580, 112]}, [{"k": "own", "crop": [0, 0, 580, 70], "h": 90}, {"k": "gk", "p": [["eq", "6 = 6", 38], ["t", "equal groups", "k", 26]]}], [{"k": "own", "crop": [0, 0, 580, 70], "h": 90}, {"k": "gk", "p": [["eq", "Half of 12 is {b:6}", 38], ["opt", [["Yes", "now"], ["No", "dim"]]]]}]]
  },
  "exit-1": {
+  "asks": {"n": 3, "2": "Can halves be 5 and 2?"},
   "goal": "We decide: are the groups of 5 and 2 halves?",
   "steps": [
    "Count each group: 5 and 2.",
@@ -80,6 +82,7 @@
   "fill": ["6"]
  },
  "wedo-0": {
+  "asks": {"n": 3, "1": "Are 2 and 4 the same?"},
   "goal": "We decide: are the groups halves?",
   "steps": [
    "Count each group: 2 and 4.",
@@ -110,6 +113,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Can halves have 3 groups?"},
   "goal": "We decide: which picture shows halves?",
   "steps": [
    "Look at A: 1 and 5. Not equal. No.",
@@ -143,6 +147,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "The groups are equal. Is each group half?"},
   "goal": "We decide: is half of the stars circled?",
   "steps": [
    "Count the stars in the ring: 4.",
@@ -174,6 +179,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Are the 2 groups equal?"},
   "goal": "We decide: is Jaber right that each of the 2 groups is half?",
   "steps": [
    "Count the groups: 2.",
@@ -205,6 +211,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "Do both groups have the same number?"},
   "goal": "We decide: are the groups halves?",
   "steps": [
    "Count each group: 2 and 2.",
@@ -235,6 +242,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "Can halves be 1 and 3?"},
   "goal": "We decide: are the groups halves?",
   "steps": [
    "Count each group: 1 and 3.",
@@ -298,6 +306,7 @@
   "fill": ["8"]
  },
  "youdo-3": {
+  "asks": {"n": 4, "0": "Are the 2 groups in A equal?"},
   "goal": "We decide: which picture shows halves?",
   "steps": [
    "A has 4 and 4. Equal. Yes.",
@@ -330,6 +339,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Are the groups equal?"},
   "goal": "We decide: is half of the counters circled?",
   "steps": [
    "Count the counters in the ring: 5.",
@@ -361,6 +371,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Are 4 and 2 equal?"},
   "goal": "We decide: is half of the counters circled?",
   "steps": [
    "Count the counters in the ring: 4.",
@@ -392,6 +403,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "How many more does group B need?"},
   "goal": "We find: one that works.",
   "steps": [
    "Count: 5 and 3. They are not equal.",
@@ -409,6 +421,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Each group is half of ?."]}]]], "write": [[{"k": "own", "marks": [["t", 168.6, 38.7, "5", "k", 30], ["t", 468.7, 38.7, "3", "k", 30]]}, {"k": "eq", "rows": ["Each group is half of ?."]}], [{"k": "own", "marks": [["paint", "M407 142a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "b"], ["paint", "M495 142a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "b"]]}, {"k": "eq", "rows": ["Each group is half of ?."]}], [{"k": "own", "marks": [["paint", "M407 142a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "b"], ["paint", "M495 142a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "b"], ["t", 168.6, 38.7, "5", "k", 30], ["t", 468.7, 38.7, "5", "k", 30]]}, {"k": "eq", "rows": ["Each group is half of ?."]}], [{"k": "own", "marks": [["paint", "M407 142a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "b"], ["paint", "M495 142a19 19 0 1 0 38 0a19 19 0 1 0 -38 0z", "b"]]}, {"k": "eq", "rows": ["Each group is half of 10."]}]]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "How many counters are in half?"},
   "goal": "We find: half of the counters, and circle it.",
   "steps": [
    "Draw a box with 2 equal parts.",
@@ -425,6 +438,7 @@
   "answer": "Circle 5 counters. Each group is half of 10."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "What numbers do we say?"},
   "goal": "We find: how many apples?",
   "steps": [
    "Touch each apple once.",
@@ -440,6 +454,7 @@
   "answer": "There are 5 apples."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which is less: 1 ten or 2 tens?"},
   "goal": "We find: the greater number, 12 or 21.",
   "steps": [
    "Compare the tens: 1 and 2.",
@@ -471,6 +486,7 @@
   "keep": [{"k": "gk", "p": [["cu", [[4, "r"], [4, "b"]], {"per": 4}], ["eq", "{r:4} + {b:4}", 44]]}, 0, {"k": "gk", "p": [["cu", [[4, "r"], [4, "b"]], {"per": 4}], ["eq", "{r:4} + {b:4} = [8]", 44]]}]
  },
  "warm-0": {
+  "asks": {"n": 3, "2": "Which number tells how many cubes?"},
   "goal": "We find: how many cubes there are.",
   "steps": [
    "Touch each cube once.",
@@ -499,6 +515,7 @@
   }
  },
  "warm-1": {
+  "asks": {"n": 3, "2": "Which shape has 3 sides?"},
   "goal": "We find: the triangle.",
   "steps": [
    "A triangle has 3 straight sides and 3 corners.",
@@ -522,6 +539,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Are 3 and 2 the same?"},
   "goal": "We decide: are the 2 groups equal?",
   "steps": [
    "Count plate 1: 3 circles.",
@@ -547,6 +565,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "How many rings do you see?"},
   "goal": "We find: how many groups are circled.",
   "steps": [
    "Each ring is 1 group. Do not count the stars.",
@@ -570,6 +589,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "How many dots go on plate B?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 3 dots on plate A.",

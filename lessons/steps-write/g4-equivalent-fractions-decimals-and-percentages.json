@@ -260,6 +260,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Which is 75 out of 100: 0.75 or 34%?"},
   "goal": "We decide: which are equal to 3/4?",
   "steps": [
    "3/4 is 75 out of 100.",
@@ -297,6 +298,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "How many hundredths are the same as 0.3?"},
   "goal": "We decide: is each one true or false?",
   "steps": [
    "1/5 = 20/100 = 0.2, not 0.15. False.",
@@ -328,6 +330,7 @@
   "answer": "No. 1/4 = 25/100 = 0.25. 0.4 is 4 tenths, which is 2/5."
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "Which is more: 30% or 25%?"},
   "goal": "We decide: which is larger, 3/10 or 25%?",
   "steps": [
    "Change to one form: percents.",
@@ -406,6 +409,7 @@
   "answer": "452 − 178 = 274."
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Which percent could be between 25% and 50%?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "1 fourth = 25%.",

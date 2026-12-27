@@ -442,6 +442,21 @@ ADDED = {'G1.MD.2': {'G1_Compare_lengths_with_a_string': ['Exit ticket 2', 'You 
          'DOMAIN.G4.G': {'G4_Sort_shapes_by_lines_and_angles': ['Exit ticket 2']}}
 
 
+# one lesson's question in place of another's, on one version only (27 Dec): with the lessons across a 100 on Priority, its test
+# would ask three column additions and no column subtraction. {(unit, version): {lesson chosen: lesson asked instead}}
+INSTEAD = {('G2.NBT.2', 'priority'): {'G2_Add_two_numbers_no_exchange': 'G2_Subtract_two_numbers_across_a_10'}}
+
+
+def with_instead(uid, tr, ls, chosen, untested):
+    """chosen and untested with the INSTEAD lessons changed over, in calendar order."""
+    new = INSTEAD.get((uid, tr)) or {}; by = {l.L['id']: l for l in ls}; chosen, untested = list(chosen), list(untested)
+    for a, b in new.items():
+        i = next((i for i, (l, _k) in enumerate(chosen) if l.L['id'] == a), None)
+        if i is None or by.get(b) not in untested: continue
+        untested[untested.index(by[b])] = chosen[i][0]; chosen[i] = (by[b], chosen[i][1])
+    return sorted(chosen, key=lambda x: ls.index(x[0])), sorted(untested, key=ls.index)
+
+
 def with_added(uid, tr, ls, g, pick):
     """pick: a choose function. It chooses from the other lessons; then the ADDED ones join, in calendar order."""
     new = ADDED.get(uid) or {}
@@ -542,6 +557,7 @@ def build_items(uid, tr, by, tw, bor=()):
     u = unit_info(uid); g = u['grade']
     ls = by[tr]
     chosen, untested = with_added(uid, tr, ls, g, choose)
+    if (uid, tr) in INSTEAD: chosen, untested = with_instead(uid, tr, ls, chosen, untested)
     if bor:
         more = choose_borrowed(uid, bor, chosen, g)
         untested = list(untested) + [l for l in bor if l not in more]

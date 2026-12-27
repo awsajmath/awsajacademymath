@@ -31,6 +31,7 @@
   "answer": "4 × 5 = 20."
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "The numbers change places. Does the total change?"},
   "boxes": ["="],
   "goal": "We decide: <, > or = for 4 × 5 and 5 × 4. We explain.",
   "steps": [
@@ -49,6 +50,7 @@
   "keep": [{"k": "own", "marks": [["ring", -2, 30, 168, 140], ["t", 82, 230, "20", "r", 43]], "crop": [-4, -6, 374, 250]}, {"k": "own", "marks": [["ring", 232, -3, 136, 170], ["t", 82, 230, "20", "r", 43], ["t", 300, 230, "20", "b", 43]], "crop": [-4, -6, 374, 250]}, [{"k": "own", "marks": [["t", 82, 230, "20", "r", 43], ["t", 300, 230, "20", "b", 43]], "crop": [-4, -6, 374, 250]}, {"k": "eq", "rows": ["20 = 20"]}], [{"k": "own", "marks": [["t", 82, 230, "20", "r", 43], ["t", 300, 230, "20", "b", 43]], "crop": [-4, -6, 374, 250]}, {"k": "gk", "p": [["eq", "4 × 5 {b:=} 5 × 4", 38]]}]]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Do fewer parts make each part smaller or bigger?"},
   "goal": "We decide: <, > or = for 20 ÷ 4 and 20 ÷ 5.",
   "steps": [
    "Same whole: 20.",
@@ -96,6 +98,7 @@
   "answer": "2 × 6 < 7 × 2."
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "Do more parts make each part smaller or bigger?"},
   "goal": "We decide: <, > or = for 15 ÷ 3 and 15 ÷ 5.",
   "steps": [
    "Same whole: 15.",
@@ -112,6 +115,7 @@
   "answer": "15 ÷ 3 > 15 ÷ 5."
  },
  "pre-0": {
+  "asks": {"n": 4, "1": "How do we say 5 × 4 with the words “groups of”?"},
   "goal": "We decide: what does 5 × 4 mean? 5 groups of 4, or 5 + 4?",
   "steps": [
    "Read × as groups of.",
@@ -127,6 +131,7 @@
   "answer": "5 × 4 means 5 groups of 4."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "How can we write 2 rows of 5 with ×?"},
   "goal": "We decide: which shows 2 rows of 5: 2 × 5 or 2 × 4?",
   "steps": [
    "Count the rows: 2.",
@@ -205,6 +210,7 @@
   "answer": "0, 1 or 2 (any number less than 3)."
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "The factors change places. Does the total change?"},
   "goal": "We decide: <, > or = for 3 × 6 and 6 × 3.",
   "steps": [
    "Look at the numbers: 3 and 6 on both sides.",
@@ -235,6 +241,7 @@
   "answer": "5 × 2 > 4 × 2."
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "Which is less: 3 groups of 4 or 3 groups of 5?"},
   "goal": "We decide: <, > or = for 3 pairs of facts.",
   "steps": [
    "6 × 5 and 5 × 6: the factors change places. =.",
@@ -281,6 +288,7 @@
   "answer": "24 ÷ 2 > 24 ÷ 3, 30 ÷ 10 < 30 ÷ 6, 16 ÷ 2 > 16 ÷ 4."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Which is more: 3 slices or 4 slices?"},
   "goal": "We decide: which has more, a bowl or a plate? 12 slices into 4 bowls, or onto 3 plates.",
   "steps": [
    "Share 12 into 4 bowls: 12 ÷ 4 = 3 in each bowl.",
@@ -297,6 +305,7 @@
   "answer": "12 ÷ 4 = 3, 12 ÷ 3 = 4. A plate has more."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "How many are in 4 groups of 8?"},
   "goal": "We decide: is Laith right that 8 × 4 is more than 4 × 8?",
   "steps": [
    "8 × 4 is 8 groups of 4: 32.",

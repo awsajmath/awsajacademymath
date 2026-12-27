@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 8, "6": "We counted 5 sides. There is 1 more. What number is next?"},
   "goal": "We find: how many sides a hexagon has.",
   "steps": [
    "Put a finger on one side. Mark it.",
@@ -15,6 +16,7 @@
   "answer": "A hexagon has 6 sides."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which is less: 3 tens or 5 tens?"},
   "goal": "We find: < or > for 435 and 453.",
   "steps": [
    "The hundreds are the same. Compare the tens: 3 and 5.",
@@ -30,6 +32,7 @@
   "answer": "435 < 453."
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "What is the value of each digit in 844?"},
   "goal": "We find: the parts of 844.",
   "steps": [
    "Write 844 in a place value chart. Hundreds: 8. Tens: 4. Ones: 4.",
@@ -279,6 +282,7 @@
   "answer": "963 ÷ 3 = 321. 884 ÷ 4 = 221."
  },
  "warm-3": {
+  "asks": {"n": 4, "2": "The minute hand starts at the 6. Where does it stop?"},
   "goal": "We find: 20 minutes after 3:30.",
   "steps": [
    "Start at 3:30.",
@@ -312,6 +316,7 @@
   "keep": [0, {"k": "gk", "p": [["pw", "728", ["700", "28"]], ["eq", "700 ÷ 7 = [100]", 34], ["eq", "28 ÷ 7 = [4]", 34]]}, {"k": "gk", "p": [["b10", 1, 0, 4], ["eq", "100 + 4 = [?]", 34]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["1", "0", "4"]], {}], ["opt", ["a) 14", ["b) 104", "now"], "c) 114", "d) 1,004"]]]}]
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Break 408 into hundreds and ones. What is 408 ÷ 4?"},
   "goal": "We decide: true or false for each one.",
   "steps": [
    "862 ÷ 2: 400 + 30 + 1 = 431. True.",

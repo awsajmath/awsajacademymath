@@ -106,6 +106,7 @@
   "keep": [[{"k": "box", "l": 2, "w": 2, "h": 1, "cubes": true, "t": "1 layer: 2 rows of 2"}], [{"k": "box", "l": 2, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["2 × 2 = 4"], "size": 36}], [{"k": "box", "l": 2, "w": 2, "h": 2, "cubes": true, "t": "2 layers of 4 cubes"}], [{"k": "box", "l": 2, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["4 × 2 = ?"], "size": 36}], [{"k": "box", "l": 2, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["4 × 2 = 8"], "size": 34}]]
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "How many cubes do you count?"},
   "goal": "We find: how many cubes there are.",
   "steps": [
    "Touch each cube once as you count it.",
@@ -140,6 +141,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "How many cubes do you count?"},
   "goal": "We find: the volume of the tower in cm³.",
   "steps": [
    "Touch each cube once as you count it.",
@@ -228,6 +230,7 @@
   "answer": "3"
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Do we measure volume in cm² or cm³?"},
   "goal": "We decide: True or False for each one.",
   "steps": [
    "A cube 1 cm on each edge is 1 cm³. True.",
@@ -338,6 +341,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 5, "1": "We need 7 cubes. How many more go on the 4 cubes?"},
   "goal": "We find: a way to draw a solid with a volume of 7 cubes.",
   "steps": [
    "Take 7 cubes. Put 4 cubes in a layer: 2 rows of 2.",
@@ -386,6 +390,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "B is taller. Do we compare the height or the number of cubes?"},
   "goal": "We decide: which shape has the greater volume?",
   "steps": [
    "A has 2 rows of 3 cubes: 6 cm³.",
@@ -456,6 +461,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Where can we draw the other cubes?"},
   "goal": "We find: a way to draw a solid with a volume of 8 cubes.",
   "steps": [
    "Build a solid with 8 cubes first.",

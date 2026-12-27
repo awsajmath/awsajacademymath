@@ -46,6 +46,7 @@
   "answer": "6 × 4 = 24."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "The short hand is past which number: 3 or 4?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12: 5, 10, 15, 20, 25, 30, 35, 40, 45. Then count on the small marks in 1s: 46, 47.",
@@ -104,6 +105,7 @@
   "fill": ["6"]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "What do we know about opposite sides of a rectangle?"},
   "goal": "We find: the length of the bottom of the rectangle.",
   "steps": [
    "The top and the bottom are opposite sides.",
@@ -660,6 +662,7 @@
   "keep": [{"k": "own", "marks": [["line", 112, 58, 112, 288, "o"]]}, {"k": "own", "marks": [["line", 112, 58, 112, 288, "o"], ["line", 210.6, 58, 210.6, 189.4, "r"], ["line", 342, 189.4, 342, 288, "r"]]}, [{"k": "own", "marks": [["line", 112, 58, 112, 288, "o"], ["line", 210.6, 58, 210.6, 189.4, "r"], ["line", 342, 189.4, 342, 288, "r"]], "h": 300}, {"k": "gk", "p": [["eq", "4 + 3 = [?]", 36]]}], [{"k": "own", "marks": [["line", 112, 58, 112, 288, "o"], ["line", 210.6, 58, 210.6, 189.4, "r"], ["line", 342, 189.4, 342, 288, "r"], ["fill", 50, 150, 54, 52, "w"], ["t", 58, 176, "7 cm", "b", 30]], "h": 300}, {"k": "gk", "p": [["eq", "4 + 3 = {b:7} cm", 36]]}]]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Which 3 different numbers add to 11?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "The left side is the whole: 11 cm.",

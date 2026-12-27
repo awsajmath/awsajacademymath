@@ -16,6 +16,7 @@
   "answer": "From 3:40 to 4:15 is 35 minutes."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Do we say 16 when we count in 6s?"},
   "goal": "We decide: which numbers are multiples of 6?",
   "steps": [
    "Count in 6s: 6, 12, 18, 24, 30, 36.",
@@ -56,6 +57,7 @@
   "answer": "7 × 8 = 56."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 4. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 6,482 rounded to the nearest 1,000.",
   "steps": [
    "Circle the thousands digit: 6.",

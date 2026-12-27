@@ -103,6 +103,7 @@
   "answer": "805 − 368 = 437."
  },
  "warm-1": {
+  "asks": {"n": 5, "3": "Which is less: 3 parts or 5 parts?"},
   "goal": "We decide: <, > or = for 3 eighths and 5 eighths.",
   "steps": [
    "Draw 2 bars the same length, each in 8 equal parts.",
@@ -136,6 +137,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "How many X marks did you count?"},
   "goal": "We find: how many X marks are above 3.",
   "steps": [
    "Find 3 on the number line.",
@@ -167,6 +169,7 @@
   "answer": "3 shells are 1 3/4 inches long."
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "What number is under the tallest stack?"},
   "goal": "We find: the most common length.",
   "steps": [
    "Each X is 1 object. Look at the stacks of Xs.",
@@ -215,6 +218,7 @@
   "answer": "2 sticks are 1 3/4 inches long."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "Which is more: 1 fourth or 3 fourths?"},
   "goal": "We find: the longer length, 2 1/4 inches or 2 3/4 inches.",
   "steps": [
    "Both lengths have 2 whole inches.",
@@ -304,6 +308,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 5, "3": "2 1⁄2 comes again. Where does its X go?"},
   "goal": "We find: where to draw an X for each leaf.",
   "steps": [
    "There are 6 leaves. We need 6 X marks.",
@@ -351,6 +356,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 5, "3": "1 1⁄2 comes again. Where do we put its X?"},
   "goal": "We find: where to draw an X for each ribbon.",
   "steps": [
    "There are 6 ribbons. We need 6 X marks.",
@@ -398,6 +404,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Which lengths come more than 1 time?"},
   "goal": "We find: where to draw an X for each stick.",
   "steps": [
    "There are 5 sticks. We need 5 X marks.",
@@ -436,6 +443,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 5, "3": "Which length comes again?"},
   "goal": "We find: where to draw an X for each key.",
   "steps": [
    "There are 6 keys. We need 6 X marks. The line goes up in fourths.",
@@ -483,6 +491,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "We need 6 X marks. Where can the others go?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "3 inches needs the most X marks.",
@@ -500,6 +509,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["x", 36.0, 136, 28, 28], ["x", 306.0, 136, 28, 28], ["x", 306.0, 94, 28, 28], ["x", 306.0, 52, 28, 28], ["x", 576.0, 136, 28, 28], ["x", 576.0, 94, 28, 28]]}]}
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "How many X marks are really above 3?"},
   "goal": "We decide: are 4 straws 3 inches long?",
   "steps": [
    "Each X is 1 straw.",
@@ -530,6 +540,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Which length needs only 1 more X to have 3?"},
   "goal": "We find: one that works.",
   "steps": [
    "4 and a half inches has the most: 3 X marks.",
@@ -548,6 +559,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["x", 306.0, 52, 28, 28], ["x", 576.0, 94, 28, 28]]}]}
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "Which length comes again?"},
   "goal": "We find: where the Xs go on the line plot.",
   "steps": [
    "Read each crayon length in the table: 2, 2 1/2, 3, 2 1/2.",

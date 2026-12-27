@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 4, "1": "Count the shaded parts. How many eighths are there?"},
   "goal": "We find: how many eighths are shaded.",
   "steps": [
    "Count all the equal parts: 8. Each part is 1 eighth.",
@@ -45,6 +46,7 @@
   "answer": "36 ÷ 4 = 9."
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "How can we share 4 parts between 2 colors?"},
   "goal": "We find: 2 different sums that make 4/6.",
   "steps": [
    "Draw a bar in 6 equal parts. Shade 4 parts.",
@@ -63,6 +65,7 @@
   "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "1/6", "b"], [1, "1/6", "b"], [1, "1/6", "b"], [1, "1/6", "b"], [1, "", "w"], [1, "", "w"]]}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "1/6", "b"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "gk", "p": [["eq", "4/6 = 1/6 + 3/6", 34]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "1/6", "b"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "", "w"], [1, "", "w"]]}, {"lab": "", "parts": [[1, "1/6", "b"], [1, "1/6", "b"], [1, "1/6", "g"], [1, "1/6", "r"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "gk", "p": [["eq", "4/6 = 1/6 + 3/6", 34], ["eq", "4/6 = 2/6 + 1/6 + 1/6", 34]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "1/6", "b"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "1/6", "g"], [1, "", "w"], [1, "", "w"]]}, {"lab": "", "parts": [[1, "1/6", "b"], [1, "1/6", "b"], [1, "1/6", "g"], [1, "1/6", "r"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "gk", "p": [["eq", "4/6 = {b:1/6} + {b:3/6}", 34], ["eq", "4/6 = {b:2/6} + {b:1/6} + {b:1/6}", 34]]}]]
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "How can we make 3 parts with only 2 colors?"},
   "goal": "We find: 2 different sums that make 3/8.",
   "steps": [
    "Draw a bar in 8 equal parts. Shade 3 parts.",
@@ -79,6 +82,7 @@
   "answer": "3/8 = 1/8 + 1/8 + 1/8 and 3/8 = 1/8 + 2/8"
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "How many whole bars do we shade for 2 1⁄8?"},
   "goal": "We find: 2 1/8 as a sum of wholes and eighths.",
   "steps": [
    "Draw 3 bars. Split each bar into 8 equal parts.",
@@ -95,6 +99,7 @@
   "note": "The guide has no worked answer for this problem; the answer is taken from the key."
  },
  "wedo-0": {
+  "asks": {"n": 3, "1": "How can we share 5 parts between 2 colors?"},
   "goal": "We find: a sum of 2 parts that makes 5/6.",
   "steps": [
    "Draw a bar in 6 equal parts. Shade 5 parts.",
@@ -109,6 +114,7 @@
   "answer": "For example 5/6 = 2/6 + 3/6 (or 1/6 + 4/6)"
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "What fraction is each shaded part?"},
   "goal": "We find: 4/5 as a sum of unit fractions.",
   "steps": [
    "Draw a bar in 5 equal parts. Shade 4 parts.",
@@ -123,6 +129,7 @@
   "answer": "4/5 = 1/5 + 1/5 + 1/5 + 1/5"
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "What is another way to share 5 parts between 2 colors?"},
   "goal": "We find: 2 different sums that make 5/7.",
   "steps": [
    "Draw a bar in 7 equal parts. Shade 5 parts.",
@@ -238,6 +245,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "How many steps is the orange jump?"},
   "goal": "We find: a sum for 5/6 from the 2 jumps.",
   "steps": [
    "Each step on the line is 1/6.",
@@ -269,6 +277,7 @@
   "fill": ["3/6", "3"]
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "How many parts are orange? What fraction is that?"},
   "goal": "We find: the 2 colored parts that make 4/5.",
   "steps": [
    "The bar has 5 equal parts. Each part is 1/5.",
@@ -336,6 +345,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "How many equal parts are in 1 whole bar?"},
   "goal": "We find: 1 1/4 as a sum of fourths.",
   "steps": [
    "1 1/4 is 1 whole and 1 fourth.",
@@ -366,6 +376,7 @@
   "box": ["4"]
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "How many parts are orange? What fraction is that?"},
   "goal": "We find: the 2 colored parts that make 5/8.",
   "steps": [
    "The bar has 8 equal parts. Each part is 1/8.",
@@ -397,6 +408,7 @@
   "box": ["2", "3"]
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "How many parts are green? What fraction is that?"},
   "goal": "We find: the 3 colored parts that make 6/7.",
   "steps": [
    "The bar has 7 equal parts. Each part is 1/7.",
@@ -429,6 +441,7 @@
   "box": ["1", "2", "3"]
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "How many steps is the orange jump?"},
   "goal": "We find: a sum for 6/10 from the 2 jumps.",
   "steps": [
    "Each step on the line is 1/10.",
@@ -530,6 +543,7 @@
   "fill": ["1", "3"]
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "How many equal parts are in 1 whole bar?"},
   "goal": "We find: 1 2/5 as a sum of fifths.",
   "steps": [
    "1 2/5 is 1 whole and 2 fifths.",

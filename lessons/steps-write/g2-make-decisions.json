@@ -31,6 +31,7 @@
   "answer": "Half of 18 = 9."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which is less: 0 tens or 9 tens?"},
   "goal": "We find: the greater number, 409 or 490.",
   "steps": [
    "The hundreds are the same. Compare the tens: 0 and 9.",
@@ -94,6 +95,7 @@
   "keep": [0, {"k": "gk", "p": [["nl", 40, 70, 1, {"m": {"45": "b", "65": "r"}, "l": [40, 70], "j": [[65, 45, "−20", 1]]}], ["eq", "65 − 20 = 45", 34]]}, {"k": "gk", "p": [["nl", 40, 70, 1, {"m": {"45": "b", "65": "r"}, "l": [40, 70], "j": [[65, 45, "−20", 0], [45, 46, "+1", 1]]}], ["eq", "45 + 1 = [?]", 34]]}, {"k": "gk", "p": [["eq", "45 + 1 = [46]", 34], ["eq", "65 − 19 = [46]", 34]]}]
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "We know the parts. How do we find the whole?"},
   "goal": "We decide: add or subtract?",
   "steps": [
    "“Altogether” asks for the whole.",
@@ -110,6 +112,7 @@
   "keep": [{"k": "gk", "p": [["bar", [["", [[10, "whole: ?", "e"]]]], {}]]}, {"k": "gk", "p": [["bar", [["", [[6, "part: 6", "r"], [4, "part: 4", "b"]]]], {"top": "whole: ?"}]]}, {"k": "gk", "p": [["bar", [["", [[6, "6", "r"], [4, "4", "b"]]]], {"top": "?"}], ["eq", "6 + 4 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["", [[6, "6", "r"], [4, "4", "b"]]]], {"top": "10"}], ["eq", "6 {b:+} 4 = {b:10}", 44], ["opt", ["add +", "subtract −"], {}]]}]
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "How do we find how big the gap is?"},
   "goal": "We decide: add or subtract?",
   "steps": [
    "The difference is the gap between 2 numbers.",
@@ -126,6 +129,7 @@
   "keep": [{"k": "gk", "p": [["bar", [["A", [[9, "9", "r"]]], ["B", [[5, "5", "b"]]]], {}]]}, {"k": "gk", "p": [["bar", [["A", [[9, "9", "r"]]], ["B", [[5, "5", "b"], [4, "?", "e"]]]], {}]]}, {"k": "gk", "p": [["bar", [["A", [[9, "9", "r"]]], ["B", [[5, "5", "b"], [4, "?", "e"]]]], {}], ["eq", "9 and 5: take 5 from 9", 30]]}, {"k": "gk", "p": [["bar", [["A", [[9, "9", "r"]]], ["B", [[5, "5", "b"], [4, "4", "e"]]]], {}], ["eq", "9 {b:−} 5 = {b:4}", 44], ["opt", ["add +", "subtract −"], {}]]}]
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "We spend money. Do we add or subtract?"},
   "goal": "We decide: + or − for each story.",
   "steps": [
    "A: the ? is the whole. Put 34 and 25 together: add.",
@@ -143,6 +147,7 @@
   "keep": [1, 2, 3, {"k": "gk", "p": [["row", ["t", "34 and 25 altogether", "k", 26], ["opt", ["A +", "A −"], {}], {"gap": 20}], ["row", ["t", "50, spent 20", "k", 26], ["opt", ["B +", "B −"], {}], {"gap": 20}], ["row", ["t", "72 and 43, the gap", "k", 26], ["opt", ["C +", "C −"], {}], {"gap": 20}]]}]
  },
  "youdo-2": {
+  "asks": {"n": 5, "2": "How do we find the gap between 2 numbers?"},
   "goal": "We decide: which number sentence finds how much more?",
   "steps": [
    "Sara has 52 and Bilal has 24.",

@@ -60255,5 +60255,767 @@ null,
 ],
 "why": "5/4 is greater than 1, so 5/4 of 20 is greater than 20."
 }
+},
+"c0e4fff2988e": {
+"l": "g4-add-two-mixed-numbers",
+"q": "youdo-7"
+},
+"5e704f9cc412": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Add and subtract any two fractions</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">★ Find <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">3</span></span> + <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">4</span></span>. Circle the answer.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 289 135\" width=\"289\" height=\"135\"><line x1=\"20.6\" y1=\"66.4\" x2=\"59.4\" y2=\"66.4\" stroke=\"#222\" stroke-width=\"2.5\"></line><text x=\"40.0\" y=\"54.400000000000006\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" text-anchor=\"middle\">1</text><text x=\"40.0\" y=\"113.44\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" text-anchor=\"middle\">3</text><text x=\"100.2\" y=\"83.2\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" text-anchor=\"middle\">+</text><line x1=\"141.0\" y1=\"66.4\" x2=\"179.8\" y2=\"66.4\" stroke=\"#222\" stroke-width=\"2.5\"></line><text x=\"160.4\" y=\"54.400000000000006\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" text-anchor=\"middle\">1</text><text x=\"160.4\" y=\"113.44\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"220.60000000000002\" y=\"83.2\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" text-anchor=\"middle\">=</text><text x=\"265.0\" y=\"83.2\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" text-anchor=\"middle\">?</text></svg></div><div class=\"frame\"><span class=\"spick\"><span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">7</span></span></span>  <span class=\"spick\"><span class=\"sfrac\"><span class=\"fn\">7</span><span class=\"fd\">12</span></span></span>  <span class=\"spick\"><span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">12</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 7/12</div></section>",
+"card": "<h4>Teaching point</h4><p>1/3 = 4/12 and 1/4 = 3/12. 4/12 + 3/12 = 7/12.</p><h4>How to do it</h4><ol><li>Find a common denominator: 12.</li><li>Change both fractions to twelfths.</li><li>Add the numerators.</li></ol><h4>ELL access</h4><p>Students say: “I make the parts / the *same size*. | 4/12 + 3/12 / = [7/12].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put a 1/3 strip and a 1/4 strip end to end.</li><li>Match them with twelfths. Count.</li></ol><h5>Visual</h5><ol><li>Draw 2 bars of the same length. Cut both into 12 equal parts.</li><li>Shade 1/3 and 1/4. Count the twelfths.</li></ol><h5>Teacher words</h5><p>“Do not add the denominators. 7/12 means 7 parts of the same size.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionstrips&quot;}, {&quot;k&quot;: &quot;fractionlines&quot;}, {&quot;k&quot;: &quot;fractionbar&quot;}]\"></div>",
+"l": "g5-add-and-subtract-any-two-fractions",
+"q": "youdo-2",
+"write": {
+"answer": "1/3 + 1/4 = 7/12.",
+"goal": "We find: 1/3 + 1/4.",
+"pic": {
+"make": [
+[
+"Put a 1/3 strip and a 1/4 strip end to end.",
+{
+"k": "bar",
+"rows": [
+{
+"lab": "sum",
+"parts": [
+[
+4,
+"1/3",
+"o"
+],
+[
+3,
+"1/4",
+"g"
+],
+[
+5,
+"",
+"w"
+]
+]
+}
+]
+}
+],
+[
+"Put twelfths under them. How many fit under 1/3?",
+{
+"k": "bar",
+"rows": [
+{
+"lab": "sum",
+"parts": [
+[
+4,
+"1/3",
+"o"
+],
+[
+3,
+"1/4",
+"g"
+],
+[
+5,
+"",
+"w"
+]
+]
+},
+{
+"lab": "twelfths",
+"parts": [
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+]
+]
+}
+]
+}
+],
+[
+"4 fit under 1/3. How many fit under 1/4? How many in all?",
+{
+"k": "bar",
+"rows": [
+{
+"lab": "sum",
+"parts": [
+[
+4,
+"1/3",
+"o"
+],
+[
+3,
+"1/4",
+"g"
+],
+[
+5,
+"",
+"w"
+]
+]
+},
+{
+"lab": "twelfths",
+"parts": [
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"y"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+]
+]
+}
+]
+}
+]
+],
+"see": [
+[
+"Look at the denominators, 3 and 4. The parts are not the same size.",
+{
+"k": "own",
+"marks": []
+}
+],
+[
+"Find a number in both lists: 3, 6, 9, 12 and 4, 8, 12.",
+{
+"k": "eq",
+"rows": [
+"3, 6, 9, 12",
+"4, 8, 12"
+]
+}
+],
+[
+"Cut both bars into 12 equal parts. How many twelfths is each one?",
+{
+"as": "bar",
+"items": [
+[
+1,
+3,
+"?/12",
+"o",
+4
+],
+[
+1,
+4,
+"?/12",
+"g",
+3
+]
+],
+"k": "frac"
+}
+],
+[
+"1/3 = 4/12 and 1/4 = 3/12. Put the twelfths together. How many are there?",
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+1,
+"",
+"o"
+],
+[
+1,
+"",
+"o"
+],
+[
+1,
+"",
+"o"
+],
+[
+1,
+"",
+"o"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+]
+],
+"under": [
+[
+0,
+3,
+"4/12"
+],
+[
+4,
+6,
+"3/12"
+]
+]
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"4/12 + 3/12 = ?"
+]
+}
+]
+],
+[
+"Look at your sum. Find it in the list.",
+{
+"items": [
+"2/7",
+"7/12",
+"2/12"
+],
+"k": "cards"
+}
+]
+]
+},
+"say": [
+"Make the parts the same size.",
+"4 twelfths and 3 twelfths.",
+"The sum is 7/12."
+],
+"steps": [
+"3 and 4 are both factors of 12. Use twelfths.",
+"3 × 4 = 12, so 1/3 = 4/12.",
+"4 × 3 = 12, so 1/4 = 3/12.",
+"Add the numerators: 4 + 3 = 7.",
+"So 1/3 + 1/4 = 7/12. Circle 7/12."
+],
+"why": "We can add parts only when they are the same size.",
+"keep": [
+{
+"k": "frac",
+"as": "bar",
+"items": [
+[
+1,
+3,
+"1/3",
+"o"
+],
+[
+1,
+4,
+"1/4",
+"g"
+]
+]
+},
+[
+{
+"k": "frac",
+"as": "bar",
+"items": [
+[
+1,
+3,
+"4/12",
+"o",
+4
+],
+[
+1,
+4,
+"1/4",
+"g"
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"1/3 = 4/12"
+],
+"size": 32
+}
+],
+[
+{
+"k": "frac",
+"as": "bar",
+"items": [
+[
+1,
+3,
+"4/12",
+"o",
+4
+],
+[
+1,
+4,
+"3/12",
+"g",
+3
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"1/4 = 3/12"
+],
+"size": 32
+}
+],
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+1,
+"",
+"o"
+],
+[
+1,
+"",
+"o"
+],
+[
+1,
+"",
+"o"
+],
+[
+1,
+"",
+"o"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+]
+],
+"under": [
+[
+0,
+3,
+"4/12"
+],
+[
+4,
+6,
+"3/12"
+]
+]
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"4/12 + 3/12 = ?"
+],
+"size": 32
+}
+],
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+1,
+"",
+"o"
+],
+[
+1,
+"",
+"o"
+],
+[
+1,
+"",
+"o"
+],
+[
+1,
+"",
+"o"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"g"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+],
+[
+1,
+"",
+"w"
+]
+],
+"under": [
+[
+0,
+6,
+"7/12"
+]
+]
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"1/3 + 1/4 = ?"
+],
+"size": 32
+}
+]
+],
+"fill": [
+"7/12"
+]
+}
+},
+"67a7fa52f9c9": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Divide decimals by integers</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">★★ Use short division: 11.2 ÷ 8</div><div class=\"pvis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 246 108\" width=\"246\" height=\"108\"><rect x=\"8\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"8\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"54\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"54\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"100\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"100\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"146\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"146\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"192\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"192\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><path d=\"M 54 96 L 54 54 L 238 54\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\"></path><text x=\"31.0\" y=\"87.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8</text><text x=\"77.0\" y=\"87.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"123.0\" y=\"87.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><circle cx=\"169.0\" cy=\"86.0\" r=\"4.5\" fill=\"#222\"></circle><circle cx=\"169.0\" cy=\"40.0\" r=\"4.5\" fill=\"#222\"></circle><text x=\"215.0\" y=\"87.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text></svg></div><div class=\"frame\">11.2 ÷ 8 = <span class=\"jbox\" data-an=\"1.4\"><span class=\"jd\"><span class=\"kd ans\">1.4</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 1.4</div></section>",
+"card": "<h4>Teaching point</h4><p>11 ones ÷ 8 = 1 r 3. Exchange the 3 ones for 30 tenths.</p><h4>How to do it</h4><ol><li>1. 11 ones ÷ 8 = 1 r 3.</li><li>2. Exchange 3 ones: 32 tenths.</li><li>3. 32 tenths ÷ 8 = 4 tenths.</li><li>4. 11.2 ÷ 8 = 1.4.</li></ol><h4>ELL access</h4><p>Students say: “11 ÷ 8 = [1 r 3]. / I *exchange* 3 ones / for 30 tenths. | 32 tenths ÷ 8 = [4] tenths. / 11.2 ÷ 8 = [1.4].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Show 11.2. Exchange the 1 ten for 10 ones: 11 ones.</li><li>Share 11 ones into 8 rows: 1 each, 3 left.</li><li>Exchange 3 ones: 32 tenths. Share: 4 each. 1.4.</li></ol><h5>Visual</h5><ol><li>Draw a bar of 11.2 cut into 8 equal parts.</li><li>Each part is 1.4.</li></ol><h5>Teacher words</h5><p>“11 ones ÷ 8 = 1, 3 left. The 3 left become 30 tenths.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;÷&quot;, &quot;a&quot;: &quot;11.2&quot;, &quot;b&quot;: 8, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;, &quot;t&quot;], &quot;digits&quot;: &quot;11.2&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 11.2, &quot;groups&quot;: 8, &quot;each&quot;: &quot;?&quot;, &quot;answer&quot;: 1.4}]\"></div>",
+"l": "g5-divide-decimals-by-integers",
+"q": "youdo-3",
+"write": {
+"answer": "11.2 ÷ 8 = 1.4.",
+"goal": "We find: 11.2 ÷ 8 with short division.",
+"keep": [
+1,
+2,
+3,
+3,
+4,
+[
+{
+"k": "eq",
+"rows": [
+"11.2 ÷ 8 = [1.4]"
+]
+}
+]
+],
+"say": [
+"I look at 11 ones.",
+"I exchange 3 ones for 30 tenths.",
+"11.2 ÷ 8 = 1.4."
+],
+"steps": [
+"Write 8 outside and 11.2 inside. Put the point on top.",
+"1 ten will not share into 8. Look at 11 ones.",
+"Ones: 11 ÷ 8 = 1 r 3.",
+"Exchange 3 ones for 30 tenths: 30 + 2 = 32 tenths.",
+"Tenths: 32 ÷ 8 = 4.",
+"So 11.2 ÷ 8 = 1.4."
+],
+"why": "We share each place in turn. What is left becomes 10 times as many of the next place."
+}
+},
+"a5d64058d9f5": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Divide decimals by integers</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">★★ Use short division: 15.2 ÷ 4</div><div class=\"pvis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 246 108\" width=\"246\" height=\"108\"><rect x=\"8\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"8\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"54\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"54\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"100\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"100\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"146\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"146\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"192\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"192\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><path d=\"M 54 96 L 54 54 L 238 54\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\"></path><text x=\"31.0\" y=\"87.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"77.0\" y=\"87.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"123.0\" y=\"87.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><circle cx=\"169.0\" cy=\"86.0\" r=\"4.5\" fill=\"#222\"></circle><circle cx=\"169.0\" cy=\"40.0\" r=\"4.5\" fill=\"#222\"></circle><text x=\"215.0\" y=\"87.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text></svg></div><div class=\"frame\">15.2 ÷ 4 = <span class=\"jbox\" data-an=\"3.8\"><span class=\"jd\"><span class=\"kd ans\">3.8</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 3.8</div></section>",
+"card": "<h4>Teaching point</h4><p>15 ones ÷ 4 = 3 r 3. Exchange the 3 ones for 30 tenths.</p><h4>How to do it</h4><ol><li>1. 15 ones ÷ 4 = 3 r 3.</li><li>2. Exchange 3 ones: 32 tenths.</li><li>3. 32 tenths ÷ 4 = 8 tenths.</li><li>4. 15.2 ÷ 4 = 3.8.</li></ol><h4>ELL access</h4><p>Students say: “15 ÷ 4 = [3 r 3]. / I *exchange* 3 ones / for 30 tenths. | 32 tenths ÷ 4 = [8] tenths. / 15.2 ÷ 4 = [3.8].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Show 15.2. Exchange the 1 ten for 10 ones: 15 ones.</li><li>Share 15 ones into 4 rows: 3 each, 3 left.</li><li>Exchange 3 ones: 32 tenths. Share: 8 each. 3.8.</li></ol><h5>Visual</h5><ol><li>Draw a bar of 15.2 cut into 4 equal parts.</li><li>Each part is 3.8.</li></ol><h5>Teacher words</h5><p>“15 ones ÷ 4 = 3, 3 left. The 3 left become 30 tenths.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;÷&quot;, &quot;a&quot;: &quot;15.2&quot;, &quot;b&quot;: 4, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;, &quot;t&quot;], &quot;digits&quot;: &quot;15.2&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 15.2, &quot;groups&quot;: 4, &quot;each&quot;: &quot;?&quot;, &quot;answer&quot;: 3.8}]\"></div>",
+"l": "g5-divide-decimals-by-integers",
+"q": "youdo-3",
+"write": {
+"answer": "15.2 ÷ 4 = 3.8.",
+"goal": "We find: 15.2 ÷ 4 with short division.",
+"keep": [
+1,
+2,
+3,
+3,
+4,
+[
+{
+"k": "eq",
+"rows": [
+"15.2 ÷ 4 = [3.8]"
+]
+}
+]
+],
+"say": [
+"I look at 15 ones.",
+"I exchange 3 ones for 30 tenths.",
+"15.2 ÷ 4 = 3.8."
+],
+"steps": [
+"Write 4 outside and 15.2 inside. Put the point on top.",
+"1 ten will not share into 4. Look at 15 ones.",
+"Ones: 15 ÷ 4 = 3 r 3.",
+"Exchange 3 ones for 30 tenths: 30 + 2 = 32 tenths.",
+"Tenths: 32 ÷ 4 = 8.",
+"So 15.2 ÷ 4 = 3.8."
+],
+"why": "We share each place in turn. What is left becomes 10 times as many of the next place."
+}
+},
+"2023a20493d0": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Divide decimals by integers</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">★★ Use short division: 15.2 ÷ 8</div><div class=\"pvis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 246 108\" width=\"246\" height=\"108\"><rect x=\"8\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"8\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"54\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"54\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"100\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"100\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"146\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"146\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"192\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"192\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><path d=\"M 54 96 L 54 54 L 238 54\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\"></path><text x=\"31.0\" y=\"87.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8</text><text x=\"77.0\" y=\"87.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"123.0\" y=\"87.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><circle cx=\"169.0\" cy=\"86.0\" r=\"4.5\" fill=\"#222\"></circle><circle cx=\"169.0\" cy=\"40.0\" r=\"4.5\" fill=\"#222\"></circle><text x=\"215.0\" y=\"87.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text></svg></div><div class=\"frame\">15.2 ÷ 8 = <span class=\"jbox\" data-an=\"1.9\"><span class=\"jd\"><span class=\"kd ans\">1.9</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 1.9</div></section>",
+"card": "<h4>Teaching point</h4><p>15 ones ÷ 8 = 1 r 7. Exchange the 7 ones for 70 tenths.</p><h4>How to do it</h4><ol><li>1. 15 ones ÷ 8 = 1 r 7.</li><li>2. Exchange 7 ones: 72 tenths.</li><li>3. 72 tenths ÷ 8 = 9 tenths.</li><li>4. 15.2 ÷ 8 = 1.9.</li></ol><h4>ELL access</h4><p>Students say: “15 ÷ 8 = [1 r 7]. / I *exchange* 7 ones / for 70 tenths. | 72 tenths ÷ 8 = [9] tenths. / 15.2 ÷ 8 = [1.9].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Show 15.2. Exchange the 1 ten for 10 ones: 15 ones.</li><li>Share 15 ones into 8 rows: 1 each, 7 left.</li><li>Exchange 7 ones: 72 tenths. Share: 9 each. 1.9.</li></ol><h5>Visual</h5><ol><li>Draw a bar of 15.2 cut into 8 equal parts.</li><li>Each part is 1.9.</li></ol><h5>Teacher words</h5><p>“15 ones ÷ 8 = 1, 7 left. The 7 left become 70 tenths.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;÷&quot;, &quot;a&quot;: &quot;15.2&quot;, &quot;b&quot;: 8, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;, &quot;t&quot;], &quot;digits&quot;: &quot;15.2&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 15.2, &quot;groups&quot;: 8, &quot;each&quot;: &quot;?&quot;, &quot;answer&quot;: 1.9}]\"></div>",
+"l": "g5-divide-decimals-by-integers",
+"q": "youdo-3",
+"write": {
+"answer": "15.2 ÷ 8 = 1.9.",
+"goal": "We find: 15.2 ÷ 8 with short division.",
+"keep": [
+1,
+2,
+3,
+3,
+4,
+[
+{
+"k": "eq",
+"rows": [
+"15.2 ÷ 8 = [1.9]"
+]
+}
+]
+],
+"say": [
+"I look at 15 ones.",
+"I exchange 7 ones for 70 tenths.",
+"15.2 ÷ 8 = 1.9."
+],
+"steps": [
+"Write 8 outside and 15.2 inside. Put the point on top.",
+"1 ten will not share into 8. Look at 15 ones.",
+"Ones: 15 ÷ 8 = 1 r 7.",
+"Exchange 7 ones for 70 tenths: 70 + 2 = 72 tenths.",
+"Tenths: 72 ÷ 8 = 9.",
+"So 15.2 ÷ 8 = 1.9."
+],
+"why": "We share each place in turn. What is left becomes 10 times as many of the next place."
+}
 }
 }

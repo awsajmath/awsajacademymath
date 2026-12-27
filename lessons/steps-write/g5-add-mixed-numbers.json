@@ -16,6 +16,7 @@
   "answer": "9 × 4 = 36."
  },
  "warm-2": {
+  "asks": {"n": 5, "3": "Which has more hundredths: 0.60 or 0.66?"},
   "goal": "We find: the greatest number, 0.6, 0.06 or 0.66.",
   "steps": [
    "Write a 0 at the end so each has 2 decimal places: 0.60, 0.06, 0.66.",

@@ -357,6 +357,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "What is 5 take away 3?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Try First 5.",
@@ -426,6 +427,7 @@
   "note": "The student may cross out any 2 counters."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "What is 8 take away 3?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "There are 8 counters first.",

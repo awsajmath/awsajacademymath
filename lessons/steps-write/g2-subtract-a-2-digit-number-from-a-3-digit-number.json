@@ -16,6 +16,7 @@
   "answer": "14 − 6 = 8."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Start at 50. Where do 25 and 10 more take us?"},
   "goal": "We find: the total of 50 dh, 25 dh and 10 dh.",
   "steps": [
    "Start with the biggest coin: 50 dh.",
@@ -31,6 +32,7 @@
   "answer": "The total is 85 dirhams."
  },
  "warm-2": {
+  "asks": {"n": 9, "4": "There are no tens. What do we write in the tens?"},
   "goal": "We find: the number for 4 hundreds, 0 tens, 7 ones.",
   "steps": [
    "Hundreds: 4. Tens: 0. Ones: 7.",

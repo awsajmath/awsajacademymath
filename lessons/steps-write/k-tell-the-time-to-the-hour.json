@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 6, "0": "What is a side of a shape?"},
   "goal": "We find: how many sides a square has.",
   "steps": [
    "Put a finger on one side. Mark the start.",
@@ -32,6 +33,7 @@
   "answer": "5 + 5 = 10."
  },
  "warm-0": {
+  "asks": {"n": 3, "2": "What number did you say last?"},
   "goal": "We find: how many cars?",
   "steps": [
    "Touch each car once.",
@@ -47,6 +49,7 @@
   "answer": "There are 7 cars."
  },
  "warm-2": {
+  "asks": {"n": 5, "3": "How many ones are there after the ten?"},
   "goal": "We find: 1 ten and 7 ones = ?",
   "steps": [
    "1 ten is 10.",
@@ -62,6 +65,7 @@
   "answer": "1 ten and 7 ones is 17."
  },
  "ido-0": {
+  "asks": {"n": 3, "1": "Which number tells the hour?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The minute hand points to 12. That means o’clock.",
@@ -77,6 +81,7 @@
   "answer": "The hour hand points to 3. It is 3 o’clock."
  },
  "ido-1": {
+  "asks": {"n": 3, "1": "What does the short hand point to?"},
   "goal": "We find: where the hands go for 10 o’clock.",
   "steps": [
    "O’clock: the long hand goes all the way around, back to the top.",
@@ -92,6 +97,7 @@
   "answer": "The long hand points to 12. The short hand points to 10."
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "Which number tells the hour?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 12. That means o’clock.",
@@ -107,6 +113,7 @@
   "answer": "The time is 8 o’clock."
  },
  "wedo-2": {
+  "asks": {"n": 3, "2": "Where do both hands point?"},
   "goal": "We find: where the hands go for 4 o’clock.",
   "steps": [
    "O’clock: the long hand goes all the way around, back to the top.",
@@ -122,6 +129,7 @@
   "answer": "The long hand points to 12. The short hand points to 4."
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "Which number tells the hour?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 12. That means o’clock.",
@@ -137,6 +145,7 @@
   "answer": "The time is 2 o’clock."
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "Which number does the short hand point to?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 12. That means o’clock.",
@@ -152,6 +161,7 @@
   "answer": "The time is 6 o’clock."
  },
  "youdo-3": {
+  "asks": {"n": 3, "2": "Where do both hands point?"},
   "goal": "We find: where the hands go for 1 o’clock.",
   "steps": [
    "O’clock: the long hand goes all the way around, back to the top.",
@@ -167,6 +177,7 @@
   "answer": "The long hand points to 12. The short hand points to 1."
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "Which number tells the hour?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 12. That means o’clock.",
@@ -184,6 +195,7 @@
   "keep": [{"k": "own"}, {"k": "own"}, {"k": "gk", "p": [["clk", 7, 0, {"r": 100}], ["t", "7 o’clock", "b", 34]]}]
  },
  "youdo-2": {
+  "asks": {"n": 5, "1": "Which number does the short hand point to?"},
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to 12. That means o’clock.",
@@ -201,6 +213,7 @@
   "answer": "The time is 11 o’clock. Circle 11 o’clock."
  },
  "exit-1": {
+  "asks": {"n": 6, "3": "Which number is at the top?"},
   "goal": "We decide: where the minute hand points at 5 o’clock.",
   "steps": [
    "O’clock: the minute hand goes all the way around, back to the top.",
@@ -218,6 +231,7 @@
   "answer": "At 5 o’clock, the minute hand points to 12."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "When do we eat lunch?"},
   "goal": "We find: which comes first in the day?",
   "steps": [
    "We eat breakfast in the morning.",
@@ -256,6 +270,7 @@
   "fill": ["12"]
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Which hand is not short?"},
   "goal": "We find: the longer hand.",
   "steps": [
    "Trace the blue hand. It is short.",
@@ -279,6 +294,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "Which clock has the short hand on 9?"},
   "goal": "We find: the clock that shows 9 o’clock.",
   "steps": [
    "All the long hands point to 12. They show o’clock.",
@@ -313,6 +329,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Does the short hand point to 12?"},
   "goal": "We decide: is it 12 o’clock?",
   "steps": [
    "The long hand points to 12. It is o’clock.",
@@ -346,6 +363,7 @@
   "fill": ["5"]
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Where can the hour hand point?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "The minute hand is on 12. It is an o’clock time.",
@@ -360,7 +378,7 @@
    "It could be 2 o’clock."
   ],
   "answer": "It could be 2 o’clock · It could be 6 o’clock · It could be 10 o’clock. All 12 o’clock times are right: 1 to 12.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["It could be ? o’clock."]}]], "write": [{"k": "eq", "rows": ["It could be ? o’clock."]}, {"k": "eq", "rows": ["It could be ? o’clock."]}, {"k": "eq", "rows": ["It could be 2 o’clock."]}, {"k": "eq", "rows": ["It could be 2 o’clock.", "It could be 6 o’clock.", "It could be 10 o’clock."]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["It could be ? o’clock."]}]], "write": [[{"k": "pad", "h": 280, "marks": [["path", "M190 140a130 130 0 1 0 260 0a130 130 0 1 0 -260 0z", "k"], ["t", 372, 49.9, "1", "k", 27], ["t", 410.1, 88, "2", "k", 27], ["t", 424, 140, "3", "k", 27], ["t", 410.1, 192, "4", "k", 27], ["t", 372, 230.1, "5", "k", 27], ["t", 320, 244, "6", "k", 27], ["t", 268, 230.1, "7", "k", 27], ["t", 229.9, 192, "8", "k", 27], ["t", 216, 140, "9", "k", 27], ["t", 229.9, 88, "10", "k", 27], ["t", 268, 49.9, "11", "k", 27], ["t", 320, 36, "12", "k", 27], ["line", 320, 140, 320, 56, "r"], ["dot", 320, 140, "k"]]}, {"k": "eq", "rows": ["It could be ? o’clock."]}], [{"k": "pad", "h": 280, "marks": [["path", "M190 140a130 130 0 1 0 260 0a130 130 0 1 0 -260 0z", "k"], ["t", 372, 49.9, "1", "k", 27], ["t", 410.1, 88, "2", "k", 27], ["t", 424, 140, "3", "k", 27], ["t", 410.1, 192, "4", "k", 27], ["t", 372, 230.1, "5", "k", 27], ["t", 320, 244, "6", "k", 27], ["t", 268, 230.1, "7", "k", 27], ["t", 229.9, 192, "8", "k", 27], ["t", 216, 140, "9", "k", 27], ["t", 229.9, 88, "10", "k", 27], ["t", 268, 49.9, "11", "k", 27], ["t", 320, 36, "12", "k", 27], ["line", 320, 140, 320, 56, "r"], ["dot", 320, 140, "k"], ["ring", 351, 31.9, 42, 36], ["ring", 389.1, 70, 42, 36], ["ring", 403, 122, 42, 36], ["ring", 389.1, 174, 42, 36], ["ring", 351, 212.1, 42, 36], ["ring", 299, 226, 42, 36], ["ring", 247, 212.1, 42, 36], ["ring", 208.9, 174, 42, 36], ["ring", 195, 122, 42, 36], ["ring", 208.9, 70, 42, 36], ["ring", 247, 31.9, 42, 36], ["ring", 299, 18, 42, 36]]}, {"k": "eq", "rows": ["It could be ? o’clock."]}], [{"k": "pad", "h": 280, "marks": [["path", "M190 140a130 130 0 1 0 260 0a130 130 0 1 0 -260 0z", "k"], ["t", 372, 49.9, "1", "k", 27], ["t", 410.1, 88, "2", "k", 27], ["t", 424, 140, "3", "k", 27], ["t", 410.1, 192, "4", "k", 27], ["t", 372, 230.1, "5", "k", 27], ["t", 320, 244, "6", "k", 27], ["t", 268, 230.1, "7", "k", 27], ["t", 229.9, 192, "8", "k", 27], ["t", 216, 140, "9", "k", 27], ["t", 229.9, 88, "10", "k", 27], ["t", 268, 49.9, "11", "k", 27], ["t", 320, 36, "12", "k", 27], ["line", 320, 140, 320, 56, "r"], ["line", 320, 140, 368.5, 112, "b"], ["dot", 320, 140, "k"]]}, {"k": "eq", "rows": ["It could be 2 o’clock."]}], [{"k": "pad", "h": 280, "marks": [["path", "M190 140a130 130 0 1 0 260 0a130 130 0 1 0 -260 0z", "k"], ["t", 372, 49.9, "1", "k", 27], ["t", 410.1, 88, "2", "k", 27], ["t", 424, 140, "3", "k", 27], ["t", 410.1, 192, "4", "k", 27], ["t", 372, 230.1, "5", "k", 27], ["t", 320, 244, "6", "k", 27], ["t", 268, 230.1, "7", "k", 27], ["t", 229.9, 192, "8", "k", 27], ["t", 216, 140, "9", "k", 27], ["t", 229.9, 88, "10", "k", 27], ["t", 268, 49.9, "11", "k", 27], ["t", 320, 36, "12", "k", 27], ["line", 320, 140, 320, 56, "r"], ["line", 320, 140, 368.5, 112, "b"], ["dot", 320, 140, "k"]]}, {"k": "eq", "rows": ["It could be 2 o’clock.", "It could be 6 o’clock.", "It could be 10 o’clock."]}]]}
  },
  "youdo-4": {
   "goal": "We find: the time that comes next.",
@@ -398,6 +416,7 @@
   "fill": ["4"]
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "When do we eat lunch?"},
   "goal": "We find: the better time for lunch at school.",
   "steps": [
    "Clock A shows 3 o’clock.",
@@ -432,6 +451,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Which comes first: 6 or 8?"},
   "goal": "We find: who goes to bed first?",
   "steps": [
    "Khawla goes to bed at 6 o’clock.",
@@ -465,6 +485,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Does the short hand point to 12?"},
   "goal": "We decide: is it 12 o’clock?",
   "steps": [
    "The long hand points to 12. It is o’clock.",
@@ -485,6 +506,7 @@
   ]
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Where does the hour hand go?"},
   "goal": "We find: one that works.",
   "steps": [
    "I am at school at 9 o’clock.",

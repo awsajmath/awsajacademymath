@@ -275,6 +275,7 @@
   "answer": "The missing number is 300."
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "Does a cup hold more or less than 1 L?"},
   "goal": "We decide: the better estimate for the cup and the bucket.",
   "steps": [
    "1 L is 1,000 mL.",
@@ -307,6 +308,7 @@
   "answer": "50 more than 100 is 150."
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "Which unit fits the clip? Which unit fits the rice?"},
   "goal": "We decide: g or kg for each thing.",
   "steps": [
    "g is for light things. kg is for heavy things.",
@@ -324,6 +326,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["row", ["em", "📎", "paper clip"], ["opt", [["g", "now"], ["kg", "dim"]], {}], {"gap": 50}], ["row", ["sh", [[30, 0], [70, 0], [62, 18], [95, 60], [95, 100], [5, 100], [5, 60], [38, 18]], {"c": "y", "z": 90, "lab": "bag of rice"}], ["opt", [["g", "dim"], ["kg", "now"]], {}], {"gap": 50}]]}]
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Is 100 L too small or too big for a bottle?"},
   "goal": "We decide: how much water is in a big bottle?",
   "steps": [
    "1 mL is a few drops: too small.",
@@ -355,6 +358,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Do we measure a school bag in g or kg?"},
   "goal": "We decide: is a school bag about 3 g?",
   "steps": [
    "1 paper clip is about 1 g.",
@@ -405,6 +409,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["200 mL + ? mL + ? mL = 1,000 mL"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["200 mL + ? mL + ? mL = 1,000 mL"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["fill", 76, 238.0, 100, 44.0, "b"], ["line", 76, 238.0, 176, 238.0, "b"], ["t", 126.0, 310, "200 mL", "r", 26], ["fill", 284, 215.0, 100, 67.0, "b"], ["line", 284, 215.0, 384, 215.0, "b"], ["t", 334.0, 310, "300 mL", "r", 26], ["fill", 492, 169.0, 100, 113.0, "b"], ["line", 492, 169.0, 592, 169.0, "b"], ["t", 542.0, 310, "500 mL", "r", 26]]}, {"k": "eq", "rows": ["200 mL + 300 mL + 500 mL = 1,000 mL"]}]]}
  },
  "exit-1": {
+  "asks": {"n": 3, "1": "Which is heavy: 2 g or 2 kg?"},
   "goal": "We decide: the better estimate for the mass of a melon.",
   "steps": [
    "Think of a melon. It is heavy to lift.",
