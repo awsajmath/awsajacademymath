@@ -152,7 +152,7 @@
   const den = d => d === 10 ? -1 : d === 100 ? -2 : d === 1000 ? -3 : null;
   function frac(a, b, o) {
     o = o || {}; let n = a, d = b, w = ''; if (den(d) == null) { const D1 = [10, 100, 1000].find(x => x % d === 0); if (!D1) return null; n = a * D1 / d; w = `Make the bottom number ${fn(D1)}. ${d} × ${D1 / d} = ${fn(D1)}, so ${a} × ${D1 / d} = ${fn(n)}: ${a}/${b} = ${n}/${D1}.`; d = D1; } const p = den(d), v = rnd(n / d), f = `${a}/${b}`, st = w ? [{ s: w, R: [{ d: { 0: 0 }, gap: times(-p, i => -i - 1), l: '' }] }] : []; if (w && n >= d) return null;
-    const e = x => `So ${f} = {a:${x}}.${o.end ? ' ' + o.end : ''}`, eq = o.eq || eqn(`${f} = [${o.vt || fn(v)}]`), vt = o.vt || (w ? fn(v) : v.toFixed(-p));
+    const e = x => `So ${f} = ${o.mid && w ? `{a:${n}}/${fn(d)} = ` : ''}{a:${x}}.${o.end ? ' ' + o.end : ''}`, eq = o.eq || eqn(`${f} = [${o.vt || fn(v)}]`), vt = o.vt || (w ? fn(v) : v.toFixed(-p));
     if (n >= 10 && n < d) return units(n, p, { st, eq, lead: `${n}/${d} is ${nm(p, n)}. `, vt, end: e, echo: `${f} is {b:${vt}}.`, why: o.why });
     if (n >= d) return null; return plan({ eq, st: st.concat({ s: `${n}/${d} is {y:${nm(p, n)}}. Find the ${many(p)} place.`, R: [{ d: {}, gap: [0].concat(times(-p, i => -i - 1)), l: '' }], lit: [p] }, { s: `Write ${n} in the ${many(p)} place.`, R: [some(v.toFixed(-p), [p])], lit: [p] }, p < -1 ? { s: `There are no ones and no ${orL(times(-p - 1, i => many(-i - 1)))}. Write 0 there.`, R: [row(v.toFixed(-p), { l: '' })], lit: times(-p, i => -i) } : { s: 'There are no ones. Write 0 there.', R: [row(v.toFixed(-p), { l: '' })], lit: [0] }), end: { s: e(vt), why: o.why || `The ${many(p)} are the ${['first', 'second', 'third'][-p - 1]} place after the point.`, echo: `${f} is {b:${vt}}.`, R: [row(v.toFixed(-p))], blue: cell(0, p) } });
   }
@@ -637,7 +637,7 @@
     [/^write 1\/4 and 11\/20 as hundredths/i, () => ps([['1/4', frac(1, 4, { end: '1/4 = {a:25/100} = {a:0.25}.' }), 0.25], ['11/20', frac(11, 20, { end: '11/20 = {a:55/100} = {a:0.55}.' }), 0.55]])],
     [/says, “ ?3\/20 = 0\.3/i, () => frac(3, 20, { end: 'It is not 0.3: {a:Disagree}.' })],
     [/^(?:match\. use each decimal once\..*?|write )((?:\d\/\d+|7\/20)) (?:=|and) ?(4\/5|\d\/\d+)(?: = (\d\/\d+) =)?/i, m => { const L = m.slice(1).filter(Boolean).map(t => t.split('/').map(Number)); return ps(L.map(([a, b]) => [`${a}/${b}`, frac(a, b), a / b])); }],
-    [/^write (\d+)\/(\d+) as a decimal\. \1\/\2 = /i, m => frac(+m[1], +m[2])],
+    [/^write (\d+)\/(\d+) as a decimal\. \1\/\2 = /i, m => frac(+m[1], +m[2], { mid: 1 })],
     [/^write 3\/100 as a decimal\. write 0\.06 as a fraction/i, () => ps([['3/100 as a decimal', frac(3, 100), 0.03], ['0.06 as a fraction', toFrac('0.06'), '6/100']])],
     [/^(\d+)\/(\d+) = ?$/i, m => frac(+m[1], +m[2])],
     [/^which percent is equal to the fraction\? circle it\. 17\/20/i, () => toPct('17/20', { end: 'Circle {a:c)}.' })],
