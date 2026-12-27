@@ -112,11 +112,19 @@
     S.S.forEach(s => { const E = [...s.querySelectorAll('rect,circle,ellipse,polygon,path,line')].filter(e => !e.closest('defs, clipPath')); if (E.length > 1200) return; const used = new Set();
       Object.keys(ART).map(k => [k, listOf(k)]).filter(q => q[1].L.length > 1).sort((a, b) => b[1].L.length - a[1].L.length).forEach(([k, { L, at }]) => { const n = L.length, tags = L.map(q => q[0]).join();
         for (let i = 0; i + n <= E.length; i++) { if (used.has(i) || E[i].tagName !== L[0][0] || used.has(i + n - 1)) continue; const G = E.slice(i, i + n); if (G.map(e => e.tagName).join() !== tags) continue; const g = shapeList(G); if (!g || !near(g, L)) continue;
-          const c = at < 0 ? '' : hex(G[at].getAttribute('fill')), o = out.find(q => q.k === k && q.c === c); if (o) o.n++; else out.push({ k, n: 1, c }); (S.each = S.each || []).push({ c, e: E[i] }); const B = G.map(e => e.getBoundingClientRect()); (S.at = S.at || []).push({ x: Math.min(...B.map(b => b.left)), y: Math.min(...B.map(b => b.top)), r: Math.max(...B.map(b => b.right)), b: Math.max(...B.map(b => b.bottom)) }); for (let j = i; j < i + n; j++) used.add(j); i += n - 1; } }); });
+          const c = at < 0 ? '' : hex(G[at].getAttribute('fill')), o = out.find(q => q.k === k && q.c === c); if (o) o.n++; else out.push({ k, n: 1, c }); (S.each = S.each || []).push({ k, c, e: E[i] }); const B = G.map(e => e.getBoundingClientRect()); (S.at = S.at || []).push({ x: Math.min(...B.map(b => b.left)), y: Math.min(...B.map(b => b.top)), r: Math.max(...B.map(b => b.right)), b: Math.max(...B.map(b => b.bottom)) }); for (let j = i; j < i + n; j++) used.add(j); i += n - 1; } }); });
     return S.th = out;
   }
   // the one kind of picture on the slide, when there are n of it (for a counting tool that has no picture named)
   const oneKind = n => { const t = things(), k = [...new Set(t.map(q => q.k))]; return k.length === 1 && t.reduce((a, q) => a + q.n, 0) === n ? k[0] : ''; };
+  // the picture a counting tool uses for its n things. One the slide or the problem has stays; else the slide's own: its one kind when there are n of
+  // it, or plain counters when it shows n dots or counters (stars for the 3 dots of a die are not the same thing)
+  function kindFor(k, n) {
+    const S = read(); k = String(k || 'counter').toLowerCase(); if (!S) return k; const T = things(), q = k in ALIAS ? ALIAS[k] : k, b = q.replace(/s$/, ''); if (T.some(t => t.k === q) || (k !== 'counter' && b && probText(S).toLowerCase().includes(b.slice(0, 5)))) return k;
+    const o = oneKind(n) || oneKind(2 * n); if (o) return o; if (k === 'counter' || T.length || !ART[q]) return k; const sum = L => L.reduce((a, g) => a + g.k, 0); return sum(S.disc) === n || sum(S.dot) === n || /\b(fingers?|dots?|counters?)\b/i.test(probText(S)) ? 'counter' : k;
+  }
+  // the colors of the things of one kind, one by one, when they are not all the same (5 beanbags in 5 colors)
+  function eachOf(k) { const S = read(); if (!S) return null; things(); k = k in ALIAS ? ALIAS[k] : k; const L = (S.each || []).filter(t => t.k === k && t.c).sort((a, b) => a.e.compareDocumentPosition(b.e) & 4 ? -1 : 1).map(t => t.c === ART[k][0] ? t.c.slice(0, 6) + (t.c[6] === 'f' ? 'e' : (parseInt(t.c[6], 16) + 1).toString(16)) : t.c); return new Set(L).size > 1 ? L : null; }      // (one step off the drawing's own color: art() takes that one for "none asked")
   const ALIAS = { mug: 'cup', bear: 'teddy', tin: 'can', ladybird: 'ladybug', candy: 'sweet', starfish: '', palmtree: 'palm' };
   const kit = {}; [['red', '#e5484d #e53935 #e04b3c'], ['blue', '#3b7dd8 #3b82f6 #4a90e2 #1e6fd9'], ['green', '#2fb36b #3fae5a #5cb85c'], ['yellow', '#f5c518 #fdd835 #f5d04a'], ['orange', '#f28c28 #f5a623'], ['purple', '#9b59b6'], ['pink', '#ec7fb0 #ec4f9b'], ['brown', '#9c6b3f #a9713d #c98d4a']].forEach(([n, l]) => l.split(' ').forEach(h => { kit[h] = PAINT[n]; }));
   // the colors the kit gives a thing when nobody asks for one: they count as 'no color asked'
@@ -177,7 +185,7 @@
     const th = things().map(q => ({ c: q.c, n: name(q.c), k: q.n })).filter(q => q.n), like = isN ? byColor(S.like) : []; if (th.length && isN) th.push(...byColor(alike(S.T, S.at || [])).filter(q => !th.some(g => g.n === q.n)));
     const P = isN ? [S.disc, S.cube, th].filter(s => s.length) : [], mine = MINE.test(ctx.def.key);
     // no counter, cube or known picture: things that look alike (5 dates, 7 wavy counters); then black dots
-    const guess = isN && !P.length && like.length; if (guess) P.push(like); if (mine && S.dot.length) { if (/^(dice|dotcards)$/.test(ctx.def.key)) P.length = 0; if (!P.length || (guess && S.dot[0].k > 2 && DOTS.test(S.el.textContent || ''))) { P.length = 0; P.push(S.dot); } }
+    const guess = isN && !P.length && like.length && !things().length; if (guess) P.push(like); if (mine && S.dot.length) { if (/^(dice|dotcards)$/.test(ctx.def.key)) P.length = 0; if (!P.length || (guess && S.dot[0].k > 2 && DOTS.test(S.el.textContent || ''))) { P.length = 0; P.push(S.dot); } }
     // "Color the others yellow": the steps say 3 are yellow, the slide has no yellow yet
     [...text.matchAll(new RegExp(`(\\d+) (?:are|is) (${WORDS})\\b`, 'g'))].forEach(m => P.forEach((s, i) => { if (!s.some(q => q.n === m[2])) P[i] = s.concat({ c: PAINT[m[2]], n: m[2], k: +m[1] }); }));
     // the problem's own words: "Color 6 red, 2 yellow, 2 blue" (nothing has a color on the slide yet)
@@ -260,7 +268,7 @@
     const E = [...v.querySelectorAll('rect,circle,ellipse,polygon,polyline,path,line,text,tspan')].filter(e => (!e._sl || ctx.sl.O) && !e.closest('defs, clipPath, .pw-lab, .pw-arrow, .pw-arrowh')).map(e => { const q = getComputedStyle(e); return [e, e._f0 || (e._f0 = hex(q.fill)), hex(q.stroke)]; });
     // counter by counter, in the slide's order (a part-whole model: the whole from the first one, each part from its own)
     const O = ctx.sl.O, of = ctx.sl.of; if (O) { const at = {}, base = { w: 0 }; if (ctx.def.key === 'partwhole') { let n = 0; partsOf(ctx).forEach((g, i) => { base['p' + i] = n; n += g.k; }); }
-      E.forEach(([e, f, k]) => { if (!/^(circle|rect)$/.test(e.tagName) || !of.includes(f)) return; e._sl = 1; const p = (e.closest('[data-c]') || { dataset: {} }).dataset.c || 'w', i = (base[p] || 0) + (at[p] = (at[p] || 0) + 1) - 1, c = O[i]; if (!c) return; if (e.style.fill !== c) e.style.fill = c; if (k) e.style.stroke = dark(c); if (light(c) > .55) lit.push(e); }); }
+      E.forEach(([e, f, k]) => { if (!/^(circle|rect)$/.test(e.tagName) || !of.includes(f)) return; e._sl = 1; const p = (e.closest('[data-c]') || { dataset: {} }).dataset.c || 'w', i = (base[p] || 0) + (at[p] = (at[p] || 0) + 1) - 1, c = O[i] || (of.includes(f) && '#7d8a99'); if (!c) return; if (e.style.fill !== c) e.style.fill = c; if (k) e.style.stroke = dark(c); if (light(c) > .55) lit.push(e); }); }
     const ring = ctx.sl.ring || {}, rings = [];
     E.forEach(([e, f, k]) => { if (e._sl) return; e._sl = 1; const an = e.matches('.pw-c.ans'); if (an) k = ''; const c = M[f] || (ctx.sl.C && f === '#1857b8' && e.tagName === 'circle' ? ctx.sl.C : ''); if (c) { const w = /^(text|tspan)$/.test(e.tagName); e.style.fill = w && light(c) > .55 ? dark(c) : c; if (light(c) > .55 && !w) lit.push(e); if (k && !M[k] && name(k) && name(k) !== 'blue' && k !== f && light(k) < light(f)) e.style.stroke = dark(c); } if (M[k]) e.style.stroke = M[k]; if (ring[f] && !Object.keys(ctx.s.ring || {}).length && /^(circle|rect)$/.test(e.tagName)) rings.push([e, c || f]); });
     // a counter with its number on it needs no ring
@@ -269,5 +277,5 @@
     // a white number on a color that is now light is hard to read
     if (lit.length) { const B = E.filter(q => q[1] && !/^(text|tspan)$/.test(q[0].tagName)).map(q => [q[0], q[0].getBoundingClientRect()]); v.querySelectorAll('text').forEach(t => { if (hex(getComputedStyle(t).fill) !== '#ffffff') return; const b = t.getBoundingClientRect(), x = b.left + b.width / 2, y = b.top + b.height / 2; const on = B.filter(([, q]) => x > q.left && x < q.right && y > q.top && y < q.bottom).pop(); if (on && lit.includes(on[0])) { t.style.fill = INK; t.style.stroke = 'none'; } }); }
   }
-  window.AwsajSlide = { art, has, things, oneKind, main, icons, colorOf, name, read, learn, paint, words, label, PAINT, flat, barsOf: bars };
+  window.AwsajSlide = { art, has, things, oneKind, kindFor, eachOf, main, icons, colorOf, name, read, learn, paint, words, label, PAINT, flat, barsOf: bars };
 })();

@@ -42,7 +42,10 @@
   }
   const PICS = () => window.AwsajW2.KINDS();
   const kindOf = k => { k = String(k || '').toLowerCase().replace(/s$/, ''); if (k === 'sweet' || k === 'counter' || !k) return 'counter'; if (k === 'strawberry' || k === 'cherry') return 'apple'; return PICS().includes(k) ? k : 'counter'; };
+  // the slides' own drawing of a thing (tk/slidecolors.js), when it has one color there: '' = none
+  const slideKind = (k, n) => { const S = window.AwsajSlide; if (!S) return ''; k = S.kindFor(k, n); if (S.has(k) && S.eachOf(k)) return 'counter'; return S.has(k) && S.things().some(t => t.k === k) ? k : ''; };
   function item(kind, x, y, z, fill) {   // centre x, y; size z
+    const sa = kind !== 'counter' && !/cube|counter/.test(kind) && window.AwsajSlide && window.AwsajSlide.has(kind) && window.AwsajSlide.art(kind); if (sa) return `<svg x="${x - z / 2}" y="${y - z / 2}" width="${z}" height="${z}" viewBox="0 0 100 100" overflow="visible">${sa}</svg>`;
     if (kind === 'counter') return counter(x, y, z * 0.46, fill || '#e5484d');
     return window.AwsajW2.pic(kind, fill || window.AwsajW2.COLN[window.AwsajW2.KIND_COL[kind] || 'red'], x - z / 2, y - z / 2, z);
   }
@@ -83,5 +86,5 @@
     partmat: ['⚪ Part-whole mat', open('partmat')],
   });
   ['arrowcards', 'countingstick', 'sharemat', 'partmat'].forEach(k => { window.LESSON_TOOLS_EXTRA[k]._wy = true; });
-  window.AwsajPB = { textSVG, words, counter, item, kindOf, inkOn, gcd, fracStr, htmlNum };
+  window.AwsajPB = { textSVG, words, counter, item, kindOf, slideKind, inkOn, gcd, fracStr, htmlNum };
 })();

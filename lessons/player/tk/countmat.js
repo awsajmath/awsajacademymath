@@ -82,7 +82,7 @@
       const n = clamp(int(cfg.n, Object.keys(cfg).length ? 7 : 7), 0, 30), lay = LAYS.includes(cfg.layout) ? cfg.layout : 'line';
       const it = Array.from({ length: n }, (_, i) => ({ id: i, n: 0 }));
       const tg = cfg.target != null ? clamp(int(cfg.target, 0), 0, 30) : null;
-      const kr = String(!cfg.kind || cfg.kind === 'counter' ? (window.AwsajSlide && window.AwsajSlide.oneKind(n)) || 'counter' : cfg.kind);      // no picture named: the slide's
+      const kr = window.AwsajSlide ? window.AwsajSlide.kindFor(cfg.kind, n) : String(cfg.kind || 'counter');      // no picture named, or one that is not there: the slide's
       return { it, nid: n, kraw: kr, kind: P1.kindOf(kr), lay, seed: 7, from: clamp(int(cfg.start_from, 0), 0, 100), target: tg,
         done: cfg.done_side === true, speak: cfg.speak !== false, track: cfg.track === true, hide: false, rev: {} };
     },
@@ -147,13 +147,13 @@
     },
     ra(s, rm) { Object.defineProperty(s, '_ra', { value: rm.w > 40 && rm.h > 40 ? rm.w / rm.h : 0, writable: true, configurable: true, enumerable: false }); },
     draw(ctx) {
-      const kr = ctx.s.kraw; if (window.AwsajCount.scene(ctx, { pic: () => P1.pic(kr, P1.kindCol(kr), -41, -41, 82) })) return;
+      const kr = ctx.s.kraw, EC = window.AwsajSlide && window.AwsajSlide.eachOf(kr); if (window.AwsajCount.scene(ctx, { pic: (c, t) => P1.pic(kr, (EC && t && EC[t.at]) || P1.kindCol(kr), -41, -41, 82) })) return;
       this.fit(ctx);
       const { s, v } = ctx, G = geo(s), pos = posOf(s, G), sel = new Set(ctx.sel && ctx.sel.ids || []), wig = ctx.wig; ctx.wig = null;
       let g = `<rect class="cm-mat" data-mat="1" x="4" y="4" width="${G.matW - 8}" height="${G.matH - 8}" rx="22"/>`;
       if (G.hasSide) g += `<rect class="cm-tray" data-side="1" x="${G.sideX}" y="4" width="${G.sideW}" height="${G.sideH}" rx="${s.target != null ? 60 : 22}"/>` + T(G.sideX + G.sideW / 2, 30, s.target != null ? 'Plate' : 'Counted', 24, 't-muted');
       s.it.forEach(it => {
-        const [x, y] = pos[it.id], fill = s.col[it.id] || P1.kindCol(s.kraw);
+        const [x, y] = pos[it.id], fill = s.col[it.id] || (EC && EC[it.id]) || P1.kindCol(s.kraw);
         g += `<g class="cm-o${it.n ? ' on' : ''}${sel.has(it.id) ? ' sel' : ''}${wig === it.id ? ' wig' : ''}" data-o="${it.id}">` +
           `<circle class="cm-glow" cx="${x}" cy="${y}" r="${S / 2 + 4}"/>${P1.pic(s.kraw, fill, x - S / 2, y - S / 2, S)}<rect class="w2-hit" x="${x - P / 2 + 8}" y="${y - P / 2 + 8}" width="${P - 16}" height="${P - 16}" rx="16"/>`;
         if (it.n) g += `<g class="cm-badge"><circle cx="${x}" cy="${y - S / 2 - 22}" r="23"/>${T(x, y - S / 2 - 21, String(it.n + s.from), 26, '')}</g>`;
