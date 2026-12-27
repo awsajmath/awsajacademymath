@@ -83,3 +83,5 @@ Join the newest main; no conflict marks (`git grep -lE '^(<<<<<<< |>>>>>>> )'`);
 - Rows that show the same tool two times with different numbers (about 1,700 in all lessons) were left: only rows of this job with a doubled tool were changed.
 - Pictures of the new steps were judged on sheets drawn without a browser, so the font there is not the lesson's own. A sample was looked at on the live site.
 - The endings of open tasks ("Find 2 ways") were read for every lesson; the steps before them only where a helper mended them.
+- Answer slides (27 Dec, after the answer slide check of all lessons): about 150 lessons have an answers list whose small pictures hold numbers under 9 px (of a slide 1,600 px wide). The green answer beside them is big. Only pk-verbal-counting-beyond-20 slide 18 and the powers of 10 lesson slide 19 got a taller picture row (`style="flex-grow:4"` on the row).
+- The printed We Do and You Do pages of the powers of 10 lesson keep the exponent close to the 0 (7.25 × 10²): it can be read. The slides were mended.
