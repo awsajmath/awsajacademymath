@@ -45,7 +45,7 @@
   }
   // before step 1 the picture has only what the problem gives: its marks, labels and rings come in with the step
   const BARE = ['cs', 'cv', 'rt', 'eq', 'par', 'hi', 'ang', 'sym', 'symn', 'tag', 'ring', 'dim', 'num', 'fc', 'ec', 'vc', 'no', 'ans'];
-  const bare = D => { if (!D || !D.sh && !D.poly) return D; const E = JSON.parse(JSON.stringify(D)); (E.sh || []).forEach(z => BARE.forEach(k => { delete z[k]; })); (E.poly || []).forEach(z => { if (/^\d+$/.test(z.lb)) delete z.lb; }); if (E.txt) E.txt = E.txt.filter(z => !/^\d+$/.test(z.t) || z.bare); delete E.note; delete E.ans; return E; };
+  const bare = D => { if (!D || !D.sh && !D.poly) return D; const E = JSON.parse(JSON.stringify(D)); (Array.isArray(E.sh) ? E.sh : []).forEach(z => BARE.forEach(k => { delete z[k]; })); (E.poly || []).forEach(z => { if (/^\d+$/.test(z.lb)) delete z.lb; }); if (E.txt) E.txt = E.txt.filter(z => !/^\d+$/.test(z.t) || z.bare); delete E.note; delete E.ans; return E; };
   const first = (ctx, f) => { const s = ctx.s, B = ctx.dplan && ctx.dplan._bare; if (s.dm !== undefined || !B) return f(); const m = ctx.mode; ctx.mode = 'show'; s.dm = B; try { return f(); } finally { delete s.dm; ctx.mode = m; } };
   const nums = box => els(box, 'svg text').filter(t => /^\d{1,2}$/.test(t.textContent.trim()) && !t.closest('[data-tt]'));
 
