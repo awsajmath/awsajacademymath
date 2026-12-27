@@ -40,7 +40,7 @@
   const KIND_COL = { apple: 'red', ball: 'blue', car: 'red', teddy: 'brown', star: 'yellow', flower: 'pink', fish: 'orange', cup: 'blue', spoon: 'green', cube: 'red', sock: 'purple', leaf: 'green' };
   const colHex = c => c == null ? null : COLN[String(c).toLowerCase()] || (/^#[0-9a-f]{3,8}$/i.test(String(c)) ? String(c) : null);
   function pic(kind, fill, x, y, s) {
-    const I = T2().ICON || {}, f = I[kind] || I.ball;
+    const I = T2().ICON || {}, SL = window.AwsajSlide, f = I[kind] || SL && (SL.icons[kind] || SL.FLAT[kind]) || kind === 'counter' && (c => `<circle cx="50" cy="50" r="42" fill="${c}" stroke="#1d2733" stroke-width="4"/>`) || I.ball;
     const body = f ? f(fill) : `<circle cx="50" cy="50" r="40" fill="${fill}"/>`;
     return `<svg class="w2-pic" x="${x}" y="${y}" width="${s}" height="${s}" viewBox="0 0 100 100" overflow="visible">${body}</svg>`;
   }

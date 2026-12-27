@@ -14,10 +14,10 @@
   const { clamp, int, NS, P2S, R2S, elC, HELPBTN, size } = TK.util;
   const W = 800, TRAY = 116, TB = 92, TP = 106, BIG = 140, SMALL = 92, MAX = 60;
   const KW = { apple: 'apple', ball: 'ball', car: 'car', teddy: 'teddy', star: 'star', flower: 'flower', fish: 'fish', cup: 'cup', spoon: 'spoon', cube: 'cube', sock: 'sock', leaf: 'leaf' };
-  const kindOf = k => KW[String(k || '').toLowerCase()] || 'ball';
-  const colOf = (k, c) => W2.colHex(c) || W2.COLN[W2.KIND_COL[k] || 'red'];
+  const kindOf = k => { k = String(k || '').toLowerCase(); const SL = window.AwsajSlide; return KW[k] || (k === 'counter' || SL && (SL.has(k) || SL.FLAT[k]) ? k : 'ball'); };
+  const colOf = (k, c) => W2.colHex(c) || W2.COLN[W2.KIND_COL[k]] || window.AwsajSlide && window.AwsajSlide.main(k) || W2.COLN.red;
   const HOOPS = [[208, 1], [592, 2]], HRX = 186, HRY = 150, HY = TRAY + 166;
-  const nameP = k => k === 'teddy' ? 'Teddies' : k === 'fish' ? 'Fish' : k[0].toUpperCase() + k.slice(1) + 's';
+  const cap1 = k => k[0].toUpperCase() + k.slice(1), nameP = k => k === 'sweet' ? 'Candies' : /^(fish|sheep)$/.test(k) ? cap1(k) : /[^aeiou]y$/.test(k) ? cap1(k).slice(0, -1) + 'ies' : k === 'leaf' ? 'Leaves' : /(s|x|sh|ch)$/.test(k) ? cap1(k) + 'es' : cap1(k) + 's';
   // the drawing's height: the pictures, the hoops, and the room's shape (the mat fills the tool: fluid 'both'); with no
   // hoops the mat is as short as one row of big pictures needs, so the pictures draw big (Tim, 4 Dec)
   const need = s => Math.max(TRAY + (s.hoops ? 340 : BIG + 52), ...s.it.map(it => it.y + it.z / 2 + 16));
@@ -204,8 +204,9 @@ const pips = i => i.E[0].t === 'rect' && i.E.length > 1 && i.E.slice(1).every(e 
     key: 'objects', title: 'Picture counters', icon: '🍎', place: 'split', kit: 'Counting', headH: 0, winId: 'p-objects', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW * 0.58, 900),
     init(cfg) {
-      const items = Array.isArray(cfg.items) ? cfg.items : cfg.n != null ? [{ kind: cfg.kind, n: cfg.n, color: cfg.color, size: cfg.size }] : cfg.kind ? [{ kind: cfg.kind, n: 5, color: cfg.color }] :
+      let items = Array.isArray(cfg.items) ? cfg.items : cfg.n != null ? [{ kind: cfg.kind, n: cfg.n, color: cfg.color, size: cfg.size }] : cfg.kind ? [{ kind: cfg.kind, n: 5, color: cfg.color }] :
         [{ kind: 'apple', n: 2 }, { kind: 'ball', n: 2, color: 'blue' }, { kind: 'teddy', n: 1 }, { kind: 'ball', n: 1, color: 'yellow', size: 'small' }, { kind: 'apple', n: 1, size: 'small' }];
+      if (cfg.items || cfg.kind || cfg.n != null) items = window.AwsajSlide && window.AwsajSlide.instead(items) || items;      // the slide's own cats, not the set-up's teddies
       const it = [], tray = []; let id = 0;
       items.forEach(o => { if (!o || typeof o !== 'object') return; const k = kindOf(o.kind), c = colOf(k, o.color), z = o.size === 'small' ? SMALL : BIG;
         if (!tray.some(t => t.k === k && t.c === c)) tray.push({ k, c });

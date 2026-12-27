@@ -1,0 +1,984 @@
+{
+ "pk-compose-shapes": [
+  {
+   "q": "warm-3",
+   "pre": " &quot;ball&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“Under means below.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "table",
+      "show": [
+       "under"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-deepen-understanding": [
+  {
+   "q": "warm-3",
+   "pre": " &quot;ball&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“Under means below.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "table",
+      "show": [
+       "under"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-identify-more-complex-patterns": [
+  {
+   "q": "warm-3",
+   "pre": "l&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“The ball is under the table.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "table",
+      "show": [
+       "on",
+       "under"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-composition-to-10": [
+  {
+   "q": "warm-2",
+   "pre": "&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“Under is below. On is on top.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "table",
+      "show": [
+       "under"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-1-less": [
+  {
+   "q": "warm-2",
+   "pre": " &quot;ball&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“Under means below.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "table",
+      "show": [
+       "on",
+       "under"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-combine-shapes-with-4-sides": [
+  {
+   "q": "warm-2",
+   "pre": " &quot;ball&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“Under means below.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "table",
+      "show": [
+       "under"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-create-own-pattern-rules": [
+  {
+   "q": "warm-2",
+   "pre": " &quot;ball&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“Under means below.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "table",
+      "show": [
+       "on",
+       "under"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-subitise-4-and-5": [
+  {
+   "q": "warm-2",
+   "pre": "hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“The table is over it, so the ball is under.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "table",
+      "show": [
+       "on",
+       "under"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-represent-4-and-5": [
+  {
+   "q": "warm-3",
+   "pre": ";: &quot;ball&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“In means inside.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "box",
+      "show": [
+       "next to",
+       "in"
+      ],
+      "want": "in"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-1-more": [
+  {
+   "q": "warm-2",
+   "pre": ";: &quot;ball&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“In means inside.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "in"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "box",
+      "show": [
+       "in"
+      ],
+      "want": "in"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-continue-patterns-beyond-10-14-20": [
+  {
+   "q": "warm-0",
+   "pre": "&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“On is on top. Under is below.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "table",
+      "show": [
+       "on"
+      ],
+      "want": "on"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-even-and-odd-sharing": [
+  {
+   "q": "warm-2",
+   "pre": "de&quot;: true}]\"></div><h5>Teacher words</h5><p>“The ball is on top of the table, so it is on.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "table",
+      "show": [
+       "under",
+       "on"
+      ],
+      "want": "on"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-explore-mapping": [
+  {
+   "q": "pre-1",
+   "pre": ": true}}\"></div><h5>Teacher words</h5><p>“The ball is at the side of the box, so it is next to.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "next to"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "box",
+      "show": [
+       "in",
+       "next to"
+      ],
+      "want": "next to"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "</div><h5>Teacher words</h5><p>“They are side by side, so the playground is next to the school.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Find the playgro",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "spot": "next to"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "ask": "word",
+      "items": [
+       "school",
+       "playground"
+      ],
+      "thing": "playground",
+      "of": "school",
+      "boxes": true
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "></div><h5>Teacher words</h5><p>“Higher on the map is above. The parking lot is above the road.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me where th",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "car",
+      "spot": "above"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "word",
+      "thing": "parking lot",
+      "top": "parking lot",
+      "bottom": "road"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "uot;soccer field&quot;]]}]\"></div><h5>Teacher words</h5><p>“Next to is at the side: the garden.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the p",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "car"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "ask": "word",
+      "items": [
+       "parking lot",
+       "garden"
+      ],
+      "thing": "garden",
+      "of": "parking lot",
+      "boxes": true
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "r field&quot;]]}]\"></div><h5>Teacher words</h5><p>“Lower on the map is below: the soccer field.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the p",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "word",
+      "thing": "soccer field",
+      "top": "school",
+      "bottom": "soccer field"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "occer field&quot;]]}]\"></div><h5>Teacher words</h5><p>“Next to is at the side: the parking lot.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the p",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "car",
+      "spot": "next to"
+     },
+     "new": {
+      "k": "position",
+      "job": "row",
+      "ask": "word",
+      "items": [
+       "parking lot",
+       "garden"
+      ],
+      "thing": "parking lot",
+      "of": "garden",
+      "boxes": true
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-composition-of-4-and-5": [
+  {
+   "q": "warm-2",
+   "pre": "dy&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“On is on top. In is inside.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the c",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "hide": true
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "cat",
+      "base": "box",
+      "show": [
+       "on"
+      ],
+      "want": "on"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-explain-shape-arrangements": [
+  {
+   "q": "pre-1",
+   "pre": "hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“The ball is on top of the box, so it is on.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the b",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "ball",
+      "base": "box",
+      "show": [
+       "in front of",
+       "on"
+      ],
+      "want": "on"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-bonds-to-10-3-parts": [
+  {
+   "q": "warm-1",
+   "pre": "&quot;teddy&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“Under means below.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the c",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "hide": true,
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "cat",
+      "base": "table",
+      "show": [
+       "under"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-compare-length": [
+  {
+   "q": "warm-3",
+   "pre": ": &quot;teddy&quot;, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“In means inside.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the c",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "hide": true,
+      "spot": "in"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "cat",
+      "base": "box",
+      "show": [
+       "in front of",
+       "in"
+      ],
+      "want": "in"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-describe-positions": [
+  {
+   "q": "pre-0",
+   "pre": "t;: true}]\"></div><h5>Teacher words</h5><p>“In front of is at the front. Nothing is in the way.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the t",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "hide": true,
+      "spot": "in front of"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "teddy",
+      "base": "box",
+      "show": [
+       "in front of"
+      ],
+      "want": "in front of"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": " map&quot;}]\"></div><h5>Teacher words</h5><p>“The trees are at the back: behind the playground.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Find the trees.&",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "behind"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "tree",
+      "base": "slide",
+      "show": [
+       "behind"
+      ],
+      "want": "behind"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "quot;}]\"></div><h5>Teacher words</h5><p>“The apples are higher up than the strawberries: above.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Point to the app",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "apple",
+      "hide": true,
+      "spot": "above"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "word",
+      "thing": "apples",
+      "top": "apples",
+      "bottom": "strawberries",
+      "plural": 1
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": ";: &quot;Picture map&quot;}]\"></div><h5>Teacher words</h5><p>“Above is higher up, not touching.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Find the bird.&q",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "above"
+     },
+     "new": {
+      "k": "position",
+      "job": "stack",
+      "ask": "word",
+      "thing": "bird",
+      "top": "bird",
+      "bottom": "bus"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": ";, &quot;hide&quot;: true}]\"></div><h5>Teacher words</h5><p>“Under is lower down than the seat.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the d",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "dog",
+      "base": "bench",
+      "show": [
+       "under"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-give-instructions-to-build": [
+  {
+   "q": "pre-0",
+   "pre": "n: under (cat under the table)&quot;}]\"></div><h5>Teacher words</h5><p>“Under: below the table.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the c",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "label": "Position: under (cat under the table)",
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "cat",
+      "base": "table",
+      "show": [
+       "on",
+       "under"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "ido-0",
+   "pre": "div><h5>Teacher words</h5><p>“Next to: at the side. Say the place word, your friend cannot see.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Show the hay n",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "car",
+      "hide": true,
+      "label": "Position word: next to"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "hay",
+      "base": "fence",
+      "show": [
+       "next to"
+      ],
+      "want": "next to"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "ot;: &quot;Position word: under&quot;}]\"></div><h5>Teacher words</h5><p>“Under: below the tree.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Show the cow u",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "hide": true,
+      "label": "Position word: under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "cow",
+      "base": "tree",
+      "show": [
+       "under"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "rd: in&quot;}]\"></div><h5>Teacher words</h5><p>“Inside: in the middle, the fence all around it.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Show the sheep",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "hide": true,
+      "label": "Position word: in",
+      "spot": "in"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "sheep",
+      "base": "fence",
+      "show": [
+       "in"
+      ],
+      "want": "in"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "el&quot;: &quot;Position word: on&quot;}]\"></div><h5>Teacher words</h5><p>“On top of: up on it.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Show the hen o",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "hide": true,
+      "label": "Position word: on",
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "hen",
+      "base": "hay",
+      "show": [
+       "on"
+      ],
+      "want": "on"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "ot;: &quot;Position word: under&quot;}]\"></div><h5>Teacher words</h5><p>“Under: below the tree.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the c",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "hide": true,
+      "label": "Position word: under",
+      "spot": "under"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "cow",
+      "base": "tree",
+      "show": [
+       "under",
+       "next to"
+      ],
+      "want": "under"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "ont of&quot;}]\"></div><h5>Teacher words</h5><p>“In front of: nearer to me. I can see all of it.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the d",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "ball",
+      "hide": true,
+      "label": "Position word: in front of"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "dog",
+      "base": "hay",
+      "show": [
+       "behind",
+       "in front of"
+      ],
+      "want": "in front of"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "el&quot;: &quot;Position word: on&quot;}]\"></div><h5>Teacher words</h5><p>“On top of: up on it.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Put a counter ",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy",
+      "hide": true,
+      "label": "Position word: on",
+      "spot": "on"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "hen",
+      "base": "hay",
+      "show": [
+       "on"
+      ],
+      "want": "on",
+      "put": 1
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ],
+ "pk-represent-maps-with-models": [
+  {
+   "q": "pre-0",
+   "pre": "quot;, &quot;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“Next to means right beside.”</p></details>",
+   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the c",
+   "items": [
+    {
+     "old": {
+      "k": "position",
+      "obj": "teddy"
+     },
+     "new": {
+      "k": "position",
+      "job": "which",
+      "obj": "cat",
+      "base": "box",
+      "show": [
+       "in",
+       "next to"
+      ],
+      "want": "next to"
+     },
+     "why": "the slide's own things and place"
+    }
+   ]
+  }
+ ]
+}

@@ -197,10 +197,11 @@
     };
     function pear(x) { return `<g transform="${x}">${p('M50 24 Q64 26 64 44 Q84 58 80 74 Q72 92 50 92 Q28 92 20 74 Q16 58 36 44 Q36 26 50 24 Z', '#a5c84b')}${l('M50 24 Q50 14 58 8')}</g>`; }
     function berry(x) { return `<g transform="${x}">${p('M18 34 Q50 20 82 34 Q86 66 50 92 Q14 66 18 34 Z', '#e2574c')}${p('M28 30 L50 40 L72 30 L56 24 L50 12 L44 24 Z', '#3da35d')}${[[36, 52], [62, 52], [49, 66]].map(q => `<circle cx="${q[0]}" cy="${q[1]}" r="3" fill="#fff"/>`).join('')}</g>`; }
-    return k => G[String(k == null ? '' : k).toLowerCase().replace(/^the /, '')] || null;
+    // the slides' own drawing first, in the color it has on this slide
+    return k => { k = String(k == null ? '' : k).toLowerCase().replace(/^the /, ''); const SL = window.AwsajSlide; return SL && SL.has(k) ? () => SL.art(k) : G[k] || null; };
   })();
   window.AwsajMapPics = GP;   // placescene draws its things with them too
-  const picOf = k => (T2().PIC && T2().PIC(k)) || GP(k);
+  const picOf = k => { const f = T2().PIC && T2().PIC(k), SL = window.AwsajSlide, c = SL && SL.shapeCol(k); return f && c ? () => f(c) : f || GP(k); };      // a triangle has the slide's color
   const SM = window.AwsajSM, PC = { o: ['#ffd8b5', '#d56b10'], g: ['#cdeedb', '#1e8a4c'], b: ['#dbe8fb', '#1857b8'], y: ['#fde68a', '#d4a514'], w: ['#fff', '#7b8896'] }, INK = '#1d2733';
   const eqA = (l, v) => d => `<span class="eq-op">${esc(l)}</span><span class="eq-op">=</span>${TK.EQ.a(v, d)}`;
   const cap = t => t[0].toUpperCase() + t.slice(1), an = w => (/^[aeiou]/.test(w) ? 'an ' : 'a ') + w, cnt = n => Array.from({ length: n }, (_, i) => i + 1).join(', '), sq = n => n + (n === 1 ? ' square' : ' squares'), pr = p => `(${p[0]}, ${p[1]})`;
