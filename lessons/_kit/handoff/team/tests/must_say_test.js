@@ -3,7 +3,8 @@
 //   - on top: Show me, Class echo and Best tools (26 Dec); each does what the real button does; the tools are equal buttons, none
 //     alone in its row; Show me is not also on the slide while the Guide shows it, and is back behind the + on another tab
 //   - the Class echo words always show, with the answer, right after Look for (26 Dec)
-//   - Materials and Teach it are out of sight there, and all back in Full guide (nothing taken out)
+//   - Teach it is out of sight there, and back in Full guide (nothing taken out)
+//   - Materials is in the Support tab only, right above Concrete/visual (Tim, 27 Dec)
 //   - the choice is remembered after a reload; the Support tab's count is the same in both views
 //   - with the steps open, the short view follows the step on screen
 //   node lessons/_kit/handoff/team/tests/must_say_test.js [PORT]   (a server on the repo root; 8841)
@@ -14,7 +15,7 @@ const CASES = [['pk-compare-mass', 9], ['k-part-whole-model', 8], ['g1-find-a-ha
 let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; console.log('  FAIL', m); } };
 const ST = () => { const vis = e => !!e && e.getBoundingClientRect().height > 0, q = s => document.querySelector(s), g = q('#guideBody'), m = q('#guide .g3must');
   return { view: window.AwsajGuide3.view(), must: vis(m), words: m ? +m.dataset.words : 0, say: vis(q('.g3m-say')), ask: vis(q('.g3m-ask')), look: vis(q('.g3m-ok')), scroll: g.scrollHeight - g.clientHeight,
-    best: vis(q('#guide .gbest-top')), teach: vis(q('#guide .g3teach')), mats: vis(q('#guide .g3matw')) || !q('#guide .g3matw'), matsSeen: vis(q('#guide .g3matw')), hasBest: !!q('#guide .gbest-top'),
+    best: vis(q('#guide .gbest-top')), teach: vis(q('#guide .g3teach')), mats: document.querySelectorAll('#guide .g3mat, #guide .g3mmat').length, supMat: document.querySelectorAll('#apSupport .g3mat').length, matOver: !q('#apSupport .g3mat') || !q('#apSupport .g3sec-cv') || q('#apSupport .g3mat').nextElementSibling === q('#apSupport .g3sec-cv'), hasBest: !!q('#guide .gbest-top'),
     on: (q('#guide .g3view [aria-pressed=true]') || {}).textContent, sup: (q('.ap-tab[data-id="support"] .tbadge') || {}).textContent, label: (q('#guide .g3must .g3stepl') || {}).textContent || '', sayT: (q('.g3m-say p') || {}).textContent }; };
 const TOP = () => { const v = e => !!e && e.getBoundingClientRect().height > 0, q = s => document.querySelector(s), B = [...document.querySelectorAll('#guide .g3mtb')], R = B.map(e => e.getBoundingClientRect()), rows = {};
   R.forEach(r => (rows[Math.round(r.top)] = rows[Math.round(r.top)] || []).push(r.width));
@@ -23,7 +24,7 @@ const TOP = () => { const v = e => !!e && e.getBoundingClientRect().height > 0, 
     alone: B.length > 1 ? Object.values(rows).filter(r => r.length === 1).length : 0, wide: Math.max(...Object.values(rows).map(r => Math.max(...r) - Math.min(...r))),
     slide: !!st && getComputedStyle(st).display !== 'none', open: document.querySelectorAll('.ap-tab[data-id^="tool"], #apdeck .tk, #apdeck [data-tool]').length }; };
 (async () => {
-  const b = await chromium.launch(); let i = 0;
+  const b = await chromium.launch(); let i = 0, mats = 0;
   await Promise.all([0, 1, 2].map(async () => { while (i < CASES.length) {
     const [slug, slide] = CASES[i++], c = await b.newContext({ viewport: { width: 1366, height: 768 } }), p = await c.newPage(), errs = []; p.on('pageerror', e => errs.push(e.message));
     const load = async () => { await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=aplus&bar=simple#slide=${slide}`);
@@ -32,7 +33,7 @@ const TOP = () => { const v = e => !!e && e.getBoundingClientRect().height > 0, 
       await load(); const a = await p.evaluate(ST);
       ok(a.view === 'must' && a.must && a.on === 'Must say', `${slug}: starts on Must say`); ok(a.say && a.ask, `${slug}: Say and Ask show`);
       ok(a.words > 0 && a.words <= 60, `${slug}: ${a.words} words`); ok(a.scroll <= 1, `${slug}: scrolls ${a.scroll}px`);
-      ok(!a.best && !a.teach && !a.matsSeen, `${slug}: the rest waits in Full guide`);
+      ok(!a.best && !a.teach, `${slug}: the rest waits in Full guide`);
       const T = await p.evaluate(TOP); ok(T.show && T.echo && T.tools > 0 && T.tools === T.real, `${slug}: Show me, Class echo and ${T.real} best tools on top (${T.tools})`);
       ok(/ok,echo(,no)?$/.test(T.order) && T.words && T.blanks === 0, `${slug}: Class echo words after Look for, no blanks (${T.order})`); ok(T.alone === 0 && T.wide <= 2, `${slug}: equal tool buttons, none alone`); ok(!T.slide, `${slug}: Show me is not on the slide too`);
       await p.click('#guide .g3echob'); await p.waitForTimeout(300); ok((await p.evaluate(TOP)).echoOn === 'true true', `${slug}: Class echo turns on`); await p.click('#guide .g3echob'); await p.waitForTimeout(300);
@@ -47,11 +48,13 @@ const TOP = () => { const v = e => !!e && e.getBoundingClientRect().height > 0, 
         await p.evaluate(() => AwsajSteps.close()); await p.waitForTimeout(700); ok((await p.evaluate(ST)).sayT === a.sayT, `${slug}: the slide's lines are back`);
       }
       await p.click('#guide .g3view [data-view=full]'); await p.waitForTimeout(500); const f = await p.evaluate(ST);
-      ok(f.view === 'full' && !f.must && f.teach && f.mats && (f.best || !f.hasBest), `${slug}: Full guide shows everything`); ok(f.sup === a.sup, `${slug}: Support count ${a.sup} / ${f.sup}`);
+      ok(f.view === 'full' && !f.must && f.teach && (f.best || !f.hasBest), `${slug}: Full guide shows everything`); ok(f.sup === a.sup, `${slug}: Support count ${a.sup} / ${f.sup}`);
+      ok(!a.mats && !f.mats && f.supMat <= 1 && f.matOver, `${slug}: Materials only in Support, right above Concrete/visual`); mats += f.supMat;
       await load(); ok((await p.evaluate(ST)).view === 'full', `${slug}: Full guide remembered`);
       await p.click('#guide .g3view [data-view=must]'); await p.waitForTimeout(400); const m = await p.evaluate(ST); ok(m.must && !m.teach, `${slug}: back to Must say`);
       ok(!errs.length, `${slug}: page errors ${errs[0]}`);
     } catch (e) { ok(false, `${slug}: ${e.message.split('\n')[0]}`); }
     await c.close(); } }));
+  ok(mats > 3, `Materials shows in Support (${mats} lessons)`);
   await b.close(); console.log(`must_say_test: ${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);
 })();
