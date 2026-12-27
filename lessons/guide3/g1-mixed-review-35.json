@@ -1,0 +1,95 @@
+{
+ "slug": "g1-mixed-review-35",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the number forty-two.",
+   "ask": "Which word tells the tens?",
+   "look_for": {
+    "right": "42",
+    "mistake": "Writes 402: writes each word by itself."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 10 − 3.",
+   "ask": "Where do we start?",
+   "look_for": {
+    "right": "7",
+    "mistake": "Writes 8: counts 10 as the first jump."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find the next picture.",
+   "ask": "What changes each time?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Picks the last picture again."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the ribbon that is longer than the string.",
+   "ask": "Where does the string end?",
+   "look_for": {
+    "right": "A",
+    "mistake": "Picks B: mixes up longer and shorter."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find the next picture.",
+   "ask": "What changes each time?",
+   "look_for": {
+    "right": "C",
+    "mistake": "Picks the last picture again."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the ribbon that is shorter than the string.",
+   "ask": "Where does the string end?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Picks A: mixes up longer and shorter."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the word for 40.",
+   "ask": "Are there tens or ones?",
+   "look_for": {
+    "right": "forty",
+    "mistake": "Picks fourteen: mixes up -teen and -ty."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find 8 − 2.",
+   "ask": "Where do we start?",
+   "look_for": {
+    "right": "6",
+    "mistake": "Writes 7: counts 8 as the first jump."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: C · 6: B · 7: forty · 8: 6",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

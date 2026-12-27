@@ -1,0 +1,13 @@
+{
+ "slug": "g1-mixed-review-17",
+ "lines": {
+  "487d59e095": "Choice of 2: is the number less than 50 or more than 50?",
+  "e5f379de21": "Pattern first: 5 + 3 apples, 5 + 3 tens. Then 50 + 30.",
+  "b557b2dd11": "Fewer: count only the colored parts in A and B.",
+  "ce54861494": "Smaller: do 1 + 6 first. Then 71 + 6.",
+  "53eb673229": "Smaller: do 9 − 7 first. Then 59 − 7.",
+  "d4d955dc26": "Give the first step: there are 4 equal parts. How many are colored?",
+  "f603bcebe8": "Pattern first: 9 − 5 apples, 9 − 5 tens. Then 90 − 50.",
+  "4836736837": "Choice of 2: is the number less than 50 or more than 50?"
+ }
+}

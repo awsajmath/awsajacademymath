@@ -606,6 +606,9 @@ def estimate():
     r = lambda v, z: (v + z // 2) // z * z
     a, b, c, d = n(180, 480, 100), n(180, 480, 100), n(560, 930, 100), n(150, 440, 100)
     e, f, g, h = n(1200, 4400, 1000), n(1200, 4400, 1000), n(5600, 9200, 1000), n(1200, 4400, 1000)
+    # rounding first and rounding at the end must give the same answer
+    if any(r(x + y, z) != r(x, z) + r(y, z) for x, y, z in ((a, b, 100), (c, -d, 100), (e, f, 1000), (g, -h, 1000)) if y > 0) or r(c - d, 100) != r(c, 100) - r(d, 100) or r(g - h, 1000) != r(g, 1000) - r(h, 1000):
+        return estimate()
     return [[f'Nearest 100: {a} + {b} is about □', f'{r(a, 100) + r(b, 100):,}'], [f'Nearest 100: {c} − {d} is about □', f'{r(c, 100) - r(d, 100):,}'],
             [f'Nearest 1,000: {e:,} + {f:,} is about □', f'{r(e, 1000) + r(f, 1000):,}'], [f'Nearest 1,000: {g:,} − {h:,} is about □', f'{r(g, 1000) - r(h, 1000):,}']]
 
@@ -774,7 +777,7 @@ def tenths_fr():
     if c == 1:
         a, c = c, a
     d = rng(1, 6)
-    return [p('What fraction is shaded? □', f'{a}/10', 'bar', 10, a, how='10 equal parts: each is 1 tenth.'), p('What fraction is not shaded? □', f'{10 - b}/10', 'frame', b, 0, how='10 equal spaces: each is 1 tenth.'), [f'{c} tenths = □/10', str(c)], [f'What is next: {d}/10, {d + 1}/10, {d + 2}/10, …', f'{d + 3}/10']]
+    return [p('What fraction is shaded? □', f'{a}/10', 'bar', 10, a, how='10 equal parts: each is 1 tenth.'), p('What fraction is empty? □', f'{10 - b}/10', 'frame', b, 0, how='10 equal spaces: each is 1 tenth.'), [f'{c} tenths = □/10', str(c)], [f'What is next: {d}/10, {d + 1}/10, {d + 2}/10, …', f'{d + 3}/10']]
 
 
 def tenths_line():
@@ -824,7 +827,7 @@ def fr_sub():
     n = rng(1, f - 1)
     m = rng(1, f - 2)
     k = rng(m + 1, f - 1)
-    return [[f'{a}/{d} − {b}/{d} = □/{d}', str(a - b)], p('How many parts are left? □', c - g, 'g3Fr', [[c, e]], {'w': 300, 'x': g}, how='Take away the crossed parts.'), [f'{k}/{f} − □/{f} = {m}/{f}', str(k - m)], [f'{f + n}/{f} − {n}/{f} = □', '1']]
+    return [[f'{a}/{d} − {b}/{d} = □/{d}', str(a - b)], p('How many blue parts are left? □', c - g, 'g3Fr', [[c, e]], {'w': 300, 'x': g}, how='Take away the crossed parts.'), [f'{k}/{f} − □/{f} = {m}/{f}', str(k - m)], [f'{f + n}/{f} − {n}/{f} = □', '1']]
 
 
 def fr_sub_mixed():
@@ -897,7 +900,7 @@ def fr_past1():
     a = rng(1, e - 1)
     w = rng(1, 2)
     b = rng(1, f - 1)
-    return [[f'What is next: {d - 1}/{d}, 1, …', f'1 1/{d}'], ['What is next: ' + ', '.join(mixd(v, e) for v in range(e + 1, e + 3 if e > 3 else e + 2)) + ', …', mixd(e + 3 if e > 3 else e + 2, e)], p('What number is at the arrow?', f'{w} {b}/{f}', 'g3NL', f, [[0, str(w)], [f, str(w + 1)]], b, how='Find the whole before. Count the parts.'),
+    return [[f'What is next: {d - 1}/{d}, 1, …', f'1 1/{d}'], ['What is next: ' + ', '.join(mixd(v, e) for v in range(e + 1 if e > 3 else e, e + 3 if e > 3 else e + 2)) + ', …', mixd(e + 3 if e > 3 else e + 2, e)], p('What number is at the arrow?', f'{w} {b}/{f}', 'g3NL', f, [[0, str(w)], [f, str(w + 1)]], b, how='Find the whole before. Count the parts.'),
             [f'What is next: {w + 1} 1/{g}, {w + 1}, …', f'{w} {g - 1}/{g}']]
 
 
@@ -939,7 +942,7 @@ def fr_equiv(bars_):
         k = one(2, 3)
         q = lambda t, k: [f'{t[0]}/{t[1]} = □/{t[1] * k}', str(t[0] * k)]
         if bars_:
-            return [p('How many small parts are the same? □', a[0] * 2, 'g3Fr', [[a[0], a[1]], [0, a[1] * 2]], {'w': 300}, how='Look straight down.'), q(a, 2), q(b, 2), q(c, one(2, 3))]
+            return [p('How many small parts match the blue? □', a[0] * 2, 'g3Fr', [[a[0], a[1]], [0, a[1] * 2]], {'w': 300}, how='Look straight down.'), q(a, 2), q(b, 2), q(c, one(2, 3))]
         return [q(a, 2), [f'Family: {a[0]}/{a[1]}, {a[0] * 2}/{a[1] * 2}, □/{a[1] * 3}', str(a[0] * 3)], q(b, k), [f'{c[0] * 2}/{c[1] * 2} = □/{c[1]}', str(c[0])]]
     return f
 
@@ -1053,6 +1056,8 @@ def money_about():
     n += 1 if n % 10 in (0, 5) else 0
     f, g = rng(60, 95), one(rng(5, 40), rng(60, 95))
     up = lambda r, d: r + (d >= 50)
+    if (100 * t + f + 100 * u + g + 50) // 100 != up(t, f) + up(u, g):   # both ways of rounding agree
+        return money_about()
     return [[f'{qd(r, d)} is about QR □', str(r + 1)], [f'{qd(s, e)} is about QR □', str(s)], [f'Nearest 10 dirhams: {n} dh is about □ dh', str((n + 5) // 10 * 10)], [f'{qd(t, f)} + {qd(u, g)}: about QR □', str(up(t, f) + up(u, g))]]
 
 
@@ -1346,7 +1351,7 @@ def steps():
 
 def per_grid():
     a, b, c = (rng(3, 7), rng(2, 4)), (rng(3, 7), rng(2, 4)), steps()
-    q = lambda r: p('1 square = 1 cm. The perimeter? □ cm', around(r), 'g3Sq', r, how='Count the edges, not the squares.')
+    q = lambda r: p('1 side = 1 cm. The perimeter? □ cm', around(r), 'g3Sq', r, how='Count the edges, not the squares.')
     return [q(rows(*a)), q(rows(*b)), q(c), q(steps())]
 
 
@@ -1354,7 +1359,7 @@ def per_what():
     s = rng(2, 9)
     a, b = wh(), (rng(2, 5), rng(1, 3))
     how = 'Go all the way around.'
-    return [rect(s, s, how=how), rect(*a, how=how), p('1 square = 1 cm. The perimeter? □ cm', around(rows(*b)), 'g3Sq', rows(*b), how='Count the edges.'), p('1 square = 1 cm. The perimeter? □ cm', None, 'g3Sq', steps(), how='Count the edges.')]
+    return [rect(s, s, how=how), rect(*a, how=how), p('1 side = 1 cm. The perimeter? □ cm', around(rows(*b)), 'g3Sq', rows(*b), how='Count the edges.'), p('1 side = 1 cm. The perimeter? □ cm', None, 'g3Sq', steps(), how='Count the edges.')]
 
 
 def per_what_fix():
@@ -1530,6 +1535,7 @@ def corner():
         x0, y0, w = rng(0, 3), rng(0, 2), rng(2, 4)
         h = w if sq_ else one(*[k for k in (2, 3, 4) if k != w])
         w = w + 1 if not sq_ and rng(0, 1) and h != w + 1 else w
+        x0 = min(x0, 7 - w)   # the grid ends at 7
         return [[x0, y0], [x0, y0 + h], [x0 + w, y0 + h], [x0 + w, y0]]
     t = one([[1, 1], [6, 1], [3, 5]], [[2, 1], [2, 5], [6, 1]], [[1, 5], [6, 5], [4, 1]], [[1, 2], [5, 5], [5, 0]], [[0, 1], [3, 6], [6, 2]])
     a, b, c = box(1), box(0), box(R.random() < .5)

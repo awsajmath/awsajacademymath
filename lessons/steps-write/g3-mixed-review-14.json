@@ -1,0 +1,537 @@
+{
+ "wedo-0": {
+  "goal": "We find: the fraction that makes 1 whole.",
+  "steps": [
+   "The whole has 7 equal parts. 4 parts are shaded.",
+   "Count the parts that are not shaded: 3.",
+   "4/7 + 3/7 = 1 whole."
+  ],
+  "why": "1 whole is all 7 parts: 7/7.",
+  "say": [
+   "1 whole is 7/7.",
+   "3 parts are not shaded.",
+   "We add 3/7."
+  ],
+  "answer": "We add 3/7.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      207.4,
+      132.9,
+      "3",
+      "b",
+      45.7
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 524 − 258.",
+  "steps": [
+   "4 ones is not enough to take 8. Exchange: 14 − 8 = 6.",
+   "1 ten is not enough to take 5. Exchange: 11 − 5 = 6.",
+   "4 hundreds − 2 hundreds = 2 hundreds. The answer is 266."
+  ],
+  "why": "When the top digit is too small, exchange 1 from the next column.",
+  "say": [
+   "Not enough? Exchange.",
+   "Subtract each column.",
+   "The answer is 266."
+  ],
+  "answer": "The answer is 266."
+ },
+ "wedo-2": {
+  "goal": "We find: how many different outfits there are.",
+  "steps": [
+   "There are 3 shirts and 4 caps.",
+   "Each of the 3 shirts goes with 4 caps, so multiply: 3 × 4.",
+   "3 × 4 = 12. There are 12 outfits."
+  ],
+  "why": "Each thing in set 1 goes with each thing in set 2.",
+  "say": [
+   "1 of the shirts, 4 ways.",
+   "3 groups of 4.",
+   "There are 12 outfits."
+  ],
+  "answer": "There are 12 outfits.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "tab",
+    "head": [
+     "",
+     "cap 1",
+     "cap 2",
+     "cap 3",
+     "cap 4"
+    ],
+    "rows": [
+     [
+      "shirt 1",
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     [
+      "shirt 2",
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     [
+      "shirt 3",
+      "9",
+      "10",
+      "11",
+      "12"
+     ]
+    ],
+    "first": true
+   },
+   [
+    {
+     "k": "arr",
+     "r": 3,
+     "c": 4
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 × 4 = [12]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: the 2 division facts for 3 × 9 = 27.",
+  "steps": [
+   "The total is 27. It goes first when we divide.",
+   "27 shared into 3 equal groups: 27 ÷ 3 = 9.",
+   "27 shared into 9 equal groups: 27 ÷ 9 = 3."
+  ],
+  "why": "Multiplication and division use the same 3 numbers.",
+  "say": [
+   "The total goes first.",
+   "27 ÷ 3 = 9.",
+   "27 ÷ 9 = 3."
+  ],
+  "answer": "27 ÷ 9 = 3.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "arr",
+     "r": 3,
+     "c": 9,
+     "rcuts": [
+      1,
+      2
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "27 ÷ 3 = [9]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "arr",
+     "r": 3,
+     "c": 9,
+     "cuts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "27 ÷ 9 = [3]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many different ways there are.",
+  "steps": [
+   "There are 4 flavors and 5 toppings.",
+   "Each of the 4 flavors goes with 5 toppings, so multiply: 4 × 5.",
+   "4 × 5 = 20. There are 20 ways."
+  ],
+  "why": "Each thing in set 1 goes with each thing in set 2.",
+  "say": [
+   "1 of the flavors, 5 ways.",
+   "4 groups of 5.",
+   "There are 20 ways."
+  ],
+  "answer": "There are 20 ways.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "tab",
+    "head": [
+     "",
+     "honey",
+     "nuts",
+     "berry",
+     "mint",
+     "jam"
+    ],
+    "rows": [
+     [
+      "mango",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     [
+      "date",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     [
+      "lemon",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ],
+     [
+      "vanilla",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20"
+     ]
+    ],
+    "first": true
+   },
+   [
+    {
+     "k": "arr",
+     "r": 4,
+     "c": 5
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 × 5 = [20]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many wheels there are in all.",
+  "steps": [
+   "There are 8 equal groups of 3.",
+   "Equal groups, so multiply: 8 × 3.",
+   "8 × 3 = 24. There are 24 wheels."
+  ],
+  "why": "Every group has the same number, so we can multiply.",
+  "say": [
+   "8 groups of 3.",
+   "Equal groups, so multiply.",
+   "There are 24 wheels."
+  ],
+  "answer": "There are 24 wheels."
+ },
+ "youdo-2": {
+  "goal": "We find: how many pages are left.",
+  "steps": [
+   "Some go away, so subtract: 731 − 365.",
+   "1 one is not enough to take 5. Exchange: 11 − 5 = 6.",
+   "2 tens is not enough to take 6. Exchange: 12 − 6 = 6.",
+   "6 hundreds − 3 hundreds = 3 hundreds. 366 pages are left."
+  ],
+  "why": "When the top digit is too small, exchange 1 from the next column.",
+  "say": [
+   "Not enough? Exchange.",
+   "Subtract each column.",
+   "The answer is 366 pages."
+  ],
+  "answer": "The answer is 366 pages.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        365,
+        "365",
+        "o"
+       ],
+       [
+        366,
+        "?",
+        "b"
+       ]
+      ],
+      "top": "731"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "731",
+     "365"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__6",
+    "ex": {
+     "0": "11",
+     "1": "2"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "731",
+     "365"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_66",
+    "ex": {
+     "0": "11",
+     "1": "12",
+     "2": "6"
+    }
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "731",
+     "365"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "366",
+    "ex": {
+     "0": "11",
+     "1": "12",
+     "2": "6"
+    }
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the fraction that is left.",
+  "steps": [
+   "The whole pizza is 8 equal slices: 8/8.",
+   "5 slices are gone. 8 − 5 = 3 slices are left.",
+   "The fraction that is left is 3/8."
+  ],
+  "why": "The parts we eat and the parts that are left make 1 whole.",
+  "say": [
+   "1 whole is 8/8.",
+   "8 − 5 = 3.",
+   "3/8 of the pizza is left."
+  ],
+  "answer": "3/8 of the pizza is left.",
+  "keep": [
+   {
+    "k": "pie",
+    "pies": [
+     {
+      "parts": [
+       [
+        1,
+        "",
+        "o"
+       ],
+       [
+        1,
+        "",
+        "o"
+       ],
+       [
+        1,
+        "",
+        "o"
+       ],
+       [
+        1,
+        "",
+        "o"
+       ],
+       [
+        1,
+        "",
+        "o"
+       ],
+       [
+        1,
+        "",
+        "o"
+       ],
+       [
+        1,
+        "",
+        "o"
+       ],
+       [
+        1,
+        "",
+        "o"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "k": "pie",
+    "pies": [
+     {
+      "parts": [
+       [
+        1,
+        "",
+        "o"
+       ],
+       [
+        1,
+        "",
+        "o"
+       ],
+       [
+        1,
+        "",
+        "o"
+       ],
+       [
+        1,
+        "",
+        "w"
+       ],
+       [
+        1,
+        "",
+        "w"
+       ],
+       [
+        1,
+        "",
+        "w"
+       ],
+       [
+        1,
+        "",
+        "w"
+       ],
+       [
+        1,
+        "",
+        "w"
+       ]
+      ]
+     }
+    ]
+   },
+   [
+    {
+     "k": "pie",
+     "pies": [
+      {
+       "parts": [
+        [
+         1,
+         "",
+         "o"
+        ],
+        [
+         1,
+         "",
+         "o"
+        ],
+        [
+         1,
+         "",
+         "o"
+        ],
+        [
+         1,
+         "",
+         "w"
+        ],
+        [
+         1,
+         "",
+         "w"
+        ],
+        [
+         1,
+         "",
+         "w"
+        ],
+        [
+         1,
+         "",
+         "w"
+        ],
+        [
+         1,
+         "",
+         "w"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 slices of 8 = [3/8]"
+     ]
+    }
+   ]
+  ]
+ }
+}

@@ -1,0 +1,422 @@
+{
+ "wedo-0": {
+  "goal": "We find: what goes with 6 for 10.",
+  "steps": [
+   "There are 6 counters. 4 boxes are empty.",
+   "6 + 4 = 10."
+  ],
+  "why": "A full ten frame is 10.",
+  "say": [
+   "6 is a part.",
+   "Count the empty boxes.",
+   "6 plus 4 is 10."
+  ],
+  "answer": "6 plus 4 is 10.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       95,
+       95,
+       "1",
+       "r",
+       34
+      ],
+      [
+       "t",
+       155,
+       95,
+       "2",
+       "r",
+       34
+      ],
+      [
+       "t",
+       215,
+       95,
+       "3",
+       "r",
+       34
+      ],
+      [
+       "t",
+       275,
+       95,
+       "4",
+       "r",
+       34
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 + [4] = 10"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "asks": {"n": 6, "0": "Is the first frame full?"},
+  "goal": "We find: how many counters there are.",
+  "steps": [
+   "The first frame is full. That is 10.",
+   "Count on from 10. There are 14 counters."
+  ],
+  "why": "A full ten frame is 10.",
+  "say": [
+   "A full frame is 10.",
+   "Count on 4 more.",
+   "There are 14 counters."
+  ],
+  "answer": "There are 14 counters.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      5.6,
+      5.6,
+      228.8,
+      90.8,
+      "y"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       284,
+       28,
+       "11",
+       "r",
+       22
+      ],
+      [
+       "t",
+       330,
+       28,
+       "12",
+       "r",
+       22
+      ],
+      [
+       "t",
+       376,
+       28,
+       "13",
+       "r",
+       22
+      ],
+      [
+       "t",
+       422,
+       28,
+       "14",
+       "r",
+       22
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 + 4 = [14]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "asks": {"n": 2, "1": "Which side has more?"},
+  "goal": "We find: the sign between 4 and 7.",
+  "steps": [
+   "Look at the 2 numbers: 4 and 7.",
+   "4 is less than 7. Write <."
+  ],
+  "why": "The open side of the sign is next to the greater number.",
+  "say": [
+   "Count each side.",
+   "The open side goes to the greater.",
+   "4 is less than 7."
+  ],
+  "answer": "4 is less than 7.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      170,
+      244,
+      "<",
+      "b",
+      63.4
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 2, "0": "What does a cone look like?"},
+  "goal": "We find: the cone.",
+  "steps": [
+   "Think of a cone: it has a point and 1 circle.",
+   "C is a cone. Circle C."
+  ],
+  "why": "A cone: it has a point and 1 circle.",
+  "say": [
+   "What does a cone look like?",
+   "Look at each shape.",
+   "C is a cone."
+  ],
+  "answer": "C is a cone.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      356.2,
+      -2.7,
+      51.7,
+      52.5,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "asks": {"n": 2, "1": "Which side has more?"},
+  "goal": "We find: the sign between 9 and 6.",
+  "steps": [
+   "Look at the 2 numbers: 9 and 6.",
+   "9 is greater than 6. Write >."
+  ],
+  "why": "The open side of the sign is next to the greater number.",
+  "say": [
+   "Count each side.",
+   "The open side goes to the greater.",
+   "9 is greater than 6."
+  ],
+  "answer": "9 is greater than 6.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      250,
+      236,
+      ">",
+      "b",
+      56.8
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: what goes with 3 for 10.",
+  "steps": [
+   "There are 3 counters. 7 boxes are empty.",
+   "3 + 7 = 10."
+  ],
+  "why": "A full ten frame is 10.",
+  "say": [
+   "3 is a part.",
+   "Count the empty boxes.",
+   "3 plus 7 is 10."
+  ],
+  "answer": "3 plus 7 is 10.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       215,
+       35,
+       "1",
+       "r",
+       34
+      ],
+      [
+       "t",
+       275,
+       35,
+       "2",
+       "r",
+       34
+      ],
+      [
+       "t",
+       35,
+       95,
+       "3",
+       "r",
+       34
+      ],
+      [
+       "t",
+       95,
+       95,
+       "4",
+       "r",
+       34
+      ],
+      [
+       "t",
+       155,
+       95,
+       "5",
+       "r",
+       34
+      ],
+      [
+       "t",
+       215,
+       95,
+       "6",
+       "r",
+       34
+      ],
+      [
+       "t",
+       275,
+       95,
+       "7",
+       "r",
+       34
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 + [7] = 10"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "asks": {"n": 2, "0": "What do you see?"},
+  "goal": "We find: the name of the shape.",
+  "steps": [
+   "Look at the shape: it has 2 circles like a can.",
+   "It is a cylinder. Circle cylinder."
+  ],
+  "why": "A cylinder: it has 2 circles like a can.",
+  "say": [
+   "Look at the shape.",
+   "It has 2 circles like a can.",
+   "It is a cylinder."
+  ],
+  "answer": "It is a cylinder.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[cylinder]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "asks": {"n": 2, "0": "Do the numbers get greater?"},
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Start at 12. Count on.",
+   "After 13 we say 14. The missing numbers are 14, 15, 17."
+  ],
+  "why": "Each number is 1 more.",
+  "say": [
+   "Start at 12.",
+   "Count on.",
+   "The missing numbers are 14, 15, 17."
+  ],
+  "answer": "The missing numbers are 14, 15, 17.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      2,
+      2,
+      152,
+      78,
+      "y"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      189,
+      41,
+      "14",
+      "b",
+      65
+     ],
+     [
+      "t",
+      263,
+      41,
+      "15",
+      "b",
+      65
+     ],
+     [
+      "t",
+      411,
+      41,
+      "17",
+      "b",
+      65
+     ]
+    ]
+   }
+  ]
+ }
+}

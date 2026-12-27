@@ -1,0 +1,95 @@
+{
+ "slug": "g5-mixed-review-2",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find 587 ÷ 23.",
+   "ask": "How many tens groups can we take away?",
+   "look_for": {
+    "right": "25 r 12",
+    "mistake": "Writes 25: forgets the 12 that is left."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 4.736 rounded to the nearest hundredth.",
+   "ask": "Which 2 hundredths is it between?",
+   "look_for": {
+    "right": "4.74",
+    "mistake": "Rounds to 4.73: does not check halfway."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find 3/4 × 3/5.",
+   "ask": "Do we add or multiply?",
+   "look_for": {
+    "right": "9/20",
+    "mistake": "Adds the 2 fractions, or adds the tops and bottoms: writes 6/9."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the coordinates of A.",
+   "ask": "Do we go across or up first?",
+   "look_for": {
+    "right": "(3, 7)",
+    "mistake": "Writes (7, 3): goes up first."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find 3.28 rounded to the nearest tenth.",
+   "ask": "Which 2 tenths is it between?",
+   "look_for": {
+    "right": "3.3 m",
+    "mistake": "Rounds to 3.2: does not check halfway."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the letter at (8, 5).",
+   "ask": "Do we go across or up first?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Finds A: goes up 8 and across 5."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many buses are needed.",
+   "ask": "What do we do with the rest?",
+   "look_for": {
+    "right": "15 buses",
+    "mistake": "Writes 14: forgets the 2 that are left."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the part of the garden for carrots.",
+   "ask": "Do we add or multiply?",
+   "look_for": {
+    "right": "4/15",
+    "mistake": "Adds the 2 fractions. “2/3 of 2/5” means multiply."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 3.3 m · 6: B · 7: 15 buses · 8: 4/15",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

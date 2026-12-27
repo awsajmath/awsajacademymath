@@ -1,0 +1,607 @@
+{
+ "wedo-0": {
+  "goal": "We find: double 3.",
+  "steps": [
+   "Double 3 means 3 and 3.",
+   "3 + 3 = 6. Double 3 is 6."
+  ],
+  "why": "A double has 2 parts that are the same.",
+  "say": [
+   "Double means 2 the same.",
+   "3 and 3 more.",
+   "Double 3 is 6."
+  ],
+  "answer": "Double 3 is 6.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      19,
+      14,
+      160,
+      160,
+      "y"
+     ],
+     [
+      "ring",
+      209,
+      14,
+      160,
+      160,
+      "b"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       47,
+       42,
+       "1",
+       "r",
+       26
+      ],
+      [
+       "t",
+       99,
+       94,
+       "2",
+       "r",
+       26
+      ],
+      [
+       "t",
+       151,
+       146,
+       "3",
+       "r",
+       26
+      ],
+      [
+       "t",
+       237,
+       42,
+       "4",
+       "r",
+       26
+      ],
+      [
+       "t",
+       289,
+       94,
+       "5",
+       "r",
+       26
+      ],
+      [
+       "t",
+       341,
+       146,
+       "6",
+       "r",
+       26
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 + 3 = [6]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "asks": {"n": 2, "0": "How many are in each box?"},
+  "goal": "We find: how many dates in all.",
+  "steps": [
+   "Each box has 10. Count in 10s.",
+   "10, 20, 30, 40. There are 40 dates."
+  ],
+  "why": "When every group has 10, we count in 10s.",
+  "say": [
+   "Each box has 10.",
+   "Count in 10s.",
+   "There are 40 dates."
+  ],
+  "answer": "There are 40 dates.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10, 20, 30, [40]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "asks": {"n": 2, "1": "Is anyone left out?"},
+  "goal": "We find: if there are enough apples.",
+  "steps": [
+   "Draw a line from each child to 1 apple.",
+   "1 child has no apple. The answer is no: there are 4 apples."
+  ],
+  "why": "We match 1 to 1.",
+  "say": [
+   "Match 1 to 1.",
+   "Look: is anyone left out?",
+   "No, there are only 4 apples."
+  ],
+  "answer": "No, there are only 4 apples.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "line",
+      50,
+      84,
+      50,
+      142,
+      "g"
+     ],
+     [
+      "line",
+      142,
+      84,
+      142,
+      142,
+      "g"
+     ],
+     [
+      "line",
+      234,
+      84,
+      234,
+      142,
+      "g"
+     ],
+     [
+      "line",
+      326,
+      84,
+      326,
+      142,
+      "g"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "line",
+       50,
+       84,
+       50,
+       142,
+       "g"
+      ],
+      [
+       "line",
+       142,
+       84,
+       142,
+       142,
+       "g"
+      ],
+      [
+       "line",
+       234,
+       84,
+       234,
+       142,
+       "g"
+      ],
+      [
+       "line",
+       326,
+       84,
+       326,
+       142,
+       "g"
+      ],
+      [
+       "ring",
+       381,
+       7,
+       74,
+       74,
+       "y"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[no]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 2, "0": "Where is the front of the car?"},
+  "goal": "We find: which way the car goes.",
+  "steps": [
+   "Find the front of the car. It faces right.",
+   "The dot is in front of the car. It goes forward."
+  ],
+  "why": "Forward is the way the car faces.",
+  "say": [
+   "The car faces right.",
+   "The dot is in front.",
+   "The car goes forward."
+  ],
+  "answer": "The car goes forward.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "arrow",
+       186,
+       50,
+       398,
+       50,
+       "r"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[forward]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "asks": {"n": 2, "0": "Do the numbers get greater?"},
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Start at 10. Count on in 10s.",
+   "After 10 we say 20. The missing numbers are 20, 40."
+  ],
+  "why": "Each number is 10 more.",
+  "say": [
+   "Start at 10.",
+   "Count on in 10s.",
+   "The missing numbers are 20, 40."
+  ],
+  "answer": "The missing numbers are 20, 40.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      2,
+      2,
+      78,
+      78,
+      "y"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      115,
+      41,
+      "20",
+      "b",
+      77.7
+     ],
+     [
+      "t",
+      263,
+      41,
+      "40",
+      "b",
+      77.7
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "asks": {"n": 2, "0": "Where is the front of the car?"},
+  "goal": "We find: which way the car goes.",
+  "steps": [
+   "Find the front of the car. It faces left.",
+   "The dot is behind the car. It goes backward."
+  ],
+  "why": "Forward is the way the car faces.",
+  "say": [
+   "The car faces left.",
+   "The dot is behind it.",
+   "The car goes backward."
+  ],
+  "answer": "The car goes backward.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "arrow",
+       278,
+       50,
+       490,
+       50,
+       "r"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[backward]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: double 5.",
+  "steps": [
+   "Double 5 means 5 and 5.",
+   "5 + 5 = 10. Double 5 is 10."
+  ],
+  "why": "A double has 2 parts that are the same.",
+  "say": [
+   "Double means 2 the same.",
+   "5 and 5 more.",
+   "Double 5 is 10."
+  ],
+  "answer": "Double 5 is 10.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      1,
+      1,
+      295,
+      71,
+      "y"
+     ],
+     [
+      "ring",
+      1,
+      70,
+      295,
+      72,
+      "b"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       36,
+       36,
+       "1",
+       "r",
+       26
+      ],
+      [
+       "t",
+       92,
+       36,
+       "2",
+       "r",
+       26
+      ],
+      [
+       "t",
+       148,
+       36,
+       "3",
+       "r",
+       26
+      ],
+      [
+       "t",
+       204,
+       36,
+       "4",
+       "r",
+       26
+      ],
+      [
+       "t",
+       260,
+       36,
+       "5",
+       "r",
+       26
+      ],
+      [
+       "t",
+       36,
+       106,
+       "6",
+       "r",
+       26
+      ],
+      [
+       "t",
+       92,
+       106,
+       "7",
+       "r",
+       26
+      ],
+      [
+       "t",
+       148,
+       106,
+       "8",
+       "r",
+       26
+      ],
+      [
+       "t",
+       204,
+       106,
+       "9",
+       "r",
+       26
+      ],
+      [
+       "t",
+       260,
+       106,
+       "10",
+       "r",
+       26
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 + 5 = [10]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "asks": {"n": 2, "1": "Is anyone left out?"},
+  "goal": "We find: if there are enough bones.",
+  "steps": [
+   "Draw a line from each dog to 1 bone.",
+   "No dog is left out. The answer is yes: there are 6 bones."
+  ],
+  "why": "We match 1 to 1.",
+  "say": [
+   "Match 1 to 1.",
+   "Look: is anyone left out?",
+   "Yes, there are 6 bones."
+  ],
+  "answer": "Yes, there are 6 bones.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "line",
+      50,
+      84,
+      50,
+      142,
+      "g"
+     ],
+     [
+      "line",
+      142,
+      84,
+      142,
+      142,
+      "g"
+     ],
+     [
+      "line",
+      234,
+      84,
+      234,
+      142,
+      "g"
+     ],
+     [
+      "line",
+      326,
+      84,
+      326,
+      142,
+      "g"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "line",
+       50,
+       84,
+       50,
+       142,
+       "g"
+      ],
+      [
+       "line",
+       142,
+       84,
+       142,
+       142,
+       "g"
+      ],
+      [
+       "line",
+       234,
+       84,
+       234,
+       142,
+       "g"
+      ],
+      [
+       "line",
+       326,
+       84,
+       326,
+       142,
+       "g"
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[yes]"
+     ]
+    }
+   ]
+  ]
+ }
+}

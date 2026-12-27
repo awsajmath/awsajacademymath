@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-26",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the 2 parts of 68.",
+   "ask": "What is the whole?",
+   "look_for": {
+    "right": "68 = 60 + 8",
+    "mistake": "Writes 6 + 8: 6 tens is 60, not 6."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find how long the 2 ribbons are together.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "74 cm",
+    "mistake": "Writes 64: forgets the exchanged 1."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find 486 − 253.",
+   "ask": "Which column is first?",
+   "look_for": {
+    "right": "233",
+    "mistake": "Adds: 486 + 253 = 739."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many more for Dog than for Fish.",
+   "ask": "Do we put together or compare?",
+   "look_for": {
+    "right": "5 children",
+    "mistake": "Adds: 8 + 3 = 11."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how far Ali walks.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "91 m",
+    "mistake": "Subtracts: 54 − 37 = 17."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many pencils are left.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "523 pencils",
+    "mistake": "Adds: 768 + 245 = 1013."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many children there are.",
+   "ask": "Do we put together or compare?",
+   "look_for": {
+    "right": "13 children",
+    "mistake": "Writes 6: reads only 1 row."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the 2 parts of 42.",
+   "ask": "What is the whole?",
+   "look_for": {
+    "right": "42 = 30 + 12",
+    "mistake": "Writes 2: 1 ten is still 10 ones, so there are 12 ones."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 91 m · 6: 523 pencils · 7: 13 children · 8: 42 = 30 + 12",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

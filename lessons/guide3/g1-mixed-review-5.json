@@ -1,0 +1,95 @@
+{
+ "slug": "g1-mixed-review-5",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the tens part and the ones part of 57.",
+   "ask": "How many tens are there?",
+   "look_for": {
+    "right": "50 + 7",
+    "mistake": "Writes 5 + 7: 5 tens are 50, not 5."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find how many animals there are in all.",
+   "ask": "Do we put together or take apart?",
+   "look_for": {
+    "right": "15 animals",
+    "mistake": "Counts only the dogs: 8."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find the shape that is not a triangle.",
+   "ask": "How many sides does a triangle have?",
+   "look_for": {
+    "right": "C",
+    "mistake": "Picks A: it is thin, but it has 3 sides."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many children like dogs.",
+   "ask": "What does 1 block show?",
+   "look_for": {
+    "right": "9 children",
+    "mistake": "Reads 10: looks at the top of the graph."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many shapes have 4 sides.",
+   "ask": "What do we count: sides or shapes?",
+   "look_for": {
+    "right": "3 shapes",
+    "mistake": "Counts only the square and the rectangle: 2."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many children chose banana or grape.",
+   "ask": "Which 2 fruits do we need?",
+   "look_for": {
+    "right": "12 children",
+    "mistake": "Finds the difference: 7 − 5 = 2."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the number.",
+   "ask": "How many tens are there?",
+   "look_for": {
+    "right": "79",
+    "mistake": "Writes 7 + 9: 7 tens are 70, not 7."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many cars are blue.",
+   "ask": "Do we know the whole?",
+   "look_for": {
+    "right": "9 cars",
+    "mistake": "Adds: 13 + 4 = 17."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 3 shapes · 6: 12 children · 7: 79 · 8: 9 cars",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

@@ -67,20 +67,21 @@ def render(L):
     # per-slide "this problem" Guide D notes, in the same order render_html.build makes the slides
     def joined(items, label):
         return ''.join(f'<div class="gq"><div class="gqh">{label(i, p)}</div>{p["guide"]}</div>' for i, p in enumerate(items) if p.get('guide'))
-    NW = len(R.warm4(L))                                # Check problems are numbered on from the warm-up (Tim, 4 Dec)
+    NW = 0 if L.get('review') else len(R.warm4(L))                                # Check problems are numbered on from the warm-up (Tim, 4 Dec)
     pre = joined(L['prereq'], lambda i, p: f'Check {NW + 1 + i}')
-    yd = joined([L['youdo'][i] for i in yk], lambda i, p: f'{i + 1} · ' + '★' * p.get('stars', 1))
+    rv = bool(L.get('review')); y0 = len(L['wedo']) if rv else 0    # a mixed review day: You Do goes on from the We Do (5 to 8)
+    yd = joined([L['youdo'][i] for i in yk], lambda i, p: f'{y0 + i + 1}' if rv else f'{i + 1} · ' + '★' * p.get('stars', 1))
     ex = joined([L['exit'][i] for i in ek], lambda i, p: f'Exit {i + 1}')
     # warm-up: each of the 4 boxes has its own teacher wording and tools (L['warm4_guides'] = 4 _gd(...), or a box's own
     # 'guide'); a box without one falls back to L['warm_guide']
-    W4 = R.warm4(L); wg = list(L.get('warm4_guides') or [])
+    W4 = [] if rv else R.warm4(L); wg = list(L.get('warm4_guides') or [])
     w4g = [(w.get('guide') or (wg[i] if i < len(wg) else '') or '') for i, w in enumerate(W4)]
     if any(w4g):
         wslide = ''.join(f'<div class="gq"><div class="gqh">Warm-up {i + 1}</div>{g or L.get("warm_guide", "")}</div>' for i, g in enumerate(w4g))
     else:
         wslide = L.get('warm_guide', '')
-    per = ['', wslide, wslide, pre, pre, L.get('learn_guide', '')]
-    per += [p.get('guide', '') for p in L['ido']] + [p.get('guide', '') for p in L['wedo']] + [L['youdo'][i].get('guide', '') for i in yk] + [yd, ex] + [L[k][i].get('guide', '') for k, i in xk]   # one slide per You Do problem (Tim, 4 Dec), then the answers
+    per = [''] if rv else ['', wslide, wslide, pre, pre, L.get('learn_guide', '')]
+    per += [p.get('guide', '') for p in L['ido']] + [p.get('guide', '') for p in L['wedo']] + [L['youdo'][i].get('guide', '') for i in yk] + ([yd] if rv else [yd, ex]) + [L[k][i].get('guide', '') for k, i in xk]   # one slide per You Do problem (Tim, 4 Dec), then the answers
     # Where we are (M15): render_html.build adds it after the warm-up; its Guide note comes with it ('ww')
     for k, s in enumerate(S):
         if 'ww' in s: per.insert(k, s['ww'])
@@ -88,13 +89,14 @@ def render(L):
     # the student-facing line for each slide's guide (lesson line on the title and Learn slides, the problem's own line on
     # I Do, We Do and Extra Practice slides), shown first in the guide panel (Tim, Q9)
     si = L.get('student_intro', '')
-    intros = [si, '', '', '', '', si] + [R.student_line(p) for p in L['ido']] + [R.student_line(p) for p in L['wedo']] + [R.student_line(L['youdo'][i]) for i in yk] + ['', '']
+    intros = [si] if rv else [si, '', '', '', '', si]
+    intros += [R.student_line(p) for p in L['ido']] + [R.student_line(p) for p in L['wedo']] + [R.student_line(L['youdo'][i]) for i in yk] + ([''] if rv else ['', ''])
     intros += [R.student_line(L[k][i]) for k, i in xk]
     for k, s in enumerate(S):
         if 'ww' in s: intros.insert(k, '')
     per = [R.stack_fracs(x) for x in per]; intros = [R.stack_fracs(x) for x in intros]
     lesson = {'id': L['id'], 'grade': gid, 'gradeName': L['grade'], 'title': L['title'], 'wrm': L.get('wrm', ''),
-              'ccss': L.get('ccss', ''), 'enrichment': bool(L.get('enrichment')), 'tools': L.get('tools', ['hundred']), 'notes': [s['notes'] for s in S],
+              'ccss': L.get('ccss', ''), **({'review': True, 'reviewOf': L.get('review_src', [])} if rv else {}), 'enrichment': bool(L.get('enrichment')), 'tools': L.get('tools', ['hundred']), 'notes': [s['notes'] for s in S],
               'guide': {k: R.stack_fracs(v) if isinstance(v, str) else v for k, v in L.get('guide', {}).items()}, 'guideSlides': per, 'guideIntros': intros, 'guideSrc': L.get('guide_src', ''),
               'guideUrl': L.get('guide_url', ''), 'sheet': 'sheet.pdf', 'extra': 'extra.pdf' if has_extra else None,
               # teacher wording layout (Tim, Q9) and Arabic key words (Q10) for the guide panel:
@@ -106,7 +108,7 @@ def render(L):
               # No-pencil answer cards (handoff/team/NOPENCIL.md): the printable cards the lesson's No-pencil ways need
               'cards': 'cards.pdf' if L.get('nopencil') and nopencil_cards.build(L, out) else None,
               'warm4': [{'slide': w['slide'], 'a': w['a'], 'strand': w.get('strand', ''), 'when': w.get('when', ''), 'calc': w['calc']}
-                        for w in R.warm4(L)]}
+                        for w in W4]}
     page = f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -138,9 +140,10 @@ def render(L):
 '''
     open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(page)
     # the Exit ticket as a paper for the player's part bar (awsaj-paper/1; coordinator, 4 Dec)
-    pdir = os.path.join(SITE, 'papers', slug(L).rstrip('/').split('/')[-1]); os.makedirs(pdir, exist_ok=True)
-    json.dump(R.exit_paper(L, slug(L).rstrip('/').split('/')[-1]), open(os.path.join(pdir, 'exit.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    land_papers.write_parts(slug(L).rstrip('/').split('/')[-1])   # parts.json follows exit.json, so it never goes stale
+    if not rv:                                         # (a mixed review day has no exit ticket)
+        pdir = os.path.join(SITE, 'papers', slug(L).rstrip('/').split('/')[-1]); os.makedirs(pdir, exist_ok=True)
+        json.dump(R.exit_paper(L, slug(L).rstrip('/').split('/')[-1]), open(os.path.join(pdir, 'exit.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        land_papers.write_parts(slug(L).rstrip('/').split('/')[-1])   # parts.json follows exit.json, so it never goes stale
     # student sheet (built above): planned A4 pages, always full, printed by the built-in builder (render_sheet_weasy.py)
     if rep.get('draft'):                         # no Chrome here: the player shows sheet.html (same layout) until the PDF is printed
         t = render_sheet2.build_html(L).replace(render_sheet2.RS.FONTS, '../player/fonts/')
@@ -156,6 +159,7 @@ def render(L):
     gp = {'warm': {'label': 'Warm-up', 'sec': 'Warm-up', 'html': L.get('warm_guide', ''), 'intro': ''},
           'learn': {'label': 'Learn', 'sec': 'Learn', 'html': L.get('learn_guide', ''), 'intro': L.get('student_intro', ''),
                     'keyWords': R.key_words_text(L)}}
+    if rv: gp = {}                                     # no warm-up and no Learn on a review day
     for i, w in enumerate(W4):                         # the 4 warm-up boxes (data-q warm-0 .. warm-3 on the sheet)
         own = w4g[i] if i < len(w4g) else ''
         if own and not w.get('guide'): w = dict(w, guide=own)
@@ -164,8 +168,8 @@ def render(L):
     for key, sec, items in (('pre', 'Check', L['prereq']), ('ido', 'I Do', L['ido']), ('wedo', 'We Do', L['wedo']),
                             ('youdo', 'You Do', L['youdo']), ('exit', 'Exit', L['exit'])):
         for i, p in enumerate(items):
-            num = yk.index(i) + 1 if key == 'youdo' and i in yk else ek.index(i) + 1 if key == 'exit' and i in ek else i + 1
-            lab = f'Check {NW + 1 + i}' if key == 'pre' else f'{sec} {num}' + (' ' + '★' * p['stars'] if p.get('stars') else '')
+            num = y0 + yk.index(i) + 1 if key == 'youdo' and i in yk else ek.index(i) + 1 if key == 'exit' and i in ek else i + 1
+            lab = f'Check {NW + 1 + i}' if key == 'pre' else f'{sec} {num}' + (' ' + '★' * p['stars'] if p.get('stars') and not rv else '')
             if (key, i) in xk: lab = f'Extra Practice {xk.index((key, i)) + 1}' + (' ' + '★' * p['stars'] if p.get('stars') else '')
             gp[f'{key}-{i}'] = {'label': lab, 'sec': sec, 'html': p.get('guide', ''), 'intro': R.student_line(p)}
     for v in gp.values():                                  # stacked fractions in the teacher wording too
@@ -177,6 +181,7 @@ def render(L):
     e = {'id': L['id'], 'grade': gid, 'title': L['title'], 'path': 'lessons/' + slug(L) + '/',
          'sheet': 'lessons/' + slug(L) + ('/sheet.html' if rep.get('draft') else '/sheet.pdf'),
          'extra': 'lessons/' + slug(L) + '/extra.pdf' if has_extra else None, 'slides': len(S), 'wrm': L.get('wrm', ''), 'ccss': L.get('ccss', '')}
+    if rv: e['review'] = True
     if L.get('enrichment'): e['enrichment'] = True   # beyond CCSS: the site lists it under Enrichment (patch_site_lessons.py)
     return e
 
@@ -206,7 +211,8 @@ if __name__ == '__main__':
     mine = {}
     for L in LESSONS:
         if want and L['id'] not in want: continue
-        e = render(L); mine[e['id']] = e
+        e = render(L)
+        if not L.get('review'): mine[e['id']] = e          # a mixed review day is listed by review_days.py
         import fix_box_words as BW, fix_box_sums as BS     # boxes whose answer is a sign, word, fraction ... (box_words.tsv)
         BS.reprint([f for f in BW.main(only=(slug(L),)) if not f.endswith('index.html')])
         import add_keys; add_keys.main([slug(L)])          # answer key block in sheet.html / extra.html (Tim 17 Dec)

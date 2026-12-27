@@ -1,0 +1,95 @@
+{
+ "slug": "g1-mixed-review-32",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the next 2 numbers.",
+   "ask": "How big is each jump?",
+   "look_for": {
+    "right": "35, 40",
+    "mistake": "Writes 31 and 32: counts in 1s."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 20 + 60.",
+   "ask": "What is the same in the 2 facts?",
+   "look_for": {
+    "right": "80",
+    "mistake": "Writes 8: forgets that they are tens."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find one fourth of 16.",
+   "ask": "How many equal groups do we make?",
+   "look_for": {
+    "right": "4",
+    "mistake": "Writes 12: takes away 4."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many minutes go by.",
+   "ask": "How far does the long hand go?",
+   "look_for": {
+    "right": "30 minutes",
+    "mistake": "Writes 6: reads the number on the clock."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find 80 − 20.",
+   "ask": "What is the same in the 2 facts?",
+   "look_for": {
+    "right": "60",
+    "mistake": "Writes 6: forgets that they are tens."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many minutes go by.",
+   "ask": "How far does the long hand go?",
+   "look_for": {
+    "right": "60 minutes",
+    "mistake": "Writes 1: that is hours, not minutes."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the next 2 numbers.",
+   "ask": "How big is each jump?",
+   "look_for": {
+    "right": "18, 20",
+    "mistake": "Writes 17 and 18: counts in 1s."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find one fourth of 8.",
+   "ask": "How many equal groups do we make?",
+   "look_for": {
+    "right": "2 dates",
+    "mistake": "Writes 4: takes away 4."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 60 · 6: 60 minutes · 7: 18, 20 · 8: 2 dates",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

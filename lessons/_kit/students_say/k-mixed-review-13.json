@@ -1,0 +1,13 @@
+{
+ "slug": "k-mixed-review-13",
+ "scripts": {
+  "d25705dda0": "Double means 2 the same. / 3 and 3 more. | Double 3 is [6].",
+  "a82ac3de68": "Each box has 10. / Count in 10s. | There are [40] dates.",
+  "757b495d5d": "Match 1 to 1. / Look: is anyone left out? | [No], there are only 4 apples.",
+  "df97ea094b": "The car faces right. / The dot is in front. | The car goes [forward].",
+  "52499caca2": "Start at 10. / Count on in 10s. | The missing numbers are [20,] [40].",
+  "2b2dccf372": "The car faces left. / The dot is behind it. | The car goes [backward].",
+  "75a5a1259a": "Double means 2 the same. / 5 and 5 more. | Double 5 is [10].",
+  "259b135f28": "Match 1 to 1. / Look: is anyone left out? | [Yes], there are 6 bones."
+ }
+}

@@ -1,0 +1,670 @@
+{
+ "wedo-0": {
+  "asks": {"n": 2, "0": "Which part do we look at first?"},
+  "goal": "We find: which number is greater, 64 or 46.",
+  "steps": [
+   "Look at the tens first: 6 tens and 4 tens.",
+   "64 has more tens. 64 > 46."
+  ],
+  "why": "The number with more tens is greater. If the tens are the same, look at the ones.",
+  "say": [
+   "Look at the tens first.",
+   "64 is more than 46.",
+   "64 is greater than 46."
+  ],
+  "answer": "64 is greater than 46.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "row",
+      [
+       "b10",
+       0,
+       6,
+       4,
+       {
+        "lab": "64"
+       }
+      ],
+      [
+       "b10",
+       0,
+       4,
+       6,
+       {
+        "lab": "46"
+       }
+      ],
+      {
+       "gap": 80
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "row",
+       [
+        "b10",
+        0,
+        6,
+        4,
+        {
+         "lab": "64"
+        }
+       ],
+       [
+        "b10",
+        0,
+        4,
+        6,
+        {
+         "lab": "46"
+        }
+       ],
+       {
+        "gap": 80
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "64 [>] 46",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the 2 facts for these 3 numbers.",
+  "steps": [
+   "The parts are 6 and 8. The whole is 14.",
+   "Put the parts together: 6 + 8 = 14.",
+   "Take away one part: 14 − 8 = 6."
+  ],
+  "why": "The 3 numbers make a family.",
+  "say": [
+   "6 + 8 = 14.",
+   "Take away one part.",
+   "14 − 8 is 6."
+  ],
+  "answer": "14 − 8 is 6.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "pw",
+      14,
+      [
+       6,
+       8
+      ]
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "pw",
+       14,
+       [
+        6,
+        8
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "6 + 8 = [14]",
+       34
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "pw",
+       14,
+       [
+        6,
+        8
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "6 + 8 = [14]",
+       34
+      ],
+      [
+       "eq",
+       "14 − 8 = [6]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "asks": {"n": 3, "0": "What is a vertex?"},
+  "goal": "We find: how many vertices the shape has.",
+  "steps": [
+   "A vertex is a corner. Put a dot on the first one.",
+   "Go around the shape. Count: 1, 2, 3, 4.",
+   "The shape has 4 vertices."
+  ],
+  "why": "Count each vertex once.",
+  "say": [
+   "Start at 1 vertex.",
+   "Go around. Count each one.",
+   "It has 4 vertices."
+  ],
+  "answer": "It has 4 vertices.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      86.3,
+      17,
+      "1",
+      "r",
+      30
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      86.3,
+      17,
+      "1",
+      "r",
+      30
+     ],
+     [
+      "t",
+      155.1,
+      88.7,
+      "2",
+      "r",
+      30
+     ],
+     [
+      "t",
+      86.3,
+      221,
+      "3",
+      "r",
+      30
+     ],
+     [
+      "t",
+      17.5,
+      88.7,
+      "4",
+      "r",
+      30
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       86.3,
+       17,
+       "1",
+       "r",
+       30
+      ],
+      [
+       "t",
+       155.1,
+       88.7,
+       "2",
+       "r",
+       30
+      ],
+      [
+       "t",
+       86.3,
+       221,
+       "3",
+       "r",
+       30
+      ],
+      [
+       "t",
+       17.5,
+       88.7,
+       "4",
+       "r",
+       30
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "[4] vertices",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how long the pencil is.",
+  "steps": [
+   "The pencil starts at the first paper clip.",
+   "Count the paper clips under the pencil. Stop at its end.",
+   "The pencil is 6 paper clips long."
+  ],
+  "why": "The paper clips touch. There are no gaps.",
+  "say": [
+   "Start at the first one.",
+   "Stop at the end.",
+   "It is 6 paper clips long."
+  ],
+  "answer": "It is 6 paper clips long.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "cu",
+      [
+       [
+        6,
+        "b"
+       ]
+      ],
+      {
+       "per": 10,
+       "lab": "6 paper clips"
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "[6] paper clips",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "asks": {"n": 3, "0": "What do we count on each shape?"},
+  "goal": "We find: the shape with 6 vertices.",
+  "steps": [
+   "Count the vertices of each shape.",
+   "A has 4, B has 5, C has 6.",
+   "C has 6 vertices. Circle C."
+  ],
+  "why": "The number of vertices tells us the shape.",
+  "say": [
+   "Count the vertices.",
+   "We want 6 vertices.",
+   "Circle C."
+  ],
+  "answer": "Circle C.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tbl",
+      [
+       [
+        "Shape",
+        "Vertices"
+       ],
+       [
+        "A",
+        "4"
+       ],
+       [
+        "B",
+        "5"
+       ],
+       [
+        "C",
+        "6"
+       ]
+      ],
+      {
+       "hl": [
+        [
+         3,
+         1
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      364.6,
+      11.1,
+      40.9,
+      35.8,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how long the straw is.",
+  "steps": [
+   "The straw starts at the first paper clip.",
+   "Count the paper clips under the straw. Stop at its end.",
+   "The straw is 8 paper clips long."
+  ],
+  "why": "The paper clips touch. There are no gaps.",
+  "say": [
+   "Start at the first one.",
+   "Stop at the end.",
+   "It is 8 paper clips long."
+  ],
+  "answer": "It is 8 paper clips long.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "cu",
+      [
+       [
+        8,
+        "b"
+       ]
+      ],
+      {
+       "per": 10,
+       "lab": "8 paper clips"
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "[8] paper clips",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "asks": {"n": 3, "0": "Which part do we look at first?"},
+  "goal": "We find: which number is greater, 56 or 59.",
+  "steps": [
+   "Look at the tens first: 5 tens and 5 tens.",
+   "The tens are the same. Look at the ones: 6 and 9.",
+   "59 has more ones. 56 < 59."
+  ],
+  "why": "The number with more tens is greater. If the tens are the same, look at the ones.",
+  "say": [
+   "Look at the tens first.",
+   "59 is more than 56.",
+   "56 is less than 59."
+  ],
+  "answer": "56 is less than 59.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "row",
+      [
+       "b10",
+       0,
+       5,
+       6,
+       {
+        "lab": "56"
+       }
+      ],
+      [
+       "b10",
+       0,
+       5,
+       9,
+       {
+        "lab": "59"
+       }
+      ],
+      {
+       "gap": 80
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "row",
+      [
+       "b10",
+       0,
+       5,
+       6,
+       {
+        "lab": "56"
+       }
+      ],
+      [
+       "b10",
+       0,
+       5,
+       9,
+       {
+        "lab": "59"
+       }
+      ],
+      {
+       "gap": 80
+      }
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "row",
+       [
+        "b10",
+        0,
+        5,
+        6,
+        {
+         "lab": "56"
+        }
+       ],
+       [
+        "b10",
+        0,
+        5,
+        9,
+        {
+         "lab": "59"
+        }
+       ],
+       {
+        "gap": 80
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "56 [<] 59",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the 2 facts for these 3 numbers.",
+  "steps": [
+   "The parts are 4 and 12. The whole is 16.",
+   "Put the parts together: 4 + 12 = 16.",
+   "Take away one part: 16 − 12 = 4."
+  ],
+  "why": "The 3 numbers make a family.",
+  "say": [
+   "4 + 12 = 16.",
+   "Take away one part.",
+   "16 − 12 is 4."
+  ],
+  "answer": "16 − 12 is 4.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "pw",
+      16,
+      [
+       4,
+       12
+      ]
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "pw",
+       16,
+       [
+        4,
+        12
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "4 + 12 = [16]",
+       34
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "pw",
+       16,
+       [
+        4,
+        12
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "4 + 12 = [16]",
+       34
+      ],
+      [
+       "eq",
+       "16 − 12 = [4]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ }
+}

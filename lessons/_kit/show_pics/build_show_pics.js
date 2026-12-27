@@ -37,7 +37,8 @@ function slidesOf(html) {
   const keys = p => Object.keys(G).filter(k => k.startsWith(p + '-')).map(k => +k.split('-')[1]).sort((a, b) => a - b), of = (sec, ok) => secs.filter(s => s.dataset.sec === sec && (!ok || ok(s)));
   [['ido', 'I Do'], ['wedo', 'We Do']].forEach(([p, sec]) => { const S = of(sec, pb), K = keys(p); if (S.length === K.length) K.forEach((n, i) => Q.set(S[i], p + '-' + n)); });
   const one = of('You Do', s => pb(s) && !s.dataset.ms && !/^Extra Practice/.test(bar(s))), yd = Object.keys(G).filter(k => k.startsWith('youdo-') && /^You Do \d+/.test(G[k].label));
-  if (one.length === yd.length) yd.forEach(k => Q.set(one[+/You Do (\d+)/.exec(G[k].label)[1] - 1], k));
+  const yn = k => +/You Do (\d+)/.exec(G[k].label)[1], y0 = Math.min(...yd.map(yn));   // a mixed review day numbers its You Do 5 to 8
+  if (one.length === yd.length) yd.forEach(k => Q.set(one[yn(k) - y0], k));
   const ex = Object.keys(G).filter(k => k.startsWith('exit-') && /^Exit \d+/.test(G[k].label)), es = of('Exit')[0]; if (es && ex.length === 1) Q.set(es, ex[0]);
   const X = of('You Do', s => /^Extra Practice/.test(bar(s))), xk = Object.keys(G).filter(k => /^Extra Practice \d+/.test(G[k].label));
   if (X.length === xk.length) xk.forEach(k => { const s = X[+/Practice (\d+)/.exec(G[k].label)[1] - 1]; if (s) Q.set(s, k); });

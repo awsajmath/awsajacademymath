@@ -1,0 +1,95 @@
+{
+ "slug": "g1-mixed-review-16",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the number at the arrow.",
+   "ask": "How much is 1 mark?",
+   "look_for": {
+    "right": "70",
+    "mistake": "Says 7: counts the marks in 1s."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find the sign.",
+   "ask": "What is the total of each side?",
+   "look_for": {
+    "right": "7 + 2 < 5 + 6",
+    "mistake": "Looks only at 7 and 5: says >."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find the whole.",
+   "ask": "Is it a part or the whole?",
+   "look_for": {
+    "right": "14",
+    "mistake": "Says 7: that is only 1 part."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many vertices the shape has.",
+   "ask": "Can we see all the vertices?",
+   "look_for": {
+    "right": "5 vertices",
+    "mistake": "Misses the corner at the back: 4."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find the sign.",
+   "ask": "What is the total of each side?",
+   "look_for": {
+    "right": "3 + 8 = 9 + 2",
+    "mistake": "Looks only at 3 and 9: says <."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the number at the arrow.",
+   "ask": "How much is 1 mark?",
+   "look_for": {
+    "right": "90",
+    "mistake": "Says 40: starts to count at 0."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many vertices the shape has.",
+   "ask": "Can we see all the vertices?",
+   "look_for": {
+    "right": "8 vertices",
+    "mistake": "Misses the corner at the back: 7."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the whole.",
+   "ask": "Is it a part or the whole?",
+   "look_for": {
+    "right": "20 eggs",
+    "mistake": "Says 5: that is only 1 part."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 3 + 8 = 9 + 2 · 6: 90 · 7: 8 vertices · 8: 20 eggs",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

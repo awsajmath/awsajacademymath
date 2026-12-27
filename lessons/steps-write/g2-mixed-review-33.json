@@ -1,0 +1,510 @@
+{
+ "wedo-0": {
+  "asks": {"n": 3, "0": "How much is 1 space?"},
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "The line goes from 200 to 300. It has 10 equal spaces.",
+   "Each space is 10.",
+   "Start at 200. Count 6 spaces in 10s. The arrow is at 260."
+  ],
+  "why": "Find how much 1 space is. Then count the spaces.",
+  "say": [
+   "Each space is 10.",
+   "Count in 10s from 200.",
+   "The arrow is at 260."
+  ],
+  "answer": "The arrow is at 260.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "line",
+    "lo": 200,
+    "hi": 300,
+    "step": 10,
+    "lab": "ends",
+    "jumps": [
+     [
+      200,
+      210,
+      "+10"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      377.2,
+      23,
+      "260",
+      "b",
+      28.1
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how long the string is now.",
+  "steps": [
+   "Take away a part, so subtract: 90 − 34.",
+   "0 ones is not enough to take 4. Exchange: 10 − 4 = 6. 8 − 3 = 5 tens.",
+   "90 − 34 = 56. The answer is 56 cm."
+  ],
+  "why": "When we know the whole and 1 part, we subtract.",
+  "say": [
+   "The whole take away a part.",
+   "Start with the ones.",
+   "The answer is 56 cm."
+  ],
+  "answer": "The answer is 56 cm.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "90",
+     "34"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "56",
+    "ex": {
+     "0": "10",
+     "1": "8"
+    }
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        34,
+        "34",
+        "o"
+       ],
+       [
+        56,
+        "56",
+        "b"
+       ]
+      ],
+      "top": "90"
+     }
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: 42 − 6.",
+  "steps": [
+   "Start at 42. Jump 2 back to the ten: 40.",
+   "6 is 2 and 4. Jump 4 more: 40 − 4 = 36.",
+   "So 42 − 6 = 36."
+  ],
+  "why": "Stop at the ten first. Then do the rest.",
+  "say": [
+   "42 − 2 = 40.",
+   "40 − 4 = 36.",
+   "42 − 6 = 36."
+  ],
+  "answer": "42 − 6 = 36.",
+  "keep": [
+   {
+    "k": "line",
+    "lo": 36,
+    "hi": 42,
+    "step": 1,
+    "lab": [
+     42,
+     40
+    ],
+    "jumps": [
+     [
+      42,
+      40,
+      "−2"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 36,
+    "hi": 42,
+    "step": 1,
+    "lab": [
+     36,
+     40,
+     42
+    ],
+    "jumps": [
+     [
+      42,
+      40,
+      "−2"
+     ],
+     [
+      40,
+      36,
+      "−4"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      46,
+      197.3,
+      "36",
+      "b",
+      29
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 3, "1": "What does the scale go up in?"},
+  "goal": "We find: the top of the Wind bar.",
+  "steps": [
+   "Find Wind in the table: 6.",
+   "The scale goes up in 2s. Count up to 6.",
+   "The bar for Wind stops at 6."
+  ],
+  "why": "The top of the bar shows the number.",
+  "say": [
+   "Wind has 6.",
+   "The scale goes up in 2s.",
+   "The bar stops at 6."
+  ],
+  "answer": "The bar stops at 6.",
+  "keep": [
+   {
+    "k": "tab",
+    "head": [
+     "Weather",
+     "Days"
+    ],
+    "rows": [
+     [
+      "Sun",
+      "10"
+     ],
+     [
+      "Rain",
+      "4"
+     ],
+     [
+      "Wind",
+      "6"
+     ]
+    ],
+    "hr": [
+     2
+    ]
+   },
+   {
+    "k": "chart",
+    "as": "bar",
+    "cats": [
+     "Sun",
+     "Rain",
+     "Wind"
+    ],
+    "vals": [
+     10,
+     4,
+     null
+    ],
+    "max": 12,
+    "step": 2,
+    "yl": "Days"
+   },
+   {
+    "k": "chart",
+    "as": "bar",
+    "cats": [
+     "Sun",
+     "Rain",
+     "Wind"
+    ],
+    "vals": [
+     10,
+     4,
+     6
+    ],
+    "max": 12,
+    "step": 2,
+    "yl": "Days",
+    "read": [
+     2
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how far Noor has left to walk.",
+  "steps": [
+   "Take away a part, so subtract: 72 − 26.",
+   "2 ones is not enough to take 6. Exchange: 12 − 6 = 6. 6 − 2 = 4 tens.",
+   "72 − 26 = 46. The answer is 46 m."
+  ],
+  "why": "When we know the whole and 1 part, we subtract.",
+  "say": [
+   "The whole take away a part.",
+   "Start with the ones.",
+   "The answer is 46 m."
+  ],
+  "answer": "The answer is 46 m.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "col",
+    "op": "−",
+    "rows": [
+     "72",
+     "26"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "46",
+    "ex": {
+     "0": "12",
+     "1": "6"
+    }
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        26,
+        "26",
+        "o"
+       ],
+       [
+        46,
+        "46",
+        "b"
+       ]
+      ],
+      "top": "72"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "asks": {"n": 3, "1": "What does the scale go up in?"},
+  "goal": "We find: the top of the Dates bar.",
+  "steps": [
+   "Find Dates in the table: 7.",
+   "The scale goes up in 1s. Count up to 7.",
+   "The bar for Dates stops at 7."
+  ],
+  "why": "The top of the bar shows the number.",
+  "say": [
+   "Dates has 7.",
+   "The scale goes up in 1s.",
+   "The bar stops at 7."
+  ],
+  "answer": "The bar stops at 7.",
+  "keep": [
+   {
+    "k": "tab",
+    "head": [
+     "Food",
+     "Children"
+    ],
+    "rows": [
+     [
+      "Cake",
+      "4"
+     ],
+     [
+      "Dates",
+      "7"
+     ],
+     [
+      "Nuts",
+      "5"
+     ]
+    ],
+    "hr": [
+     1
+    ]
+   },
+   {
+    "k": "chart",
+    "as": "bar",
+    "cats": [
+     "Cake",
+     "Dates",
+     "Nuts"
+    ],
+    "vals": [
+     4,
+     null,
+     5
+    ],
+    "max": 8,
+    "step": 1,
+    "yl": "Children"
+   },
+   {
+    "k": "chart",
+    "as": "bar",
+    "cats": [
+     "Cake",
+     "Dates",
+     "Nuts"
+    ],
+    "vals": [
+     4,
+     7,
+     5
+    ],
+    "max": 8,
+    "step": 1,
+    "yl": "Children",
+    "read": [
+     1
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "asks": {"n": 3, "0": "How much is 1 space?"},
+  "goal": "We find: the number at the arrow.",
+  "steps": [
+   "The line goes from 600 to 800. It has 10 equal spaces.",
+   "Each space is 20.",
+   "Start at 600. Count 7 spaces in 20s. The arrow is at 740."
+  ],
+  "why": "Find how much 1 space is. Then count the spaces.",
+  "say": [
+   "Each space is 20.",
+   "Count in 20s from 600.",
+   "The arrow is at 740."
+  ],
+  "answer": "The arrow is at 740.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "line",
+    "lo": 600,
+    "hi": 800,
+    "step": 20,
+    "lab": "ends",
+    "jumps": [
+     [
+      600,
+      620,
+      "+20"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      434.4,
+      23,
+      "740",
+      "b",
+      28.1
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: 264 − 8.",
+  "steps": [
+   "Start at 264. Jump 4 back to the ten: 260.",
+   "8 is 4 and 4. Jump 4 more: 260 − 4 = 256.",
+   "So 264 − 8 = 256."
+  ],
+  "why": "Stop at the ten first. Then do the rest.",
+  "say": [
+   "264 − 4 = 260.",
+   "260 − 4 = 256.",
+   "264 − 8 = 256."
+  ],
+  "answer": "264 − 8 = 256.",
+  "keep": [
+   {
+    "k": "line",
+    "lo": 256,
+    "hi": 264,
+    "step": 1,
+    "lab": [
+     264,
+     260
+    ],
+    "jumps": [
+     [
+      264,
+      260,
+      "−4"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 256,
+    "hi": 264,
+    "step": 1,
+    "lab": [
+     256,
+     260,
+     264
+    ],
+    "jumps": [
+     [
+      264,
+      260,
+      "−4"
+     ],
+     [
+      260,
+      256,
+      "−4"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      46,
+      197.3,
+      "256",
+      "b",
+      29
+     ]
+    ]
+   }
+  ]
+ }
+}

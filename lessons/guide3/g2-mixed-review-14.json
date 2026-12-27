@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-14",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find how many cards there are.",
+   "ask": "How many cards are in 1 pack?",
+   "look_for": {
+    "right": "350 cards",
+    "mistake": "Writes 7: counts the packs, not the cards."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 135 + 40.",
+   "ask": "Which digit changes?",
+   "look_for": {
+    "right": "175",
+    "mistake": "Adds to the ones: writes 139."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many Thursdays are in July.",
+   "ask": "Where is Thursday?",
+   "look_for": {
+    "right": "5 Thursdays",
+    "mistake": "Counts the 7 days at the top: 7."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the number of equal groups.",
+   "ask": "Is each group the same?",
+   "look_for": {
+    "right": "3 equal groups of 5",
+    "mistake": "Writes 5 equal groups of 3: mixes up the 2 numbers."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find 379 − 50.",
+   "ask": "Which digit changes?",
+   "look_for": {
+    "right": "329",
+    "mistake": "Takes from the ones: writes 374."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the date in 1 week.",
+   "ask": "How many days are in 1 week?",
+   "look_for": {
+    "right": "May 12",
+    "mistake": "Writes May 6: goes on 1 day, not 1 week."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many groups of 3 there are.",
+   "ask": "How many go in each group?",
+   "look_for": {
+    "right": "5 groups",
+    "mistake": "Writes 3: that is how many are in each group."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the missing numbers when we count in 50s.",
+   "ask": "How much more is each number?",
+   "look_for": {
+    "right": "650, 700, 800",
+    "mistake": "Counts in 1s: writes 601 after 600."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 329 · 6: May 12 · 7: 5 groups · 8: 650, 700, 800",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-27",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find 24 + 36 + 15.",
+   "ask": "Which ones make 10?",
+   "look_for": {
+    "right": "60 + 15 = 75",
+    "mistake": "Adds only 2 numbers: 24 + 36 = 60."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find the length of the brush.",
+   "ask": "Where does the brush start on the ruler?",
+   "look_for": {
+    "right": "14 cm",
+    "mistake": "Writes 15: reads the end of the ruler."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find the number of sides and the name.",
+   "ask": "Where do you start to count?",
+   "look_for": {
+    "right": "6 sides; hexagon",
+    "mistake": "Writes 7: counts 1 side twice."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find the number that goes with 36 to make 100.",
+   "ask": "What is the whole?",
+   "look_for": {
+    "right": "64",
+    "mistake": "Writes 74: makes 10 tens and also adds the ones."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find the number that goes with 82 to make 100.",
+   "ask": "What is the whole?",
+   "look_for": {
+    "right": "18",
+    "mistake": "Writes 28: makes 10 tens and also adds the ones."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find 12 + 28 + 31 + 14.",
+   "ask": "Which ones make 10?",
+   "look_for": {
+    "right": "70 + 15 = 85",
+    "mistake": "Adds only 2 numbers: 12 + 28 = 40."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the height of the plant.",
+   "ask": "Is the plant taller than 1 meter?",
+   "look_for": {
+    "right": "1 m and 40 cm",
+    "mistake": "Writes 40 cm: forgets the 1 m."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the number of sides and the name.",
+   "ask": "Where do you start to count?",
+   "look_for": {
+    "right": "5 sides; pentagon",
+    "mistake": "Writes 4: misses 1 side."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 18 · 6: 70 + 15 = 85 · 7: 1 m and 40 cm · 8: 5 sides; pentagon",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}
