@@ -26,6 +26,11 @@ for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.jsonl'))) for (cons
       { const H = p.blocks.map((h, i) => h == null ? x.blocks[i].html : h).join(' '), bx = [...H.matchAll(/data-an="([^"]*)"/g)].map(m => m[1].replace(/[,\s]/g, '')); if (bx.length === 1 && /^[\d.]+$/.test(bx[0]) && !/^yn_/.test(x.type) && !text(p.answers.join(' ; ')).replace(/[,\s]/g, '').includes(bx[0])) e('the box holds ' + bx[0] + ', the answer is ' + p.answers.join('; ')); }
       if (!p.answers.length || p.answers.some(a => a == null || a === '')) e('no answer');
       for (const k2 of ['intro', 'point', 'steps', 'idea', 'last', 'ask', 'no', 'fix', 'tier', 'why', 'show']) if (!p.talk[k2] || !p.talk[k2].length) e('talk.' + k2 + ' is empty');
+      // "The right answer is [6]" in the Class echo is one of the answers
+      { const m = /right answer is \[([^\]]*)\]/.exec(p.talk.last), N = t => String(t).replace(/<[^>]*>|,/g, ''); if (m && !N(p.answers.join(';')).includes(N(m[1]))) e('the Class echo says the right answer is ' + m[1] + ', the answers are ' + p.answers.join('; ')); }
+      // the common mistake is not the right answer (6:30 with the hands swapped is still 6:30)
+      { const N = t => String(t).replace(/<[^>]*>/g, '').replace(/,(?=\d{3})/g, '').replace(/^(QR|about) /, '').trim().toLowerCase(), w = /^(?:Writes|Says|Circles|Picks|Rounds to|Gets|Answers|Shades|Draws|Counts|Puts) ((?:QR )?(?:\d[\d,.:/]*(?: \d+\/\d+)?|[<>=]))(?=(?: [a-zA-Z°]+)?[:.](?!\d)|$)/.exec(text(p.talk.no));
+        if (w && p.answers.length === 1) { const v = N(w[1]).replace(/[.:]$/, ''), a = N(p.answers[0]); if (a === v || (a.startsWith(v + ' ') && /^[a-z° ]+$/.test(a.slice(v.length + 1)) && !/tenth|hundredth|thousandth/.test(text(p.talk.no)))) e('the common mistake is the right answer: ' + text(p.talk.no) + ' = ' + a); } }
       for (const ch of (p.talk.idea + ' / ' + p.talk.last).split(' / ')) if (ch.replace(/[*[\]]/g, '').trim().split(/\s+/).filter(w => /[a-z0-9]/i.test(w)).length > 7) e('Class echo line over 7 words: ' + ch);
       if (/[—–]|→/.test(words) && !/[—–]|→/.test(x.blocks.map(b => b.html).join(' '))) e('a dash or arrow in the words');
       const eqT = text(p.blocks.map((h, i) => h == null ? x.blocks[i].html : h).join(' ; ')).replace(/▢/g, '').replace(/ \/ /g, ' ; ') + ' ; ' + (p.eqs || []).join(' ; ') + ' ; ' + text(note);
