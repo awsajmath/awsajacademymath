@@ -126,6 +126,8 @@ def main():
         if fp in T:
             out.setdefault(folder, {})[o['id']] = dict(T[fp], new=new[pick_key(o)]) if pick_key(o) in new else T[fp]
             nopick += pick_key(o) not in new
+            if pick_key(o) not in new and not folder.startswith('strand'):
+                print('no reteach pick:', pick_key(o), folder, o['id'], plain(o['prompt'])[:70])
             used.add(fp)
         else:
             missing.append((folder, form, o['id'], plain(o['prompt'])))
