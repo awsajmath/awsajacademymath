@@ -133,8 +133,11 @@ async function fakeWait(p, fn, ms) { for (let i = 0; i < (ms || 30000) / 200; i+
     ok(await fakeWait(p, () => !!(window.AwsajPlayer && window.AwsajPlayer.nav && document.getElementById('stChip') && document.getElementById('stChip').isConnected), 60000), 'fake clock: the player loads');
     await fakeWait(p, () => !document.documentElement.classList.contains('aplus-boot') && document.getElementById('stChip').getClientRects().length > 0, 30000); await p.clock.runFor(2000);
     ok(await p.evaluate(() => document.getElementById('stChip').dataset.st) === 'off', 'off until the teacher starts it: only a small Stations timer button');
-    const offR = await rect(p, '#stChip');
-    ok(offR && offR.w >= 44 && offR.h >= 44 && offR.w <= 52, `the Stations timer button is small and 44 px ${JSON.stringify(offR && [offR.w, offR.h])}`);
+    // (the button is 38 px high in its row; what counts is where a finger works: the tap area, 44 px or more)
+    const offR = await p.evaluate(() => { const e = document.getElementById('stChip'), r = e.getBoundingClientRect(), x = r.x + r.width / 2, y = r.y + r.height / 2;
+      const on = (a, b) => { const h = document.elementFromPoint(a, b); return !!h && e.contains(h); }, far = (dx, dy) => { let n = 0; while (n < 60 && on(x + dx * (n + 1), y + dy * (n + 1))) n++; return n; };
+      return { w: far(1, 0) + far(-1, 0) + 1, h: far(0, 1) + far(0, -1) + 1, seen: r.width }; });
+    ok(offR.w >= 44 && offR.h >= 44 && offR.seen <= 52, `the Stations timer button is small, and a tap works on 44 px ${JSON.stringify(offR)}`);
     await p.click('#stChip'); await p.clock.runFor(300);
     ok(await p.evaluate(() => !document.getElementById('stPanel').hidden && /13:00/.test(document.querySelector('#stPanel .st-time').textContent)), 'a tap opens the panel: 13:00');
     const R0 = await p.evaluate(() => [...document.querySelectorAll('#stPanel .st-rot li')].map(x => x.innerText.replace(/\s+/g, ' ')));
@@ -145,7 +148,7 @@ async function fakeWait(p, fn, ms) { for (let i = 0; i < (ms || 30000) / 200; i+
     P0.rot = R0; P0.text = await p.evaluate(() => document.getElementById('stPanel').innerText) + ' ' + P0.text;
     ok(P0.rot.length === 3 && /Group 1 Lesson/.test(P0.rot[0]) && /Group 2 Independent practice/.test(P0.rot[1]) && /Group 3 Small group instruction/.test(P0.rot[2]), 'round 1: which group goes where ' + JSON.stringify(P0.rot));
     ok(/instructional assistant/.test(P0.text) && !/\u2014|\bTA\b|\btest\b/i.test(P0.text), 'panel wording: instructional assistant, no em dashes, "TA" or "test"');
-    const small = await p.evaluate(() => [...document.querySelectorAll('#stPanel button, #stChip')].filter(e => { const r = e.getBoundingClientRect(); return r.width && (r.height < 40 || r.width < 40); }).map(e => e.textContent.trim() || e.getAttribute('aria-label')));
+    const small = await p.evaluate(() => [...document.querySelectorAll('#stPanel button')].filter(e => { const r = e.getBoundingClientRect(); return r.width && (r.height < 40 || r.width < 40); }).map(e => e.textContent.trim() || e.getAttribute('aria-label')));
     ok(!small.length, 'touch targets 40 px or more ' + small.join(', '));
     await p.click('#stPanel [data-st-act=start]'); await p.clock.runFor(61000);
     const c1 = await chipSec(p);
