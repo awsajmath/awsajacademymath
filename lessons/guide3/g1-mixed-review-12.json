@@ -1,0 +1,95 @@
+{
+ "slug": "g1-mixed-review-12",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find how many cubes there are.",
+   "ask": "How many cubes are in 1 full row?",
+   "look_for": {
+    "right": "63 cubes",
+    "mistake": "Counts each row as 1: 6 + 3 = 9."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find how many more make 50.",
+   "ask": "What does 3 need to make 10?",
+   "look_for": {
+    "right": "7",
+    "mistake": "Says 17: counts a ten that is not there."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many triangles make the hexagon.",
+   "ask": "Where do we start to count?",
+   "look_for": {
+    "right": "6 triangles",
+    "mistake": "Counts the first one 2 times: 7."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many minutes the movie is.",
+   "ask": "How many minutes are in 1 hour?",
+   "look_for": {
+    "right": "65 minutes",
+    "mistake": "Adds 1 + 5 = 6: 1 hour is 60 minutes."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many minutes are left.",
+   "ask": "How many minutes are in 1 hour?",
+   "look_for": {
+    "right": "5 minutes",
+    "mistake": "Uses 100: says 45. 1 hour is 60 minutes."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many squares make the shape.",
+   "ask": "Where do we start to count?",
+   "look_for": {
+    "right": "5 squares",
+    "mistake": "Counts the first one 2 times: 6."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many more make 70.",
+   "ask": "What does 5 need to make 10?",
+   "look_for": {
+    "right": "5 stickers",
+    "mistake": "Says 15: counts a ten that is not there."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many apples there are.",
+   "ask": "How many apples are in 1 bag?",
+   "look_for": {
+    "right": "95 apples",
+    "mistake": "Counts each bag as 1: 9 + 5 = 14."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 5 minutes · 6: 5 squares · 7: 5 stickers · 8: 95 apples",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

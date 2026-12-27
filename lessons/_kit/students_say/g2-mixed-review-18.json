@@ -1,0 +1,13 @@
+{
+ "slug": "g2-mixed-review-18",
+ "scripts": {
+  "7740c3b2e7": "First jump 30, to 300. / Then jump 20 more. | The answer is [280].",
+  "5726d2735c": "There are 175 dirhams. / 100 dirhams make 1 riyal. | [1] riyal and [75] dirhams.",
+  "141d3a5dff": "1 group is 5. / Count on 4 more. | [9] children chose dog.",
+  "62755f59ee": "There are 3 rows. / Each row has 3 cubes. | There are [9] cubes.",
+  "bf87f0b158": "1 riyal is 100 dirhams. / 3 riyals is 300 dirhams. | There are [305] dirhams.",
+  "7a3060aaf0": "Count every row. / In all, so add. | There are [15] children.",
+  "f222c37925": "The bottom row has 5 cubes. / The top row has 2 cubes. | There are [7] cubes.",
+  "8845375dea": "First jump 10, to 505. / Then jump 30 more. | The answer is [475]."
+ }
+}

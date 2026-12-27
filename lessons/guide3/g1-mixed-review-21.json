@@ -1,0 +1,95 @@
+{
+ "slug": "g1-mixed-review-21",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find how many straws there are.",
+   "ask": "How many are in 1 group?",
+   "look_for": {
+    "right": "34 straws",
+    "mistake": "Writes 7: counts each group as 1."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find how many birds there are.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "12 birds",
+    "mistake": "Subtracts: 8 − 4 = 4."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find 12 − 5.",
+   "ask": "How many do we take away to get to 10?",
+   "look_for": {
+    "right": "2; 3; 7",
+    "mistake": "Writes 10 − 5 = 5: takes away all of 5 again."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many children like apples.",
+   "ask": "Which row do we need?",
+   "look_for": {
+    "right": "12 children",
+    "mistake": "Writes 9: reads the row for dates."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find 14 − 8.",
+   "ask": "How many do we take away to get to 10?",
+   "look_for": {
+    "right": "4; 4; 6",
+    "mistake": "Writes 10 − 8 = 2: takes away all of 8 again."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many more children like cats.",
+   "ask": "Do we put together or compare?",
+   "look_for": {
+    "right": "4 children",
+    "mistake": "Adds: 8 + 4 = 12."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many stars there are.",
+   "ask": "How many are in 1 group?",
+   "look_for": {
+    "right": "52 stars",
+    "mistake": "Writes 7: counts each group as 1."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many grapes.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "8 grapes",
+    "mistake": "Adds: 14 + 6 = 20."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 4; 4; 6 · 6: 4 children · 7: 52 stars · 8: 8 grapes",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

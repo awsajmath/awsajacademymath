@@ -1,0 +1,95 @@
+{
+ "slug": "g1-mixed-review-8",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the numbers in order, smallest first.",
+   "ask": "Which number has the fewest tens?",
+   "look_for": {
+    "right": "39, 45, 54",
+    "mistake": "Looks at the ones first: 54, 45, 39."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 29 + 5.",
+   "ask": "What does 29 need to make 30?",
+   "look_for": {
+    "right": "34",
+    "mistake": "Stops at 30: forgets the 4 that are left."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find one half of 14.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "7 counters",
+    "mistake": "Takes 2 away: 14 − 2 = 12."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many hours it is to 12 noon.",
+   "ask": "Do we count the 9?",
+   "look_for": {
+    "right": "3 hours",
+    "mistake": "Counts 9 too: 9, 10, 11, 12 is 4."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find one half of 18.",
+   "ask": "Are the groups equal?",
+   "look_for": {
+    "right": "9 pears",
+    "mistake": "Takes 2 away: 18 − 2 = 16."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find the numbers in order, greatest first.",
+   "ask": "Which number has the most tens?",
+   "look_for": {
+    "right": "77, 71, 17",
+    "mistake": "Starts with the smallest: 17, 71, 77."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many hours it is.",
+   "ask": "What hour comes after 12 noon?",
+   "look_for": {
+    "right": "5 hours",
+    "mistake": "Subtracts: 12 − 5 = 7."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many stamps there are.",
+   "ask": "What does 35 need to make 40?",
+   "look_for": {
+    "right": "43 stamps",
+    "mistake": "Stops at 40: forgets the 3 that are left."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 9 pears · 6: 77, 71, 17 · 7: 5 hours · 8: 43 stamps",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

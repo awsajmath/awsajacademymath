@@ -1,0 +1,376 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many more coins Hamad has.",
+  "steps": [
+   "Compare the 2 bars. Hamad has the longer bar.",
+   "Find the difference, so subtract: 460 − 275.",
+   "460 − 275 = 185. Hamad has 185 more coins."
+  ],
+  "why": "How many more is the difference between the 2 bars.",
+  "say": [
+   "Compare the 2 bars.",
+   "Find the difference.",
+   "Hamad has 185 more coins."
+  ],
+  "answer": "Hamad has 185 more coins."
+ },
+ "wedo-1": {
+  "goal": "We find: the multiplication for the picture.",
+  "steps": [
+   "Count the groups: 7. Count 1 group: 2.",
+   "7 equal groups of 2 is 7 × 2.",
+   "7 × 2 = 14."
+  ],
+  "why": "The sign × means equal groups of.",
+  "say": [
+   "7 equal groups of 2.",
+   "Groups of means times.",
+   "7 × 2 = 14."
+  ],
+  "answer": "7 × 2 = 14.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 groups of 2 = 7 × 2"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 × 2 = [14]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many stamps for each child.",
+  "steps": [
+   "All the stamps: 45. Equal groups: 5.",
+   "Share equally, so divide: 45 ÷ 5.",
+   "9 × 5 = 45, so 45 ÷ 5 = 9."
+  ],
+  "why": "To share equally is to divide.",
+  "say": [
+   "Share equally, so divide.",
+   "45 shared into 5 groups.",
+   "9 stamps for each child."
+  ],
+  "answer": "9 stamps for each child.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       5,
+       9,
+       "9"
+      ],
+      "top": "45"
+     }
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: where the bar for Tennis stops.",
+  "steps": [
+   "Read the bar for Running: 6.",
+   "3 more, so add: 6 + 3 = 9.",
+   "The bar for Tennis stops at 9."
+  ],
+  "why": "The top of a bar shows the number.",
+  "say": [
+   "Running is 6.",
+   "6 + 3 = 9.",
+   "The bar stops at 9."
+  ],
+  "answer": "The bar stops at 9.",
+  "keep": [
+   {
+    "k": "chart",
+    "cats": [
+     "Football",
+     "Tennis",
+     "Running"
+    ],
+    "vals": [
+     12,
+     null,
+     6
+    ],
+    "max": 14,
+    "step": 2,
+    "read": [
+     2
+    ]
+   },
+   {
+    "k": "chart",
+    "cats": [
+     "Football",
+     "Tennis",
+     "Running"
+    ],
+    "vals": [
+     12,
+     null,
+     6
+    ],
+    "max": 14,
+    "step": 2,
+    "read": [
+     2
+    ]
+   },
+   {
+    "k": "chart",
+    "cats": [
+     "Football",
+     "Tennis",
+     "Running"
+    ],
+    "vals": [
+     12,
+     9,
+     6
+    ],
+    "max": 14,
+    "step": 2,
+    "read": [
+     1
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many notes there are.",
+  "steps": [
+   "There are 40 in all. There are 5 riyals for each note.",
+   "Make equal groups of 5, so divide: 40 ÷ 5.",
+   "8 × 5 = 40, so 40 ÷ 5 = 8. There are 8 notes."
+  ],
+  "why": "We know the total and the size of 1 group. We divide.",
+  "say": [
+   "40 in all.",
+   "Groups of 5, so divide.",
+   "There are 8 notes."
+  ],
+  "answer": "There are 8 notes.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       8,
+       5,
+       "5"
+      ],
+      "top": "40"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many are boys.",
+  "steps": [
+   "The whole is 540. One part is 265 girls.",
+   "Find the other part, so subtract: 540 − 265.",
+   "540 − 265 = 275. There are 275 boys."
+  ],
+  "why": "When we know the whole and 1 part, we subtract.",
+  "say": [
+   "The whole is 540.",
+   "Find the other part, so subtract.",
+   "There are 275 boys."
+  ],
+  "answer": "There are 275 boys.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        265,
+        "265",
+        "o"
+       ],
+       [
+        275,
+        "275",
+        "b"
+       ]
+      ],
+      "top": "540"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: where the bar for Blue stops.",
+  "steps": [
+   "Read the bar for Red: 35.",
+   "10 fewer, so subtract: 35 − 10 = 25.",
+   "The bar for Blue stops at 25."
+  ],
+  "why": "The top of a bar shows the number.",
+  "say": [
+   "Red is 35.",
+   "35 − 10 = 25.",
+   "The bar stops at 25."
+  ],
+  "answer": "The bar stops at 25.",
+  "keep": [
+   {
+    "k": "chart",
+    "cats": [
+     "Red",
+     "Blue",
+     "Green"
+    ],
+    "vals": [
+     35,
+     null,
+     20
+    ],
+    "max": 40,
+    "step": 5,
+    "read": [
+     0
+    ]
+   },
+   {
+    "k": "chart",
+    "cats": [
+     "Red",
+     "Blue",
+     "Green"
+    ],
+    "vals": [
+     35,
+     null,
+     20
+    ],
+    "max": 40,
+    "step": 5,
+    "read": [
+     0
+    ]
+   },
+   {
+    "k": "chart",
+    "cats": [
+     "Red",
+     "Blue",
+     "Green"
+    ],
+    "vals": [
+     35,
+     25,
+     20
+    ],
+    "max": 40,
+    "step": 5,
+    "read": [
+     1
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the multiplication for the addition.",
+  "steps": [
+   "Count the 6s in the addition: there are 5.",
+   "5 groups of 6 is 5 × 6.",
+   "5 × 6 = 30."
+  ],
+  "why": "Adding the same number again and again is multiplying.",
+  "say": [
+   "5 groups of 6.",
+   "The same number again: multiply.",
+   "5 × 6 = 30."
+  ],
+  "answer": "5 × 6 = 30.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       5,
+       6,
+       "6"
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "6 + 6 + 6 + 6 + 6",
+     "5 groups of 6 = 5 × 6"
+    ]
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "n": [
+        5,
+        6,
+        "6"
+       ],
+       "top": "30"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 × 6 = [30]"
+     ]
+    }
+   ]
+  ]
+ }
+}

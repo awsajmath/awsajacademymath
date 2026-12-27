@@ -1,0 +1,13 @@
+{
+ "slug": "g1-mixed-review-9",
+ "scripts": {
+  "d0006662e0": "Start at 40. / Count each mark. It is 1. | The number is [47].",
+  "5723e361eb": "17 bees and 9 ants. / Find the difference. | There are [8] more bees.",
+  "3b892a4790": "A vertex is a corner. / Go all the way around. | It has [6] vertices.",
+  "7100e44620": "Start at the end. / Count each cube. | It is [13] cubes long.",
+  "1b5ef89ada": "Sara has 6 more than Omar. / Add 7 and 6. | Sara has [13] cars.",
+  "ee4c8a682a": "Start at the table. / Count up to the top. | It is [7] cubes tall.",
+  "857bcb4c94": "Start at 90. / Count each mark. It is 1. | The number is [93].",
+  "11dd9a1578": "Count the corners. / We need 5 corners. | The answer is shape [A]."
+ }
+}

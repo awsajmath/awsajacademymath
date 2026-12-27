@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-32",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find all the right angles.",
+   "ask": "What does a right angle look like?",
+   "look_for": {
+    "right": "B and D",
+    "mistake": "Misses D: thinks a turned angle is not a right angle."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find the missing part of 364.",
+   "ask": "What do we have in the middle part?",
+   "look_for": {
+    "right": "160",
+    "mistake": "Writes 60: forgets the 1 hundred in the middle part."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how many hours there are.",
+   "ask": "How many hours are in 1 day?",
+   "look_for": {
+    "right": "58 hours",
+    "mistake": "Writes 12: adds 2 + 10."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find 324 + 253.",
+   "ask": "Which column is first?",
+   "look_for": {
+    "right": "577",
+    "mistake": "Writes the digits in the wrong columns."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many hats there are.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "378 hats",
+    "mistake": "Writes the digits in the wrong columns."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many hours there are.",
+   "ask": "How many hours are in 1 day?",
+   "look_for": {
+    "right": "32 hours",
+    "mistake": "Writes 9: adds 1 + 8."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find how many right angles the shape has.",
+   "ask": "Which corners are square corners?",
+   "look_for": {
+    "right": "2 right angles",
+    "mistake": "Writes 4: counts all the corners."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find the missing part of 436.",
+   "ask": "What do we have in the middle part?",
+   "look_for": {
+    "right": "130",
+    "mistake": "Writes 30: forgets the 1 hundred in the middle part."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 378 hats · 6: 32 hours · 7: 2 right angles · 8: 130",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

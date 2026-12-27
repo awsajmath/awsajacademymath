@@ -1,0 +1,13 @@
+{
+ "slug": "g1-mixed-review-16",
+ "scripts": {
+  "715416c4bc": "Start at 0. / Count in 10s. | The number is [70].",
+  "81c184668b": "7 + 2 is 9. / 5 + 6 is 11. | [9] is less than [11].",
+  "8d00e6f00a": "There are 2 equal parts. / Each part is 7. | The whole is [14].",
+  "d8af2131ff": "Count the vertices at the bottom. / Then count the others. | It has [5] vertices.",
+  "068da92fd0": "3 + 8 is 11. / 9 + 2 is 11. | [11] is equal to [11].",
+  "a72929eaf6": "Start at 50. / Count in 10s. | The number is [90].",
+  "b1a0960d73": "Count the vertices at the bottom. / Then count the others. | It has [8] vertices.",
+  "67cdc9fe77": "There are 4 equal parts. / Each part is 5. | The whole is [20]."
+ }
+}

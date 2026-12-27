@@ -1,0 +1,871 @@
+{
+ "wedo-0": {
+  "goal": "We find: the 2 facts for the cubes.",
+  "steps": [
+   "The parts are 3 and 4. 3 + 4 = 7.",
+   "Take away 3 from 7: 7 − 3 = 4."
+  ],
+  "why": "The same 3 numbers make adding and take away facts.",
+  "say": [
+   "3 and 4 make 7.",
+   "Take 3 away from 7.",
+   "7 take away 3 is 4."
+  ],
+  "answer": "7 take away 3 is 4.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       36,
+       36,
+       "1",
+       "r",
+       24
+      ],
+      [
+       "t",
+       92,
+       36,
+       "2",
+       "r",
+       24
+      ],
+      [
+       "t",
+       148,
+       36,
+       "3",
+       "r",
+       24
+      ],
+      [
+       "t",
+       204,
+       36,
+       "4",
+       "r",
+       24
+      ],
+      [
+       "t",
+       260,
+       36,
+       "5",
+       "r",
+       24
+      ],
+      [
+       "t",
+       316,
+       36,
+       "6",
+       "r",
+       24
+      ],
+      [
+       "t",
+       372,
+       36,
+       "7",
+       "r",
+       24
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 + 4 = [7]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "x",
+       17.9,
+       17.9,
+       36.3,
+       36.3
+      ],
+      [
+       "x",
+       73.9,
+       17.9,
+       36.3,
+       36.3
+      ],
+      [
+       "x",
+       129.9,
+       17.9,
+       36.3,
+       36.3
+      ],
+      [
+       "t",
+       204,
+       36,
+       "1",
+       "r",
+       24
+      ],
+      [
+       "t",
+       260,
+       36,
+       "2",
+       "r",
+       24
+      ],
+      [
+       "t",
+       316,
+       36,
+       "3",
+       "r",
+       24
+      ],
+      [
+       "t",
+       372,
+       36,
+       "4",
+       "r",
+       24
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "7 − 3 = [4]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Start at 30. Count on.",
+   "The missing numbers are 33, 36, 39."
+  ],
+  "why": "Each number is 1 more than the number before.",
+  "say": [
+   "Start at 30.",
+   "Count on.",
+   "The missing numbers are 33, 36, 39."
+  ],
+  "answer": "The missing numbers are 33, 36, 39.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      14,
+      35,
+      156,
+      42,
+      "y"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      206,
+      58,
+      "33",
+      "b",
+      31.1
+     ],
+     [
+      "t",
+      377,
+      58,
+      "36",
+      "b",
+      31.1
+     ],
+     [
+      "t",
+      548,
+      58,
+      "39",
+      "b",
+      31.1
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many balls in all.",
+  "steps": [
+   "There are 2 and 5. Put them together: add.",
+   "2 + 5 = 7. There are 7 balls in all."
+  ],
+  "why": "When we put groups together, we add.",
+  "say": [
+   "2 and 5 are the parts.",
+   "Put them together: add.",
+   "2 plus 5 is 7."
+  ],
+  "answer": "2 plus 5 is 7.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      15,
+      49,
+      132,
+      64,
+      "y"
+     ],
+     [
+      "ring",
+      183,
+      15,
+      200,
+      132,
+      "b"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       47,
+       81,
+       "1",
+       "r",
+       26
+      ],
+      [
+       "t",
+       115,
+       81,
+       "2",
+       "r",
+       26
+      ],
+      [
+       "t",
+       215,
+       47,
+       "3",
+       "r",
+       26
+      ],
+      [
+       "t",
+       283,
+       47,
+       "4",
+       "r",
+       26
+      ],
+      [
+       "t",
+       351,
+       47,
+       "5",
+       "r",
+       26
+      ],
+      [
+       "t",
+       215,
+       115,
+       "6",
+       "r",
+       26
+      ],
+      [
+       "t",
+       283,
+       115,
+       "7",
+       "r",
+       26
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "2 + 5 = [7]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 2, "0": "Where do we start to count?"},
+  "goal": "We find: how many corners the shape has.",
+  "steps": [
+   "Start at 1 corner. Touch each corner 1 time.",
+   "Count to 5. The shape has 5 corners."
+  ],
+  "why": "A corner is where 2 sides meet.",
+  "say": [
+   "Touch each corner 1 time.",
+   "Stop where you started.",
+   "It has 5 corners."
+  ],
+  "answer": "It has 5 corners.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "dot",
+      114,
+      22,
+      "r"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "dot",
+       114,
+       22,
+       "r"
+      ],
+      [
+       "dot",
+       206,
+       90,
+       "r"
+      ],
+      [
+       "dot",
+       170,
+       198,
+       "r"
+      ],
+      [
+       "dot",
+       58,
+       198,
+       "r"
+      ],
+      [
+       "dot",
+       22,
+       90,
+       "r"
+      ],
+      [
+       "t",
+       114,
+       48.4,
+       "1",
+       "r",
+       24
+      ],
+      [
+       "t",
+       181.2,
+       98,
+       "2",
+       "r",
+       24
+      ],
+      [
+       "t",
+       154.9,
+       176.8,
+       "3",
+       "r",
+       24
+      ],
+      [
+       "t",
+       73.1,
+       176.8,
+       "4",
+       "r",
+       24
+      ],
+      [
+       "t",
+       46.8,
+       98,
+       "5",
+       "r",
+       24
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[5] corners"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many children in all.",
+  "steps": [
+   "There are 3 and 3. Put them together: add.",
+   "3 + 3 = 6. There are 6 children in all."
+  ],
+  "why": "When we put groups together, we add.",
+  "say": [
+   "3 and 3 are the parts.",
+   "Put them together: add.",
+   "3 plus 3 is 6."
+  ],
+  "answer": "3 plus 3 is 6.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      15,
+      15,
+      200,
+      64,
+      "y"
+     ],
+     [
+      "ring",
+      293,
+      15,
+      200,
+      64,
+      "b"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       47,
+       47,
+       "1",
+       "r",
+       26
+      ],
+      [
+       "t",
+       115,
+       47,
+       "2",
+       "r",
+       26
+      ],
+      [
+       "t",
+       183,
+       47,
+       "3",
+       "r",
+       26
+      ],
+      [
+       "t",
+       325,
+       47,
+       "4",
+       "r",
+       26
+      ],
+      [
+       "t",
+       393,
+       47,
+       "5",
+       "r",
+       26
+      ],
+      [
+       "t",
+       461,
+       47,
+       "6",
+       "r",
+       26
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 + 3 = [6]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the 2 facts for the cubes.",
+  "steps": [
+   "The parts are 6 and 4. 6 + 4 = 10.",
+   "Take away 6 from 10: 10 − 6 = 4."
+  ],
+  "why": "The same 3 numbers make adding and take away facts.",
+  "say": [
+   "6 and 4 make 10.",
+   "Take 6 away from 10.",
+   "10 take away 6 is 4."
+  ],
+  "answer": "10 take away 6 is 4.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       36,
+       36,
+       "1",
+       "r",
+       24
+      ],
+      [
+       "t",
+       92,
+       36,
+       "2",
+       "r",
+       24
+      ],
+      [
+       "t",
+       148,
+       36,
+       "3",
+       "r",
+       24
+      ],
+      [
+       "t",
+       204,
+       36,
+       "4",
+       "r",
+       24
+      ],
+      [
+       "t",
+       260,
+       36,
+       "5",
+       "r",
+       24
+      ],
+      [
+       "t",
+       316,
+       36,
+       "6",
+       "r",
+       24
+      ],
+      [
+       "t",
+       372,
+       36,
+       "7",
+       "r",
+       24
+      ],
+      [
+       "t",
+       428,
+       36,
+       "8",
+       "r",
+       24
+      ],
+      [
+       "t",
+       484,
+       36,
+       "9",
+       "r",
+       24
+      ],
+      [
+       "t",
+       540,
+       36,
+       "10",
+       "r",
+       24
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 + 4 = [10]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "x",
+       17.9,
+       17.9,
+       36.3,
+       36.3
+      ],
+      [
+       "x",
+       73.9,
+       17.9,
+       36.3,
+       36.3
+      ],
+      [
+       "x",
+       129.9,
+       17.9,
+       36.3,
+       36.3
+      ],
+      [
+       "x",
+       185.9,
+       17.9,
+       36.3,
+       36.3
+      ],
+      [
+       "x",
+       241.9,
+       17.9,
+       36.3,
+       36.3
+      ],
+      [
+       "x",
+       297.9,
+       17.9,
+       36.3,
+       36.3
+      ],
+      [
+       "t",
+       372,
+       36,
+       "1",
+       "r",
+       24
+      ],
+      [
+       "t",
+       428,
+       36,
+       "2",
+       "r",
+       24
+      ],
+      [
+       "t",
+       484,
+       36,
+       "3",
+       "r",
+       24
+      ],
+      [
+       "t",
+       540,
+       36,
+       "4",
+       "r",
+       24
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 − 6 = [4]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "asks": {"n": 2, "0": "Where do we start to count?"},
+  "goal": "We find: how many corners the shape has.",
+  "steps": [
+   "Start at 1 corner. Touch each corner 1 time.",
+   "Count to 3. The shape has 3 corners."
+  ],
+  "why": "A corner is where 2 sides meet.",
+  "say": [
+   "Touch each corner 1 time.",
+   "Stop where you started.",
+   "It has 3 corners."
+  ],
+  "answer": "It has 3 corners.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "dot",
+      30,
+      26,
+      "r"
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "dot",
+       30,
+       26,
+       "r"
+      ],
+      [
+       "dot",
+       30,
+       198,
+       "r"
+      ],
+      [
+       "dot",
+       202,
+       198,
+       "r"
+      ],
+      [
+       "t",
+       45.5,
+       57,
+       "1",
+       "r",
+       24
+      ],
+      [
+       "t",
+       45.5,
+       182.5,
+       "2",
+       "r",
+       24
+      ],
+      [
+       "t",
+       171,
+       182.5,
+       "3",
+       "r",
+       24
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[3] corners"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Start at 40. Count on.",
+   "The missing numbers are 42, 45, 49."
+  ],
+  "why": "Each number is 1 more than the number before.",
+  "say": [
+   "Start at 40.",
+   "Count on.",
+   "The missing numbers are 42, 45, 49."
+  ],
+  "answer": "The missing numbers are 42, 45, 49.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      14,
+      35,
+      99,
+      42,
+      "y"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      149,
+      58,
+      "42",
+      "b",
+      31.1
+     ],
+     [
+      "t",
+      320,
+      58,
+      "45",
+      "b",
+      31.1
+     ],
+     [
+      "t",
+      548,
+      58,
+      "49",
+      "b",
+      31.1
+     ]
+    ]
+   }
+  ]
+ }
+}

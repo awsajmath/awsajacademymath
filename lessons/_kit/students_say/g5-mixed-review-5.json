@@ -1,0 +1,13 @@
+{
+ "slug": "g5-mixed-review-5",
+ "scripts": {
+  "3ad31066f4": "21 × 30 = [630]. / 42 is left. Take 2 groups. | The answer is [32].",
+  "0009d96112": "4 groups of 3/5. / 3 × 4 = [12]. | The answer is [2] [2/5].",
+  "c4133e4dd2": "A is 30 cubic cm. / B is 16 cubic cm. | The volume is [46] cubic cm.",
+  "4161cbf985": "Start with the inside. / Then the next brackets. | The answer is [16].",
+  "f63a353597": "A is 36 cubic cm. / B is 9 cubic cm. | The volume is [45] cubic cm.",
+  "af7d59a345": "Start with the inside. / Then the next brackets. | The answer is [14].",
+  "cc8ef005bf": "3 groups of 7/10. / 7 × 3 = [21]. | The answer is [2] [1/10] liters.",
+  "a78d20ee91": "15 × 30 = [450]. / 75 is left. Take 5 groups. | There are [35] chairs in each row."
+ }
+}

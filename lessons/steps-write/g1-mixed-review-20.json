@@ -1,0 +1,584 @@
+{
+ "wedo-0": {
+  "asks": {"n": 3, "0": "Which blocks are tens?"},
+  "goal": "We find: the tens and the ones in 46.",
+  "steps": [
+   "Count the rods. There are 4 tens.",
+   "Count the cubes. There are 6 ones.",
+   "46 is 4 tens and 6 ones."
+  ],
+  "why": "The first digit is tens. The second digit is ones.",
+  "say": [
+   "Count the tens.",
+   "Count the ones.",
+   "4 tens and 6 ones."
+  ],
+  "answer": "4 tens and 6 ones.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      4,
+      0,
+      {}
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      4,
+      6,
+      {}
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "b10",
+       0,
+       4,
+       6,
+       {}
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "46 = [4] tens and [6] ones",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 8 + 5.",
+  "steps": [
+   "8 needs 2 more to make 10: 8 + 2 = 10.",
+   "5 is 2 and 3. There are 3 left.",
+   "10 + 3 = 13. So 8 + 5 = 13."
+  ],
+  "why": "It is easy to add to 10.",
+  "say": [
+   "Make 10 first.",
+   "8 + 2 = 10.",
+   "10 and 3 more is 13."
+  ],
+  "answer": "10 and 3 more is 13.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      8,
+      2,
+      {
+       "f": 2
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      8,
+      5
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "tf",
+       8,
+       5
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "8 + 2 = 10",
+       34
+      ],
+      [
+       "eq",
+       "10 + 3 = [13]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "asks": {"n": 3, "0": "What is a side?"},
+  "goal": "We find: how many sides the shape has.",
+  "steps": [
+   "A side is a straight line. Put a dot on the first one.",
+   "Go around the shape. Count: 1, 2, 3, 4, 5, 6.",
+   "The shape has 6 sides."
+  ],
+  "why": "Count each side once.",
+  "say": [
+   "Start at 1 side.",
+   "Go around. Count each one.",
+   "It has 6 sides."
+  ],
+  "answer": "It has 6 sides.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      73.2,
+      17,
+      "1",
+      "r",
+      30
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "t",
+      73.2,
+      17,
+      "1",
+      "r",
+      30
+     ],
+     [
+      "t",
+      129.5,
+      79.8,
+      "2",
+      "r",
+      30
+     ],
+     [
+      "t",
+      158.2,
+      108.5,
+      "3",
+      "r",
+      30
+     ],
+     [
+      "t",
+      221,
+      164.8,
+      "4",
+      "r",
+      30
+     ],
+     [
+      "t",
+      119,
+      221,
+      "5",
+      "r",
+      30
+     ],
+     [
+      "t",
+      17,
+      119,
+      "6",
+      "r",
+      30
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "t",
+       73.2,
+       17,
+       "1",
+       "r",
+       30
+      ],
+      [
+       "t",
+       129.5,
+       79.8,
+       "2",
+       "r",
+       30
+      ],
+      [
+       "t",
+       158.2,
+       108.5,
+       "3",
+       "r",
+       30
+      ],
+      [
+       "t",
+       221,
+       164.8,
+       "4",
+       "r",
+       30
+      ],
+      [
+       "t",
+       119,
+       221,
+       "5",
+       "r",
+       30
+      ],
+      [
+       "t",
+       17,
+       119,
+       "6",
+       "r",
+       30
+      ]
+     ],
+     "h": 230
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "[6] sides",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "asks": {"n": 3, "1": "Are the parts equal?"},
+  "goal": "We find: the shape that shows one half.",
+  "steps": [
+   "Look at the parts of each shape.",
+   "A: 2 parts, not equal. B: 2 equal parts. C: 3 equal parts.",
+   "One half is 1 of 2 equal parts. Circle B."
+  ],
+  "why": "One half is 1 of 2 equal parts.",
+  "say": [
+   "Half means 2 equal parts.",
+   "1 part is shaded.",
+   "Circle B."
+  ],
+  "answer": "Circle B.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tbl",
+      [
+       [
+        "Shape",
+        "The parts"
+       ],
+       [
+        "A",
+        "2 parts, not equal"
+       ],
+       [
+        "B",
+        "2 equal parts"
+       ],
+       [
+        "C",
+        "3 equal parts"
+       ]
+      ],
+      {
+       "hl": [
+        [
+         2,
+         1
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      297.1,
+      111.8,
+      41.9,
+      38.4,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "asks": {"n": 3, "0": "What do we count on each shape?"},
+  "goal": "We find: the shape with 4 sides.",
+  "steps": [
+   "Count the sides of each shape.",
+   "A has 3, B has 6, C has 4.",
+   "C has 4 sides. Circle C."
+  ],
+  "why": "The number of sides tells us the shape.",
+  "say": [
+   "Count the sides.",
+   "We want 4 sides.",
+   "Circle C."
+  ],
+  "answer": "Circle C.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tbl",
+      [
+       [
+        "Shape",
+        "Sides"
+       ],
+       [
+        "A",
+        "3"
+       ],
+       [
+        "B",
+        "6"
+       ],
+       [
+        "C",
+        "4"
+       ]
+      ],
+      {
+       "hl": [
+        [
+         3,
+         1
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      364.6,
+      11.1,
+      40.9,
+      35.8,
+      "r"
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "Count the equal parts: 2.",
+   "1 part is shaded.",
+   "1 of 2 equal parts is 1/2."
+  ],
+  "why": "The bottom number is all the equal parts. The top number is the shaded parts.",
+  "say": [
+   "There are 2 equal parts.",
+   "1 part is shaded.",
+   "It is 1/2."
+  ],
+  "answer": "It is 1/2.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "fr",
+      [
+       [
+        1,
+        2,
+        ""
+       ]
+      ]
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "fr",
+      [
+       [
+        1,
+        2,
+        "1/2"
+       ]
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "asks": {"n": 3, "0": "What is the whole?"},
+  "goal": "We find: the other part of 82.",
+  "steps": [
+   "The whole is 82. One part is 80.",
+   "80 is 8 tens. The ones are left.",
+   "82 = 80 + 2. The part is 2."
+  ],
+  "why": "The 2 parts make the whole.",
+  "say": [
+   "The whole is 82.",
+   "One part is 80.",
+   "The other part is 2."
+  ],
+  "answer": "The other part is 2.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "b10",
+      0,
+      8,
+      2,
+      {}
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "pw",
+      82,
+      [
+       80,
+       2
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: 6 + 7.",
+  "steps": [
+   "6 needs 4 more to make 10: 6 + 4 = 10.",
+   "7 is 4 and 3. There are 3 left.",
+   "10 + 3 = 13. So 6 + 7 = 13."
+  ],
+  "why": "It is easy to add to 10.",
+  "say": [
+   "Make 10 first.",
+   "6 + 4 = 10.",
+   "10 and 3 more is 13."
+  ],
+  "answer": "10 and 3 more is 13.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      6,
+      4,
+      {
+       "f": 2
+      }
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "tf",
+      6,
+      7
+     ]
+    ]
+   },
+   [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "tf",
+       6,
+       7
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "6 + 4 = 10",
+       34
+      ],
+      [
+       "eq",
+       "10 + 3 = [13]",
+       34
+      ]
+     ]
+    }
+   ]
+  ]
+ }
+}

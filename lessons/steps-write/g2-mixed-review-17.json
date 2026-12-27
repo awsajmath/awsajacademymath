@@ -1,0 +1,363 @@
+{
+ "wedo-0": {
+  "goal": "We find: the number that makes 20 with 13.",
+  "steps": [
+   "The whole is 20. One part is 13.",
+   "3 and 7 make 10, so 13 and 7 make 20.",
+   "13 + 7 = 20. The missing part is 7."
+  ],
+  "why": "The number bonds to 10 help with the number bonds to 20.",
+  "say": [
+   "3 and 7 make 10.",
+   "So 13 and 7 make 20.",
+   "The missing part is 7."
+  ],
+  "answer": "The missing part is 7.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "13 + [7] = 20"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: 370 + 60.",
+  "steps": [
+   "Start at 370. Break 60 into 30 and 30.",
+   "Jump forward 30: 370 + 30 = 400.",
+   "Jump forward 30 more: 400 + 30 = 430. The answer is 430."
+  ],
+  "why": "60 is the same as 30 and 30.",
+  "say": [
+   "First jump 30, to 400.",
+   "Then jump 30 more.",
+   "The answer is 430."
+  ],
+  "answer": "The answer is 430.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "line",
+     "lo": 370,
+     "hi": 430,
+     "step": 10,
+     "lab": [
+      370,
+      400,
+      430
+     ],
+     "jumps": [
+      [
+       370,
+       400,
+       "+30"
+      ],
+      [
+       400,
+       430,
+       "+30"
+      ]
+     ],
+     "ring": [
+      430
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "370 + 60 = [430]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: how many circles we draw for Car.",
+  "steps": [
+   "Look at the key: 1 circle is 1 child.",
+   "Read the tally marks for Car. 1 group of 5 and 4 more is 9.",
+   "1 circle for each child: draw 9 circles."
+  ],
+  "why": "1 circle is 1 child, so the number of circles is the number of children.",
+  "say": [
+   "1 circle is 1 child.",
+   "Car has 9 children.",
+   "Draw 9 circles."
+  ],
+  "answer": "Draw 9 circles.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "tab",
+     "head": [
+      "Way",
+      "              Number of children              "
+     ],
+     "rows": [
+      [
+       "Bus",
+       "⬤ ⬤ ⬤ ⬤ ⬤ "
+      ],
+      [
+       "Car",
+       "⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ "
+      ],
+      [
+       "Walk",
+       "⬤ ⬤ ⬤ "
+      ]
+     ],
+     "first": 1
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[9] circles"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: how much longer the ribbon is.",
+  "steps": [
+   "Find the difference between the 2 bars: 53 − 35.",
+   "3 ones are not enough to take 5. Exchange: 13 − 5 = 8.",
+   "4 tens − 3 tens = 1 ten. The ribbon is 18 cm longer."
+  ],
+  "why": "The 2 bars start at the same place. The extra part is the difference.",
+  "say": [
+   "Longer by means the difference.",
+   "Subtract: 53 − 35.",
+   "It is 18 cm longer."
+  ],
+  "answer": "It is 18 cm longer.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 250
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "53 − 35 = [18] cm"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: 593 + 40.",
+  "steps": [
+   "Start at 593. Break 40 into 10 and 30.",
+   "Jump forward 10: 593 + 10 = 603.",
+   "Jump forward 30 more: 603 + 30 = 633. The answer is 633."
+  ],
+  "why": "40 is the same as 10 and 30.",
+  "say": [
+   "First jump 10, to 603.",
+   "Then jump 30 more.",
+   "The answer is 633."
+  ],
+  "answer": "The answer is 633.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "line",
+     "lo": 593,
+     "hi": 633,
+     "step": 10,
+     "lab": [
+      593,
+      603,
+      633
+     ],
+     "jumps": [
+      [
+       593,
+       603,
+       "+10"
+      ],
+      [
+       603,
+       633,
+       "+30"
+      ]
+     ],
+     "ring": [
+      633
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "593 + 40 = [633]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-1": {
+  "asks": {"n": 3, "0": "What does 1 circle show?"},
+  "goal": "We find: how many circles we draw for Juice.",
+  "steps": [
+   "Look at the key: 1 circle is 1 child.",
+   "Read the number for Juice. The number is 7.",
+   "1 circle for each child: draw 7 circles."
+  ],
+  "why": "1 circle is 1 child, so the number of circles is the number of children.",
+  "say": [
+   "1 circle is 1 child.",
+   "Juice has 7 children.",
+   "Draw 7 circles."
+  ],
+  "answer": "Draw 7 circles.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "tab",
+     "head": [
+      "Drink",
+      "              Number of children              "
+     ],
+     "rows": [
+      [
+       "Milk",
+       "⬤ ⬤ ⬤ "
+      ],
+      [
+       "Water",
+       "⬤ ⬤ ⬤ ⬤ ⬤ "
+      ],
+      [
+       "Juice",
+       "⬤ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤ "
+      ]
+     ],
+     "first": 1
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[7] circles"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how long the table is.",
+  "steps": [
+   "The table is longer, so add: 45 + 19.",
+   "5 + 9 = 14 ones. Write 4. Exchange 10 ones for 1 ten.",
+   "4 + 1 + 1 = 6 tens. The table is 64 cm."
+  ],
+  "why": "The 2 bars start at the same place. The extra part is the difference.",
+  "say": [
+   "The table is longer, so add.",
+   "45 + 19 = 64.",
+   "It is 64 cm long."
+  ],
+  "answer": "It is 64 cm long.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 250
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "45 + 19 = [64] cm"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the number that makes 20 with 9.",
+  "steps": [
+   "The whole is 20. One part is 9.",
+   "9 and 1 make 10, so 9 and 11 make 20.",
+   "9 + 11 = 20. The missing part is 11."
+  ],
+  "why": "The number bonds to 10 help with the number bonds to 20.",
+  "say": [
+   "9 and 1 make 10.",
+   "So 9 and 11 make 20.",
+   "The missing part is 11."
+  ],
+  "answer": "The missing part is 11.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 + [11] = 20"
+     ]
+    }
+   ]
+  ]
+ }
+}

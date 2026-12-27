@@ -1,0 +1,534 @@
+{
+ "wedo-0": {
+  "goal": "We find: how many minutes there are.",
+  "steps": [
+   "1 hour is 60 minutes. There are 5 hours, so multiply: 5 × 60.",
+   "5 × 6 = 30, so 5 × 60 = 300.",
+   "5 hours = 300 minutes."
+  ],
+  "why": "60 minutes make 1 hour.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "5 hours is 300 minutes.",
+   "There are 300 minutes in all."
+  ],
+  "answer": "There are 300 minutes in all.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        60,
+        "60",
+        "o"
+       ],
+       [
+        60,
+        "60",
+        "b"
+       ],
+       [
+        60,
+        "60",
+        "g"
+       ],
+       [
+        60,
+        "60",
+        "p"
+       ],
+       [
+        60,
+        "60",
+        "r"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        60,
+        "60",
+        "o"
+       ],
+       [
+        60,
+        "60",
+        "b"
+       ],
+       [
+        60,
+        "60",
+        "g"
+       ],
+       [
+        60,
+        "60",
+        "p"
+       ],
+       [
+        60,
+        "60",
+        "r"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        60,
+        "60",
+        "o"
+       ],
+       [
+        60,
+        "60",
+        "b"
+       ],
+       [
+        60,
+        "60",
+        "g"
+       ],
+       [
+        60,
+        "60",
+        "p"
+       ],
+       [
+        60,
+        "60",
+        "r"
+       ]
+      ],
+      "top": "300"
+     }
+    ]
+   }
+  ]
+ },
+ "wedo-1": {
+  "asks": {"n": 3, "0": "How many equal parts are there in all?"},
+  "goal": "We find: the shaded fraction.",
+  "steps": [
+   "Count all the equal parts: 6. That is the bottom number.",
+   "Count the shaded parts: 5. That is the top number.",
+   "The shaded part is 5/6."
+  ],
+  "why": "The bottom number counts all the equal parts. The top number counts the parts we want.",
+  "say": [
+   "6 equal parts in all.",
+   "We want 5 parts.",
+   "The shaded part is 5/6."
+  ],
+  "answer": "The shaded part is 5/6.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 equal parts"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 shaded parts"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 parts of 6 = [5/6]"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: 456 + 318.",
+  "steps": [
+   "6 + 8 = 14 ones. Write 4. Exchange 10 ones for 1 ten.",
+   "5 + 1 + 1 = 7 tens.",
+   "4 + 3 = 7 hundreds. The answer is 774."
+  ],
+  "why": "10 ones make 1 ten. 10 tens make 1 hundred.",
+  "say": [
+   "Add the ones first.",
+   "10 in a column? Exchange.",
+   "The total is 774."
+  ],
+  "answer": "The total is 774."
+ },
+ "wedo-3": {
+  "goal": "We find: how many oranges in each basket.",
+  "steps": [
+   "All the oranges: 36. Equal groups: 4.",
+   "Share equally, so divide: 36 ÷ 4.",
+   "9 × 4 = 36, so 36 ÷ 4 = 9."
+  ],
+  "why": "To share equally is to divide.",
+  "say": [
+   "Share equally, so divide.",
+   "36 shared into 4 groups.",
+   "9 oranges in each basket."
+  ],
+  "answer": "9 oranges in each basket.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       4,
+       9,
+       "9"
+      ],
+      "top": "36"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: how many people come in all.",
+  "steps": [
+   "The 2 groups go together, so add: 282 + 354.",
+   "2 + 4 = 6 ones.",
+   "8 + 5 = 13 tens. Write 3. Exchange 10 tens for 1 hundred.",
+   "2 + 3 + 1 = 6 hundreds. There are 636 people."
+  ],
+  "why": "10 ones make 1 ten. 10 tens make 1 hundred.",
+  "say": [
+   "Add the ones first.",
+   "10 in a column? Exchange.",
+   "The total is 636 people."
+  ],
+  "answer": "The total is 636 people.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        282,
+        "282",
+        "o"
+       ],
+       [
+        354,
+        "354",
+        "b"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "282",
+     "354"
+    ],
+    "heads": true,
+    "hi": [
+     0
+    ],
+    "ans": "__6"
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "282",
+     "354"
+    ],
+    "heads": true,
+    "hi": [
+     1
+    ],
+    "ans": "_36",
+    "carry": {
+     "2": "1"
+    }
+   },
+   {
+    "k": "col",
+    "op": "+",
+    "rows": [
+     "282",
+     "354"
+    ],
+    "heads": true,
+    "hi": [
+     2
+    ],
+    "ans": "636",
+    "carry": {
+     "2": "1"
+    }
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many minutes there are.",
+  "steps": [
+   "1 hour is 60 minutes.",
+   "2 hours: 2 × 60 = 120 minutes.",
+   "Add the 15 minutes: 120 + 15 = 135. The movie is 135 minutes long."
+  ],
+  "why": "60 minutes make 1 hour.",
+  "say": [
+   "1 hour is 60 minutes.",
+   "2 hours is 120 minutes.",
+   "There are 135 minutes in all."
+  ],
+  "answer": "There are 135 minutes in all.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        60,
+        "60",
+        "o"
+       ],
+       [
+        60,
+        "60",
+        "b"
+       ],
+       [
+        15,
+        "15",
+        "g"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        60,
+        "60",
+        "o"
+       ],
+       [
+        60,
+        "60",
+        "b"
+       ],
+       [
+        15,
+        "15",
+        "g"
+       ]
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        60,
+        "60",
+        "o"
+       ],
+       [
+        60,
+        "60",
+        "b"
+       ],
+       [
+        15,
+        "15",
+        "g"
+       ]
+      ],
+      "top": "135"
+     }
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: 32 ÷ 4.",
+  "steps": [
+   "Halve 32: 32 ÷ 2 = 16.",
+   "Halve again: 16 ÷ 2 = 8.",
+   "Halving 2 times makes 4 equal parts, so 32 ÷ 4 = 8."
+  ],
+  "why": "To divide by 4, halve and then halve again.",
+  "say": [
+   "Half of 32 is 16.",
+   "Half of 16 is 8.",
+   "32 ÷ 4 = 8."
+  ],
+  "answer": "32 ÷ 4 = 8.",
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       2,
+       16,
+       "16"
+      ],
+      "top": "32"
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       4,
+       8,
+       "8"
+      ],
+      "top": "32"
+     }
+    ]
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "n": [
+        4,
+        8,
+        "8"
+       ],
+       "top": "32"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "32 ÷ 4 = [8]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "asks": {"n": 3, "0": "How many equal parts are there in all?"},
+  "goal": "We find: the fraction Maryam eats.",
+  "steps": [
+   "Count all the equal pieces: 10. That is the bottom number.",
+   "Maryam eats 3 pieces. That is the top number.",
+   "Maryam eats 3/10 of the bar."
+  ],
+  "why": "The bottom number counts all the equal parts. The top number counts the parts we want.",
+  "say": [
+   "10 equal pieces in all.",
+   "We want 3 pieces.",
+   "Maryam eats 3/10 of the bar."
+  ],
+  "answer": "Maryam eats 3/10 of the bar.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "10 equal pieces"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "frac",
+     "items": [
+      [
+       3,
+       10,
+       null
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 pieces"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "frac",
+     "items": [
+      [
+       3,
+       10,
+       null
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 pieces of 10 = [3/10]"
+     ]
+    }
+   ]
+  ]
+ }
+}

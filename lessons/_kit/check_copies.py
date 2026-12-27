@@ -97,6 +97,8 @@ def slides(t, GP):
     each = one.split(' | ') if len(one.split(' | ')) == len(cells) else [''] * len(cells)
     for name, part, cards in (('You Do', 'youdo', [c[:2] for c in you if not c[2]]), ('Exit', 'exit', list(zip(cells, each))), ('Extra Practice', '', [c[:2] for c in you if c[2]])):
         N = {k: int(m[1]) - 1 for k, v in GP.items() for m in [re.match(name + r' (\d+)', v.get('label') or '')] if m and k.startswith(part)}
+        if name == 'You Do' and '"review": true' in t:            # a mixed review day: its You Do goes on from the We Do (5 to 8)
+            N = {k: n - len(order('wedo')) for k, n in N.items()}
         for n, c in sorted(collections.Counter(N.values()).items()):
             if c > 1:
                 same = sorted((k for k in N if N[k] == n), key=lambda k: k.startswith('exit'))

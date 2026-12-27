@@ -1,0 +1,95 @@
+{
+ "slug": "g2-mixed-review-16",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the hundred that is closer to 730.",
+   "ask": "What number is halfway?",
+   "look_for": {
+    "right": "700",
+    "mistake": "Circles 800: does not look at halfway."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find 357 + 400.",
+   "ask": "Which digit changes?",
+   "look_for": {
+    "right": "757",
+    "mistake": "Adds to the ones: writes 361."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find how much ribbon is left.",
+   "ask": "Do we put together or take away?",
+   "look_for": {
+    "right": "27 cm",
+    "mistake": "Takes the small digit from the big digit in each column."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many hours the trip is.",
+   "ask": "How many hours are in 1 day?",
+   "look_for": {
+    "right": "27 hours",
+    "mistake": "Adds 1 + 3 = 4: does not change 1 day to 24 hours."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find 935 − 600.",
+   "ask": "Which digit changes?",
+   "look_for": {
+    "right": "335",
+    "mistake": "Takes from the ones: writes 929."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many hours Noor is awake.",
+   "ask": "How many hours are in 1 day?",
+   "look_for": {
+    "right": "15 hours",
+    "mistake": "Uses 12 hours for 1 day: 12 − 9 = 3."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the number halfway between 500 and 700.",
+   "ask": "Is it the same far from each end?",
+   "look_for": {
+    "right": "600",
+    "mistake": "Writes 200: that is how far it is from 500 to 700."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how long the marker is.",
+   "ask": "Where does it start?",
+   "look_for": {
+    "right": "7 cm",
+    "mistake": "Writes 10: reads only the end."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 335 · 6: 15 hours · 7: 600 · 8: 7 cm",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

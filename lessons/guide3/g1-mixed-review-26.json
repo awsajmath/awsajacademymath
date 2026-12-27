@@ -1,0 +1,95 @@
+{
+ "slug": "g1-mixed-review-26",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve 8 new problems from 4 old lessons.",
+   "ask": "What do we do first with a new problem?",
+   "look_for": {
+    "right": "We read it and say what we need to find.",
+    "mistake": "Adds the numbers before reading."
+   }
+  },
+  {
+   "n": 2,
+   "say": "We need to find the number at the arrow.",
+   "ask": "How big is each jump?",
+   "look_for": {
+    "right": "60",
+    "mistake": "Writes 6: counts each jump as 1."
+   }
+  },
+  {
+   "n": 3,
+   "say": "We need to find how many more make 50.",
+   "ask": "How many ones are there?",
+   "look_for": {
+    "right": "4",
+    "mistake": "Writes 6: copies the ones."
+   }
+  },
+  {
+   "n": 4,
+   "say": "We need to find the shape with equal parts.",
+   "ask": "Are the parts the same size?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Picks C: 2 parts, but one is bigger."
+   }
+  },
+  {
+   "n": 5,
+   "say": "We need to find how many children like tennis.",
+   "ask": "Which blocks do we count?",
+   "look_for": {
+    "right": "6 children",
+    "mistake": "Writes 9: counts the blocks for football."
+   }
+  },
+  {
+   "n": 6,
+   "say": "We need to find how many more make 80.",
+   "ask": "How many ones are there?",
+   "look_for": {
+    "right": "8",
+    "mistake": "Writes 2: copies the ones."
+   }
+  },
+  {
+   "n": 7,
+   "say": "We need to find how many children like cake or fruit.",
+   "ask": "Do we put together or compare?",
+   "look_for": {
+    "right": "12 children",
+    "mistake": "Writes 8: reads only fruit."
+   }
+  },
+  {
+   "n": 8,
+   "say": "We need to find the 2 missing numbers.",
+   "ask": "Do the numbers go up in 1s or 10s?",
+   "look_for": {
+    "right": "40 and 50",
+    "mistake": "Writes 31 and 32: counts in 1s."
+   }
+  },
+  {
+   "n": 9,
+   "say": "We need to find how many equal parts there are.",
+   "ask": "Are the parts the same size?",
+   "look_for": {
+    "right": "4 equal parts",
+    "mistake": "Writes 2: counts the lines, not the parts."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check your work and fix 1 problem with a colored pen.",
+   "ask": "Which problem was hard for you?",
+   "look_for": {
+    "right": "5: 8 · 6: 12 children · 7: 40 and 50 · 8: 4 equal parts",
+    "mistake": "Misses 2 problems from the same old lesson: teach that lesson again."
+   }
+  }
+ ]
+}

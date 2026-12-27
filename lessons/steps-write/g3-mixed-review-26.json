@@ -1,0 +1,566 @@
+{
+ "wedo-0": {
+  "asks": {"n": 3, "0": "Where does it start on the ruler?"},
+  "goal": "We find: the length of the pencil.",
+  "steps": [
+   "The pencil starts at 0 and goes past 3 inches.",
+   "It ends half way after 3. That is 1/2 inch.",
+   "The pencil is 3 1/2 inches long."
+  ],
+  "why": "Start at 0. Read the mark at the end to the nearest half inch.",
+  "say": [
+   "Start at 0.",
+   "Go past 3. Read the end.",
+   "It is 3 1/2 inches long."
+  ],
+  "answer": "It is 3 1/2 inches long.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[3 1/2] inches"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how many cards for each player.",
+  "steps": [
+   "All the cards: 28. Equal groups: 7.",
+   "Share equally, so divide: 28 ÷ 7.",
+   "4 × 7 = 28, so 28 ÷ 7 = 4."
+  ],
+  "why": "To share equally is to divide.",
+  "say": [
+   "Share equally, so divide.",
+   "28 shared into 7 groups.",
+   "4 cards for each player."
+  ],
+  "answer": "4 cards for each player.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       7,
+       4,
+       "4"
+      ],
+      "top": "28"
+     }
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Find the 2 missing sides: 12 − 7 = 5 and 7 − 3 = 4.",
+   "Add each side once: 7 + 3 + 5 + 4 + 12 + 7.",
+   "The perimeter is 38 cm."
+  ],
+  "why": "2 short sides together are as long as the side across from them.",
+  "say": [
+   "Go all the way around.",
+   "Add each side once.",
+   "The perimeter is 38 cm."
+  ],
+  "answer": "The perimeter is 38 cm.",
+  "keep": [
+   {
+    "k": "shape",
+    "shapes": [
+     {
+      "p": [
+       [
+        0,
+        7
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        7,
+        4
+       ],
+       [
+        12,
+        4
+       ],
+       [
+        12,
+        0
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "sides": [
+       "7 cm",
+       "3 cm",
+       "5 cm",
+       "4 cm",
+       "12 cm",
+       "7 cm"
+      ],
+      "trace": [
+       2,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "k": "shape",
+    "shapes": [
+     {
+      "p": [
+       [
+        0,
+        7
+       ],
+       [
+        7,
+        7
+       ],
+       [
+        7,
+        4
+       ],
+       [
+        12,
+        4
+       ],
+       [
+        12,
+        0
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "sides": [
+       "7 cm",
+       "3 cm",
+       "5 cm",
+       "4 cm",
+       "12 cm",
+       "7 cm"
+      ],
+      "trace": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     }
+    ]
+   },
+   [
+    {
+     "k": "shape",
+     "shapes": [
+      {
+       "p": [
+        [
+         0,
+         7
+        ],
+        [
+         7,
+         7
+        ],
+        [
+         7,
+         4
+        ],
+        [
+         12,
+         4
+        ],
+        [
+         12,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "sides": [
+        "7 cm",
+        "3 cm",
+        "5 cm",
+        "4 cm",
+        "12 cm",
+        "7 cm"
+       ],
+       "trace": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[38] cm"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: the factor pairs of 18.",
+  "steps": [
+   "1 times what makes 18? 1 × 18 = 18.",
+   "2 times what makes 18? 2 × 9 = 18.",
+   "3 times what makes 18? 3 × 6 = 18."
+  ],
+  "why": "A factor pair is 2 numbers that we multiply to make 18.",
+  "say": [
+   "Start with 1.",
+   "Try 2. Then try 3.",
+   "3 × 6 = 18."
+  ],
+  "answer": "3 × 6 = 18.",
+  "keep": [
+   [
+    {
+     "k": "arr",
+     "r": 1,
+     "c": 18
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "18 = 1 × [18]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "arr",
+     "r": 2,
+     "c": 9
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "18 = 2 × [9]"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "arr",
+     "r": 3,
+     "c": 6
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "18 = 3 × [6]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "asks": {"n": 3, "0": "Do we know the total?"},
+  "goal": "We find: the number that goes with 7 to make 35.",
+  "steps": [
+   "7 groups of a number make 35.",
+   "Think of division: 35 ÷ 7.",
+   "7 × 5 = 35. The missing number is 5."
+  ],
+  "why": "A missing number in × is a division question.",
+  "say": [
+   "7 times what makes 35?",
+   "35 ÷ 7 = 5.",
+   "The missing number is 5."
+  ],
+  "answer": "The missing number is 5."
+ },
+ "youdo-1": {
+  "asks": {"n": 3, "0": "What is a factor?"},
+  "goal": "We find: all the factors of 12.",
+  "steps": [
+   "A factor of 12 makes 12 with 0 left over.",
+   "Check each number: 2 × 6 = 12, 3 × 4 = 12, 6 × 2 = 12.",
+   "The factors are 2, 3 and 6."
+  ],
+  "why": "If we can make equal rows, the number is a factor.",
+  "say": [
+   "Make equal rows.",
+   "0 left over? It is a factor.",
+   "2, 3 and 6 are factors."
+  ],
+  "answer": "2, 3 and 6 are factors.",
+  "keep": [
+   [
+    {
+     "k": "arr",
+     "r": 6,
+     "c": 2
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 × 2 = 12"
+     ]
+    }
+   ],
+   {
+    "k": "eq",
+    "rows": [
+     "2 × 6 = 12",
+     "3 × 4 = 12",
+     "6 × 2 = 12"
+    ]
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "2 × 6 = 12",
+     "3 × 4 = 12",
+     "6 × 2 = 12",
+     "circle [2] [3] [6]"
+    ]
+   }
+  ]
+ },
+ "youdo-2": {
+  "asks": {"n": 3, "0": "Where does it start on the ruler?"},
+  "goal": "We find: the length of the ribbon.",
+  "steps": [
+   "The ribbon starts at 0 and goes past 4 inches.",
+   "It ends 3 small spaces of 1/4 after 4. That is 3/4 inch.",
+   "The ribbon is 4 3/4 inches long."
+  ],
+  "why": "Start at 0. Read the mark at the end to the nearest quarter inch.",
+  "say": [
+   "Start at 0.",
+   "Go past 4. Read the end.",
+   "It is 4 3/4 inches long."
+  ],
+  "answer": "It is 4 3/4 inches long.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[4 3/4] inches"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Find the 2 missing sides: 9 − 3 = 6 and 8 − 5 = 3.",
+   "Add each side once: 3 + 5 + 6 + 3 + 9 + 8.",
+   "The perimeter is 34 m."
+  ],
+  "why": "2 short sides together are as long as the side across from them.",
+  "say": [
+   "Go all the way around.",
+   "Add each side once.",
+   "The perimeter is 34 m."
+  ],
+  "answer": "The perimeter is 34 m.",
+  "keep": [
+   {
+    "k": "shape",
+    "shapes": [
+     {
+      "p": [
+       [
+        0,
+        8
+       ],
+       [
+        3,
+        8
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        9,
+        3
+       ],
+       [
+        9,
+        0
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "sides": [
+       "3 m",
+       "5 m",
+       "6 m",
+       "3 m",
+       "9 m",
+       "8 m"
+      ],
+      "trace": [
+       2,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "k": "shape",
+    "shapes": [
+     {
+      "p": [
+       [
+        0,
+        8
+       ],
+       [
+        3,
+        8
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        9,
+        3
+       ],
+       [
+        9,
+        0
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "sides": [
+       "3 m",
+       "5 m",
+       "6 m",
+       "3 m",
+       "9 m",
+       "8 m"
+      ],
+      "trace": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ]
+     }
+    ]
+   },
+   [
+    {
+     "k": "shape",
+     "shapes": [
+      {
+       "p": [
+        [
+         0,
+         8
+        ],
+        [
+         3,
+         8
+        ],
+        [
+         3,
+         3
+        ],
+        [
+         9,
+         3
+        ],
+        [
+         9,
+         0
+        ],
+        [
+         0,
+         0
+        ]
+       ],
+       "sides": [
+        "3 m",
+        "5 m",
+        "6 m",
+        "3 m",
+        "9 m",
+        "8 m"
+       ],
+       "trace": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[34] m"
+     ]
+    }
+   ]
+  ]
+ }
+}

@@ -1,0 +1,373 @@
+{
+ "wedo-0": {
+  "asks": {"n": 2, "0": "What does each X show?"},
+  "goal": "We find: how many crayons are 4 1/2 inches long.",
+  "steps": [
+   "Each X is 1 of the crayons. Find 4 1/2 on the line.",
+   "Count the X marks above 4 1/2: 3."
+  ],
+  "why": "Read the length under the line. Count the X marks above it.",
+  "say": [
+   "Find the length on the line.",
+   "Count the X marks.",
+   "There are 3 crayons."
+  ],
+  "answer": "There are 3 crayons.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      102,
+      184,
+      96,
+      72
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "ring",
+       124,
+       50,
+       52,
+       114
+      ]
+     ],
+     "h": 270
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "[3] crayons"
+     ]
+    }
+   ]
+  ]
+ },
+ "wedo-1": {
+  "goal": "We find: how many more stickers Ali has.",
+  "steps": [
+   "Compare the 2 bars. Ali has the longer bar.",
+   "Find the difference, so subtract: 325 − 180.",
+   "325 − 180 = 145. Ali has 145 more stickers."
+  ],
+  "why": "How many more is the difference between the 2 bars.",
+  "say": [
+   "Compare the 2 bars.",
+   "Find the difference.",
+   "Ali has 145 more stickers."
+  ],
+  "answer": "Ali has 145 more stickers."
+ },
+ "wedo-2": {
+  "goal": "We find: how many legs there are in all.",
+  "steps": [
+   "There are 6 equal groups of 8.",
+   "Equal groups, so multiply: 6 × 8.",
+   "6 × 8 = 48. There are 48 legs."
+  ],
+  "why": "Every group has the same number, so we can multiply.",
+  "say": [
+   "6 groups of 8.",
+   "Equal groups, so multiply.",
+   "There are 48 legs."
+  ],
+  "answer": "There are 48 legs."
+ },
+ "wedo-3": {
+  "asks": {"n": 3, "0": "How many equal parts are there in all?"},
+  "goal": "We find: the shaded fraction.",
+  "steps": [
+   "Count all the equal parts: 8. That is the bottom number.",
+   "Count the shaded parts: 5. That is the top number.",
+   "The fraction is 5/8."
+  ],
+  "why": "The top number counts the shaded parts.",
+  "say": [
+   "8 equal parts in all.",
+   "5 parts are shaded.",
+   "The fraction is 5/8."
+  ],
+  "answer": "The fraction is 5/8.",
+  "keep": [
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "8 equal parts"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 shaded parts"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 parts of 8 = [5/8]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-0": {
+  "asks": {"n": 3, "0": "Do we know the total?"},
+  "goal": "We find: the number that goes with 8 to make 56.",
+  "steps": [
+   "8 groups of a number make 56.",
+   "Think of division: 56 ÷ 8.",
+   "8 × 7 = 56. The missing number is 7."
+  ],
+  "why": "A missing number in × is a division question.",
+  "say": [
+   "8 times what makes 56?",
+   "56 ÷ 8 = 7.",
+   "The missing number is 7."
+  ],
+  "answer": "The missing number is 7."
+ },
+ "youdo-1": {
+  "asks": {"n": 3, "0": "How many equal parts are there in all?"},
+  "goal": "We find: the fraction Ali eats.",
+  "steps": [
+   "The pizza has 6 equal slices. That is the bottom number.",
+   "Ali eats 4 slices. That is the top number.",
+   "Ali eats 4/6 of the pizza."
+  ],
+  "why": "The bottom number counts all the equal parts.",
+  "say": [
+   "6 equal slices in all.",
+   "Ali eats 4 slices.",
+   "Ali eats 4/6."
+  ],
+  "answer": "Ali eats 4/6.",
+  "keep": [
+   {
+    "k": "pie",
+    "pies": [
+     {
+      "parts": [
+       [
+        1,
+        "",
+        "w"
+       ],
+       [
+        1,
+        "",
+        "w"
+       ],
+       [
+        1,
+        "",
+        "w"
+       ],
+       [
+        1,
+        "",
+        "w"
+       ],
+       [
+        1,
+        "",
+        "w"
+       ],
+       [
+        1,
+        "",
+        "w"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "k": "pie",
+    "pies": [
+     {
+      "parts": [
+       [
+        1,
+        "",
+        "o"
+       ],
+       [
+        1,
+        "",
+        "o"
+       ],
+       [
+        1,
+        "",
+        "o"
+       ],
+       [
+        1,
+        "",
+        "o"
+       ],
+       [
+        1,
+        "",
+        "w"
+       ],
+       [
+        1,
+        "",
+        "w"
+       ]
+      ]
+     }
+    ]
+   },
+   [
+    {
+     "k": "pie",
+     "pies": [
+      {
+       "parts": [
+        [
+         1,
+         "",
+         "o"
+        ],
+        [
+         1,
+         "",
+         "o"
+        ],
+        [
+         1,
+         "",
+         "o"
+        ],
+        [
+         1,
+         "",
+         "o"
+        ],
+        [
+         1,
+         "",
+         "w"
+        ],
+        [
+         1,
+         "",
+         "w"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "4 slices of 6 = [4/6]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-2": {
+  "goal": "We find: how many ribbons are longer than 3 inches.",
+  "steps": [
+   "Each X is 1 of the ribbons. Longer than 3 is after 3: 3 1/2 and 4.",
+   "Count the X marks: 3 + 2 = 5."
+  ],
+  "why": "Read the length under the line. Count the X marks above it.",
+  "say": [
+   "Find the length on the line.",
+   "Count the X marks.",
+   "There are 5 ribbons."
+  ],
+  "answer": "There are 5 ribbons.",
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      322,
+      184,
+      96,
+      72
+     ],
+     [
+      "ring",
+      450,
+      184,
+      60,
+      72
+     ]
+    ]
+   },
+   [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "ring",
+       344,
+       50,
+       52,
+       114
+      ],
+      [
+       "ring",
+       454,
+       88,
+       52,
+       76
+      ]
+     ],
+     "h": 270
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 + 2 = [5]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: how many children there are in all.",
+  "steps": [
+   "The boys and the girls are the 2 parts.",
+   "Put the parts together, so add: 236 + 258.",
+   "236 + 258 = 494. There are 494 children."
+  ],
+  "why": "When we know the 2 parts, we add to find the whole.",
+  "say": [
+   "Boys and girls are 2 parts.",
+   "Put together, so add.",
+   "There are 494 children."
+  ],
+  "answer": "There are 494 children."
+ }
+}

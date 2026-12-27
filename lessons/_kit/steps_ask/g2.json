@@ -895,6 +895,155 @@
   "youdo-7": {"k": 2, "ask": "Does finishing first take the most time or the least time?", "n": 5, "step": "Finishing first takes the least time.", "w": "24f5091d"},
   "youdo-8": {"k": 2, "ask": "Does the fastest runner have the most or the fewest seconds?", "n": 4, "step": "The fastest runner has the fewest seconds.", "w": "2f50d107"}
  },
+ "g2-mixed-review-1": {
+  "wedo-2": {"k": 0, "ask": "Where do you start to count?", "n": 3, "step": "Put a dot on 1 side. Count all the way around: 5.", "w": "537fafa4"},
+  "youdo-0": {"k": 1, "ask": "How many sides does each shape have?", "n": 3, "step": "A has 3, B has 4, C has 5, D has 4.", "w": "aada32f4"}
+ },
+ "g2-mixed-review-10": {
+  "wedo-2": {"k": 0, "ask": "Where does it start?", "n": 3, "step": "The pencil starts at 0.", "w": "4a295a86"},
+  "youdo-0": {"k": 0, "ask": "Where does it start?", "n": 3, "step": "The crayon starts at 3.", "w": "ac90c74d"},
+  "youdo-1": {"k": 1, "ask": "Are the groups equal?", "n": 3, "step": "Count 1 of the coins: 5 dirhams. Every one has 5.", "w": "9e6ab9a3"}
+ },
+ "g2-mixed-review-11": {
+  "wedo-0": {"k": 0, "ask": "What is 1 space worth?", "n": 3, "step": "The line goes from 30 to 40. It has 10 equal spaces.", "w": "7009880f"},
+  "wedo-3": {"k": 0, "ask": "What does 1 X show?", "n": 3, "step": "Each X is 1 pencil.", "w": "0101eb00"},
+  "youdo-3": {"k": 0, "ask": "What is 1 space worth?", "n": 3, "step": "The line goes from 0 to 50. It has 10 equal spaces.", "w": "379ec53f"}
+ },
+ "g2-mixed-review-12": {
+  "wedo-0": {"k": 0, "ask": "What is 1 big square worth?", "n": 6, "step": "Count the hundreds. 100.", "w": "8197cfd9"},
+  "wedo-3": {"k": 0, "ask": "What does a right angle look like?", "n": 3, "step": "A right angle is a square corner, like the corner of a book.", "w": "454bc0e6"},
+  "youdo-1": {"k": 1, "ask": "How can we check a corner?", "n": 3, "step": "Put the corner of a book in each corner.", "w": "1ebd2cd4"}
+ },
+ "g2-mixed-review-13": {
+  "wedo-0": {"k": 0, "ask": "What is 1 space worth?", "n": 3, "step": "The line goes from 0 to 1,000. It has 10 equal spaces.", "w": "5723eeb1"},
+  "youdo-2": {"k": 0, "ask": "What is 1 space worth?", "n": 3, "step": "The line goes from 750 to 760. It has 10 equal spaces.", "w": "222cdb3d"}
+ },
+ "g2-mixed-review-14": {
+  "wedo-0": {"k": 0, "ask": "How many cards are in 1 pack?", "n": 3, "step": "Count the packs: 7. Each pack has 50 cards.", "w": "b9baf189"},
+  "wedo-2": {"k": 0, "ask": "Where is Thursday?", "n": 3, "step": "Find Thursday at the top.", "w": "1399410a"},
+  "wedo-3": {"k": 1, "ask": "Is each group the same?", "n": 3, "step": "Count the dots on each one: 5. They are the same, so the groups are equal.", "w": "b0284a54"},
+  "youdo-2": {"k": 0, "ask": "How many go in each group?", "n": 3, "step": "Ring 3 counters. That is 1 group.", "w": "b20d7bd9"}
+ },
+ "g2-mixed-review-15": {
+  "wedo-0": {"k": 0, "ask": "How many tens are there?", "n": 3, "step": "75 has 7 tens and 5 ones.", "w": "2d48189d"},
+  "wedo-2": {"k": 0, "ask": "Where do we find the number?", "n": 3, "step": "Find Fish in the table: 5.", "w": "44f33e6c"},
+  "youdo-3": {"k": 0, "ask": "Where do we find the number?", "n": 3, "step": "Find Walk in the table: 7.", "w": "c23fbba5"}
+ },
+ "g2-mixed-review-17": {
+  "youdo-1": {"k": 0, "ask": "What does 1 circle show?", "n": 3, "step": "Look at the key: 1 circle is 1 child.", "w": "11188342"}
+ },
+ "g2-mixed-review-18": {
+  "wedo-1": {"k": 1, "ask": "How many dirhams make 1 riyal?", "n": 3, "step": "100 dirhams make 1 riyal.", "w": "7a01c88c"}
+ },
+ "g2-mixed-review-19": {
+  "wedo-2": {"k": 0, "ask": "Is the long hand on the past side or the to side?", "n": 3, "step": "The long hand is on 2. It is on the right side, so we say “past”.", "w": "15cf90d1"},
+  "youdo-0": {"k": 0, "ask": "Is the long hand on the past side or the to side?", "n": 3, "step": "The long hand is on 8. It is on the left side, so we say “to”.", "w": "89ac8e2c"}
+ },
+ "g2-mixed-review-2": {
+  "wedo-0": {"k": 0, "ask": "Which place do we look at first?", "n": 3, "step": "Look at the hundreds: 3 and 3. They are the same.", "w": "8048d0e8"},
+  "wedo-2": {"k": 1, "ask": "Is the long hand on the past side or the to side?", "n": 3, "step": "Count in 5s from 12 to the long hand: 20.", "w": "dfdcba86"},
+  "wedo-3": {"k": 1, "ask": "Which faces can we not see?", "n": 3, "step": "Count the flat faces, also the ones we cannot see: 6.", "w": "9c172386"},
+  "youdo-0": {"k": 1, "ask": "Is the long hand on the past side or the to side?", "n": 3, "step": "Count in 5s from the long hand up to 12: 25.", "w": "fc6c2b9e"},
+  "youdo-1": {"k": 1, "ask": "Which faces can we not see?", "n": 3, "step": "Count the flat faces, also the ones we cannot see: 2.", "w": "caa2b69b"},
+  "youdo-2": {"k": 0, "ask": "Which place do we look at first?", "n": 3, "step": "Look at the hundreds: 5 and 5. They are the same.", "w": "ab4ad7d4"}
+ },
+ "g2-mixed-review-20": {
+  "wedo-2": {"k": 0, "ask": "Which column do we compare first?", "n": 3, "step": "The hundreds are the same: 4 and 4.", "w": "acae6c75"},
+  "youdo-3": {"k": 0, "ask": "Which column do we compare first?", "n": 3, "step": "The hundreds are the same: 5 and 5.", "w": "fda4a426"}
+ },
+ "g2-mixed-review-21": {
+  "wedo-2": {"k": 0, "ask": "How much is each digit worth?", "n": 3, "step": "2 hundreds is 200.", "w": "5b5b36cf"}
+ },
+ "g2-mixed-review-22": {
+  "wedo-2": {"k": 0, "ask": "Which coin do we count first?", "n": 3, "step": "Start with the greatest coin: 50 dh.", "w": "488e29a9"},
+  "youdo-0": {"k": 0, "ask": "Which coin do we count first?", "n": 3, "step": "Start with the greatest coin: 25 dh.", "w": "6c85032d"}
+ },
+ "g2-mixed-review-23": {
+  "wedo-0": {"k": 0, "ask": "Which part is missing: hundreds, tens or ones?", "n": 3, "step": "648 has 6 hundreds, 4 tens and 8 ones.", "w": "2dbbc97d"},
+  "wedo-3": {"k": 0, "ask": "Where does it start on the ruler?", "n": 3, "step": "The pencil starts at 0. It ends at 8.", "w": "88c45c06"},
+  "youdo-1": {"k": 0, "ask": "Which column is the 7 in?", "n": 2, "step": "Find the 7 in 274. It is in the tens column.", "w": "1c7f0ca6"},
+  "youdo-2": {"k": 0, "ask": "Where does it start on the ruler?", "n": 3, "step": "The ribbon starts at 2. It ends at 7.", "w": "265a9d4f"}
+ },
+ "g2-mixed-review-24": {
+  "wedo-1": {"k": 0, "ask": "What does each X show?", "n": 3, "step": "Each X is 1 crayon. Find 6 on the line.", "w": "e88e3f37"},
+  "wedo-3": {"k": 0, "ask": "Which column do we compare first?", "n": 3, "step": "The hundreds are the same. Compare the tens: 4, 6 and 0.", "w": "a474f686"},
+  "youdo-0": {"k": 0, "ask": "Which column do we compare first?", "n": 3, "step": "Compare the hundreds: 3, 8 and 3. 830 has the most hundreds.", "w": "326f18c6"}
+ },
+ "g2-mixed-review-25": {
+  "wedo-3": {"k": 0, "ask": "Which hand shows the hour?", "n": 3, "step": "The short hand is past 2. The hour is 2.", "w": "ae4abbc4"},
+  "youdo-1": {"k": 0, "ask": "Which hand shows the hour?", "n": 3, "step": "The short hand is past 10. The hour is 10.", "w": "dbc6788e"}
+ },
+ "g2-mixed-review-26": {
+  "wedo-0": {"k": 2, "ask": "What is the whole?", "n": 3, "step": "68 = 60 + 8.", "w": "622bb575"},
+  "youdo-3": {"k": 2, "ask": "What is the whole?", "n": 3, "step": "42 = 30 + 12.", "w": "34e3b6e2"}
+ },
+ "g2-mixed-review-27": {
+  "wedo-1": {"k": 0, "ask": "Where does the brush start on the ruler?", "n": 3, "step": "The brush starts at 0 on the ruler.", "w": "391d0b21"},
+  "wedo-2": {"k": 0, "ask": "Where do you start to count?", "n": 2, "step": "Put a dot on 1 side. Count around: 6 sides.", "w": "df20721e"},
+  "youdo-2": {"k": 0, "ask": "Is the plant taller than 1 meter?", "n": 3, "step": "The top of the plant is past the 1 m mark.", "w": "103a7aef"},
+  "youdo-3": {"k": 0, "ask": "Where do you start to count?", "n": 2, "step": "Put a dot on 1 side. Count around: 5 sides.", "w": "eae4d11d"}
+ },
+ "g2-mixed-review-28": {
+  "wedo-3": {"k": 0, "ask": "How much is 1 space?", "n": 3, "step": "The line goes from 0 to 100. It has 10 equal spaces.", "w": "4e607ec9"},
+  "youdo-0": {"k": 0, "ask": "How much is 1 space?", "n": 3, "step": "The line goes from 40 to 60. It has 10 equal spaces.", "w": "6140e0e3"}
+ },
+ "g2-mixed-review-30": {
+  "wedo-1": {"k": 0, "ask": "How many equal parts make the whole?", "n": 3, "step": "The bar has 4 equal parts. Each part is 1 fourth.", "w": "6abd6e63"},
+  "youdo-0": {"k": 0, "ask": "How many equal parts are there?", "n": 3, "step": "The circle has 3 equal parts. Each part is 1 third.", "w": "4cb87312"}
+ },
+ "g2-mixed-review-31": {
+  "wedo-1": {"k": 0, "ask": "Does every dot have a partner?", "n": 2, "step": "Ring the dots in 2s. There are 9 pairs.", "w": "6281b0c2"},
+  "youdo-0": {"k": 0, "ask": "Does every dot have a partner?", "n": 2, "step": "Ring the dots in 2s. There are 8 pairs.", "w": "c080b00d"},
+  "youdo-1": {"k": 0, "ask": "How many hundreds do you see?", "n": 3, "step": "100 dirhams is 1 riyal.", "w": "3e8ca745"},
+  "youdo-2": {"k": 0, "ask": "What does each row show?", "n": 3, "step": "Look down the length column for 8.", "w": "36bb0e1b"}
+ },
+ "g2-mixed-review-32": {
+  "wedo-0": {"k": 0, "ask": "What does a right angle look like?", "n": 3, "step": "A right angle is a square corner, as on a sheet of paper.", "w": "0cecbc90"},
+  "wedo-1": {"k": 1, "ask": "What do we have in the middle part?", "n": 3, "step": "The middle part is 1 hundred and 6 tens. That is 160.", "w": "74c4f4a4"},
+  "youdo-2": {"k": 1, "ask": "Which corners are square corners?", "n": 3, "step": "The 2 corners on the left are square corners. The other 2 are not.", "w": "917ba326"},
+  "youdo-3": {"k": 1, "ask": "What do we have in the middle part?", "n": 3, "step": "The middle part is 1 hundred and 3 tens. That is 130.", "w": "6840c487"}
+ },
+ "g2-mixed-review-33": {
+  "wedo-0": {"k": 0, "ask": "How much is 1 space?", "n": 3, "step": "The line goes from 200 to 300. It has 10 equal spaces.", "w": "4ecbc264"},
+  "wedo-3": {"k": 1, "ask": "What does the scale go up in?", "n": 3, "step": "The scale goes up in 2s. Count up to 6.", "w": "dfb40ca4"},
+  "youdo-1": {"k": 1, "ask": "What does the scale go up in?", "n": 3, "step": "The scale goes up in 1s. Count up to 7.", "w": "76a31058"},
+  "youdo-2": {"k": 0, "ask": "How much is 1 space?", "n": 3, "step": "The line goes from 600 to 800. It has 10 equal spaces.", "w": "8f2c7255"}
+ },
+ "g2-mixed-review-35": {
+  "wedo-0": {"k": 0, "ask": "Where do we find the number for Car?", "n": 2, "step": "Read the number for Car: 8 children.", "w": "e08dfcf8"},
+  "youdo-3": {"k": 0, "ask": "How do we find the number for Blue?", "n": 2, "step": "Count the tally marks for Blue: 7 children.", "w": "cd268c41"}
+ },
+ "g2-mixed-review-36": {
+  "wedo-0": {"k": 1, "ask": "How much is 1 group of tally marks?", "n": 3, "step": "Count the groups of 5: 5, 10. Then count on: 11, 12.", "w": "0940cf56"},
+  "wedo-3": {"k": 0, "ask": "How many cards are in 1 pack?", "n": 3, "step": "Each pack is 50. Count in 50s, 1 for each pack.", "w": "4d036350"}
+ },
+ "g2-mixed-review-37": {
+  "wedo-3": {"k": 0, "ask": "Which 2 numbers is the end between?", "n": 3, "step": "The pencil starts at 0. It ends between 5 and 6.", "w": "4ac7cd74"},
+  "youdo-1": {"k": 0, "ask": "Which 2 numbers is the end between?", "n": 3, "step": "The straw starts at 0. It ends between 10 and 11.", "w": "bf7d307f"}
+ },
+ "g2-mixed-review-4": {
+  "wedo-3": {"k": 0, "ask": "Which coin do we count first?", "n": 3, "step": "Start with the greatest coin: 25.", "w": "c66e3a08"},
+  "youdo-1": {"k": 0, "ask": "Which coin do we count first?", "n": 3, "step": "Start with the greatest coin: 50.", "w": "b0fa4754"}
+ },
+ "g2-mixed-review-5": {
+  "wedo-2": {"k": 0, "ask": "Which hand shows the hour?", "n": 3, "step": "The short hand is just past 9. The hour is 9.", "w": "c73030c9"},
+  "youdo-0": {"k": 0, "ask": "Which hand shows the hour?", "n": 3, "step": "The short hand is just past 5. The hour is 5.", "w": "2d35bbdd"}
+ },
+ "g2-mixed-review-6": {
+  "wedo-0": {"k": 0, "ask": "Which place do we look at first?", "n": 3, "step": "Look at the hundreds: 5, 3 and 5. 3 hundreds is the least, so 351 is first.", "w": "c13920f0"},
+  "wedo-2": {"k": 0, "ask": "Where does it start?", "n": 3, "step": "The crayon starts at 0.", "w": "3445ce03"},
+  "youdo-0": {"k": 1, "ask": "Is it more than 1 meter?", "n": 3, "step": "It is over 1 m. The small number is 70.", "w": "968b1cf2"},
+  "youdo-2": {"k": 0, "ask": "Which place do we look at first?", "n": 3, "step": "Look at the hundreds: 7, 0 and 7. 97 has no hundreds, so it is last.", "w": "8e27a6e9"}
+ },
+ "g2-mixed-review-7": {
+  "youdo-2": {"k": 0, "ask": "What is each digit worth?", "n": 3, "step": "7 is in the hundreds place: 700.", "w": "c5ad35e6"}
+ },
+ "g2-mixed-review-8": {
+  "wedo-2": {"k": 0, "ask": "Does each one have a partner?", "n": 3, "step": "Put them in pairs. Each one needs a partner.", "w": "a8148f10"},
+  "wedo-3": {"k": 0, "ask": "Is it before noon or after noon?", "n": 3, "step": "Look at the picture. It is in the morning.", "w": "f0958478"},
+  "youdo-0": {"k": 0, "ask": "Does each one have a partner?", "n": 3, "step": "Put them in pairs. Each one needs a partner.", "w": "bc180096"},
+  "youdo-1": {"k": 0, "ask": "Is it before noon or after noon?", "n": 3, "step": "Look at the picture. It is at night.", "w": "2feaa56b"}
+ },
  "g2-multiples-of-10": {
   "warm-2": {"k": 0, "ask": "What is a vertex?", "n": 10, "step": "A vertex is a corner, where 2 sides meet. We count each vertex of the octagon once.", "w": "39b3fc3e"},
   "pre-0": {"k": 2, "ask": "Count on in 10s from 20. Where do 7 tens end?", "n": 4, "step": "Keep counting: 30, 40, 50, 60, 70. 7 tens.", "w": "b97cc0ae"},

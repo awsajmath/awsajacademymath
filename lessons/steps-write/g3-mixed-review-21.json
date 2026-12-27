@@ -1,0 +1,498 @@
+{
+ "wedo-0": {
+  "asks": {"n": 3, "0": "Do we know the total?"},
+  "goal": "We find: the number that goes with 7 to make 49.",
+  "steps": [
+   "7 groups of a number make 49.",
+   "Think of division: 49 ÷ 7.",
+   "7 × 7 = 49. The missing number is 7."
+  ],
+  "why": "A missing number in × is a division question.",
+  "say": [
+   "7 times what makes 49?",
+   "49 ÷ 7 = 7.",
+   "The missing number is 7."
+  ],
+  "answer": "The missing number is 7."
+ },
+ "wedo-1": {
+  "goal": "We find: 5:20 p.m. on the 24-hour clock.",
+  "steps": [
+   "It is p.m., so the time is after noon.",
+   "Add 12 to the hour: 5 + 12 = 17.",
+   "The minutes stay the same. 5:20 p.m. is 17:20."
+  ],
+  "why": "The 24-hour clock does not start again at noon. It goes on: 13, 14, 15 ...",
+  "say": [
+   "p.m. is after noon.",
+   "Add 12 to the hour.",
+   "The time is 17:20."
+  ],
+  "answer": "The time is 17:20.",
+  "keep": [
+   {
+    "k": "clock",
+    "times": [
+     "5:20"
+    ],
+    "names": [
+     "5:20 p.m."
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 24,
+    "step": 1,
+    "lab": [
+     0,
+     5,
+     12,
+     17,
+     24
+    ],
+    "jumps": [
+     [
+      5,
+      17,
+      "+12"
+     ]
+    ]
+   },
+   {
+    "k": "clock",
+    "times": [
+     "5:20"
+    ],
+    "names": [
+     "5:20 p.m. = 17:20"
+    ]
+   }
+  ]
+ },
+ "wedo-2": {
+  "goal": "We find: the fraction with 9 parts that is the same as 2/3.",
+  "steps": [
+   "Each part of the top bar becomes 3 parts of the bottom bar.",
+   "2 shaded parts become 2 × 3 = 6 parts.",
+   "So 2/3 = 6/9."
+  ],
+  "why": "Equivalent fractions show the same amount.",
+  "say": [
+   "The bars have the same length.",
+   "The same amount is shaded.",
+   "2/3 is the same as 6/9."
+  ],
+  "answer": "2/3 is the same as 6/9.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "frac",
+    "items": [
+     [
+      2,
+      3,
+      "2/3"
+     ],
+     [
+      6,
+      9,
+      "?"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "fill",
+      73.2,
+      115,
+      33.3,
+      46,
+      "b"
+     ],
+     [
+      "fill",
+      106.5,
+      115,
+      33.3,
+      46,
+      "b"
+     ],
+     [
+      "fill",
+      139.9,
+      115,
+      33.3,
+      46,
+      "b"
+     ],
+     [
+      "fill",
+      173.2,
+      115,
+      33.3,
+      46,
+      "b"
+     ],
+     [
+      "fill",
+      206.5,
+      115,
+      33.3,
+      46,
+      "b"
+     ],
+     [
+      "fill",
+      239.9,
+      115,
+      33.3,
+      46,
+      "b"
+     ],
+     [
+      "t",
+      33.6,
+      116.2,
+      "6",
+      "b",
+      42
+     ],
+     [
+      "t",
+      33.6,
+      159.8,
+      "9",
+      "b",
+      42
+     ]
+    ]
+   }
+  ]
+ },
+ "wedo-3": {
+  "goal": "We find: the 2 missing numbers in the 4 column.",
+  "steps": [
+   "The 4 column goes up by 4 each time.",
+   "Row 3: 3 × 4 = 12.",
+   "Row 5: 5 × 4 = 20. The missing numbers are 12 and 20."
+  ],
+  "why": "Each number in the chart is its row times its column.",
+  "say": [
+   "The numbers go up by 4.",
+   "Row times column.",
+   "The numbers are 12 and 20."
+  ],
+  "answer": "The numbers are 12 and 20.",
+  "keep": [
+   {
+    "k": "tab",
+    "head": [
+     "×",
+     "4"
+    ],
+    "rows": [
+     [
+      "1",
+      "4"
+     ],
+     [
+      "2",
+      "8"
+     ],
+     [
+      "3",
+      "?"
+     ],
+     [
+      "4",
+      "16"
+     ],
+     [
+      "5",
+      "?"
+     ],
+     [
+      "6",
+      "24"
+     ]
+    ],
+    "first": true
+   },
+   [
+    {
+     "k": "tab",
+     "head": [
+      "×",
+      "4"
+     ],
+     "rows": [
+      [
+       "1",
+       "4"
+      ],
+      [
+       "2",
+       "8"
+      ],
+      [
+       "3",
+       "?"
+      ],
+      [
+       "4",
+       "16"
+      ],
+      [
+       "5",
+       "?"
+      ],
+      [
+       "6",
+       "24"
+      ]
+     ],
+     "first": true
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 × 4 = 12"
+     ]
+    }
+   ],
+   {
+    "k": "tab",
+    "head": [
+     "×",
+     "4"
+    ],
+    "rows": [
+     [
+      "1",
+      "4"
+     ],
+     [
+      "2",
+      "8"
+     ],
+     [
+      "3",
+      "12"
+     ],
+     [
+      "4",
+      "16"
+     ],
+     [
+      "5",
+      "20"
+     ],
+     [
+      "6",
+      "24"
+     ]
+    ],
+    "first": true
+   }
+  ]
+ },
+ "youdo-0": {
+  "goal": "We find: the fraction with 12 parts that is the same as 1/4.",
+  "steps": [
+   "Each part of the top bar becomes 3 parts of the bottom bar.",
+   "1 shaded part becomes 1 × 3 = 3 parts.",
+   "So 1/4 = 3/12."
+  ],
+  "why": "Equivalent fractions show the same amount.",
+  "say": [
+   "The bars have the same length.",
+   "The same amount is shaded.",
+   "1/4 is the same as 3/12."
+  ],
+  "answer": "1/4 is the same as 3/12.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   {
+    "k": "frac",
+    "items": [
+     [
+      1,
+      4,
+      "1/4"
+     ],
+     [
+      3,
+      12,
+      "?"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "fill",
+      73.2,
+      115,
+      25,
+      46,
+      "b"
+     ],
+     [
+      "fill",
+      98.2,
+      115,
+      25,
+      46,
+      "b"
+     ],
+     [
+      "fill",
+      123.2,
+      115,
+      25,
+      46,
+      "b"
+     ],
+     [
+      "t",
+      33.6,
+      116.2,
+      "3",
+      "b",
+      42
+     ],
+     [
+      "t",
+      33.6,
+      159.8,
+      "12",
+      "b",
+      42
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-1": {
+  "goal": "We find: how many markers there are in all.",
+  "steps": [
+   "There are 9 equal groups of 7.",
+   "Equal groups, so multiply: 9 × 7.",
+   "9 × 7 = 63. There are 63 markers."
+  ],
+  "why": "Every group has the same number, so we can multiply.",
+  "say": [
+   "9 groups of 7.",
+   "Equal groups, so multiply.",
+   "There are 63 markers."
+  ],
+  "answer": "There are 63 markers."
+ },
+ "youdo-2": {
+  "goal": "We find: if 5 × 7 is odd or even.",
+  "steps": [
+   "5 is odd. 7 is odd.",
+   "5 × 7 = 35.",
+   "35 does not make pairs, so the answer is odd."
+  ],
+  "why": "Odd times odd is always odd.",
+  "say": [
+   "5 and 7 are both odd.",
+   "Odd times odd is odd.",
+   "35 is odd."
+  ],
+  "answer": "35 is odd.",
+  "keep": [
+   {
+    "k": "own"
+   },
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "5 × 7 = 35"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "own",
+     "h": 230
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "35 is [odd]"
+     ]
+    }
+   ]
+  ]
+ },
+ "youdo-3": {
+  "goal": "We find: 8:50 p.m. on the 24-hour clock.",
+  "steps": [
+   "It is p.m., so the time is after noon.",
+   "Add 12 to the hour: 8 + 12 = 20.",
+   "The minutes stay the same. 8:50 p.m. is 20:50."
+  ],
+  "why": "The 24-hour clock does not start again at noon. It goes on: 13, 14, 15 ...",
+  "say": [
+   "p.m. is after noon.",
+   "Add 12 to the hour.",
+   "The time is 20:50."
+  ],
+  "answer": "The time is 20:50.",
+  "keep": [
+   {
+    "k": "clock",
+    "times": [
+     "8:50"
+    ],
+    "names": [
+     "8:50 p.m."
+    ]
+   },
+   {
+    "k": "line",
+    "lo": 0,
+    "hi": 24,
+    "step": 1,
+    "lab": [
+     0,
+     8,
+     12,
+     20,
+     24
+    ],
+    "jumps": [
+     [
+      8,
+      20,
+      "+12"
+     ]
+    ]
+   },
+   {
+    "k": "clock",
+    "times": [
+     "8:50"
+    ],
+    "names": [
+     "8:50 p.m. = 20:50"
+    ]
+   }
+  ]
+ }
+}
