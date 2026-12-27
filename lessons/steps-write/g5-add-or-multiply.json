@@ -14,6 +14,7 @@
   "answer": "12 × 6 = 72."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 5. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4,567,890 rounded to the nearest million.",
   "steps": [
    "Circle the millions digit: 4.",
@@ -97,6 +98,7 @@
   "answer": "12 is 8 more than 4. 12 is 3 times the size of 4."
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "Adding link: how much more is 9?"},
   "goal": "We find: how much more 9 is than 3, and how many times the size.",
   "steps": [
    "Draw a bar for 3. Under it, draw a long bar for 9.",
@@ -160,6 +162,7 @@
   "fill": ["÷ 4"]
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "What number is 10 more than 10?"},
   "goal": "We decide: which sentences are true for 10 and 100?",
   "steps": [
    "10 + 90 = 100. 100 is 90 more than 10. True.",
@@ -193,6 +196,7 @@
   "fill": [null, "✓", "✓", "✓", "✗"]
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "Which rule gets to the greater number: + 5 or × 2?"},
   "goal": "We find: the next 2 numbers for each rule.",
   "steps": [
    "Rule + 5: add 5 to the last number each time.",
@@ -255,6 +259,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 3, "1": "What number is 5 more than 4?"},
   "goal": "We decide: is each sentence true or false?",
   "steps": [
    "3 × 3 = 9. 9 is 3 times the size of 3. True.",
@@ -523,6 +528,7 @@
   "fill": ["10", "10"]
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "How many fives make 15?"},
   "goal": "We find: what to multiply 5 by to make 15, and how to go back.",
   "steps": [
    "5 × ? = 15.",
@@ -584,6 +590,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 5, "1": "What are 2 ways to get from 7 to 21?"},
   "goal": "We find: 2 real next numbers after 7, 21.",
   "steps": [
    "Look at 7 and 21. Find what we add, and what we multiply by.",

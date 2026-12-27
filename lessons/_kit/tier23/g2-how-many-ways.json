@@ -19,7 +19,6 @@
   "d3324f0997": "Act it out: hold 1 hat, change the scarf. Then the next hat. Count the pairs.",
   "38e7cc6716": "Smaller: 1 fruit and 2 drinks first (2 ways). Then 3 fruits.",
   "7d9efc0d00": "Smaller: 2 shirts first (2 × 2 = 4). Then 4 shirts.",
-  "3ce0961482": "Prerequisite first: 1 shirt goes with 5 shorts, 5 outfits. Then ask, how many for 4 shirts?",
   "35e04f5c77": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "6a8276db31": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "1f09eebb8b": "Partly done: the red rows are the model. Student copies the order for blue.",
@@ -29,6 +28,7 @@
   "2ed9d3053c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "cfb1c3a2f7": "Smaller: 2 fruits and 2 drinks first (4 ways). Then 4 fruits.",
   "c3451e76fb": "Give the first number. The student finds the rest, then tries a different first number.",
-  "29b9b6d667": "Do 1 way together. Then the student makes a different one."
+  "29b9b6d667": "Do 1 way together. Then the student makes a different one.",
+  "abd93d0a4b": "Prerequisite first: 1 shirt goes with 5 shorts, 5 outfits. Then ask, how many for 4 shirts?"
  }
 }

@@ -171,6 +171,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 3, "1": "How can we check our colors?"},
   "goal": "We find: how to make the same pattern.",
   "steps": [
    "Point and say each color on top.",
@@ -234,6 +235,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 3, "2": "How will the 2 rows look?"},
   "goal": "We find: how to make the same pattern.",
   "steps": [
    "Point and say each color on top.",
@@ -377,6 +379,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "What is the new pattern?"},
   "goal": "We find: one that works.",
   "steps": [
    "Color the 3 white beads blue.",
@@ -391,9 +394,10 @@
    "The new pattern is red, blue, red."
   ],
   "answer": "The new pattern is red, blue, red. Yellow works too: red, blue, yellow.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M148 46a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "b"], ["paint", "M358 46a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "b"], ["paint", "M568 46a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "b"], ["paint", "M148 150a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"], ["paint", "M358 150a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"], ["paint", "M568 150a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M148 46a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "b"], ["paint", "M358 46a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "b"], ["paint", "M568 46a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "b"]]}, {"k": "own", "marks": [["paint", "M148 46a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "b"], ["paint", "M358 46a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "b"], ["paint", "M568 46a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "b"], ["ring", 7.1, 12.4, 213.1, 71]]}, {"k": "own", "marks": [["paint", "M148 46a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "b"], ["paint", "M358 46a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "b"], ["paint", "M568 46a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "b"], ["paint", "M148 150a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"], ["paint", "M358 150a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"], ["paint", "M568 150a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"]]}, {"k": "own", "marks": [["paint", "M148 46a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "b"], ["paint", "M358 46a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "b"], ["paint", "M568 46a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "b"], ["paint", "M148 150a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"], ["paint", "M358 150a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"], ["paint", "M568 150a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"]]}]}
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "What do we do after red, blue, blue?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick red and blue.",
@@ -407,6 +411,6 @@
    "My pattern is red, blue, blue."
   ],
   "answer": "My pattern is red, blue, blue. Any 2 colors work. Check: 1, 2, 1, 2, 1, 2.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M6 3h69.78v69.78h-69.78z", "r"], ["paint", "M75.78 3h69.78v69.78h-69.78z", "b"], ["paint", "M145.56 3h69.78v69.78h-69.78z", "b"], ["paint", "M215.33 3h69.78v69.78h-69.78z", "r"], ["paint", "M285.11 3h69.78v69.78h-69.78z", "b"], ["paint", "M354.89 3h69.78v69.78h-69.78z", "b"], ["paint", "M424.67 3h69.78v69.78h-69.78z", "r"], ["paint", "M494.44 3h69.78v69.78h-69.78z", "b"], ["paint", "M564.22 3h69.78v69.78h-69.78z", "b"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own", "marks": [["paint", "M6 3h69.78v69.78h-69.78z", "r"], ["paint", "M75.78 3h69.78v69.78h-69.78z", "b"], ["paint", "M145.56 3h69.78v69.78h-69.78z", "b"]]}, {"k": "own", "marks": [["paint", "M6 3h69.78v69.78h-69.78z", "r"], ["paint", "M75.78 3h69.78v69.78h-69.78z", "b"], ["paint", "M145.56 3h69.78v69.78h-69.78z", "b"], ["paint", "M215.33 3h69.78v69.78h-69.78z", "r"], ["paint", "M285.11 3h69.78v69.78h-69.78z", "b"], ["paint", "M354.89 3h69.78v69.78h-69.78z", "b"], ["paint", "M424.67 3h69.78v69.78h-69.78z", "r"], ["paint", "M494.44 3h69.78v69.78h-69.78z", "b"], ["paint", "M564.22 3h69.78v69.78h-69.78z", "b"]]}, {"k": "own", "marks": [["paint", "M6 3h69.78v69.78h-69.78z", "r"], ["paint", "M75.78 3h69.78v69.78h-69.78z", "b"], ["paint", "M145.56 3h69.78v69.78h-69.78z", "b"], ["paint", "M215.33 3h69.78v69.78h-69.78z", "r"], ["paint", "M285.11 3h69.78v69.78h-69.78z", "b"], ["paint", "M354.89 3h69.78v69.78h-69.78z", "b"], ["paint", "M424.67 3h69.78v69.78h-69.78z", "r"], ["paint", "M494.44 3h69.78v69.78h-69.78z", "b"], ["paint", "M564.22 3h69.78v69.78h-69.78z", "b"]]}]}
  }
 }

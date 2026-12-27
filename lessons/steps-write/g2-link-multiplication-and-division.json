@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 3, "1": "Count on from 50 dh. What numbers do you say?"},
   "goal": "We find: the total of 50 dh, 25 dh and 10 dh.",
   "steps": [
    "Start with the biggest coin: 50 dh.",
@@ -60,6 +61,7 @@
   "answer": "12 ÷ 3 = 4."
  },
  "ido-0": {
+  "asks": {"n": 5, "1": "How many columns are there? How many are in each?"},
   "goal": "We find: 4 facts for the array of 3 rows of 4.",
   "steps": [
    "Count the rows: 3 rows of 4. Count in 4s: 4, 8, 12. 3 × 4 = 12.",
@@ -93,6 +95,7 @@
   "answer": "2 × 5 = 10."
  },
  "wedo-0": {
+  "asks": {"n": 5, "2": "Share 12 into 2 rows. How many are in each?"},
   "goal": "We find: 4 facts for the array of 2 rows of 6.",
   "steps": [
    "Count the rows: 2 rows of 6. Count in 6s: 6, 12. 2 × 6 = 12.",
@@ -111,6 +114,7 @@
   "answer": "2 × 6 = 12, 6 × 2 = 12, 12 ÷ 2 = 6, 12 ÷ 6 = 2."
  },
  "youdo-0": {
+  "asks": {"n": 5, "3": "Share 20 into 4 columns. How many are in each?"},
   "goal": "We find: 4 facts for the array of 5 rows of 4.",
   "steps": [
    "5 rows of 4. Count in 4s: 4, 8, 12, 16, 20. 5 × 4 = 20.",
@@ -129,6 +133,7 @@
   "answer": "5 × 4 = 20, 4 × 5 = 20, 20 ÷ 5 = 4, 20 ÷ 4 = 5."
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "Can 30 × 60 be 180 too?"},
   "goal": "We decide: which facts are true? We use 3 × 6 = 18.",
   "steps": [
    "a) 30 × 6: 30 is 10 times 3, so 10 times 18 is 180. True.",
@@ -293,24 +298,24 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["240 ÷ 4 = ?"]}]], "write": [{"k": "eq", "rows": ["240 ÷ 4 = ?"]}, {"k": "eq", "rows": ["240 ÷ 4 = ?"]}, {"k": "eq", "rows": ["240 ÷ 4 = ?"]}, {"k": "eq", "rows": ["240 ÷ 4 = 60", "240 ÷ 6 = 40", "240 ÷ 40 = 6"]}]}
  },
  "youdo-7": {
-  "goal": "We find: 40 × 3 = ? and 40 × 30 = ?",
+  "asks": {"n": 4, "1": "How many are in all the tens?"},
+  "goal": "We find: an answer that works.",
   "steps": [
-   "4 × 3 = 12.",
-   "40 × 3 is 12 tens: 120.",
-   "40 × 30 is 10 times as big as 40 × 3.",
-   "Amir made both numbers 10 times as big, but gave the total for only one.",
-   "So 40 × 3 = 120 and 40 × 30 = 1,200. Amir is wrong."
+   "Draw 2 rows with 3 tens in each row.",
+   "Each row is 30. Count all the tens: 60.",
+   "Write the multiplication: 2 × 30 = 60.",
+   "So the division is 60 ÷ 2 = 30."
   ],
-  "why": "Two numbers 10 times as big make the total 100 times as big.",
+  "why": "Division takes the same equal rows apart.",
   "say": [
-   "40 × 3 = 120.",
-   "40 × 30 is 10 times 120.",
-   "40 × 30 = 1,200."
+   "Multiplication and division use the same array.",
+   "2 × 30 = 60"
   ],
-  "answer": "40 × 3 = 120. 40 × 30 = 1,200, not 120.",
-  "keep": [{"k": "gk", "p": [["arr", 4, 3, {}], ["eq", "4 × 3 = 12", 38]]}, {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 4, 0, {"lab": "40"}], {"gap": 30}], ["eq", "40 × 3 = 120", 38]]}, 2, 3, {"k": "gk", "p": [["eq", "40 × 3 = {b:120}", 38], ["eq", "40 × 30 = {b:1,200}", 38], ["t", "Amir’s 120 is only 40 × 3.", "k", 26]]}]
+  "answer": "2 × 30 = 60 · 60 ÷ 2 = 30. Any equal rows work. 3 rows of 4 tens: 3 × 40 = 120.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 × ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2 × ? = ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M168 72a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 210, 72, "10", "k", 36], ["paint", "M278 72a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 320, 72, "10", "k", 36], ["paint", "M388 72a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 430, 72, "10", "k", 36], ["paint", "M168 178a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 210, 178, "10", "k", 36], ["paint", "M278 178a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 320, 178, "10", "k", 36], ["paint", "M388 178a42 42 0 1 0 84 0a42 42 0 1 0 -84 0z", "y"], ["t", 430, 178, "10", "k", 36]]}, {"k": "eq", "rows": ["2 × 30 = 60", "60 ÷ 2 = 30"]}]]}
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Share 12 tens into 3 rows. How many tens in each?"},
   "goal": "We find: 3 × 40 and 120 ÷ 3.",
   "steps": [
    "1 row is 4 tens. That is 40.",
@@ -405,6 +410,7 @@
     ["So change the tens to numbers. Write the 2 answers.", [{"k": "bar", "rows": [{"n": [8, 10, "10", "y"], "top": "80 = 8 tens"}, {"n": [2, 40, "4 tens", "r"]}, {"n": [4, 20, "2 tens", "b"]}]}, {"k": "eq", "rows": ["80 ÷ 2 = ?", "80 ÷ 4 = ?"]}]]]}
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "12 ÷ 4 = 3. What is 12 tens ÷ 4?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "120 is 12 tens.",

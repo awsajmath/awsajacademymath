@@ -1168,6 +1168,9 @@ def shares(mix, total):
     return out
 
 
+LATE = 5   # weeks a lesson may wait for its skill on the ladder
+
+
 def build(grade):
     sp = json.load(open(os.path.join(SPEC, grade + '.json'), encoding='utf-8'))
     old = json.load(open(os.path.join(OUT, grade + '.json'), encoding='utf-8'))
@@ -1226,6 +1229,15 @@ def build(grade):
                 items.append(it)
             lv['items_support' if support else 'items'] = items
         levels.append(lv)
+    # a lesson must not wait for its skill: some level that has it starts within LATE weeks of the lesson (26 Dec audit: the
+    # calendar had moved and Grade 1 "Bonds to 10" waited 13 weeks). Mix the skill into an earlier level, or move its level
+    who = {}
+    for sid, sk in sp['skills'].items():
+        for s in sk.get('lessons', []): who.setdefault(s, set()).add(sid)
+    for s, ids in who.items():
+        if s not in fw: continue
+        at = [WPL * i + 1 for i, L in enumerate(sp['levels']) if ids & set(L['mix']) and WPL * (i + 1) >= fw[s]]
+        if not at or at[0] - fw[s] >= LATE: problems.append(f'{s} (week {fw[s]}) waits for its skill until ' + (f'week {at[0]}' if at else 'the end of the year'))
     # lessons map: the level whose weeks hold the lesson (first week on the calendar); the rest keep their level
     # every lesson of the calendar, borrowed ones too (Grade 3 teaches g2-the-8-times-table); one that only Priority or
     # Essential teaches takes its week there

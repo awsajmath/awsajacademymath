@@ -101,6 +101,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "What is in the sky at night?"},
   "goal": "We find: the night picture.",
   "steps": [
    "Look at the 2 pictures.",
@@ -151,6 +152,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 3, "1": "How do we find how many jumps?"},
   "goal": "We find: how many jumps we do before the sand stops.",
   "steps": [
    "Look. The sand is at the top.",
@@ -203,6 +205,7 @@
   "note": "Tomorrow is Thursday, the day after Wednesday: the class will bake cookies."
  },
  "wedo-0": {
+  "asks": {"n": 3, "1": "How do we find how many claps?"},
   "goal": "We find: how many claps we do before the sand stops.",
   "steps": [
    "Look. The sand is at the top.",
@@ -254,6 +257,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 3, "2": "Which timer has all sand on top?"},
   "goal": "We find: the timer that is just starting.",
   "steps": [
    "Look at the sand in each timer.",
@@ -279,6 +283,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 3, "2": "Which toast cooked less: light or dark?"},
   "goal": "We find: the toast that was in for a short time.",
   "steps": [
    "Look at the 2 pieces of toast.",
@@ -303,6 +308,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "Which timer has no sand on top?"},
   "goal": "We find: the timer that has finished.",
   "steps": [
    "Look at the sand in each timer.",
@@ -419,6 +425,7 @@
   "note": "Any true plan is right. The child says \"Tomorrow I will ___.\" while pointing at the drawing."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Which day comes before Tuesday?"},
   "goal": "We find: one that works.",
   "steps": [
    "Color Tuesday. That is today.",
@@ -432,6 +439,6 @@
    "Yesterday was Monday."
   ],
   "answer": "Yesterday was Monday. If today is Sunday, yesterday is Saturday.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["fill", 189, 12, 80, 88, "y"], ["ring", 91, 5, 94, 102, "r"], ["t", 229, 56, "Tue", "k", 32]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["fill", 189, 12, 80, 88, "y"], ["t", 229, 56, "Tue", "k", 32]]}, {"k": "own", "marks": [["fill", 189, 12, 80, 88, "y"], ["t", 229, 56, "Tue", "k", 32], ["ring", 94.9, 5.4, 88.8, 101.2]]}, {"k": "own", "marks": [["fill", 189, 12, 80, 88, "y"], ["ring", 91, 5, 94, 102, "r"], ["t", 229, 56, "Tue", "k", 32]]}, {"k": "own", "marks": [["fill", 189, 12, 80, 88, "y"], ["ring", 91, 5, 94, 102, "r"], ["t", 229, 56, "Tue", "k", 32]]}]}
  }
 }

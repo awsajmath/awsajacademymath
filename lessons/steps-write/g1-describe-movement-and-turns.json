@@ -32,6 +32,7 @@
   "answer": "12 − 5 = 7."
  },
  "exit-0": {
+  "asks": {"n": 5, "3": "From the top, do clock hands go left or right?"},
   "boxes": ["counterclockwise"],
   "goal": "We decide: is a left turn a quarter turn clockwise or counterclockwise.",
   "steps": [
@@ -52,6 +53,7 @@
   "keep": [{"k": "gk", "p": [["row", ["clk", 12, 0], ["turn", 0, 90, "clockwise"], {"gap": 50}]]}, {"k": "gk", "p": [["row", ["clk", 12, 0], ["turn", 0, -90, "counterclockwise"], {"gap": 50}]]}, {"k": "own"}, {"k": "gk", "p": [["row", ["turn", 0, 90, "clock hands: right"], ["turn", 0, -90, "turn left"], {"gap": 50}]]}, [{"k": "own", "h": 230}, {"k": "gk", "p": [["opt", ["clockwise", ["counterclockwise", "now"]], {"per": 2}]]}]]
  },
  "pre-0": {
+  "asks": {"n": 5, "2": "Do we count the square we start on?"},
   "goal": "We find: how many squares does the token move.",
   "steps": [
    "Put your finger on the token.",
@@ -70,6 +72,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "How much of the circle is it from up to right?"},
   "goal": "We decide: is the turn from up to right a quarter turn or a half turn.",
   "steps": [
    "The arrow starts up. It ends right.",
@@ -86,6 +89,7 @@
   "answer": "a quarter turn"
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Which side of the tree is the star on?"},
   "goal": "We decide: is the star left of or right of the tree.",
   "steps": [
    "Find the tree. Then look at the star.",
@@ -102,6 +106,7 @@
   "answer": "left of"
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "How many quarters are there from up to down?"},
   "goal": "We decide: is up to down a quarter, half or full turn.",
   "steps": [
    "The arrow starts up. It ends down.",
@@ -118,6 +123,7 @@
   "answer": "a half turn"
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "Forward is up. Which way is backward?"},
   "goal": "We decide: does the token move forward or backward.",
   "steps": [
    "The token faces up. Forward is up.",
@@ -134,6 +140,7 @@
   "answer": "backward (circle backward)"
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "The arrow faces right. Turn left. Which way does it face?"},
   "goal": "We find: where the route goes.",
   "steps": [
    "The arrow faces right. Move 1 square right.",
@@ -152,6 +159,7 @@
   "note": "The route does not end at the tree. The tree is only on the grid."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Start up. Turn right. Which way does it point?"},
   "goal": "We decide: is a quarter turn clockwise the same as a right turn?",
   "steps": [
    "Start up. Turn a quarter turn clockwise. It points right.",
@@ -169,6 +177,7 @@
   "pic": {"fp": "17h11hu", "make": [["Put 2 arrow cards on the table. They both point up.", {"k": "own", "marks": [["path", "M1090.0 12.0L1114.8 47.2L1098.8 47.2L1098.8 92.0L1081.2 92.0L1081.2 47.2L1065.2 47.2Z", "r"], ["t", 1090, 122, "card 1", "n", 20], ["path", "M1270.0 12.0L1294.8 47.2L1278.8 47.2L1278.8 92.0L1261.2 92.0L1261.2 47.2L1245.2 47.2Z", "b"], ["t", 1270, 122, "card 2", "n", 20]], "crop": [1000, -6, 360, 144]}], ["Turn card 1 a quarter turn clockwise.", {"k": "own", "marks": [["path", "M1130.0 52.0L1094.8 76.8L1094.8 60.8L1050.0 60.8L1050.0 43.2L1094.8 43.2L1094.8 27.2Z", "r"], ["t", 1090, 122, "card 1", "n", 20], ["path", "M1270.0 12.0L1294.8 47.2L1278.8 47.2L1278.8 92.0L1261.2 92.0L1261.2 47.2L1245.2 47.2Z", "b"], ["t", 1270, 122, "card 2", "n", 20]], "crop": [1000, -6, 360, 144]}], ["Turn card 2 to the right. Do they point the same way?", {"k": "own", "marks": [["path", "M1130.0 52.0L1094.8 76.8L1094.8 60.8L1050.0 60.8L1050.0 43.2L1094.8 43.2L1094.8 27.2Z", "r"], ["t", 1090, 122, "card 1", "n", 20], ["t", 1270, 52, "?", "o", 48], ["t", 1270, 122, "card 2", "n", 20]], "crop": [1000, -6, 360, 144]}]], "see": [["Look at Before and After. The arrow turned clockwise.", {"k": "own"}], ["Clock hands go clockwise. From 12 to 3 is a quarter turn.", [{"k": "own", "h": 130}, {"k": "own", "marks": [["path", "M920 0A80 80 0 1 1 1080 0A80 80 0 1 1 920 0Z", "n"], ["line", 1000.0, -80.0, 1000.0, -72.0, "n"], ["t", 1000.0, -94.0, "12", "n", 18], ["line", 1080.0, -0.0, 1072.0, -0.0, "n"], ["t", 1094.0, -0.0, "3", "n", 18], ["line", 1000.0, 80.0, 1000.0, 72.0, "n"], ["t", 1000.0, 94.0, "6", "n", 18], ["line", 920.0, 0.0, 928.0, 0.0, "n"], ["t", 906.0, 0.0, "9", "n", 18], ["path", "M1000.0 -60.0A60 60 0 0 1 1059.3 -9.4", "r"], ["arrow", 1058.0, -15.5, 1060.0, -0.0, "r"], ["line", 1000, 0, 1000.0, -44.0, "r"], ["line", 1000, 0, 1044.0, -0.0, "r"]], "crop": [850, -108, 300, 216], "h": 250}]], ["Now do a right turn. Face up. Then turn to your right side.", {"k": "own", "marks": [["fill", 140, 0, 130, 154, "w"], ["t", -20, 57, "left side", "n", 20], ["t", 142, 57, "right side", "n", 20]], "crop": [-80, 0, 282, 154]}], ["So do both turns end the same way? Circle True or False.", [{"k": "own", "h": 190}, {"k": "cards", "items": ["True", "False"]}]]]}
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Start up. Turn right. Which way does the token face?"},
   "goal": "We decide: which token shows the turn to the right.",
   "steps": [
    "The token starts facing up.",
@@ -185,6 +194,7 @@
   "answer": "B (it faces right)"
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "Forward is left. Which way is backward?"},
   "goal": "We decide: does the token move forward or backward.",
   "steps": [
    "The token faces left. Forward is left.",
@@ -201,6 +211,7 @@
   "answer": "backward (circle backward)"
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Which arrow points the way of your left hand?"},
   "goal": "We find: which arrow points left.",
   "steps": [
    "Hold up the left hand. It makes an L.",
@@ -223,6 +234,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "At the corner, which way does the route turn?"},
   "goal": "We find: the route to the house.",
   "steps": [
    "The arrow faces right. Count 2 squares forward.",
@@ -261,6 +273,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "At the corner, which way does the route turn?"},
   "goal": "We find: the route to the school.",
   "steps": [
    "The arrow faces up. Count 2 squares forward.",
@@ -299,6 +312,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "At the corner, does the route turn left or right?"},
   "goal": "We find: the route to the tree.",
   "steps": [
    "The arrow faces up. Count 1 square forward.",
@@ -332,6 +346,7 @@
   "fill": ["2", "1", "2"]
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Which way must the token turn to face the house?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "The token faces up. Move 2 squares forward.",
@@ -347,9 +362,10 @@
    "Move 2 squares."
   ],
   "answer": "Move 2 squares. Turn right. Move 2 squares · Turn right. Move 2 squares. Turn left. Move 2 squares. Follow the route with your finger. Stop on the house.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Move 2 squares. Turn ?. Move 2 squares."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Move 2 squares. Turn ?. Move 2 squares."]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M168 238L168 118L286 118M272 108L286 118L272 128", "r"], ["path", "M200 270L320 270L320 152M330 166L320 152L310 166", "b"]]}, {"k": "eq", "rows": ["Move 2 squares. Turn right. Move 2 squares.", "Turn right. Move 2 squares. Turn left. Move 2 squares."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Move 2 squares. Turn ?. Move 2 squares."]}]]], "write": [[{"k": "own", "marks": [["path", "M168 238V125", "r"]]}, {"k": "eq", "rows": ["Move 2 squares. Turn ?. Move 2 squares."]}], [{"k": "own", "marks": [["path", "M168 238V118H192M182 108L192 118L182 128", "r"]]}, {"k": "eq", "rows": ["Move 2 squares. Turn ?. Move 2 squares."]}], [{"k": "own", "marks": [["path", "M168 238L168 118L286 118M272 108L286 118L272 128", "r"]]}, {"k": "eq", "rows": ["Move 2 squares. Turn ?. Move 2 squares."]}], [{"k": "own", "marks": [["path", "M168 238L168 118L286 118M272 108L286 118L272 128", "r"], ["path", "M200 270L320 270L320 152M330 166L320 152L310 166", "b"]]}, {"k": "eq", "rows": ["Move 2 squares. Turn right. Move 2 squares.", "Turn right. Move 2 squares. Turn left. Move 2 squares."]}]]}
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "After the turn, how many squares is it to the star?"},
   "goal": "We find: the route to the star.",
   "steps": [
    "The arrow faces up. Count 1 square forward.",
@@ -383,6 +399,7 @@
   "fill": ["3", "1", "3"]
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Turn clockwise. Do you turn to your left or right hand?"},
   "goal": "We decide: is a quarter turn clockwise a left turn or a right turn.",
   "steps": [
    "Clockwise is the way clock hands go.",
@@ -399,6 +416,7 @@
   "answer": "turn right"
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "We made all the moves. Where does the route stop?"},
   "goal": "We find: the route to the star.",
   "steps": [
    "The arrow faces up. Move 2 squares up.",
@@ -437,6 +455,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "Where does Amna stop?"},
   "goal": "We decide: does Amna get to the house?",
   "steps": [
    "Turn left: face up. Move 2 squares up.",
@@ -475,6 +494,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Start right. Turn left 2 times. Which way does it point?"},
   "goal": "We decide: do 2 quarter turns left always make a half turn?",
   "steps": [
    "Start up. Turn left, then left again. It points down.",
@@ -507,6 +527,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "Do we count the square we start on?"},
   "goal": "We find: how many squares does the token move forward.",
   "steps": [
    "Put your finger on the token at the start.",
@@ -527,6 +548,7 @@
   "seePics": [{"k": "own", "marks": [["ring", 9, 9, 64, 64]], "crop": [0, -34, 362, 150]}, {"k": "own", "marks": [["path", "M46.0,8.0 Q76.0,-28.0 106.0,8.0 M104.7,-0.9 L106.0,8.0 L97.5,5.1", "o"], ["t", 111, 98, "1", "k", 28], ["path", "M116.0,8.0 Q146.0,-28.0 176.0,8.0 M174.7,-0.9 L176.0,8.0 L167.5,5.1", "o"], ["t", 181, 98, "2", "k", 28], ["path", "M186.0,8.0 Q216.0,-28.0 246.0,8.0 M244.7,-0.9 L246.0,8.0 L237.5,5.1", "o"], ["t", 251, 98, "?", "r", 28]], "crop": [0, -34, 362, 150]}, {"k": "own", "marks": [["path", "M46.0,8.0 Q76.0,-28.0 106.0,8.0 M104.7,-0.9 L106.0,8.0 L97.5,5.1", "o"], ["t", 111, 98, "1", "k", 28], ["path", "M116.0,8.0 Q146.0,-28.0 176.0,8.0 M174.7,-0.9 L176.0,8.0 L167.5,5.1", "o"], ["t", 181, 98, "2", "k", 28], ["path", "M186.0,8.0 Q216.0,-28.0 246.0,8.0 M244.7,-0.9 L246.0,8.0 L237.5,5.1", "o"], ["t", 251, 98, "?", "r", 28], ["t", 181.0, 129.9, "? squares forward", "r", 30]], "crop": [0, -34, 362, 177.8]}]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Does it point the same way as the start?"},
   "goal": "We decide: does a quarter turn right, then a quarter turn left, make a half turn?",
   "steps": [
    "Start up. Turn right, then turn left. It points up again.",
@@ -545,6 +567,7 @@
   "ask": "Always, sometimes or never? A quarter turn right, then a quarter turn left, makes a half turn. {always|sometimes|*never}"
  },
  "youdo-9": {
+  "asks": {"n": 4, "3": "After the turn, how many squares is it to the school?"},
   "goal": "We find: the route to the school.",
   "steps": [
    "The arrow faces right. Count 3 squares forward.",
@@ -563,6 +586,7 @@
   "ask": "Trace the route to the school. Then complete the sentences. // Move [3] squares. {*left|right} turn. Move [2] squares."
  },
  "youdo-10": {
+  "asks": {"n": 4, "1": "The token faces up. Turn right. Which way does it face?"},
   "goal": "We find: our own problem that works.",
   "steps": [
    "The token faces up. Move 2 squares up.",
@@ -578,6 +602,6 @@
    "Move 3 squares."
   ],
   "answer": "Move 2 squares. Turn right. Move 3 squares. Check: the drawing matches the words.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Move 2 squares. Turn ?. Move ? squares."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Move 2 squares. Turn ?. Move ? squares."]}], [{"k": "own"}, {"k": "eq", "rows": ["Move 2 squares. Turn right. Move ? squares."]}], {"k": "own"}, [{"k": "own", "marks": [["path", "M320 271L320 169L518 169M504 159L518 169L504 179", "r"]]}, {"k": "eq", "rows": ["Move 2 squares. Turn right. Move 3 squares."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Move 2 squares. Turn ?. Move ? squares."]}]]], "write": [[{"k": "own", "marks": [["path", "M320 271V176", "r"]]}, {"k": "eq", "rows": ["Move 2 squares. Turn ?. Move ? squares."]}], [{"k": "own", "marks": [["path", "M320 271V169H346M336 159L346 169L336 179", "r"]]}, {"k": "eq", "rows": ["Move 2 squares. Turn right. Move ? squares."]}], [{"k": "own", "marks": [["path", "M320 271L320 169L518 169M504 159L518 169L504 179", "r"]]}, {"k": "eq", "rows": ["Move 2 squares. Turn right. Move ? squares."]}], [{"k": "own", "marks": [["path", "M320 271L320 169L518 169M504 159L518 169L504 179", "r"]]}, {"k": "eq", "rows": ["Move 2 squares. Turn right. Move 3 squares."]}]]}
  }
 }

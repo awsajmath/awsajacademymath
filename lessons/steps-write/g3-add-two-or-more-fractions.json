@@ -1,5 +1,6 @@
 {
  "pre-1": {
+  "asks": {"n": 3, "1": "How many of the 7 parts are shaded?"},
   "goal": "We find: how many equal parts, and how many are shaded.",
   "steps": [
    "Count all the equal parts: 7.",
@@ -202,6 +203,7 @@
   "answer": "475 + 238 = 713."
  },
  "warm-3": {
+  "asks": {"n": 3, "2": "In how many corners does the paper corner fit?"},
   "goal": "We find: how many right angles a rectangle has.",
   "steps": [
    "Put a paper corner in each corner of the rectangle.",
@@ -267,6 +269,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "6 fifths is 5 fifths and how many more?"},
   "goal": "We decide: is 6/5 more than 1 whole?",
   "steps": [
    "5 fifths make 1 whole.",

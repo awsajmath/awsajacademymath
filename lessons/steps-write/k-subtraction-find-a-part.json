@@ -1,5 +1,6 @@
 {
  "warm-0": {
+  "asks": {"n": 4, "2": "Which shape has 3 sides?"},
   "goal": "We find: the triangle.",
   "steps": [
    "Look at the 3 shapes.",
@@ -16,6 +17,7 @@
   "answer": "The triangle is the 2nd shape."
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Which pencil goes further?"},
   "goal": "We find: the longer pencil.",
   "steps": [
    "Look at the 2 pencils.",
@@ -32,6 +34,7 @@
   "answer": "The bottom pencil is longer."
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "Which is less: 1 one or 4 ones?"},
   "goal": "We find: the smaller number, 14 or 11.",
   "steps": [
    "14 and 11 both have 1 ten.",
@@ -63,6 +66,7 @@
   "answer": "The next number is 10."
  },
  "pre-0": {
+  "asks": {"n": 4, "1": "Count on from 4. When do you stop?"},
   "goal": "We find: the whole is 6. One part is 4. What is the other part?",
   "steps": [
    "The whole is 6. One part is 4.",
@@ -181,6 +185,7 @@
   "answer": "5 − 3 = 2. 2 tanks do not have fish."
  },
  "wedo-1": {
+  "asks": {"n": 5, "1": "Which comes first: the whole or a part?"},
   "goal": "We decide: which subtraction is right?",
   "steps": [
    "The whole is 5. The parts are 2 and 3.",
@@ -213,6 +218,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "How many dots have no ring?"},
   "goal": "We find: the other part. 8 − 4.",
   "steps": [
    "Find the whole: the circle with 2 lines. It is 8. Draw 8 dots.",
@@ -382,6 +388,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? − ? = 4"]}]], "write": [{"k": "eq", "rows": ["? − ? = 4"]}, {"k": "eq", "rows": ["? − 2 = 4"]}, {"k": "eq", "rows": ["6 − 2 = 4"]}, {"k": "eq", "rows": ["6 − 2 = 4", "9 − 5 = 4"]}]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Does Wafa start with the whole?"},
   "goal": "We decide: Wafa writes 2 − 5 = 3. True or False?",
   "steps": [
    "The whole is 5. The parts are 2 and 3.",
@@ -432,6 +439,7 @@
   "keep": [{"k": "gk", "p": [["pw", "6", ["2", "?"]], ["cu", [[6, "r"]], {"per": 11}]]}, {"k": "grp", "n": 1, "each": 2, "left": 4, "as": "dot"}, [{"k": "grp", "n": 1, "each": 2, "left": 4, "as": "dot"}, {"k": "gk", "p": [["eq", "6 − 2 = [?]", 38]]}], [{"k": "grp", "n": 1, "each": 2, "left": 4, "as": "dot"}, {"k": "gk", "p": [["pw", "6", ["2", "4"]], ["eq", "6 − 2 = {b:4}", 38]]}]]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "How many more from 3 to 5?"},
   "goal": "We find: the subtraction. The whole is 5. One part is 3.",
   "steps": [
    "Write the whole first: 5.",
@@ -481,6 +489,6 @@
    "7 − 3 = 4"
   ],
   "answer": "7 − 3 = 4. The red part and the other part make 7.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["7 − ? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["7 − ? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["7 − 3 = ?"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M45.71 92C-0.49 71 1.61 8 45.71 8C89.81 8 91.91 71 45.71 92z", "r"], ["paint", "M137.14 92C90.94 71 93.04 8 137.14 8C181.24 8 183.34 71 137.14 92z", "r"], ["paint", "M228.57 92C182.37 71 184.47 8 228.57 8C272.67 8 274.77 71 228.57 92z", "r"]]}, {"k": "eq", "rows": ["7 − 3 = 4"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["7 − ? = ?"]}]]], "write": [[{"k": "own", "marks": [["t", 46.1, 42.6, "1", "k", 30], ["t", 136.7, 42.6, "2", "k", 30], ["t", 229, 42.6, "3", "k", 30], ["t", 319.6, 42.6, "4", "k", 30], ["t", 410.1, 42.6, "5", "k", 30], ["t", 502.4, 42.6, "6", "k", 30], ["t", 593, 42.6, "7", "k", 30]]}, {"k": "eq", "rows": ["7 − ? = ?"]}], [{"k": "own", "marks": [["paint", "M45.71 92C-0.49 71 1.61 8 45.71 8C89.81 8 91.91 71 45.71 92z", "r"], ["paint", "M137.14 92C90.94 71 93.04 8 137.14 8C181.24 8 183.34 71 137.14 92z", "r"], ["paint", "M228.57 92C182.37 71 184.47 8 228.57 8C272.67 8 274.77 71 228.57 92z", "r"]]}, {"k": "eq", "rows": ["7 − 3 = ?"]}], [{"k": "own", "marks": [["paint", "M45.71 92C-0.49 71 1.61 8 45.71 8C89.81 8 91.91 71 45.71 92z", "r"], ["paint", "M137.14 92C90.94 71 93.04 8 137.14 8C181.24 8 183.34 71 137.14 92z", "r"], ["paint", "M228.57 92C182.37 71 184.47 8 228.57 8C272.67 8 274.77 71 228.57 92z", "r"], ["t", 319.6, 42.6, "1", "k", 30], ["t", 410.1, 42.6, "2", "k", 30], ["t", 502.4, 42.6, "3", "k", 30], ["t", 593, 42.6, "4", "k", 30]]}, {"k": "eq", "rows": ["7 − 3 = ?"]}], [{"k": "own", "marks": [["paint", "M45.71 92C-0.49 71 1.61 8 45.71 8C89.81 8 91.91 71 45.71 92z", "r"], ["paint", "M137.14 92C90.94 71 93.04 8 137.14 8C181.24 8 183.34 71 137.14 92z", "r"], ["paint", "M228.57 92C182.37 71 184.47 8 228.57 8C272.67 8 274.77 71 228.57 92z", "r"]]}, {"k": "eq", "rows": ["7 − 3 = 4"]}]]}
  }
 }

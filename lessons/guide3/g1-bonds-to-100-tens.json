@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "Make each bond different.",
-   "ask": "What goes with 10 to make 100?",
+   "say": "The 3 numbers must make 10 tens.",
+   "ask": "Which 3 numbers make 10?",
    "look_for": {
-    "right": "Any 3, e.g. 10 + 90, 50 + 50, 70 + 30",
-    "mistake": "Writes a bond with ones, like 3 + 7."
+    "right": "20 + 30 + 50 = 100 · 10 + 30 + 60 = 100. 10 + 20 + 70 and 10 + 40 + 50 work too.",
+    "mistake": "Uses the same number 2 times."
    }
   },
   {

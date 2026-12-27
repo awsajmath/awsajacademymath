@@ -51,6 +51,7 @@
   "answer": "The next numbers are 39, 42 and 45."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "What is 3 more than 15?"},
   "goal": "We find: the last number. Count the cubes in 3s.",
   "steps": [
    "Each tower has 3 more cubes.",
@@ -155,6 +156,7 @@
   }
  },
  "wedo-4": {
+  "asks": {"n": 5, "2": "What is 28 + 3?"},
   "goal": "We find: the wrong number in Rami's count in 3s.",
   "steps": [
    "Start at 22. Check each jump is +3.",
@@ -174,6 +176,7 @@
   "keep": [0, {"k": "gk", "p": [["nl", 21, 38, 1, {"j": [[22, 25, "+3"], [25, 28, "+3"]], "m": {"25": "b", "28": "b"}, "l": [22, 25, 28]}], ["trk", ["22", "25", "28", "30", "34", "37"], {"now": [1, 2]}]]}, {"k": "gk", "p": [["nl", 21, 38, 1, {"j": [[22, 25, "+3"], [25, 28, "+3"], [28, 31, "+3"]], "m": {"31": "b"}, "l": [22, 25, 28, 31]}], ["trk", ["22", "25", "28", "30", "34", "37"], {"now": 3}]]}, {"k": "gk", "p": [["nl", 21, 38, 1, {"j": [[22, 25, "+3"], [25, 28, "+3"], [28, 31, "+3"], [31, 34, "+3"], [34, 37, "+3"]], "m": {"31": "b"}, "l": [22, 25, 28, 31, 34, 37]}], ["trk", ["22", "25", "28", "30", "34", "37"], {"now": [4, 5]}]]}, {"k": "gk", "p": [["nl", 21, 38, 1, {"j": [[22, 25, "+3"], [25, 28, "+3"], [28, 31, "+3"], [31, 34, "+3"], [34, 37, "+3"]], "m": {"31": "b"}, "l": [22, 25, 28, 31, 34, 37]}], ["trk", ["22", "25", "28", "30", "34", "37"], {"x": 3}], ["eq", "{r:30} is wrong. It is {b:31}.", 30]]}]
  },
  "youdo-0": {
+  "asks": {"n": 5, "3": "We are at 9. What are the next two numbers?"},
   "goal": "We find: the missing numbers. Count the counters in 3s.",
   "steps": [
    "Each plate has 3 counters.",
@@ -191,6 +194,7 @@
   "answer": "The missing numbers are 6, 9, 12 and 15."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "We are at 3. What do we say for the next towers?"},
   "goal": "We find: the missing numbers. Count the cubes in 3s.",
   "steps": [
    "Each tower is 3 more.",
@@ -276,6 +280,7 @@
   "answer": "The missing numbers are 6, 9, 15 and 18."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "We are at 6. Where do the next 3 jumps land?"},
   "goal": "We find: the numbers we say when we count in 3s from 0.",
   "steps": [
    "Start at 0. Each jump is +3.",
@@ -292,6 +297,7 @@
   "answer": "We circle 3, 6, 9, 12 and 15. (0 is right too.)"
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "We are at 12. What are the next two numbers?"},
   "goal": "We find: the missing numbers. Count the counters in 3s.",
   "steps": [
    "Each plate has 3 counters.",
@@ -325,6 +331,7 @@
   "answer": "The missing numbers are 24, 27, 30 and 33."
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Do we say 11 when we count in 3s?"},
   "goal": "We decide: count in 3s from 0. Do you say 9? Do you say 11?",
   "steps": [
    "Count in 3s: 3, 6, 9, 12.",
@@ -342,6 +349,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["nl", 0, 12, 1, {"j": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"]], "m": {"9": "b", "11": "r"}, "l": 1}], ["eq", "9: {b:Yes}       11: {b:No}", 38]]}]
  },
  "youdo-8": {
+  "asks": {"n": 3, "1": "How many jumps are there from 30 back to 24?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Count back in 3s from 30: 27, 24.",
@@ -358,6 +366,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Starts with 24 stickers. Days: ?"]}]], "write": [{"k": "eq", "rows": ["Starts with 24 stickers. Days: ?"]}, {"k": "eq", "rows": ["Starts with 24 stickers. Days: 2"]}, {"k": "eq", "rows": ["Starts with 24 stickers. Days: 2", "Starts with 18 stickers. Days: 4"]}]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Which numbers do you see in both lists?"},
   "goal": "We find: the numbers in both counts, 2s to 20 and 3s to 18.",
   "steps": [
    "Count in 2s: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20.",
@@ -373,6 +382,7 @@
   "answer": "6, 12 and 18 are in both counts."
  },
  "warm-2": {
+  "asks": {"n": 4, "3": "Which shape has only 3 sides?"},
   "goal": "We find: the shape with 3 sides.",
   "steps": [
    "Put a finger on one side. Count each side once.",
@@ -467,6 +477,7 @@
   "answer": "2 tens and 7 ones is 27."
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "How many counters are on 1 plate?"},
   "goal": "We find: how many counters are on each plate.",
   "steps": [
    "There are 4 plates.",
@@ -562,6 +573,7 @@
   "answer": "The missing numbers are 9, 12 and 15."
  },
  "youdo-14": {
+  "asks": {"n": 4, "1": "What is 3 more than 12?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Start with 12.",

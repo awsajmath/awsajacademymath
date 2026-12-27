@@ -90,7 +90,9 @@
     if ((m = own2(t.replace(/^shadow /, ''), z))) return /^shadow /.test(t) ? `<g style="filter:brightness(0) opacity(.75)">${m}</g>` : m;
     const sh = /^shadow /.test(t), k = t.replace(/^shadow /, ''), c = k.split(' ')[0], col = Object.keys(NAME).find(q => NAME[q] === c), b = col && k !== 'orange' ? k.slice(c.length + 1) : k, sz = /^(big|small) /.test(k) ? (/^small/.test(k) ? .55 : 1) : 1;
     let s;
-    if (OWN[k]) s = `<svg x="${-z / 2}" y="${-z / 2}" width="${z}" height="${z}" viewBox="0 0 100 100" overflow="visible">${OWN[k].replace(/S\//g, ST + '/')}</svg>`;
+    const sa = window.AwsajSlide && !/ button$|^button$/.test(k) && window.AwsajSlide.art(sz !== 1 || col && k !== 'orange' ? b.replace(/^(big|small) /, '') : k, col && k !== 'orange' ? HEX[col] : '');
+    if (sa) s = `<svg x="${-z * sz / 2}" y="${-z * sz / 2}" width="${z * sz}" height="${z * sz}" viewBox="0 0 100 100" overflow="visible">${sa}</svg>`;
+    else if (OWN[k]) s = `<svg x="${-z / 2}" y="${-z / 2}" width="${z}" height="${z}" viewBox="0 0 100 100" overflow="visible">${OWN[k].replace(/S\//g, ST + '/')}</svg>`;
     else if (b === 'button') s = `<circle r="${z * .42}" fill="${HEX[col] || HEX.r}" stroke="${INK}" stroke-width="4"/><circle r="${z * .3}" fill="none" stroke="${INK}" stroke-width="2" stroke-opacity=".5"/>${[[-1, -1], [1, -1], [-1, 1], [1, 1]].map(p => `<circle cx="${p[0] * z * .1}" cy="${p[1] * z * .1}" r="${z * .045}" fill="#fff" stroke="${INK}" stroke-width="2"/>`).join('')}`;
     else if (b === 'counter') s = `<circle r="${z * .44}" fill="${HEX[col] || HEX.r}" stroke="${INK}" stroke-width="4"/>`;
     else s = window.AwsajThing ? window.AwsajThing.svg(sz < 1 ? k.replace(/^small /, '') : k.replace(/^big /, ''), 0, 0, z * sz) : txt(k, z * .3);

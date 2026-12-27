@@ -92,6 +92,7 @@
   "answer": "6 × 3 = 18."
  },
  "pre-1": {
+  "asks": {"n": 6, "1": "Do we say 14 when we count in 3s?"},
   "goal": "We decide: which of 14, 6, 10, 15 are multiples of 3?",
   "steps": [
    "Count in 3s: 3, 6, 9, 12, 15.",
@@ -125,6 +126,7 @@
   "answer": "There are 4 groups of 3."
  },
  "ido-0": {
+  "asks": {"n": 5, "3": "All 6 are dealt. How many children are in 1 team?"},
   "goal": "We find: 6 children make 3 equal teams. How many in each team?",
   "steps": [
    "6 children. 3 equal teams.",
@@ -142,6 +144,7 @@
   "answer": "There are 2 children in each team."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Each ring has 3 cakes. How many rings are there?"},
   "goal": "We find: 21 cakes, 3 on each plate. How many plates?",
   "steps": [
    "21 cakes. 3 cakes go on each plate.",
@@ -158,6 +161,7 @@
   "answer": "There are 7 plates."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "How many jumps of 3 did we make to 24?"},
   "goal": "We find: 24 tarts, 3 fill a box. How many boxes?",
   "steps": [
    "24 tarts. 3 tarts fill a box.",
@@ -175,6 +179,7 @@
   "answer": "There are 8 boxes."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "None are left. How many circles of 3 are there?"},
   "goal": "We find: how many groups of 3 can be made from 18?",
   "steps": [
    "We have 18. Circle 3.",
@@ -208,6 +213,7 @@
   "answer": "Each part is 10."
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "What is 8 × 3? Is it 27?"},
   "goal": "We decide: true or false: 15 ÷ 3 = 5, 27 ÷ 3 = 8, 30 ÷ 3 = 10.",
   "steps": [
    "Check 15 ÷ 3. 5 × 3 = 15. True.",
@@ -224,6 +230,7 @@
   "answer": "15 ÷ 3 = 5 is true, 27 ÷ 3 = 8 is false, and 30 ÷ 3 = 10 is true."
  },
  "youdo-0": {
+  "asks": {"n": 5, "1": "How can we draw so each pot gets the same number?"},
   "goal": "We find: share 15 pencils into 3 pots. How many in each pot?",
   "steps": [
    "15 pencils. 3 pots.",
@@ -241,6 +248,7 @@
   "answer": "There are 5 pencils in each pot."
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "Each ring is a group. How many rings are there?"},
   "goal": "We find: how many groups of 3?",
   "steps": [
    "Each ring has 3.",
@@ -271,6 +279,7 @@
   "answer": "9 ÷ 3 = 3."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "How many jumps of 3 go from 0 to 27?"},
   "goal": "We find: 27 cakes, a box holds 3. How many boxes?",
   "steps": [
    "27 cakes. A box holds 3 cakes.",
@@ -287,6 +296,7 @@
   "answer": "There are 9 boxes."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "We counted in 3s to 24. How many jumps is that?"},
   "goal": "We find: how many groups of 3 can be made from 24?",
   "steps": [
    "We make groups of 3 from 24.",
@@ -340,6 +350,7 @@
   "answer": "No, Khadija is not right, because 15 ÷ 3 = 5."
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "How many groups of 3 are in 12?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Count in 3s: 12, 15, 18, 21, 24, 27.",
@@ -357,6 +368,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["12 ÷ 3 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["12 ÷ 3 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["12 ÷ 3 = ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["12 ÷ 3 = 4", "15 ÷ 3 = 5", "21 ÷ 3 = 7"]}]]}
  },
  "exit-0": {
+  "asks": {"n": 5, "1": "How can we deal so each bag gets the same number?"},
   "goal": "We find: Ebtisam shares 12 balloons into 3 bags. How many in each bag?",
   "steps": [
    "12 balloons. 3 bags.",

@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 4, "2": "How can we check that the 2 parts match?"},
   "goal": "We find: 1 line that splits the square into 2 equal parts.",
   "steps": [
    "Find the middle of the square.",
@@ -18,6 +19,7 @@
   "keep": [{"k": "own", "h": 260, "marks": [["dot", 39, 39, "r"]]}, {"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 10], [0, 10]], "cut": [[5, 0, 5, 10]], "t": "down"}, {"p": [[0, 0], [10, 0], [10, 10], [0, 10]], "cut": [[0, 5, 10, 5]], "t": "across"}, {"p": [[0, 0], [10, 0], [10, 10], [0, 10]], "cut": [[0, 2]], "t": "corner to corner"}]}, {"k": "own", "h": 260, "marks": [["fill", 4, 4, 35, 70, "y"], ["line", 39, 4, 39, 74, "b"], ["arrow", 22, 39, 56, 39]]}, {"k": "own", "h": 260, "marks": [["fill", 4, 4, 35, 70, "y"], ["fill", 39, 4, 35, 70, "g"], ["line", 39, 4, 39, 74, "b"], ["t", 21.5, 39, "equal", "k", 28], ["t", 56.5, 39, "equal", "k", 28]]}]
  },
  "exit-1": {
+  "asks": {"n": 3, "1": "Check the size: are the parts the same size?"},
   "goal": "We decide: are the parts equal or unequal?",
   "steps": [
    "Look at each part of the shape.",
@@ -43,6 +45,7 @@
     ["So circle equal (same size) or unequal (not the same size).", [{"k": "own", "marks": [["t", 24, 34, "1", "k", 32], ["t", 104, 34, "2", "k", 32], ["t", 204, 34, "3", "k", 32], ["line", 6, 80, 42, 80, "r"], ["line", 46, 80, 162, 80, "b"], ["line", 166, 80, 242, 80, "g"]], "crop": [0, 0, 248, 96]}, {"k": "gk", "p": [["opt", ["equal", "unequal"], {"per": 2}]]}]]]}
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "Does every group have the same number of candies?"},
   "goal": "We find: how many groups, and how many candies in each group.",
   "steps": [
    "Count the groups: 4.",
@@ -75,6 +78,7 @@
   "fill": ["4", "3"]
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Are the 2 parts the same size?"},
   "goal": "We find: 1 line that splits the circle into 2 equal parts.",
   "steps": [
    "Find the middle of the circle.",
@@ -91,6 +95,7 @@
   "answer": "1 line through the middle of the circle makes 2 equal parts."
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "Does the first part fit on the last part?"},
   "goal": "We decide: are the parts of the rectangle equal or unequal?",
   "steps": [
    "Count the parts: 3.",
@@ -143,6 +148,7 @@
   "answer": "There are 6 counters in each group."
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "Every triangle fits. Are the parts equal or unequal?"},
   "goal": "We decide: are the parts equal or unequal?",
   "steps": [
    "The parts are triangles. Count them: 4.",
@@ -173,6 +179,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 3, "1": "What do we count: the parts or the lines?"},
   "goal": "We find: how many equal parts the circle has.",
   "steps": [
    "Look at the parts. They are the same size.",
@@ -203,6 +210,7 @@
   "fill": ["2", "3"]
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "Where do we draw the line to make equal parts?"},
   "goal": "We find: 1 line that splits the rectangle into 2 equal parts.",
   "steps": [
    "Fold the rectangle in half. Match the edges.",
@@ -220,6 +228,7 @@
   "answer": "Draw 1 line down the middle, across the middle, or corner to corner."
  },
  "youdo-0": {
+  "asks": {"n": 4, "0": "Look at A. Are the parts the same size?"},
   "goal": "We find: the shapes with equal parts.",
   "steps": [
    "Look at A. Are the parts the same size? Yes.",
@@ -235,6 +244,7 @@
   "answer": "A and C are the shapes with equal parts."
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "Do we count only the blue part, or all the parts?"},
   "goal": "We find: how many equal parts the rectangle has.",
   "steps": [
    "Look at the parts. They are the same size.",
@@ -263,6 +273,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "How can we count each part only 1 time?"},
   "goal": "We find: how many equal parts the shape has.",
   "steps": [
    "Look at the parts. They are the same size.",
@@ -296,6 +307,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Do all the groups have the same number?"},
   "goal": "We find: how many groups, and how many candies in each group.",
   "steps": [
    "Count the groups: 3.",
@@ -328,6 +340,7 @@
   "fill": ["3", "2"]
  },
  "youdo-4": {
+  "asks": {"n": 4, "0": "Look at circle A. Are all the parts the same size?"},
   "goal": "We find: the shape with equal parts.",
   "steps": [
    "Look at circle A. Are all the parts the same size? No.",
@@ -343,6 +356,7 @@
   "answer": "B is the shape with equal parts."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Are they the same length?"},
   "goal": "We decide: are the 3 parts of the bread equal or unequal?",
   "steps": [
    "The bread is cut into 3 parts.",
@@ -358,6 +372,7 @@
   "answer": "The parts are unequal because they are not the same size."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Where can we draw a line to make unequal parts?"},
   "goal": "We find: a way to split the square into 2 parts that are not equal.",
   "steps": [
    "Find the middle of the square.",
@@ -395,6 +410,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "Both groups have 4. Are the groups equal?"},
   "goal": "We decide: is Ahmed right that the groups are unequal?",
   "steps": [
    "Count the first group: 4.",
@@ -442,6 +458,7 @@
   "answer": "9 + 4 = 13."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which pencil goes further?"},
   "goal": "We decide: which pencil is longer?",
   "steps": [
    "They start at the same line.",
@@ -494,6 +511,7 @@
   "fill": ["40"]
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "Do all 3 plates have the same number?"},
   "goal": "We decide: are the groups equal?",
   "steps": [
    "The first plate has 3.",
@@ -541,6 +559,7 @@
   "fill": ["4", "4"]
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Which tower has the same number as the first tower?"},
   "goal": "We find: which 2 towers are equal.",
   "steps": [
    "The first tower has 3 cubes.",
@@ -568,6 +587,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "We drew down and across. What is another way?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Draw a line down the middle.",
@@ -582,6 +602,6 @@
    "to make 2 equal parts."
   ],
   "answer": "There are 3 ways to make 2 equal parts. Across, down, or corner to corner.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["line", 102.0, 4, 102.0, 194, "r"], ["line", 225.0, 99.0, 415.0, 99.0, "r"], ["line", 443.0, 194, 633.0, 4, "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["line", 102.0, 4, 102.0, 194, "r"]]}, {"k": "own", "marks": [["line", 102.0, 4, 102.0, 194, "r"], ["line", 225.0, 99.0, 415.0, 99.0, "r"]]}, {"k": "own", "marks": [["line", 102.0, 4, 102.0, 194, "r"], ["line", 225.0, 99.0, 415.0, 99.0, "r"], ["line", 443.0, 194, 633.0, 4, "r"]]}, {"k": "own", "marks": [["line", 102.0, 4, 102.0, 194, "r"], ["line", 225.0, 99.0, 415.0, 99.0, "r"], ["line", 443.0, 194, 633.0, 4, "r"]]}]}
  }
 }

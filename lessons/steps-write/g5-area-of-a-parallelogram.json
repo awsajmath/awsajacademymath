@@ -134,6 +134,7 @@
   "fill": ["4", "4"]
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Which do we use: the slant side or the perpendicular height?"},
   "goal": "We decide: is each sentence true or false?",
   "steps": [
    "Sentence 1: 5 × 4 = 20 cm². True.",
@@ -363,6 +364,7 @@
   "fill": ["60"]
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "How many jumps of 3 make 12?"},
   "goal": "We find: the perpendicular height.",
   "steps": [
    "Area = base × height.",
@@ -454,6 +456,7 @@
   "fill": ["12"]
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How many jumps of 6 make 48?"},
   "goal": "We find: the base.",
   "steps": [
    "Area = base × height.",
@@ -544,6 +547,7 @@
   "keep": [{"k": "own"}, {"k": "own"}, {"k": "eq", "rows": ["9 × 4 = ?"]}, {"k": "eq", "rows": ["9 × 4 = 36"]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "We know 9 and 45. How do we find the other number?"},
   "goal": "We find: the perpendicular height of the parallelogram.",
   "steps": [
    "The area is 45 cm². The base is 9 cm. The dashed line is the height.",

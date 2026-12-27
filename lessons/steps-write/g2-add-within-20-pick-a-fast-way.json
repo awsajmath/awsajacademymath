@@ -28,6 +28,7 @@
   "answer": "7 tens and 4 ones is 74."
  },
  "warm-2": {
+  "asks": {"n": 3, "2": "What is 5 more than 45?"},
   "goal": "We find: the number after 45.",
   "steps": [
    "The numbers go up by 5.",
@@ -110,6 +111,7 @@
   ]
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "Which is more: 6 tens or 3 tens?"},
   "goal": "We decide: <, > or = for 63 and 36.",
   "steps": [
    "63 has 6 tens. 36 has 3 tens.",
@@ -1560,6 +1562,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Omar used 2 of the 6. How many are left?"},
   "goal": "We decide: is Omar right?",
   "steps": [
    "8 + 2 = 10. Omar used 2 of the 6.",
@@ -3284,6 +3287,7 @@
   ]
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "How many more do 9 and 8 need to make 10?"},
   "goal": "We decide: which facts are fast with make 10?",
   "steps": [
    "Look for a number close to 10.",

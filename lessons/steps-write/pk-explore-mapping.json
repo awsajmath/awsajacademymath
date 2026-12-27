@@ -25,6 +25,7 @@
   }
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which way does the heavy side go?"},
   "goal": "We find: the heavier one.",
   "steps": [
    "Look at the balance.",
@@ -275,6 +276,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "Where does the line stop?"},
   "goal": "We find: the way from the school to the garden.",
   "steps": [
    "Look at the map.",
@@ -378,6 +380,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Where can we go next?"},
   "goal": "We find: one that works.",
   "steps": [
    "Put your finger on the school.",
@@ -393,7 +396,7 @@
    "then the soccer field."
   ],
   "answer": "I go to the playground, then the soccer field. The garden and the parking lot also work.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["dot", 246.0, 253.84615384615387, "r"], ["line", 246.0, 253.84615384615387, 396.7692307692308, 253.84615384615387, "r"], ["arrow", 396.7692307692308, 253.84615384615387, 396.7692307692308, 361.53846153846155, "r"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["ring", 208.6, 191.7, 81.7, 85.2]]}, {"k": "own", "marks": [["dot", 246.0, 253.84615384615387, "r"], ["line", 246.0, 253.84615384615387, 396.7692307692308, 253.84615384615387, "r"]]}, {"k": "own", "marks": [["dot", 246.0, 253.84615384615387, "r"], ["line", 246.0, 253.84615384615387, 396.7692307692308, 253.84615384615387, "r"], ["arrow", 396.7692307692308, 253.84615384615387, 396.7692307692308, 361.53846153846155, "r"]]}, {"k": "own", "marks": [["dot", 246.0, 253.84615384615387, "r"], ["line", 246.0, 253.84615384615387, 396.7692307692308, 253.84615384615387, "r"], ["arrow", 396.7692307692308, 253.84615384615387, 396.7692307692308, 361.53846153846155, "r"]]}]}
  },
  "exit-0": {
   "goal": "We find: 1 thing on the map and where the road is.",
@@ -423,6 +426,7 @@
   "note": "Any place on the map is a right answer for part 1."
  },
  "youdo-4": {
+  "asks": {"n": 3, "1": "What does the school building have?"},
   "goal": "We find: the school on the map.",
   "steps": [
    "Look at the map.",
@@ -525,6 +529,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "What is next to the shop?"},
   "goal": "We find: one that works.",
   "steps": [
    "Find an empty place on the map.",
@@ -539,6 +544,6 @@
    "The shop is next to the garden."
   ],
   "answer": "The shop is next to the garden. Any empty place works. The words must match.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M516.36 33.6h77.28v57.04h-77.28z", "y"], ["paint", "M510.84 17.04h14.72v18.4h-14.72z", "r"], ["paint", "M525.56 17.04h14.72v18.4h-14.72z", "o"], ["paint", "M540.28 17.04h14.72v18.4h-14.72z", "r"], ["paint", "M555 17.04h14.72v18.4h-14.72z", "o"], ["paint", "M569.72 17.04h14.72v18.4h-14.72z", "r"], ["paint", "M584.44 17.04h14.72v18.4h-14.72z", "o"], ["paint", "M525.56 48.32h25.76v22.08h-25.76z", "b"], ["paint", "M562.36 48.32h20.24v42.32h-20.24z", "o"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["ring", 475.8, 1.8, 159.8, 103]]}, {"k": "own", "marks": [["paint", "M516.36 33.6h77.28v57.04h-77.28z", "y"], ["paint", "M510.84 17.04h14.72v18.4h-14.72z", "r"], ["paint", "M525.56 17.04h14.72v18.4h-14.72z", "o"], ["paint", "M540.28 17.04h14.72v18.4h-14.72z", "r"], ["paint", "M555 17.04h14.72v18.4h-14.72z", "o"], ["paint", "M569.72 17.04h14.72v18.4h-14.72z", "r"], ["paint", "M584.44 17.04h14.72v18.4h-14.72z", "o"], ["paint", "M525.56 48.32h25.76v22.08h-25.76z", "b"], ["paint", "M562.36 48.32h20.24v42.32h-20.24z", "o"]]}, {"k": "own", "marks": [["paint", "M516.36 33.6h77.28v57.04h-77.28z", "y"], ["paint", "M510.84 17.04h14.72v18.4h-14.72z", "r"], ["paint", "M525.56 17.04h14.72v18.4h-14.72z", "o"], ["paint", "M540.28 17.04h14.72v18.4h-14.72z", "r"], ["paint", "M555 17.04h14.72v18.4h-14.72z", "o"], ["paint", "M569.72 17.04h14.72v18.4h-14.72z", "r"], ["paint", "M584.44 17.04h14.72v18.4h-14.72z", "o"], ["paint", "M525.56 48.32h25.76v22.08h-25.76z", "b"], ["paint", "M562.36 48.32h20.24v42.32h-20.24z", "o"], ["ring", 369.3, 10.7, 92.3, 88.8]]}, {"k": "own", "marks": [["paint", "M516.36 33.6h77.28v57.04h-77.28z", "y"], ["paint", "M510.84 17.04h14.72v18.4h-14.72z", "r"], ["paint", "M525.56 17.04h14.72v18.4h-14.72z", "o"], ["paint", "M540.28 17.04h14.72v18.4h-14.72z", "r"], ["paint", "M555 17.04h14.72v18.4h-14.72z", "o"], ["paint", "M569.72 17.04h14.72v18.4h-14.72z", "r"], ["paint", "M584.44 17.04h14.72v18.4h-14.72z", "o"], ["paint", "M525.56 48.32h25.76v22.08h-25.76z", "b"], ["paint", "M562.36 48.32h20.24v42.32h-20.24z", "o"]]}]}
  }
 }

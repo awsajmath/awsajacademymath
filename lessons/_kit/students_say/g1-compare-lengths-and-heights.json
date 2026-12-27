@@ -1,7 +1,7 @@
 {
  "slug": "g1-compare-lengths-and-heights",
  "scripts": {
-  "61b9cb4e2c": "7 needs 3 / to *make 10*. / 6 is 3 and 3. | 7 + 3 = 10. / 10 + 3 = [13].",
+  "61b9cb4e2c": "7 needs 3 / to *make 10*. / 6 is 3 and 3. | 7 + 3 = 10. / 10 + 3 = [13]. / 6 + 7 = [13].",
   "90dedcb668": "I start at *0*. / I read the end. | The pencil is [6 cm].",
   "33def68042": "I compare / the *tens* first. | 4 tens is [greater] / than 1 ten. / 41 [>] 19.",
   "59d76a9e9f": "*Take away* / makes it less. | 9 − 4 = [5].",

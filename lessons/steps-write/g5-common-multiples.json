@@ -15,6 +15,7 @@
   "answer": "Yes, 24 is a multiple of 6. 6 × 4 = 24."
  },
  "ido-0": {
+  "asks": {"n": 5, "4": "Which numbers are shaded and ringed?"},
   "goal": "We find: the common multiples of 5 and 6 on the hundred square.",
   "steps": [
    "The multiples of 5 are shaded: 5, 10, 15, 20, 25, 30 ...",
@@ -47,6 +48,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 5, "4": "Which numbers are in both lists? Which is first?"},
   "goal": "We find: the common multiples of 4 and 6, and the first one.",
   "steps": [
    "Count in 4s: 4, 8, 12, 16, 20, 24.",
@@ -174,6 +176,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 5, "2": "Which numbers besides 24 are in both lists?"},
   "goal": "We decide: who is right, Jassim or Reem?",
   "steps": [
    "Count in 6s: 6, 12, 18, 24, 30, 36.",
@@ -207,6 +210,7 @@
   "answer": "The first common multiple of 6 and 8 is 24."
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "Which numbers are in both rows?"},
   "goal": "We find: the common multiples of 2 and 3 from the two rows.",
   "steps": [
    "The 2 row: 2, 4, 6, 8, 10, 12, 14, 16.",
@@ -238,6 +242,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "4 times what number is 36?"},
   "goal": "We decide: is 36 a common multiple of 4 and 9?",
   "steps": [
    "A common multiple is in both times tables.",
@@ -286,6 +291,7 @@
   "makePics": [-1, {"k": "bar", "rows": [{"lab": "12s", "parts": [[12, "12", "r"], [12, "12", "r"]]}, {"lab": "3s", "parts": [[3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"]]}]}, {"k": "bar", "rows": [{"lab": "12s", "parts": [[12, "12", "r"], [12, "12", "r"], [12, "12", "r"], [12, "12", "r"], [12, "12", "r"]]}, {"lab": "3s", "parts": [[3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"], [3, "3", "b"]]}]}]
  },
  "youdo-6": {
+  "asks": {"n": 5, "4": "Which common multiples are between 50 and 100?"},
   "goal": "We find: how tall the towers of 3 cm and 8 cm blocks could be.",
   "steps": [
    "The same height is a common multiple of 3 and 8.",
@@ -326,6 +332,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "Which multiples of 8 are also multiples of 4?"},
   "goal": "We find: the first 3 common multiples of 4 and 8.",
   "steps": [
    "Write the multiples of 8 in a row: 8, 16, 24.",
@@ -441,6 +448,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "Can an odd number be in the 6s?"},
   "goal": "We decide: which numbers are common multiples of 6 and 9?",
   "steps": [
    "A common multiple is in the 6s and the 9s.",
@@ -476,6 +484,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Which number is in the 3s and the 8s?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Count by 3: 3, 6, 9, 12, 15, 18, 21, 24.",
@@ -579,6 +588,7 @@
   }
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Which is more: 60 hundredths or 45 hundredths?"},
   "goal": "We find: the larger decimal, 0.6 or 0.45.",
   "steps": [
    "0.6 is 6 tenths. That is 60 hundredths.",

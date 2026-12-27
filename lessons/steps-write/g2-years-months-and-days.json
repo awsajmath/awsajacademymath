@@ -1,5 +1,6 @@
 {
  "youdo-0": {
+  "asks": {"n": 3, "1": "Count from January to December. How many months?"},
   "goal": "We find: the months in 1 year.",
   "steps": [
    "Say the months, January to December.",
@@ -107,6 +108,7 @@
   "answer": "4 × 7 = 28 days."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "The short hand is between 2 numbers. Which one is the hour?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40.",
@@ -159,6 +161,7 @@
   "keep": [0, 1, 2, 3, {"k": "gk", "p": [["bar", [["4 weeks", [[28, "28 days", "r"]]], ["March", [[28, "28 days", "b"], [3, "3", "y"]]]], {}], ["eq", "28 days is {b:not} 31 days.", 32], ["opt", ["Yes", "No"], {}]]}]
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Does “after” mean the next day or the day before?"},
   "goal": "We find: which day comes after Monday?",
   "steps": [
    "Say the days in order: Sunday, Monday.",
@@ -175,6 +178,7 @@
   "fill": ["Tuesday"]
  },
  "pre-1": {
+  "asks": {"n": 4, "1": "January is first. Which month of the old year comes before it?"},
   "goal": "We find: which month comes before January?",
   "steps": [
    "January is the first month of a new year.",
@@ -226,6 +230,7 @@
   "keep": [0, 1, -1, {"k": "gk", "p": [["bar", [["leap year", [[80, "365 days", "r"], [14, "1 more", "g"]]]], {"top": "366 days"}], ["eq", "{r:365} + {g:1} = {b:366}", 38], ["opt", [["True", "now"], ["False", "dim"]]]]}]
  },
  "youdo-1": {
+  "asks": {"n": 3, "2": "April, May, June. Which month is next?"},
   "goal": "We find: which month comes after June?",
   "steps": [
    "Say the months in order: April, May, June.",
@@ -242,6 +247,7 @@
   "fill": ["July"]
  },
  "youdo-3": {
+  "asks": {"n": 5, "1": "April has 30 days. How many days does May have?"},
   "goal": "We find: which months have 30 days?",
   "steps": [
    "April has 30 days.",
@@ -382,6 +388,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "We found 15. Where do we look for the day name?"},
   "goal": "We find: the day for June 15.",
   "steps": [
    "Find 15 on the calendar.",
@@ -415,6 +422,7 @@
   "fill": ["Tue"]
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "How is a leap year different from other years?"},
   "goal": "We find: the days in a year and in a leap year.",
   "steps": [
    "A year has 12 months.",
@@ -467,6 +475,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? weeks = ? days"]}]], "write": [{"k": "eq", "rows": ["? weeks = ? days"]}, {"k": "eq", "rows": ["5 weeks = 35 days"]}, {"k": "eq", "rows": ["5 weeks = 35 days"]}, {"k": "eq", "rows": ["5 weeks = 35 days", "6 weeks = 42 days", "8 weeks = 56 days"]}]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "July has 31 days. Does the next month have 31 too?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Circle the months with 31 days.",

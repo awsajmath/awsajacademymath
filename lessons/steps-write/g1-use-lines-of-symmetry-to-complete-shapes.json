@@ -48,6 +48,7 @@
   "answer": "50 − 20 = 30."
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Count each side once. How many sides are there?"},
   "goal": "We find: how many sides the shape has.",
   "steps": [
    "Put a finger on one side. Mark the start.",
@@ -63,6 +64,7 @@
   "answer": "The shape has 6 sides."
  },
  "exit-0": {
+  "asks": {"n": 5, "2": "How do we find the place for the new vertex?"},
   "goal": "We find: the other half of the house shape.",
   "steps": [
    "Find each vertex of the half. A vertex on the line stays.",
@@ -100,6 +102,7 @@
   "keep": [{"k": "own", "marks": [["line", 73, 10, 73, 86, "m"], ["line", 10, 48, 136, 48, "m"], ["line", 18, 77, 103, 18, "m"]]}, {"k": "own", "marks": [["line", 259, 10, 259, 82, "m"], ["line", 196, 45.5, 322, 45.5, "m"], ["line", 204, 73, 314, 18, "m"]]}, {"k": "own", "marks": [["line", 10, 48, 136, 48, "m"], ["x", 62, 38, 22, 20], ["t", 166, 48, "?", "k", 24]]}, {"k": "own", "marks": [["line", 73, 10, 73, 86, "r"], ["line", 259, 10, 259, 82, "r"]]}]
  },
  "ido-0": {
+  "asks": {"n": 5, "2": "Where does the new vertex go on the other side?"},
   "goal": "We find: the other half of the rectangle.",
   "steps": [
    "Find each vertex of the half. A vertex on the line stays.",
@@ -118,6 +121,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
+  "asks": {"n": 5, "1": "The vertex is 3 squares from the line. Where is its match?"},
   "goal": "We find: the other half of the triangle, and a line of symmetry.",
   "steps": [
    "Count the squares from the bottom left vertex to the line: 3.",
@@ -168,6 +172,7 @@
   "keep": [{"k": "own", "marks": [["path", "M96.0,2.0 L96.0,134.0", "b"]], "crop": [-4.0, -4.0, 200.0, 144.0]}, {"k": "own", "marks": [["path", "M98.0,64.0 Q110.0,51.7 122.0,64.0 M120.9,59.1 L122.0,64.0 L117.1,62.8", "o"], ["t", 110.0, 78.1, "1", "k", 26], ["path", "M126.0,64.0 Q138.0,51.7 150.0,64.0 M148.9,59.1 L150.0,64.0 L145.1,62.8", "o"], ["t", 138.0, 78.1, "2", "k", 26], ["path", "M154.0,64.0 Q166.0,51.7 178.0,64.0 M176.9,59.1 L178.0,64.0 L173.1,62.8", "o"], ["t", 166.0, 78.1, "3", "k", 26]], "crop": [-4.0, -4.0, 200.0, 144.0]}, {"k": "own", "marks": [["path", "M98.0,64.0 Q110.0,51.7 122.0,64.0 M120.9,59.1 L122.0,64.0 L117.1,62.8", "o"], ["t", 110.0, 78.1, "1", "k", 26], ["path", "M126.0,64.0 Q138.0,51.7 150.0,64.0 M148.9,59.1 L150.0,64.0 L145.1,62.8", "o"], ["t", 138.0, 78.1, "2", "k", 26], ["path", "M154.0,64.0 Q166.0,51.7 178.0,64.0 M176.9,59.1 L178.0,64.0 L173.1,62.8", "o"], ["t", 166.0, 78.1, "3", "k", 26], ["t", 96.0, 149.1, "3 squares", "b", 30]], "crop": [-4.0, -4.0, 200.0, 162.2]}]
  },
  "wedo-0": {
+  "asks": {"n": 5, "2": "How many squares do we count on the other side?"},
   "goal": "We find: the other half of the shape.",
   "steps": [
    "Find each vertex of the half. A vertex on the line stays.",
@@ -203,6 +208,7 @@
   "answer": "A vertical line down the middle of each shape."
  },
  "youdo-0": {
+  "asks": {"n": 5, "2": "How far from the line is the new vertex?"},
   "goal": "We find: the other half of the rectangle.",
   "steps": [
    "Find each vertex of the half. A vertex on the line stays.",
@@ -221,6 +227,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
+  "asks": {"n": 5, "2": "Where do we mark the new vertex?"},
   "goal": "We find: the other half of the triangle.",
   "steps": [
    "The top vertex is on the line. It stays.",
@@ -239,6 +246,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-2": {
+  "asks": {"n": 5, "2": "Does the bottom left vertex have the same count?"},
   "goal": "We find: the other half of the shape.",
   "steps": [
    "Count the squares from the top left vertex across to the line.",
@@ -274,6 +282,7 @@
   "answer": "A vertical line down the middle of each shape."
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "We counted to the line. Where does the new vertex go?"},
   "goal": "We find: the other half of the shape.",
   "steps": [
    "Find every vertex of the half. Find the inside corners too.",
@@ -292,6 +301,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "A vertex is 2 squares left. Where is its match?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw half a house left of the line.",
@@ -306,9 +316,10 @@
    "Join the vertices and both sides match."
   ],
   "answer": "Join the vertices and both sides match. Count from the line to each vertex on both sides.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M320 70L204 186L204 302L320 302", "b"], ["path", "M320 70L436 186L436 302L320 302", "g"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["path", "M320 70L204 186L204 302L320 302", "b"]]}, {"k": "own", "marks": [["path", "M320 70L204 186L204 302L320 302", "b"], ["dot", 205, 186.4, "r"]]}, {"k": "own", "marks": [["path", "M320 70L204 186L204 302L320 302", "b"], ["dot", 205, 186.4, "r"], ["dot", 437.6, 186.4, "r"]]}, {"k": "own", "marks": [["path", "M320 70L204 186L204 302L320 302", "b"], ["path", "M320 70L436 186L436 302L320 302", "g"]]}]}
  },
  "youdo-7": {
+  "asks": {"n": 5, "3": "The halves match. How far from the line is the other dot?"},
   "goal": "We decide: is the sentence true or false?",
   "steps": [
    "The dot is 2 squares from the line.",
@@ -326,6 +337,7 @@
   "keep": [{"k": "gk", "p": [["opt", ["True", "False"]]]}, 0, 1, 2, {"k": "gk", "p": [["grid", 8, 4, {"m": 4, "p": [], "d": [[2, 2], [6, 2]], "a": [[4, 2, 2, 2], [4, 2, 6, 2]]}], ["opt", [["True", "now"], "False"]]]}]
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Does the line go straight up and down?"},
   "goal": "We decide: is the line vertical?",
   "steps": [
    "Vertical means straight up and down, like a door edge.",
@@ -349,6 +361,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Do the halves match?"},
   "goal": "We decide: is Ebtisam right?",
   "steps": [
    "Fold the left half over the line.",
@@ -380,6 +393,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 6, "3": "Fold the parallelogram. Do the halves match?"},
   "goal": "We decide: which shapes have a line of symmetry?",
   "steps": [
    "A, the triangle: the halves do not match.",
@@ -417,6 +431,7 @@
   "box": [null, "✓", "✓", null, "✓"]
  },
  "youdo-4": {
+  "asks": {"n": 6, "1": "Fold the parallelogram. Do the halves match?"},
   "goal": "We decide: which shapes have a line of symmetry?",
   "steps": [
    "A, the square: the halves match.",
@@ -454,6 +469,7 @@
   "box": ["✓", null, "✓", null, "✓"]
  },
  "youdo-8": {
+  "asks": {"n": 5, "3": "Which fold fits every shape?"},
   "goal": "We find: a line of symmetry on each shape.",
   "steps": [
    "Pentagon: fold it straight across. The halves do not fit.",
@@ -473,20 +489,21 @@
   "pic": {"fp": "1musfs2", "first": true, "make": [["Trace each shape. Cut it out.", {"k": "own", "crop": [0, 0, 476, 176]}], ["Fold each shape top over bottom. Do the halves fit?", {"k": "own", "crop": [0, 0, 476, 176], "marks": [["line", 18, 70, 128, 70, "r"], ["line", 204, 56, 271.7, 56, "r"], ["line", 348, 73, 458, 73, "r"]]}], ["Open it. Now fold left over right. Do the halves fit?", {"k": "own", "crop": [0, 0, 476, 176], "marks": [["path", "M39 80Q73 36 107 80 M95 74L107 80L107 66", "o"], ["path", "M369 80Q403 36 437 80 M425 74L437 80L437 66", "o"], ["path", "M216 66Q238 34 260 66 M249 60L260 66L261 53", "o"]]}]], "see": [["Look at each shape. Where can it fold in half?", {"k": "own", "crop": [0, 0, 476, 176]}], ["Try a fold straight across. Do the top and bottom match?", {"k": "own", "crop": [0, 0, 476, 176], "marks": [["line", 18, 70, 128, 70, "r"], ["line", 204, 56, 271.7, 56, "r"], ["line", 348, 73, 458, 73, "r"]]}], ["The pentagon and the kite do not match this way.", {"k": "own", "crop": [0, 0, 476, 176], "marks": [["line", 18, 70, 128, 70, "r"], ["line", 204, 56, 271.7, 56, "r"], ["t", 73, 160, "does not fit", "r", 24], ["t", 238, 160, "does not fit", "r", 24]]}], ["Try left over right. Do the 2 sides match?", {"k": "own", "crop": [0, 0, 476, 176], "marks": [["path", "M39 80Q73 36 107 80 M95 74L107 80L107 66", "o"], ["path", "M369 80Q403 36 437 80 M425 74L437 80L437 66", "o"], ["path", "M216 66Q238 34 260 66 M249 60L260 66L261 53", "o"]]}], ["So draw a line on each shape where the 2 sides match.", {"k": "own", "crop": [0, 0, 476, 176], "marks": [["t", 73, 75, "?", "r", 30], ["t", 238, 75, "?", "r", 30], ["t", 403, 75, "?", "r", 30]]}]], "write": [{"k": "own", "crop": [0, 0, 476, 176], "marks": [["line", 18, 70, 128, 70, "r"], ["t", 73, 160, "does not fit", "r", 24]]}, {"k": "own", "crop": [0, 0, 476, 176], "marks": [["line", 18, 70, 128, 70, "r"], ["t", 73, 160, "does not fit", "r", 24], ["line", 204, 56, 271.7, 56, "r"], ["t", 238, 160, "does not fit", "r", 24]]}, {"k": "own", "crop": [0, 0, 476, 176], "marks": [["line", 18, 70, 128, 70, "r"], ["t", 73, 160, "does not fit", "r", 24], ["line", 204, 56, 271.7, 56, "r"], ["t", 238, 160, "does not fit", "r", 24], ["line", 348, 73, 458, 73, "r"], ["t", 403, 160, "fits", "g", 24]]}, {"k": "own", "crop": [0, 0, 476, 176], "marks": [["path", "M39 80Q73 36 107 80 M95 74L107 80L107 66", "o"], ["path", "M369 80Q403 36 437 80 M425 74L437 80L437 66", "o"], ["path", "M216 66Q238 34 260 66 M249 60L260 66L261 53", "o"], ["t", 73, 160, "fits", "g", 24], ["t", 238, 160, "fits", "g", 24], ["t", 403, 160, "fits", "g", 24]]}, {"k": "own", "crop": [0, 0, 476, 176], "marks": [["line", 73, 6, 73, 136, "b"], ["line", 237.8, 6, 237.8, 140, "b"], ["line", 403, 6, 403, 140, "b"]]}]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "0": "How far does the top side go on each side?"},
   "goal": "We find: one that works.",
   "steps": [
-   "Draw a rectangle that is 4 squares wide.",
-   "Draw a line down the middle: 2 squares on each side.",
-   "Draw a trapezoid with 2 matching sides.",
-   "So draw its line down the middle too."
+   "Look at the top side. It goes 2 squares out on each side.",
+   "Go down 3 squares from each end.",
+   "Join the 2 ends at the bottom.",
+   "So the rectangle has 4 sides, and both sides match."
   ],
-  "why": "A line of symmetry makes 2 sides that match.",
+  "why": "Each corner has a partner the same distance from the line.",
   "say": [
-   "Draw the line first.",
-   "Then draw 2 matching sides.",
-   "Draw its line down the middle too."
+   "Both sides of the line must match.",
+   "The rectangle has 4 sides,",
+   "and both sides match."
   ],
-  "answer": "Draw its line down the middle too. Check: fold on the line. Both sides match.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M58 62L258 62L258 212L58 212z", "b"], ["path", "M432 62L532 62L582 212L382 212z", "b"], ["line", 158, 32.0, 158, 241.99999999999997, "r"], ["line", 482, 32.0, 482, 241.99999999999997, "r"]]}]}
+  "answer": "The rectangle has 4 sides, and both sides match. Check: fold on the red line. Both sides match.",
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M58 64L58 214L258 214L258 64", "b"], ["path", "M432 64L532 64L582 214L382 214z", "b"]]}]}
  }
 }

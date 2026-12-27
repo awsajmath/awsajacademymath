@@ -246,20 +246,20 @@
   },
   {
    "n": 28,
-   "say": "Only the ones digit matters.",
-   "ask": "Which digits are even?",
-   "look_for": {
-    "right": "0, 2, 4, 6 and 8.",
-    "mistake": "Forgets 0, or thinks 35 makes it odd."
-   }
-  },
-  {
-   "n": 29,
    "say": "Look at the ones digit of 354.",
    "ask": "Is 354 a multiple of 2?",
    "look_for": {
     "right": "Yes. The ones digit is 4, so it is even",
     "mistake": "Says no: looks at the 3 or 5, not the ones digit."
+   }
+  },
+  {
+   "n": 29,
+   "say": "Only the ones digit matters.",
+   "ask": "Which digits are even?",
+   "look_for": {
+    "right": "0, 2, 4, 6 and 8.",
+    "mistake": "Forgets 0, or thinks 35 makes it odd."
    }
   }
  ]

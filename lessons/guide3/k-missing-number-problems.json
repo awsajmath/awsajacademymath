@@ -21,6 +21,6 @@
   {"n": 19, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 2 · 2: 2 · 3: 6 · 4: 7 · 5: 8 − 3 = 5 · 6 − 1 = 5. 7 − 2, 9 − 4 and 10 − 5 also work.", "mistake": "Writes 8 for 1: adds 3 + 5."}},
   {"n": 20, "say": "Show me what you learned today.", "ask": "What is the missing number?", "look_for": {"right": "7. 2 + 7 = 9", "mistake": "Writes 11: adds 2 + 9."}},
   {"n": 21, "say": "Let's find Dana's number.", "ask": "What is the number?", "look_for": {"right": "3. 3 + 4 = 7", "mistake": "Writes 11: adds 4 + 7."}},
-  {"n": 22, "say": "Write it. Cover the 3. A friend finds it.", "ask": "Is your number sentence true?", "look_for": {"right": "3 + 5 = 8 · 7 − 3 = 4. A friend finds the 3. Any true sentence with 3 works.", "mistake": "Uses 3, but the number sentence is not true."}},
+  {"n": 22, "say": "Start at 3. Count on.", "ask": "How many could be in the box?", "look_for": {"right": "3 + 2 = 5 · 3 + 4 = 7. Any number in the box works. Count on from 3.", "mistake": "Writes only the balls in the box as the total."}},
   {"n": 23, "say": "Let's find how many birds flew away.", "ask": "What goes in the box?", "look_for": {"right": "2. 9 − 2 = 7", "mistake": "Writes 16: adds 9 + 7."}}
  ]}

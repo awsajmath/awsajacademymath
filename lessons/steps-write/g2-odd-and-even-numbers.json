@@ -15,6 +15,7 @@
   "answer": "The next number is 8."
  },
  "warm-2": {
+  "asks": {"n": 6, "0": "What is a vertex? How many times do we count each one?"},
   "goal": "We find: how many vertices a quadrilateral has.",
   "steps": [
    "A vertex is a corner, where 2 sides meet.",
@@ -98,6 +99,7 @@
   "keep": [{"k": "gk", "p": [["col", ["cu", [[8, "b"]], {"per": 11}], ["cu", [[7, "b"]], {"per": 11}]]]}, {"k": "gk", "p": [["grp", 7, 2, {"k": "ring", "c": ["b"]}], ["cu", [[1, "r"]]]]}, {"k": "gk", "p": [["grp", 7, 2, {"k": "ring", "c": ["b"], "lab": ["1", "2", "3", "4", "5", "6", "7"]}], ["cu", [[1, "r"]]]]}, {"k": "gk", "p": [["grp", 7, 2, {"k": "ring", "c": ["b"]}], ["cu", [[1, "r"]]]]}, {"k": "gk", "p": [["grp", 7, 2, {"k": "ring", "c": ["b"]}], ["cu", [[1, "r"]], {"lab": "1 left over"}]]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "Each part has the same number. What is the doubles fact?"},
   "goal": "We find: 18 as a doubles fact.",
   "steps": [
    "Draw a box with 2 equal parts.",
@@ -114,6 +116,7 @@
   "answer": "18 = 9 + 9."
  },
  "ido-0": {
+  "asks": {"n": 5, "3": "How many dots have no partner?"},
   "goal": "We decide: is 9 odd or even.",
   "steps": [
    "Draw 9 dots in pairs: 2 in each column.",
@@ -132,6 +135,7 @@
   "answer": "4 pairs. 1 left over. 9 is odd."
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "Look at the pairs. Is any dot left over?"},
   "goal": "We decide: is 12 odd or even? Then we find a doubles fact.",
   "steps": [
    "Draw 12 dots in pairs: 2 in each column.",
@@ -150,6 +154,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["grp", 6, 2, {"k": "ring"}], ["t", "0 dots left over", "k", 26]]}, 3, {"k": "gk", "p": [["cu", [[6, "r"], [6, "b"]], {"per": 6}], ["opt", [["odd", "dim"], ["even", "now"]], {"z": 32}], ["eq", "12 = {r:6} + {b:6}", 38]]}]
  },
  "wedo-0": {
+  "asks": {"n": 5, "4": "1 dot is left over. Is 11 odd or even?"},
   "goal": "We decide: is 11 odd or even.",
   "steps": [
    "Draw 11 dots in pairs: 2 in each column.",
@@ -169,6 +174,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["row", ["grp", 5, 2, {"k": "ring"}], ["cu", [[1, "b"]], {}]], ["t", "1 dot left over", "k", 26]]}, {"k": "gk", "p": [["row", ["grp", 5, 2, {"k": "ring"}], ["cu", [[1, "b"]], {}]], ["t", "5 pairs, 1 left over", "k", 28], ["opt", [["odd", "now"], ["even", "dim"]], {"z": 32}]]}]
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "Share 14 into 2 equal parts. How many are in each part?"},
   "goal": "We find: 14 as a doubles fact.",
   "steps": [
    "Draw a box with 2 equal parts.",
@@ -186,6 +192,7 @@
   "keep": [0, {"k": "gk", "p": [["grp", 2, 7, {"k": "box", "c": ["r", "b"]}]]}, 2, {"k": "gk", "p": [["grp", 2, 7, {"k": "box", "c": ["r", "b"], "lab": ["7", "7"]}], ["eq", "14 = {r:7} + {b:7}", 40]]}]
  },
  "youdo-0": {
+  "asks": {"n": 5, "3": "How many dots have no partner?"},
   "goal": "We decide: is 7 odd or even.",
   "steps": [
    "Draw 7 dots in pairs: 2 in each column.",
@@ -205,6 +212,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["row", ["grp", 3, 2, {"k": "ring"}], ["cu", [[1, "b"]], {}]], ["t", "1 dot left over", "k", 26]]}, {"k": "gk", "p": [["row", ["grp", 3, 2, {"k": "ring"}], ["cu", [[1, "b"]], {}]], ["t", "3 pairs, 1 left over", "k", 28], ["opt", [["odd", "now"], ["even", "dim"]], {"z": 32}]]}]
  },
  "youdo-1": {
+  "asks": {"n": 5, "4": "No dot is left over. Is 8 odd or even?"},
   "goal": "We decide: is 8 odd or even? Then we find a doubles fact.",
   "steps": [
    "Draw 8 dots in pairs: 2 in each column.",
@@ -223,6 +231,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["grp", 4, 2, {"k": "ring"}], ["t", "0 dots left over", "k", 26]]}, 3, {"k": "gk", "p": [["cu", [[4, "r"], [4, "b"]], {"per": 4}], ["opt", [["odd", "dim"], ["even", "now"]], {"z": 32}], ["eq", "8 = {r:4} + {b:4}", 38]]}]
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "How many dots are in the top row and the bottom row?"},
   "goal": "We decide: is 16 odd or even? Then we find a doubles fact.",
   "steps": [
    "Draw 16 dots in pairs: 2 in each column.",
@@ -241,6 +250,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["grp", 8, 2, {"k": "ring"}], ["t", "0 dots left over", "k", 26]]}, 3, {"k": "gk", "p": [["cu", [[8, "r"], [8, "b"]], {"per": 8}], ["opt", [["odd", "dim"], ["even", "now"]], {"z": 32}], ["eq", "16 = {r:8} + {b:8}", 38]]}]
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "Look at the ones digits. Are 20, 17 and 8 odd or even?"},
   "goal": "We find: the even numbers.",
   "steps": [
    "Look at the ones digit of each number. The tens are always in pairs.",
@@ -260,6 +270,7 @@
   "seePics": [-1, {"k": "gk", "p": [["tbl", [["", "ones digit"], ["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]]]]}, {"k": "gk", "p": [["tbl", [["", "ones digit"], ["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]], {"hl": [[1, 0], [1, 1]]}], ["opt", ["3", "12", "15", "20", "17", "8", "19", "14"], {"z": 26}]]}]
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "Make pairs with 9 dots. Is any dot left over?"},
   "goal": "We decide: is each number odd or even?",
   "steps": [
    "Draw 4 dots in pairs. Loop each pair. No dot is left over: even.",
@@ -278,6 +289,7 @@
   "seePics": [-1, -1, -1, {"k": "gk", "p": [["col", ["row", ["t", "4", "k", 30], ["grp", 2, 2, {"k": "ring"}], ["t", "0 left over", "k", 24]], ["row", ["t", "9", "k", 30], ["row", ["grp", 4, 2, {"k": "ring"}], ["cu", [[1, "b"]], {}]], ["t", "1 left over", "k", 24]], ["row", ["t", "6", "k", 30], ["grp", 3, 2, {"k": "ring"}], ["t", "0 left over", "k", 24]]]]}, {"k": "gk", "p": [["col", ["row", ["t", "4", "k", 34], ["opt", [["odd", ""], ["even", ""]], {"z": 28}]], ["row", ["t", "9", "k", 34], ["opt", [["odd", ""], ["even", ""]], {"z": 28}]], ["row", ["t", "6", "k", 34], ["opt", [["odd", ""], ["even", ""]], {"z": 28}]]]]}]
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Share 20 dots into 2 equal parts. How many in each?"},
   "goal": "We find: a doubles fact for 4, 6 and 20.",
   "steps": [
    "4: draw 4 dots in a box with 2 equal parts, 1 in each part in turn. 2 in each part.",
@@ -295,6 +307,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["col", ["row", ["grp", 2, 2, {"k": "box", "c": ["r", "b"]}], ["eq", "4 = {b:2} + {b:2}", 36]], ["row", ["grp", 2, 3, {"k": "box", "c": ["r", "b"]}], ["eq", "6 = {b:3} + {b:3}", 36]], ["row", ["grp", 2, 10, {"k": "box", "c": ["r", "b"]}], ["eq", "20 = {b:10} + {b:10}", 36]]]]}]
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "How can we draw this story with dots?"},
   "goal": "We find: how many children are in each line.",
   "steps": [
    "Read the story two times.",
@@ -327,6 +340,7 @@
   "answer": "60 + 40 = 100."
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Can 16 make 2 equal parts? What are they?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Pick 16.",
@@ -343,6 +357,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = ? + ?"]}]], "write": [{"k": "eq", "rows": ["? = ? + ?"]}, {"k": "eq", "rows": ["? = ? + ?"]}, {"k": "eq", "rows": ["? = ? + ?"]}, {"k": "eq", "rows": ["14 = 7 + 7", "16 = 8 + 8", "20 = 10 + 10"]}]}
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "Match the counters in pairs. Is any counter left over?"},
   "goal": "We decide: are the 2 groups equal?",
   "steps": [
    "Count the first group. There are 3 counters.",
@@ -367,6 +382,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 5, "4": "Which last digits do the even numbers have?"},
   "boxes": ["0", "2", "4", "6", "8"],
   "goal": "We find: the even numbers from 0 to 20.",
   "steps": [
@@ -402,6 +418,7 @@
   "fill": ["6", "10", "14", "16", "20"]
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Are 6 and 7 equal parts?"},
   "goal": "We decide: Saad says 13 is even. Is Saad correct?",
   "steps": [
    "Saad says 13 = 6 + 7.",
@@ -433,6 +450,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 5, "2": "Does every dot have a partner?"},
   "goal": "We decide: is 18 odd or even? Then we find a doubles fact.",
   "steps": [
    "Draw 18 dots in pairs: 2 in each column.",

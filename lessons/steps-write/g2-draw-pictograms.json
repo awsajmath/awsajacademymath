@@ -141,6 +141,7 @@
   "answer": "2 × 7 = 14."
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Where does the minute hand go in 30 minutes?"},
   "goal": "We find: 30 minutes after 4:00.",
   "steps": [
    "Start at 4:00.",
@@ -172,6 +173,7 @@
   "keep": [0, 0, {"k": "gk", "p": [["nl", 33, 73, 10, {"j": [[63, 53, "−10", 0], [53, 43, "−10", 0]], "m": {"63": "r", "43": "b"}, "l": []}], ["eq", "63 − 20 = {b:43}", 38]]}]
  },
  "youdo-4": {
+  "asks": {"n": 5, "3": "With key 5, how many circles show 45?"},
   "goal": "We find: the best key for 10, 20 and 45.",
   "steps": [
    "Key 1 needs 45 circles for 45. Too many.",
@@ -188,6 +190,7 @@
   "answer": "1 circle = 5 is the best key."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "How do you know how many circles to draw?"},
   "goal": "We find: how many circles to draw for each fruit.",
   "steps": [
    "Read the key: 1 circle = 1 piece of fruit.",
@@ -224,6 +227,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 5, "3": "How many groups of 2 are in 11? Is any left?"},
   "goal": "We find: the key. Then we draw the circles.",
   "steps": [
    "5 circles show 10 apples. Share 10 into 5: 2 for each circle.",
@@ -243,6 +247,7 @@
   "pic": {"first": true, "make": [["Take 10 cubes and 5 paper circles. Share the cubes. How many on each circle?", {"k": "grp", "n": 5, "each": 2, "as": "cube", "done": 1}], ["There are 2 cubes on each circle. 1 circle is 2 pieces.", {"k": "grp", "n": 5, "each": 2, "as": "cube"}], ["Take 11 cubes for banana. Make groups of 2. 1 cube is left.", {"k": "grp", "n": 5, "each": 2, "as": "cube", "left": 1}]], "see": [["Look at the apple row. 5 circles show 10. Draw the 5 circles.", {"k": "grp", "n": 5, "each": 2, "as": "dot", "done": 0}], ["Share 10 dots into the 5 circles. Write the number for 1 circle in the key.", {"k": "grp", "n": 5, "each": 2, "as": "dot"}], ["Orange is 6. Count in 2s: 2, 4, 6. Draw 1 circle for each 2.", {"k": "grp", "n": 3, "each": 2, "as": "dot"}], ["So do banana: 11. 1 is left after 5 circles. What do you draw for 1?", {"k": "grp", "n": 5, "each": 2, "as": "dot", "left": 1}]]}
  },
  "wedo-1": {
+  "asks": {"n": 5, "2": "How many groups of 2 are in 9? Is any left?"},
   "goal": "We find: how many circles to draw in each row.",
   "steps": [
    "Read the key: 1 circle = 2 children. Half a circle = 1 child.",
@@ -282,6 +287,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "How many circles does each color need?"},
   "goal": "We find: how many circles to draw for each color.",
   "steps": [
    "Read the key: 1 circle = 1 vote.",
@@ -318,6 +324,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "How many squares does each fruit need?"},
   "goal": "We find: how many squares to draw for each fruit.",
   "steps": [
    "Read the key: 1 square = 1 vote.",
@@ -354,6 +361,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "How many tens does each day have?"},
   "goal": "We find: how many circles to draw for each day.",
   "steps": [
    "Read the key: 1 circle = 10 minutes.",
@@ -390,6 +398,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "How many groups of 2 are in 12?"},
   "goal": "We find: how many circles show 12 cars.",
   "steps": [
    "Read the key: 1 circle = 2 cars.",
@@ -460,6 +469,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "How many circles show 20 children?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Pick a key: 1 circle = 5 children.",
@@ -478,6 +488,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1 circle = 5 children. Draw ? circles."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1 circle = 5 children. Draw ? circles."]}], [{"k": "own"}, {"k": "eq", "rows": ["1 circle = 5 children. Draw ? circles."]}], {"k": "own"}, [{"k": "own", "marks": [["t", 157.0, 47, "1 circle = 5 children", "k", 23], ["paint", "M38 141a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M100 141a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M162 141a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["paint", "M224 141a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "r"], ["t", 483.0, 47, "1 circle = 10 children", "k", 23], ["paint", "M426 141a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "b"], ["paint", "M488 141a26 26 0 1 0 52 0a26 26 0 1 0 -52 0z", "b"]]}, {"k": "eq", "rows": ["1 circle = 5 children. Draw 4 circles.", "1 circle = 10 children. Draw 2 circles."]}]]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "There are 4 cats. How many dogs is twice as many?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Pick 4 cats. Draw 2 circles.",
@@ -495,6 +506,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M135 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M199 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M135 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M199 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M263 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M327 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M135 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M199 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M263 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M356.4 127a21 21 0 0 0 0 42z", "g"]]}]}
  },
  "exit-0": {
+  "asks": {"n": 5, "3": "How can you show 7 fish with circles?"},
   "goal": "We find: the circles for each pet.",
   "steps": [
    "Read the key: 1 circle = 2 pets. Count in 2s.",

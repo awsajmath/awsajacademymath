@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 4, "3": "How much are the tens in 63? How much are the ones?"},
   "goal": "We find: 63 split into tens and ones.",
   "steps": [
    "63 is the whole.",
@@ -16,6 +17,7 @@
   "answer": "63 = 60 + 3."
  },
  "warm-3": {
+  "asks": {"n": 11, "3": "We have 300. What is one more ten?"},
   "goal": "We find: the number for 3 hundreds, 4 tens and 6 ones.",
   "steps": [
    "Hundreds: 3. Tens: 4. Ones: 6.",
@@ -332,6 +334,7 @@
   "answer": "40 + 60 = 100."
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "A ten is left. What can we exchange it for?"},
   "goal": "We decide: do we divide the tens or the ones first?",
   "steps": [
    "When we share tens, a ten may be left.",

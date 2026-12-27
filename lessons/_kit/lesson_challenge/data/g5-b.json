@@ -1069,25 +1069,25 @@
   },
   "e": {
    "mode": "add",
-   "p": "10% of a number is less than 20. 25% of it is more than 25. Both answers are whole numbers. Find 3 numbers.",
+   "p": "10% of a number is between 20 and 30. What could the number be? Find 3 ways.",
    "lines": [
-    "{120}",
-    "{140}",
-    "{160}"
+    "10% of {210} = {21}",
+    "10% of {250} = {25}",
+    "10% of {280} = {28}"
    ],
-   "test": "v[0]%20==0 and v[0]<200 and v[0]>100",
-   "find": "[n for n in range(1,1000) if n%10==0 and n%4==0 and n<200 and n>100]",
-   "also": "180 works too. There are 4 numbers.",
-   "say": "Find 100% for each clue.",
-   "ask": "If 10% is 20, what is the number?",
-   "mistake": "Uses only 1 clue.",
+   "test": "v[0]==10*v[1] and 20<v[1]<30",
+   "find": "[(10*k,k) for k in range(21,30)]",
+   "also": "Any number between 200 and 300 works.",
+   "say": "The number is 10 times its 10%.",
+   "ask": "If 10% is 21, what is 100%?",
+   "mistake": "Divides by 10 and writes 2.1.",
    "steps": [
-    "If 10% is 20, the number is 200. So it is less than 200.",
-    "If 25% is 25, the number is 100. So it is more than 100.",
-    "Try 120: 10% is 12 and 25% is 30.",
-    "So 120 works."
+    "Pick 10%: 21. It is between 20 and 30.",
+    "100% is 10 times 10%.",
+    "21 × 10 = 210.",
+    "So 10% of 210 = 21."
    ],
-   "why": "Each clue gives a limit for the number."
+   "why": "10 groups of 10% make 100%."
   }
  },
  "g5-pie-charts-with-percentages": {
@@ -2102,19 +2102,19 @@
      "5"
     ]
    },
-   "test": "sorted(v[:4])==[2,3,4,5] and (100*v[0]+10*v[1]+v[2])==v[3]*v[4]",
-   "find": "[p for p in it.permutations((2,3,4,5)) if (100*p[0]+10*p[1]+p[2])%p[3]==0]",
-   "also": "Divide by 2 or by 4. 6 ways work.",
-   "say": "Look at the ones digit. Can you divide with nothing left?",
-   "ask": "Can an odd number be divided by 2 with no remainder?",
-   "mistake": "Divides by 5 when there is no 0 or 5 in the ones.",
+   "test": "(v[0]*100+v[1]*10+v[2])==v[3]*v[4]",
+   "find": "[(a*100+b*10+c,d) for a,b,c,d in it.permutations([2,3,4,5]) if (a*100+b*10+c)%d==0]",
+   "also": "Also 532 ÷ 4 = 133 and 354 ÷ 2 = 177. Only 4 ways work.",
+   "say": "Even numbers divide by 2 with no remainder.",
+   "ask": "Which card can go last, so that 2 or 4 divides it?",
+   "mistake": "Divides by 3 or by 5. There is always a remainder.",
    "steps": [
-    "Choose 4 to divide by.",
-    "Try 352 ÷ 4.",
-    "35 tens ÷ 4 = 8 tens, with 3 tens left. 32 ÷ 4 = 8.",
-    "So 352 ÷ 4 = 88 with no remainder."
+    "Divide by 4. The cards left are 2, 3 and 5.",
+    "The number must be even, so 2 goes last: 352.",
+    "Find 352 ÷ 4 with short division.",
+    "So 352 ÷ 4 = 88."
    ],
-   "why": "No remainder means the number is a multiple of the divisor."
+   "why": "An odd number never divides by 2 or 4 with no remainder."
   }
  },
  "g5-similar-shapes": {

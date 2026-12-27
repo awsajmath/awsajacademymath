@@ -389,6 +389,7 @@
   "answer": "3/5"
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "What is 72 hundredths ÷ 9?"},
   "goal": "We decide: is each division true or false?",
   "steps": [
    "54 tenths ÷ 6 = 9 tenths. This is 0.9: True.",

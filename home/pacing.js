@@ -108,7 +108,7 @@
     React.useEffect(() => { setUsel({}); setOpen({}); setSd(0); setSr(0); setWo({}); }, [grade.id]);
     const b = B.find(q => q.c === sel) || B[0];
     // the unit shown: the one tapped, else this week's, else the first
-    const defU = q => { const t = q.rows.find(r => r.wk === wkNow && !r.other && q.units.some(u => u.id === r.id)); if (t) return t.id; const n = q.units.find(u => maWn(u.w[0]) <= now && now <= maWn(u.w[1])); return n ? n.id : q.units.length ? (q.stat === 'now' && (q.units.find(u => maWn(u.w[0]) > now) || q.units[q.units.length - 1]).id) || q.units[0].id : 'other'; };
+    const defU = q => { const T0 = AWn ? AWn.today() : '', wr = q.rows.filter(r => r.wk === wkNow), t = wr.find(r => r.iso >= T0) || wr[wr.length - 1]; if (t) return !t.other && q.units.some(u => u.id === t.id) ? t.id : 'other'; const n = q.units.find(u => maWn(u.w[0]) <= now && now <= maWn(u.w[1])); return n ? n.id : q.units.length ? (q.stat === 'now' && (q.units.find(u => maWn(u.w[0]) > now) || q.units[q.units.length - 1]).id) || q.units[0].id : 'other'; };
     const uid = q => { const v = usel[q.c]; return v && (v === 'other' ? q.others.length : q.units.some(u => u.id === v)) ? v : defU(q); };
     const pickU = (c, id) => { setUsel(v => Object.assign({}, v, { [c]: id })); if (c !== sel) choose(c); };
     const show = id => setTimeout(() => { const e = id ? document.querySelector(id) : box.current; if (!e) return; const top = document.getElementById('maTop'), off = (top && /sticky|fixed/.test(getComputedStyle(top).position) ? top.getBoundingClientRect().height : 0) + 12, y = e.getBoundingClientRect().top; if (y < off || y > innerHeight * 0.55) window.scrollBy({ top: y - off, behavior: 'smooth' }); }, 60);
@@ -122,7 +122,9 @@
     // "This week" on the domain, on the unit and "Today" on the lesson are one chip (Tim, 26 Dec). No lesson that day: no Today chip.
     // A week with no lesson (a slow pacing, or PK): the chip stays on the unit the week falls in
     const TODAY = AWn ? AWn.today() : '', hasNow = L => L.some(r => r.wk === wkNow), wkChip = on => (on ? h('em', { className: 'pc-nw', 'data-now-chip': 'unit' }, STX.now) : null);
-    const row = (r, o) => h(MaPcRow, Object.assign({ key: r.c + '-' + r.j, gid: grade.id, st: r.st, cl: r.cl, wk: r.wk, date: fmt(r.iso), now: r.wk === wkNow, today: !!r.iso && r.iso === TODAY, big: tab === 'teach' && r.wk === wkNow, why: r.other ? r.why : null, whyText: r.other ? r.whyText : '',
+    // a lesson added to this pacing after its week had passed (st.ad, lessons/_kit/pacing_priority.py): to catch up this year
+    const late = r => !!(r.st.ad && r.iso && r.iso < r.st.ad), LATE = 'New on this pacing. Its week has passed: teach it on a free day';
+    const row = (r, o) => h(MaPcRow, Object.assign({ key: r.c + '-' + r.j, gid: grade.id, st: r.st, cl: r.cl, wk: r.wk, date: fmt(r.iso), now: r.wk === wkNow, today: !!r.iso && r.iso === TODAY, big: tab === 'teach' && r.wk === wkNow, why: late(r) ? 'Catch-up' : r.other ? r.why : null, whyText: late(r) ? LATE : r.other ? r.whyText : '',
       attrs: { className: r.other ? 'o' : '', 'data-lesson-row': r.j, 'data-lesson-unit': r.other ? '' : r.id, 'data-other': r.other ? r.why || '' : undefined, 'data-week': r.wk, 'data-date': r.iso, 'data-block': r.c } }, o || {}));
     const quizO = (P, wk) => (A && A.weeklyQuiz && x.asA ? A.weeklyQuiz(WQ, grade.id, P, maWn(wk)) : null);
     const quizF = (P, wk) => { const q = quizO(P, wk); return q && q.paper ? ['PDF', q.paper, q.key] : null; };
@@ -173,11 +175,16 @@
       h('span', { className: 'n' }, u.k), wkChip(hasNow(u.rows) || (!hasNow(q.rows) && maWn(u.w[0]) <= now && now <= maWn(u.w[1]))), h('b', null, u.name), h('small', null, uline(u)))),
       all && q.others.length ? h('button', { type: 'button', className: 'pc-cell' + (id === 'other' ? ' on' : ''), 'data-gp-unit': 'other', 'aria-pressed': id === 'other', onClick: () => pickU(q.c, 'other') }, h('span', { className: 'n' }, '+'), wkChip(hasNow(q.others)), h('b', null, q.units.length ? 'More lessons' : 'All lessons'), h('small', null, plural(q.others.length, 'lesson') + (q.units.length ? ' \u00b7 reviews and extras' : ''))) : null,
       all && q.exE ? h('button', { type: 'button', className: 'pc-cell as', 'data-gp-exam': q.exE.key, onClick: () => { pickU(q.c, q.units.length ? q.units[q.units.length - 1].id : 'other'); show('#maLessonList [data-block-stop]'); } }, h('span', { className: 'n' }, '\u2605'), h('b', null, 'Domain assessment'), h('small', null, 'Required \u00b7 ' + fmt(q.exIso))) : null); };
+    // a week with no new lesson: say so over the rows, with the day of the next lesson (audit 26 Dec)
+    const noNew = () => { const all = B.flatMap(q => q.rows); if (all.some(r => r.wk === wkNow)) return null;
+      const n = all.filter(r => r.iso && r.iso >= TODAY).sort((p, q) => (p.iso < q.iso ? -1 : p.iso > q.iso ? 1 : 0))[0];
+      return h('div', { className: 'pc-nn', 'data-no-new': wkNow }, h('b', null, 'This week \u00b7 ' + wkNow), h('span', null, 'No new lesson. Catch up, or practice a unit that was hard.'),
+        n ? h('button', { type: 'button', className: 'pc-now w', 'data-next-lesson': n.iso, onClick: () => { pickU(n.c, !n.other && B.find(q => q.c === n.c).units.some(u => u.id === n.id) ? n.id : 'other'); show('#maLessonList [data-date="' + n.iso + '"]'); } }, 'Next lesson: ' + fmt(n.iso)) : null); };
     const nUnits = B.reduce((n, q) => n + q.units.length, 0);
 
     // ---------- Teach
     const teach = () => { const id = uid(b), u = b.units.find(z => z.id === id), nw = u ? u.rows.some(r => r.wk === wkNow) : b.others.some(r => r.wk === wkNow);
-      return h(React.Fragment, null, bar('The year, in order', 'Tap a domain, then a unit.', nowBtn),
+      return h(React.Fragment, null, bar('The year, in order', 'Tap a domain, then a unit.', nowBtn), noNew(),
         chart('', 'Domain', domCells, 'Unit', unitCells(b, true), 'Lessons', h('div', { className: 'pc-le', id: 'maLessonList', 'data-kind': b.u.kind || '', tabIndex: -1 },
           u ? uhead(u.name, uline(u), nw, [famA(u.id, '', 'with this unit'), isLast(b, u) ? famDom(b) : null, h(React.Fragment, { key: 'ch' }, chal(u, false, isLast(b, u) ? exOf(b) : null)), h(React.Fragment, { key: 'ck' }, check(u))]) : uhead(b.units.length ? 'More lessons' : b.name, plural(b.others.length, 'lesson') + (b.units.length ? ' \u00b7 reviews, and lessons outside these units' : ''), nw, b.small.flatMap(u => [famA(u.id, u.name, 'with this unit'), chal(u, true)]).concat(b.units.length ? [] : [famDom(b)], !b.units.length && exOf(b) ? [chal({ id: 'explain:' + b.c, name: b.name }, true, exOf(b))] : [])), inside(b, id)), vars(b))); };
     // ---------- Quarters: a unit in every quarter it is taught in

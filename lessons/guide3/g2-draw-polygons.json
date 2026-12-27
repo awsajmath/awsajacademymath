@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "A rectangle has 2 long sides and 2 short sides.",
-   "ask": "How can a rectangle not be a square?",
+   "say": "4 sides and 4 vertices.",
+   "ask": "Does it have 4 square corners?",
    "look_for": {
-    "right": "Any rectangle with 2 long and 2 short sides (e.g. 4 by 2).",
-    "mistake": "Draws a square: makes all 4 sides the same length."
+    "right": "Check: 4 straight sides. The corners are not all square.",
+    "mistake": "Draws a square. A square is a rectangle too."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Let's check your You Do answers.",
    "ask": "What is the name of the shape in 2?",
    "look_for": {
-    "right": "1: Join the top vertex to the bottom left vertex. · 2: rectangle · 3: A 2 by 2 square. · 4: Any rectangle with 2 long and 2 short sides (e.g. 4 by 2).",
+    "right": "1: Join the top vertex to the bottom left vertex. · 2: rectangle · 3: A 2 by 2 square. · 4: Check: 4 straight sides. The corners are not all square.",
     "mistake": "Draws a square for 4: makes all 4 sides the same length."
    }
   },
@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "A triangle has 3 sides. A hexagon has 6 sides.",
-   "ask": "How many sides does your first shape have?",
-   "look_for": {
-    "right": "Draw a triangle and a hexagon. 3 and 6 sides, or 4 and 5 sides.",
-    "mistake": "Draws one shape with 9 sides."
-   }
-  },
-  {
-   "n": 26,
    "say": "Count the sides to name the shape.",
    "ask": "What is the name of the shape?",
    "look_for": {
     "right": "hexagon",
     "mistake": "Writes pentagon: misses one side when counting."
+   }
+  },
+  {
+   "n": 26,
+   "say": "A triangle has 3 sides. A hexagon has 6 sides.",
+   "ask": "How many sides does your first shape have?",
+   "look_for": {
+    "right": "Draw a triangle and a hexagon. 3 and 6 sides, or 4 and 5 sides.",
+    "mistake": "Draws one shape with 9 sides."
    }
   }
  ]

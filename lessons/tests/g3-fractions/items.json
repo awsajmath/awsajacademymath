@@ -291,14 +291,13 @@
        "review": false,
        "ccss_label": "3.NF.A.1",
        "prompt": "What fraction of the bar is shaded?",
-       "form_prompt": "What fraction of the bar is shaded? ___ /",
+       "form_prompt": "What fraction of the bar is shaded? ___ Type the fraction.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "5/8",
        "accept": [
-        "5/8",
-        "5 / 8"
+        "5/8"
        ],
        "paper_answer": "5/8",
        "answer_full": "5/8",
@@ -1335,22 +1334,21 @@
    "test_week": "W18",
    "lessons": [
     {
-     "id": "G3_Understand_improper_fractions",
-     "title": "Understand improper fractions",
-     "week": "W17",
+     "id": "G2_Understand_the_denominators_of_unit_fractions",
+     "title": "Understand the denominators of unit fractions",
+     "week": "W16",
      "codes": [
       "3.NF.A.1",
-      "3.NF.A.3.C"
+      "2.G.A.3"
      ],
      "tested": true
     },
     {
-     "id": "G2_Understand_the_denominators_of_unit_fractions",
-     "title": "Understand the denominators of unit fractions",
+     "id": "G3_Understand_the_whole",
+     "title": "Understand the whole",
      "week": "W17",
      "codes": [
-      "3.NF.A.1",
-      "2.G.A.3"
+      "3.NF.A.1"
      ],
      "tested": true
     },
@@ -1365,12 +1363,32 @@
      "tested": true
     },
     {
+     "id": "G2_Compare_and_order_unit_fractions",
+     "title": "Compare and order unit fractions",
+     "week": "W17",
+     "codes": [
+      "3.NF.A.3.D",
+      "3.NF.A.1"
+     ],
+     "tested": true
+    },
+    {
      "id": "G2_Compare_and_order_non_unit_fractions",
      "title": "Compare and order non-unit fractions",
      "week": "W17",
      "codes": [
       "3.NF.A.1",
       "3.NF.A.3.D"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Understand_improper_fractions",
+     "title": "Understand improper fractions",
+     "week": "W18",
+     "codes": [
+      "3.NF.A.1",
+      "3.NF.A.3.C"
      ],
      "tested": true
     },
@@ -1406,41 +1424,53 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 17,
     "findings": [
      {
       "level": "WARN",
       "where": "G3.NF.1 Priority pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Understand_improper_fractions as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Understand_the_whole as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.NF.1 Priority pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Understand_improper_fractions as the lesson has it"
+      "msg": "no number to change: You Do 4 of G3_Understand_the_whole as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.NF.1 Priority pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Equivalent_fractions_on_a_number_line as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G3_Understand_improper_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.NF.1 Priority pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Equivalent_fraction_families as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Understand_improper_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.NF.1 Priority pre 5",
       "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Equivalent_fractions_on_a_number_line as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NF.1 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Equivalent_fraction_families as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NF.1 Priority pre 7",
+      "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G3_Equivalent_fraction_families as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G3.NF.1 Priority pre 9",
+      "where": "G3.NF.1 Priority pre 12",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G2_Equivalent_fractions_as_bar_models as the lesson has it"
      },
@@ -1448,37 +1478,55 @@
       "level": "WARN",
       "where": "G3.NF.1 Priority post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Understand_improper_fractions as the lesson has it"
+      "msg": "no number to change: You Do 6 of G3_Understand_the_whole as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.NF.1 Priority post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G3_Understand_improper_fractions as the lesson has it"
+      "msg": "no number to change: You Do 5 of G3_Understand_the_whole as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.NF.1 Priority post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 8 of G3_Equivalent_fractions_on_a_number_line as the lesson has it"
+      "msg": "no number to change: You Do 2 of G3_Understand_improper_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.NF.1 Priority post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Equivalent_fraction_families as the lesson has it"
+      "msg": "no number to change: You Do 4 of G3_Understand_improper_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.NF.1 Priority post 5",
       "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Equivalent_fractions_on_a_number_line as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NF.1 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Equivalent_fraction_families as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NF.1 Priority post 7",
+      "rule": "numbers",
       "msg": "no number to change: You Do 2 of G3_Equivalent_fraction_families as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G3.NF.1 Priority post 9",
+      "where": "G3.NF.1 Priority post 12",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G2_Equivalent_fractions_as_bar_models as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NF.1 Priority",
+      "rule": "time",
+      "msg": "12 items, about 12 minutes (aim: 8)"
      }
     ]
    },
@@ -1487,12 +1535,89 @@
      "name": "Version A",
      "paper": "g3-fractions/priority-pre.pdf",
      "key": "g3-fractions/priority-pre-key.pdf",
-     "pages": 4,
-     "minutes": 9,
+     "pages": 5,
+     "minutes": 12,
      "items": [
       {
        "id": "G3_NF_1-priority-pre-1",
        "n": 1,
+       "ccss": [
+        "3.NF.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.1",
+       "prompt": "How many equal parts make 1 whole? Write each part.",
+       "form_prompt": "How many equal parts make 1 whole? Write each part as a fraction. (a) ___ parts. Each part is (b) ___. Type the answers in order, with a ; between them.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 1/6",
+       "accept": [
+        "6; 1/6",
+        "6, 1/6"
+       ],
+       "paper_answer": "6 equal parts",
+       "answer_full": "6 equal parts. Each part is 1/6.",
+       "points": 1,
+       "help": "Say: \"How many equal parts make 1 whole? Write each part.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many equal parts make 1 whole? Write each part.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ parts",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-1.png",
+       "source_lesson": {
+        "id": "G3_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g3-understand-the-whole/",
+        "week": "W17",
+        "problem": "You Do 1",
+        "helper": "BAR"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NF_1-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "3.NF.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.1",
+       "prompt": "What fraction of the bar is shaded?",
+       "form_prompt": "What fraction of the bar is shaded? ___ Type the fraction.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5/8",
+       "accept": [
+        "5/8"
+       ],
+       "paper_answer": "5/8",
+       "answer_full": "5/8",
+       "points": 1,
+       "help": "Say: \"What fraction of the bar is shaded?\" Point to the picture. Read the answer line: \"blank /\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What fraction of the bar is shaded?\" Point to the picture. Read the answer line: \"blank /\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ /",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-2.png",
+       "source_lesson": {
+        "id": "G3_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g3-understand-the-whole/",
+        "week": "W17",
+        "problem": "You Do 4",
+        "helper": "BAR"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NF_1-priority-pre-3",
+       "n": 3,
        "ccss": [
         "3.NF.A.1",
         "3.NF.A.3.C"
@@ -1517,12 +1642,12 @@
        "answer_line": "___ quarters",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-1.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
         "url": "/lessons/g3-understand-improper-fractions/",
-        "week": "W17",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "B"
        },
@@ -1530,8 +1655,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G3_NF_1-priority-pre-2",
-       "n": 2,
+       "id": "G3_NF_1-priority-pre-4",
+       "n": 4,
        "ccss": [
         "3.NF.A.1",
         "3.NF.A.3.C"
@@ -1556,12 +1681,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-2.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
         "url": "/lessons/g3-understand-improper-fractions/",
-        "week": "W17",
+        "week": "W18",
         "problem": "You Do 1",
         "helper": "col"
        },
@@ -1569,8 +1694,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G3_NF_1-priority-pre-3",
-       "n": 3,
+       "id": "G3_NF_1-priority-pre-5",
+       "n": 5,
        "ccss": [
         "3.NF.A.2",
         "3.NF.A.3.A"
@@ -1595,7 +1720,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-3.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -1608,8 +1733,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G3_NF_1-priority-pre-4",
-       "n": 4,
+       "id": "G3_NF_1-priority-pre-6",
+       "n": 6,
        "ccss": [
         "3.NF.A.3.B"
        ],
@@ -1634,7 +1759,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-4.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
@@ -1647,8 +1772,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G3_NF_1-priority-pre-5",
-       "n": 5,
+       "id": "G3_NF_1-priority-pre-7",
+       "n": 7,
        "ccss": [
         "3.NF.A.3.B"
        ],
@@ -1704,7 +1829,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-5.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-7.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
@@ -1717,8 +1842,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G3_NF_1-priority-pre-6",
-       "n": 6,
+       "id": "G3_NF_1-priority-pre-8",
+       "n": 8,
        "ccss": [
         "3.NF.A.1"
        ],
@@ -1742,12 +1867,12 @@
        "answer_line": "denominator: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-6.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-8.png",
        "source_lesson": {
         "id": "G2_Understand_the_denominators_of_unit_fractions",
         "title": "Understand the denominators of unit fractions",
         "url": "/lessons/g2-understand-the-denominators-of-unit-fractions/",
-        "week": "W17",
+        "week": "W16",
         "problem": "You Do 2",
         "helper": "BIG"
        },
@@ -1757,8 +1882,8 @@
        }
       },
       {
-       "id": "G3_NF_1-priority-pre-7",
-       "n": 7,
+       "id": "G3_NF_1-priority-pre-9",
+       "n": 9,
        "ccss": [
         "3.NF.A.1"
        ],
@@ -1782,7 +1907,7 @@
        "answer_line": "7/8 is ___ groups of 1/8",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-7.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-9.png",
        "source_lesson": {
         "id": "G2_Understand_the_numerators_of_non_unit_fractions",
         "title": "Understand the numerators of non-unit fractions",
@@ -1798,8 +1923,50 @@
        }
       },
       {
-       "id": "G3_NF_1-priority-pre-8",
-       "n": 8,
+       "id": "G3_NF_1-priority-pre-10",
+       "n": 10,
+       "ccss": [
+        "3.NF.A.3.D",
+        "3.NF.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.3.D · 3.NF.A.1",
+       "prompt": "Use the bars. Write < or >.",
+       "form_prompt": "Use the bars. Write < or >.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": "1/2 > 1/4",
+       "answer_full": "1/2 > 1/4",
+       "points": 1,
+       "help": "Say: \"Use the bars. Write < or >.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the bars. Write < or >.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-10.png",
+       "source_lesson": {
+        "id": "G2_Compare_and_order_unit_fractions",
+        "title": "Compare and order unit fractions",
+        "url": "/lessons/g2-compare-and-order-unit-fractions/",
+        "week": "W17",
+        "problem": "You Do 1",
+        "helper": "pair"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "6": "4"
+       }
+      },
+      {
+       "id": "G3_NF_1-priority-pre-11",
+       "n": 11,
        "ccss": [
         "3.NF.A.1",
         "3.NF.A.3.D"
@@ -1824,7 +1991,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-8.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-11.png",
        "source_lesson": {
         "id": "G2_Compare_and_order_non_unit_fractions",
         "title": "Compare and order non-unit fractions",
@@ -1840,8 +2007,8 @@
        }
       },
       {
-       "id": "G3_NF_1-priority-pre-9",
-       "n": 9,
+       "id": "G3_NF_1-priority-pre-12",
+       "n": 12,
        "ccss": [
         "3.NF.A.3.B"
        ],
@@ -1866,7 +2033,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-9.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-12.png",
        "source_lesson": {
         "id": "G2_Equivalent_fractions_as_bar_models",
         "title": "Equivalent fractions as bar models",
@@ -1880,18 +2047,95 @@
       }
      ],
      "part1_items": 3,
-     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 12"
+     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 15"
     },
     "post": {
      "name": "Version B",
      "paper": "g3-fractions/priority-post.pdf",
      "key": "g3-fractions/priority-post-key.pdf",
-     "pages": 3,
-     "minutes": 9,
+     "pages": 4,
+     "minutes": 12,
      "items": [
       {
        "id": "G3_NF_1-priority-post-1",
        "n": 1,
+       "ccss": [
+        "3.NF.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.1",
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "5/10",
+       "answer_full": "5/10",
+       "points": 1,
+       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-1.png",
+       "source_lesson": {
+        "id": "G3_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g3-understand-the-whole/",
+        "week": "W17",
+        "problem": "You Do 6",
+        "helper": "pw"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NF_1-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "3.NF.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.1",
+       "prompt": "Complete to make 1 whole.",
+       "form_prompt": "Complete to make 1 whole. 2/7 + (a) ___ = 1 and 1 = 7/12 + (b) ___. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5/7; 5/12",
+       "accept": [
+        "5/7; 5/12",
+        "5/7, 5/12"
+       ],
+       "paper_answer": "5/7 and 5/12",
+       "answer_full": "5/7 and 5/12",
+       "points": 1,
+       "help": "Say: \"Complete to make 1 whole.\" Read the answer line: \"2/7 + blank / = 1 1 = 7/12 + blank /\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete to make 1 whole.\" Read the answer line: \"2/7 + blank / = 1 1 = 7/12 + blank /\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "2/7 + ___ / = 1 1 = 7/12 + ___ /",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-2.png",
+       "source_lesson": {
+        "id": "G3_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g3-understand-the-whole/",
+        "week": "W17",
+        "problem": "You Do 5",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NF_1-priority-post-3",
+       "n": 3,
        "ccss": [
         "3.NF.A.1",
         "3.NF.A.3.C"
@@ -1917,12 +2161,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-1.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-3.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
         "url": "/lessons/g3-understand-improper-fractions/",
-        "week": "W17",
+        "week": "W18",
         "problem": "You Do 2",
         "helper": "col"
        },
@@ -1930,8 +2174,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G3_NF_1-priority-post-2",
-       "n": 2,
+       "id": "G3_NF_1-priority-post-4",
+       "n": 4,
        "ccss": [
         "3.NF.A.1",
         "3.NF.A.3.C"
@@ -1956,12 +2200,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-2.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-4.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
         "url": "/lessons/g3-understand-improper-fractions/",
-        "week": "W17",
+        "week": "W18",
         "problem": "You Do 4",
         "helper": "B"
        },
@@ -1969,8 +2213,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G3_NF_1-priority-post-3",
-       "n": 3,
+       "id": "G3_NF_1-priority-post-5",
+       "n": 5,
        "ccss": [
         "3.NF.A.2",
         "3.NF.A.3.A"
@@ -1997,7 +2241,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-3.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-5.png",
        "source_lesson": {
         "id": "G3_Equivalent_fractions_on_a_number_line",
         "title": "Equivalent fractions on a number line",
@@ -2010,8 +2254,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G3_NF_1-priority-post-4",
-       "n": 4,
+       "id": "G3_NF_1-priority-post-6",
+       "n": 6,
        "ccss": [
         "3.NF.A.3.B"
        ],
@@ -2035,7 +2279,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-4.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-6.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
@@ -2048,8 +2292,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G3_NF_1-priority-post-5",
-       "n": 5,
+       "id": "G3_NF_1-priority-post-7",
+       "n": 7,
        "ccss": [
         "3.NF.A.3.B"
        ],
@@ -2073,7 +2317,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-5.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-7.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
@@ -2086,8 +2330,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G3_NF_1-priority-post-6",
-       "n": 6,
+       "id": "G3_NF_1-priority-post-8",
+       "n": 8,
        "ccss": [
         "3.NF.A.1"
        ],
@@ -2111,12 +2355,12 @@
        "answer_line": "denominator: ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-6.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-8.png",
        "source_lesson": {
         "id": "G2_Understand_the_denominators_of_unit_fractions",
         "title": "Understand the denominators of unit fractions",
         "url": "/lessons/g2-understand-the-denominators-of-unit-fractions/",
-        "week": "W17",
+        "week": "W16",
         "problem": "You Do 2",
         "helper": "BIG"
        },
@@ -2126,8 +2370,8 @@
        }
       },
       {
-       "id": "G3_NF_1-priority-post-7",
-       "n": 7,
+       "id": "G3_NF_1-priority-post-9",
+       "n": 9,
        "ccss": [
         "3.NF.A.1"
        ],
@@ -2151,7 +2395,7 @@
        "answer_line": "4/8 is ___ groups of 1/8",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-7.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-9.png",
        "source_lesson": {
         "id": "G2_Understand_the_numerators_of_non_unit_fractions",
         "title": "Understand the numerators of non-unit fractions",
@@ -2167,8 +2411,50 @@
        }
       },
       {
-       "id": "G3_NF_1-priority-post-8",
-       "n": 8,
+       "id": "G3_NF_1-priority-post-10",
+       "n": 10,
+       "ccss": [
+        "3.NF.A.3.D",
+        "3.NF.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.3.D · 3.NF.A.1",
+       "prompt": "Use the bars. Write < or >.",
+       "form_prompt": "Use the bars. Write < or >.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": "1/4 > 1/8",
+       "answer_full": "1/4 > 1/8",
+       "points": 1,
+       "help": "Say: \"Use the bars. Write < or >.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the bars. Write < or >.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-10.png",
+       "source_lesson": {
+        "id": "G2_Compare_and_order_unit_fractions",
+        "title": "Compare and order unit fractions",
+        "url": "/lessons/g2-compare-and-order-unit-fractions/",
+        "week": "W17",
+        "problem": "You Do 1",
+        "helper": "pair"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4",
+        "6": "8"
+       }
+      },
+      {
+       "id": "G3_NF_1-priority-post-11",
+       "n": 11,
        "ccss": [
         "3.NF.A.1",
         "3.NF.A.3.D"
@@ -2193,7 +2479,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-8.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-11.png",
        "source_lesson": {
         "id": "G2_Compare_and_order_non_unit_fractions",
         "title": "Compare and order non-unit fractions",
@@ -2209,8 +2495,8 @@
        }
       },
       {
-       "id": "G3_NF_1-priority-post-9",
-       "n": 9,
+       "id": "G3_NF_1-priority-post-12",
+       "n": 12,
        "ccss": [
         "3.NF.A.3.B"
        ],
@@ -2238,7 +2524,7 @@
        "answer_line": "No Yes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-9.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-12.png",
        "source_lesson": {
         "id": "G2_Equivalent_fractions_as_bar_models",
         "title": "Equivalent fractions as bar models",
@@ -2482,14 +2768,13 @@
        "review": false,
        "ccss_label": "3.NF.A.1",
        "prompt": "What fraction of the bar is shaded?",
-       "form_prompt": "What fraction of the bar is shaded? ___ /",
+       "form_prompt": "What fraction of the bar is shaded? ___ Type the fraction.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "5/8",
        "accept": [
-        "5/8",
-        "5 / 8"
+        "5/8"
        ],
        "paper_answer": "5/8",
        "answer_full": "5/8",

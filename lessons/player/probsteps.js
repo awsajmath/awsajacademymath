@@ -764,7 +764,7 @@
     const low = (P + ' ' + A).toLowerCase(), all = (P + ' ' + A + ' ' + S);
     const allLow = all.toLowerCase();
     const type = src.type || '';
-    const picM = () => ({ kind: 'pic', pic: src.pic, acts: picActs(src.pic, src.steps, A), ans: ansCore(A) });
+    const picM = () => ({ kind: 'pic', pic: src.pic, acts: picActs(src.pic, src.steps, A), deal: dealOf(src.pic, src.steps), ans: ansCore(A) });
     // rounding: mockup D on every rounding problem, whatever its source's own steps say (M14)
     { const rm = roundModel(src); if (rm) return rm; }
     // scripted: a number sequence from its first number; base-ten pieces counted one by one (Tim, 5 Dec, night)
@@ -1779,6 +1779,9 @@
         if ((b.w * b.h > area * 0.5 && /^(rect|image)$/.test(tg)) || (b.w > vb.width * 0.9 && b.h < vb.height * 0.1 && tg !== 'text') || (b.h > vb.height * 0.6 && b.w < vb.width * 0.02 && /^(line|path|polyline)$/.test(tg))) return;     // the background, a frame, a base line
         items.push({ e, b, tag: e.tagName.toLowerCase() }); });
       if (!items.length || items.length > 400) return null;
+      // the plates, pots and bar parts with nothing on them yet (dealOf fills them)
+      const deep = [...c.querySelectorAll('circle, ellipse, rect, polygon, path, image, use, text')].filter(e => !e.closest('defs, clipPath, mask, marker, pattern, symbol')).slice(0, 400).map(e => ({ e, b: bb(e), tag: e.tagName.toLowerCase() })).filter(i => i.b.w * i.b.h < area * .5);
+      const boxes = emptyBoxes(deep, area), dots = deep.filter(i => i.tag === 'circle' && !boxes.light(i.e)).map(i => Object.assign({ color: colorName(getComputedStyle(i.e).fill) }, i.b));
       // a chart or a grid of cells: the empty (white) cells and the axis numbers are not things to find or count
       const fillOf = e => { const f = getComputedStyle(e).fill || ''; return /^none$|rgba\([^)]*,\s*0\)/.test(f) ? 'none' : f; };
       if (items.filter(i => i.tag === 'rect').length > 12) {
@@ -1830,8 +1833,17 @@
       const parts = [].concat(...objs.map(o => o.parts)).filter(q => q.w * q.h > area * 0.0004);
       parts.sort((a, b) => Math.abs((a.y + a.h / 2) - (b.y + b.h / 2)) > Math.min(a.h, b.h) * 0.6 ? (a.y + a.h / 2) - (b.y + b.h / 2) : a.x - b.x);
       objs.forEach(o => { delete o.parts; });
-      return { vb: [vb.x, vb.y, vb.width, vb.height], inner: sv.innerHTML, objs, parts };
+      return { vb: [vb.x, vb.y, vb.width, vb.height], inner: sv.innerHTML, objs, parts, boxes: boxes.list, dots };
     } catch (e) { return null; } finally { box.remove(); }
+  }
+  function emptyBoxes(items, area) {
+    const light = e => { const c = getComputedStyle(e), f = c.fill || ''; if (/^none$|rgba\([^)]*,\s*0\)/.test(f)) return true; const m = /rgba?\((\d+)[, ]+(\d+)[, ]+(\d+)/.exec(f); return !!m && Math.min(+m[1], +m[2], +m[3]) > 205; };
+    const round = i => /^(circle|ellipse)$/.test(i.tag), box = items.filter(i => (round(i) || i.tag === 'rect') && light(i.e) && i.b.w > 3 && i.b.h > 3);
+    const inside = (i, o) => { const x = i.b.x + i.b.w / 2, y = i.b.y + i.b.h / 2; return x > o.b.x && x < o.b.x + o.b.w && y > o.b.y && y < o.b.y + o.b.h; };
+    // a rim (a second light oval or box on the same middle) does not make a plate full
+    const rim = (i, o) => box.includes(i) && Math.abs(i.b.x + i.b.w / 2 - o.b.x - o.b.w / 2) < o.b.w * .06 && Math.abs(i.b.y + i.b.h / 2 - o.b.y - o.b.h / 2) < o.b.h * .06;
+    const list = box.filter(o => o.b.w * o.b.h > area * .01 && !items.some(i => i !== o && inside(i, o) && !rim(i, o))).map(o => ({ x: o.b.x, y: o.b.y, w: o.b.w, h: o.b.h, round: round(o) }));
+    return { list, light };
   }
   // a fill colour's everyday name (for "Find a red button", "Count the blue ones")
   const COLW = ['red', 'orange', 'yellow', 'green', 'blue', 'purple', 'pink', 'brown', 'black', 'white', 'grey', 'gray'];
@@ -1953,6 +1965,117 @@
     });
     return acts;
   }
+  /* SHARING AND GROUPING ON THE PROBLEM'S OWN PICTURE (audit 26-04a-02, 27 Dec). The plates stayed empty while the words said
+     "5 in each group", and a ring went round every single counter while the words said "5 groups".
+     share: { g plates, each } -> counters on every plate, one round at a time, then all of them, then plate 1 is counted
+     group: { sets, size } -> a ring round each group, numbered 1, 2, 3 or with the running count 3, 6, 9
+     Only when the numbers of the picture and of the steps agree; else null and the picture works as before. */
+  function dealOf(pic, steps) {
+    const T = steps.map(s => String(s.text || '') + ' ' + String(s.change || '')), all = T.join(' '), low = T.map(t => t.toLowerCase());
+    const eq = [...all.matchAll(/(\d+) ÷ (\d+) = (\d+)/g)].map(m => m.slice(1).map(Number)).filter(([a, b, c]) => a === b * c && b > 0 && c > 0), O = pic.objs;
+    // "Share equally means divide: 27 ÷ 9." and later "Each tank has 3."
+    if (!eq.length) [...all.matchAll(/(\d+) ÷ (\d+)/g)].forEach(m => { const a = +m[1], b = +m[2]; if (b > 1 && a % b === 0 && new RegExp('\\b' + a / b + '\\b').test(all)) eq.push([a, b, a / b]); });
+    // a number split into parts (60 ÷ 2 and 6 ÷ 2), short division, or a grid cut by lines has its own picture and its own words
+    if (new Set(eq.map(e => e[0])).size > 1 || /\bunder the (division )?bar\b|\bdraw (\d+ )?lines?\b|\bL shapes?\b|\bby \d+ square\b/i.test(all)) return null;
+    const same = L => L.length && Math.max(...L.map(o => o.w)) < 1.15 * Math.min(...L.map(o => o.w)) && Math.max(...L.map(o => o.h)) < 1.15 * Math.min(...L.map(o => o.h));
+    // the things of one size together
+    const alike = L => { const G = []; L.forEach(o => { const g = G.find(z => Math.abs(z[0].w - o.w) < .06 * o.w && Math.abs(z[0].h - o.h) < .06 * o.h); if (g) g.push(o); else G.push([o]); }); return G; };
+    const plain = O.filter(o => !o.label), loose = (() => { if (!plain.length) return []; return alike(plain).sort((a, b) => b.length - a.length)[0]; })();
+    // 1 shared onto the empty plates, or into the empty parts of a bar
+    const dealt = /\b(deal|dealt|shared?|draw 1|put 1|1 at a time|around)\b/;
+    for (const [a, b, c] of eq.slice(-1)) {
+      const P = alike(pic.boxes || []).filter(L => L.length === b).sort((x, y) => y[0].w * y[0].h - x[0].w * x[0].h)[0];
+      if (!P || b < 2 || /\b(circle|ring) \d+\b|\bgroups of\b/i.test(all) && !dealt.test(low.join(' '))) continue;
+      const deals = low.some(t => dealt.test(t) || /\bcount 1 (box|group|plate|part|bag|pot|team)\b/.test(t)), num = c > 12 || !deals || /\bput 1 ten\b/i.test(all); let lev = 0, seen = false;
+      const at = low.map((t, k) => { const last = k === T.length - 1;
+        if (num) { if (last || new RegExp('\\b(write|put|try|draw) ' + c + ' (in|on) (each|every)\\b').test(t) || /\bfind 1 part\b/.test(t) || new RegExp('\\beach (part|group|plate|box) (is|has|gets) ' + c + '\\b').test(t)) lev = c; return lev; }
+        if (lev === c) return lev;
+        if (dealt.test(t) && !seen && !/^(so|share equally means)\b/.test(t) && !/\bcount (1|one|the)\b|\buntil\b|\bstop\b|\bnone\b|\ball \d+/.test(t)) { seen = true; lev = 1; }
+        else if (seen || last || /\bcount 1 (box|group|plate|part|bag|pot|team)\b/.test(t) || dealt.test(t) && !/^share equally means/.test(t) && /\bcount\b|\buntil\b|\bstop\b|\bnone\b|\ball \d+/.test(t)) { seen = true; lev = c; }
+        return lev; });
+      // the counters that wait above the plates fade as they are dealt
+      const wait = [loose].concat(alike(pic.dots || [])).find(L => L.length === a && L.every(o => !P.some(z => o.x < z.x + z.w && o.x + o.w > z.x && o.y < z.y + z.h && o.y + o.h > z.y))) || [];
+      return { kind: 'share', P: P.slice().sort((x, y) => Math.abs(x.y - y.y) > x.h / 2 ? x.y - y.y : x.x - y.x), each: c, num, at, used: wait, count: low.map(t => /\bcount (1|one|the \w+ (in|on) (1|one))\b/.test(t)) };
+    }
+    // 2 rings round equal groups of the loose counters. Tens and ones: a group of 12 is 1 ten and 2 ones, both rings with the same number
+    const tens = O.filter(o => o.label === '10'), ones = O.filter(o => o.label === '1'), e10 = eq.find(e => e[0] === tens.length * 10 + ones.length && tens.length === e[2] && ones.length === (e[1] - 10) * e[2]);
+    if (e10 && tens.length > 1 && ones.length) { const u = e10[1] - 10, sets = tens.map((t, i) => [t].concat(ones.slice(i * u, i * u + u))); let n = 0;
+      const at = low.map((t, k) => (n = /\buntil\b|\bhow many groups\b/.test(t) || k === T.length - 1 ? sets.length : /\bmake a group\b/.test(t) ? Math.max(1, n) : n));
+      return { kind: 'group', sets, over: [], at, tags: at.map((v, k) => v > 1 && !/\buntil\b/.test(low[k]) ? 'n' : ''), left: [], split: true }; }
+    if (loose.length < 4 || !same(loose)) return null;
+    const rows = []; loose.slice().sort((x, y) => x.y - y.y).forEach(o => { const r = rows[rows.length - 1]; if (r && Math.abs(r[0].y - o.y) < o.h / 2) r.push(o); else rows.push([o]); }); rows.forEach(r => r.sort((x, y) => x.x - y.x));
+    const N = loose.length, R = rows.length, W = rows[0].length, full = rows.every(r => r.length === W), pairs = !eq.length && /\b(in pairs|(around|round) each pair)\b/i.test(all) && /\b(loop|ring|circle)\b/i.test(all) && new RegExp('\\b' + N + ' (dots|counters)\\b').test(all);
+    const E = eq.find(e => e[0] === N), byRow = !!E && /\brows?\b/i.test(all) && full && R > 1 && (E[1] === R || E[1] === W);
+    if (!E && !pairs) return null;
+    const ringing = /\b(circle|ring) (\d|groups?|each|every)|\b(circled|ringed|loop|groups? of|put a ring)\b/i.test(all), shared = !!E && !ringing && /\b(share|deal)/i.test(all);
+    if (!byRow && !pairs && !ringing && !shared) return null;
+    const size = pairs ? 2 : byRow ? W : shared ? E[2] : E[1]; if (size < 2) return null;
+    let sets = null, over = [];
+    if (byRow || shared && full && R === E[1]) sets = rows;
+    else if (R === size && full) sets = rows[0].map((_, i) => rows.map(r => r[i]));
+    else if (pairs && R === 2 && Math.abs(rows[1][0].x - rows[0][0].x) < rows[0][0].w / 2) { sets = rows[1].map((o, i) => [rows[0][i], o]); over = rows[0].slice(rows[1].length); }
+    else if (rows.every(r => r.length % size === 0)) sets = [].concat(...rows.map(r => Array.from({ length: r.length / size }, (_, i) => r.slice(i * size, i * size + size))));
+    else if (full) for (let h = Math.min(R, size); h > 1 && !sets; h--) { const w = size / h; if (R % h || !Number.isInteger(w) || W % w) continue;
+      sets = []; for (let y = 0; y < R; y += h) for (let x = 0; x < W; x += w) sets.push([].concat(...rows.slice(y, y + h).map(r => r.slice(x, x + w)))); }
+    if (!sets) return null;
+    let on = false, one = false;
+    const at = low.map((t, k) => { if (!on && (byRow ? /\brows?\b|÷/ : shared ? /\b(share|deal)/ : /\b(circle|ring|loop|make|count)\b/).test(t)) {
+      const nx = low[k + 1] || ''; one = !byRow && !pairs && /\b(circle|ring) \d+\b/.test(t) && !/\bmore\b|\buntil\b|:|\bat a time\b/.test(t) && /\bmore\b|\buntil\b/.test(nx); on = true; return one ? 1 : sets.length; }
+      return on || k === T.length - 1 ? sets.length : 0; });
+    // the numbers on the rings: the running count while the step counts in 3s, else 1, 2, 3
+    const run = Array.from({ length: sets.length }, (_, i) => (i + 1) * size).join(', '), tags = low.map((t, k) => at[k] < 2 ? '' : t.includes(run) ? 'run' : /\bcount\b|\brows?: \d|^so\b/.test(t) && !pairs && !shared ? 'n' : '');
+    // "4 columns of 3" of the same array: that step rings the columns
+    const cols = byRow ? low.map(t => /\bcolumns?\b/.test(t) && !/\brows?\b/.test(t)) : [], up = cols.some(Boolean) ? rows[0].map((_, i) => rows.map(r => r[i])) : null;
+    return { kind: 'group', sets, up, cols, over, at, tags, left: low.map(t => /\bleft over\b|\bat the end\b/.test(t)) };
+  }
+  const DEALROWS = { 1: [1], 2: [2], 3: [1, 2], 4: [2, 2], 5: [2, 1, 2], 6: [3, 3], 7: [2, 3, 2], 8: [3, 2, 3], 9: [3, 3, 3], 10: [3, 4, 3], 11: [4, 3, 4], 12: [4, 4, 4] };
+  // where the n counters of one plate lie: like the dots of a dice, inside the plate
+  function dealSpots(o, n) {
+    // a long flat box: one row, or two
+    const wide = o.round ? 1 : o.w / o.h, rows = wide > n * .8 && n > 3 ? [n] : wide > 2.2 && n > 4 ? [Math.ceil(n / 2), Math.floor(n / 2)] : DEALROWS[n], pts = []; rows.forEach((c, r) => { for (let i = 0; i < c; i++) pts.push([i - (c - 1) / 2, (r - (rows.length - 1) / 2) * (rows.length > 2 && n === 5 ? 1 : .95)]); });
+    if (n === 5 && rows.length > 2) pts.forEach(q => { q[0] *= 1.6; });
+    const A = o.w / 2, B = o.h / 2, fits = d => pts.every(q => { const x = Math.abs(q[0] * d) + d * .42, y = Math.abs(q[1] * d) + d * .42; return o.round ? (x / A) ** 2 + (y / B) ** 2 <= .92 : x <= A * .92 && y <= B * .9; });
+    let d = Math.min(A, B) * (n === 1 ? .9 : 1.05); while (d > .5 && !fits(d)) d *= .97;
+    return pts.map(q => ({ x: o.x + A + q[0] * d, y: o.y + B + q[1] * d, r: d * .42 }));
+  }
+  function drawDeal(p, st, k, U, fs) {
+    const D = p.deal, f1 = v => v.toFixed(1), DK = '#1A1614', FILL = { blue: '#2A6FDB', yellow: '#F2B807', green: '#2E9E5B', orange: '#F08A24', purple: '#8250C4' };
+    const num = (x, y, f, t, role) => `<text class="ps-cnt" x="${f1(x)}" y="${f1(y + f * .36)}" text-anchor="middle" font-size="${f1(f)}"${roleTxt(role)}>${esc(t)}</text>`;
+    // a step that is done keeps what it drew
+    const kk = k >= 0 ? k : st.done.length ? Math.max(...st.done) : -1; if (kk < 0) return '';
+    let h = '';
+    if (D.kind === 'share') {
+      const n = D.at[kk], cnt = D.count[kk] && n === D.each && k >= 0; if (!n) return '';
+      if (D.num && kk === D.at.length - 1 && !st.final && k >= 0) return '';   // the answer still waits for "See the answer"
+      if (D.num) { D.P.forEach(o => { h += num(o.x + o.w / 2, o.y + o.h / 2, Math.min(o.h * .6, o.w * .5), D.each, st.final ? 'res' : 'now'); }); return h; }
+      D.used.slice(0, n * D.P.length).forEach(o => { h += `<rect class="ps-used" x="${f1(o.x - U * .4)}" y="${f1(o.y - U * .4)}" width="${f1(o.w + U * .8)}" height="${f1(o.h + U * .8)}" fill="#fff" opacity=".72"/>`; });
+      const fill = FILL[(D.used[0] || {}).color] || '#D92B2B';
+      D.P.forEach((o, j) => { dealSpots(o, D.each).slice(0, n).forEach((c, i) => { h += `<circle class="ps-dealt" cx="${f1(c.x)}" cy="${f1(c.y)}" r="${f1(c.r)}" fill="${fill}" stroke="${DK}" stroke-width="${f1(Math.max(U * .25, c.r * .1))}"/>`;
+        if (cnt && !j) { const f = c.r * 1.4; h += `<text class="ps-dn" x="${f1(c.x)}" y="${f1(c.y + f * .36)}" text-anchor="middle" font-size="${f1(f)}" font-weight="800" fill="#fff">${i + 1}</text>`; } }); });
+      if (cnt) { const o = D.P[0], g = U * 1.2; h += o.round ? `<ellipse class="ps-ring" cx="${f1(o.x + o.w / 2)}" cy="${f1(o.y + o.h / 2)}" rx="${f1(o.w / 2 + g)}" ry="${f1(o.h / 2 + g)}" fill="none" stroke="${C.now}" stroke-width="${f1(U * 1.1)}"/>`
+        : `<rect class="ps-ring" x="${f1(o.x)}" y="${f1(o.y)}" width="${f1(o.w)}" height="${f1(o.h)}" fill="none" stroke="${C.now}" stroke-width="${f1(U * 1.1)}"/>`; }
+      return h;
+    }
+    // the space between the counters is shared by the rings on both sides, so two rings never cross
+    const L = [].concat(...D.sets), gap = (a, w) => { let g = 1e9; L.forEach(q => L.forEach(z => { const d = z[a] - q[a] - q[w]; if (d > -q[w] * .2 && d < g) g = d; })); return g === 1e9 ? U * 3 : Math.max(0, g); };
+    const px = Math.min(U * 1.6, gap('x', 'w') * .42), py = Math.min(U * 1.6, gap('y', 'h') * .42), w = Math.max(U * .5, Math.min(U * 1, Math.min(px, py) * .7));
+    const col = k < 0 ? C.done : st.final ? C.res : C.now, turn = !!D.up && D.cols[kk], sets = turn ? D.up : D.sets;
+    if (D.split) { const box = L => { const x = Math.min(...L.map(o => o.x)) - px, y = Math.min(...L.map(o => o.y)) - py, X = Math.max(...L.map(o => o.x + o.w)) + px, Y = Math.max(...L.map(o => o.y + o.h)) + py; return { x, y, X, Y, c: (x + X) / 2 }; };
+      D.sets.slice(0, D.at[kk]).forEach((S, i) => { const a = box(S.slice(0, 1)), b = box(S.slice(1)), r = z => `<rect class="ps-ring ps-group" x="${f1(z.x)}" y="${f1(z.y)}" width="${f1(z.X - z.x)}" height="${f1(z.Y - z.y)}" rx="${f1((z.Y - z.y) * .32)}" fill="none" stroke="${col}" stroke-width="${f1(w)}"/>`;
+        const f = S[0].h * .42, tag = z => `<rect x="${f1(z.x - f * .3)}" y="${f1(z.y - f * .4)}" width="${f1(f * 1.3)}" height="${f1(f * 1.24)}" rx="${f1(f * .35)}" fill="#fff" stroke="${col}" stroke-width="${f1(f * .1)}"/>` + num(z.x + f * .35, z.y + f * .22, f, String(i + 1), st.final ? 'res' : k < 0 ? 'done' : 'now');
+        h += r(a) + r(b) + tag(a) + tag(b); });
+      return h; }
+    sets.slice(0, turn ? sets.length : D.at[kk]).forEach(S => { const x = Math.min(...S.map(o => o.x)) - px, y = Math.min(...S.map(o => o.y)) - py, X = Math.max(...S.map(o => o.x + o.w)) + px, Y = Math.max(...S.map(o => o.y + o.h)) + py;
+      h += `<rect class="ps-ring ps-group" x="${f1(x)}" y="${f1(y)}" width="${f1(X - x)}" height="${f1(Y - y)}" rx="${f1(Math.min(X - x, Y - y) * .32)}" fill="none" stroke="${col}" stroke-width="${f1(w)}"/>`; });
+    // the number of a group never covers a counter: under the ring when all the rings stand side by side, else on its corner
+    const line = sets.every(S => Math.abs(S[0].y - sets[0][0].y) < S[0].h / 2);
+    if (D.tags[kk] || turn) sets.forEach((S, i) => { const t = String(!turn && D.tags[kk] === 'run' ? (i + 1) * S.length : i + 1), o = S[0], x0 = Math.min(...S.map(q => q.x)), x1 = Math.max(...S.map(q => q.x + q.w)), y0 = Math.min(...S.map(q => q.y)), y1 = Math.max(...S.map(q => q.y + q.h)), role = st.final ? 'res' : k < 0 ? 'done' : 'now';
+      if (line) { const f = Math.min(fs * 1.1, (x1 - x0) * (t.length > 1 ? .75 : 1)); h += num((x0 + x1) / 2, y1 + py + f * .75, f, t, role); return; }
+      const f = Math.min(o.h * .42, fs * .9), W = f * (.7 + .6 * t.length), x = x0 - px + W * .28, y = y0 - py + f * .3;
+      h += `<rect x="${f1(x - W / 2)}" y="${f1(y - f * .62)}" width="${f1(W)}" height="${f1(f * 1.24)}" rx="${f1(f * .35)}" fill="#fff" stroke="${col}" stroke-width="${f1(f * .1)}"/>` + num(x, y, f, t, role); });
+    if (D.left[kk] && D.over.length && k >= 0) D.over.forEach(o => { h += `<rect class="ps-ring" x="${f1(o.x - px)}" y="${f1(o.y - py)}" width="${f1(o.w + 2 * px)}" height="${f1(o.h + 2 * py)}" rx="${f1(o.w * .3)}" fill="none" stroke="${C.now}" stroke-width="${f1(w)}" stroke-dasharray="${f1(U * 2)} ${f1(U * 1.4)}"/>`; });
+    return h;
+  }
   function drawPic(p, st) {
     const [x0, y0, W, H0] = p.pic.vb, O0 = p.pic.objs, U = Math.max(W, H0) / 100;
     const fs = Math.max(4 * U, Math.min(8 * U, H0 / 6)), band = fs * 3.5, H = H0 + band, m = U * 3.6;   // m: room for the rings
@@ -1984,6 +2107,7 @@
       else if (a.type === 'all' || a.type === 'name') { const NM = a.type === 'name' ? named(a) : []; a.objs.forEach(i => { h += ring(O[i], role === 'now' ? C.now : C.done, sw * 0.6, true) + (NM.includes(i) ? under(O[i], O[i].shape, role === 'now' ? 'now' : 'done') : ''); }); }
       return h;
     };
+    if (p.deal) { s += drawDeal(p, st, k, U, fs); if (st.final && p.ans && String(p.ans).length <= 24) s += tag(x0 + W / 2, y0 + H - fs * 0.45, String(p.ans), 'res', fs); return s + '</svg>'; }
     // the steps before: muted (only the last ring stays, so the picture does not fill up)
     const lastDone = past.length ? Math.max(...past) : -1;
     if (k < 0 || p.acts[k].type === 'none') s += show(p.acts[lastDone], 'done');
@@ -3623,7 +3747,8 @@
   // L5 (13 Dec): the rewritten Write it steps, goal and Why for a problem, from lessons/steps-write/<slug>.json
   // ({"<q>": {goal, steps[], why}}); a problem listed there uses them first, as its own source
   const WRITE = {};
-  function writeOf(q) { if (L.paper && L.paper.write && L.paper.write[q]) return Promise.resolve(L.paper.write[q]); const slug = (location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1]; if (!slug) return Promise.resolve(null);
+  function writeOf(q) { const nn = window.AwsajNewNums && window.AwsajNewNums.write && window.AwsajNewNums.write(q); if (nn) return Promise.resolve(nn);   // new numbers in the slide
+    if (L.paper && L.paper.write && L.paper.write[q]) return Promise.resolve(L.paper.write[q]); const slug = (location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1]; if (!slug) return Promise.resolve(null);
     if (!WRITE[slug]) WRITE[slug] = fetch(DIR + '../steps-write/' + slug + '.json').then(r => r.ok ? r.json() : {}).catch(() => ({}));
     return WRITE[slug].then(m => (m && m[q]) || null); }
   async function resolve(it) {
@@ -3707,7 +3832,7 @@
     if (own && own.all && !pvw) { if (inv && src.lesson) src.steps = src.lesson; words = true; inv = null; dcm = null; }
     // a bare fact whose written steps count jumps ("Count in 10s, 3 times", "That is 3 jumps") draws those jumps, not the turned fact's
     if (words && !own && !inv && !dcm && src.from === 'write' && bareFact(it, src)) { words = false; delete S.words[it.q]; }
-    SHARES = src.from === 'write' && src.steps.some(x => /\b(deal|share|shared)\b/i.test(String(x.text || '')));
+    SHARES = src.from === 'write' && (src.steps.some(x => /\b(deal|share|shared)\b/i.test(String(x.text || ''))) || /\bshared?\b/i.test(src.goal || '') || /\bequally (in|into|on|onto|between|among)\b|\bhow many\b[^.?]*\b(in|on) each\b/i.test(String(src.prompt || '')));   // "32 pencils equally into 4 boxes": 4 boxes of 8, not 8 groups of 4
     SKIPN = skipOf(src); ASK = ask || null; let model; try { model = inv || (words ? { kind: 'words', ans: ansCore(src.answer), html: own ? own.html : cardPicHTML(it) || seeOf(it, src) } : dcm || buildModel(src)); } finally { SKIPN = 0; SHARES = false; ASK = null; }
     // steps that count the card's rods, rows or jars keep that picture: the "digits move left" chart is another way
     if (!pvw && src.from === 'write' && !src.example && (modelVis(model) === 'eq' || (modelVis(model) === 'shift' && !/\b(digits?|zero|place value)\b/i.test(src.steps.map(x => x.text).join(' '))))) { const cp = cardPicHTML(it) || seeOf(it, src); if (cp) { words = true; model = { kind: 'words', ans: ansCore(src.answer), html: cp }; } }
@@ -3828,6 +3953,10 @@
       if (both && L) { const seen = (L.text + ' ' + (L.change || '')).replace(/\s*[\/\u2044]\s*/g, '\u2044').replace(/\s+/g, ' ');
         if (!both.split(' = ').every(x => seen.includes(x.replace(/\s+[A-Za-z]+$/, '')))) { const c = L.change || '', a = ansCore(src.answer);
           L.change = c.endsWith(a) ? c.slice(0, c.length - a.length) + both : c ? c + ' · ' + both : both; if (L.say) L.say = L.say.replace(/\s*$/, '') + ' ' + both + '.'; } } } catch (e) { }
+    // a question written for one step (steps-write "asks": {"n": how many steps, "2": the question of the third step}): the class
+    // answers before the step shows. Left out when the steps are not the ones it was written for (lessons/_kit/steps_ask.py)
+    { const Z = src.steps, m = Z.length; if (m > 2 && Z[m - 1].text && Z[m - 1].text === Z[m - 2].text) Z.splice(m - 2, 1); }   // the answer is said once
+    try { const A = src.example ? null : ((src.write || await writeOf(it.q)) || {}).asks; if (A && A.n === src.steps.length) src.steps.forEach((x, i) => { if (A[i]) x.own = A[i]; }); } catch (e) { }
     return it.data;
   }
   // the last step's line in the Guide: ASK is a question, and the reason is what the teacher listens for (it stood in ASK itself)
@@ -4283,7 +4412,10 @@
     let qtext = cs ? (cs.stem + ' \u0001 ' + cs.after).trim() : data.src.prompt;   // \u0001: where the choices go
     // a number sentence with nothing after its = ("10 + 10 + 10 ="; round 6): an answer box there, filled on the last step
     if (!/□/.test(qtext) && !data.src.example && nums(ansCore(data.src.answer || '')).length === 1 && !/[⁄\/%]/.test(qtext + ' ' + (data.src.answer || '')) && /\d\s*[+−\-×÷*]\s*\d[\d\s+−\-×÷*]*=\s*$/.test(qtext.trim())) qtext = qtext.trim() + ' □';
-    qline.innerHTML = `<span class="ps-qt">${stackFr(noteHTML(qtext.replace(/\s*\.\s*\./g, '.').replace(/^[\s.]+|[\s.]+$/g, ''), given, [], false)).replace(/□/g, () => ansBox(boxes[bi], bi++, data))}</span>`;
+    // number sentences on their own lines on the slide ("8 + □ = 15", "7 + □ = 15") come here as one line: each keeps together, with a gap before it
+    qtext = qtext.replace(/(=\s*(?:\d[\d,]*(?:\.\d+)?|□))\s+(?=(?:\d[\d,]*(?:\.\d+)?|□)\s*[+−×÷]\s*(?:\d|□))/g, '$1 \u0002 ');
+    const qh = stackFr(noteHTML(qtext.replace(/\s*\.\s*\./g, '.').replace(/^[\s.]+|[\s.]+$/g, ''), given, [], false)).replace(/□/g, () => ansBox(boxes[bi], bi++, data));
+    qline.innerHTML = `<span class="ps-qt">${qh.split(/\s*\u0002\s*/).map((t, j) => j ? `<span class="ps-eqs">${t}</span>` : t).join(' ')}</span>`;
     if (cs) { const qt = qline.querySelector('.ps-qt'); qt.innerHTML = qt.innerHTML.replace('\u0001', `<span class="ps-chs">${cs.ch.map((t, j) => `<span class="ps-ch" data-i="${j}">${esc(t)}</span>`).join('')}</span>`); }
     // a box after a whole sentence ("Multiply 24 × 15."): room before it, and wide enough to look like a place for the answer
     qline.querySelectorAll('.ps-abox').forEach(b => { const t = b.previousSibling; if (t && t.nodeType === 3 && /[.!?]\s*$/.test(t.data) && b.querySelectorAll(':scope>.jd').length === 1) b.classList.add('ps-after'); });
@@ -4742,7 +4874,7 @@
       b.el.classList.toggle('ps-fill-now', want && at === k);
     });
     if (st.cs && st.cs.rights.length) { (st.box || document).querySelectorAll('.ps-q .ps-ch').forEach(c => c.classList.toggle('ps-ch-on', st.cs.rights.includes(+c.dataset.i) && k >= M - 1)); }
-    st.box.querySelectorAll('.ps-ask .ps-ch[data-on]').forEach(c => c.classList.toggle('ps-ch-on', k >= M - 1));
+    st.box.querySelectorAll('.ps-ask .ps-ch[data-on]').forEach(c => { const at = steps.findIndex(x => x.text === `Circle ${c.textContent}.`); c.classList.toggle('ps-ch-on', k >= (at < 0 ? M - 1 : at)); });   // "Circle 4." as a step of its own: ringed right there
     // the given numbers the step uses light up in the problem line too
     const s = steps[k] || {}, lit = s.lit ? s.lit : nums(s.text + ' ' + (s.change || ''));
     st.box.querySelectorAll('.ps-q .ps-r-given').forEach(e => { const v = +e.textContent.replace(/,/g, ''); e.classList.toggle('ps-lit', lit.some(x => near(x, v))); });
@@ -4920,6 +5052,7 @@
   function askOf(text, o) {
     if (window.AWSAJ_ASK_OFF) return null;   // checks that go one step a click
     o = o || {}; const t0 = String(text || ''), t = t0.replace(/\u00a0/g, ' '), from = o.from || 0;
+    if (o.own) return from ? null : { text: o.own, res: null, more: [], at: t.length, own: true };   // a question written for this step (steps-write "asks")
     if (o.split) return from ? null : { text: o.split, res: null, more: nums(t.slice(o.split.length)).map(fmt), at: t.length };
     if (/^\s*check\b/i.test(t) || /\b(true|false|wrong|right|correct|mistake|we know)\b/i.test(t)) return null;
     const val = x => String(x).replace(/^(?:QR |\$)/, '').replace(/\u2044/g, '/').replace(/[%\u00b0]$/, ''), said = String(o.said || '').replace(/\u00a0/g, ' ').replace(/\u2044/g, '/'), NV = /\d+ \d+\/\d+|\d+\/\d+|(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?/g, vals = x => String(x || '').replace(/\u2044/g, '/').match(NV) || [], P = vals(o.prompt), A = vals(o.ans).concat(nums(o.ans || '').map(fmt));
@@ -4989,8 +5122,8 @@
     cuStop(st);
     k = Math.max(0, Math.min(M - 1, k)); st.k = k;
     const wasAsk = !!st.ask, S0 = data.src.steps, sk = S0[k] || {};
-    const ask = st.ask = first && st.view !== 'all' && !sk.decide && !(MGC[st.it.q] || {})[k] ? askOf(sk.text, { split: sk.split, said: S0.slice(0, k).map(x => x.text).join(' '), prompt: data.src.prompt, ans: ansCore(data.src.answer), known: k < M - 1, last: k === M - 1, from: +first === first ? first : 0 }) : null;
-    const kp = ask && k === M - 1 && k ? k - 1 : k, atEnd = k === M - 1 && !ask;   // the last step asks over the work done so far
+    const ask = st.ask = first && st.view !== 'all' && !sk.decide && !(MGC[st.it.q] || {})[k] ? askOf(sk.text, { own: sk.own, split: sk.split, said: S0.slice(0, k).map(x => x.text).join(' '), prompt: data.src.prompt, ans: ansCore(data.src.answer), known: k < M - 1, last: k === M - 1, from: +first === first ? first : 0 }) : null;
+    const kp = ask && (k === M - 1 || ask.own) && k ? k - 1 : k, atEnd = k === M - 1 && !ask;   // the last step, and a question written by hand, ask over the work done so far
     const part = partOfStep(pl, k), ansNums = nums(ansCore(data.src.answer));   // the answer itself, not its working in brackets
     // the pictures: one per part, up to the current part (a later part shows from its first step)
     const wrap = box.querySelector('.ps-parts');
@@ -5068,7 +5201,7 @@
     if (st.short) shortLook(st);
     const gl = stepGuide(data)[k] || {}, P1 = st.pre && window.AwsajCPA ? st.pre.lines.length : 0;   // the Guide (guide3.js) follows the whole walk: Make it, See it, Write it, Know it
     window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: gl.part || part + 1, step: k + 1, total: M, guide: gl,
-      stage: 'write', at: P1 + k + 1, of: P1 ? P1 + M + 1 : M, stAt: k + 1, stOf: M, text: sk.text, ask: ask ? ask.text : '' } }));
+      stage: 'write', at: P1 + k + 1, of: P1 ? P1 + M + 1 : M, stAt: k + 1, stOf: M, text: sk.text, ask: ask ? ask.text : '', own: !!(ask && ask.own) } }));
   }
   // rounding's "You decide" (M14, mockup D from A step 3): Rest or Up, tapped before the next step shows what happens; the
   // choice is answered (Yes, or Look again) and kept while the steps are open
@@ -5273,7 +5406,8 @@
     return cs ? [f(cs.stem), `<span class="ps-chs">${cs.ch.map(t => `<span class="ps-ch">${esc(t)}</span>`).join('')}</span>`, f(cs.after)].filter(Boolean).join(' ') : f(src.prompt);
   }
   // the problem's number as the slide shows it
-  function shortNum(it) { const e = it.el.querySelector('.num, .qn, .pnum'), m = e && /\d+/.exec(e.textContent) || /^[a-z]+-(\d+)$/.exec(it.q); return !m ? '' : e && m[1] === undefined ? m[0] : String(+m[1] + 1); }
+  // the number the class sees on the slide: Extra Practice 6 is key youdo-8, and showed a blue 9 (27 Dec)
+  function shortNum(it) { const lb = /^(?:You Do|Extra Practice|Exit) (\d+)/.exec(((((window.LESSON || {}).guideProblems || {})[it.q]) || {}).label || ''); if (lb) return lb[1]; const e = it.el.querySelector('.num, .qn, .pnum'), m = e && /\d+/.exec(e.textContent) || /^[a-z]+-(\d+)$/.exec(it.q); return !m ? '' : e && m[1] === undefined ? m[0] : String(+m[1] + 1); }
   // the part of the slide's room in sight: a slide that is zoomed in (Focus) runs on under the pens, the Guide and the bars, and the
   // window with it, so its buttons were cut off (26 Dec)
   function shortRoom(w) {
@@ -5294,7 +5428,7 @@
     return on;
   }
   const shOf = (st, k) => Math.max(0, st.grp.findIndex(g => g.indexOf(k) >= 0));
-  const shAsk = (st, k) => { const S0 = st.data.src.steps, M = S0.length; return askOf((S0[k] || {}).text, { split: S0[k].split, said: S0.slice(0, k).map(x => x.text).join(' '), prompt: st.data.src.prompt, ans: ansCore(st.data.src.answer), known: k < M - 1, last: k === M - 1, from: 0 }); };
+  const shAsk = (st, k) => { const S0 = st.data.src.steps, M = S0.length; return askOf((S0[k] || {}).text, { own: S0[k].own, split: S0[k].split, said: S0.slice(0, k).map(x => x.text).join(' '), prompt: st.data.src.prompt, ans: ansCore(st.data.src.answer), known: k < M - 1, last: k === M - 1, from: 0 }); };
   // a card: its question first (when one of its steps asks), else the whole card
   function shGroup(st, g, first) { const G = st.grp[Math.max(0, Math.min(st.grp.length - 1, g))], j = first ? G.find(k => shAsk(st, k)) : null; st.kn = false; st.pi = -1; if (j != null) show(st, j, true); else show(st, G[G.length - 1], false); }
   function shNext(st) {
@@ -5341,7 +5475,9 @@
     st.grp.forEach((G, i) => { if (i > g) return; const now = i === g, K = now ? G.filter(k => k <= st.k) : G;
       C.push(card(P0 + i, shortWords(st, K.map(k => now && st.ask && k === st.k ? st.ask.text : src[k].text), K[K.length - 1] === M - 1 && !(now && st.ask), !now), K[K.length - 1] === M - 1 && !(now && st.ask) ? ' ps-clast' : '')); });
     if (st.kn) { const w = box.querySelector('.ps-big .ps-w'), c = w ? w.cloneNode(true) : null; if (c) c.querySelectorAll('.cpa-tag').forEach(e => e.remove()); K0.innerHTML = c ? `<b class="ps-cn">${N}</b><span class="ps-cb">${c.innerHTML}</span>` : ''; }
-    K0.hidden = !st.kn; box.classList.toggle('ps-shknow', !!st.kn);   // Know it: a strip under the picture and the cards, so every step stays on screen
+    // no Know it card after the answer (exit tickets and others): its reason comes with the last step
+    const why = !st.kn && !st.know && !st.ask && g === st.grp.length - 1 && st.k === M - 1 && window.AwsajCPA && AwsajCPA.whyH ? AwsajCPA.whyH(st) : ''; if (why) K0.innerHTML = `<span class="ps-cb">${why}</span>`;
+    K0.classList.toggle('ps-whyonly', !!why); K0.hidden = !st.kn && !why; box.classList.toggle('ps-shknow', !!st.kn || !!why);   // Know it: a strip under the picture and the cards, so every step stays on screen
     if (at < P0 + st.grp.length - 1) C.push('<li class="ps-cnext" aria-hidden="true"></li>');
     L.innerHTML = C.join('');
     { const pa = box.querySelector('.ps-parts'); box.classList.toggle('ps-shnop', !pa.querySelector('svg, img, table') && !pa.textContent.trim() && !box.querySelector('.ps-cardpic')); }   // no picture: the cards in the middle
@@ -5466,7 +5602,7 @@
     const pl = st.data.plan, part = partOfStep(pl, st.k);
     const pre = st.pre ? st.pre.lines.length : 0, stage = st.kn ? 'know' : st.pi >= 0 ? st.pre.lines[st.pi].stage : 'write';
     return { open: true, ask: st.ask || null, problem: st.it.q, part: part + 1, parts: pl.parts.length, step: st.k + 1, total: pl.M, stage, pre: st.pi >= 0 ? st.pi + 1 : 0, preTotal: pre, mode: st.mode, short: st.short ? { at: st.pi >= 0 ? st.pi + 1 : (st.pre ? st.pre.lines.length : 0) + (st.kn ? st.grp.length : shOf(st, st.k)) + 1, of: (st.pre ? st.pre.lines.length : 0) + st.grp.length + (st.know ? 1 : 0), cards: st.grp } : null, view: st.view || 'step', count: st.cu ? { fact: st.cu.i + 1, of: st.cu.gs.length, answer: st.cu.ph === 1 } : null, source: st.data.src.from, why: st.data.src.why || '',
-      visual: (pl.parts[Math.min(part, pl.parts.length - 1)] || {}).vis || pl.model.kind, pic: pl.model.kind === 'pic' ? { objs: pl.model.pic.objs.length, parts: pl.model.pic.parts.map(x => x.color).join(','), acts: pl.model.acts.map(x => x.type + (x.objs.length ? ' ' + x.objs.join('+') : '')) } : null, steps: st.data.src.steps.map(s => s.text), goal: st.data.src.goal || '', lmodel: lessonModel() };
+      visual: (pl.parts[Math.min(part, pl.parts.length - 1)] || {}).vis || pl.model.kind, pic: pl.model.kind === 'pic' ? { objs: pl.model.pic.objs.length, parts: pl.model.pic.parts.map(x => x.color).join(','), deal: pl.model.deal ? { kind: pl.model.deal.kind, groups: (pl.model.deal.P || pl.model.deal.sets).length, each: pl.model.deal.each || pl.model.deal.sets[0].length, at: pl.model.deal.at } : null, acts: pl.model.acts.map(x => x.type + (x.objs.length ? ' ' + x.objs.join('+') : '')) } : null, steps: st.data.src.steps.map(s => s.text), goal: st.data.src.goal || '', lmodel: lessonModel() };
   }
   document.addEventListener('keydown', e => {
     if (!S.open) return;
@@ -5667,6 +5803,7 @@
   function go(k) { if (S.open) { S.open.pi = -1; S.open.kn = false; if (S.open.short) shGroup(S.open, shOf(S.open, (+k || 1) - 1), false); else show(S.open, (+k || 1) - 1); } return state(); }
 
   window.AwsajSteps = {
+    forget: q => { ['words', 'inv', 'skipped', 'rebuilt', 'picBad', 'bars', 'facts', 'unfitWhy'].forEach(k => { if (S[k] && typeof S[k] === 'object') delete S[k][q]; }); },   // the problem has new numbers (newnums.js)
     open: (q, o) => open(q, o), next, back, startOver, close: () => close(), state, go, goAt,
     _ask: askOf, _askMask: askMask, _col: colPic, _picTexts: picTexts, _fitQ: fitQ, _showPre: () => { if (S.open && S.open.pi >= 0) showPre(S.open); },
     _know: () => { const st = S.open; if (st && st.pre && window.AwsajCPA) showKnow(st); },   // cpa.js: the Know it chip   // cpa.js: a stage chip inside the Steps
@@ -5680,7 +5817,8 @@
     _resolve: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { inv: (S.inv || {})[q] || '', invSkip: d.src.invSkip || '', key: d.src.example ? '' : String((d.src.keys || [])[0] || ansCore(d.src.pageAns || '')), from: d.src.from, vis: d.model.kind === 'parts' ? d.model.parts.map(x => x && x.vis).join('+') : d.model.kind } : null, () => null) : Promise.resolve(null),
     _boxes: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { a: d.src.answer, p: d.src.prompt, an: (d.it.boxes || []).map(b => b.an || ''), v: (d.it.boxes || []).map((b, i) => String(ansVal(d, i) || '')) } : null, () => null) : Promise.resolve(null),
     // what every step asks before it answers (checks): {prompt, answer, steps: [{t, ask}]}
-    _asks: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { prompt: d.src.prompt, answer: d.src.answer, steps: d.src.steps.map((x, k, A) => ({ t: x.text, ask: x.decide ? null : askOf(x.text, { split: x.split, said: A.slice(0, k).map(y => y.text).join(' '), prompt: d.src.prompt, ans: ansCore(d.src.answer), known: k < A.length - 1, last: k === A.length - 1 }) })) } : null, () => null) : Promise.resolve(null),
+    _why: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? String(d.src.why || '') : '', () => '') : Promise.resolve(''),
+    _asks: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { prompt: d.src.prompt, answer: d.src.answer, steps: d.src.steps.map((x, k, A) => ({ t: x.text, ask: x.decide ? null : askOf(x.text, { own: x.own, split: x.split, said: A.slice(0, k).map(y => y.text).join(' '), prompt: d.src.prompt, ans: ansCore(d.src.answer), known: k < A.length - 1, last: k === A.length - 1 }) })) } : null, () => null) : Promise.resolve(null),
     picBad: () => Object.assign({}, S.picBad || {}), bars: () => Object.assign({}, S.bars || {}), facts: () => Object.assign({}, S.facts || {}),
     unfit: () => S.unfit.slice(), unfitWhy: () => Object.assign({}, S.unfitWhy), guideNew: () => S.guideNew.slice(), dropped: () => S.dropped.slice(),
     list: () => S.list.map(it => ({ q: it.q, kind: it.kind, sources: [it.m ? 'engine' : '', it.paper ? 'paper' : '', it.guide ? 'guide' : ''].filter(Boolean) })),
@@ -5709,8 +5847,8 @@
       S.byQ[q] = it; S.list.push(it);
     });
     const finish = async () => {
-      // no steps in the lesson itself, but checked ones with pictures in steps-write: they are its source (resolve reads them first)
-      for (const it of S.list) if (!(it.m || it.guide || it.paper)) { const w = await writeOf(it.q); it.write = !!(w && (w.pic || L.paper) && (w.steps || []).length); }
+      // no steps in the lesson itself, but checked ones with pictures (or "show": true) in steps-write: they are its source (resolve reads them first)
+      for (const it of S.list) if (!(it.m || it.guide || it.paper)) { const w = await writeOf(it.q); it.write = !!(w && (w.pic || w.show || L.paper) && (w.steps || []).length); }
       S.list = S.list.filter(it => { if (it.m || it.guide || it.paper || it.write || ownSrc(it)) return true; delete S.byQ[it.q]; return false; });
       S.list.forEach(placeButton);
       window.AwsajSteps.ready = true;

@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "7 − 2 = 5, but the answer has 4 ones.",
-   "ask": "Is there an exchange in the tenths?",
+   "say": "Exchange 1 one for 10 tenths.",
+   "ask": "Are there enough tenths to subtract?",
    "look_for": {
-    "right": "7.15 − 2.45 = 4.70 · 7.25 − 2.55 = 4.70 · 7.65 − 2.95 = 4.70. The second digit is 3 more. There are 7 ways.",
-    "mistake": "Makes the first digit bigger, so there is no exchange."
+    "right": "7.15 − 2.45 = 4.70 · 7.65 − 2.95 = 4.70. The second digit is always 3 more. There are 7 ways.",
+    "mistake": "Writes 8, because 8 − 1 = 7."
    }
   }
  ]

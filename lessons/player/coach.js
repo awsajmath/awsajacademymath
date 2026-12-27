@@ -9,7 +9,7 @@
    - the top folds to one thin strip (Back, the part track, the timer chip; one tap expands it again);
    - the pacing timer: a small chip at the top right, left of Print ("We Do 5:48 / 10" and a thin line colored gently for
      on time, ahead or behind); a tap opens a popover with the lesson total, Pause and Plan (which parts and minutes,
-     defaults per grade). It stays in the thin strip. Plan, folds and the toolbar state are remembered on this device (localStorage
+     the bar's minutes unless changed). It stays in the thin strip. Plan, folds and the toolbar state are remembered on this device (localStorage
      awsajPlayer:coach); the clock itself is kept per lesson for the day. */
 (function () {
   'use strict';
@@ -23,7 +23,9 @@
   const LY = () => root.classList.contains('ly44');
   const rowH = () => (LY() ? 46 : ROW0), barH = () => (LY() ? 56 : BAR0);          // layout C (Tim, 6 Dec): no bottom bar: the buttons sit at the foot of the side panel
   const PARTS = ['Warm-up', 'I Do', 'We Do', 'You Do', 'Exit'];
-  // minutes per part, by grade (Tim: PK4 shorter)
+  // One set of minutes (Tim, 26 Dec, "The minutes in the bar"): the clock counts to the minutes on the lesson parts row
+  // (partbar.js minutes()), and the teacher's own Plan changes both. DEF, the minutes per grade before that, is only the
+  // fallback and the way to know an old saved plan that never changed a part's minutes.
   const DEF = { PK: [4, 5, 7, 6, 3], K: [5, 6, 8, 8, 3], G1: [5, 8, 10, 12, 5], G2: [5, 8, 10, 12, 5], G3: [5, 10, 10, 15, 5], G4: [5, 10, 10, 15, 5], G5: [5, 10, 10, 15, 5] };
   const grade = String(L.grade || '').toUpperCase().replace(/^PK.*/, 'PK');
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -37,9 +39,14 @@
   function plan() {
     if (CU()) return CU().plan();
     const per = (st.plan && st.plan[grade]) || {};
-    const d = DEF[grade] || DEF.G3;
-    return PARTS.map((n, i) => ({ name: n, min: per[n] && per[n].min > 0 ? +per[n].min : d[i], on: per[n] ? per[n].on !== false : true }));
+    const d = DEF[grade] || DEF.G3, bar = window.AwsajParts && window.AwsajParts.minutes && window.AwsajParts.minutes();
+    // before 26 Dec a saved plan kept every part's minutes, changed or not: the old default is not a choice (own = set since)
+    const own = (o, i) => (o && o.min > 0 && (o.own || +o.min !== d[i]) ? +o.min : 0);
+    return PARTS.map((n, i) => ({ name: n, min: own(per[n], i) || (bar && bar[n]) || d[i], on: per[n] ? per[n].on !== false : true }))
+      .filter(p => !bar || !Object.keys(bar).length || bar[p.name]);      // only the parts this lesson has
   }
+  // with 2 or 3 groups: one clock for the group's time, 20 or 13 minutes (short.js)
+  const GR = () => { const S = window.AwsajShort; return !CU() && S && S.on && S.on() ? S.groupMin() : 0; };
 
   /* ---------------------------------------------------------------- the frame */
   let row, handle, timer, topT, backT;
@@ -77,7 +84,7 @@
     const now = Date.now(), dt = Math.min(5000, now - last); last = now;
     const pn = partNow();
     if (pn && !clock.paused && document.visibilityState === 'visible') {
-      clock.all += dt; clock.parts[pn] = (clock.parts[pn] || 0) + dt;
+      clock.all += dt; clock.parts[pn] = (clock.parts[pn] || 0) + dt; if (GR()) clock.group = (clock.group || 0) + dt;
       tick.n = (tick.n || 0) + 1; if (tick.n % 5 === 0) saveClock();
     }
     drawTimer(pn);
@@ -94,6 +101,7 @@
   // the chip in the top bar (left of Print; in the thin strip when the top is folded): "We Do 5:48 / 10" and a thin line
   function drawTimer(pn) {
     if (!timer) return;
+    if (GR()) return drawGroup();
     const pl = plan().filter(p => p.on), total = pl.reduce((a, p) => a + p.min, 0);
     const cur = pl.find(p => p.name === pn), pe = cur ? clock.parts[pn] || 0 : 0, pc = pace(pn);
     timer.className = 'pc-' + pc.cls + (clock.paused ? ' paused' : '');
@@ -105,13 +113,22 @@
       `<i class="ch-line"><i style="width:${cur ? Math.min(100, 100 * pe / (cur.min * 60000)) : Math.min(100, 100 * clock.all / Math.max(1, total * 60000))}%"></i></i>`;
     if (pop && !pop.hidden) drawPop(pn);
   }
+  function drawGroup() {
+    const min = GR(), t = clock.group || 0, over = t > min * 60000;
+    timer.className = 'pc-' + (over ? 'behind' : 'ok') + (clock.paused ? ' paused' : '');
+    timer.title = 'This group ' + mmss(t) + ' of ' + min + ' min. Tap for Pause and Next group.';
+    timer.innerHTML = `${icon(clock.paused ? 'pause' : 'clock')}<span class="ch-t">${LY() ? `<small class="ch-k">Group clock</small><span>${mmss(t)} / ${min} min</span>` : `<b>Group</b> ${mmss(t)} / ${min}`}</span><i class="ch-line"><i style="width:${Math.min(100, 100 * t / (min * 60000))}%"></i></i>`;
+    if (pop && !pop.hidden) drawPop(null);
+  }
   // the chip's popover: the lesson total, the pace, Pause and Plan
   let pop;
   function drawPop(pn) {
+    const pause = `<button type="button" data-ct="pause">${icon(clock.paused ? 'play' : 'pause')}<span>${clock.paused ? 'Start' : 'Pause'}</span></button>`;
+    if (GR()) return void (pop.innerHTML = `<div class="cpo-r"><b>This group</b><span>${mmss(clock.group || 0)} of ${GR()} min</span></div><div class="cpo-f">${pause}<button type="button" data-ct="group">${icon('rotate-ccw')}<span>Next group</span></button></div>`);
     const pl = plan().filter(p => p.on), total = pl.reduce((a, p) => a + p.min, 0), cur = pl.find(p => p.name === pn), pc = pace(pn);
     pop.innerHTML = (cur ? `<div class="cpo-r"><b>${esc(pn)}</b><span>${mmss(clock.parts[pn] || 0)} of ${cur.min} min</span></div>` : `<div class="cpo-r cpo-idle">${pn ? esc(pn) + ' is not in the plan' : 'The clock starts at the warm-up'}</div>`) +
       `<div class="cpo-r"><b>Lesson</b><span>${mmss(clock.all)} of ${total} min</span></div>` + (pc.txt ? `<div class="cpo-pace pc-${pc.cls}">${pc.txt}</div>` : '') +
-      `<div class="cpo-f"><button type="button" data-ct="pause">${icon(clock.paused ? 'play' : 'pause')}<span>${clock.paused ? 'Start' : 'Pause'}</span></button><button type="button" data-ct="plan">${icon('settings')}<span>Plan</span></button></div>`;
+      `<div class="cpo-f">${pause}<button type="button" data-ct="plan">${icon('settings')}<span>Plan</span></button></div>`;
   }
   function openPop(on) {
     if (!pop) { pop = document.createElement('div'); pop.id = 'coachPop'; pop.setAttribute('role', 'dialog'); pop.setAttribute('aria-label', 'Pacing timer'); pop.hidden = true; document.body.appendChild(pop); pop.addEventListener('click', onTimer); }
@@ -124,23 +141,25 @@
   function openPlan() {
     if (!planBox) { planBox = document.createElement('div'); planBox.id = 'coachPlan'; planBox.setAttribute('role', 'dialog'); planBox.setAttribute('aria-label', 'Lesson plan'); document.body.appendChild(planBox); planBox.addEventListener('click', onPlan); planBox.addEventListener('input', onPlanInput); }
     const pl = plan();
-    planBox.innerHTML = `<div class="cp-h"><b>Plan for this lesson</b><span>What you mean to go through, and the minutes for each part. ${esc(L.gradeName || grade)} default: ${(DEF[grade] || DEF.G3).reduce((a, b) => a + b, 0)} min.</span></div>` +
+    planBox.innerHTML = `<div class="cp-h"><b>Plan for this lesson</b><span>What you mean to go through, and the minutes for each part. Your changes show on the lesson bar and on the clock, in every ${esc(L.gradeName || grade)} lesson.</span></div>` +
       pl.map(p => `<div class="cp-r${p.on ? '' : ' off'}" data-p="${esc(p.name)}"><label class="cp-on"><input type="checkbox" ${p.on ? 'checked' : ''} data-k="on"><span>${esc(p.name)}</span></label>` +
         `<button type="button" class="cp-pm" data-d="-1" aria-label="One minute less">−</button><input type="number" min="1" max="60" value="${p.min}" data-k="min" aria-label="${esc(p.name)} minutes"><span class="cp-u">min</span><button type="button" class="cp-pm" data-d="1" aria-label="One minute more">+</button></div>`).join('') +
       `<div class="cp-f"><span class="cp-tot">In all: <b>${pl.filter(p => p.on).reduce((a, p) => a + p.min, 0)} min</b></span><button type="button" data-cp="reset">Defaults</button><button type="button" data-cp="clock">Restart the clock</button><button type="button" class="go" data-cp="done">Done</button></div>`;
     planBox.hidden = false;
   }
+  const bar = () => { try { window.AwsajParts.render(); } catch (e) { } };
   function setPart(name, o) {
     st = get(); const all = st.plan || {}; const g = all[grade] || {};
-    const p = plan().find(x => x.name === name); g[name] = Object.assign({ min: p.min, on: p.on }, g[name] || {}, o);
-    all[grade] = g; put({ plan: all }); st = get();
+    const p = plan().find(x => x.name === name); const was = g[name] || {}, i = PARTS.indexOf(name), old = was.min > 0 && (was.own || +was.min !== (DEF[grade] || DEF.G3)[i]) ? { min: was.min, own: 1 } : {};
+    g[name] = Object.assign({ on: p.on }, old, o, o.min ? { own: 1 } : {});      // the minutes only when the teacher changed them
+    all[grade] = g; put({ plan: all }); st = get(); bar();
   }
   function onPlan(e) {
     const pm = e.target.closest('.cp-pm');
     if (pm) { const r = pm.closest('.cp-r'), p = plan().find(x => x.name === r.dataset.p); setPart(r.dataset.p, { min: Math.max(1, Math.min(60, p.min + +pm.dataset.d)) }); openPlan(); drawTimer(partNow()); return; }
     const b = e.target.closest('[data-cp]'); if (!b) return;
-    if (b.dataset.cp === 'reset') { st = get(); const all = st.plan || {}; delete all[grade]; put({ plan: all }); st = get(); openPlan(); }
-    else if (b.dataset.cp === 'clock') { clock = { day: today(), all: 0, parts: {}, paused: false }; saveClock(); }
+    if (b.dataset.cp === 'reset') { st = get(); const all = st.plan || {}; delete all[grade]; put({ plan: all }); st = get(); bar(); openPlan(); }
+    else if (b.dataset.cp === 'clock') restartClock();
     else if (b.dataset.cp === 'done') planBox.hidden = true;
     drawTimer(partNow());
   }
@@ -155,6 +174,7 @@
   function onTimer(e) {
     const b = e.target.closest('[data-ct]'); if (!b) return;
     if (b.dataset.ct === 'pause') { clock.paused = !clock.paused; saveClock(); }
+    if (b.dataset.ct === 'group') { clock.group = 0; clock.paused = false; saveClock(); }
     if (b.dataset.ct === 'plan') { openPop(false); return openPlan(); }
     drawTimer(partNow());
   }
@@ -194,9 +214,10 @@
     frame();
     setInterval(tick, 1000); tick(); addEventListener('pagehide', saveClock);
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && planBox && !planBox.hidden) { planBox.hidden = true; e.stopPropagation(); } else if (e.key === 'Escape' && pop && !pop.hidden) { openPop(false); e.stopPropagation(); } }, true);
-    C.ready = true;
+    C.ready = true; bar();
   })();
-  Object.assign(C, { foldBar, setThin, plan, clock: () => clock, openPlan, openPop, frame });
+  const restartClock = () => { clock = { day: today(), all: 0, parts: {}, group: 0, paused: false }; saveClock(); drawTimer(partNow()); };
+  Object.assign(C, { restartClock, foldBar, setThin, plan, clock: () => clock, openPlan, openPop, frame });
 })();
 
 /* The one-top-bar lesson screen (Tim, 19 Dec: design review 44, "Option A, One strong top bar", picture
@@ -241,7 +262,9 @@
   }
   function kicker() {
     const w = window.AwsajSeq && window.AwsajSeq.where ? window.AwsajSeq.where() : null;
-    const g = (w && w.grade) || L.gradeName || (L.grade ? 'Grade ' + String(L.grade).replace(/^G/i, '') : '');
+    // opened from a class's calendar (?cg=G5): that class's grade, as on the title slide (seqbar.js)
+    const cg = (/[?&]cg=(PK|K|G[1-5])(?:&|$)/i.exec(location.search) || [])[1], cgn = cg ? ({ PK: 'PK4', K: 'Kindergarten' }[cg.toUpperCase()] || 'Grade ' + cg.slice(1)) : '';
+    const g = (w && w.grade) || cgn || L.gradeName || (L.grade ? 'Grade ' + String(L.grade).replace(/^G/i, '') : '');
     // re-audit 20 Dec (R01): "Week 15 · lesson 38 of 40" from the school calendar (seqbar.js where().cal, home/when.js);
     // a lesson that is not on the calendar: its place in its unit
     if (w && w.cal && w.di) return [w.week || g, 'lesson ' + w.di + ' of ' + w.dn].filter(Boolean).join(' · ');

@@ -33,6 +33,7 @@
   "answer": "70 + 20 = 90."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "How many parts are shaded? Is that the top number?"},
   "goal": "We find: what fraction is shaded?",
   "steps": [
    "Count all the equal parts: 4. That is the bottom number.",
@@ -48,6 +49,7 @@
   "answer": "3/4 is shaded, which is 3 fourths (quarters)."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Count on from 4 to 10. How many is that?"},
   "goal": "We find: 4 + ? = 10",
   "steps": [
    "The whole is 10. One part is 4.",
@@ -124,6 +126,7 @@
   "keep": [{"k": "open", "stops": ["65", "70", "100"], "at": [0, 15, 60], "jumps": [[0, 1, "+5"], [1, 2, "+30"]]}, {"k": "open", "stops": ["17", "20", "100"], "at": [0, 15, 60], "jumps": [[0, 1, "+3"], [1, 2, "+80"]]}, {"k": "gk", "p": [["eq", "5 + 30 = [?]", 34], ["eq", "3 + 80 = [?]", 34]]}, {"k": "gk", "p": [["eq", "65 + [35] = 100", 34], ["eq", "17 + [83] = 100", 34]]}]
  },
  "wedo-1": {
+  "asks": {"n": 6, "2": "64 + 46: how many ones and tens? Do they make 100?"},
   "goal": "We decide: which pairs make 100?",
   "steps": [
    "The ones must make 10 and the tens must make 9.",

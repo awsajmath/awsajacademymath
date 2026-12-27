@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 5, "3": "Are all 4 sides the same length?"},
   "goal": "We find: which shape is the square.",
   "steps": [
    "Look at each shape.",
@@ -17,6 +18,7 @@
   "answer": "The square is in the middle."
  },
  "warm-0": {
+  "asks": {"n": 3, "2": "What does the last number tell us?"},
   "goal": "We find: how many stars?",
   "steps": [
    "Touch each star once.",
@@ -32,6 +34,7 @@
   "answer": "There are 7 stars."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which pencil goes further?"},
   "goal": "We decide: which pencil is longer?",
   "steps": [
    "They start at the same line.",
@@ -46,6 +49,7 @@
   "answer": "The top pencil is longer."
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Which is greater: 7 or 10?"},
   "goal": "We decide: which line is longer?",
   "steps": [
    "Measure A from 0: 7 cm.",
@@ -62,6 +66,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Which is greater: 6 or 11?"},
   "goal": "We decide: which ribbon is longer?",
   "steps": [
    "Measure A from 0: 6 cm.",
@@ -78,6 +83,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which is greater: 5 or 8?"},
   "goal": "We decide: which line is longer?",
   "steps": [
    "Measure A from 0: 5 cm.",
@@ -94,6 +100,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "Do we count the jumps or the marks?"},
   "goal": "We find: how long the straw is in cm.",
   "steps": [
    "One end of the straw is lined up with 0.",
@@ -325,6 +332,7 @@
   "fill": ["4"]
  },
  "youdo-6": {
+  "asks": {"n": 3, "2": "How many cm from 1 to 10?"},
   "goal": "We decide: is Joud right?",
   "steps": [
    "The strip does not start at 0. It starts at 1.",
@@ -357,6 +365,7 @@
   "fill": ["9"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Which number is between 7 and 10?"},
   "goal": "We find: how long Nasser's line could be.",
   "steps": [
    "6 is not longer than 7.",
@@ -422,6 +431,7 @@
   "fill": ["7"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Which number is between 5 and 9?"},
   "goal": "We find: how tall Saad's tower could be.",
   "steps": [
    "4 is not taller than 5.",
@@ -455,6 +465,7 @@
   "note": "6 cm and 8 cm are right too, but they are not choices."
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Which number is between 8 and 11?"},
   "goal": "We find: how long Maryam's line could be.",
   "steps": [
    "7 is not longer than 8.",
@@ -473,6 +484,7 @@
   "note": "10 cm is right too, but it is not a choice."
  },
  "youdo-9": {
+  "asks": {"n": 4, "1": "Must line B stop before or after 7?"},
   "goal": "We find: one that works.",
   "steps": [
    "Start line A at 0. Stop at 7.",
@@ -488,9 +500,10 @@
    "B is 4 cm."
   ],
   "answer": "A is 7 cm. B is 4 cm. A must have the greater number. Start at 0.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A is 7 cm. B is ? cm."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A is 7 cm. B is ? cm."]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M46 36H417M46 26v20M417 26v20", "r"], ["path", "M46 162H258M46 152v20M258 152v20", "b"]]}, {"k": "eq", "rows": ["A is 7 cm. B is 4 cm."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A is 7 cm. B is ? cm."]}]]], "write": [[{"k": "own", "marks": [["path", "M46 36H417M46 26v20M417 26v20", "r"]]}, {"k": "eq", "rows": ["A is 7 cm. B is ? cm."]}], [{"k": "own", "marks": [["path", "M46 36H417M46 26v20M417 26v20", "r"], ["path", "M46 162H258M46 152v20M258 152v20", "b"]]}, {"k": "eq", "rows": ["A is 7 cm. B is ? cm."]}], [{"k": "own", "marks": [["path", "M46 36H417M46 26v20M417 26v20", "r"], ["path", "M46 162H258M46 152v20M258 152v20", "b"], ["ring", 394.1, 73.5, 46.2, 35.5], ["ring", 234.3, 197.7, 46.2, 35.5]]}, {"k": "eq", "rows": ["A is 7 cm. B is ? cm."]}], [{"k": "own", "marks": [["path", "M46 36H417M46 26v20M417 26v20", "r"], ["path", "M46 162H258M46 152v20M258 152v20", "b"]]}, {"k": "eq", "rows": ["A is 7 cm. B is 4 cm."]}]]}
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "Which number is the other end near?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Find an eraser. Draw it.",
@@ -505,6 +518,6 @@
    "It is about 4 cm long."
   ],
   "answer": "It is about 4 cm long · It is about 9 cm long. Measure the real things again to check. Start at 0.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["It is about ? cm long."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["It is about ? cm long."]}], [{"k": "own"}, {"k": "eq", "rows": ["It is about ? cm long."]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M103 70h108v44h-108z", "r"], ["line", 133.0, 72, 133.0, 112, "k"], ["paint", "M361.5 74h207v36h-207z", "g"], ["line", 385.5, 76, 385.5, 108, "k"], ["line", 544.5, 76, 544.5, 108, "k"], ["paint", "M568.5 79L604.5 88v8L568.5 105z", "g"], ["line", 103.0, 142, 211.0, 142, "k"], ["line", 103.0, 132, 103.0, 152, "k"], ["line", 211.0, 132, 211.0, 152, "k"], ["t", 157.0, 178, "about 4 cm", "r", 28], ["t", 157.0, 40, "eraser", "k", 26], ["line", 361.5, 142, 604.5, 142, "k"], ["line", 361.5, 132, 361.5, 152, "k"], ["line", 604.5, 132, 604.5, 152, "k"], ["t", 483.0, 178, "about 9 cm", "r", 28], ["t", 483.0, 40, "crayon", "k", 26]]}, {"k": "eq", "rows": ["It is about 4 cm long.", "It is about 9 cm long."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["It is about ? cm long."]}]]], "write": [[{"k": "own", "marks": [["paint", "M103 70h108v44h-108z", "r"], ["line", 133.0, 72, 133.0, 112, "k"], ["t", 157.0, 40, "eraser", "k", 26]]}, {"k": "eq", "rows": ["It is about ? cm long."]}], [{"k": "own", "marks": [["paint", "M103 70h108v44h-108z", "r"], ["line", 133.0, 72, 133.0, 112, "k"], ["line", 103.0, 132, 103.0, 152, "k"], ["t", 157.0, 40, "eraser", "k", 26]]}, {"k": "eq", "rows": ["It is about ? cm long."]}], [{"k": "own", "marks": [["paint", "M103 70h108v44h-108z", "r"], ["line", 133.0, 72, 133.0, 112, "k"], ["line", 103.0, 142, 211.0, 142, "k"], ["line", 103.0, 132, 103.0, 152, "k"], ["line", 211.0, 132, 211.0, 152, "k"], ["t", 157.0, 178, "about 4 cm", "r", 28], ["t", 157.0, 40, "eraser", "k", 26]]}, {"k": "eq", "rows": ["It is about ? cm long."]}], [{"k": "own", "marks": [["paint", "M103 70h108v44h-108z", "r"], ["line", 133.0, 72, 133.0, 112, "k"], ["paint", "M361.5 74h207v36h-207z", "g"], ["line", 385.5, 76, 385.5, 108, "k"], ["line", 544.5, 76, 544.5, 108, "k"], ["paint", "M568.5 79L604.5 88v8L568.5 105z", "g"], ["line", 103.0, 142, 211.0, 142, "k"], ["line", 103.0, 132, 103.0, 152, "k"], ["line", 211.0, 132, 211.0, 152, "k"], ["t", 157.0, 178, "about 4 cm", "r", 28], ["t", 157.0, 40, "eraser", "k", 26], ["line", 361.5, 142, 604.5, 142, "k"], ["line", 361.5, 132, 361.5, 152, "k"], ["line", 604.5, 132, 604.5, 152, "k"], ["t", 483.0, 178, "about 9 cm", "r", 28], ["t", 483.0, 40, "crayon", "k", 26]]}, {"k": "eq", "rows": ["It is about 4 cm long.", "It is about 9 cm long."]}]]}
  }
 }

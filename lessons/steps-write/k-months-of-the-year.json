@@ -15,6 +15,7 @@
   "answer": "The next number is 12."
  },
  "warm-3": {
+  "asks": {"n": 5, "3": "Does a circle have corners?"},
   "goal": "We find: which shape is the circle.",
   "steps": [
    "Look at each shape.",
@@ -47,6 +48,7 @@
   "answer": "3 + 2 = 5."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which number do we say for Saturday?"},
   "goal": "We find: how many days are in a week.",
   "steps": [
    "Say the days, Sunday to Saturday.",
@@ -62,6 +64,7 @@
   "answer": "There are 7 days in a week."
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "Which number do we say for December?"},
   "goal": "We find: how many months are in a year.",
   "steps": [
    "Say the months, January to December.",
@@ -277,6 +280,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "Which months come after October?"},
   "goal": "We decide: does a year have 10 months?",
   "steps": [
    "Say the months from January to December.",
@@ -293,6 +297,7 @@
   "answer": "False. A year has 12 months."
  },
  "youdo-0": {
+  "asks": {"n": 5, "2": "Which month starts the year?"},
   "goal": "We find: the first month of the year.",
   "steps": [
    "Say the months: January, February, March.",
@@ -308,6 +313,7 @@
   "answer": "January is the first month of the year."
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "Step back 1 from October. Which month?"},
   "goal": "We find: the month before October.",
   "steps": [
    "Say: August, September, October, November.",
@@ -323,6 +329,7 @@
   "answer": "September comes before October."
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Which numbers are under April 3?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Find Fri at the top.",
@@ -337,7 +344,7 @@
    "Circle 3, 10, 17 and 24."
   ],
   "answer": "April 3, 10, 17 and 24.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 471, 82, 58, 38, "r"], ["ring", 471, 128, 58, 38, "r"], ["ring", 471, 174, 58, 38, "r"], ["ring", 471, 220, 58, 38, "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 456.3, 43.6, 88.8, 33.7]]}, {"k": "own", "marks": [["ring", 471, 82, 58, 38, "r"]]}, {"k": "own", "marks": [["ring", 471, 82, 58, 38, "r"], ["ring", 471, 128, 58, 38, "r"], ["ring", 471, 174, 58, 38, "r"], ["ring", 471, 220, 58, 38, "r"]]}, {"k": "own", "marks": [["ring", 471, 82, 58, 38, "r"], ["ring", 471, 128, 58, 38, "r"], ["ring", 471, 174, 58, 38, "r"], ["ring", 471, 220, 58, 38, "r"]]}]}
  },
  "warm-1": {
   "goal": "We find: the number after 11.",
@@ -951,6 +958,7 @@
   ]
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "Which month comes next after April?"},
   "goal": "We find: the month after April.",
   "steps": [
    "Say the months in order.",
@@ -1222,6 +1230,7 @@
   ]
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "Which month is between January and March?"},
   "goal": "We find: the missing month.",
   "steps": [
    "Say the months in order.",
@@ -1625,6 +1634,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "Which month do we say before July?"},
   "goal": "We find: the month before July.",
   "steps": [
    "Say the months in order.",
@@ -1908,6 +1918,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "What does the top of the column say?"},
   "goal": "We find: the day of June 14.",
   "steps": [
    "Find 14 on the calendar.",
@@ -2127,6 +2138,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "Which month comes next after March?"},
   "goal": "We find: the month after March.",
   "steps": [
    "Say the months in order.",
@@ -2394,6 +2406,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "Which month is between May and July?"},
   "goal": "We find: the missing month.",
   "steps": [
    "Say the months in order.",
@@ -2903,6 +2916,7 @@
   ]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Which day is above the 3?"},
   "goal": "We find: the day of March 3.",
   "steps": [
    "Find 3 on the calendar.",
@@ -3122,6 +3136,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "Which month is between October and December?"},
   "goal": "We find: the missing month.",
   "steps": [
    "Say the months in order.",
@@ -3938,6 +3953,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Which month comes after November?"},
   "goal": "We decide: does a year have 11 months?",
   "steps": [
    "Say the months from January to December.",
@@ -4644,6 +4660,7 @@
   "ask": "Hamad says: “A year has 11 months.” Circle True or False. // {True|*False} // [12] months"
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Which day is above the 19?"},
   "goal": "We find: the day of November 19.",
   "steps": [
    "Find 19 on the calendar.",
@@ -4863,6 +4880,7 @@
   }
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "Which month comes after April?"},
   "goal": "We find: one that works.",
   "steps": [
    "My birthday is in April. Color April.",
@@ -4877,6 +4895,6 @@
    "Circle May."
   ],
   "answer": "Circle May. Colored April, circled May. After December comes January.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M320 8h106v72h-106z", "y"], ["t", 373, 44, "April", "k", 21], ["ring", 432, 14, 94, 60, "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["paint", "M320 8h106v72h-106z", "y"], ["t", 373, 44, "April", "k", 21]]}, {"k": "own", "marks": [["paint", "M320 8h106v72h-106z", "y"], ["t", 373, 44, "April", "k", 21], ["ring", 213.9, 7.1, 319.6, 72.8]]}, {"k": "own", "marks": [["paint", "M320 8h106v72h-106z", "y"], ["t", 373, 44, "April", "k", 21], ["ring", 428.7, 7.1, 104.8, 72.8]]}, {"k": "own", "marks": [["paint", "M320 8h106v72h-106z", "y"], ["t", 373, 44, "April", "k", 21], ["ring", 432, 14, 94, 60, "r"]]}]}
  }
 }

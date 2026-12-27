@@ -15,6 +15,7 @@
   "answer": "4 + 3 = 7."
  },
  "warm-3": {
+  "asks": {"n": 6, "5": "What is 4 more than 10?"},
   "goal": "We find: 1 ten and 4 ones = ?",
   "steps": [
    "1 ten is 10.",
@@ -30,6 +31,7 @@
   "answer": "1 ten and 4 ones is 14."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which hand tells the hour?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 12. That means o’clock.",
@@ -45,6 +47,7 @@
   "answer": "The time is 3 o’clock."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Which is more: 60 or 10?"},
   "goal": "We find: the longer time, 10 seconds or 1 minute.",
   "steps": [
    "Read the stopwatch: 60 seconds.",
@@ -61,6 +64,7 @@
   "answer": "1 minute is longer than 10 seconds."
  },
  "pre-0": {
+  "asks": {"n": 5, "2": "What do we eat in the morning?"},
   "goal": "We find: which comes first, lunch or breakfast?",
   "steps": [
    "We wake up in the morning.",
@@ -76,6 +80,7 @@
   "answer": "Breakfast comes first."
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "How many minutes are in 1 hour?"},
   "goal": "We decide: is 1 hour shorter than 1 minute?",
   "steps": [
    "In 1 minute the long hand moves 1 small mark.",
@@ -93,6 +98,7 @@
   "keep": [-1, 0, 1, {"k": "bar", "rows": [{"lab": "1 minute", "parts": [[1, "", "r"]]}, {"lab": "1 hour", "parts": [[60, "60 minutes", "b"]]}]}, [{"k": "bar", "rows": [{"lab": "1 minute", "parts": [[1, "", "r"]]}, {"lab": "1 hour", "parts": [[60, "60 minutes", "b"]]}]}, {"k": "cards", "items": ["True", "False"], "now": [1]}]]
  },
  "youdo-3": {
+  "asks": {"n": 5, "2": "How many seconds are in 1 minute?"},
   "goal": "We find: the longer time, 1 second or 1 minute.",
   "steps": [
    "1 second is like 1 clap.",
@@ -159,6 +165,7 @@
   "box": ["10"]
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "Which hand stops first?"},
   "goal": "We find: which hand is shorter.",
   "steps": [
    "Look at the 2 hands.",
@@ -183,6 +190,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "Is a clap short or long?"},
   "goal": "We find: the unit for 1 clap.",
   "steps": [
    "Clap 1 time.",
@@ -213,6 +221,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Is a night of sleep short or long?"},
   "goal": "We find: the unit for sleep at night.",
   "steps": [
    "We sleep all night.",
@@ -244,6 +253,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Is brushing like a shower or plane trip?"},
   "goal": "We find: the unit for brushing your teeth.",
   "steps": [
    "Brush all your teeth. It takes longer than a clap.",
@@ -274,6 +284,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Does faster mean more or less time?"},
   "goal": "We find: who was faster.",
   "steps": [
    "Ali took 9 seconds. Sara took 12 seconds.",
@@ -305,6 +316,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Is a blink short or long?"},
   "goal": "We find: the unit for a blink.",
   "steps": [
    "Blink 1 time.",
@@ -335,6 +347,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Is a school day short or long?"},
   "goal": "We find: the unit for a school day.",
   "steps": [
    "A school day has many lessons.",
@@ -365,6 +378,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Is lunch like a shower or plane trip?"},
   "goal": "We find: the unit for eating lunch.",
   "steps": [
    "Eat all your lunch. It takes longer than a clap.",
@@ -395,6 +409,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "Which number is over the s?"},
   "goal": "We find: how many seconds the stopwatch shows.",
   "steps": [
    "The m shows 00. That is no minutes.",
@@ -426,6 +441,7 @@
   "fill": ["12"]
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Which is least: 24, 9 or 12?"},
   "goal": "We find: who was fastest.",
   "steps": [
    "Read the times: Ali 24, Sara 9, Omar 12.",
@@ -457,6 +473,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Does faster mean more or less time?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Ali takes 10 seconds.",
@@ -488,6 +505,7 @@
   "keep": [{"k": "gk", "p": [["opt", ["seconds", "minutes", "hours"], {"per": 3}]]}, {"k": "gk", "p": [["em", "🦘", "jump 1 time"]]}, {"k": "gk", "p": [["opt", [["very short", "now"], "long", "very long"], {"per": 3}]]}, {"k": "gk", "p": [["opt", [["seconds", "now"], "minutes", "hours"], {"per": 3}]]}]
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Which is less: 11 or 8?"},
   "goal": "We find: who was faster.",
   "steps": [
    "Noor took 11 seconds. Hamad took 8 seconds.",
@@ -504,8 +522,9 @@
   "answer": "Hamad was faster. 8 seconds is less time than 11 seconds.",
   "pic": {"fp": "mmopap", "make": [["Make a row of cubes for Noor: 11 cubes.", {"k": "bar", "rows": [{"lab": "Noor", "n": [11, 1, "", "b"]}]}], ["Make a row of cubes for Hamad: 8 cubes.", {"k": "bar", "rows": [{"lab": "Noor", "n": [11, 1, "", "b"]}, {"lab": "Hamad", "n": [8, 1, "", "g"]}]}], ["1 cube is 1 second. Which row is less time?", {"k": "bar", "rows": [{"lab": "Noor", "n": [11, 1, "", "b"]}, {"lab": "Hamad", "n": [8, 1, "", "g"]}]}]], "see": [["Read the times. Noor: 11 seconds. Hamad: 8 seconds.", {"k": "own"}], ["Both start at 0. Mark when Noor stops: 11.", [{"k": "own", "marks": [["path", "M4,66 h410 v62 h-410 Z", "b"]], "h": 150}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[11, "Noor", "b"]]}]], ["Mark when Hamad stops: 8.", [{"k": "own", "marks": [["path", "M4,128 h410 v62 h-410 Z", "b"]], "h": 150}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[11, "Noor", "b"], [8, "Hamad", "g"]]}]], ["Faster means less time. Who stopped first?", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[11, "Noor", "b"], [8, "Hamad", "g"]]}]], ["So circle the name.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["Noor", "Hamad"]]]}]]], "first": true, "write": [{"k": "own"}, [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[11, "Noor", "b"], [8, "Hamad", "g"]]}], [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[11, "Noor", "b"], [8, "Hamad", "g"]]}], [{"k": "own", "marks": [["path", "M4,128 h410 v62 h-410 Z", "b"]]}, {"k": "gk", "p": [["opt", ["Noor", ["Hamad", "now"]]]]}]]}
  },
- "exit-1": {"goal": "We decide: is 1 minute 60 seconds?", "steps": ["Look at 1 minute on a stopwatch.", "The seconds count up from 0 to 60.", "60 seconds is 1 minute. The sentence says the same.", "So the sentence is True. Circle True."], "why": "60 seconds make 1 minute.", "say": ["Count the seconds to 60.", "60 seconds is 1 minute.", "It is True."], "answer": "True", "pic": {"fp": "1z0ce15", "first": true, "see": [["This bar is 1 minute.", {"k": "bar", "rows": [{"lab": "1 minute", "parts": [[60, "", "r"]]}]}], ["Now show the seconds under it. How many seconds fit?", {"k": "bar", "rows": [{"lab": "1 minute", "parts": [[60, "", "r"]]}, {"lab": "seconds", "parts": [[60, "?", "b"]]}]}]], "write": [{"k": "bar", "rows": [{"lab": "1 minute", "parts": [[60, "", "r"]]}]}, {"k": "bar", "rows": [{"lab": "1 minute", "parts": [[60, "", "r"]]}, {"lab": "seconds", "parts": [[60, "60 seconds", "b"]]}]}, {"k": "bar", "rows": [{"lab": "1 minute", "parts": [[60, "", "r"]]}, {"lab": "seconds", "parts": [[60, "60 seconds", "b"]]}]}, {"k": "bar", "rows": [{"lab": "1 minute", "parts": [[60, "", "r"]]}, {"lab": "seconds", "parts": [[60, "60 seconds", "b"]]}]}]}},
+ "exit-1": {"asks": {"n": 4, "2": "Is 60 seconds the same as 1 minute?"}, "goal": "We decide: is 1 minute 60 seconds?", "steps": ["Look at 1 minute on a stopwatch.", "The seconds count up from 0 to 60.", "60 seconds is 1 minute. The sentence says the same.", "So the sentence is True. Circle True."], "why": "60 seconds make 1 minute.", "say": ["Count the seconds to 60.", "60 seconds is 1 minute.", "It is True."], "answer": "True", "pic": {"fp": "1z0ce15", "first": true, "see": [["This bar is 1 minute.", {"k": "bar", "rows": [{"lab": "1 minute", "parts": [[60, "", "r"]]}]}], ["Now show the seconds under it. How many seconds fit?", {"k": "bar", "rows": [{"lab": "1 minute", "parts": [[60, "", "r"]]}, {"lab": "seconds", "parts": [[60, "?", "b"]]}]}]], "write": [{"k": "bar", "rows": [{"lab": "1 minute", "parts": [[60, "", "r"]]}]}, {"k": "bar", "rows": [{"lab": "1 minute", "parts": [[60, "", "r"]]}, {"lab": "seconds", "parts": [[60, "60 seconds", "b"]]}]}, {"k": "bar", "rows": [{"lab": "1 minute", "parts": [[60, "", "r"]]}, {"lab": "seconds", "parts": [[60, "60 seconds", "b"]]}]}, {"k": "bar", "rows": [{"lab": "1 minute", "parts": [[60, "", "r"]]}, {"lab": "seconds", "parts": [[60, "60 seconds", "b"]]}]}]}},
  "youdo-8": {
+  "asks": {"n": 3, "1": "Is lunch longer than a clap?"},
   "goal": "We find: one that works.",
   "steps": [
    "A clap is very fast. It takes seconds.",
@@ -518,6 +537,6 @@
    "Draw a clap and a lunch."
   ],
   "answer": "Draw a clap and a lunch. Seconds: clap, blink, jump. Minutes: eat lunch, have a bath.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M130.51 175.43L136.27 155.34L148.29 140.99L175.44 129.01L181.71 120.93L176.24 112.44L166.06 113.48L147.52 122.98L150.66 112.03L163.23 68.19L161.8 62.84L158.41 60.88L154.5 60.75L150.45 64.53L137.88 108.36L136.97 108.1L153.2 51.48L151.77 46.13L148.38 44.17L144.47 44.03L140.42 47.81L124.18 104.43L123.27 104.17L138.46 51.21L137.03 45.85L133.63 43.89L129.72 43.76L125.67 47.54L110.48 100.5L109.57 100.24L119.52 65.54L118.09 60.19L114.7 58.23L110.79 58.09L106.74 61.88L96.79 96.58L90.11 116.41L88.78 141.72L83.02 161.81z", "o"], ["paint", "M183.49 175.43L177.73 155.34L165.71 140.99L138.56 129.01L132.29 120.93L137.76 112.44L147.94 113.48L166.48 122.98L163.34 112.03L150.77 68.19L152.2 62.84L155.59 60.88L159.5 60.75L163.55 64.53L176.12 108.36L177.03 108.1L160.8 51.48L162.23 46.13L165.62 44.17L169.53 44.03L173.58 47.81L189.82 104.43L190.73 104.17L175.54 51.21L176.97 45.85L180.37 43.89L184.28 43.76L188.33 47.54L203.52 100.5L204.43 100.24L194.48 65.54L195.91 60.19L199.3 58.23L203.21 58.09L207.26 61.88L217.21 96.58L223.89 116.41L225.22 141.72L230.98 161.81z", "o"], ["line", 157.0, 16, 157.0, 34, "k"], ["line", 123.0, 14, 131.0, 30, "k"], ["line", 191.0, 14, 183.0, 30, "k"], ["paint", "M413 104a70 70 0 1 0 140 0a70 70 0 1 0 -140 0z", "y"], ["oval", 437.0, 58, 92, 92, "k"], ["paint", "M450 98a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M483 112a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "g"], ["line", 383.0, 52, 383.0, 160, "k"], ["path", "M371 46v22q12 14 24 0v-22", "k"], ["line", 583.0, 88, 583.0, 160, "k"], ["paint", "M570 68a13 20 0 1 0 26 0a13 20 0 1 0 -26 0z", "b"], ["t", 157.0, 200, "clap", "k", 26], ["t", 483.0, 200, "eat lunch", "k", 26]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["paint", "M130.51 175.43L136.27 155.34L148.29 140.99L175.44 129.01L181.71 120.93L176.24 112.44L166.06 113.48L147.52 122.98L150.66 112.03L163.23 68.19L161.8 62.84L158.41 60.88L154.5 60.75L150.45 64.53L137.88 108.36L136.97 108.1L153.2 51.48L151.77 46.13L148.38 44.17L144.47 44.03L140.42 47.81L124.18 104.43L123.27 104.17L138.46 51.21L137.03 45.85L133.63 43.89L129.72 43.76L125.67 47.54L110.48 100.5L109.57 100.24L119.52 65.54L118.09 60.19L114.7 58.23L110.79 58.09L106.74 61.88L96.79 96.58L90.11 116.41L88.78 141.72L83.02 161.81z", "o"], ["paint", "M183.49 175.43L177.73 155.34L165.71 140.99L138.56 129.01L132.29 120.93L137.76 112.44L147.94 113.48L166.48 122.98L163.34 112.03L150.77 68.19L152.2 62.84L155.59 60.88L159.5 60.75L163.55 64.53L176.12 108.36L177.03 108.1L160.8 51.48L162.23 46.13L165.62 44.17L169.53 44.03L173.58 47.81L189.82 104.43L190.73 104.17L175.54 51.21L176.97 45.85L180.37 43.89L184.28 43.76L188.33 47.54L203.52 100.5L204.43 100.24L194.48 65.54L195.91 60.19L199.3 58.23L203.21 58.09L207.26 61.88L217.21 96.58L223.89 116.41L225.22 141.72L230.98 161.81z", "o"], ["line", 157.0, 16, 157.0, 34, "k"], ["line", 123.0, 14, 131.0, 30, "k"], ["line", 191.0, 14, 183.0, 30, "k"], ["t", 157.0, 200, "clap", "k", 26]]}, {"k": "own", "marks": [["paint", "M130.51 175.43L136.27 155.34L148.29 140.99L175.44 129.01L181.71 120.93L176.24 112.44L166.06 113.48L147.52 122.98L150.66 112.03L163.23 68.19L161.8 62.84L158.41 60.88L154.5 60.75L150.45 64.53L137.88 108.36L136.97 108.1L153.2 51.48L151.77 46.13L148.38 44.17L144.47 44.03L140.42 47.81L124.18 104.43L123.27 104.17L138.46 51.21L137.03 45.85L133.63 43.89L129.72 43.76L125.67 47.54L110.48 100.5L109.57 100.24L119.52 65.54L118.09 60.19L114.7 58.23L110.79 58.09L106.74 61.88L96.79 96.58L90.11 116.41L88.78 141.72L83.02 161.81z", "o"], ["paint", "M183.49 175.43L177.73 155.34L165.71 140.99L138.56 129.01L132.29 120.93L137.76 112.44L147.94 113.48L166.48 122.98L163.34 112.03L150.77 68.19L152.2 62.84L155.59 60.88L159.5 60.75L163.55 64.53L176.12 108.36L177.03 108.1L160.8 51.48L162.23 46.13L165.62 44.17L169.53 44.03L173.58 47.81L189.82 104.43L190.73 104.17L175.54 51.21L176.97 45.85L180.37 43.89L184.28 43.76L188.33 47.54L203.52 100.5L204.43 100.24L194.48 65.54L195.91 60.19L199.3 58.23L203.21 58.09L207.26 61.88L217.21 96.58L223.89 116.41L225.22 141.72L230.98 161.81z", "o"], ["line", 157.0, 16, 157.0, 34, "k"], ["line", 123.0, 14, 131.0, 30, "k"], ["line", 191.0, 14, 183.0, 30, "k"], ["paint", "M413 104a70 70 0 1 0 140 0a70 70 0 1 0 -140 0z", "y"], ["oval", 437.0, 58, 92, 92, "k"], ["paint", "M450 98a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M483 112a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "g"], ["line", 383.0, 52, 383.0, 160, "k"], ["path", "M371 46v22q12 14 24 0v-22", "k"], ["line", 583.0, 88, 583.0, 160, "k"], ["paint", "M570 68a13 20 0 1 0 26 0a13 20 0 1 0 -26 0z", "b"], ["t", 157.0, 200, "clap", "k", 26], ["t", 483.0, 200, "eat lunch", "k", 26]]}, {"k": "own", "marks": [["paint", "M130.51 175.43L136.27 155.34L148.29 140.99L175.44 129.01L181.71 120.93L176.24 112.44L166.06 113.48L147.52 122.98L150.66 112.03L163.23 68.19L161.8 62.84L158.41 60.88L154.5 60.75L150.45 64.53L137.88 108.36L136.97 108.1L153.2 51.48L151.77 46.13L148.38 44.17L144.47 44.03L140.42 47.81L124.18 104.43L123.27 104.17L138.46 51.21L137.03 45.85L133.63 43.89L129.72 43.76L125.67 47.54L110.48 100.5L109.57 100.24L119.52 65.54L118.09 60.19L114.7 58.23L110.79 58.09L106.74 61.88L96.79 96.58L90.11 116.41L88.78 141.72L83.02 161.81z", "o"], ["paint", "M183.49 175.43L177.73 155.34L165.71 140.99L138.56 129.01L132.29 120.93L137.76 112.44L147.94 113.48L166.48 122.98L163.34 112.03L150.77 68.19L152.2 62.84L155.59 60.88L159.5 60.75L163.55 64.53L176.12 108.36L177.03 108.1L160.8 51.48L162.23 46.13L165.62 44.17L169.53 44.03L173.58 47.81L189.82 104.43L190.73 104.17L175.54 51.21L176.97 45.85L180.37 43.89L184.28 43.76L188.33 47.54L203.52 100.5L204.43 100.24L194.48 65.54L195.91 60.19L199.3 58.23L203.21 58.09L207.26 61.88L217.21 96.58L223.89 116.41L225.22 141.72L230.98 161.81z", "o"], ["line", 157.0, 16, 157.0, 34, "k"], ["line", 123.0, 14, 131.0, 30, "k"], ["line", 191.0, 14, 183.0, 30, "k"], ["paint", "M413 104a70 70 0 1 0 140 0a70 70 0 1 0 -140 0z", "y"], ["oval", 437.0, 58, 92, 92, "k"], ["paint", "M450 98a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "r"], ["paint", "M483 112a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "g"], ["line", 383.0, 52, 383.0, 160, "k"], ["path", "M371 46v22q12 14 24 0v-22", "k"], ["line", 583.0, 88, 583.0, 160, "k"], ["paint", "M570 68a13 20 0 1 0 26 0a13 20 0 1 0 -26 0z", "b"], ["t", 157.0, 200, "clap", "k", 26], ["t", 483.0, 200, "eat lunch", "k", 26]]}]}
  }
 }

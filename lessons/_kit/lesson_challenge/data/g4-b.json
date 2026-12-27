@@ -134,25 +134,24 @@
   },
   "e": {
    "mode": "add",
-   "p": "Use addition facts. What could the missing digits be? Find 3 ways.",
+   "p": "One number ends in 99. The total is 5,000. Find 2 ways. Do not write columns.",
    "lines": [
-    "{9},000 + {4},000 = 13,000",
-    "{8},000 + {5},000 = 13,000",
-    "{7},000 + {6},000 = 13,000"
+    "{1,999} + {3,001} = 5,000",
+    "{2,499} + {2,501} = 5,000"
    ],
-   "test": "v[0]+v[1]==13 and 0<v[0]<10 and 0<v[1]<10",
-   "find": "[(a,13-a) for a in range(4,10)]",
-   "also": "You can also turn the digits around.",
-   "say": "Find 2 digits that add to 13.",
-   "ask": "Which addition facts make 13?",
-   "mistake": "Uses digits that add to 3.",
+   "test": "v[0]+v[1]==5000 and v[0]%100==99",
+   "find": "[(100*k-1,5001-100*k) for k in range(1,50)]",
+   "also": "The other number always ends in 01.",
+   "say": "Round and adjust. 1,999 is almost 2,000.",
+   "ask": "Which easy number is 1,999 close to?",
+   "mistake": "Writes 1,999 + 3,000. The total is 1 less than 5,000.",
    "steps": [
-    "13,000 is 13 thousands.",
-    "9 + 4 = 13.",
-    "9 thousands + 4 thousands = 13 thousands.",
-    "So 9,000 + 4,000 = 13,000."
+    "Pick a number that ends in 99: 1,999.",
+    "It is 1 less than 2,000.",
+    "2,000 + 3,000 = 5,000, so add 1 to 3,000.",
+    "So 1,999 + 3,001 = 5,000."
    ],
-   "why": "The same fact works for ones and for thousands."
+   "why": "1 less in one number is 1 more in the other number."
   }
  },
  "g4-millimetres-and-millilitres": {
@@ -2751,25 +2750,24 @@
   },
   "e": {
    "mode": "add",
-   "p": "What could the missing digits be? Find 3 ways.",
+   "p": "What could the missing digits be? Find 2 ways.",
    "lines": [
-    "7.{1}5 − 2.{4}5 = 4.70",
-    "7.{2}5 − 2.{5}5 = 4.70",
+    "7.15 − 2.{4}5 = 4.70",
     "7.{6}5 − 2.{9}5 = 4.70"
    ],
-   "test": "v[1]-v[0]==3 and 0<=v[0] and v[1]<=9",
-   "find": "[(a,b) for a in range(10) for b in range(10) if 705+10*a-205-10*b==470]",
-   "also": "The second digit is 3 more. There are 7 ways.",
-   "say": "7 − 2 = 5, but the answer has 4 ones.",
-   "ask": "Is there an exchange in the tenths?",
-   "mistake": "Makes the first digit bigger, so there is no exchange.",
+   "test": "v==[4] if len(v)==1 else v[1]==v[0]+3 and 0<=v[0]<=6",
+   "find": "[(a,a+3) for a in range(7)]",
+   "also": "The second digit is always 3 more. There are 7 ways.",
+   "say": "Exchange 1 one for 10 tenths.",
+   "ask": "Are there enough tenths to subtract?",
+   "mistake": "Writes 8, because 8 − 1 = 7.",
    "steps": [
-    "7 − 2 = 5, but the answer has 4 ones.",
-    "So 1 one was exchanged for 10 tenths.",
-    "10 and 1 is 11 tenths. 11 − 4 = 7 tenths.",
+    "1 tenth is not enough. Exchange 1 one for 10 tenths.",
+    "Now there are 11 tenths. 7 tenths must be left.",
+    "11 − 4 = 7.",
     "So 7.15 − 2.45 = 4.70."
    ],
-   "why": "1 one is 10 tenths."
+   "why": "1 one is the same as 10 tenths."
   }
  },
  "g4-subtract-fractions": {
@@ -2919,24 +2917,22 @@
   "y": {
    "mode": "swap",
    "slide": 18,
-   "p": "You must break a whole. The missing numerators are more than 0. Find all 3 ways.",
+   "p": "Break a whole to help. What could the numerators be? Find 2 ways.",
    "lines": [
-    "5 [{1}/6] − 2 [{3}/6] = 2 [4/6]",
-    "5 [{2}/6] − 2 [{4}/6] = 2 [4/6]",
-    "5 [{3}/6] − 2 [{5}/6] = 2 [4/6]"
+    "5 [1/6] − 2 [{3}/6] = 2 [4/6]",
+    "5 [{2}/6] − 2 [{4}/6] = 2 [4/6]"
    ],
-   "test": "v[1]-v[0]==2 and 0<v[0] and v[1]<6",
+   "test": "v==[3] if len(v)==1 else v[1]==v[0]+2 and v[0]>0 and v[1]<6",
    "find": "[(a,a+2) for a in range(1,4)]",
-   "count": 3,
-   "also": "The second numerator is 2 more. These are the only 3 ways.",
-   "say": "5 − 2 = 3, but the answer has 2 wholes.",
-   "ask": "How many sixths are in 1 whole?",
-   "mistake": "Makes the first numerator bigger. Then the answer has 3 wholes.",
+   "also": "3 sixths and 5 sixths work too.",
+   "say": "Break 1 whole into 6 sixths.",
+   "ask": "How many sixths are 1 whole and 1 sixth?",
+   "mistake": "Writes 5, because 5 − 1 = 4.",
    "steps": [
-    "Break 1 whole into 6 sixths.",
-    "Pick 1 sixth. Now there are 7 sixths.",
-    "7 − 4 = 3, so take away 3 sixths.",
-    "So 5 and 1 sixth − 2 and 3 sixths = 2 and 4 sixths."
+    "Break a whole: 5 1/6 is 4 and 7 sixths.",
+    "4 − 2 = 2 wholes.",
+    "7 sixths − 3 sixths = 4 sixths.",
+    "So 5 1/6 − 2 3/6 = 2 4/6."
    ],
    "why": "1 whole is 6 sixths."
   },
@@ -2967,46 +2963,46 @@
   "y": {
    "mode": "swap",
    "slide": 20,
-   "p": "Subtract two 5-digit numbers. You must exchange in the ones. The answer is between 10,000 and 11,000. Find 2 ways.",
+   "p": "Make your own. Subtract two 5-digit numbers. You must exchange in the ones. Find 2 ways.",
    "lines": [
     "{45,312} − {34,806} = {10,506}",
-    "{62,541} − {51,729} = {10,812}"
+    "{62,541} − {21,329} = {41,212}"
    ],
-   "test": "v[0]-v[1]==v[2] and 10000<v[2]<11000 and v[0]%10<v[1]%10 and 9999<v[1]<v[0]<100000",
-   "find": "[(b+10005,b) for b in range(10006,80000,1110) if (b+10005)%10<b%10]",
+   "test": "v[0]-v[1]==v[2] and v[0]%10<v[1]%10 and v[2]>0",
+   "find": "[(45312,34806),(62541,21329),(80000,12345)]",
    "also": "Check: the first ones digit is smaller than the second.",
-   "say": "Choose the ones digits first.",
-   "ask": "Which ones digits need an exchange?",
-   "mistake": "Takes 2 from 6, not 6 from 2.",
+   "say": "Exchange 1 ten for 10 ones.",
+   "ask": "Are there enough ones to subtract?",
+   "mistake": "Picks ones that need no exchange.",
    "steps": [
-    "Pick ones digits that need an exchange: 2 and 6.",
-    "Pick numbers about 10,000 apart: 45,312 and 34,806.",
-    "Exchange 1 ten for 10 ones: 12 − 6 = 6.",
-    "Exchange 1 thousand for 10 hundreds: 13 − 8 = 5.",
-    "So 45,312 − 34,806 = 10,506."
+    "Pick ones digits that need an exchange: 1 and 9.",
+    "Write 2 numbers that end in 1 and 9: 62,541 and 21,329.",
+    "Exchange 1 ten: 11 − 9 = 2.",
+    "So 62,541 − 21,329 = 41,212."
    ],
-   "why": "1 ten is 10 ones."
+   "why": "When there are not enough ones, we use 1 ten."
   },
   "e": {
    "mode": "add",
-   "p": "A stadium has 50,000 seats. The empty seats are more than 12,500 but fewer than 13,000. How many people? Find 2 ways.",
+   "p": "A stadium has 50,000 seats. More than 30,000 people come. How many seats are empty? Find 2 ways.",
    "lines": [
-    "50,000 − {37,250} = {12,750}",
-    "50,000 − {37,400} = {12,600}"
+    "50,000 − {35,000} = {15,000}",
+    "50,000 − {42,700} = {7,300}"
    ],
-   "test": "v[0]+v[1]==50000 and 12500<v[1]<13000",
-   "find": "[(n,50000-n) for n in range(37001,37500)]",
-   "also": "Any number of people from 37,001 to 37,499.",
-   "say": "The people and the empty seats make 50,000.",
-   "ask": "How many people if 13,000 seats are empty?",
-   "mistake": "Exchanges only once and leaves zeros on top.",
+   "test": "50000-v[0]==v[1] and 30000<v[0]<=50000",
+   "find": "[(k,50000-k) for k in range(31000,50001,1000)]",
+   "also": "Any number of people from 30,001 to 50,000.",
+   "say": "Seats take away people is empty seats.",
+   "ask": "How many people come? Pick a number.",
+   "mistake": "Adds the people to the seats.",
    "steps": [
-    "50,000 − 12,500 = 37,500. There must be fewer people.",
-    "Try 37,250.",
-    "Exchange across the zeros: 50,000 − 37,250 = 12,750.",
-    "So 37,250 people work."
+    "Pick more than 30,000 people: 35,000.",
+    "Take the people away from the seats.",
+    "50,000 − 35,000 = 15,000.",
+    "So 15,000 seats are empty."
    ],
-   "why": "We exchange across the zeros to get tens and hundreds."
+   "why": "The people and the empty seats make all the seats.",
+   "one_line": true
   }
  },
  "g4-thousandths-as-decimals": {
@@ -3241,30 +3237,27 @@
   },
   "e": {
    "mode": "add",
-   "p": "A triangle has vertices (1, 1), (3, 1) and (1, 4). Translate it right and up. Stay on the grid. Write the new vertices.",
+   "p": "Translate the triangle right and up. Stay on the grid. Where does A go? Find 2 ways.",
    "lines": [
-    "{4} right and {2} up: ({5}, {3}), ({7}, {3}), ({5}, {6})"
+    "{4} right and {2} up: A is at ({5}, {3})",
+    "{2} right and {1} up: A is at ({3}, {2})"
    ],
    "draw": {
-    "axes": [
-     8,
-     6
-    ]
+    "pic": "A grid from 0 to 8 across and 0 to 6 up, with a blue triangle with vertices A (1, 1), (3, 1) and (1, 4). Finished: a red triangle 4 right and 2 up, with its A at (5, 3)."
    },
-   "test": "v[2:]==[1+v[0],1+v[1],3+v[0],1+v[1],1+v[0],4+v[1]] and 0<v[0]<=5 and 0<v[1]<=2",
-   "find": "[(r,u) for r in range(1,6) for u in range(1,3)]",
+   "test": "v[2]==1+v[0] and v[3]==1+v[1] and 1<=v[0]<=5 and 1<=v[1]<=2",
+   "find": "[(a,b) for a in range(1,6) for b in range(1,3)]",
    "also": "It can move 1 to 5 right and 1 or 2 up.",
-   "say": "Move every vertex the same way.",
-   "ask": "How far up can the top vertex go?",
-   "mistake": "Moves only 1 vertex.",
+   "say": "Right adds to x. Up adds to y.",
+   "ask": "Where is A now? Count from there.",
+   "mistake": "Moves only 1 vertex. All 3 must move the same way.",
    "steps": [
-    "Pick a move: 4 right and 2 up.",
-    "(1, 1) goes to (5, 3).",
-    "(3, 1) goes to (7, 3).",
-    "(1, 4) goes to (5, 6).",
-    "So the new vertices are (5, 3), (7, 3) and (5, 6)."
+    "A is at (1, 1).",
+    "Go 4 right: 1 + 4 = 5.",
+    "Go 2 up: 1 + 2 = 3.",
+    "So A is at (5, 3)."
    ],
-   "why": "Add to x to go right. Add to y to go up."
+   "why": "Every vertex moves the same distance the same way."
   }
  },
  "g4-two-way-tables": {

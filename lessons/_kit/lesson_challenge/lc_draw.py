@@ -245,7 +245,7 @@ def load():
     """every hand-made picture: {key: function}"""
     import glob, os, importlib.util
     P = {}
-    for f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'pics', '*.py'))):
+    for f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'pics', '*.py')), key=lambda f: (f.endswith('redo.py'), f)):       # redo.py last
         s = importlib.util.spec_from_file_location('lc_' + os.path.basename(f)[:-3].replace('-', '_'), f); m = importlib.util.module_from_spec(s); s.loader.exec_module(m)
-        two = set(P) & set(m.P); assert not two, f'{f}: twice: {two}'; P.update(m.P)
+        two = set(P) & set(m.P); assert not two or f.endswith('redo.py'), f'{f}: twice: {two}'; P.update(m.P)
     return P

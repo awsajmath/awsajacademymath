@@ -25,6 +25,6 @@
   {"n": 23, "say": "Let's draw the end arrow.", "ask": "Which way does the end arrow point?", "look_for": {"right": "an arrow pointing down", "mistake": "Draws it pointing right: makes only a quarter turn."}},
   {"n": 24, "say": "Let's check Mo's idea.", "ask": "Is Mo right?", "look_for": {"right": "True", "mistake": "Circles False: thinks 2 quarters make a full turn."}},
   {"n": 25, "say": "The turns go different ways.", "ask": "Do they end the same way?", "look_for": {"right": "Yes. Both arrows end pointing right; they turned different ways.", "mistake": "Circles No: thinks different turns cannot end the same."}},
-  {"n": 26, "say": "Stand up. Turn 2 times the same way.", "ask": "Which way do you look after the first turn?", "look_for": {"right": "Half turn, then half turn · quarter turn, then three-quarter turn. Three-quarter, then quarter is right too. Turn the same way.", "mistake": "Uses 2 quarter turns. They make only a half turn."}},
-  {"n": 27, "say": "Let's finish the sentence.", "ask": "Which turn is it?", "look_for": {"right": "quarter turn", "mistake": "Circles half turn: mixes up quarter and half."}}
+  {"n": 26, "say": "Let's finish the sentence.", "ask": "Which turn is it?", "look_for": {"right": "quarter turn", "mistake": "Circles half turn: mixes up quarter and half."}},
+  {"n": 27, "say": "A full turn goes all the way around.", "ask": "How much is left to go all the way around?", "look_for": {"right": "2 half turns make a full turn. Quarter turn and three-quarter turn work too.", "mistake": "Circles a half turn and a quarter turn."}}
  ]}

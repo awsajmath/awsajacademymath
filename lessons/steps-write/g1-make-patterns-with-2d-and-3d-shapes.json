@@ -16,6 +16,7 @@
   "answer": "10 − 4 = 6."
  },
  "warm-2": {
+  "asks": {"n": 6, "4": "We need 6 ones. What numbers come after 22?"},
   "goal": "We find: 2 tens and 6 ones = ?",
   "steps": [
    "Count the tens in 10s: 10, 20.",
@@ -31,6 +32,7 @@
   "answer": "2 tens and 6 ones is 26."
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "We ringed each part. Is the last ring full?"},
   "goal": "We find: the next shape in the pattern.",
   "steps": [
    "Touch each shape and say its name.",
@@ -49,6 +51,7 @@
   "keep": [-1, -1, -1, [{"k": "own", "marks": [["fill", 450, 8, 66, 62, "w"], ["path", "M453.1,39 a27.9,27.9 0 1 0 55.8,0 a27.9,27.9 0 1 0 -55.8,0", "b"]], "crop": [0, 0, 518, 80]}, {"k": "gk", "p": [["t", "next: circle", "b", 30]]}]]
  },
  "exit-1": {
+  "asks": {"n": 5, "1": "Which solids come again and again?"},
   "goal": "We find: the 10th shape in the pattern.",
   "steps": [
    "Touch each solid and say its name.",
@@ -86,6 +89,7 @@
   "pic": {"make": [["Lay out cylinder, cone, cube, cylinder, cone, cube.", {"k": "gk", "p": [["row", ["sol", "cylinder", "1"], ["sol", "cone", "2"], ["sol", "cube", "3"], ["sol", "cylinder", "4"], ["sol", "cone", "5"], ["sol", "cube", "6"], {"gap": 4}]]}], ["Start again. Put a cylinder next. It is number 7.", [{"k": "gk", "p": [["row", ["sol", "cylinder", "1"], ["sol", "cone", "2"], ["sol", "cube", "3"], ["sol", "cylinder", "4"], ["sol", "cone", "5"], ["sol", "cube", "6"], {"gap": 4}]]}, {"k": "gk", "p": [["row", ["sol", "cylinder", "7"], ["trk", ["8 ?"], {}], {"gap": 30}]]}]], ["What comes after the cylinder? Put it next.", [{"k": "gk", "p": [["row", ["sol", "cylinder", "1"], ["sol", "cone", "2"], ["sol", "cube", "3"], ["sol", "cylinder", "4"], ["sol", "cone", "5"], ["sol", "cube", "6"], {"gap": 4}]]}, {"k": "gk", "p": [["row", ["sol", "cylinder", "7"], ["trk", ["8 ?"], {}], {"gap": 30}]]}]]], "see": [["Touch each shape. Say its name.", {"k": "gk", "p": [["row", ["sol", "cylinder", "1"], ["sol", "cone", "2"], ["sol", "cube", "3"], ["sol", "cylinder", "4"], ["sol", "cone", "5"], ["sol", "cube", "6"], {"gap": 4}]]}], ["What part repeats? Say it.", {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"], ["sol", "cone", "cone"], ["sol", "cube", "cube"], {"gap": 30}]]}], ["Say the part again from the start. Go on to 7, then 8.", [{"k": "gk", "p": [["row", ["sol", "cylinder", "1"], ["sol", "cone", "2"], ["sol", "cube", "3"], ["sol", "cylinder", "4"], ["sol", "cone", "5"], ["sol", "cube", "6"], {"gap": 4}]]}, {"k": "gk", "p": [["row", ["trk", ["7 ?"], {}], ["trk", ["8 ?"], {}], {"gap": 30}]]}]]], "write": [{"k": "gk", "p": [["row", ["sol", "cylinder", "1"], ["sol", "cone", "2"], ["sol", "cube", "3"], ["sol", "cylinder", "4"], ["sol", "cone", "5"], ["sol", "cube", "6"], {"gap": 4}]]}, {"k": "gk", "p": [["row", ["sol", "cylinder", "cylinder"], ["sol", "cone", "cone"], ["sol", "cube", "cube"], {"gap": 30}]]}, [{"k": "gk", "p": [["row", ["sol", "cylinder", "1"], ["sol", "cone", "2"], ["sol", "cube", "3"], ["sol", "cylinder", "4"], ["sol", "cone", "5"], ["sol", "cube", "6"], {"gap": 4}]]}, {"k": "gk", "p": [["row", ["sol", "cylinder", "7"], ["trk", ["8 ?"], {}], {"gap": 30}]]}], [{"k": "gk", "p": [["row", ["sol", "cylinder", "1"], ["sol", "cone", "2"], ["sol", "cube", "3"], ["sol", "cylinder", "4"], ["sol", "cone", "5"], ["sol", "cube", "6"], {"gap": 4}]]}, {"k": "gk", "p": [["row", ["sol", "cylinder", "7"], ["trk", ["8 ?"], {}], {"gap": 30}]]}], [{"k": "gk", "p": [["row", ["sol", "cylinder", "1"], ["sol", "cone", "2"], ["sol", "cube", "3"], ["sol", "cylinder", "4"], ["sol", "cone", "5"], ["sol", "cube", "6"], {"gap": 4}]]}, {"k": "gk", "p": [["row", ["sol", "cylinder", "7"], ["sol", "cone", "8"], {"gap": 30}]]}, {"k": "gk", "p": [["opt", ["cylinder", ["cone", "now"], "cube"], {}]]}]]}
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "Which shapes come again and again?"},
   "goal": "We find: the next 2 shapes in the pattern.",
   "steps": [
    "The shapes are all the same color. Touch each shape and say its name.",
@@ -104,6 +108,7 @@
   "keep": [0, 1, 2, [{"k": "own", "marks": [["fill", 552, 8, 146, 66, "w"], ["path", "M555.3,11.3 h59.4 v59.4 h-59.4 Z", "b"], ["path", "M663,19.3 L692.7,70.7 L633.3,70.7 Z", "b"]], "crop": [0, 0, 702, 84]}, {"k": "gk", "p": [["t", "next: square, then triangle", "b", 30]]}]]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Which sizes come again and again?"},
   "goal": "We find: the next shape in the pattern.",
   "steps": [
    "Touch each circle and say its size.",
@@ -122,6 +127,7 @@
   "keep": [-1, 1, 2, [{"k": "own", "marks": [["fill", 508.0, 6.0, 76, 76, "w"], ["fill", 536.3, 11.6, 19.5, 3.0, "b"], ["fill", 529.5, 14.6, 32.9, 3.0, "b"], ["fill", 525.3, 17.6, 41.5, 3.0, "b"], ["fill", 522.1, 20.6, 47.8, 3.0, "b"], ["fill", 519.7, 23.6, 52.6, 3.0, "b"], ["fill", 517.8, 26.6, 56.5, 3.0, "b"], ["fill", 516.3, 29.6, 59.4, 3.0, "b"], ["fill", 515.1, 32.6, 61.7, 3.0, "b"], ["fill", 514.3, 35.6, 63.3, 3.0, "b"], ["fill", 513.8, 38.6, 64.3, 3.0, "b"], ["fill", 513.6, 41.6, 64.8, 3.0, "b"], ["fill", 513.7, 44.6, 64.7, 3.0, "b"], ["fill", 514.0, 47.6, 64.0, 3.0, "b"], ["fill", 514.6, 50.6, 62.7, 3.0, "b"], ["fill", 515.6, 53.6, 60.9, 3.0, "b"], ["fill", 516.8, 56.6, 58.3, 3.0, "b"], ["fill", 518.5, 59.6, 55.0, 3.0, "b"], ["fill", 520.6, 62.6, 50.8, 3.0, "b"], ["fill", 523.3, 65.6, 45.4, 3.0, "b"], ["fill", 526.8, 68.6, 38.4, 3.0, "b"], ["fill", 531.8, 71.6, 28.5, 3.0, "b"], ["fill", 536.3, 11.6, 19.5, 3.0, "b"], ["fill", 529.5, 14.6, 32.9, 3.0, "b"], ["fill", 525.3, 17.6, 41.5, 3.0, "b"], ["fill", 522.1, 20.6, 47.8, 3.0, "b"], ["fill", 519.7, 23.6, 52.6, 3.0, "b"], ["fill", 517.8, 26.6, 56.5, 3.0, "b"], ["fill", 516.3, 29.6, 59.4, 3.0, "b"], ["fill", 515.1, 32.6, 61.7, 3.0, "b"], ["fill", 514.3, 35.6, 63.3, 3.0, "b"], ["fill", 513.8, 38.6, 64.3, 3.0, "b"], ["fill", 513.6, 41.6, 64.8, 3.0, "b"], ["fill", 513.7, 44.6, 64.7, 3.0, "b"], ["fill", 514.0, 47.6, 64.0, 3.0, "b"], ["fill", 514.6, 50.6, 62.7, 3.0, "b"], ["fill", 515.6, 53.6, 60.9, 3.0, "b"], ["fill", 516.8, 56.6, 58.3, 3.0, "b"], ["fill", 518.5, 59.6, 55.0, 3.0, "b"], ["fill", 520.6, 62.6, 50.8, 3.0, "b"], ["fill", 523.3, 65.6, 45.4, 3.0, "b"], ["fill", 526.8, 68.6, 38.4, 3.0, "b"], ["fill", 531.8, 71.6, 28.5, 3.0, "b"], ["path", "M513.6 44A32.4 32.4 0 1 1 578.4 44A32.4 32.4 0 1 1 513.6 44z", "k"], ["ring", 3, 3, 234, 84], ["ring", 255, 3, 234, 84]]}, {"k": "gk", "p": [["opt", [["big circle", "now"], ["small circle", "dim"]]]]}]]
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "The part starts again. Which solid comes next?"},
   "goal": "We find: the next shape in the pattern.",
   "steps": [
    "Touch each solid and say its name.",
@@ -140,6 +146,7 @@
   "keep": [0, 1, 2, [{"k": "own", "marks": [["fill", 301, 8, 65, 64, "w"], ["path", "M358.9 54.2L358.9 19.3L339.0 31.3L339.0 66.2Z", "b"], ["path", "M307.0 58.7L339.0 66.2L339.0 31.3L307.0 23.8Z", "b"], ["path", "M327.0 11.8L358.9 19.3L339.0 31.3L307.0 23.8Z", "b"]]}, {"k": "gk", "p": [["opt", [["cube", "now"], ["sphere", "dim"]]]]}]]
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Which words come again and again?"},
   "goal": "We find: the next shape in the pattern.",
   "steps": [
    "Look at which way each triangle points. Say up or down.",
@@ -158,6 +165,7 @@
   "keep": [0, 1, 2, [{"k": "own", "marks": [["fill", 356, 8, 60, 60, "w"], ["path", "M385,63.1 L358.9,17.9 L411.1,17.9 Z", "b"]], "crop": [0, 0, 420, 76]}, {"k": "gk", "p": [["t", "next: triangle pointing down", "b", 30]]}]]
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "The last ring starts with red. Which color comes next?"},
   "goal": "We find: the color of the next square.",
   "steps": [
    "All the shapes are squares. Say each color.",
@@ -176,6 +184,7 @@
   "keep": [-1, 1, 2, [{"k": "own", "marks": [["fill", 454, 8, 54, 54, "w"], ["fill", 456.6, 10.6, 46.8, 46.8, "b"], ["fill", 456.6, 10.6, 46.8, 46.8, "b"], ["path", "M456.6 10.6h46.8v46.8h-46.8z", "k"], ["ring", 3, 3, 186, 62], ["ring", 195, 3, 186, 62], ["ring", 387, 3, 122, 62]]}, {"k": "gk", "p": [["opt", [["red", "dim"], ["blue", "now"], ["yellow", "dim"]]]]}]]
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "Which part repeats? What shape comes next?"},
   "goal": "We find: the repeating part and the next shape.",
   "steps": [
    "Touch each shape and say its name.",
@@ -193,6 +202,7 @@
   "keep": [-1, -1, -1, [{"k": "own", "marks": [["fill", 485.0, 7.0, 86, 86, "w"], ["fill", 517.5, 12.2, 21.1, 3.0, "y"], ["fill", 510.1, 15.2, 35.8, 3.0, "y"], ["fill", 505.4, 18.2, 45.2, 3.0, "y"], ["fill", 501.9, 21.2, 52.3, 3.0, "y"], ["fill", 499.0, 24.2, 57.9, 3.0, "y"], ["fill", 496.8, 27.2, 62.5, 3.0, "y"], ["fill", 494.9, 30.2, 66.1, 3.0, "y"], ["fill", 493.4, 33.2, 69.1, 3.0, "y"], ["fill", 492.3, 36.2, 71.5, 3.0, "y"], ["fill", 491.4, 39.2, 73.3, 3.0, "y"], ["fill", 490.7, 42.2, 74.5, 3.0, "y"], ["fill", 490.3, 45.2, 75.3, 3.0, "y"], ["fill", 490.2, 48.2, 75.6, 3.0, "y"], ["fill", 490.3, 51.2, 75.4, 3.0, "y"], ["fill", 490.6, 54.2, 74.7, 3.0, "y"], ["fill", 491.2, 57.2, 73.6, 3.0, "y"], ["fill", 492.1, 60.2, 71.9, 3.0, "y"], ["fill", 493.2, 63.2, 69.6, 3.0, "y"], ["fill", 494.6, 66.2, 66.8, 3.0, "y"], ["fill", 496.4, 69.2, 63.3, 3.0, "y"], ["fill", 498.6, 72.2, 58.9, 3.0, "y"], ["fill", 501.2, 75.2, 53.5, 3.0, "y"], ["fill", 504.6, 78.2, 46.8, 3.0, "y"], ["fill", 509.0, 81.2, 37.9, 3.0, "y"], ["fill", 515.6, 84.2, 24.8, 3.0, "y"], ["fill", 517.5, 12.2, 21.1, 3.0, "y"], ["fill", 510.1, 15.2, 35.8, 3.0, "y"], ["fill", 505.4, 18.2, 45.2, 3.0, "y"], ["fill", 501.9, 21.2, 52.3, 3.0, "y"], ["fill", 499.0, 24.2, 57.9, 3.0, "y"], ["fill", 496.8, 27.2, 62.5, 3.0, "y"], ["fill", 494.9, 30.2, 66.1, 3.0, "y"], ["fill", 493.4, 33.2, 69.1, 3.0, "y"], ["fill", 492.3, 36.2, 71.5, 3.0, "y"], ["fill", 491.4, 39.2, 73.3, 3.0, "y"], ["fill", 490.7, 42.2, 74.5, 3.0, "y"], ["fill", 490.3, 45.2, 75.3, 3.0, "y"], ["fill", 490.2, 48.2, 75.6, 3.0, "y"], ["fill", 490.3, 51.2, 75.4, 3.0, "y"], ["fill", 490.6, 54.2, 74.7, 3.0, "y"], ["fill", 491.2, 57.2, 73.6, 3.0, "y"], ["fill", 492.1, 60.2, 71.9, 3.0, "y"], ["fill", 493.2, 63.2, 69.6, 3.0, "y"], ["fill", 494.6, 66.2, 66.8, 3.0, "y"], ["fill", 496.4, 69.2, 63.3, 3.0, "y"], ["fill", 498.6, 72.2, 58.9, 3.0, "y"], ["fill", 501.2, 75.2, 53.5, 3.0, "y"], ["fill", 504.6, 78.2, 46.8, 3.0, "y"], ["fill", 509.0, 81.2, 37.9, 3.0, "y"], ["fill", 515.6, 84.2, 24.8, 3.0, "y"], ["path", "M490.2 50A37.8 37.8 0 1 1 565.8 50A37.8 37.8 0 1 1 490.2 50z", "k"], ["ring", 3, 4, 184, 92]]}]]
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "How can we check the repeating part?"},
   "goal": "We find: the part that repeats.",
   "steps": [
    "Touch each shape and say its name.",
@@ -240,6 +250,7 @@
   "keep": [{"k": "gk", "p": [["b10", 0, 3, 2, {"a": [0, 4, 0]}], ["eq", "3 tens + 4 tens = 7 tens", 30]]}, {"k": "gk", "p": [["b10", 0, 3, 2, {"a": [0, 4, 0]}], ["eq", "7 tens and {r:2} ones", 30]]}, {"k": "gk", "p": [["nl", 30, 80, 1, {"j": [[32, 42, "+10", 0], [42, 52, "+10", 0], [52, 62, "+10", 0], [62, 72, "+10", 0]], "m": {"32": "r", "72": "b"}, "l": [40, 50, 60, 80]}], ["eq", "32 + 40 = {b:72}", 38]]}]
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "The last word is down. What happens after down?"},
   "goal": "We find: what comes after up, down, up, down.",
   "steps": [
    "The part that repeats is up, down.",
@@ -256,6 +267,7 @@
   "keep": [0, {"k": "gk", "p": [["trk", ["up", "down", "up", "down", "?"], {"now": 3}]]}, 1, {"k": "gk", "p": [["row", ["em", "⬆️", "up", 84], ["em", "⬇️", "down", 84], ["em", "⬆️", "up", 84], ["em", "⬇️", "down", 84], ["em", "⬆️", "up", 84], {"gap": 18}], ["trk", ["up", "down", "up", "down", "up"], {"now": 4}]]}]
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "The last shape is a circle. What comes after it?"},
   "goal": "We find: the next shape.",
   "steps": [
    "Say it: circle, rectangle, circle, rectangle, circle.",
@@ -273,6 +285,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["row", ["sh", "circle", {"c": "b", "z": 84}], ["sh", "rectangle", {"c": "g", "z": 84}], ["sh", "circle", {"c": "b", "z": 84}], ["sh", "rectangle", {"c": "g", "z": 84}], ["sh", "circle", {"c": "b", "z": 84}], ["sh", "rectangle", {"c": "g", "z": 84}], {"gap": 16}], ["eq", "next: {b:rectangle}", 32]]}]
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "What shape comes after the second cylinder?"},
   "fill": ["sphere"],
   "goal": "We find: the missing shape.",
   "steps": [
@@ -291,6 +304,7 @@
   "keep": [0, 2, 2, {"k": "gk", "p": [["row", ["sol", "cylinder", null], ["sol", "sphere", null], ["sol", "cone", null], ["sol", "cylinder", null], ["sol", "sphere", null], {"gap": 16}], ["opt", ["cylinder", "sphere", "cone"], {}]]}]
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Count on in 2s from 4. Do we land on 10?"},
   "goal": "We find: the 10th shape.",
   "steps": [
    "The part that repeats is hexagon, circle.",
@@ -307,6 +321,7 @@
   "keep": [0, 1, 2, {"k": "gk", "p": [["row", ["sh", "hexagon", {"c": "o", "z": 64, "lab": "1"}], ["sh", "circle", {"c": "g", "z": 64, "lab": "2"}], ["sh", "hexagon", {"c": "o", "z": 64, "lab": "3"}], ["sh", "circle", {"c": "g", "z": 64, "lab": "4"}], ["sh", "hexagon", {"c": "o", "z": 64, "lab": "5"}], {"gap": 30}], ["row", ["sh", "circle", {"c": "g", "z": 64, "lab": "6"}], ["sh", "hexagon", {"c": "o", "z": 64, "lab": "7"}], ["sh", "circle", {"c": "g", "z": 64, "lab": "8"}], ["sh", "hexagon", {"c": "o", "z": 64, "lab": "9"}], ["sh", "circle", {"c": "g", "z": 64, "lab": "10"}], {"gap": 30}], ["opt", ["hexagon", ["circle", "now"]], {}]]}]
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Is B flat or solid?"},
   "goal": "We decide: which shape is 2D?",
   "steps": [
    "A 2D shape is flat. A 3D shape is solid.",
@@ -332,6 +347,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 4, "1": "Does A have a point?"},
   "goal": "We decide: which solid is the cone?",
   "steps": [
    "A cone has 1 circle and 1 point.",
@@ -364,6 +380,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "3": "The 3rd shape is a cylinder. What is the 4th shape?"},
   "goal": "We find: the name of the 4th shape.",
   "steps": [
    "Start at shape 1. Count in order.",
@@ -401,6 +418,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "Which letter does not match the rule?"},
   "goal": "We find: the mistake in the pattern.",
   "steps": [
    "The rule is cube, cone, sphere. Then it repeats.",
@@ -433,6 +451,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "The cone was last and in the middle. Where can it go now?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "There are 3 places in the repeating part.",
@@ -447,9 +466,10 @@
    "cube, cube, cone"
   ],
   "answer": "Cube, cube, cone · cube, cone, cube · cone, cube, cube. There are only 3 ways. The cone moves.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, ?, ?"]}]], "write": [{"k": "eq", "rows": ["?, ?, ?"]}, {"k": "eq", "rows": ["cube, cube, cone"]}, {"k": "eq", "rows": ["cube, cube, cone"]}, {"k": "eq", "rows": ["cube, cube, cone", "cube, cone, cube", "cone, cube, cube"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?, ?, ?"]}]], "write": [[{"k": "pad", "h": 312, "marks": [["path", "M148 6h104v92h-104z", "k"], ["path", "M268 6h104v92h-104z", "k"], ["path", "M388 6h104v92h-104z", "k"], ["path", "M148 110h104v92h-104z", "k"], ["path", "M268 110h104v92h-104z", "k"], ["path", "M388 110h104v92h-104z", "k"], ["path", "M148 214h104v92h-104z", "k"], ["path", "M268 214h104v92h-104z", "k"], ["path", "M388 214h104v92h-104z", "k"], ["t", 200, 52, "1", "k", 34], ["t", 320, 52, "2", "k", 34], ["t", 440, 52, "3", "k", 34]]}, {"k": "eq", "rows": ["?, ?, ?"]}], [{"k": "pad", "h": 312, "marks": [["path", "M148 6h104v92h-104z", "k"], ["path", "M268 6h104v92h-104z", "k"], ["path", "M388 6h104v92h-104z", "k"], ["path", "M148 110h104v92h-104z", "k"], ["path", "M268 110h104v92h-104z", "k"], ["path", "M388 110h104v92h-104z", "k"], ["path", "M148 214h104v92h-104z", "k"], ["path", "M268 214h104v92h-104z", "k"], ["path", "M388 214h104v92h-104z", "k"], ["paint", "M166 34h52v52h-52z", "b"], ["paint", "M166 34l16 -16h52l-16 16z", "b"], ["paint", "M218 34l16 -16v52l-16 16z", "b"], ["paint", "M286 34h52v52h-52z", "b"], ["paint", "M286 34l16 -16h52l-16 16z", "b"], ["paint", "M338 34l16 -16v52l-16 16z", "b"], ["paint", "M440 16L472 74a32 11 0 0 1 -64 0z", "o"]]}, {"k": "eq", "rows": ["cube, cube, cone"]}], [{"k": "pad", "h": 312, "marks": [["path", "M148 6h104v92h-104z", "k"], ["path", "M268 6h104v92h-104z", "k"], ["path", "M388 6h104v92h-104z", "k"], ["path", "M148 110h104v92h-104z", "k"], ["path", "M268 110h104v92h-104z", "k"], ["path", "M388 110h104v92h-104z", "k"], ["path", "M148 214h104v92h-104z", "k"], ["path", "M268 214h104v92h-104z", "k"], ["path", "M388 214h104v92h-104z", "k"], ["paint", "M166 34h52v52h-52z", "b"], ["paint", "M166 34l16 -16h52l-16 16z", "b"], ["paint", "M218 34l16 -16v52l-16 16z", "b"], ["paint", "M286 34h52v52h-52z", "b"], ["paint", "M286 34l16 -16h52l-16 16z", "b"], ["paint", "M338 34l16 -16v52l-16 16z", "b"], ["paint", "M440 16L472 74a32 11 0 0 1 -64 0z", "o"], ["paint", "M166 138h52v52h-52z", "b"], ["paint", "M166 138l16 -16h52l-16 16z", "b"], ["paint", "M218 138l16 -16v52l-16 16z", "b"], ["paint", "M320 120L352 178a32 11 0 0 1 -64 0z", "o"], ["paint", "M406 138h52v52h-52z", "b"], ["paint", "M406 138l16 -16h52l-16 16z", "b"], ["paint", "M458 138l16 -16v52l-16 16z", "b"]]}, {"k": "eq", "rows": ["cube, cube, cone"]}], [{"k": "pad", "h": 312, "marks": [["path", "M148 6h104v92h-104z", "k"], ["path", "M268 6h104v92h-104z", "k"], ["path", "M388 6h104v92h-104z", "k"], ["path", "M148 110h104v92h-104z", "k"], ["path", "M268 110h104v92h-104z", "k"], ["path", "M388 110h104v92h-104z", "k"], ["path", "M148 214h104v92h-104z", "k"], ["path", "M268 214h104v92h-104z", "k"], ["path", "M388 214h104v92h-104z", "k"], ["paint", "M166 34h52v52h-52z", "b"], ["paint", "M166 34l16 -16h52l-16 16z", "b"], ["paint", "M218 34l16 -16v52l-16 16z", "b"], ["paint", "M286 34h52v52h-52z", "b"], ["paint", "M286 34l16 -16h52l-16 16z", "b"], ["paint", "M338 34l16 -16v52l-16 16z", "b"], ["paint", "M440 16L472 74a32 11 0 0 1 -64 0z", "o"], ["paint", "M166 138h52v52h-52z", "b"], ["paint", "M166 138l16 -16h52l-16 16z", "b"], ["paint", "M218 138l16 -16v52l-16 16z", "b"], ["paint", "M320 120L352 178a32 11 0 0 1 -64 0z", "o"], ["paint", "M406 138h52v52h-52z", "b"], ["paint", "M406 138l16 -16h52l-16 16z", "b"], ["paint", "M458 138l16 -16v52l-16 16z", "b"], ["paint", "M200 224L232 282a32 11 0 0 1 -64 0z", "o"], ["paint", "M286 242h52v52h-52z", "b"], ["paint", "M286 242l16 -16h52l-16 16z", "b"], ["paint", "M338 242l16 -16v52l-16 16z", "b"], ["paint", "M406 242h52v52h-52z", "b"], ["paint", "M406 242l16 -16h52l-16 16z", "b"], ["paint", "M458 242l16 -16v52l-16 16z", "b"]]}, {"k": "eq", "rows": ["cube, cube, cone", "cube, cone, cube", "cone, cube, cube"]}]]}
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Which shape is in box 5?"},
   "goal": "We find: one that works.",
   "steps": [
    "Pick a repeating part: square, circle.",
@@ -464,6 +484,6 @@
    "The pattern works."
   ],
   "answer": "The pattern works. Circle, square, circle, square does not work. The 5th is a circle.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M25 23h60v60h-60z", "b"], ["paint", "M129 53a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"], ["paint", "M237 23h60v60h-60z", "b"], ["paint", "M341 53a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"], ["paint", "M449 23h60v60h-60z", "b"], ["paint", "M553 53a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["paint", "M25 23h60v60h-60z", "b"], ["paint", "M129 53a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"]]}, {"k": "own", "marks": [["paint", "M25 23h60v60h-60z", "b"], ["paint", "M129 53a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"], ["paint", "M237 23h60v60h-60z", "b"], ["paint", "M341 53a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"], ["paint", "M449 23h60v60h-60z", "b"], ["paint", "M553 53a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"]]}, {"k": "own", "marks": [["paint", "M25 23h60v60h-60z", "b"], ["paint", "M129 53a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"], ["paint", "M237 23h60v60h-60z", "b"], ["paint", "M341 53a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"], ["paint", "M449 23h60v60h-60z", "b"], ["paint", "M553 53a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"], ["ring", 429.6, 3.9, 101.2, 99.4]]}, {"k": "own", "marks": [["paint", "M25 23h60v60h-60z", "b"], ["paint", "M129 53a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"], ["paint", "M237 23h60v60h-60z", "b"], ["paint", "M341 53a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"], ["paint", "M449 23h60v60h-60z", "b"], ["paint", "M553 53a32 32 0 1 0 64 0a32 32 0 1 0 -64 0z", "r"]]}]}
  }
 }

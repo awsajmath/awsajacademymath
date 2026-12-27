@@ -30,7 +30,7 @@ const noErr = (p, L) => { ok(!p.errs.length, `${L}: console errors ${p.errs.join
   ok(await p.evaluate(() => document.querySelectorAll('#maTiles [data-tile]').length === 7 && document.querySelectorAll('#maStrands [data-strand]').length === 8), '7 grade cards and 8 strand cards');
   ok(await p.evaluate(() => { const ps = [...document.querySelectorAll('[data-hm2-panel]')].map(e => getComputedStyle(e).backgroundColor); return ps.length === 2 && ps[0] === ps[1] && ps[0] === 'rgb(246, 238, 220)'; }), 'both panels the same cream #F6EEDC');
   ok(await p.evaluate(() => !document.querySelector('[data-pathway]') && !/across the whole curriculum/i.test(document.body.innerText)), 'no switch inside Home, no "Across the whole curriculum" tiles');
-  ok(await p.evaluate(() => ['howto', 'ccss', 'fluency', 'boost', 'assess', 'track'].every(k => document.querySelector(`[data-hm2-page=${k}]`)) && !!document.querySelector('a[data-hm2-about][href="about.html"]')), 'footer: the six page links and About this site');
+  ok(await p.evaluate(() => ['howto', 'extra', 'assess', 'track'].every(k => document.querySelector(`[data-hm2-page=${k}]`)) && !!document.querySelector('a[data-hm2-about][href="about.html"]')), 'footer: the four page links and About this site');
   ok(await p.evaluate(() => { const s = [...document.querySelectorAll('#root > * > section, #root section')].find(x => /Pick a grade to/.test(x.innerText || '')); return !s || getComputedStyle(s).display === 'none' || s.offsetParent === null; }), 'the old poster is hidden');
   // the set-up, step by step
   await p.click('[data-act=setup2]'); await p.waitForSelector('[data-hm2-setup="1"]'); await p.fill('[data-hm2-setup] [data-hm2-f=name]', 'Ms Noor'); await p.click('[data-hm2-setup] [data-hm2-grade=G3]'); await p.click('[data-hm2-next]');
@@ -66,7 +66,8 @@ const noErr = (p, L) => { ok(!p.errs.length, `${L}: console errors ${p.errs.join
   ({ ctx, p } = await open(b, { awsaj_my_teaching_v1: MT }));
   await p.click('[data-act=opengroups]'); await p.waitForSelector('[data-hm2-group]', { timeout: 15000 });
   const A = await p.evaluate(() => [...document.querySelectorAll('[data-hm2-group]')].map(e => ({ id: e.dataset.hm2Group, dots: e.querySelectorAll('.hm2-dots i').length, now: e.querySelectorAll('.hm2-dots i.now').length, step: (e.querySelector('.hm2-asn') || {}).textContent, next: /Next:/.test(e.innerText), lesson: !!e.querySelector('[data-hm2-lesson]'), pdf: !!e.querySelector('[data-sheet-lesson]'), slides: !!e.querySelector('[data-open-lesson]'), up: !!e.querySelector('[data-hm2-up]'), w: e.getBoundingClientRect().width, top: e.getBoundingClientRect().top })));
-  ok(A.length === 3 && A.every(a => a.dots === 6 && a.now === 1 && a.step && a.next && a.up), 'three group areas, each with Your path (6 dots, the step in bold, Next:) and the upcoming assessment ' + JSON.stringify(A.map(a => [a.id, a.step])));
+  ok(await p.locator('[data-hm2-group=f1] .ns:not([hidden]) [data-ns-title]').count() === 1, 'the Intervention group shows its one next step (audit #42)');
+  ok(A.length === 3 && A.filter(a => a.id !== 'f1').every(a => a.dots === 6 && a.now === 1 && a.step && a.next && a.up), 'three group areas, each grade level one with Your path (6 dots, the step in bold, Next:) and the upcoming assessment ' + JSON.stringify(A.map(a => [a.id, a.step])));
   ok(A.every(a => Math.abs(a.top - A[0].top) < 2), 'the three areas side by side');
   ok(A.filter(a => a.lesson).every(a => a.pdf && a.slides), "today's lesson with PDF and Slides");
   ok(await p.evaluate(() => document.querySelector('[data-hm2-path]').dataset.hm2Path === 'slim'), 'while teaching: the slim path line');

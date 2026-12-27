@@ -249,14 +249,22 @@
   // window.LESSON = __awz("<base64>") gives the first object, Object.assign(window.LESSON, __awz(1)) the second.
   // Packed: the JSON's byte length (4 bytes), then raw deflate of a list of pieces: text, or [start, length] of earlier text.
   var rest = null;
-  function unpack(b64) {
+  function unpackText(b64) {
     var s = atob(b64), b = new Uint8Array(s.length), i;
     for (i = 0; i < s.length; i++) b[i] = s.charCodeAt(i);
     var n = (b[0] | (b[1] << 8) | (b[2] << 16) | (b[3] << 24)) >>> 0, t = '';
     JSON.parse(new TextDecoder('utf-8').decode(tinf_uncompress(b.subarray(4), new Uint8Array(n)))).forEach(function (p) {
       t += typeof p === 'string' ? p : t.substr(p[0], p[1]); });
-    return JSON.parse(t);
+    return t;
   }
+  function unpack(b64) { return JSON.parse(unpackText(b64)); }
+  // the slides of a lesson page on the live site: <script>__awzw("<base64>");</script> stands where they were and writes them
+  // there while the page loads. window.awsajPageOf(html) puts them back in another lesson page's text; fetch() below does it by
+  // itself, so code that fetches a lesson page gets its slides as before.
+  window.__awzw = function (z) { document.write(unpackText(z)); };
+  window.awsajPageOf = function (html) {
+    return String(html || '').replace(/<script>__awzw\("([^"]*)"\);<\/script>/, function (m, z) { try { return unpackText(z); } catch (e) { return m; } });
+  };
   window.__awz = function (z) {
     if (z === 1) { var r = rest; rest = null; return r; }
     var two = unpack(z); rest = two[1]; return two[0];
@@ -310,8 +318,15 @@
       return Object.prototype.hasOwnProperty.call(d, t.key) ? JSON.stringify(d[t.key]) : null;
     } catch (e) { return null; }
   };
+  var PAGE = new RegExp('/lessons/' + G + '/(?:index\\.html)?$');
   window.fetch = function (input, init) {
     try {
+      var pu = new URL(typeof input === 'string' ? input : (input && input.url) || String(input), location.href);
+      if (pu.origin === location.origin && PAGE.test(decodeURIComponent(pu.pathname)) && !(init && /^head$/i.test(init.method || '')))
+        return real.apply(this, arguments).then(function (r) {
+          return !r.ok ? r : r.text().then(function (h) {
+            return new Response(window.awsajPageOf(h), { status: 200, headers: { 'Content-Type': 'text/html' } }); });
+        });
       var t = match(typeof input === 'string' ? input : (input && input.url) || String(input)), args = arguments, self = this;
       if (t) return load(t.bundle).then(function (d) {
         if (d && Object.prototype.hasOwnProperty.call(d, t.key))
@@ -1129,7 +1144,7 @@
         const size = () => { const p = a.querySelector(':scope > .fillin > :is(' + FILL_PIC + ')'), b = inkBox(p || a); return b ? b.w * b.h : 0; };
         a.style.bottom = (Math.round(r.h) + (c.matches('.ccell') ? 56 : 30)) + 'px'; fillCellBox(a);
         const ai = inkBox(av) || r, cr2 = slideRect(c);
-        if (a.querySelector(':scope > .fillin > :is(' + FILL_PIC + ')') && ai.w < 0.35 * cr2.w && ai.x > cr2.x + 0.5 * cr2.w) {
+        if ((c.matches('.nn-ans') || a.querySelector(':scope > .fillin > :is(' + FILL_PIC + ')')) && ai.w < 0.35 * cr2.w && ai.x > cr2.x + 0.5 * cr2.w) {
           const s1 = size(), keepB = a.style.bottom;
           a.style.bottom = ''; a.style.right = Math.ceil(cr2.x + cr2.w - ai.x + 14) + 'px'; fillCellBox(a);
           if (hits(inkBox(a), ai) || size() <= s1 * 1.05) { a.style.right = ''; a.style.bottom = keepB; fillCellBox(a); }
@@ -3649,7 +3664,7 @@
     loadSheet: () => loadSheet().then(() => { try { fitHtmlPages(); updateSheetCount(); } catch (e) { } }),
     probs: () => probs(), slides, guideOpen: () => $('guide').classList.contains('open'), renderGuide: () => renderGuide(), extraPractice,
     hist: { push: hpush, undo: () => hstep(true), redo: () => hstep(false), can: hasHist, scope: hscope },
-    inkApi: { bind: bindInk, size: sizeCanvas, paint, override: h => { inkOv = h || null; }, current: () => inkOv, fillAt: inkFillAt }, sheetPages: () => sheetPages, sheetMap: SMAP, focusSheet: m => focusSheet(m),
+    inkApi: { bind: bindInk, size: sizeCanvas, paint, override: h => { inkOv = h || null; }, current: () => inkOv, fillAt: inkFillAt, strokes: { get: i => strokes[i] || [], set: (i, l) => { if (l.length) strokes[i] = l; else delete strokes[i]; store('ink', strokes); if (i === cur) redraw(); } } }, sheetPages: () => sheetPages, sheetMap: SMAP, focusSheet: m => focusSheet(m),
     answer: { has: ansHas, shown: ansShown, toggle: ansToggle, steps, sync: () => syncAns() },
     color: () => color, size: () => size, setSize, penW: curPenW, setPenW, penT: () => penT, setPenT, penRange: { w: PEN_W, t: PEN_T }, hl: HL, redraw: () => { redraw(); sheetPages.forEach((pg, i) => redrawSheetPage(i)); } });
   window.AwsajPlayer.skip = (fn, step) => { skipSlide = typeof fn === 'function' ? fn : null; stepFrom = skipSlide && typeof step === 'function' ? step : null; $('count').textContent = countText(); };
@@ -3685,6 +3700,8 @@
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'stems.js'; document.body.appendChild(sc); }
   // one corner button per problem (probmenu.js, Tim 5 Dec, night): Steps, Easier, Same, Harder, Practice page, Feedback
   if (PLAYER_DIR && !window.AwsajProbMenu) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'probmenu.js'; document.body.appendChild(sc); }
+  // Easier, Same and Harder on a multiply or divide fact put the new numbers in the slide (newnums.js, Tim 27 Dec)
+  if (PLAYER_DIR && !window.AwsajNewNums) { const sc = document.createElement('script'); sc.async = false; sc.src = PLAYER_DIR + 'newnums.js'; document.body.appendChild(sc); }
   // Regenerate on each matched problem: Easier, Same, Harder, Practice page in its corner button (regenbtns.js)
   if (PLAYER_DIR && !window.AwsajRegen) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'regenbtns.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'regenbtns.js'; document.body.appendChild(sc); }
@@ -3716,6 +3733,8 @@
   // the lesson sequence timeline under the tool bar (seqbar.js, Tim 5 Dec): units, lessons and assessments of the pathway
   if (PLAYER_DIR && APLUS && !window.AwsajSeq) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'seqbar.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'seqbar.js'; document.body.appendChild(sc); }
+  // a name for each picture, for screen readers (picnames.js, audit #38, 26 Dec)
+  if (PLAYER_DIR && !window.AwsajPicNames) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'picnames.js'; document.body.appendChild(sc); }
   // every hover hint in the black tip of the sequence bar, title in gold (tips.js, Tim 12-13 Dec); it loads its own tips.css
   if (PLAYER_DIR && !window.AwsajTips) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'tips.js'; document.body.appendChild(sc); }
 })();

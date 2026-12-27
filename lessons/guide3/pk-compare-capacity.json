@@ -19,5 +19,5 @@
   {"n": 17, "say": "Let's check our answers.", "ask": "Which box fits the teddy?", "look_for": {"right": "1: the bucket · 2: big teddy to big box; small ball to small box · 3: The bigger cup holds more. Bigger means taller and wider than the middle cup.", "mistake": "Joins the teddy to the small box."}},
   {"n": 18, "say": "Show the cup that holds more.", "ask": "Which cup holds more?", "look_for": {"right": "The big cup holds more.", "mistake": "Picks the small cup."}},
   {"n": 19, "say": "Look at the 3 cups.", "ask": "Which cup is full?", "look_for": {"right": "The middle cup.", "mistake": "Picks the third cup: it has some water but is not full."}},
-  {"n": 20, "say": "Draw something that fits in the box.", "ask": "What can fit inside?", "look_for": {"right": "Any small object, drawn inside the box.", "mistake": "Draws a camel bigger than the box."}}
+  {"n": 20, "say": "The bigger cup holds more.", "ask": "Which cup needs more water to fill it?", "look_for": {"right": "The bigger cup holds more. The circled cup must be bigger than the colored cup.", "mistake": "Colors the biggest cup. No cup holds more."}}
  ]}

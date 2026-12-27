@@ -28,6 +28,7 @@
   "answer": "3 tens and 6 ones is 36."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which is less: 5 tens or 8 tens?"},
   "goal": "We decide: <, > or = for 58 and 85.",
   "steps": [
    "58 has 5 tens. 85 has 8 tens.",
@@ -2132,6 +2133,7 @@
   ]
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "13 is the whole. Can a part be more than 13?"},
   "goal": "We decide: is Sara right?",
   "steps": [
    "The whole is 13. One part is 8.",
@@ -2358,6 +2360,7 @@
   ]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "We know the first part. How do we find the other part?"},
   "goal": "We find: 2 parts that make 13.",
   "steps": [
    "The whole is 13.",

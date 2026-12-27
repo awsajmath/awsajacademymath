@@ -71,6 +71,7 @@
     return heads.length ? heads[Math.max(0, k)] || '' : (sl.dataset.sec || 'lesson') + ' (slide ' + (i + 1) + ')';
   }
   function matOf(h, label) {
+    const NN = window.AwsajNewNums; if (NN && NN.changedHere && slideMode() && (NN.changedHere() || label && NN.changed().some(q => ((window.LESSON.guideProblems || {})[q] || {}).label === label))) return '';   // new numbers: the lesson's counts do not fit
     if (label && MATS[label]) return MATS[label];
     if (slideMode()) return N().cur ? MATS[matKey(N().cur(), -1)] || '' : '';
     // the PDF view (coordinator for Tim, 11 Dec): the focused problem's slide from the lesson's problem map (nav.js toc),
@@ -195,6 +196,19 @@
     L.hand = true;
   }
 
+  // a problem with new numbers in the slide (newnums.js): its own lines; a slide with several problems and none picked: the
+  // list of answers with the new ones in place ("5: 40 · 6: 54 · 7: 3")
+  function newNums(L, h) {
+    const NN = window.AwsajNewNums; if (!NN || !NN.line || !slideMode() || !N().cur || !NN.changed().length) return;
+    const x = NN.line(h.multi && h.picked ? h.k : -1, h.multi); if (!x) return;
+    if (!x.parts) { Object.assign(L, x, { ok2: '', askFrom: 'hand', okFrom: 'hand', hand: true }); return; }
+    L.ask = x.ask; L.no = x.no; L.ok2 = '';
+    const bits = String(L.ok || '').split(/\s+·\s+/), cells = P.probs ? P.probs() : [];
+    x.parts.forEach(y => { const j = bits.findIndex(b => new RegExp('^(?:Box |Problem )?' + y.n + ':\\s').test(b)), c = cells.findIndex(e => txt(e.querySelector('.badge')) === y.n);
+      if (j >= 0) bits[j] = bits[j].replace(/:\s.*$/, ': ' + y.ok); else if (bits.length === cells.length && c >= 0) bits[c] = y.ok; });
+    L.ok = bits.join(' · ');
+  }
+
   /* ---------- the three lines ---------- */
   const CHECKING = /^(mark your (own )?work|check your answers|check each box|let.s check (our|your|each)|(?:tick|check(?: off)?) each answer you got)/i;
   const NO_FILL = /^(guesses without looking at the picture|answers without counting or checking|skips a step: read, circle, draw, write, solve)\.?$/i, ASK_FILL = /^what (is (the|your) answer( to problem \d+)?|do (you|we) do first)\?$/i;
@@ -245,6 +259,7 @@
     else if (H) { const lf = H.look_for || {};
       if (H.say) L.say = H.say; if (H.ask) { L.ask = H.ask; L.askFrom = 'hand'; }
       if (lf.right) { L.ok = lf.right; L.ok2 = ''; L.okFrom = 'hand'; } if (lf.mistake) L.no = lf.mistake; L.hand = true; }
+    newNums(L, h);
     ['say', 'ask', 'ok', 'ok2', 'no'].forEach(k => { L[k] = tidy(L[k]); });
     const bare = x => x.replace(/[“”"]/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
     if (L.ok2 && bare(L.ok2).includes(bare(L.ok))) { L.ok = L.ok2; L.ok2 = ''; }      // one ✓ when one line holds the other
@@ -360,6 +375,7 @@
     const t = String(W.ask || W.text || '').replace(/\u00a0/g, ' ').trim(), sg = STG[W.stage], lab = `${sg[0]} · step ${W.at} of ${W.of}`;
     const R = { ask: '', askFrom: 'step', ok: '', ok2: '', okFrom: 'step', no: '', stepLab: lab, step: true };
     if (W.stage === 'know') return Object.assign(R, { say: 'Say it with me.', ask: 'How do you know?', ok: tidy(W.why || '') });
+    if (W.own) return Object.assign(R, { say: 'Think first. Then tell a partner.', ask: tidy(t) });   // a question written for this step: the class talks before the answer shows
     let a = ''; if (W.ask) a = askEq(t); else for (const [re, q] of ASKS) { const m = /\bnot (it |them )?count\b/i.test(t) && /count/.test(re) ? null : re.exec(t); if (m) { a = typeof q === 'string' ? q : q(t, m); break; } }
     return Object.assign(R, { say: tidy(t), ask: a || (W.stage === 'make' ? 'What does this show in our problem?' : 'How does the picture help us?') });
   }
@@ -609,6 +625,8 @@
     if (k === 'np') return items.length > 0;
     return items.some(it => it.els.some(e => txt(e) || (e.querySelector && e.querySelector('button, img, svg, ol, ul'))));
   }
+  // a line of the Guide as plain words: its tags out and its codes read, so "65 &gt; 25" is "65 > 25" (sayHtml writes the codes again)
+  const plain = x => { const t = document.createElement('textarea'); t.innerHTML = String(x || '').replace(/<[^>]+>/g, ''); return t.value; };
   function supLines(h, k) {             // the problem's ELL or Tier 2-3 line (nav.js .gsi items, or plain .gblk.k-acc)
     const sel = k === 'ell' ? '.gsi-ell .gsit' : '.gsi-tier2 .gsit';
     let items = h ? [...h.host.querySelectorAll(sel)].map(e => e.innerHTML) : [];
@@ -807,7 +825,7 @@
   // Class echo in the short view (Tim, 26 Dec: its words always show, with the answer, right after Look for): the script the
   // button puts on the board (stems.js), key idea line then answer line
   function mustEcho(h) {
-    const SS = window.AwsajStems, q = SS && SS.sayOf && SS.sayHtml ? SS.sayOf((supLines(h, 'ell')[0] || '').replace(/<[^>]+>/g, '')) : '';
+    const SS = window.AwsajStems, q = SS && SS.sayOf && SS.sayHtml ? SS.sayOf(plain(supLines(h, 'ell')[0])) : '';
     return q ? SS.sayHtml(q, true).split('<br>').filter(Boolean) : [];
   }
   // Look for beside the echo: the sentences the echo already says are left out ("4 bags of 5. ... Sara has 20 dates." is
@@ -821,10 +839,11 @@
     const keep = S.filter((t, i) => { const W = [...stems(t)]; return i === S.length - 1 || /^(yes|no|true|false)\b/i.test(t) || W.filter(w => said.has(w)).length < W.length * .6; });
     return keep.length < S.length ? keep.join(' ') : ok;
   }
-  function mustCard(L, h, lab) {
+  // mat: the problem's Materials line, only when it needs something; mustTop puts the buttons and Best tools over it (Tim, 27 Dec)
+  function mustCard(L, h, lab, mat) {
     const M = mustLines(L, h), d = document.createElement('div'); d.className = 'g3own g3must'; d.dataset.words = M.words;
     let first = true; const box = (c, name, body) => { const t = `<div class="g3l g3m-${c}"><span class="g3k">${name}</span>${first ? lab : ''}${body}</div>`; first = false; return t; };
-    d.innerHTML = (L.stepLab ? `<div class="g3stepl" aria-live="polite">${esc(L.stepLab)}</div>` : '') +
+    d.innerHTML = (mat ? `<p class="g3mmat"><b>Materials</b> <span>${esc(mat)}</span></p>` : '') + (L.stepLab ? `<div class="g3stepl" aria-live="polite">${esc(L.stepLab)}</div>` : '') +
       (M.say ? box('say', 'Say', `<p>“${frHtml(sayDec(M.say))}”</p>`) : '') +
       (M.ask ? box('ask', 'Ask', `<p>“${frHtml(M.ask)}”</p>`) : '') +
       (M.ok ? box('ok', 'Look for', `<p><span class="g3i" aria-label="right">✓</span>${frHtml(M.ok)}</p>`) : '') +
@@ -873,6 +892,9 @@
         return `<button type="button" class="g3mtb" title="${esc(b.title || 'Open it with this problem')}"><span class="g3mtn">${i + 1}</span>${ic ? `<span class="g3mti" aria-hidden="true">${esc(ic)}</span>` : ''}<span>${esc(t.slice(ic.length).trim())}</span></button>`; }).join(''), () => tools);
       row.dataset.n = tools.length;          // equal buttons that fill their rows (guide3.css; Tim, 26 Dec: "2x2, not one by itself")
       two.hidden = !big.length; box.hidden = !tools.length;
+      // too long for the screen: a little closer together, so nothing scrolls away
+      must.classList.remove('tight'); let sc = must.parentElement; while (sc && !/auto|scroll/.test(getComputedStyle(sc).overflowY)) sc = sc.parentElement;
+      if (sc && sc.clientHeight && sc.scrollHeight > sc.clientHeight + 1) must.classList.add('tight');
       mustIO.disconnect(); const sb = two.querySelector('.g3show'); if (sb) mustIO.observe(sb); else showSeen(false);
     };
     mustFill();
@@ -959,7 +981,7 @@
     // Class echo (Tim, 11 Dec): it is on the slide (strip) or over the PDF (banner) by default; turned off in Settings,
     // it comes here instead, with a little switch to put it back on the slides
     if (SS && SS.sayOf && SS.say && !SS.say()) {
-      const q = SS.sayOf((supLines(h, 'ell')[0] || '').replace(/<[^>]+>/g, '')), shown = SS.ansShown(), sh = SS.sayHtml(q, shown);
+      const q = SS.sayOf(plain(supLines(h, 'ell')[0])), shown = SS.ansShown(), sh = SS.sayHtml(q, shown);
       if (q) { ssShown = q;
         html += `<div class="g3l g3-ss">${tag('Class echo')}` + (sh ? `<p>${sh}</p>` : '') +
           `<button type="button" class="g3-ss-sw" role="switch" aria-checked="false" onclick="window.AwsajStems.toggleSay()"><i></i>Show on the slides</button></div>`; }
@@ -990,7 +1012,7 @@
     C.say = C.say.map(it => { const els = it.els.filter(e => { const x = e.querySelector && e.querySelector('.tws-tell'), hide = x && norm2(txt(x)).replace(/^tell students /, '') === norm2(L.say);
       if (hide) mv(e, document.createElement('div')); return !hide; }); return els.length ? Object.assign({}, it, { els }) : null; }).filter(Boolean);
     if (AP) {        // the short view beside the full one: the class on #guide shows one or the other
-      gHead.before(viewBar(gHead.querySelector('.g3fb'))); gHead.before(mustCard(L, h, lab)); guide.classList.toggle('g3mustv', isMust());
+      gHead.before(viewBar(gHead.querySelector('.g3fb'))); gHead.before(mustCard(L, h, lab, mat)); guide.classList.toggle('g3mustv', isMust());
     }
     if (AP) { teachFill(card, C, best, top, bestUp, matH, L); mustTop(document.querySelector('#guide .g3must'), top); supFill(SUP, C, best, label); finish(gb, card, top, guide, SUP, fk); return; }
     // the Guide part: Your groups, then each section switched on
@@ -1074,7 +1096,7 @@
   }); mo.observe($('guide'), { childList: true, subtree: true }); }
   document.addEventListener('click', e => {
     if (groupPick && !e.target.closest('.g3gpick, .g3chg')) { groupPick = false; sched(); } });
-  window.AwsajGuide3 = { sched, render, lines: made => { const gb = $('guideBody'), h = gb && target(gb); return h ? lines(h, made) : null; }, handReady: () => handDone,
+  window.AwsajGuide3 = { forget: q => { delete SG.cache[q]; if (SG.q === q) { SG.q = null; SG.info = null; SG.k = -1; } }, sched, render, lines: made => { const gb = $('guideBody'), h = gb && target(gb); return h ? lines(h, made) : null; }, handReady: () => handDone,
     SECS: SECS.map(s => s.slice()), SHOW_K, VIEW_K, view: () => isMust() ? 'must' : 'full', setView, show: showOn, setShow, up: isUp, pins: () => SECS.map(s => s[0]).filter(showOn),
     groups, setGroups, npOn, setNp, cvOn, setCv, hand: () => HAND,
     more: () => { render(); },                    // More help is always open (kept for older callers)

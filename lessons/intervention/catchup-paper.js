@@ -1,6 +1,6 @@
 /* The Catch-up path's student paper and its answer key (catchup-paper.html). Each problem is a window on the lesson's own sheet
    (sheet.html, or extra.html for Extra Practice): the sheet is laid out as it prints, the window shows one problem's box,
-   with its new number in the blue circle. The 4 problems first, then the 2 question check on its own page, so the check
+   with its new number in the blue circle. The 3 or 4 problems first, then the 2 question check on its own page, so the check
    can be given alone. window.__done = true when the paper is ready (checks). */
 (function () {
   'use strict';
@@ -71,7 +71,7 @@
     const get = L => L.map((x, i) => { const host = document.createElement('div'); host.className = 'it'; return { code: x[0], key: x[1], n: i + 1, host }; });
     const P4 = get(l.p), C2 = get(l.two ? [['E1', 'exit-0'], ['E1', 'exit-1']] : l.c);   // two: one exit slide with 2 questions
     // a page first (a frame that is moved in the document loads again), then its windows
-    const first = page('4 problems', '', ''), chk = page('2 question check', 'c', '');
+    const first = page(l.p.length + ' problems', '', ''), chk = page('2 question check', 'c', '');
     const missing = [];
     const fill = async (pg, L) => { const box = pg.querySelector('.its'); L.forEach(it => box.appendChild(it.host)); const got = await Promise.all(L.map(it => frame(it, it.host))); L.forEach((it, i) => { if (!got[i]) { it.host.remove(); missing.push(it); } }); return got.filter(Boolean); };
     const [A, B] = await Promise.all([fill(first, P4), fill(chk, C2)]);
@@ -82,7 +82,7 @@
     const room = pg => pg.getBoundingClientRect().height - (pg.querySelector('.its').getBoundingClientRect().top - pg.getBoundingClientRect().top) - 10 * MM;
     const LP = pages(rows(A), room(first));
     if (LP.length > 1) {                                       // the second page of problems: its windows load again there
-      const two = page('4 problems, page 2', '', ''); out.insertBefore(two, chk); const mv = LP[1].R.flat(), sizes = LP[1].k;
+      const two = page(l.p.length + ' problems, page 2', '', ''); out.insertBefore(two, chk); const mv = LP[1].R.flat(), sizes = LP[1].k;
       mv.forEach(it => { it.f.remove(); it.host.remove(); }); await fill(two, mv); LP[1].k = sizes; place(two, LP[1]);
     }
     place(first, LP[0]);

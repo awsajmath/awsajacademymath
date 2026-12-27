@@ -1,7 +1,7 @@
 {
  "slug": "g2-add-and-subtract-100s",
  "scripts": {
-  "fc08c579a7": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "fc08c579a7": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15]. / 9 + 6 = [15].",
   "96e11e0913": "5 is 3 and 2. / 13 − 3 = 10. / Then I *take away* 2 more. | 10 − 2 = [8]. / 13 − 5 = [8].",
   "8037f5b0dc": "A side is / a *straight line*. / I count each side once. | It has [5] sides. / It is a [pentagon].",
   "68db073d6b": "I start with the *greatest* coin / and count on. | 25, [35], [45]. / The total is [45] dirhams.",

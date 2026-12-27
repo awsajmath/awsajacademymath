@@ -1,7 +1,7 @@
 {
  "slug": "g5-long-division-with-remainders",
  "scripts": {
-  "012614c773": "12 is 10 and 2. / I multiply *each part*. | 9 × 10 = [90]. / 9 × 2 = [18]. / [90] + [18] = [108].",
+  "012614c773": "12 is 10 and 2. / I multiply *each part*. | 9 × 10 = [90]. / 9 × 2 = [18]. / [90] + [18] = [108]. / 9 × 12 = [108].",
   "080bc046d4": "I share each place. / I *exchange* what is left. / 9 ÷ 4 = [2], [1] left. | 13 ÷ 4 = [3], [1] left. / 16 ÷ 4 = [4]. / 936 ÷ 4 = [234].",
   "388db95264": "The digit's *place* / gives its value. / The 4 is in ten thousands. | 4 ten thousands / = [40,000].",
   "c4a6d37481": "*Perimeter* is the distance / all the way around. | 12 + 7 + 12 + 7 / = [38] cm.",

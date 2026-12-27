@@ -25,6 +25,6 @@
   {"n": 23, "say": "Now try this one on your own.", "ask": "Which shape matches each object?", "look_for": {"right": "cube to dice, cone to hat, sphere to ball", "mistake": "Matches by color or size."}},
   {"n": 24, "say": "Let's check Rania.", "ask": "Is Rania right?", "look_for": {"right": "No. It is a rectangular prism: not all the faces are squares.", "mistake": "Says yes: does not check that all faces are squares."}},
   {"n": 25, "say": "Let's use 2 clues.", "ask": "Which shape rolls and has 2 flat faces?", "look_for": {"right": "B, the cylinder", "mistake": "Circles A, the sphere: uses only the clue it rolls."}},
-  {"n": 26, "say": "Look for a flat face on each shape.", "ask": "Can the shape sit still on a flat face?", "look_for": {"right": "Circle A, C, D and E. A, C, D and E. The sphere has no flat face.", "mistake": "Forgets the cone. It has 1 flat face."}},
-  {"n": 27, "say": "Let's choose cube or rectangular prism.", "ask": "Is it a cube or a rectangular prism?", "look_for": {"right": "rectangular prism", "mistake": "Circles cube: does not check if all faces are squares."}}
+  {"n": 26, "say": "Let's choose cube or rectangular prism.", "ask": "Is it a cube or a rectangular prism?", "look_for": {"right": "rectangular prism", "mistake": "Circles cube: does not check if all faces are squares."}},
+  {"n": 27, "say": "Look for a flat face on each shape.", "ask": "Can the shape sit still on a flat face?", "look_for": {"right": "Circle A, C, D and E. A, C, D and E. The sphere has no flat face.", "mistake": "Forgets the cone. It has 1 flat face."}}
  ]}
